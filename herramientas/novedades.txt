@@ -1,4 +1,4 @@
-Frente Sonoro 1.4.1.
-Escape cierra la ayuda de teclas y vuelve a la partida, sin abrir la pausa.
-Cada arma suena siempre igual, para reconocerla de oído; si prefieres variedad, activa «Tomas distintas en cada disparo» en Opciones, Sonido y música.
-Y todas las novedades de la 1.4.0: orientación, heridas, comandante, chat de voz, cooperativo, ocho HRTF y asistente de primera vez con ayuda F1.
+Frente Sonoro 1.4.2.
+Música nueva en todo el juego y en los mods: 83 piezas orquestales, una para cada situación y cada época.
+Menús, combate en calma, con tensión e intenso, sigilo, aire, mar, victoria y derrota suenan ahora con música real, y cada época de los mods tiene la suya.
+Sigue todo lo de la 1.4.1: Escape vuelve a la partida tras la ayuda y cada arma suena siempre igual.

@@ -4,7 +4,7 @@
 
 Infantería, blindados, aviones, helicópteros y barcos comparten el mismo campo de batalla en la Segunda Guerra Mundial y en la guerra de Vietnam. Todo se juega de oído: sonido binaural, voz por el lector de pantalla, línea braille y ayudas de orientación en cada mecánica.
 
-- **Versión:** 1.4.1
+- **Versión:** 1.4.2
 - **Plataforma:** Windows 10 y 11 de 64 bits, portable (no se instala)
 - **Idiomas:** español e inglés (interfaz, voces grabadas y documentación principal)
 - **Autor:** Héctor J. Benítez Corredera
@@ -94,7 +94,7 @@ No hay instalación: tus opciones, perfiles y partidas se guardan en la carpeta 
 - Física del sonido: el sonido viaja a 343 m/s (la bala que pasa se oye antes que el disparo lejano), oclusión, propagación por puertas, brechas y esquinas, reverberación por paisaje, y disparos y explosiones lejanos.
 - Mezcla con prioridades: lo crítico (granadas, balas que pasan, daño) aparta lo demás. Hay limitador de picos y un tope de voces para que nunca sea un caos.
 - Supresión que se siente: bajo fuego intenso el sonido se apaga, se oyen la respiración y el latido. Se puede ajustar o quitar.
-- Música propia por situación y por época, y más de 570 frases de voz grabadas en cada idioma: radio, órdenes, gritos de combate, cuartel general y narración de campañas.
+- Música orquestal propia para cada situación y cada época, también en los mods: 83 piezas generadas con Google Flow Music a partir de los prompts del proyecto, y más de 570 frases de voz grabadas en cada idioma: radio, órdenes, gritos de combate, cuartel general y narración de campañas.
 
 ### Orientación sin vista
 
@@ -385,7 +385,7 @@ Lee [CONTRIBUTING.md](CONTRIBUTING.md). Hay tres normas básicas:
 - Diseño, programación y dirección: Héctor J. Benítez Corredera.
 - Grabaciones reales: Freesound, con licencia CC0 o de dominio público. El autor y el origen de cada archivo están en los `CREDITOS.md` de cada pack.
 - Sonidos sintéticos de respaldo: modelado físico con el Generador de Sonidos Extendidos, del mismo autor (MIT).
-- Música de serie: compuesta por procedimiento con una herramienta propia del proyecto.
+- Música de serie: generada con Google Flow Music (modelos Lyria) a partir de los prompts del proyecto (`adjuntos/musica/PROMPTS_MUSICA.md`) y preparada con `herramientas/importar_musica.py`. Las versiones anteriores, compuestas por procedimiento, se pueden recrear con `herramientas/generar_musica.py`.
 - Voces: modelo Phonon 40m multilingual de Gradium (CC BY-NC 4.0, uso no comercial).
 - HRTF medidos: base SADIE II, Universidad de York (Apache 2.0).
 - Audio 3D: OpenAL Soft. Ventana y entrada: pygame-ce y SDL. Editor: wxPython.

@@ -129,3 +129,7 @@ Cómo está hecho:
 19. datos\progresion.json, datos\eventos.json y datos\glosario.json. Los rangos de cada ejército, los eventos (con «id», «nombre» en los dos idiomas, «fecha», «mapa» y «multiplicador») y los términos del glosario (con su texto en español y en inglés). Se añaden a los de serie.
 
 Los textos nuevos en español (zonas, secretos, habilidades, estados del tiempo, obras y la operación) tienen su traducción en idiomas\en\textos.json; el glosario y los eventos ya se escriben en los dos idiomas. Este mod no añade sonidos ni frases de voz nuevas: usa los suyos y los de serie.
+
+MÚSICA DESDE LA 1.4.2
+
+Las pistas de música que suenan ahora en este mod (archivos terminados en _flow) están generadas con Google Flow Music a partir de los prompts del proyecto (adjuntos\musica\PROMPTS_MUSICA.md) y preparadas con herramientas\importar_musica.py. Se distribuyen con la licencia de los contenidos del proyecto, CC BY-NC-SA 4.0 (sin uso comercial). Las partituras de musica\partituras siguen aquí como ejemplo de cómo se escribe la música de un mod y para recrear las versiones sintéticas con herramientas\generar_musica.py.

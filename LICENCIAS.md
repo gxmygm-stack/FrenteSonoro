@@ -80,7 +80,12 @@ El pack data/sonidos/packs/real_cc0 contiene 360 grabaciones reales sacadas de F
 
 ## Música
 
-La música de serie (data/musica) está compuesta y sintetizada por procedimiento, sin grabaciones ni modelos de inteligencia artificial, con la herramienta del proyecto herramientas/generar_musica.py. Es obra original del proyecto y se distribuye con él en las mismas condiciones que el resto del juego.
+La música de serie (data/musica y la de los mods):
+
+- Las piezas cuyo nombre termina en `_flow_NN.ogg` están generadas por el autor del proyecto con Google Flow Music (modelos Lyria de Google), a partir de los prompts originales del proyecto (adjuntos/musica/PROMPTS_MUSICA.md), y preparadas para el juego con herramientas/importar_musica.py (recorte, volumen y bucle). Según las condiciones de Google Flow Music, Google no reclama la propiedad del contenido original que crea cada usuario; su uso está sujeto a las Condiciones de Servicio de Google y a la Política de Uso Prohibido de la IA Generativa. Como el resto de contenidos propios del proyecto, se distribuyen con la licencia CC BY-NC-SA 4.0. Pueden llevar la marca de agua inaudible SynthID que Google añade al audio generado.
+- Desde la 1.4.2 toda la música del juego y de los mods de ejemplo (data/mods/<mod>/musica) es de este tipo. Las piezas anteriores, compuestas y sintetizadas por procedimiento sin grabaciones ni modelos de inteligencia artificial, se pueden volver a crear con herramientas/generar_musica.py a partir de las partituras del proyecto y de los mods.
+
+Las dos son obra original del proyecto y se distribuyen con él en las mismas condiciones que el resto del juego.
 
 ## Voces
 

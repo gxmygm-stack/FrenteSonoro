@@ -165,3 +165,7 @@ Cómo está hecho:
 - datos\reglas.json: «conjuntos», con un conjunto ut_ultima_trinchera que tiene su nombre y su descripción en los dos idiomas, «vehiculos»: "solo_infanteria", «reaparicion»: 25 y «ayudas»: {"mapa_visual": false}. Lo que no escribe sale del conjunto «estandar» de serie.
 - datos\glosario.json: «terminos», cada uno con su «id» y sus textos en español («termino», «definicion», «ejemplo») y en inglés («term», «definition», «example»).
 Los textos nuevos en español de las zonas, los secretos y la operación tienen su traducción en idiomas\en\textos.json. No hay sonidos ni frases de voz nuevas.
+
+MÚSICA DESDE LA 1.4.2
+
+Las pistas de música que suenan ahora en este mod (archivos terminados en _flow) están generadas con Google Flow Music a partir de los prompts del proyecto (adjuntos\musica\PROMPTS_MUSICA.md) y preparadas con herramientas\importar_musica.py. Se distribuyen con la licencia de los contenidos del proyecto, CC BY-NC-SA 4.0 (sin uso comercial). Las partituras de musica\partituras siguen aquí como ejemplo de cómo se escribe la música de un mod y para recrear las versiones sintéticas con herramientas\generar_musica.py.

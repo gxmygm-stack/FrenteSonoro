@@ -1,6 +1,6 @@
 Música de Frente Sonoro
 
-Esta carpeta contiene la música del juego. Hay una subcarpeta por cada circunstancia del juego. Cuando llega esa circunstancia, el juego elige una pieza de la carpeta correspondiente y la reproduce.
+Esta carpeta contiene la música del juego. Las piezas (terminan en _flow_NN) están generadas con Google Flow Music a partir de los prompts del proyecto; las versiones anteriores, compuestas por procedimiento, se pueden recrear con herramientas\generar_musica.py. Para cambiar una pieza por la suya, use herramientas\importar_musica.py o copie su archivo en la carpeta. Hay una subcarpeta por cada circunstancia del juego. Cuando llega esa circunstancia, el juego elige una pieza de la carpeta correspondiente y la reproduce.
 
 
 Las carpetas y cuándo suena cada una

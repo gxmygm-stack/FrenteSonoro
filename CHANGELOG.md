@@ -2,6 +2,14 @@
 
 Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue la idea de «Keep a Changelog» y las versiones siguen el versionado semántico. Las novedades para jugadores, en lenguaje sencillo, están en data/docs/novedades.html.
 
+## 1.4.2, 2026-12-10
+
+### Música
+
+- Toda la música del juego y de los mods (83 piezas) generada con Google Flow Music (Lyria) a partir de los prompts del proyecto, una pieza por prompt: las 14 situaciones de serie (con dos o tres piezas en menú, calma, tensión, intenso y aire), Vietnam (las 8 situaciones y una nueva, mar_vietnam, para las patrulleras), Corea, Primera Guerra Mundial y Ceniza (briefing, calma, tensión, intenso, sigilo, aire, victoria y derrota, y mar en Ceniza) y las 29 piezas de los mods de la Segunda Guerra Mundial. Sustituye a las piezas sintéticas, que se apartan sin borrarse (herramientas/musica/retirada, fuera del repositorio; se recrean con generar_musica.py).
+- Herramienta herramientas/importar_musica.py: recorta el silencio, iguala el volumen al de cada situación, cose el bucle con un fundido de igual potencia y guarda en OGG; con --sustituir aparta las piezas sintéticas de la carpeta.
+- adjuntos/musica/PROMPTS_MUSICA: 77 pistas (antes 34), con las situaciones que faltaban en las épocas de los mods (tensión, sigilo, aire, mar y derrota) y un prompt para cada pieza de los mods de la Segunda Guerra Mundial.
+
 ## 1.4.1, 2026-12-10
 
 ### Arreglos

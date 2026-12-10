@@ -85,3 +85,7 @@ Cómo está hecho:
 - datos\glosario.json: «terminos», cada uno con su «id» y sus textos en español («termino», «definicion», «ejemplo») y en inglés («term», «definition», «example»).
 - datos\eventos.json: «eventos», con «id», «nombre» en los dos idiomas, «fecha» (mes y día) y «multiplicador»; sin «mapa», porque no hay una batalla que destacar.
 Todo se escribe ya en los dos idiomas, así que no hace falta añadir nada a idiomas\en\textos.json. No hay sonidos ni frases de voz nuevas: el reto usa los sonidos que el mod ya traía.
+
+MÚSICA DESDE LA 1.4.2
+
+Las pistas de música que suenan ahora en este mod (archivos terminados en _flow) están generadas con Google Flow Music a partir de los prompts del proyecto (adjuntos\musica\PROMPTS_MUSICA.md) y preparadas con herramientas\importar_musica.py. Se distribuyen con la licencia de los contenidos del proyecto, CC BY-NC-SA 4.0 (sin uso comercial). Las partituras de musica\partituras siguen aquí como ejemplo de cómo se escribe la música de un mod y para recrear las versiones sintéticas con herramientas\generar_musica.py.

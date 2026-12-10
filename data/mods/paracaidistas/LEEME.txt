@@ -384,3 +384,7 @@ que se dicen igual en inglés (por ejemplo Galatas, Ranville o Hamminkeln) no ne
 
 Este mod no añade sonidos ni frases de voz nuevas en la 1.4.0: usa claves que ya existían, suyas (motor_ju52, motor_c47, planeador_aterrizaje) y de
 serie (paracaidas_abrir, sirena_stuka, motor_caza, artilleria_salida).
+
+MÚSICA DESDE LA 1.4.2
+
+Las pistas de música que suenan ahora en este mod (archivos terminados en _flow) están generadas con Google Flow Music a partir de los prompts del proyecto (adjuntos\musica\PROMPTS_MUSICA.md) y preparadas con herramientas\importar_musica.py. Se distribuyen con la licencia de los contenidos del proyecto, CC BY-NC-SA 4.0 (sin uso comercial). Las partituras de musica\partituras siguen aquí como ejemplo de cómo se escribe la música de un mod y para recrear las versiones sintéticas con herramientas\generar_musica.py.

@@ -325,3 +325,7 @@ que se dicen igual en inglés (por ejemplo Mabatang, Balanga o Tacloban) no nece
 
 Este mod no añade sonidos ni frases de voz nuevas en la 1.4.0: usa claves que ya existían, suyas (motor_p40, clamor_guerrilla) y de
 serie (motor_camion, radio_estatica, clamor_eeuu, motor_bombardero, motor_caza, artilleria_salida).
+
+MÚSICA DESDE LA 1.4.2
+
+Las pistas de música que suenan ahora en este mod (archivos terminados en _flow) están generadas con Google Flow Music a partir de los prompts del proyecto (adjuntos\musica\PROMPTS_MUSICA.md) y preparadas con herramientas\importar_musica.py. Se distribuyen con la licencia de los contenidos del proyecto, CC BY-NC-SA 4.0 (sin uso comercial). Las partituras de musica\partituras siguen aquí como ejemplo de cómo se escribe la música de un mod y para recrear las versiones sintéticas con herramientas\generar_musica.py.

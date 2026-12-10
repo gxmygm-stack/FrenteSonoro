@@ -4,7 +4,7 @@
 
 Infantry, armour, aircraft, helicopters and ships share the same battlefield in the Second World War and the Vietnam War. Everything is played by ear: binaural sound, speech through your screen reader, braille display support and orientation aids for every mechanic.
 
-- **Version:** 1.4.1
+- **Version:** 1.4.2
 - **Platform:** Windows 10 and 11, 64-bit, portable (no installation)
 - **Languages:** Spanish and English (interface, recorded voices and main documentation)
 - **Author:** Héctor J. Benítez Corredera
@@ -96,7 +96,7 @@ The interface is in Spanish by default; choose English in Options, General, Lang
 - Sound physics: sound travels at 343 m/s (a passing bullet is heard before the distant shot), occlusion, propagation through doors, breaches and corners, reverb by landscape, and distant gunfire and explosions.
 - A priority mix: critical sounds (grenades, passing bullets, damage) push the rest aside. A peak limiter and a voice cap keep it from turning into chaos.
 - Suppression you can feel: under heavy fire the sound dulls and you hear your breathing and heartbeat. It can be adjusted or turned off.
-- Original music for each situation and era, and more than 570 recorded voice lines in each language: radio, orders, battle cries, headquarters and campaign narration.
+- Original orchestral music for each situation and era, mods included: 83 pieces generated with Google Flow Music from the project's own prompts, and more than 570 recorded voice lines in each language: radio, orders, battle cries, headquarters and campaign narration.
 
 ### Orientation without sight
 
@@ -391,7 +391,7 @@ These documents are written in Spanish.
 - Design, programming and direction: Héctor J. Benítez Corredera.
 - Real recordings: Freesound, under CC0 or public domain. The author and source of each file are in each pack's `CREDITOS.md`.
 - Synthetic fallback sounds: physical modelling with the Extended Sound Generator, by the same author (MIT).
-- Default music: procedurally composed with the project's own tool.
+- Default music: generated with Google Flow Music (Lyria models) from the project's own prompts and prepared with `herramientas/importar_musica.py`. The earlier procedurally composed versions can be recreated with `herramientas/generar_musica.py`.
 - Voices: Gradium's Phonon 40m multilingual model (CC BY-NC 4.0, non-commercial use).
 - Measured HRTFs: SADIE II database, University of York (Apache 2.0).
 - 3D audio: OpenAL Soft. Window and input: pygame-ce and SDL. Editor: wxPython.

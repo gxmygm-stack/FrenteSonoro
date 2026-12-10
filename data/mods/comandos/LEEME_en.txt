@@ -231,3 +231,7 @@ How it is made:
 18. Ranks, events and glossary: datos\progresion.json, datos\eventos.json and datos\glosario.json. They are added to the standard ones.
 
 The new Spanish texts are translated in idiomas\en\textos.json; the glossary and the events are already written in both languages. This mod adds no new sounds or voice lines: it uses its own and the standard ones.
+
+MUSIC SINCE 1.4.2
+
+The music tracks that now play in this mod (files ending in _flow) were generated with Google Flow Music from the project's prompts (adjuntos\musica\PROMPTS_MUSICA.md) and prepared with herramientas\importar_musica.py. They are distributed under the licence of the project's content, CC BY-NC-SA 4.0 (no commercial use). The scores in musica\partituras remain as an example of how a mod's music is written and to recreate the synthetic versions with herramientas\generar_musica.py.
