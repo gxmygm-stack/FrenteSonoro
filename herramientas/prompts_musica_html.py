@@ -38,6 +38,10 @@ EPOCAS = {	# sufijo de carpeta: (nombre de la época, título del grupo en el í
 	"ceniza": ("Archipiélago de Ceniza", "Archipiélago de Ceniza (mod de ejemplo, mundo de ficción)"),
 }
 GRUPO_SERIE = "Pistas de serie (todas las épocas)"
+GRUPO_MODS = "Piezas de los mods de la Segunda Guerra Mundial (se suman a las de serie)"
+MODS_SGM = {"comandos": "Operaciones especiales", "filipinas": "Las islas de la promesa", "guerra_de_invierno": "Guerra de Invierno",
+			"paracaidistas": "Alas y seda", "resistencia": "Resistencia", "sonido_de_epoca": "Sonido de época",
+			"ultima_trinchera": "La última trinchera"}
 
 # subtítulo del Markdown: (idioma del texto, cómo se nombra el prompt en el botón y en el aviso)
 TIPOS_PROMPT = {
@@ -119,7 +123,12 @@ document.querySelectorAll('button[data-prompt]').forEach(function (boton) {
 
 
 def nombre_legible(clave: str) -> tuple[str, str]:
-	"""(«Combate intenso (guerra de Vietnam)», grupo del índice) a partir del nombre de carpeta."""
+	"""(«Combate intenso (guerra de Vietnam)», grupo del índice) a partir del nombre de carpeta, o de
+	«<mod>/<situación>/<partitura>» para las piezas de los mods de la Segunda Guerra Mundial."""
+	if "/" in clave:
+		mod, circ, pieza = (clave.split("/") + ["", ""])[:3]
+		circ = circ.removesuffix("_segunda_guerra")
+		return f"{MODS_SGM.get(mod, mod)}: {NOMBRES.get(circ, pieza)} ({pieza})", GRUPO_MODS
 	for sufijo, (epoca, grupo) in EPOCAS.items():
 		if clave.endswith("_" + sufijo):
 			base = clave[: -len(sufijo) - 1]
