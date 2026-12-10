@@ -1,0 +1,93 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "ac_altos_de_grisal",
+ "orden": 303,
+ "nombre": "Los Altos de Grisal",
+ "descripcion": "Las montañas del interior de Isla Grande: un paso estrecho, un puente colgante y el funicular del azufre. Viento, piedra suelta y niebla que sube del mar.",
+ "guerra": "ceniza",
+ "historico": false,
+ "bioma": "campo",
+ "paisaje": "montana",
+ "tamano": 1200,
+ "semilla": 3104,
+ "relieve": 0.85,
+ "num_banderas": 5,
+ "num_pueblos": 1,
+ "vegetacion": 0.3,
+ "aviacion": true,
+ "armada": true,
+ "blindados": true,
+ "nombres_banderas": [
+  "El Refugio de los Pastores",
+  "El Paso del Azufre",
+  "El Puente Colgante",
+  "La Garganta de Grisal",
+  "La Estación del Funicular"
+ ],
+ "orden_banderas": true,
+ "nombres_pueblos": [
+  "Grisal"
+ ],
+ "equipos": {
+  "A": {
+   "nombre": "Liga de las Islas Libres",
+   "nacion": "liga_islas"
+  },
+  "B": {
+   "nombre": "Protectorado de Korvan",
+   "nacion": "korvan"
+  }
+ },
+ "aniversario": "1947-09-23",
+ "tipos_obra": [
+  "sacos",
+  "ac_barricada_redes",
+  "alambrada",
+  "nido"
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "lluvia",
+  "estados": {
+   "lluvia": 3,
+   "niebla": 2,
+   "viento": 2,
+   "lluvia_de_ceniza": 1
+  }
+ },
+ "zonas": [
+  {
+   "nombre": "El Refugio de los Pastores",
+   "descripcion": "Una cabaña de piedra seca donde los pastores pasaban las tormentas. Es la última posición de la Liga antes del paso."
+  },
+  {
+   "nombre": "El Paso del Azufre",
+   "descripcion": "Un camino estrecho entre paredes de roca por donde bajan las carretas de azufre. Un solo tirador puede cerrarlo."
+  },
+  {
+   "nombre": "El Puente Colgante",
+   "descripcion": "Un puente de cuerdas y tablas sobre el barranco. Cruje con cada paso y se balancea con el viento."
+  },
+  {
+   "nombre": "La Estación del Funicular",
+   "descripcion": "La caseta de las poleas que bajan el azufre a la costa. Su chirrido se oye desde todo el valle."
+  },
+  {
+   "nombre": "La cornisa del viento",
+   "x": 545,
+   "y": 675,
+   "radio": 35,
+   "ambiente": "montana",
+   "descripcion": "Una cornisa entre el puente y la garganta, sin un árbol. El viento sopla tan fuerte que cuesta oír al compañero de al lado."
+  }
+ ],
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "El Puente Colgante",
+   "nombre": "El nudo de la abuela Grisal",
+   "texto": "Cuentan que el primer puente lo ató una pastora del pueblo con un nudo que nadie ha sabido deshacer. Los de la Liga lo tocan antes de cruzar."
+  }
+ ]
+}

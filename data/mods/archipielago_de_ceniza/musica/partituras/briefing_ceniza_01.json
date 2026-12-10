@@ -1,0 +1,291 @@
+{
+ "circunstancia": "briefing_ceniza",
+ "nombre": "briefing_ceniza_01",
+ "descripcion": "Canción de faena en re dórico, a tres tiempos como el balanceo de una barca: arpa, chelos y el tema de la campana en el clarinete.",
+ "tempo": 84,
+ "tonica": 38,
+ "modo": "DORICO",
+ "compas": 3,
+ "pasos": [
+  [
+   "prog",
+   [
+    [
+     [
+      0,
+      "d"
+     ],
+     [
+      6,
+      "d"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      4,
+      "m"
+     ],
+     [
+      6,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ]
+    ]
+   ],
+   {
+    "compases_por": 2
+   }
+  ],
+  [
+   "prog",
+   [
+    [
+     [
+      3,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      6,
+      "d"
+     ],
+     [
+      4,
+      "sus4"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      6,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ]
+    ]
+   ],
+   {
+    "compases_por": 2
+   }
+  ],
+  [
+   "capa_ostinato",
+   [
+    0,
+    32
+   ],
+   {
+    "inst": "arpa",
+    "lo": 50,
+    "figura": [
+     0,
+     1,
+     2,
+     3,
+     2,
+     1
+    ],
+    "paso": 0.5,
+    "vel": [
+     0.32,
+     0.4
+    ]
+   }
+  ],
+  [
+   "capa_pad",
+   [
+    0,
+    32
+   ],
+   {
+    "lo": 47,
+    "hi": 62,
+    "n": 3,
+    "vel": 0.32,
+    "ataque": 1.2,
+    "rel": 1.2
+   }
+  ],
+  [
+   "capa_bajo",
+   [
+    0,
+    32
+   ],
+   {
+    "lo": 26,
+    "patron": "vals3",
+    "vel": 0.42,
+    "ataque": 0.05,
+    "rel": 0.4
+   }
+  ],
+  [
+   "nota",
+   [
+    "maderas",
+    12,
+    1.5,
+    62,
+    0.5
+   ]
+  ],
+  [
+   "nota",
+   [
+    "maderas",
+    13.5,
+    0.5,
+    64,
+    0.45
+   ]
+  ],
+  [
+   "nota",
+   [
+    "maderas",
+    14,
+    1,
+    65,
+    0.5
+   ]
+  ],
+  [
+   "nota",
+   [
+    "maderas",
+    15,
+    2,
+    69,
+    0.55
+   ]
+  ],
+  [
+   "nota",
+   [
+    "maderas",
+    17,
+    1,
+    67,
+    0.45
+   ]
+  ],
+  [
+   "nota",
+   [
+    "maderas",
+    18,
+    3,
+    65,
+    0.5
+   ]
+  ],
+  [
+   "nota",
+   [
+    "maderas",
+    21,
+    1.5,
+    64,
+    0.45
+   ]
+  ],
+  [
+   "nota",
+   [
+    "maderas",
+    22.5,
+    0.5,
+    62,
+    0.4
+   ]
+  ],
+  [
+   "nota",
+   [
+    "maderas",
+    23,
+    1,
+    60,
+    0.45
+   ]
+  ],
+  [
+   "nota",
+   [
+    "maderas",
+    24,
+    3,
+    62,
+    0.5
+   ]
+  ],
+  [
+   "capa_melodia",
+   [
+    16,
+    32
+   ],
+   {
+    "inst": "chelos",
+    "lo": 50,
+    "hi": 64,
+    "vel": 0.42,
+    "estilo": "lento3",
+    "silencio": 0.15
+   }
+  ],
+  [
+   "capa_timbal",
+   [
+    16,
+    32
+   ],
+   {
+    "patron": "uno",
+    "vel": 0.3
+   }
+  ],
+  [
+   "redoble",
+   [
+    90,
+    6,
+    0.05,
+    0.3
+   ],
+   {
+    "inst": "caja_lejana"
+   }
+  ]
+ ],
+ "ajustes": {
+  "sonoridad": -20,
+  "lp_max": 4500,
+  "reverb": 0.38
+ }
+}

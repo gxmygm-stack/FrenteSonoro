@@ -1,0 +1,11 @@
+{
+ "id": "guerra_de_corea",
+ "nombre": "Guerra de Corea (1950-1953)",
+ "autor": "Frente Sonoro (mod de ejemplo)",
+ "version": "1.1",
+ "descripcion": "La Guerra de Corea: una época nueva con cuatro ejércitos, 6 mapas históricos, una campaña de 7 misiones que alterna los bandos, 2 misiones sueltas, sonidos y música propios.",
+ "licencia": "CC BY 4.0. Sonidos y música generados con las herramientas del proyecto (Generador de Sonidos Extendidos y generar_musica.py), con la misma licencia.",
+ "activo_por_defecto": true,
+ "requiere_version": "1.4.0",
+ "musica": "sumar"
+}

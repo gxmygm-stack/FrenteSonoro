@@ -1,0 +1,58 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_tobruk",
+ "orden": 115,
+ "nombre": "Tobruk",
+ "descripcion": "1941. Las «ratas de Tobruk» aguantan meses de asedio en el desierto libio.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "desierto",
+ "paisaje": "",
+ "tamano": 1400,
+ "semilla": 5879,
+ "relieve": 0.3,
+ "num_banderas": 5,
+ "num_pueblos": 2,
+ "vegetacion": 0.2,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "El puerto",
+  "El perímetro R33",
+  "La cota de Ras el Madauar",
+  "El Adem",
+  "Bir el Gubi"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Alemania",
+   "nacion": "alemania",
+   "vehiculos": {
+    "tanque": "panzer_iii"
+   }
+  },
+  "B": {
+   "nombre": "Reino Unido",
+   "nacion": "reino_unido",
+   "vehiculos": {
+    "tanque": "matilda_ii"
+   }
+  }
+ },
+ "nombres_pueblos": [
+  "Tobruk",
+  "El Adem"
+ ],
+ "aniversario": "1941-04-10",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "El perímetro R33",
+   "nombre": "Un puesto del perímetro",
+   "texto": "Los defensores, llamados «las ratas de Tobruk», resistieron aquí meses de asedio."
+  }
+ ]
+}

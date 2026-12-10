@@ -1,0 +1,135 @@
+{
+ "_info": "Las siete clases. armas: lo que lleva en las ranuras 1 a 5, en orden (armas genéricas: cada nación las cambia por las suyas, ver naciones.json). principales: otras armas que se pueden elegir para la ranura 1. vida y velocidad son de la persona.",
+ "asalto": {
+  "nombre": "Asalto",
+  "descripcion": "Fusil ametrallador para el combate a media distancia, pistola y cuatro granadas. La clase más dura en el cuerpo a cuerpo.",
+  "armas": [
+   "ametralladora",
+   "pistola",
+   "granada",
+   "cuchillo"
+  ],
+  "granadas": 4,
+  "vida": 100,
+  "velocidad": 1.0,
+  "principales": [
+   "ametralladora",
+   "subfusil",
+   "carabina",
+   "escopeta",
+   "lanzagranadas"
+  ]
+ },
+ "reconocimiento": {
+  "nombre": "Reconocimiento",
+  "descripcion": "Fusil de precisión para lejos, pistola y prismáticos para marcar enemigos a todo tu equipo.",
+  "armas": [
+   "precision",
+   "pistola",
+   "prismaticos",
+   "granada",
+   "cuchillo"
+  ],
+  "granadas": 1,
+  "vida": 100,
+  "velocidad": 1.0,
+  "principales": [
+   "precision",
+   "fusil"
+  ]
+ },
+ "medico": {
+  "nombre": "Médico",
+  "descripcion": "Subfusil, pistola y botiquín: cura a los compañeros heridos y a sí mismo, y reparte munición.",
+  "armas": [
+   "subfusil",
+   "pistola",
+   "botiquin",
+   "abastecimiento",
+   "granada"
+  ],
+  "granadas": 2,
+  "vida": 100,
+  "velocidad": 1.0,
+  "principales": [
+   "subfusil",
+   "carabina",
+   "fusil"
+  ],
+  "nota": "El médico lleva el cuchillo con la tecla de cuchillada rápida, aunque no tenga ranura."
+ },
+ "ingeniero": {
+  "nombre": "Ingeniero",
+  "descripcion": "Fusil, llave para reparar vehículos y emplazamientos, minas antitanque y cargas explosivas. Puede llevar lanzallamas si su ejército lo tiene.",
+  "armas": [
+   "fusil",
+   "reparacion",
+   "mina",
+   "explosivo",
+   "granada"
+  ],
+  "granadas": 1,
+  "vida": 100,
+  "velocidad": 1.0,
+  "principales": [
+   "fusil",
+   "carabina",
+   "subfusil",
+   "escopeta",
+   "lanzallamas"
+  ]
+ },
+ "antitanque": {
+  "nombre": "Antitanque",
+  "descripcion": "Lanzacohetes contra blindados, barcos y emplazamientos, y una pistola para defenderse.",
+  "armas": [
+   "antitanque",
+   "pistola",
+   "granada",
+   "cuchillo"
+  ],
+  "granadas": 2,
+  "vida": 100,
+  "velocidad": 0.95,
+  "principales": [
+   "antitanque"
+  ]
+ },
+ "apoyo": {
+  "nombre": "Apoyo",
+  "descripcion": "Ametralladora de cinta y mortero ligero: fuego de supresión para fijar al enemigo y proyectiles que caen por detrás de muros y setos. Lenta, y la ametralladora solo es precisa agachado o tumbado.",
+  "armas": [
+   "ametralladora_apoyo",
+   "pistola",
+   "mortero",
+   "granada",
+   "cuchillo"
+  ],
+  "granadas": 2,
+  "vida": 100,
+  "velocidad": 0.9,
+  "principales": [
+   "ametralladora_apoyo",
+   "ametralladora"
+  ]
+ },
+ "comando": {
+  "nombre": "Comando",
+  "descripcion": "Especialista en sigilo e infiltración: subfusil, pistola con silenciador, cuchillo para eliminar en silencio por la espalda y cargas explosivas para sabotear.",
+  "armas": [
+   "subfusil",
+   "pistola_silenciada",
+   "cuchillo",
+   "explosivo",
+   "granada"
+  ],
+  "granadas": 1,
+  "vida": 100,
+  "velocidad": 1.05,
+  "principales": [
+   "subfusil",
+   "carabina"
+  ],
+  "sigilo": true
+ }
+}

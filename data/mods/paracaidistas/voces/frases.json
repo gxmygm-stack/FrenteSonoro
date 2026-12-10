@@ -1,0 +1,60 @@
+{
+ "_info": "Frases nuevas del mod «Alas y seda». Las grabaciones irán en voces/<idioma>/<voz>/<clave>.ogg; la narración de la campaña, en voces/<idioma>/narrador/.",
+ "frases": {
+  "paracaidistas_luz_roja": {
+   "grupo": "orden",
+   "es": "¡Luz roja! ¡En pie y enganchad!",
+   "en": "Red light! Stand up and hook up!"
+  },
+  "paracaidistas_revisad_equipo": {
+   "grupo": "orden",
+   "es": "¡Revisad el equipo! ¡Comprobad al de delante!",
+   "en": "Check equipment! Check the man in front!"
+  },
+  "paracaidistas_luz_verde": {
+   "grupo": "grito",
+   "es": "¡Luz verde! ¡Fuera, fuera, fuera!",
+   "en": "Green light! Go, go, go!"
+  },
+  "paracaidistas_contenedor": {
+   "grupo": "radio",
+   "es": "¡Contenedor a la vista! Tiene las armas pesadas.",
+   "en": "Container spotted! It's got the heavy weapons."
+  },
+  "paracaidistas_reunion": {
+   "grupo": "orden",
+   "es": "¡A mí, por aquí! Reuníos conmigo en el seto.",
+   "en": "On me, over here! Rally on me at the hedge."
+  },
+  "paracaidistas_grillo_pregunta": {
+   "grupo": "radio",
+   "es": "Un clic. Si eres de los nuestros, contesta con dos.",
+   "en": "One click. If you're one of ours, answer with two."
+  },
+  "paracaidistas_santo_y_sena": {
+   "grupo": "radio",
+   "es": "Santo y seña: «relámpago». Respuesta: «trueno».",
+   "en": "Challenge: “Flash.” Reply: “Thunder.”"
+  },
+  "paracaidistas_planeador_suelto": {
+   "grupo": "radio",
+   "es": "¡Planeador suelto! Agarraos fuerte, vamos a tomar tierra.",
+   "en": "Glider released! Hold on tight, we're going in."
+  },
+  "paracaidistas_ham_jam": {
+   "grupo": "radio",
+   "es": "Ham y Jam. Repito: Ham y Jam. Los dos puentes son nuestros.",
+   "en": "Ham and Jam. I say again: Ham and Jam. Both bridges are ours."
+  },
+  "paracaidistas_dispersos": {
+   "grupo": "mando",
+   "es": "Atención: el salto ha salido disperso. Reuníos en grupos y avanzad hacia el objetivo.",
+   "en": "Attention: the drop is scattered. Form up in groups and push on to the objective."
+  },
+  "paracaidistas_aguantad": {
+   "grupo": "mando",
+   "es": "Aguantad hasta que llegue la columna de tierra. No se cede un metro.",
+   "en": "Hold until the ground column arrives. Not one yard back."
+  }
+ }
+}

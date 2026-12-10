@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Generadores de mapas y misiones de Frente Sonoro</title>
+<style>body{font-family:Segoe UI,Arial,sans-serif;font-size:1.1em;line-height:1.5;max-width:50em;margin:1em auto;padding:0 1em}kbd{font-family:inherit;font-weight:bold}code{font-family:Consolas,monospace}</style>
+</head>
+<body>
+<h1>Generadores de mapas y misiones de Frente Sonoro</h1>
+<p>Con los generadores creas mapas y misiones nuevos sin dibujar nada: eliges unos pocos ajustes y el juego construye el resto, siempre igual para los mismos ajustes. Todo se hace con menús hablados y se puede oír y recorrer antes de guardarlo. Volver al <a href="manual.html">manual</a>.</p>
+
+<h2 id="mapas">Generador de mapas</h2>
+<p>Menú principal, Crear, «Generador de mapas». Cada ajuste se cambia con <kbd>Flecha izquierda</kbd> y <kbd>Flecha derecha</kbd>; los textos se escriben con <kbd>Intro</kbd>. <kbd>F1</kbd> explica cada opción.</p>
+<h3>Ajustes</h3>
+<ul>
+<li><strong>Nombre</strong> y <strong>Descripción</strong>: se escriben. El nombre es obligatorio.</li>
+<li><strong>Bioma</strong>: campo y pueblos (valles y un río con vado y puente), desierto (dunas y un oasis), costa con desembarco (los Aliados atacan desde un portaaviones), islas (solo se llega por mar y aire) o ciudad portuaria (muelles y bahía). Al elegir costa, islas o puerto se activa la armada.</li>
+<li><strong>Paisaje</strong>: el del bioma, nieve, ciudad en ruinas, selva, isla volcánica, bocage (campos con setos altos), estepa llana, montaña o trópico. Cambia la vegetación, el suelo, los pasos, el ambiente y el eco.</li>
+<li><strong>Ejército del primer bando</strong> y <strong>Ejército del segundo bando</strong>: armas y vehículos genéricos, o los de un ejército real de cualquier guerra, también los de los mods. <kbd>F1</kbd> describe el ejército. El primer bando es el que ataca.</li>
+<li><strong>Helipuertos</strong>: sí o no. Pone helicópteros en las bases, para los ejércitos que los tienen (Vietnam y, con su mod, Corea).</li>
+<li><strong>Tamaño</strong>: de 600 a 4.000 metros de lado. En Partida rápida cualquier mapa se puede agrandar al doble o al triple, hasta 4.000. Los mapas de costa e islas miden como mínimo 1.000 metros, aunque elijas menos: el portaaviones y las lanchas necesitan mar abierto.</li>
+<li><strong>Relieve</strong>: de 0 a 100 por ciento, cuánto suben y bajan las colinas.</li>
+<li><strong>Banderas</strong>: de 1 a 10. Con tres o más, la más cercana a cada base empieza siendo de ese equipo (en los mapas de desembarco, el Eje empieza con la mitad).</li>
+<li><strong>Pueblos</strong>: de 0 a 6, con casas, graneros, iglesia, almacenes y otros edificios de varias plantas.</li>
+<li><strong>Vegetación</strong>: de 0 a 100 por ciento de árboles y matorral.</li>
+<li><strong>Aviación</strong>: pistas, cazas y bombarderos.</li>
+<li><strong>Blindados</strong>: jeeps, transportes y tanques.</li>
+<li><strong>Armada</strong>: lanchas y destructores donde haya agua.</li>
+<li><strong>Semilla</strong>: un número. Con la misma semilla y los mismos ajustes sale siempre el mismo mapa. «Otra semilla al azar» cambia el número.</li>
+</ul>
+<h3>Probar y guardar</h3>
+<ul>
+<li><strong>Generar y describir</strong>: construye el mapa y lo describe línea a línea: tamaño, bioma, dónde están las bases, cada bandera (de quién es, dónde está, su cuadrícula y su altura), los pueblos y cuántos edificios tienen, las pistas, cuánto del mapa es agua, los vehículos y cuántos obstáculos hay. Si algún ajuste no vale, dice qué corregir.</li>
+<li><strong>Explorar el mapa</strong>: abre el explorador desde el centro del mapa. Con las flechas recorres el mapa de 25 en 25 metros (con <kbd>Mayúsculas</kbd>, de 100 en 100; con <kbd>Control</kbd>, de 5 en 5), <kbd>P</kbd> lista los lugares y <kbd>Escape</kbd> vuelve. Ver <a href="teclas.html#explorador">las teclas del explorador</a>.</li>
+<li><strong>Guardar el mapa</strong>: lo guarda en <code>data\mapas_usuario</code>. Desde ese momento aparece, con «(tuyo)», en Partida rápida y en el generador de misiones.</li>
+<li><strong>Guardar y jugar una partida rápida</strong>: lo guarda y empieza una conquista en él.</li>
+<li><strong>Abrir uno de tus mapas para cambiarlo</strong>: lista tus mapas para abrir uno o borrarlo (pide confirmación).</li>
+</ul>
+<p>Generar un mapa grande tarda unos segundos; el juego dice «Generando...» mientras tanto.</p>
+
+<h2 id="misiones">Generador de misiones</h2>
+<p>Menú principal, Crear, «Generador de misiones». Crea una misión con objetivos en orden a partir de una plantilla, en cualquier mapa, de serie o tuyo.</p>
+<h3>Ajustes</h3>
+<ul>
+<li><strong>Mapa</strong>.</li>
+<li><strong>Plantilla</strong> (<kbd>F1</kbd> la describe):
+<ul>
+<li>Asalto: tomar una a una las banderas enemigas y aguantar la última.</li>
+<li>Defensa: resistir en tus posiciones, proteger un depósito y abatir enemigos.</li>
+<li>Sabotaje: infiltrarse, volar un depósito enemigo y volver a la base.</li>
+<li>Infiltración: llegar lejos tras las líneas enemigas, destruir un radar y aguantar con vida.</li>
+<li>Cazacarros: destruir blindados enemigos y tomar su bandera.</li>
+<li>Desembarco: llegar a la playa desde el mar, tomar la costa y silenciar una batería.</li>
+<li>Supervivencia: aguantar oleadas y abatir a muchos enemigos.</li>
+<li>Infiltración silenciosa: de noche y sin ser visto, entrar tras las líneas, eliminar a un oficial con el cuchillo y llevarse sus documentos.</li>
+<li>Rescate: colarse en territorio enemigo, liberar a un prisionero y traerlo de vuelta con vida.</li>
+<li>Golpe de mano: un comando que vuela un objetivo con cargas explosivas y elimina al oficial al mando.</li>
+<li>Francotirador: subir a un campanario o una torre y, desde lo alto, frenar al enemigo que avanza.</li>
+<li>Caza de francotiradores: encontrar por el sonido a los tiradores enemigos escondidos en lo alto y neutralizarlos.</li>
+<li>Ángel guardián: desde una posición alta, cubrir a tus compañeros mientras toman y aguantan una bandera.</li>
+<li>Duelo de tiradores: tú solo, de noche o con niebla, contra un as enemigo y sus observadores.</li>
+<li>Emboscada: de noche o bajo la lluvia, esperar al enemigo en un sendero, abrir fuego por sorpresa y aguantar su reacción. Objetivos: llegar a un punto del camino, abatir enemigos (6, 10 o 14 según la dificultad) y aguantar 90 segundos.</li>
+<li>Asalto en helicóptero: llegar en helicóptero a una zona de aterrizaje junto a una bandera enemiga, tomarla y defenderla dos minutos. El mapa lleva helipuertos en las bases.</li>
+<li>Evacuación: defender tres minutos una zona de aterrizaje propia rodeada y abatir a ocho enemigos hasta que llegue la evacuación. El mapa lleva helipuertos.</li>
+<li>Limpieza de túneles: volar la entrada principal de un túnel y un depósito subterráneo en territorio enemigo, y aguantar un minuto para salir con vida.</li>
+<li>Mixta al azar: una plantilla al azar con un objetivo extra.</li>
+<li>Infiltración silenciosa, rescate, golpe de mano y duelo son misiones de sigilo: de noche o al atardecer, con guardias y alarma (si salta, llegan refuerzos), y recomiendan la clase comando. Las de tirador (francotirador, caza de francotiradores, ángel guardián y duelo) recomiendan reconocimiento y eligen la hora y el tiempo con la semilla. La emboscada es de noche o al atardecer y recomienda la clase apoyo; la limpieza de túneles recomienda el ingeniero. Las demás son de día y con cielo despejado.</li>
+</ul></li>
+<li><strong>Tu equipo</strong>: Aliados o Eje.</li>
+<li><strong>Dificultad</strong>: fácil (recluta), normal (regular), difícil (veterano), élite o personalizado. Elige el nivel del enemigo. Además, en fácil tu equipo tiene más tickets y el enemigo menos soldados; en difícil, al revés.</li>
+<li><strong>Soldados por equipo</strong>: de 4 a 20.</li>
+<li><strong>Tickets</strong>: de 50 a 300.</li>
+<li><strong>Nombre</strong>: vacío para uno automático, como «Operación Martillo de Acero».</li>
+<li><strong>Semilla</strong>: <kbd>Intro</kbd> la cambia al azar para otra variante de la misma plantilla.</li>
+</ul>
+<h3>Generar, cambiar, jugar y guardar</h3>
+<ul>
+<li><strong>Generar y oír el briefing</strong>: crea la misión y abre el briefing para leerlo línea a línea. Después aparecen las demás opciones.</li>
+<li><strong>Editar los objetivos</strong>: lista los objetivos en orden. <kbd>Intro</kbd> sobre uno permite cambiar su bandera, sus segundos, su cantidad o su lugar según el tipo, subirlo, bajarlo o quitarlo (siempre queda al menos uno). «Añadir un objetivo» lo pone al final. El briefing se rehace solo.</li>
+<li><strong>Jugar</strong>: la juegas sin guardarla.</li>
+<li><strong>Guardar</strong>: la guarda en <code>data\misiones_usuario</code>. Aparece en el menú Misiones con «Tuya:» delante, y desde allí también se puede borrar.</li>
+</ul>
+<h3>Tipos de objetivo</h3>
+<ul>
+<li><strong>Capturar una bandera</strong>: se cumple cuando la bandera es de tu equipo.</li>
+<li><strong>Defender una bandera</strong> durante unos segundos: el tiempo vuelve a empezar si la pierdes.</li>
+<li><strong>Destruir un depósito</strong> (o un radar, una batería costera, un puente, un puesto de mando) junto a una bandera.</li>
+<li><strong>Abatir enemigos</strong>: tu equipo debe abatir una cantidad.</li>
+<li><strong>Llegar a un lugar</strong>: una zona del mapa o una bandera.</li>
+<li><strong>Aguantar un tiempo</strong>.</li>
+<li><strong>Proteger un depósito propio</strong> durante unos segundos: si lo destruyen, la misión fracasa.</li>
+<li><strong>Destruir vehículos enemigos</strong>: una cantidad.</li>
+<li><strong>Llegar sin ser visto</strong> (sigilo): llegar a un lugar sin que salte la alarma.</li>
+<li><strong>Eliminar a un oficial</strong>: un enemigo concreto, mejor con el cuchillo por la espalda.</li>
+<li><strong>Rescatar a un prisionero</strong>: acercarse para liberarlo (entonces te sigue) y llevarlo al punto de extracción; si muere, la misión fracasa.</li>
+<li><strong>Recoger documentos</strong>: con <kbd>E</kbd> junto a ellos.</li>
+<li><strong>Puesto de tirador</strong>: subir a lo más alto de un campanario o edificio alto; la baliza lleva a su puerta.</li>
+<li><strong>Contener</strong>: desde el puesto, abatir a los enemigos que llegan en oleadas; si lo abandonas más de 45 segundos, fracasa.</li>
+<li><strong>Caza de francotiradores</strong>: neutralizar a los tiradores escondidos en plantas altas.</li>
+</ul>
+<p>En partida, la <kbd>K</kbd> dice el objetivo actual y dónde está, y la baliza (<kbd>B</kbd>) tiene como primer destino «Objetivo de la misión». Los objetivos que hay que destruir se pueden elegir con la ayuda de puntería (<kbd>Tabulador</kbd>).</p>
+
+<h2 id="editor">Los generadores en el editor</h2>
+<p>El editor de contenidos, FrenteSonoroEditor.exe (se abre también desde Crear, «Abrir el editor de contenidos»), usa los mismos generadores. Sus menús y atajos están en el <a href="editor.html">manual del editor</a>; en resumen:</p>
+<ul>
+<li>Nuevo, «Mapa» (<kbd>Control</kbd> + <kbd>Mayúsculas</kbd> + <kbd>M</kbd>): pide nombre, bioma y semilla y crea una ficha con todos los campos del generador, para ajustar cada uno. Se guarda en «Tus mapas».</li>
+<li>Nuevo, «Misión» (<kbd>Control</kbd> + <kbd>Mayúsculas</kbd> + <kbd>I</kbd>): pide mapa, plantilla, equipo, dificultad, nombre y semilla, y genera la misión con sus objetivos y su briefing. Se guarda en «Tus misiones».</li>
+<li>Herramientas, «Probar mapa» (<kbd>F5</kbd>): genera el mapa abierto (o el de la misión abierta) y describe lo que contiene: banderas, bases, pueblos, edificios, zonas, pistas, vehículos, agua y alturas.</li>
+<li>Herramientas, «Probar misión» (<kbd>Mayúsculas</kbd> + <kbd>F5</kbd>): describe la misión como la dirá el juego y avisa si el briefing ya no coincide con los objetivos.</li>
+<li>Herramientas, «Rehacer el briefing de la misión»: vuelve a escribir el briefing con los objetivos actuales.</li>
+<li>Herramientas, «Validar el archivo abierto» (<kbd>F7</kbd>): comprueba la ficha o la misión con las reglas del juego.</li>
+<li>Las banderas, los objetivos y los vehículos se añaden con plantillas, y todo cambio se puede deshacer con <kbd>Control</kbd> + <kbd>Z</kbd>.</li>
+</ul>
+<p>En el editor se pueden cambiar campos que los menús del juego no ofrecen, como la posición y el nombre de cada bandera, los nombres de las banderas y de los pueblos, la posición de las bases o la lista exacta de vehículos. Todo el detalle está en el <a href="editor.html">manual del editor</a>.</p>
+
+<h2 id="archivos">Los archivos</h2>
+<ul>
+<li>Mapas de serie: <code>data\mapas</code>. Tus mapas: <code>data\mapas_usuario</code>.</li>
+<li>Misiones de serie: <code>data\misiones</code>. Tus misiones: <code>data\misiones_usuario</code>.</li>
+<li>Son archivos .json en el código fuente y .fsd protegidos en el juego compilado (el juego lee los dos). Un mapa es una ficha corta (bioma, tamaño, semilla, relieve y poco más) y el juego construye el mapa 3D a partir de ella, igual en tu equipo, en el servidor y en el de los demás jugadores. Una misión guarda dentro la ficha de su mapa, así que se puede compartir sola.</li>
+<li>Para compartir un mapa o una misión, copia su archivo en la misma carpeta del otro jugador.</li>
+</ul>
+<p>Volver al <a href="manual.html">manual</a>.</p>
+</body>
+</html>

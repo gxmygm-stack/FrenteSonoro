@@ -1,0 +1,27 @@
+{
+ "_info": "Rangos de los ejércitos del mod (1.4.0), del más bajo al más alto. Los del Ejército Rojo son los de 1939, antes de la reforma de 1940 (todavía sin yefreytor ni sargentos con ese nombre).",
+ "rangos": {
+  "finlandia": [
+   "Sotamies",
+   "Korpraali",
+   "Alikersantti",
+   "Kersantti",
+   "Ylikersantti",
+   "Vääpeli",
+   "Vänrikki",
+   "Luutnantti",
+   "Kapteeni"
+  ],
+  "urss_1939": [
+   "Krasnoarmeyets",
+   "Otdelyonny komandir",
+   "Pomkomvzvoda",
+   "Starshina",
+   "Mladshiy leytenant",
+   "Leytenant",
+   "Starshiy leytenant",
+   "Kapitan",
+   "Mayor"
+  ]
+ }
+}

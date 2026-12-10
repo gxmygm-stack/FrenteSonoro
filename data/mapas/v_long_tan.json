@@ -1,0 +1,61 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "v_long_tan",
+ "orden": 136,
+ "nombre": "Long Tan",
+ "descripcion": "18 de agosto de 1966. Una compañía australiana y neozelandesa rodeada en una plantación de caucho bajo un monzón.",
+ "guerra": "vietnam",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "selva",
+ "tamano": 1000,
+ "semilla": 7754,
+ "relieve": 0.2,
+ "num_banderas": 5,
+ "num_pueblos": 1,
+ "vegetacion": 0.9,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "La base de Nui Dat",
+  "La linde de la plantación",
+  "Las tres chozas",
+  "El claro",
+  "La plantación de caucho de Long Tan"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Viet Cong",
+   "nacion": "viet_cong"
+  },
+  "B": {
+   "nombre": "Australia y Nueva Zelanda",
+   "nacion": "australia_vietnam"
+  }
+ },
+ "nombres_pueblos": [
+  "Long Tan"
+ ],
+ "helicopteros": true,
+ "aniversario": "1966-08-18",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "La plantación de caucho de Long Tan",
+   "nombre": "La cruz de Long Tan",
+   "texto": "Una compañía australiana resistió bajo la lluvia monzónica a una fuerza muy superior."
+  }
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "lluvia",
+  "estados": {
+   "lluvia": 3,
+   "tormenta": 3,
+   "despejado": 1
+  }
+ }
+}

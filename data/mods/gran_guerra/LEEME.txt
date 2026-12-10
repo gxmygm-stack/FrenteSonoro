@@ -1,0 +1,144 @@
+LA GRAN GUERRA (1914-1918)
+Mod de ejemplo de Frente Sonoro. Versión 1.1. Autor: Frente Sonoro (mod de ejemplo). Necesita la versión 1.4.0 del juego o posterior. Licencia: CC BY 4.0 para los textos, los datos, los sonidos y la música, que ha generado el propio proyecto; las voces que se generen con el modelo Phonon tendrán licencia CC BY-NC 4.0 (uso no comercial).
+
+Este mod añade al juego una época nueva, la Primera Guerra Mundial, con cuatro ejércitos, cinco mapas de trincheras y barro, una campaña, dos misiones sueltas, sonidos, música, frases de voz y la traducción al inglés. Es también un ejemplo completo para aprender a hacer un mod: la segunda parte de este texto explica, archivo por archivo y orden por orden, cómo está hecho.
+
+
+PRIMERA PARTE: QUÉ TRAE
+
+Una época nueva, «primera_guerra», que el juego muestra como «Primera Guerra Mundial» en la partida rápida, en las batallas históricas y en el menú de campañas. No hay helicópteros, reactores, barcos ni jeeps: los aviones son biplanos lentos y muy ágiles, y los carros son pocos, lentos y torpes en el barro.
+
+Cuatro ejércitos:
+
+Francia, el Ejército francés. Armas: fusil Lebel modelo 1886/93 (ocho balas en el tubo, se recarga cartucho a cartucho) y fusil Berthier modelo 1907/15 M16; mosquetón Berthier en los huecos de carabina y subfusil; fusil ametrallador Chauchat; ametralladora Hotchkiss modelo 1914; Lebel con visor APX de tirador; pistola Ruby (fabricada en Éibar) y revólver modelo 1892; cuchillo de trinchera «Le Vengeur»; granada F1 francesa; granada de fusil Viven-Bessières en el hueco del antitanque; mortero de trinchera de 58 milímetros, el «crapouillot»; lanzallamas Schilt; y el periscopio de trinchera con campana de alarma, en lugar de los prismáticos. Vehículos: autocañón Peugeot, carro Renault FT, carro pesado Saint-Chamond, caza SPAD S.XIII (y el Nieuport 17 en los mapas de 1916), bombardero Breguet 14, la pieza de 75 modelo 1897, el autocañón antiaéreo de 75 y el nido de Hotchkiss.
+
+Imperio alemán, el Ejército Imperial alemán. Armas: Gewehr 98, Karabiner 98a, subfusil MP 18 de 1918, ametralladoras MG 08/15 y MG 08, Gewehr 98 con visor, pistolas Luger P08 (la de serie) y Luger de artillería, cuchillo Nahkampfmesser, granada de mango modelo 1917, fusil antitanque Mauser T-Gewehr M1918, Minenwerfer ligero de 7,58 centímetros, lanzallamas Wex y el periscopio de trinchera. Vehículos: autoametralladora Ehrhardt, carro A7V, Mark IV capturado (Beutepanzer) como carro pesado, cazas Fokker D.VII, Fokker Dr.I y Albatros D.II, bombardero Gotha G.V, cañón de campaña FK 96, cañón antiaéreo de 7,7 centímetros, fortín de hormigón con MG 08 y, solo en Cambrai, el cañón de campaña en tiro directo de Flesquières.
+
+Imperio británico, la Fuerza Expedicionaria Británica y las tropas del Imperio (en Passchendaele, el Cuerpo canadiense). Armas: Lee-Enfield SMLE Mk III, ametralladora Lewis, ametralladora Vickers (la de serie), SMLE con visor Aldis, revólver Webley Mk VI, porra de trinchera, bomba Mills número 5, granada de fusil Mills número 36, mortero Stokes, torpedo Bangalore en lugar de la carga explosiva y el periscopio de trinchera. Vehículos: autoametralladora Rolls-Royce, carros Mark IV «macho» y Mark V, caza Sopwith Camel, bombardero Airco DH.4, cañón de 18 libras, antiaéreo de 13 libras y el nido Vickers de serie.
+
+Estados Unidos (1918), la Fuerza Expedicionaria Estadounidense. Armas: Springfield M1903 y M1917 Enfield, la escopeta de trinchera Winchester M1897 (la de serie, que hace de subfusil y de escopeta), el Chauchat francés y el BAR (el de serie), ametralladoras Hotchkiss y Browning M1917, Springfield con visor Warner & Swasey, pistola Colt M1911 (la de serie), cuchillo de trinchera Mark I, la granada F1 y la granada de fusil Viven-Bessières francesas, el mortero Stokes y el periscopio. Vehículos prestados por sus aliados, como en 1918: Renault FT, Mark V, SPAD XIII, Breguet 14, la pieza de 75 y el nido de Hotchkiss.
+
+Doctrina de los bots: los franceses llaman mucho a la artillería y contraatacan; los alemanes defienden en profundidad alrededor de sus ametralladoras y se infiltran con tropas de asalto; los británicos atacan en oleadas y hacen incursiones de noche; los estadounidenses son agresivos y disparan de lejos.
+
+Cinco mapas históricos (Batallas históricas y Partida rápida, época Primera Guerra Mundial):
+- Verdún: el fuerte de Douaumont (octubre de 1916). Ruinas, cráteres y barro, sin carros.
+- El Somme: Beaumont-Hamel (1 de julio de 1916). La cresta de Hawthorn y el árbol del peligro.
+- Cambrai: los carros de Flesquières (20 de noviembre de 1917). El único mapa con carros: los Mark IV contra los cañones alemanes en tiro directo.
+- El bosque de Belleau (junio de 1918). El campo de trigo y el bosque, con setos.
+- Passchendaele (octubre y noviembre de 1917). Barro, cráteres inundados y fortines de hormigón.
+
+Una campaña, «Cartas desde el barro», de seis misiones, con prólogo, epílogo y personajes ficticios de los dos lados de la tierra de nadie, cuyas cartas guarda la enfermera francesa Marguerite Delmas:
+1. Nochebuena en Flandes (diciembre de 1914): defender la trinchera británica de noche; al final, la tregua de Navidad.
+2. Fleury (junio de 1916): asalto desde el lado alemán en Verdún, con el cabo Paul Weidner.
+3. El primero de julio (1916): el Regimiento de Terranova sale de la trinchera en Beaumont-Hamel.
+4. La niebla de Douaumont (octubre de 1916): la infantería colonial francesa recupera el fuerte.
+5. Los fortines (octubre de 1917): defender un fortín alemán bajo la lluvia de Passchendaele.
+6. El campo de trigo (junio de 1918): los marines cruzan el trigo hacia el bosque de Belleau. El epílogo es el armisticio del 11 de noviembre de 1918 a las once.
+
+Dos misiones sueltas (menú Misiones):
+- Cambrai: la cresta de Flesquières. Destruir los cañones alemanes que frenan a los carros y tomar la primera posición.
+- Verdún: no pasarán. Defender la posición francesa ante el fuerte de Souville.
+
+Catorce sonidos nuevos: disparos del Lebel, del Chauchat, de la MG 08, de la Lewis y de las ametralladoras sincronizadas de los biplanos; la recarga del Lebel cartucho a cartucho; el disparo de la granada de fusil; la explosión en el barro (la usan los morteros, la artillería, los cañones de carro y las bombas); el lanzallamas de trinchera; los motores de biplano rotativo y de cilindros en línea; el motor de carro de 1917 con las orugas en el barro; el silbato del oficial y el grito de los hombres que salen de la trinchera; y la campana de alarma de gas.
+
+Cuatro pistas de música originales, que solo suenan en las partidas de la Primera Guerra Mundial: briefing, combate en calma, combate en tensión y combate intenso.
+
+Once frases de voz nuevas, en español y en inglés (órdenes, radio, gritos y una del mando para el armisticio), y la traducción al inglés de todos los textos del mod.
+
+
+SEGUNDA PARTE: CÓMO ESTÁ HECHO, ARCHIVO POR ARCHIVO
+
+Todo está en la carpeta data\mods\gran_guerra. El nombre de la carpeta es el identificador del mod. Para hacer el tuyo, copia esta carpeta con otro nombre, cambia el identificador en mod.json y ve sustituyendo el contenido.
+
+Antes de nada, una regla que este mod sigue en todo: los identificadores nuevos llevan delante «gg_» (armas, vehículos y ejércitos) o detrás «_gg» (claves de sonido). Varios mods pueden estar activos a la vez y sus datos se mezclan por identificador: si dos mods definen un arma «lewis», el último que se carga pisa al otro. Con un prefijo propio no chocas con nadie. Las claves de sonido llevan el sufijo detrás para que sigan empezando por «disparo_», «motor_» o «explosion_», como las de serie.
+
+1. mod.json, la ficha. Dice el identificador («gran_guerra»), el nombre, el autor, la versión, la descripción que se oye en el menú Mods, la licencia, que se activa solo («activo_por_defecto»: true), la versión mínima del juego («requiere_version»: "1.3.0") y que su música se suma a la de serie («musica»: "sumar").
+
+2. datos\armas.json. Cada arma nueva es una entrada completa con todos sus campos. El método: busca en data\datos\armas.json el arma genérica de su familia (fusil, subfusil, ametralladora, ametralladora_apoyo, precision, pistola, cuchillo, granada, antitanque, mortero, lanzallamas, explosivo, prismaticos...), cópiala entera y cambia lo que distingue al arma histórica. Por ejemplo, gg_lebel_1886 es el «fusil» genérico con ocho balas, la recarga más lenta, los sonidos disparo_lebel_gg y recarga_lebel_gg, «base»: "fusil" y «nacion»: "gg_francia". Detalles que conviene mirar:
+- gg_chauchat dispara despacio («cadencia»: 4) y gg_mg08_15 lleva «emplazada»: true, como las ametralladoras de serie que solo son precisas apoyadas.
+- gg_tankgewehr_m1918 es de la familia antitanque pero dispara bala («modo»: "bala"), como el PTRD soviético de serie.
+- Las granadas de fusil (gg_granada_vb y gg_granada_fusil_n36) ocupan el hueco del antitanque: son proyectiles lentos y curvos que hacen poco daño a los carros.
+- gg_periscopio_trinchera es de la familia prismaticos («modo»: "observar"): marca al enemigo igual que los prismáticos, pero su sonido es la campana de alarma.
+- Los cuchillos (gg_cuchillo_vengeur, gg_nahkampfmesser, gg_porra_trinchera, gg_cuchillo_mark_i) copian el «cuchillo» genérico.
+- Las armas de los vehículos (cañones de carro, ametralladoras sincronizadas de los biplanos, bombas Cooper, cañones de campaña y antiaéreos) no tienen nación y usan como sonido de explosión explosion_barro_gg.
+
+3. datos\vehiculos.json. Igual que las armas: cada vehículo copia su genérico de data\datos\vehiculos.json («tanque», «tanque_pesado», «blindado», «caza», «bombardero», «artilleria», «antiaereo», «ametralladora_fija») y cambia lo que importa. Lleva «base» (la familia que entiende el juego) y «modelo» (el genérico del que sale). Los carros de 1917 tienen «velocidad_max» de 3,5 a 4,5, blindaje 1 y el motor motor_tanque_1917_gg; sus «asientos» se escriben enteros (por ejemplo, el Mark IV tiene jefe de carro y conductor, artillero de babor, artillero de estribor y ametrallador trasero). Los biplanos copian el «caza» con «velocidad_max» de 58 a 68 (el doble de lentos que un caza de 1944), «velocidad_min» 22, «despegue» 26 y «giro» de 80 a 100 (mucho más ágiles). gg_fk96_flesquieres es una pieza de artillería sin tiro indirecto: dispara a ojo.
+
+4. datos\naciones.json. Los cuatro ejércitos: gg_francia, gg_alemania, gg_imperio_britanico y gg_eeuu. Cada uno lleva «era»: "primera_guerra" y «era_nombre»: "Primera Guerra Mundial" (así nace la época nueva), su nombre, su descripción, su «grito» (el sonido silbato_asalto_gg para los aliados) y dos tablas:
+- «armas»: familia genérica -> lista de armas. La primera es la de serie y las demás se eligen al aparecer. Se pueden mezclar armas del mod y de serie (luger_p08, vickers, winchester_m1897, bar_m1918 y colt_m1911 son de serie). Una lista vacía («escopeta»: []) quita esa arma al ejército en las elecciones. Ojo: en los huecos fijos de las clases (pistola, granada, cuchillo, prismaticos, antitanque, mortero...) hay que poner siempre algo, porque si la lista está vacía el juego pone el arma genérica de serie.
+- «vehiculos»: vehículo genérico de los mapas -> el del ejército; null quiere decir que ese ejército no lo tiene y no se pone (aquí, jeep, lancha, destructor, helicópteros y reactores).
+
+5. datos\ia.json. Solo la parte «doctrina», con una entrada por ejército. Los números se suman a los del nivel de dificultad (agresividad, prudencia, flanqueo, granadas, moral_base, umbral_retirada, eje_ametralladora, emboscada, infiltración...) y el resto describe el estilo. Mira las doctrinas de serie en data\datos\ia.json para comparar.
+
+6. mapas\*.json. Una ficha corta por mapa, copiada de data\mapas\h_bastogne.json. Lo que cambia: «id» (empieza por gran_guerra_), «orden» (del 330 al 334), «guerra»: "primera_guerra", «historico»: true, el «bioma» (campo), el «paisaje» (ruinas en Verdún y Passchendaele, bocage en Belleau, vacío en el Somme y Cambrai, que eran campos de creta), «tamano», «semilla», «relieve», «vegetacion» (casi nada en Verdún y Passchendaele, mucha en Belleau), «blindados» (true solo en Cambrai), «nombres_banderas» con los lugares reales en orden, de la base del bando A a la del B, y «orden_banderas»: true, «nombres_pueblos» y los «equipos» con su «nacion». En «vehiculos» de cada equipo se cambia un vehículo solo en ese mapa: en Verdún y el Somme los cazas son el Nieuport 17 y el Albatros D.II de 1916; en Cambrai los alemanes no tienen carros, sino cañones en tiro directo (gg_fk96_flesquieres en los huecos de «tanque» y «tanque_pesado»). Nota sobre el barro: el generador de serie solo pone suelo de barro en el paisaje de selva, así que el barro de este mod está en los sonidos (explosiones, motores de carro), en la lluvia de las misiones y en las narraciones.
+
+7. fuentes\campanas_gran_guerra.json. El guion de la campaña, escrito según docs\guia_guion_campanas.md: id, orden, «guerra»: "primera_guerra", «nacion», nombre y descripción en los dos idiomas, personajes, prólogo, epílogo y las seis misiones, cada una con su mapa, «equipo» (A o B: en la segunda y la quinta se juega en el bando alemán, que es el B), plantilla, dificultad, semilla, bots, hora, clima, nombre, capítulo, narración de inicio y de fin y briefing, todo en español y en inglés. Se construye con esta orden, desde la carpeta del juego:
+.venv\Scripts\python.exe herramientas\crear_campanas.py --mod data\mods\gran_guerra
+La herramienta genera los objetivos con el generador de misiones del juego y escribe campanas\gran_guerra_cartas.json. Si cambias el guion, vuelve a ejecutarla.
+
+8. misiones\*.json. Las dos misiones sueltas se generaron con un pequeño programa en Python que llama al generador de misiones del juego, juego.simulacion.generador_misiones.generar(ficha del mapa, plantilla, equipo, dificultad, semilla, bots, 150, nombre), les pone «id», «hora» y «clima», sustituye el briefing automático por uno escrito a mano y las guarda en JSON. También puedes hacerlas sin programar: créalas en el juego con el generador de misiones (Crear) y copia el archivo de data\misiones_usuario a esta carpeta.
+
+9. sonidos\catalogo.json y los archivos .ogg. Cada clave nueva tiene el formato de data\sonidos\catalogo.json: «clave», «categoria», «grupo», «bucle», «descripcion», «receta» (una familia del Generador de Sonidos Extendidos con sus parámetros: arma_fuego para los disparos, secuencia para combinar sucesos, ambiente para los motores en bucle, campana, silbato, multitud, barro, explosion_tnt...), «params» (duración y sonoridad), «variantes» (cuántas tomas distintas) y «respaldo» (el sonido de serie que suena si falta el archivo). Los archivos se generaron con:
+D:\Antigravity\GeneradorSonidosExtendidos\.venv\Scripts\python.exe herramientas\generar_sonidos.py --generador D:\Antigravity\GeneradorSonidosExtendidos --catalogo data\mods\gran_guerra\sonidos\catalogo.json --salida data\mods\gran_guerra\sonidos
+Con --comprobar en lugar de --generador, la misma herramienta revisa que estén todos y que cumplan las reglas. Ojo: las entradas con «opcional»: true no se generan (se esperan grabaciones), por eso el grito del silbato no lo lleva. Las armas y los vehículos usan estas claves en sus campos «sonido», «sonido_recarga», «sonido_explosion» y «motor», y los ejércitos en «grito».
+
+10. musica\partituras\*.json. Cuatro partituras escritas con los pasos de la función pieza_json de herramientas\generar_musica.py: tempo, tónica (en número MIDI), modo, compás y una lista de pasos («prog» para los acordes, «capa_pad», «capa_bajo», «capa_ostinato», «capa_melodia», «capa_caja», «capa_timbal», «capa_golpes», «capa_bombo», «nota», «redoble», «platillo»...). Su «circunstancia» termina en _primera_guerra (por ejemplo combate_intenso_primera_guerra), así que solo suenan en las partidas de esta época. Se generan con:
+.venv\Scripts\python.exe herramientas\generar_musica.py --mod data\mods\gran_guerra
+y van a musica\<circunstancia>\. Un consejo: en JSON no hay tuplas y la herramienta convierte en tupla las listas de dos números, así que un acorde se escribe [0, "d"] y no se pueden usar acordes alterados de tres elementos.
+
+11. voces\frases.json. Once frases nuevas con su «grupo» (orden, grito, radio o mando) y el texto en español («es») y en inglés («en»). Las grabaciones no vienen en el mod: se generan con herramientas\generar_voces.py --mod data\mods\gran_guerra, y la misma orden con --narrador genera la narración de la campaña.
+
+12. idiomas\en\textos.json. La traducción al inglés de todos los textos en español que no son bilingües: nombres y descripciones de armas, vehículos, asientos y ejércitos, mapas, lugares, misiones sueltas, sonidos y partituras. Es un diccionario {"texto en español": "texto en inglés"}. Las campañas y las frases no necesitan entrada aquí porque ya se escriben en los dos idiomas.
+
+13. LEEME.txt y LEEME_en.txt. Este texto, que se lee en el menú Mods, y su versión en inglés.
+
+Cómo comprobar el mod: abre el juego y entra en Mods (tiene que salir activo); mira data\logs\sesion.log por si algún JSON tiene un error; juega sus mapas en Partida rápida o Batallas históricas eligiendo la época Primera Guerra Mundial, su campaña en Campañas y sus misiones en Misiones.
+
+
+TERCERA PARTE: RIGOR Y RESPETO
+
+Los personajes son ficticios, pero las unidades, los lugares, las fechas y las armas son reales. Las cifras de las armas y los vehículos son de juego: respetan el orden y las proporciones reales (cadencia, cargador, velocidad, blindaje), ajustadas para que las partidas sean jugables. El mod cuenta la experiencia de los soldados de todos los bandos, el miedo, el compañerismo y el coste de la guerra, sin glorificar a nadie. No hay armas químicas en la jugabilidad; el gas solo aparece como la campana de alarma y como un grito de aviso.
+
+
+CUARTA PARTE: NOVEDADES DE LA 1.4.0
+
+La versión 1.1 del mod usa los sistemas nuevos de Frente Sonoro 1.4.0. Todo está en JSON: no hace falta programar nada.
+
+Lo que trae:
+- Comandante de 1916. La radio del comandante cambia para los ejércitos de la época: la artillería es una barrera de los cañones de 75, de 77 o de 18 libras (más obuses, más dispersión y más tiempo de espera, porque la petición va por el cable del teléfono de campaña), el humo lo lanzan los morteros de trinchera, el avión de reconocimiento es un biplano de observación que se oye con el motor de cilindros en línea del mod, los suministros los sube una columna de porteadores por la trinchera de comunicación (nada de paracaídas) y los refuerzos son un batallón de reserva que llega con los silbatos de los oficiales.
+- Un tiempo nuevo, el aguacero: suena como la lluvia, quita vista y oído, deja mucho barro y frena a los carros. Los cinco mapas tienen clima cambiante: niebla en Verdún y Cambrai, lluvia y aguacero en Passchendaele, sol y tormentas de junio en Belleau.
+- Obras de la época: los ingenieros cavan trincheras de tirador y colocan caballos de frisa, además de la alambrada, los nidos de ametralladora y los sacos terreros de serie.
+- Zonas con nombre y descripción en los cinco mapas (se oyen al entrar en ellas y con Mayúsculas+L): el fuerte de Souville, los cráteres de Thiaumont, el cráter de la mina de Hawthorn, las alambradas de la línea Hindenburg, el pabellón de caza de Belleau, las pasarelas de tablas de Passchendaele y más.
+- Un lugar secreto en cada mapa (la galería de Douaumont, el árbol del peligro, la fosa del carro Deborah, la fuente del bulldog y la granja de la cresta) y el aniversario de cada batalla: ese día sale la primera en Batallas históricas.
+- Una operación encadenada, «Las batallas de desgaste»: el Somme, Verdún, Passchendaele y Cambrai, cuatro días seguidos con narrador, continuidad entre fases y un refuerzo que se oye llegar: una compañía de carros Mark IV para los aliados y bombarderos Gotha para los alemanes.
+- Rangos históricos de los cuatro ejércitos (del Soldat de 2e classe al Capitaine, del Musketier al Hauptmann, del Private al Major).
+- Dos eventos de la comunidad: el aniversario del primer día del Somme (1 de julio) y el Día del Armisticio (11 de noviembre).
+- Seis términos nuevos en el glosario militar: tierra de nadie, barrera móvil, trinchera de comunicación, incursión de trinchera, tropas de asalto y pasarela de tablas.
+- Un conjunto de reglas para servidores, «Guerra de trincheras»: solo infantería, con fuego amigo y reaparición lenta.
+
+Cómo está hecho:
+
+14. datos\comandante.json. No repite las habilidades de serie: solo dice lo que cambia. «por_era» tiene una entrada «primera_guerra» con los cambios de cada habilidad (artilleria, humo, reconocimiento, suministros, refuerzos): «nombre», «descripcion», números como «coste», «recarga», «retraso», «proyectiles» o «radio», «arma» (el arma cuya explosión suena: aquí gg_canon_75_mle1897, con la explosión en el barro del mod) y «sonido» (la clave que se oye: motor_biplano_lineal_gg para el avión, silbato_asalto_gg para los refuerzos). «por_nacion» cambia una habilidad solo para un ejército: los alemanes disparan con el gg_fk96_77 y los británicos con el gg_qf_18_libras. Con null se quita una habilidad, y una habilidad nueva lleva «como» (qué hace: artilleria, humo, reconocimiento, suministros o refuerzos). Como los cambios van por época y por ejército, el mod no cambia la radio de las batallas de serie.
+
+15. datos\clima.json. Un estado nuevo en «estados»: «aguacero», con «como»: "lluvia" (suena y tapa los pasos como la lluvia), «vista» y «oido» (lo que multiplica lo que se ve y se oye), «barro» (barro por minuto), «frena», «nombre» y «aviso» (lo que se dice cuando llega). Los mapas lo usan en su campo «clima»: {"dinamico": true, "inicial": "niebla", "estados": {"niebla": 3, "lluvia": 2, "aguacero": 1, "despejado": 1}}; los números son lo probable que es cada estado.
+
+16. datos\logistica.json. Dos tipos de obra nuevos en «obras», «tipos» (trinchera_gg y caballo_frisa_gg, con su nombre, coste, segundos, tamaño y sonido). Se suman a los de serie. Cada mapa dice qué obras construyen sus ingenieros con «tipos_obra»: ["trinchera_gg", "alambrada", "caballo_frisa_gg", "nido", "sacos"].
+
+17. Las fichas de mapas\*.json tienen cuatro campos nuevos:
+- «zonas»: una lista. Una zona sin «x» ni «y» solo pone la descripción a las zonas que el generador ya llama así (las banderas y los pueblos), por ejemplo {"nombre": "Fuerte de Souville", "descripcion": "..."}. Una zona con «x», «y» (en metros desde la esquina del mapa), «radio» y «ambiente» es un sitio nuevo, como los cráteres de Thiaumont. Para saber dónde caen las banderas, abre el mapa en el editor de contenidos o en el juego.
+- «secretos»: [{"tipo": "lugar", "cerca": "Fuerte de Douaumont", "nombre": "...", "texto": "..."}]. El generador lo pone a unos metros de la bandera «cerca».
+- «aniversario»: la fecha de la batalla, "1916-10-24".
+- «clima» y «tipos_obra», explicados arriba.
+
+18. operaciones\gg_desgaste.json. Una operación es un archivo con «id», «orden», «nombre», «guerra», «descripcion», «narracion», «tickets», «batallones» (los intentos del atacante), «fases» (cada una con su «mapa», «nombre», «narracion», «hora» y «clima»; «invertir»: true si el bando A de la operación es el B del mapa), «refuerzos» para A y B, «final_A», «final_B» y «bandos». Cada refuerzo puede traer su «sonido», «arma», «alfombra» (true: una línea de bombas; false: impactos alrededor del blanco), «impactos» y «duracion_s». Con «clima_dinamico»: true el tiempo cambia durante cada fase. Se juega en el menú Operaciones.
+
+19. datos\progresion.json. «rangos»: el ejército y sus nueve rangos, del más bajo al más alto (los umbrales de experiencia son los de serie).
+
+20. datos\eventos.json. «eventos»: una lista con «id», «nombre» en los dos idiomas, «fecha» (mes y día), «mapa» y «multiplicador» de experiencia. Se añaden a los de serie por id.
+
+21. datos\glosario.json. «terminos»: cada término con su «id» y sus textos en español («termino», «definicion», «ejemplo») y en inglés («term», «definition», «example»). Se añaden al glosario de Aprender y ayuda.
+
+22. datos\reglas.json. «conjuntos»: un conjunto de reglas para las partidas en red, con su nombre y descripción en los dos idiomas; lo que no se escribe sale del conjunto «estandar».
+
+Los textos nuevos en español (zonas, secretos, habilidades, el aguacero, las obras y la operación) tienen su traducción en idiomas\en\textos.json; el glosario, los eventos y las reglas ya se escriben en los dos idiomas. Este mod no añade sonidos ni frases de voz nuevas: usa los suyos y los de serie.
+

@@ -1,0 +1,55 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_caen",
+ "orden": 104,
+ "nombre": "Caen",
+ "descripcion": "Julio de 1944. Los británicos y canadienses entran en una ciudad bombardeada hasta los cimientos.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "ruinas",
+ "tamano": 1300,
+ "semilla": 4088,
+ "relieve": 0.3,
+ "num_banderas": 7,
+ "num_pueblos": 4,
+ "vegetacion": 0.3,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Carpiquet",
+  "La abadía de Ardenne",
+  "La universidad",
+  "El castillo",
+  "Saint-Pierre",
+  "Las riberas del Orne",
+  "Vaucelles"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Reino Unido",
+   "nacion": "reino_unido"
+  },
+  "B": {
+   "nombre": "Alemania",
+   "nacion": "alemania"
+  }
+ },
+ "nombres_pueblos": [
+  "Caen",
+  "Carpiquet",
+  "Vaucelles"
+ ],
+ "aniversario": "1944-07-08",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "La abadía de Ardenne",
+   "nombre": "La torre de la abadía",
+   "texto": "Desde sus torres se dominaba el avance canadiense hacia Caen."
+  }
+ ]
+}

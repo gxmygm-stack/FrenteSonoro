@@ -1,0 +1,96 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "resistencia_bretana",
+ "orden": 341,
+ "nombre": "Bretaña, la víspera",
+ "descripcion": "Noche del 5 al 6 de junio de 1944. La BBC acaba de leer los versos de Verlaine. Entre los setos del Morbihan, el maquis de Saint-Marcel y los paracaidistas franceses del SAS salen a cortar vías, cables y puentes para que los refuerzos alemanes no lleguen a Normandía.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "bocage",
+ "tamano": 1200,
+ "semilla": 4406,
+ "relieve": 0.35,
+ "num_banderas": 6,
+ "num_pueblos": 2,
+ "vegetacion": 0.7,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Granja de La Nouette",
+  "Landas de Lanvaux",
+  "Saint-Marcel",
+  "La vía férrea",
+  "Estación de Malestroit",
+  "Puente sobre el Oust"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Maquis de Saint-Marcel",
+   "nacion": "res_francia",
+   "vehiculos": {
+    "jeep": "res_bicicleta"
+   }
+  },
+  "B": {
+   "nombre": "Fuerzas de ocupación",
+   "nacion": "res_ocupacion"
+  }
+ },
+ "nombres_pueblos": [
+  "Saint-Marcel",
+  "Malestroit"
+ ],
+ "aniversario": "1944-06-05",
+ "tipos_obra": [
+  "abatida_res",
+  "sacos",
+  "nido"
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "niebla",
+  "estados": {
+   "niebla": 2,
+   "lluvia": 2,
+   "despejado": 3
+  }
+ },
+ "zonas": [
+  {
+   "nombre": "Granja de La Nouette",
+   "descripcion": "La granja que sirve de base al maquis de Saint-Marcel: establos, un pajar y los bosques alrededor."
+  },
+  {
+   "nombre": "Saint-Marcel",
+   "descripcion": "Un pueblo de piedra gris del Morbihan, con la iglesia en el centro y los setos a las afueras."
+  },
+  {
+   "nombre": "La vía férrea",
+   "descripcion": "La línea por la que tienen que subir los refuerzos alemanes hacia Normandía. Cortarla es la orden de esta noche."
+  },
+  {
+   "nombre": "Puente sobre el Oust",
+   "descripcion": "Un puente de piedra sobre el río Oust, vigilado por un puesto alemán."
+  },
+  {
+   "nombre": "El campo de lanzamiento",
+   "x": 707,
+   "y": 394,
+   "radio": 45,
+   "ambiente": "campo",
+   "descripcion": "Un claro de las landas donde el maquis enciende de noche hogueras en fila para guiar a los aviones de los lanzamientos."
+  }
+ ],
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Granja de La Nouette",
+   "nombre": "La granja de La Nouette",
+   "texto": "Base del maquis de Saint-Marcel en junio de 1944. Aquí cayeron en paracaídas armas y paracaidistas franceses del SAS, y aquí empezó el combate del 18 de junio."
+  }
+ ]
+}

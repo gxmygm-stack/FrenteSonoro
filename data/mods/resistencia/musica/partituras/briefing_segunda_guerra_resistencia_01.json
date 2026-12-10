@@ -1,0 +1,173 @@
+{
+ "circunstancia": "briefing_segunda_guerra",
+ "nombre": "briefing_segunda_guerra_resistencia_01",
+ "descripcion": "Mensajes personales: un vals lento en sol menor, como una canción de cocina con la radio encendida y la ventana tapada.",
+ "tempo": 84,
+ "tonica": 43,
+ "modo": "EOLIO",
+ "compas": 3,
+ "pasos": [
+  [
+   "prog",
+   [
+    [
+     [
+      0,
+      "d"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      6,
+      "d"
+     ],
+     [
+      2,
+      "d"
+     ],
+     [
+      5,
+      "d"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      4,
+      "M"
+     ],
+     [
+      4,
+      "M"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      6,
+      "d"
+     ],
+     [
+      2,
+      "d"
+     ],
+     [
+      5,
+      "d"
+     ],
+     [
+      4,
+      "M"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ]
+    ]
+   ]
+  ],
+  [
+   "capa_bajo",
+   [
+    0,
+    16
+   ],
+   {
+    "inst": "pizz",
+    "lo": 31,
+    "patron": "vals3",
+    "vel": 0.45
+   }
+  ],
+  [
+   "capa_golpes",
+   [
+    0,
+    16,
+    "cortas",
+    55,
+    67,
+    3
+   ],
+   {
+    "vel": 0.22,
+    "patron": [
+     [
+      1,
+      0.5,
+      1.0
+     ],
+     [
+      2,
+      0.5,
+      0.85
+     ]
+    ]
+   }
+  ],
+  [
+   "capa_melodia",
+   [
+    0,
+    16,
+    "maderas",
+    62,
+    77
+   ],
+   {
+    "vel": 0.4,
+    "estilo": "medio3",
+    "frase": 4
+   }
+  ],
+  [
+   "capa_ostinato",
+   [
+    8,
+    16,
+    "arpa",
+    55
+   ],
+   {
+    "figura": [
+     0,
+     1,
+     2
+    ],
+    "paso": 1,
+    "vel": 0.25
+   }
+  ],
+  [
+   "capa_pad",
+   [
+    8,
+    16
+   ],
+   {
+    "lo": 50,
+    "hi": 64,
+    "n": 3,
+    "vel": 0.22,
+    "ataque": 0.8
+   }
+  ]
+ ],
+ "ajustes": {
+  "sonoridad": -21,
+  "lp_max": 5000,
+  "reverb": 0.35
+ }
+}

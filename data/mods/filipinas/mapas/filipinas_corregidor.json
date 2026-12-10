@@ -1,0 +1,92 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "filipinas_corregidor",
+ "orden": 311,
+ "nombre": "Corregidor y el túnel Malinta",
+ "descripcion": "Mayo de 1942. La isla fortaleza a la entrada de la bahía de Manila, devastada por semanas de bombardeo. La noche del 5 de mayo, las lanchas japonesas cruzan el estrecho hacia la punta Caballería.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "puerto",
+ "paisaje": "ruinas",
+ "tamano": 1100,
+ "semilla": 19425,
+ "relieve": 0.7,
+ "num_banderas": 7,
+ "num_pueblos": 2,
+ "vegetacion": 0.45,
+ "aviacion": true,
+ "armada": true,
+ "blindados": true,
+ "nombres_banderas": [
+  "Punta Caballería",
+  "Punta Norte",
+  "Batería Denver",
+  "Colina del Depósito de Agua",
+  "Colina Malinta",
+  "Túnel Malinta",
+  "Topside"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Japón",
+   "nacion": "japon",
+   "vehiculos": {
+    "lancha": "daihatsu"
+   }
+  },
+  "B": {
+   "nombre": "USAFFE y 4.º de Marines",
+   "nacion": "usaffe"
+  }
+ },
+ "nombres_pueblos": [
+  "Bottomside",
+  "Middleside"
+ ],
+ "aniversario": "1942-05-05",
+ "clima": {
+  "dinamico": true,
+  "inicial": "despejado",
+  "estados": {
+   "despejado": 3,
+   "lluvia": 1,
+   "tormenta": 1
+  }
+ },
+ "zonas": [
+  {
+   "nombre": "Punta Caballería",
+   "descripcion": "La playa de la cola de la isla donde desembarcaron los japoneses la noche del 5 de mayo, bajo el fuego de los marines."
+  },
+  {
+   "nombre": "Batería Denver",
+   "descripcion": "Una batería antiaérea en lo alto de la cola, que se convirtió en el centro del combate la noche del desembarco."
+  },
+  {
+   "nombre": "Túnel Malinta",
+   "descripcion": "El túnel bajo la colina Malinta: cuartel general, almacén y hospital. Dentro resuenan las voces, los generadores y los heridos."
+  },
+  {
+   "nombre": "Topside",
+   "descripcion": "La parte alta de la isla, con el cuartel de una milla y las grandes baterías de costa, machacadas por la artillería japonesa desde Bataán."
+  },
+  {
+   "nombre": "Las trincheras de los marines",
+   "x": 618,
+   "y": 507,
+   "radio": 40,
+   "ambiente": "ruinas",
+   "descripcion": "Pozos y trincheras poco profundas en la roca, donde el 4.º de Marines y los marineros sin barco esperaron el desembarco."
+  }
+ ],
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Túnel Malinta",
+   "nombre": "El juramento de Quezon",
+   "texto": "En la boca de este túnel juró el presidente Manuel Quezon su segundo mandato el 30 de diciembre de 1941, entre las bombas."
+  }
+ ]
+}

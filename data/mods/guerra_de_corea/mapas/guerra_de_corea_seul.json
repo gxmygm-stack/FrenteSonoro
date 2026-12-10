@@ -1,0 +1,91 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "guerra_de_corea_seul",
+ "orden": 301,
+ "nombre": "Seúl",
+ "descripcion": "Septiembre de 1950. Barricadas de sacos de arroz en cada cruce, el río Han y la colina del palacio: tres semanas de lucha casa por casa para recuperar la capital.",
+ "guerra": "corea",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "ruinas",
+ "tamano": 1200,
+ "semilla": 2809,
+ "relieve": 0.3,
+ "num_banderas": 6,
+ "num_pueblos": 3,
+ "vegetacion": 0.25,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Yongdungpo",
+  "El río Han",
+  "La estación de Seúl",
+  "La colina 296",
+  "El palacio Gyeongbokgung",
+  "Uijongbu"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Estados Unidos y la ONU",
+   "nacion": "eeuu_corea"
+  },
+  "B": {
+   "nombre": "Corea del Norte",
+   "nacion": "corea_norte",
+   "vehiculos": {
+    "tanque": "su76"
+   }
+  }
+ },
+ "nombres_pueblos": [
+  "Seúl",
+  "Mapo",
+  "Yongsan"
+ ],
+ "aniversario": "1950-09-22",
+ "clima": {
+  "dinamico": true,
+  "estados": {
+   "despejado": 3,
+   "niebla": 2,
+   "lluvia": 1
+  }
+ },
+ "zonas": [
+  {
+   "nombre": "El río Han",
+   "descripcion": "El ancho río al sur de la ciudad. Sus puentes se volaron en junio de 1950, con civiles encima."
+  },
+  {
+   "nombre": "La estación de Seúl",
+   "descripcion": "La estación central, de ladrillo rojo y cúpula, convertida en un fortín."
+  },
+  {
+   "nombre": "El palacio Gyeongbokgung",
+   "descripcion": "El antiguo palacio real, con sus patios rodeados de barricadas de sacos."
+  },
+  {
+   "nombre": "Yongdungpo",
+   "descripcion": "El barrio industrial de la orilla sur, de fábricas y almacenes, por donde entraron los marines."
+  },
+  {
+   "nombre": "Las barricadas de sacos de arroz",
+   "x": 515,
+   "y": 592,
+   "radio": 45,
+   "ambiente": "ruinas",
+   "descripcion": "Calles cortadas cada pocos cientos de metros con sacos de tierra y de arroz, defendidas con cañones anticarro y ametralladoras."
+  }
+ ],
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "El palacio Gyeongbokgung",
+   "nombre": "La bandera del Capitolio",
+   "texto": "El 27 de septiembre de 1950 los marines izaron la bandera en el Capitolio, junto al palacio; dos días después la ciudad se devolvió al gobierno surcoreano."
+  }
+ ]
+}

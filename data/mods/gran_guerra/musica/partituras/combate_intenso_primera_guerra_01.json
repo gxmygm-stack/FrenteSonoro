@@ -1,0 +1,324 @@
+{
+ "circunstancia": "combate_intenso_primera_guerra",
+ "nombre": "combate_intenso_primera_guerra_01",
+ "descripcion": "Al descubierto: galope de contrabajos en re menor, caja mecánica como una ametralladora y metales graves que no dejan respirar.",
+ "tempo": 128,
+ "tonica": 38,
+ "modo": "EOLIO",
+ "compas": 4,
+ "pasos": [
+  [
+   "prog",
+   [
+    [
+     [
+      0,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      5,
+      "d"
+     ],
+     [
+      6,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      5,
+      "d"
+     ],
+     [
+      6,
+      "d"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      4,
+      "M"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      5,
+      "d"
+     ],
+     [
+      6,
+      "d"
+     ],
+     [
+      4,
+      "sus4"
+     ],
+     [
+      4,
+      "M"
+     ],
+     [
+      5,
+      "d"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      4,
+      "M"
+     ],
+     [
+      5,
+      "d"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      4,
+      "M"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      5,
+      "d"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      4,
+      "M"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      6,
+      "d"
+     ],
+     [
+      4,
+      "sus4"
+     ],
+     [
+      0,
+      "d"
+     ]
+    ]
+   ]
+  ],
+  [
+   "capa_bajo",
+   [
+    0,
+    32
+   ],
+   {
+    "lo": 26,
+    "patron": "galope",
+    "vel": 0.5,
+    "ataque": 0.015,
+    "rel": 0.1
+   }
+  ],
+  [
+   "capa_caja",
+   [
+    0,
+    32,
+    "motor"
+   ],
+   {
+    "vel": 0.36,
+    "redoble_cada": 8
+   }
+  ],
+  [
+   "capa_timbal",
+   [
+    0,
+    32,
+    "motor"
+   ],
+   {
+    "vel": 0.5,
+    "redoble_final": 8
+   }
+  ],
+  [
+   "capa_bombo",
+   [
+    0,
+    32
+   ],
+   {
+    "golpes": [
+     [
+      0,
+      1.0
+     ],
+     [
+      2,
+      0.8
+     ]
+    ],
+    "vel": 0.38
+   }
+  ],
+  [
+   "capa_golpes",
+   [
+    0,
+    32,
+    "metales_graves",
+    40,
+    55,
+    3
+   ],
+   {
+    "vel": 0.34,
+    "patron": [
+     [
+      0,
+      0.6,
+      1.0
+     ],
+     [
+      1.5,
+      0.6,
+      0.85
+     ],
+     [
+      3,
+      0.6,
+      0.9
+     ]
+    ]
+   }
+  ],
+  [
+   "capa_ostinato",
+   [
+    8,
+    32,
+    "cortas",
+    50
+   ],
+   {
+    "figura": [
+     0,
+     1,
+     2,
+     1
+    ],
+    "paso": 0.25,
+    "vel": 0.3,
+    "acentos": [
+     1,
+     0.5,
+     0.6,
+     0.5
+    ],
+    "legato": 0.75,
+    "pan": -0.3
+   }
+  ],
+  [
+   "capa_melodia",
+   [
+    8,
+    16,
+    "trompa",
+    55,
+    69
+   ],
+   {
+    "vel": 0.48,
+    "estilo": "medio"
+   }
+  ],
+  [
+   "capa_melodia",
+   [
+    16,
+    24,
+    "metales",
+    60,
+    72
+   ],
+   {
+    "vel": 0.5,
+    "estilo": "medio",
+    "legato": 0.9
+   }
+  ],
+  [
+   "capa_melodia",
+   [
+    24,
+    32,
+    "violines",
+    64,
+    79
+   ],
+   {
+    "vel": 0.45,
+    "estilo": "lento"
+   }
+  ],
+  [
+   "platillo",
+   [
+    32,
+    0.32
+   ]
+  ],
+  [
+   "platillo",
+   [
+    96,
+    0.3
+   ]
+  ]
+ ],
+ "ajustes": {
+  "hueco": -3.5,
+  "sonoridad": -18,
+  "lp_max": 6000
+ }
+}

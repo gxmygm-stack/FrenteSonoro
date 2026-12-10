@@ -1,0 +1,68 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_bastogne",
+ "orden": 106,
+ "nombre": "Bastogne",
+ "descripcion": "Diciembre de 1944. Nieve, niebla y bosque: la 101 Aerotransportada rodeada en las Ardenas.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "nieve",
+ "tamano": 1400,
+ "semilla": 7792,
+ "relieve": 0.5,
+ "num_banderas": 7,
+ "num_pueblos": 3,
+ "vegetacion": 0.8,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Bastogne",
+  "El bosque de Jacques",
+  "Foy",
+  "Noville",
+  "Recogne",
+  "Mardasson",
+  "Bizory"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Alemania",
+   "nacion": "alemania",
+   "vehiculos": {
+    "tanque": "panther",
+    "tanque_pesado": "king_tiger"
+   }
+  },
+  "B": {
+   "nombre": "Estados Unidos",
+   "nacion": "eeuu"
+  }
+ },
+ "nombres_pueblos": [
+  "Bastogne",
+  "Foy",
+  "Noville"
+ ],
+ "aniversario": "1944-12-20",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "El bosque de Jacques",
+   "nombre": "Las trincheras del bosque",
+   "texto": "Agujeros de tirador en la nieve, donde la 101 Aerotransportada pasó el cerco de diciembre."
+  }
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "nieve",
+  "estados": {
+   "nieve": 4,
+   "niebla": 3,
+   "despejado": 1
+  }
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "formato": 1,
+ "id": "gran_guerra_no_pasaran",
+ "nombre": "Verdún: no pasarán",
+ "plantilla": "defensa",
+ "mapa": "gran_guerra_verdun",
+ "ficha_mapa": {
+  "formato": 1,
+  "generador": 1,
+  "id": "gran_guerra_verdun",
+  "orden": 330,
+  "nombre": "Verdún: el fuerte de Douaumont",
+  "descripcion": "Octubre de 1916. Tras ocho meses de batalla, los franceses salen entre la niebla a recuperar el fuerte de Douaumont: un paisaje lunar de cráteres, barro, alambradas y pueblos borrados del mapa.",
+  "guerra": "primera_guerra",
+  "historico": true,
+  "bioma": "campo",
+  "paisaje": "ruinas",
+  "tamano": 1200,
+  "semilla": 1916,
+  "relieve": 0.55,
+  "num_banderas": 7,
+  "num_pueblos": 2,
+  "vegetacion": 0.1,
+  "aviacion": true,
+  "armada": false,
+  "blindados": false,
+  "nombres_banderas": [
+   "Fuerte de Souville",
+   "Fleury-devant-Douaumont",
+   "Obra de Thiaumont",
+   "Bosque de la Caillette",
+   "Barranco de la Dama",
+   "Fuerte de Douaumont",
+   "Pueblo de Douaumont"
+  ],
+  "orden_banderas": true,
+  "equipos": {
+   "A": {
+    "nombre": "Francia",
+    "nacion": "gg_francia",
+    "vehiculos": {
+     "caza": "gg_nieuport_17"
+    }
+   },
+   "B": {
+    "nombre": "Imperio alemán",
+    "nacion": "gg_alemania",
+    "vehiculos": {
+     "caza": "gg_albatros_d2"
+    }
+   }
+  },
+  "nombres_pueblos": [
+   "Fleury-devant-Douaumont",
+   "Douaumont"
+  ]
+ },
+ "equipo_jugador": "A",
+ "dificultad": "normal",
+ "bots": {
+  "A": 10,
+  "B": 12
+ },
+ "tickets": {
+  "A": 150,
+  "B": 150
+ },
+ "tiempo_limite": 0,
+ "objetivos": [
+  {
+   "tipo": "defender",
+   "bandera": 0,
+   "segundos": 120
+  },
+  {
+   "tipo": "proteger",
+   "bandera": 0,
+   "segundos": 150,
+   "vida": 900,
+   "clase_objetivo": "deposito",
+   "nombre_objetivo": "Nuestro depósito de munición"
+  },
+  {
+   "tipo": "eliminar",
+   "cantidad": 12
+  }
+ ],
+ "semilla": 3202,
+ "briefing": "Verdún, junio de 1916. Los alemanes empujan hacia el fuerte de Souville, la última colina antes de la ciudad. Con los poilus, defiende tu posición entre los cráteres, protege el depósito de munición y rechaza el asalto. La consigna de aquellos días era una sola: no pasarán.",
+ "hora": "atardecer",
+ "clima": "despejado"
+}

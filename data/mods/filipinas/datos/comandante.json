@@ -1,0 +1,74 @@
+{
+ "_info": "Comandante del mod Filipinas (1.4.0). Se mezcla con data/datos/comandante.json. Sus ejércitos son de la época segunda_guerra, así que los cambios van en «por_nacion» (solo para la USAFFE y la guerrilla): «por_era» de segunda_guerra cambiaría también las batallas de serie. null quita una habilidad.",
+ "por_nacion": {
+  "usaffe": {
+   "artilleria": {
+    "nombre": "Artillería de la USAFFE",
+    "descripcion": "Los viejos cañones de 155 GPF disparan sobre el punto: solo 8 obuses, porque la munición de Bataán se acaba y no llegará más.",
+    "proyectiles": 8,
+    "coste": 140,
+    "recarga": 240,
+    "retraso": 10
+   },
+   "reconocimiento": {
+    "nombre": "El último P-40 de Bataán",
+    "descripcion": "Uno de los pocos P-40 que quedan en la pista de Cabcaben despega para echar un vistazo a la zona. Marca a los enemigos de ese momento; cuesta mucho y tarda en volver a estar listo.",
+    "coste": 90,
+    "recarga": 240,
+    "radio": 140,
+    "sonido": "motor_p40"
+   },
+   "suministros": {
+    "nombre": "Camión de intendencia",
+    "descripcion": "Un camión trae de la retaguardia munición y media ración: repone munición a quien esté cerca durante 60 segundos. En Bataán no hay paracaídas, solo lo poco que cruza desde Corregidor.",
+    "duracion": 60,
+    "suministro": 150,
+    "recarga": 150,
+    "sonido": "motor_camion"
+   },
+   "refuerzos": {
+    "nombre": "Scouts filipinos de reserva",
+    "descripcion": "Un batallón de Scouts filipinos sube desde la reserva para tapar el hueco: tu bando gana hasta 15 tickets.",
+    "tickets": 15,
+    "sonido": "clamor_eeuu"
+   }
+  },
+  "guerrilla_filipina": {
+   "artilleria": {
+    "nombre": "Morteros de la guerrilla",
+    "descripcion": "La guerrilla no tiene artillería: sus dos morteros Stokes disparan cinco bombas sobre el punto y se van antes de que les contesten.",
+    "coste": 90,
+    "recarga": 200,
+    "retraso": 6,
+    "duracion": 10,
+    "proyectiles": 5,
+    "dispersion": 20,
+    "radio": 6,
+    "daño": 90,
+    "daño_vehiculo": 60,
+    "arma": "mortero_stokes"
+   },
+   "humo": {
+    "nombre": "Quema de rastrojos",
+    "descripcion": "Los guerrilleros prenden la paja de los arrozales: el humo tapa la vista de los dos bandos durante 45 segundos. No tapa el sonido."
+   },
+   "reconocimiento": {
+    "nombre": "Aviso de los informantes",
+    "descripcion": "Los campesinos y los niños de los barrios avisan por la radio de la guerrilla de dónde está el enemigo. Marca a los enemigos de la zona; la información envejece.",
+    "retraso": 20,
+    "radio": 140,
+    "sonido": "radio_estatica"
+   },
+   "suministros": {
+    "nombre": "Lanzamiento aliado",
+    "descripcion": "Un avión aliado deja caer en paracaídas armas y munición para la guerrilla, como en 1944 y 1945: repone munición a quien esté cerca durante 90 segundos."
+   },
+   "refuerzos": {
+    "nombre": "Guerrilleros de los barrios",
+    "descripcion": "Llegan los hombres de los barrios cercanos con sus bolos y sus escopetas: tu bando gana hasta 15 tickets.",
+    "tickets": 15,
+    "sonido": "clamor_guerrilla"
+   }
+  }
+ }
+}

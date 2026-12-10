@@ -1,0 +1,810 @@
+{
+ "campanas": [
+  {
+   "id": "marea_de_acero",
+   "orden": 1,
+   "nombre": {
+    "es": "Marea de Acero",
+    "en": "Tide of Steel"
+   },
+   "descripcion": {
+    "es": "Un desembarco en la costa de Europa y el largo avance tierra adentro. El sargento Julián Arce y la 3.ª Compañía del Batallón Gaviota cruzan playas, setos, campanarios y muelles hasta el cruce de caminos donde se decide todo.",
+    "en": "A landing on the coast of Europe and the long push inland. Sergeant Julián Arce and Third Company of the Seagull Battalion fight across beaches, hedgerows, bell towers and docks to the crossroads where everything will be decided."
+   },
+   "personajes": [
+    {
+     "id": "arce",
+     "nombre": "Sargento Julián Arce",
+     "descripcion": {
+      "es": "Protagonista. Jefe de escuadra de la 3.ª Compañía del Batallón Gaviota. Antiguo pescador, habla poco y escucha mucho.",
+      "en": "Protagonist. Squad leader of Third Company, Seagull Battalion. A former fisherman who says little and listens a lot."
+     }
+    },
+    {
+     "id": "vidal",
+     "nombre": "Cabo Nora Vidal",
+     "descripcion": {
+      "es": "Radiotelegrafista de la compañía. Voz tranquila incluso bajo el fuego; es la que une a la escuadra con el resto del mundo.",
+      "en": "The company's radio operator. A calm voice even under fire; she is the squad's link with the rest of the world."
+     }
+    },
+    {
+     "id": "molina",
+     "nombre": "Soldado Pepe «Chispas» Molina",
+     "descripcion": {
+      "es": "Ingeniero y zapador. Bromista incorregible, capaz de desarmar una mina mientras silba.",
+      "en": "Engineer and sapper. An incorrigible joker who can disarm a mine while whistling."
+     }
+    },
+    {
+     "id": "duret",
+     "nombre": "Claire Duret",
+     "descripcion": {
+      "es": "Enlace de la resistencia local. Conoce cada callejón del puerto y cada granja del valle.",
+      "en": "Liaison for the local resistance. She knows every alley of the harbour and every farm in the valley."
+     }
+    },
+    {
+     "id": "halder",
+     "nombre": "Coronel Ruprecht Halder-Sohm",
+     "descripcion": {
+      "es": "Comandante del Eje en la región. Nunca se le ve: solo se le oye, por los altavoces del puerto y por la radio.",
+      "en": "Axis commander of the region. He is never seen, only heard, over the harbour loudspeakers and on the radio."
+     }
+    }
+   ],
+   "prologo": {
+    "es": "Escucha. Bajo la cubierta del transporte, el casco cruje con cada ola y huele a gasóleo y a sal. Cien hombres respiran en la oscuridad. Alguien reza en voz baja; alguien reparte cigarrillos que nadie enciende. Por encima, el viento silba entre los cables y, muy lejos, retumba la costa como un tambor cansado.\nEl sargento Julián Arce escribe una carta apoyada en la rodilla. El lápiz rasca el papel. «Madre: mañana veré otra playa. No se parece a la nuestra. Aquí el mar suena a hierro.»\nA su lado, la cabo Nora Vidal ajusta los auriculares de la radio. Entre chasquidos de estática llega una voz lejana, recortada, que repite números y nombres de mareas.\n«Sargento, confirmado. Esta noche salimos nosotros primero. Antes que nadie.»\nDesde la litera de arriba, Pepe Molina asoma la cabeza. «¿Primero? Qué honor. ¿Dan medalla por llegar pronto o solo por volver?»\nNadie ríe, pero alguien sonríe. Arce dobla la carta, la guarda junto al pecho y escucha el mar. Mañana empieza la Marea de Acero.",
+    "en": "Listen. Below the deck of the troopship the hull groans with every wave, and the air smells of diesel and salt. A hundred men breathe in the dark. Someone prays under his breath; someone hands out cigarettes nobody lights. Overhead, the wind whistles through the rigging and, far away, the coast rumbles like a tired drum.\nSergeant Julián Arce writes a letter against his knee. The pencil scratches the paper. “Mother: tomorrow I'll see another beach. It's nothing like ours. Here the sea sounds like iron.”\nBeside him, Corporal Nora Vidal settles her radio headphones. Through crackles of static comes a distant, broken voice reading numbers and tide times.\n“Sergeant, confirmed. Tonight we go in first. Before anyone else.”\nFrom the bunk above, Pepe Molina pokes his head out. “First? What an honour. Do they give medals for arriving early, or only for coming back?”\nNobody laughs, but someone smiles. Arce folds the letter, tucks it against his chest and listens to the sea. Tomorrow the Tide of Steel begins."
+   },
+   "epilogo": {
+    "es": "El cruce de caminos está en silencio por primera vez en semanas. Se oyen cosas olvidadas: un gallo, una puerta que se abre, el agua de una fuente. Los motores de los tanques se apagan uno a uno, como animales que por fin se tumban a dormir.\nEn la radio de Nora Vidal suena una última vez la voz del coronel Halder-Sohm, ya sin altavoces ni eco. «Mis hombres dejan las armas. Les pido que los traten con decencia.» Luego, solo estática.\nClaire Duret camina entre las casas y llama a la gente por su nombre. Las ventanas se abren despacio.\nPepe Molina se sienta en un muro y, por una vez, no hace ningún chiste. «Sargento, ¿y ahora qué?»\nArce mira el camino que sigue hacia el este. «Ahora escribimos a casa. Y mañana, a seguir andando.»\nNora pliega la antena. Le han llegado órdenes nuevas: un traslado lejos, a un barco, a otro océano. Se despide con un apretón de manos que dura un poco más de la cuenta. «Cuídense. Les estaré escuchando.»\nEl viento mueve el trigo. Ha pasado la marea.",
+    "en": "The crossroads is silent for the first time in weeks. Forgotten sounds return: a rooster, a door opening, water running in a fountain. The tank engines shut down one by one, like animals finally lying down to sleep.\nOn Nora Vidal's radio, Colonel Halder-Sohm's voice comes through one last time, without loudspeakers or echo. “My men are laying down their arms. I ask that you treat them decently.” Then only static.\nClaire Duret walks between the houses calling people by name. Windows open slowly.\nPepe Molina sits on a wall and, for once, has no joke ready. “Sergeant, what now?”\nArce looks at the road running east. “Now we write home. And tomorrow, we keep walking.”\nNora folds the antenna. New orders have arrived for her: a transfer far away, to a ship, on another ocean. Her handshake lasts a moment longer than it should. “Look after yourselves. I'll be listening.”\nThe wind stirs the wheat. The tide has passed."
+   },
+   "misiones": [
+    {
+     "mapa": "cabo_tormenta",
+     "plantilla": "infiltracion",
+     "equipo": "A",
+     "dificultad": "facil",
+     "semilla": 1101,
+     "bots": 6,
+     "hora": "noche",
+     "clima": "niebla",
+     "nombre": {
+      "es": "La víspera",
+      "en": "The Eve"
+     },
+     "capitulo": {
+      "es": "Capítulo 1",
+      "en": "Chapter 1"
+     },
+     "narracion_inicio": {
+      "es": "Medianoche. El motor del bote neumático se apaga y solo queda el chapoteo de los remos. La niebla es tan espesa que el faro de Cabo Tormenta es apenas un latido pálido. Las olas rompen en la arena con un rumor lento, y entre rumor y rumor se oyen botas sobre grava: un centinela que da vueltas para no dormirse.\nNora Vidal susurra por el auricular, con la voz más baja que nunca. «Gaviota Tres, el barco escucha. Ni un disparo, sargento. Si suena la sirena, mañana nos estarán esperando.»\nMolina, a la espalda de Arce, muerde las palabras. «Alicates listos. Si la alambrada canta, canto yo más fuerte.»\nEl casco del bote roza el fondo. Arce salta al agua, que le llega a las rodillas y está helada. Delante, en la niebla, alguien tose y escupe. Hay que moverse despacio. Hay que escuchar.",
+      "en": "Midnight. The dinghy's motor cuts out and only the splash of oars remains. The fog is so thick that the Cabo Tormenta lighthouse is little more than a pale heartbeat. Waves break on the sand with a slow murmur, and between each murmur come boots on gravel: a sentry pacing to stay awake.\nNora Vidal whispers through the earpiece, quieter than ever. “Seagull Three, the ship is listening. Not a single shot, Sergeant. If that siren sounds, they'll be waiting for us tomorrow.”\nBehind Arce, Molina bites off his words. “Cutters ready. If the wire sings, I'll sing louder.”\nThe hull scrapes bottom. Arce drops into knee-deep water, ice cold. Ahead, in the fog, someone coughs and spits. Move slowly. Listen."
+     },
+     "narracion_fin": {
+      "es": "El bote se aleja de la orilla sin ruido. A su espalda, la costa sigue dormida: ninguna sirena, ningún grito. Nora habla por la radio y, por primera vez esa noche, se le nota que sonríe. «Marcas recibidas. La artillería del barco ya sabe dónde mirar.» Molina suspira. «Me debéis una alambrada entera.» Arce no contesta. Mira hacia el faro y piensa en la mañana.",
+      "en": "The dinghy slips away from the shore without a sound. Behind them the coast sleeps on: no siren, no shout. Nora speaks into the radio and, for the first time that night, you can hear her smile. “Markers received. The ship's guns know where to look.” Molina sighs. “You owe me a whole fence.” Arce doesn't answer. He looks back at the lighthouse and thinks about the morning."
+     },
+     "briefing": {
+      "es": "Infiltración nocturna en Cabo Tormenta antes del desembarco. Entra por la playa con niebla, avanza sin ser detectado hasta los puntos marcados y cumple los objetivos en silencio. Evita a los centinelas, muévete agachado cerca de las patrullas y no dispares si no es imprescindible: si salta la alarma, llegarán refuerzos y la misión se complicará.",
+      "en": "Night infiltration at Cabo Tormenta before the landing. Come in over the beach under cover of fog, reach the marked points without being detected and complete the objectives quietly. Avoid the sentries, stay crouched near patrols and only fire if you must: if the alarm goes off, reinforcements will arrive and the mission will get much harder."
+     }
+    },
+    {
+     "mapa": "cabo_tormenta",
+     "plantilla": "desembarco",
+     "equipo": "A",
+     "dificultad": "facil",
+     "semilla": 1102,
+     "bots": 10,
+     "hora": "dia",
+     "clima": "viento",
+     "nombre": {
+      "es": "Cabeza de playa",
+      "en": "Beachhead"
+     },
+     "capitulo": {
+      "es": "Capítulo 2",
+      "en": "Chapter 2"
+     },
+     "narracion_inicio": {
+      "es": "Amanece gris. La lancha de desembarco sube y baja sobre las olas y cada golpe del casco resuena en el estómago. El motor ruge, el agua salpica por la rampa y alguien vomita en silencio. Por encima pasan los cazas, tan bajos que su rugido aplasta todas las voces. A lo lejos, los cañones del barco golpean la costa: un trueno, un silbido largo, otro trueno.\nNora grita para hacerse oír por encima del viento. «¡Treinta segundos! Los nidos que marcasteis anoche están callados, sargento. Los otros no.»\nMolina se aprieta el casco. «Si alguien pierde las botas en la arena, que no me las pida a mí.»\nArce agarra el borde de la rampa. Se oye el chirrido de las cadenas. «Cuando baje, corred. No os paréis en el agua. ¡Vamos, Gaviota!»",
+      "en": "A grey dawn. The landing craft rises and falls on the swell, and every slam of the hull echoes in your stomach. The engine roars, spray comes over the ramp, and someone is quietly sick. Fighters pass overhead, so low their roar flattens every voice. Out at sea, the ship's guns pound the coast: thunder, a long whistle, more thunder.\nNora shouts over the wind. “Thirty seconds! The nests you marked last night are quiet, Sergeant. The others aren't.”\nMolina jams his helmet down. “If anyone loses their boots in the sand, don't come asking for mine.”\nArce grips the edge of the ramp. The chains screech. “When it drops, run. Don't stop in the water. Go, Seagull!”"
+     },
+     "narracion_fin": {
+      "es": "Sobre el faro ondea la bandera aliada y el viento la hace chasquear como un látigo. En la playa, las lanchas siguen llegando; se oyen motores, órdenes y, por fin, alguna risa nerviosa. Nora informa con voz ronca. «Cabeza de playa asegurada. Gaviota Tres, todos presentes.» Molina se deja caer en la arena. «La próxima vez, que nos dejen en el puerto, como a la gente decente.»",
+      "en": "The Allied flag flies over the lighthouse, snapping in the wind like a whip. On the beach the landing craft keep coming; engines, orders and, at last, a few nervous laughs. Nora reports in a hoarse voice. “Beachhead secured. Seagull Three, all present.” Molina drops onto the sand. “Next time, they can drop us at the harbour like decent people.”"
+     },
+     "briefing": {
+      "es": "Desembarco en Cabo Tormenta. Llegarás a la playa en lancha con el resto del batallón y apoyo aéreo. Sal del agua lo antes posible, busca cobertura en la arena y avanza hacia los búnkeres y el faro para tomar las posiciones enemigas. El viento del mar tapa parte de los sonidos: presta atención a las ametralladoras de los búnkeres.",
+      "en": "Landing at Cabo Tormenta. You will reach the beach by landing craft with the rest of the battalion and air support. Get out of the water fast, find cover on the sand and push towards the bunkers and the lighthouse to take the enemy positions. The sea wind masks some sounds: keep an ear on the bunker machine guns."
+     }
+    },
+    {
+     "mapa": "valle_del_trigo",
+     "plantilla": "cazacarros",
+     "equipo": "A",
+     "dificultad": "normal",
+     "semilla": 1103,
+     "bots": 10,
+     "hora": "dia",
+     "clima": "despejado",
+     "nombre": {
+      "es": "Los setos",
+      "en": "The Hedgerows"
+     },
+     "capitulo": {
+      "es": "Capítulo 3",
+      "en": "Chapter 3"
+     },
+     "narracion_inicio": {
+      "es": "Tierra adentro el mundo cambia de sonido. Ya no hay olas: hay abejas, trigo que susurra y setos tan altos y espesos que cada campo es una habitación cerrada. Un perro ladra en una granja vacía. Y, de pronto, por encima de todo, un chirrido de orugas y el gruñido grave de un motor que no es nuestro.\nNora baja la voz. «Reconocimiento confirma blindados en el Valle del Trigo. Se esconden detrás de los setos y disparan a todo lo que asoma.»\nMolina palmea la bolsa de cargas como quien acaricia un gato. «Un tanque es una lata con mal carácter. Hay que acercarse por donde no mira.»\nArce escucha. El motor se para, arranca, vuelve a pararse. «Por el ruido sabremos dónde está. Silencio y paciencia.»",
+      "en": "Inland, the world sounds different. No more waves: there are bees, whispering wheat, and hedgerows so tall and thick that every field is a closed room. A dog barks at an empty farm. And then, above it all, the squeal of tracks and the deep growl of an engine that isn't ours.\nNora lowers her voice. “Recon confirms armour in the Valle del Trigo. They're hiding behind the hedges and firing at anything that shows itself.”\nMolina pats his satchel of charges like someone stroking a cat. “A tank is just a tin can with a bad temper. You get close where it isn't looking.”\nArce listens. The engine stops, starts, stops again. “The noise will tell us where it is. Quiet, and patience.”"
+     },
+     "narracion_fin": {
+      "es": "El último motor enemigo tose y se apaga. Por encima de los setos se eleva un humo negro que el viento arrastra hacia el campanario del pueblo. Vuelven las abejas. Molina se limpia las manos en el pantalón. «¿Veis? Latas con mal carácter.» Nora transmite la noticia y se queda escuchando un momento. «Sargento... desde el campanario de Saint-Aubert alguien nos está mirando.»",
+      "en": "The last enemy engine coughs and dies. Black smoke rises over the hedgerows and the wind carries it towards the village bell tower. The bees come back. Molina wipes his hands on his trousers. “See? Tin cans with a bad temper.” Nora sends the news and then pauses, listening. “Sergeant... someone in the Saint-Aubert bell tower is watching us.”"
+     },
+     "briefing": {
+      "es": "Caza de carros en el Valle del Trigo. Los blindados enemigos se mueven entre setos y granjas. Localízalos por el ruido de los motores y las orugas, acércate por los flancos o por detrás, donde su blindaje es más débil, y destrúyelos con armas anticarro o cargas. No te quedes delante de un cañón.",
+      "en": "Tank hunting in the Valle del Trigo. Enemy armour is moving between hedgerows and farms. Locate the tanks by the sound of their engines and tracks, approach from the flanks or the rear, where their armour is weakest, and destroy them with anti-tank weapons or charges. Never stay in front of a gun barrel."
+     }
+    },
+    {
+     "mapa": "valle_del_trigo",
+     "plantilla": "francotirador",
+     "equipo": "A",
+     "dificultad": "normal",
+     "semilla": 1104,
+     "bots": 12,
+     "hora": "atardecer",
+     "clima": "despejado",
+     "nombre": {
+      "es": "El campanario de Saint-Aubert",
+      "en": "The Bell Tower of Saint-Aubert"
+     },
+     "capitulo": {
+      "es": "Capítulo 4",
+      "en": "Chapter 4"
+     },
+     "narracion_inicio": {
+      "es": "Saint-Aubert huele a pan quemado y a piedra caliente. La plaza está desierta; una contraventana golpea con el viento, una y otra vez. Claire Duret, de la resistencia, espera en la puerta de la iglesia con una llave enorme en la mano.\n«El enemigo se ha ido del campanario esta mañana, pero volverán al anochecer. Desde arriba se domina todo el valle.»\nLa escalera de caracol sube a oscuras; cada peldaño cruje y la cuerda de la campana roza la pared. Arriba, el aire es fresco y se oye el valle entero: carros lejanos, órdenes en otro idioma, el trigo agitándose.\nNora habla desde abajo, por la radio. «Vienen por el camino del molino y por los huertos. Muchos, sargento.»\nArce apoya el fusil en la piedra. «Que vengan. Desde aquí los oigo antes de que me vean.»",
+      "en": "Saint-Aubert smells of burnt bread and warm stone. The square is deserted; a shutter bangs in the wind, again and again. Claire Duret of the resistance waits at the church door with a huge key in her hand.\n“The enemy left the bell tower this morning, but they'll be back at dusk. From up there you can see the whole valley.”\nThe spiral staircase climbs into darkness; every step creaks, and the bell rope brushes the wall. At the top the air is cool and the whole valley is audible: distant carts, orders in another language, the wheat rippling.\nNora speaks from below, on the radio. “They're coming by the mill road and through the orchards. A lot of them, Sergeant.”\nArce rests his rifle on the stone. “Let them come. Up here I hear them before they see me.”"
+     },
+     "narracion_fin": {
+      "es": "Cae la noche y el valle se queda quieto. Arce baja la escalera con las piernas entumecidas. Al tocar el suelo, Claire hace sonar la campana una sola vez, larga y grave, y desde las granjas responden voces. «Es para que sepan que el pueblo es nuestro otra vez.» Luego baja la voz. «Tengo un trabajo para usted, sargento. En el puerto. Y necesitará otro uniforme.»",
+      "en": "Night falls and the valley goes still. Arce comes down the stairs on numb legs. As he reaches the floor, Claire rings the bell once, long and deep, and voices answer from the farms. “So they know the village is ours again.” Then she lowers her voice. “I have a job for you, Sergeant. At the harbour. And you'll need a different uniform.”"
+     },
+     "briefing": {
+      "es": "Francotirador en el campanario de Saint-Aubert. Sube a lo alto de la torre y mantén la posición contra las oleadas enemigas que llegan por el valle. Usa la altura y el oído: escucha por dónde se acercan, apunta con calma y no dejes que lleguen a la iglesia. Cada oleada será más fuerte que la anterior.",
+      "en": "Sniper in the Saint-Aubert bell tower. Climb to the top of the tower and hold your position against the enemy waves coming up the valley. Use the height and your ears: listen to where they approach, aim calmly and do not let them reach the church. Each wave will be stronger than the last."
+     }
+    },
+    {
+     "mapa": "puerto_esperanza",
+     "plantilla": "sigilo",
+     "equipo": "A",
+     "dificultad": "normal",
+     "semilla": 1105,
+     "bots": 10,
+     "hora": "noche",
+     "clima": "despejado",
+     "nombre": {
+      "es": "Papeles",
+      "en": "Papers"
+     },
+     "capitulo": {
+      "es": "Capítulo 5",
+      "en": "Chapter 5"
+     },
+     "narracion_inicio": {
+      "es": "Puerto Esperanza nunca duerme del todo. Las grúas chirrían, las cadenas golpean los cascos de los barcos y las gaviotas discuten sobre los tejados. Por los altavoces del muelle, una voz educada y metálica repite avisos de toque de queda: es el coronel Halder-Sohm, que habla a la ciudad como si fuera suya.\nEn un almacén que huele a pescado y a brea, Claire Duret abotona el uniforme enemigo que le ha conseguido a Arce. «Le queda grande. Mejor: nadie mira a un soldado desaliñado.»\nNora, escondida con la radio en una barca, susurra. «El oficial de mapas trabaja de noche en el edificio del puerto. Si tiene los planos, los tiene encima o en su mesa.»\nArce guarda el cuchillo en la bota. Fuera, una patrulla pasa cantando. Hay que caminar como uno de ellos y respirar despacio.",
+      "en": "Puerto Esperanza never quite sleeps. Cranes screech, chains knock against hulls, gulls argue on the rooftops. From the dock loudspeakers a polite, metallic voice repeats curfew notices: Colonel Halder-Sohm, speaking to the town as if it belonged to him.\nIn a warehouse that smells of fish and tar, Claire Duret buttons up the enemy uniform she has found for Arce. “It's too big. Good: nobody looks twice at a scruffy soldier.”\nNora, hidden with the radio in a moored boat, whispers. “The map officer works nights in the harbour building. If he has the plans, they're on him or on his desk.”\nArce slides the knife into his boot. Outside, a patrol passes, singing. He has to walk like one of them and breathe slowly."
+     },
+     "narracion_fin": {
+      "es": "Los papeles crujen dentro de la chaqueta. Detrás, el puerto sigue en calma y los altavoces repiten el mismo aviso de siempre: nadie ha dado la alarma. En el almacén, Claire extiende los planos sobre un barril y ahoga una exclamación. «Aquí están todas sus baterías... y una granja marcada en rojo.» Nora escucha la radio y palidece. «Sargento, han derribado un bombardero cerca de esa granja. Hay supervivientes.»",
+      "en": "The papers rustle inside his jacket. Behind him, the harbour is still calm and the loudspeakers repeat the usual notice: nobody has raised the alarm. In the warehouse, Claire spreads the plans across a barrel and catches her breath. “All their batteries are here... and a farm marked in red.” Nora listens to the radio and goes pale. “Sergeant, a bomber came down near that farm. There are survivors.”"
+     },
+     "briefing": {
+      "es": "Sigilo nocturno en Puerto Esperanza. Entra en la zona enemiga sin ser descubierto, localiza al oficial que guarda los documentos, neutralízalo en silencio con el cuchillo, roba los papeles y vuelve al punto de partida. Muévete agachado, evita las luces y las patrullas y no corras cerca de los guardias: si dan la alarma, el puerto entero se te echará encima.",
+      "en": "Night stealth in Puerto Esperanza. Get into the enemy area undetected, find the officer who holds the documents, take him out silently with the knife, steal the papers and return to your starting point. Stay crouched, avoid lights and patrols, and don't run near the guards: if they raise the alarm, the whole harbour will come down on you."
+     }
+    },
+    {
+     "mapa": "valle_del_trigo",
+     "plantilla": "rescate",
+     "equipo": "A",
+     "dificultad": "dificil",
+     "semilla": 1106,
+     "bots": 12,
+     "hora": "noche",
+     "clima": "lluvia",
+     "nombre": {
+      "es": "Prisioneros",
+      "en": "Prisoners"
+     },
+     "capitulo": {
+      "es": "Capítulo 6",
+      "en": "Chapter 6"
+     },
+     "narracion_inicio": {
+      "es": "Llueve sin parar. El agua tamborilea sobre los cascos, gotea de los aleros y convierte los caminos en barro que chupa las botas. Es buena noche para no ser oído y mala para todo lo demás.\nClaire guía a la escuadra por un sendero entre manzanos. «La granja de los Lemoine. Tienen a los aviadores en el granero. Uno no puede caminar.»\nDesde la granja llega música de un gramófono, risas y el ladrido ronco de un perro atado.\nMolina tirita. «Con este barro, si me caigo, me encontraréis en primavera.»\nNora habla con la voz más seria de toda la campaña. «Sargento, el mando no puede enviar a nadie más esta noche. Si no los sacamos nosotros, no los saca nadie.»\nArce se seca la cara con la manga, inútilmente. «Entonces los sacamos nosotros.»",
+      "en": "It won't stop raining. Water drums on helmets, drips from the eaves and turns the lanes into mud that sucks at your boots. A good night for not being heard, and a bad one for everything else.\nClaire leads the squad along a path between apple trees. “The Lemoine farm. They're holding the airmen in the barn. One of them can't walk.”\nFrom the farmhouse come gramophone music, laughter and the hoarse barking of a chained dog.\nMolina shivers. “In this mud, if I fall over, you'll find me in spring.”\nNora speaks in the most serious voice of the whole campaign. “Sergeant, command can't send anyone else tonight. If we don't get them out, nobody will.”\nArce wipes his face with his sleeve, uselessly. “Then we get them out.”"
+     },
+     "narracion_fin": {
+      "es": "El jeep arranca con un rugido y se aleja patinando en el barro. Detrás, en la granja, por fin suenan silbatos y gritos, pero ya es tarde. El aviador herido murmura algo en voz baja; Claire le sujeta la mano. «Dice que nunca había oído una lluvia tan bonita.» Nora cierra la transmisión. «Todos fuera. Mañana, el cruce de caminos.»",
+      "en": "The jeep roars off and slides away through the mud. Behind them, at the farm, whistles and shouts finally ring out, but it's too late. The wounded airman murmurs something; Claire holds his hand. “He says he's never heard such beautiful rain.” Nora closes the channel. “Everyone's out. Tomorrow, the crossroads.”"
+     },
+     "briefing": {
+      "es": "Rescate nocturno bajo la lluvia en el Valle del Trigo. Acércate a la granja donde retienen al prisionero, elimina o esquiva a los guardias, libéralo y llévalo de vuelta a la zona segura. El prisionero te seguirá: no corras demasiado lejos de él y protégelo durante la huida. La lluvia tapa tus pasos, pero también los del enemigo.",
+      "en": "Night rescue in the rain in the Valle del Trigo. Approach the farm where the prisoner is held, take out or slip past the guards, free him and bring him back to the safe zone. The prisoner will follow you: don't get too far ahead and protect him during the escape. The rain covers your footsteps, but it covers the enemy's too."
+     }
+    },
+    {
+     "mapa": "valle_del_trigo",
+     "plantilla": "asalto",
+     "equipo": "A",
+     "dificultad": "dificil",
+     "semilla": 1107,
+     "bots": 16,
+     "hora": "dia",
+     "clima": "tormenta",
+     "nombre": {
+      "es": "Tormenta de hierro",
+      "en": "Iron Storm"
+     },
+     "capitulo": {
+      "es": "Capítulo 7",
+      "en": "Chapter 7"
+     },
+     "narracion_inicio": {
+      "es": "El cielo se ha puesto negro y no es solo humo. Retumban truenos de verdad entre los disparos de artillería, y cuesta distinguir unos de otros. En el camino, decenas de motores calientan a la vez: tanques, camiones, jeeps. El suelo vibra bajo las botas.\nPor la radio, entre chisporroteos, llega la voz del coronel Halder-Sohm, que ha descubierto la frecuencia aliada. «Sargento Arce, ¿verdad? Su fama le precede. El cruce es mío. Den media vuelta y nadie más tendrá que morir hoy.»\nNora corta la transmisión con un golpe seco. «No le hagas caso. Las órdenes son las mismas: tomar el cruce entero.»\nMolina, por una vez, habla en serio. «Sargento... ha sido un honor llegar pronto.»\nArce se levanta. «Todavía no hemos llegado. ¡Gaviota, adelante!»",
+      "en": "The sky has turned black, and not only from smoke. Real thunder rolls between the artillery rounds, and it is hard to tell one from the other. On the road, dozens of engines warm up at once: tanks, trucks, jeeps. The ground trembles beneath your boots.\nThrough the crackle of the radio comes Colonel Halder-Sohm's voice; he has found the Allied frequency. “Sergeant Arce, isn't it? Your reputation precedes you. The crossroads is mine. Turn back, and nobody else has to die today.”\nNora cuts him off with a sharp click. “Ignore him. Orders haven't changed: take the whole crossroads.”\nFor once, Molina speaks seriously. “Sergeant... it's been an honour arriving early.”\nArce stands up. “We haven't arrived yet. Seagull, forward!”"
+     },
+     "narracion_fin": {
+      "es": "La lluvia apaga los últimos incendios. Las banderas aliadas ondean sobre el cruce y los motores enemigos se alejan hacia el este o se callan para siempre. La radio crepita: es Halder-Sohm, con una voz más cansada que orgullosa. «Ustedes ganan, sargento. Que termine.» Arce baja el arma y, por primera vez en muchos días, oye su propia respiración.",
+      "en": "The rain puts out the last fires. Allied flags fly over the crossroads, and the enemy engines either fade away to the east or fall silent for good. The radio crackles: Halder-Sohm, sounding more tired than proud. “You win, Sergeant. Let it end.” Arce lowers his weapon and, for the first time in many days, hears his own breathing."
+     },
+     "briefing": {
+      "es": "Asalto final al cruce de caminos del Valle del Trigo, en plena tormenta. Avanza con todo el batallón, tanques y apoyo aéreo y toma las posiciones enemigas una a una. Usa los vehículos, coordina con tu escuadra y no te quedes al descubierto: los truenos ocultan el sonido de la artillería.",
+      "en": "Final assault on the Valle del Trigo crossroads, in the middle of a storm. Advance with the whole battalion, tanks and air support and take the enemy positions one by one. Use the vehicles, work with your squad and don't stay in the open: the thunder hides the sound of incoming artillery."
+     }
+    }
+   ]
+  },
+  {
+   "id": "arena_y_sed",
+   "orden": 2,
+   "nombre": {
+    "es": "Arena y Sed",
+    "en": "Sand and Thirst"
+   },
+   "descripcion": {
+    "es": "La guerra del desierto, contada desde una patrulla que opera tras las líneas enemigas. La piloto Lucía Ferrer cae en la arena y acaba al frente de la Patrulla del Desierto, perseguida por un cazador de patrullas al que nunca ha visto.",
+    "en": "The desert war, told from a patrol operating behind enemy lines. Pilot Lucía Ferrer crashes in the sand and ends up leading the Desert Patrol, hunted by a patrol-hunter she has never seen."
+   },
+   "personajes": [
+    {
+     "id": "ferrer",
+     "nombre": "Teniente Lucía Ferrer",
+     "descripcion": {
+      "es": "Protagonista. Piloto de reconocimiento derribada sobre el desierto que acaba dirigiendo la Patrulla del Desierto. Terca, precisa y con buen humor seco.",
+      "en": "Protagonist. A reconnaissance pilot shot down over the desert who ends up leading the Desert Patrol. Stubborn, precise, with a dry sense of humour."
+     }
+    },
+    {
+     "id": "idris",
+     "nombre": "Idris",
+     "descripcion": {
+      "es": "Guía nómada de la patrulla. Oye el desierto mejor que nadie: distingue un motor de un camello a kilómetros y lee el viento como un mapa.",
+      "en": "The patrol's nomad guide. He hears the desert better than anyone: he can tell an engine from a camel miles away and reads the wind like a map."
+     }
+    },
+    {
+     "id": "grau",
+     "nombre": "Tobías Grau",
+     "descripcion": {
+      "es": "Mecánico de la patrulla. Mantiene vivos los jeeps con alambre, paciencia y palabrotas en tres idiomas.",
+      "en": "The patrol's mechanic. He keeps the jeeps alive with wire, patience and swearing in three languages."
+     }
+    },
+    {
+     "id": "weinmeister",
+     "nombre": "Capitán Falk Weinmeister",
+     "descripcion": {
+      "es": "Oficial del Eje, francotirador y cazador de patrullas. Metódico, frío y respetuoso con sus enemigos. Deja notas escritas a mano allí donde pasa.",
+      "en": "Axis officer, sniper and patrol-hunter. Methodical, cold and respectful of his enemies. He leaves handwritten notes wherever he goes."
+     }
+    }
+   ],
+   "prologo": {
+    "es": "El desierto tiene su propio silencio, y no es vacío. Es el siseo de la arena que corre sobre la arena, el crujido de una piedra que se enfría de noche, el viento que gime entre las dunas como un perro lejano.\nA tres mil metros, la teniente Lucía Ferrer vuela sola en un caza de reconocimiento. El motor ronronea, la brújula tiembla y la radio solo devuelve estática. Abajo, el mar de arena brilla como chapa caliente.\nEn otro continente, en otra costa, otros soldados se preparan para un desembarco. Aquí la guerra es distinta: se gana con agua, con gasolina y con paciencia.\nDe pronto, el motor tose. Una vez. Dos. Un olor a aceite quemado llena la cabina. Lucía golpea el panel con el puño.\n«Vamos, bonita. No me hagas esto aquí.»\nEl motor se calla. Solo queda el viento silbando contra las alas, cada vez más fuerte, cada vez más cerca del suelo.\nLucía respira hondo, aprieta los dientes y busca con la vista una franja de arena lisa. Así empieza Arena y Sed.",
+    "en": "The desert has its own silence, and it isn't empty. It's the hiss of sand running over sand, the crack of a stone cooling at night, the wind moaning between the dunes like a distant dog.\nTen thousand feet up, Lieutenant Lucía Ferrer flies alone in a reconnaissance fighter. The engine purrs, the compass trembles and the radio returns only static. Below, the sea of sand glitters like hot sheet metal.\nOn another continent, on another coast, other soldiers are preparing for a landing. Here the war is different: it is won with water, with fuel and with patience.\nSuddenly the engine coughs. Once. Twice. A smell of burnt oil fills the cockpit. Lucía thumps the panel with her fist.\n“Come on, beautiful. Don't do this to me here.”\nThe engine dies. Only the wind is left, whistling against the wings, louder and louder, closer and closer to the ground.\nLucía takes a deep breath, sets her jaw and searches for a smooth strip of sand. So begins Sand and Thirst."
+   },
+   "epilogo": {
+    "es": "Amanece sobre las dunas. El viento se ha calmado y por primera vez en meses no trae olor a gasolina ni a pólvora. Junto al fuego del campamento, la tetera de Idris silba despacio.\nTobías Grau cierra el capó del último jeep con un golpe cariñoso. «Ya está. Ha sobrevivido a todo, como nosotros. Un poco más abollado, eso sí.»\nLucía Ferrer sostiene una hoja de papel doblada. La encontraron en el puesto de Weinmeister, escrita con letra pulcra: «A la piloto que oye como un nómada. Si la guerra termina, me gustaría saber cómo suena este desierto sin nosotros.»\nIdris escucha el horizonte con los ojos cerrados. «Suena así. Escuche.» Y no hay nada: solo el viento, la arena, un pájaro lejano.\nPor la radio llega un mensaje del mando. Necesitan pilotos y gente que sepa moverse en silencio en otros frentes, en islas lejanas. Lucía lo lee dos veces y lo guarda.\n«Todavía no», dice. «Hoy, un té.»\nTobías reparte los vasos. El sol sube. El desierto, por fin, descansa.",
+    "en": "Dawn breaks over the dunes. The wind has dropped and, for the first time in months, it carries no smell of fuel or gunpowder. By the campfire, Idris's kettle whistles softly.\nTobías Grau shuts the bonnet of the last jeep with an affectionate thump. “There. It's survived everything, just like us. A bit more dented, mind.”\nLucía Ferrer holds a folded sheet of paper. They found it in Weinmeister's post, written in a neat hand: “To the pilot who hears like a nomad. If the war ends, I would like to know how this desert sounds without us.”\nIdris listens to the horizon with his eyes closed. “It sounds like this. Listen.” And there is nothing: only the wind, the sand, a distant bird.\nA message from command comes over the radio. They need pilots, and people who can move quietly, on other fronts, on faraway islands. Lucía reads it twice and puts it away.\n“Not yet,” she says. “Today, tea.”\nTobías hands round the glasses. The sun climbs. The desert, at last, rests."
+   },
+   "misiones": [
+    {
+     "mapa": "arenas_de_kasbah",
+     "plantilla": "supervivencia",
+     "equipo": "A",
+     "dificultad": "facil",
+     "semilla": 2201,
+     "bots": 6,
+     "hora": "dia",
+     "clima": "viento",
+     "nombre": {
+      "es": "Aterrizaje forzoso",
+      "en": "Forced Landing"
+     },
+     "capitulo": {
+      "es": "Capítulo 1",
+      "en": "Chapter 1"
+     },
+     "narracion_inicio": {
+      "es": "Un golpe seco, un chirrido de metal arrastrándose por la arena y luego silencio. Lucía Ferrer abre la cabina y el calor le cae encima como una manta. El motor gotea aceite que chisporrotea sobre el metal ardiendo.\nTiene una cantimplora medio llena, una pistola, un fusil de supervivencia y una brújula que todavía funciona. A lo lejos, el viento trae un zumbido agudo: motos. Una patrulla enemiga ha visto caer el avión.\n«Muy bien, Lucía», se dice en voz alta, para oír una voz. «Tú querías ver el desierto de cerca.»\nEntonces, entre el viento, oye otra cosa: el tintineo suave de un cascabel y una voz tranquila que la llama desde detrás de una duna.\n«No corra hacia el sol. Venga hacia mí. Y agáchese.»",
+      "en": "A hard impact, the shriek of metal dragging across sand, then silence. Lucía Ferrer opens the canopy and the heat drops on her like a blanket. The engine drips oil that sizzles on the burning metal.\nShe has half a canteen, a pistol, a survival rifle and a compass that still works. In the distance, the wind carries a high-pitched buzz: motorcycles. An enemy patrol saw the plane go down.\n“Well, Lucía,” she says out loud, just to hear a voice. “You wanted to see the desert up close.”\nThen, through the wind, she hears something else: the soft jingle of a bell and a calm voice calling to her from behind a dune.\n“Don't run towards the sun. Come towards me. And keep your head down.”"
+     },
+     "narracion_fin": {
+      "es": "El sol se pone y el aire se enfría de golpe. Junto a una hoguera pequeña, el guía Idris le pasa un cuenco de agua. «Despacio. El desierto castiga a los que beben deprisa.» Un jeep se acerca con el motor carraspeando y un hombre cubierto de grasa salta de él. «Tobías Grau, mecánico. Nos sobra un asiento y nos falta un piloto. ¿Le interesa?»",
+      "en": "The sun sets and the air turns suddenly cold. Beside a small fire, the guide Idris passes her a bowl of water. “Slowly. The desert punishes those who drink too fast.” A jeep pulls up with a wheezing engine and a man covered in grease jumps out. “Tobías Grau, mechanic. We have a spare seat and no pilot. Interested?”"
+     },
+     "briefing": {
+      "es": "Supervivencia en Arenas de Kasbah. Tu avión ha caído tras las líneas enemigas. Resiste el tiempo indicado contra las patrullas que te buscan: aprovecha las dunas y las ruinas para cubrirte, ahorra munición y vigila el viento, que tapa los motores que se acercan. Si aguantas, el guía llegará a recogerte.",
+      "en": "Survival in Arenas de Kasbah. Your plane has gone down behind enemy lines. Hold out for the required time against the patrols hunting for you: use the dunes and ruins for cover, conserve ammunition and mind the wind, which masks approaching engines. If you last long enough, the guide will come for you."
+     }
+    },
+    {
+     "mapa": "arenas_de_kasbah",
+     "plantilla": "sabotaje",
+     "equipo": "A",
+     "dificultad": "facil",
+     "semilla": 2202,
+     "bots": 8,
+     "hora": "noche",
+     "clima": "despejado",
+     "nombre": {
+      "es": "Los camellos de hierro",
+      "en": "The Iron Camels"
+     },
+     "capitulo": {
+      "es": "Capítulo 2",
+      "en": "Chapter 2"
+     },
+     "narracion_inicio": {
+      "es": "Tres jeeps avanzan por la noche con las luces apagadas. Solo se oye el ronroneo bajo de los motores y la arena que golpea los guardabarros. Tobías ha envuelto las piezas sueltas en trapos para que nada tintinee.\nIdris va de pie en el primer jeep, con la cabeza ladeada. «Escuche. Generadores. Y hombres que juegan a las cartas. El aeródromo está detrás de esa loma.»\nLucía conoce bien ese sonido: aviones aparcados en fila, enfriándose, crujiendo. Hace una semana era ella la que dormía junto a uno.\nTobías le pasa una bolsa de cargas. «Mecha corta, teniente. Ponga una en cada camello de hierro y no se quede a mirar. Los fuegos artificiales se ven mejor desde lejos.»\nLucía sonríe en la oscuridad. «Pensaba que los mecánicos amaban las máquinas.»\n«Las nuestras.»",
+      "en": "Three jeeps move through the night with their lights off. All you hear is the low purr of the engines and sand pattering against the mudguards. Tobías has wrapped every loose part in rags so nothing rattles.\nIdris stands in the lead jeep, head tilted. “Listen. Generators. And men playing cards. The airfield is behind that rise.”\nLucía knows that sound well: parked planes in a row, cooling, creaking. A week ago she was the one sleeping beside one.\nTobías hands her a bag of charges. “Short fuses, Lieutenant. One in each iron camel, and don't hang around to watch. Fireworks look better from a distance.”\nLucía smiles in the dark. “I thought mechanics loved machines.”\n“Our own.”"
+     },
+     "narracion_fin": {
+      "es": "Detrás de la loma, el cielo se tiñe de naranja y los estampidos llegan con retraso, sordos, como puertas que se cierran de golpe. Los jeeps vuelan sobre las dunas. Por la radio enemiga, Idris capta una voz serena que da órdenes en otro idioma. Escucha y frunce el ceño. «Es el capitán Weinmeister. Dice que ya sabe que somos tres jeeps.»",
+      "en": "Behind the rise the sky turns orange, and the blasts arrive late and muffled, like doors slamming. The jeeps fly over the dunes. On the enemy radio, Idris picks up a calm voice giving orders in another language. He listens and frowns. “That's Captain Weinmeister. He says he already knows we are three jeeps.”"
+     },
+     "briefing": {
+      "es": "Sabotaje nocturno en Arenas de Kasbah. Llega hasta los objetivos marcados en el aeródromo enemigo, coloca las cargas y aléjate antes de que estallen. Las patrullas vigilan la zona: elimina en silencio a quien se cruce en tu camino y no te quedes junto a una carga encendida. Después, escapa.",
+      "en": "Night sabotage in Arenas de Kasbah. Reach the marked targets at the enemy airfield, plant the charges and get clear before they go off. Patrols are watching the area: quietly deal with anyone in your way and never stay next to a lit charge. Then get out."
+     }
+    },
+    {
+     "mapa": "arenas_de_kasbah",
+     "plantilla": "rescate",
+     "equipo": "A",
+     "dificultad": "normal",
+     "semilla": 2203,
+     "bots": 10,
+     "hora": "noche",
+     "clima": "despejado",
+     "nombre": {
+      "es": "El pozo envenenado",
+      "en": "The Poisoned Well"
+     },
+     "capitulo": {
+      "es": "Capítulo 3",
+      "en": "Chapter 3"
+     },
+     "narracion_inicio": {
+      "es": "Idris se fue al atardecer, solo, a comprobar si el enemigo había envenenado el pozo del oasis. Dijo que volvería antes de medianoche. Ya es más de la una.\nEl campamento está en silencio. Solo se oye el fuego, el viento y a Tobías, que da vueltas sin parar a una llave inglesa.\nLa radio enemiga habla de un prisionero: un hombre del desierto capturado junto al pozo. Weinmeister ordena que lo lleven a la kasbah al amanecer para interrogarlo.\nLucía se levanta y se cuelga el fusil. «Entonces tenemos hasta el amanecer.»\nTobías suelta la llave. «Teniente, hay perros en la kasbah. Y muros altos.»\n«Idris me sacó de la arena cuando nadie más lo habría hecho. Tobías, prepare el jeep.»\nEl motor arranca a la primera. Esta vez, ni siquiera tose.",
+      "en": "Idris left at dusk, alone, to check whether the enemy had poisoned the oasis well. He said he would be back before midnight. It is past one.\nThe camp is silent. There is only the fire, the wind, and Tobías, turning a spanner over and over in his hands.\nThe enemy radio mentions a prisoner: a desert man captured by the well. Weinmeister orders him taken to the kasbah at dawn for questioning.\nLucía stands and shoulders her rifle. “Then we have until dawn.”\nTobías drops the spanner. “Lieutenant, there are dogs at the kasbah. And high walls.”\n“Idris pulled me out of the sand when nobody else would have. Tobías, get the jeep ready.”\nThe engine starts first time. For once, it doesn't even cough."
+     },
+     "narracion_fin": {
+      "es": "Idris camina despacio, frotándose las muñecas. Cuando llegan al jeep, se agacha, coge un puñado de arena y la deja escapar entre los dedos. «El pozo está limpio. Lo comprobé antes de que me cogieran.» Tobías suelta una carcajada de alivio. Idris mira a Lucía. «Usted vino a buscarme. En mi familia, eso no se olvida nunca.»",
+      "en": "Idris walks slowly, rubbing his wrists. When they reach the jeep he crouches, scoops a handful of sand and lets it run through his fingers. “The well is clean. I checked before they caught me.” Tobías bursts out laughing with relief. Idris looks at Lucía. “You came for me. In my family, that is never forgotten.”"
+     },
+     "briefing": {
+      "es": "Rescate nocturno en Arenas de Kasbah. Infíltrate en la zona donde retienen al prisionero, libéralo y llévalo de vuelta a la zona segura. El prisionero te seguirá: protégelo durante la huida y no lo dejes atrás. Evita a las patrullas siempre que puedas; un tiroteo atraerá a toda la guarnición.",
+      "en": "Night rescue in Arenas de Kasbah. Infiltrate the area where the prisoner is being held, free him and bring him back to the safe zone. The prisoner will follow you: protect him during the escape and don't leave him behind. Avoid patrols whenever you can; a firefight will bring the whole garrison down on you."
+     }
+    },
+    {
+     "mapa": "arenas_de_kasbah",
+     "plantilla": "defensa",
+     "equipo": "A",
+     "dificultad": "normal",
+     "semilla": 2204,
+     "bots": 12,
+     "hora": "dia",
+     "clima": "viento",
+     "nombre": {
+      "es": "Tormenta de arena",
+      "en": "Sandstorm"
+     },
+     "capitulo": {
+      "es": "Capítulo 4",
+      "en": "Chapter 4"
+     },
+     "narracion_inicio": {
+      "es": "El horizonte se ha vuelto una pared marrón que avanza. El viento aúlla, la arena raspa la piel y golpea los cascos como granizo fino. A pocos metros ya no se ve nada; solo se oye.\nLos aliados han tomado el oasis y la Patrulla del Desierto debe ayudar a defenderlo hasta que llegue el grueso de las tropas. Pero el enemigo también ha esperado a la tormenta.\nIdris pega la oreja al suelo. «Orugas. Muchas. Vienen del sur y del este. Y hombres a pie detrás.»\nTobías se ata un pañuelo sobre la boca. «Con esta arena no ven nada. Nosotros tampoco.»\nLucía carga el fusil y cierra los ojos un instante para escuchar. «Ellos miran. Nosotros escuchamos. Hoy eso es una ventaja. Que nadie abandone su posición.»",
+      "en": "The horizon has become an advancing brown wall. The wind howls, the sand scours your skin and strikes helmets like fine hail. A few metres away you can see nothing; you can only hear.\nThe Allies have taken the oasis and the Desert Patrol must help hold it until the main force arrives. But the enemy has waited for the storm too.\nIdris presses his ear to the ground. “Tracks. Many. Coming from the south and east. And men on foot behind them.”\nTobías ties a scarf over his mouth. “In this sand they can't see a thing. Neither can we.”\nLucía loads her rifle and closes her eyes for a moment to listen. “They look. We listen. Today that's an advantage. Nobody leaves their post.”"
+     },
+     "narracion_fin": {
+      "es": "La tormenta se retira tan deprisa como llegó y deja un silencio enorme. Las palmeras del oasis siguen en pie, cubiertas de polvo. Llegan los camiones aliados, con el claxon sonando de alegría. Entre los restos de un blindado enemigo, Tobías encuentra una nota escrita a mano y se la da a Lucía: «Buena defensa. Pero las tormentas pasan. F. W.»",
+      "en": "The storm withdraws as fast as it came, leaving an enormous silence. The oasis palms are still standing, coated in dust. Allied trucks arrive, horns blaring with joy. In the wreck of an enemy tank, Tobías finds a handwritten note and hands it to Lucía: “Good defence. But storms pass. F. W.”"
+     },
+     "briefing": {
+      "es": "Defensa del oasis en Arenas de Kasbah durante una tormenta de arena. Mantén las posiciones aliadas contra el ataque enemigo con blindados e infantería. La visibilidad es mínima: guíate por el oído, escucha motores y pasos y no dejes que el enemigo ocupe tus posiciones. Si pierdes una, recupérala cuanto antes.",
+      "en": "Defend the oasis in Arenas de Kasbah during a sandstorm. Hold the Allied positions against an enemy attack with armour and infantry. Visibility is almost nil: navigate by ear, listen for engines and footsteps and don't let the enemy take your positions. If you lose one, win it back as soon as you can."
+     }
+    },
+    {
+     "mapa": "arenas_de_kasbah",
+     "plantilla": "sigilo",
+     "equipo": "A",
+     "dificultad": "normal",
+     "semilla": 2205,
+     "bots": 10,
+     "hora": "noche",
+     "clima": "despejado",
+     "nombre": {
+      "es": "El cuaderno del capitán",
+      "en": "The Captain's Notebook"
+     },
+     "capitulo": {
+      "es": "Capítulo 5",
+      "en": "Chapter 5"
+     },
+     "narracion_inicio": {
+      "es": "La kasbah duerme bajo una luna enorme. Sus muros de barro todavía guardan el calor del día y, al tocarlos, parecen respirar. En el patio, un generador traquetea sin descanso; su ruido tapa los pasos, y también los de los guardias.\nIdris señala con la barbilla una ventana iluminada. «El oficial de Weinmeister duerme allí. Guarda los cuadernos de los campos de minas. Sin ellos, nuestros tanques no pasarán.»\nTobías comprueba el filo del cuchillo de Lucía y se lo devuelve. «Si alguien la ve, grite. Yo haré que el generador se ponga a hacer ruidos raros.»\nLucía se quita las botas y se ata los cordones al cinturón. La arena está fría bajo los pies descalzos. «Diez minutos. Si no vuelvo en veinte, váyanse.»\nIdris niega despacio. «No nos iremos.»",
+      "en": "The kasbah sleeps under an enormous moon. Its mud walls still hold the day's heat and, when you touch them, they seem to breathe. In the courtyard a generator rattles on and on; its noise covers footsteps, the guards' as well as yours.\nIdris nods towards a lit window. “Weinmeister's officer sleeps there. He keeps the minefield notebooks. Without them, our tanks won't get through.”\nTobías checks the edge of Lucía's knife and hands it back. “If anyone sees you, shout. I'll make the generator start making very strange noises.”\nLucía takes off her boots and ties the laces to her belt. The sand is cold under her bare feet. “Ten minutes. If I'm not back in twenty, leave.”\nIdris slowly shakes his head. “We won't leave.”"
+     },
+     "narracion_fin": {
+      "es": "El cuaderno huele a tabaco y a tinta. Junto al fuego, Lucía pasa las hojas: mapas precisos, cada mina numerada, y en la última página una frase en otra caligrafía. Idris la traduce. «Si este cuaderno se pierde, el capitán irá en persona al puerto a proteger el combustible.» Tobías silba. «Entonces ya sabemos dónde va a estar.»",
+      "en": "The notebook smells of tobacco and ink. By the fire, Lucía turns the pages: precise maps, every mine numbered, and on the last page a line in different handwriting. Idris translates. “If this notebook is lost, the captain will go to the harbour in person to protect the fuel.” Tobías whistles. “Then we know where he'll be.”"
+     },
+     "briefing": {
+      "es": "Sigilo nocturno en la kasbah de Arenas de Kasbah. Entra sin ser visto, localiza al oficial que guarda los documentos, neutralízalo en silencio con el cuchillo, roba el cuaderno y vuelve al punto de partida. El ruido del generador ayuda a tapar tus pasos; las luces y las patrullas, no. Si salta la alarma, la guarnición entera saldrá a buscarte.",
+      "en": "Night stealth at the kasbah in Arenas de Kasbah. Get in unseen, find the officer who holds the documents, take him out silently with the knife, steal the notebook and return to your starting point. The generator noise helps cover your footsteps; the lights and patrols don't. If the alarm goes off, the whole garrison will come looking for you."
+     }
+    },
+    {
+     "mapa": "puerto_esperanza",
+     "plantilla": "golpe_de_mano",
+     "equipo": "A",
+     "dificultad": "dificil",
+     "semilla": 2206,
+     "bots": 12,
+     "hora": "noche",
+     "clima": "viento",
+     "nombre": {
+      "es": "El muelle del combustible",
+      "en": "The Fuel Pier"
+     },
+     "capitulo": {
+      "es": "Capítulo 6",
+      "en": "Chapter 6"
+     },
+     "narracion_inicio": {
+      "es": "El puerto de la costa huele a gasóleo, a cuerda mojada y a mar. Por primera vez en meses, Lucía oye olas, y le parecen ruidosas después de tanto silencio de arena. Las grúas crujen con el viento y los bidones de combustible resuenan huecos cuando alguien los golpea.\nTodo lo que mueve los tanques enemigos en el desierto pasa por este muelle. Si arde, el frente se detendrá durante semanas.\nIdris escucha el puerto con desconfianza. «Aquí hay demasiados sonidos. No me gusta. El agua habla más alto que la arena.»\nTobías reparte las cargas con cuidado, como si fueran huevos. «Las grandes para los depósitos. La mecha más larga es para nosotros, para correr.»\nPor un altavoz, una voz serena da órdenes. Lucía ya la reconoce. «Weinmeister está aquí, como decía el cuaderno. Esta noche lo dejamos sin gasolina.»",
+      "en": "The coastal harbour smells of diesel, wet rope and sea. For the first time in months Lucía hears waves, and they seem loud after so much silent sand. The cranes creak in the wind, and fuel drums ring hollow whenever someone knocks against them.\nEverything that moves the enemy tanks in the desert passes through this pier. If it burns, the front will stall for weeks.\nIdris listens to the harbour warily. “Too many sounds here. I don't like it. Water speaks louder than sand.”\nTobías hands out the charges carefully, as if they were eggs. “The big ones for the tanks. The longest fuse is for us, so we can run.”\nOver a loudspeaker, a calm voice gives orders. Lucía recognises it now. “Weinmeister is here, just as the notebook said. Tonight we leave him without fuel.”"
+     },
+     "narracion_fin": {
+      "es": "El muelle arde y el fuego ruge como otra tormenta. Las sirenas aúllan por todo el puerto mientras los jeeps se pierden por la carretera de la costa. El jefe de la guarnición ya no da órdenes. Pero por la radio vuelve a sonar la voz tranquila de siempre. «Teniente Ferrer. Me ha quitado el combustible. Le queda quitarme a mí. Le espero en las dunas.»",
+      "en": "The pier is burning and the fire roars like another storm. Sirens wail across the harbour as the jeeps vanish down the coast road. The garrison commander gives no more orders. But the same calm voice comes over the radio. “Lieutenant Ferrer. You have taken my fuel. Now only I remain. I'll be waiting in the dunes.”"
+     },
+     "briefing": {
+      "es": "Golpe de mano nocturno en el puerto. Infíltrate en la zona enemiga, coloca cargas en el objetivo marcado y vuélalo, y elimina al comandante de la guarnición. Muévete en silencio hasta que estés listo: cuando estallen las cargas, todo el puerto se despertará. Después, sal de allí.",
+      "en": "Night commando raid on the harbour. Infiltrate the enemy area, plant charges on the marked target and blow it up, and eliminate the garrison commander. Move quietly until you're ready: once the charges go off, the whole harbour will wake up. Then get out."
+     }
+    },
+    {
+     "mapa": "arenas_de_kasbah",
+     "plantilla": "duelo",
+     "equipo": "A",
+     "dificultad": "dificil",
+     "semilla": 2207,
+     "bots": 6,
+     "hora": "noche",
+     "clima": "viento",
+     "nombre": {
+      "es": "Duelo en las dunas",
+      "en": "Duel in the Dunes"
+     },
+     "capitulo": {
+      "es": "Capítulo 7",
+      "en": "Chapter 7"
+     },
+     "narracion_inicio": {
+      "es": "Noche cerrada en las dunas. El viento cambia de dirección cada pocos minutos y arrastra la arena con un susurro que nunca termina. En algún lugar, ahí fuera, el capitán Weinmeister espera con su fusil y un observador que dirige la artillería.\nLucía va sola. Lo ha decidido ella. Idris le ha enseñado lo último que sabía.\n«Escuche el viento. Cuando sopla hacia usted, le trae sus ruidos. Cuando sopla hacia él, le lleva los suyos. Respire cuando el viento respire.»\nTobías le ha dado un abrazo torpe, que olía a aceite. «Vuelva. No sé conducir y llorar a la vez.»\nAhora no queda nadie. Solo el corazón de Lucía, el roce de la arena y, muy lejos, el chasquido metálico de un cerrojo que alguien mueve con mucho cuidado.",
+      "en": "Pitch-dark night in the dunes. The wind shifts direction every few minutes and drags the sand along with an endless whisper. Somewhere out there, Captain Weinmeister waits with his rifle and a spotter directing the artillery.\nLucía goes alone. It was her decision. Idris has taught her the last things he knew.\n“Listen to the wind. When it blows towards you, it brings you his sounds. When it blows towards him, it carries yours. Breathe when the wind breathes.”\nTobías gave her a clumsy hug that smelled of oil. “Come back. I can't drive and cry at the same time.”\nNow there's no one. Only Lucía's heartbeat, the hiss of the sand and, very far away, the metallic click of a rifle bolt being worked with great care."
+     },
+     "narracion_fin": {
+      "es": "El silencio de las dunas vuelve a ser solo silencio. Lucía encuentra la posición vacía del capitán: un fusil cuidadosamente dejado en el suelo y, debajo de una piedra, una hoja doblada. Al amanecer, el motor del jeep de Tobías suena a lo lejos como la mejor música del mundo. Idris corre hacia ella y no dice nada. No hace falta.",
+      "en": "The silence of the dunes is only silence again. Lucía finds the captain's empty position: a rifle carefully laid on the ground and, under a stone, a folded sheet of paper. At dawn, the sound of Tobías's jeep in the distance is the finest music in the world. Idris runs towards her and says nothing. There's no need."
+     },
+     "briefing": {
+      "es": "Duelo nocturno en Arenas de Kasbah. Estás sola frente a un francotirador enemigo experto y su observador de artillería. Muévete con cuidado, escucha el viento, los disparos y el cerrojo para localizar al tirador, y elimina a los dos. Cuando el observador te detecte, llegarán proyectiles: cambia de posición a menudo.",
+      "en": "Night duel in Arenas de Kasbah. You are alone against an expert enemy sniper and his artillery spotter. Move carefully, listen to the wind, the shots and the rifle bolt to locate the sniper, and take out both of them. When the spotter finds you, shells will follow: change position often."
+     }
+    }
+   ]
+  },
+  {
+   "id": "islas_del_humo",
+   "orden": 3,
+   "nombre": {
+    "es": "Islas del Humo",
+    "en": "Islands of Smoke"
+   },
+   "descripcion": {
+    "es": "La guerra en un archipiélago tropical, contada desde el mar, el aire y la selva. El marinero Ernesto Salas, del destructor Albatros, lucha isla a isla mientras su hermana Rosa cuida a los heridos en un hospital de campaña.",
+    "en": "War in a tropical archipelago, told from the sea, the air and the jungle. Seaman Ernesto Salas of the destroyer Albatros fights island by island while his sister Rosa tends the wounded in a field hospital."
+   },
+   "personajes": [
+    {
+     "id": "ernesto",
+     "nombre": "Marinero Ernesto Salas",
+     "descripcion": {
+      "es": "Protagonista. Marinero del destructor Albatros que aprende el oficio de radio sobre la marcha. Joven, nervioso y valiente cuando hace falta.",
+      "en": "Protagonist. A seaman on the destroyer Albatros who learns radio work on the job. Young, nervous, and brave when it counts."
+     }
+    },
+    {
+     "id": "rosa",
+     "nombre": "Enfermera Rosa Salas",
+     "descripcion": {
+      "es": "Hermana mayor de Ernesto, enfermera en el hospital de campaña de Isla del Faro. Sus cartas son lo que mantiene a Ernesto en pie.",
+      "en": "Ernesto's older sister, a nurse at the Isla del Faro field hospital. Her letters are what keep Ernesto going."
+     }
+    },
+    {
+     "id": "valverde",
+     "nombre": "Capitana de corbeta Inés Valverde",
+     "descripcion": {
+      "es": "Comandante del Albatros. Exigente, justa y con una voz que se oye por encima de cualquier tormenta.",
+      "en": "Commanding officer of the Albatros. Demanding, fair, and with a voice that carries over any storm."
+     }
+    },
+    {
+     "id": "vidal",
+     "nombre": "Cabo Nora Vidal",
+     "descripcion": {
+      "es": "Radiotelegrafista veterana del desembarco en Europa, trasladada al Pacífico. Enseña a Ernesto a escuchar entre la estática.",
+      "en": "A veteran radio operator from the landing in Europe, transferred to the Pacific. She teaches Ernesto to listen through the static."
+     }
+    }
+   ],
+   "prologo": {
+    "es": "La noche en cubierta tiene su propio idioma. El casco del destructor Albatros corta el agua con un siseo largo; las chimeneas respiran; en algún lugar, una escotilla mal cerrada golpea al ritmo de las olas. Y, por debajo de todo, el zumbido grave de las máquinas, que se mete en los huesos.\nEl marinero Ernesto Salas lee una carta a la luz roja de la sala de radio. Es de su hermana Rosa. «Aquí todo huele a sal y a desinfectante. Los heridos me preguntan por el mar y yo les hablo de ti. No hagas tonterías, hermanito.»\nSe abre la puerta. Entra una mujer de voz tranquila con una taza de café. «Cabo Nora Vidal. Vengo de Europa. Me han dicho que eres el nuevo de la radio.»\n«Solo sé cambiar de frecuencia, cabo.»\nNora se sienta y le pone los auriculares. «Entonces empezamos por lo importante. Cierra los ojos. Debajo de la estática siempre hay algo. Hay que aprender a oírlo.»\nPor el altavoz suena la capitana Valverde: «Rumbo a las islas. Zafarrancho al amanecer.»",
+    "en": "Night on deck has a language of its own. The hull of the destroyer Albatros cuts the water with a long hiss; the funnels breathe; somewhere a badly latched hatch bangs in time with the waves. And beneath it all, the deep hum of the engines that gets into your bones.\nSeaman Ernesto Salas reads a letter by the red light of the radio room. It's from his sister Rosa. “Everything here smells of salt and disinfectant. The wounded ask me about the sea and I tell them about you. Don't do anything stupid, little brother.”\nThe door opens. A woman with a calm voice comes in holding a mug of coffee. “Corporal Nora Vidal. I've come from Europe. I'm told you're the new radio man.”\n“All I know is how to change frequency, Corporal.”\nNora sits down and puts the headphones on him. “Then we start with what matters. Close your eyes. Under the static there's always something. You have to learn to hear it.”\nCaptain Valverde's voice comes over the speaker: “Course for the islands. Battle stations at dawn.”"
+   },
+   "epilogo": {
+    "es": "La lluvia ha parado. Sobre la última isla flota todavía una nube de ceniza, pero el volcán ya solo gruñe de vez en cuando, como un perro viejo. En la playa, las lanchas van y vienen cargadas de heridos, de cajas, de hombres agotados que por fin se ríen.\nErnesto Salas encuentra a su hermana bajo la carpa del hospital, vendando la mano de un marinero. Rosa levanta la vista y deja caer la venda. Durante un rato no se dicen nada. Se oye el mar, el generador, una radio lejana que toca música.\n«Te dije que no hicieras tonterías», dice ella al fin, con la voz rota.\n«Hice las justas.»\nPor la radio portátil llega la voz de Nora Vidal, desde el Albatros. «Salas, aquí la cabo Vidal. Escucha bien la frecuencia de la flota.» Ernesto escucha. Debajo de la estática hay una sola palabra, repetida por cien voces en barcos distintos: alto el fuego.\nLa capitana Valverde hace sonar la sirena del destructor, larga, una sola vez. Los pájaros vuelven a la selva. Las islas, por fin, dejan de humear.",
+    "en": "The rain has stopped. A cloud of ash still hangs over the last island, but the volcano only growls now and then, like an old dog. On the beach the boats come and go, loaded with wounded, crates, and exhausted men who are finally laughing.\nErnesto Salas finds his sister under the hospital tent, bandaging a sailor's hand. Rosa looks up and drops the bandage. For a while neither of them speaks. There is the sea, the generator, a distant radio playing music.\n“I told you not to do anything stupid,” she says at last, her voice breaking.\n“Only as much as I had to.”\nNora Vidal's voice comes over the portable radio from the Albatros. “Salas, Corporal Vidal here. Listen carefully to the fleet frequency.” Ernesto listens. Beneath the static is a single phrase, repeated by a hundred voices on a hundred ships: ceasefire.\nCaptain Valverde sounds the destroyer's siren, long, just once. The birds return to the jungle. At last, the islands stop smoking."
+   },
+   "misiones": [
+    {
+     "mapa": "archipielago_coral",
+     "plantilla": "contrafrancotirador",
+     "equipo": "A",
+     "dificultad": "facil",
+     "semilla": 3301,
+     "bots": 6,
+     "hora": "dia",
+     "clima": "niebla",
+     "nombre": {
+      "es": "Rumbo a la niebla",
+      "en": "Into the Fog"
+     },
+     "capitulo": {
+      "es": "Capítulo 1",
+      "en": "Chapter 1"
+     },
+     "narracion_inicio": {
+      "es": "La niebla ha envuelto el archipiélago como algodón mojado. El Albatros avanza a paso de tortuga y la sonda hace ping, ping, ping contra los arrecifes. Detrás vienen los barcos del convoy, invisibles: solo se oyen sus sirenas, graves, llamándose unos a otros.\nEn la isla de fondeo, el grupo de tierra descarga cajas en la playa. Ernesto está entre ellos. Las olas lamen la arena; los cangrejos crujen entre las rocas; y, de vez en cuando, un disparo seco cae desde la selva.\nLa capitana Valverde habla por radio, cortante. «Tiradores en los árboles. No podemos descargar con ellos ahí. Salas, tú tienes buen oído. Encuéntralos.»\nNora añade en voz baja: «Cada disparo tiene su eco. Cuenta el tiempo entre el chasquido y el eco y sabrás a qué distancia está.»\nErnesto traga saliva y se adentra en la niebla.",
+      "en": "The fog has wrapped the archipelago like wet cotton. The Albatros creeps forward, and the sounder goes ping, ping, ping against the reefs. The convoy ships follow, invisible: all you hear are their deep sirens, calling to one another.\nOn the anchorage island, the shore party is unloading crates on the beach. Ernesto is among them. Waves lap at the sand; crabs click among the rocks; and every so often a sharp shot falls from the jungle.\nCaptain Valverde comes over the radio, clipped. “Snipers in the trees. We can't unload with them there. Salas, you've got good ears. Find them.”\nNora adds quietly, “Every shot has its echo. Count the time between the crack and the echo and you'll know how far away he is.”\nErnesto swallows and steps into the fog."
+     },
+     "narracion_fin": {
+      "es": "Los disparos desde la selva se han callado. En la playa vuelve el ruido bueno: cajas que caen en la arena, cabos que se tensan, marineros que silban. Nora le da una palmada en la espalda. «Para ser tu primer día, no ha estado mal.» Ernesto se sienta en una caja y escribe dos líneas a Rosa: «Hoy he escuchado la selva. Da miedo, pero se le puede entender.»",
+      "en": "The shots from the jungle have stopped. The good noise returns to the beach: crates dropping on sand, lines pulled taut, sailors whistling. Nora slaps him on the back. “Not bad for your first day.” Ernesto sits on a crate and writes two lines to Rosa: “Today I listened to the jungle. It's frightening, but you can understand it.”"
+     },
+     "briefing": {
+      "es": "Contrafrancotirador en el Archipiélago del Coral, con niebla. Varios tiradores enemigos están escondidos en la selva. Localízalos por el sonido de sus disparos y su eco, acércate cubierto y elimínalos. Cuando hayas acabado con ellos, toma la posición marcada para asegurar la zona de descarga.",
+      "en": "Counter-sniper mission in the Archipiélago del Coral, in fog. Several enemy snipers are hidden in the jungle. Track them by the sound of their shots and the echo, close in under cover and take them out. Once they are dealt with, capture the marked position to secure the unloading area."
+     }
+    },
+    {
+     "mapa": "archipielago_coral",
+     "plantilla": "infiltracion",
+     "equipo": "A",
+     "dificultad": "facil",
+     "semilla": 3302,
+     "bots": 8,
+     "hora": "noche",
+     "clima": "lluvia",
+     "nombre": {
+      "es": "La estación de radio",
+      "en": "The Radio Station"
+     },
+     "capitulo": {
+      "es": "Capítulo 2",
+      "en": "Chapter 2"
+     },
+     "narracion_inicio": {
+      "es": "Llueve a cántaros sobre el mar. El bote avanza a remo y cada gota que cae sobre el agua suena como un aplauso diminuto. En la isla, la selva gotea, croa y zumba. Arriba, en la colina, una estación de radio enemiga avisa a sus barcos de cada movimiento del convoy.\nNora le ha prestado a Ernesto sus auriculares viejos. «Si cortas sus cables, se quedan sordos. Si además te traes lo que guardan, nosotros oímos todo lo que digan.»\nLa capitana Valverde se despide desde el Albatros. «Volvemos a recogerte antes del amanecer. Sin luces y sin ruido, marinero.»\nEl bote toca la arena. Ernesto salta, se agacha bajo las hojas mojadas y escucha. Sobre su cabeza, en un árbol, una rama cruje. No es el viento: es un centinela que cambia de postura.",
+      "en": "Rain is pouring onto the sea. The boat moves under oars, and every drop on the water sounds like a tiny round of applause. On the island the jungle drips, croaks and hums. Up on the hill, an enemy radio station warns their ships of every move the convoy makes.\nNora has lent Ernesto her old headphones. “Cut their cables and they go deaf. Bring back what they keep in there and we hear everything they say.”\nCaptain Valverde signs off from the Albatros. “We'll pick you up before dawn. No lights and no noise, sailor.”\nThe boat touches sand. Ernesto jumps out, ducks under the wet leaves and listens. Above his head, in a tree, a branch creaks. It isn't the wind: it's a sentry shifting his weight."
+     },
+     "narracion_fin": {
+      "es": "En la sala de radio del Albatros, Nora gira los diales y sonríe por primera vez en toda la noche. «Silencio total en su frecuencia. Están sordos.» Ernesto, empapado y temblando, deja sobre la mesa todo lo que ha traído. La capitana Valverde lo mira de arriba abajo. «Salas, vaya a cambiarse. Y luego vuelva: tenemos un desembarco que preparar.»",
+      "en": "In the Albatros radio room, Nora turns the dials and smiles for the first time all night. “Total silence on their frequency. They've gone deaf.” Ernesto, soaked and shivering, sets everything he has brought on the table. Captain Valverde looks him up and down. “Salas, go and change. Then come back: we have a landing to plan.”"
+     },
+     "briefing": {
+      "es": "Infiltración nocturna en el Archipiélago del Coral, bajo la lluvia. Desembarca en silencio, sube por la selva evitando patrullas y centinelas y cumple los objetivos sin ser detectado. Muévete agachado y no dispares si no es imprescindible: si suena la alarma, llegarán refuerzos.",
+      "en": "Night infiltration in the Archipiélago del Coral, in the rain. Land quietly, climb through the jungle avoiding patrols and sentries, and complete the objectives without being detected. Stay crouched and only fire if you must: if the alarm sounds, reinforcements will arrive."
+     }
+    },
+    {
+     "mapa": "archipielago_coral",
+     "plantilla": "desembarco",
+     "equipo": "A",
+     "dificultad": "normal",
+     "semilla": 3303,
+     "bots": 12,
+     "hora": "dia",
+     "clima": "despejado",
+     "nombre": {
+      "es": "Desembarco en Isla Ceniza",
+      "en": "Landing on Ash Island"
+     },
+     "capitulo": {
+      "es": "Capítulo 3",
+      "en": "Chapter 3"
+     },
+     "narracion_inicio": {
+      "es": "Amanecer en el portaaviones. Los motores de los cazas arrancan uno tras otro, con toses y rugidos, y el viento de cubierta arrastra el olor a gasolina. Abajo, en el agua, las lanchas de desembarco hacen cola junto al casco, golpeándose con las olas.\nIsla Ceniza se recorta en el horizonte: una playa clara, la selva y, en el centro, la pista de aviación que todo el mundo quiere.\nLa capitana Valverde habla por la radio de la flota. «El Albatros cubre la playa con fuego naval. Sin esa pista, nuestros aviones no tienen dónde posarse. Hay que tomarla hoy.»\nNora le aprieta el hombro a Ernesto antes de que baje por la red. «Escucha a tu alrededor. Las balas silban. Si dejas de oír el silbido, es que pasaron lejos.»\nLa lancha se separa del barco. El motor ruge. Rumbo a la playa.",
+      "en": "Dawn on the carrier. Fighter engines start one after another, coughing and roaring, and the deck wind carries the smell of petrol. Down on the water, landing craft queue along the hull, banging against the waves.\nAsh Island stands out on the horizon: a pale beach, the jungle and, in the middle, the airstrip everyone wants.\nCaptain Valverde speaks on the fleet radio. “The Albatros will cover the beach with naval fire. Without that strip, our planes have nowhere to land. We take it today.”\nNora squeezes Ernesto's shoulder before he climbs down the net. “Listen around you. Bullets whistle. If you stop hearing the whistle, they went wide.”\nThe landing craft pulls away from the ship. The engine roars. Heading for the beach."
+     },
+     "narracion_fin": {
+      "es": "El primer caza aliado toca la pista con un chirrido de ruedas y la tropa lo recibe con gritos. Ernesto, con la arena metida hasta en los dientes, se sienta junto a un búnker silencioso. Por la radio, Nora le pasa un mensaje que acaba de llegar del hospital de Isla del Faro. Es de Rosa: «Me dicen que estás en tierra. Ven a verme cuando puedas.»",
+      "en": "The first Allied fighter touches down on the strip with a squeal of tyres and the troops greet it with cheers. Ernesto, with sand even in his teeth, sits by a silent bunker. On the radio, Nora relays a message just in from the Isla del Faro hospital. It's from Rosa: “They tell me you're ashore. Come and see me when you can.”"
+     },
+     "briefing": {
+      "es": "Desembarco en el Archipiélago del Coral. Llegarás en lancha con apoyo naval y aéreo desde el portaaviones. Sal del agua rápido, busca cobertura y avanza tierra adentro para tomar las posiciones enemigas, incluida la zona de la pista. Usa los vehículos que encuentres y no te quedes parado en la playa.",
+      "en": "Landing in the Archipiélago del Coral. You will arrive by landing craft with naval and air support from the carrier. Get out of the water quickly, find cover and push inland to take the enemy positions, including the airstrip area. Use any vehicles you find and don't stop on the beach."
+     }
+    },
+    {
+     "mapa": "archipielago_coral",
+     "plantilla": "vigia",
+     "equipo": "A",
+     "dificultad": "normal",
+     "semilla": 3304,
+     "bots": 10,
+     "hora": "atardecer",
+     "clima": "despejado",
+     "nombre": {
+      "es": "El ojo del atolón",
+      "en": "Eye of the Atoll"
+     },
+     "capitulo": {
+      "es": "Capítulo 4",
+      "en": "Chapter 4"
+     },
+     "narracion_inicio": {
+      "es": "Al otro lado de Isla Ceniza, el enemigo se ha metido bajo tierra. Hay búnkeres y túneles en la ladera; de sus bocas sale un aire frío y húmedo y, a veces, voces que resuenan como dentro de una campana.\nLa escuadra va a tomar la entrada principal. Ernesto no irá con ellos. Lo han subido a una roca alta sobre el atolón, con un fusil de mira y la radio.\nNora lo guía desde el puesto de mando. «Desde arriba lo oyes todo: las olas, los pájaros, los pasos. Tú eres sus ojos, Salas. Si alguien sale de un túnel por detrás de ellos, avisa y dispara.»\nPor la radio, el jefe de escuadra habla jadeando. «Marinero, cúbrenos bien. Hay agujeros por todas partes.»\nEl sol cae hacia el mar. Las cigarras empiezan a cantar. Ernesto apoya la mejilla en la culata y respira despacio.",
+      "en": "On the far side of Ash Island, the enemy has gone underground. There are bunkers and tunnels in the hillside; cold, damp air breathes out of their mouths, and sometimes voices that ring as if inside a bell.\nThe squad is going to take the main entrance. Ernesto won't go with them. They've put him on a high rock above the atoll, with a scoped rifle and the radio.\nNora guides him from the command post. “From up there you hear everything: the waves, the birds, the footsteps. You're their eyes, Salas. If anyone comes out of a tunnel behind them, call it and fire.”\nOn the radio, the squad leader speaks between breaths. “Sailor, cover us well. There are holes everywhere.”\nThe sun sinks towards the sea. The cicadas begin to sing. Ernesto rests his cheek on the stock and breathes slowly."
+     },
+     "narracion_fin": {
+      "es": "La bandera aliada sube sobre la entrada de los túneles. Desde la roca, Ernesto oye a la escuadra gritar su nombre y, por primera vez, se ríe en voz alta. Pero la alegría dura poco. Nora habla por la radio con voz tensa. «Salas, baja de ahí. Hay movimiento enemigo hacia Isla del Faro. Hacia el hospital.»",
+      "en": "The Allied flag goes up over the tunnel entrance. From the rock, Ernesto hears the squad shouting his name and, for the first time, he laughs out loud. But the joy doesn't last. Nora's voice on the radio is tight. “Salas, get down from there. Enemy movement towards Isla del Faro. Towards the hospital.”"
+     },
+     "briefing": {
+      "es": "Vigía en el Archipiélago del Coral. Desde un punto alto, cubre a tu escuadra mientras avanza para tomar la posición enemiga. Escucha los pasos y los disparos, elimina a los enemigos que amenacen a tus compañeros y no dejes que los rodeen. Si tu escuadra cae, la misión fracasa.",
+      "en": "Overwatch in the Archipiélago del Coral. From a high vantage point, cover your squad as they advance to capture the enemy position. Listen for footsteps and gunfire, take out any enemy who threatens your teammates and don't let them be surrounded. If your squad falls, the mission fails."
+     }
+    },
+    {
+     "mapa": "cabo_tormenta",
+     "plantilla": "supervivencia",
+     "equipo": "A",
+     "dificultad": "normal",
+     "semilla": 3305,
+     "bots": 12,
+     "hora": "noche",
+     "clima": "viento",
+     "nombre": {
+      "es": "El hospital",
+      "en": "The Hospital"
+     },
+     "capitulo": {
+      "es": "Capítulo 5",
+      "en": "Chapter 5"
+     },
+     "narracion_inicio": {
+      "es": "Isla del Faro, de noche. El faro gira despacio y su motor zumba como un insecto enorme. Bajo él, en las casas de piedra de los antiguos fareros, está el hospital de campaña: catres, lámparas de aceite, un generador que tose y heridos que respiran con dificultad.\nRosa Salas abraza a su hermano tan fuerte que se le cae el casco. «Eres un idiota. Te dije que no vinieras.»\n«Me dijiste que viniera cuando pudiera.»\nDesde la playa llega el ruido que nadie quería oír: motores de lanchas enemigas, voces, el chasquido de las armas al cargarse.\nLa capitana Valverde habla por radio desde el mar, con el viento rugiendo detrás. «Salas, el Albatros está en camino, pero el temporal nos frena. Aguanten en el hospital hasta que lleguemos. Que no entre nadie.»\nRosa coge una lámpara. «Yo me ocupo de los heridos. Tú ocúpate de que sigan vivos.»",
+      "en": "Isla del Faro, at night. The lighthouse turns slowly and its motor hums like a huge insect. Below it, in the old keepers' stone cottages, is the field hospital: camp beds, oil lamps, a coughing generator and wounded men breathing hard.\nRosa Salas hugs her brother so hard his helmet falls off. “You idiot. I told you not to come.”\n“You told me to come when I could.”\nFrom the beach comes the sound nobody wanted to hear: enemy boat engines, voices, the clack of weapons being loaded.\nCaptain Valverde radios from the sea, the wind roaring behind her. “Salas, the Albatros is on its way, but the gale is slowing us down. Hold the hospital until we get there. Let nobody in.”\nRosa picks up a lamp. “I'll take care of the wounded. You make sure they stay alive.”"
+     },
+     "narracion_fin": {
+      "es": "Una sirena larga corta el viento: el Albatros entra en la bahía con los cañones tronando. Las lanchas enemigas se retiran. En el hospital, Rosa apaga la lámpara y se sienta en el suelo, agotada, junto a su hermano. «Ha sido la noche más larga de mi vida.» Por la radio, Nora trae otra noticia: dos pilotos han caído en la selva de una isla vecina.",
+      "en": "A long siren cuts through the wind: the Albatros sweeps into the bay with its guns thundering. The enemy boats pull back. In the hospital, Rosa puts out her lamp and sits on the floor beside her brother, exhausted. “That was the longest night of my life.” On the radio, Nora brings more news: two pilots have gone down in the jungle of a neighbouring island."
+     },
+     "briefing": {
+      "es": "Supervivencia nocturna en Cabo Tormenta. Defiende la zona del hospital contra las oleadas enemigas que llegan desde la playa y aguanta hasta que llegue la ayuda. El viento tapa los motores y los pasos: escucha con atención, cambia de posición y ahorra munición. Cada minuto cuenta.",
+      "en": "Night survival at Cabo Tormenta. Defend the hospital area against the enemy waves coming up from the beach and hold out until help arrives. The wind masks engines and footsteps: listen carefully, change position and conserve ammunition. Every minute counts."
+     }
+    },
+    {
+     "mapa": "archipielago_coral",
+     "plantilla": "rescate",
+     "equipo": "A",
+     "dificultad": "dificil",
+     "semilla": 3306,
+     "bots": 12,
+     "hora": "noche",
+     "clima": "lluvia",
+     "nombre": {
+      "es": "Pilotos perdidos",
+      "en": "Lost Pilots"
+     },
+     "capitulo": {
+      "es": "Capítulo 6",
+      "en": "Chapter 6"
+     },
+     "narracion_inicio": {
+      "es": "El hidroavión vuela bajo, por debajo de las nubes, y la lluvia golpea el fuselaje como piedrecitas. La piloto, una teniente de voz seca que vino del frente del desierto, habla por encima del ruido de los motores.\n«Los dejo en la playa norte y espero en la ensenada. Tienen hasta que deje de llover. Después, me ven desde cualquier sitio.»\nErnesto asiente. En la radio, Nora sigue la señal débil de los pilotos caídos. «Siguen vivos. Uno está herido. Los tienen en un puesto de guardia en la selva.»\nEl hidroavión se posa sobre el agua con un golpe y un chapoteo. Ernesto salta al mar, que está tibio, y nada hasta la arena. La selva, de noche y con lluvia, es un muro de ruido: agua, ranas, hojas. Y, en algún lugar, risas de soldados alrededor de una radio.",
+      "en": "The seaplane flies low beneath the clouds, rain rattling on the fuselage like pebbles. The pilot, a lieutenant with a dry voice who came from the desert front, speaks over the roar of the engines.\n“I'll drop you on the north beach and wait in the cove. You have until the rain stops. After that, they'll see me from anywhere.”\nErnesto nods. On the radio, Nora is following the faint signal of the downed pilots. “They're still alive. One is wounded. They're being held at a guard post in the jungle.”\nThe seaplane hits the water with a thump and a splash. Ernesto drops into the sea, which is warm, and swims to the sand. The jungle at night, in the rain, is a wall of noise: water, frogs, leaves. And somewhere, soldiers laughing around a radio."
+     },
+     "narracion_fin": {
+      "es": "El hidroavión despega pesado, rozando las olas, con todos a bordo. La piloto se ríe por el intercomunicador. «Rescatar gente perdida en sitios imposibles. Esto ya lo he hecho antes, en otra arena.» El piloto herido aprieta la mano de Ernesto. Por la radio, la capitana Valverde da la orden que todos esperaban y temían: «Mañana, la última isla.»",
+      "en": "The seaplane lifts off heavily, skimming the waves, with everyone aboard. The pilot laughs over the intercom. “Rescuing lost people from impossible places. I've done this before, on different sand.” The wounded pilot squeezes Ernesto's hand. On the radio, Captain Valverde gives the order everyone has been waiting for and dreading: “Tomorrow, the last island.”"
+     },
+     "briefing": {
+      "es": "Rescate nocturno bajo la lluvia en el Archipiélago del Coral. Atraviesa la selva, llega a la posición donde retienen al prisionero, libéralo y llévalo de vuelta a la zona segura. El prisionero te seguirá: protégelo y no te alejes de él. La lluvia y la selva tapan los sonidos; las patrullas son muchas y están alerta.",
+      "en": "Night rescue in the rain in the Archipiélago del Coral. Cross the jungle, reach the position where the prisoner is held, free him and bring him back to the safe zone. The prisoner will follow you: protect him and stay close. Rain and jungle swallow sounds; the patrols are many and alert."
+     }
+    },
+    {
+     "mapa": "archipielago_coral",
+     "plantilla": "asalto",
+     "equipo": "A",
+     "dificultad": "dificil",
+     "semilla": 3307,
+     "bots": 16,
+     "hora": "dia",
+     "clima": "tormenta",
+     "nombre": {
+      "es": "El volcán",
+      "en": "The Volcano"
+     },
+     "capitulo": {
+      "es": "Capítulo 7",
+      "en": "Chapter 7"
+     },
+     "narracion_inicio": {
+      "es": "La última isla tiene un volcán que no ha dejado de rugir en toda la noche. El cielo es una mezcla de nubes de tormenta y ceniza, y la lluvia cae tibia y sucia. Cada pocos minutos la tierra tiembla y el mar responde con un golpe de ola.\nToda la flota está aquí. Los cañones del Albatros truenan, los cazas cruzan por encima de las nubes, las lanchas esperan su turno. Por la radio, cien voces se pisan unas a otras.\nLa capitana Valverde corta el ruido con su voz. «Esta es la última. Después de hoy, nadie más tendrá que bajar a estas playas. Salas, quiero oír su voz en la radio cuando acabe el día.»\nNora habla solo para él. «Debajo de la estática siempre hay algo, ¿recuerdas? Hoy tiene que ser buena noticia.»\nErnesto se ajusta el casco. Rosa le ha cosido una medalla de la Virgen del Mar en el forro.",
+      "en": "The last island has a volcano that has roared all night long. The sky is a mix of storm clouds and ash, and the rain falls warm and dirty. Every few minutes the ground shakes and the sea answers with a surge of waves.\nThe whole fleet is here. The Albatros guns thunder, fighters cross above the clouds, landing craft wait their turn. On the radio, a hundred voices talk over one another.\nCaptain Valverde cuts through the noise. “This is the last one. After today, nobody else will have to come ashore on these beaches. Salas, I want to hear your voice on the radio when the day is done.”\nNora speaks just to him. “Under the static there's always something, remember? Today it has to be good news.”\nErnesto adjusts his helmet. Rosa has sewn a small medal of Our Lady of the Sea into the lining."
+     },
+     "narracion_fin": {
+      "es": "Las banderas aliadas ondean sobre toda la isla y el volcán, como si también estuviera cansado, solo deja escapar un suspiro de humo. Ernesto pulsa el botón de la radio. Le tiembla la voz. «Aquí Salas. Isla tomada. Repito: isla tomada.» Por el altavoz del Albatros se oye a la tripulación aplaudir. Nora no dice nada; solo deja abierto el canal para que él lo oiga.",
+      "en": "Allied flags fly across the whole island, and the volcano, as if it too were tired, lets out only a sigh of smoke. Ernesto presses the radio switch. His voice is shaking. “Salas here. Island taken. I repeat: island taken.” Over the Albatros loudspeaker the crew can be heard applauding. Nora says nothing; she just leaves the channel open so he can hear it."
+     },
+     "briefing": {
+      "es": "Asalto final en el Archipiélago del Coral, bajo una tormenta tropical. Avanza con toda la fuerza aliada, vehículos y apoyo aéreo y naval, y toma las posiciones enemigas una a una. La lluvia, los truenos y el volcán tapan muchos sonidos: no avances solo, usa la cobertura y recupera cualquier posición perdida.",
+      "en": "Final assault in the Archipiélago del Coral, in a tropical storm. Advance with the full Allied force, vehicles, and air and naval support, and take the enemy positions one by one. Rain, thunder and the volcano drown out many sounds: don't advance alone, use cover and retake any position you lose."
+     }
+    }
+   ]
+  }
+ ]
+}

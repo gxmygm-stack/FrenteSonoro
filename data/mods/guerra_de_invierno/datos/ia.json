@@ -1,0 +1,46 @@
+{
+ "_info": "Doctrina de los dos ejércitos: se suma a la dificultad del bot (los números comunes se suman; el resto se toma tal cual).",
+ "doctrina": {
+  "finlandia": {
+   "agresividad": -0.05,
+   "prudencia": 0.15,
+   "flanqueo": 0.6,
+   "moral_base": 0.15,
+   "umbral_retirada": 0.05,
+   "emboscada": 0.95,
+   "infiltracion": 0.8,
+   "ataque_nocturno": 0.85,
+   "golpe_y_retirada_s": 90,
+   "francotiradores": 0.6,
+   "iniciativa": 0.9,
+   "disciplina_fuego": 0.85,
+   "distancia_disparo_emboscada_m": 40,
+   "distancia_preferida_m": [
+    20,
+    150
+   ],
+   "defensa_profundidad": 0.8,
+   "granadas": 0.1,
+   "llamar_artilleria": 0.2
+  },
+  "urss_1939": {
+   "agresividad": 0.15,
+   "prudencia": -0.2,
+   "flanqueo": -0.3,
+   "iniciativa": 0.2,
+   "moral_base": -0.05,
+   "umbral_retirada": -0.05,
+   "oleadas": true,
+   "eje_ametralladora": 0.6,
+   "fuego_y_movimiento": 0.3,
+   "llamar_artilleria": 0.8,
+   "ataque_nocturno": 0.2,
+   "emboscada": 0.05,
+   "distancia_preferida_m": [
+    30,
+    160
+   ],
+   "defensa_profundidad": 0.3
+  }
+ }
+}

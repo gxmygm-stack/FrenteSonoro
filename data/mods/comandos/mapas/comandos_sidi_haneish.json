@@ -1,0 +1,87 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "comandos_sidi_haneish",
+ "orden": 302,
+ "nombre": "Sidi Haneish",
+ "descripcion": "Julio de 1942. Luna llena sobre el desierto egipcio: dieciocho jeeps del SAS en formación de flecha contra un aeródromo de la Luftwaffe.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "desierto",
+ "paisaje": "",
+ "tamano": 1600,
+ "semilla": 194207,
+ "relieve": 0.3,
+ "num_banderas": 7,
+ "num_pueblos": 2,
+ "vegetacion": 0.05,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Bir el Quseir",
+  "La escarpa",
+  "El borde del aeródromo",
+  "La pista de Sidi Haneish",
+  "Los aparcamientos de aviones",
+  "Las tiendas de la guarnición",
+  "La carretera de la costa"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Special Air Service",
+   "nacion": "comandos_britanicos"
+  },
+  "B": {
+   "nombre": "Guarnición del aeródromo",
+   "nacion": "guarnicion_alemana"
+  }
+ },
+ "nombres_pueblos": [
+  "Sidi Haneish",
+  "Fuka"
+ ],
+ "aniversario": "1942-07-26",
+ "clima": {
+  "dinamico": true,
+  "estados": {
+   "despejado": 5,
+   "viento": 2
+  }
+ },
+ "zonas": [
+  {
+   "nombre": "La escarpa",
+   "descripcion": "Un escalón de roca en el desierto que esconde a los jeeps hasta el último momento."
+  },
+  {
+   "nombre": "El borde del aeródromo",
+   "descripcion": "El límite del campo de aviación, marcado con bidones. Aquí los jeeps se ponen en dos columnas."
+  },
+  {
+   "nombre": "Los aparcamientos de aviones",
+   "descripcion": "Filas de bombarderos y transportes alemanes aparcados en la arena, con sus centinelas."
+  },
+  {
+   "nombre": "Las tiendas de la guarnición",
+   "descripcion": "Las tiendas y los barracones de la guarnición del aeródromo, de donde sale la alarma."
+  },
+  {
+   "nombre": "La reunión de los jeeps",
+   "x": 1128,
+   "y": 514,
+   "radio": 45,
+   "ambiente": "campo",
+   "descripcion": "Aquí se juntaron los dieciocho jeeps antes del ataque, con las luces apagadas, bajo la luna llena."
+  }
+ ],
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Los aparcamientos de aviones",
+   "nombre": "Los restos de un Junkers",
+   "texto": "Unos treinta y siete aviones alemanes quedaron destruidos o dañados aquí la noche del 26 al 27 de julio de 1942, bajo las ametralladoras Vickers K de los jeeps del SAS."
+  }
+ ]
+}

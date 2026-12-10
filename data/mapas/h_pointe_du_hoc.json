@@ -1,0 +1,51 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_pointe_du_hoc",
+ "orden": 101,
+ "nombre": "Pointe du Hoc",
+ "descripcion": "Los rangers trepan con cuerdas un acantilado de treinta metros para silenciar la batería que amenaza las dos playas.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "costa",
+ "paisaje": "",
+ "tamano": 1000,
+ "semilla": 14496,
+ "relieve": 0.8,
+ "num_banderas": 5,
+ "num_pueblos": 1,
+ "vegetacion": 0.3,
+ "aviacion": true,
+ "armada": true,
+ "blindados": false,
+ "nombres_banderas": [
+  "Pie del acantilado",
+  "Casamata de observación",
+  "Los cráteres",
+  "La batería",
+  "Carretera de la costa"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Estados Unidos",
+   "nacion": "eeuu"
+  },
+  "B": {
+   "nombre": "Alemania",
+   "nacion": "alemania"
+  }
+ },
+ "nombres_pueblos": [
+  "Saint-Pierre-du-Mont"
+ ],
+ "aniversario": "1944-06-06",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "La batería",
+   "nombre": "Un emplazamiento vacío",
+   "texto": "Los rangers encontraron los cañones retirados de sus casamatas y los inutilizaron tierra adentro."
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+RESISTENCIA Y PARTISANOS (1941-1945)
+Mod de ejemplo de Frente Sonoro. Versión 1.1. Autor: Frente Sonoro (mod de ejemplo). Necesita la versión 1.4.0 del juego o posterior. Licencia: CC BY 4.0 para los textos, los datos, los sonidos y la música, que ha generado el propio proyecto; las voces que se generen con el modelo Phonon tendrán licencia CC BY-NC 4.0 (uso no comercial). Los sonidos de la radio clandestina y de la BBC son síntesis originales: no hay grabaciones reales.
+
+Este mod lleva al juego la guerra de los movimientos de resistencia contra la ocupación alemana en Europa: la resistencia francesa, los partisanos yugoslavos, el Ejército Nacional polaco del levantamiento de Varsovia y la resistencia noruega. Trae cinco ejércitos, cinco mapas, una campaña, dos misiones sueltas, sonidos, música, frases de voz y la traducción al inglés, y es también un ejemplo completo para aprender a hacer un mod: la segunda parte de este texto explica, archivo por archivo y orden por orden, cómo está hecho.
+
+
+PRIMERA PARTE: QUÉ TRAE
+
+Cinco ejércitos de la época de la Segunda Guerra Mundial. La resistencia casi no tiene vehículos: muchos huecos de vehículo valen null, y en los mapas esos vehículos no aparecen.
+
+Resistencia francesa, las Fuerzas Francesas del Interior (el maquis). Armas: subfusil Sten Mk II lanzado en paracaídas; fusil MAS-36 (el de serie) y un viejo Lebel escondido desde 1940; carabina M1 (de serie); fusiles ametralladores Bren (de serie) y FM 24/29 (de serie); MG 34 capturada; MAS-36 de tirador (de serie); revólver modelo 1892 y Colt M1911; pistola silenciada Welrod (de serie); granada Gammon número 82 y granada Mills (de serie); PIAT (de serie); mortero de 2 pulgadas (de serie); explosivo plástico Nobel 808; carga de vía con detonador de presión en lugar de la mina; escopeta de caza de dos cañones; y el receptor clandestino de Radio Londres, en lugar de los prismáticos. Vehículos: el Citroën Traction Avant con un Bren por la ventanilla, la bicicleta (en el mapa de Bretaña) y el puesto de Bren del maquis.
+
+Partisanos yugoslavos, el Ejército Popular de Liberación de Yugoslavia. Armas: fusil Mauser M24 yugoslavo y Kar98k capturado; subfusiles MP 40, PPSh-41 y Sten (de serie); fusil ametrallador ZB vz. 26 y Breda 30 capturada; MG 34 capturada; Kar98k con visor; pistolas Walther P38 y Beretta capturadas; granadas de mango alemanas y SRCM italianas; PIAT y Panzerfaust; mortero italiano Brixia; explosivo plástico; y la radio de maleta B2. Vehículos: la tanqueta italiana L3/35 capturada, el obús de montaña italiano 75/18 (de serie) y el nido de MG 34 partisano.
+
+Armia Krajowa, el Ejército Nacional polaco del levantamiento de Varsovia. Armas: subfusil Błyskawica, fabricado en secreto en Varsovia; Sten y MP 40; fusil Mauser wz. 29 y Kar98k; fusil ametrallador wz. 28 y MG 42 capturada; MG 34 capturada; pistola Vis wz. 35; granadas clandestinas Filipinka y Sidolówka; cóctel molotov (también en el hueco del antitanque, con el PIAT); lanzagranadas wz. 36; y la radio de maleta. Vehículos: el autoblindado Kubuś, hecho en un taller durante el levantamiento, el Panther capturado «Pudel» y la barricada con ametralladora.
+
+Resistencia noruega, Milorg y la Compañía Linge. Armas: fusil Krag-Jørgensen, pistola Colt M1914 de Kongsberg, Sten, Bren, Lee-Enfield de tirador, Welrod, granada Mills, PIAT, mortero de 2 pulgadas, explosivo plástico y la radio de maleta. Vehículo: el pesquero del «autobús de Shetland».
+
+Alemania (fuerzas de ocupación). Usa todas las armas alemanas de serie y, como vehículos, la motocicleta BMW R 75 con sidecar, el semioruga Sd.Kfz. 251, el carro francés Hotchkiss H39 capturado, el Panzer IV, el Bf 109, el Stuka, la lancha de asalto, el antiaéreo Flak 38, el tren blindado (en el hueco de la artillería) y el nido de MG 42.
+
+Doctrinas de guerrilla en la inteligencia de los bots: la resistencia francesa embosca, golpea y se retira, prefiere la noche y no tiene artillería; los partisanos atacan de noche, se infiltran, emboscan y no abandonan a sus heridos; la Armia Krajowa defiende las barricadas en profundidad y ahorra munición; los noruegos se mueven en sigilo, sin disparar si no hace falta; las fuerzas de ocupación se apoyan en sus ametralladoras.
+
+Cinco mapas históricos (Batallas históricas y Partida rápida, época Segunda Guerra Mundial):
+- La meseta del Vercors (julio de 1944). Montaña y bosque; los alemanes atacan, el maquis defiende.
+- Bretaña, la víspera (noche del 5 al 6 de junio de 1944). Setos, la vía férrea, la estación de Malestroit y el río Oust; el maquis de Saint-Marcel ataca en bicicleta.
+- El Sutjeska (junio de 1943). Montañas de Bosnia; los partisanos rompen el cerco.
+- Varsovia: la Ciudad Vieja (agosto de 1944). Ruinas junto al Vístula; los alemanes atacan, la Armia Krajowa defiende.
+- Bergen: el puerto (1943 y 1944). Muelles y montañas; la resistencia noruega contra la guarnición.
+
+Una campaña, «Las voces de la noche», de siete misiones, con prólogo, epílogo y personajes ficticios unidos por la radio de Londres:
+1. Balinovac (junio de 1943): asalto para romper el cerco del Sutjeska con la partisana Mara Petrović.
+2. El aviador de Laksevåg (noviembre de 1943): rescate de un aviador británico derribado en el puerto de Bergen, de noche y en sigilo.
+3. Los violines del otoño (noche del 5 al 6 de junio de 1944): sabotaje de la estación de Malestroit tras el verso de Verlaine en la BBC.
+4. Saint-Marcel (18 de junio de 1944): defender la base del maquis hasta la noche.
+5. El paso de Valchevrière (julio de 1944): emboscada en el Vercors.
+6. La Ciudad Vieja (agosto de 1944): defender las barricadas de Varsovia.
+7. Las alcantarillas (1 de septiembre de 1944): aguantar en las ruinas mientras los demás escapan por las alcantarillas.
+
+Dos misiones sueltas (menú Misiones):
+- Sutjeska: el desfiladero. Emboscada partisana en un camino de montaña.
+- Bergen: el depósito del muelle. Sabotaje nocturno en el puerto.
+
+Quince sonidos nuevos: disparos del Błyskawica, de la escopeta de caza, del Krag-Jørgensen y del ZB 26; la emisora clandestina con su morse; Radio Londres con las cuatro notas de timbal y una voz lejana; la bicicleta; los motores del Citroën y de la moto con sidecar; el tren de mercancías (el motor del tren blindado); la voladura de una vía; el cóctel molotov que se rompe y arde; las campanas tocando a rebato (el grito de la resistencia francesa); la patrulla con perros (el grito de las fuerzas de ocupación); y el grito de los guerrilleros.
+
+Cuatro pistas de música originales: sigilo («noche de lanzamiento»), briefing (un vals lento, «mensajes personales»), combate en calma («el bosque del maquis») y combate en tensión («golpe y retirada»). Su circunstancia termina en _segunda_guerra, así que se suman a la música de serie en todas las partidas de esa época.
+
+Once frases de voz nuevas, en español y en inglés (radio, órdenes, gritos y una del mando), y la traducción al inglés de todos los textos del mod.
+
+
+SEGUNDA PARTE: CÓMO ESTÁ HECHO, ARCHIVO POR ARCHIVO
+
+Todo está en la carpeta data\mods\resistencia. El nombre de la carpeta es el identificador del mod. Para hacer el tuyo, copia esta carpeta con otro nombre, cambia el identificador en mod.json y ve sustituyendo el contenido.
+
+Una regla que este mod sigue en todo: los identificadores nuevos llevan delante «res_» (armas, vehículos y ejércitos) o detrás «_res» (claves de sonido). Varios mods pueden estar activos a la vez y sus datos se mezclan por identificador: si otro mod define también un ejército «resistencia_noruega» o un arma «krag_jorgensen», el último que se carga pisa al otro. Con un prefijo propio no chocas con nadie.
+
+1. mod.json, la ficha: identificador («resistencia»), nombre, autor, versión, la descripción que se oye en el menú Mods, licencia, «activo_por_defecto»: true, «requiere_version»: "1.4.0" y «musica»: "sumar".
+
+2. datos\armas.json. Solo las armas que no existen de serie: cada una es una entrada completa que copia su arma genérica de data\datos\armas.json (subfusil, fusil, pistola, escopeta, granada, explosivo, mina, prismaticos...) y cambia lo que la distingue: nombre, descripción, cargador, cadencia, daño, sonidos, «base» y «nacion». Ejemplos que enseñan algo:
+- res_coctel_molotov es una granada («modo»: "lanzar") con mecha corta, poca explosión, bastante daño contra vehículos y un campo «napalm» pequeño ({"radio": 6, "duracion": 8, "daño": 10}): deja el suelo ardiendo. Su «sonido_explosion» es molotov_estallido_res.
+- res_plastico_808 copia la «carga explosiva» genérica, pero con el sonido de explosión explosion_via_ferrea_res.
+- res_carga_via copia la «mina» genérica: estalla cuando pasa un vehículo.
+- res_receptor_bbc y res_radio_maleta son de la familia prismaticos («modo»: "observar"): marcan al enemigo como los prismáticos, pero suenan a radio.
+- res_escopeta_caza copia la «escopeta» genérica con solo dos cartuchos.
+- Lo demás se toma de serie sin copiarlo: los ejércitos pueden usar directamente mas36, bren, piat, welrod, sten_mk2, mp40, kar98k, panzerfaust... (mira el punto 4).
+
+3. datos\vehiculos.json. Cada vehículo copia su genérico de data\datos\vehiculos.json y cambia lo necesario. La bicicleta (res_bicicleta) es un «jeep» con un solo asiento, sin armas, muy lenta, pequeña y con el motor motor_bicicleta_res; el Citroën es otro «jeep» con un Bren en el asiento de la ventanilla; el tren blindado es una «artilleria» con blindaje 2, tiro directo y el sonido del tren de mercancías como motor; el Panther «Pudel» copia el «tanque» con el cañón largo de 75 de serie. Los asientos con nombres nuevos (ciclista, tirador de la ventanilla, ametrallador del sidecar, patrón...) se escriben enteros.
+
+4. datos\naciones.json. Los cinco ejércitos: res_francia, res_partisanos, res_armia_krajowa, res_noruega y res_ocupacion, todos con «era»: "segunda_guerra". En «armas» se mezclan las armas del mod y las de serie; la primera de cada lista es la de serie del ejército. Para las fuerzas de ocupación no hace falta ninguna arma nueva: su tabla «armas» es una copia de la del ejército alemán de serie (data\datos\naciones.json, «alemania»). En «vehiculos», casi todo es null para la resistencia (no tiene carros ni aviones) y el mapa no pone esos vehículos. Un detalle importante: en los huecos fijos de las clases (pistola, granada, prismaticos, antitanque, mortero...) hay que poner siempre algo, porque una lista vacía hace que el juego use el arma genérica de serie. El «grito» de cada ejército es una clave de sonido: campanas_rebato_res, perros_patrulla_res o clamor_guerrilla_res.
+
+5. datos\ia.json. Solo la parte «doctrina», con una entrada por ejército. Las doctrinas de guerrilla suben «emboscada», «infiltracion», «ataque_nocturno» y «prudencia», bajan la «agresividad», ponen un «golpe_y_retirada_s» (segundos antes de retirarse tras golpear) y dejan «llamar_artilleria» a cero, porque la resistencia no tiene artillería. Compáralas con la del Viet Cong de serie en data\datos\ia.json, que es el mismo estilo.
+
+6. mapas\*.json. Una ficha corta por mapa, copiada de data\mapas\h_bastogne.json. Cambian: «id» (empieza por resistencia_), «orden» (del 340 al 344), «guerra»: "segunda_guerra", «historico»: true, «bioma» (campo, o puerto en Varsovia, por el Vístula, y en Bergen), «paisaje» (montana en el Vercors, el Sutjeska y Bergen; bocage en Bretaña; ruinas en Varsovia), «relieve», «vegetacion», «blindados» y «armada», los «nombres_banderas» reales en orden, de la base del bando A a la del B, con «orden_banderas»: true, los «nombres_pueblos» y los «equipos». En Bretaña, el equipo A cambia su «jeep» por la bicicleta solo en ese mapa: «vehiculos»: {"jeep": "res_bicicleta"}. Ojo: los jeeps y los carros solo aparecen en los mapas con «blindados»: true.
+
+7. fuentes\campanas_resistencia.json. El guion de la campaña según docs\guia_guion_campanas.md, con todos los textos en español y en inglés: prólogo, epílogo, personajes y siete misiones con su mapa, equipo (A o B según el bando del mapa en el que está la resistencia: en el Vercors y en Varsovia es el B), plantilla (asalto, rescate, sabotaje, defensa, emboscada, supervivencia), dificultad, semilla, bots, hora, clima, nombre, capítulo, narraciones y briefing. Se construye con:
+.venv\Scripts\python.exe herramientas\crear_campanas.py --mod data\mods\resistencia
+y el resultado va a campanas\resistencia_voces.json. Al elegir la plantilla, mira qué objetivos genera (PLANTILLAS en juego\simulacion\generador_misiones.py): por ejemplo, «rescate» busca a «el piloto derribado», y por eso la segunda misión rescata a un aviador.
+
+8. misiones\*.json. Las dos misiones sueltas se generaron con un pequeño programa en Python que llama a juego.simulacion.generador_misiones.generar(ficha del mapa, plantilla, equipo, dificultad, semilla, bots, 150, nombre), les pone «id», «hora», «clima» y un briefing escrito a mano, y las guarda en JSON. Sin programar, se pueden crear en el juego (Crear) y copiar desde data\misiones_usuario.
+
+9. sonidos\catalogo.json y los archivos .ogg. Quince claves con el formato de data\sonidos\catalogo.json: clave, categoría, grupo, bucle, descripción, «receta» (familias del Generador de Sonidos Extendidos: arma_fuego, secuencia, ambiente, motor_cilindros, motor, tren, dientes y rodadura para la bicicleta, campana, animal para los perros, multitud, fractura y fuego para el molotov, tambor_bessel para el timbal de la BBC, tono para el morse...), «params», «variantes» y «respaldo». Se generaron con:
+D:\Antigravity\GeneradorSonidosExtendidos\.venv\Scripts\python.exe herramientas\generar_sonidos.py --generador D:\Antigravity\GeneradorSonidosExtendidos --catalogo data\mods\resistencia\sonidos\catalogo.json --salida data\mods\resistencia\sonidos
+Las entradas con «opcional»: true no se generan, por eso los gritos de este mod no lo llevan. Las armas, los vehículos y los ejércitos usan estas claves en «sonido», «sonido_recarga», «sonido_explosion», «motor» y «grito».
+
+10. musica\partituras\*.json. Cuatro partituras escritas con los pasos de la función pieza_json de herramientas\generar_musica.py. Fíjate en el briefing: lleva «compas»: 3 (un vals), el bajo con el patrón «vals3» y la melodía con el estilo «medio3». Se generan con:
+.venv\Scripts\python.exe herramientas\generar_musica.py --mod data\mods\resistencia
+y van a musica\<circunstancia>\. Si una partitura da error, la herramienta lo dice y basta con corregir el paso que falla.
+
+11. voces\frases.json. Once frases nuevas con su grupo y el texto en español y en inglés. Las grabaciones se generan aparte con herramientas\generar_voces.py --mod data\mods\resistencia (y con --narrador, la narración de la campaña).
+
+12. idiomas\en\textos.json. La traducción al inglés de todos los textos en español que no son bilingües (armas, vehículos, asientos, ejércitos, mapas, lugares, misiones sueltas, sonidos y partituras), como un diccionario {"texto en español": "texto en inglés"}.
+
+13. LEEME.txt y LEEME_en.txt: este texto, que se lee en el menú Mods, y su versión en inglés.
+
+Cómo comprobarlo: abre el juego, entra en Mods (tiene que salir activo), mira data\logs\sesion.log por si algún archivo tiene un error y juega sus mapas, su campaña y sus misiones.
+
+
+TERCERA PARTE: RIGOR Y RESPETO
+
+Los personajes son ficticios; las organizaciones, los lugares, las fechas y las armas son reales. La campaña cuenta la vida de gente corriente que decidió resistir, con respeto a todas las personas, sin glorificar la violencia ni ninguna ideología. Las represalias contra la población civil no aparecen nunca en la jugabilidad; cuando las narraciones las mencionan, lo hacen con sobriedad, porque formaron parte de lo que ocurrió y de lo que se recuerda. El jugador nunca ataca a civiles ni a prisioneros.
+
+
+CUARTA PARTE: NOVEDADES DE LA 1.4.0
+
+La versión 1.1 del mod usa los sistemas nuevos de Frente Sonoro 1.4.0. Todo está en JSON: no hace falta programar nada.
+
+Lo que trae:
+- Una radio del comandante propia de cada ejército. La resistencia no tiene baterías ni aviones: en su lugar, la francesa pide un sabotaje con explosivo plástico (pocas explosiones, precisas y lentas en llegar), avisos de su red de informadores por la radio clandestina, un lanzamiento de armas del SOE y que los maquis bajen del monte al toque de las campanas. La noruega usa las cargas de la Compañía Linge, los observadores del puerto (con el mensaje de la BBC), el autobús de Shetland y los hombres de Milorg. La Armia Krajowa tiene los lanzagranadas wz. 36 de la barricada, el humo de las casas en llamas, las enlaces, el lanzamiento aliado sobre Varsovia y una compañía que llega por las alcantarillas. Los partisanos tienen un obús de montaña capturado, exploradores, una columna de mulas y una brigada proletaria, pero no humo. Las fuerzas de ocupación usan el tren blindado como artillería, la avioneta Fieseler Storch, convoyes de camiones y columnas de seguridad que llegan con perros.
+- Tres estados del tiempo nuevos: la llovizna de Bergen, la niebla de la meseta del Vercors y el humo de los incendios de Varsovia. Los cinco mapas tienen clima cambiante.
+- Dos obras nuevas: la barricada de adoquines (Varsovia) y la abatida de troncos (Bretaña, el Sutjeska y el Vercors).
+- Zonas con nombre y descripción en los cinco mapas, con un sitio nuevo en cada uno: los depósitos del puerto de Bergen, el campo de lanzamiento de Saint-Marcel, el cañón del Sutjeska, los sótanos de la Ciudad Vieja y el paso de Valchevrière.
+- Un lugar secreto en cada mapa (la emisora del desván, la granja de La Nouette, el vado de los heridos, la boca de alcantarilla de la plaza Krasiński y los restos de un planeador en Vassieux) y el aniversario de cada uno.
+- Una operación encadenada, «El verano de los levantamientos»: Bretaña, el Vercors y Varsovia, con la resistencia como bando A en las tres fases. En el Vercors y en Varsovia la resistencia es el bando B del mapa, y por eso esas fases llevan «invertir»: true. Refuerzos que se oyen: una cadena de sabotajes para la resistencia y el tren blindado para la ocupación.
+- Rangos de los cinco ejércitos en su idioma. Los partisanos usaron hasta finales de 1943 cargos de mando (borac, desetar, vodnik, komandir) en lugar de grados, y así salen.
+- Dos eventos de la comunidad: los mensajes personales de la BBC (5 de junio) y el aniversario del Levantamiento de Varsovia (1 de agosto).
+- Cinco términos nuevos en el glosario: maquis, mensaje personal, SOE, autobús de Shetland y enlace.
+
+Cómo está hecho:
+
+14. datos\comandante.json. Solo usa «por_nacion», nunca «por_era»: los ejércitos del mod son de la época segunda_guerra, y un cambio por época cambiaría también la radio de las batallas de serie. Cada ejército dice qué cambia de cada habilidad (artilleria, humo, reconocimiento, suministros, refuerzos): «nombre», «descripcion», números, «arma» (el arma cuya explosión suena: res_plastico_808, res_granatnik_wz36 o res_canon_tren_blindado) y «sonido» (radio_clandestina_res, mensaje_bbc_res, campanas_rebato_res, clamor_guerrilla_res, perros_patrulla_res, motor_barca...). «como» dice qué hace una habilidad cuando ya no es lo que su nombre de serie da a entender (el sabotaje funciona «como» la artillería). Con null se quita una habilidad: los partisanos no tienen humo.
+
+15. datos\clima.json. Tres estados nuevos en «estados» (lluvia_bergen, niebla_vercors y humo_incendios), cada uno con «como» (el estado de serie al que suena), «vista», «oido», «barro», «nombre» y «aviso». Los mapas los usan en su campo «clima».
+
+16. datos\logistica.json. Dos tipos de obra en «obras», «tipos»: barricada_res y abatida_res. Cada mapa dice cuáles construyen sus ingenieros con «tipos_obra».
+
+17. Las fichas de mapas\*.json tienen «zonas» (sin «x» ni «y», la descripción de una bandera o un pueblo; con «x», «y», «radio» y «ambiente», un sitio nuevo), «secretos», «aniversario», «clima» y, en cuatro mapas, «tipos_obra».
+
+18. operaciones\res_verano_1944.json. La operación, con sus fases, la narración, «invertir» en las fases en que la resistencia es el bando B del mapa, los «refuerzos» con su «sonido», «arma» y «alfombra», «final_A», «final_B» y «bandos».
+
+19. datos\progresion.json, datos\eventos.json y datos\glosario.json. Los rangos de cada ejército, los eventos (con «id», «nombre» en los dos idiomas, «fecha», «mapa» y «multiplicador») y los términos del glosario (con su texto en español y en inglés). Se añaden a los de serie.
+
+Los textos nuevos en español (zonas, secretos, habilidades, estados del tiempo, obras y la operación) tienen su traducción en idiomas\en\textos.json; el glosario y los eventos ya se escriben en los dos idiomas. Este mod no añade sonidos ni frases de voz nuevas: usa los suyos y los de serie.

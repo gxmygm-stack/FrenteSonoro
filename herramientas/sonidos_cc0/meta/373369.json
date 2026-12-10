@@ -1,0 +1,21 @@
+{
+ "id": "373369",
+ "page": "https://freesound.org/people/sgossner/sounds/373369/",
+ "title": "Glockenspiel - F#6 (glock_medium_G6.wav) by sgossner",
+ "user": "sgossner",
+ "licence": "Creative Commons 0",
+ "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+ "ok": true,
+ "hq": "https://cdn.freesound.org/previews/373/373369_2475994-hq.mp3",
+ "desc": "One-shot from Versilian Studios Chamber Orchestra 2: Community Edition sampling project. CO 2: CE is a 3,000-sample public-domain orchestral sample library designed to give composers and producers the tools they need to create realistic and compelling orchestral mockups. To learn more or make a commercial contribution to help keep the project alive, please visit  http://vis.versilstudios.net/vsco-",
+ "tags": [
+  "fsharp6",
+  "glockenspiel",
+  "midi-note-91",
+  "midi-velocity-63",
+  "multisample",
+  "percussion",
+  "single-note",
+  "vsco-2"
+ ]
+}

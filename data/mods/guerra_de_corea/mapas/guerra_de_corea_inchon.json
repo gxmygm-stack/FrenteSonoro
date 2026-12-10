@@ -1,0 +1,88 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "guerra_de_corea_inchon",
+ "orden": 300,
+ "nombre": "Inchon",
+ "descripcion": "15 de septiembre de 1950. Mareas de diez metros, la isla de Wolmido y los diques del puerto: el desembarco anfibio que cambió la guerra en un día.",
+ "guerra": "corea",
+ "historico": true,
+ "bioma": "costa",
+ "paisaje": "",
+ "tamano": 1300,
+ "semilla": 1509,
+ "relieve": 0.35,
+ "num_banderas": 6,
+ "num_pueblos": 2,
+ "vegetacion": 0.2,
+ "aviacion": true,
+ "armada": true,
+ "blindados": true,
+ "nombres_banderas": [
+  "La playa Verde de Wolmido",
+  "La calzada de Wolmido",
+  "La playa Roja",
+  "El cementerio de la colina",
+  "La playa Azul",
+  "La colina del Observatorio"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Estados Unidos y la ONU",
+   "nacion": "eeuu_corea"
+  },
+  "B": {
+   "nombre": "Corea del Norte",
+   "nacion": "corea_norte"
+  }
+ },
+ "nombres_pueblos": [
+  "Inchon",
+  "Wolmido"
+ ],
+ "helicopteros": true,
+ "aniversario": "1950-09-15",
+ "clima": {
+  "dinamico": true,
+  "estados": {
+   "despejado": 3,
+   "lluvia": 2,
+   "niebla": 1
+  }
+ },
+ "zonas": [
+  {
+   "nombre": "La playa Verde de Wolmido",
+   "descripcion": "La playa de la isla de Wolmido, tomada por los marines con la marea de la mañana del 15 de septiembre."
+  },
+  {
+   "nombre": "La calzada de Wolmido",
+   "descripcion": "Un dique estrecho que une la isla con el puerto. Quien lo cruza está al descubierto de punta a punta."
+  },
+  {
+   "nombre": "La playa Roja",
+   "descripcion": "No es una playa: es un malecón de piedra. Los marines lo escalaron desde las lanchas con escaleras, con la marea de la tarde."
+  },
+  {
+   "nombre": "La colina del Observatorio",
+   "descripcion": "La altura que domina el puerto de Inchon, objetivo de los marines la primera noche."
+  },
+  {
+   "nombre": "Los bancos de fango",
+   "x": 973,
+   "y": 632,
+   "radio": 45,
+   "ambiente": "playa",
+   "descripcion": "Con la marea baja, el puerto se convierte en kilómetros de fango: las lanchas solo pueden llegar a la orilla dos veces al día."
+  }
+ ],
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "La playa Roja",
+   "nombre": "Las escaleras del malecón",
+   "texto": "Aquí murió el teniente de marines Baldomero López al lanzarse sobre su propia granada para salvar a sus hombres, minutos después de escalar el malecón."
+  }
+ ]
+}

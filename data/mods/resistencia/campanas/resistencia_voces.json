@@ -1,0 +1,782 @@
+{
+ "formato": 1,
+ "id": "resistencia_voces",
+ "orden": 340,
+ "guerra": "segunda_guerra",
+ "nacion": "res_francia",
+ "nombre": {
+  "es": "Las voces de la noche",
+  "en": "Voices in the Night"
+ },
+ "descripcion": {
+  "es": "De 1943 a 1944, cuatro personas corrientes de cuatro países ocupados escuchan cada noche la misma radio clandestina y deciden no quedarse quietas: una partisana en las montañas de Bosnia, un saboteador en el puerto de Bergen, una enlace bretona la víspera del Día D, un maquisard del Vercors y una joven del levantamiento de Varsovia. Siete misiones de sabotaje, sigilo, rescate, emboscada y defensa.",
+  "en": "From 1943 to 1944, ordinary people in four occupied countries listen every night to the same clandestine radio and decide not to stand still: a partisan in the mountains of Bosnia, a saboteur in the port of Bergen, a Breton courier on the eve of D-Day, a maquisard of the Vercors and a young woman of the Warsaw Uprising. Seven missions of sabotage, stealth, rescue, ambush and defence."
+ },
+ "personajes": [
+  {
+   "id": "petrovic",
+   "nombre": "Mara Petrović",
+   "descripcion": {
+    "es": "Partisana yugoslava de veinte años, estudiante de Medicina en Belgrado antes de la guerra. Lleva el botiquín y un fusil Mauser, y no deja atrás a ningún herido si puede evitarlo.",
+    "en": "A twenty-year-old Yugoslav partisan who studied medicine in Belgrade before the war. She carries the medical bag and a Mauser rifle, and leaves no wounded behind if she can help it."
+   }
+  },
+  {
+   "id": "brekke",
+   "nombre": "Olav Brekke",
+   "descripcion": {
+    "es": "Saboteador noruego de la Compañía Linge, entrenado en Escocia. Antes de la guerra era electricista en el puerto de Bergen.",
+    "en": "A Norwegian saboteur of the Linge Company, trained in Scotland. Before the war he was an electrician in the port of Bergen."
+   }
+  },
+  {
+   "id": "legoff",
+   "nombre": "Yvonne Le Goff",
+   "descripcion": {
+    "es": "Enlace del maquis de Saint-Marcel, en Bretaña. Hija de un ferroviario; lleva los mensajes en la bicicleta, escondidos en el tubo del manillar.",
+    "en": "Courier for the Saint-Marcel maquis in Brittany. A railwayman's daughter, she carries messages on her bicycle, hidden in the handlebar tube."
+   }
+  },
+  {
+   "id": "vial",
+   "nombre": "Henri Vial",
+   "descripcion": {
+    "es": "Maquisard del Vercors, maestro de escuela en Villard-de-Lans. Subió a la meseta para no ir a trabajar a Alemania.",
+    "en": "A Vercors maquisard and village schoolteacher from Villard-de-Lans. He went up to the plateau to avoid being sent to work in Germany."
+   }
+  },
+  {
+   "id": "nowak",
+   "nombre": "Zofia «Ryś» Nowak",
+   "descripcion": {
+    "es": "Enlace del Ejército Nacional polaco en el levantamiento de Varsovia, de diecisiete años. «Ryś» quiere decir lince: nadie corre como ella entre los escombros.",
+    "en": "A seventeen-year-old courier of the Polish Home Army in the Warsaw Uprising. «Ryś» means lynx: nobody runs through the rubble like her."
+   }
+  }
+ ],
+ "prologo": {
+  "es": "Escucha. Es de noche en media Europa y en muchas casas hay una manta colgada sobre la ventana. Detrás, alguien gira despacio el dial de una radio escondida en un armario, entre ropa vieja. Silbidos, chasquidos, una orquesta lejana que se cuela y se va. Y de pronto, cuatro golpes de timbal: corto, corto, corto, largo. Es Londres.\nEn una granja de Bretaña, Yvonne Le Goff apunta en un papel de fumar frases que no tienen sentido: «El gato tiene sed. Los dados están sobre la mesa.» Son los mensajes personales. Para casi todos no significan nada. Para unos pocos, quieren decir: esta noche.\nEn las montañas de Bosnia, Mara Petrović escucha la misma emisora en otro idioma, sentada junto a un herido que no se queja. En Bergen, Olav Brekke la oye con un auricular pegado a la oreja, en el sótano de una pescadería. En Varsovia, Zofia Nowak, que aún no se ha ganado el nombre de lince, la escucha con sus padres y finge que no le interesa.\nNinguno conoce a los demás. Ninguno es soldado de oficio. Tienen armas viejas, armas lanzadas en paracaídas y armas que han quitado al enemigo, y saben que, si los descubren, lo pagarán ellos y quizá también sus vecinos.\nApaga la luz. Baja la voz. La radio va a hablar.",
+  "en": "Listen. It is night across half of Europe, and in many houses a blanket hangs over the window. Behind it, someone slowly turns the dial of a radio hidden in a wardrobe among old clothes. Whistles, crackles, a distant orchestra drifting in and out. And suddenly, four timpani strokes: short, short, short, long. It is London.\nOn a farm in Brittany, Yvonne Le Goff writes on cigarette paper sentences that make no sense: “The cat is thirsty. The dice are on the table.” These are the personal messages. To almost everyone they mean nothing. To a few, they mean: tonight.\nIn the mountains of Bosnia, Mara Petrović hears the same station in another language, sitting beside a wounded man who does not complain. In Bergen, Olav Brekke hears it through an earpiece pressed to his ear, in the cellar of a fishmonger's. In Warsaw, Zofia Nowak, who has not yet earned the name of lynx, listens with her parents and pretends not to care.\nNone of them knows the others. None of them is a soldier by trade. They have old weapons, weapons dropped by parachute and weapons taken from the enemy, and they know that if they are caught they will pay for it, and perhaps their neighbours too.\nTurn off the light. Lower your voice. The radio is about to speak."
+ },
+ "epilogo": {
+  "es": "Las voces de la noche se fueron apagando de una en una, y no todas como se esperaba.\nEn agosto de 1944, las campanas de París tocaron toda la noche y Yvonne Le Goff las oyó por la radio, en una cocina de Bretaña llena de gente que lloraba. El maquis de Saint-Marcel ya no tenía que esconderse.\nEn el Vercors, Henri Vial volvió a su escuela en otoño. Muchos de sus compañeros no volvieron, y en los pueblos de la meseta la liberación llegó con más silencio que fiesta.\nEn Varsovia, el levantamiento duró sesenta y tres días. El 2 de octubre, el Ejército Nacional se rindió. Zofia Nowak salió de la ciudad en una columna de prisioneros, y detrás de ella la ciudad fue destruida casa por casa. Volvió en 1945 a buscar la calle de sus padres entre los escombros.\nEn Yugoslavia, Mara Petrović entró en Belgrado en octubre de 1944 con la misma bolsa de vendas, ya casi vacía.\nEn Bergen, en mayo de 1945, Olav Brekke vio entrar en el puerto los mismos pesqueros que tantas veces habían cruzado el mar del Norte a escondidas. Esta vez llevaban banderas.\nEsa noche, por primera vez en cinco años, mucha gente encendió la radio sin bajar la voz y sin colgar una manta en la ventana. Sonaron los cuatro golpes de timbal. Y no hubo ningún mensaje personal que descifrar.",
+  "en": "The voices in the night fell silent one by one, and not always as expected.\nIn August 1944 the bells of Paris rang all night, and Yvonne Le Goff heard them on the radio, in a Breton kitchen full of people in tears. The Saint-Marcel maquis no longer had to hide.\nIn the Vercors, Henri Vial went back to his school in the autumn. Many of his comrades did not come back, and in the plateau villages liberation came with more silence than celebration.\nIn Warsaw, the Uprising lasted sixty-three days. On 2 October the Home Army surrendered. Zofia Nowak left the city in a column of prisoners, and behind her the city was destroyed house by house. She came back in 1945 to look for her parents' street among the ruins.\nIn Yugoslavia, Mara Petrović entered Belgrade in October 1944 with the same bag of bandages, almost empty now.\nIn Bergen, in May 1945, Olav Brekke watched the same fishing boats that had so often crossed the North Sea in secret sail into the harbour. This time they were flying flags.\nThat night, for the first time in five years, many people switched on the radio without lowering their voices and without hanging a blanket over the window. The four timpani strokes sounded. And there was no personal message to decipher."
+ },
+ "misiones": [
+  {
+   "formato": 1,
+   "id": "resistencia_voces_1",
+   "nombre": {
+    "es": "Balinovac",
+    "en": "Balinovac"
+   },
+   "plantilla": "asalto",
+   "mapa": "resistencia_sutjeska",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "resistencia_sutjeska",
+    "orden": 342,
+    "nombre": "El Sutjeska",
+    "descripcion": "Junio de 1943. Rodeados por fuerzas alemanas en las montañas entre Bosnia y Montenegro, los partisanos buscan una salida por el cañón del Sutjeska y las alturas de Balinovac, cargando con sus heridos.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "montana",
+    "tamano": 1400,
+    "semilla": 1943,
+    "relieve": 0.8,
+    "num_banderas": 6,
+    "num_pueblos": 2,
+    "vegetacion": 0.8,
+    "aviacion": true,
+    "armada": false,
+    "blindados": false,
+    "nombres_banderas": [
+     "Meseta de Vučevo",
+     "Tjentište",
+     "Vado del Sutjeska",
+     "Montes Zelengora",
+     "Balinovac",
+     "Miljevina"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Partisanos yugoslavos",
+      "nacion": "res_partisanos"
+     },
+     "B": {
+      "nombre": "Fuerzas de ocupación",
+      "nacion": "res_ocupacion"
+     }
+    },
+    "nombres_pueblos": [
+     "Tjentište",
+     "Miljevina"
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "facil",
+   "bots": {
+    "A": 9,
+    "B": 7
+   },
+   "tickets": {
+    "A": 210,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "capturar",
+     "bandera": 1
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 3
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 2
+    },
+    {
+     "tipo": "defender",
+     "bandera": 2,
+     "segundos": 90
+    }
+   ],
+   "semilla": 4101,
+   "briefing": {
+    "es": "Batalla del Sutjeska, junio de 1943. Con los partisanos yugoslavos, rompe el cerco alemán en las alturas de Balinovac: toma las posiciones enemigas una a una y aguanta la última para que pase la columna con los heridos. La niebla y el bosque te protegen; las ametralladoras alemanas vigilan los claros.",
+    "en": "Battle of the Sutjeska, June 1943. With the Yugoslav Partisans, break the German encirclement on the heights of Balinovac: take the enemy positions one by one and hold the last so the column with the wounded can pass. Mist and forest protect you; German machine guns are watching the clearings."
+   },
+   "hora": "dia",
+   "clima": "niebla",
+   "capitulo": {
+    "es": "Capítulo 1",
+    "en": "Chapter 1"
+   },
+   "narracion_inicio": {
+    "es": "Montañas del Sutjeska, 9 de junio de 1943. La niebla sube del río y se queda enganchada en los hayedos. Se oye el agua del cañón, muy abajo, y por encima, a ratos, el zumbido de un avión que busca entre los árboles. Llevan semanas sin dormir más de dos horas seguidas.\nMara Petrović cambia el vendaje de un muchacho que no tendrá más de quince años. Le da el último trozo de pan que le queda y le dice que mañana comerá mejor, aunque no sabe si es verdad.\nEl comisario de la compañía se acerca agachado. Habla bajo, porque en la montaña el sonido viaja lejos. «Estamos rodeados. La única salida es por arriba, por Balinovac. Si rompemos la línea esta noche y por la mañana, los heridos que puedan andar pasarán detrás de nosotros.»\nMara mira la fila de camillas hechas con ramas y mantas. Luego coge el Mauser, se cuelga la bolsa de vendas al hombro y se pone en la fila. Nadie hace discursos. En la niebla, alguien empieza a subir y los demás lo siguen en silencio.",
+    "en": "The Sutjeska mountains, 9 June 1943. Mist rises from the river and snags in the beech woods. You can hear the water in the gorge far below and, now and then, the drone of an aircraft searching among the trees. They have not slept more than two hours at a stretch for weeks.\nMara Petrović changes the dressing of a boy who cannot be more than fifteen. She gives him her last piece of bread and tells him he will eat better tomorrow, though she does not know if it is true.\nThe company commissar comes over, crouching. He speaks softly, because sound carries far in the mountains. “We're surrounded. The only way out is up, through Balinovac. If we break the line tonight and in the morning, the wounded who can walk will get through behind us.”\nMara looks at the row of stretchers made of branches and blankets. Then she takes the Mauser, slings the bag of bandages over her shoulder and joins the line. Nobody makes speeches. In the mist, someone starts to climb and the others follow in silence."
+   },
+   "narracion_fin": {
+    "es": "La línea se rompió en Balinovac y por el hueco pasó la columna, de noche, sin luces. Detrás quedaron muchos compañeros, y no todos los heridos pudieron llevarse: los que se quedaron en el cañón no sobrevivieron. Mara no habla de ello. Esa noche, en un claro, oye por fin la radio de la brigada: Londres hablaba de ellos. «Nos escuchan», le dice al muchacho de los vendajes, que sigue vivo.",
+    "en": "The line broke at Balinovac and the column passed through the gap at night, without lights. Many comrades were left behind, and not all the wounded could be carried: those who stayed in the gorge did not survive. Mara does not talk about it. That night, in a clearing, she finally hears the brigade's radio: London was talking about them. “They can hear us,” she tells the boy with the bandages, who is still alive."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "resistencia_voces_2",
+   "nombre": {
+    "es": "El aviador de Laksevåg",
+    "en": "The Airman of Laksevåg"
+   },
+   "plantilla": "rescate",
+   "mapa": "resistencia_bergen",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "resistencia_bergen",
+    "orden": 344,
+    "nombre": "Bergen: el puerto",
+    "descripcion": "1943 y 1944. Bajo las montañas de Bergen, los pesqueros del «autobús de Shetland» traen armas y radios, y los saboteadores de la Compañía Linge preparan sus cargas contra los barcos y los depósitos del puerto.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "puerto",
+    "paisaje": "montana",
+    "tamano": 1100,
+    "semilla": 1942,
+    "relieve": 0.6,
+    "num_banderas": 6,
+    "num_pueblos": 2,
+    "vegetacion": 0.4,
+    "aviacion": true,
+    "armada": true,
+    "blindados": false,
+    "nombres_banderas": [
+     "Nordnes",
+     "Mercado del pescado",
+     "Bryggen",
+     "Fortaleza de Bergenhus",
+     "Puddefjord",
+     "Laksevåg"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Resistencia noruega",
+      "nacion": "res_noruega"
+     },
+     "B": {
+      "nombre": "Fuerzas de ocupación",
+      "nacion": "res_ocupacion"
+     }
+    },
+    "nombres_pueblos": [
+     "Bergen",
+     "Laksevåg"
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "normal",
+   "bots": {
+    "A": 3,
+    "B": 6
+   },
+   "tickets": {
+    "A": 150,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "sigilo",
+     "bandera": 3,
+     "radio": 30
+    },
+    {
+     "tipo": "rescatar",
+     "bandera": 5,
+     "nombre_objetivo": "el piloto derribado",
+     "radio": 35
+    }
+   ],
+   "semilla": 4102,
+   "sigilo": true,
+   "guardias": true,
+   "alarma": "refuerzos",
+   "refuerzos": 4,
+   "hora": "noche",
+   "clase_recomendada": "comando",
+   "briefing": {
+    "es": "Bergen, noviembre de 1943, de noche y con lluvia. Entra sin ser visto en el puerto ocupado, llega al puesto de guardia de Laksevåg y libera al aviador británico derribado; después, tráelo de vuelta con vida. Evita a los centinelas y a las patrullas con perros: si salta la alarma, llegarán refuerzos.",
+    "en": "Bergen, November 1943, at night in the rain. Slip unseen into the occupied harbour, reach the guard post at Laksevåg and free the downed British airman; then bring him back alive. Avoid the sentries and the dog patrols: if the alarm goes off, reinforcements will come."
+   },
+   "clima": "lluvia",
+   "capitulo": {
+    "es": "Capítulo 2",
+    "en": "Chapter 2"
+   },
+   "narracion_inicio": {
+    "es": "Bergen, noviembre de 1943. Llueve como solo llueve en Bergen: de lado, sin parar, con el viento del fiordo golpeando las ventanas de madera. En el puerto crujen las amarras y suena, de vez en cuando, la sirena de un barco que nadie ve.\nOlav Brekke sube del sótano de la pescadería con el abrigo empapado. Por la radio acaban de confirmarlo: dos noches atrás cayó al fiordo un avión británico. Uno de sus tripulantes llegó nadando a la orilla de Laksevåg y lo tienen encerrado en un puesto de guardia del muelle, hasta que vengan a llevárselo.\nIngrid, la dueña de la pescadería, le pone delante una taza de sucedáneo de café. «El pesquero sale mañana antes del amanecer, Olav. Si el inglés no está a bordo, se queda aquí para siempre.»\nOlav se mete en el bolsillo la pistola Colt y una linterna con el cristal pintado de azul. «Iremos por Nordnes, por los tejados de los almacenes. Sin disparar, si se puede. Con perros, no se puede correr.»\nFuera, la lluvia tapa los pasos. Es la mejor aliada que tienen.",
+    "en": "Bergen, November 1943. It is raining the way it only rains in Bergen: sideways, without end, the wind off the fjord beating against the wooden windows. In the harbour the moorings creak and, now and then, a ship nobody can see sounds its horn.\nOlav Brekke comes up from the fishmonger's cellar in a soaking coat. The radio has just confirmed it: two nights ago a British aircraft came down in the fjord. One of its crew swam ashore at Laksevåg and is locked up in a guard post on the quay until they come to take him away.\nIngrid, who owns the shop, sets a cup of ersatz coffee in front of him. “The fishing boat leaves tomorrow before dawn, Olav. If the Englishman isn't on board, he stays here for good.”\nOlav slips the Colt pistol into his pocket with a torch whose glass is painted blue. “We'll go by Nordnes, over the warehouse roofs. No shooting if we can help it. You can't run with dogs about.”\nOutside, the rain covers every footstep. It is the best ally they have."
+   },
+   "narracion_fin": {
+    "es": "El aviador se llama Hughes, es galés y no deja de dar las gracias en voz baja, en un noruego aprendido en dos frases. Antes del amanecer, el pesquero sale del puerto con el motor al ralentí y la tripulación fingiendo que repara las redes. Hughes va escondido bajo la cubierta, entre cajas de arenques. Olav lo ve alejarse desde el muelle, con las manos en los bolsillos, como un electricista que vuelve del turno de noche.",
+    "en": "The airman's name is Hughes, he is Welsh, and he keeps thanking them quietly in Norwegian learned in two sentences. Before dawn the fishing boat leaves harbour with its engine idling and the crew pretending to mend the nets. Hughes is hidden below deck among crates of herring. Olav watches it go from the quay, hands in his pockets, like an electrician coming home from the night shift."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "resistencia_voces_3",
+   "nombre": {
+    "es": "Los violines del otoño",
+    "en": "The Violins of Autumn"
+   },
+   "plantilla": "sabotaje",
+   "mapa": "resistencia_bretana",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "resistencia_bretana",
+    "orden": 341,
+    "nombre": "Bretaña, la víspera",
+    "descripcion": "Noche del 5 al 6 de junio de 1944. La BBC acaba de leer los versos de Verlaine. Entre los setos del Morbihan, el maquis de Saint-Marcel y los paracaidistas franceses del SAS salen a cortar vías, cables y puentes para que los refuerzos alemanes no lleguen a Normandía.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "bocage",
+    "tamano": 1200,
+    "semilla": 4406,
+    "relieve": 0.35,
+    "num_banderas": 6,
+    "num_pueblos": 2,
+    "vegetacion": 0.7,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Granja de La Nouette",
+     "Landas de Lanvaux",
+     "Saint-Marcel",
+     "La vía férrea",
+     "Estación de Malestroit",
+     "Puente sobre el Oust"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Maquis de Saint-Marcel",
+      "nacion": "res_francia",
+      "vehiculos": {
+       "jeep": "res_bicicleta"
+      }
+     },
+     "B": {
+      "nombre": "Fuerzas de ocupación",
+      "nacion": "res_ocupacion"
+     }
+    },
+    "nombres_pueblos": [
+     "Saint-Marcel",
+     "Malestroit"
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "normal",
+   "bots": {
+    "A": 9,
+    "B": 10
+   },
+   "tickets": {
+    "A": 150,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "llegar",
+     "bandera": 4,
+     "radio": 25
+    },
+    {
+     "tipo": "destruir",
+     "bandera": 5,
+     "vida": 500,
+     "clase_objetivo": "deposito",
+     "nombre_objetivo": "El depósito enemigo"
+    },
+    {
+     "tipo": "llegar",
+     "zona": "Base de Maquis de Saint-Marcel",
+     "radio": 40
+    }
+   ],
+   "semilla": 4103,
+   "briefing": {
+    "es": "Noche del 5 al 6 de junio de 1944. Con el maquis de Saint-Marcel, cruza los setos hasta la vía férrea, vuela el depósito de material de la estación de Malestroit con explosivo plástico y vuelve a la granja de La Nouette. Hay patrullas y un tren blindado vigilando la línea: muévete entre los setos y no te quedes en los caminos.",
+    "en": "Night of 5 to 6 June 1944. With the Saint-Marcel maquis, cross the hedgerows to the railway, blow up the supply depot at Malestroit station with plastic explosive and get back to La Nouette farm. Patrols and an armoured train are watching the line: move along the hedges and keep off the roads."
+   },
+   "hora": "noche",
+   "clima": "lluvia",
+   "capitulo": {
+    "es": "Capítulo 3",
+    "en": "Chapter 3"
+   },
+   "narracion_inicio": {
+    "es": "Bretaña, 5 de junio de 1944, nueve y cuarto de la noche. En la cocina de la granja de La Nouette, veinte personas aguantan la respiración alrededor de una radio. Fuera llueve y sopla el viento. Entre la estática llega la voz de Londres, tranquila, leyendo frases sin sentido. Y entonces, un verso de Verlaine: «Hieren mi corazón con una languidez monótona.»\nNadie grita. Alguien deja la taza muy despacio sobre la mesa. Yvonne Le Goff siente que le tiemblan las piernas. Ese verso quiere decir que el desembarco es esta noche y que todas las vías de tren de Bretaña tienen que estar cortadas antes del amanecer.\nEl jefe del grupo, un antiguo gendarme al que llaman el Capitán, reparte el explosivo plástico en paquetes envueltos en papel de periódico. Huele a almendras. «Yvonne, tú conoces la estación de Malestroit mejor que nadie. Tu padre trabajó allí. El depósito de material está detrás de las cocheras.»\nYvonne asiente. Se pone el impermeable, comprueba el Sten bajo la cesta de la bicicleta y sale a la noche. Esta vez no lleva mensajes. Lleva la respuesta.",
+    "en": "Brittany, 5 June 1944, a quarter past nine at night. In the kitchen at La Nouette farm, twenty people hold their breath around a radio. Outside it is raining and windy. Through the static comes London's calm voice, reading sentences that make no sense. And then a line from Verlaine: “wound my heart with a monotonous languor.”\nNobody shouts. Someone sets their cup down very slowly on the table. Yvonne Le Goff feels her legs shaking. That line means the landing is tonight and every railway line in Brittany must be cut before dawn.\nThe group leader, a former gendarme they call the Captain, hands out the plastic explosive in packets wrapped in newspaper. It smells of almonds. “Yvonne, you know Malestroit station better than anyone. Your father worked there. The supply depot is behind the engine sheds.”\nYvonne nods. She puts on her raincoat, checks the Sten under the bicycle basket and goes out into the night. This time she is not carrying messages. She is carrying the answer."
+   },
+   "narracion_fin": {
+    "es": "Pasada la medianoche, una llamarada ilumina las cocheras de Malestroit y el estruendo rueda por el valle del Oust. A lo lejos, por todo el horizonte, se oyen otras explosiones más pequeñas: otras vías, otros grupos. Esa misma noche, los primeros paracaidistas franceses del SAS caen sobre las landas de Bretaña. Yvonne pedalea de vuelta bajo la lluvia, sin luz, y se ríe sola sin saber por qué. Al llegar a La Nouette, el Capitán ya está escuchando otra vez la radio.",
+    "en": "Shortly after midnight, a sheet of flame lights up the Malestroit engine sheds and the roar rolls along the Oust valley. Far away, all along the horizon, smaller explosions can be heard: other lines, other groups. That same night the first French SAS paratroopers drop onto the Breton moors. Yvonne cycles home in the rain without a light, laughing to herself without knowing why. When she reaches La Nouette, the Captain is already listening to the radio again."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "resistencia_voces_4",
+   "nombre": {
+    "es": "Saint-Marcel",
+    "en": "Saint-Marcel"
+   },
+   "plantilla": "defensa",
+   "mapa": "resistencia_bretana",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "resistencia_bretana",
+    "orden": 341,
+    "nombre": "Bretaña, la víspera",
+    "descripcion": "Noche del 5 al 6 de junio de 1944. La BBC acaba de leer los versos de Verlaine. Entre los setos del Morbihan, el maquis de Saint-Marcel y los paracaidistas franceses del SAS salen a cortar vías, cables y puentes para que los refuerzos alemanes no lleguen a Normandía.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "bocage",
+    "tamano": 1200,
+    "semilla": 4406,
+    "relieve": 0.35,
+    "num_banderas": 6,
+    "num_pueblos": 2,
+    "vegetacion": 0.7,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Granja de La Nouette",
+     "Landas de Lanvaux",
+     "Saint-Marcel",
+     "La vía férrea",
+     "Estación de Malestroit",
+     "Puente sobre el Oust"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Maquis de Saint-Marcel",
+      "nacion": "res_francia",
+      "vehiculos": {
+       "jeep": "res_bicicleta"
+      }
+     },
+     "B": {
+      "nombre": "Fuerzas de ocupación",
+      "nacion": "res_ocupacion"
+     }
+    },
+    "nombres_pueblos": [
+     "Saint-Marcel",
+     "Malestroit"
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "normal",
+   "bots": {
+    "A": 12,
+    "B": 14
+   },
+   "tickets": {
+    "A": 150,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "defender",
+     "bandera": 0,
+     "segundos": 120
+    },
+    {
+     "tipo": "proteger",
+     "bandera": 0,
+     "segundos": 150,
+     "vida": 900,
+     "clase_objetivo": "deposito",
+     "nombre_objetivo": "Nuestro depósito de munición"
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 12
+    }
+   ],
+   "semilla": 4104,
+   "briefing": {
+    "es": "Combate de Saint-Marcel, 18 de junio de 1944. Defiende la base del maquis en la granja de La Nouette hasta que caiga la noche: aguanta tu posición, protege el depósito de armas lanzadas en paracaídas y rechaza a las tropas alemanas que llegan por los caminos. Usa los setos: el enemigo tiene motocicletas y carros ligeros.",
+    "en": "The fight at Saint-Marcel, 18 June 1944. Defend the maquis base at La Nouette farm until nightfall: hold your position, protect the store of air-dropped weapons and drive back the German troops coming up the lanes. Use the hedgerows: the enemy has motorcycles and light tanks."
+   },
+   "hora": "dia",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 4",
+    "en": "Chapter 4"
+   },
+   "narracion_inicio": {
+    "es": "Saint-Marcel, 18 de junio de 1944. Hace un sol de verano y las abejas zumban en los setos. En dos semanas, la granja de La Nouette se ha convertido en un campamento: cada noche caen contenedores en paracaídas, cada día llegan muchachos de los pueblos en bicicleta a pedir un fusil. Ya son más de dos mil, con los paracaidistas del SAS.\nA las cuatro y media de la mañana sonaron los primeros disparos en el camino de Sérent. Una patrulla alemana se ha topado con los centinelas. Ahora vienen más, en camiones y en motocicletas.\nYvonne lleva toda la mañana pedaleando entre los grupos con órdenes escritas. Tiene los brazos llenos de arañazos de los setos. El Capitán la detiene un momento a la sombra. «Hay que aguantar hasta la noche. Si nos retiramos de día, nos cazarán en los caminos. Al oscurecer, nos dispersamos y nadie sabrá dónde estamos.»\nUn paracaidista del SAS, un muchacho de Lyon con la boina granate, sonríe y le ofrece un cigarrillo. Yvonne no fuma. Lo coge igual y se lo guarda para después.",
+    "en": "Saint-Marcel, 18 June 1944. The summer sun is shining and bees hum in the hedgerows. In two weeks La Nouette farm has become a camp: every night containers come down by parachute, every day boys from the villages arrive on bicycles asking for a rifle. With the SAS paratroopers there are now more than two thousand of them.\nAt half past four in the morning the first shots rang out on the Sérent road. A German patrol ran into the sentries. Now more are coming, in lorries and on motorcycles.\nYvonne has spent the whole morning cycling between the groups with written orders. Her arms are covered in scratches from the hedges. The Captain stops her for a moment in the shade. “We have to hold until nightfall. If we pull out in daylight, they'll hunt us down on the roads. When it's dark, we scatter and nobody will know where we are.”\nAn SAS paratrooper, a young man from Lyon in a maroon beret, smiles and offers her a cigarette. Yvonne doesn't smoke. She takes it anyway and saves it for later."
+   },
+   "narracion_fin": {
+    "es": "Aguantaron todo el día. Al anochecer, los cazas aliados pasaron rasantes sobre los setos y el maquis se deshizo en la oscuridad en pequeños grupos, como estaba previsto. En los días siguientes, los pueblos de alrededor pagaron un precio muy alto por haberlos ayudado, y nadie en Saint-Marcel lo ha olvidado. Yvonne se fumó el cigarrillo del paracaidista una semana después, sentada en la cuneta de un camino donde nadie la conocía. Le supo amargo.",
+    "en": "They held all day. At dusk Allied fighters swept low over the hedgerows and the maquis melted into the darkness in small groups, as planned. In the days that followed, the surrounding villages paid a very high price for having helped them, and nobody in Saint-Marcel has forgotten. Yvonne smoked the paratrooper's cigarette a week later, sitting by a roadside where nobody knew her. It tasted bitter."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "resistencia_voces_5",
+   "nombre": {
+    "es": "El paso de Valchevrière",
+    "en": "The Valchevrière Pass"
+   },
+   "plantilla": "emboscada",
+   "mapa": "resistencia_vercors",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "resistencia_vercors",
+    "orden": 340,
+    "nombre": "La meseta del Vercors",
+    "descripcion": "Julio de 1944. Miles de maquisards han proclamado la «República libre del Vercors» en una fortaleza natural de acantilados y bosques. El 21 de julio, los planeadores alemanes aterrizan en Vassieux mientras las columnas suben por los pasos.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "montana",
+    "tamano": 1500,
+    "semilla": 1944,
+    "relieve": 0.7,
+    "num_banderas": 6,
+    "num_pueblos": 3,
+    "vegetacion": 0.75,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Saint-Nizier-du-Moucherotte",
+     "Villard-de-Lans",
+     "Corrençon-en-Vercors",
+     "La Chapelle-en-Vercors",
+     "Vassieux-en-Vercors",
+     "Bosque de Lente"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Fuerzas de ocupación",
+      "nacion": "res_ocupacion"
+     },
+     "B": {
+      "nombre": "Maquis del Vercors",
+      "nacion": "res_francia"
+     }
+    },
+    "nombres_pueblos": [
+     "Villard-de-Lans",
+     "La Chapelle-en-Vercors",
+     "Vassieux-en-Vercors"
+    ]
+   },
+   "equipo_jugador": "B",
+   "dificultad": "dificil",
+   "bots": {
+    "B": 10,
+    "A": 15
+   },
+   "tickets": {
+    "B": 112,
+    "A": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "llegar",
+     "bandera": 3,
+     "radio": 30
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 14
+    },
+    {
+     "tipo": "sobrevivir",
+     "segundos": 90
+    }
+   ],
+   "semilla": 4105,
+   "hora": "atardecer",
+   "clima": "niebla",
+   "clase_recomendada": "apoyo",
+   "briefing": {
+    "es": "Vercors, julio de 1944. Con el maquis, llega al punto de emboscada sobre el camino, espera a la columna alemana y abre fuego por sorpresa; después, aguanta su reacción hasta poder retirarte. Con niebla y al atardecer: escucha las botas y las mulas antes de disparar.",
+    "en": "Vercors, July 1944. With the maquis, reach the ambush point above the track, wait for the German column and open fire by surprise; then hold out against their reaction until you can withdraw. Fog and dusk: listen for the boots and mules before you fire."
+   },
+   "capitulo": {
+    "es": "Capítulo 5",
+    "en": "Chapter 5"
+   },
+   "narracion_inicio": {
+    "es": "Meseta del Vercors, 22 de julio de 1944. Desde ayer, el cielo zumba. Los planeadores alemanes han aterrizado en Vassieux, en el corazón de la meseta, y por los pasos de montaña suben columnas de tropas de montaña. La «República libre del Vercors» duró apenas tres semanas.\nHenri Vial está tumbado entre los pinos, sobre el camino que baja a Valchevrière. La niebla de la tarde se enreda en las ramas. Huele a resina y a tierra húmeda. Abajo, muy cerca, se oyen botas con clavos sobre las piedras y el traqueteo de una mula cargada.\nA su lado, el teniente de la sección, un oficial joven que ha decidido quedarse en el mirador hasta el final, le pone la mano en el hombro. «Dejad pasar a los primeros. Cuando la columna esté entera en la curva, fuego. Después, cada uno por su lado, al bosque. Hoy no ganamos, Henri. Hoy ganamos tiempo para los demás.»\nHenri piensa en su escuela, en los pupitres vacíos y en el mapa de Francia colgado en la pared. Aprieta el Sten contra el hombro y espera a que la niebla se mueva.",
+    "en": "The Vercors plateau, 22 July 1944. Since yesterday the sky has been droning. German gliders have landed at Vassieux, in the heart of the plateau, and columns of mountain troops are climbing the passes. The «Free Republic of the Vercors» lasted barely three weeks.\nHenri Vial lies among the pines above the track down to Valchevrière. The evening fog tangles in the branches. It smells of resin and damp earth. Below, very close, hobnailed boots crunch on the stones and a loaded mule clatters along.\nBeside him, the section lieutenant, a young officer who has decided to stay at the lookout to the end, puts a hand on his shoulder. “Let the first ones pass. When the whole column is in the bend, open fire. Then everyone scatters into the forest. We won't win today, Henri. Today we're buying time for the others.”\nHenri thinks of his school, the empty desks and the map of France on the wall. He presses the Sten against his shoulder and waits for the fog to shift."
+   },
+   "narracion_fin": {
+    "es": "La sección de Valchevrière frenó la columna toda la tarde y gran parte del día siguiente. El 23 de julio llegó la orden de dispersión: cada uno debía esconderse como pudiera. Lo que ocurrió después en Vassieux y en la gruta de la Luire, donde estaban los heridos, se cuenta en el Vercors en voz baja. Henri pasó dos semanas en una cueva del bosque de Lente, escuchando por las noches el silencio de la meseta.",
+    "en": "The Valchevrière section held up the column all afternoon and much of the next day. On 23 July the order came to disperse: everyone was to hide as best they could. What happened afterwards at Vassieux and in the Luire cave, where the wounded lay, is spoken of quietly in the Vercors. Henri spent two weeks in a cave in the Lente forest, listening at night to the silence of the plateau."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "resistencia_voces_6",
+   "nombre": {
+    "es": "La Ciudad Vieja",
+    "en": "The Old Town"
+   },
+   "plantilla": "defensa",
+   "mapa": "resistencia_varsovia",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "resistencia_varsovia",
+    "orden": 343,
+    "nombre": "Varsovia: la Ciudad Vieja",
+    "descripcion": "Agosto de 1944. El Ejército Nacional polaco se ha levantado contra la ocupación. En la Ciudad Vieja, entre barricadas y casas reducidas a escombros, resiste un mes entero antes de salir por las alcantarillas.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "puerto",
+    "paisaje": "ruinas",
+    "tamano": 1000,
+    "semilla": 1808,
+    "relieve": 0.2,
+    "num_banderas": 6,
+    "num_pueblos": 2,
+    "vegetacion": 0.1,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Plaza del Castillo",
+     "Catedral de San Juan",
+     "Plaza del Mercado",
+     "Calle Długa",
+     "Banco Polaco",
+     "Plaza Krasiński"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Fuerzas de ocupación",
+      "nacion": "res_ocupacion"
+     },
+     "B": {
+      "nombre": "Armia Krajowa",
+      "nacion": "res_armia_krajowa"
+     }
+    },
+    "nombres_pueblos": [
+     "Ciudad Vieja",
+     "Ciudad Nueva"
+    ]
+   },
+   "equipo_jugador": "B",
+   "dificultad": "dificil",
+   "bots": {
+    "B": 12,
+    "A": 18
+   },
+   "tickets": {
+    "B": 112,
+    "A": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "defender",
+     "bandera": 5,
+     "segundos": 120
+    },
+    {
+     "tipo": "proteger",
+     "bandera": 5,
+     "segundos": 150,
+     "vida": 900,
+     "clase_objetivo": "deposito",
+     "nombre_objetivo": "Nuestro depósito de munición"
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 12
+    }
+   ],
+   "semilla": 4106,
+   "briefing": {
+    "es": "Levantamiento de Varsovia, agosto de 1944. Con el Ejército Nacional, defiende las barricadas de la Ciudad Vieja: aguanta tu posición, protege el depósito de munición capturada y rechaza a la infantería y a los carros alemanes. Los cócteles molotov sirven contra los blindados: apunta a la parte trasera.",
+    "en": "Warsaw Uprising, August 1944. With the Home Army, defend the Old Town barricades: hold your position, protect the store of captured ammunition and drive back the German infantry and tanks. Molotov cocktails work against armour: aim at the rear."
+   },
+   "hora": "dia",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 6",
+    "en": "Chapter 6"
+   },
+   "narracion_inicio": {
+    "es": "Varsovia, agosto de 1944. El levantamiento empezó el día 1 a las cinco de la tarde, la «hora W», y desde entonces la ciudad no ha dormido. En la Ciudad Vieja, las casas de colores de la plaza del Mercado tienen los tejados hundidos. Se oye el aullido de los lanzacohetes, que los insurgentes llaman «vacas» por su mugido, y luego el derrumbe de una fachada entera.\nZofia Nowak corre por un pasillo abierto a golpe de pico entre sótanos: así se cruza la ciudad sin salir a la calle. Lleva un brazalete blanco y rojo, un paquete de vendas y un mensaje doblado dentro del zapato.\nEn la barricada de la calle Długa, el cabo Wiktor, un tranviario de cuarenta años, le hace sitio detrás de los adoquines. «Ryś, dile al capitán que aquí quedan tres cargadores y dos botellas. Y que no pasan. Hoy no pasan.»\nPor encima de los tejados zumba otra vez un Stuka. Wiktor le tapa la cabeza con el brazo, como haría con su hija. Zofia cuenta hasta tres, se levanta y vuelve a correr hacia el humo.",
+    "en": "Warsaw, August 1944. The Uprising began on the 1st at five in the afternoon, «W-Hour», and the city has not slept since. In the Old Town, the coloured houses of the Market Square have caved-in roofs. You hear the howl of the rocket launchers, which the insurgents call «cows» for their mooing, and then the collapse of an entire façade.\nZofia Nowak runs through a passage hacked with pickaxes between cellars: that is how you cross the city without going out into the street. She wears a red and white armband, carries a bundle of bandages and has a message folded inside her shoe.\nAt the barricade on Długa Street, Corporal Wiktor, a forty-year-old tram driver, makes room for her behind the cobblestones. “Ryś, tell the captain we've three magazines and two bottles left. And they're not getting through. Not today.”\nAbove the rooftops a Stuka drones again. Wiktor covers her head with his arm, the way he would with his own daughter. Zofia counts to three, gets up and runs back towards the smoke."
+   },
+   "narracion_fin": {
+    "es": "La barricada de Długa aguantó aquel día, y el siguiente, y muchos más. Pero cada día había menos casas, menos agua y menos balas, y los heridos llenaban todos los sótanos. Por la noche, Zofia escucha en una radio de galena a la emisora de los insurgentes, que sigue emitiendo entre los escombros. Pide ayuda al mundo. Ella apunta en un cuaderno los nombres de los que ya no responden en las barricadas.",
+    "en": "The Długa barricade held that day, and the next, and many more. But every day there were fewer houses, less water and fewer bullets, and the wounded filled every cellar. At night Zofia listens on a crystal set to the insurgents' own station, still broadcasting from the ruins. It is asking the world for help. She writes in a notebook the names of those who no longer answer at the barricades."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "resistencia_voces_7",
+   "nombre": {
+    "es": "Las alcantarillas",
+    "en": "The Sewers"
+   },
+   "plantilla": "supervivencia",
+   "mapa": "resistencia_varsovia",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "resistencia_varsovia",
+    "orden": 343,
+    "nombre": "Varsovia: la Ciudad Vieja",
+    "descripcion": "Agosto de 1944. El Ejército Nacional polaco se ha levantado contra la ocupación. En la Ciudad Vieja, entre barricadas y casas reducidas a escombros, resiste un mes entero antes de salir por las alcantarillas.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "puerto",
+    "paisaje": "ruinas",
+    "tamano": 1000,
+    "semilla": 1808,
+    "relieve": 0.2,
+    "num_banderas": 6,
+    "num_pueblos": 2,
+    "vegetacion": 0.1,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Plaza del Castillo",
+     "Catedral de San Juan",
+     "Plaza del Mercado",
+     "Calle Długa",
+     "Banco Polaco",
+     "Plaza Krasiński"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Fuerzas de ocupación",
+      "nacion": "res_ocupacion"
+     },
+     "B": {
+      "nombre": "Armia Krajowa",
+      "nacion": "res_armia_krajowa"
+     }
+    },
+    "nombres_pueblos": [
+     "Ciudad Vieja",
+     "Ciudad Nueva"
+    ]
+   },
+   "equipo_jugador": "B",
+   "dificultad": "dificil",
+   "bots": {
+    "B": 12,
+    "A": 18
+   },
+   "tickets": {
+    "B": 112,
+    "A": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "sobrevivir",
+     "segundos": 240
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 20
+    }
+   ],
+   "semilla": 4107,
+   "briefing": {
+    "es": "Varsovia, 1 de septiembre de 1944, de noche. Con la retaguardia del Ejército Nacional, aguanta en las ruinas de la Ciudad Vieja mientras los demás salen por las alcantarillas de la plaza Krasiński: resiste las oleadas enemigas el tiempo que haga falta. Cambia de posición entre los escombros y escucha a los carros antes de que lleguen.",
+    "en": "Warsaw, 1 September 1944, at night. With the Home Army rearguard, hold out in the ruins of the Old Town while the others escape through the sewers at Krasiński Square: withstand the enemy waves for as long as it takes. Shift position among the rubble and listen for the tanks before they arrive."
+   },
+   "hora": "noche",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 7",
+    "en": "Chapter 7"
+   },
+   "narracion_inicio": {
+    "es": "Varsovia, noche del 1 al 2 de septiembre de 1944. Después de un mes de combates, la Ciudad Vieja ya no existe: es un campo de piedras humeantes. La única salida es por abajo, por las alcantarillas, hasta el centro de la ciudad. Kilómetros de túneles oscuros donde el agua sucia llega a la cintura y no se puede hablar, porque cualquier voz se oye en la calle por las rejillas.\nEn la plaza Krasiński, junto a una boca de alcantarilla abierta, se forma una fila larga y silenciosa. Primero bajan los heridos que pueden andar. Luego, los demás. Zofia conoce el camino: lo ha recorrido tres veces con mensajes. Esta noche guiará a un grupo.\nPero alguien tiene que quedarse arriba, en las ruinas, disparando para que el enemigo crea que la Ciudad Vieja sigue defendida. El capitán ha pedido voluntarios. Wiktor ha levantado la mano el primero.\n«Ryś, tú bajas con el último grupo», le dice. «Nosotros os damos tiempo.»\nZofia no contesta. Coge el Błyskawica de un compañero herido y se queda a su lado, detrás de los escombros, mirando la noche llena de fuego.",
+    "en": "Warsaw, night of 1 to 2 September 1944. After a month of fighting, the Old Town no longer exists: it is a field of smoking stones. The only way out is underneath, through the sewers, to the city centre. Kilometres of dark tunnels where the filthy water comes up to the waist and nobody can speak, because any voice carries up into the street through the gratings.\nIn Krasiński Square, beside an open manhole, a long, silent queue forms. The wounded who can walk go down first. Then the rest. Zofia knows the way: she has made the journey three times with messages. Tonight she will guide a group.\nBut someone has to stay above, in the ruins, firing so the enemy believes the Old Town is still defended. The captain has asked for volunteers. Wiktor was the first to raise his hand.\n“Ryś, you go down with the last group,” he tells her. “We'll buy you time.”\nZofia does not answer. She takes the Błyskawica from a wounded comrade and stays beside him behind the rubble, watching the night full of fire."
+   },
+   "narracion_fin": {
+    "es": "Hacia el amanecer, el último grupo baja por la boca de la plaza Krasiński. Wiktor empuja a Zofia escalera abajo y cierra la tapa. En la oscuridad, con el agua por la cintura, ella guía a veinte personas agarradas unas a otras, contando las esquinas de memoria. Más de cuatro mil insurgentes salieron así de la Ciudad Vieja. Cuando Zofia asoma la cabeza en el centro, alguien le pregunta su nombre. «Ryś», dice. Y por primera vez en un mes, llora.",
+    "en": "Towards dawn the last group goes down the manhole in Krasiński Square. Wiktor pushes Zofia down the ladder and closes the cover. In the dark, waist-deep in water, she leads twenty people clinging to one another, counting the corners from memory. More than four thousand insurgents left the Old Town this way. When Zofia puts her head out in the city centre, someone asks her name. “Ryś,” she says. And for the first time in a month, she cries."
+   }
+  }
+ ]
+}

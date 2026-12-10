@@ -1,0 +1,22 @@
+{
+ "_info": "Conjunto de reglas del mod (1.4.0): sale al crear una partida en red. Lo que no se escribe sale de «estandar».",
+ "conjuntos": {
+  "ut_ultima_trinchera": {
+   "orden": 31,
+   "nombre": {
+    "es": "La última trinchera",
+    "en": "The last trench"
+   },
+   "descripcion": {
+    "es": "Solo infantería, reaparición lenta y sin mapa visual: cada baja pesa y hay que defender juntos.",
+    "en": "Infantry only, slow respawn and no visual map: every casualty counts and you have to defend together."
+   },
+   "vehiculos": "solo_infanteria",
+   "fuego_amigo": false,
+   "reaparicion": 25,
+   "ayudas": {
+    "mapa_visual": false
+   }
+  }
+ }
+}

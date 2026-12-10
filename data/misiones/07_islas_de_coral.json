@@ -1,0 +1,65 @@
+{
+ "formato": 1,
+ "id": "07_islas_de_coral",
+ "nombre": "Islas de coral",
+ "plantilla": "asalto",
+ "mapa": "archipielago_coral",
+ "ficha_mapa": {
+  "formato": 1,
+  "generador": 1,
+  "id": "archipielago_coral",
+  "orden": 5,
+  "nombre": "Archipiélago del Coral",
+  "descripcion": "Islas tropicales separadas por el mar. Solo se llega en barco o en avión: el portaaviones aliado contra la isla fortificada del Eje.",
+  "bioma": "islas",
+  "tamano": 1400,
+  "semilla": 1943,
+  "relieve": 0.5,
+  "num_banderas": 4,
+  "num_pueblos": 1,
+  "vegetacion": 0.5,
+  "aviacion": true,
+  "armada": true,
+  "blindados": true,
+  "equipos": {
+   "A": {
+    "nombre": "Aliados"
+   },
+   "B": {
+    "nombre": "Eje"
+   }
+  }
+ },
+ "equipo_jugador": "A",
+ "dificultad": "dificil",
+ "bots": {
+  "A": 10,
+  "B": 15
+ },
+ "tickets": {
+  "A": 112,
+  "B": 150
+ },
+ "tiempo_limite": 0,
+ "objetivos": [
+  {
+   "tipo": "capturar",
+   "bandera": 0
+  },
+  {
+   "tipo": "capturar",
+   "bandera": 1
+  },
+  {
+   "tipo": "capturar",
+   "bandera": 2
+  },
+  {
+   "tipo": "defender",
+   "bandera": 2,
+   "segundos": 90
+  }
+ ],
+ "semilla": 707,
+ "briefing": "Islas de coral. Mapa: Archipiélago del Coral. Combates con los Aliados. Tus objetivos, en orden: 1. Captura la bandera de Isla del Coral. 2. Captura la bandera de La Pista. 3. Captura la bandera de La Laguna. 4. Defiende La Laguna durante 90 segundos. Dificultad dificil. Tu equipo tiene 112 tickets."
+}

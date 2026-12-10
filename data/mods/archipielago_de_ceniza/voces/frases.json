@@ -1,0 +1,75 @@
+{
+ "_info": "Frases del Archipiélago de Ceniza. Las grabaciones irán en voces/<idioma>/<voz>/<clave>.ogg; las genera el proyecto con herramientas/generar_voces.py --mod.",
+ "frases": {
+  "ac_mando_inicio_liga": {
+   "grupo": "mando",
+   "es": "Aquí la Capitanía de Puerto Salmuera. Todas las lanchas al agua: defendemos nuestras islas.",
+   "en": "This is the Harbour Office of Puerto Salmuera. All boats in the water: we are defending our islands."
+  },
+  "ac_mando_inicio_korvan": {
+   "grupo": "mando",
+   "es": "Legionarios: el Protectorado ha hablado. Avanzad en orden y sin prisa.",
+   "en": "Legionaries: the Protectorate has spoken. Advance in good order and without haste."
+  },
+  "ac_mando_dirigible": {
+   "grupo": "mando",
+   "es": "Atención: dirigible enemigo sobre el puerto. Todos a cubierto.",
+   "en": "Attention: enemy airship over the harbour. Everyone take cover."
+  },
+  "ac_mando_victoria_liga": {
+   "grupo": "mando",
+   "es": "Las campanas de Salmuera vuelven a sonar. Buen trabajo, marineros.",
+   "en": "The bells of Salmuera ring again. Good work, sailors."
+  },
+  "ac_mando_derrota_liga": {
+   "grupo": "mando",
+   "es": "Retirada a las lanchas. Las islas no se pierden mientras quede un barco.",
+   "en": "Fall back to the boats. The islands are not lost while one ship remains."
+  },
+  "ac_radio_campana": {
+   "grupo": "radio",
+   "es": "Tres toques de campana: nos lanzamos al asalto.",
+   "en": "Three strokes of the bell: we are going in."
+  },
+  "ac_radio_niebla": {
+   "grupo": "radio",
+   "es": "Sube la niebla. Que nadie dispare sin ver a quién.",
+   "en": "The fog is rising. Nobody fires without seeing who at."
+  },
+  "ac_radio_hidrogeno": {
+   "grupo": "radio",
+   "es": "¡Le hemos dado al hidrógeno! ¡El dirigible arde!",
+   "en": "We've hit the hydrogen! The airship is burning!"
+  },
+  "ac_radio_lanchas": {
+   "grupo": "radio",
+   "es": "Espadartes a la boca del puerto, a toda máquina.",
+   "en": "Swordfish boats to the harbour mouth, full speed."
+  },
+  "ac_radio_albatros": {
+   "grupo": "radio",
+   "es": "Albatros en el aire. Silbato preparado para picar.",
+   "en": "Albatross airborne. Whistle ready for the dive."
+  },
+  "ac_radio_bastion": {
+   "grupo": "radio",
+   "es": "¡Un Bastión en el muelle! ¡Traed el lanzaarpones!",
+   "en": "A Bastion on the quay! Bring up the harpoon gun!"
+  },
+  "ac_radio_geiser": {
+   "grupo": "radio",
+   "es": "Cuidado con los géiseres: el suelo quema.",
+   "en": "Watch the geysers: the ground is scalding."
+  },
+  "ac_radio_prisionero": {
+   "grupo": "radio",
+   "es": "Tenemos un prisionero korvano. Que nadie le ponga la mano encima.",
+   "en": "We have a Korvan prisoner. Nobody lays a hand on him."
+  },
+  "ac_radio_korvan_artilleria": {
+   "grupo": "radio",
+   "es": "Martillo, aquí Legión Tres: fuego sobre la playa, cuadrícula siete.",
+   "en": "Hammer, this is Legion Three: fire on the beach, grid seven."
+  }
+ }
+}

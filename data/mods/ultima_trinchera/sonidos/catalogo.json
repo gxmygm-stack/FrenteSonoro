@@ -1,0 +1,339 @@
+{
+ "_info": "Claves de sonido nuevas del mod, con el mismo formato que data/sonidos/catalogo.json. «receta» es lo que hace el Generador de Sonidos Extendidos; «respaldo», el sonido de serie que suena si falta el archivo.",
+ "sonidos": [
+  {
+   "clave": "campana_oleada",
+   "categoria": "efectos",
+   "grupo": "Partida",
+   "bucle": false,
+   "descripcion": "Campana que anuncia una oleada nueva: tres campanadas de bronce.",
+   "receta": {
+    "familia": "campana",
+    "params": {
+     "f_nominal": 330,
+     "material": "bronce",
+     "golpes": 3,
+     "intervalo": 0.8,
+     "batido_hz": 1.2,
+     "badajo": 0.7
+    }
+   },
+   "params": {
+    "duracion": 3.2,
+    "lufs": -16.0
+   },
+   "variantes": 1,
+   "respaldo": "mision_objetivo"
+  },
+  {
+   "clave": "cuenta_atras",
+   "categoria": "interfaz",
+   "grupo": "Partida",
+   "bucle": false,
+   "descripcion": "Cuenta atrás de cinco segundos: cuatro pitidos y uno más agudo y largo al final.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0.0,
+       "familia": "tono",
+       "params": {
+        "f": 880.0,
+        "patron": "0.12,1.0",
+        "forma": "seno",
+        "repetir": false
+       },
+       "g": 0.9,
+       "dur": 0.15
+      },
+      {
+       "t": 1.0,
+       "familia": "tono",
+       "params": {
+        "f": 880.0,
+        "patron": "0.12,1.0",
+        "forma": "seno",
+        "repetir": false
+       },
+       "g": 0.9,
+       "dur": 0.15
+      },
+      {
+       "t": 2.0,
+       "familia": "tono",
+       "params": {
+        "f": 880.0,
+        "patron": "0.12,1.0",
+        "forma": "seno",
+        "repetir": false
+       },
+       "g": 0.9,
+       "dur": 0.15
+      },
+      {
+       "t": 3.0,
+       "familia": "tono",
+       "params": {
+        "f": 880.0,
+        "patron": "0.12,1.0",
+        "forma": "seno",
+        "repetir": false
+       },
+       "g": 0.9,
+       "dur": 0.15
+      },
+      {
+       "t": 4.0,
+       "familia": "tono",
+       "params": {
+        "f": 1320.0,
+        "patron": "0.6,1.0",
+        "forma": "seno",
+        "repetir": false
+       },
+       "g": 1.0,
+       "dur": 0.7
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 4.8,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "tickets_bajos"
+  },
+  {
+   "clave": "sirena_fin_oleada",
+   "categoria": "efectos",
+   "grupo": "Partida",
+   "bucle": false,
+   "descripcion": "Sirena de manivela que avisa de que la oleada ha terminado: sube, aguanta y se apaga.",
+   "receta": {
+    "familia": "sirena_mecanica",
+    "params": {
+     "puertos": 10,
+     "rpm_max": 2600,
+     "subida_s": 1.4,
+     "bajada_s": 3.0,
+     "ciclos": 1
+    }
+   },
+   "params": {
+    "duracion": 5.0,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "mision_hecho"
+  },
+  {
+   "clave": "caja_municion_paracaidas",
+   "categoria": "interfaz",
+   "grupo": "Partida",
+   "bucle": false,
+   "descripcion": "Caja de munición lanzada en paracaídas: la seda que ondea al bajar, el golpe de la caja contra el suelo y las cintas de balas.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "tela",
+       "params": {
+        "tipo": "ondeo",
+        "fibra": "nylon",
+        "viento": 10.0
+       },
+       "g": 0.6,
+       "dur": 1.4
+      },
+      {
+       "t": 1.4,
+       "familia": "golpe",
+       "params": {
+        "material": "madera",
+        "forma": "hueco",
+        "tamano": 0.6,
+        "impactor": "madera",
+        "fuerza": 0.9
+       },
+       "g": 1.0
+      },
+      {
+       "t": 1.6,
+       "familia": "cadena",
+       "params": {
+        "eslabones": 14,
+        "f_eslabon": 2600,
+        "material": "laton",
+        "sacudidas": 1
+       },
+       "g": 0.6,
+       "dur": 0.6
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 2.4,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "municion"
+  },
+  {
+   "clave": "silbato_oleada",
+   "categoria": "efectos",
+   "grupo": "Voces",
+   "bucle": false,
+   "descripcion": "Silbato de un mando enemigo que lanza a sus hombres al asalto: dos pitadas largas.",
+   "receta": {
+    "familia": "silbato",
+    "params": {
+     "tipo": "arbitro",
+     "toques": 2,
+     "duracion_toque": 0.6
+    }
+   },
+   "params": {
+    "duracion": 1.8,
+    "lufs": -18.0
+   },
+   "variantes": 2,
+   "respaldo": "alarma_enemiga"
+  },
+  {
+   "clave": "bengala_iluminacion",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Bengala de iluminación: el disparo hueco de la pistola, el silbido al subir y el siseo de la bengala que cae colgada de su paracaídas.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "arma_fuego",
+       "params": {
+        "calibre_mm": 26.5,
+        "canon_m": 0.2,
+        "accion": "ninguna",
+        "casquillo": false,
+        "distancia": 5,
+        "entorno": "campo"
+       },
+       "g": 0.8,
+       "dur": 0.5
+      },
+      {
+       "t": 0.2,
+       "familia": "whoosh",
+       "params": {
+        "objeto": "flecha",
+        "velocidad": 40.0
+       },
+       "g": 0.4,
+       "dur": 1.0
+      },
+      {
+       "t": 1.3,
+       "familia": "fuego",
+       "params": {
+        "tipo": "soplete",
+        "tamano": 0.3,
+        "crepitar": 0.8
+       },
+       "g": 0.5,
+       "dur": 2.6
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 4.0,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "disparo_mortero_ligero"
+  },
+  {
+   "clave": "latas_alambre",
+   "categoria": "efectos",
+   "grupo": "Partida",
+   "bucle": false,
+   "descripcion": "Alarma de latas colgadas de un alambre: alguien ha tropezado en la oscuridad.",
+   "receta": {
+    "familia": "golpe",
+    "params": {
+     "material": "laton",
+     "forma": "hueco",
+     "tamano": 0.08,
+     "impactor": "laton",
+     "veces": 7,
+     "ritmo": 0.09,
+     "jitter": 0.35,
+     "fuerza": 0.6
+    }
+   },
+   "params": {
+    "duracion": 1.2,
+    "lufs": -20.0
+   },
+   "variantes": 2,
+   "respaldo": "impacto_metal"
+  },
+  {
+   "clave": "sacos_terreros",
+   "categoria": "efectos",
+   "grupo": "Cuerpo y movimiento",
+   "bucle": false,
+   "descripcion": "Saco terrero que se deja caer sobre el parapeto: la arpillera y la arena que se asienta.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "tela",
+       "params": {
+        "tipo": "frufru",
+        "fibra": "lona",
+        "velocidad": 1.5
+       },
+       "g": 0.5,
+       "dur": 0.4
+      },
+      {
+       "t": 0.35,
+       "familia": "pisada",
+       "params": {
+        "superficie": "arena",
+        "calzado": "blando",
+        "ritmo": 1.0,
+        "peso": 200
+       },
+       "g": 1.0
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 1.0,
+    "lufs": -20.0
+   },
+   "variantes": 2,
+   "respaldo": "paso_arena"
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "id": "saltos_de_isla",
+ "orden": 10,
+ "nombre": "De isla en isla",
+ "guerra": "segunda_guerra",
+ "descripcion": "1943 y 1944: Tarawa, Saipán y Peleliu.",
+ "narracion": "El Cuerpo de Marines salta de isla en isla hacia Japón. Cada atolón está fortificado hasta la última roca.",
+ "tickets": 150,
+ "batallones": 3,
+ "fases": [
+  {
+   "mapa": "h_tarawa",
+   "nombre": "Tarawa",
+   "narracion": "Noviembre de 1943. La marea baja deja las lanchas en el arrecife.",
+   "hora": "dia",
+   "clima": "despejado"
+  },
+  {
+   "mapa": "h_saipan",
+   "nombre": "Saipán",
+   "narracion": "Junio de 1944. Las Marianas: desde aquí, los bombarderos alcanzarán Japón.",
+   "hora": "dia",
+   "clima": "despejado"
+  },
+  {
+   "mapa": "h_peleliu",
+   "nombre": "Peleliu",
+   "narracion": "Septiembre de 1944. Un calor terrible y cuevas en la cresta de Umurbrogol.",
+   "hora": "dia",
+   "clima": "despejado"
+  }
+ ],
+ "refuerzos": {
+  "A": {
+   "tipo": "acorazado",
+   "nombre": "Los acorazados de la flota"
+  },
+  "B": {
+   "tipo": "artilleria_pesada",
+   "nombre": "Artillería escondida en las cuevas"
+  }
+ },
+ "final_A": "Las islas son de los marines.",
+ "final_B": "Los marines no logran tomar las islas.",
+ "bandos": {
+  "A": "Aliados",
+  "B": "Eje"
+ }
+}

@@ -1,0 +1,367 @@
+{
+ "circunstancia": "briefing",
+ "nombre": "se_marcha_noticiario",
+ "descripcion": "Marcha de noticiario en si bemol mayor: metales brillantes, caja viva y un tema de cabecera de cine de los cuarenta.",
+ "tempo": 116,
+ "tonica": 46,
+ "modo": "JONICO",
+ "compas": 4,
+ "pasos": [
+  [
+   "prog",
+   [
+    [
+     [
+      0,
+      "d"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      4,
+      "7"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      5,
+      "m"
+     ],
+     [
+      1,
+      "m"
+     ],
+     [
+      4,
+      "7"
+     ]
+    ]
+   ]
+  ],
+  [
+   "prog",
+   [
+    [
+     [
+      3,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      1,
+      "m7"
+     ],
+     [
+      4,
+      "7"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      4,
+      "sus4"
+     ],
+     [
+      0,
+      "d"
+     ]
+    ]
+   ]
+  ],
+  [
+   "prog",
+   [
+    [
+     [
+      0,
+      "d"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      4,
+      "7"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      5,
+      "m"
+     ],
+     [
+      1,
+      "m"
+     ],
+     [
+      4,
+      "sus4"
+     ],
+     [
+      4,
+      "7"
+     ]
+    ]
+   ]
+  ],
+  [
+   "capa_bajo",
+   [
+    0,
+    24
+   ],
+   {
+    "inst": "metales_graves",
+    "lo": 34,
+    "patron": "marcha",
+    "vel": 0.5,
+    "rel": 0.15
+   }
+  ],
+  [
+   "capa_golpes",
+   [
+    0,
+    24
+   ],
+   {
+    "inst": "metales",
+    "lo": 58,
+    "hi": 70,
+    "n": 3,
+    "vel": 0.26,
+    "patron": [
+     [
+      1,
+      0.4,
+      1.0
+     ],
+     [
+      3,
+      0.4,
+      1.0
+     ]
+    ],
+    "rel": 0.12
+   }
+  ],
+  [
+   "capa_caja",
+   [
+    0,
+    24
+   ],
+   {
+    "patron": "vivo",
+    "vel": 0.4,
+    "redoble_cada": 8
+   }
+  ],
+  [
+   "capa_bombo",
+   [
+    0,
+    24
+   ],
+   {
+    "golpes": [
+     [
+      0,
+      1.0
+     ],
+     [
+      2,
+      0.7
+     ]
+    ],
+    "vel": 0.3
+   }
+  ],
+  [
+   "nota",
+   [
+    "metales",
+    0,
+    0.75,
+    70,
+    0.6
+   ]
+  ],
+  [
+   "nota",
+   [
+    "metales",
+    0.75,
+    0.25,
+    70,
+    0.5
+   ]
+  ],
+  [
+   "nota",
+   [
+    "metales",
+    1,
+    1,
+    74,
+    0.6
+   ]
+  ],
+  [
+   "nota",
+   [
+    "metales",
+    2,
+    1,
+    77,
+    0.6
+   ]
+  ],
+  [
+   "nota",
+   [
+    "metales",
+    3,
+    1,
+    82,
+    0.65
+   ]
+  ],
+  [
+   "nota",
+   [
+    "metales",
+    4,
+    2,
+    81,
+    0.6
+   ]
+  ],
+  [
+   "nota",
+   [
+    "metales",
+    6,
+    1,
+    77,
+    0.55
+   ]
+  ],
+  [
+   "nota",
+   [
+    "metales",
+    7,
+    1,
+    79,
+    0.55
+   ]
+  ],
+  [
+   "nota",
+   [
+    "metales",
+    8,
+    4,
+    77,
+    0.6
+   ]
+  ],
+  [
+   "capa_melodia",
+   [
+    3,
+    8
+   ],
+   {
+    "inst": "metales",
+    "lo": 65,
+    "hi": 79,
+    "vel": 0.5,
+    "estilo": "vivo",
+    "legato": 0.85
+   }
+  ],
+  [
+   "capa_melodia",
+   [
+    8,
+    16
+   ],
+   {
+    "inst": "maderas",
+    "lo": 65,
+    "hi": 81,
+    "vel": 0.42,
+    "estilo": "vivo",
+    "legato": 0.85
+   }
+  ],
+  [
+   "capa_ostinato",
+   [
+    8,
+    16
+   ],
+   {
+    "inst": "pizz",
+    "lo": 53,
+    "figura": [
+     0,
+     2,
+     1,
+     2
+    ],
+    "paso": 1,
+    "vel": 0.35
+   }
+  ],
+  [
+   "capa_melodia",
+   [
+    16,
+    24
+   ],
+   {
+    "inst": "metales",
+    "lo": 65,
+    "hi": 79,
+    "vel": 0.55,
+    "estilo": "heroico",
+    "legato": 0.85
+   }
+  ],
+  [
+   "platillo",
+   [
+    64,
+    0.3
+   ]
+  ]
+ ],
+ "ajustes": {
+  "hueco": -2.0,
+  "sonoridad": -19,
+  "lp_max": 7000
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "paracaidistas_creta",
+ "orden": 300,
+ "nombre": "Creta: Maleme y la cota 107",
+ "descripcion": "20 de mayo de 1941. Los Ju 52 sueltan a los paracaidistas alemanes sobre los olivares del Tavronitis; la cota 107 domina el aeródromo de Maleme, defendido por los neozelandeses.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "montana",
+ "tamano": 1400,
+ "semilla": 41520,
+ "relieve": 0.6,
+ "num_banderas": 7,
+ "num_pueblos": 3,
+ "vegetacion": 0.55,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Cauce del Tavronitis",
+  "Puente del Tavronitis",
+  "Aeródromo de Maleme",
+  "Cota 107",
+  "Pirgos",
+  "Platanias",
+  "Galatas"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Paracaidistas alemanes",
+   "nacion": "paracaidistas_alemanes",
+   "vehiculos": {
+    "caza": "dfs230"
+   }
+  },
+  "B": {
+   "nombre": "Commonwealth (Nueva Zelanda)",
+   "nacion": "reino_unido",
+   "vehiculos": {
+    "caza": "hurricane",
+    "bombardero": "hurricane",
+    "tanque": "matilda_ii",
+    "tanque_pesado": "matilda_ii"
+   }
+  }
+ },
+ "nombres_pueblos": [
+  "Maleme",
+  "Pirgos",
+  "Platanias"
+ ],
+ "aniversario": "1941-05-20",
+ "clima": {
+  "dinamico": true,
+  "inicial": "despejado",
+  "estados": {
+   "despejado": 5,
+   "viento_de_salto": 2
+  }
+ },
+ "zonas": [
+  {
+   "nombre": "Cauce del Tavronitis",
+   "descripcion": "El lecho casi seco del río, lleno de piedras y cañas: el único sitio donde los planeadores pudieron aterrizar junto al aeródromo."
+  },
+  {
+   "nombre": "Aeródromo de Maleme",
+   "descripcion": "Una pista de tierra junto al mar. Quien la tenga decide la batalla: por ella llegarán los Ju 52 con refuerzos."
+  },
+  {
+   "nombre": "Cota 107",
+   "descripcion": "La colina que domina el aeródromo. Los neozelandeses la abandonaron la primera noche por un error de comunicación."
+  },
+  {
+   "nombre": "Galatas",
+   "descripcion": "Un pueblo en las colinas donde los neozelandeses contraatacaron a la bayoneta, con los vecinos cretenses luchando a su lado."
+  },
+  {
+   "nombre": "Los olivares",
+   "x": 408,
+   "y": 448,
+   "radio": 50,
+   "ambiente": "bosque",
+   "descripcion": "Olivos viejos y muros de piedra seca. Aquí cayeron muchos paracaidistas, enredados en las ramas antes de encontrar sus contenedores."
+  }
+ ],
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Cota 107",
+   "nombre": "El cementerio de la cota 107",
+   "texto": "Hoy, en lo alto de la cota 107, está el cementerio militar alemán de Maleme, con los caídos de la batalla de Creta."
+  }
+ ]
+}

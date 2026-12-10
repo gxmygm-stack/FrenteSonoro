@@ -1,0 +1,24 @@
+{
+ "circunstancia": "briefing",
+ "nombre": "briefing_invierno_01",
+ "descripcion": "Órdenes junto a la estufa del refugio, en sol menor: cuerdas graves, caja lejana y el tema principal en la trompa, sobrio y sin fanfarria.",
+ "tempo": 80,
+ "tonica": 43,
+ "modo": "EOLIO",
+ "compas": 4,
+ "pasos": [
+  ["prog", [[[0, "d"], [5, "d"], [3, "d"], [4, "sus4"], [0, "d"], [5, "d"], [6, "d"], [4, "M"]]]],
+  ["prog_tema", []],
+  ["prog", [[[5, "d"], [3, "d"], [0, "d"], [6, "d"], [5, "d"], [3, "d"], [4, "sus4"], [4, "M"]]]],
+  ["prog_tema", []],
+  ["capa_pad", [0, 32], {"lo": 46, "hi": 62, "n": 3, "vel": [0.3, 0.42], "ataque": 1.0}],
+  ["capa_bajo", [0, 32], {"lo": 31, "patron": "marcha", "vel": 0.42, "ataque": 0.05, "rel": 0.3}],
+  ["capa_caja", [0, 32, "suave"], {"vel": 0.3, "redoble_cada": 8, "inst": "caja_lejana"}],
+  ["capa_tema", [8, "trompa", 55], {"vel": 0.5}],
+  ["capa_melodia", [16, 24, "chelos", 50, 64], {"vel": 0.42, "estilo": "medio"}],
+  ["capa_tema", [24, "violines", 67], {"vel": 0.4}],
+  ["capa_tema", [24, "trompa", 55], {"vel": 0.45}],
+  ["capa_timbal", [24, 32, "marcha"], {"vel": 0.4, "redoble_final": 8}]
+ ],
+ "ajustes": {"hueco": -2.0, "sonoridad": -20}
+}

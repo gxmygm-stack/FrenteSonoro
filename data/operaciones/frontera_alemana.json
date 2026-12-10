@@ -1,0 +1,50 @@
+{
+ "id": "frontera_alemana",
+ "orden": 3,
+ "nombre": "La frontera de Alemania",
+ "guerra": "segunda_guerra",
+ "descripcion": "Otoño e invierno de 1944 a 1945: el bosque de Hürtgen, el cerco de Bastogne y el puente de Remagen.",
+ "narracion": "Los aliados llegan a la frontera alemana. El otoño trae lluvia y el invierno, nieve. Cada metro de bosque cuesta caro.",
+ "tickets": 150,
+ "batallones": 3,
+ "fases": [
+  {
+   "mapa": "h_hurtgen",
+   "nombre": "El bosque de Hürtgen",
+   "narracion": "Noviembre. Un bosque tan denso que los proyectiles revientan en las copas de los árboles.",
+   "hora": "dia",
+   "clima": "lluvia"
+  },
+  {
+   "mapa": "h_bastogne",
+   "nombre": "Bastogne",
+   "narracion": "Diciembre. Los alemanes atacan por las Ardenas; Bastogne queda rodeada en la nieve.",
+   "hora": "dia",
+   "clima": "nieve",
+   "invertir": true
+  },
+  {
+   "mapa": "h_remagen",
+   "nombre": "El puente de Remagen",
+   "narracion": "Marzo. El último puente en pie sobre el Rin. Hay que cruzarlo antes de que lo vuelen.",
+   "hora": "dia",
+   "clima": "despejado"
+  }
+ ],
+ "refuerzos": {
+  "A": {
+   "tipo": "bombarderos",
+   "nombre": "Cazabombarderos P-47 Thunderbolt"
+  },
+  "B": {
+   "tipo": "tren_blindado",
+   "nombre": "Un tren blindado con artillería"
+  }
+ },
+ "final_A": "Los aliados cruzan el Rin. La guerra entra en Alemania.",
+ "final_B": "El frente se detiene en la frontera. Habrá que esperar a la primavera.",
+ "bandos": {
+  "A": "Aliados",
+  "B": "Eje"
+ }
+}

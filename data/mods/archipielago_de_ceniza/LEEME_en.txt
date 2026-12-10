@@ -1,0 +1,167 @@
+THE ARCHIPELAGO OF ASH
+Example mod for Frente Sonoro. Version 1.1. Author: Frente Sonoro (example mod). Requires game version 1.4.0 or later. Licence: CC BY 4.0.
+
+This mod is an invented war from start to finish. There is no real country, person, weapon or place in it: the islands, the two armies, their weapons, their vehicles and their names are all original. The technology resembles the 1940s (bolt-action rifles, seaplanes, airships, tanks), but the story is a different one. It shows that a mod does not have to tell a real war: it can create its own, with its own era.
+
+Part one describes what it contains. Part two explains how it is made, file by file and command by command, so that you can make your own by copying whatever is useful.
+
+
+PART ONE: WHAT IT CONTAINS
+
+A new era: "The Archipelago of Ash" (identifier ceniza). It appears in Quick match next to World War Two and Vietnam, and it has its own music.
+
+The world. An archipelago of volcanic islands south of a continent. A year ago the volcano on Tizón Island, the Mother of Ash, woke up and covered everything in ash. The Protectorate of Korvan, the mainland power, has decided to "protect" the islands, their sulphur mine and their harbour. The League's fishermen have said no.
+
+Two new armies:
+
+The League of the Free Islands (League Sea Militia). Fishermen, dockers and lighthouse keepers. It has no tanks and no destroyers; it fights with fast boats, seaplanes and a great deal of cunning. Its weapons:
+- Tide M.31 rifle: a five-round bolt-action rifle made in the harbour workshops.
+- Gull submachine gun: stamped steel, thirty-round side magazine, shrill and nervous.
+- Remora automatic rifle: twenty rounds in short bursts; the assault weapon.
+- Netter deck shotgun: two sawn-off barrels for fighting on deck.
+- Shark explosive harpoon gun: a cut-down whaling gun that fires an explosive harpoon at tanks and airships.
+- Ash tin grenade: a food tin filled with gunpowder and nails.
+The rest (pistol, knife, binoculars, mine, sniper rifle, support machine gun, mortar) are the game's generic weapons. It has no flamethrower and no carbine.
+Its vehicles: the Swordfish fast boat, the Saltpetre armed pickup, the Albatross seaplane (with a brass whistle tied to its wing that howls in a dive) and the Pelican patrol flying boat.
+When a League group charges, they don't just shout: they ring the fog bell from their boats.
+
+The Protectorate of Korvan (Continental Legions of Korvan). A large, orderly, slow army with plenty of artillery. It has no fighters: its only aircraft are airships. Its weapons:
+- Korvan Model 9 rifle: long, heavy, large calibre, with a bolt that sounds like two long clacks.
+- Legionary K-12 submachine gun: folding stock and forty-round drum; also its assault weapon.
+- Anvil heavy machine gun: water-cooled, on a tripod.
+- Thunder Tube: a shoulder rocket launcher.
+- Summit sniper rifle: the Model 9 with a brass sight.
+Its vehicles: the Mastiff half-track (it serves as both jeep and transport), the Bastion heavy tank with its 120 mm gun, the Leviathan airship (a very slow bomber that can take an enormous amount of punishment) and the Hammer coastal howitzer.
+
+Bot doctrine: the League ambushes, infiltrates, attacks at night and strikes and withdraws; Korvan is disciplined, relies on its machine guns and calls in artillery often.
+
+Five maps, in Quick match (era The Archipelago of Ash):
+- Puerto Salmuera: the League's capital, half in ruins. Harbour, streets and quays.
+- Tizón Island: the volcano island, with geysers, the sulphur mine and the airships' mooring mast.
+- The Sarga Reefs: tropical cays where Korvan keeps the hydrogen for its airships.
+- The Grisal Heights: mountains, a narrow pass, a rope bridge and a funicular.
+- The Brasa Caldera: a black-sand coast below the Brazier volcano, with a Korvan battery.
+On the island and coast maps, the League starts from the Cormorant, its old aircraft carrier.
+
+A seven-mission campaign, "The Last Bell", with skipper Ilda Marjal, lighthouse keeper Tobías Quintal, harpooner Nuno Escarcha, Doctor Velia Oms, pilot Ruy Calafate, the Korvan colonel Aurek Vosk, who is only ever heard, and the young legionary Lenn Haskar. It has a prologue, an epilogue and narration at the start and end of every mission. It ends with a question, not a fanfare.
+
+Two standalone missions, in Missions:
+- The Fire Regatta: a boat assault through the Sarga Reefs, with the League.
+- The Wind of the Leviathans: defending the Funicular Station, playing as Korvan.
+
+Twenty-seven new sounds, generated with the Extended Sound Generator: the shot of every weapon, the Korvan bolt, the tin grenade explosion, the engines of the boat, the pickup, both seaplanes, the half-track, the tank and the airship, the Albatross whistle, the fog bell, the volcanic gulls, the geyser and the battle cries of both armies.
+
+Four original pieces of music, which only play in battles of this era: the briefing (a work song in three time), calm combat (fog between the islands), intense combat and victory (a slow hymn with no fanfare).
+
+Fourteen new voice lines (command and radio) in Spanish and English, and an English translation of the whole mod.
+
+
+PART TWO: HOW IT IS MADE
+
+The paths in this part start at the game folder. Commands are typed in a console opened in that folder.
+
+1. The card: mod.json
+The only required file. It gives the identifier (archipielago_de_ceniza, the same as the folder name), the name, the author, the version, the description read out in the Mods menu, the licence, that it is active by default, that it needs version 1.3.0, and that its music is added to the standard music ("musica": "sumar").
+
+2. The armies: datos/naciones.json
+Two new entries, liga_islas and korvan. What matters:
+- "era": "ceniza" and "era_nombre": "El Archipiélago de Ceniza". That creates a new era: the game finds it on its own and offers it in Quick match, and the music looks for folders ending in _ceniza.
+- "armas": for each generic family (fusil, subfusil, ametralladora, antitanque...), the army's list of weapons. The first is the default one. An empty list means "this army doesn't have that weapon" (the League has no flamethrower or carbine). If a family is missing, the army uses the game's generic weapon (that is how the League gets the generic sniper rifle).
+- "vehiculos": what the map places instead of each generic vehicle. null means the army doesn't have it and the map leaves it out: the League has no tanks (tanque: null) and Korvan has no fighters (caza: null). Korvan uses the Mastiff half-track as both jeep and transport.
+- "grito": the sound key played when a group shouts as it attacks (clamor_liga and clamor_korvan).
+One detail: the aircraft carrier on coast and island maps cannot be replaced by another vehicle, because the game recognises it by its identifier. That is why in the story it is the Cormorant, the League's old carrier.
+
+3. The weapons: datos/armas.json
+Thirteen new weapons, all with the prefix ac_ so they never clash with other mods. Each weapon is a complete copy of a generic one from data/datos/armas.json (for example, the Tide rifle is a copy of "fusil") with its changes: name, description, "base" (the generic family, so the game, the bots and the sound system know what it is), "nacion" (for information), damage, rate of fire, magazine... and its sounds ("sonido", "sonido_recarga", "sonido_explosion"). Copy the whole generic entry: a new weapon inherits nothing, so it must have every field.
+The last two, the Bastion's gun and the Hammer howitzer, are vehicle weapons: nobody carries them on foot, only the seats of the tank and the artillery piece.
+
+4. The vehicles: datos/vehiculos.json
+Eight new vehicles, also complete copies of a generic one (lancha, jeep, caza, bombardero, blindado, tanque_pesado, artilleria) with their changes. Note:
+- "motor": the sound key of the engine (ac_motor_dirigible...).
+- "sirena" on the Albatross: the sound played while it dives, like the standard Stuka siren. Here it is a whistle.
+- The airship is a "bombardero" with top speed 42, minimum speed 12, take-off at 16, turn rate 12, 1500 health and a large collision radius (14 metres): that is why it is slow, easy to hit and very tough.
+- "asientos": each seat with its weapons. In the Bastion, the first seat carries ac_canon_bastion; in the howitzer, ac_obus_martillo.
+
+5. The AI: datos/ia.json
+Only the "doctrina" part, with one entry per army. Numbers that also exist in the difficulty levels (agresividad, prudencia, flanqueo, moral_base, umbral_retirada...) are added; the rest are taken as they are (emboscada, infiltracion, ataque_nocturno, golpe_y_retirada_s, llamar_artilleria, eje_ametralladora, distancia_preferida_m...).
+
+6. The maps: mapas/*.json
+Five short cards; the terrain is built by the game's generator. Each one gives: an id with the prefix ac_, "orden" from 300 (so they come after the standard maps), "guerra": "ceniza", "historico": false, "bioma" (puerto, islas, campo or costa), "paisaje" (ruinas, volcan, tropical, montana), size, seed, relief, vegetation, number of flags and villages, and the invented names: "nombres_banderas" with "orden_banderas": true (from the League's base to Korvan's), "nombres_pueblos" and "nombre_volcan". In "equipos", side A is the League and side B is Korvan.
+To test a map without opening the game, this Python snippet builds it:
+  from juego.mundo import catalogo
+  catalogo.construir(catalogo.ficha("ac_isla_tizon"))
+
+7. The campaign: fuentes/campanas_archipielago.json and campanas/ac_la_ultima_campana.json
+The script is written by hand in fuentes/campanas_archipielago.json, following docs/guia_guion_campanas.md: the texts are always in Spanish and English, with the characters, prologue, epilogue and, for each mission, the map, the template (defensa, sabotaje, cazacarros, emboscada, rescate, desembarco, asalto), the side, the difficulty, the seed, the bots, the time of day, the weather, the narrations and the briefing. The campaign says "guerra": "ceniza" and "nacion": "liga_islas".
+The built campaign, with its objectives, is made with this command:
+  .venv\Scripts\python.exe herramientas\crear_campanas.py --mod data\mods\archipielago_de_ceniza
+The objectives come from the template and the seed, so they always come out the same. Tip: check which flag each objective uses and name the flags so they fit the story (in the Brasa Caldera, the flag to blow up is called The Brazier Battery; in Puerto Salmuera, the one to defend is The Old Fish Market).
+
+8. The standalone missions: misiones/*.json
+They were made with the game's mission generator (juego.simulacion.generador_misiones.generar) from a small program: map, template, side, difficulty, seed and bots; then their name, briefing, time of day and weather were changed. You can do the same in the game with Create, mission, and by copying the file from data\misiones_usuario into the mod's misiones folder. The Korvan mission uses "equipo_jugador": "B".
+
+9. The sounds: sonidos/catalogo.json and sonidos/*.ogg
+The catalogue has the 27 new keys in the format of data/sonidos/catalogo.json: key, category, group, whether it loops, description, the generator recipe and its parameters, and how many variants. Recipes are of three kinds: a sound from the generator's catalogue ("ucs_geogeyser", "canon_tanque_disparo"), a physical family with its parameters (arma_fuego with calibre and barrel length for each rifle, motor_cilindros for the engines, campana for the fog bell) or a mix of several (secuencia and ambiente, like the airship engine: two engines, a distant propeller, wind and random creaks of timber). The files were generated with:
+  D:\Antigravity\GeneradorSonidosExtendidos\.venv\Scripts\python.exe herramientas\generar_sonidos.py --generador D:\Antigravity\GeneradorSonidosExtendidos --catalogo data\mods\archipielago_de_ceniza\sonidos\catalogo.json --salida data\mods\archipielago_de_ceniza\sonidos
+and checked (duration, channels, peaks and loops) with the same command plus --comprobar.
+Notice that these keys have no "respaldo" (fallback). That is on purpose: the game looks first in the chosen sound pack for the key and its fallbacks. If the Korvan shot had disparo_fusil as its fallback, the real-recordings pack (which has disparo_fusil) would play instead and you would never hear the mod's sound.
+Something else worth knowing: a new sound only plays if some data names it (a weapon, an engine, a siren, a battle cry). The game does not yet let you choose a map's background ambience, so the volcanic gulls, the geyser and the standalone fog bell are in the catalogue (you can hear them in "Learn the sounds", in the Ambience group) and the bell plays inside the League's battle cry.
+
+10. The music: musica/partituras/*.json and musica/<circumstance>/*.ogg
+Four JSON scores in the format of the pieza_json function in herramientas/generar_musica.py: "circunstancia", "nombre", tempo, tonic (MIDI note), mode (DORICO, FRIGIO, MIXOLIDIO, JONICO...), time signature and a list of "pasos" (steps): the chord progression ("prog") and the layers (capa_pad, capa_bajo, capa_ostinato, capa_melodia, capa_golpes, capa_timbal, capa_caja, capa_bombo, platillo, redoble). The bell theme, in the briefing and the victory, is written note by note with the "nota" step (instrument, time in quarter notes, duration, MIDI note, velocity).
+The circumstances end in _ceniza (briefing_ceniza, combate_calma_ceniza, combate_intenso_ceniza, victoria_ceniza): that way they only play when one of the armies in the battle belongs to the ceniza era, and the rest of the game is unchanged. The menu is left alone, because it belongs to the game. They are generated with:
+  .venv\Scripts\python.exe herramientas\generar_musica.py --mod data\mods\archipielago_de_ceniza
+
+11. The voices: voces/frases.json
+Fourteen lines with their group (mando or radio) and their text in Spanish and English, with the prefix ac_. The recordings will go in voces/es/<voice>/ and voces/en/<voice>/; the project generates them with herramientas\generar_voces.py --mod data\mods\archipielago_de_ceniza (and the same command with --narrador produces the campaign narration).
+
+12. The translation: idiomas/en/textos.json
+Every text of the mod that is written only in Spanish (names and descriptions of weapons, vehicles, armies and maps, flag and village names, seat names, standalone missions and sound descriptions) with its English translation: {"textos": {"texto en español": "text in English"}}. The campaign and the voice lines don't need it, because they are already written in both languages.
+
+13. This LEEME_en.txt and LEEME.txt
+What is read in the Mods menu.
+
+How to check everything: open the game, go to Mods (it must show as active), look at data\logs\sesion.log in case a JSON file has an error, play the maps in Quick match choosing the era The Archipelago of Ash, the campaign in Campaigns and the missions in Missions.
+
+Licence: texts, data, generated sounds and music in this mod, CC BY 4.0. The voices, once generated with the Phonon model, will be licensed CC BY-NC 4.0 (non-commercial use).
+
+
+PART THREE: WHAT IS NEW IN 1.4.0
+
+Version 1.1 of the mod uses the new systems of Frente Sonoro 1.4.0. Everything is JSON: no programming needed. Since the world is invented, so are the dates, the ranks and the secret places.
+
+What it adds:
+- A different commander for each army. The League calls in a broadside from the Cormorant's old deck guns (few shells, widely scattered), a pass by the Pelican flying boat for reconnaissance, a fishermen's boat with ammunition and, as reinforcements, the guilds of the other islands, who answer when the fog bell rings. Korvan calls in the Hammer coastal howitzer (heavy shells with their own boom), an observation airship that is slow to arrive but sees very far, ammunition bales dropped from the airship and a reserve legion from the mainland. Both sides use tar smoke pots.
+- Two new weather states: ash fall (it sounds like fog and takes away a lot of sight, but you can hear everything) and the southern gale (it sounds like a storm and covers footsteps and distant shots). All five maps have changing weather: ash on Tizón Island, gales at the Brasa Caldera, fog in Puerto Salmuera, rain on the Grisal Heights.
+- Its own field work: the barricade of nets and barrels, built by engineers alongside the standard sandbags, barbed wire and nests.
+- Named zones with descriptions on all five maps (you hear them as you enter and with Shift+L): the Old Fish Market, the Bell Square, the Sargas Lagoon, the Hydrogen Depot, the Geyser Field, the Rope Bridge, the Brazier Battery and a new place on each map (Rope Alley, Turtle beach, the pilot's hut, the wind ledge and the battery magazine).
+- A secret place on each map (the fog bell, the stone turtle, Mother's geyser, Grandmother Grisal's knot and the sunken bell) and the anniversary of each battle, with dates from the islands' invented calendar: the Mother of Ash woke on 14 March 1946 and the war of the campaign takes place the following year (Puerto Salmuera, 2 April 1947; Sarga, 19 May; Tizón Island, 8 June; the Brasa Caldera, 30 July; the Grisal Heights, 23 September).
+- A chained operation, «The free islands»: the League goes on the attack over four days, from Puerto Salmuera to the Sarga Reefs, Tizón Island and the Brasa Caldera. The League's reinforcement is the Albatross seaplanes diving in with their whistle; Korvan's is a Leviathan airship with a hold full of bombs.
+- Invented ranks: in the League, from ship's boy to commodore of the Islands; in Korvan, from legionary to prefect.
+- Two community events: Day of the Mother of Ash (14 March) and the night of the bell (2 April).
+- Five new terms in the military glossary: guild, mooring mast, hydrogen, hit and run, and blowhole.
+
+How it is made (following the numbering of part two):
+
+1. datos\comandante.json. It does not repeat the standard abilities: it only states what changes. «por_era», «ceniza», changes the smoke for both armies of the era. «por_nacion» changes an ability for one army only: «liga_islas» and «korvan», each with its «artilleria», «reconocimiento», «suministros» and «refuerzos». In each one you can change «nombre», «descripcion», the numbers («coste», «recarga», «retraso», «proyectiles», «dispersion», «radio», «daño»), «arma» (the weapon whose explosion you hear: ac_obus_martillo for Korvan) and «sonido» (the key you hear: ac_canon_martillo for the howitzer firing, ac_motor_pelicano and ac_motor_dirigible for the aircraft, ac_motor_espadarte for the boat, ac_campana_niebla and clamor_korvan for the reinforcements). null removes an ability, and a new ability carries «como» (artilleria, humo, reconocimiento, suministros or refuerzos). Because the changes go by era and by army, the mod does not change the radio in the standard battles.
+
+2. datos\clima.json. Two new states in «estados»: «lluvia_de_ceniza», with «como»: "niebla", and «temporal», with «como»: "tormenta". «como» says which standard state it sounds like and what it covers; «vista» and «oido» multiply what bots and player see and hear; «barro» is the mud it leaves per minute, «frena» how much it slows ground vehicles, «nombre» how it is said and «aviso» what you hear when it arrives.
+
+3. datos\logistica.json. A new field-work type in «obras», «tipos»: ac_barricada_redes, with its name, cost, seconds, size («radio» and «alto») and sound. It is added to the standard ones. Each map says which works its engineers build with «tipos_obra»: ["sacos", "ac_barricada_redes", "alambrada", "nido"].
+
+4. The map files in mapas\*.json have new fields:
+- «zonas»: a list. A zone without «x» and «y» only adds the description to the zones the generator already gives that name (flags and villages), for example {"nombre": "La Lonja Vieja", "descripcion": "..."}. A zone with «x», «y» (metres from the corner of the map), «radio» and «ambiente» is a new place, such as Rope Alley.
+- «secretos»: [{"tipo": "lugar", "cerca": "La Torre del Faro", "nombre": "...", "texto": "..."}]. The generator puts it a few metres from the flag named in «cerca».
+- «aniversario»: the date of the battle, "1947-04-02".
+- «clima»: {"dinamico": true, "inicial": "lluvia_de_ceniza", "estados": {"lluvia_de_ceniza": 4, "viento": 2, "despejado": 1}}; the numbers are how likely each state is.
+- «tipos_obra», explained above.
+
+5. operaciones\ac_las_islas_libres.json. An operation: «id», «orden», «nombre», «guerra» ("ceniza"), «descripcion», «narracion», «tickets», «batallones» (the attacker's attempts), «clima_dinamico», «fases» (each with «mapa», «nombre», «narracion», «hora» and «clima»; here the League is side A on all the maps, so «invertir» is not needed), «refuerzos» for A and B, «final_A», «final_B» and «bandos». Each reinforcement carries its «sonido» (ac_silbato_albatros, ac_motor_dirigible), «alfombra» (true: a line of bombs), «arma» (ac_granada_lata: the Albatrosses drop explosive tins) and «impactos». It is played from the Operations menu.
+
+6. datos\progresion.json. «rangos»: each army with its nine ranks, from lowest to highest.
+
+7. datos\eventos.json. «eventos»: a list with «id», «nombre» in both languages, «fecha» (month and day), «mapa» and experience «multiplicador». They are added to the standard ones by id.
+
+8. datos\glosario.json. «terminos»: each term with its «id» and its texts in Spanish («termino», «definicion», «ejemplo») and in English («term», «definition», «example»). They are added to the glossary in Learn and help.
+
+The new Spanish texts (zones, secrets, abilities, the two weather states, the field work and the operation) are translated in idiomas\en\textos.json; the glossary and events are already written in both languages. This mod adds no new sounds or voice lines: it uses its own and the standard ones.

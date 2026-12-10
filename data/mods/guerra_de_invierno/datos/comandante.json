@@ -1,0 +1,77 @@
+{
+ "_info": "Comandante de la Guerra de Invierno (1.4.0). Los dos ejércitos del mod son de la época segunda_guerra, así que los cambios van en «por_nacion» (solo para finlandia y urss_1939) y no tocan la radio de los demás ejércitos de la Segunda Guerra Mundial. Una habilidad nueva lleva «como» (qué hace).",
+ "por_nacion": {
+  "finlandia": {
+   "artilleria": {
+    "nombre": "Batería con pocos obuses",
+    "descripcion": "La artillería finlandesa tiene muy pocos obuses y no los malgasta: unos 6 disparos certeros sobre el punto, con un silbido antes de cada uno.",
+    "coste": 110,
+    "recarga": 240,
+    "proyectiles": 6,
+    "duracion": 10,
+    "dispersion": 18
+   },
+   "reconocimiento": {
+    "nombre": "Patrulla de esquiadores",
+    "descripcion": "Una patrulla de esquiadores vestidos de blanco se desliza por el bosque hasta la zona y vuelve con la posición de los enemigos. Tarda más que un avión, pero ve bajo los árboles; lo que cuenta envejece.",
+    "coste": 45,
+    "recarga": 100,
+    "retraso": 20,
+    "radio": 130,
+    "marcar_s": 10,
+    "sonido": "esquis_nieve"
+   },
+   "suministros": {
+    "nombre": "Pulkas de suministros",
+    "descripcion": "Esquiadores tiran de trineos bajos, las pulkas, cargados de munición: reponen munición a quien esté cerca durante 90 segundos.",
+    "retraso": 16,
+    "suministro": 250,
+    "sonido": "esquis_nieve"
+   },
+   "refuerzos": {
+    "nombre": "Compañía de esquiadores",
+    "descripcion": "Una compañía de esquiadores de la reserva llega por el bosque: tu bando gana tickets (hasta 20).",
+    "sonido": "clamor_finlandia"
+   }
+  },
+  "urss_1939": {
+   "artilleria": {
+    "nombre": "Bombardeo masivo",
+    "descripcion": "Decenas de cañones disparan a la vez sobre el punto: unos 18 obuses en 22 segundos, muy repartidos. Barata y frecuente: el Ejército Rojo tiene munición de sobra.",
+    "coste": 110,
+    "recarga": 150,
+    "proyectiles": 18,
+    "duracion": 22,
+    "dispersion": 40
+   },
+   "reconocimiento": {
+    "nombre": "Reconocimiento aéreo",
+    "descripcion": "Un avión soviético sobrevuela el bosque y marca a los enemigos que ve. Bajo los pinos nevados y con los finlandeses vestidos de blanco, ve menos de lo que parece.",
+    "radio": 120,
+    "marcar_s": 6,
+    "sonido": "motor_i16"
+   },
+   "bombardeo_sb2": {
+    "como": "artilleria",
+    "nombre": "Bombarderos SB-2",
+    "descripcion": "Una escuadrilla de bombarderos SB-2 suelta sus bombas sobre el punto: seis explosiones grandes y muy repartidas. Cara y lenta de recargar.",
+    "coste": 160,
+    "recarga": 300,
+    "retraso": 14,
+    "duracion": 6,
+    "proyectiles": 6,
+    "dispersion": 45,
+    "radio": 11,
+    "daño": 180,
+    "daño_vehiculo": 200,
+    "arma": "bombas_picado",
+    "sonido": "motor_bombardero"
+   },
+   "refuerzos": {
+    "nombre": "División de refresco",
+    "descripcion": "Llegan más tropas por la carretera: tu bando gana tickets (hasta 20).",
+    "sonido": "clamor_urss"
+   }
+  }
+ }
+}

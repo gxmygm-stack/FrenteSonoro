@@ -1,0 +1,171 @@
+GUERRA DE INVIERNO (FINLANDIA, 1939-1940)
+Mod de ejemplo de Frente Sonoro. Versión 1.1. Autor: Frente Sonoro (mod de ejemplo). Necesita la versión 1.4.0 del juego o posterior.
+
+Este mod lleva al juego la Guerra de Invierno entre Finlandia y la Unión Soviética, del 30 de noviembre de 1939 al 13 de marzo de 1940. Sirve también como ejemplo completo de cómo se hace un mod: al final de este texto se explica, archivo por archivo y orden por orden, cómo está hecho.
+
+
+PRIMERA PARTE: QUÉ TRAE
+
+Dos ejércitos nuevos, de la época de la Segunda Guerra Mundial:
+
+Finlandia, el Ejército finlandés. Pocos, en esquís y con ropa blanca. Sus armas:
+- Fusiles Mosin-Nagant M/28-30 (el de serie) y M/39 (llegaron muy pocos al frente antes de la paz).
+- Fusil acortado Mosin-Nagant M/27, en el hueco de la carabina.
+- Subfusil Suomi KP/-31, con su tambor de 71 balas.
+- Ametralladora ligera Lahti-Saloranta M/26.
+- Mosin M/28-30 de tirador, con mira abierta y sin visor.
+- Pistola Lahti L-35, que también ocupa el hueco de la pistola silenciada, porque Finlandia no tenía pistolas silenciadas.
+- Fusil antitanque Lahti L-39 de 20 milímetros (solo unos pocos llegaron al final de la guerra).
+- Cóctel molotov: se lanza como una granada y deja el suelo ardiendo unos diez segundos. Se elige en la clase antitanque en lugar del L-39.
+- Granada de mango M/32.
+- Ametralladora Maxim M/32-33.
+- Mortero Tampella de 81 milímetros.
+Vehículos finlandeses: el caza Fokker D.XXI, el bombardero Bristol Blenheim, el carro Vickers de 6 toneladas (solo en el mapa de Summa, porque solo combatió una vez, en Honkaniemi), el antiaéreo Bofors de 40 milímetros, el cañón de campaña de 76 milímetros modelo 1902 y el nido de ametralladora Maxim. No tienen jeep ni transporte blindado.
+
+Unión Soviética (1939), el Ejército Rojo de 1939. Todavía no hay PPSh. Sus armas:
+- Fusil Mosin-Nagant 91/30.
+- Fusil semiautomático SVT-38, en el hueco de la carabina.
+- Subfusil Degtiariov PPD-34/38, escaso.
+- Ametralladora ligera DP-28 y ametralladora Maxim 1910.
+- Mosin-Nagant con visor PEM, de tirador.
+- Pistola Tokarev TT-33 y revólver Nagant con silenciador Bramit.
+- Haz de granadas, la única arma contracarro de muchos fusileros, en el hueco del antitanque.
+- Granada RGD-33, mortero RM-38 de 50 milímetros y lanzallamas ROKS-2.
+Vehículos soviéticos: el coche GAZ-M1 «Emka», el camión ZiS-5, el carro ligero T-26, el carro de tres torretas T-28 (en Summa), el caza Polikarpov I-16, el bombardero Túpolev SB-2, el antiaéreo 61-K, el cañón de 76 milímetros modelo 1902 y el nido de ametralladora Maxim.
+
+Doctrina de los bots: los finlandeses emboscan, se infiltran, atacan de noche, golpean y desaparecen en el bosque; los soviéticos de 1939 atacan en oleadas, con poca iniciativa y mucha artillería.
+
+Una clase de ejemplo, el Esquiador, que corre un 25 por ciento más (lee la nota del punto 6 de la segunda parte).
+
+Cinco mapas históricos en la nieve, en Batallas históricas y en Partida rápida:
+- Suomussalmi (diciembre de 1939).
+- La carretera de Raate (enero de 1940).
+- Summa, la línea Mannerheim (febrero de 1940).
+- Kollaa (de diciembre de 1939 a marzo de 1940).
+- Taipale (de diciembre de 1939 a marzo de 1940).
+
+Una campaña finlandesa, «Cuarenta bajo cero», de siete misiones, con prólogo, epílogo y personajes ficticios: el cabo Aarne Kivelä, el sargento Matti Rautio, el soldado Eino Halme, la voluntaria de la Lotta Svärd Saara Nieminen y el soldado soviético Grigori Vólkov. Las misiones son:
+1. Sombras blancas: emboscada de noche junto al lago Kiantajärvi.
+2. El motti: asalto al cerco de la 163.ª División en Suomussalmi.
+3. Cuarenta bajo cero: infiltración silenciosa de noche en la carretera de Raate.
+4. Botellas contra acero: cazacarros con cócteles molotov junto al puente de Purasjoki.
+5. Kollaa aguanta: defensa bajo la ventisca.
+6. La línea se dobla: aguantar en Summa mientras se evacúa a los heridos.
+7. Hasta las once: como tirador en Taipale, frenar el último ataque hasta la hora del alto el fuego, el 13 de marzo de 1940.
+
+Dos misiones sueltas, en el menú Misiones:
+- El hielo de Taipale: desde el lado soviético, un batallón de fusileros cruza el hielo del río bajo el fuego.
+- Vigía en Kollaa: desde el lado finlandés, un tirador cubre a su sección desde lo alto.
+
+Catorce sonidos nuevos: disparos del Suomi, del Lahti-Saloranta, del Lahti L-39, de la pistola Lahti L-35 y del PPD; recarga del tambor del Suomi; el cóctel molotov que se rompe y arde; los motores del Fokker, del I-16 y del T-26; el grito de asalto finlandés; esquís sobre la nieve; el hielo que cruje y canta; y el viento de la taiga.
+
+Cuatro pistas de música originales: sigilo (noche a cuarenta bajo cero), combate en calma (la taiga), combate en tensión (la emboscada se prepara) y briefing (órdenes junto a la estufa). Se suman a las de serie en las partidas de la Segunda Guerra Mundial.
+
+Diez frases de voz nuevas (órdenes, radio y gritos), en español y en inglés, y la traducción al inglés de todos los textos del mod.
+
+
+SEGUNDA PARTE: CÓMO ESTÁ HECHO, ARCHIVO POR ARCHIVO
+
+Todo está en la carpeta data\mods\guerra_de_invierno. El nombre de la carpeta es el identificador del mod.
+
+1. mod.json, la ficha. Dice el identificador, el nombre, el autor, la versión, la descripción que se oye en el menú Mods, la licencia, que se activa solo («activo_por_defecto»: true), la versión mínima del juego («requiere_version»: "1.3.0») y que su música se suma a la de serie («musica»: "sumar").
+
+2. datos\armas.json. Cada arma nueva es una entrada completa. El truco para hacerla es partir de un arma de serie parecida de data\datos\armas.json, copiarla entera y cambiar lo que la distingue. Por ejemplo, el Suomi parte del PPSh-41 y cambia el nombre, la descripción, el daño, la dispersión y los sonidos. Los campos que más importan:
+- «base»: la familia genérica (fusil, subfusil, antitanque, granada...). Con ella el juego, los bots y el sonido saben qué es.
+- «nacion»: el ejército al que pertenece.
+- «sonido» y «sonido_recarga»: claves del catálogo de sonidos; aquí, muchas son las nuevas del mod.
+- El cóctel molotov es una granada («modo»: "lanzar") con una mecha corta, poca explosión, mucho daño contra vehículos y un campo «napalm» pequeño: {"radio": 6, "duracion": 10, "daño": 10}. Su «sonido_explosion» es molotov_rompe.
+- El Lahti L-39 copia el PTRD-41 soviético: es un arma de familia antitanque que dispara bala («modo»: "bala").
+Las armas de los carros nuevos (el cañón de 45 milímetros del T-26 y el corto de 76 del T-28) también están aquí, sin nación.
+
+3. datos\vehiculos.json. Igual que las armas: cada vehículo se copió de uno de serie y se cambió. El T-26 parte del T-34/76 con menos vida, blindaje medio y el cañón de 45; el T-28 parte del Pershing y le añade un asiento más, el ametrallador de la torreta trasera; el Fokker y el I-16 parten del Yak-9; el Blenheim y el SB-2, del B-25. La clave «motor» dice el sonido del motor: motor_fokker, motor_i16 y motor_t26 son nuevas del mod.
+
+4. datos\naciones.json. Los dos ejércitos. «armas» dice, para cada familia genérica, la lista de armas del ejército: la primera es la de serie y las demás se pueden elegir al aparecer. Por eso Finlandia tiene «antitanque»: ["lahti_l39", "molotov"]. Ojo: si una familia de las clases (fusil, carabina, subfusil, ametralladora, ametralladora de apoyo, precisión, pistola, antitanque, granada y mortero) se deja vacía, el soldado recibe el arma genérica; por eso aquí todas tienen al menos una. «vehiculos» dice qué vehículo pone cada ejército en cada hueco de los mapas; null quiere decir que no lo tiene. «era»: "segunda_guerra" hace que salgan con los ejércitos de la Segunda Guerra Mundial. «grito» es el sonido que suena cuando un grupo grita al atacar (clamor_finlandia es nuevo; los soviéticos usan clamor_urss, de serie).
+
+5. datos\ia.json. Solo la parte «doctrina», con un apartado por ejército. Los números que también existen en la dificultad se suman; el resto se toma tal cual. Finlandia: emboscada 0,95, infiltración 0,8, ataque nocturno 0,85, golpe y retirada a los 90 segundos, mucha iniciativa y disciplina de fuego. Unión Soviética de 1939: oleadas, flanqueo e iniciativa bajos, mucha artillería.
+
+6. datos\clases.json. La clase Esquiador, con «velocidad»: 1.25. Nota sincera: el juego solo enseña en los menús sus siete clases (asalto, reconocimiento, médico, ingeniero, antitanque, apoyo y comando), así que esta clase está lista pero todavía no se puede elegir. Sirve de ejemplo de cómo se escribe una clase. Cambiar la velocidad de una clase de serie desde un mod afectaría a todos los ejércitos, por eso no se ha hecho.
+
+7. mapas\*.json. Cinco fichas cortas; el generador del juego construye el terreno. Cada una tiene un «id» que empieza por guerra_de_invierno_, «historico»: true para salir en Batallas históricas, «guerra»: "segunda_guerra", «orden» del 320 al 324, «bioma»: "campo" (con relieve suficiente el campo lleva un río, como el Taipale), «paisaje»: "nieve", mucha «vegetacion» para el bosque, «nombres_banderas» con lugares reales ordenados desde la base del bando A hasta la del bando B y «orden_banderas»: true para que el generador respete ese orden. En «equipos», el bando A es el que ataca. Un equipo puede cambiar un vehículo solo en ese mapa: en Summa, los soviéticos llevan el T-28 («vehiculos»: {"tanque": "t28"}) y los finlandeses el Vickers.
+
+8. fuentes\campanas_guerra_de_invierno.json. El guion de la campaña, escrito siguiendo docs\guia_guion_campanas.md: todos los textos en español y en inglés, el prólogo y el epílogo, los personajes y, por misión, el mapa, el bando («equipo»), la plantilla, la dificultad, la semilla, los bots, la hora, el clima, la narración de inicio y de fin y el briefing. La campaña se construye con esta orden, desde la carpeta del juego:
+    .venv\Scripts\python.exe herramientas\crear_campanas.py --mod data\mods\guerra_de_invierno
+La herramienta genera los objetivos con la semilla de cada misión y escribe campanas\invierno_finlandia.json. Si un mapa o una plantilla está mal escrito, lo dice y no escribe nada. Las pruebas del proyecto piden que cada campaña tenga al menos siete misiones.
+
+9. misiones\*.json. Las dos misiones sueltas se generaron con un pequeño programa que usa el generador de misiones del juego: juego.simulacion.generador_misiones.generar(ficha del mapa, plantilla, equipo, dificultad, semilla, bots, 150, nombre). Después se les puso el nombre y el briefing en español, la hora y el clima, y se guardaron como JSON. También se pueden crear desde el juego, con Crear y Generador de misiones, y copiar desde data\misiones_usuario a la carpeta misiones del mod.
+
+10. sonidos\catalogo.json y los archivos .ogg. El catálogo tiene el mismo formato que data\sonidos\catalogo.json: clave, categoría, grupo, si es bucle, descripción, «receta» (un texto o una familia física del Generador de Sonidos Extendidos con sus parámetros: arma_fuego para los disparos con su calibre y su cañón, secuencia de fractura de vidrio y fuego para el molotov, motor y motor_cilindros de cuatro cilindros opuestos para los motores, muelle para el hielo que canta, viento con troncos que restallan para la taiga, multitud para el grito), «params» (duración y sonoridad), «variantes» (tomas distintas) y «respaldo» (el sonido de serie que suena si falta el archivo). Los archivos se generaron con:
+    D:\Antigravity\GeneradorSonidosExtendidos\.venv\Scripts\python.exe herramientas\generar_sonidos.py --generador D:\Antigravity\GeneradorSonidosExtendidos --catalogo data\mods\guerra_de_invierno\sonidos\catalogo.json --salida data\mods\guerra_de_invierno\sonidos
+y se comprobaron con la misma orden añadiendo --comprobar. Puedes sustituir cualquier .ogg por una grabación tuya con el mismo nombre.
+Nota sincera: el juego elige él solo el sonido de los pasos (paso_ y la superficie) y el ambiente (amb_ y el paisaje). Por eso esquis_nieve, hielo_cruje y viento_taiga están en el catálogo, listos para usarse, pero no suenan solos. Si renombras viento_taiga a amb_nieve, sustituirá al ambiente de serie en todos los mapas nevados mientras el mod esté activo.
+
+11. musica\partituras\*.json y las pistas. Cada partitura es una pieza escrita con los mismos pasos que las piezas de herramientas\generar_musica.py (función pieza_json): tempo, tónica, modo, compás y una lista de pasos como prog (la progresión de acordes), prog_tema (el tema principal del juego), capa_pad, capa_bajo, capa_ostinato, capa_melodia, capa_tema, capa_timbal, capa_golpes, capa_caja y nota. La «circunstancia» dice cuándo suena: sigilo, combate_calma, combate_tension y briefing. Las pistas se generaron con:
+    .venv\Scripts\python.exe herramientas\generar_musica.py --mod data\mods\guerra_de_invierno
+y quedaron en musica\sigilo, musica\combate_calma, musica\combate_tension y musica\briefing. Como la época es la Segunda Guerra Mundial, no llevan sufijo de época: se suman a las pistas de serie de esas circunstancias.
+
+12. voces\frases.json. Diez frases nuevas que empiezan por invierno_, cada una con su grupo (radio, orden o grito) y su texto en español y en inglés. Las grabaciones irán en voces\es\<voz>\<clave>.ogg y voces\en\<voz>\<clave>.ogg: las genera el proyecto con su motor de voz (y la narración de la campaña, en voces\<idioma>\narrador). Mientras falten, el juego dice el texto con el lector de pantalla.
+
+13. idiomas\en\textos.json. La traducción al inglés de todos los textos del mod que no son bilingües: nombres y descripciones de armas, vehículos, asientos nuevos, ejércitos, la clase, los mapas, el mod y las misiones sueltas. La clave es el texto en español exacto y el valor, el inglés. Los nombres de lugares de las banderas no se traducen. La campaña no necesita estar aquí porque ya es bilingüe.
+
+14. LEEME.txt y LEEME_en.txt. Lo que estás leyendo, en español y en inglés.
+
+Orden para hacer un mod como este:
+1. Crea la carpeta y mod.json.
+2. Escribe las armas, los vehículos, los ejércitos y la doctrina. Para no copiar a mano, este mod se hizo con un programa corto que lee los JSON de serie, copia el arma o el vehículo parecido, cambia lo que hace falta y escribe los archivos del mod, igual que herramientas\datos_segunda_guerra.py hace con los de serie.
+3. Escribe los mapas y pruébalos en Partida rápida.
+4. Escribe el guion de la campaña y constrúyela.
+5. Genera las misiones sueltas.
+6. Escribe el catálogo de sonidos y genera los sonidos.
+7. Escribe las partituras y genera la música.
+8. Escribe las frases y la traducción.
+9. Abre el juego, entra en Mods y comprueba que sale activo; si algo falla, mira data\logs\sesion.log.
+
+
+TERCERA PARTE: HISTORIA Y RESPETO
+
+Las fechas, las unidades, los lugares y las armas son reales: la 163.ª y la 44.ª divisiones soviéticas destruidas en Suomussalmi y en la carretera de Raate, los «motti», los cuarenta grados bajo cero de enero de 1940, Kollaa, la ruptura de la línea Mannerheim en Lähde el 11 de febrero y la paz de Moscú del 13 de marzo de 1940, que costó a Finlandia Carelia y obligó a más de cuatrocientas mil personas a dejar sus casas. Los personajes son ficticios. La campaña cuenta la experiencia de los soldados de los dos bandos, el frío, el miedo y el compañerismo, y trata con dignidad a los soldados soviéticos, muchos de ellos campesinos enviados con ropa de verano. No hay propaganda de ningún régimen y el jugador nunca comete crímenes. Algunas cifras de las armas están ajustadas para que el juego sea jugable, respetando el orden y las proporciones reales.
+
+
+CUARTA PARTE: NOVEDADES DE LA 1.4.0
+
+La versión 1.1 del mod usa los sistemas nuevos de Frente Sonoro 1.4.0. Todo está en JSON: no hace falta programar nada.
+
+Lo que trae:
+- Dos comandantes muy distintos. Finlandia tiene muy pocos obuses: su artillería dispara seis proyectiles certeros y tarda en volver a estar lista; su reconocimiento es una patrulla de esquiadores vestidos de blanco, que tarda más que un avión pero ve bajo los árboles; los suministros llegan en pulkas, los trineos de los esquiadores; y los refuerzos son una compañía de esquiadores. La Unión Soviética de 1939 tiene artillería de sobra (dieciocho obuses, barata y frecuente), reconocimiento aéreo con el motor del I-16, una habilidad nueva, los bombarderos SB-2, y refuerzos que llegan con el grito de los soldados soviéticos.
+- Dos tiempos nuevos: la ventisca (suena como la nieve, deja ver muy poco, tapa los sonidos y frena a los vehículos) y la helada de cuarenta bajo cero (cielo claro y aire quieto que lleva el sonido más lejos, seca el barro y deja los motores casi sin arrancar). Los cinco mapas tienen clima cambiante entre nieve, ventisca, helada y despejado.
+- Dos obras de la época para los ingenieros: el muro de nieve, barato y rápido, y el refugio de troncos (korsu), caro y resistente.
+- Zonas con nombre y descripción en los cinco mapas (se oyen al entrar en ellas y con Mayúsculas+L): el bosque del tirador de Kollaa, la carretera de Raate llena de columnas paradas, las piedras anticarro de Summa, las cocinas de campaña de Suomussalmi, la orilla sur de Taipale y las banderas de cada batalla.
+- Un lugar secreto en cada mapa (la estación de Kollaa, el memorial de la carretera de Raate, las ruinas del búnker Millonario, el motti de Hulkonniemi y los nidos de Koukkuniemi) y el aniversario de cada batalla.
+- Dos operaciones encadenadas: «El istmo y Ladoga» (Taipale, Kollaa y Summa, con la Unión Soviética al ataque y cazas I-16 de refuerzo contra esquiadores con cócteles molotov) y «Los mottis del norte» (Suomussalmi y la carretera de Raate, con Finlandia al ataque y una columna de carros T-26 como refuerzo soviético).
+- Rangos de los dos ejércitos: los finlandeses (de sotamies a kapteeni) y los del Ejército Rojo de 1939, anteriores a la reforma de 1940.
+- Dos eventos de la comunidad: el aniversario del comienzo de la guerra (30 de noviembre) y el de la paz de Moscú (13 de marzo).
+- Seis términos nuevos en el glosario militar: motti, sisu, cóctel molotov, pulka, korsu y línea Mannerheim.
+
+Cómo está hecho:
+
+15. datos\comandante.json. No repite las habilidades de serie: solo dice lo que cambia. Los dos ejércitos del mod son de la época segunda_guerra, así que no se usa «por_era» (cambiaría la radio de todos los ejércitos de la Segunda Guerra Mundial), sino «por_nacion», con una entrada para finlandia y otra para urss_1939. La URSS tiene además la habilidad nueva «bombardeo_sb2», con «como»: "artilleria", «arma»: "bombas_picado" y «sonido»: "motor_bombardero". Cada cambio puede traer «nombre», «descripcion», números como «coste», «recarga», «retraso», «proyectiles», «dispersion» o «radio», «arma» (el arma cuya explosión suena y que sale en los avisos de bajas) y «sonido» (la clave que se oye: la salida de la artillería, el avión o la patrulla, la caída de la caja o la llegada de los refuerzos); «sonido_silbido» cambia el sonido de cada proyectil que llega. Con null se quita una habilidad y una habilidad nueva lleva «como» (qué hace: artilleria, humo, reconocimiento, suministros o refuerzos). Como los cambios van por época y por ejército, el mod no cambia la radio de las batallas de serie.
+
+16. datos\clima.json. Dos estados nuevos en «estados»: «ventisca_carelia» y «helada_carelia». Los identificadores llevan el nombre de la región para no chocar con los de otros mods. Cada estado lleva «como» (el estado de serie al que suena), «vista» y «oido» (lo que multiplica lo que se ve y se oye), «barro» (barro por minuto; negativo, lo seca), «frena» (lo que frena a los vehículos de tierra), «nombre» y «aviso» (lo que se dice cuando llega). Los mapas lo usan en su campo «clima»: {"dinamico": true, "inicial": "nieve", "estados": {...}}, donde los números son lo probable que es cada estado; y las operaciones, en el «clima» de cada fase.
+
+17. datos\logistica.json. Dos tipos de obra nuevos en «obras», «tipos»: muro_nieve_inv y korsu_inv, con su nombre, coste, segundos, tamaño y sonido. Se suman a las de serie. Cada mapa dice qué obras construyen sus ingenieros con «tipos_obra».
+
+18. Las fichas de mapas\*.json tienen campos nuevos:
+- «zonas»: una lista. Una zona sin «x» ni «y» solo pone la descripción a las zonas que el generador ya llama así (las banderas y los pueblos). Una zona con «x», «y» (metros desde la esquina del mapa), «radio» y «ambiente» es un sitio nuevo. Para saber dónde caen las banderas, abre el mapa en el editor de contenidos o en el juego.
+- «secretos»: [{"tipo": "lugar", "cerca": "<bandera>", "nombre": "...", "texto": "..."}]. El generador lo pone a unos metros de la bandera «cerca»; si allí no hay sitio libre (una cima muy empinada), se le da la posición exacta con «pos»: [x, y, altura].
+- «aniversario»: la fecha de la batalla, por ejemplo "1939-12-07". Ese día la batalla sale la primera en Batallas históricas.
+- «clima» y «tipos_obra», explicados arriba.
+
+19. operaciones\*.json. inv_mannerheim.json, con tres fases, e inv_mottis.json, con dos; en Suomussalmi Finlandia es el equipo B del mapa, por eso esa fase lleva «invertir»: true. Una operación tiene «id», «orden», «nombre», «guerra», «descripcion», «narracion», «tickets», «batallones» (los intentos del atacante), «fases» (cada una con su «mapa», «nombre», «narracion», «hora» y «clima»), «refuerzos» para A y B, «final_A», «final_B» y «bandos». El bando A de la operación es siempre el mismo: si en un mapa ese ejército es el equipo B, la fase lleva «invertir»: true. Cada refuerzo trae su «sonido», «arma», «alfombra» (true: una línea de bombas; false: impactos alrededor del blanco), «impactos» y «duracion_s». Se juega en el menú Operaciones.
+
+20. datos\progresion.json. «rangos»: cada ejército y sus nueve escalones, del más bajo al más alto (los umbrales de experiencia son los de serie).
+
+21. datos\eventos.json. «eventos»: una lista con «id», «nombre» en los dos idiomas, «fecha» (mes y día), «mapa» y «multiplicador» de experiencia. Se añaden a los de serie por id.
+
+22. datos\glosario.json. «terminos»: cada término con su «id» y sus textos en español («termino», «definicion», «ejemplo») y en inglés («term», «definition», «example»). Se añaden al glosario de Aprender y ayuda.
+
+Los textos nuevos en español (zonas, secretos, habilidades, tiempos, obras y operaciones) tienen su traducción en idiomas\en\textos.json; el glosario y los eventos ya se escriben en los dos idiomas. Este mod no añade sonidos ni frases de voz nuevas: usa los suyos y los de serie.
+
+
+LICENCIA
+
+CC BY 4.0. Los sonidos y la música se generaron con las herramientas del proyecto (Generador de Sonidos Extendidos y herramientas\generar_musica.py) y tienen la misma licencia. Las voces que genere el proyecto con el modelo Phonon tendrán licencia CC BY-NC 4.0 (no comercial).

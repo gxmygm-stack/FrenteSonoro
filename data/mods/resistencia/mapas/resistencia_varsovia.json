@@ -1,0 +1,93 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "resistencia_varsovia",
+ "orden": 343,
+ "nombre": "Varsovia: la Ciudad Vieja",
+ "descripcion": "Agosto de 1944. El Ejército Nacional polaco se ha levantado contra la ocupación. En la Ciudad Vieja, entre barricadas y casas reducidas a escombros, resiste un mes entero antes de salir por las alcantarillas.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "puerto",
+ "paisaje": "ruinas",
+ "tamano": 1000,
+ "semilla": 1808,
+ "relieve": 0.2,
+ "num_banderas": 6,
+ "num_pueblos": 2,
+ "vegetacion": 0.1,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Plaza del Castillo",
+  "Catedral de San Juan",
+  "Plaza del Mercado",
+  "Calle Długa",
+  "Banco Polaco",
+  "Plaza Krasiński"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Fuerzas de ocupación",
+   "nacion": "res_ocupacion"
+  },
+  "B": {
+   "nombre": "Armia Krajowa",
+   "nacion": "res_armia_krajowa"
+  }
+ },
+ "nombres_pueblos": [
+  "Ciudad Vieja",
+  "Ciudad Nueva"
+ ],
+ "aniversario": "1944-08-01",
+ "tipos_obra": [
+  "barricada_res",
+  "sacos",
+  "nido"
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "humo_incendios",
+  "estados": {
+   "despejado": 3,
+   "humo_incendios": 3,
+   "lluvia": 1
+  }
+ },
+ "zonas": [
+  {
+   "nombre": "Plaza del Castillo",
+   "descripcion": "La plaza del Castillo Real, ya quemado en 1939. Desde aquí atacan los alemanes hacia la Ciudad Vieja."
+  },
+  {
+   "nombre": "Catedral de San Juan",
+   "descripcion": "La catedral donde se luchó entre los muros y las tumbas. Un carro cargado de explosivos voló parte de su fachada."
+  },
+  {
+   "nombre": "Plaza del Mercado",
+   "descripcion": "La plaza mayor de la Ciudad Vieja, rodeada de casas de colores que se derrumban bajo las bombas."
+  },
+  {
+   "nombre": "Banco Polaco",
+   "descripcion": "Un edificio de muros gruesos convertido en reducto; cambió de manos varias veces."
+  },
+  {
+   "nombre": "Los sótanos de la Ciudad Vieja",
+   "x": 495,
+   "y": 550,
+   "radio": 40,
+   "ambiente": "ruinas",
+   "descripcion": "Pasos abiertos de sótano en sótano por los que se mueven los insurgentes y se refugian los civiles bajo el bombardeo."
+  }
+ ],
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Plaza Krasiński",
+   "nombre": "La boca de alcantarilla",
+   "texto": "Por esta boca de la plaza Krasiński bajaron a las alcantarillas, entre el 1 y el 2 de septiembre de 1944, miles de insurgentes para salir de la Ciudad Vieja hacia el centro."
+  }
+ ]
+}

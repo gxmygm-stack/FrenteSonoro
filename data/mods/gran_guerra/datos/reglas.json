@@ -1,0 +1,22 @@
+{
+ "_info": "Conjunto de reglas del mod (1.4.0): sale al crear una partida en red. Lo que no se escribe sale de «estandar».",
+ "conjuntos": {
+  "gg_trincheras": {
+   "orden": 30,
+   "nombre": {
+    "es": "Guerra de trincheras",
+    "en": "Trench warfare"
+   },
+   "descripcion": {
+    "es": "Solo infantería, con fuego amigo, reaparición lenta y sin fijación de blanco: cada metro de tierra de nadie cuesta.",
+    "en": "Infantry only, with friendly fire, slow respawn and no target lock: every metre of no man's land costs."
+   },
+   "vehiculos": "solo_infanteria",
+   "fuego_amigo": true,
+   "reaparicion": 20,
+   "ayudas": {
+    "fijacion_blanco": false
+   }
+  }
+ }
+}

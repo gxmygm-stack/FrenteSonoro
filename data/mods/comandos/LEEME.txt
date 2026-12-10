@@ -1,0 +1,231 @@
+OPERACIONES ESPECIALES (1940-1945)
+Mod de ejemplo de Frente Sonoro. Versión 1.1. Autor: Frente Sonoro (mod de ejemplo).
+Licencia: CC BY 4.0 para los datos, los textos, los sonidos y la música, todos generados para este mod.
+Las voces que se generen con el modelo Phonon tendrán licencia CC BY-NC 4.0, es decir, solo para uso no comercial.
+Necesita Frente Sonoro 1.4.0 o posterior. Viene activado.
+
+
+QUÉ TRAE
+
+Sigilo, sabotaje e infiltración en la Segunda Guerra Mundial, con tres ejércitos nuevos:
+
+- Comandos británicos: los comandos del Ejército y de los Royal Marines y el SAS.
+  Llevan la carabina silenciosa De Lisle, el Thompson y el Sten silenciado.
+  También el cuchillo Fairbairn-Sykes, la pistola Welrod, las bombas Lewes, las minas lapa y la granada Gammon.
+  Sus vehículos son el jeep del SAS con ametralladoras Vickers K dobles, la canoa plegable Cockle
+  y la lancha motora Fairmile de Saint-Nazaire.
+- Resistencia noruega: la Kompani Linge, con el subfusil Suomi, el fusil Krag-Jørgensen,
+  explosivo plástico Nobel 808 y esquís.
+- Guarnición alemana: centinelas y patrullas con perros. Usan las mismas armas que la Wehrmacht,
+  tienen pocos vehículos y siguen una doctrina de guardias de puesto.
+
+Cinco mapas históricos (en Batallas históricas y en Partida rápida):
+- Vemork, Telemark (febrero de 1943): la fábrica de agua pesada, con nieve y el barranco del río Måna.
+- Saint-Nazaire (marzo de 1942): el dique Normandie, de noche.
+- Sidi Haneish (julio de 1942): el aeródromo del desierto egipcio.
+- Måløy (diciembre de 1941): el islote fortificado del Ulvesund, entre fiordos.
+- Burdeos (diciembre de 1942): el Gironda y los muelles de los «Cockleshell Heroes», que remontaron el río en canoa.
+
+Una campaña, «Operaciones especiales», con siete misiones narradas por un instructor de comandos.
+Son misiones de golpe de mano, sabotaje, ataque a un aeródromo, rescate y sigilo.
+
+Tres misiones sueltas de sigilo (en Misiones): «La patrulla del Gironda», «El piloto de Fuka» y «Nieve en la verja».
+
+Trece sonidos nuevos, cuatro piezas de música (dos de sigilo, una de briefing y una de tensión),
+once frases de voz nuevas y la traducción al inglés.
+
+Personajes: los de la campaña son ficticios y viven dentro de hechos reales.
+Las personas reales (Hasler, Sparks, Rønneberg, Stirling) solo se nombran con sobriedad, por lo que hicieron.
+Se cuenta la guerra con respeto a todos los bandos.
+
+
+CÓMO ESTÁ HECHO, ARCHIVO POR ARCHIVO
+
+Todo son archivos JSON y OGG en esta carpeta, data\mods\comandos.
+No se ha tocado nada de serie: el juego mezcla lo del mod encima de lo suyo al arrancar.
+Para rehacer o copiar cada paso, el orden fue este.
+
+1. La ficha: mod.json
+
+Tiene el identificador («comandos», que es también el nombre de la carpeta), el nombre, el autor,
+la versión, la descripción que se oye en el menú Mods y la licencia.
+"activo_por_defecto": true quiere decir que el mod se activa solo.
+"requiere_version": "1.4.0" es la versión mínima del juego.
+"musica": "sumar" quiere decir que las piezas del mod se añaden a las de serie y no las quitan.
+
+2. Las armas: datos\armas.json
+
+Cada arma nueva es una entrada completa: se copió un arma de serie parecida y se cambió lo que distingue a la nueva.
+- «base» dice la familia del arma: cuchillo, subfusil, fusil, carabina, precision, pistola, explosivo, granada
+  o ametralladora_vehiculo. Con ella el juego, los bots y el sonido saben qué es cada arma.
+- «nacion» dice el ejército al que pertenece.
+- «sonido», «sonido_recarga» y «sonido_explosion» son claves del catálogo de sonidos.
+Lo que tiene de especial cada arma:
+- sten_mk2s: «silenciada»: true y «ruido»: 25, que es a cuántos metros se oye el disparo.
+- bomba_lewes, mina_lapa y carga_808: tienen la base «explosivo» y su «mecha» en segundos.
+  Al colocarlas suena el lápiz detonador; las cargas Nobel 808 llevan treinta segundos de mecha, como en Vemork.
+- gammon_82: es una granada con «mecha» de un segundo y mucho «daño_vehiculo».
+- vickers_k_doble: es el arma montada del jeep del SAS.
+Al final del archivo, "de_lisle": {"sonido": "disparo_de_lisle"} enseña la otra forma de usar este archivo.
+La De Lisle ya existe en el juego: con escribir solo el campo que cambia, se le cambia el sonido y todo lo demás queda igual.
+
+3. Los vehículos: datos\vehiculos.json
+
+- jeep_sas: copia del jeep, con dos asientos de ametrallador con vickers_k_doble y el motor motor_jeep_sas.
+- canoa_cockle: copia de la barca (familia lancha), lenta, baja y con el motor canoa_remos.
+- ml_fairmile: copia de la lancha LCA, sin blindaje, con cañón Oerlikon (canon_20mm) y Vickers K.
+- esquis_linge: un truco que sirve de ejemplo. Los esquís son un «vehículo» de una sola plaza hecho a partir del jeep,
+  con velocidad de esquiador, poca vida y el sonido esquis_deslizar.
+  Así el juego los pone en los mapas donde pondría un jeep, sin tocar el código.
+
+4. Los ejércitos: datos\naciones.json
+
+Hay tres ejércitos nuevos: comandos_britanicos, resistencia_noruega y guarnicion_alemana, todos con "era": "segunda_guerra".
+- «armas» dice, para cada arma genérica, la lista de armas del ejército. La primera de cada lista es la que se lleva de serie.
+  Por ejemplo, "explosivo": ["bomba_lewes", "mina_lapa"] y "cuchillo": ["cuchillo_fairbairn"].
+  Una lista vacía ([]) quiere decir que ese ejército no tiene esa arma.
+- «vehiculos» dice, para cada vehículo genérico de los mapas, el de este ejército.
+  null quiere decir que no lo tiene y no se pone en el mapa. Por eso los comandos no tienen tanques ni aviones.
+  Para los comandos, "jeep" es "jeep_sas" y "lancha" es "canoa_cockle"; para los noruegos, "jeep" es "esquis_linge".
+- La guarnición alemana reutiliza tal cual las armas de «alemania».
+  Su «grito» es perro_guardian: cuando un grupo de la guarnición entra en combate, ladran los perros.
+
+5. Las clases: datos\clases.json
+
+Solo cambia las armas «principales» que puede elegir el comando: ahora también puede llevar un fusil.
+Se mezcla por identificador, así que el resto de la clase comando queda como estaba.
+
+6. La inteligencia: datos\ia.json
+
+Añade tres doctrinas, una por ejército. Los números que también existen en el nivel de dificultad se le suman.
+La de guarnicion_alemana es la doctrina de guardias de puesto:
+- oyen y ven más (oido +0,15, vista +0,05 y veinte grados más de campo de visión);
+- recuerdan más tiempo lo que han oído (memoria_s +8);
+- detectan antes (tiempo_deteccion_s −0,15);
+- son prudentes y poco agresivos, no flanquean y apenas atacan de noche;
+- defienden en profundidad con la ametralladora.
+Los comandos son agresivos y flanquean. Los noruegos son muy disciplinados y no piden artillería.
+
+7. Los mapas: mapas\*.json
+
+Son cinco fichas cortas; el generador del juego construye el terreno con ellas.
+- «id» empieza por comandos_ y «orden» va de 300 a 304.
+- "historico": true hace que salgan en Batallas históricas.
+- «bioma» y «paisaje» dan la forma del terreno:
+  Vemork es campo con nieve y mucho relieve, y el río que cruza el mapa hace de barranco;
+  Saint-Nazaire, Måløy y Burdeos son puerto (Måløy, además, con nieve); Sidi Haneish es desierto.
+- «nombres_banderas», con "orden_banderas": true, son los lugares reales en orden, desde la base del bando A
+  (el que ataca, los comandos) hasta la del bando B (la guarnición).
+- «equipos» dice el ejército de cada bando y, si hace falta, cambia un vehículo solo en ese mapa.
+  En Saint-Nazaire "lancha" es "ml_fairmile"; en Måløy es "lca", las lanchas de desembarco.
+- "blindados": false en los mapas de puerto: sin jeeps; las banderas llevan nidos de ametralladora.
+  Sidi Haneish tiene "aviacion": true: la guarnición tiene sus aviones aparcados en la pista.
+
+8. La campaña: fuentes\campanas_comandos.json y campanas\comandos_operaciones.json
+
+El guion está en fuentes\campanas_comandos.json y sigue docs\guia_guion_campanas.md.
+Tiene los textos en español e inglés y, por misión, el mapa, la plantilla, el bando, la dificultad, la semilla, los bots, la hora y el clima.
+En las misiones 5 y 6, "naciones": {"A": "resistencia_noruega"} cambia el ejército del jugador solo en esa misión.
+Se construye con esta orden:
+    .venv\Scripts\python.exe herramientas\crear_campanas.py --mod data\mods\comandos
+La orden escribe campanas\comandos_operaciones.json con los objetivos que genera el generador de misiones
+a partir de cada semilla.
+Después se retocó a mano en ese archivo el «nombre_objetivo» de algunos objetivos, para que digan lo que se voló de verdad:
+«Las bombas del dique Normandie», «Las celdas de agua pesada», «Los mercantes amarrados»...
+Si vuelves a construir la campaña, tendrás que repetir ese retoque.
+
+9. Las misiones sueltas: misiones\*.json
+
+Se generaron con un script que llama al generador del juego:
+    juego.simulacion.generador_misiones.generar(ficha_del_mapa, plantilla, equipo, dificultad, semilla, bots, 150, nombre)
+Usa las plantillas sigilo y rescate. Después, a cada misión se le puso a mano su «id», un «briefing» propio
+y el «nombre_objetivo» de sus objetivos (el oficial, los papeles, el piloto).
+Puedes hacer lo mismo con el generador de misiones del juego (Crear) y copiar el archivo de data\misiones_usuario a esta carpeta.
+
+10. Los sonidos: sonidos\catalogo.json y sonidos\*.ogg
+
+El catálogo tiene trece claves nuevas, con el mismo formato que data\sonidos\catalogo.json:
+- se usan en las armas y vehículos del mod: disparo_de_lisle, disparo_vickers_k, disparo_suomi, disparo_krag,
+  motor_jeep_sas, canoa_remos, esquis_deslizar, lapiz_detonador y explosion_lewes;
+- perro_guardian es el grito de la guarnición;
+- cortar_alambrada, nieve_helada_crujido y generador_fabrica quedan en el catálogo para tus mapas y packs.
+  Todavía no hay ningún dato que los haga sonar solos.
+Cada entrada tiene su «receta» del Generador de Sonidos Extendidos y su «respaldo», que es el sonido de serie que suena si falta el archivo.
+Los archivos se generaron con esta orden:
+    D:\Antigravity\GeneradorSonidosExtendidos\.venv\Scripts\python.exe herramientas\generar_sonidos.py --generador D:\Antigravity\GeneradorSonidosExtendidos --catalogo data\mods\comandos\sonidos\catalogo.json --salida data\mods\comandos\sonidos
+Y se comprueban con la misma orden añadiendo --comprobar.
+
+11. La música: musica\partituras\*.json y musica\<circunstancia>\*.ogg
+
+Son cuatro partituras escritas con los pasos de pieza_json (herramientas\generar_musica.py):
+- sigilo_comandos_01: mi frigio, pizzicato y clarinete;
+- sigilo_comandos_02: re dórico, arpa y trompa lejana;
+- briefing_comandos_01;
+- combate_tension_comandos_01.
+Cada paso es [método, argumentos, argumentos con nombre].
+Por ejemplo, ["capa_ostinato", [0, 32, "pizz"], {"lo": 40, "paso": 0.5}] es un ostinato de pizzicato del compás 0 al 32.
+Se generan con:
+    .venv\Scripts\python.exe herramientas\generar_musica.py --mod data\mods\comandos
+Las pistas van a musica\sigilo, musica\briefing y musica\combate_tension, y se suman a las de serie.
+
+12. Las voces: voces\frases.json
+
+Son once frases nuevas en español e inglés, cada una con su grupo: orden, radio, grito o mando.
+Las grabaciones todavía no están: se generarán con herramientas\generar_voces.py --mod data\mods\comandos,
+y las de cada voz irán a voces\<idioma>\<voz>\<clave>.ogg; la narración de la campaña irá a voces\<idioma>\narrador.
+Son frases nuevas para el banco de voces del mod: el juego de serie no las dice todavía por su cuenta.
+
+13. La traducción: idiomas\en\textos.json
+
+Traduce al inglés todos los textos del mod que no son bilingües: armas, vehículos, asientos, ejércitos, mapas, lugares,
+misiones sueltas, objetivos retocados y descripciones de sonidos.
+La campaña no necesita traducción aquí: ya es bilingüe en su guion.
+
+
+CÓMO COMPROBARLO
+
+En el menú Mods, «Operaciones especiales» tiene que salir activo.
+Si un JSON tiene un error, lo dice el registro data\logs\sesion.log.
+Juega Vemork en Batallas históricas con la resistencia noruega y la campaña en Campañas.
+
+
+RIGOR HISTÓRICO
+
+Las fechas, las unidades, los lugares y las armas son reales:
+- Archery: 27 de diciembre de 1941.
+- Chariot: 28 de marzo de 1942.
+- Sidi Haneish: 26 y 27 de julio de 1942.
+- Frankton: diciembre de 1942.
+- Gunnerside: 27 y 28 de febrero de 1943.
+Las misiones 6 y 7 de la campaña y las tres sueltas son ficticias, pero están puestas en lugares y momentos reales:
+el Shetland Bus y la bolsa de Saint-Nazaire, que siguió en manos alemanas hasta mayo de 1945.
+Las cifras de las armas son de juego: respetan las proporciones reales, pero están ajustadas para que se pueda jugar.
+
+
+NOVEDADES DE LA 1.4.0
+
+La versión 1.1 del mod usa los sistemas nuevos de Frente Sonoro 1.4.0. Todo está en JSON: no hace falta programar nada.
+
+Lo que trae:
+- Una radio del comandante a la medida de una incursión. Los comandos británicos no tienen baterías de campaña: su fuego pesado es el de un barco de la escolta (cañón naval), el humo son granadas de fósforo número 77, el reconocimiento son las fotos de un Spitfire de la RAF, los suministros son la poca munición que cabía en las lanchas (60 segundos) y los refuerzos, la reserva flotante que espera en los botes (hasta 15 tickets). La resistencia noruega de Vemork vuela el punto con cargas de plástico, recibe por radio los informes del grupo Swallow, tiene un depósito enterrado en la nieve y esquiadores de Milorg, y no tiene humo. La guarnición alemana dispara con su batería costera, trae munición en camión y hace sonar la sirena para las tropas de alarma.
+- Un estado del tiempo nuevo, la nevada cerrada de los fiordos y de Telemark, que suena como la nieve, quita vista y oído y frena los vehículos. Los cinco mapas tienen clima cambiante: niebla en el Gironda y el Loira, nieve en Måløy y Vemork, viento en el desierto.
+- Zonas con nombre y descripción en los cinco mapas y un sitio nuevo en cada uno: las corrientes del Gironda, el estrecho de Ulvesund, el canal de navegación del Loira, la reunión de los jeeps y la subida helada del barranco.
+- Un lugar secreto en cada mapa (el escondite de los juncales, las ruinas del hotel Ulvesund, la puerta del dique Normandie, los restos de un Junkers y el túnel de cables de Vemork) y la fecha de cada incursión como aniversario.
+- Una operación encadenada, «Incursiones en la costa»: Måløy, Saint-Nazaire y Burdeos. El refuerzo que se oye llegar son los cañones del crucero Kenya para los comandos y los Stukas para la guarnición.
+- Rangos de los tres ejércitos: británicos (con el Troop Sergeant Major de los comandos), noruegos y alemanes.
+- Dos eventos de la comunidad: los aniversarios de las operaciones Chariot (28 de marzo) y Gunnerside (27 de febrero).
+- Cinco términos nuevos en el glosario: Operaciones Combinadas, SAS, mina lapa, lápiz detonador y agua pesada.
+
+Cómo está hecho:
+
+14. Datos del comandante: datos\comandante.json. Solo usa «por_nacion», nunca «por_era»: los ejércitos del mod son de la época segunda_guerra, y un cambio por época cambiaría también la radio de las batallas de serie. Cada ejército dice qué cambia de cada habilidad: «nombre», «descripcion», números como «coste», «recarga», «retraso», «proyectiles» o «tickets», «arma» (canon_naval o carga_808: el arma cuya explosión suena) y «sonido» (canon_naval, avion_pasada, motor_barca, clamor_uk, esquis_deslizar, radio_estatica, sirena_antiaerea...). «como» dice qué hace una habilidad renombrada, y null quita una habilidad (los noruegos no tienen humo).
+
+15. El tiempo: datos\clima.json. El estado nevada_cerrada en «estados», con «como»: "nieve", «vista», «oido», «barro», «frena», «nombre» y «aviso». Los mapas lo usan en su campo «clima».
+
+16. Los mapas: cada ficha tiene ahora «zonas» (sin «x» ni «y», la descripción de una bandera o un pueblo; con «x», «y», «radio» y «ambiente», un sitio nuevo), «secretos» (un lugar cerca de una bandera), «aniversario» y «clima».
+
+17. La operación: operaciones\com_operaciones_combinadas.json, con sus tres fases, la narración, los «refuerzos» con su «sonido», «arma» y «alfombra», «final_A», «final_B» y «bandos». Se juega en el menú Operaciones.
+
+18. Rangos, eventos y glosario: datos\progresion.json, datos\eventos.json y datos\glosario.json. Se añaden a los de serie.
+
+Los textos nuevos en español tienen su traducción en idiomas\en\textos.json; el glosario y los eventos ya se escriben en los dos idiomas. Este mod no añade sonidos ni frases de voz nuevas: usa los suyos y los de serie.

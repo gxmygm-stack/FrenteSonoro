@@ -1,0 +1,93 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "ac_isla_tizon",
+ "orden": 301,
+ "nombre": "Isla Tizón",
+ "descripcion": "La isla del volcán: arena negra, campos de géiseres que silban y la mina de azufre que codicia Korvan. Al fondo, el mástil de amarre de los dirigibles.",
+ "guerra": "ceniza",
+ "historico": false,
+ "bioma": "islas",
+ "paisaje": "volcan",
+ "tamano": 1400,
+ "semilla": 3102,
+ "relieve": 0.55,
+ "num_banderas": 5,
+ "num_pueblos": 1,
+ "vegetacion": 0.1,
+ "aviacion": true,
+ "armada": true,
+ "blindados": true,
+ "nombres_banderas": [
+  "La Cala de los Bufadores",
+  "El Campo de Géiseres",
+  "La Mina de Azufre",
+  "El Mástil de Amarre",
+  "Punta Escoria"
+ ],
+ "orden_banderas": true,
+ "nombres_pueblos": [
+  "Azufrera"
+ ],
+ "nombre_volcan": "La Madre Ceniza",
+ "equipos": {
+  "A": {
+   "nombre": "Liga de las Islas Libres",
+   "nacion": "liga_islas"
+  },
+  "B": {
+   "nombre": "Protectorado de Korvan",
+   "nacion": "korvan"
+  }
+ },
+ "aniversario": "1947-06-08",
+ "tipos_obra": [
+  "sacos",
+  "ac_barricada_redes",
+  "alambrada",
+  "nido"
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "lluvia_de_ceniza",
+  "estados": {
+   "lluvia_de_ceniza": 4,
+   "viento": 2,
+   "despejado": 1
+  }
+ },
+ "zonas": [
+  {
+   "nombre": "La Cala de los Bufadores",
+   "descripcion": "Una cala de roca negra donde el mar ruge por las grietas. Su ruido tapa los pasos de quien desembarca."
+  },
+  {
+   "nombre": "El Campo de Géiseres",
+   "descripcion": "Géiseres que revientan uno tras otro y vapor que huele a huevo podrido. Entre los estallidos no se oye a nadie."
+  },
+  {
+   "nombre": "La Mina de Azufre",
+   "descripcion": "Galerías amarillas excavadas en la ladera. El azufre de aquí es lo que Korvan ha venido a buscar."
+  },
+  {
+   "nombre": "El Mástil de Amarre",
+   "descripcion": "La torre de hierro donde se amarran los dirigibles de Korvan. Arriba cruje el cable de amarre."
+  },
+  {
+   "nombre": "La caseta del piloto",
+   "x": 650,
+   "y": 905,
+   "radio": 30,
+   "ambiente": "volcan",
+   "descripcion": "Una caseta de chapa entre la mina y el mástil, donde Korvan encerró a un piloto de la Liga derribado."
+  }
+ ],
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "El Campo de Géiseres",
+   "nombre": "El géiser de la Madre",
+   "texto": "El géiser más viejo de la isla. Fue el primero en reventar el día que despertó la Madre Ceniza, un 14 de marzo, y desde entonces no ha dejado de silbar."
+  }
+ ]
+}

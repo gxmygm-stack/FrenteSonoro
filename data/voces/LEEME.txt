@@ -1,0 +1,59 @@
+VOCES DE FRENTE SONORO
+
+Qué hay en esta carpeta
+
+Aquí están las frases habladas del juego: los mensajes de radio de equipo, las órdenes de escuadra, los gritos de combate y los avisos del mando. Cada frase está en un archivo de sonido aparte.
+
+Los archivos están ordenados así: primero una carpeta por idioma (es para español, en para inglés), dentro una carpeta por juego de voces, y dentro un archivo por frase. Por ejemplo, la frase «¡Granada!» dicha por el primer soldado aliado en español está en:
+es\aliado_1\grito_granada.ogg
+
+Los juegos de voces son siete:
+aliado_1, aliado_2 y aliado_3: soldados del bando Aliado.
+eje_1, eje_2 y eje_3: soldados del bando del Eje.
+mando: el narrador del cuartel general.
+
+Hay además una carpeta narrador en cada idioma, con la narración de las campañas: el prólogo, el epílogo y lo que se cuenta al empezar y al acabar cada misión. Sus archivos se llaman con el identificador de la campaña seguido de prologo o epilogo, o del número de la misión seguido de inicio o fin. Por ejemplo: es\narrador\marea_de_acero_prologo.ogg o es\narrador\marea_de_acero_2_inicio.ogg. Estos clips son largos: pueden pasar del minuto.
+
+La lista de frases, con su clave, su texto en cada idioma y su grupo, está en el archivo frases.json. La clave es el nombre del archivo sin la extensión.
+
+Los archivos no llevan efecto de radio. Ese efecto lo pone el juego al reproducirlos.
+
+De dónde salen
+
+Las voces se han generado con el motor de voz Phonon, de Gradium, con licencia Creative Commons Reconocimiento-NoComercial 4.0: se pueden usar sin fines comerciales y citando a Gradium. Los detalles están en CREDITOS.md.
+
+Si falta una frase
+
+Si un archivo no está, o no se puede leer, el juego no se queda callado: dice esa frase con el lector de pantalla o con la voz de síntesis que tengas configurada. Así puedes borrar las voces que no te gusten sin romper nada.
+
+Cómo poner tus propias grabaciones
+
+1. Graba la frase. Mejor en mono, sin silencios largos al principio ni al final, y sin efecto de radio. Que dure menos de 4 segundos.
+2. Guárdala en formato OGG o WAV.
+3. Ponle exactamente el mismo nombre que el archivo que quieres sustituir, y déjala en la misma carpeta. Por ejemplo, para cambiar «¡Granada!» del primer soldado aliado: es\aliado_1\grito_granada.ogg o es\aliado_1\grito_granada.wav.
+4. Si usas WAV, borra el OGG que había con ese nombre, para que no queden los dos.
+
+La herramienta que genera las voces nunca sobrescribe un archivo WAV con el mismo nombre que una frase, así que tus grabaciones en WAV están a salvo si se vuelven a generar las voces. Si las guardas en OGG, no uses la opción --forzar al regenerar.
+
+Cómo añadir otro idioma
+
+1. Crea una carpeta con el código de dos letras del idioma, por ejemplo fr para francés o pt para portugués.
+2. Dentro, crea las siete carpetas de juegos de voces, con los mismos nombres: aliado_1, aliado_2, aliado_3, eje_1, eje_2, eje_3 y mando.
+3. Pon en cada una los archivos de las frases, con los mismos nombres que en la carpeta es.
+
+Si prefieres generarlas con el motor de voz: añade el texto en ese idioma a cada frase de frases.json (junto a es y en, con el código del idioma), añade la voz de ese idioma a cada juego de voces en el apartado «voces», y ejecuta la herramienta con --idioma y el código. El modelo Phonon necesita entonces una carpeta voces_ seguida del código, por ejemplo voces_fr, con las voces de ese idioma.
+
+Cómo volver a generar las voces
+
+Hace falta un Python con los paquetes ptts, numpy y soundfile, y la carpeta del modelo Phonon. Desde la carpeta del juego:
+
+python herramientas\generar_voces.py --motor carpeta_del_modelo --idioma es,en
+
+La carpeta del modelo también se puede indicar con la variable de entorno FRENTE_MOTOR_VOZ. Otras opciones:
+--solo seguido de claves separadas por comas: genera solo esas frases.
+--forzar: vuelve a generar también lo que ya estaba.
+--sapi: usa las voces SAPI de Windows en lugar de Phonon.
+--comprobar: no genera nada, solo revisa que estén todas las frases y que se puedan leer.
+--narrador: genera la narración de las campañas (o, con --comprobar, la revisa) en lugar de las frases. Los textos los lee de data\campanas; con --campanas se puede indicar otra carpeta.
+
+Si Phonon no puede funcionar en el ordenador, la herramienta lo avisa y usa las voces SAPI de Windows.

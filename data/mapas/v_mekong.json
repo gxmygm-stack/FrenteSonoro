@@ -1,0 +1,63 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "v_mekong",
+ "orden": 137,
+ "nombre": "Delta del Mekong",
+ "descripcion": "1967-1969. Patrulleras fluviales, sampanes y aldeas entre canales, arrozales y manglares.",
+ "guerra": "vietnam",
+ "historico": true,
+ "bioma": "puerto",
+ "paisaje": "selva",
+ "tamano": 1300,
+ "semilla": 5778,
+ "relieve": 0.15,
+ "num_banderas": 6,
+ "num_pueblos": 3,
+ "vegetacion": 0.8,
+ "aviacion": true,
+ "armada": true,
+ "blindados": true,
+ "nombres_banderas": [
+  "La base flotante",
+  "El canal de Ben Tre",
+  "La aldea de pescadores",
+  "El mercado flotante",
+  "Los manglares",
+  "El puesto del Viet Cong"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Estados Unidos",
+   "nacion": "eeuu_vietnam"
+  },
+  "B": {
+   "nombre": "Viet Cong",
+   "nacion": "viet_cong"
+  }
+ },
+ "nombres_pueblos": [
+  "Ben Tre",
+  "My Tho",
+  "Cai Be"
+ ],
+ "helicopteros": true,
+ "aniversario": "1967-06-01",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "La base flotante",
+   "nombre": "La base flotante",
+   "texto": "La Fuerza Fluvial Móvil vivía en barcos y desembarcaba en los canales del delta."
+  }
+ ],
+ "clima": {
+  "dinamico": true,
+  "estados": {
+   "lluvia": 3,
+   "tormenta": 2,
+   "despejado": 2
+  }
+ }
+}

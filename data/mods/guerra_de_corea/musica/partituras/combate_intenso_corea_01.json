@@ -1,0 +1,523 @@
+{
+ "circunstancia": "combate_intenso_corea",
+ "nombre": "combate_intenso_corea_01",
+ "descripcion": "Asalto a la cresta, do menor a 138: cuerdas cortas que no paran, bajo en ostinato, caja y timbales motrices, el tema principal en los metales y un grito pentatónico de las trompas.",
+ "tempo": 138,
+ "tonica": 36,
+ "modo": "EOLIO",
+ "compas": 4,
+ "pasos": [
+  [
+   "prog",
+   [
+    [
+     [
+      0,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      6,
+      "d"
+     ],
+     [
+      5,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      6,
+      "d"
+     ],
+     [
+      4,
+      "M"
+     ]
+    ]
+   ]
+  ],
+  [
+   "prog_tema",
+   []
+  ],
+  [
+   "prog",
+   [
+    [
+     [
+      5,
+      "d"
+     ],
+     [
+      6,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      6,
+      "d"
+     ],
+     [
+      4,
+      "sus4"
+     ],
+     [
+      4,
+      "M"
+     ]
+    ]
+   ]
+  ],
+  [
+   "prog_tema",
+   []
+  ],
+  [
+   "prog",
+   [
+    [
+     [
+      0,
+      "5"
+     ],
+     [
+      6,
+      "5"
+     ],
+     [
+      5,
+      "5"
+     ],
+     [
+      6,
+      "5"
+     ],
+     [
+      0,
+      "5"
+     ],
+     [
+      6,
+      "5"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      4,
+      "M"
+     ]
+    ]
+   ]
+  ],
+  [
+   "capa_ostinato",
+   [
+    0,
+    40,
+    "cortas"
+   ],
+   {
+    "lo": 48,
+    "figura": [
+     0,
+     0,
+     2,
+     0,
+     1,
+     0,
+     2,
+     0,
+     0,
+     0,
+     2,
+     0,
+     3,
+     0,
+     2,
+     1
+    ],
+    "paso": 0.25,
+    "vel": 0.36,
+    "acentos": [
+     1,
+     0.5,
+     0.7,
+     0.5
+    ],
+    "legato": 0.8,
+    "pan": -0.2
+   }
+  ],
+  [
+   "capa_bajo",
+   [
+    0,
+    40
+   ],
+   {
+    "lo": 36,
+    "patron": "ostinato8",
+    "vel": 0.55,
+    "ataque": 0.02,
+    "rel": 0.15
+   }
+  ],
+  [
+   "capa_caja",
+   [
+    0,
+    40,
+    "motor"
+   ],
+   {
+    "vel": 0.36,
+    "redoble_cada": 8
+   }
+  ],
+  [
+   "capa_timbal",
+   [
+    0,
+    40,
+    "motor"
+   ],
+   {
+    "vel": 0.52,
+    "redoble_final": 8
+   }
+  ],
+  [
+   "capa_bombo",
+   [
+    0,
+    40
+   ],
+   {
+    "golpes": [
+     [
+      0,
+      1.0
+     ],
+     [
+      2,
+      0.8
+     ]
+    ],
+    "vel": 0.4
+   }
+  ],
+  [
+   "capa_tema",
+   [
+    8,
+    "metales",
+    60
+   ],
+   {
+    "vel": 0.6,
+    "octavas": [
+     0,
+     -1
+    ],
+    "legato": 0.9
+   }
+  ],
+  [
+   "capa_golpes",
+   [
+    8,
+    32,
+    "trompa"
+   ],
+   {
+    "lo": 52,
+    "hi": 64,
+    "n": 3,
+    "vel": 0.34,
+    "patron": [
+     [
+      0,
+      0.75,
+      1.0
+     ],
+     [
+      1.5,
+      0.5,
+      0.7
+     ],
+     [
+      3,
+      0.75,
+      0.8
+     ]
+    ]
+   }
+  ],
+  [
+   "capa_melodia",
+   [
+    16,
+    24,
+    "trompa",
+    55,
+    67
+   ],
+   {
+    "vel": 0.5,
+    "estilo": "heroico"
+   }
+  ],
+  [
+   "capa_tema",
+   [
+    24,
+    "violines",
+    72
+   ],
+   {
+    "vel": 0.5
+   }
+  ],
+  [
+   "capa_tema",
+   [
+    24,
+    "metales",
+    60
+   ],
+   {
+    "vel": 0.6,
+    "legato": 0.9
+   }
+  ],
+  [
+   "nota",
+   [
+    "trompa",
+    128,
+    1,
+    60,
+    0.55
+   ]
+  ],
+  [
+   "nota",
+   [
+    "trompa",
+    129,
+    1,
+    63,
+    0.55
+   ]
+  ],
+  [
+   "nota",
+   [
+    "trompa",
+    130,
+    2,
+    67,
+    0.55
+   ]
+  ],
+  [
+   "nota",
+   [
+    "trompa",
+    132,
+    1,
+    70,
+    0.55
+   ]
+  ],
+  [
+   "nota",
+   [
+    "trompa",
+    133,
+    1,
+    67,
+    0.55
+   ]
+  ],
+  [
+   "nota",
+   [
+    "trompa",
+    134,
+    2,
+    72,
+    0.55
+   ]
+  ],
+  [
+   "nota",
+   [
+    "trompa",
+    136,
+    1,
+    70,
+    0.55
+   ]
+  ],
+  [
+   "nota",
+   [
+    "trompa",
+    137,
+    1,
+    67,
+    0.55
+   ]
+  ],
+  [
+   "nota",
+   [
+    "trompa",
+    138,
+    1,
+    65,
+    0.55
+   ]
+  ],
+  [
+   "nota",
+   [
+    "trompa",
+    139,
+    1,
+    63,
+    0.55
+   ]
+  ],
+  [
+   "nota",
+   [
+    "trompa",
+    140,
+    4,
+    60,
+    0.55
+   ]
+  ],
+  [
+   "nota",
+   [
+    "trompa",
+    144,
+    1,
+    72,
+    0.55
+   ]
+  ],
+  [
+   "nota",
+   [
+    "trompa",
+    145,
+    1,
+    70,
+    0.55
+   ]
+  ],
+  [
+   "nota",
+   [
+    "trompa",
+    146,
+    2,
+    67,
+    0.55
+   ]
+  ],
+  [
+   "nota",
+   [
+    "trompa",
+    148,
+    1,
+    65,
+    0.55
+   ]
+  ],
+  [
+   "nota",
+   [
+    "trompa",
+    149,
+    1,
+    63,
+    0.55
+   ]
+  ],
+  [
+   "nota",
+   [
+    "trompa",
+    150,
+    2,
+    60,
+    0.55
+   ]
+  ],
+  [
+   "capa_pad",
+   [
+    32,
+    40
+   ],
+   {
+    "lo": 55,
+    "hi": 70,
+    "n": 3,
+    "vel": 0.42
+   }
+  ],
+  [
+   "platillo",
+   [
+    32
+   ],
+   {
+    "vel": 0.35
+   }
+  ],
+  [
+   "platillo",
+   [
+    96
+   ],
+   {
+    "vel": 0.35
+   }
+  ]
+ ],
+ "ajustes": {
+  "hueco": -3.5,
+  "sonoridad": -18,
+  "lp_max": 6000
+ }
+}

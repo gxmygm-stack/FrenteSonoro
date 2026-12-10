@@ -1,0 +1,85 @@
+{
+ "formato": 1,
+ "id": "resistencia_muelle",
+ "nombre": "Bergen: el depósito del muelle",
+ "plantilla": "sabotaje",
+ "mapa": "resistencia_bergen",
+ "ficha_mapa": {
+  "formato": 1,
+  "generador": 1,
+  "id": "resistencia_bergen",
+  "orden": 344,
+  "nombre": "Bergen: el puerto",
+  "descripcion": "1943 y 1944. Bajo las montañas de Bergen, los pesqueros del «autobús de Shetland» traen armas y radios, y los saboteadores de la Compañía Linge preparan sus cargas contra los barcos y los depósitos del puerto.",
+  "guerra": "segunda_guerra",
+  "historico": true,
+  "bioma": "puerto",
+  "paisaje": "montana",
+  "tamano": 1100,
+  "semilla": 1942,
+  "relieve": 0.6,
+  "num_banderas": 6,
+  "num_pueblos": 2,
+  "vegetacion": 0.4,
+  "aviacion": true,
+  "armada": true,
+  "blindados": false,
+  "nombres_banderas": [
+   "Nordnes",
+   "Mercado del pescado",
+   "Bryggen",
+   "Fortaleza de Bergenhus",
+   "Puddefjord",
+   "Laksevåg"
+  ],
+  "orden_banderas": true,
+  "equipos": {
+   "A": {
+    "nombre": "Resistencia noruega",
+    "nacion": "res_noruega"
+   },
+   "B": {
+    "nombre": "Fuerzas de ocupación",
+    "nacion": "res_ocupacion"
+   }
+  },
+  "nombres_pueblos": [
+   "Bergen",
+   "Laksevåg"
+  ]
+ },
+ "equipo_jugador": "A",
+ "dificultad": "normal",
+ "bots": {
+  "A": 7,
+  "B": 8
+ },
+ "tickets": {
+  "A": 150,
+  "B": 150
+ },
+ "tiempo_limite": 0,
+ "objetivos": [
+  {
+   "tipo": "llegar",
+   "bandera": 3,
+   "radio": 25
+  },
+  {
+   "tipo": "destruir",
+   "bandera": 5,
+   "vida": 500,
+   "clase_objetivo": "deposito",
+   "nombre_objetivo": "El depósito enemigo"
+  },
+  {
+   "tipo": "llegar",
+   "zona": "Base de Resistencia noruega",
+   "radio": 40
+  }
+ ],
+ "semilla": 4202,
+ "briefing": "Bergen, 1944. Los saboteadores de la Compañía Linge han preparado cargas de explosivo plástico contra un depósito de combustible del puerto. Entra de noche entre los almacenes, coloca la carga en el depósito enemigo y vuelve al punto de partida antes de que la explosión despierte a toda la guarnición.",
+ "hora": "noche",
+ "clima": "niebla"
+}

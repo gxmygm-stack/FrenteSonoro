@@ -1,0 +1,85 @@
+{
+ "formato": 1,
+ "id": "guerra_de_invierno_hielo_de_taipale",
+ "nombre": "El hielo de Taipale",
+ "plantilla": "asalto",
+ "mapa": "guerra_de_invierno_taipale",
+ "ficha_mapa": {
+  "formato": 1,
+  "generador": 1,
+  "id": "guerra_de_invierno_taipale",
+  "orden": 324,
+  "nombre": "Taipale",
+  "descripcion": "Diciembre de 1939 a marzo de 1940. La orilla del lago Ladoga y el río Taipale: los soviéticos cruzan el hielo bajo el fuego de las baterías costeras finlandesas.",
+  "guerra": "segunda_guerra",
+  "historico": true,
+  "bioma": "campo",
+  "paisaje": "nieve",
+  "tamano": 1300,
+  "semilla": 1940,
+  "relieve": 0.45,
+  "num_banderas": 6,
+  "num_pueblos": 2,
+  "vegetacion": 0.55,
+  "aviacion": true,
+  "armada": false,
+  "blindados": true,
+  "nombres_banderas": [
+   "Volossula",
+   "El hielo del río",
+   "Koukkuniemi",
+   "Terenttilä",
+   "Kirvesmäki",
+   "Taipale"
+  ],
+  "orden_banderas": true,
+  "equipos": {
+   "A": {
+    "nombre": "Unión Soviética (1939)",
+    "nacion": "urss_1939"
+   },
+   "B": {
+    "nombre": "Finlandia",
+    "nacion": "finlandia"
+   }
+  },
+  "nombres_pueblos": [
+   "Taipale",
+   "Terenttilä"
+  ]
+ },
+ "equipo_jugador": "A",
+ "dificultad": "dificil",
+ "bots": {
+  "A": 14,
+  "B": 20
+ },
+ "tickets": {
+  "A": 112,
+  "B": 150
+ },
+ "tiempo_limite": 0,
+ "objetivos": [
+  {
+   "tipo": "capturar",
+   "bandera": 1
+  },
+  {
+   "tipo": "capturar",
+   "bandera": 2
+  },
+  {
+   "tipo": "capturar",
+   "bandera": 3
+  },
+  {
+   "tipo": "defender",
+   "bandera": 3,
+   "segundos": 90
+  }
+ ],
+ "semilla": 3201,
+ "briefing": "Diciembre de 1939, río Taipale. Juegas con un batallón de fusileros soviéticos que debe cruzar el hielo, sin cobertura, bajo el fuego de las ametralladoras y de las baterías costeras finlandesas. Toma las posiciones de la otra orilla una a una y aguanta la última: avanza a saltos y no te quedes quieto sobre el hielo.",
+ "hora": "atardecer",
+ "clima": "viento"
+}

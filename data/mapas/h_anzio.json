@@ -1,0 +1,52 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_anzio",
+ "orden": 120,
+ "nombre": "Anzio",
+ "descripcion": "Enero de 1944. Un desembarco por sorpresa que se convierte en un asedio en la llanura pantanosa.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "costa",
+ "paisaje": "",
+ "tamano": 1400,
+ "semilla": 4986,
+ "relieve": 0.25,
+ "num_banderas": 5,
+ "num_pueblos": 2,
+ "vegetacion": 0.4,
+ "aviacion": true,
+ "armada": true,
+ "blindados": true,
+ "nombres_banderas": [
+  "La playa de Anzio",
+  "Nettuno",
+  "La fábrica de Aprilia",
+  "El paso elevado",
+  "Cisterna"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Estados Unidos",
+   "nacion": "eeuu"
+  },
+  "B": {
+   "nombre": "Alemania",
+   "nacion": "alemania"
+  }
+ },
+ "nombres_pueblos": [
+  "Anzio",
+  "Aprilia"
+ ],
+ "aniversario": "1944-01-22",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "La fábrica de Aprilia",
+   "nombre": "La fábrica",
+   "texto": "Los soldados la llamaban así; fue tomada y perdida varias veces durante el cerco de la cabeza de playa."
+  }
+ ]
+}

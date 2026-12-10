@@ -1,0 +1,102 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "gran_guerra_cambrai",
+ "orden": 332,
+ "nombre": "Cambrai: los carros de Flesquières",
+ "descripcion": "20 de noviembre de 1917. Sin bombardeo previo, cerca de cuatrocientos carros británicos salen de la niebla contra la Línea Hindenburg. En la cresta de Flesquières, unas pocas piezas de campaña alemanas los esperan.",
+ "guerra": "primera_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "",
+ "tamano": 1500,
+ "semilla": 1120,
+ "relieve": 0.4,
+ "num_banderas": 7,
+ "num_pueblos": 3,
+ "vegetacion": 0.3,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Havrincourt",
+  "Ribécourt",
+  "Línea Hindenburg",
+  "Flesquières",
+  "Marcoing",
+  "Bosque de Bourlon",
+  "Fontaine-Notre-Dame"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Imperio británico",
+   "nacion": "gg_imperio_britanico"
+  },
+  "B": {
+   "nombre": "Imperio alemán",
+   "nacion": "gg_alemania",
+   "vehiculos": {
+    "tanque": "gg_fk96_flesquieres",
+    "tanque_pesado": "gg_fk96_flesquieres",
+    "caza": "gg_fokker_dr1"
+   }
+  }
+ },
+ "nombres_pueblos": [
+  "Havrincourt",
+  "Flesquières",
+  "Marcoing"
+ ],
+ "aniversario": "1917-11-20",
+ "tipos_obra": [
+  "trinchera_gg",
+  "alambrada",
+  "caballo_frisa_gg",
+  "nido",
+  "sacos"
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "niebla",
+  "estados": {
+   "niebla": 3,
+   "lluvia": 2,
+   "despejado": 1
+  }
+ },
+ "zonas": [
+  {
+   "nombre": "Havrincourt",
+   "descripcion": "El primer pueblo de la línea Hindenburg que tomaron los carros, el 20 de noviembre por la mañana."
+  },
+  {
+   "nombre": "Línea Hindenburg",
+   "descripcion": "Trincheras anchas como fosos, que los carros cruzaban dejando caer delante un haz de ramas."
+  },
+  {
+   "nombre": "Flesquières",
+   "descripcion": "Una cresta con cañones alemanes en tiro directo. Aquí quedaron parados muchos carros británicos el primer día."
+  },
+  {
+   "nombre": "Bosque de Bourlon",
+   "descripcion": "Un bosque en lo alto que domina Cambrai. Se luchó en él árbol a árbol durante una semana."
+  },
+  {
+   "nombre": "Las alambradas de la línea Hindenburg",
+   "x": 480,
+   "y": 585,
+   "radio": 40,
+   "ambiente": "campo",
+   "descripcion": "Bandas de alambre de espino de decenas de metros. Los carros las aplastan y la infantería las cruza en fila detrás de ellos."
+  }
+ ],
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Flesquières",
+   "nombre": "La fosa de Deborah",
+   "texto": "Aquí cayó en 1917 el carro Mark IV «Deborah», del batallón D. En 1998 lo desenterraron y hoy se conserva en Flesquières."
+  }
+ ]
+}

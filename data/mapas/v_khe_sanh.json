@@ -1,0 +1,65 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "v_khe_sanh",
+ "orden": 133,
+ "nombre": "Khe Sanh",
+ "descripcion": "Enero a abril de 1968. Una base de marines sitiada en las montañas, abastecida solo por el aire bajo la niebla y los obuses.",
+ "guerra": "vietnam",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "montana",
+ "tamano": 1500,
+ "semilla": 7675,
+ "relieve": 0.8,
+ "num_banderas": 6,
+ "num_pueblos": 1,
+ "vegetacion": 0.7,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "La pista de la base",
+  "El depósito de munición",
+  "La colina 861",
+  "La colina 881 Sur",
+  "La colina 950",
+  "Lang Vei"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Vietnam del Norte",
+   "nacion": "vietnam_norte",
+   "vehiculos": {
+    "tanque": "pt76"
+   }
+  },
+  "B": {
+   "nombre": "Estados Unidos",
+   "nacion": "eeuu_vietnam"
+  }
+ },
+ "nombres_pueblos": [
+  "Khe Sanh"
+ ],
+ "helicopteros": true,
+ "aniversario": "1968-01-21",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "La colina 881 Sur",
+   "nombre": "La colina 881 Sur",
+   "texto": "Puesto avanzado de los marines, abastecido desde el aire durante todo el asedio."
+  }
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "niebla",
+  "estados": {
+   "niebla": 4,
+   "lluvia": 2,
+   "despejado": 1
+  }
+ }
+}

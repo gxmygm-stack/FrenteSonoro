@@ -1,0 +1,81 @@
+{
+ "formato": 1,
+ "id": "guerra_de_invierno_vigia_de_kollaa",
+ "nombre": "Vigía en Kollaa",
+ "plantilla": "vigia",
+ "mapa": "guerra_de_invierno_kollaa",
+ "ficha_mapa": {
+  "formato": 1,
+  "generador": 1,
+  "id": "guerra_de_invierno_kollaa",
+  "orden": 323,
+  "nombre": "Kollaa",
+  "descripcion": "Diciembre de 1939 a marzo de 1940. Un río helado, una línea de trincheras en el bosque y una consigna: Kollaa aguanta.",
+  "guerra": "segunda_guerra",
+  "historico": true,
+  "bioma": "campo",
+  "paisaje": "nieve",
+  "tamano": 1200,
+  "semilla": 2512,
+  "relieve": 0.3,
+  "num_banderas": 5,
+  "num_pueblos": 2,
+  "vegetacion": 0.85,
+  "aviacion": true,
+  "armada": false,
+  "blindados": true,
+  "nombres_banderas": [
+   "Loimola",
+   "La vía del tren",
+   "La colina del Molino",
+   "El río Kollaa",
+   "Kollaa"
+  ],
+  "orden_banderas": true,
+  "equipos": {
+   "A": {
+    "nombre": "Unión Soviética (1939)",
+    "nacion": "urss_1939"
+   },
+   "B": {
+    "nombre": "Finlandia",
+    "nacion": "finlandia"
+   }
+  },
+  "nombres_pueblos": [
+   "Kollaa",
+   "Loimola"
+  ]
+ },
+ "equipo_jugador": "B",
+ "dificultad": "normal",
+ "bots": {
+  "B": 10,
+  "A": 12
+ },
+ "tickets": {
+  "B": 150,
+  "A": 150
+ },
+ "tiempo_limite": 0,
+ "objetivos": [
+  {
+   "tipo": "puesto_tirador",
+   "bandera": 3
+  },
+  {
+   "tipo": "capturar",
+   "bandera": 3
+  },
+  {
+   "tipo": "defender",
+   "bandera": 3,
+   "segundos": 120
+  }
+ ],
+ "semilla": 3202,
+ "clase_recomendada": "reconocimiento",
+ "hora": "dia",
+ "clima": "despejado",
+ "briefing": "Enero de 1940, río Kollaa. Desde una posición alta con tu Mosin de mira abierta, cubre a tu sección mientras toma y aguanta una posición junto a la vía del tren. Sin visor no hay reflejos que te delaten: escucha los disparos para saber dónde están los tiradores enemigos."
+}

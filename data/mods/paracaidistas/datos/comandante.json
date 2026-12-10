@@ -1,0 +1,93 @@
+{
+ "_info": "Comandante del mod Paracaidistas (1.4.0). Se mezcla con data/datos/comandante.json. Los cambios van en «por_nacion» (los ejércitos del mod son de la época segunda_guerra: «por_era» cambiaría las batallas de serie). Los paracaidistas casi no tenían artillería: la suya dispara menos y tarda más en volver a estar lista; a cambio, sus suministros y refuerzos llegan por el aire. null quita una habilidad.",
+ "por_nacion": {
+  "paracaidistas_alemanes": {
+   "artilleria": {
+    "proyectiles": 6,
+    "dispersion": 24,
+    "radio": 7,
+    "daño": 120,
+    "daño_vehiculo": 110,
+    "coste": 110,
+    "recarga": 260,
+    "duracion": 10,
+    "nombre": "Morteros de la división aerotransportada",
+    "descripcion": "Los Fallschirmjäger solo tienen los morteros y los cañones sin retroceso que caen en contenedores: seis bombas sobre el punto, y mucho tiempo hasta la siguiente vez.",
+    "arma": "granatwerfer_34"
+   },
+   "suministros": {
+    "nombre": "Contenedores de armas",
+    "descripcion": "Los Ju 52 dejan caer contenedores con paracaídas de colores: munición para quien esté cerca durante 90 segundos. Algunos caen donde no deben.",
+    "sonido": "motor_ju52"
+   },
+   "refuerzos": {
+    "nombre": "Ju 52 con tropas de montaña",
+    "descripcion": "Los trimotores aterrizan como pueden en la pista con una nueva oleada de tropas, como en Maleme: tu bando gana hasta 20 tickets.",
+    "sonido": "motor_ju52"
+   }
+  },
+  "paracaidistas_britanicos": {
+   "artilleria": {
+    "proyectiles": 6,
+    "dispersion": 24,
+    "radio": 7,
+    "daño": 120,
+    "daño_vehiculo": 110,
+    "coste": 110,
+    "recarga": 260,
+    "duracion": 10,
+    "nombre": "Obuses de montaña de 75 milímetros",
+    "descripcion": "El regimiento ligero aerotransportado tiene unos pocos obuses de 75 que llegaron en planeador: seis disparos sobre el punto, y poca munición."
+   },
+   "suministros": {
+    "nombre": "Reabastecimiento desde los Dakota",
+    "descripcion": "Los Dakota pasan bajos entre el fuego antiaéreo y sueltan cestos y contenedores: munición para quien esté cerca durante 90 segundos.",
+    "sonido": "motor_c47"
+   },
+   "refuerzos": {
+    "nombre": "Segunda oleada de planeadores Horsa",
+    "descripcion": "Los planeadores de la segunda oleada aterrizan rompiendo setos y vallas: tu bando gana hasta 20 tickets.",
+    "sonido": "planeador_aterrizaje"
+   }
+  },
+  "paracaidistas_eeuu": {
+   "artilleria": {
+    "proyectiles": 7,
+    "dispersion": 24,
+    "radio": 7,
+    "daño": 120,
+    "daño_vehiculo": 110,
+    "coste": 110,
+    "recarga": 260,
+    "duracion": 10,
+    "nombre": "Obuses de 75 de los planeadores",
+    "descripcion": "Los obuses de 75 que llegaron en los planeadores Waco disparan sobre el punto: siete proyectiles y una larga espera."
+   },
+   "suministros": {
+    "nombre": "Lanzamiento de los C-47",
+    "descripcion": "Los C-47 sueltan paquetes con paracaídas sobre la zona: munición para quien esté cerca durante 90 segundos.",
+    "sonido": "motor_c47"
+   },
+   "refuerzos": {
+    "nombre": "Paracaidistas de la segunda oleada",
+    "descripcion": "Un nuevo batallón salta sobre la zona; se oyen abrirse los paracaídas: tu bando gana hasta 20 tickets.",
+    "sonido": "paracaidas_abrir"
+   }
+  },
+  "belgica_1940": {
+   "artilleria": {
+    "nombre": "Fuego de los fuertes vecinos",
+    "descripcion": "Los fuertes de Pontisse y Barchon disparan sobre el punto, aunque sea el techo de tu propio fuerte, como el 10 de mayo de 1940. La petición va por teléfono y tarda.",
+    "retraso": 15,
+    "proyectiles": 10
+   },
+   "reconocimiento": null,
+   "suministros": null,
+   "refuerzos": {
+    "nombre": "Infantería del canal Alberto",
+    "descripcion": "Una compañía de la infantería que defiende el canal llega en camiones para contraatacar: tu bando gana hasta 15 tickets.",
+    "tickets": 15
+   }
+  }
+ }
+}

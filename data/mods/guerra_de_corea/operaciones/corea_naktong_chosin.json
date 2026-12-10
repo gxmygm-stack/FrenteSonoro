@@ -1,0 +1,67 @@
+{
+ "id": "corea_naktong_chosin",
+ "orden": 335,
+ "nombre": "Del Naktong al Chosin",
+ "guerra": "corea",
+ "descripcion": "Agosto a diciembre de 1950: el perímetro de Pusan, el desembarco de Inchon, Seúl y el embalse de Chosin. Cuatro días de la guerra que fue y vino.",
+ "narracion": "Agosto de 1950. El ejército norcoreano ha empujado a las fuerzas de la ONU hasta un rincón del sureste de la península: el perímetro de Pusan.",
+ "tickets": 150,
+ "batallones": 3,
+ "fases": [
+  {
+   "mapa": "guerra_de_corea_pusan",
+   "invertir": true,
+   "nombre": "El perímetro de Pusan",
+   "narracion": "Detrás del río Naktong no hay más sitio al que retirarse. Hay que aguantar y devolver el golpe.",
+   "hora": "dia",
+   "clima": "despejado"
+  },
+  {
+   "mapa": "guerra_de_corea_inchon",
+   "nombre": "La marea de Inchon",
+   "narracion": "15 de septiembre. Doscientos kilómetros detrás del frente, los marines desembarcan con la marea más alta del año.",
+   "hora": "dia",
+   "clima": "despejado"
+  },
+  {
+   "mapa": "guerra_de_corea_seul",
+   "nombre": "Las barricadas de Seúl",
+   "narracion": "Finales de septiembre. Calle a calle y barricada a barricada, hay que recuperar la capital.",
+   "hora": "dia",
+   "clima": "niebla"
+  },
+  {
+   "mapa": "guerra_de_corea_chosin",
+   "invertir": true,
+   "nombre": "El embalse de Chosin",
+   "narracion": "Noviembre. La ONU ha llegado casi hasta la frontera china, y China ha entrado en la guerra. En las montañas heladas del Chosin, los marines están rodeados y tienen que abrirse paso hasta el mar.",
+   "hora": "noche",
+   "clima": "ventisca_chosin"
+  }
+ ],
+ "refuerzos": {
+  "A": {
+   "tipo": "bombarderos",
+   "nombre": "Cazabombarderos a reacción con napalm",
+   "sonido": "motor_f86",
+   "alfombra": true,
+   "arma": "napalm",
+   "impactos": 8
+  },
+  "B": {
+   "tipo": "artilleria_pesada",
+   "nombre": "Una oleada al toque de corneta",
+   "sonido": "corneta_china_asalto",
+   "alfombra": false,
+   "arma": "mortero_tipo31",
+   "impactos": 10,
+   "duracion_s": 30
+  }
+ },
+ "final_A": "La columna ha llegado al mar en Hungnam. La guerra no ha terminado: durará casi tres años más.",
+ "final_B": "Las fuerzas de la ONU tienen que abandonar el norte de la península.",
+ "bandos": {
+  "A": "Naciones Unidas",
+  "B": "Corea del Norte y China"
+ }
+}

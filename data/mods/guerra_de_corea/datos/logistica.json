@@ -1,0 +1,15 @@
+{
+ "_info": "Obra nueva del mod (1.4.0): el búnker de troncos y sacos de la guerra de posiciones de 1951 a 1953. Los mapas de colinas la usan con «tipos_obra».",
+ "obras": {
+  "tipos": {
+   "bunker_troncos_corea": {
+    "nombre": "Búnker de troncos y sacos",
+    "coste": 200,
+    "segundos": 15,
+    "radio": 2.2,
+    "alto": 2.0,
+    "sonido": "pala_cavar"
+   }
+  }
+ }
+}

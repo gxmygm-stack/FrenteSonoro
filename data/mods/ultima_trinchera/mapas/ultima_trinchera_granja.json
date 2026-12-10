@@ -1,0 +1,111 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "ultima_trinchera_granja",
+ "orden": 311,
+ "nombre": "La granja del silo",
+ "descripcion": "Una granja aislada entre setos, con un silo de grano, un granero y la casa. Muros finos y mucho campo abierto alrededor.",
+ "guerra": "segunda_guerra",
+ "historico": false,
+ "bioma": "campo",
+ "paisaje": "bocage",
+ "tamano": 550,
+ "semilla": 3102,
+ "relieve": 0.35,
+ "num_banderas": 3,
+ "num_pueblos": 1,
+ "vegetacion": 0.45,
+ "aviacion": false,
+ "armada": false,
+ "blindados": false,
+ "nombres_banderas": [
+  "El silo",
+  "El granero",
+  "La casa de labor"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Reino Unido",
+   "nacion": "reino_unido"
+  },
+  "B": {
+   "nombre": "Alemania",
+   "nacion": "alemania"
+  }
+ },
+ "nombres_pueblos": [
+  "La granja de los Almendros"
+ ],
+ "vehiculos": [
+  {
+   "tipo": "ametralladora_fija",
+   "equipo": "bandera",
+   "pos": [
+    349.9,
+    182.5,
+    9.0
+   ],
+   "rumbo": 0.0
+  },
+  {
+   "tipo": "ametralladora_fija",
+   "equipo": "bandera",
+   "pos": [
+    142.7,
+    271.5,
+    4.9
+   ],
+   "rumbo": 0.0
+  },
+  {
+   "tipo": "ametralladora_fija",
+   "equipo": "bandera",
+   "pos": [
+    289.0,
+    368.8,
+    6.0
+   ],
+   "rumbo": 0.0
+  }
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "niebla",
+  "estados": {
+   "niebla": 3,
+   "lluvia": 2,
+   "despejado": 1
+  }
+ },
+ "zonas": [
+  {
+   "nombre": "El silo",
+   "descripcion": "Un silo de cemento alto y redondo. Dentro, cualquier ruido retumba; desde arriba se ven los campos."
+  },
+  {
+   "nombre": "El granero",
+   "descripcion": "Un granero de madera lleno de paja. Las tablas no paran una bala, pero sí la vista."
+  },
+  {
+   "nombre": "La casa de labor",
+   "descripcion": "La casa de la familia, con muros de piedra gruesa. Es la posición más fuerte de la granja."
+  },
+  {
+   "nombre": "El almendral",
+   "x": 230,
+   "y": 225,
+   "radio": 35,
+   "ambiente": "bosque",
+   "descripcion": "Filas de almendros entre el silo y el granero. Las ramas secas crujen cuando alguien se acerca."
+  }
+ ],
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "El silo",
+   "nombre": "Las marcas del silo",
+   "texto": "En la pared del silo, a la altura de la vista, alguien ha rayado con la bayoneta cinco palotes y un nombre que ya no se lee."
+  }
+ ]
+}

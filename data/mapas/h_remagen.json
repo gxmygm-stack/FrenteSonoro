@@ -1,0 +1,56 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_remagen",
+ "orden": 108,
+ "nombre": "Puente de Remagen",
+ "descripcion": "Marzo de 1945. El último puente en pie sobre el Rin: los alemanes intentan volarlo mientras los americanos cruzan.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "",
+ "tamano": 1100,
+ "semilla": 6630,
+ "relieve": 0.6,
+ "num_banderas": 6,
+ "num_pueblos": 2,
+ "vegetacion": 0.4,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Las colinas de Remagen",
+  "Remagen",
+  "Puente Ludendorff, orilla oeste",
+  "Puente Ludendorff, orilla este",
+  "Túnel de Erpel",
+  "Erpeler Ley"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Estados Unidos",
+   "nacion": "eeuu",
+   "vehiculos": {
+    "tanque_pesado": "m26_pershing"
+   }
+  },
+  "B": {
+   "nombre": "Alemania",
+   "nacion": "alemania"
+  }
+ },
+ "nombres_pueblos": [
+  "Remagen",
+  "Erpel"
+ ],
+ "aniversario": "1945-03-07",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Puente Ludendorff, orilla oeste",
+   "nombre": "Las torres del puente",
+   "texto": "Las cargas de demolición fallaron y los americanos cruzaron el Rin por aquí."
+  }
+ ]
+}

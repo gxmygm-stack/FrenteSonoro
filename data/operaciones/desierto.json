@@ -1,0 +1,50 @@
+{
+ "id": "desierto",
+ "orden": 6,
+ "nombre": "La guerra del desierto",
+ "guerra": "segunda_guerra",
+ "descripcion": "1941 a 1943: el asedio de Tobruk, El Alamein y el paso de Kasserine.",
+ "narracion": "Norte de África. Arena, calor y distancias enormes. Quien controle el agua y el combustible ganará.",
+ "tickets": 150,
+ "batallones": 3,
+ "fases": [
+  {
+   "mapa": "h_tobruk",
+   "nombre": "El asedio de Tobruk",
+   "narracion": "1941. El Afrika Korps asedia el puerto.",
+   "hora": "dia",
+   "clima": "despejado"
+  },
+  {
+   "mapa": "h_alamein",
+   "nombre": "El Alamein",
+   "narracion": "Octubre de 1942. Los británicos atacan a través de los campos de minas.",
+   "hora": "noche",
+   "clima": "despejado",
+   "invertir": true
+  },
+  {
+   "mapa": "h_kasserine",
+   "nombre": "El paso de Kasserine",
+   "narracion": "Febrero de 1943. Las tropas americanas se enfrentan al Afrika Korps por primera vez.",
+   "hora": "dia",
+   "clima": "viento"
+  }
+ ],
+ "refuerzos": {
+  "A": {
+   "tipo": "bombarderos",
+   "nombre": "Bombarderos en picado Stuka"
+  },
+  "B": {
+   "tipo": "bombarderos",
+   "nombre": "Bombarderos de la Royal Air Force"
+  }
+ },
+ "final_A": "El norte de África está en manos del bando atacante.",
+ "final_B": "El desierto se traga la ofensiva.",
+ "bandos": {
+  "A": "Eje",
+  "B": "Aliados"
+ }
+}

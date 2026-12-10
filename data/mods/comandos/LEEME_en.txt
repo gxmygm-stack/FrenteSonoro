@@ -1,0 +1,233 @@
+SPECIAL OPERATIONS (1940-1945)
+Example mod for Frente Sonoro. Version 1.1. Author: Frente Sonoro (example mod).
+Licence: CC BY 4.0 for the data, texts, sounds and music, all generated for this mod.
+Voices generated with the Phonon model will be CC BY-NC 4.0, which means non-commercial use only.
+Requires Frente Sonoro 1.4.0 or later. Enabled by default.
+
+
+WHAT IT ADDS
+
+Stealth, sabotage and infiltration in the Second World War, with three new armies:
+
+- British Commandos: Army and Royal Marines Commandos and the SAS.
+  They carry the silent De Lisle carbine, the Thompson and the silenced Sten.
+  They also have the Fairbairn-Sykes knife, the Welrod pistol, Lewes bombs, limpet mines and the Gammon grenade.
+  Their vehicles are the SAS jeep with twin Vickers K guns, the Cockle folding canoe
+  and the Fairmile motor launch of Saint-Nazaire.
+- Norwegian resistance: Kompani Linge, with the Suomi submachine gun, the Krag-Jørgensen rifle,
+  Nobel 808 plastic explosive and skis.
+- German garrison: sentries and dog patrols. They use the same weapons as the Wehrmacht,
+  have few vehicles and follow a sentry-post doctrine.
+
+Five historical maps (in Historical battles and Quick match):
+- Vemork, Telemark (February 1943): the heavy water plant, with snow and the Måna river gorge.
+- Saint-Nazaire (March 1942): the Normandie dock, at night.
+- Sidi Haneish (July 1942): the airfield in the Egyptian desert.
+- Måløy (December 1941): the fortified islet in the Ulvesund, among the fjords.
+- Bordeaux (December 1942): the Gironde and the docks of the «Cockleshell Heroes», who paddled up the river by canoe.
+
+A campaign, «Special Operations», with seven missions narrated by a Commando instructor.
+The missions are raids, sabotage, an airfield attack, a rescue and stealth.
+
+Three single stealth missions (in Missions): «The Gironde Patrol», «The Fuka Pilot» and «Snow at the Gate».
+
+Thirteen new sounds, four music pieces (two stealth, one briefing and one tension),
+eleven new voice lines and the English translation.
+
+Characters: the campaign characters are fictional and live inside real events.
+Real people (Hasler, Sparks, Rønneberg, Stirling) are only mentioned soberly, for what they did.
+The war is told with respect for every side.
+
+
+HOW IT IS MADE, FILE BY FILE
+
+Everything is JSON and OGG files in this folder, data\mods\comandos.
+Nothing from the base game has been touched: the game layers the mod on top of its own data at start-up.
+To redo or copy each step, this was the order.
+
+1. The card: mod.json
+
+It holds the identifier («comandos», which is also the folder name), the name, the author,
+the version, the description read out in the Mods menu and the licence.
+"activo_por_defecto": true means the mod switches itself on.
+"requiere_version": "1.4.0" is the minimum game version.
+"musica": "sumar" means the mod's pieces are added to the base ones and do not remove them.
+
+2. Weapons: datos\armas.json
+
+Each new weapon is a complete entry: a similar base weapon was copied and what makes the new one different was changed.
+- «base» is the weapon family: knife (cuchillo), submachine gun (subfusil), rifle (fusil), carbine (carabina),
+  sniper rifle (precision), pistol (pistola), explosive (explosivo), grenade (granada) or vehicle machine gun (ametralladora_vehiculo).
+  It tells the game, the bots and the sound what each weapon is.
+- «nacion» is the army it belongs to.
+- «sonido», «sonido_recarga» and «sonido_explosion» are keys from the sound catalogue.
+What is special about each weapon:
+- sten_mk2s: «silenciada»: true and «ruido»: 25, which is how many metres away the shot can be heard.
+- bomba_lewes, mina_lapa and carga_808: they have the base «explosivo» and their «mecha» (fuse) in seconds.
+  Placing them plays the time pencil sound; the Nobel 808 charges have a thirty-second fuse, as at Vemork.
+- gammon_82: a grenade with a one-second «mecha» and high «daño_vehiculo».
+- vickers_k_doble: the weapon mounted on the SAS jeep.
+At the end of the file, "de_lisle": {"sonido": "disparo_de_lisle"} shows the other way to use this file.
+The De Lisle already exists in the game: writing only the field that changes gives it a new sound and leaves everything else as it was.
+
+3. Vehicles: datos\vehiculos.json
+
+- jeep_sas: a copy of the jeep, with two gunner seats carrying vickers_k_doble and the motor_jeep_sas engine.
+- canoa_cockle: a copy of the boat (lancha family), slow and low, with the canoa_remos engine sound.
+- ml_fairmile: a copy of the LCA launch, with no armour, an Oerlikon cannon (canon_20mm) and Vickers K guns.
+- esquis_linge: a trick that serves as an example. The skis are a single-seat «vehicle» made from the jeep,
+  with skier speed, little health and the esquis_deslizar sound.
+  That way the game places them on maps wherever it would place a jeep, without touching the code.
+
+4. Armies: datos\naciones.json
+
+There are three new armies: comandos_britanicos, resistencia_noruega and guarnicion_alemana, all with "era": "segunda_guerra".
+- «armas» gives, for each generic weapon, the army's list of weapons. The first in each list is the default one.
+  For example, "explosivo": ["bomba_lewes", "mina_lapa"] and "cuchillo": ["cuchillo_fairbairn"].
+  An empty list ([]) means that army does not have that weapon.
+- «vehiculos» gives, for each generic map vehicle, this army's vehicle.
+  null means it does not have it and it is not placed on the map. That is why the Commandos have no tanks or aircraft.
+  For the Commandos, "jeep" is "jeep_sas" and "lancha" is "canoa_cockle"; for the Norwegians, "jeep" is "esquis_linge".
+- The German garrison reuses the «alemania» weapons as they are.
+  Its «grito» (battle cry) is perro_guardian: when a garrison group goes into combat, the dogs bark.
+
+5. Classes: datos\clases.json
+
+It only changes the «principales» (primary weapons) the commando class can choose: it can now carry a rifle too.
+It is merged by identifier, so the rest of the commando class stays as it was.
+
+6. Intelligence: datos\ia.json
+
+It adds three doctrines, one per army. Numbers that also exist in the difficulty level are added to it.
+The guarnicion_alemana doctrine is the sentry-post doctrine:
+- they hear and see more (oido +0.15, vista +0.05 and twenty more degrees of field of view);
+- they remember what they heard for longer (memoria_s +8);
+- they detect sooner (tiempo_deteccion_s −0.15);
+- they are cautious and not very aggressive, do not flank and hardly attack at night;
+- they defend in depth with the machine gun.
+The Commandos are aggressive and flank. The Norwegians are highly disciplined and do not call in artillery.
+
+7. Maps: mapas\*.json
+
+They are five short cards; the game's generator builds the terrain from them.
+- «id» starts with comandos_ and «orden» runs from 300 to 304.
+- "historico": true makes them appear in Historical battles.
+- «bioma» and «paisaje» give the shape of the land:
+  Vemork is countryside with snow and steep relief, and the river crossing the map serves as the gorge;
+  Saint-Nazaire, Måløy and Bordeaux are harbours (Måløy also has snow); Sidi Haneish is desert.
+- «nombres_banderas», with "orden_banderas": true, are the real places in order, from the base of side A
+  (the attackers, the Commandos) to the base of side B (the garrison).
+- «equipos» gives each side's army and, when needed, changes a vehicle on that map only.
+  At Saint-Nazaire "lancha" is "ml_fairmile"; at Måløy it is "lca", the landing craft.
+- "blindados": false on the harbour maps: no jeeps; the flags get machine-gun nests.
+  Sidi Haneish has "aviacion": true: the garrison has its aircraft parked on the runway.
+
+8. The campaign: fuentes\campanas_comandos.json and campanas\comandos_operaciones.json
+
+The script is in fuentes\campanas_comandos.json and follows docs\guia_guion_campanas.md.
+It has the texts in Spanish and English and, for each mission, the map, template, side, difficulty, seed, bots, time of day and weather.
+In missions 5 and 6, "naciones": {"A": "resistencia_noruega"} changes the player's army for that mission only.
+It is built with this command:
+    .venv\Scripts\python.exe herramientas\crear_campanas.py --mod data\mods\comandos
+The command writes campanas\comandos_operaciones.json with the objectives the mission generator creates
+from each seed.
+Afterwards, the «nombre_objetivo» of some objectives was edited by hand in that file, so they name what was really blown up:
+«Las bombas del dique Normandie», «Las celdas de agua pesada», «Los mercantes amarrados»...
+If you build the campaign again, you will have to repeat that edit.
+
+9. Single missions: misiones\*.json
+
+They were generated with a script that calls the game's generator:
+    juego.simulacion.generador_misiones.generar(map_card, template, side, difficulty, seed, bots, 150, name)
+It uses the sigilo (stealth) and rescate (rescue) templates. Then each mission got its «id», its own «briefing»
+and the «nombre_objetivo» of its objectives (the officer, the papers, the pilot) by hand.
+You can do the same with the game's mission generator (Create) and copy the file from data\misiones_usuario to this folder.
+
+10. Sounds: sonidos\catalogo.json and sonidos\*.ogg
+
+The catalogue has thirteen new keys, in the same format as data\sonidos\catalogo.json:
+- these are used by the mod's weapons and vehicles: disparo_de_lisle, disparo_vickers_k, disparo_suomi, disparo_krag,
+  motor_jeep_sas, canoa_remos, esquis_deslizar, lapiz_detonador and explosion_lewes;
+- perro_guardian is the garrison's battle cry;
+- cortar_alambrada, nieve_helada_crujido and generador_fabrica stay in the catalogue for your maps and packs.
+  No data makes them play on their own yet.
+Each entry has its Generador de Sonidos Extendidos «receta» (recipe) and its «respaldo» (fallback),
+which is the base sound played if the file is missing.
+The files were generated with this command:
+    D:\Antigravity\GeneradorSonidosExtendidos\.venv\Scripts\python.exe herramientas\generar_sonidos.py --generador D:\Antigravity\GeneradorSonidosExtendidos --catalogo data\mods\comandos\sonidos\catalogo.json --salida data\mods\comandos\sonidos
+They are checked with the same command plus --comprobar.
+
+11. Music: musica\partituras\*.json and musica\<circumstance>\*.ogg
+
+There are four scores written with the pieza_json steps (herramientas\generar_musica.py):
+- sigilo_comandos_01: E Phrygian, pizzicato and clarinet;
+- sigilo_comandos_02: D Dorian, harp and distant horn;
+- briefing_comandos_01;
+- combate_tension_comandos_01.
+Each step is [method, arguments, keyword arguments].
+For example, ["capa_ostinato", [0, 32, "pizz"], {"lo": 40, "paso": 0.5}] is a pizzicato ostinato from bar 0 to bar 32.
+They are generated with:
+    .venv\Scripts\python.exe herramientas\generar_musica.py --mod data\mods\comandos
+The tracks go to musica\sigilo, musica\briefing and musica\combate_tension, and are added to the base ones.
+
+12. Voices: voces\frases.json
+
+There are eleven new lines in Spanish and English, each with its group: orden (order), radio, grito (shout) or mando (command).
+The recordings are not there yet: they will be generated with herramientas\generar_voces.py --mod data\mods\comandos,
+and each voice's files will go to voces\<language>\<voice>\<key>.ogg; the campaign narration will go to voces\<language>\narrador.
+They are new lines for the mod's voice bank: the base game does not say them on its own yet.
+
+13. Translation: idiomas\en\textos.json
+
+It translates into English every text in the mod that is not already bilingual: weapons, vehicles, seats, armies, maps, places,
+single missions, edited objectives and sound descriptions.
+The campaign needs no translation here: its script is already bilingual.
+
+
+HOW TO CHECK IT
+
+In the Mods menu, «Operaciones especiales» must show as enabled.
+If a JSON file has an error, the log data\logs\sesion.log says so.
+Play Vemork in Historical battles with the Norwegian resistance, and the campaign in Campaigns.
+
+
+HISTORICAL ACCURACY
+
+Dates, units, places and weapons are real:
+- Archery: 27 December 1941.
+- Chariot: 28 March 1942.
+- Sidi Haneish: 26 and 27 July 1942.
+- Frankton: December 1942.
+- Gunnerside: 27 and 28 February 1943.
+Campaign missions 6 and 7 and the three single missions are fictional, but set in real places and moments:
+the Shetland Bus and the Saint-Nazaire pocket, which stayed in German hands until May 1945.
+Weapon figures are game values: they respect real proportions but are tuned to be playable.
+
+
+WHAT IS NEW IN 1.4.0
+
+Version 1.1 of the mod uses the new systems of Frente Sonoro 1.4.0. Everything is JSON: no programming needed.
+
+What it adds:
+- A commander's radio made for a raid. The British commandos have no field batteries: their heavy fire comes from an escort ship (naval gun), the smoke is No. 77 phosphorus grenades, the reconnaissance is an RAF Spitfire's photographs, the supplies are the little ammunition that fitted in the boats (60 seconds) and the reinforcements are the floating reserve waiting in the boats (up to 15 tickets). The Norwegian resistance at Vemork blows up the point with plastic charges, gets the Swallow team's reports by radio, has a cache buried in the snow and Milorg skiers, and has no smoke. The German garrison fires its coastal battery, brings ammunition by truck and sounds the siren for the alarm troops.
+- A new weather state, the heavy snowfall of the fjords and Telemark, which sounds like snow, reduces sight and hearing and slows vehicles. All five maps have changing weather: fog on the Gironde and the Loire, snow at Måløy and Vemork, wind in the desert.
+- Named zones with descriptions on all five maps and a new place on each: the Gironde tide race, the Ulvesund strait, the Loire shipping channel, the jeep rendezvous and the icy climb up the gorge.
+- A secret place on each map (the hiding place in the reeds, the ruins of the Ulvesund hotel, the Normandie dock gate, the wreck of a Junkers and the Vemork cable tunnel) and the date of each raid as its anniversary.
+- A chained operation, «Raids on the coast»: Måløy, Saint-Nazaire and Bordeaux. The reinforcement you hear arriving is the guns of the cruiser Kenya for the commandos and Stukas for the garrison.
+- Ranks for the three armies: British (with the commandos' Troop Sergeant Major), Norwegian and German.
+- Two community events: the anniversaries of Operations Chariot (28 March) and Gunnerside (27 February).
+- Five new glossary terms: Combined Operations, SAS, limpet mine, time pencil and heavy water.
+
+How it is made:
+
+14. Commander data: datos\comandante.json. It only uses «por_nacion», never «por_era»: the mod's armies belong to the segunda_guerra era, and a change by era would also change the radio in the standard battles. Each army states what changes in each ability: «nombre», «descripcion», numbers such as «coste», «recarga», «retraso», «proyectiles» or «tickets», «arma» (canon_naval or carga_808: the weapon whose explosion you hear) and «sonido» (canon_naval, avion_pasada, motor_barca, clamor_uk, esquis_deslizar, radio_estatica, sirena_antiaerea...). «como» says what a renamed ability does, and null removes an ability (the Norwegians have no smoke).
+
+15. Weather: datos\clima.json. The nevada_cerrada state in «estados», with «como»: "nieve", «vista», «oido», «barro», «frena», «nombre» and «aviso». The maps use it in their «clima» field.
+
+16. Maps: each map file now has «zonas» (without «x» and «y», the description of a flag or a village; with «x», «y», «radio» and «ambiente», a new place), «secretos» (a place near a flag), «aniversario» and «clima».
+
+17. The operation: operaciones\com_operaciones_combinadas.json, with its three phases, narration, the «refuerzos» with their «sonido», «arma» and «alfombra», «final_A», «final_B» and «bandos». It is played from the Operations menu.
+
+18. Ranks, events and glossary: datos\progresion.json, datos\eventos.json and datos\glosario.json. They are added to the standard ones.
+
+The new Spanish texts are translated in idiomas\en\textos.json; the glossary and the events are already written in both languages. This mod adds no new sounds or voice lines: it uses its own and the standard ones.

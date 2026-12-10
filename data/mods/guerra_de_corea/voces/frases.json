@@ -1,0 +1,60 @@
+{
+ "_info": "Frases nuevas del mod. Las grabaciones irán en voces/<idioma>/<voz>/<clave>.ogg (las genera el proyecto con su motor de voz).",
+ "frases": {
+  "corea_cornetas": {
+   "grupo": "radio",
+   "es": "¡Cornetas en la colina! ¡Que vienen!",
+   "en": "Bugles on the hill! Here they come!"
+  },
+  "corea_bengala": {
+   "grupo": "orden",
+   "es": "¡Bengala! ¡Todos abajo hasta que se apague!",
+   "en": "Flare! Everyone down until it burns out!"
+  },
+  "corea_evacuacion": {
+   "grupo": "radio",
+   "es": "Herido grave. Pedid el helicóptero de evacuación.",
+   "en": "Badly wounded. Call in the medevac chopper."
+  },
+  "corea_superbazuca": {
+   "grupo": "orden",
+   "es": "¡Superbazuca al frente! ¡Apuntad al costado del T-34!",
+   "en": "Super bazooka up front! Aim for the T-34's flank!"
+  },
+  "corea_congelado": {
+   "grupo": "radio",
+   "es": "El fusil se ha congelado. No dispara.",
+   "en": "My rifle's frozen. It won't fire."
+  },
+  "corea_napalm": {
+   "grupo": "radio",
+   "es": "Corsair sobre la cresta. Napalm a cien metros, cubríos.",
+   "en": "Corsair over the ridge. Napalm a hundred yards out, take cover."
+  },
+  "corea_marea": {
+   "grupo": "radio",
+   "es": "La marea baja dentro de dos horas. Hay que estar en el dique antes.",
+   "en": "The tide goes out in two hours. We have to be on the sea wall before then."
+  },
+  "corea_trinchera": {
+   "grupo": "orden",
+   "es": "¡A la trinchera! ¡Granadas y aguantad!",
+   "en": "Into the trench! Grenades and hold on!"
+  },
+  "corea_silbatos": {
+   "grupo": "grito",
+   "es": "¡Silbatos! ¡Fuego a discreción!",
+   "en": "Whistles! Fire at will!"
+  },
+  "corea_adelante": {
+   "grupo": "grito",
+   "es": "¡Adelante, a la cima!",
+   "en": "Forward, to the top!"
+  },
+  "corea_relevo": {
+   "grupo": "radio",
+   "es": "El relevo llega al amanecer. Solo hay que aguantar esta noche.",
+   "en": "Relief arrives at dawn. We just have to hold tonight."
+  }
+ }
+}

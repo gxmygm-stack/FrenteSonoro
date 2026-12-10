@@ -1,0 +1,830 @@
+{
+ "_info": "Sonidos nuevos del Archipiélago de Ceniza. Formato: el de data/sonidos/catalogo.json.",
+ "sonidos": [
+  {
+   "clave": "ac_disparo_marea",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Fusil Marea de la Liga: un estampido seco que rebota en el agua.",
+   "receta": {
+    "familia": "arma_fuego",
+    "params": {
+     "calibre_mm": 7.7,
+     "canon_m": 0.6,
+     "accion": "cerrojo",
+     "disparos": 1,
+     "cadencia": 600,
+     "entorno": "puerto",
+     "mezcla_entorno": 0.5,
+     "casquillo": false
+    }
+   },
+   "params": {
+    "duracion": 1.3,
+    "lufs": -14.0
+   },
+   "variantes": 3
+  },
+  {
+   "clave": "ac_disparo_gaviota",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Subfusil Gaviota: disparo agudo y nervioso de pistola automática.",
+   "receta": {
+    "familia": "arma_fuego",
+    "params": {
+     "calibre_mm": 7.65,
+     "canon_m": 0.22,
+     "accion": "semiauto",
+     "disparos": 1,
+     "cadencia": 600,
+     "entorno": "calle",
+     "mezcla_entorno": 0.35,
+     "casquillo": true
+    }
+   },
+   "params": {
+    "duracion": 0.5,
+    "lufs": -15.0,
+    "tono": 0.15
+   },
+   "variantes": 3
+  },
+  {
+   "clave": "ac_disparo_remora",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Fusil ametrallador Rémora: golpes medios y rápidos, como remos contra la borda.",
+   "receta": {
+    "familia": "arma_fuego",
+    "params": {
+     "calibre_mm": 7.7,
+     "canon_m": 0.55,
+     "accion": "semiauto",
+     "disparos": 1,
+     "cadencia": 600,
+     "entorno": "campo",
+     "mezcla_entorno": 0.4,
+     "casquillo": true
+    }
+   },
+   "params": {
+    "duracion": 0.6,
+    "lufs": -14.0,
+    "tono": -0.05
+   },
+   "variantes": 3
+  },
+  {
+   "clave": "ac_disparo_redera",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Escopeta de borda Redera: un estampido ancho de perdigones.",
+   "receta": {
+    "familia": "arma_fuego",
+    "params": {
+     "calibre_mm": 18.5,
+     "canon_m": 0.45,
+     "accion": "ninguna",
+     "disparos": 1,
+     "cadencia": 600,
+     "entorno": "puerto",
+     "mezcla_entorno": 0.45,
+     "casquillo": true
+    }
+   },
+   "params": {
+    "duracion": 1.2,
+    "lufs": -13.0
+   },
+   "variantes": 2
+  },
+  {
+   "clave": "ac_disparo_arpon",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Lanzaarpones Tiburón: golpe de aire comprimido y el silbido del cable que se desenrolla.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "explosion",
+       "params": {},
+       "dur": 0.6,
+       "g": 0.55
+      },
+      {
+       "t": 0.02,
+       "familia": "whoosh",
+       "params": {
+        "objeto": "flecha",
+        "velocidad": 60
+       },
+       "dur": 0.9,
+       "g": 0.9
+      },
+      {
+       "t": 0.05,
+       "familia": "muelle",
+       "params": {},
+       "dur": 0.9,
+       "g": 0.35
+      }
+     ],
+     "sala": "campo",
+     "mezcla_sala": 0.3
+    }
+   },
+   "params": {
+    "duracion": 1.3,
+    "lufs": -14.0
+   },
+   "variantes": 2
+  },
+  {
+   "clave": "ac_explosion_lata",
+   "categoria": "efectos",
+   "grupo": "Explosiones",
+   "bucle": false,
+   "descripcion": "Granada de lata: un estallido sucio con clavos y chatarra que tintinea.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "id": "explosion_granada_campo",
+       "dur": 2.4,
+       "g": 1.0
+      },
+      {
+       "t": 0.15,
+       "familia": "caida",
+       "params": {
+        "material": "acero",
+        "forma": "placa",
+        "tamano": 0.05,
+        "superficie": "piedra",
+        "altura": 2.0
+       },
+       "dur": 1.0,
+       "g": 0.4
+      }
+     ],
+     "sala": "campo",
+     "mezcla_sala": 0.3
+    }
+   },
+   "params": {
+    "duracion": 2.6,
+    "lufs": -14.0
+   },
+   "variantes": 2
+  },
+  {
+   "clave": "ac_disparo_korvan",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Fusil Korvan Modelo 9: estampido grave de bala gruesa.",
+   "receta": {
+    "familia": "arma_fuego",
+    "params": {
+     "calibre_mm": 8.6,
+     "canon_m": 0.74,
+     "accion": "cerrojo",
+     "disparos": 1,
+     "cadencia": 600,
+     "entorno": "valle",
+     "mezcla_entorno": 0.45,
+     "casquillo": false,
+     "carga_g": 3.4
+    }
+   },
+   "params": {
+    "duracion": 1.5,
+    "lufs": -13.5,
+    "tono": -0.1
+   },
+   "variantes": 3
+  },
+  {
+   "clave": "ac_cerrojo_korvan",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Cerrojo del Korvan: dos chasquidos largos, el peine que baja y el golpe del cierre.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0.0,
+       "familia": "golpe",
+       "params": {
+        "material": "acero",
+        "forma": "barra",
+        "tamano": 0.08,
+        "impactor": "acero",
+        "fuerza": 0.7
+       },
+       "dur": 0.25,
+       "g": 0.8
+      },
+      {
+       "t": 0.25,
+       "familia": "raspado",
+       "params": {},
+       "dur": 0.3,
+       "g": 0.5
+      },
+      {
+       "t": 0.6,
+       "familia": "golpe",
+       "params": {
+        "material": "acero",
+        "forma": "barra",
+        "tamano": 0.06,
+        "impactor": "acero",
+        "fuerza": 0.6
+       },
+       "dur": 0.2,
+       "g": 0.7
+      },
+      {
+       "t": 1.0,
+       "id": "cargar_peine_rifle",
+       "dur": 1.2,
+       "g": 0.8
+      },
+      {
+       "t": 2.3,
+       "familia": "golpe",
+       "params": {
+        "material": "acero",
+        "forma": "barra",
+        "tamano": 0.1,
+        "impactor": "acero",
+        "fuerza": 0.9
+       },
+       "dur": 0.3,
+       "g": 0.9
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 2.7,
+    "lufs": -18.0
+   },
+   "variantes": 1
+  },
+  {
+   "clave": "ac_disparo_legion",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Subfusil Legionario K-12: traqueteo grave y regular.",
+   "receta": {
+    "familia": "arma_fuego",
+    "params": {
+     "calibre_mm": 9.0,
+     "canon_m": 0.26,
+     "accion": "semiauto",
+     "disparos": 1,
+     "cadencia": 600,
+     "entorno": "calle",
+     "mezcla_entorno": 0.35,
+     "casquillo": true
+    }
+   },
+   "params": {
+    "duracion": 0.5,
+    "lufs": -14.5,
+    "tono": -0.15
+   },
+   "variantes": 3
+  },
+  {
+   "clave": "ac_disparo_yunque",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Ametralladora Yunque: golpes muy graves y pausados.",
+   "receta": {
+    "familia": "arma_fuego",
+    "params": {
+     "calibre_mm": 10.0,
+     "canon_m": 0.8,
+     "accion": "semiauto",
+     "disparos": 1,
+     "cadencia": 600,
+     "entorno": "valle",
+     "mezcla_entorno": 0.4,
+     "casquillo": true
+    }
+   },
+   "params": {
+    "duracion": 0.8,
+    "lufs": -13.0,
+    "tono": -0.35
+   },
+   "variantes": 3
+  },
+  {
+   "clave": "ac_disparo_trueno",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Tubo de Trueno: el rugido del cohete al salir y su silbido.",
+   "receta": "disparo_lanzacohetes",
+   "params": {
+    "duracion": 1.8,
+    "lufs": -13.0,
+    "tono": -0.25
+   },
+   "variantes": 2
+  },
+  {
+   "clave": "ac_disparo_cumbre",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Fusil Cumbre: un disparo que retumba largo en los valles.",
+   "receta": {
+    "familia": "arma_fuego",
+    "params": {
+     "calibre_mm": 8.6,
+     "canon_m": 0.8,
+     "accion": "cerrojo",
+     "disparos": 1,
+     "cadencia": 600,
+     "entorno": "montana",
+     "mezcla_entorno": 0.6,
+     "casquillo": false,
+     "carga_g": 3.6
+    }
+   },
+   "params": {
+    "duracion": 2.4,
+    "lufs": -14.0
+   },
+   "variantes": 3
+  },
+  {
+   "clave": "ac_canon_bastion",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Cañón del Bastión: un trueno corto y enorme.",
+   "receta": "canon_tanque_disparo",
+   "params": {
+    "duracion": 3.0,
+    "lufs": -11.5,
+    "tono": -0.35
+   },
+   "variantes": 2
+  },
+  {
+   "clave": "ac_canon_martillo",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Obús Martillo: estampido que hace vibrar los cristales del puerto.",
+   "receta": {
+    "familia": "explosion_tnt",
+    "params": {
+     "kg_tnt": 5.0,
+     "distancia": 30.0,
+     "escombros": 0.0,
+     "entorno": "puerto",
+     "mezcla_entorno": 0.5
+    }
+   },
+   "params": {
+    "duracion": 3.5,
+    "lufs": -13.0
+   },
+   "variantes": 2
+  },
+  {
+   "clave": "ac_motor_espadarte",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Lancha Espadarte: dos motores de gasolina revolucionados y el casco que golpea las olas.",
+   "receta": {
+    "familia": "ambiente",
+    "params": {
+     "capas": [
+      {
+       "familia": "motor",
+       "params": {
+        "tipo": "lancha",
+        "rpm": 2800,
+        "rpm_fin": 2800,
+        "carga": 0.8
+       },
+       "g": 0.85
+      },
+      {
+       "familia": "motor",
+       "params": {
+        "tipo": "lancha",
+        "rpm": 2860,
+        "rpm_fin": 2860,
+        "carga": 0.8
+       },
+       "g": 0.7
+      },
+      {
+       "familia": "liquido",
+       "params": {
+        "tipo": "olas"
+       },
+       "g": 0.35
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.15
+    }
+   },
+   "params": {
+    "duracion": 4.0,
+    "lufs": -17.0
+   },
+   "variantes": 1
+  },
+  {
+   "clave": "ac_motor_salitre",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Camioneta Salitre: un motor viejo de cuatro cilindros que traquetea.",
+   "receta": {
+    "familia": "motor_cilindros",
+    "params": {
+     "configuracion": "i4",
+     "rpm": 1900,
+     "rpm_fin": 1900,
+     "perfil": "constante",
+     "carga": 0.55,
+     "silenciador": 0.2,
+     "mecanica": 0.6,
+     "fallos": 0.03
+    }
+   },
+   "params": {
+    "duracion": 4.0,
+    "lufs": -18.0
+   },
+   "variantes": 1
+  },
+  {
+   "clave": "ac_motor_albatros",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Hidroavión Albatros: motor radial pequeño y agudo.",
+   "receta": {
+    "familia": "ambiente",
+    "params": {
+     "capas": [
+      {
+       "familia": "motor",
+       "params": {
+        "tipo": "avioneta",
+        "rpm": 2500
+       },
+       "g": 0.9
+      },
+      {
+       "familia": "rotor",
+       "params": {
+        "tipo": "avioneta"
+       },
+       "g": 0.5
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.15
+    }
+   },
+   "params": {
+    "duracion": 4.0,
+    "lufs": -18.0
+   },
+   "variantes": 1
+  },
+  {
+   "clave": "ac_silbato_albatros",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "El silbato de bronce del Albatros al picar: un pitido que sube.",
+   "receta": {
+    "familia": "silbato",
+    "params": {}
+   },
+   "params": {
+    "duracion": 4.0,
+    "lufs": -15.0
+   },
+   "variantes": 1
+  },
+  {
+   "clave": "ac_motor_pelicano",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Hidroavión Pelícano: dos motores que zumban un poco desacompasados.",
+   "receta": {
+    "familia": "ambiente",
+    "params": {
+     "capas": [
+      {
+       "familia": "motor",
+       "params": {
+        "tipo": "avioneta",
+        "rpm": 1900
+       },
+       "g": 0.8
+      },
+      {
+       "familia": "motor",
+       "params": {
+        "tipo": "avioneta",
+        "rpm": 1945
+       },
+       "g": 0.75
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 6.0,
+    "lufs": -18.0,
+    "tamano": 0.25
+   },
+   "variantes": 1
+  },
+  {
+   "clave": "ac_motor_mastin",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Semioruga Mastín: motor de seis cilindros y el chirrido de las orugas.",
+   "receta": {
+    "familia": "motor_cilindros",
+    "params": {
+     "configuracion": "i6",
+     "rpm": 1600,
+     "rpm_fin": 1600,
+     "perfil": "constante",
+     "carga": 0.65,
+     "silenciador": 0.5,
+     "mecanica": 0.5,
+     "escape_m": 3.0
+    }
+   },
+   "params": {
+    "duracion": 4.0,
+    "lufs": -18.0
+   },
+   "variantes": 1
+  },
+  {
+   "clave": "ac_motor_bastion",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Carro Bastión: un diésel enorme y lento que hace temblar el suelo.",
+   "receta": {
+    "familia": "motor_cilindros",
+    "params": {
+     "configuracion": "v12",
+     "rpm": 1100,
+     "rpm_fin": 1100,
+     "perfil": "constante",
+     "carga": 0.8,
+     "silenciador": 0.6,
+     "mecanica": 0.5,
+     "escape_m": 4.0
+    }
+   },
+   "params": {
+    "duracion": 4.0,
+    "lufs": -17.0,
+    "tamano": 0.4
+   },
+   "variantes": 1
+  },
+  {
+   "clave": "ac_motor_dirigible",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Dirigible Leviatán: cuatro hélices lentas que zumban a lo lejos y el crujido del armazón.",
+   "receta": {
+    "familia": "ambiente",
+    "params": {
+     "capas": [
+      {
+       "familia": "motor",
+       "params": {
+        "tipo": "avioneta",
+        "rpm": 1200
+       },
+       "g": 0.7
+      },
+      {
+       "familia": "motor",
+       "params": {
+        "tipo": "avioneta",
+        "rpm": 1230
+       },
+       "g": 0.65
+      },
+      {
+       "familia": "rotor",
+       "params": {
+        "tipo": "avioneta",
+        "distancia": 40
+       },
+       "g": 0.5
+      },
+      {
+       "familia": "viento",
+       "params": {},
+       "g": 0.25
+      }
+     ],
+     "sucesos": [
+      {
+       "id": "crujido_madera",
+       "tasa": 0.4,
+       "g": 0.25
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.3
+    }
+   },
+   "params": {
+    "duracion": 6.0,
+    "lufs": -18.0,
+    "tamano": 0.5
+   },
+   "variantes": 1
+  },
+  {
+   "clave": "ac_campana_niebla",
+   "categoria": "efectos",
+   "grupo": "Ambientes",
+   "bucle": false,
+   "descripcion": "Campana de niebla de un barco de la Liga: tres toques lentos que se pierden en la bruma.",
+   "receta": {
+    "familia": "campana",
+    "params": {
+     "f_nominal": 520,
+     "material": "bronce",
+     "golpes": 3,
+     "intervalo": 1.6,
+     "batido_hz": 0.8
+    }
+   },
+   "params": {
+    "duracion": 6.0,
+    "lufs": -18.0,
+    "entorno": "puerto",
+    "mezcla_entorno": 0.5
+   },
+   "variantes": 1
+  },
+  {
+   "clave": "ac_gaviotas_volcanicas",
+   "categoria": "ambiente",
+   "grupo": "Ambientes",
+   "bucle": true,
+   "descripcion": "Gaviotas sobre la arena negra, con el viento caliente del volcán.",
+   "receta": {
+    "familia": "ambiente",
+    "params": {
+     "capas": [
+      {
+       "id": "gaviotas_puerto_ambiente",
+       "g": 0.8
+      },
+      {
+       "familia": "viento",
+       "params": {},
+       "g": 0.4
+      }
+     ],
+     "sucesos": [
+      {
+       "id": "ucs_geofuma",
+       "tasa": 0.08,
+       "g": 0.4
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 20.0,
+    "lufs": -24.0
+   },
+   "variantes": 1
+  },
+  {
+   "clave": "ac_geiser",
+   "categoria": "efectos",
+   "grupo": "Ambientes",
+   "bucle": false,
+   "descripcion": "Un géiser que hierve, ruge y suelta su chorro de vapor.",
+   "receta": "ucs_geogeyser",
+   "params": {
+    "duracion": 5.0,
+    "lufs": -17.0
+   },
+   "variantes": 2
+  },
+  {
+   "clave": "clamor_liga",
+   "categoria": "efectos",
+   "grupo": "Voces",
+   "bucle": false,
+   "descripcion": "La Liga se lanza al asalto: gritos de pescadores y la campana de niebla.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "multitud",
+       "params": {
+        "personas": 8,
+        "emocion": "animo",
+        "distancia": 20
+       },
+       "dur": 2.2,
+       "g": 0.9
+      },
+      {
+       "t": 0.1,
+       "familia": "campana",
+       "params": {
+        "f_nominal": 520,
+        "golpes": 2,
+        "intervalo": 0.7
+       },
+       "dur": 2.2,
+       "g": 0.5
+      }
+     ],
+     "sala": "campo",
+     "mezcla_sala": 0.3
+    }
+   },
+   "params": {
+    "duracion": 2.4,
+    "lufs": -18.0
+   },
+   "variantes": 2
+  },
+  {
+   "clave": "clamor_korvan",
+   "categoria": "efectos",
+   "grupo": "Voces",
+   "bucle": false,
+   "descripcion": "Órdenes secas de los legionarios de Korvan al avanzar.",
+   "receta": {
+    "familia": "multitud",
+    "params": {
+     "personas": 10,
+     "emocion": "animo",
+     "distancia": 25
+    }
+   },
+   "params": {
+    "duracion": 2.2,
+    "lufs": -18.0,
+    "tono": -0.15
+   },
+   "variantes": 2
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "circunstancia": "sigilo",
+ "nombre": "sigilo_invierno_01",
+ "descripcion": "Noche a cuarenta bajo cero, en mi dórico: arpa como un kantele lejano, pedal grave de contrabajos y el tema, apenas susurrado, en el clarinete.",
+ "tempo": 58,
+ "tonica": 40,
+ "modo": "DORICO",
+ "compas": 4,
+ "pasos": [
+  ["prog", [[[0, "m"], [0, "m"], [3, "M"], [0, "m"], [6, "M"], [3, "M"], [4, "sus4"], [0, "m"], [0, "m"], [5, "m"], [3, "M"], [0, "m"], [6, "M"], [3, "M"], [4, "sus4"], [0, "m"]]], {"compases_por": 2}],
+  ["capa_pad", [0, 32], {"lo": 40, "hi": 55, "n": 2, "vel": 0.24, "ataque": 3.0, "rel": 2.5}],
+  ["capa_bajo", [0, 32], {"lo": 28, "vel": 0.3, "ataque": 2.0, "rel": 2.5}],
+  ["capa_ostinato", [0, 32, "arpa"], {"lo": 52, "figura": [0, 2, 4, 2, 1, 2, 4, 5], "paso": 1.0, "vel": 0.22, "acentos": [1, 0.6, 0.8, 0.6], "pan": -0.3}],
+  ["capa_tema", [8, "maderas", 64], {"vel": 0.2, "legato": 0.95}],
+  ["capa_melodia", [20, 30, "maderas", 59, 71], {"vel": 0.18, "estilo": "lento", "silencio": 0.4}],
+  ["nota", ["timbal", 0, 0.5, 40, 0.18]],
+  ["nota", ["timbal", 64, 0.5, 40, 0.18]]
+ ],
+ "ajustes": {"lp_max": 2600, "sonoridad": -23, "reverb": 0.5, "rt60": 3.2}
+}

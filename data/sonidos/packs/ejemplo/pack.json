@@ -1,0 +1,7 @@
+{
+ "nombre": "Pack de ejemplo",
+ "autor": "Equipo de Frente Sonoro",
+ "version": "1.0",
+ "descripcion": "Pack de muestra para probar el sistema de packs: cambia el disparo del fusil, el sonido de moverse por los menús y la explosión de granada por otras versiones hechas con el Generador de Sonidos Extendidos.",
+ "licencia": "CC0"
+}

@@ -1,0 +1,103 @@
+{
+ "_info": "Comandante de la Guerra de Corea (1.4.0). Se mezcla con data/datos/comandante.json: «por_era» cambia las habilidades de todos los ejércitos de la época corea y «por_nacion», las de un ejército (encima de las de su época). null quita una habilidad; una habilidad nueva lleva «como» (qué hace).",
+ "por_era": {
+  "corea": {
+   "artilleria": {
+    "nombre": "Artillería de campaña",
+    "descripcion": "Los obuses de 105 milímetros disparan sobre el punto: unos 12 proyectiles en 15 segundos, con un silbido antes de cada impacto.",
+    "proyectiles": 12,
+    "duracion": 15
+   },
+   "reconocimiento": {
+    "nombre": "Reconocimiento a reacción",
+    "descripcion": "Un RF-80 Shooting Star pasa a toda velocidad y fotografía la zona: llega antes que un avión de hélice, pero la foto es de un instante y envejece.",
+    "retraso": 6,
+    "radio": 180,
+    "sonido": "motor_f86"
+   },
+   "suministros": {
+    "nombre": "Lanzamiento desde un C-119",
+    "descripcion": "Un avión de carga C-119, el «vagón volante», deja caer cajas de munición en paracaídas: repone munición a quien esté cerca durante 90 segundos."
+   },
+   "refuerzos": {
+    "nombre": "Batallón de reemplazo",
+    "descripcion": "Llegan en camiones soldados de reemplazo recién desembarcados en Pusan: tu bando gana tickets (hasta 20)."
+   },
+   "napalm": {
+    "como": "artilleria",
+    "nombre": "Ataque con napalm",
+    "descripcion": "Cazabombarderos a reacción bajan en picado y sueltan bidones de napalm sobre el punto: cuatro pasadas con un rugido de turbinas antes de cada una. Muy caro y muy lento de recargar.",
+    "coste": 150,
+    "recarga": 260,
+    "retraso": 10,
+    "duracion": 6,
+    "proyectiles": 4,
+    "dispersion": 22,
+    "radio": 14,
+    "daño": 170,
+    "daño_vehiculo": 130,
+    "arma": "napalm",
+    "sonido": "motor_f86",
+    "sonido_silbido": "motor_reaccion"
+   }
+  }
+ },
+ "por_nacion": {
+  "china_corea": {
+   "artilleria": {
+    "nombre": "Morteros escondidos",
+    "descripcion": "Los voluntarios no tienen apenas artillería: sus morteros, escondidos en las laderas, disparan unas pocas bombas sobre el punto y se callan antes de que los encuentren.",
+    "proyectiles": 8,
+    "duracion": 12,
+    "dispersion": 30,
+    "retraso": 12,
+    "coste": 100,
+    "arma": "mortero_tipo31"
+   },
+   "reconocimiento": {
+    "nombre": "Exploradores nocturnos",
+    "descripcion": "Una patrulla de exploradores se arrastra de noche hasta la zona y vuelve con la posición de los enemigos que ha visto. Tarda, y lo que cuenta envejece.",
+    "retraso": 25,
+    "radio": 100,
+    "marcar_s": 6,
+    "coste": 40,
+    "sonido": "paso_hielo"
+   },
+   "suministros": {
+    "nombre": "Porteadores",
+    "descripcion": "Una fila de porteadores llega a pie con cajas de munición y granadas a la espalda: repone munición a quien esté cerca durante 90 segundos.",
+    "retraso": 25,
+    "suministro": 200,
+    "sonido": "paso_hielo"
+   },
+   "refuerzos": {
+    "nombre": "Oleada al toque de corneta",
+    "descripcion": "Suenan las cornetas y otra compañía sale de las colinas: tu bando gana tickets (hasta 20).",
+    "sonido": "corneta_china_asalto"
+   },
+   "napalm": null
+  },
+  "corea_norte": {
+   "reconocimiento": {
+    "nombre": "Patrulla de exploradores",
+    "descripcion": "Una patrulla se acerca a la zona y vuelve con lo que ha visto. Sin aviones de reconocimiento, la información tarda y envejece.",
+    "retraso": 22,
+    "radio": 110,
+    "marcar_s": 6,
+    "coste": 45,
+    "sonido": "paso_tierra"
+   },
+   "suministros": {
+    "nombre": "Carros de bueyes con munición",
+    "descripcion": "De noche, para escapar de los aviones, llegan carros de bueyes cargados de munición: reponen munición a quien esté cerca durante 90 segundos.",
+    "retraso": 22,
+    "suministro": 220,
+    "sonido": "paso_tierra"
+   },
+   "refuerzos": {
+    "sonido": "silbato_asalto"
+   },
+   "napalm": null
+  }
+ }
+}

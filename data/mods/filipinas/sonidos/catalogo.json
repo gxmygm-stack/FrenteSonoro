@@ -1,0 +1,544 @@
+{
+ "_info": "Sonidos del mod «Las islas de la promesa». Cada clave es un archivo <clave>.ogg de esta carpeta; receta y params son lo que usa herramientas/generar_sonidos.py.",
+ "sonidos": [
+  {
+   "clave": "disparo_enfield_m1917",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Disparo del Enfield M1917: un estampido largo y pesado del calibre 30, con eco entre los árboles.",
+   "receta": {
+    "familia": "arma_fuego",
+    "params": {
+     "calibre_mm": 7.62,
+     "canon_m": 0.66,
+     "accion": "cerrojo",
+     "distancia": 10,
+     "entorno": "bosque",
+     "mezcla_entorno": 0.5
+    }
+   },
+   "params": {
+    "duracion": 1.4,
+    "lufs": -14.0
+   },
+   "variantes": 3,
+   "respaldo": "disparo_fusil"
+  },
+  {
+   "clave": "disparo_paltik",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Disparo de una escopeta casera paltik: un estampido sucio, con el tubo que vibra.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "arma_fuego",
+       "params": {
+        "calibre_mm": 18.5,
+        "canon_m": 0.5,
+        "accion": "ninguna",
+        "casquillo": false,
+        "distancia": 8,
+        "entorno": "bosque"
+       },
+       "dur": 1.2,
+       "g": 1.0
+      },
+      {
+       "t": 0.02,
+       "familia": "golpe",
+       "params": {
+        "material": "acero",
+        "forma": "tubo",
+        "tamano": 0.5,
+        "impactor": "acero",
+        "fuerza": 0.5
+       },
+       "g": 0.25
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 1.3,
+    "lufs": -13.5
+   },
+   "variantes": 2,
+   "respaldo": "disparo_escopeta"
+  },
+  {
+   "clave": "bolo_tajo",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "El tajo de un bolo: la hoja ancha que corta el aire.",
+   "receta": {
+    "familia": "whoosh",
+    "params": {
+     "objeto": "espada",
+     "velocidad": 26,
+     "diametro_mm": 12
+    }
+   },
+   "params": {
+    "duracion": 0.5,
+    "lufs": -18.0
+   },
+   "variantes": 2,
+   "respaldo": "cuchillo_tajo"
+  },
+  {
+   "clave": "motor_p40",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "El motor Allison en V de doce cilindros del P-40: un rugido liso y agudo, muy distinto de los radiales.",
+   "receta": {
+    "familia": "ambiente",
+    "params": {
+     "capas": [
+      {
+       "familia": "motor_cilindros",
+       "params": {
+        "configuracion": "v12",
+        "rpm": 2800,
+        "rpm_fin": 2800,
+        "perfil": "constante",
+        "carga": 0.75,
+        "silenciador": 0.1,
+        "escape_m": 0.5
+       },
+       "g": 0.9
+      },
+      {
+       "familia": "rotor",
+       "params": {
+        "tipo": "avioneta"
+       },
+       "g": 0.55
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 4.0,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "motor_caza"
+  },
+  {
+   "clave": "motor_stuart",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "El M3 Stuart: un motor radial de avión que zumbaba sobre el chirrido de las orugas.",
+   "receta": {
+    "familia": "ambiente",
+    "params": {
+     "capas": [
+      {
+       "familia": "motor",
+       "params": {
+        "tipo": "avioneta",
+        "rpm": 1500
+       },
+       "g": 0.8
+      },
+      {
+       "familia": "dientes",
+       "params": {
+        "tasa": 18.0,
+        "gesto": "constante",
+        "f_clic": 900,
+        "material": "acero",
+        "jitter": 0.15
+       },
+       "g": 0.6
+      },
+      {
+       "familia": "cadena",
+       "params": {
+        "eslabones": 40,
+        "f_eslabon": 1500,
+        "material": "hierro",
+        "sacudidas": 4
+       },
+       "g": 0.3
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 4.0,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "motor_tanque"
+  },
+  {
+   "clave": "carreta_carabao",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Una carreta de carabao: pezuñas lentas en el barro, ruedas de madera que crujen y algún mugido.",
+   "receta": {
+    "familia": "ambiente",
+    "params": {
+     "capas": [
+      {
+       "familia": "cascos",
+       "params": {
+        "marcha": "paso",
+        "animal": "vaca",
+        "superficie": "tierra"
+       },
+       "g": 0.7
+      }
+     ],
+     "sucesos": [
+      {
+       "familia": "golpe",
+       "params": {
+        "material": "madera",
+        "forma": "barra",
+        "tamano": 0.9,
+        "impactor": "madera_dura",
+        "fuerza": 0.25
+       },
+       "tasa": 1.6,
+       "dur": 0.3,
+       "g": 0.45
+      },
+      {
+       "familia": "animal",
+       "params": {
+        "especie": "vaca",
+        "escala": 1.35,
+        "repeticiones": 1
+       },
+       "tasa": 0.12,
+       "dur": 2.0,
+       "g": 0.5
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 6.0,
+    "lufs": -19.0
+   },
+   "variantes": 1,
+   "respaldo": "motor_jeep"
+  },
+  {
+   "clave": "carabao",
+   "categoria": "efectos",
+   "grupo": "Filipinas",
+   "bucle": false,
+   "descripcion": "El mugido grave de un carabao, el búfalo de agua de los arrozales.",
+   "receta": {
+    "familia": "animal",
+    "params": {
+     "especie": "vaca",
+     "escala": 1.4,
+     "repeticiones": 1,
+     "sala": "campo"
+    }
+   },
+   "params": {
+    "duracion": 2.5,
+    "lufs": -18.0
+   },
+   "variantes": 2
+  },
+  {
+   "clave": "gallos_amanecer",
+   "categoria": "ambiente",
+   "grupo": "Ambiente",
+   "bucle": true,
+   "descripcion": "Amanecer en un barrio filipino: gallos que se contestan de casa en casa y una brisa suave.",
+   "receta": {
+    "familia": "ambiente",
+    "params": {
+     "capas": [
+      {
+       "familia": "viento",
+       "params": {
+        "velocidad": 2,
+        "rafagas": 0.2,
+        "silbido": 0.0
+       },
+       "g": 0.25
+      }
+     ],
+     "sucesos": [
+      {
+       "familia": "animal",
+       "params": {
+        "especie": "gallo",
+        "escala": 1.0
+       },
+       "tasa": 0.25,
+       "dur": 2.5,
+       "g": 0.7
+      },
+      {
+       "familia": "animal",
+       "params": {
+        "especie": "gallo",
+        "escala": 0.8
+       },
+       "tasa": 0.15,
+       "dur": 2.5,
+       "g": 0.4
+      }
+     ],
+     "sala": "campo",
+     "mezcla_sala": 0.3
+    }
+   },
+   "params": {
+    "duracion": 18.0,
+    "lufs": -24.0
+   },
+   "variantes": 1,
+   "respaldo": "amb_campo"
+  },
+  {
+   "clave": "lluvia_nipa",
+   "categoria": "ambiente",
+   "grupo": "Ambiente",
+   "bucle": true,
+   "descripcion": "Lluvia tropical sobre los techos de nipa: un rumor espeso de hojas de palma empapadas y goteras.",
+   "receta": {
+    "familia": "ambiente",
+    "params": {
+     "capas": [
+      {
+       "familia": "lluvia_fisica",
+       "params": {
+        "mm_h": 35,
+        "superficie": "hojas",
+        "area": 6,
+        "viento": 0.2,
+        "cerca": 0.6
+       },
+       "g": 0.9
+      },
+      {
+       "familia": "lluvia_fisica",
+       "params": {
+        "mm_h": 20,
+        "superficie": "tierra",
+        "area": 4,
+        "viento": 0.2,
+        "cerca": 0.3
+       },
+       "g": 0.45
+      }
+     ],
+     "sucesos": [
+      {
+       "familia": "gota",
+       "params": {},
+       "tasa": 0.8,
+       "dur": 0.4,
+       "g": 0.3
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 20.0,
+    "lufs": -24.0
+   },
+   "variantes": 1,
+   "respaldo": "amb_lluvia"
+  },
+  {
+   "clave": "tunel_malinta",
+   "categoria": "ambiente",
+   "grupo": "Ambiente",
+   "bucle": true,
+   "descripcion": "Dentro del túnel Malinta: eco de hormigón, el zumbido de los generadores, ventiladores, goteo y, muy lejos, las bombas.",
+   "receta": {
+    "familia": "ambiente",
+    "params": {
+     "capas": [
+      {
+       "familia": "motor",
+       "params": {
+        "tipo": "tractor",
+        "rpm": 900
+       },
+       "g": 0.25
+      },
+      {
+       "familia": "viento",
+       "params": {
+        "velocidad": 3,
+        "rafagas": 0.1,
+        "silbido": 0.1
+       },
+       "g": 0.2
+      }
+     ],
+     "sucesos": [
+      {
+       "familia": "gota",
+       "params": {},
+       "tasa": 0.5,
+       "dur": 0.4,
+       "g": 0.35
+      },
+      {
+       "familia": "explosion",
+       "params": {
+        "tipo": "granada",
+        "lejos": true,
+        "sala": "ninguno"
+       },
+       "tasa": 0.06,
+       "dur": 3.0,
+       "g": 0.35
+      }
+     ],
+     "sala": "tunel",
+     "mezcla_sala": 0.6
+    }
+   },
+   "params": {
+    "duracion": 20.0,
+    "lufs": -25.0
+   },
+   "variantes": 1,
+   "respaldo": "amb_interior"
+  },
+  {
+   "clave": "olas_bahia_manila",
+   "categoria": "ambiente",
+   "grupo": "Ambiente",
+   "bucle": true,
+   "descripcion": "Olas mansas de la bahía de Manila contra el malecón, gaviotas y brisa de mar.",
+   "receta": {
+    "familia": "ambiente",
+    "params": {
+     "capas": [
+      {
+       "familia": "ola_rompiente",
+       "params": {
+        "altura": 0.6,
+        "periodo": 7.0,
+        "playa": "rocas",
+        "tipo": "derrame",
+        "lejos": 0.3
+       },
+       "g": 0.9
+      },
+      {
+       "familia": "viento",
+       "params": {
+        "velocidad": 6,
+        "rafagas": 0.3,
+        "silbido": 0.1
+       },
+       "g": 0.3
+      }
+     ],
+     "sucesos": [
+      {
+       "familia": "animal",
+       "params": {
+        "especie": "gaviota",
+        "escala": 1.0
+       },
+       "tasa": 0.06,
+       "dur": 1.5,
+       "g": 0.35
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 20.0,
+    "lufs": -24.0
+   },
+   "variantes": 1,
+   "respaldo": "amb_playa"
+  },
+  {
+   "clave": "clamor_guerrilla",
+   "categoria": "efectos",
+   "grupo": "Voces",
+   "bucle": false,
+   "descripcion": "Gritos de un grupo de guerrilleros filipinos al lanzarse al ataque.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "multitud",
+       "params": {
+        "personas": 8,
+        "emocion": "animo",
+        "distancia": 25,
+        "sala": "campo",
+        "mezcla_sala": 0.3
+       },
+       "dur": 2.2,
+       "g": 0.75
+      },
+      {
+       "t": 0.15,
+       "familia": "voz",
+       "params": {
+        "tipo": "grito",
+        "voz": "hombre",
+        "intensidad_voz": 0.9
+       },
+       "dur": 0.8,
+       "g": 0.6
+      },
+      {
+       "t": 0.8,
+       "familia": "voz",
+       "params": {
+        "tipo": "grito",
+        "voz": "hombre",
+        "intensidad_voz": 0.7
+       },
+       "dur": 0.8,
+       "g": 0.45
+      }
+     ],
+     "sala": "campo",
+     "mezcla_sala": 0.3
+    }
+   },
+   "params": {
+    "duracion": 2.2,
+    "lufs": -18.0
+   },
+   "variantes": 2
+  }
+ ]
+}

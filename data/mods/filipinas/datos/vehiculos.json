@@ -1,0 +1,360 @@
+{
+ "_info": "Vehículos nuevos del mod: los de la defensa de Filipinas en 1941-1942 y la carreta de carabao de la guerrilla.",
+ "m3_stuart": {
+  "nombre": "Carro ligero M3 Stuart",
+  "descripcion": "El carro de los batallones 192.º y 194.º de la Guardia Nacional: rápido, de blindaje fino y cañón de 37 milímetros. Su motor era un radial de avión.",
+  "base": "tanque",
+  "modelo": "tanque",
+  "nacion": "usaffe",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 520,
+  "blindaje": 1,
+  "velocidad_max": 16,
+  "marcha_atras": 5,
+  "aceleracion": 2.5,
+  "giro": 44,
+  "radio": 3.5,
+  "alto": 2.7,
+  "reaparicion": 60,
+  "motor": "motor_stuart",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_37",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ]
+ },
+ "p40_warhawk": {
+  "nombre": "Curtiss P-40 Warhawk",
+  "descripcion": "El caza de la defensa de Filipinas: robusto y bien armado, pero peor que el Zero en el giro. Tras el ataque a Clark Field quedaron muy pocos, y volaban desde pistas de tierra en Bataán.",
+  "base": "caza",
+  "modelo": "caza",
+  "nacion": "usaffe",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 300,
+  "blindaje": 0,
+  "velocidad_max": 122,
+  "velocidad_min": 38,
+  "despegue": 42,
+  "aceleracion": 14,
+  "giro": 54,
+  "radio": 5,
+  "alto": 3,
+  "reaparicion": 60,
+  "motor": "motor_p40",
+  "techo": 900,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza",
+     "bomba_caza"
+    ],
+    "protegido": true
+   }
+  ]
+ },
+ "m3a1_scout_car": {
+  "nombre": "Coche explorador M3A1",
+  "descripcion": "El coche blindado de ruedas de la caballería, con una ametralladora del calibre 50 que corre por un raíl alrededor de la caja.",
+  "base": "jeep",
+  "modelo": "jeep",
+  "nacion": "usaffe",
+  "categoria": "tierra",
+  "locomocion": "rueda",
+  "vida": 380,
+  "blindaje": 0,
+  "velocidad_max": 20,
+  "marcha_atras": 8,
+  "aceleracion": 6,
+  "giro": 70,
+  "radio": 2.6,
+  "alto": 2.0,
+  "reaparicion": 30,
+  "motor": "motor_camion",
+  "pendiente_max": 30,
+  "asientos": [
+   {
+    "nombre": "conductor",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "pasajero 1",
+    "armas": [],
+    "propias": true
+   },
+   {
+    "nombre": "pasajero 2",
+    "armas": [],
+    "propias": true
+   }
+  ]
+ },
+ "bus_pambusco": {
+  "nombre": "Autobús requisado",
+  "descripcion": "Uno de los autobuses de línea de Manila y la Pampanga que el ejército requisó para llevar a las tropas a Bataán: de madera, con bancos de lado a lado y sin ninguna protección.",
+  "base": "blindado",
+  "modelo": "blindado",
+  "nacion": "usaffe",
+  "categoria": "tierra",
+  "locomocion": "rueda",
+  "vida": 300,
+  "blindaje": 0,
+  "velocidad_max": 15,
+  "marcha_atras": 6,
+  "aceleracion": 3.5,
+  "giro": 45,
+  "radio": 3.2,
+  "alto": 2.5,
+  "reaparicion": 45,
+  "motor": "motor_camion",
+  "pendiente_max": 34,
+  "punto_aparicion": true,
+  "asientos": [
+   {
+    "nombre": "conductor",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 1",
+    "armas": [],
+    "propias": true
+   },
+   {
+    "nombre": "pasajero 2",
+    "armas": [],
+    "propias": true
+   },
+   {
+    "nombre": "pasajero 3",
+    "armas": [],
+    "propias": true
+   },
+   {
+    "nombre": "pasajero 4",
+    "armas": [],
+    "propias": true
+   },
+   {
+    "nombre": "pasajero 5",
+    "armas": [],
+    "propias": true
+   },
+   {
+    "nombre": "pasajero 6",
+    "armas": [],
+    "propias": true
+   },
+   {
+    "nombre": "pasajero 7",
+    "armas": [],
+    "propias": true
+   }
+  ]
+ },
+ "pt_boat": {
+  "nombre": "Lancha torpedera PT",
+  "descripcion": "Las lanchas de la 3.ª Escuadrilla de Lanchas Torpederas: rápidas, de madera, con motores Packard y ametralladoras del calibre 50. En una de ellas salió MacArthur de Corregidor.",
+  "base": "lancha",
+  "modelo": "lancha",
+  "nacion": "usaffe",
+  "categoria": "agua",
+  "locomocion": "agua",
+  "vida": 340,
+  "blindaje": 0,
+  "velocidad_max": 22,
+  "marcha_atras": 4,
+  "aceleracion": 2.5,
+  "giro": 32,
+  "radio": 4,
+  "alto": 2.5,
+  "reaparicion": 40,
+  "motor": "motor_lancha",
+  "calado": 0.5,
+  "varar": true,
+  "punto_aparicion": true,
+  "asientos": [
+   {
+    "nombre": "patrón",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador de babor",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "ametrallador de estribor",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "pasajero 1",
+    "armas": [],
+    "propias": true
+   },
+   {
+    "nombre": "pasajero 2",
+    "armas": [],
+    "propias": true
+   }
+  ]
+ },
+ "antiaereo_3_pulgadas": {
+  "nombre": "Cañón antiaéreo de 3 pulgadas",
+  "descripcion": "Los antiaéreos de Corregidor, que dispararon hasta quedarse sin tubos contra los bombarderos japoneses.",
+  "base": "antiaereo",
+  "modelo": "antiaereo",
+  "nacion": "usaffe",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 420,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.6,
+  "alto": 2.2,
+  "reaparicion": 45,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "artillero",
+    "armas": [
+     "canon_antiaereo"
+    ],
+    "torreta": true
+   }
+  ]
+ },
+ "canon_155_gpf": {
+  "nombre": "Cañón GPF de 155 milímetros",
+  "descripcion": "El cañón francés de la Gran Guerra que defendía Bataán y Corregidor; los artilleros filipinos lo movían a brazo por la selva.",
+  "base": "artilleria",
+  "modelo": "artilleria",
+  "nacion": "usaffe",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 460,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.8,
+  "alto": 2.0,
+  "reaparicion": 45,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "artillero",
+    "armas": [
+     "obus_artilleria"
+    ],
+    "torreta": true,
+    "indirecto": true
+   }
+  ]
+ },
+ "nido_m1917": {
+  "nombre": "Nido de Browning M1917",
+  "descripcion": "Una Browning refrigerada por agua tras sacos terreros y troncos de cocotero.",
+  "base": "ametralladora_fija",
+  "modelo": "ametralladora_fija",
+  "nacion": "usaffe",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 250,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.2,
+  "alto": 1.4,
+  "reaparicion": 40,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "browning_m1917"
+    ],
+    "torreta": true
+   }
+  ]
+ },
+ "carreta_carabao": {
+  "nombre": "Carreta de carabao",
+  "descripcion": "Un carro de ruedas de madera tirado por un carabao, el búfalo de agua filipino. En el rescate de Cabanatuan, los vecinos reunieron decenas de ellos para llevar a los prisioneros que no podían andar.",
+  "base": "blindado",
+  "modelo": "blindado",
+  "nacion": "guerrilla_filipina",
+  "categoria": "tierra",
+  "locomocion": "rueda",
+  "vida": 150,
+  "blindaje": 0,
+  "velocidad_max": 3,
+  "marcha_atras": 1,
+  "aceleracion": 1,
+  "giro": 30,
+  "radio": 2.6,
+  "alto": 2.0,
+  "reaparicion": 45,
+  "motor": "carreta_carabao",
+  "pendiente_max": 34,
+  "punto_aparicion": true,
+  "asientos": [
+   {
+    "nombre": "carretero",
+    "armas": []
+   },
+   {
+    "nombre": "pasajero 1",
+    "armas": [],
+    "propias": true
+   },
+   {
+    "nombre": "pasajero 2",
+    "armas": [],
+    "propias": true
+   },
+   {
+    "nombre": "pasajero 3",
+    "armas": [],
+    "propias": true
+   },
+   {
+    "nombre": "pasajero 4",
+    "armas": [],
+    "propias": true
+   },
+   {
+    "nombre": "pasajero 5",
+    "armas": [],
+    "propias": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,336 @@
+{
+ "_info": "Vehículos del Archipiélago de Ceniza. Cada uno es la copia completa de un vehículo genérico de serie con sus cambios.",
+ "ac_lancha_espadarte": {
+  "nombre": "Lancha rápida Espadarte",
+  "categoria": "agua",
+  "locomocion": "agua",
+  "vida": 240,
+  "blindaje": 0,
+  "velocidad_max": 20,
+  "marcha_atras": 4,
+  "aceleracion": 4.5,
+  "giro": 46,
+  "radio": 3.2,
+  "alto": 1.8,
+  "reaparicion": 40,
+  "motor": "ac_motor_espadarte",
+  "calado": 0.6,
+  "varar": true,
+  "punto_aparicion": true,
+  "asientos": [
+   {
+    "nombre": "patrón",
+    "armas": []
+   },
+   {
+    "nombre": "ametrallador de proa",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "pasajero 1",
+    "armas": [],
+    "propias": true
+   },
+   {
+    "nombre": "pasajero 2",
+    "armas": [],
+    "propias": true
+   },
+   {
+    "nombre": "pasajero 3",
+    "armas": [],
+    "propias": true
+   }
+  ],
+  "descripcion": "Una lancha de pesca de casco fino con dos motores de gasolina: vuela sobre las olas, lleva una ametralladora en la proa y a tres pasajeros, pero no tiene blindaje.",
+  "base": "lancha",
+  "modelo": "lancha",
+  "nacion": "liga_islas"
+ },
+ "ac_camioneta_salitre": {
+  "nombre": "Camioneta artillada Salitre",
+  "categoria": "tierra",
+  "locomocion": "rueda",
+  "vida": 280,
+  "blindaje": 0,
+  "velocidad_max": 22,
+  "marcha_atras": 8,
+  "aceleracion": 6,
+  "giro": 70,
+  "radio": 2.2,
+  "alto": 1.8,
+  "reaparicion": 30,
+  "motor": "ac_motor_salitre",
+  "pendiente_max": 30,
+  "asientos": [
+   {
+    "nombre": "conductor",
+    "armas": []
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "pasajero",
+    "armas": [],
+    "propias": true
+   },
+   {
+    "nombre": "pasajero trasero",
+    "armas": [],
+    "propias": true
+   }
+  ],
+  "descripcion": "La camioneta del pescado de la cooperativa, con una ametralladora atornillada en la caja: rápida por los caminos de ceniza y ruidosa como una lata de clavos.",
+  "base": "jeep",
+  "modelo": "jeep",
+  "nacion": "liga_islas"
+ },
+ "ac_hidroavion_albatros": {
+  "nombre": "Hidroavión Albatros",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 280,
+  "blindaje": 0,
+  "velocidad_max": 110,
+  "velocidad_min": 34,
+  "despegue": 38,
+  "aceleracion": 14,
+  "giro": 58,
+  "radio": 5,
+  "alto": 3,
+  "reaparicion": 60,
+  "motor": "ac_motor_albatros",
+  "techo": 900,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza",
+     "bomba_caza"
+    ],
+    "protegido": true
+   }
+  ],
+  "sirena": "ac_silbato_albatros",
+  "descripcion": "Monoplaza de flotadores con un motor radial pequeño, ametralladoras en las alas y una bomba ligera. Al picar suena el silbato de bronce que sus pilotos le atan al ala.",
+  "base": "caza",
+  "modelo": "caza",
+  "nacion": "liga_islas"
+ },
+ "ac_hidroavion_pelicano": {
+  "nombre": "Hidroavión de patrulla Pelícano",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 520,
+  "blindaje": 0,
+  "velocidad_max": 90,
+  "velocidad_min": 36,
+  "despegue": 40,
+  "aceleracion": 9,
+  "giro": 38,
+  "radio": 9,
+  "alto": 4,
+  "reaparicion": 90,
+  "motor": "ac_motor_pelicano",
+  "techo": 900,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "bombardero",
+    "armas": [
+     "bombas"
+    ],
+    "protegido": true,
+    "mira_bombas": true
+   },
+   {
+    "nombre": "artillero de cola",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true,
+    "mira_atras": true
+   }
+  ],
+  "descripcion": "Un bimotor de casco de barco que busca a los dirigibles entre las nubes: lento, aguanta mucho y lleva bombas y un artillero de cola.",
+  "base": "bombardero",
+  "modelo": "bombardero",
+  "nacion": "liga_islas"
+ },
+ "ac_semioruga_mastin": {
+  "nombre": "Semioruga Mastín",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 620,
+  "blindaje": 1,
+  "velocidad_max": 16,
+  "marcha_atras": 6,
+  "aceleracion": 3.5,
+  "giro": 45,
+  "radio": 3.2,
+  "alto": 2.5,
+  "reaparicion": 45,
+  "motor": "ac_motor_mastin",
+  "pendiente_max": 34,
+  "punto_aparicion": true,
+  "asientos": [
+   {
+    "nombre": "conductor",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 1",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 2",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 3",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 4",
+    "armas": [],
+    "protegido": true
+   }
+  ],
+  "descripcion": "Semioruga korvano de chapa remachada: ruedas delante, orugas detrás, una ametralladora y sitio para cuatro legionarios.",
+  "base": "blindado",
+  "modelo": "blindado",
+  "nacion": "korvan"
+ },
+ "ac_carro_bastion": {
+  "nombre": "Carro pesado Bastión",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 1400,
+  "blindaje": 2,
+  "velocidad_max": 8,
+  "marcha_atras": 5,
+  "aceleracion": 1.8,
+  "giro": 24,
+  "radio": 3.8,
+  "alto": 3.0,
+  "reaparicion": 90,
+  "motor": "ac_motor_bastion",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "ac_canon_bastion",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Una fortaleza con orugas: blindaje grueso, un cañón corto de 120 milímetros y un motor diésel enorme que hace temblar los muelles. Lentísimo en las cuestas de ceniza.",
+  "base": "tanque",
+  "modelo": "tanque_pesado",
+  "nacion": "korvan"
+ },
+ "ac_dirigible_leviatan": {
+  "nombre": "Dirigible Leviatán",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 1500,
+  "blindaje": 0,
+  "velocidad_max": 42,
+  "velocidad_min": 12,
+  "despegue": 16,
+  "aceleracion": 3,
+  "giro": 12,
+  "radio": 14,
+  "alto": 9,
+  "reaparicion": 150,
+  "motor": "ac_motor_dirigible",
+  "techo": 700,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "bombardero de la góndola",
+    "armas": [
+     "bombas"
+    ],
+    "protegido": true,
+    "mira_bombas": true
+   },
+   {
+    "nombre": "ametrallador de cola",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true,
+    "mira_atras": true
+   }
+  ],
+  "descripcion": "Un dirigible de bombardeo de doscientos metros, lleno de hidrógeno: avanza despacio con el zumbido de sus cuatro hélices, aguanta muchísimo castigo y deja caer sus bombas desde la góndola.",
+  "base": "bombardero",
+  "modelo": "bombardero",
+  "nacion": "korvan"
+ },
+ "ac_obus_martillo_pieza": {
+  "nombre": "Obús de costa Martillo",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 520,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.8,
+  "alto": 2.0,
+  "reaparicion": 45,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "artillero",
+    "armas": [
+     "ac_obus_martillo"
+    ],
+    "torreta": true,
+    "indirecto": true
+   }
+  ],
+  "descripcion": "Una pieza de artillería pesada en su foso de hormigón, con el obús de 150 milímetros que castiga las playas y el puerto.",
+  "base": "artilleria",
+  "modelo": "artilleria",
+  "nacion": "korvan"
+ }
+}

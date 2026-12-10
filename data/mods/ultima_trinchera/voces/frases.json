@@ -1,0 +1,50 @@
+{
+ "_info": "Frases nuevas del mod. Las grabaciones van en voces/<idioma>/<voz>/<clave>.ogg (se generan con herramientas/generar_voces.py --mod).",
+ "frases": {
+  "trinchera_oleada": {
+   "grupo": "grito",
+   "es": "¡Ahí vienen otra vez! ¡A vuestros puestos!",
+   "en": "Here they come again! To your posts!"
+  },
+  "trinchera_aguantad": {
+   "grupo": "orden",
+   "es": "Aguantad. Que nadie retroceda.",
+   "en": "Hold on. Nobody falls back."
+  },
+  "trinchera_municion": {
+   "grupo": "radio",
+   "es": "Me quedan dos cargadores. ¿Alguien tiene munición?",
+   "en": "I'm down to two magazines. Anyone got ammo?"
+  },
+  "trinchera_caja": {
+   "grupo": "radio",
+   "es": "¡Caja en el patio! ¡Munición para todos!",
+   "en": "Crate in the yard! Ammo for everyone!"
+  },
+  "trinchera_flanco": {
+   "grupo": "radio",
+   "es": "¡Nos entran por el flanco! ¡Cubridlo!",
+   "en": "They're coming round the flank! Cover it!"
+  },
+  "trinchera_recargando": {
+   "grupo": "grito",
+   "es": "¡Recargando! ¡Cubridme!",
+   "en": "Reloading! Cover me!"
+  },
+  "trinchera_fin_oleada": {
+   "grupo": "radio",
+   "es": "Se retiran. Respirad, que vuelven.",
+   "en": "They're pulling back. Catch your breath, they'll be back."
+  },
+  "trinchera_ultima": {
+   "grupo": "mando",
+   "es": "Última oleada. Si aguantáis esta, llega el amanecer.",
+   "en": "Last wave. Hold this one and dawn comes."
+  },
+  "trinchera_bengala": {
+   "grupo": "radio",
+   "es": "¡Bengala! Ahora se les ve. ¡Fuego!",
+   "en": "Flare! Now we can see them. Fire!"
+  }
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "id": "guerra_de_guerrillas",
+ "orden": 14,
+ "nombre": "Guerra de guerrillas",
+ "guerra": "vietnam",
+ "descripcion": "1966 a 1968: los túneles de Cu Chi, Long Tan, el delta del Mekong y el sendero Ho Chi Minh.",
+ "narracion": "Una guerra sin frente: túneles bajo los arrozales, emboscadas en las plantaciones y canales en el delta.",
+ "tickets": 150,
+ "batallones": 3,
+ "fases": [
+  {
+   "mapa": "v_cu_chi",
+   "nombre": "Los túneles de Cu Chi",
+   "narracion": "1966. Kilómetros de túneles bajo la selva.",
+   "hora": "dia",
+   "clima": "despejado"
+  },
+  {
+   "mapa": "v_long_tan",
+   "nombre": "Long Tan",
+   "narracion": "Agosto de 1966. Una compañía en una plantación de caucho, bajo el monzón.",
+   "hora": "dia",
+   "clima": "lluvia",
+   "invertir": true
+  },
+  {
+   "mapa": "v_mekong",
+   "nombre": "El delta del Mekong",
+   "narracion": "1967. Patrulleras por los canales.",
+   "hora": "dia",
+   "clima": "lluvia"
+  },
+  {
+   "mapa": "v_ho_chi_minh",
+   "nombre": "El sendero Ho Chi Minh",
+   "narracion": "1968. Los camiones bajan de noche por la selva bajo las bombas.",
+   "hora": "noche",
+   "clima": "despejado",
+   "invertir": true
+  }
+ ],
+ "refuerzos": {
+  "A": {
+   "tipo": "b52",
+   "nombre": "Bombarderos B-52, misión Arc Light"
+  },
+  "B": {
+   "tipo": "artilleria_pesada",
+   "nombre": "Morteros y cohetes desde la selva"
+  }
+ },
+ "final_A": "El bando atacante controla la zona.",
+ "final_B": "La guerrilla sigue dueña de la noche.",
+ "bandos": {
+  "A": "Fuerzas del Sur y sus aliados",
+  "B": "Vietnam del Norte y el Viet Cong"
+ }
+}

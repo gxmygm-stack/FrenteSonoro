@@ -1,0 +1,316 @@
+{
+ "_info": "Los cuatro ejércitos de la Guerra de Corea (época nueva «corea»). armas: familia genérica -> armas del ejército (la primera es la de serie; las demás se eligen al aparecer). vehiculos: vehículo genérico de los mapas -> el del ejército; null = no lo tiene y no se pone.",
+ "eeuu_corea": {
+  "nombre": "Estados Unidos y la ONU",
+  "ejercito": "Mando de las Naciones Unidas",
+  "gentilicio": "soldados de la ONU",
+  "bando": "onu",
+  "era": "corea",
+  "era_nombre": "Guerra de Corea",
+  "grito": "clamor_eeuu",
+  "idioma_gritos": "en",
+  "descripcion": "El Ejército y los marines de Estados Unidos con sus aliados de la ONU: M1 Garand, carabinas M2, BAR, la bazuca de 3,5 pulgadas, carros M46 Patton, reactores F-86 Sabre, Corsair con napalm y helicópteros H-13 de evacuación.",
+  "armas": {
+   "fusil": [
+    "m1_garand"
+   ],
+   "carabina": [
+    "m2_carbine",
+    "m1_carbine"
+   ],
+   "subfusil": [
+    "m3_grease_gun",
+    "thompson"
+   ],
+   "ametralladora": [
+    "bar_m1918"
+   ],
+   "ametralladora_apoyo": [
+    "browning_m1919"
+   ],
+   "precision": [
+    "m1c_garand",
+    "springfield_m1903a4"
+   ],
+   "pistola": [
+    "colt_m1911"
+   ],
+   "pistola_silenciada": [
+    "hdm_silenciada"
+   ],
+   "antitanque": [
+    "bazuca_m20"
+   ],
+   "granada": [
+    "mk2"
+   ],
+   "mortero": [
+    "mortero_m2"
+   ],
+   "lanzallamas": [
+    "lanzallamas_m2"
+   ],
+   "escopeta": [
+    "winchester_m1897"
+   ],
+   "ametralladora_vehiculo": [
+    "m2_browning_50"
+   ],
+   "lanzagranadas": [],
+   "claymore": [],
+   "trampa": [],
+   "ametralladora_puerta": [],
+   "lanzagranadas_torreta": []
+  },
+  "vehiculos": {
+   "jeep": "willys_mb",
+   "blindado": "m3_semioruga",
+   "tanque": "m46_patton",
+   "tanque_pesado": "m26_pershing",
+   "caza": "f86_sabre",
+   "reactor": "f86_sabre",
+   "bombardero": "f4u4_corsair",
+   "antiaereo": "quad50_fr",
+   "artilleria": "m2a1_105",
+   "ametralladora_fija": "nido_m1919",
+   "helicoptero": "h13_sioux",
+   "helicoptero_ataque": null,
+   "lancha": "lvt_amtrac",
+   "destructor": "fletcher",
+   "lanzacohetes_movil": null,
+   "barca": null
+  }
+ },
+ "corea_sur": {
+  "nombre": "Corea del Sur",
+  "ejercito": "Ejército de la República de Corea",
+  "gentilicio": "surcoreanos",
+  "bando": "onu",
+  "era": "corea",
+  "era_nombre": "Guerra de Corea",
+  "grito": "clamor_corea_sur",
+  "idioma_gritos": "ko",
+  "descripcion": "Un ejército joven que en junio de 1950 no tenía carros ni aviones de combate: fusiles M1 Garand y algún Arisaka heredado, carabinas, la bazuca de 2,36 que no perforaba al T-34 y los Mustang de su pequeña aviación.",
+  "armas": {
+   "fusil": [
+    "m1_garand",
+    "arisaka_99"
+   ],
+   "carabina": [
+    "m1_carbine",
+    "m2_carbine"
+   ],
+   "subfusil": [
+    "thompson",
+    "m3_grease_gun"
+   ],
+   "ametralladora": [
+    "bar_m1918"
+   ],
+   "ametralladora_apoyo": [
+    "browning_m1919"
+   ],
+   "precision": [
+    "springfield_m1903a4"
+   ],
+   "pistola": [
+    "colt_m1911"
+   ],
+   "pistola_silenciada": [
+    "hdm_silenciada"
+   ],
+   "antitanque": [
+    "bazooka",
+    "bazuca_m20"
+   ],
+   "granada": [
+    "mk2"
+   ],
+   "mortero": [
+    "mortero_m2"
+   ],
+   "lanzallamas": [],
+   "escopeta": [],
+   "ametralladora_vehiculo": [
+    "m2_browning_50"
+   ],
+   "lanzagranadas": [],
+   "claymore": [],
+   "trampa": [],
+   "ametralladora_puerta": [],
+   "lanzagranadas_torreta": []
+  },
+  "vehiculos": {
+   "jeep": "willys_mb",
+   "blindado": "m3_semioruga",
+   "tanque": null,
+   "tanque_pesado": null,
+   "caza": "p51_mustang",
+   "reactor": null,
+   "bombardero": null,
+   "antiaereo": null,
+   "artilleria": "m2a1_105",
+   "ametralladora_fija": "nido_m1919",
+   "helicoptero": null,
+   "helicoptero_ataque": null,
+   "lancha": null,
+   "destructor": null,
+   "lanzacohetes_movil": null,
+   "barca": null
+  }
+ },
+ "corea_norte": {
+  "nombre": "Corea del Norte",
+  "ejercito": "Ejército Popular de Corea",
+  "gentilicio": "norcoreanos",
+  "bando": "corea_norte",
+  "era": "corea",
+  "era_nombre": "Guerra de Corea",
+  "grito": "clamor_corea_norte",
+  "idioma_gritos": "ko",
+  "descripcion": "Armado por la Unión Soviética: fusiles Mosin, subfusiles PPSh-41, ametralladoras DP-28 y SG-43, carros T-34/85 que arrollaron el sur en el verano de 1950, cazas Yak-9, aviones de ataque Il-10 y, más tarde, MiG-15.",
+  "armas": {
+   "fusil": [
+    "mosin_nagant"
+   ],
+   "carabina": [
+    "mosin_m44"
+   ],
+   "subfusil": [
+    "ppsh_41"
+   ],
+   "ametralladora": [
+    "dp_28"
+   ],
+   "ametralladora_apoyo": [
+    "sg43",
+    "maxim_1910"
+   ],
+   "precision": [
+    "mosin_pu"
+   ],
+   "pistola": [
+    "tokarev_tt33"
+   ],
+   "pistola_silenciada": [
+    "nagant_bramit"
+   ],
+   "antitanque": [
+    "ptrd_41"
+   ],
+   "granada": [
+    "f1_limonka"
+   ],
+   "mortero": [
+    "mortero_82"
+   ],
+   "lanzallamas": [],
+   "escopeta": [],
+   "ametralladora_vehiculo": [
+    "dt_montada"
+   ],
+   "lanzagranadas": [],
+   "claymore": [],
+   "trampa": [],
+   "ametralladora_puerta": [],
+   "lanzagranadas_torreta": []
+  },
+  "vehiculos": {
+   "jeep": "gaz_67",
+   "blindado": "zis_5",
+   "tanque": "t34_85",
+   "tanque_pesado": null,
+   "caza": "yak_9",
+   "reactor": "mig15",
+   "bombardero": "il10",
+   "antiaereo": "antiaereo_61k",
+   "artilleria": "zis3",
+   "ametralladora_fija": "nido_maxim",
+   "helicoptero": null,
+   "helicoptero_ataque": null,
+   "lancha": null,
+   "destructor": null,
+   "lanzacohetes_movil": null,
+   "barca": null
+  }
+ },
+ "china_corea": {
+  "nombre": "Voluntarios del Pueblo Chino",
+  "ejercito": "Ejército Popular de Voluntarios",
+  "gentilicio": "voluntarios chinos",
+  "bando": "corea_norte",
+  "era": "corea",
+  "era_nombre": "Guerra de Corea",
+  "grito": "corneta_china_asalto",
+  "idioma_gritos": "zh",
+  "descripcion": "Infantería ligera que cruzó el Yalu en octubre de 1950: se movía de noche por los montes, atacaba al son de cornetas y silbatos con subfusiles Tipo 50 y PPSh, fusiles de mil procedencias y granadas de mango. Casi sin carros ni aviación sobre el frente, sin ropa de abrigo suficiente.",
+  "armas": {
+   "fusil": [
+    "fusil_zhongzheng",
+    "arisaka_99"
+   ],
+   "carabina": [
+    "mosin_m44"
+   ],
+   "subfusil": [
+    "tipo_50",
+    "ppsh_41",
+    "thompson"
+   ],
+   "ametralladora": [
+    "zb26",
+    "dp_28"
+   ],
+   "ametralladora_apoyo": [
+    "maxim_1910"
+   ],
+   "precision": [
+    "mosin_pu"
+   ],
+   "pistola": [
+    "mauser_c96",
+    "tokarev_tt33"
+   ],
+   "pistola_silenciada": [
+    "nagant_bramit"
+   ],
+   "antitanque": [
+    "bazooka"
+   ],
+   "granada": [
+    "granada_mango_china"
+   ],
+   "mortero": [
+    "mortero_tipo31"
+   ],
+   "lanzallamas": [],
+   "escopeta": [],
+   "ametralladora_vehiculo": [
+    "dt_montada"
+   ],
+   "lanzagranadas": [],
+   "claymore": [],
+   "trampa": [],
+   "ametralladora_puerta": [],
+   "lanzagranadas_torreta": []
+  },
+  "vehiculos": {
+   "jeep": "gaz_67",
+   "blindado": null,
+   "tanque": null,
+   "tanque_pesado": null,
+   "caza": "mig15",
+   "reactor": "mig15",
+   "bombardero": null,
+   "antiaereo": "dshk_aa_vc",
+   "artilleria": "mortero_82_vc",
+   "ametralladora_fija": "nido_maxim",
+   "helicoptero": null,
+   "helicoptero_ataque": null,
+   "lancha": null,
+   "destructor": null,
+   "lanzacohetes_movil": null,
+   "barca": null
+  }
+ }
+}

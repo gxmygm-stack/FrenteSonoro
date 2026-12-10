@@ -1,0 +1,49 @@
+{
+ "id": "final_indochina",
+ "orden": 15,
+ "nombre": "El final de dos guerras",
+ "guerra": "vietnam",
+ "descripcion": "1954, 1972 y 1975: Dien Bien Phu, An Loc y la caída de Saigón.",
+ "narracion": "Tres batallas, veinte años: el fin de la Indochina francesa, la ofensiva de Pascua y la caída de Saigón.",
+ "tickets": 150,
+ "batallones": 3,
+ "fases": [
+  {
+   "mapa": "v_dien_bien_phu",
+   "nombre": "Dien Bien Phu",
+   "narracion": "Marzo de 1954. La artillería del Viet Minh en las montañas cerca el valle.",
+   "hora": "dia",
+   "clima": "lluvia"
+  },
+  {
+   "mapa": "v_an_loc",
+   "nombre": "An Loc",
+   "narracion": "Abril de 1972. La guarnición del sur resiste un asedio de meses.",
+   "hora": "dia",
+   "clima": "despejado"
+  },
+  {
+   "mapa": "v_saigon_1975",
+   "nombre": "Saigón",
+   "narracion": "30 de abril de 1975. Los carros llegan al palacio.",
+   "hora": "dia",
+   "clima": "despejado"
+  }
+ ],
+ "refuerzos": {
+  "A": {
+   "tipo": "artilleria_pesada",
+   "nombre": "Cañones de 130 milímetros desde las colinas"
+  },
+  "B": {
+   "tipo": "bombarderos",
+   "nombre": "Cazabombarderos de la fuerza aérea"
+  }
+ },
+ "final_A": "La guerra ha terminado.",
+ "final_B": "Los defensores resisten un día más.",
+ "bandos": {
+  "A": "Vietnam del Norte y el Viet Cong",
+  "B": "Fuerzas del Sur y sus aliados"
+ }
+}

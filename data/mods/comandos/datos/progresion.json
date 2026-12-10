@@ -1,0 +1,38 @@
+{
+ "_info": "Rangos de los ejércitos del mod (1.4.0), del más bajo al más alto.",
+ "rangos": {
+  "comandos_britanicos": [
+   "Private",
+   "Lance Corporal",
+   "Corporal",
+   "Sergeant",
+   "Troop Sergeant Major",
+   "Second Lieutenant",
+   "Lieutenant",
+   "Captain",
+   "Major"
+  ],
+  "resistencia_noruega": [
+   "Menig",
+   "Visekorporal",
+   "Korporal",
+   "Sersjant",
+   "Fenrik",
+   "Løytnant",
+   "Premierløytnant",
+   "Kaptein",
+   "Major"
+  ],
+  "guarnicion_alemana": [
+   "Schütze",
+   "Gefreiter",
+   "Obergefreiter",
+   "Unteroffizier",
+   "Feldwebel",
+   "Leutnant",
+   "Oberleutnant",
+   "Hauptmann",
+   "Major"
+  ]
+ }
+}

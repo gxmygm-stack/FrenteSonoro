@@ -1,0 +1,60 @@
+{
+ "id": "par_desde_el_cielo",
+ "orden": 343,
+ "nombre": "Desde el cielo de Europa",
+ "guerra": "segunda_guerra",
+ "descripcion": "1944 y 1945: el puente Pegasus la noche del Día D, el puente de Nimega en Market Garden y el salto sobre el Rin. Tres días de paracaidistas aliados.",
+ "narracion": "Noche del 5 al 6 de junio de 1944. Seis planeadores Horsa vuelan hacia los puentes del Orne. La invasión de Europa empieza en silencio.",
+ "tickets": 150,
+ "batallones": 3,
+ "clima_dinamico": true,
+ "fases": [
+  {
+   "mapa": "paracaidistas_pegaso",
+   "nombre": "Pegasus: los puentes del Orne",
+   "narracion": "Pasada la medianoche, los planeadores de la compañía D aterrizan junto al puente. Hay que tomarlo intacto y aguantar hasta que lleguen los comandos de la playa.",
+   "hora": "noche",
+   "clima": "viento_de_salto"
+  },
+  {
+   "mapa": "paracaidistas_nimega",
+   "nombre": "Nimega: el puente sobre el Waal",
+   "narracion": "20 de septiembre de 1944. Los paracaidistas de la 82 cruzan el Waal en botes de lona bajo el fuego para tomar el puente por los dos extremos.",
+   "hora": "dia",
+   "clima": "despejado"
+  },
+  {
+   "mapa": "paracaidistas_varsity",
+   "nombre": "Varsity: el salto sobre el Rin",
+   "narracion": "24 de marzo de 1945. Miles de aviones y planeadores cruzan el Rin entre el humo del bombardeo. Es el mayor salto en un solo día de toda la guerra.",
+   "hora": "dia",
+   "clima": "calima_de_humo"
+  }
+ ],
+ "refuerzos": {
+  "A": {
+   "tipo": "bombarderos",
+   "nombre": "Cazabombarderos Typhoon con cohetes",
+   "sonido": "motor_caza",
+   "alfombra": false,
+   "arma": "cohetes_salva",
+   "impactos": 8,
+   "duracion_s": 12
+  },
+  "B": {
+   "tipo": "artilleria_pesada",
+   "nombre": "Los cañones de 88 en tiro terrestre",
+   "sonido": "artilleria_salida",
+   "alfombra": false,
+   "arma": "obus_artilleria",
+   "impactos": 8,
+   "duracion_s": 30
+  }
+ },
+ "final_A": "Los paracaidistas aliados han cumplido. Tras el Rin, el camino al corazón de Alemania está abierto.",
+ "final_B": "Los alemanes contienen a los paracaidistas. Como en Arnhem, el puente queda demasiado lejos.",
+ "bandos": {
+  "A": "Paracaidistas aliados",
+  "B": "Alemania"
+ }
+}

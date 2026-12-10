@@ -1,0 +1,89 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "paracaidistas_pegaso",
+ "orden": 301,
+ "nombre": "El puente Pegasus",
+ "descripcion": "Noche del 5 al 6 de junio de 1944. Seis planeadores Horsa sueltan a la compañía D del Oxford and Bucks junto a los puentes del canal de Caen y del Orne. Hay que tomarlos intactos y aguantar.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "bocage",
+ "tamano": 1000,
+ "semilla": 60644,
+ "relieve": 0.2,
+ "num_banderas": 7,
+ "num_pueblos": 2,
+ "vegetacion": 0.55,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Ranville",
+  "Puente del Orne",
+  "Zona de aterrizaje X",
+  "Puente de Bénouville",
+  "Café Gondrée",
+  "Le Port",
+  "Bénouville"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Paracaidistas británicos",
+   "nacion": "paracaidistas_britanicos"
+  },
+  "B": {
+   "nombre": "Alemania",
+   "nacion": "alemania"
+  }
+ },
+ "nombres_pueblos": [
+  "Ranville",
+  "Bénouville"
+ ],
+ "aniversario": "1944-06-06",
+ "clima": {
+  "dinamico": true,
+  "inicial": "viento_de_salto",
+  "estados": {
+   "viento": 3,
+   "viento_de_salto": 2,
+   "lluvia": 1
+  }
+ },
+ "zonas": [
+  {
+   "nombre": "Zona de aterrizaje X",
+   "descripcion": "El prado junto al canal donde aterrizaron los tres primeros planeadores, el primero a menos de cincuenta metros del puente."
+  },
+  {
+   "nombre": "Puente de Bénouville",
+   "descripcion": "Un puente basculante de acero sobre el canal de Caen. Desde esa noche se llama puente Pegasus, por el emblema de los paracaidistas británicos."
+  },
+  {
+   "nombre": "Café Gondrée",
+   "descripcion": "El café junto al puente. Se dice que fue la primera casa liberada de Francia el Día D."
+  },
+  {
+   "nombre": "Ranville",
+   "descripcion": "El pueblo donde cayó el grueso de la 6.ª División Aerotransportada, al este del río Orne."
+  },
+  {
+   "nombre": "Las estacas de Rommel",
+   "x": 300,
+   "y": 470,
+   "radio": 40,
+   "ambiente": "campo",
+   "descripcion": "Un prado lleno de postes clavados para romper los planeadores al aterrizar. Los soldados los llamaban los espárragos de Rommel."
+  }
+ ],
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Café Gondrée",
+   "nombre": "El champán escondido",
+   "texto": "Según se cuenta, la familia Gondrée desenterró esa mañana las botellas de champán que había escondido de los alemanes para celebrarlo con los paracaidistas."
+  }
+ ]
+}

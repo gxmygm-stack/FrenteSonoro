@@ -1,0 +1,83 @@
+{
+ "_info": "Términos de la radio, el telégrafo y el noticiario de la época (1.4.0): se añaden al glosario militar del juego.",
+ "terminos": [
+  {
+   "id": "se_parte_de_guerra",
+   "es": {
+    "termino": "Parte de guerra",
+    "definicion": "El comunicado oficial que el mando daba cada día sobre lo ocurrido en el frente. Se leía por la radio y se publicaba en los periódicos.",
+    "ejemplo": "La misión «El parte de las dieciocho horas» se juega mientras una radio lee el parte del día."
+   },
+   "en": {
+    "term": "War communiqué",
+    "definition": "The official statement the high command issued each day about what had happened at the front. It was read on the radio and printed in the newspapers.",
+    "example": "The mission «The Eighteen Hundred Hours Bulletin» is played while a radio reads the day's communiqué."
+   }
+  },
+  {
+   "id": "se_noticiario",
+   "es": {
+    "termino": "Noticiario",
+    "definicion": "Una película corta de noticias que se proyectaba en los cines antes de la película principal, con música, locutor e imágenes del frente.",
+    "ejemplo": "El mod trae una marcha de noticiario y el traqueteo del proyector de la sala."
+   },
+   "en": {
+    "term": "Newsreel",
+    "definition": "A short news film shown in cinemas before the main feature, with music, a narrator and pictures from the front.",
+    "example": "The mod includes a newsreel march and the rattle of the cinema projector."
+   }
+  },
+  {
+   "id": "se_onda_corta",
+   "es": {
+    "termino": "Onda corta",
+    "definicion": "Una banda de radio que rebota en el cielo y llega a miles de kilómetros, sobre todo de noche. Con ella se escuchaban emisoras de otros países.",
+    "ejemplo": "De noche, la onda corta silba y se desvanece mientras buscas una emisora lejana."
+   },
+   "en": {
+    "term": "Shortwave",
+    "definition": "A radio band that bounces off the sky and travels thousands of kilometres, especially at night. It was used to listen to stations from other countries.",
+    "example": "At night, shortwave whistles and fades as you search for a distant station."
+   }
+  },
+  {
+   "id": "se_morse",
+   "es": {
+    "termino": "Código Morse",
+    "definicion": "Un alfabeto de puntos y rayas que se transmite con pitidos o golpes. Barcos, ejércitos y resistencias lo usaban para mandar mensajes por radio y telégrafo.",
+    "ejemplo": "La V de la victoria es punto, punto, punto, raya."
+   },
+   "en": {
+    "term": "Morse code",
+    "definition": "An alphabet of dots and dashes sent as beeps or clicks. Ships, armies and resistance groups used it to send messages by radio and telegraph.",
+    "example": "The V for victory is dot, dot, dot, dash."
+   }
+  },
+  {
+   "id": "se_mensajes_personales",
+   "es": {
+    "termino": "Mensajes personales",
+    "definicion": "Frases sin sentido aparente que la BBC leía en sus emisiones a la Francia ocupada. Cada una era una señal en clave para un grupo de la Resistencia.",
+    "ejemplo": "Una frase sobre un perro o una tía enferma podía querer decir: «esta noche llega el lanzamiento en paracaídas»."
+   },
+   "en": {
+    "term": "Personal messages",
+    "definition": "Apparently meaningless sentences the BBC read in its broadcasts to occupied France. Each one was a coded signal for a Resistance group.",
+    "example": "A sentence about a dog or a sick aunt could mean: «the parachute drop arrives tonight»."
+   }
+  },
+  {
+   "id": "se_teletipo",
+   "es": {
+    "termino": "Teletipo",
+    "definicion": "Una máquina de escribir unida a una línea telegráfica: imprimía sola los mensajes que llegaban de lejos. Las agencias de noticias y los cuarteles generales vivían pegados a ella.",
+    "ejemplo": "La campanilla del teletipo avisa de que llega un parte urgente."
+   },
+   "en": {
+    "term": "Teleprinter",
+    "definition": "A typewriter connected to a telegraph line: it printed by itself the messages arriving from far away. News agencies and headquarters lived glued to it.",
+    "example": "The teleprinter's bell warns that an urgent report is coming in."
+   }
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_carentan",
+ "orden": 103,
+ "nombre": "Carentan",
+ "descripcion": "Junio de 1944. La «calzada morada» entre marismas y la ciudad que une Utah con Omaha.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "bocage",
+ "tamano": 1200,
+ "semilla": 7770,
+ "relieve": 0.25,
+ "num_banderas": 6,
+ "num_pueblos": 2,
+ "vegetacion": 0.5,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "La calzada",
+  "El puente número cuatro",
+  "La granja Ingouf",
+  "La estación",
+  "Plaza del mercado",
+  "Colina 30"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Estados Unidos",
+   "nacion": "eeuu"
+  },
+  "B": {
+   "nombre": "Alemania",
+   "nacion": "alemania"
+  }
+ },
+ "nombres_pueblos": [
+  "Carentan",
+  "Saint-Côme-du-Mont"
+ ],
+ "aniversario": "1944-06-10",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "La calzada",
+   "nombre": "La calzada entre marismas",
+   "texto": "Los paracaidistas avanzaron en fila por este terraplén elevado, sin sitio donde cubrirse."
+  }
+ ]
+}

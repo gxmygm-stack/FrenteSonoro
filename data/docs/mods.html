@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guía de los mods de Frente Sonoro</title>
+<style>body{font-family:Segoe UI,Arial,sans-serif;font-size:1.1em;line-height:1.5;max-width:50em;margin:1em auto;padding:0 1em}kbd{font-family:inherit;font-weight:bold}</style>
+</head>
+<body>
+<h1>Guía de los mods de Frente Sonoro</h1>
+<p>Esta guía explica qué es un mod, cómo se instala, se activa y se desactiva, y qué trae cada mod de ejemplo que viene con el juego. Se navega por encabezados. Volver al <a href="manual.html">manual</a>.</p>
+
+<h2 id="indice">Contenido</h2>
+<ul>
+<li><a href="#que-es">Qué es un mod</a></li>
+<li><a href="#activar">Activar y desactivar un mod</a></li>
+<li><a href="#instalar">Instalar y quitar un mod</a></li>
+<li><a href="#donde">Dónde aparece lo que trae un mod</a></li>
+<li><a href="#ejemplos">Los mods de ejemplo</a></li>
+<li><a href="#problemas">Si algo no funciona</a></li>
+<li><a href="#hacer">Hacer tu propio mod</a></li>
+</ul>
+
+<h2 id="que-es">Qué es un mod</h2>
+<p>Un mod es una carpeta que amplía el juego sin tocar nada de serie. Puede traer:</p>
+<ul>
+<li>Ejércitos nuevos, con sus armas y sus vehículos, e incluso una época nueva.</li>
+<li>Mapas, entre ellos batallas históricas.</li>
+<li>Misiones sueltas y campañas con narración.</li>
+<li>Sonidos, packs de sonido completos, música y voces.</li>
+<li>Cambios en la inteligencia del enemigo.</li>
+<li>Traducciones de sus textos.</li>
+</ul>
+<p>Lo que un mod no trae sigue siendo como el de serie. Si desactivas el mod, el juego vuelve a ser como antes.</p>
+
+<h2 id="activar">Activar y desactivar un mod</h2>
+<ol>
+<li>En el menú principal, elige «Mods».</li>
+<li>Se oye que los cambios se aplican al volver a abrir el juego, y la lista de mods instalados. Cada uno dice su nombre y si está «activo» o «desactivado». <kbd>F1</kbd> lee su descripción.</li>
+<li>Pulsa <kbd>Intro</kbd> en el mod que quieras.</li>
+<li>Su menú tiene tres opciones:
+<ul>
+<li>«Activar» o «Desactivar», según cómo esté ahora.</li>
+<li>«Leer qué trae y cómo está hecho»: su archivo LEEME, que se lee línea a línea con las flechas. Con el juego en inglés se lee el LEEME en inglés.</li>
+<li>«Información»: su versión, su autor y su licencia.</li>
+</ul></li>
+<li>Elige «Activar» o «Desactivar». Se dice que el mod se activará o se desactivará al reiniciar el juego.</li>
+<li>Sal del juego y vuelve a abrirlo. Hasta entonces, el cambio no se nota.</li>
+</ol>
+<p>Cada mod dice en su ficha si viene activo o no. Los de ejemplo vienen activos, salvo «La última trinchera», que cambia cosas en todas las partidas.</p>
+
+<h2 id="instalar">Instalar y quitar un mod</h2>
+<ol>
+<li>Descarga o copia la carpeta del mod. Dentro tiene que haber un archivo llamado mod.json.</li>
+<li>Cópiala dentro de la carpeta data\mods, en la carpeta del juego. Por ejemplo, FrenteSonoro\data\mods\mi_mod.</li>
+<li>Abre el juego. El mod sale en el menú Mods.</li>
+</ol>
+<p>Para quitar un mod del todo, cierra el juego y borra su carpeta de data\mods. Si solo quieres dejar de usarlo un tiempo, desactívalo en el menú Mods: así no lo pierdes.</p>
+<p>Qué mods has activado o desactivado se guarda en data\config\mods.json. Al actualizar el juego no se pierde.</p>
+
+<h2 id="donde">Dónde aparece lo que trae un mod</h2>
+<ul>
+<li>Sus ejércitos: en Jugar, Partida rápida, en «Guerra» y en los ejércitos de cada bando, y en Aprender y ayuda, Arsenal. Si trae una época nueva, sale como una guerra más.</li>
+<li>Sus mapas históricos: en Jugar, Batallas históricas, y en la partida rápida.</li>
+<li>Sus campañas: en Jugar, Campañas, dentro de su guerra.</li>
+<li>Sus misiones sueltas: en Jugar, Misiones.</li>
+<li>Sus packs de sonido: en Opciones, Sonido y música, Pack de sonidos.</li>
+<li>Su música: suena sola en su circunstancia. Unos mods la suman a la de serie y otros la sustituyen.</li>
+<li>Sus sonidos y sus voces: suenan solos en las partidas. Puedes oír los sonidos en Aprender y ayuda, Aprender los sonidos.</li>
+</ul>
+
+<h2 id="ejemplos">Los mods de ejemplo</h2>
+<p>El juego trae diez mods terminados en data\mods. Sirven para jugar y también como ejemplo para hacer el tuyo: cada uno explica en su LEEME, en español (LEEME.txt) y en inglés (LEEME_en.txt), qué trae y, archivo por archivo, cómo está hecho. Todos vienen activados salvo «La última trinchera».</p>
+
+<h3 id="corea">Guerra de Corea (1950-1953)</h3>
+<p>Una época nueva, «Guerra de Corea», que sale con su nombre en la partida rápida, en las batallas históricas y en las campañas.</p>
+<ul>
+<li>Cuatro ejércitos: Estados Unidos y la ONU, Corea del Sur, Corea del Norte y los Voluntarios del Pueblo Chino, con sus armas y vehículos de la época: la superbazuca, el carro M46 Patton, los reactores F-86 Sabre y MiG-15, el Corsair con napalm, el helicóptero de evacuación H-13 Sioux, el T-34/85 o la ametralladora Goriunov, entre otros.</li>
+<li>Seis mapas históricos: el perímetro de Pusan, Inchon, Seúl, el embalse de Chosin, la Cresta del Corazón Roto y la colina Pork Chop.</li>
+<li>La campaña «La tierra de la calma matutina», de siete misiones, que alterna los bandos.</li>
+<li>Dos misiones sueltas: Las barricadas de Seúl y Patrulla nocturna en Pork Chop.</li>
+<li>Sonidos y música propios de su época.</li>
+</ul>
+
+
+
+<h3 id="archipielago">El Archipiélago de Ceniza</h3>
+<p>Una guerra inventada entre islas volcánicas, con una época propia, «El Archipiélago de Ceniza», que sale en la partida rápida junto a la Segunda Guerra Mundial y Vietnam. No hay nada real: los dos ejércitos, sus armas y sus nombres son originales, con tecnología parecida a la de los años cuarenta.</p>
+<ul>
+<li>Dos ejércitos: la Liga de las Islas Libres, pescadores y estibadores, y el Protectorado de Korvan, la potencia del continente.</li>
+<li>Trece armas y ocho vehículos nuevos, con sus sonidos.</li>
+<li>Cinco mapas: Los Altos de Grisal, Los Arrecifes de Sarga, La Caldera de Brasa, Isla Tizón y Puerto Salmuera.</li>
+<li>La campaña «La última campana», de siete misiones, con la Liga.</li>
+<li>Dos misiones sueltas: La regata de fuego y El viento de los leviatanes.</li>
+<li>Música propia de su época.</li>
+</ul>
+
+<h3 id="comandos">Operaciones especiales (1940-1945)</h3>
+<p>Sigilo, sabotaje e infiltración con los comandos británicos, el SAS y la resistencia noruega.</p>
+<ul>
+<li>Tres ejércitos: Comandos británicos, Resistencia noruega y una Guarnición alemana de centinelas y patrullas.</li>
+<li>Armas de comando: la carabina silenciosa De Lisle, la pistola Welrod, el cuchillo Fairbairn-Sykes, bombas Lewes y minas lapa, entre otras. Vehículos como el jeep del SAS, la canoa Cockle y la lancha Fairmile.</li>
+<li>Cinco mapas históricos: Vemork en Telemark, Saint-Nazaire, Sidi Haneish, Måløy y Burdeos.</li>
+<li>La campaña «Operaciones especiales», de siete misiones.</li>
+<li>Tres misiones sueltas: La patrulla del Gironda, El piloto de Fuka y Nieve en la verja.</li>
+<li>Música de sigilo, tensión y briefing.</li>
+</ul>
+
+<h3 id="filipinas">Las islas de la promesa (Filipinas, 1941-1945)</h3>
+<p>La guerra en Filipinas, de Bataán a Manila, contada desde los Scouts filipinos y la guerrilla.</p>
+<ul>
+<li>Dos ejércitos nuevos: la USAFFE con los Scouts filipinos, y la guerrilla filipina, que embosca y desaparece y puede aparecer en una carreta de carabao. Japón y Estados Unidos son los de serie.</li>
+<li>Cinco mapas históricos: Bataán y la línea Abucay, Corregidor y el túnel Malinta, la playa Roja del golfo de Leyte, el campo de Cabanatuan y Manila en 1945.</li>
+<li>La campaña «Las islas de la promesa», de siete misiones, con el cabo Andrés Macaraeg, Scout filipino.</li>
+<li>Dos misiones sueltas: la vuelta a Corregidor y la playa Roja de Leyte.</li>
+<li>Sonidos, ambientes y música propios.</li>
+</ul>
+
+<h3 id="gran-guerra">La Gran Guerra (1914-1918)</h3>
+<p>La Primera Guerra Mundial, como época nueva: trincheras, barro, biplanos lentos y los primeros carros de combate. No hay helicópteros, reactores, barcos ni jeeps.</p>
+<ul>
+<li>Cuatro ejércitos: Francia, el Imperio alemán, el Imperio británico y Estados Unidos en 1918, con sus armas de la época, como el fusil Lebel, el Chauchat, la MG 08, la ametralladora Lewis o la escopeta de trinchera.</li>
+<li>Cinco mapas: Verdún y el fuerte de Douaumont, el Somme en Beaumont-Hamel, Cambrai y los carros de Flesquières, Passchendaele y el bosque de Belleau.</li>
+<li>La campaña «Cartas desde el barro», de seis misiones, con personajes de los dos lados de la tierra de nadie, de la tregua de Navidad de 1914 al armisticio.</li>
+<li>Dos misiones sueltas: Cambrai, la cresta de Flesquières, y Verdún, no pasarán.</li>
+<li>Sonidos, voces y cuatro pistas de música que solo suenan en las partidas de la Primera Guerra Mundial. Traducción al inglés.</li>
+</ul>
+
+<h3 id="invierno">Guerra de Invierno (Finlandia, 1939-1940)</h3>
+<p>La guerra entre Finlandia y la Unión Soviética en la nieve.</p>
+<ul>
+<li>Dos ejércitos: Finlandia, pocos y en esquís, y la Unión Soviética de 1939.</li>
+<li>Armas finlandesas como el subfusil Suomi, la ametralladora Lahti-Saloranta y el cóctel molotov, que deja el suelo ardiendo unos segundos.</li>
+<li>Cinco mapas en la nieve: Kollaa, la carretera de Raate, Summa en la línea Mannerheim, Suomussalmi y Taipale.</li>
+<li>La campaña finlandesa «Cuarenta bajo cero», de siete misiones.</li>
+<li>Dos misiones sueltas: El hielo de Taipale y Vigía en Kollaa.</li>
+<li>Sonidos y música propios.</li>
+</ul>
+
+<h3 id="paracaidistas">Alas y seda: operaciones aerotransportadas (1941-1945)</h3>
+<p>Paracaidistas y planeadores: Creta, el puente Pegasus, Eben-Emael, Nimega y el Rin.</p>
+<ul>
+<li>Aviones de transporte de los que se salta en paracaídas: aparece en el avión de tu bando o súbete en la pista, y con la <kbd>E</kbd> saltas por la puerta en el aire. En caída libre, <kbd>P</kbd> o <kbd>J</kbd> abren el paracaídas. Planeadores que vuelan como aviones lentos y sin motor.</li>
+<li>Tres ejércitos aerotransportados (alemanes, británicos y estadounidenses) y Bélgica en 1940.</li>
+<li>Cinco mapas: Creta, Eben-Emael, Nimega y su puente, el puente Pegasus y la operación Varsity en el Rin.</li>
+<li>La campaña «Alas y seda», de siete misiones.</li>
+<li>Dos misiones sueltas: los planeadores del amanecer en Eben-Emael y la travesía del Waal en Nimega.</li>
+<li>Música propia.</li>
+</ul>
+
+<h3 id="resistencia">Resistencia y partisanos (1941-1945)</h3>
+<p>La lucha contra la ocupación: la resistencia francesa, los partisanos yugoslavos, la Armia Krajowa del levantamiento de Varsovia y la resistencia noruega.</p>
+<ul>
+<li>Cinco ejércitos: los cuatro movimientos de resistencia, con armas lanzadas en paracaídas, capturadas o hechas en secreto, y casi sin vehículos, y las fuerzas alemanas de ocupación.</li>
+<li>Cinco mapas: la meseta del Vercors, Bretaña en la víspera del Día D, el Sutjeska, la Ciudad Vieja de Varsovia y el puerto de Bergen.</li>
+<li>La campaña «Las voces de la noche», de siete misiones de sabotaje, sigilo y defensa, unidas por la radio de Londres.</li>
+<li>Dos misiones sueltas: Sutjeska, el desfiladero, y Bergen, el depósito del muelle.</li>
+<li>Sonidos, como la emisora clandestina o Radio Londres, voces, y cuatro pistas de música que se suman a la de la Segunda Guerra Mundial. Traducción al inglés.</li>
+</ul>
+
+<h3 id="sonido-epoca">Sonido de época</h3>
+<p>Un mod solo de audio, sin armas ni ejércitos.</p>
+<ul>
+<li>El pack de sonido «Grabaciones de archivo»: las grabaciones reales del juego como si sonaran en el altavoz de un cine de los años cuarenta, en un noticiario. Se elige en Opciones, Sonido y música, Pack de sonidos. Lo que no trae suena con los de serie, y las señales de orientación no cambian.</li>
+<li>Cinco piezas de música nueva, que se suman a las del juego.</li>
+<li>Frases de parte de guerra y de radio de época, y sonidos de radio, teletipo y gramófono.</li>
+<li>Dos misiones de ejemplo: Noticiario, la cabeza de playa, y El parte de las dieciocho horas.</li>
+</ul>
+
+<h3 id="ultima-trinchera">La última trinchera: supervivencia por oleadas</h3>
+<p>Un modo arcade: aguantar oleadas de enemigos cada vez más duras. Viene desactivado: actívalo en el menú Mods y vuelve a abrir el juego.</p>
+<ul>
+<li>Por qué viene desactivado: mientras está activo, duplica la munición de reserva de las armas de mano de todos los ejércitos, su música de combate sustituye a la de serie y sus sonidos de oleada sustituyen a algunos avisos de las misiones, en todas las partidas. Para volver al juego normal, desactívalo.</li>
+<li>Cuatro mapas pequeños y cerrados: El fuerte de la colina, La granja del silo, La iglesia del cruce y La isla del faro.</li>
+<li>Ocho misiones sueltas escalonadas, en Misiones, de «Primera guardia» a «La última trinchera».</li>
+<li>La campaña «Cinco noches».</li>
+<li>Un nivel de inteligencia del enemigo propio y música más rítmica.</li>
+</ul>
+
+<h2 id="problemas">Si algo no funciona</h2>
+<ul>
+<li><strong>El mod no sale en el menú Mods</strong>: comprueba que su carpeta está directamente dentro de data\mods y no dentro de otra carpeta, y que tiene su archivo mod.json.</li>
+<li><strong>He activado el mod y no cambia nada</strong>: cierra el juego y vuelve a abrirlo. Los mods solo se cargan al abrir el juego.</li>
+<li><strong>Sale un error o falta algo del mod</strong>: si uno de sus archivos tiene un error, el juego lo ignora y lo anota en el registro, data\logs\sesion.log. Se abre desde Aprender y ayuda, Manual y ayuda, «Abrir la carpeta del registro de errores».</li>
+<li><strong>Un mod pide una versión más nueva del juego</strong>: todos los de ejemplo necesitan la versión 1.3.0 o posterior. Actualiza el juego.</li>
+<li><strong>Quiero volver al juego de serie</strong>: desactiva todos los mods en el menú Mods y vuelve a abrir el juego.</li>
+</ul>
+
+<h2 id="hacer">Hacer tu propio mod</h2>
+<p>Un mod se hace con archivos de datos JSON y archivos de sonido; no hace falta programar. Lo más fácil es copiar uno de ejemplo y cambiarlo: lee su LEEME desde el menú Mods, con «Leer qué trae y cómo está hecho». El editor de contenidos (en Crear, «Abrir el editor de contenidos») abre también los archivos de los mods y crea un mod nuevo desde una plantilla.</p>
+<p>La guía técnica completa, con todos los campos, está en el archivo docs\mods.md del código fuente del proyecto, en la página de GitHub: <a href="https://github.com/hxebolax/FrenteSonoro">https://github.com/hxebolax/FrenteSonoro</a>.</p>
+<p>Si haces un mod, pon en su ficha y en su LEEME la licencia de tu trabajo y la de cada sonido, música o voz que no sea tuyo.</p>
+
+<p>Volver al <a href="manual.html">manual</a>.</p>
+</body>
+</html>

@@ -1,0 +1,92 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "comandos_maloy",
+ "orden": 303,
+ "nombre": "Måløy",
+ "descripcion": "Diciembre de 1941. El islote fortificado de Måløy y el pueblo de Sør-Vågsøy, a los dos lados del estrecho de Ulvesund, entre fiordos nevados: la batería costera y la guarnición. Operación Archery.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "puerto",
+ "paisaje": "nieve",
+ "tamano": 1000,
+ "semilla": 194112,
+ "relieve": 0.7,
+ "num_banderas": 6,
+ "num_pueblos": 2,
+ "vegetacion": 0.3,
+ "aviacion": false,
+ "armada": false,
+ "blindados": false,
+ "nombres_banderas": [
+  "La playa de desembarco",
+  "La batería de Måløy",
+  "Las fábricas de aceite de pescado",
+  "El hotel Ulvesund",
+  "El muelle de Sør-Vågsøy",
+  "Sør-Vågsøy"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Comandos británicos",
+   "nacion": "comandos_britanicos",
+   "vehiculos": {
+    "lancha": "lca"
+   }
+  },
+  "B": {
+   "nombre": "Guarnición alemana",
+   "nacion": "guarnicion_alemana"
+  }
+ },
+ "nombres_pueblos": [
+  "Måløy",
+  "Sør-Vågsøy"
+ ],
+ "aniversario": "1941-12-27",
+ "clima": {
+  "dinamico": true,
+  "inicial": "nieve",
+  "estados": {
+   "nieve": 3,
+   "nevada_cerrada": 1,
+   "viento": 2,
+   "despejado": 1
+  }
+ },
+ "zonas": [
+  {
+   "nombre": "La playa de desembarco",
+   "descripcion": "Una playa estrecha de rocas y nieve, al pie de la colina. Aquí tocan tierra las lanchas."
+  },
+  {
+   "nombre": "La batería de Måløy",
+   "descripcion": "Los cañones costeros del islote, que el crucero Kenya bombardea antes del desembarco."
+  },
+  {
+   "nombre": "Las fábricas de aceite de pescado",
+   "descripcion": "Las fábricas que daban aceite de pescado a Alemania: el blanco de los demoledores."
+  },
+  {
+   "nombre": "Sør-Vågsøy",
+   "descripcion": "El pueblo de casas de madera a lo largo de la calle principal, que se tomó casa por casa."
+  },
+  {
+   "nombre": "El estrecho de Ulvesund",
+   "x": 632,
+   "y": 414,
+   "radio": 45,
+   "ambiente": "puerto",
+   "descripcion": "Un brazo de mar estrecho entre el islote y la isla de Vågsøy, por donde pasaban los convoyes costeros alemanes."
+  }
+ ],
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "El hotel Ulvesund",
+   "nombre": "Las ruinas del hotel Ulvesund",
+   "texto": "Los alemanes defendieron este hotel habitación por habitación; los comandos acabaron prendiéndole fuego."
+  }
+ ]
+}

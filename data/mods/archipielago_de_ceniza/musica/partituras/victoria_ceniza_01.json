@@ -1,0 +1,312 @@
+{
+ "circunstancia": "victoria_ceniza",
+ "nombre": "victoria_ceniza_01",
+ "descripcion": "Victoria sin fanfarria, en fa mayor: un himno lento de cuerdas y trompas con el tema de la campana, que termina en un acorde abierto.",
+ "tempo": 66,
+ "tonica": 41,
+ "modo": "JONICO",
+ "compas": 4,
+ "pasos": [
+  [
+   "prog",
+   [
+    [
+     [
+      0,
+      "d"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      5,
+      "d"
+     ],
+     [
+      4,
+      "sus4"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      1,
+      "m7"
+     ],
+     [
+      4,
+      "sus4"
+     ],
+     [
+      0,
+      "sus2"
+     ]
+    ]
+   ]
+  ],
+  [
+   "capa_pad",
+   [
+    0,
+    8
+   ],
+   {
+    "lo": 53,
+    "hi": 70,
+    "n": 4,
+    "vel": [
+     0.35,
+     0.55
+    ],
+    "ataque": 1.0
+   }
+  ],
+  [
+   "capa_bajo",
+   [
+    0,
+    8
+   ],
+   {
+    "lo": 29,
+    "vel": 0.45,
+    "ataque": 0.6,
+    "rel": 1.2
+   }
+  ],
+  [
+   "nota",
+   [
+    "trompa",
+    0,
+    1.5,
+    60,
+    0.5
+   ]
+  ],
+  [
+   "nota",
+   [
+    "trompa",
+    1.5,
+    0.5,
+    62,
+    0.45
+   ]
+  ],
+  [
+   "nota",
+   [
+    "trompa",
+    2,
+    1,
+    64,
+    0.5
+   ]
+  ],
+  [
+   "nota",
+   [
+    "trompa",
+    3,
+    2,
+    69,
+    0.55
+   ]
+  ],
+  [
+   "nota",
+   [
+    "trompa",
+    5,
+    1,
+    67,
+    0.5
+   ]
+  ],
+  [
+   "nota",
+   [
+    "trompa",
+    6,
+    2,
+    65,
+    0.5
+   ]
+  ],
+  [
+   "nota",
+   [
+    "violines",
+    8,
+    1.5,
+    72,
+    0.45
+   ]
+  ],
+  [
+   "nota",
+   [
+    "violines",
+    9.5,
+    0.5,
+    74,
+    0.42
+   ]
+  ],
+  [
+   "nota",
+   [
+    "violines",
+    10,
+    1,
+    76,
+    0.45
+   ]
+  ],
+  [
+   "nota",
+   [
+    "violines",
+    11,
+    2,
+    81,
+    0.5
+   ]
+  ],
+  [
+   "nota",
+   [
+    "violines",
+    13,
+    1,
+    79,
+    0.45
+   ]
+  ],
+  [
+   "nota",
+   [
+    "violines",
+    14,
+    2,
+    77,
+    0.45
+   ]
+  ],
+  [
+   "capa_melodia",
+   [
+    4,
+    8
+   ],
+   {
+    "inst": "maderas",
+    "lo": 60,
+    "hi": 74,
+    "vel": 0.35,
+    "estilo": "lento"
+   }
+  ],
+  [
+   "nota",
+   [
+    "metales",
+    32,
+    6,
+    53,
+    0.5,
+    null
+   ],
+   {
+    "rel": 1.5
+   }
+  ],
+  [
+   "nota",
+   [
+    "metales",
+    32,
+    6,
+    60,
+    0.5,
+    null
+   ],
+   {
+    "rel": 1.5
+   }
+  ],
+  [
+   "nota",
+   [
+    "metales",
+    32,
+    6,
+    67,
+    0.45,
+    null
+   ],
+   {
+    "rel": 1.5
+   }
+  ],
+  [
+   "nota",
+   [
+    "cuerdas",
+    32,
+    7,
+    72,
+    0.5,
+    null
+   ],
+   {
+    "rel": 2.0
+   }
+  ],
+  [
+   "nota",
+   [
+    "contrabajo",
+    32,
+    7,
+    29,
+    0.5,
+    null
+   ],
+   {
+    "rel": 2.0
+   }
+  ],
+  [
+   "redoble_timbal",
+   [
+    30,
+    2,
+    0.15,
+    0.5
+   ]
+  ],
+  [
+   "nota",
+   [
+    "timbal",
+    32,
+    0.5,
+    41,
+    0.6
+   ]
+  ]
+ ],
+ "ajustes": {
+  "bucle": false,
+  "sonoridad": -20,
+  "reverb": 0.4
+ }
+}

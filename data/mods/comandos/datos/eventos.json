@@ -1,0 +1,25 @@
+{
+ "_info": "Eventos del mod (1.4.0): se añaden a los de serie por «id».",
+ "eventos": [
+  {
+   "id": "com_chariot",
+   "nombre": {
+    "es": "Aniversario de la operación Chariot",
+    "en": "Operation Chariot anniversary"
+   },
+   "fecha": "03-28",
+   "mapa": "comandos_saint_nazaire",
+   "multiplicador": 1.5
+  },
+  {
+   "id": "com_gunnerside",
+   "nombre": {
+    "es": "Aniversario de la operación Gunnerside",
+    "en": "Operation Gunnerside anniversary"
+   },
+   "fecha": "02-27",
+   "mapa": "comandos_vemork",
+   "multiplicador": 1.5
+  }
+ ]
+}

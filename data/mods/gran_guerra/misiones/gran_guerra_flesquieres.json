@@ -1,0 +1,83 @@
+{
+ "formato": 1,
+ "id": "gran_guerra_flesquieres",
+ "nombre": "Cambrai: la cresta de Flesquières",
+ "plantilla": "cazacarros",
+ "mapa": "gran_guerra_cambrai",
+ "ficha_mapa": {
+  "formato": 1,
+  "generador": 1,
+  "id": "gran_guerra_cambrai",
+  "orden": 332,
+  "nombre": "Cambrai: los carros de Flesquières",
+  "descripcion": "20 de noviembre de 1917. Sin bombardeo previo, cerca de cuatrocientos carros británicos salen de la niebla contra la Línea Hindenburg. En la cresta de Flesquières, unas pocas piezas de campaña alemanas los esperan.",
+  "guerra": "primera_guerra",
+  "historico": true,
+  "bioma": "campo",
+  "paisaje": "",
+  "tamano": 1500,
+  "semilla": 1120,
+  "relieve": 0.4,
+  "num_banderas": 7,
+  "num_pueblos": 3,
+  "vegetacion": 0.3,
+  "aviacion": true,
+  "armada": false,
+  "blindados": true,
+  "nombres_banderas": [
+   "Havrincourt",
+   "Ribécourt",
+   "Línea Hindenburg",
+   "Flesquières",
+   "Marcoing",
+   "Bosque de Bourlon",
+   "Fontaine-Notre-Dame"
+  ],
+  "orden_banderas": true,
+  "equipos": {
+   "A": {
+    "nombre": "Imperio británico",
+    "nacion": "gg_imperio_britanico"
+   },
+   "B": {
+    "nombre": "Imperio alemán",
+    "nacion": "gg_alemania",
+    "vehiculos": {
+     "tanque": "gg_fk96_flesquieres",
+     "tanque_pesado": "gg_fk96_flesquieres",
+     "caza": "gg_fokker_dr1"
+    }
+   }
+  },
+  "nombres_pueblos": [
+   "Havrincourt",
+   "Flesquières",
+   "Marcoing"
+  ]
+ },
+ "equipo_jugador": "A",
+ "dificultad": "normal",
+ "bots": {
+  "A": 10,
+  "B": 12
+ },
+ "tickets": {
+  "A": 150,
+  "B": 150
+ },
+ "tiempo_limite": 0,
+ "objetivos": [
+  {
+   "tipo": "destruir_vehiculos",
+   "cantidad": 3
+  },
+  {
+   "tipo": "capturar",
+   "bandera": 1
+  }
+ ],
+ "semilla": 3201,
+ "briefing": "Cambrai, 20 de noviembre de 1917. Los carros británicos avanzan entre la niebla hacia la cresta de Flesquières, donde unas pocas piezas de campaña alemanas disparan a ojo contra ellos. Con la infantería que acompaña a los Mark IV, destruye los cañones de la cresta y toma la primera posición alemana. Los cañones están quietos: búscalos por el estampido.",
+ "hora": "dia",
+ "clima": "niebla"
+}

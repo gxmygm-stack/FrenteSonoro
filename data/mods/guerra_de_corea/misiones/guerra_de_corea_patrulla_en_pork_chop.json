@@ -1,0 +1,81 @@
+{
+ "formato": 1,
+ "id": "guerra_de_corea_patrulla_en_pork_chop",
+ "nombre": "Patrulla nocturna en Pork Chop",
+ "plantilla": "emboscada",
+ "mapa": "guerra_de_corea_pork_chop",
+ "ficha_mapa": {
+  "formato": 1,
+  "generador": 1,
+  "id": "guerra_de_corea_pork_chop",
+  "orden": 305,
+  "nombre": "La colina Pork Chop",
+  "descripcion": "Abril y julio de 1953. Una colina pelada con forma de chuleta, trincheras, alambradas y bengalas: se luchaba por ella mientras en Panmunjom se negociaba la paz.",
+  "guerra": "corea",
+  "historico": true,
+  "bioma": "campo",
+  "paisaje": "montana",
+  "tamano": 900,
+  "semilla": 1953,
+  "relieve": 0.7,
+  "num_banderas": 5,
+  "num_pueblos": 1,
+  "vegetacion": 0.1,
+  "aviacion": true,
+  "armada": false,
+  "blindados": true,
+  "nombres_banderas": [
+   "La colina Hasakkol",
+   "El valle de Pokkae",
+   "La cima de Pork Chop",
+   "La colina Erie",
+   "La colina Arsenal"
+  ],
+  "orden_banderas": true,
+  "equipos": {
+   "A": {
+    "nombre": "Voluntarios del Pueblo Chino",
+    "nacion": "china_corea",
+    "tuneles": 2
+   },
+   "B": {
+    "nombre": "Estados Unidos y la ONU",
+    "nacion": "eeuu_corea"
+   }
+  },
+  "nombres_pueblos": [
+   "Chorwon"
+  ]
+ },
+ "equipo_jugador": "B",
+ "dificultad": "normal",
+ "bots": {
+  "B": 10,
+  "A": 12
+ },
+ "tickets": {
+  "B": 150,
+  "A": 150
+ },
+ "tiempo_limite": 0,
+ "objetivos": [
+  {
+   "tipo": "llegar",
+   "bandera": 2,
+   "radio": 30
+  },
+  {
+   "tipo": "eliminar",
+   "cantidad": 10
+  },
+  {
+   "tipo": "sobrevivir",
+   "segundos": 90
+  }
+ ],
+ "semilla": 5202,
+ "hora": "noche",
+ "clima": "niebla",
+ "clase_recomendada": "apoyo",
+ "briefing": "Primavera de 1953. Sal de noche con una patrulla de la 7.ª División a la tierra de nadie, espera en el sendero por el que los voluntarios chinos se acercan a la colina y ábreles fuego por sorpresa. Después aguanta su reacción: las cornetas y los silbatos te dirán por dónde vuelven."
+}

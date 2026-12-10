@@ -1,0 +1,173 @@
+{
+ "circunstancia": "sigilo",
+ "nombre": "paracaidistas_sigilo_noche_de_grillos",
+ "descripcion": "La noche de los grillos: la menor, pizzicato escaso y un clarinete que apenas se atreve, para buscar compañeros dispersos en la oscuridad.",
+ "tempo": 58,
+ "tonica": 33,
+ "modo": "EOLIO",
+ "compas": 4,
+ "pasos": [
+  [
+   "prog",
+   [
+    [
+     [
+      0,
+      "d"
+     ],
+     [
+      5,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      6,
+      "d"
+     ],
+     [
+      3,
+      "m7"
+     ],
+     [
+      4,
+      "sus4"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      5,
+      "d"
+     ],
+     [
+      2,
+      "d"
+     ],
+     [
+      4,
+      "sus4"
+     ]
+    ]
+   ],
+   {
+    "compases_por": 2
+   }
+  ],
+  [
+   "capa_pad",
+   [
+    0,
+    24
+   ],
+   {
+    "lo": 45,
+    "hi": 60,
+    "n": 3,
+    "vel": 0.26,
+    "ataque": 2.5,
+    "rel": 2.0
+   }
+  ],
+  [
+   "capa_bajo",
+   [
+    0,
+    24
+   ],
+   {
+    "lo": 33,
+    "vel": 0.3,
+    "ataque": 2.0,
+    "rel": 2.0
+   }
+  ],
+  [
+   "capa_ostinato",
+   [
+    0,
+    24,
+    "pizz"
+   ],
+   {
+    "lo": 45,
+    "figura": [
+     0,
+     2,
+     4,
+     2
+    ],
+    "paso": 2,
+    "vel": 0.3
+   }
+  ],
+  [
+   "capa_melodia",
+   [
+    6,
+    12,
+    "maderas",
+    52,
+    64
+   ],
+   {
+    "vel": 0.28,
+    "estilo": "lento",
+    "silencio": 0.4,
+    "ataque": 0.2
+   }
+  ],
+  [
+   "capa_melodia",
+   [
+    16,
+    22,
+    "maderas",
+    52,
+    64
+   ],
+   {
+    "vel": 0.26,
+    "estilo": "lento",
+    "silencio": 0.45,
+    "ataque": 0.2
+   }
+  ],
+  [
+   "nota",
+   [
+    "timbal",
+    0,
+    0.5,
+    45,
+    0.2
+   ]
+  ],
+  [
+   "nota",
+   [
+    "timbal",
+    64,
+    0.5,
+    45,
+    0.18
+   ]
+  ]
+ ],
+ "ajustes": {
+  "sonoridad": -23,
+  "lp_max": 1800,
+  "reverb": 0.42
+ }
+}

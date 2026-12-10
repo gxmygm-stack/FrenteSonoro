@@ -1,0 +1,77 @@
+{
+ "_info": "Doctrina de los cuatro ejércitos: se suma a la dificultad del bot (los números comunes se suman; el resto se toma tal cual). Mismas claves que las doctrinas de serie de data/datos/ia.json.",
+ "doctrina": {
+  "eeuu_corea": {
+   "agresividad": 0.0,
+   "prudencia": 0.1,
+   "moral_base": 0.0,
+   "eje_ametralladora": 0.6,
+   "fuego_y_movimiento": 0.7,
+   "llamar_artilleria": 0.9,
+   "ataque_nocturno": 0.15,
+   "emboscada": 0.15,
+   "distancia_preferida_m": [
+    50,
+    200
+   ],
+   "defensa_profundidad": 0.6,
+   "granadas": 0.1
+  },
+  "corea_sur": {
+   "agresividad": 0.0,
+   "prudencia": 0.1,
+   "moral_base": -0.05,
+   "umbral_retirada": 0.05,
+   "fuego_y_movimiento": 0.5,
+   "llamar_artilleria": 0.5,
+   "ataque_nocturno": 0.3,
+   "emboscada": 0.35,
+   "infiltracion": 0.3,
+   "distancia_preferida_m": [
+    40,
+    160
+   ],
+   "defensa_profundidad": 0.6
+  },
+  "corea_norte": {
+   "agresividad": 0.15,
+   "prudencia": -0.1,
+   "moral_base": 0.05,
+   "umbral_retirada": -0.1,
+   "eje_ametralladora": 0.6,
+   "oleadas": true,
+   "infiltracion": 0.6,
+   "ataque_nocturno": 0.7,
+   "flanqueo": 0.3,
+   "llamar_artilleria": 0.6,
+   "distancia_preferida_m": [
+    20,
+    120
+   ],
+   "defensa_profundidad": 0.8
+  },
+  "china_corea": {
+   "agresividad": 0.2,
+   "prudencia": -0.1,
+   "flanqueo": 0.6,
+   "moral_base": 0.1,
+   "umbral_retirada": -0.15,
+   "oleadas": true,
+   "infiltracion": 0.85,
+   "ataque_nocturno": 0.95,
+   "emboscada": 0.8,
+   "agarrar_cinturon_m": 40,
+   "granadas": 0.25,
+   "iniciativa": 0.6,
+   "llamar_artilleria": 0.15,
+   "disciplina_fuego": 0.75,
+   "distancia_disparo_emboscada_m": 35,
+   "distancia_preferida_m": [
+    5,
+    80
+   ],
+   "defensa_profundidad": 0.9,
+   "carga_banzai": false
+  }
+ }
+}

@@ -1,0 +1,350 @@
+{
+ "circunstancia": "combate_intenso",
+ "nombre": "combate_intenso_trinchera_01",
+ "descripcion": "Oleada en sol menor, 150 negras: bombo en negras, caja de motor, galope de contrabajos y metales que golpean en 3+3+2.",
+ "tempo": 150,
+ "tonica": 31,
+ "modo": "EOLIO",
+ "compas": 4,
+ "pasos": [
+  [
+   "prog",
+   [
+    [
+     [
+      0,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      5,
+      "d"
+     ],
+     [
+      6,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      5,
+      "d"
+     ],
+     [
+      6,
+      "d"
+     ]
+    ]
+   ]
+  ],
+  [
+   "prog",
+   [
+    [
+     [
+      0,
+      "d"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      5,
+      "d"
+     ],
+     [
+      4,
+      "M"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      5,
+      "d"
+     ],
+     [
+      4,
+      "M"
+     ]
+    ]
+   ]
+  ],
+  [
+   "prog_tema",
+   []
+  ],
+  [
+   "prog",
+   [
+    [
+     [
+      5,
+      "d"
+     ],
+     [
+      6,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      5,
+      "d"
+     ],
+     [
+      6,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ]
+    ]
+   ]
+  ],
+  [
+   "prog",
+   [
+    [
+     [
+      3,
+      "d"
+     ],
+     [
+      4,
+      "M"
+     ],
+     [
+      5,
+      "d"
+     ],
+     [
+      6,
+      "d"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      4,
+      "M"
+     ],
+     [
+      4,
+      "sus4"
+     ],
+     [
+      4,
+      "M"
+     ]
+    ]
+   ]
+  ],
+  [
+   "capa_bajo",
+   [
+    0,
+    40,
+    "contrabajo",
+    31,
+    "galope"
+   ],
+   {
+    "vel": 0.5,
+    "ataque": 0.015,
+    "rel": 0.1
+   }
+  ],
+  [
+   "capa_bombo",
+   [
+    0,
+    40,
+    [
+     [
+      0,
+      1.0
+     ],
+     [
+      1,
+      0.7
+     ],
+     [
+      2,
+      0.9
+     ],
+     [
+      3,
+      0.7
+     ]
+    ]
+   ],
+   {
+    "vel": 0.42
+   }
+  ],
+  [
+   "capa_caja",
+   [
+    0,
+    40,
+    "motor"
+   ],
+   {
+    "vel": 0.36,
+    "redoble_cada": 8
+   }
+  ],
+  [
+   "capa_golpes",
+   [
+    0,
+    40,
+    "metales_graves"
+   ],
+   {
+    "lo": 40,
+    "hi": 55,
+    "n": 3,
+    "vel": 0.4,
+    "patron": [
+     [
+      0,
+      0.6,
+      1.0
+     ],
+     [
+      1.5,
+      0.6,
+      0.85
+     ],
+     [
+      3,
+      0.6,
+      0.9
+     ]
+    ]
+   }
+  ],
+  [
+   "capa_ostinato",
+   [
+    8,
+    40,
+    "cortas"
+   ],
+   {
+    "lo": 50,
+    "figura": [
+     0,
+     1,
+     2,
+     1,
+     0,
+     2,
+     3,
+     2
+    ],
+    "paso": 0.25,
+    "vel": 0.32,
+    "acentos": [
+     1,
+     0.5,
+     0.6,
+     0.5
+    ],
+    "legato": 0.75,
+    "pan": -0.3
+   }
+  ],
+  [
+   "capa_timbal",
+   [
+    0,
+    40,
+    "motor"
+   ],
+   {
+    "vel": 0.5,
+    "redoble_final": 8
+   }
+  ],
+  [
+   "capa_tema",
+   [
+    16,
+    "metales",
+    62
+   ],
+   {
+    "vel": 0.6,
+    "octavas": [
+     0,
+     -1
+    ],
+    "legato": 0.85
+   }
+  ],
+  [
+   "capa_melodia",
+   [
+    24,
+    40,
+    "trompa",
+    55,
+    69
+   ],
+   {
+    "vel": 0.5,
+    "estilo": "vivo"
+   }
+  ],
+  [
+   "platillo",
+   [
+    64,
+    0.4,
+    4
+   ]
+  ],
+  [
+   "platillo",
+   [
+    96,
+    0.35
+   ]
+  ]
+ ],
+ "ajustes": {
+  "hueco": -3.5,
+  "sonoridad": -17,
+  "lp_max": 6500
+ }
+}

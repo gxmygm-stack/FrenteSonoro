@@ -1,0 +1,35 @@
+{
+ "doctrina": {
+  "usaffe": {
+   "prudencia": 0.1,
+   "moral_base": 0.05,
+   "eje_ametralladora": 0.9,
+   "disciplina_fuego": 0.8,
+   "fuego_y_movimiento": 0.7,
+   "contraataque": 0.6,
+   "llamar_artilleria": 0.8,
+   "defensa_profundidad": 0.8,
+   "distancia_preferida_m": [
+    40,
+    220
+   ]
+  },
+  "guerrilla_filipina": {
+   "agresividad": -0.1,
+   "prudencia": 0.2,
+   "umbral_retirada": 0.15,
+   "emboscada": 0.95,
+   "iniciativa": 0.9,
+   "distancia_disparo_emboscada_m": 35,
+   "golpe_y_retirada_s": 90,
+   "bajas_para_retirada": 0.25,
+   "infiltracion": 0.7,
+   "ataque_nocturno": 0.8,
+   "recuperar_caidos": true,
+   "distancia_preferida_m": [
+    15,
+    80
+   ]
+  }
+ }
+}

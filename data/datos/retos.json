@@ -1,0 +1,87 @@
+{
+ "_info": "Campo de tiro y retos de oído (Aprender y ayuda, Campo de tiro y retos de oído). Los sonidos son claves de data/sonidos/catalogo.json (se oye el pack elegido). Los textos van por idioma: lo que falte sale en español. «medallas»: la fracción de la puntuación máxima que hace falta para cada medalla. Cada ronda acertada vale «puntos_acierto» más una bonificación de hasta «bonificacion_rapidez» si se contesta en menos de «segundos_rapido».",
+ "medallas": {"bronce": 0.5, "plata": 0.75, "oro": 0.92},
+ "nombres_medalla": {
+  "bronce": {"es": "bronce", "en": "bronze"},
+  "plata": {"es": "plata", "en": "silver"},
+  "oro": {"es": "oro", "en": "gold"}
+ },
+ "puntos_acierto": 100,
+ "bonificacion_rapidez": 50,
+ "segundos_rapido": 2.0,
+ "segundos_lento": 8.0,
+ "retos": [
+  {"id": "direccion", "tipo": "direccion", "rondas": 10, "distancia_m": 30,
+   "nombre": {"es": "¿De dónde viene el disparo?", "en": "Where is the shot coming from?"},
+   "descripcion": {"es": "Suena un disparo desde una de ocho direcciones. Elige de dónde viene. Con auriculares se distingue delante de detrás.", "en": "A shot rings out from one of eight directions. Choose where it came from. With headphones you can tell front from back."},
+   "sonidos": ["disparo_fusil", "disparo_subfusil", "disparo_pistola", "disparo_ametralladora", "disparo_carabina"],
+   "opciones": [
+    {"id": 0, "es": "delante, a las 12", "en": "ahead, at 12 o'clock"},
+    {"id": 45, "es": "delante a la derecha, a la 1 y media", "en": "ahead and right, at half past 1"},
+    {"id": 90, "es": "a la derecha, a las 3", "en": "right, at 3 o'clock"},
+    {"id": 135, "es": "detrás a la derecha, a las 4 y media", "en": "behind and right, at half past 4"},
+    {"id": 180, "es": "detrás, a las 6", "en": "behind, at 6 o'clock"},
+    {"id": 225, "es": "detrás a la izquierda, a las 7 y media", "en": "behind and left, at half past 7"},
+    {"id": 270, "es": "a la izquierda, a las 9", "en": "left, at 9 o'clock"},
+    {"id": 315, "es": "delante a la izquierda, a las 10 y media", "en": "ahead and left, at half past 10"}
+   ]},
+  {"id": "arma", "tipo": "arma", "rondas": 10, "por_ronda": 4, "distancia_m": 12,
+   "nombre": {"es": "¿Qué arma es?", "en": "Which weapon is it?"},
+   "descripcion": {"es": "Suena un arma. Elige cuál es entre cuatro. Aprenderás a saber qué te dispara sin verlo.", "en": "A weapon fires. Pick which one it is out of four. You will learn to tell what is shooting at you without seeing it."},
+   "opciones": [
+    {"id": "fusil", "sonido": "disparo_fusil", "es": "fusil de cerrojo", "en": "bolt-action rifle"},
+    {"id": "semiauto", "sonido": "disparo_garand", "es": "fusil semiautomático", "en": "semi-automatic rifle"},
+    {"id": "subfusil", "sonido": "disparo_subfusil", "es": "subfusil", "en": "submachine gun"},
+    {"id": "ametralladora", "sonido": "disparo_ametralladora", "es": "ametralladora ligera", "en": "light machine gun"},
+    {"id": "pesada", "sonido": "disparo_ametralladora_pesada", "es": "ametralladora pesada", "en": "heavy machine gun"},
+    {"id": "pistola", "sonido": "disparo_pistola", "es": "pistola", "en": "pistol"},
+    {"id": "escopeta", "sonido": "disparo_escopeta", "es": "escopeta", "en": "shotgun"},
+    {"id": "precision", "sonido": "disparo_precision", "es": "fusil de francotirador", "en": "sniper rifle"},
+    {"id": "lanzacohetes", "sonido": "disparo_lanzacohetes", "es": "lanzacohetes o bazuca", "en": "rocket launcher or bazooka"},
+    {"id": "mortero", "sonido": "disparo_mortero", "es": "mortero", "en": "mortar"},
+    {"id": "silenciado", "sonido": "disparo_silenciado", "es": "arma con silenciador", "en": "silenced weapon"}
+   ]},
+  {"id": "distancia", "tipo": "distancia", "rondas": 10,
+   "nombre": {"es": "¿A qué distancia?", "en": "How far away?"},
+   "descripcion": {"es": "Suena un disparo delante de ti. Di si está cerca, a media distancia, lejos o muy lejos. Lo lejano suena más flojo, más apagado y con más eco.", "en": "A shot rings out ahead of you. Say whether it is close, medium range, far or very far. Distant sounds are quieter, duller and more echoing."},
+   "sonidos": ["disparo_fusil", "disparo_subfusil", "disparo_ametralladora"],
+   "opciones": [
+    {"id": "cerca", "metros": [5, 15], "es": "cerca, menos de 20 metros", "en": "close, under 20 metres"},
+    {"id": "media", "metros": [40, 70], "es": "a media distancia, unos 50 metros", "en": "medium range, about 50 metres"},
+    {"id": "lejos", "metros": [130, 200], "es": "lejos, más de 100 metros", "en": "far, over 100 metres"},
+    {"id": "muy_lejos", "metros": [350, 600], "sonido": "disparo_lejano", "es": "muy lejos, varios cientos de metros", "en": "very far, several hundred metres"}
+   ]},
+  {"id": "vehiculo", "tipo": "vehiculo", "rondas": 8, "por_ronda": 4, "desde_m": 140, "hasta_m": 20, "segundos": 4.5,
+   "nombre": {"es": "¿Qué vehículo se acerca?", "en": "Which vehicle is approaching?"},
+   "descripcion": {"es": "Un vehículo se acerca desde algún lado. Elige cuál es entre cuatro.", "en": "A vehicle approaches from somewhere. Pick which one it is out of four."},
+   "opciones": [
+    {"id": "jeep", "sonido": "motor_jeep", "es": "jeep o coche ligero", "en": "jeep or light car"},
+    {"id": "camion", "sonido": "motor_camion", "es": "camión", "en": "truck"},
+    {"id": "blindado", "sonido": "motor_blindado", "es": "transporte blindado", "en": "armoured carrier"},
+    {"id": "tanque", "sonido": "motor_tanque", "es": "tanque", "en": "tank"},
+    {"id": "caza", "sonido": "motor_caza", "es": "avión de caza", "en": "fighter plane"},
+    {"id": "bombardero", "sonido": "motor_bombardero", "es": "bombardero", "en": "bomber"},
+    {"id": "helicoptero", "sonido": "motor_helicoptero", "es": "helicóptero", "en": "helicopter"},
+    {"id": "lancha", "sonido": "motor_lancha", "es": "lancha", "en": "boat"}
+   ]}
+ ],
+ "campo_tiro": {
+  "sonido_blanco": "campo_blanco",
+  "sonido_acierto": "campo_acierto",
+  "sonido_fallo": "campo_fallo",
+  "sonido_disparo": "disparo_fusil",
+  "cada_s": 0.9,
+  "puntos_blanco": 100,
+  "niveles": [
+   {"id": "recluta", "blancos": 10, "margen_grados": 12, "distancia_m": [12, 30], "tiempo_max_s": 0, "movil": false,
+    "nombre": {"es": "Campo de tiro: recluta", "en": "Shooting range: recruit"},
+    "descripcion": {"es": "Diez blancos quietos que suenan desde su sitio. Gira con las flechas izquierda y derecha hasta tenerlo delante y dispara con Espacio o Intro. Sin límite de tiempo y con un margen amplio.", "en": "Ten still targets that sound from where they are. Turn with the left and right arrows until it is in front of you and fire with Space or Enter. No time limit and a wide margin."}},
+   {"id": "veterano", "blancos": 10, "margen_grados": 6, "distancia_m": [20, 50], "tiempo_max_s": 10, "movil": false,
+    "nombre": {"es": "Campo de tiro: veterano", "en": "Shooting range: veteran"},
+    "descripcion": {"es": "Diez blancos más lejanos, con menos margen. Cada blanco se va a los diez segundos.", "en": "Ten more distant targets with a narrower margin. Each target leaves after ten seconds."}},
+   {"id": "elite", "blancos": 12, "margen_grados": 4, "distancia_m": [25, 60], "tiempo_max_s": 8, "movil": true, "velocidad_grados_s": 9,
+    "nombre": {"es": "Campo de tiro: élite", "en": "Shooting range: elite"},
+    "descripcion": {"es": "Doce blancos que se mueven de lado, con poco margen y ocho segundos para cada uno.", "en": "Twelve targets that move sideways, with little margin and eight seconds each."}}
+  ]
+ }
+}

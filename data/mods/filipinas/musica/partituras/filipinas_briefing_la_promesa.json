@@ -1,0 +1,285 @@
+{
+ "circunstancia": "briefing",
+ "nombre": "filipinas_briefing_la_promesa",
+ "descripcion": "La promesa: una canción lenta en tres por cuatro al estilo del kundiman filipino, que empieza en mi menor y en su segunda mitad se abre al mayor.",
+ "tempo": 66,
+ "tonica": 40,
+ "modo": "EOLIO",
+ "compas": 3,
+ "pasos": [
+  [
+   "prog",
+   [
+    [
+     [
+      0,
+      "d"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      4,
+      "M"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      5,
+      "d"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      1,
+      "dim"
+     ],
+     [
+      4,
+      "M"
+     ]
+    ]
+   ]
+  ],
+  [
+   "prog",
+   [
+    [
+     [
+      0,
+      "d"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      6,
+      "d"
+     ],
+     [
+      2,
+      "d"
+     ],
+     [
+      5,
+      "d"
+     ],
+     [
+      3,
+      "m7"
+     ],
+     [
+      4,
+      "sus4"
+     ],
+     [
+      4,
+      "M"
+     ]
+    ]
+   ]
+  ],
+  [
+   "prog",
+   [
+    [
+     [
+      0,
+      "M"
+     ],
+     [
+      3,
+      "m"
+     ],
+     [
+      4,
+      "M"
+     ],
+     [
+      0,
+      "M"
+     ],
+     [
+      3,
+      "m"
+     ],
+     [
+      0,
+      "M"
+     ],
+     [
+      4,
+      "7"
+     ],
+     [
+      0,
+      "M"
+     ]
+    ]
+   ]
+  ],
+  [
+   "prog",
+   [
+    [
+     [
+      5,
+      "M"
+     ],
+     [
+      3,
+      "m"
+     ],
+     [
+      0,
+      "M"
+     ],
+     [
+      4,
+      "7"
+     ],
+     [
+      0,
+      "M"
+     ],
+     [
+      3,
+      "m"
+     ],
+     [
+      4,
+      "sus4"
+     ],
+     [
+      4,
+      "7"
+     ]
+    ]
+   ]
+  ],
+  [
+   "capa_ostinato",
+   [
+    0,
+    32,
+    "arpa"
+   ],
+   {
+    "lo": 52,
+    "figura": [
+     0,
+     1,
+     2
+    ],
+    "paso": 1,
+    "vel": [
+     0.35,
+     0.45
+    ]
+   }
+  ],
+  [
+   "capa_bajo",
+   [
+    0,
+    32
+   ],
+   {
+    "lo": 28,
+    "patron": "vals3",
+    "vel": 0.42,
+    "ataque": 0.05,
+    "rel": 0.4
+   }
+  ],
+  [
+   "capa_pad",
+   [
+    0,
+    16
+   ],
+   {
+    "lo": 52,
+    "hi": 64,
+    "n": 3,
+    "vel": 0.3,
+    "ataque": 1.0
+   }
+  ],
+  [
+   "capa_pad",
+   [
+    16,
+    32
+   ],
+   {
+    "lo": 52,
+    "hi": 67,
+    "n": 4,
+    "vel": [
+     0.35,
+     0.45
+    ],
+    "ataque": 0.8
+   }
+  ],
+  [
+   "capa_melodia",
+   [
+    0,
+    16,
+    "violines",
+    64,
+    79
+   ],
+   {
+    "vel": 0.45,
+    "estilo": "lento3",
+    "frase": 4
+   }
+  ],
+  [
+   "capa_melodia",
+   [
+    16,
+    32,
+    "maderas",
+    64,
+    79
+   ],
+   {
+    "vel": [
+     0.42,
+     0.52
+    ],
+    "estilo": "medio3",
+    "frase": 4
+   }
+  ],
+  [
+   "capa_melodia",
+   [
+    24,
+    32,
+    "chelos",
+    48,
+    62
+   ],
+   {
+    "vel": 0.32,
+    "estilo": "lento3",
+    "silencio": 0.25
+   }
+  ]
+ ],
+ "ajustes": {
+  "sonoridad": -21,
+  "hueco": -2.0
+ }
+}

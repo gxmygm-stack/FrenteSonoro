@@ -1,0 +1,56 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_arnhem",
+ "orden": 105,
+ "nombre": "Puente de Arnhem",
+ "descripcion": "Septiembre de 1944. Market Garden: los paracaidistas británicos aguantan en el extremo norte del puente sobre el Rin.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "ruinas",
+ "tamano": 1200,
+ "semilla": 5738,
+ "relieve": 0.2,
+ "num_banderas": 6,
+ "num_pueblos": 3,
+ "vegetacion": 0.4,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Zona de salto de Wolfheze",
+  "Oosterbeek",
+  "El hotel Hartenstein",
+  "La iglesia",
+  "Extremo norte del puente",
+  "Extremo sur del puente"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Reino Unido",
+   "nacion": "reino_unido"
+  },
+  "B": {
+   "nombre": "Alemania",
+   "nacion": "alemania",
+   "vehiculos": {
+    "tanque": "tiger_i"
+   }
+  }
+ },
+ "nombres_pueblos": [
+  "Arnhem",
+  "Oosterbeek"
+ ],
+ "aniversario": "1944-09-17",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Extremo norte del puente",
+   "nombre": "Las casas junto al puente",
+   "texto": "Un batallón británico aguantó aquí varios días esperando a un ejército que no llegó."
+  }
+ ]
+}

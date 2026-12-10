@@ -1,0 +1,414 @@
+{
+ "_info": "Vehículos nuevos: cada uno parte de su genérico de serie («base» y «modelo»).",
+ "res_citroen_traction": {
+  "nombre": "Citroën Traction Avant",
+  "categoria": "tierra",
+  "locomocion": "rueda",
+  "vida": 260,
+  "blindaje": 0,
+  "velocidad_max": 26,
+  "marcha_atras": 8,
+  "aceleracion": 6,
+  "giro": 70,
+  "radio": 2.2,
+  "alto": 1.8,
+  "reaparicion": 30,
+  "motor": "motor_traction_avant_res",
+  "pendiente_max": 30,
+  "asientos": [
+   {
+    "nombre": "conductor",
+    "armas": []
+   },
+   {
+    "nombre": "tirador de la ventanilla",
+    "armas": [
+     "res_bren_ventanilla"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "pasajero",
+    "armas": [],
+    "propias": true
+   },
+   {
+    "nombre": "pasajero trasero",
+    "armas": [],
+    "propias": true
+   }
+  ],
+  "descripcion": "El coche negro de tracción delantera: el de la policía de ocupación y el del maquis, que en el verano de 1944 pintaba «FFI» en las puertas.",
+  "base": "jeep",
+  "modelo": "jeep",
+  "nacion": "res_francia"
+ },
+ "res_bicicleta": {
+  "nombre": "Bicicleta",
+  "categoria": "tierra",
+  "locomocion": "rueda",
+  "vida": 40,
+  "blindaje": 0,
+  "velocidad_max": 7,
+  "marcha_atras": 1.5,
+  "aceleracion": 2.5,
+  "giro": 90,
+  "radio": 0.9,
+  "alto": 1.2,
+  "reaparicion": 20,
+  "motor": "motor_bicicleta_res",
+  "pendiente_max": 18,
+  "asientos": [
+   {
+    "nombre": "ciclista",
+    "armas": []
+   }
+  ],
+  "descripcion": "Silenciosa y discreta: la bicicleta del enlace, que lleva los mensajes escondidos en el tubo del manillar.",
+  "base": "jeep",
+  "modelo": "jeep",
+  "nacion": "res_francia"
+ },
+ "res_nido_maquis": {
+  "nombre": "Puesto de Bren del maquis",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 200,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.2,
+  "alto": 1.4,
+  "reaparicion": 40,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "bren"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Un Bren entre piedras y troncos sobre un paso de montaña.",
+  "base": "ametralladora_fija",
+  "modelo": "ametralladora_fija",
+  "nacion": "res_francia"
+ },
+ "res_l3_capturada": {
+  "nombre": "Tanqueta L3/35 capturada",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 380,
+  "blindaje": 1,
+  "velocidad_max": 11,
+  "marcha_atras": 5,
+  "aceleracion": 2.5,
+  "giro": 50,
+  "radio": 2.0,
+  "alto": 1.3,
+  "reaparicion": 60,
+  "motor": "motor_tanque",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "conductor y ametrallador",
+    "armas": [
+     "breda_38_montada"
+    ],
+    "protegido": true
+   }
+  ],
+  "descripcion": "Una pequeña tanqueta italiana de dos tripulantes con ametralladoras, capturada por los partisanos.",
+  "base": "tanque",
+  "modelo": "tanque",
+  "nacion": "res_partisanos"
+ },
+ "res_nido_partisano": {
+  "nombre": "Nido de MG 34 partisano",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 250,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.2,
+  "alto": 1.4,
+  "reaparicion": 40,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "res_mg34_capturada"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Una MG 34 capturada entre las rocas de un desfiladero.",
+  "base": "ametralladora_fija",
+  "modelo": "ametralladora_fija",
+  "nacion": "res_partisanos"
+ },
+ "res_kubus": {
+  "nombre": "Autoblindado Kubuś",
+  "categoria": "tierra",
+  "locomocion": "rueda",
+  "vida": 480,
+  "blindaje": 1,
+  "velocidad_max": 9,
+  "marcha_atras": 6,
+  "aceleracion": 3.5,
+  "giro": 45,
+  "radio": 3.2,
+  "alto": 2.5,
+  "reaparicion": 45,
+  "motor": "motor_camion",
+  "pendiente_max": 34,
+  "punto_aparicion": true,
+  "asientos": [
+   {
+    "nombre": "conductor",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "mg34_montada"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 1",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 2",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 3",
+    "armas": [],
+    "protegido": true
+   }
+  ],
+  "descripcion": "Un camión Chevrolet blindado con chapa de caldera en un taller de Varsovia durante el levantamiento: lento, pesado y con una sola ametralladora.",
+  "base": "blindado",
+  "modelo": "blindado",
+  "nacion": "res_armia_krajowa"
+ },
+ "res_panther_pudel": {
+  "nombre": "Panther capturado «Pudel»",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 1100,
+  "blindaje": 2,
+  "velocidad_max": 12,
+  "marcha_atras": 5,
+  "aceleracion": 2.5,
+  "giro": 35,
+  "radio": 3.5,
+  "alto": 2.7,
+  "reaparicion": 60,
+  "motor": "motor_tanque_pesado",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_75_largo",
+     "mg34_montada"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "mg34_montada"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Uno de los dos Panther capturados por el batallón Zośka el 2 de agosto de 1944; con él liberaron el campo de Gęsiówka.",
+  "base": "tanque",
+  "modelo": "tanque",
+  "nacion": "res_armia_krajowa"
+ },
+ "res_barricada": {
+  "nombre": "Barricada con ametralladora",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 320,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.2,
+  "alto": 1.4,
+  "reaparicion": 40,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "res_mg34_capturada"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Adoquines, tranvías volcados y muebles: una barricada de la Ciudad Vieja con una ametralladora capturada.",
+  "base": "ametralladora_fija",
+  "modelo": "ametralladora_fija",
+  "nacion": "res_armia_krajowa"
+ },
+ "res_pesquero_shetland": {
+  "nombre": "Pesquero del «autobús de Shetland»",
+  "categoria": "agua",
+  "locomocion": "agua",
+  "vida": 320,
+  "blindaje": 0,
+  "velocidad_max": 8,
+  "marcha_atras": 4,
+  "aceleracion": 2.5,
+  "giro": 32,
+  "radio": 4,
+  "alto": 2.5,
+  "reaparicion": 40,
+  "motor": "motor_lancha",
+  "calado": 0.8,
+  "varar": false,
+  "punto_aparicion": true,
+  "asientos": [
+   {
+    "nombre": "patrón",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador de cubierta",
+    "armas": [
+     "bren_montada"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "pasajero escondido",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 1",
+    "armas": [],
+    "protegido": true
+   }
+  ],
+  "descripcion": "Un barco de pesca noruego de madera que cruzaba el mar del Norte en invierno con armas escondidas bajo las redes.",
+  "base": "lancha",
+  "modelo": "lancha",
+  "nacion": "res_noruega"
+ },
+ "res_bmw_r75": {
+  "nombre": "Motocicleta BMW R 75 con sidecar",
+  "categoria": "tierra",
+  "locomocion": "rueda",
+  "vida": 140,
+  "blindaje": 0,
+  "velocidad_max": 22,
+  "marcha_atras": 8,
+  "aceleracion": 6,
+  "giro": 70,
+  "radio": 1.4,
+  "alto": 1.3,
+  "reaparicion": 30,
+  "motor": "motor_moto_sidecar_res",
+  "pendiente_max": 30,
+  "asientos": [
+   {
+    "nombre": "conductor",
+    "armas": []
+   },
+   {
+    "nombre": "ametrallador del sidecar",
+    "armas": [
+     "mg34_montada"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "pasajero",
+    "armas": [],
+    "propias": true
+   }
+  ],
+  "descripcion": "La moto con sidecar de las patrullas, con una MG 34 en el sidecar.",
+  "base": "jeep",
+  "modelo": "jeep",
+  "nacion": "res_ocupacion"
+ },
+ "res_hotchkiss_h39": {
+  "nombre": "Hotchkiss H39 capturado",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 620,
+  "blindaje": 1,
+  "velocidad_max": 10,
+  "marcha_atras": 5,
+  "aceleracion": 2.5,
+  "giro": 35,
+  "radio": 2.6,
+  "alto": 2.1,
+  "reaparicion": 60,
+  "motor": "motor_tanque",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_37",
+     "mg34_montada"
+    ],
+    "torreta": true,
+    "protegido": true
+   }
+  ],
+  "descripcion": "Carro ligero francés capturado en 1940 y usado por unidades de ocupación contra la resistencia.",
+  "base": "tanque",
+  "modelo": "tanque",
+  "nacion": "res_ocupacion"
+ },
+ "res_tren_blindado": {
+  "nombre": "Tren blindado",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 800,
+  "blindaje": 2,
+  "velocidad_max": 0,
+  "radio": 3.0,
+  "alto": 3.2,
+  "reaparicion": 45,
+  "motor": "tren_mercancias_res",
+  "asientos": [
+   {
+    "nombre": "artillero",
+    "armas": [
+     "res_canon_tren_blindado"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "mg34_montada"
+    ],
+    "torreta": true,
+    "protegido": true
+   }
+  ],
+  "descripcion": "Un vagón blindado con un cañón y una ametralladora, y la locomotora resoplando detrás: patrullaba las vías contra los sabotajes.",
+  "base": "artilleria",
+  "modelo": "artilleria",
+  "nacion": "res_ocupacion"
+ }
+}

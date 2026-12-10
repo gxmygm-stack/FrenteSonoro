@@ -1,0 +1,132 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "ultima_trinchera_faro",
+ "orden": 313,
+ "nombre": "La isla del faro",
+ "descripcion": "El faro y el embarcadero de una isla pequeña y rocosa: el mar a un lado, las casas de los pescadores al otro y los límites del mapa cerrando el resto.",
+ "guerra": "segunda_guerra",
+ "historico": false,
+ "bioma": "puerto",
+ "paisaje": "",
+ "tamano": 500,
+ "semilla": 3104,
+ "relieve": 0.5,
+ "num_banderas": 3,
+ "num_pueblos": 1,
+ "vegetacion": 0.2,
+ "aviacion": false,
+ "armada": false,
+ "blindados": false,
+ "nombres_banderas": [
+  "El embarcadero",
+  "La casa del farero",
+  "El faro"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Reino Unido",
+   "nacion": "reino_unido"
+  },
+  "B": {
+   "nombre": "Alemania",
+   "nacion": "alemania"
+  }
+ },
+ "nombres_pueblos": [
+  "Punta Farola"
+ ],
+ "vehiculos": [
+  {
+   "tipo": "lancha",
+   "equipo": "A",
+   "pos": [
+    157.6,
+    78.3,
+    0.0
+   ],
+   "rumbo": 0.0
+  },
+  {
+   "tipo": "lancha",
+   "equipo": "B",
+   "pos": [
+    150.0,
+    460.0,
+    0.0
+   ],
+   "rumbo": 180.0
+  },
+  {
+   "tipo": "ametralladora_fija",
+   "equipo": "bandera",
+   "pos": [
+    355.9,
+    176.6,
+    5.1
+   ],
+   "rumbo": 0.0
+  },
+  {
+   "tipo": "ametralladora_fija",
+   "equipo": "bandera",
+   "pos": [
+    225.8,
+    263.8,
+    14.9
+   ],
+   "rumbo": 0.0
+  },
+  {
+   "tipo": "ametralladora_fija",
+   "equipo": "bandera",
+   "pos": [
+    402.9,
+    342.4,
+    9.5
+   ],
+   "rumbo": 0.0
+  }
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "viento",
+  "estados": {
+   "viento": 3,
+   "niebla": 2,
+   "lluvia": 2,
+   "tormenta": 1
+  }
+ },
+ "zonas": [
+  {
+   "nombre": "El embarcadero",
+   "descripcion": "Un muelle de madera donde rompen las olas. Si llega una lancha, llegará aquí."
+  },
+  {
+   "nombre": "La casa del farero",
+   "descripcion": "Una casa encalada pegada al faro. Las contraventanas golpean con el viento."
+  },
+  {
+   "nombre": "El faro",
+   "descripcion": "Una torre de piedra con una escalera de caracol de hierro. Arriba, la linterna puede hacer señales a los barcos."
+  },
+  {
+   "nombre": "Las rocas de la punta",
+   "x": 395,
+   "y": 255,
+   "radio": 30,
+   "ambiente": "costa",
+   "descripcion": "Rocas mojadas entre el embarcadero y el faro. El mar las barre y tapa cualquier paso."
+  }
+ ],
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "El faro",
+   "nombre": "El libro del farero",
+   "texto": "En la linterna hay un cuaderno con los barcos que pasaron cada noche. La última línea dice solo: «Esta noche, ninguno»."
+  }
+ ]
+}

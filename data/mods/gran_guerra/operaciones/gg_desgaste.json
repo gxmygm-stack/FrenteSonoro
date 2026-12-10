@@ -1,0 +1,66 @@
+{
+ "id": "gg_desgaste",
+ "orden": 330,
+ "nombre": "Las batallas de desgaste",
+ "guerra": "primera_guerra",
+ "descripcion": "1916 y 1917 en el frente occidental: el Somme, Verdún, Passchendaele y Cambrai. Cuatro días para romper un frente que no se mueve.",
+ "narracion": "Frente occidental, verano de 1916. Desde el mar del Norte hasta Suiza, dos líneas de trincheras separadas por la tierra de nadie. Los aliados van a intentar romperla.",
+ "tickets": 160,
+ "batallones": 3,
+ "clima_dinamico": true,
+ "fases": [
+  {
+   "mapa": "gran_guerra_somme",
+   "nombre": "El primer día del Somme",
+   "narracion": "1 de julio de 1916, siete y media de la mañana. Una semana de bombardeo no ha cortado las alambradas. Suenan los silbatos.",
+   "hora": "dia",
+   "clima": "despejado"
+  },
+  {
+   "mapa": "gran_guerra_verdun",
+   "nombre": "Verdún: la niebla de Douaumont",
+   "narracion": "24 de octubre de 1916. Tras ocho meses de infierno, los franceses salen entre la niebla a recuperar el fuerte de Douaumont.",
+   "hora": "dia",
+   "clima": "niebla"
+  },
+  {
+   "mapa": "gran_guerra_passchendaele",
+   "nombre": "Passchendaele: el barro",
+   "narracion": "Octubre de 1917. Lleva semanas lloviendo sobre Flandes. El Cuerpo canadiense tiene que llegar a las ruinas de la iglesia de Passchendaele.",
+   "hora": "dia",
+   "clima": "aguacero"
+  },
+  {
+   "mapa": "gran_guerra_cambrai",
+   "nombre": "Cambrai: los carros",
+   "narracion": "20 de noviembre de 1917, al alba. Sin bombardeo previo, cientos de carros avanzan entre la niebla hacia la línea Hindenburg.",
+   "hora": "dia",
+   "clima": "niebla"
+  }
+ ],
+ "refuerzos": {
+  "A": {
+   "tipo": "artilleria_pesada",
+   "nombre": "Una compañía de carros Mark IV de reserva",
+   "sonido": "motor_tanque_1917_gg",
+   "alfombra": false,
+   "arma": "gg_canon_6_libras_corto",
+   "impactos": 8,
+   "duracion_s": 40
+  },
+  "B": {
+   "tipo": "bombarderos",
+   "nombre": "Bombarderos Gotha sobre las trincheras",
+   "sonido": "motor_biplano_lineal_gg",
+   "alfombra": true,
+   "arma": "gg_bombas_aviacion",
+   "impactos": 10
+  }
+ },
+ "final_A": "El frente se ha movido unos kilómetros, a un precio terrible. Al año siguiente llegará el final.",
+ "final_B": "La línea alemana aguanta. La guerra de desgaste sigue un año más.",
+ "bandos": {
+  "A": "Aliados",
+  "B": "Imperio alemán"
+ }
+}

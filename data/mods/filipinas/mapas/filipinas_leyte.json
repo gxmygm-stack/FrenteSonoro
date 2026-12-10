@@ -1,0 +1,92 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "filipinas_leyte",
+ "orden": 312,
+ "nombre": "Golfo de Leyte: la playa Roja",
+ "descripcion": "20 de octubre de 1944. Tras un bombardeo naval enorme, la 24.ª División desembarca en la playa Roja, junto a Palo, entre cocoteros y arrozales inundados.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "costa",
+ "paisaje": "tropical",
+ "tamano": 1300,
+ "semilla": 19441,
+ "relieve": 0.4,
+ "num_banderas": 6,
+ "num_pueblos": 2,
+ "vegetacion": 0.75,
+ "aviacion": true,
+ "armada": true,
+ "blindados": true,
+ "nombres_banderas": [
+  "Playa Roja",
+  "Palo",
+  "Colina 522",
+  "Río Palo",
+  "Carretera de Tacloban",
+  "Tacloban"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Estados Unidos",
+   "nacion": "eeuu"
+  },
+  "B": {
+   "nombre": "Japón",
+   "nacion": "japon"
+  }
+ },
+ "nombres_pueblos": [
+  "Palo",
+  "Tacloban"
+ ],
+ "aniversario": "1944-10-20",
+ "tipos_obra": [
+  "fil_pozo_tirador",
+  "alambrada",
+  "fil_empalizada_bambu",
+  "nido",
+  "sacos"
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "lluvia",
+  "estados": {
+   "lluvia": 3,
+   "monzon": 2,
+   "tormenta": 1,
+   "despejado": 1
+  }
+ },
+ "zonas": [
+  {
+   "nombre": "Playa Roja",
+   "descripcion": "La playa del desembarco del 20 de octubre: arena, palmeras y las lanchas varadas en la orilla."
+  },
+  {
+   "nombre": "Colina 522",
+   "descripcion": "Una colina que domina Palo y la carretera. Los japoneses la habían llenado de trincheras y la defendieron el primer día."
+  },
+  {
+   "nombre": "Tacloban",
+   "descripcion": "La capital de Leyte, con su aeródromo. Fue la primera capital provincial liberada de Filipinas."
+  },
+  {
+   "nombre": "Los arrozales de Palo",
+   "x": 751,
+   "y": 610,
+   "radio": 45,
+   "ambiente": "campo",
+   "descripcion": "Arrozales inundados entre la playa y las colinas. Con la lluvia, cada paso chapotea y se oye desde lejos."
+  }
+ ],
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Playa Roja",
+   "nombre": "He vuelto",
+   "texto": "Por esta playa vadeó el general MacArthur hasta la orilla el 20 de octubre de 1944 y dijo por radio: «Pueblo de Filipinas, he vuelto»."
+  }
+ ]
+}

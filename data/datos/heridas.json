@@ -1,0 +1,12 @@
+{
+ "_info": "Heridas (1.4.0, juego/simulacion/heridas.py): hemorragia, vendaje, heridos graves y arrastre. Se desactivan en Opciones, Combate, «Heridas».",
+ "sangrado_por_daño": 0.03,
+ "sangrado_minimo_daño": 12,
+ "sangrado_maximo": 3.0,
+ "vendaje_s": 3.0,
+ "segundos_herido": 25.0,
+ "daño_maximo_para_incapacitar": 90,
+ "vida_al_curar": 30.0,
+ "distancia_arrastre": 1.1,
+ "distancia_agarrar": 2.2
+}

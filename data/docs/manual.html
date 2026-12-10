@@ -1,0 +1,1215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manual de Frente Sonoro 1.3.0</title>
+<style>body{font-family:Segoe UI,Arial,sans-serif;font-size:1.1em;line-height:1.5;max-width:50em;margin:1em auto;padding:0 1em}kbd{font-family:inherit;font-weight:bold}</style>
+</head>
+<body>
+<h1>Manual de Frente Sonoro 1.3.0</h1>
+<p>Frente Sonoro es un audiojuego bélico en tres dimensiones, ambientado en la Segunda Guerra Mundial y en la guerra de Vietnam, de batallas de armas combinadas: infantería, blindados, aviones, helicópteros y barcos en el mismo campo de batalla. Cada bando lucha con las armas y los vehículos reales de su ejército. Está hecho para jugarse entero sin ver la pantalla, con el teclado, un lector de pantalla o la voz de Windows, y auriculares.</p>
+<p>Este manual se navega por encabezados: con NVDA o JAWS, la tecla <kbd>H</kbd> salta al siguiente encabezado y el número <kbd>2</kbd> al siguiente apartado principal. La lista completa de teclas está en un documento aparte: <a href="teclas.html">Teclas de Frente Sonoro</a>.</p>
+
+<h2 id="indice">Contenido</h2>
+<ul>
+<li><a href="#primeros-pasos">Primeros pasos</a></li>
+<li><a href="#menus">Moverse por los menús</a></li>
+<li><a href="#menu-principal">El menú principal</a></li>
+<li><a href="#modos">Modos de juego</a></li>
+<li><a href="#historicas">Batallas históricas y paisajes</a></li>
+<li><a href="#ejercitos">Ejércitos reales y su arsenal</a></li>
+<li><a href="#aparicion">Aparecer, caer y volver a aparecer</a></li>
+<li><a href="#peloton">Tu pelotón: cambiar de soldado y formación</a></li>
+<li><a href="#a-pie">Moverse a pie</a></li>
+<li><a href="#clases">Las siete clases</a></li>
+<li><a href="#armas">Armas y equipo</a></li>
+<li><a href="#armas-nuevas">Armas pesadas, minas y trampas</a></li>
+<li><a href="#apoyo">Curar, reparar, munición y minas</a></li>
+<li><a href="#vehiculos">Vehículos y emplazamientos</a></li>
+<li><a href="#vietnam">Vietnam: helicópteros, napalm, túneles y ríos</a></li>
+<li><a href="#enemigo">Cómo piensa el enemigo</a></li>
+<li><a href="#sigilo">Sigilo, noche y tiempo</a></li>
+<li><a href="#francotirador">Francotiradores y campanarios</a></li>
+<li><a href="#supresion">Fuego de supresión</a></li>
+<li><a href="#sonido-mundo">Cómo suena el campo de batalla</a></li>
+<li><a href="#orientacion">Orientarse sin ver</a></li>
+<li><a href="#orientacion-combate">Orientación y combate: ayudas de la 1.4.0</a></li>
+<li><a href="#punteria">Apuntar: la ayuda de puntería</a></li>
+<li><a href="#vuelo">Ayudas de vuelo</a></li>
+<li><a href="#radio">Radio, órdenes y chat</a></li>
+<li><a href="#mando-logistica">Comandante, logística, destrucción y clima</a></li>
+<li><a href="#operaciones">Operaciones, campeón, secretos y aniversarios</a></li>
+<li><a href="#voz">Lo que dice el juego y las voces</a></li>
+<li><a href="#tutoriales">Entrenamiento y tutoriales</a></li>
+<li><a href="#aprender">Aprender jugando: asistente, campo de tiro, retos, glosario y pistas</a></li>
+<li><a href="#perfiles">Perfiles de jugador</a></li>
+<li><a href="#opciones">Opciones</a></li>
+<li><a href="#laboratorio">Laboratorio de sonido 3D y aprender los sonidos</a></li>
+<li><a href="#perfil">Tu perfil</a></li>
+<li><a href="#generadores">Generadores de mapas y misiones</a></li>
+<li><a href="#multijugador">Multijugador</a></li>
+<li><a href="#actualizaciones">Actualizaciones</a></li>
+<li><a href="#mando">Jugar con mando</a></li>
+<li><a href="#mods">Mods</a></li>
+<li><a href="#personalizar">Packs de sonidos, música, voces y editor</a></li>
+<li><a href="#problemas">Solución de problemas</a></li>
+<li><a href="#archivos">Dónde guarda el juego cada cosa</a></li>
+<li><a href="#creditos">Créditos y contacto</a></li>
+</ul>
+
+<h2 id="primeros-pasos">Primeros pasos</h2>
+<h3>Qué necesitas</h3>
+<ul>
+<li>Windows 10 u 11 de 64 bits. No hace falta instalar Python: el juego compilado lo lleva dentro.</li>
+<li>Auriculares. El sonido es binaural (HRTF): con auriculares se distingue delante y detrás, arriba y abajo. Con altavoces se juega, pero se pierde parte de esa información; en ese caso desactiva «HRTF binaural» en Opciones, Sonido y música.</li>
+<li>Un lector de pantalla (NVDA, JAWS, Narrador u otro). Si no hay ninguno funcionando, el juego habla con la voz de Windows (SAPI).</li>
+<li>Opcional: un mando de Xbox, PlayStation, Nintendo o compatible. Todo se puede hacer también con el teclado.</li>
+</ul>
+<h3>Instalar</h3>
+<ol>
+<li>Descarga el archivo FrenteSonoro-1.3.0.zip de la página de versiones del proyecto en GitHub: <a href="https://github.com/hxebolax/FrenteSonoro/releases">https://github.com/hxebolax/FrenteSonoro/releases</a>.</li>
+<li>Descomprímelo donde quieras, por ejemplo en Documentos. Sale una carpeta llamada FrenteSonoro.</li>
+<li>Entra en la carpeta y ejecuta FrenteSonoro.exe.</li>
+</ol>
+<p>El juego es portable: no instala nada en Windows ni escribe en el registro. Todo lo tuyo (opciones, perfil, teclas, mapas y misiones que crees, registros) se guarda en la carpeta data, dentro de la carpeta del juego. Para llevártelo a otro ordenador, copia la carpeta entera.</p>
+<h3>La primera vez</h3>
+<p>Al abrirlo por primera vez se abre el asistente de configuración (ver <a href="#aprender">Aprender jugando</a>): idioma, perfil de jugador, sonido y auriculares, voz, nivel de ayudas y teclado o mando, paso a paso. En cada opción, <kbd>F1</kbd> dice para qué sirve. Si no sabes qué perfil elegir, elige «Primera vez». Después te recomendamos este orden:</p>
+<ol>
+<li>Aprender y ayuda, Laboratorio de sonido 3D: comprueba con tus auriculares que distingues las direcciones.</li>
+<li>Jugar, Entrenamiento y tutoriales: empieza por «Moverse y orientarse» y sigue en orden.</li>
+<li>Partida rápida en el Campo de Instrucción, con pocos soldados y bots fáciles.</li>
+</ol>
+<p>La ventana del juego muestra en letra grande el último mensaje, para quien ve poco. El juego necesita tener el foco del teclado: si cambias a otra ventana con <kbd>Alt</kbd> + <kbd>Tab</kbd>, vuelve a la del juego para seguir jugando.</p>
+
+<h2 id="menus">Moverse por los menús</h2>
+<p>Todos los menús funcionan igual. Al abrirse dicen su título y la opción en la que estás con su posición, por ejemplo «Jugar, 1 de 7». Si prefieres no oír la posición, desactiva «Decir la posición en los menús» en Opciones, General.</p>
+<ul>
+<li><kbd>Flecha arriba</kbd> y <kbd>Flecha abajo</kbd> recorren las opciones; <kbd>Inicio</kbd> y <kbd>Fin</kbd> van a la primera y a la última; <kbd>Re Pág</kbd> y <kbd>Av Pág</kbd> saltan de diez en diez.</li>
+<li><kbd>Intro</kbd> o <kbd>Espacio</kbd> eligen la opción o marcan y desmarcan una casilla.</li>
+<li>Los ajustes dicen su valor («Dificultad de los bots: normal») y se cambian con <kbd>Flecha izquierda</kbd> y <kbd>Flecha derecha</kbd>.</li>
+<li>Pulsar una letra salta a la siguiente opción que empieza por ella.</li>
+<li><kbd>F1</kbd> explica la opción en la que estás. <kbd>F2</kbd> repite el último mensaje.</li>
+<li><kbd>Escape</kbd> vuelve atrás. Todos los menús terminan además con la opción «Volver», que hace lo mismo, salvo el principal, las preguntas de sí o no y los que ya tienen su salida propia: la pausa (Continuar y Abandonar la partida), la aparición, los resultados (Volver al menú principal) y el aviso de actualización (Más tarde).</li>
+<li>Si activas «Menús cíclicos» en Opciones, General, al pasar de la última opción a la primera, o al revés, el menú da la vuelta; suena el aviso de borde para que sepas que has dado la vuelta.</li>
+<li>También se manejan con mando: ver <a href="#mando">Jugar con mando</a>.</li>
+</ul>
+<p>Los textos largos (marcador, briefing, ayuda de teclas, descripción de un mapa) se leen línea a línea con las flechas, y se cierran con <kbd>Intro</kbd> o <kbd>Escape</kbd>. Al escribir un texto, el juego dice cada letra; <kbd>Retroceso</kbd> borra, <kbd>Intro</kbd> acepta y <kbd>Escape</kbd> cancela. Todo esto está detallado en <a href="teclas.html#menus">la lista de teclas</a>.</p>
+
+<h2 id="menu-principal">El menú principal</h2>
+<p>El menú principal tiene ocho opciones; las tres primeras abren un grupo:</p>
+<ul>
+<li><strong>Jugar</strong>:
+<ul>
+<li>Campañas: historias de la Segunda Guerra Mundial y de Vietnam, de los dos bandos, más tres historias originales, con narración y personajes. Se agrupan por guerra.</li>
+<li>Batallas históricas: las 43 batallas reales, con sus lugares y sus ejércitos.</li>
+<li>Partida rápida: una batalla contra bots en el mapa, el modo, la guerra y los ejércitos que elijas.</li>
+<li>Misiones: misiones sueltas de serie y las que hayas creado tú.</li>
+<li>Entrenamiento y tutoriales: prácticas guiadas paso a paso y entrenamiento libre sin enemigos.</li>
+<li>Multijugador: unirte a un servidor o crear una partida en tu red.</li>
+</ul></li>
+<li><strong>Crear</strong>:
+<ul>
+<li>Generador de misiones: crea misiones nuevas en cualquier mapa a partir de una plantilla.</li>
+<li>Generador de mapas: crea mapas nuevos eligiendo bioma, paisaje, los ejércitos de los dos bandos, helipuertos, tamaño, relieve, banderas, pueblos, vegetación, aviación, blindados y armada.</li>
+<li>Abrir el editor de contenidos: abre el editor en otra ventana (FrenteSonoroEditor.exe); el juego sigue abierto.</li>
+</ul></li>
+<li><strong>Aprender y ayuda</strong>:
+<ul>
+<li>Aprender los sonidos: todos los sonidos del juego, por grupos, con lo que significan.</li>
+<li>Arsenal: armas y vehículos de cada ejército, con sus datos y su sonido (ver <a href="#ejercitos">Ejércitos reales y su arsenal</a>).</li>
+<li>Laboratorio de sonido 3D: comprueba que distingues las direcciones del sonido.</li>
+<li>Manual y ayuda: abre este manual y las demás guías en el navegador (también la <a href="mods.html">guía de los mods</a>), dice la lista de teclas y abre la carpeta del registro de errores.</li>
+</ul></li>
+<li><strong>Opciones</strong>: perfil de jugador, idioma, voz, menús, sonido y música, ayudas, avisos, el enemigo, controles, pantalla, mando, teclas y actualizaciones.</li>
+<li><strong>Mods</strong>: los mods instalados; desde aquí se activan, se desactivan y se lee qué trae cada uno (ver <a href="#mods">Mods</a>).</li>
+<li><strong>Tu perfil</strong>: tus partidas, victorias, bajas, capturas, campañas, medallas y tutoriales hechos.</li>
+<li><strong>Acerca de y actualizaciones</strong>: versión, autor, enlace para invitar a un café, página del proyecto, avisar de un fallo, Mastodon del autor, buscar actualizaciones y licencias.</li>
+<li><strong>Salir</strong>: pide confirmación.</li>
+</ul>
+
+<h2 id="modos">Modos de juego</h2>
+<p>En todos los modos hay dos bandos. En los mapas de serie son los Aliados y el Eje; en las batallas históricas, los ejércitos reales que lucharon allí (por ejemplo, Estados Unidos contra Alemania en Omaha, o el Viet Cong contra Australia en Long Tan). El primer bando es siempre el que ataca. En los mapas de desembarco (costa e islas), el primer bando llega desde el mar con un portaaviones y el segundo defiende la tierra.</p>
+<h3>Conquista</h3>
+<p>Es el modo principal. Cada equipo empieza con unos tickets (200 por defecto). Gana el equipo que deja al otro sin tickets.</p>
+<ul>
+<li>Cada baja cuesta un ticket a su equipo.</li>
+<li>Las banderas se capturan quedándose en su zona de captura, de 14 metros de radio. Un soldado solo tarda unos 14 segundos en tomar una bandera neutral; con más compañeros que enemigos en la zona va más deprisa (hasta tres de ventaja cuentan). Una bandera enemiga primero se neutraliza y luego se toma, así que cuesta el doble.</li>
+<li>En la zona de captura cuentan los soldados a pie y en vehículos de tierra; los aviones y los barcos, no.</li>
+<li>El equipo con menos banderas va perdiendo tickets poco a poco cuando el otro tiene al menos la mitad: un ticket cada 12 segundos por cada bandera de diferencia, hasta dos.</li>
+<li>Las banderas de tu equipo son puntos de aparición y tienen munición.</li>
+<li>El juego avisa cuando a un equipo le quedan 100, 50, 25 y 10 tickets.</li>
+<li>Si pones límite de tiempo, al acabarse gana quien tenga más tickets.</li>
+</ul>
+<h3>Combate por equipos</h3>
+<p>Sin banderas: cada baja resta un ticket a su equipo y gana el que aguante.</p>
+<h3>Entrenamiento libre</h3>
+<p>Sin enemigos ni tickets. Junto a la base hay dianas de práctica a 15, 30, 45, 60 y 120 metros; cuando derribas una, vuelve a levantarse a los pocos segundos. Puedes usar todos los vehículos del mapa. Se abre desde Entrenamiento y tutoriales, «Entrenamiento libre en cualquier mapa».</p>
+<h3>Misiones</h3>
+<p>Una misión es una lista de objetivos que hay que cumplir en orden: capturar o defender una bandera, destruir o proteger un depósito, abatir enemigos, llegar a un lugar, aguantar un tiempo o destruir vehículos. Al empezar se oye el briefing, y la <kbd>K</kbd> repite en todo momento el objetivo actual y dónde está. Si cumples todos, ganas; si pierdes lo que tenías que proteger o tu equipo se queda sin tickets, la misión fracasa.</p>
+<p>Además de las campañas, hay ocho misiones sueltas de serie (en Jugar, «Misiones»):</p>
+<ol>
+<li>Bautismo de fuego, en el Valle del Trigo.</li>
+<li>Tormenta de arena, en Arenas de Kasbah.</li>
+<li>Cabeza de playa, en Cabo Tormenta.</li>
+<li>Noche en el puerto, en Puerto Esperanza.</li>
+<li>El oasis, en Arenas de Kasbah (con el Eje).</li>
+<li>Resistir en el valle, en el Valle del Trigo (con el Eje).</li>
+<li>Islas de coral, en el Archipiélago del Coral.</li>
+<li>Último asalto, en Puerto Esperanza.</li>
+</ol>
+<p>En el menú de cada misión puedes jugarla, leer el briefing línea a línea y elegir tu clase al empezar. Las misiones cumplidas se marcan como «cumplida». Las tuyas se pueden borrar desde ese mismo menú.</p>
+<h3 id="campanas">Campañas</h3>
+<p>En Jugar, «Campañas», primero eliges la guerra: Segunda Guerra Mundial, Guerra de Vietnam o Historias originales (y las épocas que traigan los mods). Cada grupo dice cuántas campañas tiene. Dentro, cada campaña es la de un ejército: se dice su nombre, el bando y cuántas misiones llevas.</p>
+<p>Campañas de la Segunda Guerra Mundial, seis, de los dos bandos:</p>
+<ul>
+<li><strong>De Normandía al Rin</strong> (Estados Unidos, 12 misiones): dos hermanos, un paracaidista de la 101.ª y un ranger, de Sainte-Mère-Église y Omaha a Bastogne y Remagen.</li>
+<li><strong>La Gran Guerra Patria</strong> (Unión Soviética, 12 misiones): una sección de fusileros de la nieve de Moscú a las ruinas de Berlín.</li>
+<li><strong>Ratas del desierto, tigres de la selva</strong> (Reino Unido y Commonwealth, 10 misiones): de Tobruk y El Alamein a Kohima, Monte Cassino y Arnhem.</li>
+<li><strong>Mar de fuego</strong> (Cuerpo de Marines, 10 misiones): de Pearl Harbor a Guadalcanal, Tarawa, Saipán, Peleliu, Iwo Jima y Okinawa.</li>
+<li><strong>El largo invierno</strong> (Alemania, 10 misiones): un pelotón alemán del desierto de Libia a Moscú, Normandía y Berlín, contado sin ninguna gloria.</li>
+<li><strong>Flores de ceniza</strong> (Japón, 9 misiones): cinco muchachos de un pueblo de pescadores, de Nueva Guinea y Guadalcanal a la India y las islas del Pacífico.</li>
+</ul>
+<p>Campañas de la guerra de Vietnam, cuatro:</p>
+<ul>
+<li><strong>Cielos de cobre</strong> (Estados Unidos, 12 misiones): la caballería aérea y los marines, de Ia Drang a la colina 937.</li>
+<li><strong>El largo camino al sur</strong> (Vietnam del Norte, 11 misiones): un campesino del delta del río Rojo, de Dien Bien Phu en 1954 a Saigón en 1975.</li>
+<li><strong>Bajo la tierra</strong> (Viet Cong, 9 misiones): una célula guerrillera en los túneles de Cu Chi, Long Tan, el delta del Mekong y el Tet.</li>
+<li><strong>Los olvidados</strong> (Vietnam del Sur, 8 misiones): una compañía paracaidista de Vietnam del Sur, del Tet a la caída de Saigón.</li>
+</ul>
+<p>Son 103 misiones nuevas en lugares reales. Los personajes son ficticios, dentro de unidades y hechos reales, y las historias de todos los bandos se cuentan con respeto: el miedo, el compañerismo y el coste de la guerra, sin glorificar a nadie.</p>
+<p>En «Historias originales» siguen las tres campañas de la versión anterior, de siete misiones cada una:</p>
+<ul>
+<li><strong>Marea de Acero</strong>: del desembarco en Cabo Tormenta a la tormenta de hierro del Valle del Trigo, pasando por el campanario de Saint-Aubert, unos papeles robados y el rescate de prisioneros.</li>
+<li><strong>Arena y Sed</strong>: el desierto de Kasbah, del aterrizaje forzoso a un duelo de tiradores en las dunas.</li>
+<li><strong>Islas del Humo</strong>: el Archipiélago del Coral, entre la niebla, una estación de radio, un hospital y el volcán.</li>
+</ul>
+<p>Cada campaña dice cuántas misiones llevas cumplidas. Dentro puedes escuchar el prólogo (suena solo la primera vez), conocer a los personajes y elegir misión. Las misiones se juegan en orden: la siguiente se abre al cumplir la anterior, y las demás aparecen como bloqueadas. En cada misión puedes escuchar la introducción, leer el briefing y elegir tu clase al empezar (cada misión tiene una hora y un tiempo propios: muchas son de noche o con niebla). Al cumplirla se narra el final y, en la pantalla de resultados, puedes pasar a la «Siguiente misión de la campaña»; si fracasas, «Reintentar la misión». Al terminar la campaña se oye el epílogo.</p>
+<p>Las campañas tienen narración grabada en español y en inglés (en data\voces\idioma\narrador). Si falta una grabación, la lee la voz del juego. Tu progreso se guarda en tu perfil.</p>
+<p>Medallas que se ganan en las misiones de campaña y se anuncian en los resultados:</p>
+<ul>
+<li>Medalla al Valor: cumplir una misión de campaña.</li>
+<li>Medalla Fantasma: cumplir una misión de sigilo sin que salte la alarma.</li>
+<li>Cruz del Intocable: cumplir una misión sin caer ni una vez.</li>
+<li>Distintivo de Tirador: abatir a diez enemigos o más en una misión.</li>
+<li>Estrella de Campaña: terminar una campaña entera.</li>
+</ul>
+<h3>Partida rápida</h3>
+<p>Antes de empezar eliges:</p>
+<ul>
+<li>Mapa (al moverte, <kbd>F1</kbd> lee su descripción).</li>
+<li>Modo: Conquista o Combate por equipos.</li>
+<li>Guerra: «la del mapa», Segunda Guerra Mundial o Guerra de Vietnam (y las épocas de los mods). Cambia las armas, los vehículos, los sonidos y los gritos de los dos bandos. Al elegir una guerra se ponen dos ejércitos típicos de ella: Estados Unidos contra Alemania en la Segunda Guerra Mundial, y Estados Unidos contra Vietnam del Norte en Vietnam.</li>
+<li>Ejército del primer bando y Ejército del segundo bando: «el del mapa» o cualquiera de los ejércitos de esa guerra. Si no has elegido guerra, salen todos con su época entre paréntesis. <kbd>F1</kbd> describe el ejército.</li>
+<li>Tu bando: el primero o el segundo, con el nombre de su ejército. Puedes jugar con cualquiera de los dos.</li>
+<li>Tamaño del mapa: el de serie, una vez y media, el doble o el triple (hasta 4.000 metros de lado). El mapa se genera de nuevo con su semilla.</li>
+<li>Soldados por equipo, contándote a ti: de 2 a 64. Con 16 por equipo sois 32 combatientes; con más de 32 por equipo hace falta un ordenador potente.</li>
+<li>Tu pelotón: de 0 (vas solo) a 12 soldados contigo, que cumplen tus órdenes.</li>
+<li>Hora: día, atardecer o noche.</li>
+<li>Tiempo: despejado, niebla, lluvia, tormenta o viento.</li>
+<li>Vehículos: todos, sin aviones, sin tanques ni blindados, o ninguno (solo infantería).</li>
+<li>Tiempo para reaparecer: de 3 a 30 segundos (6 de fábrica).</li>
+<li>Dificultad de los bots: fácil (recluta), normal (regular), difícil (veterano), élite o personalizado. Son los niveles de la inteligencia del enemigo (ver <a href="#enemigo">Cómo piensa el enemigo</a>).</li>
+<li>Tickets: de 50 a 500.</li>
+<li>Límite de tiempo: sin límite, 10, 20 o 30 minutos.</li>
+</ul>
+<h3>Los mapas de serie</h3>
+<ul>
+<li><strong>Valle del Trigo</strong> (campo): campos de cultivo, dos pueblos y un río que parte el valle. Blindados, infantería y aviación.</li>
+<li><strong>Arenas de Kasbah</strong> (desierto): dunas y pedregales, un oasis y unas ruinas. Terreno de tanques y de cazas.</li>
+<li><strong>Cabo Tormenta</strong> (costa): desembarco en una costa fortificada. Los Aliados llegan desde el portaaviones en lanchas y aviones; el Eje defiende la playa, el faro y los búnkeres.</li>
+<li><strong>Puerto Esperanza</strong> (puerto): ciudad portuaria con muelles, almacenes y una bahía. Lucha casa por casa, en los muelles y en el agua.</li>
+<li><strong>Archipiélago del Coral</strong> (islas): islas separadas por el mar; solo se llega en barco o en avión.</li>
+<li><strong>Campo de Instrucción</strong> (campo): un valle pequeño para aprender, con una base con vehículos y aviones, un pueblo, tres banderas y dianas.</li>
+</ul>
+<p>Los mapas tienen relieve, ríos y costas, edificios de varias plantas con puertas y escaleras, superficies distintas (hierba, tierra, arena, roca, camino, calle empedrada, agua, madera, cubierta metálica, hormigón, nieve, barro, escombros y arena volcánica) que suenan distinto al pisarlas, pistas de aviación y zonas con su propio ambiente sonoro.</p>
+<h3>Final de la partida</h3>
+<p>Al terminar se dice si has ganado, perdido o empatado, el motivo y tu resumen: bajas, caídas, capturas y puntos. Desde ahí puedes ver el marcador, jugar otra vez (en las partidas rápidas) o volver al menú principal. El resultado se suma a tu perfil.</p>
+<p>Abandonar la partida, desde la pausa o desde el menú de aparición, pide confirmación y te lleva directamente al menú principal.</p>
+
+<h2 id="historicas">Batallas históricas y paisajes</h2>
+<p>En Jugar, «Batallas históricas», están las 43 batallas reales del juego. El menú es el mismo que el de la partida rápida, pero la primera opción, «Batalla», solo recorre los mapas históricos y dice su guerra. <kbd>F1</kbd> sobre la batalla lee su descripción: la fecha y lo que pasó. Las banderas llevan los nombres de los lugares reales, en orden, de la base del bando que ataca a la del que defiende, y los pueblos se llaman como los de verdad. Cada bando lucha con su ejército, aunque en el menú puedes cambiarlo.</p>
+<p>Las batallas históricas también se pueden elegir en la partida rápida, junto a los mapas de serie, y son los escenarios de las campañas nuevas.</p>
+<h3>Segunda Guerra Mundial, 30 batallas</h3>
+<ul>
+<li>Europa occidental: Playa de Omaha, Pointe du Hoc, Sainte-Mère-Église, Carentan, Caen, Puente de Arnhem, Bastogne, Bosque de Hürtgen, Puente de Remagen.</li>
+<li>Frente del Este: Las puertas de Moscú, Stalingrado, Prójorovka, Operación Bagration, Colinas de Seelow, Berlín.</li>
+<li>África e Italia: Tobruk, El Alamein, Paso de Kasserine, Sicilia, Monte Cassino, Anzio.</li>
+<li>Pacífico y Asia: Pearl Harbor, Guadalcanal, Tarawa, Saipán, Peleliu, Iwo Jima, Okinawa, Kohima, Sendero de Kokoda.</li>
+</ul>
+<h3>Guerra de Vietnam, 13 batallas</h3>
+<ul>
+<li>Dien Bien Phu (1954), Valle de Ia Drang, Hue, Saigón en el Tet de 1968, Colina Hamburguesa, Khe Sanh, Túneles de Cu Chi, Long Tan, Dak To, El sendero Ho Chi Minh, Delta del Mekong, An Loc y Saigón en abril de 1975.</li>
+</ul>
+<p>Los mods pueden añadir más batallas: salen en esta misma lista.</p>
+<h3>Los paisajes</h3>
+<p>Además de su forma (campo, desierto, costa, islas o puerto), cada mapa puede tener un paisaje que cambia la vegetación, el suelo que pisas, el ambiente que oyes y el eco del lugar:</p>
+<ul>
+<li><strong>Nieve</strong>: bosques de abetos y suelo nevado que cruje al pisarlo. Por ejemplo, Bastogne o Moscú.</li>
+<li><strong>Ruinas</strong>: una ciudad bombardeada, con muchos más edificios, calles de escombros, cascotes y cráteres. Eco largo entre las paredes. Por ejemplo, Stalingrado, Berlín o Hue.</li>
+<li><strong>Selva</strong>: vegetación muy espesa de árboles, palmeras y bambú, y suelo de barro. Por ejemplo, Guadalcanal, Ia Drang o Cu Chi.</li>
+<li><strong>Volcán</strong>: un gran monte volcánico junto a la orilla, rocas y arena volcánica. Por ejemplo, Iwo Jima.</li>
+<li><strong>Bocage</strong>: campos cerrados por setos altos, como en Normandía. Por ejemplo, Carentan u Omaha.</li>
+<li><strong>Estepa</strong>: casi llano y con muy pocos árboles: se ve y se dispara de lejos. Por ejemplo, Prójorovka.</li>
+<li><strong>Montaña</strong>: relieve mucho más alto, rocas y bosque en las laderas, y eco de valle. Por ejemplo, Monte Cassino, Khe Sanh o Dien Bien Phu.</li>
+<li><strong>Trópico</strong>: palmerales. Por ejemplo, Tarawa u Okinawa.</li>
+</ul>
+<p>Al entrar en una zona se dice su nombre, como siempre («el bosque nevado», «la selva», «el parque en ruinas»...). La tecla <kbd>L</kbd> dice el suelo que pisas. El eco del lugar solo se oye con el motor de sonido envolvente (OpenAL).</p>
+
+<h2 id="ejercitos">Ejércitos reales y su arsenal</h2>
+<p>Cada bando lucha con un ejército real y su arsenal de la época: unas 180 armas y 140 vehículos históricos, cada uno con su sonido. Las clases son las mismas para todos, pero cada ejército pone sus armas en cada hueco: el fusil del soldado estadounidense de 1944 es el M1 Garand, el del alemán, el Kar98k, y el del soviético, el Mosin-Nagant. Si un ejército no tenía un arma o un vehículo, no lo tiene en el juego: por ejemplo, el Viet Cong no tiene tanques ni aviones.</p>
+<h3>Segunda Guerra Mundial</h3>
+<ul>
+<li><strong>Estados Unidos</strong>: M1 Garand, carabina M1, Thompson, BAR, escopeta de trinchera, bazuca, ametralladora Browning, mortero de 60 milímetros y lanzallamas. Sherman, Pershing, semioruga M3, Mustang y B-25.</li>
+<li><strong>Cuerpo de Marines</strong>: las mismas armas, con el caza Corsair, el bombardero Dauntless y el anfibio LVT para desembarcar.</li>
+<li><strong>Reino Unido y Commonwealth</strong>: Lee-Enfield, Sten, Bren, carabina silenciosa De Lisle, PIAT, ametralladora Vickers y lanzallamas. Cromwell, Churchill, Universal Carrier, Spitfire y Mosquito.</li>
+<li><strong>Unión Soviética</strong>: Mosin-Nagant, PPSh-41, DP-28, fusil antitanque PTRD, ametralladora Maxim. T-34, KV-1, los cohetes Katiusha, Yak-9 e Il-2.</li>
+<li><strong>Alemania</strong>: Kar98k, MP40, StG 44, MG42, Panzerschreck y Panzerfaust, granada de mango. Panzer IV, Tiger, semioruga, Bf 109 y el Stuka.</li>
+<li><strong>Japón</strong>: Arisaka, subfusil Tipo 100, ametralladoras Tipo 99 y Tipo 92, mortero ligero y lanzallamas. Chi-Ha, el caza Zero y el bombardero Val.</li>
+<li><strong>Italia</strong>: Carcano, Beretta MAB 38, Breda, fusil antitanque Solothurn. Carro M13/40, caza Macchi C.202 y bombardero SM.79. No tiene lanzallamas.</li>
+</ul>
+<h3>Guerra de Vietnam</h3>
+<ul>
+<li><strong>Estados Unidos</strong>: M16, M14, ametralladora M60, escopeta Ithaca, lanzagranadas M79, cohete M72, mina Claymore y lanzallamas. Helicópteros Huey y Cobra, reactor F-4 Phantom, avión de ataque Skyraider, transporte M113, carro Patton y patrullera fluvial PBR.</li>
+<li><strong>Vietnam del Sur</strong>: M16, carabina M2, Garand, BAR, Thompson y M79. Huey, carro M41, F-5 y barcas.</li>
+<li><strong>Australia y Nueva Zelanda</strong>: fusil L1A1, subfusil Owen, M60, M79 y Claymore. Carro Centurion, M113 y Huey.</li>
+<li><strong>Vietnam del Norte</strong>: AK-47, SKS, RPD, lanzacohetes RPG y lanzallamas. Carros T-55 y PT-76, MiG-21 y MiG-17, antiaéreo ZPU y sampanes. Aparece también por túneles.</li>
+<li><strong>Viet Cong</strong>: fusil Tipo 56, SKS, MAT-49, RPD, RPG-2, trampas de estacas y minas caseras. Sin carros ni aviones; aparece por túneles ocultos.</li>
+<li><strong>Unión Francesa</strong> (Indochina, 1954): MAS-36, MAT-49, fusil ametrallador FM 24/29, bazuca. Carro Chaffee, caza Bearcat y el Dakota.</li>
+</ul>
+<h3>El Arsenal</h3>
+<p>En Aprender y ayuda, «Arsenal: armas y vehículos de cada ejército», puedes conocerlos todos sin jugar:</p>
+<ol>
+<li>Elige la guerra.</li>
+<li>Elige el ejército. <kbd>F1</kbd> lo describe.</li>
+<li>Recorre la lista con las flechas: primero las armas (nombre, daño, balas del cargador y alcance) y después los vehículos (nombre, velocidad y blindaje). Al moverte, o con <kbd>F1</kbd>, se dice qué es cada uno.</li>
+<li><kbd>Intro</kbd> lo hace sonar: el disparo del arma, o el motor del vehículo durante cuatro segundos.</li>
+</ol>
+<p>Así aprendes de oído qué te dispara: el «ping» del Garand al vaciarse, la sierra de la MG42 o el «whop-whop» de un Huey.</p>
+
+<h2 id="aparicion">Aparecer, caer y volver a aparecer</h2>
+<p>Al empezar y cada vez que caes se abre el menú de aparición:</p>
+<ul>
+<li><strong>Aparecer en</strong>: con <kbd>Flecha izquierda</kbd> y <kbd>Flecha derecha</kbd> eliges la base de tu equipo (o el portaaviones), una bandera de tu equipo, un vehículo aliado que sea punto de aparición y tenga sitio (transporte blindado, lancha de desembarco, helicóptero de transporte o patrullera) o, si tu ejército los tiene, una entrada de túnel. Tras la primera caída se dice también hacia dónde y a qué distancia está cada punto.</li>
+<li><strong>Clase</strong>: con <kbd>Flecha izquierda</kbd> y <kbd>Flecha derecha</kbd>; <kbd>F1</kbd> describe la clase y dice las armas que lleva con tu ejército.</li>
+<li><strong>Arma principal</strong>: el arma de la ranura 1, a elegir entre las de la clase y de tu ejército (por ejemplo, el asalto estadounidense puede llevar el BAR, el Thompson, el M3, la carabina M1 o la escopeta). <kbd>F1</kbd> describe el arma.</li>
+<li><strong>Aparecer</strong>: entra en combate. Si todavía no puedes, dice cuántos segundos faltan. Entre una caída y la siguiente aparición hay de fábrica 6 segundos (en partida rápida se puede cambiar).</li>
+<li><strong>Tomar el control de un compañero</strong>: solo sale si te quedan compañeros vivos en tu pelotón. En vez de esperar, sigues luchando en el cuerpo de uno de ellos (ver <a href="#peloton">Tu pelotón</a>).</li>
+<li>También tiene Marcador, Estado de las banderas, Explorar el mapa y Abandonar la partida.</li>
+</ul>
+<p>Al aparecer se dice dónde estás y hacia qué punto cardinal miras. Si quieres cambiar de clase o de sitio sin esperar a caer, pulsa <kbd>F11</kbd> dos veces seguidas: abandonas el cuerpo y vuelves al menú de aparición (en conquista cuesta un ticket, como cualquier baja).</p>
+<p>Cuando cae un soldado deja su equipo en el suelo. Si te acercas y pulsas <kbd>E</kbd>, lo recoges y pasas a su clase con su equipo.</p>
+<p>Si un equipo se queda sin tickets ya no puede reaparecer. Si el portaaviones de un equipo queda destruido, ese equipo pierde la base como punto de aparición.</p>
+
+<h2 id="peloton">Tu pelotón: cambiar de soldado y formación</h2>
+<p>Llevas un pelotón de bots (en la partida rápida eliges de 0 a 12). Te siguen, cumplen tus órdenes (<kbd>U</kbd>) y avisan de los enemigos que ven.</p>
+<h3>Formación en cuña</h3>
+<p>Cuando te siguen, tus compañeros van en cuña detrás de ti: cada uno siempre en su mismo hueco, en dos alas abiertas hacia atrás, para no taparte la línea de tiro. En calma van a unos 4 a 8 metros; dentro de un edificio, más pegados, a 3 a 5; en combate se abren a 8 a 15 metros.</p>
+<h3>Cambiar de soldado</h3>
+<p>Puedes pasar al cuerpo de otro soldado vivo de tu pelotón, como en los juegos tácticos clásicos:</p>
+<ul>
+<li>Pulsa <kbd>Mayúsculas</kbd> + <kbd>U</kbd> para tomar el control del siguiente compañero. Con mando, manteniendo Vista, pulsa Y. Solo cuentan los compañeros vivos a menos de 300 metros.</li>
+<li>Pasas a su sitio, con su vida, su clase, sus armas y su postura, y el bot se queda con el cuerpo que dejas. Se dice «Ahora eres» con su nombre, su clase, su vida y su postura, y el compañero contesta por radio.</li>
+<li>Si vas en un vehículo o él va en uno, el cambio respeta los asientos.</li>
+<li>Hay que esperar unos 12 segundos entre un cambio y el siguiente.</li>
+<li>No se puede cambiar justo después de recibir un disparo ni hacia un compañero al que acaban de herir: se dice «Ahora no: estáis bajo fuego. Ponte a cubierto primero.»</li>
+<li>Si no queda nadie, se dice «No hay ningún compañero de tu pelotón al que puedas tomar».</li>
+</ul>
+<p>Al caer, no hace falta esperar a reaparecer: pulsa <kbd>Mayúsculas</kbd> + <kbd>U</kbd>, o elige «Tomar el control de un compañero» en el menú de aparición. Esa opción da la lista de tus compañeros vivos con su clase, su dirección y su distancia, para que elijas a cuál pasar.</p>
+<p>Solo funciona con tu pelotón de bots. En multijugador no se puede tomar el cuerpo de otra persona.</p>
+
+<h2 id="a-pie">Moverse a pie</h2>
+<ul>
+<li><kbd>W</kbd> y <kbd>S</kbd> avanzan y retroceden; <kbd>A</kbd> y <kbd>D</kbd> dan pasos laterales.</li>
+<li><kbd>Flecha izquierda</kbd> y <kbd>Flecha derecha</kbd> giran mientras las mantienes (a 120 grados por segundo de fábrica; se cambia en Opciones). Al soltarlas se dice el punto cardinal al que miras.</li>
+<li><kbd>Coma</kbd> y <kbd>Punto</kbd> giran 45 grados de golpe; <kbd>Guion</kbd> da media vuelta.</li>
+<li><kbd>Flecha arriba</kbd> y <kbd>Flecha abajo</kbd> suben y bajan la mira; al soltarlas se dicen los grados. <kbd>0</kbd> pone la mira horizontal.</li>
+<li><kbd>Mayúsculas izquierda</kbd> corre mientras la mantienes. Si activas «Correr por defecto», la misma tecla sirve para andar.</li>
+<li><kbd>X</kbd> agacha o levanta; <kbd>Z</kbd> te tumba o te levanta; <kbd>J</kbd> salta o te levanta.</li>
+</ul>
+<p>Velocidades aproximadas: andando 3,3 metros por segundo, corriendo 5,6, agachado 1,7, tumbado 0,8 y nadando 1,4. Agachado y tumbado apuntas mejor y te ven desde más cerca: de pie te pueden ver hasta a unos 260 metros, agachado a unos 170 y tumbado a unos 70, siempre que haya línea de visión.</p>
+<p>Los pasos suenan según el suelo. Si chocas, se dice qué te corta el paso: pared, obstáculo, vehículo, desnivel demasiado alto, pendiente demasiado fuerte o barandilla. Las caídas desde altura hacen daño. Si mantienes la tecla de avanzar más de dos segundos y medio sin moverte, el juego avisa: «No avanzas. Pulsa Q para saber qué tienes delante, o gira y prueba por otro lado.»</p>
+<h3>Edificios y escaleras</h3>
+<p>Al entrar en un edificio se dice su nombre y cuántas plantas tiene, y al salir, «Sales al exterior». Las puertas cercanas suenan con una señal desde donde están. Al llegar junto a la escalera suena otra señal y se dice «Escalera: Inicio para subir, Fin para bajar». <kbd>Inicio</kbd> sube una planta y <kbd>Fin</kbd> baja una; se dice la planta o «Tejado». Si no estás junto a la escalera, el juego te dice que uses el escáner (<kbd>Q</kbd>) para encontrarla.</p>
+<h3>Agua y límites del mapa</h3>
+<p>En el agua profunda se nada despacio y no se puede disparar. Si te acercas al borde del campo de batalla, se avisa: «Estás saliendo del campo de batalla. Da la vuelta.»</p>
+<h3>Paracaídas</h3>
+<p>Al saltar de un avión en vuelo (con <kbd>E</kbd>) caes en caída libre. Abre el paracaídas con <kbd>P</kbd> o con <kbd>J</kbd>. Si no lo abres, se abre solo cerca del suelo.</p>
+
+<h2 id="clases">Las siete clases</h2>
+<p>Las armas de cada clase están en las ranuras 1 a 5, en este orden. Aquí se dicen con su nombre genérico: cada ejército pone las suyas (ver <a href="#ejercitos">Ejércitos reales y su arsenal</a>). Los números del <kbd>1</kbd> al <kbd>5</kbd> cambian de ranura, <kbd>Mayúsculas</kbd> + <kbd>Q</kbd> pasa a la siguiente arma, y <kbd>F</kbd> saca directamente el equipo de tu clase (si ya lo llevas, pasa al siguiente: el médico alterna entre botiquín y caja de munición). <kbd>G</kbd> lanza una granada sin cambiar de arma.</p>
+<h3>Asalto</h3>
+<p>Fusil ametrallador para la media distancia, pistola y cuatro granadas. Es la clase más dura en el cuerpo a cuerpo.</p>
+<h3>Reconocimiento</h3>
+<p>Fusil de precisión para lejos, pistola, prismáticos y una granada. Con los prismáticos en la mano, <kbd>Espacio</kbd> marca a los enemigos que ves delante: todo tu equipo los detecta durante 20 segundos, y tú sumas un punto.</p>
+<h3>Médico</h3>
+<p>Subfusil, pistola, botiquín, caja de munición y dos granadas. Cura a los compañeros heridos y a sí mismo, y reparte munición.</p>
+<h3>Ingeniero</h3>
+<p>Fusil de cerrojo, llave de reparación, minas antitanque, cargas explosivas y una granada. En Vietnam, en lugar de minas antitanque, los ingenieros estadounidenses, sudvietnamitas y norvietnamitas llevan minas direccionales, y los del Viet Cong, trampas de estacas. Repara vehículos y emplazamientos (suma puntos con los de su equipo y los que no son de nadie) y siembra minas contra los blindados.</p>
+<h3>Antitanque</h3>
+<p>Lanzacohetes contra blindados, barcos y emplazamientos, pistola y dos granadas. Algunos ejércitos llevan fusiles antitanque en lugar de lanzacohetes: el PTRD soviético o el Solothurn italiano disparan una bala enorme de lejos que perfora blindajes ligeros y medios. Es un poco más lento que las demás clases.</p>
+<h3>Apoyo</h3>
+<p>Clase nueva: ametralladora de cinta (ranura 1), pistola (2), mortero ligero (3), dos granadas (4) y cuchillo (5). Es la clase del fuego de supresión: la ametralladora tiene una cinta de 100 balas y mucha reserva, pero solo es precisa agachado o tumbado; de pie, las balas se van por todas partes. El mortero lanza proyectiles en parábola por encima de muros y setos (ver <a href="#armas-nuevas">Armas pesadas, minas y trampas</a>). Es algo más lenta que las demás clases. En lugar de la ametralladora de cinta puede llevar el fusil ametrallador de su ejército.</p>
+<h3>Comando</h3>
+<p>Especialista en sigilo e infiltración: subfusil, pistola con silenciador, cuchillo, cargas explosivas y una granada. Es un poco más rápido que las demás clases. Ver <a href="#sigilo">Sigilo, noche y tiempo</a>.</p>
+<p>Todas las clases llevan cuchillo (<kbd>Mayúsculas</kbd> + <kbd>F</kbd>). El ingeniero lleva además cargas explosivas. En el menú de aparición se elige el arma principal entre las de cada clase, si su ejército las tiene: asalto (fusil ametrallador, subfusil, carabina, escopeta o lanzagranadas), reconocimiento (fusil de precisión o de cerrojo), médico (subfusil, carabina o fusil), ingeniero (fusil, carabina, subfusil, escopeta o lanzallamas), antitanque (el lanzacohetes o el fusil antitanque de su ejército), apoyo (ametralladora de cinta o fusil ametrallador) y comando (subfusil o carabina).</p>
+<p>Todas las clases tienen 100 puntos de vida.</p>
+
+<h2 id="armas">Armas y equipo</h2>
+<p>Cómo se dispara:</p>
+<ul>
+<li><kbd>Espacio</kbd> dispara. Las armas automáticas (subfusil, fusil ametrallador y ametralladoras) disparan mientras lo mantienes; las demás, una vez por pulsación.</li>
+<li><kbd>R</kbd> recarga. Al vaciar el cargador se recarga solo si queda reserva.</li>
+<li><kbd>H</kbd> dice tu vida, tu clase, el arma en la mano con su munición y las granadas que te quedan.</li>
+<li>La dispersión crece al moverte y al correr, y baja agachado (un tercio menos) y tumbado (más de la mitad menos). El daño de las balas baja con la distancia.</li>
+<li>Al acertar suena una confirmación, y otra distinta si abates al enemigo; se dice «Baja» con su nombre.</li>
+</ul>
+<h3>Armas de infantería</h3>
+<p>Los números de daño son puntos de vida (un soldado tiene 100). Cadencia es disparos por segundo.</p>
+<ul>
+<li><strong>Fusil de cerrojo</strong> (ingeniero): daño 55, alcance 260 metros, 0,9 disparos por segundo, cargador de 5 y 40 de reserva, recarga de 3,2 segundos. Muy preciso.</li>
+<li><strong>Subfusil</strong> (médico): daño 18, alcance 90 metros, automático a 10 disparos por segundo, cargador de 32 y 192 de reserva, recarga de 2,6 segundos.</li>
+<li><strong>Fusil ametrallador</strong> (asalto): daño 24, alcance 160 metros, automático a 7,5 disparos por segundo, cargador de 20 y 160 de reserva, recarga de 3 segundos.</li>
+<li><strong>Fusil de precisión</strong> (reconocimiento): daño 95, alcance 450 metros, 0,7 disparos por segundo, cargador de 5 y 30 de reserva, recarga de 3,6 segundos. El más preciso.</li>
+<li><strong>Pistola</strong>: daño 28, alcance 50 metros, 3,5 disparos por segundo, cargador de 8 y 40 de reserva, recarga de 1,8 segundos.</li>
+<li><strong>Granada</strong>: daño 120 en un radio de 8 metros, se lanza a unos 35 metros y explota a los 3,5 segundos. Si cae una cerca de ti, suena un aviso y se dice por qué lado: apártate.</li>
+<li><strong>Lanzacohetes antitanque</strong>: daño 110 a las personas en 4 metros y 320 contra vehículos, alcance 220 metros, un cohete cargado y 6 de reserva, recarga de 3,5 segundos. El cohete vuela a 85 metros por segundo y cae un poco: apunta algo por encima a mucha distancia.</li>
+<li><strong>Carabina ligera</strong>: daño 34, alcance 180 metros, 3 disparos por segundo, cargador de 15 y 90 de reserva, recarga de 2,4 segundos.</li>
+<li><strong>Pistola con silenciador</strong> (comando): daño 30, alcance 45 metros, cargador de 8 y 40 de reserva. Apenas se oye: unos 30 metros.</li>
+<li><strong>Cuchillo de combate</strong>: daño 55 de frente, a 2,2 metros; por la espalda o sin que te vean, elimina.</li>
+<li><strong>Carga explosiva</strong> (comando e ingeniero): daño 260 en 11 metros y 1.100 contra vehículos; estalla a los 10 segundos de colocarla, con pitidos mientras tanto. Lleva dos.</li>
+<li><strong>Mina antitanque</strong> (ingeniero): lleva cuatro. Se coloca delante de ti con <kbd>Espacio</kbd>. Explota cuando pasa por encima un vehículo enemigo, con 500 de daño al vehículo y 150 a las personas en 5 metros. Los vehículos de tu equipo con gente dentro no la hacen saltar. Cada soldado puede tener hasta seis minas puestas: al poner la séptima desaparece la más antigua.</li>
+</ul>
+<h3>Equipo de clase</h3>
+<ul>
+<li><strong>Botiquín</strong> (médico): mantén <kbd>Espacio</kbd> mirando a un compañero herido a menos de 3 metros; cura 18 puntos por segundo. Si no hay nadie herido delante y tú lo estás, te curas a ti.</li>
+<li><strong>Caja de munición</strong> (médico): mantén <kbd>Espacio</kbd> mirando a un compañero a pie a menos de 4 metros al que le falte munición; si no hay ninguno y a ti te falta, te la das a ti.</li>
+<li><strong>Llave de reparación</strong> (ingeniero): mantén <kbd>Espacio</kbd> junto a un vehículo o emplazamiento dañado (6 metros); repara 40 puntos por segundo y se dice el porcentaje.</li>
+<li><strong>Prismáticos</strong> (reconocimiento): marcan enemigos hasta a 600 metros en la dirección en la que miras.</li>
+</ul>
+<h3>Blindaje</h3>
+<p>Los vehículos tienen blindaje ligero (jeep, aviones), medio (transporte blindado, lancha, emplazamientos) o pesado (tanque, destructor, portaaviones). Las balas de infantería hacen muy poco a los blindados medios y nada a los pesados. Contra ellos sirven el lanzacohetes, las minas, las granadas (menos), los cañones, las bombas y la artillería.</p>
+<h3>Armas de los vehículos</h3>
+<ul>
+<li><strong>Cañón del tanque</strong>: daño 140 en 5 metros y 300 contra vehículos, alcance 600 metros, un disparo cada 4 segundos, 40 proyectiles de reserva.</li>
+<li><strong>Ametralladora pesada</strong> (jeep, blindado, tanque, lancha, destructor, bombardero y nidos): daño 26, alcance 220 metros, 9 disparos por segundo, cinta de 100 y 600 de reserva.</li>
+<li><strong>Ametralladoras de ala</strong> (caza y piloto del bombardero): daño 30, alcance 400 metros, 14 disparos por segundo, 300 y 900 de reserva.</li>
+<li><strong>Bomba ligera</strong> (caza): daño 200 en 14 metros y 450 contra vehículos; dos cargadas y seis de reserva. La bomba conserva la velocidad del avión: suéltala antes de llegar al blanco.</li>
+<li><strong>Bombas</strong> (puesto de bombardero del bombardero): daño 260 en 18 metros y 600 contra vehículos; ocho cargadas y dieciséis de reserva. Caen hacia abajo desde el avión.</li>
+<li><strong>Cañón naval</strong> (destructor): daño 180 en 12 metros, alcance 1.500 metros, dos cargados y 60 de reserva.</li>
+<li><strong>Cañón antiaéreo</strong> (destructor y emplazamiento antiaéreo): daño 60 en 10 metros, alcance 900 metros, 4 disparos por segundo, con espoleta de proximidad: estalla si pasa a menos de 14 metros de un avión.</li>
+<li><strong>Obús de artillería</strong> (pieza de artillería): daño 200 en 15 metros y 400 contra vehículos, tiro indirecto en parábola, de 60 a casi 2.000 metros según la elevación.</li>
+</ul>
+<p>Las bases y las banderas de tu equipo reponen munición poco a poco a quien está cerca (en la base, hasta 50 metros; en una bandera, hasta 18), y los vehículos aparcados en la base se reparan y se rearman despacio.</p>
+
+<h2 id="armas-nuevas">Armas pesadas, minas y trampas</h2>
+<p>Estas armas tienen una forma de usarse propia. Solo las tienen los ejércitos que las usaron de verdad.</p>
+<h3>Ametralladora de cinta</h3>
+<p>El arma principal del apoyo. Cinta de 100 balas, 9 disparos por segundo y 260 metros de alcance, con una recarga larga de 6 segundos. Solo es precisa agachado (<kbd>X</kbd>) o tumbado (<kbd>Z</kbd>): ponte en el suelo antes de disparar. Aunque no aciertes, las ráfagas cercanas obligan al enemigo a cubrirse (ver <a href="#supresion">Fuego de supresión</a>).</p>
+<h3>Mortero ligero</h3>
+<p>Ranura 3 del apoyo. No hace falta calcular la elevación: al disparar con <kbd>Espacio</kbd>, el mortero busca solo la distancia del enemigo más cercano que tengas delante, en un abanico estrecho, entre 40 y 320 metros (con un enemigo marcado por los prismáticos o por radio, el abanico es algo más ancho). Si no hay ninguno, dispara a 120 metros. Se dice «Mortero a» y los metros. El proyectil sube muy alto, cae con algo de dispersión por encima de muros, setos y trincheras y estalla con un radio de 9 metros. Lleva un proyectil cargado y 12 de reserva. Gira hacia el enemigo con la ayuda de puntería (<kbd>Tabulador</kbd> y <kbd>T</kbd>) y dispara.</p>
+<h3>Escopeta</h3>
+<p>Arma principal del asalto o del ingeniero en los ejércitos que la tienen (la escopeta de trinchera estadounidense de 1944 y la Ithaca de Vietnam). Cada disparo lanza nueve perdigones: devastadora a pocos metros y casi inútil a más de 38 metros.</p>
+<h3>Lanzallamas</h3>
+<p>Arma principal del ingeniero en los ejércitos que lo tienen. Mantén <kbd>Espacio</kbd> para lanzar un chorro de fuego a unos 25 metros delante de ti, en un cono que se abre de cerca. Quema a los enemigos aunque estén dentro de un búnker (el fuego entra por las troneras), pero no atraviesa muros macizos. Hace poco daño a los blindados. Tiene poco combustible: 80 golpes de fuego y una sola recarga.</p>
+<h3>Lanzagranadas</h3>
+<p>Arma principal del asalto en Vietnam (el M79 y sus copias). Lanza una granada de 40 milímetros en curva, con un «bloop» hueco; estalla al tocar algo, con un radio de 6 metros. A mucha distancia, sube algo la mira con <kbd>Flecha arriba</kbd>.</p>
+<h3>Fusil antitanque</h3>
+<p>Algunos ejércitos de la Segunda Guerra Mundial, como el soviético y el italiano, llevan en la clase antitanque un fusil de un tiro de gran calibre en lugar de un lanzacohetes: alcanza 350 o 400 metros, perfora blindajes ligeros y medios y apenas hace nada a los tanques pesados.</p>
+<h3>Mina direccional</h3>
+<p>La Claymore y sus copias, en la ranura de las minas del ingeniero en Vietnam. Se coloca con <kbd>Espacio</kbd> delante de ti, mirando hacia donde miras: ponte de cara al sendero por el que llegará el enemigo antes de ponerla. Salta sola cuando un enemigo entra a menos de 9 metros dentro de su abanico delantero, y barre ese abanico hasta 25 metros. Por detrás y por los lados no salta. Ojo: su abanico hiere a cualquiera que esté delante, también a los tuyos.</p>
+<h3>Trampas de estacas</h3>
+<p>Las del Viet Cong, en la ranura de las minas de su ingeniero. Se colocan con <kbd>Espacio</kbd> delante de ti. No hacen ruido ni explotan: hieren a quien las pisa. Si la pisas tú, se dice «¡Una trampa! Has pisado estacas.» Cuando juegas contra el Viet Cong, anda despacio por los senderos.</p>
+<h3>El «ping» del Garand</h3>
+<p>El fusil M1 Garand estadounidense dispara ocho balas sin cerrojo y, al vaciarse, expulsa el peine con un «ping» metálico. Lo oyes en el tuyo y en el de los enemigos cercanos: es la señal de que ese soldado está recargando.</p>
+
+<h2 id="apoyo">Curar, reparar, munición y minas</h2>
+<ul>
+<li>Si estás herido, pide un médico por radio (<kbd>Y</kbd>, «¡Necesito un médico!»). Al curarte se dice «Te curan» con tu vida.</li>
+<li>Si te falta munición, pídela por radio o vuelve a una bandera tuya o a la base.</li>
+<li>Si tu vehículo está dañado, pide reparación por radio; un ingeniero con la llave lo repara. Por debajo del 30 por ciento suena una alarma. Si se incendia, se avisa: sal con <kbd>E</kbd> o pide reparación.</li>
+<li>Los vehículos destruidos vuelven a aparecer en su sitio de salida al cabo de un tiempo: el jeep a los 30 segundos, el tanque a los 60, el bombardero a los 90 y el destructor a los 120, por ejemplo.</li>
+</ul>
+
+<h2 id="vehiculos">Vehículos y emplazamientos</h2>
+<h3>Lo común a todos</h3>
+<ul>
+<li><kbd>Mayúsculas</kbd> + <kbd>N</kbd> dice los vehículos cercanos, si son aliados, enemigos o sin dueño, cuántos asientos libres tienen y dónde están.</li>
+<li>Para llegar a uno, pulsa <kbd>B</kbd> y elige el vehículo en la lista de la baliza: la baliza lo sigue aunque se mueva.</li>
+<li><kbd>E</kbd> o <kbd>Intro</kbd> junto al vehículo te suben. Si el puesto de conductor está libre, entras ahí; si no, en el primer asiento libre. No puedes subir a un vehículo enemigo ocupado por enemigos.</li>
+<li>Al subir se dice el vehículo, el asiento, sus armas y, si el juego habla «normal» o «mucho», cómo se maneja.</li>
+<li><kbd>X</kbd> pasa al siguiente asiento libre. Cada asiento tiene sus armas, que se eligen con los números. En los asientos de pasajero del jeep usas tus propias armas.</li>
+<li><kbd>I</kbd> dice el estado: nombre y asiento, daños en porcentaje, velocidad, rumbo, munición del arma, asientos ocupados y, según el vehículo, altura, acelerador, morro y alabeo, profundidad del agua, hacia dónde apunta la torreta y el alcance de la artillería.</li>
+<li><kbd>E</kbd> te baja. Desde un avión en vuelo, <kbd>E</kbd> es saltar en paracaídas.</li>
+</ul>
+<h3>Vehículos de tierra</h3>
+<p>El conductor acelera con <kbd>W</kbd>, frena y da marcha atrás con <kbd>S</kbd>, y gira con <kbd>A</kbd> y <kbd>D</kbd> (en el jeep y el transporte, también con las flechas izquierda y derecha). Los vehículos de oruga giran incluso parados. No pueden meterse en agua profunda ni subir pendientes demasiado fuertes; se avisa. Al conducir hacia una pared u obstáculo suena el sensor de proximidad, más agudo y más seguido cuanto más cerca.</p>
+<ul>
+<li><strong>Jeep</strong>: rápido (hasta unos 86 kilómetros por hora) y frágil (300 de vida, blindaje ligero). Cuatro asientos: conductor, ametrallador con ametralladora pesada en torreta, pasajero y pasajero trasero.</li>
+<li><strong>Transporte blindado</strong>: hasta unos 54 kilómetros por hora, 650 de vida, blindaje medio. Cinco asientos protegidos: el conductor maneja una ametralladora pesada fija hacia delante y lleva cuatro pasajeros. Es un punto de aparición móvil para su equipo mientras tenga sitio.</li>
+<li><strong>Tanque</strong>: hasta unos 43 kilómetros por hora, 950 de vida, blindaje pesado. Dos asientos. El primero, comandante y artillero, conduce y además maneja la torreta con el cañón (ranura 1) y una ametralladora (ranura 2); las flechas mueven la torreta aparte del casco, más despacio que una persona. El segundo es un ametrallador en torreta, al descubierto.</li>
+</ul>
+<h3>Emplazamientos fijos</h3>
+<p>No se mueven: las flechas giran y elevan el arma y <kbd>Espacio</kbd> dispara.</p>
+<ul>
+<li><strong>Nido de ametralladora</strong>: ametralladora pesada.</li>
+<li><strong>Cañón antiaéreo</strong>: dispara contra aviones hasta casi en vertical.</li>
+<li><strong>Pieza de artillería</strong>: tiro indirecto. Las flechas arriba y abajo cambian la elevación entre 3 y 65 grados, y con ella el alcance; <kbd>I</kbd> dice el alcance aproximado. Para acertar a una bandera, mírala con la baliza o el explorador del mapa, apunta hacia ella y ajusta la elevación hasta que el alcance coincida con la distancia.</li>
+</ul>
+<h3>Aviones</h3>
+<p>Los aviones vuelan de verdad: la velocidad los sostiene, el alabeo los hace girar y por debajo de una velocidad mínima entran en pérdida.</p>
+<ul>
+<li><strong>Caza</strong>: un asiento de piloto con ametralladoras de ala (ranura 1) y bomba ligera (ranura 2). 260 de vida. Velocidad máxima unos 470 kilómetros por hora; mínima unos 137; despega a partir de unos 151. Techo de 900 metros.</li>
+<li><strong>Bombardero</strong>: 480 de vida, hasta unos 360 kilómetros por hora, mínima unos 144, despega a partir de unos 166. Tres asientos: piloto con ametralladoras de ala, bombardero con las bombas (caen hacia abajo) y artillero de cola con una ametralladora que mira hacia atrás.</li>
+</ul>
+<p>Mandos del piloto:</p>
+<ul>
+<li><kbd>W</kbd> y <kbd>S</kbd> suben y bajan el acelerador poco a poco. <kbd>I</kbd> dice el porcentaje.</li>
+<li><kbd>Flecha arriba</kbd> levanta el morro y <kbd>Flecha abajo</kbd> lo baja (al revés si activas «Invertir el cabeceo del avión»).</li>
+<li><kbd>Flecha izquierda</kbd> y <kbd>Flecha derecha</kbd> alabean: inclinan las alas y el avión gira hacia ese lado. Al soltarlas, las alas vuelven solas poco a poco.</li>
+<li><kbd>A</kbd> y <kbd>D</kbd> mueven el timón: giro suave sin inclinar. En tierra, por debajo de 90 kilómetros por hora, también sirven para rodar.</li>
+<li><kbd>Retroceso</kbd> activa o quita el asistente de vuelo (más abajo).</li>
+</ul>
+<p>Despegar: sube con <kbd>E</kbd>, mantén <kbd>W</kbd> para dar acelerador y sigue recto por la pista. Se va diciendo la velocidad cada 30 kilómetros por hora y, al llegar a la de despegue, «sube el morro». Entonces mantén <kbd>Flecha arriba</kbd>. Se dice «Despegue. Estás en el aire.» Si te sales de la pista o de la cubierta sin velocidad, se avisa: baja el morro y acelera.</p>
+<p>Aterrizar: elige tu pista con <kbd>B</kbd> para oír la guía de pista. Hay que tomar tierra en un sitio llano (pista, cubierta del portaaviones, camino, hierba, tierra o arena con poca pendiente, nunca en el agua), con las alas casi niveladas (menos de 22 grados de alabeo), el morro entre 12 grados abajo y 16 arriba, bajando despacio (menos de 7,5 metros por segundo) y con poca velocidad (menos de un 62 por ciento de la máxima: unos 290 kilómetros por hora el caza y 223 el bombardero). Si no, el avión se estrella. Al tomar tierra se dice «Aterrizaje correcto» y el lugar; frena con <kbd>S</kbd> con el acelerador a cero.</p>
+<p>Aterrizaje automático: si activas el asistente de vuelo (<kbd>Retroceso</kbd>) con la baliza apuntando a una pista, incluida la cubierta del portaaviones, el avión lo hace solo. Se dice «Aproximación automática» y el nombre de la pista; el asistente vuela a un punto de entrada unos 900 metros antes de la pista, se alinea, baja por una senda suave a velocidad de aproximación, toma tierra y frena hasta pararse. Al detenerse dice «Avión detenido» y se desactiva. Elige el sentido de aterrizaje que deja la aproximación dentro del mapa. En cualquier momento, <kbd>Retroceso</kbd> te devuelve los mandos.</p>
+<p>Si chocas con un edificio, un obstáculo, el suelo o el agua, el avión se destruye.</p>
+<h3>Barcos</h3>
+<p>Los barcos solo navegan por el agua con fondo suficiente para su calado. Se conducen como los vehículos de tierra: <kbd>W</kbd>, <kbd>S</kbd>, <kbd>A</kbd> y <kbd>D</kbd>. Cuando hay poco fondo delante suena la sonda, más aguda y seguida cuanto menos fondo queda. <kbd>I</kbd> dice la profundidad.</p>
+<ul>
+<li><strong>Lancha de desembarco</strong>: 380 de vida, blindaje medio, hasta unos 43 kilómetros por hora, calado de 0,8 metros. Seis asientos: piloto, ametrallador en torreta y cuatro pasajeros protegidos. Es punto de aparición. Puede varar en la playa: al llegar se dice «Lancha varada» y el lugar; pulsa <kbd>E</kbd> para desembarcar.</li>
+<li><strong>Destructor</strong>: 2.200 de vida, blindaje pesado, hasta unos 40 kilómetros por hora, calado de 4 metros: solo aguas profundas. Tres asientos en torreta: capitán con el cañón naval (y el timón), antiaéreo y ametrallador.</li>
+<li><strong>Portaaviones</strong>: la base naval de los Aliados en los mapas de costa e islas. No se mueve. Tiene 6.000 de vida y blindaje pesado; en su cubierta están los aviones y en ella se aparece. Tiene barandilla: no te caes andando. Si lo destruyen, su equipo pierde la base como punto de aparición.</li>
+</ul>
+
+<h3>Vehículos históricos</h3>
+<p>Los vehículos de arriba son los genéricos de los mapas de serie. Con un ejército real, cada uno se convierte en el de ese ejército: el tanque es un Sherman, un Panzer IV, un T-34 o un Chi-Ha; el caza, un Mustang, un Spitfire, un Bf 109 o un Zero. Algunos ejércitos tienen además tanques pesados (Pershing, Churchill, Tiger, KV-1) o vehículos propios, como los cohetes Katiusha. Se manejan igual que su genérico; cambian la vida, el blindaje, la velocidad, las armas y, sobre todo, el sonido del motor. El bombardero en picado alemán, el Stuka, suena con su sirena al picar. Los de Vietnam están en el apartado siguiente.</p>
+
+<h2 id="vietnam">Vietnam: helicópteros, napalm, túneles y ríos</h2>
+<p>En las batallas de Vietnam, o en cualquier mapa si eliges la guerra de Vietnam en la partida rápida, la guerra cambia: helicópteros, reactores, napalm, túneles, trampas y barcas en los ríos.</p>
+<h3>Helicópteros de transporte</h3>
+<p>El Huey y los de su clase llevan una escuadra: piloto, dos ametralladores en las puertas izquierda y derecha y cuatro pasajeros. Si algún ejército de la partida tiene helicópteros, cada base tiene un helipuerto con dos helicópteros de transporte y uno de ataque (en el portaaviones, uno en la cubierta).</p>
+<ul>
+<li>Se sube con <kbd>E</kbd>, como a cualquier vehículo. El helicóptero de transporte es además un punto de aparición: sale en el menú de aparición mientras tenga sitio, también en el aire.</li>
+<li>Despegar: en el suelo, mantén <kbd>Flecha arriba</kbd>.</li>
+<li><kbd>Flecha arriba</kbd> y <kbd>Flecha abajo</kbd> suben y bajan (al revés si activas «Invertir el cabeceo del avión»). Si las sueltas, el helicóptero se queda quieto en el aire a esa altura.</li>
+<li><kbd>W</kbd> avanza y <kbd>S</kbd> retrocede despacio. Al soltarlas, va frenando hasta quedarse quieto.</li>
+<li><kbd>A</kbd> y <kbd>D</kbd>, o <kbd>Flecha izquierda</kbd> y <kbd>Flecha derecha</kbd>, giran.</li>
+<li>Aterrizar: no hace falta pista. En cualquier claro llano, para casi del todo y baja despacio. Se posa si llegas al suelo bajando a menos de unos 5 metros por segundo, a menos de unos 40 kilómetros por hora y con poca pendiente. Se dice «Aterrizaje correcto» y el lugar. Si bajas deprisa, en una ladera o contra un árbol o un tejado a mucha velocidad, se estrella. Sobre el agua no se posa: se queda rozándola.</li>
+<li>Los pasajeros bajan con <kbd>E</kbd>. Si el helicóptero vuela, saltas en paracaídas.</li>
+<li>Los ametralladores de las puertas apuntan con las flechas y disparan con <kbd>Espacio</kbd>, como en una torreta.</li>
+<li>Si el piloto sale o cae, el helicóptero cae. <kbd>I</kbd> dice la altura y la velocidad. El techo está a unos 450 metros.</li>
+</ul>
+<p>Con mando, la palanca izquierda gira (izquierda y derecha) y sube o baja (arriba y abajo), y la palanca derecha avanza o retrocede (arriba y abajo).</p>
+<h3>Helicópteros de ataque</h3>
+<p>El Cobra y los de su clase son más estrechos y rápidos. Dos asientos: el piloto lleva cohetes (ranura 1) y una ametralladora rotativa (ranura 2), y el artillero, ametralladora rotativa y lanzagranadas en torreta. Se pilotan igual que los de transporte, pero no llevan pasajeros ni son punto de aparición.</p>
+<h3>Reactores</h3>
+<p>El F-4 Phantom, el MiG-21 y los demás reactores se pilotan como los aviones (ver <a href="#vehiculos">Aviones</a>), pero mucho más deprisa: despegan a unos 250 kilómetros por hora y entran en pérdida por debajo de unos 216. Pasan tan rápido que su rugido llega después de haber pasado. Llevan cañón (ranura 1) y napalm (ranura 2). El A-1 Skyraider, avión de hélice, lleva cañón, napalm y bombas.</p>
+<h3>Napalm</h3>
+<p>Las bombas de napalm se sueltan como las bombas ligeras: conservan la velocidad del avión, así que suéltalas antes de llegar al blanco. Al caer, incendian una zona de unos 24 metros de radio durante unos 18 segundos. El fuego quema a quien esté dentro y daña los vehículos sin blindaje; quien va dentro de un blindado cerrado no se quema. Si estás cerca de un incendio, se dice «¡Napalm! Fuego» con su dirección, y «sal de ahí». Sal en dirección contraria.</p>
+<h3>Túneles</h3>
+<p>El Viet Cong y el ejército de Vietnam del Norte tienen entradas de túnel ocultas en su mitad del mapa, cerca de sus banderas: el Viet Cong, cinco; Vietnam del Norte, dos; en el mapa de los túneles de Cu Chi, el Viet Cong tiene ocho.</p>
+<ul>
+<li>Si juegas con ellos, las entradas salen en el menú de aparición como «Entrada de túnel 1», «Entrada de túnel 2»... Apareces junto a ella, por sorpresa.</li>
+<li>Si juegas contra ellos, una explosión encima de una entrada (granada, carga, cohete, mortero o bomba) la derrumba y ya no se puede usar. Se dice «Túnel enemigo derrumbado», y sumas puntos. Si derrumban una vuestra, se dice «Han derrumbado nuestra entrada de túnel».</li>
+<li>En las misiones de limpieza de túneles hay que encontrar y volar sus entradas. La baliza (<kbd>B</kbd>) te lleva al objetivo.</li>
+</ul>
+<h3>Trampas</h3>
+<p>Las trampas de estacas no se oyen ni se ven hasta que las pisas (ver <a href="#armas-nuevas">Trampas de estacas</a>). Las minas direccionales caseras del Viet Cong y de Vietnam del Norte saltan cuando entras en su abanico.</p>
+<h3>Patrulleras y barcas</h3>
+<p>En los ríos del delta hay patrulleras fluviales PBR (patrón, ametrallador de proa y de popa y dos pasajeros) y sampanes de madera, lentos, para llevar hombres. Se manejan como la lancha de desembarco, calan muy poco, pueden varar en la orilla y son puntos de aparición.</p>
+
+<h2 id="enemigo">Cómo piensa el enemigo</h2>
+<p>Los soldados controlados por el ordenador (los bots) tienen la misma información que tendría una persona y siguen reglas pensadas para que quien juega de oído no muera sin saber por qué.</p>
+<h3>Qué percibe un enemigo</h3>
+<ul>
+<li><strong>Campo de visión</strong>: nadie ve por la espalda. Un recluta ve unos 120 grados delante de él y uno de élite, 180; de muy cerca, se nota casi todo.</li>
+<li><strong>Detección gradual</strong>: ver no es darse cuenta. El enemigo tarda un momento en darse cuenta de que estás ahí, más si estás lejos, agachado o tumbado, quieto o a oscuras, y menos si acabas de disparar.</li>
+<li><strong>Oído</strong>: tus pasos, tus disparos y tus explosiones le hacen girarse hacia el ruido. Agachado o tumbado haces menos ruido.</li>
+<li><strong>Memoria</strong>: si te pierde de vista, recuerda dónde te vio por última vez durante unos segundos, te busca allí y dispara hacia ese sitio.</li>
+</ul>
+<h3>Cómo combate</h3>
+<ul>
+<li><strong>Puntería que se afina</strong>: los primeros disparos van abiertos y se van cerrando mientras te tiene en la mira. Si te mueves, o si le disparas cerca, vuelve a fallar más.</li>
+<li><strong>Coberturas</strong>: busca muros, rocas y edificios entre tú y él.</li>
+<li><strong>Supresión</strong>: las ametralladoras disparan ráfagas a tu zona para que no asomes mientras sus compañeros avanzan. Funciona también contra ellos: con muchas balas silbando cerca, un enemigo deja de asomarse y se agacha hasta que se recupera (los de nivel alto se recuperan antes).</li>
+<li><strong>Fuego y movimiento</strong>: muchas escuadras se parten en dos grupos que se turnan cada pocos segundos: uno dispara mientras el otro avanza a la carrera hasta la siguiente cobertura, sin disparar. Se oye «¡Vamos, vamos!» cuando el grupo que avanza se pone en marcha. Cuanto mejor es el nivel, más a menudo lo hacen.</li>
+<li><strong>Flanqueo</strong>: algunos intentan rodearte por un costado, salvo que desactives «El enemigo puede rodearte y flanquear» en Opciones, El enemigo.</li>
+<li><strong>Moral y retirada</strong>: las bajas cercanas, la supresión y las heridas le bajan la moral. Cuando está muy baja, se retira hacia su bandera más cercana. </li>
+<li><strong>Carga banzai</strong>: los soldados japoneses, en vez de retirarse, a veces cargan contra ti a la desesperada.</li>
+<li><strong>Artillería</strong>: si el bando enemigo tiene comandante (Conquista y Combate por equipos) y uno de sus soldados ve a un grupo vuestro de dos o tres, puede pedir fuego de artillería por radio. Se le oye gritar «¡Pido fuego de artillería!» si estás cerca. La batería tarda en disparar (más en los niveles fáciles), nunca cae justo encima a la primera y cada proyectil silba al menos dos segundos y medio antes de caer: si oyes la salida o el silbido, muévete. Nunca la piden sobre un sitio donde haya alguno de los suyos cerca.</li>
+<li><strong>Radio</strong>: lo que ve un enemigo tarda unos segundos en llegar a sus compañeros (cuatro en fácil, uno en élite).</li>
+</ul>
+<h3>Cada ejército, su doctrina</h3>
+<p>Cada ejército combate a su manera. Su doctrina cambia lo agresivo o prudente que es, cuántas granadas lanza, su moral, cuándo se retira, el peso que da a la ametralladora, si embosca y si ataca más de noche. Por ejemplo: los alemanes organizan el fuego alrededor de la ametralladora; los soviéticos son más agresivos y aguantan más antes de retirarse; los japoneses casi nunca se retiran y pueden lanzar una carga banzai; el Viet Cong embosca: si no lo has visto, no abre fuego hasta tenerte muy cerca, a unos 30 metros, y aparece por sus túneles. Vietnam del Norte y los australianos también emboscan. De noche todos son algo más agresivos, y los soviéticos, los japoneses, el Viet Cong y Vietnam del Norte, bastante más.</p>
+<p>Lo que hace cada uno, con más detalle:</p>
+<ul>
+<li><strong>Alemania</strong>: la escuadra gira alrededor de su ametralladora. Tiene disciplina de fuego: si no la has descubierto, no se delata disparando desde muy lejos. Dispara por sorpresa, en ráfagas cortas, y a los 5 o 10 segundos cambia de posición a otra cobertura. Monta una segunda línea por detrás de su bandera más adelantada y, si le quitas una bandera, contraataca enseguida.</li>
+<li><strong>Unión Soviética</strong>: ataca en oleadas. Sus caídos no vuelven uno a uno: esperan y salen todos juntos cada 20 segundos, con un grito de carga, y avanzan a paso ligero disparando sin pararse a cubrirse. También pide artillería.</li>
+<li><strong>Japón</strong>: oleadas cada 25 segundos y carga banzai cuando la moral se hunde. Se infiltra, sobre todo de noche: algunos se acercan agachados, andando, sin disparar hasta tenerte a unos 25 metros, y entonces atacan con granadas y bayoneta. Sus francotiradores se apostan junto a un árbol por delante de sus líneas, quietos, y no disparan hasta tenerte a unos 30 metros. Cuando te pierde, uno se levanta y dispara al aire hacia donde estabas para que respondas y te delates.</li>
+<li><strong>Estados Unidos, Reino Unido, Australia y los franceses de Indochina</strong>: fuego y movimiento por grupos y mucha artillería; en Vietnam los estadounidenses la piden antes y llega antes, y se suben a los helicópteros de los suyos para ir lejos.</li>
+<li><strong>Viet Cong</strong>: embosca y no abre fuego hasta tenerte a unos 30 metros. Se pega a ti, a menos de 30 metros, para que tu artillería y tu aviación no puedan actuar («agarrarse al cinturón»). Golpea y se retira: tras dos minutos de combate, o si pierde una quinta parte de la escuadra, grita «¡Retirada!» y se va, a ser posible a una entrada de túnel, y si puede se lleva a rastras a sus heridos. Si le atacas antes de que haya disparado, suele romper el contacto. En calma pone trampas de estacas en los accesos a sus banderas, mirando hacia vosotros: hieren al pisarlas (se dice «¡Una trampa!»), pero no matan con la vida llena, y el detector de minas del ingeniero las encuentra.</li>
+<li><strong>Vietnam del Norte</strong>: defensa en profundidad, infiltración y zapadores: de noche, algunos ingenieros se acercan agachados a un arma fija o a un objetivo vuestro y le ponen una carga (suena al ponerla y tarda 10 segundos en estallar). Dispara a los helicópteros y aviones que vuelan bajo; los demás ejércitos no gastan balas de fusil contra un avión.</li>
+</ul>
+<p>Todo está en el archivo data\datos\ia.json, en la sección «doctrina» de cada ejército, y se puede cambiar o usar en un mod.</p>
+<h3>Reglas justas para jugar de oído</h3>
+<ul>
+<li><strong>Gracia al reaparecer</strong>: durante los primeros segundos después de aparecer, el enemigo no termina de detectarte.</li>
+<li><strong>Disparo de aviso</strong>: casi siempre, el primer disparo de un enemigo que acaba de verte pasa cerca, silbando, sin darte: ya sabes que te ha visto y de dónde viene.</li>
+<li><strong>Tiradores limitados</strong>: solo unos pocos enemigos a la vez pueden dispararte con intención de acertar (uno en los niveles más fáciles).</li>
+<li><strong>Aviso y gracia</strong>: cuando un enemigo te descubre grita «¡Contacto!» si estás cerca, y durante un momento (casi dos segundos en fácil, menos de uno en élite) sus disparos solo pasan cerca.</li>
+<li><strong>Tirador desconocido</strong>: si ni tú ni tu equipo habéis oído o visto a un tirador, sus primeros dos segundos de fuego son avisos. Al disparar se delata.</li>
+<li><strong>Oído justo</strong>: un enemigo nunca te oye desde más lejos de lo que tú le oirías a él.</li>
+<li><strong>Supresión a un lado</strong>: el fuego de supresión contra ti pasa silbando a unos metros, no encima.</li>
+<li><strong>Artillería con aviso</strong>: siempre con retardo, error y silbido (ver más arriba).</li>
+</ul>
+<h3>Niveles y ajustes</h3>
+<p>Hay cinco niveles de habilidad, que se eligen en la dificultad de la partida rápida, de las batallas históricas, del generador de misiones, de la partida en red y, por defecto, en Opciones, Juego y ayudas:</p>
+<ul>
+<li>Fácil (recluta): reacciona despacio, ve menos y falla mucho.</li>
+<li>Normal (regular).</li>
+<li>Difícil (veterano).</li>
+<li>Élite: reacciona muy deprisa, ve 180 grados y afina la puntería enseguida.</li>
+<li>Personalizado: el que definas en el archivo data\datos\ia.json. De fábrica parte del regular con algo más de puntería y más enemigos.</li>
+</ul>
+<p>En Opciones, «El enemigo», puedes ajustar sin tocar archivos, solo en las partidas sin conexión:</p>
+<ul>
+<li>Rapidez de reacción del enemigo: de muy lenta a muy rápida.</li>
+<li>Puntería del enemigo: de muy mala a mucho mejor.</li>
+<li>Agresividad del enemigo: de prudente a muy agresiva.</li>
+<li>El enemigo puede rodearte y flanquear: sí o no.</li>
+</ul>
+<p>El nivel también cambia la táctica: cuánto se coordinan las escuadras (fuego y movimiento, artillería), lo que tarda la radio, la precisión y el retardo de su artillería, lo rápido que se recargan y se recuperan de la supresión y cuántos enemigos hay al empezar una partida sin conexión (un 80 % de los del escenario en fácil, un 110 % en difícil y un 125 % en élite).</p>
+<h3>Tu pelotón</h3>
+<ul>
+<li>Copian tu postura poco después de que cambies: si te agachas o te tumbas, ellos también.</li>
+<li>No se ponen delante de ti, en tu línea de tiro: si uno se mete, se aparta de lado.</li>
+<li>Se cubren cerca de ti y, si se quedan muy lejos, vuelven corriendo.</li>
+<li>Mientras el enemigo no sepa de vosotros, no abren fuego de lejos: esperan a que dispares tú, a que os descubran o a tener al enemigo muy cerca.</li>
+<li>Huyen de las granadas, se tiran al suelo unos segundos cuando un francotirador les dispara y atienden primero al enemigo que está cerca de ti.</li>
+<li>Aciertan algo menos que un enemigo del mismo nivel, y menos aún contra el que tú no oyes: así las bajas son tuyas y te enteras de lo que pasa.</li>
+<li>Sin órdenes tuyas, más o menos la mitad se queda contigo y el resto actúa por su cuenta. Cualquier orden (también «Libres») manda sobre esto.</li>
+<li>Si caes herido grave (con las heridas activadas), uno va a por ti, te arrastra unos metros a cubierto, lejos del enemigo, y si es médico te levanta con el botiquín. Hacen lo mismo con los compañeros heridos.</li>
+<li>Avisan de los enemigos nuevos diciendo por dónde vienen respecto a ti. En una misión de sigilo, mientras no salte la alarma, susurran y solo se les oye de cerca.</li>
+</ul>
+
+<h2 id="sigilo">Sigilo, noche y tiempo</h2>
+<p>La hora y el tiempo cambian lo que se ve y lo que se oye, para ti y para el enemigo:</p>
+<ul>
+<li>De noche se ve a menos de la mitad de distancia; al atardecer, a tres cuartos. La niebla quita más de la mitad de la vista; la lluvia y la tormenta, algo menos.</li>
+<li>La lluvia, el viento y sobre todo la tormenta tapan los pasos y los sonidos lejanos.</li>
+<li>Haces ruido al moverte: de pie se te oye a unos 15 metros, agachado a unos 6 y tumbado a unos 3. Un disparo se oye a cientos de metros; la pistola con silenciador, a unos 30.</li>
+<li>Suenan la lluvia, los grillos de la noche y los truenos de la tormenta.</li>
+</ul>
+<h3>Misiones de sigilo</h3>
+<ul>
+<li>Hay guardias en sus puestos. Si un enemigo te ve o te oye, salta la alarma (suena una sirena): según la misión, fracasa o llegan refuerzos y los guardias van a por ti. Llegar a un sitio «sin que te descubran» fracasa si salta la alarma.</li>
+<li><strong>Cuchillo</strong> (<kbd>Mayúsculas</kbd> + <kbd>F</kbd>; con mando, pulsar la palanca derecha): un golpe cuerpo a cuerpo, a unos 2 metros. Por la espalda o a un enemigo que no te ha visto, elimina en silencio. Lo llevan todas las clases (el médico, sin ranura, solo con esta tecla).</li>
+<li><strong>Cargas explosivas</strong> (comando e ingeniero): se colocan con <kbd>Espacio</kbd> y estallan a los 10 segundos; mientras, pitan. Apártate.</li>
+<li><strong>Documentos</strong>: se recogen con <kbd>E</kbd> junto a ellos.</li>
+<li><strong>Prisioneros</strong>: acércate para liberarlo y te sigue; llévalo vivo al punto de extracción.</li>
+<li><strong>Oficiales</strong>: un enemigo concreto que hay que eliminar, mejor en silencio.</li>
+</ul>
+<h2 id="francotirador">Francotiradores y campanarios</h2>
+<ul>
+<li>Las iglesias de los pueblos tienen cuatro plantas: su campanario es el mejor puesto de tirador.</li>
+<li>En un objetivo «puesto de tirador», la baliza te lleva a la puerta del edificio; dentro, busca la escalera (el escáner, <kbd>Q</kbd>, te dice dónde está) y sube con <kbd>Inicio</kbd> hasta lo más alto.</li>
+<li>En «contener», desde tu puesto abates a los enemigos que llegan en oleadas. Si abandonas el puesto más de 45 segundos, la misión fracasa.</li>
+<li>En «caza de francotiradores», hay tiradores enemigos escondidos en plantas altas. Escucha de dónde vienen los disparos (el sonido tarda en llegar: el chasquido de la bala antes que el disparo) y usa <kbd>Mayúsculas</kbd> + <kbd>T</kbd>, que te gira hacia el último que te disparó.</li>
+</ul>
+<h2 id="supresion">Fuego de supresión</h2>
+<p>Las balas que pasan cerca empeoran tu puntería un rato; a los bots también, y a menudo se tiran al suelo. Disparar cerca de un enemigo, aunque no le des, le obliga a cubrirse. Tus compañeros de pelotón avisan en voz alta cuando ven a un enemigo nuevo.</p>
+
+<h2 id="sonido-mundo">Cómo suena el campo de batalla</h2>
+<p>Todo lo que pasa suena desde donde pasa, en 3D, y con detalles que ayudan a entender la escena sin verla:</p>
+<ul>
+<li><strong>El sonido tarda en llegar</strong>: viaja a 343 metros por segundo, como en la realidad. Los disparos y explosiones a más de 60 metros llegan con retraso: a 340 metros, un segundo después. Por eso, si te disparan desde lejos, primero oyes el chasquido de la bala que pasa cerca y después el estampido del disparo. La diferencia te dice a qué distancia está el tirador.</li>
+<li><strong>Lo lejano suena lejano</strong>: los disparos de armas ligeras a más de 350 metros se oyen como el eco apagado de un combate lejano, y las explosiones a más de 900 metros (y los cañonazos a más de 1.200) como un retumbo grave.</li>
+<li><strong>Las armas cercanas</strong>: a menos de 40 metros se oyen caer los casquillos, y tras cada tiro de un fusil de cerrojo o de precisión, el cerrojo.</li>
+<li><strong>Impactos</strong>: cada material suena distinto (tierra, carne, metal, chapa, madera, piedra, hormigón, agua, arena), y en piedra, metal u hormigón a veces se oye una bala que rebota silbando.</li>
+<li><strong>Explosiones cercanas</strong>: a menos de 70 metros, después del estallido caen tierra, piedras y metralla.</li>
+<li><strong>Vehículos</strong>: al ponerse alguien al volante de un vehículo parado se oye arrancar el motor. Un avión que pasa rozando a toda velocidad suena con su pasada.</li>
+<li><strong>Sirena antiaérea</strong>: si estás cerca de tu base y se acercan aviones enemigos, suena la sirena de la base.</li>
+<li><strong>Tu cuerpo</strong>: tras correr unos siete segundos seguidos se oye tu respiración agitada, que se calma al parar; con poca vida se oye el latido.</li>
+</ul>
+<p>El catálogo de serie tiene 282 sonidos, entre ellos los de cada arma y cada vehículo histórico; los mods pueden añadir más. Todos se pueden escuchar con su explicación en Aprender y ayuda, «Aprender los sonidos», y los de cada ejército, en el Arsenal. Todos se pueden cambiar con packs salvo 20: las señales de orientación, que no cambian nunca.</p>
+
+<h2 id="orientacion">Orientarse sin ver</h2>
+<h3>Ejes, rumbos y la hora del reloj</h3>
+<p>El norte está hacia arriba del mapa. Los rumbos son de brújula: 0 grados es el norte, 90 el este, 180 el sur y 270 el oeste. Las direcciones relativas a ti se dicen como las horas del reloj: «a las 12» es delante, «a las 3» a tu derecha, «a las 6» detrás y «a las 9» a tu izquierda. Las distancias se dicen en metros, y si algo está más alto o más bajo que tú, cuánto.</p>
+<p>El mapa tiene una cuadrícula de 100 metros: las columnas son letras de oeste a este (A, B, C...) y las filas números de sur a norte (1, 2, 3...). Así, «D7» está entre 300 y 400 metros al este del borde oeste y entre 600 y 700 metros al norte del borde sur.</p>
+<h3>Consultas</h3>
+<ul>
+<li><kbd>L</kbd>, dónde estoy: el nombre del lugar, la cuadrícula, si estás dentro de un edificio y en qué planta (o en su tejado), el tipo de suelo, la altura y hacia dónde miras.</li>
+<li><kbd>C</kbd>, brújula: punto cardinal y grados.</li>
+<li><kbd>Mayúsculas</kbd> + <kbd>C</kbd>: inclinación de la mira o de la torreta.</li>
+<li><kbd>Q</kbd>, escáner: como un bastón, mira en ocho direcciones a la altura del pecho hasta 30 metros y dice lo que hay en cada una (pared, pared de tal edificio, árbol, roca, sacos terreros, muro, alambrada, agua, pendiente fuerte) y a qué distancia, o «libre» en las cuatro principales. Avisa antes del agua profunda y de los desniveles de más de dos metros y medio. Termina con el suelo que pisas, las puertas cercanas y la escalera si estás en un edificio.</li>
+<li><kbd>N</kbd>, radar: los enemigos que tu equipo tiene a la vista y los compañeros a menos de 150 metros, los más cercanos primero, con su clase o su vehículo y su dirección. Cada uno suena además con una señal desde donde está, distinta para enemigos y aliados.</li>
+<li><kbd>Mayúsculas</kbd> + <kbd>N</kbd>: vehículos cercanos.</li>
+<li><kbd>Mayúsculas</kbd> + <kbd>H</kbd>: repasa los sonidos importantes recientes (disparos enemigos, granadas, alarma...), diciendo qué fue, dónde y hace cuánto, y haciendo sonar una señal desde cada sitio.</li>
+<li><kbd>Mayúsculas</kbd> + <kbd>T</kbd>: te gira hacia quien te disparó por última vez.</li>
+<li><kbd>O</kbd>: las banderas, de quién son, si están en disputa y dónde están.</li>
+<li><kbd>M</kbd>: tickets de los dos equipos, banderas de cada uno y tus bajas, caídas y puntos. <kbd>Mayúsculas</kbd> + <kbd>M</kbd> abre el marcador completo con todos los soldados.</li>
+<li><kbd>K</kbd>: el objetivo actual (de la misión, del tutorial o del modo) y dónde está.</li>
+</ul>
+<h3>Señales automáticas</h3>
+<p>Mientras andas, el juego avisa con sonidos cortos si delante tienes una pared u obstáculo, agua profunda o una caída. Las puertas cercanas suenan desde su sitio y la escalera también. Además, si los anuncios automáticos están activados, se dice al entrar en una zona («Entras en San Telmo»), en un edificio o en una zona de captura (con de quién es la bandera), el progreso de la captura por cuartos y, al soltar las flechas de giro, el punto cardinal. Estas señales de orientación no cambian nunca con los packs de sonidos ni entre versiones, para que las aprendas una vez.</p>
+<h3>La baliza de ruta</h3>
+<p>La baliza es un pitido que te lleva a un destino por un camino transitable, rodeando edificios, agua y desniveles: suena desde el siguiente punto del camino, no desde el destino en línea recta. Cuanto más cerca, más seguido suena.</p>
+<ul>
+<li><kbd>B</kbd> abre la lista de destinos: el objetivo de la misión, las banderas (con su dueño y dirección), tu base, las pistas de aviación, los objetivos que destruir, los vehículos libres más cercanos (la baliza los sigue si se mueven), los pueblos, playas, puertos y bosques, y tus compañeros humanos.</li>
+<li><kbd>V</kbd> dice hacia dónde está el siguiente tramo del camino y cuántos metros quedan.</li>
+<li><kbd>Mayúsculas</kbd> + <kbd>V</kbd> dice la dirección y la distancia en línea recta al destino.</li>
+<li><kbd>Control</kbd> + <kbd>V</kbd>, a pie, te gira hacia el siguiente tramo del camino (con la asistencia de navegación en nivel 1 o más, que es la de fábrica).</li>
+<li><kbd>Mayúsculas</kbd> + <kbd>B</kbd> apaga la baliza.</li>
+</ul>
+<p>Al llegar suena una señal y se dice «Has llegado». La ruta se recalcula sola cada pocos segundos y si te apartas mucho. La ruta tiene en cuenta cómo te mueves: a pie, en vehículo de ruedas u oruga, en barco o en avión (en el aire, la baliza va en línea recta).</p>
+<h3>El explorador del mapa</h3>
+<p><kbd>F3</kbd> abre el explorador: un cursor que recorre el mapa sin mover a tu soldado, para aprender dónde está cada cosa. Con las flechas se mueve 25 metros al norte, sur, este u oeste (con <kbd>Mayúsculas</kbd>, 100; con <kbd>Control</kbd>, 5). En cada punto dice la cuadrícula, el lugar, el edificio o el suelo y su altura (o la profundidad del agua), y las banderas, pistas y vehículos cercanos. <kbd>D</kbd> dice dónde está el cursor respecto a ti, <kbd>P</kbd> lista los lugares para saltar a uno, <kbd>Inicio</kbd> vuelve a tu posición e <kbd>Intro</kbd> pone la baliza en el cursor. <kbd>Escape</kbd> sale. En una partida sin conexión, el juego se para mientras exploras.</p>
+
+<h2 id="orientacion-combate">Orientación y combate: ayudas de la 1.4.0</h2>
+<p>Todas se ajustan en Opciones, «Orientación y combate», y cada opción explica con <kbd>F1</kbd> lo que hace.</p>
+<h3>Dónde estoy, zonas y estado</h3>
+<p><kbd>L</kbd> dice el lugar, la planta, la altura, hacia dónde miras, la bandera más cercana y el frente más cercano (la bandera más próxima que no es vuestra). Al entrar en una zona con nombre (un pueblo, una cota, una playa) suena un aviso suave y se dice su nombre; <kbd>Mayúsculas</kbd> + <kbd>L</kbd> la describe. Los mapas y los mods pueden escribir sus propias zonas con su descripción. El estado (la tecla de estado) añade la postura, si sangras, los tickets de los dos bandos y cuántos quedan vivos en tu escuadra.</p>
+<h3>Radar con filtros</h3>
+<p><kbd>N</kbd> es el radar con las categorías, el alcance y el número de contactos que elijas en las opciones. <kbd>Control</kbd> + <kbd>N</kbd> es el radar solo de enemigos; <kbd>Alt</kbd> + <kbd>N</kbd>, el de vehículos libres, banderas y objetivos. Cada contacto suena desde su sitio mientras se dice.</p>
+<h3>Girar a un punto cardinal</h3>
+<p><kbd>Control</kbd> + <kbd>C</kbd> te gira al siguiente punto cardinal en el sentido de las agujas del reloj: norte, este, sur, oeste. Para girar hacia la baliza está <kbd>Control</kbd> + <kbd>V</kbd>. En un avión solo dice cuántos grados hay que girar. Un servidor puede prohibir el giro instantáneo en sus reglas.</p>
+<h3>Escáner direccional</h3>
+<p><kbd>Control</kbd> + <kbd>Q</kbd> abre un escáner que se apunta sin girarte: las flechas izquierda y derecha mueven el haz, arriba y abajo cambian el alcance, y cada vez se oye un eco desde lo que hay en esa dirección y se dice qué es y a qué distancia, con los enemigos que tu equipo ve en ese haz. <kbd>Intro</kbd> te gira hacia allí y <kbd>Escape</kbd> vuelve a la partida, que no se para.</p>
+<h3>El bastón</h3>
+<p><kbd>Alt</kbd> + <kbd>Q</kbd> hace un barrido rápido de izquierda a derecha a ras de suelo, con un sonido por dirección: un golpe seco es un muro o un edificio, un chasquido es un seto, una alambrada o algo que se puede saltar, un tono que cae es agua o un desnivel, y un soplo suave es espacio libre. Cada sonido sale de donde está lo que toca.</p>
+<h3>Bordes y «aquí se puede»</h3>
+<p>Al acercarte andando a un desnivel fuerte o a agua profunda suena un roce grave que sube cuanto más cerca estás, antes de llegar al borde. La protección contra caídas (Juego y ayudas) además te frena. Junto a un muro bajo, unos sacos o una alambrada suena un doble pitido suave y se dice qué puedes hacer: saltarlo, cubrirte o rodearlo.</p>
+<h3>Avisos de combate</h3>
+<p>Cuando un enemigo te ve suena un soplo tenso desde el lado de quien te observa (en las misiones de sigilo también lo dice la voz). Cuando un tirador, un cañón o un antiaéreo te apunta suena un pitido fino y lejano desde donde está y, con mando, vibra el lado de la amenaza. Si un proyectil de artillería, un mortero o una bomba va a caer a menos de 25 metros, un compañero grita «¡Cuerpo a tierra!» (o lo dice la voz del juego) con tiempo para tumbarte con la <kbd>Z</kbd>.</p>
+<h3>Puntería</h3>
+<p>Además de lo que ya hacía la ayuda de puntería: suena un aviso al perder el blanco fijado, un tono corto que se repite más deprisa y más agudo cuanto más cerca está el blanco elegido, y al abatirlo se elige solo el siguiente enemigo a la vista.</p>
+<h3>Cuando caes</h3>
+<p>Se dice quién te ha abatido, su clase, con qué arma o vehículo, a qué distancia y desde dónde: el punto cardinal, el tejado o el interior de un edificio, o la zona. <kbd>Control</kbd> + <kbd>M</kbd> lo repite. En las opciones se puede dejar en «solo quién» o en «solo que has caído».</p>
+<h3>Heridas: hemorragia, vendaje y heridos graves</h3>
+<p>Un balazo que no mata te hace sangrar: suena un latido sordo cada pocos segundos y la vida baja poco a poco. Para vendarte, quédate quieto y pulsa <kbd>Control</kbd> + <kbd>F</kbd>: tardas tres segundos y, si te mueves, se interrumpe. Un médico también te cura la hemorragia.</p>
+<p>Un golpe mortal de bala no siempre mata en el acto: te deja herido grave en el suelo unos segundos (25 de fábrica), sin poder moverte, mientras pides un sanitario. Tus compañeros te oyen gritar «¡Sanitario!» desde donde estás. Un médico con su botiquín te levanta, y cualquier compañero puede agarrarte con usar (<kbd>E</kbd>) y arrastrarte a cubierto mientras llega el médico; usar otra vez te suelta. Si nadie llega, mueres. Los médicos bot acuden a los heridos y el enemigo deja de disparar a quien ya está en el suelo. Todo esto se quita en las opciones (entonces se muere al momento, como antes).</p>
+<h3>Cuánto se dice</h3>
+<p>La radio, los objetivos, los avisos de combate y la orientación tienen cada uno su nivel de detalle: breve (solo lo esencial, por ejemplo «B perdida»), normal o detallado (además dónde, por ejemplo «El enemigo ha capturado B, granja de Saint-Lô, a las 2, 200 metros»). Al cambiarlo en las opciones se oye un ejemplo. En Avisos se puede pedir que un menú repita la opción en la que estás si llevas un rato sin pulsar nada.</p>
+
+<h2 id="punteria">Apuntar: la ayuda de puntería</h2>
+<p>La ayuda de puntería solo funciona con enemigos que tu equipo ve de verdad (por línea de visión, marcados con prismáticos o por radio, o que se delatan al disparar) y que están delante de ti a menos de 450 metros. Nunca revela a nadie escondido. Tiene cuatro niveles, en Opciones, Juego y ayudas:</p>
+<ol start="0">
+<li>Ninguna.</li>
+<li>Tono guía: un pitido suena desde el enemigo más centrado; más seguido y más agudo cuanto mejor apuntas, y un sonido de «fijado» cuando estás encima.</li>
+<li>Tono y elegir blanco (de fábrica): además, <kbd>Tabulador</kbd> elige el siguiente enemigo a la vista (y <kbd>Mayúsculas</kbd> + <kbd>Tabulador</kbd> el anterior), diciendo qué es, dónde está y cuántos hay; <kbd>T</kbd> te gira hacia el blanco elegido.</li>
+<li>Además, al disparar con un blanco cerca de la mira (a menos de 12 grados), la mira lo sigue despacio. No funciona pilotando aviones.</li>
+</ol>
+<p>Las dianas de entrenamiento y los objetivos de las misiones también se pueden elegir con <kbd>Tabulador</kbd>.</p>
+<p>Si no distingues bien de dónde vienen los disparos, activa «Decir también de dónde vienen los disparos» en Opciones, Sonido y música. Cuando te hieren, siempre se dice desde qué lado.</p>
+
+<h2 id="vuelo">Ayudas de vuelo</h2>
+<ul>
+<li><strong>Variómetro</strong>: un tono continuo y suave que sube de tono cuando el avión sube y baja cuando desciende.</li>
+<li><strong>Horizonte</strong>: otro tono que se desplaza a la izquierda o a la derecha según el alabeo, y cambia de tono con el morro.</li>
+<li><strong>Altura</strong>: se dice cada 100 metros sobre el suelo.</li>
+<li><strong>Aviso de suelo</strong>: si bajas deprisa a menos de 60 metros, suenan pitidos y se dice «¡Suelo! ¡Sube!».</li>
+<li><strong>Pérdida</strong>: por debajo de la velocidad mínima suena una bocina; se dice «¡Pérdida! Baja el morro y acelera».</li>
+<li><strong>Asistente de vuelo</strong> (<kbd>Retroceso</kbd>): mantiene por ti un rumbo y una altura. Al activarlo toma tu rumbo y tu altura actuales (al menos 80 metros). Cada pulsación de flecha izquierda o derecha cambia el rumbo deseado 15 grados, y cada pulsación de flecha arriba o abajo cambia la altura deseada 25 metros (entre 40 y 850). El acelerador lo sigues llevando tú. Cerca del suelo levanta el morro solo. En tierra, con el asistente activo, el avión levanta el morro solo al alcanzar la velocidad de despegue. <kbd>Retroceso</kbd> otra vez vuelve a los mandos manuales. Si la baliza apunta a una pista, el asistente hace solo la aproximación, el aterrizaje y la frenada (ver <a href="#vehiculos">Aviones</a>).</li>
+<li><strong>Guía de pista</strong>: si la baliza apunta a una pista, cada pocos segundos se dice la distancia a la pista, cuántos grados girar y hacia dónde, tu altura y tu velocidad, y si debes descender o estás demasiado bajo.</li>
+</ul>
+
+<h2 id="radio">Radio, órdenes y chat</h2>
+<h3>Radio</h3>
+<p><kbd>Y</kbd> abre el menú de radio. Los mensajes los oye todo tu equipo, con la voz del soldado que los dice y efecto de radio: Recibido, Negativo, Gracias, Necesito un médico, Necesito munición, Necesito reparación, Enemigo localizado, Cubridme, Al ataque, Defended la posición, Retirada, Necesito transporte, Subid nos vamos, Pedimos apoyo aéreo, Pedimos fuego de artillería y La bandera está en peligro. «Enemigo localizado» además marca para tu equipo a los enemigos que ves delante durante 10 segundos.</p>
+<h3>Órdenes a tu escuadra</h3>
+<p><kbd>U</kbd> abre las órdenes. Tus compañeros bots de escuadra las cumplen y uno contesta «¡Entendido!»: Seguidme, Cubridme, Defended aquí, Atacad una bandera (eliges cuál), Flanquead una bandera por un costado, Reagrupaos conmigo, Alto el fuego (no disparan si no les disparan), Subid a mi vehículo y Libres (que actúen por su cuenta). En partida rápida eliges cuántos soldados tiene tu pelotón.</p>
+<h3>Chat</h3>
+<p><kbd>F9</kbd> escribe un mensaje a todos y <kbd>F10</kbd> solo a tu equipo (hasta 200 caracteres). Los mensajes que llegan se leen con quién los manda.</p>
+
+<h2 id="mando-logistica">Comandante, logística, destrucción y clima</h2>
+<p>Desde la versión 1.4.0, en Conquista y Combate por equipos hay una capa de mando inspirada en Hell Let Loose, Squad, Arma Reforger, Foxhole y Battlefield, adaptada para jugar de oído. Todo se puede activar o quitar en Opciones, «Mando, logística y clima», y sus números están en <code>data/datos/comandante.json</code>, <code>logistica.json</code> y <code>clima.json</code>.</p>
+<h3>La radio del comandante</h3>
+<p>En solitario eres el comandante de tu bando (el del otro bando es un bot, que usa la misma radio con lo que ve su equipo). <kbd>Control</kbd> + <kbd>R</kbd> abre la radio del comandante con sus habilidades: artillería, cortina de humo, avión de reconocimiento, lanzamiento de suministros y refuerzos. Cada una dice si está lista o cuántos segundos faltan, y cuántos puntos de mando cuesta. Los puntos suben solos con el tiempo y más deprisa cuantas más banderas tenéis.</p>
+<p>Después eliges dónde: una bandera, un contacto de la última foto de reconocimiento, el destino de tu baliza, delante de ti a 100, 200 o 300 metros, o «Por sector» (dirección y distancia desde donde estás). La petición va por radio y tarda unos segundos: si en ese tiempo te hieren o te suprimen, se corta («Repita, cambio») y no se gasta nada. Si sale bien, oyes «Recibido» y cuánto tarda.</p>
+<ul>
+<li><strong>Artillería</strong>: unos diez proyectiles en un círculo de unos 30 metros. Antes de cada uno se oye su silbido. Si cae cerca de ti, el juego grita «¡Cuerpo a tierra!».</li>
+<li><strong>Humo</strong>: tapa la vista de los dos bandos durante 45 segundos, pero no el sonido.</li>
+<li><strong>Avión de reconocimiento</strong>: pasa un avión y deja una «foto» de los enemigos que había en la zona en ese momento: «Foto de hace 0 segundos: 3 de infantería a las 2, 120 metros». La foto no se actualiza: <kbd>Control</kbd> + <kbd>G</kbd> la repite diciendo su antigüedad.</li>
+<li><strong>Suministros</strong>: cae una caja en paracaídas que repone munición a quien esté cerca y suma suministro al puesto avanzado más cercano.</li>
+<li><strong>Refuerzos</strong>: tu bando gana tickets.</li>
+</ul>
+<h3>Punto de reunión de la escuadra</h3>
+<p><kbd>Control</kbd> + <kbd>P</kbd> coloca el punto de reunión de tu escuadra donde estás. No se puede poner con enemigos a menos de 50 metros, y hay que esperar un minuto para poner otro. Tu escuadra (tú y tu pelotón) puede reaparecer en él: se aparece en oleadas, cada 20 segundos («Reaparecerás con la oleada dentro de 12 segundos»). Si un enemigo llega a 30 metros, el punto se pierde y lo oyes: «¡Punto de reunión perdido! Hay enemigos cerca de él». Ese aviso es información: ya sabes dónde hay enemigos.</p>
+<h3>Camiones, puestos avanzados y obras</h3>
+<p>Cada bando tiene un camión de suministros en su base. Al subir te dice cuánto lleva («Camión: 800 de suministro»). Párate junto a un puesto avanzado (están entre las bases y las banderas) y se descarga solo; ganas puntos por cada 100 que descargas. Un puesto con 100 o más de suministro es un punto de aparición de tu bando, y cada aparición gasta un poco. Si el enemigo se queda junto a vuestro puesto sin que nadie lo defienda, lo sabotea y se avisa. El camión se vuelve a cargar en la base. Los bots también hacen de camioneros: llevan el camión al puesto que más lo necesita y otros bots lo escoltan. Las escuadras de bots ponen sus propios puntos de reunión.</p>
+<p>El ingeniero construye defensas en puntos fijos del mapa, cerca de las banderas: sacos terreros, alambradas, nidos de ametralladora y búnkeres. Pulsa <kbd>Control</kbd> + <kbd>K</kbd>: si estás lejos, te dice cuál es la obra más cercana y dónde; si estás al lado, empieza a construir. Quédate quieto: oyes la pala o el martillo y un tono que sube con el progreso, y el juego dice cada cuarto. Si te mueves, la obra queda en pausa. Cuesta suministro del puesto vuestro más cercano o de la reserva de la base. Los ingenieros bots también construyen. Las obras se pueden volar y volver a construir.</p>
+<p><kbd>Control</kbd> + <kbd>H</kbd> da el parte: el tiempo y el que se espera, la reserva de suministro, vuestros puestos, tu camión, tu punto de reunión, las obras más cercanas y lo último que se ha destruido.</p>
+<h3>Destrucción predecible</h3>
+<p>Algunas paredes y parapetos concretos se rompen con explosivos, cohetes, cañón o artillería: suele haber una pared en la casa más cercana a cada bandera y un parapeto de sacos. Al romperse se oye el derrumbe y se anuncia: «Se ha abierto la pared norte de la iglesia de Robledal: ahora se puede pasar y ver por ahí». La brecha cambia por dónde se camina, lo que ven los bots y lo que tapa el sonido.</p>
+<h3>Bengala y detector de minas</h3>
+<p><kbd>Control</kbd> + <kbd>T</kbd> lanza una bengala unos 80 metros hacia delante (dos por vida). Al encenderse revela unos segundos a los enemigos de la zona: «Bengala: 3 enemigos a la vista; el más cercano a las 12, 85 metros». Pero te delata: el enemigo sabe dónde estás.</p>
+<p>El ingeniero tiene detector de minas: <kbd>Control</kbd> + <kbd>Z</kbd> lo enciende y lo apaga. Pita más deprisa y más agudo cuanto más cerca está una mina enemiga, y cada pocos segundos dice a cuántos metros. Su zumbido se oye: los enemigos cercanos te oyen.</p>
+<h3>Clima cambiante</h3>
+<p>Con el tiempo «cambiante» al crear la partida, o en las batallas que lo piden (Bastogne, Hürtgen, Khe Sanh, Long Tan...), el tiempo cambia durante la partida: despejado, viento, niebla, lluvia, tormenta o nieve. Dos minutos antes llega un parte por radio: «Parte meteorológico: tormenta en 2 minutos». La lluvia y la tormenta tapan los pasos y bajan el oído de todos; la niebla y la nieve quitan vista; la lluvia deja barro y el barro y la nieve frenan los vehículos de tierra. La opción «Clima cambiante» puede ser «cuando el mapa lo pida», «siempre» o «nunca».</p>
+
+<h2 id="operaciones">Operaciones, campeón, secretos y aniversarios</h2>
+<h3>Operaciones</h3>
+<p>Jugar, Operaciones: una batalla histórica en 2 a 4 mapas seguidos, un «día» cada uno, como las Operaciones de Battlefield 1 y las Grandes Operaciones de Battlefield V. Hay 15 operaciones que usan las 43 batallas históricas: Overlord, la frontera de Alemania, de Moscú a Kursk, hacia Berlín, el desierto, Italia, las islas del Pacífico, la ofensiva del Tet, las tierras altas de Vietnam y más. Eliges tu bando, los soldados, tu pelotón y la dificultad.</p>
+<p>Antes de cada día el narrador da el parte. Lo que pasa un día cambia el siguiente: los tickets con los que empieza cada bando dependen de los que le quedaron, y quien perdió muchos blindados empieza con menos («Los aliados empiezan con 2 blindados menos por las pérdidas del día anterior»). El bando atacante tiene tres batallones: si pierde un día, repite ese frente con el siguiente batallón; si se queda sin batallones, pierde la operación. El bando que va muy por detrás en tickets recibe un refuerzo que se oye llegar: un tren blindado, un acorazado que bombardea la costa, bombarderos o B-52. La operación a medias se guarda: puedes continuarla otro día desde el mismo menú.</p>
+<h3>Campeón de la ronda</h3>
+<p>Quien encadena cinco bajas sin caer se convierte en el campeón de la ronda y se anuncia por radio: «Atención: el enemigo Kurt lleva 8 bajas seguidas». Abatirle da puntos extra.</p>
+<h3>Secretos</h3>
+<p>Cada mapa esconde secretos: documentos de inteligencia dentro de algún edificio y, en las batallas históricas, un lugar real junto a una bandera (el campanario de Sainte-Mère-Église, la casa de Pávlov, la cota 252,2...). Al encontrarlos se anuncian con su historia y se guardan en tu perfil.</p>
+<h3>Aniversarios</h3>
+<p>En la fecha de una batalla real (por ejemplo, el 6 de junio para Normandía), esa batalla sale la primera en Batallas históricas con «aniversario: hoy hace 82 años».</p>
+
+<h2 id="voz">Lo que dice el juego y las voces</h2>
+<p>El juego habla por tu lector de pantalla (y su línea braille) o, si no hay ninguno, por la voz de Windows. Se puede forzar la voz de Windows en Opciones, General.</p>
+<ul>
+<li>Lo urgente (te hieren, granada cerca, pérdida, suelo) interrumpe; lo que respondes con una tecla, también. Los avisos menos importantes esperan su turno y, si se quedan viejos, no se dicen: así no oyes cosas que ya no son verdad.</li>
+<li><kbd>Control izquierdo</kbd> o <kbd>Control derecho</kbd> callan la voz al momento.</li>
+<li><kbd>Mayúsculas</kbd> + <kbd>F1</kbd> abre la lista de todas las acciones: elige una con las flechas e <kbd>Intro</kbd> y se hace. Es la forma de llegar a cualquier acción con el mando.</li>
+<li><kbd>F2</kbd> repite el último mensaje. <kbd>Re Pág</kbd> y <kbd>Av Pág</kbd> recorren el historial de mensajes; <kbd>Control</kbd> + <kbd>Re Pág</kbd> y <kbd>Control</kbd> + <kbd>Av Pág</kbd> van al primero y al último.</li>
+<li><kbd>F12</kbd> cambia cuánto habla el juego: mucho (además, quién abate a quién), normal o poco (sin explicaciones de teclas ni avisos menores).</li>
+<li>Mientras habla la voz, los efectos bajan un poco de volumen (se puede quitar en Opciones).</li>
+</ul>
+<h3>Voces grabadas</h3>
+<p>Los mensajes de radio, las órdenes, los gritos de combate («¡Granada!», «¡Recargando!», «¡Hombre caído!», «¡Tanque!», «¡Avión!») y los avisos del cuartel general (inicio de partida, bandera capturada, perdida o en disputa, tickets bajos, objetivo nuevo o cumplido, victoria y derrota) suenan con voces grabadas: tres voces por bando y el narrador del mando. Los gritos suenan en 3D desde quien grita; la radio y el mando, con efecto de radio. Si falta una grabación, el mensaje lo dice el lector: nunca se pierde. En Opciones, Sonido y música puedes quitar las voces grabadas o pedir que el lector lea también los mensajes de radio.</p>
+<h3>Música</h3>
+<p>La música cambia según la situación: menú, carga, briefing, entrenamiento, combate en calma, en tensión o intenso, en el aire, en el mar, victoria, derrota, sigilo y generadores. En las batallas de Vietnam suena una música propia de esa época en el menú de la misión, en combate, en el aire, en el sigilo, en la victoria y en la derrota. Los mods pueden traer música de su época. En combate cambia como mucho una vez cada 8 segundos. <kbd>F4</kbd> la quita o la pone, <kbd>F5</kbd> y <kbd>F6</kbd> bajan y suben su volumen, y <kbd>F7</kbd> y <kbd>F8</kbd> el volumen general, de 5 en 5 por ciento.</p>
+
+<h2 id="tutoriales">Entrenamiento y tutoriales</h2>
+<p>Cada tutorial es una partida real con instrucciones habladas paso a paso. Un paso solo se da por hecho cuando lo has hecho de verdad. <kbd>K</kbd> repite la instrucción del paso actual. Al terminar se dice «Tutorial completado» y queda apuntado en tu perfil; puedes seguir practicando o salir con <kbd>Escape</kbd>.</p>
+<ol>
+<li><strong>Moverse y orientarse</strong>: girar, andar, dónde estás, el escáner, la baliza de ruta y las posturas.</li>
+<li><strong>Combate a pie</strong>: apuntar con ayuda, disparar, recargar, cambiar de arma y lanzar granadas contra dianas.</li>
+<li><strong>Clases, equipo y escuadra</strong>: el estado, el equipo de clase, la radio, las órdenes, cambiar de clase y curarse.</li>
+<li><strong>Vehículos terrestres y emplazamientos</strong>: subir al jeep, conducir, cambiar de asiento, el tanque y su torreta, y la artillería.</li>
+<li><strong>Aviación: despegar, volar y aterrizar</strong>: el caza, el despegue, los tonos de vuelo, el asistente, la guía de pista y el paracaídas.</li>
+<li><strong>Desembarco y barcos</strong>: aparecer en una lancha, navegar con la sonda, varar en la playa y desembarcar.</li>
+<li><strong>Tu primera conquista</strong>: una batalla corta contra pocos bots fáciles para capturar una bandera.</li>
+</ol>
+<p>El último elemento del menú es el entrenamiento libre en cualquier mapa, sin enemigos.</p>
+
+<h2 id="aprender">Aprender jugando: asistente, campo de tiro, retos, glosario y pistas</h2>
+<h3>El asistente de configuración</h3>
+<p>Se abre solo la primera vez y cuando quieras desde Opciones, «Asistente de configuración inicial». Tiene ocho pasos cortos: bienvenida e idioma, tu perfil de jugador, los complementos del perfil (una mano, mando adaptativo, un oído, altavoces, braille, voz de Windows), sonido y auriculares (volumen, música, cómo escuchas, prueba de delante, derecha, detrás e izquierda y el laboratorio de sonido 3D), la voz (cuánto habla el juego, voz de Windows y su velocidad, lenguaje sencillo), el nivel de ayudas (muchas, normales, pocas o ninguna, la dificultad, la dificultad adaptativa y retirar las ayudas al mejorar) y el teclado o el mando. Cada paso tiene «Siguiente», «Atrás» (también con <kbd>Escape</kbd>) y «Saltar el resto del asistente»; lo que ya hayas elegido se queda. <kbd>F1</kbd> explica cada opción. Al final puedes ir directamente a los tutoriales o al campo de tiro.</p>
+<p>La velocidad de la voz solo cambia la voz de Windows. Si usas NVDA, JAWS o Narrador, la velocidad la decide tu lector.</p>
+<h3>Campo de tiro y retos de oído</h3>
+<p>En Aprender y ayuda, «Campo de tiro y retos de oído». Es práctica sin presión, con puntuación hablada y medallas de bronce, plata y oro que se guardan en tu perfil (la opción «Tus medallas» las lee).</p>
+<ul>
+<li><strong>Campo de tiro</strong> (recluta, veterano y élite): cada blanco suena desde su sitio con un golpe metálico. Gira con las flechas izquierda y derecha (con <kbd>Mayúsculas</kbd>, de grado en grado) hasta oírlo justo delante y dispara con <kbd>Espacio</kbd> o <kbd>Intro</kbd>. Si fallas, la voz dice si el blanco está más a la derecha o a la izquierda. <kbd>C</kbd> dice la puntuación y <kbd>Escape</kbd> termina. Con el mando: cruceta para girar y A para disparar. En veterano cada blanco se va a los diez segundos, y en élite además se mueve.</li>
+<li><strong>¿De dónde viene el disparo?</strong>: elige entre ocho direcciones.</li>
+<li><strong>¿Qué arma es?</strong>: elige entre cuatro armas.</li>
+<li><strong>¿A qué distancia?</strong>: cerca, media distancia, lejos o muy lejos.</li>
+<li><strong>¿Qué vehículo se acerca?</strong>: elige entre cuatro vehículos.</li>
+</ul>
+<p>En los retos, «Repetir el sonido» lo vuelve a tocar. Cuanto antes contestes, más puntos. Los sonidos son los del pack que tengas elegido.</p>
+<h3>Glosario militar</h3>
+<p>En Aprender y ayuda, «Glosario militar»: más de cuarenta palabras del juego y de la guerra (flanquear, supresión, ticket, cota, emboscada...). Las flechas los recorren, <kbd>F1</kbd> dice la definición, <kbd>Intro</kbd> la lee con un ejemplo y una letra salta a los que empiezan por ella. «Buscar un término» busca una palabra en los nombres y en las definiciones.</p>
+<h3>Repetir la última instrucción y pedir una pista</h3>
+<p>En cualquier partida, tutorial, misión o campaña:</p>
+<ul>
+<li><kbd>Mayúsculas</kbd> + <kbd>K</kbd>: repite la última instrucción u orden: el paso del tutorial, el objetivo de la misión con su briefing o la última orden que te han dado por radio. La <kbd>K</kbd> sola sigue diciendo el objetivo actual y hacia dónde está.</li>
+<li><kbd>Mayúsculas</kbd> + <kbd>O</kbd>: pide una pista sobre qué hacer ahora.</li>
+</ul>
+<p>Además, si llevas un rato sin avanzar (sin cumplir un objetivo, sin acercarte a él, sin capturar nada), el juego te da una pista según lo que pasa: el paso del tutorial que falta, hacia dónde está el objetivo y cómo poner la baliza, qué hacer si algo te corta el paso o cómo encontrar una bandera. El tiempo se elige en Opciones, Avisos, «Dar una pista si llevas un rato sin avanzar» (de fábrica, tres minutos; «nunca» las quita). Con el mando, las dos acciones están en la lista de todas las acciones.</p>
+<h3>Dificultad adaptativa</h3>
+<p>Opcional y apagada de fábrica: Opciones, El enemigo, «Dificultad adaptativa». Si caes muchas veces, el enemigo apunta y reacciona un poco peor; si no caes y vas abatiendo enemigos, un poco mejor. Nunca más de lo que dice <code>data/datos/ia.json</code> (sección <code>ajuste_dinamico</code>, de fábrica un 15 % arriba o abajo), los cambios solo llegan cuando nadie te está disparando y la voz los anuncia siempre. El nivel se guarda para la partida siguiente. Solo sin conexión.</p>
+<h3>Ayudas que se retiran cuando mejoras</h3>
+<p>Opcional y apagado de fábrica: Opciones, Juego y ayudas, «Retirar las ayudas cuando mejoras». Si ganas tres partidas seguidas se quitan la recarga y el cambio de arma automáticos; con muchas bajas en varias partidas seguidas, el disparo automático y el giro automático de la mira; y tras cinco partidas sin caerte, la protección contra caídas. Al terminar la partida la voz te dice qué se ha quitado y por qué. «Volver a activar las ayudas retiradas», en el mismo menú, las devuelve. Las reglas están en <code>data/datos/aprendizaje.json</code>.</p>
+<h3>Registro para probadores</h3>
+<p>Para quien prueba el juego con el autor: Opciones, General, «Registro anónimo para probadores» (apagado de fábrica). Guarda en <code>data/logs</code> un archivo que empieza por <code>pruebas_</code> con datos anónimos: tiempo hasta cada objetivo, muertes por caída, cuántas veces usas el radar y las ayudas, y los menús donde te atascas. No guarda tu nombre ni nada personal y nunca se envía solo: si quieres ayudar, lo mandas tú a mano. «Abrir la carpeta del registro de pruebas» abre la carpeta.</p>
+
+<h2 id="perfiles">Perfiles de jugador</h2>
+<p>Un perfil de jugador es un conjunto de opciones pensado para un tipo de persona: cambia muchas opciones a la vez y después puedes ajustar cada una a mano. Se elige la primera vez que abres el juego y, cuando quieras, en Opciones, la primera opción: «Perfil de jugador», que dice el perfil que tienes.</p>
+<ol>
+<li>Recorre los perfiles con las flechas. <kbd>F1</kbd> dice qué hace cada uno.</li>
+<li>Pulsa <kbd>Intro</kbd> en el que quieras. Se abre el menú de complementos.</li>
+<li>Marca con <kbd>Intro</kbd> los complementos que necesites además del perfil. Cada uno dice si está marcado.</li>
+<li>Elige «Aplicar el perfil». Se dice cuántas opciones han cambiado.</li>
+</ol>
+<p>Los doce perfiles:</p>
+<ul>
+<li><strong>Primera vez</strong>: nunca has jugado a un juego así. Todo va más despacio, los enemigos tardan en reaccionar, el juego explica cada tecla y te guía hacia el objetivo.</li>
+<li><strong>Ciego con experiencia</strong>: ya juegas audiojuegos. El juego habla poco, va a velocidad normal y las ayudas están en las teclas, no en avisos constantes.</li>
+<li><strong>Realismo total</strong>: sin ayuda de puntería ni radar de enemigos, con fuego amigo, enemigos que flanquean y más daño. Solo tu oído.</li>
+<li><strong>Baja visión</strong>: letra muy grande en amarillo sobre negro, pantalla completa, todo lo que se dice escrito y un mapa sencillo de alto contraste. La voz sigue activa.</li>
+<li><strong>Audición reducida</strong>: oyes poco o pierdes los agudos. Las señales suenan más graves y claras, se realzan los agudos, baja el ruido de fondo, la dirección de los disparos se dice en voz y el mando vibra con los peligros.</li>
+<li><strong>Oigo por un solo oído</strong>: todo suena por los dos lados. Un tono distinto marca lo que viene de la izquierda o de la derecha, la voz dice la dirección y el mando vibra del lado del peligro.</li>
+<li><strong>Una mano o movilidad reducida</strong>: nada que mantener pulsado. Avanzar, correr y disparar se activan y se paran con una pulsación, el arma se recarga sola y los enemigos reaccionan más despacio.</li>
+<li><strong>Temblor o pulsaciones sin querer</strong>: el juego ignora las pulsaciones repetidas sin querer, las teclas repiten más despacio, las palancas tienen más margen y reaparecer se confirma con una pregunta.</li>
+<li><strong>Ayuda para recordar y concentrarse</strong>: el juego te recuerda el objetivo cada dos minutos, usa frases cortas, quita sonidos que distraen y se para cuando cambia lo que tienes que hacer.</li>
+<li><strong>Infantil</strong>: para niñas y niños. Sin gritos ni sonidos crudos, volumen moderado para cuidar el oído, frases sencillas, distancias en pasos y un aviso para descansar cada 45 minutos.</li>
+<li><strong>Juego tranquilo</strong>: más tiempo para todo, sonidos agudos realzados y señales más graves, teclas que no se repiten solas y el objetivo recordado a menudo.</li>
+<li><strong>Personalizado</strong>: tus propios ajustes. Elegirlo no cambia nada.</li>
+</ul>
+<p>Los siete complementos: juego con la mano izquierda, juego con la mano derecha, mando adaptativo o pulsadores, oigo por un solo oído, juego con altavoces sin auriculares, uso línea braille y prefiero la voz de Windows.</p>
+<p>Todo lo que hace cada perfil son opciones normales del menú Opciones: después de aplicarlo puedes cambiar cualquiera. En cuanto cambias una opción suelta, el perfil pasa a llamarse «Personalizado», porque ya no es exactamente el que elegiste.</p>
+
+<h2 id="opciones">Opciones</h2>
+<p>Los cambios se guardan al momento. Algunos se aplican al volver a abrir el juego, y lo dice su ayuda (<kbd>F1</kbd>). El menú tiene, en este orden: Perfil de jugador, General, Sonido y música, Juego y ayudas, Avisos, El enemigo, Controles y automatismos, Pantalla, Teclas, Mando, Actualizaciones y Volver a las opciones de fábrica.</p>
+<h3>General</h3>
+<ul>
+<li>Idioma: español o inglés (al volver a abrir el juego). Los menús y los mensajes cambian de idioma; este manual está en español.</li>
+<li>Tu nombre de soldado (hasta 24 letras), el que ven los demás en red.</li>
+<li>Cuánto habla el juego: mucho, normal o poco.</li>
+<li>Usar la voz de Windows aunque haya lector de pantalla (al volver a abrir).</li>
+<li>Anuncios automáticos: zonas, altura, velocidad y rumbo al girar.</li>
+<li>Decir la posición en los menús, como «3 de 8».</li>
+<li>Menús cíclicos: tras la última opción se vuelve a la primera.</li>
+</ul>
+<h3>Sonido y música</h3>
+<ul>
+<li>Volúmenes (un submenú): general, efectos y armas, vehículos, ambiente, señales de orientación, menús y música. Al final, <strong>Restablecer volúmenes accesibles</strong> pone unos volúmenes pensados para oír bien lo importante: efectos algo bajos, ambiente y música bajos, señales y alertas al máximo, apartar lo menos importante «bastante» y el limitador activado.</li>
+<li>Mezcla, oídos y propagación (un submenú, ver <a href="#mezcla">Mezcla, oídos y propagación</a>).</li>
+<li>Música activada o no.</li>
+<li>Pack de sonidos (ver <a href="packs.html">la guía de packs</a>). De fábrica, «Grabaciones reales (CC0)»; los sonidos sintetizados por el juego están en la lista como «Sonidos generados». Los mods pueden traer más packs.</li>
+<li>Motor de sonido: automático, envolvente binaural con OpenAL o estéreo sencillo (al volver a abrir). El automático usa OpenAL si funciona y, si no, el estéreo.</li>
+<li>HRTF binaural: desactívalo si usas altavoces (al volver a abrir).</li>
+<li>Bajar los efectos mientras habla la voz.</li>
+<li>Sonidos tapados por paredes y relieve (oclusión).</li>
+<li>Decir también de dónde vienen los disparos.</li>
+<li>Sonido mono, para quien oye por un solo oído.</li>
+<li>Voces grabadas de radio, gritos y mando.</li>
+<li>Leer también con el lector los mensajes de radio grabados.</li>
+<li>Cuánto bajan los efectos mientras habla la voz: 0, 25, 50, 75 o 90 por ciento.</li>
+<li>Equilibrio entre los oídos: todo a la izquierda, más a la izquierda, centrado, más a la derecha o todo a la derecha. Para quien oye peor por un oído: desplaza los sonidos hacia el otro.</li>
+<li>Ecualización: plana, realzar los agudos o suavizar los agudos. Realzar los agudos ayuda con la pérdida de audición en los agudos; suavizarlos, a quien le molestan los sonidos chillones. Se aplica al momento.</li>
+<li>Cuánto se realzan o suavizan los agudos: de 2 a 12 decibelios.</li>
+<li>Rango dinámico: completo (máximo realismo), normal, reducido (lo flojo se oye más) o nocturno (nada suena muy fuerte). El reducido ayuda si oyes poco o juegas con altavoces; el nocturno, si juegas de noche o con niños cerca.</li>
+<li>Con sonido mono, marcar el lado de las amenazas: no, con un tono (agudo a la derecha, grave a la izquierda) o diciendo izquierda o derecha. Para quien oye por un solo oído y usa el sonido mono.</li>
+<li>Tomas distintas en cada disparo: desactivado de fábrica, cada arma suena siempre igual (con un cambio de tono casi imperceptible) y la reconoces por el oído. Activado, alterna varios tiros de la misma grabación: más variado, pero cada disparo suena algo distinto. Las explosiones, los impactos y los pasos varían siempre.</li>
+<li>Retraso del sonido con la distancia: lo lejano llega más tarde, como en la realidad (un cañón a un kilómetro se oye unos tres segundos después). Activado de fábrica; desactívalo si prefieres oírlo todo al instante.</li>
+<li>Simplificar la mezcla en combate: en combate bajan el ambiente y la música para oír lo importante. Útil si te cuesta separar los sonidos.</li>
+<li>Volumen de las alertas (granadas, balas que pasan, daño y peligro), aparte de los demás efectos.</li>
+<li>La última línea dice qué motor de sonido está en uso.</li>
+</ul>
+<h3 id="mezcla">Mezcla, oídos y propagación</h3>
+<p>El juego ordena lo que suena por importancia: primero la voz y los avisos de peligro (granada a tus pies, balas que pasan, daño), después las voces de radio y el chat de voz, luego los disparos y explosiones cercanos, los vehículos y, al final, el ambiente y la música. Cuando suena algo importante, lo de menos importancia baja un momento para que se entienda, y vuelve poco a poco. Las señales de orientación (baliza, radar, puntería) no bajan nunca. Además hay un número máximo de sonidos de cada tipo a la vez: en un bombardeo con 32 soldados, si llegan más disparos de los que caben, se quita el más lejano y flojo, así que lo cercano siempre se oye.</p>
+<ul>
+<li><strong>Apartar lo menos importante cuando suena lo crítico</strong>: nada, poco, medio, bastante (de fábrica) o mucho.</li>
+<li><strong>Limitador de picos</strong>: evita que la suma de muchos disparos y explosiones sature y distorsione. Baja un instante el conjunto lo justo; la voz, los avisos y las señales no bajan. Activado de fábrica.</li>
+<li><strong>Sonido que rodea las paredes</strong>: un disparo detrás de una esquina o dentro de una casa se oye llegar por la puerta o por la esquina, más claro que a través de la pared, y desde ese lado. Si el rodeo es muy largo, suena apagado a través de la pared, como antes. Necesita «Sonidos tapados por paredes y relieve». Activado de fábrica.</li>
+<li><strong>Supresión</strong>: cuando te pasan balas cerca, los disparos y el ambiente se apagan (como si te taparas los oídos) y se oyen tu respiración y tu latido; vuelve a la normalidad en unos segundos. Desactivada, poca, media (de fábrica), bastante o mucha. La voz, los avisos y las señales no se apagan nunca. Los perfiles de audición reducida la traen desactivada, y los de un oído, tranquilo, memoria, infantil y primera vez, baja.</li>
+<li><strong>Agudos del oído izquierdo</strong> y <strong>Agudos del oído derecho</strong>: de menos 12 a más 12 decibelios. Más realza los agudos de ese oído (pérdida de audición en los agudos); menos los suaviza. Se suma a la ecualización general. Con auriculares y sonido envolvente, cada sonido toma el ajuste del lado del que viene (uno de frente, la media de los dos); con el motor estéreo es exacto para cada oído.</li>
+<li><strong>Volumen del oído izquierdo</strong> y <strong>Volumen del oído derecho</strong>: de menos 12 a más 6 decibelios. A diferencia del equilibrio, no mueve los sonidos de sitio.</li>
+<li><strong>HRTF</strong>: dice el perfil de cabeza en uso y abre «Elegir el HRTF» (ver el <a href="#laboratorio">laboratorio</a>).</li>
+</ul>
+<h3>Juego y ayudas</h3>
+<ul>
+<li>Dificultad por defecto de los bots: fácil (recluta), normal (regular), difícil (veterano), élite o personalizado.</li>
+<li>Ayuda de puntería: ninguna, tono guía, tono y elegir blanco, o además seguir al blanco al disparar.</li>
+<li>Correr por defecto (Mayúsculas para andar).</li>
+<li>Radar de contactos (<kbd>N</kbd>): enemigos a la vista y compañeros, solo compañeros, o desactivado. Sin radar de enemigos el juego es más realista: solo cuenta lo que oyes.</li>
+<li>Velocidad del juego: la mitad, tres cuartos o normal. Todo pasa más despacio, para aprender; solo en las partidas sin conexión.</li>
+<li>Invertir el cabeceo del avión.</li>
+<li>Velocidad de giro: de 45 a 240 grados por segundo.</li>
+<li>Soldados por equipo y tickets por defecto.</li>
+<li>Fuego amigo (de fábrica, desactivado).</li>
+<li>Asistencia de navegación, en cuatro niveles: solo las consultas de siempre; además, <kbd>Control</kbd> + <kbd>V</kbd> te gira hacia el siguiente tramo de la baliza (de fábrica); además, la baliza pita más rápido cuando vas bien encarado; y además, la baliza se pone sola hacia el objetivo de la misión. Los niveles altos son para quien empieza o se desorienta con facilidad.</li>
+<li>Disparo automático con el blanco fijado: con la ayuda de puntería en nivel 2 o 3, el arma dispara sola cuando la mira está sobre el blanco. Para quien no puede apuntar y disparar a la vez.</li>
+<li>Margen para dar el blanco por fijado: de 1 a 8 grados. Más margen, más fácil.</li>
+<li>Fuerza con que la mira sigue al blanco (nivel 3 de la ayuda de puntería): 25, 50, 75 o 100 por ciento.</li>
+<li>Pausa automática sin conexión: no (solo con <kbd>Escape</kbd>), al abrir menús (de fábrica), o al abrir menús y con cada objetivo nuevo, para que te dé tiempo a escucharlo.</li>
+<li>Daño que recibes: ninguno, 25, 50, 75, 100 o 150 por ciento. Una ayuda para aprender sin presión; solo en partidas sin conexión.</li>
+</ul>
+<h3>Avisos</h3>
+<ul>
+<li>Recordar el objetivo: nunca, o cada 1, 2, 3, 5 o 10 minutos si no ha cambiado.</li>
+<li>Avisar al empezar el último cargador.</li>
+<li>Avisar de la vida al bajar de: 50 y 25 (de fábrica), 75, 50 y 25, solo 30, o nunca.</li>
+<li>Sugerir un descanso: nunca, cada media hora, cada 45 minutos, cada hora o cada hora y media de juego.</li>
+<li>Contenido suave: sin quejidos ni sonidos crudos.</li>
+<li>Tiempo mínimo entre avisos: de medio segundo a 10 segundos. Más tiempo, menos avisos seguidos; útil si se te acumulan.</li>
+<li>Explicaciones de teclas: siempre, la primera vez (de fábrica) o nunca.</li>
+<li>Lenguaje sencillo: avisos más cortos, solo con lo esencial. Para quien se satura con frases largas, para niños o para jugar más deprisa.</li>
+<li>Radar automático: nunca, o cada 10, 20, 30 o 60 segundos el juego dice el radar sin que pulses <kbd>N</kbd>.</li>
+<li>Distancias en metros o en pasos.</li>
+<li>Cómo se dicen las direcciones: como un reloj («a las 3», de fábrica), con lados («delante a la derecha»), en grados («40 grados a la derecha») o con los puntos cardinales.</li>
+<li>Distancias exactas: «32 metros». Si la desactivas, se dice cerca, media distancia o lejos.</li>
+<li>Línea braille: todo, solo lo esencial de cada mensaje, o solo lo importante. Para no llenar la línea braille con avisos menores.</li>
+</ul>
+<h3>El enemigo</h3>
+<p>Rapidez de reacción, puntería y agresividad del enemigo, y si puede rodearte y flanquear. Solo en las partidas sin conexión. Ver <a href="#enemigo">Cómo piensa el enemigo</a>.</p>
+<h3>Controles y automatismos</h3>
+<ul>
+<li>Avance automático: una pulsación de <kbd>W</kbd> para empezar a avanzar y otra para parar.</li>
+<li>Correr con una pulsación en vez de mantener.</li>
+<li>Disparar con una pulsación en vez de mantener: una pulsación de <kbd>Espacio</kbd> empieza a disparar y otra para.</li>
+<li>Ignorar pulsaciones repetidas sin querer: no, 150, 250, 350 o 500 milisegundos. La misma tecla dentro de ese tiempo no cuenta. Pensado para el temblor.</li>
+<li>Tiempo que hay que mantener una tecla para que cuente: nada, 80, 150, 250 o 400 milisegundos. Así no cuentan los roces sin querer.</li>
+<li>Repetición de teclas: cuánto espera una tecla mantenida antes de empezar a repetirse (de 250 a 1.500 milisegundos) y a qué ritmo se repite. Más lento si se te repiten las teclas sin querer.</li>
+<li>Modificadores pegajosos: <kbd>Mayúsculas</kbd>, <kbd>Control</kbd> y <kbd>Alt</kbd> se pulsan y se sueltan antes de la otra tecla, sin mantenerlos. Para jugar con una mano o con un solo dedo.</li>
+<li>Esquema de teclado (ver más abajo): completo, mano derecha, mano izquierda o sencillo.</li>
+<li>Confirmar reaparecer: pulsando dos veces <kbd>F11</kbd> (de fábrica) o con una pregunta de sí o no.</li>
+<li>Protección contra caídas y agua profunda: a pie, el juego no te deja caer por un desnivel peligroso ni meterte en agua profunda sin insistir.</li>
+<li>Recoger la munición de los caídos al pasar, sin pulsar nada.</li>
+<li>Recargar solo.</li>
+<li>Cambiar de arma solo al quedarte sin munición.</li>
+</ul>
+<h4>Esquemas de teclado</h4>
+<ul>
+<li><strong>Completo</strong>: las teclas de siempre.</li>
+<li><strong>Mano derecha</strong>: añade el teclado numérico a tus teclas. El 8 y el 2 avanzan y retroceden, el 4 y el 6 giran, el 7 y el 9 dan pasos laterales, el 0 dispara, Intro del teclado numérico usa, el más recarga, el menos agacha, el asterisco lanza una granada, la barra pasa a la siguiente arma, el 5 abre la lista de todas las acciones, el punto dice tu estado, el 1 corre y el 3 te tumba.</li>
+<li><strong>Mano izquierda</strong>: todo alrededor de W, A, S y D. A y D giran en vez de dar pasos; Q y E dan pasos laterales; F o Intro usan; el acento grave (la tecla a la izquierda del 1) abre la lista de todas las acciones; Mayúsculas más Q es el escáner y Mayúsculas más E saca el equipo de tu clase.</li>
+<li><strong>Sencillo</strong>: tus teclas de siempre, y además el acento grave o Control más Intro abren la lista de todas las acciones, desde la que se hace cualquier cosa con las flechas e Intro.</li>
+</ul>
+<p>La lista de teclas (<kbd>F1</kbd> en la partida y Opciones, Teclas) dice las del esquema que uses.</p>
+<h3>Pantalla</h3>
+<ul>
+<li>Tamaño de la letra: de 20 a 120.</li>
+<li>Colores: normales, alto contraste, amarillo sobre negro o negro sobre blanco.</li>
+<li>Pantalla completa.</li>
+<li>Escribir en pantalla lo que dice la voz (subtítulos), activado de fábrica.</li>
+<li>Flechas grandes hacia los sonidos importantes: un indicador grande en la parte baja de la pantalla señala de dónde viene cada sonido importante. Para quien ve algo y oye poco.</li>
+<li>Mapa sencillo de alto contraste en la partida, a la derecha de la pantalla: tú, con una flecha hacia donde miras, las banderas con el color de su dueño y los enemigos que tu equipo ve. Para baja visión.</li>
+<li>Sin destellos ni parpadeos (activado de fábrica). Para quien es sensible a la luz que parpadea.</li>
+<li>Tono de las señales de orientación: muy grave, grave, algo grave, normal o agudo. Más grave si pierdes audición en los agudos.</li>
+</ul>
+<h3>Mando</h3>
+<p>Opciones del mando y asignación de sus botones: ver <a href="#mando">Jugar con mando</a>.</p>
+<h3>Teclas</h3>
+<p>Todas las acciones de la partida con sus teclas. <kbd>Intro</kbd> sobre una para cambiarla; al final, «Volver todas a las de fábrica». Ver <a href="teclas.html">la lista de teclas</a>.</p>
+<h3>Actualizaciones</h3>
+<ul>
+<li>Buscar actualizaciones al abrir el juego.</li>
+<li>Buscar en: el servidor del juego, GitHub, los dos (gana la versión más nueva y, si uno falla, se usa el otro) o una dirección personalizada.</li>
+<li>Dirección personalizada del archivo version.json, para la opción anterior.</li>
+<li>Buscar ahora.</li>
+</ul>
+<h3>Volver a las opciones de fábrica</h3>
+<p>Pide confirmación. Tu perfil se conserva.</p>
+
+<h2 id="laboratorio">Laboratorio de sonido 3D y aprender los sonidos</h2>
+<h3>Laboratorio de sonido 3D</h3>
+<ul>
+<li><strong>Recorrido guiado</strong>: suena un tono desde ocho direcciones y tres alturas, y se dice cuál es cada una.</li>
+<li><strong>Prueba: adivina la dirección</strong>: diez sonidos desde direcciones al azar; eliges de dónde vienen. Al final se dicen los aciertos y se guardan en tu perfil. Si fallas mucho delante y detrás, revisa que llevas auriculares y que el HRTF está activado, o activa el apoyo verbal de dirección.</li>
+<li><strong>Distancias</strong>: el mismo sonido muy cerca, cerca, a media distancia, lejos y muy lejos.</li>
+<li><strong>Elegir el HRTF: tu perfil de cabeza</strong>: el HRTF es cómo calcula el juego el sonido envolvente según llegue de delante, de detrás, de arriba o de un lado; cada cabeza oye distinto. Pulsa Intro en uno («HRTF 1 de 4: predeterminado, medido en una persona») y sonará un golpe que da una vuelta a tu cabeza, empezando delante y girando hacia la derecha. Escucha si lo oyes bien delante y detrás, prueba los demás y elige «Guardar el HRTF en prueba» con el que mejor te sitúe; se pondrá solo cada vez que abras el juego. Si sales sin guardar, vuelve el que tenías. De serie hay cuatro: el predeterminado de OpenAL Soft (medido en una persona real) y tres calculados con un modelo de cabeza pequeña, mediana y grande. Puedes añadir otros: copia archivos <code>.mhr</code> en la carpeta <code>data\hrtf</code> y vuelve a abrir el juego (lo explica el archivo <code>LEEME.txt</code> de esa carpeta). Solo funciona con el motor envolvente con OpenAL y el HRTF activado.</li>
+<li><strong>Señales de orientación</strong>: las señales fijas del juego.</li>
+<li>La última línea dice el motor de sonido y si es binaural.</li>
+</ul>
+<h3>Aprender los sonidos</h3>
+<p>Todos los sonidos del juego por grupos (armas, explosiones, impactos, cuerpo y movimiento, vehículos, ambientes, partida, orientación y menús), con lo que significa cada uno, incluidos los de realismo: casquillos, cerrojo, rebotes, disparos y explosiones lejanos, metralla, arranque de motor, pasada de avión, sirena antiaérea y respiración. <kbd>Intro</kbd> reproduce el sonido. También hay un buscador por palabra.</p>
+
+<h2 id="perfil">Tu perfil</h2>
+<p>Partidas, victorias y derrotas, bajas, caídas, capturas, minutos jugados, tutoriales hechos, misiones cumplidas y el resultado de la última prueba de dirección del laboratorio.</p>
+
+<h2 id="generadores">Generadores de mapas y misiones</h2>
+<p>Desde el grupo Crear del menú principal puedes crear mapas y misiones nuevos con menús hablados, oír su descripción, recorrerlos con el explorador y guardarlos para jugarlos. Están explicados en <a href="generadores.html">la guía de los generadores</a>.</p>
+<p>El generador de misiones tiene cuatro plantillas nuevas, pensadas para Vietnam pero válidas en cualquier mapa:</p>
+<ul>
+<li><strong>Emboscada</strong>: de noche o al atardecer, a veces con lluvia o niebla. Llegar a un punto del camino, abatir a los enemigos que pasan por sorpresa y aguantar 90 segundos su reacción. Se propone la clase apoyo.</li>
+<li><strong>Asalto en helicóptero</strong>: llegar en helicóptero a la zona de aterrizaje junto a una bandera enemiga, tomarla y defenderla dos minutos. El mapa lleva helipuertos.</li>
+<li><strong>Evacuación</strong>: defender tres minutos una zona de aterrizaje propia rodeada y abatir a ocho enemigos hasta que llegue la evacuación. El mapa lleva helipuertos.</li>
+<li><strong>Limpieza de túneles</strong>: encontrar y volar la entrada principal de un túnel y un depósito subterráneo, y aguantar un minuto para salir con vida. Se propone la clase ingeniero.</li>
+</ul>
+
+<h2 id="multijugador">Multijugador</h2>
+<h3>Buscar partidas</h3>
+<p>Menú principal, Jugar, Multijugador, «Buscar partidas». El juego pregunta a los servidores de tu red local y, si hay uno configurado, al listado público de Internet. Cada servidor se lee así: «Frente Hispano. Conquista, Stalingrado. 12 de 32. Ping 40. Reglas: asistido, sin aviones. Principiantes. Chat de voz.» Las flechas recorren la lista, una letra salta al servidor cuyo nombre empieza por ella, <kbd>F5</kbd> vuelve a buscar e <kbd>Intro</kbd> abre el servidor: unirse, mirar como espectador o ver su clasificación de jugadores y de clanes. Al final de la lista, «Mostrar» filtra (solo para principiantes, con chat de voz, cooperativos, con sitio o todos a ciegas) y «Ordenar por» ordena por ping, jugadores o nombre.</p>
+<p>Los servidores marcados «Principiantes» son acogedores: todas las ayudas, sin fuego amigo y reaparición rápida. Son un buen sitio para empezar.</p>
+<h3>Unirse a una partida por su dirección</h3>
+<ol>
+<li>Menú principal, Jugar, Multijugador.</li>
+<li>«Dirección del servidor»: escribe la IP o el nombre del equipo que hace de servidor.</li>
+<li>«Puerto»: de fábrica, 27960.</li>
+<li>«Unirse».</li>
+</ol>
+<p>Entras en el equipo con menos personas; los bots dejan su sitio a las personas que llegan. Puedes entrar con la partida empezada. Si se corta la conexión, se dice y el juego intenta reconectar solo, seis veces seguidas; el servidor te guarda el sitio dos minutos, así que si lo consigue vuelves con el mismo soldado. Si no, se dice que no se ha podido reconectar: pulsa <kbd>Escape</kbd> para salir.</p>
+<p>En red, el menú de <kbd>Escape</kbd> no para la partida: sigue mientras lo usas. El marcador completo puede tardar un momento en llegar del servidor.</p>
+<p>Al entrar se dicen las reglas del servidor, por ejemplo «Reglas: Competitivo, fuego amigo, sin fijación de blanco». Las ayudas que el servidor no permite se apagan solas mientras dura la partida y vuelven al salir. Con la regla «Todos a ciegas» nadie ve el mapa visual: es un reto también para quien ve.</p>
+<h3>Chat de voz y radio de escuadra</h3>
+<ul>
+<li><kbd>Alt</kbd> + <kbd>V</kbd>: hablar a los que están cerca. Tu voz sale de tu soldado, en 3D: la oyen los que están a menos de unos 60 metros, también el enemigo si las reglas del servidor lo permiten.</li>
+<li><kbd>Alt</kbd> + <kbd>R</kbd>: hablar por la radio de tu escuadra. Se oye en todo el mapa, con filtro de radio, solo en tu escuadra. Suena el clic de la radio al empezar y, si quieres, se dice quién habla.</li>
+<li>Con mando: el botón Compartir (Xbox), el del micrófono (PlayStation) o el de captura (Nintendo) habla a los cercanos, y el panel táctil por la radio. Se pueden cambiar en Opciones, Mando.</li>
+<li>De fábrica se habla mientras mantienes la tecla o el botón. En Opciones, Red y comunidad, «Cómo se habla», puedes elegir que una pulsación empiece y otra acabe.</li>
+<li>Necesitas un micrófono y el módulo sounddevice (viene con el juego). Sin él no puedes hablar, pero sí oír a los demás.</li>
+</ul>
+<h3>Chat de texto</h3>
+<p><kbd>F9</kbd> escribe a todos, <kbd>F10</kbd> a tu equipo y <kbd>Mayúsculas</kbd> + <kbd>F9</kbd> a tu escuadra. Los mensajes se leen con una voz de Windows distinta para cada canal (la de escuadra, con filtro de radio) y los efectos bajan mientras suenan. En Opciones, Red y comunidad, puedes elegir la voz de cada canal o leerlos con tu lector de pantalla.</p>
+<h3>El menú de red de la partida</h3>
+<p><kbd>Alt</kbd> + <kbd>M</kbd> (con mando, Vista y el botón Compartir) abre el menú de red y comunidad: jugadores (para silenciar o volver a oír a alguien), reglas del servidor, cambiar de escuadra, activar o quitar el chat de voz, quién está hablando, tus estadísticas en el servidor, las clasificaciones de jugadores y de clanes, el parte de guerra y la administración del servidor.</p>
+<h3>Votar el siguiente mapa</h3>
+<p>Al terminar una partida se abre «Vota el siguiente mapa»: flechas para elegir e <kbd>Intro</kbd> para votar (puedes cambiar el voto). Se dice cuánto queda a los 10 y a los 5 segundos. Gana el más votado; si empatan, el siguiente de la rotación. Después empieza la partida nueva en el mismo servidor sin salir.</p>
+<h3>Cooperativo contra bots</h3>
+<p>Dos a cuatro personas, en el mismo equipo, contra la inteligencia artificial. Al crear la partida, «Cooperativo contra bots» ofrece:</p>
+<ul>
+<li>Modo oleadas: defendéis vuestra base de oleadas de enemigos cada vez más grandes. Entre oleada y oleada hay un respiro que se anuncia por radio. Las vidas (tickets) son de todo el grupo.</li>
+<li>Una misión: cualquiera del grupo puede cumplir cada objetivo.</li>
+<li>Una campaña entera: misión tras misión; si perdéis, se repite la misma.</li>
+</ul>
+<h3>Espectador y repeticiones</h3>
+<p>«Mirar como espectador» entra sin jugar. <kbd>Tab</kbd> sigue al siguiente soldado y <kbd>Mayúsculas</kbd> + <kbd>Tab</kbd> al anterior; <kbd>T</kbd> pasa al oyente libre, que se mueve con las teclas de andar y girar. Las teclas de información funcionan como siempre.</p>
+<p>Las partidas sin conexión se graban solas (Opciones, Red y comunidad). En Multijugador, «Repeticiones», eliges una y la vuelves a oír con todo su sonido: <kbd>Tab</kbd> sigue a otro soldado, <kbd>T</kbd> oyente libre, <kbd>R</kbd> pausa, <kbd>1</kbd> a <kbd>5</kbd> la velocidad (de la mitad a ocho veces), <kbd>Coma</kbd> y <kbd>Punto</kbd> saltan 30 segundos atrás o adelante y <kbd>K</kbd> dice en qué minuto estás. <kbd>F1</kbd> lo repite.</p>
+<h3>Progreso, rangos, insignias y clanes</h3>
+<p>Ganas experiencia por las bajas y las banderas, pero también por curar, reanimar, reparar, dar munición y arrastrar a los heridos. La experiencia da rangos históricos de cada ejército (soldado, cabo, sargento...; Gefreiter o Feldwebel con Alemania; Yefreytor o Serzhant con la Unión Soviética) e insignias, nunca ventajas. Con el rango se desbloquean variantes de época de algunas armas: mismo rendimiento, solo cambia el nombre. Todo está en Multijugador, «Mi progreso»: tus estadísticas, la etiqueta de tu clan (hasta 6 letras, sale en los servidores y suma tus estadísticas a las del clan), las variantes de época y la clasificación local. En red, cada servidor guarda sus propias estadísticas y clasificaciones.</p>
+<p>Los eventos de la comunidad (fines de semana de puntos dobles, aniversarios de batallas) se anuncian al empezar y están en Multijugador, «Eventos de hoy».</p>
+<h3>Crear una partida en tu equipo</h3>
+<p>«Crear una partida en este equipo» abre un servidor dentro del juego y te une a él. Eliges mapa, modo, bots por equipo (de 0 a 16), tickets y dificultad. Los demás se unen con tu IP y el puerto. «Cerrar el servidor de este equipo» lo cierra.</p>
+<h3>Servidor dedicado</h3>
+<p>El servidor dedicado no tiene ventana ni sonido: solo hace la partida para los demás. Ejecuta FrenteSonoroServidor.exe (en el código fuente, servidor.bat). Admite estas opciones:</p>
+<ul>
+<li>--puerto: puerto TCP (27960 de fábrica).</li>
+<li>--mapas: identificadores de mapa separados por comas, por ejemplo valle_del_trigo,cabo_tormenta. De fábrica, todos los de serie salvo el Campo de Instrucción.</li>
+<li>--modo: conquista o equipos.</li>
+<li>--bots: soldados por equipo (12 de fábrica).</li>
+<li>--tickets: tickets por equipo (200).</li>
+<li>--dificultad: facil, normal, dificil, elite o personalizado.</li>
+<li>--max: máximo de personas conectadas (32).</li>
+<li>--nombre: nombre del servidor.</li>
+<li>--reglas: conjunto de reglas de data, datos, reglas.json: estandar, principiantes, asistido, competitivo, realista, sin_vehiculos, todos_a_ciegas o cooperativo. Puedes añadir los tuyos.</li>
+<li>--cooperativo: oleadas, mision:identificador o campana:identificador (por ejemplo campana:ww2_eeuu). Con --oleadas eliges cuántas y con --apoyo cuántos bots os ayudan.</li>
+<li>--operacion: una operación encadenada (por ejemplo overlord): el servidor juega sus días seguidos, el narrador cuenta cada día a todos, los tickets y blindados perdidos pasan al día siguiente y el progreso se guarda. Con --operacion-bando A (o B) todas las personas juegan juntas en el bando que ataca (o defiende) contra los bots.</li>
+<li>--guerra: guerra persistente, europa o pacifico. Cada partida mueve el frente, que se guarda; al entrar se lee el parte de guerra.</li>
+<li>--admin: contraseña de administrador. Con ella, desde el menú de red de la partida, Administración: expulsar, vetar y quitar vetos, pasar o cambiar de mapa, rotación de mapas y mensajes a todos.</li>
+<li>--grabar: guarda las partidas del servidor en data, repeticiones.</li>
+<li>--espectadores: máximo de espectadores (8).</li>
+<li>--publicar: dirección del listado público donde anunciar el servidor. En tu red local los jugadores lo encuentran solos.</li>
+<li>--listado: en vez de una partida, sirve el listado público de servidores (puerto 27970 de fábrica).</li>
+</ul>
+<p>Ejemplo: FrenteSonoroServidor.exe --puerto 27960 --mapas valle_del_trigo,cabo_tormenta --modo conquista --bots 12 --tickets 250</p>
+<p>Al acabar una partida, a los 25 segundos empieza otra en el siguiente mapa de la lista. Para jugar por Internet, abre el puerto TCP en el router hacia el equipo del servidor. Se cierra con <kbd>Control</kbd> + <kbd>C</kbd> en su ventana de consola.</p>
+<p>El servidor manda en todo: valida el movimiento, el daño, la munición, la cadencia, las capturas, los tickets y los asientos, y a cada jugador solo le cuenta lo que puede saber (los enemigos que su equipo ve o que oye muy cerca). Clientes y servidor deben tener la misma versión del protocolo; si no, el servidor lo dice al conectar.</p>
+
+<h2 id="actualizaciones">Actualizaciones</h2>
+<p>Al abrirse, el juego busca en segundo plano si hay una versión nueva (se puede desactivar en Opciones, Actualizaciones). También puedes buscarla desde el menú principal, en Acerca de y actualizaciones, «Buscar actualizaciones». Si la hay, te ofrece leer las novedades, actualizar ahora, más tarde u omitir esa versión.</p>
+<p>Al actualizar, el juego descarga el ZIP de la versión nueva, comprueba su firma digital, su tamaño y su huella SHA-256, se cierra, hace una copia de seguridad, instala la versión nueva sin tocar tus datos (opciones, perfil, teclas, tus mapas y misiones) y se vuelve a abrir solo. Si la versión nueva no arranca bien, se vuelve a la anterior. Nunca se instala una versión más antigua que la que tienes ni un archivo sin firma válida.</p>
+<p>De fábrica, el juego busca las versiones en el servidor del juego (https://xebolax.synology.me/FrenteSonoro/version.json). En Opciones, Actualizaciones, «Buscar en», puedes elegir GitHub, los dos o una dirección personalizada. Todas las versiones van firmadas: solo se instala lo que firma el autor, venga de donde venga. Desde el código fuente no se instala: hay que descargar la versión nueva.</p>
+
+<h2 id="mando">Jugar con mando</h2>
+<p>Se puede jugar con un mando de Xbox, PlayStation, Nintendo o compatible, a la vez que con el teclado. Basta con conectarlo, también con el juego abierto: se dice «Mando conectado» con su nombre, y «Mando desconectado» si se suelta. Todo lo que hace el mando se puede hacer con el teclado.</p>
+<h3>En los menús</h3>
+<ul>
+<li>Cruceta o palanca izquierda: moverse (arriba y abajo) y cambiar ajustes (izquierda y derecha). La palanca repite si la mantienes.</li>
+<li>A: aceptar. B o el botón Menú: volver. Y: ayuda de la opción, como <kbd>F1</kbd>. X: repetir el último mensaje. LB y RB: diez opciones arriba o abajo. Vista: primera opción.</li>
+</ul>
+<h3>En la partida</h3>
+<ul>
+<li>A pie, la palanca izquierda anda y da pasos laterales, y la derecha gira y sube o baja la mira.</li>
+<li>En un vehículo, la palanca izquierda acelera, frena y gira, y la derecha mueve la torreta o el arma.</li>
+<li>Pilotando, la palanca izquierda alabea y levanta o baja el morro, y la derecha lleva el acelerador (arriba y abajo) y el timón (izquierda y derecha). Con el asistente de vuelo activo, las palancas no mueven el avión.</li>
+<li>El gatillo derecho dispara y el izquierdo corre.</li>
+<li>Los botones hacen las mismas acciones que las teclas, con una asignación distinta a pie, en vehículo y pilotando. Por ejemplo, a pie: A salta, B agacha, X recarga, Y usa, LB lanza una granada, RB pasa a la siguiente arma, la cruceta elige blanco, escáner, baliza y radar, y el botón Menú abre la pausa.</li>
+<li>Manteniendo el botón Vista (Share o Crear en PlayStation, menos en Nintendo), los botones hacen una segunda acción: dónde estoy, brújula, banderas, marcador, tramo de la baliza, rumbo directo, objetivo, vehículos cercanos, radio, órdenes, ayuda de teclas, estado y repetir. Pulsado solo, Vista dice tu estado.</li>
+<li>Al caer, A o Y abren el menú de aparición.</li>
+<li>Todo lo que se hace con el teclado se puede hacer con el mando. Lo que no tiene botón propio está en la lista de todas las acciones: Vista y pulsar la palanca izquierda (en vehículo y pilotando, basta con pulsar la palanca izquierda). Ahí eliges la acción con la cruceta y A.</li>
+<li>Para escribir (tu nombre, una dirección, el chat): cruceta arriba y abajo eligen la letra, LB y RB saltan de diez en diez, derecha la escribe, izquierda borra, X lee lo escrito, A acepta y B cancela.</li>
+<li>En el explorador del mapa: la cruceta mueve el cursor, LB y RB cambian el paso (5, 25 o 100 metros), X dice dónde está el cursor, Y dos veces abre la lista de lugares, Vista vuelve a tu posición, A pone la baliza y B sale.</li>
+<li>El mando vibra al recibir daño y con explosiones cercanas, más cuanto más cerca.</li>
+<li>Cambiar de soldado de tu pelotón: mantén Vista y pulsa Y.</li>
+<li>Siguiente arma: RB a pie, en vehículo y pilotando.</li>
+</ul>
+<p>La lista completa de botones de fábrica está en <a href="teclas.html#mando">la lista de teclas</a>.</p>
+<h3>Opciones del mando</h3>
+<p>En Opciones, Mando:</p>
+<ul>
+<li>Si hay un mando conectado y cuál.</li>
+<li>Usar el mando (se puede desactivar sin desconectarlo).</li>
+<li>Nombres de los botones: automático según el mando, Xbox, PlayStation, Nintendo o por posición (botón inferior, derecho, izquierdo y superior).</li>
+<li>Zona muerta de las palancas, de 5 a 40 por ciento (20 de fábrica).</li>
+<li>Sensibilidad de giro y puntería, de 50 a 200 por ciento.</li>
+<li>Invertir el eje vertical de la mira.</li>
+<li>Vibración.</li>
+<li>Vibración como aviso: el mando vibra cuando te hieren, con una granada cerca, con las balas que te pasan cerca, cuando tu vida baja de los umbrales de aviso y cuando tu equipo captura una bandera.</li>
+<li>Vibración direccional: con la vibración como aviso, vibra más el lado del mando por el que viene la amenaza (el daño, la granada o las balas).</li>
+<li>Fuerza de la vibración: 25, 50, 75 o 100 por ciento.</li>
+<li>Andar y girar con la cruceta, sin palancas: a pie, la cruceta arriba y abajo anda hacia delante y hacia atrás, e izquierda y derecha giran. Pensado para mandos adaptativos y pulsadores. Manteniendo Vista, la cruceta sigue haciendo su segunda acción.</li>
+<li>Intercambiar las palancas izquierda y derecha.</li>
+<li>Zona muerta de los gatillos: de 5 a 90 por ciento. Más alta si los rozas sin querer.</li>
+<li>Cuánto hay que apretar los gatillos: 10, 25, 50, 75 o 90 por ciento.</li>
+<li>Modificador pegajoso: pulsar y soltar Vista activa la segunda capa para el siguiente botón, sin tener que mantenerlo.</li>
+<li>Aceptar varios mandos a la vez (copiloto): con dos mandos conectados, los dos manejan al mismo soldado, para jugar con ayuda de otra persona. Activado de fábrica.</li>
+<li>Esquema del mando: estándar; zurdo (palancas y gatillos cambiados); una mano izquierda (la palanca izquierda anda y gira); una mano derecha (la palanca derecha anda y gira); o digital (con la cruceta, sin palancas). Para jugar con una sola mano o con un mando adaptativo.</li>
+<li>Respuesta de la palanca de giro: lineal, cuadrática (fina en el centro, de fábrica) o suave (muy fina en el centro). La suave ayuda a apuntar con precisión o si te tiembla la mano.</li>
+<li>Repetición en los menús: cuánto espera la palanca mantenida antes de repetir y a qué ritmo repite.</li>
+<li>Botones a pie, en vehículos, pilotando y segunda capa: <kbd>Intro</kbd> sobre un botón para elegir qué hace, o «nada». Una acción solo puede estar en un botón de cada contexto.</li>
+<li>Probar el mando: cada botón que pulses dice su nombre y lo que hace a pie. Se sale con <kbd>Escape</kbd> o pulsando B dos veces seguidas.</li>
+<li>Botones de fábrica.</li>
+<li>Cómo se usa el mando: un resumen hablado.</li>
+</ul>
+<p>Los perfiles de jugador y sus complementos (por ejemplo «Mando adaptativo o pulsadores», «Audición reducida» u «Oigo por un solo oído») ya cambian varias de estas opciones por ti.</p>
+
+<h2 id="mods">Mods</h2>
+<p>Un mod amplía el juego sin tocar nada de serie: ejércitos, armas, vehículos, mapas, misiones, campañas, sonidos, música, voces o traducciones. El juego trae diez mods de ejemplo terminados; todos vienen activados salvo «La última trinchera».</p>
+<h3>Activar y desactivar un mod</h3>
+<ol>
+<li>En el menú principal, elige «Mods». Se oye la lista de mods instalados, cada uno con su nombre y si está activo o desactivado. <kbd>F1</kbd> dice su descripción.</li>
+<li>Pulsa <kbd>Intro</kbd> en uno. Su menú tiene tres opciones: «Activar» o «Desactivar», «Leer qué trae y cómo está hecho» (su LEEME, línea a línea; con el juego en inglés, el LEEME en inglés) e «Información» (versión, autor y licencia).</li>
+<li>Elige «Activar» o «Desactivar». Se dice «se activará al reiniciar el juego» o «se desactivará al reiniciar el juego».</li>
+<li>Sal del juego y vuelve a abrirlo. Los cambios de mods solo se aplican al volver a abrir el juego.</li>
+</ol>
+<h3>Instalar un mod</h3>
+<p>Copia la carpeta del mod dentro de data\mods, en la carpeta del juego, y vuelve a abrir el juego. Aparece en el menú Mods. Para quitarlo del todo, borra su carpeta.</p>
+<h3>Dónde aparece lo que trae un mod</h3>
+<ul>
+<li>Sus ejércitos y su época, en la partida rápida (Guerra y Ejércitos) y en el Arsenal.</li>
+<li>Sus mapas históricos, en Batallas históricas y en la partida rápida.</li>
+<li>Sus campañas, en Campañas, dentro de su guerra.</li>
+<li>Sus misiones sueltas, en Misiones.</li>
+<li>Sus packs de sonido, en Opciones, Sonido y música, Pack de sonidos.</li>
+<li>Su música, sus sonidos y sus voces suenan solos en las partidas.</li>
+</ul>
+<h3>Los diez mods de ejemplo</h3>
+<ul>
+<li><strong>Guerra de Corea (1950-1953)</strong>: una época nueva con cuatro ejércitos (Estados Unidos y la ONU, Corea del Sur, Corea del Norte y los Voluntarios del Pueblo Chino), seis mapas históricos, una campaña de siete misiones que alterna los bandos y dos misiones sueltas.</li>
+<li><strong>Guerra de Invierno (Finlandia, 1939-1940)</strong>: Finlandia contra la Unión Soviética en la nieve, con cinco mapas, una campaña finlandesa de siete misiones y dos misiones sueltas.</li>
+<li><strong>La Gran Guerra (1914-1918)</strong>: la Primera Guerra Mundial como época nueva, con cuatro ejércitos, cinco mapas de trincheras y barro, la campaña «Cartas desde el barro» y dos misiones sueltas.</li>
+<li><strong>Resistencia y partisanos (1941-1945)</strong>: la resistencia francesa, los partisanos yugoslavos, la Armia Krajowa y la resistencia noruega contra la ocupación, con cinco mapas, una campaña de siete misiones y dos misiones sueltas.</li>
+<li><strong>Alas y seda</strong>: paracaidistas y planeadores de Creta, el puente Pegasus, Eben-Emael, Nimega y el Rin, con aviones de transporte de los que se salta, cinco mapas, una campaña de siete misiones y dos misiones sueltas.</li>
+<li><strong>Las islas de la promesa (Filipinas, 1941-1945)</strong>: de Bataán y Corregidor a Leyte, Cabanatuan y Manila, con los Scouts filipinos y la guerrilla, cinco mapas, una campaña de siete misiones y dos misiones sueltas.</li>
+<li><strong>Operaciones especiales (1940-1945)</strong>: sigilo y sabotaje con los comandos británicos, el SAS y la resistencia noruega, cinco mapas, una campaña de siete misiones y tres misiones sueltas.</li>
+<li><strong>La última trinchera</strong>: supervivencia por oleadas en cuatro mapas pequeños, con ocho misiones y una campaña corta. Viene desactivado porque cambia la munición, la música y algunos avisos de todas las partidas.</li>
+<li><strong>El Archipiélago de Ceniza</strong>: una guerra inventada entre islas volcánicas, con su propia época, dos ejércitos, cinco mapas, una campaña de siete misiones y dos misiones sueltas.</li>
+<li><strong>Sonido de época</strong>: un mod de audio con el pack «Grabaciones de archivo», que suena como un noticiario de los años cuarenta, música nueva, frases de radio de época y dos misiones de ejemplo.</li>
+</ul>
+<p>Cada uno, con más detalle, y cómo hacer el tuyo están en <a href="mods.html">la guía de los mods</a>. Cada mod explica además en su LEEME, en español y en inglés, qué trae y cómo está hecho.</p>
+
+<h2 id="personalizar">Packs de sonidos, música, voces y editor</h2>
+<ul>
+<li>Puedes cambiar los sonidos con packs, poner tu propia música para cada situación y sustituir las voces grabadas por las tuyas. Todo está en <a href="packs.html">la guía de packs de sonidos, música y voces</a>.</li>
+<li>Los datos del juego compilado (armas, clases, vehículos, mapas, misiones, catálogos, idiomas, voces y tus opciones) van en archivos .fsd protegidos: comprimidos, cifrados y firmados, que no se pueden abrir ni cambiar con un editor de texto. Para verlos y cambiarlos está el editor de contenidos, FrenteSonoroEditor.exe, en la misma carpeta que el juego; también se abre desde Crear, «Abrir el editor de contenidos».</li>
+<li>El editor es accesible con lector de pantalla y permite crearlo casi todo desde plantillas (armas, clases, vehículos, mapas, misiones, sonidos del catálogo, frases de voz, textos traducidos, idiomas nuevos, packs de sonidos y mods), escuchar los sonidos, gestionar los sonidos de un pack, validar con las reglas del juego, deshacer y rehacer, y guardar en .fsd protegido o en .json legible. Tiene su propio manual: <a href="editor.html">manual del editor</a>.</li>
+<li>Los mods amplían el juego con ejércitos, armas, mapas, campañas, sonidos y música: ver <a href="#mods">Mods</a>.</li>
+</ul>
+
+<h2 id="problemas">Solución de problemas</h2>
+<ul>
+<li><strong>El juego no habla</strong>: comprueba que tu lector de pantalla está funcionando, o activa «Usar la voz de Windows» en Opciones, General, y vuelve a abrir el juego. Comprueba que la ventana del juego tiene el foco.</li>
+<li><strong>No distingo delante de detrás</strong>: usa auriculares bien puestos (izquierdo en la oreja izquierda), comprueba en Opciones, Sonido y música, que el motor es automático u OpenAL y que el HRTF está activado, y haz el recorrido del laboratorio. Si aun así cuesta, activa el apoyo verbal de dirección.</li>
+<li><strong>No suena nada o suena raro</strong>: prueba el motor «estéreo sencillo» y vuelve a abrir el juego. Si un sonido de un pack falla, vuelve al pack de serie.</li>
+<li><strong>No se abre el juego</strong>: aparece un aviso y el motivo queda en data\logs\sesion.log.</li>
+<li><strong>No puedo unirme a un servidor</strong>: comprueba la dirección y el puerto, que el servidor está en marcha, que el cortafuegos de Windows deja pasar el programa y, por Internet, que el puerto TCP está abierto en el router del servidor. Si el servidor dice que la versión de protocolo es distinta, actualiza el juego.</li>
+<li><strong>Las opciones se han estropeado</strong>: el juego aparta el archivo dañado como opciones.corrupto (con su extensión) y recupera la copia anterior. También puedes usar «Volver a las opciones de fábrica».</li>
+<li><strong>El mando no hace nada</strong>: comprueba en Opciones, Mando, que aparece como conectado y que «Usar el mando» está activado. El juego usa la API de mandos de SDL: los mandos que Windows no reconoce como mando de juego pueden no funcionar.</li>
+<li><strong>Una tecla no hace nada</strong>: puede que la hayas cambiado. Mira Opciones, Teclas, o pulsa <kbd>F1</kbd> en la partida.</li>
+<li><strong>Un mod no aparece o no hace nada</strong>: comprueba que su carpeta está dentro de data\mods y que tiene el archivo mod.json, que está activo en el menú Mods y que has vuelto a abrir el juego. Si un archivo del mod tiene un error, se anota en data\logs\sesion.log.</li>
+<li><strong>No puedo cambiar de soldado</strong>: solo se puede con compañeros vivos de tu pelotón a menos de 300 metros, esperando unos 12 segundos entre cambios y no justo después de recibir un disparo.</li>
+<li><strong>No encuentro un mapa o misión mía</strong>: los de usuario se guardan en data\mapas_usuario y data\misiones_usuario. Si uno está estropeado, se ignora y se anota en el registro.</li>
+</ul>
+<p>Para avisar de un fallo, usa «Avisar de un fallo o proponer una idea» en Acerca de y actualizaciones, que abre <a href="https://github.com/hxebolax/FrenteSonoro/issues">la página de incidencias del proyecto</a>. Adjunta el archivo de registro de la sesión en la que pasó.</p>
+
+<h2 id="archivos">Dónde guarda el juego cada cosa</h2>
+<p>Todo está dentro de la carpeta data del juego. En el juego compilado, los archivos de datos tienen la extensión .fsd (protegidos); en el código fuente, .json (legibles). El juego lee los dos: un .json escrito a mano, por ejemplo el pack.json de un pack o un mod, sigue valiendo.</p>
+<ul>
+<li>data\config\opciones.fsd (opciones.json desde el código fuente): tus opciones, teclas, botones del mando y perfil. Al guardar se deja una copia opciones.bak.</li>
+<li>data\logs: los registros. sesion.log es la sesión actual y se guardan las cinco últimas (sesion.1.log y siguientes). El servidor dedicado y el editor escriben los suyos. Los registros no llevan datos personales. Se abren desde Manual y ayuda, «Abrir la carpeta del registro de errores».</li>
+<li>data\mapas_usuario y data\misiones_usuario: lo que crees con los generadores.</li>
+<li>data\sonidos\packs: los packs de sonidos.</li>
+<li>data\mods: los mods, una carpeta por mod. Qué mods has activado o desactivado se guarda en data\config\mods.json.</li>
+<li>data\musica: la música, una carpeta por situación.</li>
+<li>data\voces: las voces grabadas.</li>
+<li>data\docs: este manual y las demás guías.</li>
+<li>data\temp: archivos temporales, por ejemplo de las actualizaciones.</li>
+</ul>
+
+<h2 id="creditos">Créditos y contacto</h2>
+<p>Frente Sonoro es obra de Héctor J. Benítez Corredera. Se puede usar, copiar, modificar y repartir sin fines comerciales y nombrando al proyecto: el código tiene la licencia PolyForm Noncommercial 1.0.0 y los contenidos, Creative Commons Reconocimiento-NoComercial-CompartirIgual 4.0. No se permite venderlo. Las licencias de los componentes de terceros, los sonidos, la música y las voces están en el archivo LICENCIAS.md, que también se lee desde Acerca de y actualizaciones, «Licencias y créditos».</p>
+<ul>
+<li>Página del proyecto: <a href="https://github.com/hxebolax/FrenteSonoro">https://github.com/hxebolax/FrenteSonoro</a></li>
+<li>Mastodon del autor: <a href="https://comunidad.nvda.es/@HXeBoLaX">https://comunidad.nvda.es/@HXeBoLaX</a></li>
+<li>Si te gusta el juego, puedes <a href="https://www.paypal.com/paypalme/hjbcdonaciones">invitarme a un café</a>.</li>
+</ul>
+<p>Otras guías: <a href="teclas.html">teclas</a>, <a href="novedades.html">novedades</a>, <a href="packs.html">packs de sonidos, música y voces</a>, <a href="generadores.html">generadores de mapas y misiones</a>, <a href="mods.html">mods</a> y <a href="editor.html">editor</a>.</p>
+</body>
+</html>

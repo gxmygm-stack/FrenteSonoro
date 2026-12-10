@@ -1,0 +1,4 @@
+Frente Sonoro 1.4.1.
+Escape cierra la ayuda de teclas y vuelve a la partida, sin abrir la pausa.
+Cada arma suena siempre igual, para reconocerla de oído; si prefieres variedad, activa «Tomas distintas en cada disparo» en Opciones, Sonido y música.
+Y todas las novedades de la 1.4.0: orientación, heridas, comandante, chat de voz, cooperativo, ocho HRTF y asistente de primera vez con ayuda F1.

@@ -1,0 +1,101 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "guerra_de_corea_chosin",
+ "orden": 303,
+ "nombre": "El embalse de Chosin",
+ "descripcion": "Noviembre y diciembre de 1950. Montañas a cuarenta grados bajo cero, el embalse helado y una sola carretera hacia el mar: la retirada de los marines entre ocho divisiones chinas.",
+ "guerra": "corea",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "nieve",
+ "tamano": 1600,
+ "semilla": 1127,
+ "relieve": 0.85,
+ "num_banderas": 7,
+ "num_pueblos": 3,
+ "vegetacion": 0.35,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Yudam-ni",
+  "La colina 1282",
+  "El paso de Toktong",
+  "Hagaru-ri",
+  "La pista de Hagaru",
+  "El paso de Funchilin",
+  "Koto-ri"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Voluntarios del Pueblo Chino",
+   "nacion": "china_corea"
+  },
+  "B": {
+   "nombre": "Estados Unidos y la ONU",
+   "nacion": "eeuu_corea"
+  }
+ },
+ "nombres_pueblos": [
+  "Yudam-ni",
+  "Hagaru-ri",
+  "Koto-ri"
+ ],
+ "helicopteros": true,
+ "pasos": {
+  "nieve": "paso_hielo"
+ },
+ "ambiente": "chosin",
+ "aniversario": "1950-11-27",
+ "tipos_obra": [
+  "bunker_troncos_corea",
+  "sacos",
+  "alambrada",
+  "nido"
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "nieve",
+  "estados": {
+   "nieve": 3,
+   "ventisca_chosin": 3,
+   "despejado": 1
+  }
+ },
+ "zonas": [
+  {
+   "nombre": "Yudam-ni",
+   "descripcion": "Una aldea en el valle al oeste del embalse. Aquí recibieron dos regimientos de marines el primer gran ataque chino, la noche del 27 de noviembre."
+  },
+  {
+   "nombre": "El paso de Toktong",
+   "descripcion": "Un paso de montaña que una sola compañía de marines defendió cinco noches para mantener abierta la carretera."
+  },
+  {
+   "nombre": "Hagaru-ri",
+   "descripcion": "La base del extremo sur del embalse: depósitos, hospitales de campaña y una pista abierta a golpe de pala en la tierra helada."
+  },
+  {
+   "nombre": "El paso de Funchilin",
+   "descripcion": "Un puente volado sobre un precipicio. Los aviones lanzaron tramos de puente en paracaídas para que la columna pudiera pasar."
+  },
+  {
+   "nombre": "La carretera helada",
+   "x": 486,
+   "y": 733,
+   "radio": 45,
+   "ambiente": "campo",
+   "descripcion": "Una carretera de un solo carril colgada de la ladera. La columna avanza de noche entre camiones cargados de heridos."
+  }
+ ],
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "El paso de Toktong",
+   "nombre": "La colina de la compañía Fox",
+   "texto": "Unos 240 marines de la compañía Fox aguantaron aquí cinco noches rodeados, a más de veinte bajo cero, hasta que llegó la columna de Yudam-ni."
+  }
+ ]
+}

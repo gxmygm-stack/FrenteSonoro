@@ -1,0 +1,115 @@
+{
+ "formato": 1,
+ "id": "ultima_trinchera_07_noche_cerrada",
+ "nombre": "Noche cerrada",
+ "plantilla": "supervivencia",
+ "mapa": "ultima_trinchera_iglesia",
+ "ficha_mapa": {
+  "formato": 1,
+  "generador": 1,
+  "id": "ultima_trinchera_iglesia",
+  "orden": 312,
+  "nombre": "La iglesia del cruce",
+  "descripcion": "Una iglesia de piedra en un cruce de caminos, con su campanario y su cementerio. Desde arriba se ven llegar las cuatro carreteras.",
+  "guerra": "segunda_guerra",
+  "historico": false,
+  "bioma": "campo",
+  "paisaje": "",
+  "tamano": 600,
+  "semilla": 3103,
+  "relieve": 0.3,
+  "num_banderas": 3,
+  "num_pueblos": 1,
+  "vegetacion": 0.3,
+  "aviacion": false,
+  "armada": false,
+  "blindados": false,
+  "nombres_banderas": [
+   "El cruce",
+   "La iglesia",
+   "El cementerio"
+  ],
+  "orden_banderas": true,
+  "equipos": {
+   "A": {
+    "nombre": "Estados Unidos",
+    "nacion": "eeuu"
+   },
+   "B": {
+    "nombre": "Alemania",
+    "nacion": "alemania"
+   }
+  },
+  "nombres_pueblos": [
+   "Cruz de los Caminos"
+  ],
+  "vehiculos": [
+   {
+    "tipo": "ametralladora_fija",
+    "equipo": "bandera",
+    "pos": [
+     284.2,
+     201.7,
+     2.0
+    ],
+    "rumbo": 0.0
+   },
+   {
+    "tipo": "ametralladora_fija",
+    "equipo": "bandera",
+    "pos": [
+     135.3,
+     308.0,
+     6.1
+    ],
+    "rumbo": 0.0
+   },
+   {
+    "tipo": "ametralladora_fija",
+    "equipo": "bandera",
+    "pos": [
+     271.1,
+     406.7,
+     5.2
+    ],
+    "rumbo": 0.0
+   }
+  ]
+ },
+ "equipo_jugador": "A",
+ "dificultad": "horda",
+ "bots": {
+  "A": 8,
+  "B": 30
+ },
+ "tickets": {
+  "A": 150,
+  "B": 150
+ },
+ "tiempo_limite": 0,
+ "objetivos": [
+  {
+   "tipo": "puesto_tirador",
+   "bandera": 1
+  },
+  {
+   "tipo": "contener",
+   "bandera": 1,
+   "cantidad": 15,
+   "oleada": 6,
+   "cada": 25,
+   "segundos": 480
+  },
+  {
+   "tipo": "sobrevivir",
+   "segundos": 300
+  },
+  {
+   "tipo": "eliminar",
+   "cantidad": 40
+  }
+ ],
+ "semilla": 7107,
+ "briefing": "Oleada siete, con inteligencia «horda»: el enemigo reacciona rápido, no se cubre y no se retira. Sube al campanario, contén desde arriba quince oleadas de atacantes, y después aguanta cinco minutos y abate a cuarenta.",
+ "hora": "noche"
+}

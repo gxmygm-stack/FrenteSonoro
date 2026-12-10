@@ -1,0 +1,10 @@
+{
+ "_info": "Solo se cambian las armas principales que puede elegir el comando (se mezcla por identificador: el resto de la clase queda igual).",
+ "comando": {
+  "principales": [
+   "subfusil",
+   "carabina",
+   "fusil"
+  ]
+ }
+}

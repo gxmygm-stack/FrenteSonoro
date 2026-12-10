@@ -1,0 +1,32 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "arenas_de_kasbah",
+ "orden": 2,
+ "nombre": "Arenas de Kasbah",
+ "descripcion": "Desierto abierto de dunas y pedregales, con un oasis y unas ruinas. Terreno de tanques y de cazas.",
+ "bioma": "desierto",
+ "tamano": 1300,
+ "semilla": 4317,
+ "relieve": 0.4,
+ "num_banderas": 5,
+ "num_pueblos": 1,
+ "vegetacion": 0.35,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "equipos": {
+  "A": {
+   "nombre": "Reino Unido",
+   "nacion": "reino_unido"
+  },
+  "B": {
+   "nombre": "Alemania",
+   "nacion": "alemania",
+   "vehiculos": {
+    "tanque": "panzer_iii",
+    "antiaereo": "flak_88"
+   }
+  }
+ }
+}

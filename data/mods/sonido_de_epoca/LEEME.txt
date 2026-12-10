@@ -1,0 +1,87 @@
+SONIDO DE ÉPOCA
+Mod de ejemplo de Frente Sonoro. Versión 1.1. Autor: Frente Sonoro (mod de ejemplo). Necesita la versión 1.4.0 del juego o posterior.
+Licencia: el pack «Grabaciones de archivo» es CC0 1.0 (obra derivada de grabaciones CC0); la música, los sonidos generados, los textos y las misiones, CC BY 4.0.
+
+Este es un mod de audio. No trae armas ni ejércitos: enseña cómo se hace un pack de sonido completo, cómo se escribe música nueva, cómo se añaden frases de voz y sonidos nuevos al catálogo, y cómo se hacen misiones que usan los mapas de serie. En la primera parte se cuenta qué trae; en la segunda, cómo está hecho, archivo por archivo y orden por orden.
+
+
+PRIMERA PARTE: QUÉ TRAE
+
+Un pack de sonido nuevo, «Grabaciones de archivo». Son las mismas grabaciones reales del pack «Grabaciones reales (CC0)» del juego, pero como si salieran del altavoz de un cine de los años cuarenta, en un noticiario: banda estrecha, sin graves profundos ni agudos brillantes, un poco de saturación de válvula y un siseo y un crujido de película muy ligeros. Son 360 archivos: disparos, explosiones, motores, pasos, ambientes, menús. Se elige en Opciones, Sonido y música, Pack de sonidos. Lo que el pack no trae suena con los sonidos de serie, y las señales de orientación (radar, balizas, avisos) no cambian nunca, para que lo que ya has aprendido siga valiendo.
+
+Cinco piezas de música nueva, que se suman a las del juego (a veces sonará la de serie y a veces la del mod):
+- Briefing: una marcha de noticiario en si bemol mayor, con metales brillantes y caja viva.
+- Derrota: un vals triste en re menor, de salón de baile vacío.
+- Victoria: un himno lento en mi bemol mayor, sin redobles, de final de noticiario.
+- Menú: una pieza alternativa en sol dórico, con arpa y clarinete, como la radio de un salón en 1943.
+- Carga: un intermedio de emisora en fa menor, con caja lejana.
+
+Quince frases de voz de época, en español y en inglés: partes de guerra («Aquí la emisora de campaña. Parte de las dieciocho horas...») y operadores de radio con el alfabeto de deletreo de la época (Able, Baker, Charlie, Dog, Easy, Fox, George, How, Peter, Roger, Sugar, William). Las grabaciones las genera el proyecto.
+
+Once sonidos nuevos de radio y archivo, en el grupo «Radio y archivo» de «Aprender los sonidos»: estática de una radio de válvulas, la onda corta de noche, el dial que busca emisora, un teletipo, una máquina de escribir, la manivela y el disco de un gramófono, un telégrafo que llama CQ, la V en Morse, un SOS de telégrafo de barco y el proyector de cine.
+
+Dos misiones de ejemplo en mapas de serie, en Misiones:
+- El parte de las dieciocho horas: defensa de la Aduana de Puerto Esperanza, al atardecer y con lluvia, con el Reino Unido.
+- Noticiario: la cabeza de playa: desembarco en Cabo Tormenta con niebla, con Estados Unidos. Juégala con el pack «Grabaciones de archivo».
+
+
+SEGUNDA PARTE: CÓMO ESTÁ HECHO
+
+Las rutas empiezan en la carpeta del juego. Las órdenes se escriben en una consola abierta en esa carpeta.
+
+1. La ficha: mod.json
+Identificador sonido_de_epoca (igual que la carpeta), nombre, autor, versión, descripción, licencia, activo por defecto, versión mínima 1.3.0 y «musica»: «sumar», para que sus piezas se sumen a las de serie. Con «sustituir», en las circunstancias para las que el mod trae pistas solo sonarían las suyas.
+
+2. El pack: packs/archivo_1940/
+Un pack es una carpeta con un pack.json y archivos con el mismo nombre que las claves del catálogo de sonidos (disparo_fusil.ogg, y disparo_fusil__2.ogg, disparo_fusil__3.ogg para las otras tomas). El juego encuentra solo los packs de data/sonidos/packs y los de la carpeta packs de cada mod activo, y los pone en Opciones, Sonido y música, Pack de sonidos.
+- pack.json: {"nombre", "autor", "version", "descripcion", "licencia"}. El nombre y la descripción son lo que se oye en Opciones.
+- CREDITOS.md: de dónde sale cada grabación y con qué licencia. Aquí dice que son obras derivadas de las grabaciones CC0 de data/sonidos/packs/real_cc0 (cuyo archivo de créditos, data/sonidos/packs/real_cc0/CREDITOS.md, tiene el autor y la página de cada una) y que el resultado se publica también como CC0.
+- Los 360 archivos se hicieron con un pequeño programa de Python (numpy y soundfile, los del entorno del juego) que, para cada OGG de real_cc0:
+  a. Lo lee como números entre -1 y 1.
+  b. Le aplica un filtro de banda de unos 200 a 5000 Hz con un realce suave hacia 1600 Hz (la bocina del altavoz). El filtro se hace en el dominio de la frecuencia: transformada de Fourier, multiplicar por la curva del filtro y volver. En los sonidos en bucle (motores y ambientes) la transformada es circular, y así el final empalma con el principio sin chasquido; en los demás se añaden ceros al final para que la cola no se cuele por el principio.
+  c. Lo satura un poco: tangente hiperbólica suave, como una válvula.
+  d. Le suma un siseo unos 40 dB por debajo de la señal y unos cinco crujidos por segundo, filtrados en la misma banda, con una semilla fija por archivo para que siempre salga igual.
+  e. Le devuelve la sonoridad del original y deja el pico por debajo de -1 dBFS.
+  f. Lo guarda en OGG Vorbis a 44,1 kHz con el mismo número de canales y el mismo nombre. Después de guardar lo vuelve a leer y, si la compresión ha subido el pico por encima de -1 dBFS, baja un poco el nivel y lo guarda otra vez.
+  Para tu propio pack no hace falta programar: basta con grabaciones tuyas o con licencia libre, en OGG, con los nombres de las claves. Las claves están en data/sonidos/catalogo.json. No hace falta que el pack lo traiga todo.
+
+3. La música: musica/partituras/*.json y musica/<circunstancia>/*.ogg
+Cinco partituras JSON con el formato de la función pieza_json de herramientas/generar_musica.py: la circunstancia (briefing, derrota, victoria, menu, carga), el nombre del archivo, tempo, tónica (nota MIDI), modo, compás y la lista de pasos: «prog» (los acordes, por grados de la escala: [0, "d"] es el acorde del primer grado), «capa_pad», «capa_bajo» (con patrón «marcha» o «vals3»), «capa_ostinato», «capa_melodia», «capa_golpes», «capa_caja», «capa_bombo», «capa_timbal», «platillo», «redoble» y «nota». El vals de la derrota está en compás de 3 («compas»: 3), con el bajo «vals3» y la melodía de estilo «lento3». La cabecera de la marcha de noticiario y los acordes finales del himno están escritos nota a nota. La victoria y la derrota llevan «bucle»: false en los ajustes porque suenan una sola vez. Se generan con:
+  .venv\Scripts\python.exe herramientas\generar_musica.py --mod data\mods\sonido_de_epoca
+y cada pista va a musica/<circunstancia>/<nombre>.ogg. También podrías poner ahí directamente archivos OGG, MP3, WAV o FLAC compuestos por ti.
+
+4. Las voces: voces/frases.json
+{"frases": {"clave": {"grupo": "mando" o "radio", "es": "...", "en": "..."}}}. Las claves llevan el prefijo se_. Las grabaciones irán en voces/es/<voz>/<clave>.ogg y voces/en/<voz>/<clave>.ogg; las genera el proyecto con herramientas\generar_voces.py --mod data\mods\sonido_de_epoca, o puedes grabarlas tú. Fíjate en el estilo: frases cortas, horas en palabras («las dieciocho horas»), el alfabeto de la época escrito tal cual se dice.
+
+5. Los sonidos nuevos: sonidos/catalogo.json y sonidos/*.ogg
+Once claves con el prefijo se_, en el grupo «Radio y archivo». Las recetas son sonidos del catálogo del Generador de Sonidos Extendidos («radio_estatica_grave», «radio_onda_corta_ambiente», «morse_telegrafo_cq», «gramofono», «proyector»...), una familia física con sus parámetros (el teletipo es la familia maquina_escribir, eléctrica, a 66 palabras por minuto, con campanilla) y una secuencia (la V en Morse, tres veces). Se generaron con:
+  D:\Antigravity\GeneradorSonidosExtendidos\.venv\Scripts\python.exe herramientas\generar_sonidos.py --generador D:\Antigravity\GeneradorSonidosExtendidos --catalogo data\mods\sonido_de_epoca\sonidos\catalogo.json --salida data\mods\sonido_de_epoca\sonidos
+y se comprueban con la misma orden y --comprobar.
+Este mod no cambia ningún dato de juego, así que estos sonidos no los nombra ningún arma ni vehículo: están en el catálogo, se escuchan en «Aprender los sonidos» y quedan listos para que otro mod los use (por ejemplo, como «motor» de un vehículo o «sonido» de un arma). Un detalle importante si los usas: no les pongas «respaldo» con una clave que traiga el pack elegido, porque el juego busca primero en el pack la clave y sus respaldos, y sonaría el del pack.
+
+6. Las misiones: misiones/*.json
+Dos misiones en mapas de serie (puerto_esperanza y cabo_tormenta), hechas con el generador de misiones del juego (juego.simulacion.generador_misiones.generar: mapa, plantilla defensa o desembarco, bando A, dificultad normal, semilla y número de bots). Después se les puso nombre, un briefing propio que cuenta la historia y repite los objetivos, la hora y el clima. Lo mismo se hace en el juego con Crear, misión, copiando luego el archivo de data\misiones_usuario a la carpeta misiones del mod.
+
+7. La traducción: idiomas/en/textos.json
+Los textos del mod que solo están en español (nombre y descripción del mod y del pack, descripciones de los sonidos, nombre del grupo, nombres y briefings de las misiones) con su traducción al inglés. Las frases ya van en los dos idiomas.
+
+8. Este LEEME.txt y LEEME_en.txt
+Lo que se lee en el menú Mods.
+
+Cómo comprobarlo: abre el juego y entra en Mods (tiene que salir activo); en Opciones, Sonido y música, Pack de sonidos, elige «Grabaciones de archivo» (se carga al momento); escucha los sonidos nuevos en «Aprender los sonidos»; juega las dos misiones en Misiones. Si algo falla, mira data\logs\sesion.log.
+
+
+TERCERA PARTE: NOVEDADES DE LA 1.4.0
+
+La versión 1.1 del mod usa tres sistemas nuevos de Frente Sonoro 1.4.0. Como no trae mapas ni ejércitos, no tiene zonas, operaciones, comandante ni rangos: añade lo que tiene sentido para un mod de sonido.
+
+Lo que trae:
+- Un reto de oído nuevo, «¿Qué suena en la oficina de transmisiones?» (Aprender y ayuda, Campo de tiro y retos de oído): suena un aparato de la época y eliges cuál es entre cuatro: el teletipo, la máquina de escribir, el telégrafo que llama a cualquier estación, la V de la victoria en Morse, el SOS de un barco, el dial de la radio, la cuerda del gramófono o el proyector del cine. Ocho rondas, con medallas de bronce, plata y oro como los retos de serie.
+- Seis términos nuevos en el glosario militar: parte de guerra, noticiario, onda corta, código Morse, mensajes personales y teletipo.
+- Un evento de la comunidad: el Día Mundial de la Radio (13 de febrero), que da un poco más de experiencia sin destacar ninguna batalla.
+
+Cómo está hecho:
+- datos\retos.json: «retos», una lista que se suma a la de serie por «id». El reto se_oficina_transmisiones es del tipo «arma» (el que suena un sonido y hay que elegir entre «por_ronda» opciones); su «nombre» y su «descripcion» van en los dos idiomas, y cada una de sus «opciones» lleva «id», «sonido» (una clave del catálogo de este mod: se_teletipo, se_maquina_escribir, se_morse_cq, se_morse_v, se_sos_telegrafo, se_sintonizar, se_gramofono_cuerda y se_proyector) y su texto en español («es») y en inglés («en»). «rondas» dice cuántas rondas tiene y «distancia_m», a cuántos metros suena.
+- datos\glosario.json: «terminos», cada uno con su «id» y sus textos en español («termino», «definicion», «ejemplo») y en inglés («term», «definition», «example»).
+- datos\eventos.json: «eventos», con «id», «nombre» en los dos idiomas, «fecha» (mes y día) y «multiplicador»; sin «mapa», porque no hay una batalla que destacar.
+Todo se escribe ya en los dos idiomas, así que no hace falta añadir nada a idiomas\en\textos.json. No hay sonidos ni frases de voz nuevas: el reto usa los sonidos que el mod ya traía.

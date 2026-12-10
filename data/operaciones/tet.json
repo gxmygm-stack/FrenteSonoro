@@ -1,0 +1,50 @@
+{
+ "id": "tet",
+ "orden": 12,
+ "nombre": "La ofensiva del Tet",
+ "guerra": "vietnam",
+ "descripcion": "Enero y febrero de 1968: Saigón, Hue y el asedio de Khe Sanh.",
+ "narracion": "31 de enero de 1968, año nuevo lunar. Mientras Khe Sanh está sitiada, el Viet Cong y el ejército norvietnamita atacan las ciudades del sur.",
+ "tickets": 150,
+ "batallones": 3,
+ "fases": [
+  {
+   "mapa": "v_khe_sanh",
+   "nombre": "Khe Sanh",
+   "narracion": "La base de los marines, rodeada en las colinas y envuelta en niebla.",
+   "hora": "dia",
+   "clima": "niebla"
+  },
+  {
+   "mapa": "v_saigon_tet",
+   "nombre": "Saigón",
+   "narracion": "La primera noche del Tet: la embajada, la emisora y el aeropuerto.",
+   "hora": "noche",
+   "clima": "despejado"
+  },
+  {
+   "mapa": "v_hue",
+   "nombre": "Hue",
+   "narracion": "La ciudad imperial, recuperada calle a calle bajo la lluvia.",
+   "hora": "dia",
+   "clima": "lluvia",
+   "invertir": true
+  }
+ ],
+ "refuerzos": {
+  "A": {
+   "tipo": "artilleria_pesada",
+   "nombre": "Cañones de 130 milímetros desde las colinas"
+  },
+  "B": {
+   "tipo": "b52",
+   "nombre": "Bombarderos B-52, misión Arc Light"
+  }
+ },
+ "final_A": "La ofensiva ha cumplido su objetivo.",
+ "final_B": "La ofensiva del Tet ha sido rechazada.",
+ "bandos": {
+  "A": "Vietnam del Norte y el Viet Cong",
+  "B": "Fuerzas del Sur y sus aliados"
+ }
+}

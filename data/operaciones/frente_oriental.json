@@ -1,0 +1,50 @@
+{
+ "id": "frente_oriental",
+ "orden": 4,
+ "nombre": "De Moscú a Kursk",
+ "guerra": "segunda_guerra",
+ "descripcion": "1941 a 1943: la defensa de Moscú, la lucha en las ruinas de Stalingrado y el choque de blindados de Prójorovka.",
+ "narracion": "La Unión Soviética resiste la invasión. Primero el frío de Moscú, después la ciudad que lleva el nombre de Stalin.",
+ "tickets": 150,
+ "batallones": 3,
+ "fases": [
+  {
+   "mapa": "h_moscu",
+   "nombre": "Las puertas de Moscú",
+   "narracion": "Diciembre de 1941. Cuarenta grados bajo cero: los siberianos contraatacan.",
+   "hora": "dia",
+   "clima": "nieve"
+  },
+  {
+   "mapa": "h_stalingrado",
+   "nombre": "Stalingrado",
+   "narracion": "Otoño de 1942. Cada casa es una fortaleza.",
+   "hora": "dia",
+   "clima": "despejado"
+  },
+  {
+   "mapa": "h_prokhorovka",
+   "nombre": "Prójorovka",
+   "narracion": "Julio de 1943. Cientos de carros chocan en la estepa.",
+   "hora": "dia",
+   "clima": "despejado",
+   "invertir": true
+  }
+ ],
+ "refuerzos": {
+  "A": {
+   "tipo": "artilleria_pesada",
+   "nombre": "Una batería de Katiushas"
+  },
+  "B": {
+   "tipo": "bombarderos",
+   "nombre": "Bombarderos en picado Stuka"
+  }
+ },
+ "final_A": "El Ejército Rojo toma la iniciativa. Ya no la soltará.",
+ "final_B": "La ofensiva soviética se desangra. El frente sigue abierto.",
+ "bandos": {
+  "A": "Aliados",
+  "B": "Eje"
+ }
+}

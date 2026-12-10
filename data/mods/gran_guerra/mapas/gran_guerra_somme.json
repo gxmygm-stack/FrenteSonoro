@@ -1,0 +1,103 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "gran_guerra_somme",
+ "orden": 331,
+ "nombre": "El Somme: Beaumont-Hamel",
+ "descripcion": "1 de julio de 1916, siete y media de la mañana. Los silbatos suenan a lo largo de veinte kilómetros de trincheras. En Beaumont-Hamel, el Regimiento de Terranova sale al descubierto hacia la cresta de Hawthorn.",
+ "guerra": "primera_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "",
+ "tamano": 1200,
+ "semilla": 1701,
+ "relieve": 0.45,
+ "num_banderas": 7,
+ "num_pueblos": 2,
+ "vegetacion": 0.25,
+ "aviacion": true,
+ "armada": false,
+ "blindados": false,
+ "nombres_banderas": [
+  "Auchonvillers",
+  "Trinchera de Saint John's Road",
+  "El árbol del peligro",
+  "Cresta de Hawthorn",
+  "Barranco en Y",
+  "Beaumont-Hamel",
+  "Beaucourt-sur-l'Ancre"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Imperio británico",
+   "nacion": "gg_imperio_britanico",
+   "vehiculos": {
+    "caza": "gg_nieuport_17"
+   }
+  },
+  "B": {
+   "nombre": "Imperio alemán",
+   "nacion": "gg_alemania",
+   "vehiculos": {
+    "caza": "gg_albatros_d2"
+   }
+  }
+ },
+ "nombres_pueblos": [
+  "Auchonvillers",
+  "Beaumont-Hamel"
+ ],
+ "aniversario": "1916-07-01",
+ "tipos_obra": [
+  "trinchera_gg",
+  "alambrada",
+  "caballo_frisa_gg",
+  "nido",
+  "sacos"
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "despejado",
+  "estados": {
+   "despejado": 3,
+   "lluvia": 2,
+   "aguacero": 1,
+   "niebla": 1
+  }
+ },
+ "zonas": [
+  {
+   "nombre": "Auchonvillers",
+   "descripcion": "Un pueblo de retaguardia británica con sótanos convertidos en refugios y puestos de socorro."
+  },
+  {
+   "nombre": "El árbol del peligro",
+   "descripcion": "Un tronco solo en mitad de la tierra de nadie. Los hombres de Terranova caían a su alrededor la mañana del 1 de julio."
+  },
+  {
+   "nombre": "Cresta de Hawthorn",
+   "descripcion": "Una loma con un reducto alemán. Desde arriba se domina toda la pendiente por donde suben los británicos."
+  },
+  {
+   "nombre": "Barranco en Y",
+   "descripcion": "Un barranco con forma de Y lleno de refugios profundos alemanes, a salvo del bombardeo."
+  },
+  {
+   "nombre": "El cráter de Hawthorn",
+   "x": 925,
+   "y": 560,
+   "radio": 35,
+   "ambiente": "campo",
+   "descripcion": "Aquí estalló la mina bajo el reducto de Hawthorn a las siete y veinte, diez minutos antes del asalto: avisó a los alemanes de lo que venía."
+  }
+ ],
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "El árbol del peligro",
+   "nombre": "El árbol del peligro",
+   "texto": "Un árbol de la tierra de nadie que servía de referencia y donde murieron muchos soldados de Terranova el 1 de julio de 1916. Hoy se conserva en el memorial de Beaumont-Hamel."
+  }
+ ]
+}

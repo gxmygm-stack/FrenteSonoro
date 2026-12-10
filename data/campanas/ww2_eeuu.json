@@ -1,0 +1,1311 @@
+{
+ "formato": 1,
+ "id": "ww2_eeuu",
+ "orden": 10,
+ "guerra": "segunda_guerra",
+ "nacion": "eeuu",
+ "nombre": {
+  "es": "De Normandía al Rin",
+  "en": "From Normandy to the Rhine"
+ },
+ "descripcion": {
+  "es": "Dos hermanos de Ohio, once meses de guerra. El sargento Jack Hale y su pelotón de la 101.ª División Aerotransportada saltan en la noche del Día D y llegan hasta la nieve de Bastogne; su hermano Tom, del 2.º Batallón de Rangers, desembarca en Omaha, cruza el bosque de Hürtgen y llega al puente de Remagen. Sainte-Mère-Église, Pointe du Hoc, Carentan, Hürtgen, Bastogne y el Rin.",
+  "en": "Two brothers from Ohio, eleven months of war. Sergeant Jack Hale and his platoon of the 101st Airborne Division jump on the night of D-Day and fight all the way to the snow of Bastogne; his brother Tom, of the 2nd Ranger Battalion, lands on Omaha, crosses the Hürtgen Forest and reaches the bridge at Remagen. Sainte-Mère-Église, Pointe du Hoc, Carentan, Hürtgen, Bastogne and the Rhine."
+ },
+ "personajes": [
+  {
+   "id": "jack",
+   "nombre": "Sargento Jack Hale",
+   "descripcion": {
+    "es": "Protagonista. Jefe de escuadra del 2.º pelotón de la Compañía H, 3.er Batallón del 502.º Regimiento de Infantería Paracaidista, 101.ª Aerotransportada. Mecánico de Dayton, Ohio, de veintitrés años. Callado, testarudo, lleva siempre un grillo de latón en el bolsillo.",
+    "en": "Protagonist. Squad leader in 2nd Platoon, H Company, 3rd Battalion, 502nd Parachute Infantry Regiment, 101st Airborne. A twenty-three-year-old mechanic from Dayton, Ohio. Quiet and stubborn, he always carries a brass cricket in his pocket."
+   }
+  },
+  {
+   "id": "tom",
+   "nombre": "Sargento Tom Hale",
+   "descripcion": {
+    "es": "Hermano mayor de Jack, de la Compañía C del 2.º Batallón de Rangers. Trabajaba en el ferrocarril. Escribe cartas de tres líneas y nunca dice lo que siente, aunque se le nota en todo.",
+    "en": "Jack's older brother, C Company, 2nd Ranger Battalion. He worked on the railroad. He writes three-line letters and never says what he feels, though it shows in everything he does."
+   }
+  },
+  {
+   "id": "whitaker",
+   "nombre": "Teniente Samuel Whitaker",
+   "descripcion": {
+    "es": "Jefe del pelotón de Jack. Abogado recién licenciado de Savannah, Georgia, educado y sereno, que nunca suelta su mapa mojado.",
+    "en": "Jack's platoon leader. A freshly qualified lawyer from Savannah, Georgia, polite and composed, who never lets go of his soggy map."
+   }
+  },
+  {
+   "id": "medina",
+   "nombre": "Soldado Luis «Lucky» Medina",
+   "descripcion": {
+    "es": "Servidor de bazuca del pelotón, de Albuquerque, Nuevo México. Supersticioso, bromista y leal hasta el final.",
+    "en": "The platoon's bazooka man, from Albuquerque, New Mexico. Superstitious, joking and loyal to the end."
+   }
+  },
+  {
+   "id": "novak",
+   "nombre": "Sanitario Stanley «Doc» Novak",
+   "descripcion": {
+    "es": "Sanitario del pelotón, hijo de mineros polacos de Pittsburgh. Reza el rosario sin mover los labios y atiende igual a los heridos de los dos bandos.",
+    "en": "The platoon medic, son of Polish miners from Pittsburgh. He prays the rosary without moving his lips and treats the wounded of both sides alike."
+   }
+  },
+  {
+   "id": "feldman",
+   "nombre": "Cabo Abe Feldman",
+   "descripcion": {
+    "es": "Tirador de fusil ametrallador en la escuadra de Tom, de Brooklyn. Lector incansable que siempre lleva una novela de bolsillo y un chiste preparado.",
+    "en": "Automatic rifleman in Tom's squad, from Brooklyn. A tireless reader who always carries a pocket novel and a joke at the ready."
+   }
+  }
+ ],
+ "prologo": {
+  "es": "Escucha. Es la tarde del cinco de junio de 1944 y el aeródromo de Greenham Common zumba como una colmena: motores de los C-47 que se calientan uno tras otro, hélices que cortan el aire, la voz metálica de un altavoz que llama por números. Huele a gasolina y a corcho quemado. Los hombres del 502.º se tiznan la cara con él.\nEl sargento Jack Hale revisa por tercera vez las correas del paracaídas. En el bolsillo del pecho lleva un grillo de latón, un juguete de niño: un clic, y hay que responder con dos. Hace un rato, el general Eisenhower ha pasado entre ellos sin discursos, preguntando a cada uno de dónde era.\nEl teniente Samuel Whitaker habla bajito, con su acento de Georgia. «Caeremos de noche y caeremos desperdigados. Si no encontráis a nadie, buscad un grillo.»\nLucky Medina, cargado con la bazuca, sonríe. «Mi abuela dice que los grillos traen suerte, mi teniente.»\nDoc Novak pasa las cuentas del rosario sin mover los labios.\nJack piensa en su hermano. Tom está en algún barco del canal, con los Rangers, y su última carta solo tenía tres líneas: «Cuida de mamá si yo no puedo. Come algo caliente antes de saltar. Nos vemos en Francia, o donde sea.»\nAl otro lado del agua, a esa misma hora, Tom Hale lee la carta de Jack a la luz de una linterna roja, en la bodega de un transporte que cabecea. Su amigo Abe Feldman, abrazado al fusil ametrallador, le pregunta si está nervioso. Tom dice que no. Los dos saben que miente.\nSe cierran las puertas de los aviones. Empieza la noche más larga.",
+  "en": "Listen. It is the evening of the fifth of June, 1944, and Greenham Common airfield hums like a beehive: C-47 engines warming up one after another, propellers slicing the air, the tinny voice of a loudspeaker calling out numbers. It smells of fuel and burnt cork. The men of the 502nd are blacking their faces with it.\nSergeant Jack Hale checks his parachute straps for the third time. In his breast pocket is a brass cricket, a child's toy: one click, and the answer must be two. A while ago General Eisenhower walked among them, no speeches, asking each man where he was from.\nLieutenant Samuel Whitaker speaks softly in his Georgia accent. “We'll land in the dark and we'll land scattered. If you can't find anyone, listen for a cricket.”\nLucky Medina, weighed down by his bazooka, grins. “My grandmother says crickets are good luck, Lieutenant.”\nDoc Novak works through his rosary beads without moving his lips.\nJack thinks about his brother. Tom is on some ship in the Channel with the Rangers, and his last letter was only three lines long. “Look after Mom if I can't. Eat something hot before you jump. See you in France, or wherever.”\nAcross the water, at that same hour, Tom Hale reads Jack's letter by the light of a red torch in the hold of a pitching transport. His friend Abe Feldman, hugging his automatic rifle, asks if he's nervous. Tom says no. They both know he's lying.\nThe aircraft doors swing shut. The longest night begins."
+ },
+ "epilogo": {
+  "es": "Mayo de 1945. En un hospital militar de Inglaterra, con el hombro todavía rígido, Jack Hale escucha la radio de la sala. Un locutor habla de rendición, de calles llenas en Londres y en Nueva York, de campanas. Algunos heridos aplauden. Otros se dan la vuelta en la cama y miran la pared.\nLe llega correo. Una carta de Lucky Medina, con faltas de ortografía y mucho cariño: el pelotón ha terminado la guerra en los Alpes de Baviera, Doc Novak está bien y ha empezado a decir que, cuando vuelva a Pittsburgh, estudiará medicina de verdad. Dentro del sobre va el grillo de latón. «Te dije que nos encontrarías.»\nOtra carta, de Tom, desde el otro lado del Rin. Es corta, como siempre. Ha visitado la tumba de Abe Feldman en el cementerio militar de Henri-Chapelle, en Bélgica, ha dejado encima una piedra pequeña, como Abe le enseñó que se hace, y ha leído en voz alta la última página de la novela. «Ya sé cómo acaba, Abe. Acaba bien.»\nJack piensa en el teniente Whitaker y en su mapa mojado, que todavía guarda. Piensa en los que se quedaron en los setos, en la nieve, en el agua. Piensa en aquel chico alemán que lloraba en Navidad con un café entre las manos.\nPor la ventana entra el sol de primavera. En el jardín del hospital canta un mirlo, igual que cantaban en Normandía antes de los disparos.\nJack aprieta el grillo. Clic. Y desde muy lejos, le parece oír la respuesta: dos clics.\nDe Normandía al Rin. Once meses. Una vida entera.",
+  "en": "May 1945. In a military hospital in England, his shoulder still stiff, Jack Hale listens to the ward radio. An announcer talks of surrender, of crowded streets in London and New York, of bells. Some of the wounded applaud. Others turn over in bed and face the wall.\nThe mail arrives. A letter from Lucky Medina, badly spelled and full of affection: the platoon finished the war in the Bavarian Alps, Doc Novak is fine and has started saying that when he gets back to Pittsburgh he'll study medicine for real. Inside the envelope is the brass cricket. “Told you you'd find us.”\nAnother letter, from Tom, from the far side of the Rhine. Short, as always. He has visited Abe Feldman's grave at the military cemetery at Henri-Chapelle in Belgium, left a small stone on it the way Abe taught him, and read the last page of the novel aloud. “Now I know how it ends, Abe. It ends well.”\nJack thinks of Lieutenant Whitaker and his soggy map, which he still keeps. He thinks of the ones who stayed behind in the hedgerows, in the snow, in the water. He thinks of that German boy weeping at Christmas with a cup of coffee in his hands.\nSpring sunlight comes through the window. In the hospital garden a blackbird is singing, the way they sang in Normandy before the shooting.\nJack squeezes the cricket. Click. And from very far away, he thinks he hears the answer: two clicks.\nFrom Normandy to the Rhine. Eleven months. A whole lifetime."
+ },
+ "misiones": [
+  {
+   "formato": 1,
+   "id": "ww2_eeuu_1",
+   "nombre": {
+    "es": "Un clic, dos clics",
+    "en": "One Click, Two Clicks"
+   },
+   "plantilla": "sigilo",
+   "mapa": "h_sainte_mere",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_sainte_mere",
+    "orden": 102,
+    "nombre": "Sainte-Mère-Église",
+    "descripcion": "Noche del 5 al 6 de junio de 1944. Paracaidistas dispersos por los campos inundados y el pueblo del campanario.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "bocage",
+    "tamano": 1200,
+    "semilla": 11513,
+    "relieve": 0.3,
+    "num_banderas": 6,
+    "num_pueblos": 2,
+    "vegetacion": 0.6,
+    "aviacion": false,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Los pantanos del Merderet",
+     "La Fière",
+     "La granja",
+     "Plaza de la iglesia",
+     "Carretera de Carentan",
+     "Neuville-au-Plain"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu"
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania"
+     }
+    },
+    "nombres_pueblos": [
+     "Sainte-Mère-Église",
+     "Neuville-au-Plain"
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "facil",
+   "bots": {
+    "A": 3,
+    "B": 5
+   },
+   "tickets": {
+    "A": 210,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "sigilo",
+     "bandera": 3,
+     "radio": 30
+    },
+    {
+     "tipo": "eliminar_oficial",
+     "bandera": 5,
+     "nombre_objetivo": "el coronel enemigo"
+    },
+    {
+     "tipo": "recoger",
+     "bandera": 5,
+     "nombre_objetivo": "los planos del ataque"
+    },
+    {
+     "tipo": "llegar",
+     "zona": "Base de Estados Unidos",
+     "radio": 40
+    }
+   ],
+   "semilla": 31001,
+   "sigilo": true,
+   "guardias": true,
+   "alarma": "refuerzos",
+   "refuerzos": 4,
+   "hora": "noche",
+   "clase_recomendada": "comando",
+   "briefing": {
+    "es": "Noche del 5 al 6 de junio de 1944. Tu avión te ha dejado lejos de la zona de salto, en los prados inundados junto a Sainte-Mère-Église. Muévete sin ser visto entre setos y pantanos, encuentra al oficial alemán que coordina las patrullas de la zona, elimínalo en silencio y llévate sus documentos. Si salta la alarma, toda la guarnición saldrá a buscarte.",
+    "en": "Night of 5 to 6 June 1944. Your plane has dropped you far from the drop zone, in the flooded meadows near Sainte-Mère-Église. Move unseen through hedgerows and marsh, find the German officer coordinating the local patrols, take him out silently and seize his papers. If the alarm goes up, the whole garrison will come looking for you."
+   },
+   "clima": "viento",
+   "capitulo": {
+    "es": "Capítulo 1",
+    "en": "Chapter 1"
+   },
+   "narracion_inicio": {
+    "es": "Las dos menos veinte de la madrugada, seis de junio. El rugido del avión se queda arriba y de pronto solo hay viento, el chasquido de la seda al abrirse y un tirón que corta el aliento. Abajo, las trazadoras suben despacio, verdes y rojas, como si alguien las lanzara a mano. Jack Hale cae en un prado inundado. El agua le llega a la cintura, está helada y huele a hierba podrida. Corta las correas con el cuchillo antes de que el paracaídas lo arrastre.\nNo hay nadie. A lo lejos suena una campana que no para de tocar y, entre campanada y campanada, disparos. Es Sainte-Mère-Église, y no es donde tenía que caer: el piloto se desvió entre las nubes y el 502.º está repartido por media península.\nUn seto cruje. Jack aprieta el grillo. Clic. Silencio. Luego, dos clics. Es Lucky Medina, empapado, sin casco y sin bazuca. «Mi sargento, he perdido el tubo en el pantano. Pero tengo el cuchillo y muchas ganas de irme de aquí.»\nAl otro lado del seto, alguien habla en alemán. Hay que moverse despacio. Hay que escuchar.",
+    "en": "Twenty to two in the morning, the sixth of June. The roar of the plane stays overhead and suddenly there is only wind, the snap of silk opening and a jolt that knocks the breath out of you. Below, tracers climb lazily, green and red, as if someone were throwing them by hand. Jack Hale lands in a flooded meadow. The water is waist-deep, ice cold, and smells of rotting grass. He cuts his straps with his knife before the chute can drag him under.\nThere's no one. In the distance a bell rings and won't stop, and between the peals, gunfire. That's Sainte-Mère-Église, and it's not where he was supposed to land: the pilot strayed in the clouds and the 502nd is scattered across half the peninsula.\nA hedge rustles. Jack squeezes the cricket. Click. Silence. Then two clicks. It's Lucky Medina, soaked, no helmet and no bazooka. “Sarge, I lost the tube in the swamp. But I've got my knife and a real strong wish to be somewhere else.”\nOn the other side of the hedge, someone is speaking German. Move slowly. Listen."
+   },
+   "narracion_fin": {
+    "es": "El oficial alemán ya no dará más órdenes esta noche, y sus documentos viajan en el pecho de Jack, junto a la carta para su madre. Detrás de un muro de piedra esperan otros: tres hombres de la 82.ª, uno del 502.º con el tobillo roto y, por fin, el teniente Whitaker, con el mapa mojado en la mano. «Hale. Sabía que tarde o temprano oiría un grillo.» Doc Novak entablilla el tobillo con una rama. Al este, sobre el mar, el cielo empieza a retumbar. Es la flota. Está llegando el día.",
+    "en": "The German officer will give no more orders tonight, and his papers ride inside Jack's jacket, next to the letter to his mother. Behind a stone wall others are waiting: three men from the 82nd, one from the 502nd with a broken ankle and, at last, Lieutenant Whitaker, his soggy map in his hand. “Hale. I knew I'd hear a cricket sooner or later.” Doc Novak splints the ankle with a branch. To the east, over the sea, the sky begins to rumble. It's the fleet. The day is coming."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "ww2_eeuu_2",
+   "nombre": {
+    "es": "Dog Green",
+    "en": "Dog Green"
+   },
+   "plantilla": "desembarco",
+   "mapa": "h_omaha",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_omaha",
+    "orden": 100,
+    "nombre": "Playa de Omaha",
+    "descripcion": "6 de junio de 1944. La playa más sangrienta del Día D: acantilados, búnkeres y cinco quebradas que suben del arenal a los pueblos.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "costa",
+    "paisaje": "bocage",
+    "tamano": 1400,
+    "semilla": 4795,
+    "relieve": 0.6,
+    "num_banderas": 7,
+    "num_pueblos": 2,
+    "vegetacion": 0.5,
+    "aviacion": true,
+    "armada": true,
+    "blindados": true,
+    "nombres_banderas": [
+     "Dog Green",
+     "Quebrada D-1 de Vierville",
+     "Easy Red",
+     "Quebrada E-1",
+     "Fox Green",
+     "Saint-Laurent-sur-Mer",
+     "Colleville-sur-Mer"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu"
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania"
+     }
+    },
+    "nombres_pueblos": [
+     "Vierville-sur-Mer",
+     "Colleville-sur-Mer"
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "facil",
+   "bots": {
+    "A": 10,
+    "B": 8
+   },
+   "tickets": {
+    "A": 210,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "llegar",
+     "zona": "La playa",
+     "radio": 50
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 0
+    },
+    {
+     "tipo": "destruir",
+     "bandera": 1,
+     "vida": 700,
+     "clase_objetivo": "bateria",
+     "nombre_objetivo": "La batería costera"
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 2
+    }
+   ],
+   "semilla": 31002,
+   "briefing": {
+    "es": "Mañana del 6 de junio de 1944. Desembarcas con la Compañía C del 2.º Batallón de Rangers en el sector Dog Green de Omaha, frente a la salida de Vierville, el tramo más castigado de la playa. Sal del agua cuanto antes, cruza la arena hasta el banco de guijarros, sube la ladera y silencia la batería que barre la playa. Las ametralladoras se oyen por encima del oleaje: muévete entre los obstáculos y no te quedes quieto.",
+    "en": "Morning of 6 June 1944. You land with C Company, 2nd Ranger Battalion, in the Dog Green sector of Omaha, facing the Vierville exit, the most punishing stretch of the beach. Get out of the water fast, cross the sand to the shingle bank, climb the bluff and silence the battery sweeping the beach. You can hear the machine guns above the surf: keep moving between the obstacles and never stand still."
+   },
+   "hora": "dia",
+   "clima": "viento",
+   "capitulo": {
+    "es": "Capítulo 2",
+    "en": "Chapter 2"
+   },
+   "narracion_inicio": {
+    "es": "Pasan de las seis y media de la mañana frente a la playa de Omaha. La lancha de asalto británica golpea las olas y cada golpe sube por la columna. Tom Hale lleva tres horas empapado y ya no siente los pies. A su lado, Abe Feldman aprieta contra el pecho el fusil ametrallador, envuelto en una funda para que no le entre el agua.\nPor encima pasan los proyectiles de los acorazados, con un ruido de tren de mercancías que se aleja. Pero la costa no se calla. Se oye un repiqueteo seco y constante, como una máquina de coser gigante: las ametralladoras de los búnkeres de Vierville.\nEl patrón grita algo que nadie entiende. Delante, en el sector Dog Green, arden lanchas de la 29.ª División, y en el agua flotan mochilas y salvavidas.\nFeldman se inclina hacia Tom. «Mi madre quería que fuera contable, ¿sabes? Números. Mesas. Lápices.»\n«Pues cuenta hasta tres, Abe.»\nLa rampa cae con un estruendo de cadenas. El agua se llena de chasquidos. «¡Compañía C, fuera! ¡No os paréis en la arena!»",
+    "en": "It's past half six in the morning off Omaha Beach. The British assault craft slams into the waves and every blow travels up your spine. Tom Hale has been soaked for three hours and can no longer feel his feet. Beside him, Abe Feldman hugs his automatic rifle to his chest, wrapped in a cover to keep the water out.\nOverhead the battleship shells pass with the sound of a freight train pulling away. But the coast won't fall silent. There's a dry, steady rattle, like a giant sewing machine: the machine guns in the Vierville bunkers.\nThe coxswain shouts something nobody understands. Ahead, in the Dog Green sector, landing craft of the 29th Division are burning, and packs and life belts float on the water.\nFeldman leans towards Tom. “My mother wanted me to be an accountant, you know? Numbers. Desks. Pencils.”\n“Then count to three, Abe.”\nThe ramp drops with a crash of chains. The water fills with snapping sounds. “C Company, out! Don't stop on the sand!”"
+   },
+   "narracion_fin": {
+    "es": "Al mediodía, la Compañía C ha subido la ladera al oeste de la salida de Vierville con cuerdas y bayonetas clavadas en la tierra. De sesenta y ocho hombres que bajaron de las lanchas, menos de la mitad siguen en pie. Tom se sienta en un cráter y bebe agua que sabe a goma. Feldman le pasa un cigarrillo empapado. «No enciende.» «Ya. Me gusta tenerlo en la mano.» Abajo, en la playa, la marea sube sobre los que se quedaron. Tom saca un lápiz y escribe dos palabras para Jack: «Sigo aquí.»",
+    "en": "By noon, C Company has climbed the bluff west of the Vierville exit with ropes and bayonets driven into the earth. Of the sixty-eight men who left the landing craft, fewer than half are still standing. Tom sits in a crater and drinks water that tastes of rubber. Feldman hands him a sodden cigarette. “Won't light.” “I know. I like holding it.” Down on the beach the tide is rising over the ones who stayed. Tom takes out a pencil and writes two words for Jack: “Still here.”"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "ww2_eeuu_3",
+   "nombre": {
+    "es": "El sanitario",
+    "en": "The Medic"
+   },
+   "plantilla": "rescate",
+   "mapa": "h_sainte_mere",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_sainte_mere",
+    "orden": 102,
+    "nombre": "Sainte-Mère-Église",
+    "descripcion": "Noche del 5 al 6 de junio de 1944. Paracaidistas dispersos por los campos inundados y el pueblo del campanario.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "bocage",
+    "tamano": 1200,
+    "semilla": 11513,
+    "relieve": 0.3,
+    "num_banderas": 6,
+    "num_pueblos": 2,
+    "vegetacion": 0.6,
+    "aviacion": false,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Los pantanos del Merderet",
+     "La Fière",
+     "La granja",
+     "Plaza de la iglesia",
+     "Carretera de Carentan",
+     "Neuville-au-Plain"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu"
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania"
+     }
+    },
+    "nombres_pueblos": [
+     "Sainte-Mère-Église",
+     "Neuville-au-Plain"
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "facil",
+   "bots": {
+    "A": 3,
+    "B": 6
+   },
+   "tickets": {
+    "A": 210,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "sigilo",
+     "bandera": 3,
+     "radio": 30
+    },
+    {
+     "tipo": "rescatar",
+     "bandera": 5,
+     "nombre_objetivo": "el piloto derribado",
+     "radio": 35
+    }
+   ],
+   "semilla": 31003,
+   "sigilo": true,
+   "guardias": true,
+   "alarma": "refuerzos",
+   "refuerzos": 4,
+   "hora": "dia",
+   "clase_recomendada": "comando",
+   "briefing": {
+    "es": "Mañana del 6 de junio de 1944. Los alemanes retienen al sanitario del pelotón en una granja al sur de Sainte-Mère-Église, donde reúnen tropas para contraatacar el pueblo. Cuélate entre los setos aprovechando la niebla, libera al prisionero y tráelo de vuelta con vida hasta las líneas aliadas.",
+    "en": "Morning of 6 June 1944. The Germans are holding the platoon's medic at a farm south of Sainte-Mère-Église, where they are massing troops to counterattack the town. Slip through the hedgerows under cover of fog, free the prisoner and bring him back alive to the Allied lines."
+   },
+   "clima": "niebla",
+   "capitulo": {
+    "es": "Capítulo 3",
+    "en": "Chapter 3"
+   },
+   "narracion_inicio": {
+    "es": "Amanece con niebla sobre los pantanos del Merderet. Las vacas mugen en los prados, asustadas, y desde el pueblo llega el olor a madera quemada de la casa que ardió en la noche. La 82.ª tomó Sainte-Mère-Église antes del alba; ahora ondea una bandera estadounidense en el ayuntamiento, y del campanario todavía cuelga un paracaídas roto que el viento mueve como una sábana.\nEl grupo de Whitaker ha crecido hasta quince hombres de tres regimientos distintos. Falta uno. Doc Novak se quedó atrás en la oscuridad atendiendo a un herido, y un chico francés, con los ojos muy abiertos, les ha contado que los alemanes se llevaron a un sanitario hacia una granja del sur.\nWhitaker consulta el mapa mojado. «Lo tienen en la granja de la carretera de Carentan. Están reuniendo gente allí para contraatacar el pueblo.»\nLucky ha encontrado un fusil y una caja de granadas. «Doc me sacó una astilla del brazo en Inglaterra y no me cobró nada. Le debo una.»\nJack mira la niebla. Al sur se oyen motores, lentos y pesados. «Vamos a por él.»",
+    "en": "Dawn breaks in fog over the Merderet marshes. Cattle low in the fields, frightened, and from the village comes the smell of charred timber from the house that burned in the night. The 82nd took Sainte-Mère-Église before first light; now an American flag flies over the town hall, and a torn parachute still hangs from the bell tower, stirring in the wind like a bedsheet.\nWhitaker's group has grown to fifteen men from three different regiments. One is missing. Doc Novak stayed behind in the dark tending a wounded man, and a French boy, eyes very wide, has told them the Germans took a medic towards a farm to the south.\nWhitaker checks his soggy map. “They've got him at the farm on the Carentan road. They're gathering men there to counterattack the town.”\nLucky has found a rifle and a box of grenades. “Doc pulled a splinter out of my arm back in England and never charged me a dime. I owe him.”\nJack looks into the fog. To the south, engines grind, slow and heavy. “Let's go get him.”"
+   },
+   "narracion_fin": {
+    "es": "Doc Novak camina entre ellos con la cruz roja del brazalete manchada de barro y las manos todavía firmes. No ha soltado el maletín ni un momento. «Atendí a dos de los suyos antes de que me encerraran», dice, casi disculpándose. «Uno era un crío. Me dio las gracias en alemán.» Nadie contesta. Al norte, en Neuville-au-Plain, un solo pelotón de la 82.ª está frenando a un batallón entero. Whitaker escucha la radio y dobla el mapa. «Mañana bajamos hacia el sur. Al Douve. A Carentan.»",
+    "en": "Doc Novak walks among them, the red cross on his armband smeared with mud, his hands still steady. He hasn't let go of his bag for a moment. “I treated two of theirs before they locked me up,” he says, almost apologetically. “One was just a kid. He thanked me in German.” Nobody answers. To the north, at Neuville-au-Plain, a single platoon of the 82nd is holding off an entire battalion. Whitaker listens to the radio and folds his map. “Tomorrow we head south. To the Douve. To Carentan.”"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "ww2_eeuu_4",
+   "nombre": {
+    "es": "La carretera de la costa",
+    "en": "The Coast Road"
+   },
+   "plantilla": "contrafrancotirador",
+   "mapa": "h_pointe_du_hoc",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_pointe_du_hoc",
+    "orden": 101,
+    "nombre": "Pointe du Hoc",
+    "descripcion": "Los rangers trepan con cuerdas un acantilado de treinta metros para silenciar la batería que amenaza las dos playas.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "costa",
+    "paisaje": "",
+    "tamano": 1000,
+    "semilla": 14496,
+    "relieve": 0.8,
+    "num_banderas": 5,
+    "num_pueblos": 1,
+    "vegetacion": 0.3,
+    "aviacion": true,
+    "armada": true,
+    "blindados": false,
+    "nombres_banderas": [
+     "Pie del acantilado",
+     "Casamata de observación",
+     "Los cráteres",
+     "La batería",
+     "Carretera de la costa"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu"
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania"
+     }
+    },
+    "nombres_pueblos": [
+     "Saint-Pierre-du-Mont"
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "normal",
+   "bots": {
+    "A": 11,
+    "B": 13
+   },
+   "tickets": {
+    "A": 150,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "contrafrancotirador",
+     "bandera": 1,
+     "cantidad": 3
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 1
+    }
+   ],
+   "semilla": 31004,
+   "clase_recomendada": "reconocimiento",
+   "hora": "dia",
+   "clima": "viento",
+   "briefing": {
+    "es": "8 de junio de 1944. La columna de socorro avanza por la carretera de la costa para romper el aislamiento de los Rangers de Pointe du Hoc, pero tiradores alemanes escondidos en los cráteres y en los setos la tienen clavada. Localízalos por el sonido de sus disparos, acércate a cubierto y neutralízalos uno a uno para que la columna llegue a la punta.",
+    "en": "8 June 1944. The relief column is pushing along the coast road to reach the cut-off Rangers at Pointe du Hoc, but German riflemen hidden in the craters and hedgerows have it pinned down. Locate them by the sound of their shots, close in under cover and take them out one by one so the column can reach the point."
+   },
+   "capitulo": {
+    "es": "Capítulo 4",
+    "en": "Chapter 4"
+   },
+   "narracion_inicio": {
+    "es": "Ocho de junio. Dos días andando hacia el oeste por la carretera de la costa, entre setos, casas de piedra y vacas muertas que llenan el aire de un olor dulce. Desde el mar sopla el viento y, con él, llega el oleaje que rompe al pie de los acantilados.\nEn la punta, los compañeros de las compañías D, E y F están aislados desde la mañana del Día D. Subieron por cuerdas mojadas, encontraron las casamatas vacías y los cañones escondidos en un huerto, y aguantaron tres contraataques en una sola noche. Ahora la columna de socorro, Rangers del 2.º y del 5.º, soldados del 116.º y tanques, avanza para sacarlos de allí.\nPero los setos no están vacíos. Un disparo seco, uno solo, y un hombre cae junto al tanque de cabeza. Luego, silencio. Luego, otro.\nFeldman se aprieta contra la cuneta. «Uno a las dos. O a las tres. Este terreno devuelve el eco como una iglesia.»\nTom cierra los ojos para oír mejor. El viento. Una gaviota. El cerrojo de un Mauser que se abre y se cierra entre los cráteres. «No es uno, Abe. Son varios. Y esperan a que levantemos la cabeza.»",
+    "en": "The eighth of June. Two days marching west along the coast road, between hedgerows, stone houses and dead cattle that fill the air with a sweet smell. The wind blows in from the sea, bringing the sound of surf breaking at the foot of the cliffs.\nOut on the point, the men of D, E and F Companies have been cut off since the morning of D-Day. They climbed wet ropes, found the casemates empty and the guns hidden in an orchard, and held off three counterattacks in a single night. Now the relief column, Rangers of the 2nd and 5th, men of the 116th and tanks, is pushing through to bring them out.\nBut the hedgerows aren't empty. One dry shot, just one, and a man drops beside the lead tank. Then silence. Then another.\nFeldman presses himself into the ditch. “One at two o'clock. Or three. This ground echoes like a church.”\nTom closes his eyes to hear better. The wind. A gull. The bolt of a Mauser opening and closing among the craters. “It's not one, Abe. It's several. And they're waiting for us to lift our heads.”"
+   },
+   "narracion_fin": {
+    "es": "Al caer la tarde, los tiradores de los cráteres ya no disparan. Tom llega a la punta y encuentra a los hombres de Rudder sentados entre el hormigón roto, con barba de tres días y la mirada muy lejos. De unos doscientos veinticinco que subieron el acantilado, apenas noventa siguen en pie. Uno de ellos le ofrece a Feldman una lata de raciones como quien ofrece un regalo. Feldman la acepta y se le quiebra la voz al dar las gracias. Tom mira el mar gris. En algún sitio, al otro lado de los pantanos, está su hermano.",
+    "en": "By late afternoon the riflemen in the craters have stopped firing. Tom reaches the point and finds Rudder's men sitting among the shattered concrete, three days' stubble on their faces and their eyes very far away. Of some two hundred and twenty-five who climbed the cliff, barely ninety are still on their feet. One of them offers Feldman a tin of rations the way you'd offer a gift. Feldman takes it, and his voice cracks as he says thank you. Tom looks out at the grey sea. Somewhere beyond the marshes is his brother."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "ww2_eeuu_5",
+   "nombre": {
+    "es": "El campo de coles",
+    "en": "The Cabbage Patch"
+   },
+   "plantilla": "asalto",
+   "mapa": "h_carentan",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_carentan",
+    "orden": 103,
+    "nombre": "Carentan",
+    "descripcion": "Junio de 1944. La «calzada morada» entre marismas y la ciudad que une Utah con Omaha.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "bocage",
+    "tamano": 1200,
+    "semilla": 7770,
+    "relieve": 0.25,
+    "num_banderas": 6,
+    "num_pueblos": 2,
+    "vegetacion": 0.5,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "La calzada",
+     "El puente número cuatro",
+     "La granja Ingouf",
+     "La estación",
+     "Plaza del mercado",
+     "Colina 30"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu"
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania"
+     }
+    },
+    "nombres_pueblos": [
+     "Carentan",
+     "Saint-Côme-du-Mont"
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "normal",
+   "bots": {
+    "A": 12,
+    "B": 14
+   },
+   "tickets": {
+    "A": 150,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "capturar",
+     "bandera": 2
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 1
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 3
+    },
+    {
+     "tipo": "defender",
+     "bandera": 3,
+     "segundos": 90
+    }
+   ],
+   "semilla": 31005,
+   "briefing": {
+    "es": "10 y 11 de junio de 1944. El 3.er Batallón del 502.º tiene que cruzar la calzada de los cuatro puentes hacia Carentan bajo el fuego de los paracaidistas alemanes y tomar la granja que cierra el paso. Avanza bandera a bandera desde la calzada hasta el corazón de la ciudad y aguanta la última posición. Cuando cargues, no te detengas en campo abierto.",
+    "en": "10 and 11 June 1944. The 3rd Battalion of the 502nd must cross the four-bridge causeway into Carentan under fire from German paratroopers and take the farm that blocks the way. Advance flag by flag from the causeway to the heart of the town and hold the last position. When you charge, don't stop in the open."
+   },
+   "hora": "dia",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 5",
+    "en": "Chapter 5"
+   },
+   "narracion_inicio": {
+    "es": "Noche del diez de junio. La calzada que lleva a Carentan es una franja de tierra elevada entre pantanos, recta como una regla, con cuatro puentes y ni un árbol detrás del que esconderse. Los hombres ya la llaman el camino del Corazón Púrpura. El 3.er Batallón del 502.º avanza por ella en fila, agachado, mientras las ranas croan en el agua y las bengalas alemanas silban al subir y chisporrotean al caer.\nEn el puente número cuatro solo se puede pasar de uno en uno, por un hueco junto a una barrera de hierro. Las ametralladoras de los paracaidistas alemanes del coronel von der Heydte barren la calzada toda la noche.\nAl amanecer del once, el batallón está tendido en las cunetas frente a una granja de piedra y un campo de coles. Se ha pedido humo a la artillería. Whitaker se ajusta el casco y mira a Jack con una calma extraña. «El teniente coronel Cole va a mandar calar bayonetas. Cuando suene el silbato, no te pares en el campo, Jack. Nadie se para en el campo.»\nLucky besa la medalla que lleva al cuello. Suena el silbato.",
+    "en": "The night of the tenth of June. The causeway into Carentan is a raised strip of earth between marshes, straight as a ruler, with four bridges and not a single tree to hide behind. The men are already calling it Purple Heart Lane. The 3rd Battalion of the 502nd moves along it in single file, crouching, while frogs croak in the water and German flares whistle up and fizz as they fall.\nAt bridge number four you can only get through one at a time, through a gap beside an iron gate. The machine guns of Colonel von der Heydte's German paratroopers rake the causeway all night long.\nAt dawn on the eleventh the battalion lies in the ditches facing a stone farmhouse and a cabbage field. Smoke has been called down from the artillery. Whitaker settles his helmet and looks at Jack with a strange calm. “Colonel Cole's going to order bayonets fixed. When the whistle blows, don't stop in that field, Jack. Nobody stops in the field.”\nLucky kisses the medal around his neck. The whistle blows."
+   },
+   "narracion_fin": {
+    "es": "La granja Ingouf es suya. Los paracaidistas alemanes se retiran hacia la ciudad dejando heridos que Doc atiende igual que a los propios. El teniente Whitaker no ha vuelto del campo de coles. Lo encuentran entre los surcos, con el mapa todavía en la mano. Jack se lo quita con cuidado, lo dobla y lo guarda. Nadie habla durante mucho rato. Luego alguien pregunta quién manda ahora el pelotón. Lucky mira a Jack. «Usted, mi sargento. Ya mandaba antes.» Al día siguiente, el doce de junio, Carentan cae.",
+    "en": "The Ingouf farm is theirs. The German paratroopers fall back towards the town, leaving wounded behind whom Doc treats just like his own. Lieutenant Whitaker hasn't come back from the cabbage field. They find him between the furrows, the map still in his hand. Jack takes it gently, folds it and puts it away. Nobody speaks for a long time. Then someone asks who's running the platoon now. Lucky looks at Jack. “You are, Sarge. You already were.” The next day, the twelfth of June, Carentan falls."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "ww2_eeuu_6",
+   "nombre": {
+    "es": "El barranco sangriento",
+    "en": "Bloody Gulch"
+   },
+   "plantilla": "defensa",
+   "mapa": "h_carentan",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_carentan",
+    "orden": 103,
+    "nombre": "Carentan",
+    "descripcion": "Junio de 1944. La «calzada morada» entre marismas y la ciudad que une Utah con Omaha.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "bocage",
+    "tamano": 1200,
+    "semilla": 7770,
+    "relieve": 0.25,
+    "num_banderas": 6,
+    "num_pueblos": 2,
+    "vegetacion": 0.5,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "La calzada",
+     "El puente número cuatro",
+     "La granja Ingouf",
+     "La estación",
+     "Plaza del mercado",
+     "Colina 30"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu"
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania"
+     }
+    },
+    "nombres_pueblos": [
+     "Carentan",
+     "Saint-Côme-du-Mont"
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "normal",
+   "bots": {
+    "A": 13,
+    "B": 15
+   },
+   "tickets": {
+    "A": 150,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "defender",
+     "bandera": 0,
+     "segundos": 120
+    },
+    {
+     "tipo": "proteger",
+     "bandera": 0,
+     "segundos": 150,
+     "vida": 900,
+     "clase_objetivo": "deposito",
+     "nombre_objetivo": "Nuestro depósito de munición"
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 12
+    }
+   ],
+   "semilla": 31006,
+   "briefing": {
+    "es": "13 de junio de 1944. La 17.ª División SS de Granaderos Panzer contraataca Carentan por el suroeste con cañones de asalto e infantería. Resiste en tus posiciones, protege el depósito de munición y no dejes que te rodeen hasta que lleguen los tanques de la 2.ª División Blindada. Atento al chirrido de las cadenas: anuncia el blindado antes de que lo tengas encima.",
+    "en": "13 June 1944. The 17th SS Panzergrenadier Division counterattacks Carentan from the southwest with assault guns and infantry. Hold your positions, protect the ammunition dump and don't let them surround you until the tanks of the 2nd Armored Division arrive. Listen for the squeal of tracks: it warns you of armour before it's on top of you."
+   },
+   "hora": "dia",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 6",
+    "en": "Chapter 6"
+   },
+   "narracion_inicio": {
+    "es": "Trece de junio. Carentan huele a ladrillo quemado y a sidra derramada de los barriles reventados. En la plaza del mercado, los vecinos salen de los sótanos y miran a los soldados sin saber todavía si sonreír.\nJack Hale manda ahora el pelotón, o lo que queda de él: diecinueve hombres. Ha puesto a Lucky con una bazuca nueva junto a la carretera del suroeste, cerca de la colina 30, y a Doc en una casa con la puerta arrancada.\nAl amanecer se oye lo que todos temían: motores. Muchos. Y el chirrido de cadenas sobre la carretera de Baupte. Son cañones de asalto y granaderos de la 17.ª División SS, que vienen a recuperar la ciudad.\nEl radiotelegrafista le pasa el auricular a Jack. Entre la estática, una voz lejana dice que los tanques de la 2.ª División Blindada están en camino. No dice cuándo.\nLucky apoya la mejilla en el tubo de la bazuca. «Mi sargento, ¿cuánto es en camino?»\n«Lo que tardemos en aguantar, Lucky.»\nLas primeras granadas de mortero caen sobre los setos con un golpe sordo. Las hojas tiemblan. Empieza el día.",
+    "en": "The thirteenth of June. Carentan smells of burnt brick and of cider spilled from shattered barrels. In the market square, townspeople are coming up from their cellars, looking at the soldiers without knowing yet whether to smile.\nJack Hale leads the platoon now, or what's left of it: nineteen men. He has put Lucky with a new bazooka by the southwest road, near Hill 30, and Doc in a house with its door torn off.\nAt dawn comes the sound everyone was dreading: engines. Lots of them. And the squeal of tracks on the Baupte road. Assault guns and grenadiers of the 17th SS Division, coming to take the town back.\nThe radioman hands Jack the handset. Through the static, a distant voice says the tanks of the 2nd Armored Division are on their way. It doesn't say when.\nLucky rests his cheek against the bazooka tube. “Sarge, how long is on their way?”\n“As long as we can hold, Lucky.”\nThe first mortar rounds land in the hedgerows with a dull thump. The leaves shiver. The day begins."
+   },
+   "narracion_fin": {
+    "es": "A media mañana, por la carretera del norte, se oye un rugido distinto: motores de Sherman, muchos, y el traqueteo de los semiorugas. La 2.ª División Blindada entra disparando y los cañones de asalto alemanes retroceden entre los setos. Lucky se deja caer contra un muro con la bazuca vacía. «Dígales que llegan tarde. Pero que gracias.» Doc venda a un chico de Iowa que no deja de preguntar por su perro. Jack se sienta en la cuneta y, por primera vez desde que saltó, se duerme sentado, con el fusil entre las rodillas.",
+    "en": "By mid-morning a different roar comes down the north road: Sherman engines, many of them, and the clatter of half-tracks. The 2nd Armored Division rolls in firing, and the German assault guns pull back through the hedgerows. Lucky slumps against a wall with an empty bazooka. “Tell them they're late. But thanks.” Doc bandages a boy from Iowa who keeps asking about his dog. Jack sits down in the ditch and, for the first time since he jumped, falls asleep sitting up, rifle between his knees."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "ww2_eeuu_7",
+   "nombre": {
+    "es": "Abrazad los árboles",
+    "en": "Hug the Trees"
+   },
+   "plantilla": "supervivencia",
+   "mapa": "h_hurtgen",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_hurtgen",
+    "orden": 107,
+    "nombre": "Bosque de Hürtgen",
+    "descripcion": "Otoño de 1944. Un bosque de abetos tan denso que la artillería revienta en las copas.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "nieve",
+    "tamano": 1100,
+    "semilla": 6803,
+    "relieve": 0.7,
+    "num_banderas": 5,
+    "num_pueblos": 2,
+    "vegetacion": 1.0,
+    "aviacion": false,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Germeter",
+     "Vossenack",
+     "El barranco del Kall",
+     "Kommerscheidt",
+     "Schmidt"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu"
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania"
+     }
+    },
+    "nombres_pueblos": [
+     "Vossenack",
+     "Schmidt"
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "normal",
+   "bots": {
+    "A": 14,
+    "B": 16
+   },
+   "tickets": {
+    "A": 150,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "sobrevivir",
+     "segundos": 240
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 20
+    }
+   ],
+   "semilla": 31007,
+   "briefing": {
+    "es": "Noviembre de 1944, Vossenack, bosque de Hürtgen. Los Rangers sostienen la línea entre bombardeos que estallan en las copas de los árboles y ataques de infantería alemana bajo la lluvia. Aguanta las oleadas, abate a todos los enemigos que puedas y no abandones tus posiciones. Cuidado con las minas de madera: los detectores no las encuentran.",
+    "en": "November 1944, Vossenack, Hürtgen Forest. The Rangers hold the line through shellfire bursting in the treetops and German infantry attacks in the rain. Hold off the waves, bring down as many enemies as you can and don't abandon your positions. Watch out for wooden mines: the detectors can't find them."
+   },
+   "hora": "dia",
+   "clima": "lluvia",
+   "capitulo": {
+    "es": "Capítulo 7",
+    "en": "Chapter 7"
+   },
+   "narracion_inicio": {
+    "es": "Noviembre de 1944. En el bosque de Hürtgen no deja de llover. El agua gotea de los abetos, corre por los cuellos y encharca los pozos de tirador hasta las rodillas. Huele a resina, a tierra removida y a algo peor que nadie nombra.\nLos Rangers del 2.º Batallón han relevado en Vossenack a lo que quedaba de un regimiento de la 28.ª División. Los hombres a los que sustituyeron salieron arrastrando los pies, sin mirar a nadie. Uno le dijo a Tom una sola frase al pasar: «Abrazad los árboles.»\nTom lo entendió pronto. Cuando llega la artillería alemana, los proyectiles estallan arriba, en las copas, y llueven astillas de madera, metal y ramas. Tirarse al suelo es lo peor. Hay que pegarse al tronco, de pie, y esperar.\nFeldman ha cubierto su pozo con troncos y tierra. Lee una novela de bolsillo hinchada por la humedad. «Página ciento doce. Llevo tres días en la ciento doce.»\nUn silbido. Otro. Tom se abraza al abeto más cercano.\n«¡Que viene!»\nY el bosque entero estalla.",
+    "en": "November 1944. In the Hürtgen Forest the rain never stops. Water drips from the firs, runs down collars and floods the foxholes knee-deep. It smells of resin, of churned earth and of something worse that nobody names.\nThe Rangers of the 2nd Battalion have taken over at Vossenack from what was left of a regiment of the 28th Division. The men they relieved shuffled out without looking at anyone. One of them said a single thing to Tom as he passed: “Hug the trees.”\nTom understood soon enough. When the German artillery comes in, the shells burst up in the treetops and rain down splinters of wood, steel and branches. Throwing yourself flat is the worst thing you can do. You press yourself against a trunk, standing, and wait.\nFeldman has roofed his hole with logs and earth. He's reading a pocket novel swollen with damp. “Page one hundred and twelve. I've been on one hundred and twelve for three days.”\nA whistle. Another. Tom wraps his arms around the nearest fir.\n“Incoming!”\nAnd the whole forest explodes."
+   },
+   "narracion_fin": {
+    "es": "Cuando la artillería se calla, el bosque cruje y gotea. Alguien pide un sanitario en voz baja, casi con educación. Tom cuenta a sus hombres: faltan dos. Feldman sale del pozo con la novela empapada y la tira al barro. «Ya no me importa cómo acaba.» Luego la recoge y la vuelve a guardar. Por la noche llega una carta de Jack, escrita en Francia. La 101.ª ha salido de Holanda y descansa en Mourmelon. «Duchas calientes, Tom. Te guardaré una.» Tom la lee tres veces a la luz de una cerilla.",
+    "en": "When the guns fall silent, the forest creaks and drips. Someone calls for a medic in a low voice, almost politely. Tom counts his men: two are missing. Feldman climbs out of his hole with the sodden novel and throws it in the mud. “I don't care how it ends anymore.” Then he picks it up and puts it back in his pocket. That night a letter arrives from Jack, written in France. The 101st is out of Holland and resting at Mourmelon. “Hot showers, Tom. I'll save you one.” Tom reads it three times by the light of a match."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "ww2_eeuu_8",
+   "nombre": {
+    "es": "La cota 400",
+    "en": "Hill 400"
+   },
+   "plantilla": "vigia",
+   "mapa": "h_hurtgen",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_hurtgen",
+    "orden": 107,
+    "nombre": "Bosque de Hürtgen",
+    "descripcion": "Otoño de 1944. Un bosque de abetos tan denso que la artillería revienta en las copas.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "nieve",
+    "tamano": 1100,
+    "semilla": 6803,
+    "relieve": 0.7,
+    "num_banderas": 5,
+    "num_pueblos": 2,
+    "vegetacion": 1.0,
+    "aviacion": false,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Germeter",
+     "Vossenack",
+     "El barranco del Kall",
+     "Kommerscheidt",
+     "Schmidt"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu"
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania"
+     }
+    },
+    "nombres_pueblos": [
+     "Vossenack",
+     "Schmidt"
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "normal",
+   "bots": {
+    "A": 15,
+    "B": 17
+   },
+   "tickets": {
+    "A": 150,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "puesto_tirador",
+     "bandera": 1
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 1
+    },
+    {
+     "tipo": "defender",
+     "bandera": 1,
+     "segundos": 120
+    }
+   ],
+   "semilla": 31008,
+   "clase_recomendada": "reconocimiento",
+   "hora": "dia",
+   "clima": "niebla",
+   "briefing": {
+    "es": "7 de diciembre de 1944, Bergstein. Las compañías D y F del 2.º Batallón de Rangers asaltan la cota 400, la colina desde la que los alemanes vigilan el valle del Rur. Desde tu posición alta en el pueblo, cubre a tus compañeros mientras suben, toman la cima y la aguantan. Elimina a los tiradores y ametralladores que les disparen: si caen ellos, cae la colina.",
+    "en": "7 December 1944, Bergstein. D and F Companies of the 2nd Ranger Battalion assault Hill 400, the height from which the Germans watch over the Roer valley. From your high position in the village, cover your comrades as they climb, take the summit and hold it. Take out the riflemen and machine gunners firing on them: if they fall, the hill falls."
+   },
+   "capitulo": {
+    "es": "Capítulo 8",
+    "en": "Chapter 8"
+   },
+   "narracion_inicio": {
+    "es": "Siete de diciembre, primera hora de la mañana. Hace un frío que muerde los dedos a través de los guantes. La noche ha sido una marcha a oscuras hasta Bergstein, el último pueblo antes de la cota 400, una colina con un búnker arriba desde el que los alemanes ven todo el valle del Rur.\nLa Compañía C ha tomado posiciones en las casas del pueblo. Las compañías D y F van a cargar colina arriba, a pecho descubierto, en cuanto la artillería levante el fuego.\nA Tom le han dado una tarea distinta: una buhardilla con la pared reventada desde la que se ve la ladera entera, y la orden de cubrir a los que suben.\nFeldman se ha empeñado en quedarse con él, con el fusil ametrallador apoyado en una viga. «Si tú miras, yo disparo. Somos un buen equipo, Hale. Como los Dodgers, pero ganando.»\nAbajo, en la calle, un oficial levanta el brazo. Se oyen gritos, botas sobre la escarcha, y la ladera se llena de hombres que corren hacia arriba entre la niebla.\nTom pega el ojo al alza. «Ahí van. Que no les toquen.»",
+    "en": "The seventh of December, first thing in the morning. The cold bites through your gloves. The night was a march in the dark to Bergstein, the last village before Hill 400, a rise with a bunker on top from which the Germans can see the whole Roer valley.\nC Company has taken up positions in the village houses. D and F Companies are going to charge up the hill in the open as soon as the artillery lifts.\nTom has been given a different job: an attic with its wall blown out, overlooking the whole slope, and orders to cover the men going up.\nFeldman has insisted on staying with him, the automatic rifle propped on a beam. “You spot, I shoot. We make a good team, Hale. Like the Dodgers, only winning.”\nDown in the street an officer raises his arm. Shouts, boots on frost, and the slope fills with men running uphill through the fog.\nTom puts his eye to the sights. “There they go. Don't let anyone touch them.”"
+   },
+   "narracion_fin": {
+    "es": "Los Rangers tienen la cota 400. La aguantarán dos días más, contraataque tras contraataque, hasta que de las dos compañías que subieron solo quede un puñado de hombres. Abe Feldman no lo verá. Un proyectil de mortero alcanzó la buhardilla a media mañana. Tom lo encontró con la mano todavía en el asa del fusil ametrallador. A Tom lo bajan por la noche en una camilla, con metralla en la pierna y la novela de Abe en el bolsillo. En el puesto de socorro, un sanitario le pregunta su nombre. Tom dice el de Abe. Luego se corrige.",
+    "en": "The Rangers hold Hill 400. They will hold it two more days, counterattack after counterattack, until only a handful remain of the two companies that went up. Abe Feldman won't see it. A mortar round hit the attic in mid-morning. Tom found him with his hand still on the grip of the automatic rifle. Tom is carried down that night on a stretcher, shrapnel in his leg and Abe's novel in his pocket. At the aid station a medic asks his name. Tom gives Abe's. Then he corrects himself."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "ww2_eeuu_9",
+   "nombre": {
+    "es": "Rodeados",
+    "en": "Surrounded"
+   },
+   "plantilla": "defensa",
+   "mapa": "h_bastogne",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_bastogne",
+    "orden": 106,
+    "nombre": "Bastogne",
+    "descripcion": "Diciembre de 1944. Nieve, niebla y bosque: la 101 Aerotransportada rodeada en las Ardenas.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "nieve",
+    "tamano": 1400,
+    "semilla": 7792,
+    "relieve": 0.5,
+    "num_banderas": 7,
+    "num_pueblos": 3,
+    "vegetacion": 0.8,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Bastogne",
+     "El bosque de Jacques",
+     "Foy",
+     "Noville",
+     "Recogne",
+     "Mardasson",
+     "Bizory"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Alemania",
+      "nacion": "alemania",
+      "vehiculos": {
+       "tanque": "panther",
+       "tanque_pesado": "king_tiger"
+      }
+     },
+     "B": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu"
+     }
+    },
+    "nombres_pueblos": [
+     "Bastogne",
+     "Foy",
+     "Noville"
+    ]
+   },
+   "equipo_jugador": "B",
+   "dificultad": "dificil",
+   "bots": {
+    "B": 16,
+    "A": 23
+   },
+   "tickets": {
+    "B": 112,
+    "A": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "defender",
+     "bandera": 6,
+     "segundos": 120
+    },
+    {
+     "tipo": "proteger",
+     "bandera": 6,
+     "segundos": 150,
+     "vida": 900,
+     "clase_objetivo": "deposito",
+     "nombre_objetivo": "Nuestro depósito de munición"
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 12
+    }
+   ],
+   "semilla": 31009,
+   "briefing": {
+    "es": "20 y 21 de diciembre de 1944. Bastogne está rodeada y la 101.ª Aerotransportada defiende el perímetro con un frío extremo y poca munición. De noche y con niebla, resiste el ataque de los granaderos alemanes en tus posiciones y protege el depósito de munición. Escucha: la nieve cruje bajo las botas antes de que veas a nadie.",
+    "en": "20 and 21 December 1944. Bastogne is surrounded and the 101st Airborne defends the perimeter in extreme cold and short of ammunition. At night and in fog, hold your positions against the German grenadiers and protect the ammunition dump. Listen: snow crunches under boots before you can see anyone."
+   },
+   "hora": "noche",
+   "clima": "niebla",
+   "capitulo": {
+    "es": "Capítulo 9",
+    "en": "Chapter 9"
+   },
+   "narracion_inicio": {
+    "es": "Veinte de diciembre. La 101.ª llegó a Bastogne hace dos días en camiones abiertos, sin ropa de invierno, con poca munición y sin saber muy bien adónde iba. Por la carretera, en sentido contrario, pasaban columnas de soldados agotados que les gritaban que se dieran la vuelta.\nAhora el pelotón de Jack cava en la tierra helada al noroeste de la ciudad. Las palas pican como si golpearan piedra. La niebla es tan espesa que no se ve el pozo de al lado, y los ruidos llegan extraños: amortiguados y cerca, demasiado cerca.\nDoc Novak ha forrado las botas de Lucky con sacos de arpillera. «Mueve los dedos de los pies cada cinco minutos. Si dejas de sentirlos, me avisas.»\n«Doc, ya no siento ni las orejas.»\nPor la radio llegan malas noticias, una tras otra. Noville, abandonado. La carretera del sur, cortada. Bastogne está rodeada.\nJack se sopla los dedos. En el bolsillo lleva una carta de Tom de hace semanas que todavía no ha tenido tiempo de leer. La vuelve a guardar.\nEntre la niebla, muy cerca, se oye el crujido de la nieve bajo muchas botas.",
+    "en": "The twentieth of December. The 101st reached Bastogne two days ago in open trucks, with no winter clothing, little ammunition and no clear idea where they were going. Along the road, heading the other way, came columns of exhausted soldiers shouting at them to turn back.\nNow Jack's platoon is digging into frozen ground northwest of the town. The shovels ring as if striking stone. The fog is so thick you can't see the next foxhole, and sounds arrive strangely: muffled and close, too close.\nDoc Novak has lined Lucky's boots with burlap sacks. “Wiggle your toes every five minutes. If you stop feeling them, tell me.”\n“Doc, I can't even feel my ears.”\nThe radio brings bad news, one item after another. Noville, abandoned. The southern road, cut. Bastogne is surrounded.\nJack blows on his fingers. In his pocket is a letter from Tom, weeks old, that he still hasn't had time to read. He puts it away again.\nIn the fog, very near, comes the crunch of snow under many boots."
+   },
+   "narracion_fin": {
+    "es": "Al amanecer, la niebla se abre un poco y deja ver lo que la noche escondía: cascos en la nieve, un cañón abandonado, huellas que vuelven hacia el bosque. El perímetro aguanta. Jack abre por fin la carta de Tom. Es de antes de la cota 400. Habla de la lluvia, de un amigo que siempre lee la misma página, de que en Navidad le gustaría comer pavo con salsa de arándanos. Jack la lee dos veces. No sabe que su hermano está en un hospital, lejos de allí. Lucky, a su lado, mastica nieve para tener algo en la boca.",
+    "en": "At dawn the fog thins a little and shows what the night was hiding: helmets in the snow, an abandoned gun, footprints leading back into the woods. The perimeter holds. Jack finally opens Tom's letter. It's from before Hill 400. It talks about the rain, about a friend who always reads the same page, about how at Christmas he'd like turkey with cranberry sauce. Jack reads it twice. He doesn't know his brother is in a hospital far away. Beside him, Lucky chews snow just to have something in his mouth."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "ww2_eeuu_10",
+   "nombre": {
+    "es": "Navidad en la nieve",
+    "en": "Christmas in the Snow"
+   },
+   "plantilla": "cazacarros",
+   "mapa": "h_bastogne",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_bastogne",
+    "orden": 106,
+    "nombre": "Bastogne",
+    "descripcion": "Diciembre de 1944. Nieve, niebla y bosque: la 101 Aerotransportada rodeada en las Ardenas.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "nieve",
+    "tamano": 1400,
+    "semilla": 7792,
+    "relieve": 0.5,
+    "num_banderas": 7,
+    "num_pueblos": 3,
+    "vegetacion": 0.8,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Bastogne",
+     "El bosque de Jacques",
+     "Foy",
+     "Noville",
+     "Recogne",
+     "Mardasson",
+     "Bizory"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Alemania",
+      "nacion": "alemania",
+      "vehiculos": {
+       "tanque": "panther",
+       "tanque_pesado": "king_tiger"
+      }
+     },
+     "B": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu"
+     }
+    },
+    "nombres_pueblos": [
+     "Bastogne",
+     "Foy",
+     "Noville"
+    ]
+   },
+   "equipo_jugador": "B",
+   "dificultad": "dificil",
+   "bots": {
+    "B": 17,
+    "A": 24
+   },
+   "tickets": {
+    "B": 112,
+    "A": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "destruir_vehiculos",
+     "cantidad": 3
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 4
+    }
+   ],
+   "semilla": 31010,
+   "briefing": {
+    "es": "25 de diciembre de 1944. Al amanecer, tanques e infantería alemanes atacan el perímetro de Bastogne por el noroeste, hacia Champs. Con bazucas, granadas y el apoyo de los cazacarros, destruye los blindados enemigos que rompan la línea y toma la posición desde la que atacan. Escucha el chirrido de las cadenas para saber por dónde vienen.",
+    "en": "25 December 1944. At dawn, German tanks and infantry strike the Bastogne perimeter from the northwest, towards Champs. With bazookas, grenades and tank destroyer support, knock out the enemy armour that breaks through the line and take the position they are attacking from. Listen for the squeal of tracks to know where they are coming from."
+   },
+   "hora": "dia",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 10",
+    "en": "Chapter 10"
+   },
+   "narracion_inicio": {
+    "es": "Madrugada del veinticinco de diciembre. El cielo está despejado desde hace dos días y el frío es de cristal: la nieve cruje como azúcar bajo las botas y el aliento se congela en las bufandas. Desde el veintitrés, los aviones de transporte lanzan paracaídas de colores con munición, plasma y raciones, y los cazas vuelven a rugir sobre los bosques.\nHace tres días llegaron dos oficiales alemanes con una bandera blanca a pedir la rendición. El general McAuliffe contestó con una sola palabra: «Nuts». Narices. Todavía se ríen al repetirlo.\nAnoche, en Nochebuena, los bombarderos alemanes golpearon la ciudad. Doc Novak volvió del puesto de socorro sin decir nada, con las manos rojas de frío y de otra cosa. Esta mañana ha escrito un nombre en un papel y lo ha guardado en el misal.\nEntonces, antes del alba, llega el ruido. Motores de tanques al oeste, hacia Champs. Cadenas que chirrían sobre la nieve dura. Gritos en alemán.\nLucky se echa la bazuca al hombro. «Feliz Navidad, mi sargento.»\n«Feliz Navidad, Lucky. Apunta a las cadenas.»",
+    "en": "Before dawn on the twenty-fifth of December. The sky has been clear for two days and the cold is like glass: snow crunches like sugar underfoot and breath freezes on scarves. Since the twenty-third, transport planes have been dropping coloured parachutes with ammunition, plasma and rations, and the fighters are roaring over the forests again.\nThree days ago two German officers came in under a white flag to demand surrender. General McAuliffe answered with a single word: “Nuts.” The men still laugh when they repeat it.\nLast night, Christmas Eve, German bombers hit the town. Doc Novak came back from the aid station without a word, his hands red from the cold and from something else. This morning he wrote a name on a scrap of paper and tucked it into his missal.\nThen, before first light, comes the noise. Tank engines to the west, towards Champs. Tracks squealing on hard snow. Shouts in German.\nLucky shoulders his bazooka. “Merry Christmas, Sarge.”\n“Merry Christmas, Lucky. Aim for the tracks.”"
+   },
+   "narracion_fin": {
+    "es": "Al mediodía, en la nieve alrededor de Champs humean los tanques alemanes. Ninguno ha llegado a la ciudad. Los granaderos que no pudieron retirarse salen de un bosquecillo con las manos en alto, tan helados como ellos. Doc les da café de su cantimplora. Uno, muy joven, dice «Weihnachten» y se echa a llorar. Lucky tiene la cara negra de humo y las cejas chamuscadas. «Mi abuela no se lo va a creer.» Jack mira hacia el sur. Al día siguiente, el veintiséis, los tanques de Patton abren un pasillo en el cerco.",
+    "en": "By noon, German tanks lie smoking in the snow around Champs. None of them reached the town. The grenadiers who couldn't pull back come out of a copse with their hands up, as frozen as everyone else. Doc gives them coffee from his canteen. One of them, very young, says “Weihnachten” and starts to cry. Lucky's face is black with smoke and his eyebrows are singed. “My grandmother's never going to believe this.” Jack looks south. The next day, the twenty-sixth, Patton's tanks punch a corridor through the ring."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "ww2_eeuu_11",
+   "nombre": {
+    "es": "El pajar de Longchamps",
+    "en": "The Hayloft at Longchamps"
+   },
+   "plantilla": "francotirador",
+   "mapa": "h_bastogne",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_bastogne",
+    "orden": 106,
+    "nombre": "Bastogne",
+    "descripcion": "Diciembre de 1944. Nieve, niebla y bosque: la 101 Aerotransportada rodeada en las Ardenas.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "nieve",
+    "tamano": 1400,
+    "semilla": 7792,
+    "relieve": 0.5,
+    "num_banderas": 7,
+    "num_pueblos": 3,
+    "vegetacion": 0.8,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Bastogne",
+     "El bosque de Jacques",
+     "Foy",
+     "Noville",
+     "Recogne",
+     "Mardasson",
+     "Bizory"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Alemania",
+      "nacion": "alemania",
+      "vehiculos": {
+       "tanque": "panther",
+       "tanque_pesado": "king_tiger"
+      }
+     },
+     "B": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu"
+     }
+    },
+    "nombres_pueblos": [
+     "Bastogne",
+     "Foy",
+     "Noville"
+    ]
+   },
+   "equipo_jugador": "B",
+   "dificultad": "dificil",
+   "bots": {
+    "B": 18,
+    "A": 26
+   },
+   "tickets": {
+    "B": 112,
+    "A": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "puesto_tirador",
+     "bandera": 3
+    },
+    {
+     "tipo": "contener",
+     "bandera": 3,
+     "cantidad": 12,
+     "oleada": 5,
+     "cada": 40,
+     "segundos": 420
+    },
+    {
+     "tipo": "sobrevivir",
+     "segundos": 90
+    }
+   ],
+   "semilla": 31011,
+   "clase_recomendada": "reconocimiento",
+   "hora": "dia",
+   "clima": "niebla",
+   "briefing": {
+    "es": "3 de enero de 1945, Longchamps, al norte de Bastogne. Los alemanes lanzan tanques e infantería contra el 502.º entre la nieve. Desde lo alto de una granja, con un fusil de precisión, frena al enemigo que avanza hacia el pueblo: elige bien los blancos, empieza por jefes y ametralladoras y cambia de posición si te localizan.",
+    "en": "3 January 1945, Longchamps, north of Bastogne. The Germans throw tanks and infantry at the 502nd through the snow. From high up in a farm building, with a scoped rifle, slow the enemy advancing on the village: choose your targets carefully, start with leaders and machine guns, and move if they spot you."
+   },
+   "capitulo": {
+    "es": "Capítulo 11",
+    "en": "Chapter 11"
+   },
+   "narracion_inicio": {
+    "es": "Tres de enero de 1945. El cerco está roto, pero la batalla no ha terminado. Los alemanes han traído tropas de refresco para volver a cortar el pasillo, y esta mañana golpean de lleno al 502.º, al norte, junto a Longchamps.\nNieva sin parar. Los abetos se doblan por el peso y a veces una rama se parte con un chasquido que parece un disparo. Las trincheras del pelotón están llenas de nieve hasta el borde.\nJack ha subido al pajar de una granja con el fusil de un tirador caído, un Springfield con visor. Desde allí se ve el campo blanco y la linde del bosque, donde se mueven sombras grises.\nDoc le sube una manta, una cantimplora de café tibio y el correo. Es una carta de su madre. Tom fue herido el siete de diciembre; está en un hospital de Inglaterra, fuera de peligro. Jack se queda un momento con los ojos cerrados. Respira por primera vez en semanas.\nAbajo, Lucky grita desde su pozo. «¡Mi sargento! ¡Salen del bosque! ¡Muchos!»\nJack apoya la mejilla en la culata fría. El campo blanco se llena de sombras.",
+    "en": "The third of January, 1945. The siege is broken, but the battle isn't over. The Germans have brought up fresh troops to cut the corridor again, and this morning they hit the 502nd head-on, to the north, near Longchamps.\nThe snow never stops. The firs bow under its weight, and now and then a branch snaps with a crack like a rifle shot. The platoon's trenches are filled with snow to the brim.\nJack has climbed into a farm's hayloft with a fallen marksman's rifle, a Springfield with a scope. From up here he can see the white field and the edge of the forest, where grey shapes are moving.\nDoc brings him a blanket, a canteen of lukewarm coffee and the mail. It's a letter from his mother. Tom was wounded on the seventh of December; he's in a hospital in England, out of danger. Jack closes his eyes for a moment. He breathes for the first time in weeks.\nBelow, Lucky shouts from his foxhole. “Sarge! They're coming out of the woods! Lots of them!”\nJack lays his cheek against the cold stock. The white field fills with shapes."
+   },
+   "narracion_fin": {
+    "es": "El ataque se deshace en la nieve antes de llegar a la granja. Pero a última hora de la tarde, un proyectil de tanque atraviesa el tejado del pajar. Jack despierta en una camilla, con el hombro vendado y la voz de Doc muy cerca. «Es limpio, Jack. Te vas a casa una temporada.» Jack quiere protestar y no puede. Lucky le pone en la mano el grillo de latón del Día D. «Para que nos encuentres cuando vuelvas.» La ambulancia arranca despacio por la carretera helada, hacia el sur, entre dos filas de abetos blancos.",
+    "en": "The attack breaks apart in the snow before it reaches the farm. But late in the afternoon a tank shell punches through the hayloft roof. Jack wakes on a stretcher, his shoulder bandaged and Doc's voice very close. “It's clean, Jack. You're going home for a while.” Jack wants to argue and can't. Lucky presses the brass cricket from D-Day into his hand. “So you can find us when you come back.” The ambulance pulls slowly away down the frozen road, heading south between two rows of white firs."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "ww2_eeuu_12",
+   "nombre": {
+    "es": "El puente que no cayó",
+    "en": "The Bridge That Wouldn't Fall"
+   },
+   "plantilla": "asalto",
+   "mapa": "h_remagen",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_remagen",
+    "orden": 108,
+    "nombre": "Puente de Remagen",
+    "descripcion": "Marzo de 1945. El último puente en pie sobre el Rin: los alemanes intentan volarlo mientras los americanos cruzan.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "",
+    "tamano": 1100,
+    "semilla": 6630,
+    "relieve": 0.6,
+    "num_banderas": 6,
+    "num_pueblos": 2,
+    "vegetacion": 0.4,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Las colinas de Remagen",
+     "Remagen",
+     "Puente Ludendorff, orilla oeste",
+     "Puente Ludendorff, orilla este",
+     "Túnel de Erpel",
+     "Erpeler Ley"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu",
+      "vehiculos": {
+       "tanque_pesado": "m26_pershing"
+      }
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania"
+     }
+    },
+    "nombres_pueblos": [
+     "Remagen",
+     "Erpel"
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "dificil",
+   "bots": {
+    "A": 19,
+    "B": 28
+   },
+   "tickets": {
+    "A": 112,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "capturar",
+     "bandera": 2
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 1
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 3
+    },
+    {
+     "tipo": "defender",
+     "bandera": 3,
+     "segundos": 90
+    }
+   ],
+   "semilla": 31012,
+   "briefing": {
+    "es": "7 de marzo de 1945, Remagen. La 9.ª División Blindada ha encontrado en pie el puente Ludendorff sobre el Rin, y los ingenieros alemanes intentan volarlo. Toma Remagen, cruza el puente bajo el fuego de las torres, asegura la orilla este y el túnel de Erpel y aguanta en lo alto de la Erpeler Ley. Cada minuto cuenta: el puente puede saltar en cualquier momento.",
+    "en": "7 March 1945, Remagen. The 9th Armored Division has found the Ludendorff bridge over the Rhine still standing, and German engineers are trying to blow it. Take Remagen, cross the bridge under fire from the towers, secure the east bank and the Erpel tunnel, and hold the top of the Erpeler Ley. Every minute counts: the bridge could go up at any moment."
+   },
+   "hora": "dia",
+   "clima": "lluvia",
+   "capitulo": {
+    "es": "Capítulo 12",
+    "en": "Chapter 12"
+   },
+   "narracion_inicio": {
+    "es": "Siete de marzo de 1945, primera hora de la tarde. Desde las colinas de Remagen se ve el Rin, ancho y gris, y sobre él, increíblemente, un puente todavía en pie: el puente de ferrocarril Ludendorff, con sus torres de piedra oscura a cada lado.\nTom Hale lleva tres semanas en la Compañía A del 27.º Batallón de Infantería Blindada, de la 9.ª División Blindada. Salió del hospital cojeando un poco y el sistema de reemplazos lo mandó donde faltaba gente, no con los Rangers. Aquí casi nadie lo conoce. Le llaman el Viejo; tiene veintisiete años.\nEl teniente Karl Timmermann reúne a la compañía. Abajo, en la orilla, los alemanes corren por el puente y una explosión levanta tierra y tablones en la rampa. «Van a volarlo», dice alguien. Otro murmura que ojalá.\nLlega la orden: cruzar. Ahora.\nUn chico de Iowa, de diecinueve años, se agarra al brazo de Tom. «¿Usted ha hecho esto antes, Viejo?»\nTom piensa en la rampa de Dog Green, en la buhardilla de Bergstein, en la novela de Abe que aún lleva en el bolsillo. «Algo parecido. Corre en zigzag y no mires al agua.»",
+    "en": "The seventh of March, 1945, early afternoon. From the hills above Remagen you can see the Rhine, wide and grey, and across it, unbelievably, a bridge still standing: the Ludendorff railway bridge, with its dark stone towers at either end.\nTom Hale has been in A Company of the 27th Armored Infantry Battalion, 9th Armored Division, for three weeks. He left hospital with a slight limp and the replacement system sent him wherever men were short, not back to the Rangers. Hardly anyone here knows him. They call him Pops; he's twenty-seven.\nLieutenant Karl Timmermann gathers the company. Down on the bank, Germans are running across the bridge, and a blast throws up earth and planks on the approach. “They're going to blow it,” someone says. Someone else mutters that he hopes so.\nThe order comes: cross. Now.\nA nineteen-year-old kid from Iowa grabs Tom's arm. “You done this before, Pops?”\nTom thinks of the ramp at Dog Green, of the attic in Bergstein, of Abe's novel still in his pocket. “Something like it. Run in a zigzag and don't look at the water.”"
+   },
+   "narracion_fin": {
+    "es": "La carga principal estalla con un trueno que se oye en todo el valle; el puente se levanta, tiembla y vuelve a caer sobre sus pilares. Sigue en pie. El sargento Alex Drabik es el primero en llegar a la otra orilla; detrás van los demás, corriendo entre cables cortados. Al anochecer, Tom está sentado en la boca del túnel de Erpel, mirando el Rin. Escribe a Jack con un lápiz corto. «He cruzado el Rin a pie. Abe se habría reído. Vuelve a casa antes que yo, hermanito. Guárdame la ducha caliente.»",
+    "en": "The main charge goes off with a thunderclap heard across the whole valley; the bridge lifts, shudders and settles back onto its piers. It's still standing. Sergeant Alex Drabik is the first to reach the far bank; the rest follow, running between severed cables. At nightfall Tom sits at the mouth of the Erpel tunnel, looking at the Rhine. He writes to Jack with a stub of pencil. “I crossed the Rhine on foot. Abe would have laughed. Get home before me, little brother. Save me that hot shower.”"
+   }
+  }
+ ]
+}

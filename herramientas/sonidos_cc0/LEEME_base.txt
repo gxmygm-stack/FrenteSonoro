@@ -1,0 +1,31 @@
+REVISIÓN DEL PACK REAL DEL JUEGO BASE (data/sonidos/packs/real_cc0)
+==================================================================
+Lee primero /c/Users/xebol/AppData/Local/Temp/claude/s/401437595814/scratchpad/cc0m/LEEME.txt (herramientas fs.py, an.py, build.py, verify.py, formato de receta y NORMAS 1-3 y 5).
+Lo que cambia para el pack base:
+
+* Lista: /c/Users/xebol/AppData/Local/Temp/claude/s/401437595814/scratchpad/claves_base.tsv
+  columnas: grupo, clave, BUCLE, categoría, variantes, OPC, descripción (lo que debe sonar),
+            y la grabación actual de cada archivo:  archivo=[id_freesound] título (autor)
+* Créditos actuales completos (inicio, duración, notas de cada archivo): /c/Users/xebol/AppData/Local/Temp/claude/s/401437595814/scratchpad/cc0m/CREDITOS_base_antes.md
+* Copia de seguridad de los .ogg actuales: /c/Users/xebol/AppData/Local/Temp/claude/s/401437595814/scratchpad/cc0m/copia_base/ (para medirlos con soundfile/numpy).
+* Tu "mod" se llama _base_<grupo> (p. ej. _base_armas_pesadas): receta recetas/_base_<grupo>.py, registro logs/_base_<grupo>.json.
+  PY build.py _base_<grupo> [clave ...]   escribe en data/sonidos/packs/real_cc0/
+  PY verify.py _base_<grupo> clave clave ...
+  NO ejecutes docs.py: el CREDITOS.md del juego es compartido; lo actualizará quien te encargó la tarea.
+
+QUÉ HACER CON CADA CLAVE DE TU GRUPO
+ 1. Mira la grabación actual: PY fs.py DL get <id> (sale de la caché: título, etiquetas, descripción) y mide el .ogg
+    actual (duración, pico, saturación: muchas muestras pegadas al máximo, ruido de fondo, voces o golpes que sobran).
+ 2. Busca en Freesound CC0 si hay algo CLARAMENTE MEJOR: el objeto exacto (el arma o el vehículo concreto en vez de uno
+    parecido), grabación real en vez de efecto sintetizado o de videojuego, más limpia, sin saturar, sin voces ni música,
+    con más cuerpo y mejor calidad, o tomas distintas en vez de la misma repetida.
+ 3. Si lo hay: escribe en tu receta la clave ENTERA con todas sus tomas (build.py borra las tomas viejas de esa clave
+    antes de escribir las nuevas). Puedes conservar tomas buenas actuales copiando su id, inicio y duración de
+    CREDITOS_base_antes.md. Pon NOTE si es aproximación. Construye y verifica.
+ 4. Si no hay nada claramente mejor, NO la toques (no la pongas en la receta).
+ 5. Claves con "SIN GRABACIÓN": búscales grabación sí o sí (las OPC son gritos de carga de un ejército: grupo de
+    hombres gritando al atacar, sin palabras inglesas claras; si es posible, en el idioma de ese ejército).
+ 6. Toca solo las claves de tu grupo y solo los archivos de esas claves.
+
+INFORME FINAL (en español, breve): claves revisadas; claves cambiadas con «antes -> ahora» y el motivo; claves nuevas;
+lo que se queda igual porque no hay nada mejor en CC0; lo que verify.py deje pendiente.

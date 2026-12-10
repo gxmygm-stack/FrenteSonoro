@@ -1,0 +1,70 @@
+{
+ "_info": "Términos del Archipiélago de Ceniza (1.4.0): se añaden al glosario militar del juego. Es un mundo inventado.",
+ "terminos": [
+  {
+   "id": "ac_cofradia",
+   "es": {
+    "termino": "Cofradía",
+    "definicion": "En el Archipiélago de Ceniza, la asociación de los pescadores de un puerto. Las cofradías forman el consejo de la Liga y ponen sus botes y sus hombres en la guerra.",
+    "ejemplo": "Cuando suena la campana de niebla, las cofradías de las otras islas mandan sus botes."
+   },
+   "en": {
+    "term": "Guild",
+    "definition": "In the Ash Archipelago, the association of a port's fishermen. The guilds make up the League council and put their boats and men into the war.",
+    "example": "When the fog bell rings, the guilds of the other islands send their boats."
+   }
+  },
+  {
+   "id": "ac_mastil_amarre",
+   "es": {
+    "termino": "Mástil de amarre",
+    "definicion": "Una torre de hierro a la que se ata la proa de un dirigible en tierra. Mientras está amarrado, el dirigible es un blanco enorme y quieto.",
+    "ejemplo": "En Isla Tizón, la Liga intenta tomar el mástil de amarre para dejar a los dirigibles sin puerto."
+   },
+   "en": {
+    "term": "Mooring mast",
+    "definition": "An iron tower to which the nose of an airship is tied on the ground. While moored, the airship is a huge, motionless target.",
+    "example": "On Tizón Island, the League tries to take the mooring mast to leave the airships without a harbour."
+   }
+  },
+  {
+   "id": "ac_hidrogeno",
+   "es": {
+    "termino": "Hidrógeno",
+    "definicion": "El gas, más ligero que el aire, que llena los dirigibles de Korvan. Arde con mucha facilidad: un depósito de hidrógeno es un objetivo de primer orden.",
+    "ejemplo": "En los Arrecifes de Sarga, Korvan guarda su hidrógeno en tanques de acero."
+   },
+   "en": {
+    "term": "Hydrogen",
+    "definition": "The lighter-than-air gas that fills the Korvan airships. It burns very easily: a hydrogen depot is a first-rate target.",
+    "example": "In the Sarga Reefs, Korvan keeps its hydrogen in steel tanks."
+   }
+  },
+  {
+   "id": "ac_golpe_y_retirada",
+   "es": {
+    "termino": "Golpear y retirarse",
+    "definicion": "La forma de luchar de la Liga: atacar por sorpresa en un punto, hacer todo el daño posible en poco tiempo y desaparecer antes de que llegue el grueso del enemigo.",
+    "ejemplo": "Las lanchas Espadarte golpean el varadero y se retiran a la laguna antes de que llegue el Bastión."
+   },
+   "en": {
+    "term": "Hit and run",
+    "definition": "The League's way of fighting: attack by surprise at one point, do as much damage as possible in a short time and vanish before the bulk of the enemy arrives.",
+    "example": "The Swordfish launches strike the slipway and pull back to the lagoon before the Bastion arrives."
+   }
+  },
+  {
+   "id": "ac_bufador",
+   "es": {
+    "termino": "Bufador",
+    "definicion": "Una grieta en la roca de la costa por la que el mar sopla con fuerza cuando entra la ola. Su ruido tapa los pasos y sirve para acercarse sin ser oído.",
+    "ejemplo": "Los arponeros de la Liga esperan a que ruja el bufador para cruzar la cala."
+   },
+   "en": {
+    "term": "Blowhole",
+    "definition": "A crack in the coastal rock through which the sea blows hard when a wave comes in. Its roar covers footsteps and helps you get close without being heard.",
+    "example": "The League harpooners wait for the blowhole to roar before crossing the cove."
+   }
+  }
+ ]
+}

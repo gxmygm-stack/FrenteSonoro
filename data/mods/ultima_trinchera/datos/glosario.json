@@ -1,0 +1,57 @@
+{
+ "_info": "Términos del modo de supervivencia (1.4.0): se añaden al glosario militar del juego.",
+ "terminos": [
+  {
+   "id": "ut_oleada",
+   "es": {
+    "termino": "Oleada",
+    "definicion": "Un ataque enemigo que llega de golpe, con muchos soldados a la vez, seguido de una pausa antes del siguiente.",
+    "ejemplo": "Entre oleada y oleada, recoge munición y vuelve a tu posición antes de que suene la campana."
+   },
+   "en": {
+    "term": "Wave",
+    "definition": "An enemy attack that arrives all at once, with many soldiers together, followed by a lull before the next one.",
+    "example": "Between waves, pick up ammunition and get back to your position before the bell rings."
+   }
+  },
+  {
+   "id": "ut_guardia",
+   "es": {
+    "termino": "Turno de guardia",
+    "definicion": "El tiempo en que un soldado vigila mientras los demás descansan. De noche, el centinela escucha más que mira.",
+    "ejemplo": "En «Primera guardia» el pelotón aguanta su primer turno en el silo."
+   },
+   "en": {
+    "term": "Watch",
+    "definition": "The time when one soldier keeps watch while the others rest. At night, the sentry listens more than he looks.",
+    "example": "In «First Watch» the platoon holds its first turn at the silo."
+   }
+  },
+  {
+   "id": "ut_posicion_reserva",
+   "es": {
+    "termino": "Posición de reserva",
+    "definicion": "Un sitio preparado detrás del principal para replegarse si este cae, sin tener que huir a campo abierto.",
+    "ejemplo": "Si pierdes la puerta del fuerte, la posición de reserva es el patio de armas."
+   },
+   "en": {
+    "term": "Fallback position",
+    "definition": "A place prepared behind the main one to fall back to if it falls, without having to run across open ground.",
+    "example": "If you lose the fort gate, the fallback position is the parade ground."
+   }
+  },
+  {
+   "id": "ut_alambre_latas",
+   "es": {
+    "termino": "Alambre con latas",
+    "definicion": "Un alambre tendido delante de la posición con latas vacías colgadas: si alguien lo toca de noche, suena y delata al enemigo.",
+    "ejemplo": "Cuando oigas las latas del alambre, el asalto está a pocos metros."
+   },
+   "en": {
+    "term": "Tin-can wire",
+    "definition": "A wire strung in front of the position with empty tins hanging from it: if someone touches it at night, it rattles and gives the enemy away.",
+    "example": "When you hear the tins on the wire, the assault is a few metres away."
+   }
+  }
+ ]
+}

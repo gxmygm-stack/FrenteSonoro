@@ -1,0 +1,60 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_guadalcanal",
+ "orden": 122,
+ "nombre": "Guadalcanal",
+ "descripcion": "Agosto a octubre de 1942. Los marines defienden Henderson Field en una isla de selva, lluvia y malaria.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "costa",
+ "paisaje": "selva",
+ "tamano": 1500,
+ "semilla": 11282,
+ "relieve": 0.6,
+ "num_banderas": 6,
+ "num_pueblos": 1,
+ "vegetacion": 1.0,
+ "aviacion": true,
+ "armada": true,
+ "blindados": true,
+ "nombres_banderas": [
+  "Playa Roja",
+  "Henderson Field",
+  "El río Ilu",
+  "La cresta de Edson",
+  "El río Matanikau",
+  "Monte Austen"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Cuerpo de Marines",
+   "nacion": "usmc"
+  },
+  "B": {
+   "nombre": "Japón",
+   "nacion": "japon"
+  }
+ },
+ "nombres_pueblos": [
+  "Lunga"
+ ],
+ "aniversario": "1942-08-07",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "La cresta de Edson",
+   "nombre": "La cresta de Edson",
+   "texto": "Los marines de Edson defendieron esta cresta que protegía el aeródromo Henderson."
+  }
+ ],
+ "clima": {
+  "dinamico": true,
+  "estados": {
+   "lluvia": 3,
+   "tormenta": 2,
+   "despejado": 2
+  }
+ }
+}

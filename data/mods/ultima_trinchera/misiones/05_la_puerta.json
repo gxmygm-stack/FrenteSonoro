@@ -1,0 +1,110 @@
+{
+ "formato": 1,
+ "id": "ultima_trinchera_05_la_puerta",
+ "nombre": "La puerta",
+ "plantilla": "evacuacion",
+ "mapa": "ultima_trinchera_fuerte",
+ "ficha_mapa": {
+  "formato": 1,
+  "generador": 1,
+  "id": "ultima_trinchera_fuerte",
+  "orden": 310,
+  "nombre": "El fuerte de la colina",
+  "descripcion": "Un fuerte viejo de piedra en lo alto de una colina pelada. Tres posiciones y ninguna salida: aguantar hasta el amanecer.",
+  "guerra": "segunda_guerra",
+  "historico": false,
+  "bioma": "campo",
+  "paisaje": "",
+  "tamano": 500,
+  "semilla": 3101,
+  "relieve": 0.95,
+  "num_banderas": 3,
+  "num_pueblos": 1,
+  "vegetacion": 0.15,
+  "aviacion": false,
+  "armada": false,
+  "blindados": false,
+  "nombres_banderas": [
+   "La puerta del fuerte",
+   "El patio de armas",
+   "El torreón"
+  ],
+  "orden_banderas": true,
+  "equipos": {
+   "A": {
+    "nombre": "Estados Unidos",
+    "nacion": "eeuu"
+   },
+   "B": {
+    "nombre": "Alemania",
+    "nacion": "alemania"
+   }
+  },
+  "nombres_pueblos": [
+   "Fuerte Peñagorda"
+  ],
+  "nombre_volcan": "La colina de Peñagorda",
+  "vehiculos": [
+   {
+    "tipo": "ametralladora_fija",
+    "equipo": "bandera",
+    "pos": [
+     368.4,
+     181.1,
+     18.9
+    ],
+    "rumbo": 0.0
+   },
+   {
+    "tipo": "ametralladora_fija",
+    "equipo": "bandera",
+    "pos": [
+     194.8,
+     255.1,
+     16.4
+    ],
+    "rumbo": 0.0
+   },
+   {
+    "tipo": "ametralladora_fija",
+    "equipo": "bandera",
+    "pos": [
+     295.1,
+     347.7,
+     13.3
+    ],
+    "rumbo": 0.0
+   }
+  ],
+  "helicopteros": true
+ },
+ "equipo_jugador": "A",
+ "dificultad": "normal",
+ "bots": {
+  "A": 8,
+  "B": 24
+ },
+ "tickets": {
+  "A": 160,
+  "B": 150
+ },
+ "tiempo_limite": 0,
+ "objetivos": [
+  {
+   "tipo": "defender",
+   "bandera": 0,
+   "segundos": 240
+  },
+  {
+   "tipo": "eliminar",
+   "cantidad": 20
+  },
+  {
+   "tipo": "sobrevivir",
+   "segundos": 90
+  }
+ ],
+ "semilla": 7105,
+ "briefing": "Oleada cinco. Defiende la bandera del fuerte cuatro minutos, abate a veinte enemigos y aguanta otro minuto y medio hasta el relevo.",
+ "hora": "noche"
+}

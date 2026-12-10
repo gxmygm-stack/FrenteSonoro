@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Packs de sonidos, música y voces de Frente Sonoro</title>
+<style>body{font-family:Segoe UI,Arial,sans-serif;font-size:1.1em;line-height:1.5;max-width:50em;margin:1em auto;padding:0 1em}kbd{font-family:inherit;font-weight:bold}code{font-family:Consolas,monospace}</style>
+</head>
+<body>
+<h1>Packs de sonidos, música y voces de Frente Sonoro</h1>
+<p>Frente Sonoro se puede personalizar sin programar: cambiar los efectos de sonido con packs, poner tu propia música para cada situación del juego y sustituir las voces grabadas. Todo se hace copiando archivos dentro de la carpeta data del juego. Volver al <a href="manual.html">manual</a>.</p>
+
+<h2 id="packs">Packs de sonidos</h2>
+<h3>Qué es un pack</h3>
+<p>Un pack es una carpeta dentro de <code>data\sonidos\packs</code> que cambia algunos sonidos del juego por otros. No hace falta cambiarlos todos: lo que el pack no trae suena con los sonidos de serie. El juego trae un pack de muestra en <code>data\sonidos\packs\ejemplo</code> que puedes copiar como modelo.</p>
+<p>Desde la versión 1.3.0, el pack que suena de fábrica es «Grabaciones reales (CC0)», en <code>data\sonidos\packs\real_cc0</code>: grabaciones reales de dominio público o con licencia CC0, con varias tomas de los sonidos más frecuentes y armas, vehículos y aviones de la época cuando hay grabaciones CC0 de ellos. Cada archivo tiene sus créditos (título original, autor, página, licencia y cambios hechos) en el archivo CREDITOS.md de su carpeta. Si tenías elegidos los sonidos de serie, al abrir la 1.3.0 se cambia una sola vez a este pack; si después vuelves a elegir los de serie, se respeta. Los sonidos generados por síntesis siguen en la lista como «Sonidos generados».</p>
+<p>Los mods también pueden traer packs completos; por ejemplo, el mod «Sonido de época» trae el pack «Grabaciones de archivo». Salen en la misma lista que los demás mientras el mod está activo.</p>
+<p>Un mod también puede traer la versión de un pack para sus propios sonidos: una carpeta <code>packs\real_cc0</code> dentro del mod con sus grabaciones. Con el pack «Grabaciones reales», que es el de serie, suenan esas grabaciones; con «Sonidos generados», los sintéticos del mod. Los diez mods de ejemplo lo hacen así, con grabaciones CC0 de Freesound y sus créditos en <code>packs\real_cc0\CREDITOS.md</code>.</p>
+
+<h3>Qué lleva un pack</h3>
+<ol>
+<li>Un archivo <code>pack.json</code> (o <code>pack.fsd</code>, la versión protegida que usa el juego compilado; el juego lee los dos) con estos datos: nombre (el que se ve en el juego), autor, version, descripcion y licencia. Copia el del pack de ejemplo y cámbialo.</li>
+<li>Los archivos de sonido. Cada uno se llama exactamente igual que la clave del sonido que sustituye, más la extensión. Por ejemplo, <code>disparo_fusil.ogg</code> sustituye al disparo del fusil de cerrojo. Valen OGG, WAV y FLAC.</li>
+<li>Si quieres varias tomas del mismo sonido para que no suene siempre igual, añade dos guiones bajos y un número: <code>disparo_fusil__2.ogg</code>, <code>disparo_fusil__3.ogg</code>. El juego elige una al azar cada vez.</li>
+</ol>
+<h3>Respaldos: los sonidos de cada arma</h3>
+<p>Muchos sonidos tienen un respaldo: otro sonido más general que se usa si falta el suyo. Por ejemplo, el disparo de un arma histórica concreta tiene como respaldo el disparo genérico de su familia. Cuando el juego busca un sonido, mira primero la clave exacta en el pack y en los mods activos; si no está, busca su respaldo en el pack, y solo al final usa los sonidos de serie. Así, un pack de grabaciones reales que solo trae el disparo genérico de la ametralladora lo usa para todas las ametralladoras, en vez de mezclar un sonido sintético entre los reales. No hace falta grabar un sonido para cada arma histórica: basta con los genéricos, y los concretos que quieras añadir.</p>
+<p>Algunos sonidos son opcionales, como ciertas voces: si no hay ningún archivo, no suena nada en vez de un sustituto.</p>
+<h3>Dónde ver las claves</h3>
+<p>La lista completa de claves, con lo que significa cada sonido, está en <code>data\sonidos\catalogo.json</code>, y los archivos de <code>data\sonidos\serie</code> se llaman como sus claves. Escribe la clave tal cual: en minúsculas, con guiones bajos. En el juego compilado el catálogo va protegido (catalogo.fsd): ábrelo con el editor (FrenteSonoroEditor.exe) o consulta la copia legible en el repositorio del proyecto en GitHub. El editor también crea packs nuevos (menú Nuevo, Pack de sonidos) y tiene una ventana para ver qué sonidos trae un pack, escucharlos y añadir, sustituir o quitar archivos. Dentro del juego, «Aprender los sonidos» reproduce cada sonido con su descripción, lo que ayuda a saber qué estás sustituyendo. El catálogo de serie tiene 282 sonidos; todos se pueden cambiar con un pack salvo las 20 señales de orientación. Los mods pueden añadir sonidos nuevos al catálogo.</p>
+<h3>Consejos para los sonidos</h3>
+<ul>
+<li>Los efectos que suenan en 3D (disparos, pasos, motores, impactos) deben ser mono: el juego los coloca en el espacio. Los ambientes pueden ser estéreo.</li>
+<li>Los sonidos en bucle (motores, ambientes) deben empezar y terminar de forma que el salto no se note.</li>
+<li>Sin silencios largos al principio: el sonido debe arrancar en cuanto pasa la acción.</li>
+<li>No los subas al máximo: deja margen para que se mezclen.</li>
+</ul>
+<h3>Sonidos que no se pueden cambiar</h3>
+<p>Las señales de orientación las genera el propio juego y no cambian con los packs ni entre versiones, para que se aprendan una vez y sirvan siempre. Son veinte: la baliza y su llegada, los avisos de pared, agua, caída, puerta y escalera, las cuatro señales del radar (aliado, enemigo, vehículo y bandera), el tono de puntería y el de blanco fijado, el variómetro y el horizonte del avión, el sensor de proximidad, la sonda, el aviso de granada, el de peligro y la marca del norte. Están en el grupo «Orientación (señales fijas)» de «Aprender los sonidos». Si un pack trae archivos con esas claves, no se usan.</p>
+<h3>Elegir un pack en el juego</h3>
+<ol>
+<li>Copia la carpeta del pack dentro de <code>data\sonidos\packs</code>.</li>
+<li>En el juego: Opciones, Sonido y música, «Pack de sonidos». Elige el pack con las flechas izquierda y derecha. Se carga al momento.</li>
+<li>Para volver a los sonidos generados por síntesis, elige «Sonidos generados»; para volver a las grabaciones reales, «Grabaciones reales (CC0)».</li>
+</ol>
+<h3>Compartir un pack</h3>
+<p>Usa solo sonidos que hayas hecho tú o con una licencia que permita compartirlos, como CC0 o CC BY, y pon en <code>pack.json</code> la licencia y el autor. Si la licencia pide citar a alguien, cítalo en la descripción o en un archivo de texto dentro de la carpeta. El pack de ejemplo es CC0: sus sonidos se hicieron por síntesis por modelado físico con el Generador de Sonidos Extendidos y no contienen grabaciones.</p>
+
+<h2 id="musica">Tu propia música</h2>
+<p>La música está en <code>data\musica</code>, con una carpeta por situación del juego. Cuando llega esa situación, el juego elige al azar una pieza de su carpeta y la toca en bucle, con un fundido al cambiar de una a otra.</p>
+<h3>Las carpetas</h3>
+<ul>
+<li><code>menu</code>: el menú principal.</li>
+<li><code>carga</code>: mientras se prepara una partida.</li>
+<li><code>briefing</code>: menús de partida rápida y misiones.</li>
+<li><code>entrenamiento</code>: tutoriales y entrenamiento libre.</li>
+<li><code>combate_calma</code>: en partida, sin combate cerca. Mejor muy discreta y grave, para no tapar los sonidos que orientan.</li>
+<li><code>combate_tension</code>: hay enemigos cerca o combate reciente.</li>
+<li><code>combate_intenso</code>: en pleno combate.</li>
+<li><code>aire</code>: pilotando un avión.</li>
+<li><code>mar</code>: a bordo de un barco o una lancha.</li>
+<li><code>victoria</code> y <code>derrota</code>: al acabar la partida; suenan una sola vez.</li>
+<li><code>creditos</code>: créditos.</li>
+<li><code>generador</code>: generadores de mapas y misiones.</li>
+<li><code>sigilo</code>: misiones de sigilo.</li>
+</ul>
+<h3>Música de cada época</h3>
+<p>En las partidas de la guerra de Vietnam, si existe una carpeta con el nombre de la situación seguido de <code>_vietnam</code>, suena esa en lugar de la normal. El juego trae <code>aire_vietnam</code>, <code>briefing_vietnam</code>, <code>combate_calma_vietnam</code>, <code>combate_tension_vietnam</code>, <code>combate_intenso_vietnam</code>, <code>sigilo_vietnam</code>, <code>victoria_vietnam</code> y <code>derrota_vietnam</code>. Las situaciones sin carpeta de su época usan la normal. Los mods pueden traer la música de su época del mismo modo, con el nombre de su época detrás. La música de un mod para la Segunda Guerra Mundial (carpetas terminadas en _segunda_guerra) se suma a la de serie; la de las demás épocas la sustituye en las partidas de esa época.</p>
+<h3>Cómo ponerla</h3>
+<ul>
+<li>Copia tus archivos en la carpeta que quieras. Valen OGG, MP3, WAV y FLAC; se recomienda OGG o MP3, estéreo, a 44.100 Hz.</li>
+<li>Los nombres de los archivos dan igual; los de las carpetas, no: no los cambies.</li>
+<li>Si dejas varios archivos, se elige uno al azar cada vez. Para que solo suene la tuya, borra los que había.</li>
+<li>Si una carpeta se queda vacía, en esa situación no suena música.</li>
+<li>Durante el combate, la música cambia entre calma, tensión e intenso como mucho una vez cada 8 segundos.</li>
+<li>El volumen se ajusta en Opciones, Sonido y música, o en partida con <kbd>F5</kbd> y <kbd>F6</kbd>; <kbd>F4</kbd> la quita o la pone.</li>
+</ul>
+<p>Si quieres crear música con un generador de música externo, el archivo <code>adjuntos\musica\PROMPTS_MUSICA.html</code> del código fuente tiene las indicaciones (prompts) de cada pista, en inglés y en español, cada una con un botón «Copiar» que la pone en el portapapeles y lo anuncia al lector de pantalla.</p>
+<p>La música de serie es provisional y está compuesta y sintetizada por ordenador, sin grabaciones, con la herramienta del proyecto <code>herramientas\generar_musica.py</code>, a partir de partituras escritas en archivos JSON. Puedes borrarla sin miedo. Desde el código fuente se vuelve a crear con <code>.venv\Scripts\python.exe herramientas\generar_musica.py</code> (solo crea lo que falta; <code>--forzar</code> rehace todo y <code>--solo menu,aire</code> rehace solo esas carpetas).</p>
+
+<h2 id="voces">Voces grabadas</h2>
+<p>Los mensajes de radio, las órdenes, los gritos de combate y los avisos del cuartel general son grabaciones en <code>data\voces</code>. Están ordenadas así: una carpeta por idioma (<code>es</code>, <code>en</code>...), dentro una carpeta por juego de voces y dentro un archivo por frase. Por ejemplo, «¡Granada!» del primer soldado aliado en español es <code>data\voces\es\aliado_1\grito_granada.ogg</code>.</p>
+<ul>
+<li>Juegos de voces: <code>aliado_1</code>, <code>aliado_2</code> y <code>aliado_3</code> (bando Aliado), <code>eje_1</code>, <code>eje_2</code> y <code>eje_3</code> (bando del Eje) y <code>mando</code> (el cuartel general). Cada soldado tiene siempre la misma voz.</li>
+<li>La lista de frases, con su clave, su texto en cada idioma y su grupo, está en <code>data\voces\frases.json</code> (frases.fsd en el juego compilado, protegido: se abre con el editor). La clave es el nombre del archivo sin extensión.</li>
+<li>Los archivos no llevan efecto de radio: lo pone el juego al reproducirlos.</li>
+<li>Si falta una grabación o no se puede leer, el juego dice la frase con el lector de pantalla. Puedes borrar las que no te gusten sin romper nada.</li>
+</ul>
+<h3>Poner tus grabaciones</h3>
+<ol>
+<li>Graba la frase en mono, sin silencios largos al principio ni al final, sin efecto de radio y de menos de 4 segundos.</li>
+<li>Guárdala en OGG o WAV con el mismo nombre que el archivo que sustituye, en la misma carpeta.</li>
+<li>Si usas WAV, borra el OGG que había con ese nombre.</li>
+</ol>
+<p>La herramienta que genera las voces nunca sobrescribe un WAV tuyo con el nombre de una frase.</p>
+<h3>Otro idioma</h3>
+<p>Crea una carpeta con el código de dos letras del idioma (por ejemplo <code>fr</code>), dentro las siete carpetas de voces con los mismos nombres, y en cada una los archivos con los mismos nombres que en <code>es</code>. Si el idioma del juego no tiene voces, se usan las de español.</p>
+<h3>De dónde salen las voces de serie</h3>
+<p>Se han generado frase a frase con el modelo de voz Phonon 40m multilingual, de Gradium, que tiene licencia Creative Commons Reconocimiento-NoComercial 4.0: solo se pueden usar sin fines comerciales y citando a Gradium. Los detalles están en <code>data\voces\CREDITOS.md</code> y en el archivo LICENCIAS.md del juego. Si el ordenador donde se generaron no podía usar Phonon, la herramienta usa las voces SAPI de Windows; el archivo <code>generado.json</code> de cada idioma dice qué motor y qué voz se usó.</p>
+<p>En Opciones, Sonido y música, «Voces grabadas de radio, gritos y mando» las quita todas, y «Leer también con el lector los mensajes de radio grabados» hace que el lector los lea además de oírlos.</p>
+
+<h2 id="editor">Y si quiero cambiar más cosas</h2>
+<p>Los datos del juego (armas, clases, vehículos, mapas, misiones, el catálogo de sonidos y las frases de las voces) son archivos .json en el código fuente y .fsd protegidos en el juego compilado. Se cambian con el editor de contenidos, FrenteSonoroEditor.exe (también desde Crear, «Abrir el editor de contenidos»), que además crea mods de datos: ver el <a href="editor.html">manual del editor</a>.</p>
+<p>Volver al <a href="manual.html">manual</a>.</p>
+</body>
+</html>

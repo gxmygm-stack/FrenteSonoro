@@ -1,0 +1,695 @@
+{
+ "formato": 1,
+ "id": "arena_y_sed",
+ "orden": 2,
+ "nombre": {
+  "es": "Arena y Sed",
+  "en": "Sand and Thirst"
+ },
+ "descripcion": {
+  "es": "La guerra del desierto, contada desde una patrulla que opera tras las líneas enemigas. La piloto Lucía Ferrer cae en la arena y acaba al frente de la Patrulla del Desierto, perseguida por un cazador de patrullas al que nunca ha visto.",
+  "en": "The desert war, told from a patrol operating behind enemy lines. Pilot Lucía Ferrer crashes in the sand and ends up leading the Desert Patrol, hunted by a patrol-hunter she has never seen."
+ },
+ "personajes": [
+  {
+   "id": "ferrer",
+   "nombre": "Teniente Lucía Ferrer",
+   "descripcion": {
+    "es": "Protagonista. Piloto de reconocimiento derribada sobre el desierto que acaba dirigiendo la Patrulla del Desierto. Terca, precisa y con buen humor seco.",
+    "en": "Protagonist. A reconnaissance pilot shot down over the desert who ends up leading the Desert Patrol. Stubborn, precise, with a dry sense of humour."
+   }
+  },
+  {
+   "id": "idris",
+   "nombre": "Idris",
+   "descripcion": {
+    "es": "Guía nómada de la patrulla. Oye el desierto mejor que nadie: distingue un motor de un camello a kilómetros y lee el viento como un mapa.",
+    "en": "The patrol's nomad guide. He hears the desert better than anyone: he can tell an engine from a camel miles away and reads the wind like a map."
+   }
+  },
+  {
+   "id": "grau",
+   "nombre": "Tobías Grau",
+   "descripcion": {
+    "es": "Mecánico de la patrulla. Mantiene vivos los jeeps con alambre, paciencia y palabrotas en tres idiomas.",
+    "en": "The patrol's mechanic. He keeps the jeeps alive with wire, patience and swearing in three languages."
+   }
+  },
+  {
+   "id": "weinmeister",
+   "nombre": "Capitán Falk Weinmeister",
+   "descripcion": {
+    "es": "Oficial del Eje, francotirador y cazador de patrullas. Metódico, frío y respetuoso con sus enemigos. Deja notas escritas a mano allí donde pasa.",
+    "en": "Axis officer, sniper and patrol-hunter. Methodical, cold and respectful of his enemies. He leaves handwritten notes wherever he goes."
+   }
+  }
+ ],
+ "prologo": {
+  "es": "El desierto tiene su propio silencio, y no es vacío. Es el siseo de la arena que corre sobre la arena, el crujido de una piedra que se enfría de noche, el viento que gime entre las dunas como un perro lejano.\nA tres mil metros, la teniente Lucía Ferrer vuela sola en un caza de reconocimiento. El motor ronronea, la brújula tiembla y la radio solo devuelve estática. Abajo, el mar de arena brilla como chapa caliente.\nEn otro continente, en otra costa, otros soldados se preparan para un desembarco. Aquí la guerra es distinta: se gana con agua, con gasolina y con paciencia.\nDe pronto, el motor tose. Una vez. Dos. Un olor a aceite quemado llena la cabina. Lucía golpea el panel con el puño.\n«Vamos, bonita. No me hagas esto aquí.»\nEl motor se calla. Solo queda el viento silbando contra las alas, cada vez más fuerte, cada vez más cerca del suelo.\nLucía respira hondo, aprieta los dientes y busca con la vista una franja de arena lisa. Así empieza Arena y Sed.",
+  "en": "The desert has its own silence, and it isn't empty. It's the hiss of sand running over sand, the crack of a stone cooling at night, the wind moaning between the dunes like a distant dog.\nTen thousand feet up, Lieutenant Lucía Ferrer flies alone in a reconnaissance fighter. The engine purrs, the compass trembles and the radio returns only static. Below, the sea of sand glitters like hot sheet metal.\nOn another continent, on another coast, other soldiers are preparing for a landing. Here the war is different: it is won with water, with fuel and with patience.\nSuddenly the engine coughs. Once. Twice. A smell of burnt oil fills the cockpit. Lucía thumps the panel with her fist.\n“Come on, beautiful. Don't do this to me here.”\nThe engine dies. Only the wind is left, whistling against the wings, louder and louder, closer and closer to the ground.\nLucía takes a deep breath, sets her jaw and searches for a smooth strip of sand. So begins Sand and Thirst."
+ },
+ "epilogo": {
+  "es": "Amanece sobre las dunas. El viento se ha calmado y por primera vez en meses no trae olor a gasolina ni a pólvora. Junto al fuego del campamento, la tetera de Idris silba despacio.\nTobías Grau cierra el capó del último jeep con un golpe cariñoso. «Ya está. Ha sobrevivido a todo, como nosotros. Un poco más abollado, eso sí.»\nLucía Ferrer sostiene una hoja de papel doblada. La encontraron en el puesto de Weinmeister, escrita con letra pulcra: «A la piloto que oye como un nómada. Si la guerra termina, me gustaría saber cómo suena este desierto sin nosotros.»\nIdris escucha el horizonte con los ojos cerrados. «Suena así. Escuche.» Y no hay nada: solo el viento, la arena, un pájaro lejano.\nPor la radio llega un mensaje del mando. Necesitan pilotos y gente que sepa moverse en silencio en otros frentes, en islas lejanas. Lucía lo lee dos veces y lo guarda.\n«Todavía no», dice. «Hoy, un té.»\nTobías reparte los vasos. El sol sube. El desierto, por fin, descansa.",
+  "en": "Dawn breaks over the dunes. The wind has dropped and, for the first time in months, it carries no smell of fuel or gunpowder. By the campfire, Idris's kettle whistles softly.\nTobías Grau shuts the bonnet of the last jeep with an affectionate thump. “There. It's survived everything, just like us. A bit more dented, mind.”\nLucía Ferrer holds a folded sheet of paper. They found it in Weinmeister's post, written in a neat hand: “To the pilot who hears like a nomad. If the war ends, I would like to know how this desert sounds without us.”\nIdris listens to the horizon with his eyes closed. “It sounds like this. Listen.” And there is nothing: only the wind, the sand, a distant bird.\nA message from command comes over the radio. They need pilots, and people who can move quietly, on other fronts, on faraway islands. Lucía reads it twice and puts it away.\n“Not yet,” she says. “Today, tea.”\nTobías hands round the glasses. The sun climbs. The desert, at last, rests."
+ },
+ "misiones": [
+  {
+   "formato": 1,
+   "id": "arena_y_sed_1",
+   "nombre": {
+    "es": "Aterrizaje forzoso",
+    "en": "Forced Landing"
+   },
+   "plantilla": "supervivencia",
+   "mapa": "arenas_de_kasbah",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "arenas_de_kasbah",
+    "orden": 2,
+    "nombre": "Arenas de Kasbah",
+    "descripcion": "Desierto abierto de dunas y pedregales, con un oasis y unas ruinas. Terreno de tanques y de cazas.",
+    "bioma": "desierto",
+    "tamano": 1300,
+    "semilla": 4317,
+    "relieve": 0.4,
+    "num_banderas": 5,
+    "num_pueblos": 1,
+    "vegetacion": 0.35,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "equipos": {
+     "A": {
+      "nombre": "Reino Unido",
+      "nacion": "reino_unido"
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania",
+      "vehiculos": {
+       "tanque": "panzer_iii",
+       "antiaereo": "flak_88"
+      }
+     }
+    }
+   },
+   "equipo_jugador": "A",
+   "dificultad": "facil",
+   "bots": {
+    "A": 5,
+    "B": 4
+   },
+   "tickets": {
+    "A": 210,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "sobrevivir",
+     "segundos": 240
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 20
+    }
+   ],
+   "semilla": 2201,
+   "briefing": {
+    "es": "Supervivencia en Arenas de Kasbah. Tu avión ha caído tras las líneas enemigas. Resiste el tiempo indicado contra las patrullas que te buscan: aprovecha las dunas y las ruinas para cubrirte, ahorra munición y vigila el viento, que tapa los motores que se acercan. Si aguantas, el guía llegará a recogerte.",
+    "en": "Survival in Arenas de Kasbah. Your plane has gone down behind enemy lines. Hold out for the required time against the patrols hunting for you: use the dunes and ruins for cover, conserve ammunition and mind the wind, which masks approaching engines. If you last long enough, the guide will come for you."
+   },
+   "hora": "dia",
+   "clima": "viento",
+   "capitulo": {
+    "es": "Capítulo 1",
+    "en": "Chapter 1"
+   },
+   "narracion_inicio": {
+    "es": "Un golpe seco, un chirrido de metal arrastrándose por la arena y luego silencio. Lucía Ferrer abre la cabina y el calor le cae encima como una manta. El motor gotea aceite que chisporrotea sobre el metal ardiendo.\nTiene una cantimplora medio llena, una pistola, un fusil de supervivencia y una brújula que todavía funciona. A lo lejos, el viento trae un zumbido agudo: motos. Una patrulla enemiga ha visto caer el avión.\n«Muy bien, Lucía», se dice en voz alta, para oír una voz. «Tú querías ver el desierto de cerca.»\nEntonces, entre el viento, oye otra cosa: el tintineo suave de un cascabel y una voz tranquila que la llama desde detrás de una duna.\n«No corra hacia el sol. Venga hacia mí. Y agáchese.»",
+    "en": "A hard impact, the shriek of metal dragging across sand, then silence. Lucía Ferrer opens the canopy and the heat drops on her like a blanket. The engine drips oil that sizzles on the burning metal.\nShe has half a canteen, a pistol, a survival rifle and a compass that still works. In the distance, the wind carries a high-pitched buzz: motorcycles. An enemy patrol saw the plane go down.\n“Well, Lucía,” she says out loud, just to hear a voice. “You wanted to see the desert up close.”\nThen, through the wind, she hears something else: the soft jingle of a bell and a calm voice calling to her from behind a dune.\n“Don't run towards the sun. Come towards me. And keep your head down.”"
+   },
+   "narracion_fin": {
+    "es": "El sol se pone y el aire se enfría de golpe. Junto a una hoguera pequeña, el guía Idris le pasa un cuenco de agua. «Despacio. El desierto castiga a los que beben deprisa.» Un jeep se acerca con el motor carraspeando y un hombre cubierto de grasa salta de él. «Tobías Grau, mecánico. Nos sobra un asiento y nos falta un piloto. ¿Le interesa?»",
+    "en": "The sun sets and the air turns suddenly cold. Beside a small fire, the guide Idris passes her a bowl of water. “Slowly. The desert punishes those who drink too fast.” A jeep pulls up with a wheezing engine and a man covered in grease jumps out. “Tobías Grau, mechanic. We have a spare seat and no pilot. Interested?”"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "arena_y_sed_2",
+   "nombre": {
+    "es": "Los camellos de hierro",
+    "en": "The Iron Camels"
+   },
+   "plantilla": "sabotaje",
+   "mapa": "arenas_de_kasbah",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "arenas_de_kasbah",
+    "orden": 2,
+    "nombre": "Arenas de Kasbah",
+    "descripcion": "Desierto abierto de dunas y pedregales, con un oasis y unas ruinas. Terreno de tanques y de cazas.",
+    "bioma": "desierto",
+    "tamano": 1300,
+    "semilla": 4317,
+    "relieve": 0.4,
+    "num_banderas": 5,
+    "num_pueblos": 1,
+    "vegetacion": 0.35,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "equipos": {
+     "A": {
+      "nombre": "Reino Unido",
+      "nacion": "reino_unido"
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania",
+      "vehiculos": {
+       "tanque": "panzer_iii",
+       "antiaereo": "flak_88"
+      }
+     }
+    }
+   },
+   "equipo_jugador": "A",
+   "dificultad": "facil",
+   "bots": {
+    "A": 7,
+    "B": 5
+   },
+   "tickets": {
+    "A": 210,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "llegar",
+     "bandera": 2,
+     "radio": 25
+    },
+    {
+     "tipo": "destruir",
+     "bandera": 4,
+     "vida": 500,
+     "clase_objetivo": "deposito",
+     "nombre_objetivo": "El depósito enemigo"
+    },
+    {
+     "tipo": "llegar",
+     "zona": "Base de Reino Unido",
+     "radio": 40
+    }
+   ],
+   "semilla": 2202,
+   "briefing": {
+    "es": "Sabotaje nocturno en Arenas de Kasbah. Llega hasta los objetivos marcados en el aeródromo enemigo, coloca las cargas y aléjate antes de que estallen. Las patrullas vigilan la zona: elimina en silencio a quien se cruce en tu camino y no te quedes junto a una carga encendida. Después, escapa.",
+    "en": "Night sabotage in Arenas de Kasbah. Reach the marked targets at the enemy airfield, plant the charges and get clear before they go off. Patrols are watching the area: quietly deal with anyone in your way and never stay next to a lit charge. Then get out."
+   },
+   "hora": "noche",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 2",
+    "en": "Chapter 2"
+   },
+   "narracion_inicio": {
+    "es": "Tres jeeps avanzan por la noche con las luces apagadas. Solo se oye el ronroneo bajo de los motores y la arena que golpea los guardabarros. Tobías ha envuelto las piezas sueltas en trapos para que nada tintinee.\nIdris va de pie en el primer jeep, con la cabeza ladeada. «Escuche. Generadores. Y hombres que juegan a las cartas. El aeródromo está detrás de esa loma.»\nLucía conoce bien ese sonido: aviones aparcados en fila, enfriándose, crujiendo. Hace una semana era ella la que dormía junto a uno.\nTobías le pasa una bolsa de cargas. «Mecha corta, teniente. Ponga una en cada camello de hierro y no se quede a mirar. Los fuegos artificiales se ven mejor desde lejos.»\nLucía sonríe en la oscuridad. «Pensaba que los mecánicos amaban las máquinas.»\n«Las nuestras.»",
+    "en": "Three jeeps move through the night with their lights off. All you hear is the low purr of the engines and sand pattering against the mudguards. Tobías has wrapped every loose part in rags so nothing rattles.\nIdris stands in the lead jeep, head tilted. “Listen. Generators. And men playing cards. The airfield is behind that rise.”\nLucía knows that sound well: parked planes in a row, cooling, creaking. A week ago she was the one sleeping beside one.\nTobías hands her a bag of charges. “Short fuses, Lieutenant. One in each iron camel, and don't hang around to watch. Fireworks look better from a distance.”\nLucía smiles in the dark. “I thought mechanics loved machines.”\n“Our own.”"
+   },
+   "narracion_fin": {
+    "es": "Detrás de la loma, el cielo se tiñe de naranja y los estampidos llegan con retraso, sordos, como puertas que se cierran de golpe. Los jeeps vuelan sobre las dunas. Por la radio enemiga, Idris capta una voz serena que da órdenes en otro idioma. Escucha y frunce el ceño. «Es el capitán Weinmeister. Dice que ya sabe que somos tres jeeps.»",
+    "en": "Behind the rise the sky turns orange, and the blasts arrive late and muffled, like doors slamming. The jeeps fly over the dunes. On the enemy radio, Idris picks up a calm voice giving orders in another language. He listens and frowns. “That's Captain Weinmeister. He says he already knows we are three jeeps.”"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "arena_y_sed_3",
+   "nombre": {
+    "es": "El pozo envenenado",
+    "en": "The Poisoned Well"
+   },
+   "plantilla": "rescate",
+   "mapa": "arenas_de_kasbah",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "arenas_de_kasbah",
+    "orden": 2,
+    "nombre": "Arenas de Kasbah",
+    "descripcion": "Desierto abierto de dunas y pedregales, con un oasis y unas ruinas. Terreno de tanques y de cazas.",
+    "bioma": "desierto",
+    "tamano": 1300,
+    "semilla": 4317,
+    "relieve": 0.4,
+    "num_banderas": 5,
+    "num_pueblos": 1,
+    "vegetacion": 0.35,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "equipos": {
+     "A": {
+      "nombre": "Reino Unido",
+      "nacion": "reino_unido"
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania",
+      "vehiculos": {
+       "tanque": "panzer_iii",
+       "antiaereo": "flak_88"
+      }
+     }
+    }
+   },
+   "equipo_jugador": "A",
+   "dificultad": "normal",
+   "bots": {
+    "A": 3,
+    "B": 8
+   },
+   "tickets": {
+    "A": 150,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "sigilo",
+     "bandera": 2,
+     "radio": 30
+    },
+    {
+     "tipo": "rescatar",
+     "bandera": 4,
+     "nombre_objetivo": "el piloto derribado",
+     "radio": 35
+    }
+   ],
+   "semilla": 2203,
+   "sigilo": true,
+   "guardias": true,
+   "alarma": "refuerzos",
+   "refuerzos": 4,
+   "hora": "noche",
+   "clase_recomendada": "comando",
+   "briefing": {
+    "es": "Rescate nocturno en Arenas de Kasbah. Infíltrate en la zona donde retienen al prisionero, libéralo y llévalo de vuelta a la zona segura. El prisionero te seguirá: protégelo durante la huida y no lo dejes atrás. Evita a las patrullas siempre que puedas; un tiroteo atraerá a toda la guarnición.",
+    "en": "Night rescue in Arenas de Kasbah. Infiltrate the area where the prisoner is being held, free him and bring him back to the safe zone. The prisoner will follow you: protect him during the escape and don't leave him behind. Avoid patrols whenever you can; a firefight will bring the whole garrison down on you."
+   },
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 3",
+    "en": "Chapter 3"
+   },
+   "narracion_inicio": {
+    "es": "Idris se fue al atardecer, solo, a comprobar si el enemigo había envenenado el pozo del oasis. Dijo que volvería antes de medianoche. Ya es más de la una.\nEl campamento está en silencio. Solo se oye el fuego, el viento y a Tobías, que da vueltas sin parar a una llave inglesa.\nLa radio enemiga habla de un prisionero: un hombre del desierto capturado junto al pozo. Weinmeister ordena que lo lleven a la kasbah al amanecer para interrogarlo.\nLucía se levanta y se cuelga el fusil. «Entonces tenemos hasta el amanecer.»\nTobías suelta la llave. «Teniente, hay perros en la kasbah. Y muros altos.»\n«Idris me sacó de la arena cuando nadie más lo habría hecho. Tobías, prepare el jeep.»\nEl motor arranca a la primera. Esta vez, ni siquiera tose.",
+    "en": "Idris left at dusk, alone, to check whether the enemy had poisoned the oasis well. He said he would be back before midnight. It is past one.\nThe camp is silent. There is only the fire, the wind, and Tobías, turning a spanner over and over in his hands.\nThe enemy radio mentions a prisoner: a desert man captured by the well. Weinmeister orders him taken to the kasbah at dawn for questioning.\nLucía stands and shoulders her rifle. “Then we have until dawn.”\nTobías drops the spanner. “Lieutenant, there are dogs at the kasbah. And high walls.”\n“Idris pulled me out of the sand when nobody else would have. Tobías, get the jeep ready.”\nThe engine starts first time. For once, it doesn't even cough."
+   },
+   "narracion_fin": {
+    "es": "Idris camina despacio, frotándose las muñecas. Cuando llegan al jeep, se agacha, coge un puñado de arena y la deja escapar entre los dedos. «El pozo está limpio. Lo comprobé antes de que me cogieran.» Tobías suelta una carcajada de alivio. Idris mira a Lucía. «Usted vino a buscarme. En mi familia, eso no se olvida nunca.»",
+    "en": "Idris walks slowly, rubbing his wrists. When they reach the jeep he crouches, scoops a handful of sand and lets it run through his fingers. “The well is clean. I checked before they caught me.” Tobías bursts out laughing with relief. Idris looks at Lucía. “You came for me. In my family, that is never forgotten.”"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "arena_y_sed_4",
+   "nombre": {
+    "es": "Tormenta de arena",
+    "en": "Sandstorm"
+   },
+   "plantilla": "defensa",
+   "mapa": "arenas_de_kasbah",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "arenas_de_kasbah",
+    "orden": 2,
+    "nombre": "Arenas de Kasbah",
+    "descripcion": "Desierto abierto de dunas y pedregales, con un oasis y unas ruinas. Terreno de tanques y de cazas.",
+    "bioma": "desierto",
+    "tamano": 1300,
+    "semilla": 4317,
+    "relieve": 0.4,
+    "num_banderas": 5,
+    "num_pueblos": 1,
+    "vegetacion": 0.35,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "equipos": {
+     "A": {
+      "nombre": "Reino Unido",
+      "nacion": "reino_unido"
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania",
+      "vehiculos": {
+       "tanque": "panzer_iii",
+       "antiaereo": "flak_88"
+      }
+     }
+    }
+   },
+   "equipo_jugador": "A",
+   "dificultad": "normal",
+   "bots": {
+    "A": 10,
+    "B": 12
+   },
+   "tickets": {
+    "A": 150,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "defender",
+     "bandera": 0,
+     "segundos": 120
+    },
+    {
+     "tipo": "proteger",
+     "bandera": 0,
+     "segundos": 150,
+     "vida": 900,
+     "clase_objetivo": "deposito",
+     "nombre_objetivo": "Nuestro depósito de munición"
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 12
+    }
+   ],
+   "semilla": 2204,
+   "briefing": {
+    "es": "Defensa del oasis en Arenas de Kasbah durante una tormenta de arena. Mantén las posiciones aliadas contra el ataque enemigo con blindados e infantería. La visibilidad es mínima: guíate por el oído, escucha motores y pasos y no dejes que el enemigo ocupe tus posiciones. Si pierdes una, recupérala cuanto antes.",
+    "en": "Defend the oasis in Arenas de Kasbah during a sandstorm. Hold the Allied positions against an enemy attack with armour and infantry. Visibility is almost nil: navigate by ear, listen for engines and footsteps and don't let the enemy take your positions. If you lose one, win it back as soon as you can."
+   },
+   "hora": "dia",
+   "clima": "viento",
+   "capitulo": {
+    "es": "Capítulo 4",
+    "en": "Chapter 4"
+   },
+   "narracion_inicio": {
+    "es": "El horizonte se ha vuelto una pared marrón que avanza. El viento aúlla, la arena raspa la piel y golpea los cascos como granizo fino. A pocos metros ya no se ve nada; solo se oye.\nLos aliados han tomado el oasis y la Patrulla del Desierto debe ayudar a defenderlo hasta que llegue el grueso de las tropas. Pero el enemigo también ha esperado a la tormenta.\nIdris pega la oreja al suelo. «Orugas. Muchas. Vienen del sur y del este. Y hombres a pie detrás.»\nTobías se ata un pañuelo sobre la boca. «Con esta arena no ven nada. Nosotros tampoco.»\nLucía carga el fusil y cierra los ojos un instante para escuchar. «Ellos miran. Nosotros escuchamos. Hoy eso es una ventaja. Que nadie abandone su posición.»",
+    "en": "The horizon has become an advancing brown wall. The wind howls, the sand scours your skin and strikes helmets like fine hail. A few metres away you can see nothing; you can only hear.\nThe Allies have taken the oasis and the Desert Patrol must help hold it until the main force arrives. But the enemy has waited for the storm too.\nIdris presses his ear to the ground. “Tracks. Many. Coming from the south and east. And men on foot behind them.”\nTobías ties a scarf over his mouth. “In this sand they can't see a thing. Neither can we.”\nLucía loads her rifle and closes her eyes for a moment to listen. “They look. We listen. Today that's an advantage. Nobody leaves their post.”"
+   },
+   "narracion_fin": {
+    "es": "La tormenta se retira tan deprisa como llegó y deja un silencio enorme. Las palmeras del oasis siguen en pie, cubiertas de polvo. Llegan los camiones aliados, con el claxon sonando de alegría. Entre los restos de un blindado enemigo, Tobías encuentra una nota escrita a mano y se la da a Lucía: «Buena defensa. Pero las tormentas pasan. F. W.»",
+    "en": "The storm withdraws as fast as it came, leaving an enormous silence. The oasis palms are still standing, coated in dust. Allied trucks arrive, horns blaring with joy. In the wreck of an enemy tank, Tobías finds a handwritten note and hands it to Lucía: “Good defence. But storms pass. F. W.”"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "arena_y_sed_5",
+   "nombre": {
+    "es": "El cuaderno del capitán",
+    "en": "The Captain's Notebook"
+   },
+   "plantilla": "sigilo",
+   "mapa": "arenas_de_kasbah",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "arenas_de_kasbah",
+    "orden": 2,
+    "nombre": "Arenas de Kasbah",
+    "descripcion": "Desierto abierto de dunas y pedregales, con un oasis y unas ruinas. Terreno de tanques y de cazas.",
+    "bioma": "desierto",
+    "tamano": 1300,
+    "semilla": 4317,
+    "relieve": 0.4,
+    "num_banderas": 5,
+    "num_pueblos": 1,
+    "vegetacion": 0.35,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "equipos": {
+     "A": {
+      "nombre": "Reino Unido",
+      "nacion": "reino_unido"
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania",
+      "vehiculos": {
+       "tanque": "panzer_iii",
+       "antiaereo": "flak_88"
+      }
+     }
+    }
+   },
+   "equipo_jugador": "A",
+   "dificultad": "normal",
+   "bots": {
+    "A": 3,
+    "B": 8
+   },
+   "tickets": {
+    "A": 150,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "sigilo",
+     "bandera": 2,
+     "radio": 30
+    },
+    {
+     "tipo": "eliminar_oficial",
+     "bandera": 4,
+     "nombre_objetivo": "el coronel enemigo"
+    },
+    {
+     "tipo": "recoger",
+     "bandera": 4,
+     "nombre_objetivo": "los planos del ataque"
+    },
+    {
+     "tipo": "llegar",
+     "zona": "Base de Reino Unido",
+     "radio": 40
+    }
+   ],
+   "semilla": 2205,
+   "sigilo": true,
+   "guardias": true,
+   "alarma": "refuerzos",
+   "refuerzos": 4,
+   "hora": "noche",
+   "clase_recomendada": "comando",
+   "briefing": {
+    "es": "Sigilo nocturno en la kasbah de Arenas de Kasbah. Entra sin ser visto, localiza al oficial que guarda los documentos, neutralízalo en silencio con el cuchillo, roba el cuaderno y vuelve al punto de partida. El ruido del generador ayuda a tapar tus pasos; las luces y las patrullas, no. Si salta la alarma, la guarnición entera saldrá a buscarte.",
+    "en": "Night stealth at the kasbah in Arenas de Kasbah. Get in unseen, find the officer who holds the documents, take him out silently with the knife, steal the notebook and return to your starting point. The generator noise helps cover your footsteps; the lights and patrols don't. If the alarm goes off, the whole garrison will come looking for you."
+   },
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 5",
+    "en": "Chapter 5"
+   },
+   "narracion_inicio": {
+    "es": "La kasbah duerme bajo una luna enorme. Sus muros de barro todavía guardan el calor del día y, al tocarlos, parecen respirar. En el patio, un generador traquetea sin descanso; su ruido tapa los pasos, y también los de los guardias.\nIdris señala con la barbilla una ventana iluminada. «El oficial de Weinmeister duerme allí. Guarda los cuadernos de los campos de minas. Sin ellos, nuestros tanques no pasarán.»\nTobías comprueba el filo del cuchillo de Lucía y se lo devuelve. «Si alguien la ve, grite. Yo haré que el generador se ponga a hacer ruidos raros.»\nLucía se quita las botas y se ata los cordones al cinturón. La arena está fría bajo los pies descalzos. «Diez minutos. Si no vuelvo en veinte, váyanse.»\nIdris niega despacio. «No nos iremos.»",
+    "en": "The kasbah sleeps under an enormous moon. Its mud walls still hold the day's heat and, when you touch them, they seem to breathe. In the courtyard a generator rattles on and on; its noise covers footsteps, the guards' as well as yours.\nIdris nods towards a lit window. “Weinmeister's officer sleeps there. He keeps the minefield notebooks. Without them, our tanks won't get through.”\nTobías checks the edge of Lucía's knife and hands it back. “If anyone sees you, shout. I'll make the generator start making very strange noises.”\nLucía takes off her boots and ties the laces to her belt. The sand is cold under her bare feet. “Ten minutes. If I'm not back in twenty, leave.”\nIdris slowly shakes his head. “We won't leave.”"
+   },
+   "narracion_fin": {
+    "es": "El cuaderno huele a tabaco y a tinta. Junto al fuego, Lucía pasa las hojas: mapas precisos, cada mina numerada, y en la última página una frase en otra caligrafía. Idris la traduce. «Si este cuaderno se pierde, el capitán irá en persona al puerto a proteger el combustible.» Tobías silba. «Entonces ya sabemos dónde va a estar.»",
+    "en": "The notebook smells of tobacco and ink. By the fire, Lucía turns the pages: precise maps, every mine numbered, and on the last page a line in different handwriting. Idris translates. “If this notebook is lost, the captain will go to the harbour in person to protect the fuel.” Tobías whistles. “Then we know where he'll be.”"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "arena_y_sed_6",
+   "nombre": {
+    "es": "El muelle del combustible",
+    "en": "The Fuel Pier"
+   },
+   "plantilla": "golpe_de_mano",
+   "mapa": "puerto_esperanza",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "puerto_esperanza",
+    "orden": 4,
+    "nombre": "Puerto Esperanza",
+    "descripcion": "Una ciudad portuaria con muelles, almacenes y una bahía. Lucha casa por casa, en los muelles y en el agua, con destructores y lanchas.",
+    "bioma": "puerto",
+    "tamano": 1000,
+    "semilla": 2207,
+    "relieve": 0.35,
+    "num_banderas": 5,
+    "num_pueblos": 3,
+    "vegetacion": 0.3,
+    "aviacion": true,
+    "armada": true,
+    "blindados": true,
+    "equipos": {
+     "A": {
+      "nombre": "Reino Unido",
+      "nacion": "reino_unido"
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania"
+     }
+    }
+   },
+   "equipo_jugador": "A",
+   "dificultad": "dificil",
+   "bots": {
+    "A": 5,
+    "B": 12
+   },
+   "tickets": {
+    "A": 112,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "destruir",
+     "bandera": 1,
+     "vida": 700,
+     "clase_objetivo": "puesto",
+     "nombre_objetivo": "La central de comunicaciones"
+    },
+    {
+     "tipo": "eliminar_oficial",
+     "bandera": 3,
+     "nombre_objetivo": "el comandante de la guarnición"
+    },
+    {
+     "tipo": "sobrevivir",
+     "segundos": 90
+    }
+   ],
+   "semilla": 2206,
+   "sigilo": true,
+   "guardias": true,
+   "alarma": "refuerzos",
+   "refuerzos": 6,
+   "hora": "noche",
+   "clase_recomendada": "comando",
+   "briefing": {
+    "es": "Golpe de mano nocturno en el puerto. Infíltrate en la zona enemiga, coloca cargas en el objetivo marcado y vuélalo, y elimina al comandante de la guarnición. Muévete en silencio hasta que estés listo: cuando estallen las cargas, todo el puerto se despertará. Después, sal de allí.",
+    "en": "Night commando raid on the harbour. Infiltrate the enemy area, plant charges on the marked target and blow it up, and eliminate the garrison commander. Move quietly until you're ready: once the charges go off, the whole harbour will wake up. Then get out."
+   },
+   "clima": "viento",
+   "capitulo": {
+    "es": "Capítulo 6",
+    "en": "Chapter 6"
+   },
+   "narracion_inicio": {
+    "es": "El puerto de la costa huele a gasóleo, a cuerda mojada y a mar. Por primera vez en meses, Lucía oye olas, y le parecen ruidosas después de tanto silencio de arena. Las grúas crujen con el viento y los bidones de combustible resuenan huecos cuando alguien los golpea.\nTodo lo que mueve los tanques enemigos en el desierto pasa por este muelle. Si arde, el frente se detendrá durante semanas.\nIdris escucha el puerto con desconfianza. «Aquí hay demasiados sonidos. No me gusta. El agua habla más alto que la arena.»\nTobías reparte las cargas con cuidado, como si fueran huevos. «Las grandes para los depósitos. La mecha más larga es para nosotros, para correr.»\nPor un altavoz, una voz serena da órdenes. Lucía ya la reconoce. «Weinmeister está aquí, como decía el cuaderno. Esta noche lo dejamos sin gasolina.»",
+    "en": "The coastal harbour smells of diesel, wet rope and sea. For the first time in months Lucía hears waves, and they seem loud after so much silent sand. The cranes creak in the wind, and fuel drums ring hollow whenever someone knocks against them.\nEverything that moves the enemy tanks in the desert passes through this pier. If it burns, the front will stall for weeks.\nIdris listens to the harbour warily. “Too many sounds here. I don't like it. Water speaks louder than sand.”\nTobías hands out the charges carefully, as if they were eggs. “The big ones for the tanks. The longest fuse is for us, so we can run.”\nOver a loudspeaker, a calm voice gives orders. Lucía recognises it now. “Weinmeister is here, just as the notebook said. Tonight we leave him without fuel.”"
+   },
+   "narracion_fin": {
+    "es": "El muelle arde y el fuego ruge como otra tormenta. Las sirenas aúllan por todo el puerto mientras los jeeps se pierden por la carretera de la costa. El jefe de la guarnición ya no da órdenes. Pero por la radio vuelve a sonar la voz tranquila de siempre. «Teniente Ferrer. Me ha quitado el combustible. Le queda quitarme a mí. Le espero en las dunas.»",
+    "en": "The pier is burning and the fire roars like another storm. Sirens wail across the harbour as the jeeps vanish down the coast road. The garrison commander gives no more orders. But the same calm voice comes over the radio. “Lieutenant Ferrer. You have taken my fuel. Now only I remain. I'll be waiting in the dunes.”"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "arena_y_sed_7",
+   "nombre": {
+    "es": "Duelo en las dunas",
+    "en": "Duel in the Dunes"
+   },
+   "plantilla": "duelo",
+   "mapa": "arenas_de_kasbah",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "arenas_de_kasbah",
+    "orden": 2,
+    "nombre": "Arenas de Kasbah",
+    "descripcion": "Desierto abierto de dunas y pedregales, con un oasis y unas ruinas. Terreno de tanques y de cazas.",
+    "bioma": "desierto",
+    "tamano": 1300,
+    "semilla": 4317,
+    "relieve": 0.4,
+    "num_banderas": 5,
+    "num_pueblos": 1,
+    "vegetacion": 0.35,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "equipos": {
+     "A": {
+      "nombre": "Reino Unido",
+      "nacion": "reino_unido"
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania",
+      "vehiculos": {
+       "tanque": "panzer_iii",
+       "antiaereo": "flak_88"
+      }
+     }
+    }
+   },
+   "equipo_jugador": "A",
+   "dificultad": "dificil",
+   "bots": {
+    "A": 1,
+    "B": 4
+   },
+   "tickets": {
+    "A": 112,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "sigilo",
+     "bandera": 2,
+     "radio": 40
+    },
+    {
+     "tipo": "contrafrancotirador",
+     "bandera": 4,
+     "cantidad": 1
+    },
+    {
+     "tipo": "eliminar_oficial",
+     "bandera": 4,
+     "nombre_objetivo": "el observador de artillería"
+    }
+   ],
+   "semilla": 2207,
+   "clase_recomendada": "reconocimiento",
+   "hora": "noche",
+   "clima": "viento",
+   "sigilo": true,
+   "guardias": true,
+   "alarma": "refuerzos",
+   "refuerzos": 3,
+   "briefing": {
+    "es": "Duelo nocturno en Arenas de Kasbah. Estás sola frente a un francotirador enemigo experto y su observador de artillería. Muévete con cuidado, escucha el viento, los disparos y el cerrojo para localizar al tirador, y elimina a los dos. Cuando el observador te detecte, llegarán proyectiles: cambia de posición a menudo.",
+    "en": "Night duel in Arenas de Kasbah. You are alone against an expert enemy sniper and his artillery spotter. Move carefully, listen to the wind, the shots and the rifle bolt to locate the sniper, and take out both of them. When the spotter finds you, shells will follow: change position often."
+   },
+   "capitulo": {
+    "es": "Capítulo 7",
+    "en": "Chapter 7"
+   },
+   "narracion_inicio": {
+    "es": "Noche cerrada en las dunas. El viento cambia de dirección cada pocos minutos y arrastra la arena con un susurro que nunca termina. En algún lugar, ahí fuera, el capitán Weinmeister espera con su fusil y un observador que dirige la artillería.\nLucía va sola. Lo ha decidido ella. Idris le ha enseñado lo último que sabía.\n«Escuche el viento. Cuando sopla hacia usted, le trae sus ruidos. Cuando sopla hacia él, le lleva los suyos. Respire cuando el viento respire.»\nTobías le ha dado un abrazo torpe, que olía a aceite. «Vuelva. No sé conducir y llorar a la vez.»\nAhora no queda nadie. Solo el corazón de Lucía, el roce de la arena y, muy lejos, el chasquido metálico de un cerrojo que alguien mueve con mucho cuidado.",
+    "en": "Pitch-dark night in the dunes. The wind shifts direction every few minutes and drags the sand along with an endless whisper. Somewhere out there, Captain Weinmeister waits with his rifle and a spotter directing the artillery.\nLucía goes alone. It was her decision. Idris has taught her the last things he knew.\n“Listen to the wind. When it blows towards you, it brings you his sounds. When it blows towards him, it carries yours. Breathe when the wind breathes.”\nTobías gave her a clumsy hug that smelled of oil. “Come back. I can't drive and cry at the same time.”\nNow there's no one. Only Lucía's heartbeat, the hiss of the sand and, very far away, the metallic click of a rifle bolt being worked with great care."
+   },
+   "narracion_fin": {
+    "es": "El silencio de las dunas vuelve a ser solo silencio. Lucía encuentra la posición vacía del capitán: un fusil cuidadosamente dejado en el suelo y, debajo de una piedra, una hoja doblada. Al amanecer, el motor del jeep de Tobías suena a lo lejos como la mejor música del mundo. Idris corre hacia ella y no dice nada. No hace falta.",
+    "en": "The silence of the dunes is only silence again. Lucía finds the captain's empty position: a rifle carefully laid on the ground and, under a stone, a folded sheet of paper. At dawn, the sound of Tobías's jeep in the distance is the finest music in the world. Idris runs towards her and says nothing. There's no need."
+   }
+  }
+ ]
+}

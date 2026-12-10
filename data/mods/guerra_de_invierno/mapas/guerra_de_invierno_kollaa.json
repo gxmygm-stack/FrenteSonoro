@@ -1,0 +1,98 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "guerra_de_invierno_kollaa",
+ "orden": 323,
+ "nombre": "Kollaa",
+ "descripcion": "Diciembre de 1939 a marzo de 1940. Un río helado, una línea de trincheras en el bosque y una consigna: Kollaa aguanta.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "nieve",
+ "tamano": 1200,
+ "semilla": 2512,
+ "relieve": 0.3,
+ "num_banderas": 5,
+ "num_pueblos": 2,
+ "vegetacion": 0.85,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Loimola",
+  "La vía del tren",
+  "La colina del Molino",
+  "El río Kollaa",
+  "Kollaa"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Unión Soviética (1939)",
+   "nacion": "urss_1939"
+  },
+  "B": {
+   "nombre": "Finlandia",
+   "nacion": "finlandia"
+  }
+ },
+ "nombres_pueblos": [
+  "Kollaa",
+  "Loimola"
+ ],
+ "pasos": {
+  "nieve": "esquis_nieve"
+ },
+ "aniversario": "1939-12-07",
+ "tipos_obra": [
+  "muro_nieve_inv",
+  "korsu_inv",
+  "alambrada",
+  "nido",
+  "sacos"
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "nieve",
+  "estados": {
+   "nieve": 3,
+   "ventisca_carelia": 2,
+   "helada_carelia": 2,
+   "despejado": 1
+  }
+ },
+ "zonas": [
+  {
+   "nombre": "Kollaa",
+   "descripcion": "La estación de Kollaa, en la vía del tren. «Kollaa aguanta» se convirtió en el lema de toda Finlandia."
+  },
+  {
+   "nombre": "El río Kollaa",
+   "descripcion": "Un río estrecho y helado. Los finlandeses cavaron sus posiciones en la orilla oeste."
+  },
+  {
+   "nombre": "La colina del Molino",
+   "descripcion": "Una colina baja de trincheras y nidos de ametralladora, atacada una y otra vez."
+  },
+  {
+   "nombre": "La vía del tren",
+   "descripcion": "La vía de Loimola, la única ruta por la que pueden llegar los carros y la artillería soviéticos."
+  },
+  {
+   "nombre": "El bosque del tirador",
+   "x": 716,
+   "y": 668,
+   "radio": 45,
+   "ambiente": "bosque",
+   "descripcion": "Pinos cargados de nieve. Por aquí se movía Simo Häyhä, el tirador de Kollaa, con su fusil sin mira telescópica y nieve en la boca para que no se viera su aliento."
+  }
+ ],
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Kollaa",
+   "nombre": "La estación de Kollaa",
+   "texto": "Los defensores de Kollaa no cedieron hasta la paz de marzo de 1940. «Kollaa aguanta» pasó de las trincheras a los periódicos y a las canciones."
+  }
+ ]
+}

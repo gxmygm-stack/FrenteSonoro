@@ -1,0 +1,102 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "guerra_de_invierno_raate",
+ "orden": 321,
+ "nombre": "La carretera de Raate",
+ "descripcion": "Enero de 1940. Una carretera estrecha entre bosques y la 44.ª División soviética partida en trozos, los «motti», a lo largo de kilómetros.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "nieve",
+ "tamano": 1600,
+ "semilla": 4407,
+ "relieve": 0.25,
+ "num_banderas": 7,
+ "num_pueblos": 1,
+ "vegetacion": 0.95,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Haukila",
+  "Kokkojärvi",
+  "Kuivasjärvi",
+  "El puente de Purasjoki",
+  "Haukiperä",
+  "Likoharju",
+  "La frontera de Raate"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Finlandia",
+   "nacion": "finlandia"
+  },
+  "B": {
+   "nombre": "Unión Soviética (1939)",
+   "nacion": "urss_1939",
+   "vehiculos": {
+    "tanque": "t26"
+   }
+  }
+ },
+ "nombres_pueblos": [
+  "Raate"
+ ],
+ "pasos": {
+  "nieve": "esquis_nieve"
+ },
+ "aniversario": "1940-01-01",
+ "tipos_obra": [
+  "muro_nieve_inv",
+  "korsu_inv",
+  "alambrada",
+  "nido",
+  "sacos"
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "nieve",
+  "estados": {
+   "nieve": 3,
+   "ventisca_carelia": 2,
+   "helada_carelia": 2,
+   "despejado": 1
+  }
+ },
+ "zonas": [
+  {
+   "nombre": "La frontera de Raate",
+   "descripcion": "El puesto fronterizo por donde entró la 44.ª División soviética, y por donde intentó huir."
+  },
+  {
+   "nombre": "El puente de Purasjoki",
+   "descripcion": "Un puente sobre un arroyo helado. Los finlandeses lo cortaron y la columna quedó partida en trozos."
+  },
+  {
+   "nombre": "Kuivasjärvi",
+   "descripcion": "Un lago helado junto a la carretera, donde la columna soviética quedó atascada."
+  },
+  {
+   "nombre": "Haukila",
+   "descripcion": "El extremo oeste de la carretera, donde los finlandeses cerraron el paso hacia Suomussalmi."
+  },
+  {
+   "nombre": "La carretera de Raate",
+   "x": 490,
+   "y": 792,
+   "radio": 50,
+   "ambiente": "bosque",
+   "descripcion": "Una carretera estrecha entre bosques, con kilómetros de camiones, cañones y caballos parados en la nieve."
+  }
+ ],
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "La frontera de Raate",
+   "nombre": "El memorial de la carretera",
+   "texto": "Hoy hay junto a la carretera de Raate un memorial con miles de piedras, una por cada soldado muerto de los dos bandos."
+  }
+ ]
+}

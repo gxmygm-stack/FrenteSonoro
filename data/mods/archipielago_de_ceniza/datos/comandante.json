@@ -1,0 +1,70 @@
+{
+ "_info": "Comandante del Archipiélago de Ceniza (1.4.0). «por_era» cambia las habilidades de serie para los dos ejércitos de la época ceniza; «por_nacion», solo para uno. Lo que no se escribe queda como el de serie.",
+ "por_era": {
+  "ceniza": {
+   "humo": {
+    "nombre": "Botes de humo de brea",
+    "descripcion": "Botes de brea encendida sobre el punto: un humo negro y espeso tapa la vista de los dos bandos durante 50 segundos. No tapa el sonido.",
+    "duracion": 50
+   }
+  }
+ },
+ "por_nacion": {
+  "liga_islas": {
+   "artilleria": {
+    "nombre": "Andanada del Cormorán",
+    "descripcion": "Los viejos cañones de borda del Cormorán disparan sobre el punto desde la bahía: pocos proyectiles, muy repartidos, y tardan en llegar.",
+    "coste": 110,
+    "proyectiles": 7,
+    "dispersion": 36,
+    "retraso": 12
+   },
+   "reconocimiento": {
+    "nombre": "Pasada del Pelícano",
+    "descripcion": "El hidroavión de patrulla Pelícano pasa bajo sobre la zona y su observador cuenta lo que ve. Marca a los enemigos de ese momento; la información envejece.",
+    "sonido": "ac_motor_pelicano"
+   },
+   "suministros": {
+    "nombre": "Barca de munición",
+    "descripcion": "Una lancha de pescadores trae cajas de munición y latas de granadas a la costa más cercana al punto: repone munición durante 90 segundos.",
+    "retraso": 16,
+    "sonido": "ac_motor_espadarte"
+   },
+   "refuerzos": {
+    "nombre": "Las cofradías acuden",
+    "descripcion": "Suena la campana de niebla y los pescadores de las otras islas llegan en sus botes: tu bando gana tickets (hasta 20).",
+    "sonido": "ac_campana_niebla"
+   }
+  },
+  "korvan": {
+   "artilleria": {
+    "nombre": "Obús de costa Martillo",
+    "descripcion": "El obús de costa Martillo dispara desde los acantilados: obuses pesados y lentos, con un silbido largo antes de cada impacto.",
+    "coste": 140,
+    "proyectiles": 8,
+    "dispersion": 22,
+    "radio": 12,
+    "daño": 190,
+    "arma": "ac_obus_martillo",
+    "sonido": "ac_canon_martillo"
+   },
+   "reconocimiento": {
+    "nombre": "Dirigible de observación",
+    "descripcion": "Un dirigible Leviatán se detiene sobre la zona y sus vigías la barren con prismáticos. Tarda en llegar, pero ve lejos: marca a los enemigos de ese momento.",
+    "retraso": 16,
+    "radio": 200,
+    "sonido": "ac_motor_dirigible"
+   },
+   "suministros": {
+    "nombre": "Fardos desde el dirigible",
+    "descripcion": "Un dirigible suelta fardos de munición con paracaídas sobre el punto: repone munición a quien esté cerca durante 90 segundos.",
+    "sonido": "ac_motor_dirigible"
+   },
+   "refuerzos": {
+    "nombre": "Una legión de reserva",
+    "descripcion": "Desembarca una legión de reserva del continente: tu bando gana tickets (hasta 20). Se oye su grito al formar.",
+    "sonido": "clamor_korvan"
+   }
+  }
+ }
+}

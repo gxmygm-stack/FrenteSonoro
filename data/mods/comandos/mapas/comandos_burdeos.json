@@ -1,0 +1,88 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "comandos_burdeos",
+ "orden": 304,
+ "nombre": "Burdeos",
+ "descripcion": "Diciembre de 1942. Cien kilómetros remando de noche por el Gironda: las canoas de los Royal Marines contra los mercantes del puerto de Burdeos. Operación Frankton.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "puerto",
+ "paisaje": "",
+ "tamano": 1500,
+ "semilla": 194212,
+ "relieve": 0.15,
+ "num_banderas": 6,
+ "num_pueblos": 2,
+ "vegetacion": 0.35,
+ "aviacion": false,
+ "armada": true,
+ "blindados": false,
+ "nombres_banderas": [
+  "Le Verdon",
+  "La isla de Cazeau",
+  "Los juncales de Bassens",
+  "Los muelles de Bassens",
+  "Los mercantes del Garona",
+  "Los muelles de Burdeos"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Royal Marines",
+   "nacion": "comandos_britanicos"
+  },
+  "B": {
+   "nombre": "Guarnición alemana",
+   "nacion": "guarnicion_alemana"
+  }
+ },
+ "nombres_pueblos": [
+  "Burdeos",
+  "Bassens"
+ ],
+ "aniversario": "1942-12-11",
+ "clima": {
+  "dinamico": true,
+  "inicial": "niebla",
+  "estados": {
+   "niebla": 3,
+   "lluvia": 2,
+   "despejado": 1
+  }
+ },
+ "zonas": [
+  {
+   "nombre": "Le Verdon",
+   "descripcion": "La punta de la desembocadura del Gironda, con baterías y puestos de vigilancia alemanes."
+  },
+  {
+   "nombre": "La isla de Cazeau",
+   "descripcion": "Una isla baja de juncos en mitad del estuario, donde las canoas se escondían durante el día."
+  },
+  {
+   "nombre": "Los mercantes del Garona",
+   "descripcion": "Barcos mercantes amarrados que rompen el bloqueo con caucho y metales: los blancos de las minas lapa."
+  },
+  {
+   "nombre": "Los muelles de Burdeos",
+   "descripcion": "Los muelles de la ciudad, con centinelas y focos. Aquí acaba el viaje de las canoas."
+  },
+  {
+   "nombre": "Las corrientes del Gironda",
+   "x": 890,
+   "y": 507,
+   "radio": 50,
+   "ambiente": "puerto",
+   "descripcion": "El estuario se estrecha y la marea corre como un río; aquí se perdieron canoas la primera noche."
+  }
+ ],
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Los juncales de Bassens",
+   "nombre": "El escondite de los juncales",
+   "texto": "Entre estos juncales se escondieron de día las últimas canoas antes de poner sus minas lapa, la noche del 11 al 12 de diciembre de 1942. Solo dos de los diez hombres volvieron a Inglaterra."
+  }
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "circunstancia": "combate_calma_segunda_guerra",
+ "nombre": "combate_calma_segunda_guerra_resistencia_01",
+ "descripcion": "El bosque del maquis: arpa y cuerdas suaves en fa dórico, una espera tranquila entre dos golpes.",
+ "tempo": 58,
+ "tonica": 41,
+ "modo": "DORICO",
+ "compas": 4,
+ "pasos": [
+  [
+   "prog",
+   [
+    [
+     [
+      0,
+      "m"
+     ],
+     [
+      3,
+      "M"
+     ],
+     [
+      2,
+      "M"
+     ],
+     [
+      6,
+      "M"
+     ],
+     [
+      0,
+      "m"
+     ],
+     [
+      4,
+      "m"
+     ],
+     [
+      3,
+      "M"
+     ],
+     [
+      0,
+      "sus2"
+     ]
+    ]
+   ],
+   {
+    "compases_por": 2
+   }
+  ],
+  [
+   "capa_pad",
+   [
+    0,
+    16
+   ],
+   {
+    "lo": 45,
+    "hi": 60,
+    "n": 3,
+    "vel": 0.26,
+    "ataque": 2.2,
+    "rel": 2.0
+   }
+  ],
+  [
+   "capa_bajo",
+   [
+    0,
+    16
+   ],
+   {
+    "lo": 29,
+    "vel": 0.28,
+    "ataque": 2.0,
+    "rel": 2.0
+   }
+  ],
+  [
+   "capa_ostinato",
+   [
+    0,
+    16,
+    "arpa",
+    53
+   ],
+   {
+    "figura": [
+     0,
+     1,
+     2,
+     3,
+     2,
+     1
+    ],
+    "paso": 0.5,
+    "vel": 0.2
+   }
+  ],
+  [
+   "capa_melodia",
+   [
+    4,
+    12,
+    "maderas",
+    60,
+    72
+   ],
+   {
+    "vel": 0.26,
+    "estilo": "lento",
+    "silencio": 0.3
+   }
+  ],
+  [
+   "capa_melodia",
+   [
+    12,
+    16,
+    "chelos",
+    48,
+    60
+   ],
+   {
+    "vel": 0.24,
+    "estilo": "lento"
+   }
+  ]
+ ],
+ "ajustes": {
+  "lp_max": 1800,
+  "sonoridad": -23,
+  "reverb": 0.42
+ }
+}

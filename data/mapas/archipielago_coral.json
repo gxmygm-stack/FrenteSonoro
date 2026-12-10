@@ -1,0 +1,28 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "archipielago_coral",
+ "orden": 5,
+ "nombre": "Archipiélago del Coral",
+ "descripcion": "Islas tropicales separadas por el mar. Solo se llega en barco o en avión: el portaaviones aliado contra la isla fortificada del Eje.",
+ "bioma": "islas",
+ "tamano": 1400,
+ "semilla": 1943,
+ "relieve": 0.5,
+ "num_banderas": 4,
+ "num_pueblos": 1,
+ "vegetacion": 0.5,
+ "aviacion": true,
+ "armada": true,
+ "blindados": true,
+ "equipos": {
+  "A": {
+   "nombre": "Cuerpo de Marines",
+   "nacion": "usmc"
+  },
+  "B": {
+   "nombre": "Japón",
+   "nacion": "japon"
+  }
+ }
+}

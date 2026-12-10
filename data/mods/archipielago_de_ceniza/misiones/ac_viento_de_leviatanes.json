@@ -1,0 +1,83 @@
+{
+ "formato": 1,
+ "id": "ac_viento_de_leviatanes",
+ "nombre": "El viento de los leviatanes",
+ "plantilla": "defensa",
+ "mapa": "ac_altos_de_grisal",
+ "ficha_mapa": {
+  "formato": 1,
+  "generador": 1,
+  "id": "ac_altos_de_grisal",
+  "orden": 303,
+  "nombre": "Los Altos de Grisal",
+  "descripcion": "Las montañas del interior de Isla Grande: un paso estrecho, un puente colgante y el funicular del azufre. Viento, piedra suelta y niebla que sube del mar.",
+  "guerra": "ceniza",
+  "historico": false,
+  "bioma": "campo",
+  "paisaje": "montana",
+  "tamano": 1200,
+  "semilla": 3104,
+  "relieve": 0.85,
+  "num_banderas": 5,
+  "num_pueblos": 1,
+  "vegetacion": 0.3,
+  "aviacion": true,
+  "armada": true,
+  "blindados": true,
+  "nombres_banderas": [
+   "El Refugio de los Pastores",
+   "El Paso del Azufre",
+   "El Puente Colgante",
+   "La Garganta de Grisal",
+   "La Estación del Funicular"
+  ],
+  "orden_banderas": true,
+  "nombres_pueblos": [
+   "Grisal"
+  ],
+  "equipos": {
+   "A": {
+    "nombre": "Liga de las Islas Libres",
+    "nacion": "liga_islas"
+   },
+   "B": {
+    "nombre": "Protectorado de Korvan",
+    "nacion": "korvan"
+   }
+  }
+ },
+ "equipo_jugador": "B",
+ "dificultad": "normal",
+ "bots": {
+  "B": 10,
+  "A": 12
+ },
+ "tickets": {
+  "B": 150,
+  "A": 150
+ },
+ "tiempo_limite": 0,
+ "objetivos": [
+  {
+   "tipo": "defender",
+   "bandera": 4,
+   "segundos": 120
+  },
+  {
+   "tipo": "proteger",
+   "bandera": 4,
+   "segundos": 150,
+   "vida": 900,
+   "clase_objetivo": "deposito",
+   "nombre_objetivo": "Nuestro depósito de munición"
+  },
+  {
+   "tipo": "eliminar",
+   "cantidad": 12
+  }
+ ],
+ "semilla": 3402,
+ "briefing": "Esta vez juegas con el Protectorado de Korvan. La Liga ataca la Estación del Funicular, por donde baja el azufre de los Altos de Grisal. Defiende la estación ciento veinte segundos, protege vuestro depósito de munición ciento cincuenta y abatid a doce enemigos. Si quieres, sube al dirigible Leviatán y bombardea el paso. Dificultad normal.",
+ "hora": "dia",
+ "clima": "niebla"
+}

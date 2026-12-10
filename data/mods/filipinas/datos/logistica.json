@@ -1,0 +1,23 @@
+{
+ "_info": "Obras nuevas del mod Filipinas (1.4.0): se suman a las de serie. Cada mapa dice cuáles se construyen con «tipos_obra».",
+ "obras": {
+  "tipos": {
+   "fil_pozo_tirador": {
+    "nombre": "Pozo de tirador",
+    "coste": 30,
+    "segundos": 5,
+    "radio": 1.2,
+    "alto": 0.7,
+    "sonido": "pala_cavar"
+   },
+   "fil_empalizada_bambu": {
+    "nombre": "Empalizada de bambú",
+    "coste": 45,
+    "segundos": 6,
+    "radio": 1.5,
+    "alto": 1.4,
+    "sonido": "martillo_estacas"
+   }
+  }
+ }
+}

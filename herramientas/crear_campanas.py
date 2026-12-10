@@ -1,0 +1,90 @@
+r"""Crea las campañas con historia (data/campanas) a partir del guion de herramientas/historia/campanas.json.
+
+Uso: .venv\Scripts\python.exe herramientas\crear_campanas.py
+
+El guion tiene los textos (nombre, capítulo, narraciones, briefing, personajes) en español e inglés y, por misión, el mapa,
+la plantilla, la semilla y la dificultad. Los objetivos los genera el generador de misiones con esa semilla, así que
+siempre salen iguales. Las campañas salen en JSON legible; la compilación las protege (.fsd).
+"""
+import json
+import sys
+from pathlib import Path
+
+RAIZ = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(RAIZ))
+
+from juego.mundo import catalogo  # noqa: E402
+from juego.simulacion import generador_misiones as gm  # noqa: E402
+
+GUION = RAIZ / "herramientas" / "historia" / "campanas.json"
+COPIAR = ("nombre", "capitulo", "narracion_inicio", "narracion_fin", "briefing")
+NOMBRES_NACION = {"eeuu": "Estados Unidos", "usmc": "Cuerpo de Marines", "reino_unido": "Reino Unido", "urss": "Unión Soviética", "alemania": "Alemania",
+				  "japon": "Japón", "italia": "Italia", "eeuu_vietnam": "Estados Unidos", "vietnam_sur": "Vietnam del Sur", "vietnam_norte": "Vietnam del Norte",
+				  "viet_cong": "Viet Cong", "francia_indochina": "Unión Francesa", "australia_vietnam": "Australia y Nueva Zelanda"}
+
+
+
+def construir(c: dict) -> dict:
+	salida = {"formato": 1, **{k: v for k, v in c.items() if k != "misiones"}, "misiones": []}
+	for i, m in enumerate(c["misiones"]):
+		f = catalogo.ficha(m["mapa"])
+		if f is None:
+			raise SystemExit(f"{c['id']}: el mapa {m['mapa']} no existe")
+		if m.get("naciones"):
+			# Cambiar el ejército de un bando solo en esta misión (por ejemplo, Vietnam del Sur en vez de Estados Unidos).
+			f = json.loads(json.dumps(f))
+			for eq, n in m["naciones"].items():
+				from juego.simulacion import datos as _datos
+				f["equipos"][eq] = {"nombre": NOMBRES_NACION.get(n) or _datos.nacion(n).get("nombre", n), "nacion": n}
+		f = {k: v for k, v in f.items() if not k.startswith("_")}
+		nombre_es = m["nombre"]["es"] if isinstance(m["nombre"], dict) else m["nombre"]
+		ficha = gm.generar(f, m["plantilla"], m.get("equipo", "A"), m.get("dificultad", "normal"), int(m["semilla"]), int(m.get("bots", 10)), 150,
+						   nombre_es)
+		ficha["id"] = f"{c['id']}_{i + 1}"
+		for clave in ("hora", "clima"):
+			if m.get(clave):
+				ficha[clave] = m[clave]
+		for clave in COPIAR:
+			if m.get(clave):
+				ficha[clave] = m[clave]
+		# Nombres propios de los objetivos (por ejemplo «Las bombas del dique Normandie»), en el orden de los objetivos.
+		for o, n in zip(ficha.get("objetivos", []), m.get("nombres_objetivos") or []):
+			if n:
+				o["nombre_objetivo"] = n
+		errores = gm.validar({**ficha, "nombre": nombre_es, "briefing": ""})
+
+		if errores:
+			raise SystemExit(f"{ficha['id']}: {errores}")
+		salida["misiones"].append(ficha)
+	return salida
+
+
+def main() -> int:
+	args = sys.argv[1:]
+	carpeta_guion, destino = GUION.parent, RAIZ / "data" / "campanas"
+	if "--mod" in args:
+		# Campañas de un mod: guion en <mod>/fuentes/campanas*.json y resultado en <mod>/campanas.
+		i = args.index("--mod")
+		mod = Path(args[i + 1])
+		del args[i:i + 2]
+		from juego.nucleo import mods as _mods
+		_mods.forzar_activo(mod.name)                # aunque el mod esté desactivado, sus mapas cuentan
+		carpeta_guion, destino = mod / "fuentes", mod / "campanas"
+	campanas = []
+	for g in sorted(carpeta_guion.glob("campanas*.json")):        # campanas.json y campanas_<algo>.json
+		campanas += json.loads(g.read_text(encoding="utf-8"))["campanas"]
+	destino.mkdir(parents=True, exist_ok=True)
+	solo = args
+
+	for c in campanas:
+		if solo and c["id"] not in solo:
+			continue
+
+		out = construir(c)
+		(destino / f"{c['id']}.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+		print(f"{c['id']}: {len(out['misiones'])} misiones: " + ", ".join(f"{m['plantilla']}" for m in out["misiones"]))
+	return 0
+
+
+if __name__ == "__main__":
+	sys.exit(main())

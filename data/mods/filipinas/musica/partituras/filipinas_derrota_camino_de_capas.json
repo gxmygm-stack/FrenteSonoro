@@ -1,0 +1,168 @@
+{
+ "circunstancia": "derrota",
+ "nombre": "filipinas_derrota_camino_de_capas",
+ "descripcion": "Camino de Capas: una elegía sobria en re menor, una trompa sola y cuerdas, en memoria de los que caminaron desde Bataán.",
+ "tempo": 52,
+ "tonica": 38,
+ "modo": "EOLIO",
+ "compas": 4,
+ "pasos": [
+  [
+   "prog",
+   [
+    [
+     [
+      0,
+      "d"
+     ],
+     [
+      5,
+      "d"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      4,
+      "M"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      2,
+      "d"
+     ],
+     [
+      [
+       3,
+       "m7"
+      ],
+      [
+       4,
+       "sus4"
+      ]
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ]
+    ]
+   ]
+  ],
+  [
+   "capa_pad",
+   [
+    0,
+    9
+   ],
+   {
+    "lo": 50,
+    "hi": 65,
+    "n": 4,
+    "vel": [
+     0.38,
+     0.28
+    ],
+    "ataque": 1.8,
+    "rel": 2.5
+   }
+  ],
+  [
+   "capa_bajo",
+   [
+    0,
+    9
+   ],
+   {
+    "lo": 26,
+    "vel": 0.38,
+    "ataque": 1.4,
+    "rel": 2.5
+   }
+  ],
+  [
+   "capa_melodia",
+   [
+    0,
+    8,
+    "trompa",
+    55,
+    67
+   ],
+   {
+    "vel": 0.45,
+    "estilo": "lento",
+    "frase": 4
+   }
+  ],
+  [
+   "capa_melodia",
+   [
+    4,
+    8,
+    "chelos",
+    45,
+    57
+   ],
+   {
+    "vel": 0.3,
+    "estilo": "lento",
+    "silencio": 0.2
+   }
+  ],
+  [
+   "redoble",
+   [
+    0,
+    4,
+    0.06,
+    0.25
+   ],
+   {
+    "inst": "caja_lejana"
+   }
+  ],
+  [
+   "nota",
+   [
+    "timbal",
+    0,
+    0.5,
+    38,
+    0.35
+   ]
+  ],
+  [
+   "nota",
+   [
+    "timbal",
+    16,
+    0.5,
+    45,
+    0.3
+   ]
+  ],
+  [
+   "nota",
+   [
+    "timbal",
+    32,
+    0.5,
+    38,
+    0.25
+   ]
+  ]
+ ],
+ "ajustes": {
+  "bucle": false,
+  "sonoridad": -21,
+  "lp_max": 4000
+ }
+}

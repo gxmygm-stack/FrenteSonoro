@@ -1,0 +1,28 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "cabo_tormenta",
+ "orden": 3,
+ "nombre": "Cabo Tormenta",
+ "descripcion": "Desembarco en una costa fortificada. Los Aliados llegan desde el portaaviones en lanchas y aviones; el Eje defiende la playa, el faro y los búnkeres.",
+ "bioma": "costa",
+ "tamano": 1200,
+ "semilla": 644,
+ "relieve": 0.6,
+ "num_banderas": 5,
+ "num_pueblos": 1,
+ "vegetacion": 0.45,
+ "aviacion": true,
+ "armada": true,
+ "blindados": true,
+ "equipos": {
+  "A": {
+   "nombre": "Estados Unidos",
+   "nacion": "eeuu"
+  },
+  "B": {
+   "nombre": "Alemania",
+   "nacion": "alemania"
+  }
+ }
+}

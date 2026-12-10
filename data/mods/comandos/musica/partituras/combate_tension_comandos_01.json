@@ -1,0 +1,308 @@
+{
+ "circunstancia": "combate_tension",
+ "nombre": "combate_tension_comandos_01",
+ "descripcion": "Han saltado las alarmas: la menor, 108 negras, ostinato de cuerdas cortas a contratiempo, metales graves y timbales que empujan.",
+ "tempo": 108,
+ "tonica": 33,
+ "modo": "EOLIO",
+ "compas": 4,
+ "pasos": [
+  [
+   "prog",
+   [
+    [
+     [
+      0,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      5,
+      "d"
+     ],
+     [
+      4,
+      "M"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      5,
+      "d"
+     ],
+     [
+      4,
+      "M"
+     ]
+    ]
+   ]
+  ],
+  [
+   "prog",
+   [
+    [
+     [
+      0,
+      "d"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      5,
+      "d"
+     ],
+     [
+      4,
+      "M"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      6,
+      "d"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      4,
+      "sus4"
+     ]
+    ]
+   ]
+  ],
+  [
+   "prog",
+   [
+    [
+     [
+      5,
+      "d"
+     ],
+     [
+      6,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      5,
+      "d"
+     ],
+     [
+      6,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ]
+    ]
+   ]
+  ],
+  [
+   "prog",
+   [
+    [
+     [
+      3,
+      "d"
+     ],
+     [
+      4,
+      "M"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      5,
+      "d"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      4,
+      "M"
+     ],
+     [
+      4,
+      "sus4"
+     ],
+     [
+      4,
+      "M"
+     ]
+    ]
+   ]
+  ],
+  [
+   "capa_ostinato",
+   [
+    0,
+    32,
+    "cortas"
+   ],
+   {
+    "lo": 45,
+    "figura": [
+     0,
+     0,
+     2,
+     0,
+     1,
+     0,
+     2,
+     1
+    ],
+    "paso": 0.5,
+    "vel": 0.42,
+    "acentos": [
+     1,
+     0.5,
+     0.6,
+     0.5,
+     0.9,
+     0.5,
+     0.6,
+     0.5
+    ],
+    "pan": 0.3
+   }
+  ],
+  [
+   "capa_bajo",
+   [
+    0,
+    32,
+    "contrabajo",
+    33,
+    "pulso8"
+   ],
+   {
+    "vel": 0.45,
+    "ataque": 0.02,
+    "rel": 0.15
+   }
+  ],
+  [
+   "capa_timbal",
+   [
+    0,
+    32,
+    "latido"
+   ],
+   {
+    "vel": [
+     0.35,
+     0.5
+    ],
+    "redoble_final": 8
+   }
+  ],
+  [
+   "capa_golpes",
+   [
+    8,
+    32,
+    "metales_graves"
+   ],
+   {
+    "lo": 40,
+    "hi": 52,
+    "n": 2,
+    "vel": 0.35,
+    "patron": [
+     [
+      0.5,
+      0.4,
+      1.0
+     ],
+     [
+      2.5,
+      0.4,
+      0.8
+     ]
+    ]
+   }
+  ],
+  [
+   "capa_caja",
+   [
+    8,
+    32,
+    "tension"
+   ],
+   {
+    "vel": 0.28,
+    "redoble_cada": 8
+   }
+  ],
+  [
+   "capa_melodia",
+   [
+    16,
+    24,
+    "trompa",
+    52,
+    64
+   ],
+   {
+    "vel": 0.42,
+    "estilo": "heroico"
+   }
+  ],
+  [
+   "capa_bombo",
+   [
+    24,
+    32,
+    [
+     [
+      0,
+      1.0
+     ],
+     [
+      2.5,
+      0.6
+     ]
+    ]
+   ],
+   {
+    "vel": 0.35
+   }
+  ]
+ ],
+ "ajustes": {
+  "hueco": -3.0,
+  "sonoridad": -19,
+  "lp_max": 4800
+ }
+}

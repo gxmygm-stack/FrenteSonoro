@@ -1,0 +1,23 @@
+{
+ "_info": "Una clase nueva de ejemplo. El juego solo muestra en los menús sus siete clases (asalto, reconocimiento, médico, ingeniero, antitanque, apoyo y comando), así que «esquiador» está lista pero no se puede elegir hasta que el juego la incluya en su lista.",
+ "esquiador": {
+  "nombre": "Esquiador",
+  "descripcion": "Patrulla finlandesa en esquís: subfusil, pistola y granadas. Se mueve un 25 % más deprisa que la infantería a pie.",
+  "armas": [
+   "subfusil",
+   "pistola",
+   "granada",
+   "cuchillo"
+  ],
+  "granadas": 2,
+  "vida": 100,
+  "velocidad": 1.25,
+  "principales": [
+   "subfusil",
+   "fusil"
+  ],
+  "naciones": [
+   "finlandia"
+  ]
+ }
+}

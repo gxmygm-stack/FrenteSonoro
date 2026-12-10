@@ -1,0 +1,838 @@
+{
+ "_info": "Vehículos nuevos del mod: aviones de transporte y planeadores con asientos de paracaidista (punto_aparicion), carros aerotransportables y piezas.",
+ "c47_skytrain": {
+  "nombre": "Douglas C-47 Skytrain",
+  "descripcion": "El avión de transporte de los paracaidistas estadounidenses: dos motores, una puerta abierta en el costado izquierdo y los hombres enganchados al cable. Cuando se enciende la luz verde, se salta: un pasajero que usa la puerta en el aire cae en paracaídas.",
+  "base": "bombardero",
+  "modelo": "bombardero",
+  "nacion": "paracaidistas_eeuu",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 420,
+  "blindaje": 0,
+  "velocidad_max": 72,
+  "velocidad_min": 34,
+  "despegue": 40,
+  "aceleracion": 7,
+  "giro": 30,
+  "radio": 10,
+  "alto": 4,
+  "reaparicion": 90,
+  "motor": "motor_c47",
+  "techo": 900,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "copiloto",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "jefe de salto",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "paracaidista 1",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "paracaidista 2",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "paracaidista 3",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "paracaidista 4",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "paracaidista 5",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "paracaidista 6",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "paracaidista 7",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "paracaidista 8",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "paracaidista 9",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "paracaidista 10",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "paracaidista 11",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "paracaidista 12",
+    "armas": [],
+    "protegido": true
+   }
+  ],
+  "sirena": "puerta_viento",
+  "punto_aparicion": true
+ },
+ "c47_dakota": {
+  "nombre": "Douglas Dakota",
+  "descripcion": "El C-47 con los colores de la RAF: llevó a la 6.ª División Aerotransportada a Normandía y al otro lado del Rin, y también remolcaba planeadores. Un pasajero que usa la puerta en el aire salta en paracaídas.",
+  "base": "bombardero",
+  "modelo": "bombardero",
+  "nacion": "paracaidistas_britanicos",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 420,
+  "blindaje": 0,
+  "velocidad_max": 72,
+  "velocidad_min": 34,
+  "despegue": 40,
+  "aceleracion": 7,
+  "giro": 30,
+  "radio": 10,
+  "alto": 4,
+  "reaparicion": 90,
+  "motor": "motor_c47",
+  "techo": 900,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "copiloto",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "jefe de salto",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "paracaidista 1",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "paracaidista 2",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "paracaidista 3",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "paracaidista 4",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "paracaidista 5",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "paracaidista 6",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "paracaidista 7",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "paracaidista 8",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "paracaidista 9",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "paracaidista 10",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "paracaidista 11",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "paracaidista 12",
+    "armas": [],
+    "protegido": true
+   }
+  ],
+  "sirena": "puerta_viento",
+  "punto_aparicion": true
+ },
+ "ju52": {
+  "nombre": "Junkers Ju 52/3m",
+  "descripcion": "La «tía Ju»: trimotor de chapa ondulada, lento y robusto. Lanzaba a los paracaidistas a muy poca altura y aterrizaba en cualquier pista, incluso bajo el fuego, como en Maleme. Un pasajero que usa la puerta en el aire salta en paracaídas.",
+  "base": "bombardero",
+  "modelo": "bombardero",
+  "nacion": "paracaidistas_alemanes",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 460,
+  "blindaje": 0,
+  "velocidad_max": 64,
+  "velocidad_min": 30,
+  "despegue": 36,
+  "aceleracion": 6,
+  "giro": 28,
+  "radio": 10,
+  "alto": 4.5,
+  "reaparicion": 90,
+  "motor": "motor_ju52",
+  "techo": 900,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "artillero dorsal",
+    "armas": [
+     "mg15_dorsal"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "paracaidista 1",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "paracaidista 2",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "paracaidista 3",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "paracaidista 4",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "paracaidista 5",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "paracaidista 6",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "paracaidista 7",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "paracaidista 8",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "paracaidista 9",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "paracaidista 10",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "paracaidista 11",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "paracaidista 12",
+    "armas": [],
+    "protegido": true
+   }
+  ],
+  "sirena": "puerta_viento",
+  "punto_aparicion": true
+ },
+ "horsa": {
+  "nombre": "Planeador Airspeed Horsa",
+  "descripcion": "Planeador británico de madera contrachapada, remolcado hasta la costa y soltado en silencio: aterriza donde puede con una treintena de hombres o un jeep. En el juego vuela como un avión muy lento y sin ruido de motor; si se baja en el aire, se salta en paracaídas.",
+  "base": "bombardero",
+  "modelo": "bombardero",
+  "nacion": "paracaidistas_britanicos",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 300,
+  "blindaje": 0,
+  "velocidad_max": 48,
+  "velocidad_min": 25,
+  "despegue": 29,
+  "aceleracion": 4,
+  "giro": 27,
+  "radio": 9,
+  "alto": 3.5,
+  "reaparicion": 75,
+  "motor": "planeador_viento",
+  "techo": 500,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "copiloto",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 1",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 2",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 3",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 4",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 5",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 6",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 7",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 8",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 9",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 10",
+    "armas": [],
+    "protegido": true
+   }
+  ],
+  "sirena": "planeador_picado",
+  "punto_aparicion": true
+ },
+ "dfs230": {
+  "nombre": "Planeador DFS 230",
+  "descripcion": "El planeador de asalto alemán: largo y estrecho, con un piloto y nueve hombres sentados a horcajadas en un banco. En Eben-Emael aterrizaron sobre el mismo techo del fuerte.",
+  "base": "bombardero",
+  "modelo": "bombardero",
+  "nacion": "paracaidistas_alemanes",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 220,
+  "blindaje": 0,
+  "velocidad_max": 46,
+  "velocidad_min": 25,
+  "despegue": 29,
+  "aceleracion": 4,
+  "giro": 27,
+  "radio": 7,
+  "alto": 2.8,
+  "reaparicion": 75,
+  "motor": "planeador_viento",
+  "techo": 500,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 1",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 2",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 3",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 4",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 5",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 6",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 7",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 8",
+    "armas": [],
+    "protegido": true
+   }
+  ],
+  "sirena": "planeador_picado",
+  "punto_aparicion": true
+ },
+ "waco_cg4a": {
+  "nombre": "Planeador Waco CG-4A",
+  "descripcion": "El planeador estadounidense de tubo de acero y lona: trece hombres o un jeep, con el morro que se levanta para descargar.",
+  "base": "bombardero",
+  "modelo": "bombardero",
+  "nacion": "paracaidistas_eeuu",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 260,
+  "blindaje": 0,
+  "velocidad_max": 46,
+  "velocidad_min": 25,
+  "despegue": 29,
+  "aceleracion": 4,
+  "giro": 27,
+  "radio": 8,
+  "alto": 3.2,
+  "reaparicion": 75,
+  "motor": "planeador_viento",
+  "techo": 500,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "copiloto",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 1",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 2",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 3",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 4",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 5",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 6",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 7",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 8",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 9",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 10",
+    "armas": [],
+    "protegido": true
+   }
+  ],
+  "sirena": "planeador_picado",
+  "punto_aparicion": true
+ },
+ "kettenkrad": {
+  "nombre": "Kettenkrad",
+  "descripcion": "La moto oruga de los paracaidistas alemanes: medio motocicleta, medio tractor. Cabía en un Ju 52 y arrastraba cañones y remolques de munición.",
+  "base": "jeep",
+  "modelo": "jeep",
+  "nacion": "paracaidistas_alemanes",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 220,
+  "blindaje": 0,
+  "velocidad_max": 17,
+  "marcha_atras": 8,
+  "aceleracion": 6,
+  "giro": 60,
+  "radio": 1.8,
+  "alto": 1.3,
+  "reaparicion": 30,
+  "motor": "motor_kubelwagen",
+  "pendiente_max": 30,
+  "asientos": [
+   {
+    "nombre": "conductor",
+    "armas": []
+   },
+   {
+    "nombre": "pasajero 1",
+    "armas": [],
+    "propias": true
+   },
+   {
+    "nombre": "pasajero 2",
+    "armas": [],
+    "propias": true
+   }
+  ]
+ },
+ "lg40": {
+  "nombre": "Cañón sin retroceso LG 40",
+  "descripcion": "Cañón ligero de 75 milímetros que se lanzaba en paracaídas: al disparar escupe el gas hacia atrás y no retrocede.",
+  "base": "artilleria",
+  "modelo": "artilleria",
+  "nacion": "paracaidistas_alemanes",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 300,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.8,
+  "alto": 2.0,
+  "reaparicion": 45,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "artillero",
+    "armas": [
+     "obus_artilleria"
+    ],
+    "torreta": true,
+    "indirecto": true
+   }
+  ]
+ },
+ "nido_mg34": {
+  "nombre": "Nido de MG 34",
+  "descripcion": "Una MG 34 sobre trípode tras un parapeto de piedras.",
+  "base": "ametralladora_fija",
+  "modelo": "ametralladora_fija",
+  "nacion": "paracaidistas_alemanes",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 250,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.2,
+  "alto": 1.4,
+  "reaparicion": 40,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "mg34_apoyo"
+    ],
+    "torreta": true
+   }
+  ]
+ },
+ "tetrarch": {
+  "nombre": "Carro ligero Tetrarch",
+  "descripcion": "Carro ligero británico que llegaba a Normandía dentro del planeador gigante Hamilcar: poco blindaje y un cañón de 2 libras.",
+  "base": "tanque",
+  "modelo": "tanque",
+  "nacion": "paracaidistas_britanicos",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 480,
+  "blindaje": 1,
+  "velocidad_max": 18,
+  "marcha_atras": 5,
+  "aceleracion": 2.5,
+  "giro": 44,
+  "radio": 3.5,
+  "alto": 2.7,
+  "reaparicion": 60,
+  "motor": "motor_tanque",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_2_libras",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ]
+ },
+ "m22_locust": {
+  "nombre": "Carro ligero M22 Locust",
+  "descripcion": "Carro ligero aerotransportable de fabricación estadounidense que la 6.ª División Aerotransportada británica llevó al otro lado del Rin en planeadores Hamilcar.",
+  "base": "tanque",
+  "modelo": "tanque",
+  "nacion": "paracaidistas_britanicos",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 460,
+  "blindaje": 1,
+  "velocidad_max": 18,
+  "marcha_atras": 5,
+  "aceleracion": 2.5,
+  "giro": 44,
+  "radio": 3.5,
+  "alto": 2.7,
+  "reaparicion": 60,
+  "motor": "motor_tanque",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_37",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ]
+ },
+ "obus_75_pack": {
+  "nombre": "Obús de montaña M1A1 de 75 milímetros",
+  "descripcion": "El obús que se desmonta en nueve cargas para lanzarlo en paracaídas: la artillería de las divisiones aerotransportadas aliadas.",
+  "base": "artilleria",
+  "modelo": "artilleria",
+  "nacion": "paracaidistas_eeuu",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 320,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.8,
+  "alto": 2.0,
+  "reaparicion": 45,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "artillero",
+    "armas": [
+     "obus_artilleria"
+    ],
+    "torreta": true,
+    "indirecto": true
+   }
+  ]
+ },
+ "bote_plegable": {
+  "nombre": "Bote de asalto plegable",
+  "descripcion": "Bote de lona y contrachapado de los zapadores. El 20 de septiembre de 1944 los paracaidistas de la 82.ª cruzaron el Waal en veintiséis de ellos, remando con las culatas bajo el fuego.",
+  "base": "lancha",
+  "modelo": "lancha",
+  "nacion": "paracaidistas_eeuu",
+  "categoria": "agua",
+  "locomocion": "agua",
+  "vida": 100,
+  "blindaje": 0,
+  "velocidad_max": 4,
+  "marcha_atras": 4,
+  "aceleracion": 1.5,
+  "giro": 26,
+  "radio": 2.6,
+  "alto": 1.0,
+  "reaparicion": 40,
+  "motor": "remos_bote",
+  "calado": 0.3,
+  "varar": true,
+  "punto_aparicion": true,
+  "asientos": [
+   {
+    "nombre": "timonel",
+    "armas": []
+   },
+   {
+    "nombre": "pasajero 1",
+    "armas": [],
+    "propias": true
+   },
+   {
+    "nombre": "pasajero 2",
+    "armas": [],
+    "propias": true
+   },
+   {
+    "nombre": "pasajero 3",
+    "armas": [],
+    "propias": true
+   },
+   {
+    "nombre": "pasajero 4",
+    "armas": [],
+    "propias": true
+   },
+   {
+    "nombre": "pasajero 5",
+    "armas": [],
+    "propias": true
+   },
+   {
+    "nombre": "pasajero 6",
+    "armas": [],
+    "propias": true
+   }
+  ]
+ },
+ "canon_75_casamata": {
+  "nombre": "Casamata de 75 milímetros",
+  "descripcion": "Los cañones del fuerte de Eben-Emael, que apuntaban a los puentes del canal Alberto.",
+  "base": "artilleria",
+  "modelo": "artilleria",
+  "nacion": "belgica_1940",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 650,
+  "blindaje": 2,
+  "velocidad_max": 0,
+  "radio": 1.8,
+  "alto": 2.0,
+  "reaparicion": 45,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "artillero",
+    "armas": [
+     "obus_artilleria"
+    ],
+    "torreta": true,
+    "indirecto": true
+   }
+  ]
+ },
+ "casamata_maxim_be": {
+  "nombre": "Casamata con ametralladora Maxim",
+  "descripcion": "Una tronera de hormigón con una Maxim refrigerada por agua.",
+  "base": "ametralladora_fija",
+  "modelo": "ametralladora_fija",
+  "nacion": "belgica_1940",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 420,
+  "blindaje": 2,
+  "velocidad_max": 0,
+  "radio": 1.2,
+  "alto": 1.4,
+  "reaparicion": 40,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "maxim_mle08_be"
+    ],
+    "torreta": true
+   }
+  ]
+ }
+}

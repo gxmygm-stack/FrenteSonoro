@@ -1,0 +1,100 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "filipinas_cabanatuan",
+ "orden": 313,
+ "nombre": "El campo de Cabanatuan",
+ "descripcion": "30 de enero de 1945. Rangers, exploradores Alamo y guerrilleros filipinos se arrastran de noche entre los arrozales hacia el campo de prisioneros de Pangatian, mientras la guerrilla corta el puente del río Cabu.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "tropical",
+ "tamano": 1200,
+ "semilla": 19450,
+ "relieve": 0.2,
+ "num_banderas": 6,
+ "num_pueblos": 3,
+ "vegetacion": 0.5,
+ "aviacion": false,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Platero",
+  "Balincarin",
+  "Río Pampanga",
+  "Campo de Pangatian",
+  "Puente del Cabu",
+  "Cabu"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Rangers y guerrilla filipina",
+   "nacion": "eeuu",
+   "vehiculos": {
+    "blindado": "carreta_carabao",
+    "tanque": "carreta_carabao"
+   }
+  },
+  "B": {
+   "nombre": "Japón",
+   "nacion": "japon"
+  }
+ },
+ "nombres_pueblos": [
+  "Platero",
+  "Balincarin",
+  "Cabu"
+ ],
+ "aniversario": "1945-01-30",
+ "tipos_obra": [
+  "fil_pozo_tirador",
+  "alambrada",
+  "fil_empalizada_bambu",
+  "nido",
+  "sacos"
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "despejado",
+  "estados": {
+   "despejado": 4,
+   "niebla": 1,
+   "lluvia": 1
+  }
+ },
+ "zonas": [
+  {
+   "nombre": "Platero",
+   "descripcion": "El barrio donde los rangers se reunieron con los guerrilleros y los campesinos les dieron de comer antes del asalto."
+  },
+  {
+   "nombre": "Río Pampanga",
+   "descripcion": "Un río ancho y poco profundo que los rangers vadearon de noche, con el agua por las rodillas."
+  },
+  {
+   "nombre": "Campo de Pangatian",
+   "descripcion": "El campo de prisioneros: barracones de bambú y nipa, alambradas y torres de guardia. Dentro esperan más de quinientos prisioneros."
+  },
+  {
+   "nombre": "Puente del Cabu",
+   "descripcion": "Los guerrilleros de Juan Pajota defendieron este puente para que los refuerzos japoneses no llegaran al campo."
+  },
+  {
+   "nombre": "Los arrozales de la aproximación",
+   "x": 490,
+   "y": 585,
+   "radio": 45,
+   "ambiente": "campo",
+   "descripcion": "Arrozales abiertos, sin un árbol. Los rangers los cruzaron arrastrándose más de un kilómetro, a plena vista de las torres."
+  }
+ ],
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Campo de Pangatian",
+   "nombre": "El avión que distrajo a los guardias",
+   "texto": "Mientras los rangers se arrastraban por los arrozales, un caza nocturno P-61 sobrevoló el campo haciendo ruido para que los guardias miraran al cielo."
+  }
+ ]
+}

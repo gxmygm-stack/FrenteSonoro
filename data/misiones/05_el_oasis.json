@@ -1,0 +1,64 @@
+{
+ "formato": 1,
+ "id": "05_el_oasis",
+ "nombre": "El oasis",
+ "plantilla": "infiltracion",
+ "mapa": "arenas_de_kasbah",
+ "ficha_mapa": {
+  "formato": 1,
+  "generador": 1,
+  "id": "arenas_de_kasbah",
+  "orden": 2,
+  "nombre": "Arenas de Kasbah",
+  "descripcion": "Desierto abierto de dunas y pedregales, con un oasis y unas ruinas. Terreno de tanques y de cazas.",
+  "bioma": "desierto",
+  "tamano": 1300,
+  "semilla": 4317,
+  "relieve": 0.4,
+  "num_banderas": 5,
+  "num_pueblos": 1,
+  "vegetacion": 0.35,
+  "aviacion": true,
+  "armada": false,
+  "blindados": true,
+  "equipos": {
+   "A": {
+    "nombre": "Aliados"
+   },
+   "B": {
+    "nombre": "Eje"
+   }
+  }
+ },
+ "equipo_jugador": "B",
+ "dificultad": "normal",
+ "bots": {
+  "B": 9,
+  "A": 10
+ },
+ "tickets": {
+  "B": 150,
+  "A": 150
+ },
+ "tiempo_limite": 0,
+ "objetivos": [
+  {
+   "tipo": "llegar",
+   "zona": "San Telmo",
+   "radio": 30
+  },
+  {
+   "tipo": "destruir",
+   "bandera": 0,
+   "vida": 400,
+   "clase_objetivo": "radar",
+   "nombre_objetivo": "La estación de radar"
+  },
+  {
+   "tipo": "sobrevivir",
+   "segundos": 90
+  }
+ ],
+ "semilla": 505,
+ "briefing": "El oasis. Mapa: Arenas de Kasbah. Combates con los Eje. Tus objetivos, en orden: 1. Llega a San Telmo. 2. Destruye La estación de radar. 3. Aguanta 90 segundos. Dificultad normal. Tu equipo tiene 150 tickets."
+}

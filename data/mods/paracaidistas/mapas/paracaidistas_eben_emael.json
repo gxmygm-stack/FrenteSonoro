@@ -1,0 +1,91 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "paracaidistas_eben_emael",
+ "orden": 302,
+ "nombre": "Eben-Emael",
+ "descripcion": "10 de mayo de 1940, antes del amanecer. Once planeadores DFS 230 se posan sobre el techo del fuerte belga más moderno de Europa, con cargas huecas para sus cúpulas y casamatas.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "",
+ "tamano": 800,
+ "semilla": 10540,
+ "relieve": 0.45,
+ "num_banderas": 7,
+ "num_pueblos": 2,
+ "vegetacion": 0.25,
+ "aviacion": true,
+ "armada": false,
+ "blindados": false,
+ "nombres_banderas": [
+  "Canal Alberto",
+  "Mi-Nord",
+  "Maastricht 1",
+  "Maastricht 2",
+  "Cúpula 24",
+  "Visé 1",
+  "Bloque de entrada"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Paracaidistas alemanes",
+   "nacion": "paracaidistas_alemanes",
+   "vehiculos": {
+    "caza": "dfs230"
+   }
+  },
+  "B": {
+   "nombre": "Bélgica",
+   "nacion": "belgica_1940"
+  }
+ },
+ "nombres_pueblos": [
+  "Eben-Emael",
+  "Kanne"
+ ],
+ "aniversario": "1940-05-10",
+ "clima": {
+  "dinamico": true,
+  "inicial": "despejado",
+  "estados": {
+   "despejado": 3,
+   "niebla": 2
+  }
+ },
+ "zonas": [
+  {
+   "nombre": "Canal Alberto",
+   "descripcion": "El canal de paredes verticales que protege el fuerte por el norte: el foso más ancho de Europa."
+  },
+  {
+   "nombre": "Maastricht 2",
+   "descripcion": "Una casamata con tres cañones que apuntan al canal. Los zapadores la callaron con una carga hueca en los primeros minutos."
+  },
+  {
+   "nombre": "Cúpula 24",
+   "descripcion": "Una cúpula giratoria de acero con dos cañones de 75. Se oye el zumbido del motor que la hace girar."
+  },
+  {
+   "nombre": "Bloque de entrada",
+   "descripcion": "La entrada al fuerte y a sus galerías subterráneas, donde la guarnición belga se encerró a esperar."
+  },
+  {
+   "nombre": "El techo del fuerte",
+   "x": 470,
+   "y": 380,
+   "radio": 45,
+   "ambiente": "campo",
+   "descripcion": "Una meseta de hierba sobre el hormigón, sin árboles. Aquí aterrizaron los planeadores, entre las cúpulas y las casamatas."
+  }
+ ],
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Mi-Nord",
+   "nombre": "La falsa cúpula",
+   "texto": "Sobre el fuerte había cúpulas falsas de chapa para engañar a los aviones. Los zapadores alemanes también las volaron."
+  }
+ ]
+}

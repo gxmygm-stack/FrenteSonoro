@@ -1,0 +1,69 @@
+{
+ "_info": "Doctrinas de los tres ejércitos del mod (se añaden a las de serie). Los números que también están en el nivel de dificultad se suman a él. guarnicion_alemana es una doctrina de guardias de puesto: oyen y ven más (oido, vista, campo_vision_grados), recuerdan más tiempo lo que han oído (memoria_s), detectan antes (tiempo_deteccion_s), son prudentes y poco agresivos, no flanquean ni salen a cazar de noche y defienden en profundidad con sus ametralladoras.",
+ "doctrina": {
+  "guarnicion_alemana": {
+   "agresividad": -0.2,
+   "prudencia": 0.25,
+   "flanqueo": -0.15,
+   "granadas": 0.05,
+   "moral_base": -0.05,
+   "umbral_retirada": 0.05,
+   "oido": 0.15,
+   "vista": 0.05,
+   "campo_vision_grados": 20,
+   "memoria_s": 8,
+   "tiempo_deteccion_s": -0.15,
+   "eje_ametralladora": 1.0,
+   "fuego_y_movimiento": 0.3,
+   "disciplina_fuego": 0.9,
+   "fuego_sorpresa": false,
+   "distancia_preferida_m": [
+    40,
+    200
+   ],
+   "llamar_artilleria": 0.2,
+   "ataque_nocturno": 0.05,
+   "infiltracion": 0.0,
+   "emboscada": 0.1,
+   "contraataque": 0.3,
+   "defensa_profundidad": 0.9
+  },
+  "comandos_britanicos": {
+   "agresividad": 0.1,
+   "prudencia": 0.05,
+   "flanqueo": 0.25,
+   "granadas": 0.1,
+   "moral_base": 0.1,
+   "umbral_retirada": -0.05,
+   "fuego_y_movimiento": 0.9,
+   "disciplina_fuego": 0.9,
+   "ataque_nocturno": 0.9,
+   "infiltracion": 0.8,
+   "emboscada": 0.6,
+   "golpe_y_retirada_s": 90,
+   "distancia_preferida_m": [
+    15,
+    120
+   ],
+   "llamar_artilleria": 0.1
+  },
+  "resistencia_noruega": {
+   "agresividad": -0.1,
+   "prudencia": 0.2,
+   "flanqueo": 0.3,
+   "moral_base": 0.1,
+   "umbral_retirada": 0.1,
+   "disciplina_fuego": 1.0,
+   "ataque_nocturno": 0.8,
+   "infiltracion": 0.9,
+   "emboscada": 0.7,
+   "golpe_y_retirada_s": 120,
+   "distancia_preferida_m": [
+    30,
+    200
+   ],
+   "llamar_artilleria": 0.0,
+   "recuperar_caidos": true
+  }
+ }
+}

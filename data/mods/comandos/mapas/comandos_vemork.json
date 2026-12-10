@@ -1,0 +1,91 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "comandos_vemork",
+ "orden": 300,
+ "nombre": "Vemork, Telemark",
+ "descripcion": "Febrero de 1943. Nieve helada, un barranco de cien metros y la fábrica de agua pesada colgada sobre el abismo: operación Gunnerside.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "nieve",
+ "tamano": 1200,
+ "semilla": 194302,
+ "relieve": 0.95,
+ "num_banderas": 7,
+ "num_pueblos": 2,
+ "vegetacion": 0.55,
+ "aviacion": false,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Fjøsbudalen",
+  "Vestfjorddalen",
+  "El barranco del Måna",
+  "La vía del ferrocarril",
+  "La verja de la fábrica",
+  "La central de Vemork",
+  "Las celdas de agua pesada"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Kompani Linge",
+   "nacion": "resistencia_noruega"
+  },
+  "B": {
+   "nombre": "Guarnición alemana",
+   "nacion": "guarnicion_alemana"
+  }
+ },
+ "nombres_pueblos": [
+  "Rjukan",
+  "Vemork"
+ ],
+ "nombre_volcan": "Gaustatoppen",
+ "aniversario": "1943-02-27",
+ "clima": {
+  "dinamico": true,
+  "inicial": "nieve",
+  "estados": {
+   "nieve": 3,
+   "nevada_cerrada": 2,
+   "despejado": 2,
+   "viento": 1
+  }
+ },
+ "zonas": [
+  {
+   "nombre": "Fjøsbudalen",
+   "descripcion": "Una cabaña perdida en la meseta de Hardanger, donde los grupos Gunnerside y Swallow se juntaron."
+  },
+  {
+   "nombre": "El barranco del Måna",
+   "descripcion": "Un barranco de cien metros con el río helado al fondo. El puente está vigilado: hay que bajar y volver a subir."
+  },
+  {
+   "nombre": "La vía del ferrocarril",
+   "descripcion": "La vía de servicio de la fábrica, sin vigilar porque nadie cree que se pueda subir el barranco."
+  },
+  {
+   "nombre": "La central de Vemork",
+   "descripcion": "La central hidroeléctrica colgada sobre el abismo, con el zumbido constante de sus turbinas."
+  },
+  {
+   "nombre": "La subida helada",
+   "x": 339,
+   "y": 559,
+   "radio": 35,
+   "ambiente": "montana",
+   "descripcion": "La pared del barranco por donde treparon los saboteadores, agarrados a matas y rocas heladas, para no pasar por el puente."
+  }
+ ],
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Las celdas de agua pesada",
+   "nombre": "El túnel de cables",
+   "texto": "Por este estrecho túnel de cables entraron los saboteadores en la planta de agua pesada la noche del 27 al 28 de febrero de 1943. Sin disparar un tiro, volaron las celdas de electrólisis."
+  }
+ ]
+}

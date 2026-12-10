@@ -1,0 +1,54 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "v_dien_bien_phu",
+ "orden": 142,
+ "nombre": "Dien Bien Phu",
+ "descripcion": "Marzo a mayo de 1954. El Viet Minh sube artillería a las montañas y cerca la guarnición francesa del valle.",
+ "guerra": "vietnam",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "montana",
+ "tamano": 1400,
+ "semilla": 14558,
+ "relieve": 0.7,
+ "num_banderas": 7,
+ "num_pueblos": 2,
+ "vegetacion": 0.6,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Las montañas del Viet Minh",
+  "Béatrice",
+  "Gabrielle",
+  "Eliane",
+  "Dominique",
+  "La pista de aterrizaje",
+  "El cuartel de De Castries"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Vietnam del Norte",
+   "nacion": "vietnam_norte"
+  },
+  "B": {
+   "nombre": "Unión Francesa",
+   "nacion": "francia_indochina"
+  }
+ },
+ "nombres_pueblos": [
+  "Muong Thanh"
+ ],
+ "helicopteros": false,
+ "aniversario": "1954-03-13",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Béatrice",
+   "nombre": "El reducto Béatrice",
+   "texto": "Primer punto fuerte francés en caer, la primera noche del ataque."
+  }
+ ]
+}

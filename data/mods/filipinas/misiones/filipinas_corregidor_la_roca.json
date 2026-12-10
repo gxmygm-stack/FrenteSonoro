@@ -1,0 +1,86 @@
+{
+ "formato": 1,
+ "id": "filipinas_corregidor_la_roca",
+ "nombre": "Corregidor 1945: la vuelta a la Roca",
+ "plantilla": "asalto",
+ "mapa": "filipinas_corregidor",
+ "ficha_mapa": {
+  "formato": 1,
+  "generador": 1,
+  "id": "filipinas_corregidor",
+  "orden": 311,
+  "nombre": "Corregidor y el túnel Malinta",
+  "descripcion": "Mayo de 1942. La isla fortaleza a la entrada de la bahía de Manila, devastada por semanas de bombardeo. La noche del 5 de mayo, las lanchas japonesas cruzan el estrecho hacia la punta Caballería.",
+  "guerra": "segunda_guerra",
+  "historico": true,
+  "bioma": "puerto",
+  "paisaje": "ruinas",
+  "tamano": 1100,
+  "semilla": 19425,
+  "relieve": 0.7,
+  "num_banderas": 7,
+  "num_pueblos": 2,
+  "vegetacion": 0.45,
+  "aviacion": true,
+  "armada": true,
+  "blindados": true,
+  "nombres_banderas": [
+   "Punta Caballería",
+   "Punta Norte",
+   "Batería Denver",
+   "Colina del Depósito de Agua",
+   "Colina Malinta",
+   "Túnel Malinta",
+   "Topside"
+  ],
+  "orden_banderas": true,
+  "equipos": {
+   "A": {
+    "nombre": "Estados Unidos (503.º Paracaidista)",
+    "nacion": "eeuu"
+   },
+   "B": {
+    "nombre": "Japón",
+    "nacion": "japon"
+   }
+  },
+  "nombres_pueblos": [
+   "Bottomside",
+   "Middleside"
+  ]
+ },
+ "equipo_jugador": "A",
+ "dificultad": "dificil",
+ "bots": {
+  "A": 14,
+  "B": 20
+ },
+ "tickets": {
+  "A": 112,
+  "B": 150
+ },
+ "tiempo_limite": 0,
+ "objetivos": [
+  {
+   "tipo": "capturar",
+   "bandera": 1
+  },
+  {
+   "tipo": "capturar",
+   "bandera": 2
+  },
+  {
+   "tipo": "capturar",
+   "bandera": 3
+  },
+  {
+   "tipo": "defender",
+   "bandera": 3,
+   "segundos": 90
+  }
+ ],
+ "semilla": 2045,
+ "briefing": "16 de febrero de 1945. Casi tres años después de la rendición, el 503.º Regimiento Paracaidista salta sobre la meseta de Topside, en Corregidor, con un viento que arrastra a muchos contra los acantilados, mientras la infantería desembarca en Bottomside. Toma la isla posición a posición y aguanta. Corregidor 1945: la vuelta a la Roca. Mapa: Corregidor y el túnel Malinta. Combates con los Estados Unidos (503.º Paracaidista). Tus objetivos, en orden: 1. Captura la bandera de Punta Norte. 2. Captura la bandera de Batería Denver. 3. Captura la bandera de Colina del Depósito de Agua. 4. Defiende Colina del Depósito de Agua durante 90 segundos. Dificultad dificil. Tu equipo tiene 112 tickets.",
+ "hora": "dia",
+ "clima": "viento"
+}

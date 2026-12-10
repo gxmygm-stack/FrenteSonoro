@@ -1,0 +1,64 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_seelow",
+ "orden": 113,
+ "nombre": "Colinas de Seelow",
+ "descripcion": "Abril de 1945. La última línea antes de Berlín: reflectores, barro del Oder y miles de cañones.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "",
+ "tamano": 1400,
+ "semilla": 5869,
+ "relieve": 0.6,
+ "num_banderas": 5,
+ "num_pueblos": 2,
+ "vegetacion": 0.4,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Orilla del Oder",
+  "Los diques del Oderbruch",
+  "La estación de Seelow",
+  "Seelow",
+  "Diedersdorf"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Unión Soviética",
+   "nacion": "urss",
+   "vehiculos": {
+    "tanque_pesado": "is2",
+    "lanzacohetes_movil": "katiusha"
+   }
+  },
+  "B": {
+   "nombre": "Alemania",
+   "nacion": "alemania"
+  }
+ },
+ "nombres_pueblos": [
+  "Seelow",
+  "Diedersdorf"
+ ],
+ "aniversario": "1945-04-16",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Los diques del Oderbruch",
+   "nombre": "Los diques inundados",
+   "texto": "Los reflectores soviéticos del ataque nocturno deslumbraron a los suyos en la niebla y el humo."
+  }
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "niebla",
+  "estados": {
+   "niebla": 3,
+   "despejado": 2
+  }
+ }
+}

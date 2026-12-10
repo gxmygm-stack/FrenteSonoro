@@ -1,0 +1,49 @@
+{
+ "id": "hacia_berlin",
+ "orden": 5,
+ "nombre": "Hacia Berlín",
+ "guerra": "segunda_guerra",
+ "descripcion": "1944 y 1945: la operación Bagration, las colinas de Seelow y el asalto final a Berlín.",
+ "narracion": "Junio de 1944. Tres años después de la invasión, el Ejército Rojo lanza la ofensiva que lo llevará hasta Berlín.",
+ "tickets": 150,
+ "batallones": 3,
+ "fases": [
+  {
+   "mapa": "h_bagration",
+   "nombre": "Operación Bagration",
+   "narracion": "Los soviéticos cruzan los pantanos que los alemanes creían intransitables.",
+   "hora": "dia",
+   "clima": "despejado"
+  },
+  {
+   "mapa": "h_seelow",
+   "nombre": "Las colinas de Seelow",
+   "narracion": "Abril de 1945. La última línea antes de Berlín, al otro lado del Oder.",
+   "hora": "noche",
+   "clima": "niebla"
+  },
+  {
+   "mapa": "h_berlin",
+   "nombre": "Berlín",
+   "narracion": "Calle a calle, hasta el Reichstag.",
+   "hora": "dia",
+   "clima": "despejado"
+  }
+ ],
+ "refuerzos": {
+  "A": {
+   "tipo": "artilleria_pesada",
+   "nombre": "Una batería de Katiushas"
+  },
+  "B": {
+   "tipo": "tren_blindado",
+   "nombre": "Un tren blindado antiaéreo"
+  }
+ },
+ "final_A": "La bandera roja ondea sobre el Reichstag. La guerra en Europa ha terminado.",
+ "final_B": "Berlín resiste un día más.",
+ "bandos": {
+  "A": "Aliados",
+  "B": "Eje"
+ }
+}

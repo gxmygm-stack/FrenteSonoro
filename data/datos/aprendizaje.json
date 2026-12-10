@@ -1,0 +1,51 @@
+{
+ "_info": "Aprender jugando. «pistas»: lo que se dice cuando la persona lleva un rato sin avanzar (Opciones, Avisos, «Dar una pista si llevas un rato sin avanzar»); los huecos {donde}, {paso} y {distancia} los rellena el juego. «ayudas_retiradas»: ayudas que se quitan solas, con aviso, cuando la persona mejora (Opciones, Juego y ayudas, «Retirar las ayudas cuando mejoras»). Cada regla dice la opción, cuándo cuenta como activada («si_igual» o «si_minimo»), el valor que se pone al retirarla («poner»), la condición y cuántas partidas seguidas hacen falta («partidas»). Condiciones: «victorias_seguidas», «bajas_por_partida» (con «bajas») y «partidas_sin_caidas». Los textos van por idioma.",
+ "pistas": {
+  "tutorial": {"es": "Llevas un rato en este paso. {paso} Mayúsculas K repite la instrucción y F1 dice las teclas de este momento.", "en": "You have been on this step for a while. {paso} Shift K repeats the instruction and F1 tells you the keys for right now."},
+  "objetivo_sin_baliza": {"es": "Pista: el objetivo está {donde}. Pulsa la B, elige el objetivo y sigue el pitido de la baliza.", "en": "Hint: the objective is {donde}. Press B, choose the objective and follow the beacon's beep."},
+  "objetivo_con_baliza": {"es": "Pista: sigue el pitido de la baliza. La V dice el siguiente tramo y Control V te encara hacia él. El objetivo está {donde}.", "en": "Hint: follow the beacon's beep. V tells you the next leg and Control V turns you towards it. The objective is {donde}."},
+  "bloqueado": {"es": "Pista: parece que algo te corta el paso. Pulsa la Q: el escáner te dice qué hay alrededor. Luego prueba por otro lado o busca una puerta.", "en": "Hint: something seems to be blocking you. Press Q: the scanner tells you what is around. Then try another way or look for a door."},
+  "quieto": {"es": "Pista: llevas un rato sin moverte. La K te recuerda el objetivo y la L te dice dónde estás.", "en": "Hint: you have not moved for a while. K reminds you of the objective and L tells you where you are."},
+  "conquista": {"es": "Pista: pulsa la O para oír de quién es cada bandera. Elige con la B una que no sea nuestra y sigue la baliza; quédate en su zona para capturarla.", "en": "Hint: press O to hear who holds each flag. Pick one that is not ours with B and follow the beacon; stay in its area to capture it."},
+  "equipos": {"es": "Pista: pulsa la N para el radar: los enemigos a la vista suenan desde su sitio. El Tabulador elige un blanco y la T te gira hacia él.", "en": "Hint: press N for the radar: enemies in sight sound from where they are. Tab picks a target and T turns you towards it."},
+  "entrenamiento": {"es": "Pista: prueba con las dianas. El Tabulador elige una y la T te gira hacia ella. Con la B puedes ir hasta un vehículo.", "en": "Hint: try the practice targets. Tab picks one and T turns you towards it. With B you can walk to a vehicle."},
+  "vehiculo": {"es": "Pista: en el vehículo, la I te dice velocidad, rumbo y daños. Pon la baliza con la B y gira con la A y la D hacia su pitido.", "en": "Hint: in a vehicle, I tells you speed, heading and damage. Set the beacon with B and steer towards its beep with A and D."},
+  "ninguna": {"es": "No hay ninguna pista ahora. La K dice el objetivo y F1 las teclas de este momento.", "en": "No hint right now. K tells you the objective and F1 the keys for right now."}
+ },
+ "ayudas_retiradas": [
+  {"id": "recarga", "opcion": "juego.recarga_automatica", "si_igual": true, "poner": false, "condicion": "victorias_seguidas", "partidas": 3,
+   "nombre": {"es": "la recarga automática", "en": "automatic reload"}},
+  {"id": "cambio_arma", "opcion": "juego.cambio_arma_automatico", "si_igual": true, "poner": false, "condicion": "victorias_seguidas", "partidas": 3,
+   "nombre": {"es": "el cambio de arma automático", "en": "automatic weapon switching"}},
+  {"id": "disparo_automatico", "opcion": "juego.disparo_automatico", "si_igual": true, "poner": false, "condicion": "bajas_por_partida", "bajas": 8, "partidas": 2,
+   "nombre": {"es": "el disparo automático", "en": "automatic firing"}},
+  {"id": "mira_sigue", "opcion": "juego.asistencia_punteria", "si_minimo": 3, "poner": 2, "condicion": "bajas_por_partida", "bajas": 10, "partidas": 3,
+   "nombre": {"es": "el giro automático de la mira (la ayuda de puntería pasa al nivel 2)", "en": "automatic aim turning (aim assist goes down to level 2)"}},
+  {"id": "caidas", "opcion": "juego.proteccion_caidas", "si_igual": true, "poner": false, "condicion": "partidas_sin_caidas", "partidas": 5,
+   "nombre": {"es": "la protección contra caídas", "en": "fall protection"}}
+ ],
+ "motivos": {
+  "victorias_seguidas": {"es": "Has ganado {n} partidas seguidas", "en": "You have won {n} games in a row"},
+  "bajas_por_partida": {"es": "Has logrado {b} bajas o más en {n} partidas seguidas", "en": "You have scored {b} or more kills in {n} games in a row"},
+  "partidas_sin_caidas": {"es": "Llevas {n} partidas sin morir por una caída", "en": "You have played {n} games without dying from a fall"}
+ },
+ "aviso_retirada": {"es": "{motivo}: {ayuda} se desactiva. Puedes volver a activarla en Opciones, Juego y ayudas, «Volver a activar las ayudas retiradas».", "en": "{motivo}: {ayuda} is turned off. You can turn it back on in Options, Game and aids, \"Turn retired aids back on\"."},
+ "niveles_ayuda": [
+  {"id": "muchas", "nombre": {"es": "muchas: aprender sin presión", "en": "many: learn without pressure"},
+   "descripcion": {"es": "La mira sigue al blanco, la baliza se pone sola hacia el objetivo, recargas y cambias de arma solo, no te caes por desniveles, el juego va a tres cuartos de velocidad, recibes la mitad de daño y te da pistas a los dos minutos sin avanzar.", "en": "The sights follow the target, the beacon points itself at the objective, you reload and switch weapons automatically, you cannot fall off drops, the game runs at three-quarter speed, you take half damage and get hints after two minutes without progress."},
+   "valores": {"juego.asistencia_punteria": 3, "juego.asistencia_navegacion": 3, "juego.recarga_automatica": true, "juego.cambio_arma_automatico": true, "juego.proteccion_caidas": true, "juego.recogida_automatica": true, "juego.velocidad_juego": 0.75, "juego.daño_jugador": 0.5, "avisos.pistas": "frecuentes", "avisos.pistas_contextuales": 2, "avisos.recordar_objetivo": 2}},
+  {"id": "normales", "nombre": {"es": "normales", "en": "normal"},
+   "descripcion": {"es": "Tono de puntería y elegir blanco con Tabulador, Control V te encara hacia el siguiente tramo, el juego va a velocidad normal y te da pistas a los tres minutos sin avanzar.", "en": "Aim tone and target selection with Tab, Control V turns you towards the next leg, the game runs at normal speed and gives hints after three minutes without progress."},
+   "valores": {"juego.asistencia_punteria": 2, "juego.asistencia_navegacion": 1, "juego.recarga_automatica": false, "juego.cambio_arma_automatico": false, "juego.proteccion_caidas": false, "juego.recogida_automatica": false, "juego.velocidad_juego": 1.0, "juego.daño_jugador": 1.0, "avisos.pistas": "a_veces", "avisos.pistas_contextuales": 3, "avisos.recordar_objetivo": 0}},
+  {"id": "pocas", "nombre": {"es": "pocas", "en": "few"},
+   "descripcion": {"es": "Solo el tono guía de puntería y las consultas (dónde estoy, escáner, baliza). Sin pistas solas ni explicaciones de teclas.", "en": "Only the aim guide tone and the queries (where am I, scanner, beacon). No automatic hints or key explanations."},
+   "valores": {"juego.asistencia_punteria": 1, "juego.asistencia_navegacion": 0, "juego.recarga_automatica": false, "juego.cambio_arma_automatico": false, "juego.proteccion_caidas": false, "juego.recogida_automatica": false, "juego.velocidad_juego": 1.0, "juego.daño_jugador": 1.0, "avisos.pistas": "no", "avisos.pistas_contextuales": 0, "avisos.recordar_objetivo": 0}},
+  {"id": "ninguna", "nombre": {"es": "ninguna: solo tu oído", "en": "none: just your ears"},
+   "descripcion": {"es": "Sin ayuda de puntería ni pistas. Las consultas siguen ahí si las pides.", "en": "No aim assist and no hints. The queries are still there if you ask for them."},
+   "valores": {"juego.asistencia_punteria": 0, "juego.asistencia_navegacion": 0, "juego.recarga_automatica": false, "juego.cambio_arma_automatico": false, "juego.proteccion_caidas": false, "juego.recogida_automatica": false, "juego.disparo_automatico": false, "juego.velocidad_juego": 1.0, "juego.daño_jugador": 1.0, "avisos.pistas": "no", "avisos.pistas_contextuales": 0, "avisos.recordar_objetivo": 0}}
+ ],
+ "aviso_adaptativa": {
+  "mas_facil": {"es": "Dificultad adaptativa: el enemigo apunta y reacciona un poco peor.", "en": "Adaptive difficulty: the enemy aims and reacts a little worse."},
+  "mas_dificil": {"es": "Dificultad adaptativa: el enemigo apunta y reacciona un poco mejor.", "en": "Adaptive difficulty: the enemy aims and reacts a little better."}
+ }
+}

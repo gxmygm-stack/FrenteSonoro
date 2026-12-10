@@ -1,0 +1,22 @@
+Herramientas de las grabaciones reales (Freesound, CC0)
+======================================================
+
+Con estas herramientas se buscaron, comprobaron (licencia CC0), recortaron, normalizaron y acreditaron todas las
+grabaciones del pack «Grabaciones reales (CC0)» (data/sonidos/packs/real_cc0) y de los mods (data/mods/<mod>/packs/real_cc0).
+
+- recetas/: qué grabación de Freesound va en cada archivo, desde qué segundo y cuánto (una receta por mod; las del
+  juego se llaman _base_<grupo>).
+- meta/: lo que se comprobó de cada grabación al descargarla: licencia, título, autor, página y etiquetas.
+- logs/: lo que salió de cada construcción (duración, volumen), del que docs.py escribe los créditos.
+- descargas/: las vistas previas MP3 de Freesound. No se guardan en el proyecto; fs.py get <id> las vuelve a bajar.
+
+Uso (desde esta carpeta, con el Python del proyecto, «PY»):
+	PY fs.py descargas search "consulta"          buscar solo CC0
+	PY fs.py descargas get ID                     comprobar la licencia y descargar
+	PY build.py <mod o _base_grupo> [claves]      construir los .ogg desde la receta
+	PY docs.py <mod o _base_grupo>                escribir los créditos
+	PY verify.py <mod o _base_grupo>              comprobar formato, duraciones y cobertura
+	PY componer.py y componer_140.py              composiciones de dos grabaciones (ejecutar después de build y docs)
+	PY una_toma_por_arma.py [--ver]               último paso: en las armas, aparta a descartados/ las variantes que
+	                                              no son de la misma grabación que la principal (cada arma suena igual)
+Más detalles en LEEME.txt y LEEME_base.txt (escritos durante el trabajo: las rutas que citan eran temporales).

@@ -1,0 +1,670 @@
+{
+ "formato": 1,
+ "id": "marea_de_acero",
+ "orden": 1,
+ "nombre": {
+  "es": "Marea de Acero",
+  "en": "Tide of Steel"
+ },
+ "descripcion": {
+  "es": "Un desembarco en la costa de Europa y el largo avance tierra adentro. El sargento Julián Arce y la 3.ª Compañía del Batallón Gaviota cruzan playas, setos, campanarios y muelles hasta el cruce de caminos donde se decide todo.",
+  "en": "A landing on the coast of Europe and the long push inland. Sergeant Julián Arce and Third Company of the Seagull Battalion fight across beaches, hedgerows, bell towers and docks to the crossroads where everything will be decided."
+ },
+ "personajes": [
+  {
+   "id": "arce",
+   "nombre": "Sargento Julián Arce",
+   "descripcion": {
+    "es": "Protagonista. Jefe de escuadra de la 3.ª Compañía del Batallón Gaviota. Antiguo pescador, habla poco y escucha mucho.",
+    "en": "Protagonist. Squad leader of Third Company, Seagull Battalion. A former fisherman who says little and listens a lot."
+   }
+  },
+  {
+   "id": "vidal",
+   "nombre": "Cabo Nora Vidal",
+   "descripcion": {
+    "es": "Radiotelegrafista de la compañía. Voz tranquila incluso bajo el fuego; es la que une a la escuadra con el resto del mundo.",
+    "en": "The company's radio operator. A calm voice even under fire; she is the squad's link with the rest of the world."
+   }
+  },
+  {
+   "id": "molina",
+   "nombre": "Soldado Pepe «Chispas» Molina",
+   "descripcion": {
+    "es": "Ingeniero y zapador. Bromista incorregible, capaz de desarmar una mina mientras silba.",
+    "en": "Engineer and sapper. An incorrigible joker who can disarm a mine while whistling."
+   }
+  },
+  {
+   "id": "duret",
+   "nombre": "Claire Duret",
+   "descripcion": {
+    "es": "Enlace de la resistencia local. Conoce cada callejón del puerto y cada granja del valle.",
+    "en": "Liaison for the local resistance. She knows every alley of the harbour and every farm in the valley."
+   }
+  },
+  {
+   "id": "halder",
+   "nombre": "Coronel Ruprecht Halder-Sohm",
+   "descripcion": {
+    "es": "Comandante del Eje en la región. Nunca se le ve: solo se le oye, por los altavoces del puerto y por la radio.",
+    "en": "Axis commander of the region. He is never seen, only heard, over the harbour loudspeakers and on the radio."
+   }
+  }
+ ],
+ "prologo": {
+  "es": "Escucha. Bajo la cubierta del transporte, el casco cruje con cada ola y huele a gasóleo y a sal. Cien hombres respiran en la oscuridad. Alguien reza en voz baja; alguien reparte cigarrillos que nadie enciende. Por encima, el viento silba entre los cables y, muy lejos, retumba la costa como un tambor cansado.\nEl sargento Julián Arce escribe una carta apoyada en la rodilla. El lápiz rasca el papel. «Madre: mañana veré otra playa. No se parece a la nuestra. Aquí el mar suena a hierro.»\nA su lado, la cabo Nora Vidal ajusta los auriculares de la radio. Entre chasquidos de estática llega una voz lejana, recortada, que repite números y nombres de mareas.\n«Sargento, confirmado. Esta noche salimos nosotros primero. Antes que nadie.»\nDesde la litera de arriba, Pepe Molina asoma la cabeza. «¿Primero? Qué honor. ¿Dan medalla por llegar pronto o solo por volver?»\nNadie ríe, pero alguien sonríe. Arce dobla la carta, la guarda junto al pecho y escucha el mar. Mañana empieza la Marea de Acero.",
+  "en": "Listen. Below the deck of the troopship the hull groans with every wave, and the air smells of diesel and salt. A hundred men breathe in the dark. Someone prays under his breath; someone hands out cigarettes nobody lights. Overhead, the wind whistles through the rigging and, far away, the coast rumbles like a tired drum.\nSergeant Julián Arce writes a letter against his knee. The pencil scratches the paper. “Mother: tomorrow I'll see another beach. It's nothing like ours. Here the sea sounds like iron.”\nBeside him, Corporal Nora Vidal settles her radio headphones. Through crackles of static comes a distant, broken voice reading numbers and tide times.\n“Sergeant, confirmed. Tonight we go in first. Before anyone else.”\nFrom the bunk above, Pepe Molina pokes his head out. “First? What an honour. Do they give medals for arriving early, or only for coming back?”\nNobody laughs, but someone smiles. Arce folds the letter, tucks it against his chest and listens to the sea. Tomorrow the Tide of Steel begins."
+ },
+ "epilogo": {
+  "es": "El cruce de caminos está en silencio por primera vez en semanas. Se oyen cosas olvidadas: un gallo, una puerta que se abre, el agua de una fuente. Los motores de los tanques se apagan uno a uno, como animales que por fin se tumban a dormir.\nEn la radio de Nora Vidal suena una última vez la voz del coronel Halder-Sohm, ya sin altavoces ni eco. «Mis hombres dejan las armas. Les pido que los traten con decencia.» Luego, solo estática.\nClaire Duret camina entre las casas y llama a la gente por su nombre. Las ventanas se abren despacio.\nPepe Molina se sienta en un muro y, por una vez, no hace ningún chiste. «Sargento, ¿y ahora qué?»\nArce mira el camino que sigue hacia el este. «Ahora escribimos a casa. Y mañana, a seguir andando.»\nNora pliega la antena. Le han llegado órdenes nuevas: un traslado lejos, a un barco, a otro océano. Se despide con un apretón de manos que dura un poco más de la cuenta. «Cuídense. Les estaré escuchando.»\nEl viento mueve el trigo. Ha pasado la marea.",
+  "en": "The crossroads is silent for the first time in weeks. Forgotten sounds return: a rooster, a door opening, water running in a fountain. The tank engines shut down one by one, like animals finally lying down to sleep.\nOn Nora Vidal's radio, Colonel Halder-Sohm's voice comes through one last time, without loudspeakers or echo. “My men are laying down their arms. I ask that you treat them decently.” Then only static.\nClaire Duret walks between the houses calling people by name. Windows open slowly.\nPepe Molina sits on a wall and, for once, has no joke ready. “Sergeant, what now?”\nArce looks at the road running east. “Now we write home. And tomorrow, we keep walking.”\nNora folds the antenna. New orders have arrived for her: a transfer far away, to a ship, on another ocean. Her handshake lasts a moment longer than it should. “Look after yourselves. I'll be listening.”\nThe wind stirs the wheat. The tide has passed."
+ },
+ "misiones": [
+  {
+   "formato": 1,
+   "id": "marea_de_acero_1",
+   "nombre": {
+    "es": "La víspera",
+    "en": "The Eve"
+   },
+   "plantilla": "infiltracion",
+   "mapa": "cabo_tormenta",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "cabo_tormenta",
+    "orden": 3,
+    "nombre": "Cabo Tormenta",
+    "descripcion": "Desembarco en una costa fortificada. Los Aliados llegan desde el portaaviones en lanchas y aviones; el Eje defiende la playa, el faro y los búnkeres.",
+    "bioma": "costa",
+    "tamano": 1200,
+    "semilla": 644,
+    "relieve": 0.6,
+    "num_banderas": 5,
+    "num_pueblos": 1,
+    "vegetacion": 0.45,
+    "aviacion": true,
+    "armada": true,
+    "blindados": true,
+    "equipos": {
+     "A": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu"
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania"
+     }
+    }
+   },
+   "equipo_jugador": "A",
+   "dificultad": "facil",
+   "bots": {
+    "A": 5,
+    "B": 4
+   },
+   "tickets": {
+    "A": 210,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "llegar",
+     "zona": "La playa 3",
+     "radio": 30
+    },
+    {
+     "tipo": "destruir",
+     "bandera": 4,
+     "vida": 400,
+     "clase_objetivo": "radar",
+     "nombre_objetivo": "La estación de radar"
+    },
+    {
+     "tipo": "sobrevivir",
+     "segundos": 90
+    }
+   ],
+   "semilla": 1101,
+   "briefing": {
+    "es": "Infiltración nocturna en Cabo Tormenta antes del desembarco. Entra por la playa con niebla, avanza sin ser detectado hasta los puntos marcados y cumple los objetivos en silencio. Evita a los centinelas, muévete agachado cerca de las patrullas y no dispares si no es imprescindible: si salta la alarma, llegarán refuerzos y la misión se complicará.",
+    "en": "Night infiltration at Cabo Tormenta before the landing. Come in over the beach under cover of fog, reach the marked points without being detected and complete the objectives quietly. Avoid the sentries, stay crouched near patrols and only fire if you must: if the alarm goes off, reinforcements will arrive and the mission will get much harder."
+   },
+   "hora": "noche",
+   "clima": "niebla",
+   "capitulo": {
+    "es": "Capítulo 1",
+    "en": "Chapter 1"
+   },
+   "narracion_inicio": {
+    "es": "Medianoche. El motor del bote neumático se apaga y solo queda el chapoteo de los remos. La niebla es tan espesa que el faro de Cabo Tormenta es apenas un latido pálido. Las olas rompen en la arena con un rumor lento, y entre rumor y rumor se oyen botas sobre grava: un centinela que da vueltas para no dormirse.\nNora Vidal susurra por el auricular, con la voz más baja que nunca. «Gaviota Tres, el barco escucha. Ni un disparo, sargento. Si suena la sirena, mañana nos estarán esperando.»\nMolina, a la espalda de Arce, muerde las palabras. «Alicates listos. Si la alambrada canta, canto yo más fuerte.»\nEl casco del bote roza el fondo. Arce salta al agua, que le llega a las rodillas y está helada. Delante, en la niebla, alguien tose y escupe. Hay que moverse despacio. Hay que escuchar.",
+    "en": "Midnight. The dinghy's motor cuts out and only the splash of oars remains. The fog is so thick that the Cabo Tormenta lighthouse is little more than a pale heartbeat. Waves break on the sand with a slow murmur, and between each murmur come boots on gravel: a sentry pacing to stay awake.\nNora Vidal whispers through the earpiece, quieter than ever. “Seagull Three, the ship is listening. Not a single shot, Sergeant. If that siren sounds, they'll be waiting for us tomorrow.”\nBehind Arce, Molina bites off his words. “Cutters ready. If the wire sings, I'll sing louder.”\nThe hull scrapes bottom. Arce drops into knee-deep water, ice cold. Ahead, in the fog, someone coughs and spits. Move slowly. Listen."
+   },
+   "narracion_fin": {
+    "es": "El bote se aleja de la orilla sin ruido. A su espalda, la costa sigue dormida: ninguna sirena, ningún grito. Nora habla por la radio y, por primera vez esa noche, se le nota que sonríe. «Marcas recibidas. La artillería del barco ya sabe dónde mirar.» Molina suspira. «Me debéis una alambrada entera.» Arce no contesta. Mira hacia el faro y piensa en la mañana.",
+    "en": "The dinghy slips away from the shore without a sound. Behind them the coast sleeps on: no siren, no shout. Nora speaks into the radio and, for the first time that night, you can hear her smile. “Markers received. The ship's guns know where to look.” Molina sighs. “You owe me a whole fence.” Arce doesn't answer. He looks back at the lighthouse and thinks about the morning."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "marea_de_acero_2",
+   "nombre": {
+    "es": "Cabeza de playa",
+    "en": "Beachhead"
+   },
+   "plantilla": "desembarco",
+   "mapa": "cabo_tormenta",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "cabo_tormenta",
+    "orden": 3,
+    "nombre": "Cabo Tormenta",
+    "descripcion": "Desembarco en una costa fortificada. Los Aliados llegan desde el portaaviones en lanchas y aviones; el Eje defiende la playa, el faro y los búnkeres.",
+    "bioma": "costa",
+    "tamano": 1200,
+    "semilla": 644,
+    "relieve": 0.6,
+    "num_banderas": 5,
+    "num_pueblos": 1,
+    "vegetacion": 0.45,
+    "aviacion": true,
+    "armada": true,
+    "blindados": true,
+    "equipos": {
+     "A": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu"
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania"
+     }
+    }
+   },
+   "equipo_jugador": "A",
+   "dificultad": "facil",
+   "bots": {
+    "A": 9,
+    "B": 7
+   },
+   "tickets": {
+    "A": 210,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "llegar",
+     "zona": "La playa",
+     "radio": 50
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 1
+    },
+    {
+     "tipo": "destruir",
+     "bandera": 0,
+     "vida": 700,
+     "clase_objetivo": "bateria",
+     "nombre_objetivo": "La batería costera"
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 2
+    }
+   ],
+   "semilla": 1102,
+   "briefing": {
+    "es": "Desembarco en Cabo Tormenta. Llegarás a la playa en lancha con el resto del batallón y apoyo aéreo. Sal del agua lo antes posible, busca cobertura en la arena y avanza hacia los búnkeres y el faro para tomar las posiciones enemigas. El viento del mar tapa parte de los sonidos: presta atención a las ametralladoras de los búnkeres.",
+    "en": "Landing at Cabo Tormenta. You will reach the beach by landing craft with the rest of the battalion and air support. Get out of the water fast, find cover on the sand and push towards the bunkers and the lighthouse to take the enemy positions. The sea wind masks some sounds: keep an ear on the bunker machine guns."
+   },
+   "hora": "dia",
+   "clima": "viento",
+   "capitulo": {
+    "es": "Capítulo 2",
+    "en": "Chapter 2"
+   },
+   "narracion_inicio": {
+    "es": "Amanece gris. La lancha de desembarco sube y baja sobre las olas y cada golpe del casco resuena en el estómago. El motor ruge, el agua salpica por la rampa y alguien vomita en silencio. Por encima pasan los cazas, tan bajos que su rugido aplasta todas las voces. A lo lejos, los cañones del barco golpean la costa: un trueno, un silbido largo, otro trueno.\nNora grita para hacerse oír por encima del viento. «¡Treinta segundos! Los nidos que marcasteis anoche están callados, sargento. Los otros no.»\nMolina se aprieta el casco. «Si alguien pierde las botas en la arena, que no me las pida a mí.»\nArce agarra el borde de la rampa. Se oye el chirrido de las cadenas. «Cuando baje, corred. No os paréis en el agua. ¡Vamos, Gaviota!»",
+    "en": "A grey dawn. The landing craft rises and falls on the swell, and every slam of the hull echoes in your stomach. The engine roars, spray comes over the ramp, and someone is quietly sick. Fighters pass overhead, so low their roar flattens every voice. Out at sea, the ship's guns pound the coast: thunder, a long whistle, more thunder.\nNora shouts over the wind. “Thirty seconds! The nests you marked last night are quiet, Sergeant. The others aren't.”\nMolina jams his helmet down. “If anyone loses their boots in the sand, don't come asking for mine.”\nArce grips the edge of the ramp. The chains screech. “When it drops, run. Don't stop in the water. Go, Seagull!”"
+   },
+   "narracion_fin": {
+    "es": "Sobre el faro ondea la bandera aliada y el viento la hace chasquear como un látigo. En la playa, las lanchas siguen llegando; se oyen motores, órdenes y, por fin, alguna risa nerviosa. Nora informa con voz ronca. «Cabeza de playa asegurada. Gaviota Tres, todos presentes.» Molina se deja caer en la arena. «La próxima vez, que nos dejen en el puerto, como a la gente decente.»",
+    "en": "The Allied flag flies over the lighthouse, snapping in the wind like a whip. On the beach the landing craft keep coming; engines, orders and, at last, a few nervous laughs. Nora reports in a hoarse voice. “Beachhead secured. Seagull Three, all present.” Molina drops onto the sand. “Next time, they can drop us at the harbour like decent people.”"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "marea_de_acero_3",
+   "nombre": {
+    "es": "Los setos",
+    "en": "The Hedgerows"
+   },
+   "plantilla": "cazacarros",
+   "mapa": "valle_del_trigo",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "valle_del_trigo",
+    "orden": 1,
+    "nombre": "Valle del Trigo",
+    "descripcion": "Campos de cultivo, dos pueblos y un río que parte el valle. Combate de blindados, infantería y aviación.",
+    "bioma": "campo",
+    "tamano": 1100,
+    "semilla": 1942,
+    "relieve": 0.55,
+    "num_banderas": 5,
+    "num_pueblos": 2,
+    "vegetacion": 0.55,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "equipos": {
+     "A": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu"
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania"
+     }
+    }
+   },
+   "equipo_jugador": "A",
+   "dificultad": "normal",
+   "bots": {
+    "A": 9,
+    "B": 10
+   },
+   "tickets": {
+    "A": 150,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "destruir_vehiculos",
+     "cantidad": 3
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 1
+    }
+   ],
+   "semilla": 1103,
+   "briefing": {
+    "es": "Caza de carros en el Valle del Trigo. Los blindados enemigos se mueven entre setos y granjas. Localízalos por el ruido de los motores y las orugas, acércate por los flancos o por detrás, donde su blindaje es más débil, y destrúyelos con armas anticarro o cargas. No te quedes delante de un cañón.",
+    "en": "Tank hunting in the Valle del Trigo. Enemy armour is moving between hedgerows and farms. Locate the tanks by the sound of their engines and tracks, approach from the flanks or the rear, where their armour is weakest, and destroy them with anti-tank weapons or charges. Never stay in front of a gun barrel."
+   },
+   "hora": "dia",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 3",
+    "en": "Chapter 3"
+   },
+   "narracion_inicio": {
+    "es": "Tierra adentro el mundo cambia de sonido. Ya no hay olas: hay abejas, trigo que susurra y setos tan altos y espesos que cada campo es una habitación cerrada. Un perro ladra en una granja vacía. Y, de pronto, por encima de todo, un chirrido de orugas y el gruñido grave de un motor que no es nuestro.\nNora baja la voz. «Reconocimiento confirma blindados en el Valle del Trigo. Se esconden detrás de los setos y disparan a todo lo que asoma.»\nMolina palmea la bolsa de cargas como quien acaricia un gato. «Un tanque es una lata con mal carácter. Hay que acercarse por donde no mira.»\nArce escucha. El motor se para, arranca, vuelve a pararse. «Por el ruido sabremos dónde está. Silencio y paciencia.»",
+    "en": "Inland, the world sounds different. No more waves: there are bees, whispering wheat, and hedgerows so tall and thick that every field is a closed room. A dog barks at an empty farm. And then, above it all, the squeal of tracks and the deep growl of an engine that isn't ours.\nNora lowers her voice. “Recon confirms armour in the Valle del Trigo. They're hiding behind the hedges and firing at anything that shows itself.”\nMolina pats his satchel of charges like someone stroking a cat. “A tank is just a tin can with a bad temper. You get close where it isn't looking.”\nArce listens. The engine stops, starts, stops again. “The noise will tell us where it is. Quiet, and patience.”"
+   },
+   "narracion_fin": {
+    "es": "El último motor enemigo tose y se apaga. Por encima de los setos se eleva un humo negro que el viento arrastra hacia el campanario del pueblo. Vuelven las abejas. Molina se limpia las manos en el pantalón. «¿Veis? Latas con mal carácter.» Nora transmite la noticia y se queda escuchando un momento. «Sargento... desde el campanario de Saint-Aubert alguien nos está mirando.»",
+    "en": "The last enemy engine coughs and dies. Black smoke rises over the hedgerows and the wind carries it towards the village bell tower. The bees come back. Molina wipes his hands on his trousers. “See? Tin cans with a bad temper.” Nora sends the news and then pauses, listening. “Sergeant... someone in the Saint-Aubert bell tower is watching us.”"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "marea_de_acero_4",
+   "nombre": {
+    "es": "El campanario de Saint-Aubert",
+    "en": "The Bell Tower of Saint-Aubert"
+   },
+   "plantilla": "francotirador",
+   "mapa": "valle_del_trigo",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "valle_del_trigo",
+    "orden": 1,
+    "nombre": "Valle del Trigo",
+    "descripcion": "Campos de cultivo, dos pueblos y un río que parte el valle. Combate de blindados, infantería y aviación.",
+    "bioma": "campo",
+    "tamano": 1100,
+    "semilla": 1942,
+    "relieve": 0.55,
+    "num_banderas": 5,
+    "num_pueblos": 2,
+    "vegetacion": 0.55,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "equipos": {
+     "A": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu"
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania"
+     }
+    }
+   },
+   "equipo_jugador": "A",
+   "dificultad": "normal",
+   "bots": {
+    "A": 10,
+    "B": 12
+   },
+   "tickets": {
+    "A": 150,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "puesto_tirador",
+     "bandera": 2
+    },
+    {
+     "tipo": "contener",
+     "bandera": 2,
+     "cantidad": 8,
+     "oleada": 4,
+     "cada": 30,
+     "segundos": 420
+    }
+   ],
+   "semilla": 1104,
+   "clase_recomendada": "reconocimiento",
+   "hora": "atardecer",
+   "clima": "despejado",
+   "briefing": {
+    "es": "Francotirador en el campanario de Saint-Aubert. Sube a lo alto de la torre y mantén la posición contra las oleadas enemigas que llegan por el valle. Usa la altura y el oído: escucha por dónde se acercan, apunta con calma y no dejes que lleguen a la iglesia. Cada oleada será más fuerte que la anterior.",
+    "en": "Sniper in the Saint-Aubert bell tower. Climb to the top of the tower and hold your position against the enemy waves coming up the valley. Use the height and your ears: listen to where they approach, aim calmly and do not let them reach the church. Each wave will be stronger than the last."
+   },
+   "capitulo": {
+    "es": "Capítulo 4",
+    "en": "Chapter 4"
+   },
+   "narracion_inicio": {
+    "es": "Saint-Aubert huele a pan quemado y a piedra caliente. La plaza está desierta; una contraventana golpea con el viento, una y otra vez. Claire Duret, de la resistencia, espera en la puerta de la iglesia con una llave enorme en la mano.\n«El enemigo se ha ido del campanario esta mañana, pero volverán al anochecer. Desde arriba se domina todo el valle.»\nLa escalera de caracol sube a oscuras; cada peldaño cruje y la cuerda de la campana roza la pared. Arriba, el aire es fresco y se oye el valle entero: carros lejanos, órdenes en otro idioma, el trigo agitándose.\nNora habla desde abajo, por la radio. «Vienen por el camino del molino y por los huertos. Muchos, sargento.»\nArce apoya el fusil en la piedra. «Que vengan. Desde aquí los oigo antes de que me vean.»",
+    "en": "Saint-Aubert smells of burnt bread and warm stone. The square is deserted; a shutter bangs in the wind, again and again. Claire Duret of the resistance waits at the church door with a huge key in her hand.\n“The enemy left the bell tower this morning, but they'll be back at dusk. From up there you can see the whole valley.”\nThe spiral staircase climbs into darkness; every step creaks, and the bell rope brushes the wall. At the top the air is cool and the whole valley is audible: distant carts, orders in another language, the wheat rippling.\nNora speaks from below, on the radio. “They're coming by the mill road and through the orchards. A lot of them, Sergeant.”\nArce rests his rifle on the stone. “Let them come. Up here I hear them before they see me.”"
+   },
+   "narracion_fin": {
+    "es": "Cae la noche y el valle se queda quieto. Arce baja la escalera con las piernas entumecidas. Al tocar el suelo, Claire hace sonar la campana una sola vez, larga y grave, y desde las granjas responden voces. «Es para que sepan que el pueblo es nuestro otra vez.» Luego baja la voz. «Tengo un trabajo para usted, sargento. En el puerto. Y necesitará otro uniforme.»",
+    "en": "Night falls and the valley goes still. Arce comes down the stairs on numb legs. As he reaches the floor, Claire rings the bell once, long and deep, and voices answer from the farms. “So they know the village is ours again.” Then she lowers her voice. “I have a job for you, Sergeant. At the harbour. And you'll need a different uniform.”"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "marea_de_acero_5",
+   "nombre": {
+    "es": "Papeles",
+    "en": "Papers"
+   },
+   "plantilla": "sigilo",
+   "mapa": "puerto_esperanza",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "puerto_esperanza",
+    "orden": 4,
+    "nombre": "Puerto Esperanza",
+    "descripcion": "Una ciudad portuaria con muelles, almacenes y una bahía. Lucha casa por casa, en los muelles y en el agua, con destructores y lanchas.",
+    "bioma": "puerto",
+    "tamano": 1000,
+    "semilla": 2207,
+    "relieve": 0.35,
+    "num_banderas": 5,
+    "num_pueblos": 3,
+    "vegetacion": 0.3,
+    "aviacion": true,
+    "armada": true,
+    "blindados": true,
+    "equipos": {
+     "A": {
+      "nombre": "Reino Unido",
+      "nacion": "reino_unido"
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania"
+     }
+    }
+   },
+   "equipo_jugador": "A",
+   "dificultad": "normal",
+   "bots": {
+    "A": 3,
+    "B": 8
+   },
+   "tickets": {
+    "A": 150,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "sigilo",
+     "bandera": 3,
+     "radio": 30
+    },
+    {
+     "tipo": "eliminar_oficial",
+     "bandera": 4,
+     "nombre_objetivo": "el coronel enemigo"
+    },
+    {
+     "tipo": "recoger",
+     "bandera": 4,
+     "nombre_objetivo": "los planos del ataque"
+    },
+    {
+     "tipo": "llegar",
+     "zona": "Base de Reino Unido",
+     "radio": 40
+    }
+   ],
+   "semilla": 1105,
+   "sigilo": true,
+   "guardias": true,
+   "alarma": "refuerzos",
+   "refuerzos": 4,
+   "hora": "noche",
+   "clase_recomendada": "comando",
+   "briefing": {
+    "es": "Sigilo nocturno en Puerto Esperanza. Entra en la zona enemiga sin ser descubierto, localiza al oficial que guarda los documentos, neutralízalo en silencio con el cuchillo, roba los papeles y vuelve al punto de partida. Muévete agachado, evita las luces y las patrullas y no corras cerca de los guardias: si dan la alarma, el puerto entero se te echará encima.",
+    "en": "Night stealth in Puerto Esperanza. Get into the enemy area undetected, find the officer who holds the documents, take him out silently with the knife, steal the papers and return to your starting point. Stay crouched, avoid lights and patrols, and don't run near the guards: if they raise the alarm, the whole harbour will come down on you."
+   },
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 5",
+    "en": "Chapter 5"
+   },
+   "narracion_inicio": {
+    "es": "Puerto Esperanza nunca duerme del todo. Las grúas chirrían, las cadenas golpean los cascos de los barcos y las gaviotas discuten sobre los tejados. Por los altavoces del muelle, una voz educada y metálica repite avisos de toque de queda: es el coronel Halder-Sohm, que habla a la ciudad como si fuera suya.\nEn un almacén que huele a pescado y a brea, Claire Duret abotona el uniforme enemigo que le ha conseguido a Arce. «Le queda grande. Mejor: nadie mira a un soldado desaliñado.»\nNora, escondida con la radio en una barca, susurra. «El oficial de mapas trabaja de noche en el edificio del puerto. Si tiene los planos, los tiene encima o en su mesa.»\nArce guarda el cuchillo en la bota. Fuera, una patrulla pasa cantando. Hay que caminar como uno de ellos y respirar despacio.",
+    "en": "Puerto Esperanza never quite sleeps. Cranes screech, chains knock against hulls, gulls argue on the rooftops. From the dock loudspeakers a polite, metallic voice repeats curfew notices: Colonel Halder-Sohm, speaking to the town as if it belonged to him.\nIn a warehouse that smells of fish and tar, Claire Duret buttons up the enemy uniform she has found for Arce. “It's too big. Good: nobody looks twice at a scruffy soldier.”\nNora, hidden with the radio in a moored boat, whispers. “The map officer works nights in the harbour building. If he has the plans, they're on him or on his desk.”\nArce slides the knife into his boot. Outside, a patrol passes, singing. He has to walk like one of them and breathe slowly."
+   },
+   "narracion_fin": {
+    "es": "Los papeles crujen dentro de la chaqueta. Detrás, el puerto sigue en calma y los altavoces repiten el mismo aviso de siempre: nadie ha dado la alarma. En el almacén, Claire extiende los planos sobre un barril y ahoga una exclamación. «Aquí están todas sus baterías... y una granja marcada en rojo.» Nora escucha la radio y palidece. «Sargento, han derribado un bombardero cerca de esa granja. Hay supervivientes.»",
+    "en": "The papers rustle inside his jacket. Behind him, the harbour is still calm and the loudspeakers repeat the usual notice: nobody has raised the alarm. In the warehouse, Claire spreads the plans across a barrel and catches her breath. “All their batteries are here... and a farm marked in red.” Nora listens to the radio and goes pale. “Sergeant, a bomber came down near that farm. There are survivors.”"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "marea_de_acero_6",
+   "nombre": {
+    "es": "Prisioneros",
+    "en": "Prisoners"
+   },
+   "plantilla": "rescate",
+   "mapa": "valle_del_trigo",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "valle_del_trigo",
+    "orden": 1,
+    "nombre": "Valle del Trigo",
+    "descripcion": "Campos de cultivo, dos pueblos y un río que parte el valle. Combate de blindados, infantería y aviación.",
+    "bioma": "campo",
+    "tamano": 1100,
+    "semilla": 1942,
+    "relieve": 0.55,
+    "num_banderas": 5,
+    "num_pueblos": 2,
+    "vegetacion": 0.55,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "equipos": {
+     "A": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu"
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania"
+     }
+    }
+   },
+   "equipo_jugador": "A",
+   "dificultad": "dificil",
+   "bots": {
+    "A": 3,
+    "B": 12
+   },
+   "tickets": {
+    "A": 112,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "sigilo",
+     "bandera": 2,
+     "radio": 30
+    },
+    {
+     "tipo": "rescatar",
+     "bandera": 3,
+     "nombre_objetivo": "el piloto derribado",
+     "radio": 35
+    }
+   ],
+   "semilla": 1106,
+   "sigilo": true,
+   "guardias": true,
+   "alarma": "refuerzos",
+   "refuerzos": 6,
+   "hora": "noche",
+   "clase_recomendada": "comando",
+   "briefing": {
+    "es": "Rescate nocturno bajo la lluvia en el Valle del Trigo. Acércate a la granja donde retienen al prisionero, elimina o esquiva a los guardias, libéralo y llévalo de vuelta a la zona segura. El prisionero te seguirá: no corras demasiado lejos de él y protégelo durante la huida. La lluvia tapa tus pasos, pero también los del enemigo.",
+    "en": "Night rescue in the rain in the Valle del Trigo. Approach the farm where the prisoner is held, take out or slip past the guards, free him and bring him back to the safe zone. The prisoner will follow you: don't get too far ahead and protect him during the escape. The rain covers your footsteps, but it covers the enemy's too."
+   },
+   "clima": "lluvia",
+   "capitulo": {
+    "es": "Capítulo 6",
+    "en": "Chapter 6"
+   },
+   "narracion_inicio": {
+    "es": "Llueve sin parar. El agua tamborilea sobre los cascos, gotea de los aleros y convierte los caminos en barro que chupa las botas. Es buena noche para no ser oído y mala para todo lo demás.\nClaire guía a la escuadra por un sendero entre manzanos. «La granja de los Lemoine. Tienen a los aviadores en el granero. Uno no puede caminar.»\nDesde la granja llega música de un gramófono, risas y el ladrido ronco de un perro atado.\nMolina tirita. «Con este barro, si me caigo, me encontraréis en primavera.»\nNora habla con la voz más seria de toda la campaña. «Sargento, el mando no puede enviar a nadie más esta noche. Si no los sacamos nosotros, no los saca nadie.»\nArce se seca la cara con la manga, inútilmente. «Entonces los sacamos nosotros.»",
+    "en": "It won't stop raining. Water drums on helmets, drips from the eaves and turns the lanes into mud that sucks at your boots. A good night for not being heard, and a bad one for everything else.\nClaire leads the squad along a path between apple trees. “The Lemoine farm. They're holding the airmen in the barn. One of them can't walk.”\nFrom the farmhouse come gramophone music, laughter and the hoarse barking of a chained dog.\nMolina shivers. “In this mud, if I fall over, you'll find me in spring.”\nNora speaks in the most serious voice of the whole campaign. “Sergeant, command can't send anyone else tonight. If we don't get them out, nobody will.”\nArce wipes his face with his sleeve, uselessly. “Then we get them out.”"
+   },
+   "narracion_fin": {
+    "es": "El jeep arranca con un rugido y se aleja patinando en el barro. Detrás, en la granja, por fin suenan silbatos y gritos, pero ya es tarde. El aviador herido murmura algo en voz baja; Claire le sujeta la mano. «Dice que nunca había oído una lluvia tan bonita.» Nora cierra la transmisión. «Todos fuera. Mañana, el cruce de caminos.»",
+    "en": "The jeep roars off and slides away through the mud. Behind them, at the farm, whistles and shouts finally ring out, but it's too late. The wounded airman murmurs something; Claire holds his hand. “He says he's never heard such beautiful rain.” Nora closes the channel. “Everyone's out. Tomorrow, the crossroads.”"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "marea_de_acero_7",
+   "nombre": {
+    "es": "Tormenta de hierro",
+    "en": "Iron Storm"
+   },
+   "plantilla": "asalto",
+   "mapa": "valle_del_trigo",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "valle_del_trigo",
+    "orden": 1,
+    "nombre": "Valle del Trigo",
+    "descripcion": "Campos de cultivo, dos pueblos y un río que parte el valle. Combate de blindados, infantería y aviación.",
+    "bioma": "campo",
+    "tamano": 1100,
+    "semilla": 1942,
+    "relieve": 0.55,
+    "num_banderas": 5,
+    "num_pueblos": 2,
+    "vegetacion": 0.55,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "equipos": {
+     "A": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu"
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania"
+     }
+    }
+   },
+   "equipo_jugador": "A",
+   "dificultad": "dificil",
+   "bots": {
+    "A": 14,
+    "B": 20
+   },
+   "tickets": {
+    "A": 112,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "capturar",
+     "bandera": 1
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 2
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 4
+    },
+    {
+     "tipo": "defender",
+     "bandera": 4,
+     "segundos": 90
+    }
+   ],
+   "semilla": 1107,
+   "briefing": {
+    "es": "Asalto final al cruce de caminos del Valle del Trigo, en plena tormenta. Avanza con todo el batallón, tanques y apoyo aéreo y toma las posiciones enemigas una a una. Usa los vehículos, coordina con tu escuadra y no te quedes al descubierto: los truenos ocultan el sonido de la artillería.",
+    "en": "Final assault on the Valle del Trigo crossroads, in the middle of a storm. Advance with the whole battalion, tanks and air support and take the enemy positions one by one. Use the vehicles, work with your squad and don't stay in the open: the thunder hides the sound of incoming artillery."
+   },
+   "hora": "dia",
+   "clima": "tormenta",
+   "capitulo": {
+    "es": "Capítulo 7",
+    "en": "Chapter 7"
+   },
+   "narracion_inicio": {
+    "es": "El cielo se ha puesto negro y no es solo humo. Retumban truenos de verdad entre los disparos de artillería, y cuesta distinguir unos de otros. En el camino, decenas de motores calientan a la vez: tanques, camiones, jeeps. El suelo vibra bajo las botas.\nPor la radio, entre chisporroteos, llega la voz del coronel Halder-Sohm, que ha descubierto la frecuencia aliada. «Sargento Arce, ¿verdad? Su fama le precede. El cruce es mío. Den media vuelta y nadie más tendrá que morir hoy.»\nNora corta la transmisión con un golpe seco. «No le hagas caso. Las órdenes son las mismas: tomar el cruce entero.»\nMolina, por una vez, habla en serio. «Sargento... ha sido un honor llegar pronto.»\nArce se levanta. «Todavía no hemos llegado. ¡Gaviota, adelante!»",
+    "en": "The sky has turned black, and not only from smoke. Real thunder rolls between the artillery rounds, and it is hard to tell one from the other. On the road, dozens of engines warm up at once: tanks, trucks, jeeps. The ground trembles beneath your boots.\nThrough the crackle of the radio comes Colonel Halder-Sohm's voice; he has found the Allied frequency. “Sergeant Arce, isn't it? Your reputation precedes you. The crossroads is mine. Turn back, and nobody else has to die today.”\nNora cuts him off with a sharp click. “Ignore him. Orders haven't changed: take the whole crossroads.”\nFor once, Molina speaks seriously. “Sergeant... it's been an honour arriving early.”\nArce stands up. “We haven't arrived yet. Seagull, forward!”"
+   },
+   "narracion_fin": {
+    "es": "La lluvia apaga los últimos incendios. Las banderas aliadas ondean sobre el cruce y los motores enemigos se alejan hacia el este o se callan para siempre. La radio crepita: es Halder-Sohm, con una voz más cansada que orgullosa. «Ustedes ganan, sargento. Que termine.» Arce baja el arma y, por primera vez en muchos días, oye su propia respiración.",
+    "en": "The rain puts out the last fires. Allied flags fly over the crossroads, and the enemy engines either fade away to the east or fall silent for good. The radio crackles: Halder-Sohm, sounding more tired than proud. “You win, Sergeant. Let it end.” Arce lowers his weapon and, for the first time in many days, hears his own breathing."
+   }
+  }
+ ]
+}

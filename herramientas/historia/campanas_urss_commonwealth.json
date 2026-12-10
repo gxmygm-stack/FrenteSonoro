@@ -1,0 +1,796 @@
+{
+ "campanas": [
+  {
+   "id": "ww2_urss",
+   "orden": 11,
+   "guerra": "segunda_guerra",
+   "nacion": "urss",
+   "nombre": {
+    "es": "La Gran Guerra Patria",
+    "en": "The Great Patriotic War"
+   },
+   "descripcion": {
+    "es": "De la nieve de Moscú en 1941 a las ruinas del Reichstag en 1945. El sargento Mijaíl Sokolov y su sección de fusileros, con una tiradora de Stalingrado, un ametrallador kazajo, un estudiante con una radio y un viejo brigada, cruzan cuatro años de guerra en el frente del Este.",
+    "en": "From the snows of Moscow in 1941 to the ruins of the Reichstag in 1945. Sergeant Mikhail Sokolov and his rifle section, with a sniper from Stalingrad, a Kazakh machine gunner, a student with a radio and an old sergeant major, live through four years of war on the Eastern Front."
+   },
+   "personajes": [
+    {
+     "id": "sokolov",
+     "nombre": "Sargento Mijaíl Sokolov",
+     "descripcion": {
+      "es": "Protagonista. Jefe de la sección. Maestro de escuela en Tula antes de la guerra; corrige la ortografía de los partes y aprende a mandar a fuerza de perder hombres.",
+      "en": "Protagonist. Section leader. A schoolteacher in Tula before the war; he corrects the spelling in the reports and learns to command by losing men."
+     }
+    },
+    {
+     "id": "orlova",
+     "nombre": "Soldado Anna Orlova",
+     "descripcion": {
+      "es": "Tiradora. Obrera de la fábrica de tractores de Stalingrado, se presenta voluntaria cuando su ciudad arde. Paciente y callada, lleva la cuenta de sus disparos en un cuaderno y nunca presume.",
+      "en": "Sniper. A worker at the Stalingrad tractor factory who volunteers when her city burns. Patient and quiet, she keeps a tally of her shots in a notebook and never boasts."
+     }
+    },
+    {
+     "id": "ajmetov",
+     "nombre": "Cabo Timur Ajmétov",
+     "descripcion": {
+      "es": "Ametrallador kazajo de Almá-Atá, llegado al frente con la 316.ª División del general Panfílov. Echa de menos los caballos y la estepa, y canta en voz baja antes de cada combate.",
+      "en": "A Kazakh machine gunner from Alma-Ata who came to the front with General Panfilov's 316th Division. He misses the horses and the steppe, and sings softly before every fight."
+     }
+    },
+    {
+     "id": "ginzburg",
+     "nombre": "Soldado Yákov «Yasha» Ginzburg",
+     "descripcion": {
+      "es": "Radiotelegrafista. Estudiante de Física de Moscú, diecinueve años y gafas siempre empañadas. Escribe en un cuaderno todo lo que ve, porque cree que alguien tendrá que contarlo.",
+      "en": "Radio operator. A nineteen-year-old physics student from Moscow whose glasses are always fogged. He writes down everything he sees, because he believes someone will have to tell it."
+     }
+    },
+    {
+     "id": "belov",
+     "nombre": "Brigada Kuzmá Belov",
+     "descripcion": {
+      "es": "El starshiná de la sección, veterano de la guerra de 1914 y el mayor de todos. Cocina, reparte tabaco y té, y cuida de los jóvenes como un padre gruñón.",
+      "en": "The section's starshina, a veteran of the 1914 war and the oldest of them all. He cooks, hands out tobacco and tea, and looks after the young ones like a grumbling father."
+     }
+    }
+   ],
+   "prologo": {
+    "es": "Escucha. El viento de octubre silba sobre los campos al oeste de Moscú y golpea la lona de la tienda como un puño. Dentro, una estufa de hierro crepita y huele a tabaco barato y a fieltro mojado. A lo lejos, hacia Volokolamsk, la artillería retumba sin descanso.\nEl sargento Mijaíl Sokolov, maestro de escuela en Tula hasta el verano, limpia el cerrojo de su fusil con un trapo. Cuenta a sus hombres sin levantar la vista: once. Ayer eran catorce.\nTimur Ajmétov, el ametrallador, engrasa su fusil ametrallador en silencio. Vino al frente con la 316.ª División del general Panfílov, desde las estepas de Kazajistán donde se crio entre caballos. Habla poco ruso y canta mucho en kazajo, siempre en voz baja.\nEn un rincón, Yasha Ginzburg, estudiante de Física de diecinueve años, se sube las gafas con los dedos entumecidos y escribe en un cuaderno. «Sargento, ¿cómo se llama este pueblo? Quiero acordarme.»\n«No hace falta acordarse de los pueblos, Yasha. Hace falta acordarse de la gente.»\nEl brigada Kuzmá Belov, que ya hizo la otra guerra, la de mil novecientos catorce, sirve té de una tetera abollada. «Bebed caliente. Mañana vienen los tanques, y el té no espera a nadie.»\nAlguien ríe. Fuera empieza a caer aguanieve sobre las trincheras. Moscú está a poco más de cien kilómetros, y detrás ya no queda sitio adonde retroceder.\nAsí empieza el camino de la sección de Sokolov. Será largo: cuatro inviernos, miles de kilómetros, una ciudad en llamas a orillas del Volga y otra en ruinas al final. Por el camino se les unirá una tiradora que no olvida nada. No todos llegarán.",
+    "en": "Listen. The October wind whistles over the fields west of Moscow and beats against the tent canvas like a fist. Inside, an iron stove crackles, and the air smells of cheap tobacco and wet felt. Far off, towards Volokolamsk, the artillery rumbles without pause.\nSergeant Mikhail Sokolov, a schoolteacher in Tula until the summer, wipes his rifle bolt with a rag. He counts his men without looking up: eleven. Yesterday there were fourteen.\nTimur Akhmetov, the machine gunner, oils his light machine gun in silence. He came to the front with General Panfilov's 316th Division, from the Kazakh steppes where he grew up among horses. He speaks little Russian and sings a lot in Kazakh, always softly.\nIn a corner, Yasha Ginzburg, a nineteen-year-old physics student, pushes up his glasses with numb fingers and writes in a notebook. “Sergeant, what's this village called? I want to remember it.”\n“There's no need to remember villages, Yasha. Remember the people.”\nSergeant Major Kuzma Belov, who fought in the other war, the one in nineteen fourteen, pours tea from a dented kettle. “Drink it hot. The tanks come tomorrow, and tea waits for no one.”\nSomeone laughs. Outside, sleet begins to fall on the trenches. Moscow is little more than a hundred kilometres away, and behind them there is nowhere left to retreat.\nSo begins the road of Sokolov's section. It will be long: four winters, thousands of kilometres, a city in flames on the banks of the Volga and another in ruins at the end. Along the way they will be joined by a sniper who forgets nothing. Not all of them will make it."
+   },
+   "epilogo": {
+    "es": "Dos de mayo de mil novecientos cuarenta y cinco. Berlín ha capitulado. Por primera vez en cuatro años no se oye ningún disparo, y el silencio pesa más que el ruido. Vuelven las cosas pequeñas: un pájaro en un árbol partido, el agua que corre por una calle, unos pasos que no tienen prisa.\nLas paredes del Reichstag están llenas de nombres escritos con carbón, con tiza, con la punta de una bayoneta. Soldados de toda la Unión firman donde pueden: de Kiev, de Taskent, de Arjánguelsk, de Almá-Atá.\nSokolov busca un trozo de pared libre. Escribe despacio, con su letra de maestro, los nombres de la sección: los de los vivos y los de los que se quedaron en el camino. Al final escribe uno más: «Kuzmá Petróvich Belov. De Volokolamsk a aquí.»\nTimur escribe su nombre en kazajo y, debajo, dibuja un caballo pequeño. Yasha copia en su cuaderno todo lo que lee en la pared. «Alguien tendrá que contarlo», dice. «Y quiero que lo cuenten bien.»\nAnna llega la última. Tiene veintidós años y el pelo cortado por ella misma. Escribe solo: «Stalingrado, fábrica de tractores.» Luego se queda mirando esas palabras mucho rato.\n«¿Y ahora qué, sargento?», pregunta Yasha.\nSokolov se guarda el lápiz en el bolsillo. Piensa en su escuela, en las pizarras, en los niños que habrán crecido sin él. Piensa en los millones de personas que ya no volverán a ninguna parte.\n«Ahora volvemos a casa, Yasha. Y aprendemos a vivir con lo que hemos visto.»\nEn algún lugar de la ciudad, alguien toca un acordeón. Es una canción lenta y triste. Nadie la interrumpe.",
+    "en": "The second of May, nineteen forty-five. Berlin has surrendered. For the first time in four years there is not a single shot, and the silence weighs more than the noise. Small things come back: a bird in a shattered tree, water running down a street, footsteps in no hurry.\nThe walls of the Reichstag are covered in names, written in charcoal, in chalk, with the tip of a bayonet. Soldiers from every corner of the Union sign wherever they can: from Kiev, from Tashkent, from Arkhangelsk, from Alma-Ata.\nSokolov looks for a free patch of wall. He writes slowly, in his teacher's hand, the names of the section: the living and those left behind along the way. At the end he adds one more. “Kuzma Petrovich Belov. From Volokolamsk to here.”\nTimur writes his name in Kazakh and draws a small horse underneath. Yasha copies everything he reads on the wall into his notebook. “Someone will have to tell it,” he says. “And I want it told properly.”\nAnna arrives last. She is twenty-two, her hair cut short by her own hand. She writes only: “Stalingrad, tractor factory.” Then she stands looking at those words for a long time.\n“What now, Sergeant?” Yasha asks.\nSokolov puts the pencil in his pocket. He thinks of his school, of the blackboards, of the children who will have grown up without him. He thinks of the millions of people who will never go home anywhere.\n“Now we go home, Yasha. And we learn to live with what we've seen.”\nSomewhere in the city, someone is playing an accordion. It is a slow, sad song. Nobody interrupts it."
+   },
+   "misiones": [
+    {
+     "mapa": "h_moscu",
+     "plantilla": "defensa",
+     "equipo": "A",
+     "dificultad": "facil",
+     "semilla": 33001,
+     "bots": 10,
+     "hora": "dia",
+     "clima": "lluvia",
+     "nombre": {
+      "es": "El barro de Volokolamsk",
+      "en": "The Mud of Volokolamsk"
+     },
+     "capitulo": {
+      "es": "Capítulo 1",
+      "en": "Chapter 1"
+     },
+     "narracion_inicio": {
+      "es": "Llueve aguanieve sobre Volokolamsk. Los caminos son un barro espeso que se traga las botas hasta el tobillo, y cada paso suena a chapoteo cansado. Desde el oeste llega el rugido sordo de los motores alemanes y, a ratos, el silbido de un proyectil que revienta en los huertos.\nEs finales de octubre de mil novecientos cuarenta y uno. La 316.ª División del general Panfílov, llegada de Kazajistán hace pocas semanas, sostiene la carretera que lleva a Moscú.\nEl brigada Belov reparte cartuchos de una caja de madera. «Cinco peines por cabeza. Contadlos, que no hay más.»\nTimur Ajmétov apoya el fusil ametrallador en el alféizar de una casa quemada. «Sargento, en mi tierra no hay este barro. Aquí parece que el suelo quiere comernos.»\n«Pues que se coma también sus tanques», gruñe Belov.\nYasha Ginzburg, con los auriculares torcidos, levanta la mano. «El batallón ordena aguantar la entrada del pueblo y el depósito de munición hasta que salga el último carro de heridos.»\nSokolov asiente. Huele a humo mojado. «Ya lo habéis oído. Nadie se mueve hasta que pase el último carro.»",
+      "en": "Sleet is falling on Volokolamsk. The roads are thick mud that swallows boots to the ankle, and every step is a weary squelch. From the west comes the dull roar of German engines and, now and then, the whistle of a shell bursting in the vegetable gardens.\nIt is late October, nineteen forty-one. General Panfilov's 316th Division, which arrived from Kazakhstan only weeks ago, is holding the road to Moscow.\nSergeant Major Belov hands out cartridges from a wooden crate. “Five clips each. Count them, there aren't any more.”\nTimur Akhmetov rests his machine gun on the sill of a burnt-out house. “Sergeant, we don't have mud like this back home. Here the ground wants to eat us.”\n“Then let it eat their tanks as well,” Belov growls.\nYasha Ginzburg, his headphones askew, raises a hand. “Battalion orders: hold the edge of the village and the ammunition dump until the last cart of wounded is out.”\nSokolov nods. The air smells of wet smoke. “You heard him. Nobody moves until the last cart is through.”"
+     },
+     "narracion_fin": {
+      "es": "El último carro de heridos se pierde por la carretera del este, con las ruedas chirriando en el barro. La sección se retira la última, de casa en casa, mientras el pueblo arde a su espalda. Volokolamsk caerá en pocos días, pero estas horas han servido: detrás de ellos ya está cavada otra línea. Yasha escribe en su cuaderno con letra temblorosa. Belov le pone una mano en el hombro. «Hoy no hemos perdido, chico. Hoy hemos ganado tiempo.»",
+      "en": "The last cart of wounded disappears down the eastern road, its wheels squealing in the mud. The section pulls out last, house by house, while the village burns behind them. Volokolamsk will fall within days, but these hours have counted: another line has already been dug behind them. Yasha writes in his notebook with a shaking hand. Belov rests a hand on his shoulder. “We didn't lose today, lad. Today we bought time.”"
+     },
+     "briefing": {
+      "es": "Finales de octubre de 1941. La 316.ª División de Fusileros defiende Volokolamsk, en la carretera de Moscú. Aguanta la posición del pueblo, protege el depósito de munición del ataque alemán y abate a los atacantes mientras se evacúa a los heridos. El barro frena a los tanques, pero no a la infantería: escucha los motores para saber por dónde llegan.",
+      "en": "Late October 1941. The 316th Rifle Division is defending Volokolamsk on the Moscow road. Hold the village position, protect the ammunition dump from the German attack and cut down the attackers while the wounded are evacuated. The mud slows the tanks but not the infantry: listen to the engines to know where they are coming from."
+     }
+    },
+    {
+     "mapa": "h_moscu",
+     "plantilla": "emboscada",
+     "equipo": "A",
+     "dificultad": "facil",
+     "semilla": 33002,
+     "bots": 12,
+     "hora": "noche",
+     "clima": "despejado",
+     "nombre": {
+      "es": "Esquís en la noche",
+      "en": "Skis in the Night"
+     },
+     "capitulo": {
+      "es": "Capítulo 2",
+      "en": "Chapter 2"
+     },
+     "narracion_inicio": {
+      "es": "Treinta grados bajo cero. La nieve cruje como cristal bajo los esquís y el aliento se congela en la bufanda. No hay luna, pero las estrellas bastan para ver la línea negra del bosque. Muy lejos ladra un perro en una aldea vacía.\nEs diciembre de mil novecientos cuarenta y uno. El Ejército Rojo ha pasado al contraataque delante de Moscú, y los alemanes, sin ropa de invierno, retroceden por las carreteras heladas. La división del general Panfílov, que murió en noviembre, se llama ahora 8.ª de la Guardia, y persigue a las columnas enemigas hacia el oeste.\nLa sección lleva batas blancas sobre el capote. Timur desliza los esquís sin ruido. «Esto sí lo entiendo. Es como cazar zorros en la estepa.»\nYasha tirita junto a la radio. «Los exploradores dicen que una columna en retirada pasará por el cruce de Dubosekovo antes del alba.»\nSokolov conoce el cruce: allí, en noviembre, cayeron muchos compañeros frente a los tanques. «Esperaremos en la linde del bosque. Nadie dispara hasta que yo lo diga.»\nBelov se frota los guantes. «Y luego, rápido. Con este frío, hasta las balas tienen prisa.»",
+      "en": "Thirty below zero. The snow crunches like glass under the skis, and breath freezes in the scarves. There is no moon, but the stars are enough to make out the black edge of the forest. Far away, a dog barks in an empty village.\nIt is December, nineteen forty-one. The Red Army has gone over to the counter-attack before Moscow, and the Germans, without winter clothing, are falling back along the frozen roads. The division of General Panfilov, who was killed in November, is now called the 8th Guards, and it is chasing the enemy columns westwards.\nThe section wears white smocks over their greatcoats. Timur glides on his skis without a sound. “This I understand. It's like hunting foxes on the steppe.”\nYasha shivers beside the radio. “The scouts say a retreating column will pass the Dubosekovo crossing before dawn.”\nSokolov knows that crossing: in November, many comrades fell there in front of the tanks. “We wait at the edge of the forest. Nobody fires until I say so.”\nBelov rubs his gloves together. “And then, fast. In this cold even the bullets are in a hurry.”"
+     },
+     "narracion_fin": {
+      "es": "Cuando el sol rojo asoma sobre la nieve, el cruce está en silencio. Hay camiones parados con el motor helado y caballos que relinchan sin dueño. Timur se acerca a uno y le habla en kazajo hasta que el animal se calma. Yasha informa por radio con voz ronca: «Cruce despejado. Seguimos hacia el oeste.» Es la primera vez desde junio que esas palabras salen de su radio. Nadie lo celebra; hace demasiado frío. Pero todos lo han oído.",
+      "en": "When the red sun rises over the snow, the crossing is silent. Lorries stand with frozen engines, and riderless horses whinny. Timur goes up to one and speaks to it in Kazakh until it calms down. Yasha reports over the radio in a hoarse voice: “Crossing clear. Moving on westwards.” It is the first time since June that those words have come out of his radio. Nobody celebrates; it is too cold. But everyone heard it."
+     },
+     "briefing": {
+      "es": "Diciembre de 1941, contraofensiva soviética delante de Moscú. De noche y con esquís, llega sin ser visto al cruce de Dubosekovo, tiende la emboscada a la columna alemana en retirada y aguanta su reacción. Espera a que se acerquen antes de abrir fuego: la sorpresa es tu mejor arma.",
+      "en": "December 1941, the Soviet counter-offensive before Moscow. At night and on skis, reach the Dubosekovo crossing unseen, ambush the retreating German column and hold out against their response. Let them come close before you open fire: surprise is your best weapon."
+     }
+    },
+    {
+     "mapa": "h_stalingrado",
+     "plantilla": "supervivencia",
+     "equipo": "A",
+     "dificultad": "normal",
+     "semilla": 33003,
+     "bots": 14,
+     "hora": "dia",
+     "clima": "viento",
+     "nombre": {
+      "es": "La cota ciento dos",
+      "en": "Height One Hundred and Two"
+     },
+     "capitulo": {
+      "es": "Capítulo 3",
+      "en": "Chapter 3"
+     },
+     "narracion_inicio": {
+      "es": "De noche, el Volga suena como un animal enorme y negro. Las barcas cruzan bajo las bengalas, y cada vez que una se enciende, el río entero se vuelve blanco y empiezan los disparos. El agua salta alrededor. Alguien rema con la culata del fusil.\nSeptiembre de mil novecientos cuarenta y dos. Sokolov, Timur, Yasha y Belov salieron en verano del hospital y del depósito de reemplazos, y ahora pertenecen a la 13.ª División de Fusileros de la Guardia del general Rodímtsev, que cruza el río para salvar Stalingrado. La ciudad arde de punta a punta. Huele a petróleo quemado y a polvo de ladrillo.\nNada más pisar la orilla llega la orden: subir a Mamáyev Kurgán, la cota ciento dos, la colina que domina el río y que los alemanes acaban de tomar. Un regimiento de la división debe recuperar la cima y sostenerla.\nBelov escupe ceniza. «Una colina. Siempre es una colina.»\nYasha grita por encima del estruendo. «¡Los nuestros están arriba! ¡Hay que aguantar hasta que se atrinchere el resto!»\nTimur encaja el primer disco en el fusil ametrallador. «Pues aguantemos.»",
+      "en": "At night the Volga sounds like a huge black animal. The boats cross under the flares, and every time one bursts into light the whole river turns white and the shooting starts. Water leaps all around. Someone is paddling with his rifle butt.\nSeptember, nineteen forty-two. Sokolov, Timur, Yasha and Belov came out of hospital and the replacement depot over the summer, and they now belong to General Rodimtsev's 13th Guards Rifle Division, which is crossing the river to save Stalingrad. The city is burning from end to end. It smells of burning oil and brick dust.\nThe moment they step ashore the order comes: climb Mamayev Kurgan, Height one hundred and two, the hill that commands the river and that the Germans have just taken. One of the division's regiments must retake the summit and hold it.\nBelov spits out ash. “A hill. It's always a hill.”\nYasha shouts over the din. “Our lot are up top! We have to hold until the rest dig in!”\nTimur slots the first drum into the machine gun. “Then let's hold.”"
+     },
+     "narracion_fin": {
+      "es": "Al caer la tarde, la cima sigue en manos soviéticas, si se puede llamar cima a ese campo de cráteres donde no queda ni una brizna de hierba. La tierra está tan removida que parece arada. Timur tiene las manos quemadas por el cañón del arma. Belov cuenta a la sección dos veces, en voz baja, y la segunda vez no dice el número. Sokolov mira abajo, hacia el Volga. «Mientras sigamos aquí arriba, el río es nuestro.»",
+      "en": "By evening the summit is still in Soviet hands, if a field of craters without a single blade of grass can be called a summit. The earth is so churned it looks ploughed. Timur's hands are burnt from the gun barrel. Belov counts the section twice, under his breath, and the second time he doesn't say the number. Sokolov looks down towards the Volga. “As long as we're up here, the river is ours.”"
+     },
+     "briefing": {
+      "es": "Stalingrado, septiembre de 1942. La 13.ª División de la Guardia acaba de cruzar el Volga y un regimiento ha recuperado la cima de Mamáyev Kurgán. Resiste en la colina las oleadas de contraataques alemanes y abate a todos los enemigos que puedas. El viento arrastra humo y polvo: fíate del oído.",
+      "en": "Stalingrad, September 1942. The 13th Guards Division has just crossed the Volga, and one regiment has retaken the summit of Mamayev Kurgan. Hold the hill against waves of German counter-attacks and bring down as many enemies as you can. The wind carries smoke and dust: trust your ears."
+     }
+    },
+    {
+     "mapa": "h_stalingrado",
+     "plantilla": "francotirador",
+     "equipo": "A",
+     "dificultad": "normal",
+     "semilla": 33004,
+     "bots": 14,
+     "hora": "atardecer",
+     "clima": "despejado",
+     "nombre": {
+      "es": "El silo",
+      "en": "The Silo"
+     },
+     "capitulo": {
+      "es": "Capítulo 4",
+      "en": "Chapter 4"
+     },
+     "narracion_inicio": {
+      "es": "El elevador de grano es una torre de hormigón gris que se ve desde todo el sur de la ciudad. Dentro, el trigo arde despacio y el humo es tan espeso que casi se mastica. Se oye toser en todos los pisos. Fuera, los motores de los tanques alemanes rodean la torre como lobos.\nLa sección ha cruzado media ciudad cargada de cajas de munición para los guardias de la 35.ª División y los infantes de marina que defienden el silo. Con ellos llega alguien nuevo: una muchacha delgada con un fusil Mosin con mira telescópica, la soldado Anna Orlova. Trabajaba en la fábrica de tractores. Se presentó voluntaria cuando bombardearon su barrio.\nBelov la mira de arriba abajo. «¿Cuántos años tienes, hija?»\n«Los suficientes para ver de lejos, camarada brigada.»\nUn infante de marina con camiseta a rayas señala la escalera. «Desde arriba del todo se ve hasta la estación. Si los frenas allí, no llegan a la puerta.»\nAnna sube los escalones de dos en dos. Sokolov la sigue con la mirada. «Yasha, sube con ella y con la radio. Los demás cubrimos la entrada.»",
+      "en": "The grain elevator is a grey concrete tower visible from the whole south of the city. Inside, the wheat smoulders and the smoke is so thick you can almost chew it. Coughing echoes on every floor. Outside, the engines of German tanks circle the tower like wolves.\nThe section has crossed half the city carrying crates of ammunition for the Guardsmen of the 35th Division and the naval infantry defending the silo. With them comes someone new: a slight young woman carrying a Mosin rifle with a telescopic sight, Private Anna Orlova. She worked at the tractor factory. She volunteered when her neighbourhood was bombed.\nBelov looks her up and down. “How old are you, girl?”\n“Old enough to see a long way, Comrade Sergeant Major.”\nA marine in a striped vest points to the stairs. “From the very top you can see as far as the station. Stop them there and they never reach the door.”\nAnna takes the steps two at a time. Sokolov watches her go. “Yasha, go up with her and the radio. The rest of us cover the entrance.”"
+     },
+     "narracion_fin": {
+      "es": "Al anochecer, los atacantes se retiran entre el humo. En lo alto del silo, Anna baja la mira y respira por primera vez en horas. Ha llevado la cuenta en un cuaderno pequeño, con rayitas. Yasha la mira escribir y no pregunta nada. Belov sube con una lata de agua tibia. «Toma. Hoy te la has ganado.» En pocos días, los defensores tendrán que abrirse paso fuera de la torre en ruinas. Pero hoy, el silo ha aguantado.",
+      "en": "At nightfall the attackers fall back through the smoke. At the top of the silo, Anna lowers her sight and breathes for the first time in hours. She has kept count in a small notebook, with little strokes. Yasha watches her write and asks nothing. Belov climbs up with a tin of lukewarm water. “Here. You've earned it today.” Within days the defenders will have to fight their way out of the ruined tower. But today, the silo held."
+     },
+     "briefing": {
+      "es": "Stalingrado, septiembre de 1942. Guardias e infantes de marina defienden el elevador de grano, en el sur de la ciudad. Sube a lo más alto del silo y, con el fusil de precisión, frena las oleadas alemanas que avanzan hacia la torre. Si alguna llega a la entrada, la posición caerá.",
+      "en": "Stalingrad, September 1942. Guardsmen and naval infantry are defending the grain elevator in the south of the city. Climb to the top of the silo and use your sniper rifle to stop the German waves advancing on the tower. If any of them reach the entrance, the position will fall."
+     }
+    },
+    {
+     "mapa": "h_stalingrado",
+     "plantilla": "asalto",
+     "equipo": "A",
+     "dificultad": "normal",
+     "semilla": 33005,
+     "bots": 16,
+     "hora": "noche",
+     "clima": "despejado",
+     "nombre": {
+      "es": "La casa del sargento Pávlov",
+      "en": "Sergeant Pavlov's House"
+     },
+     "capitulo": {
+      "es": "Capítulo 5",
+      "en": "Chapter 5"
+     },
+     "narracion_inicio": {
+      "es": "En el centro de Stalingrado ya no hay calles, solo montañas de ladrillo y esqueletos de edificios. Se oye el goteo de las tuberías rotas, el chasquido de los cristales bajo las botas y, de vez en cuando, una voz en alemán a pocos metros, al otro lado de una pared.\nEs finales de septiembre. Junto a la plaza del 9 de Enero, una casa de cuatro pisos sigue en pie y domina todo el barrio. El 42.º Regimiento de la Guardia ha mandado a un grupo pequeño, al mando del sargento Yákov Pávlov, a tomarla. La sección de Sokolov debe limpiar los alrededores para que puedan quedarse: la casa, el molino y la plaza que hay más allá.\nEl general Chuikov lo ha dicho claro: hay que pegarse al enemigo, tan cerca que sus aviones no puedan bombardear sin alcanzar a los suyos.\nAnna se ajusta el gorro. «Conozco este barrio. Había una fuente donde jugaban los niños.»\nTimur la mira. «Volverán a jugar.»\nBelov reparte granadas. «Primero la granada, luego tú. Siempre en ese orden.»",
+      "en": "In the centre of Stalingrad there are no streets any more, only mountains of brick and the skeletons of buildings. You can hear broken pipes dripping, glass crunching under boots and, now and then, a German voice a few metres away on the other side of a wall.\nIt is late September. Beside the Ninth of January Square, a four-storey house is still standing and dominates the whole district. The 42nd Guards Regiment has sent a small group under Sergeant Yakov Pavlov to take it. Sokolov's section must clear the surroundings so they can stay: the house, the mill and the square beyond.\nGeneral Chuikov has made it clear: stay close to the enemy, so close that his planes cannot bomb without hitting their own.\nAnna straightens her cap. “I know this neighbourhood. There was a fountain where the children played.”\nTimur looks at her. “They'll play there again.”\nBelov hands out grenades. “Grenade first, then you. Always in that order.”"
+     },
+     "narracion_fin": {
+      "es": "Al amanecer, desde la casa de cuatro pisos llegan golpes de pico y pala: los hombres de Pávlov abren troneras y minan los accesos. Pronto llegarán más soldados, con ametralladoras y fusiles antitanque, de muchos pueblos distintos de la Unión. Aguantarán allí casi dos meses. Anna mira el barrio vacío, donde estaba la fuente. Sokolov le da un trozo de pan duro. «Come. Esta casa ya no se la llevan.»",
+      "en": "At dawn, the sound of picks and shovels comes from the four-storey house: Pavlov's men are knocking out firing slits and mining the approaches. Soon more soldiers will arrive, with machine guns and anti-tank rifles, from many different peoples of the Union. They will hold out there for almost two months. Anna looks out over the empty district where the fountain used to be. Sokolov hands her a piece of stale bread. “Eat. They won't take this house now.”"
+     },
+     "briefing": {
+      "es": "Stalingrado, finales de septiembre de 1942. Con la noche, toma la casa de Pávlov, el molino de Gerhardt y la plaza del Primero de Mayo, y aguanta en la plaza el contraataque. Es la guerra de las ruinas: habitación por habitación, con granadas y subfusiles, y con el enemigo siempre a pocos metros.",
+      "en": "Stalingrad, late September 1942. Under cover of darkness, take Pavlov's House, Gerhardt's Mill and the First of May Square, then hold the square against the counter-attack. This is war in the ruins: room by room, with grenades and submachine guns, the enemy always a few metres away."
+     }
+    },
+    {
+     "mapa": "h_stalingrado",
+     "plantilla": "duelo",
+     "equipo": "A",
+     "dificultad": "normal",
+     "semilla": 33006,
+     "bots": 12,
+     "hora": "noche",
+     "clima": "niebla",
+     "nombre": {
+      "es": "La nave número siete",
+      "en": "Workshop Number Seven"
+     },
+     "capitulo": {
+      "es": "Capítulo 6",
+      "en": "Chapter 6"
+     },
+     "narracion_inicio": {
+      "es": "Noviembre. La primera nieve cae sobre las ruinas y amortigua todos los sonidos. Por eso se oye tan bien el disparo único que llega cada mañana desde la fábrica de tractores, y el silencio que viene después.\nUn tirador alemán caza a los soldados que cruzan los patios. Lleva ya demasiados. En las trincheras se cuentan historias de un gran duelo entre Vasili Záitsev y un as enemigo; nadie sabe cuánto hay de verdad en ellas. Esto no es una historia: es la fábrica donde Anna Orlova trabajaba antes de la guerra.\n«Conozco cada nave», le dice a Sokolov en voz baja. «Sé dónde da el sol por la mañana y dónde queda la sombra.»\n«Él también lo sabe.»\n«Por eso iré de noche, con la niebla. Tiene un observador que guía a su artillería. Si cae uno, el otro se queda ciego.»\nYasha le ofrece una linterna por costumbre, se da cuenta de lo absurdo y se ríe nervioso. Belov le cose un desgarrón de la bata blanca. Timur no dice nada; le pone en la mano un terrón de azúcar.\nAnna se cuelga el fusil y desaparece entre los escombros.",
+      "en": "November. The first snow falls on the ruins and muffles every sound. That is why the single shot that comes each morning from the tractor factory is so easy to hear, and the silence afterwards.\nA German sniper is hunting the soldiers who cross the yards. He has already taken too many. In the trenches there are stories of a great duel between Vasily Zaitsev and an enemy ace; nobody knows how much of them is true. This is not a story: this is the factory where Anna Orlova worked before the war.\n“I know every workshop,” she tells Sokolov quietly. “I know where the morning sun falls and where the shadow stays.”\n“So does he.”\n“That's why I'll go at night, in the fog. He has an observer directing his artillery. If one goes down, the other is blind.”\nYasha offers her a torch out of habit, realises how absurd that is and laughs nervously. Belov stitches a tear in her white smock. Timur says nothing; he presses a lump of sugar into her hand.\nAnna slings her rifle and vanishes into the rubble."
+     },
+     "narracion_fin": {
+      "es": "Antes del alba, Anna vuelve arrastrándose por la misma zanja, con la bata gris de hollín. No cuenta nada. Escribe dos rayitas en el cuaderno y, al lado, por primera vez, unas palabras: «Nave siete.» Pocos días después, el diecinueve de noviembre, el suelo tiembla al norte y al sur de la ciudad: empieza la Operación Urano. Yasha lo oye por la radio antes que nadie. «Los están rodeando. A todos.»",
+      "en": "Before dawn Anna crawls back along the same trench, her smock grey with soot. She says nothing. She makes two strokes in her notebook and, next to them, for the first time, a few words: “Workshop seven.” A few days later, on the nineteenth of November, the ground shakes north and south of the city: Operation Uranus has begun. Yasha hears it on the radio before anyone else. “They're being surrounded. All of them.”"
+     },
+     "briefing": {
+      "es": "Stalingrado, noviembre de 1942. Sola, de noche y con niebla, pasa sin ser vista junto al viejo elevador de grano, localiza al tirador alemán que domina la fábrica de tractores y neutralízalo, y después acaba con su observador de artillería. Un solo error y te descubrirán: muévete agachada y escucha antes de disparar.",
+      "en": "Stalingrad, November 1942. Alone, at night and in fog, slip unseen past the old grain elevator, find and neutralise the German sniper who dominates the tractor factory, and then deal with his artillery observer. One mistake and you will be found: stay low and listen before you shoot."
+     }
+    },
+    {
+     "mapa": "h_prokhorovka",
+     "plantilla": "cazacarros",
+     "equipo": "B",
+     "dificultad": "dificil",
+     "semilla": 33007,
+     "bots": 18,
+     "hora": "dia",
+     "clima": "tormenta",
+     "nombre": {
+      "es": "Trigo y acero",
+      "en": "Wheat and Steel"
+     },
+     "capitulo": {
+      "es": "Capítulo 7",
+      "en": "Chapter 7"
+     },
+     "narracion_inicio": {
+      "es": "Doce de julio de mil novecientos cuarenta y tres. Amanece caliente sobre la estepa de Kursk. El trigo llega a la cintura y huele a polvo y a gasóleo. Y luego empieza el ruido: cientos de motores a la vez, un rugido que no viene de ningún sitio y de todos, que hace vibrar el casco y los dientes.\nLa división de la sección forma ahora parte del 5.º Ejército de la Guardia, cavado en los campos junto a Prójorovka. Delante, el II Cuerpo Panzer de las SS intenta abrirse paso hacia la estación. Detrás, los T-34 del 5.º Ejército de Tanques de la Guardia salen a su encuentro a toda velocidad, para acortar la distancia con los Tiger.\nTimur ha cambiado la ametralladora por un fusil antitanque, largo como un remo. Belov le carga los cartuchos. «Al costado, Timur. Nunca de frente.»\nAnna vigila el trigo por la mira. «Viene infantería detrás de los blindados.»\nYasha grita, y por primera vez su voz no tiembla. «¡Orden: destruir los blindados que lleguen a la línea y asegurar Prójorovka!»\nPor el oeste el cielo se oscurece. Va a haber tormenta. Sokolov se ajusta el casco. «Que llueva. El barro también lucha.»",
+      "en": "The twelfth of July, nineteen forty-three. Dawn comes hot over the Kursk steppe. The wheat is waist-high and smells of dust and diesel. And then the noise begins: hundreds of engines at once, a roar that comes from nowhere and everywhere, rattling helmets and teeth.\nThe section's division is now part of the 5th Guards Army, dug into the fields beside Prokhorovka. Ahead, the II SS Panzer Corps is trying to force its way to the station. Behind, the T-34s of the 5th Guards Tank Army race out to meet them at full speed, to close the distance with the Tigers.\nTimur has swapped his machine gun for an anti-tank rifle as long as an oar. Belov loads the cartridges for him. “The side, Timur. Never head-on.”\nAnna watches the wheat through her scope. “There's infantry behind the armour.”\nYasha shouts, and for the first time his voice does not shake. “Orders: destroy any armour that reaches the line and secure Prokhorovka!”\nTo the west the sky is darkening. A storm is coming. Sokolov tightens his helmet. “Let it rain. The mud fights too.”"
+     },
+     "narracion_fin": {
+      "es": "Al anochecer, la estepa está sembrada de hierros que arden. Los dos bandos han perdido muchísimo y ninguno ha pasado. La lluvia cae sobre los carros quemados con un siseo que no se olvida. Belov se sienta junto a Timur, que tiene la cara negra de pólvora. «¿Cuántos, hijo?» «No lo sé, brigada. No quiero saberlo.» Yasha escribe a la luz de los relámpagos. Al día siguiente, el mando alemán suspende su ofensiva. Ya no volverá a atacar así en el Este.",
+      "en": "By nightfall the steppe is strewn with burning iron. Both sides have lost a great deal, and neither has broken through. Rain falls on the burnt-out tanks with a hiss no one forgets. Belov sits down beside Timur, whose face is black with powder. “How many, son?” “I don't know, Sergeant Major. I don't want to know.” Yasha writes by the light of the lightning. The next day the German command calls off its offensive. It will never attack like this in the East again."
+     },
+     "briefing": {
+      "es": "Prójorovka, 12 de julio de 1943, en plena batalla de Kursk. La infantería del 5.º Ejército de la Guardia defiende los accesos a la estación. Destruye los blindados alemanes que lleguen a la línea, mejor por el costado o por detrás, y asegura Prójorovka. La tormenta de la tarde convertirá el suelo en barro.",
+      "en": "Prokhorovka, 12 July 1943, at the height of the Battle of Kursk. The infantry of the 5th Guards Army is defending the approaches to the station. Destroy the German armour that reaches the line, preferably from the side or rear, and secure Prokhorovka. The afternoon storm will turn the ground to mud."
+     }
+    },
+    {
+     "mapa": "h_bagration",
+     "plantilla": "contrafrancotirador",
+     "equipo": "A",
+     "dificultad": "dificil",
+     "semilla": 33008,
+     "bots": 16,
+     "hora": "dia",
+     "clima": "despejado",
+     "nombre": {
+      "es": "Los tejados de Bobruisk",
+      "en": "The Rooftops of Bobruisk"
+     },
+     "capitulo": {
+      "es": "Capítulo 8",
+      "en": "Chapter 8"
+     },
+     "narracion_inicio": {
+      "es": "Bielorrusia, finales de junio de mil novecientos cuarenta y cuatro. Hace calor y zumban los mosquitos de los pantanos. Hace una semana, la sección cruzó ciénagas que el enemigo creía intransitables, por caminos de troncos que los zapadores tendían de noche. Se oía crujir la madera bajo las ruedas de los cañones y chapotear a los caballos.\nLa Operación Bagration avanza más deprisa que ninguna ofensiva anterior. El 1.º Frente Bielorruso ha cercado Bobruisk, y dentro de la ciudad hay miles de soldados alemanes atrapados junto al río Berézina.\nPero la sección no puede avanzar por la calle principal: alguien dispara desde los tejados. Un tiro, una baja, silencio.\nAnna, que ahora lleva galones de sargento menor, se tumba detrás de un carro volcado. «Son varios. Uno en el campanario, otro en el depósito de agua. Los demás cambian de sitio.»\nBelov se seca el sudor de la frente. «Tú que tienes buen oído, cuéntalos.»\nSokolov le pasa los prismáticos a Yasha. «Marca cada disparo en el plano. Cuando sepamos dónde están todos, entramos.»",
+      "en": "Belorussia, late June, nineteen forty-four. It is hot and the swamp mosquitoes are whining. A week ago the section crossed marshes the enemy thought impassable, along log roads the sappers laid at night. You could hear the timber creak under the gun wheels and the horses splashing.\nOperation Bagration is advancing faster than any offensive before it. The 1st Belorussian Front has encircled Bobruisk, and inside the town thousands of German soldiers are trapped beside the Berezina river.\nBut the section cannot advance up the main street: someone is firing from the rooftops. One shot, one casualty, silence.\nAnna, now wearing the stripes of a junior sergeant, drops down behind an overturned cart. “There are several. One in the bell tower, another in the water tower. The rest keep moving.”\nBelov wipes the sweat from his brow. “You've got the good ears. Count them.”\nSokolov passes the binoculars to Yasha. “Mark every shot on the map. Once we know where they all are, we go in.”"
+     },
+     "narracion_fin": {
+      "es": "Al caer el último tirador, las calles de Bobruisk se llenan de soldados soviéticos y de vecinos que salen de los sótanos con los ojos entornados por la luz. Una anciana le da a Belov un huevo cocido envuelto en un pañuelo, y él se lo pasa a Yasha sin decir nada. Esa noche, el cerco se cierra del todo. Belov se sienta a fumar junto a Sokolov. «Tres años para volver aquí, Misha. Ahora iremos rápido.»",
+      "en": "When the last sniper falls, the streets of Bobruisk fill with Soviet soldiers and with townspeople coming up from the cellars, squinting at the light. An old woman gives Belov a boiled egg wrapped in a handkerchief, and he passes it to Yasha without a word. That night the encirclement closes completely. Belov sits down to smoke beside Sokolov. “Three years to get back here, Misha. Now we'll move fast.”"
+     },
+     "briefing": {
+      "es": "Bobruisk, finales de junio de 1944, durante la Operación Bagration. Varios tiradores alemanes escondidos en lo alto frenan el avance de tu compañía. Localízalos por el sonido de sus disparos, neutralízalos uno a uno y toma Bobruisk. No te quedes quieto en campo abierto.",
+      "en": "Bobruisk, late June 1944, during Operation Bagration. Several German snipers hidden up high are holding up your company. Locate them by the sound of their shots, neutralise them one by one and take Bobruisk. Don't stand still in the open."
+     }
+    },
+    {
+     "mapa": "h_bagration",
+     "plantilla": "rescate",
+     "equipo": "A",
+     "dificultad": "dificil",
+     "semilla": 33009,
+     "bots": 14,
+     "hora": "noche",
+     "clima": "niebla",
+     "nombre": {
+      "es": "El piloto del Ilyushin",
+      "en": "The Ilyushin Pilot"
+     },
+     "capitulo": {
+      "es": "Capítulo 9",
+      "en": "Chapter 9"
+     },
+     "narracion_inicio": {
+      "es": "Noche del dos de julio. Las noches de verano en Bielorrusia son cortas y claras, pero esta vez la niebla sube del río y lo cubre todo de algodón. Se oyen camiones alemanes en retirada, motores que tosen, órdenes en voz baja y, muy lejos, el retumbo de los cañones que se acercan a Minsk.\nPor la tarde, un avión de ataque Ilyushin Il-2 cayó envuelto en humo junto a las vías, cerca de la estación. Los partisanos dicen que el piloto está vivo, herido, escondido en una caseta del ferrocarril, y que una patrulla alemana lo busca casa por casa.\n«Mañana entraremos en Minsk», dice Sokolov. «Pero mañana puede ser tarde para él.»\nVa con un grupo pequeño: Anna, Timur y Yasha. Belov se queda con el resto de la sección, refunfuñando. «Volved todos, ¿me oís? No pienso escribir más cartas a ninguna madre.»\nTimur se ata trapos en las botas para no hacer ruido. Anna deja el fusil de mira y coge un subfusil. Yasha se cuelga la radio a la espalda.\n«Primero, el puente de la carretera, sin que nadie nos vea», susurra Sokolov. «Luego, la estación.»",
+      "en": "The night of the second of July. Summer nights in Belorussia are short and light, but this time fog rises from the river and covers everything like cotton wool. You can hear German lorries retreating, coughing engines, orders given quietly and, far away, the rumble of guns closing in on Minsk.\nThat afternoon an Ilyushin Il-2 attack plane went down trailing smoke beside the railway, near the station. The partisans say the pilot is alive but wounded, hiding in a railway hut, and that a German patrol is searching for him house by house.\n“Tomorrow we'll be in Minsk,” Sokolov says. “But tomorrow may be too late for him.”\nHe takes a small group: Anna, Timur and Yasha. Belov stays behind with the rest of the section, grumbling. “Come back, all of you, do you hear? I'm not writing any more letters to anyone's mother.”\nTimur ties rags around his boots to muffle his steps. Anna leaves her scoped rifle and takes a submachine gun. Yasha slings the radio on his back.\n“First the road bridge, without anyone seeing us,” Sokolov whispers. “Then the station.”"
+     },
+     "narracion_fin": {
+      "es": "El piloto es un muchacho de Sarátov con la pierna rota y la cara negra de aceite. No deja de dar las gracias en voz baja mientras Timur lo carga a la espalda. Al amanecer, los primeros tanques soviéticos entran en Minsk. La ciudad está casi toda en ruinas; tres años de ocupación han dejado heridas que no se ven desde un tanque. Yasha lo apunta todo. Dos semanas después verá en un periódico a decenas de miles de prisioneros alemanes desfilando por las calles de Moscú.",
+      "en": "The pilot is a lad from Saratov with a broken leg and a face black with oil. He keeps whispering his thanks while Timur carries him on his back. At dawn the first Soviet tanks roll into Minsk. The city is almost entirely in ruins; three years of occupation have left wounds you cannot see from a tank. Yasha writes it all down. Two weeks later he will see a newspaper photograph of tens of thousands of German prisoners marching through the streets of Moscow."
+     },
+     "briefing": {
+      "es": "Afueras de Minsk, noche del 2 de julio de 1944. Un piloto soviético derribado se esconde cerca de la estación, en territorio todavía enemigo. Llega sin ser visto al puente de la carretera, encuentra al piloto y tráelo de vuelta con vida. Es una misión de sigilo: si salta la alarma, llegarán refuerzos alemanes.",
+      "en": "Outskirts of Minsk, night of 2 July 1944. A downed Soviet pilot is hiding near the station, in territory still held by the enemy. Reach the road bridge unseen, find the pilot and bring him back alive. This is a stealth mission: if the alarm goes up, German reinforcements will arrive."
+     }
+    },
+    {
+     "mapa": "h_seelow",
+     "plantilla": "golpe_de_mano",
+     "equipo": "A",
+     "dificultad": "dificil",
+     "semilla": 33010,
+     "bots": 16,
+     "hora": "noche",
+     "clima": "niebla",
+     "nombre": {
+      "es": "Los reflectores",
+      "en": "The Searchlights"
+     },
+     "capitulo": {
+      "es": "Capítulo 10",
+      "en": "Chapter 10"
+     },
+     "narracion_inicio": {
+      "es": "Tres de la madrugada del dieciséis de abril de mil novecientos cuarenta y cinco. Miles de cañones disparan a la vez a orillas del Oder y la tierra entera tiembla. Luego, de golpe, se encienden ciento cuarenta y tres reflectores apuntando al frente. Querían cegar al enemigo, pero la luz rebota en la niebla y en el humo, y deslumbra también a los propios atacantes.\nLa sección avanza por el Oderbruch, un valle llano y encharcado, cortado por diques y canales. Delante se levanta la escarpa de las colinas de Seelow. Arriba esperan los cañones del 9.º Ejército alemán.\nLa orden es para un grupo pequeño: colarse entre los diques, volar la central de comunicaciones que dirige el fuego enemigo y alcanzar al comandante de la guarnición en la estación de Seelow. Sin él y sin teléfonos, la defensa quedará sorda.\nBelov se ajusta el casco con manos que ya tiemblan un poco. «Cuatro años, Misha. Desde Volokolamsk.»\n«Y setenta kilómetros hasta Berlín, Kuzmá Petróvich.»\nAnna tapa la mira con un trapo para que no brille. Timur reza en kazajo. Yasha baja el volumen de la radio. «Silencio total a partir de aquí.»",
+      "en": "Three in the morning, the sixteenth of April, nineteen forty-five. Thousands of guns fire at once along the Oder, and the whole earth shakes. Then, suddenly, a hundred and forty-three searchlights blaze towards the front. They were meant to blind the enemy, but the light bounces off the fog and smoke and dazzles the attackers too.\nThe section moves through the Oderbruch, a flat, waterlogged valley cut by dykes and canals. Ahead rises the escarpment of the Seelow Heights. At the top wait the guns of the German Ninth Army.\nThe order is for a small group: slip between the dykes, blow up the communications centre directing the enemy fire and reach the garrison commander at Seelow station. Without him and without telephones, the defence will be deaf.\nBelov straps on his helmet with hands that have begun to shake a little. “Four years, Misha. Since Volokolamsk.”\n“And seventy kilometres to Berlin, Kuzma Petrovich.”\nAnna covers her scope with a rag so it won't glint. Timur prays in Kazakh. Yasha turns the radio down. “Total silence from here on.”"
+     },
+     "narracion_fin": {
+      "es": "Cuando amanece, la estación de Seelow está en silencio y los cables del puesto alemán cuelgan arrancados. Pero en el último dique, una ráfaga ha alcanzado a Kuzmá Belov. Muere en brazos de Sokolov, con la radio de Yasha zumbando al lado. Sus últimas palabras son para el té: «Que no se enfríe.» Lo entierran junto a un canal, bajo un abedul, y Anna deja encima su gorro. Las colinas no caerán hasta tres días después. Berlín ya está cerca.",
+      "en": "When dawn comes, Seelow station is silent and the cables of the German post hang torn out. But on the last dyke a burst of fire has caught Kuzma Belov. He dies in Sokolov's arms, with Yasha's radio humming beside them. His last words are about the tea: “Don't let it go cold.” They bury him by a canal, under a birch tree, and Anna leaves her cap on the grave. The Heights will not fall for another three days. Berlin is close now."
+     },
+     "briefing": {
+      "es": "Colinas de Seelow, madrugada del 16 de abril de 1945. Un grupo pequeño debe cegar la defensa alemana antes del gran asalto. Vuela la central de comunicaciones junto a los diques del Oderbruch, elimina al comandante de la guarnición en la estación de Seelow y aguanta hasta que llegue el resto de la compañía. Muévete agachado y en silencio mientras puedas.",
+      "en": "Seelow Heights, before dawn on 16 April 1945. A small group must blind the German defence before the great assault. Blow up the communications centre by the Oderbruch dykes, eliminate the garrison commander at Seelow station and hold on until the rest of the company arrives. Stay low and silent for as long as you can."
+     }
+    },
+    {
+     "mapa": "h_berlin",
+     "plantilla": "vigia",
+     "equipo": "A",
+     "dificultad": "dificil",
+     "semilla": 33011,
+     "bots": 20,
+     "hora": "atardecer",
+     "clima": "despejado",
+     "nombre": {
+      "es": "El puente Moltke",
+      "en": "The Moltke Bridge"
+     },
+     "capitulo": {
+      "es": "Capítulo 11",
+      "en": "Chapter 11"
+     },
+     "narracion_inicio": {
+      "es": "Berlín, veintiocho de abril. La ciudad entera arde. El humo tapa el sol a mediodía y al atardecer el cielo es de un color cobre sucio. Se oyen los cohetes de los Katiusha, derrumbes lejanos, el agua que gotea de las tuberías reventadas y, en los sótanos, voces de civiles que no se atreven a salir.\nLo que queda de la sección forma parte ahora de la 150.ª División de Fusileros, en el 3.er Ejército de Choque. Delante está el río Spree y, sobre él, el puente Moltke, dañado por una voladura y lleno de barricadas. Al otro lado se alza el enorme Ministerio del Interior, al que los soldados llaman la casa de Himmler, y más allá, el Reichstag.\nAnna sube a la última planta de un edificio sin tejado, con el fusil de mira. Ha pedido ir sola. «Desde aquí veo el puente entero. Os cubro hasta que lleguéis a la otra orilla y os hagáis fuertes.»\nTimur le deja un saco con munición. «No te asomes dos veces por el mismo hueco.»\nSokolov mira el agua oscura del Spree. Piensa en Belov. «Vamos a cruzar. Y vamos a quedarnos.»",
+      "en": "Berlin, the twenty-eighth of April. The whole city is burning. Smoke hides the sun at midday, and by evening the sky is a dirty copper colour. You can hear Katyusha rockets, distant collapses, water dripping from burst pipes and, in the cellars, the voices of civilians who dare not come out.\nWhat is left of the section now belongs to the 150th Rifle Division of the 3rd Shock Army. Ahead lies the river Spree and, across it, the Moltke Bridge, damaged by demolition charges and choked with barricades. On the far side stands the huge Ministry of the Interior, which the soldiers call Himmler's house, and beyond it, the Reichstag.\nAnna climbs to the top floor of a roofless building with her scoped rifle. She asked to go alone. “From here I can see the whole bridge. I'll cover you until you reach the other bank and dig in.”\nTimur leaves her a bag of ammunition. “Never look out of the same hole twice.”\nSokolov gazes at the dark water of the Spree. He thinks of Belov. “We're going to cross. And we're going to stay.”"
+     },
+     "narracion_fin": {
+      "es": "Al caer la noche, los primeros soldados soviéticos se aferran a la otra orilla del Spree. La casa de Himmler escupe fuego desde todas las ventanas, pero la cabeza de puente aguanta. Anna baja de su edificio con los dedos agarrotados. En la escalera se cruza con una niña alemana que la mira asustada desde la puerta de un sótano. Anna se quita el gorro y le da su terrón de azúcar, como hizo Timur con ella en Stalingrado. Luego sigue bajando sin decir nada.",
+      "en": "As night falls, the first Soviet soldiers cling to the far bank of the Spree. Himmler's house spits fire from every window, but the bridgehead holds. Anna comes down from her building with cramped fingers. On the stairs she passes a German girl who stares at her, frightened, from a cellar doorway. Anna takes off her cap and gives the girl her lump of sugar, the way Timur once did for her in Stalingrad. Then she carries on down without a word."
+     },
+     "briefing": {
+      "es": "Berlín, 28 de abril de 1945. Para llegar al Reichstag hay que cruzar el río Spree por el puente Moltke. Sube a una posición alta, cubre con el fusil de precisión a tus compañeros mientras toman el puente y ayúdalos a aguantar el contraataque. Los tiradores enemigos también buscan posiciones altas: no te expongas.",
+      "en": "Berlin, 28 April 1945. To reach the Reichstag the river Spree must be crossed by the Moltke Bridge. Climb to a high position, cover your comrades with your sniper rifle while they take the bridge, and help them hold it against the counter-attack. Enemy snipers are looking for high ground too: don't expose yourself."
+     }
+    },
+    {
+     "mapa": "h_berlin",
+     "plantilla": "asalto",
+     "equipo": "A",
+     "dificultad": "dificil",
+     "semilla": 33012,
+     "bots": 24,
+     "hora": "dia",
+     "clima": "despejado",
+     "nombre": {
+      "es": "El Reichstag",
+      "en": "The Reichstag"
+     },
+     "capitulo": {
+      "es": "Capítulo 12",
+      "en": "Chapter 12"
+     },
+     "narracion_inicio": {
+      "es": "Treinta de abril de mil novecientos cuarenta y cinco. En la plaza frente al Reichstag hay trincheras inundadas, alambradas, cañones antiaéreos y un foso lleno de agua. El edificio, con la cúpula de hierro reventada, se recorta contra el humo. Desde el Tiergarten, el gran parque convertido en un bosque de tocones, disparan los cañones de la torre antiaérea del zoo.\nLa sección vuelve a cruzar el puente Moltke con los refuerzos, atraviesa las ruinas del ministerio pasillo a pasillo, y debe tomar la linde del Tiergarten para que las compañías de asalto lleguen al Reichstag sin que les disparen por el flanco.\nYasha, delgado como un palo, aprieta la radio contra el pecho. «Sargento, si salimos de esta, ¿qué será lo primero que haga?»\n«Volver a mi escuela de Tula y enseñar a los niños a escribir bien su nombre.»\nTimur sonríe por primera vez en días. «Yo, montar a caballo hasta que se me olvide todo esto.»\nAnna no dice nada. Mira el edificio y luego mira a sus compañeros, los que quedan.\nSokolov se pone en pie. «Por Kuzmá Petróvich. Adelante.»",
+      "en": "The thirtieth of April, nineteen forty-five. In the square in front of the Reichstag there are flooded trenches, barbed wire, anti-aircraft guns and a moat full of water. The building, its iron dome burst open, stands out against the smoke. From the Tiergarten, the great park turned into a forest of stumps, the guns of the Zoo flak tower are firing.\nThe section crosses the Moltke Bridge again with the reinforcements, fights through the ruins of the ministry corridor by corridor, and must take the edge of the Tiergarten so the assault companies can reach the Reichstag without being shot at from the flank.\nYasha, thin as a rake, clutches the radio to his chest. “Sergeant, if we get out of this, what's the first thing you'll do?”\n“Go back to my school in Tula and teach the children to write their names properly.”\nTimur smiles for the first time in days. “Me, I'll ride a horse until I forget all this.”\nAnna says nothing. She looks at the building, then at her comrades, the ones who are left.\nSokolov gets to his feet. “For Kuzma Petrovich. Forward.”"
+     },
+     "narracion_fin": {
+      "es": "Esa noche, pasadas las diez, una bandera roja ondea en lo alto del Reichstag, entre el humo. Dentro, los combates seguirán piso a piso hasta el dos de mayo. La sección de Sokolov aguanta en la linde del Tiergarten hasta que, por fin, los cañones callan. El silencio es tan extraño que Yasha se tapa los oídos. Timur se sienta en un cráter y llora sin ruido. Anna descarga el fusil despacio, cartucho a cartucho, como quien termina un trabajo muy largo.",
+      "en": "That night, some time after ten, a red flag flies from the top of the Reichstag amid the smoke. Inside, the fighting will go on floor by floor until the second of May. Sokolov's section holds the edge of the Tiergarten until, at last, the guns fall silent. The silence is so strange that Yasha covers his ears. Timur sits down in a crater and weeps without a sound. Anna unloads her rifle slowly, round by round, like someone finishing a very long job."
+     },
+     "briefing": {
+      "es": "Berlín, 30 de abril de 1945. Último asalto hacia el Reichstag. Cruza de nuevo el puente Moltke, toma la casa de Himmler y llega al Tiergarten, y aguanta allí para cubrir el flanco de las compañías que asaltan el Reichstag. Es la misión más dura de la campaña: avanza de cobertura en cobertura y no te separes de tu sección.",
+      "en": "Berlin, 30 April 1945. The final assault towards the Reichstag. Cross the Moltke Bridge again, take Himmler's house and reach the Tiergarten, then hold there to cover the flank of the companies storming the Reichstag. This is the hardest mission of the campaign: move from cover to cover and stay with your section."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ww2_uk",
+   "orden": 12,
+   "guerra": "segunda_guerra",
+   "nacion": "reino_unido",
+   "nombre": {
+    "es": "Ratas del desierto, tigres de la selva",
+    "en": "Desert Rats, Jungle Tigers"
+   },
+   "descripcion": {
+    "es": "Del puerto sitiado de Tobruk a la selva de Nueva Guinea, de El Alamein a Monte Cassino, de las colinas de Kohima a los brezales de Arnhem. Cinco soldados del Reino Unido y de la Commonwealth, un inglés de Liverpool, un australiano de Queensland, un maorí de Nueva Zelanda, un suboficial de la India y un teniente canadiense, cuyos caminos se cruzan en tres continentes.",
+    "en": "From besieged Tobruk to the jungle of New Guinea, from El Alamein to Monte Cassino, from the hills of Kohima to the heaths of Arnhem. Five soldiers of Britain and the Commonwealth, an Englishman from Liverpool, an Australian from Queensland, a Māori from New Zealand, an Indian NCO and a Canadian lieutenant, whose paths cross on three continents."
+   },
+   "personajes": [
+    {
+     "id": "pryce",
+     "nombre": "Sargento Harry Pryce",
+     "descripcion": {
+      "es": "Protagonista. Estibador del puerto de Liverpool. Llega a Tobruk con la 70.ª División británica y acaba en las colinas de Kohima. Seco y responsable, escribe a todos y guarda cada carta que recibe.",
+      "en": "Protagonist. A Liverpool docker. He reaches Tobruk with the British 70th Division and ends up in the hills of Kohima. Dry and dependable, he writes to everyone and keeps every letter he receives."
+     }
+    },
+    {
+     "id": "kearney",
+     "nombre": "Cabo Jack Kearney",
+     "descripcion": {
+      "es": "Cortador de caña de Queensland, de la 9.ª División australiana. Una rata de Tobruk que bromea con todo; la selva de Nueva Guinea le enseñará a callar.",
+      "en": "A cane cutter from Queensland, of the Australian 9th Division. A Rat of Tobruk who jokes about everything; the New Guinea jungle will teach him silence."
+     }
+    },
+    {
+     "id": "parata",
+     "nombre": "Soldado Wiremu Parata",
+     "descripcion": {
+      "es": "Maorí de la costa este de la Isla Norte, del 28.º Batallón Maorí neozelandés. Canta, conoce las estrellas y nombra a sus muertos uno a uno, como le enseñaron sus mayores.",
+      "en": "A Māori from the East Coast of the North Island, of New Zealand's 28th Māori Battalion. He sings, knows the stars, and names his dead one by one, as his elders taught him."
+     }
+    },
+    {
+     "id": "singh",
+     "nombre": "Havildar Bhagwan Singh",
+     "descripcion": {
+      "es": "Sargento del 4.º Batallón del 6.º Regimiento de Fusileros de Rajputana, en la 4.ª División india. Hijo y nieto de soldados, sereno y de pocas palabras. Escribe cada semana a su hija Kamla, que aprende a leer para leer sus cartas.",
+      "en": "A havildar, or sergeant, of the 4th Battalion, 6th Rajputana Rifles, in the 4th Indian Division. Son and grandson of soldiers, calm and sparing with words. He writes every week to his daughter Kamla, who is learning to read so she can read his letters."
+     }
+    },
+    {
+     "id": "belanger",
+     "nombre": "Teniente Luc Bélanger",
+     "descripcion": {
+      "es": "Oficial canadiense francófono de Trois-Rivières, prestado al ejército británico en el programa Canloan. Habla francés con los civiles de Normandía y lleva siempre una armónica en el bolsillo.",
+      "en": "A French-speaking Canadian officer from Trois-Rivières, lent to the British Army under the Canloan scheme. He talks to the Norman civilians in French and always carries a harmonica in his pocket."
+     }
+    }
+   ],
+   "prologo": {
+    "es": "Escucha. Un destructor entra de noche en el puerto de Tobruk con las luces apagadas. Las máquinas trabajan despacio, el casco roza los restos de barcos hundidos y, en el muelle, alguien grita en voz baja que se den prisa. Hay que descargar antes de que lleguen los bombarderos.\nEs octubre de mil novecientos cuarenta y uno. El sargento Harry Pryce, estibador de Liverpool, baja por la pasarela con el petate al hombro. Viene con la 70.ª División británica a relevar a los australianos, que llevan seis meses sitiados en este puerto del desierto.\nEn el muelle le espera un cabo flaco, quemado por el sol, con el sombrero de ala ladeado. «Jack Kearney, novena australiana. Bienvenido a Tobruk, sargento. Aquí hay tres cosas: moscas, polvo y alemanes. Las moscas son lo peor.»\nHarry se ríe por primera vez en semanas.\nLejos de allí, en Egipto, un joven maorí, Wiremu Parata, cava trincheras en la arena con el 28.º Batallón neozelandés y canta por las noches para no pensar en el mar de su casa. En el desierto occidental, el havildar Bhagwan Singh, de la 4.ª División india, escribe a su hija una carta que ella todavía no sabe leer. Y en Trois-Rivières, en Canadá, un estudiante llamado Luc Bélanger se alista sin saber que acabará luchando con otro ejército y en otra lengua.\nNinguno conoce a los demás. Durante cuatro años, sus caminos se cruzarán en tres continentes: desierto, selva, montaña y ciudades en ruinas.\nEsta es su historia. Y la de los que no volvieron.",
+    "en": "Listen. A destroyer slips into Tobruk harbour at night with all lights out. The engines turn slowly, the hull scrapes the wrecks of sunken ships, and on the quay someone hisses at them to hurry. The unloading has to be done before the bombers arrive.\nIt is October, nineteen forty-one. Sergeant Harry Pryce, a Liverpool docker, comes down the gangway with his kitbag on his shoulder. He is with the British 70th Division, sent to relieve the Australians who have been besieged in this desert port for six months.\nWaiting on the quay is a thin, sunburnt corporal with his slouch hat cocked to one side. “Jack Kearney, Australian Ninth. Welcome to Tobruk, Sarge. There are three things here: flies, dust and Germans. The flies are the worst.”\nHarry laughs for the first time in weeks.\nFar away, in Egypt, a young Māori, Wiremu Parata, is digging trenches in the sand with the New Zealand 28th Battalion and sings at night so as not to think about the sea at home. In the Western Desert, Havildar Bhagwan Singh of the 4th Indian Division is writing his daughter a letter she cannot yet read. And in Trois-Rivières, in Canada, a student called Luc Bélanger enlists without knowing he will end up fighting with another army and in another language.\nNone of them knows the others. For four years their paths will cross on three continents: desert, jungle, mountain and cities in ruins.\nThis is their story. And the story of those who did not come back."
+   },
+   "epilogo": {
+    "es": "Septiembre de mil novecientos cuarenta y cinco. La guerra ha terminado en Europa y en Asia. En la cubierta de un transporte que navega hacia Inglaterra, el sargento Harry Pryce abre una lata de galletas donde guarda las cartas de cuatro años. El mar suena como en Tobruk, aquella primera noche: un roce largo y tranquilo.\nLa primera es de Jack Kearney, desde Queensland. Letra torcida, como siempre. «La malaria me visita cada pocos meses, como una suegra. He vuelto a la caña. Cuando corto, pienso en Kokoda y me callo. Tú ya sabes de qué hablo.»\nLa segunda llega de Italia, de Wiremu Parata. «Terminamos en Trieste. He cantado para los que se quedaron en el desierto y en Cassino. En mi pueblo los nombraremos uno a uno, para que no se pierdan.»\nLa tercera viene de Grecia, donde sigue destinada la división de Bhagwan Singh, escrita en un inglés cuidadoso. «Kamla me ha escrito su primera carta ella sola. Dice que me lee en voz alta todas las noches. Le he prometido volver pronto.»\nLa última es de Luc Bélanger. Cruzó el Rin de vuelta en una barca, bajo la lluvia, la última noche de Arnhem. «Me han regalado una armónica nueva. He aprendido dos canciones. Una es triste. La otra, no.»\nHarry guarda las cartas. En Kohima dejó a muchos compañeros, en una ladera donde antes había una pista de tenis. Allí, sobre una piedra, un epitafio pide a quien vuelva a casa que hable de ellos.\nHarry mira el mar y empieza a escribir. Una carta para cada uno. Hablará de ellos. Es lo menos que puede hacer.",
+    "en": "September, nineteen forty-five. The war is over in Europe and in Asia. On the deck of a troopship bound for England, Sergeant Harry Pryce opens a biscuit tin where he keeps four years of letters. The sea sounds the way it did at Tobruk that first night: a long, calm hiss.\nThe first is from Jack Kearney, in Queensland. Crooked handwriting, as always. “The malaria drops in every few months, like a mother-in-law. I'm back on the cane. When I'm cutting I think about Kokoda and go quiet. You know what I mean.”\nThe second comes from Italy, from Wiremu Parata. “We finished up in Trieste. I've sung for the ones we left in the desert and at Cassino. Back home we'll name them one by one, so they don't get lost.”\nThe third comes from Greece, where Bhagwan Singh's division is still posted, written in careful English. “Kamla wrote her first letter to me all by herself. She says she reads mine aloud every night. I have promised to come home soon.”\nThe last is from Luc Bélanger. He crossed back over the Rhine in a boat, in the rain, on the last night at Arnhem. “Someone gave me a new harmonica. I've learned two songs. One is sad. The other isn't.”\nHarry puts the letters away. At Kohima he left many comrades, on a hillside where there used to be a tennis court. There, on a stone, an epitaph asks those who go home to speak of them.\nHarry looks at the sea and begins to write. One letter for each of them. He will speak of them. It is the least he can do."
+   },
+   "misiones": [
+    {
+     "mapa": "h_tobruk",
+     "plantilla": "supervivencia",
+     "equipo": "B",
+     "dificultad": "facil",
+     "semilla": 34001,
+     "bots": 10,
+     "hora": "noche",
+     "clima": "viento",
+     "nombre": {
+      "es": "La noche de Pascua",
+      "en": "Easter Night"
+     },
+     "capitulo": {
+      "es": "Capítulo 1",
+      "en": "Chapter 1"
+     },
+     "narracion_inicio": {
+      "es": "Noche del trece de abril de mil novecientos cuarenta y uno. Mañana es Domingo de Pascua. El viento del desierto arrastra arena que se mete en los ojos, en la boca y en los cerrojos de los fusiles. Desde la oscuridad llega un ruido de palas y picos: los alemanes están abriendo un paso en la alambrada del perímetro, cerca del puesto R33.\nEl cabo Jack Kearney, de la 9.ª División australiana, escupe arena y aprieta su Lee-Enfield. Tobruk está sitiado desde hace tres días. Al otro lado de la alambrada esperan el Afrika Korps de Rommel y sus aliados italianos.\nEn el batallón vecino, el 2/17.º, un cabo llamado John Edmondson ha salido con un puñado de hombres a la bayoneta contra la infantería que se cuela por la brecha. Desde aquí se oyen los gritos.\nEl teniente pasa agachado entre los pozos de tirador. «Si entran los tanques, dejadlos pasar. De ellos se encarga la artillería. Vosotros, la infantería que viene detrás. Que no pase ni uno.»\nJack se encaja el sombrero. «Dejar pasar a un tanque. Nunca me habían pedido algo tan fácil y tan difícil a la vez.»\nEl viento arrecia. Ya se oyen los motores.",
+      "en": "The night of the thirteenth of April, nineteen forty-one. Tomorrow is Easter Sunday. The desert wind drives sand into eyes, mouths and rifle bolts. Out of the darkness comes the sound of picks and shovels: the Germans are cutting a gap in the perimeter wire near Post R33.\nCorporal Jack Kearney of the Australian 9th Division spits out sand and grips his Lee-Enfield. Tobruk has been under siege for three days. Beyond the wire wait Rommel's Afrika Korps and its Italian allies.\nIn the neighbouring battalion, the 2/17th, a corporal named John Edmondson has gone out with a handful of men and fixed bayonets against the infantry slipping through the gap. The shouting carries all the way here.\nThe lieutenant moves crouching between the weapon pits. “If the tanks come in, let them through. The artillery will deal with them. You deal with the infantry behind them. Not one gets past.”\nJack jams on his hat. “Let a tank go by. Never been asked to do anything so easy and so hard at the same time.”\nThe wind rises. The engines can already be heard."
+     },
+     "narracion_fin": {
+      "es": "Al amanecer, los tanques alemanes que entraron por la brecha se topan con los cañones británicos disparando a bocajarro y dan media vuelta. Su infantería no ha conseguido seguirlos. El perímetro aguanta. A mediodía, Jack se entera de que el cabo Edmondson ha muerto de sus heridas; dicen que le darán la Cruz Victoria. Jack pasa el día callado en el fondo de su pozo. Por la radio, una emisora enemiga llama ratas a los sitiados. A Jack le hace gracia. «Ratas, pues. Ratas de Tobruk.»",
+      "en": "At dawn, the German tanks that came through the gap run into British guns firing over open sights and turn back. Their infantry never managed to follow. The perimeter holds. At midday Jack learns that Corporal Edmondson has died of his wounds; they say he will get the Victoria Cross. Jack spends the day silent at the bottom of his pit. On the radio, an enemy station calls the besieged men rats. Jack finds that funny. “Rats it is, then. Rats of Tobruk.”"
+     },
+     "briefing": {
+      "es": "Tobruk, noche de Pascua de 1941. La 9.ª División australiana defiende el perímetro del puerto sitiado. Resiste en tus posiciones las oleadas de infantería alemana que entran por la brecha y abate a todos los atacantes que puedas. Deja que los tanques sigan hacia la artillería: tu trabajo es la infantería que los acompaña.",
+      "en": "Tobruk, Easter night 1941. The Australian 9th Division is defending the perimeter of the besieged port. Hold your positions against the waves of German infantry coming through the gap and bring down as many attackers as you can. Let the tanks roll on towards the artillery: your job is the infantry that follows them."
+     }
+    },
+    {
+     "mapa": "h_tobruk",
+     "plantilla": "emboscada",
+     "equipo": "B",
+     "dificultad": "facil",
+     "semilla": 34002,
+     "bots": 12,
+     "hora": "noche",
+     "clima": "despejado",
+     "nombre": {
+      "es": "Ratas en tierra de nadie",
+      "en": "Rats in No Man's Land"
+     },
+     "capitulo": {
+      "es": "Capítulo 2",
+      "en": "Chapter 2"
+     },
+     "narracion_inicio": {
+      "es": "Octubre de mil novecientos cuarenta y uno. La noche del desierto es fría y tan silenciosa que se oye el roce de un saco terrero al otro lado de la alambrada. Las estrellas parecen muy cerca. La luna todavía no ha salido.\nLos australianos se marchan de Tobruk poco a poco, en los destructores nocturnos. Antes de irse, enseñan a los recién llegados de la 70.ª División británica el oficio que mejor dominan: patrullar de noche la tierra de nadie.\nJack Kearney se ha ennegrecido la cara con corcho quemado. Harry Pryce lo imita, torpe. «¿Y esto para qué, cabo?»\n«Para que no te brille la cara, sargento. Hay una patrulla alemana que pasa cada dos noches por el camino de la cota de Ras el Madauar. Hoy la estaremos esperando.»\nHarry revisa su subfusil Thompson y los cargadores. Se le seca la garganta. En los muelles de Liverpool, de noche, solo se oían las grúas y las gaviotas.\nJack le da una palmada. «Calcetines encima de las botas. Nada de fumar. Cuando yo dispare, disparas tú. Y después, a casa, rápido, que con las prisas ellos también se equivocan.»",
+      "en": "October, nineteen forty-one. The desert night is cold and so quiet you can hear a sandbag shift on the other side of the wire. The stars seem very close. The moon has not yet risen.\nThe Australians are leaving Tobruk a few at a time, on the night destroyers. Before they go, they teach the newcomers of the British 70th Division the trade they know best: patrolling no man's land at night.\nJack Kearney has blackened his face with burnt cork. Harry Pryce copies him, clumsily. “And what's this for, Corporal?”\n“So your face doesn't shine, Sarge. There's a German patrol that comes along the track by Ras el Madauar hill every other night. Tonight we'll be waiting for it.”\nHarry checks his Thompson submachine gun and its magazines. His throat goes dry. On the Liverpool docks at night there was nothing but cranes and gulls.\nJack claps him on the shoulder. “Socks over your boots. No smoking. When I fire, you fire. Then home, quick, because when they're rushing they make mistakes too.”"
+     },
+     "narracion_fin": {
+      "es": "Vuelven antes de que salga la luna, de uno en uno, por el paso señalado en la alambrada. Todos. Harry se deja caer en la trinchera con las piernas temblando, y Jack le ofrece la cantimplora. «Bien hecho, inglés. Ya eres una rata.» Semanas después, en la ruptura del cerco, una esquirla alcanza a Jack en el hombro y lo evacúan en barco. Se despiden en el muelle. «Escríbeme, Harry. Yo escribo fatal, pero contesto.» Harry lo promete. Cumplirá.",
+      "en": "They come back before moonrise, one by one, through the marked gap in the wire. All of them. Harry drops into the trench with his legs shaking, and Jack offers him his water bottle. “Good work, Pom. You're a rat now.” Weeks later, during the break-out, a shell splinter catches Jack in the shoulder and he is evacuated by sea. They say goodbye on the quay. “Write to me, Harry. I write terribly, but I answer.” Harry promises. He will keep his word."
+     },
+     "briefing": {
+      "es": "Tobruk, octubre de 1941. Las patrullas nocturnas dominan la tierra de nadie del perímetro. Llega sin ser visto al camino de la cota de Ras el Madauar, tiende la emboscada a la patrulla alemana y aguanta su reacción antes de volver a las líneas. No abras fuego hasta tenerlos cerca.",
+      "en": "Tobruk, October 1941. Night patrols rule the no man's land around the perimeter. Reach the track by Ras el Madauar hill unseen, ambush the German patrol and hold out against their response before heading back to the lines. Don't open fire until they are close."
+     }
+    },
+    {
+     "mapa": "h_kokoda",
+     "plantilla": "contrafrancotirador",
+     "equipo": "B",
+     "dificultad": "normal",
+     "semilla": 34003,
+     "bots": 12,
+     "hora": "dia",
+     "clima": "lluvia",
+     "nombre": {
+      "es": "Tiradores en los árboles",
+      "en": "Snipers in the Trees"
+     },
+     "capitulo": {
+      "es": "Capítulo 3",
+      "en": "Chapter 3"
+     },
+     "narracion_inicio": {
+      "es": "Nueva Guinea, septiembre de mil novecientos cuarenta y dos. Llueve todos los días. El sendero de Kokoda sube y baja por la cordillera de Owen Stanley entre raíces resbaladizas y barro hasta la rodilla. Se oye el agua por todas partes: en las hojas, en los arroyos, dentro de las botas. Y se oyen los pájaros, hasta que de pronto callan.\nJack Kearney se quedó en Tobruk hasta diciembre. La herida lo mandó a casa y, ya curado, lo destinaron al 2/14.º Batallón, que ahora retrocede por el sendero frente a las tropas japonesas del general Horii. En Isurava, hace pocos días, el batallón aguantó lo indecible; el soldado Bruce Kingsbury cayó allí cargando contra el enemigo con un fusil ametrallador Bren.\nAhora la 21.ª Brigada se ha atrincherado en una cresta cerca de Efogi. Pero los tiradores japoneses se esconden en las copas de los árboles y disparan sobre el sendero.\nUn porteador papú, descalzo y empapado, señala hacia arriba sin decir nada. Jack asiente. Ya no bromea tanto como en Tobruk.\n«Están en los árboles», susurra. «Escuchad. Cuando el eco viene de arriba, el tirador está arriba.»",
+      "en": "New Guinea, September, nineteen forty-two. It rains every day. The Kokoda Track climbs and drops across the Owen Stanley Range over slippery roots and knee-deep mud. Water can be heard everywhere: on the leaves, in the creeks, inside your boots. And you can hear the birds, until suddenly they go quiet.\nJack Kearney stayed in Tobruk until December. His wound sent him home and, once he had healed, he was posted to the 2/14th Battalion, which is now falling back along the track before General Horii's Japanese troops. At Isurava, a few days ago, the battalion endured the unendurable; Private Bruce Kingsbury fell there charging the enemy with a Bren gun.\nNow the 21st Brigade has dug in on a ridge near Efogi. But Japanese snipers are hiding in the treetops and firing down on the track.\nA Papuan carrier, barefoot and soaked, points upwards without a word. Jack nods. He doesn't joke the way he did at Tobruk.\n“They're in the trees,” he whispers. “Listen. When the echo comes from above, the sniper's above.”"
+     },
+     "narracion_fin": {
+      "es": "Los tiradores ya no disparan desde los árboles y la sección se aferra a la cresta. Pero esa misma tarde los japoneses rodean la posición por el flanco, y la brigada tiene que abrirse paso hacia atrás, por la selva, con los heridos. Los porteadores papúes los llevan en camillas por pendientes imposibles, sin quejarse. Jack ayuda a uno de ellos a subir una camilla y le pregunta su nombre. Se llama Bonu. «Para apuntarlo», le dice Jack. «Para que alguien lo sepa.»",
+      "en": "The snipers no longer fire from the trees, and the section clings to the ridge. But that same afternoon the Japanese work round the flank, and the brigade has to fight its way back through the jungle with its wounded. The Papuan carriers bear them on stretchers down impossible slopes without complaint. Jack helps one of them lift a stretcher and asks his name. It is Bonu. “So I can write it down,” Jack tells him. “So someone knows.”"
+     },
+     "briefing": {
+      "es": "Sendero de Kokoda, septiembre de 1942. Tiradores japoneses escondidos en los árboles tienen clavada a la 21.ª Brigada australiana en la cresta de Brigade Hill. Localízalos por el sonido de sus disparos, neutralízalos y asegura la cresta. La lluvia tapa muchos ruidos: escucha con atención.",
+      "en": "The Kokoda Track, September 1942. Japanese snipers hidden in the trees have the Australian 21st Brigade pinned down on Brigade Hill. Locate them by the sound of their shots, neutralise them and secure the ridge. The rain hides many sounds: listen carefully."
+     }
+    },
+    {
+     "mapa": "h_kokoda",
+     "plantilla": "rescate",
+     "equipo": "B",
+     "dificultad": "normal",
+     "semilla": 34004,
+     "bots": 12,
+     "hora": "noche",
+     "clima": "lluvia",
+     "nombre": {
+      "es": "El piloto de la selva",
+      "en": "The Pilot in the Jungle"
+     },
+     "capitulo": {
+      "es": "Capítulo 4",
+      "en": "Chapter 4"
+     },
+     "narracion_inicio": {
+      "es": "Imita Ridge, mediados de septiembre de mil novecientos cuarenta y dos. Es la última cresta antes de Port Moresby. Desde aquí, de noche, se adivinan las luces de la costa, y eso significa que ya no se puede retroceder más.\nLa lluvia golpea las hojas como mil tambores pequeños y apaga cualquier otro sonido. Esa es la ventaja de esta noche.\nHace dos días, un caza Kittyhawk australiano cayó en la selva al otro lado de las líneas japonesas. Un porteador ha traído la noticia: el piloto está vivo, con un brazo roto, escondido en una aldea del camino de Kokoda, y los japoneses buscan por los alrededores.\nEl capitán pide voluntarios. Jack levanta la mano antes de pensarlo. Está flaco, tiene fiebre a ratos y las piernas llenas de llagas. «Conozco el camino. Lo he andado hacia atrás. Ahora toca andarlo hacia delante.»\nBonu, el porteador de Brigade Hill, se ofrece a guiarlo. Jack recuerda su nombre; lo tiene apuntado en la libreta.\n«Primero pasaremos junto a Ioribaiwa, que ahora es suya», susurra Bonu. «Sin luz. Sin hablar.»",
+      "en": "Imita Ridge, mid-September, nineteen forty-two. It is the last ridge before Port Moresby. From here, at night, you can make out the lights of the coast, and that means there is no falling back any further.\nThe rain beats on the leaves like a thousand small drums and drowns every other sound. That is tonight's advantage.\nTwo days ago an Australian Kittyhawk fighter came down in the jungle on the far side of the Japanese lines. A carrier has brought word: the pilot is alive, with a broken arm, hiding in a village along the Kokoda trail, and the Japanese are searching the area.\nThe captain asks for volunteers. Jack raises his hand before he has time to think. He is thin, feverish at times, his legs covered in sores. “I know the way. I've walked it backwards. Time to walk it forwards.”\nBonu, the carrier from Brigade Hill, offers to guide him. Jack remembers his name; it is written in his notebook.\n“First we pass by Ioribaiwa, which is theirs now,” Bonu whispers. “No light. No talking.”"
+     },
+     "narracion_fin": {
+      "es": "Vuelven al amanecer con el piloto entre los dos, medio a hombros, medio a rastras. Es un muchacho de Perth que no deja de pedir perdón por las molestias. Bonu le cura las heridas con hojas y le canta en su lengua. Pocos días después, los japoneses, sin comida ni munición, empiezan a retirarse por el sendero; en noviembre, los australianos vuelven a entrar en Kokoda. Jack, temblando de malaria en un hospital de Port Moresby, escribe a Harry: «Esto no es Tobruk, amigo. Aquí el enemigo también es la montaña.»",
+      "en": "They come back at dawn with the pilot between them, half carried, half dragged. He is a lad from Perth who keeps apologising for the trouble. Bonu dresses his wounds with leaves and sings to him in his own language. A few days later the Japanese, out of food and ammunition, begin to withdraw along the track; in November the Australians re-enter Kokoda. Jack, shaking with malaria in a Port Moresby hospital, writes to Harry: “This isn't Tobruk, mate. Here the mountain is the enemy too.”"
+     },
+     "briefing": {
+      "es": "Sendero de Kokoda, septiembre de 1942. Un piloto australiano derribado se esconde tras las líneas japonesas. De noche y bajo la lluvia, pasa sin ser visto junto a Ioribaiwa, encuentra al piloto y tráelo de vuelta con vida. Es una misión de sigilo: si salta la alarma, llegarán refuerzos.",
+      "en": "The Kokoda Track, September 1942. A downed Australian pilot is hiding behind the Japanese lines. At night and in the rain, slip past Ioribaiwa unseen, find the pilot and bring him back alive. This is a stealth mission: if the alarm goes up, reinforcements will come."
+     }
+    },
+    {
+     "mapa": "h_alamein",
+     "plantilla": "cazacarros",
+     "equipo": "A",
+     "dificultad": "normal",
+     "semilla": 34005,
+     "bots": 16,
+     "hora": "dia",
+     "clima": "viento",
+     "nombre": {
+      "es": "La cresta de Miteiriya",
+      "en": "Miteiriya Ridge"
+     },
+     "capitulo": {
+      "es": "Capítulo 5",
+      "en": "Chapter 5"
+     },
+     "narracion_inicio": {
+      "es": "Noche del veintitrés de octubre de mil novecientos cuarenta y dos. A las nueve y cuarenta, cerca de novecientos cañones disparan a la vez y el desierto se ilumina de blanco, como si amaneciera de golpe. El suelo tiembla bajo las rodillas. Entre el estruendo se oyen, más al norte, las gaitas de los escoceses de la 51.ª División, y los pasos de miles de hombres que avanzan por los pasillos abiertos en los campos de minas.\nEl soldado Wiremu Parata, del 28.º Batallón Maorí, camina detrás de los zapadores, que pinchan la arena con la bayoneta a la luz de la luna llena. Cada pocos metros, una cinta blanca marca el camino seguro.\nAl amanecer, la 2.ª División neozelandesa ya está en la cresta de Miteiriya. Pero los blindados propios no han logrado pasar, y los tanques del Eje vienen a contraatacar.\nEl sargento señala los cañones antitanque de seis libras y las cajas de minas portátiles. «Ni un tanque más allá de la cresta.»\nWiremu murmura una oración que le enseñó su abuela en la costa este de la Isla Norte. El cielo clarea y el viento levanta polvo. Ya se oyen las orugas.",
+      "en": "The night of the twenty-third of October, nineteen forty-two. At nine forty, close to nine hundred guns fire at once and the desert flashes white, as if dawn had broken all at once. The ground trembles under your knees. Through the din, further north, come the bagpipes of the Highlanders of the 51st Division and the footsteps of thousands of men advancing through the lanes cleared in the minefields.\nPrivate Wiremu Parata of the 28th Māori Battalion walks behind the sappers, who probe the sand with bayonets by the light of the full moon. Every few metres a white tape marks the safe path.\nBy dawn the 2nd New Zealand Division is on Miteiriya Ridge. But their own armour has not got through, and the Axis tanks are coming to counter-attack.\nThe sergeant points to the six-pounder anti-tank guns and the crates of portable mines. “Not one tank past this ridge.”\nWiremu murmurs a prayer his grandmother taught him on the East Coast of the North Island. The sky grows light and the wind lifts the dust. The tracks can already be heard."
+     },
+     "narracion_fin": {
+      "es": "A media mañana, los tanques enemigos se retiran y dejan columnas de humo negro sobre la arena. La cresta sigue en manos neozelandesas, pero el precio es alto: a la hora del rancho hay muchos sitios vacíos. Esa noche, el batallón entona en voz baja un canto maorí por sus caídos. Wiremu dice los nombres uno a uno, como hacían sus mayores. Le tiemblan las manos, pero no la voz. Luego se tumba y mira las estrellas: las mismas que se ven desde su casa, solo que más secas.",
+      "en": "By mid-morning the enemy tanks pull back, leaving columns of black smoke over the sand. The ridge is still in New Zealand hands, but the price is high: at mealtime there are many empty places. That night the battalion sings a Māori lament for its fallen, softly. Wiremu says the names one by one, as his elders did. His hands shake, but his voice does not. Then he lies down and looks at the stars: the same ones he sees from home, only drier."
+     },
+     "briefing": {
+      "es": "El Alamein, amanecer del 24 de octubre de 1942. La 2.ª División neozelandesa ha tomado de noche la cresta de Miteiriya y llegan los contraataques blindados del Eje. Destruye los tanques enemigos que se acerquen, mejor por el costado, y asegura la cresta. El viento levanta polvo: guíate por el ruido de los motores y las orugas.",
+      "en": "El Alamein, dawn on 24 October 1942. The 2nd New Zealand Division took Miteiriya Ridge during the night, and the Axis armoured counter-attacks are coming in. Destroy the enemy tanks that close in, preferably from the side, and secure the ridge. The wind is raising dust: follow the sound of engines and tracks."
+     }
+    },
+    {
+     "mapa": "h_alamein",
+     "plantilla": "asalto",
+     "equipo": "A",
+     "dificultad": "normal",
+     "semilla": 34006,
+     "bots": 18,
+     "hora": "noche",
+     "clima": "despejado",
+     "nombre": {
+      "es": "El último hueco",
+      "en": "The Last Gap"
+     },
+     "capitulo": {
+      "es": "Capítulo 6",
+      "en": "Chapter 6"
+     },
+     "narracion_inicio": {
+      "es": "Noche del tres de noviembre de mil novecientos cuarenta y dos. La batalla de El Alamein dura ya diez días, y el desierto ya no huele a arena, sino a gasóleo, a pólvora y a muerte. Los tanques quemados humean por todas partes, como hogueras olvidadas.\nEl havildar Bhagwan Singh, del 4.º Batallón del 6.º de Fusileros de Rajputana, se ajusta el casco y comprueba los cargadores de sus hombres, uno por uno. La 5.ª Brigada india tiene orden de atacar de noche, deprisa, cerca de Tel el Aqqaqir, para abrir el último hueco en la línea del Eje y dejar pasar a los blindados.\nPara llegar hay que limpiar las posiciones que aún resisten junto a la cresta de Miteiriya, seguir hasta Tel el Aqqaqir y aguantar en Kidney Ridge.\nJunto a la línea de salida, un soldado maorí le ofrece un cigarrillo. Se llama Wiremu Parata. Bhagwan no fuma, pero lo acepta y se lo guarda para un compañero. «Mi hija se llama Kamla», le dice. «Tiene seis años. Aprende a leer para leer mis cartas ella sola.»\nWiremu sonríe. «Entonces tendrás que volver para oír cómo te las lee.»\nSuena el silbato. Bhagwan se levanta y lanza el grito de guerra de su regimiento.",
+      "en": "The night of the third of November, nineteen forty-two. The Battle of El Alamein has been raging for ten days, and the desert no longer smells of sand but of diesel, cordite and death. Burnt-out tanks smoulder everywhere like forgotten bonfires.\nHavildar Bhagwan Singh of the 4th Battalion, 6th Rajputana Rifles, settles his helmet and checks his men's magazines one by one. The 5th Indian Brigade has orders to attack by night, fast, near Tel el Aqqaqir, to open the last gap in the Axis line and let the armour through.\nTo get there they must clear the positions still holding out by Miteiriya Ridge, push on to Tel el Aqqaqir and hold at Kidney Ridge.\nBy the start line, a Māori soldier offers him a cigarette. His name is Wiremu Parata. Bhagwan doesn't smoke, but he takes it and keeps it for a comrade. “My daughter is called Kamla,” he says. “She is six. She is learning to read so she can read my letters by herself.”\nWiremu smiles. “Then you'll have to go home to hear her read them to you.”\nThe whistle blows. Bhagwan rises and gives his regiment's war cry."
+     },
+     "narracion_fin": {
+      "es": "Al amanecer del cuatro de noviembre, los blindados británicos pasan por el hueco que ha abierto la brigada india y salen por fin al desierto abierto. El ejército de Rommel se retira hacia el oeste. Días después, en Gran Bretaña, repicarán las campanas de las iglesias por primera vez en años. Bhagwan se sienta junto a un cañón enemigo quemado y escribe a su hija con letra grande, para que pueda leerla sola. «Hoy ha salido el sol en el desierto, Kamla. Tu padre está bien.»",
+      "en": "At dawn on the fourth of November, British armour drives through the gap the Indian brigade has opened and out at last into the open desert. Rommel's army is retreating westwards. Days later, church bells will ring in Britain for the first time in years. Bhagwan sits down beside a burnt-out enemy gun and writes to his daughter in large letters, so she can read them on her own. “Today the sun came up over the desert, Kamla. Your father is well.”"
+     },
+     "briefing": {
+      "es": "El Alamein, noche del 3 al 4 de noviembre de 1942, Operación Supercharge. La 5.ª Brigada india debe abrir el último hueco en la línea del Eje. Toma una tras otra la cresta de Miteiriya, Tel el Aqqaqir y Kidney Ridge, y aguanta en la última hasta que pasen los blindados. De noche se ve poco: avanza con tu pelotón y escucha las ametralladoras.",
+      "en": "El Alamein, night of 3 to 4 November 1942, Operation Supercharge. The 5th Indian Brigade must open the last gap in the Axis line. Take Miteiriya Ridge, Tel el Aqqaqir and Kidney Ridge in turn, and hold the last one until the armour passes through. You can see little at night: move with your platoon and listen for the machine guns."
+     }
+    },
+    {
+     "mapa": "h_cassino",
+     "plantilla": "duelo",
+     "equipo": "A",
+     "dificultad": "dificil",
+     "semilla": 34007,
+     "bots": 14,
+     "hora": "noche",
+     "clima": "niebla",
+     "nombre": {
+      "es": "Ojos sobre el monasterio",
+      "en": "Eyes on the Monastery"
+     },
+     "capitulo": {
+      "es": "Capítulo 7",
+      "en": "Chapter 7"
+     },
+     "narracion_inicio": {
+      "es": "Monte Cassino, febrero de mil novecientos cuarenta y cuatro. Hace frío de montaña, la lluvia se vuelve aguanieve y entre las rocas sopla un viento que corta. El quince de febrero, los bombarderos aliados redujeron a escombros la abadía de la cumbre. Ahora los paracaidistas alemanes se han metido en las ruinas, y desde allí arriba lo ven todo.\nLa 4.ª División india está en las crestas, a pocos metros del enemigo, entre piedras donde no se puede cavar. Las mulas suben la comida de noche; se oye el golpe de sus cascos sobre la roca y algún rebuzno que hace temblar a todos. Abajo, en el valle, los maoríes de Wiremu Parata atacan la estación del pueblo de Cassino.\nUn tirador enemigo y su observador de artillería dominan la ladera desde las ruinas de la abadía. Cada vez que alguien se mueve, cae un proyectil exacto.\nEl capitán mira a Bhagwan. «Tiene el mejor ojo del batallón, havildar. Esta noche, con la niebla, suba solo. Pase la colina del Calvario sin que lo vean y acabe con los dos.»\nBhagwan asiente y toca la carta de su hija en el bolsillo del pecho. «Sí, sahib.»",
+      "en": "Monte Cassino, February, nineteen forty-four. It is mountain-cold, the rain turns to sleet, and a cutting wind blows between the rocks. On the fifteenth of February, Allied bombers reduced the abbey on the summit to rubble. Now German paratroopers have moved into the ruins, and from up there they see everything.\nThe 4th Indian Division is on the ridges, a few metres from the enemy, among rocks too hard to dig in. Mules bring up the food at night; you can hear their hooves striking the stone and the odd bray that makes everyone flinch. Down in the valley, Wiremu Parata's Māori are attacking Cassino railway station.\nAn enemy sniper and his artillery observer command the slope from the ruins of the abbey. Every time someone moves, a shell lands right on target.\nThe captain looks at Bhagwan. “You have the best eye in the battalion, Havildar. Tonight, in the fog, go up alone. Get past Calvary Hill unseen and deal with both of them.”\nBhagwan nods and touches his daughter's letter in his breast pocket. “Yes, sahib.”"
+     },
+     "narracion_fin": {
+      "es": "Bhagwan vuelve antes del alba, con las rodillas destrozadas por las piedras. El tirador ya no dispara, y la artillería alemana se ha quedado ciega en esa ladera, al menos por un tiempo. Pero el ataque de la división contra la cumbre fracasa, igual que el de los maoríes en la estación. Wiremu baja herido en una camilla, y Bhagwan lo reconoce por la canción que tararea entre dientes. Se dan la mano un instante. La abadía no caerá hasta mayo, y la tomarán los soldados polacos.",
+      "en": "Bhagwan returns before dawn, his knees torn to pieces by the rocks. The sniper is silent, and the German artillery has gone blind on that slope, for a while at least. But the division's attack on the summit fails, and so does the Māori attack on the station. Wiremu is carried down wounded on a stretcher, and Bhagwan recognises him by the song he is humming through his teeth. They clasp hands for a moment. The abbey will not fall until May, and it will be Polish soldiers who take it."
+     },
+     "briefing": {
+      "es": "Monte Cassino, febrero de 1944. Un tirador alemán y su observador de artillería dominan la ladera desde las ruinas de la abadía. Solo, de noche y con niebla, pasa sin ser visto la colina del Calvario, abate al tirador y elimina al observador. Muévete agachado: un solo ruido en las piedras puede delatarte.",
+      "en": "Monte Cassino, February 1944. A German sniper and his artillery observer command the slope from the ruins of the abbey. Alone, at night and in fog, slip past Calvary Hill unseen, take down the sniper and eliminate the observer. Stay low: a single sound on the rocks can give you away."
+     }
+    },
+    {
+     "mapa": "h_kohima",
+     "plantilla": "francotirador",
+     "equipo": "B",
+     "dificultad": "dificil",
+     "semilla": 34008,
+     "bots": 20,
+     "hora": "atardecer",
+     "clima": "lluvia",
+     "nombre": {
+      "es": "La pista de tenis",
+      "en": "The Tennis Court"
+     },
+     "capitulo": {
+      "es": "Capítulo 8",
+      "en": "Chapter 8"
+     },
+     "narracion_inicio": {
+      "es": "Kohima, abril de mil novecientos cuarenta y cuatro. En lo alto de las montañas de Nagaland, en la frontera entre la India y Birmania, una cresta con casas de madera, jardines y una pista de tenis se ha convertido en el centro de la guerra. Si la 31.ª División japonesa del general Sato pasa por aquí, el camino hacia la India queda abierto.\nHarry Pryce lleva dos años en Asia. Su división viajó de Tobruk a la India, y él acabó destinado al 4.º Batallón del Real Regimiento de Kent Occidental. Ahora están cercados, junto a los soldados del Regimiento de Assam y un puñado de unidades más.\nFalta el agua. Los heridos se amontonan en las trincheras. Cada tarde, la lluvia y la niebla suben por las laderas, y con ellas llegan los gritos de los ataques.\nEn la pista de tenis, las trincheras de los dos bandos están a pocos metros. Se lanzan granadas por encima de lo que fue la red.\nEl coronel señala Garrison Hill. «Sargento, suba a lo más alto con su fusil de mira. Desde allí verá cada ladera. Frénelos antes de que lleguen arriba.»\nHarry acaricia el Lee-Enfield con mira que heredó de un compañero muerto. Piensa en Jack, en Tobruk, en cuánto ha cambiado todo. «Sí, señor.»",
+      "en": "Kohima, April, nineteen forty-four. High in the mountains of Nagaland, on the border between India and Burma, a ridge of wooden bungalows, gardens and a tennis court has become the centre of the war. If General Sato's Japanese 31st Division gets through here, the road into India lies open.\nHarry Pryce has been in Asia for two years. His division travelled from Tobruk to India, and he ended up posted to the 4th Battalion of the Queen's Own Royal West Kent Regiment. Now they are surrounded, together with the soldiers of the Assam Regiment and a handful of other units.\nWater is running out. The wounded lie packed in the trenches. Every evening rain and mist climb the slopes, and with them come the shouts of the attacks.\nOn the tennis court the two sides' trenches are a few metres apart. They throw grenades over what used to be the net.\nThe colonel points to Garrison Hill. “Sergeant, get to the top with your scoped rifle. From there you'll see every slope. Stop them before they reach the crest.”\nHarry runs a hand over the scoped Lee-Enfield he inherited from a dead comrade. He thinks of Jack, of Tobruk, of how much everything has changed. “Yes, sir.”"
+     },
+     "narracion_fin": {
+      "es": "El dieciocho de abril, por la carretera de Dimapur, llegan por fin los tanques y la infantería de relevo. Los defensores de Kohima salen de sus trincheras sucios, sedientos, casi irreconocibles. Harry ayuda a bajar a los heridos. La lucha seguirá semanas, hasta junio, bajo el monzón. Pero el cerco se ha roto. Esa noche, en una carta que tardará meses en llegar, Harry escribe a Jack: «Ya sé lo que querías decir con lo de la montaña.»",
+      "en": "On the eighteenth of April, up the Dimapur road, the relieving tanks and infantry finally arrive. The defenders of Kohima climb out of their trenches filthy, parched, almost unrecognisable. Harry helps carry down the wounded. The fighting will go on for weeks, until June, under the monsoon. But the siege is broken. That night, in a letter that will take months to arrive, Harry writes to Jack: “Now I know what you meant about the mountain.”"
+     },
+     "briefing": {
+      "es": "Kohima, abril de 1944. La guarnición británica e india resiste cercada por la 31.ª División japonesa. Sube a lo alto de Garrison Hill y, con el fusil de precisión, frena las oleadas enemigas que suben por la ladera. Si llegan arriba, la guarnición está perdida. La lluvia y la penumbra del atardecer juegan a favor de los atacantes.",
+      "en": "Kohima, April 1944. The British and Indian garrison is holding out, surrounded by the Japanese 31st Division. Climb to the top of Garrison Hill and use your sniper rifle to stop the enemy waves climbing the slope. If they reach the top, the garrison is lost. Rain and the evening gloom favour the attackers."
+     }
+    },
+    {
+     "mapa": "h_caen",
+     "plantilla": "vigia",
+     "equipo": "A",
+     "dificultad": "dificil",
+     "semilla": 34009,
+     "bots": 22,
+     "hora": "dia",
+     "clima": "despejado",
+     "nombre": {
+      "es": "Las piedras de Caen",
+      "en": "The Stones of Caen"
+     },
+     "capitulo": {
+      "es": "Capítulo 9",
+      "en": "Chapter 9"
+     },
+     "narracion_inicio": {
+      "es": "Nueve de julio de mil novecientos cuarenta y cuatro. Caen es una montaña de piedras. Hace dos días, cientos de bombarderos descargaron sobre la ciudad, y el polvo blanco todavía flota en el aire. Huele a cal, a madera quemada y a algo peor. Por las calles solo se oyen los motores de los tanques abriéndose paso entre los escombros y, de vez en cuando, el chasquido de un tirador.\nEl teniente Luc Bélanger, de Trois-Rivières, es uno de los oficiales canadienses prestados al ejército británico. Manda un pelotón de un batallón de la 3.ª División británica. El primer día, sus hombres se burlaron de su acento. Ya no lo hacen.\nUna anciana sale de un sótano y le habla en francés. Luc le responde en su idioma, y ella se echa a llorar. Muchos vecinos llevan semanas refugiados en las antiguas canteras de la ciudad.\nLa orden es llegar a las ruinas de la universidad y quedarse allí. Luc sube con un fusil de mira a lo que queda de un campanario. «Cabo, lleve al pelotón hasta la universidad. Yo los cubro desde aquí arriba. Y cuando lleguen, aguanten.»",
+      "en": "The ninth of July, nineteen forty-four. Caen is a mountain of stones. Two days ago hundreds of bombers unloaded over the city, and the white dust still hangs in the air. It smells of lime, burnt timber and something worse. In the streets you hear only tank engines grinding through the rubble and, now and then, the crack of a sniper.\nLieutenant Luc Bélanger, from Trois-Rivières, is one of the Canadian officers lent to the British Army. He commands a platoon in a battalion of the British 3rd Division. On the first day his men made fun of his accent. They don't any more.\nAn old woman emerges from a cellar and speaks to him in French. Luc answers in her language, and she bursts into tears. Many of the townspeople have spent weeks sheltering in the city's old quarries.\nThe order is to reach the ruins of the university and stay there. Luc climbs what is left of a bell tower with a scoped rifle. “Corporal, take the platoon to the university. I'll cover you from up here. And when you get there, hold on.”"
+     },
+     "narracion_fin": {
+      "es": "Al caer la tarde, el pelotón está en la universidad, o en lo que queda de ella. Luc baja del campanario con las manos blancas de polvo. La mitad norte de Caen ya está en manos aliadas; la otra orilla del Orne tendrá que esperar. En una plaza, unos vecinos cuelgan una bandera francesa en la ventana de una casa sin tejado. Uno de los ingleses le pregunta a Luc qué dicen. «Dicen gracias», responde. «Y que han perdido mucho.»",
+      "en": "By evening the platoon is in the university, or what is left of it. Luc comes down from the bell tower with hands white with dust. The northern half of Caen is now in Allied hands; the far bank of the Orne will have to wait. In a square, some townspeople hang a French flag from the window of a roofless house. One of the Englishmen asks Luc what they are saying. “They're saying thank you,” he replies. “And that they've lost a great deal.”"
+     },
+     "briefing": {
+      "es": "Caen, 9 de julio de 1944, Operación Charnwood. Desde lo alto de un campanario en ruinas, cubre con el fusil de precisión a tu pelotón mientras toma la universidad, y ayúdalo a aguantar allí el contraataque. Los escombros esconden tiradores y ametralladoras: busca los fogonazos antes de que ellos te encuentren a ti.",
+      "en": "Caen, 9 July 1944, Operation Charnwood. From the top of a ruined bell tower, cover your platoon with your sniper rifle while it takes the university, and help it hold there against the counter-attack. The rubble hides snipers and machine guns: find their muzzle flashes before they find you."
+     }
+    },
+    {
+     "mapa": "h_arnhem",
+     "plantilla": "defensa",
+     "equipo": "A",
+     "dificultad": "dificil",
+     "semilla": 34010,
+     "bots": 24,
+     "hora": "dia",
+     "clima": "despejado",
+     "nombre": {
+      "es": "Esperando la segunda oleada",
+      "en": "Waiting for the Second Lift"
+     },
+     "capitulo": {
+      "es": "Capítulo 10",
+      "en": "Chapter 10"
+     },
+     "narracion_inicio": {
+      "es": "Dieciocho de septiembre de mil novecientos cuarenta y cuatro, cerca de Arnhem, en Holanda. Los brezales huelen a pino y a humo. Una campana lejana suena a destiempo, y en el bosque se oye el traqueteo de las ametralladoras alemanas que se acercan.\nAyer, la 1.ª División Aerotransportada británica cayó del cielo sobre estos campos en un día de sol. El 2.º Batallón Paracaidista del teniente coronel Frost llegó al extremo norte del puente de Arnhem, pero el resto de la división se ha quedado atascado en las calles, frente a dos divisiones blindadas de las SS que nadie esperaba encontrar aquí.\nLuc Bélanger se presentó voluntario a la división después de Caen. Ahora está con la 1.ª Brigada de Desembarco Aéreo, defendiendo las zonas de aterrizaje junto a Wolfheze. Hoy debe llegar la segunda oleada de planeadores y paracaidistas, con hombres, cañones y munición. Pero la niebla en Inglaterra la está retrasando.\nSu sargento, un escocés enorme, mira el cielo vacío. «Si los alemanes toman estos campos antes de que lleguen, los nuestros caerán encima de ellos.»\nLuc saca la armónica, la mira y la guarda otra vez. «Entonces, no los tomarán.»",
+      "en": "The eighteenth of September, nineteen forty-four, near Arnhem in Holland. The heathland smells of pine and smoke. A distant bell rings out of time, and from the woods comes the rattle of German machine guns drawing closer.\nYesterday the British 1st Airborne Division dropped out of a sunny sky onto these fields. Lieutenant Colonel Frost's 2nd Parachute Battalion reached the north end of the Arnhem road bridge, but the rest of the division is stuck in the streets, facing two SS armoured divisions nobody expected to find here.\nLuc Bélanger volunteered for the division after Caen. Now he is with the 1st Airlanding Brigade, defending the landing zones near Wolfheze. The second lift of gliders and paratroopers is due today, with men, guns and ammunition. But fog over England is holding it up.\nHis sergeant, an enormous Scot, looks up at the empty sky. “If the Jerries take these fields before they get here, our lads will drop right on top of them.”\nLuc takes out his harmonica, looks at it and puts it away again. “Then they won't take them.”"
+     },
+     "narracion_fin": {
+      "es": "Por la tarde, el cielo se llena de motores. Cientos de paracaídas se abren sobre el brezal y los planeadores aterrizan entre el humo. La zona ha aguantado. Pero Arnhem no saldrá bien. Los hombres de Frost resistirán en el puente casi cuatro días, y el resto de la división quedará cercado en Oosterbeek. La noche del veinticinco, bajo la lluvia, Luc cruzará el Rin en una barca, con las botas envueltas en trapos. Detrás quedarán muchos amigos. Y una armónica que no tuvo tiempo de recoger.",
+      "en": "In the afternoon the sky fills with engines. Hundreds of parachutes open over the heath and the gliders come down through the smoke. The zone has held. But Arnhem will not go well. Frost's men will hold the bridge for almost four days, and the rest of the division will be surrounded at Oosterbeek. On the night of the twenty-fifth, in the rain, Luc will cross the Rhine in a boat, his boots wrapped in rags. He will leave many friends behind. And a harmonica he had no time to pick up."
+     },
+     "briefing": {
+      "es": "Arnhem, 18 de septiembre de 1944, Operación Market Garden. La 1.ª División Aerotransportada británica espera la segunda oleada de planeadores y paracaidistas. Defiende la zona de aterrizaje de Wolfheze y el depósito de munición frente a los ataques alemanes, y abate a los atacantes hasta que llegue la segunda oleada. Es la misión más dura de la campaña: no dejes que caiga la zona.",
+      "en": "Arnhem, 18 September 1944, Operation Market Garden. The British 1st Airborne Division is waiting for the second lift of gliders and paratroopers. Defend the Wolfheze landing zone and the ammunition dump against the German attacks, and bring down the attackers until the second lift arrives. This is the hardest mission of the campaign: do not let the zone fall."
+     }
+    }
+   ]
+  }
+ ]
+}

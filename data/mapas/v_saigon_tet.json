@@ -1,0 +1,55 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "v_saigon_tet",
+ "orden": 132,
+ "nombre": "Saigón, Tet de 1968",
+ "descripcion": "31 de enero de 1968. Comandos del Viet Cong asaltan la embajada, el palacio y la radio en mitad de la noche.",
+ "guerra": "vietnam",
+ "historico": true,
+ "bioma": "puerto",
+ "paisaje": "ruinas",
+ "tamano": 1200,
+ "semilla": 10303,
+ "relieve": 0.15,
+ "num_banderas": 5,
+ "num_pueblos": 4,
+ "vegetacion": 0.3,
+ "aviacion": true,
+ "armada": true,
+ "blindados": true,
+ "nombres_banderas": [
+  "El hipódromo de Phu Tho",
+  "La emisora de radio",
+  "El palacio presidencial",
+  "La embajada de Estados Unidos",
+  "El aeropuerto de Tan Son Nhut"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Viet Cong",
+   "nacion": "viet_cong"
+  },
+  "B": {
+   "nombre": "Estados Unidos",
+   "nacion": "eeuu_vietnam"
+  }
+ },
+ "nombres_pueblos": [
+  "Cholon",
+  "Distrito 1",
+  "Gia Dinh",
+  "Tan Son Nhut"
+ ],
+ "helicopteros": true,
+ "aniversario": "1968-01-31",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "La embajada de Estados Unidos",
+   "nombre": "El muro de la embajada",
+   "texto": "Un comando del Viet Cong entró en el recinto la primera noche del Tet."
+  }
+ ]
+}

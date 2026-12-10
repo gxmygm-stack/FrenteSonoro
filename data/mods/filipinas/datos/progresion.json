@@ -1,0 +1,27 @@
+{
+ "_info": "Rangos de los ejércitos del mod (1.4.0), del más bajo al más alto. La USAFFE con los del ejército de Estados Unidos de 1941 (los Scouts filipinos eran parte de él); la guerrilla, en tagalo, como los del Ejército filipino.",
+ "rangos": {
+  "usaffe": [
+   "Private",
+   "Private First Class",
+   "Corporal",
+   "Sergeant",
+   "Staff Sergeant",
+   "Technical Sergeant",
+   "Second Lieutenant",
+   "First Lieutenant",
+   "Captain"
+  ],
+  "guerrilla_filipina": [
+   "Kawal",
+   "Unang kawal",
+   "Kabo",
+   "Sarhento",
+   "Punong sarhento",
+   "Ikalawang tenyente",
+   "Unang tenyente",
+   "Kapitan",
+   "Medyor"
+  ]
+ }
+}

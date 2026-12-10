@@ -1,0 +1,62 @@
+{
+ "doctrina": {
+  "paracaidistas_alemanes": {
+   "agresividad": 0.15,
+   "moral_base": 0.05,
+   "granadas": 0.1,
+   "eje_ametralladora": 1.0,
+   "fuego_y_movimiento": 0.85,
+   "disciplina_fuego": 0.8,
+   "iniciativa": 0.8,
+   "contraataque": 0.8,
+   "ataque_nocturno": 0.4,
+   "distancia_preferida_m": [
+    30,
+    180
+   ],
+   "defensa_profundidad": 0.7
+  },
+  "paracaidistas_britanicos": {
+   "agresividad": 0.1,
+   "moral_base": 0.08,
+   "umbral_retirada": -0.1,
+   "granadas": 0.1,
+   "eje_ametralladora": 0.8,
+   "fuego_y_movimiento": 0.9,
+   "disciplina_fuego": 0.85,
+   "iniciativa": 0.9,
+   "ataque_nocturno": 0.8,
+   "infiltracion": 0.4,
+   "distancia_preferida_m": [
+    20,
+    150
+   ]
+  },
+  "paracaidistas_eeuu": {
+   "agresividad": 0.15,
+   "moral_base": 0.08,
+   "umbral_retirada": -0.1,
+   "eje_ametralladora": 0.6,
+   "fuego_y_movimiento": 0.85,
+   "iniciativa": 0.9,
+   "ataque_nocturno": 0.7,
+   "infiltracion": 0.4,
+   "llamar_artilleria": 0.4,
+   "distancia_preferida_m": [
+    20,
+    150
+   ]
+  },
+  "belgica_1940": {
+   "prudencia": 0.1,
+   "eje_ametralladora": 0.8,
+   "disciplina_fuego": 0.7,
+   "defensa_profundidad": 0.6,
+   "llamar_artilleria": 0.6,
+   "distancia_preferida_m": [
+    50,
+    220
+   ]
+  }
+ }
+}

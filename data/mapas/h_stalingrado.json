@@ -1,0 +1,63 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_stalingrado",
+ "orden": 110,
+ "nombre": "Stalingrado",
+ "descripcion": "Otoño de 1942. Cada casa es una fortaleza: los soldados se disputan la ciudad piso a piso a orillas del Volga.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "puerto",
+ "paisaje": "ruinas",
+ "tamano": 1400,
+ "semilla": 11572,
+ "relieve": 0.3,
+ "num_banderas": 8,
+ "num_pueblos": 6,
+ "vegetacion": 0.2,
+ "aviacion": true,
+ "armada": true,
+ "blindados": true,
+ "nombres_banderas": [
+  "Embarcadero del Volga",
+  "La casa de Pávlov",
+  "El molino de Gerhardt",
+  "La plaza del Primero de Mayo",
+  "El elevador de grano",
+  "Mamáyev Kurgán",
+  "La estación central",
+  "La fábrica de tractores"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Unión Soviética",
+   "nacion": "urss",
+   "vehiculos": {
+    "tanque": "t34_76",
+    "lanzacohetes_movil": "katiusha"
+   }
+  },
+  "B": {
+   "nombre": "Alemania",
+   "nacion": "alemania"
+  }
+ },
+ "nombres_pueblos": [
+  "Barrio central",
+  "Barrio de las fábricas",
+  "Barrio sur",
+  "Krasny Oktyabr",
+  "Barrikady",
+  "Spartanovka"
+ ],
+ "aniversario": "1942-09-13",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "La casa de Pávlov",
+   "nombre": "El sótano de la casa",
+   "texto": "Un puñado de soldados soviéticos defendió este edificio durante unos dos meses."
+  }
+ ]
+}

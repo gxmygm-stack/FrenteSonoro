@@ -1,0 +1,44 @@
+{
+ "formato": 1,
+ "_ayuda": "Progresión horizontal: la experiencia da rangos e insignias, nunca ventajas. experiencia: lo que da cada acción. rangos: umbrales de experiencia y nombre de cada rango por ejército (los que no estén usan 'generico'). insignias: se ganan al llegar al mínimo de un contador. variantes: nombres de época de un arma con el mismo rendimiento; se desbloquean con el rango indicado (índice desde 0).",
+ "experiencia": {"baja": 10, "captura": 30, "curar": 15, "reparar": 10, "abastecer": 8, "arrastre": 20, "reanimar": 25, "victoria": 50, "partida": 20, "abatir_campeon": 50, "objetivo": 40},
+ "umbrales": [0, 300, 800, 1600, 3000, 5000, 8000, 12000, 18000],
+ "rangos": {
+  "generico": ["Soldado", "Soldado de primera", "Cabo", "Sargento", "Sargento primero", "Alférez", "Teniente", "Capitán", "Comandante"],
+  "eeuu": ["Private", "Private First Class", "Corporal", "Sergeant", "Staff Sergeant", "Second Lieutenant", "First Lieutenant", "Captain", "Major"],
+  "usmc": ["Private", "Private First Class", "Corporal", "Sergeant", "Gunnery Sergeant", "Second Lieutenant", "First Lieutenant", "Captain", "Major"],
+  "eeuu_vietnam": ["Private", "Private First Class", "Specialist Four", "Sergeant", "Staff Sergeant", "Second Lieutenant", "First Lieutenant", "Captain", "Major"],
+  "reino_unido": ["Private", "Lance Corporal", "Corporal", "Sergeant", "Colour Sergeant", "Second Lieutenant", "Lieutenant", "Captain", "Major"],
+  "australia_vietnam": ["Private", "Lance Corporal", "Corporal", "Sergeant", "Warrant Officer", "Second Lieutenant", "Lieutenant", "Captain", "Major"],
+  "urss": ["Ryadovoy", "Yefreytor", "Mladshiy serzhant", "Serzhant", "Starshina", "Mladshiy leytenant", "Leytenant", "Kapitan", "Mayor"],
+  "alemania": ["Schütze", "Gefreiter", "Obergefreiter", "Unteroffizier", "Feldwebel", "Leutnant", "Oberleutnant", "Hauptmann", "Major"],
+  "japon": ["Nitōhei", "Ittōhei", "Jōtōhei", "Gochō", "Gunsō", "Shōi", "Chūi", "Taii", "Shōsa"],
+  "italia": ["Soldato", "Caporale", "Caporal maggiore", "Sergente", "Sergente maggiore", "Sottotenente", "Tenente", "Capitano", "Maggiore"],
+  "vietnam_norte": ["Binh nhì", "Binh nhất", "Hạ sĩ", "Trung sĩ", "Thượng sĩ", "Thiếu úy", "Trung úy", "Đại úy", "Thiếu tá"],
+  "viet_cong": ["Binh nhì", "Binh nhất", "Hạ sĩ", "Trung sĩ", "Thượng sĩ", "Thiếu úy", "Trung úy", "Đại úy", "Thiếu tá"],
+  "vietnam_sur": ["Binh nhì", "Binh nhất", "Hạ sĩ", "Trung sĩ", "Thượng sĩ", "Thiếu úy", "Trung úy", "Đại úy", "Thiếu tá"],
+  "francia_indochina": ["Soldat", "Caporal", "Caporal-chef", "Sergent", "Sergent-chef", "Sous-lieutenant", "Lieutenant", "Capitaine", "Commandant"]
+ },
+ "insignias": [
+  {"id": "bautismo", "nombre": {"es": "Bautismo de fuego", "en": "Baptism of fire"}, "contador": "partidas", "minimo": 1},
+  {"id": "veterano", "nombre": {"es": "Veterano", "en": "Veteran"}, "contador": "partidas", "minimo": 50},
+  {"id": "sanitario", "nombre": {"es": "Cruz del sanitario", "en": "Medic's cross"}, "contador": "curas", "minimo": 50},
+  {"id": "angel", "nombre": {"es": "Ángel del frente", "en": "Angel of the front"}, "contador": "arrastres", "minimo": 20},
+  {"id": "mecanico", "nombre": {"es": "Llave de oro", "en": "Golden wrench"}, "contador": "reparaciones", "minimo": 50},
+  {"id": "intendente", "nombre": {"es": "Intendente", "en": "Quartermaster"}, "contador": "abastecimientos", "minimo": 50},
+  {"id": "banderas", "nombre": {"es": "Portaestandarte", "en": "Standard bearer"}, "contador": "capturas", "minimo": 25},
+  {"id": "tirador", "nombre": {"es": "Tirador de élite", "en": "Marksman"}, "contador": "bajas", "minimo": 100},
+  {"id": "campeon", "nombre": {"es": "Campeón de la ronda", "en": "Round champion"}, "contador": "campeonatos", "minimo": 1},
+  {"id": "cazador", "nombre": {"es": "Cazacampeones", "en": "Champion hunter"}, "contador": "campeones_abatidos", "minimo": 5},
+  {"id": "racha", "nombre": {"es": "Imparable", "en": "Unstoppable"}, "contador": "mejor_racha", "minimo": 10}
+ ],
+ "variantes": {
+  "m1_garand": [{"id": "garand_springfield", "nombre": "M1 Garand Springfield de 1942", "rango": 2}, {"id": "garand_winchester", "nombre": "M1 Garand Winchester", "rango": 4}],
+  "kar98k": [{"id": "kar98k_mauser", "nombre": "Kar98k Mauser de preguerra", "rango": 2}, {"id": "kar98k_kriegsmodell", "nombre": "Kar98k Kriegsmodell", "rango": 4}],
+  "mosin_nagant": [{"id": "mosin_izhevsk", "nombre": "Mosin-Nagant de Izhevsk", "rango": 2}, {"id": "mosin_tula", "nombre": "Mosin-Nagant de Tula", "rango": 4}],
+  "lee_enfield_no4": [{"id": "enfield_longbranch", "nombre": "Lee-Enfield No. 4 Long Branch", "rango": 2}],
+  "arisaka_99": [{"id": "arisaka_kokura", "nombre": "Arisaka Tipo 99 del arsenal de Kokura", "rango": 2}],
+  "m16a1": [{"id": "m16a1_colt", "nombre": "M16A1 Colt con guardamanos triangular", "rango": 2}],
+  "ak47": [{"id": "ak47_tipo1", "nombre": "AK-47 de primer modelo", "rango": 2}]
+ }
+}

@@ -1,0 +1,80 @@
+FRENTE SONORO 1.4.1
+
+Audiojuego bélico en 3D de armas combinadas, ambientado en la Segunda Guerra Mundial y en la guerra de Vietnam, y accesible para personas ciegas.
+Autor: Héctor J. Benítez Corredera.
+Licencia: uso no comercial, nombrando al proyecto (código: PolyForm Noncommercial 1.0.0, archivo LICENSE; contenidos: CC BY-NC-SA 4.0, archivo LICENCIA_CONTENIDOS.txt). Otras licencias: LICENCIAS.md.
+
+
+CÓMO EMPEZAR
+
+1. Ponte auriculares: el sonido es en tres dimensiones.
+2. Ejecuta FrenteSonoro.exe.
+3. El juego habla por tu lector de pantalla o, si no hay ninguno, por la voz de Windows.
+4. La primera vez, el juego te pregunta cómo quieres jugar: elige el perfil de jugador que más se parezca a ti (primera vez, ciego con experiencia, baja visión, una mano y otros). Se cambia cuando quieras en Opciones, Perfil de jugador.
+5. Empieza por Aprender y ayuda, Laboratorio de sonido 3D, y después por Jugar, Entrenamiento y tutoriales.
+6. Cuando te muevas con soltura, prueba Jugar, Batallas históricas (43 batallas reales) o Jugar, Campañas: historias narradas de la Segunda Guerra Mundial y de Vietnam, desde los dos bandos.
+
+No hace falta instalar nada. Todo lo tuyo (opciones, perfil, teclas, mapas y misiones que crees, registros) se guarda en la carpeta data. Para llevártelo a otro ordenador, copia la carpeta entera.
+
+
+QUÉ HAY DE NUEVO EN LA 1.4
+
+- 1.4.1: Escape cierra la ayuda de teclas (F1) y vuelve a la partida, aunque mantengas la tecla. Cada arma suena siempre igual, para reconocerla de oído (Opciones, Sonido y música, «Tomas distintas en cada disparo» si prefieres variedad).
+- Orientación: descripción de la zona (Mayúsculas + L), giro al punto cardinal (Control + C), escáner direccional (Control + Q), bastón (Alt + Q), radar de enemigos (Control + N) y de objetos (Alt + N), avisos de «te han visto» y «te apuntan».
+- Heridas: hemorragia, vendaje (Control + F), heridos graves que piden sanitario y médicos que te levantan. Control + M repite cómo caíste.
+- Comandante por radio (Control + R), puntos de reunión, camiones de suministro, clima cambiante y 15 operaciones que encadenan batallas históricas.
+- Chat de voz en red (Alt + V cerca, Alt + R radio de escuadra), navegador de servidores, cooperativo contra bots, clasificaciones, repeticiones y espectador.
+- Ocho perfiles HRTF para elegir, mezcla con prioridades y supresión que se siente.
+- Asistente de primera vez con F1 en cada opción, campo de tiro, retos de oído y glosario.
+- Licencia no comercial: se puede usar, modificar y repartir sin fines comerciales y nombrando al proyecto.
+
+Todas las novedades están en data\docs\novedades.html.
+
+
+TECLAS BÁSICAS
+
+En los menús: flechas arriba y abajo para moverte, Intro para elegir, flechas izquierda y derecha para cambiar un ajuste, F1 para la ayuda de cada opción y Escape (o la opción Volver, al final de cada menú) para volver.
+
+En la partida: W, S, A y D para andar; flechas para girar y apuntar; Espacio para disparar; E para subir y bajar de vehículos; L dice dónde estás; Q es el escáner; B pone la baliza de ruta; Mayúsculas + U cambia de soldado; F1 dice las teclas del momento; Control calla la voz; Escape abre la pausa.
+
+La lista completa de teclas está en data\docs\teclas.html y en el juego, en Manual y ayuda, Lista de teclas. Las teclas se pueden cambiar en Opciones, Teclas.
+
+También se juega con mando (Xbox, PlayStation, Nintendo o compatible): palanca izquierda para moverte, palanca derecha para girar y apuntar, gatillo derecho para disparar, gatillo izquierdo para correr, A para aceptar y B para volver en los menús. Vista + Y cambia de soldado. Los botones se cambian en Opciones, Mando.
+
+El juego también está en inglés: Opciones, General, Idioma.
+
+
+QUÉ HAY EN ESTA CARPETA
+
+FrenteSonoro.exe: el juego.
+FrenteSonoroServidor.exe: el servidor dedicado para el multijugador, sin ventana ni sonido.
+FrenteSonoroEditor.exe: el editor de contenidos (armas, clases, vehículos, mapas, misiones, sonidos, voces, idiomas, packs y mods). También se abre desde el juego, en Crear. Los datos del juego van en archivos .fsd protegidos: se abren con el editor.
+data\docs: el manual y las guías, en HTML. Se abren desde el juego en Manual y ayuda.
+data\logs: los registros de errores.
+data\mods: los mods. Se activan y desactivan en el menú Mods.
+data\sonidos\packs: los packs de sonidos.
+data\musica: la música, una carpeta por situación del juego.
+data\voces: las voces grabadas.
+
+
+SERVIDOR DEDICADO
+
+Ejemplo: FrenteSonoroServidor.exe --puerto 27960 --mapas valle_del_trigo,cabo_tormenta --modo conquista --bots 12 --tickets 250
+Más opciones: --dificultad, --max y --nombre. Para jugar por Internet, abre el puerto TCP en el router del servidor.
+
+
+ACTUALIZACIONES
+
+El juego busca versiones nuevas al abrirse y se actualiza solo, sin tocar tus datos. Se puede desactivar en Opciones, Actualizaciones.
+
+
+SI ALGO FALLA
+
+El motivo queda en data\logs\sesion.log. Avisa del fallo en https://github.com/hxebolax/FrenteSonoro/issues y adjunta ese archivo.
+
+
+CONTACTO Y APOYO
+
+Página del proyecto: https://github.com/hxebolax/FrenteSonoro
+Mastodon del autor: https://comunidad.nvda.es/@HXeBoLaX
+Invítame a un café: https://www.paypal.com/paypalme/hjbcdonaciones

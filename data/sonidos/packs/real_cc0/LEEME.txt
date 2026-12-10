@@ -1,0 +1,33 @@
+Pack de sonidos «Grabaciones reales (CC0)» de Frente Sonoro
+
+Qué es este pack
+
+Este pack cambia casi todos los sonidos del juego que se pueden cambiar por grabaciones reales sacadas de Internet. Hay disparos de armas de la época, como el fusil M1 Garand, el Mauser 98k, el Lee-Enfield, la carabina M1, el subfusil Thompson y la pistola Colt 1911. También hay bazuca, ametralladoras, cañones de tanque y de artillería, explosiones de granada y de demolición, balas que pasan, rebotes, casquillos e impactos. En lo demás hay pasos sobre cada tipo de suelo, nadar, quejidos, motores de jeep, blindado y tanque, el tanque T-26 de la Segunda Guerra Mundial, un Spitfire, un Lancaster y una avioneta de motor radial pasando, lanchas y barcos, la sirena antiaérea y los ambientes de cada mapa. También hay cuchillo, pistola con silenciador, carabina, cargas explosivas con su temporizador, sirena de manivela y campana de alarma, papeles, lluvia, noche con grillos y truenos. Los avisos usan sonidos reales equivalentes: corneta, campanas de barco, teléfono de campaña antiguo, silbatos, sirena de submarino, sirena de niebla y señales Morse. Los menús suenan con teclas de máquina de escribir, interruptores y un teléfono antiguo.
+
+Además, casi cada arma tiene su propio disparo. De la Segunda Guerra Mundial hay el M1 Garand con el «ping» de su peine y su recarga, el Springfield 1903, el Lee-Enfield, el Mauser 98k, la pistola Colt, revólveres, pistolas de 9 milímetros, escopetas, el subfusil Thompson, el fusil automático BAR, la ametralladora Bren, la ametralladora del calibre 50, ametralladoras de principios del siglo XX como la Maxim, el fusil antitanque finlandés Lahti, la bazuca y otras armas antitanque, morteros con su silbido y su explosión, cañones antitanque de 37 milímetros, artillería pesada, cohetes, lanzallamas, fuego e incendio, y recargas con peine de un Mosin-Nagant, con cinta, de escopeta y de revólver. De la guerra de Vietnam hay el M16, el AK-47, un fusil con el cartucho de la SKS, un fusil con el cartucho del M14, la ametralladora RPD, el RPG, lanzagranadas de 40 milímetros, el cañón rotativo de un caza, cohetes de helicóptero, napalm, voladuras, el helicóptero UH-1 «Huey», un reactor, una barca de cola larga y una barca fluvial del Mekong. También hay motores de carro de combate, entre ellos un M4 Sherman, de transporte blindado, de camión militar, de un Volkswagen Escarabajo con un motor como el del Kübelwagen y de un caza de la Segunda Guerra Mundial; pasos sobre nieve, barro, escombros y agua de arrozal; trampas, un derrumbe de tierra, gritos de soldados en inglés y una orden en alemán; y ambientes de selva, bosque nevado, ruinas, montaña, playa volcánica, arrozal y lluvia del monzón.
+
+Cuando no hay una grabación libre del arma o del vehículo exacto, se usa la más parecida, por ejemplo otra arma del mismo calibre. En esos casos, el archivo CREDITOS.md lo explica en una nota.
+
+Los sonidos más frecuentes tienen varias tomas, de 3 a 5, para que no suenen siempre igual. Las tomas son los archivos con __2, __3, __4 y __5 al final del nombre, y el juego elige una al azar cada vez.
+
+Todas las grabaciones tienen licencia CC0 o son de dominio público, así que se pueden usar y repartir con el juego sin pedir permiso. En el archivo CREDITOS.md de esta carpeta está, para cada archivo, la grabación original, su autor, la dirección de su página, la licencia y lo que se le ha cambiado.
+
+Cómo se elige
+
+En el juego, entra en Opciones, luego en Sonido y música, y en la opción Pack de sonidos elige «Grabaciones reales (CC0)». Para volver a los sonidos originales, elige en esa misma opción los sonidos de serie.
+
+Qué pasa con los sonidos que faltan
+
+Este pack trae casi todos los sonidos que se pueden cambiar. Todavía no trae el PPSh-41, el subfusil japonés Tipo 100 ni la sirena del Stuka, porque no hay grabaciones libres de ellos. Para esos sonidos, el juego usa el sonido más parecido de este mismo pack: el subfusil para el PPSh y el Tipo 100, y el avión que pasa para la sirena del Stuka.
+
+Tampoco trae los gritos de los soldados soviéticos, japoneses, italianos, franceses y vietnamitas, porque no hay grabaciones libres y respetuosas en su idioma. Esos gritos son opcionales y el juego simplemente no los pone.
+
+Si en una versión futura del juego se añade algún sonido nuevo que el pack no trae, ese sonido se oye con el sonido de serie del juego.
+
+Las señales de navegación y orientación nunca cambian
+
+Las señales que sirven para orientarse no se cambian con ningún pack: la baliza, la llegada al destino, los avisos de pared, agua, borde peligroso, puerta y escalera, el radar, la ayuda de puntería, el variómetro y el horizonte del avión, el sensor de proximidad, la sonda, el aviso de granada, el peligro y la marca del norte. El juego las genera siempre igual para que se puedan reconocer, uses el pack que uses.
+
+Formato
+
+Cada archivo se llama como la clave del sonido que sustituye, en formato OGG Vorbis a 44,1 kHz. Los sonidos son mono, salvo la mayoría de los ambientes, que están en estéreo. Los sonidos que suenan en bucle, como motores, la sirena y los ambientes, están preparados para repetirse sin cortes.

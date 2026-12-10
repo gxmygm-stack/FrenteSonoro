@@ -1,0 +1,22 @@
+{
+ "_info": "Clima que cambia durante la partida (Frente Sonoro 1.4.0). Lo lee juego/simulacion/clima.py. Como en Foxhole, el tiempo afecta a la movilidad y a la visibilidad, y un parte por radio avisa antes del cambio. «vista» y «oido» multiplican lo que ven y oyen bots y jugador; «barro» es cuánto barro deja por minuto; los vehículos de tierra bajan su velocidad máxima según el barro y la nieve.",
+ "cambio_min_s": 180, "cambio_max_s": 360, "aviso_s": 120,
+ "estados": {
+  "despejado": {"nombre": "despejado", "barro": -0.5},
+  "viento": {"nombre": "viento", "barro": -0.3},
+  "niebla": {"nombre": "niebla", "barro": 0.0},
+  "lluvia": {"nombre": "lluvia", "barro": 0.35},
+  "tormenta": {"nombre": "tormenta", "barro": 0.6},
+  "nieve": {"nombre": "nieve", "barro": 0.1, "frena": 0.25}
+ },
+ "barro_frena": 0.35,
+ "por_paisaje": {
+  "": {"despejado": 4, "viento": 2, "niebla": 2, "lluvia": 2, "tormenta": 1},
+  "nieve": {"despejado": 2, "niebla": 2, "nieve": 5, "viento": 2},
+  "selva": {"despejado": 2, "lluvia": 4, "tormenta": 2, "niebla": 2},
+  "tropical": {"despejado": 3, "lluvia": 3, "tormenta": 2},
+  "estepa": {"despejado": 4, "viento": 3, "lluvia": 1, "nieve": 1},
+  "montana": {"despejado": 3, "niebla": 3, "viento": 2, "nieve": 1},
+  "desierto": {"despejado": 6, "viento": 3}
+ }
+}

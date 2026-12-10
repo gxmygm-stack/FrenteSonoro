@@ -1,0 +1,65 @@
+{
+ "formato": 1,
+ "id": "01_bautismo_de_fuego",
+ "nombre": "Bautismo de fuego",
+ "plantilla": "asalto",
+ "mapa": "valle_del_trigo",
+ "ficha_mapa": {
+  "formato": 1,
+  "generador": 1,
+  "id": "valle_del_trigo",
+  "orden": 1,
+  "nombre": "Valle del Trigo",
+  "descripcion": "Campos de cultivo, dos pueblos y un río que parte el valle. Combate de blindados, infantería y aviación.",
+  "bioma": "campo",
+  "tamano": 1100,
+  "semilla": 1942,
+  "relieve": 0.55,
+  "num_banderas": 5,
+  "num_pueblos": 2,
+  "vegetacion": 0.55,
+  "aviacion": true,
+  "armada": false,
+  "blindados": true,
+  "equipos": {
+   "A": {
+    "nombre": "Aliados"
+   },
+   "B": {
+    "nombre": "Eje"
+   }
+  }
+ },
+ "equipo_jugador": "A",
+ "dificultad": "facil",
+ "bots": {
+  "A": 7,
+  "B": 5
+ },
+ "tickets": {
+  "A": 210,
+  "B": 150
+ },
+ "tiempo_limite": 0,
+ "objetivos": [
+  {
+   "tipo": "capturar",
+   "bandera": 1
+  },
+  {
+   "tipo": "capturar",
+   "bandera": 2
+  },
+  {
+   "tipo": "capturar",
+   "bandera": 4
+  },
+  {
+   "tipo": "defender",
+   "bandera": 4,
+   "segundos": 90
+  }
+ ],
+ "semilla": 101,
+ "briefing": "Bautismo de fuego. Mapa: Valle del Trigo. Combates con los Aliados. Tus objetivos, en orden: 1. Captura la bandera de La Colina. 2. Captura la bandera de El Bosquecillo. 3. Captura la bandera de El Silo. 4. Defiende El Silo durante 90 segundos. Dificultad facil. Tu equipo tiene 210 tickets."
+}

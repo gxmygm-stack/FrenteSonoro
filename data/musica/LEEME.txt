@@ -1,0 +1,101 @@
+Música de Frente Sonoro
+
+Esta carpeta contiene la música del juego. Hay una subcarpeta por cada circunstancia del juego. Cuando llega esa circunstancia, el juego elige una pieza de la carpeta correspondiente y la reproduce.
+
+
+Las carpetas y cuándo suena cada una
+
+menu: el menú principal. Una marcha orquestal solemne y heroica.
+
+carga: la pantalla de carga, mientras se prepara una partida o un mapa. Un fondo de tensión corto y tranquilo.
+
+briefing: la sesión informativa antes de una misión, cuando se explican los objetivos. Caja militar y cuerdas graves.
+
+entrenamiento: el campo de entrenamiento. Una marcha ligera y animada.
+
+combate_calma: durante la partida, cuando no hay combate cerca desde hace un rato. Es música muy discreta y grave para no tapar los sonidos del juego, que son los que le orientan.
+
+combate_tension: durante la partida, cuando hay enemigos cerca o se disputa una bandera. Un ritmo insistente que avisa de que algo va a pasar.
+
+combate_intenso: durante la partida, en pleno combate. Percusión y metales con empuje, dejando hueco para los disparos.
+
+aire: mientras pilota un avión.
+
+mar: en operaciones navales y desembarcos, a bordo de un barco o una lancha.
+
+victoria: al ganar una partida o misión. Es una fanfarria corta que no se repite.
+
+derrota: al perder una partida o misión. Una pieza corta y triste que no se repite.
+
+creditos: la pantalla de créditos.
+
+generador: las pantallas del generador de mapas y misiones. Un fondo tranquilo para pensar.
+
+sigilo: las misiones de sigilo mientras no te han descubierto (infiltraciones de noche, rescates, golpes de mano). Muy contenida. Si está vacía, suena la de combate_calma.
+
+
+Carpetas de cada época
+
+Algunas carpetas llevan al final el nombre de una época, por ejemplo combate_intenso_vietnam. Esas carpetas solo suenan en las batallas de esa época, y en ellas se usan en lugar de la carpeta normal. Si la carpeta de la época no existe o está vacía, suena la normal. En las batallas de la Segunda Guerra Mundial no suenan nunca. La época de una batalla es la de los ejércitos que luchan en su mapa.
+
+Guerra de Vietnam, que viene con el juego. Sus carpetas están aquí mismo:
+
+briefing_vietnam: la sesión informativa. Ostinato seco de cuerdas, caja contenida y un colchón húmedo.
+
+combate_calma_vietnam: la calma durante la partida, patrullando por la selva. Muy discreta, grave y húmeda.
+
+combate_tension_vietnam: enemigos cerca. Un pulso seco e insistente de cuerdas y timbales.
+
+combate_intenso_vietnam: pleno combate. Percusión seca y motriz y metales a contratiempo.
+
+sigilo_vietnam: las misiones de sigilo de noche en la selva. Muy contenida. Si está vacía, suena la de sigilo.
+
+aire_vietnam: mientras pilota un helicóptero o un avión. Un ostinato que recuerda el batir de las palas.
+
+victoria_vietnam: al ganar. Corta, sobria y sin bucle.
+
+derrota_vietnam: al perder. Una elegía corta y sin bucle.
+
+Épocas de los mods de ejemplo: guerra de Corea (carpetas que terminan en _corea), Primera Guerra Mundial (terminan en _primera_guerra) y el mundo de ficción del Archipiélago de Ceniza (terminan en _ceniza). Para cada una se pueden usar briefing, combate_calma, combate_intenso y victoria, por ejemplo briefing_corea, combate_calma_primera_guerra o victoria_ceniza. Lo normal es que esas carpetas vayan dentro del propio mod, en data\mods\<carpeta del mod>\musica\, para que la música viaje con el mod; si las crea aquí, en data\musica, también funcionan. Cualquier otra circunstancia de esas épocas usa la carpeta normal.
+
+
+Poner su propia música
+
+Puede copiar sus propios archivos de música en cualquiera de estas carpetas. El juego acepta archivos OGG, MP3, WAV y FLAC.
+
+Si deja varios archivos en una carpeta, el juego elige uno al azar cada vez que empieza esa circunstancia. Así puede añadir piezas nuevas a las que ya hay.
+
+Si quiere que solo suene su música, borre los archivos que ya hay en la carpeta y deje los suyos.
+
+No cambie los nombres de las carpetas: el juego las busca por su nombre exacto. Los nombres de los archivos, en cambio, pueden ser los que quiera.
+
+Si una carpeta se queda vacía, en esa circunstancia simplemente no suena música.
+
+Para el formato, se recomienda OGG o MP3 a 44.100 Hz y en estéreo. Procure que la música no esté muy alta: el juego la mezcla por debajo de los efectos de sonido, que son los que le dan la información.
+
+En la carpeta adjuntos\musica del proyecto hay un archivo llamado PROMPTS_MUSICA.md con un prompt completo para cada carpeta, también las de cada época, listo para pegar tal cual en un generador de música por inteligencia artificial. Al lado está PROMPTS_MUSICA.html, la misma información en una página web con un botón Copiar para cada prompt, en inglés y en español.
+
+
+La música que viene de serie
+
+Los archivos que vienen en estas carpetas, con nombres como menu_01.ogg o combate_intenso_02.ogg, son música provisional. Se han creado por ordenador con el programa herramientas\generar_musica.py, sin grabaciones. Puede borrarlos sin problema cuando tenga su propia música.
+
+Si los borra y quiere recuperarlos, ejecute desde la carpeta del juego esta orden:
+
+.venv\Scripts\python.exe herramientas\generar_musica.py
+
+Esa orden solo vuelve a crear los archivos que falten. Para rehacerlos todos, añada --forzar al final. Para rehacer solo algunas carpetas, añada --solo seguido de sus nombres separados por comas, por ejemplo --solo menu,aire. Las pistas de la guerra de Vietnam se escriben como partituras en herramientas\musica\partituras\vietnam.json, que se puede editar; se rehacen, por ejemplo, con --solo combate_intenso_vietnam --forzar.
+
+
+Cómo reproduce el juego la música
+
+Al cambiar de circunstancia, por ejemplo al pasar de calma a combate, la pieza que sonaba se desvanece y la nueva entra con un fundido de un segundo y medio, sin cortes bruscos. Durante el combate, los cambios entre calma, tensión e intenso se agrupan para que la música no salte de pieza en pieza: como mucho cambia una vez cada 8 segundos.
+
+La música se repite en bucle mientras dure la circunstancia. Las piezas de serie están preparadas para que el salto del final al principio no se note. Si usa su propia música, lo ideal es que también empiece y termine de forma que el bucle sea suave.
+
+Las piezas de victoria y derrota suenan una sola vez y no se repiten.
+
+
+Volumen y desactivar la música
+
+El volumen de la música y la opción para activarla o desactivarla están en el menú Opciones, apartado Sonido y música.

@@ -1,0 +1,282 @@
+# Registro de cambios
+
+Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue la idea de «Keep a Changelog» y las versiones siguen el versionado semántico. Las novedades para jugadores, en lenguaje sencillo, están en data/docs/novedades.html.
+
+## 1.4.1, 2026-12-10
+
+### Arreglos
+
+- Escape tras la ayuda de teclas (F1) ya no abre el menú de pausa: la repetición automática de una tecla que acaba de abrir o cerrar una pantalla no cuenta hasta soltarla (juego/interfaz/app.py). Vale para todas las pantallas y menús.
+- Cada arma suena siempre igual: las variantes de un arma venían de grabaciones distintas y cada disparo parecía de otra arma. Ahora suena siempre la toma principal con una variación de tono de ±1,5 % (juego/audio/sonidos.py `es_arma`, juego/interfaz/audio_mundo.py). Opción nueva «Tomas distintas en cada disparo» (audio.tomas_variadas_armas), desactivada de fábrica.
+- Herramienta herramientas/sonidos_cc0/una_toma_por_arma.py: en las armas, aparta las variantes que no son de la misma grabación que la principal (109 en el pack del juego y los mods).
+
+### Documentación
+
+- README.md y README_en.md reescritos: lo que encuentra el jugador y una sección completa para programadores. Proyecto publicado en GitHub.
+
+## 1.4.0, 2026-12-10
+
+Todas las propuestas del informe adjuntos/investigacion_mejoras.md (salvo la presencia en Discord, descartada).
+
+### Licencia
+
+- El código pasa de GPL-3.0 a PolyForm Noncommercial 1.0.0 (LICENSE) y los contenidos propios a CC BY-NC-SA 4.0 (LICENCIA_CONTENIDOS.txt): uso, modificación y distribución sin fines comerciales y nombrando al proyecto; no se puede vender. Decisión D26 en docs/decisiones.md.
+
+### Orientación y combate (juego/interfaz/orientacion.py)
+
+- «Dónde estoy» con la bandera y el frente más cercanos; estado con postura, hemorragia, tickets y escuadra; zonas con descripción (Mayúsculas+L) escritas en las fichas de mapa (campo `zonas`, también en el editor).
+- Radar con categorías, alcance y número de contactos; radar de enemigos (Control+N) y de objetos (Alt+N); giro al siguiente punto cardinal (Control+C); escáner direccional que se apunta sin girarse (Control+Q); bastón con timbre por tipo de obstáculo (Alt+Q); roce ante bordes peligrosos y avisos de «aquí se puede».
+- Avisos de te han visto y te apuntan (juego/simulacion/avisos_jugador.py), «¡Cuerpo a tierra!» si la artillería va a caer cerca, sonido al perder la fijación, tono de distancia al blanco y paso al siguiente blanco.
+- Narración de la muerte: quién, con qué, a qué distancia y desde dónde (Control+M la repite).
+- Heridas (juego/simulacion/heridas.py): hemorragia, vendaje (Control+F), herido grave que pide sanitario, arrastre con usar y médicos que levantan; los bots se vendan, acuden a los heridos y no disparan al herido en el suelo.
+- Verbosidad breve, normal o detallada por canal (radio, objetivos, combate, orientación) con ejemplo al cambiarla; repetir la opción de un menú tras un rato sin tocar nada.
+
+### Sonido y mezcla (juego/audio/mezcla.py, propagacion.py)
+
+- Bus de prioridades con ducking, tope de voces por bus y limitador de picos (también el de salida de OpenAL Soft); botón «Restablecer volúmenes accesibles».
+- Selector de HRTF en el laboratorio: el de serie, tres calculados por el proyecto y cuatro medidos de la base SADIE II de la Universidad de York (licencia Apache 2.0; herramientas/convertir_sofa.py).
+- Ajuste de agudos y de volumen por oído; propagación del sonido por puertas, brechas y esquinas; supresión sentida por el jugador (paso bajo, respiración y latido), configurable.
+- 37 sonidos nuevos con versión sintética y grabación real CC0; ya no falta ningún sonido del catálogo. Herramientas de grabaciones reales en herramientas/sonidos_cc0.
+
+### Aprender (juego/interfaz/pantallas_aprender.py, guia_partida.py)
+
+- Asistente de primera vez en ocho pasos, con ayuda F1 en cada opción, que se puede volver a abrir desde Opciones; ayuda F1 en todas las opciones de todos los menús (lo comprueba una prueba).
+- Campo de tiro y retos de oído (de dónde viene el disparo, qué arma es, a qué distancia, qué vehículo) con medallas; glosario militar; repetir instrucción (Mayúsculas+K) y pistas (Mayúsculas+O); dificultad adaptativa opcional; ayudas que se retiran solas; registro anónimo para probadores y guía de sesiones de prueba.
+
+### Mando, logística y metajuego (juego/simulacion/frente.py y sus sistemas)
+
+- Comandante por radio con cinco habilidades (artillería, humo, reconocimiento, suministros, refuerzos), también el bot comandante; puntos de reunión; camiones de suministro y puestos avanzados; obras en puntos fijos; destrucción predecible de paredes y parapetos; clima que cambia con parte meteorológico; operaciones encadenadas sobre las batallas históricas (15) con continuidad y refuerzo audible; campeón de la ronda, secretos y aniversarios; bengala y detector de minas. Los bots conducen los camiones y ponen puntos de reunión.
+
+### Red y comunidad (juego/red, juego/comunidad)
+
+- Chat de voz posicional y radio de escuadra (Opus de pygame-ce o IMA-ADPCM), probado con el servidor dedicado y cuatro clientes; chat de texto con voz por canal; navegador de servidores (red local y listado público opcional); reglas por servidor, votación de mapa y administración; cooperativo contra bots (oleadas, misiones, campañas y operaciones); clasificaciones, clanes, rangos por ejército y variantes de época; repeticiones y espectador; guerra persistente; eventos y marca «Principiantes»; regla «Todos a ciegas».
+
+### Mods
+
+- Los diez mods de ejemplo traen zonas descritas, operaciones, comandante de su época, clima propio, rangos, eventos, secretos y glosario; los sistemas nuevos leen de los mods (docs/mods.md, «Novedades de la 1.4.0 para mods»).
+
+### Arreglos
+
+- La pantalla de fin de partida usaba la aplicación antes de tenerla.
+
+## 1.3.1, 2026-12-10
+
+### Arreglado
+
+- El juego compilado tardaba unos 40 segundos en abrir: preparaba de golpe la versión «por radio» de las 1183 voces y leía uno a uno todos los sonidos. Ahora la versión por radio se prepara al oírla por primera vez y los sonidos y las voces se leen en paralelo (`leer_en_paralelo` en `juego/audio/motor.py`): la carga pasa de unos 38 a unos 4 segundos.
+- Los menús de Batallas históricas, Partida rápida y Misiones tardaban casi un segundo por tecla en el juego compilado (releían y descifraban todos los mapas o misiones varias veces por pulsación), y al mantener una flecha el menú seguía moviéndose solo. Mapas y misiones se leen una vez y solo se releen si cambia algún archivo, el idioma o los mods (`catalogo.fichas`, `generador_misiones.listar`).
+- El juego compilado no podía comprobar la firma de las actualizaciones: `cryptography` carga `python3t.dll`, y la compilación copiaba la del Python sin GIL, que reenvía a una DLL que el juego no trae. Ahora se copia la de `abi3t-compat`, que reenvía al Python normal (`arreglar_abi3t` en `herramientas/compilar.py`), y la autoprueba comprueba la firma y que el arranque tarde menos de 20 segundos.
+
+- En las misiones de sigilo, ni los guardias ni sus puestos aparecen a menos de 200 metros de donde empieza el jugador (en «Barro» te descubrían a los 7 segundos).
+- Los tutoriales de combate y de aviación se completan con las armas y los vehículos de cada ejército.
+
+### Sonido
+
+- Los diez mods de ejemplo traen grabaciones reales (Freesound, CC0) de todos sus sonidos en `packs/real_cc0/`, con sus créditos: 254 archivos. Con el pack real, que es el de serie, suenan las grabaciones; con «Sonidos generados», los sintéticos del mod.
+- Orden de búsqueda: un mod puede traer la versión de un pack (`packs/<id>/` con sus claves), que gana a sus sonidos sintéticos cuando ese pack está elegido.
+- Revisado el pack real del juego: grabaciones más exactas o más limpias en unas 50 claves (MP 40 real, minigun M134 real, fusiles japoneses, impactos de bala en metal y en agua, cargas de profundidad, explosiones de artillería, bombarderos en formación, carros de época, batalla lejana) y grabaciones nuevas para el PPSh, el Tipo 100, la sirena del Stuka y los gritos de carga de siete ejércitos. 584 archivos, todos CC0 y con crédito.
+
+## 1.3.0, 2026-12-09
+
+
+### Ejércitos y arsenal
+
+- Ejércitos reales con su arsenal (data/datos/naciones.json): Segunda Guerra Mundial (Estados Unidos, Cuerpo de Marines, Reino Unido y Commonwealth, Unión Soviética, Alemania, Japón e Italia) y guerra de Vietnam (Estados Unidos, Vietnam del Sur, Australia y Nueva Zelanda, Vietnam del Norte, Viet Cong y Unión Francesa de 1954). Unas 180 armas y 140 vehículos históricos, cada uno con su sonido, creados por herramientas/datos_segunda_guerra.py y herramientas/datos_vietnam.py.
+- Cada arma o vehículo histórico parte de uno genérico («base»); cada ejército traduce los genéricos de las clases y de los mapas a los suyos, y una lista vacía o null quita lo que ese ejército no tenía.
+- Clase nueva Apoyo: ametralladora de cinta («emplazada», precisa solo agachado o tumbado) y mortero ligero que busca solo la distancia del enemigo más cercano que tienes delante (de 40 a 320 metros).
+- Armas nuevas: escopeta de perdigones, lanzallamas (cono de fuego que entra en los búnkeres), mortero, lanzagranadas, mina direccional, trampa de estacas (silenciosa) y fusiles antitanque. Sonido de peine vacío («ping» del M1 Garand). Las clases eligen como arma principal las de su ejército.
+- Arsenal en Aprender y ayuda: armas y vehículos por guerra y ejército, con datos y sonido.
+
+### Vietnam
+
+- Helicópteros de transporte (punto de aparición, dos ametralladores de puerta, cuatro pasajeros, aterrizan en cualquier claro llano) y de ataque (cohetes y ametralladora rotativa), con helipuertos en las bases si algún ejército los tiene.
+- Reactores y napalm: el fuego incendia una zona de unos 24 metros durante unos 18 segundos y quema a quien está dentro, salvo en blindados cerrados.
+- Túneles del Viet Cong (5) y de Vietnam del Norte (2): entradas ocultas para aparecer que se derrumban con una explosión enemiga encima.
+- Trampas de estacas, minas direccionales caseras, patrulleras fluviales y sampanes.
+
+### Mapas, batallas y campañas
+
+- Paisajes del generador, separados del bioma: nieve, ruinas, selva, volcán, bocage, estepa, montaña y trópico, con su vegetación, sus suelos (nieve, barro, escombros, arena volcánica), su ambiente y su reverberación.
+- 43 batallas históricas (data/mapas/h_*.json y v_*.json, herramientas/crear_mapas_historicos.py) con lugares reales en orden y los ejércitos de cada bando. Menú Jugar, «Batallas históricas».
+- Partida rápida: «Guerra» y «Ejército» de cada bando.
+- Diez campañas nuevas de los dos bandos (seis de la Segunda Guerra Mundial y cuatro de Vietnam, 103 misiones), escritas en herramientas/historia/campanas_*.json y construidas con crear_campanas.py. El menú de campañas se agrupa por guerra; las tres anteriores pasan a «Historias originales».
+- Narración grabada de las campañas en español y en inglés (generar_voces.py --narrador).
+- Plantillas de misión nuevas: emboscada, helitransporte (asalto en helicóptero), evacuacion y tuneles (limpieza de túneles).
+- Generador de mapas del juego: Paisaje, Ejército del primer bando, Ejército del segundo bando y Helipuertos; tamaño hasta 4.000 metros.
+- Campos nuevos de la ficha de mapa: «ambiente» (suena amb_<ambiente>), «pasos» (suelo -> sonido de pasos) y «portaaviones»: false.
+
+### Inteligencia del enemigo
+
+- IA nueva configurable en data/datos/ia.json (juego/ia/tactica.py): campo de visión, detección gradual, oído, memoria de la última posición, puntería que se afina, coberturas, supresión con ametralladora, moral, retirada y carga banzai.
+- Niveles recluta, regular, veterano, élite y personalizado, elegibles en todos los menús de dificultad (partida rápida, batallas históricas, generador de misiones, partida en red y Opciones) como fácil (recluta), normal (regular), difícil (veterano), élite y personalizado. Doctrina por ejército sumada al nivel; de ella se usan agresividad, prudencia, granadas, moral, retirada, carga banzai, peso de la ametralladora, flanqueo, emboscada (con distancia_disparo_emboscada_m: si no los han visto, no abren fuego hasta tener cerca al enemigo) y ataque_nocturno (más agresivos de noche). Las demás claves de doctrina de ia.json aún no las usa el código.
+- Reglas justas para jugar de oído: gracia al reaparecer, primer disparo de aviso y número limitado de tiradores a la vez.
+- Opciones, «El enemigo»: rapidez de reacción, puntería, agresividad y flanqueo (solo sin conexión).
+
+### Pelotón
+
+- Cambiar de soldado: Mayúsculas + U (mando: Vista + Y) toma el cuerpo de otro bot de tu pelotón; al caer, también desde el menú de aparición («Tomar el control de un compañero»).
+- Los compañeros siguen al jugador en formación de cuña.
+
+### Perfiles y opciones
+
+- Perfiles de jugador (data/datos/perfiles.json, herramientas/crear_perfiles.py): 12 perfiles y 7 complementos, elegidos la primera vez y en Opciones, «Perfil de jugador».
+- Implementadas todas las opciones que proponen los perfiles (crear_perfiles.py ya no deja ninguna fuera), con su ajuste en Opciones:
+  - Sonido y música: atenuación de efectos con la voz, equilibrio, ecualización y realce de agudos, rango dinámico (completo, normal, reducido o nocturno), lado de las amenazas con sonido mono (tono o voz), retraso por distancia, mezcla simplificada en combate y volumen de las alertas (juego/audio/motor.py, juego/interfaz/audio_mundo.py).
+  - Juego y ayudas: radar de contactos, asistencia de navegación de 0 a 3 (con baliza automática al objetivo), disparo automático, cono y fuerza de la puntería y pausa automática con menús y con objetivos nuevos.
+  - Avisos: intervalo mínimo, pistas de teclas, lenguaje sencillo, radar periódico, distancias en metros o pasos, exactas o aproximadas, formato de dirección (reloj, lados, grados o cardinal) y línea braille (todo, breve o importante) (juego/interfaz/voz.py, juego/mundo/geometria.py, ayudas.py).
+  - Controles y automatismos: retardo de aceptación, repetición de teclas, modificadores pegajosos, esquemas de teclado (completo, mano derecha con el teclado numérico, mano izquierda alrededor de WASD y sencillo con el acento grave para la lista de acciones), confirmar reaparecer con una pregunta, protección contra caídas y recogida automática de munición, además de avance automático, alternar correr y disparar, antirrebote y recarga y cambio de arma automáticos.
+  - Pantalla: indicador visual de sonidos, mapa sencillo de alto contraste y sin destellos, además de letra, contraste, pantalla completa, subtítulos y tono de las señales.
+  - Mando: esquemas zurdo, una mano izquierda, una mano derecha y digital, curva de la palanca, repetición en los menús y zona muerta de los gatillos.
+- Al cambiar una opción suelta, el perfil activo pasa a «Personalizado» (juego/nucleo/perfiles.py).
+- Tecla nueva: Control + V gira hacia el siguiente tramo de la baliza (acción encarar_tramo).
+- El menú Mods lee LEEME_en.txt con el juego en inglés.
+- Opciones, Mando: vibración como aviso (daño, por el lado de donde viene; granada cerca; balas que pasan; vida baja; bandera capturada por tu equipo), vibración direccional, fuerza de la vibración, andar y girar con la cruceta, intercambiar palancas, cuánto apretar los gatillos, modificador pegajoso y varios mandos a la vez.
+- Mayúsculas + Q: siguiente arma.
+
+### Mods
+
+- Sistema de mods por capas (juego/nucleo/mods.py): datos que se mezclan por identificador, mapas, misiones, campañas, sonidos, packs, música, voces e idiomas. Menú Mods en el menú principal; la activación se guarda en data/config/mods.json y se aplica al reiniciar.
+- Diez mods de ejemplo terminados en data/mods, cada uno con LEEME.txt y LEEME_en.txt: guerra_de_corea, guerra_de_invierno, gran_guerra, resistencia, paracaidistas, filipinas, comandos, ultima_trinchera (desactivado de fábrica), archipielago_de_ceniza y sonido_de_epoca.
+- Datos de mods: «copia» de ejércitos también en los mods; clases nuevas de los mods elegibles, limitadas a unos ejércitos con «naciones»; «nombres_objetivos» en el guion de las campañas; crear_campanas.py --mod funciona aunque el mod esté desactivado.
+- Guía para jugadores data/docs/mods.html (también en Manual y ayuda) y guías de desarrollo docs/mods.md y docs/guia_guion_campanas.md.
+
+### Sonido, música y voces
+
+- El pack «Grabaciones reales (CC0)» es el de fábrica (se cambia una sola vez a quien tenía el de serie).
+- Sonidos con «respaldo»: un pack usa el respaldo de su propia carpeta antes que el sonido de serie. Sonidos «opcionales» que no suenan si falta el archivo. Packs dentro de los mods.
+- Catálogo de 282 sonidos; 20 señales de orientación fijas.
+- Música por época (carpetas <circunstancia>_<época>, como _vietnam) y circunstancia sigilo. La de la Segunda Guerra Mundial (_segunda_guerra) se suma a la de serie; la de otras épocas la sustituye. Partituras JSON en generar_musica.py y opción --mod; prompts de música en adjuntos/musica/PROMPTS_MUSICA.html con botón de copiar (herramientas/prompts_musica_html.py).
+- generar_voces.py --mod y --narrador; generar_sonidos.py --catalogo y --salida; coser_bucle.py para coser bucles.
+
+## 1.2.0, 2026-12-09
+
+### Campañas
+
+- Campañas con historia en Jugar, «Campañas»: Marea de Acero, Arena y Sed e Islas del Humo, de siete misiones cada una (data/campanas, creadas por herramientas/crear_campanas.py a partir del guion herramientas/historia/campanas.json).
+- Prólogo, introducción y final de cada misión y epílogo narrados: con grabaciones en data/voces/<idioma>/narrador si existen y, si no, con la voz del juego. Personajes, misiones que se abren en orden, progreso en el perfil, «Siguiente misión de la campaña» y «Reintentar la misión».
+- Medallas: al Valor, Fantasma, del Intocable, de Tirador y de Campaña (juego/simulacion/campanas.py, MEDALLAS).
+
+### Sigilo y francotiradores
+
+- Hora (día, atardecer, noche) y tiempo (despejado, niebla, lluvia, tormenta, viento) cambian lo que se ve y lo que se oye. Ruido según la postura y el arma.
+- Misiones de sigilo con guardias y alarma (fracaso o refuerzos). Cuchillo (Mayúsculas + F; con mando, pulsar la palanca derecha) que elimina en silencio por la espalda o a quien no te ha visto, pistola con silenciador, carabina ligera y cargas explosivas con 10 segundos de mecha y pitidos.
+- Clase nueva: Comando.
+- Objetivos nuevos: sigilo, eliminar_oficial, rescatar (el prisionero te sigue), recoger (documentos con E), puesto_tirador, contener y contrafrancotirador.
+- Las iglesias tienen cuatro plantas: campanarios como puesto de tirador. La baliza lleva a la puerta del edificio.
+- Plantillas nuevas del generador de misiones: sigilo, rescate, golpe_de_mano, francotirador, contrafrancotirador, vigia y duelo.
+
+### Partidas
+
+- Arma principal a elegir por clase en el menú de aparición.
+- Partida rápida: tamaño del mapa ×1,5, ×2 o ×3 (hasta 4.000 metros), hasta 64 soldados por equipo, pelotón de 0 a 12, hora, tiempo, vehículos permitidos y tiempo para reaparecer. Las fichas de mapa admiten hasta 4.000 metros.
+- Fuego de supresión: las balas cercanas empeoran la puntería y los bots se tumban. Órdenes nuevas: flanquear, reagruparse y alto el fuego. Los compañeros avisan de los enemigos que ven.
+- Bots: salen de los edificios por las puertas y se desatascan en las esquinas.
+
+### Accesibilidad y mando
+
+- Opciones, Juego y ayudas, «Velocidad del juego»: la mitad, tres cuartos o normal (solo sin conexión).
+- Mayúsculas + T: girarse hacia quien te disparó por última vez. Mayúsculas + H: repasar los sonidos importantes recientes, cada uno desde donde sonó. Mayúsculas + F1: lista de todas las acciones.
+- Mando con todas las acciones del teclado: botones, segunda capa con Vista, lista de todas las acciones con Vista y L3, escritura de textos con la cruceta y explorador del mapa con el mando.
+
+### Sonido y voces
+
+- Lluvia, noche con grillos, truenos, alarma enemiga, cuchillo, disparo silenciado, carabina, cargas y documentos, en los sonidos de serie y en el pack real_cc0. Catálogo de 174 sonidos, 154 sustituibles. Frases de voz nuevas.
+
+### Actualizaciones y publicación
+
+- Opciones, Actualizaciones, «Buscar en»: el servidor del juego (https://xebolax.synology.me/FrenteSonoro/version.json, de fábrica), GitHub, los dos (gana la versión más nueva y, si uno falla, se usa el otro) o una dirección personalizada.
+- publicar.bat (herramientas/publicar.py) comprueba la firma y copia el ZIP y version.json a la carpeta de publicar_destino.txt.
+
+## 1.1.0, 2026-12-08
+
+### Menús y manejo
+
+- Menú principal en grupos: Jugar (partida rápida, misiones, entrenamiento y tutoriales, multijugador), Crear (generador de misiones, generador de mapas y «Abrir el editor de contenidos», que lanza FrenteSonoroEditor.exe o editor.py), Aprender y ayuda (aprender los sonidos, laboratorio de sonido 3D, manual y ayuda), Opciones, Tu perfil, Acerca de y actualizaciones (donde pasa «Buscar actualizaciones») y Salir.
+- Todos los menús terminan con la opción «Volver», salvo el principal, las preguntas de sí o no, la pausa, la aparición, los resultados y el aviso de actualización, que tienen su propia salida.
+- Opciones nuevas en General: «Decir la posición en los menús» y «Menús cíclicos» (de la última opción a la primera, con el aviso de borde). En Sonido y música, los volúmenes pasan a un submenú.
+- Abandonar la partida (desde la pausa, la aparición o los resultados) vuelve directamente al menú principal.
+- Mando de Xbox, PlayStation, Nintendo o compatible (API de mandos de SDL): menús con cruceta o palanca, palancas y gatillos en la partida según el contexto, botones reasignables a pie, en vehículo y pilotando, segunda capa manteniendo Vista o Share, Vista solo para el estado, nombres de botones por fabricante o por posición, zona muerta, sensibilidad, eje vertical invertido, pantalla de prueba y vibración con el daño y las explosiones cercanas.
+- Tecla para callar la voz al momento (Control izquierdo o derecho).
+- Aviso de atasco a pie: «No avanzas...» tras dos segundos y medio intentando avanzar sin moverse.
+- Aterrizaje automático con el asistente de vuelo cuando la baliza apunta a una pista o a la cubierta del portaaviones: aproximación, toma de tierra y frenada, con el sentido de aterrizaje que deja la aproximación dentro del mapa.
+- Interfaz traducida por completo al inglés.
+
+### Sonido
+
+- Sonidos de realismo: casquillos, cerrojo, rebotes, metralla tras las explosiones cercanas, arranque del motor, pasada de avión, sirena antiaérea en la base cuando se acercan aviones enemigos y respiración agitada tras unos siete segundos corriendo.
+- Los disparos de armas ligeras a más de 350 metros suenan como disparos lejanos, y las explosiones muy lejanas como un retumbo.
+- El sonido viaja a 343 metros por segundo: los disparos y explosiones a más de 60 metros llegan con retraso, así que el chasquido de una bala que pasa cerca se oye antes que el estampido lejano.
+- Catálogo de 162 sonidos, 142 sustituibles con packs.
+- Pack «Grabaciones reales (CC0)» (data/sonidos/packs/real_cc0): los 142 sonidos sustituibles con 325 grabaciones reales de dominio público o CC0, de 3 a 5 tomas en los sonidos frecuentes, con los créditos de cada archivo en su CREDITOS.md.
+
+### Datos y editor
+
+- En el juego compilado todos los archivos de datos usan la extensión .fsd (comprimidos, cifrados y firmados), también las opciones del jugador (data/config/opciones.fsd). El código fuente sigue con .json legibles, el juego lee las dos formas y la compilación falla si queda algún .json en data.
+- Editor de contenidos reescrito: crear desde plantillas armas, clases, vehículos, mapas, misiones, banderas, objetivos, vehículos de un mapa, sonidos del catálogo, frases de voz, textos traducidos, idiomas nuevos, packs de sonidos y mods; abrir y guardar .fsd y .json; deshacer y rehacer; gestión de los sonidos de un pack; escuchar sonidos; validaciones con las reglas del juego; probar mapas y misiones.
+- Mods de datos en data/mods/<nombre>/datos, que se ponen encima de los datos de serie.
+- El límite de tiempo de las misiones (tiempo_limite) se aplica: al acabarse, la misión fracasa.
+- Los mapas de costa e islas miden al menos 1.000 metros de lado.
+
+### Herramientas y pruebas
+
+- Herramientas de comprobación sin ventana: jugar_automatico.py (campaña y mapas acelerados), recorrer_pantallas.py (todas las pantallas en español e inglés), resolver_tutoriales.py, probar_generadores.py y probar_red.py.
+- Herramientas de documentación: generar_teclas.py (la lista de teclas y botones del mando desde el código) y verificar_docs.py (enlaces, anclas y teclas).
+- Más de 118 pruebas automáticas con pytest, 43 de ellas del editor, y pruebas del mando con un mando simulado.
+
+## 1.0.0, 2026-12-08
+
+Primera versión publicada.
+
+### Partidas y contenido
+
+- Modos Conquista (banderas, tickets y sangrado de tickets), Combate por equipos, Entrenamiento libre con dianas que se levantan solas y Misión con objetivos en orden.
+- Partida rápida contra bots: mapa, modo, equipo, de 2 a 32 soldados por equipo, dificultad, tickets y límite de tiempo.
+- Campaña de ocho misiones generadas con semillas fijas (herramientas/crear_campana.py).
+- Seis mapas de serie generados desde fichas: Valle del Trigo, Arenas de Kasbah, Cabo Tormenta, Puerto Esperanza, Archipiélago del Coral y Campo de Instrucción. Cinco biomas: campo, desierto, costa, islas y puerto.
+- Mapas 3D con relieve, agua, ríos, edificios de varias plantas con puertas, escaleras y tejados, obstáculos, vegetación, plataformas (muelles y cubierta del portaaviones), pistas, zonas con ambiente y diez superficies con pasos distintos.
+- Cinco clases y diez arquetipos de equipo (fusil, subfusil, ametralladora, precisión, pistola, granada, antitanque, mina, reparación y botiquín), más prismáticos y caja de munición.
+- Vehículos: jeep, transporte blindado, tanque, caza, bombardero, lancha de desembarco, destructor y portaaviones; emplazamientos de nido de ametralladora, cañón antiaéreo y artillería de tiro indirecto. Asientos con armas propias, torretas, reaparición de vehículos, reparación y rearme en la base.
+- Física de juego propia: vuelo con sustentación por velocidad, pérdida, alabeo, despegue y aterrizaje con condiciones; barcos con calado y varada; terrestres con pendientes, agua y obstáculos; paracaídas.
+- Bots con percepción limitada (línea de visión, distancia y postura), tareas por clase, uso de vehículos, órdenes de escuadra y tres dificultades.
+
+### Accesibilidad
+
+- Voz por el lector de pantalla activo o SAPI, con prioridades, interrupción, caducidad de avisos, historial y tres niveles de detalle.
+- Menús hablados con posición, ayuda F1, letras de salto, ajustes con izquierda y derecha y sonidos de interfaz.
+- Orientación: dónde estoy, brújula, inclinación, escáner en ocho direcciones, radar con señales 3D, vehículos cercanos, baliza de ruta por camino transitable con recálculo, siguiente tramo y dirección directa, explorador del mapa con cuadrícula, señales automáticas de pared, agua, caída, puertas y escaleras, y anuncios de zona, edificio, planta y captura.
+- Ayuda de puntería en cuatro niveles basada solo en enemigos detectados por el equipo.
+- Ayudas de vuelo: variómetro, horizonte sonoro, aviso de suelo, alarma de pérdida, altura cada 100 metros, velocidad en pista, asistente de altura y rumbo, y guía de pista. Sensor de proximidad en vehículos de tierra y sonda en barcos.
+- Siete tutoriales guiados con pasos comprobados en la partida real.
+- Laboratorio de sonido 3D (ocho direcciones y tres alturas, prueba de dirección y distancias) y biblioteca «Aprender los sonidos» con buscador.
+- Teclas de la partida reasignables, con detección de choques; la ayuda de teclas sale del mismo registro de acciones.
+- Opciones de apoyo verbal de dirección, sonido mono, oclusión, daño recibido reducido y correr por defecto.
+
+### Audio
+
+- Motor OpenAL Soft con HRTF mediante ctypes, motor estéreo de respaldo con pygame y motor nulo para pruebas y servidor.
+- Buses con volumen propio (efectos, vehículos, ambiente, orientación e interfaz), fuentes reservadas para las señales de orientación y atenuación de efectos mientras habla la voz.
+- Catálogo de 154 sonidos con descripción; 20 señales de orientación sintetizadas por el juego que no cambian con los packs.
+- Packs de sonidos con tomas múltiples y respaldo a los de serie.
+- Música por circunstancia (13 carpetas) con fundidos y agrupación de cambios en combate; música de serie procedural.
+- Voces grabadas de radio, órdenes, gritos en 3D y cuartel general, con efecto de radio aplicado por el juego y respaldo por el lector.
+
+### Red
+
+- Servidor dedicado autoritativo sin ventana ni sonido, y servidor dentro del juego.
+- Protocolo de líneas JSON sobre TCP, versión 1, con tamaño máximo de mensaje, límite de entradas y de chat por segundo y sin pickle.
+- Instantáneas filtradas por jugador: no se envían posiciones de enemigos ocultos.
+- Entrada en mitad de la partida, relleno con bots y reconexión con token durante dos minutos.
+- Rotación de mapas al acabar cada partida.
+
+### Herramientas y mantenimiento
+
+- Configuración persistente con escritura atómica, copia de seguridad y recuperación de archivos corruptos.
+- Registro de sesiones en data/logs.
+- JSON de datos protegidos (comprimidos, cifrados y firmados) en el juego compilado, legibles en el código fuente.
+- Editor de datos accesible en wxPython (FrenteSonoroEditor.exe).
+- Generadores de mapas y misiones dentro del juego y en el editor.
+- Actualizador con manifiesto firmado con Ed25519, SHA-256, protección contra versiones anteriores, copia de seguridad y vuelta atrás.
+- Herramienta de traducción (extraer y comprobar) y catálogo de inglés preparado.
+- Compilación con cx_Freeze en una carpeta portable y un ZIP, con prueba del servidor compilado.
+- Herramientas de generación de sonidos, música y voces.
+- Pruebas automáticas con pytest (simulación, mundo, misiones, red, núcleo, interfaz, contenido y editor).

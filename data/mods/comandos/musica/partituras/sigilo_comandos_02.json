@@ -1,0 +1,256 @@
+{
+ "circunstancia": "sigilo",
+ "nombre": "sigilo_comandos_02",
+ "descripcion": "Nieve y fiordo en re dórico, 56 negras: un arpa como cristales de hielo, cuerdas graves muy quietas y una trompa lejana.",
+ "tempo": 56,
+ "tonica": 38,
+ "modo": "DORICO",
+ "compas": 4,
+ "pasos": [
+  [
+   "prog",
+   [
+    [
+     [
+      0,
+      "m"
+     ],
+     [
+      0,
+      "m"
+     ],
+     [
+      3,
+      "M"
+     ],
+     [
+      0,
+      "m"
+     ],
+     [
+      6,
+      "M"
+     ],
+     [
+      3,
+      "M"
+     ],
+     [
+      4,
+      "m"
+     ],
+     [
+      0,
+      "m"
+     ],
+     [
+      0,
+      "m"
+     ],
+     [
+      0,
+      "m"
+     ],
+     [
+      3,
+      "M"
+     ],
+     [
+      0,
+      "m"
+     ],
+     [
+      6,
+      "M"
+     ],
+     [
+      3,
+      "M"
+     ],
+     [
+      4,
+      "m"
+     ],
+     [
+      0,
+      "m"
+     ]
+    ]
+   ]
+  ],
+  [
+   "prog",
+   [
+    [
+     [
+      5,
+      "dim"
+     ],
+     [
+      6,
+      "M"
+     ],
+     [
+      0,
+      "m"
+     ],
+     [
+      3,
+      "M"
+     ],
+     [
+      1,
+      "m"
+     ],
+     [
+      4,
+      "m"
+     ],
+     [
+      0,
+      "sus2"
+     ],
+     [
+      0,
+      "m"
+     ],
+     [
+      5,
+      "dim"
+     ],
+     [
+      6,
+      "M"
+     ],
+     [
+      0,
+      "m"
+     ],
+     [
+      3,
+      "M"
+     ],
+     [
+      1,
+      "m"
+     ],
+     [
+      4,
+      "m"
+     ],
+     [
+      0,
+      "sus2"
+     ],
+     [
+      0,
+      "m"
+     ]
+    ]
+   ]
+  ],
+  [
+   "capa_pad",
+   [
+    0,
+    32,
+    "chelos"
+   ],
+   {
+    "lo": 38,
+    "hi": 52,
+    "n": 2,
+    "vel": 0.22,
+    "ataque": 3.0,
+    "rel": 3.0
+   }
+  ],
+  [
+   "capa_pad",
+   [
+    8,
+    32
+   ],
+   {
+    "lo": 55,
+    "hi": 67,
+    "n": 3,
+    "vel": 0.16,
+    "ataque": 3.0,
+    "rel": 3.0
+   }
+  ],
+  [
+   "capa_ostinato",
+   [
+    0,
+    32,
+    "arpa"
+   ],
+   {
+    "lo": 62,
+    "figura": [
+     0,
+     1,
+     2,
+     4,
+     2,
+     1
+    ],
+    "paso": 0.75,
+    "vel": 0.2,
+    "pan": -0.4
+   }
+  ],
+  [
+   "capa_bajo",
+   [
+    0,
+    32
+   ],
+   {
+    "lo": 26,
+    "vel": 0.26,
+    "ataque": 2.0,
+    "rel": 2.5
+   }
+  ],
+  [
+   "capa_tema",
+   [
+    16,
+    "trompa",
+    50
+   ],
+   {
+    "vel": 0.22,
+    "compases": 8,
+    "legato": 0.95
+   }
+  ],
+  [
+   "redoble_timbal",
+   [
+    60,
+    4,
+    0.05,
+    0.25
+   ]
+  ],
+  [
+   "redoble_timbal",
+   [
+    124,
+    4,
+    0.05,
+    0.22
+   ]
+  ]
+ ],
+ "ajustes": {
+  "lp_max": 3200,
+  "sonoridad": -23,
+  "reverb": 0.45,
+  "rt60": 3.2
+ }
+}

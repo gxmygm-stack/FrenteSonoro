@@ -1,0 +1,53 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_sainte_mere",
+ "orden": 102,
+ "nombre": "Sainte-Mère-Église",
+ "descripcion": "Noche del 5 al 6 de junio de 1944. Paracaidistas dispersos por los campos inundados y el pueblo del campanario.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "bocage",
+ "tamano": 1200,
+ "semilla": 11513,
+ "relieve": 0.3,
+ "num_banderas": 6,
+ "num_pueblos": 2,
+ "vegetacion": 0.6,
+ "aviacion": false,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Los pantanos del Merderet",
+  "La Fière",
+  "La granja",
+  "Plaza de la iglesia",
+  "Carretera de Carentan",
+  "Neuville-au-Plain"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Estados Unidos",
+   "nacion": "eeuu"
+  },
+  "B": {
+   "nombre": "Alemania",
+   "nacion": "alemania"
+  }
+ },
+ "nombres_pueblos": [
+  "Sainte-Mère-Église",
+  "Neuville-au-Plain"
+ ],
+ "aniversario": "1944-06-06",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Plaza de la iglesia",
+   "nombre": "El campanario",
+   "texto": "Un paracaidista quedó colgado de este campanario durante el combate de la plaza, la noche del desembarco aéreo."
+  }
+ ]
+}

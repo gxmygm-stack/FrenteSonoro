@@ -1,0 +1,256 @@
+{
+ "circunstancia": "combate_tension_primera_guerra",
+ "nombre": "combate_tension_primera_guerra_01",
+ "descripcion": "Esperando el silbato: ostinato de cuerdas graves en do menor, timbal como un latido y metales sordos al final.",
+ "tempo": 92,
+ "tonica": 36,
+ "modo": "EOLIO",
+ "compas": 4,
+ "pasos": [
+  [
+   "prog",
+   [
+    [
+     [
+      0,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      5,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      5,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      4,
+      "M"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      6,
+      "d"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      4,
+      "M"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      6,
+      "d"
+     ],
+     [
+      5,
+      "d"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      4,
+      "sus4"
+     ],
+     [
+      4,
+      "M"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      5,
+      "d"
+     ],
+     [
+      3,
+      "m7"
+     ],
+     [
+      4,
+      "sus4"
+     ]
+    ]
+   ]
+  ],
+  [
+   "capa_ostinato",
+   [
+    0,
+    24,
+    "cortas",
+    36
+   ],
+   {
+    "figura": [
+     0,
+     0,
+     2,
+     0,
+     1,
+     0,
+     2,
+     0
+    ],
+    "paso": 0.5,
+    "vel": 0.42,
+    "acentos": [
+     1,
+     0.5,
+     0.7,
+     0.5,
+     0.9,
+     0.5,
+     0.7,
+     0.5
+    ],
+    "pan": 0.25
+   }
+  ],
+  [
+   "capa_timbal",
+   [
+    0,
+    24,
+    "latido"
+   ],
+   {
+    "vel": [
+     0.35,
+     0.5
+    ],
+    "redoble_final": 8
+   }
+  ],
+  [
+   "capa_caja",
+   [
+    8,
+    24,
+    "tension"
+   ],
+   {
+    "vel": 0.28,
+    "redoble_cada": 8,
+    "inst": "caja_lejana"
+   }
+  ],
+  [
+   "capa_pad",
+   [
+    0,
+    24
+   ],
+   {
+    "lo": 45,
+    "hi": 57,
+    "n": 2,
+    "vel": 0.28,
+    "ataque": 1.0
+   }
+  ],
+  [
+   "capa_pad",
+   [
+    8,
+    24
+   ],
+   {
+    "inst": "trompa",
+    "lo": 50,
+    "hi": 62,
+    "n": 3,
+    "vel": 0.28,
+    "ataque": 1.2,
+    "rel": 0.8
+   }
+  ],
+  [
+   "capa_melodia",
+   [
+    12,
+    20,
+    "chelos",
+    48,
+    62
+   ],
+   {
+    "vel": 0.4,
+    "estilo": "lento"
+   }
+  ],
+  [
+   "capa_golpes",
+   [
+    16,
+    24,
+    "metales_graves",
+    40,
+    52,
+    2
+   ],
+   {
+    "vel": 0.36,
+    "patron": [
+     [
+      0,
+      0.5,
+      1.0
+     ],
+     [
+      1.5,
+      0.5,
+      0.8
+     ],
+     [
+      3,
+      0.5,
+      0.9
+     ]
+    ]
+   }
+  ]
+ ],
+ "ajustes": {
+  "hueco": -3.0,
+  "sonoridad": -19,
+  "lp_max": 4500
+ }
+}

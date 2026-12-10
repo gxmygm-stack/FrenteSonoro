@@ -1,0 +1,105 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "guerra_de_invierno_summa",
+ "orden": 322,
+ "nombre": "Summa, la línea Mannerheim",
+ "descripcion": "Febrero de 1940. Fortines de hormigón, alambradas y piedras contracarro en el istmo de Carelia: la gran ofensiva soviética con carros T-28 y artillería sin descanso.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "nieve",
+ "tamano": 1400,
+ "semilla": 1202,
+ "relieve": 0.2,
+ "num_banderas": 6,
+ "num_pueblos": 2,
+ "vegetacion": 0.6,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Bobochino",
+  "El pantano de Munasuo",
+  "El fortín Poppius",
+  "El fortín Millionaire",
+  "Lähde",
+  "Summa"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Unión Soviética (1939)",
+   "nacion": "urss_1939",
+   "vehiculos": {
+    "tanque": "t28"
+   }
+  },
+  "B": {
+   "nombre": "Finlandia",
+   "nacion": "finlandia",
+   "vehiculos": {
+    "tanque": "vickers_6t"
+   }
+  }
+ },
+ "nombres_pueblos": [
+  "Summa",
+  "Lähde"
+ ],
+ "pasos": {
+  "nieve": "esquis_nieve"
+ },
+ "aniversario": "1940-02-01",
+ "tipos_obra": [
+  "muro_nieve_inv",
+  "korsu_inv",
+  "alambrada",
+  "nido",
+  "sacos"
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "nieve",
+  "estados": {
+   "nieve": 3,
+   "ventisca_carelia": 2,
+   "helada_carelia": 2,
+   "despejado": 1
+  }
+ },
+ "zonas": [
+  {
+   "nombre": "El fortín Poppius",
+   "descripcion": "Un búnker de hormigón con troneras de flanqueo, llamado así por su primer comandante."
+  },
+  {
+   "nombre": "El fortín Millionaire",
+   "descripcion": "El búnker más caro de la línea Mannerheim; por eso lo llamaban «el Millonario»."
+  },
+  {
+   "nombre": "Lähde",
+   "descripcion": "El cruce de carreteras de Lähde, por donde los soviéticos rompieron la línea en febrero de 1940."
+  },
+  {
+   "nombre": "El pantano de Munasuo",
+   "descripcion": "Un pantano helado y abierto, sin un árbol donde cubrirse, que los carros cruzan sobre el hielo."
+  },
+  {
+   "nombre": "Las piedras anticarro",
+   "x": 275,
+   "y": 513,
+   "radio": 45,
+   "ambiente": "campo",
+   "descripcion": "Filas de rocas de granito clavadas en el suelo para frenar a los carros. La nieve las esconde."
+  }
+ ],
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "El fortín Millionaire",
+   "nombre": "Las ruinas del Millonario",
+   "texto": "Los zapadores soviéticos lo volaron con toneladas de explosivo. Sus bloques de hormigón todavía se ven en el bosque de Summa."
+  }
+ ]
+}

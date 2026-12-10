@@ -1,0 +1,386 @@
+ALAS Y SEDA: OPERACIONES AEROTRANSPORTADAS (1941-1945)
+Mod de ejemplo de Frente Sonoro. Versión 1.1. Necesita Frente Sonoro 1.4.0 o posterior.
+Autor: Frente Sonoro (mod de ejemplo). Licencia: CC BY 4.0 (textos, datos, sonidos y música generados para el mod).
+
+Este mod tiene dos objetivos: que juegues las grandes operaciones de paracaidistas y planeadores de la Segunda Guerra
+Mundial, y que veas, archivo por archivo, cómo se hace un mod completo para hacer el tuyo. La primera parte cuenta qué
+trae; la segunda, cómo está hecho y en qué orden.
+
+
+==================================================================================================================
+PRIMERA PARTE: QUÉ TRAE
+==================================================================================================================
+
+CÓMO SE SALTA EN PARACAÍDAS
+- Aparece en el avión de transporte de tu bando (sale en la lista de apariciones como «Douglas C-47 Skytrain aliado»,
+  «Junkers Ju 52/3m aliado»...) o sube a él en la pista de tu base con la tecla de usar.
+- Alguien tiene que pilotarlo: tú (asiento del piloto) o un compañero. Los bots pilotan uno de cada tres aviones.
+- Si vas de pasajero y el avión está en el aire, pulsa usar (la E) para saltar por la puerta.
+- En caída libre, la P o la J abren el paracaídas. Si no lo abres, se abre solo cerca del suelo.
+- Los planeadores (Horsa, DFS 230 y Waco) vuelan como aviones muy lentos y sin motor: solo se oye el viento. También se
+  puede saltar de ellos en el aire.
+
+EJÉRCITOS (cuatro nuevos)
+1. Paracaidistas alemanes (Fallschirmjäger de la Luftwaffe). Armas: Mauser Kar98k, subfusil MP 40, ametralladora MG 34
+   con bípode y el fusil automático FG 42 (que llegó en 1943), Kar98k con visor, pistolas Walther P38 y Luger, fusil
+   antitanque PzB 39 y Panzerfaust, granada de mango, MG 34 sobre trípode, mortero de 81 y lanzallamas. Vehículos: moto
+   oruga Kettenkrad, Junkers Ju 52/3m (transporte con doce paracaidistas y un artillero dorsal con la MG 15), caza Bf 109,
+   cañón sin retroceso LG 40, nido de MG 34 y antiaéreo Flak 38. No tienen carros.
+2. Paracaidistas británicos (las Divisiones Aerotransportadas británicas). Armas: Lee-Enfield n.º 4, subfusil Sten Mk V
+   (y Mk II), Bren, De Lisle, Welrod, PIAT, granada Mills y la granada Gammon n.º 82, Vickers, mortero de 2 pulgadas y la
+   ametralladora Vickers K de los jeeps. Vehículos: Douglas Dakota (transporte), planeador Airspeed Horsa, jeep, carro
+   ligero Tetrarch, obús de montaña de 75 milímetros, Bofors y nido de Vickers.
+3. Paracaidistas estadounidenses (82.ª y 101.ª Divisiones Aerotransportadas). Armas: M1 Garand, carabina M1A1 de culata
+   plegable, Thompson y M3, BAR, Springfield de tirador, Colt, bazuca, granadas Mk 2 y Gammon, Browning M1919 y mortero
+   de 60. Vehículos: Douglas C-47 Skytrain, planeador Waco CG-4A, jeep, bote de asalto plegable (de remos), obús de
+   montaña de 75, Bofors y nido de Browning. No tienen carros.
+4. Bélgica, 1940 (el ejército belga de los fuertes de Lieja). Armas: fusil FN Mauser 1935, subfusil modelo 1934,
+   fusil ametrallador FN modelo D, pistola Browning GP 35, ametralladora Maxim y la carga concentrada de granadas.
+   Vehículos: casamata de 75 milímetros y casamata con Maxim. Solo sale en el mapa de Eben-Emael.
+Cada ejército tiene su doctrina para los bots: los alemanes, ametralladora y contraataque; los británicos, iniciativa
+y combate nocturno; los estadounidenses, agresividad e iniciativa; los belgas, defensa desde sus posiciones.
+
+MAPAS (cinco, en Batallas históricas y en Partida rápida, época de la Segunda Guerra Mundial)
+1. Creta: Maleme y la cota 107 (20 de mayo de 1941). Paracaidistas alemanes contra la Commonwealth (Nueva Zelanda).
+   Banderas: Cauce del Tavronitis, Puente del Tavronitis, Aeródromo de Maleme, Cota 107, Pirgos, Platanias, Galatas.
+   Los alemanes tienen Ju 52 y planeadores DFS 230; los neozelandeses, carros Matilda y cazas Hurricane.
+2. El puente Pegasus (noche del 5 al 6 de junio de 1944). Paracaidistas británicos contra Alemania. Banderas: Ranville,
+   Puente del Orne, Zona de aterrizaje X, Puente de Bénouville, Café Gondrée, Le Port, Bénouville.
+3. Eben-Emael (10 de mayo de 1940). Paracaidistas alemanes contra Bélgica, sin carros. Banderas: Canal Alberto,
+   Mi-Nord, Maastricht 1, Maastricht 2, Cúpula 24, Visé 1, Bloque de entrada.
+4. Nimega y su puente (20 de septiembre de 1944). Paracaidistas estadounidenses contra Alemania, con el río Waal, los
+   botes plegables y los Sherman de la Guards Armoured. Banderas: Central eléctrica, Orilla norte del Waal, Fuerte Hof
+   van Holland, Puente del ferrocarril, Valkhof, Parque Hunner, Puente de la carretera.
+5. Operación Varsity: el Rin (24 de marzo de 1945). Paracaidistas británicos, con carros M22 Locust, contra Alemania,
+   con cañones Flak de 88. Banderas: Orilla del Rin, Bosque de Diersfordt, Schnappenberg, Zona de aterrizaje P,
+   Hamminkeln, Estación de Hamminkeln, Puentes del Issel.
+
+CAMPAÑA «ALAS Y SEDA» (siete misiones, en el menú Campañas)
+Alterna los puntos de vista: un paracaidista alemán y un soldado neozelandés en Creta, y un soldado británico que
+aterriza en planeador en Normandía y en el Rin. Los personajes son ficticios; las unidades, lugares y fechas, reales.
+  1. Los olivos de Maleme (Creta, alemanes, asalto).
+  2. La cota 107 (Creta, neozelandeses, defensa).
+  3. El aeródromo (Creta, alemanes, ángel guardián desde la colina).
+  4. La carga del 28.º (Creta, neozelandeses y batallón maorí, asalto de noche).
+  5. Ham y Jam (puente Pegasus, británicos, golpe de mano de noche).
+  6. Humo sobre el Rin (Varsity, paracaidistas alemanes, defensa).
+  7. Los puentes del Issel (Varsity, británicos, asalto).
+Con prólogo, epílogo y narración al empezar y al terminar cada misión, en español y en inglés.
+
+MISIONES SUELTAS (dos, en el menú de misiones)
+- Eben-Emael: los planeadores del amanecer (sabotaje de noche: volar la casamata Maastricht 2).
+- Nimega: la travesía del Waal (asalto difícil para tomar el puente).
+
+SONIDOS (trece claves nuevas y una que sustituye a la de serie)
+- motor_c47: los dos motores radiales del C-47 y del Dakota.
+- motor_ju52: los tres motores desacompasados del Ju 52 y su chapa ondulada.
+- planeador_viento: el planeador en vuelo, solo viento, lona y madera que cruje (el «motor» de los planeadores).
+- planeador_picado: el silbido del planeador al picar (la «sirena» de los planeadores).
+- puerta_viento: el viento en la puerta abierta del avión de transporte (suena cuando el transporte pica).
+- remos_bote: el bote plegable cruzando el río a golpe de remo (el «motor» del bote).
+- disparo_fg42 y disparo_mg34: los disparos del FG 42 y de la MG 34 (también de la MG 15 del Ju 52).
+- explosion_gammon: la explosión de la granada Gammon.
+- clamor_paras_uk y clamor_paras_eeuu: los gritos de combate de los paracaidistas británicos y estadounidenses.
+- luz_verde_salto: el timbre de la luz verde y el «¡fuera!» del jefe de salto.
+- grillo_101: el grillo de latón de la 101.ª: un «clic-clac» para preguntar y dos para responder.
+- planeador_aterrizaje: un planeador que toma tierra a lo bruto y se astilla.
+- paracaidas_abrir (sustituye al de serie): la seda del paracaídas que se abre de golpe.
+
+MÚSICA (cuatro pistas originales que se suman a las de serie)
+- aire: «Luz roja» (vuelo hacia la zona de salto, re dórico).
+- briefing: «Antes del salto» (sol menor, caja suave y trompa).
+- combate_tension: «Seda sobre los olivos» (fa sostenido frigio).
+- sigilo: «La noche de los grillos» (la menor, pizzicato y clarinete).
+
+VOCES: once frases nuevas en español y en inglés (luz roja, luz verde, revisad el equipo, contenedor, reunión, el
+grillo, el santo y seña, planeador suelto, «Ham y Jam», salto disperso y «aguantad»). Las grabaciones y la narración
+de la campaña las genera el proyecto con su herramienta de voces.
+
+TRADUCCIÓN: todo el mod está en español y en inglés.
+
+
+==================================================================================================================
+SEGUNDA PARTE: CÓMO ESTÁ HECHO (para que hagas el tuyo)
+==================================================================================================================
+
+LA CARPETA
+    data/mods/paracaidistas/
+        mod.json                            la ficha del mod
+        LEEME.txt y LEEME_en.txt            este texto, en español y en inglés
+        datos/armas.json                    16 armas nuevas
+        datos/vehiculos.json                15 vehículos nuevos
+        datos/naciones.json                 4 ejércitos nuevos
+        datos/ia.json                       la doctrina de los 4 ejércitos
+        mapas/paracaidistas_*.json          5 fichas de mapa
+        fuentes/campanas_paracaidistas.json el guion de la campaña (lo que se escribe a mano)
+        campanas/alas_y_seda.json           la campaña construida (la crea la herramienta)
+        misiones/paracaidistas_*.json       2 misiones sueltas
+        sonidos/catalogo.json               el catálogo de sonidos del mod
+        sonidos/*.ogg                       los sonidos generados (algunas claves tienen tomas __2, __3)
+        musica/partituras/*.json            4 partituras
+        musica/aire, briefing, combate_tension, sigilo/*.ogg   las pistas generadas
+        voces/frases.json                   las frases nuevas
+        idiomas/en/textos.json              la traducción al inglés
+
+Se hizo en este orden: ficha, datos, mapas, sonidos, música, voces, campaña, misiones sueltas, traducción y comprobación.
+El orden importa en dos sitios: las armas y los vehículos usan claves de sonido (escribe el catálogo antes de generar los
+sonidos), y la campaña y las misiones usan los mapas y los ejércitos (tienen que existir antes de construirlas).
+
+PASO 1. LA FICHA: mod.json
+    {"id": "paracaidistas", "nombre": "Alas y seda: ...", "autor": "Frente Sonoro (mod de ejemplo)", "version": "1.0",
+     "descripcion": "...", "licencia": "CC BY 4.0 ...", "activo_por_defecto": true, "requiere_version": "1.3.0",
+     "musica": "sumar"}
+- El «id» es el nombre de la carpeta y el prefijo de todo lo del mod (mapas paracaidistas_creta, frases
+  paracaidistas_luz_roja...), para no chocar con otros mods.
+- «musica»: «sumar» añade las pistas a las de serie; «sustituir» haría que solo sonaran las del mod.
+
+PASO 2. LAS ARMAS: datos/armas.json
+El juego mezcla este archivo con data/datos/armas.json por identificador. Un identificador nuevo es un arma nueva y
+tiene que llevar todos sus campos, así que cada arma se hizo copiando una de serie parecida y cambiando lo que la
+distingue:
+- fg42 parte de stg44: «base» ametralladora, daño 30, cadencia 12,5 disparos por segundo, cargador de 20 y el sonido
+  nuevo disparo_fg42.
+- mg34_bipode parte de mg42_ligera: cadencia 14 en vez de 18, «emplazada»: true (solo precisa agachado o tumbado) y el
+  sonido disparo_mg34.
+- gammon_82 parte de mills_36 (familia granada, «modo» lanzar): daño 220, radio 9 y una «mecha» de solo 1,1 segundos,
+  para que estalle casi al tocar el suelo, como la espoleta de impacto de la Gammon real; «sonido_explosion»:
+  explosion_gammon.
+- carga_concentrada (belga) parte de la granada de mango, pero con «base» antitanque: así el soldado antitanque belga
+  la lleva en su ranura de antitanque.
+- pzb39 parte del fusil antitanque soviético ptrd_41 («modo» bala con mucho daño contra vehículos ligeros).
+Campos que conviene mirar: base (la familia: fusil, subfusil, ametralladora, granada, antitanque...), modo, daño,
+alcance, cadencia, cargador, reserva, recarga, dispersion, daño_vehiculo, blindaje_1, blindaje_2 y los sonidos
+(sonido, sonido_recarga, sonido_explosion). Las descripciones se escriben en español y se traducen en el paso 10.
+
+PASO 3. LOS VEHÍCULOS: datos/vehiculos.json
+Igual: cada vehículo es la copia de uno de serie con cambios.
+- c47_skytrain y c47_dakota parten del B-25 (familia bombardero). Se cambian la velocidad (72, mínima 34), el giro, el
+  motor (motor_c47), la «sirena» (puerta_viento: suena cuando el avión pica) y, sobre todo, los asientos: piloto,
+  copiloto, jefe de salto y doce asientos «paracaidista 1» a «paracaidista 12» sin armas y protegidos. Con
+  «punto_aparicion»: true el avión sale en la lista de apariciones de su equipo. Que un pasajero salte en paracaídas al
+  bajarse en el aire lo hace el juego con cualquier vehículo aéreo: no hace falta ningún campo más.
+- ju52 parte del Ju 88: tres motores (motor_ju52), un «artillero dorsal» con la MG 15 en torreta y doce paracaidistas.
+- horsa, dfs230 y waco_cg4a parten del bombardero genérico: velocidad máxima 46-48, mínima 25, despegue 29, el «motor»
+  planeador_viento (que no es un motor, sino el viento) y la «sirena» planeador_picado.
+- kettenkrad parte del jeep con «locomocion» oruga; tetrarch del Cromwell con el cañón de 2 libras; m22_locust del
+  Sherman con el de 37; bote_plegable del sampán (de lona, velocidad 4, «motor» remos_bote y seis pasajeros con
+  «propias»: true, que pueden disparar sus armas desde el bote); lg40 y obus_75_pack de las piezas de artillería; y
+  las casamatas belgas de la artillería y del nido de ametralladora genéricos, con blindaje 2.
+- «armas_asiento» del script solo es una forma corta de cambiar las armas de un asiento; en el JSON se ven los
+  asientos completos.
+
+PASO 4. LOS EJÉRCITOS: datos/naciones.json
+Cada ejército dice qué arma suya sustituye a cada familia genérica y qué vehículo suyo a cada vehículo genérico de los
+mapas:
+    "paracaidistas_alemanes": {"nombre": "Paracaidistas alemanes", "ejercito": "...", "gentilicio": "...",
+      "bando": "eje", "era": "segunda_guerra", "grito": "clamor_alemania", "descripcion": "...",
+      "armas": {"fusil": ["kar98k"], "ametralladora": ["mg34_bipode", "fg42"], "antitanque": ["pzb39", "panzerfaust"], ...},
+      "vehiculos": {"jeep": "kettenkrad", "tanque": null, "caza": "bf109", "bombardero": "ju52", ...}}
+- En «armas», la primera de cada lista es la de serie y las demás se eligen al aparecer. Una lista vacía quita el arma
+  de los menús. Ojo: si un ejército no tiene la familia de una ranura fija (antitanque, granada...), el soldado lleva la
+  genérica; por eso los belgas tienen su carga concentrada.
+- En «vehiculos», null quiere decir que ese ejército no tiene ese vehículo y el mapa no lo pone. Aquí está el truco de
+  los aviones de transporte: el mapa pone en la pista de cada base un «caza» y un «bombardero»; los paracaidistas
+  británicos dicen «caza»: horsa y «bombardero»: c47_dakota, y así en su pista aparecen un planeador y un Dakota.
+- Hay que escribir también los vehículos que no se tienen (helicoptero, helicoptero_ataque y reactor a null) y las
+  armas de Vietnam (lanzagranadas, claymore, trampa) como listas vacías; si no, se usarían las genéricas.
+- La clave «copia» que usa la herramienta de serie herramientas/datos_segunda_guerra.py no la entiende el juego: en un
+  mod, un ejército nuevo se escribe entero. Para cambiar uno de serie basta con su identificador y los campos que
+  cambian (las tablas «armas» y «vehiculos» se mezclan).
+- «grito»: la clave de sonido de sus gritos de combate (clamor_paras_uk, clamor_paras_eeuu).
+
+PASO 5. LA DOCTRINA: datos/ia.json
+    {"doctrina": {"paracaidistas_britanicos": {"agresividad": 0.1, "iniciativa": 0.9, "ataque_nocturno": 0.8, ...}}}
+Los números que también tiene la dificultad se suman a ella; el resto se toman tal cual. Se copiaron los nombres de los
+campos de las doctrinas de serie de data/datos/ia.json.
+
+PASO 6. LOS MAPAS: mapas/*.json
+Cada ficha es corta: el generador del juego construye el terreno con la semilla. Lo que se escribió en cada una:
+- «id» con el prefijo del mod, «orden» desde 300, «guerra»: segunda_guerra, «historico»: true (sale en Batallas
+  históricas).
+- «bioma» y «paisaje»: Creta es campo con paisaje montana; Pegasus, campo con bocage; Nimega, puerto con ruinas
+  (para que haya río y muelles). Aviso: con bioma costa o islas, la base del bando A es un portaaviones; por eso Creta
+  no es costa.
+- «nombres_banderas» con «orden_banderas»: true, de la base del bando A a la del B; «nombres_pueblos» y «num_pueblos».
+- «equipos»: A ataca y B defiende. Cada uno con «nombre», «nacion» y, si hace falta, «vehiculos» con cambios solo para
+  ese mapa: en Creta, los alemanes cambian el «caza» por el planeador dfs230 y los neozelandeses tienen Matilda y
+  Hurricane; en Varsity, los alemanes tienen el antiaéreo flak_88; en Nimega, los estadounidenses tienen
+  sherman_firefly.
+- «aviacion»: true pone pistas y aviones; «blindados»: false (Eben-Emael) quita los carros y los jeeps.
+
+PASO 7. LOS SONIDOS: sonidos/catalogo.json y los .ogg
+Cada entrada tiene la clave, la categoría, el grupo, si es un bucle, la descripción, la receta del Generador de Sonidos
+Extendidos y sus parámetros, el número de tomas y el «respaldo» (lo que suena si falta el archivo). Ejemplos:
+- motor_c47: receta «ambiente» con dos capas de motor de avioneta a 1900 y 1936 revoluciones (la pequeña diferencia
+  da el batido de los dos motores), una hélice y algo de viento; «bucle»: true.
+- grillo_101: receta «secuencia» de seis golpes de latón muy pequeños: clic-clac... clic-clac, clic-clac.
+- disparo_fg42: receta «arma_fuego» con calibre de 7,92 milímetros y cañón de 50 centímetros.
+- paracaidas_abrir: tiene la misma clave que un sonido de serie, así que no es una clave nueva: mientras el mod está
+  activo, su archivo manda sobre el de serie. Es la forma de sustituir un sonido.
+Se generaron con:
+    D:\Antigravity\GeneradorSonidosExtendidos\.venv\Scripts\python.exe herramientas\generar_sonidos.py
+        --generador D:\Antigravity\GeneradorSonidosExtendidos --catalogo data\mods\paracaidistas\sonidos\catalogo.json
+        --salida data\mods\paracaidistas\sonidos
+y se comprobaron con la misma orden y --comprobar. Para que suenen en el juego, las armas y los vehículos usan las
+claves (sonido, sonido_explosion, motor, sirena) y los ejércitos su «grito». Tres claves (luz_verde_salto, grillo_101
+y planeador_aterrizaje) no las usa todavía ningún dato: están en el catálogo como sonidos sueltos, para el editor de
+contenidos y para otros mods. Si escribes «opcional»: true en una entrada, la herramienta no la genera.
+
+PASO 8. LA MÚSICA: musica/partituras/*.json
+Cada partitura es una pieza escrita con los mismos pasos que las piezas en Python de herramientas/generar_musica.py:
+    {"circunstancia": "aire", "nombre": "paracaidistas_aire_luz_roja", "tempo": 84, "tonica": 38, "modo": "DORICO",
+     "pasos": [["prog", [[[0, "d"], [0, "d"], [6, "d"], ...]]],
+               ["capa_ostinato", [0, 24, "cortas"], {"lo": 38, "figura": [0, 0, 1, 0, 0, 2, 0, 1], "paso": 0.5, ...}],
+               ["capa_bajo", [0, 24], {"patron": "pulso8"}], ...],
+     "ajustes": {"sonoridad": -20}}
+- «prog» pone los acordes, compás a compás: [grado, calidad] («d» es el acorde de la escala; «M», «m», «sus4», «dim»,
+  «7», «m7»...). Una lista dentro de la lista reparte un compás entre dos acordes.
+- Las capas (capa_pad, capa_bajo, capa_ostinato, capa_melodia, capa_tema, capa_timbal, capa_caja, capa_golpes,
+  capa_bombo) van de un compás a otro, con su instrumento (cuerdas, violines, chelos, cortas, pizz, trompa, metales,
+  metales_graves, maderas, arpa...). «vel» con dos números hace un crescendo.
+- «Luz roja» imita los motores con un ostinato de corcheas y acaba en un acorde mayor, la luz verde.
+- No se usa la circunstancia combate_tension_segunda_guerra: una carpeta con el nombre de la época sustituye a todas las
+  pistas de esa circunstancia en esa época, y un mod de ejemplo no debe quitar la música de serie.
+Se generaron con:
+    .venv\Scripts\python.exe herramientas\generar_musica.py --mod data\mods\paracaidistas
+
+PASO 9. LAS VOCES: voces/frases.json
+    {"frases": {"paracaidistas_luz_verde": {"grupo": "grito", "es": "¡Luz verde! ¡Fuera, fuera, fuera!",
+     "en": "Green light! Go, go, go!"}, ...}}
+Grupos: radio, orden, grito y mando. Las grabaciones irán en voces/es/<voz>/<clave>.ogg y voces/en/<voz>/<clave>.ogg, y
+la narración de la campaña en voces/<idioma>/narrador/; las genera el proyecto con herramientas\generar_voces.py (con
+--mod data\mods\paracaidistas, y con --narrador para la campaña).
+
+PASO 10. LA CAMPAÑA: fuentes/campanas_paracaidistas.json
+Es el guion, escrito a mano siguiendo docs/guia_guion_campanas.md: id, orden 300, guerra, nación, nombre, descripción,
+personajes, prólogo y epílogo, y siete misiones. Cada misión dice el mapa, el bando («equipo» A o B), la plantilla
+(asalto, defensa, vigia, golpe_de_mano...), la dificultad, una semilla distinta, los bots, la hora, el clima, el
+nombre, el capítulo, la narración del principio y del final y el briefing, todo en español y en inglés.
+- Para alternar los puntos de vista basta con cambiar el «equipo»: las misiones 1 y 3 se juegan con el bando A de Creta
+  (alemanes) y la 2 y la 4 con el B (neozelandeses).
+- La misión 6 usa «naciones»: {"B": "paracaidistas_alemanes"} para que en Varsity los defensores sean paracaidistas
+  alemanes y no la Wehrmacht de serie del mapa.
+Se construye con:
+    .venv\Scripts\python.exe herramientas\crear_campanas.py --mod data\mods\paracaidistas
+que genera los objetivos con cada semilla y escribe campanas/alas_y_seda.json. Si un mapa no existe, lo dice.
+
+PASO 11. LAS MISIONES SUELTAS: misiones/*.json
+Se generaron con el generador de misiones del juego desde un script:
+    ficha = generador_misiones.generar(ficha_mapa, "sabotaje", "A", "normal", 1940, 10, 150, "Eben-Emael: ...")
+Después se puso el «id», la hora y el clima, se cambió el nombre del objetivo («La casamata Maastricht 2») y se
+antepuso al briefing generado una introducción histórica. Se escribieron con json.dumps. También se pueden hacer en el
+juego (Crear, generador de misiones) y copiarlas de data/misiones_usuario a la carpeta misiones del mod.
+
+PASO 12. LA TRADUCCIÓN: idiomas/en/textos.json
+    {"textos": {"Fusil automático FG 42": "FG 42 automatic rifle", ...}}
+Cada texto en español del mod que no es bilingüe (nombres y descripciones de armas, vehículos, asientos y ejércitos,
+nombres y descripciones de mapas y equipos, nombres y briefings de las misiones sueltas, descripciones de sonidos y
+partituras) tiene aquí su traducción. La clave tiene que ser el texto español exacto. La campaña y las frases no
+hacen falta: ya llevan «es» y «en».
+
+PASO 13. COMPROBAR
+- Un script cargó los datos con juego.simulacion.datos y construyó cada mapa con juego.mundo.catalogo.construir,
+  comprobando que todas las armas, vehículos y sonidos a los que se refiere el mod existen.
+- .venv\Scripts\python.exe -m pytest pruebas -q siguió pasando.
+- En el juego: menú Mods (tiene que salir activo), Batallas históricas, Campañas y el registro data\logs\sesion.log.
+
+
+==================================================================================================================
+NOTAS HISTÓRICAS Y LICENCIAS DEL JUEGO
+==================================================================================================================
+- Los personajes de la campaña son ficticios; las unidades, lugares, fechas y armas son reales. Las cifras de las
+  armas son de juego: respetan las proporciones reales, no los valores exactos.
+- Eben-Emael es de mayo de 1940, un año antes que el resto: está como misión suelta porque es el precedente de todo lo
+  demás.
+- El FG 42 llegó a las unidades en 1943: en Creta (1941) los alemanes llevan la MG 34; el FG 42 se puede elegir.
+- Los planeadores vuelan en el juego como aviones lentos sin motor; los reales iban remolcados y no podían volver a
+  subir. El Dakota y el C-47 son el mismo avión con dos nombres.
+- En Creta, los neozelandeses usan el ejército de serie del Reino Unido con su nombre; los Hurricane son una licencia:
+  la RAF había retirado sus últimos aviones de la isla el 19 de mayo.
+- Ningún bando se glorifica. No hay símbolos ni consignas de ningún régimen.
+- Licencia del mod: CC BY 4.0. Los sonidos y la música se generaron por síntesis para este mod. Las voces que genere el
+  proyecto con el modelo Phonon tendrán licencia CC BY-NC 4.0 (no comercial).
+
+
+==================================================================================================================
+NOVEDADES DE LA 1.4.0
+==================================================================================================================
+La versión 1.1 del mod usa los sistemas nuevos de Frente Sonoro 1.4.0. Todo está en JSON: no hace falta programar.
+
+QUÉ TRAE
+- Un comandante para cada ejército del mod. Los paracaidistas casi no tenían artillería: la suya (morteros alemanes,
+  obuses de montaña de 75 británicos y estadounidenses) dispara solo seis o siete proyectiles y tarda mucho en volver a
+  estar lista. A cambio, todo les llega por el aire: los suministros los sueltan los Ju 52 (alemanes) o los Dakota y
+  C-47 (aliados), y se oyen sus motores; los refuerzos son los Ju 52 que aterrizan con tropas de montaña, como en Maleme,
+  la segunda oleada de planeadores Horsa (se oye el aterrizaje) o un batallón que salta (se oyen los paracaídas). La
+  Bélgica de 1940 pide el fuego de los fuertes vecinos de Pontisse y Barchon, aunque caiga sobre su propio techo, como
+  en Eben-Emael; no tiene avión de reconocimiento ni suministros (el fuerte está cercado), y sus refuerzos son la
+  infantería del canal Alberto. Alemania y el Reino Unido de serie conservan la radio de serie.
+- Dos tiempos nuevos: el viento de salto (suena como el viento y tapa los pasos lejanos) y la calima de humo del cruce
+  del Rin (como la niebla: se ve muy poco, pero se oye todo). Los cinco mapas tienen clima cambiante: el viento de la
+  noche del Día D en Pegasus, la calima de humo en Varsity, sol de mayo en Creta.
+- Zonas con nombre y descripción en los cinco mapas (se oyen al entrar y con Mayúsculas+L): los olivares de Creta, el
+  techo del fuerte de Eben-Emael, el cruce del Waal, las estacas de Rommel junto al Orne, los planeadores rotos de
+  Hamminkeln y las banderas principales de cada batalla.
+- Un lugar secreto en cada mapa (el cementerio de la cota 107, la falsa cúpula de Eben-Emael, el monumento del cruce del
+  Waal, el champán escondido del café Gondrée y la estación de Hamminkeln) y el aniversario de cada batalla: ese día sale
+  la primera en Batallas históricas.
+- Dos operaciones encadenadas: «Las alas de Student» (Eben-Emael y Creta, atacan los paracaidistas alemanes; refuerzos:
+  bombarderos en picado Stuka, con su sirena, contra la artillería de los defensores) y «Desde el cielo de Europa»
+  (Pegasus, Nimega y Varsity, atacan los paracaidistas aliados; refuerzos: Typhoon con cohetes contra los cañones de 88).
+- Rangos de los cuatro ejércitos: Fallschirmjäger con los de la Luftwaffe (del Jäger al Hauptmann), británicos,
+  estadounidenses y belgas (en francés, del Soldat al Capitaine-commandant).
+- Dos eventos: el aniversario del puente Pegasus (6 de junio) y el de Market Garden (17 de septiembre).
+- Cinco términos en el glosario militar: zona de salto, zona de aterrizaje, planeador, contenedor de armas y luz verde.
+
+CÓMO ESTÁ HECHO
+
+PASO 14. EL COMANDANTE: datos/comandante.json
+No repite las habilidades de serie: solo dice lo que cambia. Como los ejércitos del mod son de la época segunda_guerra,
+los cambios van en «por_nacion» y no en «por_era» (cambiar la época segunda_guerra cambiaría también las batallas de
+serie). Para cada habilidad (artilleria, humo, reconocimiento, suministros, refuerzos) se escribe lo que cambia:
+«nombre», «descripcion», números como «coste», «recarga», «proyectiles», «dispersion», «daño» o «tickets», «arma» (el
+arma cuya explosión suena: granatwerfer_34 para los morteros alemanes) y «sonido» (motor_ju52, motor_c47,
+planeador_aterrizaje, paracaidas_abrir). En Bélgica, «reconocimiento»: null y «suministros»: null quitan esas dos
+habilidades. Una habilidad nueva llevaría «como» (qué hace).
+
+PASO 15. EL VIENTO DE SALTO Y LA CALIMA: datos/clima.json
+Dos estados nuevos en «estados»: «viento_de_salto», con «como»: "viento", y «calima_de_humo», con «como»: "niebla" (así
+suenan y tapan los pasos como esos estados de serie), más «vista» y «oido» (lo que multiplica lo que se ve y se oye),
+«barro», «nombre» y «aviso» (lo que se dice cuando llega).
+
+PASO 16. LAS ZONAS, LOS SECRETOS, EL ANIVERSARIO Y EL CLIMA: mapas/*.json
+Cada ficha tiene campos nuevos:
+- «zonas»: una lista. Una zona sin «x» ni «y» solo pone la descripción a las zonas que el generador ya llama así (las
+  banderas y los pueblos), por ejemplo {"nombre": "Cota 107", "descripcion": "..."}. Una zona con «x», «y» (metros
+  desde la esquina del mapa), «radio» y «ambiente» es un sitio nuevo, como los olivares de Creta. Para saber dónde caen las
+  banderas, abre el mapa en el editor de contenidos o en el juego y elige un punto entre dos de ellas.
+- «secretos»: [{"tipo": "lugar", "cerca": "<nombre de una bandera>", "nombre": "...", "texto": "..."}]. El generador lo
+  pone a unos metros de esa bandera.
+- «aniversario»: la fecha de la batalla, AAAA-MM-DD.
+- «clima»: {"dinamico": true, "inicial": "...", "estados": {"estado": peso, ...}}. Los pesos dicen lo probable que es
+  cada estado; pueden ser de serie o del mod.
+
+PASO 17. LAS OPERACIONES: operaciones/*.json
+Una operación tiene «id», «orden», «nombre», «guerra», «descripcion», «narracion», «tickets», «batallones» (los
+intentos del atacante), «fases» (cada una con su «mapa», «nombre», «narracion», «hora» y «clima»; «invertir»: true si el
+bando A de la operación es el B de ese mapa), «refuerzos» para A y B, «final_A», «final_B» y «bandos». Cada refuerzo
+puede traer su «sonido» (la clave que se oye al llegar), «arma» (la explosión), «alfombra» (true: una línea de bombas;
+false: impactos alrededor del blanco), «impactos» y «duracion_s». Con «clima_dinamico»: true el tiempo cambia durante
+cada fase. Se juegan en el menú Operaciones.
+
+PASO 18. RANGOS, EVENTOS Y GLOSARIO: datos/progresion.json, datos/eventos.json y datos/glosario.json
+- progresion.json: «rangos»: cada ejército del mod con sus nueve rangos, del más bajo al más alto (los umbrales de
+  experiencia son los de serie).
+- eventos.json: «eventos»: una lista con «id», «nombre» en los dos idiomas, «fecha» (MM-DD), «mapa» y «multiplicador»
+  de experiencia. Se añaden a los de serie por id.
+- glosario.json: «terminos»: cada término con su «id» y sus textos en español («termino», «definicion», «ejemplo») y en
+  inglés («term», «definition», «example»). Se añaden al glosario de Aprender y ayuda.
+
+PASO 19. LA TRADUCCIÓN DE LO NUEVO
+Los textos nuevos en español (zonas, secretos, habilidades, estados del tiempo y operaciones) tienen su
+traducción en idiomas/en/textos.json; el glosario y los eventos ya se escriben en los dos idiomas. Los nombres propios
+que se dicen igual en inglés (por ejemplo Galatas, Ranville o Hamminkeln) no necesitan entrada.
+
+Este mod no añade sonidos ni frases de voz nuevas en la 1.4.0: usa claves que ya existían, suyas (motor_ju52, motor_c47, planeador_aterrizaje) y de
+serie (paracaidas_abrir, sirena_stuka, motor_caza, artilleria_salida).

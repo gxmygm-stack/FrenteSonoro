@@ -1,0 +1,69 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_moscu",
+ "orden": 109,
+ "nombre": "Las puertas de Moscú",
+ "descripcion": "Diciembre de 1941. Cuarenta grados bajo cero: los siberianos contraatacan con esquís y T-34.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "nieve",
+ "tamano": 1400,
+ "semilla": 4997,
+ "relieve": 0.3,
+ "num_banderas": 5,
+ "num_pueblos": 3,
+ "vegetacion": 0.7,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Volokolamsk",
+  "El cruce de Dubosekovo",
+  "Krasnaya Polyana",
+  "Kryukovo",
+  "El canal Moscú-Volga"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Unión Soviética",
+   "nacion": "urss",
+   "vehiculos": {
+    "tanque": "t34_76",
+    "tanque_pesado": "kv1"
+   }
+  },
+  "B": {
+   "nombre": "Alemania",
+   "nacion": "alemania",
+   "vehiculos": {
+    "tanque": "panzer_iii"
+   }
+  }
+ },
+ "nombres_pueblos": [
+  "Volokolamsk",
+  "Kryukovo",
+  "Krasnaya Polyana"
+ ],
+ "aniversario": "1941-12-05",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "El cruce de Dubosekovo",
+   "nombre": "El cruce del ferrocarril",
+   "texto": "Lugar de la defensa de los soldados de Panfílov, una de las leyendas de la batalla de Moscú."
+  }
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "nieve",
+  "estados": {
+   "nieve": 4,
+   "viento": 2,
+   "despejado": 1
+  }
+ }
+}

@@ -1,0 +1,654 @@
+{
+ "_info": "Sonidos nuevos del mod, con el formato de data/sonidos/catalogo.json.",
+ "sonidos": [
+  {
+   "clave": "disparo_blyskawica_res",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Ráfaga del Błyskawica: un traqueteo de 9 milímetros, seco y algo irregular.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0.0,
+       "familia": "arma_fuego",
+       "params": {
+        "calibre_mm": 9.0,
+        "canon_m": 0.2,
+        "accion": "ninguna",
+        "distancia": 10.0,
+        "angulo": 30.0,
+        "casquillo": false,
+        "entorno": "campo",
+        "mezcla_entorno": 0.4
+       },
+       "dur": 0.45,
+       "g": 1.0
+      },
+      {
+       "t": 0.03,
+       "familia": "golpe",
+       "params": {
+        "material": "acero",
+        "forma": "placa",
+        "tamano": 0.15,
+        "impactor": "acero",
+        "fuerza": 0.7
+       },
+       "g": 0.3
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 0.45,
+    "lufs": -15.0
+   },
+   "variantes": 3,
+   "respaldo": "disparo_subfusil"
+  },
+  {
+   "clave": "disparo_escopeta_caza_res",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Disparo de una escopeta de caza de dos cañones: un estampido ancho y grave.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0.0,
+       "familia": "arma_fuego",
+       "params": {
+        "calibre_mm": 18.5,
+        "canon_m": 0.7,
+        "accion": "ninguna",
+        "distancia": 10.0,
+        "angulo": 30.0,
+        "casquillo": false,
+        "entorno": "campo",
+        "mezcla_entorno": 0.4
+       },
+       "dur": 1.1,
+       "g": 1.0
+      },
+      {
+       "t": 0.03,
+       "familia": "golpe",
+       "params": {
+        "material": "acero",
+        "forma": "barra",
+        "tamano": 0.3,
+        "impactor": "acero",
+        "fuerza": 0.7
+       },
+       "g": 0.3
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 1.2,
+    "lufs": -13.0
+   },
+   "variantes": 2,
+   "respaldo": "disparo_escopeta"
+  },
+  {
+   "clave": "disparo_krag_res",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Disparo del Krag-Jørgensen: el estampido algo más suave del 6,5 milímetros.",
+   "receta": {
+    "familia": "arma_fuego",
+    "params": {
+     "calibre_mm": 6.5,
+     "canon_m": 0.76,
+     "accion": "cerrojo",
+     "distancia": 10.0,
+     "angulo": 30.0,
+     "casquillo": false,
+     "entorno": "campo",
+     "mezcla_entorno": 0.4
+    }
+   },
+   "params": {
+    "duracion": 1.2,
+    "lufs": -14.5
+   },
+   "variantes": 3,
+   "respaldo": "disparo_fusil"
+  },
+  {
+   "clave": "disparo_zb26_res",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Disparo del ZB 26: ritmo regular y preciso, como el del Bren.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0.0,
+       "familia": "arma_fuego",
+       "params": {
+        "calibre_mm": 7.92,
+        "canon_m": 0.67,
+        "accion": "ninguna",
+        "distancia": 10.0,
+        "angulo": 30.0,
+        "casquillo": false,
+        "entorno": "campo",
+        "mezcla_entorno": 0.4
+       },
+       "dur": 0.6,
+       "g": 1.0
+      },
+      {
+       "t": 0.03,
+       "familia": "golpe",
+       "params": {
+        "material": "acero",
+        "forma": "tubo",
+        "tamano": 0.4,
+        "impactor": "acero",
+        "fuerza": 0.7
+       },
+       "g": 0.3
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 0.6,
+    "lufs": -14.0
+   },
+   "variantes": 3,
+   "respaldo": "disparo_ametralladora"
+  },
+  {
+   "clave": "radio_clandestina_res",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Emisora clandestina: estática de onda corta y unos segundos de morse tecleado deprisa.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0.0,
+       "id": "radio_estatica_militar",
+       "dur": 2.6,
+       "g": 0.45
+      },
+      {
+       "t": 0.3,
+       "familia": "tono",
+       "params": {
+        "f": 700.0,
+        "patron": "0.08,0.06,0.08,0.06,0.24,0.06,0.08,0.18,0.24,0.06,0.08,0.06,0.08,0.06",
+        "forma": "seno"
+       },
+       "dur": 1.8,
+       "g": 0.55
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.1
+    }
+   },
+   "params": {
+    "duracion": 2.6,
+    "lufs": -19.0
+   },
+   "variantes": 1,
+   "respaldo": "radio_on"
+  },
+  {
+   "clave": "mensaje_bbc_res",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Radio Londres: las cuatro notas de timbal de la señal de la BBC (corta, corta, corta, larga) entre estática, y una voz lejana e ininteligible que lee los mensajes personales.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0.0,
+       "id": "radio_estatica_militar",
+       "dur": 4.0,
+       "g": 0.35
+      },
+      {
+       "t": 0.2,
+       "familia": "tambor_bessel",
+       "params": {
+        "tipo": "timbal",
+        "fuerza": 0.7
+       },
+       "dur": 0.4,
+       "g": 0.8
+      },
+      {
+       "t": 0.5,
+       "familia": "tambor_bessel",
+       "params": {
+        "tipo": "timbal",
+        "fuerza": 0.7
+       },
+       "dur": 0.4,
+       "g": 0.8
+      },
+      {
+       "t": 0.8,
+       "familia": "tambor_bessel",
+       "params": {
+        "tipo": "timbal",
+        "fuerza": 0.7
+       },
+       "dur": 0.4,
+       "g": 0.8
+      },
+      {
+       "t": 1.1,
+       "familia": "tambor_bessel",
+       "params": {
+        "tipo": "timbal",
+        "fuerza": 0.9,
+        "radio": 0.38
+       },
+       "dur": 1.2,
+       "g": 0.9
+      },
+      {
+       "t": 2.4,
+       "familia": "voz",
+       "params": {},
+       "dur": 1.5,
+       "g": 0.3
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.15
+    }
+   },
+   "params": {
+    "duracion": 4.0,
+    "lufs": -19.0
+   },
+   "variantes": 1,
+   "respaldo": "radio_on"
+  },
+  {
+   "clave": "motor_bicicleta_res",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Bicicleta en marcha: la cadena, el trinquete de la rueda libre y los neumáticos sobre el camino.",
+   "receta": {
+    "familia": "ambiente",
+    "params": {
+     "capas": [
+      {
+       "familia": "dientes",
+       "params": {
+        "tasa": 30,
+        "f_clic": 2600,
+        "material": "acero",
+        "tela": 0.0
+       },
+       "g": 0.35
+      },
+      {
+       "familia": "rodadura",
+       "params": {},
+       "g": 0.5
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.1
+    }
+   },
+   "params": {
+    "duracion": 4.0,
+    "lufs": -24.0
+   },
+   "variantes": 1,
+   "respaldo": "paso_tierra"
+  },
+  {
+   "clave": "motor_traction_avant_res",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Motor del Citroën Traction Avant: un cuatro cilindros de los años treinta.",
+   "receta": {
+    "familia": "motor_cilindros",
+    "params": {
+     "configuracion": "i4",
+     "rpm": 1800,
+     "rpm_fin": 1800,
+     "perfil": "constante",
+     "carga": 0.5,
+     "silenciador": 0.5,
+     "mecanica": 0.4
+    }
+   },
+   "params": {
+    "duracion": 4.0,
+    "lufs": -19.0
+   },
+   "variantes": 1,
+   "respaldo": "motor_jeep"
+  },
+  {
+   "clave": "motor_moto_sidecar_res",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Motocicleta con sidecar: el bóxer de dos cilindros de la BMW R 75.",
+   "receta": {
+    "familia": "motor",
+    "params": {
+     "tipo": "moto",
+     "rpm": 2400,
+     "rpm_fin": 2400
+    }
+   },
+   "params": {
+    "duracion": 4.0,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "motor_jeep"
+  },
+  {
+   "clave": "tren_mercancias_res",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Tren de mercancías: la locomotora de vapor que resopla y las juntas de los raíles bajo los vagones.",
+   "receta": {
+    "familia": "ambiente",
+    "params": {
+     "capas": [
+      {
+       "familia": "tren",
+       "params": {
+        "tipo": "vapor",
+        "velocidad": 6.0
+       },
+       "g": 0.8
+      },
+      {
+       "familia": "tren",
+       "params": {
+        "tipo": "juntas",
+        "velocidad": 6.0
+       },
+       "g": 0.5
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.15
+    }
+   },
+   "params": {
+    "duracion": 6.0,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "motor_camion"
+  },
+  {
+   "clave": "explosion_via_ferrea_res",
+   "categoria": "efectos",
+   "grupo": "Explosiones",
+   "bucle": false,
+   "descripcion": "Voladura de una vía: la explosión del plástico, el golpe metálico del raíl partido y piedras del balasto que caen.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0.0,
+       "familia": "explosion_tnt",
+       "params": {
+        "kg_tnt": 4.0,
+        "distancia": 30.0,
+        "suelo": "tierra",
+        "escombros": 0.8,
+        "entorno": "campo",
+        "mezcla_entorno": 0.4
+       },
+       "dur": 3.5,
+       "g": 1.0
+      },
+      {
+       "t": 0.08,
+       "familia": "golpe",
+       "params": {
+        "material": "acero",
+        "forma": "barra",
+        "tamano": 1.0,
+        "impactor": "acero",
+        "fuerza": 1.0
+       },
+       "g": 0.5
+      },
+      {
+       "t": 0.6,
+       "id": "escombros_piedra",
+       "dur": 2.2,
+       "g": 0.35
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 3.6,
+    "lufs": -13.0
+   },
+   "variantes": 2,
+   "respaldo": "explosion_carga"
+  },
+  {
+   "clave": "molotov_estallido_res",
+   "categoria": "efectos",
+   "grupo": "Explosiones",
+   "bucle": false,
+   "descripcion": "Un cóctel molotov que se rompe: cristal que estalla y la gasolina que prende de golpe.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0.0,
+       "familia": "fractura",
+       "params": {
+        "material": "vidrio",
+        "tamano": 0.3,
+        "trozos": 40,
+        "superficie": "piedra"
+       },
+       "dur": 0.8,
+       "g": 0.8
+      },
+      {
+       "t": 0.1,
+       "familia": "whoosh",
+       "params": {},
+       "dur": 0.6,
+       "g": 0.6
+      },
+      {
+       "t": 0.2,
+       "familia": "fuego",
+       "params": {
+        "tipo": "incendio",
+        "tamano": 1.5,
+        "crepitar": 2.0
+       },
+       "dur": 1.6,
+       "g": 0.7
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 1.8,
+    "lufs": -15.0
+   },
+   "variantes": 2,
+   "respaldo": "explosion_granada"
+  },
+  {
+   "clave": "campanas_rebato_res",
+   "categoria": "efectos",
+   "grupo": "Voces",
+   "bucle": false,
+   "descripcion": "Las campanas de la iglesia tocando a rebato y los gritos de los maquisards que se lanzan al ataque.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0.0,
+       "familia": "campana",
+       "params": {
+        "f_nominal": 330,
+        "material": "bronce",
+        "golpes": 5,
+        "intervalo": 0.55,
+        "badajo": 0.7
+       },
+       "dur": 3.2,
+       "g": 0.6
+      },
+      {
+       "t": 0.27,
+       "familia": "campana",
+       "params": {
+        "f_nominal": 440,
+        "material": "bronce",
+        "golpes": 5,
+        "intervalo": 0.55,
+        "badajo": 0.6
+       },
+       "dur": 3.0,
+       "g": 0.45
+      },
+      {
+       "t": 1.0,
+       "familia": "multitud",
+       "params": {
+        "personas": 25,
+        "emocion": "animo",
+        "distancia": 20.0
+       },
+       "dur": 2.0,
+       "g": 0.6
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.25
+    }
+   },
+   "params": {
+    "duracion": 3.2,
+    "lufs": -17.0
+   },
+   "variantes": 2
+  },
+  {
+   "clave": "perros_patrulla_res",
+   "categoria": "efectos",
+   "grupo": "Voces",
+   "bucle": false,
+   "descripcion": "Una patrulla con perros: ladridos graves y voces de mando.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0.0,
+       "familia": "animal",
+       "params": {
+        "especie": "perro_grande",
+        "repeticiones": 3
+       },
+       "dur": 1.4,
+       "g": 0.8
+      },
+      {
+       "t": 0.6,
+       "familia": "animal",
+       "params": {
+        "especie": "perro_ladrido",
+        "repeticiones": 2,
+        "escala": 1.2
+       },
+       "dur": 1.2,
+       "g": 0.6
+      },
+      {
+       "t": 1.2,
+       "familia": "multitud",
+       "params": {
+        "personas": 6,
+        "emocion": "animo",
+        "distancia": 25.0
+       },
+       "dur": 1.3,
+       "g": 0.5
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.25
+    }
+   },
+   "params": {
+    "duracion": 2.6,
+    "lufs": -18.0
+   },
+   "variantes": 2
+  },
+  {
+   "clave": "clamor_guerrilla_res",
+   "categoria": "efectos",
+   "grupo": "Voces",
+   "bucle": false,
+   "descripcion": "Gritos de guerrilleros al lanzarse al ataque.",
+   "receta": {
+    "familia": "multitud",
+    "params": {
+     "personas": 20,
+     "emocion": "animo",
+     "distancia": 18.0
+    }
+   },
+   "params": {
+    "duracion": 2.0,
+    "lufs": -18.0
+   },
+   "variantes": 2
+  }
+ ]
+}

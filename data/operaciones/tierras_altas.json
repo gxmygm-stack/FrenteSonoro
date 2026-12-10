@@ -1,0 +1,49 @@
+{
+ "id": "tierras_altas",
+ "orden": 13,
+ "nombre": "Las tierras altas",
+ "guerra": "vietnam",
+ "descripcion": "1965 a 1969: el valle de Ia Drang, Dak To y la colina Hamburguesa.",
+ "narracion": "Las tierras altas centrales: montañas cubiertas de selva donde los helicópteros son el único camino.",
+ "tickets": 150,
+ "batallones": 3,
+ "fases": [
+  {
+   "mapa": "v_ia_drang",
+   "nombre": "El valle de Ia Drang",
+   "narracion": "Noviembre de 1965. La caballería aérea aterriza en la zona X-Ray.",
+   "hora": "dia",
+   "clima": "despejado"
+  },
+  {
+   "mapa": "v_dak_to",
+   "nombre": "Dak To",
+   "narracion": "Noviembre de 1967. Colina tras colina en la frontera.",
+   "hora": "dia",
+   "clima": "niebla"
+  },
+  {
+   "mapa": "v_hamburger_hill",
+   "nombre": "La colina Hamburguesa",
+   "narracion": "Mayo de 1969. Diez días de asaltos a la colina 937.",
+   "hora": "dia",
+   "clima": "lluvia"
+  }
+ ],
+ "refuerzos": {
+  "A": {
+   "tipo": "b52",
+   "nombre": "Bombarderos B-52, misión Arc Light"
+  },
+  "B": {
+   "tipo": "artilleria_pesada",
+   "nombre": "Morteros y cohetes desde la selva"
+  }
+ },
+ "final_A": "Las colinas están tomadas.",
+ "final_B": "Las colinas siguen en manos del enemigo.",
+ "bandos": {
+  "A": "Fuerzas del Sur y sus aliados",
+  "B": "Vietnam del Norte y el Viet Cong"
+ }
+}

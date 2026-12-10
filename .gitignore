@@ -1,0 +1,43 @@
+# Entorno, compilación y cachés
+.venv/
+venv/
+dist/
+build/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Datos personales y temporales del jugador
+data/config/
+data/logs/
+data/temp/
+data/partidas/
+data/informes_fallo/
+data/mapas_usuario/*
+data/misiones_usuario/*
+
+# Claves de firma: la privada nunca se sube (se conserva el .gitignore de la carpeta)
+herramientas/claves/*
+!herramientas/claves/.gitignore
+*.key
+
+# Copias y temporales
+*.bak
+*.tmp
+
+# Paquete original de investigación (grande; su contenido ya está descomprimido en adjuntos)
+adjuntos/Audiojuego_Python315_Paquete.zip
+
+# Sistema
+Thumbs.db
+desktop.ini
+*.egg-info/
+
+# Carpeta local de publicación del autor
+publicar_destino.txt
+herramientas/sonidos_cc0/descargas/
+herramientas/sonidos_cc0/descartados/
+
+# Material interno de investigación y planificación (no se publica)
+adjuntos/

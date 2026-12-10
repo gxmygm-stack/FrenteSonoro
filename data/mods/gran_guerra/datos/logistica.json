@@ -1,0 +1,23 @@
+{
+ "_info": "Obras nuevas del mod (1.4.0): se suman a las de serie. Cada mapa del mod dice cuáles construyen sus ingenieros con «tipos_obra».",
+ "obras": {
+  "tipos": {
+   "trinchera_gg": {
+    "nombre": "Trinchera de tirador",
+    "coste": 60,
+    "segundos": 9,
+    "radio": 1.6,
+    "alto": 0.9,
+    "sonido": "pala_cavar"
+   },
+   "caballo_frisa_gg": {
+    "nombre": "Caballos de frisa",
+    "coste": 40,
+    "segundos": 5,
+    "radio": 1.5,
+    "alto": 1.1,
+    "sonido": "martillo_estacas"
+   }
+  }
+ }
+}

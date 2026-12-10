@@ -1,0 +1,385 @@
+WINGS AND SILK: AIRBORNE OPERATIONS (1941-1945)
+Example mod for Frente Sonoro. Version 1.1. Requires Frente Sonoro 1.4.0 or later.
+Author: Frente Sonoro (example mod). Licence: CC BY 4.0 (texts, data, sounds and music generated for the mod).
+
+This mod has two aims: to let you play the great paratrooper and glider operations of the Second World War, and to show
+you, file by file, how a complete mod is made so you can make your own. The first part describes what it contains; the
+second, how it was built and in what order.
+
+
+==================================================================================================================
+PART ONE: WHAT IT CONTAINS
+==================================================================================================================
+
+HOW TO PARACHUTE
+- Spawn in your side's transport aircraft (it appears in the spawn list as "Friendly Douglas C-47 Skytrain", "Friendly
+  Junkers Ju 52/3m"...) or board it on your base's runway with the use key.
+- Someone has to fly it: you (pilot's seat) or a teammate. Bots fly one aircraft in three.
+- If you are a passenger and the aircraft is airborne, press use (E) to jump out of the door.
+- In free fall, P or J opens the parachute. If you don't open it, it opens by itself near the ground.
+- The gliders (Horsa, DFS 230 and Waco) fly like very slow aircraft with no engine: all you hear is the wind. You can
+  also jump from them in the air.
+
+ARMIES (four new ones)
+1. German paratroopers (Luftwaffe Fallschirmjäger). Weapons: Mauser Kar98k, MP 40 submachine gun, MG 34 machine gun on
+   bipod and the FG 42 automatic rifle (which arrived in 1943), scoped Kar98k, Walther P38 and Luger pistols, PzB 39
+   anti-tank rifle and Panzerfaust, stick grenade, MG 34 on tripod, 81 mm mortar and flamethrower. Vehicles: Kettenkrad
+   tracked motorcycle, Junkers Ju 52/3m (transport with twelve paratroopers and a dorsal gunner with the MG 15), Bf 109
+   fighter, LG 40 recoilless gun, MG 34 nest and Flak 38 anti-aircraft gun. They have no tanks.
+2. British paratroopers (the British Airborne Divisions). Weapons: Lee-Enfield No. 4, Sten Mk V (and Mk II) submachine
+   gun, Bren, De Lisle, Welrod, PIAT, Mills grenade and the No. 82 Gammon grenade, Vickers, 2-inch mortar and the
+   jeep-mounted Vickers K. Vehicles: Douglas Dakota (transport), Airspeed Horsa glider, jeep, Tetrarch light tank,
+   75 mm pack howitzer, Bofors and Vickers nest.
+3. American paratroopers (82nd and 101st Airborne Divisions). Weapons: M1 Garand, folding-stock M1A1 carbine, Thompson
+   and M3, BAR, sniper Springfield, Colt, bazooka, Mk 2 and Gammon grenades, Browning M1919 and 60 mm mortar. Vehicles:
+   Douglas C-47 Skytrain, Waco CG-4A glider, jeep, folding assault boat (paddled), 75 mm pack howitzer, Bofors and
+   Browning nest. They have no tanks.
+4. Belgium, 1940 (the Belgian army of the Liège forts). Weapons: FN Mauser 1935 rifle, Model 1934 submachine gun, FN
+   Model D automatic rifle, Browning GP 35 pistol, Maxim machine gun and the bundled grenade charge. Vehicles: 75 mm
+   casemate and Maxim casemate. Only appears on the Eben-Emael map.
+Each army has its own doctrine for the bots: the Germans, machine guns and counter-attack; the British, initiative and
+night fighting; the Americans, aggression and initiative; the Belgians, defence from their positions.
+
+MAPS (five, in Historical battles and Quick match, Second World War era)
+1. Crete: Maleme and Hill 107 (20 May 1941). German paratroopers against the Commonwealth (New Zealand). Flags:
+   Cauce del Tavronitis, Puente del Tavronitis, Aeródromo de Maleme, Cota 107, Pirgos, Platanias, Galatas. The Germans
+   have Ju 52s and DFS 230 gliders; the New Zealanders, Matilda tanks and Hurricane fighters.
+2. Pegasus Bridge (night of 5 to 6 June 1944). British paratroopers against Germany. Flags: Ranville, Puente del Orne,
+   Zona de aterrizaje X, Puente de Bénouville, Café Gondrée, Le Port, Bénouville.
+3. Eben-Emael (10 May 1940). German paratroopers against Belgium, with no tanks. Flags: Canal Alberto, Mi-Nord,
+   Maastricht 1, Maastricht 2, Cúpula 24, Visé 1, Bloque de entrada.
+4. Nijmegen and its bridge (20 September 1944). American paratroopers against Germany, with the River Waal, the folding
+   boats and the Guards Armoured Shermans. Flags: Central eléctrica, Orilla norte del Waal, Fuerte Hof van Holland,
+   Puente del ferrocarril, Valkhof, Parque Hunner, Puente de la carretera.
+5. Operation Varsity: the Rhine (24 March 1945). British paratroopers, with M22 Locust tanks, against Germany, with 88 mm
+   Flak guns. Flags: Orilla del Rin, Bosque de Diersfordt, Schnappenberg, Zona de aterrizaje P, Hamminkeln, Estación de
+   Hamminkeln, Puentes del Issel.
+(The flag names are announced in Spanish in every language, like those of the stock maps.)
+
+THE "WINGS AND SILK" CAMPAIGN (seven missions, in the Campaigns menu)
+It alternates points of view: a German paratrooper and a New Zealand soldier on Crete, and a British soldier who lands
+by glider in Normandy and on the Rhine. The characters are fictional; the units, places and dates are real.
+  1. The Olive Groves of Maleme (Crete, Germans, assault).
+  2. Hill 107 (Crete, New Zealanders, defence).
+  3. The Airfield (Crete, Germans, guardian angel from the hill).
+  4. The Charge of the 28th (Crete, New Zealanders and the Māori Battalion, night assault).
+  5. Ham and Jam (Pegasus Bridge, British, night coup de main).
+  6. Smoke over the Rhine (Varsity, German paratroopers, defence).
+  7. The Issel Bridges (Varsity, British, assault).
+With a prologue, an epilogue and narration at the start and end of every mission, in Spanish and English.
+
+STANDALONE MISSIONS (two, in the missions menu)
+- Eben-Emael: the gliders at dawn (night sabotage: destroy the Maastricht 2 casemate).
+- Nijmegen: crossing the Waal (hard assault to take the bridge).
+
+SOUNDS (thirteen new keys and one that replaces the stock sound)
+- motor_c47: the two radial engines of the C-47 and the Dakota.
+- motor_ju52: the Ju 52's three unsynchronised engines and its corrugated skin.
+- planeador_viento: the glider in flight, only wind, canvas and creaking wood (the gliders' "engine").
+- planeador_picado: the whistle of a diving glider (the gliders' "siren").
+- puerta_viento: the wind at the open door of the transport aircraft (heard when the transport dives).
+- remos_bote: the folding boat crossing the river by paddle (the boat's "engine").
+- disparo_fg42 and disparo_mg34: the FG 42 and MG 34 shots (also used by the Ju 52's MG 15).
+- explosion_gammon: the Gammon grenade explosion.
+- clamor_paras_uk and clamor_paras_eeuu: the battle cries of the British and American paratroopers.
+- luz_verde_salto: the green-light buzzer and the jumpmaster's "go!".
+- grillo_101: the 101st's brass cricket: one "click-clack" to challenge and two to answer.
+- planeador_aterrizaje: a glider making a rough landing and splintering.
+- paracaidas_abrir (replaces the stock one): the silk parachute snapping open.
+
+MUSIC (four original tracks added to the stock ones)
+- aire: "Red light" (the flight to the drop zone, D Dorian).
+- briefing: "Before the jump" (G minor, soft snare and horn).
+- combate_tension: "Silk over the olive trees" (F sharp Phrygian).
+- sigilo: "The night of the crickets" (A minor, pizzicato and clarinet).
+
+VOICES: eleven new phrases in Spanish and English (red light, green light, check equipment, container, rally, the
+cricket, the challenge and reply, glider released, "Ham and Jam", scattered drop and "hold"). The project generates the
+recordings and the campaign narration with its voice tool.
+
+TRANSLATION: the whole mod is in Spanish and English.
+
+
+==================================================================================================================
+PART TWO: HOW IT WAS BUILT (so you can make your own)
+==================================================================================================================
+
+THE FOLDER
+    data/mods/paracaidistas/
+        mod.json                            the mod's card
+        LEEME.txt and LEEME_en.txt          this text, in Spanish and English
+        datos/armas.json                    16 new weapons
+        datos/vehiculos.json                15 new vehicles
+        datos/naciones.json                 4 new armies
+        datos/ia.json                       the doctrine of the 4 armies
+        mapas/paracaidistas_*.json          5 map cards
+        fuentes/campanas_paracaidistas.json the campaign script (what you write by hand)
+        campanas/alas_y_seda.json           the built campaign (made by the tool)
+        misiones/paracaidistas_*.json       2 standalone missions
+        sonidos/catalogo.json               the mod's sound catalogue
+        sonidos/*.ogg                       the generated sounds (some keys have extra takes __2, __3)
+        musica/partituras/*.json            4 scores
+        musica/aire, briefing, combate_tension, sigilo/*.ogg   the generated tracks
+        voces/frases.json                   the new phrases
+        idiomas/en/textos.json              the English translation
+
+It was built in this order: card, data, maps, sounds, music, voices, campaign, standalone missions, translation and
+checks. Order matters in two places: weapons and vehicles use sound keys (write the catalogue before generating the
+sounds), and the campaign and missions use the maps and armies (they must exist before you build them).
+
+STEP 1. THE CARD: mod.json
+    {"id": "paracaidistas", "nombre": "Alas y seda: ...", "autor": "Frente Sonoro (mod de ejemplo)", "version": "1.0",
+     "descripcion": "...", "licencia": "CC BY 4.0 ...", "activo_por_defecto": true, "requiere_version": "1.3.0",
+     "musica": "sumar"}
+- The "id" is the folder name and the prefix of everything in the mod (maps paracaidistas_creta, phrases
+  paracaidistas_luz_roja...), so as not to clash with other mods.
+- "musica": "sumar" adds the tracks to the stock ones; "sustituir" would make only the mod's tracks play.
+
+STEP 2. THE WEAPONS: datos/armas.json
+The game merges this file with data/datos/armas.json by identifier. A new identifier is a new weapon and must carry all
+its fields, so each weapon was made by copying a similar stock one and changing what sets it apart:
+- fg42 starts from stg44: "base" ametralladora, damage 30, rate of fire 12.5 shots a second, 20-round magazine and the
+  new sound disparo_fg42.
+- mg34_bipode starts from mg42_ligera: rate 14 instead of 18, "emplazada": true (only accurate crouching or prone) and
+  the sound disparo_mg34.
+- gammon_82 starts from mills_36 (grenade family, "modo" lanzar): damage 220, radius 9 and a "mecha" (fuse) of only
+  1.1 seconds, so that it goes off almost as soon as it lands, like the real Gammon's impact fuse; "sonido_explosion":
+  explosion_gammon.
+- carga_concentrada (Belgian) starts from the stick grenade but with "base" antitanque: that way the Belgian anti-tank
+  soldier carries it in his anti-tank slot.
+- pzb39 starts from the Soviet anti-tank rifle ptrd_41 ("modo" bala with heavy damage against light vehicles).
+Fields worth looking at: base (the family: fusil, subfusil, ametralladora, granada, antitanque...), modo, daño, alcance,
+cadencia, cargador, reserva, recarga, dispersion, daño_vehiculo, blindaje_1, blindaje_2 and the sounds (sonido,
+sonido_recarga, sonido_explosion). Descriptions are written in Spanish and translated in step 12.
+
+STEP 3. THE VEHICLES: datos/vehiculos.json
+The same: each vehicle is a copy of a stock one with changes.
+- c47_skytrain and c47_dakota start from the B-25 (bomber family). Changed: speed (72, minimum 34), turn rate, engine
+  (motor_c47), "sirena" (puerta_viento: plays when the aircraft dives) and, above all, the seats: pilot, co-pilot,
+  jumpmaster and twelve seats "paracaidista 1" to "paracaidista 12", unarmed and protected. With "punto_aparicion": true
+  the aircraft appears in its team's spawn list. The game itself makes a passenger parachute when getting out of any
+  aircraft in flight: no extra field is needed.
+- ju52 starts from the Ju 88: three engines (motor_ju52), a "dorsal gunner" with the MG 15 in a turret and twelve
+  paratroopers.
+- horsa, dfs230 and waco_cg4a start from the generic bomber: top speed 46-48, minimum 25, take-off 29, the "motor"
+  planeador_viento (which is not an engine but the wind) and the "sirena" planeador_picado.
+- kettenkrad starts from the jeep with tracked "locomocion"; tetrarch from the Cromwell with the 2-pounder; m22_locust
+  from the Sherman with the 37 mm; bote_plegable from the sampan (canvas, speed 4, "motor" remos_bote and six passengers
+  with "propias": true, who can fire their own weapons from the boat); lg40 and obus_75_pack from the artillery pieces;
+  and the Belgian casemates from the generic artillery and machine-gun nest, with armour 2.
+- "armas_asiento" in the build script is just a short way to change a seat's weapons; the JSON shows the full seats.
+
+STEP 4. THE ARMIES: datos/naciones.json
+Each army says which of its weapons replaces each generic family and which of its vehicles replaces each generic map
+vehicle:
+    "paracaidistas_alemanes": {"nombre": "Paracaidistas alemanes", "ejercito": "...", "gentilicio": "...",
+      "bando": "eje", "era": "segunda_guerra", "grito": "clamor_alemania", "descripcion": "...",
+      "armas": {"fusil": ["kar98k"], "ametralladora": ["mg34_bipode", "fg42"], "antitanque": ["pzb39", "panzerfaust"], ...},
+      "vehiculos": {"jeep": "kettenkrad", "tanque": null, "caza": "bf109", "bombardero": "ju52", ...}}
+- In "armas", the first of each list is the default and the others can be chosen when spawning. An empty list removes
+  the weapon from the menus. Careful: if an army has no weapon for a fixed slot family (anti-tank, grenade...), the
+  soldier carries the generic one; that is why the Belgians have their bundled charge.
+- In "vehiculos", null means the army does not have that vehicle and the map does not place it. Here is the trick for
+  the transport aircraft: the map puts a "caza" and a "bombardero" on each base's runway; the British paratroopers say
+  "caza": horsa and "bombardero": c47_dakota, so a glider and a Dakota appear on their runway.
+- You must also write the vehicles the army lacks (helicoptero, helicoptero_ataque and reactor as null) and the Vietnam
+  weapons (lanzagranadas, claymore, trampa) as empty lists; otherwise the generic ones would be used.
+- The "copia" key used by the stock tool herramientas/datos_segunda_guerra.py is not understood by the game: in a mod, a
+  new army is written in full. To change a stock army, its identifier and the changed fields are enough (the "armas"
+  and "vehiculos" tables are merged).
+- "grito": the sound key of its battle cries (clamor_paras_uk, clamor_paras_eeuu).
+
+STEP 5. THE DOCTRINE: datos/ia.json
+    {"doctrina": {"paracaidistas_britanicos": {"agresividad": 0.1, "iniciativa": 0.9, "ataque_nocturno": 0.8, ...}}}
+Numbers that also exist in the difficulty levels are added to them; the rest are taken as they are. The field names
+were copied from the stock doctrines in data/datos/ia.json.
+
+STEP 6. THE MAPS: mapas/*.json
+Each card is short: the game's generator builds the terrain from the seed. What was written in each one:
+- "id" with the mod prefix, "orden" from 300, "guerra": segunda_guerra, "historico": true (appears in Historical
+  battles).
+- "bioma" and "paisaje": Crete is campo with the montana landscape; Pegasus, campo with bocage; Nijmegen, puerto with
+  ruinas (so there is a river and quays). Warning: with the costa or islas biome, side A's base is an aircraft carrier;
+  that is why Crete is not costa.
+- "nombres_banderas" with "orden_banderas": true, from side A's base to side B's; "nombres_pueblos" and "num_pueblos".
+- "equipos": A attacks and B defends. Each with "nombre", "nacion" and, when needed, "vehiculos" with changes for that
+  map only: on Crete the Germans swap the "caza" for the dfs230 glider and the New Zealanders have Matildas and
+  Hurricanes; at Varsity the Germans have the flak_88; at Nijmegen the Americans have the sherman_firefly.
+- "aviacion": true places runways and aircraft; "blindados": false (Eben-Emael) removes tanks and jeeps.
+
+STEP 7. THE SOUNDS: sonidos/catalogo.json and the .ogg files
+Each entry has the key, category, group, whether it loops, the description, the Extended Sound Generator recipe and its
+parameters, the number of takes and the "respaldo" (what plays if the file is missing). Examples:
+- motor_c47: an "ambiente" recipe with two light-aircraft engine layers at 1900 and 1936 rpm (the small difference
+  gives the beat of the two engines), a propeller and some wind; "bucle": true.
+- grillo_101: a "secuencia" recipe of six tiny brass clicks: click-clack... click-clack, click-clack.
+- disparo_fg42: an "arma_fuego" recipe with a 7.92 mm calibre and a 50 cm barrel.
+- paracaidas_abrir: it has the same key as a stock sound, so it is not a new key: while the mod is active, its file
+  overrides the stock one. That is how you replace a sound.
+They were generated with:
+    D:\Antigravity\GeneradorSonidosExtendidos\.venv\Scripts\python.exe herramientas\generar_sonidos.py
+        --generador D:\Antigravity\GeneradorSonidosExtendidos --catalogo data\mods\paracaidistas\sonidos\catalogo.json
+        --salida data\mods\paracaidistas\sonidos
+and checked with the same command plus --comprobar. To be heard in the game, weapons and vehicles use the keys (sonido,
+sonido_explosion, motor, sirena) and armies their "grito". Three keys (luz_verde_salto, grillo_101 and
+planeador_aterrizaje) are not used by any data yet: they are in the catalogue as standalone sounds, for the content
+editor and for other mods. If you write "opcional": true in an entry, the tool does not generate it.
+
+STEP 8. THE MUSIC: musica/partituras/*.json
+Each score is a piece written with the same steps as the Python pieces in herramientas/generar_musica.py:
+    {"circunstancia": "aire", "nombre": "paracaidistas_aire_luz_roja", "tempo": 84, "tonica": 38, "modo": "DORICO",
+     "pasos": [["prog", [[[0, "d"], [0, "d"], [6, "d"], ...]]],
+               ["capa_ostinato", [0, 24, "cortas"], {"lo": 38, "figura": [0, 0, 1, 0, 0, 2, 0, 1], "paso": 0.5, ...}],
+               ["capa_bajo", [0, 24], {"patron": "pulso8"}], ...],
+     "ajustes": {"sonoridad": -20}}
+- "prog" sets the chords, bar by bar: [degree, quality] ("d" is the chord of the scale; "M", "m", "sus4", "dim", "7",
+  "m7"...). A list inside the list splits one bar between two chords.
+- The layers (capa_pad, capa_bajo, capa_ostinato, capa_melodia, capa_tema, capa_timbal, capa_caja, capa_golpes,
+  capa_bombo) run from one bar to another, with their instrument (cuerdas, violines, chelos, cortas, pizz, trompa,
+  metales, metales_graves, maderas, arpa...). "vel" with two numbers makes a crescendo.
+- "Red light" imitates the engines with a quaver ostinato and ends on a major chord: the green light.
+- The circumstance combate_tension_segunda_guerra is not used: a folder named after an era replaces all the tracks of
+  that circumstance in that era, and an example mod should not remove the stock music.
+They were generated with:
+    .venv\Scripts\python.exe herramientas\generar_musica.py --mod data\mods\paracaidistas
+
+STEP 9. THE VOICES: voces/frases.json
+    {"frases": {"paracaidistas_luz_verde": {"grupo": "grito", "es": "¡Luz verde! ¡Fuera, fuera, fuera!",
+     "en": "Green light! Go, go, go!"}, ...}}
+Groups: radio, orden, grito and mando. The recordings will go in voces/es/<voice>/<key>.ogg and voces/en/<voice>/<key>.ogg,
+and the campaign narration in voces/<language>/narrador/; the project generates them with herramientas\generar_voces.py
+(with --mod data\mods\paracaidistas, and with --narrador for the campaign).
+
+STEP 10. THE CAMPAIGN: fuentes/campanas_paracaidistas.json
+This is the script, written by hand following docs/guia_guion_campanas.md: id, orden 300, era, army, name, description,
+characters, prologue and epilogue, and seven missions. Each mission gives the map, the side ("equipo" A or B), the
+template (asalto, defensa, vigia, golpe_de_mano...), the difficulty, a different seed, the bots, the time of day, the
+weather, the name, the chapter, the opening and closing narration and the briefing, all in Spanish and English.
+- To alternate points of view you only change the "equipo": missions 1 and 3 are played with side A on Crete (Germans)
+  and 2 and 4 with side B (New Zealanders).
+- Mission 6 uses "naciones": {"B": "paracaidistas_alemanes"} so that at Varsity the defenders are German paratroopers
+  rather than the map's stock Wehrmacht.
+It is built with:
+    .venv\Scripts\python.exe herramientas\crear_campanas.py --mod data\mods\paracaidistas
+which generates the objectives from each seed and writes campanas/alas_y_seda.json. If a map is missing, it says so.
+
+STEP 11. THE STANDALONE MISSIONS: misiones/*.json
+They were generated with the game's mission generator from a script:
+    ficha = generador_misiones.generar(ficha_mapa, "sabotaje", "A", "normal", 1940, 10, 150, "Eben-Emael: ...")
+Then the "id", time and weather were set, the objective was renamed ("La casamata Maastricht 2") and a historical
+introduction was put in front of the generated briefing. They were written with json.dumps. You can also make them in
+the game (Create, mission generator) and copy them from data/misiones_usuario to the mod's misiones folder.
+
+STEP 12. THE TRANSLATION: idiomas/en/textos.json
+    {"textos": {"Fusil automático FG 42": "FG 42 automatic rifle", ...}}
+Every Spanish text in the mod that is not bilingual (names and descriptions of weapons, vehicles, seats and armies,
+names and descriptions of maps and teams, names and briefings of the standalone missions, descriptions of sounds and
+scores) has its translation here. The key must be the exact Spanish text. The campaign and the phrases don't need it:
+they already carry "es" and "en".
+
+STEP 13. CHECKS
+- A script loaded the data with juego.simulacion.datos and built every map with juego.mundo.catalogo.construir,
+  checking that every weapon, vehicle and sound the mod refers to exists.
+- .venv\Scripts\python.exe -m pytest pruebas -q kept passing.
+- In the game: the Mods menu (it must show as active), Historical battles, Campaigns and the log data\logs\sesion.log.
+
+
+==================================================================================================================
+HISTORICAL NOTES AND LICENCES
+==================================================================================================================
+- The campaign characters are fictional; the units, places, dates and weapons are real. Weapon figures are game values:
+  they respect the real proportions, not the exact numbers.
+- Eben-Emael is from May 1940, a year before the rest: it is a standalone mission because it is the precedent for all
+  the others.
+- The FG 42 reached the units in 1943: on Crete (1941) the Germans carry the MG 34; the FG 42 can be selected.
+- In the game the gliders fly like slow aircraft without an engine; the real ones were towed and could not climb again.
+  The Dakota and the C-47 are the same aircraft under two names.
+- On Crete the New Zealanders use the stock United Kingdom army under their own name; the Hurricanes are a licence: the
+  RAF had withdrawn its last aircraft from the island on 19 May.
+- No side is glorified. There are no symbols or slogans of any regime.
+- Mod licence: CC BY 4.0. The sounds and music were synthesised for this mod. Voices the project generates with the
+  Phonon model will be licensed CC BY-NC 4.0 (non-commercial).
+
+
+==================================================================================================================
+WHAT IS NEW IN 1.4.0
+==================================================================================================================
+Version 1.1 of the mod uses the new systems of Frente Sonoro 1.4.0. Everything is JSON: no programming needed.
+
+WHAT IT ADDS
+- A commander for each army of the mod. Paratroopers had almost no artillery: theirs (German mortars, British and
+  American 75 mm pack howitzers) fires only six or seven rounds and takes a long time to be ready again. In exchange,
+  everything reaches them by air: supplies are dropped by Ju 52s (German) or Dakotas and C-47s (Allied), and you hear
+  their engines; reinforcements are Ju 52s landing with mountain troops, as at Maleme, the second wave of Horsa gliders
+  (you hear them land) or a battalion jumping (you hear the parachutes). 1940 Belgium calls on the neighbouring forts of
+  Pontisse and Barchon to fire, even onto its own roof, as at Eben-Emael; it has no reconnaissance aircraft and no
+  supplies (the fort is surrounded), and its reinforcements are the Albert Canal infantry. The standard Germany and
+  United Kingdom keep the standard radio.
+- Two new weather states: the jump wind (it sounds like wind and covers distant footsteps) and the smoke haze of the
+  Rhine crossing (like fog: you see very little, but you hear everything). All five maps have changing weather: the
+  wind of D-Day night at Pegasus, the smoke haze at Varsity, May sun on Crete.
+- Named zones with descriptions on all five maps (you hear them as you enter and with Shift+L): the olive groves of
+  Crete, the roof of Fort Eben-Emael, the Waal crossing, Rommel's asparagus by the Orne, the broken gliders of
+  Hamminkeln and the main flags of each battle.
+- A secret place on each map (the Hill 107 cemetery, the Eben-Emael dummy cupola, the Waal crossing memorial, the
+  Gondrée café's hidden champagne and Hamminkeln station) and the anniversary of each battle: on that day it comes first
+  in Historical battles.
+- Two chained operations: «Student's wings» (Eben-Emael and Crete, the German paratroopers attack; reinforcements: Stuka
+  dive bombers, with their siren, against the defenders' artillery) and «From the skies of Europe» (Pegasus, Nijmegen
+  and Varsity, the Allied paratroopers attack; reinforcements: rocket-firing Typhoons against the 88s).
+- Ranks for the four armies: Fallschirmjäger with the Luftwaffe ones (from Jäger to Hauptmann), British, American and
+  Belgian (in French, from Soldat to Capitaine-commandant).
+- Two events: the Pegasus Bridge anniversary (6 June) and the Market Garden anniversary (17 September).
+- Five terms in the military glossary: drop zone, landing zone, glider, weapons container and green light.
+
+HOW IT IS MADE
+
+STEP 14. THE COMMANDER: datos/comandante.json
+It does not repeat the standard abilities: it only states what changes. As the mod's armies belong to the
+segunda_guerra era, the changes go in «por_nacion» and not in «por_era» (changing the segunda_guerra era would also
+change the standard battles). For each ability (artilleria, humo, reconocimiento, suministros, refuerzos) you write
+what changes: «nombre», «descripcion», numbers such as «coste», «recarga», «proyectiles», «dispersion», «daño» or
+«tickets», «arma» (the weapon whose explosion you hear: granatwerfer_34 for the German mortars) and «sonido»
+(motor_ju52, motor_c47, planeador_aterrizaje, paracaidas_abrir). For Belgium, «reconocimiento»: null and
+«suministros»: null remove those two abilities. A new ability would carry «como» (what it does).
+
+STEP 15. THE JUMP WIND AND THE HAZE: datos/clima.json
+Two new states in «estados»: «viento_de_salto», with «como»: "viento", and «calima_de_humo», with «como»: "niebla" (so
+they sound and cover footsteps like those standard states), plus «vista» and «oido» (what sight and hearing are
+multiplied by), «barro», «nombre» and «aviso» (what is said when it arrives).
+
+STEP 16. ZONES, SECRETS, ANNIVERSARY AND WEATHER: mapas/*.json
+Each map file has new fields:
+- «zonas»: a list. A zone without «x» and «y» only adds the description to the zones the generator already gives that
+  name (flags and villages), for example {"nombre": "Cota 107", "descripcion": "..."}. A zone with «x», «y» (metres
+  from the corner of the map), «radio» and «ambiente» is a new place, such as the olive groves of Crete. To find out where the flags
+  are, open the map in the content editor or in the game and pick a point between two of them.
+- «secretos»: [{"tipo": "lugar", "cerca": "<flag name>", "nombre": "...", "texto": "..."}]. The generator puts it a few
+  metres from that flag.
+- «aniversario»: the date of the battle, YYYY-MM-DD.
+- «clima»: {"dinamico": true, "inicial": "...", "estados": {"state": weight, ...}}. The weights say how likely each
+  state is; they can be standard states or the mod's own.
+
+STEP 17. OPERATIONS: operaciones/*.json
+An operation has «id», «orden», «nombre», «guerra», «descripcion», «narracion», «tickets», «batallones» (the
+attacker's attempts), «fases» (each with its «mapa», «nombre», «narracion», «hora» and «clima»; «invertir»: true if
+side A of the operation is side B of that map), «refuerzos» for A and B, «final_A», «final_B» and «bandos». Each
+reinforcement may carry its «sonido» (the key heard when it arrives), «arma» (the explosion), «alfombra» (true: a line
+of bombs; false: impacts around the target), «impactos» and «duracion_s». With «clima_dinamico»: true the weather
+changes during each phase. They are played from the Operations menu.
+
+STEP 18. RANKS, EVENTS AND GLOSSARY: datos/progresion.json, datos/eventos.json and datos/glosario.json
+- progresion.json: «rangos»: each army of the mod with its nine ranks, from lowest to highest (the experience
+  thresholds are the standard ones).
+- eventos.json: «eventos»: a list with «id», «nombre» in both languages, «fecha» (MM-DD), «mapa» and experience
+  «multiplicador». They are added to the standard ones by id.
+- glosario.json: «terminos»: each term with its «id» and its texts in Spanish («termino», «definicion», «ejemplo») and
+  in English («term», «definition», «example»). They are added to the glossary in Learn and help.
+
+STEP 19. TRANSLATING THE NEW TEXTS
+The new Spanish texts (zones, secrets, abilities, weather states and operations) are translated in
+idiomas/en/textos.json; the glossary and events are already written in both languages. Proper names that are the same
+in English (for example Galatas, Ranville or Hamminkeln) need no entry.
+
+This mod adds no new sounds or voice lines in 1.4.0: it uses keys that already existed, its own (motor_ju52, motor_c47, planeador_aterrizaje) and
+standard ones (paracaidas_abrir, sirena_stuka, motor_caza, artilleria_salida).

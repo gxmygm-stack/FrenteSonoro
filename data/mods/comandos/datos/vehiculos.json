@@ -1,0 +1,162 @@
+{
+ "_info": "Vehículos nuevos del mod. Cada uno parte de un genérico («base») y cambia lo que lo distingue. Los esquís son un «vehículo» de una plaza sobre el jeep: así el juego los pone donde los mapas ponen jeeps.",
+ "jeep_sas": {
+  "nombre": "Jeep del SAS",
+  "categoria": "tierra",
+  "locomocion": "rueda",
+  "vida": 320,
+  "blindaje": 0,
+  "velocidad_max": 23,
+  "marcha_atras": 8,
+  "aceleracion": 6,
+  "giro": 70,
+  "radio": 2.2,
+  "alto": 1.8,
+  "reaparicion": 30,
+  "motor": "motor_jeep_sas",
+  "pendiente_max": 30,
+  "asientos": [
+   {
+    "nombre": "conductor",
+    "armas": []
+   },
+   {
+    "nombre": "ametrallador delantero",
+    "armas": [
+     "vickers_k_doble"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "ametrallador trasero",
+    "armas": [
+     "vickers_k_doble"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Willys MB despojado de parabrisas y cargado de bidones, con ametralladoras Vickers K dobles delante y detrás. Con él el SAS atacaba de noche los aeródromos del desierto.",
+  "nacion": "comandos_britanicos",
+  "base": "jeep",
+  "modelo": "jeep"
+ },
+ "canoa_cockle": {
+  "nombre": "Canoa plegable Cockle Mk II",
+  "categoria": "agua",
+  "locomocion": "agua",
+  "vida": 80,
+  "blindaje": 0,
+  "velocidad_max": 3.5,
+  "marcha_atras": 4,
+  "aceleracion": 1.2,
+  "giro": 40,
+  "radio": 1.4,
+  "alto": 0.6,
+  "reaparicion": 45,
+  "motor": "canoa_remos",
+  "calado": 0.2,
+  "varar": true,
+  "punto_aparicion": false,
+  "asientos": [
+   {
+    "nombre": "palista de proa",
+    "armas": []
+   },
+   {
+    "nombre": "palista de popa",
+    "armas": [],
+    "propias": true
+   }
+  ],
+  "descripcion": "Canoa de lona y madera para dos palistas, la de los Royal Marines de la operación Frankton: baja, lenta y casi invisible de noche. Solo se oye el agua en las palas.",
+  "base": "lancha",
+  "nacion": "comandos_britanicos",
+  "modelo": "lancha"
+ },
+ "ml_fairmile": {
+  "nombre": "Lancha motora Fairmile B",
+  "categoria": "agua",
+  "locomocion": "agua",
+  "vida": 360,
+  "blindaje": 0,
+  "velocidad_max": 10,
+  "marcha_atras": 4,
+  "aceleracion": 2.5,
+  "giro": 32,
+  "radio": 4,
+  "alto": 2.5,
+  "reaparicion": 40,
+  "motor": "motor_lancha",
+  "calado": 0.8,
+  "varar": true,
+  "punto_aparicion": true,
+  "asientos": [
+   {
+    "nombre": "patrón",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "artillero del Oerlikon",
+    "armas": [
+     "canon_20mm"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "vickers_k_doble"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "pasajero 1",
+    "armas": [],
+    "propias": true
+   },
+   {
+    "nombre": "pasajero 2",
+    "armas": [],
+    "propias": true
+   },
+   {
+    "nombre": "pasajero 3",
+    "armas": [],
+    "propias": true
+   }
+  ],
+  "descripcion": "Las lanchas de madera de la incursión de Saint-Nazaire: un cañón Oerlikon, ametralladoras y quince comandos en cubierta, sin blindaje y con depósitos de gasolina extra.",
+  "base": "lancha",
+  "modelo": "lancha",
+  "nacion": "comandos_britanicos"
+ },
+ "esquis_linge": {
+  "nombre": "Esquís de travesía",
+  "categoria": "tierra",
+  "locomocion": "rueda",
+  "vida": 100,
+  "blindaje": 0,
+  "velocidad_max": 9,
+  "marcha_atras": 2,
+  "aceleracion": 2.5,
+  "giro": 95,
+  "radio": 0.8,
+  "alto": 1.8,
+  "reaparicion": 20,
+  "motor": "esquis_deslizar",
+  "pendiente_max": 38,
+  "asientos": [
+   {
+    "nombre": "esquiador",
+    "armas": [],
+    "propias": true
+   }
+  ],
+  "punto_aparicion": false,
+  "descripcion": "Los esquís de madera con los que los hombres de la Kompani Linge cruzaban la meseta de Hardangervidda. Rápidos cuesta abajo y silenciosos; quien los lleva sigue siendo un blanco.",
+  "nacion": "resistencia_noruega",
+  "base": "jeep",
+  "modelo": "jeep"
+ }
+}

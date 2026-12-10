@@ -1,0 +1,42 @@
+{
+ "id": "selvas_de_asia",
+ "orden": 9,
+ "nombre": "Las selvas de Asia",
+ "guerra": "segunda_guerra",
+ "descripcion": "1942 y 1944: el sendero de Kokoda en Nueva Guinea y la cresta de Kohima en la India.",
+ "narracion": "En la selva no hay frentes: hay senderos, crestas y lluvia sin fin.",
+ "tickets": 150,
+ "batallones": 3,
+ "fases": [
+  {
+   "mapa": "h_kokoda",
+   "nombre": "El sendero de Kokoda",
+   "narracion": "1942. Los japoneses avanzan por la selva hacia Port Moresby.",
+   "hora": "dia",
+   "clima": "lluvia"
+  },
+  {
+   "mapa": "h_kohima",
+   "nombre": "Kohima",
+   "narracion": "Abril de 1944. La pista de tenis separa las trincheras.",
+   "hora": "dia",
+   "clima": "niebla"
+  }
+ ],
+ "refuerzos": {
+  "A": {
+   "tipo": "artilleria_pesada",
+   "nombre": "Artillería de montaña"
+  },
+  "B": {
+   "tipo": "bombarderos",
+   "nombre": "Cazabombarderos aliados"
+  }
+ },
+ "final_A": "La ofensiva japonesa ha triunfado.",
+ "final_B": "La ofensiva japonesa se detiene en la selva.",
+ "bandos": {
+  "A": "Eje",
+  "B": "Aliados"
+ }
+}

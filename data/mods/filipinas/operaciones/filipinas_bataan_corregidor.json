@@ -1,0 +1,51 @@
+{
+ "id": "filipinas_bataan_corregidor",
+ "orden": 340,
+ "nombre": "La caída de Bataán y Corregidor",
+ "guerra": "segunda_guerra",
+ "descripcion": "Enero a mayo de 1942: el ejército japonés ataca la línea de Abucay y después la isla fortaleza de Corregidor. Dos días para tomar la entrada de la bahía de Manila.",
+ "narracion": "Enero de 1942. La USAFFE se ha retirado a la península de Bataán, sin aviones ni barcos y con media ración, a esperar una ayuda que no llegará.",
+ "tickets": 150,
+ "batallones": 3,
+ "fases": [
+  {
+   "mapa": "filipinas_bataan",
+   "nombre": "La línea de Abucay",
+   "narracion": "Los japoneses se acercan entre los cañaverales de Mabatang. Los Scouts filipinos del 57.º esperan en sus trincheras.",
+   "hora": "dia",
+   "clima": "despejado"
+  },
+  {
+   "mapa": "filipinas_corregidor",
+   "nombre": "Corregidor: la noche del desembarco",
+   "narracion": "5 de mayo de 1942. Bataán ha caído. De noche, las lanchas japonesas cruzan hacia la cola de la isla bajo los focos de Corregidor.",
+   "hora": "noche",
+   "clima": "despejado"
+  }
+ ],
+ "refuerzos": {
+  "A": {
+   "tipo": "bombarderos",
+   "nombre": "Bombarderos de la Marina japonesa",
+   "sonido": "motor_bombardero",
+   "alfombra": true,
+   "arma": "bombas_picado",
+   "impactos": 12
+  },
+  "B": {
+   "tipo": "bombarderos",
+   "nombre": "Los últimos P-40 de Bataán",
+   "sonido": "motor_p40",
+   "alfombra": false,
+   "arma": "bombas_picado",
+   "impactos": 4,
+   "duracion_s": 10
+  }
+ },
+ "final_A": "Corregidor se rinde el 6 de mayo de 1942. Empieza la ocupación, y en las montañas, la guerrilla.",
+ "final_B": "La USAFFE resiste en la entrada de la bahía de Manila. Cada día que aguanta es un día ganado.",
+ "bandos": {
+  "A": "Japón",
+  "B": "USAFFE"
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "comandos_saint_nazaire",
+ "orden": 301,
+ "nombre": "Saint-Nazaire",
+ "descripcion": "Marzo de 1942. De noche, en el estuario del Loira: el viejo destructor Campbeltown contra la puerta del dique Normandie y los comandos en tierra. Operación Chariot.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "puerto",
+ "paisaje": "",
+ "tamano": 1300,
+ "semilla": 194203,
+ "relieve": 0.2,
+ "num_banderas": 7,
+ "num_pueblos": 2,
+ "vegetacion": 0.15,
+ "aviacion": false,
+ "armada": false,
+ "blindados": false,
+ "nombres_banderas": [
+  "El estuario del Loira",
+  "El Vieux Môle",
+  "La vieja entrada",
+  "La base de submarinos",
+  "La caseta de maniobra",
+  "El dique Normandie",
+  "La caseta de bombeo"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Comandos británicos",
+   "nacion": "comandos_britanicos",
+   "vehiculos": {
+    "lancha": "ml_fairmile"
+   }
+  },
+  "B": {
+   "nombre": "Guarnición alemana",
+   "nacion": "guarnicion_alemana"
+  }
+ },
+ "nombres_pueblos": [
+  "Saint-Nazaire",
+  "Penhoët"
+ ],
+ "aniversario": "1942-03-28",
+ "clima": {
+  "dinamico": true,
+  "estados": {
+   "niebla": 2,
+   "despejado": 2,
+   "lluvia": 1
+  }
+ },
+ "zonas": [
+  {
+   "nombre": "El Vieux Môle",
+   "descripcion": "El viejo espigón, con cañones antiaéreos alemanes que barren el río."
+  },
+  {
+   "nombre": "La vieja entrada",
+   "descripcion": "La antigua esclusa del puerto, donde desembarcaron los grupos de demolición desde las lanchas."
+  },
+  {
+   "nombre": "La caseta de bombeo",
+   "descripcion": "La sala de bombas que vacía el dique seco: sus máquinas son un blanco de los demoledores."
+  },
+  {
+   "nombre": "La base de submarinos",
+   "descripcion": "Un búnker de hormigón tan grueso que las bombas no lo rompen."
+  },
+  {
+   "nombre": "El canal de navegación",
+   "x": 801,
+   "y": 401,
+   "radio": 50,
+   "ambiente": "puerto",
+   "descripcion": "El canal del Loira por el que subió el Campbeltown, disfrazado de destructor alemán, bajo los reflectores."
+  }
+ ],
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "El dique Normandie",
+   "nombre": "La puerta del dique",
+   "texto": "El Campbeltown se empotró en esta puerta a la una y treinta y cuatro del 28 de marzo de 1942. Sus cargas estallaron horas después y dejaron el dique inservible el resto de la guerra."
+  }
+ ]
+}

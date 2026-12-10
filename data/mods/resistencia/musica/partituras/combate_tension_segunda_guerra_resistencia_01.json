@@ -1,0 +1,253 @@
+{
+ "circunstancia": "combate_tension_segunda_guerra",
+ "nombre": "combate_tension_segunda_guerra_resistencia_01",
+ "descripcion": "Golpe y retirada: pizzicato nervioso en mi dórico, caja lejana y un bombo que corre entre los setos.",
+ "tempo": 104,
+ "tonica": 40,
+ "modo": "DORICO",
+ "compas": 4,
+ "pasos": [
+  [
+   "prog",
+   [
+    [
+     [
+      0,
+      "m"
+     ],
+     [
+      0,
+      "m"
+     ],
+     [
+      6,
+      "M"
+     ],
+     [
+      0,
+      "m"
+     ],
+     [
+      0,
+      "m"
+     ],
+     [
+      0,
+      "m"
+     ],
+     [
+      6,
+      "M"
+     ],
+     [
+      0,
+      "m"
+     ],
+     [
+      3,
+      "M"
+     ],
+     [
+      6,
+      "M"
+     ],
+     [
+      0,
+      "m"
+     ],
+     [
+      4,
+      "m"
+     ],
+     [
+      3,
+      "M"
+     ],
+     [
+      6,
+      "M"
+     ],
+     [
+      0,
+      "m"
+     ],
+     [
+      4,
+      "m"
+     ],
+     [
+      0,
+      "m"
+     ],
+     [
+      3,
+      "M"
+     ],
+     [
+      6,
+      "M"
+     ],
+     [
+      0,
+      "sus4"
+     ],
+     [
+      0,
+      "m"
+     ],
+     [
+      3,
+      "M"
+     ],
+     [
+      6,
+      "M"
+     ],
+     [
+      0,
+      "sus4"
+     ]
+    ]
+   ]
+  ],
+  [
+   "capa_ostinato",
+   [
+    0,
+    24,
+    "pizz",
+    40
+   ],
+   {
+    "figura": [
+     0,
+     0,
+     1,
+     0,
+     2,
+     0,
+     1,
+     0
+    ],
+    "paso": 0.5,
+    "vel": 0.4,
+    "acentos": [
+     1,
+     0.5,
+     0.8,
+     0.5,
+     1,
+     0.5,
+     0.8,
+     0.5
+    ],
+    "pan": 0.3
+   }
+  ],
+  [
+   "capa_ostinato",
+   [
+    8,
+    24,
+    "cortas",
+    52
+   ],
+   {
+    "figura": [
+     0,
+     1,
+     0,
+     2,
+     0,
+     1,
+     0,
+     3
+    ],
+    "paso": 0.25,
+    "vel": 0.26,
+    "legato": 0.7,
+    "pan": -0.3
+   }
+  ],
+  [
+   "capa_bombo",
+   [
+    0,
+    24
+   ],
+   {
+    "golpes": [
+     [
+      0,
+      1.0
+     ],
+     [
+      1.5,
+      0.6
+     ]
+    ],
+    "vel": 0.32
+   }
+  ],
+  [
+   "capa_caja",
+   [
+    0,
+    24,
+    "tension"
+   ],
+   {
+    "vel": 0.28,
+    "redoble_cada": 8,
+    "inst": "caja_lejana"
+   }
+  ],
+  [
+   "capa_timbal",
+   [
+    8,
+    24,
+    "latido"
+   ],
+   {
+    "vel": 0.4,
+    "redoble_final": 8
+   }
+  ],
+  [
+   "capa_melodia",
+   [
+    12,
+    20,
+    "maderas",
+    59,
+    71
+   ],
+   {
+    "vel": 0.36,
+    "estilo": "medio",
+    "silencio": 0.15
+   }
+  ],
+  [
+   "capa_pad",
+   [
+    16,
+    24
+   ],
+   {
+    "inst": "trompa",
+    "lo": 50,
+    "hi": 62,
+    "n": 3,
+    "vel": 0.28,
+    "ataque": 1.0
+   }
+  ]
+ ],
+ "ajustes": {
+  "hueco": -3.0,
+  "sonoridad": -19,
+  "lp_max": 4800
+ }
+}

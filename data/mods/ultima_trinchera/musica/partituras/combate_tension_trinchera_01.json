@@ -1,0 +1,339 @@
+{
+ "circunstancia": "combate_tension",
+ "nombre": "combate_tension_trinchera_01",
+ "descripcion": "Entre oleadas en re menor, 120 negras: un reloj de cuerdas cortas en corcheas, pizzicato y un timbal que cuenta los segundos.",
+ "tempo": 120,
+ "tonica": 38,
+ "modo": "EOLIO",
+ "compas": 4,
+ "pasos": [
+  [
+   "prog",
+   [
+    [
+     [
+      0,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      6,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      6,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ]
+    ]
+   ]
+  ],
+  [
+   "prog",
+   [
+    [
+     [
+      0,
+      "d"
+     ],
+     [
+      5,
+      "d"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      4,
+      "M"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      5,
+      "d"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      4,
+      "M"
+     ]
+    ]
+   ]
+  ],
+  [
+   "prog",
+   [
+    [
+     [
+      5,
+      "d"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      4,
+      "sus4"
+     ],
+     [
+      5,
+      "d"
+     ],
+     [
+      6,
+      "d"
+     ],
+     [
+      4,
+      "M"
+     ],
+     [
+      4,
+      "M"
+     ]
+    ]
+   ]
+  ],
+  [
+   "prog",
+   [
+    [
+     [
+      0,
+      "d"
+     ],
+     [
+      6,
+      "d"
+     ],
+     [
+      5,
+      "d"
+     ],
+     [
+      4,
+      "M"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      6,
+      "d"
+     ],
+     [
+      5,
+      "d"
+     ],
+     [
+      4,
+      "M"
+     ]
+    ]
+   ]
+  ],
+  [
+   "prog",
+   [
+    [
+     [
+      0,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      6,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      5,
+      "d"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      4,
+      "sus4"
+     ],
+     [
+      4,
+      "M"
+     ]
+    ]
+   ]
+  ],
+  [
+   "capa_ostinato",
+   [
+    0,
+    40,
+    "cortas"
+   ],
+   {
+    "lo": 50,
+    "figura": [
+     0,
+     2,
+     0,
+     2,
+     0,
+     2,
+     1,
+     2
+    ],
+    "paso": 0.5,
+    "vel": 0.38,
+    "acentos": [
+     1,
+     0.55,
+     0.8,
+     0.55
+    ],
+    "legato": 0.6,
+    "pan": 0.2
+   }
+  ],
+  [
+   "capa_ostinato",
+   [
+    8,
+    40,
+    "pizz"
+   ],
+   {
+    "lo": 38,
+    "figura": [
+     0,
+     0,
+     1,
+     0
+    ],
+    "paso": 1.0,
+    "vel": 0.35,
+    "pan": -0.3
+   }
+  ],
+  [
+   "capa_timbal",
+   [
+    0,
+    40,
+    "marcha"
+   ],
+   {
+    "vel": [
+     0.3,
+     0.5
+    ],
+    "redoble_final": 8
+   }
+  ],
+  [
+   "capa_bombo",
+   [
+    16,
+    40,
+    [
+     [
+      0,
+      1.0
+     ],
+     [
+      2,
+      0.7
+     ]
+    ]
+   ],
+   {
+    "vel": 0.32
+   }
+  ],
+  [
+   "capa_caja",
+   [
+    16,
+    40,
+    "tension"
+   ],
+   {
+    "vel": 0.3,
+    "redoble_cada": 8
+   }
+  ],
+  [
+   "capa_pad",
+   [
+    8,
+    40,
+    "trompa"
+   ],
+   {
+    "lo": 50,
+    "hi": 62,
+    "n": 3,
+    "vel": 0.3,
+    "ataque": 1.0,
+    "rel": 0.8
+   }
+  ],
+  [
+   "capa_melodia",
+   [
+    24,
+    32,
+    "chelos",
+    48,
+    62
+   ],
+   {
+    "vel": 0.42,
+    "estilo": "medio"
+   }
+  ]
+ ],
+ "ajustes": {
+  "hueco": -3.0,
+  "sonoridad": -18.5,
+  "lp_max": 5000
+ }
+}

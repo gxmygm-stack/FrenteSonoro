@@ -1,0 +1,50 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "v_hamburger_hill",
+ "orden": 134,
+ "nombre": "Colina Hamburguesa",
+ "descripcion": "Mayo de 1969. Diez asaltos colina arriba, bajo la lluvia, en el valle de A Shau.",
+ "guerra": "vietnam",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "montana",
+ "tamano": 1100,
+ "semilla": 16317,
+ "relieve": 1.0,
+ "num_banderas": 5,
+ "num_pueblos": 0,
+ "vegetacion": 1.0,
+ "aviacion": true,
+ "armada": false,
+ "blindados": false,
+ "nombres_banderas": [
+  "Zona de aterrizaje del valle",
+  "La primera cresta",
+  "Los búnkeres de la ladera",
+  "El collado",
+  "La cima de la colina 937"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Estados Unidos",
+   "nacion": "eeuu_vietnam"
+  },
+  "B": {
+   "nombre": "Vietnam del Norte",
+   "nacion": "vietnam_norte"
+  }
+ },
+ "helicopteros": true,
+ "nombre_volcan": "Dong Ap Bia",
+ "aniversario": "1969-05-10",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "La cima de la colina 937",
+   "nombre": "La cima",
+   "texto": "Tras diez días de asaltos, la colina fue abandonada poco después de tomarla."
+  }
+ ]
+}

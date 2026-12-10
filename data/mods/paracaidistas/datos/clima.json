@@ -1,0 +1,21 @@
+{
+ "_info": "Estados del tiempo nuevos del mod Paracaidistas (1.4.0). «como» es el estado de serie al que suenan; «vista» y «oido» multiplican lo que se ve y se oye.",
+ "estados": {
+  "viento_de_salto": {
+   "nombre": "viento de salto",
+   "como": "viento",
+   "vista": 0.95,
+   "oido": 0.7,
+   "barro": -0.3,
+   "aviso": "Sopla un viento fuerte sobre las zonas de salto: tapa los pasos y los sonidos lejanos."
+  },
+  "calima_de_humo": {
+   "nombre": "calima de humo",
+   "como": "niebla",
+   "vista": 0.5,
+   "oido": 1.0,
+   "barro": 0.0,
+   "aviso": "La cortina de humo del cruce del Rin cubre el campo: se ve muy poco, pero se oye todo."
+  }
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "formato": 1,
+ "id": "04_noche_en_el_puerto",
+ "nombre": "Noche en el puerto",
+ "plantilla": "sabotaje",
+ "mapa": "puerto_esperanza",
+ "ficha_mapa": {
+  "formato": 1,
+  "generador": 1,
+  "id": "puerto_esperanza",
+  "orden": 4,
+  "nombre": "Puerto Esperanza",
+  "descripcion": "Una ciudad portuaria con muelles, almacenes y una bahía. Lucha casa por casa, en los muelles y en el agua, con destructores y lanchas.",
+  "bioma": "puerto",
+  "tamano": 1000,
+  "semilla": 2207,
+  "relieve": 0.35,
+  "num_banderas": 5,
+  "num_pueblos": 3,
+  "vegetacion": 0.3,
+  "aviacion": true,
+  "armada": true,
+  "blindados": true,
+  "equipos": {
+   "A": {
+    "nombre": "Aliados"
+   },
+   "B": {
+    "nombre": "Eje"
+   }
+  }
+ },
+ "equipo_jugador": "A",
+ "dificultad": "normal",
+ "bots": {
+  "A": 9,
+  "B": 10
+ },
+ "tickets": {
+  "A": 150,
+  "B": 150
+ },
+ "tiempo_limite": 0,
+ "objetivos": [
+  {
+   "tipo": "llegar",
+   "bandera": 3,
+   "radio": 25
+  },
+  {
+   "tipo": "destruir",
+   "bandera": 4,
+   "vida": 500,
+   "clase_objetivo": "deposito",
+   "nombre_objetivo": "El depósito enemigo"
+  },
+  {
+   "tipo": "llegar",
+   "zona": "Base de Aliados",
+   "radio": 40
+  }
+ ],
+ "semilla": 404,
+ "briefing": "Noche en el puerto. Mapa: Puerto Esperanza. Combates con los Aliados. Tus objetivos, en orden: 1. Llega a Los Almacenes. 2. Destruye El depósito enemigo. 3. Llega a Base de Aliados. Dificultad normal. Tu equipo tiene 150 tickets."
+}

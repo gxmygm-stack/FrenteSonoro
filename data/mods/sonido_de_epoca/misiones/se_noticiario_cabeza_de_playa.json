@@ -1,0 +1,72 @@
+{
+ "formato": 1,
+ "id": "se_noticiario_cabeza_de_playa",
+ "nombre": "Noticiario: la cabeza de playa",
+ "plantilla": "desembarco",
+ "mapa": "cabo_tormenta",
+ "ficha_mapa": {
+  "formato": 1,
+  "generador": 1,
+  "id": "cabo_tormenta",
+  "orden": 3,
+  "nombre": "Cabo Tormenta",
+  "descripcion": "Desembarco en una costa fortificada. Los Aliados llegan desde el portaaviones en lanchas y aviones; el Eje defiende la playa, el faro y los búnkeres.",
+  "bioma": "costa",
+  "tamano": 1200,
+  "semilla": 644,
+  "relieve": 0.6,
+  "num_banderas": 5,
+  "num_pueblos": 1,
+  "vegetacion": 0.45,
+  "aviacion": true,
+  "armada": true,
+  "blindados": true,
+  "equipos": {
+   "A": {
+    "nombre": "Estados Unidos",
+    "nacion": "eeuu"
+   },
+   "B": {
+    "nombre": "Alemania",
+    "nacion": "alemania"
+   }
+  }
+ },
+ "equipo_jugador": "A",
+ "dificultad": "normal",
+ "bots": {
+  "A": 12,
+  "B": 14
+ },
+ "tickets": {
+  "A": 150,
+  "B": 150
+ },
+ "tiempo_limite": 0,
+ "objetivos": [
+  {
+   "tipo": "llegar",
+   "zona": "La playa",
+   "radio": 50
+  },
+  {
+   "tipo": "capturar",
+   "bandera": 1
+  },
+  {
+   "tipo": "destruir",
+   "bandera": 0,
+   "vida": 700,
+   "clase_objetivo": "bateria",
+   "nombre_objetivo": "La batería costera"
+  },
+  {
+   "tipo": "capturar",
+   "bandera": 2
+  }
+ ],
+ "semilla": 1944,
+ "briefing": "Un corresponsal con su cámara de noticiario desembarca con la primera oleada en Cabo Tormenta, entre la niebla. Llega a la playa, captura el Muelle, destruye la batería costera y captura las Dunas. Juega con el pack «Grabaciones de archivo» para oírlo como en el cine de la época. Dificultad normal.",
+ "hora": "dia",
+ "clima": "niebla"
+}

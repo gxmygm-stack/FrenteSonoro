@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Manual del editor de contenidos de Frente Sonoro</title>
+<style>
+body { font-family: Segoe UI, Arial, sans-serif; line-height: 1.5; max-width: 50em; margin: 1em auto; padding: 0 1em; }
+kbd { font-family: inherit; font-weight: bold; }
+</style>
+</head>
+<body>
+<main>
+<h1>Manual del editor de contenidos de Frente Sonoro</h1>
+<p>Con el editor se cambia todo el contenido del juego y se crea contenido nuevo: armas, clases, vehículos, ejércitos (naciones), inteligencia de los bots, perfiles de jugador, mapas, misiones, campañas, sonidos, packs de sonidos, frases de voz, idiomas y mods completos (con su ficha, sus mapas, sus partituras de música y sus traducciones).</p>
+<p>Se usa por completo con el teclado y un lector de pantalla (NVDA, JAWS o Narrador). Cada orden dice su resultado por voz y en la barra de estado.</p>
+
+<h2>Cómo abrirlo</h2>
+<ul>
+<li>Ejecuta <strong>editor.bat</strong>, en la carpeta del juego.</li>
+<li>O bien, desde una consola: <code>.venv\Scripts\pythonw.exe editor.py</code>.</li>
+<li>Si algo falla, el editor lo avisa con un mensaje y lo apunta en <strong>data\logs\editor.log</strong>.</li>
+</ul>
+
+<h2>Archivos protegidos y legibles</h2>
+<p>Cada archivo de datos existe en una de estas dos formas, nunca en las dos a la vez:</p>
+<ul>
+<li><strong>Protegido</strong>, con la extensión <strong>.fsd</strong> (datos de Frente Sonoro). Va cifrado y firmado: no se puede abrir ni cambiar con un editor de texto, y el juego rechaza un archivo manipulado o estropeado. En el juego compilado todos los datos son .fsd.</li>
+<li><strong>Legible</strong>, con la extensión <strong>.json</strong>. Se puede leer y cambiar con cualquier editor de texto. Es la forma del código fuente y de los mods escritos a mano.</li>
+</ul>
+<p>El editor abre las dos formas igual. La lista de archivos dice de cada uno si está protegido o es legible.</p>
+
+<h2>La ventana</h2>
+<p>Tiene tres zonas, en este orden al pulsar <kbd>Tab</kbd>:</p>
+<ol>
+<li><strong>Lista de archivos</strong> (<kbd>Alt+L</kbd>): un árbol con una rama por categoría: Armas, Clases, Vehículos, Ejércitos (naciones), Inteligencia de los bots, Perfiles de jugador, Mapas de serie, Tus mapas, Misiones de serie, Tus misiones, Campañas, Sonidos, Packs de sonidos, Voces, Idiomas y Mods. Pulsa <kbd>Intro</kbd> para abrir el archivo elegido.</li>
+<li><strong>Estructura</strong> (<kbd>Alt+T</kbd>): el contenido del archivo abierto, como un árbol. Cada elemento se lee así: «clave: valor resumido, tipo». Por ejemplo, «daño: 55, número entero» o «fusil: Fusil de cerrojo, objeto con 16 campos». Las flechas derecha e izquierda despliegan y pliegan.</li>
+<li><strong>Valor</strong> (<kbd>Alt+V</kbd>): el editor del elemento elegido en la estructura.
+<ul>
+<li>Textos y números: un campo de texto. <kbd>Intro</kbd> o salir del campo aplica el cambio; <kbd>Escape</kbd> lo deshace y vuelve a la estructura. Los textos largos tienen un campo de varias líneas: aplícalos con el botón <strong>Aplicar cambio</strong> (<kbd>Alt+C</kbd>) o saliendo del campo.</li>
+<li>Sí o no: una casilla. La barra espaciadora la cambia y el cambio se aplica al momento.</li>
+<li>Valores con una lista cerrada: una lista desplegable que se aplica al momento. Así son el bioma de un mapa; el tipo y la clase de un objetivo de misión; la hora, el clima, la alarma y la clase recomendada de una misión; las armas de una clase (también las principales) y de un asiento; la voz de un personaje; el modo de un arma; la categoría y la locomoción de un vehículo; la categoría de un sonido; el grupo de una frase; el equipo (A o B) y el dueño (neutral, A o B); y la dificultad. También los campos nuevos: el paisaje y la guerra (época) de un mapa; el ejército de un equipo y los vehículos que lo sustituyen; el equipo de un vehículo colocado a mano (neutral, A, B o bandera); la familia («base»), el modelo y la nación de un arma o un vehículo; las armas y los vehículos de un ejército, su era y su bando; los niveles de la inteligencia de los bots; la música de un mod; y el modo de una partitura. El texto vacío se lee «(vacío)» y, en los vehículos de un ejército, «(vacío: null, no lo tiene)» quiere decir que ese ejército no tiene ese vehículo.</li>
+<li>Objetos y listas: un campo de solo lectura con su resumen. Lo de dentro se edita desde la estructura.</li>
+</ul>
+</li>
+</ol>
+<p>Debajo están <strong>Información</strong> (<kbd>Alt+I</kbd>), con la ruta, el tipo, <strong>para qué sirve el campo</strong> (por ejemplo, qué es «napalm» en un arma o «reaccion_s» en la inteligencia de los bots, con su rango), los valores posibles y la documentación del archivo, y los botones <strong>Guardar</strong> (<kbd>Alt+G</kbd>) y <strong>Probar mapa</strong> (<kbd>Alt+P</kbd>).</p>
+
+<h2>Editar</h2>
+<p>Estas órdenes están en el menú Editar y en el menú contextual de la estructura (tecla Aplicaciones o <kbd>Mayúsculas+F10</kbd>):</p>
+<ul>
+<li><strong>Deshacer</strong> (<kbd>Control+Z</kbd>) y <strong>Rehacer</strong> (<kbd>Control+Y</kbd>). Deshacen cualquier cambio: un valor, un elemento añadido o borrado, una plantilla, una importación. Guardan los 50 últimos cambios. Si el foco está en un campo de texto con algo escrito, deshacen primero lo escrito en ese campo.</li>
+<li><strong>Añadir</strong> (<kbd>Control+N</kbd>): pregunta dónde (dentro del elemento elegido o a su lado), el nombre de la clave si es un objeto, y el tipo de valor. La opción «Copia del último elemento hermano» trae todos los campos ya rellenos.</li>
+<li><strong>Añadir desde plantilla</strong> (<kbd>Control+T</kbd>): crea un elemento completo con un formulario. Las plantillas que se ofrecen dependen del archivo abierto y del elemento elegido: se explican más abajo.</li>
+<li><strong>Duplicar</strong> (<kbd>Control+D</kbd>): copia el elemento justo debajo. En un objeto, la copia se llama como el original con «_copia».</li>
+<li><strong>Borrar</strong> (<kbd>Supr</kbd> en la estructura): pide confirmación. Si borras un arma que usa alguna clase o vehículo, el aviso lo dice.</li>
+<li><strong>Subir</strong> y <strong>Bajar</strong> (<kbd>Alt+Flecha arriba</kbd> y <kbd>Alt+Flecha abajo</kbd>): cambian el orden, por ejemplo de los objetivos de una misión.</li>
+<li><strong>Renombrar clave</strong> (<kbd>F2</kbd>): cambia el identificador de un elemento de un objeto. Si el elemento tiene un campo «id», también se cambia. Si otros archivos usan el nombre anterior, el editor lo avisa para que lo cambies también allí.</li>
+<li><strong>Editar el valor</strong> (<kbd>F6</kbd>, o <kbd>Intro</kbd> sobre un valor): lleva el foco al editor del valor.</li>
+<li><strong>Buscar</strong> (<kbd>Control+F</kbd>), <strong>Buscar siguiente</strong> (<kbd>F3</kbd>) y <strong>Buscar anterior</strong> (<kbd>Mayúsculas+F3</kbd>): buscan en las claves y en los valores.</li>
+<li><strong>Ver el siguiente texto sin traducir</strong> (<kbd>F4</kbd>): en un catálogo de traducción, va al siguiente texto vacío y pone el foco en su valor para escribir la traducción.</li>
+</ul>
+<p>Las claves que empiezan por guion bajo, como «_info», son documentación: el juego no las usa.</p>
+
+<h2>Plantillas</h2>
+<p>Una plantilla es un formulario con una etiqueta por campo. Al aceptarlo, el elemento se añade en su sitio y queda elegido en la estructura. Si algún dato no vale, por ejemplo un identificador con espacios o que ya existe, el editor lo dice y el formulario sigue abierto para corregirlo. Todo se puede deshacer con <kbd>Control+Z</kbd>.</p>
+<p>Los identificadores (de armas, clases, vehículos, sonidos, frases, packs) solo pueden llevar minúsculas sin tilde, números y guion bajo, como «fusil_largo».</p>
+<h3>En armas</h3>
+<ul>
+<li><strong>Arma nueva</strong>: identificador, nombre, familia (base), ejército (nación) y modo de disparo.
+<ul>
+<li>La <strong>familia</strong> es el arma genérica de la que sale: fusil, carabina, subfusil, ametralladora, mortero, lanzallamas, escopeta... Se copian todos sus valores y se le pone «base». Cada ejército usa su arma en lugar de la genérica. Elige «ninguna» para crear un arma genérica nueva.</li>
+<li>La <strong>nación</strong> es el ejército al que pertenece (informativo).</li>
+<li>Hay diez modos: bala, proyectil, lanzar, colocar, herramienta, observar, cuerpo (cuchillo y golpes), carga (explosivos que se colocan y se detonan), llama (lanzallamas) y mortero (tiro en parábola). Con una familia elegida, «el de la familia» usa el suyo; sin familia, se copia un arma del mismo modo.</li>
+</ul></li>
+</ul>
+<h3>En clases</h3>
+<ul>
+<li><strong>Clase nueva</strong>: identificador, nombre, descripción, el arma de cada ranura del 1 al 5 (elegida entre las armas existentes), las otras armas principales permitidas, granadas, vida y velocidad.</li>
+<li><strong>Arma principal permitida</strong>: con una clase elegida, añade un arma a su lista «principales»: las armas que se pueden elegir en la ranura 1 antes de la partida. La validación comprueba que existen.</li>
+<li><strong>Arma para la clase</strong>: con una clase elegida, añade otra arma existente a sus ranuras.</li>
+</ul>
+<h3>En vehículos</h3>
+<ul>
+<li><strong>Vehículo nuevo</strong>: identificador, nombre, familia (base), ejército (nación), categoría (tierra, aire, agua o fijo) y el arma del primer asiento. Con una familia (jeep, tanque, caza, helicoptero...) copia ese genérico con sus asientos y sus armas, y le pone «base» y «modelo»; cada ejército lo pone donde el mapa pone ese genérico. Sin familia, copia un vehículo de la misma categoría. Un helicóptero es de categoría aire con locomoción «helicoptero».</li>
+<li><strong>Asiento</strong>: con un vehículo elegido, añade un asiento con su nombre, su arma y si el arma gira con las flechas (torreta). El primer asiento de la lista es el de quien conduce.</li>
+<li><strong>Arma del asiento</strong>: con un asiento elegido, añade otra arma a ese asiento.</li>
+</ul>
+<h3>En mapas (y en el mapa de una misión)</h3>
+<ul>
+<li><strong>Bandera colocada a mano</strong>: nombre, posición, dueño al empezar y radio de captura. En cuanto pones una bandera a mano, el mapa deja de generar las suyas y usa solo las de la lista (de 1 a 10).</li>
+<li><strong>Vehículo colocado a mano</strong>: tipo, equipo, posición, altura y rumbo. Igual que las banderas: con el primero, el mapa deja de colocar los suyos.</li>
+<li><strong>Posición fija de una base</strong>: dónde está la base del equipo A o B.</li>
+<li><strong>Nombre propio para las banderas</strong> y <strong>para los pueblos</strong>: listas de nombres que el mapa usa en vez de los de serie.</li>
+<li><strong>Ejército del equipo A</strong> (o B): si el equipo aún no dice su nación, la elige entre los ejércitos de serie y de los mods.</li>
+<li><strong>Vehículo propio del equipo A</strong> (o B): cambia, solo para ese equipo, un vehículo genérico del mapa por otro (por ejemplo tanque por panzer_iii).</li>
+<li><strong>Campo del mapa que falta</strong>: vuelve a poner un campo de la ficha con su valor por defecto, también los nuevos: paisaje, guerra, historico, orden_banderas, nombres_banderas, nombre_volcan y helicopteros.</li>
+</ul>
+<p>Las posiciones van en metros: primero la coordenada este-oeste (x) y después la norte-sur (y), desde la esquina del mapa, de 0 al tamaño del mapa. El rumbo va en grados, con 0 hacia el norte.</p>
+<h3>En misiones</h3>
+<p>Hay una plantilla para cada tipo de objetivo, con sus datos. Las banderas se eligen por su número y su nombre en el mapa de la misión. Donde se pide un lugar, vale una bandera, una posición (dos números en metros separados por un espacio, como «550 300», que manda sobre la bandera) o, en llegar y sigilo, una zona del mapa.</p>
+<ul>
+<li><strong>Capturar</strong> una bandera.</li>
+<li><strong>Defender</strong> una bandera durante unos segundos.</li>
+<li><strong>Destruir</strong> un objetivo junto a una bandera: vida, clase (depósito, radar, batería, puente o puesto de mando) y el nombre que se dice.</li>
+<li><strong>Proteger</strong> un objetivo propio durante unos segundos.</li>
+<li><strong>Eliminar</strong>: abatir un número de enemigos.</li>
+<li><strong>Llegar</strong> a una zona, una bandera o una posición, con un radio.</li>
+<li><strong>Sobrevivir</strong>: aguantar unos segundos.</li>
+<li><strong>Destruir vehículos</strong> enemigos.</li>
+<li><strong>Sigilo</strong>: llegar a un lugar sin que te descubran, con un radio.</li>
+<li><strong>Eliminar a un oficial</strong>: en un lugar, con su nombre.</li>
+<li><strong>Rescatar</strong> a un prisionero: lugar, nombre, radio de llegada y, si quieres, la zona de extracción (si no, tu base).</li>
+<li><strong>Recoger</strong> documentos u objetos: lugar y nombre de lo que se recoge.</li>
+<li><strong>Puesto de tirador</strong>: subir a lo más alto de un edificio. El juego elige el edificio más alto cerca del lugar; el nombre es opcional.</li>
+<li><strong>Contener</strong>: desde tu puesto, abatir a un número de enemigos que llegan en oleadas: enemigos por oleada, segundos entre oleadas, segundos que hay que aguantar (0 para no contar el tiempo) y segundos que puedes estar fuera del puesto antes de fallar.</li>
+<li><strong>Cazar francotiradores</strong>: cuántos tiradores enemigos hay escondidos cerca del lugar.</li>
+<li><strong>Campo de la misión que falta</strong>: añade un ajuste con su valor por defecto (ver «Ajustes de una misión»).</li>
+</ul>
+<p>Los objetivos se cumplen en orden: muévelos con Subir y Bajar. Después, usa «Rehacer el briefing de la misión» para que el texto de presentación cuente los objetivos nuevos.</p>
+<h3>Ajustes de una misión</h3>
+<p>Además del equipo, la dificultad, los tickets y los soldados, una misión puede llevar estos campos, que se editan en la estructura (si faltan, se añaden con la plantilla «Campo de la misión que falta»):</p>
+<ul>
+<li><strong>hora</strong>: dia, atardecer o noche.</li>
+<li><strong>clima</strong>: despejado, niebla, lluvia, tormenta o viento.</li>
+<li><strong>sigilo</strong>: sí o no. Es una misión en la que no deben descubrirte.</li>
+<li><strong>guardias</strong>: sí o no. Hay guardias que pueden dar la alarma.</li>
+<li><strong>alarma</strong>: qué pasa si salta: refuerzos (llegan enemigos) o falla (la misión se pierde).</li>
+<li><strong>refuerzos</strong>: cuántos enemigos llegan con la alarma.</li>
+<li><strong>clase_recomendada</strong>: la clase con la que empieza el jugador, elegida entre las clases existentes.</li>
+<li><strong>tiempo_limite</strong>: segundos para cumplir la misión; 0 es sin límite.</li>
+</ul>
+<p>El menú Nuevo, Misión, ofrece todas las plantillas del generador del juego: asalto, defensa, sabotaje, infiltración, cazacarros, desembarco, supervivencia, infiltración silenciosa, rescate, golpe de mano, francotirador, caza de francotiradores, ángel guardián, duelo de tiradores y mixta. Las de sigilo ya traen hora, guardias, alarma y clase recomendada.</p>
+<h3>En campañas</h3>
+<ul>
+<li><strong>Misión copiada de un archivo</strong>: copia en la campaña una misión de serie o tuya, con su mapa y sus objetivos, y le pone el título del capítulo y la narración al empezar y al terminar, en español y en inglés.</li>
+<li><strong>Misión generada</strong>: genera una misión con el generador del juego (mapa, plantilla, equipo, dificultad, nombre y semilla) y le pone el capítulo y la narración.</li>
+<li><strong>Personaje</strong>: identificador, nombre, voz (de las voces del juego) y descripción en español y en inglés.</li>
+<li><strong>Texto en otro idioma</strong>: con un texto por idioma elegido (por ejemplo el nombre de la campaña), le añade otro idioma, como «fr».</li>
+<li>Con una misión de la campaña elegida (o algo dentro de ella), se ofrecen además las plantillas de sus objetivos y de su mapa.</li>
+</ul>
+<h3>En el catálogo de sonidos, las voces y los idiomas</h3>
+<ul>
+<li><strong>Sonido nuevo del catálogo</strong>: clave, categoría, grupo, si suena en bucle, descripción, receta del generador y número de variantes.</li>
+<li><strong>Frase de voz nueva</strong>: clave, texto en español, texto en inglés y grupo (radio, orden, grito o mando).</li>
+<li><strong>Voz nueva</strong>: clave, equipo, género, descripción y las voces del generador.</li>
+<li><strong>Texto traducido</strong>: el texto original en español y su traducción. Conserva los huecos entre llaves, como {n}.</li>
+</ul>
+<h3>En los ejércitos (naciones)</h3>
+<ul>
+<li><strong>Ejército nuevo</strong>: identificador, nombre, nombre del ejército, gentilicio en plural, bando, era (segunda_guerra, vietnam o una nueva que escribas, como «corea»), nombre de la era nueva, descripción y, si quieres, el ejército del que se copian las tablas de armas y vehículos.</li>
+<li><strong>Armas de una familia</strong>: con un ejército elegido, dice qué arma usa en lugar de una genérica. Sin arma, la lista queda vacía: el ejército no la tiene.</li>
+<li><strong>Arma para la familia</strong>: con la lista de una familia elegida (por ejemplo eeuu, armas, subfusil), añade otra arma; la primera es la de serie y las demás se eligen al aparecer.</li>
+<li><strong>Vehículo del ejército</strong>: dice qué vehículo pone donde los mapas ponen uno genérico. «Ninguno» guarda null: el ejército no lo tiene y no se pone.</li>
+</ul>
+<h3>En la inteligencia de los bots</h3>
+<ul>
+<li><strong>Doctrina de un ejército</strong>: elige un ejército que aún no tenga doctrina y le pone agresividad y prudencia (se suman al nivel de dificultad) y su distancia preferida de combate. El resto de campos se añaden con Añadir o se copian de otra doctrina.</li>
+<li><strong>Nivel de dificultad</strong>: copia un nivel (recluta, regular, veterano, elite) con otro nombre para cambiar sus parámetros.</li>
+<li><strong>Dificultad del menú o de una misión</strong>: dice qué nivel usa una dificultad. Una misión puede usar un nivel nuevo poniéndolo en su campo «dificultad».</li>
+</ul>
+<h3>En los perfiles de jugador</h3>
+<ul>
+<li><strong>Perfil de jugador</strong> y <strong>Complemento de perfil</strong>: identificador, nombre, descripción (lo que dice F1 en el juego) y, si quieres, las opciones de otro perfil como punto de partida. Los perfiles reciben el siguiente número de orden.</li>
+<li><strong>Opción para el perfil</strong>: con un perfil o complemento elegido, añade una opción del juego («seccion.clave», como juego.dificultad o audio.hrtf) con su valor de fábrica, para cambiarlo después. La lista solo ofrece opciones que existen y que un perfil puede cambiar (nunca el idioma, el nombre, las teclas ni las estadísticas).</li>
+</ul>
+<h3>En un mod</h3>
+<ul>
+<li><strong>Cambiar un elemento de serie</strong>: copia al mod un arma, clase, vehículo o ejército de serie, entero o solo los campos que escribas separados por comas (por ejemplo «daño, alcance»). Después cambia sus valores.</li>
+</ul>
+
+<h2>Campos nuevos de armas, vehículos y mapas</h2>
+<p>Al elegir cualquiera de estos campos en la estructura, Información y <kbd>Control+H</kbd> dicen para qué sirve.</p>
+<ul>
+<li>Armas: <strong>base</strong> (familia genérica), <strong>nacion</strong>, <strong>perdigones</strong> (escopetas), <strong>emplazada</strong> (ametralladora precisa solo agachado o tumbado), <strong>ruido</strong> (metros a los que se oye el disparo), <strong>napalm</strong> (objeto con radio, duracion y daño), <strong>antipersona</strong>, <strong>direccional</strong>, <strong>activacion</strong> y <strong>sin_explosion</strong> (minas y trampas), <strong>sonido_vacio</strong>, <strong>alcance_min</strong> (morteros) y <strong>cono</strong> (lanzallamas).</li>
+<li>Vehículos: <strong>base</strong>, <strong>modelo</strong>, <strong>nacion</strong>, <strong>sirena</strong> (sonido al picar), <strong>subida</strong> (helicópteros) y la locomoción <strong>helicoptero</strong>.</li>
+<li>Mapas: <strong>paisaje</strong> (nieve, ruinas, selva, volcan, bocage, estepa, montana, tropical o vacío), <strong>guerra</strong>, <strong>historico</strong> (sale en Batallas históricas), <strong>nombres_banderas</strong> con <strong>orden_banderas</strong>, <strong>nombre_volcan</strong>, <strong>helicopteros</strong> y, en cada equipo, <strong>nacion</strong>, <strong>vehiculos</strong> (tipo genérico: vehículo) y <strong>tuneles</strong>.</li>
+</ul>
+
+<h2>Menú Nuevo</h2>
+<p>Crea contenido sin tener que buscar antes el archivo:</p>
+<ul>
+<li><strong>Arma</strong>, <strong>Clase</strong>, <strong>Vehículo</strong> y <strong>Ejército (nación)</strong>: abren el archivo de serie y la plantilla correspondiente. Si ya tienes abierto el archivo de un mod del mismo tipo, crean el elemento en el mod.</li>
+<li><strong>Inteligencia de los bots</strong> y <strong>Perfil de jugador</strong>: abren su archivo (o el del mod abierto) y ofrecen sus plantillas.</li>
+<li><strong>Mapa</strong> (<kbd>Control+Mayúsculas+M</kbd>): pide nombre, bioma y semilla, y crea una ficha con todos los campos del generador. Se guarda en Tus mapas al pulsar Guardar.</li>
+<li><strong>Misión</strong> (<kbd>Control+Mayúsculas+I</kbd>): pide el mapa, la plantilla (asalto, defensa, sabotaje, infiltración, cazacarros, desembarco, supervivencia o mixta), el equipo, la dificultad, el nombre y la semilla. Genera la misión con sus objetivos y su briefing. Se guarda en Tus misiones.</li>
+<li><strong>Sonido del catálogo</strong>, <strong>Frase de voz</strong> y <strong>Texto traducido</strong>: abren su archivo y la plantilla. Para un texto traducido, si hay varios idiomas, pregunta en cuál.</li>
+<li><strong>Idioma</strong>: pide el código (como fr o pt_br) y el nombre del idioma en ese idioma. Crea data\idiomas\código con el catálogo de todos los textos del juego sin traducir y lo abre. Con <kbd>F4</kbd> vas de un texto sin traducir al siguiente. Lo que quede sin traducir sale en español.</li>
+<li><strong>Pack de sonidos</strong>: pide identificador, nombre, autor, versión, descripción y licencia. Crea data\sonidos\packs\identificador con su ficha y abre la lista de sonidos del pack.</li>
+<li><strong>Campaña</strong> (letra ñ): pide identificador, nombre en español y en inglés, equipo y descripción. Crea data\campanas\identificador sin misiones y la abre; después añade misiones y personajes con <kbd>Control+T</kbd>.</li>
+<li><strong>Mod</strong>: pide la ficha del mod (identificador, nombre, autor, versión, descripción, licencia, versión del juego que necesita, si su música se suma o sustituye a la de serie y si está activo al instalarlo) y con qué archivos empieza (armas, clases, vehículos, ejércitos, inteligencia de los bots, catálogo de sonidos y frases de voz). Crea data\mods\identificador con su mod.json, un LEEME.txt y todas sus carpetas, y abre la ficha. Ver «Mods».</li>
+</ul>
+<p>Los mapas, misiones, campañas, packs, mods e idiomas nuevos se crean protegidos en el juego compilado y legibles en el código fuente.</p>
+
+<h2>Campañas</h2>
+<p>Una campaña encadena misiones con historia. Su archivo está en data\campanas y tiene:</p>
+<ul>
+<li><strong>id</strong> (el identificador), <strong>orden</strong> (en qué puesto sale en la lista de campañas) y <strong>equipo</strong> (A o B).</li>
+<li><strong>nombre</strong>, <strong>descripcion</strong>, <strong>prologo</strong> y <strong>epilogo</strong>: textos por idioma, con una clave por idioma («es», «en»...). El español es obligatorio en el nombre; lo que falte en un idioma se dice en español.</li>
+<li><strong>personajes</strong>: la lista de personajes, cada uno con id, nombre, voz y descripción por idioma.</li>
+<li><strong>misiones</strong>: la lista ordenada de misiones. Cada una es una misión completa (con su mapa, sus objetivos y sus ajustes) más <strong>capitulo</strong>, <strong>narracion_inicio</strong> y <strong>narracion_fin</strong> por idioma.</li>
+</ul>
+<p>Las misiones se reordenan con Subir y Bajar (<kbd>Alt+Flecha arriba</kbd> y <kbd>Alt+Flecha abajo</kbd>), se borran con <kbd>Supr</kbd> y todo se deshace con <kbd>Control+Z</kbd>. Con una misión elegida, <strong>Probar misión</strong> (<kbd>Mayúsculas+F5</kbd>) la describe con su capítulo y su narración, <strong>Probar mapa</strong> (<kbd>F5</kbd>) describe su mapa y <strong>Rehacer el briefing</strong> le escribe el briefing. La validación usa la del juego y comprueba además cada misión como si fuera un archivo suelto, los textos por idioma y que no se repitan personajes. Una campaña sin misiones no aparece en el juego.</p>
+
+<h2>Packs de sonidos</h2>
+<p>Un pack sustituye los sonidos de serie que trae; los demás siguen sonando como siempre. Los archivos del pack se llaman como la clave del catálogo (por ejemplo, disparo_fusil.ogg), y las variantes llevan un número (disparo_fusil__2.ogg). Se admiten ogg, wav, flac y mp3.</p>
+<p><strong>Sonidos del pack</strong> (<kbd>F9</kbd>, menú Sonidos) abre una ventana con:</p>
+<ul>
+<li><strong>Mostrar</strong> (<kbd>Alt+M</kbd>): todos los sonidos, los que trae el pack o los que no trae.</li>
+<li><strong>Sonidos</strong> (<kbd>Alt+S</kbd>): la lista. Cada sonido dice su clave, si está en el pack (y cuántas variantes), si sale de serie, si falta o si lo genera el juego, y su descripción.</li>
+<li><strong>Escuchar</strong> (<kbd>Alt+E</kbd>, o <kbd>Intro</kbd> en la lista): reproduce el del pack, o el de serie si el pack no lo trae. <strong>Escuchar el de serie</strong> (<kbd>Alt+R</kbd>) y <strong>Detener</strong> (<kbd>Alt+D</kbd>).</li>
+<li><strong>Añadir o sustituir</strong> (<kbd>Alt+A</kbd>): eliges un archivo de sonido y se copia al pack con el nombre de la clave, quitando lo que hubiera.</li>
+<li><strong>Añadir variante</strong> (<kbd>Alt+V</kbd>): lo copia como una versión más de esa clave.</li>
+<li><strong>Quitar del pack</strong> (<kbd>Alt+Q</kbd>): borra del disco los archivos de esa clave en el pack. Pide confirmación.</li>
+<li><strong>Resumen</strong> (<kbd>Alt+N</kbd>): informe de lo que trae y lo que no trae el pack, y de los archivos que no corresponden a ninguna clave.</li>
+</ul>
+<p>Los sonidos marcados como «sintético» los genera el propio juego y no se cambian con packs.</p>
+
+<h2>Escuchar sonidos</h2>
+<ul>
+<li><strong>Escuchar el sonido elegido</strong> (<kbd>F8</kbd>): con un sonido elegido en el catálogo, reproduce su versión de serie; con una frase elegida en las voces, reproduce su primer clip grabado en español; con un campo que lleva una clave de sonido (por ejemplo «sonido» de un arma o «motor» de un vehículo), reproduce ese sonido.</li>
+<li><strong>Detener el sonido</strong> (<kbd>Mayúsculas+F8</kbd>).</li>
+</ul>
+
+<h2>Guardar</h2>
+<ul>
+<li><strong>Guardar</strong> (<kbd>Control+S</kbd>): conserva la forma del archivo. Lo protegido sigue protegido y lo legible, legible.</li>
+<li><strong>Guardar protegido (.fsd)</strong> (<kbd>Control+Mayúsculas+P</kbd>): guarda el archivo como .fsd y quita el .json.</li>
+<li><strong>Guardar legible (.json)</strong> (<kbd>Control+Mayúsculas+L</kbd>): guarda el archivo como .json y quita el .fsd.</li>
+<li>Antes de escribir, el editor comprueba el archivo (ver «Validación»). Si hay errores, los muestra en un campo que se puede recorrer línea a línea, y puedes cancelar o guardar igualmente.</li>
+<li>La versión anterior se conserva como copia con la extensión <strong>.bak</strong> (por ejemplo, armas.json.bak o armas.fsd.bak). La escritura es atómica: un corte de luz no deja el archivo a medias.</li>
+<li><strong>Exportar una copia</strong> (<kbd>Control+E</kbd>): guarda una copia en otro archivo, sin cambiar el abierto. En el cuadro de guardar, elige en el tipo «JSON legible (*.json)» o «Datos de Frente Sonoro protegidos (*.fsd)».</li>
+<li><strong>Importar</strong> (<kbd>Control+I</kbd>): sustituye el contenido del archivo abierto por el de otro archivo, .json o .fsd. No se escribe nada hasta que guardes, y se puede deshacer.</li>
+<li>Al cerrar el editor o abrir otro archivo con cambios sin guardar, el editor pregunta: Guardar, No guardar o Cancelar.</li>
+</ul>
+<p>Los cuadros de abrir e importar muestran a la vez los .fsd y los .json; en su lista de tipos puedes elegir ver solo una de las dos formas.</p>
+
+<h2>Probar</h2>
+<ul>
+<li><strong>Probar mapa</strong> (<kbd>F5</kbd>): genera el mapa abierto, o el de la misión abierta, y describe lo que contiene: banderas con su número, su nombre, su dueño y su posición; bases; pueblos; edificios por tipo; zonas; pistas de aterrizaje; vehículos por equipo y tipo; agua y alturas.</li>
+<li><strong>Probar misión</strong> (<kbd>Mayúsculas+F5</kbd>): describe la misión abierta: mapa, equipo, dificultad, tickets, soldados, los objetivos tal y como los dirá el juego, el briefing y sus errores. Avisa si el briefing guardado ya no coincide con los objetivos.</li>
+<li><strong>Rehacer el briefing de la misión</strong>: vuelve a escribir el briefing con los objetivos actuales.</li>
+</ul>
+<p>Los resúmenes se abren en un campo de solo lectura que se recorre línea a línea; el botón «Copiar todo» los copia al portapapeles.</p>
+
+<h2>Validación</h2>
+<p><strong>Validar el archivo abierto</strong> (<kbd>F7</kbd>) y <strong>Validar todo</strong> (<kbd>Control+F7</kbd>) comprueban, entre otras cosas:</p>
+<ul>
+<li>Que las armas de cada clase (también las principales) y de cada asiento de vehículo existen, y que una clase no tiene más de 5.</li>
+<li>Que los sonidos de las armas y de los vehículos (sonido, recarga, explosión, vacío, motor, sirena) están en el catálogo de sonidos; en un mod, también en su propio catálogo o en su carpeta de sonidos.</li>
+<li>Los campos nuevos de armas y vehículos: que la familia («base»), el modelo y la nación existen; que napalm lleva radio, duracion y daño; perdigones de 1 en adelante; cono entre 0 y 180 grados; alcance_min menor que el alcance; sí o no en emplazada, antipersona, direccional y sin_explosion; la locomoción, y que un helicóptero es de aire.</li>
+<li>En los ejércitos: que cada familia y cada arma de su tabla de armas existen, que cada tipo y cada vehículo de su tabla de vehículos existen (o son null), que la era es un texto, que los túneles son un número entero y, en uno nuevo, que tiene nombre, ejército, gentilicio y era.</li>
+<li>En la inteligencia de los bots: que cada parámetro de los niveles está en su rango (por ejemplo reaccion_s de 0 a 10, vista de 0 a 3, probabilidades de 0 a 1), que las ráfagas y pausas son [mínimo, máximo], que el nivel personalizado parte de un nivel que existe y cambia parámetros que existen, que la doctrina es de ejércitos que existen y sus sumas son razonables, la justicia, el ajuste dinámico, el pelotón y que cada dificultad del menú usa un nivel que existe.</li>
+<li>En los perfiles de jugador: identificadores sin repetir, nombre, y que cada opción «seccion.clave» existe en las opciones del juego, es de su mismo tipo (sí o no, número, texto o lista) y no es de las que un perfil nunca cambia.</li>
+<li>En la ficha de un mod: que su id es el nombre de su carpeta, el nombre, la versión del juego que necesita y la música (sumar o sustituir). En las partituras: circunstancia, tempo, tónica, modo, compás y pasos.</li>
+<li>Los modos de las armas, las categorías de los vehículos y que los números (daño, alcance, vida...) no son negativos.</li>
+<li>En los mapas: bioma, paisaje, tamaño (de 500 a 4000 metros), número de banderas (de 1 a 10) y de pueblos (de 0 a 6), relieve y vegetación entre 0 y 1, nombre de los equipos, que las banderas y los vehículos colocados a mano están dentro del mapa y son de tipos que existen, y los campos nuevos: guerra, historico, orden_banderas, nombres_banderas (sin vacíos y como mucho 10), helicopteros, y en cada equipo que su nación y sus vehículos existen y los túneles son un número entero.</li>
+<li>En las misiones: lo mismo en su mapa, el tipo de cada objetivo, que las banderas de los objetivos existen en el mapa, que las posiciones están dentro del mapa, que las zonas existen, que los objetivos que lo necesitan tienen un lugar, que segundos, cantidades, oleadas, vida y radio son mayores que cero, y los ajustes: hora, clima, alarma, sigilo, guardias, refuerzos, tiempo límite, que la clase recomendada existe y que la dificultad es de las del menú o un nivel de la inteligencia de los bots (también los que trae su mod).</li>
+<li>En las campañas: la validación del juego, cada misión, los textos por idioma y los personajes repetidos.</li>
+<li>En el catálogo de sonidos: claves repetidas y categorías. En las voces: que cada frase tiene texto en español. En los idiomas: que cada traducción conserva los huecos entre llaves.</li>
+</ul>
+<p>En los mods no se exigen todos los campos, porque un mod solo trae lo que cambia.</p>
+
+<h2>Herramientas</h2>
+<ul>
+<li><strong>Proteger un archivo</strong>: convierte un .json en .fsd.</li>
+<li><strong>Desproteger un archivo</strong>: convierte un .fsd en .json.</li>
+<li><strong>Proteger todos los archivos de data</strong>: protege todos los archivos de contenido que aún son legibles. Pide confirmación. No toca la configuración, las partidas ni los registros.</li>
+<li><strong>Gestionar los mods</strong> (<kbd>Control+Mayúsculas+O</kbd>): la lista de mods instalados. Ver «Mods».</li>
+<li><strong>Actualizar la lista de archivos</strong> (<kbd>Control+R</kbd>, menú Archivo): vuelve a leer las carpetas.</li>
+</ul>
+
+<h2>Ayuda</h2>
+<ul>
+<li><kbd>F1</kbd>: este manual.</li>
+<li><kbd>Control+H</kbd>: dice qué es y para qué sirve el control que tiene el foco. Funciona también en los diálogos y en los formularios de las plantillas.</li>
+</ul>
+
+<h2>Lista de teclas</h2>
+<h3>Archivo</h3>
+<ul>
+<li><kbd>Control+O</kbd>: abrir un archivo .fsd o .json.</li>
+<li><kbd>Control+S</kbd>: guardar.</li>
+<li><kbd>Control+Mayúsculas+P</kbd>: guardar protegido (.fsd).</li>
+<li><kbd>Control+Mayúsculas+L</kbd>: guardar legible (.json).</li>
+<li><kbd>Control+E</kbd>: exportar una copia.</li>
+<li><kbd>Control+I</kbd>: importar.</li>
+<li><kbd>Control+R</kbd>: actualizar la lista de archivos.</li>
+</ul>
+<h3>Editar</h3>
+<ul>
+<li><kbd>Control+Z</kbd> y <kbd>Control+Y</kbd>: deshacer y rehacer.</li>
+<li><kbd>Control+N</kbd>: añadir.</li>
+<li><kbd>Control+T</kbd>: añadir desde plantilla.</li>
+<li><kbd>Control+D</kbd>: duplicar.</li>
+<li><kbd>Supr</kbd> (en la estructura): borrar.</li>
+<li><kbd>Alt+Flecha arriba</kbd> y <kbd>Alt+Flecha abajo</kbd>: subir y bajar.</li>
+<li><kbd>F2</kbd>: renombrar clave.</li>
+<li><kbd>F6</kbd>: ir al editor del valor.</li>
+<li><kbd>Control+F</kbd>, <kbd>F3</kbd>, <kbd>Mayúsculas+F3</kbd>: buscar, siguiente y anterior.</li>
+<li><kbd>F4</kbd>: siguiente texto sin traducir.</li>
+</ul>
+<h3>Nuevo</h3>
+<ul>
+<li><kbd>Control+Mayúsculas+M</kbd>: mapa nuevo.</li>
+<li><kbd>Control+Mayúsculas+I</kbd>: misión nueva.</li>
+<li>El resto, con <kbd>Alt+N</kbd> y la letra de cada elemento: A arma, C clase, V vehículo, E ejército, B inteligencia de los bots, J perfil de jugador, S sonido, F frase, T texto, D idioma, P pack, O mod, Ñ campaña.</li>
+</ul>
+<h3>Herramientas, sonidos y ayuda</h3>
+<ul>
+<li><kbd>F5</kbd>: probar mapa.</li>
+<li><kbd>Mayúsculas+F5</kbd>: probar misión (también la misión elegida de una campaña).</li>
+<li><kbd>F7</kbd>: validar el archivo abierto.</li>
+<li><kbd>Control+F7</kbd>: validar todo.</li>
+<li><kbd>F8</kbd> y <kbd>Mayúsculas+F8</kbd>: escuchar y detener el sonido elegido.</li>
+<li><kbd>F9</kbd>: sonidos del pack.</li>
+<li><kbd>Control+Mayúsculas+O</kbd>: gestionar los mods.</li>
+<li><kbd>F1</kbd>: manual.</li>
+<li><kbd>Control+H</kbd>: ayuda del control enfocado.</li>
+</ul>
+<h3>Ir a cada zona</h3>
+<ul>
+<li><kbd>Alt+L</kbd>: lista de archivos.</li>
+<li><kbd>Alt+T</kbd>: estructura.</li>
+<li><kbd>Alt+V</kbd>: valor.</li>
+<li><kbd>Alt+C</kbd>: aplicar cambio.</li>
+<li><kbd>Alt+I</kbd>: información.</li>
+<li><kbd>Alt+G</kbd>: botón Guardar.</li>
+<li><kbd>Alt+P</kbd>: botón Probar mapa.</li>
+</ul>
+<p>Los menús se abren con <kbd>Alt</kbd> y su letra: A Archivo, E Editar, N Nuevo, H Herramientas, S Sonidos, Y Ayuda.</p>
+
+<h2>Mods</h2>
+<p>Un mod amplía el juego sin tocar nada de serie. Vive en <strong>data\mods\identificador</strong> y tiene:</p>
+<ul>
+<li><strong>mod.json</strong>, la ficha: id (el nombre de la carpeta), nombre, autor, version, descripcion, licencia, activo_por_defecto (sí o no), requiere_version (como 1.3.0) y musica (sumar o sustituir).</li>
+<li><strong>LEEME.txt</strong>: lo que se lee en el menú Mods del juego.</li>
+<li><strong>datos</strong>: armas, clases, vehículos, naciones (ejércitos) e ia (inteligencia de los bots). Solo hace falta escribir lo que cambia: por ejemplo, un objeto «fusil» con solo el campo «daño». Un identificador nuevo añade un elemento completo. En naciones, las tablas de armas y de vehículos de un ejército de serie también se mezclan.</li>
+<li><strong>mapas</strong>, <strong>misiones</strong> y <strong>campanas</strong>: fichas como las de serie. <strong>fuentes</strong>: el guion de las campañas.</li>
+<li><strong>sonidos</strong>: catalogo.json con las claves nuevas y los archivos de sonido. <strong>packs</strong>: packs de sonido completos.</li>
+<li><strong>musica\partituras</strong>: partituras de música en JSON.</li>
+<li><strong>voces</strong>: frases.json y las grabaciones. <strong>idiomas</strong>: traducciones (idiomas\código\textos.json).</li>
+</ul>
+<p>Todos sus archivos JSON salen en la lista de archivos, en la rama Mods, con su ruta dentro del mod (por ejemplo «comandos/datos/naciones.json»), y se editan, validan y guardan como los de serie. La validación de un archivo de un mod tiene en cuenta lo que trae el propio mod: sus armas, vehículos, ejércitos, sonidos y niveles de dificultad.</p>
+<p><strong>Gestionar los mods</strong> (menú Herramientas, <kbd>Control+Mayúsculas+O</kbd>) abre una ventana con:</p>
+<ul>
+<li><strong>Mods</strong> (<kbd>Alt+M</kbd>): la lista de mods instalados. Cada uno dice su nombre, si está activo o desactivado, su versión y su autor. La <kbd>barra espaciadora</kbd> lo activa o lo desactiva e <kbd>Intro</kbd> abre su ficha.</li>
+<li><strong>Detalles del mod elegido</strong> (<kbd>Alt+D</kbd>): su ficha y cuántos archivos tiene en cada carpeta, de solo lectura.</li>
+<li><strong>Activar o desactivar</strong> (<kbd>Alt+A</kbd>): lo guarda en data\config\mods.json, igual que el menú Mods del juego. Se aplica al volver a abrir el juego.</li>
+<li><strong>Abrir la ficha (mod.json)</strong> (<kbd>Alt+F</kbd>) y <strong>Abrir otro archivo del mod</strong> (<kbd>Alt+O</kbd>): cierran la ventana y abren el archivo en el editor.</li>
+<li><strong>Nuevo mod</strong> (<kbd>Alt+N</kbd>) y <strong>Cerrar</strong> (<kbd>Alt+E</kbd> o <kbd>Escape</kbd>).</li>
+</ul>
+<p>En el formulario de mod nuevo, cada campo tiene su letra: I identificador, N nombre, U autor, V versión, D descripción, L licencia, J versión del juego, M música, F activo por defecto, y los archivos: R armas, S clases, H vehículos, E ejércitos, G inteligencia de los bots, O catálogo de sonidos y Z frases de voz. La guía completa para hacer mods está en docs\mods.md.</p>
+</main>
+</body>
+</html>

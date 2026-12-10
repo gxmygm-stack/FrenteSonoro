@@ -1,0 +1,36 @@
+{
+ "_info": "Doctrina de los dos ejércitos (se suma a la genérica y al nivel de dificultad; ver data/datos/ia.json).",
+ "doctrina": {
+  "liga_islas": {
+   "prudencia": 0.1,
+   "flanqueo": 0.25,
+   "moral_base": 0.05,
+   "eje_ametralladora": 0.4,
+   "fuego_y_movimiento": 0.6,
+   "emboscada": 0.6,
+   "infiltracion": 0.4,
+   "ataque_nocturno": 0.6,
+   "golpe_y_retirada_s": 90,
+   "llamar_artilleria": 0.1,
+   "distancia_preferida_m": [
+    20,
+    120
+   ]
+  },
+  "korvan": {
+   "agresividad": 0.05,
+   "umbral_retirada": -0.05,
+   "eje_ametralladora": 0.9,
+   "disciplina_fuego": 0.85,
+   "fuego_y_movimiento": 0.7,
+   "llamar_artilleria": 0.9,
+   "artilleria_retardo_mult": 0.7,
+   "defensa_profundidad": 0.8,
+   "contraataque": 0.5,
+   "distancia_preferida_m": [
+    60,
+    260
+   ]
+  }
+ }
+}

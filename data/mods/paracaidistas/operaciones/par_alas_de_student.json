@@ -1,0 +1,51 @@
+{
+ "id": "par_alas_de_student",
+ "orden": 342,
+ "nombre": "Las alas de Student",
+ "guerra": "segunda_guerra",
+ "descripcion": "Mayo de 1940 y mayo de 1941: los Fallschirmjäger caen sobre el fuerte de Eben-Emael y después sobre Creta. Dos días de la primera gran ofensiva aerotransportada.",
+ "narracion": "10 de mayo de 1940, antes del amanecer. Once planeadores sueltan sus cables sobre Bélgica. Su blanco es el fuerte más moderno de Europa.",
+ "tickets": 140,
+ "batallones": 3,
+ "fases": [
+  {
+   "mapa": "paracaidistas_eben_emael",
+   "nombre": "Eben-Emael: los planeadores sobre el techo",
+   "narracion": "Los planeadores aterrizan sobre el techo del fuerte. Con cargas huecas, los zapadores tienen que dejar mudas las cúpulas antes de que llegue la infantería belga.",
+   "hora": "atardecer",
+   "clima": "despejado"
+  },
+  {
+   "mapa": "paracaidistas_creta",
+   "nombre": "Creta: Maleme y la cota 107",
+   "narracion": "20 de mayo de 1941. Los paracaidistas caen sobre los olivares de Maleme, donde los neozelandeses los esperan. Sin el aeródromo no llegarán refuerzos.",
+   "hora": "dia",
+   "clima": "despejado"
+  }
+ ],
+ "refuerzos": {
+  "A": {
+   "tipo": "bombarderos",
+   "nombre": "Bombarderos en picado Stuka",
+   "sonido": "sirena_stuka",
+   "alfombra": false,
+   "arma": "bombas_picado",
+   "impactos": 8,
+   "duracion_s": 16
+  },
+  "B": {
+   "tipo": "artilleria_pesada",
+   "nombre": "La artillería de los defensores",
+   "sonido": "artilleria_salida",
+   "alfombra": false,
+   "arma": "obus_artilleria",
+   "impactos": 8
+  }
+ },
+ "final_A": "Eben-Emael y Creta han caído, pero las bajas de Creta son tan altas que Alemania no volverá a lanzar una gran operación de paracaidistas.",
+ "final_B": "Los defensores resisten. Los paracaidistas, dispersos y sin refuerzos, no pueden tomar su objetivo.",
+ "bandos": {
+  "A": "Paracaidistas alemanes",
+  "B": "Los defensores"
+ }
+}

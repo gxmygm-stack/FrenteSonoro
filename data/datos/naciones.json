@@ -1,0 +1,929 @@
+{
+ "_info": "Naciones de la Segunda Guerra Mundial. armas: arma genérica -> lista de armas de la nación (la primera es la de serie; las demás se pueden elegir al aparecer); una lista vacía quita esa arma a la nación. vehiculos: vehículo genérico -> el de la nación. copia: parte de otra nación y cambia solo lo que se diga. Cada equipo de un mapa dice su nación con «nacion» y puede cambiar vehículos con «vehiculos».",
+ "eeuu": {
+  "nombre": "Estados Unidos",
+  "ejercito": "Ejército de los Estados Unidos",
+  "gentilicio": "estadounidenses",
+  "bando": "aliados",
+  "descripcion": "Infantería con el fusil semiautomático M1 Garand, carros Sherman, bazucas y una aviación y artillería abundantísimas.",
+  "grito": "clamor_eeuu",
+  "idioma_gritos": "en",
+  "era": "segunda_guerra",
+  "armas": {
+   "fusil": [
+    "m1_garand"
+   ],
+   "carabina": [
+    "m1_carbine"
+   ],
+   "subfusil": [
+    "thompson",
+    "m3_grease_gun"
+   ],
+   "ametralladora": [
+    "bar_m1918"
+   ],
+   "precision": [
+    "springfield_m1903a4"
+   ],
+   "pistola": [
+    "colt_m1911"
+   ],
+   "escopeta": [
+    "winchester_m1897"
+   ],
+   "pistola_silenciada": [
+    "hdm_silenciada"
+   ],
+   "antitanque": [
+    "bazooka"
+   ],
+   "granada": [
+    "mk2"
+   ],
+   "ametralladora_apoyo": [
+    "browning_m1919"
+   ],
+   "mortero": [
+    "mortero_m2"
+   ],
+   "lanzallamas": [
+    "lanzallamas_m2"
+   ],
+   "ametralladora_vehiculo": [
+    "m2_browning_50"
+   ],
+   "lanzagranadas": [],
+   "claymore": [],
+   "trampa": []
+  },
+  "vehiculos": {
+   "jeep": "willys_mb",
+   "blindado": "m3_semioruga",
+   "tanque": "m4_sherman",
+   "tanque_pesado": "m26_pershing",
+   "caza": "p51_mustang",
+   "bombardero": "b25_mitchell",
+   "lancha": "lcvp",
+   "destructor": "fletcher",
+   "antiaereo": "bofors_40",
+   "artilleria": "m2a1_105",
+   "ametralladora_fija": "nido_m1919",
+   "helicoptero": null,
+   "helicoptero_ataque": null,
+   "reactor": null
+  }
+ },
+ "usmc": {
+  "nombre": "Cuerpo de Marines",
+  "ejercito": "Cuerpo de Marines de los Estados Unidos",
+  "gentilicio": "marines",
+  "bando": "aliados",
+  "descripcion": "Las tropas de asalto anfibio del Pacífico: Garand, BAR, lanzallamas, tractores anfibios y cazas Corsair.",
+  "grito": "clamor_eeuu",
+  "idioma_gritos": "en",
+  "era": "segunda_guerra",
+  "armas": {
+   "fusil": [
+    "m1_garand"
+   ],
+   "carabina": [
+    "m1_carbine"
+   ],
+   "subfusil": [
+    "thompson",
+    "m3_grease_gun"
+   ],
+   "ametralladora": [
+    "bar_m1918"
+   ],
+   "precision": [
+    "springfield_m1903a4"
+   ],
+   "pistola": [
+    "colt_m1911"
+   ],
+   "escopeta": [
+    "winchester_m1897"
+   ],
+   "pistola_silenciada": [
+    "hdm_silenciada"
+   ],
+   "antitanque": [
+    "bazooka"
+   ],
+   "granada": [
+    "mk2"
+   ],
+   "ametralladora_apoyo": [
+    "browning_m1919"
+   ],
+   "mortero": [
+    "mortero_m2"
+   ],
+   "lanzallamas": [
+    "lanzallamas_m2"
+   ],
+   "ametralladora_vehiculo": [
+    "m2_browning_50"
+   ],
+   "lanzagranadas": [],
+   "claymore": [],
+   "trampa": []
+  },
+  "vehiculos": {
+   "jeep": "willys_mb",
+   "blindado": "m3_semioruga",
+   "tanque": "m4_sherman",
+   "tanque_pesado": "m26_pershing",
+   "caza": "f4u_corsair",
+   "bombardero": "sbd_dauntless",
+   "lancha": "lvt_amtrac",
+   "destructor": "fletcher",
+   "antiaereo": "bofors_40",
+   "artilleria": "m2a1_105",
+   "ametralladora_fija": "nido_m1919",
+   "helicoptero": null,
+   "helicoptero_ataque": null,
+   "reactor": null
+  }
+ },
+ "reino_unido": {
+  "nombre": "Reino Unido",
+  "ejercito": "Ejército Británico y de la Commonwealth",
+  "gentilicio": "británicos",
+  "bando": "aliados",
+  "descripcion": "Lee-Enfield de diez balas, el fusil ametrallador Bren, el PIAT, carros Cromwell y Churchill y los cazas Spitfire.",
+  "grito": "clamor_uk",
+  "idioma_gritos": "en",
+  "era": "segunda_guerra",
+  "armas": {
+   "fusil": [
+    "lee_enfield_no4"
+   ],
+   "subfusil": [
+    "sten_mk2",
+    "thompson_uk"
+   ],
+   "ametralladora": [
+    "bren"
+   ],
+   "precision": [
+    "lee_enfield_t"
+   ],
+   "pistola": [
+    "webley_mk4"
+   ],
+   "carabina": [
+    "de_lisle"
+   ],
+   "pistola_silenciada": [
+    "welrod"
+   ],
+   "antitanque": [
+    "piat"
+   ],
+   "granada": [
+    "mills_36"
+   ],
+   "ametralladora_apoyo": [
+    "vickers"
+   ],
+   "mortero": [
+    "mortero_2_pulgadas"
+   ],
+   "lanzallamas": [
+    "lanzallamas_wasp"
+   ],
+   "ametralladora_vehiculo": [
+    "vickers_montada",
+    "bren_montada"
+   ],
+   "escopeta": [],
+   "lanzagranadas": [],
+   "claymore": [],
+   "trampa": []
+  },
+  "vehiculos": {
+   "blindado": "universal_carrier",
+   "tanque": "cromwell",
+   "tanque_pesado": "churchill",
+   "caza": "spitfire",
+   "bombardero": "mosquito",
+   "lancha": "lca",
+   "destructor": "destructor_tribal",
+   "antiaereo": "bofors_40_uk",
+   "artilleria": "qf_25_libras",
+   "ametralladora_fija": "nido_vickers",
+   "helicoptero": null,
+   "helicoptero_ataque": null,
+   "reactor": null
+  }
+ },
+ "urss": {
+  "nombre": "Unión Soviética",
+  "ejercito": "Ejército Rojo",
+  "gentilicio": "soviéticos",
+  "bando": "aliados",
+  "descripcion": "Masas de infantería con el subfusil PPSh-41, el T-34, los Katiusha y una artillería enorme.",
+  "grito": "clamor_urss",
+  "idioma_gritos": "ru",
+  "era": "segunda_guerra",
+  "armas": {
+   "fusil": [
+    "mosin_nagant"
+   ],
+   "carabina": [
+    "svt_40"
+   ],
+   "subfusil": [
+    "ppsh_41",
+    "pps_43"
+   ],
+   "ametralladora": [
+    "dp_28"
+   ],
+   "precision": [
+    "mosin_pu"
+   ],
+   "pistola": [
+    "tokarev_tt33"
+   ],
+   "pistola_silenciada": [
+    "nagant_bramit"
+   ],
+   "antitanque": [
+    "ptrd_41"
+   ],
+   "granada": [
+    "f1_limonka"
+   ],
+   "ametralladora_apoyo": [
+    "maxim_1910"
+   ],
+   "mortero": [
+    "mortero_rm38"
+   ],
+   "lanzallamas": [
+    "lanzallamas_rokS3"
+   ],
+   "ametralladora_vehiculo": [
+    "dt_montada"
+   ],
+   "escopeta": [],
+   "lanzagranadas": [],
+   "claymore": [],
+   "trampa": []
+  },
+  "vehiculos": {
+   "jeep": "gaz_67",
+   "blindado": "zis_5",
+   "tanque": "t34_85",
+   "tanque_pesado": "kv1",
+   "lanzacohetes_movil": "katiusha",
+   "caza": "yak_9",
+   "bombardero": "il2",
+   "antiaereo": "antiaereo_61k",
+   "artilleria": "zis3",
+   "ametralladora_fija": "nido_maxim",
+   "helicoptero": null,
+   "helicoptero_ataque": null,
+   "reactor": null
+  }
+ },
+ "alemania": {
+  "nombre": "Alemania",
+  "ejercito": "Wehrmacht",
+  "gentilicio": "alemanes",
+  "bando": "eje",
+  "descripcion": "La ametralladora MG 42, el fusil de asalto StG 44, el Panzerfaust, los carros Panther y Tiger y el Stuka.",
+  "grito": "clamor_alemania",
+  "idioma_gritos": "de",
+  "era": "segunda_guerra",
+  "armas": {
+   "fusil": [
+    "kar98k"
+   ],
+   "carabina": [
+    "gewehr_43"
+   ],
+   "subfusil": [
+    "mp40"
+   ],
+   "ametralladora": [
+    "stg44",
+    "mg42_ligera"
+   ],
+   "precision": [
+    "kar98k_zf"
+   ],
+   "pistola": [
+    "walther_p38",
+    "luger_p08"
+   ],
+   "pistola_silenciada": [
+    "walther_ppk_s"
+   ],
+   "antitanque": [
+    "panzerschreck",
+    "panzerfaust"
+   ],
+   "granada": [
+    "stielhandgranate"
+   ],
+   "ametralladora_apoyo": [
+    "mg42_apoyo"
+   ],
+   "mortero": [
+    "granatwerfer_34"
+   ],
+   "lanzallamas": [
+    "flammenwerfer_41"
+   ],
+   "ametralladora_vehiculo": [
+    "mg34_montada"
+   ],
+   "escopeta": [],
+   "lanzagranadas": [],
+   "claymore": [],
+   "trampa": []
+  },
+  "vehiculos": {
+   "jeep": "kubelwagen",
+   "blindado": "sdkfz_251",
+   "tanque": "panzer_iv",
+   "tanque_pesado": "tiger_i",
+   "caza": "bf109",
+   "bombardero": "ju87_stuka",
+   "lancha": "lancha_alemana",
+   "destructor": "destructor_aleman",
+   "antiaereo": "flak_38",
+   "artilleria": "lefh_18",
+   "ametralladora_fija": "nido_mg42",
+   "helicoptero": null,
+   "helicoptero_ataque": null,
+   "reactor": null
+  }
+ },
+ "japon": {
+  "nombre": "Japón",
+  "ejercito": "Ejército Imperial Japonés",
+  "gentilicio": "japoneses",
+  "bando": "eje",
+  "descripcion": "Fusiles Arisaka, ametralladoras Tipo 92, lanzagranadas de rodilla, búnkeres ocultos en la selva y el caza Zero.",
+  "grito": "clamor_japon",
+  "idioma_gritos": "ja",
+  "era": "segunda_guerra",
+  "armas": {
+   "fusil": [
+    "arisaka_99"
+   ],
+   "carabina": [
+    "arisaka_44"
+   ],
+   "subfusil": [
+    "type_100"
+   ],
+   "ametralladora": [
+    "type_99_lmg"
+   ],
+   "precision": [
+    "arisaka_97"
+   ],
+   "pistola": [
+    "nambu_14"
+   ],
+   "pistola_silenciada": [
+    "nambu_silenciada"
+   ],
+   "antitanque": [
+    "type_97_at"
+   ],
+   "granada": [
+    "type_97_granada"
+   ],
+   "ametralladora_apoyo": [
+    "type_92_hmg"
+   ],
+   "mortero": [
+    "type_89_mortero"
+   ],
+   "lanzallamas": [
+    "type_100_lanzallamas"
+   ],
+   "ametralladora_vehiculo": [
+    "type_97_montada"
+   ],
+   "escopeta": [],
+   "lanzagranadas": [],
+   "claymore": [],
+   "trampa": []
+  },
+  "vehiculos": {
+   "jeep": "kurogane",
+   "blindado": "type1_hoha",
+   "tanque": "type97_chiha",
+   "tanque_pesado": "type97_shinhoto",
+   "caza": "a6m_zero",
+   "bombardero": "d3a_val",
+   "lancha": "daihatsu",
+   "destructor": "kagero",
+   "antiaereo": "type96_25",
+   "artilleria": "type91_105",
+   "ametralladora_fija": "nido_type92",
+   "helicoptero": null,
+   "helicoptero_ataque": null,
+   "reactor": null
+  }
+ },
+ "italia": {
+  "nombre": "Italia",
+  "ejercito": "Regio Esercito",
+  "gentilicio": "italianos",
+  "bando": "eje",
+  "descripcion": "Fusil Carcano, subfusil Beretta, ametralladoras Breda y carros M13/40 en el desierto.",
+  "grito": "clamor_italia",
+  "idioma_gritos": "it",
+  "era": "segunda_guerra",
+  "armas": {
+   "fusil": [
+    "carcano_91_38"
+   ],
+   "subfusil": [
+    "beretta_mab38"
+   ],
+   "ametralladora": [
+    "breda_30"
+   ],
+   "precision": [
+    "carcano_tirador"
+   ],
+   "pistola": [
+    "beretta_m1934"
+   ],
+   "antitanque": [
+    "solothurn_s18"
+   ],
+   "granada": [
+    "srcm_35"
+   ],
+   "ametralladora_apoyo": [
+    "breda_37"
+   ],
+   "mortero": [
+    "brixia_35"
+   ],
+   "ametralladora_vehiculo": [
+    "breda_38_montada"
+   ],
+   "escopeta": [],
+   "lanzallamas": [],
+   "carabina": [],
+   "lanzagranadas": [],
+   "claymore": [],
+   "trampa": []
+  },
+  "vehiculos": {
+   "jeep": "fiat_508",
+   "blindado": "ab41",
+   "tanque": "m13_40",
+   "caza": "macchi_c202",
+   "bombardero": "sm79",
+   "antiaereo": "breda_20_65",
+   "artilleria": "obice_75_18",
+   "ametralladora_fija": "nido_breda",
+   "helicoptero": null,
+   "helicoptero_ataque": null,
+   "reactor": null
+  }
+ },
+ "eeuu_vietnam": {
+  "nombre": "Estados Unidos",
+  "ejercito": "Fuerzas de los Estados Unidos en Vietnam",
+  "gentilicio": "estadounidenses",
+  "bando": "estados_unidos",
+  "descripcion": "Fusil M16, ametralladora M60, lanzagranadas M79, helicópteros Huey y Cobra, carros Patton, Phantom con napalm y patrulleras fluviales.",
+  "era": "vietnam",
+  "armas": {
+   "ametralladora": [
+    "m16a1"
+   ],
+   "subfusil": [
+    "xm177"
+   ],
+   "fusil": [
+    "m14"
+   ],
+   "ametralladora_apoyo": [
+    "m60"
+   ],
+   "precision": [
+    "m21",
+    "m40"
+   ],
+   "pistola": [
+    "m1911a1"
+   ],
+   "escopeta": [
+    "ithaca_37"
+   ],
+   "lanzagranadas": [
+    "m79"
+   ],
+   "antitanque": [
+    "m72_law"
+   ],
+   "granada": [
+    "m26_granada"
+   ],
+   "claymore": [
+    "m18_claymore"
+   ],
+   "mortero": [
+    "mortero_m19"
+   ],
+   "lanzallamas": [
+    "lanzallamas_m2a1"
+   ],
+   "pistola_silenciada": [
+    "m1911_silenciada"
+   ],
+   "ametralladora_puerta": [
+    "m60_puerta"
+   ],
+   "ametralladora_vehiculo": [
+    "m2_50_vietnam"
+   ],
+   "lanzagranadas_torreta": [
+    "m75_torreta"
+   ],
+   "mina": [
+    "m18_claymore"
+   ],
+   "carabina": [
+    "m2_carbine"
+   ]
+  },
+  "vehiculos": {
+   "jeep": "m151",
+   "blindado": "m113",
+   "tanque": "m48_patton",
+   "tanque_pesado": "m551_sheridan",
+   "reactor": "f4_phantom",
+   "bombardero": "a1_skyraider",
+   "helicoptero": "uh1_huey",
+   "helicoptero_ataque": "ah1_cobra",
+   "lancha": "pbr",
+   "destructor": "destructor_vietnam",
+   "antiaereo": "m42_duster",
+   "artilleria": "m101_105",
+   "ametralladora_fija": "nido_m60",
+   "caza": "f4_phantom"
+  },
+  "grito": "clamor_eeuu"
+ },
+ "vietnam_sur": {
+  "nombre": "Vietnam del Sur",
+  "ejercito": "Ejército de la República de Vietnam",
+  "gentilicio": "survietnamitas",
+  "bando": "estados_unidos",
+  "descripcion": "Armamento estadounidense, mucho de la Segunda Guerra Mundial: Garand, carabina M2, BAR; M113, carros M41 y Huey.",
+  "era": "vietnam",
+  "armas": {
+   "ametralladora": [
+    "m16a1_arvn"
+   ],
+   "carabina": [
+    "m2_carbine"
+   ],
+   "fusil": [
+    "garand_arvn"
+   ],
+   "ametralladora_apoyo": [
+    "bar_arvn"
+   ],
+   "subfusil": [
+    "thompson_arvn"
+   ],
+   "pistola": [
+    "m1911_arvn"
+   ],
+   "precision": [
+    "springfield_arvn"
+   ],
+   "lanzagranadas": [
+    "m79_arvn"
+   ],
+   "antitanque": [
+    "m72_arvn"
+   ],
+   "granada": [
+    "m26_arvn"
+   ],
+   "claymore": [
+    "claymore_arvn"
+   ],
+   "ametralladora_puerta": [
+    "m60_arvn_puerta"
+   ],
+   "mina": [
+    "claymore_arvn"
+   ],
+   "escopeta": [],
+   "lanzallamas": [],
+   "pistola_silenciada": []
+  },
+  "vehiculos": {
+   "jeep": "m151_arvn",
+   "blindado": "m113_arvn",
+   "tanque": "m41_walker",
+   "tanque_pesado": "m48_arvn",
+   "bombardero": "a1_arvn",
+   "reactor": "f5_freedom",
+   "helicoptero": "uh1_arvn",
+   "helicoptero_ataque": "helicoptero_ataque_arvn",
+   "barca": "barca_arvn",
+   "artilleria": "m101_arvn",
+   "ametralladora_fija": "nido_m60_arvn",
+   "caza": "f5_freedom",
+   "destructor": null
+  },
+  "grito": "clamor_vietnam_sur"
+ },
+ "vietnam_norte": {
+  "nombre": "Vietnam del Norte",
+  "ejercito": "Ejército Popular de Vietnam",
+  "gentilicio": "norvietnamitas",
+  "bando": "vietnam_norte",
+  "descripcion": "AK-47, RPD y RPG-7, morteros de 82, antiaéreos ZPU-4, carros T-55 y PT-76 y cazas MiG. Ataques nocturnos y asedios.",
+  "tuneles": 2,
+  "era": "vietnam",
+  "armas": {
+   "ametralladora": [
+    "ak47"
+   ],
+   "fusil": [
+    "sks"
+   ],
+   "subfusil": [
+    "k50m"
+   ],
+   "ametralladora_apoyo": [
+    "rpd"
+   ],
+   "precision": [
+    "mosin_pu_vn"
+   ],
+   "pistola": [
+    "tt33_vn"
+   ],
+   "antitanque": [
+    "rpg7",
+    "rpg2"
+   ],
+   "granada": [
+    "granada_mango_china"
+   ],
+   "mortero": [
+    "mortero_82"
+   ],
+   "lanzallamas": [
+    "lpo50"
+   ],
+   "ametralladora_vehiculo": [
+    "dshk"
+   ],
+   "pistola_silenciada": [
+    "makarov_silenciada"
+   ],
+   "mina": [
+    "mina_bambu"
+   ],
+   "carabina": [
+    "mosin_m44"
+   ],
+   "escopeta": [],
+   "lanzagranadas": []
+  },
+  "vehiculos": {
+   "jeep": "gaz69",
+   "blindado": "btr152",
+   "tanque": "t55",
+   "tanque_pesado": "pt76",
+   "reactor": "mig21",
+   "bombardero": "mig17",
+   "lancha": "sampan",
+   "antiaereo": "zpu4",
+   "artilleria": "m46_130",
+   "ametralladora_fija": "nido_dshk",
+   "caza": "mig21",
+   "helicoptero": null,
+   "helicoptero_ataque": null,
+   "destructor": null,
+   "portaaviones": null
+  },
+  "grito": "clamor_vietnam_norte"
+ },
+ "australia_vietnam": {
+  "nombre": "Australia y Nueva Zelanda",
+  "ejercito": "Primera Fuerza Operativa Australiana",
+  "gentilicio": "australianos",
+  "bando": "estados_unidos",
+  "descripcion": "Patrullas lentas y silenciosas por la selva: fusil SLR, ametralladora M60, carros Centurion y la artillería neozelandesa.",
+  "era": "vietnam",
+  "armas": {
+   "fusil": [
+    "l1a1_slr"
+   ],
+   "subfusil": [
+    "owen"
+   ],
+   "ametralladora": [
+    "m16_aus"
+   ],
+   "ametralladora_apoyo": [
+    "m60_aus"
+   ],
+   "precision": [
+    "l42_aus"
+   ],
+   "pistola": [
+    "browning_hp"
+   ],
+   "lanzagranadas": [
+    "m79_aus"
+   ],
+   "antitanque": [
+    "m72_aus"
+   ],
+   "granada": [
+    "m26_aus"
+   ],
+   "claymore": [
+    "claymore_aus"
+   ],
+   "mortero": [
+    "mortero_aus"
+   ],
+   "ametralladora_puerta": [
+    "m60_aus_puerta"
+   ],
+   "escopeta": [],
+   "lanzallamas": [],
+   "pistola_silenciada": [],
+   "carabina": []
+  },
+  "vehiculos": {
+   "jeep": "land_rover",
+   "blindado": "m113_aus",
+   "tanque": "centurion",
+   "helicoptero": "uh1_raaf",
+   "artilleria": "m101_aus",
+   "ametralladora_fija": "nido_aus",
+   "helicoptero_ataque": null,
+   "reactor": null,
+   "destructor": null,
+   "caza": null,
+   "bombardero": null
+  },
+  "grito": "clamor_eeuu"
+ },
+ "francia_indochina": {
+  "nombre": "Unión Francesa",
+  "ejercito": "Cuerpo Expedicionario Francés del Extremo Oriente",
+  "gentilicio": "franceses",
+  "bando": "francia",
+  "descripcion": "Legionarios y paracaidistas de 1954 con el fusil MAS-36, el subfusil MAT-49, carros Chaffee y cazas Bearcat.",
+  "era": "vietnam",
+  "armas": {
+   "fusil": [
+    "mas36"
+   ],
+   "subfusil": [
+    "mat49_fr"
+   ],
+   "ametralladora": [
+    "fm_24_29"
+   ],
+   "carabina": [
+    "mas36_lg"
+   ],
+   "precision": [
+    "mas36_tirador"
+   ],
+   "pistola": [
+    "mac50"
+   ],
+   "antitanque": [
+    "bazooka_fr"
+   ],
+   "granada": [
+    "granada_fr"
+   ],
+   "ametralladora_apoyo": [
+    "browning_fr"
+   ],
+   "mortero": [
+    "mortero_fr"
+   ],
+   "ametralladora_vehiculo": [
+    "browning_50_fr"
+   ],
+   "escopeta": [],
+   "lanzallamas": [],
+   "lanzagranadas": [],
+   "pistola_silenciada": []
+  },
+  "vehiculos": {
+   "jeep": "jeep_fr",
+   "blindado": "m3_fr",
+   "tanque": "m24_chaffee",
+   "caza": "f8f_bearcat",
+   "bombardero": "dakota",
+   "artilleria": "m2a1_fr",
+   "ametralladora_fija": "nido_fr",
+   "antiaereo": "quad50_fr",
+   "helicoptero": null,
+   "helicoptero_ataque": null,
+   "reactor": null,
+   "destructor": null
+  },
+  "grito": "clamor_francia"
+ },
+ "viet_cong": {
+  "nombre": "Viet Cong",
+  "ejercito": "Frente Nacional de Liberación de Vietnam del Sur",
+  "gentilicio": "guerrilleros del Viet Cong",
+  "bando": "vietnam_norte",
+  "descripcion": "Guerrilla: Tipo 56, SKS, RPD, B40, trampas de estacas y minas, túneles para aparecer por sorpresa. Sin carros ni aviones.",
+  "tuneles": 5,
+  "era": "vietnam",
+  "armas": {
+   "ametralladora": [
+    "tipo56"
+   ],
+   "fusil": [
+    "sks_vc"
+   ],
+   "carabina": [
+    "mosin_m44"
+   ],
+   "subfusil": [
+    "mat49"
+   ],
+   "ametralladora_apoyo": [
+    "rpd_vc"
+   ],
+   "precision": [
+    "mosin_pu_vc"
+   ],
+   "pistola": [
+    "tt33_vc"
+   ],
+   "antitanque": [
+    "rpg2_vc"
+   ],
+   "granada": [
+    "granada_vc"
+   ],
+   "trampa": [
+    "punji"
+   ],
+   "claymore": [
+    "mina_bambu"
+   ],
+   "mortero": [
+    "mortero_60_vc"
+   ],
+   "ametralladora_vehiculo": [
+    "dshk_vc"
+   ],
+   "mina": [
+    "punji",
+    "mina_bambu"
+   ],
+   "escopeta": [],
+   "lanzallamas": [],
+   "lanzagranadas": [],
+   "pistola_silenciada": []
+  },
+  "vehiculos": {
+   "lancha": "sampan_vc",
+   "antiaereo": "dshk_aa_vc",
+   "artilleria": "mortero_82_vc",
+   "ametralladora_fija": "nido_vc",
+   "jeep": null,
+   "blindado": null,
+   "tanque": null,
+   "tanque_pesado": null,
+   "caza": null,
+   "bombardero": null,
+   "reactor": null,
+   "helicoptero": null,
+   "helicoptero_ataque": null,
+   "destructor": null,
+   "portaaviones": null
+  },
+  "grito": "clamor_viet_cong"
+ }
+}

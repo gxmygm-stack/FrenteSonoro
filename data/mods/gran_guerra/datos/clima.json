@@ -1,0 +1,14 @@
+{
+ "_info": "Estado del tiempo nuevo del mod (1.4.0). «como»: el estado de serie al que suena; «vista» y «oido» multiplican lo que ven y oyen; «barro» es el barro que deja por minuto y «frena» lo que frena a los vehículos de tierra. Se usa en los mapas del mod («clima» de cada ficha) y en su operación.",
+ "estados": {
+  "aguacero": {
+   "nombre": "aguacero",
+   "como": "lluvia",
+   "vista": 0.7,
+   "oido": 0.7,
+   "barro": 0.9,
+   "frena": 0.1,
+   "aviso": "El aguacero convierte la tierra de nadie en un lodazal: los carros se atascan y la lluvia tapa los pasos."
+  }
+ }
+}

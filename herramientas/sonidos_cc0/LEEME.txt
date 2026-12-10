@@ -1,0 +1,54 @@
+GRABACIONES REALES (CC0) PARA LOS MODS DE FRENTE SONORO
+=======================================================
+Juego: D:\Antigravity\Juego_Battlefield1942 (audiojuego para personas ciegas: el sonido lo es todo).
+Python con numpy y soundfile: D:\Antigravity\Juego_Battlefield1942\.venv\Scripts\python.exe  (abreviado PY)
+Carpeta de trabajo: /c/Users/xebol/AppData/Local/Temp/claude/s/401437595814/scratchpad/cc0m   (abreviada CC)
+Descargas (compartidas): /c/Users/xebol/AppData/Local/Temp/claude/s/401437595814/scratchpad/descargas_cc0  (abreviada DL)
+
+Lista de todas las claves de los mods con su descripción (lo que tiene que sonar):
+  /c/Users/xebol/AppData/Local/Temp/claude/s/401437595814/scratchpad/claves_mods.tsv
+  columnas: mod, clave, BUCLE, categoría, variantes (cuántas tomas distintas), respaldo, OPC, descripción
+Catálogo de cada mod: data/mods/<mod>/sonidos/catalogo.json (la receta sintética describe también el sonido).
+Los sintéticos actuales están en data/mods/<mod>/sonidos/*.ogg (sirven de referencia de duración/carácter).
+
+HERRAMIENTAS (ejecutar desde CC con PY):
+  PY fs.py DL search "consulta;otra consulta" [duracion_max_s] [n] [paginas]
+      Busca en Freesound SOLO con licencia CC0, ordenado por descargas. Imprime: id, duración, descargas, autor, título.
+      "consulta|usuario" limita a un autor.
+  PY fs.py DL get ID [ID ...]
+      Abre la página, COMPRUEBA que la licencia es Creative Commons 0, imprime título, autor, etiquetas y descripción,
+      y descarga la vista previa HQ a DL/<id>/<id>.mp3. Si no es CC0, no descarga.
+  PY an.py DL ID [ID...] [--env] [--fine]
+      Duración, canales, pico, centroide espectral, inicios de golpes (segundo(dB)), y con --env la envolvente.
+  PY build.py <mod> [clave ...] [--plan] [--peaks ID...]
+      Lee recetas/<mod>.py y escribe data/mods/<mod>/packs/real_cc0/<clave>[__N].ogg (mono salvo ambientes,
+      44,1 kHz, volumen normalizado, recorte, fundidos, bucles con fundido cruzado).
+  PY docs.py <mod>      -> escribe data/mods/<mod>/packs/real_cc0/CREDITOS.md (autor, página, licencia, cambios, notas)
+  PY verify.py <mod>    -> formato, duraciones, saltos de bucle, fondo, claves sin cubrir y tomas que faltan.
+
+RECETA recetas/<mod>.py (ver recetas/_comun.py y el ejemplo recetas/archipielago_de_ceniza.py):
+  from _comun import *
+  a("clave", ID, inicio_s, duracion_s_o_None, **opciones)          # un archivo
+  multi("clave", ID, [(ini, dur), (ini, dur)], first=1)             # clave, clave__2...
+  auto("clave", ID, [1, 2, 3], peaks=True, floor=-6, maxlen=0.6)   # elige solos los disparos más aislados
+  NOTE["clave"] = "texto en español"   # obligatorio cuando el sonido no es exactamente el objeto real descrito
+  opciones: loop=segundos_de_fundido (OBLIGATORIO en claves BUCLE, p. ej. loop=1.5), fo=fundido salida, fi=fundido entrada,
+            lufs=volumen objetivo (por defecto -18), peak, trim=False, hp=Hz (quitar graves/viento), stereo=False
+  Variantes: la columna variantes dice cuántas tomas quiere el juego (clave, clave__2, clave__3...). Mejor tomas distintas
+  (otro disparo, otro tramo, otra grabación) que repetir la misma.
+
+NORMAS
+  1. Solo Freesound con licencia CC0 verificada por fs.py get (nunca CC-BY, nunca otras webs).
+  2. Cada sonido debe ser EL QUE TOCA: lee título, etiquetas y descripción. Prefiere grabaciones reales (field recording)
+     del objeto exacto (el arma, el motor, el animal). Si no existe en CC0, el más parecido de verdad (mismo calibre o tipo
+     de arma, motor del mismo tipo: radial, rotativo, V12, turbina, diésel...) y pon una NOTE explicándolo. Nada de música,
+     nada de sonidos de videojuego sintetizados si hay grabación real, nada de voces con palabras en inglés reconocibles en
+     sonidos que no sean voces (los "clamor_*" son gritos de grupo: valen gritos de multitud/carga sin palabras claras).
+  3. Disparos: un disparo por archivo, < 2,5 s, con su cola de eco; las ráfagas de ametralladora: un tramo corto de ráfaga
+     (0,4-1,5 s). Explosiones < 4 s. Bucles (motores, ambientes): motores 4-12 s, ambientes 18-40 s, regulares, sin
+     golpes sueltos que delaten la costura. Usa an.py --env para elegir tramos limpios (sin aplausos, voces o golpes de micro).
+  4. Toca SOLO: recetas/<tus mods>.py, logs/<tus mods>.json y data/mods/<tus mods>/packs/real_cc0/. Nada más del juego.
+     No borres ni cambies los sintéticos de data/mods/<mod>/sonidos/.
+  5. Haz las peticiones a Freesound de una en una (otros agentes las hacen a la vez).
+  6. Al terminar cada mod: build.py, docs.py y verify.py sin problemas graves (un "fondo alto" en campanas, motores o
+     sonidos sostenidos es normal). Todas las claves cubiertas con todas sus tomas.

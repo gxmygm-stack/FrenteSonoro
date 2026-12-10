@@ -1,0 +1,50 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "v_ia_drang",
+ "orden": 130,
+ "nombre": "Valle de Ia Drang",
+ "descripcion": "Noviembre de 1965. La primera gran batalla: la caballería aérea aterriza en la zona X-Ray al pie del monte Chu Pong.",
+ "guerra": "vietnam",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "selva",
+ "tamano": 1300,
+ "semilla": 7624,
+ "relieve": 0.6,
+ "num_banderas": 5,
+ "num_pueblos": 1,
+ "vegetacion": 0.8,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Zona de aterrizaje X-Ray",
+  "El lecho seco del arroyo",
+  "El pelotón perdido",
+  "Zona de aterrizaje Albany",
+  "Ladera del Chu Pong"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Estados Unidos",
+   "nacion": "eeuu_vietnam"
+  },
+  "B": {
+   "nombre": "Vietnam del Norte",
+   "nacion": "vietnam_norte"
+  }
+ },
+ "nombre_volcan": "Monte Chu Pong",
+ "helicopteros": true,
+ "aniversario": "1965-11-14",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Zona de aterrizaje X-Ray",
+   "nombre": "La zona X-Ray",
+   "texto": "Primera gran batalla entre el ejército de Estados Unidos y el norvietnamita, con tropas llegadas en helicóptero."
+  }
+ ]
+}

@@ -1,0 +1,182 @@
+{
+ "circunstancia": "briefing_primera_guerra",
+ "nombre": "briefing_primera_guerra_01",
+ "descripcion": "Antes de salir de la trinchera: caja de marcha lejana, chelos graves y una corneta solitaria en mi menor.",
+ "tempo": 76,
+ "tonica": 40,
+ "modo": "EOLIO",
+ "compas": 4,
+ "pasos": [
+  [
+   "prog",
+   [
+    [
+     [
+      0,
+      "d"
+     ],
+     [
+      5,
+      "d"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      4,
+      "sus4"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      2,
+      "d"
+     ],
+     [
+      3,
+      "m7"
+     ],
+     [
+      4,
+      "M"
+     ],
+     [
+      5,
+      "d"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      6,
+      "d"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      4,
+      "sus4"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ]
+    ]
+   ]
+  ],
+  [
+   "capa_pad",
+   [
+    0,
+    16
+   ],
+   {
+    "lo": 45,
+    "hi": 62,
+    "n": 3,
+    "vel": [
+     0.28,
+     0.4
+    ],
+    "ataque": 1.5,
+    "rel": 1.5
+   }
+  ],
+  [
+   "capa_bajo",
+   [
+    0,
+    16
+   ],
+   {
+    "lo": 28,
+    "vel": 0.32,
+    "ataque": 1.0,
+    "rel": 1.5
+   }
+  ],
+  [
+   "capa_caja",
+   [
+    0,
+    16,
+    "marcha"
+   ],
+   {
+    "vel": 0.3,
+    "redoble_cada": 8,
+    "inst": "caja_lejana"
+   }
+  ],
+  [
+   "capa_melodia",
+   [
+    4,
+    12,
+    "chelos",
+    48,
+    62
+   ],
+   {
+    "vel": 0.38,
+    "estilo": "lento",
+    "silencio": 0.15
+   }
+  ],
+  [
+   "capa_melodia",
+   [
+    9,
+    16,
+    "metales",
+    60,
+    72
+   ],
+   {
+    "vel": 0.3,
+    "estilo": "lento",
+    "silencio": 0.35
+   }
+  ],
+  [
+   "nota",
+   [
+    "timbal",
+    0,
+    0.5,
+    40,
+    0.3
+   ]
+  ],
+  [
+   "nota",
+   [
+    "timbal",
+    32,
+    0.5,
+    40,
+    0.25
+   ]
+  ]
+ ],
+ "ajustes": {
+  "sonoridad": -21,
+  "lp_max": 3500,
+  "reverb": 0.4,
+  "hueco": -2.0
+ }
+}

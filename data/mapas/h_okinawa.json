@@ -1,0 +1,62 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_okinawa",
+ "orden": 127,
+ "nombre": "Okinawa",
+ "descripcion": "Abril a junio de 1945. La línea Shuri bajo la lluvia, el barro y los kamikazes.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "costa",
+ "paisaje": "tropical",
+ "tamano": 1600,
+ "semilla": 6688,
+ "relieve": 0.6,
+ "num_banderas": 6,
+ "num_pueblos": 3,
+ "vegetacion": 0.6,
+ "aviacion": true,
+ "armada": true,
+ "blindados": true,
+ "nombres_banderas": [
+  "Las playas de Hagushi",
+  "Cacto Ridge",
+  "Kakazu Ridge",
+  "Sugar Loaf Hill",
+  "El castillo de Shuri",
+  "Naha"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Cuerpo de Marines",
+   "nacion": "usmc"
+  },
+  "B": {
+   "nombre": "Japón",
+   "nacion": "japon"
+  }
+ },
+ "nombres_pueblos": [
+  "Naha",
+  "Shuri",
+  "Yonabaru"
+ ],
+ "aniversario": "1945-04-01",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Sugar Loaf Hill",
+   "nombre": "La colina de Sugar Loaf",
+   "texto": "Una pequeña colina que cambió de manos muchas veces en una semana."
+  }
+ ],
+ "clima": {
+  "dinamico": true,
+  "estados": {
+   "lluvia": 4,
+   "tormenta": 1,
+   "despejado": 2
+  }
+ }
+}

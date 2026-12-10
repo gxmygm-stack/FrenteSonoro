@@ -1,0 +1,94 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "resistencia_vercors",
+ "orden": 340,
+ "nombre": "La meseta del Vercors",
+ "descripcion": "Julio de 1944. Miles de maquisards han proclamado la «República libre del Vercors» en una fortaleza natural de acantilados y bosques. El 21 de julio, los planeadores alemanes aterrizan en Vassieux mientras las columnas suben por los pasos.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "montana",
+ "tamano": 1500,
+ "semilla": 1944,
+ "relieve": 0.7,
+ "num_banderas": 6,
+ "num_pueblos": 3,
+ "vegetacion": 0.75,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Saint-Nizier-du-Moucherotte",
+  "Villard-de-Lans",
+  "Corrençon-en-Vercors",
+  "La Chapelle-en-Vercors",
+  "Vassieux-en-Vercors",
+  "Bosque de Lente"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Fuerzas de ocupación",
+   "nacion": "res_ocupacion"
+  },
+  "B": {
+   "nombre": "Maquis del Vercors",
+   "nacion": "res_francia"
+  }
+ },
+ "nombres_pueblos": [
+  "Villard-de-Lans",
+  "La Chapelle-en-Vercors",
+  "Vassieux-en-Vercors"
+ ],
+ "aniversario": "1944-07-21",
+ "tipos_obra": [
+  "abatida_res",
+  "sacos",
+  "alambrada",
+  "nido"
+ ],
+ "clima": {
+  "dinamico": true,
+  "estados": {
+   "despejado": 3,
+   "niebla_vercors": 2,
+   "tormenta": 1
+  }
+ },
+ "zonas": [
+  {
+   "nombre": "Saint-Nizier-du-Moucherotte",
+   "descripcion": "La puerta norte de la meseta, sobre Grenoble. Aquí atacaron los alemanes por primera vez en junio."
+  },
+  {
+   "nombre": "Villard-de-Lans",
+   "descripcion": "El pueblo grande de la meseta, con sus hoteles de veraneo llenos de maquisards."
+  },
+  {
+   "nombre": "Vassieux-en-Vercors",
+   "descripcion": "Un pueblo en una llanura abierta, donde el maquis preparaba una pista para los aviones aliados."
+  },
+  {
+   "nombre": "Bosque de Lente",
+   "descripcion": "Un bosque inmenso de hayas y abetos, el último refugio cuando cae la meseta."
+  },
+  {
+   "nombre": "El paso de Valchevrière",
+   "x": 560,
+   "y": 618,
+   "radio": 40,
+   "ambiente": "bosque",
+   "descripcion": "Un camino de bosque al borde del barranco, donde el teniente Chabal y su sección cerraron el paso a los alemanes el 23 de julio de 1944 hasta caer."
+  }
+ ],
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Vassieux-en-Vercors",
+   "nombre": "Los restos de un planeador",
+   "texto": "Aquí aterrizaron los planeadores alemanes DFS 230 el 21 de julio de 1944, sobre la pista que el maquis preparaba para los aviones aliados."
+  }
+ ]
+}

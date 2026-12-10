@@ -1,0 +1,5 @@
+Pack «Grabaciones de archivo» (archivo_1940), del mod «Sonido de época».
+
+Las mismas grabaciones reales que el pack «Grabaciones reales (CC0)», pasadas por un filtro de noticiario de los años
+cuarenta: banda estrecha, un poco de saturación, siseo y crujido muy ligeros. Se elige en Opciones, Sonido y música, Pack de
+sonidos. Lo que no trae este pack suena con los sonidos de serie. Créditos y licencia en CREDITOS.md.

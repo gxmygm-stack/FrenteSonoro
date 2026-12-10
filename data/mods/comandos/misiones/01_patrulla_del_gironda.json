@@ -1,0 +1,92 @@
+{
+ "formato": 1,
+ "id": "comandos_01_patrulla_del_gironda",
+ "nombre": "La patrulla del Gironda",
+ "plantilla": "sigilo",
+ "mapa": "comandos_burdeos",
+ "ficha_mapa": {
+  "formato": 1,
+  "generador": 1,
+  "id": "comandos_burdeos",
+  "orden": 304,
+  "nombre": "Burdeos",
+  "descripcion": "Diciembre de 1942. Cien kilómetros remando de noche por el Gironda: las canoas de los Royal Marines contra los mercantes del puerto de Burdeos. Operación Frankton.",
+  "guerra": "segunda_guerra",
+  "historico": true,
+  "bioma": "puerto",
+  "paisaje": "",
+  "tamano": 1500,
+  "semilla": 194212,
+  "relieve": 0.15,
+  "num_banderas": 6,
+  "num_pueblos": 2,
+  "vegetacion": 0.35,
+  "aviacion": false,
+  "armada": true,
+  "blindados": false,
+  "nombres_banderas": [
+   "Le Verdon",
+   "La isla de Cazeau",
+   "Los juncales de Bassens",
+   "Los muelles de Bassens",
+   "Los mercantes del Garona",
+   "Los muelles de Burdeos"
+  ],
+  "orden_banderas": true,
+  "equipos": {
+   "A": {
+    "nombre": "Royal Marines",
+    "nacion": "comandos_britanicos"
+   },
+   "B": {
+    "nombre": "Guarnición alemana",
+    "nacion": "guarnicion_alemana"
+   }
+  },
+  "nombres_pueblos": [
+   "Burdeos",
+   "Bassens"
+  ]
+ },
+ "equipo_jugador": "A",
+ "dificultad": "normal",
+ "bots": {
+  "A": 3,
+  "B": 9
+ },
+ "tickets": {
+  "A": 150,
+  "B": 150
+ },
+ "tiempo_limite": 0,
+ "objetivos": [
+  {
+   "tipo": "sigilo",
+   "bandera": 3,
+   "radio": 30
+  },
+  {
+   "tipo": "eliminar_oficial",
+   "bandera": 5,
+   "nombre_objetivo": "el oficial de las patrullas fluviales"
+  },
+  {
+   "tipo": "recoger",
+   "bandera": 5,
+   "nombre_objetivo": "el cuadrante de las patrullas"
+  },
+  {
+   "tipo": "llegar",
+   "zona": "Base de Royal Marines",
+   "radio": 40
+  }
+ ],
+ "semilla": 5101,
+ "sigilo": true,
+ "guardias": true,
+ "alarma": "refuerzos",
+ "refuerzos": 4,
+ "hora": "noche",
+ "clase_recomendada": "comando",
+ "briefing": "Burdeos, diciembre de 1942. Mientras las canoas remontan el estuario, un oficial de la guarnición lleva encima el cuadrante de las patrullas fluviales. Entra de noche y sin ser visto hasta los muelles de Bassens, elimina al oficial con el cuchillo, llévate sus papeles y vuelve a tu base. Si salta la alarma, llegarán refuerzos."
+}

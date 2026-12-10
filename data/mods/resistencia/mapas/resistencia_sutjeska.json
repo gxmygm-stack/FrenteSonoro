@@ -1,0 +1,94 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "resistencia_sutjeska",
+ "orden": 342,
+ "nombre": "El Sutjeska",
+ "descripcion": "Junio de 1943. Rodeados por fuerzas alemanas en las montañas entre Bosnia y Montenegro, los partisanos buscan una salida por el cañón del Sutjeska y las alturas de Balinovac, cargando con sus heridos.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "montana",
+ "tamano": 1400,
+ "semilla": 1943,
+ "relieve": 0.8,
+ "num_banderas": 6,
+ "num_pueblos": 2,
+ "vegetacion": 0.8,
+ "aviacion": true,
+ "armada": false,
+ "blindados": false,
+ "nombres_banderas": [
+  "Meseta de Vučevo",
+  "Tjentište",
+  "Vado del Sutjeska",
+  "Montes Zelengora",
+  "Balinovac",
+  "Miljevina"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Partisanos yugoslavos",
+   "nacion": "res_partisanos"
+  },
+  "B": {
+   "nombre": "Fuerzas de ocupación",
+   "nacion": "res_ocupacion"
+  }
+ },
+ "nombres_pueblos": [
+  "Tjentište",
+  "Miljevina"
+ ],
+ "aniversario": "1943-06-09",
+ "tipos_obra": [
+  "abatida_res",
+  "sacos",
+  "alambrada",
+  "nido"
+ ],
+ "clima": {
+  "dinamico": true,
+  "estados": {
+   "despejado": 3,
+   "tormenta": 2,
+   "niebla": 1,
+   "lluvia": 1
+  }
+ },
+ "zonas": [
+  {
+   "nombre": "Meseta de Vučevo",
+   "descripcion": "Una meseta alta y pelada sobre el cañón, que los partisanos tomaron para abrirse paso hacia el Sutjeska."
+  },
+  {
+   "nombre": "Tjentište",
+   "descripcion": "Un caserío en el fondo del valle, junto al río, donde se juntan los caminos."
+  },
+  {
+   "nombre": "Vado del Sutjeska",
+   "descripcion": "El río corre frío y rápido entre piedras. Se cruza con el agua por la cintura, bajo el fuego."
+  },
+  {
+   "nombre": "Balinovac",
+   "descripcion": "Las alturas por donde la Primera División Proletaria rompió el cerco alemán."
+  },
+  {
+   "nombre": "El cañón del Sutjeska",
+   "x": 365,
+   "y": 583,
+   "radio": 50,
+   "ambiente": "montana",
+   "descripcion": "Paredes de roca a los dos lados del río. El eco multiplica cada disparo y no deja saber de dónde viene."
+  }
+ ],
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Vado del Sutjeska",
+   "nombre": "El vado de los heridos",
+   "texto": "Por estos vados cruzaron los partisanos con sus heridos en camillas, bajo el fuego, a principios de junio de 1943. Muchos no llegaron a la otra orilla."
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "formato": 1,
+ "id": "03_cabeza_de_playa",
+ "nombre": "Cabeza de playa",
+ "plantilla": "desembarco",
+ "mapa": "cabo_tormenta",
+ "ficha_mapa": {
+  "formato": 1,
+  "generador": 1,
+  "id": "cabo_tormenta",
+  "orden": 3,
+  "nombre": "Cabo Tormenta",
+  "descripcion": "Desembarco en una costa fortificada. Los Aliados llegan desde el portaaviones en lanchas y aviones; el Eje defiende la playa, el faro y los búnkeres.",
+  "bioma": "costa",
+  "tamano": 1200,
+  "semilla": 644,
+  "relieve": 0.6,
+  "num_banderas": 5,
+  "num_pueblos": 1,
+  "vegetacion": 0.45,
+  "aviacion": true,
+  "armada": true,
+  "blindados": true,
+  "equipos": {
+   "A": {
+    "nombre": "Aliados"
+   },
+   "B": {
+    "nombre": "Eje"
+   }
+  }
+ },
+ "equipo_jugador": "A",
+ "dificultad": "normal",
+ "bots": {
+  "A": 10,
+  "B": 12
+ },
+ "tickets": {
+  "A": 150,
+  "B": 150
+ },
+ "tiempo_limite": 0,
+ "objetivos": [
+  {
+   "tipo": "llegar",
+   "zona": "La playa",
+   "radio": 50
+  },
+  {
+   "tipo": "capturar",
+   "bandera": 1
+  },
+  {
+   "tipo": "destruir",
+   "bandera": 0,
+   "vida": 700,
+   "clase_objetivo": "bateria",
+   "nombre_objetivo": "La batería costera"
+  },
+  {
+   "tipo": "capturar",
+   "bandera": 2
+  }
+ ],
+ "semilla": 303,
+ "briefing": "Cabeza de playa. Mapa: Cabo Tormenta. Combates con los Aliados. Tus objetivos, en orden: 1. Llega a La playa. 2. Captura la bandera de El Muelle. 3. Destruye La batería costera. 4. Captura la bandera de Las Dunas. Dificultad normal. Tu equipo tiene 150 tickets."
+}

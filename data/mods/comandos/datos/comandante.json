@@ -1,0 +1,111 @@
+{
+ "_info": "Comandante de las operaciones especiales (1.4.0). Solo «por_nacion»: los ejércitos del mod son de la era segunda_guerra y un cambio «por_era» cambiaría también las batallas de serie. Una incursión no tiene baterías de campaña: el único fuego pesado es el de los barcos de la escolta.",
+ "por_nacion": {
+  "comandos_britanicos": {
+   "artilleria": {
+    "nombre": "Fuego naval de la escolta",
+    "descripcion": "Un barco de la escolta dispara sus cañones de 4 pulgadas sobre el punto: unos 8 proyectiles en 12 segundos. Es todo el fuego pesado de una incursión.",
+    "coste": 120,
+    "recarga": 240,
+    "retraso": 10,
+    "duracion": 12,
+    "proyectiles": 8,
+    "dispersion": 30,
+    "arma": "canon_naval",
+    "sonido": "canon_naval"
+   },
+   "humo": {
+    "nombre": "Granadas de humo número 77",
+    "descripcion": "Granadas de fósforo blanco que levantan una cortina de humo durante 35 segundos para cruzar al descubierto. No tapan el sonido.",
+    "duracion": 35,
+    "radio": 18
+   },
+   "reconocimiento": {
+    "nombre": "Fotografía aérea de la RAF",
+    "descripcion": "Un Spitfire de reconocimiento fotográfico pasa alto sobre la zona: marca a los enemigos de ese momento para todo tu bando. La información envejece.",
+    "coste": 50,
+    "recarga": 200,
+    "retraso": 12,
+    "radio": 130,
+    "marcar_s": 6,
+    "sonido": "avion_pasada"
+   },
+   "suministros": {
+    "nombre": "Munición de reserva de las lanchas",
+    "descripcion": "Lo poco que cabía en las lanchas: munición para 60 segundos a quien esté cerca. En una incursión no hay más.",
+    "coste": 60,
+    "recarga": 150,
+    "retraso": 15,
+    "duracion": 60,
+    "suministro": 100,
+    "sonido": "motor_barca"
+   },
+   "refuerzos": {
+    "nombre": "La reserva flotante",
+    "descripcion": "La sección que esperaba en las lanchas desembarca: tu bando gana tickets (hasta 15).",
+    "tickets": 15,
+    "sonido": "clamor_uk"
+   }
+  },
+  "resistencia_noruega": {
+   "artilleria": {
+    "nombre": "Cargas de plástico",
+    "como": "artilleria",
+    "descripcion": "Los saboteadores colocan cargas de Nobel 808 con lápices detonadores y se retiran: tres explosiones precisas.",
+    "coste": 110,
+    "recarga": 240,
+    "retraso": 20,
+    "duracion": 6,
+    "proyectiles": 3,
+    "dispersion": 8,
+    "radio": 8,
+    "daño": 170,
+    "daño_vehiculo": 260,
+    "arma": "carga_808"
+   },
+   "humo": null,
+   "reconocimiento": {
+    "nombre": "Informe del grupo Swallow",
+    "descripcion": "El grupo de avanzada, escondido todo el invierno en la meseta, informa por radio de las patrullas: marca a los enemigos de la zona en ese momento.",
+    "coste": 50,
+    "recarga": 160,
+    "retraso": 14,
+    "radio": 130,
+    "marcar_s": 6,
+    "sonido": "radio_estatica"
+   },
+   "suministros": {
+    "nombre": "Depósito en la nieve",
+    "descripcion": "Un depósito de munición enterrado en la nieve tras el lanzamiento: repone munición durante 60 segundos.",
+    "retraso": 15,
+    "duracion": 60,
+    "suministro": 100,
+    "sonido": "esquis_deslizar"
+   },
+   "refuerzos": {
+    "nombre": "Esquiadores de Milorg",
+    "descripcion": "Llegan esquiando hombres de Milorg de los valles: tu bando gana tickets (hasta 15).",
+    "tickets": 15,
+    "sonido": "esquis_deslizar"
+   }
+  },
+  "guarnicion_alemana": {
+   "artilleria": {
+    "nombre": "Batería costera",
+    "descripcion": "Los cañones de la batería costera disparan sobre el punto: unos 10 obuses en 14 segundos.",
+    "arma": "canon_naval"
+   },
+   "suministros": {
+    "nombre": "Camión de munición",
+    "descripcion": "Un camión del cuartel trae cajas de munición al punto: repone munición durante 90 segundos.",
+    "retraso": 12,
+    "sonido": "motor_camion"
+   },
+   "refuerzos": {
+    "nombre": "Tropas de alarma",
+    "descripcion": "Suena la alarma y llegan las tropas de los cuarteles cercanos: tu bando gana tickets (hasta 20).",
+    "sonido": "sirena_antiaerea"
+   }
+  }
+ }
+}

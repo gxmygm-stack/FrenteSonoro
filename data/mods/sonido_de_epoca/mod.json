@@ -1,0 +1,11 @@
+{
+ "id": "sonido_de_epoca",
+ "nombre": "Sonido de época",
+ "autor": "Frente Sonoro (mod de ejemplo)",
+ "version": "1.1",
+ "descripcion": "Un mod de audio: el pack «Grabaciones de archivo» con todo el sonido real filtrado como un noticiario de los años cuarenta, cinco piezas de música nueva, frases de parte de guerra y de radio de época, once sonidos de radio, teletipo y gramófono y dos misiones de ejemplo.",
+ "licencia": "Pack: obra derivada de grabaciones CC0, publicada como CC0. Música, sonidos generados, textos y misiones: CC BY 4.0.",
+ "activo_por_defecto": true,
+ "requiere_version": "1.4.0",
+ "musica": "sumar"
+}

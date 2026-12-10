@@ -1,0 +1,89 @@
+{
+ "formato": 1,
+ "id": "paracaidistas_eben_emael_amanecer",
+ "nombre": "Eben-Emael: los planeadores del amanecer",
+ "plantilla": "sabotaje",
+ "mapa": "paracaidistas_eben_emael",
+ "ficha_mapa": {
+  "formato": 1,
+  "generador": 1,
+  "id": "paracaidistas_eben_emael",
+  "orden": 302,
+  "nombre": "Eben-Emael",
+  "descripcion": "10 de mayo de 1940, antes del amanecer. Once planeadores DFS 230 se posan sobre el techo del fuerte belga más moderno de Europa, con cargas huecas para sus cúpulas y casamatas.",
+  "guerra": "segunda_guerra",
+  "historico": true,
+  "bioma": "campo",
+  "paisaje": "",
+  "tamano": 800,
+  "semilla": 10540,
+  "relieve": 0.45,
+  "num_banderas": 7,
+  "num_pueblos": 2,
+  "vegetacion": 0.25,
+  "aviacion": true,
+  "armada": false,
+  "blindados": false,
+  "nombres_banderas": [
+   "Canal Alberto",
+   "Mi-Nord",
+   "Maastricht 1",
+   "Maastricht 2",
+   "Cúpula 24",
+   "Visé 1",
+   "Bloque de entrada"
+  ],
+  "orden_banderas": true,
+  "equipos": {
+   "A": {
+    "nombre": "Paracaidistas alemanes",
+    "nacion": "paracaidistas_alemanes",
+    "vehiculos": {
+     "caza": "dfs230"
+    }
+   },
+   "B": {
+    "nombre": "Bélgica",
+    "nacion": "belgica_1940"
+   }
+  },
+  "nombres_pueblos": [
+   "Eben-Emael",
+   "Kanne"
+  ]
+ },
+ "equipo_jugador": "A",
+ "dificultad": "normal",
+ "bots": {
+  "A": 9,
+  "B": 10
+ },
+ "tickets": {
+  "A": 150,
+  "B": 150
+ },
+ "tiempo_limite": 0,
+ "objetivos": [
+  {
+   "tipo": "llegar",
+   "bandera": 4,
+   "radio": 25
+  },
+  {
+   "tipo": "destruir",
+   "bandera": 6,
+   "vida": 500,
+   "clase_objetivo": "deposito",
+   "nombre_objetivo": "La casamata Maastricht 2"
+  },
+  {
+   "tipo": "llegar",
+   "zona": "Base de Paracaidistas alemanes",
+   "radio": 40
+  }
+ ],
+ "semilla": 1940,
+ "briefing": "10 de mayo de 1940, cuatro y veinticinco de la mañana. Tu planeador DFS 230 se ha posado sobre el techo del fuerte de Eben-Emael. Llega hasta el centro del fuerte, vuela con una carga hueca la casamata que apunta a los puentes del canal Alberto y vuelve a tu planeador. Eben-Emael: los planeadores del amanecer. Mapa: Eben-Emael. Combates con los Paracaidistas alemanes. Tus objetivos, en orden: 1. Llega a Cúpula 24. 2. Destruye La casamata Maastricht 2. 3. Llega a Base de Paracaidistas alemanes. Dificultad normal. Tu equipo tiene 150 tickets. Es de noche: se ve muy poco, para ti y para ellos.",
+ "hora": "noche",
+ "clima": "niebla"
+}

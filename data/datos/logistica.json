@@ -1,0 +1,94 @@
+{
+ "_info": "Logística, fortificaciones, destrucción y equipo táctico (Frente Sonoro 1.4.0). Lo lee juego/simulacion/logistica.py y destruccion.py. Inspirado en Squad (camión logístico de unos 1000 de suministro y búnker que se desactiva con enemigos cerca), Hell Let Loose (camiones y guarniciones), Arma Reforger (la logística da experiencia) y Battlefield V (fortificaciones en puntos fijos).",
+ "camion": {
+  "tipo": "camion_suministro",
+  "por_equipo": 1,
+  "carga": 800,
+  "radio_descarga": 25,
+  "descarga_por_segundo": 100,
+  "radio_carga_base": 60,
+  "puntos_por_100": 2
+ },
+ "puestos": {
+  "maximo": 2000,
+  "aparicion_minimo": 100,
+  "aparicion_coste": 10,
+  "radio_enemigo": 15,
+  "segundos_sabotaje": 10
+ },
+ "reserva_base": {
+  "inicial": 300,
+  "por_segundo": 1.0,
+  "maximo": 1000,
+  "radio_puesto": 220
+ },
+ "obras": {
+  "radio_trabajo": 4.0,
+  "clases": [
+   "ingeniero"
+  ],
+  "tipos": {
+   "sacos": {
+    "nombre": "Sacos terreros",
+    "coste": 50,
+    "segundos": 6,
+    "radio": 1.3,
+    "alto": 1.1,
+    "sonido": "pala_cavar"
+   },
+   "alambrada": {
+    "nombre": "Alambrada",
+    "coste": 40,
+    "segundos": 5,
+    "radio": 1.6,
+    "alto": 1.0,
+    "sonido": "martillo_estacas"
+   },
+   "nido": {
+    "nombre": "Nido de ametralladora",
+    "coste": 150,
+    "segundos": 12,
+    "vehiculo": "ametralladora_fija",
+    "sonido": "martillo_estacas"
+   },
+   "bunker": {
+    "nombre": "Búnker",
+    "coste": 250,
+    "segundos": 18,
+    "radio": 2.4,
+    "alto": 2.2,
+    "sonido": "pala_cavar"
+   }
+  },
+  "bots_radio": 60
+ },
+ "destruccion": {
+  "armas_minimas": 4.0,
+  "multiplicador_cohete": 1.5,
+  "vida_obra": 200,
+  "daño_por_arma": {
+   "explosion_artilleria": 300,
+   "explosion_bomba": 500,
+   "explosion_carga": 400
+  }
+ },
+ "equipo": {
+  "bengala": {
+   "por_vida": 2,
+   "distancia": 80,
+   "radio": 40,
+   "vuelo_s": 2.0,
+   "revela_s": 8,
+   "delata_s": 6,
+   "ruido_lanzador": 150
+  },
+  "detector": {
+   "clases": [
+    "ingeniero"
+   ],
+   "alcance": 20,
+   "intervalo_s": 0.4,
+   "ruido": 25
+  }
+ }
+}

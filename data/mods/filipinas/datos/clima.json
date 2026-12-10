@@ -1,0 +1,14 @@
+{
+ "_info": "Estado del tiempo nuevo del mod Filipinas (1.4.0): el monzón. «como» es el estado de serie al que suena; «vista» y «oido» multiplican lo que se ve y se oye; «barro» y «frena», el barro y lo que frena a los vehículos.",
+ "estados": {
+  "monzon": {
+   "nombre": "monzón",
+   "como": "tormenta",
+   "vista": 0.5,
+   "oido": 0.55,
+   "barro": 1.0,
+   "frena": 0.15,
+   "aviso": "Llega el monzón: cortinas de agua que no dejan ver ni oír, los caminos se vuelven ríos de barro y los vehículos se atascan."
+  }
+ }
+}

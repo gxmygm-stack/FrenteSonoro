@@ -1,0 +1,1286 @@
+{
+ "formato": 1,
+ "id": "vn_eeuu",
+ "orden": 30,
+ "guerra": "vietnam",
+ "nacion": "eeuu_vietnam",
+ "nombre": {
+  "es": "Cielos de cobre",
+  "en": "Copper Skies"
+ },
+ "descripcion": {
+  "es": "De 1965 a 1969, una sección de la caballería aérea estadounidense y, más tarde, un cabo de los marines viven la guerra de Vietnam desde dentro: Ia Drang, los túneles de Cu Chi, Long Tan, Dak To, el Tet, Hue, Khe Sanh, el delta del Mekong y la colina 937. Un sargento veterano, un recluta, un sanitario, un radio y la tripulación de un Huey que siempre vuelve a por ellos.",
+  "en": "From 1965 to 1969, a platoon of American air cavalry, and later a Marine corporal, live the Vietnam War from the inside: Ia Drang, the Cu Chi tunnels, Long Tan, Dak To, Tet, Hue, Khe Sanh, the Mekong Delta and Hill 937. A veteran sergeant, a recruit, a medic, a radio operator and the crew of a Huey that always comes back for them."
+ },
+ "personajes": [
+  {
+   "id": "delgado",
+   "nombre": "Sargento primero Ray Delgado",
+   "descripcion": {
+    "es": "Jefe de sección. Tejano de San Antonio, veterano de Corea que no habla de Corea. Paciente, seco, obsesionado con los pies secos de sus hombres. Hará tres periodos de servicio en Vietnam.",
+    "en": "Platoon sergeant. A Texan from San Antonio, a Korea veteran who never talks about Korea. Patient, dry, obsessed with keeping his men's feet dry. He will serve three tours in Vietnam."
+   }
+  },
+  {
+   "id": "ruiz",
+   "nombre": "Danny Ruiz",
+   "descripcion": {
+    "es": "Protagonista. Recluta de diecinueve años del este de Los Ángeles, hijo de un marine de Guadalcanal. Llega a Ia Drang con la caballería aérea y vuelve en 1968 como cabo de los marines.",
+    "en": "Protagonist. A nineteen-year-old draftee from East Los Angeles, son of a Guadalcanal Marine. He reaches Ia Drang with the air cavalry and comes back in 1968 as a Marine corporal."
+   }
+  },
+  {
+   "id": "okafor",
+   "nombre": "Especialista Samuel «Doc» Okafor",
+   "descripcion": {
+    "es": "Sanitario de la sección. Hijo de un pastor de Chicago, ordenado y tranquilo. Atiende a todos los heridos por igual, sean del bando que sean.",
+    "en": "The platoon medic. A Chicago preacher's son, tidy and calm. He treats every wounded man the same, whichever side he is on."
+   }
+  },
+  {
+   "id": "tull",
+   "nombre": "Soldado Walt Tull",
+   "descripcion": {
+    "es": "El radio. Un chico de Ohio que no se calla nunca, salvo cuando habla por el aparato: entonces su voz es la más serena de la guerra.",
+    "en": "The radio operator. An Ohio kid who never stops talking, except on the handset: then his voice is the calmest in the war."
+   }
+  },
+  {
+   "id": "beaumont",
+   "nombre": "Suboficial Hollis «Predicador» Beaumont",
+   "descripcion": {
+    "es": "Piloto del Huey de la sección. De Luisiana. Reza antes de cada vuelo y nunca explica por qué. Primero vuela asaltos; al final, un helicóptero sanitario sin armas.",
+    "en": "Pilot of the platoon's Huey. From Louisiana. He prays before every flight and never says why. First he flies assaults; in the end, an unarmed medevac helicopter."
+   }
+  },
+  {
+   "id": "byrne",
+   "nombre": "Cabo Lachlan «Lachie» Byrne",
+   "descripcion": {
+    "es": "Soldado australiano de Queensland, flaco y pecoso. Conoce a la sección en los túneles de Cu Chi y sobrevive a la plantación de Long Tan.",
+    "en": "An Australian soldier from Queensland, skinny and freckled. He meets the platoon in the Cu Chi tunnels and survives the rubber plantation at Long Tan."
+   }
+  }
+ ],
+ "prologo": {
+  "es": "Escucha. Es septiembre de 1965 y llueve sobre An Khe, en la altiplanicie central de Vietnam. La lluvia tamborilea en las lonas de las tiendas y, al otro lado del barro, cientos de helicópteros duermen en un claro enorme que los soldados llaman el Campo de Golf. De vez en cuando una turbina tose, gira un poco y se calla.\nDanny Ruiz tiene diecinueve años y hace tres semanas que vio el mar por última vez. Escribe a su madre con una linterna sujeta entre los dientes. «Aquí todo huele a gasolina y a tierra mojada. No te preocupes. El sargento dice que el que escucha vuelve a casa.»\nEl sargento es Ray Delgado, de San Antonio, que ya estuvo en Corea y no habla de ello. Pasa entre los catres revisando botas y cantimploras. «Calcetines secos, Ruiz. En este país la guerra empieza por los pies.»\nEn la tienda de al lado, el sanitario Samuel Okafor ordena vendas y ampollas como quien ordena una biblioteca. El radio, Walt Tull, un chico de Ohio que nunca se calla, prueba el aparato y canta en voz baja lo que suena en la emisora de las Fuerzas Armadas.\nFuera, bajo la lluvia, el suboficial Hollis Beaumont da una vuelta alrededor de su Huey y le pasa la mano por el morro, como a un caballo. Lo llaman Predicador porque reza antes de cada vuelo y nunca dice por qué.\nNadie en la tienda sabe todavía dónde está el valle de Ia Drang. Dentro de dos meses no podrán olvidarlo. Así empiezan los cielos de cobre.",
+  "en": "Listen. It is September 1965 and it is raining on An Khe, in the Central Highlands of Vietnam. The rain drums on the tent canvas and, across the mud, hundreds of helicopters sleep in a huge clearing the soldiers call the Golf Course. Now and then a turbine coughs, spins a little and falls silent.\nDanny Ruiz is nineteen, and three weeks ago he saw the sea for the last time. He writes to his mother with a flashlight clamped between his teeth. “Everything here smells of gasoline and wet earth. Don't worry. The sergeant says the man who listens is the man who goes home.”\nThe sergeant is Ray Delgado, from San Antonio, who has already been to Korea and won't talk about it. He walks between the cots checking boots and canteens. “Dry socks, Ruiz. In this country the war starts with your feet.”\nIn the next tent, the medic Samuel Okafor arranges bandages and ampoules the way someone arranges a library. The radio operator, Walt Tull, an Ohio kid who never stops talking, tests his set and sings softly along with the Armed Forces station.\nOutside, in the rain, Warrant Officer Hollis Beaumont walks around his Huey and runs his hand along its nose, like a horse. They call him Preacher because he prays before every flight and never says why.\nNobody in the tent knows yet where the Ia Drang Valley is. In two months they will never be able to forget it. This is how the copper skies begin."
+ },
+ "epilogo": {
+  "es": "Escucha. Es la primavera de 1970 y en un patio del este de Los Ángeles suena una banda de mariachis que no termina de afinar. Hay farolillos de papel, mesas largas y olor a tortillas recién hechas. Danny Ruiz se casa.\nRay Delgado ha venido desde San Antonio con un traje que le queda estrecho de hombros. Esta vez ha colgado el uniforme de verdad. Samuel Okafor estudia medicina en Chicago y dice que los profesores le parecen lentos. Walt Tull trabaja de locutor en una emisora de Ohio; en cuanto alguien le pone un micrófono delante, no hay quien lo pare. Hollis Beaumont llega tarde, como siempre que no vuela, y bendice la mesa antes de comer. Por fin explica por qué reza: por los que no pudo sacar.\nDe Australia llega un telegrama de Lachie Byrne. «Un brindis por los que faltan. Y otro por los que nos dieron agua sin preguntar quiénes éramos.»\nBrindan. Luego, durante un rato, nadie dice nada. Piensan en Ia Drang y en Albany, en los túneles, en Hue y en la colina. Piensan en los nombres. Y piensan, aunque no lo digan, en los otros: los soldados del Norte y los guerrilleros que también escribían cartas a casa, las familias de las aldeas, una ciudad imperial en ruinas.\nEn Vietnam la guerra durará todavía cinco años.\nUn helicóptero pasa sobre el barrio. Todos levantan la vista a la vez, sin querer, y luego se miran y se ríen un poco avergonzados. La banda vuelve a tocar. Danny saca a bailar a su madre. Los cielos de cobre quedan lejos. No del todo.",
+  "en": "Listen. It is the spring of 1970, and in a backyard in East Los Angeles a mariachi band is still trying to tune up. There are paper lanterns, long tables and the smell of fresh tortillas. Danny Ruiz is getting married.\nRay Delgado has come from San Antonio in a suit that is tight across the shoulders. This time he really has hung up the uniform. Samuel Okafor is studying medicine in Chicago and says his professors seem slow. Walt Tull works as an announcer at a radio station in Ohio; put a microphone in front of him and nobody can stop him. Hollis Beaumont arrives late, as he always does when he isn't flying, and says grace before the meal. At last he explains why he prays: for the ones he couldn't bring out.\nA telegram arrives from Australia, from Lachie Byrne. “A toast to the ones who are missing. And another to the ones who gave us water without asking who we were.”\nThey drink. Then, for a while, nobody says anything. They think of Ia Drang and Albany, of the tunnels, of Hue and the hill. They think of the names. And they think, though they don't say it, of the others: the Northern soldiers and the guerrillas who also wrote letters home, the families in the villages, an imperial city in ruins.\nIn Vietnam the war will go on for five more years.\nA helicopter passes over the neighbourhood. Everyone looks up at once, without meaning to, then they glance at each other and laugh, a little embarrassed. The band starts again. Danny asks his mother to dance. The copper skies are far away now. Not completely."
+ },
+ "misiones": [
+  {
+   "formato": 1,
+   "id": "vn_eeuu_1",
+   "nombre": {
+    "es": "Zona de aterrizaje X-Ray",
+    "en": "Landing Zone X-Ray"
+   },
+   "plantilla": "helitransporte",
+   "mapa": "v_ia_drang",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "v_ia_drang",
+    "orden": 130,
+    "nombre": "Valle de Ia Drang",
+    "descripcion": "Noviembre de 1965. La primera gran batalla: la caballería aérea aterriza en la zona X-Ray al pie del monte Chu Pong.",
+    "guerra": "vietnam",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "selva",
+    "tamano": 1300,
+    "semilla": 7624,
+    "relieve": 0.6,
+    "num_banderas": 5,
+    "num_pueblos": 1,
+    "vegetacion": 0.8,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Zona de aterrizaje X-Ray",
+     "El lecho seco del arroyo",
+     "El pelotón perdido",
+     "Zona de aterrizaje Albany",
+     "Ladera del Chu Pong"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu_vietnam"
+     },
+     "B": {
+      "nombre": "Vietnam del Norte",
+      "nacion": "vietnam_norte"
+     }
+    },
+    "nombre_volcan": "Monte Chu Pong",
+    "helicopteros": true
+   },
+   "equipo_jugador": "A",
+   "dificultad": "facil",
+   "bots": {
+    "A": 9,
+    "B": 7
+   },
+   "tickets": {
+    "A": 210,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "llegar",
+     "bandera": 2,
+     "radio": 70
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 2
+    },
+    {
+     "tipo": "defender",
+     "bandera": 2,
+     "segundos": 120
+    }
+   ],
+   "semilla": 41001,
+   "briefing": {
+    "es": "Catorce de noviembre de 1965, valle de Ia Drang. La 1.ª División de Caballería aterriza en helicóptero al pie del macizo de Chu Pong, sin saber que allí se concentran regimientos del Ejército Popular de Vietnam. Baja del helicóptero, toma la zona marcada y aguántala hasta que lleguen las siguientes oleadas de Huey.",
+    "en": "The fourteenth of November 1965, the Ia Drang Valley. The 1st Cavalry Division lands by helicopter at the foot of the Chu Pong massif, unaware that regiments of the People's Army of Vietnam are gathered there. Get off the helicopter, take the marked zone and hold it until the next waves of Hueys arrive."
+   },
+   "hora": "dia",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 1",
+    "en": "Chapter 1"
+   },
+   "narracion_inicio": {
+    "es": "Catorce de noviembre de 1965, a media mañana. El rotor del Huey golpea el aire como un corazón enorme y las puertas abiertas dejan entrar un viento caliente que huele a hierba seca. Abajo, la artillería ha martilleado el claro durante veinte minutos; ahora pasan los helicópteros artillados soltando cohetes, con un silbido que acaba en trueno.\nBeaumont habla por el intercomunicador con su voz tranquila de predicador. «Un minuto. La hierba os llegará al pecho. Cuando toquemos, fuera, y no miréis atrás.»\nTull le grita algo a Danny, pero el motor se lo come. Okafor se ajusta la bolsa de curas y se santigua. Delgado se inclina hacia la puerta y señala la montaña que asoma al oeste, oscura y cubierta de selva. «Chu Pong. Si hay alguien esperando, está ahí.»\nEl Huey se encabrita, flota sobre la hierba y los patines rozan el suelo. Hay termiteros del tamaño de una furgoneta, árboles sueltos y un silencio extraño entre helicóptero y helicóptero. El Séptimo de Caballería salta al valle de Ia Drang. Lo que nadie sabe todavía es que detrás de esa montaña esperan dos regimientos.",
+    "en": "The fourteenth of November 1965, mid-morning. The Huey's rotor beats the air like an enormous heart, and the open doors let in a hot wind that smells of dry grass. Below, the artillery has hammered the clearing for twenty minutes; now the gunships sweep past firing rockets, a whistle that ends in thunder.\nBeaumont speaks over the intercom in his calm preacher's voice. “One minute. The grass will be up to your chests. When we touch down, get out and don't look back.”\nTull yells something at Danny, but the engine swallows it. Okafor settles his aid bag and crosses himself. Delgado leans towards the door and points at the mountain rising to the west, dark and covered in jungle. “Chu Pong. If anyone's waiting, they're up there.”\nThe Huey flares, hovers over the grass and its skids brush the ground. There are termite mounds the size of a van, scattered trees and a strange silence between one helicopter and the next. The Seventh Cavalry jumps into the Ia Drang Valley. What nobody knows yet is that behind that mountain, two regiments are waiting."
+   },
+   "narracion_fin": {
+    "es": "Cae la noche sobre la zona de aterrizaje X-Ray. Las bengalas suben y bajan colgadas de sus paracaídas, y la hierba se tiñe de un blanco tembloroso. Se oyen palas cavando, cantimploras que pasan de mano en mano, el susurro de la radio. Tull repite una y otra vez las coordenadas para la artillería. Okafor no ha parado en todo el día. Danny se da cuenta de que lleva horas sin pensar en su casa. Delgado se sienta a su lado. «Lo has hecho bien. Ahora duerme por turnos. Mañana vendrán otra vez.»",
+    "en": "Night falls over Landing Zone X-Ray. Flares rise and sink under their little parachutes, and the grass turns a trembling white. Shovels dig, canteens pass from hand to hand, the radio whispers. Tull repeats the artillery coordinates over and over. Okafor hasn't stopped all day. Danny realises he hasn't thought about home for hours. Delgado sits down beside him. “You did good. Now sleep in shifts. They'll come again tomorrow.”"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "vn_eeuu_2",
+   "nombre": {
+    "es": "Albany",
+    "en": "Albany"
+   },
+   "plantilla": "evacuacion",
+   "mapa": "v_ia_drang",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "v_ia_drang",
+    "orden": 130,
+    "nombre": "Valle de Ia Drang",
+    "descripcion": "Noviembre de 1965. La primera gran batalla: la caballería aérea aterriza en la zona X-Ray al pie del monte Chu Pong.",
+    "guerra": "vietnam",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "selva",
+    "tamano": 1300,
+    "semilla": 7624,
+    "relieve": 0.6,
+    "num_banderas": 5,
+    "num_pueblos": 1,
+    "vegetacion": 0.8,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Zona de aterrizaje X-Ray",
+     "El lecho seco del arroyo",
+     "El pelotón perdido",
+     "Zona de aterrizaje Albany",
+     "Ladera del Chu Pong"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu_vietnam"
+     },
+     "B": {
+      "nombre": "Vietnam del Norte",
+      "nacion": "vietnam_norte"
+     }
+    },
+    "nombre_volcan": "Monte Chu Pong",
+    "helicopteros": true
+   },
+   "equipo_jugador": "A",
+   "dificultad": "facil",
+   "bots": {
+    "A": 10,
+    "B": 8
+   },
+   "tickets": {
+    "A": 210,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "defender",
+     "bandera": 0,
+     "segundos": 180
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 8
+    }
+   ],
+   "semilla": 41002,
+   "briefing": {
+    "es": "Diecisiete de noviembre de 1965. El 2.º Batallón del 7.º de Caballería marchaba hacia la zona de aterrizaje Albany cuando fue atacado a quemarropa en la hierba alta. Defiende el claro, mantén a raya al enemigo y aguanta hasta que los helicópteros saquen a los heridos.",
+    "en": "The seventeenth of November 1965. The 2nd Battalion, 7th Cavalry was marching to Landing Zone Albany when it was ambushed at point-blank range in the tall grass. Defend the clearing, keep the enemy at bay and hold on until the helicopters can lift out the wounded."
+   },
+   "hora": "atardecer",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 2",
+    "en": "Chapter 2"
+   },
+   "narracion_inicio": {
+    "es": "Diecisiete de noviembre. Tras los días de X-Ray, el batallón no se marcha en helicóptero: camina. La columna avanza en fila por la hierba alta hacia otro claro, Albany, a pocos kilómetros. Hace un calor pesado. Solo se oyen las botas, la respiración y el chasquido de alguna rama.\nTull lleva la radio a la espalda y cuenta los pasos en voz baja para no dormirse. Danny tiene la boca seca. Delgado, delante, levanta la mano y la columna se detiene. «Escuchad. Los pájaros se han callado.»\nDurante un segundo no pasa nada. Luego la hierba entera parece estallar. Disparos desde todas partes, muy cerca, tan cerca que ya no hay delante ni detrás. Alguien grita que agachen la cabeza. Okafor ya corre hacia el primer herido.\nDelgado agarra a Danny por la mochila y lo arrastra hasta un termitero. «Formad un círculo aquí. Tull, quiero esa radio funcionando. Esta tarde nadie se queda en la hierba.»\nEn la radio, lejana y serena, suena la voz de Beaumont. «Predicador va hacia vosotros. Mantened el claro abierto y os sacaremos a todos.»",
+    "en": "The seventeenth of November. After the days at X-Ray, the battalion doesn't leave by helicopter: it walks. The column moves in single file through the tall grass towards another clearing, Albany, a few kilometres away. The heat is heavy. All you can hear is boots, breathing and the snap of a twig.\nTull carries the radio on his back and counts his steps under his breath to stay awake. Danny's mouth is dry. Up front, Delgado raises his hand and the column stops. “Listen. The birds have gone quiet.”\nFor a second nothing happens. Then the whole field of grass seems to explode. Fire from every side, very close, so close there is no front and no rear any more. Someone shouts to keep your heads down. Okafor is already running to the first wounded man.\nDelgado grabs Danny by his pack and drags him behind a termite mound. “Form a circle here. Tull, I want that radio working. Nobody gets left in the grass this afternoon.”\nOn the radio, distant and steady, comes Beaumont's voice. “Preacher's on his way to you. Keep that clearing open and we'll get every one of you out.”"
+   },
+   "narracion_fin": {
+    "es": "Ya es de noche cuando el último Huey se eleva sobre Albany con los heridos dentro. Las aspas levantan polvo y hojas, y la luz roja de la cabina se aleja hacia el este hasta desaparecer. Okafor se sienta en el suelo con las manos temblando. Tull apaga la radio y se queda mirando el aparato. Nadie habla. Delgado pasa lista despacio, nombre por nombre, y cuando alguien no contesta, espera un momento antes de seguir. Lo que ocurrió en Ia Drang tardará años en entenderse.",
+    "en": "It is already night when the last Huey lifts off from Albany with the wounded aboard. The blades kick up dust and leaves, and the red cockpit light fades away to the east until it is gone. Okafor sits on the ground with shaking hands. Tull switches off the radio and just stares at it. Nobody speaks. Delgado calls the roll slowly, name by name, and when someone doesn't answer he waits a moment before going on. What happened in the Ia Drang will take years to understand."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "vn_eeuu_3",
+   "nombre": {
+    "es": "Eco negro",
+    "en": "Black Echo"
+   },
+   "plantilla": "tuneles",
+   "mapa": "v_cu_chi",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "v_cu_chi",
+    "orden": 135,
+    "nombre": "Túneles de Cu Chi",
+    "descripcion": "1966. Operación Crimp: soldados buscan la red de túneles bajo los arrozales y la selva al noroeste de Saigón.",
+    "guerra": "vietnam",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "selva",
+    "tamano": 1200,
+    "semilla": 5654,
+    "relieve": 0.2,
+    "num_banderas": 5,
+    "num_pueblos": 3,
+    "vegetacion": 0.9,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "El arrozal",
+     "La aldea de Ben Suc",
+     "El bosque de Ho Bo",
+     "La red de túneles",
+     "El cuartel subterráneo"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu_vietnam"
+     },
+     "B": {
+      "nombre": "Viet Cong",
+      "nacion": "viet_cong",
+      "tuneles": 8
+     }
+    },
+    "nombres_pueblos": [
+     "Ben Suc",
+     "Cu Chi",
+     "Phu Hoa"
+    ],
+    "helicopteros": true
+   },
+   "equipo_jugador": "A",
+   "dificultad": "facil",
+   "bots": {
+    "A": 9,
+    "B": 7
+   },
+   "tickets": {
+    "A": 210,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "destruir",
+     "bandera": 1,
+     "vida": 350,
+     "clase_objetivo": "deposito",
+     "nombre_objetivo": "La entrada principal del túnel"
+    },
+    {
+     "tipo": "destruir",
+     "bandera": 2,
+     "vida": 350,
+     "clase_objetivo": "deposito",
+     "nombre_objetivo": "El depósito subterráneo"
+    },
+    {
+     "tipo": "sobrevivir",
+     "segundos": 60
+    }
+   ],
+   "semilla": 41003,
+   "clase_recomendada": "ingeniero",
+   "briefing": {
+    "es": "Enero de 1966, distrito de Cu Chi, durante la Operación Crimp. Bajo los bosques y las aldeas, el Frente Nacional de Liberación ha excavado una red de túneles de más de cien kilómetros. Encuentra la entrada principal y el depósito subterráneo, vuélalos con cargas y sal a la superficie con vida.",
+    "en": "January 1966, Cu Chi district, during Operation Crimp. Beneath the woods and villages the National Liberation Front has dug a tunnel network more than a hundred kilometres long. Find the main entrance and the underground depot, blow them with charges and get back to the surface alive."
+   },
+   "hora": "dia",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 3",
+    "en": "Chapter 3"
+   },
+   "narracion_inicio": {
+    "es": "Enero de 1966, al noroeste de Saigón. La estación seca ha endurecido la tierra y cada paso suena hueco, como si se caminara sobre un tambor. Lo es. Debajo de estos bosques y estos arrozales hay kilómetros de túneles.\nAl Ejército le ha dado por repartir a los veteranos entre unidades, para que no se marchen todos a casa a la vez, y a la sección de Delgado le ha tocado la 173.ª Brigada Aerotransportada. Con ellos trabaja un batallón australiano. Uno de sus cabos, Lachie Byrne, flaco y pecoso, se arrodilla junto a una trampilla escondida bajo las hojas y la golpea con los nudillos.\n«Aquí abajo hay una ciudad entera, sargento. Cocinas, hospitales, dormitorios. Y alguien que conoce cada esquina mejor que nosotros.»\nDanny se asoma al agujero. Huele a tierra húmeda y a humo frío. El hueco es tan estrecho que hay que entrar con los brazos por delante.\nDelgado le pasa una linterna, una pistola y un ovillo de cordel. «Despacio. Escucha antes de moverte. Si oyes agua, para. Si oyes voces, vuelve.»\nOkafor deja la bolsa junto a la boca del túnel. «Aquí te espero. No me hagas bajar a buscarte.»",
+    "en": "January 1966, northwest of Saigon. The dry season has baked the earth hard, and every step sounds hollow, as if you were walking on a drum. You are. Under these woods and rice paddies run kilometres of tunnels.\nThe Army has taken to shuffling veterans between units so they don't all go home at once, and Delgado's platoon has ended up with the 173rd Airborne Brigade. An Australian battalion is working alongside them. One of its corporals, Lachie Byrne, skinny and freckled, kneels by a trapdoor hidden under the leaves and raps on it with his knuckles.\n“There's a whole city down there, Sergeant. Kitchens, hospitals, dormitories. And someone who knows every corner better than we do.”\nDanny peers into the hole. It smells of damp earth and cold smoke. The opening is so narrow you have to go in arms first.\nDelgado hands him a flashlight, a pistol and a ball of string. “Slowly. Listen before you move. If you hear water, stop. If you hear voices, come back.”\nOkafor sets his bag down by the tunnel mouth. “I'll be right here. Don't make me come down after you.”"
+   },
+   "narracion_fin": {
+    "es": "Las cargas retumban bajo tierra como un trueno sordo y por varios agujeros del bosque sale un humo pálido. Danny vuelve a la luz cubierto de polvo rojo, con el cordel enrollado en la muñeca. Le tiemblan las piernas. Lachie le pasa la cantimplora. «Bienvenido arriba, compañero. Ahora sabes cómo viven ellos: meses enteros ahí abajo.» Danny bebe y no contesta. Al borde del arrozal, una anciana los mira pasar sin decir nada. Delgado se toca el casco a modo de saludo.",
+    "en": "The charges boom underground like muffled thunder, and pale smoke drifts out of holes all over the wood. Danny comes back into the light covered in red dust, the string wound around his wrist. His legs are shaking. Lachie passes him a canteen. “Welcome back up, mate. Now you know how they live: months on end down there.” Danny drinks and says nothing. At the edge of the paddy an old woman watches them go by without a word. Delgado touches his helmet to her."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "vn_eeuu_4",
+   "nombre": {
+    "es": "La plantación",
+    "en": "The Plantation"
+   },
+   "plantilla": "supervivencia",
+   "mapa": "v_long_tan",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "v_long_tan",
+    "orden": 136,
+    "nombre": "Long Tan",
+    "descripcion": "18 de agosto de 1966. Una compañía australiana y neozelandesa rodeada en una plantación de caucho bajo un monzón.",
+    "guerra": "vietnam",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "selva",
+    "tamano": 1000,
+    "semilla": 7754,
+    "relieve": 0.2,
+    "num_banderas": 5,
+    "num_pueblos": 1,
+    "vegetacion": 0.9,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "La base de Nui Dat",
+     "La linde de la plantación",
+     "Las tres chozas",
+     "El claro",
+     "La plantación de caucho de Long Tan"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Viet Cong",
+      "nacion": "viet_cong"
+     },
+     "B": {
+      "nombre": "Australia y Nueva Zelanda",
+      "nacion": "australia_vietnam"
+     }
+    },
+    "nombres_pueblos": [
+     "Long Tan"
+    ],
+    "helicopteros": true
+   },
+   "equipo_jugador": "B",
+   "dificultad": "normal",
+   "bots": {
+    "B": 12,
+    "A": 14
+   },
+   "tickets": {
+    "B": 150,
+    "A": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "sobrevivir",
+     "segundos": 240
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 20
+    }
+   ],
+   "semilla": 41004,
+   "briefing": {
+    "es": "Dieciocho de agosto de 1966. Una compañía australiana de ciento ocho hombres se ha topado en la plantación de Long Tan con un regimiento del Frente Nacional de Liberación, bajo un aguacero monzónico. Aguanta las oleadas enemigas junto a tus compañeros, sin romper el círculo, hasta que lleguen los blindados de socorro.",
+    "en": "The eighteenth of August 1966. An Australian company of one hundred and eight men has run into a National Liberation Front regiment in the Long Tan rubber plantation, in a monsoon downpour. Hold off the enemy waves with your mates, keep the circle closed, and survive until the relief carriers arrive."
+   },
+   "hora": "atardecer",
+   "clima": "tormenta",
+   "capitulo": {
+    "es": "Capítulo 4",
+    "en": "Chapter 4"
+   },
+   "narracion_inicio": {
+    "es": "Esta vez la historia la cuenta Lachie Byrne. Dieciocho de agosto de 1966, plantación de caucho de Long Tan, provincia de Phuoc Tuy. Son casi las cuatro de la tarde. La Compañía D del Sexto Batallón australiano, ciento ocho hombres, avanza entre filas perfectas de árboles. De la base de Nui Dat llega, muy lejos, la música de un concierto para la tropa.\nEntonces empieza a llover. No es una lluvia: es una pared de agua que golpea las hojas, el casco y la espalda, y que borra todos los demás sonidos. El suelo se vuelve barro en un minuto.\nPor la radio llega un grito entrecortado. Una de las secciones ha chocado con algo enorme. Primero son decenas de enemigos; luego cientos; luego ya nadie cuenta.\nLachie se tira detrás de un árbol de caucho y siente la corteza saltar a su lado. El sargento grita entre la lluvia. «¡Todos juntos! ¡Cerrad el círculo y que la artillería nos rodee!»\nLachie piensa un segundo en los americanos de Cu Chi, en Danny y su linterna. Luego deja de pensar. La munición escasea y la noche se acerca.",
+    "en": "This time the story belongs to Lachie Byrne. The eighteenth of August 1966, the Long Tan rubber plantation, Phuoc Tuy province. It is nearly four in the afternoon. D Company of the Sixth Australian Battalion, one hundred and eight men, moves between perfect rows of trees. From the base at Nui Dat, far away, comes the music of a concert for the troops.\nThen the rain starts. It isn't rain: it is a wall of water that hammers the leaves, your helmet and your back, and wipes out every other sound. The ground turns to mud in a minute.\nA broken shout comes over the radio. One of the platoons has run into something huge. First it's dozens of enemy; then hundreds; then nobody is counting any more.\nLachie throws himself behind a rubber tree and feels the bark burst beside him. The sergeant yells through the rain. “Everyone together! Close the circle and let the guns ring us in!”\nFor a second Lachie thinks of the Americans at Cu Chi, of Danny and his flashlight. Then he stops thinking. Ammunition is running low and night is coming."
+   },
+   "narracion_fin": {
+    "es": "Al caer la noche, los motores de los transportes blindados rugen entre los árboles y sus ametralladoras abren paso hasta la compañía. Antes, dos helicópteros australianos habían volado bajo la tormenta para soltar cajas de munición envueltas en mantas. La lluvia por fin amaina. Lachie se sienta en el barro, rodeado de sus compañeros, y escucha cómo pasan lista. Dieciocho nombres no contestan. Años después, en Australia, el dieciocho de agosto será el día de los veteranos de Vietnam.",
+    "en": "As night falls, the engines of the armoured carriers roar through the trees and their machine guns cut a path to the company. Earlier, two Australian helicopters had flown through the storm to drop boxes of ammunition wrapped in blankets. At last the rain eases. Lachie sits in the mud among his mates and listens to the roll call. Eighteen names don't answer. Years later, in Australia, the eighteenth of August will become Vietnam Veterans Day."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "vn_eeuu_5",
+   "nombre": {
+    "es": "La colina 875",
+    "en": "Hill 875"
+   },
+   "plantilla": "asalto",
+   "mapa": "v_dak_to",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "v_dak_to",
+    "orden": 138,
+    "nombre": "Dak To",
+    "descripcion": "Noviembre de 1967. La colina 875 en la frontera de las Tierras Altas Centrales.",
+    "guerra": "vietnam",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "montana",
+    "tamano": 1200,
+    "semilla": 5745,
+    "relieve": 0.9,
+    "num_banderas": 5,
+    "num_pueblos": 1,
+    "vegetacion": 0.9,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "La base de fuego",
+     "La colina 724",
+     "La colina 875",
+     "La cresta de los búnkeres",
+     "Dak To"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu_vietnam"
+     },
+     "B": {
+      "nombre": "Vietnam del Norte",
+      "nacion": "vietnam_norte"
+     }
+    },
+    "nombres_pueblos": [
+     "Dak To"
+    ],
+    "helicopteros": true
+   },
+   "equipo_jugador": "A",
+   "dificultad": "normal",
+   "bots": {
+    "A": 12,
+    "B": 14
+   },
+   "tickets": {
+    "A": 150,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "capturar",
+     "bandera": 2
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 1
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 3
+    },
+    {
+     "tipo": "defender",
+     "bandera": 3,
+     "segundos": 90
+    }
+   ],
+   "semilla": 41005,
+   "briefing": {
+    "es": "Noviembre de 1967, batalla de Dak To. La 173.ª Brigada Aerotransportada lleva días intentando tomar la colina 875, fortificada por el Ejército Popular de Vietnam con búnkeres bajo la selva. Avanza por la ladera con la niebla de la mañana, toma las posiciones una a una y aguanta en la última.",
+    "en": "November 1967, the battle of Dak To. The 173rd Airborne Brigade has spent days trying to take Hill 875, fortified by the People's Army of Vietnam with bunkers under the jungle. Advance up the slope in the morning fog, take the positions one by one and hold the last."
+   },
+   "hora": "dia",
+   "clima": "niebla",
+   "capitulo": {
+    "es": "Capítulo 5",
+    "en": "Chapter 5"
+   },
+   "narracion_inicio": {
+    "es": "Noviembre de 1967, cerca de la frontera con Laos y Camboya. Dos años después de Ia Drang, Delgado ha vuelto. Okafor y Tull también han firmado un segundo año. Danny no está: se licenció y, según su última carta, se ha alistado en los marines, como su padre.\nLa selva de Dak To tiene tres pisos de árboles, y el sol de la mañana no llega al suelo. La niebla se pega a la ladera de la colina 875. Huele a madera quemada y a tierra removida. Durante días, la colina se ha tragado batallones enteros. El diecinueve de noviembre, una bomba de un avión estadounidense cayó por error sobre el perímetro de los paracaidistas; entre los muertos estaba el capellán. Nadie habla de ello en voz alta.\nAhora es el último empujón. Tull repite la llamada al puesto de mando. Okafor reparte agua como si fuera oro.\nDelgado mira hacia arriba, hacia los búnkeres que no se ven pero se oyen. «Despacio y juntos. Un búnker cada vez. Y que nadie se quede atrás.»\nAllá arriba, alguien también está esperando, con el mismo miedo.",
+    "en": "November 1967, near the borders of Laos and Cambodia. Two years after the Ia Drang, Delgado is back. Okafor and Tull have signed on for a second year too. Danny isn't here: he was discharged and, according to his last letter, has joined the Marines, like his father.\nThe jungle at Dak To has three storeys of trees, and the morning sun never reaches the ground. Fog clings to the slope of Hill 875. It smells of burnt wood and churned earth. For days the hill has been swallowing whole battalions. On the nineteenth of November, a bomb from an American aircraft fell by mistake on the paratroopers' perimeter; the chaplain was among the dead. Nobody talks about it out loud.\nNow comes the last push. Tull repeats the call to the command post. Okafor hands out water as if it were gold.\nDelgado looks up the slope, towards bunkers you can't see but can hear. “Slow and together. One bunker at a time. And nobody gets left behind.”\nUp there, someone is waiting too, with the same fear."
+   },
+   "narracion_fin": {
+    "es": "Veintitrés de noviembre de 1967, Día de Acción de Gracias. La cima de la colina 875 está en silencio: los defensores se han retirado durante la noche. Hay troncos partidos, cráteres y, por todas partes, cartas y fotografías que alguien dejó atrás. Un helicóptero trae pavo caliente en bandejas de metal. Delgado no tiene hambre. Okafor le venda el brazo; una astilla de mortero se lo ha abierto al final de la subida. «Se acabó para ti, sargento. Te vas a casa.» Delgado mira la selva, que ya vuelve a cantar.",
+    "en": "The twenty-third of November 1967, Thanksgiving Day. The top of Hill 875 is silent: the defenders slipped away during the night. There are shattered trunks, craters and, everywhere, letters and photographs someone left behind. A helicopter brings hot turkey on metal trays. Delgado isn't hungry. Okafor bandages his arm; a mortar splinter opened it near the end of the climb. “That's it for you, Sergeant. You're going home.” Delgado looks at the jungle, which is already starting to sing again."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "vn_eeuu_6",
+   "nombre": {
+    "es": "Petardos",
+    "en": "Firecrackers"
+   },
+   "plantilla": "defensa",
+   "mapa": "v_saigon_tet",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "v_saigon_tet",
+    "orden": 132,
+    "nombre": "Saigón, Tet de 1968",
+    "descripcion": "31 de enero de 1968. Comandos del Viet Cong asaltan la embajada, el palacio y la radio en mitad de la noche.",
+    "guerra": "vietnam",
+    "historico": true,
+    "bioma": "puerto",
+    "paisaje": "ruinas",
+    "tamano": 1200,
+    "semilla": 10303,
+    "relieve": 0.15,
+    "num_banderas": 5,
+    "num_pueblos": 4,
+    "vegetacion": 0.3,
+    "aviacion": true,
+    "armada": true,
+    "blindados": true,
+    "nombres_banderas": [
+     "El hipódromo de Phu Tho",
+     "La emisora de radio",
+     "El palacio presidencial",
+     "La embajada de Estados Unidos",
+     "El aeropuerto de Tan Son Nhut"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Viet Cong",
+      "nacion": "viet_cong"
+     },
+     "B": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu_vietnam"
+     }
+    },
+    "nombres_pueblos": [
+     "Cholon",
+     "Distrito 1",
+     "Gia Dinh",
+     "Tan Son Nhut"
+    ],
+    "helicopteros": true
+   },
+   "equipo_jugador": "B",
+   "dificultad": "normal",
+   "bots": {
+    "B": 10,
+    "A": 12
+   },
+   "tickets": {
+    "B": 150,
+    "A": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "defender",
+     "bandera": 4,
+     "segundos": 120
+    },
+    {
+     "tipo": "proteger",
+     "bandera": 4,
+     "segundos": 150,
+     "vida": 900,
+     "clase_objetivo": "deposito",
+     "nombre_objetivo": "Nuestro depósito de munición"
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 12
+    }
+   ],
+   "semilla": 41006,
+   "briefing": {
+    "es": "Treinta y uno de enero de 1968, primera noche de la ofensiva del Tet. Comandos y zapadores del Frente Nacional de Liberación atacan a la vez la embajada, el palacio, la emisora de radio y la base aérea de Tan Son Nhut. Defiende tu posición en la base, protege el depósito de munición y rechaza a los atacantes hasta el amanecer.",
+    "en": "The thirty-first of January 1968, the first night of the Tet Offensive. National Liberation Front commandos and sappers strike the embassy, the palace, the radio station and Tan Son Nhut air base all at once. Defend your position at the base, protect the ammunition depot and drive back the attackers until dawn."
+   },
+   "hora": "noche",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 6",
+    "en": "Chapter 6"
+   },
+   "narracion_inicio": {
+    "es": "Noche del treinta al treinta y uno de enero de 1968. Es el Tet, el Año Nuevo lunar, y Saigón entera suena a petardos. Estallan en ristras, en los patios, en las azoteas, mezclados con risas y con música. Muchos soldados survietnamitas están de permiso con sus familias.\nDanny Ruiz ha vuelto a Vietnam. Ahora es cabo de los marines, tiene veintiún años y una cicatriz pequeña en la ceja que no recuerda cómo se hizo. Espera en la base aérea de Tan Son Nhut un avión que lo lleve al norte, junto a otros soldados de paso que juegan a las cartas en un barracón.\nHacia las tres de la madrugada, los petardos cambian de ritmo. Son más secos, más regulares. Danny conoce ese sonido desde Ia Drang. Se le eriza la nuca.\nUn policía militar entra corriendo. «¡Están en el perímetro! ¡Todo el que tenga un fusil, conmigo!»\nDanny agarra el suyo. A lo lejos se oyen sirenas y, por la radio de alguien, una voz grita que también atacan la embajada.\nPiensa en Delgado. ¿Qué haría ahora el sargento? Escuchar. Y aguantar.",
+    "en": "The night of the thirtieth to the thirty-first of January 1968. It is Tet, the lunar New Year, and all of Saigon sounds of firecrackers. They go off in strings, in courtyards, on rooftops, mixed with laughter and music. Many South Vietnamese soldiers are on leave with their families.\nDanny Ruiz is back in Vietnam. Now he is a Marine corporal, twenty-one years old, with a small scar on his eyebrow he can't remember getting. He is waiting at Tan Son Nhut air base for a flight north, together with other soldiers in transit playing cards in a barracks hut.\nAround three in the morning the firecrackers change rhythm. Sharper, more regular. Danny has known that sound since the Ia Drang. The hair rises on the back of his neck.\nA military policeman bursts in. “They're at the perimeter! Anyone with a rifle, with me!”\nDanny grabs his. Sirens wail in the distance and, on somebody's radio, a voice shouts that the embassy is under attack too.\nHe thinks of Delgado. What would the sergeant do now? Listen. And hold on."
+   },
+   "narracion_fin": {
+    "es": "Amanece sobre Tan Son Nhut entre columnas de humo. Los petardos han callado por fin. En las calles de la ciudad todavía se combate, y se seguirá combatiendo durante días. Por la radio llegan noticias confusas: los atacantes llegaron al patio de la embajada, pero no entraron en el edificio. Danny se sienta en un saco terrero junto a un paracaidista survietnamita que comparte con él un cigarrillo y una sonrisa cansada. No hablan el mismo idioma. No hace falta. Por la tarde sale por fin su avión hacia el norte.",
+    "en": "Dawn breaks over Tan Son Nhut between columns of smoke. The firecrackers have finally stopped. In the streets of the city the fighting goes on, and will go on for days. Confused reports come over the radio: the attackers reached the embassy courtyard but never got inside the building. Danny sits on a sandbag next to a South Vietnamese paratrooper, who shares a cigarette and a tired smile with him. They don't speak the same language. They don't need to. In the afternoon his flight north finally leaves."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "vn_eeuu_7",
+   "nombre": {
+    "es": "La ciudad nueva",
+    "en": "The New City"
+   },
+   "plantilla": "contrafrancotirador",
+   "mapa": "v_hue",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "v_hue",
+    "orden": 131,
+    "nombre": "Hue",
+    "descripcion": "Febrero de 1968, ofensiva del Tet. Combate casa por casa en la antigua capital imperial y su Ciudadela.",
+    "guerra": "vietnam",
+    "historico": true,
+    "bioma": "puerto",
+    "paisaje": "ruinas",
+    "tamano": 1300,
+    "semilla": 3537,
+    "relieve": 0.2,
+    "num_banderas": 7,
+    "num_pueblos": 5,
+    "vegetacion": 0.3,
+    "aviacion": true,
+    "armada": true,
+    "blindados": true,
+    "nombres_banderas": [
+     "El complejo del MACV",
+     "El puente del río Perfume",
+     "La universidad",
+     "La puerta Thuong Tu",
+     "La Ciudadela",
+     "La torre de la bandera",
+     "El palacio imperial"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu_vietnam"
+     },
+     "B": {
+      "nombre": "Vietnam del Norte",
+      "nacion": "vietnam_norte"
+     }
+    },
+    "nombres_pueblos": [
+     "Ciudad nueva",
+     "Ciudadela",
+     "Gia Hoi",
+     "Barrio de la estación",
+     "Phu Cam"
+    ],
+    "helicopteros": true
+   },
+   "equipo_jugador": "A",
+   "dificultad": "normal",
+   "bots": {
+    "A": 12,
+    "B": 14
+   },
+   "tickets": {
+    "A": 150,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "contrafrancotirador",
+     "bandera": 2,
+     "cantidad": 3
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 2
+    }
+   ],
+   "semilla": 41007,
+   "clase_recomendada": "reconocimiento",
+   "hora": "dia",
+   "clima": "lluvia",
+   "briefing": {
+    "es": "Principios de febrero de 1968, batalla de Hue. Los marines recuperan la ciudad nueva, al sur del río Perfume, mientras tiradores enemigos dominan las calles desde los pisos altos. Localiza a los tiradores por el sonido de sus disparos, neutralízalos y toma la posición. Hay civiles en la ciudad: asegúrate de cada blanco antes de disparar.",
+    "en": "Early February 1968, the battle of Hue. The Marines are retaking the new city, south of the Perfume River, while enemy snipers dominate the streets from upper floors. Find the snipers by the sound of their shots, take them out and seize the position. There are civilians in the city: be sure of every target before you fire."
+   },
+   "capitulo": {
+    "es": "Capítulo 7",
+    "en": "Chapter 7"
+   },
+   "narracion_inicio": {
+    "es": "Principios de febrero de 1968, Hue. Llovizna fría, el crachin, que no para nunca y empapa hasta los huesos. Las nubes están tan bajas que los aviones no pueden ayudar. Danny se ha unido a una compañía del Quinto de marines que combate en la ciudad nueva, al sur del río Perfume, casa por casa y calle por calle.\nHue es una ciudad hermosa, incluso así. Hay jardines, tejados curvos, una universidad con columnas. Hay también civiles escondidos en los sótanos, que salen con las manos en alto y los niños en brazos.\nUn disparo seco rebota en la calle. Luego otro. El marine que iba delante de Danny se tira al suelo y se arrastra hasta un portal, sujetándose el hombro.\n«¡Tirador!», grita el sargento de la sección. «¡En los pisos altos, por la universidad! ¡Nadie cruza esa calle!»\nDanny se pega a la pared y contiene la respiración. Escucha. El eco engaña en las calles estrechas, pero cada fusil suena distinto y cada tirador tiene su ventana.\nPor la radio, entre chasquidos, llega una voz conocida. «Aquí Predicador, sobre Hue a ras de tejado. Danny Ruiz, ¿sigues entero?»",
+    "en": "Early February 1968, Hue. A cold drizzle, the crachin, that never stops and soaks you to the bone. The clouds hang so low the planes can't help. Danny has joined a company of the Fifth Marines fighting in the new city, south of the Perfume River, house by house and street by street.\nHue is a beautiful city, even now. There are gardens, curved roofs, a university with columns. There are also civilians hiding in cellars, who come out with their hands up and their children in their arms.\nA sharp shot ricochets down the street. Then another. The Marine in front of Danny drops and crawls into a doorway, clutching his shoulder.\n“Sniper!” shouts the squad sergeant. “Upper floors, by the university! Nobody crosses that street!”\nDanny presses himself against the wall and holds his breath. He listens. Echoes lie in narrow streets, but every rifle sounds different and every sniper has his window.\nOver the radio, through the crackle, comes a familiar voice. “This is Preacher, over Hue at rooftop height. Danny Ruiz, are you still in one piece?”"
+   },
+   "narracion_fin": {
+    "es": "Los tiradores han callado. La compañía cruza la calle a la carrera y entra en la universidad, donde huele a papel mojado y a pólvora. En un aula, entre pupitres volcados, hay una pizarra con una lección de francés a medio borrar. Danny se queda mirándola un momento. Fuera, un grupo de familias sale de un sótano, escoltado hacia la retaguardia. Una niña lleva en brazos un gato tan empapado como ella. Danny le da su chocolate de la ración sin decir nada.",
+    "en": "The snipers have gone quiet. The company sprints across the street and into the university, where it smells of wet paper and gunpowder. In a classroom, among overturned desks, there is a blackboard with a half-erased French lesson. Danny stands looking at it for a moment. Outside, a group of families comes up out of a cellar and is escorted to the rear. A little girl carries a cat as soaked as she is. Danny gives her the chocolate from his ration without a word."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "vn_eeuu_8",
+   "nombre": {
+    "es": "La Ciudadela",
+    "en": "The Citadel"
+   },
+   "plantilla": "asalto",
+   "mapa": "v_hue",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "v_hue",
+    "orden": 131,
+    "nombre": "Hue",
+    "descripcion": "Febrero de 1968, ofensiva del Tet. Combate casa por casa en la antigua capital imperial y su Ciudadela.",
+    "guerra": "vietnam",
+    "historico": true,
+    "bioma": "puerto",
+    "paisaje": "ruinas",
+    "tamano": 1300,
+    "semilla": 3537,
+    "relieve": 0.2,
+    "num_banderas": 7,
+    "num_pueblos": 5,
+    "vegetacion": 0.3,
+    "aviacion": true,
+    "armada": true,
+    "blindados": true,
+    "nombres_banderas": [
+     "El complejo del MACV",
+     "El puente del río Perfume",
+     "La universidad",
+     "La puerta Thuong Tu",
+     "La Ciudadela",
+     "La torre de la bandera",
+     "El palacio imperial"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu_vietnam"
+     },
+     "B": {
+      "nombre": "Vietnam del Norte",
+      "nacion": "vietnam_norte"
+     }
+    },
+    "nombres_pueblos": [
+     "Ciudad nueva",
+     "Ciudadela",
+     "Gia Hoi",
+     "Barrio de la estación",
+     "Phu Cam"
+    ],
+    "helicopteros": true
+   },
+   "equipo_jugador": "A",
+   "dificultad": "dificil",
+   "bots": {
+    "A": 14,
+    "B": 20
+   },
+   "tickets": {
+    "A": 112,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "capturar",
+     "bandera": 2
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 1
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 3
+    },
+    {
+     "tipo": "defender",
+     "bandera": 3,
+     "segundos": 90
+    }
+   ],
+   "semilla": 41008,
+   "briefing": {
+    "es": "Febrero de 1968, la Ciudadela de Hue. Marines y soldados survietnamitas avanzan por el recinto amurallado de la antigua capital imperial contra el Ejército Popular de Vietnam, casi sin apoyo aéreo por la niebla y la lluvia. Toma las puertas y las posiciones una a una y aguanta en la última hasta que llegue el relevo.",
+    "en": "February 1968, the Citadel of Hue. Marines and South Vietnamese troops push through the walled precinct of the old imperial capital against the People's Army of Vietnam, with almost no air support because of fog and rain. Take the gates and positions one by one and hold the last until relieved."
+   },
+   "hora": "dia",
+   "clima": "niebla",
+   "capitulo": {
+    "es": "Capítulo 8",
+    "en": "Chapter 8"
+   },
+   "narracion_inicio": {
+    "es": "Mediados de febrero de 1968. Las lanchas de desembarco cruzan el río Perfume entre la niebla, con el motor ahogado y la proa cortando un agua gris y lenta. Al otro lado se alzan las murallas de la Ciudadela, la antigua ciudad imperial, gruesas como colinas.\nDentro, los soldados de Vietnam del Norte llevan dos semanas atrincherados en cada torre, en cada puerta, en cada casa. Su bandera ondea todavía sobre la gran torre del mástil.\nDanny va sentado en el fondo de la lancha, apretado entre marines que apenas conoce. Muchos de los que combatieron con él en la ciudad nueva ya no están: heridos, evacuados, algunos muertos. Se repite sus nombres en voz baja para no olvidarlos.\nEl oficial de la lancha levanta el puño. «Cuando toquemos la orilla, a la muralla. Los survietnamitas combaten por el lado norte. Nosotros entramos por el este. Cuidado con las puertas: cada una es una fortaleza.»\nUn trueno sordo retumba en la niebla. Son los morteros. La rampa baja con un chirrido y el agua del río salpica las botas. Por delante, la Ciudadela espera.",
+    "en": "Mid-February 1968. The landing craft cross the Perfume River through the fog, engines muffled, bows cutting slow grey water. On the far side rise the walls of the Citadel, the old imperial city, thick as hills.\nInside, North Vietnamese soldiers have been dug in for two weeks in every tower, every gate, every house. Their flag still flies over the great flag tower.\nDanny sits in the bottom of the boat, packed in among Marines he barely knows. Many of the men who fought beside him in the new city are gone: wounded, evacuated, some dead. He repeats their names under his breath so as not to forget them.\nThe boat officer raises a fist. “When we hit the bank, go for the wall. The South Vietnamese are fighting on the north side. We go in from the east. Watch the gates: every one is a fortress.”\nA dull thunder rolls through the fog. Mortars. The ramp drops with a screech and river water splashes over their boots. Ahead, the Citadel is waiting."
+   },
+   "narracion_fin": {
+    "es": "Veinticuatro de febrero de 1968. Los soldados de la primera división survietnamita izan su bandera sobre la torre del mástil y, por un momento, en medio de la llovizna, se oye a alguien aplaudir. Pocos días después la batalla termina. Hue está en ruinas: palacios, templos, casas de madera centenarias. Danny camina entre los escombros con un nudo en la garganta. En las semanas siguientes aparecerán fosas con miles de civiles ejecutados durante la ocupación. La ciudad tardará años en contar a sus muertos.",
+    "en": "The twenty-fourth of February 1968. Soldiers of the South Vietnamese First Division raise their flag over the flag tower and, for a moment, in the drizzle, someone can be heard clapping. A few days later the battle is over. Hue lies in ruins: palaces, temples, centuries-old wooden houses. Danny walks through the rubble with a lump in his throat. In the weeks that follow, graves will be found holding thousands of civilians executed during the occupation. The city will take years to count its dead."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "vn_eeuu_9",
+   "nombre": {
+    "es": "Bajo la niebla",
+    "en": "Under the Fog"
+   },
+   "plantilla": "defensa",
+   "mapa": "v_khe_sanh",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "v_khe_sanh",
+    "orden": 133,
+    "nombre": "Khe Sanh",
+    "descripcion": "Enero a abril de 1968. Una base de marines sitiada en las montañas, abastecida solo por el aire bajo la niebla y los obuses.",
+    "guerra": "vietnam",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "montana",
+    "tamano": 1500,
+    "semilla": 7675,
+    "relieve": 0.8,
+    "num_banderas": 6,
+    "num_pueblos": 1,
+    "vegetacion": 0.7,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "La pista de la base",
+     "El depósito de munición",
+     "La colina 861",
+     "La colina 881 Sur",
+     "La colina 950",
+     "Lang Vei"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Vietnam del Norte",
+      "nacion": "vietnam_norte",
+      "vehiculos": {
+       "tanque": "pt76"
+      }
+     },
+     "B": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu_vietnam"
+     }
+    },
+    "nombres_pueblos": [
+     "Khe Sanh"
+    ],
+    "helicopteros": true
+   },
+   "equipo_jugador": "B",
+   "dificultad": "dificil",
+   "bots": {
+    "B": 14,
+    "A": 20
+   },
+   "tickets": {
+    "B": 112,
+    "A": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "defender",
+     "bandera": 5,
+     "segundos": 120
+    },
+    {
+     "tipo": "proteger",
+     "bandera": 5,
+     "segundos": 150,
+     "vida": 900,
+     "clase_objetivo": "deposito",
+     "nombre_objetivo": "Nuestro depósito de munición"
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 12
+    }
+   ],
+   "semilla": 41009,
+   "briefing": {
+    "es": "Marzo de 1968, cerco de Khe Sanh. Dos divisiones del Ejército Popular de Vietnam rodean la base de los marines y la castigan a diario con artillería, mientras la niebla impide volar casi todas las mañanas. Defiende tu sector, protege el depósito de munición y rechaza los ataques contra las trincheras.",
+    "en": "March 1968, the siege of Khe Sanh. Two divisions of the People's Army of Vietnam surround the Marine base and shell it every day, while the fog grounds aircraft almost every morning. Defend your sector, protect the ammunition dump and beat back the attacks on the trenches."
+   },
+   "hora": "dia",
+   "clima": "niebla",
+   "capitulo": {
+    "es": "Capítulo 9",
+    "en": "Chapter 9"
+   },
+   "narracion_inicio": {
+    "es": "Marzo de 1968, base de combate de Khe Sanh, en el rincón noroeste de Vietnam del Sur. Cada mañana empieza igual: una niebla espesa que llena los valles, una llovizna fina que lo empapa todo y un silencio raro, de algodón. Después de Hue, a Danny lo han mandado aquí como refuerzo del 26.º de marines.\nLa base vive bajo tierra. Búnkeres de sacos terreros, trincheras con barro hasta el tobillo, ratas que corren por las vigas. Desde las colinas llega el golpe lejano de los morteros enemigos: un «tunk» hueco, y luego quince o veinte segundos para encontrar un agujero.\nDanny ha aprendido a contar. Todos aprenden.\nCerca de la pista, el depósito de munición es el corazón de la base. En enero ya voló una vez, y todos recuerdan el estruendo.\nUn viejo sargento artillero le pasa a Danny una taza de café recalentado. «Escúchame bien, cabo. Hoy no esperes aviones: la niebla no les deja bajar. Si vienen por las trincheras, los paramos nosotros.»\nLa niebla se mueve un poco, como si respirara. Al otro lado de la alambrada, alguien grita una orden en vietnamita.",
+    "en": "March 1968, Khe Sanh Combat Base, in the northwest corner of South Vietnam. Every morning starts the same: thick fog filling the valleys, a fine drizzle that soaks everything and a strange, cotton-wool silence. After Hue, Danny has been sent here as a replacement for the 26th Marines.\nThe base lives underground. Sandbag bunkers, trenches ankle-deep in mud, rats running along the beams. From the hills comes the distant thump of enemy mortars: a hollow “tunk”, then fifteen or twenty seconds to find a hole.\nDanny has learned to count. Everyone learns.\nNear the airstrip, the ammunition dump is the heart of the base. It already blew up once in January, and everyone remembers the roar.\nAn old gunnery sergeant hands Danny a cup of reheated coffee. “Listen up, Corporal. Don't expect planes today: the fog won't let them down. If they come at the trenches, we stop them ourselves.”\nThe fog shifts a little, as if it were breathing. Beyond the wire, someone shouts an order in Vietnamese."
+   },
+   "narracion_fin": {
+    "es": "A mediodía la niebla se levanta de golpe, como un telón. Por fin se oyen los motores: un avión de carga baja sobre la pista sin detenerse del todo, abre la rampa y suelta los palés, que ruedan por el barro. Los marines corren a recogerlos agachados. El depósito sigue en pie. Danny se sienta en la boca del búnker y escribe una carta a Delgado. «Sargento: aquí también la guerra empieza por los pies. Los tengo empapados desde que llegué.»",
+    "en": "At midday the fog lifts all at once, like a curtain. At last there are engines: a cargo plane comes down over the strip without fully stopping, opens its ramp and drops pallets that tumble through the mud. The Marines run out crouching to collect them. The dump is still standing. Danny sits in the bunker entrance and writes a letter to Delgado. “Sergeant: here too the war starts with your feet. Mine have been soaked since the day I arrived.”"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "vn_eeuu_10",
+   "nombre": {
+    "es": "Humo amarillo",
+    "en": "Yellow Smoke"
+   },
+   "plantilla": "evacuacion",
+   "mapa": "v_khe_sanh",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "v_khe_sanh",
+    "orden": 133,
+    "nombre": "Khe Sanh",
+    "descripcion": "Enero a abril de 1968. Una base de marines sitiada en las montañas, abastecida solo por el aire bajo la niebla y los obuses.",
+    "guerra": "vietnam",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "montana",
+    "tamano": 1500,
+    "semilla": 7675,
+    "relieve": 0.8,
+    "num_banderas": 6,
+    "num_pueblos": 1,
+    "vegetacion": 0.7,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "La pista de la base",
+     "El depósito de munición",
+     "La colina 861",
+     "La colina 881 Sur",
+     "La colina 950",
+     "Lang Vei"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Vietnam del Norte",
+      "nacion": "vietnam_norte",
+      "vehiculos": {
+       "tanque": "pt76"
+      }
+     },
+     "B": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu_vietnam"
+     }
+    },
+    "nombres_pueblos": [
+     "Khe Sanh"
+    ],
+    "helicopteros": true
+   },
+   "equipo_jugador": "B",
+   "dificultad": "dificil",
+   "bots": {
+    "B": 16,
+    "A": 23
+   },
+   "tickets": {
+    "B": 112,
+    "A": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "defender",
+     "bandera": 5,
+     "segundos": 180
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 8
+    }
+   ],
+   "semilla": 41010,
+   "briefing": {
+    "es": "Abril de 1968, Operación Pegaso. La 1.ª División de Caballería avanza para romper el cerco de Khe Sanh. Asegura con tu sección un claro fuera de la base, defiéndelo de los ataques del Ejército Popular de Vietnam y aguanta hasta que los helicópteros evacuen a los heridos.",
+    "en": "April 1968, Operation Pegasus. The 1st Cavalry Division is advancing to break the siege of Khe Sanh. Secure a clearing outside the base with your squad, defend it against the People's Army of Vietnam and hold on until the helicopters have evacuated the wounded."
+   },
+   "hora": "atardecer",
+   "clima": "niebla",
+   "capitulo": {
+    "es": "Capítulo 10",
+    "en": "Chapter 10"
+   },
+   "narracion_inicio": {
+    "es": "Principios de abril de 1968. El cerco de Khe Sanh empieza a romperse. Por la carretera 9 y por el aire llega la Operación Pegaso: la Primera de Caballería, la vieja división de Danny, con sus helicópteros.\nA la sección de Danny le han dado una misión fácil de decir y difícil de cumplir: salir de la base, asegurar un claro en la ladera y mantenerlo abierto hasta que lleguen los Huey a llevarse a los heridos. Son siete, en camillas, con un sanitario de la Armada que no ha dormido en dos días.\nEmpieza a anochecer. La niebla vuelve a subir por los barrancos y la hierba de elefante, más alta que un hombre, se mueve sin viento.\nPor la radio, la voz de siempre. «Predicador a Ruiz. Llevo cuatro aparatos detrás de mí. Dame humo cuando oigas el rotor y yo te digo el color.»\nDanny sonríe por primera vez en semanas. «Aquí Ruiz. Te espero, Predicador. No llegues tarde.»\nEn la ladera de enfrente, un mortero hace «tunk». Luego otro. Los soldados del Norte también saben que vienen helicópteros, y no piensan dejarlos bajar sin pelear.",
+    "en": "Early April 1968. The siege of Khe Sanh is starting to break. Along Route 9 and through the air comes Operation Pegasus: the First Cavalry, Danny's old division, with its helicopters.\nDanny's squad has been given a mission that is easy to say and hard to do: leave the base, secure a clearing on the hillside and keep it open until the Hueys come for the wounded. There are seven of them, on stretchers, with a Navy corpsman who hasn't slept in two days.\nDusk is falling. The fog is creeping back up the ravines, and the elephant grass, taller than a man, moves without any wind.\nOn the radio, the same old voice. “Preacher to Ruiz. I've got four birds behind me. Pop smoke when you hear the rotor and I'll call the colour.”\nDanny smiles for the first time in weeks. “Ruiz here. I'll be waiting, Preacher. Don't be late.”\nOn the opposite slope a mortar goes “tunk”. Then another. The Northern soldiers know the helicopters are coming too, and they won't let them land without a fight."
+   },
+   "narracion_fin": {
+    "es": "Humo amarillo. «Veo amarillo», dice Beaumont, y el Huey baja entre la niebla con un rugido que lo llena todo. Los heridos suben en segundos. El último en subir es el sanitario, que se niega hasta que no queda nadie. Danny ve alejarse las luces rojas y luego se queda escuchando el valle. El ocho de abril, la caballería enlaza con los marines de la base. En julio, Khe Sanh será abandonada y desmontada. Danny ya no estará allí para verlo.",
+    "en": "Yellow smoke. “I see yellow,” says Beaumont, and the Huey drops through the fog with a roar that fills everything. The wounded are aboard in seconds. The last to climb in is the corpsman, who refuses until nobody else is left. Danny watches the red lights fade, then stays there listening to the valley. On the eighth of April the cavalry links up with the Marines at the base. In July, Khe Sanh will be abandoned and torn down. Danny won't be there to see it."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "vn_eeuu_11",
+   "nombre": {
+    "es": "Agua negra",
+    "en": "Black Water"
+   },
+   "plantilla": "emboscada",
+   "mapa": "v_mekong",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "v_mekong",
+    "orden": 137,
+    "nombre": "Delta del Mekong",
+    "descripcion": "1967-1969. Patrulleras fluviales, sampanes y aldeas entre canales, arrozales y manglares.",
+    "guerra": "vietnam",
+    "historico": true,
+    "bioma": "puerto",
+    "paisaje": "selva",
+    "tamano": 1300,
+    "semilla": 5778,
+    "relieve": 0.15,
+    "num_banderas": 6,
+    "num_pueblos": 3,
+    "vegetacion": 0.8,
+    "aviacion": true,
+    "armada": true,
+    "blindados": true,
+    "nombres_banderas": [
+     "La base flotante",
+     "El canal de Ben Tre",
+     "La aldea de pescadores",
+     "El mercado flotante",
+     "Los manglares",
+     "El puesto del Viet Cong"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu_vietnam"
+     },
+     "B": {
+      "nombre": "Viet Cong",
+      "nacion": "viet_cong"
+     }
+    },
+    "nombres_pueblos": [
+     "Ben Tre",
+     "My Tho",
+     "Cai Be"
+    ],
+    "helicopteros": true
+   },
+   "equipo_jugador": "A",
+   "dificultad": "dificil",
+   "bots": {
+    "A": 14,
+    "B": 20
+   },
+   "tickets": {
+    "A": 112,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "llegar",
+     "bandera": 3,
+     "radio": 30
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 14
+    },
+    {
+     "tipo": "sobrevivir",
+     "segundos": 90
+    }
+   ],
+   "semilla": 41011,
+   "hora": "noche",
+   "clima": "lluvia",
+   "clase_recomendada": "apoyo",
+   "briefing": {
+    "es": "Septiembre de 1968, delta del Mekong, con la Fuerza Fluvial Móvil. De noche y bajo el monzón, el Frente Nacional de Liberación mueve armas y víveres por los senderos de los canales. Llega al punto de emboscada sin ser visto, abre fuego por sorpresa y aguanta su reacción, sin disparar nunca hacia la aldea.",
+    "en": "September 1968, the Mekong Delta, with the Mobile Riverine Force. At night and under the monsoon, the National Liberation Front moves weapons and supplies along the canal paths. Reach the ambush point unseen, open fire by surprise and hold out against their response, never firing towards the village."
+   },
+   "capitulo": {
+    "es": "Capítulo 11",
+    "en": "Chapter 11"
+   },
+   "narracion_inicio": {
+    "es": "Septiembre de 1968, delta del Mekong. Es la estación de las lluvias y el agua lo cubre todo: los arrozales, los caminos, las botas, hasta los sueños. Samuel Okafor ha alargado su servicio seis meses y lo han destinado a la Novena División, la que vive sobre el agua en barcos y barcazas.\nEsta noche la lancha blindada ha apagado el motor. Va a la deriva por un canal estrecho, entre palmeras de agua que rozan la borda. Se oye la lluvia en el río, las ranas, un perro en una aldea lejana. Nada más.\nLa sección desembarca en silencio y se tumba en un dique de barro. Desde aquí se ve el sendero junto al canal por donde, dicen, pasan cada noche los porteadores del Frente con armas y arroz.\nOkafor no es sargento, pero los chicos nuevos lo escuchan como si lo fuera. Les habla en susurros. «Nadie dispara antes de la señal. Y cuando empiece, que nadie dispare hacia la aldea. Allí viven familias.»\nPor el auricular, desde la base de Dong Tam, llega la voz de Walt Tull, tranquila como en Ia Drang. «Te oigo, Doc. Las ranas se acaban de callar.»",
+    "en": "September 1968, the Mekong Delta. It is the rainy season, and water covers everything: the paddies, the paths, your boots, even your dreams. Samuel Okafor has extended his tour by six months and has been posted to the Ninth Division, the one that lives on the water in ships and barges.\nTonight the armoured boat has cut its engine. It drifts along a narrow canal, between water palms that brush its side. You can hear rain on the river, frogs, a dog in a distant village. Nothing else.\nThe squad slips ashore and lies down on a mud dyke. From here they can see the path along the canal where, they say, Front porters pass every night with weapons and rice.\nOkafor isn't a sergeant, but the new kids listen to him as if he were. He speaks in whispers. “Nobody fires before the signal. And when it starts, nobody fires towards the village. Families live there.”\nIn his earpiece, from the base at Dong Tam, comes Walt Tull's voice, as calm as it was at the Ia Drang. “I hear you, Doc. The frogs just went quiet.”"
+   },
+   "narracion_fin": {
+    "es": "La lluvia vuelve a ser el único sonido. Okafor pasa de un herido a otro arrodillado en el barro: primero los suyos y luego un joven guerrillero que no tendrá más de dieciséis años y que lo mira con miedo. Okafor le venda la pierna igual que a los demás. «Ya está. Ya pasó.» El chico no lo entiende, pero se calma. Al amanecer, la lancha los recoge. En la orilla, una mujer tiende ropa bajo el alero de su casa como si la noche no hubiera existido.",
+    "en": "Rain is the only sound again. Okafor kneels in the mud, moving from one wounded man to the next: first his own, then a young guerrilla who can't be more than sixteen and who stares at him in fear. Okafor bandages his leg exactly as he did the others. “There. It's over.” The boy doesn't understand the words, but he calms down. At dawn the boat picks them up. On the bank a woman hangs out washing under the eaves of her house as if the night had never happened."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "vn_eeuu_12",
+   "nombre": {
+    "es": "La montaña de la bestia agazapada",
+    "en": "The Mountain of the Crouching Beast"
+   },
+   "plantilla": "asalto",
+   "mapa": "v_hamburger_hill",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "v_hamburger_hill",
+    "orden": 134,
+    "nombre": "Colina Hamburguesa",
+    "descripcion": "Mayo de 1969. Diez asaltos colina arriba, bajo la lluvia, en el valle de A Shau.",
+    "guerra": "vietnam",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "montana",
+    "tamano": 1100,
+    "semilla": 16317,
+    "relieve": 1.0,
+    "num_banderas": 5,
+    "num_pueblos": 0,
+    "vegetacion": 1.0,
+    "aviacion": true,
+    "armada": false,
+    "blindados": false,
+    "nombres_banderas": [
+     "Zona de aterrizaje del valle",
+     "La primera cresta",
+     "Los búnkeres de la ladera",
+     "El collado",
+     "La cima de la colina 937"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu_vietnam"
+     },
+     "B": {
+      "nombre": "Vietnam del Norte",
+      "nacion": "vietnam_norte"
+     }
+    },
+    "helicopteros": true,
+    "nombre_volcan": "Dong Ap Bia"
+   },
+   "equipo_jugador": "A",
+   "dificultad": "dificil",
+   "bots": {
+    "A": 18,
+    "B": 26
+   },
+   "tickets": {
+    "A": 112,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "capturar",
+     "bandera": 1
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 2
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 3
+    },
+    {
+     "tipo": "defender",
+     "bandera": 3,
+     "segundos": 90
+    }
+   ],
+   "semilla": 41012,
+   "briefing": {
+    "es": "Mayo de 1969, Operación Apache Snow. La 101.ª División Aerotransportada asalta la colina 937, en el valle de A Shau, defendida por el 29.º Regimiento del Ejército Popular de Vietnam desde búnkeres excavados en la selva. Sube por las crestas bajo la tormenta, toma las posiciones una a una y aguanta en la cima.",
+    "en": "May 1969, Operation Apache Snow. The 101st Airborne Division assaults Hill 937 in the A Shau Valley, held by the 29th Regiment of the People's Army of Vietnam from bunkers dug into the jungle. Climb the ridges through the storm, take the positions one by one and hold the summit."
+   },
+   "hora": "dia",
+   "clima": "tormenta",
+   "capitulo": {
+    "es": "Capítulo 12",
+    "en": "Chapter 12"
+   },
+   "narracion_inicio": {
+    "es": "Mayo de 1969, valle de A Shau, a menos de dos kilómetros de Laos. Ray Delgado ha vuelto por tercera vez. Tiene el brazo bien curado, el pelo más gris y una sección de chicos de diecinueve años que lo llaman abuelo cuando creen que no los oye. Ahora sirve en la Ciento Uno Aerotransportada.\nDelante tienen una montaña que los montañeses llaman la de la bestia agazapada y los mapas, colina 937. Selva de tres pisos, bambú, laderas casi verticales y búnkeres enterrados hasta el techo.\nHace días que la atacan. Sube un asalto, baja otro. Hoy el cielo se ha puesto negro y una tormenta rompe sobre la ladera. El agua corre por el barro como un río rojo y los hombres resbalan un metro hacia atrás por cada dos que suben.\nAlguien ha clavado un cartón en un tronco con dos palabras escritas a mano: colina hamburguesa.\nPor la radio llega la voz de Beaumont, que ahora vuela un helicóptero sanitario sin armas, con una cruz roja en el morro. «Delgado, estoy encima de las nubes. En cuanto se abra un hueco, bajo por tus heridos.»\nDelgado se ajusta el casco. «Despacio y juntos. Como siempre.»",
+    "en": "May 1969, the A Shau Valley, less than two kilometres from Laos. Ray Delgado is back for the third time. His arm has healed well, his hair is greyer, and he has a platoon of nineteen-year-olds who call him grandpa when they think he can't hear. Now he serves with the Hundred and First Airborne.\nAhead of them is a mountain the highlanders call the mountain of the crouching beast, and the maps call Hill 937. Three-storey jungle, bamboo, near-vertical slopes and bunkers buried to the roof.\nThey have been attacking it for days. One assault goes up, another comes down. Today the sky has turned black and a storm is breaking over the slope. Water runs through the mud like a red river, and the men slide back a metre for every two they climb.\nSomeone has nailed a piece of cardboard to a tree trunk with two handwritten words: Hamburger Hill.\nBeaumont's voice comes over the radio. These days he flies an unarmed medevac helicopter with a red cross on its nose. “Delgado, I'm above the clouds. The moment a gap opens, I'm coming down for your wounded.”\nDelgado straightens his helmet. “Slow and together. Same as always.”"
+   },
+   "narracion_fin": {
+    "es": "Veinte de mayo de 1969. La cima de la colina 937 es un claro de tierra pelada, troncos rotos y silencio. Alguien añade una pregunta al cartón del tronco: si ha valido la pena. Nadie la contesta. Dos semanas después, la colina se abandonará y la selva volverá a crecer sobre ella. Delgado se sienta en un tocón y escribe tres cartas a tres familias. Luego escribe una cuarta, a Danny Ruiz: «Cuando acabe este año, cuelgo las botas. Guárdame una silla en tu boda.»",
+    "en": "The twentieth of May 1969. The summit of Hill 937 is a clearing of bare earth, broken trunks and silence. Someone adds a question to the cardboard on the tree: whether it was worth it. Nobody answers. Two weeks later the hill will be abandoned and the jungle will grow back over it. Delgado sits on a stump and writes three letters to three families. Then he writes a fourth, to Danny Ruiz: “When this year's done, I'm hanging up my boots. Save me a seat at your wedding.”"
+   }
+  }
+ ]
+}

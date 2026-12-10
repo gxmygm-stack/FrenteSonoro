@@ -1,0 +1,93 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "guerra_de_corea_corazon_roto",
+ "orden": 304,
+ "nombre": "La Cresta del Corazón Roto",
+ "descripcion": "Septiembre y octubre de 1951. Una cresta de picos de granito con búnkeres excavados en la roca: un mes de asaltos de la 2.ª División de Infantería y del batallón francés contra los norcoreanos.",
+ "guerra": "corea",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "montana",
+ "tamano": 1100,
+ "semilla": 1951,
+ "relieve": 0.9,
+ "num_banderas": 5,
+ "num_pueblos": 1,
+ "vegetacion": 0.3,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "El valle de Mundung-ni",
+  "La colina 894",
+  "La colina 931",
+  "La colina 851",
+  "La colina 520"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Estados Unidos y la ONU",
+   "nacion": "eeuu_corea"
+  },
+  "B": {
+   "nombre": "Corea del Norte",
+   "nacion": "corea_norte"
+  }
+ },
+ "nombres_pueblos": [
+  "Mundung-ni"
+ ],
+ "aniversario": "1951-09-13",
+ "tipos_obra": [
+  "bunker_troncos_corea",
+  "sacos",
+  "alambrada",
+  "nido"
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "niebla",
+  "estados": {
+   "niebla": 2,
+   "despejado": 3,
+   "lluvia": 2
+  }
+ },
+ "zonas": [
+  {
+   "nombre": "La colina 931",
+   "descripcion": "La cima central de la cresta. Cambió de manos varias veces durante un mes de combates."
+  },
+  {
+   "nombre": "La colina 894",
+   "descripcion": "Una cima de roca a la que solo se llega por senderos estrechos, a tiro de los búnkeres de arriba."
+  },
+  {
+   "nombre": "El valle de Mundung-ni",
+   "descripcion": "El valle por el que subieron los carros en octubre de 1951 para cortar los suministros de la cresta."
+  },
+  {
+   "nombre": "La cuchilla entre cimas",
+   "x": 518,
+   "y": 590,
+   "radio": 40,
+   "ambiente": "montana",
+   "descripcion": "Una cresta de roca de pocos metros de ancho; a los dos lados, laderas muy empinadas sembradas de agujeros de obús."
+  }
+ ],
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "La colina 851",
+   "pos": [
+    643.0,
+    648.0,
+    2.0
+   ],
+   "nombre": "La cima de la 851",
+   "texto": "La última cima de la cresta. La tomaron el 13 de octubre de 1951 los estadounidenses y el batallón francés de la ONU, y con ella acabó la batalla."
+  }
+ ]
+}

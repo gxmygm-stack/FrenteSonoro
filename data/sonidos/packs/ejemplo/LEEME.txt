@@ -1,0 +1,41 @@
+Pack de sonidos de ejemplo de Frente Sonoro
+
+Qué es un pack de sonidos
+
+Un pack de sonidos es una carpeta dentro de data\sonidos\packs que cambia algunos sonidos del juego por otros. Esta carpeta, ejemplo, es un pack de muestra: sirve para probar el sistema y como modelo para hacer el tuyo.
+
+Qué lleva un pack
+
+1. Un archivo pack.json con estos datos: nombre, autor, version, descripcion y licencia. Mira el pack.json de esta carpeta y cópialo.
+2. Los archivos de sonido. Cada archivo se llama exactamente igual que la clave del sonido que sustituye, seguida de la extensión. Valen tres formatos: ogg, wav y flac. Por ejemplo, disparo_fusil.ogg sustituye al disparo del fusil de cerrojo.
+3. Si quieres varias tomas del mismo sonido, para que no suene siempre igual, añade dos guiones bajos y un número: disparo_fusil__2.ogg, disparo_fusil__3.ogg, y así sucesivamente. El juego elige una toma al azar cada vez.
+
+Dónde ver las claves
+
+La lista completa de claves, con la descripción de cada sonido, está en el archivo data\sonidos\catalogo.json. Los nombres de los archivos de serie, en la carpeta data\sonidos\serie, también son las claves. Escribe la clave tal cual: en minúsculas, con guiones bajos y sin cambiar ninguna letra.
+
+Qué pasa con los sonidos que faltan
+
+No hace falta sustituirlos todos. Cualquier sonido que tu pack no traiga se oye con el sonido de serie del juego.
+
+Sonidos que no se pueden cambiar
+
+Las señales de navegación y orientación no se pueden sustituir con un pack: la baliza, los avisos de pared, agua, puerta, escalera y borde, el radar, la ayuda de puntería, el variómetro y el horizonte del avión, el sensor de proximidad, la sonda, el aviso de granada, el peligro y la marca del norte. El propio juego las genera para que siempre suenen igual y se puedan reconocer. Si pones archivos con esas claves, el juego no los usa.
+
+Cómo elegir el pack en el juego
+
+1. Copia la carpeta del pack dentro de data\sonidos\packs.
+2. En el juego, entra en Opciones, luego en Sonido y música, y busca la opción Pack de sonidos.
+3. Elige el pack por su nombre, el que pusiste en pack.json. Para volver a los sonidos originales, elige en esa misma opción los sonidos de serie.
+
+Qué hay en este pack de ejemplo
+
+1. disparo_fusil.ogg, disparo_fusil__2.ogg y disparo_fusil__3.ogg: otro disparo de fusil de cerrojo, más seco, hecho con el modelo físico de arma de fuego, calibre 7,92 milímetros.
+2. ui_mover.ogg: un clic de madera para moverse por los menús.
+3. explosion_granada.ogg: una granada más grave y con más tierra.
+
+Licencia y créditos
+
+Si compartes un pack, pon en pack.json la licencia de los sonidos y el nombre de su autor. Usa solo sonidos que hayas hecho tú o que tengan una licencia que permita compartirlos, como CC0 o CC BY, y si la licencia pide citar al autor, cítalo en la descripción del pack o en un archivo de texto dentro de la carpeta.
+
+Los sonidos de este pack de ejemplo se hicieron por síntesis por modelado físico con el Generador de Sonidos Extendidos, de Héctor J. Benítez Corredera, con licencia MIT. No contienen grabaciones. Se ofrecen con licencia CC0: puedes usarlos y cambiarlos como quieras.

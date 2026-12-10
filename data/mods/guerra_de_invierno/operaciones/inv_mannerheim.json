@@ -1,0 +1,58 @@
+{
+ "id": "inv_mannerheim",
+ "orden": 337,
+ "nombre": "El istmo y Ladoga",
+ "guerra": "segunda_guerra",
+ "descripcion": "Diciembre de 1939 a febrero de 1940: Taipale, Kollaa y Summa. Tres días para que el Ejército Rojo rompa la defensa finlandesa.",
+ "narracion": "30 de noviembre de 1939. Sin declaración de guerra, el Ejército Rojo cruza la frontera de Finlandia. Espera llegar a Helsinki en dos semanas.",
+ "tickets": 160,
+ "batallones": 3,
+ "fases": [
+  {
+   "mapa": "guerra_de_invierno_taipale",
+   "nombre": "El hielo de Taipale",
+   "narracion": "Diciembre de 1939. En el extremo este de la línea, los soviéticos intentan cruzar el río helado junto al lago Ladoga.",
+   "hora": "dia",
+   "clima": "helada_carelia"
+  },
+  {
+   "mapa": "guerra_de_invierno_kollaa",
+   "nombre": "Kollaa aguanta",
+   "narracion": "Al norte del Ladoga, la vía del tren lleva a Kollaa. Los finlandeses tienen orden de no ceder ni un metro.",
+   "hora": "dia",
+   "clima": "ventisca_carelia"
+  },
+  {
+   "mapa": "guerra_de_invierno_summa",
+   "nombre": "La gran ofensiva de Summa",
+   "narracion": "Febrero de 1940. El Ejército Rojo ha aprendido. Tras días de bombardeo sin pausa, ataca el punto más fuerte de la línea Mannerheim.",
+   "hora": "dia",
+   "clima": "helada_carelia"
+  }
+ ],
+ "refuerzos": {
+  "A": {
+   "tipo": "bombarderos",
+   "nombre": "Cazas I-16 bombardeando a baja altura",
+   "sonido": "motor_i16",
+   "alfombra": true,
+   "arma": "bombas_picado",
+   "impactos": 10
+  },
+  "B": {
+   "tipo": "artilleria_pesada",
+   "nombre": "Esquiadores con cócteles molotov",
+   "sonido": "esquis_nieve",
+   "alfombra": false,
+   "arma": "molotov",
+   "impactos": 8,
+   "duracion_s": 30
+  }
+ },
+ "final_A": "La línea Mannerheim se ha roto. En marzo Finlandia firma la paz y cede Carelia, pero sigue siendo un país libre.",
+ "final_B": "La línea aguanta. El invierno y los esquiadores han detenido al Ejército Rojo.",
+ "bandos": {
+  "A": "Unión Soviética",
+  "B": "Finlandia"
+ }
+}

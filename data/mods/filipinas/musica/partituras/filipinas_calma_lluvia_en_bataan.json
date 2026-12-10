@@ -1,0 +1,178 @@
+{
+ "circunstancia": "combate_calma",
+ "nombre": "filipinas_calma_lluvia_en_bataan",
+ "descripcion": "Lluvia en Bataán: la dórico muy lento, cuerdas graves y un pizzicato que cae como gotas sobre las hojas.",
+ "tempo": 56,
+ "tonica": 33,
+ "modo": "DORICO",
+ "compas": 4,
+ "pasos": [
+  [
+   "prog",
+   [
+    [
+     [
+      0,
+      "d"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      6,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      3,
+      "M"
+     ],
+     [
+      5,
+      "d"
+     ],
+     [
+      4,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      2,
+      "d"
+     ],
+     [
+      3,
+      "M"
+     ],
+     [
+      4,
+      "sus4"
+     ]
+    ]
+   ],
+   {
+    "compases_por": 2
+   }
+  ],
+  [
+   "capa_pad",
+   [
+    0,
+    24
+   ],
+   {
+    "lo": 45,
+    "hi": 60,
+    "n": 3,
+    "vel": 0.28,
+    "ataque": 2.5,
+    "rel": 2.0
+   }
+  ],
+  [
+   "capa_bajo",
+   [
+    0,
+    24
+   ],
+   {
+    "lo": 33,
+    "vel": 0.3,
+    "ataque": 2.0,
+    "rel": 2.0
+   }
+  ],
+  [
+   "capa_ostinato",
+   [
+    0,
+    24,
+    "pizz"
+   ],
+   {
+    "lo": 57,
+    "figura": [
+     2,
+     0,
+     4,
+     1,
+     3,
+     0
+    ],
+    "paso": 1.5,
+    "vel": [
+     0.22,
+     0.3
+    ]
+   }
+  ],
+  [
+   "capa_melodia",
+   [
+    4,
+    10,
+    "chelos",
+    48,
+    60
+   ],
+   {
+    "vel": 0.3,
+    "estilo": "lento",
+    "silencio": 0.3,
+    "ataque": 0.5
+   }
+  ],
+  [
+   "capa_melodia",
+   [
+    14,
+    22,
+    "maderas",
+    55,
+    67
+   ],
+   {
+    "vel": 0.28,
+    "estilo": "lento",
+    "silencio": 0.35,
+    "ataque": 0.15
+   }
+  ],
+  [
+   "nota",
+   [
+    "timbal",
+    0,
+    0.5,
+    45,
+    0.18
+   ]
+  ],
+  [
+   "nota",
+   [
+    "timbal",
+    48,
+    0.5,
+    45,
+    0.16
+   ]
+  ]
+ ],
+ "ajustes": {
+  "sonoridad": -23,
+  "lp_max": 1700,
+  "reverb": 0.45
+ }
+}

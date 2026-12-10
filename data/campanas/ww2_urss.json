@@ -1,0 +1,1357 @@
+{
+ "formato": 1,
+ "id": "ww2_urss",
+ "orden": 11,
+ "guerra": "segunda_guerra",
+ "nacion": "urss",
+ "nombre": {
+  "es": "La Gran Guerra Patria",
+  "en": "The Great Patriotic War"
+ },
+ "descripcion": {
+  "es": "De la nieve de Moscú en 1941 a las ruinas del Reichstag en 1945. El sargento Mijaíl Sokolov y su sección de fusileros, con una tiradora de Stalingrado, un ametrallador kazajo, un estudiante con una radio y un viejo brigada, cruzan cuatro años de guerra en el frente del Este.",
+  "en": "From the snows of Moscow in 1941 to the ruins of the Reichstag in 1945. Sergeant Mikhail Sokolov and his rifle section, with a sniper from Stalingrad, a Kazakh machine gunner, a student with a radio and an old sergeant major, live through four years of war on the Eastern Front."
+ },
+ "personajes": [
+  {
+   "id": "sokolov",
+   "nombre": "Sargento Mijaíl Sokolov",
+   "descripcion": {
+    "es": "Protagonista. Jefe de la sección. Maestro de escuela en Tula antes de la guerra; corrige la ortografía de los partes y aprende a mandar a fuerza de perder hombres.",
+    "en": "Protagonist. Section leader. A schoolteacher in Tula before the war; he corrects the spelling in the reports and learns to command by losing men."
+   }
+  },
+  {
+   "id": "orlova",
+   "nombre": "Soldado Anna Orlova",
+   "descripcion": {
+    "es": "Tiradora. Obrera de la fábrica de tractores de Stalingrado, se presenta voluntaria cuando su ciudad arde. Paciente y callada, lleva la cuenta de sus disparos en un cuaderno y nunca presume.",
+    "en": "Sniper. A worker at the Stalingrad tractor factory who volunteers when her city burns. Patient and quiet, she keeps a tally of her shots in a notebook and never boasts."
+   }
+  },
+  {
+   "id": "ajmetov",
+   "nombre": "Cabo Timur Ajmétov",
+   "descripcion": {
+    "es": "Ametrallador kazajo de Almá-Atá, llegado al frente con la 316.ª División del general Panfílov. Echa de menos los caballos y la estepa, y canta en voz baja antes de cada combate.",
+    "en": "A Kazakh machine gunner from Alma-Ata who came to the front with General Panfilov's 316th Division. He misses the horses and the steppe, and sings softly before every fight."
+   }
+  },
+  {
+   "id": "ginzburg",
+   "nombre": "Soldado Yákov «Yasha» Ginzburg",
+   "descripcion": {
+    "es": "Radiotelegrafista. Estudiante de Física de Moscú, diecinueve años y gafas siempre empañadas. Escribe en un cuaderno todo lo que ve, porque cree que alguien tendrá que contarlo.",
+    "en": "Radio operator. A nineteen-year-old physics student from Moscow whose glasses are always fogged. He writes down everything he sees, because he believes someone will have to tell it."
+   }
+  },
+  {
+   "id": "belov",
+   "nombre": "Brigada Kuzmá Belov",
+   "descripcion": {
+    "es": "El starshiná de la sección, veterano de la guerra de 1914 y el mayor de todos. Cocina, reparte tabaco y té, y cuida de los jóvenes como un padre gruñón.",
+    "en": "The section's starshina, a veteran of the 1914 war and the oldest of them all. He cooks, hands out tobacco and tea, and looks after the young ones like a grumbling father."
+   }
+  }
+ ],
+ "prologo": {
+  "es": "Escucha. El viento de octubre silba sobre los campos al oeste de Moscú y golpea la lona de la tienda como un puño. Dentro, una estufa de hierro crepita y huele a tabaco barato y a fieltro mojado. A lo lejos, hacia Volokolamsk, la artillería retumba sin descanso.\nEl sargento Mijaíl Sokolov, maestro de escuela en Tula hasta el verano, limpia el cerrojo de su fusil con un trapo. Cuenta a sus hombres sin levantar la vista: once. Ayer eran catorce.\nTimur Ajmétov, el ametrallador, engrasa su fusil ametrallador en silencio. Vino al frente con la 316.ª División del general Panfílov, desde las estepas de Kazajistán donde se crio entre caballos. Habla poco ruso y canta mucho en kazajo, siempre en voz baja.\nEn un rincón, Yasha Ginzburg, estudiante de Física de diecinueve años, se sube las gafas con los dedos entumecidos y escribe en un cuaderno. «Sargento, ¿cómo se llama este pueblo? Quiero acordarme.»\n«No hace falta acordarse de los pueblos, Yasha. Hace falta acordarse de la gente.»\nEl brigada Kuzmá Belov, que ya hizo la otra guerra, la de mil novecientos catorce, sirve té de una tetera abollada. «Bebed caliente. Mañana vienen los tanques, y el té no espera a nadie.»\nAlguien ríe. Fuera empieza a caer aguanieve sobre las trincheras. Moscú está a poco más de cien kilómetros, y detrás ya no queda sitio adonde retroceder.\nAsí empieza el camino de la sección de Sokolov. Será largo: cuatro inviernos, miles de kilómetros, una ciudad en llamas a orillas del Volga y otra en ruinas al final. Por el camino se les unirá una tiradora que no olvida nada. No todos llegarán.",
+  "en": "Listen. The October wind whistles over the fields west of Moscow and beats against the tent canvas like a fist. Inside, an iron stove crackles, and the air smells of cheap tobacco and wet felt. Far off, towards Volokolamsk, the artillery rumbles without pause.\nSergeant Mikhail Sokolov, a schoolteacher in Tula until the summer, wipes his rifle bolt with a rag. He counts his men without looking up: eleven. Yesterday there were fourteen.\nTimur Akhmetov, the machine gunner, oils his light machine gun in silence. He came to the front with General Panfilov's 316th Division, from the Kazakh steppes where he grew up among horses. He speaks little Russian and sings a lot in Kazakh, always softly.\nIn a corner, Yasha Ginzburg, a nineteen-year-old physics student, pushes up his glasses with numb fingers and writes in a notebook. “Sergeant, what's this village called? I want to remember it.”\n“There's no need to remember villages, Yasha. Remember the people.”\nSergeant Major Kuzma Belov, who fought in the other war, the one in nineteen fourteen, pours tea from a dented kettle. “Drink it hot. The tanks come tomorrow, and tea waits for no one.”\nSomeone laughs. Outside, sleet begins to fall on the trenches. Moscow is little more than a hundred kilometres away, and behind them there is nowhere left to retreat.\nSo begins the road of Sokolov's section. It will be long: four winters, thousands of kilometres, a city in flames on the banks of the Volga and another in ruins at the end. Along the way they will be joined by a sniper who forgets nothing. Not all of them will make it."
+ },
+ "epilogo": {
+  "es": "Dos de mayo de mil novecientos cuarenta y cinco. Berlín ha capitulado. Por primera vez en cuatro años no se oye ningún disparo, y el silencio pesa más que el ruido. Vuelven las cosas pequeñas: un pájaro en un árbol partido, el agua que corre por una calle, unos pasos que no tienen prisa.\nLas paredes del Reichstag están llenas de nombres escritos con carbón, con tiza, con la punta de una bayoneta. Soldados de toda la Unión firman donde pueden: de Kiev, de Taskent, de Arjánguelsk, de Almá-Atá.\nSokolov busca un trozo de pared libre. Escribe despacio, con su letra de maestro, los nombres de la sección: los de los vivos y los de los que se quedaron en el camino. Al final escribe uno más: «Kuzmá Petróvich Belov. De Volokolamsk a aquí.»\nTimur escribe su nombre en kazajo y, debajo, dibuja un caballo pequeño. Yasha copia en su cuaderno todo lo que lee en la pared. «Alguien tendrá que contarlo», dice. «Y quiero que lo cuenten bien.»\nAnna llega la última. Tiene veintidós años y el pelo cortado por ella misma. Escribe solo: «Stalingrado, fábrica de tractores.» Luego se queda mirando esas palabras mucho rato.\n«¿Y ahora qué, sargento?», pregunta Yasha.\nSokolov se guarda el lápiz en el bolsillo. Piensa en su escuela, en las pizarras, en los niños que habrán crecido sin él. Piensa en los millones de personas que ya no volverán a ninguna parte.\n«Ahora volvemos a casa, Yasha. Y aprendemos a vivir con lo que hemos visto.»\nEn algún lugar de la ciudad, alguien toca un acordeón. Es una canción lenta y triste. Nadie la interrumpe.",
+  "en": "The second of May, nineteen forty-five. Berlin has surrendered. For the first time in four years there is not a single shot, and the silence weighs more than the noise. Small things come back: a bird in a shattered tree, water running down a street, footsteps in no hurry.\nThe walls of the Reichstag are covered in names, written in charcoal, in chalk, with the tip of a bayonet. Soldiers from every corner of the Union sign wherever they can: from Kiev, from Tashkent, from Arkhangelsk, from Alma-Ata.\nSokolov looks for a free patch of wall. He writes slowly, in his teacher's hand, the names of the section: the living and those left behind along the way. At the end he adds one more. “Kuzma Petrovich Belov. From Volokolamsk to here.”\nTimur writes his name in Kazakh and draws a small horse underneath. Yasha copies everything he reads on the wall into his notebook. “Someone will have to tell it,” he says. “And I want it told properly.”\nAnna arrives last. She is twenty-two, her hair cut short by her own hand. She writes only: “Stalingrad, tractor factory.” Then she stands looking at those words for a long time.\n“What now, Sergeant?” Yasha asks.\nSokolov puts the pencil in his pocket. He thinks of his school, of the blackboards, of the children who will have grown up without him. He thinks of the millions of people who will never go home anywhere.\n“Now we go home, Yasha. And we learn to live with what we've seen.”\nSomewhere in the city, someone is playing an accordion. It is a slow, sad song. Nobody interrupts it."
+ },
+ "misiones": [
+  {
+   "formato": 1,
+   "id": "ww2_urss_1",
+   "nombre": {
+    "es": "El barro de Volokolamsk",
+    "en": "The Mud of Volokolamsk"
+   },
+   "plantilla": "defensa",
+   "mapa": "h_moscu",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_moscu",
+    "orden": 109,
+    "nombre": "Las puertas de Moscú",
+    "descripcion": "Diciembre de 1941. Cuarenta grados bajo cero: los siberianos contraatacan con esquís y T-34.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "nieve",
+    "tamano": 1400,
+    "semilla": 4997,
+    "relieve": 0.3,
+    "num_banderas": 5,
+    "num_pueblos": 3,
+    "vegetacion": 0.7,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Volokolamsk",
+     "El cruce de Dubosekovo",
+     "Krasnaya Polyana",
+     "Kryukovo",
+     "El canal Moscú-Volga"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Unión Soviética",
+      "nacion": "urss",
+      "vehiculos": {
+       "tanque": "t34_76",
+       "tanque_pesado": "kv1"
+      }
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania",
+      "vehiculos": {
+       "tanque": "panzer_iii"
+      }
+     }
+    },
+    "nombres_pueblos": [
+     "Volokolamsk",
+     "Kryukovo",
+     "Krasnaya Polyana"
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "facil",
+   "bots": {
+    "A": 9,
+    "B": 7
+   },
+   "tickets": {
+    "A": 210,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "defender",
+     "bandera": 0,
+     "segundos": 120
+    },
+    {
+     "tipo": "proteger",
+     "bandera": 0,
+     "segundos": 150,
+     "vida": 900,
+     "clase_objetivo": "deposito",
+     "nombre_objetivo": "Nuestro depósito de munición"
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 12
+    }
+   ],
+   "semilla": 33001,
+   "briefing": {
+    "es": "Finales de octubre de 1941. La 316.ª División de Fusileros defiende Volokolamsk, en la carretera de Moscú. Aguanta la posición del pueblo, protege el depósito de munición del ataque alemán y abate a los atacantes mientras se evacúa a los heridos. El barro frena a los tanques, pero no a la infantería: escucha los motores para saber por dónde llegan.",
+    "en": "Late October 1941. The 316th Rifle Division is defending Volokolamsk on the Moscow road. Hold the village position, protect the ammunition dump from the German attack and cut down the attackers while the wounded are evacuated. The mud slows the tanks but not the infantry: listen to the engines to know where they are coming from."
+   },
+   "hora": "dia",
+   "clima": "lluvia",
+   "capitulo": {
+    "es": "Capítulo 1",
+    "en": "Chapter 1"
+   },
+   "narracion_inicio": {
+    "es": "Llueve aguanieve sobre Volokolamsk. Los caminos son un barro espeso que se traga las botas hasta el tobillo, y cada paso suena a chapoteo cansado. Desde el oeste llega el rugido sordo de los motores alemanes y, a ratos, el silbido de un proyectil que revienta en los huertos.\nEs finales de octubre de mil novecientos cuarenta y uno. La 316.ª División del general Panfílov, llegada de Kazajistán hace pocas semanas, sostiene la carretera que lleva a Moscú.\nEl brigada Belov reparte cartuchos de una caja de madera. «Cinco peines por cabeza. Contadlos, que no hay más.»\nTimur Ajmétov apoya el fusil ametrallador en el alféizar de una casa quemada. «Sargento, en mi tierra no hay este barro. Aquí parece que el suelo quiere comernos.»\n«Pues que se coma también sus tanques», gruñe Belov.\nYasha Ginzburg, con los auriculares torcidos, levanta la mano. «El batallón ordena aguantar la entrada del pueblo y el depósito de munición hasta que salga el último carro de heridos.»\nSokolov asiente. Huele a humo mojado. «Ya lo habéis oído. Nadie se mueve hasta que pase el último carro.»",
+    "en": "Sleet is falling on Volokolamsk. The roads are thick mud that swallows boots to the ankle, and every step is a weary squelch. From the west comes the dull roar of German engines and, now and then, the whistle of a shell bursting in the vegetable gardens.\nIt is late October, nineteen forty-one. General Panfilov's 316th Division, which arrived from Kazakhstan only weeks ago, is holding the road to Moscow.\nSergeant Major Belov hands out cartridges from a wooden crate. “Five clips each. Count them, there aren't any more.”\nTimur Akhmetov rests his machine gun on the sill of a burnt-out house. “Sergeant, we don't have mud like this back home. Here the ground wants to eat us.”\n“Then let it eat their tanks as well,” Belov growls.\nYasha Ginzburg, his headphones askew, raises a hand. “Battalion orders: hold the edge of the village and the ammunition dump until the last cart of wounded is out.”\nSokolov nods. The air smells of wet smoke. “You heard him. Nobody moves until the last cart is through.”"
+   },
+   "narracion_fin": {
+    "es": "El último carro de heridos se pierde por la carretera del este, con las ruedas chirriando en el barro. La sección se retira la última, de casa en casa, mientras el pueblo arde a su espalda. Volokolamsk caerá en pocos días, pero estas horas han servido: detrás de ellos ya está cavada otra línea. Yasha escribe en su cuaderno con letra temblorosa. Belov le pone una mano en el hombro. «Hoy no hemos perdido, chico. Hoy hemos ganado tiempo.»",
+    "en": "The last cart of wounded disappears down the eastern road, its wheels squealing in the mud. The section pulls out last, house by house, while the village burns behind them. Volokolamsk will fall within days, but these hours have counted: another line has already been dug behind them. Yasha writes in his notebook with a shaking hand. Belov rests a hand on his shoulder. “We didn't lose today, lad. Today we bought time.”"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "ww2_urss_2",
+   "nombre": {
+    "es": "Esquís en la noche",
+    "en": "Skis in the Night"
+   },
+   "plantilla": "emboscada",
+   "mapa": "h_moscu",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_moscu",
+    "orden": 109,
+    "nombre": "Las puertas de Moscú",
+    "descripcion": "Diciembre de 1941. Cuarenta grados bajo cero: los siberianos contraatacan con esquís y T-34.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "nieve",
+    "tamano": 1400,
+    "semilla": 4997,
+    "relieve": 0.3,
+    "num_banderas": 5,
+    "num_pueblos": 3,
+    "vegetacion": 0.7,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Volokolamsk",
+     "El cruce de Dubosekovo",
+     "Krasnaya Polyana",
+     "Kryukovo",
+     "El canal Moscú-Volga"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Unión Soviética",
+      "nacion": "urss",
+      "vehiculos": {
+       "tanque": "t34_76",
+       "tanque_pesado": "kv1"
+      }
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania",
+      "vehiculos": {
+       "tanque": "panzer_iii"
+      }
+     }
+    },
+    "nombres_pueblos": [
+     "Volokolamsk",
+     "Kryukovo",
+     "Krasnaya Polyana"
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "facil",
+   "bots": {
+    "A": 10,
+    "B": 8
+   },
+   "tickets": {
+    "A": 210,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "llegar",
+     "bandera": 1,
+     "radio": 30
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 6
+    },
+    {
+     "tipo": "sobrevivir",
+     "segundos": 90
+    }
+   ],
+   "semilla": 33002,
+   "hora": "noche",
+   "clima": "despejado",
+   "clase_recomendada": "apoyo",
+   "briefing": {
+    "es": "Diciembre de 1941, contraofensiva soviética delante de Moscú. De noche y con esquís, llega sin ser visto al cruce de Dubosekovo, tiende la emboscada a la columna alemana en retirada y aguanta su reacción. Espera a que se acerquen antes de abrir fuego: la sorpresa es tu mejor arma.",
+    "en": "December 1941, the Soviet counter-offensive before Moscow. At night and on skis, reach the Dubosekovo crossing unseen, ambush the retreating German column and hold out against their response. Let them come close before you open fire: surprise is your best weapon."
+   },
+   "capitulo": {
+    "es": "Capítulo 2",
+    "en": "Chapter 2"
+   },
+   "narracion_inicio": {
+    "es": "Treinta grados bajo cero. La nieve cruje como cristal bajo los esquís y el aliento se congela en la bufanda. No hay luna, pero las estrellas bastan para ver la línea negra del bosque. Muy lejos ladra un perro en una aldea vacía.\nEs diciembre de mil novecientos cuarenta y uno. El Ejército Rojo ha pasado al contraataque delante de Moscú, y los alemanes, sin ropa de invierno, retroceden por las carreteras heladas. La división del general Panfílov, que murió en noviembre, se llama ahora 8.ª de la Guardia, y persigue a las columnas enemigas hacia el oeste.\nLa sección lleva batas blancas sobre el capote. Timur desliza los esquís sin ruido. «Esto sí lo entiendo. Es como cazar zorros en la estepa.»\nYasha tirita junto a la radio. «Los exploradores dicen que una columna en retirada pasará por el cruce de Dubosekovo antes del alba.»\nSokolov conoce el cruce: allí, en noviembre, cayeron muchos compañeros frente a los tanques. «Esperaremos en la linde del bosque. Nadie dispara hasta que yo lo diga.»\nBelov se frota los guantes. «Y luego, rápido. Con este frío, hasta las balas tienen prisa.»",
+    "en": "Thirty below zero. The snow crunches like glass under the skis, and breath freezes in the scarves. There is no moon, but the stars are enough to make out the black edge of the forest. Far away, a dog barks in an empty village.\nIt is December, nineteen forty-one. The Red Army has gone over to the counter-attack before Moscow, and the Germans, without winter clothing, are falling back along the frozen roads. The division of General Panfilov, who was killed in November, is now called the 8th Guards, and it is chasing the enemy columns westwards.\nThe section wears white smocks over their greatcoats. Timur glides on his skis without a sound. “This I understand. It's like hunting foxes on the steppe.”\nYasha shivers beside the radio. “The scouts say a retreating column will pass the Dubosekovo crossing before dawn.”\nSokolov knows that crossing: in November, many comrades fell there in front of the tanks. “We wait at the edge of the forest. Nobody fires until I say so.”\nBelov rubs his gloves together. “And then, fast. In this cold even the bullets are in a hurry.”"
+   },
+   "narracion_fin": {
+    "es": "Cuando el sol rojo asoma sobre la nieve, el cruce está en silencio. Hay camiones parados con el motor helado y caballos que relinchan sin dueño. Timur se acerca a uno y le habla en kazajo hasta que el animal se calma. Yasha informa por radio con voz ronca: «Cruce despejado. Seguimos hacia el oeste.» Es la primera vez desde junio que esas palabras salen de su radio. Nadie lo celebra; hace demasiado frío. Pero todos lo han oído.",
+    "en": "When the red sun rises over the snow, the crossing is silent. Lorries stand with frozen engines, and riderless horses whinny. Timur goes up to one and speaks to it in Kazakh until it calms down. Yasha reports over the radio in a hoarse voice: “Crossing clear. Moving on westwards.” It is the first time since June that those words have come out of his radio. Nobody celebrates; it is too cold. But everyone heard it."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "ww2_urss_3",
+   "nombre": {
+    "es": "La cota ciento dos",
+    "en": "Height One Hundred and Two"
+   },
+   "plantilla": "supervivencia",
+   "mapa": "h_stalingrado",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_stalingrado",
+    "orden": 110,
+    "nombre": "Stalingrado",
+    "descripcion": "Otoño de 1942. Cada casa es una fortaleza: los soldados se disputan la ciudad piso a piso a orillas del Volga.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "puerto",
+    "paisaje": "ruinas",
+    "tamano": 1400,
+    "semilla": 11572,
+    "relieve": 0.3,
+    "num_banderas": 8,
+    "num_pueblos": 6,
+    "vegetacion": 0.2,
+    "aviacion": true,
+    "armada": true,
+    "blindados": true,
+    "nombres_banderas": [
+     "Embarcadero del Volga",
+     "La casa de Pávlov",
+     "El molino de Gerhardt",
+     "La plaza del Primero de Mayo",
+     "El elevador de grano",
+     "Mamáyev Kurgán",
+     "La estación central",
+     "La fábrica de tractores"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Unión Soviética",
+      "nacion": "urss",
+      "vehiculos": {
+       "tanque": "t34_76",
+       "lanzacohetes_movil": "katiusha"
+      }
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania"
+     }
+    },
+    "nombres_pueblos": [
+     "Barrio central",
+     "Barrio de las fábricas",
+     "Barrio sur",
+     "Krasny Oktyabr",
+     "Barrikady",
+     "Spartanovka"
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "normal",
+   "bots": {
+    "A": 12,
+    "B": 14
+   },
+   "tickets": {
+    "A": 150,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "sobrevivir",
+     "segundos": 240
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 20
+    }
+   ],
+   "semilla": 33003,
+   "briefing": {
+    "es": "Stalingrado, septiembre de 1942. La 13.ª División de la Guardia acaba de cruzar el Volga y un regimiento ha recuperado la cima de Mamáyev Kurgán. Resiste en la colina las oleadas de contraataques alemanes y abate a todos los enemigos que puedas. El viento arrastra humo y polvo: fíate del oído.",
+    "en": "Stalingrad, September 1942. The 13th Guards Division has just crossed the Volga, and one regiment has retaken the summit of Mamayev Kurgan. Hold the hill against waves of German counter-attacks and bring down as many enemies as you can. The wind carries smoke and dust: trust your ears."
+   },
+   "hora": "dia",
+   "clima": "viento",
+   "capitulo": {
+    "es": "Capítulo 3",
+    "en": "Chapter 3"
+   },
+   "narracion_inicio": {
+    "es": "De noche, el Volga suena como un animal enorme y negro. Las barcas cruzan bajo las bengalas, y cada vez que una se enciende, el río entero se vuelve blanco y empiezan los disparos. El agua salta alrededor. Alguien rema con la culata del fusil.\nSeptiembre de mil novecientos cuarenta y dos. Sokolov, Timur, Yasha y Belov salieron en verano del hospital y del depósito de reemplazos, y ahora pertenecen a la 13.ª División de Fusileros de la Guardia del general Rodímtsev, que cruza el río para salvar Stalingrado. La ciudad arde de punta a punta. Huele a petróleo quemado y a polvo de ladrillo.\nNada más pisar la orilla llega la orden: subir a Mamáyev Kurgán, la cota ciento dos, la colina que domina el río y que los alemanes acaban de tomar. Un regimiento de la división debe recuperar la cima y sostenerla.\nBelov escupe ceniza. «Una colina. Siempre es una colina.»\nYasha grita por encima del estruendo. «¡Los nuestros están arriba! ¡Hay que aguantar hasta que se atrinchere el resto!»\nTimur encaja el primer disco en el fusil ametrallador. «Pues aguantemos.»",
+    "en": "At night the Volga sounds like a huge black animal. The boats cross under the flares, and every time one bursts into light the whole river turns white and the shooting starts. Water leaps all around. Someone is paddling with his rifle butt.\nSeptember, nineteen forty-two. Sokolov, Timur, Yasha and Belov came out of hospital and the replacement depot over the summer, and they now belong to General Rodimtsev's 13th Guards Rifle Division, which is crossing the river to save Stalingrad. The city is burning from end to end. It smells of burning oil and brick dust.\nThe moment they step ashore the order comes: climb Mamayev Kurgan, Height one hundred and two, the hill that commands the river and that the Germans have just taken. One of the division's regiments must retake the summit and hold it.\nBelov spits out ash. “A hill. It's always a hill.”\nYasha shouts over the din. “Our lot are up top! We have to hold until the rest dig in!”\nTimur slots the first drum into the machine gun. “Then let's hold.”"
+   },
+   "narracion_fin": {
+    "es": "Al caer la tarde, la cima sigue en manos soviéticas, si se puede llamar cima a ese campo de cráteres donde no queda ni una brizna de hierba. La tierra está tan removida que parece arada. Timur tiene las manos quemadas por el cañón del arma. Belov cuenta a la sección dos veces, en voz baja, y la segunda vez no dice el número. Sokolov mira abajo, hacia el Volga. «Mientras sigamos aquí arriba, el río es nuestro.»",
+    "en": "By evening the summit is still in Soviet hands, if a field of craters without a single blade of grass can be called a summit. The earth is so churned it looks ploughed. Timur's hands are burnt from the gun barrel. Belov counts the section twice, under his breath, and the second time he doesn't say the number. Sokolov looks down towards the Volga. “As long as we're up here, the river is ours.”"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "ww2_urss_4",
+   "nombre": {
+    "es": "El silo",
+    "en": "The Silo"
+   },
+   "plantilla": "francotirador",
+   "mapa": "h_stalingrado",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_stalingrado",
+    "orden": 110,
+    "nombre": "Stalingrado",
+    "descripcion": "Otoño de 1942. Cada casa es una fortaleza: los soldados se disputan la ciudad piso a piso a orillas del Volga.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "puerto",
+    "paisaje": "ruinas",
+    "tamano": 1400,
+    "semilla": 11572,
+    "relieve": 0.3,
+    "num_banderas": 8,
+    "num_pueblos": 6,
+    "vegetacion": 0.2,
+    "aviacion": true,
+    "armada": true,
+    "blindados": true,
+    "nombres_banderas": [
+     "Embarcadero del Volga",
+     "La casa de Pávlov",
+     "El molino de Gerhardt",
+     "La plaza del Primero de Mayo",
+     "El elevador de grano",
+     "Mamáyev Kurgán",
+     "La estación central",
+     "La fábrica de tractores"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Unión Soviética",
+      "nacion": "urss",
+      "vehiculos": {
+       "tanque": "t34_76",
+       "lanzacohetes_movil": "katiusha"
+      }
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania"
+     }
+    },
+    "nombres_pueblos": [
+     "Barrio central",
+     "Barrio de las fábricas",
+     "Barrio sur",
+     "Krasny Oktyabr",
+     "Barrikady",
+     "Spartanovka"
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "normal",
+   "bots": {
+    "A": 12,
+    "B": 14
+   },
+   "tickets": {
+    "A": 150,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "puesto_tirador",
+     "bandera": 4
+    },
+    {
+     "tipo": "contener",
+     "bandera": 4,
+     "cantidad": 8,
+     "oleada": 5,
+     "cada": 40,
+     "segundos": 420
+    }
+   ],
+   "semilla": 33004,
+   "clase_recomendada": "reconocimiento",
+   "hora": "atardecer",
+   "clima": "despejado",
+   "briefing": {
+    "es": "Stalingrado, septiembre de 1942. Guardias e infantes de marina defienden el elevador de grano, en el sur de la ciudad. Sube a lo más alto del silo y, con el fusil de precisión, frena las oleadas alemanas que avanzan hacia la torre. Si alguna llega a la entrada, la posición caerá.",
+    "en": "Stalingrad, September 1942. Guardsmen and naval infantry are defending the grain elevator in the south of the city. Climb to the top of the silo and use your sniper rifle to stop the German waves advancing on the tower. If any of them reach the entrance, the position will fall."
+   },
+   "capitulo": {
+    "es": "Capítulo 4",
+    "en": "Chapter 4"
+   },
+   "narracion_inicio": {
+    "es": "El elevador de grano es una torre de hormigón gris que se ve desde todo el sur de la ciudad. Dentro, el trigo arde despacio y el humo es tan espeso que casi se mastica. Se oye toser en todos los pisos. Fuera, los motores de los tanques alemanes rodean la torre como lobos.\nLa sección ha cruzado media ciudad cargada de cajas de munición para los guardias de la 35.ª División y los infantes de marina que defienden el silo. Con ellos llega alguien nuevo: una muchacha delgada con un fusil Mosin con mira telescópica, la soldado Anna Orlova. Trabajaba en la fábrica de tractores. Se presentó voluntaria cuando bombardearon su barrio.\nBelov la mira de arriba abajo. «¿Cuántos años tienes, hija?»\n«Los suficientes para ver de lejos, camarada brigada.»\nUn infante de marina con camiseta a rayas señala la escalera. «Desde arriba del todo se ve hasta la estación. Si los frenas allí, no llegan a la puerta.»\nAnna sube los escalones de dos en dos. Sokolov la sigue con la mirada. «Yasha, sube con ella y con la radio. Los demás cubrimos la entrada.»",
+    "en": "The grain elevator is a grey concrete tower visible from the whole south of the city. Inside, the wheat smoulders and the smoke is so thick you can almost chew it. Coughing echoes on every floor. Outside, the engines of German tanks circle the tower like wolves.\nThe section has crossed half the city carrying crates of ammunition for the Guardsmen of the 35th Division and the naval infantry defending the silo. With them comes someone new: a slight young woman carrying a Mosin rifle with a telescopic sight, Private Anna Orlova. She worked at the tractor factory. She volunteered when her neighbourhood was bombed.\nBelov looks her up and down. “How old are you, girl?”\n“Old enough to see a long way, Comrade Sergeant Major.”\nA marine in a striped vest points to the stairs. “From the very top you can see as far as the station. Stop them there and they never reach the door.”\nAnna takes the steps two at a time. Sokolov watches her go. “Yasha, go up with her and the radio. The rest of us cover the entrance.”"
+   },
+   "narracion_fin": {
+    "es": "Al anochecer, los atacantes se retiran entre el humo. En lo alto del silo, Anna baja la mira y respira por primera vez en horas. Ha llevado la cuenta en un cuaderno pequeño, con rayitas. Yasha la mira escribir y no pregunta nada. Belov sube con una lata de agua tibia. «Toma. Hoy te la has ganado.» En pocos días, los defensores tendrán que abrirse paso fuera de la torre en ruinas. Pero hoy, el silo ha aguantado.",
+    "en": "At nightfall the attackers fall back through the smoke. At the top of the silo, Anna lowers her sight and breathes for the first time in hours. She has kept count in a small notebook, with little strokes. Yasha watches her write and asks nothing. Belov climbs up with a tin of lukewarm water. “Here. You've earned it today.” Within days the defenders will have to fight their way out of the ruined tower. But today, the silo held."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "ww2_urss_5",
+   "nombre": {
+    "es": "La casa del sargento Pávlov",
+    "en": "Sergeant Pavlov's House"
+   },
+   "plantilla": "asalto",
+   "mapa": "h_stalingrado",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_stalingrado",
+    "orden": 110,
+    "nombre": "Stalingrado",
+    "descripcion": "Otoño de 1942. Cada casa es una fortaleza: los soldados se disputan la ciudad piso a piso a orillas del Volga.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "puerto",
+    "paisaje": "ruinas",
+    "tamano": 1400,
+    "semilla": 11572,
+    "relieve": 0.3,
+    "num_banderas": 8,
+    "num_pueblos": 6,
+    "vegetacion": 0.2,
+    "aviacion": true,
+    "armada": true,
+    "blindados": true,
+    "nombres_banderas": [
+     "Embarcadero del Volga",
+     "La casa de Pávlov",
+     "El molino de Gerhardt",
+     "La plaza del Primero de Mayo",
+     "El elevador de grano",
+     "Mamáyev Kurgán",
+     "La estación central",
+     "La fábrica de tractores"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Unión Soviética",
+      "nacion": "urss",
+      "vehiculos": {
+       "tanque": "t34_76",
+       "lanzacohetes_movil": "katiusha"
+      }
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania"
+     }
+    },
+    "nombres_pueblos": [
+     "Barrio central",
+     "Barrio de las fábricas",
+     "Barrio sur",
+     "Krasny Oktyabr",
+     "Barrikady",
+     "Spartanovka"
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "normal",
+   "bots": {
+    "A": 14,
+    "B": 16
+   },
+   "tickets": {
+    "A": 150,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "capturar",
+     "bandera": 1
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 2
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 3
+    },
+    {
+     "tipo": "defender",
+     "bandera": 3,
+     "segundos": 90
+    }
+   ],
+   "semilla": 33005,
+   "briefing": {
+    "es": "Stalingrado, finales de septiembre de 1942. Con la noche, toma la casa de Pávlov, el molino de Gerhardt y la plaza del Primero de Mayo, y aguanta en la plaza el contraataque. Es la guerra de las ruinas: habitación por habitación, con granadas y subfusiles, y con el enemigo siempre a pocos metros.",
+    "en": "Stalingrad, late September 1942. Under cover of darkness, take Pavlov's House, Gerhardt's Mill and the First of May Square, then hold the square against the counter-attack. This is war in the ruins: room by room, with grenades and submachine guns, the enemy always a few metres away."
+   },
+   "hora": "noche",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 5",
+    "en": "Chapter 5"
+   },
+   "narracion_inicio": {
+    "es": "En el centro de Stalingrado ya no hay calles, solo montañas de ladrillo y esqueletos de edificios. Se oye el goteo de las tuberías rotas, el chasquido de los cristales bajo las botas y, de vez en cuando, una voz en alemán a pocos metros, al otro lado de una pared.\nEs finales de septiembre. Junto a la plaza del 9 de Enero, una casa de cuatro pisos sigue en pie y domina todo el barrio. El 42.º Regimiento de la Guardia ha mandado a un grupo pequeño, al mando del sargento Yákov Pávlov, a tomarla. La sección de Sokolov debe limpiar los alrededores para que puedan quedarse: la casa, el molino y la plaza que hay más allá.\nEl general Chuikov lo ha dicho claro: hay que pegarse al enemigo, tan cerca que sus aviones no puedan bombardear sin alcanzar a los suyos.\nAnna se ajusta el gorro. «Conozco este barrio. Había una fuente donde jugaban los niños.»\nTimur la mira. «Volverán a jugar.»\nBelov reparte granadas. «Primero la granada, luego tú. Siempre en ese orden.»",
+    "en": "In the centre of Stalingrad there are no streets any more, only mountains of brick and the skeletons of buildings. You can hear broken pipes dripping, glass crunching under boots and, now and then, a German voice a few metres away on the other side of a wall.\nIt is late September. Beside the Ninth of January Square, a four-storey house is still standing and dominates the whole district. The 42nd Guards Regiment has sent a small group under Sergeant Yakov Pavlov to take it. Sokolov's section must clear the surroundings so they can stay: the house, the mill and the square beyond.\nGeneral Chuikov has made it clear: stay close to the enemy, so close that his planes cannot bomb without hitting their own.\nAnna straightens her cap. “I know this neighbourhood. There was a fountain where the children played.”\nTimur looks at her. “They'll play there again.”\nBelov hands out grenades. “Grenade first, then you. Always in that order.”"
+   },
+   "narracion_fin": {
+    "es": "Al amanecer, desde la casa de cuatro pisos llegan golpes de pico y pala: los hombres de Pávlov abren troneras y minan los accesos. Pronto llegarán más soldados, con ametralladoras y fusiles antitanque, de muchos pueblos distintos de la Unión. Aguantarán allí casi dos meses. Anna mira el barrio vacío, donde estaba la fuente. Sokolov le da un trozo de pan duro. «Come. Esta casa ya no se la llevan.»",
+    "en": "At dawn, the sound of picks and shovels comes from the four-storey house: Pavlov's men are knocking out firing slits and mining the approaches. Soon more soldiers will arrive, with machine guns and anti-tank rifles, from many different peoples of the Union. They will hold out there for almost two months. Anna looks out over the empty district where the fountain used to be. Sokolov hands her a piece of stale bread. “Eat. They won't take this house now.”"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "ww2_urss_6",
+   "nombre": {
+    "es": "La nave número siete",
+    "en": "Workshop Number Seven"
+   },
+   "plantilla": "duelo",
+   "mapa": "h_stalingrado",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_stalingrado",
+    "orden": 110,
+    "nombre": "Stalingrado",
+    "descripcion": "Otoño de 1942. Cada casa es una fortaleza: los soldados se disputan la ciudad piso a piso a orillas del Volga.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "puerto",
+    "paisaje": "ruinas",
+    "tamano": 1400,
+    "semilla": 11572,
+    "relieve": 0.3,
+    "num_banderas": 8,
+    "num_pueblos": 6,
+    "vegetacion": 0.2,
+    "aviacion": true,
+    "armada": true,
+    "blindados": true,
+    "nombres_banderas": [
+     "Embarcadero del Volga",
+     "La casa de Pávlov",
+     "El molino de Gerhardt",
+     "La plaza del Primero de Mayo",
+     "El elevador de grano",
+     "Mamáyev Kurgán",
+     "La estación central",
+     "La fábrica de tractores"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Unión Soviética",
+      "nacion": "urss",
+      "vehiculos": {
+       "tanque": "t34_76",
+       "lanzacohetes_movil": "katiusha"
+      }
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania"
+     }
+    },
+    "nombres_pueblos": [
+     "Barrio central",
+     "Barrio de las fábricas",
+     "Barrio sur",
+     "Krasny Oktyabr",
+     "Barrikady",
+     "Spartanovka"
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "normal",
+   "bots": {
+    "A": 1,
+    "B": 7
+   },
+   "tickets": {
+    "A": 150,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "sigilo",
+     "bandera": 4,
+     "radio": 40
+    },
+    {
+     "tipo": "contrafrancotirador",
+     "bandera": 7,
+     "cantidad": 1
+    },
+    {
+     "tipo": "eliminar_oficial",
+     "bandera": 7,
+     "nombre_objetivo": "el observador de artillería"
+    }
+   ],
+   "semilla": 33006,
+   "clase_recomendada": "reconocimiento",
+   "hora": "noche",
+   "clima": "niebla",
+   "sigilo": true,
+   "guardias": true,
+   "alarma": "refuerzos",
+   "refuerzos": 3,
+   "briefing": {
+    "es": "Stalingrado, noviembre de 1942. Sola, de noche y con niebla, pasa sin ser vista junto al viejo elevador de grano, localiza al tirador alemán que domina la fábrica de tractores y neutralízalo, y después acaba con su observador de artillería. Un solo error y te descubrirán: muévete agachada y escucha antes de disparar.",
+    "en": "Stalingrad, November 1942. Alone, at night and in fog, slip unseen past the old grain elevator, find and neutralise the German sniper who dominates the tractor factory, and then deal with his artillery observer. One mistake and you will be found: stay low and listen before you shoot."
+   },
+   "capitulo": {
+    "es": "Capítulo 6",
+    "en": "Chapter 6"
+   },
+   "narracion_inicio": {
+    "es": "Noviembre. La primera nieve cae sobre las ruinas y amortigua todos los sonidos. Por eso se oye tan bien el disparo único que llega cada mañana desde la fábrica de tractores, y el silencio que viene después.\nUn tirador alemán caza a los soldados que cruzan los patios. Lleva ya demasiados. En las trincheras se cuentan historias de un gran duelo entre Vasili Záitsev y un as enemigo; nadie sabe cuánto hay de verdad en ellas. Esto no es una historia: es la fábrica donde Anna Orlova trabajaba antes de la guerra.\n«Conozco cada nave», le dice a Sokolov en voz baja. «Sé dónde da el sol por la mañana y dónde queda la sombra.»\n«Él también lo sabe.»\n«Por eso iré de noche, con la niebla. Tiene un observador que guía a su artillería. Si cae uno, el otro se queda ciego.»\nYasha le ofrece una linterna por costumbre, se da cuenta de lo absurdo y se ríe nervioso. Belov le cose un desgarrón de la bata blanca. Timur no dice nada; le pone en la mano un terrón de azúcar.\nAnna se cuelga el fusil y desaparece entre los escombros.",
+    "en": "November. The first snow falls on the ruins and muffles every sound. That is why the single shot that comes each morning from the tractor factory is so easy to hear, and the silence afterwards.\nA German sniper is hunting the soldiers who cross the yards. He has already taken too many. In the trenches there are stories of a great duel between Vasily Zaitsev and an enemy ace; nobody knows how much of them is true. This is not a story: this is the factory where Anna Orlova worked before the war.\n“I know every workshop,” she tells Sokolov quietly. “I know where the morning sun falls and where the shadow stays.”\n“So does he.”\n“That's why I'll go at night, in the fog. He has an observer directing his artillery. If one goes down, the other is blind.”\nYasha offers her a torch out of habit, realises how absurd that is and laughs nervously. Belov stitches a tear in her white smock. Timur says nothing; he presses a lump of sugar into her hand.\nAnna slings her rifle and vanishes into the rubble."
+   },
+   "narracion_fin": {
+    "es": "Antes del alba, Anna vuelve arrastrándose por la misma zanja, con la bata gris de hollín. No cuenta nada. Escribe dos rayitas en el cuaderno y, al lado, por primera vez, unas palabras: «Nave siete.» Pocos días después, el diecinueve de noviembre, el suelo tiembla al norte y al sur de la ciudad: empieza la Operación Urano. Yasha lo oye por la radio antes que nadie. «Los están rodeando. A todos.»",
+    "en": "Before dawn Anna crawls back along the same trench, her smock grey with soot. She says nothing. She makes two strokes in her notebook and, next to them, for the first time, a few words: “Workshop seven.” A few days later, on the nineteenth of November, the ground shakes north and south of the city: Operation Uranus has begun. Yasha hears it on the radio before anyone else. “They're being surrounded. All of them.”"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "ww2_urss_7",
+   "nombre": {
+    "es": "Trigo y acero",
+    "en": "Wheat and Steel"
+   },
+   "plantilla": "cazacarros",
+   "mapa": "h_prokhorovka",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_prokhorovka",
+    "orden": 111,
+    "nombre": "Prójorovka",
+    "descripcion": "12 de julio de 1943. La gran batalla de carros de Kursk: cientos de T-34 cargan contra los Tiger por la estepa.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "estepa",
+    "tamano": 1800,
+    "semilla": 11822,
+    "relieve": 0.2,
+    "num_banderas": 6,
+    "num_pueblos": 2,
+    "vegetacion": 0.2,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "El terraplén del ferrocarril",
+     "El koljós Oktyabrsky",
+     "La cota 252,2",
+     "El granjero de Storozhevoye",
+     "Prójorovka",
+     "El río Psel"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Alemania",
+      "nacion": "alemania",
+      "vehiculos": {
+       "tanque": "tiger_i",
+       "tanque_pesado": "panther"
+      }
+     },
+     "B": {
+      "nombre": "Unión Soviética",
+      "nacion": "urss"
+     }
+    },
+    "nombres_pueblos": [
+     "Prójorovka",
+     "Storozhevoye"
+    ]
+   },
+   "equipo_jugador": "B",
+   "dificultad": "dificil",
+   "bots": {
+    "B": 16,
+    "A": 23
+   },
+   "tickets": {
+    "B": 112,
+    "A": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "destruir_vehiculos",
+     "cantidad": 3
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 4
+    }
+   ],
+   "semilla": 33007,
+   "briefing": {
+    "es": "Prójorovka, 12 de julio de 1943, en plena batalla de Kursk. La infantería del 5.º Ejército de la Guardia defiende los accesos a la estación. Destruye los blindados alemanes que lleguen a la línea, mejor por el costado o por detrás, y asegura Prójorovka. La tormenta de la tarde convertirá el suelo en barro.",
+    "en": "Prokhorovka, 12 July 1943, at the height of the Battle of Kursk. The infantry of the 5th Guards Army is defending the approaches to the station. Destroy the German armour that reaches the line, preferably from the side or rear, and secure Prokhorovka. The afternoon storm will turn the ground to mud."
+   },
+   "hora": "dia",
+   "clima": "tormenta",
+   "capitulo": {
+    "es": "Capítulo 7",
+    "en": "Chapter 7"
+   },
+   "narracion_inicio": {
+    "es": "Doce de julio de mil novecientos cuarenta y tres. Amanece caliente sobre la estepa de Kursk. El trigo llega a la cintura y huele a polvo y a gasóleo. Y luego empieza el ruido: cientos de motores a la vez, un rugido que no viene de ningún sitio y de todos, que hace vibrar el casco y los dientes.\nLa división de la sección forma ahora parte del 5.º Ejército de la Guardia, cavado en los campos junto a Prójorovka. Delante, el II Cuerpo Panzer de las SS intenta abrirse paso hacia la estación. Detrás, los T-34 del 5.º Ejército de Tanques de la Guardia salen a su encuentro a toda velocidad, para acortar la distancia con los Tiger.\nTimur ha cambiado la ametralladora por un fusil antitanque, largo como un remo. Belov le carga los cartuchos. «Al costado, Timur. Nunca de frente.»\nAnna vigila el trigo por la mira. «Viene infantería detrás de los blindados.»\nYasha grita, y por primera vez su voz no tiembla. «¡Orden: destruir los blindados que lleguen a la línea y asegurar Prójorovka!»\nPor el oeste el cielo se oscurece. Va a haber tormenta. Sokolov se ajusta el casco. «Que llueva. El barro también lucha.»",
+    "en": "The twelfth of July, nineteen forty-three. Dawn comes hot over the Kursk steppe. The wheat is waist-high and smells of dust and diesel. And then the noise begins: hundreds of engines at once, a roar that comes from nowhere and everywhere, rattling helmets and teeth.\nThe section's division is now part of the 5th Guards Army, dug into the fields beside Prokhorovka. Ahead, the II SS Panzer Corps is trying to force its way to the station. Behind, the T-34s of the 5th Guards Tank Army race out to meet them at full speed, to close the distance with the Tigers.\nTimur has swapped his machine gun for an anti-tank rifle as long as an oar. Belov loads the cartridges for him. “The side, Timur. Never head-on.”\nAnna watches the wheat through her scope. “There's infantry behind the armour.”\nYasha shouts, and for the first time his voice does not shake. “Orders: destroy any armour that reaches the line and secure Prokhorovka!”\nTo the west the sky is darkening. A storm is coming. Sokolov tightens his helmet. “Let it rain. The mud fights too.”"
+   },
+   "narracion_fin": {
+    "es": "Al anochecer, la estepa está sembrada de hierros que arden. Los dos bandos han perdido muchísimo y ninguno ha pasado. La lluvia cae sobre los carros quemados con un siseo que no se olvida. Belov se sienta junto a Timur, que tiene la cara negra de pólvora. «¿Cuántos, hijo?» «No lo sé, brigada. No quiero saberlo.» Yasha escribe a la luz de los relámpagos. Al día siguiente, el mando alemán suspende su ofensiva. Ya no volverá a atacar así en el Este.",
+    "en": "By nightfall the steppe is strewn with burning iron. Both sides have lost a great deal, and neither has broken through. Rain falls on the burnt-out tanks with a hiss no one forgets. Belov sits down beside Timur, whose face is black with powder. “How many, son?” “I don't know, Sergeant Major. I don't want to know.” Yasha writes by the light of the lightning. The next day the German command calls off its offensive. It will never attack like this in the East again."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "ww2_urss_8",
+   "nombre": {
+    "es": "Los tejados de Bobruisk",
+    "en": "The Rooftops of Bobruisk"
+   },
+   "plantilla": "contrafrancotirador",
+   "mapa": "h_bagration",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_bagration",
+    "orden": 112,
+    "nombre": "Operación Bagration",
+    "descripcion": "Junio de 1944. El Ejército Rojo rompe el frente en Bielorrusia entre pantanos y bosques.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "",
+    "tamano": 1600,
+    "semilla": 8991,
+    "relieve": 0.25,
+    "num_banderas": 5,
+    "num_pueblos": 3,
+    "vegetacion": 0.8,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Los pantanos del Berézina",
+     "Bobruisk",
+     "El puente de la carretera",
+     "Vítebsk",
+     "La estación de Minsk"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Unión Soviética",
+      "nacion": "urss"
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania"
+     }
+    },
+    "nombres_pueblos": [
+     "Bobruisk",
+     "Vítebsk",
+     "Minsk"
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "dificil",
+   "bots": {
+    "A": 14,
+    "B": 20
+   },
+   "tickets": {
+    "A": 112,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "contrafrancotirador",
+     "bandera": 1,
+     "cantidad": 4
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 1
+    }
+   ],
+   "semilla": 33008,
+   "clase_recomendada": "reconocimiento",
+   "hora": "dia",
+   "clima": "despejado",
+   "briefing": {
+    "es": "Bobruisk, finales de junio de 1944, durante la Operación Bagration. Varios tiradores alemanes escondidos en lo alto frenan el avance de tu compañía. Localízalos por el sonido de sus disparos, neutralízalos uno a uno y toma Bobruisk. No te quedes quieto en campo abierto.",
+    "en": "Bobruisk, late June 1944, during Operation Bagration. Several German snipers hidden up high are holding up your company. Locate them by the sound of their shots, neutralise them one by one and take Bobruisk. Don't stand still in the open."
+   },
+   "capitulo": {
+    "es": "Capítulo 8",
+    "en": "Chapter 8"
+   },
+   "narracion_inicio": {
+    "es": "Bielorrusia, finales de junio de mil novecientos cuarenta y cuatro. Hace calor y zumban los mosquitos de los pantanos. Hace una semana, la sección cruzó ciénagas que el enemigo creía intransitables, por caminos de troncos que los zapadores tendían de noche. Se oía crujir la madera bajo las ruedas de los cañones y chapotear a los caballos.\nLa Operación Bagration avanza más deprisa que ninguna ofensiva anterior. El 1.º Frente Bielorruso ha cercado Bobruisk, y dentro de la ciudad hay miles de soldados alemanes atrapados junto al río Berézina.\nPero la sección no puede avanzar por la calle principal: alguien dispara desde los tejados. Un tiro, una baja, silencio.\nAnna, que ahora lleva galones de sargento menor, se tumba detrás de un carro volcado. «Son varios. Uno en el campanario, otro en el depósito de agua. Los demás cambian de sitio.»\nBelov se seca el sudor de la frente. «Tú que tienes buen oído, cuéntalos.»\nSokolov le pasa los prismáticos a Yasha. «Marca cada disparo en el plano. Cuando sepamos dónde están todos, entramos.»",
+    "en": "Belorussia, late June, nineteen forty-four. It is hot and the swamp mosquitoes are whining. A week ago the section crossed marshes the enemy thought impassable, along log roads the sappers laid at night. You could hear the timber creak under the gun wheels and the horses splashing.\nOperation Bagration is advancing faster than any offensive before it. The 1st Belorussian Front has encircled Bobruisk, and inside the town thousands of German soldiers are trapped beside the Berezina river.\nBut the section cannot advance up the main street: someone is firing from the rooftops. One shot, one casualty, silence.\nAnna, now wearing the stripes of a junior sergeant, drops down behind an overturned cart. “There are several. One in the bell tower, another in the water tower. The rest keep moving.”\nBelov wipes the sweat from his brow. “You've got the good ears. Count them.”\nSokolov passes the binoculars to Yasha. “Mark every shot on the map. Once we know where they all are, we go in.”"
+   },
+   "narracion_fin": {
+    "es": "Al caer el último tirador, las calles de Bobruisk se llenan de soldados soviéticos y de vecinos que salen de los sótanos con los ojos entornados por la luz. Una anciana le da a Belov un huevo cocido envuelto en un pañuelo, y él se lo pasa a Yasha sin decir nada. Esa noche, el cerco se cierra del todo. Belov se sienta a fumar junto a Sokolov. «Tres años para volver aquí, Misha. Ahora iremos rápido.»",
+    "en": "When the last sniper falls, the streets of Bobruisk fill with Soviet soldiers and with townspeople coming up from the cellars, squinting at the light. An old woman gives Belov a boiled egg wrapped in a handkerchief, and he passes it to Yasha without a word. That night the encirclement closes completely. Belov sits down to smoke beside Sokolov. “Three years to get back here, Misha. Now we'll move fast.”"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "ww2_urss_9",
+   "nombre": {
+    "es": "El piloto del Ilyushin",
+    "en": "The Ilyushin Pilot"
+   },
+   "plantilla": "rescate",
+   "mapa": "h_bagration",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_bagration",
+    "orden": 112,
+    "nombre": "Operación Bagration",
+    "descripcion": "Junio de 1944. El Ejército Rojo rompe el frente en Bielorrusia entre pantanos y bosques.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "",
+    "tamano": 1600,
+    "semilla": 8991,
+    "relieve": 0.25,
+    "num_banderas": 5,
+    "num_pueblos": 3,
+    "vegetacion": 0.8,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Los pantanos del Berézina",
+     "Bobruisk",
+     "El puente de la carretera",
+     "Vítebsk",
+     "La estación de Minsk"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Unión Soviética",
+      "nacion": "urss"
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania"
+     }
+    },
+    "nombres_pueblos": [
+     "Bobruisk",
+     "Vítebsk",
+     "Minsk"
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "dificil",
+   "bots": {
+    "A": 3,
+    "B": 14
+   },
+   "tickets": {
+    "A": 112,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "sigilo",
+     "bandera": 2,
+     "radio": 30
+    },
+    {
+     "tipo": "rescatar",
+     "bandera": 4,
+     "nombre_objetivo": "el piloto derribado",
+     "radio": 35
+    }
+   ],
+   "semilla": 33009,
+   "sigilo": true,
+   "guardias": true,
+   "alarma": "refuerzos",
+   "refuerzos": 6,
+   "hora": "noche",
+   "clase_recomendada": "comando",
+   "briefing": {
+    "es": "Afueras de Minsk, noche del 2 de julio de 1944. Un piloto soviético derribado se esconde cerca de la estación, en territorio todavía enemigo. Llega sin ser visto al puente de la carretera, encuentra al piloto y tráelo de vuelta con vida. Es una misión de sigilo: si salta la alarma, llegarán refuerzos alemanes.",
+    "en": "Outskirts of Minsk, night of 2 July 1944. A downed Soviet pilot is hiding near the station, in territory still held by the enemy. Reach the road bridge unseen, find the pilot and bring him back alive. This is a stealth mission: if the alarm goes up, German reinforcements will arrive."
+   },
+   "clima": "niebla",
+   "capitulo": {
+    "es": "Capítulo 9",
+    "en": "Chapter 9"
+   },
+   "narracion_inicio": {
+    "es": "Noche del dos de julio. Las noches de verano en Bielorrusia son cortas y claras, pero esta vez la niebla sube del río y lo cubre todo de algodón. Se oyen camiones alemanes en retirada, motores que tosen, órdenes en voz baja y, muy lejos, el retumbo de los cañones que se acercan a Minsk.\nPor la tarde, un avión de ataque Ilyushin Il-2 cayó envuelto en humo junto a las vías, cerca de la estación. Los partisanos dicen que el piloto está vivo, herido, escondido en una caseta del ferrocarril, y que una patrulla alemana lo busca casa por casa.\n«Mañana entraremos en Minsk», dice Sokolov. «Pero mañana puede ser tarde para él.»\nVa con un grupo pequeño: Anna, Timur y Yasha. Belov se queda con el resto de la sección, refunfuñando. «Volved todos, ¿me oís? No pienso escribir más cartas a ninguna madre.»\nTimur se ata trapos en las botas para no hacer ruido. Anna deja el fusil de mira y coge un subfusil. Yasha se cuelga la radio a la espalda.\n«Primero, el puente de la carretera, sin que nadie nos vea», susurra Sokolov. «Luego, la estación.»",
+    "en": "The night of the second of July. Summer nights in Belorussia are short and light, but this time fog rises from the river and covers everything like cotton wool. You can hear German lorries retreating, coughing engines, orders given quietly and, far away, the rumble of guns closing in on Minsk.\nThat afternoon an Ilyushin Il-2 attack plane went down trailing smoke beside the railway, near the station. The partisans say the pilot is alive but wounded, hiding in a railway hut, and that a German patrol is searching for him house by house.\n“Tomorrow we'll be in Minsk,” Sokolov says. “But tomorrow may be too late for him.”\nHe takes a small group: Anna, Timur and Yasha. Belov stays behind with the rest of the section, grumbling. “Come back, all of you, do you hear? I'm not writing any more letters to anyone's mother.”\nTimur ties rags around his boots to muffle his steps. Anna leaves her scoped rifle and takes a submachine gun. Yasha slings the radio on his back.\n“First the road bridge, without anyone seeing us,” Sokolov whispers. “Then the station.”"
+   },
+   "narracion_fin": {
+    "es": "El piloto es un muchacho de Sarátov con la pierna rota y la cara negra de aceite. No deja de dar las gracias en voz baja mientras Timur lo carga a la espalda. Al amanecer, los primeros tanques soviéticos entran en Minsk. La ciudad está casi toda en ruinas; tres años de ocupación han dejado heridas que no se ven desde un tanque. Yasha lo apunta todo. Dos semanas después verá en un periódico a decenas de miles de prisioneros alemanes desfilando por las calles de Moscú.",
+    "en": "The pilot is a lad from Saratov with a broken leg and a face black with oil. He keeps whispering his thanks while Timur carries him on his back. At dawn the first Soviet tanks roll into Minsk. The city is almost entirely in ruins; three years of occupation have left wounds you cannot see from a tank. Yasha writes it all down. Two weeks later he will see a newspaper photograph of tens of thousands of German prisoners marching through the streets of Moscow."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "ww2_urss_10",
+   "nombre": {
+    "es": "Los reflectores",
+    "en": "The Searchlights"
+   },
+   "plantilla": "golpe_de_mano",
+   "mapa": "h_seelow",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_seelow",
+    "orden": 113,
+    "nombre": "Colinas de Seelow",
+    "descripcion": "Abril de 1945. La última línea antes de Berlín: reflectores, barro del Oder y miles de cañones.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "",
+    "tamano": 1400,
+    "semilla": 5869,
+    "relieve": 0.6,
+    "num_banderas": 5,
+    "num_pueblos": 2,
+    "vegetacion": 0.4,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Orilla del Oder",
+     "Los diques del Oderbruch",
+     "La estación de Seelow",
+     "Seelow",
+     "Diedersdorf"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Unión Soviética",
+      "nacion": "urss",
+      "vehiculos": {
+       "tanque_pesado": "is2",
+       "lanzacohetes_movil": "katiusha"
+      }
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania"
+     }
+    },
+    "nombres_pueblos": [
+     "Seelow",
+     "Diedersdorf"
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "dificil",
+   "bots": {
+    "A": 5,
+    "B": 16
+   },
+   "tickets": {
+    "A": 112,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "destruir",
+     "bandera": 1,
+     "vida": 700,
+     "clase_objetivo": "puesto",
+     "nombre_objetivo": "La central de comunicaciones"
+    },
+    {
+     "tipo": "eliminar_oficial",
+     "bandera": 2,
+     "nombre_objetivo": "el comandante de la guarnición"
+    },
+    {
+     "tipo": "sobrevivir",
+     "segundos": 90
+    }
+   ],
+   "semilla": 33010,
+   "sigilo": true,
+   "guardias": true,
+   "alarma": "refuerzos",
+   "refuerzos": 6,
+   "hora": "noche",
+   "clase_recomendada": "comando",
+   "briefing": {
+    "es": "Colinas de Seelow, madrugada del 16 de abril de 1945. Un grupo pequeño debe cegar la defensa alemana antes del gran asalto. Vuela la central de comunicaciones junto a los diques del Oderbruch, elimina al comandante de la guarnición en la estación de Seelow y aguanta hasta que llegue el resto de la compañía. Muévete agachado y en silencio mientras puedas.",
+    "en": "Seelow Heights, before dawn on 16 April 1945. A small group must blind the German defence before the great assault. Blow up the communications centre by the Oderbruch dykes, eliminate the garrison commander at Seelow station and hold on until the rest of the company arrives. Stay low and silent for as long as you can."
+   },
+   "clima": "niebla",
+   "capitulo": {
+    "es": "Capítulo 10",
+    "en": "Chapter 10"
+   },
+   "narracion_inicio": {
+    "es": "Tres de la madrugada del dieciséis de abril de mil novecientos cuarenta y cinco. Miles de cañones disparan a la vez a orillas del Oder y la tierra entera tiembla. Luego, de golpe, se encienden ciento cuarenta y tres reflectores apuntando al frente. Querían cegar al enemigo, pero la luz rebota en la niebla y en el humo, y deslumbra también a los propios atacantes.\nLa sección avanza por el Oderbruch, un valle llano y encharcado, cortado por diques y canales. Delante se levanta la escarpa de las colinas de Seelow. Arriba esperan los cañones del 9.º Ejército alemán.\nLa orden es para un grupo pequeño: colarse entre los diques, volar la central de comunicaciones que dirige el fuego enemigo y alcanzar al comandante de la guarnición en la estación de Seelow. Sin él y sin teléfonos, la defensa quedará sorda.\nBelov se ajusta el casco con manos que ya tiemblan un poco. «Cuatro años, Misha. Desde Volokolamsk.»\n«Y setenta kilómetros hasta Berlín, Kuzmá Petróvich.»\nAnna tapa la mira con un trapo para que no brille. Timur reza en kazajo. Yasha baja el volumen de la radio. «Silencio total a partir de aquí.»",
+    "en": "Three in the morning, the sixteenth of April, nineteen forty-five. Thousands of guns fire at once along the Oder, and the whole earth shakes. Then, suddenly, a hundred and forty-three searchlights blaze towards the front. They were meant to blind the enemy, but the light bounces off the fog and smoke and dazzles the attackers too.\nThe section moves through the Oderbruch, a flat, waterlogged valley cut by dykes and canals. Ahead rises the escarpment of the Seelow Heights. At the top wait the guns of the German Ninth Army.\nThe order is for a small group: slip between the dykes, blow up the communications centre directing the enemy fire and reach the garrison commander at Seelow station. Without him and without telephones, the defence will be deaf.\nBelov straps on his helmet with hands that have begun to shake a little. “Four years, Misha. Since Volokolamsk.”\n“And seventy kilometres to Berlin, Kuzma Petrovich.”\nAnna covers her scope with a rag so it won't glint. Timur prays in Kazakh. Yasha turns the radio down. “Total silence from here on.”"
+   },
+   "narracion_fin": {
+    "es": "Cuando amanece, la estación de Seelow está en silencio y los cables del puesto alemán cuelgan arrancados. Pero en el último dique, una ráfaga ha alcanzado a Kuzmá Belov. Muere en brazos de Sokolov, con la radio de Yasha zumbando al lado. Sus últimas palabras son para el té: «Que no se enfríe.» Lo entierran junto a un canal, bajo un abedul, y Anna deja encima su gorro. Las colinas no caerán hasta tres días después. Berlín ya está cerca.",
+    "en": "When dawn comes, Seelow station is silent and the cables of the German post hang torn out. But on the last dyke a burst of fire has caught Kuzma Belov. He dies in Sokolov's arms, with Yasha's radio humming beside them. His last words are about the tea: “Don't let it go cold.” They bury him by a canal, under a birch tree, and Anna leaves her cap on the grave. The Heights will not fall for another three days. Berlin is close now."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "ww2_urss_11",
+   "nombre": {
+    "es": "El puente Moltke",
+    "en": "The Moltke Bridge"
+   },
+   "plantilla": "vigia",
+   "mapa": "h_berlin",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_berlin",
+    "orden": 114,
+    "nombre": "Berlín",
+    "descripcion": "Abril y mayo de 1945. Las calles de la capital del Reich: el puente Moltke, el Ministerio del Interior y el Reichstag.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "ruinas",
+    "tamano": 1300,
+    "semilla": 5769,
+    "relieve": 0.2,
+    "num_banderas": 7,
+    "num_pueblos": 6,
+    "vegetacion": 0.2,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "La estación de Anhalter",
+     "El puente Moltke",
+     "La casa de Himmler",
+     "El Tiergarten",
+     "La Puerta de Brandeburgo",
+     "La Ópera Kroll",
+     "El Reichstag"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Unión Soviética",
+      "nacion": "urss",
+      "vehiculos": {
+       "tanque_pesado": "is2"
+      }
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania",
+      "vehiculos": {
+       "tanque_pesado": "king_tiger"
+      }
+     }
+    },
+    "nombres_pueblos": [
+     "Moabit",
+     "Tiergarten",
+     "Mitte",
+     "Kreuzberg",
+     "Schöneberg",
+     "Charlottenburg"
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "dificil",
+   "bots": {
+    "A": 18,
+    "B": 26
+   },
+   "tickets": {
+    "A": 112,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "puesto_tirador",
+     "bandera": 1
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 1
+    },
+    {
+     "tipo": "defender",
+     "bandera": 1,
+     "segundos": 120
+    }
+   ],
+   "semilla": 33011,
+   "clase_recomendada": "reconocimiento",
+   "hora": "atardecer",
+   "clima": "despejado",
+   "briefing": {
+    "es": "Berlín, 28 de abril de 1945. Para llegar al Reichstag hay que cruzar el río Spree por el puente Moltke. Sube a una posición alta, cubre con el fusil de precisión a tus compañeros mientras toman el puente y ayúdalos a aguantar el contraataque. Los tiradores enemigos también buscan posiciones altas: no te expongas.",
+    "en": "Berlin, 28 April 1945. To reach the Reichstag the river Spree must be crossed by the Moltke Bridge. Climb to a high position, cover your comrades with your sniper rifle while they take the bridge, and help them hold it against the counter-attack. Enemy snipers are looking for high ground too: don't expose yourself."
+   },
+   "capitulo": {
+    "es": "Capítulo 11",
+    "en": "Chapter 11"
+   },
+   "narracion_inicio": {
+    "es": "Berlín, veintiocho de abril. La ciudad entera arde. El humo tapa el sol a mediodía y al atardecer el cielo es de un color cobre sucio. Se oyen los cohetes de los Katiusha, derrumbes lejanos, el agua que gotea de las tuberías reventadas y, en los sótanos, voces de civiles que no se atreven a salir.\nLo que queda de la sección forma parte ahora de la 150.ª División de Fusileros, en el 3.er Ejército de Choque. Delante está el río Spree y, sobre él, el puente Moltke, dañado por una voladura y lleno de barricadas. Al otro lado se alza el enorme Ministerio del Interior, al que los soldados llaman la casa de Himmler, y más allá, el Reichstag.\nAnna sube a la última planta de un edificio sin tejado, con el fusil de mira. Ha pedido ir sola. «Desde aquí veo el puente entero. Os cubro hasta que lleguéis a la otra orilla y os hagáis fuertes.»\nTimur le deja un saco con munición. «No te asomes dos veces por el mismo hueco.»\nSokolov mira el agua oscura del Spree. Piensa en Belov. «Vamos a cruzar. Y vamos a quedarnos.»",
+    "en": "Berlin, the twenty-eighth of April. The whole city is burning. Smoke hides the sun at midday, and by evening the sky is a dirty copper colour. You can hear Katyusha rockets, distant collapses, water dripping from burst pipes and, in the cellars, the voices of civilians who dare not come out.\nWhat is left of the section now belongs to the 150th Rifle Division of the 3rd Shock Army. Ahead lies the river Spree and, across it, the Moltke Bridge, damaged by demolition charges and choked with barricades. On the far side stands the huge Ministry of the Interior, which the soldiers call Himmler's house, and beyond it, the Reichstag.\nAnna climbs to the top floor of a roofless building with her scoped rifle. She asked to go alone. “From here I can see the whole bridge. I'll cover you until you reach the other bank and dig in.”\nTimur leaves her a bag of ammunition. “Never look out of the same hole twice.”\nSokolov gazes at the dark water of the Spree. He thinks of Belov. “We're going to cross. And we're going to stay.”"
+   },
+   "narracion_fin": {
+    "es": "Al caer la noche, los primeros soldados soviéticos se aferran a la otra orilla del Spree. La casa de Himmler escupe fuego desde todas las ventanas, pero la cabeza de puente aguanta. Anna baja de su edificio con los dedos agarrotados. En la escalera se cruza con una niña alemana que la mira asustada desde la puerta de un sótano. Anna se quita el gorro y le da su terrón de azúcar, como hizo Timur con ella en Stalingrado. Luego sigue bajando sin decir nada.",
+    "en": "As night falls, the first Soviet soldiers cling to the far bank of the Spree. Himmler's house spits fire from every window, but the bridgehead holds. Anna comes down from her building with cramped fingers. On the stairs she passes a German girl who stares at her, frightened, from a cellar doorway. Anna takes off her cap and gives the girl her lump of sugar, the way Timur once did for her in Stalingrad. Then she carries on down without a word."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "ww2_urss_12",
+   "nombre": {
+    "es": "El Reichstag",
+    "en": "The Reichstag"
+   },
+   "plantilla": "asalto",
+   "mapa": "h_berlin",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_berlin",
+    "orden": 114,
+    "nombre": "Berlín",
+    "descripcion": "Abril y mayo de 1945. Las calles de la capital del Reich: el puente Moltke, el Ministerio del Interior y el Reichstag.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "ruinas",
+    "tamano": 1300,
+    "semilla": 5769,
+    "relieve": 0.2,
+    "num_banderas": 7,
+    "num_pueblos": 6,
+    "vegetacion": 0.2,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "La estación de Anhalter",
+     "El puente Moltke",
+     "La casa de Himmler",
+     "El Tiergarten",
+     "La Puerta de Brandeburgo",
+     "La Ópera Kroll",
+     "El Reichstag"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Unión Soviética",
+      "nacion": "urss",
+      "vehiculos": {
+       "tanque_pesado": "is2"
+      }
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania",
+      "vehiculos": {
+       "tanque_pesado": "king_tiger"
+      }
+     }
+    },
+    "nombres_pueblos": [
+     "Moabit",
+     "Tiergarten",
+     "Mitte",
+     "Kreuzberg",
+     "Schöneberg",
+     "Charlottenburg"
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "dificil",
+   "bots": {
+    "A": 21,
+    "B": 31
+   },
+   "tickets": {
+    "A": 112,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "capturar",
+     "bandera": 1
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 2
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 3
+    },
+    {
+     "tipo": "defender",
+     "bandera": 3,
+     "segundos": 90
+    }
+   ],
+   "semilla": 33012,
+   "briefing": {
+    "es": "Berlín, 30 de abril de 1945. Último asalto hacia el Reichstag. Cruza de nuevo el puente Moltke, toma la casa de Himmler y llega al Tiergarten, y aguanta allí para cubrir el flanco de las compañías que asaltan el Reichstag. Es la misión más dura de la campaña: avanza de cobertura en cobertura y no te separes de tu sección.",
+    "en": "Berlin, 30 April 1945. The final assault towards the Reichstag. Cross the Moltke Bridge again, take Himmler's house and reach the Tiergarten, then hold there to cover the flank of the companies storming the Reichstag. This is the hardest mission of the campaign: move from cover to cover and stay with your section."
+   },
+   "hora": "dia",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 12",
+    "en": "Chapter 12"
+   },
+   "narracion_inicio": {
+    "es": "Treinta de abril de mil novecientos cuarenta y cinco. En la plaza frente al Reichstag hay trincheras inundadas, alambradas, cañones antiaéreos y un foso lleno de agua. El edificio, con la cúpula de hierro reventada, se recorta contra el humo. Desde el Tiergarten, el gran parque convertido en un bosque de tocones, disparan los cañones de la torre antiaérea del zoo.\nLa sección vuelve a cruzar el puente Moltke con los refuerzos, atraviesa las ruinas del ministerio pasillo a pasillo, y debe tomar la linde del Tiergarten para que las compañías de asalto lleguen al Reichstag sin que les disparen por el flanco.\nYasha, delgado como un palo, aprieta la radio contra el pecho. «Sargento, si salimos de esta, ¿qué será lo primero que haga?»\n«Volver a mi escuela de Tula y enseñar a los niños a escribir bien su nombre.»\nTimur sonríe por primera vez en días. «Yo, montar a caballo hasta que se me olvide todo esto.»\nAnna no dice nada. Mira el edificio y luego mira a sus compañeros, los que quedan.\nSokolov se pone en pie. «Por Kuzmá Petróvich. Adelante.»",
+    "en": "The thirtieth of April, nineteen forty-five. In the square in front of the Reichstag there are flooded trenches, barbed wire, anti-aircraft guns and a moat full of water. The building, its iron dome burst open, stands out against the smoke. From the Tiergarten, the great park turned into a forest of stumps, the guns of the Zoo flak tower are firing.\nThe section crosses the Moltke Bridge again with the reinforcements, fights through the ruins of the ministry corridor by corridor, and must take the edge of the Tiergarten so the assault companies can reach the Reichstag without being shot at from the flank.\nYasha, thin as a rake, clutches the radio to his chest. “Sergeant, if we get out of this, what's the first thing you'll do?”\n“Go back to my school in Tula and teach the children to write their names properly.”\nTimur smiles for the first time in days. “Me, I'll ride a horse until I forget all this.”\nAnna says nothing. She looks at the building, then at her comrades, the ones who are left.\nSokolov gets to his feet. “For Kuzma Petrovich. Forward.”"
+   },
+   "narracion_fin": {
+    "es": "Esa noche, pasadas las diez, una bandera roja ondea en lo alto del Reichstag, entre el humo. Dentro, los combates seguirán piso a piso hasta el dos de mayo. La sección de Sokolov aguanta en la linde del Tiergarten hasta que, por fin, los cañones callan. El silencio es tan extraño que Yasha se tapa los oídos. Timur se sienta en un cráter y llora sin ruido. Anna descarga el fusil despacio, cartucho a cartucho, como quien termina un trabajo muy largo.",
+    "en": "That night, some time after ten, a red flag flies from the top of the Reichstag amid the smoke. Inside, the fighting will go on floor by floor until the second of May. Sokolov's section holds the edge of the Tiergarten until, at last, the guns fall silent. The silence is so strange that Yasha covers his ears. Timur sits down in a crater and weeps without a sound. Anna unloads her rifle slowly, round by round, like someone finishing a very long job."
+   }
+  }
+ ]
+}

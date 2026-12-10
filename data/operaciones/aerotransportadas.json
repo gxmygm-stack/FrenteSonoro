@@ -1,0 +1,42 @@
+{
+ "id": "aerotransportadas",
+ "orden": 2,
+ "nombre": "Tropas aerotransportadas",
+ "guerra": "segunda_guerra",
+ "descripcion": "1944. Dos noches de paracaidistas: Sainte-Mère-Église en Normandía y el puente de Arnhem en Holanda.",
+ "narracion": "Los paracaidistas saltan de noche, lejos de sus zonas, con lo que llevan encima. Su misión: tomar los cruces antes de que llegue el enemigo.",
+ "tickets": 150,
+ "batallones": 3,
+ "fases": [
+  {
+   "mapa": "h_sainte_mere",
+   "nombre": "Sainte-Mère-Église, de noche",
+   "narracion": "Paracaidistas dispersos por los campos inundados. Reuníos y tomad el pueblo.",
+   "hora": "noche",
+   "clima": "despejado"
+  },
+  {
+   "mapa": "h_arnhem",
+   "nombre": "El puente de Arnhem",
+   "narracion": "Septiembre. Un batallón británico tiene que aguantar el extremo norte del puente hasta que llegue el ejército.",
+   "hora": "dia",
+   "clima": "despejado"
+  }
+ ],
+ "refuerzos": {
+  "A": {
+   "tipo": "bombarderos",
+   "nombre": "Cazabombarderos Typhoon"
+  },
+  "B": {
+   "tipo": "tren_blindado",
+   "nombre": "Un tren blindado con artillería"
+  }
+ },
+ "final_A": "Los paracaidistas han cumplido: los puentes y los cruces son aliados.",
+ "final_B": "Un puente demasiado lejos: los paracaidistas se rinden o se retiran.",
+ "bandos": {
+  "A": "Aliados",
+  "B": "Eje"
+ }
+}

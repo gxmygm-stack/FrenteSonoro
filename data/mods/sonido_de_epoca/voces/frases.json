@@ -1,0 +1,80 @@
+{
+ "_info": "Frases de «Sonido de época»: partes de guerra y operadores de radio de los años cuarenta. Las grabaciones las genera el proyecto (herramientas/generar_voces.py --mod data/mods/sonido_de_epoca).",
+ "frases": {
+  "se_parte_1800": {
+   "grupo": "mando",
+   "es": "Aquí la emisora de campaña. Parte de las dieciocho horas: en el sector del puerto, nuestras unidades mantienen sus posiciones.",
+   "en": "This is the field station. Eighteen hundred hours bulletin: in the harbour sector, our units are holding their positions."
+  },
+  "se_parte_amanecer": {
+   "grupo": "mando",
+   "es": "Parte del amanecer. Durante la noche, actividad de patrullas en todo el frente. Sin novedad en la retaguardia.",
+   "en": "Dawn bulletin. During the night, patrol activity along the whole front. All quiet in the rear."
+  },
+  "se_parte_avance": {
+   "grupo": "mando",
+   "es": "Último parte: la cabeza de puente se amplía. Las tropas avanzan hacia el interior con apoyo de la artillería.",
+   "en": "Latest bulletin: the bridgehead is widening. Our troops are advancing inland with artillery support."
+  },
+  "se_parte_bajas": {
+   "grupo": "mando",
+   "es": "El mando lamenta comunicar pérdidas sensibles. Las familias serán informadas por los cauces oficiales.",
+   "en": "Command regrets to report heavy losses. Families will be informed through the official channels."
+  },
+  "se_noticiario_intro": {
+   "grupo": "mando",
+   "es": "Noticiario del frente. Imágenes y sonido tomados por nuestros corresponsales en primera línea.",
+   "en": "Newsreel from the front. Pictures and sound taken by our correspondents in the front line."
+  },
+  "se_radio_alfabeto": {
+   "grupo": "radio",
+   "es": "Deletreo: Able, Baker, Charlie. Repito: Able, Baker, Charlie.",
+   "en": "Spelling: Able, Baker, Charlie. I say again: Able, Baker, Charlie."
+  },
+  "se_radio_dog_easy": {
+   "grupo": "radio",
+   "es": "Objetivo en la cuadrícula Dog Easy cuatro. Corrijan cien metros a la izquierda.",
+   "en": "Target in grid Dog Easy four. Adjust one hundred yards left."
+  },
+  "se_radio_como_me_recibe": {
+   "grupo": "radio",
+   "es": "Fox Tango a Peter Roger: ¿cómo me recibe? Cambio.",
+   "en": "Fox Tango to Peter Roger: how do you read me? Over."
+  },
+  "se_radio_alto_y_claro": {
+   "grupo": "radio",
+   "es": "Le recibo alto y claro. Cambio.",
+   "en": "Reading you loud and clear. Over."
+  },
+  "se_radio_debil": {
+   "grupo": "radio",
+   "es": "Señal débil y con estática. Repita su último mensaje. Cambio.",
+   "en": "Signal weak and full of static. Say again your last message. Over."
+  },
+  "se_radio_artilleria": {
+   "grupo": "radio",
+   "es": "Misión de fuego: tres salvas, cuadrícula George How nueve. Cambio.",
+   "en": "Fire mission: three rounds, grid George How nine. Over."
+  },
+  "se_radio_relevo": {
+   "grupo": "radio",
+   "es": "Relevo en la posición a las veintidós horas. Contraseña: Sugar. Respuesta: William.",
+   "en": "Relief at the position at twenty-two hundred hours. Password: Sugar. Countersign: William."
+  },
+  "se_radio_cambio_y_corto": {
+   "grupo": "radio",
+   "es": "Mensaje recibido. Cambio y corto.",
+   "en": "Message received. Over and out."
+  },
+  "se_radio_silencio": {
+   "grupo": "radio",
+   "es": "Silencio de radio hasta nueva orden. Repito: silencio de radio.",
+   "en": "Radio silence until further orders. I say again: radio silence."
+  },
+  "se_parte_fin": {
+   "grupo": "mando",
+   "es": "Aquí termina el parte de hoy. Buenas noches, y que mañana sea un día tranquilo.",
+   "en": "That is the end of today's bulletin. Good night, and may tomorrow be a quiet day."
+  }
+ }
+}

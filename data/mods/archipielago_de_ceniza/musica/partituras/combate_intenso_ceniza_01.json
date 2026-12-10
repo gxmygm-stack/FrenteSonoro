@@ -1,0 +1,364 @@
+{
+ "circunstancia": "combate_intenso_ceniza",
+ "nombre": "combate_intenso_ceniza_01",
+ "descripcion": "Combate en sol mixolidio a 128: galope de chelos, metales graves sincopados y timbales como olas contra el muelle.",
+ "tempo": 128,
+ "tonica": 43,
+ "modo": "MIXOLIDIO",
+ "compas": 4,
+ "pasos": [
+  [
+   "prog",
+   [
+    [
+     [
+      0,
+      "d"
+     ],
+     [
+      6,
+      "d"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      6,
+      "d"
+     ],
+     [
+      4,
+      "m"
+     ],
+     [
+      0,
+      "d"
+     ]
+    ]
+   ]
+  ],
+  [
+   "prog",
+   [
+    [
+     [
+      3,
+      "d"
+     ],
+     [
+      6,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      4,
+      "m"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      6,
+      "d"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      4,
+      "sus4"
+     ]
+    ]
+   ]
+  ],
+  [
+   "prog",
+   [
+    [
+     [
+      0,
+      "d"
+     ],
+     [
+      6,
+      "d"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      5,
+      "m"
+     ],
+     [
+      6,
+      "d"
+     ],
+     [
+      4,
+      "m"
+     ],
+     [
+      0,
+      "d"
+     ]
+    ]
+   ]
+  ],
+  [
+   "prog",
+   [
+    [
+     [
+      3,
+      "d"
+     ],
+     [
+      6,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      4,
+      "m"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      6,
+      "d"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ]
+    ]
+   ]
+  ],
+  [
+   "capa_bajo",
+   [
+    0,
+    32
+   ],
+   {
+    "lo": 31,
+    "patron": "galope",
+    "vel": 0.5,
+    "ataque": 0.015,
+    "rel": 0.1
+   }
+  ],
+  [
+   "capa_ostinato",
+   [
+    0,
+    32
+   ],
+   {
+    "inst": "cortas",
+    "lo": 55,
+    "figura": [
+     0,
+     1,
+     2,
+     1,
+     0,
+     2,
+     1,
+     2
+    ],
+    "paso": 0.25,
+    "vel": 0.3,
+    "acentos": [
+     1,
+     0.5,
+     0.6,
+     0.5
+    ],
+    "legato": 0.75,
+    "pan": -0.3
+   }
+  ],
+  [
+   "capa_golpes",
+   [
+    0,
+    32
+   ],
+   {
+    "inst": "metales_graves",
+    "lo": 41,
+    "hi": 55,
+    "n": 3,
+    "vel": 0.36,
+    "patron": [
+     [
+      0,
+      0.6,
+      1.0
+     ],
+     [
+      1.5,
+      0.6,
+      0.85
+     ],
+     [
+      3,
+      0.6,
+      0.9
+     ]
+    ]
+   }
+  ],
+  [
+   "capa_timbal",
+   [
+    0,
+    32
+   ],
+   {
+    "patron": "motor",
+    "vel": 0.5,
+    "redoble_final": 8
+   }
+  ],
+  [
+   "capa_bombo",
+   [
+    0,
+    32
+   ],
+   {
+    "golpes": [
+     [
+      0,
+      1.0
+     ],
+     [
+      1.5,
+      0.6
+     ],
+     [
+      2,
+      0.8
+     ]
+    ],
+    "vel": 0.36
+   }
+  ],
+  [
+   "capa_caja",
+   [
+    8,
+    32
+   ],
+   {
+    "patron": "motor",
+    "vel": 0.3,
+    "redoble_cada": 8
+   }
+  ],
+  [
+   "capa_melodia",
+   [
+    8,
+    16
+   ],
+   {
+    "inst": "trompa",
+    "lo": 55,
+    "hi": 69,
+    "vel": 0.5,
+    "estilo": "heroico"
+   }
+  ],
+  [
+   "capa_melodia",
+   [
+    16,
+    24
+   ],
+   {
+    "inst": "violines",
+    "lo": 62,
+    "hi": 79,
+    "vel": 0.45,
+    "estilo": "heroico"
+   }
+  ],
+  [
+   "capa_pad",
+   [
+    24,
+    32
+   ],
+   {
+    "inst": "trompa",
+    "lo": 52,
+    "hi": 64,
+    "n": 3,
+    "vel": 0.4,
+    "ataque": 0.4
+   }
+  ],
+  [
+   "capa_melodia",
+   [
+    24,
+    32
+   ],
+   {
+    "inst": "metales",
+    "lo": 60,
+    "hi": 72,
+    "vel": 0.5,
+    "estilo": "heroico",
+    "legato": 0.9
+   }
+  ],
+  [
+   "platillo",
+   [
+    64,
+    0.35
+   ],
+   {
+    "crecida_negras": 4
+   }
+  ]
+ ],
+ "ajustes": {
+  "hueco": -3.5,
+  "sonoridad": -18,
+  "lp_max": 6000
+ }
+}

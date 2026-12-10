@@ -1,0 +1,82 @@
+{
+ "formato": 1,
+ "id": "resistencia_desfiladero",
+ "nombre": "Sutjeska: el desfiladero",
+ "plantilla": "emboscada",
+ "mapa": "resistencia_sutjeska",
+ "ficha_mapa": {
+  "formato": 1,
+  "generador": 1,
+  "id": "resistencia_sutjeska",
+  "orden": 342,
+  "nombre": "El Sutjeska",
+  "descripcion": "Junio de 1943. Rodeados por fuerzas alemanas en las montañas entre Bosnia y Montenegro, los partisanos buscan una salida por el cañón del Sutjeska y las alturas de Balinovac, cargando con sus heridos.",
+  "guerra": "segunda_guerra",
+  "historico": true,
+  "bioma": "campo",
+  "paisaje": "montana",
+  "tamano": 1400,
+  "semilla": 1943,
+  "relieve": 0.8,
+  "num_banderas": 6,
+  "num_pueblos": 2,
+  "vegetacion": 0.8,
+  "aviacion": true,
+  "armada": false,
+  "blindados": false,
+  "nombres_banderas": [
+   "Meseta de Vučevo",
+   "Tjentište",
+   "Vado del Sutjeska",
+   "Montes Zelengora",
+   "Balinovac",
+   "Miljevina"
+  ],
+  "orden_banderas": true,
+  "equipos": {
+   "A": {
+    "nombre": "Partisanos yugoslavos",
+    "nacion": "res_partisanos"
+   },
+   "B": {
+    "nombre": "Fuerzas de ocupación",
+    "nacion": "res_ocupacion"
+   }
+  },
+  "nombres_pueblos": [
+   "Tjentište",
+   "Miljevina"
+  ]
+ },
+ "equipo_jugador": "A",
+ "dificultad": "normal",
+ "bots": {
+  "A": 9,
+  "B": 10
+ },
+ "tickets": {
+  "A": 150,
+  "B": 150
+ },
+ "tiempo_limite": 0,
+ "objetivos": [
+  {
+   "tipo": "llegar",
+   "bandera": 2,
+   "radio": 30
+  },
+  {
+   "tipo": "eliminar",
+   "cantidad": 10
+  },
+  {
+   "tipo": "sobrevivir",
+   "segundos": 90
+  }
+ ],
+ "semilla": 4201,
+ "hora": "atardecer",
+ "clima": "lluvia",
+ "clase_recomendada": "apoyo",
+ "briefing": "Montañas de Bosnia, 1943. Una columna enemiga sube por el camino del desfiladero hacia el campamento de los heridos. Con una compañía partisana, llega al punto de emboscada, abre fuego cuando la columna esté a tiro y aguanta su reacción. Después, la montaña os esconderá."
+}

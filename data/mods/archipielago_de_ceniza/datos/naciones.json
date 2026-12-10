@@ -1,0 +1,102 @@
+{
+ "_info": "Los dos ejércitos del Archipiélago de Ceniza, de la época nueva «ceniza».",
+ "liga_islas": {
+  "nombre": "Liga de las Islas Libres",
+  "ejercito": "Milicia Marinera de la Liga",
+  "gentilicio": "isleños",
+  "bando": "liga",
+  "era": "ceniza",
+  "era_nombre": "El Archipiélago de Ceniza",
+  "descripcion": "Pescadores, estibadores y fareros que defienden sus islas: fusiles de cerrojo Marea, subfusiles Gaviota, lanzaarpones explosivos, lanchas rápidas e hidroaviones. Sin carros de combate.",
+  "grito": "clamor_liga",
+  "armas": {
+   "fusil": [
+    "ac_fusil_marea"
+   ],
+   "carabina": [],
+   "subfusil": [
+    "ac_subfusil_gaviota"
+   ],
+   "ametralladora": [
+    "ac_fusil_ametrallador_remora"
+   ],
+   "escopeta": [
+    "ac_escopeta_redera"
+   ],
+   "antitanque": [
+    "ac_lanzaarpones"
+   ],
+   "granada": [
+    "ac_granada_lata"
+   ],
+   "lanzallamas": [],
+   "lanzagranadas": [],
+   "claymore": [],
+   "trampa": []
+  },
+  "vehiculos": {
+   "jeep": "ac_camioneta_salitre",
+   "blindado": null,
+   "tanque": null,
+   "tanque_pesado": null,
+   "caza": "ac_hidroavion_albatros",
+   "bombardero": "ac_hidroavion_pelicano",
+   "lancha": "ac_lancha_espadarte",
+   "destructor": null,
+   "helicoptero": null,
+   "helicoptero_ataque": null,
+   "reactor": null,
+   "lanzacohetes_movil": null,
+   "barca": null
+  }
+ },
+ "korvan": {
+  "nombre": "Protectorado de Korvan",
+  "ejercito": "Legiones Continentales de Korvan",
+  "gentilicio": "korvanos",
+  "bando": "korvan",
+  "era": "ceniza",
+  "era_nombre": "El Archipiélago de Ceniza",
+  "descripcion": "El ejército del continente: fusiles Modelo 9, ametralladoras Yunque, carros pesados Bastión, obuses de costa y dirigibles de bombardeo. No tiene cazas.",
+  "grito": "clamor_korvan",
+  "armas": {
+   "fusil": [
+    "ac_fusil_korvan"
+   ],
+   "carabina": [],
+   "subfusil": [
+    "ac_subfusil_legion"
+   ],
+   "ametralladora": [
+    "ac_subfusil_legion"
+   ],
+   "ametralladora_apoyo": [
+    "ac_ametralladora_yunque"
+   ],
+   "antitanque": [
+    "ac_tubo_trueno"
+   ],
+   "precision": [
+    "ac_fusil_cumbre"
+   ],
+   "escopeta": [],
+   "lanzagranadas": [],
+   "claymore": [],
+   "trampa": []
+  },
+  "vehiculos": {
+   "jeep": "ac_semioruga_mastin",
+   "blindado": "ac_semioruga_mastin",
+   "tanque": "ac_carro_bastion",
+   "tanque_pesado": "ac_carro_bastion",
+   "caza": null,
+   "bombardero": "ac_dirigible_leviatan",
+   "artilleria": "ac_obus_martillo_pieza",
+   "helicoptero": null,
+   "helicoptero_ataque": null,
+   "reactor": null,
+   "lanzacohetes_movil": null,
+   "barca": null
+  }
+ }
+}

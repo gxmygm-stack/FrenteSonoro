@@ -1,0 +1,37 @@
+{
+ "formato": 1,
+ "_ayuda": "Guerra persistente ligera (servidor.bat --guerra id). Cada región tiene un mapa, sus vecinas y su dueño al empezar (A o B). Tras cada partida, si gana el bando que no tiene la región en disputa, la conquista; el estado se guarda en data/servidor/guerra_<id>.json.",
+ "frentes": {
+  "europa": {
+   "nombre": {"es": "Frente de Europa", "en": "European front"},
+   "bandos": {"A": {"es": "Aliados", "en": "Allies"}, "B": {"es": "Eje", "en": "Axis"}},
+   "regiones": [
+    {"id": "omaha", "nombre": "Omaha", "mapa": "h_omaha", "vecinas": ["pointe_du_hoc", "carentan"], "dueño": "A"},
+    {"id": "pointe_du_hoc", "nombre": "Pointe du Hoc", "mapa": "h_pointe_du_hoc", "vecinas": ["omaha", "sainte_mere"], "dueño": "A"},
+    {"id": "carentan", "nombre": "Carentan", "mapa": "h_carentan", "vecinas": ["omaha", "sainte_mere", "caen"], "dueño": "B"},
+    {"id": "sainte_mere", "nombre": "Sainte-Mère-Église", "mapa": "h_sainte_mere", "vecinas": ["pointe_du_hoc", "carentan"], "dueño": "B"},
+    {"id": "caen", "nombre": "Caen", "mapa": "h_caen", "vecinas": ["carentan", "arnhem"], "dueño": "B"},
+    {"id": "arnhem", "nombre": "Arnhem", "mapa": "h_arnhem", "vecinas": ["caen", "hurtgen"], "dueño": "B"},
+    {"id": "hurtgen", "nombre": "Bosque de Hürtgen", "mapa": "h_hurtgen", "vecinas": ["arnhem", "bastogne", "remagen"], "dueño": "B"},
+    {"id": "bastogne", "nombre": "Bastogne", "mapa": "h_bastogne", "vecinas": ["hurtgen", "remagen"], "dueño": "B"},
+    {"id": "remagen", "nombre": "Puente de Remagen", "mapa": "h_remagen", "vecinas": ["hurtgen", "bastogne", "seelow"], "dueño": "B"},
+    {"id": "seelow", "nombre": "Altos de Seelow", "mapa": "h_seelow", "vecinas": ["remagen", "berlin"], "dueño": "B"},
+    {"id": "berlin", "nombre": "Berlín", "mapa": "h_berlin", "vecinas": ["seelow"], "dueño": "B"}
+   ]
+  },
+  "pacifico": {
+   "nombre": {"es": "Frente del Pacífico", "en": "Pacific front"},
+   "bandos": {"A": {"es": "Aliados", "en": "Allies"}, "B": {"es": "Japón", "en": "Japan"}},
+   "regiones": [
+    {"id": "pearl_harbor", "nombre": "Pearl Harbor", "mapa": "h_pearl_harbor", "vecinas": ["guadalcanal"], "dueño": "A"},
+    {"id": "guadalcanal", "nombre": "Guadalcanal", "mapa": "h_guadalcanal", "vecinas": ["pearl_harbor", "tarawa", "kokoda"], "dueño": "B"},
+    {"id": "kokoda", "nombre": "Kokoda", "mapa": "h_kokoda", "vecinas": ["guadalcanal"], "dueño": "B"},
+    {"id": "tarawa", "nombre": "Tarawa", "mapa": "h_tarawa", "vecinas": ["guadalcanal", "saipan"], "dueño": "B"},
+    {"id": "saipan", "nombre": "Saipán", "mapa": "h_saipan", "vecinas": ["tarawa", "peleliu"], "dueño": "B"},
+    {"id": "peleliu", "nombre": "Peleliu", "mapa": "h_peleliu", "vecinas": ["saipan", "iwo_jima"], "dueño": "B"},
+    {"id": "iwo_jima", "nombre": "Iwo Jima", "mapa": "h_iwo_jima", "vecinas": ["peleliu", "okinawa"], "dueño": "B"},
+    {"id": "okinawa", "nombre": "Okinawa", "mapa": "h_okinawa", "vecinas": ["iwo_jima"], "dueño": "B"}
+   ]
+  }
+ }
+}

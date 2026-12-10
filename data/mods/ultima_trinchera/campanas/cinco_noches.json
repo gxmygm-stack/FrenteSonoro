@@ -1,0 +1,711 @@
+{
+ "formato": 1,
+ "id": "cinco_noches",
+ "orden": 301,
+ "guerra": "segunda_guerra",
+ "nacion": "eeuu",
+ "nombre": {
+  "es": "Cinco noches",
+  "en": "Five Nights"
+ },
+ "descripcion": {
+  "es": "Otoño de 1944, en un frente sin nombre. Un pelotón estadounidense se queda atrás para cubrir la retirada y tiene que aguantar cinco noches seguidas, cada una en un sitio distinto, mientras se repliega hacia el mar. Una granja, una iglesia, un fuerte viejo y un faro: y una campana que avisa cuando vienen.",
+  "en": "Autumn 1944, on a front with no name. An American platoon stays behind to cover the withdrawal and must hold out for five nights in a row, each one in a different place, as it falls back towards the sea. A farm, a church, an old fort and a lighthouse: and a bell that warns them when the enemy comes."
+ },
+ "personajes": [
+  {
+   "id": "kettering",
+   "nombre": "Sargento Amos Kettering",
+   "descripcion": {
+    "es": "Protagonista. Veterano del pelotón, granjero de Ohio antes de la guerra. Habla poco, oye mucho y silba cuando limpia el fusil.",
+    "en": "Protagonist. The platoon's veteran, an Ohio farmer before the war. He says little, hears everything and whistles while he cleans his rifle."
+   }
+  },
+  {
+   "id": "pike",
+   "nombre": "Cabo Danny Pike",
+   "descripcion": {
+    "es": "Radiotelegrafista de diecinueve años. Cuenta los segundos en voz alta cuando está nervioso, y está nervioso casi siempre.",
+    "en": "Nineteen-year-old radio operator. He counts the seconds out loud when he is nervous, and he is nervous almost all the time."
+   }
+  },
+  {
+   "id": "russo",
+   "nombre": "Soldado Sal Russo",
+   "descripcion": {
+    "es": "Ametrallador. Fue cocinero en un restaurante de Brooklyn y tiene un chiste para cada ocasión, sobre todo para las malas.",
+    "en": "Machine gunner. He was a cook in a Brooklyn restaurant and has a joke for every occasion, especially the bad ones."
+   }
+  },
+  {
+   "id": "brandt",
+   "nombre": "Sanitario Eli Brandt",
+   "descripcion": {
+    "es": "El sanitario, al que todos llaman Doc. Sus abuelos llegaron de Alemania y él habla algo de alemán. Venda a quien haga falta, sin preguntar de qué lado es.",
+    "en": "The medic, whom everyone calls Doc. His grandparents came from Germany and he speaks a little German. He bandages whoever needs it, without asking which side they are on."
+   }
+  }
+ ],
+ "prologo": {
+  "es": "Escucha. La lluvia de octubre golpea la lona del camión, y el motor tose cuesta arriba como un viejo resfriado. Detrás, muy lejos, retumban los cañones. Delante, nada: bosque, barro y una carretera que baja hacia el mar.\nEl sargento Amos Kettering cuenta cabezas en la oscuridad. Cuatro. El resto de la compañía se marchó esta tarde con la columna; ellos se quedan atrás para cubrir la retirada. Nadie lo dice en voz alta, pero todos lo saben: van a estar solos.\nEl cabo Danny Pike abraza la radio como si fuera un gato. «Sargento, el mando dice que la costa está a cinco noches de marcha. Que cada noche paremos en un sitio y aguantemos hasta que pase la columna.»\nSal Russo, sentado sobre la caja de la ametralladora, levanta la mano. «Una pregunta. ¿Las cinco noches incluyen desayuno?»\nEl sanitario Eli Brandt se ríe por la nariz sin dejar de contar vendas. «Incluyen vendas, Sal. Muchas vendas.»\nKettering no sonríe, pero tampoco le manda callar. Conoce esas bromas: son las que mantienen despierta a la gente.\nEl camión frena. Se oye un perro, una veleta que chirría y el viento entre las tablas de un granero. Kettering salta al barro.\n«Primera parada, muchachos. Esta noche, oídos abiertos. Cuando suene la campana, es que vienen.»",
+  "en": "Listen. The October rain drums on the truck's canvas, and the engine coughs uphill like an old man with a cold. Behind them, far away, the guns rumble. Ahead, nothing: forest, mud and a road running down towards the sea.\nSergeant Amos Kettering counts heads in the dark. Four. The rest of the company left this afternoon with the column; they are staying behind to cover the withdrawal. Nobody says it out loud, but everybody knows: they will be on their own.\nCorporal Danny Pike hugs the radio as if it were a cat. “Sergeant, command says the coast is five nights' march away. Every night we stop somewhere and hold until the column gets past.”\nSal Russo, sitting on the machine gun crate, raises his hand. “One question. Do the five nights include breakfast?”\nThe medic, Eli Brandt, snorts a laugh and keeps counting bandages. “They include bandages, Sal. Lots of bandages.”\nKettering doesn't smile, but he doesn't tell him to be quiet either. He knows those jokes: they are what keep people awake.\nThe truck brakes. A dog barks, a weathervane creaks, and the wind whistles through the boards of a barn. Kettering jumps down into the mud.\n“First stop, boys. Tonight, keep your ears open. When the bell rings, they're coming.”"
+ },
+ "epilogo": {
+  "es": "Amanece sobre el mar. La tormenta se ha ido hacia el norte y deja olas largas y cansadas que mecen la lancha como una cuna. El motor ronronea. Las gaviotas gritan. Por primera vez en cinco noches, nadie dispara.\nEl cabo Danny Pike tiene la campana en el regazo. No la ha soltado desde la granja. La gira despacio y el badajo suena, muy bajito, una sola vez.\n«Ya está», dice. «Se acabó la cuenta atrás.»\nSal Russo, tumbado sobre unos sacos, abre un ojo. «Cinco noches. Y yo sigo sin desayunar. Pienso escribir una queja muy seria.»\nEl sanitario Eli Brandt se mira las manos. Las tiene limpias por primera vez en una semana. Piensa en el soldado alemán al que vendó en la puerta del fuerte, en cómo le dio las gracias en voz baja, y espera que alguien lo haya encontrado.\nEl sargento Amos Kettering mira la costa que se aleja. Desde aquí se ve todavía el faro, pequeño, apagado. Allí detrás quedan la granja del silo, la iglesia del cruce y el fuerte de la colina. Lugares que no salen en ningún mapa y que él no va a olvidar.\nSaca el silbato del bolsillo, lo mira y lo guarda otra vez. No hace falta.\n«Dormid, muchachos», dice. «Esta noche no viene nadie.»\nY por fin, el pelotón duerme.",
+  "en": "Dawn breaks over the sea. The storm has moved north and left long, tired waves that rock the boat like a cradle. The engine purrs. Gulls cry. For the first time in five nights, nobody is shooting.\nCorporal Danny Pike has the bell in his lap. He hasn't let go of it since the farm. He turns it slowly and the clapper rings, very softly, just once.\n“That's it,” he says. “The countdown's over.”\nSal Russo, lying on some sacks, opens one eye. “Five nights. And I still haven't had breakfast. I'm going to write a very serious complaint.”\nThe medic, Eli Brandt, looks at his hands. They are clean for the first time in a week. He thinks about the German soldier he bandaged at the fort gate, about the way he whispered his thanks, and he hopes someone found him.\nSergeant Amos Kettering watches the coast slip away. From here he can still see the lighthouse, small and dark. Behind it lie the farm with the silo, the church at the crossroads and the fort on the hill. Places that are on no map, and that he will never forget.\nHe takes the whistle out of his pocket, looks at it and puts it away again. No need.\n“Get some sleep, boys,” he says. “Nobody's coming tonight.”\nAnd at last, the platoon sleeps."
+ },
+ "misiones": [
+  {
+   "formato": 1,
+   "id": "cinco_noches_1",
+   "nombre": {
+    "es": "Primera noche: el silo",
+    "en": "First Night: The Silo"
+   },
+   "plantilla": "supervivencia",
+   "mapa": "ultima_trinchera_granja",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "ultima_trinchera_granja",
+    "orden": 311,
+    "nombre": "La granja del silo",
+    "descripcion": "Una granja aislada entre setos, con un silo de grano, un granero y la casa. Muros finos y mucho campo abierto alrededor.",
+    "guerra": "segunda_guerra",
+    "historico": false,
+    "bioma": "campo",
+    "paisaje": "bocage",
+    "tamano": 550,
+    "semilla": 3102,
+    "relieve": 0.35,
+    "num_banderas": 3,
+    "num_pueblos": 1,
+    "vegetacion": 0.45,
+    "aviacion": false,
+    "armada": false,
+    "blindados": false,
+    "nombres_banderas": [
+     "El silo",
+     "El granero",
+     "La casa de labor"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu"
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania"
+     }
+    },
+    "nombres_pueblos": [
+     "La granja de los Almendros"
+    ],
+    "vehiculos": [
+     {
+      "tipo": "ametralladora_fija",
+      "equipo": "bandera",
+      "pos": [
+       349.9,
+       182.5,
+       9.0
+      ],
+      "rumbo": 0.0
+     },
+     {
+      "tipo": "ametralladora_fija",
+      "equipo": "bandera",
+      "pos": [
+       142.7,
+       271.5,
+       4.9
+      ],
+      "rumbo": 0.0
+     },
+     {
+      "tipo": "ametralladora_fija",
+      "equipo": "bandera",
+      "pos": [
+       289.0,
+       368.8,
+       6.0
+      ],
+      "rumbo": 0.0
+     }
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "facil",
+   "bots": {
+    "A": 16,
+    "B": 12
+   },
+   "tickets": {
+    "A": 210,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "sobrevivir",
+     "segundos": 240
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 20
+    }
+   ],
+   "semilla": 6101,
+   "briefing": {
+    "es": "Defended la granja del silo y aguantad doscientos cuarenta segundos mientras pasa la columna. Además, hay que abatir a veinte enemigos. Cada campanazo anuncia una oleada nueva: cuando suene, girad hacia los maizales y escuchad las pisadas antes de disparar.",
+    "en": "Defend the silo farm and hold out for two hundred and forty seconds while the column gets past. You also need to bring down twenty enemies. Every ring of the bell announces a new wave: when you hear it, turn towards the cornfields and listen for footsteps before you fire."
+   },
+   "hora": "noche",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Noche 1",
+    "en": "Night 1"
+   },
+   "narracion_inicio": {
+    "es": "Noche despejada. Las estrellas están tan limpias que casi se oyen. El silo de la granja cruje con el viento, y en el granero una puerta suelta golpea, golpea y golpea. Russo la ha atado dos veces. La puerta va ganando.\nPike ha encontrado una campana vieja en la casa de labor y la ha colgado del porche. «Cuando los vea llegar, la toco. Una oleada, un campanazo. Así de fácil.»\n«¿Y si vienen todos a la vez?», pregunta Russo.\n«Entonces la toco muy deprisa.»\nKettering reparte los puestos: Russo con la ametralladora junto al silo, Brandt en la casa de labor, Pike entre el granero y la radio. Él irá allí donde se oiga el problema.\nAl este, entre los maizales secos, crujen los tallos. Pisadas en la tierra blanda. Voces bajas en alemán: órdenes cortas y cansadas, de hombres tan lejos de casa como ellos.\nPike levanta el mazo. Respira hondo.\nSuena el primer campanazo. Empieza la cuenta atrás.",
+    "en": "A clear night. The stars are so sharp you can almost hear them. The farm silo creaks in the wind, and in the barn a loose door bangs, and bangs, and bangs. Russo has tied it shut twice. The door is winning.\nPike has found an old bell in the farmhouse and hung it from the porch. “When I see them coming, I ring it. One wave, one ring. Easy.”\n“And what if they all come at once?” asks Russo.\n“Then I ring it really fast.”\nKettering hands out positions: Russo with the machine gun by the silo, Brandt in the farmhouse, Pike between the barn and the radio. He will go wherever the trouble sounds loudest.\nTo the east, among the dry cornstalks, something rustles. Footsteps in soft earth. Low voices in German: short, tired orders from men as far from home as they are.\nPike lifts the mallet. He takes a deep breath.\nThe first ring sounds. The countdown begins."
+   },
+   "narracion_fin": {
+    "es": "A lo lejos suena una sirena, larga y ronca: la columna ya ha pasado. El maizal se queda quieto. Brandt venda la mano de Russo, que se la ha quemado con el cañón de la ametralladora.\n«Te dije que usaras el guante.»\n«El guante es para los aficionados, Doc.»\nPike descuelga la campana y la mete en la mochila. «Por si acaso», dice. Nadie le lleva la contraria.\nKettering mira el cielo. Ya clarea por el este. Toca caminar otra vez hacia el mar.",
+    "en": "In the distance a siren wails, long and hoarse: the column has made it through. The cornfield falls still. Brandt bandages Russo's hand, burned on the barrel of the machine gun.\n“I told you to wear the glove.”\n“Gloves are for amateurs, Doc.”\nPike takes the bell down and packs it in his rucksack. “Just in case,” he says. Nobody argues.\nKettering looks at the sky. It is already growing light in the east. Time to walk towards the sea again."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "cinco_noches_2",
+   "nombre": {
+    "es": "Segunda noche: el campanario",
+    "en": "Second Night: The Bell Tower"
+   },
+   "plantilla": "francotirador",
+   "mapa": "ultima_trinchera_iglesia",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "ultima_trinchera_iglesia",
+    "orden": 312,
+    "nombre": "La iglesia del cruce",
+    "descripcion": "Una iglesia de piedra en un cruce de caminos, con su campanario y su cementerio. Desde arriba se ven llegar las cuatro carreteras.",
+    "guerra": "segunda_guerra",
+    "historico": false,
+    "bioma": "campo",
+    "paisaje": "",
+    "tamano": 600,
+    "semilla": 3103,
+    "relieve": 0.3,
+    "num_banderas": 3,
+    "num_pueblos": 1,
+    "vegetacion": 0.3,
+    "aviacion": false,
+    "armada": false,
+    "blindados": false,
+    "nombres_banderas": [
+     "El cruce",
+     "La iglesia",
+     "El cementerio"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu"
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania"
+     }
+    },
+    "nombres_pueblos": [
+     "Cruz de los Caminos"
+    ],
+    "vehiculos": [
+     {
+      "tipo": "ametralladora_fija",
+      "equipo": "bandera",
+      "pos": [
+       284.2,
+       201.7,
+       2.0
+      ],
+      "rumbo": 0.0
+     },
+     {
+      "tipo": "ametralladora_fija",
+      "equipo": "bandera",
+      "pos": [
+       135.3,
+       308.0,
+       6.1
+      ],
+      "rumbo": 0.0
+     },
+     {
+      "tipo": "ametralladora_fija",
+      "equipo": "bandera",
+      "pos": [
+       271.1,
+       406.7,
+       5.2
+      ],
+      "rumbo": 0.0
+     }
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "normal",
+   "bots": {
+    "A": 14,
+    "B": 16
+   },
+   "tickets": {
+    "A": 150,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "puesto_tirador",
+     "bandera": 1
+    },
+    {
+     "tipo": "contener",
+     "bandera": 1,
+     "cantidad": 8,
+     "oleada": 5,
+     "cada": 30,
+     "segundos": 420
+    },
+    {
+     "tipo": "sobrevivir",
+     "segundos": 90
+    }
+   ],
+   "semilla": 6102,
+   "clase_recomendada": "reconocimiento",
+   "hora": "noche",
+   "clima": "niebla",
+   "briefing": {
+    "es": "Subid al campanario de la iglesia: es el puesto de tirador. Desde arriba, contened las oleadas que llegan cada medio minuto y abatid a ocho enemigos; después, aguantad noventa segundos más. Con esta niebla no se ve nada: guiaos por las pisadas en la grava y por el lado del que llegan.",
+    "en": "Climb the church bell tower: it is the sniper post. From up there, hold back the waves that arrive every half minute and bring down eight enemies; then hold out for ninety more seconds. In this fog you can't see a thing: follow the footsteps on the gravel and the side they come from."
+   },
+   "capitulo": {
+    "es": "Noche 2",
+    "en": "Night 2"
+   },
+   "narracion_inicio": {
+    "es": "Niebla. Tanta que el cruce de caminos parece una habitación sin paredes. El agua gotea de los aleros de la iglesia y, en el cementerio, una verja se mueve sola con un quejido de hierro.\nPike pega la oreja a la radio. «Sargento, el mando dice que llegan por los tres caminos. Una patrulla cada medio minuto, más o menos.»\n«¿Más o menos?», pregunta Russo. «¿Qué clase de horario es ese?»\nKettering mira hacia arriba, aunque no se ve nada. «Desde el campanario se oye todo el cruce. Subo yo con el fusil de mira. Russo, tú en la puerta de la iglesia. Brandt, en la sacristía. Pike, conmigo.»\nPike sube los escalones de madera detrás de él, contando cada uno en voz baja. Arriba hace frío y huele a palomas. La campana de la iglesia cuelga sobre sus cabezas, enorme y callada.\n«Esta sí que es una campana de verdad», susurra Pike.\n«No la toques. Ya sonará sola.»\nAbajo, en la niebla, crujen unas botas sobre la grava.",
+    "en": "Fog. So thick that the crossroads feels like a room without walls. Water drips from the church eaves and, in the cemetery, a gate swings by itself with an iron groan.\nPike presses his ear to the radio. “Sergeant, command says they're coming down all three roads. One patrol every half minute, more or less.”\n“More or less?” asks Russo. “What kind of timetable is that?”\nKettering looks up, though there's nothing to see. “From the bell tower you can hear the whole crossroads. I'm going up with the scoped rifle. Russo, you take the church door. Brandt, the sacristy. Pike, with me.”\nPike climbs the wooden steps behind him, counting each one under his breath. Up top it is cold and smells of pigeons. The church bell hangs over their heads, huge and silent.\n“Now that's a real bell,” whispers Pike.\n“Don't touch it. It'll ring by itself soon enough.”\nBelow, in the fog, boots crunch on gravel."
+   },
+   "narracion_fin": {
+    "es": "Con la primera luz, la niebla se levanta despacio, como un telón. El cruce está vacío. Solo se oye la verja del cementerio, que sigue quejándose.\nPike baja del campanario con las piernas temblando. «He contado cada oleada. Todas. Ahora no me acuerdo de ningún número.»\nRusso le da una palmada en el hombro. «Tranquilo, chaval. Yo tampoco me acuerdo, y no conté ninguna.»\nKettering deja el fusil y escucha el camino del oeste. Allí arriba, en una colina, espera un fuerte viejo.",
+    "en": "With the first light, the fog lifts slowly, like a curtain. The crossroads is empty. All you can hear is the cemetery gate, still groaning.\nPike comes down from the bell tower on shaking legs. “I counted every wave. Every single one. And now I can't remember a single number.”\nRusso claps him on the shoulder. “Easy, kid. I can't remember either, and I didn't count any.”\nKettering lowers the rifle and listens to the western road. Up there, on a hill, an old fort is waiting."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "cinco_noches_3",
+   "nombre": {
+    "es": "Tercera noche: la puerta del fuerte",
+    "en": "Third Night: The Fort Gate"
+   },
+   "plantilla": "defensa",
+   "mapa": "ultima_trinchera_fuerte",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "ultima_trinchera_fuerte",
+    "orden": 310,
+    "nombre": "El fuerte de la colina",
+    "descripcion": "Un fuerte viejo de piedra en lo alto de una colina pelada. Tres posiciones y ninguna salida: aguantar hasta el amanecer.",
+    "guerra": "segunda_guerra",
+    "historico": false,
+    "bioma": "campo",
+    "paisaje": "",
+    "tamano": 500,
+    "semilla": 3101,
+    "relieve": 0.95,
+    "num_banderas": 3,
+    "num_pueblos": 1,
+    "vegetacion": 0.15,
+    "aviacion": false,
+    "armada": false,
+    "blindados": false,
+    "nombres_banderas": [
+     "La puerta del fuerte",
+     "El patio de armas",
+     "El torreón"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu"
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania"
+     }
+    },
+    "nombres_pueblos": [
+     "Fuerte Peñagorda"
+    ],
+    "nombre_volcan": "La colina de Peñagorda",
+    "vehiculos": [
+     {
+      "tipo": "ametralladora_fija",
+      "equipo": "bandera",
+      "pos": [
+       368.4,
+       181.1,
+       18.9
+      ],
+      "rumbo": 0.0
+     },
+     {
+      "tipo": "ametralladora_fija",
+      "equipo": "bandera",
+      "pos": [
+       194.8,
+       255.1,
+       16.4
+      ],
+      "rumbo": 0.0
+     },
+     {
+      "tipo": "ametralladora_fija",
+      "equipo": "bandera",
+      "pos": [
+       295.1,
+       347.7,
+       13.3
+      ],
+      "rumbo": 0.0
+     }
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "normal",
+   "bots": {
+    "A": 16,
+    "B": 18
+   },
+   "tickets": {
+    "A": 150,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "defender",
+     "bandera": 0,
+     "segundos": 120
+    },
+    {
+     "tipo": "proteger",
+     "bandera": 0,
+     "segundos": 150,
+     "vida": 900,
+     "clase_objetivo": "deposito",
+     "nombre_objetivo": "Nuestro depósito de munición"
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 12
+    }
+   ],
+   "semilla": 6103,
+   "briefing": {
+    "es": "Defended la bandera de La puerta del fuerte durante ciento veinte segundos y proteged nuestro depósito de munición durante ciento cincuenta. Además, abatid a doce enemigos. La lluvia tapa los pasos lejanos: quedaos cerca de la puerta, que es por donde tienen que entrar, y volved al depósito si oís pelea dentro del patio.",
+    "en": "Defend the flag at The Fort Gate for one hundred and twenty seconds and protect our ammunition dump for one hundred and fifty. You also need to bring down twelve enemies. The rain drowns out distant footsteps: stay close to the gate, because that is where they have to come in, and fall back to the dump if you hear fighting inside the courtyard."
+   },
+   "hora": "noche",
+   "clima": "lluvia",
+   "capitulo": {
+    "es": "Noche 3",
+    "en": "Night 3"
+   },
+   "narracion_inicio": {
+    "es": "Lluvia sobre piedra. El fuerte de la colina es tan viejo que nadie sabe quién lo construyó, pero sus muros todavía paran balas. El agua corre por las almenas, cae en cascada al patio de armas y suena como un río pequeño.\nEn el sótano del torreón, Brandt ha encontrado algo mejor que un río: cajas. «Es nuestro depósito de munición», dice Pike, encantado. «Si lo perdemos, mañana tiramos piedras.»\n«Yo tiro muy bien las piedras», asegura Russo. «Pregunta a cualquier ventana de Brooklyn.»\nKettering recorre la muralla con la mano en el muro mojado. La puerta del fuerte es el único camino de entrada para un pelotón entero. Si cae la puerta, cae el depósito. Si cae el depósito, cae todo.\nPike sube la campana a lo alto de la puerta y la ata con un cordel. El viento la balancea y le arranca un tintineo nervioso.\nAbajo, en la ladera, un motor se para. Puertas metálicas. Pasos en el barro.\nLa campana suena de verdad.",
+    "en": "Rain on stone. The fort on the hill is so old nobody knows who built it, but its walls still stop bullets. Water runs along the battlements, pours down into the parade ground and sounds like a small river.\nIn the cellar of the keep, Brandt has found something better than a river: crates. “It's our ammunition dump,” says Pike, delighted. “If we lose it, tomorrow we're throwing rocks.”\n“I'm great at throwing rocks,” Russo assures him. “Ask any window in Brooklyn.”\nKettering walks the wall with one hand on the wet stone. The fort gate is the only way in for a whole platoon. If the gate falls, the dump falls. If the dump falls, everything falls.\nPike hauls the bell up above the gate and ties it on with a cord. The wind sways it and shakes a nervous jingle out of it.\nDown the slope, an engine stops. Metal doors. Footsteps in the mud.\nThe bell rings for real."
+   },
+   "narracion_fin": {
+    "es": "La lluvia sigue, pero los disparos han parado. La puerta aguanta. El depósito también, aunque las cajas suenan cada vez más huecas cuando Russo las golpea con los nudillos.\n«Malas noticias», dice. «Nos quedan más chistes que balas.»\nPike escucha la radio durante un rato largo. Luego se quita los auriculares. «Sargento, la columna se ha retrasado. Tenemos que quedarnos aquí otra noche. Dicen que mandarán algo por el aire.»\nKettering mira el cielo negro. «Pues habrá que escuchar también el cielo.»",
+    "en": "The rain keeps falling, but the shooting has stopped. The gate holds. So does the dump, though the crates sound more and more hollow when Russo knocks on them.\n“Bad news,” he says. “We've got more jokes than bullets.”\nPike listens to the radio for a long while. Then he takes off the headphones. “Sergeant, the column's been delayed. We have to stay here another night. They say they'll send something by air.”\nKettering looks up at the black sky. “Then we'll have to listen to the sky as well.”"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "cinco_noches_4",
+   "nombre": {
+    "es": "Cuarta noche: la caja del cielo",
+    "en": "Fourth Night: The Crate from the Sky"
+   },
+   "plantilla": "supervivencia",
+   "mapa": "ultima_trinchera_fuerte",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "ultima_trinchera_fuerte",
+    "orden": 310,
+    "nombre": "El fuerte de la colina",
+    "descripcion": "Un fuerte viejo de piedra en lo alto de una colina pelada. Tres posiciones y ninguna salida: aguantar hasta el amanecer.",
+    "guerra": "segunda_guerra",
+    "historico": false,
+    "bioma": "campo",
+    "paisaje": "",
+    "tamano": 500,
+    "semilla": 3101,
+    "relieve": 0.95,
+    "num_banderas": 3,
+    "num_pueblos": 1,
+    "vegetacion": 0.15,
+    "aviacion": false,
+    "armada": false,
+    "blindados": false,
+    "nombres_banderas": [
+     "La puerta del fuerte",
+     "El patio de armas",
+     "El torreón"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu"
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania"
+     }
+    },
+    "nombres_pueblos": [
+     "Fuerte Peñagorda"
+    ],
+    "nombre_volcan": "La colina de Peñagorda",
+    "vehiculos": [
+     {
+      "tipo": "ametralladora_fija",
+      "equipo": "bandera",
+      "pos": [
+       368.4,
+       181.1,
+       18.9
+      ],
+      "rumbo": 0.0
+     },
+     {
+      "tipo": "ametralladora_fija",
+      "equipo": "bandera",
+      "pos": [
+       194.8,
+       255.1,
+       16.4
+      ],
+      "rumbo": 0.0
+     },
+     {
+      "tipo": "ametralladora_fija",
+      "equipo": "bandera",
+      "pos": [
+       295.1,
+       347.7,
+       13.3
+      ],
+      "rumbo": 0.0
+     }
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "dificil",
+   "bots": {
+    "A": 18,
+    "B": 26
+   },
+   "tickets": {
+    "A": 112,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "sobrevivir",
+     "segundos": 240
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 20
+    }
+   ],
+   "semilla": 6104,
+   "briefing": {
+    "es": "Aguantad en el fuerte doscientos cuarenta segundos y abatid a veinte enemigos; esta noche vienen muchos más que ayer. La munición escasea: cuando oigáis caer la caja en paracaídas, id a por ella antes de que se acabe el cargador. El viento mueve la campana, así que fiaos sobre todo de los pasos.",
+    "en": "Hold the fort for two hundred and forty seconds and bring down twenty enemies; tonight there are far more of them than yesterday. Ammunition is scarce: when you hear the parachute crate land, go and get it before your magazine runs dry. The wind sways the bell, so trust the footsteps above all."
+   },
+   "hora": "noche",
+   "clima": "viento",
+   "capitulo": {
+    "es": "Noche 4",
+    "en": "Night 4"
+   },
+   "narracion_inicio": {
+    "es": "Viento. Aúlla entre las almenas, silba por las aspilleras y hace sonar la campana de Pike sin que nadie la toque. Esta noche cuesta distinguir el aviso del capricho del aire.\nRusso cuenta los cartuchos uno a uno, como un tendero cuenta monedas. «Treinta y dos, treinta y tres... Sargento, esto ya no es munición. Es una colección.»\nBrandt ha bajado al sótano a un soldado alemán herido que encontraron esta mañana junto a la puerta. Le ha vendado la pierna y le ha dado agua. El hombre duerme. Nadie ha dicho nada; nadie tenía que decirlo.\nEntonces, por encima del viento, se oye un motor de avión. Pasa bajo, una sola vez, y se aleja.\n«¡Ahí está!», grita Pike. «Han soltado una caja en paracaídas. Si oís cómo cae, id a por ella.»\nKettering asiente. Luego escucha la ladera. No son pasos de una patrulla. Son muchos más.\nLa campana suena, y esta vez no es el viento.",
+    "en": "Wind. It howls between the battlements, whistles through the arrow slits and rings Pike's bell without anyone touching it. Tonight it is hard to tell the warning from the whims of the air.\nRusso counts his cartridges one by one, like a shopkeeper counting coins. “Thirty-two, thirty-three... Sergeant, this isn't ammunition any more. It's a collection.”\nBrandt has carried a wounded German soldier down to the cellar, a man they found by the gate this morning. He has bandaged his leg and given him water. The man is asleep. Nobody has said anything; nobody needed to.\nThen, above the wind, comes the drone of an aircraft. It passes low, just once, and fades away.\n“There it is!” shouts Pike. “They've dropped a crate by parachute. If you hear it land, go and get it.”\nKettering nods. Then he listens to the slope. That isn't one patrol. That's many more.\nThe bell rings, and this time it isn't the wind."
+   },
+   "narracion_fin": {
+    "es": "Al amanecer, el viento se cansa antes que ellos. La sirena suena a lo lejos: la columna, por fin, ha pasado.\nRusso abraza la caja del paracaídas como si fuera un pavo de Navidad. «La próxima vez, que manden también una cafetera.»\nBrandt sube del sótano. El soldado alemán se queda; sus compañeros lo encontrarán dentro de una hora. Antes de irse, le ha dicho «danke» en voz baja.\nPike escucha la radio. «Última parada, sargento. Una isla con un faro. Allí nos recogen.»",
+    "en": "At dawn the wind tires before they do. The siren sounds in the distance: the column has finally got through.\nRusso hugs the parachute crate like a Christmas turkey. “Next time, tell them to send a coffee pot too.”\nBrandt comes up from the cellar. The German soldier stays behind; his own side will find him within the hour. Before they left, he whispered “danke”.\nPike listens to the radio. “Last stop, Sergeant. An island with a lighthouse. That's where they pick us up.”"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "cinco_noches_5",
+   "nombre": {
+    "es": "Quinta noche: el faro",
+    "en": "Fifth Night: The Lighthouse"
+   },
+   "plantilla": "evacuacion",
+   "mapa": "ultima_trinchera_faro",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "ultima_trinchera_faro",
+    "orden": 313,
+    "nombre": "La isla del faro",
+    "descripcion": "El faro y el embarcadero de una isla pequeña y rocosa: el mar a un lado, las casas de los pescadores al otro y los límites del mapa cerrando el resto.",
+    "guerra": "segunda_guerra",
+    "historico": false,
+    "bioma": "puerto",
+    "paisaje": "",
+    "tamano": 500,
+    "semilla": 3104,
+    "relieve": 0.5,
+    "num_banderas": 3,
+    "num_pueblos": 1,
+    "vegetacion": 0.2,
+    "aviacion": false,
+    "armada": false,
+    "blindados": false,
+    "nombres_banderas": [
+     "El embarcadero",
+     "La casa del farero",
+     "El faro"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu"
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania"
+     }
+    },
+    "nombres_pueblos": [
+     "Punta Farola"
+    ],
+    "vehiculos": [
+     {
+      "tipo": "lancha",
+      "equipo": "A",
+      "pos": [
+       157.6,
+       78.3,
+       0.0
+      ],
+      "rumbo": 0.0
+     },
+     {
+      "tipo": "lancha",
+      "equipo": "B",
+      "pos": [
+       150.0,
+       460.0,
+       0.0
+      ],
+      "rumbo": 180.0
+     },
+     {
+      "tipo": "ametralladora_fija",
+      "equipo": "bandera",
+      "pos": [
+       355.9,
+       176.6,
+       5.1
+      ],
+      "rumbo": 0.0
+     },
+     {
+      "tipo": "ametralladora_fija",
+      "equipo": "bandera",
+      "pos": [
+       225.8,
+       263.8,
+       14.9
+      ],
+      "rumbo": 0.0
+     },
+     {
+      "tipo": "ametralladora_fija",
+      "equipo": "bandera",
+      "pos": [
+       402.9,
+       342.4,
+       9.5
+      ],
+      "rumbo": 0.0
+     }
+    ],
+    "helicopteros": true
+   },
+   "equipo_jugador": "A",
+   "dificultad": "horda",
+   "bots": {
+    "A": 21,
+    "B": 24
+   },
+   "tickets": {
+    "A": 150,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "defender",
+     "bandera": 0,
+     "segundos": 180
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 8
+    }
+   ],
+   "semilla": 6105,
+   "briefing": {
+    "es": "Defended El embarcadero durante ciento ochenta segundos, hasta que lleguen las lanchas de evacuación, y abatid a ocho enemigos. Esta noche el enemigo ataca sin retirarse nunca. No os alejéis del embarcadero: dejad que vengan por el istmo y escuchad los pasos sobre la madera, que delatan a quien ya está demasiado cerca.",
+    "en": "Defend The Jetty for one hundred and eighty seconds, until the evacuation boats arrive, and bring down eight enemies. Tonight the enemy attacks and never falls back. Don't stray from the jetty: let them come across the causeway and listen for footsteps on the planks, which give away anyone who is already too close."
+   },
+   "hora": "noche",
+   "clima": "tormenta",
+   "capitulo": {
+    "es": "Noche 5",
+    "en": "Night 5"
+   },
+   "narracion_inicio": {
+    "es": "Tormenta. Las olas revientan contra las rocas de la isla con golpes que se sienten en el pecho. Los truenos ruedan sobre el mar, y entre trueno y trueno zumba la lámpara del faro, que gira y gira sin que nadie la cuide.\nEl embarcadero cruje bajo las botas. Es estrecho, resbaladizo y huele a algas. Allí llegarán las lanchas.\n«Tres minutos», grita Pike por encima del viento. «Las lanchas vienen en tres minutos.»\n«Tres minutos», repite Russo. «Puedo aguantar la respiración tres minutos. Bueno, casi.»\nBrandt ha instalado su botiquín en la casa del farero. Kettering coloca a Russo en la punta del embarcadero y a Pike detrás de él, con la radio y la campana.\nAl otro lado del istmo se oyen motores, puertas, órdenes. Esta noche no va a haber patrullas cansadas. Esta noche vienen todos, y no piensan retirarse.\nKettering se sube el cuello del abrigo.\n«Última noche, muchachos. Hasta que oigamos las lanchas, nadie se mueve del embarcadero.»\nSuena la campana.",
+    "en": "Storm. Waves burst against the island rocks with blows you can feel in your chest. Thunder rolls over the sea, and between the claps the lighthouse lamp hums, turning and turning with no one to tend it.\nThe jetty creaks under their boots. It is narrow, slippery and smells of seaweed. That is where the boats will come in.\n“Three minutes,” Pike shouts over the wind. “The boats are three minutes out.”\n“Three minutes,” Russo repeats. “I can hold my breath for three minutes. Well, nearly.”\nBrandt has set up his kit in the keeper's house. Kettering puts Russo at the end of the jetty and Pike behind him, with the radio and the bell.\nAcross the causeway come engines, doors, orders. Tonight there will be no tired patrols. Tonight they are all coming, and they don't intend to fall back.\nKettering turns up his collar.\n“Last night, boys. Until we hear those boats, nobody leaves the jetty.”\nThe bell rings."
+   },
+   "narracion_fin": {
+    "es": "Primero es solo un zumbido entre los truenos. Luego, un rugido de motores que crece y crece. Las lanchas llegan al embarcadero golpeando la madera, y una voz grita desde la proa: «¡Arriba, deprisa!»\nRusso sube el primero, con la ametralladora en brazos. Brandt ayuda a Pike, que no suelta la campana. Kettering sube el último, como siempre.\nLa lancha da la vuelta. El faro gira a su espalda, iluminando una isla que ya no tiene que defender nadie.",
+    "en": "At first it's just a hum between the thunderclaps. Then a roar of engines that grows and grows. The boats bump against the jetty, and a voice shouts from the bow: “Get aboard, quickly!”\nRusso climbs in first, cradling the machine gun. Brandt helps Pike, who won't let go of the bell. Kettering boards last, as always.\nThe boat swings round. Behind them the lighthouse turns, lighting up an island that nobody has to defend any more."
+   }
+  }
+ ]
+}

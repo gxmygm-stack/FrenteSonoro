@@ -1,0 +1,63 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_omaha",
+ "orden": 100,
+ "nombre": "Playa de Omaha",
+ "descripcion": "6 de junio de 1944. La playa más sangrienta del Día D: acantilados, búnkeres y cinco quebradas que suben del arenal a los pueblos.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "costa",
+ "paisaje": "bocage",
+ "tamano": 1400,
+ "semilla": 4795,
+ "relieve": 0.6,
+ "num_banderas": 7,
+ "num_pueblos": 2,
+ "vegetacion": 0.5,
+ "aviacion": true,
+ "armada": true,
+ "blindados": true,
+ "nombres_banderas": [
+  "Dog Green",
+  "Quebrada D-1 de Vierville",
+  "Easy Red",
+  "Quebrada E-1",
+  "Fox Green",
+  "Saint-Laurent-sur-Mer",
+  "Colleville-sur-Mer"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Estados Unidos",
+   "nacion": "eeuu"
+  },
+  "B": {
+   "nombre": "Alemania",
+   "nacion": "alemania"
+  }
+ },
+ "nombres_pueblos": [
+  "Vierville-sur-Mer",
+  "Colleville-sur-Mer"
+ ],
+ "aniversario": "1944-06-06",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Dog Green",
+   "nombre": "Los restos de una lancha de desembarco",
+   "texto": "Aquí desembarcaron las primeras compañías del 116 de Infantería bajo el fuego de las ametralladoras de Vierville."
+  }
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "viento",
+  "estados": {
+   "viento": 3,
+   "despejado": 2,
+   "lluvia": 1
+  }
+ }
+}

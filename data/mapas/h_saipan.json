@@ -1,0 +1,54 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_saipan",
+ "orden": 124,
+ "nombre": "Saipán",
+ "descripcion": "Junio de 1944. Montañas, cañaverales y la carga banzai más grande de la guerra.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "costa",
+ "paisaje": "tropical",
+ "tamano": 1500,
+ "semilla": 5727,
+ "relieve": 0.7,
+ "num_banderas": 6,
+ "num_pueblos": 2,
+ "vegetacion": 0.6,
+ "aviacion": true,
+ "armada": true,
+ "blindados": true,
+ "nombres_banderas": [
+  "Las playas de Charan Kanoa",
+  "El aeródromo de Aslito",
+  "La garganta de la Muerte",
+  "El monte Tapotchau",
+  "Garapan",
+  "Marpi Point"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Cuerpo de Marines",
+   "nacion": "usmc"
+  },
+  "B": {
+   "nombre": "Japón",
+   "nacion": "japon"
+  }
+ },
+ "nombres_pueblos": [
+  "Garapan",
+  "Charan Kanoa"
+ ],
+ "nombre_volcan": "Monte Tapotchau",
+ "aniversario": "1944-06-15",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Marpi Point",
+   "nombre": "Los acantilados de Marpi",
+   "texto": "Escenario de los suicidios de civiles al final de la batalla."
+  }
+ ]
+}

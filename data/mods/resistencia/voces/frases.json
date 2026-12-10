@@ -1,0 +1,60 @@
+{
+ "_info": "Frases nuevas del mod: las grabaciones van en voces/<idioma>/<voz>/<clave>.ogg (las genera herramientas/generar_voces.py --mod).",
+ "frases": {
+  "res_radio_mensaje": {
+   "grupo": "radio",
+   "es": "Mensaje personal: los dados están sobre la mesa. Repito: los dados están sobre la mesa.",
+   "en": "Personal message: the dice are on the table. I repeat: the dice are on the table."
+  },
+  "res_radio_lanzamiento": {
+   "grupo": "radio",
+   "es": "Esta noche hay lanzamiento. Encended las luces del campo.",
+   "en": "There's a drop tonight. Light the field."
+  },
+  "res_radio_alcantarillas": {
+   "grupo": "radio",
+   "es": "Las alcantarillas están abiertas. Los heridos, primero.",
+   "en": "The sewers are open. Wounded first."
+  },
+  "res_orden_dispersarse": {
+   "grupo": "orden",
+   "es": "¡Dispersaos! Nos vemos en el punto de reunión.",
+   "en": "Scatter! Meet at the rally point."
+  },
+  "res_orden_silencio": {
+   "grupo": "orden",
+   "es": "Despacio y sin luz. Las patrullas llevan perros.",
+   "en": "Slowly, no lights. The patrols have dogs."
+  },
+  "res_orden_emboscada": {
+   "grupo": "orden",
+   "es": "Dejad pasar el primer vehículo. Fuego a mi señal.",
+   "en": "Let the first vehicle pass. Fire on my signal."
+  },
+  "res_grito_carga_puesta": {
+   "grupo": "grito",
+   "es": "¡Carga puesta! ¡Apartaos de la vía!",
+   "en": "Charge set! Get clear of the track!"
+  },
+  "res_grito_patrulla": {
+   "grupo": "grito",
+   "es": "¡Patrulla en la calle! ¡Al sótano!",
+   "en": "Patrol in the street! Into the cellar!"
+  },
+  "res_grito_retirada": {
+   "grupo": "grito",
+   "es": "¡Hecho! ¡Al bosque, ya!",
+   "en": "Done! Into the woods, now!"
+  },
+  "res_grito_molotov": {
+   "grupo": "grito",
+   "es": "¡Botellas! ¡A la rejilla del motor!",
+   "en": "Bottles! At the engine grille!"
+  },
+  "res_mando_liberacion": {
+   "grupo": "mando",
+   "es": "Las campanas tocan en todo el valle. Se han ido.",
+   "en": "The bells are ringing across the valley. They've gone."
+  }
+ }
+}

@@ -1,0 +1,328 @@
+{
+ "_info": "Los cuatro ejércitos de la Gran Guerra (época primera_guerra).",
+ "gg_francia": {
+  "nombre": "Francia",
+  "ejercito": "Ejército francés",
+  "gentilicio": "franceses",
+  "bando": "entente",
+  "era": "primera_guerra",
+  "era_nombre": "Primera Guerra Mundial",
+  "descripcion": "Los poilus de Verdún: fusil Lebel, fusil ametrallador Chauchat, ametralladoras Hotchkiss, el cañón de 75, los carros Renault FT y los cazas SPAD.",
+  "grito": "silbato_asalto_gg",
+  "idioma_gritos": "fr",
+  "armas": {
+   "fusil": [
+    "gg_lebel_1886",
+    "gg_berthier_m16"
+   ],
+   "carabina": [
+    "gg_mousqueton_berthier"
+   ],
+   "subfusil": [
+    "gg_mousqueton_berthier"
+   ],
+   "ametralladora": [
+    "gg_chauchat"
+   ],
+   "ametralladora_apoyo": [
+    "gg_hotchkiss_m1914"
+   ],
+   "precision": [
+    "gg_lebel_apx"
+   ],
+   "pistola": [
+    "gg_ruby",
+    "gg_revolver_mle1892"
+   ],
+   "pistola_silenciada": [
+    "gg_ruby"
+   ],
+   "cuchillo": [
+    "gg_cuchillo_vengeur"
+   ],
+   "granada": [
+    "gg_granada_f1_fr"
+   ],
+   "antitanque": [
+    "gg_granada_vb"
+   ],
+   "mortero": [
+    "gg_crapouillot_58"
+   ],
+   "lanzallamas": [
+    "gg_lanzallamas_schilt"
+   ],
+   "prismaticos": [
+    "gg_periscopio_trinchera"
+   ],
+   "ametralladora_vehiculo": [
+    "gg_hotchkiss_montada"
+   ],
+   "escopeta": [],
+   "lanzagranadas": [],
+   "claymore": [],
+   "trampa": []
+  },
+  "vehiculos": {
+   "jeep": null,
+   "blindado": "gg_peugeot_ac",
+   "tanque": "gg_renault_ft",
+   "tanque_pesado": "gg_saint_chamond",
+   "caza": "gg_spad_xiii",
+   "bombardero": "gg_breguet_14",
+   "lancha": null,
+   "destructor": null,
+   "portaaviones": null,
+   "antiaereo": "gg_canon_75_antiaereo",
+   "artilleria": "gg_canon_75_pieza",
+   "ametralladora_fija": "gg_nido_hotchkiss",
+   "lanzacohetes_movil": null,
+   "helicoptero": null,
+   "helicoptero_ataque": null,
+   "reactor": null
+  }
+ },
+ "gg_alemania": {
+  "nombre": "Imperio alemán",
+  "ejercito": "Ejército Imperial alemán",
+  "gentilicio": "alemanes",
+  "bando": "potencias_centrales",
+  "era": "primera_guerra",
+  "era_nombre": "Primera Guerra Mundial",
+  "descripcion": "Gewehr 98, las ametralladoras MG 08, la granada de mango, los lanzallamas, las tropas de asalto con el subfusil MP 18 en 1918, el carro A7V y los cazas Fokker.",
+  "grito": "clamor_alemania",
+  "idioma_gritos": "de",
+  "armas": {
+   "fusil": [
+    "gg_gewehr_98"
+   ],
+   "carabina": [
+    "gg_kar98az"
+   ],
+   "subfusil": [
+    "gg_mp18",
+    "gg_kar98az"
+   ],
+   "ametralladora": [
+    "gg_mg08_15"
+   ],
+   "ametralladora_apoyo": [
+    "gg_mg08"
+   ],
+   "precision": [
+    "gg_gewehr_98_zf"
+   ],
+   "pistola": [
+    "luger_p08",
+    "gg_luger_artilleria"
+   ],
+   "pistola_silenciada": [
+    "luger_p08"
+   ],
+   "cuchillo": [
+    "gg_nahkampfmesser"
+   ],
+   "granada": [
+    "gg_stielhandgranate_m17"
+   ],
+   "antitanque": [
+    "gg_tankgewehr_m1918"
+   ],
+   "mortero": [
+    "gg_minenwerfer_7_58"
+   ],
+   "lanzallamas": [
+    "gg_lanzallamas_wex"
+   ],
+   "prismaticos": [
+    "gg_periscopio_trinchera"
+   ],
+   "ametralladora_vehiculo": [
+    "gg_mg08_montada"
+   ],
+   "escopeta": [],
+   "lanzagranadas": [],
+   "claymore": [],
+   "trampa": []
+  },
+  "vehiculos": {
+   "jeep": null,
+   "blindado": "gg_ehrhardt_ev4",
+   "tanque": "gg_a7v",
+   "tanque_pesado": "gg_beutepanzer_mk4",
+   "caza": "gg_fokker_d7",
+   "bombardero": "gg_gotha_gv",
+   "lancha": null,
+   "destructor": null,
+   "portaaviones": null,
+   "antiaereo": "gg_flak_77",
+   "artilleria": "gg_fk96",
+   "ametralladora_fija": "gg_nido_mg08",
+   "lanzacohetes_movil": null,
+   "helicoptero": null,
+   "helicoptero_ataque": null,
+   "reactor": null
+  }
+ },
+ "gg_imperio_britanico": {
+  "nombre": "Imperio británico",
+  "ejercito": "Fuerza Expedicionaria Británica y tropas del Imperio",
+  "gentilicio": "británicos",
+  "bando": "entente",
+  "era": "primera_guerra",
+  "era_nombre": "Primera Guerra Mundial",
+  "descripcion": "Ingleses, escoceses, irlandeses, terranovenses, canadienses, australianos y tantos otros: el fusil SMLE, las ametralladoras Lewis y Vickers, la bomba Mills, el mortero Stokes, los carros romboidales y el Sopwith Camel.",
+  "grito": "silbato_asalto_gg",
+  "idioma_gritos": "en",
+  "armas": {
+   "fusil": [
+    "gg_smle_mk3"
+   ],
+   "carabina": [],
+   "subfusil": [
+    "gg_smle_mk3"
+   ],
+   "ametralladora": [
+    "gg_lewis"
+   ],
+   "ametralladora_apoyo": [
+    "vickers"
+   ],
+   "precision": [
+    "gg_smle_aldis"
+   ],
+   "pistola": [
+    "gg_webley_mk6"
+   ],
+   "pistola_silenciada": [
+    "gg_webley_mk6"
+   ],
+   "cuchillo": [
+    "gg_porra_trinchera"
+   ],
+   "granada": [
+    "gg_mills_n5"
+   ],
+   "antitanque": [
+    "gg_granada_fusil_n36"
+   ],
+   "mortero": [
+    "gg_stokes"
+   ],
+   "explosivo": [
+    "gg_torpedo_bangalore"
+   ],
+   "prismaticos": [
+    "gg_periscopio_trinchera"
+   ],
+   "ametralladora_vehiculo": [
+    "gg_vickers_montada",
+    "gg_lewis_montada"
+   ],
+   "escopeta": [],
+   "lanzallamas": [],
+   "lanzagranadas": [],
+   "claymore": [],
+   "trampa": []
+  },
+  "vehiculos": {
+   "jeep": null,
+   "blindado": "gg_rolls_royce_ac",
+   "tanque": "gg_mark_iv",
+   "tanque_pesado": "gg_mark_v",
+   "caza": "gg_sopwith_camel",
+   "bombardero": "gg_airco_dh4",
+   "lancha": null,
+   "destructor": null,
+   "portaaviones": null,
+   "antiaereo": "gg_qf_13_aa",
+   "artilleria": "gg_qf_18_pieza",
+   "ametralladora_fija": "nido_vickers",
+   "lanzacohetes_movil": null,
+   "helicoptero": null,
+   "helicoptero_ataque": null,
+   "reactor": null
+  }
+ },
+ "gg_eeuu": {
+  "nombre": "Estados Unidos (1918)",
+  "ejercito": "Fuerza Expedicionaria Estadounidense",
+  "gentilicio": "estadounidenses",
+  "bando": "entente",
+  "era": "primera_guerra",
+  "era_nombre": "Primera Guerra Mundial",
+  "descripcion": "Los «doughboys» y los marines de 1918: fusiles Springfield y M1917, la escopeta de trinchera Winchester, el Chauchat y las ametralladoras Hotchkiss prestadas por Francia, carros Renault FT y cazas SPAD.",
+  "grito": "silbato_asalto_gg",
+  "idioma_gritos": "en",
+  "armas": {
+   "fusil": [
+    "gg_springfield_m1903",
+    "gg_m1917_enfield"
+   ],
+   "carabina": [],
+   "subfusil": [
+    "winchester_m1897"
+   ],
+   "escopeta": [
+    "winchester_m1897"
+   ],
+   "ametralladora": [
+    "gg_chauchat",
+    "bar_m1918"
+   ],
+   "ametralladora_apoyo": [
+    "gg_hotchkiss_m1914",
+    "gg_browning_m1917"
+   ],
+   "precision": [
+    "gg_springfield_warner"
+   ],
+   "pistola": [
+    "colt_m1911"
+   ],
+   "pistola_silenciada": [
+    "colt_m1911"
+   ],
+   "cuchillo": [
+    "gg_cuchillo_mark_i"
+   ],
+   "granada": [
+    "gg_granada_f1_fr"
+   ],
+   "antitanque": [
+    "gg_granada_vb"
+   ],
+   "mortero": [
+    "gg_stokes"
+   ],
+   "prismaticos": [
+    "gg_periscopio_trinchera"
+   ],
+   "ametralladora_vehiculo": [
+    "gg_hotchkiss_montada"
+   ],
+   "lanzallamas": [],
+   "lanzagranadas": [],
+   "claymore": [],
+   "trampa": []
+  },
+  "vehiculos": {
+   "jeep": null,
+   "blindado": null,
+   "tanque": "gg_renault_ft",
+   "tanque_pesado": "gg_mark_v",
+   "caza": "gg_spad_xiii",
+   "bombardero": "gg_breguet_14",
+   "lancha": null,
+   "destructor": null,
+   "portaaviones": null,
+   "antiaereo": "gg_canon_75_antiaereo",
+   "artilleria": "gg_canon_75_pieza",
+   "ametralladora_fija": "gg_nido_hotchkiss",
+   "lanzacohetes_movil": null,
+   "helicoptero": null,
+   "helicoptero_ataque": null,
+   "reactor": null
+  }
+ }
+}

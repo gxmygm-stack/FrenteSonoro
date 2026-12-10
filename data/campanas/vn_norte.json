@@ -1,0 +1,1190 @@
+{
+ "formato": 1,
+ "id": "vn_norte",
+ "orden": 31,
+ "guerra": "vietnam",
+ "nacion": "vietnam_norte",
+ "nombre": {
+  "es": "El largo camino al sur",
+  "en": "The Long Road South"
+ },
+ "descripcion": {
+  "es": "Veintidós años de guerra a través de los ojos de un campesino del delta del río Rojo. Tran Van Lam empieza como recluta en Dien Bien Phu en 1954 y termina ante el palacio de la Independencia de Saigón en 1975, después de cruzar el sendero Ho Chi Minh, Ia Drang, Dak To, Khe Sanh, Hue, la colina 937 y An Loc.",
+  "en": "Twenty-two years of war through the eyes of a farmer from the Red River delta. Tran Van Lam starts as a recruit at Dien Bien Phu in 1954 and ends in front of the Independence Palace in Saigon in 1975, after crossing the Ho Chi Minh Trail, Ia Drang, Dak To, Khe Sanh, Hue, Hill 937 and An Loc."
+ },
+ "personajes": [
+  {
+   "id": "lam",
+   "nombre": "Tran Van Lam",
+   "descripcion": {
+    "es": "Protagonista. Hijo de campesinos de la provincia de Thai Binh. Recluta a los dieciocho años en Dien Bien Phu y capitán a los cuarenta en Saigón. Callado y paciente, lleva un cuaderno escolar con los nombres de todos los compañeros que ha perdido.",
+    "en": "Protagonist. Son of farmers from Thai Binh province. A recruit at eighteen at Dien Bien Phu and a captain at forty in Saigon. Quiet and patient, he keeps a school notebook with the names of every comrade he has lost."
+   }
+  },
+  {
+   "id": "tuan",
+   "nombre": "Pham Duc Tuan",
+   "descripcion": {
+    "es": "Amigo de Lam desde la primera marcha. Flaco, charlatán y siempre con hambre. Ayudó a subir a mano los cañones de Dien Bien Phu y acabó de jefe de pieza de mortero. Hace reír a todos cuando nadie tiene ganas.",
+    "en": "Lam's friend since the first march. Skinny, talkative and always hungry. He helped haul the guns up the hills at Dien Bien Phu by hand and ended up commanding a mortar crew. He makes everyone laugh when nobody feels like it."
+   }
+  },
+  {
+   "id": "hoa",
+   "nombre": "Nguyen Thi Hoa",
+   "descripcion": {
+    "es": "Maestra de la aldea de Lam y su esposa desde 1958. En 1966 se presenta voluntaria a las brigadas de jóvenes que rellenan cráteres en el sendero Ho Chi Minh. Su voz llega casi siempre en cartas que tardan meses.",
+    "en": "The schoolteacher of Lam's village and his wife since 1958. In 1966 she volunteers for the youth brigades that fill bomb craters on the Ho Chi Minh Trail. Her voice arrives almost always in letters that take months."
+   }
+  },
+  {
+   "id": "khoa",
+   "nombre": "Le Minh Khoa",
+   "descripcion": {
+    "es": "Estudiante de matemáticas de Hanói, radiotelegrafista de la compañía desde 1965. Escribe poemas en un diario y hace preguntas que los demás prefieren no hacerse.",
+    "en": "A mathematics student from Hanoi and the company's radio operator from 1965. He writes poems in a diary and asks questions the others would rather not ask."
+   }
+  },
+  {
+   "id": "mai",
+   "nombre": "Doctora Vu Thi Mai",
+   "descripcion": {
+    "es": "Cirujana del Ejército Popular en los hospitales escondidos de la selva. Opera a la luz de una lámpara de aceite, con el generador de una bicicleta, y no deja que nadie se rinda en su mesa.",
+    "en": "A People's Army surgeon in the hidden jungle hospitals. She operates by the light of an oil lamp, with a bicycle generator, and lets no one give up on her table."
+   }
+  }
+ ],
+ "prologo": {
+  "es": "Escucha. Lluvia fina sobre un tejado de paja, un búfalo que resopla en el establo y, muy lejos, el tambor de la aldea que llama a reunión. Es el invierno de 1953 en la provincia de Thai Binh, en el delta del río Rojo. Tran Van Lam tiene dieciocho años, las manos agrietadas de plantar arroz y un hatillo con dos camisas, una manta y un puñado de sal.\nSu madre le cose en el forro de la chaqueta una bolsita de arroz tostado. «Para cuando no haya nada», le dice, y no llora delante de él.\nEn la plaza esperan otros muchachos como él. Ninguno ha visto nunca una montaña. Ninguno ha disparado un fusil. Los apuntan en una lista, les dan sandalias hechas con neumáticos viejos y los ponen a caminar hacia el noroeste, siempre de noche, para que no los vean los aviones franceses.\nEn la columna camina a su lado un chico flaco y charlatán, Pham Duc Tuan, que no deja de hablar de su pueblo y de la sopa de su abuela. «Dicen que allí arriba los cañones se suben a mano, Lam. A mano. Yo, que no subo ni el cubo del pozo sin quejarme.»\nLam todavía no sabe que esa marcha durará veintidós años. Que conocerá la selva, el hambre, el trueno de los bombarderos y el silencio de los que no vuelven. Que se casará con la maestra de su aldea y la verá muy pocas veces. Que llevará en un cuaderno los nombres de sus compañeros muertos, para que alguien los recuerde.\nAhora solo oye la lluvia, sus pasos en el barro y la voz de Tuan. Delante, muy lejos, en un valle rodeado de montañas, los franceses han construido una fortaleza. Se llama Dien Bien Phu.",
+  "en": "Listen. Fine rain on a thatched roof, a water buffalo snorting in its pen and, far away, the village drum calling people together. It is the winter of 1953 in Thai Binh province, in the Red River delta. Tran Van Lam is eighteen, with hands cracked from planting rice and a bundle holding two shirts, a blanket and a fistful of salt.\nHis mother sews a little pouch of toasted rice into the lining of his jacket. “For when there's nothing else,” she says, and she does not cry in front of him.\nIn the square, other boys like him are waiting. None of them has ever seen a mountain. None of them has ever fired a rifle. Their names go on a list, they are handed sandals cut from old tyres, and they are set walking north-west, always by night, so the French planes won't see them.\nBeside him in the column walks a skinny, talkative boy, Pham Duc Tuan, who never stops talking about his village and his grandmother's soup. “They say up there they carry the guns up the hills by hand, Lam. By hand. And I can't even lift the well bucket without complaining.”\nLam does not know yet that this march will last twenty-two years. That he will come to know the jungle, hunger, the thunder of the bombers and the silence of those who don't come back. That he will marry his village schoolteacher and see her very rarely. That he will carry the names of his dead comrades in a notebook, so that someone remembers them.\nFor now he only hears the rain, his own steps in the mud and Tuan's voice. Ahead, far away, in a valley ringed by mountains, the French have built a fortress. It is called Dien Bien Phu."
+ },
+ "epilogo": {
+  "es": "Escucha. Una tarde de mayo de 1975, en la estación de Hanói, silban las locomotoras y la gente se empuja en los andenes buscando una cara conocida. Hay flores, hay gritos de alegría y hay madres que preguntan nombres en voz baja y reciben silencios.\nTran Van Lam baja del tren con el uniforme gastado y una mochila casi vacía. Tiene cuarenta años y el pelo gris en las sienes. En el andén, Nguyen Thi Hoa lo mira un momento sin reconocerlo, y luego sí. No se abrazan enseguida. Se cogen de las manos, como dos personas que temen que el otro vuelva a desaparecer.\n«Has tardado», dice ella.\n«El camino era largo», contesta él.\nEsa noche, en la aldea, Lam abre el cuaderno donde ha ido apuntando nombres durante veintidós años. El primero es el de su jefe de sección en Béatrice. Uno de los últimos dice: Pham Duc Tuan, colina 937. Le Minh Khoa los lee en voz alta, despacio, y la doctora Vu Thi Mai, que ha venido con ellos, enciende una varilla de incienso por cada página.\nLa guerra se llevó a más de un millón de combatientes del Norte y del Frente, a cientos de miles de soldados del Sur, a cerca de sesenta mil estadounidenses y a tantos civiles que nadie sabrá nunca la cifra exacta. Ese mismo mes, en el Sur, muchas familias empezaban el exilio o veían a sus hombres partir hacia los campos de reeducación. Todavía hoy, familias de todos los bandos siguen buscando a sus desaparecidos.\nLam cierra el cuaderno. Fuera croan las ranas en los arrozales, igual que cuando tenía dieciocho años. Hoa le pone la mano en el hombro.\n«Ahora, a vivir», le dice. «También por ellos.»\nAsí termina El largo camino al sur.",
+  "en": "Listen. One afternoon in May 1975, at Hanoi station, locomotives whistle and people push along the platforms looking for a familiar face. There are flowers, there are shouts of joy, and there are mothers who quietly ask for names and are answered with silence.\nTran Van Lam steps down from the train in a worn uniform with an almost empty pack. He is forty and grey at the temples. On the platform, Nguyen Thi Hoa looks at him for a moment without recognising him, and then she does. They do not embrace straight away. They hold hands, like two people afraid the other might disappear again.\n“You took your time,” she says.\n“It was a long road,” he answers.\nThat night, in the village, Lam opens the notebook in which he has been writing names for twenty-two years. The first is his section leader's at Béatrice. One of the last reads: Pham Duc Tuan, Hill 937. Le Minh Khoa reads them aloud, slowly, and Doctor Vu Thi Mai, who has come with them, lights a stick of incense for each page.\nThe war took more than a million fighters of the North and the Front, hundreds of thousands of Southern soldiers, nearly sixty thousand Americans, and so many civilians that no one will ever know the exact number. That same month, in the South, many families were beginning exile or watching their men leave for re-education camps. Even today, families on every side are still searching for their missing.\nLam closes the notebook. Outside, the frogs are croaking in the paddies, just as they did when he was eighteen. Hoa rests her hand on his shoulder.\n“Now we live,” she says. “For them too.”\nSo ends The Long Road South."
+ },
+ "misiones": [
+  {
+   "formato": 1,
+   "id": "vn_norte_1",
+   "nombre": {
+    "es": "La colina de Béatrice",
+    "en": "The Hill Called Béatrice"
+   },
+   "plantilla": "asalto",
+   "mapa": "v_dien_bien_phu",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "v_dien_bien_phu",
+    "orden": 142,
+    "nombre": "Dien Bien Phu",
+    "descripcion": "Marzo a mayo de 1954. El Viet Minh sube artillería a las montañas y cerca la guarnición francesa del valle.",
+    "guerra": "vietnam",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "montana",
+    "tamano": 1400,
+    "semilla": 14558,
+    "relieve": 0.7,
+    "num_banderas": 7,
+    "num_pueblos": 2,
+    "vegetacion": 0.6,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Las montañas del Viet Minh",
+     "Béatrice",
+     "Gabrielle",
+     "Eliane",
+     "Dominique",
+     "La pista de aterrizaje",
+     "El cuartel de De Castries"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Vietnam del Norte",
+      "nacion": "vietnam_norte"
+     },
+     "B": {
+      "nombre": "Unión Francesa",
+      "nacion": "francia_indochina"
+     }
+    },
+    "nombres_pueblos": [
+     "Muong Thanh"
+    ],
+    "helicopteros": false
+   },
+   "equipo_jugador": "A",
+   "dificultad": "facil",
+   "bots": {
+    "A": 10,
+    "B": 8
+   },
+   "tickets": {
+    "A": 210,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "capturar",
+     "bandera": 2
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 1
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 3
+    },
+    {
+     "tipo": "defender",
+     "bandera": 3,
+     "segundos": 90
+    }
+   ],
+   "semilla": 42001,
+   "briefing": {
+    "es": "13 de marzo de 1954, al atardecer. La división 312 del Viet Minh abre la batalla de Dien Bien Phu con el asalto al puesto francés de Béatrice, en la colina Him Lam. Cuando calle la artillería, sal de las trincheras, toma una a una las posiciones francesas y aguanta en la última. Escucha las ametralladoras de los fortines: no corras en línea recta hacia ellas.",
+    "en": "The thirteenth of March, 1954, at dusk. The Viet Minh 312th Division opens the battle of Dien Bien Phu by storming the French strongpoint Béatrice, on Him Lam hill. When the artillery falls silent, leave the trenches, take the French positions one by one and hold the last. Listen for the machine guns in the blockhouses: never run straight at them."
+   },
+   "hora": "atardecer",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 1",
+    "en": "Chapter 1"
+   },
+   "narracion_inicio": {
+    "es": "Cinco de la tarde del 13 de marzo de 1954. Durante semanas solo se ha oído el roce de las palas y el crujido de las cuerdas con las que cientos de hombres subían los cañones por las laderas. Ahora, de golpe, la montaña entera ruge. Los cañones de 105 salen de sus refugios, disparan y vuelven a esconderse. Abajo, en la colina de Béatrice, la tierra salta en columnas de humo.\nLam está tumbado en la trinchera de aproximación, con la cara contra la tierra seca. Cuenta los segundos entre los estampidos y los golpes de su propio corazón.\nTuan le da un codazo. «¿Lo oyes? Esos son los cañones que subimos nosotros. Que nadie vuelva a decir que no sirvo para nada.»\nEl jefe de sección, un hombre mayor que ya combatió en la frontera china, pasa agachado por detrás. «Cuando calle la artillería, corred hasta las alambradas. Los zapadores abrirán paso con los tubos de explosivo. No os paréis a mirar a nadie, ni siquiera a los nuestros. Los sanitarios vienen detrás.»\nLam aprieta el fusil, un viejo Mosin que pesa más que su miedo. La luz se pone naranja sobre las montañas. Entonces suena el silbato.",
+    "en": "Five in the afternoon, the thirteenth of March, 1954. For weeks the only sounds have been the scrape of shovels and the creak of the ropes as hundreds of men hauled the guns up the slopes. Now, all at once, the whole mountain roars. The 105 millimetre guns roll out of their shelters, fire, and roll back into hiding. Below, on the hill the French call Béatrice, the earth leaps up in columns of smoke.\nLam lies in the approach trench, his face pressed to the dry earth. He counts the seconds between the blasts and the beats of his own heart.\nTuan nudges him. “Hear that? Those are the guns we carried up. Nobody can say I'm good for nothing now.”\nThe section leader, an older man who fought on the Chinese border, passes behind them, crouching. “When the artillery stops, run for the wire. The sappers will blow a path with the explosive tubes. Don't stop to look at anyone, not even our own. The medics are coming behind.”\nLam grips his rifle, an old Mosin that weighs more than his fear. The light turns orange over the mountains. Then the whistle blows."
+   },
+   "narracion_fin": {
+    "es": "Pasada la medianoche, Béatrice ha caído. En las trincheras se oyen gemidos de los dos bandos, y los sanitarios van y vienen con linternas tapadas con la mano. Lam se sienta en un cráter y descubre que le tiemblan las manos. Tuan le pasa la cantimplora sin decir nada.\nMás tarde, a la luz de una vela, Lam abre un cuaderno escolar y escribe el primer nombre: el de su jefe de sección. No sabe todavía que la lista será muy larga.",
+    "en": "Past midnight, Béatrice has fallen. Groans rise from the trenches on both sides, and the medics come and go with their torches shaded by a hand. Lam sits down in a crater and finds that his hands are shaking. Tuan passes him the canteen without a word.\nLater, by candlelight, Lam opens a school notebook and writes the first name: his section leader's. He does not know yet that the list will be very long."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "vn_norte_2",
+   "nombre": {
+    "es": "La noche de la mina",
+    "en": "The Night of the Mine"
+   },
+   "plantilla": "sabotaje",
+   "mapa": "v_dien_bien_phu",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "v_dien_bien_phu",
+    "orden": 142,
+    "nombre": "Dien Bien Phu",
+    "descripcion": "Marzo a mayo de 1954. El Viet Minh sube artillería a las montañas y cerca la guarnición francesa del valle.",
+    "guerra": "vietnam",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "montana",
+    "tamano": 1400,
+    "semilla": 14558,
+    "relieve": 0.7,
+    "num_banderas": 7,
+    "num_pueblos": 2,
+    "vegetacion": 0.6,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Las montañas del Viet Minh",
+     "Béatrice",
+     "Gabrielle",
+     "Eliane",
+     "Dominique",
+     "La pista de aterrizaje",
+     "El cuartel de De Castries"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Vietnam del Norte",
+      "nacion": "vietnam_norte"
+     },
+     "B": {
+      "nombre": "Unión Francesa",
+      "nacion": "francia_indochina"
+     }
+    },
+    "nombres_pueblos": [
+     "Muong Thanh"
+    ],
+    "helicopteros": false
+   },
+   "equipo_jugador": "A",
+   "dificultad": "facil",
+   "bots": {
+    "A": 10,
+    "B": 8
+   },
+   "tickets": {
+    "A": 210,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "llegar",
+     "bandera": 3,
+     "radio": 25
+    },
+    {
+     "tipo": "destruir",
+     "bandera": 6,
+     "vida": 500,
+     "clase_objetivo": "deposito",
+     "nombre_objetivo": "El depósito enemigo"
+    },
+    {
+     "tipo": "llegar",
+     "zona": "Base de Vietnam del Norte",
+     "radio": 40
+    }
+   ],
+   "semilla": 42002,
+   "briefing": {
+    "es": "Noche del 6 de mayo de 1954, bajo la lluvia del monzón. Mientras estalla la mina bajo la colina A1 y empieza el último asalto, tu sección debe cruzar las líneas francesas, llegar al centro del valle y volar un depósito de munición. Después, vuelve a tus trincheras. La lluvia tapa tus pasos, pero también los de las patrullas enemigas.",
+    "en": "The night of the sixth of May, 1954, in the monsoon rain. As the mine under Hill A1 goes off and the final assault begins, your section must slip through the French lines, reach the centre of the valley and blow up an ammunition dump. Then make your way back to your own trenches. The rain hides your footsteps, but it hides the enemy patrols' too."
+   },
+   "hora": "noche",
+   "clima": "lluvia",
+   "capitulo": {
+    "es": "Capítulo 2",
+    "en": "Chapter 2"
+   },
+   "narracion_inicio": {
+    "es": "Lluvia. Desde abril no ha dejado de llover y las trincheras son canales de barro que llegan a las rodillas. Por encima, invisibles entre las nubes, zumban los aviones de transporte franceses. Se oye el chasquido de los paracaídas al abrirse. Muchos caen del lado equivocado, y los hombres de Lam ya fuman tabaco francés y comen queso en lata.\nEs la noche del 6 de mayo de 1954. Lleva casi dos meses en este valle. Ha aprendido a cavar en silencio, a dormir de pie y a distinguir por el silbido si un proyectil va a caer cerca.\nTuan chapotea a su lado. «Dicen que los de la 316 llevan semanas cavando un túnel bajo la colina A1. Que han metido allí una tonelada de explosivo. Una tonelada, Lam. Cuando estalle, se va a oír en Hanói.»\nEl comisario de la compañía reúne a la sección bajo un plástico. «Esta noche, cuando estalle la mina, todo el frente ataca a la vez. Nosotros no vamos a la colina. Vamos al depósito de munición francés junto al río. Entráis, lo voláis y volvéis. Nada más.»\nLam se ata las sandalias y comprueba las cargas. El agua le corre por la nuca.",
+    "en": "Rain. It has not stopped raining since April, and the trenches are channels of knee-deep mud. Overhead, invisible in the clouds, French transport planes drone past. You hear the crack of parachutes opening. Many land on the wrong side, and Lam's men are already smoking French tobacco and eating tinned cheese.\nIt is the night of the sixth of May, 1954. He has spent nearly two months in this valley. He has learned to dig in silence, to sleep standing up, and to tell from the whistle whether a shell will land close.\nTuan splashes along beside him. “They say the 316th have been digging a tunnel under Hill A1 for weeks. That they've packed a ton of explosive in there. A ton, Lam. When it goes off, they'll hear it in Hanoi.”\nThe company's political officer gathers the section under a plastic sheet. “Tonight, when the mine goes off, the whole front attacks at once. We are not going to the hill. We are going to the French ammunition dump by the river. You go in, you blow it, you come back. That is all.”\nLam ties his sandals and checks the charges. Water runs down the back of his neck."
+   },
+   "narracion_fin": {
+    "es": "El 7 de mayo, al caer la tarde, el valle se queda en silencio por primera vez en cincuenta y cinco días. En el cuartel de De Castries asoman trapos blancos. Lam ve pasar en fila a los prisioneros: legionarios, marroquíes, vietnamitas del otro bando, todos cubiertos de barro y con la mirada perdida. Un herido le pide agua en francés. Lam le da su cantimplora.\nSon más de once mil. Muchos no sobrevivirán a la larga marcha hacia los campos. Lam no lo sabe aún. Solo sabe que, por esta noche, nadie va a disparar.",
+    "en": "On the seventh of May, as evening falls, the valley goes quiet for the first time in fifty-five days. White rags appear at De Castries' headquarters. Lam watches the prisoners file past: legionnaires, Moroccans, Vietnamese from the other side, all caked in mud and staring at nothing. A wounded man asks him for water in French. Lam gives him his canteen.\nThere are more than eleven thousand of them. Many will not survive the long march to the camps. Lam does not know that yet. He only knows that tonight, no one is going to shoot."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "vn_norte_3",
+   "nombre": {
+    "es": "Las antenas de la montaña",
+    "en": "The Antennas on the Mountain"
+   },
+   "plantilla": "infiltracion",
+   "mapa": "v_ho_chi_minh",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "v_ho_chi_minh",
+    "orden": 139,
+    "nombre": "El sendero Ho Chi Minh",
+    "descripcion": "1968. Columnas de porteadores y camiones bajan de noche por la selva de Laos esquivando los bombardeos.",
+    "guerra": "vietnam",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "selva",
+    "tamano": 1600,
+    "semilla": 11417,
+    "relieve": 0.8,
+    "num_banderas": 5,
+    "num_pueblos": 2,
+    "vegetacion": 1.0,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "El paso de Mu Gia",
+     "El depósito escondido",
+     "El vado del río",
+     "El puesto antiaéreo",
+     "Tchepone"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Vietnam del Norte",
+      "nacion": "vietnam_norte"
+     },
+     "B": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu_vietnam"
+     }
+    },
+    "nombres_pueblos": [
+     "Tchepone",
+     "Ban Karai"
+    ],
+    "helicopteros": true
+   },
+   "equipo_jugador": "A",
+   "dificultad": "facil",
+   "bots": {
+    "A": 10,
+    "B": 8
+   },
+   "tickets": {
+    "A": 210,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "llegar",
+     "zona": "Ban Karai",
+     "radio": 30
+    },
+    {
+     "tipo": "destruir",
+     "bandera": 4,
+     "vida": 400,
+     "clase_objetivo": "radar",
+     "nombre_objetivo": "La estación de radar"
+    },
+    {
+     "tipo": "sobrevivir",
+     "segundos": 90
+    }
+   ],
+   "semilla": 42003,
+   "briefing": {
+    "es": "Octubre de 1965, en el sendero Ho Chi Minh, en Laos. Un puesto enemigo con antenas de radio guía a los aviones contra las columnas que bajan al sur. Avanza de noche bajo la lluvia por la selva, llega a la zona indicada, destruye el puesto de radio y aguanta hasta que tu sección pueda retirarse. Escucha los motores en el cielo: si se acercan, busca cobertura bajo los árboles.",
+    "en": "October 1965, on the Ho Chi Minh Trail in Laos. An enemy post with radio antennas is guiding aircraft onto the columns heading south. Move by night through the jungle in the rain, reach the marked area, destroy the radio post and hold out until your section can pull back. Listen for engines overhead: if they come close, take cover under the trees."
+   },
+   "hora": "noche",
+   "clima": "lluvia",
+   "capitulo": {
+    "es": "Capítulo 3",
+    "en": "Chapter 3"
+   },
+   "narracion_inicio": {
+    "es": "Pasos. Cientos de pasos en el barro, en fila, sin una palabra. Crujen las mochilas, cruje el bambú, y de vez en cuando alguien resbala y ahoga una maldición. Es octubre de 1965, en la cordillera de Truong Son, en Laos. Hace once años de Dien Bien Phu.\nTran Van Lam es sargento en el regimiento 66 y lleva dos meses caminando hacia el sur por el sendero. Le han caído las uñas de los pies y dos de sus hombres se han quedado atrás, temblando de malaria, en una estación de paso.\nA su lado camina el nuevo radiotelegrafista, Le Minh Khoa, un estudiante de Hanói con gafas sujetas con un cordel. «Sargento, ¿sabe cuántos pasos hay hasta las tierras altas? Lo he calculado. Unos dos millones.»\n«Pues no los cuentes en voz alta», responde Tuan desde atrás.\nEn el bolsillo del pecho, Lam guarda la última carta de Hoa: «En la escuela me preguntan por ti. Les digo que caminas mucho.»\nEsta noche, el jefe de compañía trae una noticia. En un monte junto al vado hay un puesto enemigo con antenas. Desde allí guían a los aviones contra las columnas. Hay que destruirlo.",
+    "en": "Footsteps. Hundreds of footsteps in the mud, in single file, without a word. Packs creak, bamboo creaks, and now and then someone slips and swallows a curse. It is October 1965, in the Truong Son range, in Laos. Eleven years have passed since Dien Bien Phu.\nTran Van Lam is a sergeant in the 66th Regiment, and he has been walking south down the trail for two months. His toenails have fallen off, and two of his men were left behind at a way station, shaking with malaria.\nBeside him walks the new radio operator, Le Minh Khoa, a student from Hanoi whose glasses are tied on with string. “Sergeant, do you know how many steps it is to the Highlands? I worked it out. About two million.”\n“Then don't count them out loud,” Tuan calls from behind.\nIn his breast pocket, Lam keeps Hoa's last letter: “At school they ask me about you. I tell them you are doing a lot of walking.”\nTonight the company commander brings news. On a hill by the ford there is an enemy post with antennas. From there they guide the planes onto the columns. It has to be destroyed."
+   },
+   "narracion_fin": {
+    "es": "Las antenas arden y la lluvia apaga las llamas poco a poco. Al amanecer, la columna cruza el vado sin que llegue ningún avión. Khoa se seca las gafas con la camisa. «Dos millones menos unos cuantos», murmura.\nEn la estación de paso, una muchacha de las brigadas de jóvenes le da a Lam una carta. Es de Hoa. Dice que se ha presentado voluntaria para rellenar cráteres en el sendero. «Así caminaremos por el mismo camino, aunque no nos veamos.»",
+    "en": "The antennas burn, and the rain slowly puts out the flames. At dawn the column crosses the ford and no plane comes. Khoa wipes his glasses on his shirt. “Two million, minus a few,” he murmurs.\nAt the way station, a girl from the youth brigades hands Lam a letter. It is from Hoa. She has volunteered to fill bomb craters on the trail. “That way we'll be walking the same road, even if we never see each other.”"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "vn_norte_4",
+   "nombre": {
+    "es": "La hierba alta de Albany",
+    "en": "The Tall Grass at Albany"
+   },
+   "plantilla": "emboscada",
+   "mapa": "v_ia_drang",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "v_ia_drang",
+    "orden": 130,
+    "nombre": "Valle de Ia Drang",
+    "descripcion": "Noviembre de 1965. La primera gran batalla: la caballería aérea aterriza en la zona X-Ray al pie del monte Chu Pong.",
+    "guerra": "vietnam",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "selva",
+    "tamano": 1300,
+    "semilla": 7624,
+    "relieve": 0.6,
+    "num_banderas": 5,
+    "num_pueblos": 1,
+    "vegetacion": 0.8,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Zona de aterrizaje X-Ray",
+     "El lecho seco del arroyo",
+     "El pelotón perdido",
+     "Zona de aterrizaje Albany",
+     "Ladera del Chu Pong"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu_vietnam"
+     },
+     "B": {
+      "nombre": "Vietnam del Norte",
+      "nacion": "vietnam_norte"
+     }
+    },
+    "nombre_volcan": "Monte Chu Pong",
+    "helicopteros": true
+   },
+   "equipo_jugador": "B",
+   "dificultad": "normal",
+   "bots": {
+    "B": 12,
+    "A": 14
+   },
+   "tickets": {
+    "B": 150,
+    "A": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "llegar",
+     "bandera": 3,
+     "radio": 30
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 10
+    },
+    {
+     "tipo": "sobrevivir",
+     "segundos": 90
+    }
+   ],
+   "semilla": 42004,
+   "hora": "dia",
+   "clima": "despejado",
+   "clase_recomendada": "apoyo",
+   "briefing": {
+    "es": "17 de noviembre de 1965, cerca de la zona de aterrizaje Albany, en el valle de Ia Drang. Un batallón estadounidense avanza en columna por la hierba alta. Llega a la posición de emboscada, abre fuego por sorpresa desde muy cerca y aguanta su reacción. Pegarte al enemigo es tu mejor protección contra la aviación: no te alejes al descubierto.",
+    "en": "The seventeenth of November, 1965, near Landing Zone Albany in the Ia Drang valley. An American battalion is moving in column through the tall grass. Reach the ambush position, open fire by surprise at close range and hold out against their response. Staying close to the enemy is your best protection from air strikes: do not pull back into the open."
+   },
+   "capitulo": {
+    "es": "Capítulo 4",
+    "en": "Chapter 4"
+   },
+   "narracion_inicio": {
+    "es": "Un trueno que no viene de las nubes. Desde hace dos días, los bombarderos B-52 vuelan tan alto que no se oyen hasta que la montaña de Chu Pong empieza a temblar. Primero un rumor lejano, luego la tierra que salta bajo el cuerpo, y luego un silencio que zumba en los oídos.\nEs el 17 de noviembre de 1965, en el valle de Ia Drang, en las tierras altas centrales. Hace calor seco. La hierba de elefante es más alta que un hombre y huele a polvo.\nLos estadounidenses han llegado en helicópteros. Durante tres días han combatido en el claro que llaman X-Ray, y muchos compañeros de Lam no han vuelto. Ahora una columna enemiga camina hacia otro claro, más al norte. Van cansados, sin dormir, en fila por la hierba.\nEl jefe de batallón ha dado la orden: agarrarse al cinturón del enemigo. Acercarse tanto que sus aviones y su artillería no puedan disparar sin herir a los suyos.\nKhoa susurra con la boca seca. «Sargento, ¿y si nos ven antes?»\n«No nos verán», dice Lam. «En esta hierba nadie ve a nadie. Por eso hay que oír.»",
+    "en": "Thunder that does not come from the clouds. For two days the B-52 bombers have flown so high that you cannot hear them until the Chu Pong mountain begins to shake. First a distant rumble, then the ground jumping under your body, then a silence that rings in your ears.\nIt is the seventeenth of November, 1965, in the Ia Drang valley, in the Central Highlands. The heat is dry. The elephant grass is taller than a man and smells of dust.\nThe Americans came in by helicopter. For three days they fought in the clearing they call X-Ray, and many of Lam's comrades did not come back. Now an enemy column is walking towards another clearing, further north. They are tired, sleepless, strung out in single file through the grass.\nThe battalion commander has given the order: grab the enemy by the belt. Get so close that their planes and artillery cannot fire without hitting their own.\nKhoa whispers with a dry mouth. “Sergeant, what if they see us first?”\n“They won't,” Lam says. “In this grass nobody sees anybody. That's why you have to listen.”"
+   },
+   "narracion_fin": {
+    "es": "Al caer la tarde, el combate se deshace en cientos de pequeños combates entre la hierba. Llegan los aviones y el napalm, y el aire huele a gasolina y a tierra quemada. Lam arrastra a Khoa, herido en el brazo, hasta el borde del bosque.\nEntre la hierba ve a un soldado estadounidense muy joven, muerto, con una fotografía caída junto a la mano. Una chica sonriendo delante de una casa de madera. Lam la mira un momento y la deja donde estaba. Esa noche apunta catorce nombres en su cuaderno.",
+    "en": "By late afternoon the fight breaks apart into hundreds of small fights in the grass. The planes come, and the napalm, and the air smells of petrol and scorched earth. Lam drags Khoa, wounded in the arm, to the edge of the woods.\nIn the grass he sees a very young American soldier, dead, a photograph fallen beside his hand. A girl smiling in front of a wooden house. Lam looks at it for a moment and leaves it where it lies. That night he writes fourteen names in his notebook."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "vn_norte_5",
+   "nombre": {
+    "es": "Los búnkeres de Dak To",
+    "en": "The Bunkers of Dak To"
+   },
+   "plantilla": "supervivencia",
+   "mapa": "v_dak_to",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "v_dak_to",
+    "orden": 138,
+    "nombre": "Dak To",
+    "descripcion": "Noviembre de 1967. La colina 875 en la frontera de las Tierras Altas Centrales.",
+    "guerra": "vietnam",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "montana",
+    "tamano": 1200,
+    "semilla": 5745,
+    "relieve": 0.9,
+    "num_banderas": 5,
+    "num_pueblos": 1,
+    "vegetacion": 0.9,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "La base de fuego",
+     "La colina 724",
+     "La colina 875",
+     "La cresta de los búnkeres",
+     "Dak To"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu_vietnam"
+     },
+     "B": {
+      "nombre": "Vietnam del Norte",
+      "nacion": "vietnam_norte"
+     }
+    },
+    "nombres_pueblos": [
+     "Dak To"
+    ],
+    "helicopteros": true
+   },
+   "equipo_jugador": "B",
+   "dificultad": "normal",
+   "bots": {
+    "B": 14,
+    "A": 16
+   },
+   "tickets": {
+    "B": 150,
+    "A": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "sobrevivir",
+     "segundos": 240
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 20
+    }
+   ],
+   "semilla": 42005,
+   "briefing": {
+    "es": "Noviembre de 1967, en las colinas de Dak To. Tu batallón defiende una red de búnkeres en la selva mientras los paracaidistas estadounidenses asaltan las laderas con apoyo de aviación. Aguanta en tus posiciones el tiempo necesario y frena a los asaltantes. La niebla tapa la vista: guíate por las voces y los disparos de los que suben.",
+    "en": "November 1967, in the hills around Dak To. Your battalion holds a network of jungle bunkers while American paratroopers assault the slopes with air support. Hold your positions for as long as needed and stop the attackers. The fog blinds everyone: follow the voices and gunfire of the men climbing towards you."
+   },
+   "hora": "dia",
+   "clima": "niebla",
+   "capitulo": {
+    "es": "Capítulo 5",
+    "en": "Chapter 5"
+   },
+   "narracion_inicio": {
+    "es": "Gotas. La niebla de la mañana se condensa en las hojas de la selva y cae sobre el techo de troncos del búnker, una gota, otra, otra. Dentro huele a tierra mojada, a sudor y a arroz frío. Por la tronera solo se ve blanco.\nEs noviembre de 1967, en las montañas de Kon Tum, cerca de la frontera con Laos y Camboya. Durante meses, el regimiento de Lam ha cavado aquí una red de búnkeres unidos por trincheras, con techos de tres capas de troncos y tierra. Ahora los paracaidistas estadounidenses suben por las laderas, colina tras colina.\nTuan se ha quedado en el Norte, instruyendo reclutas. Lam echa de menos sus bromas. Khoa, ya curado, prueba la radio en un rincón. «Sargento, el batallón dice que aguantemos hasta la noche. Después, retirada hacia la frontera.»\nFuera se oye un rumor que crece. No es la lluvia. Son los aviones.\n«Abajo todos», dice Lam. «Boca abierta, para que no os revienten los oídos.»\nLa tierra salta, el polvo cae del techo, y después, entre los ecos, llegan las voces de los soldados que suben.",
+    "en": "Drops. The morning fog gathers on the jungle leaves and falls on the log roof of the bunker, one drop, another, another. Inside it smells of wet earth, sweat and cold rice. Through the firing slit there is only white.\nIt is November 1967, in the mountains of Kon Tum, near the borders with Laos and Cambodia. For months Lam's regiment has dug a network of bunkers here, linked by trenches, with roofs of three layers of logs and earth. Now the American paratroopers are climbing the slopes, hill after hill.\nTuan has stayed in the North, training recruits. Lam misses his jokes. Khoa, healed now, is testing the radio in a corner. “Sergeant, battalion says hold until nightfall. After that, withdraw towards the border.”\nOutside, a rumble grows. It is not rain. It is the planes.\n“Everyone down,” Lam says. “Mouths open, so your eardrums don't burst.”\nThe earth jumps, dust falls from the roof, and then, through the echoes, come the voices of the soldiers climbing."
+   },
+   "narracion_fin": {
+    "es": "Al anochecer llega la orden de retirada. Los hombres salen de los búnkeres arrastrándose y bajan hacia la frontera por senderos que solo ellos conocen, con los heridos en hamacas colgadas de palos de bambú. Lam lleva un trozo de metralla en el costado y no lo dice hasta que se cae.\nSe despierta bajo tierra, a la luz de una lámpara de aceite. Una mujer con bata manchada le sujeta la muñeca. «Soy la doctora Mai. No te muevas. Aún te queda mucha guerra, sargento, y yo no pienso desperdiciar mi hilo.»",
+    "en": "At nightfall the order to withdraw arrives. The men crawl out of the bunkers and slip down towards the border along paths only they know, carrying the wounded in hammocks slung from bamboo poles. Lam has a piece of shrapnel in his side and says nothing until he collapses.\nHe wakes underground, by the light of an oil lamp. A woman in a stained gown is holding his wrist. “I'm Doctor Mai. Don't move. You've a lot of war left in you, Sergeant, and I'm not wasting my thread.”"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "vn_norte_6",
+   "nombre": {
+    "es": "Niebla sobre Khe Sanh",
+    "en": "Fog over Khe Sanh"
+   },
+   "plantilla": "asalto",
+   "mapa": "v_khe_sanh",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "v_khe_sanh",
+    "orden": 133,
+    "nombre": "Khe Sanh",
+    "descripcion": "Enero a abril de 1968. Una base de marines sitiada en las montañas, abastecida solo por el aire bajo la niebla y los obuses.",
+    "guerra": "vietnam",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "montana",
+    "tamano": 1500,
+    "semilla": 7675,
+    "relieve": 0.8,
+    "num_banderas": 6,
+    "num_pueblos": 1,
+    "vegetacion": 0.7,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "La pista de la base",
+     "El depósito de munición",
+     "La colina 861",
+     "La colina 881 Sur",
+     "La colina 950",
+     "Lang Vei"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Vietnam del Norte",
+      "nacion": "vietnam_norte",
+      "vehiculos": {
+       "tanque": "pt76"
+      }
+     },
+     "B": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu_vietnam"
+     }
+    },
+    "nombres_pueblos": [
+     "Khe Sanh"
+    ],
+    "helicopteros": true
+   },
+   "equipo_jugador": "A",
+   "dificultad": "normal",
+   "bots": {
+    "A": 14,
+    "B": 16
+   },
+   "tickets": {
+    "A": 150,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "capturar",
+     "bandera": 1
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 2
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 3
+    },
+    {
+     "tipo": "defender",
+     "bandera": 3,
+     "segundos": 90
+    }
+   ],
+   "semilla": 42006,
+   "briefing": {
+    "es": "Noche del 20 al 21 de enero de 1968, en Khe Sanh. Empieza el cerco de la base de los marines. Avanza con tu compañía entre la niebla, toma una a una las posiciones enemigas y aguanta en la última frente al contraataque. Los morteros de tu bando marcan el ritmo: cuando callen, corre.",
+    "en": "The night of the twentieth to the twenty-first of January, 1968, at Khe Sanh. The siege of the Marine base begins. Advance with your company through the fog, take the enemy positions one by one and hold the last against the counter-attack. Your own mortars set the rhythm: when they fall silent, run."
+   },
+   "hora": "noche",
+   "clima": "niebla",
+   "capitulo": {
+    "es": "Capítulo 6",
+    "en": "Chapter 6"
+   },
+   "narracion_inicio": {
+    "es": "Llovizna fría, de esa que en el centro del país llaman crachin. No cae: flota. Moja la ropa sin que se oiga, y la niebla es tan espesa que Lam no ve la mano del hombre que tiene delante.\nEs la medianoche del 20 al 21 de enero de 1968, en las colinas que rodean la base de los marines en Khe Sanh, junto a la frontera de Laos. Después de Dak To y del hospital, a Lam lo han destinado a la división 325. Allí, en una trinchera recién cavada, alguien le ha dado un abrazo que casi le rompe las costillas.\n«¡Lam! ¡Te daba por muerto!» Era Tuan, ahora jefe de una pieza de mortero, más flaco que nunca y con la misma sonrisa. «Me han mandado a cuidar de ti. Bueno, no. Pero cuidaré igual.»\nLlevan semanas cavando trincheras de aproximación hacia las colinas, de noche, como en Dien Bien Phu. Los mayores lo dicen en voz baja: esto se parece demasiado a aquel valle.\nKhoa ajusta la radio. «Hora cero en tres minutos.»\nTuan se aleja hacia sus morteros. «Cuando oigas los míos, corre. Y no me hagas venir a buscarte.»",
+    "en": "Cold drizzle, the kind they call crachin in the centre of the country. It doesn't fall: it floats. It soaks your clothes without a sound, and the fog is so thick that Lam cannot see the hand of the man in front of him.\nIt is midnight between the twentieth and twenty-first of January, 1968, in the hills around the Marine base at Khe Sanh, near the Laotian border. After Dak To and the hospital, Lam has been posted to the 325th Division. There, in a freshly dug trench, someone hugged him hard enough to crack his ribs.\n“Lam! I thought you were dead!” It was Tuan, now in charge of a mortar crew, thinner than ever and with the same grin. “They sent me to look after you. Well, no. But I'll do it anyway.”\nFor weeks they have been digging approach trenches towards the hills, at night, just as at Dien Bien Phu. The older men say it quietly: this is too much like that valley.\nKhoa adjusts the radio. “Zero hour in three minutes.”\nTuan heads off towards his mortars. “When you hear mine, run. And don't make me come looking for you.”"
+   },
+   "narracion_fin": {
+    "es": "Al amanecer, un proyectil alcanza el gran depósito de munición de la base. La explosión es tan fuerte que la niebla parece abrirse un instante. Durante horas siguen estallando cajas, como una tormenta que no termina.\nPero la base no cae. Empiezan setenta y siete días de cerco. Los bombarderos vuelven cada pocas horas, y los hombres de Lam aprenden a vivir bajo tierra, a moverse solo de noche y a hablar en susurros, porque dicen que los americanos han sembrado la selva de aparatos que escuchan.",
+    "en": "At dawn a shell hits the base's main ammunition dump. The blast is so huge that the fog seems to tear open for a moment. For hours, crates keep exploding, like a storm that will not end.\nBut the base does not fall. Seventy-seven days of siege begin. The bombers return every few hours, and Lam's men learn to live underground, to move only at night and to speak in whispers, because they say the Americans have sown the jungle with devices that listen."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "vn_norte_7",
+   "nombre": {
+    "es": "Las murallas de Hue",
+    "en": "The Walls of Hue"
+   },
+   "plantilla": "francotirador",
+   "mapa": "v_hue",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "v_hue",
+    "orden": 131,
+    "nombre": "Hue",
+    "descripcion": "Febrero de 1968, ofensiva del Tet. Combate casa por casa en la antigua capital imperial y su Ciudadela.",
+    "guerra": "vietnam",
+    "historico": true,
+    "bioma": "puerto",
+    "paisaje": "ruinas",
+    "tamano": 1300,
+    "semilla": 3537,
+    "relieve": 0.2,
+    "num_banderas": 7,
+    "num_pueblos": 5,
+    "vegetacion": 0.3,
+    "aviacion": true,
+    "armada": true,
+    "blindados": true,
+    "nombres_banderas": [
+     "El complejo del MACV",
+     "El puente del río Perfume",
+     "La universidad",
+     "La puerta Thuong Tu",
+     "La Ciudadela",
+     "La torre de la bandera",
+     "El palacio imperial"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu_vietnam"
+     },
+     "B": {
+      "nombre": "Vietnam del Norte",
+      "nacion": "vietnam_norte"
+     }
+    },
+    "nombres_pueblos": [
+     "Ciudad nueva",
+     "Ciudadela",
+     "Gia Hoi",
+     "Barrio de la estación",
+     "Phu Cam"
+    ],
+    "helicopteros": true
+   },
+   "equipo_jugador": "B",
+   "dificultad": "normal",
+   "bots": {
+    "B": 14,
+    "A": 16
+   },
+   "tickets": {
+    "B": 150,
+    "A": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "puesto_tirador",
+     "bandera": 3
+    },
+    {
+     "tipo": "contener",
+     "bandera": 3,
+     "cantidad": 8,
+     "oleada": 5,
+     "cada": 40,
+     "segundos": 420
+    },
+    {
+     "tipo": "sobrevivir",
+     "segundos": 60
+    }
+   ],
+   "semilla": 42007,
+   "clase_recomendada": "reconocimiento",
+   "hora": "dia",
+   "clima": "lluvia",
+   "briefing": {
+    "es": "Febrero de 1968, en la Ciudadela de Hue. Los marines estadounidenses y las tropas de Vietnam del Sur avanzan por las calles con carros. Sube a una torre de la muralla y, desde lo alto, frena a los que avanzan hacia tu posición. Dispara solo a soldados enemigos: escucha los motores y las órdenes en inglés para saber por dónde llegan.",
+    "en": "February 1968, in the Citadel of Hue. American Marines and South Vietnamese troops are pushing through the streets with tanks. Climb a tower on the wall and, from up high, hold back those advancing on your position. Fire only at enemy soldiers: listen for engines and orders in English to know where they are coming from."
+   },
+   "capitulo": {
+    "es": "Capítulo 7",
+    "en": "Chapter 7"
+   },
+   "narracion_inicio": {
+    "es": "Campanas que ya nadie toca. El viento mueve las cuerdas de un templo y el bronce suena solo, muy flojo, entre el estruendo de los cañones. Llueve sobre Hue, la antigua ciudad imperial, una lluvia gris y fría que dura ya semanas.\nEs febrero de 1968. En la noche del Tet, el Año Nuevo lunar, las fuerzas del Norte y del Frente tomaron casi toda la ciudad. Ahora los marines estadounidenses y los soldados de Vietnam del Sur la recuperan calle a calle. El regimiento de Lam ha llegado desde Khe Sanh como refuerzo, de noche, por los arrozales inundados.\nLam sube con Khoa a una torre de la muralla de la Ciudadela, sobre una de las puertas. Abajo se oyen motores de carros, gritos en inglés y el golpe seco de los cohetes contra las paredes.\nKhoa mira la ciudad por una grieta. Ha leído poemas sobre el río Perfume desde niño. «Nunca pensé que la vería así», dice. «Aquí vivía gente, sargento. Gente que no tenía nada que ver.»\nLam no responde. Le pasa los cargadores de repuesto del fusil con mira y señala la calle. «Tú cuentas. Yo disparo. Que no pasen de la esquina.»",
+    "en": "Bells that no one rings any more. The wind stirs the ropes of a temple, and the bronze sounds by itself, very faintly, beneath the roar of the guns. Rain falls on Hue, the old imperial city, a grey, cold rain that has lasted for weeks.\nIt is February 1968. On the night of Tet, the lunar New Year, the forces of the North and the Front took almost the whole city. Now the American Marines and South Vietnamese soldiers are winning it back street by street. Lam's regiment has come from Khe Sanh as reinforcements, by night, across the flooded paddies.\nLam climbs with Khoa into a tower on the wall of the Citadel, above one of the gates. Below, tank engines growl, voices shout in English and rockets thud against the walls.\nKhoa looks at the city through a crack. He has read poems about the Perfume River since he was a child. “I never thought I'd see it like this,” he says. “People lived here, Sergeant. People who had nothing to do with any of this.”\nLam does not answer. He hands Khoa the scoped rifle's spare clips and points at the street. “You count. I shoot. They don't get past the corner.”"
+   },
+   "narracion_fin": {
+    "es": "En la noche del 24 de febrero, los últimos defensores cruzan el foso y salen de la Ciudadela hacia el oeste. Detrás queda una ciudad en ruinas, con palacios y templos destrozados.\nAños después, Lam conocería toda la verdad de aquel mes. Miles de civiles murieron bajo las bombas y el fuego de todos los bandos. Y más de dos mil vecinos de Hue, funcionarios, maestros, religiosos, gente corriente, fueron ejecutados por las fuerzas del Norte y del Frente y enterrados en fosas. Khoa nunca volvió a escribir un poema sobre el río Perfume.",
+    "en": "On the night of the twenty-fourth of February, the last defenders cross the moat and slip out of the Citadel to the west. Behind them lies a city in ruins, its palaces and temples shattered.\nYears later, Lam would learn the whole truth about that month. Thousands of civilians died under the bombs and gunfire of every side. And more than two thousand people of Hue, officials, teachers, clergy, ordinary people, were executed by the forces of the North and the Front and buried in mass graves. Khoa never wrote another poem about the Perfume River."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "vn_norte_8",
+   "nombre": {
+    "es": "La montaña de la bestia agazapada",
+    "en": "The Mountain of the Crouching Beast"
+   },
+   "plantilla": "defensa",
+   "mapa": "v_hamburger_hill",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "v_hamburger_hill",
+    "orden": 134,
+    "nombre": "Colina Hamburguesa",
+    "descripcion": "Mayo de 1969. Diez asaltos colina arriba, bajo la lluvia, en el valle de A Shau.",
+    "guerra": "vietnam",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "montana",
+    "tamano": 1100,
+    "semilla": 16317,
+    "relieve": 1.0,
+    "num_banderas": 5,
+    "num_pueblos": 0,
+    "vegetacion": 1.0,
+    "aviacion": true,
+    "armada": false,
+    "blindados": false,
+    "nombres_banderas": [
+     "Zona de aterrizaje del valle",
+     "La primera cresta",
+     "Los búnkeres de la ladera",
+     "El collado",
+     "La cima de la colina 937"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu_vietnam"
+     },
+     "B": {
+      "nombre": "Vietnam del Norte",
+      "nacion": "vietnam_norte"
+     }
+    },
+    "helicopteros": true,
+    "nombre_volcan": "Dong Ap Bia"
+   },
+   "equipo_jugador": "B",
+   "dificultad": "dificil",
+   "bots": {
+    "B": 16,
+    "A": 23
+   },
+   "tickets": {
+    "B": 112,
+    "A": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "defender",
+     "bandera": 4,
+     "segundos": 120
+    },
+    {
+     "tipo": "proteger",
+     "bandera": 4,
+     "segundos": 150,
+     "vida": 900,
+     "clase_objetivo": "deposito",
+     "nombre_objetivo": "Nuestro depósito de munición"
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 12
+    }
+   ],
+   "semilla": 42008,
+   "briefing": {
+    "es": "18 de mayo de 1969, en la colina 937, en el valle de A Shau. Bajo una tormenta, los paracaidistas de la 101 División Aerotransportada lanzan otro asalto contra los búnkeres de tu regimiento. Defiende tu posición, protege el depósito de munición y abate a los asaltantes. La tormenta tapa los pasos: atento a los disparos que vienen de las crestas.",
+    "en": "The eighteenth of May, 1969, on Hill 937 in the A Shau valley. In a thunderstorm, paratroopers of the 101st Airborne Division launch another assault on your regiment's bunkers. Hold your position, protect the ammunition dump and bring down the attackers. The storm drowns out footsteps: listen for gunfire coming from the ridges."
+   },
+   "hora": "dia",
+   "clima": "tormenta",
+   "capitulo": {
+    "es": "Capítulo 8",
+    "en": "Chapter 8"
+   },
+   "narracion_inicio": {
+    "es": "Truenos de verdad, esta vez. La tormenta estalla sobre la montaña y el agua baja por las trincheras como un río rojo. Se mezclan los rayos con las bombas, y ya nadie sabe qué ruido viene del cielo y cuál de los hombres.\nEs el 18 de mayo de 1969, en el valle de A Shau, a menos de dos kilómetros de Laos. Los montañeses llaman a esta cumbre Dong Ap Bia, la montaña de la bestia agazapada. Los mapas enemigos la llaman colina 937. El regimiento 29, el de Lam, la defiende desde hace una semana desde búnkeres excavados entre las raíces.\nLos estadounidenses de la 101 han subido una y otra vez. Una y otra vez los han rechazado. Arriba ya no quedan árboles, solo troncos partidos y barro.\nTuan llega reptando con una caja de proyectiles de mortero. Está cubierto de barro hasta las cejas. «Lam, si salimos de esta, en mi boda bailas tú primero. Es una orden.»\n«Tú no tienes novia.»\n«Detalles.»\nKhoa grita desde la radio. «¡Suben otra vez por la cresta del norte!»\nLam se seca la cara con la manga. «A vuestros puestos.»",
+    "en": "Real thunder, this time. The storm breaks over the mountain and water runs down the trenches like a red river. Lightning mixes with bombs, and no one can tell any more which noise comes from the sky and which from men.\nIt is the eighteenth of May, 1969, in the A Shau valley, less than two kilometres from Laos. The mountain people call this summit Dong Ap Bia, the mountain of the crouching beast. The enemy's maps call it Hill 937. Lam's unit, the 29th Regiment, has held it for a week from bunkers dug in among the roots.\nThe Americans of the 101st have climbed again and again. Again and again they have been thrown back. At the top there are no trees left, only splintered trunks and mud.\nTuan crawls up with a box of mortar rounds. He is covered in mud to the eyebrows. “Lam, if we get out of this, you dance first at my wedding. That's an order.”\n“You haven't got a girlfriend.”\n“Details.”\nKhoa shouts from the radio. “They're coming up the north ridge again!”\nLam wipes his face on his sleeve. “To your posts.”"
+   },
+   "narracion_fin": {
+    "es": "En la noche del 19 al 20 de mayo, lo que queda del regimiento baja por la ladera oeste hacia Laos. Lam no lleva a Tuan. Un proyectil cayó junto a su mortero al atardecer, y lo enterraron deprisa, bajo la lluvia, con su nombre escrito en un trozo de lata.\nMás tarde sabrán que los estadounidenses llamaron a esta montaña la colina Hamburguesa, y que la abandonaron dos semanas después de tomarla. Lam escribe en su cuaderno: Pham Duc Tuan, colina 937. Después se queda mucho rato mirando la página.",
+    "en": "On the night of the nineteenth to the twentieth of May, what is left of the regiment slips down the western slope towards Laos. Lam is not carrying Tuan. A shell landed beside his mortar at dusk, and they buried him quickly, in the rain, with his name scratched on a piece of tin.\nLater they will learn that the Americans called this mountain Hamburger Hill, and that they left it two weeks after taking it. Lam writes in his notebook: Pham Duc Tuan, Hill 937. Then he sits for a long time, looking at the page."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "vn_norte_9",
+   "nombre": {
+    "es": "Las colinas de la carretera 9",
+    "en": "The Hills above Route 9"
+   },
+   "plantilla": "golpe_de_mano",
+   "mapa": "v_ho_chi_minh",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "v_ho_chi_minh",
+    "orden": 139,
+    "nombre": "El sendero Ho Chi Minh",
+    "descripcion": "1968. Columnas de porteadores y camiones bajan de noche por la selva de Laos esquivando los bombardeos.",
+    "guerra": "vietnam",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "selva",
+    "tamano": 1600,
+    "semilla": 11417,
+    "relieve": 0.8,
+    "num_banderas": 5,
+    "num_pueblos": 2,
+    "vegetacion": 1.0,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "El paso de Mu Gia",
+     "El depósito escondido",
+     "El vado del río",
+     "El puesto antiaéreo",
+     "Tchepone"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Vietnam del Norte",
+      "nacion": "vietnam_norte"
+     },
+     "B": {
+      "nombre": "Vietnam del Sur",
+      "nacion": "vietnam_sur"
+     }
+    },
+    "nombres_pueblos": [
+     "Tchepone",
+     "Ban Karai"
+    ],
+    "helicopteros": true
+   },
+   "equipo_jugador": "A",
+   "dificultad": "dificil",
+   "bots": {
+    "A": 5,
+    "B": 18
+   },
+   "tickets": {
+    "A": 112,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "destruir",
+     "bandera": 1,
+     "vida": 700,
+     "clase_objetivo": "puesto",
+     "nombre_objetivo": "La central de comunicaciones"
+    },
+    {
+     "tipo": "eliminar_oficial",
+     "bandera": 2,
+     "nombre_objetivo": "el comandante de la guarnición"
+    },
+    {
+     "tipo": "sobrevivir",
+     "segundos": 90
+    }
+   ],
+   "semilla": 42009,
+   "sigilo": true,
+   "guardias": true,
+   "alarma": "refuerzos",
+   "refuerzos": 6,
+   "hora": "noche",
+   "clase_recomendada": "comando",
+   "briefing": {
+    "es": "Febrero de 1971, en Laos, durante la ofensiva de Vietnam del Sur contra el sendero. Con un grupo pequeño, entra de noche en una base enemiga en lo alto de una colina, vuela su puesto de radio y elimina a su comandante. Después aguanta hasta que tus hombres se retiren. Muévete agachado y en silencio: si salta la alarma, llegarán refuerzos.",
+    "en": "February 1971, in Laos, during the South Vietnamese offensive against the trail. With a small team, get into an enemy hilltop base by night, blow up its radio post and take out its commander. Then hold on until your men have pulled out. Stay low and quiet: if the alarm goes up, reinforcements will come."
+   },
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 9",
+    "en": "Chapter 9"
+   },
+   "narracion_inicio": {
+    "es": "Palas. En plena noche, cientos de palas rascan la tierra a la vez, y se oye cómo caen piedras en los cestos. Son las brigadas de jóvenes voluntarios, casi todas muchachas, rellenando los cráteres de la última pasada de los aviones antes de que amanezca.\nEs febrero de 1971, en Laos, junto al sendero. Las tropas de Vietnam del Sur han cruzado la frontera por la carretera 9 para cortar el camino en Tchepone, con helicópteros estadounidenses que las llevan de colina en colina.\nLam es ahora teniente. Al llegar a la estación de paso, una voz le hace detenerse en seco. «¿Has vuelto a perder peso, o es que ya no me reconoces?»\nEs Hoa. Lleva un sombrero de hoja de palma, las manos llenas de ampollas y una pala al hombro. Hace cinco años que no se ven. Hablan una hora, sentados en un tronco. Ella le cuenta lo de Dong Loc: diez compañeras suyas muertas por una bomba mientras rellenaban un cráter. Él le cuenta lo de Tuan.\nLuego suena el silbato. Hoa le aprieta la mano. «Vuelve. No te lo pido. Te lo mando.»\nLam se va con sus hombres hacia la base enemiga de la colina.",
+    "en": "Shovels. In the dead of night, hundreds of shovels scrape the earth at once, and you hear stones dropping into baskets. These are the youth volunteer brigades, almost all of them young women, filling in the craters from the last air raid before dawn.\nIt is February 1971, in Laos, beside the trail. South Vietnamese troops have crossed the border along Route 9 to cut the trail at Tchepone, carried from hill to hill by American helicopters.\nLam is a lieutenant now. When he reaches the way station, a voice stops him dead. “Have you lost weight again, or don't you recognise me any more?”\nIt is Hoa. She wears a palm-leaf hat, her hands are covered in blisters and there is a shovel on her shoulder. They have not seen each other for five years. They talk for an hour, sitting on a log. She tells him about Dong Loc: ten of her friends killed by a bomb while filling a crater. He tells her about Tuan.\nThen the whistle blows. Hoa squeezes his hand. “Come back. I'm not asking. I'm ordering.”\nLam leaves with his men for the enemy base on the hill."
+   },
+   "narracion_fin": {
+    "es": "La base de la colina queda en silencio, sin radio y sin mando, y los helicópteros que esa mañana debían reforzarla no encuentran a nadie que les conteste. En las semanas siguientes, las tropas del Sur se retiran hacia la frontera bajo un fuego terrible. Muchos de sus soldados se agarran a los patines de los helicópteros para salir.\nLam vuelve a la estación de paso. Hoa ya se ha ido con su brigada más al sur. En el tronco donde hablaron ha dejado una flor de selva atada con un hilo.",
+    "en": "The hilltop base falls silent, with no radio and no command, and the helicopters meant to reinforce it that morning find no one to answer them. In the weeks that follow, the Southern troops withdraw towards the border under terrible fire. Many of their soldiers cling to helicopter skids to get out.\nLam returns to the way station. Hoa has already moved further south with her brigade. On the log where they talked, she has left a jungle flower tied with a thread."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "vn_norte_10",
+   "nombre": {
+    "es": "Las ruinas de An Loc",
+    "en": "The Ruins of An Loc"
+   },
+   "plantilla": "contrafrancotirador",
+   "mapa": "v_an_loc",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "v_an_loc",
+    "orden": 140,
+    "nombre": "An Loc",
+    "descripcion": "Abril de 1972, ofensiva de Pascua. Los survietnamitas resisten en una ciudad cercada por carros T-54.",
+    "guerra": "vietnam",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "ruinas",
+    "tamano": 1300,
+    "semilla": 5675,
+    "relieve": 0.2,
+    "num_banderas": 5,
+    "num_pueblos": 3,
+    "vegetacion": 0.5,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "La plantación de Quan Loi",
+     "La colina Windy",
+     "El mercado",
+     "El cuartel general",
+     "Las ruinas de An Loc"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Vietnam del Norte",
+      "nacion": "vietnam_norte"
+     },
+     "B": {
+      "nombre": "Vietnam del Sur",
+      "nacion": "vietnam_sur"
+     }
+    },
+    "nombres_pueblos": [
+     "An Loc",
+     "Quan Loi",
+     "Loc Ninh"
+    ],
+    "helicopteros": true
+   },
+   "equipo_jugador": "A",
+   "dificultad": "dificil",
+   "bots": {
+    "A": 18,
+    "B": 26
+   },
+   "tickets": {
+    "A": 112,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "contrafrancotirador",
+     "bandera": 1,
+     "cantidad": 4
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 1
+    }
+   ],
+   "semilla": 42010,
+   "clase_recomendada": "reconocimiento",
+   "hora": "dia",
+   "clima": "despejado",
+   "briefing": {
+    "es": "Abril de 1972, en An Loc, durante la ofensiva de Pascua. Tiradores de Vietnam del Sur escondidos en las ruinas tienen clavada a tu compañía. Encuéntralos por el sonido de sus disparos, neutralízalos y toma su posición. Cada disparo te dice desde dónde tiran: no asomes dos veces por el mismo sitio.",
+    "en": "April 1972, in An Loc, during the Easter Offensive. South Vietnamese marksmen hidden in the ruins have your company pinned down. Find them by the sound of their shots, neutralise them and take their position. Every shot tells you where they are firing from: never show yourself twice in the same place."
+   },
+   "capitulo": {
+    "es": "Capítulo 10",
+    "en": "Chapter 10"
+   },
+   "narracion_inicio": {
+    "es": "Metal que arde. En la calle principal de An Loc, un carro T-54 echa humo negro con la torreta abierta, y el olor a goma quemada llega hasta el sótano donde se esconde la compañía. Cada pocos minutos, un disparo seco desde algún tejado, y alguien que cae.\nEs abril de 1972, en la provincia de Binh Long, entre plantaciones de caucho, a cien kilómetros al norte de Saigón. La gran ofensiva del Norte ha llegado hasta esta pequeña ciudad. Los carros entraron los primeros, sin infantería, y los soldados del Sur los destruyeron uno a uno con lanzacohetes desde las ventanas.\nLam es capitán. Khoa, su radiotelegrafista de siempre, ya tiene canas a los veintisiete años. «Los del Sur no se van, capitán. Rangers, gente de la provincia, paracaidistas. Defienden su ciudad.»\n«Lo sé», dice Lam. «Por eso hay que tener cuidado.»\nEn el sótano, la doctora Mai venda a un herido con la venda de otro. Ha llegado esta mañana desde el hospital de la plantación. «Tengo diez heridos de bala en la cabeza y el cuello», dice. «Son tiradores, Lam. Están en las ruinas. Encuéntralos, o mañana tendré veinte.»",
+    "en": "Burning metal. On An Loc's main street a T-54 tank pours black smoke from its open turret, and the smell of burning rubber reaches the cellar where the company is hiding. Every few minutes there is a single sharp shot from a rooftop, and someone falls.\nIt is April 1972, in Binh Long province, among the rubber plantations a hundred kilometres north of Saigon. The North's great offensive has reached this small town. The tanks went in first, without infantry, and the Southern soldiers destroyed them one by one with rocket launchers from the windows.\nLam is a captain. Khoa, his radio operator as ever, is already grey at twenty-seven. “The Southerners aren't leaving, Captain. Rangers, local militia, paratroopers. They're defending their town.”\n“I know,” says Lam. “That's why we have to be careful.”\nIn the cellar, Doctor Mai is binding one wounded man with another's bandage. She came this morning from the hospital in the plantation. “I have ten men shot in the head and neck,” she says. “Those are marksmen, Lam. They're in the ruins. Find them, or tomorrow I'll have twenty.”"
+   },
+   "narracion_fin": {
+    "es": "Los tiradores callan, pero An Loc no cae. Durante semanas los bombarderos B-52 atacan los alrededores cada hora, y las calles se convierten en un campo de cráteres. En junio, el cerco se rompe.\nUna noche, Lam escucha por la radio de Khoa una emisora del Sur. Una mujer lee los nombres de los defensores muertos, uno tras otro, con la misma voz cansada con la que él lee su cuaderno. Khoa apaga la radio. Ninguno de los dos dice nada.",
+    "en": "The marksmen fall silent, but An Loc does not fall. For weeks the B-52 bombers strike around the town every hour, and the streets become a field of craters. In June the siege is broken.\nOne night, on Khoa's radio, Lam hears a Southern station. A woman reads out the names of the fallen defenders, one after another, in the same tired voice he uses to read his notebook. Khoa switches the radio off. Neither of them says a word."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "vn_norte_11",
+   "nombre": {
+    "es": "Las puertas del palacio",
+    "en": "The Palace Gates"
+   },
+   "plantilla": "asalto",
+   "mapa": "v_saigon_1975",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "v_saigon_1975",
+    "orden": 141,
+    "nombre": "Saigón, abril de 1975",
+    "descripcion": "30 de abril de 1975. Los carros entran en Saigón y los últimos helicópteros despegan de los tejados.",
+    "guerra": "vietnam",
+    "historico": true,
+    "bioma": "puerto",
+    "paisaje": "ruinas",
+    "tamano": 1300,
+    "semilla": 9106,
+    "relieve": 0.15,
+    "num_banderas": 5,
+    "num_pueblos": 4,
+    "vegetacion": 0.3,
+    "aviacion": true,
+    "armada": true,
+    "blindados": true,
+    "nombres_banderas": [
+     "El puente de Newport",
+     "El aeropuerto de Tan Son Nhut",
+     "La embajada",
+     "La catedral",
+     "El palacio de la Independencia"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Vietnam del Norte",
+      "nacion": "vietnam_norte"
+     },
+     "B": {
+      "nombre": "Vietnam del Sur",
+      "nacion": "vietnam_sur"
+     }
+    },
+    "nombres_pueblos": [
+     "Gia Dinh",
+     "Distrito 1",
+     "Cholon",
+     "Thu Duc"
+    ],
+    "helicopteros": true
+   },
+   "equipo_jugador": "A",
+   "dificultad": "dificil",
+   "bots": {
+    "A": 19,
+    "B": 28
+   },
+   "tickets": {
+    "A": 112,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "capturar",
+     "bandera": 1
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 2
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 3
+    },
+    {
+     "tipo": "defender",
+     "bandera": 3,
+     "segundos": 90
+    }
+   ],
+   "semilla": 42011,
+   "briefing": {
+    "es": "30 de abril de 1975, en Saigón. Las columnas del Norte entran en la ciudad mientras los últimos helicópteros se marchan hacia el mar. Avanza con tu batallón desde el puente de Newport, toma las posiciones que aún defienden las tropas del Sur y aguanta en la última, camino del palacio de la Independencia. Respeta a quien se rinda y a los civiles.",
+    "en": "The thirtieth of April, 1975, in Saigon. Northern columns roll into the city as the last helicopters leave for the sea. Advance with your battalion from the Newport bridge, take the positions still held by Southern troops and hold the last, on the road to the Independence Palace. Respect anyone who surrenders, and the civilians."
+   },
+   "hora": "dia",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 11",
+    "en": "Chapter 11"
+   },
+   "narracion_inicio": {
+    "es": "Rotores. Por encima de Saigón, los helicópteros van y vienen hacia el mar desde antes del amanecer, cargados de gente que se marcha. En la avenida se oyen motores de carros, cadenas sobre el asfalto y, de vez en cuando, ráfagas cerca de los puentes.\nEs la mañana del 30 de abril de 1975. La columna de Lam ha cruzado el puente de Newport sobre el río Saigón. Él va sentado sobre un carro, con Khoa a su lado y la radio en las rodillas. Tiene cuarenta años. Hace veintiuno que salió de su aldea.\nPor las aceras hay uniformes tirados, botas, cascos. Algunos soldados del Sur todavía combaten en los cruces; otros, sentados en el bordillo, miran pasar los carros sin moverse. Hay vecinos que se asoman a las ventanas. Hay miedo en todas las caras.\nEl comandante del batallón repite la orden por radio. «Al que se rinda, se le respeta. A los civiles, ni tocarlos. Quiero llegar al palacio sin una sola baja más de las necesarias.»\nKhoa se inclina hacia Lam. «Capitán, ¿qué piensa hacer mañana?»\nLam mira la ciudad. «Dormir», dice. «Y escribir a Hoa una carta que no tenga que esperar.»",
+    "en": "Rotors. Over Saigon, helicopters have been shuttling out to sea since before dawn, full of people leaving. On the avenue you hear tank engines, tracks on asphalt and, now and then, bursts of fire near the bridges.\nIt is the morning of the thirtieth of April, 1975. Lam's column has crossed the Newport bridge over the Saigon River. He rides on top of a tank, with Khoa beside him and the radio on his knees. He is forty. It has been twenty-one years since he left his village.\nAlong the pavements lie discarded uniforms, boots, helmets. Some Southern soldiers are still fighting at the crossroads; others sit on the kerb and watch the tanks go by without moving. Residents peer from the windows. There is fear on every face.\nThe battalion commander repeats the order over the radio. “Anyone who surrenders is to be respected. Civilians are not to be touched. I want to reach the palace without a single death more than necessary.”\nKhoa leans towards Lam. “Captain, what are you going to do tomorrow?”\nLam looks at the city. “Sleep,” he says. “And write Hoa a letter that doesn't have to wait.”"
+   },
+   "narracion_fin": {
+    "es": "Poco antes del mediodía, los carros derriban la verja del palacio de la Independencia. Por la radio, el presidente del Sur anuncia la rendición. Luego, un silencio extraño cae sobre la ciudad.\nLam se sienta en la escalinata. A pocos metros, un soldado del Sur de su misma edad se ha quitado la guerrera y la sostiene en las manos, sin saber qué hacer con ella. Lam le ofrece agua. El hombre bebe y le devuelve la cantimplora. Ninguno sabe qué decir. Para uno, la guerra ha terminado con una victoria. Para el otro, con una pérdida. Los dos tienen madre.",
+    "en": "Shortly before noon, the tanks smash through the gates of the Independence Palace. Over the radio, the Southern president announces the surrender. Then a strange silence falls over the city.\nLam sits down on the steps. A few metres away, a Southern soldier his own age has taken off his tunic and is holding it in his hands, not knowing what to do with it. Lam offers him water. The man drinks and hands back the canteen. Neither knows what to say. For one of them, the war has ended in victory. For the other, in loss. Both of them have mothers."
+   }
+  }
+ ]
+}

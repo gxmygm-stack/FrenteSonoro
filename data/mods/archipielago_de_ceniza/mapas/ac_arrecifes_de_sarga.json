@@ -1,0 +1,91 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "ac_arrecifes_de_sarga",
+ "orden": 302,
+ "nombre": "Los Arrecifes de Sarga",
+ "descripcion": "Cayos de palmeras y lagunas verdes al sur del archipiélago, donde Korvan guarda el hidrógeno de sus dirigibles. Solo se llega en lancha o en hidroavión.",
+ "guerra": "ceniza",
+ "historico": false,
+ "bioma": "islas",
+ "paisaje": "tropical",
+ "tamano": 1300,
+ "semilla": 3103,
+ "relieve": 0.35,
+ "num_banderas": 5,
+ "num_pueblos": 1,
+ "vegetacion": 0.6,
+ "aviacion": true,
+ "armada": true,
+ "blindados": true,
+ "nombres_banderas": [
+  "Cayo Remolino",
+  "La Laguna de las Sargas",
+  "El Varadero",
+  "Isla Tortuga Negra",
+  "El Depósito de Hidrógeno"
+ ],
+ "orden_banderas": true,
+ "nombres_pueblos": [
+  "Sarga"
+ ],
+ "equipos": {
+  "A": {
+   "nombre": "Liga de las Islas Libres",
+   "nacion": "liga_islas"
+  },
+  "B": {
+   "nombre": "Protectorado de Korvan",
+   "nacion": "korvan"
+  }
+ },
+ "aniversario": "1947-05-19",
+ "tipos_obra": [
+  "sacos",
+  "ac_barricada_redes",
+  "alambrada",
+  "nido"
+ ],
+ "clima": {
+  "dinamico": true,
+  "estados": {
+   "despejado": 3,
+   "temporal": 2,
+   "lluvia": 2
+  }
+ },
+ "zonas": [
+  {
+   "nombre": "Cayo Remolino",
+   "descripcion": "Un cayo de palmeras rodeado de corrientes que giran: las lanchas que no conocen el paso encallan."
+  },
+  {
+   "nombre": "La Laguna de las Sargas",
+   "descripcion": "Agua verde y quieta, llena de algas. Las lanchas de la Liga se esconden aquí con el motor parado."
+  },
+  {
+   "nombre": "El Varadero",
+   "descripcion": "Una rampa de madera donde Korvan saca del agua sus lanchas para repararlas."
+  },
+  {
+   "nombre": "El Depósito de Hidrógeno",
+   "descripcion": "Grandes tanques de acero que zumban con el gas de los dirigibles. Un disparo perdido aquí puede ser una catástrofe."
+  },
+  {
+   "nombre": "La playa de las tortugas",
+   "x": 585,
+   "y": 830,
+   "radio": 35,
+   "ambiente": "playa",
+   "descripcion": "Arena blanca entre el varadero y la isla Tortuga Negra, donde las tortugas salen a poner al caer la tarde."
+  }
+ ],
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Isla Tortuga Negra",
+   "nombre": "La tortuga de piedra",
+   "texto": "Una roca negra con forma de tortuga que da nombre al islote. Los pescadores de Sarga le dejan una concha antes de salir a faenar."
+  }
+ ]
+}

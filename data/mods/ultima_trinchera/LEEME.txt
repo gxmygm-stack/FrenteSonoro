@@ -1,0 +1,167 @@
+LA ÚLTIMA TRINCHERA: SUPERVIVENCIA POR OLEADAS
+Mod de ejemplo de Frente Sonoro. Versión 1.1. Autor: Frente Sonoro (mod de ejemplo).
+Licencia: CC BY 4.0 para los datos, los textos, los sonidos y la música, todos generados para este mod.
+Las voces que se generen con el modelo Phonon tendrán licencia CC BY-NC 4.0, es decir, solo para uso no comercial.
+Necesita Frente Sonoro 1.4.0 o posterior.
+
+
+POR QUÉ VIENE DESACTIVADO
+
+Este mod cambia cosas que afectan a todas las partidas, no solo a las suyas:
+- duplica la munición de reserva de las armas de mano de todos los ejércitos;
+- su música de combate SUSTITUYE a la de serie ("musica": "sustituir") en las circunstancias combate_intenso y combate_tension;
+- sus sonidos de oleada sustituyen a los avisos de objetivo nuevo, objetivo cumplido y pocos tickets de todas las misiones.
+Por eso trae "activo_por_defecto": false. Además, las pruebas del juego piden que cada campaña activa tenga al menos siete misiones, y «Cinco noches» tiene cinco: con el mod activo, esa prueba no pasaría.
+Para jugarlo, actívalo en el menú Mods y vuelve a abrir el juego. Para volver al juego normal, desactívalo igual.
+
+
+QUÉ TRAE
+
+Un modo de juego arcade hecho solo con datos, sin tocar el código: aguantar oleadas de enemigos, cada vez más duras.
+
+- Cuatro mapas pequeños y cerrados, de 500 a 600 metros, con tres posiciones cada uno:
+  El fuerte de la colina, La granja del silo, La iglesia del cruce (con su campanario) y La isla del faro.
+- Ocho misiones sueltas escalonadas (en Misiones), de «Primera guardia» a «La última trinchera».
+  En cada una hay más segundos que aguantar, más enemigos que abatir y más soldados enemigos.
+  Las dos últimas usan la inteligencia nueva «horda».
+- Una campaña corta, «Cinco noches», con narración ligera: un pelotón aislado que aguanta cinco noches mientras se repliega hacia el mar.
+- Un nivel de inteligencia nuevo, «horda»: reacción rápida, poca prudencia, mucha agresividad y ninguna retirada.
+- Cambios de equilibrio: el doble de munición de reserva y cajas de munición más generosas.
+- Cuatro piezas de música más rítmicas y enérgicas para el combate.
+- Ocho sonidos nuevos: la campana de oleada, la cuenta atrás, la sirena de fin de oleada, la caja de munición en paracaídas,
+  el silbato del asalto enemigo, la bengala, las latas del alambre y los sacos terreros.
+- Nueve frases de voz nuevas y la traducción al inglés.
+
+
+CÓMO ESTÁ HECHO, ARCHIVO POR ARCHIVO
+
+Todo está en data\mods\ultima_trinchera. No se ha tocado nada de serie: el juego mezcla lo del mod encima de lo suyo al arrancar.
+El orden en que se hizo fue este.
+
+1. La ficha: mod.json
+
+Tiene "activo_por_defecto": false (lo explicado arriba) y "musica": "sustituir".
+Con "sustituir", en las circunstancias para las que el mod trae pistas (combate_intenso y combate_tension) solo suenan las del mod.
+En las demás circunstancias (menú, sigilo, victoria...) sigue sonando la música de serie.
+
+2. El equilibrio: datos\armas.json
+
+Este archivo enseña cómo se cambia un arma que ya existe: se escribe solo su identificador y el campo que cambia.
+Por ejemplo, "kar98k": {"reserva": 80} deja todo lo demás del Kar98k como estaba y solo le da 80 balas de reserva.
+El archivo se generó con un script que recorrió data\datos\armas.json:
+- las armas de mano (fusil, carabina, subfusil, ametralladora, ametralladora de apoyo, precisión, pistola y escopeta),
+  genéricas o de cualquier ejército, llevan el doble de su reserva de serie;
+- los morteros y los antitanque llevan la mitad más;
+- "granada": {"reserva": 4};
+- "abastecimiento" (la caja de munición del médico) tiene "potencia": 2 y suena como la caja que cae en paracaídas:
+  "sonido": "caja_municion_paracaidas".
+
+3. La inteligencia: datos\ia.json
+
+Añade el nivel «horda» a la tabla «dificultad», con todos los números de un nivel completo, como los de serie:
+- reaccion_s 0,4: reaccionan rápido;
+- agresividad 1,0 y prudencia 0,05: avanzan sin cubrirse apenas;
+- moral_base 1,0 y umbral_retirada 0,0: no se retiran nunca;
+- la puntería (error_minimo_grados 1,1 e intervalo_impacto_s 1,0) es la de un soldado regular, para que sea justo;
+- proporcion_bots 1,3: un tercio más de soldados.
+También añade "niveles_juego": {"horda": "horda"}.
+Una misión usa el nivel poniendo "dificultad": "horda". Ojo: lo usan los dos bandos de esa misión.
+La doctrina de cada ejército se sigue sumando encima, igual que con los niveles de serie.
+
+4. Los mapas: mapas\*.json
+
+Son cuatro fichas de 500 a 600 metros, con "historico": false, «orden» de 310 a 313, tres banderas
+y "aviacion", "armada" y "blindados" en false: ni aviones, ni barcos de guerra, ni tanques.
+Lo nuevo es la lista «vehiculos». Si una ficha trae "vehiculos" como lista, el generador pone esos vehículos y ningún otro.
+Se generó cada mapa una vez, se quitaron la artillería y los antiaéreos de las bases y se guardaron solo los nidos de ametralladora
+de las banderas y, en la isla, las lanchas. Cada vehículo lleva su tipo genérico, su bando y su posición.
+La iglesia del cruce tiene iglesia con campanario: las misiones de contener la usan como puesto de tirador.
+Para que el mapa sea una isla se usa el bioma «puerto»: el mar queda a un lado y los límites del mapa cierran el resto.
+El bioma «islas» pondría la base del bando A en un portaaviones.
+
+5. Las misiones sueltas: misiones\*.json
+
+Un script llamó al generador de misiones del juego para cada una:
+    juego.simulacion.generador_misiones.generar(ficha_del_mapa, plantilla, "A", dificultad, semilla, bots, 150, nombre)
+Usa las plantillas supervivencia, defensa, francotirador (contener desde el campanario) y evacuación,
+con las dificultades facil, normal, dificil y horda.
+Después se ajustó cada misión a mano en su JSON:
+- más «segundos» en los objetivos sobrevivir, defender y contener;
+- más «cantidad» en los objetivos eliminar y contener;
+- más soldados enemigos en «bots»: de 12 en la primera a 32 en la última;
+- más «tickets» para el jugador en las primeras;
+- objetivos añadidos: la misión 7 empieza subiendo al campanario y conteniendo quince atacantes;
+  la 8 empieza defendiendo el faro cinco minutos;
+- "hora": "noche" y un «briefing» propio en cada una.
+Un objetivo «contener» tiene estos campos: «cantidad» (bajas que tienes que hacer tú), «oleada» (cuántos atacantes salen cada vez),
+«cada» (segundos entre oleadas) y «segundos» (tiempo máximo).
+
+6. La campaña: fuentes\campanas_ultima_trinchera.json y campanas\cinco_noches.json
+
+El guion bilingüe sigue docs\guia_guion_campanas.md. La quinta noche usa "dificultad": "horda".
+Se construye con esta orden:
+    .venv\Scripts\python.exe herramientas\crear_campanas.py --mod data\mods\ultima_trinchera
+Atención: la herramienta busca los mapas entre los mods activos.
+Como este viene desactivado, para construirla hay que activarlo antes (en el menú Mods o poniendo un momento
+"activo_por_defecto": true en mod.json) y volver a dejarlo como estaba después.
+
+7. Los sonidos: sonidos\catalogo.json y sonidos\*.ogg
+
+Hay ocho claves nuevas con su receta del Generador de Sonidos Extendidos y su respaldo:
+campana_oleada, cuenta_atras, sirena_fin_oleada, caja_municion_paracaidas, silbato_oleada, bengala_iluminacion, latas_alambre y sacos_terreros.
+Se generaron con:
+    D:\Antigravity\GeneradorSonidosExtendidos\.venv\Scripts\python.exe herramientas\generar_sonidos.py --generador D:\Antigravity\GeneradorSonidosExtendidos --catalogo data\mods\ultima_trinchera\sonidos\catalogo.json --salida data\mods\ultima_trinchera\sonidos
+Además, el mod enseña cómo se sustituye un sonido de serie: basta con poner en sonidos\ un archivo con la misma clave.
+- mision_objetivo.ogg es una copia de campana_oleada.ogg: cada objetivo nuevo, que aquí es una oleada nueva, suena con la campana.
+- mision_hecho.ogg es una copia de sirena_fin_oleada.ogg: al cumplir un objetivo suena la sirena.
+- tickets_bajos.ogg es una copia de cuenta_atras.ogg.
+Los sonidos de los mods mandan sobre los de serie, salvo que el jugador use un pack que traiga esa clave.
+
+8. La música: musica\partituras\*.json y musica\combate_intenso, musica\combate_tension
+
+Son cuatro partituras con los pasos de pieza_json (herramientas\generar_musica.py):
+- combate_intenso_trinchera_01: sol menor, 150 negras, bombo en negras y galope;
+- combate_intenso_trinchera_02: mi frigio, 160 negras, semicorcheas sin respiro;
+- combate_tension_trinchera_01: re menor, 120 negras, un «reloj» de cuerdas;
+- combate_tension_trinchera_02: do menor, 126 negras.
+Se generan con:
+    .venv\Scripts\python.exe herramientas\generar_musica.py --mod data\mods\ultima_trinchera
+
+9. Las voces: voces\frases.json
+
+Son nueve frases nuevas en español e inglés: avisos de oleada, de munición, de flanco y de bengala.
+Las grabaciones todavía no están: se generarán con herramientas\generar_voces.py --mod data\mods\ultima_trinchera.
+Son frases para el banco de voces del mod: el juego de serie no las dice todavía por su cuenta.
+
+10. La traducción: idiomas\en\textos.json
+
+Traduce al inglés los nombres y descripciones de los mapas y lugares, las misiones, los sonidos, la ficha del mod
+y la palabra «horda» (horde).
+
+
+CONSEJOS PARA JUGAR
+
+Elige una posición con muros y escucha: la campana avisa de cada oleada y la sirena, de que ha terminado.
+El médico reparte munición: su caja suena como una caja que cae en paracaídas.
+En la iglesia, sube al campanario: desde arriba oyes llegar a los atacantes por las cuatro carreteras.
+
+
+NOVEDADES DE LA 1.4.0
+
+La versión 1.1 del mod usa algunos sistemas nuevos de Frente Sonoro 1.4.0, todo en JSON. Sus ejércitos son los de serie, así que el mod no cambia el comandante ni los rangos de nadie: solo añade cosas a sus propios mapas y al juego en red.
+
+Lo que trae:
+- Zonas con nombre y descripción en los cuatro mapas (se oyen al entrar en ellas y con Mayúsculas+L): el silo, el granero y la casa de labor; el cruce, la iglesia y el cementerio; la puerta del fuerte, el patio de armas y el torreón; el embarcadero, la casa del farero y el faro. Y un sitio nuevo en cada mapa: el almendral, la cuneta del camino, la muralla norte y las rocas de la punta.
+- Un lugar secreto en cada mapa: las marcas del silo, la cuerda de la campana, la inscripción del torreón y el libro del farero. Los lugares son inventados, así que los mapas no tienen aniversario.
+- Clima cambiante en los cuatro mapas: niebla en la granja, lluvia en la iglesia, viento en el fuerte y en la isla del faro.
+- Una operación encadenada, «Hacia el mar»: la retirada del pelotón de «Cinco noches» en cuatro días, de la granja del silo a la isla del faro. El atacante (el bando A de la operación) es el enemigo y en los cuatro mapas es el segundo equipo, por eso cada fase lleva «invertir»: true. Puedes jugar en los dos bandos. El refuerzo del enemigo son los morteros de su compañía de asalto, que se anuncian con el silbato del asalto; el del pelotón, bengalas y el fuego de los morteros del batallón perdido.
+- Un conjunto de reglas para servidores, «La última trinchera»: solo infantería, reaparición lenta y sin mapa visual.
+- Cuatro términos nuevos en el glosario militar: oleada, turno de guardia, posición de reserva y alambre con latas.
+Como el mod viene desactivado, todo esto solo aparece cuando lo activas en el menú Mods.
+
+Cómo está hecho:
+- mapas\*.json: «zonas» (una zona sin «x» ni «y» describe la bandera que se llama así; con «x», «y», «radio» y «ambiente» es un sitio nuevo), «secretos» ([{"tipo": "lugar", "cerca": "El silo", "nombre": "...", "texto": "..."}]: el generador lo pone cerca de esa bandera) y «clima» ({"dinamico": true, "inicial": "niebla", "estados": {"niebla": 3, "lluvia": 2, "despejado": 1}}, los números son lo probable que es cada estado).
+- operaciones\ut_hacia_el_mar.json: «id», «orden», «nombre», «guerra», «descripcion», «narracion», «tickets», «batallones», «fases» (cada una con «mapa», «nombre», «narracion», «hora», «clima» e «invertir»), «refuerzos» de A y B (con «sonido»: silbato_oleada y bengala_iluminacion, claves de este mod; «alfombra»: false para impactos repartidos alrededor del blanco; «impactos» y «duracion_s»), «final_A», «final_B» y «bandos». Se juega en el menú Operaciones.
+- datos\reglas.json: «conjuntos», con un conjunto ut_ultima_trinchera que tiene su nombre y su descripción en los dos idiomas, «vehiculos»: "solo_infanteria", «reaparicion»: 25 y «ayudas»: {"mapa_visual": false}. Lo que no escribe sale del conjunto «estandar» de serie.
+- datos\glosario.json: «terminos», cada uno con su «id» y sus textos en español («termino», «definicion», «ejemplo») y en inglés («term», «definition», «example»).
+Los textos nuevos en español de las zonas, los secretos y la operación tienen su traducción en idiomas\en\textos.json. No hay sonidos ni frases de voz nuevas.

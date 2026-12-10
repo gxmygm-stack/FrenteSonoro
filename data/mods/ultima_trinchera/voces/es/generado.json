@@ -1,0 +1,114 @@
+{
+	"archivos": {
+		"aliado_1/trinchera_aguantad": "a587ccd42a8be755",
+		"aliado_1/trinchera_bengala": "f1a198e475a741db",
+		"aliado_1/trinchera_caja": "f988a1bb095f7ae7",
+		"aliado_1/trinchera_fin_oleada": "7bd5d3c00256d78e",
+		"aliado_1/trinchera_flanco": "48320f0601e007cd",
+		"aliado_1/trinchera_municion": "5c13dafeea25ed9f",
+		"aliado_1/trinchera_oleada": "f76087c18bd13fc8",
+		"aliado_1/trinchera_recargando": "6f519ef3cbab2023",
+		"aliado_1/trinchera_ultima": "7f9937a9624ce2dc",
+		"aliado_2/trinchera_aguantad": "e72d7185535b9dfa",
+		"aliado_2/trinchera_bengala": "45449544d23a76de",
+		"aliado_2/trinchera_caja": "da5d3c058b64ae60",
+		"aliado_2/trinchera_fin_oleada": "de7ca9f8d436f619",
+		"aliado_2/trinchera_flanco": "241d9ddccfda16bf",
+		"aliado_2/trinchera_municion": "c57def11c1f1d63a",
+		"aliado_2/trinchera_oleada": "2c95825fea57f727",
+		"aliado_2/trinchera_recargando": "6bbaff2c1bee0aa5",
+		"aliado_2/trinchera_ultima": "47d4e49081dab610",
+		"aliado_3/trinchera_aguantad": "dfff4ec669bdb98f",
+		"aliado_3/trinchera_bengala": "7869613c7ec57df0",
+		"aliado_3/trinchera_caja": "6d6d643c991bcadf",
+		"aliado_3/trinchera_fin_oleada": "a46d59e5760a7fb9",
+		"aliado_3/trinchera_flanco": "4c067a466dbf5f7c",
+		"aliado_3/trinchera_municion": "9fcfa0ae05c9b0a6",
+		"aliado_3/trinchera_oleada": "aaded5a0983cbae7",
+		"aliado_3/trinchera_recargando": "c05e307c5dd69937",
+		"aliado_3/trinchera_ultima": "119648c36ffed8dd",
+		"eje_1/trinchera_aguantad": "b289593413896ade",
+		"eje_1/trinchera_bengala": "21f995d706c6fce8",
+		"eje_1/trinchera_caja": "e83b34d2c496816d",
+		"eje_1/trinchera_fin_oleada": "3d35a19b504e6250",
+		"eje_1/trinchera_flanco": "90766999ceef408b",
+		"eje_1/trinchera_municion": "fee101d9ecbb1bb2",
+		"eje_1/trinchera_oleada": "efdf9b436f4fefbd",
+		"eje_1/trinchera_recargando": "d16f7665a42ec8f1",
+		"eje_1/trinchera_ultima": "0aa2b5aecbf05a4d",
+		"eje_2/trinchera_aguantad": "8f4d8e7fcd15bf2d",
+		"eje_2/trinchera_bengala": "d403306089fde848",
+		"eje_2/trinchera_caja": "ece19ce6c7b4496e",
+		"eje_2/trinchera_fin_oleada": "c09999caf69c8b0e",
+		"eje_2/trinchera_flanco": "d2ae30937c40d77f",
+		"eje_2/trinchera_municion": "cf95546dcf684506",
+		"eje_2/trinchera_oleada": "2dfcb0d0db54bbc1",
+		"eje_2/trinchera_recargando": "eb7528a4cf31cec4",
+		"eje_2/trinchera_ultima": "065f53cb876f2bea",
+		"eje_3/trinchera_aguantad": "61a35cbf4623dfbc",
+		"eje_3/trinchera_bengala": "79a6d7f908f894f8",
+		"eje_3/trinchera_caja": "7b97bb3bf9ce5be8",
+		"eje_3/trinchera_fin_oleada": "fa0f7063d889dfb6",
+		"eje_3/trinchera_flanco": "7267aa76b60ff11c",
+		"eje_3/trinchera_municion": "09b8caa3bafed2a0",
+		"eje_3/trinchera_oleada": "19addfca5aeda01c",
+		"eje_3/trinchera_recargando": "bc8498897aae77f6",
+		"eje_3/trinchera_ultima": "be0043c7c75762d7",
+		"mando/trinchera_aguantad": "90ab067a0e25c663",
+		"mando/trinchera_bengala": "636268d7fce6d5ba",
+		"mando/trinchera_caja": "e731f18999e88f53",
+		"mando/trinchera_fin_oleada": "660405364517a72e",
+		"mando/trinchera_flanco": "71958fb9b90aeb37",
+		"mando/trinchera_municion": "1cecc33ec1dffc9e",
+		"mando/trinchera_oleada": "0d445f8613bbb2df",
+		"mando/trinchera_recargando": "97e120dcc0ac3dc4",
+		"mando/trinchera_ultima": "95d72c2a75eb70ee",
+		"narrador/cinco_noches_1_fin": "66541600d14b7c0b",
+		"narrador/cinco_noches_1_inicio": "ea2feb084f8b1a94",
+		"narrador/cinco_noches_2_fin": "eeab1a2156a6f32f",
+		"narrador/cinco_noches_2_inicio": "2f9ae8f2506137a7",
+		"narrador/cinco_noches_3_fin": "212546736e32da6c",
+		"narrador/cinco_noches_3_inicio": "16708e223305359e",
+		"narrador/cinco_noches_4_fin": "079fca19993b9cb3",
+		"narrador/cinco_noches_4_inicio": "f581c8d0778a11e8",
+		"narrador/cinco_noches_5_fin": "b44ab71079777a54",
+		"narrador/cinco_noches_5_inicio": "5a094413d4c4df71",
+		"narrador/cinco_noches_epilogo": "3c98eb59389a8684",
+		"narrador/cinco_noches_prologo": "37094a465acc8ad2"
+	},
+	"motor": "Phonon (ptts 0.7.1, modelo de Gradium, CC BY-NC 4.0)",
+	"voces": {
+		"aliado_1": {
+			"motor": "phonon",
+			"voz": "prota_dani_h"
+		},
+		"aliado_2": {
+			"motor": "phonon",
+			"voz": "prota_alex_m"
+		},
+		"aliado_3": {
+			"motor": "phonon",
+			"voz": "voz_04"
+		},
+		"eje_1": {
+			"motor": "phonon",
+			"voz": "voz_02"
+		},
+		"eje_2": {
+			"motor": "phonon",
+			"voz": "voz_18"
+		},
+		"eje_3": {
+			"motor": "phonon",
+			"voz": "voz_08"
+		},
+		"mando": {
+			"motor": "phonon",
+			"voz": "voz_19"
+		},
+		"narrador": {
+			"motor": "phonon",
+			"voz": "voz_13"
+		}
+	}
+}

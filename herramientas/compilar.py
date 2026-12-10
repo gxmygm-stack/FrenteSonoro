@@ -1,0 +1,178 @@
+r"""Compila Frente Sonoro en una carpeta portable y un ZIP listo para publicar.
+
+Uso (o compilar.bat):
+	.venv\Scripts\python.exe herramientas\compilar.py [--sin-pruebas]
+
+Pasos:
+1. Pasa las pruebas (salvo --sin-pruebas).
+2. cx_Freeze crea dist\FrenteSonoro con los tres ejecutables.
+3. Copia data sin lo personal (config, logs, temp, partidas, mapas y misiones del jugador).
+4. Protege (cifra y firma) todos los JSON de data: no se pueden cambiar con un editor de texto; el editor del juego sí
+   los abre. Comprueba que todos se pueden leer.
+5. Arranca el servidor compilado unos segundos para comprobar que el programa congelado funciona.
+6. Crea dist\FrenteSonoro-<versión>.zip y dist\version.json (con su SHA-256 y tamaño), y lo firma si existe la clave
+   privada en herramientas\claves.
+"""
+import hashlib
+import json
+import shutil
+import subprocess
+import sys
+import zipfile
+from datetime import date
+from pathlib import Path
+
+RAIZ = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(RAIZ))
+from juego import VERSION  # noqa: E402
+from juego.nucleo import cifrado  # noqa: E402
+
+DIST = RAIZ / "dist"
+SALIDA = DIST / "FrenteSonoro"
+NO_COPIAR = {"config", "logs", "temp", "partidas", "informes_fallo", "servidor", "repeticiones"}   # datos de quien compila
+VACIAS = {"mapas_usuario", "misiones_usuario", "config", "logs"}
+LEGIBLES: set = set()        # todo va protegido, también los mods de ejemplo (el editor los abre y los muestra)
+
+SUELTOS = ["README.md", "LEEME.txt", "LICENSE", "LICENCIA_CONTENIDOS.txt", "LICENCIAS.md", "CHANGELOG.md"]
+
+
+def paso(texto):
+	print(f"\n== {texto}", flush=True)
+
+
+def ejecutar(orden, **kw):
+	print("  >", " ".join(str(o) for o in orden), flush=True)
+	r = subprocess.run(orden, cwd=RAIZ, **kw)
+	if r.returncode != 0:
+		raise SystemExit(f"Ha fallado: {' '.join(str(o) for o in orden)}")
+
+
+def copiar_data():
+	origen = RAIZ / "data"
+	destino = SALIDA / "data"
+	if destino.exists():
+		shutil.rmtree(destino)
+	for p in origen.iterdir():
+		if p.name in NO_COPIAR or p.name in VACIAS:
+			continue
+		if p.is_dir():
+			shutil.copytree(p, destino / p.name, ignore=shutil.ignore_patterns("__pycache__", "*.tmp", "*.bak"))
+		else:
+			destino.mkdir(parents=True, exist_ok=True)
+			shutil.copy2(p, destino / p.name)
+	for v in VACIAS:
+		(destino / v).mkdir(parents=True, exist_ok=True)
+	for s in SUELTOS:
+		if (RAIZ / s).exists():
+			shutil.copy2(RAIZ / s, SALIDA / s)
+
+
+def proteger_json():
+	"""Todos los .json de data pasan a .fsd protegidos; no debe quedar ni un .json."""
+	n = 0
+	for r in list((SALIDA / "data").rglob("*.json")):
+		if r.relative_to(SALIDA / "data").parts[0] in LEGIBLES:
+			continue
+		cifrado.cifrar_archivo(r)
+		protegido = r.with_suffix(cifrado.EXT)
+		cifrado.leer_json(protegido)            # se puede leer de vuelta
+		if not cifrado.esta_cifrado(protegido) or r.exists():
+			raise SystemExit(f"Sin proteger: {r}")
+		n += 1
+	quedan = [r for r in (SALIDA / "data").rglob("*.json") if r.relative_to(SALIDA / "data").parts[0] not in LEGIBLES]
+
+	if quedan:
+		raise SystemExit(f"Quedan archivos .json: {quedan[:5]}")
+	print(f"  {n} archivos de datos protegidos como .fsd")
+
+
+def probar_servidor():
+	exe = SALIDA / "FrenteSonoroServidor.exe"
+	r = subprocess.run([str(exe), "--puerto", "0", "--duracion", "4", "--bots", "2", "--mapas", "campo_instruccion"], cwd=SALIDA,
+					   capture_output=True, text=True, timeout=120)
+	print("  ", (r.stdout or "").strip()[:300])
+	if r.returncode != 0:
+		print(r.stderr[-2000:])
+		raise SystemExit("El servidor compilado no arranca")
+
+
+def probar_juego():
+	exe = SALIDA / "FrenteSonoro.exe"
+	informe = SALIDA / "data" / "logs" / "autoprueba.txt"
+	r = subprocess.run([str(exe), "--autoprueba"], cwd=SALIDA, timeout=300)
+	texto = informe.read_text(encoding="utf-8") if informe.exists() else "sin informe"
+	print("  ", texto.replace(chr(10), "; ")[:400])
+	if r.returncode != 0 or not texto.endswith("OK"):
+		raise SystemExit("El juego compilado no pasa la autoprueba")
+	shutil.rmtree(SALIDA / "data" / "logs", ignore_errors=True)
+	shutil.rmtree(SALIDA / "data" / "config", ignore_errors=True)
+	shutil.rmtree(SALIDA / "data" / "temp", ignore_errors=True)
+	for v in ("logs", "config"):
+		(SALIDA / "data" / v).mkdir(parents=True, exist_ok=True)
+
+
+def empaquetar():
+	nombre = f"FrenteSonoro-{VERSION}.zip"
+	zipr = DIST / nombre
+	if zipr.exists():
+		zipr.unlink()
+	with zipfile.ZipFile(zipr, "w", zipfile.ZIP_DEFLATED, compresslevel=6) as z:
+		for p in sorted(SALIDA.rglob("*")):
+			if p.is_file():
+				z.write(p, Path("FrenteSonoro") / p.relative_to(SALIDA))
+			elif p.is_dir() and not any(p.iterdir()):
+				z.writestr(str(Path("FrenteSonoro") / p.relative_to(SALIDA)) + "/", "")
+	sha = hashlib.sha256(zipr.read_bytes()).hexdigest()
+	manifiesto = {"app": "FrenteSonoro", "version": VERSION, "file": nombre, "sha256": sha, "size": zipr.stat().st_size, "date": date.today().isoformat()}
+	ruta = DIST / "version.json"
+	ruta.write_text(json.dumps(manifiesto, ensure_ascii=False, indent=1), encoding="utf-8")
+	clave = RAIZ / "herramientas" / "claves" / "firma_ed25519.key"
+	if clave.exists():
+		novedades = RAIZ / "herramientas" / "novedades.txt"
+		orden = [sys.executable, str(RAIZ / "herramientas" / "firmar_version.py"), "firmar", str(ruta), "--clave", str(clave)]
+		if novedades.exists():
+			orden += ["--novedades", str(novedades)]
+		ejecutar(orden)
+	else:
+		print("  Sin clave privada: version.json queda SIN firmar (las instalaciones lo rechazarán).")
+	print(f"  {zipr.name}: {zipr.stat().st_size / 1e6:.1f} MB")
+
+
+def arreglar_abi3t():
+	"""cryptography (la firma de las actualizaciones) es una extensión de ABI estable «abi3t» que carga python3t.dll.
+	cx_Freeze copia la python3t.dll de la carpeta de Python, que es la del Python sin GIL y reenvía a python315t.dll
+	(no está en el juego: la firma no se podía comprobar). La correcta para el Python normal es la de abi3t-compat,
+	que reenvía a python315.dll."""
+	compat = Path(sys.base_prefix) / "abi3t-compat" / "python3t.dll"
+	if compat.exists():
+		shutil.copyfile(compat, SALIDA / "python3t.dll")
+		print("  python3t.dll de abi3t-compat (reenvía al Python normal)")
+
+
+def main():
+
+	if "--sin-pruebas" not in sys.argv:
+		paso("Pruebas")
+		ejecutar([sys.executable, "-m", "pytest", "pruebas", "-q", "-p", "no:cacheprovider"])
+	paso("cx_Freeze")
+	if SALIDA.exists():
+		shutil.rmtree(SALIDA)
+	ejecutar([sys.executable, "setup_cx.py", "build_exe"])
+	arreglar_abi3t()
+	paso("Datos")
+
+	copiar_data()
+	paso("Proteger los JSON")
+	proteger_json()
+	paso("Probar el servidor compilado")
+	probar_servidor()
+	shutil.rmtree(SALIDA / "data" / "logs", ignore_errors=True)
+	paso("Autoprueba del juego compilado")
+	probar_juego()
+	paso("ZIP y version.json")
+	empaquetar()
+	print(f"\nListo: {SALIDA}")
+
+
+if __name__ == "__main__":
+	main()

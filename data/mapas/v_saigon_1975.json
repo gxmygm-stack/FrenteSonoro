@@ -1,0 +1,55 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "v_saigon_1975",
+ "orden": 141,
+ "nombre": "Saigón, abril de 1975",
+ "descripcion": "30 de abril de 1975. Los carros entran en Saigón y los últimos helicópteros despegan de los tejados.",
+ "guerra": "vietnam",
+ "historico": true,
+ "bioma": "puerto",
+ "paisaje": "ruinas",
+ "tamano": 1300,
+ "semilla": 9106,
+ "relieve": 0.15,
+ "num_banderas": 5,
+ "num_pueblos": 4,
+ "vegetacion": 0.3,
+ "aviacion": true,
+ "armada": true,
+ "blindados": true,
+ "nombres_banderas": [
+  "El puente de Newport",
+  "El aeropuerto de Tan Son Nhut",
+  "La embajada",
+  "La catedral",
+  "El palacio de la Independencia"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Vietnam del Norte",
+   "nacion": "vietnam_norte"
+  },
+  "B": {
+   "nombre": "Vietnam del Sur",
+   "nacion": "vietnam_sur"
+  }
+ },
+ "nombres_pueblos": [
+  "Gia Dinh",
+  "Distrito 1",
+  "Cholon",
+  "Thu Duc"
+ ],
+ "helicopteros": true,
+ "aniversario": "1975-04-30",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "El palacio de la Independencia",
+   "nombre": "La verja del palacio",
+   "texto": "Un carro norvietnamita derribó esta verja el 30 de abril de 1975."
+  }
+ ]
+}

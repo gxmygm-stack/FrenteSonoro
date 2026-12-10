@@ -1,0 +1,90 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "filipinas_manila",
+ "orden": 314,
+ "nombre": "Manila 1945: Intramuros",
+ "descripcion": "Febrero de 1945. Un mes de combates casa por casa destruye la «perla de Oriente». Los infantes de marina japoneses se atrincheran tras las murallas españolas de Intramuros, y la ciudad paga el precio más alto.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "puerto",
+ "paisaje": "ruinas",
+ "tamano": 1200,
+ "semilla": 19452,
+ "relieve": 0.1,
+ "num_banderas": 7,
+ "num_pueblos": 3,
+ "vegetacion": 0.2,
+ "aviacion": true,
+ "armada": true,
+ "blindados": true,
+ "nombres_banderas": [
+  "Universidad de Santo Tomás",
+  "Río Pásig",
+  "Edificio de Correos",
+  "Ayuntamiento",
+  "Muralla de Intramuros",
+  "Iglesia de San Agustín",
+  "Fuerte Santiago"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Estados Unidos",
+   "nacion": "eeuu"
+  },
+  "B": {
+   "nombre": "Japón",
+   "nacion": "japon"
+  }
+ },
+ "nombres_pueblos": [
+  "Manila",
+  "Intramuros",
+  "Paco"
+ ],
+ "aniversario": "1945-02-03",
+ "clima": {
+  "dinamico": true,
+  "inicial": "despejado",
+  "estados": {
+   "despejado": 4,
+   "viento": 1,
+   "lluvia": 1
+  }
+ },
+ "zonas": [
+  {
+   "nombre": "Universidad de Santo Tomás",
+   "descripcion": "La universidad que los japoneses usaban como campo de internamiento de civiles. La liberó la caballería la noche del 3 de febrero."
+  },
+  {
+   "nombre": "Río Pásig",
+   "descripcion": "El río que parte Manila en dos. Los puentes estaban volados: se cruzó en barcas de asalto bajo el fuego."
+  },
+  {
+   "nombre": "Muralla de Intramuros",
+   "descripcion": "Las murallas españolas de piedra, de varios metros de grosor. Los últimos defensores se encerraron detrás."
+  },
+  {
+   "nombre": "Fuerte Santiago",
+   "descripcion": "La vieja fortaleza junto al río, usada como prisión durante la ocupación."
+  },
+  {
+   "nombre": "La brecha de la muralla",
+   "x": 887,
+   "y": 765,
+   "radio": 40,
+   "ambiente": "ruinas",
+   "descripcion": "Por aquí entró la infantería en Intramuros el 23 de febrero de 1945, tras una hora de bombardeo que abrió la muralla."
+  }
+ ],
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Iglesia de San Agustín",
+   "nombre": "La iglesia que quedó en pie",
+   "texto": "San Agustín fue la única de las iglesias de Intramuros que sobrevivió a la batalla de 1945. Se construyó a finales del siglo XVI."
+  }
+ ]
+}

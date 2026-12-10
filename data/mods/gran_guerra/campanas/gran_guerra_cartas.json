@@ -1,0 +1,724 @@
+{
+ "formato": 1,
+ "id": "gran_guerra_cartas",
+ "orden": 330,
+ "guerra": "primera_guerra",
+ "nacion": "gg_francia",
+ "nombre": {
+  "es": "Cartas desde el barro",
+  "en": "Letters from the Mud"
+ },
+ "descripcion": {
+  "es": "Seis momentos de la Gran Guerra contados por los soldados que los vivieron, de los dos lados de la tierra de nadie: la tregua de Navidad de 1914, Verdún, el Somme, Passchendaele y el bosque de Belleau, hasta las once de la mañana del 11 de noviembre de 1918. Sus cartas acaban en manos de una enfermera francesa que decide guardarlas todas.",
+  "en": "Six moments of the Great War told by the soldiers who lived them, on both sides of no man's land: the Christmas truce of 1914, Verdun, the Somme, Passchendaele and Belleau Wood, up to eleven o'clock on the morning of 11 November 1918. Their letters end up with a French nurse who decides to keep every one of them."
+ },
+ "personajes": [
+  {
+   "id": "delmas",
+   "nombre": "Marguerite Delmas",
+   "descripcion": {
+    "es": "Enfermera de la Cruz Roja en un hospital de Bar-le-Duc, al principio de la Vía Sagrada que lleva a Verdún. Guarda las cartas que los heridos le dictan o le dejan.",
+    "en": "Red Cross nurse at a hospital in Bar-le-Duc, at the start of the Sacred Way that leads to Verdun. She keeps the letters the wounded dictate to her or leave behind."
+   }
+  },
+  {
+   "id": "hale",
+   "nombre": "Soldado Thomas Hale",
+   "descripcion": {
+    "es": "Fusilero británico, antiguo cartero de Birmingham. Está en el saliente de Ypres la Navidad de 1914.",
+    "en": "British rifleman, a former Birmingham postman. He is in the Ypres salient at Christmas 1914."
+   }
+  },
+  {
+   "id": "weidner",
+   "nombre": "Cabo Paul Weidner",
+   "descripcion": {
+    "es": "Soldado de infantería alemán, aprendiz de relojero de Núremberg. Combate en Verdún en 1916 y en Flandes en 1917. Escribe a su madre todas las semanas.",
+    "en": "German infantryman, an apprentice watchmaker from Nuremberg. He fights at Verdun in 1916 and in Flanders in 1917. He writes to his mother every week."
+   }
+  },
+  {
+   "id": "walsh",
+   "nombre": "Soldado Michael Walsh",
+   "descripcion": {
+    "es": "Pescador de Saint John's, en Terranova, del Regimiento de Terranova. Tiene diecinueve años el 1 de julio de 1916.",
+    "en": "A fisherman from St John's, in the Newfoundland Regiment. He is nineteen years old on 1 July 1916."
+   }
+  },
+  {
+   "id": "ferrand",
+   "nombre": "Soldado Lucien Ferrand",
+   "descripcion": {
+    "es": "Poilu del Regimiento de Infantería Colonial de Marruecos, campesino del Périgord. Pasó por el hospital de Marguerite en la primavera de 1916.",
+    "en": "A poilu of the Moroccan Colonial Infantry Regiment, a farmer from the Périgord. He passed through Marguerite's hospital in the spring of 1916."
+   }
+  },
+  {
+   "id": "delaney",
+   "nombre": "Sargento Frank Delaney",
+   "descripcion": {
+    "es": "Marine del 5.º Regimiento, de Pittsburgh. Llega a Francia en 1918 con la 4.ª Brigada de Marines.",
+    "en": "A marine of the 5th Regiment, from Pittsburgh. He reaches France in 1918 with the 4th Marine Brigade."
+   }
+  }
+ ],
+ "prologo": {
+  "es": "Escucha. Es la primavera de 1919 y en el hospital de Bar-le-Duc ya no quedan heridos. Solo el ruido de una escoba en el pasillo, una ventana que golpea con el viento y, muy lejos, las campanas de una iglesia que vuelven a sonar por costumbre y no por alarma.\nMarguerite Delmas recoge su taquilla. Dentro hay una caja de galletas de lata llena de cartas. Algunas se las dictaron hombres que no podían escribir porque tenían las manos vendadas. Otras se las dejaron en la almohada. Algunas están en inglés, que ella apenas entiende, y una docena en alemán, de prisioneros que pasaron por las mismas camas.\nNunca las envió todas. Algunas no tenían a quién llegar.\nLa directora le pregunta qué va a hacer con esa caja. Marguerite tarda en contestar.\n«Voy a leerlas. En orden. Una detrás de otra. Alguien tiene que escucharlas enteras, al menos una vez.»\nSe sienta junto a la ventana, abre la primera, con el sello de correos de campaña británico y la fecha de diciembre de 1914, y empieza a leer en voz alta. Fuera, la Vía Sagrada, por la que subieron a Verdún día y noche los camiones, los hombres y las municiones, está vacía por primera vez en cuatro años.",
+  "en": "Listen. It is the spring of 1919 and there are no wounded left in the hospital at Bar-le-Duc. Only the sound of a broom in the corridor, a window knocking in the wind and, far away, church bells ringing again out of habit rather than alarm.\nMarguerite Delmas clears out her locker. Inside is a biscuit tin full of letters. Some were dictated to her by men who could not write because their hands were bandaged. Others were left on the pillow. Some are in English, which she barely understands, and a dozen are in German, from prisoners who passed through the same beds.\nShe never sent them all. Some had nobody left to reach.\nThe matron asks what she is going to do with the tin. Marguerite takes a long time to answer.\n“I'm going to read them. In order. One after another. Someone has to hear them all the way through, at least once.”\nShe sits by the window, opens the first, with a British field post stamp dated December 1914, and begins to read aloud. Outside, the Sacred Way, up which the lorries, the men and the shells climbed to Verdun day and night, is empty for the first time in four years."
+ },
+ "epilogo": {
+  "es": "Once de noviembre de 1918, once menos cuarto de la mañana. En el hospital de Bar-le-Duc todos miran el reloj del pasillo. Afuera llueve. Desde el frente llegan todavía cañonazos sordos, como si alguien quisiera gastar la munición antes de la hora.\nA las once en punto, el silencio. Primero nadie se mueve. Luego un herido empieza a reír y otro a llorar, y una campana, y otra, y todas las campanas del pueblo a la vez.\nMarguerite sabe por los periódicos que esa misma mañana siguieron muriendo hombres: un soldado francés a las once menos cuarto, un estadounidense a las once menos un minuto. Lo apunta en el margen de su cuaderno, con sus nombres, para no olvidarlo.\nEn la caja de galletas, las cartas se ordenan solas por fechas. La de Thomas Hale termina hablando de un balón en la tierra de nadie. La de Michael Walsh es muy corta. Lucien Ferrand escribió desde Douaumont que la niebla olía a hierro. Paul Weidner pide a su madre que no le guarde la habitación, que ya no es un niño. Frank Delaney pregunta si en Francia hay trigo todos los años.\nMarguerite cierra la caja. No sabe cuántos de ellos llegaron a casa. Sabe que, durante cuatro años, todos escucharon lo mismo: el silbato, la lluvia, el barro y el silencio después.",
+  "en": "Eleventh of November 1918, a quarter to eleven in the morning. In the hospital at Bar-le-Duc everyone is watching the clock in the corridor. Outside it is raining. From the front come muffled gunshots still, as if someone wanted to use up the ammunition before the hour.\nAt eleven o'clock, silence. At first nobody moves. Then a wounded man starts laughing and another starts crying, and a bell rings, and another, and every bell in the town at once.\nMarguerite knows from the newspapers that men went on dying that very morning: a French soldier at a quarter to eleven, an American at one minute to eleven. She writes it in the margin of her notebook, with their names, so as not to forget.\nIn the biscuit tin, the letters sort themselves by date. Thomas Hale's ends with a football in no man's land. Michael Walsh's is very short. Lucien Ferrand wrote from Douaumont that the fog smelled of iron. Paul Weidner asks his mother not to keep his room for him, he is no longer a boy. Frank Delaney asks whether there is wheat in France every year.\nMarguerite closes the tin. She does not know how many of them made it home. She knows that for four years they all heard the same things: the whistle, the rain, the mud and the silence afterwards."
+ },
+ "misiones": [
+  {
+   "formato": 1,
+   "id": "gran_guerra_cartas_1",
+   "nombre": {
+    "es": "Nochebuena en Flandes",
+    "en": "Christmas Eve in Flanders"
+   },
+   "plantilla": "defensa",
+   "mapa": "gran_guerra_passchendaele",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "gran_guerra_passchendaele",
+    "orden": 334,
+    "nombre": "Passchendaele",
+    "descripcion": "Octubre y noviembre de 1917. Tres meses de lluvia han convertido Flandes en un mar de barro y de cráteres llenos de agua. Los canadienses suben hacia las ruinas del pueblo entre fortines de hormigón.",
+    "guerra": "primera_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "ruinas",
+    "tamano": 1300,
+    "semilla": 1026,
+    "relieve": 0.35,
+    "num_banderas": 7,
+    "num_pueblos": 2,
+    "vegetacion": 0.05,
+    "aviacion": true,
+    "armada": false,
+    "blindados": false,
+    "nombres_banderas": [
+     "Gravenstafel",
+     "Granja Waterloo",
+     "Bellevue",
+     "Crest Farm",
+     "Meetcheele",
+     "Iglesia de Passchendaele",
+     "Goudberg"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Imperio británico (Cuerpo canadiense)",
+      "nacion": "gg_imperio_britanico"
+     },
+     "B": {
+      "nombre": "Imperio alemán",
+      "nacion": "gg_alemania",
+      "vehiculos": {
+       "caza": "gg_fokker_dr1"
+      }
+     }
+    },
+    "nombres_pueblos": [
+     "Passchendaele",
+     "Zonnebeke"
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "facil",
+   "bots": {
+    "A": 7,
+    "B": 5
+   },
+   "tickets": {
+    "A": 210,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "defender",
+     "bandera": 0,
+     "segundos": 120
+    },
+    {
+     "tipo": "proteger",
+     "bandera": 0,
+     "segundos": 150,
+     "vida": 900,
+     "clase_objetivo": "deposito",
+     "nombre_objetivo": "Nuestro depósito de munición"
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 12
+    }
+   ],
+   "semilla": 3101,
+   "briefing": {
+    "es": "Saliente de Ypres, diciembre de 1914, de noche y con niebla. Defiende tu tramo de trinchera británica de una incursión alemana: aguanta en tus posiciones, protege el depósito de munición y rechaza a los atacantes. Escucha el barro y las alambradas: el enemigo se oye antes de verse.",
+    "en": "Ypres salient, December 1914, at night and in fog. Defend your stretch of British trench against a German raid: hold your positions, protect the ammunition dump and drive off the attackers. Listen to the mud and the wire: you will hear the enemy before you see him."
+   },
+   "hora": "noche",
+   "clima": "niebla",
+   "capitulo": {
+    "es": "Capítulo 1",
+    "en": "Chapter 1"
+   },
+   "narracion_inicio": {
+    "es": "Saliente de Ypres, 23 de diciembre de 1914. El agua de la trinchera llega a los tobillos y está helada. Se oye el chapoteo de las botas, el goteo de los sacos terreros y, cada pocos minutos, el siseo de una bengala que sube y lo pinta todo de blanco.\nThomas Hale escribe con el lápiz atado a una cuerda para no perderlo en el barro. «Querida madre: aquí la guerra no se parece a los carteles. Se parece a una zanja muy larga llena de agua.»\nEl cabo Briggs le quita el lápiz de las manos. «Guárdalo, Tommy. Dicen que los de enfrente están moviendo gente. Puede que intenten una incursión antes de las fiestas.»\nLa niebla ha bajado sobre la tierra de nadie. A setenta metros, en la trinchera alemana, alguien tose. Un cazo golpea contra una lata. Luego, nada.\nEl teniente pasa agachado por el parapeto y repite en voz baja la misma orden a cada hombre. «Fusil cargado, bayoneta calada, y ni una cerilla. Si vienen, que nos encuentren despiertos.»\nThomas apoya la mejilla en la culata fría del Lee-Enfield y escucha. Tiene veintidós años y lleva tres semanas en Flandes.",
+    "en": "Ypres salient, 23 December 1914. The water in the trench is ankle-deep and freezing. You can hear the slosh of boots, the drip of sandbags and, every few minutes, the hiss of a flare climbing and painting everything white.\nThomas Hale writes with a pencil tied to a string so he won't lose it in the mud. “Dear Mother: the war out here doesn't look like the posters. It looks like a very long ditch full of water.”\nCorporal Briggs takes the pencil out of his hands. “Put it away, Tommy. They say the lot opposite are moving men about. They might try a raid before the holidays.”\nFog has settled over no man's land. Seventy yards away, in the German trench, someone coughs. A mess tin knocks against a can. Then nothing.\nThe lieutenant moves along the parapet, bent double, repeating the same order quietly to every man. “Rifle loaded, bayonet fixed, and not a single match. If they come, let them find us awake.”\nThomas rests his cheek on the cold stock of his Lee-Enfield and listens. He is twenty-two years old and has been in Flanders for three weeks."
+   },
+   "narracion_fin": {
+    "es": "La incursión no volvió. A la noche siguiente, Nochebuena, en el parapeto alemán aparecieron pequeñas luces: velas sobre arbolitos. Alguien empezó a cantar «Stille Nacht» y, al terminar, los británicos aplaudieron y contestaron con un villancico propio. Por la mañana, hombres de los dos lados salieron sin armas a la tierra de nadie. Cambiaron tabaco, botones y fotografías, y enterraron juntos a sus muertos. Thomas escribió que alguien trajo un balón. «Nadie llevaba la cuenta de los goles, madre.»",
+    "en": "The raid did not come back. The following night, Christmas Eve, small lights appeared on the German parapet: candles on little trees. Someone began singing «Stille Nacht» and when it ended the British applauded and answered with a carol of their own. In the morning, men from both sides walked out unarmed into no man's land. They swapped tobacco, buttons and photographs, and buried their dead together. Thomas wrote that someone brought a football. “Nobody kept count of the goals, Mother.”"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "gran_guerra_cartas_2",
+   "nombre": {
+    "es": "Fleury",
+    "en": "Fleury"
+   },
+   "plantilla": "asalto",
+   "mapa": "gran_guerra_verdun",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "gran_guerra_verdun",
+    "orden": 330,
+    "nombre": "Verdún: el fuerte de Douaumont",
+    "descripcion": "Octubre de 1916. Tras ocho meses de batalla, los franceses salen entre la niebla a recuperar el fuerte de Douaumont: un paisaje lunar de cráteres, barro, alambradas y pueblos borrados del mapa.",
+    "guerra": "primera_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "ruinas",
+    "tamano": 1200,
+    "semilla": 1916,
+    "relieve": 0.55,
+    "num_banderas": 7,
+    "num_pueblos": 2,
+    "vegetacion": 0.1,
+    "aviacion": true,
+    "armada": false,
+    "blindados": false,
+    "nombres_banderas": [
+     "Fuerte de Souville",
+     "Fleury-devant-Douaumont",
+     "Obra de Thiaumont",
+     "Bosque de la Caillette",
+     "Barranco de la Dama",
+     "Fuerte de Douaumont",
+     "Pueblo de Douaumont"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Francia",
+      "nacion": "gg_francia",
+      "vehiculos": {
+       "caza": "gg_nieuport_17"
+      }
+     },
+     "B": {
+      "nombre": "Imperio alemán",
+      "nacion": "gg_alemania",
+      "vehiculos": {
+       "caza": "gg_albatros_d2"
+      }
+     }
+    },
+    "nombres_pueblos": [
+     "Fleury-devant-Douaumont",
+     "Douaumont"
+    ]
+   },
+   "equipo_jugador": "B",
+   "dificultad": "normal",
+   "bots": {
+    "B": 9,
+    "A": 10
+   },
+   "tickets": {
+    "B": 150,
+    "A": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "capturar",
+     "bandera": 5
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 3
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 4
+    },
+    {
+     "tipo": "defender",
+     "bandera": 4,
+     "segundos": 90
+    }
+   ],
+   "semilla": 3102,
+   "briefing": {
+    "es": "Verdún, junio de 1916. Juegas en el bando alemán, en la ofensiva sobre Fleury y Thiaumont. Avanza de cráter en cráter y toma una a una las posiciones francesas; después, aguanta la última contra el contraataque. Las ametralladoras Hotchkiss barren los bordes de los cráteres: muévete agachado.",
+    "en": "Verdun, June 1916. You play on the German side, in the offensive on Fleury and Thiaumont. Move from crater to crater and take the French positions one by one; then hold the last one against the counter-attack. The Hotchkiss guns sweep the crater rims: keep low."
+   },
+   "hora": "dia",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 2",
+    "en": "Chapter 2"
+   },
+   "narracion_inicio": {
+    "es": "Verdún, 23 de junio de 1916. Hace calor. Desde antes del amanecer, la artillería no ha callado ni un minuto, y el aire vibra como el cristal de una ventana a punto de romperse. Huele a tierra removida, a pólvora y a algo peor que nadie nombra.\nEl cabo Paul Weidner cuenta las granadas de mango que lleva al cinturón. Cuatro. Le tiemblan un poco los dedos, así que vuelve a contarlas. Su compañero, el soldado Kessler, bebe el último trago de la cantimplora. «Ni una gota más hasta Fleury», dice, y se ríe sin ganas.\nDelante no hay campo, ni camino, ni árboles. Hay cráteres que se tocan unos con otros, llenos de agua verde, y entre ellos lo que queda de un pueblo que se llamaba Fleury-devant-Douaumont.\nEl sargento mira el reloj. «Cuando calle la artillería, saltamos. Cráter a cráter. Nadie se para a ayudar a nadie hasta llegar al pueblo. Lo siento, muchachos. Es la orden.»\nPaul se guarda en el bolsillo del pecho la última carta de su madre. Luego, de repente, los cañones dejan de sonar y el silencio pesa más que el ruido.",
+    "en": "Verdun, 23 June 1916. It is hot. Since before dawn the artillery has not stopped for a single minute, and the air trembles like a window pane about to shatter. It smells of churned earth, of powder and of something worse that nobody names.\nCorporal Paul Weidner counts the stick grenades on his belt. Four. His fingers shake a little, so he counts them again. His comrade, Private Kessler, drinks the last mouthful from his canteen. “Not another drop until Fleury,” he says, and laughs without meaning it.\nAhead there are no fields, no road, no trees. There are craters touching one another, full of green water, and between them what is left of a village once called Fleury-devant-Douaumont.\nThe sergeant checks his watch. “When the guns stop, we go. Crater to crater. Nobody stops to help anybody until we reach the village. I'm sorry, lads. Those are the orders.”\nPaul tucks his mother's last letter into his breast pocket. Then, suddenly, the guns fall silent, and the silence weighs more than the noise."
+   },
+   "narracion_fin": {
+    "es": "Al anochecer, lo que fue Fleury es alemán. Mañana quizá vuelva a ser francés: el pueblo cambiará de manos dieciséis veces antes de desaparecer del todo. Paul encuentra a Kessler sentado en un cráter, vivo, mirándose las botas. Esa noche escribe a su madre a la luz de un cabo de vela. «Hemos avanzado, dicen. Yo no sé si esto es avanzar. Solo sé que hoy he tenido suerte. Y que los franceses de enfrente también tienen madre.»",
+    "en": "By nightfall, what was Fleury is German. Tomorrow it may be French again: the village will change hands sixteen times before vanishing altogether. Paul finds Kessler sitting in a crater, alive, staring at his boots. That night he writes to his mother by the light of a candle stub. “We have advanced, they say. I don't know if this is advancing. I only know that today I was lucky. And that the Frenchmen opposite have mothers too.”"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "gran_guerra_cartas_3",
+   "nombre": {
+    "es": "El primero de julio",
+    "en": "The First of July"
+   },
+   "plantilla": "asalto",
+   "mapa": "gran_guerra_somme",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "gran_guerra_somme",
+    "orden": 331,
+    "nombre": "El Somme: Beaumont-Hamel",
+    "descripcion": "1 de julio de 1916, siete y media de la mañana. Los silbatos suenan a lo largo de veinte kilómetros de trincheras. En Beaumont-Hamel, el Regimiento de Terranova sale al descubierto hacia la cresta de Hawthorn.",
+    "guerra": "primera_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "",
+    "tamano": 1200,
+    "semilla": 1701,
+    "relieve": 0.45,
+    "num_banderas": 7,
+    "num_pueblos": 2,
+    "vegetacion": 0.25,
+    "aviacion": true,
+    "armada": false,
+    "blindados": false,
+    "nombres_banderas": [
+     "Auchonvillers",
+     "Trinchera de Saint John's Road",
+     "El árbol del peligro",
+     "Cresta de Hawthorn",
+     "Barranco en Y",
+     "Beaumont-Hamel",
+     "Beaucourt-sur-l'Ancre"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Imperio británico",
+      "nacion": "gg_imperio_britanico",
+      "vehiculos": {
+       "caza": "gg_nieuport_17"
+      }
+     },
+     "B": {
+      "nombre": "Imperio alemán",
+      "nacion": "gg_alemania",
+      "vehiculos": {
+       "caza": "gg_albatros_d2"
+      }
+     }
+    },
+    "nombres_pueblos": [
+     "Auchonvillers",
+     "Beaumont-Hamel"
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "normal",
+   "bots": {
+    "A": 10,
+    "B": 12
+   },
+   "tickets": {
+    "A": 150,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "capturar",
+     "bandera": 1
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 2
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 4
+    },
+    {
+     "tipo": "defender",
+     "bandera": 4,
+     "segundos": 90
+    }
+   ],
+   "semilla": 3103,
+   "briefing": {
+    "es": "Primer día de la batalla del Somme, 1 de julio de 1916. Con el Regimiento de Terranova, sal de la trinchera de Saint John's Road y avanza hacia la cresta de Hawthorn y el barranco en Y. Toma las posiciones alemanas una tras otra y aguanta la última. Las ametralladoras alemanas están intactas: usa los cráteres y no te quedes de pie.",
+    "en": "First day of the Battle of the Somme, 1 July 1916. With the Newfoundland Regiment, leave St John's Road trench and advance towards Hawthorn Ridge and Y Ravine. Take the German positions one after another and hold the last. The German machine guns are untouched: use the craters and don't stay on your feet."
+   },
+   "hora": "dia",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 3",
+    "en": "Chapter 3"
+   },
+   "narracion_inicio": {
+    "es": "El Somme, 1 de julio de 1916. Es una mañana de verano preciosa. Se oyen alondras. A las siete y veinte, una mina enorme estalla bajo la cresta de Hawthorn y la tierra entera se levanta y vuelve a caer como una lluvia de piedras.\nEl Regimiento de Terranova espera en la trinchera de apoyo de Saint John's Road, detrás de la primera línea. Michael Walsh tiene diecinueve años y nunca ha visto un árbol tan grande como los de su isla, pero se fija en uno pequeño, retorcido, en mitad del campo. Los hombres lo llaman el árbol del peligro.\nA las nueve y cuarto llega la orden. No hay sitio en las trincheras de delante, llenas de heridos, así que el regimiento saldrá a campo abierto desde atrás y tendrá que cruzar sus propias alambradas.\nEl capitán se ajusta el casco. «Muchachos de Terranova: despacio, en línea, como en los ejercicios. Allí delante no debe quedar nadie.»\nMichael piensa en el puerto de Saint John's, en las gaviotas y en el olor del bacalao secándose al sol. Luego suena el silbato.",
+    "en": "The Somme, 1 July 1916. It is a beautiful summer morning. Skylarks are singing. At twenty past seven a huge mine explodes beneath Hawthorn Ridge and the whole earth rises and falls back like a rain of stones.\nThe Newfoundland Regiment waits in the support trench at St John's Road, behind the front line. Michael Walsh is nineteen and has never seen trees as big as the ones on his island, but he notices a small, twisted one in the middle of the field. The men call it the Danger Tree.\nAt a quarter past nine the order arrives. There is no room in the forward trenches, packed with wounded, so the regiment will go over in the open from behind and will have to cross its own wire.\nThe captain straightens his helmet. “Newfoundland boys: steady, in line, just like on exercise. There shouldn't be anyone left over there.”\nMichael thinks of St John's harbour, of the gulls and the smell of cod drying in the sun. Then the whistle blows."
+   },
+   "narracion_fin": {
+    "es": "Michael llegó más lejos que casi nadie aquel día. De los ochocientos hombres del regimiento que salieron por la mañana, solo sesenta y ocho respondieron a la lista al día siguiente. Beaumont-Hamel no se tomó hasta noviembre. En Terranova, el 1 de julio sigue siendo un día de recuerdo. Michael dictó una carta muy corta desde una cama de hospital. «Estoy vivo. Decidle a padre que el mar es más fácil. Y que no me esperen para la temporada del bacalao.»",
+    "en": "Michael got further than almost anyone that day. Of the eight hundred men of the regiment who went over that morning, only sixty-eight answered the roll call the next day. Beaumont-Hamel was not taken until November. In Newfoundland, the first of July is still a day of remembrance. Michael dictated a very short letter from a hospital bed. “I'm alive. Tell Father the sea is easier. And not to wait for me for the cod season.”"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "gran_guerra_cartas_4",
+   "nombre": {
+    "es": "La niebla de Douaumont",
+    "en": "The Fog at Douaumont"
+   },
+   "plantilla": "asalto",
+   "mapa": "gran_guerra_verdun",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "gran_guerra_verdun",
+    "orden": 330,
+    "nombre": "Verdún: el fuerte de Douaumont",
+    "descripcion": "Octubre de 1916. Tras ocho meses de batalla, los franceses salen entre la niebla a recuperar el fuerte de Douaumont: un paisaje lunar de cráteres, barro, alambradas y pueblos borrados del mapa.",
+    "guerra": "primera_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "ruinas",
+    "tamano": 1200,
+    "semilla": 1916,
+    "relieve": 0.55,
+    "num_banderas": 7,
+    "num_pueblos": 2,
+    "vegetacion": 0.1,
+    "aviacion": true,
+    "armada": false,
+    "blindados": false,
+    "nombres_banderas": [
+     "Fuerte de Souville",
+     "Fleury-devant-Douaumont",
+     "Obra de Thiaumont",
+     "Bosque de la Caillette",
+     "Barranco de la Dama",
+     "Fuerte de Douaumont",
+     "Pueblo de Douaumont"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Francia",
+      "nacion": "gg_francia",
+      "vehiculos": {
+       "caza": "gg_nieuport_17"
+      }
+     },
+     "B": {
+      "nombre": "Imperio alemán",
+      "nacion": "gg_alemania",
+      "vehiculos": {
+       "caza": "gg_albatros_d2"
+      }
+     }
+    },
+    "nombres_pueblos": [
+     "Fleury-devant-Douaumont",
+     "Douaumont"
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "normal",
+   "bots": {
+    "A": 10,
+    "B": 12
+   },
+   "tickets": {
+    "A": 150,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "capturar",
+     "bandera": 1
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 2
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 3
+    },
+    {
+     "tipo": "defender",
+     "bandera": 3,
+     "segundos": 90
+    }
+   ],
+   "semilla": 3104,
+   "briefing": {
+    "es": "Verdún, 24 de octubre de 1916. Con la infantería colonial francesa, avanza en la niebla detrás de la barrera de artillería y recupera el fuerte de Douaumont: toma las posiciones alemanas en orden y aguanta en la última. La niebla te esconde a ti, pero también al enemigo: guíate por el oído.",
+    "en": "Verdun, 24 October 1916. With the French colonial infantry, advance through the fog behind the creeping barrage and retake Fort Douaumont: capture the German positions in order and hold the last. The fog hides you, but it hides the enemy too: let your ears guide you."
+   },
+   "hora": "dia",
+   "clima": "niebla",
+   "capitulo": {
+    "es": "Capítulo 4",
+    "en": "Chapter 4"
+   },
+   "narracion_inicio": {
+    "es": "Verdún, 24 de octubre de 1916. Una niebla espesa como la leche cubre la colina. No se ve a diez pasos, pero se oye todo: el zumbido de los proyectiles franceses que pasan por encima, el golpe sordo de los grandes obuses de cuatrocientos que caen sobre el fuerte, la respiración de los hombres alrededor.\nLucien Ferrand, del Regimiento de Infantería Colonial de Marruecos, se ajusta las correas del macuto. A su lado hay tiradores senegaleses y un batallón somalí que no habla su idioma, pero todos esperan lo mismo: la señal.\nEl sargento Bouvier, un bretón que no se quita nunca la pipa apagada de la boca, habla bajo. «Ocho meses llevan los alemanes ahí dentro. Hoy lo recuperamos. La artillería avanza delante de nosotros; nosotros, detrás, pegados a ella. Si os quedáis atrás, os quedáis solos.»\nLucien se acuerda de la enfermera de Bar-le-Duc, la que le escribió a su madre cuando él no podía. Le prometió una carta desde el fuerte. Se santigua sin que nadie lo vea. Luego, la niebla se llena de silbatos.",
+    "en": "Verdun, 24 October 1916. A fog as thick as milk covers the hill. You cannot see ten paces, but you can hear everything: the hum of French shells passing overhead, the dull thud of the huge four-hundred-millimetre howitzer shells falling on the fort, the breathing of the men around you.\nLucien Ferrand, of the Moroccan Colonial Infantry Regiment, tightens the straps of his pack. Beside him are Senegalese riflemen and a Somali battalion who do not speak his language, but they are all waiting for the same thing: the signal.\nSergeant Bouvier, a Breton who never takes his cold pipe out of his mouth, speaks quietly. “The Germans have been in there eight months. Today we take it back. The barrage moves forward ahead of us; we follow right behind it. Fall back and you're on your own.”\nLucien remembers the nurse at Bar-le-Duc, the one who wrote to his mother when he could not. He promised her a letter from the fort. He crosses himself where nobody can see. Then the fog fills with whistles."
+   },
+   "narracion_fin": {
+    "es": "A media tarde, la bandera vuelve a ondear sobre Douaumont. Dentro del fuerte, en los pasillos de hormigón, los prisioneros alemanes salen con las manos en alto, tan grises de polvo como los franceses. Lucien se sienta en una escalera húmeda y escribe a Marguerite con un lápiz prestado. «Estoy en el fuerte. La niebla huele a hierro. Hemos vuelto al punto de febrero, y han muerto tantos para volver aquí.»",
+    "en": "By mid-afternoon the flag is flying over Douaumont again. Inside the fort, in the concrete corridors, German prisoners come out with their hands up, as grey with dust as the French. Lucien sits on a damp stairway and writes to Marguerite with a borrowed pencil. “I'm in the fort. The fog smells of iron. We are back where we were in February, and so many have died to get back here.”"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "gran_guerra_cartas_5",
+   "nombre": {
+    "es": "Los fortines",
+    "en": "The Pillboxes"
+   },
+   "plantilla": "defensa",
+   "mapa": "gran_guerra_passchendaele",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "gran_guerra_passchendaele",
+    "orden": 334,
+    "nombre": "Passchendaele",
+    "descripcion": "Octubre y noviembre de 1917. Tres meses de lluvia han convertido Flandes en un mar de barro y de cráteres llenos de agua. Los canadienses suben hacia las ruinas del pueblo entre fortines de hormigón.",
+    "guerra": "primera_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "ruinas",
+    "tamano": 1300,
+    "semilla": 1026,
+    "relieve": 0.35,
+    "num_banderas": 7,
+    "num_pueblos": 2,
+    "vegetacion": 0.05,
+    "aviacion": true,
+    "armada": false,
+    "blindados": false,
+    "nombres_banderas": [
+     "Gravenstafel",
+     "Granja Waterloo",
+     "Bellevue",
+     "Crest Farm",
+     "Meetcheele",
+     "Iglesia de Passchendaele",
+     "Goudberg"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Imperio británico (Cuerpo canadiense)",
+      "nacion": "gg_imperio_britanico"
+     },
+     "B": {
+      "nombre": "Imperio alemán",
+      "nacion": "gg_alemania",
+      "vehiculos": {
+       "caza": "gg_fokker_dr1"
+      }
+     }
+    },
+    "nombres_pueblos": [
+     "Passchendaele",
+     "Zonnebeke"
+    ]
+   },
+   "equipo_jugador": "B",
+   "dificultad": "dificil",
+   "bots": {
+    "B": 10,
+    "A": 15
+   },
+   "tickets": {
+    "B": 112,
+    "A": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "defender",
+     "bandera": 6,
+     "segundos": 120
+    },
+    {
+     "tipo": "proteger",
+     "bandera": 6,
+     "segundos": 150,
+     "vida": 900,
+     "clase_objetivo": "deposito",
+     "nombre_objetivo": "Nuestro depósito de munición"
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 12
+    }
+   ],
+   "semilla": 3105,
+   "briefing": {
+    "es": "Passchendaele, octubre de 1917. Juegas en el bando alemán, defendiendo los fortines de hormigón de la cresta bajo la lluvia. Aguanta tu posición, protege el depósito de munición y rechaza el asalto canadiense. El barro frena a todos: escucha los chapoteos para saber por dónde llegan.",
+    "en": "Passchendaele, October 1917. You play on the German side, defending the concrete pillboxes on the ridge in the rain. Hold your position, protect the ammunition dump and repel the Canadian assault. The mud slows everyone down: listen for the splashing to know where they are coming from."
+   },
+   "hora": "dia",
+   "clima": "lluvia",
+   "capitulo": {
+    "es": "Capítulo 5",
+    "en": "Chapter 5"
+   },
+   "narracion_inicio": {
+    "es": "Flandes, 30 de octubre de 1917. Llueve desde agosto. Dentro del fortín de hormigón, el agua llega por las rodillas y la lluvia golpea el techo como grava. Por la tronera solo se ve barro: un mar marrón de cráteres llenos de agua donde un hombre puede ahogarse sin que nadie le haya disparado.\nPaul Weidner ya no es el chico de Verdún. Es cabo, tiene a seis hombres a su cargo y una MG 08 que hay que limpiar cada hora porque el barro se mete en todo.\nEl más joven, Franz, de dieciocho años, mira por la tronera con los prismáticos. «Cabo, ahí abajo se mueve gente. Muchos. Llevan capotes con algo en el hombro… ¿hojas de arce?»\n«Canadienses», dice Paul. «Ya tomaron la colina de Vimy. No se cansan.»\nLlega un corredor empapado, sin aliento, con la orden escrita a lápiz. Hay que aguantar el fortín hasta el relevo. No dice cuándo será el relevo.\nPaul reparte los cargadores y la última lata de café frío. «Despacio y en ráfagas cortas. Y si el barro se traga a alguien, gritad. Aquí nadie se queda en un cráter solo.»",
+    "en": "Flanders, 30 October 1917. It has rained since August. Inside the concrete pillbox the water is knee-deep and the rain hammers the roof like gravel. Through the loophole there is nothing but mud: a brown sea of water-filled craters where a man can drown without anyone having shot at him.\nPaul Weidner is no longer the boy from Verdun. He is a corporal with six men in his charge and an MG 08 that has to be cleaned every hour because the mud gets into everything.\nThe youngest, Franz, eighteen years old, looks through the loophole with the binoculars. “Corporal, there's movement down there. Lots of them. Their greatcoats have something on the shoulder… maple leaves?”\n“Canadians,” says Paul. “They took Vimy Ridge. They don't get tired.”\nA runner arrives, soaked and breathless, with the order written in pencil. Hold the pillbox until relieved. It does not say when the relief will come.\nPaul hands out the belts and the last tin of cold coffee. “Slowly, short bursts. And if the mud swallows anyone, shout. Nobody stays alone in a crater here.”"
+   },
+   "narracion_fin": {
+    "es": "Al caer la tarde llega el relevo, cubierto de barro hasta el pecho. El fortín ha aguantado un día más. Una semana después, los canadienses entrarán en las ruinas de Passchendaele, y meses más tarde todo ese terreno se volverá a perder y a ganar. Paul escribe a su madre en una hoja mojada. «No me guardes la habitación como estaba. Ya no soy un niño. Guárdame solo un sitio en la mesa.»",
+    "en": "At dusk the relief arrives, plastered in mud to the chest. The pillbox has held for one more day. A week later the Canadians will enter the ruins of Passchendaele, and months later all that ground will be lost and won again. Paul writes to his mother on a wet sheet of paper. “Don't keep my room the way it was. I'm not a boy any more. Just keep me a place at the table.”"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "gran_guerra_cartas_6",
+   "nombre": {
+    "es": "El campo de trigo",
+    "en": "The Wheat Field"
+   },
+   "plantilla": "asalto",
+   "mapa": "gran_guerra_belleau",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "gran_guerra_belleau",
+    "orden": 333,
+    "nombre": "El bosque de Belleau",
+    "descripcion": "Junio de 1918. La 4.ª Brigada de Marines cruza un campo de trigo bajo el fuego de las ametralladoras para entrar en un bosque de rocas y árboles rotos que tardará tres semanas en tomar.",
+    "guerra": "primera_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "bocage",
+    "tamano": 1100,
+    "semilla": 1806,
+    "relieve": 0.4,
+    "num_banderas": 7,
+    "num_pueblos": 3,
+    "vegetacion": 0.85,
+    "aviacion": true,
+    "armada": false,
+    "blindados": false,
+    "nombres_banderas": [
+     "Lucy-le-Bocage",
+     "Cota 142",
+     "El campo de trigo",
+     "Linde sur del bosque",
+     "Bosque de Belleau",
+     "Bouresches",
+     "Torcy"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Estados Unidos",
+      "nacion": "gg_eeuu"
+     },
+     "B": {
+      "nombre": "Imperio alemán",
+      "nacion": "gg_alemania"
+     }
+    },
+    "nombres_pueblos": [
+     "Lucy-le-Bocage",
+     "Bouresches",
+     "Belleau"
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "dificil",
+   "bots": {
+    "A": 12,
+    "B": 18
+   },
+   "tickets": {
+    "A": 112,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "capturar",
+     "bandera": 1
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 2
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 3
+    },
+    {
+     "tipo": "defender",
+     "bandera": 3,
+     "segundos": 90
+    }
+   ],
+   "semilla": 3106,
+   "briefing": {
+    "es": "Bosque de Belleau, junio de 1918. Con la 4.ª Brigada de Marines, cruza el campo de trigo y entra en el bosque: toma las posiciones alemanas una a una y aguanta la última. El trigo te esconde, pero no para las balas; en el bosque, las rocas y los árboles rotos son tu cobertura.",
+    "en": "Belleau Wood, June 1918. With the 4th Marine Brigade, cross the wheat field and enter the wood: take the German positions one by one and hold the last. The wheat hides you but won't stop bullets; in the wood, the boulders and shattered trees are your cover."
+   },
+   "hora": "dia",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 6",
+    "en": "Chapter 6"
+   },
+   "narracion_inicio": {
+    "es": "Bosque de Belleau, 6 de junio de 1918. El trigo llega a la cintura y se mueve con el viento con un rumor suave, como el mar. Más allá del campo, el bosque es una mancha oscura de rocas y árboles, y entre los árboles esperan las ametralladoras alemanas.\nEl sargento Frank Delaney, del 5.º Regimiento de Marines, se tumba entre las espigas y escucha. Un pájaro. Un avión muy alto. El chasquido metálico de un cerrojo, lejos, a la izquierda.\nLos franceses que se retiraban por la carretera de París les dijeron hace días que dieran media vuelta, que todo estaba perdido. Un oficial de marines contestó que acababan de llegar. Desde entonces, nadie ha dado un paso atrás.\nEl soldado Ruiz, un chico de Texas, se aprieta el casco. «Sargento, ¿cuánto falta hasta los árboles?»\n«Cuatrocientos metros de trigo», dice Frank. «Andando, no corriendo. Y disparando a lo que veáis, como en el campo de tiro.»\nSuena el silbato. La línea de marines se levanta del trigo al mismo tiempo, como una ola, y empieza a caminar hacia el bosque.",
+    "en": "Belleau Wood, 6 June 1918. The wheat is waist-high and moves in the wind with a soft murmur, like the sea. Beyond the field, the wood is a dark mass of boulders and trees, and among the trees the German machine guns are waiting.\nSergeant Frank Delaney of the 5th Marine Regiment lies down among the stalks and listens. A bird. An aeroplane very high up. The metallic click of a bolt, far off to the left.\nDays ago, French troops retreating along the Paris road told them to turn back, that all was lost. A marine officer answered that they had only just arrived. Since then nobody has taken a step back.\nPrivate Ruiz, a kid from Texas, pulls his helmet down. “Sergeant, how far to the trees?”\n“Four hundred yards of wheat,” says Frank. “Walking, not running. And shoot at whatever you see, just like on the range.”\nThe whistle blows. The line of marines rises from the wheat all at once, like a wave, and starts walking towards the wood."
+   },
+   "narracion_fin": {
+    "es": "El bosque de Belleau tardó tres semanas en caer. Cuando por fin quedó despejado, a finales de junio, el ejército francés le cambió el nombre: Bosque de la Brigada de Marines. Frank escribió desde un hospital de campaña. «En casa nos llamarán héroes. Aquí solo éramos hombres en un campo de trigo. Ruiz vuelve a casa con un solo brazo. ¿Crece trigo en Francia todos los años, aunque pase esto?»",
+    "en": "Belleau Wood took three weeks to fall. When it was finally cleared, at the end of June, the French army renamed it: the Wood of the Marine Brigade. Frank wrote from a field hospital. “At home they'll call us heroes. Here we were just men in a wheat field. Ruiz is going home with one arm. Does wheat grow in France every year, even after this?”"
+   }
+  }
+ ]
+}

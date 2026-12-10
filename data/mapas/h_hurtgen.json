@@ -1,0 +1,61 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_hurtgen",
+ "orden": 107,
+ "nombre": "Bosque de Hürtgen",
+ "descripcion": "Otoño de 1944. Un bosque de abetos tan denso que la artillería revienta en las copas.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "nieve",
+ "tamano": 1100,
+ "semilla": 6803,
+ "relieve": 0.7,
+ "num_banderas": 5,
+ "num_pueblos": 2,
+ "vegetacion": 1.0,
+ "aviacion": false,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Germeter",
+  "Vossenack",
+  "El barranco del Kall",
+  "Kommerscheidt",
+  "Schmidt"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Estados Unidos",
+   "nacion": "eeuu"
+  },
+  "B": {
+   "nombre": "Alemania",
+   "nacion": "alemania"
+  }
+ },
+ "nombres_pueblos": [
+  "Vossenack",
+  "Schmidt"
+ ],
+ "aniversario": "1944-11-02",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "El barranco del Kall",
+   "nombre": "El sendero del Kall",
+   "texto": "Un camino de carros demasiado estrecho para los tanques, que se despeñaban por la ladera."
+  }
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "lluvia",
+  "estados": {
+   "lluvia": 3,
+   "niebla": 3,
+   "nieve": 2
+  }
+ }
+}

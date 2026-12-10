@@ -1,0 +1,502 @@
+"""Movimiento de los vehículos: terrestres de ruedas y de cadenas, barcos, aviones y emplazamientos fijos.
+
+Física de juego, coherente y aprendible de oído, no un simulador: los aviones vuelan de verdad (sustentación por
+velocidad, pérdida, alabeo que hace girar, despegue y aterrizaje con condiciones), los barcos solo van por agua con
+su calado y la lancha puede varar en la playa, y los terrestres respetan pendientes, agua, edificios y obstáculos.
+"""
+from __future__ import annotations
+
+import math
+from typing import TYPE_CHECKING
+
+from ..mundo import geometria as geo
+from ..mundo.mapa import NIVEL_MAR
+from . import datos
+from .entidades import Entrada, Vehiculo, distancia
+
+if TYPE_CHECKING:
+	from .simulacion import Simulacion
+
+G = 9.81
+VEL_TORRETA = {"tanque": 40, "jeep": 140, "blindado": 120, "destructor": 30, "lancha": 120, "antiaereo": 90, "artilleria": 25,
+			   "ametralladora_fija": 120, "bombardero": 90, "caza": 0}
+LIMITES_ELEVACION = {"canon": (-8, 22), "ametralladora": (-15, 50), "antiaereo": (-5, 85), "artilleria": (3, 65), "bomba": (-90, 0)}
+
+
+def apuntar(sim: "Simulacion", v: Vehiculo, s, e: Entrada, dt: float) -> None:
+	"""Mueve la torreta del asiento con las flechas (giro_delta y cabeceo_delta), con su velocidad máxima."""
+	ads = v.datos.get("asientos", [])
+	if s.asiento >= len(ads):
+		return
+	ad = ads[s.asiento]
+	a = v.asientos[s.asiento]
+	if not ad.get("torreta"):
+		a.rumbo, a.cabeceo = v.rumbo, v.cabeceo
+		return
+	limite = VEL_TORRETA.get(v.tipo, VEL_TORRETA.get(datos.tipo_base(v.tipo), 60)) * max(dt, 1 / 30) * 1.5
+	a.rumbo = geo.norm_rumbo(a.rumbo + geo.limitar(e.giro_delta, -limite, limite))
+	r = a.ranura
+	arq = r.datos.get("arquetipo", "ametralladora") if r else "ametralladora"
+	lo, hi = LIMITES_ELEVACION.get(arq, (-15, 50))
+	a.cabeceo = geo.limitar(a.cabeceo + geo.limitar(e.cabeceo_delta, -limite, limite), lo, hi)
+
+
+def _conductor(sim, v: Vehiculo):
+	if not v.asientos:
+		return None
+	sid = v.asientos[0].ocupante
+	return sim.soldados.get(sid) if sid is not None else None
+
+
+def paso(sim: "Simulacion", v: Vehiculo, dt: float) -> None:
+	if v.destruido:
+		_reaparecer_si_toca(sim, v)
+		return
+	cat = v.categoria
+	if cat == "fijo":
+		if v.tipo == "portaaviones" and v.vida <= 0:
+			sim.destruir_vehiculo(v)
+		return
+	ocupado = bool(v.ocupantes())
+	if not ocupado:
+		lejos = math.hypot(v.pos[0] - v.origen["pos"][0], v.pos[1] - v.origen["pos"][1]) > 40
+		v.t_abandonado = v.t_abandonado + dt if lejos else 0.0
+		if v.t_abandonado > 150 or (cat == "aire" and not v.en_suelo):
+			if cat == "aire" and not v.en_suelo:
+				(_paso_helicoptero if v.datos.get("locomocion") == "helicoptero" else _paso_aire)(sim, v, Entrada(), dt)   # sin piloto, cae
+				return
+			sim.evento("vehiculo_recogido", vehiculo=v.id, pos=list(v.pos))
+			_reiniciar(sim, v)
+			return
+	c = _conductor(sim, v)
+	e = c.entrada if c is not None else Entrada()
+	if v.en_llamas and sim.ticks % 30 == 0:
+		v.vida -= v.vida_max * 0.015
+		if v.vida <= 0:
+			sim.destruir_vehiculo(v, sim.soldados.get(v.ultimo_atacante) if v.ultimo_atacante else None)
+			return
+	if cat == "tierra":
+		_paso_tierra(sim, v, e, dt)
+	elif cat == "agua":
+		_paso_agua(sim, v, e, dt)
+	elif cat == "aire" and v.datos.get("locomocion") == "helicoptero":
+		_paso_helicoptero(sim, v, e, dt)
+	elif cat == "aire":
+		_paso_aire(sim, v, e, dt)
+
+
+def _volante(v: Vehiculo, e: Entrada) -> float:
+	ads = v.datos.get("asientos", [{}])
+	if ads and ads[0].get("torreta"):
+		return e.lateral
+	return e.lateral if abs(e.lateral) > 0.05 else e.giro
+
+
+def _acelerar(v: Vehiculo, objetivo: float, acel: float, dt: float) -> None:
+	if objetivo > v.velocidad:
+		v.velocidad = min(objetivo, v.velocidad + acel * (2.0 if v.velocidad < 0 else 1.0) * dt)
+	else:
+		v.velocidad = max(objetivo, v.velocidad - acel * (2.0 if v.velocidad > 0 else 1.0) * dt)
+
+
+def _choque(sim, v: Vehiculo, fuerza: float, contra: str) -> None:
+	if fuerza > 6:
+		sim.evento("vehiculo_choque", vehiculo=v.id, pos=list(v.pos), fuerza=round(fuerza, 1), contra=contra)
+		sim.dañar_vehiculo(v, (fuerza - 5) * 9, None, "choque")
+	elif fuerza > 1.5:
+		sim.evento("vehiculo_roce", vehiculo=v.id, pos=list(v.pos), contra=contra)
+	v.velocidad = 0.0
+
+
+def _otro_vehiculo(sim, v: Vehiculo, x: float, y: float):
+	r = float(v.datos.get("radio", 2))
+	for o in sim.vehiculos.values():
+		if o is v or o.destruido or o.categoria == "aire" and not o.en_suelo:
+			continue
+		ro = float(o.datos.get("radio", 2))
+		if o.tipo == "portaaviones":
+			if v.categoria == "agua" and abs(x - o.pos[0]) < 15 + r and abs(y - o.pos[1]) < 100 + r:
+				return o
+			continue
+		if abs(o.pos[2] - v.pos[2]) < 4 and math.hypot(o.pos[0] - x, o.pos[1] - y) < (r + ro) * 0.75:
+			return o
+	return None
+
+
+def _atropellos(sim, v: Vehiculo) -> None:
+	if abs(v.velocidad) < 2.5:
+		return
+	r = float(v.datos.get("radio", 2))
+	ocupantes = set(v.ocupantes())
+	c = _conductor(sim, v)
+	for s in list(sim.soldados.values()):
+		if not s.vivo or s.id in ocupantes or s.vehiculo is not None:
+			continue
+		if abs(s.pos[2] - v.pos[2]) < 2 and math.hypot(s.pos[0] - v.pos[0], s.pos[1] - v.pos[1]) < r * 0.8:
+			sim.dañar_soldado(s, 110 * min(1.0, abs(v.velocidad) / 8), c, "atropello", v.pos)
+
+
+def _paso_tierra(sim, v: Vehiculo, e: Entrada, dt: float) -> None:
+	d = v.datos
+	m = sim.mapa
+	vmax = float(d.get("velocidad_max", 10))
+	atras = float(d.get("marcha_atras", 4))
+	acel = float(d.get("aceleracion", 3))
+	objetivo = e.adelante * (vmax if e.adelante >= 0 else atras)
+	if e.correr and e.adelante > 0:
+		objetivo *= 1.0
+	_acelerar(v, objetivo, acel, dt)
+	oruga = d.get("locomocion") == "oruga"
+	giro = float(d.get("giro", 40))
+	factor = min(1.0, abs(v.velocidad) / 4.0) + (0.5 if oruga else 0.0)
+	sentido = -1 if v.velocidad < -0.2 else 1
+	v.rumbo = geo.norm_rumbo(v.rumbo + _volante(v, e) * giro * min(1.0, factor) * sentido * dt)
+	if abs(v.velocidad) < 0.01:
+		v.pos[2] = m.suelo(v.pos[0], v.pos[1], v.pos[2] + 1)[0]
+		return
+	dx, dy, _ = geo.direccion(v.rumbo)
+	nx, ny = v.pos[0] + dx * v.velocidad * dt, v.pos[1] + dy * v.velocidad * dt
+	if not m.dentro_mapa(nx, ny, 6):
+		_choque(sim, v, abs(v.velocidad), "limite")
+		sim.evento("aviso", para=_conductor(sim, v).id if _conductor(sim, v) else None, texto="limite_mapa")
+		return
+	r = float(d.get("radio", 2))
+	if m.profundidad(nx, ny) > 1.0 and m.plataforma_en(nx, ny, v.pos[2]) is None:
+		_choque(sim, v, 0, "agua")
+		c = _conductor(sim, v)
+		if c is not None:
+			sim.evento("aviso", para=c.id, texto="agua_profunda")
+		return
+	suelo, _ = m.suelo(nx, ny, v.pos[2] + 1.5)
+	avance = math.hypot(nx - v.pos[0], ny - v.pos[1])
+	if avance > 0 and (suelo - v.pos[2]) / avance > math.tan(math.radians(float(d.get("pendiente_max", 30)))):
+		c = _conductor(sim, v)
+		if c is not None and sim.ticks % 20 == 0:
+			sim.evento("aviso", para=c.id, texto="pendiente")
+		v.velocidad = 0.0
+		return
+	ed = m.cruza_pared(v.pos[0], v.pos[1], nx, ny, v.pos[2] + 1) or m.edificio_en(nx, ny)
+	if ed is not None:
+		_choque(sim, v, abs(v.velocidad), "edificio")
+		return
+	ob = m.choque_obstaculo(nx, ny, v.pos[2], r * 0.6)
+	if ob is not None:
+		if oruga and ob.tipo in ("arbol", "sacos", "alambrada", "palmera") or ob.tipo in ("sacos", "alambrada") and abs(v.velocidad) > 4:
+			m.obstaculos.remove(ob)
+			m.indexar()
+			sim.evento("aplastar", vehiculo=v.id, pos=[ob.x, ob.y, ob.z], que=ob.tipo)
+		else:
+			_choque(sim, v, abs(v.velocidad), ob.tipo)
+			return
+	otro = _otro_vehiculo(sim, v, nx, ny)
+	if otro is not None:
+		f = abs(v.velocidad)
+		_choque(sim, v, f, "vehiculo")
+		if f > 6:
+			sim.dañar_vehiculo(otro, (f - 5) * 9, None, "choque")
+		return
+	v.cabeceo = math.degrees(math.atan2(suelo - v.pos[2], max(avance, 1e-3))) if avance > 0.05 else v.cabeceo
+	v.pos = [nx, ny, suelo]
+	_atropellos(sim, v)
+
+
+def _paso_agua(sim, v: Vehiculo, e: Entrada, dt: float) -> None:
+	d = v.datos
+	m = sim.mapa
+	vmax = float(d.get("velocidad_max", 10))
+	atras = float(d.get("marcha_atras", 3))
+	acel = float(d.get("aceleracion", 2))
+	calado = float(d.get("calado", 1))
+	objetivo = e.adelante * (vmax if e.adelante >= 0 else atras)
+	if v.varado and objetivo > 0:
+		objetivo = 0.0
+	_acelerar(v, objetivo, acel, dt)
+	giro = float(d.get("giro", 20))
+	v.rumbo = geo.norm_rumbo(v.rumbo + _volante(v, e) * giro * min(1.0, abs(v.velocidad) / 3 + 0.15) * (-1 if v.velocidad < 0 else 1) * dt)
+	v.pos[2] = NIVEL_MAR + 0.15 * math.sin(sim.t * 1.3 + v.id)
+	if abs(v.velocidad) < 0.01:
+		return
+	dx, dy, _ = geo.direccion(v.rumbo)
+	nx, ny = v.pos[0] + dx * v.velocidad * dt, v.pos[1] + dy * v.velocidad * dt
+	if not m.dentro_mapa(nx, ny, 10):
+		_choque(sim, v, abs(v.velocidad), "limite")
+		return
+	r = float(d.get("radio", 4))
+	ax, ay = nx + dx * r * 0.8 * (1 if v.velocidad > 0 else -1), ny + dy * r * 0.8 * (1 if v.velocidad > 0 else -1)
+	prof = m.profundidad(ax, ay)
+	if m.plataforma_en(ax, ay, 1.0) is not None:
+		_choque(sim, v, abs(v.velocidad), "muelle")
+		return
+	if prof < calado:
+		if d.get("varar") and v.velocidad > 0 and m.altura(ax, ay) > -1.6:
+			# Solo se vara en una orilla de verdad; en un bajío en mitad del mar, el barco simplemente se para.
+			v.varado = True
+			v.velocidad = 0.0
+			sim.evento("varado", vehiculo=v.id, pos=list(v.pos), lugar=m.nombre_lugar(ax, ay))
+		else:
+			_choque(sim, v, abs(v.velocidad), "fondo")
+			c = _conductor(sim, v)
+			if c is not None:
+				sim.evento("aviso", para=c.id, texto="poco_fondo")
+		return
+	if v.varado and v.velocidad < 0:
+		v.varado = False
+	otro = _otro_vehiculo(sim, v, nx, ny)
+	if otro is not None:
+		_choque(sim, v, abs(v.velocidad), "barco")
+		return
+	v.pos[0], v.pos[1] = nx, ny
+	_atropellos(sim, v)
+
+
+def _paso_aire(sim, v: Vehiculo, e: Entrada, dt: float) -> None:
+	d = v.datos
+	m = sim.mapa
+	vmax = float(d.get("velocidad_max", 120))
+	vmin = float(d.get("velocidad_min", 38))
+	despegue = float(d.get("despegue", 42))
+	acel = float(d.get("aceleracion", 12))
+	c = _conductor(sim, v)
+	piloto = c is not None
+	if piloto:
+		v.acelerador = geo.limitar(v.acelerador + e.adelante * 0.6 * dt, 0.0, 1.0)
+	k = acel / (vmax * vmax)
+	if v.en_suelo:
+		freno = 13.0 if (e.adelante < 0 and v.acelerador <= 0.01) else 0.6
+		a = v.acelerador * acel - (freno if v.velocidad > 0 else 0) - k * v.velocidad ** 2
+		v.velocidad = max(0.0, v.velocidad + a * dt)
+		if v.velocidad < 25:
+			v.rumbo = geo.norm_rumbo(v.rumbo + (e.lateral or e.giro) * 35 * dt)
+		dx, dy, _ = geo.direccion(v.rumbo)
+		nx, ny = v.pos[0] + dx * v.velocidad * dt, v.pos[1] + dy * v.velocidad * dt
+		if not m.dentro_mapa(nx, ny, 5):
+			_choque(sim, v, v.velocidad, "limite")
+			return
+		suelo, _ = m.suelo(nx, ny, v.pos[2] + 0.5)
+		ed = m.edificio_en(nx, ny)
+		ob = m.choque_obstaculo(nx, ny, suelo, float(d.get("radio", 5)) * 0.4)
+		if ed is not None or ob is not None or _otro_vehiculo(sim, v, nx, ny) is not None:
+			if v.velocidad > 12:
+				sim.evento("vehiculo_choque", vehiculo=v.id, pos=list(v.pos), fuerza=v.velocidad, contra="suelo")
+				sim.destruir_vehiculo(v, None)
+			else:
+				_choque(sim, v, v.velocidad, "obstaculo")
+			return
+		if m.es_agua(nx, ny) and m.plataforma_en(nx, ny, v.pos[2]) is None and v.pos[2] - suelo < 3:
+			if v.velocidad > 5:
+				sim.evento("vehiculo_choque", vehiculo=v.id, pos=list(v.pos), fuerza=v.velocidad, contra="agua")
+				sim.destruir_vehiculo(v, None)
+			else:
+				v.velocidad = 0.0
+			return
+		cae = v.pos[2] - suelo > 2.0                     # se ha acabado la cubierta o la pista sobre un barranco
+		v.pos = [nx, ny, v.pos[2] if cae else suelo]
+		if piloto and v.velocidad >= despegue and e.cabeceo > 0.2 or cae:
+			v.en_suelo = False
+			v.cabeceo = 6.0 if not cae else 0.0
+			v.alabeo = 0.0
+			v.__dict__["t_despegue"] = sim.t
+			sim.evento("despegue", vehiculo=v.id, pos=list(v.pos), sin_velocidad=v.velocidad < vmin)
+		return
+	# En vuelo.
+	eff = geo.limitar(v.velocidad / max(vmin, 1), 0.25, 1.2)
+	giro_max = float(d.get("giro", 50))
+	if piloto:
+		v.alabeo = geo.limitar(v.alabeo + e.giro * 90 * eff * dt, -80, 80)
+		if abs(e.giro) < 0.05:
+			v.alabeo *= max(0.0, 1 - 0.9 * dt)          # vuelve solo a nivel, poco a poco
+		v.cabeceo = geo.limitar(v.cabeceo + e.cabeceo * giro_max * 0.8 * eff * dt * math.cos(math.radians(v.alabeo)), -80, 80)
+		v.rumbo = geo.norm_rumbo(v.rumbo + e.lateral * 14 * eff * dt)
+	else:
+		v.cabeceo = max(-60.0, v.cabeceo - 8 * dt)
+		v.acelerador = max(0.0, v.acelerador - 0.5 * dt)
+	if abs(v.alabeo) > 1:
+		viraje = math.degrees(G * math.tan(math.radians(v.alabeo)) / max(v.velocidad, 15.0))
+		v.rumbo = geo.norm_rumbo(v.rumbo + viraje * dt)
+	techo = float(d.get("techo", 900))
+	empuje = v.acelerador * acel * (0.3 if v.pos[2] > techo else 1.0)
+	a = empuje - k * v.velocidad ** 2 - G * math.sin(math.radians(v.cabeceo))
+	v.velocidad = max(0.0, v.velocidad + a * dt)
+	en_perdida = v.velocidad < vmin
+	if en_perdida:
+		if not getattr(v, "_perdida", False):
+			v._perdida = True
+			for o in v.ocupantes():
+				sim.evento("perdida", para=o, vehiculo=v.id, pos=list(v.pos))
+		v.cabeceo = max(-70.0, v.cabeceo - 22 * dt)
+	else:
+		v._perdida = False
+	dx, dy, dz = geo.direccion(v.rumbo, v.cabeceo)
+	prev = list(v.pos)
+	hund = (vmin - v.velocidad) * 0.9 if en_perdida else 0.0
+	v.pos = [v.pos[0] + dx * v.velocidad * dt, v.pos[1] + dy * v.velocidad * dt, v.pos[2] + (dz * v.velocidad - hund) * dt]
+	v.vz = dz * v.velocidad - hund
+	# Límites del mapa: avisar y llevar de vuelta.
+	T = m.tamano
+	fuera = not (0 <= v.pos[0] <= T and 0 <= v.pos[1] <= T)
+	if fuera:
+		v.fuera_zona += dt
+		if int(v.fuera_zona * 10) % 40 == 1 and c is not None:
+			sim.evento("aviso", para=c.id, texto="fuera_zona")
+		if v.fuera_zona > 6:
+			deseado = geo.rumbo_hacia(v.pos[0], v.pos[1], T / 2, T / 2)
+			v.rumbo = geo.norm_rumbo(v.rumbo + geo.limitar(geo.dif_angulo(v.rumbo, deseado), -35 * dt, 35 * dt))
+	else:
+		v.fuera_zona = 0.0
+	# Choques con el mundo y aterrizaje.
+	suelo, sup = m.suelo(v.pos[0], v.pos[1], v.pos[2] + 1.0)
+	g = m.rayo(prev, v.pos, paso=4.0)
+	if g is not None and g[1] in ("edificio", "obstaculo"):
+		sim.evento("vehiculo_choque", vehiculo=v.id, pos=list(v.pos), fuerza=v.velocidad, contra=g[1])
+		sim.destruir_vehiculo(v, sim.soldados.get(v.ultimo_atacante) if v.ultimo_atacante else None)
+		return
+	if v.pos[2] <= suelo + 1.2 and sim.t - v.__dict__.get("t_despegue", -99) < 2.0 and not (suelo <= NIVEL_MAR + 0.5 and m.es_agua(v.pos[0], v.pos[1])):
+		v.pos[2] = suelo + 1.2                          # recién despegado: rozando la pista, todavía no cuenta como aterrizaje
+	elif v.pos[2] <= suelo + 1.2:
+		plano = m.plataforma_en(v.pos[0], v.pos[1], v.pos[2] + 1) is not None or (sup in (9, 4, 0, 1, 2) and m.pendiente(v.pos[0], v.pos[1]) < 7)
+		agua = sup == 6 and m.plataforma_en(v.pos[0], v.pos[1], v.pos[2] + 1) is None
+		suave = v.velocidad < vmax * 0.62 and abs(v.alabeo) < 22 and -12 < v.cabeceo < 16 and v.vz > -7.5
+		if plano and suave and not agua and piloto:
+			v.en_suelo = True
+			v.pos[2] = suelo
+			v.cabeceo = 0.0
+			v.alabeo = 0.0
+			v.vz = 0.0
+			sim.evento("aterrizaje", vehiculo=v.id, pos=list(v.pos), lugar=m.nombre_lugar(v.pos[0], v.pos[1]))
+		else:
+			sim.evento("vehiculo_choque", vehiculo=v.id, pos=list(v.pos), fuerza=v.velocidad, contra="agua" if agua else "suelo")
+			sim.destruir_vehiculo(v, sim.soldados.get(v.ultimo_atacante) if v.ultimo_atacante else None)
+
+
+def _paso_helicoptero(sim, v: Vehiculo, e: Entrada, dt: float) -> None:
+	"""Helicóptero: se queda quieto en el aire sin piloto automático de velocidad mínima. W y S avanzan y retroceden,
+	A y D (o las flechas izquierda y derecha) giran, flechas arriba y abajo suben y bajan (el colectivo). Aterriza en
+	cualquier sitio llano si baja despacio; sin piloto cae en autorrotación."""
+	d = v.datos
+	m = sim.mapa
+	vmax = float(d.get("velocidad_max", 55))
+	subida = float(d.get("subida", 8))
+	acel = float(d.get("aceleracion", 7))
+	giro = float(d.get("giro", 60))
+	c = _conductor(sim, v)
+	piloto = c is not None
+	if v.en_suelo:
+		v.velocidad = 0.0
+		v.vz = 0.0
+		v.acelerador = 0.0
+		if piloto and e.cabeceo > 0.2:
+			v.en_suelo = False
+			v.vz = 2.0
+			v.pos[2] += 0.5
+			v.__dict__["t_despegue"] = sim.t
+			sim.evento("despegue", vehiculo=v.id, pos=list(v.pos), sin_velocidad=False)
+		elif piloto:
+			v.rumbo = geo.norm_rumbo(v.rumbo + (e.lateral or e.giro) * giro * 0.4 * dt)
+		return
+	if piloto:
+		_acelerar(v, geo.limitar(e.adelante, -0.3, 1.0) * vmax, acel, dt)
+		v.rumbo = geo.norm_rumbo(v.rumbo + geo.limitar((e.lateral or 0.0) + (e.giro or 0.0), -1, 1) * giro * dt)
+		objetivo_vz = geo.limitar(e.cabeceo, -1, 1) * subida
+		v.alabeo = geo.limitar((e.lateral or e.giro) * 18, -25, 25)
+	else:
+		_acelerar(v, 0.0, acel * 0.5, dt)
+		objetivo_vz = -9.0                              # autorrotación: cae, cada vez más deprisa
+	v.vz += geo.limitar(objetivo_vz - v.vz, -7 * dt, 7 * dt)
+	v.cabeceo = -12.0 * v.velocidad / max(vmax, 1)      # el morro baja al avanzar
+	v.acelerador = abs(v.velocidad) / max(vmax, 1)
+	dx, dy, _ = geo.direccion(v.rumbo)
+	prev = list(v.pos)
+	v.pos = [v.pos[0] + dx * v.velocidad * dt, v.pos[1] + dy * v.velocidad * dt, v.pos[2] + v.vz * dt]
+	techo = float(d.get("techo", 500))
+	if v.pos[2] > techo:
+		v.pos[2] = techo
+		v.vz = min(v.vz, 0.0)
+	T = m.tamano
+	if not (0 <= v.pos[0] <= T and 0 <= v.pos[1] <= T):
+		v.fuera_zona += dt
+		if int(v.fuera_zona * 10) % 40 == 1 and c is not None:
+			sim.evento("aviso", para=c.id, texto="fuera_zona")
+		if v.fuera_zona > 6:
+			v.rumbo = geo.norm_rumbo(v.rumbo + geo.limitar(geo.dif_angulo(v.rumbo, geo.rumbo_hacia(v.pos[0], v.pos[1], T / 2, T / 2)), -40 * dt, 40 * dt))
+	else:
+		v.fuera_zona = 0.0
+	g = m.rayo(prev, v.pos, paso=2.0)
+	if g is not None and g[1] in ("edificio", "obstaculo"):
+		if abs(v.velocidad) > 9 or v.vz < -5:
+			sim.evento("vehiculo_choque", vehiculo=v.id, pos=list(v.pos), fuerza=abs(v.velocidad), contra=g[1])
+			sim.destruir_vehiculo(v, sim.soldados.get(v.ultimo_atacante) if v.ultimo_atacante else None)
+			return
+		v.pos = prev                                    # roce suave con un árbol o un tejado: se para
+		v.velocidad = 0.0
+		_choque(sim, v, 7.0, g[1])
+		return
+	suelo, sup = m.suelo(v.pos[0], v.pos[1], v.pos[2] + 1.0)
+	if v.pos[2] <= suelo + 0.3:
+		agua = sup == 6 and m.plataforma_en(v.pos[0], v.pos[1], v.pos[2] + 1) is None
+		if agua and v.vz > -4 and piloto:
+			v.pos[2] = suelo + 0.4                      # sobre el agua no se posa: se queda rozándola
+			v.vz = max(v.vz, 0.0)
+			return
+		suave = v.vz > -5.5 and abs(v.velocidad) < 12 and m.pendiente(v.pos[0], v.pos[1]) < 14
+		if suave and not agua:
+			v.en_suelo = True
+			v.pos[2] = suelo
+			v.vz = 0.0
+			v.velocidad = 0.0
+			v.cabeceo = v.alabeo = 0.0
+			sim.evento("aterrizaje", vehiculo=v.id, pos=list(v.pos), lugar=m.nombre_lugar(v.pos[0], v.pos[1]))
+		else:
+			sim.evento("vehiculo_choque", vehiculo=v.id, pos=list(v.pos), fuerza=abs(v.velocidad) + abs(v.vz), contra="agua" if agua else "suelo")
+			sim.destruir_vehiculo(v, sim.soldados.get(v.ultimo_atacante) if v.ultimo_atacante else None)
+
+
+def _reiniciar(sim, v: Vehiculo) -> None:
+
+	"""Vuelve a poner el vehículo en su sitio de salida, como nuevo."""
+	o = v.origen
+	eq = o.get("equipo", "")
+	if eq == "bandera":
+		eq = _dueño_bandera_cercana(sim, o["pos"])
+		if not eq:
+			return
+	v.equipo = eq
+	v.pos = list(o["pos"]) if len(o["pos"]) > 2 else [o["pos"][0], o["pos"][1], sim.mapa.suelo(o["pos"][0], o["pos"][1])[0]]
+	v.rumbo = float(o.get("rumbo", 0))
+	v.cabeceo = v.alabeo = v.velocidad = v.vz = v.acelerador = 0.0
+	v.vida = v.vida_max
+	v.destruido = False
+	v.en_suelo = True
+	v.varado = False
+	v.en_llamas = False
+	v.t_abandonado = 0.0
+	v.fuera_zona = 0.0
+	for a in v.asientos:
+		a.ocupante = None
+		a.rumbo = v.rumbo
+		for r in a.ranuras:
+			dd = r.datos
+			r.cargador = int(dd.get("cargador", 0))
+			r.reserva = int(dd.get("reserva", 0))
+	sim.evento("vehiculo_reaparece", vehiculo=v.id, tipo_vehiculo=v.tipo, pos=list(v.pos), equipo=v.equipo)
+
+
+def _dueño_bandera_cercana(sim, pos) -> str:
+	if not sim.banderas:
+		return ""
+	b = min(sim.banderas, key=lambda b: math.hypot(b["pos"][0] - pos[0], b["pos"][1] - pos[1]))
+	return b["dueño"] if b["dueño"] in ("A", "B") else ""
+
+
+def _reaparecer_si_toca(sim, v: Vehiculo) -> None:
+	espera = float(v.datos.get("reaparicion", 60))
+	if espera <= 0 or not sim.opciones.get("vehiculos", True):
+		return
+	if sim.t - v.t_destruido >= espera:
+		_reiniciar(sim, v)
+
+
+def reabastecer(v: Vehiculo) -> None:
+	for a in v.asientos:
+		for r in a.ranuras:
+			dd = r.datos
+			r.reserva = int(dd.get("reserva", 0))

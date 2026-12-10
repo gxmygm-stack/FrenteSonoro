@@ -1,0 +1,28 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "puerto_esperanza",
+ "orden": 4,
+ "nombre": "Puerto Esperanza",
+ "descripcion": "Una ciudad portuaria con muelles, almacenes y una bahía. Lucha casa por casa, en los muelles y en el agua, con destructores y lanchas.",
+ "bioma": "puerto",
+ "tamano": 1000,
+ "semilla": 2207,
+ "relieve": 0.35,
+ "num_banderas": 5,
+ "num_pueblos": 3,
+ "vegetacion": 0.3,
+ "aviacion": true,
+ "armada": true,
+ "blindados": true,
+ "equipos": {
+  "A": {
+   "nombre": "Reino Unido",
+   "nacion": "reino_unido"
+  },
+  "B": {
+   "nombre": "Alemania",
+   "nacion": "alemania"
+  }
+ }
+}

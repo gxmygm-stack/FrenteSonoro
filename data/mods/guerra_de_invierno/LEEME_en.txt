@@ -1,0 +1,171 @@
+WINTER WAR (FINLAND, 1939-1940)
+Example mod for Frente Sonoro. Version 1.1. Author: Frente Sonoro (example mod). Requires game version 1.4.0 or later.
+
+This mod brings the Winter War between Finland and the Soviet Union, from 30 November 1939 to 13 March 1940, into the game. It is also a complete example of how a mod is made: the end of this text explains, file by file and command by command, how it was built.
+
+
+PART ONE: WHAT IT CONTAINS
+
+Two new armies, in the Second World War era:
+
+Finland, the Finnish Army. Few in number, on skis and in white. Its weapons:
+- Mosin-Nagant M/28-30 rifle (the default) and M/39 (very few reached the front before the peace).
+- Shortened Mosin-Nagant M/27 rifle, in the carbine slot.
+- Suomi KP/-31 submachine gun, with its 71-round drum.
+- Lahti-Saloranta M/26 light machine gun.
+- Marksman's M/28-30 Mosin, with iron sights and no scope.
+- Lahti L-35 pistol, which also fills the suppressed-pistol slot, because Finland had no suppressed pistols.
+- Lahti L-39 20 mm anti-tank rifle (only a few arrived at the end of the war).
+- Molotov cocktail: thrown like a grenade, it leaves the ground burning for about ten seconds. Chosen in the anti-tank class instead of the L-39.
+- M/32 stick grenade.
+- Maxim M/32-33 machine gun.
+- Tampella 81 mm mortar.
+Finnish vehicles: the Fokker D.XXI fighter, the Bristol Blenheim bomber, the Vickers 6-ton tank (only on the Summa map, because it fought only once, at Honkaniemi), the Bofors 40 mm anti-aircraft gun, the 76 mm field gun model 1902 and the Maxim machine-gun nest. They have no jeep or armoured carrier.
+
+Soviet Union (1939), the Red Army of 1939. No PPSh yet. Its weapons:
+- Mosin-Nagant 91/30 rifle.
+- SVT-38 semi-automatic rifle, in the carbine slot.
+- Degtyaryov PPD-34/38 submachine gun, scarce.
+- DP-28 light machine gun and Maxim 1910 machine gun.
+- Mosin-Nagant with PEM scope, for snipers.
+- Tokarev TT-33 pistol and Nagant revolver with Bramit suppressor.
+- Grenade bundle, the only anti-tank weapon many riflemen had, in the anti-tank slot.
+- RGD-33 grenade, RM-38 50 mm mortar and ROKS-2 flamethrower.
+Soviet vehicles: the GAZ-M1 «Emka» car, the ZiS-5 lorry, the T-26 light tank, the three-turret T-28 tank (at Summa), the Polikarpov I-16 fighter, the Tupolev SB-2 bomber, the 61-K anti-aircraft gun, the 76 mm gun model 1902 and the Maxim machine-gun nest.
+
+Bot doctrine: the Finns ambush, infiltrate, attack at night, strike and vanish into the forest; the Soviets of 1939 attack in waves, with little initiative and plenty of artillery.
+
+One example class, the Ski trooper, who moves 25 per cent faster (see the note in item 6 of part two).
+
+Five historical snow maps, in Historical battles and Quick match:
+- Suomussalmi (December 1939).
+- The Raate Road (January 1940).
+- Summa, the Mannerheim Line (February 1940).
+- Kollaa (December 1939 to March 1940).
+- Taipale (December 1939 to March 1940).
+
+A Finnish campaign, «Forty Below», with seven missions, a prologue, an epilogue and fictional characters: Corporal Aarne Kivelä, Sergeant Matti Rautio, Private Eino Halme, the Lotta Svärd volunteer Saara Nieminen and the Soviet soldier Grigori Volkov. The missions:
+1. White Shadows: a night ambush by Lake Kiantajärvi.
+2. The Motti: assault on the trapped 163rd Division at Suomussalmi.
+3. Forty Below: a silent night infiltration on the Raate road.
+4. Bottles Against Steel: tank hunting with Molotov cocktails by the Purasjoki bridge.
+5. Kollaa Holds: defence in a blizzard.
+6. The Line Bends: holding at Summa while the wounded are evacuated.
+7. Until Eleven: as a marksman at Taipale, slowing the last attack until the ceasefire hour on 13 March 1940.
+
+Two standalone missions, in the Missions menu:
+- The Ice of Taipale: from the Soviet side, a rifle battalion crosses the river ice under fire.
+- Lookout at Kollaa: from the Finnish side, a marksman covers his section from high ground.
+
+Fourteen new sounds: shots of the Suomi, the Lahti-Saloranta, the Lahti L-39, the Lahti L-35 pistol and the PPD; the Suomi drum reload; the Molotov cocktail shattering and burning; the Fokker, I-16 and T-26 engines; the Finnish battle cry; skis on snow; ice cracking and singing; and the taiga wind.
+
+Four original music tracks: stealth (a night at forty below), calm combat (the taiga), tense combat (the ambush is laid) and briefing (orders by the stove). They are added to the stock tracks in Second World War battles.
+
+Ten new voice lines (orders, radio and shouts) in Spanish and English, and the English translation of every text in the mod.
+
+
+PART TWO: HOW IT IS MADE, FILE BY FILE
+
+Everything is in the folder data\mods\guerra_de_invierno. The folder name is the mod's identifier.
+
+1. mod.json, the mod card: identifier, name, author, version, the description read out in the Mods menu, licence, that it is enabled by default («activo_por_defecto»: true), the minimum game version («requiere_version»: "1.3.0») and that its music is added to the stock music («musica»: "sumar").
+
+2. datos\armas.json. Each new weapon is a complete entry. The trick is to start from a similar stock weapon in data\datos\armas.json, copy it whole and change what makes it different. For example, the Suomi starts from the PPSh-41 and changes the name, description, damage, spread and sounds. The key fields:
+- «base»: the generic family (fusil, subfusil, antitanque, granada...). It tells the game, the bots and the sound what the weapon is.
+- «nacion»: the army it belongs to.
+- «sonido» and «sonido_recarga»: sound catalogue keys; many here are the mod's new ones.
+- The Molotov cocktail is a grenade («modo»: "lanzar") with a short fuse, a small blast, high damage against vehicles and a small «napalm» field: {"radio": 6, "duracion": 10, "daño": 10}. Its «sonido_explosion» is molotov_rompe.
+- The Lahti L-39 copies the Soviet PTRD-41: an anti-tank family weapon that fires bullets («modo»: "bala").
+The new tank guns (the T-26's 45 mm and the T-28's short 76 mm) are here as well, with no army.
+
+3. datos\vehiculos.json. Same as the weapons: each vehicle was copied from a stock one and changed. The T-26 starts from the T-34/76 with less health, medium armour and the 45 mm gun; the T-28 starts from the Pershing and adds one more seat, the rear turret machine gunner; the Fokker and the I-16 start from the Yak-9; the Blenheim and the SB-2 from the B-25. The «motor» key is the engine sound: motor_fokker, motor_i16 and motor_t26 are new in this mod.
+
+4. datos\naciones.json. The two armies. «armas» gives, for each generic family, the army's list of weapons: the first is the default and the others can be chosen when spawning. That is why Finland has «antitanque»: ["lahti_l39", "molotov"]. Note: if a family used by the classes (fusil, carabina, subfusil, ametralladora, ametralladora_apoyo, precision, pistola, antitanque, granada and mortero) is left empty, the soldier gets the generic weapon; that is why every one has at least one here. «vehiculos» says which vehicle the army puts in each map slot; null means it has none. «era»: "segunda_guerra" puts them with the Second World War armies. «grito» is the sound played when a group shouts as it attacks (clamor_finlandia is new; the Soviets use the stock clamor_urss).
+
+5. datos\ia.json. Only the «doctrina» section, one entry per army. Numbers that also exist in the difficulty level are added; the rest are taken as they are. Finland: ambush 0.95, infiltration 0.8, night attack 0.85, hit and withdraw after 90 seconds, high initiative and fire discipline. Soviet Union 1939: waves, low flanking and initiative, plenty of artillery.
+
+6. datos\clases.json. The Ski trooper class, with «velocidad»: 1.25. An honest note: the game only lists its seven classes in the menus (assault, recon, medic, engineer, anti-tank, support and commando), so this class is ready but cannot be chosen yet. It shows how a class is written. Changing the speed of a stock class from a mod would affect every army, so that was not done.
+
+7. mapas\*.json. Five short map cards; the game's generator builds the terrain. Each one has an «id» starting with guerra_de_invierno_, «historico»: true to appear in Historical battles, «guerra»: "segunda_guerra", «orden» 320 to 324, «bioma»: "campo" (with enough relief, the countryside gets a river, like the Taipale), «paisaje»: "nieve", plenty of «vegetacion» for the forest, «nombres_banderas» with real places in order from side A's base to side B's base, and «orden_banderas»: true so the generator keeps that order. In «equipos», side A is the attacker. A team can change a vehicle on one map only: at Summa the Soviets bring the T-28 («vehiculos»: {"tanque": "t28"}) and the Finns the Vickers.
+
+8. fuentes\campanas_guerra_de_invierno.json. The campaign script, written following docs\guia_guion_campanas.md: every text in Spanish and English, the prologue and epilogue, the characters and, for each mission, the map, side («equipo»), template, difficulty, seed, bots, time of day, weather, opening and closing narration and briefing. The campaign is built with this command, from the game folder:
+    .venv\Scripts\python.exe herramientas\crear_campanas.py --mod data\mods\guerra_de_invierno
+The tool generates the objectives from each mission's seed and writes campanas\invierno_finlandia.json. If a map or template is misspelt it says so and writes nothing. The project's tests expect every campaign to have at least seven missions.
+
+9. misiones\*.json. The two standalone missions were generated by a small program that calls the game's mission generator: juego.simulacion.generador_misiones.generar(map card, template, team, difficulty, seed, bots, 150, name). Then the Spanish name and briefing, the time of day and the weather were set, and they were saved as JSON. You can also make them in the game, with Create and Mission generator, and copy them from data\misiones_usuario to the mod's misiones folder.
+
+10. sonidos\catalogo.json and the .ogg files. The catalogue uses the same format as data\sonidos\catalogo.json: key, category, group, whether it loops, description, «receta» (a text, or a physical family of the Extended Sound Generator with its parameters: arma_fuego for the shots with their calibre and barrel, a sequence of breaking glass and fire for the Molotov, motor and a flat-four motor_cilindros for the engines, muelle for the singing ice, wind with cracking trunks for the taiga, multitud for the battle cry), «params» (duration and loudness), «variantes» (different takes) and «respaldo» (the stock sound played if the file is missing). The files were generated with:
+    D:\Antigravity\GeneradorSonidosExtendidos\.venv\Scripts\python.exe herramientas\generar_sonidos.py --generador D:\Antigravity\GeneradorSonidosExtendidos --catalogo data\mods\guerra_de_invierno\sonidos\catalogo.json --salida data\mods\guerra_de_invierno\sonidos
+and checked with the same command plus --comprobar. You can replace any .ogg with your own recording under the same name.
+An honest note: the game chooses footstep sounds (paso_ plus the surface) and ambience (amb_ plus the landscape) by itself. So esquis_nieve, hielo_cruje and viento_taiga are in the catalogue, ready to use, but do not play on their own. If you rename viento_taiga to amb_nieve, it will replace the stock ambience on every snowy map while the mod is enabled.
+
+11. musica\partituras\*.json and the tracks. Each score is a piece written with the same steps as the pieces in herramientas\generar_musica.py (the pieza_json function): tempo, tonic, mode, metre and a list of steps such as prog (the chord progression), prog_tema (the game's main theme), capa_pad, capa_bajo, capa_ostinato, capa_melodia, capa_tema, capa_timbal, capa_golpes, capa_caja and nota. The «circunstancia» says when it plays: sigilo, combate_calma, combate_tension and briefing. The tracks were generated with:
+    .venv\Scripts\python.exe herramientas\generar_musica.py --mod data\mods\guerra_de_invierno
+and are in musica\sigilo, musica\combate_calma, musica\combate_tension and musica\briefing. As the era is the Second World War, they have no era suffix: they are added to the stock tracks for those circumstances.
+
+12. voces\frases.json. Ten new lines starting with invierno_, each with its group (radio, orden or grito) and its Spanish and English text. The recordings will go in voces\es\<voice>\<key>.ogg and voces\en\<voice>\<key>.ogg: the project generates them with its voice engine (and the campaign narration, in voces\<language>\narrador). Until they exist, the game reads the text through the screen reader.
+
+13. idiomas\en\textos.json. The English translation of every text in the mod that is not bilingual: names and descriptions of weapons, vehicles, new seats, armies, the class, the maps, the mod and the standalone missions. The key is the exact Spanish text and the value is the English. Flag place names are not translated. The campaign does not need to be here because it is already bilingual.
+
+14. LEEME.txt and LEEME_en.txt. What you are reading, in Spanish and English.
+
+Steps to make a mod like this one:
+1. Create the folder and mod.json.
+2. Write the weapons, vehicles, armies and doctrine. To avoid copying by hand, this mod was made with a short program that reads the stock JSON files, copies the similar weapon or vehicle, changes what is needed and writes the mod files, just as herramientas\datos_segunda_guerra.py does for the stock ones.
+3. Write the maps and try them in Quick match.
+4. Write the campaign script and build it.
+5. Generate the standalone missions.
+6. Write the sound catalogue and generate the sounds.
+7. Write the scores and generate the music.
+8. Write the voice lines and the translation.
+9. Open the game, go to Mods and check that it shows as enabled; if something fails, look at data\logs\sesion.log.
+
+
+PART THREE: HISTORY AND RESPECT
+
+Dates, units, places and weapons are real: the Soviet 163rd and 44th Divisions destroyed at Suomussalmi and on the Raate road, the «motti», the forty below zero of January 1940, Kollaa, the breach of the Mannerheim Line at Lähde on 11 February and the Moscow Peace of 13 March 1940, which cost Finland Karelia and forced more than four hundred thousand people to leave their homes. The characters are fictional. The campaign tells the experience of soldiers on both sides, the cold, the fear and the comradeship, and treats the Soviet soldiers with dignity, many of them farmers sent out in summer clothing. There is no propaganda for any regime and the player never commits crimes. Some weapon figures are adjusted for playability while keeping the real order and proportions.
+
+
+PART FOUR: WHAT IS NEW IN 1.4.0
+
+Version 1.1 of the mod uses the new systems of Frente Sonoro 1.4.0. Everything is JSON: no programming needed.
+
+What it adds:
+- Two very different commanders. Finland has very few shells: its artillery fires six accurate rounds and takes a long time to be ready again; its reconnaissance is a patrol of skiers dressed in white, slower than an aircraft but able to see under the trees; supplies arrive in pulks, the skiers' sledges; and the reinforcements are a ski company. The 1939 Soviet Union has artillery to spare (eighteen shells, cheap and frequent), air reconnaissance with the I-16's engine, a new ability, the SB-2 bombers, and reinforcements that arrive with the Soviet soldiers' shout.
+- Two new weather states: the blizzard (it sounds like snow, leaves very little visibility, covers sounds and slows vehicles) and the forty-below frost (clear sky and still air that carries sound further, dries the mud and leaves engines barely starting). All five maps have changing weather between snow, blizzard, frost and clear.
+- Two period field works for engineers: the snow wall, cheap and quick, and the log dugout (korsu), expensive and strong.
+- Named zones with descriptions on all five maps (you hear them as you enter and with Shift+L): the sniper's forest at Kollaa, the Raate road full of stranded columns, the anti-tank rocks at Summa, the field kitchens at Suomussalmi, the south bank at Taipale and the flags of each battle.
+- A secret place on each map (Kollaa station, the Raate road memorial, the ruins of the Millionaire bunker, the Hulkonniemi motti and the Koukkuniemi nests) and the anniversary of each battle.
+- Two chained operations: «The Isthmus and Ladoga» (Taipale, Kollaa and Summa, with the Soviet Union attacking and I-16 fighters as reinforcement against skiers with Molotov cocktails) and «The northern mottis» (Suomussalmi and the Raate road, with Finland attacking and a column of T-26 tanks as the Soviet reinforcement).
+- Ranks for both armies: the Finnish ones (from sotamies to kapteeni) and those of the 1939 Red Army, before the 1940 reform.
+- Two community events: the anniversary of the start of the war (30 November) and of the Moscow Peace (13 March).
+- Six new terms in the military glossary: motti, sisu, Molotov cocktail, pulk, korsu and Mannerheim Line.
+
+How it is made:
+
+15. datos\comandante.json. It does not repeat the standard abilities: it only states what changes. Both of the mod's armies belong to the segunda_guerra era, so «por_era» is not used (it would change the radio of every Second World War army); «por_nacion» is used instead, with one entry for finlandia and another for urss_1939. The USSR also has the new «bombardeo_sb2» ability, with «como»: "artilleria", «arma»: "bombas_picado" and «sonido»: "motor_bombardero". Each change may carry «nombre», «descripcion», numbers such as «coste», «recarga», «retraso», «proyectiles», «dispersion» or «radio», «arma» (the weapon whose explosion you hear and which appears in the casualty messages) and «sonido» (the key you hear: the artillery firing, the aircraft or patrol, the crate landing or the reinforcements arriving); «sonido_silbido» changes the sound of each incoming projectile. null removes an ability, and a new ability carries «como» (what it does: artilleria, humo, reconocimiento, suministros or refuerzos). Because the changes go by era and by army, the mod does not change the radio in the standard battles.
+
+16. datos\clima.json. Two new states in «estados»: «ventisca_carelia» and «helada_carelia». The identifiers carry the region's name so they do not clash with other mods. Each state has «como» (the standard state it sounds like), «vista» and «oido» (what sight and hearing are multiplied by), «barro» (mud per minute; negative dries it), «frena» (how much it slows ground vehicles), «nombre» and «aviso» (what is said when it arrives). The maps use it in their «clima» field: {"dinamico": true, "inicial": "nieve", "estados": {...}}, where the numbers are how likely each state is; and the operations, in the «clima» of each phase.
+
+17. datos\logistica.json. Two new field-work types in «obras», «tipos»: muro_nieve_inv and korsu_inv, with their name, cost, seconds, size and sound. They are added to the standard ones. Each map says which works its engineers build with «tipos_obra».
+
+18. The map files in mapas\*.json have new fields:
+- «zonas»: a list. A zone without «x» and «y» only adds the description to the zones the generator already gives that name (flags and villages). A zone with «x», «y» (metres from the corner of the map), «radio» and «ambiente» is a new place. To find out where the flags are, open the map in the content editor or in the game.
+- «secretos»: [{"tipo": "lugar", "cerca": "<flag>", "nombre": "...", "texto": "..."}]. The generator puts it a few metres from the flag named in «cerca»; if there is no free spot there (a very steep summit), it is given its exact position with «pos»: [x, y, height].
+- «aniversario»: the date of the battle, for example "1939-12-07". On that day the battle comes first in Historical battles.
+- «clima» and «tipos_obra», explained above.
+
+19. operaciones\*.json. inv_mannerheim.json, with three phases, and inv_mottis.json, with two; at Suomussalmi Finland is the map's team B, so that phase carries «invertir»: true. An operation has «id», «orden», «nombre», «guerra», «descripcion», «narracion», «tickets», «batallones» (the attacker's attempts), «fases» (each with its «mapa», «nombre», «narracion», «hora» and «clima»), «refuerzos» for A and B, «final_A», «final_B» and «bandos». Side A of the operation is always the same army: if on a map that army is team B, the phase carries «invertir»: true. Each reinforcement carries its «sonido», «arma», «alfombra» (true: a line of bombs; false: impacts around the target), «impactos» and «duracion_s». It is played from the Operations menu.
+
+20. datos\progresion.json. «rangos»: each army and its nine steps, from lowest to highest (the experience thresholds are the standard ones).
+
+21. datos\eventos.json. «eventos»: a list with «id», «nombre» in both languages, «fecha» (month and day), «mapa» and experience «multiplicador». They are added to the standard ones by id.
+
+22. datos\glosario.json. «terminos»: each term with its «id» and its texts in Spanish («termino», «definicion», «ejemplo») and in English («term», «definition», «example»). They are added to the glossary in Learn and help.
+
+The new Spanish texts (zones, secrets, abilities, weather, field works and operations) are translated in idiomas\en\textos.json; the glossary and events are already written in both languages. This mod adds no new sounds or voice lines: it uses its own and the standard ones.
+
+
+LICENCE
+
+CC BY 4.0. The sounds and music were generated with the project's tools (Extended Sound Generator and herramientas\generar_musica.py) and carry the same licence. Voices generated by the project with the Phonon model will be licensed CC BY-NC 4.0 (non-commercial).

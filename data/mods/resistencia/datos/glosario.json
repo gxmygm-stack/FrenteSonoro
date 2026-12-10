@@ -1,0 +1,70 @@
+{
+ "_info": "Términos de la resistencia (1.4.0): se añaden al glosario militar del juego.",
+ "terminos": [
+  {
+   "id": "res_maquis",
+   "es": {
+    "termino": "Maquis",
+    "definicion": "El monte bajo de Córcega y, en la Francia ocupada, los grupos de resistentes que se escondían en él, muchos huyendo del trabajo obligatorio en Alemania.",
+    "ejemplo": "El maquis de Saint-Marcel se reunía en una granja entre los bosques del Morbihan."
+   },
+   "en": {
+    "term": "Maquis",
+    "definition": "The scrubland of Corsica and, in occupied France, the groups of resistance fighters who hid in it, many fleeing forced labour in Germany.",
+    "example": "The Saint-Marcel maquis gathered at a farm among the woods of the Morbihan."
+   }
+  },
+  {
+   "id": "res_mensaje_personal",
+   "es": {
+    "termino": "Mensaje personal",
+    "definicion": "Frases sin sentido aparente que la BBC leía por la radio para dar órdenes a la resistencia. Solo quien conocía la clave sabía qué significaban.",
+    "ejemplo": "Los versos de Verlaine del 5 de junio de 1944 anunciaban el desembarco: había que cortar vías y cables."
+   },
+   "en": {
+    "term": "Personal message",
+    "definition": "Phrases with no apparent meaning read out on the radio by the BBC to give orders to the resistance. Only those who knew the code knew what they meant.",
+    "example": "Verlaine's lines on 5 June 1944 announced the landings: it was time to cut railways and cables."
+   }
+  },
+  {
+   "id": "res_soe",
+   "es": {
+    "termino": "SOE",
+    "definicion": "La Dirección de Operaciones Especiales británica: entrenaba saboteadores, lanzaba armas y radios en paracaídas y enviaba agentes a la Europa ocupada.",
+    "ejemplo": "La Compañía Linge noruega se entrenó con el SOE en Escocia."
+   },
+   "en": {
+    "term": "SOE",
+    "definition": "The British Special Operations Executive: it trained saboteurs, dropped weapons and radios by parachute and sent agents into occupied Europe.",
+    "example": "The Norwegian Linge Company trained with SOE in Scotland."
+   }
+  },
+  {
+   "id": "res_autobus_shetland",
+   "es": {
+    "termino": "Autobús de Shetland",
+    "definicion": "La línea secreta de pesqueros noruegos que cruzaba el mar del Norte entre las islas Shetland y Noruega con armas, agentes y refugiados, casi siempre en las noches largas del invierno.",
+    "ejemplo": "En Bergen, las armas del autobús de Shetland llegaban escondidas bajo la pesca."
+   },
+   "en": {
+    "term": "Shetland Bus",
+    "definition": "The secret line of Norwegian fishing boats that crossed the North Sea between the Shetland Islands and Norway with weapons, agents and refugees, nearly always in the long winter nights.",
+    "example": "In Bergen, the Shetland Bus weapons arrived hidden under the catch."
+   }
+  },
+  {
+   "id": "res_enlace",
+   "es": {
+    "termino": "Enlace",
+    "definicion": "La persona que lleva mensajes, órdenes y a veces armas entre los grupos. En Varsovia eran sobre todo chicas jóvenes que cruzaban la ciudad bajo el fuego y por las alcantarillas.",
+    "ejemplo": "Sin teléfonos, las enlaces eran la única forma de saber qué pasaba en la barricada de al lado."
+   },
+   "en": {
+    "term": "Courier",
+    "definition": "The person who carries messages, orders and sometimes weapons between groups. In Warsaw they were mostly young women who crossed the city under fire and through the sewers.",
+    "example": "With no telephones, the couriers were the only way to know what was happening at the next barricade."
+   }
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "_info": "Obras nuevas del mod (1.4.0): se suman a las de serie y los mapas del mod las usan con «tipos_obra».",
+ "obras": {
+  "tipos": {
+   "muro_nieve_inv": {
+    "nombre": "Muro de nieve",
+    "coste": 30,
+    "segundos": 5,
+    "radio": 1.5,
+    "alto": 1.0,
+    "sonido": "pala_cavar"
+   },
+   "korsu_inv": {
+    "nombre": "Refugio de troncos",
+    "coste": 220,
+    "segundos": 16,
+    "radio": 2.4,
+    "alto": 2.0,
+    "sonido": "martillo_estacas"
+   }
+  }
+ }
+}

@@ -1,0 +1,999 @@
+{
+ "formato": 1,
+ "id": "vn_vietcong",
+ "orden": 32,
+ "guerra": "vietnam",
+ "nacion": "viet_cong",
+ "nombre": {
+  "es": "Bajo la tierra",
+  "en": "Beneath the Earth"
+ },
+ "descripcion": {
+  "es": "Tres años en la guerra de guerrillas del Frente Nacional de Liberación. Le Thi Thu, una campesina de la aldea de Ben Suc, y su célula combaten en las tierras altas, en los túneles de Cu Chi, en la plantación de Long Tan, en los canales del delta del Mekong y en las calles de Saigón durante el Tet de 1968.",
+  "en": "Three years in the guerrilla war of the National Liberation Front. Le Thi Thu, a peasant girl from the village of Ben Suc, and her cell fight in the Central Highlands, in the tunnels of Cu Chi, in the Long Tan plantation, in the canals of the Mekong delta and in the streets of Saigon during the Tet of 1968."
+ },
+ "personajes": [
+  {
+   "id": "thu",
+   "nombre": "Le Thi Thu",
+   "descripcion": {
+    "es": "Protagonista. Hija de campesinos de Ben Suc, en el Triángulo de Hierro. Empieza como mensajera a los dieciocho años y acaba al frente de su célula. Tiene un oído finísimo: distingue un helicóptero de otro por el sonido de las palas.",
+    "en": "Protagonist. A farmer's daughter from Ben Suc, in the Iron Triangle. She starts as a courier at eighteen and ends up leading her cell. She has an extraordinary ear: she can tell one helicopter from another by the beat of its blades."
+   }
+  },
+  {
+   "id": "bay",
+   "nombre": "Tío Bay",
+   "descripcion": {
+    "es": "Viejo excavador de túneles que ya luchó contra los franceses. Habla poco, fuma tabaco liado en hojas de plátano y conoce la tierra de Cu Chi como la palma de su mano. Para él, un túnel bien hecho salva más vidas que cien fusiles.",
+    "en": "An old tunnel digger who fought the French. He says little, smokes tobacco rolled in banana leaves and knows the soil of Cu Chi like the back of his hand. To him, a well-dug tunnel saves more lives than a hundred rifles."
+   }
+  },
+  {
+   "id": "toan",
+   "nombre": "Sau Toan",
+   "descripcion": {
+    "es": "Barquero del delta del Mekong, compañero de Thu desde su primer viaje. Habla por los codos, canta canciones de su provincia y nada como un pez. Echa de menos el río a todas horas.",
+    "en": "A boatman from the Mekong delta and Thu's companion since her first journey. He never stops talking, sings songs from his province and swims like a fish. He misses the river every hour of the day."
+   }
+  },
+  {
+   "id": "lan",
+   "nombre": "Lan",
+   "descripcion": {
+    "es": "Enfermera del hospital subterráneo de Cu Chi y la mejor amiga de Thu. Opera con instrumental hecho de restos de bombas y canta en voz baja para que los heridos no oigan las explosiones.",
+    "en": "A nurse in the underground hospital at Cu Chi and Thu's best friend. She works with instruments made from bomb scraps and sings softly so the wounded won't hear the explosions."
+   }
+  },
+  {
+   "id": "chau",
+   "nombre": "Minh Chau",
+   "descripcion": {
+    "es": "Estudiante de literatura en Saigón y enlace del Frente en la ciudad. Conoce cada callejón de Cholon y lleva poemas escondidos en el forro del sombrero. Guía a la célula durante el Tet.",
+    "en": "A literature student in Saigon and the Front's liaison in the city. She knows every alley in Cholon and hides poems in the lining of her hat. She guides the cell during Tet."
+   }
+  },
+  {
+   "id": "ma_ba",
+   "nombre": "Ma Ba",
+   "descripcion": {
+    "es": "La madre de Thu. Viuda de la guerra contra los franceses. Cocina arroz de más cada noche y nunca pregunta para quién es. No quiere perder a su hija, pero sabe que no puede retenerla.",
+    "en": "Thu's mother. Widowed by the war against the French. She cooks extra rice every night and never asks who it is for. She does not want to lose her daughter, but she knows she cannot hold her back."
+   }
+  }
+ ],
+ "prologo": {
+  "es": "Escucha. El río Saigón corre despacio junto a la aldea de Ben Suc. De noche se oyen los remos de las barcas, el croar de las ranas y, a veces, el motor de una lancha patrullera que barre la orilla con su foco. Es la primavera de 1965, en el Triángulo de Hierro, a unos cuarenta kilómetros de Saigón.\nLe Thi Thu tiene dieciocho años y una azada en las manos. Pero no cava en el arrozal. Cava bajo la casa de su madre, a la luz de una lámpara de aceite, mientras un hombre mayor saca la tierra en un cesto.\n«Más estrecho», dice el tío Bay. «Si cabe un americano, está mal hecho.»\nBay luchó contra los franceses y cavó sus primeros túneles hace veinte años. Ahora enseña a los chicos y las chicas de la aldea a hacer trampillas que no se ven, conductos de aire disimulados en los hormigueros y codos que se llenan de agua para frenar el humo y el gas.\nMa Ba, la madre de Thu, cocina arroz de más cada noche y no pregunta para quién es. Su marido murió en la guerra contra los franceses. No quiere perder también a su hija, pero sabe que no podrá impedirlo.\nEse otoño, el Frente le confía a Thu su primera misión: llevar mensajes por los senderos de la selva hasta las tierras altas, con un barquero del delta llamado Sau Toan que habla demasiado y nada como un pez.\nThu esconde los papeles en el doble fondo de un cesto. Mira por última vez la trampilla del túnel, cubierta de hojas secas. Aún no sabe que va a pasar los próximos años bajo la tierra.",
+  "en": "Listen. The Saigon River flows slowly past the village of Ben Suc. At night you hear the oars of the boats, the croaking of frogs and, now and then, the engine of a patrol boat sweeping the bank with its searchlight. It is the spring of 1965, in the Iron Triangle, some forty kilometres from Saigon.\nLe Thi Thu is eighteen, with a hoe in her hands. But she is not digging in the paddy. She is digging under her mother's house by the light of an oil lamp, while an older man hauls the earth away in a basket.\n“Narrower,” says Uncle Bay. “If an American fits, it's badly made.”\nBay fought the French and dug his first tunnels twenty years ago. Now he teaches the village boys and girls to make trapdoors no one can see, air vents hidden in anthills, and bends that fill with water to stop smoke and gas.\nMa Ba, Thu's mother, cooks extra rice every night and never asks who it is for. Her husband died in the war against the French. She does not want to lose her daughter too, but she knows she cannot stop it.\nThat autumn, the Front gives Thu her first mission: to carry messages along the jungle paths to the Central Highlands, with a boatman from the delta called Sau Toan, who talks too much and swims like a fish.\nThu hides the papers in the false bottom of a basket. She looks one last time at the tunnel trapdoor, covered in dry leaves. She does not know yet that she will spend the next years beneath the earth."
+ },
+ "epilogo": {
+  "es": "Escucha. Pájaros. Muchos pájaros, en un bosque joven que ha crecido sobre los cráteres. Es una mañana de los años noventa, en Cu Chi, y un grupo de visitantes ríe nervioso a la entrada de un túnel ensanchado para ellos.\nLe Thi Thu tiene ya canas. Les enseña cómo se abría una trampilla sin ruido, cómo funcionaba el hornillo que repartía el humo por varios conductos, dónde estaba el hospital de Lan. No les cuenta todo. Hay cosas que no caben en una visita.\nEn 1975, cuando terminó la guerra, volvió a Ben Suc y no encontró la aldea. Solo hierba, hierro oxidado y el río. Ma Ba volvió con ella del campo donde la habían llevado y plantó arroz otra vez en el mismo sitio. El tío Bay vivió muchos años, medio sordo por las bombas, y nunca quiso volver a bajar a un túnel. Lan sigue siendo enfermera. Sau Toan y Minh Chau no volvieron.\nMiles de guerrilleros murieron bajo esta tierra, de bombas, de gas, de fiebres y de hambre. Murieron también soldados estadounidenses y australianos que bajaron a buscarlos con una linterna y una pistola. Y murieron campesinos que solo querían cultivar su arrozal.\nEse día, entre los visitantes, hay un hombre mayor que habla inglés con acento australiano. Se queda mucho rato mirando la entrada del túnel, sin bajar. Al salir, se acerca a Thu y le da la mano.\n«Yo también estuve aquí», dice. «Del otro lado.»\nThu le aprieta la mano un momento.\n«Entonces ya sabe cómo suena la tierra», contesta.\nAsí termina Bajo la tierra.",
+  "en": "Listen. Birds. Lots of birds, in a young forest that has grown over the craters. It is a morning in the nineteen-nineties, at Cu Chi, and a group of visitors laughs nervously at the mouth of a tunnel that has been widened for them.\nLe Thi Thu is grey-haired now. She shows them how a trapdoor was opened without a sound, how the stove spread its smoke through several vents, where Lan's hospital used to be. She does not tell them everything. Some things do not fit into a tour.\nIn 1975, when the war ended, she went back to Ben Suc and did not find the village. Only grass, rusted iron and the river. Ma Ba came back with her from the camp she had been taken to, and planted rice again in the same place. Uncle Bay lived for many years, half deaf from the bombs, and never wanted to go down into a tunnel again. Lan is still a nurse. Sau Toan and Minh Chau did not come back.\nThousands of guerrillas died beneath this ground, from bombs, gas, fever and hunger. American and Australian soldiers died too, who went down to find them with a torch and a pistol. And so did farmers who only wanted to tend their rice.\nThat day, among the visitors, is an older man who speaks English with an Australian accent. He stands for a long time looking at the tunnel entrance, without going down. On the way out, he comes over to Thu and shakes her hand.\n“I was here too,” he says. “On the other side.”\nThu holds his hand a moment.\n“Then you know how the earth sounds,” she replies.\nSo ends Beneath the Earth."
+ },
+ "misiones": [
+  {
+   "formato": 1,
+   "id": "vn_vietcong_1",
+   "nombre": {
+    "es": "Mensajera en las tierras altas",
+    "en": "Courier in the Highlands"
+   },
+   "plantilla": "infiltracion",
+   "mapa": "v_ia_drang",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "v_ia_drang",
+    "orden": 130,
+    "nombre": "Valle de Ia Drang",
+    "descripcion": "Noviembre de 1965. La primera gran batalla: la caballería aérea aterriza en la zona X-Ray al pie del monte Chu Pong.",
+    "guerra": "vietnam",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "selva",
+    "tamano": 1300,
+    "semilla": 7624,
+    "relieve": 0.6,
+    "num_banderas": 5,
+    "num_pueblos": 1,
+    "vegetacion": 0.8,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Zona de aterrizaje X-Ray",
+     "El lecho seco del arroyo",
+     "El pelotón perdido",
+     "Zona de aterrizaje Albany",
+     "Ladera del Chu Pong"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu_vietnam"
+     },
+     "B": {
+      "nombre": "Viet Cong",
+      "nacion": "viet_cong"
+     }
+    },
+    "nombre_volcan": "Monte Chu Pong",
+    "helicopteros": true
+   },
+   "equipo_jugador": "B",
+   "dificultad": "facil",
+   "bots": {
+    "B": 9,
+    "A": 7
+   },
+   "tickets": {
+    "B": 210,
+    "A": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "llegar",
+     "zona": "Zona de aterrizaje X-Ray",
+     "radio": 30
+    },
+    {
+     "tipo": "destruir",
+     "bandera": 0,
+     "vida": 400,
+     "clase_objetivo": "radar",
+     "nombre_objetivo": "La estación de radar"
+    },
+    {
+     "tipo": "sobrevivir",
+     "segundos": 90
+    }
+   ],
+   "semilla": 43001,
+   "briefing": {
+    "es": "16 de noviembre de 1965, en el valle de Ia Drang. Un puesto de radio estadounidense dirige la artillería contra los heridos que se retiran hacia la frontera. Guía de noche a tu grupo por la sabana, llega a la zona indicada, destruye el puesto de radio y aguanta hasta poder retirarte. Escucha los grillos y la hierba: el silencio delata a las patrullas.",
+    "en": "The sixteenth of November, 1965, in the Ia Drang valley. An American radio post is directing artillery onto the wounded withdrawing towards the border. Guide your group across the grassland by night, reach the marked area, destroy the radio post and hold on until you can pull back. Listen to the crickets and the grass: silence gives the patrols away."
+   },
+   "hora": "noche",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 1",
+    "en": "Chapter 1"
+   },
+   "narracion_inicio": {
+    "es": "Grillos. Millones de grillos en la sabana, y por encima, muy lejos, el rumor de un helicóptero que no se acerca. Hace frío de noche en las tierras altas, y Thu, que nunca ha salido del delta, tirita bajo su plástico.\nEs el 16 de noviembre de 1965, en el valle de Ia Drang. Llevan semanas caminando con el batallón H15 del Frente. Hace dos días, los bombarderos aplastaron la montaña de Chu Pong y Thu sintió temblar la tierra bajo su vientre como si respirara.\nToan se rasca las picaduras. «En mi tierra, si quieres ir lejos, coges una barca. Aquí todo son cuestas. ¿Quién inventó las montañas?»\nUn sargento del Norte, callado, que apunta nombres en un cuaderno, les explica la misión en voz baja. Los americanos tienen en una loma un puesto de radio que guía su artillería. Cada vez que habla esa radio, caen obuses sobre los heridos que bajan hacia la frontera.\n«Tú conoces los senderos», le dice a Thu. «Llévanos hasta allí sin que nos oigan. El resto es cosa nuestra.»\nThu se ata el pañuelo. Cuenta sus pasos y escucha los grillos: cuando se callan, hay alguien cerca.",
+    "en": "Crickets. Millions of crickets in the grassland, and above them, far off, the drone of a helicopter that never comes closer. The Highland nights are cold, and Thu, who has never left the delta before, shivers under her plastic sheet.\nIt is the sixteenth of November, 1965, in the Ia Drang valley. For weeks they have been walking with the Front's H15 battalion. Two days ago the bombers flattened the Chu Pong mountain, and Thu felt the ground shake beneath her as if it were breathing.\nToan scratches his insect bites. “Where I come from, if you want to go far, you take a boat. Here it's all hills. Who invented mountains?”\nA quiet Northern sergeant, who writes names in a notebook, explains the mission in a low voice. The Americans have a radio post on a knoll that directs their artillery. Every time that radio speaks, shells fall on the wounded being carried towards the border.\n“You know the paths,” he tells Thu. “Get us there without being heard. The rest is up to us.”\nThu ties on her headscarf. She counts her steps and listens to the crickets: when they go quiet, someone is near."
+   },
+   "narracion_fin": {
+    "es": "La radio de la loma calla, y esa noche los porteadores bajan a los heridos sin que caiga un solo obús. El sargento del Norte le da las gracias con una inclinación de cabeza y vuelve a abrir su cuaderno.\nThu y Toan emprenden el regreso por el corredor de la selva. Tardan más de un mes. Cuando por fin huele a río y a arrozal, Thu echa a correr. En Ben Suc, Ma Ba le ha guardado arroz, como cada noche.",
+    "en": "The radio on the knoll goes silent, and that night the porters carry the wounded down without a single shell falling. The Northern sergeant thanks her with a nod and opens his notebook again.\nThu and Toan set off home along the jungle corridor. It takes them more than a month. When at last she smells the river and the paddies, Thu breaks into a run. In Ben Suc, Ma Ba has saved her some rice, as she does every night."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "vn_vietcong_2",
+   "nombre": {
+    "es": "El eco negro",
+    "en": "The Black Echo"
+   },
+   "plantilla": "defensa",
+   "mapa": "v_cu_chi",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "v_cu_chi",
+    "orden": 135,
+    "nombre": "Túneles de Cu Chi",
+    "descripcion": "1966. Operación Crimp: soldados buscan la red de túneles bajo los arrozales y la selva al noroeste de Saigón.",
+    "guerra": "vietnam",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "selva",
+    "tamano": 1200,
+    "semilla": 5654,
+    "relieve": 0.2,
+    "num_banderas": 5,
+    "num_pueblos": 3,
+    "vegetacion": 0.9,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "El arrozal",
+     "La aldea de Ben Suc",
+     "El bosque de Ho Bo",
+     "La red de túneles",
+     "El cuartel subterráneo"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu_vietnam"
+     },
+     "B": {
+      "nombre": "Viet Cong",
+      "nacion": "viet_cong",
+      "tuneles": 8
+     }
+    },
+    "nombres_pueblos": [
+     "Ben Suc",
+     "Cu Chi",
+     "Phu Hoa"
+    ],
+    "helicopteros": true
+   },
+   "equipo_jugador": "B",
+   "dificultad": "facil",
+   "bots": {
+    "B": 10,
+    "A": 8
+   },
+   "tickets": {
+    "B": 210,
+    "A": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "defender",
+     "bandera": 4,
+     "segundos": 120
+    },
+    {
+     "tipo": "proteger",
+     "bandera": 4,
+     "segundos": 150,
+     "vida": 900,
+     "clase_objetivo": "deposito",
+     "nombre_objetivo": "Nuestro depósito de munición"
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 12
+    }
+   ],
+   "semilla": 43002,
+   "briefing": {
+    "es": "Enero de 1966, en los túneles de Cu Chi, durante la operación Crimp. Tropas estadounidenses y australianas buscan las entradas de la red de túneles. Defiende la posición del cuartel subterráneo, protege el depósito de munición y abate a los que intenten llegar hasta él. Usa los túneles para aparecer donde no te esperan.",
+    "en": "January 1966, in the Cu Chi tunnels, during Operation Crimp. American and Australian troops are searching for the entrances to the tunnel network. Defend the underground headquarters, protect the ammunition store and bring down anyone who tries to reach it. Use the tunnels to appear where they least expect you."
+   },
+   "hora": "dia",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 2",
+    "en": "Chapter 2"
+   },
+   "narracion_inicio": {
+    "es": "Tu propia respiración. Eso es lo primero que se oye en un túnel: el aire que entra y sale, el corazón en los oídos, la tierra que cae de la pared cuando rozas con el codo. Arriba, amortiguados, llegan los motores de los helicópteros, ladridos de perros y voces en inglés.\nEs el 8 de enero de 1966, en Cu Chi. Miles de soldados estadounidenses y australianos han llegado al amanecer tras un bombardeo que hizo temblar las vigas. Buscan los túneles.\nEl tío Bay pega la oreja a la pared. «Están echando humo por una entrada del norte. Que lo echen. El codo de agua lo parará.»\nEn una sala más honda, la enfermera Lan prepara vendas con tela de paracaídas. Es menuda, de risa fácil, y canta en voz muy baja mientras corta. «Si bajan hasta aquí, les cantaré a ellos también», dice. Thu no sabe si bromea.\nBay le pone a Thu un fusil en las manos. «Tú vigilarás la entrada del cuartel. Si alguien baja, no le dejes pasar del primer codo. Ahí abajo, el que se pone nervioso, pierde.»\nThu se tumba en la oscuridad. Huele a tierra húmeda y a pólvora vieja.",
+    "en": "Your own breathing. That is the first thing you hear in a tunnel: the air going in and out, your heart in your ears, earth falling from the wall when your elbow brushes it. From above, muffled, come helicopter engines, barking dogs and voices in English.\nIt is the eighth of January, 1966, at Cu Chi. Thousands of American and Australian soldiers arrived at dawn after a bombardment that made the roof beams shake. They are looking for the tunnels.\nUncle Bay presses his ear to the wall. “They're blowing smoke into an entrance to the north. Let them. The water bend will stop it.”\nIn a deeper chamber, the nurse Lan is preparing bandages from parachute cloth. She is small, quick to laugh, and sings very quietly as she cuts. “If they come all the way down here, I'll sing to them too,” she says. Thu cannot tell if she is joking.\nBay puts a rifle in Thu's hands. “You'll watch the entrance to the command chamber. If anyone comes down, don't let him past the first bend. Down there, whoever panics loses.”\nThu lies down in the dark. It smells of damp earth and old gunpowder."
+   },
+   "narracion_fin": {
+    "es": "Después de una semana, los motores se alejan. Arriba quedan cráteres, árboles partidos y entradas de túnel derrumbadas con explosivos. Abajo, el cuartel sigue en pie.\nBay recorre las galerías con una vela y se detiene ante una huella de bota en el barro, muy dentro. «Un australiano», dice. «Ha llegado más lejos que ninguno. Están aprendiendo.» Lan se encoge de hombros y sigue cantando. Esa noche, todos salen a respirar aire de verdad bajo las estrellas, y nadie habla.",
+    "en": "After a week the engines move away. Above ground there are craters, shattered trees and tunnel entrances collapsed with explosives. Below, the command chamber still stands.\nBay walks the galleries with a candle and stops at a boot print in the mud, deep inside. “An Australian,” he says. “He got further than any of them. They're learning.” Lan shrugs and goes on singing. That night they all climb out to breathe real air under the stars, and nobody speaks."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "vn_vietcong_3",
+   "nombre": {
+    "es": "La base sobre los túneles",
+    "en": "The Base above the Tunnels"
+   },
+   "plantilla": "sabotaje",
+   "mapa": "v_cu_chi",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "v_cu_chi",
+    "orden": 135,
+    "nombre": "Túneles de Cu Chi",
+    "descripcion": "1966. Operación Crimp: soldados buscan la red de túneles bajo los arrozales y la selva al noroeste de Saigón.",
+    "guerra": "vietnam",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "selva",
+    "tamano": 1200,
+    "semilla": 5654,
+    "relieve": 0.2,
+    "num_banderas": 5,
+    "num_pueblos": 3,
+    "vegetacion": 0.9,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "El arrozal",
+     "La aldea de Ben Suc",
+     "El bosque de Ho Bo",
+     "La red de túneles",
+     "El cuartel subterráneo"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu_vietnam"
+     },
+     "B": {
+      "nombre": "Viet Cong",
+      "nacion": "viet_cong",
+      "tuneles": 8
+     }
+    },
+    "nombres_pueblos": [
+     "Ben Suc",
+     "Cu Chi",
+     "Phu Hoa"
+    ],
+    "helicopteros": true
+   },
+   "equipo_jugador": "B",
+   "dificultad": "normal",
+   "bots": {
+    "B": 10,
+    "A": 12
+   },
+   "tickets": {
+    "B": 150,
+    "A": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "llegar",
+     "bandera": 2,
+     "radio": 25
+    },
+    {
+     "tipo": "destruir",
+     "bandera": 0,
+     "vida": 500,
+     "clase_objetivo": "deposito",
+     "nombre_objetivo": "El depósito enemigo"
+    },
+    {
+     "tipo": "llegar",
+     "zona": "Base de Viet Cong",
+     "radio": 40
+    }
+   ],
+   "semilla": 43003,
+   "briefing": {
+    "es": "Abril de 1966, en Cu Chi. La 25.ª División estadounidense ha construido su base encima de los túneles. Sal de noche por una galería nueva, cruza hasta el centro del terreno, vuela el depósito de munición enemigo y vuelve a tu base sin que te sigan. Escucha a los centinelas: sus pasos y sus linternas te dicen por dónde no pasar.",
+    "en": "April 1966, at Cu Chi. The American 25th Division has built its base on top of the tunnels. Come out by night through a new gallery, cross to the centre of the area, blow up the enemy ammunition dump and get back to your base without being followed. Listen to the sentries: their footsteps and torches tell you where not to go."
+   },
+   "hora": "noche",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 3",
+    "en": "Chapter 3"
+   },
+   "narracion_inicio": {
+    "es": "Generadores. Al otro lado del arrozal, la nueva base estadounidense ronronea toda la noche: generadores, camiones, una radio que pone canciones en inglés y, de vez en cuando, el estampido de un obús que dispara a ciegas hacia el bosque.\nEs abril de 1966. La 25.ª División ha levantado su campamento en Dong Du, en tierras de Cu Chi. Lo que no sabe es que lo ha construido justo encima de una parte de los túneles. Algunas noches, los guerrilleros oyen las botas de los centinelas por encima de su cabeza.\nEl tío Bay ha cavado durante semanas una galería nueva, solo con las manos y una azada corta. «Sale junto al depósito de combustible y munición», dice. «Treinta metros de tierra entre nosotros y ellos. No toséis.»\nToan se ríe por lo bajo. «Yo no toso. Yo solo canto.»\n«Pues tampoco cantes», dice Lan, y le pone una carga en las manos.\nThu revisa los detonadores por última vez. Esta noche no van a combatir. Van a entrar, a dejar un regalo y a desaparecer antes de que nadie sepa por dónde han venido.",
+    "en": "Generators. Across the paddy, the new American base hums all night long: generators, trucks, a radio playing songs in English and, now and then, the boom of a howitzer firing blind into the woods.\nIt is April 1966. The 25th Division has set up its camp at Dong Du, on Cu Chi land. What it does not know is that it has built it right on top of part of the tunnels. Some nights the guerrillas hear the sentries' boots above their heads.\nFor weeks Uncle Bay has been digging a new gallery with only his hands and a short hoe. “It comes out beside the fuel and ammunition dump,” he says. “Thirty metres of earth between us and them. No coughing.”\nToan chuckles under his breath. “I don't cough. I only sing.”\n“Then don't sing either,” says Lan, and puts a charge in his hands.\nThu checks the detonators one last time. Tonight they are not going to fight. They are going in, leaving a present and vanishing before anyone knows where they came from."
+   },
+   "narracion_fin": {
+    "es": "La noche se vuelve naranja. El depósito arde y estalla durante horas, y las sirenas de la base aúllan sin parar. Los centinelas disparan a las sombras del arrozal, pero no encuentran a nadie.\nBajo tierra, Thu se sienta contra la pared, cubierta de barro, y se ríe sin poder parar. Bay le pasa un cigarrillo de hoja de plátano. «No te rías tanto», le dice. «Mañana vendrán a buscarnos con más rabia.»\nTiene razón. Al amanecer empiezan los bombardeos.",
+    "en": "The night turns orange. The dump burns and explodes for hours, and the base sirens wail without pause. The sentries fire at shadows in the paddy, but find no one.\nUnderground, Thu sits against the wall, covered in mud, and laughs until she cannot stop. Bay passes her a banana-leaf cigarette. “Don't laugh so much,” he tells her. “Tomorrow they'll come looking for us, angrier.”\nHe is right. At dawn the bombing begins."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "vn_vietcong_4",
+   "nombre": {
+    "es": "Lluvia sobre Long Tan",
+    "en": "Rain over Long Tan"
+   },
+   "plantilla": "asalto",
+   "mapa": "v_long_tan",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "v_long_tan",
+    "orden": 136,
+    "nombre": "Long Tan",
+    "descripcion": "18 de agosto de 1966. Una compañía australiana y neozelandesa rodeada en una plantación de caucho bajo un monzón.",
+    "guerra": "vietnam",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "selva",
+    "tamano": 1000,
+    "semilla": 7754,
+    "relieve": 0.2,
+    "num_banderas": 5,
+    "num_pueblos": 1,
+    "vegetacion": 0.9,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "La base de Nui Dat",
+     "La linde de la plantación",
+     "Las tres chozas",
+     "El claro",
+     "La plantación de caucho de Long Tan"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Viet Cong",
+      "nacion": "viet_cong"
+     },
+     "B": {
+      "nombre": "Australia y Nueva Zelanda",
+      "nacion": "australia_vietnam"
+     }
+    },
+    "nombres_pueblos": [
+     "Long Tan"
+    ],
+    "helicopteros": true
+   },
+   "equipo_jugador": "A",
+   "dificultad": "normal",
+   "bots": {
+    "A": 12,
+    "B": 14
+   },
+   "tickets": {
+    "A": 150,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "capturar",
+     "bandera": 1
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 2
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 3
+    },
+    {
+     "tipo": "defender",
+     "bandera": 3,
+     "segundos": 90
+    }
+   ],
+   "semilla": 43004,
+   "briefing": {
+    "es": "18 de agosto de 1966, en la plantación de caucho de Long Tan. Una compañía australiana ha salido de la base de Nui Dat y avanza entre los árboles bajo un aguacero. Avanza con tu regimiento, toma una a una sus posiciones y aguanta en la última. La lluvia tapa los pasos de todos: atención a la artillería enemiga, que cae sin avisar.",
+    "en": "The eighteenth of August, 1966, in the Long Tan rubber plantation. An Australian company has left the base at Nui Dat and is advancing through the trees in a downpour. Push forward with your regiment, take their positions one by one and hold the last. The rain hides everyone's footsteps: beware the enemy artillery, which falls without warning."
+   },
+   "hora": "atardecer",
+   "clima": "lluvia",
+   "capitulo": {
+    "es": "Capítulo 4",
+    "en": "Chapter 4"
+   },
+   "narracion_inicio": {
+    "es": "Un aguacero que lo tapa todo. Llueve tan fuerte sobre la plantación de caucho que las gotas rebotan en el barro y el ruido es como el de un río. Entre las filas rectas de árboles apenas se ve a veinte metros.\nEs la tarde del 18 de agosto de 1966, en la provincia de Phuoc Tuy, al sudeste de Saigón. El Frente ha mandado al tío Bay a enseñar a cavar búnkeres al batallón local D445, y Thu y Toan han venido con él. Ahora están con el regimiento 275, esperando en la plantación de Long Tan.\nCerca de aquí, en Nui Dat, los australianos han levantado su base. Hace dos noches, los morteros del Frente la atacaron. Hoy, una compañía australiana ha salido a buscar a los que dispararon.\nToan tiene el pelo pegado a la cara. «Con esta lluvia no nos oirán ni aunque gritemos.»\n«Ni nosotros a ellos», dice Bay. Por primera vez, Thu lo ve preocupado.\nHacia las cuatro menos veinte suenan los primeros disparos entre los árboles. El jefe de compañía levanta el brazo. Thu respira hondo y se pone en pie.",
+    "en": "A downpour that drowns everything. It is raining so hard on the rubber plantation that the drops bounce off the mud and the noise is like a river. Between the straight rows of trees you can barely see twenty metres.\nIt is the afternoon of the eighteenth of August, 1966, in Phuoc Tuy province, south-east of Saigon. The Front has sent Uncle Bay to teach bunker digging to the local D445 battalion, and Thu and Toan have come with him. Now they are with the 275th Regiment, waiting in the Long Tan plantation.\nNearby, at Nui Dat, the Australians have built their base. Two nights ago the Front's mortars shelled it. Today an Australian company has come out to find whoever fired them.\nToan's hair is plastered to his face. “In this rain they won't hear us even if we shout.”\n“Nor we them,” says Bay. For the first time, Thu sees him worried.\nAt about twenty to four the first shots ring out among the trees. The company commander raises his arm. Thu takes a deep breath and gets to her feet."
+   },
+   "narracion_fin": {
+    "es": "Al anochecer, unos vehículos blindados australianos irrumpen entre los árboles con las ametralladoras encendidas, y llega la orden de retirada. Durante toda la noche, Thu y Toan cargan camillas de bambú por el barro. El Frente se lleva a sus muertos y a sus heridos siempre que puede.\nLa artillería de Nui Dat ha caído sin descanso alrededor de la compañía australiana. Muchos no vuelven del regimiento. Dieciocho australianos mueren también. Al amanecer, Toan, con una pierna vendada, ya no canta. Bay no dice nada en todo el camino.",
+    "en": "At nightfall Australian armoured vehicles burst through the trees, machine guns blazing, and the order to withdraw arrives. All night long Thu and Toan carry bamboo stretchers through the mud. The Front takes away its dead and wounded whenever it can.\nThe artillery from Nui Dat has fallen without pause around the Australian company. Many from the regiment do not come back. Eighteen Australians die as well. At dawn, Toan, his leg bandaged, is no longer singing. Bay says nothing the whole way back."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "vn_vietcong_5",
+   "nombre": {
+    "es": "El último día de Ben Suc",
+    "en": "The Last Day of Ben Suc"
+   },
+   "plantilla": "francotirador",
+   "mapa": "v_cu_chi",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "v_cu_chi",
+    "orden": 135,
+    "nombre": "Túneles de Cu Chi",
+    "descripcion": "1966. Operación Crimp: soldados buscan la red de túneles bajo los arrozales y la selva al noroeste de Saigón.",
+    "guerra": "vietnam",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "selva",
+    "tamano": 1200,
+    "semilla": 5654,
+    "relieve": 0.2,
+    "num_banderas": 5,
+    "num_pueblos": 3,
+    "vegetacion": 0.9,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "El arrozal",
+     "La aldea de Ben Suc",
+     "El bosque de Ho Bo",
+     "La red de túneles",
+     "El cuartel subterráneo"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu_vietnam"
+     },
+     "B": {
+      "nombre": "Viet Cong",
+      "nacion": "viet_cong",
+      "tuneles": 8
+     }
+    },
+    "nombres_pueblos": [
+     "Ben Suc",
+     "Cu Chi",
+     "Phu Hoa"
+    ],
+    "helicopteros": true
+   },
+   "equipo_jugador": "B",
+   "dificultad": "normal",
+   "bots": {
+    "B": 12,
+    "A": 14
+   },
+   "tickets": {
+    "B": 150,
+    "A": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "puesto_tirador",
+     "bandera": 2
+    },
+    {
+     "tipo": "contener",
+     "bandera": 2,
+     "cantidad": 8,
+     "oleada": 3,
+     "cada": 40,
+     "segundos": 420
+    }
+   ],
+   "semilla": 43005,
+   "clase_recomendada": "reconocimiento",
+   "hora": "dia",
+   "clima": "despejado",
+   "briefing": {
+    "es": "8 de enero de 1967, en el Triángulo de Hierro, al empezar la operación Cedar Falls. Mientras los guerrilleros se meten en los túneles, cubre su retirada desde un escondite elevado en la linde del bosque y frena a los soldados que avanzan hacia las entradas. Dispara solo a soldados: tus vecinos están en la plaza de la aldea.",
+    "en": "The eighth of January, 1967, in the Iron Triangle, as Operation Cedar Falls begins. While the guerrillas slip into the tunnels, cover their retreat from a raised hiding place at the edge of the woods and hold back the soldiers advancing on the entrances. Fire only at soldiers: your neighbours are in the village square."
+   },
+   "capitulo": {
+    "es": "Capítulo 5",
+    "en": "Chapter 5"
+   },
+   "narracion_inicio": {
+    "es": "Helicópteros. Decenas de helicópteros a la vez, tan bajos que hacen temblar las hojas de los cocoteros. Thu los oye llegar antes del amanecer y conoce el sonido: son los que traen soldados.\nEs el 8 de enero de 1967. La operación que los americanos llaman Cedar Falls ha empezado en el Triángulo de Hierro, y el primer objetivo es Ben Suc, la aldea de Thu. Por los altavoces de un helicóptero, una voz en vietnamita ordena a los vecinos que no huyan.\nDesde un escondite en la linde del bosque, entre las raíces de un árbol, Thu ve a los soldados rodear las casas. Ve a los vecinos sentados en la plaza, con sus fardos. Ve a su madre. Ma Ba no mira hacia el bosque. Sabe que su hija está allí y no quiere delatarla.\nEl tío Bay le habla al oído, muy bajo. «Los nuestros están metiéndose en los túneles por el bosque de Ho Bo. Necesitan tiempo. Tú tienes el fusil con mira. Que nadie llegue a las entradas.»\nThu apoya el fusil en la raíz. Las manos le tiemblan. Piensa en su madre y se obliga a pensar solo en el viento.",
+    "en": "Helicopters. Dozens of helicopters at once, so low they make the coconut palms shiver. Thu hears them coming before dawn and knows the sound: these are the ones that bring soldiers.\nIt is the eighth of January, 1967. The operation the Americans call Cedar Falls has begun in the Iron Triangle, and the first target is Ben Suc, Thu's village. From a helicopter loudspeaker, a voice in Vietnamese orders the villagers not to run.\nFrom a hiding place at the edge of the woods, among the roots of a tree, Thu watches the soldiers surround the houses. She sees the villagers sitting in the square with their bundles. She sees her mother. Ma Ba does not look towards the woods. She knows her daughter is there, and will not give her away.\nUncle Bay speaks into her ear, very softly. “Our people are getting into the tunnels through the Ho Bo woods. They need time. You have the scoped rifle. Nobody reaches the entrances.”\nThu rests the rifle on the root. Her hands are shaking. She thinks of her mother and forces herself to think only of the wind."
+   },
+   "narracion_fin": {
+    "es": "Los guerrilleros desaparecen bajo tierra. Esa tarde, barcas y helicópteros se llevan a los vecinos de Ben Suc a un campamento lejos de allí. Después llegan las excavadoras. Thu oye desde el bosque cómo caen las casas, una tras otra, y luego el fuego, y luego las bombas que hunden lo que queda.\nBen Suc deja de existir. Semanas más tarde, un enlace le trae a Thu un papel doblado con la letra torpe de su madre: «Estoy viva. Come.» Thu lo guarda en el pecho, junto a sus balas.",
+    "en": "The guerrillas vanish underground. That afternoon, boats and helicopters carry the people of Ben Suc away to a camp far from there. Then the bulldozers come. From the woods, Thu hears the houses fall, one after another, then the fire, then the bombs that bury whatever is left.\nBen Suc ceases to exist. Weeks later, a courier brings Thu a folded scrap of paper in her mother's clumsy hand: “I'm alive. Eat.” Thu keeps it against her chest, beside her bullets."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "vn_vietcong_6",
+   "nombre": {
+    "es": "El recodo del río",
+    "en": "The Bend in the River"
+   },
+   "plantilla": "emboscada",
+   "mapa": "v_mekong",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "v_mekong",
+    "orden": 137,
+    "nombre": "Delta del Mekong",
+    "descripcion": "1967-1969. Patrulleras fluviales, sampanes y aldeas entre canales, arrozales y manglares.",
+    "guerra": "vietnam",
+    "historico": true,
+    "bioma": "puerto",
+    "paisaje": "selva",
+    "tamano": 1300,
+    "semilla": 5778,
+    "relieve": 0.15,
+    "num_banderas": 6,
+    "num_pueblos": 3,
+    "vegetacion": 0.8,
+    "aviacion": true,
+    "armada": true,
+    "blindados": true,
+    "nombres_banderas": [
+     "La base flotante",
+     "El canal de Ben Tre",
+     "La aldea de pescadores",
+     "El mercado flotante",
+     "Los manglares",
+     "El puesto del Viet Cong"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu_vietnam"
+     },
+     "B": {
+      "nombre": "Viet Cong",
+      "nacion": "viet_cong"
+     }
+    },
+    "nombres_pueblos": [
+     "Ben Tre",
+     "My Tho",
+     "Cai Be"
+    ],
+    "helicopteros": true
+   },
+   "equipo_jugador": "B",
+   "dificultad": "normal",
+   "bots": {
+    "B": 14,
+    "A": 16
+   },
+   "tickets": {
+    "B": 150,
+    "A": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "llegar",
+     "bandera": 2,
+     "radio": 30
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 10
+    },
+    {
+     "tipo": "sobrevivir",
+     "segundos": 90
+    }
+   ],
+   "semilla": 43006,
+   "hora": "dia",
+   "clima": "lluvia",
+   "clase_recomendada": "apoyo",
+   "briefing": {
+    "es": "15 de septiembre de 1967, en el río Rach Ba Rai, en el delta del Mekong. Una flotilla de la Fuerza Fluvial Móvil estadounidense remonta el río con tropas a bordo. Llega a tu posición en la orilla, abre fuego cuando entren en el recodo y aguanta su reacción hasta que llegue la orden de dispersarse. La lluvia y los motores tapan muchos sonidos: escucha los desembarcos en la orilla.",
+    "en": "The fifteenth of September, 1967, on the Rach Ba Rai river in the Mekong delta. A flotilla of the American Mobile Riverine Force is heading upriver with troops aboard. Reach your position on the bank, open fire when they enter the bend and hold out against their response until the order comes to scatter. Rain and engines mask many sounds: listen for troops landing on the bank."
+   },
+   "capitulo": {
+    "es": "Capítulo 6",
+    "en": "Chapter 6"
+   },
+   "narracion_inicio": {
+    "es": "Agua. Agua por todas partes: la que cae del cielo, la que corre por los canales, la que llega a la cintura en las trincheras de la orilla. Las palmeras de agua se mueven con el viento y sus hojas suenan como papel.\nEs la mañana del 15 de septiembre de 1967, en el delta del Mekong, junto al río Rach Ba Rai, cerca de Cai Be. Toan está en casa por fin. Conoce cada recodo y cada dique, y durante semanas ha ayudado a Bay a cavar búnkeres en el barro de la orilla para el batallón 263.\nPor el río sube una flotilla estadounidense: barcazas blindadas llenas de soldados, monitores con cañones y lanchas rápidas. Thu las oye antes de verlas, un rumor de motores diésel que crece contra la corriente.\nToan le enseña los dientes en una sonrisa. «Mi madre vive a dos canales de aquí. Cuando acabemos, te invito a comer pescado del de verdad.»\n«Primero el río», dice Bay. «Que pasen el recodo. Que todos estén dentro. Luego, fuego.»\nThu se agacha detrás del dique, con el lanzacohetes de un compañero a su lado. La lluvia le golpea la nuca.",
+    "en": "Water. Water everywhere: falling from the sky, running down the canals, waist-deep in the trenches along the bank. The water palms sway in the wind, and their leaves rustle like paper.\nIt is the morning of the fifteenth of September, 1967, in the Mekong delta, beside the Rach Ba Rai river near Cai Be. Toan is home at last. He knows every bend and every dyke, and for weeks he has helped Bay dig bunkers in the mud of the bank for the 263rd Battalion.\nUp the river comes an American flotilla: armoured troop barges full of soldiers, gun-armed monitors and fast patrol boats. Thu hears them before she sees them, a growl of diesel engines swelling against the current.\nToan grins at her. “My mother lives two canals from here. When we're done, I'll treat you to real fish.”\n“The river first,” says Bay. “Let them round the bend. Let them all get inside. Then fire.”\nThu crouches behind the dyke, a comrade's rocket launcher beside her. The rain drums on the back of her neck."
+   },
+   "narracion_fin": {
+    "es": "Al caer la noche, el batallón se dispersa entre los manglares, en sampanes y a nado. Los barcos estadounidenses se retiran río abajo, con heridos en las cubiertas.\nToan no vuelve al punto de reunión. Lo encuentran al amanecer junto al dique, con la cara hacia el agua. Thu y Bay lo llevan en un sampán hasta la casa de su madre, a dos canales de allí. La mujer no grita. Le lava la cara despacio, como cuando era niño. Esa noche, Thu come pescado del de verdad, y no puede tragar.",
+    "en": "At nightfall the battalion scatters into the mangroves, by sampan and swimming. The American boats pull back downriver, wounded men on their decks.\nToan does not return to the rally point. They find him at dawn beside the dyke, his face towards the water. Thu and Bay carry him by sampan to his mother's house, two canals away. The woman does not scream. She washes his face slowly, as she did when he was a child. That night, Thu eats real fish, and cannot swallow."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "vn_vietcong_7",
+   "nombre": {
+    "es": "La noche de los petardos",
+    "en": "The Night of the Firecrackers"
+   },
+   "plantilla": "golpe_de_mano",
+   "mapa": "v_saigon_tet",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "v_saigon_tet",
+    "orden": 132,
+    "nombre": "Saigón, Tet de 1968",
+    "descripcion": "31 de enero de 1968. Comandos del Viet Cong asaltan la embajada, el palacio y la radio en mitad de la noche.",
+    "guerra": "vietnam",
+    "historico": true,
+    "bioma": "puerto",
+    "paisaje": "ruinas",
+    "tamano": 1200,
+    "semilla": 10303,
+    "relieve": 0.15,
+    "num_banderas": 5,
+    "num_pueblos": 4,
+    "vegetacion": 0.3,
+    "aviacion": true,
+    "armada": true,
+    "blindados": true,
+    "nombres_banderas": [
+     "El hipódromo de Phu Tho",
+     "La emisora de radio",
+     "El palacio presidencial",
+     "La embajada de Estados Unidos",
+     "El aeropuerto de Tan Son Nhut"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Viet Cong",
+      "nacion": "viet_cong"
+     },
+     "B": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu_vietnam"
+     }
+    },
+    "nombres_pueblos": [
+     "Cholon",
+     "Distrito 1",
+     "Gia Dinh",
+     "Tan Son Nhut"
+    ],
+    "helicopteros": true
+   },
+   "equipo_jugador": "A",
+   "dificultad": "dificil",
+   "bots": {
+    "A": 5,
+    "B": 18
+   },
+   "tickets": {
+    "A": 112,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "destruir",
+     "bandera": 1,
+     "vida": 700,
+     "clase_objetivo": "puesto",
+     "nombre_objetivo": "La central de comunicaciones"
+    },
+    {
+     "tipo": "eliminar_oficial",
+     "bandera": 3,
+     "nombre_objetivo": "el comandante de la guarnición"
+    },
+    {
+     "tipo": "sobrevivir",
+     "segundos": 90
+    }
+   ],
+   "semilla": 43007,
+   "sigilo": true,
+   "guardias": true,
+   "alarma": "refuerzos",
+   "refuerzos": 6,
+   "hora": "noche",
+   "clase_recomendada": "comando",
+   "briefing": {
+    "es": "Madrugada del 31 de enero de 1968, en Saigón, en la primera noche de la ofensiva del Tet. Con un grupo pequeño, entra en la zona de la emisora nacional de radio, destruye su sala de control, elimina al jefe de la guardia y aguanta hasta poder retirarte. Los petardos de la fiesta tapan los disparos: muévete en silencio y no dañes a ningún civil.",
+    "en": "The early hours of the thirty-first of January, 1968, in Saigon, on the first night of the Tet Offensive. With a small team, get into the national radio station, destroy its control room, take out the commander of the guard and hold on until you can withdraw. The festival firecrackers mask the gunfire: move quietly and harm no civilian."
+   },
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 7",
+    "en": "Chapter 7"
+   },
+   "narracion_inicio": {
+    "es": "Petardos. Toda la ciudad estalla en petardos, ristras enteras que crepitan en las calles, en los patios, en los balcones. Huele a pólvora dulce y a incienso. Es la primera noche del Tet, el Año Nuevo lunar, y Saigón celebra.\nEs el 31 de enero de 1968. Thu lleva tres días escondida en una casa de Cholon, con un fusil envuelto en esteras. Las armas entraron en la ciudad escondidas en camiones de flores y en cajas que parecían de muebles.\nLa que la ha traído hasta aquí es Minh Chau, una estudiante de literatura con gafas redondas y una calma que asusta. Esta noche lleva un poema metido en el forro del sombrero. «Es para leerlo por la radio», dice. «Si sale bien, lo oirá todo el país.»\nEl jefe del grupo repasa el plan en un susurro. «Tomamos la emisora y sacamos a los empleados a la calle sin un rasguño. A los civiles no se les toca. Si no podemos emitir, volamos la sala de control.»\nEl tío Bay se ha quedado en Cu Chi. Antes de irse, Thu le prometió que volvería.\nA las tres menos cuarto, los petardos se mezclan con los primeros disparos. Ya nadie sabe cuál es cuál.",
+    "en": "Firecrackers. The whole city is exploding with firecrackers, whole strings crackling in the streets, in courtyards, on balconies. It smells of sweet gunpowder and incense. It is the first night of Tet, the lunar New Year, and Saigon is celebrating.\nIt is the thirty-first of January, 1968. Thu has spent three days hidden in a house in Cholon, with a rifle wrapped in sleeping mats. The weapons came into the city hidden in flower trucks and in crates that looked like furniture.\nThe one who brought her here is Minh Chau, a literature student with round glasses and a frightening calm. Tonight she has a poem tucked into the lining of her hat. “It's to read on the radio,” she says. “If this works, the whole country will hear it.”\nThe group leader goes over the plan in a whisper. “We take the station and put the staff out on the street without a scratch. Civilians are not to be touched. If we can't broadcast, we blow up the control room.”\nUncle Bay has stayed behind in Cu Chi. Before she left, Thu promised him she would come back.\nAt a quarter to three, the firecrackers blend with the first gunshots. Nobody can tell one from the other any more."
+   },
+   "narracion_fin": {
+    "es": "La emisora es suya durante unas horas, pero la radio no dice nada. Alguien ha cortado la línea con el transmisor. El poema de Chau se queda en el forro de su sombrero.\nLos empleados salen a la calle con las manos en alto, asustados pero vivos. La sala de control arde. Al amanecer, llegan carros y soldados del Sur, y el grupo escapa por los callejones hacia el hipódromo de Phu Tho. Chau corre delante, sujetándose el sombrero. «La próxima vez», dice sin aliento. «La próxima vez lo oirán.»",
+    "en": "The station is theirs for a few hours, but the radio says nothing. Someone has cut the line to the transmitter. Chau's poem stays in the lining of her hat.\nThe staff walk out into the street with their hands up, frightened but alive. The control room burns. At dawn, Southern tanks and soldiers arrive, and the group escapes through the alleys towards the Phu Tho racecourse. Chau runs ahead, holding on to her hat. “Next time,” she says, breathless. “Next time they'll hear it.”"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "vn_vietcong_8",
+   "nombre": {
+    "es": "El hipódromo de Phu Tho",
+    "en": "The Phu Tho Racecourse"
+   },
+   "plantilla": "defensa",
+   "mapa": "v_saigon_tet",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "v_saigon_tet",
+    "orden": 132,
+    "nombre": "Saigón, Tet de 1968",
+    "descripcion": "31 de enero de 1968. Comandos del Viet Cong asaltan la embajada, el palacio y la radio en mitad de la noche.",
+    "guerra": "vietnam",
+    "historico": true,
+    "bioma": "puerto",
+    "paisaje": "ruinas",
+    "tamano": 1200,
+    "semilla": 10303,
+    "relieve": 0.15,
+    "num_banderas": 5,
+    "num_pueblos": 4,
+    "vegetacion": 0.3,
+    "aviacion": true,
+    "armada": true,
+    "blindados": true,
+    "nombres_banderas": [
+     "El hipódromo de Phu Tho",
+     "La emisora de radio",
+     "El palacio presidencial",
+     "La embajada de Estados Unidos",
+     "El aeropuerto de Tan Son Nhut"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Viet Cong",
+      "nacion": "viet_cong"
+     },
+     "B": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu_vietnam"
+     }
+    },
+    "nombres_pueblos": [
+     "Cholon",
+     "Distrito 1",
+     "Gia Dinh",
+     "Tan Son Nhut"
+    ],
+    "helicopteros": true
+   },
+   "equipo_jugador": "A",
+   "dificultad": "dificil",
+   "bots": {
+    "A": 18,
+    "B": 26
+   },
+   "tickets": {
+    "A": 112,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "defender",
+     "bandera": 0,
+     "segundos": 120
+    },
+    {
+     "tipo": "proteger",
+     "bandera": 0,
+     "segundos": 150,
+     "vida": 900,
+     "clase_objetivo": "deposito",
+     "nombre_objetivo": "Nuestro depósito de munición"
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 12
+    }
+   ],
+   "semilla": 43008,
+   "briefing": {
+    "es": "1 de febrero de 1968, en el hipódromo de Phu Tho, en Saigón. Tu grupo se ha hecho fuerte en las gradas y los establos, y la infantería estadounidense ataca con blindados y helicópteros. Defiende la posición, protege el depósito de munición y abate a los atacantes hasta la noche. Escucha los motores: te dirán por qué calle llega el siguiente ataque.",
+    "en": "The first of February, 1968, at the Phu Tho racecourse in Saigon. Your group has dug in among the stands and stables, and American infantry are attacking with armoured vehicles and helicopters. Hold the position, protect the ammunition store and bring down the attackers until nightfall. Listen to the engines: they will tell you which street the next attack is coming from."
+   },
+   "hora": "dia",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 8",
+    "en": "Chapter 8"
+   },
+   "narracion_inicio": {
+    "es": "Cascos de caballos. Eso es lo que imagina Thu cuando oye el retumbar sobre la pista de tierra, pero no son caballos: son los vehículos blindados estadounidenses que se acercan por las calles de alrededor. El hipódromo de Phu Tho está lleno de guerrilleros del Frente, tumbados detrás de las gradas, en los establos vacíos, entre los carteles de apuestas.\nEs la mañana del 1 de febrero de 1968. La ciudad no se ha levantado como decían los mandos. En muchos barrios, la gente se ha encerrado en casa, aterrada, y ahora el fuego viene de todas partes.\nChau reparte la poca agua que queda. Se ha quitado las gafas para limpiarlas y, sin ellas, parece aún más joven. «Mi madre vive a diez calles de aquí», dice. «Debe de estar escondida debajo de la mesa, como cuando éramos pequeñas.»\nEl jefe de grupo señala las gradas. «Hay que aguantar aquí hasta la noche. Luego saldremos por Cholon. Thu, tú vigilas el depósito de munición. Si cae, caemos todos.»\nThu se coloca entre dos columnas de cemento. Sobre la pista, los helicópteros empiezan a dar vueltas.",
+    "en": "Hoofbeats. That is what Thu imagines when she hears the rumbling over the dirt track, but they are not horses: they are American armoured vehicles closing in through the surrounding streets. The Phu Tho racecourse is full of Front guerrillas, lying behind the stands, in the empty stables, among the betting boards.\nIt is the morning of the first of February, 1968. The city has not risen as the commanders promised. In many districts people have locked themselves in their homes, terrified, and now fire is coming from every direction.\nChau shares out what little water is left. She has taken off her glasses to clean them, and without them she looks even younger. “My mother lives ten streets from here,” she says. “She'll be hiding under the table, like when we were little.”\nThe group leader points to the stands. “We hold here until dark. Then we get out through Cholon. Thu, you guard the ammunition store. If it goes, we all go.”\nThu settles between two concrete pillars. Above the track, helicopters begin to circle."
+   },
+   "narracion_fin": {
+    "es": "Al anochecer, los que quedan salen por los callejones de Cholon. Las casas arden, y familias enteras huyen con lo que pueden llevar en los brazos. Thu lleva el sombrero de Chau. Chau se ha quedado en las gradas, con el poema todavía en el forro.\nEsa misma mañana, en otra calle de Saigón, un general del Sur ha ejecutado a un prisionero del Frente delante de una cámara. La fotografía dará la vuelta al mundo. Thu no lo sabrá hasta mucho después. Ahora solo camina hacia el norte, hacia Cu Chi, hacia la tierra.",
+    "en": "At nightfall, those who are left slip out through the alleys of Cholon. Houses are burning, and whole families flee with whatever they can carry in their arms. Thu is wearing Chau's hat. Chau has stayed behind in the stands, the poem still in its lining.\nThat same morning, in another Saigon street, a Southern general shot a Front prisoner dead in front of a camera. The photograph will go around the world. Thu will not learn of it until much later. For now she only walks north, towards Cu Chi, towards the earth."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "vn_vietcong_9",
+   "nombre": {
+    "es": "Bajo la tierra",
+    "en": "Beneath the Earth"
+   },
+   "plantilla": "supervivencia",
+   "mapa": "v_cu_chi",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "v_cu_chi",
+    "orden": 135,
+    "nombre": "Túneles de Cu Chi",
+    "descripcion": "1966. Operación Crimp: soldados buscan la red de túneles bajo los arrozales y la selva al noroeste de Saigón.",
+    "guerra": "vietnam",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "selva",
+    "tamano": 1200,
+    "semilla": 5654,
+    "relieve": 0.2,
+    "num_banderas": 5,
+    "num_pueblos": 3,
+    "vegetacion": 0.9,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "El arrozal",
+     "La aldea de Ben Suc",
+     "El bosque de Ho Bo",
+     "La red de túneles",
+     "El cuartel subterráneo"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu_vietnam"
+     },
+     "B": {
+      "nombre": "Viet Cong",
+      "nacion": "viet_cong",
+      "tuneles": 8
+     }
+    },
+    "nombres_pueblos": [
+     "Ben Suc",
+     "Cu Chi",
+     "Phu Hoa"
+    ],
+    "helicopteros": true
+   },
+   "equipo_jugador": "B",
+   "dificultad": "dificil",
+   "bots": {
+    "B": 19,
+    "A": 28
+   },
+   "tickets": {
+    "B": 112,
+    "A": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "sobrevivir",
+     "segundos": 240
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 20
+    }
+   ],
+   "semilla": 43009,
+   "briefing": {
+    "es": "Agosto de 1968, en los túneles de Cu Chi. Bombardeos, patrullas con perros y ratas de túnel buscan a lo que queda de tu célula. Aguanta toda la noche bajo la lluvia, usa los túneles para aparecer y desaparecer, y abate a muchos de los atacantes. No te quedes quieta en un mismo sitio: los bombarderos no avisan.",
+    "en": "August 1968, in the Cu Chi tunnels. Bombing raids, patrols with dogs and tunnel rats are hunting what remains of your cell. Hold out all night in the rain, use the tunnels to appear and vanish, and bring down many of the attackers. Never stay put in one place: the bombers give no warning."
+   },
+   "hora": "noche",
+   "clima": "lluvia",
+   "capitulo": {
+    "es": "Capítulo 9",
+    "en": "Chapter 9"
+   },
+   "narracion_inicio": {
+    "es": "Un temblor que empieza en los pies. Los bombarderos B-52 vuelan tan alto que no se oyen. Primero tiembla el suelo, luego cae tierra del techo, luego llega el estruendo, como si el mundo entero se partiera por arriba.\nEs agosto de 1968, en Cu Chi. Después del Tet y de la segunda ofensiva de mayo, el Frente ha perdido a muchos de sus mejores combatientes. En la célula de Thu quedan cinco personas. Ella, con veintiún años, es ahora la jefa.\nLos bombarderos vuelven cada pocas noches. Por el día, los soldados estadounidenses registran el bosque con perros, y unos hombres pequeños y delgados bajan a los túneles con una pistola y una linterna. Los guerrilleros los llaman ratas de túnel. Ellos llaman a los túneles el eco negro.\nEn el hospital subterráneo, Lan opera a la luz de una lámpara mientras el polvo cae sobre la mesa. Ya no canta tan a menudo.\nEl tío Bay tose en un rincón, con el pelo blanco de tierra. «Esta noche vendrán por arriba y por abajo», dice. «Aguantad hasta el amanecer. Después, se cansarán.»\nThu mira a los suyos. «Ya habéis oído. Nadie se queda solo.»",
+    "en": "A tremor that starts in your feet. The B-52 bombers fly so high you cannot hear them. First the ground shakes, then earth falls from the ceiling, then the roar arrives, as if the whole world were splitting open above.\nIt is August 1968, at Cu Chi. After Tet and the second offensive in May, the Front has lost many of its best fighters. Thu's cell is down to five people. At twenty-one, she is now its leader.\nThe bombers return every few nights. By day, American soldiers search the woods with dogs, and small, thin men go down into the tunnels with a pistol and a torch. The guerrillas call them tunnel rats. They call the tunnels the black echo.\nIn the underground hospital, Lan operates by lamplight while dust falls on the table. She does not sing so often now.\nUncle Bay coughs in a corner, his hair white with earth. “Tonight they'll come from above and from below,” he says. “Hold until dawn. After that, they'll tire.”\nThu looks at her people. “You heard him. Nobody is left alone.”"
+   },
+   "narracion_fin": {
+    "es": "Al amanecer, la lluvia apaga el humo y los motores se alejan. Un tramo de galería se ha hundido sobre el tío Bay. Thu y Lan cavan con las manos, sin parar, hasta que encuentran su cara y le oyen toser. Está vivo. Sordo de un oído, pero vivo.\n«Te dije que se cansarían», murmura.\nThu se sienta en la boca del túnel y respira el aire mojado de la mañana. Oye pájaros. Después mira a los suyos, se ajusta el sombrero de Chau y vuelve a bajar a la tierra. La guerra durará siete años más.",
+    "en": "At dawn the rain puts out the smoke and the engines move away. A stretch of gallery has collapsed on top of Uncle Bay. Thu and Lan dig with their bare hands, without stopping, until they find his face and hear him cough. He is alive. Deaf in one ear, but alive.\n“I told you they'd tire,” he mutters.\nThu sits at the mouth of the tunnel and breathes the wet morning air. She hears birds. Then she looks at her people, settles Chau's hat on her head and goes back down into the earth. The war will last seven more years."
+   }
+  }
+ ]
+}

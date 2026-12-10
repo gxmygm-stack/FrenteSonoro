@@ -1,0 +1,61 @@
+{
+ "id": "res_verano_1944",
+ "orden": 344,
+ "nombre": "El verano de los levantamientos",
+ "guerra": "segunda_guerra",
+ "descripcion": "Junio, julio y agosto de 1944: Bretaña, el Vercors y Varsovia. Tres levantamientos de la resistencia mientras los ejércitos aliados se acercan.",
+ "narracion": "Junio de 1944. Los aliados han desembarcado en Normandía y el Ejército Rojo avanza en el este. En toda Europa, la resistencia sale a la luz.",
+ "tickets": 140,
+ "batallones": 3,
+ "fases": [
+  {
+   "mapa": "resistencia_bretana",
+   "nombre": "Bretaña, la víspera",
+   "narracion": "Noche del 5 al 6 de junio. La BBC ha leído los versos de Verlaine. El maquis de Saint-Marcel sale a cortar vías y puentes.",
+   "hora": "noche",
+   "clima": "niebla"
+  },
+  {
+   "mapa": "resistencia_vercors",
+   "nombre": "La meseta del Vercors",
+   "invertir": true,
+   "narracion": "21 de julio. Los planeadores alemanes aterrizan en Vassieux mientras las columnas suben por los pasos. La República libre del Vercors tiene que aguantar.",
+   "hora": "dia",
+   "clima": "despejado"
+  },
+  {
+   "mapa": "resistencia_varsovia",
+   "nombre": "La Ciudad Vieja de Varsovia",
+   "invertir": true,
+   "narracion": "Agosto. El Ejército Nacional polaco se ha levantado. En la Ciudad Vieja, entre barricadas y escombros, hay que resistir.",
+   "hora": "dia",
+   "clima": "humo_incendios"
+  }
+ ],
+ "refuerzos": {
+  "A": {
+   "tipo": "artilleria_pesada",
+   "nombre": "Una cadena de sabotajes",
+   "sonido": "explosion_via_ferrea_res",
+   "alfombra": false,
+   "arma": "res_plastico_808",
+   "impactos": 6,
+   "duracion_s": 30
+  },
+  "B": {
+   "tipo": "tren_blindado",
+   "nombre": "El tren blindado de seguridad",
+   "sonido": "tren_mercancias_res",
+   "alfombra": false,
+   "arma": "res_canon_tren_blindado",
+   "impactos": 8,
+   "duracion_s": 40
+  }
+ },
+ "final_A": "La resistencia ha aguantado. En la historia real el Vercors cayó a finales de julio y Varsovia capituló el 2 de octubre de 1944, tras sesenta y tres días de lucha.",
+ "final_B": "La ocupación aplasta los levantamientos, como en el verano de 1944. Pero en agosto París se libera y la retirada alemana ya no se detiene.",
+ "bandos": {
+  "A": "La resistencia",
+  "B": "Fuerzas de ocupación"
+ }
+}

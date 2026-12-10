@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teclas de Frente Sonoro 1.3.1</title>
+<style>body{font-family:Segoe UI,Arial,sans-serif;font-size:1.1em;line-height:1.5;max-width:50em;margin:1em auto;padding:0 1em}kbd{font-family:inherit;font-weight:bold}</style>
+</head>
+<body>
+<h1>Teclas de Frente Sonoro 1.3.1</h1>
+<p>Esta lista está sacada del registro de acciones del propio juego (juego/interfaz/teclado.py) y de la asignación de fábrica del mando (juego/interfaz/mando.py) con la herramienta herramientas/generar_teclas.py. Todas las teclas y botones de la partida se pueden cambiar en Opciones, Teclas y Opciones, Mando; si los has cambiado, la lista buena es la que dice el juego con <kbd>F1</kbd> durante la partida o en Manual y ayuda, Lista de teclas. Las teclas de los menús son fijas.</p>
+<p>Los nombres de las teclas son los que dice el juego: «Mayúsculas» es la tecla de mayúsculas (Shift), «Re Pág» y «Av Pág» son retroceder y avanzar página, «Retroceso» es la tecla de borrar hacia atrás.</p>
+<p>Volver al <a href="manual.html">manual</a>. La sección del mando está <a href="#mando">al final</a>.</p>
+<h2 id="menus">En los menús</h2>
+<ul>
+<li><kbd>Flecha arriba</kbd> y <kbd>Flecha abajo</kbd>: moverse por las opciones. Suena un clic al moverte y otro sonido al llegar al borde.</li>
+<li><kbd>Inicio</kbd> y <kbd>Fin</kbd>: primera y última opción.</li>
+<li><kbd>Re Pág</kbd> y <kbd>Av Pág</kbd>: diez opciones hacia arriba o hacia abajo.</li>
+<li><kbd>Intro</kbd> o <kbd>Espacio</kbd>: elegir la opción, marcar o desmarcar una casilla.</li>
+<li><kbd>Flecha izquierda</kbd> y <kbd>Flecha derecha</kbd>: cambiar el valor de un ajuste.</li>
+<li>Una letra: salta a la siguiente opción que empieza por esa letra.</li>
+<li><kbd>F1</kbd>: ayuda de la opción en la que estás.</li>
+<li><kbd>F2</kbd>: repetir el último mensaje.</li>
+<li><kbd>Escape</kbd>: volver atrás. En el menú principal, pregunta si quieres salir. Casi todos los menús terminan además con la opción «Volver», que hace lo mismo; no la tienen el principal, las preguntas de sí o no, la pausa, la aparición, los resultados y el aviso de actualización, que tienen su propia salida.</li>
+<li>Con «Menús cíclicos» activado (Opciones, General), al pasar de la última opción a la primera, o al revés, el menú da la vuelta con el aviso de borde.</li>
+</ul>
+<h3>Textos que se leen línea a línea</h3>
+<p>Los textos largos (el marcador, el briefing, la ayuda de teclas, la descripción de un mapa generado) se abren en un lector de líneas.</p>
+<ul>
+<li><kbd>Flecha arriba</kbd> y <kbd>Flecha abajo</kbd>: línea anterior y siguiente.</li>
+<li><kbd>Inicio</kbd> y <kbd>Fin</kbd>: primera y última línea.</li>
+<li><kbd>Re Pág</kbd> y <kbd>Av Pág</kbd>: ocho líneas hacia arriba o hacia abajo.</li>
+<li><kbd>F2</kbd>: repetir la línea actual.</li>
+<li><kbd>Intro</kbd> o <kbd>Escape</kbd>: cerrar.</li>
+</ul>
+<h3>Escribir un texto</h3>
+<p>Al escribir un nombre, una dirección o un mensaje de chat, el juego dice cada letra que escribes.</p>
+<ul>
+<li><kbd>Retroceso</kbd>: borra la última letra y la dice.</li>
+<li><kbd>Flecha arriba</kbd>, <kbd>Flecha abajo</kbd> o <kbd>F2</kbd>: lee todo lo escrito.</li>
+<li><kbd>Intro</kbd>: aceptar. <kbd>Escape</kbd>: cancelar.</li>
+</ul>
+<h3>Cambiar una tecla</h3>
+<p>En Opciones, Teclas, pulsa <kbd>Intro</kbd> sobre una acción y luego la tecla nueva, sola o con <kbd>Mayúsculas</kbd>, <kbd>Control</kbd> o <kbd>Alt</kbd>. <kbd>Escape</kbd> cancela. Si la tecla ya la usa otra acción que puede chocar con esta, el juego te lo dice y te pregunta si se la quitas.</p>
+<h2 id="general">En cualquier momento de la partida</h2>
+<h3>Girar y apuntar</h3>
+<ul>
+<li><kbd>Flecha izquierda</kbd>: Girar a la izquierda mientras la mantienes (mantenla pulsada).</li>
+<li><kbd>Flecha derecha</kbd>: Girar a la derecha mientras la mantienes (mantenla pulsada).</li>
+<li><kbd>Flecha arriba</kbd>: Subir la mira o el morro (mantenla pulsada).</li>
+<li><kbd>Flecha abajo</kbd>: Bajar la mira o el morro (mantenla pulsada).</li>
+</ul>
+<h3>Combate</h3>
+<ul>
+<li><kbd>Espacio</kbd>: Disparar o usar el equipo mientras la mantienes (mantenla pulsada).</li>
+<li><kbd>R</kbd>: Recargar.</li>
+<li><kbd>1</kbd>: Arma o ranura 1.</li>
+<li><kbd>2</kbd>: Arma o ranura 2.</li>
+<li><kbd>3</kbd>: Arma o ranura 3.</li>
+<li><kbd>4</kbd>: Arma o ranura 4.</li>
+<li><kbd>5</kbd>: Arma o ranura 5.</li>
+<li><kbd>Mayúsculas</kbd> + <kbd>Q</kbd>: Siguiente arma o ranura.</li>
+</ul>
+<h3>Ayuda de puntería</h3>
+<ul>
+<li><kbd>Tabulador</kbd>: Ayuda de puntería: siguiente enemigo a la vista.</li>
+<li><kbd>Mayúsculas</kbd> + <kbd>Tabulador</kbd>: Ayuda de puntería: enemigo anterior.</li>
+<li><kbd>T</kbd>: Ayuda de puntería: girar hacia el blanco elegido.</li>
+<li><kbd>Mayúsculas</kbd> + <kbd>T</kbd>: Girar hacia quien te disparó por última vez.</li>
+</ul>
+<h3>Usar y vehículos</h3>
+<ul>
+<li><kbd>E</kbd> o <kbd>Intro</kbd>: Usar: subir o bajar de un vehículo, recoger el equipo de un caído.</li>
+<li><kbd>I</kbd>: Estado del vehículo: velocidad, rumbo, altura, daños, asiento y arma.</li>
+</ul>
+<h3>Orientación</h3>
+<ul>
+<li><kbd>L</kbd>: Dónde estoy: zona, planta, suelo, altura, cuadrícula, bandera más cercana y frente.</li>
+<li><kbd>Mayúsculas</kbd> + <kbd>L</kbd>: Describir la zona en la que estás.</li>
+<li><kbd>C</kbd>: Rumbo de brújula.</li>
+<li><kbd>Control</kbd> + <kbd>C</kbd>: Girar al siguiente punto cardinal: norte, este, sur u oeste.</li>
+<li><kbd>Mayúsculas</kbd> + <kbd>C</kbd>: Inclinación de la mira.</li>
+<li><kbd>Q</kbd>: Escáner: paredes, obstáculos, agua, desniveles, puertas y escaleras alrededor.</li>
+<li><kbd>Control</kbd> + <kbd>Q</kbd>: Escáner direccional: apuntar un haz con las flechas sin girarte.</li>
+<li><kbd>F3</kbd>: Explorar el mapa sin moverte.</li>
+</ul>
+<h3>Baliza de ruta</h3>
+<ul>
+<li><kbd>B</kbd>: Elegir destino de la baliza de ruta.</li>
+<li><kbd>Mayúsculas</kbd> + <kbd>B</kbd>: Apagar la baliza.</li>
+<li><kbd>V</kbd>: Siguiente tramo de la ruta: hacia dónde y a cuánto.</li>
+<li><kbd>Mayúsculas</kbd> + <kbd>V</kbd>: Dirección y distancia en línea recta al destino.</li>
+</ul>
+<h3>Radar y vehículos cercanos</h3>
+<ul>
+<li><kbd>N</kbd>: Radar: enemigos a la vista y compañeros cercanos.</li>
+<li><kbd>Control</kbd> + <kbd>N</kbd>: Radar solo de enemigos.</li>
+<li><kbd>Alt</kbd> + <kbd>N</kbd>: Radar de vehículos libres, banderas y objetivos.</li>
+<li><kbd>Mayúsculas</kbd> + <kbd>N</kbd>: Vehículos cercanos y si tienen sitio.</li>
+</ul>
+<h3>Estado de la partida</h3>
+<ul>
+<li><kbd>H</kbd>: Vida, arma y munición.</li>
+<li><kbd>O</kbd>: Estado de las banderas.</li>
+<li><kbd>M</kbd>: Tickets y puntuación.</li>
+<li><kbd>Mayúsculas</kbd> + <kbd>M</kbd>: Marcador completo de los dos equipos.</li>
+<li><kbd>K</kbd>: Objetivo actual de la misión o del modo.</li>
+<li><kbd>Mayúsculas</kbd> + <kbd>K</kbd>: Repetir la última orden o instrucción: paso del tutorial, objetivo de la misión u orden de radio.</li>
+<li><kbd>Mayúsculas</kbd> + <kbd>O</kbd>: Pedir una pista sobre qué hacer ahora.</li>
+<li><kbd>Control</kbd> + <kbd>M</kbd>: Repetir cómo caíste la última vez.</li>
+<li><kbd>Control</kbd> + <kbd>H</kbd>: Parte: tiempo, suministro, puestos avanzados, obras cercanas y punto de reunión.</li>
+</ul>
+<h3>Comandante</h3>
+<ul>
+<li><kbd>Control</kbd> + <kbd>R</kbd>: Radio del comandante: artillería, humo, reconocimiento, suministros y refuerzos.</li>
+<li><kbd>Control</kbd> + <kbd>G</kbd>: Repetir la última foto del avión de reconocimiento, con su antigüedad.</li>
+</ul>
+<h3>Radio, órdenes y chat</h3>
+<ul>
+<li><kbd>Y</kbd>: Menú de radio.</li>
+<li><kbd>U</kbd>: Órdenes a tu escuadra.</li>
+<li><kbd>F9</kbd>: Escribir en el chat a todos.</li>
+<li><kbd>F10</kbd>: Escribir en el chat de tu equipo.</li>
+<li><kbd>Mayúsculas</kbd> + <kbd>F9</kbd>: Escribir en el chat de tu escuadra.</li>
+</ul>
+<h3>Chat de voz y red</h3>
+<ul>
+<li><kbd>Alt</kbd> + <kbd>V</kbd>: Chat de voz: hablar a los que están cerca (mantén pulsado, o pulsa para empezar y otra vez para acabar).</li>
+<li><kbd>Alt</kbd> + <kbd>R</kbd>: Chat de voz: hablar por la radio de tu escuadra (mantén pulsado, o pulsa para empezar y otra vez para acabar).</li>
+<li><kbd>Alt</kbd> + <kbd>M</kbd>: Menú de red y comunidad: jugadores, silenciar, escuadra, votación, reglas, estadísticas y administración.</li>
+</ul>
+<h3>Tu pelotón</h3>
+<ul>
+<li><kbd>Mayúsculas</kbd> + <kbd>U</kbd>: Tomar el control del siguiente soldado de tu pelotón (también cuando has caído).</li>
+</ul>
+<h3>Mensajes y ayuda</h3>
+<ul>
+<li><kbd>F1</kbd>: Ayuda de las teclas de este momento.</li>
+<li><kbd>Mayúsculas</kbd> + <kbd>F1</kbd>: Lista de todas las acciones: elige una y se hace (pensada para el mando).</li>
+<li><kbd>F2</kbd>: Repetir el último mensaje.</li>
+<li><kbd>Control izquierdo</kbd> o <kbd>Control derecho</kbd>: Callar la voz al momento.</li>
+<li><kbd>Mayúsculas</kbd> + <kbd>H</kbd>: Repasar los sonidos importantes recientes, cada uno desde donde sonó.</li>
+<li><kbd>Re Pág</kbd>: Mensaje anterior del historial.</li>
+<li><kbd>Av Pág</kbd>: Mensaje siguiente del historial.</li>
+<li><kbd>Control</kbd> + <kbd>Re Pág</kbd>: Primer mensaje del historial.</li>
+<li><kbd>Control</kbd> + <kbd>Av Pág</kbd>: Último mensaje del historial.</li>
+<li><kbd>F12</kbd>: Cambiar cuánto habla el juego: mucho, normal o poco.</li>
+</ul>
+<h3>Música y volumen</h3>
+<ul>
+<li><kbd>F4</kbd>: Activar o quitar la música.</li>
+<li><kbd>F5</kbd>: Bajar la música.</li>
+<li><kbd>F6</kbd>: Subir la música.</li>
+<li><kbd>F7</kbd>: Bajar el volumen general.</li>
+<li><kbd>F8</kbd>: Subir el volumen general.</li>
+</ul>
+<h3>Partida</h3>
+<ul>
+<li><kbd>F11</kbd>: Abandonar el cuerpo y volver a elegir aparición (pulsa dos veces).</li>
+<li><kbd>Escape</kbd>: Pausa y menú de la partida.</li>
+</ul>
+<h2 id="pie">A pie</h2>
+<h3>Moverse a pie</h3>
+<ul>
+<li><kbd>W</kbd>: Avanzar (mantenla pulsada).</li>
+<li><kbd>S</kbd>: Retroceder (mantenla pulsada).</li>
+<li><kbd>A</kbd>: Paso lateral a la izquierda (mantenla pulsada).</li>
+<li><kbd>D</kbd>: Paso lateral a la derecha (mantenla pulsada).</li>
+<li><kbd>Mayúsculas izquierda</kbd>: Correr mientras la mantienes (o andar, si corres por defecto) (mantenla pulsada).</li>
+<li><kbd>Coma</kbd>: Girar 45 grados a la izquierda.</li>
+<li><kbd>Punto</kbd>: Girar 45 grados a la derecha.</li>
+<li><kbd>Guion</kbd>: Media vuelta.</li>
+<li><kbd>0</kbd>: Poner la mira horizontal.</li>
+</ul>
+<h3>Posturas, saltos, escaleras y paracaídas</h3>
+<ul>
+<li><kbd>J</kbd>: Saltar, o levantarse; en caída libre abre el paracaídas.</li>
+<li><kbd>X</kbd>: Agacharse o levantarse.</li>
+<li><kbd>Z</kbd>: Cuerpo a tierra o levantarse.</li>
+<li><kbd>Inicio</kbd>: Subir una planta por la escalera.</li>
+<li><kbd>Fin</kbd>: Bajar una planta por la escalera.</li>
+<li><kbd>P</kbd>: Abrir el paracaídas.</li>
+</ul>
+<h3>Equipo de clase, cuchillo y granadas</h3>
+<ul>
+<li><kbd>G</kbd>: Lanzar una granada sin cambiar de arma.</li>
+<li><kbd>F</kbd>: Sacar el equipo de tu clase: botiquín, llave, prismáticos o minas.</li>
+<li><kbd>Mayúsculas</kbd> + <kbd>F</kbd>: Cuchillada rápida: por la espalda o sin que te vean, elimina en silencio.</li>
+</ul>
+<h3>Baliza de ruta a pie</h3>
+<ul>
+<li><kbd>Control</kbd> + <kbd>V</kbd>: Girar hacia el siguiente tramo de la ruta de la baliza.</li>
+</ul>
+<h3>Heridas</h3>
+<ul>
+<li><kbd>Control</kbd> + <kbd>F</kbd>: Vendarte si sangras: quédate quieto tres segundos.</li>
+</ul>
+<h3>Orientación a pie</h3>
+<ul>
+<li><kbd>Alt</kbd> + <kbd>Q</kbd>: Bastón: barrido rápido de izquierda a derecha con un sonido por tipo de obstáculo.</li>
+</ul>
+<h3>Logística y equipo sonoro</h3>
+<ul>
+<li><kbd>Control</kbd> + <kbd>P</kbd>: Colocar el punto de reunión de tu escuadra.</li>
+<li><kbd>Control</kbd> + <kbd>K</kbd>: Construir la obra del punto fijo más cercano (ingeniero, quieto junto a ella).</li>
+<li><kbd>Control</kbd> + <kbd>T</kbd>: Lanzar una bengala hacia delante: revela a los enemigos de la zona, pero te delata.</li>
+<li><kbd>Control</kbd> + <kbd>Z</kbd>: Encender o apagar el detector de minas (ingeniero).</li>
+</ul>
+<h2 id="vehiculo">En un vehículo</h2>
+<p>En un vehículo valen todas las teclas de «En cualquier momento». Además, las teclas de avanzar, retroceder y paso lateral de la sección «A pie» (<kbd>W</kbd>, <kbd>S</kbd>, <kbd>A</kbd> y <kbd>D</kbd>) conducen: <kbd>W</kbd> acelera, <kbd>S</kbd> frena y da marcha atrás, <kbd>A</kbd> y <kbd>D</kbd> giran. Si tu asiento tiene torreta, las flechas mueven la torreta aparte del casco; si no, las flechas izquierda y derecha también giran el vehículo. En los emplazamientos fijos (artillería, antiaéreo, nido de ametralladora) las flechas apuntan.</p>
+<h3>Asientos</h3>
+<ul>
+<li><kbd>X</kbd>: Cambiar al siguiente asiento libre del vehículo.</li>
+</ul>
+<h2 id="avion">Pilotando un avión</h2>
+<p>Pilotando un avión valen las teclas de «En cualquier momento» y la de cambiar de asiento. Los mandos de vuelo usan las mismas teclas de antes con otro significado: <kbd>W</kbd> y <kbd>S</kbd> suben y bajan el acelerador poco a poco (en tierra, <kbd>S</kbd> con el acelerador a cero frena); las flechas arriba y abajo levantan y bajan el morro; las flechas izquierda y derecha alabean (inclinan las alas, y así el avión gira); <kbd>A</kbd> y <kbd>D</kbd> mueven el timón. La opción «Invertir el cabeceo del avión» cambia el sentido de las flechas arriba y abajo. Con el asistente de vuelo activo, cada pulsación de flecha izquierda o derecha cambia el rumbo deseado 15 grados, y cada pulsación de flecha arriba o abajo cambia la altura deseada 25 metros; si la baliza apunta a una pista, el asistente hace solo la aproximación, el aterrizaje y la frenada.</p>
+<h3>Asistente de vuelo</h3>
+<ul>
+<li><kbd>Retroceso</kbd>: Asistente de vuelo: mantiene altura y rumbo; las flechas cambian el rumbo y la altura deseados.</li>
+</ul>
+<h2 id="muerto">Al caer</h2>
+<ul>
+<li><kbd>Intro</kbd>, <kbd>Espacio</kbd> o <kbd>E</kbd>: abrir el menú de aparición si no se ha abierto solo.</li>
+<li>En el menú de aparición, <kbd>Flecha izquierda</kbd> y <kbd>Flecha derecha</kbd> sobre «Aparecer en» y «Clase» eligen el punto y la clase; <kbd>Escape</kbd> abre el menú de la partida.</li>
+</ul>
+<h2 id="explorador">En el explorador del mapa</h2>
+<p>Se abre con <kbd>F3</kbd> en la partida, desde el menú de pausa o de aparición, y desde el generador de mapas.</p>
+<ul>
+<li>Flechas: mover el cursor 25 metros al norte (<kbd>Flecha arriba</kbd>), al sur (<kbd>Flecha abajo</kbd>), al este (<kbd>Flecha derecha</kbd>) o al oeste (<kbd>Flecha izquierda</kbd>).</li>
+<li><kbd>Mayúsculas</kbd> + flechas: 100 metros. <kbd>Control</kbd> + flechas: 5 metros.</li>
+<li><kbd>Inicio</kbd>: volver a tu posición.</li>
+<li><kbd>D</kbd>: dónde está el cursor respecto a ti (hora del reloj, distancia y punto cardinal).</li>
+<li><kbd>P</kbd>: lista de lugares del mapa para saltar a uno.</li>
+<li><kbd>Intro</kbd>: poner la baliza de ruta en el cursor (solo en partida).</li>
+<li><kbd>F1</kbd>: ayuda del explorador.</li>
+<li><kbd>Escape</kbd>: salir.</li>
+</ul>
+<h2 id="mando">Con mando</h2>
+<p>Se puede jugar con un mando de Xbox, PlayStation, Nintendo o compatible, a la vez que con el teclado. Los botones se nombran como en el mando de Xbox; entre paréntesis, cómo se llaman en los de PlayStation y Nintendo cuando cambia. En Opciones, Mando, puedes elegir que el juego los nombre a la manera de Xbox, PlayStation, Nintendo o por su posición (botón inferior, derecho, izquierdo y superior). Esta es la asignación de fábrica; todos los botones se pueden cambiar por contexto en Opciones, Mando.</p>
+<h3 id="mando-menus">En los menús</h3>
+<ul>
+<li>Cruceta o palanca izquierda: moverse por las opciones (arriba y abajo) y cambiar ajustes (izquierda y derecha). La palanca repite si la mantienes.</li>
+<li>A (Equis en PlayStation, B en Nintendo): aceptar.</li>
+<li>B (Círculo en PlayStation, A en Nintendo) o botón Menú: volver.</li>
+<li>Y (Triángulo en PlayStation, X en Nintendo): ayuda de la opción, como <kbd>F1</kbd>.</li>
+<li>X (Cuadrado en PlayStation, Y en Nintendo): repetir el último mensaje, como <kbd>F2</kbd>.</li>
+<li>LB (L1 en PlayStation, L en Nintendo) y RB (R1 en PlayStation, R en Nintendo): diez opciones hacia arriba o hacia abajo.</li>
+<li>Botón Vista (botón Share o Crear en PlayStation, botón menos en Nintendo): primera opción, como <kbd>Inicio</kbd>.</li>
+</ul>
+<h3 id="mando-palancas">Palancas y gatillos en la partida</h3>
+<ul>
+<li>A pie: la palanca izquierda anda (adelante, atrás y pasos laterales); la derecha gira y sube o baja la mira.</li>
+<li>En vehículos: la palanca izquierda acelera, frena y gira; la derecha mueve la torreta o el arma (o gira el vehículo si tu asiento no tiene torreta).</li>
+<li>Pilotando: la palanca izquierda alabea y levanta o baja el morro; la derecha sube y baja el acelerador (arriba y abajo) y mueve el timón (izquierda y derecha). Con el asistente de vuelo activo, las palancas no mueven los mandos de vuelo.</li>
+<li>Gatillo derecho (R2 en PlayStation, ZR en Nintendo): disparar.</li>
+<li>Gatillo izquierdo (L2 en PlayStation, ZL en Nintendo): correr.</li>
+</ul>
+<h3 id="mando-pie">Botones a pie</h3>
+<ul>
+<li>A (Equis en PlayStation, B en Nintendo): Saltar, o levantarse; en caída libre abre el paracaídas.</li>
+<li>B (Círculo en PlayStation, A en Nintendo): Agacharse o levantarse.</li>
+<li>X (Cuadrado en PlayStation, Y en Nintendo): Recargar.</li>
+<li>Y (Triángulo en PlayStation, X en Nintendo): Usar: subir o bajar de un vehículo, recoger el equipo de un caído.</li>
+<li>LB (L1 en PlayStation, L en Nintendo): Lanzar una granada sin cambiar de arma.</li>
+<li>RB (R1 en PlayStation, R en Nintendo): Siguiente arma.</li>
+<li>Pulsar la palanca izquierda (L3 en PlayStation): Cuerpo a tierra o levantarse.</li>
+<li>Pulsar la palanca derecha (R3 en PlayStation): Cuchillada rápida: por la espalda o sin que te vean, elimina en silencio.</li>
+<li>Cruceta arriba: Ayuda de puntería: siguiente enemigo a la vista.</li>
+<li>Cruceta abajo: Escáner: paredes, obstáculos, agua, desniveles, puertas y escaleras alrededor.</li>
+<li>Cruceta izquierda: Elegir destino de la baliza de ruta.</li>
+<li>Cruceta derecha: Radar: enemigos a la vista y compañeros cercanos.</li>
+<li>Botón Menú (botón Options en PlayStation, botón más en Nintendo): Pausa y menú de la partida.</li>
+</ul>
+<h3 id="mando-vehiculo">Botones en vehículos</h3>
+<ul>
+<li>A (Equis en PlayStation, B en Nintendo): Cambiar al siguiente asiento libre del vehículo.</li>
+<li>B (Círculo en PlayStation, A en Nintendo): Repetir el último mensaje.</li>
+<li>X (Cuadrado en PlayStation, Y en Nintendo): Recargar.</li>
+<li>Y (Triángulo en PlayStation, X en Nintendo): Usar: subir o bajar de un vehículo, recoger el equipo de un caído.</li>
+<li>LB (L1 en PlayStation, L en Nintendo): Estado del vehículo: velocidad, rumbo, altura, daños, asiento y arma.</li>
+<li>RB (R1 en PlayStation, R en Nintendo): Siguiente arma.</li>
+<li>Pulsar la palanca izquierda (L3 en PlayStation): Lista de todas las acciones: elige una y se hace (pensada para el mando).</li>
+<li>Pulsar la palanca derecha (R3 en PlayStation): Ayuda de puntería: girar hacia el blanco elegido.</li>
+<li>Cruceta arriba: Ayuda de puntería: siguiente enemigo a la vista.</li>
+<li>Cruceta abajo: Escáner: paredes, obstáculos, agua, desniveles, puertas y escaleras alrededor.</li>
+<li>Cruceta izquierda: Elegir destino de la baliza de ruta.</li>
+<li>Cruceta derecha: Radar: enemigos a la vista y compañeros cercanos.</li>
+<li>Botón Menú (botón Options en PlayStation, botón más en Nintendo): Pausa y menú de la partida.</li>
+</ul>
+<h3 id="mando-avion">Botones pilotando</h3>
+<ul>
+<li>A (Equis en PlayStation, B en Nintendo): Asistente de vuelo: mantiene altura y rumbo; las flechas cambian el rumbo y la altura deseados.</li>
+<li>B (Círculo en PlayStation, A en Nintendo): Abrir el paracaídas.</li>
+<li>X (Cuadrado en PlayStation, Y en Nintendo): Recargar.</li>
+<li>Y (Triángulo en PlayStation, X en Nintendo): Usar: subir o bajar de un vehículo, recoger el equipo de un caído.</li>
+<li>LB (L1 en PlayStation, L en Nintendo): Estado del vehículo: velocidad, rumbo, altura, daños, asiento y arma.</li>
+<li>RB (R1 en PlayStation, R en Nintendo): Siguiente arma.</li>
+<li>Pulsar la palanca izquierda (L3 en PlayStation): Lista de todas las acciones: elige una y se hace (pensada para el mando).</li>
+<li>Pulsar la palanca derecha (R3 en PlayStation): Ayuda de puntería: girar hacia el blanco elegido.</li>
+<li>Cruceta arriba: Ayuda de puntería: siguiente enemigo a la vista.</li>
+<li>Cruceta abajo: Siguiente tramo de la ruta: hacia dónde y a cuánto.</li>
+<li>Cruceta izquierda: Elegir destino de la baliza de ruta.</li>
+<li>Cruceta derecha: Radar: enemigos a la vista y compañeros cercanos.</li>
+<li>Botón Menú (botón Options en PlayStation, botón más en Nintendo): Pausa y menú de la partida.</li>
+</ul>
+<h3 id="mando-segunda">Segunda capa: manteniendo Vista</h3>
+<p>Mientras mantienes el Botón Vista (botón Share o Crear en PlayStation, botón menos en Nintendo), los botones hacen otra acción, igual a pie, en vehículo y pilotando. Pulsado solo, sin otro botón, el botón Vista dice tu estado: vida, arma y munición.</p>
+<ul>
+<li>Vista y A (Equis en PlayStation, B en Nintendo): Dónde estoy: zona, planta, suelo, altura, cuadrícula, bandera más cercana y frente.</li>
+<li>Vista y B (Círculo en PlayStation, A en Nintendo): Rumbo de brújula.</li>
+<li>Vista y X (Cuadrado en PlayStation, Y en Nintendo): Estado de las banderas.</li>
+<li>Vista y Y (Triángulo en PlayStation, X en Nintendo): Tomar el control del siguiente soldado de tu pelotón (también cuando has caído).</li>
+<li>Vista y LB (L1 en PlayStation, L en Nintendo): Menú de radio.</li>
+<li>Vista y RB (R1 en PlayStation, R en Nintendo): Órdenes a tu escuadra.</li>
+<li>Vista y Pulsar la palanca izquierda (L3 en PlayStation): Lista de todas las acciones: elige una y se hace (pensada para el mando).</li>
+<li>Vista y Pulsar la palanca derecha (R3 en PlayStation): Girar hacia quien te disparó por última vez.</li>
+<li>Vista y Cruceta arriba: Siguiente tramo de la ruta: hacia dónde y a cuánto.</li>
+<li>Vista y Cruceta abajo: Dirección y distancia en línea recta al destino.</li>
+<li>Vista y Cruceta izquierda: Objetivo actual de la misión o del modo.</li>
+<li>Vista y Cruceta derecha: Vehículos cercanos y si tienen sitio.</li>
+<li>Vista y Botón Menú (botón Options en PlayStation, botón más en Nintendo): Ayuda de las teclas de este momento.</li>
+</ul>
+<p>Al caer, A o Y abren el menú de aparición y el botón Menú abre la pausa. En Opciones, Mando, «Probar el mando» dice el nombre de cada botón que pulses y lo que hace a pie.</p>
+<h3 id="mando-todo">Todas las acciones con el mando</h3>
+<p>Con el mando se puede hacer todo lo que se hace con el teclado. Lo que no tiene botón propio está en la lista de todas las acciones: Vista y pulsar la palanca izquierda (en vehículo y pilotando, también pulsar la palanca izquierda sola) la abre; con el teclado es <kbd>Mayúsculas</kbd> + <kbd>F1</kbd>. Se elige una acción con la cruceta y A, y se hace en el momento. La ayuda de teclas (<kbd>F1</kbd>) dice también el botón de cada acción cuando hay un mando conectado.</p>
+<h3 id="mando-texto">Escribir con el mando</h3>
+<ul>
+<li>Cruceta arriba y abajo: elegir letra (se dice cada una). LB y RB: saltar de diez en diez.</li>
+<li>Cruceta derecha: escribir la letra elegida. Cruceta izquierda: borrar la última.</li>
+<li>X: leer lo escrito. Vista: ayuda. A: aceptar. B: cancelar.</li>
+</ul>
+<h3 id="mando-explorador">El explorador del mapa con el mando</h3>
+<ul>
+<li>Cruceta: mover el cursor al norte, sur, este u oeste.</li>
+<li>LB y RB: cambiar el paso entre 5, 25 y 100 metros.</li>
+<li>X: dónde está el cursor respecto a ti. Y: ayuda; Y dos veces seguidas: lista de lugares.</li>
+<li>Vista: volver a tu posición. A: poner la baliza en el cursor. B: salir.</li>
+</ul>
+<p>Volver al <a href="manual.html">manual</a>.</p>
+</body>
+</html>

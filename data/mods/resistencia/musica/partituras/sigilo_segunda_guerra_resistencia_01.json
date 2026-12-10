@@ -1,0 +1,167 @@
+{
+ "circunstancia": "sigilo_segunda_guerra",
+ "nombre": "sigilo_segunda_guerra_resistencia_01",
+ "descripcion": "Noche de lanzamiento: pizzicato contenido en la dórico, arpa que apenas se oye y un clarinete que mira al cielo.",
+ "tempo": 62,
+ "tonica": 33,
+ "modo": "DORICO",
+ "compas": 4,
+ "pasos": [
+  [
+   "prog",
+   [
+    [
+     [
+      0,
+      "m"
+     ],
+     [
+      3,
+      "M"
+     ],
+     [
+      0,
+      "m"
+     ],
+     [
+      6,
+      "M"
+     ],
+     [
+      0,
+      "m"
+     ],
+     [
+      3,
+      "M"
+     ],
+     [
+      4,
+      "m"
+     ],
+     [
+      0,
+      "sus2"
+     ]
+    ]
+   ],
+   {
+    "compases_por": 2
+   }
+  ],
+  [
+   "capa_pad",
+   [
+    0,
+    16
+   ],
+   {
+    "lo": 41,
+    "hi": 57,
+    "n": 3,
+    "vel": 0.24,
+    "ataque": 2.5,
+    "rel": 2.5
+   }
+  ],
+  [
+   "capa_bajo",
+   [
+    0,
+    16
+   ],
+   {
+    "lo": 28,
+    "vel": 0.3,
+    "ataque": 1.5,
+    "rel": 2.0
+   }
+  ],
+  [
+   "capa_ostinato",
+   [
+    0,
+    16,
+    "pizz",
+    45
+   ],
+   {
+    "figura": [
+     0,
+     2,
+     1,
+     2,
+     0,
+     2,
+     1,
+     3
+    ],
+    "paso": 0.5,
+    "vel": 0.28,
+    "acentos": [
+     1,
+     0.5,
+     0.7,
+     0.5,
+     0.9,
+     0.5,
+     0.7,
+     0.5
+    ],
+    "pan": -0.2
+   }
+  ],
+  [
+   "capa_ostinato",
+   [
+    4,
+    16,
+    "arpa",
+    57
+   ],
+   {
+    "figura": [
+     0,
+     1,
+     2,
+     1
+    ],
+    "paso": 1,
+    "vel": 0.18,
+    "pan": 0.4
+   }
+  ],
+  [
+   "capa_melodia",
+   [
+    6,
+    14,
+    "maderas",
+    57,
+    69
+   ],
+   {
+    "vel": 0.22,
+    "estilo": "lento",
+    "silencio": 0.35
+   }
+  ],
+  [
+   "redoble",
+   [
+    56,
+    4,
+    0.02,
+    0.12
+   ],
+   {
+    "inst": "caja_lejana"
+   }
+  ]
+ ],
+ "ajustes": {
+  "lp_max": 2800,
+  "sonoridad": -22,
+  "reverb": 0.38
+ }
+}

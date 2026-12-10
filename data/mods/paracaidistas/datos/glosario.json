@@ -1,0 +1,70 @@
+{
+ "_info": "Términos del mod Paracaidistas (1.4.0): se añaden al glosario militar del juego.",
+ "terminos": [
+  {
+   "id": "par_zona_salto",
+   "es": {
+    "termino": "Zona de salto",
+    "definicion": "El terreno elegido para que caigan los paracaidistas. Con viento, fuego antiaéreo o mala navegación, muchos caían lejos de ella.",
+    "ejemplo": "La noche del 5 de junio de 1944, los paracaidistas estadounidenses quedaron dispersos a kilómetros de sus zonas de salto."
+   },
+   "en": {
+    "term": "Drop zone",
+    "definition": "The ground chosen for the paratroopers to land on. With wind, flak or poor navigation, many came down far from it.",
+    "example": "On the night of 5 June 1944, the American paratroopers were scattered miles from their drop zones."
+   }
+  },
+  {
+   "id": "par_zona_aterrizaje",
+   "es": {
+    "termino": "Zona de aterrizaje",
+    "definicion": "El campo donde aterrizan los planeadores. Tiene que ser llano, largo y sin postes: los alemanes llenaban los prados de estacas para impedirlo.",
+    "ejemplo": "Los planeadores de Howard aterrizaron en la zona X a pocos metros del puente de Bénouville."
+   },
+   "en": {
+    "term": "Landing zone",
+    "definition": "The field where the gliders land. It must be flat, long and free of poles: the Germans filled meadows with stakes to prevent it.",
+    "example": "Howard's gliders landed in LZ X a few metres from the Bénouville bridge."
+   }
+  },
+  {
+   "id": "par_planeador",
+   "es": {
+    "termino": "Planeador",
+    "definicion": "Un avión sin motor, remolcado hasta la zona y soltado para aterrizar en silencio con soldados, jeeps o cañones dentro.",
+    "ejemplo": "En el juego, el planeador se oye solo por el viento; al tocar tierra, cruje y se rompe."
+   },
+   "en": {
+    "term": "Glider",
+    "definition": "An aircraft without an engine, towed to the area and released to land silently with soldiers, jeeps or guns inside.",
+    "example": "In the game you hear the glider only by its wind; when it touches down it creaks and breaks up."
+   }
+  },
+  {
+   "id": "par_contenedor",
+   "es": {
+    "termino": "Contenedor de armas",
+    "definicion": "Un tubo metálico que cae con su propio paracaídas con las armas largas, la munición y la radio. Los Fallschirmjäger de 1941 saltaban solo con la pistola y tenían que encontrarlo.",
+    "ejemplo": "En Creta, muchos paracaidistas alemanes murieron buscando su contenedor bajo el fuego."
+   },
+   "en": {
+    "term": "Weapons container",
+    "definition": "A metal tube dropped on its own parachute carrying the long weapons, ammunition and radio. The 1941 Fallschirmjäger jumped with only a pistol and had to find it.",
+    "example": "On Crete, many German paratroopers died looking for their container under fire."
+   }
+  },
+  {
+   "id": "par_luz_verde",
+   "es": {
+    "termino": "Luz verde",
+    "definicion": "La luz junto a la puerta del avión que da la orden de saltar. Antes se enciende la roja: preparados, enganchados y de pie.",
+    "ejemplo": "Cuando suena la luz verde, el jefe del palo salta el primero y los demás le siguen sin parar."
+   },
+   "en": {
+    "term": "Green light",
+    "definition": "The light by the aircraft door that gives the order to jump. The red one comes on first: get ready, hook up and stand up.",
+    "example": "When the green light comes on, the stick leader jumps first and the rest follow without stopping."
+   }
+  }
+ ]
+}

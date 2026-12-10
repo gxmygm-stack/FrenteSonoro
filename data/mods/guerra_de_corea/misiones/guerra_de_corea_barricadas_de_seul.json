@@ -1,0 +1,89 @@
+{
+ "formato": 1,
+ "id": "guerra_de_corea_barricadas_de_seul",
+ "nombre": "Las barricadas de Seúl",
+ "plantilla": "asalto",
+ "mapa": "guerra_de_corea_seul",
+ "ficha_mapa": {
+  "formato": 1,
+  "generador": 1,
+  "id": "guerra_de_corea_seul",
+  "orden": 301,
+  "nombre": "Seúl",
+  "descripcion": "Septiembre de 1950. Barricadas de sacos de arroz en cada cruce, el río Han y la colina del palacio: tres semanas de lucha casa por casa para recuperar la capital.",
+  "guerra": "corea",
+  "historico": true,
+  "bioma": "campo",
+  "paisaje": "ruinas",
+  "tamano": 1200,
+  "semilla": 2809,
+  "relieve": 0.3,
+  "num_banderas": 6,
+  "num_pueblos": 3,
+  "vegetacion": 0.25,
+  "aviacion": true,
+  "armada": false,
+  "blindados": true,
+  "nombres_banderas": [
+   "Yongdungpo",
+   "El río Han",
+   "La estación de Seúl",
+   "La colina 296",
+   "El palacio Gyeongbokgung",
+   "Uijongbu"
+  ],
+  "orden_banderas": true,
+  "equipos": {
+   "A": {
+    "nombre": "Estados Unidos y la ONU",
+    "nacion": "eeuu_corea"
+   },
+   "B": {
+    "nombre": "Corea del Norte",
+    "nacion": "corea_norte",
+    "vehiculos": {
+     "tanque": "su76"
+    }
+   }
+  },
+  "nombres_pueblos": [
+   "Seúl",
+   "Mapo",
+   "Yongsan"
+  ]
+ },
+ "equipo_jugador": "A",
+ "dificultad": "normal",
+ "bots": {
+  "A": 12,
+  "B": 14
+ },
+ "tickets": {
+  "A": 150,
+  "B": 150
+ },
+ "tiempo_limite": 0,
+ "objetivos": [
+  {
+   "tipo": "capturar",
+   "bandera": 2
+  },
+  {
+   "tipo": "capturar",
+   "bandera": 1
+  },
+  {
+   "tipo": "capturar",
+   "bandera": 3
+  },
+  {
+   "tipo": "defender",
+   "bandera": 3,
+   "segundos": 90
+  }
+ ],
+ "semilla": 5201,
+ "briefing": "Septiembre de 1950. Los marines estadounidenses y la infantería de marina surcoreana entran en Seúl por Yongdungpo y el río Han. Toma uno a uno los cruces defendidos con barricadas de sacos de arroz y aguanta la última posición. Cuidado con los cañones de asalto SU-76 escondidos entre las casas: escucha sus motores antes de cruzar una calle.",
+ "hora": "dia",
+ "clima": "despejado"
+}

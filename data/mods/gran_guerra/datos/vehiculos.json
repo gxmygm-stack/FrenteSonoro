@@ -1,0 +1,944 @@
+{
+ "_info": "Vehículos de la Gran Guerra: cada uno parte de su genérico de serie («base» y «modelo»).",
+ "gg_renault_ft": {
+  "nombre": "Renault FT",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 520,
+  "blindaje": 1,
+  "velocidad_max": 4.5,
+  "marcha_atras": 1.5,
+  "aceleracion": 1.2,
+  "giro": 40,
+  "radio": 2.4,
+  "alto": 2.1,
+  "reaparicion": 60,
+  "motor": "motor_tanque_1917_gg",
+  "pendiente_max": 30,
+  "asientos": [
+   {
+    "nombre": "jefe de carro y artillero",
+    "armas": [
+     "gg_canon_37_puteaux",
+     "gg_hotchkiss_montada"
+    ],
+    "torreta": true,
+    "protegido": true
+   }
+  ],
+  "descripcion": "El primer carro con torreta giratoria: pequeño, de dos tripulantes, lento y con un cañón de 37 o una ametralladora Hotchkiss.",
+  "base": "tanque",
+  "modelo": "tanque",
+  "nacion": "gg_francia"
+ },
+ "gg_saint_chamond": {
+  "nombre": "Saint-Chamond",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 900,
+  "blindaje": 1,
+  "velocidad_max": 4.5,
+  "marcha_atras": 1.5,
+  "aceleracion": 1.2,
+  "giro": 22,
+  "radio": 4.0,
+  "alto": 2.4,
+  "reaparicion": 90,
+  "motor": "motor_tanque_1917_gg",
+  "pendiente_max": 24,
+  "asientos": [
+   {
+    "nombre": "jefe de carro y artillero",
+    "armas": [
+     "gg_canon_75_saint_chamond",
+     "gg_hotchkiss_montada"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador de babor",
+    "armas": [
+     "gg_hotchkiss_montada"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador de estribor",
+    "armas": [
+     "gg_hotchkiss_montada"
+    ],
+    "torreta": true,
+    "protegido": true
+   }
+  ],
+  "base": "tanque",
+  "descripcion": "Carro pesado francés de 23 toneladas con un cañón de 75 en la proa y cuatro ametralladoras: su morro largo se atasca en las trincheras.",
+  "modelo": "tanque_pesado",
+  "nacion": "gg_francia"
+ },
+ "gg_peugeot_ac": {
+  "nombre": "Autocañón Peugeot 1914",
+  "categoria": "tierra",
+  "locomocion": "rueda",
+  "vida": 380,
+  "blindaje": 1,
+  "velocidad_max": 15,
+  "marcha_atras": 6,
+  "aceleracion": 3.5,
+  "giro": 45,
+  "radio": 3.2,
+  "alto": 2.5,
+  "reaparicion": 45,
+  "motor": "motor_camion",
+  "pendiente_max": 34,
+  "punto_aparicion": false,
+  "asientos": [
+   {
+    "nombre": "conductor",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "artillero del autocañón",
+    "armas": [
+     "gg_canon_37_puteaux"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Automóvil blindado francés de los primeros meses de la guerra, con un cañón de 37 tras un escudo abierto.",
+  "base": "blindado",
+  "modelo": "blindado",
+  "nacion": "gg_francia"
+ },
+ "gg_spad_xiii": {
+  "nombre": "SPAD S.XIII",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 200,
+  "blindaje": 0,
+  "velocidad_max": 68,
+  "velocidad_min": 22,
+  "despegue": 26,
+  "aceleracion": 8,
+  "giro": 80,
+  "radio": 5,
+  "alto": 3,
+  "reaparicion": 60,
+  "motor": "motor_biplano_lineal_gg",
+  "techo": 650,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "gg_vickers_sincronizadas",
+     "gg_bombas_cooper"
+    ],
+    "protegido": true
+   }
+  ],
+  "descripcion": "El caza francés de 1917 y 1918, robusto y rápido en picado, con motor Hispano-Suiza en V. Lo pilotaron Guynemer, Fonck y los estadounidenses de Rickenbacker.",
+  "base": "caza",
+  "modelo": "caza",
+  "nacion": "gg_francia"
+ },
+ "gg_nieuport_17": {
+  "nombre": "Nieuport 17",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 160,
+  "blindaje": 0,
+  "velocidad_max": 60,
+  "velocidad_min": 22,
+  "despegue": 26,
+  "aceleracion": 8,
+  "giro": 92,
+  "radio": 5,
+  "alto": 3,
+  "reaparicion": 60,
+  "motor": "motor_biplano_rotativo_gg",
+  "techo": 650,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "gg_lewis_ala",
+     "gg_bombas_cooper"
+    ],
+    "protegido": true
+   }
+  ],
+  "descripcion": "Sesquiplano pequeño y muy ágil de 1916, con una Lewis sobre el ala; lo usaron franceses y británicos sobre Verdún y el Somme.",
+  "base": "caza",
+  "modelo": "caza",
+  "nacion": "gg_francia"
+ },
+ "gg_breguet_14": {
+  "nombre": "Breguet 14",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 320,
+  "blindaje": 0,
+  "velocidad_max": 52,
+  "velocidad_min": 22,
+  "despegue": 26,
+  "aceleracion": 6,
+  "giro": 46,
+  "radio": 9,
+  "alto": 4,
+  "reaparicion": 90,
+  "motor": "motor_biplano_lineal_gg",
+  "techo": 600,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "gg_vickers_sincronizadas",
+     "gg_bombas_aviacion"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "observador y ametrallador",
+    "armas": [
+     "gg_lewis_montada"
+    ],
+    "torreta": true,
+    "protegido": true,
+    "mira_atras": true
+   }
+  ],
+  "descripcion": "Biplaza de bombardeo y reconocimiento, con estructura de aluminio y muy robusto; lo usaron también los estadounidenses.",
+  "base": "bombardero",
+  "modelo": "bombardero",
+  "nacion": "gg_francia"
+ },
+ "gg_canon_75_pieza": {
+  "nombre": "Pieza de 75 modelo 1897",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 420,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.8,
+  "alto": 2.0,
+  "reaparicion": 45,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "artillero",
+    "armas": [
+     "gg_canon_75_mle1897"
+    ],
+    "torreta": true,
+    "indirecto": true
+   }
+  ],
+  "descripcion": "La batería del «soixante-quinze» detrás de las líneas: fuego rápido por encima de las trincheras.",
+  "base": "artilleria",
+  "modelo": "artilleria",
+  "nacion": "gg_francia"
+ },
+ "gg_canon_75_antiaereo": {
+  "nombre": "Autocañón antiaéreo de 75",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 420,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.6,
+  "alto": 2.2,
+  "reaparicion": 45,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "artillero",
+    "armas": [
+     "gg_canon_aa_1917"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Un 75 montado sobre un camión De Dion-Bouton para disparar hacia el cielo.",
+  "base": "antiaereo",
+  "modelo": "antiaereo",
+  "nacion": "gg_francia"
+ },
+ "gg_nido_hotchkiss": {
+  "nombre": "Nido de Hotchkiss",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 250,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.2,
+  "alto": 1.4,
+  "reaparicion": 40,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "gg_hotchkiss_m1914"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Una Hotchkiss en su trípode, tras sacos terreros y planchas de acero.",
+  "base": "ametralladora_fija",
+  "modelo": "ametralladora_fija",
+  "nacion": "gg_francia"
+ },
+ "gg_a7v": {
+  "nombre": "Sturmpanzerwagen A7V",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 1000,
+  "blindaje": 1,
+  "velocidad_max": 4.0,
+  "marcha_atras": 1.5,
+  "aceleracion": 1.2,
+  "giro": 22,
+  "radio": 4.0,
+  "alto": 3.3,
+  "reaparicion": 60,
+  "motor": "motor_tanque_1917_gg",
+  "pendiente_max": 22,
+  "asientos": [
+   {
+    "nombre": "jefe de carro y artillero",
+    "armas": [
+     "gg_canon_57_maxim",
+     "gg_mg08_montada"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador de babor",
+    "armas": [
+     "gg_mg08_montada"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador de estribor",
+    "armas": [
+     "gg_mg08_montada"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador trasero",
+    "armas": [
+     "gg_mg08_montada"
+    ],
+    "torreta": true,
+    "protegido": true
+   }
+  ],
+  "descripcion": "El único carro alemán de serie: una caja de acero de treinta toneladas con dieciocho tripulantes, un cañón de 57 en la proa y seis ametralladoras. Solo se construyeron veinte.",
+  "base": "tanque",
+  "modelo": "tanque",
+  "nacion": "gg_alemania"
+ },
+ "gg_beutepanzer_mk4": {
+  "nombre": "Mark IV capturado (Beutepanzer)",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 850,
+  "blindaje": 1,
+  "velocidad_max": 3.5,
+  "marcha_atras": 1.5,
+  "aceleracion": 1.2,
+  "giro": 20,
+  "radio": 4.0,
+  "alto": 2.5,
+  "reaparicion": 90,
+  "motor": "motor_tanque_1917_gg",
+  "pendiente_max": 30,
+  "asientos": [
+   {
+    "nombre": "jefe de carro y conductor",
+    "armas": [
+     "gg_canon_6_libras_corto",
+     "gg_mg08_montada"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "artillero de babor",
+    "armas": [
+     "gg_canon_6_libras_corto"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador de estribor",
+    "armas": [
+     "gg_mg08_montada"
+    ],
+    "torreta": true,
+    "protegido": true
+   }
+  ],
+  "base": "tanque",
+  "descripcion": "Carros británicos recuperados del campo de batalla y reparados en Charleroi: el ejército alemán usó más Mark IV capturados que A7V propios.",
+  "modelo": "tanque_pesado",
+  "nacion": "gg_alemania"
+ },
+ "gg_ehrhardt_ev4": {
+  "nombre": "Autoametralladora Ehrhardt E-V/4",
+  "categoria": "tierra",
+  "locomocion": "rueda",
+  "vida": 520,
+  "blindaje": 1,
+  "velocidad_max": 16,
+  "marcha_atras": 6,
+  "aceleracion": 3.0,
+  "giro": 45,
+  "radio": 3.2,
+  "alto": 2.5,
+  "reaparicion": 45,
+  "motor": "motor_camion",
+  "pendiente_max": 34,
+  "punto_aparicion": false,
+  "asientos": [
+   {
+    "nombre": "conductor",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "gg_mg08_montada"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador trasero",
+    "armas": [
+     "gg_mg08_montada"
+    ],
+    "torreta": true,
+    "protegido": true
+   }
+  ],
+  "descripcion": "Gran blindado de ruedas de 1917 con tres ametralladoras MG 08.",
+  "base": "blindado",
+  "modelo": "blindado",
+  "nacion": "gg_alemania"
+ },
+ "gg_fokker_d7": {
+  "nombre": "Fokker D.VII",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 200,
+  "blindaje": 0,
+  "velocidad_max": 66,
+  "velocidad_min": 22,
+  "despegue": 26,
+  "aceleracion": 8,
+  "giro": 84,
+  "radio": 5,
+  "alto": 3,
+  "reaparicion": 60,
+  "motor": "motor_biplano_lineal_gg",
+  "techo": 650,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "gg_spandau_sincronizadas",
+     "gg_bombas_cooper"
+    ],
+    "protegido": true
+   }
+  ],
+  "descripcion": "El mejor caza alemán de 1918: tan bueno que el armisticio exigió entregarlos todos.",
+  "base": "caza",
+  "modelo": "caza",
+  "nacion": "gg_alemania"
+ },
+ "gg_fokker_dr1": {
+  "nombre": "Fokker Dr.I",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 170,
+  "blindaje": 0,
+  "velocidad_max": 58,
+  "velocidad_min": 22,
+  "despegue": 26,
+  "aceleracion": 8,
+  "giro": 100,
+  "radio": 5,
+  "alto": 3,
+  "reaparicion": 60,
+  "motor": "motor_biplano_rotativo_gg",
+  "techo": 650,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "gg_spandau_sincronizadas",
+     "gg_bombas_cooper"
+    ],
+    "protegido": true
+   }
+  ],
+  "descripcion": "El triplano de 1917: lento, pero de giro endiablado y subida rápida.",
+  "base": "caza",
+  "modelo": "caza",
+  "nacion": "gg_alemania"
+ },
+ "gg_albatros_d2": {
+  "nombre": "Albatros D.II",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 180,
+  "blindaje": 0,
+  "velocidad_max": 60,
+  "velocidad_min": 22,
+  "despegue": 26,
+  "aceleracion": 8,
+  "giro": 80,
+  "radio": 5,
+  "alto": 3,
+  "reaparicion": 60,
+  "motor": "motor_biplano_lineal_gg",
+  "techo": 650,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "gg_spandau_sincronizadas",
+     "gg_bombas_cooper"
+    ],
+    "protegido": true
+   }
+  ],
+  "descripcion": "Caza alemán de finales de 1916 con dos ametralladoras sincronizadas: devolvió a Alemania el dominio del cielo sobre el Somme.",
+  "base": "caza",
+  "modelo": "caza",
+  "nacion": "gg_alemania"
+ },
+ "gg_gotha_gv": {
+  "nombre": "Gotha G.V",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 420,
+  "blindaje": 0,
+  "velocidad_max": 48,
+  "velocidad_min": 22,
+  "despegue": 26,
+  "aceleracion": 6,
+  "giro": 36,
+  "radio": 9,
+  "alto": 4,
+  "reaparicion": 90,
+  "motor": "motor_biplano_lineal_gg",
+  "techo": 600,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "gg_bombas_aviacion"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador de proa",
+    "armas": [
+     "gg_mg08_montada"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "artillero de cola",
+    "armas": [
+     "gg_mg08_montada"
+    ],
+    "torreta": true,
+    "protegido": true,
+    "mira_atras": true
+   }
+  ],
+  "descripcion": "Bombardero bimotor pesado que atacó Londres de noche en 1917 y 1918.",
+  "base": "bombardero",
+  "modelo": "bombardero",
+  "nacion": "gg_alemania"
+ },
+ "gg_fk96": {
+  "nombre": "Batería de FK 96 n.A.",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 420,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.8,
+  "alto": 2.0,
+  "reaparicion": 45,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "artillero",
+    "armas": [
+     "gg_fk96_77"
+    ],
+    "torreta": true,
+    "indirecto": true
+   }
+  ],
+  "descripcion": "Cañones de campaña de 7,7 centímetros tras la línea, disparando por encima de las trincheras.",
+  "base": "artilleria",
+  "modelo": "artilleria",
+  "nacion": "gg_alemania"
+ },
+ "gg_fk96_flesquieres": {
+  "nombre": "Cañón de campaña en tiro directo",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 380,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.8,
+  "alto": 2.0,
+  "reaparicion": 45,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "artillero",
+    "armas": [
+     "gg_fk96_directo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Una pieza de 7,7 emplazada para disparar a ojo contra los carros: así frenaron los artilleros de Flesquières a los Mark IV en Cambrai.",
+  "base": "artilleria",
+  "modelo": "artilleria",
+  "nacion": "gg_alemania"
+ },
+ "gg_flak_77": {
+  "nombre": "Cañón antiaéreo de 7,7 centímetros",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 420,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.6,
+  "alto": 2.2,
+  "reaparicion": 45,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "artillero",
+    "armas": [
+     "gg_canon_aa_1917"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Cañón de campaña en un afuste alto para disparar contra los aviones.",
+  "base": "antiaereo",
+  "modelo": "antiaereo",
+  "nacion": "gg_alemania"
+ },
+ "gg_nido_mg08": {
+  "nombre": "Fortín de hormigón con MG 08",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 360,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.2,
+  "alto": 1.4,
+  "reaparicion": 40,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "gg_mg08"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Un fortín de hormigón armado, de los que los británicos llamaban «pillbox» en Flandes, con una MG 08 en la tronera.",
+  "base": "ametralladora_fija",
+  "modelo": "ametralladora_fija",
+  "nacion": "gg_alemania"
+ },
+ "gg_mark_iv": {
+  "nombre": "Mark IV «macho»",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 850,
+  "blindaje": 1,
+  "velocidad_max": 3.5,
+  "marcha_atras": 1.5,
+  "aceleracion": 1.2,
+  "giro": 20,
+  "radio": 4.0,
+  "alto": 2.5,
+  "reaparicion": 60,
+  "motor": "motor_tanque_1917_gg",
+  "pendiente_max": 30,
+  "asientos": [
+   {
+    "nombre": "jefe de carro y conductor",
+    "armas": [
+     "gg_canon_6_libras_corto",
+     "gg_lewis_montada"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "artillero de babor",
+    "armas": [
+     "gg_canon_6_libras_corto"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "artillero de estribor",
+    "armas": [
+     "gg_canon_6_libras_corto"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador trasero",
+    "armas": [
+     "gg_lewis_montada"
+    ],
+    "torreta": true,
+    "protegido": true
+   }
+  ],
+  "descripcion": "El carro romboidal británico de Cambrai: orugas alrededor de todo el casco, dos cañones de 6 libras en los costados y ametralladoras Lewis. Ocho tripulantes entre el calor y los gases del motor.",
+  "base": "tanque",
+  "modelo": "tanque",
+  "nacion": "gg_imperio_britanico"
+ },
+ "gg_mark_v": {
+  "nombre": "Mark V",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 900,
+  "blindaje": 1,
+  "velocidad_max": 4.2,
+  "marcha_atras": 1.5,
+  "aceleracion": 1.2,
+  "giro": 24,
+  "radio": 4.0,
+  "alto": 2.6,
+  "reaparicion": 90,
+  "motor": "motor_tanque_1917_gg",
+  "pendiente_max": 30,
+  "asientos": [
+   {
+    "nombre": "jefe de carro y conductor",
+    "armas": [
+     "gg_canon_6_libras_corto",
+     "gg_lewis_montada"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "artillero de babor",
+    "armas": [
+     "gg_canon_6_libras_corto"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "artillero de estribor",
+    "armas": [
+     "gg_canon_6_libras_corto"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador trasero",
+    "armas": [
+     "gg_lewis_montada"
+    ],
+    "torreta": true,
+    "protegido": true
+   }
+  ],
+  "base": "tanque",
+  "descripcion": "El romboidal de 1918, con un motor Ricardo más potente y una sola persona al volante; lo usó también el 301.º Batallón de Carros estadounidense.",
+  "modelo": "tanque_pesado",
+  "nacion": "gg_imperio_britanico"
+ },
+ "gg_rolls_royce_ac": {
+  "nombre": "Autoametralladora Rolls-Royce",
+  "categoria": "tierra",
+  "locomocion": "rueda",
+  "vida": 420,
+  "blindaje": 1,
+  "velocidad_max": 18,
+  "marcha_atras": 6,
+  "aceleracion": 4,
+  "giro": 45,
+  "radio": 2.6,
+  "alto": 2.5,
+  "reaparicion": 45,
+  "motor": "motor_camion",
+  "pendiente_max": 34,
+  "punto_aparicion": false,
+  "asientos": [
+   {
+    "nombre": "conductor",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "gg_vickers_montada"
+    ],
+    "torreta": true,
+    "protegido": true
+   }
+  ],
+  "descripcion": "Un Silver Ghost blindado con torreta y una Vickers: rápido por carretera e inútil en el barro.",
+  "base": "blindado",
+  "modelo": "blindado",
+  "nacion": "gg_imperio_britanico"
+ },
+ "gg_sopwith_camel": {
+  "nombre": "Sopwith Camel",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 170,
+  "blindaje": 0,
+  "velocidad_max": 64,
+  "velocidad_min": 22,
+  "despegue": 26,
+  "aceleracion": 8,
+  "giro": 96,
+  "radio": 5,
+  "alto": 3,
+  "reaparicion": 60,
+  "motor": "motor_biplano_rotativo_gg",
+  "techo": 650,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "gg_vickers_sincronizadas",
+     "gg_bombas_cooper"
+    ],
+    "protegido": true
+   }
+  ],
+  "descripcion": "El caza británico más famoso: el par de su motor rotativo lo hacía girar a la derecha como ninguno, y se llevó por delante a muchos pilotos novatos.",
+  "base": "caza",
+  "modelo": "caza",
+  "nacion": "gg_imperio_britanico"
+ },
+ "gg_airco_dh4": {
+  "nombre": "Airco DH.4",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 320,
+  "blindaje": 0,
+  "velocidad_max": 56,
+  "velocidad_min": 22,
+  "despegue": 26,
+  "aceleracion": 6,
+  "giro": 46,
+  "radio": 9,
+  "alto": 4,
+  "reaparicion": 90,
+  "motor": "motor_biplano_lineal_gg",
+  "techo": 600,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "gg_vickers_sincronizadas",
+     "gg_bombas_aviacion"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "observador y ametrallador",
+    "armas": [
+     "gg_lewis_montada"
+    ],
+    "torreta": true,
+    "protegido": true,
+    "mira_atras": true
+   }
+  ],
+  "descripcion": "Bombardero diurno biplaza británico, rápido para su época.",
+  "base": "bombardero",
+  "modelo": "bombardero",
+  "nacion": "gg_imperio_britanico"
+ },
+ "gg_qf_18_pieza": {
+  "nombre": "Batería de 18 libras",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 420,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.8,
+  "alto": 2.0,
+  "reaparicion": 45,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "artillero",
+    "armas": [
+     "gg_qf_18_libras"
+    ],
+    "torreta": true,
+    "indirecto": true
+   }
+  ],
+  "descripcion": "Cañones QF de 18 libras detrás de la línea británica.",
+  "base": "artilleria",
+  "modelo": "artilleria",
+  "nacion": "gg_imperio_britanico"
+ },
+ "gg_qf_13_aa": {
+  "nombre": "Cañón antiaéreo QF de 13 libras",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 420,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.6,
+  "alto": 2.2,
+  "reaparicion": 45,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "artillero",
+    "armas": [
+     "gg_canon_aa_1917"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Cañón de caballería montado en un camión para disparar contra los aviones.",
+  "base": "antiaereo",
+  "modelo": "antiaereo",
+  "nacion": "gg_imperio_britanico"
+ }
+}

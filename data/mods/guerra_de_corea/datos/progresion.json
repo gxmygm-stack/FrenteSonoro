@@ -1,0 +1,49 @@
+{
+ "_info": "Rangos de los ejércitos del mod (1.4.0), del más bajo al más alto. Los voluntarios chinos no tenían rangos en 1950 (llegaron en 1955): sus escalones son los cargos, en pinyin.",
+ "rangos": {
+  "eeuu_corea": [
+   "Private",
+   "Private First Class",
+   "Corporal",
+   "Sergeant",
+   "Sergeant First Class",
+   "Master Sergeant",
+   "Second Lieutenant",
+   "First Lieutenant",
+   "Captain"
+  ],
+  "corea_sur": [
+   "Ideungbyeong",
+   "Ildeungbyeong",
+   "Sangdeungbyeong",
+   "Hasa",
+   "Jungsa",
+   "Sangsa",
+   "Sowi",
+   "Jungwi",
+   "Daewi"
+  ],
+  "corea_norte": [
+   "Jeonsa",
+   "Sangdeungbyeong",
+   "Hasa",
+   "Jungsa",
+   "Sangsa",
+   "Sowi",
+   "Jungwi",
+   "Sangwi",
+   "Daewi"
+  ],
+  "china_corea": [
+   "Zhanshi",
+   "Fubanzhang",
+   "Banzhang",
+   "Fupaizhang",
+   "Paizhang",
+   "Fulianzhang",
+   "Lianzhang",
+   "Fuyingzhang",
+   "Yingzhang"
+  ]
+ }
+}

@@ -1,0 +1,294 @@
+{
+ "circunstancia": "aire",
+ "nombre": "paracaidistas_aire_luz_roja",
+ "descripcion": "Luz roja: el vuelo hacia la zona de salto en re dórico, con un ostinato que imita los motores y un acorde mayor cuando se enciende la luz verde.",
+ "tempo": 84,
+ "tonica": 38,
+ "modo": "DORICO",
+ "compas": 4,
+ "pasos": [
+  [
+   "prog",
+   [
+    [
+     [
+      0,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      6,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      3,
+      "M"
+     ],
+     [
+      6,
+      "d"
+     ],
+     [
+      4,
+      "sus4"
+     ]
+    ]
+   ]
+  ],
+  [
+   "prog",
+   [
+    [
+     [
+      0,
+      "d"
+     ],
+     [
+      5,
+      "d"
+     ],
+     [
+      3,
+      "M"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      6,
+      "d"
+     ],
+     [
+      3,
+      "M"
+     ],
+     [
+      [
+       4,
+       "sus4"
+      ],
+      [
+       4,
+       "m"
+      ]
+     ],
+     [
+      0,
+      "d"
+     ]
+    ]
+   ]
+  ],
+  [
+   "prog",
+   [
+    [
+     [
+      3,
+      "M"
+     ],
+     [
+      3,
+      "M"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      6,
+      "d"
+     ],
+     [
+      5,
+      "d"
+     ],
+     [
+      4,
+      "sus4"
+     ],
+     [
+      0,
+      "M"
+     ]
+    ]
+   ]
+  ],
+  [
+   "capa_ostinato",
+   [
+    0,
+    24,
+    "cortas"
+   ],
+   {
+    "lo": 38,
+    "figura": [
+     0,
+     0,
+     1,
+     0,
+     0,
+     2,
+     0,
+     1
+    ],
+    "paso": 0.5,
+    "vel": [
+     0.35,
+     0.5
+    ],
+    "acentos": [
+     1,
+     0.55,
+     0.7,
+     0.55,
+     1,
+     0.55,
+     0.8,
+     0.55
+    ],
+    "pan": 0.25
+   }
+  ],
+  [
+   "capa_bajo",
+   [
+    0,
+    24
+   ],
+   {
+    "lo": 26,
+    "patron": "pulso8",
+    "vel": 0.42,
+    "ataque": 0.03,
+    "rel": 0.2
+   }
+  ],
+  [
+   "capa_pad",
+   [
+    0,
+    8
+   ],
+   {
+    "lo": 45,
+    "hi": 60,
+    "n": 3,
+    "vel": 0.3,
+    "ataque": 1.5,
+    "rel": 1.5
+   }
+  ],
+  [
+   "capa_pad",
+   [
+    8,
+    24
+   ],
+   {
+    "inst": "trompa",
+    "lo": 50,
+    "hi": 62,
+    "n": 3,
+    "vel": [
+     0.3,
+     0.45
+    ],
+    "ataque": 1.0,
+    "rel": 1.0
+   }
+  ],
+  [
+   "capa_melodia",
+   [
+    8,
+    16,
+    "chelos",
+    50,
+    64
+   ],
+   {
+    "vel": 0.42,
+    "estilo": "lento",
+    "silencio": 0.15
+   }
+  ],
+  [
+   "capa_melodia",
+   [
+    16,
+    24,
+    "violines",
+    62,
+    76
+   ],
+   {
+    "vel": [
+     0.4,
+     0.55
+    ],
+    "estilo": "medio"
+   }
+  ],
+  [
+   "capa_timbal",
+   [
+    8,
+    24,
+    "latido"
+   ],
+   {
+    "vel": [
+     0.3,
+     0.45
+    ],
+    "redoble_final": 8
+   }
+  ],
+  [
+   "capa_caja",
+   [
+    16,
+    24,
+    "tension"
+   ],
+   {
+    "vel": 0.3,
+    "redoble_cada": 8,
+    "inst": "caja_lejana"
+   }
+  ],
+  [
+   "platillo",
+   [
+    92
+   ],
+   {
+    "vel": 0.3,
+    "crecida_negras": 4
+   }
+  ]
+ ],
+ "ajustes": {
+  "sonoridad": -20,
+  "hueco": -2.0,
+  "lp_max": 5000
+ }
+}

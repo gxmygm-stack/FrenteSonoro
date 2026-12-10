@@ -1,0 +1,274 @@
+{
+ "_info": "Ejércitos nuevos del mod. armas: familia genérica -> armas del ejército (la primera es la de serie); vehiculos: genérico de los mapas -> el del ejército; null: no lo tiene.",
+ "paracaidistas_alemanes": {
+  "nombre": "Paracaidistas alemanes",
+  "ejercito": "Fallschirmjäger de la Luftwaffe",
+  "gentilicio": "paracaidistas alemanes",
+  "bando": "eje",
+  "era": "segunda_guerra",
+  "grito": "clamor_alemania",
+  "idioma_gritos": "de",
+  "descripcion": "Las tropas aerotransportadas alemanas, que formaban parte de la Luftwaffe: saltan con el subfusil MP 40 y recogen fusiles y ametralladoras MG 34 de los contenedores; más tarde, el fusil automático FG 42. Aviones Ju 52, planeadores DFS 230 y la moto oruga Kettenkrad.",
+  "armas": {
+   "fusil": [
+    "kar98k"
+   ],
+   "carabina": [],
+   "subfusil": [
+    "mp40"
+   ],
+   "ametralladora": [
+    "mg34_bipode",
+    "fg42"
+   ],
+   "precision": [
+    "kar98k_zf"
+   ],
+   "pistola": [
+    "walther_p38",
+    "luger_p08"
+   ],
+   "pistola_silenciada": [
+    "walther_ppk_s"
+   ],
+   "antitanque": [
+    "pzb39",
+    "panzerfaust"
+   ],
+   "granada": [
+    "stielhandgranate"
+   ],
+   "ametralladora_apoyo": [
+    "mg34_apoyo"
+   ],
+   "mortero": [
+    "granatwerfer_34"
+   ],
+   "lanzallamas": [
+    "flammenwerfer_41"
+   ],
+   "ametralladora_vehiculo": [
+    "mg34_montada"
+   ],
+   "escopeta": [],
+   "lanzagranadas": [],
+   "claymore": [],
+   "trampa": []
+  },
+  "vehiculos": {
+   "jeep": "kettenkrad",
+   "blindado": null,
+   "tanque": null,
+   "tanque_pesado": null,
+   "caza": "bf109",
+   "bombardero": "ju52",
+   "lancha": "lancha_alemana",
+   "destructor": null,
+   "antiaereo": "flak_38",
+   "artilleria": "lg40",
+   "ametralladora_fija": "nido_mg34",
+   "helicoptero": null,
+   "helicoptero_ataque": null,
+   "reactor": null
+  }
+ },
+ "paracaidistas_britanicos": {
+  "nombre": "Paracaidistas británicos",
+  "ejercito": "Divisiones Aerotransportadas británicas",
+  "gentilicio": "paracaidistas británicos",
+  "bando": "aliados",
+  "era": "segunda_guerra",
+  "grito": "clamor_paras_uk",
+  "idioma_gritos": "en",
+  "descripcion": "Los «diablos rojos» de boina granate: el subfusil Sten Mk V, la granada Gammon, el PIAT, planeadores Horsa, aviones Dakota y carros ligeros que llegan en planeador.",
+  "armas": {
+   "fusil": [
+    "lee_enfield_no4"
+   ],
+   "carabina": [
+    "de_lisle"
+   ],
+   "subfusil": [
+    "sten_mk5",
+    "sten_mk2"
+   ],
+   "ametralladora": [
+    "bren"
+   ],
+   "precision": [
+    "lee_enfield_t"
+   ],
+   "pistola": [
+    "webley_mk4"
+   ],
+   "pistola_silenciada": [
+    "welrod"
+   ],
+   "antitanque": [
+    "piat"
+   ],
+   "granada": [
+    "mills_36",
+    "gammon_82"
+   ],
+   "ametralladora_apoyo": [
+    "vickers"
+   ],
+   "mortero": [
+    "mortero_2_pulgadas"
+   ],
+   "lanzallamas": [],
+   "ametralladora_vehiculo": [
+    "vickers_k",
+    "vickers_montada"
+   ],
+   "escopeta": [],
+   "lanzagranadas": [],
+   "claymore": [],
+   "trampa": []
+  },
+  "vehiculos": {
+   "jeep": "willys_mb",
+   "blindado": null,
+   "tanque": "tetrarch",
+   "tanque_pesado": null,
+   "caza": "horsa",
+   "bombardero": "c47_dakota",
+   "lancha": "lca",
+   "destructor": "destructor_tribal",
+   "antiaereo": "bofors_40_uk",
+   "artilleria": "obus_75_pack",
+   "ametralladora_fija": "nido_vickers",
+   "helicoptero": null,
+   "helicoptero_ataque": null,
+   "reactor": null
+  }
+ },
+ "paracaidistas_eeuu": {
+  "nombre": "Paracaidistas estadounidenses",
+  "ejercito": "Divisiones Aerotransportadas 82.ª y 101.ª",
+  "gentilicio": "paracaidistas estadounidenses",
+  "bando": "aliados",
+  "era": "segunda_guerra",
+  "grito": "clamor_paras_eeuu",
+  "idioma_gritos": "en",
+  "descripcion": "Saltan desde el C-47 con la carabina M1A1 de culata plegable, el Garand desmontado en su funda, el Thompson y granadas Gammon; llegan en planeadores Waco y cruzan ríos en botes de lona.",
+  "armas": {
+   "fusil": [
+    "m1_garand"
+   ],
+   "carabina": [
+    "m1a1_carbine"
+   ],
+   "subfusil": [
+    "thompson",
+    "m3_grease_gun"
+   ],
+   "ametralladora": [
+    "bar_m1918"
+   ],
+   "precision": [
+    "springfield_m1903a4"
+   ],
+   "pistola": [
+    "colt_m1911"
+   ],
+   "pistola_silenciada": [
+    "hdm_silenciada"
+   ],
+   "antitanque": [
+    "bazooka"
+   ],
+   "granada": [
+    "mk2",
+    "gammon_82"
+   ],
+   "ametralladora_apoyo": [
+    "browning_m1919"
+   ],
+   "mortero": [
+    "mortero_m2"
+   ],
+   "lanzallamas": [],
+   "escopeta": [],
+   "ametralladora_vehiculo": [
+    "m2_browning_50"
+   ],
+   "lanzagranadas": [],
+   "claymore": [],
+   "trampa": []
+  },
+  "vehiculos": {
+   "jeep": "willys_mb",
+   "blindado": null,
+   "tanque": null,
+   "tanque_pesado": null,
+   "caza": "waco_cg4a",
+   "bombardero": "c47_skytrain",
+   "lancha": "bote_plegable",
+   "destructor": null,
+   "antiaereo": "bofors_40",
+   "artilleria": "obus_75_pack",
+   "ametralladora_fija": "nido_m1919",
+   "helicoptero": null,
+   "helicoptero_ataque": null,
+   "reactor": null
+  }
+ },
+ "belgica_1940": {
+  "nombre": "Bélgica",
+  "ejercito": "Ejército belga",
+  "gentilicio": "belgas",
+  "bando": "aliados",
+  "era": "segunda_guerra",
+  "grito": "clamor_eeuu",
+  "idioma_gritos": "fr",
+  "descripcion": "La guarnición de los fuertes de Lieja en mayo de 1940: el Mauser FN, el fusil ametrallador FN modelo D, la pistola Browning de trece balas y casamatas de hormigón.",
+  "armas": {
+   "fusil": [
+    "fn_mauser_1935"
+   ],
+   "carabina": [],
+   "subfusil": [
+    "mp28_be"
+   ],
+   "ametralladora": [
+    "fn_modelo_d"
+   ],
+   "pistola": [
+    "browning_hp35"
+   ],
+   "pistola_silenciada": [],
+   "antitanque": [
+    "carga_concentrada"
+   ],
+   "ametralladora_apoyo": [
+    "maxim_mle08_be"
+   ],
+   "lanzallamas": [],
+   "escopeta": [],
+   "ametralladora_vehiculo": [
+    "maxim_mle08_be"
+   ],
+   "lanzagranadas": [],
+   "claymore": [],
+   "trampa": []
+  },
+  "vehiculos": {
+   "jeep": null,
+   "blindado": null,
+   "tanque": null,
+   "tanque_pesado": null,
+   "caza": null,
+   "bombardero": null,
+   "lancha": null,
+   "destructor": null,
+   "antiaereo": null,
+   "artilleria": "canon_75_casamata",
+   "ametralladora_fija": "casamata_maxim_be",
+   "helicoptero": null,
+   "helicoptero_ataque": null,
+   "reactor": null
+  }
+ }
+}

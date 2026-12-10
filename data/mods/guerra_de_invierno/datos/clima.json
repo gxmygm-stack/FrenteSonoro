@@ -1,0 +1,23 @@
+{
+ "_info": "Estados del tiempo nuevos del mod (1.4.0). «como»: el estado de serie al que suena; «vista» y «oido» multiplican lo que ven y oyen; «frena» frena los vehículos de tierra. La helada del invierno de 1940 llegó a cuarenta grados bajo cero: el aire quieto lleva el sonido más lejos.",
+ "estados": {
+  "ventisca_carelia": {
+   "nombre": "ventisca",
+   "como": "nieve",
+   "vista": 0.35,
+   "oido": 0.55,
+   "barro": 0.05,
+   "frena": 0.4,
+   "aviso": "Ventisca: la nieve cae de lado y borra las huellas. No se ve a veinte metros y el viento tapa los sonidos."
+  },
+  "helada_carelia": {
+   "nombre": "helada de cuarenta bajo cero",
+   "como": "despejado",
+   "vista": 1.0,
+   "oido": 1.15,
+   "barro": -0.5,
+   "frena": 0.3,
+   "aviso": "Helada de cuarenta bajo cero: el aire quieto lleva el sonido muy lejos y los motores apenas arrancan."
+  }
+ }
+}

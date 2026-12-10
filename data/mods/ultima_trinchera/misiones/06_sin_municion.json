@@ -1,0 +1,103 @@
+{
+ "formato": 1,
+ "id": "ultima_trinchera_06_sin_municion",
+ "nombre": "Sin munición",
+ "plantilla": "supervivencia",
+ "mapa": "ultima_trinchera_granja",
+ "ficha_mapa": {
+  "formato": 1,
+  "generador": 1,
+  "id": "ultima_trinchera_granja",
+  "orden": 311,
+  "nombre": "La granja del silo",
+  "descripcion": "Una granja aislada entre setos, con un silo de grano, un granero y la casa. Muros finos y mucho campo abierto alrededor.",
+  "guerra": "segunda_guerra",
+  "historico": false,
+  "bioma": "campo",
+  "paisaje": "bocage",
+  "tamano": 550,
+  "semilla": 3102,
+  "relieve": 0.35,
+  "num_banderas": 3,
+  "num_pueblos": 1,
+  "vegetacion": 0.45,
+  "aviacion": false,
+  "armada": false,
+  "blindados": false,
+  "nombres_banderas": [
+   "El silo",
+   "El granero",
+   "La casa de labor"
+  ],
+  "orden_banderas": true,
+  "equipos": {
+   "A": {
+    "nombre": "Reino Unido",
+    "nacion": "reino_unido"
+   },
+   "B": {
+    "nombre": "Alemania",
+    "nacion": "alemania"
+   }
+  },
+  "nombres_pueblos": [
+   "La granja de los Almendros"
+  ],
+  "vehiculos": [
+   {
+    "tipo": "ametralladora_fija",
+    "equipo": "bandera",
+    "pos": [
+     349.9,
+     182.5,
+     9.0
+    ],
+    "rumbo": 0.0
+   },
+   {
+    "tipo": "ametralladora_fija",
+    "equipo": "bandera",
+    "pos": [
+     142.7,
+     271.5,
+     4.9
+    ],
+    "rumbo": 0.0
+   },
+   {
+    "tipo": "ametralladora_fija",
+    "equipo": "bandera",
+    "pos": [
+     289.0,
+     368.8,
+     6.0
+    ],
+    "rumbo": 0.0
+   }
+  ]
+ },
+ "equipo_jugador": "A",
+ "dificultad": "dificil",
+ "bots": {
+  "A": 8,
+  "B": 28
+ },
+ "tickets": {
+  "A": 150,
+  "B": 150
+ },
+ "tiempo_limite": 0,
+ "objetivos": [
+  {
+   "tipo": "sobrevivir",
+   "segundos": 360
+  },
+  {
+   "tipo": "eliminar",
+   "cantidad": 35
+  }
+ ],
+ "semilla": 7106,
+ "briefing": "Oleada seis. La munición escasea y el enemigo aprieta: aguanta seis minutos y abate a treinta y cinco. Pide munición al médico: la caja llega en paracaídas.",
+ "hora": "noche"
+}

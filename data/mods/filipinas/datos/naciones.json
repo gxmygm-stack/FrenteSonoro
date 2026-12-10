@@ -1,0 +1,150 @@
+{
+ "_info": "Ejércitos nuevos del mod. Japón y Estados Unidos (1944-1945) son los de serie. armas: familia -> armas del ejército (la primera es la de serie); vehiculos: genérico -> el del ejército; null: no lo tiene.",
+ "usaffe": {
+  "nombre": "USAFFE y Scouts filipinos",
+  "ejercito": "Fuerzas del Ejército de EE. UU. en el Lejano Oriente",
+  "gentilicio": "soldados de la USAFFE",
+  "bando": "aliados",
+  "era": "segunda_guerra",
+  "grito": "clamor_eeuu",
+  "idioma_gritos": "en",
+  "descripcion": "Estadounidenses, Scouts filipinos y el joven Ejército filipino en 1941 y 1942: fusiles Springfield y Enfield, el Thompson de tambor, el BAR, los carros M3 Stuart, los últimos cazas P-40 y autobuses requisados.",
+  "armas": {
+   "fusil": [
+    "springfield_m1903",
+    "enfield_m1917",
+    "m1_garand"
+   ],
+   "carabina": [],
+   "subfusil": [
+    "thompson_m1928"
+   ],
+   "ametralladora": [
+    "bar_m1918"
+   ],
+   "precision": [
+    "springfield_tirador"
+   ],
+   "pistola": [
+    "colt_m1911"
+   ],
+   "escopeta": [
+    "winchester_m1897"
+   ],
+   "pistola_silenciada": [],
+   "antitanque": [
+    "carga_dinamita"
+   ],
+   "granada": [
+    "mk2"
+   ],
+   "ametralladora_apoyo": [
+    "browning_m1917",
+    "browning_m1919"
+   ],
+   "mortero": [
+    "mortero_stokes"
+   ],
+   "lanzallamas": [],
+   "ametralladora_vehiculo": [
+    "m2_browning_50"
+   ],
+   "lanzagranadas": [],
+   "claymore": [],
+   "trampa": []
+  },
+  "vehiculos": {
+   "jeep": "m3a1_scout_car",
+   "blindado": "bus_pambusco",
+   "tanque": "m3_stuart",
+   "tanque_pesado": null,
+   "caza": "p40_warhawk",
+   "bombardero": null,
+   "lancha": "pt_boat",
+   "destructor": null,
+   "antiaereo": "antiaereo_3_pulgadas",
+   "artilleria": "canon_155_gpf",
+   "ametralladora_fija": "nido_m1917",
+   "helicoptero": null,
+   "helicoptero_ataque": null,
+   "reactor": null
+  }
+ },
+ "guerrilla_filipina": {
+  "nombre": "Guerrilla filipina",
+  "ejercito": "Guerrillas filipinas (USAFIP y grupos locales)",
+  "gentilicio": "guerrilleros",
+  "bando": "aliados",
+  "era": "segunda_guerra",
+  "grito": "clamor_guerrilla",
+  "idioma_gritos": "tl",
+  "descripcion": "Soldados que no se rindieron, campesinos y estudiantes: armas mezcladas y escondidas, fusiles Enfield y Arisaka capturados, escopetas paltik caseras, bolos, granadas de lata y, desde 1943, carabinas y radios que llegaban en submarino. Emboscan y desaparecen.",
+  "armas": {
+   "fusil": [
+    "enfield_m1917",
+    "springfield_m1903",
+    "arisaka_99"
+   ],
+   "carabina": [
+    "m1_carbine"
+   ],
+   "subfusil": [
+    "thompson_m1928",
+    "thompson"
+   ],
+   "ametralladora": [
+    "bar_m1918"
+   ],
+   "precision": [
+    "springfield_m1903a4"
+   ],
+   "pistola": [
+    "colt_m1911"
+   ],
+   "escopeta": [
+    "paltik"
+   ],
+   "pistola_silenciada": [],
+   "antitanque": [
+    "carga_dinamita",
+    "bazooka"
+   ],
+   "granada": [
+    "granada_lata",
+    "mk2"
+   ],
+   "ametralladora_apoyo": [
+    "browning_m1919"
+   ],
+   "mortero": [
+    "mortero_m2"
+   ],
+   "lanzallamas": [],
+   "cuchillo": [
+    "bolo"
+   ],
+   "ametralladora_vehiculo": [
+    "m2_browning_50"
+   ],
+   "lanzagranadas": [],
+   "claymore": [],
+   "trampa": []
+  },
+  "vehiculos": {
+   "jeep": null,
+   "blindado": "carreta_carabao",
+   "tanque": null,
+   "tanque_pesado": null,
+   "caza": null,
+   "bombardero": null,
+   "lancha": null,
+   "destructor": null,
+   "antiaereo": null,
+   "artilleria": null,
+   "ametralladora_fija": "nido_m1917",
+   "helicoptero": null,
+   "helicoptero_ataque": null,
+   "reactor": null
+  }
+ }
+}

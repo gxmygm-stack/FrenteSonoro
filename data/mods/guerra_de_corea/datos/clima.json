@@ -1,0 +1,14 @@
+{
+ "_info": "Estado del tiempo nuevo del mod (1.4.0): la ventisca siberiana del Chosin. «como»: el estado de serie al que suena; «vista» y «oido» multiplican lo que ven y oyen; «frena» frena los vehículos de tierra.",
+ "estados": {
+  "ventisca_chosin": {
+   "nombre": "ventisca siberiana",
+   "como": "nieve",
+   "vista": 0.35,
+   "oido": 0.6,
+   "barro": 0.05,
+   "frena": 0.4,
+   "aviso": "Ventisca siberiana: treinta bajo cero y nieve de lado. No se ve a veinte metros y los vehículos apenas avanzan."
+  }
+ }
+}

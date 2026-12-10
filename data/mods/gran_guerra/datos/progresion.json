@@ -1,0 +1,49 @@
+{
+ "_info": "Rangos de los ejércitos del mod (1.4.0), del más bajo al más alto, con los umbrales de experiencia de serie.",
+ "rangos": {
+  "gg_francia": [
+   "Soldat de 2e classe",
+   "Soldat de 1re classe",
+   "Caporal",
+   "Sergent",
+   "Adjudant",
+   "Aspirant",
+   "Sous-lieutenant",
+   "Lieutenant",
+   "Capitaine"
+  ],
+  "gg_alemania": [
+   "Musketier",
+   "Gefreiter",
+   "Unteroffizier",
+   "Sergeant",
+   "Vizefeldwebel",
+   "Offizierstellvertreter",
+   "Leutnant",
+   "Oberleutnant",
+   "Hauptmann"
+  ],
+  "gg_imperio_britanico": [
+   "Private",
+   "Lance Corporal",
+   "Corporal",
+   "Sergeant",
+   "Company Sergeant Major",
+   "Second Lieutenant",
+   "Lieutenant",
+   "Captain",
+   "Major"
+  ],
+  "gg_eeuu": [
+   "Private",
+   "Private First Class",
+   "Corporal",
+   "Sergeant",
+   "First Sergeant",
+   "Second Lieutenant",
+   "First Lieutenant",
+   "Captain",
+   "Major"
+  ]
+ }
+}

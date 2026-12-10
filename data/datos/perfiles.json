@@ -1,0 +1,452 @@
+{
+ "_info": "Perfiles de jugador: opciones pensadas para un tipo de persona. Se eligen en la primera ejecución y en Opciones, Perfil de jugador. «valores» usa las claves de las opciones («seccion.clave»); las que el juego no conoce se ignoran. Los complementos se suman al perfil. Diseño: adjuntos/investigacion_configuracion_usuarios.md.",
+ "version": 1,
+ "perfiles": [
+  {
+   "id": "primera_vez",
+   "orden": 1,
+   "nombre": "Primera vez",
+   "descripcion": "Nunca has jugado a un juego así. Todo va más despacio, los enemigos tardan en reaccionar, el juego te explica cada tecla y te guía hacia el objetivo.",
+   "valores": {
+    "general.detalle_voz": "mucho",
+    "general.posicion_menus": true,
+    "general.menus_ciclicos": true,
+    "avisos.pistas": "frecuentes",
+    "avisos.intervalo_minimo": 3.0,
+    "avisos.recordar_objetivo": 3,
+    "avisos.umbrales_vida": [
+     75,
+     50,
+     25
+    ],
+    "avisos.municion_baja": true,
+    "avisos.radar_periodico": 20,
+    "avisos.formato_direccion": "lados",
+    "avisos.lenguaje_sencillo": true,
+    "juego.anuncios_automaticos": true,
+    "juego.dificultad": "facil",
+    "juego.asistencia_punteria": 3,
+    "juego.punteria_cono": 4.0,
+    "juego.punteria_fuerza": 0.8,
+    "juego.velocidad_juego": 0.75,
+    "juego.velocidad_giro": 90,
+    "juego.pasos_giro": 15,
+    "juego.daño_jugador": 0.5,
+    "juego.bots_por_equipo": 8,
+    "juego.tickets": 150,
+    "juego.fuego_amigo": false,
+    "juego.asistencia_navegacion": 3,
+    "juego.proteccion_caidas": true,
+    "juego.recarga_automatica": true,
+    "juego.cambio_arma_automatico": true,
+    "juego.recogida_automatica": true,
+    "juego.radar": "completo",
+    "juego.pausa_automatica": "menus_y_eventos",
+    "ia.reaccion": 1.8,
+    "ia.precision": 0.6,
+    "ia.agresividad": 0.7,
+    "ia.flanqueo": false,
+    "audio.apoyo_verbal_direccion": true,
+    "audio.volumen_musica": 0.3,
+    "audio.volumen_ambiente": 0.5,
+    "audio.rango_dinamico": "normal",
+    "audio.supresion_intensidad": 0.25
+   }
+  },
+  {
+   "id": "ciego_experto",
+   "orden": 2,
+   "nombre": "Ciego con experiencia",
+   "descripcion": "Ya juegas audiojuegos. El juego habla poco, va a velocidad normal y las ayudas están en las teclas, no en avisos constantes.",
+   "valores": {
+    "general.detalle_voz": "poco",
+    "general.posicion_menus": false,
+    "general.menus_ciclicos": false,
+    "avisos.pistas": "no",
+    "avisos.intervalo_minimo": 1.0,
+    "avisos.recordar_objetivo": 0,
+    "avisos.umbrales_vida": [
+     50,
+     25
+    ],
+    "avisos.radar_periodico": 0,
+    "avisos.formato_direccion": "reloj",
+    "juego.dificultad": "normal",
+    "juego.asistencia_punteria": 2,
+    "juego.punteria_cono": 2.5,
+    "juego.velocidad_juego": 1.0,
+    "juego.velocidad_giro": 180,
+    "juego.correr_por_defecto": true,
+    "juego.daño_jugador": 1.0,
+    "juego.bots_por_equipo": 16,
+    "juego.tickets": 300,
+    "juego.asistencia_navegacion": 1,
+    "juego.proteccion_caidas": false,
+    "juego.recarga_automatica": false,
+    "juego.pausa_automatica": "menus",
+    "ia.reaccion": 1.0,
+    "ia.precision": 1.0,
+    "ia.agresividad": 1.0,
+    "ia.flanqueo": true,
+    "audio.apoyo_verbal_direccion": false,
+    "audio.hrtf": true,
+    "audio.oclusion": true,
+    "controles.repeticion_retardo_ms": 300,
+    "controles.repeticion_intervalo_ms": 35
+   }
+  },
+  {
+   "id": "realismo_total",
+   "orden": 3,
+   "nombre": "Realismo total",
+   "descripcion": "Sin ayuda de puntería ni radar de enemigos. Fuego amigo, enemigos que flanquean, más daño y distancias a ojo. Solo tu oído.",
+   "valores": {
+    "general.detalle_voz": "poco",
+    "avisos.pistas": "no",
+    "avisos.recordar_objetivo": 0,
+    "avisos.radar_periodico": 0,
+    "avisos.umbrales_vida": [
+     25
+    ],
+    "avisos.municion_baja": false,
+    "juego.anuncios_automaticos": false,
+    "juego.dificultad": "dificil",
+    "juego.asistencia_punteria": 0,
+    "juego.velocidad_juego": 1.0,
+    "juego.fuego_amigo": true,
+    "juego.daño_jugador": 1.5,
+    "juego.bots_por_equipo": 32,
+    "juego.tickets": 500,
+    "juego.radar": "aliados",
+    "juego.distancias_exactas": false,
+    "juego.asistencia_navegacion": 1,
+    "juego.proteccion_caidas": false,
+    "juego.recarga_automatica": false,
+    "juego.cambio_arma_automatico": false,
+    "juego.recogida_automatica": false,
+    "ia.reaccion": 0.8,
+    "ia.precision": 1.2,
+    "ia.agresividad": 1.3,
+    "ia.flanqueo": true,
+    "audio.apoyo_verbal_direccion": false,
+    "audio.oclusion": true,
+    "audio.retraso_por_distancia": true,
+    "audio.rango_dinamico": "completo",
+    "audio.volumen_musica": 0.0,
+    "audio.musica_activa": false,
+    "audio.supresion_intensidad": 1.0
+   }
+  },
+  {
+   "id": "baja_vision",
+   "orden": 4,
+   "nombre": "Baja visión",
+   "descripcion": "Letra muy grande en amarillo sobre negro, pantalla completa, todo lo que se dice escrito y un mapa sencillo de alto contraste. La voz sigue activa.",
+   "valores": {
+    "general.detalle_voz": "normal",
+    "avisos.pistas": "a_veces",
+    "avisos.formato_direccion": "reloj",
+    "pantalla.tamano_letra": 72,
+    "pantalla.contraste": "amarillo_negro",
+    "pantalla.completa": true,
+    "pantalla.subtitulos": true,
+    "pantalla.mapa_visual": true,
+    "pantalla.sin_destellos": true,
+    "pantalla.indicador_sonidos": true,
+    "juego.asistencia_punteria": 2,
+    "juego.asistencia_navegacion": 2,
+    "juego.dificultad": "normal"
+   }
+  },
+  {
+   "id": "audicion_reducida",
+   "orden": 5,
+   "nombre": "Audición reducida",
+   "descripcion": "Oyes poco o pierdes los agudos. Las señales suenan más graves y claras, baja el ruido de fondo, la dirección de los disparos se dice en voz y el mando vibra con los peligros.",
+   "valores": {
+    "general.detalle_voz": "normal",
+    "audio.apoyo_verbal_direccion": true,
+    "audio.leer_radio": true,
+    "audio.ecualizacion": "realzar_agudos",
+    "audio.realce_db": 6.0,
+    "audio.tono_senales": 0.75,
+    "audio.rango_dinamico": "reducido",
+    "audio.volumen_alertas": 1.0,
+    "audio.volumen_ambiente": 0.3,
+    "audio.volumen_musica": 0.2,
+    "audio.atenuar_al_hablar": true,
+    "audio.atenuacion_voz": 0.7,
+    "audio.simplificar_mezcla": true,
+    "mando.vibracion": true,
+    "mando.vibracion_avisos": true,
+    "mando.vibracion_direccional": true,
+    "mando.vibracion_intensidad": 0.8,
+    "pantalla.subtitulos": true,
+    "pantalla.indicador_sonidos": true,
+    "audio.supresion_intensidad": 0.0,
+    "audio.mezcla_ducking": 1.0
+   }
+  },
+  {
+   "id": "un_oido",
+   "orden": 6,
+   "nombre": "Oigo por un solo oído",
+   "descripcion": "Todo suena por los dos lados. Un tono distinto marca lo que viene de la izquierda o de la derecha, la voz dice la dirección y el mando vibra del lado del peligro.",
+   "valores": {
+    "audio.mono": true,
+    "audio.hrtf": false,
+    "audio.lado_en_mono": "tono",
+    "audio.balance": 0.0,
+    "audio.apoyo_verbal_direccion": true,
+    "avisos.formato_direccion": "reloj",
+    "mando.vibracion": true,
+    "mando.vibracion_avisos": true,
+    "mando.vibracion_direccional": true,
+    "pantalla.indicador_sonidos": true,
+    "audio.supresion_intensidad": 0.25
+   }
+  },
+  {
+   "id": "una_mano",
+   "orden": 7,
+   "nombre": "Una mano o movilidad reducida",
+   "descripcion": "Nada que mantener pulsado ni combinaciones a la vez. Avanzar, correr y disparar se activan y se paran con una pulsación, el arma se recarga sola y los enemigos reaccionan más despacio.",
+   "valores": {
+    "controles.alternar": [
+     "correr",
+     "disparar"
+    ],
+    "controles.avance_automatico": true,
+    "controles.modificadores_pegajosos": true,
+    "controles.confirmar_peligrosas": "menu",
+    "controles.esquema_teclado": "mano_derecha",
+    "mando.esquema": "una_mano_derecha",
+    "mando.modificador_pegajoso": true,
+    "mando.umbral_gatillo": 0.3,
+    "juego.asistencia_punteria": 3,
+    "juego.disparo_automatico": true,
+    "juego.punteria_cono": 4.0,
+    "juego.recarga_automatica": true,
+    "juego.cambio_arma_automatico": true,
+    "juego.recogida_automatica": true,
+    "juego.velocidad_juego": 0.75,
+    "juego.pasos_giro": 30,
+    "juego.proteccion_caidas": true,
+    "juego.asistencia_navegacion": 2,
+    "juego.pausa_automatica": "menus",
+    "ia.reaccion": 1.4,
+    "ia.flanqueo": false
+   }
+  },
+  {
+   "id": "temblor",
+   "orden": 8,
+   "nombre": "Temblor o pulsaciones sin querer",
+   "descripcion": "El juego ignora las pulsaciones repetidas sin querer, las teclas repiten más despacio, las palancas tienen más margen y las acciones peligrosas se confirman en un menú.",
+   "valores": {
+    "controles.antirrebote_ms": 350,
+    "controles.retardo_aceptacion_ms": 80,
+    "controles.repeticion_retardo_ms": 800,
+    "controles.repeticion_intervalo_ms": 150,
+    "controles.modificadores_pegajosos": true,
+    "controles.confirmar_peligrosas": "menu",
+    "mando.zona_muerta": 0.35,
+    "mando.curva": "suave",
+    "mando.sensibilidad": 0.75,
+    "mando.repeticion_retardo_ms": 800,
+    "mando.repeticion_intervalo_ms": 200,
+    "juego.velocidad_giro": 60,
+    "juego.pasos_giro": 30,
+    "juego.asistencia_punteria": 3,
+    "juego.punteria_cono": 4.0,
+    "juego.velocidad_juego": 0.75,
+    "ia.reaccion": 1.4
+   }
+  },
+  {
+   "id": "memoria",
+   "orden": 9,
+   "nombre": "Ayuda para recordar y concentrarse",
+   "descripcion": "El juego te recuerda el objetivo cada dos minutos, usa frases cortas, quita sonidos que distraen y se para cuando cambia lo que tienes que hacer.",
+   "valores": {
+    "general.detalle_voz": "mucho",
+    "avisos.pistas": "frecuentes",
+    "avisos.recordar_objetivo": 2,
+    "avisos.lenguaje_sencillo": true,
+    "avisos.formato_direccion": "lados",
+    "avisos.intervalo_minimo": 4.0,
+    "avisos.umbrales_vida": [
+     50,
+     25
+    ],
+    "audio.simplificar_mezcla": true,
+    "audio.volumen_ambiente": 0.3,
+    "audio.volumen_musica": 0.15,
+    "juego.pausa_automatica": "menus_y_eventos",
+    "juego.velocidad_juego": 0.75,
+    "juego.asistencia_navegacion": 3,
+    "juego.asistencia_punteria": 3,
+    "juego.recarga_automatica": true,
+    "juego.bots_por_equipo": 8,
+    "controles.confirmar_peligrosas": "menu",
+    "ia.reaccion": 1.5,
+    "ia.agresividad": 0.7,
+    "ia.flanqueo": false,
+    "audio.supresion_intensidad": 0.25
+   }
+  },
+  {
+   "id": "infantil",
+   "orden": 10,
+   "nombre": "Infantil",
+   "descripcion": "Para niñas y niños. Sin gritos ni descripciones crudas, volumen moderado para cuidar el oído, frases sencillas, distancias en pasos y un aviso para descansar cada 45 minutos.",
+   "valores": {
+    "general.contenido_suave": true,
+    "general.detalle_voz": "mucho",
+    "avisos.pistas": "frecuentes",
+    "avisos.lenguaje_sencillo": true,
+    "avisos.formato_direccion": "lados",
+    "avisos.unidades": "pasos",
+    "avisos.recordar_objetivo": 3,
+    "avisos.descanso": 45,
+    "audio.volumen_general": 0.7,
+    "audio.rango_dinamico": "reducido",
+    "juego.dificultad": "facil",
+    "juego.daño_jugador": 0.5,
+    "juego.fuego_amigo": false,
+    "juego.asistencia_punteria": 3,
+    "juego.velocidad_juego": 0.75,
+    "juego.bots_por_equipo": 6,
+    "juego.tickets": 100,
+    "juego.asistencia_navegacion": 3,
+    "juego.proteccion_caidas": true,
+    "juego.recarga_automatica": true,
+    "juego.recogida_automatica": true,
+    "juego.pausa_automatica": "menus_y_eventos",
+    "ia.reaccion": 2.0,
+    "ia.precision": 0.5,
+    "ia.agresividad": 0.6,
+    "ia.flanqueo": false,
+    "audio.supresion_intensidad": 0.25
+   }
+  },
+  {
+   "id": "tranquilo",
+   "orden": 11,
+   "nombre": "Juego tranquilo",
+   "descripcion": "Más tiempo para todo, voz algo más pausada, sonidos agudos realzados y señales más graves, teclas que no se repiten solas y el objetivo recordado a menudo.",
+   "valores": {
+    "general.detalle_voz": "mucho",
+    "general.velocidad_sapi": -2,
+    "avisos.pistas": "frecuentes",
+    "avisos.formato_direccion": "lados",
+    "avisos.recordar_objetivo": 3,
+    "avisos.intervalo_minimo": 3.0,
+    "avisos.descanso": 60,
+    "audio.rango_dinamico": "reducido",
+    "audio.ecualizacion": "realzar_agudos",
+    "audio.realce_db": 4.0,
+    "audio.tono_senales": 0.85,
+    "audio.apoyo_verbal_direccion": true,
+    "controles.repeticion_retardo_ms": 700,
+    "controles.antirrebote_ms": 150,
+    "controles.confirmar_peligrosas": "menu",
+    "juego.velocidad_juego": 0.75,
+    "juego.dificultad": "facil",
+    "juego.asistencia_punteria": 3,
+    "juego.asistencia_navegacion": 3,
+    "juego.pausa_automatica": "menus_y_eventos",
+    "ia.reaccion": 1.6,
+    "ia.agresividad": 0.8,
+    "pantalla.tamano_letra": 48,
+    "audio.supresion_intensidad": 0.25
+   }
+  },
+  {
+   "id": "personalizado",
+   "orden": 99,
+   "nombre": "Personalizado",
+   "descripcion": "Tus propios ajustes. Elegir este perfil no cambia nada.",
+   "valores": {}
+  }
+ ],
+ "complementos": [
+  {
+   "id": "mano_izquierda",
+   "nombre": "Juego con la mano izquierda",
+   "descripcion": "",
+   "valores": {
+    "controles.esquema_teclado": "mano_izquierda",
+    "mando.esquema": "una_mano_izquierda",
+    "controles.modificadores_pegajosos": true,
+    "mando.modificador_pegajoso": true
+   }
+  },
+  {
+   "id": "mano_derecha",
+   "nombre": "Juego con la mano derecha",
+   "descripcion": "",
+   "valores": {
+    "controles.esquema_teclado": "mano_derecha",
+    "mando.esquema": "una_mano_derecha",
+    "controles.modificadores_pegajosos": true,
+    "mando.modificador_pegajoso": true
+   }
+  },
+  {
+   "id": "mando_adaptativo",
+   "nombre": "Mando adaptativo o pulsadores",
+   "descripcion": "",
+   "valores": {
+    "mando.esquema": "digital",
+    "mando.movimiento_digital": true,
+    "mando.modificador_pegajoso": true,
+    "mando.umbral_gatillo": 0.2,
+    "mando.varios_mandos": true,
+    "controles.alternar": [
+     "correr",
+     "disparar"
+    ],
+    "controles.avance_automatico": true
+   }
+  },
+  {
+   "id": "un_oido",
+   "nombre": "Oigo por un solo oído",
+   "descripcion": "",
+   "valores": {
+    "audio.mono": true,
+    "audio.hrtf": false,
+    "audio.lado_en_mono": "tono",
+    "audio.apoyo_verbal_direccion": true,
+    "audio.supresion_intensidad": 0.25
+   }
+  },
+  {
+   "id": "altavoces",
+   "nombre": "Juego con altavoces, sin auriculares",
+   "descripcion": "",
+   "valores": {
+    "audio.hrtf": false,
+    "audio.apoyo_verbal_direccion": true
+   }
+  },
+  {
+   "id": "braille",
+   "nombre": "Uso línea braille",
+   "descripcion": "",
+   "valores": {
+    "avisos.braille": "breve",
+    "avisos.intervalo_minimo": 3.0
+   }
+  },
+  {
+   "id": "voz_windows",
+   "nombre": "Prefiero la voz de Windows",
+   "descripcion": "",
+   "valores": {
+    "general.voz_sapi": true
+   }
+  }
+ ]
+}

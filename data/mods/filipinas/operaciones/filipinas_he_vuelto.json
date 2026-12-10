@@ -1,0 +1,59 @@
+{
+ "id": "filipinas_he_vuelto",
+ "orden": 341,
+ "nombre": "He vuelto",
+ "guerra": "segunda_guerra",
+ "descripcion": "Octubre de 1944 a febrero de 1945: el desembarco de Leyte, el rescate de los prisioneros de Cabanatuan y la batalla de Manila.",
+ "narracion": "Dos años y medio después de Bataán, la mayor flota de la historia aparece frente a Leyte. Los guerrilleros llevan meses esperando este día.",
+ "tickets": 150,
+ "batallones": 3,
+ "clima_dinamico": true,
+ "fases": [
+  {
+   "mapa": "filipinas_leyte",
+   "nombre": "Leyte: la playa Roja",
+   "narracion": "20 de octubre de 1944. Las lanchas llegan a la playa Roja, cerca de Palo. Hay que tomar la colina 522 antes de que llegue el monzón.",
+   "hora": "dia",
+   "clima": "lluvia"
+  },
+  {
+   "mapa": "filipinas_cabanatuan",
+   "nombre": "El rescate de Cabanatuan",
+   "narracion": "30 de enero de 1945, al anochecer. Los rangers y los guerrilleros de Pajota y Joson van a sacar a quinientos prisioneros del campo de Pangatian.",
+   "hora": "atardecer",
+   "clima": "despejado"
+  },
+  {
+   "mapa": "filipinas_manila",
+   "nombre": "Manila: Intramuros",
+   "narracion": "Febrero de 1945. La ciudad se defiende casa por casa. Detrás de las murallas españolas de Intramuros espera la última resistencia.",
+   "hora": "dia",
+   "clima": "despejado"
+  }
+ ],
+ "refuerzos": {
+  "A": {
+   "tipo": "bombarderos",
+   "nombre": "Cazabombarderos de apoyo",
+   "sonido": "motor_caza",
+   "alfombra": true,
+   "arma": "bombas_picado",
+   "impactos": 8
+  },
+  "B": {
+   "tipo": "artilleria_pesada",
+   "nombre": "Los morteros japoneses de la ciudad",
+   "sonido": "artilleria_salida",
+   "alfombra": false,
+   "arma": "type_89_mortero",
+   "impactos": 10,
+   "duracion_s": 30
+  }
+ },
+ "final_A": "Manila es libre, pero la ciudad está en ruinas y han muerto unos cien mil civiles. La promesa se ha cumplido a un precio terrible.",
+ "final_B": "La defensa japonesa detiene el avance. La liberación de Filipinas tendrá que esperar.",
+ "bandos": {
+  "A": "Estados Unidos y la guerrilla",
+  "B": "Japón"
+ }
+}

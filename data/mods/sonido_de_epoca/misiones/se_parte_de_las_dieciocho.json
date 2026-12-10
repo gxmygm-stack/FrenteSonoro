@@ -1,0 +1,69 @@
+{
+ "formato": 1,
+ "id": "se_parte_de_las_dieciocho",
+ "nombre": "El parte de las dieciocho horas",
+ "plantilla": "defensa",
+ "mapa": "puerto_esperanza",
+ "ficha_mapa": {
+  "formato": 1,
+  "generador": 1,
+  "id": "puerto_esperanza",
+  "orden": 4,
+  "nombre": "Puerto Esperanza",
+  "descripcion": "Una ciudad portuaria con muelles, almacenes y una bahía. Lucha casa por casa, en los muelles y en el agua, con destructores y lanchas.",
+  "bioma": "puerto",
+  "tamano": 1000,
+  "semilla": 2207,
+  "relieve": 0.35,
+  "num_banderas": 5,
+  "num_pueblos": 3,
+  "vegetacion": 0.3,
+  "aviacion": true,
+  "armada": true,
+  "blindados": true,
+  "equipos": {
+   "A": {
+    "nombre": "Reino Unido",
+    "nacion": "reino_unido"
+   },
+   "B": {
+    "nombre": "Alemania",
+    "nacion": "alemania"
+   }
+  }
+ },
+ "equipo_jugador": "A",
+ "dificultad": "normal",
+ "bots": {
+  "A": 10,
+  "B": 12
+ },
+ "tickets": {
+  "A": 150,
+  "B": 150
+ },
+ "tiempo_limite": 0,
+ "objetivos": [
+  {
+   "tipo": "defender",
+   "bandera": 0,
+   "segundos": 120
+  },
+  {
+   "tipo": "proteger",
+   "bandera": 0,
+   "segundos": 150,
+   "vida": 900,
+   "clase_objetivo": "deposito",
+   "nombre_objetivo": "Nuestro depósito de munición"
+  },
+  {
+   "tipo": "eliminar",
+   "cantidad": 12
+  }
+ ],
+ "semilla": 1940,
+ "briefing": "Puerto Esperanza, al atardecer y bajo la lluvia. La emisora de campaña británica está en la Aduana y debe transmitir el parte de las dieciocho horas pase lo que pase. Defiende la Aduana ciento veinte segundos, protege el depósito de munición ciento cincuenta y abatid a doce enemigos. Escucha la radio: el parte suena como en 1940. Dificultad normal.",
+ "hora": "atardecer",
+ "clima": "lluvia"
+}

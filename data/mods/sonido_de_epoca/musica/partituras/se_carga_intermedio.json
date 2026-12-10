@@ -1,0 +1,166 @@
+{
+ "circunstancia": "carga",
+ "nombre": "se_carga_intermedio",
+ "descripcion": "Intermedio de emisora en fa menor: un acorde de órgano de cuerdas que respira y una caja lejana, mientras se prepara la batalla.",
+ "tempo": 60,
+ "tonica": 41,
+ "modo": "EOLIO",
+ "compas": 4,
+ "pasos": [
+  [
+   "prog",
+   [
+    [
+     [
+      0,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      5,
+      "d"
+     ],
+     [
+      5,
+      "d"
+     ],
+     [
+      3,
+      "m"
+     ],
+     [
+      3,
+      "m"
+     ],
+     [
+      4,
+      "sus4"
+     ],
+     [
+      4,
+      "M"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      6,
+      "d"
+     ],
+     [
+      6,
+      "d"
+     ],
+     [
+      3,
+      "m"
+     ],
+     [
+      1,
+      "dim"
+     ],
+     [
+      4,
+      "sus4"
+     ],
+     [
+      4,
+      "sus4"
+     ]
+    ]
+   ]
+  ],
+  [
+   "capa_pad",
+   [
+    0,
+    16
+   ],
+   {
+    "lo": 44,
+    "hi": 63,
+    "n": 4,
+    "vel": 0.42,
+    "ataque": 2.0,
+    "rel": 2.0
+   }
+  ],
+  [
+   "capa_bajo",
+   [
+    0,
+    16
+   ],
+   {
+    "lo": 29,
+    "vel": 0.38,
+    "ataque": 1.5,
+    "rel": 2.0
+   }
+  ],
+  [
+   "redoble",
+   [
+    8,
+    6,
+    0.05,
+    0.35
+   ],
+   {
+    "inst": "caja_lejana"
+   }
+  ],
+  [
+   "redoble",
+   [
+    40,
+    6,
+    0.05,
+    0.35
+   ],
+   {
+    "inst": "caja_lejana"
+   }
+  ],
+  [
+   "nota",
+   [
+    "trompa",
+    16,
+    12,
+    60,
+    0.3
+   ],
+   {
+    "ataque": 2.0,
+    "rel": 1.5
+   }
+  ],
+  [
+   "nota",
+   [
+    "trompa",
+    48,
+    12,
+    56,
+    0.28
+   ],
+   {
+    "ataque": 2.0,
+    "rel": 1.5
+   }
+  ]
+ ],
+ "ajustes": {
+  "lp_max": 2800,
+  "sonoridad": -21
+ }
+}

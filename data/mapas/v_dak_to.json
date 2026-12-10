@@ -1,0 +1,52 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "v_dak_to",
+ "orden": 138,
+ "nombre": "Dak To",
+ "descripcion": "Noviembre de 1967. La colina 875 en la frontera de las Tierras Altas Centrales.",
+ "guerra": "vietnam",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "montana",
+ "tamano": 1200,
+ "semilla": 5745,
+ "relieve": 0.9,
+ "num_banderas": 5,
+ "num_pueblos": 1,
+ "vegetacion": 0.9,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "La base de fuego",
+  "La colina 724",
+  "La colina 875",
+  "La cresta de los búnkeres",
+  "Dak To"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Estados Unidos",
+   "nacion": "eeuu_vietnam"
+  },
+  "B": {
+   "nombre": "Vietnam del Norte",
+   "nacion": "vietnam_norte"
+  }
+ },
+ "nombres_pueblos": [
+  "Dak To"
+ ],
+ "helicopteros": true,
+ "aniversario": "1967-11-03",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "La colina 875",
+   "nombre": "La colina 875",
+   "texto": "Una de las batallas más duras de las tierras altas centrales, en noviembre de 1967."
+  }
+ ]
+}

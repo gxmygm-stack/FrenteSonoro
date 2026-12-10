@@ -1,0 +1,403 @@
+{
+ "_info": "Cambios de equilibrio del mod: solo se escribe el campo que cambia («reserva»). Las armas de mano, genéricas y de cada ejército, llevan el doble de munición de reserva; los morteros y los lanzacohetes, un poco más; la caja de munición suena como una caja lanzada en paracaídas.",
+ "fusil": {
+  "reserva": 80
+ },
+ "subfusil": {
+  "reserva": 384
+ },
+ "ametralladora": {
+  "reserva": 320
+ },
+ "precision": {
+  "reserva": 60
+ },
+ "pistola": {
+  "reserva": 80
+ },
+ "antitanque": {
+  "reserva": 9
+ },
+ "pistola_silenciada": {
+  "reserva": 80
+ },
+ "carabina": {
+  "reserva": 180
+ },
+ "escopeta": {
+  "reserva": 60
+ },
+ "mortero": {
+  "reserva": 18
+ },
+ "ametralladora_apoyo": {
+  "reserva": 600
+ },
+ "m1_garand": {
+  "reserva": 128
+ },
+ "m1_carbine": {
+  "reserva": 180
+ },
+ "thompson": {
+  "reserva": 360
+ },
+ "m3_grease_gun": {
+  "reserva": 360
+ },
+ "bar_m1918": {
+  "reserva": 320
+ },
+ "springfield_m1903a4": {
+  "reserva": 60
+ },
+ "colt_m1911": {
+  "reserva": 80
+ },
+ "winchester_m1897": {
+  "reserva": 60
+ },
+ "hdm_silenciada": {
+  "reserva": 80
+ },
+ "bazooka": {
+  "reserva": 9
+ },
+ "browning_m1919": {
+  "reserva": 600
+ },
+ "mortero_m2": {
+  "reserva": 18
+ },
+ "lee_enfield_no4": {
+  "reserva": 120
+ },
+ "sten_mk2": {
+  "reserva": 384
+ },
+ "thompson_uk": {
+  "reserva": 320
+ },
+ "bren": {
+  "reserva": 360
+ },
+ "lee_enfield_t": {
+  "reserva": 80
+ },
+ "webley_mk4": {
+  "reserva": 80
+ },
+ "de_lisle": {
+  "reserva": 88
+ },
+ "welrod": {
+  "reserva": 80
+ },
+ "piat": {
+  "reserva": 9
+ },
+ "vickers": {
+  "reserva": 600
+ },
+ "mortero_2_pulgadas": {
+  "reserva": 18
+ },
+ "mosin_nagant": {
+  "reserva": 80
+ },
+ "svt_40": {
+  "reserva": 120
+ },
+ "ppsh_41": {
+  "reserva": 426
+ },
+ "pps_43": {
+  "reserva": 350
+ },
+ "dp_28": {
+  "reserva": 282
+ },
+ "mosin_pu": {
+  "reserva": 60
+ },
+ "tokarev_tt33": {
+  "reserva": 80
+ },
+ "nagant_bramit": {
+  "reserva": 80
+ },
+ "ptrd_41": {
+  "reserva": 45
+ },
+ "maxim_1910": {
+  "reserva": 600
+ },
+ "mortero_rm38": {
+  "reserva": 18
+ },
+ "kar98k": {
+  "reserva": 80
+ },
+ "gewehr_43": {
+  "reserva": 120
+ },
+ "mp40": {
+  "reserva": 384
+ },
+ "stg44": {
+  "reserva": 360
+ },
+ "mg42_ligera": {
+  "reserva": 400
+ },
+ "kar98k_zf": {
+  "reserva": 60
+ },
+ "walther_p38": {
+  "reserva": 80
+ },
+ "luger_p08": {
+  "reserva": 80
+ },
+ "walther_ppk_s": {
+  "reserva": 80
+ },
+ "panzerschreck": {
+  "reserva": 9
+ },
+ "panzerfaust": {
+  "reserva": 4
+ },
+ "mg42_apoyo": {
+  "reserva": 600
+ },
+ "granatwerfer_34": {
+  "reserva": 18
+ },
+ "arisaka_99": {
+  "reserva": 80
+ },
+ "arisaka_44": {
+  "reserva": 90
+ },
+ "type_100": {
+  "reserva": 384
+ },
+ "type_99_lmg": {
+  "reserva": 360
+ },
+ "arisaka_97": {
+  "reserva": 60
+ },
+ "nambu_14": {
+  "reserva": 80
+ },
+ "nambu_silenciada": {
+  "reserva": 80
+ },
+ "type_97_at": {
+  "reserva": 42
+ },
+ "type_92_hmg": {
+  "reserva": 540
+ },
+ "type_89_mortero": {
+  "reserva": 18
+ },
+ "carcano_91_38": {
+  "reserva": 80
+ },
+ "beretta_mab38": {
+  "reserva": 400
+ },
+ "breda_30": {
+  "reserva": 320
+ },
+ "carcano_tirador": {
+  "reserva": 60
+ },
+ "beretta_m1934": {
+  "reserva": 80
+ },
+ "solothurn_s18": {
+  "reserva": 45
+ },
+ "breda_37": {
+  "reserva": 480
+ },
+ "brixia_35": {
+  "reserva": 18
+ },
+ "m16a1": {
+  "reserva": 400
+ },
+ "xm177": {
+  "reserva": 400
+ },
+ "m14": {
+  "reserva": 200
+ },
+ "m60": {
+  "reserva": 600
+ },
+ "m21": {
+  "reserva": 120
+ },
+ "m40": {
+  "reserva": 60
+ },
+ "m1911a1": {
+  "reserva": 80
+ },
+ "ithaca_37": {
+  "reserva": 60
+ },
+ "m72_law": {
+  "reserva": 4
+ },
+ "mortero_m19": {
+  "reserva": 18
+ },
+ "m1911_silenciada": {
+  "reserva": 80
+ },
+ "m16a1_arvn": {
+  "reserva": 400
+ },
+ "m2_carbine": {
+  "reserva": 360
+ },
+ "garand_arvn": {
+  "reserva": 128
+ },
+ "bar_arvn": {
+  "reserva": 400
+ },
+ "thompson_arvn": {
+  "reserva": 384
+ },
+ "m1911_arvn": {
+  "reserva": 80
+ },
+ "springfield_arvn": {
+  "reserva": 60
+ },
+ "m72_arvn": {
+  "reserva": 4
+ },
+ "ak47": {
+  "reserva": 360
+ },
+ "sks": {
+  "reserva": 140
+ },
+ "k50m": {
+  "reserva": 350
+ },
+ "rpd": {
+  "reserva": 400
+ },
+ "mosin_pu_vn": {
+  "reserva": 60
+ },
+ "tt33_vn": {
+  "reserva": 80
+ },
+ "rpg7": {
+  "reserva": 6
+ },
+ "rpg2": {
+  "reserva": 8
+ },
+ "mortero_82": {
+  "reserva": 18
+ },
+ "makarov_silenciada": {
+  "reserva": 80
+ },
+ "tipo56": {
+  "reserva": 300
+ },
+ "sks_vc": {
+  "reserva": 120
+ },
+ "mosin_m44": {
+  "reserva": 80
+ },
+ "mat49": {
+  "reserva": 384
+ },
+ "rpd_vc": {
+  "reserva": 200
+ },
+ "mosin_pu_vc": {
+  "reserva": 60
+ },
+ "tt33_vc": {
+  "reserva": 80
+ },
+ "rpg2_vc": {
+  "reserva": 6
+ },
+ "mortero_60_vc": {
+  "reserva": 18
+ },
+ "mas36": {
+  "reserva": 80
+ },
+ "mat49_fr": {
+  "reserva": 384
+ },
+ "fm_24_29": {
+  "reserva": 300
+ },
+ "mas36_lg": {
+  "reserva": 180
+ },
+ "mas36_tirador": {
+  "reserva": 60
+ },
+ "mac50": {
+  "reserva": 80
+ },
+ "bazooka_fr": {
+  "reserva": 9
+ },
+ "browning_fr": {
+  "reserva": 600
+ },
+ "mortero_fr": {
+  "reserva": 18
+ },
+ "l1a1_slr": {
+  "reserva": 200
+ },
+ "owen": {
+  "reserva": 384
+ },
+ "m16_aus": {
+  "reserva": 400
+ },
+ "m60_aus": {
+  "reserva": 600
+ },
+ "l42_aus": {
+  "reserva": 60
+ },
+ "browning_hp": {
+  "reserva": 80
+ },
+ "m72_aus": {
+  "reserva": 4
+ },
+ "mortero_aus": {
+  "reserva": 18
+ },
+ "abastecimiento": {
+  "sonido": "caja_municion_paracaidas",
+  "potencia": 2
+ },
+ "granada": {
+  "reserva": 4
+ }
+}

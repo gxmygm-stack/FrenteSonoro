@@ -1,0 +1,99 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "gran_guerra_passchendaele",
+ "orden": 334,
+ "nombre": "Passchendaele",
+ "descripcion": "Octubre y noviembre de 1917. Tres meses de lluvia han convertido Flandes en un mar de barro y de cráteres llenos de agua. Los canadienses suben hacia las ruinas del pueblo entre fortines de hormigón.",
+ "guerra": "primera_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "ruinas",
+ "tamano": 1300,
+ "semilla": 1026,
+ "relieve": 0.35,
+ "num_banderas": 7,
+ "num_pueblos": 2,
+ "vegetacion": 0.05,
+ "aviacion": true,
+ "armada": false,
+ "blindados": false,
+ "nombres_banderas": [
+  "Gravenstafel",
+  "Granja Waterloo",
+  "Bellevue",
+  "Crest Farm",
+  "Meetcheele",
+  "Iglesia de Passchendaele",
+  "Goudberg"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Imperio británico (Cuerpo canadiense)",
+   "nacion": "gg_imperio_britanico"
+  },
+  "B": {
+   "nombre": "Imperio alemán",
+   "nacion": "gg_alemania",
+   "vehiculos": {
+    "caza": "gg_fokker_dr1"
+   }
+  }
+ },
+ "nombres_pueblos": [
+  "Passchendaele",
+  "Zonnebeke"
+ ],
+ "aniversario": "1917-10-26",
+ "tipos_obra": [
+  "trinchera_gg",
+  "alambrada",
+  "caballo_frisa_gg",
+  "nido",
+  "sacos"
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "lluvia",
+  "estados": {
+   "lluvia": 3,
+   "aguacero": 3,
+   "niebla": 1
+  }
+ },
+ "zonas": [
+  {
+   "nombre": "Granja Waterloo",
+   "descripcion": "Un fortín de hormigón alemán escondido bajo las ruinas de una granja."
+  },
+  {
+   "nombre": "Bellevue",
+   "descripcion": "Una loma llena de fortines que frenó a los neozelandeses el 12 de octubre de 1917."
+  },
+  {
+   "nombre": "Crest Farm",
+   "descripcion": "La granja de la cresta: desde aquí se ven por fin las ruinas de la iglesia de Passchendaele."
+  },
+  {
+   "nombre": "Iglesia de Passchendaele",
+   "descripcion": "De la iglesia solo quedan unos ladrillos sobre el barro. Llegar hasta aquí era el objetivo de toda la ofensiva."
+  },
+  {
+   "nombre": "Las pasarelas de tablas",
+   "x": 731,
+   "y": 457,
+   "radio": 45,
+   "ambiente": "ruinas",
+   "descripcion": "Tablas sobre el barro, la única forma de avanzar. Salirse de ellas es hundirse hasta la cintura."
+  }
+ ],
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Crest Farm",
+   "nombre": "La granja de la cresta",
+   "texto": "Un batallón canadiense tomó esta granja el 30 de octubre de 1917; desde sus ruinas se lanzó el último asalto sobre Passchendaele."
+  }
+ ]
+}

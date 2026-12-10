@@ -1,0 +1,411 @@
+# Frente Sonoro
+
+**Audiojuego bélico en 3D de armas combinadas, pensado para jugarse entero sin ver la pantalla.**
+
+Infantería, blindados, aviones, helicópteros y barcos comparten el mismo campo de batalla en la Segunda Guerra Mundial y en la guerra de Vietnam. Todo se juega de oído: sonido binaural, voz por el lector de pantalla, línea braille y ayudas de orientación en cada mecánica.
+
+- **Versión:** 1.4.1
+- **Plataforma:** Windows 10 y 11 de 64 bits, portable (no se instala)
+- **Idiomas:** español e inglés (interfaz, voces grabadas y documentación principal)
+- **Autor:** Héctor J. Benítez Corredera
+- **Licencia:** uso no comercial nombrando al proyecto (código PolyForm Noncommercial 1.0.0; contenidos CC BY-NC-SA 4.0)
+- **Descarga:** [página de versiones](https://github.com/hxebolax/FrenteSonoro/releases/latest)
+
+English version: [README_en.md](README_en.md).
+
+Frente Sonoro es un juego original inspirado en la amplitud de las grandes batallas de armas combinadas. No usa mapas, sonidos, logotipos, personajes ni código de ningún juego comercial.
+
+## Índice
+
+**Para jugadores**
+
+- [Empezar en cinco minutos](#empezar-en-cinco-minutos)
+- [Requisitos](#requisitos)
+- [Lo que vas a encontrar](#lo-que-vas-a-encontrar)
+  - [Accesibilidad de serie](#accesibilidad-de-serie)
+  - [Sonido](#sonido)
+  - [Orientación sin vista](#orientación-sin-vista)
+  - [Combate, heridas y pelotón](#combate-heridas-y-pelotón)
+  - [Ejércitos, armas y vehículos](#ejércitos-armas-y-vehículos)
+  - [Formas de jugar](#formas-de-jugar)
+  - [Mando, logística y frente](#mando-logística-y-frente)
+  - [Aprender a jugar](#aprender-a-jugar)
+  - [Multijugador y comunidad](#multijugador-y-comunidad)
+  - [Personalización](#personalización)
+  - [Crear contenido y mods](#crear-contenido-y-mods)
+- [Teclas principales](#teclas-principales)
+- [Actualizaciones](#actualizaciones)
+- [Ayuda y documentación para jugadores](#ayuda-y-documentación-para-jugadores)
+
+**Para programadores**
+
+- [Puesta en marcha](#puesta-en-marcha)
+- [Estructura del proyecto](#estructura-del-proyecto)
+- [Arquitectura en resumen](#arquitectura-en-resumen)
+- [Pruebas y verificación](#pruebas-y-verificación)
+- [Herramientas de contenido](#herramientas-de-contenido)
+- [Datos protegidos y editor](#datos-protegidos-y-editor)
+- [Traducir](#traducir)
+- [Compilar y publicar una versión](#compilar-y-publicar-una-versión)
+- [Contribuir](#contribuir)
+- [Documentación técnica](#documentación-técnica)
+
+**Además:** [Créditos](#créditos) · [Apoyar el proyecto](#apoyar-el-proyecto) · [Licencia](#licencia)
+
+---
+
+# Para jugadores
+
+## Empezar en cinco minutos
+
+1. Descarga `FrenteSonoro-x.y.z.zip` de la [página de versiones](https://github.com/hxebolax/FrenteSonoro/releases/latest).
+2. Descomprímelo donde quieras. Sale la carpeta `FrenteSonoro`.
+3. Ponte auriculares y ejecuta `FrenteSonoro.exe`.
+4. La primera vez se abre un asistente de ocho pasos: perfil de jugador, voz, sonido, controles y ayudas. En cada opción, **F1 explica para qué sirve**. Se puede volver a abrir desde Opciones.
+5. Recomendado: Aprender y ayuda, «Laboratorio de sonido 3D»; después Jugar, «Entrenamiento y tutoriales».
+
+No hay instalación: tus opciones, perfiles y partidas se guardan en la carpeta `data` del juego. Para llevarte el juego a otro equipo, copia la carpeta entera.
+
+## Requisitos
+
+- Windows 10 u 11 de 64 bits. No hace falta Python: el juego compilado lo lleva dentro.
+- Auriculares. Con altavoces se juega, pero se pierde parte de la información espacial.
+- Un lector de pantalla (NVDA, JAWS, Narrador...) o, si no hay, la voz de Windows (SAPI 5).
+- Opcional: mando de Xbox, PlayStation, Nintendo o compatible, línea braille y micrófono para el chat de voz.
+- Para alojar partidas por Internet: abrir un puerto TCP en el router del equipo que hace de servidor.
+
+## Lo que vas a encontrar
+
+### Accesibilidad de serie
+
+- Todo se maneja con el teclado o con un mando. Todas las teclas y todos los botones se pueden cambiar.
+- El juego habla por tu lector de pantalla y su línea braille. Los mensajes tienen prioridades: lo urgente interrumpe, los avisos viejos caducan, Control calla la voz y hay historial para repasar lo dicho.
+- Verbosidad breve, normal o detallada por canal (radio, objetivos, combate y orientación), con ejemplo al cambiarla.
+- Ayuda F1 en todas las opciones de todos los menús. Si te quedas quieto en un menú, el juego puede repetirte la opción.
+- Doce perfiles de jugador que ajustan muchas opciones de una vez: primera vez, ciego con experiencia, baja visión, audición reducida, una mano, temblor y otros. Hay complementos como mano izquierda, mando adaptativo o línea braille.
+- Opciones para baja visión (letra grande, contraste, subtítulos, indicador de sonidos, mapa de alto contraste, sin destellos), audición reducida (mono, equilibrio, ecualización por oído, rango dinámico) y movilidad (alternar en vez de mantener, avance automático, antirrebote, retardo de aceptación, modificadores pegajosos, esquemas para una mano).
+
+### Sonido
+
+- Sonido 3D binaural con OpenAL Soft: con auriculares distingues delante y detrás, arriba y abajo. Hay respaldo estéreo y mono.
+- Ocho perfiles HRTF para elegir el que mejor encaje con tus oídos: el de serie, tres calculados por el proyecto y cuatro medidos de la base SADIE II de la Universidad de York.
+- Pack de grabaciones reales CC0 de serie, con el autor y el origen de cada archivo acreditados. Son 467 sonidos en el catálogo y no falta ninguno.
+- Cada arma suena siempre igual, para que la reconozcas por el oído, con una variación de tono casi imperceptible. Quien prefiera variedad puede activar «Tomas distintas en cada disparo».
+- Física del sonido: el sonido viaja a 343 m/s (la bala que pasa se oye antes que el disparo lejano), oclusión, propagación por puertas, brechas y esquinas, reverberación por paisaje, y disparos y explosiones lejanos.
+- Mezcla con prioridades: lo crítico (granadas, balas que pasan, daño) aparta lo demás. Hay limitador de picos y un tope de voces para que nunca sea un caos.
+- Supresión que se siente: bajo fuego intenso el sonido se apaga, se oyen la respiración y el latido. Se puede ajustar o quitar.
+- Música propia por situación y por época, y más de 570 frases de voz grabadas en cada idioma: radio, órdenes, gritos de combate, cuartel general y narración de campañas.
+
+### Orientación sin vista
+
+- «Dónde estoy» (L) con la bandera y el frente más cercanos, y descripción de la zona (Mayúsculas + L).
+- Brújula, giro al siguiente punto cardinal y giros de 45 y 180 grados.
+- Escáner de paredes, agua, desniveles, puertas y escaleras; escáner direccional que se apunta sin girarse; y bastón con un timbre por tipo de obstáculo.
+- Radar general, solo de enemigos o solo de vehículos, banderas y objetivos.
+- Baliza de ruta que rodea obstáculos, explorador del mapa con cuadrícula y aviso cuando intentas avanzar y no te mueves.
+- Avisos de «te han visto» y «te apuntan», «¡cuerpo a tierra!» si va a caer artillería cerca, y sonido al perder el blanco fijado.
+- Ayudas de vuelo (variómetro, horizonte, aviso de suelo y de pérdida, asistente de altura y rumbo, aterrizaje automático), sensor de proximidad para conducir y sonda para navegar.
+- La ayuda de puntería es graduable y nunca revela a un enemigo que tu equipo no ve de verdad.
+
+### Combate, heridas y pelotón
+
+- Siete clases: asalto, reconocimiento, médico, ingeniero, antitanque, apoyo y comando. El arma principal se elige al aparecer.
+- Heridas: hemorragia, vendaje, herido grave que pide sanitario, arrastre a cubierto y médicos que te levantan.
+- Narración de cada muerte: quién te abatió, con qué, a qué distancia y desde dónde (Control + M la repite).
+- Pelotón: órdenes a tu escuadra, formación en cuña y control de otro soldado del pelotón cuando caes.
+- Sigilo y francotiradores: la noche y el tiempo cambian lo que se ve y se oye; guardias, alarma, cuchillo silencioso y caza de tiradores por el oído.
+- Inteligencia enemiga configurable: visión, oído, memoria, coberturas, supresión, moral, retirada y doctrina propia de cada ejército, con reglas justas para quien juega de oído. Hay cinco dificultades, una de ellas personalizada.
+
+### Ejércitos, armas y vehículos
+
+- Catorce ejércitos reales:
+  - Segunda Guerra Mundial: Estados Unidos, Cuerpo de Marines, Reino Unido y Commonwealth, Unión Soviética, Alemania, Japón e Italia.
+  - Guerra de Vietnam: Estados Unidos, Vietnam del Sur, Australia y Nueva Zelanda, Vietnam del Norte, Viet Cong y la Unión Francesa de 1954.
+- 215 armas y 157 vehículos, cada uno con su sonido: del M1 Garand, el Kar98k o el PPSh-41 al M16 y el AK-47; del Sherman, el Tiger y el T-34 al Spitfire, el Stuka, el Huey, el Cobra y el Phantom.
+- Jeeps, transportes blindados, tanques, cazas, bombarderos, lanchas de desembarco, destructores, portaaviones, helicópteros de transporte y de ataque, reactores con napalm, patrulleras fluviales y emplazamientos fijos.
+- Los túneles del Viet Cong, las trampas y los helicópteros que aterrizan en cualquier claro hacen de Vietnam una guerra distinta.
+
+### Formas de jugar
+
+- **Campañas:** trece campañas narradas, con personajes, medallas y progreso. Diez son de los dos bandos de la Segunda Guerra Mundial y de Vietnam, con 103 misiones, y tres son historias originales.
+- **Batallas históricas:** 43 batallas en lugares reales, de la Playa de Omaha, Stalingrado o Iwo Jima a Ia Drang, Khe Sanh o Dien Bien Phu. Eliges bando y juegas.
+- **Operaciones:** quince operaciones que encadenan batallas históricas, con continuidad entre una y otra y refuerzos.
+- **Conquista y combate por equipos**, en seis mapas de serie y en los 43 históricos.
+- **Partida rápida a medida:** mapa de hasta 4.000 metros, ejército de cada bando, hasta 64 soldados por equipo, hora, tiempo y vehículos.
+- **Misiones sueltas** con objetivos encadenados (capturar, defender, sabotear, rescatar, infiltrarse, cazar francotiradores...) y las que crees tú.
+- **Cooperativo contra bots** en red: oleadas, misiones, campañas y operaciones.
+
+### Mando, logística y frente
+
+- Comandante por radio con cinco habilidades: artillería, humo, reconocimiento, suministros y refuerzos. Puede hacerlo una persona o un bot.
+- Puntos de reunión de escuadra, camiones de suministro, puestos avanzados y obras de ingeniero en puntos fijos.
+- Destrucción predecible de paredes y parapetos, clima que cambia con parte meteorológico, bengalas y detector de minas.
+
+### Aprender a jugar
+
+- Siete tutoriales guiados: moverse y orientarse, combate, clases, vehículos terrestres, aviación, desembarco y tu primera conquista. Mayúsculas + K repite la instrucción y Mayúsculas + O da una pista.
+- Laboratorio de sonido 3D y biblioteca para escuchar cada sonido del juego.
+- Campo de tiro y retos de oído con medallas: de dónde viene el disparo, qué arma es, a qué distancia y qué vehículo se acerca.
+- Glosario militar, Arsenal con las armas y vehículos de cada ejército, dificultad adaptativa opcional y ayudas que se retiran solas a medida que aprendes.
+
+### Multijugador y comunidad
+
+- Servidor autoritativo, dedicado (`FrenteSonoroServidor.exe`) o dentro del juego, con bots que dejan sitio a las personas y reconexión con el mismo soldado.
+- Chat de voz posicional (oyes a quien está cerca, desde donde está) y radio de escuadra, con el códec Opus. Chat de texto leído con una voz distinta por canal.
+- Navegador de servidores en la red local y listado público opcional.
+- Reglas por servidor, votación de mapa y administración. La regla «Todos a ciegas» iguala a quien ve y a quien no.
+- Clasificaciones, clanes, rangos por ejército, repeticiones y modo espectador, guerra persistente y eventos, con marca para servidores de principiantes.
+
+### Personalización
+
+Frente Sonoro está pensado para públicos muy distintos, así que casi todo se ajusta en Opciones:
+
+- volúmenes por tipo de sonido, mezcla, HRTF, ecualización y volumen de cada oído;
+- cuánto habla el juego y cómo dice las direcciones: reloj, lados, grados o puntos cardinales;
+- distancias en metros o en pasos;
+- ayudas de puntería, de navegación, de vuelo y de conducción;
+- pausa automática, protección contra caídas, recogida automática y disparo automático;
+- teclas, mando (con vibración direccional), repetición de teclas y esquemas para una mano;
+- pantalla y subtítulos para baja visión;
+- dificultad y comportamiento del enemigo.
+
+### Crear contenido y mods
+
+- **Generadores accesibles** de mapas (ocho paisajes: nieve, ruinas, selva, volcán, bocage, estepa, montaña y trópico) y de misiones. Los mapas se oyen descritos, se recorren con el explorador y se guardan.
+- **Editor de contenidos** (`FrenteSonoroEditor.exe`), accesible con lector de pantalla, para armas, clases, vehículos, mapas, misiones, sonidos, voces, idiomas y mods.
+- **Mods:** se activan desde el menú Mods. Vienen diez de ejemplo:
+  - Guerra de Corea;
+  - La Gran Guerra;
+  - Guerra de Invierno;
+  - Resistencia y partisanos;
+  - Paracaidistas;
+  - Filipinas;
+  - Comandos;
+  - La última trinchera (supervivencia por oleadas);
+  - El Archipiélago de Ceniza (una guerra inventada);
+  - Sonido de época (solo audio).
+
+  Cada mod trae sus sonidos reales, sus voces, sus operaciones y su comandante de época.
+- **Packs** de sonidos, música y voces: se sustituye cualquier sonido o grabación copiando archivos con el mismo nombre.
+
+## Teclas principales
+
+Estas son las de fábrica; todas se cambian en Opciones, Teclas. La lista completa está en [data/docs/teclas.html](data/docs/teclas.html), y dentro de la partida F1 dice las teclas del momento.
+
+| Para | Teclas |
+|---|---|
+| Moverse | W, S, A y D; Mayúsculas izquierda corre |
+| Girar y apuntar | Flechas; Coma y Punto giran 45 grados; Guion da media vuelta |
+| Postura | X agacharse, Z cuerpo a tierra, J saltar |
+| Disparar y recargar | Espacio, R; 1 a 5 cambian de arma; G granada; Mayúsculas + F cuchillo |
+| Vehículos | E o Intro subir y bajar; X cambiar de asiento; I estado del vehículo |
+| Dónde estoy | L; Mayúsculas + L describe la zona |
+| Brújula y giro cardinal | C; Control + C |
+| Escáner, escáner direccional y bastón | Q; Control + Q; Alt + Q |
+| Radar general, de enemigos y de objetos | N; Control + N; Alt + N |
+| Baliza de ruta y explorador del mapa | B; F3 |
+| Vida, banderas, marcador y objetivo | H, O, M, K |
+| Vendarte y última muerte | Control + F; Control + M |
+| Radio, órdenes y cambiar de soldado | Y; U; Mayúsculas + U |
+| Comandante, parte y punto de reunión | Control + R; Control + H; Control + P |
+| Chat de voz cercano y radio de escuadra | Alt + V; Alt + R (mantener o pulsar dos veces) |
+| Chat de texto | F9 a todos, F10 al equipo, Mayúsculas + F9 a la escuadra |
+| Menú de red y comunidad | Alt + M |
+| Ayuda | F1 teclas del momento; Mayúsculas + F1 todas las acciones |
+| Repetir instrucción y pista | Mayúsculas + K; Mayúsculas + O |
+| Voz | Control calla; F2 repite; Re Pág y Av Pág recorren el historial |
+| Pausa | Escape |
+
+Con mando, la palanca izquierda mueve, la derecha gira y apunta, el gatillo derecho dispara y el izquierdo corre. Los botones cambian de acción según el contexto y se pueden reasignar en Opciones, Mando.
+
+## Actualizaciones
+
+Al abrirse, el juego busca una versión nueva. Antes de instalarla comprueba tres cosas: la firma digital del autor (Ed25519), el tamaño del paquete y su huella SHA-256. Después:
+
+- hace una copia de seguridad;
+- instala sin tocar tus datos;
+- vuelve atrás si la versión nueva no arranca.
+
+Nunca instala una versión más antigua ni una sin firmar. En Opciones, Actualizaciones, se elige dónde buscar (el servidor del juego, GitHub o los dos) o se desactiva la búsqueda.
+
+## Ayuda y documentación para jugadores
+
+Todo esto se abre también desde el juego, en Aprender y ayuda:
+
+- [Manual](data/docs/manual.html)
+- [Lista de teclas](data/docs/teclas.html)
+- [Novedades de cada versión](data/docs/novedades.html)
+- [Packs de sonidos, música y voces](data/docs/packs.html)
+- [Generadores de mapas y misiones](data/docs/generadores.html)
+- [Mods](data/docs/mods.html)
+- [Editor de contenidos](data/docs/editor.html)
+
+¿Un fallo o una idea? Abre una incidencia en <https://github.com/hxebolax/FrenteSonoro/issues>. Si algo falla, el motivo queda en `data\logs\sesion.log`: adjúntalo a la incidencia.
+
+---
+
+# Para programadores
+
+## Puesta en marcha
+
+Hace falta **Python 3.15 de 64 bits** (CPython normal, no la variante sin GIL) instalado con el lanzador `py`.
+
+```
+git clone https://github.com/hxebolax/FrenteSonoro.git
+cd FrenteSonoro
+entorno.bat
+jugar.bat
+```
+
+| Archivo | Qué hace |
+|---|---|
+| `entorno.bat` | Crea `.venv` con `py -3.15` e instala `requirements-dev.txt` |
+| `jugar.bat` | Abre el juego desde el código (`main.py`) |
+| `servidor.bat` | Servidor dedicado desde el código (`servidor_main.py`), con las mismas opciones que el ejecutable |
+| `editor.bat` | Editor de contenidos (`editor.py`) |
+| `probar.bat` | Pasa las pruebas (`pytest pruebas`) |
+| `compilar.bat` | Pruebas, compilación con cx_Freeze, protección de datos, autoprueba, ZIP y `version.json` firmado |
+| `publicar.bat` | Publica la versión compilada en el servidor del juego |
+
+Dependencias (versiones fijadas en `requirements.txt`): pygame-ce, numpy, soundfile, accessible-output2, pywin32, cryptography y wxPython; para desarrollar, también pytest y cx_Freeze. OpenAL Soft va como DLL en `terceros/openal_soft`. Con la variable `FRENTE_SIN_PAUSA`, los `.bat` no se paran al final.
+
+## Estructura del proyecto
+
+```
+main.py                 arranque del juego
+servidor_main.py        servidor dedicado
+editor.py               editor de contenidos (wxPython)
+juego/
+  nucleo/               rutas, opciones, registro, traducción, cifrado de datos
+  mundo/                mapa 3D, generador de mapas, navegación, catálogo de mapas
+  simulacion/           simulación autoritativa: soldados, armas, vehículos, modos,
+                        heridas, frente, comandante, logística, clima, operaciones
+  ia/                   bots, táctica y doctrina de cada ejército
+  red/                  protocolo, servidor, cliente, instantáneas, chat de voz
+  comunidad/            clasificaciones, clanes, repeticiones, guerra persistente, eventos
+  audio/                motor OpenAL/HRTF, mezcla, propagación, banco de sonidos, música, voces
+  interfaz/             pantallas, partida, orientación, teclado, mando, voz, tutoriales
+  servicios/            actualizador firmado
+editor/                 modelo, esquemas y ventanas del editor
+data/                   datos del juego (armas, clases, vehículos, ejércitos, IA, perfiles),
+                        mapas, misiones, campañas, operaciones, mods, sonidos, música,
+                        voces, HRTF, idiomas y documentación de usuario
+herramientas/           compilación, firma, publicación, traducción, generadores de contenido,
+                        robots de prueba y la cadena de grabaciones reales (sonidos_cc0)
+pruebas/                pruebas con pytest
+docs/                   documentación técnica
+terceros/               OpenAL Soft y su licencia
+```
+
+## Arquitectura en resumen
+
+- **Simulación autoritativa con paso fijo.** Hay una sola simulación (`juego/simulacion/simulacion.py`) para la partida local y para el servidor. En local, el cliente la ejecuta en proceso; en red, el servidor la ejecuta y manda a cada jugador una instantánea filtrada: solo lo que ese jugador puede saber (`juego/red/instantanea.py`). Así nadie oye lo que no debe.
+- **Interfaz como pila de pantallas** (`juego/interfaz/app.py`). Cada pantalla recibe las teclas, habla por `voz.py` y suena por el banco de sonidos. Una tecla que abre o cierra una pantalla no vuelve a contar hasta que se suelta.
+- **Audio.** `motor.py` maneja las fuentes OpenAL con HRTF. `mezcla.py` reparte el sonido en buses con prioridad, ducking, tope de voces y limitador. `propagacion.py` calcula oclusión y caminos por puertas. `sonidos.py` busca cada clave en este orden: pack elegido, pack de los mods, sonidos de los mods, respaldo y sonido de serie.
+- **Datos antes que código.** Armas, vehículos, ejércitos, IA, reglas, progresión, mezcla y casi todo lo ajustable vive en `data/datos/*.json`. Los mods se fusionan encima con una mezcla profunda (`juego/simulacion/datos.py`).
+- **Accesibilidad como requisito.** Toda opción tiene ayuda F1 (lo comprueba una prueba). Todo texto pasa por `tr()` y tiene traducción. Toda acción del teclado existe también en el mando.
+
+Más detalle en [docs/arquitectura.md](docs/arquitectura.md), y las decisiones razonadas en [docs/decisiones.md](docs/decisiones.md).
+
+## Pruebas y verificación
+
+Todas las herramientas funcionan sin ventana ni sonido. Se ejecutan desde la carpeta del proyecto con `.venv\Scripts\python.exe`.
+
+| Herramienta | Qué comprueba |
+|---|---|
+| `pytest pruebas` | Más de 340 pruebas: núcleo, mundo, simulación, IA, red, audio, interfaz, mods, sonidos y aprendizaje |
+| `herramientas\jugar_automatico.py --todo` | Juega acelerado todas las campañas, misiones, mapas y batallas (con `FRENTE_TODOS_LOS_MODS=1`, también los mods) y anota excepciones y errores |
+| `herramientas\recorrer_pantallas.py [--idioma en]` | Un robot entra en todas las pantallas y cambia todas las opciones |
+| `herramientas\resolver_tutoriales.py` | Un robot completa los siete tutoriales con sus condiciones reales |
+| `herramientas\probar_generadores.py` | Genera 30 mapas y 15 misiones y comprueba que se pueden jugar |
+| `herramientas\probar_red.py [--voz --exe ...]` | Servidor dedicado con cuatro clientes, reconexión, mensajes basura y chat de voz |
+| `herramientas\verificar_docs.py` | Enlaces, anclas y teclas de la documentación |
+| `herramientas\i18n.py comprobar --idioma en` | Textos sin traducir y huecos mal puestos |
+| `herramientas\generar_sonidos.py --comprobar` | Que no falte ningún sonido del catálogo |
+
+La compilación vuelve a pasar las pruebas y además arranca el juego compilado en modo de autoprueba, para comprobar el tiempo de arranque, la firma, el motor de audio y que no falte ningún sonido.
+
+## Herramientas de contenido
+
+- `herramientas\datos_segunda_guerra.py` y `datos_vietnam.py`: ejércitos, armas, vehículos y claves de sonido.
+- `herramientas\crear_mapas_historicos.py`: los mapas de las 43 batallas históricas.
+- `herramientas\crear_campanas.py [id] [--mod carpeta]`: campañas a partir de los guiones de `herramientas\historia` (ver [docs/guia_guion_campanas.md](docs/guia_guion_campanas.md)).
+- `herramientas\crear_perfiles.py`: los perfiles de jugador.
+- `herramientas\generar_voces.py --motor <modelo> --idioma es,en [--solo claves] [--narrador] [--mod carpeta]`: voces grabadas y narración.
+- `herramientas\generar_musica.py`, `generar_sonidos.py`, `coser_bucle.py`: música, sonidos sintéticos y bucles.
+- `herramientas\crear_hrtf.py` y `convertir_sofa.py`: perfiles HRTF propios y conversión de bases SOFA.
+- `herramientas\sonidos_cc0\`: cadena de las grabaciones reales. Busca en Freesound solo CC0 y comprueba la licencia. Después recorta y normaliza según recetas, escribe los créditos y verifica. El último paso, `una_toma_por_arma.py`, deja en cada arma solo las tomas de una misma grabación. Ver su `LEEME_PROYECTO.txt`.
+- `herramientas\generar_teclas.py`: regenera `data\docs\teclas.html` desde el registro de teclas.
+
+## Datos protegidos y editor
+
+En el código, los datos son `.json` legibles. Al compilar, todos los `.json` de `data` se convierten en `.fsd`: comprimidos, cifrados y firmados, para que nadie los estropee por accidente y se detecte un archivo dañado. Si queda algún `.json`, la compilación falla. El juego lee las dos formas.
+
+El editor de contenidos abre, valida y guarda unos y otros. Trae plantillas, deshacer y rehacer, búsqueda, prueba de mapas y misiones, y gestión de packs.
+
+## Traducir
+
+Los textos están en español en el código, dentro de `tr()`, y se traducen con catálogos en `data/idiomas/<código>/textos.json`. Lo que falta sale en español, así que una traducción a medias no rompe nada.
+
+- `herramientas\i18n.py extraer --idioma xx` añade los textos nuevos al catálogo.
+- `herramientas\i18n.py comprobar --idioma xx` revisa lo que falta.
+
+Las voces se generan por idioma. Guía completa: [docs/traducir.md](docs/traducir.md).
+
+## Compilar y publicar una versión
+
+1. Sube `VERSION` en `juego/__init__.py` y anota los cambios en `CHANGELOG.md`, `data/docs/novedades.html` y `herramientas/novedades.txt`.
+2. Ejecuta `compilar.bat`. Salen `dist\FrenteSonoro` (portable), `dist\FrenteSonoro-x.y.z.zip` y `dist\version.json`, firmado si existe la clave privada `herramientas\claves\firma_ed25519.key`.
+3. Ejecuta `publicar.bat`. Comprueba versión, firma y SHA-256, y copia el ZIP y el manifiesto al servidor del juego, que es la fuente de actualizaciones de fábrica.
+4. Crea la versión en GitHub con la etiqueta `vx.y.z` y adjunta **los dos archivos**, `FrenteSonoro-x.y.z.zip` y `version.json`. El actualizador descarga el ZIP desde la misma dirección que el manifiesto.
+
+La clave privada vive solo en `herramientas\claves` y nunca se sube al repositorio. La pública está en `CLAVES_PUBLICAS_ED25519` de `juego/servicios/actualizador.py`. Si el repositorio cambia de nombre, basta con cambiar `REPOSITORIO_GITHUB` en `juego/__init__.py`.
+
+## Contribuir
+
+Lee [CONTRIBUTING.md](CONTRIBUTING.md). Hay tres normas básicas:
+
+- todo lo nuevo debe poder usarse sin ver la pantalla, con ayuda F1 y traducido;
+- las pruebas deben pasar;
+- todo lo que se añada debe tener una licencia compatible con el uso no comercial del proyecto.
+
+## Documentación técnica
+
+- [Arquitectura](docs/arquitectura.md) · [Registro de decisiones](docs/decisiones.md) · [Matriz de requisitos](docs/requisitos.md) · [Continuidad: estado y siguientes tareas](docs/continuidad.md)
+- [Red y protocolo](docs/red.md) · [Red y comunidad](docs/red_y_comunidad.md)
+- [Formato de mapas y misiones](docs/mapas_y_misiones.md) · [Guion de campañas](docs/guia_guion_campanas.md)
+- [Packs, música y voces](docs/packs.md) · [Cómo se hace un mod](docs/mods.md) · [Traducir](docs/traducir.md)
+- [Guía de pruebas con jugadores](docs/guia_pruebas_con_jugadores.md)
+- [CHANGELOG.md](CHANGELOG.md) · [LICENCIAS.md](LICENCIAS.md)
+
+---
+
+## Créditos
+
+- Diseño, programación y dirección: Héctor J. Benítez Corredera.
+- Grabaciones reales: Freesound, con licencia CC0 o de dominio público. El autor y el origen de cada archivo están en los `CREDITOS.md` de cada pack.
+- Sonidos sintéticos de respaldo: modelado físico con el Generador de Sonidos Extendidos, del mismo autor (MIT).
+- Música de serie: compuesta por procedimiento con una herramienta propia del proyecto.
+- Voces: modelo Phonon 40m multilingual de Gradium (CC BY-NC 4.0, uso no comercial).
+- HRTF medidos: base SADIE II, Universidad de York (Apache 2.0).
+- Audio 3D: OpenAL Soft. Ventana y entrada: pygame-ce y SDL. Editor: wxPython.
+
+La lista completa de componentes y licencias está en [LICENCIAS.md](LICENCIAS.md).
+
+Contacto: Mastodon <https://comunidad.nvda.es/@HXeBoLaX> · Incidencias <https://github.com/hxebolax/FrenteSonoro/issues>
+
+## Apoyar el proyecto
+
+Si te gusta Frente Sonoro y quieres apoyar su desarrollo, puedes invitarme a un café: <https://www.paypal.com/paypalme/hjbcdonaciones>.
+
+## Licencia
+
+Copyright © 2026 Héctor J. Benítez Corredera y quienes contribuyen a Frente Sonoro.
+
+Puedes usar, copiar, modificar y repartir Frente Sonoro y sus versiones modificadas solo sin fines comerciales, y siempre nombrando al proyecto Frente Sonoro y a sus autores. No se permite venderlo ni usarlo con fines comerciales.
+
+- Código: PolyForm Noncommercial 1.0.0 ([LICENSE](LICENSE)).
+- Contenidos propios (datos, mapas, campañas, textos, documentación, música y sonidos generados): Creative Commons Reconocimiento-NoComercial-CompartirIgual 4.0 ([LICENCIA_CONTENIDOS.txt](LICENCIA_CONTENIDOS.txt)).
+- Hasta la versión 1.3.1, el código se publicó con la licencia GPL-3.0.
+
+Se distribuye sin ninguna garantía. Los componentes de terceros, los sonidos, la música y las voces tienen sus propias licencias, recogidas en [LICENCIAS.md](LICENCIAS.md).

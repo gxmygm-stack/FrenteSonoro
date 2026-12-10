@@ -1,0 +1,51 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_kasserine",
+ "orden": 117,
+ "nombre": "Paso de Kasserine",
+ "descripcion": "Febrero de 1943. El bautismo de fuego estadounidense frente al Afrika Korps entre montañas desnudas.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "desierto",
+ "paisaje": "montana",
+ "tamano": 1400,
+ "semilla": 8987,
+ "relieve": 0.7,
+ "num_banderas": 5,
+ "num_pueblos": 1,
+ "vegetacion": 0.1,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Sidi Bou Zid",
+  "El paso",
+  "Djebel Chambi",
+  "Thala",
+  "Kasserine"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Alemania",
+   "nacion": "alemania"
+  },
+  "B": {
+   "nombre": "Estados Unidos",
+   "nacion": "eeuu"
+  }
+ },
+ "nombres_pueblos": [
+  "Kasserine"
+ ],
+ "aniversario": "1943-02-19",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "El paso",
+   "nombre": "La garganta del paso",
+   "texto": "Primer gran choque de las tropas americanas contra el Afrika Korps."
+  }
+ ]
+}

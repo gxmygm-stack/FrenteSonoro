@@ -1,0 +1,22 @@
+{
+ "id": "152509",
+ "page": "https://freesound.org/people/minian89/sounds/152509/",
+ "title": "jet_engine.wav by minian89",
+ "user": "minian89",
+ "licence": "Creative Commons 0",
+ "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+ "ok": true,
+ "hq": "https://cdn.freesound.org/previews/152/152509_2467357-hq.mp3",
+ "desc": "Single jet engine. Power up, idle, power down. Created in pd using the methods described by Andy Farnell, in his book \"Designing Sound\".",
+ "tags": [
+  "airplane",
+  "engine",
+  "jet",
+  "jet-engine",
+  "launch",
+  "noise",
+  "plane",
+  "rocket",
+  "thruster"
+ ]
+}

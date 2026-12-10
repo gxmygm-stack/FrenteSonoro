@@ -1,0 +1,67 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "v_hue",
+ "orden": 131,
+ "nombre": "Hue",
+ "descripcion": "Febrero de 1968, ofensiva del Tet. Combate casa por casa en la antigua capital imperial y su Ciudadela.",
+ "guerra": "vietnam",
+ "historico": true,
+ "bioma": "puerto",
+ "paisaje": "ruinas",
+ "tamano": 1300,
+ "semilla": 3537,
+ "relieve": 0.2,
+ "num_banderas": 7,
+ "num_pueblos": 5,
+ "vegetacion": 0.3,
+ "aviacion": true,
+ "armada": true,
+ "blindados": true,
+ "nombres_banderas": [
+  "El complejo del MACV",
+  "El puente del río Perfume",
+  "La universidad",
+  "La puerta Thuong Tu",
+  "La Ciudadela",
+  "La torre de la bandera",
+  "El palacio imperial"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Estados Unidos",
+   "nacion": "eeuu_vietnam"
+  },
+  "B": {
+   "nombre": "Vietnam del Norte",
+   "nacion": "vietnam_norte"
+  }
+ },
+ "nombres_pueblos": [
+  "Ciudad nueva",
+  "Ciudadela",
+  "Gia Hoi",
+  "Barrio de la estación",
+  "Phu Cam"
+ ],
+ "helicopteros": true,
+ "aniversario": "1968-01-31",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "La Ciudadela",
+   "nombre": "Los muros de la Ciudadela",
+   "texto": "La antigua ciudad imperial fue recuperada calle a calle durante casi un mes."
+  }
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "lluvia",
+  "estados": {
+   "lluvia": 3,
+   "niebla": 2,
+   "despejado": 1
+  }
+ }
+}

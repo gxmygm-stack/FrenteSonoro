@@ -1,0 +1,88 @@
+{
+ "formato": 1,
+ "id": "filipinas_leyte_playa_roja",
+ "nombre": "Leyte: la playa Roja",
+ "plantilla": "desembarco",
+ "mapa": "filipinas_leyte",
+ "ficha_mapa": {
+  "formato": 1,
+  "generador": 1,
+  "id": "filipinas_leyte",
+  "orden": 312,
+  "nombre": "Golfo de Leyte: la playa Roja",
+  "descripcion": "20 de octubre de 1944. Tras un bombardeo naval enorme, la 24.ª División desembarca en la playa Roja, junto a Palo, entre cocoteros y arrozales inundados.",
+  "guerra": "segunda_guerra",
+  "historico": true,
+  "bioma": "costa",
+  "paisaje": "tropical",
+  "tamano": 1300,
+  "semilla": 19441,
+  "relieve": 0.4,
+  "num_banderas": 6,
+  "num_pueblos": 2,
+  "vegetacion": 0.75,
+  "aviacion": true,
+  "armada": true,
+  "blindados": true,
+  "nombres_banderas": [
+   "Playa Roja",
+   "Palo",
+   "Colina 522",
+   "Río Palo",
+   "Carretera de Tacloban",
+   "Tacloban"
+  ],
+  "orden_banderas": true,
+  "equipos": {
+   "A": {
+    "nombre": "Estados Unidos",
+    "nacion": "eeuu"
+   },
+   "B": {
+    "nombre": "Japón",
+    "nacion": "japon"
+   }
+  },
+  "nombres_pueblos": [
+   "Palo",
+   "Tacloban"
+  ]
+ },
+ "equipo_jugador": "A",
+ "dificultad": "normal",
+ "bots": {
+  "A": 14,
+  "B": 16
+ },
+ "tickets": {
+  "A": 150,
+  "B": 150
+ },
+ "tiempo_limite": 0,
+ "objetivos": [
+  {
+   "tipo": "llegar",
+   "zona": "La playa",
+   "radio": 50
+  },
+  {
+   "tipo": "capturar",
+   "bandera": 0
+  },
+  {
+   "tipo": "destruir",
+   "bandera": 2,
+   "vida": 700,
+   "clase_objetivo": "bateria",
+   "nombre_objetivo": "La batería japonesa de la colina"
+  },
+  {
+   "tipo": "capturar",
+   "bandera": 1
+  }
+ ],
+ "semilla": 2044,
+ "briefing": "20 de octubre de 1944, diez de la mañana. La 24.ª División de Infantería desembarca en la playa Roja, junto a Palo, en el golfo de Leyte. Llega a la playa, toma la costa y silencia la batería que dispara sobre las lanchas. Esta tarde, el general MacArthur vadeará esta misma orilla. Leyte: la playa Roja. Mapa: Golfo de Leyte: la playa Roja. Combates con los Estados Unidos. Tus objetivos, en orden: 1. Llega a La playa. 2. Captura la bandera de Playa Roja. 3. Destruye La batería japonesa de la colina. 4. Captura la bandera de Palo. Dificultad normal. Tu equipo tiene 150 tickets.",
+ "hora": "dia",
+ "clima": "despejado"
+}

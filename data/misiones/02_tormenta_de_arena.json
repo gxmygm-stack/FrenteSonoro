@@ -1,0 +1,56 @@
+{
+ "formato": 1,
+ "id": "02_tormenta_de_arena",
+ "nombre": "Tormenta de arena",
+ "plantilla": "cazacarros",
+ "mapa": "arenas_de_kasbah",
+ "ficha_mapa": {
+  "formato": 1,
+  "generador": 1,
+  "id": "arenas_de_kasbah",
+  "orden": 2,
+  "nombre": "Arenas de Kasbah",
+  "descripcion": "Desierto abierto de dunas y pedregales, con un oasis y unas ruinas. Terreno de tanques y de cazas.",
+  "bioma": "desierto",
+  "tamano": 1300,
+  "semilla": 4317,
+  "relieve": 0.4,
+  "num_banderas": 5,
+  "num_pueblos": 1,
+  "vegetacion": 0.35,
+  "aviacion": true,
+  "armada": false,
+  "blindados": true,
+  "equipos": {
+   "A": {
+    "nombre": "Aliados"
+   },
+   "B": {
+    "nombre": "Eje"
+   }
+  }
+ },
+ "equipo_jugador": "A",
+ "dificultad": "normal",
+ "bots": {
+  "A": 9,
+  "B": 10
+ },
+ "tickets": {
+  "A": 150,
+  "B": 150
+ },
+ "tiempo_limite": 0,
+ "objetivos": [
+  {
+   "tipo": "destruir_vehiculos",
+   "cantidad": 3
+  },
+  {
+   "tipo": "capturar",
+   "bandera": 1
+  }
+ ],
+ "semilla": 202,
+ "briefing": "Tormenta de arena. Mapa: Arenas de Kasbah. Combates con los Aliados. Tus objetivos, en orden: 1. Destruye 3 vehículos enemigos. 2. Captura la bandera de Las Ruinas. Dificultad normal. Tu equipo tiene 150 tickets."
+}

@@ -1,0 +1,83 @@
+{
+ "_info": "Doctrinas de guerrilla y de ocupación (se suman a la dificultad; mira data/datos/ia.json).",
+ "doctrina": {
+  "res_francia": {
+   "agresividad": -0.1,
+   "prudencia": 0.2,
+   "umbral_retirada": 0.2,
+   "moral_base": 0.05,
+   "emboscada": 0.9,
+   "golpe_y_retirada_s": 90,
+   "bajas_para_retirada": 0.25,
+   "distancia_disparo_emboscada_m": 40,
+   "infiltracion": 0.7,
+   "ataque_nocturno": 0.8,
+   "disciplina_fuego": 0.8,
+   "eje_ametralladora": 0.6,
+   "defensa_profundidad": 0.2,
+   "llamar_artilleria": 0.0,
+   "distancia_preferida_m": [
+    15,
+    90
+   ]
+  },
+  "res_partisanos": {
+   "agresividad": 0.1,
+   "umbral_retirada": 0.1,
+   "moral_base": 0.1,
+   "flanqueo": 0.2,
+   "granadas": 0.1,
+   "emboscada": 0.85,
+   "golpe_y_retirada_s": 120,
+   "infiltracion": 0.6,
+   "ataque_nocturno": 0.9,
+   "recuperar_caidos": true,
+   "llamar_artilleria": 0.1,
+   "distancia_preferida_m": [
+    20,
+    120
+   ]
+  },
+  "res_armia_krajowa": {
+   "prudencia": 0.15,
+   "moral_base": 0.15,
+   "umbral_retirada": -0.1,
+   "granadas": 0.2,
+   "emboscada": 0.7,
+   "defensa_profundidad": 0.9,
+   "eje_ametralladora": 0.6,
+   "disciplina_fuego": 0.9,
+   "llamar_artilleria": 0.0,
+   "distancia_preferida_m": [
+    5,
+    60
+   ]
+  },
+  "res_noruega": {
+   "agresividad": -0.2,
+   "prudencia": 0.3,
+   "umbral_retirada": 0.25,
+   "infiltracion": 0.9,
+   "emboscada": 0.6,
+   "golpe_y_retirada_s": 60,
+   "disciplina_fuego": 1.0,
+   "ataque_nocturno": 1.0,
+   "llamar_artilleria": 0.0,
+   "distancia_preferida_m": [
+    10,
+    80
+   ]
+  },
+  "res_ocupacion": {
+   "prudencia": 0.1,
+   "eje_ametralladora": 0.9,
+   "defensa_profundidad": 0.6,
+   "contraataque": 0.5,
+   "llamar_artilleria": 0.4,
+   "distancia_preferida_m": [
+    40,
+    200
+   ]
+  }
+ }
+}

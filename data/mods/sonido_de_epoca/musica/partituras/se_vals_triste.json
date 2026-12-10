@@ -1,0 +1,201 @@
+{
+ "circunstancia": "derrota",
+ "nombre": "se_vals_triste",
+ "descripcion": "Vals triste en re menor, como el de un salón de baile vacío: pizzicato, violines y un clarinete que se despide.",
+ "tempo": 80,
+ "tonica": 38,
+ "modo": "EOLIO",
+ "compas": 3,
+ "pasos": [
+  [
+   "prog",
+   [
+    [
+     [
+      0,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      5,
+      "d"
+     ],
+     [
+      1,
+      "dim"
+     ],
+     [
+      4,
+      "M"
+     ],
+     [
+      4,
+      "M"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      3,
+      "m7"
+     ],
+     [
+      5,
+      "d"
+     ],
+     [
+      4,
+      "M"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ]
+    ]
+   ]
+  ],
+  [
+   "capa_bajo",
+   [
+    0,
+    16
+   ],
+   {
+    "inst": "pizz",
+    "lo": 38,
+    "patron": "vals3",
+    "vel": 0.42
+   }
+  ],
+  [
+   "capa_golpes",
+   [
+    0,
+    16
+   ],
+   {
+    "inst": "pizz",
+    "lo": 53,
+    "hi": 65,
+    "n": 2,
+    "vel": 0.25,
+    "patron": [
+     [
+      1,
+      0.4,
+      1.0
+     ],
+     [
+      2,
+      0.4,
+      0.8
+     ]
+    ]
+   }
+  ],
+  [
+   "capa_pad",
+   [
+    0,
+    16
+   ],
+   {
+    "lo": 50,
+    "hi": 65,
+    "n": 3,
+    "vel": [
+     0.32,
+     0.22
+    ],
+    "ataque": 1.0,
+    "rel": 1.5
+   }
+  ],
+  [
+   "capa_melodia",
+   [
+    0,
+    8
+   ],
+   {
+    "inst": "violines",
+    "lo": 62,
+    "hi": 77,
+    "vel": 0.42,
+    "estilo": "lento3",
+    "frase": 4
+   }
+  ],
+  [
+   "capa_melodia",
+   [
+    8,
+    15
+   ],
+   {
+    "inst": "maderas",
+    "lo": 57,
+    "hi": 72,
+    "vel": 0.38,
+    "estilo": "lento3",
+    "frase": 4
+   }
+  ],
+  [
+   "nota",
+   [
+    "maderas",
+    45,
+    3,
+    62,
+    0.35
+   ],
+   {
+    "rel": 1.5
+   }
+  ],
+  [
+   "nota",
+   [
+    "chelos",
+    45,
+    3,
+    50,
+    0.3
+   ],
+   {
+    "rel": 1.5
+   }
+  ]
+ ],
+ "ajustes": {
+  "bucle": false,
+  "sonoridad": -21,
+  "lp_max": 4500,
+  "reverb": 0.4
+ }
+}

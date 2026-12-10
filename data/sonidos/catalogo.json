@@ -1,0 +1,6259 @@
+{
+ "_info": "Catálogo de sonidos del juego. clave: nombre del archivo en data/sonidos/serie (clave.ogg y variantes clave__2.ogg...). Los de «sintetico» los genera el propio juego y no se cambian con los packs. receta y params: lo que usa herramientas/generar_sonidos.py con el Generador de Sonidos Extendidos.",
+ "sonidos": [
+  {
+   "clave": "disparo_fusil",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Disparo de fusil de cerrojo: un estampido seco y potente.",
+   "receta": "disparo_rifle",
+   "params": {
+    "duracion": 1.2,
+    "lufs": -14.0
+   },
+   "variantes": 3
+  },
+  {
+   "clave": "disparo_subfusil",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Disparo de subfusil: seco y rápido; en ráfaga se repite muy deprisa.",
+   "receta": "disparo_subfusil",
+   "params": {
+    "duracion": 0.5,
+    "lufs": -14.0
+   },
+   "variantes": 3
+  },
+  {
+   "clave": "disparo_ametralladora",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Disparo del fusil ametrallador: más grave que el subfusil; en ráfaga se repite a ritmo medio.",
+   "receta": "disparo_fusil",
+   "params": {
+    "duracion": 0.7,
+    "tamano": 0.25,
+    "lufs": -14.0
+   },
+   "variantes": 3
+  },
+  {
+   "clave": "disparo_precision",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Disparo del fusil de precisión: un chasquido fuerte con eco largo.",
+   "receta": "disparo_rifle",
+   "params": {
+    "duracion": 2.4,
+    "tamano": 0.15,
+    "entorno": "valle",
+    "mezcla_entorno": 0.3,
+    "lufs": -14.0
+   },
+   "variantes": 3
+  },
+  {
+   "clave": "disparo_pistola",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Disparo de pistola: seco y agudo.",
+   "receta": "disparo_pistola",
+   "params": {
+    "duracion": 0.7,
+    "lufs": -14.0
+   },
+   "variantes": 3
+  },
+  {
+   "clave": "disparo_lanzacohetes",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Disparo del lanzacohetes: silbido de salida del cohete.",
+   "receta": "lanzacohetes",
+   "params": {
+    "duracion": 1.6,
+    "lufs": -14.0
+   }
+  },
+  {
+   "clave": "canon_tanque",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Cañonazo de tanque: golpe muy grave que retumba.",
+   "receta": "canon_tanque_disparo",
+   "params": {
+    "duracion": 3.0,
+    "lufs": -14.0
+   }
+  },
+  {
+   "clave": "disparo_ametralladora_pesada",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Ametralladora pesada de vehículo o nido: disparo grave; en ráfaga se repite despacio.",
+   "receta": "disparo_rifle",
+   "params": {
+    "duracion": 0.8,
+    "tamano": 0.45,
+    "lufs": -14.0
+   },
+   "variantes": 3
+  },
+  {
+   "clave": "disparo_avion",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Ametralladoras de ala de un avión: disparo agudo que en ráfaga suena como un tableteo rápido.",
+   "receta": "disparo_fusil",
+   "params": {
+    "duracion": 0.4,
+    "tamano": 0.1,
+    "lufs": -14.0
+   },
+   "variantes": 3
+  },
+  {
+   "clave": "canon_naval",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Cañón naval: un estampido enorme con eco sobre el agua.",
+   "receta": "canon_naval",
+   "params": {
+    "duracion": 4.0,
+    "lufs": -14.0
+   }
+  },
+  {
+   "clave": "canon_antiaereo",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Cañón antiaéreo: golpes rítmicos y metálicos.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "explosion",
+       "params": {
+        "tipo": "granada",
+        "sala": "ninguno"
+       },
+       "dur": 1.1,
+       "g": 0.9
+      },
+      {
+       "t": 0,
+       "familia": "golpe",
+       "params": {
+        "material": "acero",
+        "forma": "tubo",
+        "tamano": 1.0,
+        "impactor": "acero",
+        "fuerza": 0.9
+       },
+       "g": 0.35
+      },
+      {
+       "t": 0.12,
+       "familia": "golpe",
+       "params": {
+        "material": "acero",
+        "forma": "placa",
+        "tamano": 0.08,
+        "impactor": "acero",
+        "fuerza": 0.7
+       },
+       "g": 0.3
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 1.2,
+    "lufs": -14.0
+   },
+   "variantes": 3
+  },
+  {
+   "clave": "canon_artilleria",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Pieza de artillería al disparar: un trueno corto.",
+   "receta": {
+    "familia": "explosion_tnt",
+    "params": {
+     "kg_tnt": 3.0,
+     "distancia": 25.0,
+     "escombros": 0.0,
+     "entorno": "campo",
+     "mezcla_entorno": 0.4
+    }
+   },
+   "params": {
+    "duracion": 3.0,
+    "lufs": -14.0
+   }
+  },
+  {
+   "clave": "disparo_lejano",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Disparos lejanos: el eco apagado de un combate a distancia.",
+   "receta": "disparos_lejanos",
+   "params": {
+    "duracion": 2.4,
+    "lufs": -17.0
+   }
+  },
+  {
+   "clave": "recarga_fusil",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Recarga de fusil: cerrojo y peine de balas.",
+   "receta": "cargar_peine_rifle",
+   "params": {
+    "duracion": 1.8,
+    "lufs": -20.0
+   }
+  },
+  {
+   "clave": "recarga_subfusil",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Recarga de subfusil: cargador fuera y dentro.",
+   "receta": "recarga_subfusil",
+   "params": {
+    "duracion": 1.6,
+    "lufs": -20.0
+   }
+  },
+  {
+   "clave": "recarga_ametralladora",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Recarga de ametralladora: cargador o cinta nueva.",
+   "receta": "recarga_ametralladora_cinta",
+   "params": {
+    "duracion": 3.0,
+    "lufs": -20.0
+   }
+  },
+  {
+   "clave": "recarga_pistola",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Recarga de pistola.",
+   "receta": "recargar_pistola",
+   "params": {
+    "duracion": 0.9,
+    "lufs": -20.0
+   }
+  },
+  {
+   "clave": "recarga_lanzacohetes",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Recarga del lanzacohetes: el cohete entra en el tubo.",
+   "receta": "lanzacohetes_cargar",
+   "params": {
+    "duracion": 2.0,
+    "lufs": -20.0
+   }
+  },
+  {
+   "clave": "recarga_canon",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Recarga de un cañón: el proyectil entra y se cierra la recámara.",
+   "receta": "canon_tanque_cargar",
+   "params": {
+    "duracion": 2.4,
+    "lufs": -20.0
+   }
+  },
+  {
+   "clave": "sin_municion",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Clic de arma vacía: no te queda munición en el cargador.",
+   "receta": "pistola_clic_vacio",
+   "params": {
+    "duracion": 0.2,
+    "lufs": -20.0
+   }
+  },
+  {
+   "clave": "cambio_arma",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Cambio de arma: equipo que se guarda y se saca.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "tela",
+       "params": {
+        "tipo": "frufru",
+        "fibra": "lona",
+        "velocidad": 2.0
+       },
+       "dur": 0.45,
+       "g": 0.7
+      },
+      {
+       "t": 0.3,
+       "familia": "golpe",
+       "params": {
+        "material": "acero",
+        "forma": "placa",
+        "tamano": 0.05,
+        "impactor": "madera_dura",
+        "fuerza": 0.5
+       },
+       "g": 0.6
+      },
+      {
+       "t": 0.5,
+       "familia": "golpe",
+       "params": {
+        "material": "madera_dura",
+        "forma": "barra",
+        "tamano": 0.4,
+        "impactor": "acero",
+        "fuerza": 0.4
+       },
+       "g": 0.5
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 0.8,
+    "lufs": -20.0
+   }
+  },
+  {
+   "clave": "granada_lanzar",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Lanzamiento de granada: la anilla y el brazo.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "id": "granada_quitar_anilla",
+       "dur": 0.75
+      },
+      {
+       "t": 0.6,
+       "familia": "whoosh",
+       "params": {
+        "objeto": "puno",
+        "velocidad": 18
+       },
+       "dur": 0.4,
+       "g": 0.7
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 1.1,
+    "lufs": -20.0
+   }
+  },
+  {
+   "clave": "granada_cae",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Una granada cae y rebota en el suelo cerca.",
+   "receta": "granada_rebota_suelo",
+   "params": {
+    "duracion": 1.3,
+    "lufs": -20.0
+   }
+  },
+  {
+   "clave": "mina_colocar",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Colocas una mina en el suelo.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "raspado",
+       "params": {
+        "material": "acero",
+        "superficie": "tierra",
+        "velocidad": 0.6,
+        "presion": 0.6
+       },
+       "dur": 0.5,
+       "g": 0.6
+      },
+      {
+       "t": 0.55,
+       "familia": "caida",
+       "params": {
+        "material": "acero",
+        "forma": "disco",
+        "tamano": 0.3,
+        "masa": 9.0,
+        "superficie": "tierra",
+        "altura": 0.1
+       },
+       "dur": 0.4,
+       "g": 1.0
+      },
+      {
+       "t": 0.95,
+       "familia": "golpe",
+       "params": {
+        "material": "acero",
+        "forma": "placa",
+        "tamano": 0.04,
+        "impactor": "acero",
+        "fuerza": 0.5
+       },
+       "g": 0.5
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 1.4,
+    "lufs": -20.0
+   }
+  },
+  {
+   "clave": "bomba_suelta",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Bomba soltada: silbido que cae.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "golpe",
+       "params": {
+        "material": "acero",
+        "forma": "hueco",
+        "tamano": 0.6,
+        "impactor": "acero",
+        "fuerza": 0.6
+       },
+       "g": 0.5
+      },
+      {
+       "t": 0.2,
+       "familia": "fm",
+       "params": {
+        "f_ini": 1600,
+        "f_fin": 700,
+        "razon": 1.0,
+        "indice": 0.15,
+        "caida": 1.0
+       },
+       "dur": 2.8,
+       "g": 0.6
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 3.0,
+    "lufs": -17.0
+   }
+  },
+  {
+   "clave": "obus_silbido",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Silbido de un proyectil que llega por el aire.",
+   "receta": "artilleria_pasa_por_encima",
+   "params": {
+    "duracion": 3.0,
+    "lufs": -17.0
+   }
+  },
+  {
+   "clave": "explosion_granada",
+   "categoria": "efectos",
+   "grupo": "Explosiones",
+   "bucle": false,
+   "descripcion": "Explosión de granada.",
+   "receta": "explosion_granada_campo",
+   "params": {
+    "duracion": 3.0,
+    "lufs": -14.0
+   },
+   "variantes": 3
+  },
+  {
+   "clave": "explosion_cohete",
+   "categoria": "efectos",
+   "grupo": "Explosiones",
+   "bucle": false,
+   "descripcion": "Explosión de cohete antitanque.",
+   "receta": "explosion_cohete_campo",
+   "params": {
+    "duracion": 3.5,
+    "lufs": -14.0
+   },
+   "variantes": 2
+  },
+  {
+   "clave": "explosion_obus",
+   "categoria": "efectos",
+   "grupo": "Explosiones",
+   "bucle": false,
+   "descripcion": "Explosión de obús de cañón.",
+   "receta": {
+    "familia": "explosion_tnt",
+    "params": {
+     "kg_tnt": 5.0,
+     "distancia": 30.0,
+     "suelo": "tierra",
+     "escombros": 0.6,
+     "entorno": "campo",
+     "mezcla_entorno": 0.4
+    }
+   },
+   "params": {
+    "duracion": 4.0,
+    "lufs": -14.0
+   },
+   "variantes": 2
+  },
+  {
+   "clave": "explosion_bomba",
+   "categoria": "efectos",
+   "grupo": "Explosiones",
+   "bucle": false,
+   "descripcion": "Explosión de bomba de avión: muy fuerte y grave.",
+   "receta": {
+    "familia": "explosion_tnt",
+    "params": {
+     "kg_tnt": 100.0,
+     "distancia": 60.0,
+     "suelo": "tierra",
+     "escombros": 0.7,
+     "entorno": "campo",
+     "mezcla_entorno": 0.5
+    }
+   },
+   "params": {
+    "duracion": 5.0,
+    "lufs": -14.0
+   }
+  },
+  {
+   "clave": "explosion_mina",
+   "categoria": "efectos",
+   "grupo": "Explosiones",
+   "bucle": false,
+   "descripcion": "Explosión de mina bajo un vehículo.",
+   "receta": "explosion_mina_campo",
+   "params": {
+    "duracion": 4.0,
+    "lufs": -14.0
+   }
+  },
+  {
+   "clave": "explosion_antiaerea",
+   "categoria": "efectos",
+   "grupo": "Explosiones",
+   "bucle": false,
+   "descripcion": "Explosión antiaérea en el aire: seca y alta.",
+   "receta": {
+    "familia": "explosion_tnt",
+    "params": {
+     "kg_tnt": 1.0,
+     "distancia": 150.0,
+     "altura_carga": 150.0,
+     "escombros": 0.0,
+     "entorno": "campo",
+     "mezcla_entorno": 0.3
+    }
+   },
+   "params": {
+    "duracion": 3.0,
+    "lufs": -14.0
+   },
+   "variantes": 2
+  },
+  {
+   "clave": "explosion_artilleria",
+   "categoria": "efectos",
+   "grupo": "Explosiones",
+   "bucle": false,
+   "descripcion": "Impacto de artillería.",
+   "receta": {
+    "familia": "explosion_tnt",
+    "params": {
+     "kg_tnt": 8.0,
+     "distancia": 25.0,
+     "suelo": "tierra",
+     "escombros": 0.7,
+     "entorno": "campo",
+     "mezcla_entorno": 0.4
+    }
+   },
+   "params": {
+    "duracion": 4.0,
+    "lufs": -14.0
+   },
+   "variantes": 2
+  },
+  {
+   "clave": "explosion_agua",
+   "categoria": "efectos",
+   "grupo": "Explosiones",
+   "bucle": false,
+   "descripcion": "Explosión en el agua: columna de agua que cae.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "explosion_tnt",
+       "params": {
+        "kg_tnt": 5.0,
+        "distancia": 30.0,
+        "suelo": "agua",
+        "escombros": 0.0
+       },
+       "dur": 4.0
+      },
+      {
+       "t": 0.9,
+       "familia": "liquido",
+       "params": {
+        "tipo": "salpicadura",
+        "caudal": 5.0
+       },
+       "dur": 2.5,
+       "g": 0.6
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 4.0,
+    "lufs": -14.0
+   }
+  },
+  {
+   "clave": "explosion_vehiculo",
+   "categoria": "efectos",
+   "grupo": "Explosiones",
+   "bucle": false,
+   "descripcion": "Un vehículo destruido explota y arde.",
+   "receta": "explosion_vehiculo_campo",
+   "params": {
+    "duracion": 5.0,
+    "lufs": -14.0
+   }
+  },
+  {
+   "clave": "explosion_objetivo",
+   "categoria": "efectos",
+   "grupo": "Explosiones",
+   "bucle": false,
+   "descripcion": "Explosión de un objetivo de misión: un depósito que vuela por los aires.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "explosion_tnt",
+       "params": {
+        "kg_tnt": 30.0,
+        "distancia": 50.0,
+        "suelo": "tierra",
+        "escombros": 0.9
+       },
+       "dur": 5.0
+      },
+      {
+       "t": 0.7,
+       "familia": "explosion",
+       "params": {
+        "tipo": "vehiculo",
+        "sala": "campo"
+       },
+       "dur": 4.0,
+       "g": 0.6
+      },
+      {
+       "t": 1.0,
+       "familia": "fractura",
+       "params": {
+        "material": "madera",
+        "tamano": 1.0,
+        "trozos": 60,
+        "superficie": "tierra"
+       },
+       "dur": 3.0,
+       "g": 0.5
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 5.5,
+    "lufs": -14.0
+   }
+  },
+  {
+   "clave": "bala_pasa",
+   "categoria": "efectos",
+   "grupo": "Impactos",
+   "bucle": false,
+   "descripcion": "Una bala pasa silbando muy cerca de ti: te están disparando.",
+   "receta": "bala_pasa_762",
+   "params": {
+    "duracion": 0.6,
+    "lufs": -17.0
+   },
+   "variantes": 3
+  },
+  {
+   "clave": "impacto_tierra",
+   "categoria": "efectos",
+   "grupo": "Impactos",
+   "bucle": false,
+   "descripcion": "Bala que da en tierra.",
+   "receta": "balazo_fisico_tierra",
+   "params": {
+    "duracion": 0.7,
+    "lufs": -17.0
+   },
+   "variantes": 3
+  },
+  {
+   "clave": "impacto_piedra",
+   "categoria": "efectos",
+   "grupo": "Impactos",
+   "bucle": false,
+   "descripcion": "Bala que da en piedra o en una pared.",
+   "receta": "balazo_fisico_piedra",
+   "params": {
+    "duracion": 0.7,
+    "lufs": -17.0
+   },
+   "variantes": 3
+  },
+  {
+   "clave": "impacto_madera",
+   "categoria": "efectos",
+   "grupo": "Impactos",
+   "bucle": false,
+   "descripcion": "Bala que da en madera.",
+   "receta": "balazo_fisico_madera",
+   "params": {
+    "duracion": 0.7,
+    "lufs": -17.0
+   },
+   "variantes": 3
+  },
+  {
+   "clave": "impacto_metal",
+   "categoria": "efectos",
+   "grupo": "Impactos",
+   "bucle": false,
+   "descripcion": "Bala que rebota en un blindaje.",
+   "receta": {
+    "familia": "impacto_bala",
+    "params": {
+     "material": "metal",
+     "calibre_mm": 7.92,
+     "velocidad": 700.0,
+     "rebote": 0.8
+    }
+   },
+   "params": {
+    "duracion": 1.0,
+    "lufs": -17.0
+   },
+   "variantes": 3
+  },
+  {
+   "clave": "impacto_chapa",
+   "categoria": "efectos",
+   "grupo": "Impactos",
+   "bucle": false,
+   "descripcion": "Bala que atraviesa chapa ligera.",
+   "receta": "balazo_fisico_chapa",
+   "params": {
+    "duracion": 0.7,
+    "lufs": -17.0
+   },
+   "variantes": 3
+  },
+  {
+   "clave": "impacto_agua",
+   "categoria": "efectos",
+   "grupo": "Impactos",
+   "bucle": false,
+   "descripcion": "Bala que cae al agua.",
+   "receta": "balazo_fisico_agua",
+   "params": {
+    "duracion": 0.8,
+    "lufs": -17.0
+   },
+   "variantes": 3
+  },
+  {
+   "clave": "impacto_arena",
+   "categoria": "efectos",
+   "grupo": "Impactos",
+   "bucle": false,
+   "descripcion": "Bala que da en la arena.",
+   "receta": "balazo_fisico_arena",
+   "params": {
+    "duracion": 0.7,
+    "lufs": -17.0
+   },
+   "variantes": 3
+  },
+  {
+   "clave": "impacto_hormigon",
+   "categoria": "efectos",
+   "grupo": "Impactos",
+   "bucle": false,
+   "descripcion": "Bala que da en hormigón.",
+   "receta": "balazo_fisico_hormigon",
+   "params": {
+    "duracion": 0.7,
+    "lufs": -17.0
+   },
+   "variantes": 3
+  },
+  {
+   "clave": "impacto_carne",
+   "categoria": "efectos",
+   "grupo": "Impactos",
+   "bucle": false,
+   "descripcion": "Impacto de bala en una persona.",
+   "receta": "balazo_fisico_carne",
+   "params": {
+    "duracion": 0.6,
+    "lufs": -17.0
+   },
+   "variantes": 3
+  },
+  {
+   "clave": "acierto",
+   "categoria": "interfaz",
+   "grupo": "Impactos",
+   "bucle": false,
+   "descripcion": "Has acertado a un enemigo.",
+   "receta": {
+    "familia": "golpe",
+    "params": {
+     "material": "acero",
+     "forma": "placa",
+     "tamano": 0.06,
+     "f1": 2500,
+     "impactor": "acero",
+     "fuerza": 0.6
+    }
+   },
+   "params": {
+    "duracion": 0.25,
+    "lufs": -20.0
+   }
+  },
+  {
+   "clave": "baja",
+   "categoria": "interfaz",
+   "grupo": "Impactos",
+   "bucle": false,
+   "descripcion": "Has abatido a un enemigo.",
+   "receta": {
+    "familia": "melodia",
+    "params": {
+     "instrumento": "glock",
+     "notas": "76,83",
+     "tempo": 0.09
+    }
+   },
+   "params": {
+    "duracion": 0.55,
+    "lufs": -20.0
+   }
+  },
+  {
+   "clave": "paso_hierba",
+   "categoria": "efectos",
+   "grupo": "Cuerpo y movimiento",
+   "bucle": false,
+   "descripcion": "Pasos sobre hierba.",
+   "receta": {
+    "familia": "pisada",
+    "params": {
+     "superficie": "hierba",
+     "calzado": "bota",
+     "ritmo": 2.0,
+     "peso": 85
+    }
+   },
+   "params": {
+    "duracion": 0.45,
+    "lufs": -20.0
+   },
+   "variantes": 3
+  },
+  {
+   "clave": "paso_tierra",
+   "categoria": "efectos",
+   "grupo": "Cuerpo y movimiento",
+   "bucle": false,
+   "descripcion": "Pasos sobre tierra o camino.",
+   "receta": {
+    "familia": "pisada",
+    "params": {
+     "superficie": "tierra",
+     "calzado": "bota",
+     "ritmo": 2.0,
+     "peso": 85
+    }
+   },
+   "params": {
+    "duracion": 0.45,
+    "lufs": -20.0
+   },
+   "variantes": 3
+  },
+  {
+   "clave": "paso_arena",
+   "categoria": "efectos",
+   "grupo": "Cuerpo y movimiento",
+   "bucle": false,
+   "descripcion": "Pasos sobre arena.",
+   "receta": {
+    "familia": "pisada",
+    "params": {
+     "superficie": "arena",
+     "calzado": "bota",
+     "ritmo": 2.0,
+     "peso": 85
+    }
+   },
+   "params": {
+    "duracion": 0.45,
+    "lufs": -20.0
+   },
+   "variantes": 3
+  },
+  {
+   "clave": "paso_roca",
+   "categoria": "efectos",
+   "grupo": "Cuerpo y movimiento",
+   "bucle": false,
+   "descripcion": "Pasos sobre roca.",
+   "receta": {
+    "familia": "pisada",
+    "params": {
+     "superficie": "acera",
+     "calzado": "bota",
+     "ritmo": 2.0,
+     "peso": 95
+    }
+   },
+   "params": {
+    "duracion": 0.45,
+    "lufs": -20.0
+   },
+   "variantes": 3
+  },
+  {
+   "clave": "paso_piedra",
+   "categoria": "efectos",
+   "grupo": "Cuerpo y movimiento",
+   "bucle": false,
+   "descripcion": "Pasos sobre calle empedrada.",
+   "receta": {
+    "familia": "pisada",
+    "params": {
+     "superficie": "plaza",
+     "calzado": "bota",
+     "ritmo": 2.0,
+     "peso": 85
+    }
+   },
+   "params": {
+    "duracion": 0.45,
+    "lufs": -20.0
+   },
+   "variantes": 3
+  },
+  {
+   "clave": "paso_madera",
+   "categoria": "efectos",
+   "grupo": "Cuerpo y movimiento",
+   "bucle": false,
+   "descripcion": "Pasos sobre madera: suelos de casas, muelles y puentes.",
+   "receta": {
+    "familia": "pisada",
+    "params": {
+     "superficie": "madera",
+     "calzado": "bota",
+     "ritmo": 2.0,
+     "peso": 85
+    }
+   },
+   "params": {
+    "duracion": 0.45,
+    "lufs": -20.0
+   },
+   "variantes": 3
+  },
+  {
+   "clave": "paso_metal",
+   "categoria": "efectos",
+   "grupo": "Cuerpo y movimiento",
+   "bucle": false,
+   "descripcion": "Pasos sobre metal: la cubierta de un barco.",
+   "receta": {
+    "familia": "pisada",
+    "params": {
+     "superficie": "metal",
+     "calzado": "bota",
+     "ritmo": 2.0,
+     "peso": 85
+    }
+   },
+   "params": {
+    "duracion": 0.45,
+    "lufs": -20.0
+   },
+   "variantes": 3
+  },
+  {
+   "clave": "paso_hormigon",
+   "categoria": "efectos",
+   "grupo": "Cuerpo y movimiento",
+   "bucle": false,
+   "descripcion": "Pasos sobre hormigón: bases y pistas.",
+   "receta": {
+    "familia": "pisada",
+    "params": {
+     "superficie": "acera",
+     "calzado": "bota",
+     "ritmo": 2.0,
+     "peso": 85
+    }
+   },
+   "params": {
+    "duracion": 0.45,
+    "lufs": -20.0
+   },
+   "variantes": 3
+  },
+  {
+   "clave": "paso_agua",
+   "categoria": "efectos",
+   "grupo": "Cuerpo y movimiento",
+   "bucle": false,
+   "descripcion": "Pasos vadeando agua poco profunda.",
+   "receta": {
+    "familia": "liquido",
+    "params": {
+     "tipo": "salpicadura",
+     "caudal": 1.5
+    }
+   },
+   "params": {
+    "duracion": 0.5,
+    "lufs": -20.0
+   },
+   "variantes": 3
+  },
+  {
+   "clave": "nadar",
+   "categoria": "efectos",
+   "grupo": "Cuerpo y movimiento",
+   "bucle": false,
+   "descripcion": "Brazadas: estás nadando.",
+   "receta": "brazada",
+   "params": {
+    "duracion": 0.8,
+    "lufs": -20.0
+   },
+   "variantes": 2
+  },
+  {
+   "clave": "arrastrarse",
+   "categoria": "efectos",
+   "grupo": "Cuerpo y movimiento",
+   "bucle": false,
+   "descripcion": "Te arrastras cuerpo a tierra.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "tela",
+       "params": {
+        "tipo": "frufru",
+        "fibra": "lona",
+        "velocidad": 0.8
+       },
+       "dur": 0.9,
+       "g": 0.7
+      },
+      {
+       "t": 0.05,
+       "familia": "raspado",
+       "params": {
+        "material": "tela",
+        "superficie": "tierra",
+        "velocidad": 0.4,
+        "presion": 0.6
+       },
+       "dur": 0.8,
+       "g": 0.6
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 1.0,
+    "lufs": -20.0
+   },
+   "variantes": 2
+  },
+  {
+   "clave": "agacharse",
+   "categoria": "efectos",
+   "grupo": "Cuerpo y movimiento",
+   "bucle": false,
+   "descripcion": "Ropa y equipo al cambiar de postura.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "tela",
+       "params": {
+        "tipo": "frufru",
+        "fibra": "lona",
+        "velocidad": 1.5
+       },
+       "dur": 0.45,
+       "g": 0.8
+      },
+      {
+       "t": 0.25,
+       "familia": "golpe",
+       "params": {
+        "material": "acero",
+        "forma": "placa",
+        "tamano": 0.05,
+        "impactor": "acero",
+        "fuerza": 0.3
+       },
+       "g": 0.35
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 0.6,
+    "lufs": -20.0
+   }
+  },
+  {
+   "clave": "salto",
+   "categoria": "efectos",
+   "grupo": "Cuerpo y movimiento",
+   "bucle": false,
+   "descripcion": "Impulso de un salto.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "tela",
+       "params": {
+        "tipo": "frufru",
+        "fibra": "lona",
+        "velocidad": 2.5
+       },
+       "dur": 0.35,
+       "g": 0.6
+      },
+      {
+       "t": 0,
+       "familia": "voz",
+       "params": {
+        "tipo": "esfuerzo",
+        "voz": "hombre",
+        "intensidad_voz": 0.3
+       },
+       "dur": 0.4,
+       "g": 0.5
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 0.5,
+    "lufs": -20.0
+   }
+  },
+  {
+   "clave": "aterrizaje",
+   "categoria": "efectos",
+   "grupo": "Cuerpo y movimiento",
+   "bucle": false,
+   "descripcion": "Caes al suelo tras un salto o una caída.",
+   "receta": "aterrizaje_salto_tierra",
+   "params": {
+    "duracion": 0.8,
+    "lufs": -20.0
+   }
+  },
+  {
+   "clave": "escalera",
+   "categoria": "efectos",
+   "grupo": "Cuerpo y movimiento",
+   "bucle": false,
+   "descripcion": "Pasos en una escalera.",
+   "receta": {
+    "familia": "pisada",
+    "params": {
+     "superficie": "muelle",
+     "calzado": "bota",
+     "ritmo": 2.0,
+     "peso": 85
+    }
+   },
+   "params": {
+    "duracion": 0.45,
+    "lufs": -20.0
+   },
+   "variantes": 3
+  },
+  {
+   "clave": "caida_agua",
+   "categoria": "efectos",
+   "grupo": "Cuerpo y movimiento",
+   "bucle": false,
+   "descripcion": "Chapuzón: alguien cae al agua.",
+   "receta": "chapuzon",
+   "params": {
+    "duracion": 1.2,
+    "lufs": -20.0
+   }
+  },
+  {
+   "clave": "dolor",
+   "categoria": "efectos",
+   "grupo": "Cuerpo y movimiento",
+   "bucle": false,
+   "descripcion": "Quejido: te han herido.",
+   "receta": "quejido",
+   "params": {
+    "duracion": 0.5,
+    "lufs": -20.0
+   },
+   "variantes": 3
+  },
+  {
+   "clave": "muerte",
+   "categoria": "efectos",
+   "grupo": "Cuerpo y movimiento",
+   "bucle": false,
+   "descripcion": "Grito de un soldado que cae.",
+   "receta": "grito_hombre",
+   "params": {
+    "duracion": 0.9,
+    "lufs": -20.0,
+    "tono": -2.0
+   },
+   "variantes": 2
+  },
+  {
+   "clave": "latido",
+   "categoria": "efectos",
+   "grupo": "Cuerpo y movimiento",
+   "bucle": true,
+   "descripcion": "Latido del corazón: tienes poca vida.",
+   "receta": {
+    "familia": "latido",
+    "params": {
+     "ppm": 100,
+     "estetoscopio": false
+    }
+   },
+   "params": {
+    "duracion": 3.0,
+    "lufs": -20.0
+   }
+  },
+  {
+   "clave": "respiracion",
+   "categoria": "efectos",
+   "grupo": "Cuerpo y movimiento",
+   "bucle": true,
+   "descripcion": "Respiración agitada al correr o con poca vida.",
+   "receta": {
+    "familia": "voz",
+    "params": {
+     "tipo": "jadeo",
+     "voz": "hombre",
+     "intensidad_voz": 0.6
+    }
+   },
+   "params": {
+    "duracion": 4.0,
+    "lufs": -20.0
+   }
+  },
+  {
+   "clave": "paracaidas_abrir",
+   "categoria": "efectos",
+   "grupo": "Cuerpo y movimiento",
+   "bucle": false,
+   "descripcion": "Se abre el paracaídas de golpe.",
+   "receta": "paracaidas_abre",
+   "params": {
+    "duracion": 1.5,
+    "lufs": -20.0
+   }
+  },
+  {
+   "clave": "viento_caida",
+   "categoria": "efectos",
+   "grupo": "Cuerpo y movimiento",
+   "bucle": true,
+   "descripcion": "Viento fuerte de la caída libre.",
+   "receta": "viento_caida",
+   "params": {
+    "duracion": 5.0,
+    "lufs": -18.0
+   }
+  },
+  {
+   "clave": "paracaidas_tela",
+   "categoria": "efectos",
+   "grupo": "Cuerpo y movimiento",
+   "bucle": true,
+   "descripcion": "Tela del paracaídas ondeando mientras bajas.",
+   "receta": {
+    "familia": "tela",
+    "params": {
+     "tipo": "ondeo",
+     "fibra": "nylon",
+     "viento": 12.0
+    }
+   },
+   "params": {
+    "duracion": 5.0,
+    "lufs": -20.0
+   }
+  },
+  {
+   "clave": "motor_jeep",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Motor del jeep: cambia con la velocidad.",
+   "receta": {
+    "familia": "motor_cilindros",
+    "params": {
+     "configuracion": "i4",
+     "rpm": 2200,
+     "rpm_fin": 2200,
+     "perfil": "constante",
+     "carga": 0.5,
+     "silenciador": 0.4,
+     "mecanica": 0.3
+    }
+   },
+   "params": {
+    "duracion": 4.0,
+    "lufs": -18.0
+   }
+  },
+  {
+   "clave": "motor_blindado",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Motor del transporte blindado.",
+   "receta": {
+    "familia": "motor_cilindros",
+    "params": {
+     "configuracion": "i6",
+     "rpm": 1800,
+     "rpm_fin": 1800,
+     "perfil": "constante",
+     "carga": 0.6,
+     "silenciador": 0.6,
+     "mecanica": 0.4,
+     "escape_m": 3.0
+    }
+   },
+   "params": {
+    "duracion": 4.0,
+    "lufs": -18.0
+   }
+  },
+  {
+   "clave": "motor_tanque",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Motor del tanque, grave y pesado.",
+   "receta": {
+    "familia": "motor_cilindros",
+    "params": {
+     "configuracion": "v8_cruzado",
+     "rpm": 1500,
+     "rpm_fin": 1500,
+     "perfil": "constante",
+     "carga": 0.7,
+     "silenciador": 0.6,
+     "mecanica": 0.45,
+     "escape_m": 3.5
+    }
+   },
+   "params": {
+    "duracion": 4.0,
+    "lufs": -18.0,
+    "tamano": 0.3
+   }
+  },
+  {
+   "clave": "orugas",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Chirrido de las cadenas de un blindado al avanzar.",
+   "receta": {
+    "familia": "ambiente",
+    "params": {
+     "capas": [
+      {
+       "familia": "dientes",
+       "params": {
+        "tasa": 20.0,
+        "gesto": "constante",
+        "f_clic": 800,
+        "material": "acero",
+        "jitter": 0.15
+       },
+       "g": 0.8
+      },
+      {
+       "familia": "cadena",
+       "params": {
+        "eslabones": 40,
+        "f_eslabon": 1600,
+        "material": "hierro",
+        "sacudidas": 4
+       },
+       "g": 0.35
+      },
+      {
+       "familia": "raspado",
+       "params": {
+        "material": "acero",
+        "superficie": "grava",
+        "velocidad": 0.8,
+        "presion": 0.5
+       },
+       "g": 0.2
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 4.0,
+    "lufs": -18.0
+   }
+  },
+  {
+   "clave": "motor_caza",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Motor de hélice del caza.",
+   "receta": {
+    "familia": "ambiente",
+    "params": {
+     "capas": [
+      {
+       "familia": "motor_cilindros",
+       "params": {
+        "configuracion": "v12",
+        "rpm": 2600,
+        "rpm_fin": 2600,
+        "perfil": "constante",
+        "carga": 0.7,
+        "silenciador": 0.15,
+        "escape_m": 0.6
+       },
+       "g": 0.9
+      },
+      {
+       "familia": "rotor",
+       "params": {
+        "tipo": "avioneta"
+       },
+       "g": 0.6
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 4.0,
+    "lufs": -18.0
+   }
+  },
+  {
+   "clave": "motor_bombardero",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Motores del bombardero, más graves.",
+   "receta": {
+    "familia": "ambiente",
+    "params": {
+     "capas": [
+      {
+       "familia": "motor",
+       "params": {
+        "tipo": "avioneta",
+        "rpm": 2100
+       },
+       "g": 0.8
+      },
+      {
+       "familia": "motor",
+       "params": {
+        "tipo": "avioneta",
+        "rpm": 2135
+       },
+       "g": 0.7
+      },
+      {
+       "familia": "motor",
+       "params": {
+        "tipo": "avioneta",
+        "rpm": 2070
+       },
+       "g": 0.7
+      },
+      {
+       "familia": "motor",
+       "params": {
+        "tipo": "avioneta",
+        "rpm": 2160
+       },
+       "g": 0.6
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 6.0,
+    "lufs": -18.0,
+    "tamano": 0.3
+   }
+  },
+  {
+   "clave": "motor_lancha",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Motor de la lancha de desembarco.",
+   "receta": {
+    "familia": "motor",
+    "params": {
+     "tipo": "lancha",
+     "rpm": 1500,
+     "rpm_fin": 1500,
+     "carga": 0.6
+    }
+   },
+   "params": {
+    "duracion": 4.0,
+    "lufs": -18.0
+   }
+  },
+  {
+   "clave": "motor_buque",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Máquinas del destructor.",
+   "receta": {
+    "familia": "ambiente",
+    "params": {
+     "capas": [
+      {
+       "familia": "motor",
+       "params": {
+        "tipo": "barco",
+        "rpm": 500
+       },
+       "g": 0.9
+      },
+      {
+       "familia": "ventilador",
+       "params": {
+        "tipo": "centrifugo",
+        "aspas": 12,
+        "rpm": 1800
+       },
+       "g": 0.3
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 6.0,
+    "lufs": -18.0
+   }
+  },
+  {
+   "clave": "motor_portaaviones",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Zumbido de las máquinas del portaaviones.",
+   "receta": {
+    "familia": "ambiente",
+    "params": {
+     "capas": [
+      {
+       "familia": "motor",
+       "params": {
+        "tipo": "barco",
+        "rpm": 300
+       },
+       "g": 0.8
+      },
+      {
+       "familia": "ventilador",
+       "params": {
+        "tipo": "centrifugo",
+        "aspas": 16,
+        "rpm": 1200
+       },
+       "g": 0.4
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 8.0,
+    "lufs": -18.0,
+    "tamano": 0.4
+   }
+  },
+  {
+   "clave": "torreta",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Servo de la torreta al girar.",
+   "receta": {
+    "familia": "ambiente",
+    "params": {
+     "capas": [
+      {
+       "familia": "motor_electrico",
+       "params": {
+        "rpm": 2400,
+        "polos": 2,
+        "dientes": 17
+       },
+       "g": 0.8
+      },
+      {
+       "familia": "dientes",
+       "params": {
+        "tasa": 40,
+        "gesto": "constante",
+        "f_clic": 700,
+        "material": "acero",
+        "jitter": 0.05
+       },
+       "g": 0.4
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 6.0,
+    "lufs": -18.0
+   }
+  },
+  {
+   "clave": "olas_casco",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Agua contra el casco del barco.",
+   "receta": "casco_olas",
+   "params": {
+    "duracion": 6.0,
+    "lufs": -18.0
+   }
+  },
+  {
+   "clave": "vehiculo_entrar",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": false,
+   "descripcion": "Subes a un vehículo.",
+   "receta": "escotilla_cerrar",
+   "params": {
+    "duracion": 1.0,
+    "lufs": -20.0
+   }
+  },
+  {
+   "clave": "vehiculo_salir",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": false,
+   "descripcion": "Bajas de un vehículo.",
+   "receta": "escotilla_abrir",
+   "params": {
+    "duracion": 1.5,
+    "lufs": -20.0
+   }
+  },
+  {
+   "clave": "vehiculo_choque",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": false,
+   "descripcion": "Choque fuerte de un vehículo.",
+   "receta": "choque",
+   "params": {
+    "duracion": 1.4,
+    "lufs": -17.0
+   }
+  },
+  {
+   "clave": "vehiculo_roce",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": false,
+   "descripcion": "Roce o golpe leve de un vehículo.",
+   "receta": "choque_leve",
+   "params": {
+    "duracion": 0.7,
+    "lufs": -17.0
+   }
+  },
+  {
+   "clave": "vehiculo_llamas",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Fuego en un vehículo muy dañado: sal de él.",
+   "receta": {
+    "familia": "fuego",
+    "params": {
+     "tipo": "incendio",
+     "tamano": 1.5,
+     "crepitar": 1.5
+    }
+   },
+   "params": {
+    "duracion": 5.0,
+    "lufs": -18.0
+   }
+  },
+  {
+   "clave": "alarma_daño",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": false,
+   "descripcion": "Alarma de daño grave en tu vehículo.",
+   "receta": {
+    "familia": "tono",
+    "params": {
+     "f": 440.0,
+     "patron": "0.12,0.08",
+     "forma": "cuadrada"
+    }
+   },
+   "params": {
+    "duracion": 1.0,
+    "lufs": -18.0
+   }
+  },
+  {
+   "clave": "perdida_alarma",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": false,
+   "descripcion": "Bocina de pérdida: el avión va demasiado lento y cae.",
+   "receta": {
+    "familia": "bocina",
+    "params": {
+     "tipo": "klaxon",
+     "pulsos": 1,
+     "duracion_toque": 0.8
+    }
+   },
+   "params": {
+    "duracion": 1.0,
+    "lufs": -18.0
+   }
+  },
+  {
+   "clave": "aviso_suelo",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": false,
+   "descripcion": "Aviso de suelo cercano: sube o vas a estrellarte.",
+   "receta": {
+    "familia": "tono",
+    "params": {
+     "f": 1200.0,
+     "patron": "0.08,0.06",
+     "forma": "piezo"
+    }
+   },
+   "params": {
+    "duracion": 0.8,
+    "lufs": -18.0
+   }
+  },
+  {
+   "clave": "tren_aterrizaje",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": false,
+   "descripcion": "Las ruedas del avión tocan la pista.",
+   "receta": "aterrizaje",
+   "params": {
+    "duracion": 1.5,
+    "lufs": -17.0
+   }
+  },
+  {
+   "clave": "varado",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": false,
+   "descripcion": "La quilla de la lancha raspa la arena: has varado en la playa.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "raspado",
+       "params": {
+        "material": "madera",
+        "f1": 200,
+        "superficie": "arena",
+        "velocidad": 0.8,
+        "presion": 0.9
+       },
+       "dur": 1.6,
+       "g": 1.0
+      },
+      {
+       "t": 0,
+       "familia": "golpe",
+       "params": {
+        "material": "madera",
+        "forma": "hueco",
+        "tamano": 1.5,
+        "impactor": "madera",
+        "fuerza": 0.6
+       },
+       "g": 0.6
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 2.0,
+    "lufs": -17.0
+   }
+  },
+  {
+   "clave": "aplastar",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": false,
+   "descripcion": "Un blindado aplasta un obstáculo.",
+   "receta": "escombros_madera",
+   "params": {
+    "duracion": 1.8,
+    "lufs": -17.0
+   }
+  },
+  {
+   "clave": "viento_altura",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Viento en la cabina, más fuerte cuanto más rápido vuelas.",
+   "receta": {
+    "familia": "viento",
+    "params": {
+     "velocidad": 25.0,
+     "rafagas": 0.2,
+     "silbido": 0.4
+    }
+   },
+   "params": {
+    "duracion": 5.0,
+    "lufs": -18.0
+   }
+  },
+  {
+   "clave": "amb_campo",
+   "categoria": "ambiente",
+   "grupo": "Ambientes",
+   "bucle": true,
+   "descripcion": "Campo abierto: pájaros, viento y grillos.",
+   "receta": {
+    "familia": "ambiente",
+    "params": {
+     "capas": [
+      {
+       "familia": "viento",
+       "params": {
+        "velocidad": 3,
+        "rafagas": 0.4
+       },
+       "g": 0.4
+      },
+      {
+       "familia": "insecto",
+       "params": {
+        "tipo": "grillo"
+       },
+       "g": 0.3
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2,
+     "sucesos": [
+      {
+       "familia": "pajaro",
+       "params": {
+        "tipo": "reclamo",
+        "f_centro": 4000,
+        "silabas": 5,
+        "ritmo": 5
+       },
+       "tasa": 0.12,
+       "dur": 1.2,
+       "g": 0.3
+      },
+      {
+       "familia": "pajaro",
+       "params": {
+        "tipo": "silbo",
+        "f_centro": 2400,
+        "silabas": 6,
+        "ritmo": 6
+       },
+       "tasa": 0.08,
+       "dur": 1.5,
+       "g": 0.3
+      }
+     ]
+    }
+   },
+   "params": {
+    "duracion": 30.0,
+    "lufs": -22.0,
+    "estereo": true
+   }
+  },
+  {
+   "clave": "amb_desierto",
+   "categoria": "ambiente",
+   "grupo": "Ambientes",
+   "bucle": true,
+   "descripcion": "Desierto: viento seco y arena.",
+   "receta": "desierto_dia",
+   "params": {
+    "duracion": 30.0,
+    "lufs": -22.0
+   }
+  },
+  {
+   "clave": "amb_costa",
+   "categoria": "ambiente",
+   "grupo": "Ambientes",
+   "bucle": true,
+   "descripcion": "Costa: olas en la orilla y gaviotas.",
+   "receta": "costa_acantilado",
+   "params": {
+    "duracion": 30.0,
+    "lufs": -22.0
+   }
+  },
+  {
+   "clave": "amb_mar",
+   "categoria": "ambiente",
+   "grupo": "Ambientes",
+   "bucle": true,
+   "descripcion": "Mar abierto: olas y viento.",
+   "receta": "mar",
+   "params": {
+    "duracion": 30.0,
+    "lufs": -22.0
+   }
+  },
+  {
+   "clave": "amb_bosque",
+   "categoria": "ambiente",
+   "grupo": "Ambientes",
+   "bucle": true,
+   "descripcion": "Bosque: hojas, ramas y pájaros.",
+   "receta": "bosque_dia",
+   "params": {
+    "duracion": 30.0,
+    "lufs": -22.0
+   }
+  },
+  {
+   "clave": "amb_pueblo",
+   "categoria": "ambiente",
+   "grupo": "Ambientes",
+   "bucle": true,
+   "descripcion": "Pueblo abandonado: contraventanas y viento entre las casas.",
+   "receta": {
+    "familia": "ambiente",
+    "params": {
+     "capas": [
+      {
+       "familia": "viento",
+       "params": {
+        "velocidad": 6,
+        "rafagas": 0.6,
+        "silbido": 0.5
+       },
+       "g": 0.6
+      }
+     ],
+     "sala": "calle",
+     "mezcla_sala": 0.3,
+     "sucesos": [
+      {
+       "familia": "golpe",
+       "params": {
+        "material": "madera",
+        "forma": "placa",
+        "tamano": 0.8,
+        "impactor": "madera",
+        "fuerza": 0.5
+       },
+       "tasa": 0.08,
+       "dur": 0.8,
+       "g": 0.4
+      },
+      {
+       "id": "crujido_madera",
+       "tasa": 0.04,
+       "dur": 2.0,
+       "g": 0.3
+      }
+     ]
+    }
+   },
+   "params": {
+    "duracion": 30.0,
+    "lufs": -22.0,
+    "estereo": true
+   }
+  },
+  {
+   "clave": "amb_puerto",
+   "categoria": "ambiente",
+   "grupo": "Ambientes",
+   "bucle": true,
+   "descripcion": "Puerto: agua contra los muelles, cadenas y gaviotas.",
+   "receta": "puerto_pesquero",
+   "params": {
+    "duracion": 30.0,
+    "lufs": -22.0
+   }
+  },
+  {
+   "clave": "amb_interior",
+   "categoria": "ambiente",
+   "grupo": "Ambientes",
+   "bucle": true,
+   "descripcion": "Interior de un edificio: silencio con ecos.",
+   "receta": {
+    "familia": "ambiente",
+    "params": {
+     "capas": [
+      {
+       "familia": "viento",
+       "params": {
+        "velocidad": 2,
+        "rafagas": 0.5,
+        "silbido": 0.2
+       },
+       "g": 0.2
+      }
+     ],
+     "sala": "habitacion",
+     "mezcla_sala": 0.4,
+     "sucesos": [
+      {
+       "id": "crujido_madera",
+       "tasa": 0.04,
+       "dur": 2.0,
+       "g": 0.25
+      }
+     ]
+    }
+   },
+   "params": {
+    "duracion": 30.0,
+    "lufs": -22.0,
+    "estereo": true
+   }
+  },
+  {
+   "clave": "amb_base",
+   "categoria": "ambiente",
+   "grupo": "Ambientes",
+   "bucle": true,
+   "descripcion": "Base militar: generadores y actividad.",
+   "receta": {
+    "familia": "ambiente",
+    "params": {
+     "capas": [
+      {
+       "id": "generador_electrico",
+       "g": 0.25
+      },
+      {
+       "id": "camion_militar",
+       "params": {
+        "distancia": 120
+       },
+       "g": 0.2
+      },
+      {
+       "familia": "viento",
+       "params": {
+        "velocidad": 4
+       },
+       "g": 0.2
+      }
+     ],
+     "sala": "campo",
+     "mezcla_sala": 0.2,
+     "sucesos": [
+      {
+       "id": "radio_cambio_corto",
+       "params": {
+        "distancia": 20
+       },
+       "tasa": 0.04,
+       "dur": 2.0,
+       "g": 0.6
+      },
+      {
+       "id": "botas_soldados_marcha",
+       "params": {
+        "distancia": 50
+       },
+       "tasa": 0.03,
+       "dur": 3.0,
+       "g": 0.7
+      },
+      {
+       "familia": "golpe",
+       "params": {
+        "material": "acero",
+        "forma": "hueco",
+        "tamano": 0.5,
+        "impactor": "acero",
+        "fuerza": 0.5
+       },
+       "tasa": 0.05,
+       "dur": 0.8,
+       "g": 0.3
+      }
+     ]
+    }
+   },
+   "params": {
+    "duracion": 30.0,
+    "lufs": -22.0,
+    "estereo": true
+   }
+  },
+  {
+   "clave": "amb_playa",
+   "categoria": "ambiente",
+   "grupo": "Ambientes",
+   "bucle": true,
+   "descripcion": "Playa: olas rompiendo.",
+   "receta": "olas_rompientes_arena",
+   "params": {
+    "duracion": 32.0,
+    "lufs": -22.0,
+    "estereo": true
+   }
+  },
+  {
+   "clave": "amb_aerodromo",
+   "categoria": "ambiente",
+   "grupo": "Ambientes",
+   "bucle": true,
+   "descripcion": "Aeródromo: viento abierto y lejano zumbido.",
+   "receta": {
+    "familia": "ambiente",
+    "params": {
+     "capas": [
+      {
+       "familia": "viento",
+       "params": {
+        "velocidad": 7,
+        "rafagas": 0.5,
+        "silbido": 0.3
+       },
+       "g": 0.6
+      },
+      {
+       "id": "avioneta_lejana",
+       "g": 0.15
+      },
+      {
+       "familia": "tela",
+       "params": {
+        "tipo": "ondeo",
+        "fibra": "lona",
+        "viento": 7
+       },
+       "g": 0.12
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 30.0,
+    "lufs": -22.0,
+    "estereo": true
+   }
+  },
+  {
+   "clave": "amb_batalla_lejana",
+   "categoria": "ambiente",
+   "grupo": "Ambientes",
+   "bucle": true,
+   "descripcion": "Batalla lejana: explosiones y disparos a lo lejos.",
+   "receta": {
+    "familia": "ambiente",
+    "params": {
+     "capas": [
+      {
+       "familia": "viento",
+       "params": {
+        "velocidad": 4,
+        "rafagas": 0.4,
+        "silbido": 0.1
+       },
+       "g": 0.3
+      }
+     ],
+     "sala": "valle",
+     "mezcla_sala": 0.2,
+     "sucesos": [
+      {
+       "id": "disparo_rifle",
+       "params": {
+        "distancia": 1200,
+        "entorno": "valle"
+       },
+       "tasa": 0.7,
+       "dur": 3.0,
+       "g": 0.8
+      },
+      {
+       "id": "rafaga_corta_ametralladora_media",
+       "params": {
+        "distancia": 1500,
+        "entorno": "valle"
+       },
+       "tasa": 0.15,
+       "dur": 3.0,
+       "g": 0.8
+      },
+      {
+       "familia": "explosion_tnt",
+       "params": {
+        "kg_tnt": 5.0,
+        "distancia": 2500.0,
+        "entorno": "valle"
+       },
+       "tasa": 0.08,
+       "dur": 4.0,
+       "g": 0.8
+      }
+     ]
+    }
+   },
+   "params": {
+    "duracion": 30.0,
+    "lufs": -22.0,
+    "estereo": true
+   }
+  },
+  {
+   "clave": "bandera_capturada",
+   "categoria": "interfaz",
+   "grupo": "Partida",
+   "bucle": false,
+   "descripcion": "Tu equipo ha capturado una bandera.",
+   "receta": {
+    "familia": "melodia",
+    "params": {
+     "instrumento": "trompeta",
+     "notas": "67,72,76,79",
+     "tempo": 0.13
+    }
+   },
+   "params": {
+    "duracion": 1.3,
+    "lufs": -18.0
+   }
+  },
+  {
+   "clave": "bandera_perdida",
+   "categoria": "interfaz",
+   "grupo": "Partida",
+   "bucle": false,
+   "descripcion": "Tu equipo ha perdido una bandera.",
+   "receta": {
+    "familia": "melodia",
+    "params": {
+     "instrumento": "trompeta",
+     "notas": "72,68,65,60",
+     "tempo": 0.18
+    }
+   },
+   "params": {
+    "duracion": 1.5,
+    "lufs": -18.0
+   }
+  },
+  {
+   "clave": "bandera_disputa",
+   "categoria": "interfaz",
+   "grupo": "Partida",
+   "bucle": false,
+   "descripcion": "Alarma: el enemigo está capturando una bandera de tu equipo.",
+   "receta": {
+    "familia": "bocina",
+    "params": {
+     "tipo": "klaxon",
+     "pulsos": 3,
+     "duracion_toque": 0.25
+    }
+   },
+   "params": {
+    "duracion": 1.4,
+    "lufs": -18.0
+   }
+  },
+  {
+   "clave": "bandera_neutral",
+   "categoria": "interfaz",
+   "grupo": "Partida",
+   "bucle": false,
+   "descripcion": "Una bandera queda neutral.",
+   "receta": {
+    "familia": "melodia",
+    "params": {
+     "instrumento": "trompeta",
+     "notas": "72,72",
+     "tempo": 0.15
+    }
+   },
+   "params": {
+    "duracion": 0.8,
+    "lufs": -18.0
+   }
+  },
+  {
+   "clave": "bandera_zona",
+   "categoria": "interfaz",
+   "grupo": "Partida",
+   "bucle": false,
+   "descripcion": "Has entrado en la zona de captura de una bandera.",
+   "receta": {
+    "familia": "melodia",
+    "params": {
+     "instrumento": "marimba",
+     "notas": "67,74",
+     "tempo": 0.1
+    }
+   },
+   "params": {
+    "duracion": 0.6,
+    "lufs": -18.0
+   }
+  },
+  {
+   "clave": "tickets_bajos",
+   "categoria": "interfaz",
+   "grupo": "Partida",
+   "bucle": false,
+   "descripcion": "Aviso: a un equipo le quedan pocos tickets.",
+   "receta": {
+    "familia": "campana",
+    "params": {
+     "f_nominal": 400,
+     "golpes": 3,
+     "intervalo": 0.5
+    }
+   },
+   "params": {
+    "duracion": 2.2,
+    "lufs": -18.0
+   }
+  },
+  {
+   "clave": "victoria",
+   "categoria": "interfaz",
+   "grupo": "Partida",
+   "bucle": false,
+   "descripcion": "Fanfarria de victoria.",
+   "receta": "jingle_victoria_grande_trompeta",
+   "params": {
+    "duracion": 2.6,
+    "lufs": -18.0
+   }
+  },
+  {
+   "clave": "derrota",
+   "categoria": "interfaz",
+   "grupo": "Partida",
+   "bucle": false,
+   "descripcion": "Fanfarria de derrota.",
+   "receta": "jingle_derrota_trompeta",
+   "params": {
+    "duracion": 3.4,
+    "lufs": -18.0
+   }
+  },
+  {
+   "clave": "aparicion",
+   "categoria": "interfaz",
+   "grupo": "Partida",
+   "bucle": false,
+   "descripcion": "Apareces en el campo de batalla.",
+   "receta": "cerrojo_rifle",
+   "params": {
+    "duracion": 1.2,
+    "lufs": -20.0
+   }
+  },
+  {
+   "clave": "mision_objetivo",
+   "categoria": "interfaz",
+   "grupo": "Partida",
+   "bucle": false,
+   "descripcion": "Nuevo objetivo de misión.",
+   "receta": {
+    "familia": "tono",
+    "params": {
+     "f": 800.0,
+     "patron": "0.06,0.06,0.18,0.1,0.06,0.3",
+     "forma": "seno",
+     "repetir": false
+    }
+   },
+   "params": {
+    "duracion": 0.8,
+    "lufs": -18.0,
+    "aparato": "radio"
+   }
+  },
+  {
+   "clave": "mision_hecho",
+   "categoria": "interfaz",
+   "grupo": "Partida",
+   "bucle": false,
+   "descripcion": "Objetivo de misión cumplido.",
+   "receta": {
+    "familia": "melodia",
+    "params": {
+     "instrumento": "glock",
+     "notas": "72,76,79,84",
+     "tempo": 0.1
+    }
+   },
+   "params": {
+    "duracion": 1.2,
+    "lufs": -18.0
+   }
+  },
+  {
+   "clave": "mision_fallida",
+   "categoria": "interfaz",
+   "grupo": "Partida",
+   "bucle": false,
+   "descripcion": "Misión fallida.",
+   "receta": {
+    "familia": "melodia",
+    "params": {
+     "instrumento": "tuba",
+     "notas": "60,55,48",
+     "tempo": 0.25
+    }
+   },
+   "params": {
+    "duracion": 1.5,
+    "lufs": -18.0
+   }
+  },
+  {
+   "clave": "radio_on",
+   "categoria": "interfaz",
+   "grupo": "Partida",
+   "bucle": false,
+   "descripcion": "Se abre la radio: estática y clic.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "golpe",
+       "params": {
+        "material": "plastico_duro",
+        "forma": "placa",
+        "tamano": 0.03,
+        "impactor": "plastico_duro",
+        "fuerza": 0.7
+       },
+       "g": 0.8
+      },
+      {
+       "t": 0.03,
+       "id": "radio_estatica_militar",
+       "dur": 0.45,
+       "g": 0.6
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 0.55,
+    "lufs": -20.0
+   }
+  },
+  {
+   "clave": "radio_off",
+   "categoria": "interfaz",
+   "grupo": "Partida",
+   "bucle": false,
+   "descripcion": "Se cierra la radio.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "id": "radio_estatica_militar",
+       "dur": 0.15,
+       "g": 0.5
+      },
+      {
+       "t": 0.15,
+       "familia": "golpe",
+       "params": {
+        "material": "plastico_duro",
+        "forma": "placa",
+        "tamano": 0.03,
+        "impactor": "plastico_duro",
+        "fuerza": 0.7
+       },
+       "g": 0.8
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 0.4,
+    "lufs": -20.0
+   }
+  },
+  {
+   "clave": "chat",
+   "categoria": "interfaz",
+   "grupo": "Partida",
+   "bucle": false,
+   "descripcion": "Llega un mensaje de chat.",
+   "receta": "radio_pitido_fin_mensaje",
+   "params": {
+    "duracion": 0.35,
+    "lufs": -20.0
+   }
+  },
+  {
+   "clave": "marcado",
+   "categoria": "interfaz",
+   "grupo": "Partida",
+   "bucle": false,
+   "descripcion": "Enemigos marcados para tu equipo.",
+   "receta": {
+    "familia": "melodia",
+    "params": {
+     "instrumento": "xilofono",
+     "notas": "84,88",
+     "tempo": 0.07
+    }
+   },
+   "params": {
+    "duracion": 0.45,
+    "lufs": -20.0
+   }
+  },
+  {
+   "clave": "curar",
+   "categoria": "interfaz",
+   "grupo": "Partida",
+   "bucle": false,
+   "descripcion": "Venda y botiquín: se cura a alguien.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "tela",
+       "params": {
+        "tipo": "desgarro",
+        "fibra": "algodon"
+       },
+       "dur": 0.5,
+       "g": 0.8
+      },
+      {
+       "t": 0.55,
+       "familia": "tela",
+       "params": {
+        "tipo": "frufru",
+        "fibra": "algodon",
+        "velocidad": 1.5
+       },
+       "dur": 0.5,
+       "g": 0.6
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 1.1,
+    "lufs": -20.0
+   }
+  },
+  {
+   "clave": "reparar",
+   "categoria": "interfaz",
+   "grupo": "Partida",
+   "bucle": false,
+   "descripcion": "Llave sobre metal: se repara un vehículo.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "dientes",
+       "params": {
+        "tasa": 25,
+        "gesto": "constante",
+        "f_clic": 3000,
+        "material": "acero",
+        "dos_fases": true
+       },
+       "dur": 0.4,
+       "g": 0.6
+      },
+      {
+       "t": 0.45,
+       "familia": "golpe",
+       "params": {
+        "material": "acero",
+        "forma": "hueco",
+        "tamano": 0.6,
+        "impactor": "acero",
+        "veces": 2,
+        "ritmo": 0.22,
+        "fuerza": 0.6
+       },
+       "dur": 0.7,
+       "g": 0.8
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 1.2,
+    "lufs": -20.0
+   }
+  },
+  {
+   "clave": "municion",
+   "categoria": "interfaz",
+   "grupo": "Partida",
+   "bucle": false,
+   "descripcion": "Caja de munición: se reparte munición.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "golpe",
+       "params": {
+        "material": "madera",
+        "forma": "hueco",
+        "tamano": 0.5,
+        "impactor": "madera",
+        "fuerza": 0.6
+       },
+       "g": 0.9
+      },
+      {
+       "t": 0.2,
+       "familia": "cadena",
+       "params": {
+        "eslabones": 12,
+        "f_eslabon": 2600,
+        "material": "laton",
+        "sacudidas": 1
+       },
+       "dur": 0.6,
+       "g": 0.6
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 1.0,
+    "lufs": -20.0
+   }
+  },
+  {
+   "clave": "prismaticos",
+   "categoria": "interfaz",
+   "grupo": "Partida",
+   "bucle": false,
+   "descripcion": "Miras con los prismáticos.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "tela",
+       "params": {
+        "tipo": "frufru",
+        "fibra": "cuero",
+        "velocidad": 1.2
+       },
+       "dur": 0.3,
+       "g": 0.6
+      },
+      {
+       "t": 0.25,
+       "familia": "golpe",
+       "params": {
+        "material": "laton",
+        "forma": "cilindro",
+        "tamano": 0.1,
+        "impactor": "plastico_duro",
+        "fuerza": 0.3
+       },
+       "g": 0.5
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 0.6,
+    "lufs": -20.0
+   }
+  },
+  {
+   "clave": "diana",
+   "categoria": "interfaz",
+   "grupo": "Partida",
+   "bucle": false,
+   "descripcion": "Has derribado una diana de práctica.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "golpe",
+       "params": {
+        "material": "acero",
+        "forma": "placa",
+        "tamano": 0.35,
+        "impactor": "acero",
+        "fuerza": 0.8
+       },
+       "g": 0.8
+      },
+      {
+       "t": 0.25,
+       "familia": "caida",
+       "params": {
+        "material": "madera",
+        "forma": "placa",
+        "tamano": 0.5,
+        "masa": 3.0,
+        "superficie": "tierra",
+        "altura": 0.6
+       },
+       "dur": 0.9,
+       "g": 0.8
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 1.2,
+    "lufs": -20.0
+   }
+  },
+  {
+   "clave": "ui_mover",
+   "categoria": "interfaz",
+   "grupo": "Menús",
+   "bucle": false,
+   "descripcion": "Te mueves por un menú.",
+   "receta": "ui_metal_hover",
+   "params": {
+    "duracion": 0.2,
+    "lufs": -20.0
+   }
+  },
+  {
+   "clave": "ui_aceptar",
+   "categoria": "interfaz",
+   "grupo": "Menús",
+   "bucle": false,
+   "descripcion": "Aceptas una opción.",
+   "receta": "ui_metal_enviar",
+   "params": {
+    "duracion": 0.5,
+    "lufs": -20.0
+   }
+  },
+  {
+   "clave": "ui_cancelar",
+   "categoria": "interfaz",
+   "grupo": "Menús",
+   "bucle": false,
+   "descripcion": "Vuelves atrás o cancelas.",
+   "receta": "ui_metal_cerrar",
+   "params": {
+    "duracion": 0.45,
+    "lufs": -20.0
+   }
+  },
+  {
+   "clave": "ui_borde",
+   "categoria": "interfaz",
+   "grupo": "Menús",
+   "bucle": false,
+   "descripcion": "Llegas al principio o al final de un menú.",
+   "receta": "ui_madera_clic",
+   "params": {
+    "duracion": 0.25,
+    "lufs": -20.0
+   }
+  },
+  {
+   "clave": "ui_ajuste",
+   "categoria": "interfaz",
+   "grupo": "Menús",
+   "bucle": false,
+   "descripcion": "Cambias el valor de un ajuste.",
+   "receta": "ui_metal_vol_subir",
+   "params": {
+    "duracion": 0.3,
+    "lufs": -20.0
+   }
+  },
+  {
+   "clave": "ui_abrir",
+   "categoria": "interfaz",
+   "grupo": "Menús",
+   "bucle": false,
+   "descripcion": "Se abre un menú o un diálogo.",
+   "receta": "ui_metal_abrir",
+   "params": {
+    "duracion": 0.45,
+    "lufs": -20.0
+   }
+  },
+  {
+   "clave": "ui_error",
+   "categoria": "interfaz",
+   "grupo": "Menús",
+   "bucle": false,
+   "descripcion": "Algo no se puede hacer.",
+   "receta": "ui_metal_error",
+   "params": {
+    "duracion": 0.55,
+    "lufs": -20.0
+   }
+  },
+  {
+   "clave": "nav_baliza",
+   "categoria": "navegacion",
+   "grupo": "Orientación (señales fijas)",
+   "bucle": false,
+   "descripcion": "Baliza: suena desde el siguiente punto del camino hacia tu destino. Ve hacia ella.",
+   "sintetico": true
+  },
+  {
+   "clave": "nav_llegada",
+   "categoria": "navegacion",
+   "grupo": "Orientación (señales fijas)",
+   "bucle": false,
+   "descripcion": "Has llegado al destino de la baliza.",
+   "sintetico": true
+  },
+  {
+   "clave": "nav_pared",
+   "categoria": "navegacion",
+   "grupo": "Orientación (señales fijas)",
+   "bucle": false,
+   "descripcion": "Tic de proximidad: hay una pared o un obstáculo muy cerca delante.",
+   "sintetico": true
+  },
+  {
+   "clave": "nav_agua",
+   "categoria": "navegacion",
+   "grupo": "Orientación (señales fijas)",
+   "bucle": false,
+   "descripcion": "Borde del agua delante.",
+   "sintetico": true
+  },
+  {
+   "clave": "nav_caida",
+   "categoria": "navegacion",
+   "grupo": "Orientación (señales fijas)",
+   "bucle": false,
+   "descripcion": "Borde peligroso: un desnivel o el borde de un tejado delante.",
+   "sintetico": true
+  },
+  {
+   "clave": "nav_puerta",
+   "categoria": "navegacion",
+   "grupo": "Orientación (señales fijas)",
+   "bucle": false,
+   "descripcion": "Puerta: suena desde la puerta de un edificio cercano.",
+   "sintetico": true
+  },
+  {
+   "clave": "nav_escalera",
+   "categoria": "navegacion",
+   "grupo": "Orientación (señales fijas)",
+   "bucle": false,
+   "descripcion": "Escalera cerca: puedes subir o bajar de planta.",
+   "sintetico": true
+  },
+  {
+   "clave": "radar_aliado",
+   "categoria": "navegacion",
+   "grupo": "Orientación (señales fijas)",
+   "bucle": false,
+   "descripcion": "Radar: un compañero, desde su posición.",
+   "sintetico": true
+  },
+  {
+   "clave": "radar_enemigo",
+   "categoria": "navegacion",
+   "grupo": "Orientación (señales fijas)",
+   "bucle": false,
+   "descripcion": "Radar: un enemigo detectado, desde su posición.",
+   "sintetico": true
+  },
+  {
+   "clave": "radar_vehiculo",
+   "categoria": "navegacion",
+   "grupo": "Orientación (señales fijas)",
+   "bucle": false,
+   "descripcion": "Radar: un vehículo, desde su posición.",
+   "sintetico": true
+  },
+  {
+   "clave": "radar_bandera",
+   "categoria": "navegacion",
+   "grupo": "Orientación (señales fijas)",
+   "bucle": false,
+   "descripcion": "Radar: una bandera, desde su posición.",
+   "sintetico": true
+  },
+  {
+   "clave": "prueba_hrtf",
+   "categoria": "navegacion",
+   "grupo": "Orientación (señales fijas)",
+   "bucle": false,
+   "descripcion": "Laboratorio: el golpe de ruido que da la vuelta a tu cabeza para probar cada HRTF. Tiene muchas frecuencias para que se sitúe bien.",
+   "sintetico": true
+  },
+  {
+   "clave": "apuntar_tono",
+   "categoria": "navegacion",
+   "grupo": "Orientación (señales fijas)",
+   "bucle": false,
+   "descripcion": "Ayuda de puntería: pita desde el enemigo detectado; más rápido y agudo cuanto mejor apuntas.",
+   "sintetico": true
+  },
+  {
+   "clave": "apuntar_fijado",
+   "categoria": "navegacion",
+   "grupo": "Orientación (señales fijas)",
+   "bucle": false,
+   "descripcion": "Tienes el blanco en la mira: dispara.",
+   "sintetico": true
+  },
+  {
+   "clave": "vario_tono",
+   "categoria": "navegacion",
+   "grupo": "Orientación (señales fijas)",
+   "bucle": false,
+   "descripcion": "Variómetro del avión: más agudo si subes, más grave si bajas.",
+   "sintetico": true
+  },
+  {
+   "clave": "horizonte_tono",
+   "categoria": "navegacion",
+   "grupo": "Orientación (señales fijas)",
+   "bucle": false,
+   "descripcion": "Horizonte del avión: suena hacia el lado al que está inclinado.",
+   "sintetico": true
+  },
+  {
+   "clave": "sensor_proximidad",
+   "categoria": "navegacion",
+   "grupo": "Orientación (señales fijas)",
+   "bucle": false,
+   "descripcion": "Sensor de proximidad del vehículo: obstáculo cerca.",
+   "sintetico": true
+  },
+  {
+   "clave": "sonda",
+   "categoria": "navegacion",
+   "grupo": "Orientación (señales fijas)",
+   "bucle": false,
+   "descripcion": "Sonda del barco: poca profundidad bajo la quilla.",
+   "sintetico": true
+  },
+  {
+   "clave": "granada_aviso",
+   "categoria": "navegacion",
+   "grupo": "Orientación (señales fijas)",
+   "bucle": false,
+   "descripcion": "Alarma de granada a tus pies: apártate.",
+   "sintetico": true
+  },
+  {
+   "clave": "peligro",
+   "categoria": "navegacion",
+   "grupo": "Orientación (señales fijas)",
+   "bucle": false,
+   "descripcion": "Peligro cercano.",
+   "sintetico": true
+  },
+  {
+   "clave": "brujula_norte",
+   "categoria": "navegacion",
+   "grupo": "Orientación (señales fijas)",
+   "bucle": false,
+   "descripcion": "Marca del norte al girar.",
+   "sintetico": true
+  },
+  {
+   "clave": "casquillo",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Casquillos que caen al suelo después de un disparo cercano.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "caida",
+       "params": {
+        "material": "laton",
+        "forma": "cilindro",
+        "tamano": 0.06,
+        "masa": 0.012,
+        "superficie": "piedra",
+        "altura": 1.2
+       },
+       "dur": 0.5,
+       "g": 1.0
+      },
+      {
+       "t": 0.09,
+       "familia": "caida",
+       "params": {
+        "material": "laton",
+        "forma": "cilindro",
+        "tamano": 0.06,
+        "masa": 0.012,
+        "superficie": "tierra",
+        "altura": 1.2
+       },
+       "dur": 0.4,
+       "g": 0.6
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 0.55,
+    "lufs": -24.0
+   },
+   "variantes": 3
+  },
+  {
+   "clave": "cerrojo",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "El cerrojo del fusil que se acciona tras cada tiro.",
+   "receta": "cerrojo_rifle",
+   "params": {
+    "duracion": 1.3,
+    "lufs": -20.0
+   },
+   "variantes": 2
+  },
+  {
+   "clave": "rebote",
+   "categoria": "efectos",
+   "grupo": "Impactos",
+   "bucle": false,
+   "descripcion": "Una bala que rebota silbando en piedra o metal.",
+   "receta": "rebote_bala_piedra",
+   "params": {
+    "duracion": 1.0,
+    "lufs": -17.0
+   },
+   "variantes": 3
+  },
+  {
+   "clave": "explosion_lejana",
+   "categoria": "efectos",
+   "grupo": "Explosiones",
+   "bucle": false,
+   "descripcion": "Explosión lejana: un retumbo grave y apagado en la distancia.",
+   "receta": {
+    "familia": "explosion_tnt",
+    "params": {
+     "kg_tnt": 10.0,
+     "distancia": 1500.0,
+     "suelo": "tierra",
+     "escombros": 0.0,
+     "entorno": "valle",
+     "mezcla_entorno": 0.5
+    }
+   },
+   "params": {
+    "duracion": 2.6,
+    "lufs": -17.0
+   },
+   "variantes": 2
+  },
+  {
+   "clave": "metralla",
+   "categoria": "efectos",
+   "grupo": "Explosiones",
+   "bucle": false,
+   "descripcion": "Tierra, piedras y metralla que caen tras una explosión cercana.",
+   "receta": "escombros_lluvia_tierra",
+   "params": {
+    "duracion": 1.5,
+    "lufs": -20.0
+   },
+   "variantes": 2
+  },
+  {
+   "clave": "motor_arranque",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": false,
+   "descripcion": "Arranque del motor de un vehículo cuando alguien se pone al volante.",
+   "receta": {
+    "familia": "motor_cilindros",
+    "params": {
+     "configuracion": "i6",
+     "perfil": "arranque",
+     "carga": 0.5,
+     "silenciador": 0.5,
+     "mecanica": 0.4
+    }
+   },
+   "params": {
+    "duracion": 1.9,
+    "lufs": -18.0
+   }
+  },
+  {
+   "clave": "avion_pasada",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": false,
+   "descripcion": "Un avión que pasa rozando a toda velocidad.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0.0,
+       "familia": "motor_cilindros",
+       "params": {
+        "configuracion": "v12",
+        "rpm": 3807,
+        "rpm_fin": 3783,
+        "perfil": "bajada",
+        "carga": 0.8,
+        "silenciador": 0.15,
+        "escape_m": 0.6
+       },
+       "dur": 0.5,
+       "g": 0.102
+      },
+      {
+       "t": 0.25,
+       "familia": "motor_cilindros",
+       "params": {
+        "configuracion": "v12",
+        "rpm": 3798,
+        "rpm_fin": 3751,
+        "perfil": "bajada",
+        "carga": 0.8,
+        "silenciador": 0.15,
+        "escape_m": 0.6
+       },
+       "dur": 0.5,
+       "g": 0.127
+      },
+      {
+       "t": 0.5,
+       "familia": "motor_cilindros",
+       "params": {
+        "configuracion": "v12",
+        "rpm": 3783,
+        "rpm_fin": 3672,
+        "perfil": "bajada",
+        "carga": 0.8,
+        "silenciador": 0.15,
+        "escape_m": 0.6
+       },
+       "dur": 0.5,
+       "g": 0.164
+      },
+      {
+       "t": 0.75,
+       "familia": "motor_cilindros",
+       "params": {
+        "configuracion": "v12",
+        "rpm": 3751,
+        "rpm_fin": 3408,
+        "perfil": "bajada",
+        "carga": 0.8,
+        "silenciador": 0.15,
+        "escape_m": 0.6
+       },
+       "dur": 0.5,
+       "g": 0.226
+      },
+      {
+       "t": 1.0,
+       "familia": "motor_cilindros",
+       "params": {
+        "configuracion": "v12",
+        "rpm": 3672,
+        "rpm_fin": 2600,
+        "perfil": "bajada",
+        "carga": 0.8,
+        "silenciador": 0.15,
+        "escape_m": 0.6
+       },
+       "dur": 0.5,
+       "g": 0.347
+      },
+      {
+       "t": 1.25,
+       "familia": "motor_cilindros",
+       "params": {
+        "configuracion": "v12",
+        "rpm": 3408,
+        "rpm_fin": 2101,
+        "perfil": "bajada",
+        "carga": 0.8,
+        "silenciador": 0.15,
+        "escape_m": 0.6
+       },
+       "dur": 0.5,
+       "g": 0.621
+      },
+      {
+       "t": 1.5,
+       "familia": "motor_cilindros",
+       "params": {
+        "configuracion": "v12",
+        "rpm": 2600,
+        "rpm_fin": 2012,
+        "perfil": "bajada",
+        "carga": 0.8,
+        "silenciador": 0.15,
+        "escape_m": 0.6
+       },
+       "dur": 0.5,
+       "g": 1.0
+      },
+      {
+       "t": 1.75,
+       "familia": "motor_cilindros",
+       "params": {
+        "configuracion": "v12",
+        "rpm": 2101,
+        "rpm_fin": 1989,
+        "perfil": "bajada",
+        "carga": 0.8,
+        "silenciador": 0.15,
+        "escape_m": 0.6
+       },
+       "dur": 0.5,
+       "g": 0.621
+      },
+      {
+       "t": 2.0,
+       "familia": "motor_cilindros",
+       "params": {
+        "configuracion": "v12",
+        "rpm": 2012,
+        "rpm_fin": 1980,
+        "perfil": "bajada",
+        "carga": 0.8,
+        "silenciador": 0.15,
+        "escape_m": 0.6
+       },
+       "dur": 0.5,
+       "g": 0.347
+      },
+      {
+       "t": 2.25,
+       "familia": "motor_cilindros",
+       "params": {
+        "configuracion": "v12",
+        "rpm": 1989,
+        "rpm_fin": 1976,
+        "perfil": "bajada",
+        "carga": 0.8,
+        "silenciador": 0.15,
+        "escape_m": 0.6
+       },
+       "dur": 0.5,
+       "g": 0.226
+      },
+      {
+       "t": 2.5,
+       "familia": "motor_cilindros",
+       "params": {
+        "configuracion": "v12",
+        "rpm": 1980,
+        "rpm_fin": 1974,
+        "perfil": "bajada",
+        "carga": 0.8,
+        "silenciador": 0.15,
+        "escape_m": 0.6
+       },
+       "dur": 0.5,
+       "g": 0.164
+      },
+      {
+       "t": 2.75,
+       "familia": "motor_cilindros",
+       "params": {
+        "configuracion": "v12",
+        "rpm": 1976,
+        "rpm_fin": 1972,
+        "perfil": "bajada",
+        "carga": 0.8,
+        "silenciador": 0.15,
+        "escape_m": 0.6
+       },
+       "dur": 0.5,
+       "g": 0.127
+      },
+      {
+       "t": 1.1,
+       "familia": "whoosh",
+       "params": {
+        "objeto": "cuerpo",
+        "velocidad": 60.0,
+        "diametro_mm": 300.0
+       },
+       "dur": 0.8,
+       "g": 0.5
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 3.0,
+    "lufs": -18.0
+   },
+   "variantes": 2
+  },
+  {
+   "clave": "sirena_antiaerea",
+   "categoria": "efectos",
+   "grupo": "Partida",
+   "bucle": true,
+   "descripcion": "Sirena antiaérea de tu base: se acercan aviones enemigos.",
+   "receta": {
+    "familia": "sirena_mecanica",
+    "params": {
+     "puertos": 10,
+     "rpm_max": 3000,
+     "subida_s": 3.0,
+     "bajada_s": 3.0,
+     "ciclos": 2
+    }
+   },
+   "params": {
+    "duracion": 12.0,
+    "lufs": -18.0
+   }
+  },
+  {
+   "clave": "cuchillo_tajo",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Cuchillada al aire: el cuchillo no alcanza a nadie.",
+   "receta": {
+    "familia": "whoosh",
+    "params": {
+     "objeto": "espada",
+     "velocidad": 18.0,
+     "diametro_mm": 4.0
+    }
+   },
+   "params": {
+    "duracion": 0.35,
+    "lufs": -20.0
+   },
+   "variantes": 3
+  },
+  {
+   "clave": "cuchillo_golpe",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Cuchillada que alcanza: un golpe seco y apagado.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "golpe",
+       "params": {
+        "material": "carne",
+        "forma": "hueco",
+        "tamano": 0.35,
+        "impactor": "acero",
+        "fuerza": 0.6
+       },
+       "g": 1.0
+      },
+      {
+       "t": 0.01,
+       "familia": "tela",
+       "params": {
+        "tipo": "frufru",
+        "fibra": "lona",
+        "velocidad": 2.5
+       },
+       "dur": 0.15,
+       "g": 0.4
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 0.3,
+    "lufs": -22.0
+   },
+   "variantes": 3
+  },
+  {
+   "clave": "disparo_silenciado",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Disparo de pistola con silenciador: un chasquido sordo que apenas se oye.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "arma_fuego",
+       "params": {
+        "calibre_mm": 9.0,
+        "canon_m": 0.11,
+        "supresor": true,
+        "subsonico": true,
+        "accion": "ninguna",
+        "casquillo": false,
+        "distancia": 3,
+        "entorno": "ninguno",
+        "mezcla_entorno": 0.0
+       },
+       "dur": 0.4,
+       "g": 1.0
+      },
+      {
+       "t": 0.02,
+       "familia": "golpe",
+       "params": {
+        "material": "acero",
+        "forma": "placa",
+        "tamano": 0.05,
+        "f1": 2600,
+        "impactor": "acero",
+        "fuerza": 0.6
+       },
+       "g": 0.45
+      },
+      {
+       "t": 0.07,
+       "familia": "golpe",
+       "params": {
+        "material": "acero",
+        "forma": "placa",
+        "tamano": 0.04,
+        "f1": 3000,
+        "impactor": "acero",
+        "fuerza": 0.6
+       },
+       "g": 0.4
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 0.45,
+    "lufs": -22.0
+   },
+   "variantes": 3
+  },
+  {
+   "clave": "disparo_carabina",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Disparo de la carabina ligera: más seco y ligero que el fusil.",
+   "receta": "disparo_semiautomatico",
+   "params": {
+    "duracion": 0.8,
+    "tono": 1.0,
+    "lufs": -14.0
+   },
+   "variantes": 3
+  },
+  {
+   "clave": "carga_colocar",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Colocas una carga explosiva y armas el temporizador.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "golpe",
+       "params": {
+        "material": "carne",
+        "forma": "placa",
+        "tamano": 0.2,
+        "impactor": "carne",
+        "fuerza": 0.5
+       },
+       "g": 0.7
+      },
+      {
+       "t": 0.05,
+       "familia": "raspado",
+       "params": {
+        "material": "carne",
+        "superficie": "madera",
+        "velocidad": 0.3,
+        "presion": 0.8
+       },
+       "dur": 0.35,
+       "g": 0.5
+      },
+      {
+       "t": 0.5,
+       "familia": "raspado",
+       "params": {
+        "material": "laton",
+        "f1": 2500,
+        "superficie": "metal",
+        "velocidad": 0.6,
+        "presion": 0.3
+       },
+       "dur": 0.35,
+       "g": 0.4
+      },
+      {
+       "t": 1.0,
+       "familia": "golpe",
+       "params": {
+        "material": "plastico_duro",
+        "forma": "placa",
+        "tamano": 0.03,
+        "impactor": "acero",
+        "fuerza": 0.7
+       },
+       "g": 0.8
+      },
+      {
+       "t": 1.2,
+       "familia": "tono",
+       "params": {
+        "f": 2000.0,
+        "patron": "0.08,1.0",
+        "forma": "seno",
+        "repetir": false
+       },
+       "dur": 0.12,
+       "g": 0.6
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 1.4,
+    "lufs": -20.0
+   }
+  },
+  {
+   "clave": "carga_tic",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Pitido del temporizador de una carga explosiva: se acelera en los últimos segundos.",
+   "receta": {
+    "familia": "tono",
+    "params": {
+     "f": 2000.0,
+     "patron": "0.08,0.5",
+     "forma": "seno",
+     "repetir": false
+    }
+   },
+   "params": {
+    "duracion": 0.09,
+    "lufs": -20.0
+   }
+  },
+  {
+   "clave": "explosion_carga",
+   "categoria": "efectos",
+   "grupo": "Explosiones",
+   "bucle": false,
+   "descripcion": "Explosión de una carga de demolición: muy fuerte, con escombros.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "explosion_tnt",
+       "params": {
+        "kg_tnt": 15.0,
+        "distancia": 20.0,
+        "suelo": "hormigon",
+        "escombros": 1.0,
+        "entorno": "campo",
+        "mezcla_entorno": 0.4
+       },
+       "dur": 4.0,
+       "g": 1.0
+      },
+      {
+       "t": 0.45,
+       "familia": "fractura",
+       "params": {
+        "material": "hormigon",
+        "tamano": 1.0,
+        "trozos": 90,
+        "superficie": "tierra"
+       },
+       "dur": 3.0,
+       "g": 0.5
+      },
+      {
+       "t": 0.8,
+       "id": "escombros_piedra",
+       "dur": 2.8,
+       "g": 0.4
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 3.8,
+    "lufs": -14.0
+   }
+  },
+  {
+   "clave": "alarma_enemiga",
+   "categoria": "efectos",
+   "grupo": "Partida",
+   "bucle": false,
+   "descripcion": "Alarma del enemigo: te han descubierto.",
+   "receta": {
+    "familia": "sirena_mecanica",
+    "params": {
+     "puertos": 8,
+     "rpm_max": 2800,
+     "subida_s": 3.2,
+     "bajada_s": 1.0,
+     "ciclos": 1
+    }
+   },
+   "params": {
+    "duracion": 4.0,
+    "lufs": -18.0
+   }
+  },
+  {
+   "clave": "papeles",
+   "categoria": "efectos",
+   "grupo": "Partida",
+   "bucle": false,
+   "descripcion": "Papeles y una cartera: recoges documentos.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "arrugado",
+       "params": {
+        "material": "papel",
+        "tasa": 300,
+        "alfa": 1.6,
+        "agotamiento": 0.3,
+        "gestos": 2
+       },
+       "dur": 0.6,
+       "g": 1.0
+      },
+      {
+       "t": 0.55,
+       "familia": "tela",
+       "params": {
+        "tipo": "frufru",
+        "fibra": "cuero",
+        "velocidad": 1.5
+       },
+       "dur": 0.4,
+       "g": 0.45
+      },
+      {
+       "t": 0.85,
+       "familia": "golpe",
+       "params": {
+        "material": "cuero",
+        "forma": "placa",
+        "tamano": 0.3,
+        "impactor": "cuero",
+        "fuerza": 0.4
+       },
+       "g": 0.5
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 1.1,
+    "lufs": -20.0
+   }
+  },
+  {
+   "clave": "amb_lluvia",
+   "categoria": "ambiente",
+   "grupo": "Ambientes",
+   "bucle": true,
+   "descripcion": "Lluvia cayendo; bajo techo suena apagada.",
+   "receta": {
+    "familia": "ambiente",
+    "params": {
+     "capas": [
+      {
+       "familia": "lluvia_fisica",
+       "params": {
+        "mm_h": 8.0,
+        "superficie": "tierra",
+        "area": 6.0,
+        "cerca": 0.4
+       },
+       "g": 0.7
+      },
+      {
+       "familia": "lluvia_fisica",
+       "params": {
+        "mm_h": 8.0,
+        "superficie": "hojas",
+        "area": 4.0,
+        "cerca": 0.5
+       },
+       "g": 0.6
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 10.0,
+    "lufs": -22.0,
+    "estereo": true
+   }
+  },
+  {
+   "clave": "amb_noche",
+   "categoria": "ambiente",
+   "grupo": "Ambientes",
+   "bucle": true,
+   "descripcion": "Noche en el campo: grillos y silencio.",
+   "receta": {
+    "familia": "ambiente",
+    "params": {
+     "capas": [
+      {
+       "familia": "insecto",
+       "params": {
+        "tipo": "grillo"
+       },
+       "g": 0.5
+      },
+      {
+       "familia": "viento",
+       "params": {
+        "velocidad": 1.5,
+        "rafagas": 0.3,
+        "silbido": 0.0
+       },
+       "g": 0.12
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 10.0,
+    "lufs": -22.0,
+    "estereo": true
+   }
+  },
+  {
+   "clave": "trueno",
+   "categoria": "ambiente",
+   "grupo": "Ambientes",
+   "bucle": false,
+   "descripcion": "Un trueno lejano durante la tormenta.",
+   "receta": {
+    "familia": "trueno",
+    "params": {
+     "distancia": 3000.0,
+     "cercano": false
+    }
+   },
+   "params": {
+    "duracion": 5.0,
+    "lufs": -18.0,
+    "estereo": true
+   },
+   "variantes": 3
+  },
+  {
+   "clave": "disparo_garand",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Disparo del M1 Garand: estampido seco y potente del calibre 30.",
+   "receta": "disparo_rifle",
+   "params": {
+    "duracion": 1.2,
+    "lufs": -14.0,
+    "tono": 0.0
+   },
+   "variantes": 3,
+   "respaldo": "disparo_fusil"
+  },
+  {
+   "clave": "garand_ping",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "El «ping» del peine del M1 Garand al salir despedido cuando se vacía.",
+   "receta": "ping metálico agudo de un clip de acero que rebota",
+   "params": {
+    "duracion": 0.6,
+    "lufs": -18.0
+   },
+   "variantes": 2,
+   "respaldo": "casquillo"
+  },
+  {
+   "clave": "recarga_garand",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Recarga del Garand: el peine de ocho balas entra y el cerrojo se cierra de golpe.",
+   "receta": "recarga de fusil semiautomático con clip y cierre del cerrojo",
+   "params": {
+    "duracion": 1.6,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "recarga_fusil"
+  },
+  {
+   "clave": "disparo_thompson",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Ráfaga grave y contundente del Thompson del calibre 45.",
+   "receta": "disparo_subfusil",
+   "params": {
+    "duracion": 0.5,
+    "lufs": -14.0,
+    "tono": -0.25
+   },
+   "variantes": 3,
+   "respaldo": "disparo_subfusil"
+  },
+  {
+   "clave": "disparo_m3",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Disparo lento y sordo del subfusil M3.",
+   "receta": "disparo_subfusil",
+   "params": {
+    "duracion": 0.5,
+    "lufs": -15.0,
+    "tono": -0.4
+   },
+   "variantes": 2,
+   "respaldo": "disparo_subfusil"
+  },
+  {
+   "clave": "disparo_bar",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Disparo pesado del fusil automático BAR.",
+   "receta": "disparo_rifle",
+   "params": {
+    "duracion": 0.9,
+    "lufs": -14.0,
+    "tono": -0.1
+   },
+   "variantes": 3,
+   "respaldo": "disparo_ametralladora"
+  },
+  {
+   "clave": "disparo_springfield",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Estampido del Springfield de tirador, con eco largo.",
+   "receta": "disparo_rifle",
+   "params": {
+    "duracion": 2.0,
+    "lufs": -13.0
+   },
+   "variantes": 2,
+   "respaldo": "disparo_precision"
+  },
+  {
+   "clave": "disparo_colt",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Disparo grave de la Colt del calibre 45.",
+   "receta": "disparo_pistola",
+   "params": {
+    "duracion": 0.7,
+    "lufs": -15.0,
+    "tono": -0.3
+   },
+   "variantes": 3,
+   "respaldo": "disparo_pistola"
+  },
+  {
+   "clave": "disparo_escopeta",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Escopetazo: un estallido ancho y grave de perdigones.",
+   "receta": "disparo de escopeta de corredera, estampido ancho",
+   "params": {
+    "duracion": 1.2,
+    "lufs": -13.0
+   },
+   "variantes": 3,
+   "respaldo": "disparo_fusil"
+  },
+  {
+   "clave": "recarga_escopeta",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Corredera de la escopeta: cartuchos que entran y el ¡clac-clac! de la corredera.",
+   "receta": "carga de cartuchos y corredera de escopeta",
+   "params": {
+    "duracion": 2.0,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "recarga_fusil"
+  },
+  {
+   "clave": "disparo_bazooka",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Salida del cohete de la bazuca o del Panzerschreck: un siseo con estampido.",
+   "receta": "disparo_lanzacohetes",
+   "params": {
+    "duracion": 1.5,
+    "lufs": -13.0
+   },
+   "variantes": 2,
+   "respaldo": "disparo_lanzacohetes"
+  },
+  {
+   "clave": "disparo_browning",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Ráfaga de la Browning M1919, de ritmo medio.",
+   "receta": "disparo_ametralladora",
+   "params": {
+    "duracion": 0.6,
+    "lufs": -14.0,
+    "tono": -0.1
+   },
+   "variantes": 3,
+   "respaldo": "disparo_ametralladora_pesada"
+  },
+  {
+   "clave": "disparo_browning_50",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "La ametralladora pesada del calibre 50: golpes graves y lentos.",
+   "receta": "disparo_ametralladora",
+   "params": {
+    "duracion": 0.8,
+    "lufs": -13.0,
+    "tono": -0.45
+   },
+   "variantes": 3,
+   "respaldo": "disparo_ametralladora_pesada"
+  },
+  {
+   "clave": "disparo_lee_enfield",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Disparo del Lee-Enfield: estampido seco del calibre 303.",
+   "receta": "disparo_rifle",
+   "params": {
+    "duracion": 1.2,
+    "lufs": -14.0,
+    "tono": 0.1
+   },
+   "variantes": 3,
+   "respaldo": "disparo_fusil"
+  },
+  {
+   "clave": "disparo_sten",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Traqueteo seco y metálico del Sten.",
+   "receta": "disparo_subfusil",
+   "params": {
+    "duracion": 0.4,
+    "lufs": -15.0,
+    "tono": 0.2
+   },
+   "variantes": 3,
+   "respaldo": "disparo_subfusil"
+  },
+  {
+   "clave": "disparo_bren",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Disparo regular y preciso del Bren.",
+   "receta": "disparo_ametralladora",
+   "params": {
+    "duracion": 0.6,
+    "lufs": -14.0,
+    "tono": 0.05
+   },
+   "variantes": 3,
+   "respaldo": "disparo_ametralladora"
+  },
+  {
+   "clave": "disparo_revolver",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Disparo del revólver Webley: estampido grave.",
+   "receta": "disparo_pistola",
+   "params": {
+    "duracion": 0.8,
+    "lufs": -15.0,
+    "tono": -0.2
+   },
+   "variantes": 2,
+   "respaldo": "disparo_pistola"
+  },
+  {
+   "clave": "recarga_revolver",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Recarga del revólver: abrir, vaciar los casquillos y meter las balas una a una.",
+   "receta": "recarga de revólver con casquillos que caen",
+   "params": {
+    "duracion": 2.2,
+    "lufs": -19.0
+   },
+   "variantes": 1,
+   "respaldo": "recarga_pistola"
+  },
+  {
+   "clave": "disparo_piat",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "El PIAT: un golpe metálico de muelle y un estampido.",
+   "receta": "golpe metálico fuerte de muelle y estampido",
+   "params": {
+    "duracion": 1.2,
+    "lufs": -14.0
+   },
+   "variantes": 2,
+   "respaldo": "disparo_lanzacohetes"
+  },
+  {
+   "clave": "recarga_piat",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Recarga del PIAT: tensar el muelle a pulso y meter la granada.",
+   "receta": "muelle metálico que se tensa y chasquido",
+   "params": {
+    "duracion": 2.4,
+    "lufs": -19.0
+   },
+   "variantes": 1,
+   "respaldo": "recarga_lanzacohetes"
+  },
+  {
+   "clave": "disparo_vickers",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Ráfaga pausada de la Vickers refrigerada por agua.",
+   "receta": "disparo_ametralladora",
+   "params": {
+    "duracion": 0.7,
+    "lufs": -14.0,
+    "tono": -0.2
+   },
+   "variantes": 3,
+   "respaldo": "disparo_ametralladora_pesada"
+  },
+  {
+   "clave": "disparo_mosin",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Estampido largo y duro del Mosin-Nagant.",
+   "receta": "disparo_rifle",
+   "params": {
+    "duracion": 1.4,
+    "lufs": -13.5,
+    "tono": -0.05
+   },
+   "variantes": 3,
+   "respaldo": "disparo_fusil"
+  },
+  {
+   "clave": "disparo_semiauto",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Disparo de fusil semiautomático con freno de boca.",
+   "receta": "disparo_rifle",
+   "params": {
+    "duracion": 1.0,
+    "lufs": -14.0,
+    "tono": 0.15
+   },
+   "variantes": 3,
+   "respaldo": "disparo_carabina"
+  },
+  {
+   "clave": "disparo_ppsh",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "El zumbido continuo del PPSh-41.",
+   "receta": "disparo_subfusil",
+   "params": {
+    "duracion": 0.35,
+    "lufs": -15.0,
+    "tono": 0.3
+   },
+   "variantes": 3,
+   "respaldo": "disparo_subfusil"
+  },
+  {
+   "clave": "recarga_tambor",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Recarga de cargador de tambor: soltar el tambor, encajar el nuevo y montar.",
+   "receta": "recarga de cargador de tambor metálico",
+   "params": {
+    "duracion": 2.4,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "recarga_subfusil"
+  },
+  {
+   "clave": "disparo_dp28",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Ráfaga de la ametralladora ligera DP-28.",
+   "receta": "disparo_ametralladora",
+   "params": {
+    "duracion": 0.6,
+    "lufs": -14.0,
+    "tono": 0.0
+   },
+   "variantes": 3,
+   "respaldo": "disparo_ametralladora"
+  },
+  {
+   "clave": "disparo_ptrd",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "El enorme estampido de un fusil antitanque de 14,5 o 20 milímetros.",
+   "receta": "disparo de fusil antitanque, estampido enorme",
+   "params": {
+    "duracion": 2.2,
+    "lufs": -12.0
+   },
+   "variantes": 2,
+   "respaldo": "disparo_precision"
+  },
+  {
+   "clave": "disparo_maxim",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Ráfaga constante de la ametralladora Maxim.",
+   "receta": "disparo_ametralladora",
+   "params": {
+    "duracion": 0.7,
+    "lufs": -14.0,
+    "tono": -0.15
+   },
+   "variantes": 3,
+   "respaldo": "disparo_ametralladora_pesada"
+  },
+  {
+   "clave": "disparo_kar98k",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Estampido seco del Mauser Kar98k.",
+   "receta": "disparo_rifle",
+   "params": {
+    "duracion": 1.3,
+    "lufs": -14.0,
+    "tono": 0.05
+   },
+   "variantes": 3,
+   "respaldo": "disparo_fusil"
+  },
+  {
+   "clave": "disparo_mp40",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Traqueteo regular y metálico del MP 40.",
+   "receta": "disparo_subfusil",
+   "params": {
+    "duracion": 0.45,
+    "lufs": -15.0,
+    "tono": 0.1
+   },
+   "variantes": 3,
+   "respaldo": "disparo_subfusil"
+  },
+  {
+   "clave": "disparo_stg44",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Ráfaga del fusil de asalto StG 44.",
+   "receta": "disparo_ametralladora",
+   "params": {
+    "duracion": 0.55,
+    "lufs": -14.5,
+    "tono": 0.15
+   },
+   "variantes": 3,
+   "respaldo": "disparo_ametralladora"
+  },
+  {
+   "clave": "disparo_mg42",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "El desgarro de la MG 42: tan rápida que suena como una tela que se rasga.",
+   "receta": "ráfaga de ametralladora muy rápida, como tela que se rasga",
+   "params": {
+    "duracion": 0.35,
+    "lufs": -13.0
+   },
+   "variantes": 3,
+   "respaldo": "disparo_ametralladora_pesada"
+  },
+  {
+   "clave": "disparo_luger",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Disparo de pistola alemana de 9 milímetros.",
+   "receta": "disparo_pistola",
+   "params": {
+    "duracion": 0.6,
+    "lufs": -15.0,
+    "tono": 0.15
+   },
+   "variantes": 3,
+   "respaldo": "disparo_pistola"
+  },
+  {
+   "clave": "disparo_panzerfaust",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Panzerfaust: un estallido sordo y una gran bocanada hacia atrás.",
+   "receta": "disparo_lanzacohetes",
+   "params": {
+    "duracion": 1.4,
+    "lufs": -13.0,
+    "tono": -0.3
+   },
+   "variantes": 2,
+   "respaldo": "disparo_lanzacohetes"
+  },
+  {
+   "clave": "disparo_arisaka",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Disparo del Arisaka: estampido más agudo y corto.",
+   "receta": "disparo_rifle",
+   "params": {
+    "duracion": 1.1,
+    "lufs": -14.5,
+    "tono": 0.25
+   },
+   "variantes": 3,
+   "respaldo": "disparo_fusil"
+  },
+  {
+   "clave": "disparo_arisaka_tirador",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Disparo del tirador japonés de 6,5: corto y difícil de localizar.",
+   "receta": "disparo_rifle",
+   "params": {
+    "duracion": 0.9,
+    "lufs": -16.0,
+    "tono": 0.4
+   },
+   "variantes": 2,
+   "respaldo": "disparo_precision"
+  },
+  {
+   "clave": "disparo_type100",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Ráfaga del subfusil japonés Tipo 100, de cartucho débil.",
+   "receta": "disparo_subfusil",
+   "params": {
+    "duracion": 0.4,
+    "lufs": -16.0,
+    "tono": 0.35
+   },
+   "variantes": 3,
+   "respaldo": "disparo_subfusil"
+  },
+  {
+   "clave": "disparo_type99",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Ráfaga lenta de la ametralladora ligera Tipo 99.",
+   "receta": "disparo_ametralladora",
+   "params": {
+    "duracion": 0.6,
+    "lufs": -14.5,
+    "tono": 0.2
+   },
+   "variantes": 3,
+   "respaldo": "disparo_ametralladora"
+  },
+  {
+   "clave": "disparo_type92",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "El «pájaro carpintero» Tipo 92: golpes lentos y entrecortados.",
+   "receta": "disparo_ametralladora",
+   "params": {
+    "duracion": 0.8,
+    "lufs": -14.0,
+    "tono": 0.1
+   },
+   "variantes": 3,
+   "respaldo": "disparo_ametralladora_pesada"
+  },
+  {
+   "clave": "disparo_nambu",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Disparo flojo de la pistola Nambu.",
+   "receta": "disparo_pistola",
+   "params": {
+    "duracion": 0.5,
+    "lufs": -16.0,
+    "tono": 0.3
+   },
+   "variantes": 2,
+   "respaldo": "disparo_pistola"
+  },
+  {
+   "clave": "disparo_carcano",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Disparo del Carcano.",
+   "receta": "disparo_rifle",
+   "params": {
+    "duracion": 1.1,
+    "lufs": -14.5,
+    "tono": 0.2
+   },
+   "variantes": 2,
+   "respaldo": "disparo_fusil"
+  },
+  {
+   "clave": "disparo_breda",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Ráfaga de la Breda.",
+   "receta": "disparo_ametralladora",
+   "params": {
+    "duracion": 0.6,
+    "lufs": -14.5,
+    "tono": 0.1
+   },
+   "variantes": 2,
+   "respaldo": "disparo_ametralladora"
+  },
+  {
+   "clave": "recarga_cerrojo",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Recarga con peine: el cerrojo se abre, las balas bajan del peine y el cerrojo se cierra.",
+   "receta": "recarga de fusil de cerrojo con peine de balas",
+   "params": {
+    "duracion": 2.4,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "recarga_fusil"
+  },
+  {
+   "clave": "recarga_cinta",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Cambiar la cinta de una ametralladora: tapa que se abre, cinta metálica y montar.",
+   "receta": "recarga de ametralladora de cinta, tapa metálica y cinta",
+   "params": {
+    "duracion": 3.0,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "recarga_ametralladora"
+  },
+  {
+   "clave": "disparo_mortero",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "El «tunc» hueco de un proyectil de mortero que sale del tubo.",
+   "receta": "disparo de mortero, golpe hueco de tubo",
+   "params": {
+    "duracion": 1.2,
+    "lufs": -14.0
+   },
+   "variantes": 3,
+   "respaldo": "canon_artilleria"
+  },
+  {
+   "clave": "disparo_mortero_ligero",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Disparo del lanzagranadas ligero: un golpe seco y corto.",
+   "receta": "disparo de mortero ligero, golpe corto",
+   "params": {
+    "duracion": 0.9,
+    "lufs": -15.0
+   },
+   "variantes": 2,
+   "respaldo": "disparo_mortero"
+  },
+  {
+   "clave": "recarga_mortero",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Preparar el siguiente proyectil de mortero.",
+   "receta": "proyectil metálico que se saca de una caja",
+   "params": {
+    "duracion": 1.4,
+    "lufs": -20.0
+   },
+   "variantes": 1,
+   "respaldo": "recarga_canon"
+  },
+  {
+   "clave": "silbido_mortero",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Silbido de un proyectil de mortero que cae.",
+   "receta": "silbido de proyectil de mortero que cae",
+   "params": {
+    "duracion": 2.5,
+    "lufs": -16.0
+   },
+   "variantes": 2,
+   "respaldo": "obus_silbido"
+  },
+  {
+   "clave": "explosion_mortero",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Explosión de un proyectil de mortero.",
+   "receta": "explosion_granada",
+   "params": {
+    "duracion": 2.5,
+    "lufs": -12.0,
+    "tamano": 1.2
+   },
+   "variantes": 3,
+   "respaldo": "explosion_granada"
+  },
+  {
+   "clave": "lanzallamas",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "El rugido del lanzallamas: un chorro de fuego a presión.",
+   "receta": "lanzallamas, rugido de fuego a presión",
+   "params": {
+    "duracion": 0.6,
+    "lufs": -14.0
+   },
+   "variantes": 2,
+   "respaldo": "vehiculo_llamas"
+  },
+  {
+   "clave": "recarga_lanzallamas",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Cambiar el depósito del lanzallamas: válvulas y presión.",
+   "receta": "válvula de gas y siseo de presión",
+   "params": {
+    "duracion": 2.5,
+    "lufs": -20.0
+   },
+   "variantes": 1,
+   "respaldo": "recarga_canon"
+  },
+  {
+   "clave": "fuego",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Algo que arde cerca: crepitar de llamas.",
+   "receta": "fuego crepitando",
+   "params": {
+    "duracion": 2.0,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "vehiculo_llamas"
+  },
+  {
+   "clave": "canon_ligero",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": false,
+   "descripcion": "Cañón ligero de carro: un estampido corto y seco.",
+   "receta": "canon_tanque",
+   "params": {
+    "duracion": 1.8,
+    "lufs": -13.0,
+    "tono": 0.3
+   },
+   "variantes": 2,
+   "respaldo": "canon_tanque"
+  },
+  {
+   "clave": "canon_pesado",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": false,
+   "descripcion": "El estampido enorme de un cañón de 88 o más: hace temblar el aire.",
+   "receta": "canon_tanque",
+   "params": {
+    "duracion": 3.0,
+    "lufs": -11.0,
+    "tono": -0.3
+   },
+   "variantes": 2,
+   "respaldo": "canon_tanque"
+  },
+  {
+   "clave": "cohetes_salva",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": false,
+   "descripcion": "Salida de un cohete de una batería múltiple: un aullido creciente.",
+   "receta": "cohete que despega aullando",
+   "params": {
+    "duracion": 1.6,
+    "lufs": -13.0
+   },
+   "variantes": 3,
+   "respaldo": "disparo_lanzacohetes"
+  },
+  {
+   "clave": "motor_tanque_diesel",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Motor diésel de carro, como el del T-34: un ronroneo grave y áspero.",
+   "receta": "motor diesel de tanque al ralentí",
+   "params": {
+    "duracion": 4.0,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "motor_tanque"
+  },
+  {
+   "clave": "motor_tanque_pesado",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Motor de carro pesado: un rugido profundo de gasolina con chirrido de orugas.",
+   "receta": "motor de tanque pesado de gasolina",
+   "params": {
+    "duracion": 4.0,
+    "lufs": -17.0
+   },
+   "variantes": 1,
+   "respaldo": "motor_tanque"
+  },
+  {
+   "clave": "motor_kubelwagen",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Motor bóxer refrigerado por aire del Kübelwagen: un traqueteo característico.",
+   "receta": "motor boxer refrigerado por aire",
+   "params": {
+    "duracion": 3.0,
+    "lufs": -19.0
+   },
+   "variantes": 1,
+   "respaldo": "motor_jeep"
+  },
+  {
+   "clave": "motor_camion",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Motor de camión militar.",
+   "receta": "motor de camión militar antiguo",
+   "params": {
+    "duracion": 3.0,
+    "lufs": -19.0
+   },
+   "variantes": 1,
+   "respaldo": "motor_jeep"
+  },
+  {
+   "clave": "motor_caza_radial",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Motor radial de avión, como el del Corsair o el Zero: un zumbido grave y pulsante.",
+   "receta": "motor radial de avión",
+   "params": {
+    "duracion": 4.0,
+    "lufs": -17.0
+   },
+   "variantes": 1,
+   "respaldo": "motor_caza"
+  },
+  {
+   "clave": "sirena_stuka",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "La sirena del Stuka al picar: un aullido que sube y sube.",
+   "receta": "sirena de avión en picado, aullido creciente",
+   "params": {
+    "duracion": 4.0,
+    "lufs": -14.0
+   },
+   "variantes": 1,
+   "respaldo": "avion_pasada"
+  },
+  {
+   "clave": "paso_nieve",
+   "categoria": "efectos",
+   "grupo": "Movimiento",
+   "bucle": false,
+   "descripcion": "Pasos sobre nieve: un crujido blando.",
+   "receta": "pasos sobre nieve",
+   "params": {
+    "duracion": 0.4,
+    "lufs": -24.0
+   },
+   "variantes": 4,
+   "respaldo": "paso_arena"
+  },
+  {
+   "clave": "paso_barro",
+   "categoria": "efectos",
+   "grupo": "Movimiento",
+   "bucle": false,
+   "descripcion": "Pasos sobre barro: chapoteo pegajoso.",
+   "receta": "pasos sobre barro",
+   "params": {
+    "duracion": 0.4,
+    "lufs": -24.0
+   },
+   "variantes": 4,
+   "respaldo": "paso_tierra"
+  },
+  {
+   "clave": "paso_escombros",
+   "categoria": "efectos",
+   "grupo": "Movimiento",
+   "bucle": false,
+   "descripcion": "Pasos sobre cascotes y cristales.",
+   "receta": "pasos sobre escombros y cristales",
+   "params": {
+    "duracion": 0.4,
+    "lufs": -24.0
+   },
+   "variantes": 4,
+   "respaldo": "paso_piedra"
+  },
+  {
+   "clave": "amb_selva",
+   "categoria": "ambiente",
+   "grupo": "Ambiente",
+   "bucle": true,
+   "descripcion": "Selva tropical: aves, insectos y hojas que gotean.",
+   "receta": "selva tropical con aves e insectos",
+   "params": {
+    "duracion": 20.0,
+    "lufs": -26.0
+   },
+   "variantes": 1,
+   "respaldo": "amb_bosque"
+  },
+  {
+   "clave": "amb_nieve",
+   "categoria": "ambiente",
+   "grupo": "Ambiente",
+   "bucle": true,
+   "descripcion": "Bosque nevado en invierno: viento frío entre pinos y silencio.",
+   "receta": "viento invernal en un bosque nevado",
+   "params": {
+    "duracion": 20.0,
+    "lufs": -27.0
+   },
+   "variantes": 1,
+   "respaldo": "amb_bosque"
+  },
+  {
+   "clave": "amb_ruinas",
+   "categoria": "ambiente",
+   "grupo": "Ambiente",
+   "bucle": true,
+   "descripcion": "Ciudad en ruinas: viento entre paredes rotas, cascotes que caen y fuegos lejanos.",
+   "receta": "ciudad en ruinas con viento y escombros",
+   "params": {
+    "duracion": 20.0,
+    "lufs": -26.0
+   },
+   "variantes": 1,
+   "respaldo": "amb_pueblo"
+  },
+  {
+   "clave": "amb_montana",
+   "categoria": "ambiente",
+   "grupo": "Ambiente",
+   "bucle": true,
+   "descripcion": "Montaña: viento en las laderas y eco.",
+   "receta": "viento de montaña",
+   "params": {
+    "duracion": 20.0,
+    "lufs": -27.0
+   },
+   "variantes": 1,
+   "respaldo": "amb_campo"
+  },
+  {
+   "clave": "amb_volcan",
+   "categoria": "ambiente",
+   "grupo": "Ambiente",
+   "bucle": true,
+   "descripcion": "Isla volcánica: olas pesadas y viento sobre arena negra.",
+   "receta": "olas sobre playa volcánica y viento",
+   "params": {
+    "duracion": 20.0,
+    "lufs": -26.0
+   },
+   "variantes": 1,
+   "respaldo": "amb_playa"
+  },
+  {
+   "clave": "clamor_eeuu",
+   "categoria": "efectos",
+   "grupo": "Voces",
+   "bucle": false,
+   "descripcion": "Gritos de soldados estadounidenses o británicos al cargar.",
+   "receta": "grupo de soldados gritando al atacar",
+   "params": {
+    "duracion": 2.0,
+    "lufs": -18.0
+   },
+   "variantes": 2,
+   "opcional": true
+  },
+  {
+   "clave": "clamor_uk",
+   "categoria": "efectos",
+   "grupo": "Voces",
+   "bucle": false,
+   "descripcion": "Gritos de soldados británicos al cargar.",
+   "receta": "grupo de soldados gritando al atacar",
+   "params": {
+    "duracion": 2.0,
+    "lufs": -18.0
+   },
+   "variantes": 2,
+   "opcional": true
+  },
+  {
+   "clave": "clamor_urss",
+   "categoria": "efectos",
+   "grupo": "Voces",
+   "bucle": false,
+   "descripcion": "El «¡Urá!» de la infantería soviética al cargar.",
+   "receta": "grupo de soldados gritando hurra al atacar",
+   "params": {
+    "duracion": 2.5,
+    "lufs": -18.0
+   },
+   "variantes": 2,
+   "opcional": true
+  },
+  {
+   "clave": "clamor_alemania",
+   "categoria": "efectos",
+   "grupo": "Voces",
+   "bucle": false,
+   "descripcion": "Órdenes y gritos de soldados alemanes.",
+   "receta": "grupo de soldados gritando al atacar",
+   "params": {
+    "duracion": 2.0,
+    "lufs": -18.0
+   },
+   "variantes": 2,
+   "opcional": true
+  },
+  {
+   "clave": "clamor_japon",
+   "categoria": "efectos",
+   "grupo": "Voces",
+   "bucle": false,
+   "descripcion": "El «¡Banzai!» de la carga japonesa.",
+   "receta": "grupo de soldados gritando banzai al cargar",
+   "params": {
+    "duracion": 2.5,
+    "lufs": -18.0
+   },
+   "variantes": 2,
+   "opcional": true
+  },
+  {
+   "clave": "clamor_italia",
+   "categoria": "efectos",
+   "grupo": "Voces",
+   "bucle": false,
+   "descripcion": "Gritos de soldados italianos.",
+   "receta": "grupo de soldados gritando al atacar",
+   "params": {
+    "duracion": 2.0,
+    "lufs": -18.0
+   },
+   "variantes": 2,
+   "opcional": true
+  },
+  {
+   "clave": "disparo_m16",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Disparo del M16: chasquido agudo y seco del 5,56.",
+   "receta": "disparo de fusil de asalto M16, chasquido agudo",
+   "params": {
+    "duracion": 0.6,
+    "lufs": -14.5
+   },
+   "variantes": 3,
+   "respaldo": "disparo_ametralladora"
+  },
+  {
+   "clave": "recarga_m16",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Recarga del M16: cargador fuera, cargador dentro y el golpe del botón del cerrojo.",
+   "receta": "recarga de fusil de asalto",
+   "params": {
+    "duracion": 1.8,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "recarga_ametralladora"
+  },
+  {
+   "clave": "disparo_m14",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Disparo del M14: estampido potente del 7,62.",
+   "receta": "disparo_rifle",
+   "params": {
+    "duracion": 1.2,
+    "lufs": -14.0
+   },
+   "variantes": 3,
+   "respaldo": "disparo_fusil"
+  },
+  {
+   "clave": "disparo_m60",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Ráfaga de la M60: golpes graves y pausados.",
+   "receta": "disparo_ametralladora",
+   "params": {
+    "duracion": 0.7,
+    "lufs": -13.5,
+    "tono": -0.2
+   },
+   "variantes": 3,
+   "respaldo": "disparo_ametralladora_pesada"
+  },
+  {
+   "clave": "disparo_m79",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "El «bloop» hueco del lanzagranadas M79.",
+   "receta": "disparo de lanzagranadas, golpe hueco",
+   "params": {
+    "duracion": 0.8,
+    "lufs": -15.0
+   },
+   "variantes": 2,
+   "respaldo": "disparo_mortero_ligero"
+  },
+  {
+   "clave": "recarga_m79",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Recarga del M79: abrir el arma, sacar la vaina y meter la granada.",
+   "receta": "arma de cañón basculante que se abre y se cierra",
+   "params": {
+    "duracion": 1.8,
+    "lufs": -19.0
+   },
+   "variantes": 1,
+   "respaldo": "recarga_fusil"
+  },
+  {
+   "clave": "disparo_ak47",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Disparo del AK-47: estampido grave, áspero y con eco.",
+   "receta": "disparo de fusil de asalto AK-47, grave y áspero",
+   "params": {
+    "duracion": 0.6,
+    "lufs": -14.0
+   },
+   "variantes": 3,
+   "respaldo": "disparo_ametralladora"
+  },
+  {
+   "clave": "recarga_ak47",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Recarga del AK-47: el cargador curvo que se balancea y la palanca que se monta de golpe.",
+   "receta": "recarga de fusil de asalto AK",
+   "params": {
+    "duracion": 2.0,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "recarga_ametralladora"
+  },
+  {
+   "clave": "disparo_sks",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Disparo de la SKS.",
+   "receta": "disparo_rifle",
+   "params": {
+    "duracion": 1.0,
+    "lufs": -14.5,
+    "tono": 0.15
+   },
+   "variantes": 3,
+   "respaldo": "disparo_fusil"
+  },
+  {
+   "clave": "disparo_rpd",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Ráfaga de la RPD.",
+   "receta": "disparo_ametralladora",
+   "params": {
+    "duracion": 0.55,
+    "lufs": -14.0,
+    "tono": 0.1
+   },
+   "variantes": 3,
+   "respaldo": "disparo_ametralladora"
+  },
+  {
+   "clave": "disparo_rpg",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "RPG: un estampido seco y el silbido del cohete que se enciende.",
+   "receta": "disparo de lanzagranadas RPG con silbido de cohete",
+   "params": {
+    "duracion": 1.8,
+    "lufs": -13.0
+   },
+   "variantes": 2,
+   "respaldo": "disparo_lanzacohetes"
+  },
+  {
+   "clave": "disparo_dshk",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "La DShK: golpes muy graves y lentos de 12,7 milímetros.",
+   "receta": "disparo_ametralladora",
+   "params": {
+    "duracion": 0.8,
+    "lufs": -13.0,
+    "tono": -0.5
+   },
+   "variantes": 3,
+   "respaldo": "disparo_ametralladora_pesada"
+  },
+  {
+   "clave": "disparo_minigun",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "La ametralladora rotativa: un zumbido continuo como una sierra.",
+   "receta": "ametralladora rotativa minigun, zumbido continuo",
+   "params": {
+    "duracion": 0.5,
+    "lufs": -13.0
+   },
+   "variantes": 2,
+   "respaldo": "disparo_ametralladora_pesada"
+  },
+  {
+   "clave": "cohetes_aire",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": false,
+   "descripcion": "Cohetes de aviación que salen silbando.",
+   "receta": "cohete que despega silbando",
+   "params": {
+    "duracion": 1.2,
+    "lufs": -13.0
+   },
+   "variantes": 3,
+   "respaldo": "cohetes_salva"
+  },
+  {
+   "clave": "explosion_napalm",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Napalm: una explosión sorda y una ola de fuego que ruge.",
+   "receta": "explosión de napalm, fuego que ruge",
+   "params": {
+    "duracion": 4.0,
+    "lufs": -11.0
+   },
+   "variantes": 2,
+   "respaldo": "explosion_bomba"
+  },
+  {
+   "clave": "incendio",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": true,
+   "descripcion": "Un gran incendio que crepita y ruge.",
+   "receta": "gran incendio crepitando",
+   "params": {
+    "duracion": 6.0,
+    "lufs": -16.0
+   },
+   "variantes": 1,
+   "respaldo": "fuego"
+  },
+  {
+   "clave": "explosion_claymore",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Explosión de una mina direccional: un estallido seco y metralla que barre.",
+   "receta": "explosión seca con metralla",
+   "params": {
+    "duracion": 2.0,
+    "lufs": -12.0
+   },
+   "variantes": 2,
+   "respaldo": "explosion_mina"
+  },
+  {
+   "clave": "trampa_colocar",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Preparar una trampa: tierra que se excava y hojas.",
+   "receta": "cavar tierra y colocar hojas",
+   "params": {
+    "duracion": 1.5,
+    "lufs": -22.0
+   },
+   "variantes": 1,
+   "respaldo": "mina_colocar"
+  },
+  {
+   "clave": "trampa_punji",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Caer en una trampa de estacas: crujido de ramas y un golpe.",
+   "receta": "ramas que se rompen y caída en un hoyo",
+   "params": {
+    "duracion": 1.2,
+    "lufs": -16.0
+   },
+   "variantes": 2,
+   "respaldo": "dolor"
+  },
+  {
+   "clave": "tunel_derrumbe",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Un túnel que se derrumba: tierra que cae.",
+   "receta": "derrumbe de tierra",
+   "params": {
+    "duracion": 3.0,
+    "lufs": -15.0
+   },
+   "variantes": 1,
+   "respaldo": "explosion_carga"
+  },
+  {
+   "clave": "motor_helicoptero",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "El helicóptero Huey: el «whop-whop» de sus dos palas y la turbina.",
+   "receta": "helicóptero de dos palas, rotor whop whop y turbina",
+   "params": {
+    "duracion": 4.0,
+    "lufs": -15.0
+   },
+   "variantes": 1,
+   "respaldo": "motor_bombardero"
+  },
+  {
+   "clave": "motor_helicoptero_ataque",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Helicóptero de ataque: rotor rápido y turbina aguda.",
+   "receta": "helicóptero de ataque, rotor y turbina",
+   "params": {
+    "duracion": 4.0,
+    "lufs": -15.0
+   },
+   "variantes": 1,
+   "respaldo": "motor_helicoptero"
+  },
+  {
+   "clave": "motor_reaccion",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Reactor: el rugido de la turbina, que llega después de que haya pasado.",
+   "receta": "rugido de avión a reacción",
+   "params": {
+    "duracion": 4.0,
+    "lufs": -14.0
+   },
+   "variantes": 1,
+   "respaldo": "motor_caza"
+  },
+  {
+   "clave": "motor_m113",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Motor diésel y orugas del M113.",
+   "receta": "motor diesel de transporte blindado con orugas",
+   "params": {
+    "duracion": 4.0,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "motor_blindado"
+  },
+  {
+   "clave": "motor_pbr",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Patrullera fluvial: motores diésel y el chorro de agua.",
+   "receta": "lancha rápida de río",
+   "params": {
+    "duracion": 4.0,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "motor_lancha"
+  },
+  {
+   "clave": "motor_barca",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Motor pequeño de una barca de madera, de cola larga.",
+   "receta": "motor pequeño de barca",
+   "params": {
+    "duracion": 3.0,
+    "lufs": -20.0
+   },
+   "variantes": 1,
+   "respaldo": "motor_lancha"
+  },
+  {
+   "clave": "amb_arrozal",
+   "categoria": "ambiente",
+   "grupo": "Ambiente",
+   "bucle": true,
+   "descripcion": "Arrozales: agua quieta, ranas, insectos y algún búfalo lejano.",
+   "receta": "arrozal con ranas e insectos",
+   "params": {
+    "duracion": 20.0,
+    "lufs": -26.0
+   },
+   "variantes": 1,
+   "respaldo": "amb_campo"
+  },
+  {
+   "clave": "amb_monzon",
+   "categoria": "ambiente",
+   "grupo": "Ambiente",
+   "bucle": true,
+   "descripcion": "Lluvia monzónica sobre la selva.",
+   "receta": "lluvia tropical intensa sobre hojas",
+   "params": {
+    "duracion": 20.0,
+    "lufs": -24.0
+   },
+   "variantes": 1,
+   "respaldo": "amb_lluvia"
+  },
+  {
+   "clave": "paso_agua_arrozal",
+   "categoria": "efectos",
+   "grupo": "Movimiento",
+   "bucle": false,
+   "descripcion": "Pasos por el agua de un arrozal.",
+   "receta": "pasos en agua poco profunda con barro",
+   "params": {
+    "duracion": 0.5,
+    "lufs": -24.0
+   },
+   "variantes": 4,
+   "respaldo": "paso_agua"
+  },
+  {
+   "clave": "clamor_vietnam_norte",
+   "categoria": "efectos",
+   "grupo": "Voces",
+   "bucle": false,
+   "descripcion": "Órdenes y gritos de asalto en vietnamita.",
+   "receta": "grupo de soldados gritando al atacar",
+   "params": {
+    "duracion": 2.0,
+    "lufs": -18.0
+   },
+   "variantes": 2,
+   "opcional": true
+  },
+  {
+   "clave": "clamor_viet_cong",
+   "categoria": "efectos",
+   "grupo": "Voces",
+   "bucle": false,
+   "descripcion": "Gritos de guerrilleros en vietnamita.",
+   "receta": "grupo de soldados gritando al atacar",
+   "params": {
+    "duracion": 2.0,
+    "lufs": -18.0
+   },
+   "variantes": 2,
+   "opcional": true
+  },
+  {
+   "clave": "clamor_vietnam_sur",
+   "categoria": "efectos",
+   "grupo": "Voces",
+   "bucle": false,
+   "descripcion": "Órdenes de soldados survietnamitas.",
+   "receta": "grupo de soldados gritando al atacar",
+   "params": {
+    "duracion": 2.0,
+    "lufs": -18.0
+   },
+   "variantes": 2,
+   "opcional": true
+  },
+  {
+   "clave": "clamor_francia",
+   "categoria": "efectos",
+   "grupo": "Voces",
+   "bucle": false,
+   "descripcion": "Órdenes y gritos en francés.",
+   "receta": "grupo de soldados gritando al atacar",
+   "params": {
+    "duracion": 2.0,
+    "lufs": -18.0
+   },
+   "variantes": 2,
+   "opcional": true
+  },
+  {
+   "clave": "baston_solido",
+   "categoria": "navegacion",
+   "grupo": "Orientación (señales fijas)",
+   "bucle": false,
+   "descripcion": "Bastón: obstáculo sólido (muro, roca, edificio) en esa dirección.",
+   "sintetico": true
+  },
+  {
+   "clave": "baston_blando",
+   "categoria": "navegacion",
+   "grupo": "Orientación (señales fijas)",
+   "bucle": false,
+   "descripcion": "Bastón: obstáculo que se puede atravesar o saltar (seto, alambrada, arbustos).",
+   "sintetico": true
+  },
+  {
+   "clave": "baston_libre",
+   "categoria": "navegacion",
+   "grupo": "Orientación (señales fijas)",
+   "bucle": false,
+   "descripcion": "Bastón: espacio libre en esa dirección.",
+   "sintetico": true
+  },
+  {
+   "clave": "baston_agua",
+   "categoria": "navegacion",
+   "grupo": "Orientación (señales fijas)",
+   "bucle": false,
+   "descripcion": "Bastón: agua o desnivel peligroso en esa dirección.",
+   "sintetico": true
+  },
+  {
+   "clave": "borde_cerca",
+   "categoria": "navegacion",
+   "grupo": "Orientación (señales fijas)",
+   "bucle": false,
+   "descripcion": "Te acercas a un borde peligroso: desnivel fuerte o agua profunda delante.",
+   "sintetico": true
+  },
+  {
+   "clave": "zona_entrar",
+   "categoria": "navegacion",
+   "grupo": "Orientación (señales fijas)",
+   "bucle": false,
+   "descripcion": "Entras en una zona con nombre del mapa: un pueblo, una cota, una playa.",
+   "sintetico": true
+  },
+  {
+   "clave": "se_puede",
+   "categoria": "navegacion",
+   "grupo": "Orientación (señales fijas)",
+   "bucle": false,
+   "descripcion": "Aquí se puede: saltar un muro bajo, tumbarse en una zanja, entrar por una ventana o una puerta.",
+   "sintetico": true
+  },
+  {
+   "clave": "escaner_ping",
+   "categoria": "navegacion",
+   "grupo": "Orientación (señales fijas)",
+   "bucle": false,
+   "descripcion": "Escáner direccional: eco de lo que hay en la dirección que apuntas.",
+   "sintetico": true
+  },
+  {
+   "clave": "te_han_visto",
+   "categoria": "navegacion",
+   "grupo": "Avisos de combate",
+   "bucle": false,
+   "descripcion": "Un enemigo te ha visto: un soplo tenso que sale del lado de quien te observa.",
+   "sintetico": true
+  },
+  {
+   "clave": "te_apuntan",
+   "categoria": "navegacion",
+   "grupo": "Avisos de combate",
+   "bucle": false,
+   "descripcion": "Un tirador, un cañón o un antiaéreo te está apuntando: un pitido fino y lejano.",
+   "sintetico": true
+  },
+  {
+   "clave": "fijacion_perdida",
+   "categoria": "navegacion",
+   "grupo": "Avisos de combate",
+   "bucle": false,
+   "descripcion": "Ayuda de puntería: el blanco fijado se ha perdido.",
+   "sintetico": true
+  },
+  {
+   "clave": "blanco_distancia",
+   "categoria": "navegacion",
+   "grupo": "Avisos de combate",
+   "bucle": false,
+   "descripcion": "Ayuda de puntería: tono de distancia al blanco; más rápido y agudo cuanto más cerca.",
+   "sintetico": true
+  },
+  {
+   "clave": "sangrado",
+   "categoria": "navegacion",
+   "grupo": "Avisos de combate",
+   "bucle": false,
+   "descripcion": "Estás sangrando: véndate antes de que te quedes sin vida.",
+   "sintetico": true
+  },
+  {
+   "clave": "campo_blanco",
+   "categoria": "efectos",
+   "grupo": "Aprender: campo de tiro y retos",
+   "bucle": false,
+   "respaldo": "impacto_chapa",
+   "descripcion": "Campo de tiro: el blanco suena desde su sitio, un golpe metálico corto que se repite. Gira hasta tenerlo delante y dispara.",
+   "receta": {
+    "familia": "golpe",
+    "params": {
+     "material": "acero",
+     "forma": "placa",
+     "tamano": 0.3,
+     "impactor": "madera",
+     "fuerza": 0.5
+    }
+   },
+   "params": {
+    "duracion": 0.35,
+    "lufs": -18.0
+   }
+  },
+  {
+   "clave": "campo_acierto",
+   "categoria": "interfaz",
+   "grupo": "Aprender: campo de tiro y retos",
+   "bucle": false,
+   "respaldo": "diana",
+   "descripcion": "Campo de tiro: has dado al blanco; la placa de acero suena y cae.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "golpe",
+       "params": {
+        "material": "acero",
+        "forma": "placa",
+        "tamano": 0.35,
+        "impactor": "acero",
+        "fuerza": 0.9
+       },
+       "g": 0.9
+      },
+      {
+       "t": 0.2,
+       "familia": "caida",
+       "params": {
+        "material": "acero",
+        "forma": "placa",
+        "tamano": 0.35,
+        "masa": 2.0,
+        "superficie": "tierra",
+        "altura": 0.5
+       },
+       "dur": 0.8,
+       "g": 0.7
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 1.1,
+    "lufs": -18.0
+   }
+  },
+  {
+   "clave": "campo_fallo",
+   "categoria": "efectos",
+   "grupo": "Aprender: campo de tiro y retos",
+   "bucle": false,
+   "respaldo": "impacto_tierra",
+   "descripcion": "Campo de tiro: la bala da en la tierra, fuera del blanco.",
+   "receta": "balazo_fisico_tierra",
+   "params": {
+    "duracion": 0.7,
+    "lufs": -17.0
+   }
+  },
+  {
+   "clave": "reto_correcto",
+   "categoria": "interfaz",
+   "grupo": "Aprender: campo de tiro y retos",
+   "bucle": false,
+   "respaldo": "mision_hecho",
+   "descripcion": "Retos de oído: respuesta correcta.",
+   "receta": {
+    "familia": "melodia",
+    "params": {
+     "instrumento": "glock",
+     "notas": "76,83",
+     "tempo": 0.08
+    }
+   },
+   "params": {
+    "duracion": 0.5,
+    "lufs": -18.0
+   }
+  },
+  {
+   "clave": "reto_incorrecto",
+   "categoria": "interfaz",
+   "grupo": "Aprender: campo de tiro y retos",
+   "bucle": false,
+   "respaldo": "ui_error",
+   "descripcion": "Retos de oído: respuesta equivocada.",
+   "receta": {
+    "familia": "melodia",
+    "params": {
+     "instrumento": "glock",
+     "notas": "64,60",
+     "tempo": 0.12
+    }
+   },
+   "params": {
+    "duracion": 0.6,
+    "lufs": -18.0
+   }
+  },
+  {
+   "clave": "medalla",
+   "categoria": "interfaz",
+   "grupo": "Aprender: campo de tiro y retos",
+   "bucle": false,
+   "respaldo": "victoria",
+   "descripcion": "Has ganado una medalla en el campo de tiro o en un reto de oído.",
+   "receta": {
+    "familia": "melodia",
+    "params": {
+     "instrumento": "glock",
+     "notas": "72,76,79,84,88",
+     "tempo": 0.09
+    }
+   },
+   "params": {
+    "duracion": 1.4,
+    "lufs": -18.0
+   }
+  },
+  {
+   "clave": "artilleria_salida",
+   "categoria": "efectos",
+   "grupo": "Mando y logística",
+   "bucle": false,
+   "descripcion": "Salida lejana de una batería: los cañones propios disparan la artillería que ha pedido el comandante.",
+   "receta": "salva lejana de varios cañones de artillería disparando, retumbo",
+   "params": {
+    "duracion": 3.0,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "canon_artilleria"
+  },
+  {
+   "clave": "humo_bote",
+   "categoria": "efectos",
+   "grupo": "Mando y logística",
+   "bucle": false,
+   "descripcion": "Botes de humo que caen y sisean: empieza una cortina de humo.",
+   "receta": "botes de humo cayendo y siseando al soltar humo",
+   "params": {
+    "duracion": 3.0,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "granada_cae"
+  },
+  {
+   "clave": "avion_reconocimiento",
+   "categoria": "efectos",
+   "grupo": "Mando y logística",
+   "bucle": false,
+   "descripcion": "Pasada de un avión de reconocimiento a gran altura.",
+   "receta": "avión de hélice pasando alto, efecto doppler suave",
+   "params": {
+    "duracion": 6.0,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "avion_pasada"
+  },
+  {
+   "clave": "foto_reconocimiento",
+   "categoria": "interfaz",
+   "grupo": "Mando y logística",
+   "bucle": false,
+   "descripcion": "Llega la foto del avión de reconocimiento: obturador y papel.",
+   "receta": "obturador de cámara antigua y papel fotográfico",
+   "params": {
+    "duracion": 1.0,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "papeles"
+  },
+  {
+   "clave": "suministros_caida",
+   "categoria": "efectos",
+   "grupo": "Mando y logística",
+   "bucle": false,
+   "descripcion": "Caja de suministros que baja en paracaídas y golpea el suelo.",
+   "receta": "caja de madera con paracaídas que golpea el suelo",
+   "params": {
+    "duracion": 2.5,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "paracaidas_abrir"
+  },
+  {
+   "clave": "refuerzos_camiones",
+   "categoria": "interfaz",
+   "grupo": "Mando y logística",
+   "bucle": false,
+   "descripcion": "Llegan refuerzos: camiones con tropas.",
+   "receta": "convoy de camiones militares que llega, motores y frenos",
+   "params": {
+    "duracion": 4.0,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "motor_camion"
+  },
+  {
+   "clave": "radio_corte",
+   "categoria": "interfaz",
+   "grupo": "Mando y logística",
+   "bucle": false,
+   "descripcion": "La radio se corta: estática brusca. La petición no ha llegado.",
+   "receta": "radio militar cortándose con estática brusca",
+   "params": {
+    "duracion": 1.0,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "radio_off"
+  },
+  {
+   "clave": "radio_estatica",
+   "categoria": "interfaz",
+   "grupo": "Mando y logística",
+   "bucle": false,
+   "descripcion": "Estática de radio: se ha perdido el contacto con un puesto.",
+   "receta": "estática de radio militar",
+   "params": {
+    "duracion": 1.5,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "radio_off"
+  },
+  {
+   "clave": "reunion_colocar",
+   "categoria": "efectos",
+   "grupo": "Mando y logística",
+   "bucle": false,
+   "descripcion": "Se clava el punto de reunión: mochila y estaca en el suelo.",
+   "receta": "mochila que cae al suelo, mazo clavando una estaca",
+   "params": {
+    "duracion": 1.2,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "mina_colocar"
+  },
+  {
+   "clave": "reunion_perdida",
+   "categoria": "interfaz",
+   "grupo": "Mando y logística",
+   "bucle": false,
+   "descripcion": "Aviso de punto de reunión perdido: hay enemigos cerca de él.",
+   "receta": {"familia": "melodia", "params": {"instrumento": "piezo", "notas": "84,79", "tempo": 0.18}},
+   "params": {
+    "duracion": 1.0,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "bandera_perdida"
+  },
+  {
+   "clave": "pala_cavar",
+   "categoria": "efectos",
+   "grupo": "Mando y logística",
+   "bucle": false,
+   "descripcion": "Pala que cava y llena sacos: alguien construye una fortificación.",
+   "receta": "pala cavando tierra y llenando un saco",
+   "params": {
+    "duracion": 1.5,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "arrastrarse"
+  },
+  {
+   "clave": "martillo_estacas",
+   "categoria": "efectos",
+   "grupo": "Mando y logística",
+   "bucle": false,
+   "descripcion": "Martillo sobre estacas y alambre: alguien construye una alambrada o un nido.",
+   "receta": "martillo clavando estacas de madera y alambre tenso",
+   "params": {
+    "duracion": 1.5,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "reparar"
+  },
+  {
+   "clave": "obra_progreso",
+   "categoria": "interfaz",
+   "grupo": "Mando y logística",
+   "bucle": false,
+   "descripcion": "Tono de progreso de la obra: sube de tono a medida que avanza.",
+   "receta": {"familia": "melodia", "params": {"instrumento": "marimba", "notas": "72", "tempo": 0.1}},
+   "params": {
+    "duracion": 0.25,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "ui_ajuste"
+  },
+  {
+   "clave": "obra_terminada",
+   "categoria": "interfaz",
+   "grupo": "Mando y logística",
+   "bucle": false,
+   "descripcion": "Obra terminada.",
+   "receta": {"familia": "secuencia", "params": {"eventos": [{"t": 0, "familia": "golpe", "params": {"material": "madera", "forma": "barra", "tamano": 0.3, "impactor": "acero", "fuerza": 0.9}, "g": 0.9}, {"t": 0.25, "familia": "melodia", "params": {"instrumento": "marimba", "notas": "72,79", "tempo": 0.1}, "dur": 0.7, "g": 0.6}], "sala": "ninguno", "mezcla_sala": 0.2}},
+   "params": {
+    "duracion": 1.0,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "ui_aceptar"
+  },
+  {
+   "clave": "estructura_derrumbe",
+   "categoria": "efectos",
+   "grupo": "Mando y logística",
+   "bucle": false,
+   "descripcion": "Una pared o un muro se derrumba: ladrillos y escombros que caen.",
+   "receta": "derrumbe_muro",
+   "params": {
+    "duracion": 3.0,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "explosion_objetivo"
+  },
+  {
+   "clave": "suministro_descarga",
+   "categoria": "interfaz",
+   "grupo": "Mando y logística",
+   "bucle": false,
+   "descripcion": "Se descargan cajas de suministro del camión.",
+   "receta": "cajas de madera descargadas de un camión",
+   "params": {
+    "duracion": 1.5,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "municion"
+  },
+  {
+   "clave": "bengala_disparo",
+   "categoria": "efectos",
+   "grupo": "Mando y logística",
+   "bucle": false,
+   "descripcion": "Disparo de una pistola de bengalas.",
+   "receta": "pistola de bengalas disparando, silbido ascendente",
+   "params": {
+    "duracion": 1.5,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "disparo_pistola"
+  },
+  {
+   "clave": "bengala_arde",
+   "categoria": "efectos",
+   "grupo": "Mando y logística",
+   "bucle": false,
+   "descripcion": "Bengala ardiendo en el cielo: chisporroteo mientras ilumina la zona.",
+   "receta": "bengala de magnesio ardiendo y chisporroteando",
+   "params": {
+    "duracion": 6.0,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "fuego"
+  },
+  {
+   "clave": "detector_encender",
+   "categoria": "interfaz",
+   "grupo": "Mando y logística",
+   "bucle": false,
+   "descripcion": "Se enciende o se apaga el detector de minas.",
+   "receta": "interruptor_baquelita",
+   "params": {
+    "duracion": 0.6,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "radio_on"
+  },
+  {
+   "clave": "detector_pitido",
+   "categoria": "interfaz",
+   "grupo": "Mando y logística",
+   "bucle": false,
+   "descripcion": "Pitido del detector de minas: más agudo cuanto más cerca está la mina.",
+   "receta": "pitido corto de detector de metales",
+   "params": {
+    "duracion": 0.2,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "sensor_proximidad"
+  },
+  {
+   "clave": "secreto",
+   "categoria": "interfaz",
+   "grupo": "Mando y logística",
+   "bucle": false,
+   "descripcion": "Has encontrado un secreto: un documento o un lugar histórico.",
+   "receta": "papeles que se despliegan y una nota musical suave",
+   "params": {
+    "duracion": 1.5,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "papeles"
+  },
+  {
+   "clave": "refuerzo_tren",
+   "categoria": "efectos",
+   "grupo": "Mando y logística",
+   "bucle": false,
+   "descripcion": "Llega un tren blindado: traqueteo de vías y silbato.",
+   "receta": "tren blindado de vapor acercándose, silbato y traqueteo",
+   "params": {
+    "duracion": 8.0,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "motor_tanque_pesado"
+  },
+  {
+   "clave": "refuerzo_acorazado",
+   "categoria": "efectos",
+   "grupo": "Mando y logística",
+   "bucle": false,
+   "descripcion": "Un acorazado abre fuego desde la costa: andanadas lejanas.",
+   "receta": "andanadas lejanas de cañones navales de acorazado",
+   "params": {
+    "duracion": 6.0,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "canon_naval"
+  },
+  {
+   "clave": "refuerzo_bombarderos",
+   "categoria": "efectos",
+   "grupo": "Mando y logística",
+   "bucle": false,
+   "descripcion": "Una formación de bombarderos que se acerca.",
+   "receta": "formación de bombarderos de hélice acercándose, rugido grave",
+   "params": {
+    "duracion": 8.0,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "motor_bombardero"
+  },
+  {
+   "clave": "refuerzo_b52",
+   "categoria": "efectos",
+   "grupo": "Mando y logística",
+   "bucle": false,
+   "descripcion": "Bombarderos B-52 a gran altura: un rugido lejano y la alfombra de bombas.",
+   "receta": "rugido lejano de reactores a gran altura y bombardeo en alfombra",
+   "params": {
+    "duracion": 8.0,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "motor_reaccion"
+  },
+  {
+   "clave": "refuerzo_artilleria",
+   "categoria": "efectos",
+   "grupo": "Mando y logística",
+   "bucle": false,
+   "descripcion": "Artillería pesada o lanzacohetes que abre fuego desde lejos.",
+   "receta": "salva de cohetes o cañones pesados lejanos",
+   "params": {
+    "duracion": 5.0,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "cohetes_salva"
+  },
+  {
+   "clave": "voz_hablar",
+   "categoria": "interfaz",
+   "grupo": "Red y comunidad",
+   "bucle": false,
+   "descripcion": "Abres el micrófono del chat de voz para hablar a los cercanos: un clic corto.",
+   "receta": "ui_metal_enviar",
+   "params": {
+    "duracion": 0.25,
+    "lufs": -22.0
+   },
+   "respaldo": "ui_aceptar"
+  },
+  {
+   "clave": "voz_soltar",
+   "categoria": "interfaz",
+   "grupo": "Red y comunidad",
+   "bucle": false,
+   "descripcion": "Cierras el micrófono del chat de voz.",
+   "receta": "radio_pitido_fin_mensaje",
+   "params": {
+    "duracion": 0.25,
+    "lufs": -22.0
+   },
+   "respaldo": "ui_cancelar"
+  },
+  {
+   "clave": "votacion_abierta",
+   "categoria": "interfaz",
+   "grupo": "Red y comunidad",
+   "bucle": false,
+   "descripcion": "Empieza la votación del siguiente mapa.",
+   "receta": "radio_pitido_fin_mensaje",
+   "params": {
+    "duracion": 0.6,
+    "lufs": -18.0,
+    "tono": 3.0
+   },
+   "respaldo": "chat"
+  },
+  {
+   "clave": "oleada_llega",
+   "categoria": "interfaz",
+   "grupo": "Red y comunidad",
+   "bucle": false,
+   "descripcion": "Cooperativo: llega una oleada enemiga.",
+   "receta": {
+    "familia": "sirena_mecanica",
+    "params": {
+     "puertos": 10,
+     "rpm_max": 3000,
+     "subida_s": 1.0,
+     "bajada_s": 1.0,
+     "ciclos": 1
+    }
+   },
+   "params": {
+    "duracion": 2.5,
+    "lufs": -18.0
+   },
+   "respaldo": "alarma_enemiga"
+  },
+  {
+   "clave": "aviso_admin",
+   "categoria": "interfaz",
+   "grupo": "Red y comunidad",
+   "bucle": false,
+   "descripcion": "Mensaje del administrador del servidor.",
+   "receta": "radio_pitido_fin_mensaje",
+   "params": {
+    "duracion": 0.5,
+    "lufs": -18.0,
+    "tono": -3.0
+   },
+   "respaldo": "chat"
+  }
+ ]
+}

@@ -1,0 +1,201 @@
+{
+ "circunstancia": "victoria",
+ "nombre": "se_himno_lento",
+ "descripcion": "Himno lento en mi bemol mayor: coral de metales y cuerdas, sin redobles, como al final de un noticiario de la liberación.",
+ "tempo": 60,
+ "tonica": 39,
+ "modo": "JONICO",
+ "compas": 4,
+ "pasos": [
+  [
+   "prog",
+   [
+    [
+     [
+      0,
+      "d"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      4,
+      "d"
+     ],
+     [
+      5,
+      "m"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      4,
+      "sus4"
+     ],
+     [
+      4,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ]
+    ]
+   ]
+  ],
+  [
+   "capa_pad",
+   [
+    0,
+    8
+   ],
+   {
+    "inst": "metales",
+    "lo": 51,
+    "hi": 67,
+    "n": 4,
+    "vel": [
+     0.35,
+     0.5
+    ],
+    "ataque": 0.4,
+    "rel": 0.6
+   }
+  ],
+  [
+   "capa_pad",
+   [
+    0,
+    9
+   ],
+   {
+    "lo": 55,
+    "hi": 72,
+    "n": 4,
+    "vel": 0.4,
+    "ataque": 0.8
+   }
+  ],
+  [
+   "capa_bajo",
+   [
+    0,
+    9
+   ],
+   {
+    "lo": 27,
+    "vel": 0.45,
+    "ataque": 0.4,
+    "rel": 1.5
+   }
+  ],
+  [
+   "capa_melodia",
+   [
+    0,
+    8
+   ],
+   {
+    "inst": "trompa",
+    "lo": 58,
+    "hi": 70,
+    "vel": 0.5,
+    "estilo": "lento",
+    "frase": 4
+   }
+  ],
+  [
+   "nota",
+   [
+    "timbal",
+    28,
+    0.5,
+    39,
+    0.4
+   ]
+  ],
+  [
+   "redoble_timbal",
+   [
+    30,
+    2,
+    0.1,
+    0.45
+   ]
+  ],
+  [
+   "nota",
+   [
+    "metales",
+    32,
+    6,
+    51,
+    0.5
+   ],
+   {
+    "rel": 1.5
+   }
+  ],
+  [
+   "nota",
+   [
+    "metales",
+    32,
+    6,
+    58,
+    0.5
+   ],
+   {
+    "rel": 1.5
+   }
+  ],
+  [
+   "nota",
+   [
+    "metales",
+    32,
+    6,
+    63,
+    0.5
+   ],
+   {
+    "rel": 1.5
+   }
+  ],
+  [
+   "nota",
+   [
+    "violines",
+    32,
+    7,
+    70,
+    0.45
+   ],
+   {
+    "rel": 2.0
+   }
+  ],
+  [
+   "nota",
+   [
+    "timbal",
+    32,
+    0.5,
+    39,
+    0.55
+   ]
+  ]
+ ],
+ "ajustes": {
+  "bucle": false,
+  "sonoridad": -20,
+  "reverb": 0.42
+ }
+}

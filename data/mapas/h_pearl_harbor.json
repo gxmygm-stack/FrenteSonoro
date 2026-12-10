@@ -1,0 +1,52 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_pearl_harbor",
+ "orden": 121,
+ "nombre": "Pearl Harbor",
+ "descripcion": "7 de diciembre de 1941, domingo por la mañana. Los aviones japoneses atacan la base de la flota en Oahu.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "puerto",
+ "paisaje": "tropical",
+ "tamano": 1400,
+ "semilla": 13038,
+ "relieve": 0.4,
+ "num_banderas": 5,
+ "num_pueblos": 2,
+ "vegetacion": 0.4,
+ "aviacion": true,
+ "armada": true,
+ "blindados": true,
+ "nombres_banderas": [
+  "Ford Island",
+  "Hickam Field",
+  "La fila de acorazados",
+  "El astillero",
+  "Wheeler Field"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Japón",
+   "nacion": "japon"
+  },
+  "B": {
+   "nombre": "Cuerpo de Marines",
+   "nacion": "usmc"
+  }
+ },
+ "nombres_pueblos": [
+  "Pearl City",
+  "Aiea"
+ ],
+ "aniversario": "1941-12-07",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "La fila de acorazados",
+   "nombre": "El amarre del Arizona",
+   "texto": "El acorazado Arizona se hundió en este amarre con más de mil hombres a bordo."
+  }
+ ]
+}

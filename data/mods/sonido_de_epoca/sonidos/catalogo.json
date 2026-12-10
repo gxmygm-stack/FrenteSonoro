@@ -1,0 +1,180 @@
+{
+ "_info": "Sonidos nuevos de «Sonido de época»: radio de válvulas, teletipo, gramófono, telégrafo y proyector.",
+ "sonidos": [
+  {
+   "clave": "se_estatica_valvulas",
+   "categoria": "efectos",
+   "grupo": "Radio y archivo",
+   "bucle": true,
+   "descripcion": "Estática de una radio de válvulas: un soplo cálido con chasquidos, como el de un receptor que se calienta.",
+   "receta": "radio_estatica_grave",
+   "params": {
+    "duracion": 6.0,
+    "lufs": -24.0
+   },
+   "variantes": 1
+  },
+  {
+   "clave": "se_onda_corta_noche",
+   "categoria": "ambiente",
+   "grupo": "Radio y archivo",
+   "bucle": true,
+   "descripcion": "La onda corta de noche: silbidos que suben y bajan, estática y una emisora lejana.",
+   "receta": "radio_onda_corta_ambiente",
+   "params": {
+    "duracion": 16.0,
+    "lufs": -26.0
+   },
+   "variantes": 1
+  },
+  {
+   "clave": "se_sintonizar",
+   "categoria": "efectos",
+   "grupo": "Radio y archivo",
+   "bucle": false,
+   "descripcion": "Girar el dial de una radio de válvulas buscando la emisora.",
+   "receta": "radio_sintonizar_onda_corta",
+   "params": {
+    "duracion": 3.0,
+    "lufs": -22.0
+   },
+   "variantes": 1
+  },
+  {
+   "clave": "se_teletipo",
+   "categoria": "efectos",
+   "grupo": "Radio y archivo",
+   "bucle": false,
+   "descripcion": "Un teletipo que imprime un parte: golpes rápidos y regulares, la campanilla y el retorno del carro.",
+   "receta": {
+    "familia": "maquina_escribir",
+    "params": {
+     "ppm": 66,
+     "linea": 30,
+     "modelo": "electrica",
+     "campana": true,
+     "retorno": true
+    }
+   },
+   "params": {
+    "duracion": 5.0,
+    "lufs": -21.0
+   },
+   "variantes": 1
+  },
+  {
+   "clave": "se_maquina_escribir",
+   "categoria": "efectos",
+   "grupo": "Radio y archivo",
+   "bucle": false,
+   "descripcion": "La máquina de escribir de la oficina de prensa del frente.",
+   "receta": "maquina_escribir_linea_corta",
+   "params": {
+    "duracion": 6.0,
+    "lufs": -21.0
+   },
+   "variantes": 1
+  },
+  {
+   "clave": "se_gramofono_cuerda",
+   "categoria": "efectos",
+   "grupo": "Radio y archivo",
+   "bucle": false,
+   "descripcion": "Dar cuerda a un gramófono: la manivela que trinquetea.",
+   "receta": "dientes_manivela_gramofono",
+   "params": {
+    "duracion": 2.5,
+    "lufs": -22.0
+   },
+   "variantes": 1
+  },
+  {
+   "clave": "se_gramofono_disco",
+   "categoria": "efectos",
+   "grupo": "Radio y archivo",
+   "bucle": true,
+   "descripcion": "Un disco de pizarra que gira en el gramófono: siseo y crujidos.",
+   "receta": "gramofono",
+   "params": {
+    "duracion": 6.0,
+    "lufs": -24.0
+   },
+   "variantes": 1
+  },
+  {
+   "clave": "se_morse_cq",
+   "categoria": "efectos",
+   "grupo": "Radio y archivo",
+   "bucle": false,
+   "descripcion": "Un telégrafo que llama «CQ», a cualquier estación que escuche.",
+   "receta": "morse_telegrafo_cq",
+   "params": {
+    "duracion": 3.0,
+    "lufs": -20.0
+   },
+   "variantes": 1
+  },
+  {
+   "clave": "se_morse_v",
+   "categoria": "efectos",
+   "grupo": "Radio y archivo",
+   "bucle": false,
+   "descripcion": "La letra V en Morse, tres veces: punto, punto, punto, raya.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0.0,
+       "id": "morse_v",
+       "dur": 0.85
+      },
+      {
+       "t": 1.2,
+       "id": "morse_v",
+       "dur": 0.85
+      },
+      {
+       "t": 2.4,
+       "id": "morse_v",
+       "dur": 0.85
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.1
+    }
+   },
+   "params": {
+    "duracion": 3.4,
+    "lufs": -20.0
+   },
+   "variantes": 1
+  },
+  {
+   "clave": "se_sos_telegrafo",
+   "categoria": "efectos",
+   "grupo": "Radio y archivo",
+   "bucle": false,
+   "descripcion": "SOS en el resonador de un telégrafo de barco.",
+   "receta": "morse_sos_telegrafo",
+   "params": {
+    "duracion": 3.7,
+    "lufs": -20.0
+   },
+   "variantes": 1
+  },
+  {
+   "clave": "se_proyector",
+   "categoria": "efectos",
+   "grupo": "Radio y archivo",
+   "bucle": true,
+   "descripcion": "El proyector de la sala de cine: el traqueteo de la película en la cruz de Malta.",
+   "receta": "proyector",
+   "params": {
+    "duracion": 6.0,
+    "lufs": -23.0
+   },
+   "variantes": 1
+  }
+ ]
+}

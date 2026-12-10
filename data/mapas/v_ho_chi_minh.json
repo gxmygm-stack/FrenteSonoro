@@ -1,0 +1,53 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "v_ho_chi_minh",
+ "orden": 139,
+ "nombre": "El sendero Ho Chi Minh",
+ "descripcion": "1968. Columnas de porteadores y camiones bajan de noche por la selva de Laos esquivando los bombardeos.",
+ "guerra": "vietnam",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "selva",
+ "tamano": 1600,
+ "semilla": 11417,
+ "relieve": 0.8,
+ "num_banderas": 5,
+ "num_pueblos": 2,
+ "vegetacion": 1.0,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "El paso de Mu Gia",
+  "El depósito escondido",
+  "El vado del río",
+  "El puesto antiaéreo",
+  "Tchepone"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Vietnam del Norte",
+   "nacion": "vietnam_norte"
+  },
+  "B": {
+   "nombre": "Estados Unidos",
+   "nacion": "eeuu_vietnam"
+  }
+ },
+ "nombres_pueblos": [
+  "Tchepone",
+  "Ban Karai"
+ ],
+ "helicopteros": true,
+ "aniversario": "1968-11-15",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "El paso de Mu Gia",
+   "nombre": "El paso de Mu Gia",
+   "texto": "Uno de los pasos de montaña por donde los camiones cruzaban hacia Laos bajo los bombardeos."
+  }
+ ]
+}

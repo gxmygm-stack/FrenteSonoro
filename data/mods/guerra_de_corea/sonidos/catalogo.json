@@ -1,0 +1,542 @@
+{
+ "_info": "Sonidos nuevos del mod Guerra de Corea, con el mismo formato que data/sonidos/catalogo.json. Se generan con herramientas/generar_sonidos.py y el Generador de Sonidos Extendidos. «respaldo»: el sonido de serie que suena si falta el archivo.",
+ "sonidos": [
+  {
+   "clave": "corneta_china_asalto",
+   "categoria": "efectos",
+   "grupo": "Voces",
+   "bucle": false,
+   "descripcion": "Toque de corneta de asalto chino en la noche, con silbatos de los jefes de pelotón: así empezaban las cargas en las colinas de Corea.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "tubo_sonoro",
+       "params": {
+        "excitador": "labios",
+        "notas": "67,72,76,79,79,79,76,79,72,79",
+        "tempo": 0.17,
+        "presion": 0.85,
+        "vibrato": 0.0,
+        "aire": 0.3,
+        "ligado": false
+       },
+       "dur": 1.9,
+       "g": 0.9
+      },
+      {
+       "t": 1.2,
+       "familia": "silbato",
+       "params": {
+        "tipo": "arbitro",
+        "toques": 3,
+        "duracion_toque": 0.18
+       },
+       "dur": 0.9,
+       "g": 0.45
+      },
+      {
+       "t": 1.7,
+       "familia": "silbato",
+       "params": {
+        "tipo": "arbitro",
+        "f": 2900,
+        "toques": 2,
+        "duracion_toque": 0.25
+       },
+       "dur": 0.8,
+       "g": 0.35
+      }
+     ],
+     "sala": "valle",
+     "mezcla_sala": 0.45
+    }
+   },
+   "params": {
+    "duracion": 2.8,
+    "lufs": -17.0
+   },
+   "variantes": 2,
+   "respaldo": "clamor_eeuu"
+  },
+  {
+   "clave": "silbato_asalto",
+   "categoria": "efectos",
+   "grupo": "Voces",
+   "bucle": false,
+   "descripcion": "Silbatos de mando que ordenan el asalto, unos cerca y otros lejos, de una colina a otra.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "silbato",
+       "params": {
+        "tipo": "arbitro",
+        "toques": 3,
+        "duracion_toque": 0.2
+       },
+       "dur": 1.0,
+       "g": 0.8
+      },
+      {
+       "t": 0.5,
+       "familia": "silbato",
+       "params": {
+        "tipo": "arbitro",
+        "f": 2500,
+        "toques": 2,
+        "duracion_toque": 0.3
+       },
+       "dur": 1.0,
+       "g": 0.4
+      }
+     ],
+     "sala": "valle",
+     "mezcla_sala": 0.4
+    }
+   },
+   "params": {
+    "duracion": 1.6,
+    "lufs": -18.0
+   },
+   "variantes": 2,
+   "respaldo": "clamor_eeuu"
+  },
+  {
+   "clave": "clamor_corea_norte",
+   "categoria": "efectos",
+   "grupo": "Voces",
+   "bucle": false,
+   "descripcion": "Un silbato y los gritos de una sección norcoreana que se lanza al asalto.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "silbato",
+       "params": {
+        "tipo": "arbitro",
+        "toques": 2,
+        "duracion_toque": 0.22
+       },
+       "dur": 0.7,
+       "g": 0.6
+      },
+      {
+       "t": 0.45,
+       "familia": "multitud",
+       "params": {
+        "personas": 16,
+        "emocion": "animo",
+        "distancia": 30.0,
+        "sala": "valle",
+        "mezcla_sala": 0.3
+       },
+       "dur": 1.8,
+       "g": 0.9
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 2.3,
+    "lufs": -18.0
+   },
+   "variantes": 2,
+   "respaldo": "clamor_urss"
+  },
+  {
+   "clave": "clamor_corea_sur",
+   "categoria": "efectos",
+   "grupo": "Voces",
+   "bucle": false,
+   "descripcion": "Gritos de una sección surcoreana que contraataca.",
+   "receta": {
+    "familia": "multitud",
+    "params": {
+     "personas": 14,
+     "emocion": "animo",
+     "distancia": 25.0,
+     "sala": "valle",
+     "mezcla_sala": 0.3
+    }
+   },
+   "params": {
+    "duracion": 2.0,
+    "lufs": -18.0
+   },
+   "variantes": 2,
+   "respaldo": "clamor_eeuu"
+  },
+  {
+   "clave": "disparo_bazuca_35",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Salida del cohete de 89 milímetros de la superbazuca: un golpe sordo y un siseo largo y grave.",
+   "receta": "disparo_lanzacohetes",
+   "params": {
+    "duracion": 1.7,
+    "lufs": -13.0,
+    "tono": -0.25
+   },
+   "variantes": 2,
+   "respaldo": "disparo_bazooka"
+  },
+  {
+   "clave": "disparo_tipo50",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Ráfaga del subfusil chino Tipo 50: el zumbido rápido del PPSh, algo más seco.",
+   "receta": "disparo_subfusil",
+   "params": {
+    "duracion": 0.35,
+    "lufs": -15.0,
+    "tono": 0.22
+   },
+   "variantes": 3,
+   "respaldo": "disparo_ppsh"
+  },
+  {
+   "clave": "disparo_zb26",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Disparo del fusil ametrallador ZB vz. 26 del calibre 7,92: ritmo regular y seco.",
+   "receta": {
+    "familia": "arma_fuego",
+    "params": {
+     "calibre_mm": 7.92,
+     "canon_m": 0.6,
+     "accion": "ninguna",
+     "casquillo": true,
+     "disparos": 1,
+     "entorno": "montana",
+     "mezcla_entorno": 0.4
+    }
+   },
+   "params": {
+    "duracion": 0.7,
+    "lufs": -14.0
+   },
+   "variantes": 2,
+   "respaldo": "disparo_ametralladora"
+  },
+  {
+   "clave": "disparo_sg43",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Ráfaga de la ametralladora Goriunov SG-43, de ritmo más vivo que la Maxim.",
+   "receta": "disparo_ametralladora",
+   "params": {
+    "duracion": 0.7,
+    "lufs": -14.0,
+    "tono": -0.05
+   },
+   "variantes": 3,
+   "respaldo": "disparo_maxim"
+  },
+  {
+   "clave": "canones_mig15",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Los cañones del MiG-15: golpes graves y lentos del 37 mezclados con el tableteo del 23.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "arma_fuego",
+       "params": {
+        "calibre_mm": 23.0,
+        "canon_m": 1.4,
+        "accion": "ninguna",
+        "casquillo": false,
+        "disparos": 3,
+        "cadencia": 800,
+        "distancia": 15.0,
+        "entorno": "campo",
+        "mezcla_entorno": 0.3
+       },
+       "dur": 0.6,
+       "g": 0.7
+      },
+      {
+       "t": 0.05,
+       "familia": "arma_fuego",
+       "params": {
+        "calibre_mm": 37.0,
+        "canon_m": 2.0,
+        "accion": "ninguna",
+        "casquillo": false,
+        "disparos": 1,
+        "distancia": 15.0,
+        "entorno": "campo",
+        "mezcla_entorno": 0.3
+       },
+       "dur": 0.8,
+       "g": 0.9
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 0.9,
+    "lufs": -14.0
+   },
+   "variantes": 2,
+   "respaldo": "disparo_avion"
+  },
+  {
+   "clave": "motor_f86",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Turbina axial del F-86 Sabre: un rugido silbante y agudo.",
+   "receta": {
+    "familia": "reactor",
+    "params": {
+     "giro_hz": 130,
+     "velocidad_chorro": 480,
+     "diametro": 0.9,
+     "alabes": 26,
+     "crackle": 0.05
+    }
+   },
+   "params": {
+    "duracion": 4.0,
+    "lufs": -14.0
+   },
+   "variantes": 1,
+   "respaldo": "motor_reaccion"
+  },
+  {
+   "clave": "motor_mig15",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Turbina centrífuga del MiG-15: más grave y áspera que la del Sabre.",
+   "receta": {
+    "familia": "reactor",
+    "params": {
+     "giro_hz": 210,
+     "velocidad_chorro": 450,
+     "diametro": 1.1,
+     "alabes": 14,
+     "crackle": 0.12
+    }
+   },
+   "params": {
+    "duracion": 4.0,
+    "lufs": -14.0
+   },
+   "variantes": 1,
+   "respaldo": "motor_reaccion"
+  },
+  {
+   "clave": "rotor_h13",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "El H-13 Sioux: rotor de dos palas y el motor de pistones Franklin, mucho más ligero que el del Huey.",
+   "receta": {
+    "familia": "ambiente",
+    "params": {
+     "capas": [
+      {
+       "familia": "rotor",
+       "params": {
+        "tipo": "helicoptero",
+        "cabina": false,
+        "distancia": 20.0
+       },
+       "g": 0.9
+      },
+      {
+       "familia": "motor_cilindros",
+       "params": {
+        "configuracion": "boxer6",
+        "rpm": 3100,
+        "rpm_fin": 3100,
+        "perfil": "constante",
+        "carga": 0.6,
+        "silenciador": 0.3,
+        "mecanica": 0.3
+       },
+       "g": 0.35
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.15
+    }
+   },
+   "params": {
+    "duracion": 4.0,
+    "lufs": -16.0
+   },
+   "variantes": 1,
+   "respaldo": "motor_helicoptero"
+  },
+  {
+   "clave": "motor_m46",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Motor de gasolina V12 refrigerado por aire del M46 Patton, con el chirrido de las orugas.",
+   "receta": {
+    "familia": "ambiente",
+    "params": {
+     "capas": [
+      {
+       "familia": "motor_cilindros",
+       "params": {
+        "configuracion": "v12",
+        "rpm": 1900,
+        "rpm_fin": 1900,
+        "perfil": "constante",
+        "carga": 0.6,
+        "silenciador": 0.5,
+        "mecanica": 0.35
+       },
+       "g": 0.85
+      },
+      {
+       "familia": "dientes",
+       "params": {
+        "tasa": 18.0,
+        "gesto": "constante",
+        "f_clic": 750,
+        "material": "acero",
+        "jitter": 0.15
+       },
+       "g": 0.4
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 4.0,
+    "lufs": -17.0
+   },
+   "variantes": 1,
+   "respaldo": "motor_tanque_pesado"
+  },
+  {
+   "clave": "viento_chosin",
+   "categoria": "ambiente",
+   "grupo": "Ambiente",
+   "bucle": true,
+   "descripcion": "Viento helado de Siberia sobre el embalse de Chosin, a treinta bajo cero: ráfagas que silban entre las rocas y la nieve que corre.",
+   "receta": {
+    "familia": "ambiente",
+    "params": {
+     "capas": [
+      {
+       "familia": "viento",
+       "params": {
+        "velocidad": 17.0,
+        "rafagas": 0.7,
+        "silbido": 0.6
+       },
+       "g": 1.0
+      },
+      {
+       "familia": "viento",
+       "params": {
+        "velocidad": 6.0,
+        "rafagas": 0.3,
+        "silbido": 0.1
+       },
+       "g": 0.4
+      }
+     ],
+     "sucesos": [
+      {
+       "familia": "muelle",
+       "params": {
+        "etapas": 120,
+        "coef": -0.8,
+        "eco_ms": 100,
+        "realim": 0.5,
+        "golpes": 1,
+        "brillo": 1.2
+       },
+       "tasa": 0.03,
+       "g": 0.2
+      }
+     ],
+     "sala": "montana",
+     "mezcla_sala": 0.3
+    }
+   },
+   "params": {
+    "duracion": 20.0,
+    "lufs": -26.0,
+    "estereo": true
+   },
+   "variantes": 1,
+   "respaldo": "amb_nieve"
+  },
+  {
+   "clave": "paso_hielo",
+   "categoria": "efectos",
+   "grupo": "Movimiento",
+   "bucle": false,
+   "descripcion": "Paso sobre nieve helada y hielo: un crujido duro y un chasquido seco.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "pisada",
+       "params": {
+        "superficie": "nieve",
+        "calzado": "bota",
+        "ritmo": 1.8,
+        "peso": 85
+       },
+       "dur": 0.35,
+       "g": 0.8
+      },
+      {
+       "t": 0.02,
+       "familia": "fractura",
+       "params": {
+        "material": "hielo",
+        "tamano": 0.08,
+        "trozos": 8,
+        "superficie": "hormigon"
+       },
+       "dur": 0.3,
+       "g": 0.45
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.1
+    }
+   },
+   "params": {
+    "duracion": 0.45,
+    "lufs": -22.0
+   },
+   "variantes": 4,
+   "respaldo": "paso_nieve"
+  }
+ ]
+}

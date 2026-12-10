@@ -1,0 +1,5688 @@
+{
+ "_info": "Vehículos y emplazamientos. categoria: tierra, aire, agua o fijo. blindaje: 0 ligero, 1 medio, 2 pesado. asientos: el primero conduce. armas del asiento: ranuras que cambia con los números. torreta: el asiento gira su arma con las flechas, aparte del casco. protegido: no se le puede disparar desde fuera. velocidades en metros por segundo y giro en grados por segundo.",
+ "camion_suministro": {
+  "nombre": "Camión de suministros",
+  "descripcion": "Lleva suministro para los puestos avanzados: párate junto a uno y se descarga solo. Vuelve a la base a cargar.",
+  "categoria": "tierra",
+  "locomocion": "rueda",
+  "base": "jeep",
+  "modelo": "jeep",
+  "vida": 380,
+  "blindaje": 0,
+  "velocidad_max": 17,
+  "marcha_atras": 6,
+  "aceleracion": 4,
+  "giro": 50,
+  "radio": 3.2,
+  "alto": 2.8,
+  "reaparicion": 45,
+  "motor": "motor_camion",
+  "pendiente_max": 26,
+  "asientos": [{"nombre": "conductor", "armas": []}, {"nombre": "acompañante", "armas": [], "propias": true}, {"nombre": "caja", "armas": [], "propias": true}]
+ },
+ "jeep": {
+  "nombre": "Jeep",
+  "categoria": "tierra",
+  "locomocion": "rueda",
+  "vida": 300,
+  "blindaje": 0,
+  "velocidad_max": 24,
+  "marcha_atras": 8,
+  "aceleracion": 6,
+  "giro": 70,
+  "radio": 2.2,
+  "alto": 1.8,
+  "reaparicion": 30,
+  "motor": "motor_jeep",
+  "pendiente_max": 30,
+  "asientos": [
+   {
+    "nombre": "conductor",
+    "armas": []
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "pasajero",
+    "armas": [],
+    "propias": true
+   },
+   {
+    "nombre": "pasajero trasero",
+    "armas": [],
+    "propias": true
+   }
+  ]
+ },
+ "blindado": {
+  "nombre": "Transporte blindado",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 650,
+  "blindaje": 1,
+  "velocidad_max": 15,
+  "marcha_atras": 6,
+  "aceleracion": 3.5,
+  "giro": 45,
+  "radio": 3.2,
+  "alto": 2.5,
+  "reaparicion": 45,
+  "motor": "motor_blindado",
+  "pendiente_max": 34,
+  "punto_aparicion": true,
+  "asientos": [
+   {
+    "nombre": "conductor",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 1",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 2",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 3",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 4",
+    "armas": [],
+    "protegido": true
+   }
+  ]
+ },
+ "tanque": {
+  "nombre": "Tanque",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 950,
+  "blindaje": 2,
+  "velocidad_max": 12,
+  "marcha_atras": 5,
+  "aceleracion": 2.5,
+  "giro": 35,
+  "radio": 3.5,
+  "alto": 2.7,
+  "reaparicion": 60,
+  "motor": "motor_tanque",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_tanque",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ]
+ },
+ "caza": {
+  "nombre": "Caza",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 260,
+  "blindaje": 0,
+  "velocidad_max": 130,
+  "velocidad_min": 38,
+  "despegue": 42,
+  "aceleracion": 14,
+  "giro": 60,
+  "radio": 5,
+  "alto": 3,
+  "reaparicion": 60,
+  "motor": "motor_caza",
+  "techo": 900,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza",
+     "bomba_caza"
+    ],
+    "protegido": true
+   }
+  ]
+ },
+ "bombardero": {
+  "nombre": "Bombardero",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 480,
+  "blindaje": 0,
+  "velocidad_max": 100,
+  "velocidad_min": 40,
+  "despegue": 46,
+  "aceleracion": 9,
+  "giro": 38,
+  "radio": 9,
+  "alto": 4,
+  "reaparicion": 90,
+  "motor": "motor_bombardero",
+  "techo": 900,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "bombardero",
+    "armas": [
+     "bombas"
+    ],
+    "protegido": true,
+    "mira_bombas": true
+   },
+   {
+    "nombre": "artillero de cola",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true,
+    "mira_atras": true
+   }
+  ]
+ },
+ "lancha": {
+  "nombre": "Lancha de desembarco",
+  "categoria": "agua",
+  "locomocion": "agua",
+  "vida": 380,
+  "blindaje": 1,
+  "velocidad_max": 12,
+  "marcha_atras": 4,
+  "aceleracion": 2.5,
+  "giro": 32,
+  "radio": 4,
+  "alto": 2.5,
+  "reaparicion": 40,
+  "motor": "motor_lancha",
+  "calado": 0.8,
+  "varar": true,
+  "punto_aparicion": true,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "pasajero 1",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 2",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 3",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 4",
+    "armas": [],
+    "protegido": true
+   }
+  ]
+ },
+ "destructor": {
+  "nombre": "Destructor",
+  "categoria": "agua",
+  "locomocion": "agua_profunda",
+  "vida": 2200,
+  "blindaje": 2,
+  "velocidad_max": 11,
+  "marcha_atras": 3,
+  "aceleracion": 1.2,
+  "giro": 12,
+  "radio": 12,
+  "alto": 10,
+  "reaparicion": 120,
+  "motor": "motor_buque",
+  "calado": 4,
+  "asientos": [
+   {
+    "nombre": "capitán",
+    "armas": [
+     "canon_naval"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "antiaéreo",
+    "armas": [
+     "canon_antiaereo"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ]
+ },
+ "portaaviones": {
+  "nombre": "Portaaviones",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 6000,
+  "blindaje": 2,
+  "velocidad_max": 0,
+  "radio": 16,
+  "alto": 18,
+  "reaparicion": 0,
+  "motor": "motor_portaaviones",
+  "asientos": [],
+  "base": true
+ },
+ "antiaereo": {
+  "nombre": "Cañón antiaéreo",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 420,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.6,
+  "alto": 2.2,
+  "reaparicion": 45,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "artillero",
+    "armas": [
+     "canon_antiaereo"
+    ],
+    "torreta": true
+   }
+  ]
+ },
+ "artilleria": {
+  "nombre": "Pieza de artillería",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 420,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.8,
+  "alto": 2.0,
+  "reaparicion": 45,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "artillero",
+    "armas": [
+     "obus_artilleria"
+    ],
+    "torreta": true,
+    "indirecto": true
+   }
+  ]
+ },
+ "ametralladora_fija": {
+  "nombre": "Nido de ametralladora",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 250,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.2,
+  "alto": 1.4,
+  "reaparicion": 40,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ]
+ },
+ "tanque_pesado": {
+  "nombre": "Tanque pesado",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 1350,
+  "blindaje": 2,
+  "velocidad_max": 8,
+  "marcha_atras": 5,
+  "aceleracion": 1.8,
+  "giro": 26,
+  "radio": 3.8,
+  "alto": 3.0,
+  "reaparicion": 90,
+  "motor": "motor_tanque_pesado",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_88",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Blindaje grueso y cañón grande; lento y difícil de mover.",
+  "base": "tanque"
+ },
+ "lanzacohetes_movil": {
+  "nombre": "Lanzacohetes múltiple",
+  "categoria": "tierra",
+  "locomocion": "rueda",
+  "vida": 380,
+  "blindaje": 0,
+  "velocidad_max": 16,
+  "radio": 3.2,
+  "alto": 3.0,
+  "reaparicion": 90,
+  "motor": "motor_camion",
+  "asientos": [
+   {
+    "nombre": "conductor y artillero",
+    "armas": [
+     "cohetes_salva"
+    ],
+    "torreta": true,
+    "indirecto": true,
+    "protegido": true
+   },
+   {
+    "nombre": "acompañante",
+    "armas": [],
+    "propias": true
+   }
+  ],
+  "descripcion": "Camión con una batería de cohetes: dispara una salva en abanico muy lejos.",
+  "marcha_atras": 5,
+  "aceleracion": 3.5,
+  "giro": 40,
+  "pendiente_max": 28,
+  "base": "artilleria"
+ },
+ "willys_mb": {
+  "nombre": "Jeep Willys MB",
+  "categoria": "tierra",
+  "locomocion": "rueda",
+  "vida": 300,
+  "blindaje": 0,
+  "velocidad_max": 24,
+  "marcha_atras": 8,
+  "aceleracion": 6,
+  "giro": 70,
+  "radio": 2.2,
+  "alto": 1.8,
+  "reaparicion": 30,
+  "motor": "motor_jeep",
+  "pendiente_max": 30,
+  "asientos": [
+   {
+    "nombre": "conductor",
+    "armas": []
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "pasajero",
+    "armas": [],
+    "propias": true
+   },
+   {
+    "nombre": "pasajero trasero",
+    "armas": [],
+    "propias": true
+   }
+  ],
+  "descripcion": "El jeep: ligero, ágil y con una ametralladora del calibre 30 en el soporte trasero.",
+  "base": "jeep",
+  "modelo": "jeep",
+  "nacion": "eeuu"
+ },
+ "m3_semioruga": {
+  "nombre": "Semioruga M3",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 650,
+  "blindaje": 1,
+  "velocidad_max": 15,
+  "marcha_atras": 6,
+  "aceleracion": 3.5,
+  "giro": 45,
+  "radio": 3.2,
+  "alto": 2.5,
+  "reaparicion": 45,
+  "motor": "motor_blindado",
+  "pendiente_max": 34,
+  "punto_aparicion": true,
+  "asientos": [
+   {
+    "nombre": "conductor",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 1",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 2",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 3",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 4",
+    "armas": [],
+    "protegido": true
+   }
+  ],
+  "descripcion": "Transporte de tropas semioruga con ametralladora del calibre 50.",
+  "base": "blindado",
+  "modelo": "blindado",
+  "nacion": "eeuu"
+ },
+ "m4_sherman": {
+  "nombre": "M4 Sherman",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 900,
+  "blindaje": 2,
+  "velocidad_max": 13,
+  "marcha_atras": 5,
+  "aceleracion": 2.5,
+  "giro": 36,
+  "radio": 3.5,
+  "alto": 2.7,
+  "reaparicion": 60,
+  "motor": "motor_tanque",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_75",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "El carro medio aliado por excelencia: fiable, rápido de reparar y fabricado por decenas de miles.",
+  "base": "tanque",
+  "modelo": "tanque",
+  "nacion": "eeuu"
+ },
+ "m4_sherman_76": {
+  "nombre": "M4A3E8 Sherman «Easy Eight»",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 950,
+  "blindaje": 2,
+  "velocidad_max": 13,
+  "marcha_atras": 5,
+  "aceleracion": 2.5,
+  "giro": 36,
+  "radio": 3.5,
+  "alto": 2.7,
+  "reaparicion": 60,
+  "motor": "motor_tanque",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_76",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "El Sherman tardío con cañón de 76 milímetros y suspensión mejorada.",
+  "base": "tanque",
+  "modelo": "tanque",
+  "nacion": "eeuu"
+ },
+ "m26_pershing": {
+  "nombre": "M26 Pershing",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 1200,
+  "blindaje": 2,
+  "velocidad_max": 10,
+  "marcha_atras": 5,
+  "aceleracion": 1.8,
+  "giro": 26,
+  "radio": 3.8,
+  "alto": 3.0,
+  "reaparicion": 90,
+  "motor": "motor_tanque_pesado",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_90",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Carro pesado estadounidense de 1945 con cañón de 90 milímetros.",
+  "base": "tanque",
+  "modelo": "tanque_pesado",
+  "nacion": "eeuu"
+ },
+ "m10_wolverine": {
+  "nombre": "Cazacarros M10 Wolverine",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 720,
+  "blindaje": 1,
+  "velocidad_max": 14,
+  "marcha_atras": 5,
+  "aceleracion": 2.5,
+  "giro": 35,
+  "radio": 3.5,
+  "alto": 2.7,
+  "reaparicion": 60,
+  "motor": "motor_tanque",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_76",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Cazacarros de torreta abierta: buen cañón y poco blindaje.",
+  "base": "tanque",
+  "modelo": "tanque",
+  "nacion": "eeuu"
+ },
+ "p51_mustang": {
+  "nombre": "P-51 Mustang",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 260,
+  "blindaje": 0,
+  "velocidad_max": 140,
+  "velocidad_min": 38,
+  "despegue": 42,
+  "aceleracion": 14,
+  "giro": 60,
+  "radio": 5,
+  "alto": 3,
+  "reaparicion": 60,
+  "motor": "motor_caza",
+  "techo": 900,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza",
+     "bomba_caza"
+    ],
+    "protegido": true
+   }
+  ],
+  "descripcion": "Caza de escolta de largo alcance con motor Merlin.",
+  "base": "caza",
+  "modelo": "caza",
+  "nacion": "eeuu"
+ },
+ "p47_thunderbolt": {
+  "nombre": "P-47 Thunderbolt",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 320,
+  "blindaje": 0,
+  "velocidad_max": 132,
+  "velocidad_min": 38,
+  "despegue": 42,
+  "aceleracion": 14,
+  "giro": 54,
+  "radio": 5,
+  "alto": 3,
+  "reaparicion": 60,
+  "motor": "motor_caza_radial",
+  "techo": 900,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza",
+     "bomba_caza"
+    ],
+    "protegido": true
+   }
+  ],
+  "descripcion": "Caza bombardero pesado y robusto de motor radial: el azote de las columnas alemanas.",
+  "base": "caza",
+  "modelo": "caza",
+  "nacion": "eeuu"
+ },
+ "b25_mitchell": {
+  "nombre": "B-25 Mitchell",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 500,
+  "blindaje": 0,
+  "velocidad_max": 100,
+  "velocidad_min": 40,
+  "despegue": 46,
+  "aceleracion": 9,
+  "giro": 38,
+  "radio": 9,
+  "alto": 4,
+  "reaparicion": 90,
+  "motor": "motor_bombardero",
+  "techo": 900,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "bombardero",
+    "armas": [
+     "bombas"
+    ],
+    "protegido": true,
+    "mira_bombas": true
+   },
+   {
+    "nombre": "artillero de cola",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true,
+    "mira_atras": true
+   }
+  ],
+  "descripcion": "Bombardero medio bimotor.",
+  "base": "bombardero",
+  "modelo": "bombardero",
+  "nacion": "eeuu"
+ },
+ "lcvp": {
+  "nombre": "Lancha LCVP «Higgins»",
+  "categoria": "agua",
+  "locomocion": "agua",
+  "vida": 380,
+  "blindaje": 1,
+  "velocidad_max": 12,
+  "marcha_atras": 4,
+  "aceleracion": 2.5,
+  "giro": 32,
+  "radio": 4,
+  "alto": 2.5,
+  "reaparicion": 40,
+  "motor": "motor_lancha",
+  "calado": 0.8,
+  "varar": true,
+  "punto_aparicion": true,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "pasajero 1",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 2",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 3",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 4",
+    "armas": [],
+    "protegido": true
+   }
+  ],
+  "descripcion": "La lancha de desembarco de rampa delantera: treinta y seis hombres hasta la orilla.",
+  "base": "lancha",
+  "modelo": "lancha",
+  "nacion": "eeuu"
+ },
+ "fletcher": {
+  "nombre": "Destructor clase Fletcher",
+  "categoria": "agua",
+  "locomocion": "agua_profunda",
+  "vida": 2200,
+  "blindaje": 2,
+  "velocidad_max": 11,
+  "marcha_atras": 3,
+  "aceleracion": 1.2,
+  "giro": 12,
+  "radio": 12,
+  "alto": 10,
+  "reaparicion": 120,
+  "motor": "motor_buque",
+  "calado": 4,
+  "asientos": [
+   {
+    "nombre": "capitán",
+    "armas": [
+     "canon_naval"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "antiaéreo",
+    "armas": [
+     "canon_antiaereo"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Destructor estadounidense con cinco cañones de 127 milímetros.",
+  "base": "destructor",
+  "modelo": "destructor",
+  "nacion": "eeuu"
+ },
+ "bofors_40": {
+  "nombre": "Cañón antiaéreo Bofors de 40 milímetros",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 420,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.6,
+  "alto": 2.2,
+  "reaparicion": 45,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "artillero",
+    "armas": [
+     "canon_antiaereo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "El antiaéreo de los aliados: «pom, pom, pom» a dos disparos por segundo.",
+  "base": "antiaereo",
+  "modelo": "antiaereo",
+  "nacion": "eeuu"
+ },
+ "m2a1_105": {
+  "nombre": "Obús M2A1 de 105 milímetros",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 420,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.8,
+  "alto": 2.0,
+  "reaparicion": 45,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "artillero",
+    "armas": [
+     "obus_artilleria"
+    ],
+    "torreta": true,
+    "indirecto": true
+   }
+  ],
+  "descripcion": "La pieza de artillería divisionaria estadounidense.",
+  "base": "artilleria",
+  "modelo": "artilleria",
+  "nacion": "eeuu"
+ },
+ "nido_m1919": {
+  "nombre": "Nido de ametralladora estadounidense",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 250,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.2,
+  "alto": 1.4,
+  "reaparicion": 40,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Ametralladora del calibre 50 tras sacos terreros.",
+  "base": "ametralladora_fija",
+  "modelo": "ametralladora_fija",
+  "nacion": "eeuu"
+ },
+ "f4u_corsair": {
+  "nombre": "F4U Corsair",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 300,
+  "blindaje": 0,
+  "velocidad_max": 136,
+  "velocidad_min": 38,
+  "despegue": 42,
+  "aceleracion": 14,
+  "giro": 60,
+  "radio": 5,
+  "alto": 3,
+  "reaparicion": 60,
+  "motor": "motor_caza_radial",
+  "techo": 900,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza",
+     "bomba_caza"
+    ],
+    "protegido": true
+   }
+  ],
+  "descripcion": "Caza de alas de gaviota invertida, rápido y robusto; los japoneses lo llamaban «la muerte silbante».",
+  "base": "caza",
+  "modelo": "caza",
+  "nacion": "usmc"
+ },
+ "f6f_hellcat": {
+  "nombre": "F6F Hellcat",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 320,
+  "blindaje": 0,
+  "velocidad_max": 130,
+  "velocidad_min": 38,
+  "despegue": 42,
+  "aceleracion": 14,
+  "giro": 60,
+  "radio": 5,
+  "alto": 3,
+  "reaparicion": 60,
+  "motor": "motor_caza_radial",
+  "techo": 900,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza",
+     "bomba_caza"
+    ],
+    "protegido": true
+   }
+  ],
+  "descripcion": "Caza embarcado robusto de motor radial, el gran rival del Zero.",
+  "base": "caza",
+  "modelo": "caza",
+  "nacion": "usmc"
+ },
+ "sbd_dauntless": {
+  "nombre": "SBD Dauntless",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 360,
+  "blindaje": 0,
+  "velocidad_max": 105,
+  "velocidad_min": 40,
+  "despegue": 46,
+  "aceleracion": 9,
+  "giro": 48,
+  "radio": 9,
+  "alto": 4,
+  "reaparicion": 90,
+  "motor": "motor_caza_radial",
+  "techo": 900,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza",
+     "bombas_picado"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "artillero de cola",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true,
+    "mira_atras": true
+   }
+  ],
+  "descripcion": "Bombardero en picado embarcado: el que hundió cuatro portaaviones japoneses en Midway.",
+  "base": "bombardero",
+  "modelo": "bombardero",
+  "nacion": "usmc"
+ },
+ "lvt_amtrac": {
+  "nombre": "Tractor anfibio LVT",
+  "categoria": "agua",
+  "locomocion": "agua",
+  "vida": 480,
+  "blindaje": 1,
+  "velocidad_max": 9,
+  "marcha_atras": 4,
+  "aceleracion": 2.5,
+  "giro": 32,
+  "radio": 4,
+  "alto": 2.5,
+  "reaparicion": 40,
+  "motor": "motor_lancha",
+  "calado": 0.5,
+  "varar": true,
+  "punto_aparicion": true,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "pasajero 1",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 2",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 3",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 4",
+    "armas": [],
+    "protegido": true
+   }
+  ],
+  "descripcion": "El «amtrac» de orugas: cruza el arrecife de coral que deja varadas a las lanchas.",
+  "base": "lancha",
+  "modelo": "lancha",
+  "nacion": "usmc"
+ },
+ "universal_carrier": {
+  "nombre": "Universal Carrier",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 480,
+  "blindaje": 1,
+  "velocidad_max": 16,
+  "marcha_atras": 6,
+  "aceleracion": 3.5,
+  "giro": 45,
+  "radio": 2.6,
+  "alto": 1.6,
+  "reaparicion": 45,
+  "motor": "motor_blindado",
+  "pendiente_max": 34,
+  "punto_aparicion": true,
+  "asientos": [
+   {
+    "nombre": "conductor",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "bren_montada"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "pasajero 1",
+    "armas": [],
+    "propias": true
+   },
+   {
+    "nombre": "pasajero 2",
+    "armas": [],
+    "propias": true
+   }
+  ],
+  "descripcion": "Pequeño transporte de orugas con un Bren: el vehículo blindado más fabricado de la guerra.",
+  "base": "blindado",
+  "modelo": "blindado",
+  "nacion": "reino_unido"
+ },
+ "cromwell": {
+  "nombre": "Cromwell",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 820,
+  "blindaje": 2,
+  "velocidad_max": 17,
+  "marcha_atras": 5,
+  "aceleracion": 2.5,
+  "giro": 40,
+  "radio": 3.5,
+  "alto": 2.7,
+  "reaparicion": 60,
+  "motor": "motor_tanque",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_75",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Carro de crucero británico, el más rápido de su tiempo.",
+  "base": "tanque",
+  "modelo": "tanque",
+  "nacion": "reino_unido"
+ },
+ "sherman_firefly": {
+  "nombre": "Sherman Firefly",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 880,
+  "blindaje": 2,
+  "velocidad_max": 12,
+  "marcha_atras": 5,
+  "aceleracion": 2.5,
+  "giro": 35,
+  "radio": 3.5,
+  "alto": 2.7,
+  "reaparicion": 60,
+  "motor": "motor_tanque",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_88",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Sherman británico con el cañón de 17 libras, el único carro aliado capaz de matar Tiger a distancia en 1944.",
+  "base": "tanque",
+  "modelo": "tanque",
+  "nacion": "reino_unido"
+ },
+ "crusader": {
+  "nombre": "Crusader",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 650,
+  "blindaje": 1,
+  "velocidad_max": 16,
+  "marcha_atras": 5,
+  "aceleracion": 2.5,
+  "giro": 35,
+  "radio": 3.5,
+  "alto": 2.7,
+  "reaparicion": 60,
+  "motor": "motor_tanque",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_6_libras",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Carro de crucero del desierto: rápido y poco blindado.",
+  "base": "tanque",
+  "modelo": "tanque",
+  "nacion": "reino_unido"
+ },
+ "matilda_ii": {
+  "nombre": "Matilda II",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 1100,
+  "blindaje": 2,
+  "velocidad_max": 7,
+  "marcha_atras": 5,
+  "aceleracion": 2.5,
+  "giro": 35,
+  "radio": 3.5,
+  "alto": 2.7,
+  "reaparicion": 60,
+  "motor": "motor_tanque",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_47",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "La «reina del desierto»: lentísima y casi inmune a los cañones de 1940.",
+  "base": "tanque",
+  "modelo": "tanque",
+  "nacion": "reino_unido"
+ },
+ "churchill": {
+  "nombre": "Churchill",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 1250,
+  "blindaje": 2,
+  "velocidad_max": 7,
+  "marcha_atras": 5,
+  "aceleracion": 1.8,
+  "giro": 26,
+  "radio": 3.8,
+  "alto": 3.0,
+  "reaparicion": 90,
+  "motor": "motor_tanque_pesado",
+  "pendiente_max": 40,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_75",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Carro de infantería pesadísimo y lento que trepa por cualquier ladera.",
+  "base": "tanque",
+  "modelo": "tanque_pesado",
+  "nacion": "reino_unido"
+ },
+ "spitfire": {
+  "nombre": "Supermarine Spitfire",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 240,
+  "blindaje": 0,
+  "velocidad_max": 135,
+  "velocidad_min": 38,
+  "despegue": 42,
+  "aceleracion": 14,
+  "giro": 66,
+  "radio": 5,
+  "alto": 3,
+  "reaparicion": 60,
+  "motor": "motor_caza",
+  "techo": 900,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza",
+     "bomba_caza"
+    ],
+    "protegido": true
+   }
+  ],
+  "descripcion": "El caza de la batalla de Inglaterra: ágil y con el sonido del motor Merlin.",
+  "base": "caza",
+  "modelo": "caza",
+  "nacion": "reino_unido"
+ },
+ "hurricane": {
+  "nombre": "Hawker Hurricane",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 270,
+  "blindaje": 0,
+  "velocidad_max": 122,
+  "velocidad_min": 38,
+  "despegue": 42,
+  "aceleracion": 14,
+  "giro": 60,
+  "radio": 5,
+  "alto": 3,
+  "reaparicion": 60,
+  "motor": "motor_caza",
+  "techo": 900,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza",
+     "bomba_caza"
+    ],
+    "protegido": true
+   }
+  ],
+  "descripcion": "Caza robusto que derribó más aviones que el Spitfire en 1940.",
+  "base": "caza",
+  "modelo": "caza",
+  "nacion": "reino_unido"
+ },
+ "mosquito": {
+  "nombre": "De Havilland Mosquito",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 380,
+  "blindaje": 0,
+  "velocidad_max": 128,
+  "velocidad_min": 40,
+  "despegue": 46,
+  "aceleracion": 9,
+  "giro": 50,
+  "radio": 9,
+  "alto": 4,
+  "reaparicion": 90,
+  "motor": "motor_bombardero",
+  "techo": 900,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza",
+     "bombas"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "navegante",
+    "armas": [],
+    "protegido": true
+   }
+  ],
+  "descripcion": "Bombardero rápido de madera: tan veloz que casi no necesita defensa.",
+  "base": "bombardero",
+  "modelo": "bombardero",
+  "nacion": "reino_unido"
+ },
+ "lca": {
+  "nombre": "Lancha LCA",
+  "categoria": "agua",
+  "locomocion": "agua",
+  "vida": 400,
+  "blindaje": 1,
+  "velocidad_max": 12,
+  "marcha_atras": 4,
+  "aceleracion": 2.5,
+  "giro": 32,
+  "radio": 4,
+  "alto": 2.5,
+  "reaparicion": 40,
+  "motor": "motor_lancha",
+  "calado": 0.8,
+  "varar": true,
+  "punto_aparicion": true,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "pasajero 1",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 2",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 3",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 4",
+    "armas": [],
+    "protegido": true
+   }
+  ],
+  "descripcion": "Lancha de asalto británica, baja y con cubierta blindada.",
+  "base": "lancha",
+  "modelo": "lancha",
+  "nacion": "reino_unido"
+ },
+ "destructor_tribal": {
+  "nombre": "Destructor clase Tribal",
+  "categoria": "agua",
+  "locomocion": "agua_profunda",
+  "vida": 2200,
+  "blindaje": 2,
+  "velocidad_max": 11,
+  "marcha_atras": 3,
+  "aceleracion": 1.2,
+  "giro": 12,
+  "radio": 12,
+  "alto": 10,
+  "reaparicion": 120,
+  "motor": "motor_buque",
+  "calado": 4,
+  "asientos": [
+   {
+    "nombre": "capitán",
+    "armas": [
+     "canon_naval"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "antiaéreo",
+    "armas": [
+     "canon_antiaereo"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Destructor británico de la Marina Real.",
+  "base": "destructor",
+  "modelo": "destructor",
+  "nacion": "reino_unido"
+ },
+ "bofors_40_uk": {
+  "nombre": "Cañón antiaéreo Bofors de 40 milímetros",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 420,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.6,
+  "alto": 2.2,
+  "reaparicion": 45,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "artillero",
+    "armas": [
+     "canon_antiaereo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "El antiaéreo ligero británico.",
+  "base": "antiaereo",
+  "modelo": "antiaereo",
+  "nacion": "reino_unido"
+ },
+ "qf_25_libras": {
+  "nombre": "Obús de 25 libras",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 420,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.8,
+  "alto": 2.0,
+  "reaparicion": 45,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "artillero",
+    "armas": [
+     "obus_artilleria"
+    ],
+    "torreta": true,
+    "indirecto": true
+   }
+  ],
+  "descripcion": "La pieza de campaña británica, de fuego rápido y preciso.",
+  "base": "artilleria",
+  "modelo": "artilleria",
+  "nacion": "reino_unido"
+ },
+ "nido_vickers": {
+  "nombre": "Nido de ametralladora Vickers",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 250,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.2,
+  "alto": 1.4,
+  "reaparicion": 40,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Ametralladora Vickers tras sacos terreros.",
+  "base": "ametralladora_fija",
+  "modelo": "ametralladora_fija",
+  "nacion": "reino_unido"
+ },
+ "gaz_67": {
+  "nombre": "GAZ-67",
+  "categoria": "tierra",
+  "locomocion": "rueda",
+  "vida": 300,
+  "blindaje": 0,
+  "velocidad_max": 22,
+  "marcha_atras": 8,
+  "aceleracion": 6,
+  "giro": 70,
+  "radio": 2.2,
+  "alto": 1.8,
+  "reaparicion": 30,
+  "motor": "motor_jeep",
+  "pendiente_max": 30,
+  "asientos": [
+   {
+    "nombre": "conductor",
+    "armas": []
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "pasajero",
+    "armas": [],
+    "propias": true
+   },
+   {
+    "nombre": "pasajero trasero",
+    "armas": [],
+    "propias": true
+   }
+  ],
+  "descripcion": "El todoterreno soviético, duro y sencillo.",
+  "base": "jeep",
+  "modelo": "jeep",
+  "nacion": "urss"
+ },
+ "zis_5": {
+  "nombre": "Camión ZiS-5",
+  "categoria": "tierra",
+  "locomocion": "rueda",
+  "vida": 360,
+  "blindaje": 0,
+  "velocidad_max": 17,
+  "marcha_atras": 6,
+  "aceleracion": 3.5,
+  "giro": 45,
+  "radio": 3.2,
+  "alto": 2.5,
+  "reaparicion": 45,
+  "motor": "motor_camion",
+  "pendiente_max": 34,
+  "punto_aparicion": true,
+  "asientos": [
+   {
+    "nombre": "conductor",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 1",
+    "armas": [],
+    "propias": true
+   },
+   {
+    "nombre": "pasajero 2",
+    "armas": [],
+    "propias": true
+   },
+   {
+    "nombre": "pasajero 3",
+    "armas": [],
+    "propias": true
+   },
+   {
+    "nombre": "pasajero 4",
+    "armas": [],
+    "propias": true
+   },
+   {
+    "nombre": "pasajero 5",
+    "armas": [],
+    "propias": true
+   }
+  ],
+  "descripcion": "Camión de tres toneladas que lleva a la infantería al frente. No tiene blindaje.",
+  "base": "blindado",
+  "modelo": "blindado",
+  "nacion": "urss"
+ },
+ "t34_76": {
+  "nombre": "T-34/76",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 900,
+  "blindaje": 2,
+  "velocidad_max": 15,
+  "marcha_atras": 5,
+  "aceleracion": 2.5,
+  "giro": 38,
+  "radio": 3.5,
+  "alto": 2.7,
+  "reaparicion": 60,
+  "motor": "motor_tanque_diesel",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_76",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "El carro que sorprendió a los alemanes en 1941: blindaje inclinado, orugas anchas y motor diésel.",
+  "base": "tanque",
+  "modelo": "tanque",
+  "nacion": "urss"
+ },
+ "t34_85": {
+  "nombre": "T-34/85",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 950,
+  "blindaje": 2,
+  "velocidad_max": 15,
+  "marcha_atras": 5,
+  "aceleracion": 2.5,
+  "giro": 38,
+  "radio": 3.5,
+  "alto": 2.7,
+  "reaparicion": 60,
+  "motor": "motor_tanque_diesel",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_85",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "El T-34 con torreta grande y cañón de 85 milímetros.",
+  "base": "tanque",
+  "modelo": "tanque",
+  "nacion": "urss"
+ },
+ "kv1": {
+  "nombre": "KV-1",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 1300,
+  "blindaje": 2,
+  "velocidad_max": 8,
+  "marcha_atras": 5,
+  "aceleracion": 1.8,
+  "giro": 26,
+  "radio": 3.8,
+  "alto": 3.0,
+  "reaparicion": 90,
+  "motor": "motor_tanque_diesel",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_76",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Carro pesado soviético de 1941, casi invulnerable para los cañones alemanes de entonces.",
+  "base": "tanque",
+  "modelo": "tanque_pesado",
+  "nacion": "urss"
+ },
+ "is2": {
+  "nombre": "IS-2",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 1350,
+  "blindaje": 2,
+  "velocidad_max": 9,
+  "marcha_atras": 5,
+  "aceleracion": 1.8,
+  "giro": 26,
+  "radio": 3.8,
+  "alto": 3.0,
+  "reaparicion": 90,
+  "motor": "motor_tanque_diesel",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_122",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "El carro pesado de la ofensiva final, con su cañón de 122 milímetros.",
+  "base": "tanque",
+  "modelo": "tanque_pesado",
+  "nacion": "urss"
+ },
+ "su76": {
+  "nombre": "SU-76",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 600,
+  "blindaje": 1,
+  "velocidad_max": 12,
+  "marcha_atras": 5,
+  "aceleracion": 2.5,
+  "giro": 35,
+  "radio": 3.5,
+  "alto": 2.7,
+  "reaparicion": 60,
+  "motor": "motor_tanque",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_76"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Cañón autopropulsado ligero de casamata abierta.",
+  "base": "tanque",
+  "modelo": "tanque",
+  "nacion": "urss"
+ },
+ "katiusha": {
+  "nombre": "Katiusha BM-13",
+  "categoria": "tierra",
+  "locomocion": "rueda",
+  "vida": 380,
+  "blindaje": 0,
+  "velocidad_max": 16,
+  "radio": 3.2,
+  "alto": 3.0,
+  "reaparicion": 90,
+  "motor": "motor_camion",
+  "asientos": [
+   {
+    "nombre": "conductor y artillero",
+    "armas": [
+     "cohetes_salva"
+    ],
+    "torreta": true,
+    "indirecto": true,
+    "protegido": true
+   },
+   {
+    "nombre": "acompañante",
+    "armas": [],
+    "propias": true
+   }
+  ],
+  "descripcion": "El «órgano de Stalin»: camión con dieciséis cohetes que aúllan al salir.",
+  "marcha_atras": 5,
+  "aceleracion": 3.5,
+  "giro": 40,
+  "pendiente_max": 28,
+  "base": "artilleria",
+  "modelo": "lanzacohetes_movil",
+  "nacion": "urss"
+ },
+ "yak_9": {
+  "nombre": "Yak-9",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 240,
+  "blindaje": 0,
+  "velocidad_max": 130,
+  "velocidad_min": 38,
+  "despegue": 42,
+  "aceleracion": 14,
+  "giro": 66,
+  "radio": 5,
+  "alto": 3,
+  "reaparicion": 60,
+  "motor": "motor_caza",
+  "techo": 900,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza",
+     "bomba_caza"
+    ],
+    "protegido": true
+   }
+  ],
+  "descripcion": "Caza soviético ligero y muy maniobrable a baja altura.",
+  "base": "caza",
+  "modelo": "caza",
+  "nacion": "urss"
+ },
+ "il2": {
+  "nombre": "Ilyushin Il-2 Shturmovik",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 620,
+  "blindaje": 1,
+  "velocidad_max": 95,
+  "velocidad_min": 40,
+  "despegue": 46,
+  "aceleracion": 9,
+  "giro": 44,
+  "radio": 9,
+  "alto": 4,
+  "reaparicion": 90,
+  "motor": "motor_bombardero",
+  "techo": 900,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza",
+     "bombas"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "artillero de cola",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true,
+    "mira_atras": true
+   }
+  ],
+  "descripcion": "El avión de ataque blindado, el «tanque volador»: bombas, cañones y un artillero de cola.",
+  "base": "bombardero",
+  "modelo": "bombardero",
+  "nacion": "urss"
+ },
+ "antiaereo_61k": {
+  "nombre": "Cañón antiaéreo 61-K de 37 milímetros",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 420,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.6,
+  "alto": 2.2,
+  "reaparicion": 45,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "artillero",
+    "armas": [
+     "canon_antiaereo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Antiaéreo automático soviético.",
+  "base": "antiaereo",
+  "modelo": "antiaereo",
+  "nacion": "urss"
+ },
+ "zis3": {
+  "nombre": "Cañón divisionario ZiS-3",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 420,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.8,
+  "alto": 2.0,
+  "reaparicion": 45,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "artillero",
+    "armas": [
+     "obus_artilleria"
+    ],
+    "torreta": true,
+    "indirecto": true
+   }
+  ],
+  "descripcion": "Cañón de 76 milímetros, ligero y preciso; también antitanque.",
+  "base": "artilleria",
+  "modelo": "artilleria",
+  "nacion": "urss"
+ },
+ "nido_maxim": {
+  "nombre": "Nido de ametralladora Maxim",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 250,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.2,
+  "alto": 1.4,
+  "reaparicion": 40,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Una Maxim con su escudo tras los sacos.",
+  "base": "ametralladora_fija",
+  "modelo": "ametralladora_fija",
+  "nacion": "urss"
+ },
+ "kubelwagen": {
+  "nombre": "Kübelwagen",
+  "categoria": "tierra",
+  "locomocion": "rueda",
+  "vida": 300,
+  "blindaje": 0,
+  "velocidad_max": 22,
+  "marcha_atras": 8,
+  "aceleracion": 6,
+  "giro": 70,
+  "radio": 2.2,
+  "alto": 1.8,
+  "reaparicion": 30,
+  "motor": "motor_kubelwagen",
+  "pendiente_max": 30,
+  "asientos": [
+   {
+    "nombre": "conductor",
+    "armas": []
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "pasajero",
+    "armas": [],
+    "propias": true
+   },
+   {
+    "nombre": "pasajero trasero",
+    "armas": [],
+    "propias": true
+   }
+  ],
+  "descripcion": "El coche ligero alemán, con su motor bóxer refrigerado por aire.",
+  "base": "jeep",
+  "modelo": "jeep",
+  "nacion": "alemania"
+ },
+ "sdkfz_251": {
+  "nombre": "Semioruga Sd.Kfz. 251",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 650,
+  "blindaje": 1,
+  "velocidad_max": 15,
+  "marcha_atras": 6,
+  "aceleracion": 3.5,
+  "giro": 45,
+  "radio": 3.2,
+  "alto": 2.5,
+  "reaparicion": 45,
+  "motor": "motor_blindado",
+  "pendiente_max": 34,
+  "punto_aparicion": true,
+  "asientos": [
+   {
+    "nombre": "conductor",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 1",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 2",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 3",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 4",
+    "armas": [],
+    "protegido": true
+   }
+  ],
+  "descripcion": "El «Hanomag»: transporte semioruga de la infantería alemana con una MG 34.",
+  "base": "blindado",
+  "modelo": "blindado",
+  "nacion": "alemania"
+ },
+ "panzer_iii": {
+  "nombre": "Panzer III",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 780,
+  "blindaje": 2,
+  "velocidad_max": 12,
+  "marcha_atras": 5,
+  "aceleracion": 2.5,
+  "giro": 35,
+  "radio": 3.5,
+  "alto": 2.7,
+  "reaparicion": 60,
+  "motor": "motor_tanque",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_47",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "El carro medio alemán de comienzos de la guerra.",
+  "base": "tanque",
+  "modelo": "tanque",
+  "nacion": "alemania"
+ },
+ "panzer_iv": {
+  "nombre": "Panzer IV",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 870,
+  "blindaje": 2,
+  "velocidad_max": 11,
+  "marcha_atras": 5,
+  "aceleracion": 2.5,
+  "giro": 35,
+  "radio": 3.5,
+  "alto": 2.7,
+  "reaparicion": 60,
+  "motor": "motor_tanque",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_75",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "El caballo de batalla de los blindados alemanes, con cañón largo de 75 milímetros.",
+  "base": "tanque",
+  "modelo": "tanque",
+  "nacion": "alemania"
+ },
+ "panther": {
+  "nombre": "Panther",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 1150,
+  "blindaje": 2,
+  "velocidad_max": 12,
+  "marcha_atras": 5,
+  "aceleracion": 2.5,
+  "giro": 35,
+  "radio": 3.5,
+  "alto": 2.7,
+  "reaparicion": 60,
+  "motor": "motor_tanque_pesado",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_75_largo",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Carro medio con cañón largo de 75 y blindaje frontal inclinado: quizá el mejor de la guerra.",
+  "base": "tanque",
+  "modelo": "tanque",
+  "nacion": "alemania"
+ },
+ "stug_iii": {
+  "nombre": "StuG III",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 900,
+  "blindaje": 2,
+  "velocidad_max": 11,
+  "marcha_atras": 5,
+  "aceleracion": 2.5,
+  "giro": 35,
+  "radio": 3.5,
+  "alto": 2.2,
+  "reaparicion": 60,
+  "motor": "motor_tanque",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "jefe y artillero",
+    "armas": [
+     "canon_75",
+     "ametralladora_vehiculo"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "cargador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Cañón de asalto sin torreta: el cañón solo apunta hacia donde mira el casco.",
+  "base": "tanque",
+  "modelo": "tanque",
+  "nacion": "alemania"
+ },
+ "tiger_i": {
+  "nombre": "Tiger I",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 1400,
+  "blindaje": 2,
+  "velocidad_max": 8,
+  "marcha_atras": 5,
+  "aceleracion": 1.8,
+  "giro": 26,
+  "radio": 3.8,
+  "alto": 3.0,
+  "reaparicion": 90,
+  "motor": "motor_tanque_pesado",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_88",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "El carro pesado más temido: cañón de 88 milímetros y blindaje de 100.",
+  "base": "tanque",
+  "modelo": "tanque_pesado",
+  "nacion": "alemania"
+ },
+ "king_tiger": {
+  "nombre": "Tiger II",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 1600,
+  "blindaje": 2,
+  "velocidad_max": 7,
+  "marcha_atras": 5,
+  "aceleracion": 1.8,
+  "giro": 22,
+  "radio": 3.8,
+  "alto": 3.0,
+  "reaparicion": 90,
+  "motor": "motor_tanque_pesado",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_88",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "El «Tigre Real», 68 toneladas: casi inmune de frente y muy lento.",
+  "base": "tanque",
+  "modelo": "tanque_pesado",
+  "nacion": "alemania"
+ },
+ "bf109": {
+  "nombre": "Messerschmitt Bf 109",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 260,
+  "blindaje": 0,
+  "velocidad_max": 135,
+  "velocidad_min": 38,
+  "despegue": 42,
+  "aceleracion": 14,
+  "giro": 62,
+  "radio": 5,
+  "alto": 3,
+  "reaparicion": 60,
+  "motor": "motor_caza",
+  "techo": 900,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza",
+     "bomba_caza"
+    ],
+    "protegido": true
+   }
+  ],
+  "descripcion": "El caza alemán de toda la guerra, con motor de inyección.",
+  "base": "caza",
+  "modelo": "caza",
+  "nacion": "alemania"
+ },
+ "fw190": {
+  "nombre": "Focke-Wulf Fw 190",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 290,
+  "blindaje": 0,
+  "velocidad_max": 136,
+  "velocidad_min": 38,
+  "despegue": 42,
+  "aceleracion": 14,
+  "giro": 60,
+  "radio": 5,
+  "alto": 3,
+  "reaparicion": 60,
+  "motor": "motor_caza_radial",
+  "techo": 900,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza",
+     "bomba_caza"
+    ],
+    "protegido": true
+   }
+  ],
+  "descripcion": "Caza de motor radial, robusto y muy armado.",
+  "base": "caza",
+  "modelo": "caza",
+  "nacion": "alemania"
+ },
+ "ju87_stuka": {
+  "nombre": "Junkers Ju 87 Stuka",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 380,
+  "blindaje": 0,
+  "velocidad_max": 95,
+  "velocidad_min": 40,
+  "despegue": 46,
+  "aceleracion": 9,
+  "giro": 46,
+  "radio": 9,
+  "alto": 4,
+  "reaparicion": 90,
+  "motor": "motor_bombardero",
+  "techo": 900,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza",
+     "bombas_picado"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "artillero de cola",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true,
+    "mira_atras": true
+   }
+  ],
+  "sirena": "sirena_stuka",
+  "descripcion": "Bombardero en picado con sirena: al picar aúlla como una trompeta.",
+  "base": "bombardero",
+  "modelo": "bombardero",
+  "nacion": "alemania"
+ },
+ "ju88": {
+  "nombre": "Junkers Ju 88",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 500,
+  "blindaje": 0,
+  "velocidad_max": 100,
+  "velocidad_min": 40,
+  "despegue": 46,
+  "aceleracion": 9,
+  "giro": 38,
+  "radio": 9,
+  "alto": 4,
+  "reaparicion": 90,
+  "motor": "motor_bombardero",
+  "techo": 900,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "bombardero",
+    "armas": [
+     "bombas"
+    ],
+    "protegido": true,
+    "mira_bombas": true
+   },
+   {
+    "nombre": "artillero de cola",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true,
+    "mira_atras": true
+   }
+  ],
+  "descripcion": "Bombardero medio bimotor, polivalente.",
+  "base": "bombardero",
+  "modelo": "bombardero",
+  "nacion": "alemania"
+ },
+ "lancha_alemana": {
+  "nombre": "Lancha de asalto",
+  "categoria": "agua",
+  "locomocion": "agua",
+  "vida": 380,
+  "blindaje": 1,
+  "velocidad_max": 12,
+  "marcha_atras": 4,
+  "aceleracion": 2.5,
+  "giro": 32,
+  "radio": 4,
+  "alto": 2.5,
+  "reaparicion": 40,
+  "motor": "motor_lancha",
+  "calado": 0.8,
+  "varar": true,
+  "punto_aparicion": true,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "pasajero 1",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 2",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 3",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 4",
+    "armas": [],
+    "protegido": true
+   }
+  ],
+  "descripcion": "Lancha de desembarco de los zapadores alemanes.",
+  "base": "lancha",
+  "modelo": "lancha",
+  "nacion": "alemania"
+ },
+ "destructor_aleman": {
+  "nombre": "Destructor clase 1936",
+  "categoria": "agua",
+  "locomocion": "agua_profunda",
+  "vida": 2200,
+  "blindaje": 2,
+  "velocidad_max": 11,
+  "marcha_atras": 3,
+  "aceleracion": 1.2,
+  "giro": 12,
+  "radio": 12,
+  "alto": 10,
+  "reaparicion": 120,
+  "motor": "motor_buque",
+  "calado": 4,
+  "asientos": [
+   {
+    "nombre": "capitán",
+    "armas": [
+     "canon_naval"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "antiaéreo",
+    "armas": [
+     "canon_antiaereo"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Destructor de la marina alemana.",
+  "base": "destructor",
+  "modelo": "destructor",
+  "nacion": "alemania"
+ },
+ "flak_38": {
+  "nombre": "Flak 38 de 20 milímetros",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 420,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.6,
+  "alto": 2.2,
+  "reaparicion": 45,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "artillero",
+    "armas": [
+     "canon_20mm"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Antiaéreo ligero de tiro muy rápido.",
+  "base": "antiaereo",
+  "modelo": "antiaereo",
+  "nacion": "alemania"
+ },
+ "flak_88": {
+  "nombre": "Flak 36 de 88 milímetros",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 520,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 2.2,
+  "alto": 2.2,
+  "reaparicion": 45,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "artillero",
+    "armas": [
+     "canon_flak_88"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "El 88: antiaéreo pesado y el mejor cañón antitanque de la guerra.",
+  "base": "antiaereo",
+  "modelo": "antiaereo",
+  "nacion": "alemania"
+ },
+ "lefh_18": {
+  "nombre": "Obús leFH 18 de 105 milímetros",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 420,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.8,
+  "alto": 2.0,
+  "reaparicion": 45,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "artillero",
+    "armas": [
+     "obus_artilleria"
+    ],
+    "torreta": true,
+    "indirecto": true
+   }
+  ],
+  "descripcion": "La pieza divisionaria alemana.",
+  "base": "artilleria",
+  "modelo": "artilleria",
+  "nacion": "alemania"
+ },
+ "nebelwerfer": {
+  "nombre": "Nebelwerfer",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 420,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.8,
+  "alto": 2.0,
+  "reaparicion": 45,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "artillero",
+    "armas": [
+     "cohetes_salva"
+    ],
+    "torreta": true,
+    "indirecto": true
+   }
+  ],
+  "descripcion": "Lanzacohetes de seis tubos: los aliados lo llamaban «Moaning Minnie» por su gemido.",
+  "base": "artilleria",
+  "modelo": "artilleria",
+  "nacion": "alemania"
+ },
+ "nido_mg42": {
+  "nombre": "Nido de MG 42",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 250,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.2,
+  "alto": 1.4,
+  "reaparicion": 40,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "mg42_apoyo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Una MG 42 sobre trípode tras sacos terreros.",
+  "base": "ametralladora_fija",
+  "modelo": "ametralladora_fija",
+  "nacion": "alemania"
+ },
+ "kurogane": {
+  "nombre": "Kurogane Tipo 95",
+  "categoria": "tierra",
+  "locomocion": "rueda",
+  "vida": 300,
+  "blindaje": 0,
+  "velocidad_max": 21,
+  "marcha_atras": 8,
+  "aceleracion": 6,
+  "giro": 70,
+  "radio": 2.2,
+  "alto": 1.8,
+  "reaparicion": 30,
+  "motor": "motor_jeep",
+  "pendiente_max": 30,
+  "asientos": [
+   {
+    "nombre": "conductor",
+    "armas": []
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "pasajero",
+    "armas": [],
+    "propias": true
+   },
+   {
+    "nombre": "pasajero trasero",
+    "armas": [],
+    "propias": true
+   }
+  ],
+  "descripcion": "Coche de reconocimiento japonés.",
+  "base": "jeep",
+  "modelo": "jeep",
+  "nacion": "japon"
+ },
+ "type1_hoha": {
+  "nombre": "Semioruga Tipo 1 Ho-Ha",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 650,
+  "blindaje": 1,
+  "velocidad_max": 15,
+  "marcha_atras": 6,
+  "aceleracion": 3.5,
+  "giro": 45,
+  "radio": 3.2,
+  "alto": 2.5,
+  "reaparicion": 45,
+  "motor": "motor_blindado",
+  "pendiente_max": 34,
+  "punto_aparicion": true,
+  "asientos": [
+   {
+    "nombre": "conductor",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 1",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 2",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 3",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 4",
+    "armas": [],
+    "protegido": true
+   }
+  ],
+  "descripcion": "Transporte semioruga japonés.",
+  "base": "blindado",
+  "modelo": "blindado",
+  "nacion": "japon"
+ },
+ "type97_chiha": {
+  "nombre": "Tipo 97 Chi-Ha",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 600,
+  "blindaje": 1,
+  "velocidad_max": 11,
+  "marcha_atras": 5,
+  "aceleracion": 2.5,
+  "giro": 35,
+  "radio": 3.5,
+  "alto": 2.7,
+  "reaparicion": 60,
+  "motor": "motor_tanque_diesel",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_57",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Carro medio japonés: ligero, de blindaje fino y cañón corto.",
+  "base": "tanque",
+  "modelo": "tanque",
+  "nacion": "japon"
+ },
+ "type97_shinhoto": {
+  "nombre": "Tipo 97 Shinhoto Chi-Ha",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 700,
+  "blindaje": 1,
+  "velocidad_max": 11,
+  "marcha_atras": 5,
+  "aceleracion": 1.8,
+  "giro": 26,
+  "radio": 3.8,
+  "alto": 3.0,
+  "reaparicion": 90,
+  "motor": "motor_tanque_diesel",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_47",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "El Chi-Ha con torreta nueva y cañón de 47 milímetros de alta velocidad.",
+  "base": "tanque",
+  "modelo": "tanque_pesado",
+  "nacion": "japon"
+ },
+ "type95_hago": {
+  "nombre": "Tipo 95 Ha-Go",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 480,
+  "blindaje": 1,
+  "velocidad_max": 13,
+  "marcha_atras": 5,
+  "aceleracion": 2.5,
+  "giro": 35,
+  "radio": 3.5,
+  "alto": 2.7,
+  "reaparicion": 60,
+  "motor": "motor_tanque_diesel",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_37",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Carro ligero japonés, muy rápido y poco protegido.",
+  "base": "tanque",
+  "modelo": "tanque",
+  "nacion": "japon"
+ },
+ "a6m_zero": {
+  "nombre": "Mitsubishi A6M Zero",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 190,
+  "blindaje": 0,
+  "velocidad_max": 126,
+  "velocidad_min": 38,
+  "despegue": 42,
+  "aceleracion": 14,
+  "giro": 74,
+  "radio": 5,
+  "alto": 3,
+  "reaparicion": 60,
+  "motor": "motor_caza_radial",
+  "techo": 900,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza",
+     "bomba_caza"
+    ],
+    "protegido": true
+   }
+  ],
+  "descripcion": "El caza embarcado japonés: el más ágil del Pacífico, pero sin blindaje.",
+  "base": "caza",
+  "modelo": "caza",
+  "nacion": "japon"
+ },
+ "ki43": {
+  "nombre": "Nakajima Ki-43 Hayabusa",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 180,
+  "blindaje": 0,
+  "velocidad_max": 120,
+  "velocidad_min": 38,
+  "despegue": 42,
+  "aceleracion": 14,
+  "giro": 72,
+  "radio": 5,
+  "alto": 3,
+  "reaparicion": 60,
+  "motor": "motor_caza_radial",
+  "techo": 900,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza",
+     "bomba_caza"
+    ],
+    "protegido": true
+   }
+  ],
+  "descripcion": "El caza del ejército japonés, ligerísimo.",
+  "base": "caza",
+  "modelo": "caza",
+  "nacion": "japon"
+ },
+ "d3a_val": {
+  "nombre": "Aichi D3A Val",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 330,
+  "blindaje": 0,
+  "velocidad_max": 100,
+  "velocidad_min": 40,
+  "despegue": 46,
+  "aceleracion": 9,
+  "giro": 48,
+  "radio": 9,
+  "alto": 4,
+  "reaparicion": 90,
+  "motor": "motor_caza_radial",
+  "techo": 900,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza",
+     "bombas_picado"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "artillero de cola",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true,
+    "mira_atras": true
+   }
+  ],
+  "descripcion": "Bombardero en picado embarcado de Pearl Harbor.",
+  "base": "bombardero",
+  "modelo": "bombardero",
+  "nacion": "japon"
+ },
+ "b5n_kate": {
+  "nombre": "Nakajima B5N Kate",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 380,
+  "blindaje": 0,
+  "velocidad_max": 100,
+  "velocidad_min": 40,
+  "despegue": 46,
+  "aceleracion": 9,
+  "giro": 38,
+  "radio": 9,
+  "alto": 4,
+  "reaparicion": 90,
+  "motor": "motor_bombardero",
+  "techo": 900,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "bombardero",
+    "armas": [
+     "bombas"
+    ],
+    "protegido": true,
+    "mira_bombas": true
+   },
+   {
+    "nombre": "artillero de cola",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true,
+    "mira_atras": true
+   }
+  ],
+  "descripcion": "Bombardero torpedero y de nivel embarcado.",
+  "base": "bombardero",
+  "modelo": "bombardero",
+  "nacion": "japon"
+ },
+ "daihatsu": {
+  "nombre": "Lancha Daihatsu",
+  "categoria": "agua",
+  "locomocion": "agua",
+  "vida": 380,
+  "blindaje": 1,
+  "velocidad_max": 12,
+  "marcha_atras": 4,
+  "aceleracion": 2.5,
+  "giro": 32,
+  "radio": 4,
+  "alto": 2.5,
+  "reaparicion": 40,
+  "motor": "motor_lancha",
+  "calado": 0.8,
+  "varar": true,
+  "punto_aparicion": true,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "pasajero 1",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 2",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 3",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 4",
+    "armas": [],
+    "protegido": true
+   }
+  ],
+  "descripcion": "La lancha de desembarco japonesa de rampa, la que inspiró a las aliadas.",
+  "base": "lancha",
+  "modelo": "lancha",
+  "nacion": "japon"
+ },
+ "kagero": {
+  "nombre": "Destructor clase Kagero",
+  "categoria": "agua",
+  "locomocion": "agua_profunda",
+  "vida": 2200,
+  "blindaje": 2,
+  "velocidad_max": 11,
+  "marcha_atras": 3,
+  "aceleracion": 1.2,
+  "giro": 12,
+  "radio": 12,
+  "alto": 10,
+  "reaparicion": 120,
+  "motor": "motor_buque",
+  "calado": 4,
+  "asientos": [
+   {
+    "nombre": "capitán",
+    "armas": [
+     "canon_naval"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "antiaéreo",
+    "armas": [
+     "canon_antiaereo"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Destructor japonés rápido y bien armado.",
+  "base": "destructor",
+  "modelo": "destructor",
+  "nacion": "japon"
+ },
+ "type96_25": {
+  "nombre": "Antiaéreo Tipo 96 de 25 milímetros",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 420,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.6,
+  "alto": 2.2,
+  "reaparicion": 45,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "artillero",
+    "armas": [
+     "canon_20mm"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "El antiaéreo automático japonés.",
+  "base": "antiaereo",
+  "modelo": "antiaereo",
+  "nacion": "japon"
+ },
+ "type91_105": {
+  "nombre": "Obús Tipo 91 de 105 milímetros",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 420,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.8,
+  "alto": 2.0,
+  "reaparicion": 45,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "artillero",
+    "armas": [
+     "obus_artilleria"
+    ],
+    "torreta": true,
+    "indirecto": true
+   }
+  ],
+  "descripcion": "Obús de campaña japonés.",
+  "base": "artilleria",
+  "modelo": "artilleria",
+  "nacion": "japon"
+ },
+ "nido_type92": {
+  "nombre": "Búnker con ametralladora Tipo 92",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 330,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.2,
+  "alto": 1.4,
+  "reaparicion": 40,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "type_92_hmg"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Un nido de troncos de cocotero y arena con una Tipo 92.",
+  "base": "ametralladora_fija",
+  "modelo": "ametralladora_fija",
+  "nacion": "japon"
+ },
+ "fiat_508": {
+  "nombre": "Fiat 508 CM Coloniale",
+  "categoria": "tierra",
+  "locomocion": "rueda",
+  "vida": 300,
+  "blindaje": 0,
+  "velocidad_max": 21,
+  "marcha_atras": 8,
+  "aceleracion": 6,
+  "giro": 70,
+  "radio": 2.2,
+  "alto": 1.8,
+  "reaparicion": 30,
+  "motor": "motor_jeep",
+  "pendiente_max": 30,
+  "asientos": [
+   {
+    "nombre": "conductor",
+    "armas": []
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "pasajero",
+    "armas": [],
+    "propias": true
+   },
+   {
+    "nombre": "pasajero trasero",
+    "armas": [],
+    "propias": true
+   }
+  ],
+  "descripcion": "Coche ligero militar italiano.",
+  "base": "jeep",
+  "modelo": "jeep",
+  "nacion": "italia"
+ },
+ "ab41": {
+  "nombre": "Autoametralladora AB 41",
+  "categoria": "tierra",
+  "locomocion": "rueda",
+  "vida": 520,
+  "blindaje": 1,
+  "velocidad_max": 20,
+  "marcha_atras": 6,
+  "aceleracion": 3.5,
+  "giro": 45,
+  "radio": 3.2,
+  "alto": 2.5,
+  "reaparicion": 45,
+  "motor": "motor_blindado",
+  "pendiente_max": 34,
+  "punto_aparicion": false,
+  "asientos": [
+   {
+    "nombre": "conductor",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "artillero",
+    "armas": [
+     "canon_20mm",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   }
+  ],
+  "descripcion": "Blindado de ruedas con torreta y cañón de 20 milímetros.",
+  "base": "blindado",
+  "modelo": "blindado",
+  "nacion": "italia"
+ },
+ "m13_40": {
+  "nombre": "Carro M13/40",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 620,
+  "blindaje": 1,
+  "velocidad_max": 9,
+  "marcha_atras": 5,
+  "aceleracion": 2.5,
+  "giro": 35,
+  "radio": 3.5,
+  "alto": 2.7,
+  "reaparicion": 60,
+  "motor": "motor_tanque_diesel",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_47",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "El carro medio italiano del desierto, remachado y poco blindado.",
+  "base": "tanque",
+  "modelo": "tanque",
+  "nacion": "italia"
+ },
+ "macchi_c202": {
+  "nombre": "Macchi C.202 Folgore",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 240,
+  "blindaje": 0,
+  "velocidad_max": 130,
+  "velocidad_min": 38,
+  "despegue": 42,
+  "aceleracion": 14,
+  "giro": 64,
+  "radio": 5,
+  "alto": 3,
+  "reaparicion": 60,
+  "motor": "motor_caza",
+  "techo": 900,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza",
+     "bomba_caza"
+    ],
+    "protegido": true
+   }
+  ],
+  "descripcion": "Caza italiano elegante y veloz.",
+  "base": "caza",
+  "modelo": "caza",
+  "nacion": "italia"
+ },
+ "sm79": {
+  "nombre": "Savoia-Marchetti SM.79",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 460,
+  "blindaje": 0,
+  "velocidad_max": 100,
+  "velocidad_min": 40,
+  "despegue": 46,
+  "aceleracion": 9,
+  "giro": 38,
+  "radio": 9,
+  "alto": 4,
+  "reaparicion": 90,
+  "motor": "motor_bombardero",
+  "techo": 900,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "bombardero",
+    "armas": [
+     "bombas"
+    ],
+    "protegido": true,
+    "mira_bombas": true
+   },
+   {
+    "nombre": "artillero de cola",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true,
+    "mira_atras": true
+   }
+  ],
+  "descripcion": "El «Sparviero», bombardero trimotor.",
+  "base": "bombardero",
+  "modelo": "bombardero",
+  "nacion": "italia"
+ },
+ "breda_20_65": {
+  "nombre": "Antiaéreo Breda de 20 milímetros",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 420,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.6,
+  "alto": 2.2,
+  "reaparicion": 45,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "artillero",
+    "armas": [
+     "canon_20mm"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Antiaéreo ligero italiano.",
+  "base": "antiaereo",
+  "modelo": "antiaereo",
+  "nacion": "italia"
+ },
+ "obice_75_18": {
+  "nombre": "Obús de 75/18",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 420,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.8,
+  "alto": 2.0,
+  "reaparicion": 45,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "artillero",
+    "armas": [
+     "obus_artilleria"
+    ],
+    "torreta": true,
+    "indirecto": true
+   }
+  ],
+  "descripcion": "Obús de montaña italiano.",
+  "base": "artilleria",
+  "modelo": "artilleria",
+  "nacion": "italia"
+ },
+ "nido_breda": {
+  "nombre": "Nido de ametralladora Breda",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 250,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.2,
+  "alto": 1.4,
+  "reaparicion": 40,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Una Breda 37 tras sacos terreros.",
+  "base": "ametralladora_fija",
+  "modelo": "ametralladora_fija",
+  "nacion": "italia"
+ },
+ "helicoptero": {
+  "nombre": "Helicóptero de transporte",
+  "descripcion": "Lleva a una escuadra y la deja en cualquier claro; dos ametralladoras en las puertas.",
+  "categoria": "aire",
+  "locomocion": "helicoptero",
+  "vida": 420,
+  "blindaje": 0,
+  "velocidad_max": 55,
+  "subida": 8,
+  "aceleracion": 7,
+  "giro": 60,
+  "radio": 6,
+  "alto": 4,
+  "reaparicion": 60,
+  "motor": "motor_helicoptero",
+  "techo": 450,
+  "punto_aparicion": true,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador de la puerta izquierda",
+    "armas": [
+     "ametralladora_puerta"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "ametrallador de la puerta derecha",
+    "armas": [
+     "ametralladora_puerta"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "pasajero 1",
+    "armas": []
+   },
+   {
+    "nombre": "pasajero 2",
+    "armas": []
+   },
+   {
+    "nombre": "pasajero 3",
+    "armas": []
+   },
+   {
+    "nombre": "pasajero 4",
+    "armas": []
+   }
+  ]
+ },
+ "helicoptero_ataque": {
+  "nombre": "Helicóptero de ataque",
+  "descripcion": "Estrecho y rápido, con ametralladora rotativa y cohetes.",
+  "categoria": "aire",
+  "locomocion": "helicoptero",
+  "vida": 380,
+  "blindaje": 0,
+  "velocidad_max": 62,
+  "subida": 9,
+  "aceleracion": 8,
+  "giro": 70,
+  "radio": 5,
+  "alto": 3.5,
+  "reaparicion": 75,
+  "motor": "motor_helicoptero_ataque",
+  "techo": 450,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "cohetes_aire",
+     "minigun"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "artillero",
+    "armas": [
+     "minigun",
+     "lanzagranadas_torreta"
+    ],
+    "torreta": true,
+    "protegido": true
+   }
+  ]
+ },
+ "reactor": {
+  "nombre": "Cazabombardero a reacción",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 300,
+  "blindaje": 0,
+  "velocidad_max": 210,
+  "velocidad_min": 60,
+  "despegue": 70,
+  "aceleracion": 22,
+  "giro": 48,
+  "radio": 5,
+  "alto": 3,
+  "reaparicion": 90,
+  "motor": "motor_reaccion",
+  "techo": 1500,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza",
+     "napalm"
+    ],
+    "protegido": true
+   }
+  ],
+  "descripcion": "Un reactor: pasa a tanta velocidad que se oye después de haber pasado. Lleva napalm.",
+  "base": "caza"
+ },
+ "barca": {
+  "nombre": "Barca",
+  "categoria": "agua",
+  "locomocion": "agua",
+  "vida": 140,
+  "blindaje": 0,
+  "velocidad_max": 9,
+  "marcha_atras": 4,
+  "aceleracion": 2.5,
+  "giro": 32,
+  "radio": 2.5,
+  "alto": 1.2,
+  "reaparicion": 40,
+  "motor": "motor_barca",
+  "calado": 0.4,
+  "varar": true,
+  "punto_aparicion": false,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": []
+   },
+   {
+    "nombre": "proa",
+    "armas": [],
+    "propias": true
+   },
+   {
+    "nombre": "popa",
+    "armas": [],
+    "propias": true
+   }
+  ],
+  "descripcion": "Una barca de madera de remo y motor pequeño, para los ríos y los arrozales inundados.",
+  "base": "lancha"
+ },
+ "m151": {
+  "nombre": "Todoterreno M151 MUTT",
+  "categoria": "tierra",
+  "locomocion": "rueda",
+  "vida": 300,
+  "blindaje": 0,
+  "velocidad_max": 26,
+  "marcha_atras": 8,
+  "aceleracion": 6,
+  "giro": 70,
+  "radio": 2.2,
+  "alto": 1.8,
+  "reaparicion": 30,
+  "motor": "motor_jeep",
+  "pendiente_max": 30,
+  "asientos": [
+   {
+    "nombre": "conductor",
+    "armas": []
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "pasajero",
+    "armas": [],
+    "propias": true
+   },
+   {
+    "nombre": "pasajero trasero",
+    "armas": [],
+    "propias": true
+   }
+  ],
+  "descripcion": "El sucesor del jeep, con una M60 en el soporte.",
+  "base": "jeep",
+  "modelo": "jeep",
+  "nacion": "eeuu_vietnam"
+ },
+ "m113": {
+  "nombre": "Transporte blindado M113",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 600,
+  "blindaje": 1,
+  "velocidad_max": 17,
+  "marcha_atras": 6,
+  "aceleracion": 3.5,
+  "giro": 45,
+  "radio": 3.2,
+  "alto": 2.5,
+  "reaparicion": 45,
+  "motor": "motor_m113",
+  "pendiente_max": 34,
+  "punto_aparicion": true,
+  "asientos": [
+   {
+    "nombre": "conductor",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 1",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 2",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 3",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 4",
+    "armas": [],
+    "protegido": true
+   }
+  ],
+  "descripcion": "La «caja» de aluminio con orugas: lleva once hombres y una ametralladora del calibre 50.",
+  "base": "blindado",
+  "modelo": "blindado",
+  "nacion": "eeuu_vietnam"
+ },
+ "m48_patton": {
+  "nombre": "Carro M48A3 Patton",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 1050,
+  "blindaje": 2,
+  "velocidad_max": 13,
+  "marcha_atras": 5,
+  "aceleracion": 2.5,
+  "giro": 35,
+  "radio": 3.5,
+  "alto": 2.7,
+  "reaparicion": 60,
+  "motor": "motor_tanque_diesel",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_90",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Carro medio con cañón de 90 milímetros y botes de metralla contra la infantería.",
+  "base": "tanque",
+  "modelo": "tanque",
+  "nacion": "eeuu_vietnam"
+ },
+ "m551_sheridan": {
+  "nombre": "Carro M551 Sheridan",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 700,
+  "blindaje": 1,
+  "velocidad_max": 17,
+  "marcha_atras": 5,
+  "aceleracion": 1.8,
+  "giro": 26,
+  "radio": 3.8,
+  "alto": 3.0,
+  "reaparicion": 90,
+  "motor": "motor_tanque_pesado",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_122",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Carro ligero de aluminio con un cañón corto de 152 milímetros.",
+  "base": "tanque",
+  "modelo": "tanque_pesado",
+  "nacion": "eeuu_vietnam"
+ },
+ "f4_phantom": {
+  "nombre": "F-4 Phantom II",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 300,
+  "blindaje": 0,
+  "velocidad_max": 210,
+  "velocidad_min": 60,
+  "despegue": 70,
+  "aceleracion": 22,
+  "giro": 48,
+  "radio": 5,
+  "alto": 3,
+  "reaparicion": 90,
+  "motor": "motor_reaccion",
+  "techo": 1500,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza",
+     "napalm"
+    ],
+    "protegido": true
+   }
+  ],
+  "descripcion": "El gran cazabombardero de la guerra: dos turbinas, napalm y un rugido que llega tarde.",
+  "base": "caza",
+  "modelo": "reactor",
+  "nacion": "eeuu_vietnam"
+ },
+ "a1_skyraider": {
+  "nombre": "A-1 Skyraider",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 520,
+  "blindaje": 0,
+  "velocidad_max": 100,
+  "velocidad_min": 40,
+  "despegue": 46,
+  "aceleracion": 9,
+  "giro": 38,
+  "radio": 9,
+  "alto": 4,
+  "reaparicion": 90,
+  "motor": "motor_caza_radial",
+  "techo": 900,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza",
+     "napalm",
+     "bombas"
+    ],
+    "protegido": true
+   }
+  ],
+  "descripcion": "Avión de hélice de ataque a tierra: lento, robusto y cargado de bombas y napalm.",
+  "base": "bombardero",
+  "modelo": "bombardero",
+  "nacion": "eeuu_vietnam"
+ },
+ "uh1_huey": {
+  "nombre": "Helicóptero UH-1 Huey",
+  "descripcion": "El sonido de la guerra de Vietnam: el «whop-whop» de sus dos palas. Lleva una escuadra y dos M60 en las puertas.",
+  "categoria": "aire",
+  "locomocion": "helicoptero",
+  "vida": 420,
+  "blindaje": 0,
+  "velocidad_max": 55,
+  "subida": 8,
+  "aceleracion": 7,
+  "giro": 60,
+  "radio": 6,
+  "alto": 4,
+  "reaparicion": 60,
+  "motor": "motor_helicoptero",
+  "techo": 450,
+  "punto_aparicion": true,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador de la puerta izquierda",
+    "armas": [
+     "ametralladora_puerta"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "ametrallador de la puerta derecha",
+    "armas": [
+     "ametralladora_puerta"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "pasajero 1",
+    "armas": []
+   },
+   {
+    "nombre": "pasajero 2",
+    "armas": []
+   },
+   {
+    "nombre": "pasajero 3",
+    "armas": []
+   },
+   {
+    "nombre": "pasajero 4",
+    "armas": []
+   }
+  ],
+  "base": "helicoptero",
+  "modelo": "helicoptero",
+  "nacion": "eeuu_vietnam"
+ },
+ "ah1_cobra": {
+  "nombre": "Helicóptero AH-1 Cobra",
+  "descripcion": "El primer helicóptero de ataque: estrecho, rápido, con ametralladora rotativa y cohetes.",
+  "categoria": "aire",
+  "locomocion": "helicoptero",
+  "vida": 380,
+  "blindaje": 0,
+  "velocidad_max": 62,
+  "subida": 9,
+  "aceleracion": 8,
+  "giro": 70,
+  "radio": 5,
+  "alto": 3.5,
+  "reaparicion": 75,
+  "motor": "motor_helicoptero_ataque",
+  "techo": 450,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "cohetes_aire",
+     "minigun"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "artillero",
+    "armas": [
+     "minigun",
+     "lanzagranadas_torreta"
+    ],
+    "torreta": true,
+    "protegido": true
+   }
+  ],
+  "base": "helicoptero_ataque",
+  "modelo": "helicoptero_ataque",
+  "nacion": "eeuu_vietnam"
+ },
+ "pbr": {
+  "nombre": "Patrullera fluvial PBR",
+  "categoria": "agua",
+  "locomocion": "agua",
+  "vida": 360,
+  "blindaje": 0,
+  "velocidad_max": 18,
+  "marcha_atras": 4,
+  "aceleracion": 2.5,
+  "giro": 32,
+  "radio": 4,
+  "alto": 2.5,
+  "reaparicion": 40,
+  "motor": "motor_pbr",
+  "calado": 0.5,
+  "varar": true,
+  "punto_aparicion": true,
+  "asientos": [
+   {
+    "nombre": "patrón",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador de proa",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "ametrallador de popa",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "pasajero 1",
+    "armas": [],
+    "propias": true
+   },
+   {
+    "nombre": "pasajero 2",
+    "armas": [],
+    "propias": true
+   }
+  ],
+  "descripcion": "Barca de fibra de vidrio con propulsión a chorro para los ríos del delta, con ametralladoras del calibre 50.",
+  "base": "lancha",
+  "modelo": "lancha",
+  "nacion": "eeuu_vietnam"
+ },
+ "destructor_vietnam": {
+  "nombre": "Destructor clase Gearing",
+  "categoria": "agua",
+  "locomocion": "agua_profunda",
+  "vida": 2200,
+  "blindaje": 2,
+  "velocidad_max": 11,
+  "marcha_atras": 3,
+  "aceleracion": 1.2,
+  "giro": 12,
+  "radio": 12,
+  "alto": 10,
+  "reaparicion": 120,
+  "motor": "motor_buque",
+  "calado": 4,
+  "asientos": [
+   {
+    "nombre": "capitán",
+    "armas": [
+     "canon_naval"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "antiaéreo",
+    "armas": [
+     "canon_antiaereo"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Destructor que apoyaba desde la costa con sus cañones de 127 milímetros.",
+  "base": "destructor",
+  "modelo": "destructor",
+  "nacion": "eeuu_vietnam"
+ },
+ "m42_duster": {
+  "nombre": "M42 Duster",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 420,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.6,
+  "alto": 2.2,
+  "reaparicion": 45,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "artillero",
+    "armas": [
+     "canon_antiaereo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Antiaéreo doble de 40 milímetros, usado sobre todo contra la infantería.",
+  "base": "antiaereo",
+  "modelo": "antiaereo",
+  "nacion": "eeuu_vietnam"
+ },
+ "m101_105": {
+  "nombre": "Obús M101 de 105 milímetros",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 420,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.8,
+  "alto": 2.0,
+  "reaparicion": 45,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "artillero",
+    "armas": [
+     "obus_artilleria"
+    ],
+    "torreta": true,
+    "indirecto": true
+   }
+  ],
+  "descripcion": "El obús de las bases de fuego.",
+  "base": "artilleria",
+  "modelo": "artilleria",
+  "nacion": "eeuu_vietnam"
+ },
+ "nido_m60": {
+  "nombre": "Nido de ametralladora M60",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 250,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.2,
+  "alto": 1.4,
+  "reaparicion": 40,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Una M60 tras sacos terreros en el perímetro de la base.",
+  "base": "ametralladora_fija",
+  "modelo": "ametralladora_fija",
+  "nacion": "eeuu_vietnam"
+ },
+ "m151_arvn": {
+  "nombre": "Todoterreno M151",
+  "categoria": "tierra",
+  "locomocion": "rueda",
+  "vida": 300,
+  "blindaje": 0,
+  "velocidad_max": 24,
+  "marcha_atras": 8,
+  "aceleracion": 6,
+  "giro": 70,
+  "radio": 2.2,
+  "alto": 1.8,
+  "reaparicion": 30,
+  "motor": "motor_jeep",
+  "pendiente_max": 30,
+  "asientos": [
+   {
+    "nombre": "conductor",
+    "armas": []
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "pasajero",
+    "armas": [],
+    "propias": true
+   },
+   {
+    "nombre": "pasajero trasero",
+    "armas": [],
+    "propias": true
+   }
+  ],
+  "descripcion": "El todoterreno del ejército survietnamita.",
+  "base": "jeep",
+  "modelo": "jeep",
+  "nacion": "vietnam_sur"
+ },
+ "m113_arvn": {
+  "nombre": "Transporte blindado M113",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 600,
+  "blindaje": 1,
+  "velocidad_max": 17,
+  "marcha_atras": 6,
+  "aceleracion": 3.5,
+  "giro": 45,
+  "radio": 3.2,
+  "alto": 2.5,
+  "reaparicion": 45,
+  "motor": "motor_m113",
+  "pendiente_max": 34,
+  "punto_aparicion": true,
+  "asientos": [
+   {
+    "nombre": "conductor",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 1",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 2",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 3",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 4",
+    "armas": [],
+    "protegido": true
+   }
+  ],
+  "descripcion": "El «dragón verde» de la caballería blindada survietnamita.",
+  "base": "blindado",
+  "modelo": "blindado",
+  "nacion": "vietnam_sur"
+ },
+ "m41_walker": {
+  "nombre": "Carro ligero M41 Walker Bulldog",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 800,
+  "blindaje": 1,
+  "velocidad_max": 16,
+  "marcha_atras": 5,
+  "aceleracion": 2.5,
+  "giro": 35,
+  "radio": 3.5,
+  "alto": 2.7,
+  "reaparicion": 60,
+  "motor": "motor_tanque",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_76",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Carro ligero y rápido con cañón de 76 milímetros.",
+  "base": "tanque",
+  "modelo": "tanque",
+  "nacion": "vietnam_sur"
+ },
+ "m48_arvn": {
+  "nombre": "Carro M48A3 Patton",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 1050,
+  "blindaje": 2,
+  "velocidad_max": 13,
+  "marcha_atras": 5,
+  "aceleracion": 1.8,
+  "giro": 26,
+  "radio": 3.8,
+  "alto": 3.0,
+  "reaparicion": 90,
+  "motor": "motor_tanque_diesel",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_90",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Los Patton que recibió Vietnam del Sur en 1971.",
+  "base": "tanque",
+  "modelo": "tanque_pesado",
+  "nacion": "vietnam_sur"
+ },
+ "a1_arvn": {
+  "nombre": "A-1 Skyraider",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 520,
+  "blindaje": 0,
+  "velocidad_max": 100,
+  "velocidad_min": 40,
+  "despegue": 46,
+  "aceleracion": 9,
+  "giro": 38,
+  "radio": 9,
+  "alto": 4,
+  "reaparicion": 90,
+  "motor": "motor_caza_radial",
+  "techo": 900,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza",
+     "napalm",
+     "bombas"
+    ],
+    "protegido": true
+   }
+  ],
+  "descripcion": "El avión de ataque de la fuerza aérea survietnamita.",
+  "base": "bombardero",
+  "modelo": "bombardero",
+  "nacion": "vietnam_sur"
+ },
+ "f5_freedom": {
+  "nombre": "F-5 Freedom Fighter",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 300,
+  "blindaje": 0,
+  "velocidad_max": 190,
+  "velocidad_min": 60,
+  "despegue": 70,
+  "aceleracion": 22,
+  "giro": 48,
+  "radio": 5,
+  "alto": 3,
+  "reaparicion": 90,
+  "motor": "motor_reaccion",
+  "techo": 1500,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza",
+     "napalm"
+    ],
+    "protegido": true
+   }
+  ],
+  "descripcion": "Reactor ligero de ataque de Vietnam del Sur.",
+  "base": "caza",
+  "modelo": "reactor",
+  "nacion": "vietnam_sur"
+ },
+ "uh1_arvn": {
+  "nombre": "Helicóptero UH-1 Huey",
+  "descripcion": "Los Huey de la fuerza aérea survietnamita.",
+  "categoria": "aire",
+  "locomocion": "helicoptero",
+  "vida": 420,
+  "blindaje": 0,
+  "velocidad_max": 55,
+  "subida": 8,
+  "aceleracion": 7,
+  "giro": 60,
+  "radio": 6,
+  "alto": 4,
+  "reaparicion": 60,
+  "motor": "motor_helicoptero",
+  "techo": 450,
+  "punto_aparicion": true,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador de la puerta izquierda",
+    "armas": [
+     "ametralladora_puerta"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "ametrallador de la puerta derecha",
+    "armas": [
+     "ametralladora_puerta"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "pasajero 1",
+    "armas": []
+   },
+   {
+    "nombre": "pasajero 2",
+    "armas": []
+   },
+   {
+    "nombre": "pasajero 3",
+    "armas": []
+   },
+   {
+    "nombre": "pasajero 4",
+    "armas": []
+   }
+  ],
+  "base": "helicoptero",
+  "modelo": "helicoptero",
+  "nacion": "vietnam_sur"
+ },
+ "helicoptero_ataque_arvn": {
+  "nombre": "Huey artillado",
+  "descripcion": "Un Huey con cohetes y ametralladora rotativa.",
+  "categoria": "aire",
+  "locomocion": "helicoptero",
+  "vida": 400,
+  "blindaje": 0,
+  "velocidad_max": 55,
+  "subida": 9,
+  "aceleracion": 8,
+  "giro": 70,
+  "radio": 5,
+  "alto": 3.5,
+  "reaparicion": 75,
+  "motor": "motor_helicoptero_ataque",
+  "techo": 450,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "cohetes_aire",
+     "minigun"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "artillero",
+    "armas": [
+     "minigun",
+     "lanzagranadas_torreta"
+    ],
+    "torreta": true,
+    "protegido": true
+   }
+  ],
+  "base": "helicoptero_ataque",
+  "modelo": "helicoptero_ataque",
+  "nacion": "vietnam_sur"
+ },
+ "barca_arvn": {
+  "nombre": "Lancha fluvial",
+  "categoria": "agua",
+  "locomocion": "agua",
+  "vida": 140,
+  "blindaje": 0,
+  "velocidad_max": 9,
+  "marcha_atras": 4,
+  "aceleracion": 2.5,
+  "giro": 32,
+  "radio": 2.5,
+  "alto": 1.2,
+  "reaparicion": 40,
+  "motor": "motor_barca",
+  "calado": 0.4,
+  "varar": true,
+  "punto_aparicion": false,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": []
+   },
+   {
+    "nombre": "proa",
+    "armas": [],
+    "propias": true
+   },
+   {
+    "nombre": "popa",
+    "armas": [],
+    "propias": true
+   }
+  ],
+  "descripcion": "Barca de las fuerzas fluviales.",
+  "base": "lancha",
+  "modelo": "barca",
+  "nacion": "vietnam_sur"
+ },
+ "m101_arvn": {
+  "nombre": "Obús M101 de 105 milímetros",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 420,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.8,
+  "alto": 2.0,
+  "reaparicion": 45,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "artillero",
+    "armas": [
+     "obus_artilleria"
+    ],
+    "torreta": true,
+    "indirecto": true
+   }
+  ],
+  "descripcion": "Artillería survietnamita.",
+  "base": "artilleria",
+  "modelo": "artilleria",
+  "nacion": "vietnam_sur"
+ },
+ "nido_m60_arvn": {
+  "nombre": "Nido de ametralladora",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 250,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.2,
+  "alto": 1.4,
+  "reaparicion": 40,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Ametralladora del calibre 30 tras sacos terreros.",
+  "base": "ametralladora_fija",
+  "modelo": "ametralladora_fija",
+  "nacion": "vietnam_sur"
+ },
+ "gaz69": {
+  "nombre": "Todoterreno GAZ-69",
+  "categoria": "tierra",
+  "locomocion": "rueda",
+  "vida": 300,
+  "blindaje": 0,
+  "velocidad_max": 22,
+  "marcha_atras": 8,
+  "aceleracion": 6,
+  "giro": 70,
+  "radio": 2.2,
+  "alto": 1.8,
+  "reaparicion": 30,
+  "motor": "motor_jeep",
+  "pendiente_max": 30,
+  "asientos": [
+   {
+    "nombre": "conductor",
+    "armas": []
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "pasajero",
+    "armas": [],
+    "propias": true
+   },
+   {
+    "nombre": "pasajero trasero",
+    "armas": [],
+    "propias": true
+   }
+  ],
+  "descripcion": "El todoterreno soviético de los oficiales.",
+  "base": "jeep",
+  "modelo": "jeep",
+  "nacion": "vietnam_norte"
+ },
+ "btr152": {
+  "nombre": "Transporte blindado BTR-152",
+  "categoria": "tierra",
+  "locomocion": "rueda",
+  "vida": 560,
+  "blindaje": 1,
+  "velocidad_max": 18,
+  "marcha_atras": 6,
+  "aceleracion": 3.5,
+  "giro": 45,
+  "radio": 3.2,
+  "alto": 2.5,
+  "reaparicion": 45,
+  "motor": "motor_camion",
+  "pendiente_max": 34,
+  "punto_aparicion": true,
+  "asientos": [
+   {
+    "nombre": "conductor",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 1",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 2",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 3",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 4",
+    "armas": [],
+    "protegido": true
+   }
+  ],
+  "descripcion": "Camión blindado soviético de seis ruedas.",
+  "base": "blindado",
+  "modelo": "blindado",
+  "nacion": "vietnam_norte"
+ },
+ "t55": {
+  "nombre": "Carro T-54/T-55",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 1100,
+  "blindaje": 2,
+  "velocidad_max": 13,
+  "marcha_atras": 5,
+  "aceleracion": 2.5,
+  "giro": 35,
+  "radio": 3.5,
+  "alto": 2.7,
+  "reaparicion": 60,
+  "motor": "motor_tanque_diesel",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_100",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "El carro soviético con cañón de 100 milímetros: los que entraron en Saigón en 1975.",
+  "base": "tanque",
+  "modelo": "tanque",
+  "nacion": "vietnam_norte"
+ },
+ "pt76": {
+  "nombre": "Carro anfibio PT-76",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 620,
+  "blindaje": 1,
+  "velocidad_max": 12,
+  "marcha_atras": 5,
+  "aceleracion": 1.8,
+  "giro": 26,
+  "radio": 3.8,
+  "alto": 3.0,
+  "reaparicion": 90,
+  "motor": "motor_tanque_diesel",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_76",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Carro ligero que flota y cruza los ríos: el que atacó Lang Vei en 1968.",
+  "base": "tanque",
+  "modelo": "tanque_pesado",
+  "nacion": "vietnam_norte"
+ },
+ "mig21": {
+  "nombre": "MiG-21",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 260,
+  "blindaje": 0,
+  "velocidad_max": 220,
+  "velocidad_min": 60,
+  "despegue": 70,
+  "aceleracion": 22,
+  "giro": 52,
+  "radio": 5,
+  "alto": 3,
+  "reaparicion": 90,
+  "motor": "motor_reaccion",
+  "techo": 1500,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza",
+     "cohetes_aire"
+    ],
+    "protegido": true
+   }
+  ],
+  "descripcion": "Interceptor a reacción, rapidísimo y ligero.",
+  "base": "caza",
+  "modelo": "reactor",
+  "nacion": "vietnam_norte"
+ },
+ "mig17": {
+  "nombre": "MiG-17",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 300,
+  "blindaje": 0,
+  "velocidad_max": 170,
+  "velocidad_min": 55,
+  "despegue": 62,
+  "aceleracion": 9,
+  "giro": 38,
+  "radio": 9,
+  "alto": 4,
+  "reaparicion": 90,
+  "motor": "motor_reaccion",
+  "techo": 1300,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza",
+     "bombas_picado"
+    ],
+    "protegido": true
+   }
+  ],
+  "descripcion": "Caza a reacción subsónico, ágil y armado con cañones; también ataca a tierra.",
+  "base": "bombardero",
+  "modelo": "bombardero",
+  "nacion": "vietnam_norte"
+ },
+ "sampan": {
+  "nombre": "Sampán",
+  "categoria": "agua",
+  "locomocion": "agua",
+  "vida": 140,
+  "blindaje": 0,
+  "velocidad_max": 8,
+  "marcha_atras": 4,
+  "aceleracion": 2.5,
+  "giro": 32,
+  "radio": 2.5,
+  "alto": 1.2,
+  "reaparicion": 40,
+  "motor": "motor_barca",
+  "calado": 0.4,
+  "varar": true,
+  "punto_aparicion": true,
+  "asientos": [
+   {
+    "nombre": "patrón",
+    "armas": []
+   },
+   {
+    "nombre": "pasajero 1",
+    "armas": [],
+    "propias": true
+   },
+   {
+    "nombre": "pasajero 2",
+    "armas": [],
+    "propias": true
+   },
+   {
+    "nombre": "pasajero 3",
+    "armas": [],
+    "propias": true
+   }
+  ],
+  "descripcion": "Barca de madera de fondo plano que lleva hombres y munición por los ríos.",
+  "base": "lancha",
+  "modelo": "lancha",
+  "nacion": "vietnam_norte"
+ },
+ "zpu4": {
+  "nombre": "Antiaéreo ZPU-4",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 420,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.6,
+  "alto": 2.2,
+  "reaparicion": 45,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "artillero",
+    "armas": [
+     "canon_20mm"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Cuatro ametralladoras pesadas de 14,5 milímetros: la pesadilla de los helicópteros.",
+  "base": "antiaereo",
+  "modelo": "antiaereo",
+  "nacion": "vietnam_norte"
+ },
+ "m46_130": {
+  "nombre": "Cañón M-46 de 130 milímetros",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 420,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.8,
+  "alto": 2.0,
+  "reaparicion": 45,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "artillero",
+    "armas": [
+     "obus_artilleria"
+    ],
+    "torreta": true,
+    "indirecto": true
+   }
+  ],
+  "descripcion": "Cañón de largo alcance que bombardeaba Khe Sanh y Con Thien.",
+  "base": "artilleria",
+  "modelo": "artilleria",
+  "nacion": "vietnam_norte"
+ },
+ "nido_dshk": {
+  "nombre": "Nido de DShK",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 250,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.2,
+  "alto": 1.4,
+  "reaparicion": 40,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Una Dushka en un hoyo camuflado.",
+  "base": "ametralladora_fija",
+  "modelo": "ametralladora_fija",
+  "nacion": "vietnam_norte"
+ },
+ "sampan_vc": {
+  "nombre": "Sampán",
+  "categoria": "agua",
+  "locomocion": "agua",
+  "vida": 140,
+  "blindaje": 0,
+  "velocidad_max": 8,
+  "marcha_atras": 4,
+  "aceleracion": 2.5,
+  "giro": 32,
+  "radio": 2.5,
+  "alto": 1.2,
+  "reaparicion": 40,
+  "motor": "motor_barca",
+  "calado": 0.4,
+  "varar": true,
+  "punto_aparicion": true,
+  "asientos": [
+   {
+    "nombre": "patrón",
+    "armas": []
+   },
+   {
+    "nombre": "pasajero 1",
+    "armas": [],
+    "propias": true
+   },
+   {
+    "nombre": "pasajero 2",
+    "armas": [],
+    "propias": true
+   },
+   {
+    "nombre": "pasajero 3",
+    "armas": [],
+    "propias": true
+   }
+  ],
+  "descripcion": "Barca de madera de los ríos y canales del delta.",
+  "base": "lancha",
+  "modelo": "lancha",
+  "nacion": "viet_cong"
+ },
+ "dshk_aa_vc": {
+  "nombre": "DShK antiaérea",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 260,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.6,
+  "alto": 2.2,
+  "reaparicion": 45,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "artillero",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Ametralladora pesada en un trípode alto contra los helicópteros.",
+  "base": "antiaereo",
+  "modelo": "antiaereo",
+  "nacion": "viet_cong"
+ },
+ "mortero_82_vc": {
+  "nombre": "Emplazamiento de mortero de 82 milímetros",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 260,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.8,
+  "alto": 2.0,
+  "reaparicion": 45,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "artillero",
+    "armas": [
+     "obus_artilleria"
+    ],
+    "torreta": true,
+    "indirecto": true
+   }
+  ],
+  "descripcion": "Un mortero pesado camuflado entre los árboles.",
+  "base": "artilleria",
+  "modelo": "artilleria",
+  "nacion": "viet_cong"
+ },
+ "nido_vc": {
+  "nombre": "Búnker de ametralladora",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 330,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.2,
+  "alto": 1.4,
+  "reaparicion": 40,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Un búnker de troncos y tierra, casi invisible, con una ametralladora.",
+  "base": "ametralladora_fija",
+  "modelo": "ametralladora_fija",
+  "nacion": "viet_cong"
+ },
+ "jeep_fr": {
+  "nombre": "Jeep Willys",
+  "categoria": "tierra",
+  "locomocion": "rueda",
+  "vida": 300,
+  "blindaje": 0,
+  "velocidad_max": 24,
+  "marcha_atras": 8,
+  "aceleracion": 6,
+  "giro": 70,
+  "radio": 2.2,
+  "alto": 1.8,
+  "reaparicion": 30,
+  "motor": "motor_jeep",
+  "pendiente_max": 30,
+  "asientos": [
+   {
+    "nombre": "conductor",
+    "armas": []
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "pasajero",
+    "armas": [],
+    "propias": true
+   },
+   {
+    "nombre": "pasajero trasero",
+    "armas": [],
+    "propias": true
+   }
+  ],
+  "descripcion": "El jeep de la ayuda estadounidense.",
+  "base": "jeep",
+  "modelo": "jeep",
+  "nacion": "francia_indochina"
+ },
+ "m3_fr": {
+  "nombre": "Semioruga M3",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 650,
+  "blindaje": 1,
+  "velocidad_max": 15,
+  "marcha_atras": 6,
+  "aceleracion": 3.5,
+  "giro": 45,
+  "radio": 3.2,
+  "alto": 2.5,
+  "reaparicion": 45,
+  "motor": "motor_blindado",
+  "pendiente_max": 34,
+  "punto_aparicion": true,
+  "asientos": [
+   {
+    "nombre": "conductor",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 1",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 2",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 3",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 4",
+    "armas": [],
+    "protegido": true
+   }
+  ],
+  "descripcion": "Semioruga de la ayuda estadounidense.",
+  "base": "blindado",
+  "modelo": "blindado",
+  "nacion": "francia_indochina"
+ },
+ "m24_chaffee": {
+  "nombre": "Carro ligero M24 Chaffee",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 700,
+  "blindaje": 1,
+  "velocidad_max": 15,
+  "marcha_atras": 5,
+  "aceleracion": 2.5,
+  "giro": 35,
+  "radio": 3.5,
+  "alto": 2.7,
+  "reaparicion": 60,
+  "motor": "motor_tanque",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_75",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Diez Chaffee llegaron desmontados en avión a Dien Bien Phu: los «Bisonte».",
+  "base": "tanque",
+  "modelo": "tanque",
+  "nacion": "francia_indochina"
+ },
+ "f8f_bearcat": {
+  "nombre": "Grumman F8F Bearcat",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 260,
+  "blindaje": 0,
+  "velocidad_max": 130,
+  "velocidad_min": 38,
+  "despegue": 42,
+  "aceleracion": 14,
+  "giro": 60,
+  "radio": 5,
+  "alto": 3,
+  "reaparicion": 60,
+  "motor": "motor_caza_radial",
+  "techo": 900,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza",
+     "napalm"
+    ],
+    "protegido": true
+   }
+  ],
+  "descripcion": "Caza de hélice con bombas y napalm, el apoyo aéreo francés.",
+  "base": "caza",
+  "modelo": "caza",
+  "nacion": "francia_indochina"
+ },
+ "dakota": {
+  "nombre": "C-47 Dakota",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 520,
+  "blindaje": 0,
+  "velocidad_max": 85,
+  "velocidad_min": 40,
+  "despegue": 46,
+  "aceleracion": 9,
+  "giro": 38,
+  "radio": 9,
+  "alto": 4,
+  "reaparicion": 90,
+  "motor": "motor_bombardero",
+  "techo": 900,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "bombardero",
+    "armas": [
+     "bombas"
+    ],
+    "protegido": true,
+    "mira_bombas": true
+   },
+   {
+    "nombre": "artillero de cola",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true,
+    "mira_atras": true
+   }
+  ],
+  "descripcion": "El avión de transporte que lanzaba paracaidistas y víveres sobre el valle.",
+  "base": "bombardero",
+  "modelo": "bombardero",
+  "nacion": "francia_indochina"
+ },
+ "m2a1_fr": {
+  "nombre": "Obús de 105 milímetros",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 420,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.8,
+  "alto": 2.0,
+  "reaparicion": 45,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "artillero",
+    "armas": [
+     "obus_artilleria"
+    ],
+    "torreta": true,
+    "indirecto": true
+   }
+  ],
+  "descripcion": "La artillería del campo atrincherado.",
+  "base": "artilleria",
+  "modelo": "artilleria",
+  "nacion": "francia_indochina"
+ },
+ "nido_fr": {
+  "nombre": "Blocao",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 250,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.2,
+  "alto": 1.4,
+  "reaparicion": 40,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Un fortín de sacos y troncos con una ametralladora.",
+  "base": "ametralladora_fija",
+  "modelo": "ametralladora_fija",
+  "nacion": "francia_indochina"
+ },
+ "quad50_fr": {
+  "nombre": "Cuádruple del calibre 50",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 420,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.6,
+  "alto": 2.2,
+  "reaparicion": 45,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "artillero",
+    "armas": [
+     "canon_antiaereo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Cuatro ametralladoras pesadas usadas contra la infantería.",
+  "base": "antiaereo",
+  "modelo": "antiaereo",
+  "nacion": "francia_indochina"
+ },
+ "land_rover": {
+  "nombre": "Land Rover",
+  "categoria": "tierra",
+  "locomocion": "rueda",
+  "vida": 300,
+  "blindaje": 0,
+  "velocidad_max": 24,
+  "marcha_atras": 8,
+  "aceleracion": 6,
+  "giro": 70,
+  "radio": 2.2,
+  "alto": 1.8,
+  "reaparicion": 30,
+  "motor": "motor_jeep",
+  "pendiente_max": 30,
+  "asientos": [
+   {
+    "nombre": "conductor",
+    "armas": []
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "pasajero",
+    "armas": [],
+    "propias": true
+   },
+   {
+    "nombre": "pasajero trasero",
+    "armas": [],
+    "propias": true
+   }
+  ],
+  "descripcion": "El todoterreno australiano.",
+  "base": "jeep",
+  "modelo": "jeep",
+  "nacion": "australia_vietnam"
+ },
+ "m113_aus": {
+  "nombre": "Transporte blindado M113",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 600,
+  "blindaje": 1,
+  "velocidad_max": 17,
+  "marcha_atras": 6,
+  "aceleracion": 3.5,
+  "giro": 45,
+  "radio": 3.2,
+  "alto": 2.5,
+  "reaparicion": 45,
+  "motor": "motor_m113",
+  "pendiente_max": 34,
+  "punto_aparicion": true,
+  "asientos": [
+   {
+    "nombre": "conductor",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 1",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 2",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 3",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 4",
+    "armas": [],
+    "protegido": true
+   }
+  ],
+  "descripcion": "Los M113 que llegaron con munición a Long Tan bajo la lluvia.",
+  "base": "blindado",
+  "modelo": "blindado",
+  "nacion": "australia_vietnam"
+ },
+ "centurion": {
+  "nombre": "Carro Centurion",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 1150,
+  "blindaje": 2,
+  "velocidad_max": 10,
+  "marcha_atras": 5,
+  "aceleracion": 2.5,
+  "giro": 35,
+  "radio": 3.5,
+  "alto": 2.7,
+  "reaparicion": 60,
+  "motor": "motor_tanque_pesado",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_85",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Carro pesado británico que abría camino entre los búnkeres.",
+  "base": "tanque",
+  "modelo": "tanque",
+  "nacion": "australia_vietnam"
+ },
+ "uh1_raaf": {
+  "nombre": "Helicóptero UH-1 Huey de la RAAF",
+  "descripcion": "Los Huey del escuadrón 9 de la RAAF.",
+  "categoria": "aire",
+  "locomocion": "helicoptero",
+  "vida": 420,
+  "blindaje": 0,
+  "velocidad_max": 55,
+  "subida": 8,
+  "aceleracion": 7,
+  "giro": 60,
+  "radio": 6,
+  "alto": 4,
+  "reaparicion": 60,
+  "motor": "motor_helicoptero",
+  "techo": 450,
+  "punto_aparicion": true,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador de la puerta izquierda",
+    "armas": [
+     "ametralladora_puerta"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "ametrallador de la puerta derecha",
+    "armas": [
+     "ametralladora_puerta"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "pasajero 1",
+    "armas": []
+   },
+   {
+    "nombre": "pasajero 2",
+    "armas": []
+   },
+   {
+    "nombre": "pasajero 3",
+    "armas": []
+   },
+   {
+    "nombre": "pasajero 4",
+    "armas": []
+   }
+  ],
+  "base": "helicoptero",
+  "modelo": "helicoptero",
+  "nacion": "australia_vietnam"
+ },
+ "m101_aus": {
+  "nombre": "Obús L5 de 105 milímetros",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 420,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.8,
+  "alto": 2.0,
+  "reaparicion": 45,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "artillero",
+    "armas": [
+     "obus_artilleria"
+    ],
+    "torreta": true,
+    "indirecto": true
+   }
+  ],
+  "descripcion": "La artillería neozelandesa de Nui Dat.",
+  "base": "artilleria",
+  "modelo": "artilleria",
+  "nacion": "australia_vietnam"
+ },
+ "nido_aus": {
+  "nombre": "Nido de M60",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 250,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.2,
+  "alto": 1.4,
+  "reaparicion": 40,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Una M60 en el perímetro.",
+  "base": "ametralladora_fija",
+  "modelo": "ametralladora_fija",
+  "nacion": "australia_vietnam"
+ }
+}

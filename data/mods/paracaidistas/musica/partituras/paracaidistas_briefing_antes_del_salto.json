@@ -1,0 +1,198 @@
+{
+ "circunstancia": "briefing",
+ "nombre": "paracaidistas_briefing_antes_del_salto",
+ "descripcion": "Antes del salto: sol menor, caja suave y un tema de trompa sobre cuerdas, como hombres que repasan el mapa en silencio.",
+ "tempo": 76,
+ "tonica": 43,
+ "modo": "EOLIO",
+ "compas": 4,
+ "pasos": [
+  [
+   "prog",
+   [
+    [
+     [
+      0,
+      "d"
+     ],
+     [
+      5,
+      "d"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      4,
+      "M"
+     ]
+    ]
+   ]
+  ],
+  [
+   "prog_tema",
+   []
+  ],
+  [
+   "prog",
+   [
+    [
+     [
+      5,
+      "d"
+     ],
+     [
+      2,
+      "d"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      5,
+      "d"
+     ],
+     [
+      6,
+      "d"
+     ],
+     [
+      3,
+      "m7"
+     ],
+     [
+      4,
+      "M"
+     ]
+    ]
+   ]
+  ],
+  [
+   "prog_tema",
+   []
+  ],
+  [
+   "capa_ostinato",
+   [
+    0,
+    28,
+    "pizz"
+   ],
+   {
+    "lo": 43,
+    "figura": [
+     0,
+     2,
+     1,
+     2
+    ],
+    "paso": 1,
+    "vel": 0.38
+   }
+  ],
+  [
+   "capa_pad",
+   [
+    0,
+    28
+   ],
+   {
+    "lo": 50,
+    "hi": 67,
+    "n": 4,
+    "vel": [
+     0.32,
+     0.48
+    ],
+    "ataque": 0.8
+   }
+  ],
+  [
+   "capa_bajo",
+   [
+    0,
+    28
+   ],
+   {
+    "lo": 31,
+    "patron": "marcha",
+    "vel": 0.45,
+    "ataque": 0.05,
+    "rel": 0.3
+   }
+  ],
+  [
+   "capa_caja",
+   [
+    4,
+    28,
+    "suave"
+   ],
+   {
+    "vel": [
+     0.3,
+     0.42
+    ],
+    "redoble_cada": 8
+   }
+  ],
+  [
+   "capa_tema",
+   [
+    4,
+    "trompa",
+    55
+   ],
+   {
+    "vel": 0.55
+   }
+  ],
+  [
+   "capa_melodia",
+   [
+    12,
+    20,
+    "maderas",
+    60,
+    74
+   ],
+   {
+    "vel": 0.45,
+    "estilo": "medio"
+   }
+  ],
+  [
+   "capa_tema",
+   [
+    20,
+    "violines",
+    67
+   ],
+   {
+    "vel": 0.5
+   }
+  ],
+  [
+   "capa_timbal",
+   [
+    20,
+    28,
+    "marcha"
+   ],
+   {
+    "vel": 0.45,
+    "redoble_final": 8
+   }
+  ]
+ ],
+ "ajustes": {
+  "sonoridad": -20,
+  "hueco": -2.5
+ }
+}

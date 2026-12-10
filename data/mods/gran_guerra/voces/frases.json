@@ -1,0 +1,60 @@
+{
+ "_info": "Frases nuevas del mod: las grabaciones van en voces/<idioma>/<voz>/<clave>.ogg (las genera herramientas/generar_voces.py --mod).",
+ "frases": {
+  "gg_orden_salir": {
+   "grupo": "orden",
+   "es": "¡Arriba! ¡Fuera de la trinchera!",
+   "en": "Over the top! Out of the trench!"
+  },
+  "gg_orden_bayonetas": {
+   "grupo": "orden",
+   "es": "¡Calad bayonetas!",
+   "en": "Fix bayonets!"
+  },
+  "gg_orden_silencio": {
+   "grupo": "orden",
+   "es": "Silencio en la tierra de nadie. Ni una cerilla.",
+   "en": "Silence in no man's land. Not a single match."
+  },
+  "gg_grito_gas": {
+   "grupo": "grito",
+   "es": "¡Gas! ¡Gas! ¡Poneos las caretas!",
+   "en": "Gas! Gas! Masks on!"
+  },
+  "gg_grito_barro": {
+   "grupo": "grito",
+   "es": "¡Me hundo en el barro! ¡Echadme una mano!",
+   "en": "I'm sinking in the mud! Give me a hand!"
+  },
+  "gg_grito_carro": {
+   "grupo": "grito",
+   "es": "¡Carro de combate! ¡Apuntad a las mirillas!",
+   "en": "Tank! Aim for the vision slits!"
+  },
+  "gg_grito_avion": {
+   "grupo": "grito",
+   "es": "¡Avión encima de la trinchera!",
+   "en": "Aircraft over the trench!"
+  },
+  "gg_radio_corredor": {
+   "grupo": "radio",
+   "es": "Corredor del puesto de mando: mantened la línea a toda costa.",
+   "en": "Runner from headquarters: hold the line at all costs."
+  },
+  "gg_radio_telefono": {
+   "grupo": "radio",
+   "es": "La línea de teléfono está cortada. Mandad un corredor.",
+   "en": "The telephone line is cut. Send a runner."
+  },
+  "gg_radio_bengala": {
+   "grupo": "radio",
+   "es": "¡Bengala verde! La artillería alarga el tiro.",
+   "en": "Green flare! The artillery is lifting its fire."
+  },
+  "gg_mando_armisticio": {
+   "grupo": "mando",
+   "es": "Alto el fuego a las once en punto. Ni un disparo más.",
+   "en": "Ceasefire at eleven o'clock. Not one more shot."
+  }
+ }
+}

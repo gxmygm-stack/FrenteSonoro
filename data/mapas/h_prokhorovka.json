@@ -1,0 +1,57 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_prokhorovka",
+ "orden": 111,
+ "nombre": "Prójorovka",
+ "descripcion": "12 de julio de 1943. La gran batalla de carros de Kursk: cientos de T-34 cargan contra los Tiger por la estepa.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "estepa",
+ "tamano": 1800,
+ "semilla": 11822,
+ "relieve": 0.2,
+ "num_banderas": 6,
+ "num_pueblos": 2,
+ "vegetacion": 0.2,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "El terraplén del ferrocarril",
+  "El koljós Oktyabrsky",
+  "La cota 252,2",
+  "El granjero de Storozhevoye",
+  "Prójorovka",
+  "El río Psel"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Alemania",
+   "nacion": "alemania",
+   "vehiculos": {
+    "tanque": "tiger_i",
+    "tanque_pesado": "panther"
+   }
+  },
+  "B": {
+   "nombre": "Unión Soviética",
+   "nacion": "urss"
+  }
+ },
+ "nombres_pueblos": [
+  "Prójorovka",
+  "Storozhevoye"
+ ],
+ "aniversario": "1943-07-12",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "La cota 252,2",
+   "nombre": "La cota 252,2",
+   "texto": "Sobre esta loma chocaron los blindados soviéticos y alemanes el 12 de julio de 1943."
+  }
+ ]
+}

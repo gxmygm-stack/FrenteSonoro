@@ -1,0 +1,170 @@
+# Créditos de los sonidos de serie
+
+Todos los archivos de esta carpeta se han generado por **síntesis por modelado físico** con el
+**Generador de Sonidos Extendidos** (licencia MIT), de Héctor J. Benítez Corredera.
+No contienen ninguna grabación ni muestra de audio de terceros.
+
+Se pueden volver a generar con `herramientas/generar_sonidos.py` (ver su ayuda), que lee la receta y los
+parámetros de cada sonido en `data/sonidos/catalogo.json`. Las tomas extra (`clave__2.ogg`, `clave__3.ogg`)
+son variaciones de la misma receta.
+
+Los sonidos marcados como «sintetico» en el catálogo (señales de navegación) no son archivos: los genera el juego.
+
+## Clave y receta
+
+Receta: identificador del catálogo del generador, o familia de modelos físicos (con los sucesos que la componen).
+
+- `disparo_fusil` (3 tomas): «disparo_rifle»
+- `disparo_subfusil` (3 tomas): «disparo_subfusil»
+- `disparo_ametralladora` (3 tomas): «disparo_fusil»
+- `disparo_precision` (3 tomas): «disparo_rifle»
+- `disparo_pistola` (3 tomas): «disparo_pistola»
+- `disparo_lanzacohetes`: «lanzacohetes»
+- `canon_tanque`: «canon_tanque_disparo»
+- `disparo_ametralladora_pesada` (3 tomas): «disparo_rifle»
+- `disparo_avion` (3 tomas): «disparo_fusil»
+- `canon_naval`: «canon_naval»
+- `canon_antiaereo` (3 tomas): familia «secuencia» (explosion, golpe)
+- `canon_artilleria`: familia «explosion_tnt»
+- `disparo_lejano`: «disparos_lejanos»
+- `recarga_fusil`: «cargar_peine_rifle»
+- `recarga_subfusil`: «recarga_subfusil»
+- `recarga_ametralladora`: «recarga_ametralladora_cinta»
+- `recarga_pistola`: «recargar_pistola»
+- `recarga_lanzacohetes`: «lanzacohetes_cargar»
+- `recarga_canon`: «canon_tanque_cargar»
+- `sin_municion`: «pistola_clic_vacio»
+- `cambio_arma`: familia «secuencia» (tela, golpe)
+- `granada_lanzar`: familia «secuencia» (granada_quitar_anilla, whoosh)
+- `granada_cae`: «granada_rebota_suelo»
+- `mina_colocar`: familia «secuencia» (raspado, caida, golpe)
+- `bomba_suelta`: familia «secuencia» (golpe, fm)
+- `obus_silbido`: «artilleria_pasa_por_encima»
+- `explosion_granada` (3 tomas): «explosion_granada_campo»
+- `explosion_cohete` (2 tomas): «explosion_cohete_campo»
+- `explosion_obus` (2 tomas): familia «explosion_tnt»
+- `explosion_bomba`: familia «explosion_tnt»
+- `explosion_mina`: «explosion_mina_campo»
+- `explosion_antiaerea` (2 tomas): familia «explosion_tnt»
+- `explosion_artilleria` (2 tomas): familia «explosion_tnt»
+- `explosion_agua`: familia «secuencia» (explosion_tnt, liquido)
+- `explosion_vehiculo`: «explosion_vehiculo_campo»
+- `explosion_objetivo`: familia «secuencia» (explosion_tnt, explosion, fractura)
+- `bala_pasa` (3 tomas): «bala_pasa_762»
+- `impacto_tierra` (3 tomas): «balazo_fisico_tierra»
+- `impacto_piedra` (3 tomas): «balazo_fisico_piedra»
+- `impacto_madera` (3 tomas): «balazo_fisico_madera»
+- `impacto_metal` (3 tomas): familia «impacto_bala»
+- `impacto_chapa` (3 tomas): «balazo_fisico_chapa»
+- `impacto_agua` (3 tomas): «balazo_fisico_agua»
+- `impacto_arena` (3 tomas): «balazo_fisico_arena»
+- `impacto_hormigon` (3 tomas): «balazo_fisico_hormigon»
+- `impacto_carne` (3 tomas): «balazo_fisico_carne»
+- `acierto`: familia «golpe»
+- `baja`: familia «melodia»
+- `paso_hierba` (3 tomas): familia «pisada»
+- `paso_tierra` (3 tomas): familia «pisada»
+- `paso_arena` (3 tomas): familia «pisada»
+- `paso_roca` (3 tomas): familia «pisada»
+- `paso_piedra` (3 tomas): familia «pisada»
+- `paso_madera` (3 tomas): familia «pisada»
+- `paso_metal` (3 tomas): familia «pisada»
+- `paso_hormigon` (3 tomas): familia «pisada»
+- `paso_agua` (3 tomas): familia «liquido»
+- `nadar` (2 tomas): «brazada»
+- `arrastrarse` (2 tomas): familia «secuencia» (tela, raspado)
+- `agacharse`: familia «secuencia» (tela, golpe)
+- `salto`: familia «secuencia» (tela, voz)
+- `aterrizaje`: «aterrizaje_salto_tierra»
+- `escalera` (3 tomas): familia «pisada»
+- `caida_agua`: «chapuzon»
+- `dolor` (3 tomas): «quejido»
+- `muerte` (2 tomas): «grito_hombre»
+- `latido`: familia «latido»
+- `respiracion`: familia «voz»
+- `paracaidas_abrir`: «paracaidas_abre»
+- `viento_caida`: «viento_caida»
+- `paracaidas_tela`: familia «tela»
+- `motor_jeep`: familia «motor_cilindros»
+- `motor_blindado`: familia «motor_cilindros»
+- `motor_tanque`: familia «motor_cilindros»
+- `orugas`: familia «ambiente» (dientes, cadena, raspado)
+- `motor_caza`: familia «ambiente» (motor_cilindros, rotor)
+- `motor_bombardero`: familia «ambiente» (motor)
+- `motor_lancha`: familia «motor»
+- `motor_buque`: familia «ambiente» (motor, ventilador)
+- `motor_portaaviones`: familia «ambiente» (motor, ventilador)
+- `torreta`: familia «ambiente» (motor_electrico, dientes)
+- `olas_casco`: «casco_olas»
+- `vehiculo_entrar`: «escotilla_cerrar»
+- `vehiculo_salir`: «escotilla_abrir»
+- `vehiculo_choque`: «choque»
+- `vehiculo_roce`: «choque_leve»
+- `vehiculo_llamas`: familia «fuego»
+- `alarma_daño`: familia «tono»
+- `perdida_alarma`: familia «bocina»
+- `aviso_suelo`: familia «tono»
+- `tren_aterrizaje`: «aterrizaje»
+- `varado`: familia «secuencia» (raspado, golpe)
+- `aplastar`: «escombros_madera»
+- `viento_altura`: familia «viento»
+- `amb_campo`: familia «ambiente» (viento, insecto, pajaro)
+- `amb_desierto`: «desierto_dia»
+- `amb_costa`: «costa_acantilado»
+- `amb_mar`: «mar»
+- `amb_bosque`: «bosque_dia»
+- `amb_pueblo`: familia «ambiente» (viento, golpe, crujido_madera)
+- `amb_puerto`: «puerto_pesquero»
+- `amb_interior`: familia «ambiente» (viento, crujido_madera)
+- `amb_base`: familia «ambiente» (generador_electrico, camion_militar, viento, radio_cambio_corto, botas_soldados_marcha, golpe)
+- `amb_playa`: «olas_rompientes_arena»
+- `amb_aerodromo`: familia «ambiente» (viento, avioneta_lejana, tela)
+- `amb_batalla_lejana`: familia «ambiente» (viento, disparo_rifle, rafaga_corta_ametralladora_media, explosion_tnt)
+- `bandera_capturada`: familia «melodia»
+- `bandera_perdida`: familia «melodia»
+- `bandera_disputa`: familia «bocina»
+- `bandera_neutral`: familia «melodia»
+- `bandera_zona`: familia «melodia»
+- `tickets_bajos`: familia «campana»
+- `victoria`: «jingle_victoria_grande_trompeta»
+- `derrota`: «jingle_derrota_trompeta»
+- `aparicion`: «cerrojo_rifle»
+- `mision_objetivo`: familia «tono»
+- `mision_hecho`: familia «melodia»
+- `mision_fallida`: familia «melodia»
+- `radio_on`: familia «secuencia» (golpe, radio_estatica_militar)
+- `radio_off`: familia «secuencia» (radio_estatica_militar, golpe)
+- `chat`: «radio_pitido_fin_mensaje»
+- `marcado`: familia «melodia»
+- `curar`: familia «secuencia» (tela)
+- `reparar`: familia «secuencia» (dientes, golpe)
+- `municion`: familia «secuencia» (golpe, cadena)
+- `prismaticos`: familia «secuencia» (tela, golpe)
+- `diana`: familia «secuencia» (golpe, caida)
+- `ui_mover`: «ui_metal_hover»
+- `ui_aceptar`: «ui_metal_enviar»
+- `ui_cancelar`: «ui_metal_cerrar»
+- `ui_borde`: «ui_madera_clic»
+- `ui_ajuste`: «ui_metal_vol_subir»
+- `ui_abrir`: «ui_metal_abrir»
+- `ui_error`: «ui_metal_error»
+- `casquillo` (3 tomas): familia «secuencia» (caida)
+- `cerrojo` (2 tomas): «cerrojo_rifle»
+- `rebote` (3 tomas): «rebote_bala_piedra»
+- `explosion_lejana` (2 tomas): familia «explosion_tnt»
+- `metralla` (2 tomas): «escombros_lluvia_tierra»
+- `motor_arranque`: familia «motor_cilindros»
+- `avion_pasada` (2 tomas): familia «secuencia» (motor_cilindros, whoosh)
+- `sirena_antiaerea`: familia «sirena_mecanica»
+- `cuchillo_tajo` (3 tomas): familia «whoosh»
+- `cuchillo_golpe` (3 tomas): familia «secuencia» (golpe, tela)
+- `disparo_silenciado` (3 tomas): familia «secuencia» (arma_fuego, golpe)
+- `disparo_carabina` (3 tomas): «disparo_semiautomatico»
+- `carga_colocar`: familia «secuencia» (golpe, raspado, tono)
+- `carga_tic`: familia «tono»
+- `explosion_carga`: familia «secuencia» (explosion_tnt, fractura, escombros_piedra)
+- `alarma_enemiga`: familia «sirena_mecanica»
+- `papeles`: familia «secuencia» (arrugado, tela, golpe)
+- `amb_lluvia`: familia «ambiente» (lluvia_fisica)
+- `amb_noche`: familia «ambiente» (insecto, viento)
+- `trueno` (3 tomas): familia «trueno»

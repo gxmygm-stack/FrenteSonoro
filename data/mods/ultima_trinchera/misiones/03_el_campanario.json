@@ -1,0 +1,113 @@
+{
+ "formato": 1,
+ "id": "ultima_trinchera_03_el_campanario",
+ "nombre": "El campanario",
+ "plantilla": "francotirador",
+ "mapa": "ultima_trinchera_iglesia",
+ "ficha_mapa": {
+  "formato": 1,
+  "generador": 1,
+  "id": "ultima_trinchera_iglesia",
+  "orden": 312,
+  "nombre": "La iglesia del cruce",
+  "descripcion": "Una iglesia de piedra en un cruce de caminos, con su campanario y su cementerio. Desde arriba se ven llegar las cuatro carreteras.",
+  "guerra": "segunda_guerra",
+  "historico": false,
+  "bioma": "campo",
+  "paisaje": "",
+  "tamano": 600,
+  "semilla": 3103,
+  "relieve": 0.3,
+  "num_banderas": 3,
+  "num_pueblos": 1,
+  "vegetacion": 0.3,
+  "aviacion": false,
+  "armada": false,
+  "blindados": false,
+  "nombres_banderas": [
+   "El cruce",
+   "La iglesia",
+   "El cementerio"
+  ],
+  "orden_banderas": true,
+  "equipos": {
+   "A": {
+    "nombre": "Estados Unidos",
+    "nacion": "eeuu"
+   },
+   "B": {
+    "nombre": "Alemania",
+    "nacion": "alemania"
+   }
+  },
+  "nombres_pueblos": [
+   "Cruz de los Caminos"
+  ],
+  "vehiculos": [
+   {
+    "tipo": "ametralladora_fija",
+    "equipo": "bandera",
+    "pos": [
+     284.2,
+     201.7,
+     2.0
+    ],
+    "rumbo": 0.0
+   },
+   {
+    "tipo": "ametralladora_fija",
+    "equipo": "bandera",
+    "pos": [
+     135.3,
+     308.0,
+     6.1
+    ],
+    "rumbo": 0.0
+   },
+   {
+    "tipo": "ametralladora_fija",
+    "equipo": "bandera",
+    "pos": [
+     271.1,
+     406.7,
+     5.2
+    ],
+    "rumbo": 0.0
+   }
+  ]
+ },
+ "equipo_jugador": "A",
+ "dificultad": "normal",
+ "bots": {
+  "A": 8,
+  "B": 20
+ },
+ "tickets": {
+  "A": 180,
+  "B": 150
+ },
+ "tiempo_limite": 0,
+ "objetivos": [
+  {
+   "tipo": "puesto_tirador",
+   "bandera": 1
+  },
+  {
+   "tipo": "contener",
+   "bandera": 1,
+   "cantidad": 10,
+   "oleada": 5,
+   "cada": 30,
+   "segundos": 420
+  },
+  {
+   "tipo": "sobrevivir",
+   "segundos": 120
+  }
+ ],
+ "semilla": 7103,
+ "clase_recomendada": "reconocimiento",
+ "hora": "noche",
+ "clima": "niebla",
+ "briefing": "Oleada tres. Sube al campanario de la iglesia del cruce y contén desde arriba las oleadas que llegan por las cuatro carreteras: diez bajas tuyas. Luego, aguanta dos minutos más."
+}

@@ -1,0 +1,68 @@
+{
+ "id": "ut_hacia_el_mar",
+ "orden": 360,
+ "nombre": "Hacia el mar",
+ "guerra": "segunda_guerra",
+ "descripcion": "Lugares inventados. Un pelotón aislado se repliega hacia la costa, de posición en posición, y el enemigo no le da respiro. Cuatro noches, del silo al faro.",
+ "narracion": "El frente se ha roto. Nadie sabe dónde está el batallón. Un pelotón se ha quedado solo, lejos de la costa, y tiene que llegar al mar.",
+ "tickets": 120,
+ "batallones": 3,
+ "fases": [
+  {
+   "mapa": "ultima_trinchera_granja",
+   "nombre": "La granja del silo",
+   "invertir": true,
+   "narracion": "Primera noche. El pelotón se hace fuerte en una granja. El enemigo llega por los campos.",
+   "hora": "noche",
+   "clima": "niebla"
+  },
+  {
+   "mapa": "ultima_trinchera_iglesia",
+   "nombre": "La iglesia del cruce",
+   "invertir": true,
+   "narracion": "Segunda noche. Un cruce de caminos y una iglesia con campanario: quien lo tenga, domina la carretera.",
+   "hora": "noche",
+   "clima": "lluvia"
+  },
+  {
+   "mapa": "ultima_trinchera_fuerte",
+   "nombre": "El fuerte de la colina",
+   "invertir": true,
+   "narracion": "Tercera noche. Un fuerte viejo de muros gruesos. Se puede aguantar mucho tiempo, si no se acaba la munición.",
+   "hora": "noche",
+   "clima": "despejado"
+  },
+  {
+   "mapa": "ultima_trinchera_faro",
+   "nombre": "La isla del faro",
+   "invertir": true,
+   "narracion": "Última noche. Ya se oye el mar. Desde el faro se puede hacer señales a los barcos, si alguien aguanta hasta el alba.",
+   "hora": "noche",
+   "clima": "viento"
+  }
+ ],
+ "refuerzos": {
+  "A": {
+   "tipo": "artilleria_pesada",
+   "nombre": "Los morteros de la compañía de asalto",
+   "sonido": "silbato_oleada",
+   "alfombra": false,
+   "impactos": 10,
+   "duracion_s": 30
+  },
+  "B": {
+   "tipo": "artilleria_pesada",
+   "nombre": "Bengalas y fuego de los morteros del batallón perdido",
+   "sonido": "bengala_iluminacion",
+   "alfombra": false,
+   "impactos": 8,
+   "duracion_s": 30
+  }
+ },
+ "final_A": "El pelotón ha caído antes de llegar al mar. Nadie volverá a contar sus cinco noches.",
+ "final_B": "Al alba, una lancha recoge a los supervivientes junto al faro. Han llegado al mar.",
+ "bandos": {
+  "A": "El enemigo",
+  "B": "El pelotón aislado"
+ }
+}

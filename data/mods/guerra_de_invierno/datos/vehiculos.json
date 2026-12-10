@@ -1,0 +1,342 @@
+{
+ "_info": "Vehículos nuevos del mod Guerra de Invierno: entradas completas copiadas de un vehículo de serie parecido y cambiadas.",
+ "vickers_6t": {
+  "nombre": "Vickers de 6 toneladas",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 560,
+  "blindaje": 1,
+  "velocidad_max": 9,
+  "marcha_atras": 5,
+  "aceleracion": 2.5,
+  "giro": 40,
+  "radio": 3.5,
+  "alto": 2.7,
+  "reaparicion": 60,
+  "motor": "motor_t26",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_37",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "El único carro finlandés: un Vickers británico con cañón Bofors de 37 milímetros. Muchos llegaron sin cañón y solo combatieron una vez, en Honkaniemi, cerca de Summa: por eso solo sale en ese mapa.",
+  "base": "tanque",
+  "modelo": "tanque",
+  "nacion": "finlandia"
+ },
+ "fokker_d21": {
+  "nombre": "Fokker D.XXI",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 230,
+  "blindaje": 0,
+  "velocidad_max": 115,
+  "velocidad_min": 38,
+  "despegue": 42,
+  "aceleracion": 14,
+  "giro": 64,
+  "radio": 5,
+  "alto": 3,
+  "reaparicion": 60,
+  "motor": "motor_fokker",
+  "techo": 900,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza",
+     "bomba_caza"
+    ],
+    "protegido": true
+   }
+  ],
+  "descripcion": "Caza holandés de tren fijo y motor radial, con esquís en invierno: pocos contra muchos, y aun así derribaron decenas de bombarderos.",
+  "base": "caza",
+  "modelo": "caza",
+  "nacion": "finlandia"
+ },
+ "blenheim": {
+  "nombre": "Bristol Blenheim",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 440,
+  "blindaje": 0,
+  "velocidad_max": 105,
+  "velocidad_min": 40,
+  "despegue": 46,
+  "aceleracion": 9,
+  "giro": 38,
+  "radio": 9,
+  "alto": 4,
+  "reaparicion": 90,
+  "motor": "motor_bombardero",
+  "techo": 900,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "bombardero",
+    "armas": [
+     "bombas"
+    ],
+    "protegido": true,
+    "mira_bombas": true
+   },
+   {
+    "nombre": "artillero de cola",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true,
+    "mira_atras": true
+   }
+  ],
+  "descripcion": "Bombardero bimotor británico de la Fuerza Aérea Finlandesa: atacaba las columnas soviéticas en las carreteras del bosque.",
+  "base": "bombardero",
+  "modelo": "bombardero",
+  "nacion": "finlandia"
+ },
+ "canon_76_1902": {
+  "nombre": "Cañón de campaña de 76 milímetros modelo 1902",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 420,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.8,
+  "alto": 2.0,
+  "reaparicion": 45,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "artillero",
+    "armas": [
+     "obus_artilleria"
+    ],
+    "torreta": true,
+    "indirecto": true
+   }
+  ],
+  "descripcion": "El viejo cañón ruso de 1902, que usaban los dos ejércitos: los finlandeses lo llamaban 76 K/02 y apenas tenían granadas para él.",
+  "base": "artilleria",
+  "modelo": "artilleria"
+ },
+ "t26": {
+  "nombre": "T-26",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 600,
+  "blindaje": 1,
+  "velocidad_max": 9,
+  "marcha_atras": 5,
+  "aceleracion": 2.5,
+  "giro": 40,
+  "radio": 3.5,
+  "alto": 2.7,
+  "reaparicion": 60,
+  "motor": "motor_t26",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_45",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "El carro ligero más numeroso del Ejército Rojo, de motor de gasolina: ruidoso, vulnerable a los cócteles molotov y perdido a cientos en los bosques.",
+  "base": "tanque",
+  "modelo": "tanque",
+  "nacion": "urss_1939"
+ },
+ "t28": {
+  "nombre": "T-28",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 1050,
+  "blindaje": 2,
+  "velocidad_max": 9,
+  "marcha_atras": 5,
+  "aceleracion": 1.8,
+  "giro": 26,
+  "radio": 3.8,
+  "alto": 3.0,
+  "reaparicion": 90,
+  "motor": "motor_tanque_pesado",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_76_corto",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "ametrallador de la torreta trasera",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   }
+  ],
+  "descripcion": "Carro medio de tres torretas: cañón corto de 76 y dos ametralladoras. Atacó la línea Mannerheim en Summa con blindaje añadido.",
+  "base": "tanque",
+  "modelo": "tanque_pesado",
+  "nacion": "urss_1939"
+ },
+ "i16": {
+  "nombre": "Polikarpov I-16",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 230,
+  "blindaje": 0,
+  "velocidad_max": 125,
+  "velocidad_min": 38,
+  "despegue": 42,
+  "aceleracion": 14,
+  "giro": 68,
+  "radio": 5,
+  "alto": 3,
+  "reaparicion": 60,
+  "motor": "motor_i16",
+  "techo": 900,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza",
+     "bomba_caza"
+    ],
+    "protegido": true
+   }
+  ],
+  "descripcion": "El «Ishak», caza rechoncho y rapidísimo de giro, con tren retráctil y motor radial.",
+  "base": "caza",
+  "modelo": "caza",
+  "nacion": "urss_1939"
+ },
+ "sb2": {
+  "nombre": "Túpolev SB-2",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 460,
+  "blindaje": 0,
+  "velocidad_max": 108,
+  "velocidad_min": 40,
+  "despegue": 46,
+  "aceleracion": 9,
+  "giro": 38,
+  "radio": 9,
+  "alto": 4,
+  "reaparicion": 90,
+  "motor": "motor_bombardero",
+  "techo": 900,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "bombardero",
+    "armas": [
+     "bombas"
+    ],
+    "protegido": true,
+    "mira_bombas": true
+   },
+   {
+    "nombre": "artillero de cola",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true,
+    "mira_atras": true
+   }
+  ],
+  "descripcion": "Bombardero medio bimotor soviético que bombardeó Helsinki y las ciudades finlandesas.",
+  "base": "bombardero",
+  "modelo": "bombardero",
+  "nacion": "urss_1939"
+ },
+ "gaz_m1": {
+  "nombre": "GAZ-M1 «Emka»",
+  "categoria": "tierra",
+  "locomocion": "rueda",
+  "vida": 300,
+  "blindaje": 0,
+  "velocidad_max": 20,
+  "marcha_atras": 8,
+  "aceleracion": 6,
+  "giro": 70,
+  "radio": 2.2,
+  "alto": 1.8,
+  "reaparicion": 30,
+  "motor": "motor_camion",
+  "pendiente_max": 30,
+  "asientos": [
+   {
+    "nombre": "conductor",
+    "armas": []
+   },
+   {
+    "nombre": "pasajero",
+    "armas": [],
+    "propias": true
+   },
+   {
+    "nombre": "pasajero trasero",
+    "armas": [],
+    "propias": true
+   }
+  ],
+  "descripcion": "El coche de los oficiales soviéticos: en las carreteras heladas del bosque, más un estorbo que una ayuda.",
+  "base": "jeep",
+  "modelo": "jeep",
+  "nacion": "urss_1939"
+ }
+}

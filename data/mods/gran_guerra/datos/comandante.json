@@ -1,0 +1,58 @@
+{
+ "_info": "Comandante de la Gran Guerra (1.4.0). Se mezcla con data/datos/comandante.json: «por_era» cambia las habilidades solo para los ejércitos de la época primera_guerra y «por_nacion», solo para un ejército. Lo que no se escribe se queda como el de serie; null quita la habilidad.",
+ "por_era": {
+  "primera_guerra": {
+   "artilleria": {
+    "nombre": "Barrera de artillería",
+    "descripcion": "Las baterías de campaña machacan el punto: unos 16 obuses en 20 segundos, con un silbido antes de cada uno. La petición va por el cable del teléfono de campaña y tarda más que en 1944.",
+    "coste": 130,
+    "recarga": 200,
+    "retraso": 14,
+    "duracion": 20,
+    "proyectiles": 16,
+    "dispersion": 34,
+    "arma": "gg_canon_75_mle1897"
+   },
+   "humo": {
+    "nombre": "Granadas de humo de los morteros",
+    "descripcion": "Los morteros de trinchera lanzan bombas de humo sobre el punto: tapan la vista de los dos bandos durante 40 segundos. No tapan el sonido.",
+    "retraso": 8,
+    "duracion": 40
+   },
+   "reconocimiento": {
+    "nombre": "Avión de observación",
+    "descripcion": "Un biplano de observación sobrevuela la zona y su observador anota lo que ve; a la vuelta deja caer un mensaje lastrado. Marca a los enemigos de ese momento para todo tu bando; la información envejece.",
+    "coste": 70,
+    "recarga": 150,
+    "retraso": 18,
+    "radio": 120,
+    "marcar_s": 6,
+    "sonido": "motor_biplano_lineal_gg"
+   },
+   "suministros": {
+    "nombre": "Columna de porteadores",
+    "descripcion": "Una columna de porteadores sube por la trinchera de comunicación con cajas de munición y de granadas: repone munición a quien esté cerca durante 90 segundos. Nadie lanza cajas en paracaídas en 1916.",
+    "retraso": 20,
+    "suministro": 200,
+    "sonido": "paso_barro"
+   },
+   "refuerzos": {
+    "nombre": "Batallón de reserva",
+    "descripcion": "Un batallón de reserva sube a primera línea por las trincheras de comunicación: tu bando gana tickets (hasta 20). Se oyen los silbatos de los oficiales.",
+    "sonido": "silbato_asalto_gg"
+   }
+  }
+ },
+ "por_nacion": {
+  "gg_alemania": {
+   "artilleria": {
+    "arma": "gg_fk96_77"
+   }
+  },
+  "gg_imperio_britanico": {
+   "artilleria": {
+    "arma": "gg_qf_18_libras"
+   }
+  }
+ }
+}

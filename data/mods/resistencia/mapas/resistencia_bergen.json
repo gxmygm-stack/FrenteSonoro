@@ -1,0 +1,89 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "resistencia_bergen",
+ "orden": 344,
+ "nombre": "Bergen: el puerto",
+ "descripcion": "1943 y 1944. Bajo las montañas de Bergen, los pesqueros del «autobús de Shetland» traen armas y radios, y los saboteadores de la Compañía Linge preparan sus cargas contra los barcos y los depósitos del puerto.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "puerto",
+ "paisaje": "montana",
+ "tamano": 1100,
+ "semilla": 1942,
+ "relieve": 0.6,
+ "num_banderas": 6,
+ "num_pueblos": 2,
+ "vegetacion": 0.4,
+ "aviacion": true,
+ "armada": true,
+ "blindados": false,
+ "nombres_banderas": [
+  "Nordnes",
+  "Mercado del pescado",
+  "Bryggen",
+  "Fortaleza de Bergenhus",
+  "Puddefjord",
+  "Laksevåg"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Resistencia noruega",
+   "nacion": "res_noruega"
+  },
+  "B": {
+   "nombre": "Fuerzas de ocupación",
+   "nacion": "res_ocupacion"
+  }
+ },
+ "nombres_pueblos": [
+  "Bergen",
+  "Laksevåg"
+ ],
+ "aniversario": "1945-05-08",
+ "clima": {
+  "dinamico": true,
+  "inicial": "lluvia_bergen",
+  "estados": {
+   "lluvia_bergen": 4,
+   "niebla": 2,
+   "viento": 1,
+   "despejado": 1
+  }
+ },
+ "zonas": [
+  {
+   "nombre": "Nordnes",
+   "descripcion": "La península de Nordnes, con sus casas de madera en cuesta y una batería alemana en la punta que vigila la entrada del puerto."
+  },
+  {
+   "nombre": "Bryggen",
+   "descripcion": "Los viejos almacenes de madera de los comerciantes de la Hansa, en fila frente al muelle. Pasillos estrechos y crujientes."
+  },
+  {
+   "nombre": "Fortaleza de Bergenhus",
+   "descripcion": "Murallas de piedra junto al puerto, convertidas en cuartel de la Kriegsmarine."
+  },
+  {
+   "nombre": "Laksevåg",
+   "descripcion": "Al otro lado del Puddefjord, los astilleros y el gran búnker de hormigón de los submarinos alemanes."
+  },
+  {
+   "nombre": "Los depósitos del puerto",
+   "x": 790,
+   "y": 641,
+   "radio": 40,
+   "ambiente": "puerto",
+   "descripcion": "Depósitos de combustible y pertrechos de la marina alemana: el blanco de las cargas de los saboteadores."
+  }
+ ],
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Bryggen",
+   "nombre": "La emisora del desván",
+   "texto": "Un desván con una radio escondida, como las que usaba el grupo Theta para avisar a Londres de los barcos alemanes que entraban en Bergen."
+  }
+ ]
+}

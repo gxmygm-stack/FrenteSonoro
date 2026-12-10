@@ -1,0 +1,409 @@
+{
+ "_info": "Sonidos nuevos del mod Guerra de Invierno, con el mismo formato que data/sonidos/catalogo.json. Se generan con herramientas/generar_sonidos.py y el Generador de Sonidos Extendidos. «respaldo»: el sonido de serie que suena si falta el archivo.",
+ "sonidos": [
+  {
+   "clave": "disparo_suomi",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Disparo del Suomi KP/-31: chasquido rápido y limpio de 9 milímetros, entre los pinos.",
+   "receta": {
+    "familia": "arma_fuego",
+    "params": {
+     "calibre_mm": 9.0,
+     "canon_m": 0.31,
+     "accion": "ninguna",
+     "casquillo": false,
+     "disparos": 1,
+     "entorno": "bosque",
+     "mezcla_entorno": 0.35
+    }
+   },
+   "params": {
+    "duracion": 0.45,
+    "lufs": -15.0
+   },
+   "variantes": 3,
+   "respaldo": "disparo_subfusil"
+  },
+  {
+   "clave": "recarga_suomi",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Recarga del Suomi: el tambor de 71 balas sale, entra el nuevo y se monta el cerrojo.",
+   "receta": "recarga de cargador de tambor metálico",
+   "params": {
+    "duracion": 2.4,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "recarga_tambor"
+  },
+  {
+   "clave": "disparo_lahti_saloranta",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Disparo del Lahti-Saloranta: ritmo medio y seco del 7,62.",
+   "receta": {
+    "familia": "arma_fuego",
+    "params": {
+     "calibre_mm": 7.62,
+     "canon_m": 0.57,
+     "accion": "ninguna",
+     "casquillo": true,
+     "disparos": 1,
+     "entorno": "bosque",
+     "mezcla_entorno": 0.35
+    }
+   },
+   "params": {
+    "duracion": 0.7,
+    "lufs": -14.0
+   },
+   "variantes": 3,
+   "respaldo": "disparo_ametralladora"
+  },
+  {
+   "clave": "disparo_lahti_l39",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "El estampido enorme del Lahti L-39 de 20 milímetros: hace temblar la nieve de las ramas.",
+   "receta": {
+    "familia": "arma_fuego",
+    "params": {
+     "calibre_mm": 20.0,
+     "canon_m": 1.3,
+     "accion": "semiauto",
+     "casquillo": true,
+     "disparos": 1,
+     "distancia": 5.0,
+     "entorno": "bosque",
+     "mezcla_entorno": 0.45
+    }
+   },
+   "params": {
+    "duracion": 2.2,
+    "lufs": -12.0
+   },
+   "variantes": 2,
+   "respaldo": "disparo_ptrd"
+  },
+  {
+   "clave": "disparo_lahti_l35",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Disparo de la pistola Lahti L-35.",
+   "receta": {
+    "familia": "arma_fuego",
+    "params": {
+     "calibre_mm": 9.0,
+     "canon_m": 0.107,
+     "accion": "semiauto",
+     "casquillo": true,
+     "disparos": 1,
+     "entorno": "bosque",
+     "mezcla_entorno": 0.3
+    }
+   },
+   "params": {
+    "duracion": 0.7,
+    "lufs": -15.0
+   },
+   "variantes": 2,
+   "respaldo": "disparo_pistola"
+  },
+  {
+   "clave": "disparo_ppd",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Ráfaga del subfusil soviético PPD, más lenta que la del Suomi.",
+   "receta": "disparo_subfusil",
+   "params": {
+    "duracion": 0.45,
+    "lufs": -15.0,
+    "tono": 0.1
+   },
+   "variantes": 3,
+   "respaldo": "disparo_ppsh"
+  },
+  {
+   "clave": "molotov_rompe",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Cóctel molotov: el cristal estalla y el líquido prende con un soplido de llamas.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "fractura",
+       "params": {
+        "material": "vidrio",
+        "tamano": 0.12,
+        "trozos": 30,
+        "superficie": "hormigon"
+       },
+       "dur": 1.0,
+       "g": 0.9
+      },
+      {
+       "t": 0.08,
+       "familia": "fuego",
+       "params": {
+        "tipo": "incendio",
+        "tamano": 1.4,
+        "crepitar": 1.6
+       },
+       "dur": 2.6,
+       "g": 0.8
+      }
+     ],
+     "sala": "bosque",
+     "mezcla_sala": 0.25
+    }
+   },
+   "params": {
+    "duracion": 2.8,
+    "lufs": -14.0
+   },
+   "variantes": 3,
+   "respaldo": "explosion_granada"
+  },
+  {
+   "clave": "motor_fokker",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Motor radial Bristol Mercury del Fokker D.XXI.",
+   "receta": {
+    "familia": "motor",
+    "params": {
+     "tipo": "avioneta",
+     "rpm": 2300,
+     "rpm_fin": 2300,
+     "carga": 0.75
+    }
+   },
+   "params": {
+    "duracion": 4.0,
+    "lufs": -17.0
+   },
+   "variantes": 1,
+   "respaldo": "motor_caza_radial"
+  },
+  {
+   "clave": "motor_i16",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Motor radial del Polikarpov I-16: áspero y potente.",
+   "receta": {
+    "familia": "motor",
+    "params": {
+     "tipo": "avioneta",
+     "rpm": 2600,
+     "rpm_fin": 2600,
+     "carga": 0.85,
+     "fallos": 0.03
+    }
+   },
+   "params": {
+    "duracion": 4.0,
+    "lufs": -17.0
+   },
+   "variantes": 1,
+   "respaldo": "motor_caza_radial"
+  },
+  {
+   "clave": "motor_t26",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Motor de gasolina de cuatro cilindros opuestos del T-26 y del Vickers, con el traqueteo de las orugas.",
+   "receta": {
+    "familia": "ambiente",
+    "params": {
+     "capas": [
+      {
+       "familia": "motor_cilindros",
+       "params": {
+        "configuracion": "boxer4",
+        "rpm": 1700,
+        "rpm_fin": 1700,
+        "perfil": "constante",
+        "carga": 0.6,
+        "silenciador": 0.3,
+        "mecanica": 0.45
+       },
+       "g": 0.85
+      },
+      {
+       "familia": "dientes",
+       "params": {
+        "tasa": 14.0,
+        "gesto": "constante",
+        "f_clic": 700,
+        "material": "acero",
+        "jitter": 0.2
+       },
+       "g": 0.45
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 4.0,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "motor_tanque"
+  },
+  {
+   "clave": "clamor_finlandia",
+   "categoria": "efectos",
+   "grupo": "Voces",
+   "bucle": false,
+   "descripcion": "Gritos de una sección finlandesa al lanzarse al asalto desde el bosque.",
+   "receta": {
+    "familia": "multitud",
+    "params": {
+     "personas": 14,
+     "emocion": "animo",
+     "distancia": 25.0,
+     "sala": "bosque",
+     "mezcla_sala": 0.3
+    }
+   },
+   "params": {
+    "duracion": 2.0,
+    "lufs": -18.0
+   },
+   "variantes": 2,
+   "respaldo": "clamor_eeuu"
+  },
+  {
+   "clave": "esquis_nieve",
+   "categoria": "efectos",
+   "grupo": "Movimiento",
+   "bucle": false,
+   "descripcion": "Esquís de madera deslizándose sobre nieve polvo, con el golpe de los bastones.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "raspado",
+       "params": {
+        "material": "madera",
+        "superficie": "madera",
+        "velocidad": 1.4,
+        "presion": 0.25,
+        "gestos": 1
+       },
+       "dur": 1.1,
+       "g": 0.7
+      },
+      {
+       "t": 0.15,
+       "familia": "pisada",
+       "params": {
+        "superficie": "nieve",
+        "calzado": "bota",
+        "ritmo": 1.0,
+        "peso": 40
+       },
+       "dur": 0.5,
+       "g": 0.4
+      }
+     ],
+     "sala": "bosque",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 1.3,
+    "lufs": -22.0
+   },
+   "variantes": 3,
+   "respaldo": "paso_nieve"
+  },
+  {
+   "clave": "hielo_cruje",
+   "categoria": "efectos",
+   "grupo": "Ambiente",
+   "bucle": false,
+   "descripcion": "El hielo de un lago que cruje y canta bajo el peso: ese «piu» largo del hielo que se tensa con el frío.",
+   "receta": {
+    "familia": "muelle",
+    "params": {
+     "etapas": 140,
+     "coef": -0.8,
+     "eco_ms": 90,
+     "realim": 0.55,
+     "golpes": 2,
+     "brillo": 1.3
+    }
+   },
+   "params": {
+    "duracion": 3.0,
+    "lufs": -20.0
+   },
+   "variantes": 2,
+   "respaldo": "paso_nieve"
+  },
+  {
+   "clave": "viento_taiga",
+   "categoria": "ambiente",
+   "grupo": "Ambiente",
+   "bucle": true,
+   "descripcion": "Viento helado de la taiga entre abetos cargados de nieve, con algún tronco que restalla de frío.",
+   "receta": {
+    "familia": "ambiente",
+    "params": {
+     "capas": [
+      {
+       "familia": "viento",
+       "params": {
+        "velocidad": 13.0,
+        "rafagas": 0.6,
+        "silbido": 0.45
+       },
+       "g": 1.0
+      }
+     ],
+     "sucesos": [
+      {
+       "familia": "fractura",
+       "params": {
+        "material": "madera",
+        "tamano": 0.4,
+        "trozos": 6,
+        "superficie": "tierra"
+       },
+       "tasa": 0.04,
+       "g": 0.25
+      }
+     ],
+     "sala": "bosque",
+     "mezcla_sala": 0.3
+    }
+   },
+   "params": {
+    "duracion": 20.0,
+    "lufs": -27.0
+   },
+   "variantes": 1,
+   "respaldo": "amb_nieve"
+  }
+ ]
+}

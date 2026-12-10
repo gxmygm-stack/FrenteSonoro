@@ -1,0 +1,111 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "ultima_trinchera_iglesia",
+ "orden": 312,
+ "nombre": "La iglesia del cruce",
+ "descripcion": "Una iglesia de piedra en un cruce de caminos, con su campanario y su cementerio. Desde arriba se ven llegar las cuatro carreteras.",
+ "guerra": "segunda_guerra",
+ "historico": false,
+ "bioma": "campo",
+ "paisaje": "",
+ "tamano": 600,
+ "semilla": 3103,
+ "relieve": 0.3,
+ "num_banderas": 3,
+ "num_pueblos": 1,
+ "vegetacion": 0.3,
+ "aviacion": false,
+ "armada": false,
+ "blindados": false,
+ "nombres_banderas": [
+  "El cruce",
+  "La iglesia",
+  "El cementerio"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Estados Unidos",
+   "nacion": "eeuu"
+  },
+  "B": {
+   "nombre": "Alemania",
+   "nacion": "alemania"
+  }
+ },
+ "nombres_pueblos": [
+  "Cruz de los Caminos"
+ ],
+ "vehiculos": [
+  {
+   "tipo": "ametralladora_fija",
+   "equipo": "bandera",
+   "pos": [
+    284.2,
+    201.7,
+    2.0
+   ],
+   "rumbo": 0.0
+  },
+  {
+   "tipo": "ametralladora_fija",
+   "equipo": "bandera",
+   "pos": [
+    135.3,
+    308.0,
+    6.1
+   ],
+   "rumbo": 0.0
+  },
+  {
+   "tipo": "ametralladora_fija",
+   "equipo": "bandera",
+   "pos": [
+    271.1,
+    406.7,
+    5.2
+   ],
+   "rumbo": 0.0
+  }
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "lluvia",
+  "estados": {
+   "lluvia": 3,
+   "niebla": 2,
+   "tormenta": 1
+  }
+ },
+ "zonas": [
+  {
+   "nombre": "El cruce",
+   "descripcion": "Dos carreteras que se cruzan en campo abierto, con un mojón de piedra en el centro. Por aquí llega el enemigo."
+  },
+  {
+   "nombre": "La iglesia",
+   "descripcion": "Una iglesia pequeña con campanario. Desde arriba se domina el cruce, pero la escalera es estrecha y suena a cada paso."
+  },
+  {
+   "nombre": "El cementerio",
+   "descripcion": "Lápidas bajas y un muro de piedra. Es la última cobertura antes de la iglesia."
+  },
+  {
+   "nombre": "La cuneta del camino",
+   "x": 220,
+   "y": 250,
+   "radio": 30,
+   "ambiente": "campo",
+   "descripcion": "Una cuneta honda entre el cruce y la iglesia. Tumbado en ella no te ven desde la carretera."
+  }
+ ],
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "La iglesia",
+   "nombre": "La cuerda de la campana",
+   "texto": "La cuerda de la campana está cortada a la altura de un hombre. El cura la cortó para que nadie tocara a rebato y avisara al enemigo."
+  }
+ ]
+}

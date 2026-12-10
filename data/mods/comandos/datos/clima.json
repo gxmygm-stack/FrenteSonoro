@@ -1,0 +1,14 @@
+{
+ "_info": "Estado del tiempo nuevo del mod (1.4.0): la nevada cerrada de los fiordos y de Telemark. Suena como la nieve; quita vista y oído y frena a los vehículos.",
+ "estados": {
+  "nevada_cerrada": {
+   "nombre": "nevada cerrada",
+   "como": "nieve",
+   "vista": 0.45,
+   "oido": 0.75,
+   "barro": 0.05,
+   "frena": 0.35,
+   "aviso": "Cae una nevada cerrada: las huellas se borran, no se ve a cincuenta metros y la nieve apaga los sonidos."
+  }
+ }
+}

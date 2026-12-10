@@ -1,0 +1,804 @@
+{
+ "campanas": [
+  {
+   "id": "ww2_eeuu",
+   "orden": 10,
+   "guerra": "segunda_guerra",
+   "nacion": "eeuu",
+   "nombre": {
+    "es": "De Normandía al Rin",
+    "en": "From Normandy to the Rhine"
+   },
+   "descripcion": {
+    "es": "Dos hermanos de Ohio, once meses de guerra. El sargento Jack Hale y su pelotón de la 101.ª División Aerotransportada saltan en la noche del Día D y llegan hasta la nieve de Bastogne; su hermano Tom, del 2.º Batallón de Rangers, desembarca en Omaha, cruza el bosque de Hürtgen y llega al puente de Remagen. Sainte-Mère-Église, Pointe du Hoc, Carentan, Hürtgen, Bastogne y el Rin.",
+    "en": "Two brothers from Ohio, eleven months of war. Sergeant Jack Hale and his platoon of the 101st Airborne Division jump on the night of D-Day and fight all the way to the snow of Bastogne; his brother Tom, of the 2nd Ranger Battalion, lands on Omaha, crosses the Hürtgen Forest and reaches the bridge at Remagen. Sainte-Mère-Église, Pointe du Hoc, Carentan, Hürtgen, Bastogne and the Rhine."
+   },
+   "personajes": [
+    {
+     "id": "jack",
+     "nombre": "Sargento Jack Hale",
+     "descripcion": {
+      "es": "Protagonista. Jefe de escuadra del 2.º pelotón de la Compañía H, 3.er Batallón del 502.º Regimiento de Infantería Paracaidista, 101.ª Aerotransportada. Mecánico de Dayton, Ohio, de veintitrés años. Callado, testarudo, lleva siempre un grillo de latón en el bolsillo.",
+      "en": "Protagonist. Squad leader in 2nd Platoon, H Company, 3rd Battalion, 502nd Parachute Infantry Regiment, 101st Airborne. A twenty-three-year-old mechanic from Dayton, Ohio. Quiet and stubborn, he always carries a brass cricket in his pocket."
+     }
+    },
+    {
+     "id": "tom",
+     "nombre": "Sargento Tom Hale",
+     "descripcion": {
+      "es": "Hermano mayor de Jack, de la Compañía C del 2.º Batallón de Rangers. Trabajaba en el ferrocarril. Escribe cartas de tres líneas y nunca dice lo que siente, aunque se le nota en todo.",
+      "en": "Jack's older brother, C Company, 2nd Ranger Battalion. He worked on the railroad. He writes three-line letters and never says what he feels, though it shows in everything he does."
+     }
+    },
+    {
+     "id": "whitaker",
+     "nombre": "Teniente Samuel Whitaker",
+     "descripcion": {
+      "es": "Jefe del pelotón de Jack. Abogado recién licenciado de Savannah, Georgia, educado y sereno, que nunca suelta su mapa mojado.",
+      "en": "Jack's platoon leader. A freshly qualified lawyer from Savannah, Georgia, polite and composed, who never lets go of his soggy map."
+     }
+    },
+    {
+     "id": "medina",
+     "nombre": "Soldado Luis «Lucky» Medina",
+     "descripcion": {
+      "es": "Servidor de bazuca del pelotón, de Albuquerque, Nuevo México. Supersticioso, bromista y leal hasta el final.",
+      "en": "The platoon's bazooka man, from Albuquerque, New Mexico. Superstitious, joking and loyal to the end."
+     }
+    },
+    {
+     "id": "novak",
+     "nombre": "Sanitario Stanley «Doc» Novak",
+     "descripcion": {
+      "es": "Sanitario del pelotón, hijo de mineros polacos de Pittsburgh. Reza el rosario sin mover los labios y atiende igual a los heridos de los dos bandos.",
+      "en": "The platoon medic, son of Polish miners from Pittsburgh. He prays the rosary without moving his lips and treats the wounded of both sides alike."
+     }
+    },
+    {
+     "id": "feldman",
+     "nombre": "Cabo Abe Feldman",
+     "descripcion": {
+      "es": "Tirador de fusil ametrallador en la escuadra de Tom, de Brooklyn. Lector incansable que siempre lleva una novela de bolsillo y un chiste preparado.",
+      "en": "Automatic rifleman in Tom's squad, from Brooklyn. A tireless reader who always carries a pocket novel and a joke at the ready."
+     }
+    }
+   ],
+   "prologo": {
+    "es": "Escucha. Es la tarde del cinco de junio de 1944 y el aeródromo de Greenham Common zumba como una colmena: motores de los C-47 que se calientan uno tras otro, hélices que cortan el aire, la voz metálica de un altavoz que llama por números. Huele a gasolina y a corcho quemado. Los hombres del 502.º se tiznan la cara con él.\nEl sargento Jack Hale revisa por tercera vez las correas del paracaídas. En el bolsillo del pecho lleva un grillo de latón, un juguete de niño: un clic, y hay que responder con dos. Hace un rato, el general Eisenhower ha pasado entre ellos sin discursos, preguntando a cada uno de dónde era.\nEl teniente Samuel Whitaker habla bajito, con su acento de Georgia. «Caeremos de noche y caeremos desperdigados. Si no encontráis a nadie, buscad un grillo.»\nLucky Medina, cargado con la bazuca, sonríe. «Mi abuela dice que los grillos traen suerte, mi teniente.»\nDoc Novak pasa las cuentas del rosario sin mover los labios.\nJack piensa en su hermano. Tom está en algún barco del canal, con los Rangers, y su última carta solo tenía tres líneas: «Cuida de mamá si yo no puedo. Come algo caliente antes de saltar. Nos vemos en Francia, o donde sea.»\nAl otro lado del agua, a esa misma hora, Tom Hale lee la carta de Jack a la luz de una linterna roja, en la bodega de un transporte que cabecea. Su amigo Abe Feldman, abrazado al fusil ametrallador, le pregunta si está nervioso. Tom dice que no. Los dos saben que miente.\nSe cierran las puertas de los aviones. Empieza la noche más larga.",
+    "en": "Listen. It is the evening of the fifth of June, 1944, and Greenham Common airfield hums like a beehive: C-47 engines warming up one after another, propellers slicing the air, the tinny voice of a loudspeaker calling out numbers. It smells of fuel and burnt cork. The men of the 502nd are blacking their faces with it.\nSergeant Jack Hale checks his parachute straps for the third time. In his breast pocket is a brass cricket, a child's toy: one click, and the answer must be two. A while ago General Eisenhower walked among them, no speeches, asking each man where he was from.\nLieutenant Samuel Whitaker speaks softly in his Georgia accent. “We'll land in the dark and we'll land scattered. If you can't find anyone, listen for a cricket.”\nLucky Medina, weighed down by his bazooka, grins. “My grandmother says crickets are good luck, Lieutenant.”\nDoc Novak works through his rosary beads without moving his lips.\nJack thinks about his brother. Tom is on some ship in the Channel with the Rangers, and his last letter was only three lines long. “Look after Mom if I can't. Eat something hot before you jump. See you in France, or wherever.”\nAcross the water, at that same hour, Tom Hale reads Jack's letter by the light of a red torch in the hold of a pitching transport. His friend Abe Feldman, hugging his automatic rifle, asks if he's nervous. Tom says no. They both know he's lying.\nThe aircraft doors swing shut. The longest night begins."
+   },
+   "epilogo": {
+    "es": "Mayo de 1945. En un hospital militar de Inglaterra, con el hombro todavía rígido, Jack Hale escucha la radio de la sala. Un locutor habla de rendición, de calles llenas en Londres y en Nueva York, de campanas. Algunos heridos aplauden. Otros se dan la vuelta en la cama y miran la pared.\nLe llega correo. Una carta de Lucky Medina, con faltas de ortografía y mucho cariño: el pelotón ha terminado la guerra en los Alpes de Baviera, Doc Novak está bien y ha empezado a decir que, cuando vuelva a Pittsburgh, estudiará medicina de verdad. Dentro del sobre va el grillo de latón. «Te dije que nos encontrarías.»\nOtra carta, de Tom, desde el otro lado del Rin. Es corta, como siempre. Ha visitado la tumba de Abe Feldman en el cementerio militar de Henri-Chapelle, en Bélgica, ha dejado encima una piedra pequeña, como Abe le enseñó que se hace, y ha leído en voz alta la última página de la novela. «Ya sé cómo acaba, Abe. Acaba bien.»\nJack piensa en el teniente Whitaker y en su mapa mojado, que todavía guarda. Piensa en los que se quedaron en los setos, en la nieve, en el agua. Piensa en aquel chico alemán que lloraba en Navidad con un café entre las manos.\nPor la ventana entra el sol de primavera. En el jardín del hospital canta un mirlo, igual que cantaban en Normandía antes de los disparos.\nJack aprieta el grillo. Clic. Y desde muy lejos, le parece oír la respuesta: dos clics.\nDe Normandía al Rin. Once meses. Una vida entera.",
+    "en": "May 1945. In a military hospital in England, his shoulder still stiff, Jack Hale listens to the ward radio. An announcer talks of surrender, of crowded streets in London and New York, of bells. Some of the wounded applaud. Others turn over in bed and face the wall.\nThe mail arrives. A letter from Lucky Medina, badly spelled and full of affection: the platoon finished the war in the Bavarian Alps, Doc Novak is fine and has started saying that when he gets back to Pittsburgh he'll study medicine for real. Inside the envelope is the brass cricket. “Told you you'd find us.”\nAnother letter, from Tom, from the far side of the Rhine. Short, as always. He has visited Abe Feldman's grave at the military cemetery at Henri-Chapelle in Belgium, left a small stone on it the way Abe taught him, and read the last page of the novel aloud. “Now I know how it ends, Abe. It ends well.”\nJack thinks of Lieutenant Whitaker and his soggy map, which he still keeps. He thinks of the ones who stayed behind in the hedgerows, in the snow, in the water. He thinks of that German boy weeping at Christmas with a cup of coffee in his hands.\nSpring sunlight comes through the window. In the hospital garden a blackbird is singing, the way they sang in Normandy before the shooting.\nJack squeezes the cricket. Click. And from very far away, he thinks he hears the answer: two clicks.\nFrom Normandy to the Rhine. Eleven months. A whole lifetime."
+   },
+   "misiones": [
+    {
+     "mapa": "h_sainte_mere",
+     "equipo": "A",
+     "plantilla": "sigilo",
+     "dificultad": "facil",
+     "semilla": 31001,
+     "bots": 10,
+     "hora": "noche",
+     "clima": "viento",
+     "nombre": {
+      "es": "Un clic, dos clics",
+      "en": "One Click, Two Clicks"
+     },
+     "capitulo": {
+      "es": "Capítulo 1",
+      "en": "Chapter 1"
+     },
+     "narracion_inicio": {
+      "es": "Las dos menos veinte de la madrugada, seis de junio. El rugido del avión se queda arriba y de pronto solo hay viento, el chasquido de la seda al abrirse y un tirón que corta el aliento. Abajo, las trazadoras suben despacio, verdes y rojas, como si alguien las lanzara a mano. Jack Hale cae en un prado inundado. El agua le llega a la cintura, está helada y huele a hierba podrida. Corta las correas con el cuchillo antes de que el paracaídas lo arrastre.\nNo hay nadie. A lo lejos suena una campana que no para de tocar y, entre campanada y campanada, disparos. Es Sainte-Mère-Église, y no es donde tenía que caer: el piloto se desvió entre las nubes y el 502.º está repartido por media península.\nUn seto cruje. Jack aprieta el grillo. Clic. Silencio. Luego, dos clics. Es Lucky Medina, empapado, sin casco y sin bazuca. «Mi sargento, he perdido el tubo en el pantano. Pero tengo el cuchillo y muchas ganas de irme de aquí.»\nAl otro lado del seto, alguien habla en alemán. Hay que moverse despacio. Hay que escuchar.",
+      "en": "Twenty to two in the morning, the sixth of June. The roar of the plane stays overhead and suddenly there is only wind, the snap of silk opening and a jolt that knocks the breath out of you. Below, tracers climb lazily, green and red, as if someone were throwing them by hand. Jack Hale lands in a flooded meadow. The water is waist-deep, ice cold, and smells of rotting grass. He cuts his straps with his knife before the chute can drag him under.\nThere's no one. In the distance a bell rings and won't stop, and between the peals, gunfire. That's Sainte-Mère-Église, and it's not where he was supposed to land: the pilot strayed in the clouds and the 502nd is scattered across half the peninsula.\nA hedge rustles. Jack squeezes the cricket. Click. Silence. Then two clicks. It's Lucky Medina, soaked, no helmet and no bazooka. “Sarge, I lost the tube in the swamp. But I've got my knife and a real strong wish to be somewhere else.”\nOn the other side of the hedge, someone is speaking German. Move slowly. Listen."
+     },
+     "narracion_fin": {
+      "es": "El oficial alemán ya no dará más órdenes esta noche, y sus documentos viajan en el pecho de Jack, junto a la carta para su madre. Detrás de un muro de piedra esperan otros: tres hombres de la 82.ª, uno del 502.º con el tobillo roto y, por fin, el teniente Whitaker, con el mapa mojado en la mano. «Hale. Sabía que tarde o temprano oiría un grillo.» Doc Novak entablilla el tobillo con una rama. Al este, sobre el mar, el cielo empieza a retumbar. Es la flota. Está llegando el día.",
+      "en": "The German officer will give no more orders tonight, and his papers ride inside Jack's jacket, next to the letter to his mother. Behind a stone wall others are waiting: three men from the 82nd, one from the 502nd with a broken ankle and, at last, Lieutenant Whitaker, his soggy map in his hand. “Hale. I knew I'd hear a cricket sooner or later.” Doc Novak splints the ankle with a branch. To the east, over the sea, the sky begins to rumble. It's the fleet. The day is coming."
+     },
+     "briefing": {
+      "es": "Noche del 5 al 6 de junio de 1944. Tu avión te ha dejado lejos de la zona de salto, en los prados inundados junto a Sainte-Mère-Église. Muévete sin ser visto entre setos y pantanos, encuentra al oficial alemán que coordina las patrullas de la zona, elimínalo en silencio y llévate sus documentos. Si salta la alarma, toda la guarnición saldrá a buscarte.",
+      "en": "Night of 5 to 6 June 1944. Your plane has dropped you far from the drop zone, in the flooded meadows near Sainte-Mère-Église. Move unseen through hedgerows and marsh, find the German officer coordinating the local patrols, take him out silently and seize his papers. If the alarm goes up, the whole garrison will come looking for you."
+     }
+    },
+    {
+     "mapa": "h_omaha",
+     "equipo": "A",
+     "plantilla": "desembarco",
+     "dificultad": "facil",
+     "semilla": 31002,
+     "bots": 12,
+     "hora": "dia",
+     "clima": "viento",
+     "nombre": {
+      "es": "Dog Green",
+      "en": "Dog Green"
+     },
+     "capitulo": {
+      "es": "Capítulo 2",
+      "en": "Chapter 2"
+     },
+     "narracion_inicio": {
+      "es": "Pasan de las seis y media de la mañana frente a la playa de Omaha. La lancha de asalto británica golpea las olas y cada golpe sube por la columna. Tom Hale lleva tres horas empapado y ya no siente los pies. A su lado, Abe Feldman aprieta contra el pecho el fusil ametrallador, envuelto en una funda para que no le entre el agua.\nPor encima pasan los proyectiles de los acorazados, con un ruido de tren de mercancías que se aleja. Pero la costa no se calla. Se oye un repiqueteo seco y constante, como una máquina de coser gigante: las ametralladoras de los búnkeres de Vierville.\nEl patrón grita algo que nadie entiende. Delante, en el sector Dog Green, arden lanchas de la 29.ª División, y en el agua flotan mochilas y salvavidas.\nFeldman se inclina hacia Tom. «Mi madre quería que fuera contable, ¿sabes? Números. Mesas. Lápices.»\n«Pues cuenta hasta tres, Abe.»\nLa rampa cae con un estruendo de cadenas. El agua se llena de chasquidos. «¡Compañía C, fuera! ¡No os paréis en la arena!»",
+      "en": "It's past half six in the morning off Omaha Beach. The British assault craft slams into the waves and every blow travels up your spine. Tom Hale has been soaked for three hours and can no longer feel his feet. Beside him, Abe Feldman hugs his automatic rifle to his chest, wrapped in a cover to keep the water out.\nOverhead the battleship shells pass with the sound of a freight train pulling away. But the coast won't fall silent. There's a dry, steady rattle, like a giant sewing machine: the machine guns in the Vierville bunkers.\nThe coxswain shouts something nobody understands. Ahead, in the Dog Green sector, landing craft of the 29th Division are burning, and packs and life belts float on the water.\nFeldman leans towards Tom. “My mother wanted me to be an accountant, you know? Numbers. Desks. Pencils.”\n“Then count to three, Abe.”\nThe ramp drops with a crash of chains. The water fills with snapping sounds. “C Company, out! Don't stop on the sand!”"
+     },
+     "narracion_fin": {
+      "es": "Al mediodía, la Compañía C ha subido la ladera al oeste de la salida de Vierville con cuerdas y bayonetas clavadas en la tierra. De sesenta y ocho hombres que bajaron de las lanchas, menos de la mitad siguen en pie. Tom se sienta en un cráter y bebe agua que sabe a goma. Feldman le pasa un cigarrillo empapado. «No enciende.» «Ya. Me gusta tenerlo en la mano.» Abajo, en la playa, la marea sube sobre los que se quedaron. Tom saca un lápiz y escribe dos palabras para Jack: «Sigo aquí.»",
+      "en": "By noon, C Company has climbed the bluff west of the Vierville exit with ropes and bayonets driven into the earth. Of the sixty-eight men who left the landing craft, fewer than half are still standing. Tom sits in a crater and drinks water that tastes of rubber. Feldman hands him a sodden cigarette. “Won't light.” “I know. I like holding it.” Down on the beach the tide is rising over the ones who stayed. Tom takes out a pencil and writes two words for Jack: “Still here.”"
+     },
+     "briefing": {
+      "es": "Mañana del 6 de junio de 1944. Desembarcas con la Compañía C del 2.º Batallón de Rangers en el sector Dog Green de Omaha, frente a la salida de Vierville, el tramo más castigado de la playa. Sal del agua cuanto antes, cruza la arena hasta el banco de guijarros, sube la ladera y silencia la batería que barre la playa. Las ametralladoras se oyen por encima del oleaje: muévete entre los obstáculos y no te quedes quieto.",
+      "en": "Morning of 6 June 1944. You land with C Company, 2nd Ranger Battalion, in the Dog Green sector of Omaha, facing the Vierville exit, the most punishing stretch of the beach. Get out of the water fast, cross the sand to the shingle bank, climb the bluff and silence the battery sweeping the beach. You can hear the machine guns above the surf: keep moving between the obstacles and never stand still."
+     }
+    },
+    {
+     "mapa": "h_sainte_mere",
+     "equipo": "A",
+     "plantilla": "rescate",
+     "dificultad": "facil",
+     "semilla": 31003,
+     "bots": 12,
+     "hora": "dia",
+     "clima": "niebla",
+     "nombre": {
+      "es": "El sanitario",
+      "en": "The Medic"
+     },
+     "capitulo": {
+      "es": "Capítulo 3",
+      "en": "Chapter 3"
+     },
+     "narracion_inicio": {
+      "es": "Amanece con niebla sobre los pantanos del Merderet. Las vacas mugen en los prados, asustadas, y desde el pueblo llega el olor a madera quemada de la casa que ardió en la noche. La 82.ª tomó Sainte-Mère-Église antes del alba; ahora ondea una bandera estadounidense en el ayuntamiento, y del campanario todavía cuelga un paracaídas roto que el viento mueve como una sábana.\nEl grupo de Whitaker ha crecido hasta quince hombres de tres regimientos distintos. Falta uno. Doc Novak se quedó atrás en la oscuridad atendiendo a un herido, y un chico francés, con los ojos muy abiertos, les ha contado que los alemanes se llevaron a un sanitario hacia una granja del sur.\nWhitaker consulta el mapa mojado. «Lo tienen en la granja de la carretera de Carentan. Están reuniendo gente allí para contraatacar el pueblo.»\nLucky ha encontrado un fusil y una caja de granadas. «Doc me sacó una astilla del brazo en Inglaterra y no me cobró nada. Le debo una.»\nJack mira la niebla. Al sur se oyen motores, lentos y pesados. «Vamos a por él.»",
+      "en": "Dawn breaks in fog over the Merderet marshes. Cattle low in the fields, frightened, and from the village comes the smell of charred timber from the house that burned in the night. The 82nd took Sainte-Mère-Église before first light; now an American flag flies over the town hall, and a torn parachute still hangs from the bell tower, stirring in the wind like a bedsheet.\nWhitaker's group has grown to fifteen men from three different regiments. One is missing. Doc Novak stayed behind in the dark tending a wounded man, and a French boy, eyes very wide, has told them the Germans took a medic towards a farm to the south.\nWhitaker checks his soggy map. “They've got him at the farm on the Carentan road. They're gathering men there to counterattack the town.”\nLucky has found a rifle and a box of grenades. “Doc pulled a splinter out of my arm back in England and never charged me a dime. I owe him.”\nJack looks into the fog. To the south, engines grind, slow and heavy. “Let's go get him.”"
+     },
+     "narracion_fin": {
+      "es": "Doc Novak camina entre ellos con la cruz roja del brazalete manchada de barro y las manos todavía firmes. No ha soltado el maletín ni un momento. «Atendí a dos de los suyos antes de que me encerraran», dice, casi disculpándose. «Uno era un crío. Me dio las gracias en alemán.» Nadie contesta. Al norte, en Neuville-au-Plain, un solo pelotón de la 82.ª está frenando a un batallón entero. Whitaker escucha la radio y dobla el mapa. «Mañana bajamos hacia el sur. Al Douve. A Carentan.»",
+      "en": "Doc Novak walks among them, the red cross on his armband smeared with mud, his hands still steady. He hasn't let go of his bag for a moment. “I treated two of theirs before they locked me up,” he says, almost apologetically. “One was just a kid. He thanked me in German.” Nobody answers. To the north, at Neuville-au-Plain, a single platoon of the 82nd is holding off an entire battalion. Whitaker listens to the radio and folds his map. “Tomorrow we head south. To the Douve. To Carentan.”"
+     },
+     "briefing": {
+      "es": "Mañana del 6 de junio de 1944. Los alemanes retienen al sanitario del pelotón en una granja al sur de Sainte-Mère-Église, donde reúnen tropas para contraatacar el pueblo. Cuélate entre los setos aprovechando la niebla, libera al prisionero y tráelo de vuelta con vida hasta las líneas aliadas.",
+      "en": "Morning of 6 June 1944. The Germans are holding the platoon's medic at a farm south of Sainte-Mère-Église, where they are massing troops to counterattack the town. Slip through the hedgerows under cover of fog, free the prisoner and bring him back alive to the Allied lines."
+     }
+    },
+    {
+     "mapa": "h_pointe_du_hoc",
+     "equipo": "A",
+     "plantilla": "contrafrancotirador",
+     "dificultad": "normal",
+     "semilla": 31004,
+     "bots": 13,
+     "hora": "dia",
+     "clima": "viento",
+     "nombre": {
+      "es": "La carretera de la costa",
+      "en": "The Coast Road"
+     },
+     "capitulo": {
+      "es": "Capítulo 4",
+      "en": "Chapter 4"
+     },
+     "narracion_inicio": {
+      "es": "Ocho de junio. Dos días andando hacia el oeste por la carretera de la costa, entre setos, casas de piedra y vacas muertas que llenan el aire de un olor dulce. Desde el mar sopla el viento y, con él, llega el oleaje que rompe al pie de los acantilados.\nEn la punta, los compañeros de las compañías D, E y F están aislados desde la mañana del Día D. Subieron por cuerdas mojadas, encontraron las casamatas vacías y los cañones escondidos en un huerto, y aguantaron tres contraataques en una sola noche. Ahora la columna de socorro, Rangers del 2.º y del 5.º, soldados del 116.º y tanques, avanza para sacarlos de allí.\nPero los setos no están vacíos. Un disparo seco, uno solo, y un hombre cae junto al tanque de cabeza. Luego, silencio. Luego, otro.\nFeldman se aprieta contra la cuneta. «Uno a las dos. O a las tres. Este terreno devuelve el eco como una iglesia.»\nTom cierra los ojos para oír mejor. El viento. Una gaviota. El cerrojo de un Mauser que se abre y se cierra entre los cráteres. «No es uno, Abe. Son varios. Y esperan a que levantemos la cabeza.»",
+      "en": "The eighth of June. Two days marching west along the coast road, between hedgerows, stone houses and dead cattle that fill the air with a sweet smell. The wind blows in from the sea, bringing the sound of surf breaking at the foot of the cliffs.\nOut on the point, the men of D, E and F Companies have been cut off since the morning of D-Day. They climbed wet ropes, found the casemates empty and the guns hidden in an orchard, and held off three counterattacks in a single night. Now the relief column, Rangers of the 2nd and 5th, men of the 116th and tanks, is pushing through to bring them out.\nBut the hedgerows aren't empty. One dry shot, just one, and a man drops beside the lead tank. Then silence. Then another.\nFeldman presses himself into the ditch. “One at two o'clock. Or three. This ground echoes like a church.”\nTom closes his eyes to hear better. The wind. A gull. The bolt of a Mauser opening and closing among the craters. “It's not one, Abe. It's several. And they're waiting for us to lift our heads.”"
+     },
+     "narracion_fin": {
+      "es": "Al caer la tarde, los tiradores de los cráteres ya no disparan. Tom llega a la punta y encuentra a los hombres de Rudder sentados entre el hormigón roto, con barba de tres días y la mirada muy lejos. De unos doscientos veinticinco que subieron el acantilado, apenas noventa siguen en pie. Uno de ellos le ofrece a Feldman una lata de raciones como quien ofrece un regalo. Feldman la acepta y se le quiebra la voz al dar las gracias. Tom mira el mar gris. En algún sitio, al otro lado de los pantanos, está su hermano.",
+      "en": "By late afternoon the riflemen in the craters have stopped firing. Tom reaches the point and finds Rudder's men sitting among the shattered concrete, three days' stubble on their faces and their eyes very far away. Of some two hundred and twenty-five who climbed the cliff, barely ninety are still on their feet. One of them offers Feldman a tin of rations the way you'd offer a gift. Feldman takes it, and his voice cracks as he says thank you. Tom looks out at the grey sea. Somewhere beyond the marshes is his brother."
+     },
+     "briefing": {
+      "es": "8 de junio de 1944. La columna de socorro avanza por la carretera de la costa para romper el aislamiento de los Rangers de Pointe du Hoc, pero tiradores alemanes escondidos en los cráteres y en los setos la tienen clavada. Localízalos por el sonido de sus disparos, acércate a cubierto y neutralízalos uno a uno para que la columna llegue a la punta.",
+      "en": "8 June 1944. The relief column is pushing along the coast road to reach the cut-off Rangers at Pointe du Hoc, but German riflemen hidden in the craters and hedgerows have it pinned down. Locate them by the sound of their shots, close in under cover and take them out one by one so the column can reach the point."
+     }
+    },
+    {
+     "mapa": "h_carentan",
+     "equipo": "A",
+     "plantilla": "asalto",
+     "dificultad": "normal",
+     "semilla": 31005,
+     "bots": 14,
+     "hora": "dia",
+     "clima": "despejado",
+     "nombre": {
+      "es": "El campo de coles",
+      "en": "The Cabbage Patch"
+     },
+     "capitulo": {
+      "es": "Capítulo 5",
+      "en": "Chapter 5"
+     },
+     "narracion_inicio": {
+      "es": "Noche del diez de junio. La calzada que lleva a Carentan es una franja de tierra elevada entre pantanos, recta como una regla, con cuatro puentes y ni un árbol detrás del que esconderse. Los hombres ya la llaman el camino del Corazón Púrpura. El 3.er Batallón del 502.º avanza por ella en fila, agachado, mientras las ranas croan en el agua y las bengalas alemanas silban al subir y chisporrotean al caer.\nEn el puente número cuatro solo se puede pasar de uno en uno, por un hueco junto a una barrera de hierro. Las ametralladoras de los paracaidistas alemanes del coronel von der Heydte barren la calzada toda la noche.\nAl amanecer del once, el batallón está tendido en las cunetas frente a una granja de piedra y un campo de coles. Se ha pedido humo a la artillería. Whitaker se ajusta el casco y mira a Jack con una calma extraña. «El teniente coronel Cole va a mandar calar bayonetas. Cuando suene el silbato, no te pares en el campo, Jack. Nadie se para en el campo.»\nLucky besa la medalla que lleva al cuello. Suena el silbato.",
+      "en": "The night of the tenth of June. The causeway into Carentan is a raised strip of earth between marshes, straight as a ruler, with four bridges and not a single tree to hide behind. The men are already calling it Purple Heart Lane. The 3rd Battalion of the 502nd moves along it in single file, crouching, while frogs croak in the water and German flares whistle up and fizz as they fall.\nAt bridge number four you can only get through one at a time, through a gap beside an iron gate. The machine guns of Colonel von der Heydte's German paratroopers rake the causeway all night long.\nAt dawn on the eleventh the battalion lies in the ditches facing a stone farmhouse and a cabbage field. Smoke has been called down from the artillery. Whitaker settles his helmet and looks at Jack with a strange calm. “Colonel Cole's going to order bayonets fixed. When the whistle blows, don't stop in that field, Jack. Nobody stops in the field.”\nLucky kisses the medal around his neck. The whistle blows."
+     },
+     "narracion_fin": {
+      "es": "La granja Ingouf es suya. Los paracaidistas alemanes se retiran hacia la ciudad dejando heridos que Doc atiende igual que a los propios. El teniente Whitaker no ha vuelto del campo de coles. Lo encuentran entre los surcos, con el mapa todavía en la mano. Jack se lo quita con cuidado, lo dobla y lo guarda. Nadie habla durante mucho rato. Luego alguien pregunta quién manda ahora el pelotón. Lucky mira a Jack. «Usted, mi sargento. Ya mandaba antes.» Al día siguiente, el doce de junio, Carentan cae.",
+      "en": "The Ingouf farm is theirs. The German paratroopers fall back towards the town, leaving wounded behind whom Doc treats just like his own. Lieutenant Whitaker hasn't come back from the cabbage field. They find him between the furrows, the map still in his hand. Jack takes it gently, folds it and puts it away. Nobody speaks for a long time. Then someone asks who's running the platoon now. Lucky looks at Jack. “You are, Sarge. You already were.” The next day, the twelfth of June, Carentan falls."
+     },
+     "briefing": {
+      "es": "10 y 11 de junio de 1944. El 3.er Batallón del 502.º tiene que cruzar la calzada de los cuatro puentes hacia Carentan bajo el fuego de los paracaidistas alemanes y tomar la granja que cierra el paso. Avanza bandera a bandera desde la calzada hasta el corazón de la ciudad y aguanta la última posición. Cuando cargues, no te detengas en campo abierto.",
+      "en": "10 and 11 June 1944. The 3rd Battalion of the 502nd must cross the four-bridge causeway into Carentan under fire from German paratroopers and take the farm that blocks the way. Advance flag by flag from the causeway to the heart of the town and hold the last position. When you charge, don't stop in the open."
+     }
+    },
+    {
+     "mapa": "h_carentan",
+     "equipo": "A",
+     "plantilla": "defensa",
+     "dificultad": "normal",
+     "semilla": 31006,
+     "bots": 15,
+     "hora": "dia",
+     "clima": "despejado",
+     "nombre": {
+      "es": "El barranco sangriento",
+      "en": "Bloody Gulch"
+     },
+     "capitulo": {
+      "es": "Capítulo 6",
+      "en": "Chapter 6"
+     },
+     "narracion_inicio": {
+      "es": "Trece de junio. Carentan huele a ladrillo quemado y a sidra derramada de los barriles reventados. En la plaza del mercado, los vecinos salen de los sótanos y miran a los soldados sin saber todavía si sonreír.\nJack Hale manda ahora el pelotón, o lo que queda de él: diecinueve hombres. Ha puesto a Lucky con una bazuca nueva junto a la carretera del suroeste, cerca de la colina 30, y a Doc en una casa con la puerta arrancada.\nAl amanecer se oye lo que todos temían: motores. Muchos. Y el chirrido de cadenas sobre la carretera de Baupte. Son cañones de asalto y granaderos de la 17.ª División SS, que vienen a recuperar la ciudad.\nEl radiotelegrafista le pasa el auricular a Jack. Entre la estática, una voz lejana dice que los tanques de la 2.ª División Blindada están en camino. No dice cuándo.\nLucky apoya la mejilla en el tubo de la bazuca. «Mi sargento, ¿cuánto es en camino?»\n«Lo que tardemos en aguantar, Lucky.»\nLas primeras granadas de mortero caen sobre los setos con un golpe sordo. Las hojas tiemblan. Empieza el día.",
+      "en": "The thirteenth of June. Carentan smells of burnt brick and of cider spilled from shattered barrels. In the market square, townspeople are coming up from their cellars, looking at the soldiers without knowing yet whether to smile.\nJack Hale leads the platoon now, or what's left of it: nineteen men. He has put Lucky with a new bazooka by the southwest road, near Hill 30, and Doc in a house with its door torn off.\nAt dawn comes the sound everyone was dreading: engines. Lots of them. And the squeal of tracks on the Baupte road. Assault guns and grenadiers of the 17th SS Division, coming to take the town back.\nThe radioman hands Jack the handset. Through the static, a distant voice says the tanks of the 2nd Armored Division are on their way. It doesn't say when.\nLucky rests his cheek against the bazooka tube. “Sarge, how long is on their way?”\n“As long as we can hold, Lucky.”\nThe first mortar rounds land in the hedgerows with a dull thump. The leaves shiver. The day begins."
+     },
+     "narracion_fin": {
+      "es": "A media mañana, por la carretera del norte, se oye un rugido distinto: motores de Sherman, muchos, y el traqueteo de los semiorugas. La 2.ª División Blindada entra disparando y los cañones de asalto alemanes retroceden entre los setos. Lucky se deja caer contra un muro con la bazuca vacía. «Dígales que llegan tarde. Pero que gracias.» Doc venda a un chico de Iowa que no deja de preguntar por su perro. Jack se sienta en la cuneta y, por primera vez desde que saltó, se duerme sentado, con el fusil entre las rodillas.",
+      "en": "By mid-morning a different roar comes down the north road: Sherman engines, many of them, and the clatter of half-tracks. The 2nd Armored Division rolls in firing, and the German assault guns pull back through the hedgerows. Lucky slumps against a wall with an empty bazooka. “Tell them they're late. But thanks.” Doc bandages a boy from Iowa who keeps asking about his dog. Jack sits down in the ditch and, for the first time since he jumped, falls asleep sitting up, rifle between his knees."
+     },
+     "briefing": {
+      "es": "13 de junio de 1944. La 17.ª División SS de Granaderos Panzer contraataca Carentan por el suroeste con cañones de asalto e infantería. Resiste en tus posiciones, protege el depósito de munición y no dejes que te rodeen hasta que lleguen los tanques de la 2.ª División Blindada. Atento al chirrido de las cadenas: anuncia el blindado antes de que lo tengas encima.",
+      "en": "13 June 1944. The 17th SS Panzergrenadier Division counterattacks Carentan from the southwest with assault guns and infantry. Hold your positions, protect the ammunition dump and don't let them surround you until the tanks of the 2nd Armored Division arrive. Listen for the squeal of tracks: it warns you of armour before it's on top of you."
+     }
+    },
+    {
+     "mapa": "h_hurtgen",
+     "equipo": "A",
+     "plantilla": "supervivencia",
+     "dificultad": "normal",
+     "semilla": 31007,
+     "bots": 16,
+     "hora": "dia",
+     "clima": "lluvia",
+     "nombre": {
+      "es": "Abrazad los árboles",
+      "en": "Hug the Trees"
+     },
+     "capitulo": {
+      "es": "Capítulo 7",
+      "en": "Chapter 7"
+     },
+     "narracion_inicio": {
+      "es": "Noviembre de 1944. En el bosque de Hürtgen no deja de llover. El agua gotea de los abetos, corre por los cuellos y encharca los pozos de tirador hasta las rodillas. Huele a resina, a tierra removida y a algo peor que nadie nombra.\nLos Rangers del 2.º Batallón han relevado en Vossenack a lo que quedaba de un regimiento de la 28.ª División. Los hombres a los que sustituyeron salieron arrastrando los pies, sin mirar a nadie. Uno le dijo a Tom una sola frase al pasar: «Abrazad los árboles.»\nTom lo entendió pronto. Cuando llega la artillería alemana, los proyectiles estallan arriba, en las copas, y llueven astillas de madera, metal y ramas. Tirarse al suelo es lo peor. Hay que pegarse al tronco, de pie, y esperar.\nFeldman ha cubierto su pozo con troncos y tierra. Lee una novela de bolsillo hinchada por la humedad. «Página ciento doce. Llevo tres días en la ciento doce.»\nUn silbido. Otro. Tom se abraza al abeto más cercano.\n«¡Que viene!»\nY el bosque entero estalla.",
+      "en": "November 1944. In the Hürtgen Forest the rain never stops. Water drips from the firs, runs down collars and floods the foxholes knee-deep. It smells of resin, of churned earth and of something worse that nobody names.\nThe Rangers of the 2nd Battalion have taken over at Vossenack from what was left of a regiment of the 28th Division. The men they relieved shuffled out without looking at anyone. One of them said a single thing to Tom as he passed: “Hug the trees.”\nTom understood soon enough. When the German artillery comes in, the shells burst up in the treetops and rain down splinters of wood, steel and branches. Throwing yourself flat is the worst thing you can do. You press yourself against a trunk, standing, and wait.\nFeldman has roofed his hole with logs and earth. He's reading a pocket novel swollen with damp. “Page one hundred and twelve. I've been on one hundred and twelve for three days.”\nA whistle. Another. Tom wraps his arms around the nearest fir.\n“Incoming!”\nAnd the whole forest explodes."
+     },
+     "narracion_fin": {
+      "es": "Cuando la artillería se calla, el bosque cruje y gotea. Alguien pide un sanitario en voz baja, casi con educación. Tom cuenta a sus hombres: faltan dos. Feldman sale del pozo con la novela empapada y la tira al barro. «Ya no me importa cómo acaba.» Luego la recoge y la vuelve a guardar. Por la noche llega una carta de Jack, escrita en Francia. La 101.ª ha salido de Holanda y descansa en Mourmelon. «Duchas calientes, Tom. Te guardaré una.» Tom la lee tres veces a la luz de una cerilla.",
+      "en": "When the guns fall silent, the forest creaks and drips. Someone calls for a medic in a low voice, almost politely. Tom counts his men: two are missing. Feldman climbs out of his hole with the sodden novel and throws it in the mud. “I don't care how it ends anymore.” Then he picks it up and puts it back in his pocket. That night a letter arrives from Jack, written in France. The 101st is out of Holland and resting at Mourmelon. “Hot showers, Tom. I'll save you one.” Tom reads it three times by the light of a match."
+     },
+     "briefing": {
+      "es": "Noviembre de 1944, Vossenack, bosque de Hürtgen. Los Rangers sostienen la línea entre bombardeos que estallan en las copas de los árboles y ataques de infantería alemana bajo la lluvia. Aguanta las oleadas, abate a todos los enemigos que puedas y no abandones tus posiciones. Cuidado con las minas de madera: los detectores no las encuentran.",
+      "en": "November 1944, Vossenack, Hürtgen Forest. The Rangers hold the line through shellfire bursting in the treetops and German infantry attacks in the rain. Hold off the waves, bring down as many enemies as you can and don't abandon your positions. Watch out for wooden mines: the detectors can't find them."
+     }
+    },
+    {
+     "mapa": "h_hurtgen",
+     "equipo": "A",
+     "plantilla": "vigia",
+     "dificultad": "normal",
+     "semilla": 31008,
+     "bots": 17,
+     "hora": "dia",
+     "clima": "niebla",
+     "nombre": {
+      "es": "La cota 400",
+      "en": "Hill 400"
+     },
+     "capitulo": {
+      "es": "Capítulo 8",
+      "en": "Chapter 8"
+     },
+     "narracion_inicio": {
+      "es": "Siete de diciembre, primera hora de la mañana. Hace un frío que muerde los dedos a través de los guantes. La noche ha sido una marcha a oscuras hasta Bergstein, el último pueblo antes de la cota 400, una colina con un búnker arriba desde el que los alemanes ven todo el valle del Rur.\nLa Compañía C ha tomado posiciones en las casas del pueblo. Las compañías D y F van a cargar colina arriba, a pecho descubierto, en cuanto la artillería levante el fuego.\nA Tom le han dado una tarea distinta: una buhardilla con la pared reventada desde la que se ve la ladera entera, y la orden de cubrir a los que suben.\nFeldman se ha empeñado en quedarse con él, con el fusil ametrallador apoyado en una viga. «Si tú miras, yo disparo. Somos un buen equipo, Hale. Como los Dodgers, pero ganando.»\nAbajo, en la calle, un oficial levanta el brazo. Se oyen gritos, botas sobre la escarcha, y la ladera se llena de hombres que corren hacia arriba entre la niebla.\nTom pega el ojo al alza. «Ahí van. Que no les toquen.»",
+      "en": "The seventh of December, first thing in the morning. The cold bites through your gloves. The night was a march in the dark to Bergstein, the last village before Hill 400, a rise with a bunker on top from which the Germans can see the whole Roer valley.\nC Company has taken up positions in the village houses. D and F Companies are going to charge up the hill in the open as soon as the artillery lifts.\nTom has been given a different job: an attic with its wall blown out, overlooking the whole slope, and orders to cover the men going up.\nFeldman has insisted on staying with him, the automatic rifle propped on a beam. “You spot, I shoot. We make a good team, Hale. Like the Dodgers, only winning.”\nDown in the street an officer raises his arm. Shouts, boots on frost, and the slope fills with men running uphill through the fog.\nTom puts his eye to the sights. “There they go. Don't let anyone touch them.”"
+     },
+     "narracion_fin": {
+      "es": "Los Rangers tienen la cota 400. La aguantarán dos días más, contraataque tras contraataque, hasta que de las dos compañías que subieron solo quede un puñado de hombres. Abe Feldman no lo verá. Un proyectil de mortero alcanzó la buhardilla a media mañana. Tom lo encontró con la mano todavía en el asa del fusil ametrallador. A Tom lo bajan por la noche en una camilla, con metralla en la pierna y la novela de Abe en el bolsillo. En el puesto de socorro, un sanitario le pregunta su nombre. Tom dice el de Abe. Luego se corrige.",
+      "en": "The Rangers hold Hill 400. They will hold it two more days, counterattack after counterattack, until only a handful remain of the two companies that went up. Abe Feldman won't see it. A mortar round hit the attic in mid-morning. Tom found him with his hand still on the grip of the automatic rifle. Tom is carried down that night on a stretcher, shrapnel in his leg and Abe's novel in his pocket. At the aid station a medic asks his name. Tom gives Abe's. Then he corrects himself."
+     },
+     "briefing": {
+      "es": "7 de diciembre de 1944, Bergstein. Las compañías D y F del 2.º Batallón de Rangers asaltan la cota 400, la colina desde la que los alemanes vigilan el valle del Rur. Desde tu posición alta en el pueblo, cubre a tus compañeros mientras suben, toman la cima y la aguantan. Elimina a los tiradores y ametralladores que les disparen: si caen ellos, cae la colina.",
+      "en": "7 December 1944, Bergstein. D and F Companies of the 2nd Ranger Battalion assault Hill 400, the height from which the Germans watch over the Roer valley. From your high position in the village, cover your comrades as they climb, take the summit and hold it. Take out the riflemen and machine gunners firing on them: if they fall, the hill falls."
+     }
+    },
+    {
+     "mapa": "h_bastogne",
+     "equipo": "B",
+     "plantilla": "defensa",
+     "dificultad": "dificil",
+     "semilla": 31009,
+     "bots": 18,
+     "hora": "noche",
+     "clima": "niebla",
+     "nombre": {
+      "es": "Rodeados",
+      "en": "Surrounded"
+     },
+     "capitulo": {
+      "es": "Capítulo 9",
+      "en": "Chapter 9"
+     },
+     "narracion_inicio": {
+      "es": "Veinte de diciembre. La 101.ª llegó a Bastogne hace dos días en camiones abiertos, sin ropa de invierno, con poca munición y sin saber muy bien adónde iba. Por la carretera, en sentido contrario, pasaban columnas de soldados agotados que les gritaban que se dieran la vuelta.\nAhora el pelotón de Jack cava en la tierra helada al noroeste de la ciudad. Las palas pican como si golpearan piedra. La niebla es tan espesa que no se ve el pozo de al lado, y los ruidos llegan extraños: amortiguados y cerca, demasiado cerca.\nDoc Novak ha forrado las botas de Lucky con sacos de arpillera. «Mueve los dedos de los pies cada cinco minutos. Si dejas de sentirlos, me avisas.»\n«Doc, ya no siento ni las orejas.»\nPor la radio llegan malas noticias, una tras otra. Noville, abandonado. La carretera del sur, cortada. Bastogne está rodeada.\nJack se sopla los dedos. En el bolsillo lleva una carta de Tom de hace semanas que todavía no ha tenido tiempo de leer. La vuelve a guardar.\nEntre la niebla, muy cerca, se oye el crujido de la nieve bajo muchas botas.",
+      "en": "The twentieth of December. The 101st reached Bastogne two days ago in open trucks, with no winter clothing, little ammunition and no clear idea where they were going. Along the road, heading the other way, came columns of exhausted soldiers shouting at them to turn back.\nNow Jack's platoon is digging into frozen ground northwest of the town. The shovels ring as if striking stone. The fog is so thick you can't see the next foxhole, and sounds arrive strangely: muffled and close, too close.\nDoc Novak has lined Lucky's boots with burlap sacks. “Wiggle your toes every five minutes. If you stop feeling them, tell me.”\n“Doc, I can't even feel my ears.”\nThe radio brings bad news, one item after another. Noville, abandoned. The southern road, cut. Bastogne is surrounded.\nJack blows on his fingers. In his pocket is a letter from Tom, weeks old, that he still hasn't had time to read. He puts it away again.\nIn the fog, very near, comes the crunch of snow under many boots."
+     },
+     "narracion_fin": {
+      "es": "Al amanecer, la niebla se abre un poco y deja ver lo que la noche escondía: cascos en la nieve, un cañón abandonado, huellas que vuelven hacia el bosque. El perímetro aguanta. Jack abre por fin la carta de Tom. Es de antes de la cota 400. Habla de la lluvia, de un amigo que siempre lee la misma página, de que en Navidad le gustaría comer pavo con salsa de arándanos. Jack la lee dos veces. No sabe que su hermano está en un hospital, lejos de allí. Lucky, a su lado, mastica nieve para tener algo en la boca.",
+      "en": "At dawn the fog thins a little and shows what the night was hiding: helmets in the snow, an abandoned gun, footprints leading back into the woods. The perimeter holds. Jack finally opens Tom's letter. It's from before Hill 400. It talks about the rain, about a friend who always reads the same page, about how at Christmas he'd like turkey with cranberry sauce. Jack reads it twice. He doesn't know his brother is in a hospital far away. Beside him, Lucky chews snow just to have something in his mouth."
+     },
+     "briefing": {
+      "es": "20 y 21 de diciembre de 1944. Bastogne está rodeada y la 101.ª Aerotransportada defiende el perímetro con un frío extremo y poca munición. De noche y con niebla, resiste el ataque de los granaderos alemanes en tus posiciones y protege el depósito de munición. Escucha: la nieve cruje bajo las botas antes de que veas a nadie.",
+      "en": "20 and 21 December 1944. Bastogne is surrounded and the 101st Airborne defends the perimeter in extreme cold and short of ammunition. At night and in fog, hold your positions against the German grenadiers and protect the ammunition dump. Listen: snow crunches under boots before you can see anyone."
+     }
+    },
+    {
+     "mapa": "h_bastogne",
+     "equipo": "B",
+     "plantilla": "cazacarros",
+     "dificultad": "dificil",
+     "semilla": 31010,
+     "bots": 19,
+     "hora": "dia",
+     "clima": "despejado",
+     "nombre": {
+      "es": "Navidad en la nieve",
+      "en": "Christmas in the Snow"
+     },
+     "capitulo": {
+      "es": "Capítulo 10",
+      "en": "Chapter 10"
+     },
+     "narracion_inicio": {
+      "es": "Madrugada del veinticinco de diciembre. El cielo está despejado desde hace dos días y el frío es de cristal: la nieve cruje como azúcar bajo las botas y el aliento se congela en las bufandas. Desde el veintitrés, los aviones de transporte lanzan paracaídas de colores con munición, plasma y raciones, y los cazas vuelven a rugir sobre los bosques.\nHace tres días llegaron dos oficiales alemanes con una bandera blanca a pedir la rendición. El general McAuliffe contestó con una sola palabra: «Nuts». Narices. Todavía se ríen al repetirlo.\nAnoche, en Nochebuena, los bombarderos alemanes golpearon la ciudad. Doc Novak volvió del puesto de socorro sin decir nada, con las manos rojas de frío y de otra cosa. Esta mañana ha escrito un nombre en un papel y lo ha guardado en el misal.\nEntonces, antes del alba, llega el ruido. Motores de tanques al oeste, hacia Champs. Cadenas que chirrían sobre la nieve dura. Gritos en alemán.\nLucky se echa la bazuca al hombro. «Feliz Navidad, mi sargento.»\n«Feliz Navidad, Lucky. Apunta a las cadenas.»",
+      "en": "Before dawn on the twenty-fifth of December. The sky has been clear for two days and the cold is like glass: snow crunches like sugar underfoot and breath freezes on scarves. Since the twenty-third, transport planes have been dropping coloured parachutes with ammunition, plasma and rations, and the fighters are roaring over the forests again.\nThree days ago two German officers came in under a white flag to demand surrender. General McAuliffe answered with a single word: “Nuts.” The men still laugh when they repeat it.\nLast night, Christmas Eve, German bombers hit the town. Doc Novak came back from the aid station without a word, his hands red from the cold and from something else. This morning he wrote a name on a scrap of paper and tucked it into his missal.\nThen, before first light, comes the noise. Tank engines to the west, towards Champs. Tracks squealing on hard snow. Shouts in German.\nLucky shoulders his bazooka. “Merry Christmas, Sarge.”\n“Merry Christmas, Lucky. Aim for the tracks.”"
+     },
+     "narracion_fin": {
+      "es": "Al mediodía, en la nieve alrededor de Champs humean los tanques alemanes. Ninguno ha llegado a la ciudad. Los granaderos que no pudieron retirarse salen de un bosquecillo con las manos en alto, tan helados como ellos. Doc les da café de su cantimplora. Uno, muy joven, dice «Weihnachten» y se echa a llorar. Lucky tiene la cara negra de humo y las cejas chamuscadas. «Mi abuela no se lo va a creer.» Jack mira hacia el sur. Al día siguiente, el veintiséis, los tanques de Patton abren un pasillo en el cerco.",
+      "en": "By noon, German tanks lie smoking in the snow around Champs. None of them reached the town. The grenadiers who couldn't pull back come out of a copse with their hands up, as frozen as everyone else. Doc gives them coffee from his canteen. One of them, very young, says “Weihnachten” and starts to cry. Lucky's face is black with smoke and his eyebrows are singed. “My grandmother's never going to believe this.” Jack looks south. The next day, the twenty-sixth, Patton's tanks punch a corridor through the ring."
+     },
+     "briefing": {
+      "es": "25 de diciembre de 1944. Al amanecer, tanques e infantería alemanes atacan el perímetro de Bastogne por el noroeste, hacia Champs. Con bazucas, granadas y el apoyo de los cazacarros, destruye los blindados enemigos que rompan la línea y toma la posición desde la que atacan. Escucha el chirrido de las cadenas para saber por dónde vienen.",
+      "en": "25 December 1944. At dawn, German tanks and infantry strike the Bastogne perimeter from the northwest, towards Champs. With bazookas, grenades and tank destroyer support, knock out the enemy armour that breaks through the line and take the position they are attacking from. Listen for the squeal of tracks to know where they are coming from."
+     }
+    },
+    {
+     "mapa": "h_bastogne",
+     "equipo": "B",
+     "plantilla": "francotirador",
+     "dificultad": "dificil",
+     "semilla": 31011,
+     "bots": 20,
+     "hora": "dia",
+     "clima": "niebla",
+     "nombre": {
+      "es": "El pajar de Longchamps",
+      "en": "The Hayloft at Longchamps"
+     },
+     "capitulo": {
+      "es": "Capítulo 11",
+      "en": "Chapter 11"
+     },
+     "narracion_inicio": {
+      "es": "Tres de enero de 1945. El cerco está roto, pero la batalla no ha terminado. Los alemanes han traído tropas de refresco para volver a cortar el pasillo, y esta mañana golpean de lleno al 502.º, al norte, junto a Longchamps.\nNieva sin parar. Los abetos se doblan por el peso y a veces una rama se parte con un chasquido que parece un disparo. Las trincheras del pelotón están llenas de nieve hasta el borde.\nJack ha subido al pajar de una granja con el fusil de un tirador caído, un Springfield con visor. Desde allí se ve el campo blanco y la linde del bosque, donde se mueven sombras grises.\nDoc le sube una manta, una cantimplora de café tibio y el correo. Es una carta de su madre. Tom fue herido el siete de diciembre; está en un hospital de Inglaterra, fuera de peligro. Jack se queda un momento con los ojos cerrados. Respira por primera vez en semanas.\nAbajo, Lucky grita desde su pozo. «¡Mi sargento! ¡Salen del bosque! ¡Muchos!»\nJack apoya la mejilla en la culata fría. El campo blanco se llena de sombras.",
+      "en": "The third of January, 1945. The siege is broken, but the battle isn't over. The Germans have brought up fresh troops to cut the corridor again, and this morning they hit the 502nd head-on, to the north, near Longchamps.\nThe snow never stops. The firs bow under its weight, and now and then a branch snaps with a crack like a rifle shot. The platoon's trenches are filled with snow to the brim.\nJack has climbed into a farm's hayloft with a fallen marksman's rifle, a Springfield with a scope. From up here he can see the white field and the edge of the forest, where grey shapes are moving.\nDoc brings him a blanket, a canteen of lukewarm coffee and the mail. It's a letter from his mother. Tom was wounded on the seventh of December; he's in a hospital in England, out of danger. Jack closes his eyes for a moment. He breathes for the first time in weeks.\nBelow, Lucky shouts from his foxhole. “Sarge! They're coming out of the woods! Lots of them!”\nJack lays his cheek against the cold stock. The white field fills with shapes."
+     },
+     "narracion_fin": {
+      "es": "El ataque se deshace en la nieve antes de llegar a la granja. Pero a última hora de la tarde, un proyectil de tanque atraviesa el tejado del pajar. Jack despierta en una camilla, con el hombro vendado y la voz de Doc muy cerca. «Es limpio, Jack. Te vas a casa una temporada.» Jack quiere protestar y no puede. Lucky le pone en la mano el grillo de latón del Día D. «Para que nos encuentres cuando vuelvas.» La ambulancia arranca despacio por la carretera helada, hacia el sur, entre dos filas de abetos blancos.",
+      "en": "The attack breaks apart in the snow before it reaches the farm. But late in the afternoon a tank shell punches through the hayloft roof. Jack wakes on a stretcher, his shoulder bandaged and Doc's voice very close. “It's clean, Jack. You're going home for a while.” Jack wants to argue and can't. Lucky presses the brass cricket from D-Day into his hand. “So you can find us when you come back.” The ambulance pulls slowly away down the frozen road, heading south between two rows of white firs."
+     },
+     "briefing": {
+      "es": "3 de enero de 1945, Longchamps, al norte de Bastogne. Los alemanes lanzan tanques e infantería contra el 502.º entre la nieve. Desde lo alto de una granja, con un fusil de precisión, frena al enemigo que avanza hacia el pueblo: elige bien los blancos, empieza por jefes y ametralladoras y cambia de posición si te localizan.",
+      "en": "3 January 1945, Longchamps, north of Bastogne. The Germans throw tanks and infantry at the 502nd through the snow. From high up in a farm building, with a scoped rifle, slow the enemy advancing on the village: choose your targets carefully, start with leaders and machine guns, and move if they spot you."
+     }
+    },
+    {
+     "mapa": "h_remagen",
+     "equipo": "A",
+     "plantilla": "asalto",
+     "dificultad": "dificil",
+     "semilla": 31012,
+     "bots": 22,
+     "hora": "dia",
+     "clima": "lluvia",
+     "nombre": {
+      "es": "El puente que no cayó",
+      "en": "The Bridge That Wouldn't Fall"
+     },
+     "capitulo": {
+      "es": "Capítulo 12",
+      "en": "Chapter 12"
+     },
+     "narracion_inicio": {
+      "es": "Siete de marzo de 1945, primera hora de la tarde. Desde las colinas de Remagen se ve el Rin, ancho y gris, y sobre él, increíblemente, un puente todavía en pie: el puente de ferrocarril Ludendorff, con sus torres de piedra oscura a cada lado.\nTom Hale lleva tres semanas en la Compañía A del 27.º Batallón de Infantería Blindada, de la 9.ª División Blindada. Salió del hospital cojeando un poco y el sistema de reemplazos lo mandó donde faltaba gente, no con los Rangers. Aquí casi nadie lo conoce. Le llaman el Viejo; tiene veintisiete años.\nEl teniente Karl Timmermann reúne a la compañía. Abajo, en la orilla, los alemanes corren por el puente y una explosión levanta tierra y tablones en la rampa. «Van a volarlo», dice alguien. Otro murmura que ojalá.\nLlega la orden: cruzar. Ahora.\nUn chico de Iowa, de diecinueve años, se agarra al brazo de Tom. «¿Usted ha hecho esto antes, Viejo?»\nTom piensa en la rampa de Dog Green, en la buhardilla de Bergstein, en la novela de Abe que aún lleva en el bolsillo. «Algo parecido. Corre en zigzag y no mires al agua.»",
+      "en": "The seventh of March, 1945, early afternoon. From the hills above Remagen you can see the Rhine, wide and grey, and across it, unbelievably, a bridge still standing: the Ludendorff railway bridge, with its dark stone towers at either end.\nTom Hale has been in A Company of the 27th Armored Infantry Battalion, 9th Armored Division, for three weeks. He left hospital with a slight limp and the replacement system sent him wherever men were short, not back to the Rangers. Hardly anyone here knows him. They call him Pops; he's twenty-seven.\nLieutenant Karl Timmermann gathers the company. Down on the bank, Germans are running across the bridge, and a blast throws up earth and planks on the approach. “They're going to blow it,” someone says. Someone else mutters that he hopes so.\nThe order comes: cross. Now.\nA nineteen-year-old kid from Iowa grabs Tom's arm. “You done this before, Pops?”\nTom thinks of the ramp at Dog Green, of the attic in Bergstein, of Abe's novel still in his pocket. “Something like it. Run in a zigzag and don't look at the water.”"
+     },
+     "narracion_fin": {
+      "es": "La carga principal estalla con un trueno que se oye en todo el valle; el puente se levanta, tiembla y vuelve a caer sobre sus pilares. Sigue en pie. El sargento Alex Drabik es el primero en llegar a la otra orilla; detrás van los demás, corriendo entre cables cortados. Al anochecer, Tom está sentado en la boca del túnel de Erpel, mirando el Rin. Escribe a Jack con un lápiz corto. «He cruzado el Rin a pie. Abe se habría reído. Vuelve a casa antes que yo, hermanito. Guárdame la ducha caliente.»",
+      "en": "The main charge goes off with a thunderclap heard across the whole valley; the bridge lifts, shudders and settles back onto its piers. It's still standing. Sergeant Alex Drabik is the first to reach the far bank; the rest follow, running between severed cables. At nightfall Tom sits at the mouth of the Erpel tunnel, looking at the Rhine. He writes to Jack with a stub of pencil. “I crossed the Rhine on foot. Abe would have laughed. Get home before me, little brother. Save me that hot shower.”"
+     },
+     "briefing": {
+      "es": "7 de marzo de 1945, Remagen. La 9.ª División Blindada ha encontrado en pie el puente Ludendorff sobre el Rin, y los ingenieros alemanes intentan volarlo. Toma Remagen, cruza el puente bajo el fuego de las torres, asegura la orilla este y el túnel de Erpel y aguanta en lo alto de la Erpeler Ley. Cada minuto cuenta: el puente puede saltar en cualquier momento.",
+      "en": "7 March 1945, Remagen. The 9th Armored Division has found the Ludendorff bridge over the Rhine still standing, and German engineers are trying to blow it. Take Remagen, cross the bridge under fire from the towers, secure the east bank and the Erpel tunnel, and hold the top of the Erpeler Ley. Every minute counts: the bridge could go up at any moment."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ww2_usmc",
+   "orden": 13,
+   "guerra": "segunda_guerra",
+   "nacion": "usmc",
+   "nombre": {
+    "es": "Mar de fuego",
+    "en": "Sea of Fire"
+   },
+   "descripcion": {
+    "es": "Unos marines y un sanitario que se conocieron un domingo en Pearl Harbor, y la larga guerra que los separa y los vuelve a juntar de isla en isla: Guadalcanal, Tarawa, Saipán, Peleliu, Iwo Jima y Okinawa. Con ellos, un joven navajo cuya lengua se convierte en el código que nadie logra descifrar.",
+    "en": "A few Marines and a Navy corpsman who met one Sunday at Pearl Harbor, and the long war that scatters them and brings them back together island by island: Guadalcanal, Tarawa, Saipan, Peleliu, Iwo Jima and Okinawa. With them, a young Navajo whose language becomes the code nobody can break."
+   },
+   "personajes": [
+    {
+     "id": "callahan",
+     "nombre": "Sargento Danny Callahan",
+     "descripcion": {
+      "es": "Protagonista. Llega a Pearl Harbor con dieciocho años, de Boston, y termina la guerra como sargento del 5.º Regimiento de la 1.ª División de Marines. Escribe a su madre que nunca pasa nada.",
+      "en": "Protagonist. He arrives at Pearl Harbor aged eighteen, from Boston, and ends the war as a sergeant in the 5th Marine Regiment, 1st Marine Division. He writes to his mother that nothing ever happens."
+     }
+    },
+    {
+     "id": "ortega",
+     "nombre": "Sargento Gus Ortega",
+     "descripcion": {
+      "es": "Veterano de San Antonio, Texas, con una cicatriz de Nicaragua de la que nunca habla. Mentor de Danny en Pearl Harbor; después, sargento del 2.º Regimiento de la 2.ª División en Tarawa y Saipán. Cree que unas botas limpias te recuerdan quién eres.",
+      "en": "A veteran from San Antonio, Texas, with a scar from Nicaragua he never talks about. Danny's mentor at Pearl Harbor; later a sergeant in the 2nd Marine Regiment, 2nd Division, at Tarawa and Saipan. He believes clean boots remind you who you are."
+     }
+    },
+    {
+     "id": "ames",
+     "nombre": "Sanitario Philip «Doc» Ames",
+     "descripcion": {
+      "es": "Sanitario de la Marina, de un pueblo de granjeros de Minnesota. Hace la guardia en el hospital naval de Pearl Harbor y después acompaña a los marines de la 5.ª División a Iwo Jima. Lee la Biblia de su abuelo y nunca levanta la voz.",
+      "en": "A Navy hospital corpsman from a farming town in Minnesota. He is on night duty at the Pearl Harbor naval hospital and later goes ashore on Iwo Jima with the Marines of the 5th Division. He reads his grandfather's Bible and never raises his voice."
+     }
+    },
+    {
+     "id": "begay",
+     "nombre": "Soldado Raymond Begay",
+     "descripcion": {
+      "es": "Joven navajo de Arizona, hablante del código. En el internado le castigaban por hablar su lengua; en la guerra, esa lengua es el arma más secreta de los marines. Escucha el silencio como quien lee el viento.",
+      "en": "A young Navajo from Arizona, a code talker. At boarding school he was punished for speaking his language; in the war, that language is the Marines' most secret weapon. He listens to silence the way others read the wind."
+     }
+    },
+    {
+     "id": "bianchi",
+     "nombre": "Soldado Leo Bianchi",
+     "descripcion": {
+      "es": "Amigo de Danny en el 5.º de Marines desde Guadalcanal, de Nueva Jersey. Toca la armónica melodías que se inventa para no pensar.",
+      "en": "Danny's friend in the 5th Marines since Guadalcanal, from New Jersey. He plays harmonica tunes he makes up so he doesn't have to think."
+     }
+    }
+   ],
+   "prologo": {
+    "es": "Escucha. Es la noche del sábado seis de diciembre de 1941 en Pearl Harbor, y la radio del cuartel de marines del astillero toca música hawaiana sin parar: la emisora no cierra esta noche porque llegan bombarderos desde California y la música les sirve de guía. Ukeleles, una guitarra hawaiana, voces suaves. Fuera, el agua del puerto golpea despacio contra los muelles y las luces de los acorazados se reflejan en ella como farolillos.\nEl soldado Danny Callahan, de Boston, dieciocho años, escribe a su madre en la litera. «Aquí siempre es verano. Los barcos son tan grandes que parecen ciudades. No te preocupes por mí: aquí nunca pasa nada.»\nEl sargento Gus Ortega, de San Antonio, le enseña por enésima vez a sacar brillo a las botas. Tiene canas en las sienes y una cicatriz de Nicaragua de la que nunca habla. «El brillo no es para el capitán, chaval. Es para que sepas quién eres cuando todo se tuerce.»\nEn el hospital naval, a pocos minutos, el sanitario Philip Ames, de Minnesota, hace la guardia de noche. Lee la Biblia de su abuelo y escucha respirar a un marinero recién operado.\nY a miles de kilómetros, en la Nación Navajo, un muchacho llamado Raymond Begay duerme en un hogan de troncos y barro, cerca de los corrales de su familia. Todavía no sabe que su lengua, la que le prohibían hablar en el internado, se convertirá en un arma.\nEn el puerto, la banda de un acorazado ha ensayado el himno para el izado de bandera de mañana a las ocho.\nMañana es domingo. Mañana empieza el mar de fuego.",
+    "en": "Listen. It is Saturday night, the sixth of December, 1941, at Pearl Harbor, and the radio in the Navy Yard Marine barracks is playing Hawaiian music non-stop: the station is staying on the air tonight because bombers are flying in from California and the music guides them. Ukuleles, a steel guitar, soft voices. Outside, harbour water laps gently against the piers and the lights of the battleships shine on it like lanterns.\nPrivate Danny Callahan of Boston, eighteen years old, writes to his mother from his bunk. “It's always summer here. The ships are so big they look like cities. Don't worry about me: nothing ever happens here.”\nSergeant Gus Ortega of San Antonio shows him, for the hundredth time, how to shine his boots. He has grey at his temples and a scar from Nicaragua he never talks about. “The shine isn't for the captain, kid. It's so you know who you are when everything goes wrong.”\nAt the naval hospital, a few minutes away, Hospital Corpsman Philip Ames of Minnesota is on night duty. He reads his grandfather's Bible and listens to a sailor breathing after surgery.\nAnd thousands of miles away, in the Navajo Nation, a boy named Raymond Begay sleeps in a hogan of logs and mud near his family's sheep pens. He doesn't know yet that his language, the one he was forbidden to speak at boarding school, will become a weapon.\nIn the harbour, a battleship's band has rehearsed the anthem for tomorrow's eight o'clock colours.\nTomorrow is Sunday. Tomorrow the sea of fire begins."
+   },
+   "epilogo": {
+    "es": "Septiembre de 1945. Un transporte navega hacia el norte por un mar tranquilo, rumbo a China, donde la 1.ª División de Marines va a recibir la rendición de las tropas japonesas. En la cubierta, el sargento Danny Callahan, con veintidós años que parecen muchos más, escucha el agua contra el casco. Es el mismo sonido de aquel sábado en Pearl Harbor, cuando escribía a su madre que nunca pasaba nada.\nLleva tres cartas en el bolsillo.\nUna es de Leo Bianchi, desde un hospital de Guam. Camina con muleta y dice que, cuando vuelva a Nueva Jersey, tocará la armónica en la boda de su hermana aunque le tiemble la pierna. «Así que devuélvemela pronto.»\nOtra es de Raymond Begay, desde Arizona. Ha vuelto con su familia y con las ovejas. Le cuenta que le han ordenado no hablar del código con nadie, ni siquiera con su madre, y que cuando en casa le preguntan qué hizo en la guerra, dice que fue radiotelegrafista y nada más. «Algún día podremos contarlo. Ese día me acordaré de Gus y de Doc.»\nLa tercera la escribió el propio Danny y nunca la ha enviado. Es para la madre de Doc Ames. Todavía no ha encontrado las palabras.\nPiensa en Gus, enterrado en Saipán, y en Doc, en el cementerio al pie del Suribachi. Piensa en los soldados japoneses que salieron de las cuevas con las manos en alto y en los que no salieron. Piensa en los civiles de Okinawa, en las familias escondidas en las tumbas de piedra.\nUn marinero le pregunta si está bien. Danny dice que sí.\nEl mar está en calma. Por primera vez en cuatro años, el mar solo suena a mar.",
+    "en": "September 1945. A transport sails north across a calm sea, bound for China, where the 1st Marine Division will accept the surrender of Japanese troops. On deck, Sergeant Danny Callahan, twenty-two years old and looking far older, listens to the water against the hull. It's the same sound as that Saturday at Pearl Harbor, when he wrote to his mother that nothing ever happened.\nHe has three letters in his pocket.\nOne is from Leo Bianchi, in a hospital on Guam. He walks with a crutch and says that when he gets back to New Jersey he'll play harmonica at his sister's wedding even if his leg shakes. “So give it back soon.”\nAnother is from Raymond Begay, in Arizona. He's home with his family and the sheep. He writes that he's been ordered not to talk about the code to anyone, not even his mother, and that when people at home ask what he did in the war he says he was a radioman, nothing more. “Someday we'll be able to tell it. That day I'll remember Gus and Doc.”\nThe third Danny wrote himself and has never sent. It's to Doc Ames's mother. He still hasn't found the words.\nHe thinks of Gus, buried on Saipan, and of Doc, in the cemetery at the foot of Suribachi. He thinks of the Japanese soldiers who came out of the caves with their hands up, and of those who didn't. He thinks of the civilians of Okinawa, of the families hiding in the stone tombs.\nA sailor asks if he's all right. Danny says he is.\nThe sea is calm. For the first time in four years, the sea sounds only like the sea."
+   },
+   "misiones": [
+    {
+     "mapa": "h_pearl_harbor",
+     "equipo": "B",
+     "plantilla": "defensa",
+     "dificultad": "facil",
+     "semilla": 32001,
+     "bots": 10,
+     "hora": "dia",
+     "clima": "despejado",
+     "nombre": {
+      "es": "Domingo por la mañana",
+      "en": "Sunday Morning"
+     },
+     "capitulo": {
+      "es": "Capítulo 1",
+      "en": "Chapter 1"
+     },
+     "narracion_inicio": {
+      "es": "Domingo, siete de diciembre, las ocho menos diez de la mañana. Danny Callahan sale del comedor con una taza de café cuando oye un zumbido grave, como un enjambre, que llega desde el norte. Alguien señala el cielo. Aviones, muchos, con círculos rojos en las alas.\nLuego, el primer estampido. Una columna de humo sobre la isla Ford. Una sirena que empieza a ulular, otra, otra más. Desde el agua llega el golpe sordo de los torpedos contra los cascos de acero y, por encima de todo, el aullido de los motores que bajan en picado.\nEl sargento Ortega ya está en la puerta del armero repartiendo fusiles Springfield y ametralladoras. No grita. Habla alto y claro, como en un ejercicio. «¡Callahan! ¡Munición! ¡Al tejado del cuartel con la ametralladora!»\nDanny corre. Le tiemblan las manos al meter las cintas. Hacia las ocho y diez, una explosión enorme sacude el aire, tan fuerte que la nota en el pecho antes de oírla. Es el Arizona.\nOrtega le pone una mano en el hombro. «Respira. Apunta delante del avión, no al avión. Y no pares.»",
+      "en": "Sunday, the seventh of December, ten to eight in the morning. Danny Callahan is leaving the mess hall with a cup of coffee when he hears a deep drone, like a swarm, coming from the north. Someone points at the sky. Planes, lots of them, with red circles on their wings.\nThen the first blast. A column of smoke over Ford Island. A siren starts to wail, then another, then another. From the water comes the dull thud of torpedoes against steel hulls and, above everything, the howl of engines diving.\nSergeant Ortega is already at the armoury door handing out Springfield rifles and machine guns. He doesn't shout. He speaks loud and clear, as if it were a drill. “Callahan! Ammo! Up on the barracks roof with the machine gun!”\nDanny runs. His hands shake as he feeds the belts. At around ten past eight an enormous explosion shakes the air, so strong he feels it in his chest before he hears it. It's the Arizona.\nOrtega puts a hand on his shoulder. “Breathe. Aim ahead of the plane, not at it. And don't stop.”"
+     },
+     "narracion_fin": {
+      "es": "Hacia las diez, el último avión se aleja hacia el norte. El silencio es peor que el ruido. Sobre el puerto flota un humo negro que huele a gasóleo quemado, y en el agua arde una capa de aceite. Doc Ames llega corriendo desde el hospital naval con los brazos manchados hasta los codos. «Necesitamos manos. Las que sean.» Danny lo sigue sin preguntar. Esa noche nadie duerme. Ortega se sienta en la escalera del cuartel y saca brillo a sus botas, despacio, una y otra vez, sin decir nada.",
+      "en": "By ten o'clock the last plane is heading away north. The silence is worse than the noise. Black smoke smelling of burnt fuel oil hangs over the harbour, and a slick of oil is burning on the water. Doc Ames comes running from the naval hospital, his arms stained to the elbows. “We need hands. Any hands.” Danny follows him without a word. Nobody sleeps that night. Ortega sits on the barracks steps and shines his boots, slowly, over and over, saying nothing."
+     },
+     "briefing": {
+      "es": "7 de diciembre de 1941, Pearl Harbor. Los aviones de los portaaviones japoneses atacan la Flota del Pacífico y los aeródromos de Oahu. Con los marines del cuartel del astillero, defiende tus posiciones con fusiles y ametralladoras, protege el depósito de munición y resiste hasta que termine el ataque. Escucha el picado de los motores para saber por dónde vienen.",
+      "en": "7 December 1941, Pearl Harbor. Aircraft from the Japanese carriers strike the Pacific Fleet and the airfields of Oahu. With the Marines of the Navy Yard barracks, defend your positions with rifles and machine guns, protect the ammunition dump and hold out until the attack is over. Listen for diving engines to know where they are coming from."
+     }
+    },
+    {
+     "mapa": "h_guadalcanal",
+     "equipo": "A",
+     "plantilla": "desembarco",
+     "dificultad": "facil",
+     "semilla": 32002,
+     "bots": 12,
+     "hora": "dia",
+     "clima": "despejado",
+     "nombre": {
+      "es": "Playa Roja",
+      "en": "Red Beach"
+     },
+     "capitulo": {
+      "es": "Capítulo 2",
+      "en": "Chapter 2"
+     },
+     "narracion_inicio": {
+      "es": "Siete de agosto de 1942, poco después de las nueve de la mañana. Los cruceros llevan desde el alba disparando contra la costa, y cada salva retumba en el agua como un portazo. La lancha Higgins salta sobre un mar liso y caliente. Huele a gasóleo y a algo nuevo: tierra húmeda, flores podridas, selva.\nDanny Callahan es ahora cabo del 5.º Regimiento de la 1.ª División de Marines. Pearl Harbor queda lejos: ocho meses y medio mundo. A su lado, Leo Bianchi, de Nueva Jersey, toca con la armónica algo que nadie reconoce para no pensar.\n«¿Qué es eso, Leo?»\n«Ni idea. Lo voy inventando.»\nDelante, la playa es una franja gris bajo los cocoteros. Más allá, colinas de hierba alta y, tras ellas, la selva, oscura como una pared. En algún sitio hay un aeródromo a medio construir. Los japoneses lo quieren para cortar el camino hacia Australia. Ese aeródromo es el motivo de todo.\nEl motor baja de vueltas. Entre cañonazo y cañonazo, increíblemente, se oyen loros.\n«¡Rampa abajo! ¡Fuera, fuera, fuera!»",
+      "en": "The seventh of August, 1942, just after nine in the morning. The cruisers have been shelling the coast since dawn, and every salvo booms across the water like a slammed door. The Higgins boat bounces over a flat, warm sea. It smells of diesel and of something new: damp earth, rotting flowers, jungle.\nDanny Callahan is a corporal now, in the 5th Marine Regiment, 1st Marine Division. Pearl Harbor is far behind: eight months and half a world away. Beside him, Leo Bianchi of New Jersey plays something nobody recognises on his harmonica so he doesn't have to think.\n“What's that, Leo?”\n“No idea. I'm making it up.”\nAhead, the beach is a grey strip under coconut palms. Beyond it, hills of tall grass and, behind them, the jungle, dark as a wall. Somewhere there's a half-built airfield. The Japanese want it to cut the route to Australia. That airfield is what all this is about.\nThe engine throttles down. Between the gunfire, unbelievably, you can hear parrots.\n“Ramp down! Out, out, out!”"
+     },
+     "narracion_fin": {
+      "es": "La playa estaba casi vacía: la guarnición se había retirado hacia la selva. Lo difícil empezó después, entre cocoteros y hierba kunai que corta como cuchillas. Al día siguiente, el ocho, los marines toman el aeródromo. Lo llamarán Henderson Field, por un piloto de marines caído en Midway. Esa noche, mar adentro, se oyen cañonazos lejanos y resplandores en el horizonte: la flota japonesa ha sorprendido a los cruceros aliados. Al amanecer, los transportes se marchan con media carga sin descargar. Leo deja de tocar. «Nos han dejado solos, ¿verdad?»",
+      "en": "The beach was almost empty: the garrison had pulled back into the jungle. The hard part came afterwards, among the palms and the kunai grass that cuts like razors. The next day, the eighth, the Marines take the airfield. They'll name it Henderson Field, after a Marine pilot killed at Midway. That night, out at sea, distant gunfire and flashes light the horizon: the Japanese fleet has caught the Allied cruisers by surprise. At dawn the transports sail away with half their cargo still aboard. Leo stops playing. “They've left us on our own, haven't they?”"
+     },
+     "briefing": {
+      "es": "7 y 8 de agosto de 1942, Guadalcanal. La 1.ª División de Marines desembarca en Playa Roja en la primera ofensiva terrestre aliada del Pacífico. Llega a la playa, toma la costa, avanza hacia el aeródromo que construyen los japoneses y silencia la batería que lo defiende. La hierba alta oculta al enemigo: escucha antes de avanzar.",
+      "en": "7 and 8 August 1942, Guadalcanal. The 1st Marine Division lands on Red Beach in the first Allied ground offensive in the Pacific. Reach the beach, take the shoreline, push on towards the airfield the Japanese are building and silence the battery defending it. The tall grass hides the enemy: listen before you move."
+     }
+    },
+    {
+     "mapa": "h_guadalcanal",
+     "equipo": "A",
+     "plantilla": "supervivencia",
+     "dificultad": "normal",
+     "semilla": 32003,
+     "bots": 14,
+     "hora": "noche",
+     "clima": "despejado",
+     "nombre": {
+      "es": "La cresta",
+      "en": "The Ridge"
+     },
+     "capitulo": {
+      "es": "Capítulo 3",
+      "en": "Chapter 3"
+     },
+     "narracion_inicio": {
+      "es": "Noche del trece de septiembre. Desde el sur, más allá de la selva, llega el ruido de miles de hombres moviéndose entre la maleza: ramas que se quiebran, voces que se llaman en japonés, un silbato. Luego, nada. Los grillos y las ranas se callan de golpe, y ese silencio da más miedo que cualquier disparo.\nLa cresta es una loma de hierba kunai, larga y pelada, al sur de Henderson Field. Si cae, cae el aeródromo, y con él toda la isla. La defienden los raiders del coronel Edson y los paracaidistas de marines, agotados tras dos noches de combate. En plena noche, el 5.º Regimiento manda refuerzos. La escuadra de Danny sube a oscuras, a tientas, agarrada al cinturón del de delante.\nComo cada noche, pasa Charlie el de la lavadora, el avión japonés de motores desacompasados, y deja caer una bomba por si acaso. Leo ya ni lo mira.\nUna bengala sube con un silbido y se abre en lo alto. La ladera se vuelve blanca. Y desde abajo, cientos de voces gritan a la vez.\n«¡Marine, you die!»\nDanny quita el seguro. A su lado, Leo susurra un avemaría.",
+      "en": "The night of the thirteenth of September. From the south, beyond the jungle, comes the sound of thousands of men moving through the undergrowth: snapping branches, voices calling in Japanese, a whistle. Then nothing. The crickets and frogs go quiet all at once, and that silence is more frightening than any gunshot.\nThe ridge is a long, bare hump of kunai grass south of Henderson Field. If it falls, the airfield falls, and the whole island with it. It's held by Colonel Edson's Raiders and the Marine paratroopers, worn out after two nights of fighting. In the dead of night, the 5th Marines send reinforcements. Danny's squad climbs in the dark, feeling its way, each man gripping the belt of the man in front.\nAs on every night, Washing Machine Charlie passes over, the Japanese plane with its out-of-sync engines, and drops a bomb just in case. Leo doesn't even look up anymore.\nA flare whistles up and bursts overhead. The slope turns white. And from below, hundreds of voices shout at once.\n“Marine, you die!”\nDanny flicks off the safety. Beside him, Leo whispers a Hail Mary."
+     },
+     "narracion_fin": {
+      "es": "Al amanecer del catorce, la cresta sigue siendo de los marines. En la ladera, entre la hierba aplastada, quedan las huellas de la noche: cascos, cartucheras, un sable. Los cazas despegan por fin de Henderson Field, rugiendo justo por encima de las cabezas. Edson camina entre los pozos con la voz ronca, dando las gracias uno por uno. Danny se sienta en la tierra y descubre que no puede abrir la mano derecha: lleva horas apretando el fusil. Leo se la abre dedo a dedo, sin decir nada.",
+      "en": "At dawn on the fourteenth the ridge still belongs to the Marines. On the slope, among the flattened grass, lie the traces of the night: helmets, ammunition pouches, a sword. Fighters finally take off from Henderson Field, roaring just over their heads. Edson walks among the foxholes, his voice hoarse, thanking the men one by one. Danny sits down on the ground and finds he can't open his right hand: he's been gripping his rifle for hours. Leo prises it open finger by finger, without a word."
+     },
+     "briefing": {
+      "es": "Noche del 13 al 14 de septiembre de 1942. La brigada del general Kawaguchi ataca en oleadas la cresta al sur de Henderson Field. Aguanta en la loma junto a los raiders de Edson, rechaza cada asalto y abate a todos los enemigos que puedas hasta el amanecer. Atento a las bengalas y a la selva: cuando los insectos se callan, vienen.",
+      "en": "Night of 13 to 14 September 1942. General Kawaguchi's brigade attacks the ridge south of Henderson Field in waves. Hold the high ground alongside Edson's Raiders, throw back every assault and bring down as many enemies as you can until dawn. Watch the flares and listen to the jungle: when the insects fall silent, they're coming."
+     }
+    },
+    {
+     "mapa": "h_tarawa",
+     "equipo": "A",
+     "plantilla": "desembarco",
+     "dificultad": "normal",
+     "semilla": 32004,
+     "bots": 15,
+     "hora": "dia",
+     "clima": "despejado",
+     "nombre": {
+      "es": "La marea",
+      "en": "The Tide"
+     },
+     "capitulo": {
+      "es": "Capítulo 4",
+      "en": "Chapter 4"
+     },
+     "narracion_inicio": {
+      "es": "Veinte de noviembre de 1943, atolón de Tarawa. Hace un calor de horno y el sol rebota en el agua de la laguna. El sargento Gus Ortega, ahora en el 2.º Regimiento de la 2.ª División de Marines, va sentado en un tractor anfibio que gruñe y se balancea hacia Betio, una isla plana de arena y cocoteros de tres kilómetros de largo.\nLa flota lleva horas bombardeándola. Desde aquí parece imposible que quede nadie vivo. Y sin embargo, cuando el tractor se acerca al arrecife, empiezan los golpes contra el blindaje, como piedras contra una lata.\nDetrás vienen las lanchas Higgins. Gus las oye frenar en seco, una tras otra, con un chirrido de coral. La marea está demasiado baja. Las lanchas no pueden pasar del arrecife.\nPor la radio, una voz incrédula: «Varadas. Están varadas. Van a tener que vadear.»\nGus se gira hacia los chicos del tractor. La mayoría no ha cumplido los veinte. Les habla como le hablaba a Danny en Pearl Harbor, tranquilo, como si les explicara cómo sacar brillo a unas botas. «Cuando bajemos, agachados, separados, y hacia el muelle largo. Pase lo que pase, seguid andando.»",
+      "en": "The twentieth of November, 1943, Tarawa Atoll. It's as hot as an oven and the sun glares off the lagoon. Sergeant Gus Ortega, now with the 2nd Marine Regiment, 2nd Marine Division, sits in an amphibian tractor that growls and lurches towards Betio, a flat island of sand and palms two miles long.\nThe fleet has been shelling it for hours. From here it seems impossible that anyone is still alive. And yet, as the tractor nears the reef, the blows start hammering the armour, like stones against a tin can.\nBehind them come the Higgins boats. Gus hears them stop dead, one after another, with a screech of coral. The tide is too low. The boats can't get over the reef.\nOn the radio, a voice in disbelief. “Grounded. They're grounded. They'll have to wade.”\nGus turns to the boys in the tractor. Most of them aren't twenty yet. He speaks to them the way he spoke to Danny at Pearl Harbor, calmly, as if explaining how to shine a pair of boots. “When we get out, stay low, spread out, head for the long pier. Whatever happens, keep walking.”"
+     },
+     "narracion_fin": {
+      "es": "Al anochecer del primer día, los marines se agarran a una franja de playa tan estrecha que se cruza en cuatro zancadas, con el muro de troncos de cocotero a la espalda. Por la radio sale hacia los barcos el mensaje del coronel Shoup: siguen allí, siguen luchando. Hacen falta tres días más. Cuando todo termina, cerca de mil marines han muerto en setenta y seis horas, y de unos cuatro mil quinientos defensores solo se rinden diecisiete soldados japoneses. Gus escribe a Danny una postal que nunca llegará a enviar. «Sigo de pie. Saca brillo a las botas, cabo.»",
+      "en": "At dusk on the first day, the Marines cling to a strip of beach so narrow you can cross it in four strides, with the coconut-log wall at their backs. Colonel Shoup's message goes out to the ships: they're still there, still fighting. It takes three more days. When it's over, nearly a thousand Marines have died in seventy-six hours, and of some four and a half thousand defenders only seventeen Japanese soldiers surrender. Gus writes Danny a postcard he will never get to send. “Still standing. Shine your boots, Corporal.”"
+     },
+     "briefing": {
+      "es": "20 de noviembre de 1943, Betio, atolón de Tarawa. La marea baja ha dejado varadas las lanchas en el arrecife y los marines tienen que vadear cientos de metros bajo el fuego. Llega a la playa, aguanta junto al muro de troncos, avanza desde el muelle largo hacia la pista y silencia la batería que barre la laguna.",
+      "en": "20 November 1943, Betio, Tarawa Atoll. The low tide has stranded the landing craft on the reef and the Marines must wade hundreds of yards under fire. Reach the beach, hold on at the log wall, push from the long pier towards the airstrip and silence the battery sweeping the lagoon."
+     }
+    },
+    {
+     "mapa": "h_saipan",
+     "equipo": "A",
+     "plantilla": "contrafrancotirador",
+     "dificultad": "normal",
+     "semilla": 32005,
+     "bots": 16,
+     "hora": "dia",
+     "clima": "despejado",
+     "nombre": {
+      "es": "Las ruinas de Garapan",
+      "en": "The Ruins of Garapan"
+     },
+     "capitulo": {
+      "es": "Capítulo 5",
+      "en": "Chapter 5"
+     },
+     "narracion_inicio": {
+      "es": "Principios de julio de 1944, Saipán. Garapan era la capital de la isla, una ciudad de casas de madera, tiendas y tejados de chapa. Ahora es un campo de escombros que crujen bajo las botas y de chapas que golpean con el viento. Huele a azúcar quemado: la refinería ardió hace días y el olor a melaza se pega a todo.\nLa escuadra del sargento Ortega avanza calle a calle. Con ellos va un radiotelegrafista nuevo, el soldado Raymond Begay, navajo de Arizona. Habla poco, y por la radio dice cosas que nadie más del pelotón entiende. Los japoneses tampoco: es un código hecho con su lengua, y es secreto.\nGus le ha cogido cariño. Le llama Ray y le guarda siempre la mejor ración.\nUn disparo seco, desde ningún sitio. Un marine cae en mitad de la calle. Otro disparo, desde otro lado.\nBegay se pega a la pared y escucha con la cabeza ladeada, como quien escucha el viento en el desierto. «Sargento, son dos. Uno arriba, en el depósito de agua. Otro bajo las chapas, a la izquierda. Disparan y se mueven.»\nGus asiente despacio. «Pues vamos a tener más paciencia que ellos.»",
+      "en": "Early July 1944, Saipan. Garapan was the island's main town, a place of wooden houses, shops and tin roofs. Now it's a field of rubble that crunches underfoot and sheets of tin banging in the wind. It smells of burnt sugar: the refinery went up in flames days ago, and the smell of molasses clings to everything.\nSergeant Ortega's squad moves forward street by street. With them is a new radioman, Private Raymond Begay, a Navajo from Arizona. He says little, and over the radio he says things nobody else in the platoon understands. Neither do the Japanese: it's a code built from his language, and it's secret.\nGus has grown fond of him. He calls him Ray and always saves him the best ration.\nA dry shot, from nowhere. A Marine drops in the middle of the street. Another shot, from somewhere else.\nBegay presses himself against a wall and listens with his head tilted, like someone listening to the wind in the desert. “Sergeant, there are two. One up high, in the water tank. One under the tin, to the left. They fire and move.”\nGus nods slowly. “Then we'll be more patient than they are.”"
+     },
+     "narracion_fin": {
+      "es": "Los tiradores de Garapan ya no disparan. Pero el último, escondido bajo un tejado hundido, alcanzó al sargento Gus Ortega mientras sacaba a un herido de la calle. Begay se queda con él hasta el final. Gus le pide que escriba a Danny y le diga que las botas, siempre limpias. Días después, en el norte de la isla, miles de soldados japoneses lanzan la mayor carga de la guerra, y en los acantilados de Marpi muchos civiles se arrojan al mar. Begay transmite el parte en navajo, con la voz firme. Luego se sienta solo, de espaldas a todos.",
+      "en": "The riflemen of Garapan have stopped firing. But the last one, hidden under a collapsed roof, hit Sergeant Gus Ortega as he was dragging a wounded man out of the street. Begay stays with him to the end. Gus asks him to write to Danny and tell him: keep those boots clean. Days later, in the north of the island, thousands of Japanese soldiers launch the largest charge of the war, and at the cliffs of Marpi many civilians throw themselves into the sea. Begay sends the report in Navajo, his voice steady. Then he sits alone, his back to everyone."
+     },
+     "briefing": {
+      "es": "Principios de julio de 1944, Garapan, Saipán. La 2.ª División de Marines limpia las ruinas de la ciudad, pero tiradores japoneses escondidos en los tejados y bajo los escombros frenan el avance. Localízalos por el sonido de sus disparos, acércate a cubierto y neutralízalos uno a uno. Disparan y cambian de sitio: no te fíes del primer eco.",
+      "en": "Early July 1944, Garapan, Saipan. The 2nd Marine Division is clearing the ruins of the town, but Japanese riflemen hidden on the rooftops and under the rubble are holding up the advance. Locate them by the sound of their shots, close in under cover and take them out one by one. They fire and relocate: don't trust the first echo."
+     }
+    },
+    {
+     "mapa": "h_peleliu",
+     "equipo": "A",
+     "plantilla": "cazacarros",
+     "dificultad": "normal",
+     "semilla": 32006,
+     "bots": 17,
+     "hora": "dia",
+     "clima": "despejado",
+     "nombre": {
+      "es": "Tanques en la pista",
+      "en": "Tanks on the Airfield"
+     },
+     "capitulo": {
+      "es": "Capítulo 6",
+      "en": "Chapter 6"
+     },
+     "narracion_inicio": {
+      "es": "Quince de septiembre de 1944, Peleliu. El calor es una mano sobre la boca. Los marines dicen que hay más de cuarenta grados a la sombra, y en el coral blanco no hay sombra. El agua de las cantimploras se acabó a media mañana; la que llega de los barcos viene en bidones de gasolina mal lavados y sabe a combustible.\nDanny Callahan es sargento ahora. La carta de Begay le llegó en el barco, antes del desembarco. La lleva doblada dentro del casco. No la ha vuelto a leer; no hace falta.\nSu pelotón del 5.º está tendido en el borde del aeródromo, una gran explanada de coral machacado donde todo lo que se mueve se ve desde las crestas del Umurbrogol. Leo Bianchi carga una bazuca y no ha tocado la armónica en todo el día.\nA media tarde, desde el otro lado de la pista, llega un ruido de motores ligeros y un traqueteo de cadenas. Tanques japoneses, pequeños y rápidos, con soldados agarrados encima, cruzan el aeródromo a toda velocidad hacia la playa.\n«¡Tanques! ¡Tanques en la pista!»\nLeo se arrodilla. «Sargento, dígame cuándo.»\n«Ahora, Leo. Ahora.»",
+      "en": "The fifteenth of September, 1944, Peleliu. The heat is like a hand over your mouth. The Marines say it's over a hundred degrees in the shade, and there's no shade on white coral. The canteens ran dry by mid-morning; the water coming in from the ships arrives in badly rinsed fuel drums and tastes of gasoline.\nDanny Callahan is a sergeant now. Begay's letter reached him aboard ship before the landing. He keeps it folded inside his helmet. He hasn't read it again; he doesn't need to.\nHis platoon of the 5th lies along the edge of the airfield, a great expanse of crushed coral where anything that moves can be seen from the ridges of the Umurbrogol. Leo Bianchi is carrying a bazooka and hasn't touched his harmonica all day.\nIn mid-afternoon, from the far side of the strip, comes the sound of light engines and the clatter of tracks. Japanese tanks, small and fast, with soldiers clinging on top, racing across the airfield towards the beach.\n“Tanks! Tanks on the strip!”\nLeo drops to one knee. “Sarge, tell me when.”\n“Now, Leo. Now.”"
+     },
+     "narracion_fin": {
+      "es": "En pocos minutos, los tanques japoneses son chatarra humeante sobre el coral. Los Sherman, las bazucas y los cañones antitanque los han parado antes de llegar a la playa. Al día siguiente, los marines cruzan el aeródromo bajo el fuego de las crestas. Lo que nadie sabe aún es que la batalla no ha hecho más que empezar: el coronel Nakagawa ha convertido el Umurbrogol en un panal de cuevas, y la lucha durará más de dos meses. Esa noche, Leo toca la armónica muy bajito. Danny reconoce la melodía. Es la que inventó en Guadalcanal.",
+      "en": "Within minutes the Japanese tanks are smoking scrap on the coral. Shermans, bazookas and antitank guns have stopped them short of the beach. The next day the Marines cross the airfield under fire from the ridges. What nobody knows yet is that the battle has only just begun: Colonel Nakagawa has turned the Umurbrogol into a honeycomb of caves, and the fighting will last more than two months. That night Leo plays his harmonica very softly. Danny recognises the tune. It's the one he made up on Guadalcanal."
+     },
+     "briefing": {
+      "es": "15 de septiembre de 1944, Peleliu. En la tarde del desembarco, tanques ligeros japoneses con infantería encima cruzan el aeródromo hacia la playa. Con bazucas, granadas y el apoyo de los Sherman, destruye los blindados enemigos y toma la posición desde la que atacan. El calor es extremo y el coral no ofrece cobertura: muévete rápido.",
+      "en": "15 September 1944, Peleliu. On the afternoon of the landing, Japanese light tanks carrying infantry charge across the airfield towards the beach. With bazookas, grenades and Sherman support, destroy the enemy armour and take the position they are attacking from. The heat is extreme and the coral offers no cover: move fast."
+     }
+    },
+    {
+     "mapa": "h_iwo_jima",
+     "equipo": "A",
+     "plantilla": "asalto",
+     "dificultad": "dificil",
+     "semilla": 32007,
+     "bots": 18,
+     "hora": "dia",
+     "clima": "viento",
+     "nombre": {
+      "es": "Arena negra",
+      "en": "Black Sand"
+     },
+     "capitulo": {
+      "es": "Capítulo 7",
+      "en": "Chapter 7"
+     },
+     "narracion_inicio": {
+      "es": "Diecinueve de febrero de 1945, nueve de la mañana, Iwo Jima. La isla es un trozo de tierra negra con forma de chuleta y, en su punta sur, el volcán Suribachi, apagado y gris. Humo, vapor y olor a huevos podridos: el azufre sale del suelo.\nEl sanitario Philip Ames, al que todos llaman Doc desde Pearl Harbor, va en una lancha del 28.º Regimiento de la 5.ª División de Marines. A su lado, con la radio a la espalda, viaja Raymond Begay, destinado a la nueva división con otros hablantes del código. Se reconocieron en el barco por las cartas de Danny, y desde entonces comparten el café.\nLa lancha toca fondo. La rampa cae. La arena no es arena: es ceniza volcánica, suelta como pólvora, y los pies se hunden hasta el tobillo. Subir la primera terraza es como trepar por una montaña de azúcar.\nDurante unos minutos no dispara nadie. Silencio. Solo el oleaje y los motores.\nBegay se inclina hacia Doc. «Esto no me gusta. Es como cuando el coyote se calla.»\nY entonces la isla entera abre fuego.",
+      "en": "The nineteenth of February, 1945, nine in the morning, Iwo Jima. The island is a pork-chop-shaped scrap of black earth, and at its southern tip stands Mount Suribachi, dead and grey. Smoke, steam and the smell of rotten eggs: sulphur seeps out of the ground.\nHospital Corpsman Philip Ames, whom everyone has called Doc since Pearl Harbor, rides in a landing craft of the 28th Marines, 5th Marine Division. Beside him, radio on his back, is Raymond Begay, posted to the new division with other code talkers. They recognised each other aboard ship through Danny's letters, and they've shared their coffee ever since.\nThe boat grounds. The ramp drops. The sand isn't sand: it's volcanic ash, loose as gunpowder, and your feet sink to the ankle. Climbing the first terrace is like scrambling up a mountain of sugar.\nFor a few minutes nobody fires. Silence. Only the surf and the engines.\nBegay leans towards Doc. “I don't like this. It's like when the coyote goes quiet.”\nAnd then the whole island opens fire."
+     },
+     "narracion_fin": {
+      "es": "Antes de las once, el 28.º ha cruzado la isla de lado a lado y ha aislado el Suribachi del resto de Iwo Jima. Doc no ha parado ni un minuto: plasma, vendas, morfina, una mano en el hombro de alguien. Cuatro días después, el veintitrés, desde la playa oyen las sirenas de todos los barcos a la vez. Begay señala la cima del volcán: en el Suribachi ondea una bandera. Los hombres gritan y se abrazan. Doc no grita. Mira hacia el norte, donde la isla sigue humeando, y dice en voz baja: «Todavía queda casi todo.»",
+      "en": "Before eleven, the 28th has crossed the island from shore to shore and cut Suribachi off from the rest of Iwo Jima. Doc hasn't stopped for a minute: plasma, bandages, morphine, a hand on someone's shoulder. Four days later, on the twenty-third, they hear the whistles and horns of every ship at once from the beach. Begay points to the top of the volcano: a flag is flying on Suribachi. The men cheer and hug each other. Doc doesn't cheer. He looks north, where the island is still smoking, and says quietly, “Almost all of it is still to come.”"
+     },
+     "briefing": {
+      "es": "19 de febrero de 1945, Iwo Jima. El 28.º Regimiento de Marines desembarca en la Playa Verde, junto al Suribachi, sobre arena volcánica en la que cada paso cuesta. Avanza desde la playa, cruza la isla hacia el aeródromo número 1 y toma las posiciones japonesas una a una. Los defensores esperan en búnkeres y túneles: escucha de dónde salen los disparos.",
+      "en": "19 February 1945, Iwo Jima. The 28th Marines land on Green Beach, beside Suribachi, on volcanic sand where every step is a struggle. Advance from the beach, cross the island towards Airfield Number 1 and take the Japanese positions one by one. The defenders are waiting in bunkers and tunnels: listen for where the shots are coming from."
+     }
+    },
+    {
+     "mapa": "h_iwo_jima",
+     "equipo": "A",
+     "plantilla": "tuneles",
+     "dificultad": "dificil",
+     "semilla": 32008,
+     "bots": 20,
+     "hora": "dia",
+     "clima": "lluvia",
+     "nombre": {
+      "es": "Bajo la isla",
+      "en": "Beneath the Island"
+     },
+     "capitulo": {
+      "es": "Capítulo 8",
+      "en": "Chapter 8"
+     },
+     "narracion_inicio": {
+      "es": "Mediados de marzo de 1945. El norte de Iwo Jima es un laberinto de roca, grietas y barrancos que echan vapor. Cae una lluvia fría. Los marines de la 5.ª División llevan casi un mes en la isla y avanzan metro a metro, cueva a cueva, hacia la punta Kitano, el último rincón de los defensores.\nBajo sus pies hay kilómetros de túneles. El general Kuribayashi ha prohibido las cargas suicidas: sus hombres esperan bajo tierra, salen por detrás, disparan y vuelven a desaparecer. A veces suben voces japonesas por las grietas, amortiguadas, como desde el fondo de un pozo.\nDoc Ames tiene la cara gris de cansancio. Ha perdido la cuenta de los heridos. Begay no se separa de la radio y transmite en navajo la posición de cada boca de túnel para la artillería y los lanzallamas.\nUn ingeniero reparte cargas explosivas. «Buscad las bocas. Escuchad el aire que sale de las grietas: donde silba, hay túnel.»\nDoc se ajusta el brazalete. «Si alguien cae, gritad mi nombre. No sanitario: mi nombre. Los de ahí abajo también saben gritar sanitario.»",
+      "en": "Mid-March 1945. The north of Iwo Jima is a maze of rock, cracks and steaming ravines. A cold rain is falling. The Marines of the 5th Division have been on the island for almost a month, advancing yard by yard, cave by cave, towards Kitano Point, the defenders' last corner.\nBeneath their feet run miles of tunnels. General Kuribayashi has forbidden suicide charges: his men wait underground, come out behind the Marines, fire and vanish again. Sometimes Japanese voices drift up through the cracks, muffled, as if from the bottom of a well.\nDoc Ames's face is grey with exhaustion. He's lost count of the wounded. Begay never leaves his radio, sending in Navajo the location of every tunnel mouth for the artillery and the flamethrowers.\nAn engineer hands out demolition charges. “Find the openings. Listen for air coming out of the cracks: where it whistles, there's a tunnel.”\nDoc straightens his armband. “If anyone goes down, shout my name. Not corpsman: my name. The men down there know how to shout corpsman too.”"
+     },
+     "narracion_fin": {
+      "es": "Las bocas de los túneles están selladas y el barranco, en silencio. Pero Doc Ames no vuelve. Corrió hacia una voz que pedía ayuda en inglés, y no era un marine. Begay lo trae a hombros hasta el puesto de socorro, aunque ya no hace falta. Esa noche transmite el parte de bajas en su lengua, palabra por palabra, y al llegar a un nombre se detiene un momento antes de seguir. El veintiséis de marzo, la isla queda en silencio. Doc descansa en el cementerio de la división, al pie del Suribachi.",
+      "en": "The tunnel mouths are sealed and the ravine is silent. But Doc Ames doesn't come back. He ran towards a voice calling for help in English, and it wasn't a Marine. Begay carries him on his shoulders to the aid station, though there's no longer any need. That night he sends the casualty report in his own language, word by word, and when he reaches one name he pauses a moment before going on. On the twenty-sixth of March the island falls silent. Doc rests in the division cemetery at the foot of Suribachi."
+     },
+     "briefing": {
+      "es": "Marzo de 1945, norte de Iwo Jima. Los defensores japoneses combaten desde una red de túneles y cuevas y aparecen a la espalda de los marines. Encuentra las entradas de los túneles cerca de la punta Kitano, vuélalas con cargas explosivas y sal con vida. Escucha el aire que silba en las grietas y desconfía de las voces que piden ayuda.",
+      "en": "March 1945, northern Iwo Jima. The Japanese defenders fight from a network of tunnels and caves and pop up behind the Marines. Find the tunnel entrances near Kitano Point, blow them with demolition charges and get out alive. Listen for air whistling from the cracks, and don't trust voices calling for help."
+     }
+    },
+    {
+     "mapa": "h_okinawa",
+     "equipo": "A",
+     "plantilla": "rescate",
+     "dificultad": "dificil",
+     "semilla": 32009,
+     "bots": 21,
+     "hora": "dia",
+     "clima": "lluvia",
+     "nombre": {
+      "es": "Barro",
+      "en": "Mud"
+     },
+     "capitulo": {
+      "es": "Capítulo 9",
+      "en": "Chapter 9"
+     },
+     "narracion_inicio": {
+      "es": "Mediados de mayo de 1945, Okinawa. Lleva días lloviendo sin parar. El barro llega a las rodillas y se traga las botas, los tanques, todo. Por las laderas bajan arroyos de agua turbia. Por la noche, desde el mar, llega el estruendo de los antiaéreos de la flota: los kamikazes atacan casi a diario.\nLa 1.ª División de Marines se desangra frente a las colinas de Wana, a las puertas de Shuri. Un poco más al oeste, la 6.ª División lucha por una colina pequeña y pelada que llaman el Pan de Azúcar, que ha cambiado de manos tantas veces que nadie lleva la cuenta.\nEsta mañana, la escuadra de Leo Bianchi se adelantó demasiado por un barranco. Ha vuelto la mitad. Leo no. Un marine cubierto de barro jura que lo vio vivo, herido en una pierna, metido en una de esas tumbas familiares de piedra con forma de caparazón de tortuga, al otro lado del barranco, en terreno japonés.\nDanny ya está revisando su fusil. El teniente le dice que es una locura.\n«Sí, señor. Me llevo a tres voluntarios. Y la camilla.»",
+      "en": "Mid-May 1945, Okinawa. It has been raining for days without a break. The mud is knee-deep and swallows boots, tanks, everything. Streams of murky water pour down the slopes. At night, from the sea, comes the thunder of the fleet's anti-aircraft guns: the kamikazes attack almost every day.\nThe 1st Marine Division is bleeding in front of the Wana hills, at the gates of Shuri. A little further west, the 6th Division is fighting for a small bare hill they call Sugar Loaf, which has changed hands so many times nobody is counting anymore.\nThis morning Leo Bianchi's squad pushed too far up a ravine. Half of them came back. Leo didn't. A mud-caked Marine swears he saw him alive, wounded in the leg, crawling into one of those turtle-shell family tombs of stone, on the far side of the ravine, in Japanese territory.\nDanny is already checking his rifle. The lieutenant tells him it's madness.\n“Yes, sir. I'm taking three volunteers. And the stretcher.”"
+     },
+     "narracion_fin": {
+      "es": "Leo está pálido y helado, pero vivo, y sonríe al oír la voz de Danny en la entrada de la tumba. «Sabía que vendrías. Eres demasiado testarudo.» Lo bajan por el barranco en una camilla resbaladiza, bajo la lluvia, turnándose cada cien metros. En el puesto de socorro, un sanitario le dice a Danny que su amigo tardará meses en recuperarse, pero que no perderá la pierna. Leo le pone la armónica en la mano. «Guárdamela. Me la devuelves en casa.» Danny la guarda junto a la carta de Begay.",
+      "en": "Leo is pale and frozen, but alive, and he smiles when he hears Danny's voice at the mouth of the tomb. “Knew you'd come. You're too stubborn not to.” They carry him down the ravine on a slippery stretcher in the rain, swapping bearers every hundred yards. At the aid station a corpsman tells Danny his friend will need months to recover, but he won't lose the leg. Leo presses the harmonica into his hand. “Keep it for me. Give it back to me at home.” Danny puts it away next to Begay's letter."
+     },
+     "briefing": {
+      "es": "Mayo de 1945, frente a Shuri, Okinawa. Un marine herido ha quedado atrapado al otro lado de un barranco, escondido en una tumba de piedra en terreno japonés. Cruza las líneas enemigas bajo la lluvia, encuéntralo y tráelo de vuelta con vida. El barro frena cada paso y el ruido de la lluvia tapa los pasos del enemigo.",
+      "en": "May 1945, in front of Shuri, Okinawa. A wounded Marine is trapped on the far side of a ravine, hiding in a stone tomb in Japanese territory. Cross the enemy lines in the rain, find him and bring him back alive. The mud slows every step and the noise of the rain hides the enemy's footsteps."
+     }
+    },
+    {
+     "mapa": "h_okinawa",
+     "equipo": "A",
+     "plantilla": "asalto",
+     "dificultad": "dificil",
+     "semilla": 32010,
+     "bots": 22,
+     "hora": "dia",
+     "clima": "lluvia",
+     "nombre": {
+      "es": "El castillo de Shuri",
+      "en": "Shuri Castle"
+     },
+     "capitulo": {
+      "es": "Capítulo 10",
+      "en": "Chapter 10"
+     },
+     "narracion_inicio": {
+      "es": "Veintinueve de mayo de 1945. Llueve como si el cielo se hubiera roto. Desde el amanecer corre la noticia entre los pozos: los japoneses han empezado a retirarse de la línea de Shuri hacia el sur, aprovechando el temporal, y han dejado atrás una retaguardia para cubrir la marcha.\nEn lo alto de la colina está el castillo de Shuri, el antiguo palacio de los reyes de Okinawa y ahora puesto de mando del 32.º Ejército japonés. Los acorazados lo han bombardeado durante semanas. De sus murallas solo quedan bloques de piedra caliza y árboles partidos.\nA la compañía del 5.º de Marines de Danny le llega la orden: tomarlo. Hoy.\nDanny mira a sus hombres. Casi todos son reemplazos que no estuvieron en Peleliu. Uno le pregunta si es verdad que estuvo en Pearl Harbor. Danny asiente, y el chico se le queda mirando como si viera un fantasma.\nEn el bolsillo lleva la armónica de Leo, la carta de Begay y la postal que Gus Ortega le escribió en Tarawa, la que Begay le mandó después. Tres años y medio de guerra caben en un bolsillo.\n«Vamos», dice. Y suben por el barro hacia las murallas.",
+      "en": "The twenty-ninth of May, 1945. It's raining as if the sky has broken. Since dawn the news has been running from foxhole to foxhole: the Japanese have begun pulling back from the Shuri line to the south under cover of the storm, leaving a rearguard behind to cover the withdrawal.\nAt the top of the hill stands Shuri Castle, the ancient palace of the kings of Okinawa and now the headquarters of the Japanese 32nd Army. The battleships have shelled it for weeks. All that's left of its walls is blocks of limestone and shattered trees.\nDanny's company of the 5th Marines gets the order: take it. Today.\nDanny looks at his men. Nearly all of them are replacements who weren't on Peleliu. One asks if it's true he was at Pearl Harbor. Danny nods, and the kid stares at him as if he's seeing a ghost.\nIn his pocket are Leo's harmonica, Begay's letter and the postcard Gus Ortega wrote him on Tarawa, the one Begay sent on afterwards. Three and a half years of war fit in one pocket.\n“Let's go,” he says. And they climb through the mud towards the walls."
+     },
+     "narracion_fin": {
+      "es": "A media mañana, los marines están dentro de las murallas de Shuri. Al final no hay grandes combates: solo tiradores entre las piedras y silencio. El castillo de los reyes de Okinawa es un montón de escombros bajo la lluvia. Danny se sienta en un bloque de piedra tallado hace siglos y mira hacia el sur, donde el humo marca la retirada japonesa. La batalla durará todavía tres semanas, hasta el veintidós de junio, y costará la vida a decenas de miles de civiles. Danny saca la armónica de Leo. No sabe tocarla. La sostiene igual.",
+      "en": "By mid-morning the Marines are inside the walls of Shuri. In the end there is no great battle: only riflemen among the stones, and silence. The castle of the kings of Okinawa is a heap of rubble in the rain. Danny sits on a block of stone carved centuries ago and looks south, where smoke marks the Japanese retreat. The battle will go on for three more weeks, until the twenty-second of June, and will cost tens of thousands of civilian lives. Danny takes out Leo's harmonica. He doesn't know how to play it. He holds it anyway."
+     },
+     "briefing": {
+      "es": "29 de mayo de 1945, Okinawa. El 32.º Ejército japonés se retira de la línea de Shuri bajo el temporal y deja una retaguardia en las ruinas del castillo, su antiguo puesto de mando. Sube la colina desde el barro, toma las posiciones japonesas bandera a bandera hasta el castillo de Shuri y aguanta la última. La lluvia lo tapa todo: escucha antes de asomarte.",
+      "en": "29 May 1945, Okinawa. The Japanese 32nd Army is withdrawing from the Shuri line under cover of the storm, leaving a rearguard in the ruins of the castle, its former headquarters. Climb the hill out of the mud, take the Japanese positions flag by flag up to Shuri Castle and hold the last one. The rain covers everything: listen before you show yourself."
+     }
+    }
+   ]
+  }
+ ]
+}

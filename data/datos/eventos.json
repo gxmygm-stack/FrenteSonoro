@@ -1,0 +1,103 @@
+{
+ "formato": 1,
+ "_ayuda": "Eventos y metajuego. campeon (juego/simulacion/frente.py): racha de bajas para ser campeón, puntos por abatirle, cada cuántas bajas más se vuelve a anunciar y, en red, la experiencia extra por abatirle (recompensa_experiencia). secretos: radios y puntos de los secretos de los mapas. aniversarios: días de margen alrededor de la fecha de cada batalla histórica. eventos (juego/comunidad/progreso.py): eventos de la comunidad; dias_semana: 0 lunes ... 6 domingo; fecha: MM-DD; desde/hasta: AAAA-MM-DD (opcional); multiplicador: experiencia; mapa: batalla destacada.",
+ "campeon": {
+  "racha": 5,
+  "recompensa": 5,
+  "anunciar_cada": 3,
+  "recompensa_experiencia": 50
+ },
+ "secretos": {
+  "radio_documento": 3.0,
+  "radio_lugar": 10.0,
+  "puntos": 3
+ },
+ "aniversarios": {
+  "dias_antes": 0,
+  "dias_despues": 0
+ },
+ "eventos": [
+  {
+   "id": "fin_de_semana",
+   "nombre": {
+    "es": "Fin de semana de puntos dobles",
+    "en": "Double points weekend"
+   },
+   "dias_semana": [
+    5,
+    6
+   ],
+   "multiplicador": 2.0
+  },
+  {
+   "id": "dia_d",
+   "nombre": {
+    "es": "Aniversario del Día D: Omaha",
+    "en": "D-Day anniversary: Omaha"
+   },
+   "fecha": "06-06",
+   "mapa": "h_omaha",
+   "multiplicador": 1.5
+  },
+  {
+   "id": "stalingrado",
+   "nombre": {
+    "es": "Aniversario de Stalingrado",
+    "en": "Stalingrad anniversary"
+   },
+   "fecha": "02-02",
+   "mapa": "h_stalingrado",
+   "multiplicador": 1.5
+  },
+  {
+   "id": "iwo_jima",
+   "nombre": {
+    "es": "Aniversario de Iwo Jima",
+    "en": "Iwo Jima anniversary"
+   },
+   "fecha": "02-19",
+   "mapa": "h_iwo_jima",
+   "multiplicador": 1.5
+  },
+  {
+   "id": "tet",
+   "nombre": {
+    "es": "Aniversario de la ofensiva del Tet",
+    "en": "Tet Offensive anniversary"
+   },
+   "fecha": "01-30",
+   "mapa": "v_saigon_tet",
+   "multiplicador": 1.5
+  },
+  {
+   "id": "bastogne",
+   "nombre": {
+    "es": "Aniversario de Bastogne",
+    "en": "Bastogne anniversary"
+   },
+   "fecha": "12-16",
+   "mapa": "h_bastogne",
+   "multiplicador": 1.5
+  },
+  {
+   "id": "pearl_harbor",
+   "nombre": {
+    "es": "Aniversario de Pearl Harbor",
+    "en": "Pearl Harbor anniversary"
+   },
+   "fecha": "12-07",
+   "mapa": "h_pearl_harbor",
+   "multiplicador": 1.5
+  },
+  {
+   "id": "khe_sanh",
+   "nombre": {
+    "es": "Aniversario de Khe Sanh",
+    "en": "Khe Sanh anniversary"
+   },
+   "fecha": "01-21",
+   "mapa": "v_khe_sanh",
+   "multiplicador": 1.5
+  }
+ ]
+}

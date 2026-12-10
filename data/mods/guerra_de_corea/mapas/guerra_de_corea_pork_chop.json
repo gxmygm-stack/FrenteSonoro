@@ -1,0 +1,88 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "guerra_de_corea_pork_chop",
+ "orden": 305,
+ "nombre": "La colina Pork Chop",
+ "descripcion": "Abril y julio de 1953. Una colina pelada con forma de chuleta, trincheras, alambradas y bengalas: se luchaba por ella mientras en Panmunjom se negociaba la paz.",
+ "guerra": "corea",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "montana",
+ "tamano": 900,
+ "semilla": 1953,
+ "relieve": 0.7,
+ "num_banderas": 5,
+ "num_pueblos": 1,
+ "vegetacion": 0.1,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "La colina Hasakkol",
+  "El valle de Pokkae",
+  "La cima de Pork Chop",
+  "La colina Erie",
+  "La colina Arsenal"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Voluntarios del Pueblo Chino",
+   "nacion": "china_corea",
+   "tuneles": 2
+  },
+  "B": {
+   "nombre": "Estados Unidos y la ONU",
+   "nacion": "eeuu_corea"
+  }
+ },
+ "nombres_pueblos": [
+  "Chorwon"
+ ],
+ "aniversario": "1953-04-16",
+ "tipos_obra": [
+  "bunker_troncos_corea",
+  "sacos",
+  "alambrada",
+  "nido"
+ ],
+ "clima": {
+  "dinamico": true,
+  "estados": {
+   "despejado": 3,
+   "niebla": 2,
+   "lluvia": 2
+  }
+ },
+ "zonas": [
+  {
+   "nombre": "La cima de Pork Chop",
+   "descripcion": "Una colina pequeña de trincheras y búnkeres en tierra de nadie, defendida mientras en Panmunjom se negociaba el armisticio."
+  },
+  {
+   "nombre": "La colina Hasakkol",
+   "descripcion": "La colina china desde la que salían los asaltos de noche, tras un bombardeo de morteros."
+  },
+  {
+   "nombre": "El valle de Pokkae",
+   "descripcion": "El valle entre las dos líneas, sembrado de minas, alambradas y latas que suenan al tropezar."
+  },
+  {
+   "nombre": "La trinchera de comunicación",
+   "x": 320,
+   "y": 398,
+   "radio": 35,
+   "ambiente": "campo",
+   "descripcion": "La única trinchera que une Pork Chop con la retaguardia: por ella suben los relevos y bajan los heridos."
+  }
+ ],
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "La cima de Pork Chop",
+   "nombre": "El puesto de mando de la compañía",
+   "texto": "En julio de 1953, tras días de combate, el mando decidió abandonar la colina. Los últimos hombres salieron en blindados de transporte sin que el enemigo se diera cuenta."
+  }
+ ]
+}

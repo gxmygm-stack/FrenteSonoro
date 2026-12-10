@@ -1,0 +1,64 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_berlin",
+ "orden": 114,
+ "nombre": "Berlín",
+ "descripcion": "Abril y mayo de 1945. Las calles de la capital del Reich: el puente Moltke, el Ministerio del Interior y el Reichstag.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "ruinas",
+ "tamano": 1300,
+ "semilla": 5769,
+ "relieve": 0.2,
+ "num_banderas": 7,
+ "num_pueblos": 6,
+ "vegetacion": 0.2,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "La estación de Anhalter",
+  "El puente Moltke",
+  "La casa de Himmler",
+  "El Tiergarten",
+  "La Puerta de Brandeburgo",
+  "La Ópera Kroll",
+  "El Reichstag"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Unión Soviética",
+   "nacion": "urss",
+   "vehiculos": {
+    "tanque_pesado": "is2"
+   }
+  },
+  "B": {
+   "nombre": "Alemania",
+   "nacion": "alemania",
+   "vehiculos": {
+    "tanque_pesado": "king_tiger"
+   }
+  }
+ },
+ "nombres_pueblos": [
+  "Moabit",
+  "Tiergarten",
+  "Mitte",
+  "Kreuzberg",
+  "Schöneberg",
+  "Charlottenburg"
+ ],
+ "aniversario": "1945-04-20",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "El Reichstag",
+   "nombre": "Los muros del Reichstag",
+   "texto": "Los soldados soviéticos llenaron sus paredes de nombres y fechas al acabar la batalla."
+  }
+ ]
+}

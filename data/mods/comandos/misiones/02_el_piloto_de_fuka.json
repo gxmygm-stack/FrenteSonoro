@@ -1,0 +1,84 @@
+{
+ "formato": 1,
+ "id": "comandos_02_el_piloto_de_fuka",
+ "nombre": "El piloto de Fuka",
+ "plantilla": "rescate",
+ "mapa": "comandos_sidi_haneish",
+ "ficha_mapa": {
+  "formato": 1,
+  "generador": 1,
+  "id": "comandos_sidi_haneish",
+  "orden": 302,
+  "nombre": "Sidi Haneish",
+  "descripcion": "Julio de 1942. Luna llena sobre el desierto egipcio: dieciocho jeeps del SAS en formación de flecha contra un aeródromo de la Luftwaffe.",
+  "guerra": "segunda_guerra",
+  "historico": true,
+  "bioma": "desierto",
+  "paisaje": "",
+  "tamano": 1600,
+  "semilla": 194207,
+  "relieve": 0.3,
+  "num_banderas": 7,
+  "num_pueblos": 2,
+  "vegetacion": 0.05,
+  "aviacion": true,
+  "armada": false,
+  "blindados": true,
+  "nombres_banderas": [
+   "Bir el Quseir",
+   "La escarpa",
+   "El borde del aeródromo",
+   "La pista de Sidi Haneish",
+   "Los aparcamientos de aviones",
+   "Las tiendas de la guarnición",
+   "La carretera de la costa"
+  ],
+  "orden_banderas": true,
+  "equipos": {
+   "A": {
+    "nombre": "Special Air Service",
+    "nacion": "comandos_britanicos"
+   },
+   "B": {
+    "nombre": "Guarnición del aeródromo",
+    "nacion": "guarnicion_alemana"
+   }
+  },
+  "nombres_pueblos": [
+   "Sidi Haneish",
+   "Fuka"
+  ]
+ },
+ "equipo_jugador": "A",
+ "dificultad": "normal",
+ "bots": {
+  "A": 3,
+  "B": 9
+ },
+ "tickets": {
+  "A": 150,
+  "B": 150
+ },
+ "tiempo_limite": 0,
+ "objetivos": [
+  {
+   "tipo": "sigilo",
+   "bandera": 3,
+   "radio": 30
+  },
+  {
+   "tipo": "rescatar",
+   "bandera": 6,
+   "nombre_objetivo": "el piloto de la RAF",
+   "radio": 35
+  }
+ ],
+ "semilla": 5102,
+ "sigilo": true,
+ "guardias": true,
+ "alarma": "refuerzos",
+ "refuerzos": 4,
+ "hora": "noche",
+ "clase_recomendada": "comando",
+ "briefing": "Desierto occidental, julio de 1942. Un piloto de la RAF derribado sobre Fuka está retenido en las tiendas del aeródromo. Una patrulla del SAS entra a pie, de noche, para sacarlo. Llega sin ser descubierto, libéralo y tráelo de vuelta con vida."
+}

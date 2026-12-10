@@ -1,0 +1,28 @@
+# Por defecto, texto con fin de línea normalizado
+* text=auto
+
+# Los .bat necesitan CRLF para funcionar bien en cmd.exe
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Código y documentación
+*.py text eol=lf diff=python
+*.md text eol=lf
+*.html text eol=lf
+*.json text eol=lf
+*.txt text
+*.toml text eol=lf
+*.yml text eol=lf
+
+# Binarios: audio, bibliotecas y paquetes
+*.ogg binary
+*.wav binary
+*.flac binary
+*.mp3 binary
+*.dll binary
+*.exe binary
+*.zip binary
+*.png binary
+*.ico binary
+*.gguf binary
+*.safetensors binary

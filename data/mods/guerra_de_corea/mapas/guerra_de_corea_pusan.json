@@ -1,0 +1,88 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "guerra_de_corea_pusan",
+ "orden": 302,
+ "nombre": "El perímetro de Pusan",
+ "descripcion": "Agosto de 1950. Un rectángulo de 230 kilómetros en el sureste de Corea, con el río Naktong como foso: la última línea de la ONU y de Corea del Sur.",
+ "guerra": "corea",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "",
+ "tamano": 1500,
+ "semilla": 1950,
+ "relieve": 0.45,
+ "num_banderas": 6,
+ "num_pueblos": 3,
+ "vegetacion": 0.45,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Waegwan",
+  "El vado del Naktong",
+  "La colina Obong-ni",
+  "El «callejón de los bolos» de Tabu-dong",
+  "Taegu",
+  "Pusan"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Corea del Norte",
+   "nacion": "corea_norte"
+  },
+  "B": {
+   "nombre": "Estados Unidos y la ONU",
+   "nacion": "eeuu_corea"
+  }
+ },
+ "nombres_pueblos": [
+  "Taegu",
+  "Waegwan",
+  "Yongsan"
+ ],
+ "aniversario": "1950-08-05",
+ "clima": {
+  "dinamico": true,
+  "estados": {
+   "despejado": 3,
+   "lluvia": 2,
+   "tormenta": 1
+  }
+ },
+ "zonas": [
+  {
+   "nombre": "El vado del Naktong",
+   "descripcion": "El río ancho y poco profundo que es la última barrera natural. Los norcoreanos lo cruzan de noche con el agua al pecho."
+  },
+  {
+   "nombre": "La colina Obong-ni",
+   "descripcion": "Una loma de cimas peladas que los marines tomaron y perdieron en el saliente del Naktong."
+  },
+  {
+   "nombre": "El «callejón de los bolos» de Tabu-dong",
+   "descripcion": "Un valle recto donde los carros se disparaban de noche: los proyectiles rodaban por la carretera como bolas de bolera."
+  },
+  {
+   "nombre": "Taegu",
+   "descripcion": "La ciudad donde estaba el mando surcoreano. Si cae, el perímetro se rompe."
+  },
+  {
+   "nombre": "La orilla del Naktong",
+   "x": 415,
+   "y": 480,
+   "radio": 45,
+   "ambiente": "campo",
+   "descripcion": "Arena y juncos junto al río. Los pozos de tirador se llenan de agua en cuanto se cavan."
+  }
+ ],
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Waegwan",
+   "nombre": "La colina 303",
+   "texto": "En esta colina sobre Waegwan se encontró en agosto de 1950 a un grupo de prisioneros estadounidenses asesinados. Hoy hay un monumento en su memoria."
+  }
+ ]
+}

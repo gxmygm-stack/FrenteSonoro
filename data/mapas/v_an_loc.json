@@ -1,0 +1,54 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "v_an_loc",
+ "orden": 140,
+ "nombre": "An Loc",
+ "descripcion": "Abril de 1972, ofensiva de Pascua. Los survietnamitas resisten en una ciudad cercada por carros T-54.",
+ "guerra": "vietnam",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "ruinas",
+ "tamano": 1300,
+ "semilla": 5675,
+ "relieve": 0.2,
+ "num_banderas": 5,
+ "num_pueblos": 3,
+ "vegetacion": 0.5,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "La plantación de Quan Loi",
+  "La colina Windy",
+  "El mercado",
+  "El cuartel general",
+  "Las ruinas de An Loc"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Vietnam del Norte",
+   "nacion": "vietnam_norte"
+  },
+  "B": {
+   "nombre": "Vietnam del Sur",
+   "nacion": "vietnam_sur"
+  }
+ },
+ "nombres_pueblos": [
+  "An Loc",
+  "Quan Loi",
+  "Loc Ninh"
+ ],
+ "helicopteros": true,
+ "aniversario": "1972-04-13",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Las ruinas de An Loc",
+   "nombre": "El cuartel de la guarnición",
+   "texto": "La guarnición survietnamita resistió aquí un asedio de más de dos meses."
+  }
+ ]
+}

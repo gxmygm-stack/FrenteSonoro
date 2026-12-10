@@ -1,0 +1,8 @@
+# Lo que necesita el juego con Python 3.15 (versiones probadas). Desarrollo y compilación: requirements-dev.txt.
+pygame-ce==2.5.8
+numpy==2.5.4
+soundfile==0.14.0
+accessible-output2==0.17
+pywin32==312
+cryptography==51.0.1
+wxPython==4.3.2

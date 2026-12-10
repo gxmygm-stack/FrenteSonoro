@@ -1,0 +1,11 @@
+{
+ "id": "guerra_de_invierno",
+ "nombre": "Guerra de Invierno (Finlandia, 1939-1940)",
+ "autor": "Frente Sonoro (mod de ejemplo)",
+ "version": "1.1",
+ "descripcion": "La Guerra de Invierno entre Finlandia y la Unión Soviética: dos ejércitos, 5 mapas en la nieve, una campaña finlandesa de 7 misiones, 2 misiones sueltas, sonidos y música propios.",
+ "licencia": "CC BY 4.0. Sonidos y música generados con las herramientas del proyecto (Generador de Sonidos Extendidos y generar_musica.py), con la misma licencia.",
+ "activo_por_defecto": true,
+ "requiere_version": "1.4.0",
+ "musica": "sumar"
+}

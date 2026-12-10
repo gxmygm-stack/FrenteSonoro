@@ -1,0 +1,70 @@
+{
+ "_info": "Reto de oído del mod (1.4.0): se añade a los de serie (Aprender y ayuda, Campo de tiro y retos de oído). Es del tipo «arma»: suena una de las opciones y hay que elegir cuál es entre «por_ronda». Cada opción lleva su «sonido» (una clave del catálogo del mod) y su texto en cada idioma.",
+ "retos": [
+  {
+   "id": "se_oficina_transmisiones",
+   "tipo": "arma",
+   "rondas": 8,
+   "por_ronda": 4,
+   "distancia_m": 3,
+   "nombre": {
+    "es": "¿Qué suena en la oficina de transmisiones?",
+    "en": "What is that sound in the signals office?"
+   },
+   "descripcion": {
+    "es": "Suena un aparato de la radio, el telégrafo o la prensa de la época. Elige cuál es entre cuatro. Sirve para reconocer los sonidos de las misiones de este mod.",
+    "en": "A device from the radio, telegraph or press of the period makes a sound. Pick which one it is out of four. It helps you recognise the sounds in this mod's missions."
+   },
+   "opciones": [
+    {
+     "id": "teletipo",
+     "sonido": "se_teletipo",
+     "es": "un teletipo imprimiendo un parte",
+     "en": "a teleprinter printing a report"
+    },
+    {
+     "id": "maquina",
+     "sonido": "se_maquina_escribir",
+     "es": "una máquina de escribir",
+     "en": "a typewriter"
+    },
+    {
+     "id": "morse_cq",
+     "sonido": "se_morse_cq",
+     "es": "un telégrafo llamando a cualquier estación",
+     "en": "a telegraph calling any station"
+    },
+    {
+     "id": "morse_v",
+     "sonido": "se_morse_v",
+     "es": "la V de la victoria en Morse",
+     "en": "the V for victory in Morse"
+    },
+    {
+     "id": "sos",
+     "sonido": "se_sos_telegrafo",
+     "es": "un SOS en el telégrafo de un barco",
+     "en": "an SOS on a ship's telegraph"
+    },
+    {
+     "id": "dial",
+     "sonido": "se_sintonizar",
+     "es": "alguien buscando una emisora en el dial",
+     "en": "someone tuning the dial for a station"
+    },
+    {
+     "id": "cuerda",
+     "sonido": "se_gramofono_cuerda",
+     "es": "dar cuerda a un gramófono",
+     "en": "winding up a gramophone"
+    },
+    {
+     "id": "proyector",
+     "sonido": "se_proyector",
+     "es": "el proyector de un cine",
+     "en": "a cinema projector"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,488 @@
+{
+ "_info": "Frases habladas de Frente Sonoro y juegos de voces que las dicen. Cada clip está en data/voces/<idioma>/<voz>/<clave>.ogg. Se generan con herramientas/generar_voces.py (motor Phonon de Gradium, CC BY-NC 4.0, uso no comercial; o, si no se puede, voces SAPI de Windows). Grupos: radio (radio de equipo), orden (órdenes de escuadra), grito (gritos de combate, dichos con más energía), mando (narrador del cuartel general, sin efectos). Los archivos no llevan filtro de radio: lo pone el juego. Si falta un clip, el juego lo dice con el lector de pantalla.",
+ "voces": {
+  "aliado_1": {
+   "equipo": "aliados",
+   "genero": "h",
+   "descripcion": "Soldado aliado, voz masculina media.",
+   "phonon": {
+    "es": "prota_dani_h",
+    "en": "prota_sam_h"
+   }
+  },
+  "aliado_2": {
+   "equipo": "aliados",
+   "genero": "m",
+   "descripcion": "Soldada aliada, voz femenina.",
+   "phonon": {
+    "es": "prota_alex_m",
+    "en": "prota_alex_m"
+   }
+  },
+  "aliado_3": {
+   "equipo": "aliados",
+   "genero": "h",
+   "descripcion": "Soldado aliado, voz masculina más clara y joven.",
+   "phonon": {
+    "es": "voz_04",
+    "en": "voz_22"
+   }
+  },
+  "eje_1": {
+   "equipo": "eje",
+   "genero": "h",
+   "descripcion": "Soldado del Eje, voz masculina muy grave.",
+   "phonon": {
+    "es": "voz_02",
+    "en": "voz_07"
+   }
+  },
+  "eje_2": {
+   "equipo": "eje",
+   "genero": "h",
+   "descripcion": "Soldado del Eje, voz masculina grave y dura.",
+   "phonon": {
+    "es": "voz_18",
+    "en": "voz_09"
+   }
+  },
+  "eje_3": {
+   "equipo": "eje",
+   "genero": "m",
+   "descripcion": "Soldada del Eje, voz femenina grave.",
+   "phonon": {
+    "es": "voz_08",
+    "en": "voz_01"
+   }
+  },
+  "mando": {
+   "equipo": "ambos",
+   "genero": "h",
+   "descripcion": "Narrador del cuartel general, voz grave, tranquila y con autoridad.",
+   "phonon": {
+    "es": "voz_19",
+    "en": "voz_11"
+   }
+  }
+ },
+ "narrador": {
+  "descripcion": "Narrador de las campañas (prólogos, epílogos y narración de las misiones): voz masculina grave, pausada y cálida, de documental. Distinta de las de los soldados y del mando.",
+  "genero": "h",
+  "phonon": {
+   "es": "voz_13",
+   "en": "voz_17"
+  }
+ },
+ "frases": {
+  "recibido": {
+   "es": "Recibido.",
+   "en": "Roger that.",
+   "grupo": "radio"
+  },
+  "negativo": {
+   "es": "Negativo.",
+   "en": "Negative.",
+   "grupo": "radio"
+  },
+  "gracias": {
+   "es": "Gracias.",
+   "en": "Thanks.",
+   "grupo": "radio"
+  },
+  "medico": {
+   "es": "¡Necesito un médico!",
+   "en": "I need a medic!",
+   "grupo": "radio"
+  },
+  "municion": {
+   "es": "¡Necesito munición!",
+   "en": "I need ammo!",
+   "grupo": "radio"
+  },
+  "reparacion": {
+   "es": "¡Necesito reparación!",
+   "en": "I need repairs!",
+   "grupo": "radio"
+  },
+  "enemigo_localizado": {
+   "es": "¡Enemigo localizado!",
+   "en": "Enemy spotted!",
+   "grupo": "radio"
+  },
+  "cubridme": {
+   "es": "¡Cubridme!",
+   "en": "Cover me!",
+   "grupo": "radio"
+  },
+  "ataque": {
+   "es": "¡Al ataque!",
+   "en": "Attack!",
+   "grupo": "radio"
+  },
+  "defended": {
+   "es": "¡Defended la posición!",
+   "en": "Defend the position!",
+   "grupo": "radio"
+  },
+  "retirada": {
+   "es": "¡Retirada!",
+   "en": "Fall back!",
+   "grupo": "radio"
+  },
+  "transporte": {
+   "es": "¡Necesito transporte!",
+   "en": "I need a ride!",
+   "grupo": "radio"
+  },
+  "subid": {
+   "es": "¡Subid, nos vamos!",
+   "en": "Get in, we're moving out!",
+   "grupo": "radio"
+  },
+  "apoyo_aereo": {
+   "es": "¡Pedimos apoyo aéreo!",
+   "en": "Requesting air support!",
+   "grupo": "radio"
+  },
+  "artilleria": {
+   "es": "¡Pedimos fuego de artillería!",
+   "en": "Requesting artillery fire!",
+   "grupo": "radio"
+  },
+  "bandera_peligro": {
+   "es": "¡La bandera está en peligro!",
+   "en": "The flag is under threat!",
+   "grupo": "radio"
+  },
+  "orden_seguidme": {
+   "es": "¡Seguidme!",
+   "en": "Follow me!",
+   "grupo": "orden"
+  },
+  "orden_cubridme": {
+   "es": "¡Cubridme!",
+   "en": "Cover me!",
+   "grupo": "orden"
+  },
+  "orden_defender": {
+   "es": "¡Defended aquí!",
+   "en": "Hold this position!",
+   "grupo": "orden"
+  },
+  "orden_atacar": {
+   "es": "¡Atacad esa bandera!",
+   "en": "Attack that flag!",
+   "grupo": "orden"
+  },
+  "orden_subid": {
+   "es": "¡Subid a mi vehículo!",
+   "en": "Get in my vehicle!",
+   "grupo": "orden"
+  },
+  "orden_libre": {
+   "es": "¡Libres, actuad por vuestra cuenta!",
+   "en": "At ease, act on your own!",
+   "grupo": "orden"
+  },
+  "recibido_orden": {
+   "es": "¡Entendido!",
+   "en": "Understood!",
+   "grupo": "orden"
+  },
+  "grito_granada": {
+   "es": "¡Granada!",
+   "en": "Grenade!",
+   "grupo": "grito"
+  },
+  "grito_recargando": {
+   "es": "¡Recargando!",
+   "en": "Reloading!",
+   "grupo": "grito"
+  },
+  "grito_herido": {
+   "es": "¡Me han dado!",
+   "en": "I'm hit!",
+   "grupo": "grito"
+  },
+  "grito_hombre_caido": {
+   "es": "¡Hombre caído!",
+   "en": "Man down!",
+   "grupo": "grito"
+  },
+  "grito_cubrios": {
+   "es": "¡A cubierto!",
+   "en": "Take cover!",
+   "grupo": "grito"
+  },
+  "grito_tanque": {
+   "es": "¡Tanque enemigo!",
+   "en": "Enemy tank!",
+   "grupo": "grito"
+  },
+  "grito_avion": {
+   "es": "¡Avión enemigo!",
+   "en": "Enemy plane!",
+   "grupo": "grito"
+  },
+  "grito_fuego": {
+   "es": "¡Fuego!",
+   "en": "Fire!",
+   "grupo": "grito"
+  },
+  "grito_capturando": {
+   "es": "¡Tomando la bandera!",
+   "en": "Taking the flag!",
+   "grupo": "grito"
+  },
+  "grito_vamos": {
+   "es": "¡Vamos, vamos!",
+   "en": "Go, go, go!",
+   "grupo": "grito"
+  },
+  "grito_artilleria": {
+   "es": "¡Pido fuego de artillería!",
+   "en": "Requesting artillery!",
+   "grupo": "grito"
+  },
+  "grito_francotirador": {
+   "es": "¡Francotirador!",
+   "en": "Sniper!",
+   "grupo": "grito"
+  },
+  "grito_baja": {
+   "es": "¡Uno menos!",
+   "en": "Got one!",
+   "grupo": "grito"
+  },
+  "mando_inicio": {
+   "es": "Atención, soldados: comienza la batalla.",
+   "en": "Attention, soldiers: the battle has begun.",
+   "grupo": "mando"
+  },
+  "mando_bandera_capturada": {
+   "es": "Hemos capturado una bandera.",
+   "en": "We have captured a flag.",
+   "grupo": "mando"
+  },
+  "mando_bandera_perdida": {
+   "es": "Hemos perdido una bandera.",
+   "en": "We have lost a flag.",
+   "grupo": "mando"
+  },
+  "mando_bandera_disputa": {
+   "es": "El enemigo ataca una de nuestras banderas.",
+   "en": "The enemy is attacking one of our flags.",
+   "grupo": "mando"
+  },
+  "mando_tickets_bajos": {
+   "es": "Nos quedan pocos refuerzos.",
+   "en": "We are running low on reinforcements.",
+   "grupo": "mando"
+  },
+  "mando_victoria": {
+   "es": "Victoria. Buen trabajo, soldados.",
+   "en": "Victory. Good work, soldiers.",
+   "grupo": "mando"
+  },
+  "mando_derrota": {
+   "es": "Derrota. Nos retiramos.",
+   "en": "Defeat. We are withdrawing.",
+   "grupo": "mando"
+  },
+  "mando_objetivo_nuevo": {
+   "es": "Nuevo objetivo.",
+   "en": "New objective.",
+   "grupo": "mando"
+  },
+  "mando_objetivo_cumplido": {
+   "es": "Objetivo cumplido.",
+   "en": "Objective complete.",
+   "grupo": "mando"
+  },
+  "mando_mision_fallida": {
+   "es": "La misión ha fracasado.",
+   "en": "The mission has failed.",
+   "grupo": "mando"
+  },
+  "mando_alarma": {
+   "es": "Te han descubierto. Sal de ahí o prepárate para luchar.",
+   "en": "You've been spotted. Get out of there or get ready to fight.",
+   "grupo": "mando"
+  },
+  "mando_sigilo": {
+   "es": "Silencio absoluto. Que no te vean.",
+   "en": "Total silence. Don't let them see you.",
+   "grupo": "mando"
+  },
+  "prisionero_gracias": {
+   "es": "¡Gracias! Creía que no saldría de aquí. Te sigo.",
+   "en": "Thank you! I thought I'd never get out of here. I'm right behind you.",
+   "grupo": "grito"
+  },
+  "grito_alarma": {
+   "es": "¡Alarma! ¡Intrusos!",
+   "en": "Alarm! Intruders!",
+   "grupo": "grito"
+  },
+  "grito_quien_va": {
+   "es": "¿Quién anda ahí?",
+   "en": "Who goes there?",
+   "grupo": "grito"
+  },
+  "orden_flanquear": {
+   "es": "¡Flanquead por un costado!",
+   "en": "Flank them from the side!",
+   "grupo": "orden"
+  },
+  "orden_reagrupar": {
+   "es": "¡Reagrupaos conmigo!",
+   "en": "Regroup on me!",
+   "grupo": "orden"
+  },
+  "orden_alto_el_fuego": {
+   "es": "¡Alto el fuego! No disparéis si no os disparan.",
+   "en": "Hold your fire! Don't shoot unless fired upon.",
+   "grupo": "orden"
+  },
+  "grito_contacto": {
+   "es": "¡Contacto!",
+   "en": "Contact!",
+   "grupo": "grito"
+  },
+  "te_cubro": {
+   "es": "¡Te cubro desde aquí!",
+   "en": "I've got you covered from here!",
+   "grupo": "radio"
+  },
+  "grito_retirada": {
+   "es": "¡Atrás, atrás! ¡Replegaos!",
+   "en": "Fall back, fall back!",
+   "grupo": "grito"
+  },
+  "grito_carga": {
+   "es": "¡Adelante! ¡A por ellos!",
+   "en": "Forward! Go, go, go!",
+   "grupo": "grito"
+  },
+  "grito_mortero": {
+   "es": "¡Fuego de mortero!",
+   "en": "Incoming mortar!",
+   "grupo": "grito"
+  },
+  "grito_lanzallamas": {
+   "es": "¡Lanzallamas! ¡Fuera de ahí!",
+   "en": "Flamethrower! Get out of there!",
+   "grupo": "grito"
+  },
+  "grito_trampa": {
+   "es": "¡Cuidado, una trampa!",
+   "en": "Watch out, a booby trap!",
+   "grupo": "grito"
+  },
+  "grito_napalm": {
+   "es": "¡Napalm! ¡Corred!",
+   "en": "Napalm! Run!",
+   "grupo": "grito"
+  },
+  "radio_helicoptero": {
+   "es": "Helicóptero en camino a la zona de aterrizaje.",
+   "en": "Chopper inbound to the landing zone.",
+   "grupo": "radio"
+  },
+  "radio_tunel": {
+   "es": "¡Hemos encontrado un túnel!",
+   "en": "We found a tunnel!",
+   "grupo": "radio"
+  },
+  "radio_contacto_selva": {
+   "es": "Contacto en la línea de árboles.",
+   "en": "Contact in the tree line.",
+   "grupo": "radio"
+  },
+  "grito_sanitario": {
+   "es": "¡Sanitario! ¡Estoy herido!",
+   "en": "Medic! I'm hit!",
+   "grupo": "grito"
+  },
+  "grito_cuerpo_a_tierra": {
+   "es": "¡Cuerpo a tierra!",
+   "en": "Get down!",
+   "grupo": "grito"
+  },
+  "grito_te_tengo": {
+   "es": "¡Te tengo, aguanta!",
+   "en": "I've got you, hang on!",
+   "grupo": "grito"
+  },
+  "grito_vendando": {
+   "es": "¡Me estoy vendando!",
+   "en": "Patching up!",
+   "grupo": "grito"
+  },
+  "mando_repita": {
+   "es": "Repita, cambio.",
+   "en": "Say again, over.",
+   "grupo": "mando"
+  },
+  "mando_recibido": {
+   "es": "Recibido, cambio.",
+   "en": "Roger, over.",
+   "grupo": "mando"
+  },
+  "mando_artilleria_lista": {
+   "es": "Artillería lista para disparar.",
+   "en": "Artillery ready to fire.",
+   "grupo": "mando"
+  },
+  "mando_humo": {
+   "es": "Humo en camino.",
+   "en": "Smoke on the way.",
+   "grupo": "mando"
+  },
+  "mando_reconocimiento": {
+   "es": "Avión de reconocimiento en camino.",
+   "en": "Recon plane inbound.",
+   "grupo": "mando"
+  },
+  "mando_suministros": {
+   "es": "Suministros en camino.",
+   "en": "Supplies inbound.",
+   "grupo": "mando"
+  },
+  "mando_refuerzos": {
+   "es": "Llegan refuerzos.",
+   "en": "Reinforcements arriving.",
+   "grupo": "mando"
+  },
+  "mando_refuerzos_enemigo": {
+   "es": "El enemigo recibe refuerzos.",
+   "en": "Enemy reinforcements arriving.",
+   "grupo": "mando"
+  },
+  "mando_reunion_perdida": {
+   "es": "¡Punto de reunión perdido!",
+   "en": "Rally point lost!",
+   "grupo": "mando"
+  },
+  "mando_parte_meteo": {
+   "es": "Parte meteorológico.",
+   "en": "Weather report.",
+   "grupo": "mando"
+  },
+  "mando_campeon_enemigo": {
+   "es": "Atención: un enemigo no deja de abatir a los nuestros.",
+   "en": "Heads up: an enemy is racking up kills.",
+   "grupo": "mando"
+  },
+  "mando_campeon_abatido": {
+   "es": "El campeón enemigo ha caído.",
+   "en": "The enemy champion is down.",
+   "grupo": "mando"
+  },
+  "mando_secreto": {
+   "es": "Información de inteligencia recuperada.",
+   "en": "Intelligence recovered.",
+   "grupo": "mando"
+  }
+ }
+}

@@ -1,0 +1,138 @@
+{
+ "circunstancia": "combate_calma_primera_guerra",
+ "nombre": "combate_calma_primera_guerra_01",
+ "descripcion": "Calma en la tierra de nadie: un colchón grave en re frigio, un clarinete que apenas se atreve y un redoble muy lejano.",
+ "tempo": 54,
+ "tonica": 38,
+ "modo": "FRIGIO",
+ "compas": 4,
+ "pasos": [
+  [
+   "prog",
+   [
+    [
+     [
+      0,
+      "m"
+     ],
+     [
+      1,
+      "M"
+     ],
+     [
+      0,
+      "m"
+     ],
+     [
+      6,
+      "m"
+     ],
+     [
+      5,
+      "M"
+     ],
+     [
+      1,
+      "M"
+     ],
+     [
+      0,
+      "m"
+     ],
+     [
+      0,
+      "sus4"
+     ]
+    ]
+   ],
+   {
+    "compases_por": 2
+   }
+  ],
+  [
+   "capa_pad",
+   [
+    0,
+    16
+   ],
+   {
+    "lo": 43,
+    "hi": 58,
+    "n": 3,
+    "vel": 0.26,
+    "ataque": 2.5,
+    "rel": 2.5
+   }
+  ],
+  [
+   "capa_bajo",
+   [
+    0,
+    16
+   ],
+   {
+    "lo": 26,
+    "vel": 0.3,
+    "ataque": 2.0,
+    "rel": 2.0
+   }
+  ],
+  [
+   "capa_melodia",
+   [
+    4,
+    8,
+    "maderas",
+    55,
+    67
+   ],
+   {
+    "vel": 0.24,
+    "estilo": "lento",
+    "silencio": 0.4,
+    "ataque": 0.15
+   }
+  ],
+  [
+   "capa_melodia",
+   [
+    10,
+    14,
+    "trompa",
+    50,
+    62
+   ],
+   {
+    "vel": 0.22,
+    "estilo": "lento",
+    "silencio": 0.3
+   }
+  ],
+  [
+   "redoble_timbal",
+   [
+    24,
+    4,
+    0.05,
+    0.2
+   ]
+  ],
+  [
+   "redoble",
+   [
+    48,
+    3,
+    0.03,
+    0.15
+   ],
+   {
+    "inst": "caja_lejana"
+   }
+  ]
+ ],
+ "ajustes": {
+  "lp_max": 1600,
+  "sonoridad": -23,
+  "reverb": 0.45
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "formato": 1,
+ "id": "ac_regata_de_fuego",
+ "nombre": "La regata de fuego",
+ "plantilla": "asalto",
+ "mapa": "ac_arrecifes_de_sarga",
+ "ficha_mapa": {
+  "formato": 1,
+  "generador": 1,
+  "id": "ac_arrecifes_de_sarga",
+  "orden": 302,
+  "nombre": "Los Arrecifes de Sarga",
+  "descripcion": "Cayos de palmeras y lagunas verdes al sur del archipiélago, donde Korvan guarda el hidrógeno de sus dirigibles. Solo se llega en lancha o en hidroavión.",
+  "guerra": "ceniza",
+  "historico": false,
+  "bioma": "islas",
+  "paisaje": "tropical",
+  "tamano": 1300,
+  "semilla": 3103,
+  "relieve": 0.35,
+  "num_banderas": 5,
+  "num_pueblos": 1,
+  "vegetacion": 0.6,
+  "aviacion": true,
+  "armada": true,
+  "blindados": true,
+  "nombres_banderas": [
+   "Cayo Remolino",
+   "La Laguna de las Sargas",
+   "El Varadero",
+   "Isla Tortuga Negra",
+   "El Depósito de Hidrógeno"
+  ],
+  "orden_banderas": true,
+  "nombres_pueblos": [
+   "Sarga"
+  ],
+  "equipos": {
+   "A": {
+    "nombre": "Liga de las Islas Libres",
+    "nacion": "liga_islas"
+   },
+   "B": {
+    "nombre": "Protectorado de Korvan",
+    "nacion": "korvan"
+   }
+  }
+ },
+ "equipo_jugador": "A",
+ "dificultad": "normal",
+ "bots": {
+  "A": 10,
+  "B": 12
+ },
+ "tickets": {
+  "A": 150,
+  "B": 150
+ },
+ "tiempo_limite": 0,
+ "objetivos": [
+  {
+   "tipo": "capturar",
+   "bandera": 0
+  },
+  {
+   "tipo": "capturar",
+   "bandera": 1
+  },
+  {
+   "tipo": "capturar",
+   "bandera": 2
+  },
+  {
+   "tipo": "defender",
+   "bandera": 2,
+   "segundos": 90
+  }
+ ],
+ "semilla": 3401,
+ "briefing": "Cada verano, los pescadores de Sarga corrían una regata entre los cayos. Este año la corren con lanchas Espadarte y bajo el fuego de Korvan. Sal del portaaviones, toma una a una las banderas de Cayo Remolino, la Laguna de las Sargas y el Varadero, y aguanta en el Varadero noventa segundos. Dificultad normal.",
+ "hora": "atardecer",
+ "clima": "viento"
+}

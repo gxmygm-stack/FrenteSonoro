@@ -1,0 +1,96 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "ac_puerto_salmuera",
+ "orden": 300,
+ "nombre": "Puerto Salmuera",
+ "descripcion": "La capital de la Liga, medio en ruinas tras el bombardeo de los dirigibles: lonjas, secaderos de pescado y astilleros quemados. Se lucha calle por calle y muelle por muelle.",
+ "guerra": "ceniza",
+ "historico": false,
+ "bioma": "puerto",
+ "paisaje": "ruinas",
+ "tamano": 1000,
+ "semilla": 3101,
+ "relieve": 0.35,
+ "num_banderas": 6,
+ "num_pueblos": 3,
+ "vegetacion": 0.2,
+ "aviacion": true,
+ "armada": true,
+ "blindados": true,
+ "nombres_banderas": [
+  "La Lonja Vieja",
+  "El Muelle de las Redes",
+  "La Plaza de la Campana",
+  "Los Secaderos",
+  "El Astillero Quemado",
+  "La Torre del Faro"
+ ],
+ "orden_banderas": true,
+ "nombres_pueblos": [
+  "Salmuera Baja",
+  "El Barrio de los Toneleros",
+  "Salmuera Alta"
+ ],
+ "equipos": {
+  "A": {
+   "nombre": "Liga de las Islas Libres",
+   "nacion": "liga_islas"
+  },
+  "B": {
+   "nombre": "Protectorado de Korvan",
+   "nacion": "korvan"
+  }
+ },
+ "aniversario": "1947-04-02",
+ "tipos_obra": [
+  "sacos",
+  "ac_barricada_redes",
+  "alambrada",
+  "nido"
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "niebla",
+  "estados": {
+   "niebla": 3,
+   "lluvia": 2,
+   "lluvia_de_ceniza": 1,
+   "temporal": 1
+  }
+ },
+ "zonas": [
+  {
+   "nombre": "La Lonja Vieja",
+   "descripcion": "La lonja de pescado de la capital, con el tejado hundido. Sin hielo, huele a pescado podrido; bajo los mostradores se esconden los tiradores."
+  },
+  {
+   "nombre": "La Plaza de la Campana",
+   "descripcion": "Una plaza con eco, bajo la campana grande de la ciudad. Cualquier disparo rebota en las fachadas."
+  },
+  {
+   "nombre": "El Astillero Quemado",
+   "descripcion": "Las costillas de madera de un barco a medio hacer, quemadas la primera noche. El viento silba entre ellas."
+  },
+  {
+   "nombre": "La Torre del Faro",
+   "descripcion": "El faro de Tobías Quintal, con la campana de niebla. Desde arriba se domina el puerto entero."
+  },
+  {
+   "nombre": "El callejón de las cuerdas",
+   "x": 620,
+   "y": 505,
+   "radio": 35,
+   "ambiente": "puerto",
+   "descripcion": "Un callejón estrecho de cordelerías entre la plaza y los secaderos. Las cuerdas colgadas crujen con el viento y tapan los pasos."
+  }
+ ],
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "La Torre del Faro",
+   "nombre": "La campana de niebla",
+   "texto": "La noche del primer bombardeo, Tobías Quintal tocó esta campana tres golpes y silencio, una y otra vez, para llamar a las cofradías. Desde entonces es la señal de la Liga."
+  }
+ ]
+}

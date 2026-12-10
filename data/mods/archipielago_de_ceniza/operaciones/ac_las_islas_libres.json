@@ -1,0 +1,65 @@
+{
+ "id": "ac_las_islas_libres",
+ "orden": 350,
+ "nombre": "Las islas libres",
+ "guerra": "ceniza",
+ "descripcion": "Un mundo inventado. La Liga pasa al ataque: del puerto a los arrecifes, de los arrecifes al volcán y del volcán a la batería del Brasero. Cuatro días para echar a Korvan del archipiélago.",
+ "narracion": "Ha pasado el invierno. Las cofradías han reparado sus botes y el Cormorán ha vuelto a navegar. Esta noche la Liga deja de esconderse.",
+ "tickets": 150,
+ "batallones": 3,
+ "clima_dinamico": true,
+ "fases": [
+  {
+   "mapa": "ac_puerto_salmuera",
+   "nombre": "Recuperar Puerto Salmuera",
+   "narracion": "Medianoche. La niebla entra en las calles y la Liga desembarca en sus propios muelles. Korvan se ha atrincherado en la parte alta.",
+   "hora": "noche",
+   "clima": "niebla"
+  },
+  {
+   "mapa": "ac_arrecifes_de_sarga",
+   "nombre": "El hidrógeno de Sarga",
+   "narracion": "Sin hidrógeno no hay dirigibles. Las lanchas cruzan los cayos hacia el depósito antes de que amanezca.",
+   "hora": "atardecer",
+   "clima": "despejado"
+  },
+  {
+   "mapa": "ac_isla_tizon",
+   "nombre": "Bajo la Madre Ceniza",
+   "narracion": "El volcán echa ceniza otra vez. Entre los géiseres, la Liga busca el mástil de amarre de los dirigibles.",
+   "hora": "dia",
+   "clima": "lluvia_de_ceniza"
+  },
+  {
+   "mapa": "ac_caldera_de_brasa",
+   "nombre": "La batería del Brasero",
+   "narracion": "Último día. Mientras el obús Martillo siga disparando desde los acantilados, ningún barco de la Liga llegará a puerto.",
+   "hora": "dia",
+   "clima": "temporal"
+  }
+ ],
+ "refuerzos": {
+  "A": {
+   "tipo": "bombarderos",
+   "nombre": "Los hidroaviones Albatros en picado",
+   "sonido": "ac_silbato_albatros",
+   "alfombra": true,
+   "arma": "ac_granada_lata",
+   "impactos": 10
+  },
+  "B": {
+   "tipo": "bombarderos",
+   "nombre": "Un dirigible Leviatán con la bodega llena de bombas",
+   "sonido": "ac_motor_dirigible",
+   "alfombra": true,
+   "impactos": 14,
+   "llegada_s": 30
+  }
+ },
+ "final_A": "Los dirigibles se alejan hacia el norte. Las campanas de todas las islas suenan a la vez. Por ahora, el archipiélago es libre.",
+ "final_B": "El Protectorado aguanta en las islas. La Liga vuelve a esconderse en la niebla, a esperar otra ocasión.",
+ "bandos": {
+  "A": "Liga de las Islas Libres",
+  "B": "Protectorado de Korvan"
+ }
+}

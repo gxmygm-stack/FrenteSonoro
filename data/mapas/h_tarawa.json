@@ -1,0 +1,49 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_tarawa",
+ "orden": 123,
+ "nombre": "Tarawa",
+ "descripcion": "Noviembre de 1943. Betio, un atolón diminuto: la marea baja deja las lanchas encalladas en el arrecife.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "islas",
+ "paisaje": "tropical",
+ "tamano": 1100,
+ "semilla": 5735,
+ "relieve": 0.15,
+ "num_banderas": 6,
+ "num_pueblos": 0,
+ "vegetacion": 0.5,
+ "aviacion": true,
+ "armada": true,
+ "blindados": true,
+ "nombres_banderas": [
+  "Red Beach 1",
+  "Red Beach 2",
+  "El muelle largo",
+  "La pista de Betio",
+  "El búnker de mando",
+  "La punta de Takarongo"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Cuerpo de Marines",
+   "nacion": "usmc"
+  },
+  "B": {
+   "nombre": "Japón",
+   "nacion": "japon"
+  }
+ },
+ "aniversario": "1943-11-20",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "El muelle largo",
+   "nombre": "El muelle de Betio",
+   "texto": "Con la marea baja, muchas lanchas encallaron en el arrecife y los marines vadearon hasta aquí."
+  }
+ ]
+}

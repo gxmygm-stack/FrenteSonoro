@@ -1,0 +1,43 @@
+{
+ "id": "pacifico_1942",
+ "orden": 8,
+ "nombre": "Del ataque a la respuesta",
+ "guerra": "segunda_guerra",
+ "descripcion": "1941 y 1942: Pearl Harbor y Guadalcanal.",
+ "narracion": "7 de diciembre de 1941, una fecha que vivirá en la infamia. Ocho meses después, los marines desembarcan en Guadalcanal.",
+ "tickets": 150,
+ "batallones": 3,
+ "fases": [
+  {
+   "mapa": "h_pearl_harbor",
+   "nombre": "Pearl Harbor",
+   "narracion": "Domingo por la mañana. Los aviones atacan la flota anclada.",
+   "hora": "dia",
+   "clima": "despejado"
+  },
+  {
+   "mapa": "h_guadalcanal",
+   "nombre": "Guadalcanal",
+   "narracion": "Agosto de 1942. Los marines toman el aeródromo y tienen que defenderlo.",
+   "hora": "dia",
+   "clima": "lluvia",
+   "invertir": true
+  }
+ ],
+ "refuerzos": {
+  "A": {
+   "tipo": "bombarderos",
+   "nombre": "Una oleada de bombarderos"
+  },
+  "B": {
+   "tipo": "acorazado",
+   "nombre": "Un acorazado bombardea la costa"
+  }
+ },
+ "final_A": "El bando atacante se impone en el Pacífico.",
+ "final_B": "El defensor resiste en las islas.",
+ "bandos": {
+  "A": "Eje",
+  "B": "Aliados"
+ }
+}

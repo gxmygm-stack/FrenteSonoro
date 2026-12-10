@@ -1,0 +1,209 @@
+{
+ "_info": "Vehículos nuevos del mod Guerra de Corea: entradas completas copiadas de un vehículo de serie parecido y cambiadas. Los que ya existían (T-34/85, M26 Pershing, Yak-9, LVT, F4U Corsair...) se usan tal cual desde naciones.json.",
+ "m46_patton": {
+  "nombre": "M46 Patton",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 1150,
+  "blindaje": 2,
+  "velocidad_max": 13,
+  "marcha_atras": 5,
+  "aceleracion": 2.4,
+  "giro": 32,
+  "radio": 3.8,
+  "alto": 3.0,
+  "reaparicion": 90,
+  "motor": "motor_m46",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_90",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "El Pershing con motor nuevo de 810 caballos y transmisión automática: el mejor carro de la ONU en Corea, con cañón de 90 milímetros. Muchos llevaban una cabeza de tigre pintada en el frontal.",
+  "base": "tanque",
+  "modelo": "tanque",
+  "nacion": "eeuu_corea"
+ },
+ "f86_sabre": {
+  "nombre": "F-86 Sabre",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 290,
+  "blindaje": 0,
+  "velocidad_max": 200,
+  "velocidad_min": 60,
+  "despegue": 70,
+  "aceleracion": 22,
+  "giro": 52,
+  "radio": 5,
+  "alto": 3,
+  "reaparicion": 90,
+  "motor": "motor_f86",
+  "techo": 1500,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza",
+     "bomba_caza"
+    ],
+    "protegido": true
+   }
+  ],
+  "descripcion": "Caza a reacción de alas en flecha: el rival del MiG-15 en el «callejón de los MiG», junto al río Yalu. Seis ametralladoras del calibre 50.",
+  "base": "caza",
+  "modelo": "reactor",
+  "nacion": "eeuu_corea"
+ },
+ "f4u4_corsair": {
+  "nombre": "F4U-4 Corsair de apoyo cercano",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 320,
+  "blindaje": 0,
+  "velocidad_max": 130,
+  "velocidad_min": 38,
+  "despegue": 42,
+  "aceleracion": 14,
+  "giro": 60,
+  "radio": 5,
+  "alto": 3,
+  "reaparicion": 60,
+  "motor": "motor_caza_radial",
+  "techo": 900,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza",
+     "napalm"
+    ],
+    "protegido": true
+   }
+  ],
+  "descripcion": "El viejo Corsair de la Segunda Guerra Mundial, ahora con napalm: los marines lo llamaban a pocos metros de sus propias posiciones en el embalse de Chosin.",
+  "base": "caza",
+  "modelo": "caza",
+  "nacion": "eeuu_corea"
+ },
+ "h13_sioux": {
+  "nombre": "Helicóptero H-13 Sioux de evacuación",
+  "descripcion": "La burbuja de cristal con dos camillas por fuera, sobre los patines: llevaba a los heridos del frente a los hospitales MASH en minutos. Sin armas.",
+  "categoria": "aire",
+  "locomocion": "helicoptero",
+  "vida": 220,
+  "blindaje": 0,
+  "velocidad_max": 38,
+  "subida": 5,
+  "aceleracion": 5,
+  "giro": 70,
+  "radio": 4,
+  "alto": 3,
+  "reaparicion": 60,
+  "motor": "rotor_h13",
+  "techo": 350,
+  "punto_aparicion": false,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "herido en la camilla izquierda",
+    "armas": []
+   },
+   {
+    "nombre": "herido en la camilla derecha",
+    "armas": []
+   }
+  ],
+  "base": "helicoptero",
+  "modelo": "helicoptero",
+  "nacion": "eeuu_corea"
+ },
+ "mig15": {
+  "nombre": "MiG-15",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 300,
+  "blindaje": 0,
+  "velocidad_max": 195,
+  "velocidad_min": 60,
+  "despegue": 70,
+  "aceleracion": 22,
+  "giro": 50,
+  "radio": 5,
+  "alto": 3,
+  "reaparicion": 90,
+  "motor": "motor_mig15",
+  "techo": 1500,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canones_mig15"
+    ],
+    "protegido": true
+   }
+  ],
+  "descripcion": "Caza soviético a reacción de alas en flecha, que sorprendió a la ONU en noviembre de 1950. Lo pilotaban en secreto soviéticos, chinos y, más tarde, norcoreanos.",
+  "base": "caza",
+  "modelo": "reactor",
+  "nacion": "corea_norte"
+ },
+ "il10": {
+  "nombre": "Ilyushin Il-10",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 600,
+  "blindaje": 1,
+  "velocidad_max": 105,
+  "velocidad_min": 40,
+  "despegue": 46,
+  "aceleracion": 9,
+  "giro": 44,
+  "radio": 9,
+  "alto": 4,
+  "reaparicion": 90,
+  "motor": "motor_bombardero",
+  "techo": 900,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza",
+     "bombas"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "artillero de cola",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true,
+    "mira_atras": true
+   }
+  ],
+  "descripcion": "El sucesor del Il-2: avión de ataque blindado, con bombas, cañones y artillero de cola. Atacó Seúl y las columnas del sur en el verano de 1950.",
+  "base": "bombardero",
+  "modelo": "bombardero",
+  "nacion": "corea_norte"
+ }
+}

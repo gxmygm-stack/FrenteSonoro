@@ -1,0 +1,56 @@
+{
+ "id": "overlord",
+ "orden": 1,
+ "nombre": "Operación Overlord",
+ "guerra": "segunda_guerra",
+ "descripcion": "Junio y julio de 1944. Del asalto a los acantilados a la ciudad de Caen: cuatro días para abrir el frente de Normandía.",
+ "narracion": "Normandía, 6 de junio de 1944. La mayor fuerza de desembarco de la historia cruza el canal de la Mancha. Antes del amanecer, los rangers deben silenciar la batería de Pointe du Hoc.",
+ "tickets": 150,
+ "batallones": 3,
+ "fases": [
+  {
+   "mapa": "h_pointe_du_hoc",
+   "nombre": "Pointe du Hoc, al alba",
+   "narracion": "Los rangers trepan el acantilado bajo el fuego. Sin la batería, las playas estarán a salvo.",
+   "hora": "dia",
+   "clima": "viento"
+  },
+  {
+   "mapa": "h_omaha",
+   "nombre": "La playa de Omaha",
+   "narracion": "La marea sube y las primeras oleadas están clavadas en la arena. Hay que abrir las quebradas.",
+   "hora": "dia",
+   "clima": "despejado"
+  },
+  {
+   "mapa": "h_carentan",
+   "nombre": "Carentan",
+   "narracion": "Una semana después: hay que unir las cabezas de playa de Utah y Omaha por la calzada entre marismas.",
+   "hora": "dia",
+   "clima": "despejado"
+  },
+  {
+   "mapa": "h_caen",
+   "nombre": "Caen",
+   "narracion": "Julio. Los británicos y canadienses entran en una ciudad reducida a escombros.",
+   "hora": "dia",
+   "clima": "despejado"
+  }
+ ],
+ "refuerzos": {
+  "A": {
+   "tipo": "acorazado",
+   "nombre": "El acorazado Texas, desde la costa"
+  },
+  "B": {
+   "tipo": "tren_blindado",
+   "nombre": "Un tren blindado con artillería"
+  }
+ },
+ "final_A": "Normandía es aliada. El camino a París está abierto.",
+ "final_B": "El frente de Normandía se ha estancado. La invasión pende de un hilo.",
+ "bandos": {
+  "A": "Aliados",
+  "B": "Eje"
+ }
+}

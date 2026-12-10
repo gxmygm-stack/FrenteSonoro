@@ -1,0 +1,94 @@
+{
+ "formato": 1,
+ "id": "comandos_03_nieve_en_la_verja",
+ "nombre": "Nieve en la verja",
+ "plantilla": "sigilo",
+ "mapa": "comandos_vemork",
+ "ficha_mapa": {
+  "formato": 1,
+  "generador": 1,
+  "id": "comandos_vemork",
+  "orden": 300,
+  "nombre": "Vemork, Telemark",
+  "descripcion": "Febrero de 1943. Nieve helada, un barranco de cien metros y la fábrica de agua pesada colgada sobre el abismo: operación Gunnerside.",
+  "guerra": "segunda_guerra",
+  "historico": true,
+  "bioma": "campo",
+  "paisaje": "nieve",
+  "tamano": 1200,
+  "semilla": 194302,
+  "relieve": 0.95,
+  "num_banderas": 7,
+  "num_pueblos": 2,
+  "vegetacion": 0.55,
+  "aviacion": false,
+  "armada": false,
+  "blindados": true,
+  "nombres_banderas": [
+   "Fjøsbudalen",
+   "Vestfjorddalen",
+   "El barranco del Måna",
+   "La vía del ferrocarril",
+   "La verja de la fábrica",
+   "La central de Vemork",
+   "Las celdas de agua pesada"
+  ],
+  "orden_banderas": true,
+  "equipos": {
+   "A": {
+    "nombre": "Kompani Linge",
+    "nacion": "resistencia_noruega"
+   },
+   "B": {
+    "nombre": "Guarnición alemana",
+    "nacion": "guarnicion_alemana"
+   }
+  },
+  "nombres_pueblos": [
+   "Rjukan",
+   "Vemork"
+  ],
+  "nombre_volcan": "Gaustatoppen"
+ },
+ "equipo_jugador": "A",
+ "dificultad": "dificil",
+ "bots": {
+  "A": 3,
+  "B": 14
+ },
+ "tickets": {
+  "A": 112,
+  "B": 150
+ },
+ "tiempo_limite": 0,
+ "objetivos": [
+  {
+   "tipo": "sigilo",
+   "bandera": 4,
+   "radio": 30
+  },
+  {
+   "tipo": "eliminar_oficial",
+   "bandera": 6,
+   "nombre_objetivo": "el ingeniero de guardia"
+  },
+  {
+   "tipo": "recoger",
+   "bandera": 6,
+   "nombre_objetivo": "los planos del sótano"
+  },
+  {
+   "tipo": "llegar",
+   "zona": "Base de Kompani Linge",
+   "radio": 40
+  }
+ ],
+ "semilla": 5103,
+ "sigilo": true,
+ "guardias": true,
+ "alarma": "refuerzos",
+ "refuerzos": 6,
+ "hora": "noche",
+ "clase_recomendada": "comando",
+ "briefing": "Telemark, enero de 1943, semanas antes del gran sabotaje. La Kompani Linge necesita los planos del sótano de la fábrica de Vemork. Baja al barranco, cruza el río helado, sube sin que te oigan, elimina al ingeniero de guardia, llévate los planos y vuelve a la cabaña. La nieve helada cruje: muévete agachado."
+}

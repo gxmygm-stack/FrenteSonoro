@@ -1,0 +1,168 @@
+THE LAST TRENCH: WAVE SURVIVAL
+Example mod for Frente Sonoro. Version 1.1. Author: Frente Sonoro (example mod).
+Licence: CC BY 4.0 for the data, texts, sounds and music, all generated for this mod.
+Voices generated with the Phonon model will be CC BY-NC 4.0, which means non-commercial use only.
+Requires Frente Sonoro 1.4.0 or later.
+
+
+WHY IT COMES SWITCHED OFF
+
+This mod changes things that affect every match, not only its own:
+- it doubles the reserve ammunition of every army's small arms;
+- its combat music REPLACES the base music ("musica": "sustituir") in the combate_intenso and combate_tension circumstances;
+- its wave sounds replace the new objective, objective complete and low tickets cues in every mission.
+That is why it has "activo_por_defecto": false. Also, the game's tests require every enabled campaign to have at least seven missions, and «Five Nights» has five: with the mod enabled, that test would not pass.
+To play it, switch it on in the Mods menu and restart the game. To go back to the normal game, switch it off the same way.
+
+
+WHAT IT ADDS
+
+An arcade game mode made only with data, without touching the code: hold out against ever harder waves of enemies.
+
+- Four small, enclosed maps, 500 to 600 metres across, with three positions each:
+  The Hilltop Fort, The Silo Farm, The Crossroads Church (with its bell tower) and The Lighthouse Island.
+- Eight graded single missions (in Missions), from «First Watch» to «The Last Trench».
+  Each one has more seconds to hold, more enemies to bring down and more enemy soldiers.
+  The last two use the new «horde» intelligence.
+- A short campaign, «Five Nights», with light narration: a cut-off platoon holding out for five nights as it falls back to the sea.
+- A new intelligence level, «horda» (horde): fast reactions, little caution, high aggression and no retreat.
+- Balance changes: twice the reserve ammunition and more generous ammunition crates.
+- Four more rhythmic and energetic music pieces for combat.
+- Eight new sounds: the wave bell, the countdown, the end-of-wave siren, the parachute ammunition crate,
+  the enemy assault whistle, the flare, the tin cans on the wire and the sandbags.
+- Nine new voice lines and the English translation.
+
+
+HOW IT IS MADE, FILE BY FILE
+
+Everything is in data\mods\ultima_trinchera. Nothing from the base game has been touched:
+the game layers the mod on top of its own data at start-up. This was the order.
+
+1. The card: mod.json
+
+It has "activo_por_defecto": false (explained above) and "musica": "sustituir".
+With "sustituir", in the circumstances the mod brings tracks for (combate_intenso and combate_tension) only the mod's tracks play.
+In every other circumstance (menu, stealth, victory...) the base music still plays.
+
+2. Balance: datos\armas.json
+
+This file shows how to change a weapon that already exists: you write only its identifier and the field that changes.
+For example, "kar98k": {"reserva": 80} leaves everything else about the Kar98k as it was and only gives it 80 reserve rounds.
+The file was generated with a script that went through data\datos\armas.json:
+- small arms (rifle, carbine, submachine gun, machine gun, support machine gun, sniper rifle, pistol and shotgun),
+  generic or from any army, carry twice their base reserve;
+- mortars and anti-tank weapons carry half as much again;
+- "granada": {"reserva": 4};
+- "abastecimiento" (the medic's ammunition crate) has "potencia": 2 and sounds like the crate dropped by parachute:
+  "sonido": "caja_municion_paracaidas".
+
+3. Intelligence: datos\ia.json
+
+It adds the «horda» level to the «dificultad» table, with every number of a complete level, like the base ones:
+- reaccion_s 0.4: they react fast;
+- agresividad 1.0 and prudencia 0.05: they advance with hardly any cover;
+- moral_base 1.0 and umbral_retirada 0.0: they never retreat;
+- their aim (error_minimo_grados 1.1 and intervalo_impacto_s 1.0) is that of a regular soldier, to keep it fair;
+- proporcion_bots 1.3: a third more soldiers.
+It also adds "niveles_juego": {"horda": "horda"}.
+A mission uses the level by setting "dificultad": "horda". Note: both sides of that mission use it.
+Each army's doctrine is still added on top, just as with the base levels.
+
+4. Maps: mapas\*.json
+
+They are four cards of 500 to 600 metres, with "historico": false, «orden» from 310 to 313, three flags
+and "aviacion", "armada" and "blindados" set to false: no aircraft, no warships, no tanks.
+The new thing is the «vehiculos» list. If a card has "vehiculos" as a list, the generator places those vehicles and nothing else.
+Each map was generated once, the artillery and anti-aircraft guns at the bases were removed,
+and only the machine-gun nests at the flags and, on the island, the boats were kept.
+Each vehicle has its generic type, its side and its position.
+The Crossroads Church has a church with a bell tower: the hold-back missions use it as a sniper post.
+To make the island, the «puerto» biome is used: the sea is on one side and the map edges close off the rest.
+The «islas» biome would put side A's base on an aircraft carrier.
+
+5. Single missions: misiones\*.json
+
+A script called the game's mission generator for each one:
+    juego.simulacion.generador_misiones.generar(map_card, template, "A", difficulty, seed, bots, 150, name)
+It uses the supervivencia (survival), defensa (defence), francotirador (hold back from the bell tower) and evacuacion (evacuation) templates,
+with the facil, normal, dificil and horda difficulties.
+Then each mission was tuned by hand in its JSON:
+- more «segundos» in the survive, defend and hold-back objectives;
+- higher «cantidad» in the eliminate and hold-back objectives;
+- more enemy soldiers in «bots»: from 12 in the first to 32 in the last;
+- more «tickets» for the player in the early ones;
+- added objectives: mission 7 starts by climbing the bell tower and holding back fifteen attackers;
+  mission 8 starts by defending the lighthouse for five minutes;
+- "hora": "noche" and its own «briefing» in each one.
+A «contener» (hold back) objective has these fields: «cantidad» (kills you must make yourself), «oleada» (how many attackers come each time),
+«cada» (seconds between waves) and «segundos» (maximum time).
+
+6. The campaign: fuentes\campanas_ultima_trinchera.json and campanas\cinco_noches.json
+
+The bilingual script follows docs\guia_guion_campanas.md. The fifth night uses "dificultad": "horda".
+It is built with this command:
+    .venv\Scripts\python.exe herramientas\crear_campanas.py --mod data\mods\ultima_trinchera
+Note: the tool looks for maps among the enabled mods.
+Since this one comes switched off, you must switch it on before building (in the Mods menu, or by briefly setting
+"activo_por_defecto": true in mod.json) and put it back afterwards.
+
+7. Sounds: sonidos\catalogo.json and sonidos\*.ogg
+
+There are eight new keys, each with its Generador de Sonidos Extendidos recipe and its fallback:
+campana_oleada, cuenta_atras, sirena_fin_oleada, caja_municion_paracaidas, silbato_oleada, bengala_iluminacion, latas_alambre and sacos_terreros.
+They were generated with:
+    D:\Antigravity\GeneradorSonidosExtendidos\.venv\Scripts\python.exe herramientas\generar_sonidos.py --generador D:\Antigravity\GeneradorSonidosExtendidos --catalogo data\mods\ultima_trinchera\sonidos\catalogo.json --salida data\mods\ultima_trinchera\sonidos
+The mod also shows how to replace a base sound: just put a file with the same key in sonidos\.
+- mision_objetivo.ogg is a copy of campana_oleada.ogg: every new objective, which here is a new wave, rings the bell.
+- mision_hecho.ogg is a copy of sirena_fin_oleada.ogg: completing an objective sounds the siren.
+- tickets_bajos.ogg is a copy of cuenta_atras.ogg.
+Mod sounds take priority over base sounds, unless the player uses a pack that includes that key.
+
+8. Music: musica\partituras\*.json and musica\combate_intenso, musica\combate_tension
+
+There are four scores with the pieza_json steps (herramientas\generar_musica.py):
+- combate_intenso_trinchera_01: G minor, 150 beats per minute, bass drum on every beat and a gallop;
+- combate_intenso_trinchera_02: E Phrygian, 160 beats per minute, relentless sixteenth notes;
+- combate_tension_trinchera_01: D minor, 120 beats per minute, a «clock» of strings;
+- combate_tension_trinchera_02: C minor, 126 beats per minute.
+They are generated with:
+    .venv\Scripts\python.exe herramientas\generar_musica.py --mod data\mods\ultima_trinchera
+
+9. Voices: voces\frases.json
+
+There are nine new lines in Spanish and English: wave, ammunition, flank and flare calls.
+The recordings are not there yet: they will be generated with herramientas\generar_voces.py --mod data\mods\ultima_trinchera.
+They are lines for the mod's voice bank: the base game does not say them on its own yet.
+
+10. Translation: idiomas\en\textos.json
+
+It translates into English the names and descriptions of the maps and places, the missions, the sounds, the mod card
+and the word «horda» (horde).
+
+
+TIPS
+
+Pick a position with walls and listen: the bell warns of each wave and the siren tells you it is over.
+The medic hands out ammunition: his crate sounds like one dropped by parachute.
+In the church, climb the bell tower: from up there you hear the attackers coming along all four roads.
+
+
+WHAT IS NEW IN 1.4.0
+
+Version 1.1 of the mod uses some of the new systems of Frente Sonoro 1.4.0, all in JSON. Its armies are the standard ones, so the mod does not change anyone's commander or ranks: it only adds things to its own maps and to network play.
+
+What it adds:
+- Named zones with descriptions on all four maps (you hear them as you enter and with Shift+L): the silo, the barn and the farmhouse; the crossroads, the church and the graveyard; the fort gate, the parade ground and the keep; the landing stage, the keeper's house and the lighthouse. And a new place on each map: the almond grove, the roadside ditch, the north wall and the rocks of the point.
+- A secret place on each map: the marks on the silo, the bell rope, the tower inscription and the keeper's logbook. The places are invented, so the maps have no anniversary.
+- Changing weather on all four maps: fog at the farm, rain at the church, wind at the fort and on the lighthouse island.
+- A chained operation, «Towards the sea»: the retreat of the «Five Nights» platoon over four days, from the silo farm to the lighthouse island. The attacker (side A of the operation) is the enemy, which is the second team on all four maps, so each phase carries «invertir»: true. You can play either side. The enemy's reinforcement is its assault company's mortars, announced by the assault whistle; the platoon's is flares and fire from the lost battalion's mortars.
+- A rule set for servers, «The last trench»: infantry only, slow respawn and no visual map.
+- Four new terms in the military glossary: wave, watch, fallback position and tin-can wire.
+Since the mod comes switched off, all of this only appears once you switch it on in the Mods menu.
+
+How it is made:
+- mapas\*.json: «zonas» (a zone without «x» and «y» describes the flag with that name; with «x», «y», «radio» and «ambiente» it is a new place), «secretos» ([{"tipo": "lugar", "cerca": "El silo", "nombre": "...", "texto": "..."}]: the generator puts it near that flag) and «clima» ({"dinamico": true, "inicial": "niebla", "estados": {"niebla": 3, "lluvia": 2, "despejado": 1}}, the numbers are how likely each state is).
+- operaciones\ut_hacia_el_mar.json: «id», «orden», «nombre», «guerra», «descripcion», «narracion», «tickets», «batallones», «fases» (each with «mapa», «nombre», «narracion», «hora», «clima» and «invertir»), «refuerzos» for A and B (with «sonido»: silbato_oleada and bengala_iluminacion, keys from this mod; «alfombra»: false for impacts spread around the target; «impactos» and «duracion_s»), «final_A», «final_B» and «bandos». It is played from the Operations menu.
+- datos\reglas.json: «conjuntos», with a set ut_ultima_trinchera that has its name and description in both languages, «vehiculos»: "solo_infanteria", «reaparicion»: 25 and «ayudas»: {"mapa_visual": false}. Anything it does not write comes from the standard «estandar» set.
+- datos\glosario.json: «terminos», each with its «id» and its texts in Spanish («termino», «definicion», «ejemplo») and in English («term», «definition», «example»).
+The new Spanish texts for the zones, secrets and operation are translated in idiomas\en\textos.json. There are no new sounds or voice lines.

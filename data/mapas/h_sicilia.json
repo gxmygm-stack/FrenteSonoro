@@ -1,0 +1,54 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_sicilia",
+ "orden": 118,
+ "nombre": "Sicilia",
+ "descripcion": "Julio de 1943. Desembarco en Gela, olivares, muros de piedra y pueblos en lo alto.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "costa",
+ "paisaje": "montana",
+ "tamano": 1400,
+ "semilla": 6597,
+ "relieve": 0.6,
+ "num_banderas": 6,
+ "num_pueblos": 3,
+ "vegetacion": 0.4,
+ "aviacion": true,
+ "armada": true,
+ "blindados": true,
+ "nombres_banderas": [
+  "La playa de Gela",
+  "Piano Lupo",
+  "Niscemi",
+  "Biazzo Ridge",
+  "Ponte Olivo",
+  "Troina"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Estados Unidos",
+   "nacion": "eeuu"
+  },
+  "B": {
+   "nombre": "Italia",
+   "nacion": "italia"
+  }
+ },
+ "nombres_pueblos": [
+  "Gela",
+  "Niscemi",
+  "Troina"
+ ],
+ "aniversario": "1943-07-10",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Biazzo Ridge",
+   "nombre": "La cresta de Biazzo",
+   "texto": "Paracaidistas dispersos frenaron aquí a los blindados alemanes que bajaban hacia la playa."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "_info": "Traducción al inglés de los textos del mod que no son bilingües. Clave: el texto en español; valor: la traducción.",
+ "textos": {
+  "Sonido de época": "Period Sound",
+  "Un mod de audio: el pack «Grabaciones de archivo» con todo el sonido real filtrado como un noticiario de los años cuarenta, cinco piezas de música nueva, frases de parte de guerra y de radio de época, once sonidos de radio, teletipo y gramófono y dos misiones de ejemplo.": "An audio mod: the “Archive recordings” pack, with all the real recordings filtered like a 1940s newsreel, five new pieces of music, period war bulletin and radio operator lines, eleven radio, teleprinter and gramophone sounds, and two example missions.",
+  "Noticiario: la cabeza de playa": "Newsreel: The Beachhead",
+  "Un corresponsal con su cámara de noticiario desembarca con la primera oleada en Cabo Tormenta, entre la niebla. Llega a la playa, captura el Muelle, destruye la batería costera y captura las Dunas. Juega con el pack «Grabaciones de archivo» para oírlo como en el cine de la época. Dificultad normal.": "A correspondent with his newsreel camera comes ashore with the first wave at Cape Storm, in the fog. Reach the beach, capture the Pier, destroy the coastal battery and capture the Dunes. Play with the “Archive recordings” pack to hear it as in the cinemas of the time. Normal difficulty.",
+  "Cabo Tormenta": "Cape Storm",
+  "La batería costera": "The Coastal Battery",
+  "El parte de las dieciocho horas": "The Eighteen Hundred Hours Bulletin",
+  "Puerto Esperanza, al atardecer y bajo la lluvia. La emisora de campaña británica está en la Aduana y debe transmitir el parte de las dieciocho horas pase lo que pase. Defiende la Aduana ciento veinte segundos, protege el depósito de munición ciento cincuenta y abatid a doce enemigos. Escucha la radio: el parte suena como en 1940. Dificultad normal.": "Port Hope, at dusk and in the rain. The British field radio station is in the Customs House and must send the eighteen hundred hours bulletin whatever happens. Defend the Customs House for a hundred and twenty seconds, protect the ammunition depot for a hundred and fifty, and bring down twelve enemies. Listen to the radio: the bulletin sounds just as it did in 1940. Normal difficulty.",
+  "Puerto Esperanza": "Port Hope",
+  "Nuestro depósito de munición": "Our Ammo Depot",
+  "Estática de una radio de válvulas: un soplo cálido con chasquidos, como el de un receptor que se calienta.": "Static from a valve radio: a warm hiss with crackles, like a receiver warming up.",
+  "Radio y archivo": "Radio and archive",
+  "La onda corta de noche: silbidos que suben y bajan, estática y una emisora lejana.": "Shortwave at night: whistles rising and falling, static and a distant station.",
+  "Girar el dial de una radio de válvulas buscando la emisora.": "Turning the dial of a valve radio in search of a station.",
+  "Un teletipo que imprime un parte: golpes rápidos y regulares, la campanilla y el retorno del carro.": "A teleprinter printing a bulletin: quick, regular strikes, the bell and the carriage return.",
+  "La máquina de escribir de la oficina de prensa del frente.": "The typewriter in the front-line press office.",
+  "Dar cuerda a un gramófono: la manivela que trinquetea.": "Winding a gramophone: the ratcheting crank.",
+  "Un disco de pizarra que gira en el gramófono: siseo y crujidos.": "A shellac record turning on the gramophone: hiss and crackle.",
+  "Un telégrafo que llama «CQ», a cualquier estación que escuche.": "A telegraph calling “CQ”, to any station listening.",
+  "La letra V en Morse, tres veces: punto, punto, punto, raya.": "The letter V in Morse, three times: dot, dot, dot, dash.",
+  "SOS en el resonador de un telégrafo de barco.": "SOS on the sounder of a ship's telegraph.",
+  "El proyector de la sala de cine: el traqueteo de la película en la cruz de Malta.": "The cinema projector: the clatter of the film through the Maltese cross.",
+  "Grabaciones de archivo": "Archive recordings",
+  "Las grabaciones reales del juego como si salieran de un noticiario de los años cuarenta: banda estrecha, un poco de saturación de válvula y el siseo y el crujido de la película. Lo que falta suena con los sonidos de serie.": "The game's real recordings as if they came out of a 1940s newsreel: narrow bandwidth, a touch of valve saturation and the hiss and crackle of film. Anything missing plays with the standard sounds."
+ }
+}

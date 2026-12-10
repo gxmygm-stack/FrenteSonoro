@@ -1,0 +1,112 @@
+{
+ "formato": 1,
+ "id": "ultima_trinchera_02_el_granero",
+ "nombre": "El granero",
+ "plantilla": "defensa",
+ "mapa": "ultima_trinchera_granja",
+ "ficha_mapa": {
+  "formato": 1,
+  "generador": 1,
+  "id": "ultima_trinchera_granja",
+  "orden": 311,
+  "nombre": "La granja del silo",
+  "descripcion": "Una granja aislada entre setos, con un silo de grano, un granero y la casa. Muros finos y mucho campo abierto alrededor.",
+  "guerra": "segunda_guerra",
+  "historico": false,
+  "bioma": "campo",
+  "paisaje": "bocage",
+  "tamano": 550,
+  "semilla": 3102,
+  "relieve": 0.35,
+  "num_banderas": 3,
+  "num_pueblos": 1,
+  "vegetacion": 0.45,
+  "aviacion": false,
+  "armada": false,
+  "blindados": false,
+  "nombres_banderas": [
+   "El silo",
+   "El granero",
+   "La casa de labor"
+  ],
+  "orden_banderas": true,
+  "equipos": {
+   "A": {
+    "nombre": "Reino Unido",
+    "nacion": "reino_unido"
+   },
+   "B": {
+    "nombre": "Alemania",
+    "nacion": "alemania"
+   }
+  },
+  "nombres_pueblos": [
+   "La granja de los Almendros"
+  ],
+  "vehiculos": [
+   {
+    "tipo": "ametralladora_fija",
+    "equipo": "bandera",
+    "pos": [
+     349.9,
+     182.5,
+     9.0
+    ],
+    "rumbo": 0.0
+   },
+   {
+    "tipo": "ametralladora_fija",
+    "equipo": "bandera",
+    "pos": [
+     142.7,
+     271.5,
+     4.9
+    ],
+    "rumbo": 0.0
+   },
+   {
+    "tipo": "ametralladora_fija",
+    "equipo": "bandera",
+    "pos": [
+     289.0,
+     368.8,
+     6.0
+    ],
+    "rumbo": 0.0
+   }
+  ]
+ },
+ "equipo_jugador": "A",
+ "dificultad": "facil",
+ "bots": {
+  "A": 8,
+  "B": 16
+ },
+ "tickets": {
+  "A": 200,
+  "B": 150
+ },
+ "tiempo_limite": 0,
+ "objetivos": [
+  {
+   "tipo": "defender",
+   "bandera": 0,
+   "segundos": 120
+  },
+  {
+   "tipo": "proteger",
+   "bandera": 0,
+   "segundos": 150,
+   "vida": 900,
+   "clase_objetivo": "deposito",
+   "nombre_objetivo": "Nuestro depósito de munición"
+  },
+  {
+   "tipo": "eliminar",
+   "cantidad": 15
+  }
+ ],
+ "semilla": 7102,
+ "briefing": "Oleada dos. Defiende el silo de la granja, protege el depósito de munición y abate a quince enemigos.",
+ "hora": "noche"
+}

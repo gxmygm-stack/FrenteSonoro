@@ -1,0 +1,48 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_peleliu",
+ "orden": 125,
+ "nombre": "Peleliu",
+ "descripcion": "Septiembre de 1944. Coral, calor de cuarenta grados y la cresta de Umurbrogol llena de cuevas.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "islas",
+ "paisaje": "montana",
+ "tamano": 1200,
+ "semilla": 6773,
+ "relieve": 0.7,
+ "num_banderas": 5,
+ "num_pueblos": 0,
+ "vegetacion": 0.3,
+ "aviacion": true,
+ "armada": true,
+ "blindados": true,
+ "nombres_banderas": [
+  "Orange Beach",
+  "El aeródromo",
+  "La Punta",
+  "La cresta de Umurbrogol",
+  "La Bolsa de la China"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Cuerpo de Marines",
+   "nacion": "usmc"
+  },
+  "B": {
+   "nombre": "Japón",
+   "nacion": "japon"
+  }
+ },
+ "aniversario": "1944-09-15",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "La cresta de Umurbrogol",
+   "nombre": "Las cuevas de la cresta",
+   "texto": "Una red de cuevas fortificadas que costó semanas de combate."
+  }
+ ]
+}

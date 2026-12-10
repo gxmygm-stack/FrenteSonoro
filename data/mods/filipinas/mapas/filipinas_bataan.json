@@ -1,0 +1,102 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "filipinas_bataan",
+ "orden": 310,
+ "nombre": "Bataán: la línea Abucay",
+ "descripcion": "Enero de 1942. La línea de Abucay va desde la bahía de Manila hasta las laderas del monte Natib. Los Scouts filipinos del 57.º de Infantería la sostienen entre arrozales, cañaverales y selva.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "selva",
+ "tamano": 1400,
+ "semilla": 19420,
+ "relieve": 0.6,
+ "num_banderas": 7,
+ "num_pueblos": 3,
+ "vegetacion": 0.9,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Hermosa",
+  "Mabatang",
+  "Río Balantay",
+  "Hacienda de Abucay",
+  "Abucay",
+  "Río Calaguiman",
+  "Balanga"
+ ],
+ "orden_banderas": true,
+ "nombre_volcan": "Monte Natib",
+ "equipos": {
+  "A": {
+   "nombre": "Japón",
+   "nacion": "japon",
+   "vehiculos": {
+    "tanque": "type95_hago",
+    "tanque_pesado": "type97_chiha"
+   }
+  },
+  "B": {
+   "nombre": "USAFFE y Scouts filipinos",
+   "nacion": "usaffe"
+  }
+ },
+ "nombres_pueblos": [
+  "Abucay",
+  "Balanga",
+  "Samal"
+ ],
+ "aniversario": "1942-01-09",
+ "tipos_obra": [
+  "fil_pozo_tirador",
+  "alambrada",
+  "fil_empalizada_bambu",
+  "nido",
+  "sacos"
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "despejado",
+  "estados": {
+   "despejado": 4,
+   "niebla": 1,
+   "viento": 1
+  }
+ },
+ "zonas": [
+  {
+   "nombre": "Mabatang",
+   "descripcion": "Un barrio entre cañaverales en el extremo de la línea, junto a la bahía de Manila. Aquí cargaron los japoneses contra el 57.º de Scouts."
+  },
+  {
+   "nombre": "Río Balantay",
+   "descripcion": "Un río de orillas cubiertas de selva que marcaba el frente de la línea de Abucay."
+  },
+  {
+   "nombre": "Hacienda de Abucay",
+   "descripcion": "Una hacienda en las laderas del monte Natib, donde la línea se perdía en la selva y los japoneses se infiltraban."
+  },
+  {
+   "nombre": "Balanga",
+   "descripcion": "La capital de la provincia de Bataán, en la retaguardia de la USAFFE, llena de heridos y de refugiados."
+  },
+  {
+   "nombre": "Los cañaverales de Mabatang",
+   "x": 626,
+   "y": 559,
+   "radio": 45,
+   "ambiente": "selva",
+   "descripcion": "Caña de azúcar más alta que un hombre delante de la línea. El enemigo se acerca entre la caña hasta pocos metros de las trincheras: escucha el roce de las hojas."
+  }
+ ],
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Abucay",
+   "nombre": "La iglesia de Abucay",
+   "texto": "En el convento de esta iglesia funcionó una de las primeras imprentas de Filipinas, a principios del siglo XVII, con el impresor filipino Tomás Pinpin."
+  }
+ ]
+}

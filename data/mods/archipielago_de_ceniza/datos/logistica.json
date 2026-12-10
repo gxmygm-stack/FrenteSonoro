@@ -1,0 +1,15 @@
+{
+ "_info": "Obra nueva del mod (1.4.0): se suma a las de serie. Los mapas del mod la piden en «tipos_obra».",
+ "obras": {
+  "tipos": {
+   "ac_barricada_redes": {
+    "nombre": "Barricada de redes y toneles",
+    "coste": 45,
+    "segundos": 6,
+    "radio": 1.5,
+    "alto": 1.2,
+    "sonido": "martillo_estacas"
+   }
+  }
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "_info": "Comandante por radio y puntos de reunión (Frente Sonoro 1.4.0). Lo lee juego/simulacion/comandante.py y logistica.py. Tiempos en segundos, distancias en metros. Inspirado en Hell Let Loose (habilidades con coste y recarga, avión de reconocimiento que no se actualiza), Insurgency: Sandstorm (la petición se corta si te hieren o te suprimen), Enlisted (artillería de unos 30 s con recarga larga) y Squad (puntos de reunión).",
+ "recurso": {
+  "nombre": "puntos de mando",
+  "inicial": 80,
+  "por_segundo": 0.5,
+  "por_bandera": 0.12,
+  "maximo": 300
+ },
+ "locucion_s": 3.0,
+ "corte_supresion": 0.6,
+ "habilidades": {
+  "artilleria": {
+   "nombre": "Artillería",
+   "descripcion": "Una batería dispara sobre el punto elegido: unos 10 proyectiles en 14 segundos, con un silbido antes de cada impacto.",
+   "coste": 120,
+   "recarga": 180,
+   "retraso": 9,
+   "duracion": 14,
+   "proyectiles": 10,
+   "dispersion": 28,
+   "radio": 9,
+   "daño": 150,
+   "daño_vehiculo": 170,
+   "arma": "explosion_artilleria",
+   "objetivo": true
+  },
+  "humo": {
+   "nombre": "Cortina de humo",
+   "descripcion": "Botes de humo sobre el punto: tapan la vista de los dos bandos durante 45 segundos. No tapan el sonido.",
+   "coste": 40,
+   "recarga": 60,
+   "retraso": 6,
+   "duracion": 45,
+   "radio": 22,
+   "objetivo": true
+  },
+  "reconocimiento": {
+   "nombre": "Avión de reconocimiento",
+   "descripcion": "Un avión fotografía la zona: deja una foto de los enemigos que hay en ese momento, que envejece. Los marca unos segundos para todo tu equipo.",
+   "coste": 60,
+   "recarga": 120,
+   "retraso": 10,
+   "radio": 160,
+   "marcar_s": 8,
+   "objetivo": true
+  },
+  "suministros": {
+   "nombre": "Lanzamiento de suministros",
+   "descripcion": "Cae una caja con paracaídas: repone munición a quien esté cerca durante 90 segundos y suma suministro al puesto avanzado más cercano.",
+   "coste": 50,
+   "recarga": 90,
+   "retraso": 10,
+   "duracion": 90,
+   "radio": 12,
+   "suministro": 300,
+   "objetivo": true
+  },
+  "refuerzos": {
+   "nombre": "Refuerzos",
+   "descripcion": "Llegan camiones con tropas de reserva: tu bando gana tickets (hasta 20, la décima parte de los tickets de la partida).",
+   "coste": 150,
+   "recarga": 240,
+   "tickets": 20,
+   "objetivo": false,
+   "tickets_fraccion": 0.1
+  }
+ },
+ "bots": {
+  "intervalo_s": 15,
+  "minimo_contactos_artilleria": 3,
+  "radio_grupo": 30,
+  "reserva_refuerzos": 0.7
+ },
+ "reunion": {
+  "distancia_enemigo_colocar": 50,
+  "distancia_destruir": 30,
+  "oleada_s": 20,
+  "enfriamiento_s": 60,
+  "usos": 12
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "paracaidistas_varsity",
+ "orden": 304,
+ "nombre": "Operación Varsity: el Rin",
+ "descripcion": "24 de marzo de 1945. El mayor salto de un solo día: dos divisiones aerotransportadas caen al otro lado del Rin, junto a Wesel, entre baterías antiaéreas y el bosque de Diersfordt.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "",
+ "tamano": 1400,
+ "semilla": 24345,
+ "relieve": 0.25,
+ "num_banderas": 7,
+ "num_pueblos": 3,
+ "vegetacion": 0.5,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Orilla del Rin",
+  "Bosque de Diersfordt",
+  "Schnappenberg",
+  "Zona de aterrizaje P",
+  "Hamminkeln",
+  "Estación de Hamminkeln",
+  "Puentes del Issel"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Paracaidistas británicos",
+   "nacion": "paracaidistas_britanicos",
+   "vehiculos": {
+    "tanque": "m22_locust"
+   }
+  },
+  "B": {
+   "nombre": "Alemania",
+   "nacion": "alemania",
+   "vehiculos": {
+    "antiaereo": "flak_88"
+   }
+  }
+ },
+ "nombres_pueblos": [
+  "Hamminkeln",
+  "Wesel",
+  "Ringenberg"
+ ],
+ "aniversario": "1945-03-24",
+ "clima": {
+  "dinamico": true,
+  "inicial": "calima_de_humo",
+  "estados": {
+   "calima_de_humo": 3,
+   "despejado": 2,
+   "viento": 1
+  }
+ },
+ "zonas": [
+  {
+   "nombre": "Bosque de Diersfordt",
+   "descripcion": "Un bosque lleno de artillería y antiaéreos alemanes, justo debajo de las zonas de salto."
+  },
+  {
+   "nombre": "Zona de aterrizaje P",
+   "descripcion": "Campos abiertos donde aterrizaron los planeadores entre el fuego antiaéreo y el humo."
+  },
+  {
+   "nombre": "Hamminkeln",
+   "descripcion": "El pueblo que tomaron los paracaidistas y la infantería de planeador en las primeras horas."
+  },
+  {
+   "nombre": "Puentes del Issel",
+   "descripcion": "Los puentes sobre el río Issel, que había que tomar y aguantar contra los contraataques con carros."
+  },
+  {
+   "nombre": "Los planeadores rotos",
+   "x": 755,
+   "y": 760,
+   "radio": 45,
+   "ambiente": "campo",
+   "descripcion": "Planeadores destrozados por todas partes, muchos ardiendo. Entre ellos se oyen los gritos de los heridos y el fuego de las ametralladoras."
+  }
+ ],
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Estación de Hamminkeln",
+   "nombre": "La estación de Hamminkeln",
+   "texto": "Los planeadores del regimiento de Ulster aterrizaron junto a esta estación con orden de tomarla; varios cayeron justo sobre las posiciones alemanas."
+  }
+ ]
+}

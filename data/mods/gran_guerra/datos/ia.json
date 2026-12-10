@@ -1,0 +1,58 @@
+{
+ "_info": "Doctrina de los ejércitos de la Gran Guerra (se suma a la de dificultad; mira data/datos/ia.json).",
+ "doctrina": {
+  "gg_francia": {
+   "agresividad": 0.1,
+   "moral_base": 0.05,
+   "eje_ametralladora": 0.7,
+   "fuego_y_movimiento": 0.6,
+   "llamar_artilleria": 0.9,
+   "artilleria_retardo_mult": 0.8,
+   "defensa_profundidad": 0.8,
+   "contraataque": 0.8,
+   "distancia_preferida_m": [
+    30,
+    180
+   ]
+  },
+  "gg_alemania": {
+   "prudencia": 0.1,
+   "eje_ametralladora": 1.0,
+   "disciplina_fuego": 0.9,
+   "defensa_profundidad": 0.95,
+   "contraataque": 0.8,
+   "infiltracion": 0.5,
+   "granadas": 0.2,
+   "llamar_artilleria": 0.8,
+   "distancia_preferida_m": [
+    20,
+    250
+   ]
+  },
+  "gg_imperio_britanico": {
+   "agresividad": 0.05,
+   "umbral_retirada": -0.1,
+   "eje_ametralladora": 0.7,
+   "fuego_y_movimiento": 0.5,
+   "oleadas": true,
+   "llamar_artilleria": 0.9,
+   "ataque_nocturno": 0.6,
+   "distancia_preferida_m": [
+    30,
+    200
+   ]
+  },
+  "gg_eeuu": {
+   "agresividad": 0.2,
+   "prudencia": -0.1,
+   "moral_base": 0.1,
+   "eje_ametralladora": 0.5,
+   "fuego_y_movimiento": 0.5,
+   "granadas": 0.1,
+   "distancia_preferida_m": [
+    40,
+    250
+   ]
+  }
+ }
+}

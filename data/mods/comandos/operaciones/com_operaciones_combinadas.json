@@ -1,0 +1,58 @@
+{
+ "id": "com_operaciones_combinadas",
+ "orden": 346,
+ "nombre": "Incursiones en la costa",
+ "guerra": "segunda_guerra",
+ "descripcion": "De diciembre de 1941 a diciembre de 1942: Måløy, Saint-Nazaire y Burdeos. Tres incursiones de los comandos contra la costa ocupada.",
+ "narracion": "Inglaterra está sola y no puede volver al continente. Pero puede golpear su costa: barcos, diques y fábricas, de noche y por sorpresa.",
+ "tickets": 120,
+ "batallones": 3,
+ "fases": [
+  {
+   "mapa": "comandos_maloy",
+   "nombre": "Operación Archery",
+   "narracion": "27 de diciembre de 1941. Al amanecer, entre fiordos nevados, los comandos desembarcan en Måløy y Sør-Vågsøy.",
+   "hora": "dia",
+   "clima": "nieve"
+  },
+  {
+   "mapa": "comandos_saint_nazaire",
+   "nombre": "Operación Chariot",
+   "narracion": "28 de marzo de 1942, de madrugada. El viejo destructor Campbeltown sube por el Loira hacia la puerta del dique Normandie.",
+   "hora": "noche",
+   "clima": "niebla"
+  },
+  {
+   "mapa": "comandos_burdeos",
+   "nombre": "Operación Frankton",
+   "narracion": "Diciembre de 1942. Después de cinco noches remando por el Gironda, las canoas llegan a los mercantes de Burdeos.",
+   "hora": "noche",
+   "clima": "niebla"
+  }
+ ],
+ "refuerzos": {
+  "A": {
+   "tipo": "acorazado",
+   "nombre": "Los cañones del crucero Kenya",
+   "sonido": "canon_naval",
+   "alfombra": false,
+   "arma": "canon_naval",
+   "impactos": 8,
+   "duracion_s": 30
+  },
+  "B": {
+   "tipo": "bombarderos",
+   "nombre": "Stukas sobre la costa",
+   "sonido": "sirena_stuka",
+   "alfombra": true,
+   "arma": "bombas_picado",
+   "impactos": 10
+  }
+ },
+ "final_A": "Las incursiones han cumplido: la costa ocupada nunca vuelve a estar tranquila, y Alemania tiene que guardarla con cientos de miles de hombres.",
+ "final_B": "Las guarniciones han rechazado a los comandos. El continente sigue cerrado.",
+ "bandos": {
+  "A": "Operaciones Combinadas",
+  "B": "Guarnición alemana"
+ }
+}

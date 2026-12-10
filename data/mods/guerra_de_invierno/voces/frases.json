@@ -1,0 +1,55 @@
+{
+ "_info": "Frases nuevas del mod. Las grabaciones irán en voces/<idioma>/<voz>/<clave>.ogg (las genera el proyecto con su motor de voz).",
+ "frases": {
+  "invierno_motti": {
+   "grupo": "orden",
+   "es": "¡Cortad la columna! ¡Que no se junten!",
+   "en": "Cut the column! Don't let them link up!"
+  },
+  "invierno_esquis": {
+   "grupo": "orden",
+   "es": "¡Esquís puestos, en fila y sin hablar!",
+   "en": "Skis on, single file, no talking!"
+  },
+  "invierno_molotov": {
+   "grupo": "grito",
+   "es": "¡Botella a la rejilla del motor!",
+   "en": "Bottle on the engine grille!"
+  },
+  "invierno_carro": {
+   "grupo": "radio",
+   "es": "¡Carro en la carretera, viene hacia el puente!",
+   "en": "Tank on the road, heading for the bridge!"
+  },
+  "invierno_frio": {
+   "grupo": "radio",
+   "es": "Se me congelan los dedos, no siento el gatillo.",
+   "en": "My fingers are freezing, I can't feel the trigger."
+  },
+  "invierno_cocina": {
+   "grupo": "radio",
+   "es": "Cocina de campaña a la vista. Están parados calentándose.",
+   "en": "Field kitchen in sight. They've stopped to warm up."
+  },
+  "invierno_hielo": {
+   "grupo": "radio",
+   "es": "Cuidado, el hielo cruje. Separaos.",
+   "en": "Careful, the ice is cracking. Spread out."
+  },
+  "invierno_retirada_bosque": {
+   "grupo": "orden",
+   "es": "¡Al bosque! ¡Golpead y desapareced!",
+   "en": "Into the woods! Hit them and vanish!"
+  },
+  "invierno_artilleria": {
+   "grupo": "radio",
+   "es": "Fuego de artillería sobre los fortines. Todos abajo.",
+   "en": "Artillery on the pillboxes. Everyone down."
+  },
+  "invierno_hurra": {
+   "grupo": "grito",
+   "es": "¡Adelante, hurra!",
+   "en": "Forward, hurrah!"
+  }
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "gran_guerra_verdun",
+ "orden": 330,
+ "nombre": "Verdún: el fuerte de Douaumont",
+ "descripcion": "Octubre de 1916. Tras ocho meses de batalla, los franceses salen entre la niebla a recuperar el fuerte de Douaumont: un paisaje lunar de cráteres, barro, alambradas y pueblos borrados del mapa.",
+ "guerra": "primera_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "ruinas",
+ "tamano": 1200,
+ "semilla": 1916,
+ "relieve": 0.55,
+ "num_banderas": 7,
+ "num_pueblos": 2,
+ "vegetacion": 0.1,
+ "aviacion": true,
+ "armada": false,
+ "blindados": false,
+ "nombres_banderas": [
+  "Fuerte de Souville",
+  "Fleury-devant-Douaumont",
+  "Obra de Thiaumont",
+  "Bosque de la Caillette",
+  "Barranco de la Dama",
+  "Fuerte de Douaumont",
+  "Pueblo de Douaumont"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Francia",
+   "nacion": "gg_francia",
+   "vehiculos": {
+    "caza": "gg_nieuport_17"
+   }
+  },
+  "B": {
+   "nombre": "Imperio alemán",
+   "nacion": "gg_alemania",
+   "vehiculos": {
+    "caza": "gg_albatros_d2"
+   }
+  }
+ },
+ "nombres_pueblos": [
+  "Fleury-devant-Douaumont",
+  "Douaumont"
+ ],
+ "aniversario": "1916-10-24",
+ "tipos_obra": [
+  "trinchera_gg",
+  "alambrada",
+  "caballo_frisa_gg",
+  "nido",
+  "sacos"
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "niebla",
+  "estados": {
+   "niebla": 3,
+   "lluvia": 2,
+   "aguacero": 1,
+   "despejado": 1
+  }
+ },
+ "zonas": [
+  {
+   "nombre": "Fuerte de Souville",
+   "descripcion": "El último fuerte antes de Verdún. En julio de 1916 los alemanes llegaron a su glacis y aquí se detuvo su ofensiva."
+  },
+  {
+   "nombre": "Obra de Thiaumont",
+   "descripcion": "Un pequeño reducto de hormigón que cambió de manos más de diez veces en el verano de 1916."
+  },
+  {
+   "nombre": "Fuerte de Douaumont",
+   "descripcion": "El mayor fuerte de Verdún: galerías de hormigón bajo una colina pelada. Las piedras de su techo resuenan bajo los obuses."
+  },
+  {
+   "nombre": "Barranco de la Dama",
+   "descripcion": "Un barranco estrecho donde se cobijaban los relevos; los soldados lo llamaban el barranco de la muerte."
+  },
+  {
+   "nombre": "Los cráteres de Thiaumont",
+   "x": 710,
+   "y": 472,
+   "radio": 50,
+   "ambiente": "ruinas",
+   "descripcion": "Cráteres que se tocan unos con otros, llenos de agua. No queda ni un árbol: el suelo es un barro removido mil veces."
+  }
+ ],
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Fuerte de Douaumont",
+   "nombre": "La galería del fuerte",
+   "texto": "Por estas galerías entraron los alemanes casi sin lucha en febrero de 1916. La infantería colonial francesa las recuperó el 24 de octubre, entre la niebla."
+  }
+ ]
+}

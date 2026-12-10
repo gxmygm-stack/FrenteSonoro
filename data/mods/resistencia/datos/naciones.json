@@ -1,0 +1,396 @@
+{
+ "_info": "Cuatro movimientos de resistencia y las fuerzas de ocupación (época segunda_guerra).",
+ "res_francia": {
+  "nombre": "Resistencia francesa",
+  "ejercito": "Fuerzas Francesas del Interior (maquis)",
+  "gentilicio": "maquisards",
+  "bando": "aliados",
+  "era": "segunda_guerra",
+  "descripcion": "Maquisards con armas lanzadas en paracaídas por los británicos: subfusiles Sten, fusiles ametralladores Bren, explosivo plástico, viejos fusiles Lebel y escopetas de caza. Sin carros ni aviones: coches y bicicletas para moverse.",
+  "grito": "campanas_rebato_res",
+  "idioma_gritos": "fr",
+  "armas": {
+   "escopeta": [
+    "res_escopeta_caza"
+   ],
+   "lanzallamas": [],
+   "lanzagranadas": [],
+   "claymore": [],
+   "trampa": [],
+   "fusil": [
+    "mas36",
+    "res_lebel_escondido"
+   ],
+   "carabina": [
+    "m1_carbine"
+   ],
+   "subfusil": [
+    "res_sten_paracaidas"
+   ],
+   "ametralladora": [
+    "bren",
+    "fm_24_29"
+   ],
+   "ametralladora_apoyo": [
+    "bren",
+    "res_mg34_capturada"
+   ],
+   "precision": [
+    "mas36_tirador"
+   ],
+   "pistola": [
+    "res_revolver_1892",
+    "colt_m1911"
+   ],
+   "pistola_silenciada": [
+    "welrod"
+   ],
+   "granada": [
+    "res_gammon_82",
+    "mills_36"
+   ],
+   "antitanque": [
+    "piat"
+   ],
+   "mortero": [
+    "mortero_2_pulgadas"
+   ],
+   "explosivo": [
+    "res_plastico_808"
+   ],
+   "mina": [
+    "res_carga_via"
+   ],
+   "prismaticos": [
+    "res_receptor_bbc"
+   ],
+   "ametralladora_vehiculo": [
+    "res_bren_ventanilla"
+   ]
+  },
+  "vehiculos": {
+   "jeep": "res_citroen_traction",
+   "blindado": null,
+   "tanque": null,
+   "tanque_pesado": null,
+   "caza": null,
+   "bombardero": null,
+   "lancha": null,
+   "destructor": null,
+   "portaaviones": null,
+   "antiaereo": null,
+   "artilleria": null,
+   "ametralladora_fija": "res_nido_maquis",
+   "lanzacohetes_movil": null,
+   "helicoptero": null,
+   "helicoptero_ataque": null,
+   "reactor": null
+  }
+ },
+ "res_partisanos": {
+  "nombre": "Partisanos yugoslavos",
+  "ejercito": "Ejército Popular de Liberación de Yugoslavia",
+  "gentilicio": "res_partisanos",
+  "bando": "aliados",
+  "era": "segunda_guerra",
+  "descripcion": "Brigadas de montaña armadas con lo que quitaban al enemigo: fusiles Mauser, subfusiles MP 40, ametralladoras MG 34 y ZB, y más tarde armas británicas y soviéticas. Cargaban con sus heridos de monte en monte.",
+  "grito": "clamor_guerrilla_res",
+  "idioma_gritos": "",
+  "armas": {
+   "escopeta": [],
+   "lanzallamas": [],
+   "lanzagranadas": [],
+   "claymore": [],
+   "trampa": [],
+   "fusil": [
+    "res_mauser_m24",
+    "kar98k"
+   ],
+   "carabina": [],
+   "subfusil": [
+    "mp40",
+    "ppsh_41",
+    "sten_mk2"
+   ],
+   "ametralladora": [
+    "res_zb26",
+    "breda_30"
+   ],
+   "ametralladora_apoyo": [
+    "res_mg34_capturada"
+   ],
+   "precision": [
+    "kar98k_zf"
+   ],
+   "pistola": [
+    "walther_p38",
+    "beretta_m1934"
+   ],
+   "granada": [
+    "stielhandgranate",
+    "srcm_35"
+   ],
+   "antitanque": [
+    "piat",
+    "panzerfaust"
+   ],
+   "mortero": [
+    "brixia_35"
+   ],
+   "explosivo": [
+    "res_plastico_808"
+   ],
+   "prismaticos": [
+    "res_radio_maleta"
+   ],
+   "ametralladora_vehiculo": [
+    "mg34_montada"
+   ]
+  },
+  "vehiculos": {
+   "jeep": null,
+   "blindado": null,
+   "tanque": "res_l3_capturada",
+   "tanque_pesado": null,
+   "caza": null,
+   "bombardero": null,
+   "lancha": null,
+   "destructor": null,
+   "portaaviones": null,
+   "antiaereo": null,
+   "artilleria": "obice_75_18",
+   "ametralladora_fija": "res_nido_partisano",
+   "lanzacohetes_movil": null,
+   "helicoptero": null,
+   "helicoptero_ataque": null,
+   "reactor": null
+  }
+ },
+ "res_armia_krajowa": {
+  "nombre": "Armia Krajowa",
+  "ejercito": "Ejército Nacional polaco",
+  "gentilicio": "insurgentes polacos",
+  "bando": "aliados",
+  "era": "segunda_guerra",
+  "descripcion": "Los insurgentes del levantamiento de Varsovia de 1944: subfusiles Błyskawica fabricados en talleres clandestinos, granadas caseras, cócteles molotov, armas lanzadas en paracaídas y las que capturaban, incluso un carro Panther.",
+  "grito": "clamor_guerrilla_res",
+  "idioma_gritos": "",
+  "armas": {
+   "escopeta": [],
+   "lanzallamas": [],
+   "lanzagranadas": [],
+   "claymore": [],
+   "trampa": [],
+   "fusil": [
+    "res_mauser_wz29",
+    "kar98k"
+   ],
+   "carabina": [],
+   "subfusil": [
+    "res_blyskawica",
+    "sten_mk2",
+    "mp40"
+   ],
+   "ametralladora": [
+    "res_rkm_wz28",
+    "mg42_ligera"
+   ],
+   "ametralladora_apoyo": [
+    "res_mg34_capturada"
+   ],
+   "precision": [
+    "kar98k_zf"
+   ],
+   "pistola": [
+    "res_vis_wz35",
+    "walther_p38"
+   ],
+   "granada": [
+    "res_filipinka",
+    "res_sidolowka"
+   ],
+   "antitanque": [
+    "piat",
+    "res_coctel_molotov"
+   ],
+   "mortero": [
+    "res_granatnik_wz36"
+   ],
+   "prismaticos": [
+    "res_radio_maleta"
+   ],
+   "ametralladora_vehiculo": [
+    "mg34_montada"
+   ]
+  },
+  "vehiculos": {
+   "jeep": null,
+   "blindado": "res_kubus",
+   "tanque": "res_panther_pudel",
+   "tanque_pesado": null,
+   "caza": null,
+   "bombardero": null,
+   "lancha": null,
+   "destructor": null,
+   "portaaviones": null,
+   "antiaereo": null,
+   "artilleria": null,
+   "ametralladora_fija": "res_barricada",
+   "lanzacohetes_movil": null,
+   "helicoptero": null,
+   "helicoptero_ataque": null,
+   "reactor": null
+  }
+ },
+ "res_noruega": {
+  "nombre": "Resistencia noruega",
+  "ejercito": "Milorg y Compañía Linge",
+  "gentilicio": "resistentes noruegos",
+  "bando": "aliados",
+  "era": "segunda_guerra",
+  "descripcion": "Saboteadores entrenados en Escocia y hombres de la resistencia interior: fusiles Krag-Jørgensen, pistolas Colt de Kongsberg, subfusiles Sten y explosivo plástico. Llegan y se van en los pesqueros del «autobús de Shetland».",
+  "grito": "clamor_guerrilla_res",
+  "idioma_gritos": "",
+  "armas": {
+   "escopeta": [],
+   "lanzallamas": [],
+   "lanzagranadas": [],
+   "claymore": [],
+   "trampa": [],
+   "fusil": [
+    "res_krag_jorgensen"
+   ],
+   "carabina": [],
+   "subfusil": [
+    "sten_mk2"
+   ],
+   "ametralladora": [
+    "bren"
+   ],
+   "ametralladora_apoyo": [
+    "bren"
+   ],
+   "precision": [
+    "lee_enfield_t"
+   ],
+   "pistola": [
+    "res_colt_kongsberg"
+   ],
+   "pistola_silenciada": [
+    "welrod"
+   ],
+   "granada": [
+    "mills_36"
+   ],
+   "antitanque": [
+    "piat"
+   ],
+   "mortero": [
+    "mortero_2_pulgadas"
+   ],
+   "explosivo": [
+    "res_plastico_808"
+   ],
+   "prismaticos": [
+    "res_radio_maleta"
+   ],
+   "ametralladora_vehiculo": [
+    "bren_montada"
+   ]
+  },
+  "vehiculos": {
+   "jeep": null,
+   "blindado": null,
+   "tanque": null,
+   "tanque_pesado": null,
+   "caza": null,
+   "bombardero": null,
+   "lancha": "res_pesquero_shetland",
+   "destructor": null,
+   "portaaviones": null,
+   "antiaereo": null,
+   "artilleria": null,
+   "ametralladora_fija": null,
+   "lanzacohetes_movil": null,
+   "helicoptero": null,
+   "helicoptero_ataque": null,
+   "reactor": null
+  }
+ },
+ "res_ocupacion": {
+  "nombre": "Alemania (fuerzas de ocupación)",
+  "ejercito": "Fuerzas alemanas de ocupación",
+  "gentilicio": "alemanes",
+  "bando": "eje",
+  "era": "segunda_guerra",
+  "descripcion": "Guarniciones, unidades de seguridad y tropas de montaña desplegadas contra la resistencia: las armas de serie de la Wehrmacht, motocicletas con sidecar, carros franceses capturados y trenes blindados.",
+  "grito": "perros_patrulla_res",
+  "idioma_gritos": "de",
+  "armas": {
+   "fusil": [
+    "kar98k"
+   ],
+   "carabina": [
+    "gewehr_43"
+   ],
+   "subfusil": [
+    "mp40"
+   ],
+   "ametralladora": [
+    "stg44",
+    "mg42_ligera"
+   ],
+   "precision": [
+    "kar98k_zf"
+   ],
+   "pistola": [
+    "walther_p38",
+    "luger_p08"
+   ],
+   "pistola_silenciada": [
+    "walther_ppk_s"
+   ],
+   "antitanque": [
+    "panzerschreck",
+    "panzerfaust"
+   ],
+   "granada": [
+    "stielhandgranate"
+   ],
+   "ametralladora_apoyo": [
+    "mg42_apoyo"
+   ],
+   "mortero": [
+    "granatwerfer_34"
+   ],
+   "lanzallamas": [
+    "flammenwerfer_41"
+   ],
+   "ametralladora_vehiculo": [
+    "mg34_montada"
+   ],
+   "escopeta": [],
+   "lanzagranadas": [],
+   "claymore": [],
+   "trampa": []
+  },
+  "vehiculos": {
+   "jeep": "res_bmw_r75",
+   "blindado": "sdkfz_251",
+   "tanque": "res_hotchkiss_h39",
+   "tanque_pesado": "panzer_iv",
+   "caza": "bf109",
+   "bombardero": "ju87_stuka",
+   "lancha": "lancha_alemana",
+   "destructor": null,
+   "portaaviones": null,
+   "antiaereo": "flak_38",
+   "artilleria": "res_tren_blindado",
+   "ametralladora_fija": "nido_mg42",
+   "lanzacohetes_movil": null,
+   "helicoptero": null,
+   "helicoptero_ataque": null,
+   "reactor": null
+  }
+ }
+}

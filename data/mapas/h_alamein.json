@@ -1,0 +1,59 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_alamein",
+ "orden": 116,
+ "nombre": "El Alamein",
+ "descripcion": "Octubre de 1942. Montgomery contra Rommel: campos de minas, la cresta de Miteiriya y una noche de mil cañones.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "desierto",
+ "paisaje": "",
+ "tamano": 1800,
+ "semilla": 6637,
+ "relieve": 0.25,
+ "num_banderas": 6,
+ "num_pueblos": 1,
+ "vegetacion": 0.1,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "El jardín del diablo",
+  "La cresta de Miteiriya",
+  "Kidney Ridge",
+  "Tel el Aqqaqir",
+  "El Alamein",
+  "La depresión de Qattara"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Reino Unido",
+   "nacion": "reino_unido",
+   "vehiculos": {
+    "tanque": "crusader",
+    "tanque_pesado": "sherman_firefly"
+   }
+  },
+  "B": {
+   "nombre": "Alemania",
+   "nacion": "alemania",
+   "vehiculos": {
+    "antiaereo": "flak_88"
+   }
+  }
+ },
+ "nombres_pueblos": [
+  "El Alamein"
+ ],
+ "aniversario": "1942-10-23",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "El jardín del diablo",
+   "nombre": "Un pasillo entre minas",
+   "texto": "Los zapadores abrieron pasillos en estos campos de minas la noche del ataque."
+  }
+ ]
+}

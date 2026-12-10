@@ -1,0 +1,99 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "guerra_de_invierno_suomussalmi",
+ "orden": 320,
+ "nombre": "Suomussalmi",
+ "descripcion": "Diciembre de 1939. Bosque cerrado, lagos helados y cuarenta grados bajo cero: la 163.ª División soviética, cercada por esquiadores finlandeses.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "nieve",
+ "tamano": 1300,
+ "semilla": 3911,
+ "relieve": 0.35,
+ "num_banderas": 6,
+ "num_pueblos": 2,
+ "vegetacion": 0.9,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Juntusranta",
+  "El lago Kiantajärvi",
+  "Hulkonniemi",
+  "El estrecho de Haukila",
+  "Suomussalmi",
+  "Hyrynsalmi"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Unión Soviética (1939)",
+   "nacion": "urss_1939"
+  },
+  "B": {
+   "nombre": "Finlandia",
+   "nacion": "finlandia"
+  }
+ },
+ "nombres_pueblos": [
+  "Suomussalmi",
+  "Hulkonniemi"
+ ],
+ "pasos": {
+  "nieve": "esquis_nieve"
+ },
+ "aniversario": "1939-12-07",
+ "tipos_obra": [
+  "muro_nieve_inv",
+  "korsu_inv",
+  "alambrada",
+  "nido",
+  "sacos"
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "nieve",
+  "estados": {
+   "nieve": 3,
+   "ventisca_carelia": 2,
+   "helada_carelia": 2,
+   "despejado": 1
+  }
+ },
+ "zonas": [
+  {
+   "nombre": "Suomussalmi",
+   "descripcion": "El pueblo que sus propios vecinos quemaron antes de que llegaran los soviéticos, para no dejarles refugio."
+  },
+  {
+   "nombre": "Hulkonniemi",
+   "descripcion": "La península donde quedó cercada la 163.ª División soviética."
+  },
+  {
+   "nombre": "El lago Kiantajärvi",
+   "descripcion": "Un lago helado que los esquiadores finlandeses cruzan de noche para atacar por donde nadie los espera."
+  },
+  {
+   "nombre": "Juntusranta",
+   "descripcion": "La aldea fronteriza del norte por donde bajó una de las columnas soviéticas."
+  },
+  {
+   "nombre": "Las cocinas de campaña",
+   "x": 805,
+   "y": 437,
+   "radio": 45,
+   "ambiente": "bosque",
+   "descripcion": "Humo y olor a sopa de las cocinas rodantes soviéticas. Los finlandeses las atacaban primero: sin comida caliente, el frío hacía el resto."
+  }
+ ],
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Hulkonniemi",
+   "nombre": "El motti de Hulkonniemi",
+   "texto": "Aquí la 163.ª División soviética quedó partida en cercos aislados. Los finlandeses los llamaron mottis, como los montones de leña cortada que se dejan en el bosque."
+  }
+ ]
+}

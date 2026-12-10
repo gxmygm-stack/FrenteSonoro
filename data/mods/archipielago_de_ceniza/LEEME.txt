@@ -1,0 +1,167 @@
+EL ARCHIPIÉLAGO DE CENIZA
+Mod de ejemplo de Frente Sonoro. Versión 1.1. Autor: Frente Sonoro (mod de ejemplo). Necesita la versión 1.4.0 del juego o posterior. Licencia: CC BY 4.0.
+
+Este mod es una guerra inventada de principio a fin. No hay ningún país, persona, arma ni lugar real: las islas, los dos ejércitos, sus armas, sus vehículos y sus nombres son originales. La tecnología se parece a la de los años cuarenta (fusiles de cerrojo, hidroaviones, dirigibles, carros de combate), pero la historia es otra. Sirve para enseñar que un mod no tiene por qué contar una guerra real: puede crear la suya, con su propia época.
+
+En la primera parte se cuenta qué trae. En la segunda, cómo está hecho, archivo por archivo y orden por orden, para que puedas hacer el tuyo copiando lo que te sirva.
+
+
+PRIMERA PARTE: QUÉ TRAE
+
+Una época nueva: «El Archipiélago de Ceniza» (identificador ceniza). Sale en Partida rápida, junto a la Segunda Guerra Mundial y Vietnam, y tiene su propia música.
+
+El mundo. Un archipiélago de islas volcánicas al sur de un continente. Hace un año, el volcán de Isla Tizón, la Madre Ceniza, despertó y cubrió todo de ceniza. El Protectorado de Korvan, la potencia del continente, ha decidido «proteger» las islas, su mina de azufre y su puerto. Los pescadores de la Liga han dicho que no.
+
+Dos ejércitos nuevos:
+
+La Liga de las Islas Libres (Milicia Marinera de la Liga). Pescadores, estibadores y fareros. No tiene carros de combate ni destructores; lucha con lanchas rápidas, hidroaviones y mucha astucia. Sus armas:
+- Fusil Marea M.31: fusil de cerrojo de cinco balas hecho en los talleres del puerto.
+- Subfusil Gaviota: de chapa, con cargador lateral de treinta, suena agudo y nervioso.
+- Fusil ametrallador Rémora: veinte balas en ráfagas cortas; es el arma del asalto.
+- Escopeta de borda Redera: dos cañones recortados para pelear en cubierta.
+- Lanzaarpones explosivo Tiburón: un cañón ballenero recortado que dispara un arpón con carga explosiva contra los carros y los dirigibles.
+- Granada de lata Ceniza: una lata de conservas con pólvora y clavos.
+El resto (pistola, cuchillo, prismáticos, mina, fusil de precisión, ametralladora de apoyo, mortero) son las armas genéricas del juego. No tiene lanzallamas ni carabina.
+Sus vehículos: la lancha rápida Espadarte, la camioneta artillada Salitre, el hidroavión Albatros (que lleva un silbato de bronce atado al ala que aúlla al picar) y el hidroavión de patrulla Pelícano.
+Cuando un grupo de la Liga se lanza al asalto, no solo grita: toca la campana de niebla de sus barcos.
+
+El Protectorado de Korvan (Legiones Continentales de Korvan). Un ejército grande, ordenado y lento, con mucha artillería. No tiene cazas: en el aire solo lleva dirigibles. Sus armas:
+- Fusil Korvan Modelo 9: largo, pesado, de bala gruesa, con un cerrojo que suena a dos chasquidos largos.
+- Subfusil Legionario K-12: culata plegable y tambor de cuarenta balas; también es el arma del asalto.
+- Ametralladora pesada Yunque: de trípode, refrigerada por agua.
+- Tubo de Trueno: lanzacohetes de hombro.
+- Fusil de tirador Cumbre: el Modelo 9 con mira de latón.
+Sus vehículos: el semioruga Mastín (hace de jeep y de transporte), el carro pesado Bastión con su cañón de 120, el dirigible Leviatán (un bombardero lentísimo que aguanta muchísimo castigo) y el obús de costa Martillo.
+
+Doctrina de los bots: los de la Liga emboscan, se infiltran, atacan de noche y golpean y se retiran; los de Korvan son disciplinados, se apoyan en sus ametralladoras y piden artillería a menudo.
+
+Cinco mapas, en Partida rápida (época El Archipiélago de Ceniza):
+- Puerto Salmuera: la capital de la Liga, medio en ruinas. Puerto, calles y muelles.
+- Isla Tizón: la isla del volcán, con géiseres, la mina de azufre y el mástil de amarre de los dirigibles.
+- Los Arrecifes de Sarga: cayos tropicales donde Korvan guarda el hidrógeno de sus dirigibles.
+- Los Altos de Grisal: montaña, un paso estrecho, un puente colgante y un funicular.
+- La Caldera de Brasa: costa de arena negra bajo el volcán Brasero, con una batería korvana.
+En los mapas de islas y de costa, la Liga sale del Cormorán, su viejo portaaviones.
+
+Una campaña de siete misiones, «La última campana», con la patrona Ilda Marjal, el farero Tobías Quintal, el arponero Nuno Escarcha, la doctora Velia Oms, el piloto Ruy Calafate, el coronel korvano Aurek Vosk, al que solo se oye, y el joven legionario Lenn Haskar. Tiene prólogo, epílogo y narración al empezar y al terminar cada misión. Termina con una pregunta, no con una fanfarria.
+
+Dos misiones sueltas, en Misiones:
+- La regata de fuego: asalto en lancha por los Arrecifes de Sarga, con la Liga.
+- El viento de los leviatanes: defensa de la Estación del Funicular, jugando con Korvan.
+
+Veintisiete sonidos nuevos, generados con el Generador de Sonidos Extendidos: el disparo de cada arma, el cerrojo del Korvan, la explosión de la granada de lata, los motores de la lancha, la camioneta, los dos hidroaviones, el semioruga, el carro y el dirigible, el silbato del Albatros, la campana de niebla, las gaviotas volcánicas, el géiser y los gritos de los dos ejércitos.
+
+Cuatro piezas de música propias, que solo suenan en las batallas de esta época: el briefing (una canción de faena a tres tiempos), el combate en calma (niebla entre las islas), el combate intenso y la victoria (un himno lento, sin fanfarria).
+
+Catorce frases de voz nuevas (mando y radio), en español y en inglés, y la traducción al inglés de todo el mod.
+
+
+SEGUNDA PARTE: CÓMO ESTÁ HECHO
+
+Las rutas de esta parte empiezan en la carpeta del juego. Las órdenes se escriben en una consola abierta en esa carpeta.
+
+1. La ficha: mod.json
+Es lo único obligatorio. Dice el identificador (archipielago_de_ceniza, igual que el nombre de la carpeta), el nombre, el autor, la versión, la descripción que se oye en el menú Mods, la licencia, que está activo por defecto, que necesita la versión 1.3.0 y que su música se suma a la de serie («musica»: «sumar»).
+
+2. Los ejércitos: datos/naciones.json
+Dos entradas nuevas, liga_islas y korvan. Lo importante:
+- «era»: «ceniza» y «era_nombre»: «El Archipiélago de Ceniza». Con eso nace una época nueva: el juego la descubre sola y la pone en Partida rápida, y la música busca carpetas terminadas en _ceniza.
+- «armas»: para cada familia genérica (fusil, subfusil, ametralladora, antitanque...), la lista de armas del ejército. La primera es la de serie. Una lista vacía quiere decir «no tiene esa arma» (la Liga no tiene lanzallamas ni carabina). Si una familia no aparece, el ejército usa la genérica del juego (así la Liga tiene el fusil de precisión genérico).
+- «vehiculos»: qué pone el mapa en lugar de cada vehículo genérico. null quiere decir que ese ejército no lo tiene y el mapa no lo pone: la Liga no tiene carros (tanque: null) y Korvan no tiene cazas (caza: null). Korvan usa el semioruga Mastín como jeep y como transporte a la vez.
+- «grito»: la clave del sonido que suena cuando un grupo grita al atacar (clamor_liga y clamor_korvan).
+Un detalle: el portaaviones de los mapas de costa y de islas no se puede cambiar por otro vehículo, porque el juego lo reconoce por su identificador. Por eso en la historia es el Cormorán, el viejo portaaviones de la Liga.
+
+3. Las armas: datos/armas.json
+Trece armas nuevas, todas con el prefijo ac_ para que no choquen con las de otros mods. Cada arma es la copia completa de una genérica de data/datos/armas.json (por ejemplo, el Fusil Marea es una copia de «fusil») con sus cambios: nombre, descripción, «base» (la familia genérica, para que el juego, los bots y el sonido sepan qué es), «nacion» (informativo), daño, cadencia, cargador... y sus sonidos («sonido», «sonido_recarga», «sonido_explosion»). Copia la genérica entera: un arma nueva no hereda nada, así que le tienen que llegar todos los campos.
+Las dos últimas, el cañón del Bastión y el obús Martillo, son armas de vehículo: no las lleva nadie a pie, solo los asientos del carro y de la pieza de artillería.
+
+4. Los vehículos: datos/vehiculos.json
+Ocho vehículos nuevos, también copias completas de un genérico (lancha, jeep, caza, bombardero, blindado, tanque_pesado, artilleria) con sus cambios. Fíjate en:
+- «motor»: la clave del sonido del motor (ac_motor_dirigible...).
+- «sirena» en el Albatros: el sonido que suena mientras pica, como la sirena del Stuka de serie. Aquí es un silbato.
+- El dirigible es un «bombardero» con velocidad máxima 42, velocidad mínima 12, despegue a 16, giro 12, 1500 de vida y un radio de choque grande (14 metros): por eso es lento, fácil de acertar y muy duro.
+- «asientos»: cada asiento con sus armas. En el Bastión, el primer asiento lleva ac_canon_bastion; en el obús, ac_obus_martillo.
+
+5. La inteligencia: datos/ia.json
+Solo la parte «doctrina», con una entrada por ejército. Los números que también existen en los niveles de dificultad (agresividad, prudencia, flanqueo, moral_base, umbral_retirada...) se suman; el resto se toma tal cual (emboscada, infiltracion, ataque_nocturno, golpe_y_retirada_s, llamar_artilleria, eje_ametralladora, distancia_preferida_m...).
+
+6. Los mapas: mapas/*.json
+Cinco fichas cortas; el terreno lo construye el generador del juego. Cada una dice: id con el prefijo ac_, «orden» desde 300 (para que salgan después de los de serie), «guerra»: «ceniza», «historico»: false, «bioma» (puerto, islas, campo o costa), «paisaje» (ruinas, volcan, tropical, montana), tamaño, semilla, relieve, vegetación, número de banderas y de pueblos, y los nombres inventados: «nombres_banderas» con «orden_banderas»: true (de la base de la Liga a la de Korvan), «nombres_pueblos» y «nombre_volcan». En «equipos», el bando A es la Liga y el B, Korvan.
+Para probar un mapa sin abrir el juego, este programa de Python lo construye:
+  from juego.mundo import catalogo
+  catalogo.construir(catalogo.ficha("ac_isla_tizon"))
+
+7. La campaña: fuentes/campanas_archipielago.json y campanas/ac_la_ultima_campana.json
+El guion se escribe a mano en fuentes/campanas_archipielago.json, siguiendo docs/guia_guion_campanas.md: los textos van siempre en español y en inglés, con los personajes, el prólogo, el epílogo y, por misión, el mapa, la plantilla (defensa, sabotaje, cazacarros, emboscada, rescate, desembarco, asalto), el bando, la dificultad, la semilla, los bots, la hora, el clima, las narraciones y el briefing. La campaña dice «guerra»: «ceniza» y «nacion»: «liga_islas».
+La campaña ya construida, con sus objetivos, se hace con esta orden:
+  .venv\Scripts\python.exe herramientas\crear_campanas.py --mod data\mods\archipielago_de_ceniza
+Los objetivos salen de la plantilla y de la semilla, así que siempre salen iguales. Truco: mira qué bandera le toca a cada objetivo y pon los nombres de las banderas para que cuadren con la historia (en la Caldera de Brasa, la bandera que hay que volar se llama La Batería del Brasero; en Puerto Salmuera, la que hay que defender es La Lonja Vieja).
+
+8. Las misiones sueltas: misiones/*.json
+Se hicieron con el generador de misiones del juego (juego.simulacion.generador_misiones.generar) desde un pequeño programa: mapa, plantilla, bando, dificultad, semilla y bots; luego se les cambió el nombre, el briefing, la hora y el clima. Lo mismo se consigue en el juego con Crear, misión, y copiando el archivo de data\misiones_usuario a la carpeta misiones del mod. La misión de Korvan usa «equipo_jugador»: «B».
+
+9. Los sonidos: sonidos/catalogo.json y sonidos/*.ogg
+El catálogo tiene las 27 claves nuevas con el formato de data/sonidos/catalogo.json: clave, categoría, grupo, si es bucle, descripción, la receta del generador y sus parámetros, y cuántas variantes. Las recetas son de tres tipos: un sonido del catálogo del generador («ucs_geogeyser», «canon_tanque_disparo»), una familia física con sus parámetros (arma_fuego con calibre y largo del cañón para cada fusil, motor_cilindros para los motores, campana para la campana de niebla) o una mezcla de varias (secuencia y ambiente, como el motor del dirigible: dos motores, una hélice lejana, viento y crujidos de madera al azar). Los archivos se generaron con:
+  D:\Antigravity\GeneradorSonidosExtendidos\.venv\Scripts\python.exe herramientas\generar_sonidos.py --generador D:\Antigravity\GeneradorSonidosExtendidos --catalogo data\mods\archipielago_de_ceniza\sonidos\catalogo.json --salida data\mods\archipielago_de_ceniza\sonidos
+Y se comprueban (duración, canales, picos y bucles) con la misma orden y --comprobar.
+Fíjate en que estas claves no llevan «respaldo». Es a propósito: el juego busca primero en el pack de sonidos elegido la clave y sus respaldos. Si el disparo del Korvan tuviera de respaldo disparo_fusil, el pack de grabaciones reales (que trae disparo_fusil) sonaría en su lugar y nunca oirías el del mod.
+Otra cosa que conviene saber: un sonido nuevo solo suena si algún dato lo nombra (un arma, un motor, una sirena, un grito). El juego todavía no deja elegir el ambiente de fondo de un mapa, así que las gaviotas volcánicas, el géiser y la campana de niebla suelta están en el catálogo (se pueden escuchar en «Aprender los sonidos», en el grupo Ambientes) y la campana suena dentro del grito de la Liga.
+
+10. La música: musica/partituras/*.json y musica/<circunstancia>/*.ogg
+Cuatro partituras JSON con el formato de la función pieza_json de herramientas/generar_musica.py: «circunstancia», «nombre», tempo, tónica (nota MIDI), modo (DORICO, FRIGIO, MIXOLIDIO, JONICO...), compás y una lista de «pasos»: la progresión de acordes («prog») y las capas (capa_pad, capa_bajo, capa_ostinato, capa_melodia, capa_golpes, capa_timbal, capa_caja, capa_bombo, platillo, redoble). El tema de la campana, en el briefing y en la victoria, está escrito nota a nota con el paso «nota» (instrumento, tiempo en negras, duración, nota MIDI, fuerza).
+Las circunstancias acaban en _ceniza (briefing_ceniza, combate_calma_ceniza, combate_intenso_ceniza, victoria_ceniza): así solo suenan cuando uno de los ejércitos de la batalla es de la época ceniza, y en el resto del juego no cambian nada. El menú no se toca, porque es del juego. Se generan con:
+  .venv\Scripts\python.exe herramientas\generar_musica.py --mod data\mods\archipielago_de_ceniza
+
+11. Las voces: voces/frases.json
+Catorce frases con su grupo (mando o radio) y su texto en español y en inglés, con el prefijo ac_. Las grabaciones irán en voces/es/<voz>/ y voces/en/<voz>/; las genera el proyecto con herramientas\generar_voces.py --mod data\mods\archipielago_de_ceniza (y la misma orden con --narrador hace la narración de la campaña).
+
+12. La traducción: idiomas/en/textos.json
+Todos los textos del mod que se escriben solo en español (nombres y descripciones de armas, vehículos, ejércitos y mapas, nombres de banderas y pueblos, nombres de los asientos, misiones sueltas y descripciones de los sonidos) con su traducción al inglés: {"textos": {"texto en español": "text in English"}}. La campaña y las frases no hacen falta, porque ya se escriben en los dos idiomas.
+
+13. Este LEEME.txt y LEEME_en.txt
+Lo que se lee en el menú Mods.
+
+Cómo comprobarlo todo: abre el juego, entra en Mods (tiene que salir activo), mira data\logs\sesion.log por si algún JSON tiene un error, juega los mapas en Partida rápida eligiendo la época El Archipiélago de Ceniza, la campaña en Campañas y las misiones en Misiones.
+
+Licencia: textos, datos, sonidos generados y música de este mod, CC BY 4.0. Las voces, cuando se generen con el modelo Phonon, tendrán licencia CC BY-NC 4.0 (uso no comercial).
+
+
+TERCERA PARTE: NOVEDADES DE LA 1.4.0
+
+La versión 1.1 del mod usa los sistemas nuevos de Frente Sonoro 1.4.0. Todo está en JSON: no hace falta programar nada. Como el mundo es inventado, también lo son las fechas, los rangos y los lugares secretos.
+
+Lo que trae:
+- Un comandante distinto para cada ejército. La Liga pide la andanada de los viejos cañones de borda del Cormorán (pocos proyectiles y muy repartidos), la pasada del hidroavión Pelícano para el reconocimiento, una barca de pescadores con munición y, como refuerzos, a las cofradías de las otras islas, que acuden cuando suena la campana de niebla. Korvan pide el obús de costa Martillo (obuses pesados con su propio estampido), un dirigible de observación que tarda en llegar pero ve muy lejos, fardos de munición lanzados desde el dirigible y una legión de reserva del continente. Los dos bandos usan botes de humo de brea.
+- Dos tiempos nuevos: la lluvia de ceniza (suena como la niebla y quita mucha vista, pero se oye todo) y el temporal del sur (suena como la tormenta y tapa los pasos y los disparos lejanos). Los cinco mapas tienen clima cambiante: ceniza en Isla Tizón, temporal en la Caldera de Brasa, niebla en Puerto Salmuera, lluvia en los Altos de Grisal.
+- Una obra propia: la barricada de redes y toneles, que construyen los ingenieros junto a los sacos terreros, la alambrada y los nidos de serie.
+- Zonas con nombre y descripción en los cinco mapas (se oyen al entrar en ellas y con Mayúsculas+L): la Lonja Vieja, la Plaza de la Campana, la Laguna de las Sargas, el Depósito de Hidrógeno, el Campo de Géiseres, el Puente Colgante, la Batería del Brasero y un sitio nuevo en cada mapa (el callejón de las cuerdas, la playa de las tortugas, la caseta del piloto, la cornisa del viento y el polvorín de la batería).
+- Un lugar secreto en cada mapa (la campana de niebla, la tortuga de piedra, el géiser de la Madre, el nudo de la abuela Grisal y la campana hundida) y el aniversario de cada batalla, con fechas del calendario inventado de las islas: la Madre Ceniza despertó un 14 de marzo de 1946 y la guerra de la campaña es del año siguiente (Puerto Salmuera, 2 de abril de 1947; Sarga, 19 de mayo; Isla Tizón, 8 de junio; la Caldera de Brasa, 30 de julio; los Altos de Grisal, 23 de septiembre).
+- Una operación encadenada, «Las islas libres»: la Liga pasa al ataque en cuatro días, de Puerto Salmuera a los Arrecifes de Sarga, a Isla Tizón y a la Caldera de Brasa. El refuerzo de la Liga son los hidroaviones Albatros en picado, con su silbato; el de Korvan, un dirigible Leviatán con la bodega llena de bombas.
+- Rangos inventados: en la Liga, de grumete a comodoro de las Islas; en Korvan, de legionario a prefecto.
+- Dos eventos de la comunidad: el Día de la Madre Ceniza (14 de marzo) y la noche de la campana (2 de abril).
+- Cinco términos nuevos en el glosario militar: cofradía, mástil de amarre, hidrógeno, golpear y retirarse, y bufador.
+
+Cómo está hecho (sigue la numeración de la segunda parte):
+
+1. datos\comandante.json. No repite las habilidades de serie: solo dice lo que cambia. «por_era», «ceniza», cambia el humo para los dos ejércitos de la época. «por_nacion» cambia una habilidad solo para un ejército: «liga_islas» y «korvan», cada uno con su «artilleria», «reconocimiento», «suministros» y «refuerzos». En cada una se puede cambiar «nombre», «descripcion», los números («coste», «recarga», «retraso», «proyectiles», «dispersion», «radio», «daño»), «arma» (el arma cuya explosión suena: ac_obus_martillo para Korvan) y «sonido» (la clave que se oye: ac_canon_martillo para la salida del obús, ac_motor_pelicano y ac_motor_dirigible para los aviones, ac_motor_espadarte para la barca, ac_campana_niebla y clamor_korvan para los refuerzos). Con null se quita una habilidad y una habilidad nueva lleva «como» (artilleria, humo, reconocimiento, suministros o refuerzos). Como los cambios van por época y por ejército, el mod no cambia la radio de las batallas de serie.
+
+2. datos\clima.json. Dos estados nuevos en «estados»: «lluvia_de_ceniza», con «como»: "niebla", y «temporal», con «como»: "tormenta". «como» dice a qué estado de serie suena y qué tapa; «vista» y «oido» multiplican lo que ven y oyen bots y jugador; «barro» es el barro que deja por minuto, «frena» lo que frena a los vehículos de tierra, «nombre» cómo se dice y «aviso» lo que se oye cuando llega.
+
+3. datos\logistica.json. Un tipo de obra nuevo en «obras», «tipos»: ac_barricada_redes, con su nombre, coste, segundos, tamaño («radio» y «alto») y sonido. Se suma a los de serie. Cada mapa dice qué obras construyen sus ingenieros con «tipos_obra»: ["sacos", "ac_barricada_redes", "alambrada", "nido"].
+
+4. Las fichas de mapas\*.json tienen campos nuevos:
+- «zonas»: una lista. Una zona sin «x» ni «y» solo pone la descripción a las zonas que el generador ya llama así (las banderas y los pueblos), por ejemplo {"nombre": "La Lonja Vieja", "descripcion": "..."}. Una zona con «x», «y» (metros desde la esquina del mapa), «radio» y «ambiente» es un sitio nuevo, como el callejón de las cuerdas.
+- «secretos»: [{"tipo": "lugar", "cerca": "La Torre del Faro", "nombre": "...", "texto": "..."}]. El generador lo pone a unos metros de la bandera que dice «cerca».
+- «aniversario»: la fecha de la batalla, "1947-04-02".
+- «clima»: {"dinamico": true, "inicial": "lluvia_de_ceniza", "estados": {"lluvia_de_ceniza": 4, "viento": 2, "despejado": 1}}; los números son lo probable que es cada estado.
+- «tipos_obra», explicado arriba.
+
+5. operaciones\ac_las_islas_libres.json. Una operación: «id», «orden», «nombre», «guerra» ("ceniza"), «descripcion», «narracion», «tickets», «batallones» (los intentos del atacante), «clima_dinamico», «fases» (cada una con «mapa», «nombre», «narracion», «hora» y «clima»; aquí la Liga es el bando A en los cinco mapas, así que no hace falta «invertir»), «refuerzos» para A y B, «final_A», «final_B» y «bandos». Cada refuerzo lleva su «sonido» (ac_silbato_albatros, ac_motor_dirigible), «alfombra» (true: una línea de bombas), «arma» (ac_granada_lata: los Albatros sueltan latas explosivas) e «impactos». Se juega en el menú Operaciones.
+
+6. datos\progresion.json. «rangos»: cada ejército con sus nueve rangos, del más bajo al más alto.
+
+7. datos\eventos.json. «eventos»: una lista con «id», «nombre» en los dos idiomas, «fecha» (mes y día), «mapa» y «multiplicador» de experiencia. Se añaden a los de serie por id.
+
+8. datos\glosario.json. «terminos»: cada término con su «id» y sus textos en español («termino», «definicion», «ejemplo») y en inglés («term», «definition», «example»). Se añaden al glosario de Aprender y ayuda.
+
+Los textos nuevos en español (zonas, secretos, habilidades, los dos tiempos, la obra y la operación) tienen su traducción en idiomas\en\textos.json; el glosario y los eventos ya se escriben en los dos idiomas. Este mod no añade sonidos ni frases de voz nuevas: usa los suyos y los de serie.

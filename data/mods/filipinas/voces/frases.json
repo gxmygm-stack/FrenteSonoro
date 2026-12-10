@@ -1,0 +1,60 @@
+{
+ "_info": "Frases nuevas del mod «Las islas de la promesa». Las grabaciones irán en voces/<idioma>/<voz>/<clave>.ogg; la narración de la campaña, en voces/<idioma>/narrador/.",
+ "frases": {
+  "filipinas_tagalo_adelante": {
+   "grupo": "grito",
+   "es": "¡Sulong! ¡Adelante!",
+   "en": "Sulong! Forward!"
+  },
+  "filipinas_aguantad_la_linea": {
+   "grupo": "orden",
+   "es": "¡Aguantad la línea! Nadie se mueve de su pozo.",
+   "en": "Hold the line! Nobody leaves his foxhole."
+  },
+  "filipinas_sin_municion_stokes": {
+   "grupo": "grito",
+   "es": "¡Otra que no estalla! Pasadme la siguiente.",
+   "en": "Another dud! Pass me the next one."
+  },
+  "filipinas_al_tunel": {
+   "grupo": "grito",
+   "es": "¡Bombarderos! ¡Todos al túnel!",
+   "en": "Bombers! Everyone into the tunnel!"
+  },
+  "filipinas_bancas": {
+   "grupo": "radio",
+   "es": "Las bancas esperan en la orilla. Cruzamos al anochecer.",
+   "en": "The bancas are waiting on the shore. We cross at nightfall."
+  },
+  "filipinas_emboscada_quietos": {
+   "grupo": "orden",
+   "es": "Quietos. Nadie dispara hasta que pase el oficial.",
+   "en": "Stay still. Nobody fires until the officer has passed."
+  },
+  "filipinas_radio_submarino": {
+   "grupo": "radio",
+   "es": "Mensaje del submarino: llegan armas y medicinas en la próxima luna nueva.",
+   "en": "Message from the submarine: weapons and medicine arrive at the next new moon."
+  },
+  "filipinas_carretas": {
+   "grupo": "orden",
+   "es": "¡Subid a los que no puedan andar a las carretas! ¡Despacio, con cuidado!",
+   "en": "Put the ones who can't walk on the carts! Slowly, carefully!"
+  },
+  "filipinas_puente_cabu": {
+   "grupo": "radio",
+   "es": "Aquí la guerrilla en el puente del Cabu. No pasará nadie.",
+   "en": "Guerrillas at the Cabu bridge. Nobody gets across."
+  },
+  "filipinas_civiles": {
+   "grupo": "orden",
+   "es": "¡Hay civiles en el edificio! Nada de granadas, entramos a mano.",
+   "en": "There are civilians in the building! No grenades, we go in by hand."
+  },
+  "filipinas_he_vuelto": {
+   "grupo": "mando",
+   "es": "Pueblo de Filipinas: hemos vuelto. Uníos a nosotros.",
+   "en": "People of the Philippines: we have returned. Rally to us."
+  }
+ }
+}

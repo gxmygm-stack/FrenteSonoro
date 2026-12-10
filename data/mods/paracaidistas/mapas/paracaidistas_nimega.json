@@ -1,0 +1,93 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "paracaidistas_nimega",
+ "orden": 303,
+ "nombre": "Nimega y su puente",
+ "descripcion": "20 de septiembre de 1944. Market Garden: los paracaidistas de la 82.ª cruzan el Waal en botes de lona a plena luz del día para tomar por detrás el gran puente de Nimega.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "puerto",
+ "paisaje": "ruinas",
+ "tamano": 1200,
+ "semilla": 92044,
+ "relieve": 0.2,
+ "num_banderas": 7,
+ "num_pueblos": 2,
+ "vegetacion": 0.35,
+ "aviacion": true,
+ "armada": true,
+ "blindados": true,
+ "nombres_banderas": [
+  "Central eléctrica",
+  "Orilla norte del Waal",
+  "Fuerte Hof van Holland",
+  "Puente del ferrocarril",
+  "Valkhof",
+  "Parque Hunner",
+  "Puente de la carretera"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Paracaidistas estadounidenses",
+   "nacion": "paracaidistas_eeuu",
+   "vehiculos": {
+    "tanque": "sherman_firefly"
+   }
+  },
+  "B": {
+   "nombre": "Alemania",
+   "nacion": "alemania"
+  }
+ },
+ "nombres_pueblos": [
+  "Nimega",
+  "Lent"
+ ],
+ "aniversario": "1944-09-20",
+ "clima": {
+  "dinamico": true,
+  "inicial": "despejado",
+  "estados": {
+   "despejado": 3,
+   "lluvia": 1,
+   "niebla": 1,
+   "viento_de_salto": 1
+  }
+ },
+ "zonas": [
+  {
+   "nombre": "Orilla norte del Waal",
+   "descripcion": "La orilla donde desembarcaron los botes de lona. Detrás del dique esperan las ametralladoras alemanas."
+  },
+  {
+   "nombre": "Fuerte Hof van Holland",
+   "descripcion": "Un viejo fuerte de ladrillo rodeado de un foso, en la orilla norte, cerca del puente del ferrocarril."
+  },
+  {
+   "nombre": "Valkhof",
+   "descripcion": "Un parque en una colina con restos de un castillo, junto al extremo sur del puente de la carretera."
+  },
+  {
+   "nombre": "Puente de la carretera",
+   "descripcion": "Un gran puente de arco sobre el Waal. Los alemanes no llegaron a volarlo: los carros británicos lo cruzaron al anochecer del 20 de septiembre."
+  },
+  {
+   "nombre": "El cruce del Waal",
+   "x": 584,
+   "y": 515,
+   "radio": 45,
+   "ambiente": "puerto",
+   "descripcion": "Cuatrocientos metros de agua y corriente bajo el fuego. Los paracaidistas remaban con las culatas de los fusiles."
+  }
+ ],
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Orilla norte del Waal",
+   "nombre": "El monumento del cruce",
+   "texto": "En la orilla norte del Waal hay un monumento a los paracaidistas de la 82 que cruzaron el río a plena luz del día en botes de lona."
+  }
+ ]
+}

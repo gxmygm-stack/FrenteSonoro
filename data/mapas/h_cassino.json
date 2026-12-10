@@ -1,0 +1,54 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_cassino",
+ "orden": 119,
+ "nombre": "Monte Cassino",
+ "descripcion": "Invierno y primavera de 1944. La abadía en lo alto, el pueblo en ruinas y el río Rápido: cuatro batallas para abrir el camino a Roma.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "montana",
+ "tamano": 1400,
+ "semilla": 6802,
+ "relieve": 0.9,
+ "num_banderas": 6,
+ "num_pueblos": 2,
+ "vegetacion": 0.3,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "El río Rápido",
+  "Cassino",
+  "La cota 593",
+  "La Colina del Calvario",
+  "La cota del Monasterio",
+  "La abadía"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Reino Unido",
+   "nacion": "reino_unido"
+  },
+  "B": {
+   "nombre": "Alemania",
+   "nacion": "alemania"
+  }
+ },
+ "nombres_pueblos": [
+  "Cassino",
+  "Caira"
+ ],
+ "nombre_volcan": "Monte Cassino",
+ "aniversario": "1944-01-17",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "La abadía",
+   "nombre": "Las ruinas de la abadía",
+   "texto": "El monasterio fue bombardeado y sus ruinas se convirtieron en una fortaleza."
+  }
+ ]
+}

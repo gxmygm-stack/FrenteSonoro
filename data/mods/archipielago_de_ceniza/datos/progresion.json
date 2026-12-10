@@ -1,0 +1,27 @@
+{
+ "_info": "Rangos inventados de los dos ejércitos del mod (1.4.0), del más bajo al más alto.",
+ "rangos": {
+  "liga_islas": [
+   "Grumete",
+   "Marinero",
+   "Remero mayor",
+   "Contramaestre",
+   "Patrón de bote",
+   "Piloto de la Liga",
+   "Patrón mayor",
+   "Capitán de flotilla",
+   "Comodoro de las Islas"
+  ],
+  "korvan": [
+   "Legionario",
+   "Legionario de primera",
+   "Decurión",
+   "Sargento de legión",
+   "Brigada",
+   "Alférez de legión",
+   "Centurión",
+   "Tribuno",
+   "Prefecto"
+  ]
+ }
+}

@@ -1,0 +1,1094 @@
+{
+ "formato": 1,
+ "id": "ww2_uk",
+ "orden": 12,
+ "guerra": "segunda_guerra",
+ "nacion": "reino_unido",
+ "nombre": {
+  "es": "Ratas del desierto, tigres de la selva",
+  "en": "Desert Rats, Jungle Tigers"
+ },
+ "descripcion": {
+  "es": "Del puerto sitiado de Tobruk a la selva de Nueva Guinea, de El Alamein a Monte Cassino, de las colinas de Kohima a los brezales de Arnhem. Cinco soldados del Reino Unido y de la Commonwealth, un inglés de Liverpool, un australiano de Queensland, un maorí de Nueva Zelanda, un suboficial de la India y un teniente canadiense, cuyos caminos se cruzan en tres continentes.",
+  "en": "From besieged Tobruk to the jungle of New Guinea, from El Alamein to Monte Cassino, from the hills of Kohima to the heaths of Arnhem. Five soldiers of Britain and the Commonwealth, an Englishman from Liverpool, an Australian from Queensland, a Māori from New Zealand, an Indian NCO and a Canadian lieutenant, whose paths cross on three continents."
+ },
+ "personajes": [
+  {
+   "id": "pryce",
+   "nombre": "Sargento Harry Pryce",
+   "descripcion": {
+    "es": "Protagonista. Estibador del puerto de Liverpool. Llega a Tobruk con la 70.ª División británica y acaba en las colinas de Kohima. Seco y responsable, escribe a todos y guarda cada carta que recibe.",
+    "en": "Protagonist. A Liverpool docker. He reaches Tobruk with the British 70th Division and ends up in the hills of Kohima. Dry and dependable, he writes to everyone and keeps every letter he receives."
+   }
+  },
+  {
+   "id": "kearney",
+   "nombre": "Cabo Jack Kearney",
+   "descripcion": {
+    "es": "Cortador de caña de Queensland, de la 9.ª División australiana. Una rata de Tobruk que bromea con todo; la selva de Nueva Guinea le enseñará a callar.",
+    "en": "A cane cutter from Queensland, of the Australian 9th Division. A Rat of Tobruk who jokes about everything; the New Guinea jungle will teach him silence."
+   }
+  },
+  {
+   "id": "parata",
+   "nombre": "Soldado Wiremu Parata",
+   "descripcion": {
+    "es": "Maorí de la costa este de la Isla Norte, del 28.º Batallón Maorí neozelandés. Canta, conoce las estrellas y nombra a sus muertos uno a uno, como le enseñaron sus mayores.",
+    "en": "A Māori from the East Coast of the North Island, of New Zealand's 28th Māori Battalion. He sings, knows the stars, and names his dead one by one, as his elders taught him."
+   }
+  },
+  {
+   "id": "singh",
+   "nombre": "Havildar Bhagwan Singh",
+   "descripcion": {
+    "es": "Sargento del 4.º Batallón del 6.º Regimiento de Fusileros de Rajputana, en la 4.ª División india. Hijo y nieto de soldados, sereno y de pocas palabras. Escribe cada semana a su hija Kamla, que aprende a leer para leer sus cartas.",
+    "en": "A havildar, or sergeant, of the 4th Battalion, 6th Rajputana Rifles, in the 4th Indian Division. Son and grandson of soldiers, calm and sparing with words. He writes every week to his daughter Kamla, who is learning to read so she can read his letters."
+   }
+  },
+  {
+   "id": "belanger",
+   "nombre": "Teniente Luc Bélanger",
+   "descripcion": {
+    "es": "Oficial canadiense francófono de Trois-Rivières, prestado al ejército británico en el programa Canloan. Habla francés con los civiles de Normandía y lleva siempre una armónica en el bolsillo.",
+    "en": "A French-speaking Canadian officer from Trois-Rivières, lent to the British Army under the Canloan scheme. He talks to the Norman civilians in French and always carries a harmonica in his pocket."
+   }
+  }
+ ],
+ "prologo": {
+  "es": "Escucha. Un destructor entra de noche en el puerto de Tobruk con las luces apagadas. Las máquinas trabajan despacio, el casco roza los restos de barcos hundidos y, en el muelle, alguien grita en voz baja que se den prisa. Hay que descargar antes de que lleguen los bombarderos.\nEs octubre de mil novecientos cuarenta y uno. El sargento Harry Pryce, estibador de Liverpool, baja por la pasarela con el petate al hombro. Viene con la 70.ª División británica a relevar a los australianos, que llevan seis meses sitiados en este puerto del desierto.\nEn el muelle le espera un cabo flaco, quemado por el sol, con el sombrero de ala ladeado. «Jack Kearney, novena australiana. Bienvenido a Tobruk, sargento. Aquí hay tres cosas: moscas, polvo y alemanes. Las moscas son lo peor.»\nHarry se ríe por primera vez en semanas.\nLejos de allí, en Egipto, un joven maorí, Wiremu Parata, cava trincheras en la arena con el 28.º Batallón neozelandés y canta por las noches para no pensar en el mar de su casa. En el desierto occidental, el havildar Bhagwan Singh, de la 4.ª División india, escribe a su hija una carta que ella todavía no sabe leer. Y en Trois-Rivières, en Canadá, un estudiante llamado Luc Bélanger se alista sin saber que acabará luchando con otro ejército y en otra lengua.\nNinguno conoce a los demás. Durante cuatro años, sus caminos se cruzarán en tres continentes: desierto, selva, montaña y ciudades en ruinas.\nEsta es su historia. Y la de los que no volvieron.",
+  "en": "Listen. A destroyer slips into Tobruk harbour at night with all lights out. The engines turn slowly, the hull scrapes the wrecks of sunken ships, and on the quay someone hisses at them to hurry. The unloading has to be done before the bombers arrive.\nIt is October, nineteen forty-one. Sergeant Harry Pryce, a Liverpool docker, comes down the gangway with his kitbag on his shoulder. He is with the British 70th Division, sent to relieve the Australians who have been besieged in this desert port for six months.\nWaiting on the quay is a thin, sunburnt corporal with his slouch hat cocked to one side. “Jack Kearney, Australian Ninth. Welcome to Tobruk, Sarge. There are three things here: flies, dust and Germans. The flies are the worst.”\nHarry laughs for the first time in weeks.\nFar away, in Egypt, a young Māori, Wiremu Parata, is digging trenches in the sand with the New Zealand 28th Battalion and sings at night so as not to think about the sea at home. In the Western Desert, Havildar Bhagwan Singh of the 4th Indian Division is writing his daughter a letter she cannot yet read. And in Trois-Rivières, in Canada, a student called Luc Bélanger enlists without knowing he will end up fighting with another army and in another language.\nNone of them knows the others. For four years their paths will cross on three continents: desert, jungle, mountain and cities in ruins.\nThis is their story. And the story of those who did not come back."
+ },
+ "epilogo": {
+  "es": "Septiembre de mil novecientos cuarenta y cinco. La guerra ha terminado en Europa y en Asia. En la cubierta de un transporte que navega hacia Inglaterra, el sargento Harry Pryce abre una lata de galletas donde guarda las cartas de cuatro años. El mar suena como en Tobruk, aquella primera noche: un roce largo y tranquilo.\nLa primera es de Jack Kearney, desde Queensland. Letra torcida, como siempre. «La malaria me visita cada pocos meses, como una suegra. He vuelto a la caña. Cuando corto, pienso en Kokoda y me callo. Tú ya sabes de qué hablo.»\nLa segunda llega de Italia, de Wiremu Parata. «Terminamos en Trieste. He cantado para los que se quedaron en el desierto y en Cassino. En mi pueblo los nombraremos uno a uno, para que no se pierdan.»\nLa tercera viene de Grecia, donde sigue destinada la división de Bhagwan Singh, escrita en un inglés cuidadoso. «Kamla me ha escrito su primera carta ella sola. Dice que me lee en voz alta todas las noches. Le he prometido volver pronto.»\nLa última es de Luc Bélanger. Cruzó el Rin de vuelta en una barca, bajo la lluvia, la última noche de Arnhem. «Me han regalado una armónica nueva. He aprendido dos canciones. Una es triste. La otra, no.»\nHarry guarda las cartas. En Kohima dejó a muchos compañeros, en una ladera donde antes había una pista de tenis. Allí, sobre una piedra, un epitafio pide a quien vuelva a casa que hable de ellos.\nHarry mira el mar y empieza a escribir. Una carta para cada uno. Hablará de ellos. Es lo menos que puede hacer.",
+  "en": "September, nineteen forty-five. The war is over in Europe and in Asia. On the deck of a troopship bound for England, Sergeant Harry Pryce opens a biscuit tin where he keeps four years of letters. The sea sounds the way it did at Tobruk that first night: a long, calm hiss.\nThe first is from Jack Kearney, in Queensland. Crooked handwriting, as always. “The malaria drops in every few months, like a mother-in-law. I'm back on the cane. When I'm cutting I think about Kokoda and go quiet. You know what I mean.”\nThe second comes from Italy, from Wiremu Parata. “We finished up in Trieste. I've sung for the ones we left in the desert and at Cassino. Back home we'll name them one by one, so they don't get lost.”\nThe third comes from Greece, where Bhagwan Singh's division is still posted, written in careful English. “Kamla wrote her first letter to me all by herself. She says she reads mine aloud every night. I have promised to come home soon.”\nThe last is from Luc Bélanger. He crossed back over the Rhine in a boat, in the rain, on the last night at Arnhem. “Someone gave me a new harmonica. I've learned two songs. One is sad. The other isn't.”\nHarry puts the letters away. At Kohima he left many comrades, on a hillside where there used to be a tennis court. There, on a stone, an epitaph asks those who go home to speak of them.\nHarry looks at the sea and begins to write. One letter for each of them. He will speak of them. It is the least he can do."
+ },
+ "misiones": [
+  {
+   "formato": 1,
+   "id": "ww2_uk_1",
+   "nombre": {
+    "es": "La noche de Pascua",
+    "en": "Easter Night"
+   },
+   "plantilla": "supervivencia",
+   "mapa": "h_tobruk",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_tobruk",
+    "orden": 115,
+    "nombre": "Tobruk",
+    "descripcion": "1941. Las «ratas de Tobruk» aguantan meses de asedio en el desierto libio.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "desierto",
+    "paisaje": "",
+    "tamano": 1400,
+    "semilla": 5879,
+    "relieve": 0.3,
+    "num_banderas": 5,
+    "num_pueblos": 2,
+    "vegetacion": 0.2,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "El puerto",
+     "El perímetro R33",
+     "La cota de Ras el Madauar",
+     "El Adem",
+     "Bir el Gubi"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Alemania",
+      "nacion": "alemania",
+      "vehiculos": {
+       "tanque": "panzer_iii"
+      }
+     },
+     "B": {
+      "nombre": "Reino Unido",
+      "nacion": "reino_unido",
+      "vehiculos": {
+       "tanque": "matilda_ii"
+      }
+     }
+    },
+    "nombres_pueblos": [
+     "Tobruk",
+     "El Adem"
+    ]
+   },
+   "equipo_jugador": "B",
+   "dificultad": "facil",
+   "bots": {
+    "B": 9,
+    "A": 7
+   },
+   "tickets": {
+    "B": 210,
+    "A": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "sobrevivir",
+     "segundos": 240
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 20
+    }
+   ],
+   "semilla": 34001,
+   "briefing": {
+    "es": "Tobruk, noche de Pascua de 1941. La 9.ª División australiana defiende el perímetro del puerto sitiado. Resiste en tus posiciones las oleadas de infantería alemana que entran por la brecha y abate a todos los atacantes que puedas. Deja que los tanques sigan hacia la artillería: tu trabajo es la infantería que los acompaña.",
+    "en": "Tobruk, Easter night 1941. The Australian 9th Division is defending the perimeter of the besieged port. Hold your positions against the waves of German infantry coming through the gap and bring down as many attackers as you can. Let the tanks roll on towards the artillery: your job is the infantry that follows them."
+   },
+   "hora": "noche",
+   "clima": "viento",
+   "capitulo": {
+    "es": "Capítulo 1",
+    "en": "Chapter 1"
+   },
+   "narracion_inicio": {
+    "es": "Noche del trece de abril de mil novecientos cuarenta y uno. Mañana es Domingo de Pascua. El viento del desierto arrastra arena que se mete en los ojos, en la boca y en los cerrojos de los fusiles. Desde la oscuridad llega un ruido de palas y picos: los alemanes están abriendo un paso en la alambrada del perímetro, cerca del puesto R33.\nEl cabo Jack Kearney, de la 9.ª División australiana, escupe arena y aprieta su Lee-Enfield. Tobruk está sitiado desde hace tres días. Al otro lado de la alambrada esperan el Afrika Korps de Rommel y sus aliados italianos.\nEn el batallón vecino, el 2/17.º, un cabo llamado John Edmondson ha salido con un puñado de hombres a la bayoneta contra la infantería que se cuela por la brecha. Desde aquí se oyen los gritos.\nEl teniente pasa agachado entre los pozos de tirador. «Si entran los tanques, dejadlos pasar. De ellos se encarga la artillería. Vosotros, la infantería que viene detrás. Que no pase ni uno.»\nJack se encaja el sombrero. «Dejar pasar a un tanque. Nunca me habían pedido algo tan fácil y tan difícil a la vez.»\nEl viento arrecia. Ya se oyen los motores.",
+    "en": "The night of the thirteenth of April, nineteen forty-one. Tomorrow is Easter Sunday. The desert wind drives sand into eyes, mouths and rifle bolts. Out of the darkness comes the sound of picks and shovels: the Germans are cutting a gap in the perimeter wire near Post R33.\nCorporal Jack Kearney of the Australian 9th Division spits out sand and grips his Lee-Enfield. Tobruk has been under siege for three days. Beyond the wire wait Rommel's Afrika Korps and its Italian allies.\nIn the neighbouring battalion, the 2/17th, a corporal named John Edmondson has gone out with a handful of men and fixed bayonets against the infantry slipping through the gap. The shouting carries all the way here.\nThe lieutenant moves crouching between the weapon pits. “If the tanks come in, let them through. The artillery will deal with them. You deal with the infantry behind them. Not one gets past.”\nJack jams on his hat. “Let a tank go by. Never been asked to do anything so easy and so hard at the same time.”\nThe wind rises. The engines can already be heard."
+   },
+   "narracion_fin": {
+    "es": "Al amanecer, los tanques alemanes que entraron por la brecha se topan con los cañones británicos disparando a bocajarro y dan media vuelta. Su infantería no ha conseguido seguirlos. El perímetro aguanta. A mediodía, Jack se entera de que el cabo Edmondson ha muerto de sus heridas; dicen que le darán la Cruz Victoria. Jack pasa el día callado en el fondo de su pozo. Por la radio, una emisora enemiga llama ratas a los sitiados. A Jack le hace gracia. «Ratas, pues. Ratas de Tobruk.»",
+    "en": "At dawn, the German tanks that came through the gap run into British guns firing over open sights and turn back. Their infantry never managed to follow. The perimeter holds. At midday Jack learns that Corporal Edmondson has died of his wounds; they say he will get the Victoria Cross. Jack spends the day silent at the bottom of his pit. On the radio, an enemy station calls the besieged men rats. Jack finds that funny. “Rats it is, then. Rats of Tobruk.”"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "ww2_uk_2",
+   "nombre": {
+    "es": "Ratas en tierra de nadie",
+    "en": "Rats in No Man's Land"
+   },
+   "plantilla": "emboscada",
+   "mapa": "h_tobruk",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_tobruk",
+    "orden": 115,
+    "nombre": "Tobruk",
+    "descripcion": "1941. Las «ratas de Tobruk» aguantan meses de asedio en el desierto libio.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "desierto",
+    "paisaje": "",
+    "tamano": 1400,
+    "semilla": 5879,
+    "relieve": 0.3,
+    "num_banderas": 5,
+    "num_pueblos": 2,
+    "vegetacion": 0.2,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "El puerto",
+     "El perímetro R33",
+     "La cota de Ras el Madauar",
+     "El Adem",
+     "Bir el Gubi"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Alemania",
+      "nacion": "alemania",
+      "vehiculos": {
+       "tanque": "panzer_iii"
+      }
+     },
+     "B": {
+      "nombre": "Reino Unido",
+      "nacion": "reino_unido",
+      "vehiculos": {
+       "tanque": "matilda_ii"
+      }
+     }
+    },
+    "nombres_pueblos": [
+     "Tobruk",
+     "El Adem"
+    ]
+   },
+   "equipo_jugador": "B",
+   "dificultad": "facil",
+   "bots": {
+    "B": 10,
+    "A": 8
+   },
+   "tickets": {
+    "B": 210,
+    "A": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "llegar",
+     "bandera": 2,
+     "radio": 30
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 6
+    },
+    {
+     "tipo": "sobrevivir",
+     "segundos": 90
+    }
+   ],
+   "semilla": 34002,
+   "hora": "noche",
+   "clima": "despejado",
+   "clase_recomendada": "apoyo",
+   "briefing": {
+    "es": "Tobruk, octubre de 1941. Las patrullas nocturnas dominan la tierra de nadie del perímetro. Llega sin ser visto al camino de la cota de Ras el Madauar, tiende la emboscada a la patrulla alemana y aguanta su reacción antes de volver a las líneas. No abras fuego hasta tenerlos cerca.",
+    "en": "Tobruk, October 1941. Night patrols rule the no man's land around the perimeter. Reach the track by Ras el Madauar hill unseen, ambush the German patrol and hold out against their response before heading back to the lines. Don't open fire until they are close."
+   },
+   "capitulo": {
+    "es": "Capítulo 2",
+    "en": "Chapter 2"
+   },
+   "narracion_inicio": {
+    "es": "Octubre de mil novecientos cuarenta y uno. La noche del desierto es fría y tan silenciosa que se oye el roce de un saco terrero al otro lado de la alambrada. Las estrellas parecen muy cerca. La luna todavía no ha salido.\nLos australianos se marchan de Tobruk poco a poco, en los destructores nocturnos. Antes de irse, enseñan a los recién llegados de la 70.ª División británica el oficio que mejor dominan: patrullar de noche la tierra de nadie.\nJack Kearney se ha ennegrecido la cara con corcho quemado. Harry Pryce lo imita, torpe. «¿Y esto para qué, cabo?»\n«Para que no te brille la cara, sargento. Hay una patrulla alemana que pasa cada dos noches por el camino de la cota de Ras el Madauar. Hoy la estaremos esperando.»\nHarry revisa su subfusil Thompson y los cargadores. Se le seca la garganta. En los muelles de Liverpool, de noche, solo se oían las grúas y las gaviotas.\nJack le da una palmada. «Calcetines encima de las botas. Nada de fumar. Cuando yo dispare, disparas tú. Y después, a casa, rápido, que con las prisas ellos también se equivocan.»",
+    "en": "October, nineteen forty-one. The desert night is cold and so quiet you can hear a sandbag shift on the other side of the wire. The stars seem very close. The moon has not yet risen.\nThe Australians are leaving Tobruk a few at a time, on the night destroyers. Before they go, they teach the newcomers of the British 70th Division the trade they know best: patrolling no man's land at night.\nJack Kearney has blackened his face with burnt cork. Harry Pryce copies him, clumsily. “And what's this for, Corporal?”\n“So your face doesn't shine, Sarge. There's a German patrol that comes along the track by Ras el Madauar hill every other night. Tonight we'll be waiting for it.”\nHarry checks his Thompson submachine gun and its magazines. His throat goes dry. On the Liverpool docks at night there was nothing but cranes and gulls.\nJack claps him on the shoulder. “Socks over your boots. No smoking. When I fire, you fire. Then home, quick, because when they're rushing they make mistakes too.”"
+   },
+   "narracion_fin": {
+    "es": "Vuelven antes de que salga la luna, de uno en uno, por el paso señalado en la alambrada. Todos. Harry se deja caer en la trinchera con las piernas temblando, y Jack le ofrece la cantimplora. «Bien hecho, inglés. Ya eres una rata.» Semanas después, en la ruptura del cerco, una esquirla alcanza a Jack en el hombro y lo evacúan en barco. Se despiden en el muelle. «Escríbeme, Harry. Yo escribo fatal, pero contesto.» Harry lo promete. Cumplirá.",
+    "en": "They come back before moonrise, one by one, through the marked gap in the wire. All of them. Harry drops into the trench with his legs shaking, and Jack offers him his water bottle. “Good work, Pom. You're a rat now.” Weeks later, during the break-out, a shell splinter catches Jack in the shoulder and he is evacuated by sea. They say goodbye on the quay. “Write to me, Harry. I write terribly, but I answer.” Harry promises. He will keep his word."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "ww2_uk_3",
+   "nombre": {
+    "es": "Tiradores en los árboles",
+    "en": "Snipers in the Trees"
+   },
+   "plantilla": "contrafrancotirador",
+   "mapa": "h_kokoda",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_kokoda",
+    "orden": 129,
+    "nombre": "Sendero de Kokoda",
+    "descripcion": "1942. Australianos y japoneses en un sendero de montaña por la selva de Nueva Guinea.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "selva",
+    "tamano": 1300,
+    "semilla": 5680,
+    "relieve": 1.0,
+    "num_banderas": 5,
+    "num_pueblos": 2,
+    "vegetacion": 1.0,
+    "aviacion": false,
+    "armada": false,
+    "blindados": false,
+    "nombres_banderas": [
+     "Kokoda",
+     "Isurava",
+     "La cresta de Brigade Hill",
+     "Ioribaiwa",
+     "Imita Ridge"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Japón",
+      "nacion": "japon"
+     },
+     "B": {
+      "nombre": "Reino Unido",
+      "nacion": "reino_unido"
+     }
+    },
+    "nombres_pueblos": [
+     "Kokoda",
+     "Isurava"
+    ]
+   },
+   "equipo_jugador": "B",
+   "dificultad": "normal",
+   "bots": {
+    "B": 10,
+    "A": 12
+   },
+   "tickets": {
+    "B": 150,
+    "A": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "contrafrancotirador",
+     "bandera": 2,
+     "cantidad": 3
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 2
+    }
+   ],
+   "semilla": 34003,
+   "clase_recomendada": "reconocimiento",
+   "hora": "dia",
+   "clima": "lluvia",
+   "briefing": {
+    "es": "Sendero de Kokoda, septiembre de 1942. Tiradores japoneses escondidos en los árboles tienen clavada a la 21.ª Brigada australiana en la cresta de Brigade Hill. Localízalos por el sonido de sus disparos, neutralízalos y asegura la cresta. La lluvia tapa muchos ruidos: escucha con atención.",
+    "en": "The Kokoda Track, September 1942. Japanese snipers hidden in the trees have the Australian 21st Brigade pinned down on Brigade Hill. Locate them by the sound of their shots, neutralise them and secure the ridge. The rain hides many sounds: listen carefully."
+   },
+   "capitulo": {
+    "es": "Capítulo 3",
+    "en": "Chapter 3"
+   },
+   "narracion_inicio": {
+    "es": "Nueva Guinea, septiembre de mil novecientos cuarenta y dos. Llueve todos los días. El sendero de Kokoda sube y baja por la cordillera de Owen Stanley entre raíces resbaladizas y barro hasta la rodilla. Se oye el agua por todas partes: en las hojas, en los arroyos, dentro de las botas. Y se oyen los pájaros, hasta que de pronto callan.\nJack Kearney se quedó en Tobruk hasta diciembre. La herida lo mandó a casa y, ya curado, lo destinaron al 2/14.º Batallón, que ahora retrocede por el sendero frente a las tropas japonesas del general Horii. En Isurava, hace pocos días, el batallón aguantó lo indecible; el soldado Bruce Kingsbury cayó allí cargando contra el enemigo con un fusil ametrallador Bren.\nAhora la 21.ª Brigada se ha atrincherado en una cresta cerca de Efogi. Pero los tiradores japoneses se esconden en las copas de los árboles y disparan sobre el sendero.\nUn porteador papú, descalzo y empapado, señala hacia arriba sin decir nada. Jack asiente. Ya no bromea tanto como en Tobruk.\n«Están en los árboles», susurra. «Escuchad. Cuando el eco viene de arriba, el tirador está arriba.»",
+    "en": "New Guinea, September, nineteen forty-two. It rains every day. The Kokoda Track climbs and drops across the Owen Stanley Range over slippery roots and knee-deep mud. Water can be heard everywhere: on the leaves, in the creeks, inside your boots. And you can hear the birds, until suddenly they go quiet.\nJack Kearney stayed in Tobruk until December. His wound sent him home and, once he had healed, he was posted to the 2/14th Battalion, which is now falling back along the track before General Horii's Japanese troops. At Isurava, a few days ago, the battalion endured the unendurable; Private Bruce Kingsbury fell there charging the enemy with a Bren gun.\nNow the 21st Brigade has dug in on a ridge near Efogi. But Japanese snipers are hiding in the treetops and firing down on the track.\nA Papuan carrier, barefoot and soaked, points upwards without a word. Jack nods. He doesn't joke the way he did at Tobruk.\n“They're in the trees,” he whispers. “Listen. When the echo comes from above, the sniper's above.”"
+   },
+   "narracion_fin": {
+    "es": "Los tiradores ya no disparan desde los árboles y la sección se aferra a la cresta. Pero esa misma tarde los japoneses rodean la posición por el flanco, y la brigada tiene que abrirse paso hacia atrás, por la selva, con los heridos. Los porteadores papúes los llevan en camillas por pendientes imposibles, sin quejarse. Jack ayuda a uno de ellos a subir una camilla y le pregunta su nombre. Se llama Bonu. «Para apuntarlo», le dice Jack. «Para que alguien lo sepa.»",
+    "en": "The snipers no longer fire from the trees, and the section clings to the ridge. But that same afternoon the Japanese work round the flank, and the brigade has to fight its way back through the jungle with its wounded. The Papuan carriers bear them on stretchers down impossible slopes without complaint. Jack helps one of them lift a stretcher and asks his name. It is Bonu. “So I can write it down,” Jack tells him. “So someone knows.”"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "ww2_uk_4",
+   "nombre": {
+    "es": "El piloto de la selva",
+    "en": "The Pilot in the Jungle"
+   },
+   "plantilla": "rescate",
+   "mapa": "h_kokoda",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_kokoda",
+    "orden": 129,
+    "nombre": "Sendero de Kokoda",
+    "descripcion": "1942. Australianos y japoneses en un sendero de montaña por la selva de Nueva Guinea.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "selva",
+    "tamano": 1300,
+    "semilla": 5680,
+    "relieve": 1.0,
+    "num_banderas": 5,
+    "num_pueblos": 2,
+    "vegetacion": 1.0,
+    "aviacion": false,
+    "armada": false,
+    "blindados": false,
+    "nombres_banderas": [
+     "Kokoda",
+     "Isurava",
+     "La cresta de Brigade Hill",
+     "Ioribaiwa",
+     "Imita Ridge"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Japón",
+      "nacion": "japon"
+     },
+     "B": {
+      "nombre": "Reino Unido",
+      "nacion": "reino_unido"
+     }
+    },
+    "nombres_pueblos": [
+     "Kokoda",
+     "Isurava"
+    ]
+   },
+   "equipo_jugador": "B",
+   "dificultad": "normal",
+   "bots": {
+    "B": 3,
+    "A": 9
+   },
+   "tickets": {
+    "B": 150,
+    "A": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "sigilo",
+     "bandera": 3,
+     "radio": 30
+    },
+    {
+     "tipo": "rescatar",
+     "bandera": 0,
+     "nombre_objetivo": "el piloto derribado",
+     "radio": 35
+    }
+   ],
+   "semilla": 34004,
+   "sigilo": true,
+   "guardias": true,
+   "alarma": "refuerzos",
+   "refuerzos": 4,
+   "hora": "noche",
+   "clase_recomendada": "comando",
+   "briefing": {
+    "es": "Sendero de Kokoda, septiembre de 1942. Un piloto australiano derribado se esconde tras las líneas japonesas. De noche y bajo la lluvia, pasa sin ser visto junto a Ioribaiwa, encuentra al piloto y tráelo de vuelta con vida. Es una misión de sigilo: si salta la alarma, llegarán refuerzos.",
+    "en": "The Kokoda Track, September 1942. A downed Australian pilot is hiding behind the Japanese lines. At night and in the rain, slip past Ioribaiwa unseen, find the pilot and bring him back alive. This is a stealth mission: if the alarm goes up, reinforcements will come."
+   },
+   "clima": "lluvia",
+   "capitulo": {
+    "es": "Capítulo 4",
+    "en": "Chapter 4"
+   },
+   "narracion_inicio": {
+    "es": "Imita Ridge, mediados de septiembre de mil novecientos cuarenta y dos. Es la última cresta antes de Port Moresby. Desde aquí, de noche, se adivinan las luces de la costa, y eso significa que ya no se puede retroceder más.\nLa lluvia golpea las hojas como mil tambores pequeños y apaga cualquier otro sonido. Esa es la ventaja de esta noche.\nHace dos días, un caza Kittyhawk australiano cayó en la selva al otro lado de las líneas japonesas. Un porteador ha traído la noticia: el piloto está vivo, con un brazo roto, escondido en una aldea del camino de Kokoda, y los japoneses buscan por los alrededores.\nEl capitán pide voluntarios. Jack levanta la mano antes de pensarlo. Está flaco, tiene fiebre a ratos y las piernas llenas de llagas. «Conozco el camino. Lo he andado hacia atrás. Ahora toca andarlo hacia delante.»\nBonu, el porteador de Brigade Hill, se ofrece a guiarlo. Jack recuerda su nombre; lo tiene apuntado en la libreta.\n«Primero pasaremos junto a Ioribaiwa, que ahora es suya», susurra Bonu. «Sin luz. Sin hablar.»",
+    "en": "Imita Ridge, mid-September, nineteen forty-two. It is the last ridge before Port Moresby. From here, at night, you can make out the lights of the coast, and that means there is no falling back any further.\nThe rain beats on the leaves like a thousand small drums and drowns every other sound. That is tonight's advantage.\nTwo days ago an Australian Kittyhawk fighter came down in the jungle on the far side of the Japanese lines. A carrier has brought word: the pilot is alive, with a broken arm, hiding in a village along the Kokoda trail, and the Japanese are searching the area.\nThe captain asks for volunteers. Jack raises his hand before he has time to think. He is thin, feverish at times, his legs covered in sores. “I know the way. I've walked it backwards. Time to walk it forwards.”\nBonu, the carrier from Brigade Hill, offers to guide him. Jack remembers his name; it is written in his notebook.\n“First we pass by Ioribaiwa, which is theirs now,” Bonu whispers. “No light. No talking.”"
+   },
+   "narracion_fin": {
+    "es": "Vuelven al amanecer con el piloto entre los dos, medio a hombros, medio a rastras. Es un muchacho de Perth que no deja de pedir perdón por las molestias. Bonu le cura las heridas con hojas y le canta en su lengua. Pocos días después, los japoneses, sin comida ni munición, empiezan a retirarse por el sendero; en noviembre, los australianos vuelven a entrar en Kokoda. Jack, temblando de malaria en un hospital de Port Moresby, escribe a Harry: «Esto no es Tobruk, amigo. Aquí el enemigo también es la montaña.»",
+    "en": "They come back at dawn with the pilot between them, half carried, half dragged. He is a lad from Perth who keeps apologising for the trouble. Bonu dresses his wounds with leaves and sings to him in his own language. A few days later the Japanese, out of food and ammunition, begin to withdraw along the track; in November the Australians re-enter Kokoda. Jack, shaking with malaria in a Port Moresby hospital, writes to Harry: “This isn't Tobruk, mate. Here the mountain is the enemy too.”"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "ww2_uk_5",
+   "nombre": {
+    "es": "La cresta de Miteiriya",
+    "en": "Miteiriya Ridge"
+   },
+   "plantilla": "cazacarros",
+   "mapa": "h_alamein",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_alamein",
+    "orden": 116,
+    "nombre": "El Alamein",
+    "descripcion": "Octubre de 1942. Montgomery contra Rommel: campos de minas, la cresta de Miteiriya y una noche de mil cañones.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "desierto",
+    "paisaje": "",
+    "tamano": 1800,
+    "semilla": 6637,
+    "relieve": 0.25,
+    "num_banderas": 6,
+    "num_pueblos": 1,
+    "vegetacion": 0.1,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "El jardín del diablo",
+     "La cresta de Miteiriya",
+     "Kidney Ridge",
+     "Tel el Aqqaqir",
+     "El Alamein",
+     "La depresión de Qattara"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Reino Unido",
+      "nacion": "reino_unido",
+      "vehiculos": {
+       "tanque": "crusader",
+       "tanque_pesado": "sherman_firefly"
+      }
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania",
+      "vehiculos": {
+       "antiaereo": "flak_88"
+      }
+     }
+    },
+    "nombres_pueblos": [
+     "El Alamein"
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "normal",
+   "bots": {
+    "A": 14,
+    "B": 16
+   },
+   "tickets": {
+    "A": 150,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "destruir_vehiculos",
+     "cantidad": 3
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 1
+    }
+   ],
+   "semilla": 34005,
+   "briefing": {
+    "es": "El Alamein, amanecer del 24 de octubre de 1942. La 2.ª División neozelandesa ha tomado de noche la cresta de Miteiriya y llegan los contraataques blindados del Eje. Destruye los tanques enemigos que se acerquen, mejor por el costado, y asegura la cresta. El viento levanta polvo: guíate por el ruido de los motores y las orugas.",
+    "en": "El Alamein, dawn on 24 October 1942. The 2nd New Zealand Division took Miteiriya Ridge during the night, and the Axis armoured counter-attacks are coming in. Destroy the enemy tanks that close in, preferably from the side, and secure the ridge. The wind is raising dust: follow the sound of engines and tracks."
+   },
+   "hora": "dia",
+   "clima": "viento",
+   "capitulo": {
+    "es": "Capítulo 5",
+    "en": "Chapter 5"
+   },
+   "narracion_inicio": {
+    "es": "Noche del veintitrés de octubre de mil novecientos cuarenta y dos. A las nueve y cuarenta, cerca de novecientos cañones disparan a la vez y el desierto se ilumina de blanco, como si amaneciera de golpe. El suelo tiembla bajo las rodillas. Entre el estruendo se oyen, más al norte, las gaitas de los escoceses de la 51.ª División, y los pasos de miles de hombres que avanzan por los pasillos abiertos en los campos de minas.\nEl soldado Wiremu Parata, del 28.º Batallón Maorí, camina detrás de los zapadores, que pinchan la arena con la bayoneta a la luz de la luna llena. Cada pocos metros, una cinta blanca marca el camino seguro.\nAl amanecer, la 2.ª División neozelandesa ya está en la cresta de Miteiriya. Pero los blindados propios no han logrado pasar, y los tanques del Eje vienen a contraatacar.\nEl sargento señala los cañones antitanque de seis libras y las cajas de minas portátiles. «Ni un tanque más allá de la cresta.»\nWiremu murmura una oración que le enseñó su abuela en la costa este de la Isla Norte. El cielo clarea y el viento levanta polvo. Ya se oyen las orugas.",
+    "en": "The night of the twenty-third of October, nineteen forty-two. At nine forty, close to nine hundred guns fire at once and the desert flashes white, as if dawn had broken all at once. The ground trembles under your knees. Through the din, further north, come the bagpipes of the Highlanders of the 51st Division and the footsteps of thousands of men advancing through the lanes cleared in the minefields.\nPrivate Wiremu Parata of the 28th Māori Battalion walks behind the sappers, who probe the sand with bayonets by the light of the full moon. Every few metres a white tape marks the safe path.\nBy dawn the 2nd New Zealand Division is on Miteiriya Ridge. But their own armour has not got through, and the Axis tanks are coming to counter-attack.\nThe sergeant points to the six-pounder anti-tank guns and the crates of portable mines. “Not one tank past this ridge.”\nWiremu murmurs a prayer his grandmother taught him on the East Coast of the North Island. The sky grows light and the wind lifts the dust. The tracks can already be heard."
+   },
+   "narracion_fin": {
+    "es": "A media mañana, los tanques enemigos se retiran y dejan columnas de humo negro sobre la arena. La cresta sigue en manos neozelandesas, pero el precio es alto: a la hora del rancho hay muchos sitios vacíos. Esa noche, el batallón entona en voz baja un canto maorí por sus caídos. Wiremu dice los nombres uno a uno, como hacían sus mayores. Le tiemblan las manos, pero no la voz. Luego se tumba y mira las estrellas: las mismas que se ven desde su casa, solo que más secas.",
+    "en": "By mid-morning the enemy tanks pull back, leaving columns of black smoke over the sand. The ridge is still in New Zealand hands, but the price is high: at mealtime there are many empty places. That night the battalion sings a Māori lament for its fallen, softly. Wiremu says the names one by one, as his elders did. His hands shake, but his voice does not. Then he lies down and looks at the stars: the same ones he sees from home, only drier."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "ww2_uk_6",
+   "nombre": {
+    "es": "El último hueco",
+    "en": "The Last Gap"
+   },
+   "plantilla": "asalto",
+   "mapa": "h_alamein",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_alamein",
+    "orden": 116,
+    "nombre": "El Alamein",
+    "descripcion": "Octubre de 1942. Montgomery contra Rommel: campos de minas, la cresta de Miteiriya y una noche de mil cañones.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "desierto",
+    "paisaje": "",
+    "tamano": 1800,
+    "semilla": 6637,
+    "relieve": 0.25,
+    "num_banderas": 6,
+    "num_pueblos": 1,
+    "vegetacion": 0.1,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "El jardín del diablo",
+     "La cresta de Miteiriya",
+     "Kidney Ridge",
+     "Tel el Aqqaqir",
+     "El Alamein",
+     "La depresión de Qattara"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Reino Unido",
+      "nacion": "reino_unido",
+      "vehiculos": {
+       "tanque": "crusader",
+       "tanque_pesado": "sherman_firefly"
+      }
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania",
+      "vehiculos": {
+       "antiaereo": "flak_88"
+      }
+     }
+    },
+    "nombres_pueblos": [
+     "El Alamein"
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "normal",
+   "bots": {
+    "A": 16,
+    "B": 18
+   },
+   "tickets": {
+    "A": 150,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "capturar",
+     "bandera": 1
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 3
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 2
+    },
+    {
+     "tipo": "defender",
+     "bandera": 2,
+     "segundos": 90
+    }
+   ],
+   "semilla": 34006,
+   "briefing": {
+    "es": "El Alamein, noche del 3 al 4 de noviembre de 1942, Operación Supercharge. La 5.ª Brigada india debe abrir el último hueco en la línea del Eje. Toma una tras otra la cresta de Miteiriya, Tel el Aqqaqir y Kidney Ridge, y aguanta en la última hasta que pasen los blindados. De noche se ve poco: avanza con tu pelotón y escucha las ametralladoras.",
+    "en": "El Alamein, night of 3 to 4 November 1942, Operation Supercharge. The 5th Indian Brigade must open the last gap in the Axis line. Take Miteiriya Ridge, Tel el Aqqaqir and Kidney Ridge in turn, and hold the last one until the armour passes through. You can see little at night: move with your platoon and listen for the machine guns."
+   },
+   "hora": "noche",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 6",
+    "en": "Chapter 6"
+   },
+   "narracion_inicio": {
+    "es": "Noche del tres de noviembre de mil novecientos cuarenta y dos. La batalla de El Alamein dura ya diez días, y el desierto ya no huele a arena, sino a gasóleo, a pólvora y a muerte. Los tanques quemados humean por todas partes, como hogueras olvidadas.\nEl havildar Bhagwan Singh, del 4.º Batallón del 6.º de Fusileros de Rajputana, se ajusta el casco y comprueba los cargadores de sus hombres, uno por uno. La 5.ª Brigada india tiene orden de atacar de noche, deprisa, cerca de Tel el Aqqaqir, para abrir el último hueco en la línea del Eje y dejar pasar a los blindados.\nPara llegar hay que limpiar las posiciones que aún resisten junto a la cresta de Miteiriya, seguir hasta Tel el Aqqaqir y aguantar en Kidney Ridge.\nJunto a la línea de salida, un soldado maorí le ofrece un cigarrillo. Se llama Wiremu Parata. Bhagwan no fuma, pero lo acepta y se lo guarda para un compañero. «Mi hija se llama Kamla», le dice. «Tiene seis años. Aprende a leer para leer mis cartas ella sola.»\nWiremu sonríe. «Entonces tendrás que volver para oír cómo te las lee.»\nSuena el silbato. Bhagwan se levanta y lanza el grito de guerra de su regimiento.",
+    "en": "The night of the third of November, nineteen forty-two. The Battle of El Alamein has been raging for ten days, and the desert no longer smells of sand but of diesel, cordite and death. Burnt-out tanks smoulder everywhere like forgotten bonfires.\nHavildar Bhagwan Singh of the 4th Battalion, 6th Rajputana Rifles, settles his helmet and checks his men's magazines one by one. The 5th Indian Brigade has orders to attack by night, fast, near Tel el Aqqaqir, to open the last gap in the Axis line and let the armour through.\nTo get there they must clear the positions still holding out by Miteiriya Ridge, push on to Tel el Aqqaqir and hold at Kidney Ridge.\nBy the start line, a Māori soldier offers him a cigarette. His name is Wiremu Parata. Bhagwan doesn't smoke, but he takes it and keeps it for a comrade. “My daughter is called Kamla,” he says. “She is six. She is learning to read so she can read my letters by herself.”\nWiremu smiles. “Then you'll have to go home to hear her read them to you.”\nThe whistle blows. Bhagwan rises and gives his regiment's war cry."
+   },
+   "narracion_fin": {
+    "es": "Al amanecer del cuatro de noviembre, los blindados británicos pasan por el hueco que ha abierto la brigada india y salen por fin al desierto abierto. El ejército de Rommel se retira hacia el oeste. Días después, en Gran Bretaña, repicarán las campanas de las iglesias por primera vez en años. Bhagwan se sienta junto a un cañón enemigo quemado y escribe a su hija con letra grande, para que pueda leerla sola. «Hoy ha salido el sol en el desierto, Kamla. Tu padre está bien.»",
+    "en": "At dawn on the fourth of November, British armour drives through the gap the Indian brigade has opened and out at last into the open desert. Rommel's army is retreating westwards. Days later, church bells will ring in Britain for the first time in years. Bhagwan sits down beside a burnt-out enemy gun and writes to his daughter in large letters, so she can read them on her own. “Today the sun came up over the desert, Kamla. Your father is well.”"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "ww2_uk_7",
+   "nombre": {
+    "es": "Ojos sobre el monasterio",
+    "en": "Eyes on the Monastery"
+   },
+   "plantilla": "duelo",
+   "mapa": "h_cassino",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_cassino",
+    "orden": 119,
+    "nombre": "Monte Cassino",
+    "descripcion": "Invierno y primavera de 1944. La abadía en lo alto, el pueblo en ruinas y el río Rápido: cuatro batallas para abrir el camino a Roma.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "montana",
+    "tamano": 1400,
+    "semilla": 6802,
+    "relieve": 0.9,
+    "num_banderas": 6,
+    "num_pueblos": 2,
+    "vegetacion": 0.3,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "El río Rápido",
+     "Cassino",
+     "La cota 593",
+     "La Colina del Calvario",
+     "La cota del Monasterio",
+     "La abadía"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Reino Unido",
+      "nacion": "reino_unido"
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania"
+     }
+    },
+    "nombres_pueblos": [
+     "Cassino",
+     "Caira"
+    ],
+    "nombre_volcan": "Monte Cassino"
+   },
+   "equipo_jugador": "A",
+   "dificultad": "dificil",
+   "bots": {
+    "A": 1,
+    "B": 10
+   },
+   "tickets": {
+    "A": 112,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "sigilo",
+     "bandera": 3,
+     "radio": 40
+    },
+    {
+     "tipo": "contrafrancotirador",
+     "bandera": 5,
+     "cantidad": 1
+    },
+    {
+     "tipo": "eliminar_oficial",
+     "bandera": 5,
+     "nombre_objetivo": "el observador de artillería"
+    }
+   ],
+   "semilla": 34007,
+   "clase_recomendada": "reconocimiento",
+   "hora": "noche",
+   "clima": "niebla",
+   "sigilo": true,
+   "guardias": true,
+   "alarma": "refuerzos",
+   "refuerzos": 3,
+   "briefing": {
+    "es": "Monte Cassino, febrero de 1944. Un tirador alemán y su observador de artillería dominan la ladera desde las ruinas de la abadía. Solo, de noche y con niebla, pasa sin ser visto la colina del Calvario, abate al tirador y elimina al observador. Muévete agachado: un solo ruido en las piedras puede delatarte.",
+    "en": "Monte Cassino, February 1944. A German sniper and his artillery observer command the slope from the ruins of the abbey. Alone, at night and in fog, slip past Calvary Hill unseen, take down the sniper and eliminate the observer. Stay low: a single sound on the rocks can give you away."
+   },
+   "capitulo": {
+    "es": "Capítulo 7",
+    "en": "Chapter 7"
+   },
+   "narracion_inicio": {
+    "es": "Monte Cassino, febrero de mil novecientos cuarenta y cuatro. Hace frío de montaña, la lluvia se vuelve aguanieve y entre las rocas sopla un viento que corta. El quince de febrero, los bombarderos aliados redujeron a escombros la abadía de la cumbre. Ahora los paracaidistas alemanes se han metido en las ruinas, y desde allí arriba lo ven todo.\nLa 4.ª División india está en las crestas, a pocos metros del enemigo, entre piedras donde no se puede cavar. Las mulas suben la comida de noche; se oye el golpe de sus cascos sobre la roca y algún rebuzno que hace temblar a todos. Abajo, en el valle, los maoríes de Wiremu Parata atacan la estación del pueblo de Cassino.\nUn tirador enemigo y su observador de artillería dominan la ladera desde las ruinas de la abadía. Cada vez que alguien se mueve, cae un proyectil exacto.\nEl capitán mira a Bhagwan. «Tiene el mejor ojo del batallón, havildar. Esta noche, con la niebla, suba solo. Pase la colina del Calvario sin que lo vean y acabe con los dos.»\nBhagwan asiente y toca la carta de su hija en el bolsillo del pecho. «Sí, sahib.»",
+    "en": "Monte Cassino, February, nineteen forty-four. It is mountain-cold, the rain turns to sleet, and a cutting wind blows between the rocks. On the fifteenth of February, Allied bombers reduced the abbey on the summit to rubble. Now German paratroopers have moved into the ruins, and from up there they see everything.\nThe 4th Indian Division is on the ridges, a few metres from the enemy, among rocks too hard to dig in. Mules bring up the food at night; you can hear their hooves striking the stone and the odd bray that makes everyone flinch. Down in the valley, Wiremu Parata's Māori are attacking Cassino railway station.\nAn enemy sniper and his artillery observer command the slope from the ruins of the abbey. Every time someone moves, a shell lands right on target.\nThe captain looks at Bhagwan. “You have the best eye in the battalion, Havildar. Tonight, in the fog, go up alone. Get past Calvary Hill unseen and deal with both of them.”\nBhagwan nods and touches his daughter's letter in his breast pocket. “Yes, sahib.”"
+   },
+   "narracion_fin": {
+    "es": "Bhagwan vuelve antes del alba, con las rodillas destrozadas por las piedras. El tirador ya no dispara, y la artillería alemana se ha quedado ciega en esa ladera, al menos por un tiempo. Pero el ataque de la división contra la cumbre fracasa, igual que el de los maoríes en la estación. Wiremu baja herido en una camilla, y Bhagwan lo reconoce por la canción que tararea entre dientes. Se dan la mano un instante. La abadía no caerá hasta mayo, y la tomarán los soldados polacos.",
+    "en": "Bhagwan returns before dawn, his knees torn to pieces by the rocks. The sniper is silent, and the German artillery has gone blind on that slope, for a while at least. But the division's attack on the summit fails, and so does the Māori attack on the station. Wiremu is carried down wounded on a stretcher, and Bhagwan recognises him by the song he is humming through his teeth. They clasp hands for a moment. The abbey will not fall until May, and it will be Polish soldiers who take it."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "ww2_uk_8",
+   "nombre": {
+    "es": "La pista de tenis",
+    "en": "The Tennis Court"
+   },
+   "plantilla": "francotirador",
+   "mapa": "h_kohima",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_kohima",
+    "orden": 128,
+    "nombre": "Kohima",
+    "descripcion": "Abril de 1944. En las montañas de la India, británicos e indios y japoneses luchan a los dos lados de una pista de tenis.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "selva",
+    "tamano": 1200,
+    "semilla": 5692,
+    "relieve": 0.9,
+    "num_banderas": 6,
+    "num_pueblos": 2,
+    "vegetacion": 1.0,
+    "aviacion": false,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "La cresta de Kohima",
+     "La pista de tenis",
+     "Garrison Hill",
+     "Jail Hill",
+     "El bungalow del comisario",
+     "Naga Village"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Japón",
+      "nacion": "japon"
+     },
+     "B": {
+      "nombre": "Reino Unido",
+      "nacion": "reino_unido"
+     }
+    },
+    "nombres_pueblos": [
+     "Kohima",
+     "Naga Village"
+    ]
+   },
+   "equipo_jugador": "B",
+   "dificultad": "dificil",
+   "bots": {
+    "B": 18,
+    "A": 26
+   },
+   "tickets": {
+    "B": 112,
+    "A": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "puesto_tirador",
+     "bandera": 2
+    },
+    {
+     "tipo": "contener",
+     "bandera": 2,
+     "cantidad": 12,
+     "oleada": 5,
+     "cada": 30,
+     "segundos": 420
+    },
+    {
+     "tipo": "sobrevivir",
+     "segundos": 60
+    }
+   ],
+   "semilla": 34008,
+   "clase_recomendada": "reconocimiento",
+   "hora": "atardecer",
+   "clima": "lluvia",
+   "briefing": {
+    "es": "Kohima, abril de 1944. La guarnición británica e india resiste cercada por la 31.ª División japonesa. Sube a lo alto de Garrison Hill y, con el fusil de precisión, frena las oleadas enemigas que suben por la ladera. Si llegan arriba, la guarnición está perdida. La lluvia y la penumbra del atardecer juegan a favor de los atacantes.",
+    "en": "Kohima, April 1944. The British and Indian garrison is holding out, surrounded by the Japanese 31st Division. Climb to the top of Garrison Hill and use your sniper rifle to stop the enemy waves climbing the slope. If they reach the top, the garrison is lost. Rain and the evening gloom favour the attackers."
+   },
+   "capitulo": {
+    "es": "Capítulo 8",
+    "en": "Chapter 8"
+   },
+   "narracion_inicio": {
+    "es": "Kohima, abril de mil novecientos cuarenta y cuatro. En lo alto de las montañas de Nagaland, en la frontera entre la India y Birmania, una cresta con casas de madera, jardines y una pista de tenis se ha convertido en el centro de la guerra. Si la 31.ª División japonesa del general Sato pasa por aquí, el camino hacia la India queda abierto.\nHarry Pryce lleva dos años en Asia. Su división viajó de Tobruk a la India, y él acabó destinado al 4.º Batallón del Real Regimiento de Kent Occidental. Ahora están cercados, junto a los soldados del Regimiento de Assam y un puñado de unidades más.\nFalta el agua. Los heridos se amontonan en las trincheras. Cada tarde, la lluvia y la niebla suben por las laderas, y con ellas llegan los gritos de los ataques.\nEn la pista de tenis, las trincheras de los dos bandos están a pocos metros. Se lanzan granadas por encima de lo que fue la red.\nEl coronel señala Garrison Hill. «Sargento, suba a lo más alto con su fusil de mira. Desde allí verá cada ladera. Frénelos antes de que lleguen arriba.»\nHarry acaricia el Lee-Enfield con mira que heredó de un compañero muerto. Piensa en Jack, en Tobruk, en cuánto ha cambiado todo. «Sí, señor.»",
+    "en": "Kohima, April, nineteen forty-four. High in the mountains of Nagaland, on the border between India and Burma, a ridge of wooden bungalows, gardens and a tennis court has become the centre of the war. If General Sato's Japanese 31st Division gets through here, the road into India lies open.\nHarry Pryce has been in Asia for two years. His division travelled from Tobruk to India, and he ended up posted to the 4th Battalion of the Queen's Own Royal West Kent Regiment. Now they are surrounded, together with the soldiers of the Assam Regiment and a handful of other units.\nWater is running out. The wounded lie packed in the trenches. Every evening rain and mist climb the slopes, and with them come the shouts of the attacks.\nOn the tennis court the two sides' trenches are a few metres apart. They throw grenades over what used to be the net.\nThe colonel points to Garrison Hill. “Sergeant, get to the top with your scoped rifle. From there you'll see every slope. Stop them before they reach the crest.”\nHarry runs a hand over the scoped Lee-Enfield he inherited from a dead comrade. He thinks of Jack, of Tobruk, of how much everything has changed. “Yes, sir.”"
+   },
+   "narracion_fin": {
+    "es": "El dieciocho de abril, por la carretera de Dimapur, llegan por fin los tanques y la infantería de relevo. Los defensores de Kohima salen de sus trincheras sucios, sedientos, casi irreconocibles. Harry ayuda a bajar a los heridos. La lucha seguirá semanas, hasta junio, bajo el monzón. Pero el cerco se ha roto. Esa noche, en una carta que tardará meses en llegar, Harry escribe a Jack: «Ya sé lo que querías decir con lo de la montaña.»",
+    "en": "On the eighteenth of April, up the Dimapur road, the relieving tanks and infantry finally arrive. The defenders of Kohima climb out of their trenches filthy, parched, almost unrecognisable. Harry helps carry down the wounded. The fighting will go on for weeks, until June, under the monsoon. But the siege is broken. That night, in a letter that will take months to arrive, Harry writes to Jack: “Now I know what you meant about the mountain.”"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "ww2_uk_9",
+   "nombre": {
+    "es": "Las piedras de Caen",
+    "en": "The Stones of Caen"
+   },
+   "plantilla": "vigia",
+   "mapa": "h_caen",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_caen",
+    "orden": 104,
+    "nombre": "Caen",
+    "descripcion": "Julio de 1944. Los británicos y canadienses entran en una ciudad bombardeada hasta los cimientos.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "ruinas",
+    "tamano": 1300,
+    "semilla": 4088,
+    "relieve": 0.3,
+    "num_banderas": 7,
+    "num_pueblos": 4,
+    "vegetacion": 0.3,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Carpiquet",
+     "La abadía de Ardenne",
+     "La universidad",
+     "El castillo",
+     "Saint-Pierre",
+     "Las riberas del Orne",
+     "Vaucelles"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Reino Unido",
+      "nacion": "reino_unido"
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania"
+     }
+    },
+    "nombres_pueblos": [
+     "Caen",
+     "Carpiquet",
+     "Vaucelles"
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "dificil",
+   "bots": {
+    "A": 19,
+    "B": 28
+   },
+   "tickets": {
+    "A": 112,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "puesto_tirador",
+     "bandera": 2
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 2
+    },
+    {
+     "tipo": "defender",
+     "bandera": 2,
+     "segundos": 120
+    }
+   ],
+   "semilla": 34009,
+   "clase_recomendada": "reconocimiento",
+   "hora": "dia",
+   "clima": "despejado",
+   "briefing": {
+    "es": "Caen, 9 de julio de 1944, Operación Charnwood. Desde lo alto de un campanario en ruinas, cubre con el fusil de precisión a tu pelotón mientras toma la universidad, y ayúdalo a aguantar allí el contraataque. Los escombros esconden tiradores y ametralladoras: busca los fogonazos antes de que ellos te encuentren a ti.",
+    "en": "Caen, 9 July 1944, Operation Charnwood. From the top of a ruined bell tower, cover your platoon with your sniper rifle while it takes the university, and help it hold there against the counter-attack. The rubble hides snipers and machine guns: find their muzzle flashes before they find you."
+   },
+   "capitulo": {
+    "es": "Capítulo 9",
+    "en": "Chapter 9"
+   },
+   "narracion_inicio": {
+    "es": "Nueve de julio de mil novecientos cuarenta y cuatro. Caen es una montaña de piedras. Hace dos días, cientos de bombarderos descargaron sobre la ciudad, y el polvo blanco todavía flota en el aire. Huele a cal, a madera quemada y a algo peor. Por las calles solo se oyen los motores de los tanques abriéndose paso entre los escombros y, de vez en cuando, el chasquido de un tirador.\nEl teniente Luc Bélanger, de Trois-Rivières, es uno de los oficiales canadienses prestados al ejército británico. Manda un pelotón de un batallón de la 3.ª División británica. El primer día, sus hombres se burlaron de su acento. Ya no lo hacen.\nUna anciana sale de un sótano y le habla en francés. Luc le responde en su idioma, y ella se echa a llorar. Muchos vecinos llevan semanas refugiados en las antiguas canteras de la ciudad.\nLa orden es llegar a las ruinas de la universidad y quedarse allí. Luc sube con un fusil de mira a lo que queda de un campanario. «Cabo, lleve al pelotón hasta la universidad. Yo los cubro desde aquí arriba. Y cuando lleguen, aguanten.»",
+    "en": "The ninth of July, nineteen forty-four. Caen is a mountain of stones. Two days ago hundreds of bombers unloaded over the city, and the white dust still hangs in the air. It smells of lime, burnt timber and something worse. In the streets you hear only tank engines grinding through the rubble and, now and then, the crack of a sniper.\nLieutenant Luc Bélanger, from Trois-Rivières, is one of the Canadian officers lent to the British Army. He commands a platoon in a battalion of the British 3rd Division. On the first day his men made fun of his accent. They don't any more.\nAn old woman emerges from a cellar and speaks to him in French. Luc answers in her language, and she bursts into tears. Many of the townspeople have spent weeks sheltering in the city's old quarries.\nThe order is to reach the ruins of the university and stay there. Luc climbs what is left of a bell tower with a scoped rifle. “Corporal, take the platoon to the university. I'll cover you from up here. And when you get there, hold on.”"
+   },
+   "narracion_fin": {
+    "es": "Al caer la tarde, el pelotón está en la universidad, o en lo que queda de ella. Luc baja del campanario con las manos blancas de polvo. La mitad norte de Caen ya está en manos aliadas; la otra orilla del Orne tendrá que esperar. En una plaza, unos vecinos cuelgan una bandera francesa en la ventana de una casa sin tejado. Uno de los ingleses le pregunta a Luc qué dicen. «Dicen gracias», responde. «Y que han perdido mucho.»",
+    "en": "By evening the platoon is in the university, or what is left of it. Luc comes down from the bell tower with hands white with dust. The northern half of Caen is now in Allied hands; the far bank of the Orne will have to wait. In a square, some townspeople hang a French flag from the window of a roofless house. One of the Englishmen asks Luc what they are saying. “They're saying thank you,” he replies. “And that they've lost a great deal.”"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "ww2_uk_10",
+   "nombre": {
+    "es": "Esperando la segunda oleada",
+    "en": "Waiting for the Second Lift"
+   },
+   "plantilla": "defensa",
+   "mapa": "h_arnhem",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_arnhem",
+    "orden": 105,
+    "nombre": "Puente de Arnhem",
+    "descripcion": "Septiembre de 1944. Market Garden: los paracaidistas británicos aguantan en el extremo norte del puente sobre el Rin.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "ruinas",
+    "tamano": 1200,
+    "semilla": 5738,
+    "relieve": 0.2,
+    "num_banderas": 6,
+    "num_pueblos": 3,
+    "vegetacion": 0.4,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Zona de salto de Wolfheze",
+     "Oosterbeek",
+     "El hotel Hartenstein",
+     "La iglesia",
+     "Extremo norte del puente",
+     "Extremo sur del puente"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Reino Unido",
+      "nacion": "reino_unido"
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania",
+      "vehiculos": {
+       "tanque": "tiger_i"
+      }
+     }
+    },
+    "nombres_pueblos": [
+     "Arnhem",
+     "Oosterbeek"
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "dificil",
+   "bots": {
+    "A": 21,
+    "B": 31
+   },
+   "tickets": {
+    "A": 112,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "defender",
+     "bandera": 0,
+     "segundos": 120
+    },
+    {
+     "tipo": "proteger",
+     "bandera": 0,
+     "segundos": 150,
+     "vida": 900,
+     "clase_objetivo": "deposito",
+     "nombre_objetivo": "Nuestro depósito de munición"
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 12
+    }
+   ],
+   "semilla": 34010,
+   "briefing": {
+    "es": "Arnhem, 18 de septiembre de 1944, Operación Market Garden. La 1.ª División Aerotransportada británica espera la segunda oleada de planeadores y paracaidistas. Defiende la zona de aterrizaje de Wolfheze y el depósito de munición frente a los ataques alemanes, y abate a los atacantes hasta que llegue la segunda oleada. Es la misión más dura de la campaña: no dejes que caiga la zona.",
+    "en": "Arnhem, 18 September 1944, Operation Market Garden. The British 1st Airborne Division is waiting for the second lift of gliders and paratroopers. Defend the Wolfheze landing zone and the ammunition dump against the German attacks, and bring down the attackers until the second lift arrives. This is the hardest mission of the campaign: do not let the zone fall."
+   },
+   "hora": "dia",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 10",
+    "en": "Chapter 10"
+   },
+   "narracion_inicio": {
+    "es": "Dieciocho de septiembre de mil novecientos cuarenta y cuatro, cerca de Arnhem, en Holanda. Los brezales huelen a pino y a humo. Una campana lejana suena a destiempo, y en el bosque se oye el traqueteo de las ametralladoras alemanas que se acercan.\nAyer, la 1.ª División Aerotransportada británica cayó del cielo sobre estos campos en un día de sol. El 2.º Batallón Paracaidista del teniente coronel Frost llegó al extremo norte del puente de Arnhem, pero el resto de la división se ha quedado atascado en las calles, frente a dos divisiones blindadas de las SS que nadie esperaba encontrar aquí.\nLuc Bélanger se presentó voluntario a la división después de Caen. Ahora está con la 1.ª Brigada de Desembarco Aéreo, defendiendo las zonas de aterrizaje junto a Wolfheze. Hoy debe llegar la segunda oleada de planeadores y paracaidistas, con hombres, cañones y munición. Pero la niebla en Inglaterra la está retrasando.\nSu sargento, un escocés enorme, mira el cielo vacío. «Si los alemanes toman estos campos antes de que lleguen, los nuestros caerán encima de ellos.»\nLuc saca la armónica, la mira y la guarda otra vez. «Entonces, no los tomarán.»",
+    "en": "The eighteenth of September, nineteen forty-four, near Arnhem in Holland. The heathland smells of pine and smoke. A distant bell rings out of time, and from the woods comes the rattle of German machine guns drawing closer.\nYesterday the British 1st Airborne Division dropped out of a sunny sky onto these fields. Lieutenant Colonel Frost's 2nd Parachute Battalion reached the north end of the Arnhem road bridge, but the rest of the division is stuck in the streets, facing two SS armoured divisions nobody expected to find here.\nLuc Bélanger volunteered for the division after Caen. Now he is with the 1st Airlanding Brigade, defending the landing zones near Wolfheze. The second lift of gliders and paratroopers is due today, with men, guns and ammunition. But fog over England is holding it up.\nHis sergeant, an enormous Scot, looks up at the empty sky. “If the Jerries take these fields before they get here, our lads will drop right on top of them.”\nLuc takes out his harmonica, looks at it and puts it away again. “Then they won't take them.”"
+   },
+   "narracion_fin": {
+    "es": "Por la tarde, el cielo se llena de motores. Cientos de paracaídas se abren sobre el brezal y los planeadores aterrizan entre el humo. La zona ha aguantado. Pero Arnhem no saldrá bien. Los hombres de Frost resistirán en el puente casi cuatro días, y el resto de la división quedará cercado en Oosterbeek. La noche del veinticinco, bajo la lluvia, Luc cruzará el Rin en una barca, con las botas envueltas en trapos. Detrás quedarán muchos amigos. Y una armónica que no tuvo tiempo de recoger.",
+    "en": "In the afternoon the sky fills with engines. Hundreds of parachutes open over the heath and the gliders come down through the smoke. The zone has held. But Arnhem will not go well. Frost's men will hold the bridge for almost four days, and the rest of the division will be surrounded at Oosterbeek. On the night of the twenty-fifth, in the rain, Luc will cross the Rhine in a boat, his boots wrapped in rags. He will leave many friends behind. And a harmonica he had no time to pick up."
+   }
+  }
+ ]
+}

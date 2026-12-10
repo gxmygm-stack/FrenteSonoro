@@ -1,0 +1,11 @@
+{
+ "id": "filipinas",
+ "nombre": "Las islas de la promesa (Filipinas, 1941-1945)",
+ "autor": "Frente Sonoro (mod de ejemplo)",
+ "version": "1.1",
+ "descripcion": "La guerra en Filipinas: la defensa de Bataán y Corregidor, la guerrilla, el regreso a Leyte, el rescate de Cabanatuan y Manila en ruinas. Los Scouts filipinos y la USAFFE, la guerrilla filipina, cinco mapas, una campaña de siete misiones y dos misiones sueltas.",
+ "licencia": "CC BY 4.0 (textos, datos, sonidos y música generados para el mod)",
+ "activo_por_defecto": true,
+ "requiere_version": "1.4.0",
+ "musica": "sumar"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "comandos",
+ "nombre": "Operaciones especiales (1940-1945)",
+ "autor": "Frente Sonoro (mod de ejemplo)",
+ "version": "1.1",
+ "descripcion": "Sigilo, sabotaje e infiltración con los comandos británicos, el SAS y la resistencia noruega: cinco mapas históricos, una campaña de siete misiones y tres misiones sueltas.",
+ "licencia": "CC BY 4.0 (datos, textos, sonidos y música generados para este mod). Las voces que se generen con el modelo Phonon: CC BY-NC 4.0.",
+ "activo_por_defecto": true,
+ "requiere_version": "1.4.0",
+ "musica": "sumar"
+}

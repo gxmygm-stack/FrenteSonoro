@@ -1,0 +1,99 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "guerra_de_invierno_taipale",
+ "orden": 324,
+ "nombre": "Taipale",
+ "descripcion": "Diciembre de 1939 a marzo de 1940. La orilla del lago Ladoga y el río Taipale: los soviéticos cruzan el hielo bajo el fuego de las baterías costeras finlandesas.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "nieve",
+ "tamano": 1300,
+ "semilla": 1940,
+ "relieve": 0.45,
+ "num_banderas": 6,
+ "num_pueblos": 2,
+ "vegetacion": 0.55,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Volossula",
+  "El hielo del río",
+  "Koukkuniemi",
+  "Terenttilä",
+  "Kirvesmäki",
+  "Taipale"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Unión Soviética (1939)",
+   "nacion": "urss_1939"
+  },
+  "B": {
+   "nombre": "Finlandia",
+   "nacion": "finlandia"
+  }
+ },
+ "nombres_pueblos": [
+  "Taipale",
+  "Terenttilä"
+ ],
+ "pasos": {
+  "nieve": "esquis_nieve"
+ },
+ "aniversario": "1939-12-06",
+ "tipos_obra": [
+  "muro_nieve_inv",
+  "korsu_inv",
+  "alambrada",
+  "nido",
+  "sacos"
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "nieve",
+  "estados": {
+   "nieve": 3,
+   "ventisca_carelia": 2,
+   "helada_carelia": 2,
+   "despejado": 1
+  }
+ },
+ "zonas": [
+  {
+   "nombre": "El hielo del río",
+   "descripcion": "El río Taipale helado. Quien lo cruza va a campo abierto, sin nada detrás de lo que cubrirse."
+  },
+  {
+   "nombre": "Koukkuniemi",
+   "descripcion": "Un cabo en la orilla del lago Ladoga, atacado una y otra vez desde el hielo."
+  },
+  {
+   "nombre": "Terenttilä",
+   "descripcion": "Una aldea en el centro de la línea, reducida a chimeneas de piedra entre la nieve."
+  },
+  {
+   "nombre": "Taipale",
+   "descripcion": "El extremo este de la línea Mannerheim, donde el río Taipale desemboca en el lago Ladoga."
+  },
+  {
+   "nombre": "La orilla sur",
+   "x": 423,
+   "y": 440,
+   "radio": 50,
+   "ambiente": "campo",
+   "descripcion": "La orilla soviética, de donde salen los asaltos al alba tras horas de bombardeo."
+  }
+ ],
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Koukkuniemi",
+   "nombre": "Los nidos de Koukkuniemi",
+   "texto": "En diciembre de 1939 los soviéticos intentaron cruzar aquí el hielo. Las ametralladoras finlandesas del cabo los detuvieron en campo abierto."
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_bagration",
+ "orden": 112,
+ "nombre": "Operación Bagration",
+ "descripcion": "Junio de 1944. El Ejército Rojo rompe el frente en Bielorrusia entre pantanos y bosques.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "",
+ "tamano": 1600,
+ "semilla": 8991,
+ "relieve": 0.25,
+ "num_banderas": 5,
+ "num_pueblos": 3,
+ "vegetacion": 0.8,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Los pantanos del Berézina",
+  "Bobruisk",
+  "El puente de la carretera",
+  "Vítebsk",
+  "La estación de Minsk"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Unión Soviética",
+   "nacion": "urss"
+  },
+  "B": {
+   "nombre": "Alemania",
+   "nacion": "alemania"
+  }
+ },
+ "nombres_pueblos": [
+  "Bobruisk",
+  "Vítebsk",
+  "Minsk"
+ ],
+ "aniversario": "1944-06-22",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Los pantanos del Berézina",
+   "nombre": "Las sendas de troncos",
+   "texto": "Los soviéticos cruzaron los pantanos por caminos de troncos que los alemanes creían intransitables."
+  }
+ ]
+}

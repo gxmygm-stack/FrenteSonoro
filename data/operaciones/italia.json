@@ -1,0 +1,49 @@
+{
+ "id": "italia",
+ "orden": 7,
+ "nombre": "La campaña de Italia",
+ "guerra": "segunda_guerra",
+ "descripcion": "1943 y 1944: Sicilia, la cabeza de playa de Anzio y Monte Cassino.",
+ "narracion": "Los aliados atacan el «vientre blando» de Europa. Pronto descubrirán que Italia es una sucesión de montañas.",
+ "tickets": 150,
+ "batallones": 3,
+ "fases": [
+  {
+   "mapa": "h_sicilia",
+   "nombre": "Sicilia",
+   "narracion": "Julio de 1943. Desembarco en Gela y paracaidistas en las colinas.",
+   "hora": "dia",
+   "clima": "despejado"
+  },
+  {
+   "mapa": "h_anzio",
+   "nombre": "Anzio",
+   "narracion": "Enero de 1944. Un desembarco por sorpresa que queda encerrado en la cabeza de playa.",
+   "hora": "dia",
+   "clima": "lluvia"
+  },
+  {
+   "mapa": "h_cassino",
+   "nombre": "Monte Cassino",
+   "narracion": "La abadía en lo alto cierra el camino a Roma.",
+   "hora": "dia",
+   "clima": "despejado"
+  }
+ ],
+ "refuerzos": {
+  "A": {
+   "tipo": "acorazado",
+   "nombre": "Destructores y cruceros desde la costa"
+  },
+  "B": {
+   "tipo": "tren_blindado",
+   "nombre": "El cañón sobre raíles «Anzio Annie»"
+  }
+ },
+ "final_A": "El camino a Roma está abierto.",
+ "final_B": "La línea Gustav resiste.",
+ "bandos": {
+  "A": "Aliados",
+  "B": "Eje"
+ }
+}

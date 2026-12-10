@@ -1,0 +1,111 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "ultima_trinchera_fuerte",
+ "orden": 310,
+ "nombre": "El fuerte de la colina",
+ "descripcion": "Un fuerte viejo de piedra en lo alto de una colina pelada. Tres posiciones y ninguna salida: aguantar hasta el amanecer.",
+ "guerra": "segunda_guerra",
+ "historico": false,
+ "bioma": "campo",
+ "paisaje": "",
+ "tamano": 500,
+ "semilla": 3101,
+ "relieve": 0.95,
+ "num_banderas": 3,
+ "num_pueblos": 1,
+ "vegetacion": 0.15,
+ "aviacion": false,
+ "armada": false,
+ "blindados": false,
+ "nombres_banderas": [
+  "La puerta del fuerte",
+  "El patio de armas",
+  "El torreón"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Estados Unidos",
+   "nacion": "eeuu"
+  },
+  "B": {
+   "nombre": "Alemania",
+   "nacion": "alemania"
+  }
+ },
+ "nombres_pueblos": [
+  "Fuerte Peñagorda"
+ ],
+ "nombre_volcan": "La colina de Peñagorda",
+ "vehiculos": [
+  {
+   "tipo": "ametralladora_fija",
+   "equipo": "bandera",
+   "pos": [
+    368.4,
+    181.1,
+    18.9
+   ],
+   "rumbo": 0.0
+  },
+  {
+   "tipo": "ametralladora_fija",
+   "equipo": "bandera",
+   "pos": [
+    194.8,
+    255.1,
+    16.4
+   ],
+   "rumbo": 0.0
+  },
+  {
+   "tipo": "ametralladora_fija",
+   "equipo": "bandera",
+   "pos": [
+    295.1,
+    347.7,
+    13.3
+   ],
+   "rumbo": 0.0
+  }
+ ],
+ "clima": {
+  "dinamico": true,
+  "estados": {
+   "despejado": 3,
+   "viento": 2,
+   "niebla": 1
+  }
+ },
+ "zonas": [
+  {
+   "nombre": "La puerta del fuerte",
+   "descripcion": "Un portón de madera claveteada bajo un arco de piedra. Es el único paso para entrar y el primer sitio que ataca el enemigo."
+  },
+  {
+   "nombre": "El patio de armas",
+   "descripcion": "Un patio de tierra rodeado de muros. Resuenan los pasos y los disparos; en el centro no hay dónde cubrirse."
+  },
+  {
+   "nombre": "El torreón",
+   "descripcion": "La torre más alta del fuerte, con aspilleras en los cuatro lados. Es la última posición."
+  },
+  {
+   "nombre": "La muralla norte",
+   "x": 290,
+   "y": 210,
+   "radio": 30,
+   "ambiente": "pueblo",
+   "descripcion": "Un camino de ronda sobre la muralla, entre la puerta y el patio. Desde aquí se dispara a los que se acercan a la puerta."
+  }
+ ],
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "El torreón",
+   "nombre": "La inscripción del torreón",
+   "texto": "Sobre la puerta del torreón hay una piedra con una fecha de hace tres siglos. El fuerte ya resistió otro asedio antes que este."
+  }
+ ]
+}

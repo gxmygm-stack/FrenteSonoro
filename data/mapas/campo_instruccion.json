@@ -1,0 +1,26 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "campo_instruccion",
+ "orden": 9,
+ "nombre": "Campo de Instrucción",
+ "descripcion": "Un valle pequeño y tranquilo para aprender: una base con vehículos y aviones, un pueblo, tres banderas y dianas de práctica.",
+ "bioma": "campo",
+ "tamano": 700,
+ "semilla": 77,
+ "relieve": 0.3,
+ "num_banderas": 3,
+ "num_pueblos": 1,
+ "vegetacion": 0.35,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "equipos": {
+  "A": {
+   "nombre": "Aliados"
+  },
+  "B": {
+   "nombre": "Eje"
+  }
+ }
+}

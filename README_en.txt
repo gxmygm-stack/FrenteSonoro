@@ -1,0 +1,80 @@
+FRENTE SONORO 1.4.1
+
+A 3D combined-arms war audio game set in the Second World War and the Vietnam War, accessible to blind players.
+Author: Héctor J. Benítez Corredera.
+Licence: non-commercial use, crediting the project (code: PolyForm Noncommercial 1.0.0, LICENSE file; content: CC BY-NC-SA 4.0, LICENCIA_CONTENIDOS.txt). Other licences: LICENCIAS.md.
+
+The game's menus and messages are available in English: choose English in Opciones, General, Idioma, and restart the game. The manual and guides are in Spanish for now.
+
+
+GETTING STARTED
+
+1. Put on headphones: the sound is three-dimensional.
+2. Run FrenteSonoro.exe.
+3. The game speaks through your screen reader or, if none is running, through the Windows voice.
+4. The first time, the game asks how you want to play: pick the player profile closest to you (first time, experienced blind player, low vision, one hand and others). You can change it at any time in Opciones, Perfil de jugador.
+5. Start with Aprender y ayuda, Laboratorio de sonido 3D (the 3D sound lab), and then Jugar, Entrenamiento y tutoriales (the tutorials).
+6. Then try Jugar, Batallas históricas (43 real battles) or Jugar, Campañas: narrated stories from the Second World War and Vietnam, told from both sides.
+
+Nothing is installed. Everything of yours (options, profile, keys, maps and missions you create, logs) is stored in the data folder. To move it to another computer, copy the whole folder.
+
+
+WHAT IS NEW IN 1.4
+
+- 1.4.1: Escape closes the key help (F1) and returns to the game, even if you hold the key down. Each weapon always sounds the same, so you can recognise it by ear (Options, Sound and music, "Different takes on each shot" if you prefer variety).
+- Orientation: area description (Shift + L), turn to the cardinal point (Control + C), directional scanner (Control + Q), cane (Alt + Q), enemy radar (Control + N) and object radar (Alt + N), "you've been spotted" and "you're being aimed at" warnings.
+- Wounds: bleeding, bandaging (Control + F), critically wounded soldiers calling for a medic and medics who get you back up. Control + M repeats how you fell.
+- Radio commander (Control + R), rally points, supply trucks, changing weather and 15 operations that chain historical battles.
+- Online voice chat (Alt + V nearby, Alt + R squad radio), server browser, co-op against bots, leaderboards, replays and spectator mode.
+- Eight HRTF profiles to choose from, a priority mix and suppression you can feel.
+- First-run wizard with F1 on every option, a shooting range, listening challenges and a glossary.
+- Non-commercial licence: you may use, modify and share it for non-commercial purposes, crediting the project.
+
+All the changes are listed in data\docs\novedades.html (in Spanish) and CHANGELOG.md.
+
+
+BASIC KEYS
+
+In menus: Up and Down arrows to move, Enter to select, Left and Right arrows to change a setting, F1 for help on each option and Escape (or the Back option at the end of each menu) to go back.
+
+In game: W, S, A and D to walk; arrows to turn and aim; Space to fire; E to get in and out of vehicles; L tells you where you are; Q is the scanner; B sets the route beacon; Shift + U switches soldier; F1 lists the keys available right now; Control silences the speech; Escape opens the pause menu.
+
+The full key list is in data\docs\teclas.html and, in the game, in Manual y ayuda, Lista de teclas. Keys can be changed in Opciones, Teclas.
+
+A gamepad (Xbox, PlayStation, Nintendo or compatible) also works: left stick to move, right stick to turn and aim, right trigger to fire, left trigger to run, A to accept and B to go back in menus. View + Y switches soldier. Buttons can be changed in Opciones, Mando.
+
+
+WHAT IS IN THIS FOLDER
+
+FrenteSonoro.exe: the game.
+FrenteSonoroServidor.exe: the dedicated multiplayer server, with no window or sound.
+FrenteSonoroEditor.exe: the content editor (weapons, classes, vehicles, maps, missions, sounds, voices, languages, packs and mods). It can also be opened from the game, in Crear. Game data is stored in protected .fsd files: open them with the editor.
+data\docs: the manual and guides in HTML, opened from the game's Manual y ayuda menu.
+data\logs: error logs.
+data\mods: mods. Turn them on and off in the Mods menu.
+data\sonidos\packs: sound packs.
+data\musica: music, one folder per game situation.
+data\voces: recorded voices.
+
+
+DEDICATED SERVER
+
+Example: FrenteSonoroServidor.exe --puerto 27960 --mapas valle_del_trigo,cabo_tormenta --modo conquista --bots 12 --tickets 250
+More options: --dificultad, --max and --nombre. For Internet play, open the TCP port on the server's router.
+
+
+UPDATES
+
+The game checks for new versions on start-up and updates itself without touching your data. You can turn this off in Opciones, Actualizaciones.
+
+
+IF SOMETHING GOES WRONG
+
+The reason is written to data\logs\sesion.log. Report it at https://github.com/hxebolax/FrenteSonoro/issues and attach that file.
+
+
+CONTACT AND SUPPORT
+
+Project page: https://github.com/hxebolax/FrenteSonoro
+Author on Mastodon: https://comunidad.nvda.es/@HXeBoLaX
+Buy me a coffee (Invítame a un café): https://www.paypal.com/paypalme/hjbcdonaciones

@@ -1,0 +1,89 @@
+{
+ "formato": 1,
+ "id": "paracaidistas_nimega_el_waal",
+ "nombre": "Nimega: la travesía del Waal",
+ "plantilla": "asalto",
+ "mapa": "paracaidistas_nimega",
+ "ficha_mapa": {
+  "formato": 1,
+  "generador": 1,
+  "id": "paracaidistas_nimega",
+  "orden": 303,
+  "nombre": "Nimega y su puente",
+  "descripcion": "20 de septiembre de 1944. Market Garden: los paracaidistas de la 82.ª cruzan el Waal en botes de lona a plena luz del día para tomar por detrás el gran puente de Nimega.",
+  "guerra": "segunda_guerra",
+  "historico": true,
+  "bioma": "puerto",
+  "paisaje": "ruinas",
+  "tamano": 1200,
+  "semilla": 92044,
+  "relieve": 0.2,
+  "num_banderas": 7,
+  "num_pueblos": 2,
+  "vegetacion": 0.35,
+  "aviacion": true,
+  "armada": true,
+  "blindados": true,
+  "nombres_banderas": [
+   "Central eléctrica",
+   "Orilla norte del Waal",
+   "Fuerte Hof van Holland",
+   "Puente del ferrocarril",
+   "Valkhof",
+   "Parque Hunner",
+   "Puente de la carretera"
+  ],
+  "orden_banderas": true,
+  "equipos": {
+   "A": {
+    "nombre": "Paracaidistas estadounidenses",
+    "nacion": "paracaidistas_eeuu",
+    "vehiculos": {
+     "tanque": "sherman_firefly"
+    }
+   },
+   "B": {
+    "nombre": "Alemania",
+    "nacion": "alemania"
+   }
+  },
+  "nombres_pueblos": [
+   "Nimega",
+   "Lent"
+  ]
+ },
+ "equipo_jugador": "A",
+ "dificultad": "dificil",
+ "bots": {
+  "A": 14,
+  "B": 20
+ },
+ "tickets": {
+  "A": 112,
+  "B": 150
+ },
+ "tiempo_limite": 0,
+ "objetivos": [
+  {
+   "tipo": "capturar",
+   "bandera": 1
+  },
+  {
+   "tipo": "capturar",
+   "bandera": 2
+  },
+  {
+   "tipo": "capturar",
+   "bandera": 3
+  },
+  {
+   "tipo": "defender",
+   "bandera": 3,
+   "segundos": 90
+  }
+ ],
+ "semilla": 1944,
+ "briefing": "20 de septiembre de 1944, tres de la tarde. Los paracaidistas de la 82.ª cruzan el Waal en botes de lona, a plena luz y bajo el fuego, para tomar por el norte el puente de Nimega mientras los carros de la Guards Armoured atacan por el sur. Toma las posiciones alemanas una a una y aguanta el puente. Nimega: la travesía del Waal. Mapa: Nimega y su puente. Combates con los Paracaidistas estadounidenses. Tus objetivos, en orden: 1. Captura la bandera de Orilla norte del Waal. 2. Captura la bandera de Fuerte Hof van Holland. 3. Captura la bandera de Puente del ferrocarril. 4. Defiende Puente del ferrocarril durante 90 segundos. Dificultad dificil. Tu equipo tiene 112 tickets.",
+ "hora": "dia",
+ "clima": "despejado"
+}

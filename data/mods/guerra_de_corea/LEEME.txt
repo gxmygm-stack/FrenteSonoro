@@ -1,0 +1,187 @@
+GUERRA DE COREA (1950-1953)
+Mod de ejemplo de Frente Sonoro. Versión 1.1. Autor: Frente Sonoro (mod de ejemplo). Necesita la versión 1.4.0 del juego o posterior.
+
+Este mod añade al juego una época nueva, la Guerra de Corea, del 25 de junio de 1950 al armisticio del 27 de julio de 1953. Sirve también como ejemplo completo de cómo se hace un mod que crea una época entera: al final de este texto se explica, archivo por archivo y orden por orden, cómo está hecho.
+
+
+PRIMERA PARTE: QUÉ TRAE
+
+Una época nueva, «corea», que sale con su nombre, Guerra de Corea, en la Partida rápida, en Batallas históricas y en Campañas.
+
+Cuatro ejércitos nuevos.
+
+Estados Unidos y la ONU, el Mando de las Naciones Unidas. Sus armas:
+- Fusil M1 Garand.
+- Carabinas M2 (automática, la de serie) y M1.
+- Subfusiles M3 «Grease Gun» y Thompson.
+- Fusil automático Browning BAR y ametralladora Browning M1919.
+- Fusil de tirador M1C Garand (nuevo) y Springfield M1903A4.
+- Pistola Colt M1911 y pistola silenciada High Standard.
+- Bazuca M20 de 3,5 pulgadas, la «superbazuca» (nueva).
+- Granada Mk 2, mortero M2 de 60 milímetros, lanzallamas M2 y escopeta Winchester M1897.
+Vehículos: jeep Willys, semioruga M3, carro M46 Patton (nuevo) y M26 Pershing, reactor F-86 Sabre (nuevo), F4U-4 Corsair con napalm (nuevo), helicóptero H-13 Sioux de evacuación (nuevo, sin armas, con dos camillas), cuádruple del calibre 50, obús de 105 milímetros, nido de ametralladora, tractor anfibio LVT y destructor Fletcher.
+
+Corea del Sur, el Ejército de la República de Corea. En junio de 1950 no tenía carros ni aviones de combate. Sus armas:
+- Fusiles M1 Garand y Arisaka Tipo 99 (algunas unidades aún los tenían).
+- Carabinas M1 y M2, subfusiles Thompson y M3, BAR, Browning M1919, Springfield de tirador y Colt M1911.
+- Bazuca de 2,36 pulgadas, la de serie, que no perforaba al T-34/85, y la superbazuca de 3,5 como segunda opción.
+- Granada Mk 2 y mortero M2.
+Vehículos: jeep Willys, semioruga M3, caza P-51 Mustang, obús de 105 y nido de ametralladora. Sin carros.
+
+Corea del Norte, el Ejército Popular de Corea. Sus armas:
+- Fusil Mosin-Nagant y carabina Mosin M44.
+- Subfusil PPSh-41.
+- Ametralladora ligera DP-28 y ametralladoras Goriunov SG-43 (nueva) y Maxim.
+- Mosin con visor PU, pistola Tokarev TT-33 y revólver Nagant silenciado.
+- Fusil antitanque PTRD-41, granada F-1 y mortero de 82 milímetros.
+Vehículos: GAZ-67, camión ZiS-5, carro T-34/85, cañón de asalto SU-76 (en Seúl), caza Yak-9, avión de ataque Ilyushin Il-10 (nuevo), reactor MiG-15 (nuevo), antiaéreo 61-K, cañón ZiS-3 y nido de ametralladora Maxim.
+
+Voluntarios del Pueblo Chino, el Ejército Popular de Voluntarios. Sus armas:
+- Fusil Zhongzheng o Tipo 24 (nuevo) y Arisaka capturado.
+- Carabina Mosin M44.
+- Subfusiles Tipo 50 (nuevo, la copia china del PPSh), PPSh-41 y Thompson capturado.
+- Fusil ametrallador ZB vz. 26 (nuevo) y DP-28.
+- Ametralladora Maxim, Mosin de tirador.
+- Pistola Mauser C96 (nueva) y Tokarev.
+- Bazuca de 2,36 capturada, granada de mango y mortero Tipo 31 de 60 milímetros (nuevo).
+Vehículos: casi nada. Un GAZ-67, el reactor MiG-15, la ametralladora antiaérea DShK, el mortero de 82 y el nido de ametralladora. Sin carros, sin transporte blindado y sin bombarderos. Su «grito» en combate es la corneta de asalto con los silbatos.
+
+Doctrina de los bots: los estadounidenses avanzan con fuego y movimiento y piden mucha artillería; los surcoreanos son prudentes; los norcoreanos atacan en oleadas y de noche; los voluntarios chinos se infiltran de noche, rodean, se pegan al enemigo para que no pueda usar su artillería y lanzan muchas granadas.
+
+Seis mapas históricos:
+- Inchon (15 de septiembre de 1950): el desembarco desde el mar, de Wolmido a la playa Azul.
+- Seúl (septiembre de 1950): barricadas, el río Han y el palacio.
+- El perímetro de Pusan (agosto de 1950): el río Naktong y el «callejón de los bolos».
+- El embalse de Chosin (noviembre y diciembre de 1950): montañas nevadas a cuarenta bajo cero, de Yudam-ni a Koto-ri, con helipuertos.
+- La Cresta del Corazón Roto (septiembre y octubre de 1951): picos de granito y búnkeres.
+- La colina Pork Chop (abril y julio de 1953): trincheras; los voluntarios chinos aparecen también por dos entradas de túnel.
+
+Una campaña, «La tierra de la calma matutina», de siete misiones, que alterna los puntos de vista de los dos bandos. Personajes ficticios: el cabo Han Min-su y su hermana Han Sun-hee, el sargento de marines Ray Delgado, el voluntario chino Liu Wenbin, el recluta norcoreano Ri Chol-jin y el soldado Eddie Brooks. Las misiones:
+1. Domingo de lluvia: con el ejército surcoreano, defender Seúl en junio de 1950 mientras los civiles cruzan el río Han.
+2. El callejón de los bolos: con la 1.ª División surcoreana, cazar carros de noche en Tabu-dong con la superbazuca.
+3. Marea de septiembre: con los marines, el desembarco de Inchon.
+4. Cornetas en Yudam-ni: con los voluntarios chinos, el asalto nocturno en la nieve de Chosin.
+5. Hacia el mar: con los marines, defender la pista de Hagaru-ri hasta que salgan los heridos.
+6. La colina 931: con el ejército norcoreano, defender la Cresta del Corazón Roto.
+7. La última colina: con la 7.ª División, aguantar la noche en Pork Chop.
+
+Dos misiones sueltas, en el menú Misiones:
+- Las barricadas de Seúl: asalto con los marines en septiembre de 1950.
+- Patrulla nocturna en Pork Chop: emboscada en la tierra de nadie en 1953.
+
+Quince sonidos nuevos: la corneta china de asalto con silbatos, los silbatos de mando, los gritos de asalto norcoreanos y surcoreanos, el disparo de la superbazuca, del Tipo 50, del ZB vz. 26 y de la SG-43, los cañones del MiG-15, las turbinas del F-86 y del MiG-15, el rotor del H-13, el motor V12 del M46, el viento helado de Chosin y los pasos sobre hielo.
+
+Cuatro pistas de música originales que solo suenan en las batallas de la Guerra de Corea: combate en calma (colinas con una flauta pentatónica), combate en tensión (llamadas de trompa como cornetas lejanas), combate intenso (asalto a la cresta) y sigilo (noche helada en Chosin).
+
+Once frases de voz nuevas (radio, órdenes y gritos), en español y en inglés, y la traducción al inglés de todos los textos del mod.
+
+
+SEGUNDA PARTE: CÓMO ESTÁ HECHO, ARCHIVO POR ARCHIVO
+
+Todo está en la carpeta data\mods\guerra_de_corea. El nombre de la carpeta es el identificador del mod.
+
+1. mod.json, la ficha. Dice el identificador, el nombre, el autor, la versión, la descripción que se oye en el menú Mods, la licencia, que se activa solo («activo_por_defecto»: true), la versión mínima del juego («requiere_version»: "1.3.0") y que su música se suma a la de serie («musica»: "sumar").
+
+2. datos\naciones.json. Lo primero que hay que pensar en un mod de época nueva son los ejércitos. Cada uno tiene:
+- «nombre», «ejercito», «gentilicio» y «descripcion», en español (la traducción va en idiomas).
+- «era»: "corea" y «era_nombre»: "Guerra de Corea". Basta con escribir una época nueva en los ejércitos para que el juego la ofrezca en sus menús con ese nombre.
+- «armas»: para cada familia genérica, la lista de armas del ejército. La primera es la de serie y las demás se eligen al aparecer. Aquí está la gran ventaja de un mod: la mayoría de las armas ya existen en el juego y solo se nombran. Por ejemplo, Corea del Norte usa "ppsh_41", "mosin_nagant" y "dp_28", que son de serie; Estados Unidos, "m1_garand" y "bar_m1918". Ojo: si una familia que usan las clases (fusil, carabina, subfusil, ametralladora, ametralladora de apoyo, precisión, pistola, antitanque, granada y mortero) se deja vacía, el soldado recibe el arma genérica; por eso todas tienen al menos una. Las que las clases no usan (lanzallamas, escopeta, lanzagranadas...) sí pueden ir vacías: ese ejército no las tiene.
+- «vehiculos»: qué vehículo pone el ejército en cada hueco de los mapas (jeep, blindado, tanque, caza, bombardero, antiaéreo, artillería, nido de ametralladora, helicóptero, lancha, destructor). null quiere decir que no lo tiene y no se pone: por eso los voluntarios chinos y los surcoreanos no tienen carros. También se pueden usar vehículos de serie: el T-34/85, el Pershing, el Yak-9 o el LVT.
+- «grito»: el sonido que suena cuando un grupo de ese ejército grita al atacar. Los voluntarios chinos usan corneta_china_asalto, un sonido nuevo del mod.
+
+3. datos\armas.json. Solo las armas que no existían: la superbazuca M20, el M1C Garand, la SG-43, el Tipo 50, el fusil Zhongzheng, el ZB vz. 26, la Mauser C96, el mortero Tipo 31 y los cañones del MiG-15. Cada una es una entrada completa, porque el juego no hereda campos al cargar. El truco para hacerla es partir de un arma de serie parecida de data\datos\armas.json, copiarla entera y cambiar lo que la distingue: el Tipo 50 parte del PPSh-41 y cambia el cargador de 71 por uno de 35; la superbazuca parte de la bazuca y tiene más daño contra blindajes («daño_vehiculo» y «blindaje_2»). Los campos que más importan son «base» (la familia genérica, con la que el juego, los bots y el sonido saben qué es), «nacion» (el ejército, informativo) y «sonido» y «sonido_recarga» (claves del catálogo de sonidos; aquí muchas son nuevas del mod, como disparo_bazuca_35 o disparo_tipo50).
+
+4. datos\vehiculos.json. Igual: cada vehículo nuevo se copió de uno de serie y se cambió. El M46 Patton parte del M26 Pershing con más velocidad y el motor motor_m46; el F-86 Sabre y el MiG-15 parten del reactor genérico; el Corsair de Corea parte del Corsair de serie y lleva napalm; el Il-10 parte del Il-2; el H-13 parte del helicóptero genérico, con menos vida y velocidad, «punto_aparicion»: false y solo tres asientos: el piloto y dos heridos en camilla. «motor» es la clave del sonido del motor y «modelo» dice de qué genérico sale.
+
+5. datos\ia.json. Solo la parte «doctrina», con un apartado por ejército y las mismas claves que las doctrinas de serie de data\datos\ia.json. Los números que también existen en la dificultad se suman; el resto se toma tal cual. Por ejemplo, los voluntarios chinos tienen «ataque_nocturno»: 0,95, «infiltracion»: 0,85, «oleadas»: true y «agarrar_cinturon_m»: 40 (se acercan a cuarenta metros para que el enemigo no pueda pedir artillería sin darse a sí mismo).
+
+6. mapas\*.json. Seis fichas cortas; el generador del juego construye el terreno. Cada una tiene:
+- «id» que empieza por guerra_de_corea_ y «orden» del 300 al 305.
+- «historico»: true para salir en Batallas históricas y «guerra»: "corea".
+- «bioma»: costa en Inchon (el bando A llega desde el mar, con portaaviones, lanchas y destructor) y campo en el resto (con relieve, el campo lleva un río: el Han o el Naktong).
+- «paisaje»: nieve en Chosin, ruinas en Seúl, montaña en la Cresta del Corazón Roto y en Pork Chop.
+- «nombres_banderas» con lugares reales ordenados desde la base del bando A hasta la del bando B, y «orden_banderas»: true para que el generador respete ese orden.
+- «equipos»: el bando A es el que ataca. Un equipo puede cambiar un vehículo solo en ese mapa: en Seúl, los norcoreanos llevan el cañón de asalto SU-76 («vehiculos»: {"tanque": "su76"}). Y puede tener túneles solo en ese mapa: en Pork Chop, los voluntarios chinos llevan «tuneles»: 2, porque en 1953 habían excavado redes de túneles bajo las colinas.
+- «helicopteros»: true en Inchon y Chosin, para que haya helipuertos (con el H-13).
+
+7. fuentes\campanas_guerra_de_corea.json. El guion de la campaña, escrito siguiendo docs\guia_guion_campanas.md: todos los textos en español y en inglés, el prólogo y el epílogo, los personajes y, por misión, el mapa, el bando («equipo»), la plantilla, la dificultad, la semilla, los bots, la hora, el clima, la narración de inicio y de fin y el briefing. Esta campaña no tiene «nacion» porque cada capítulo es de un bando: el truco es «naciones», que cambia el ejército de un bando solo en esa misión. Por ejemplo, el capítulo 1 usa el mapa de Seúl con {"A": "corea_sur", "B": "corea_norte"}, y el capítulo 2 pone a Corea del Sur en el bando B del perímetro de Pusan. La campaña se construye con esta orden, desde la carpeta del juego:
+    .venv\Scripts\python.exe herramientas\crear_campanas.py --mod data\mods\guerra_de_corea
+La herramienta genera los objetivos con la semilla de cada misión y escribe campanas\corea_calma_matutina.json. Si un mapa o una plantilla está mal escrito, lo dice y no escribe nada. Las pruebas del proyecto piden que cada campaña tenga al menos siete misiones.
+
+8. misiones\*.json. Las dos misiones sueltas se generaron con un pequeño programa que usa el generador de misiones del juego: juego.simulacion.generador_misiones.generar(ficha del mapa, plantilla, equipo, dificultad, semilla, bots, 150, nombre). Después se les puso el nombre y el briefing en español, la hora y el clima, y se guardaron como JSON. También se pueden crear desde el juego, con Crear y Generador de misiones, y copiar desde data\misiones_usuario a la carpeta misiones del mod.
+
+9. sonidos\catalogo.json y los archivos .ogg. El catálogo tiene el mismo formato que data\sonidos\catalogo.json: clave, categoría, grupo, si es bucle, descripción, «receta», «params» (duración y sonoridad), «variantes» (tomas distintas) y «respaldo» (el sonido de serie que suena si falta el archivo). La receta puede ser un texto o una familia física del Generador de Sonidos Extendidos con sus parámetros. Aquí hay de todo: tubo_sonoro con excitador de labios para la corneta (las notas de una corneta natural, sol, do, mi y sol), silbato para los silbatos, multitud para los gritos, secuencia para juntar corneta y silbatos o los dos cañones del MiG, arma_fuego con el calibre y el cañón del ZB vz. 26, reactor para las turbinas, rotor y motor_cilindros de seis cilindros opuestos para el H-13, motor_cilindros V12 con dientes de oruga para el M46, viento en capas para Chosin y pisada sobre nieve con fractura de hielo para los pasos. Los archivos se generaron con:
+    D:\Antigravity\GeneradorSonidosExtendidos\.venv\Scripts\python.exe herramientas\generar_sonidos.py --generador D:\Antigravity\GeneradorSonidosExtendidos --catalogo data\mods\guerra_de_corea\sonidos\catalogo.json --salida data\mods\guerra_de_corea\sonidos
+y se comprobaron con la misma orden añadiendo --comprobar. Un detalle: los sonidos de ambiente se generan en estéreo solo si «params» lleva «estereo»: true, como viento_chosin. Puedes sustituir cualquier .ogg por una grabación tuya con el mismo nombre.
+Nota sincera: el juego elige él solo el sonido de los pasos (paso_ y la superficie) y el del ambiente (amb_ y el paisaje). Por eso viento_chosin y paso_hielo están en el catálogo, listos para usarse, pero no suenan solos. Si renombras viento_chosin a amb_nieve, sustituirá al ambiente de serie en todos los mapas nevados mientras el mod esté activo, también en los de la Segunda Guerra Mundial; por eso no se ha hecho. La clave silbato_asalto tampoco la pide ningún arma: está para quien quiera usarlo, por ejemplo como «grito» de otro ejército.
+
+10. musica\partituras\*.json y las pistas. Cada partitura es una pieza escrita con los mismos pasos que las piezas de herramientas\generar_musica.py (función pieza_json): tempo, tónica, modo, compás y una lista de pasos como prog (la progresión de acordes), prog_tema (el tema principal del juego), capa_pad, capa_bajo, capa_ostinato, capa_melodia, capa_tema, capa_timbal, capa_golpes, capa_caja, capa_bombo, platillo y nota. Con «nota» se escriben a mano melodías enteras: así está hecho el motivo pentatónico de la flauta (re, fa, sol, la y do), que es original. La «circunstancia» dice cuándo suena, y como la época es nueva lleva el sufijo _corea: combate_calma_corea, combate_tension_corea, combate_intenso_corea y sigilo_corea. Esas pistas solo suenan en las batallas en las que hay un ejército de la época corea. Las pistas se generaron con:
+    .venv\Scripts\python.exe herramientas\generar_musica.py --mod data\mods\guerra_de_corea
+
+11. voces\frases.json. Once frases nuevas que empiezan por corea_, cada una con su grupo (radio, orden o grito) y su texto en español y en inglés. Las grabaciones irán en voces\es\<voz>\<clave>.ogg y voces\en\<voz>\<clave>.ogg: las genera el proyecto con su motor de voz, y la narración de la campaña irá en voces\<idioma>\narrador. Mientras falten, el juego dice el texto con el lector de pantalla.
+
+12. idiomas\en\textos.json. La traducción al inglés de todos los textos del mod que no son bilingües: nombres y descripciones de armas, vehículos, asientos nuevos, ejércitos, el nombre de la época, los mapas, el mod y las misiones sueltas. La clave es el texto en español exacto y el valor, el inglés. Los nombres de lugares de las banderas no se traducen. La campaña no necesita estar aquí porque ya es bilingüe.
+
+13. LEEME.txt y LEEME_en.txt. Lo que estás leyendo, en español y en inglés.
+
+Orden para hacer un mod como este:
+1. Crea la carpeta y mod.json.
+2. Escribe los ejércitos con su época, usando todas las armas y vehículos de serie que puedas.
+3. Escribe solo las armas y los vehículos que falten y la doctrina. Para no copiar a mano, este mod se hizo con un programa corto que lee los JSON de serie, copia el arma o el vehículo parecido, cambia lo que hace falta y escribe los archivos del mod, igual que herramientas\datos_segunda_guerra.py hace con los de serie.
+4. Escribe los mapas y pruébalos en Partida rápida.
+5. Escribe el guion de la campaña y constrúyela.
+6. Genera las misiones sueltas.
+7. Escribe el catálogo de sonidos, genera los sonidos y haz que las armas, los vehículos y los ejércitos los usen.
+8. Escribe las partituras y genera la música.
+9. Escribe las frases y la traducción.
+10. Abre el juego, entra en Mods y comprueba que sale activo; si algo falla, mira data\logs\sesion.log.
+
+
+TERCERA PARTE: HISTORIA Y RESPETO
+
+Las fechas, las unidades, los lugares y las armas son reales: el ataque del 25 de junio de 1950, la voladura del puente del Han con refugiados encima, la superbazuca enviada en julio, el perímetro de Pusan, el desembarco de Inchon con sus mareas, la entrada de los voluntarios chinos por el Yalu, la batalla del embalse de Chosin a cuarenta bajo cero, los helicópteros de evacuación hacia los hospitales MASH, la Cresta del Corazón Roto, Pork Chop y el armisticio de Panmunjom, que no fue una paz. Los personajes son ficticios. La campaña cuenta la experiencia de soldados de los dos bandos, el frío, el miedo y el compañerismo, y recuerda que la mayoría de los muertos fueron civiles. Ningún ejército se presenta como malvado ni como glorioso, no hay propaganda ni consignas de ningún régimen y el jugador nunca comete crímenes. Algunas cifras de las armas están ajustadas para que el juego sea jugable, respetando el orden y las proporciones reales.
+
+
+CUARTA PARTE: NOVEDADES DE LA 1.4.0
+
+La versión 1.1 del mod usa los sistemas nuevos de Frente Sonoro 1.4.0. Todo está en JSON: no hace falta programar nada.
+
+Lo que trae:
+- Un comandante de 1950. Para todos los ejércitos de la época, la artillería es la de los obuses de 105, el avión de reconocimiento es un reactor RF-80 que llega en seis segundos (se oye la turbina del F-86), los suministros los lanza un C-119 y los refuerzos son un batallón de reemplazo. Además hay una habilidad nueva, el ataque con napalm: cuatro pasadas de cazabombarderos a reacción, cara y lenta de recargar. Los voluntarios chinos no tienen aviones ni apenas artillería: sus morteros escondidos disparan pocas bombas, sus exploradores nocturnos se arrastran hasta la zona, los porteadores llevan la munición a la espalda y los refuerzos salen al toque de corneta. Los norcoreanos mandan patrullas en vez de aviones y llevan la munición en carros de bueyes, de noche. Ni chinos ni norcoreanos tienen napalm.
+- Un tiempo nuevo, la ventisca siberiana: suena como la nieve, deja ver muy poco, tapa los sonidos y frena mucho a los vehículos. Los seis mapas tienen clima cambiante; el del Chosin alterna nieve y ventisca.
+- Una obra nueva, el búnker de troncos y sacos de la guerra de posiciones, en los mapas de colinas (Chosin, la Cresta del Corazón Roto y Pork Chop).
+- Zonas con nombre y descripción en los seis mapas (se oyen al entrar en ellas y con Mayúsculas+L): el paso de Toktong, la carretera helada del Chosin, la cuchilla entre las cimas de la Cresta del Corazón Roto, el malecón de la playa Roja y los bancos de fango de Inchon, la trinchera de comunicación de Pork Chop, la orilla del Naktong y las barricadas de sacos de arroz de Seúl, entre otras.
+- Un lugar secreto en cada mapa (la colina de la compañía Fox, la cima de la 851, las escaleras del malecón de Inchon, el puesto de mando de Pork Chop, la colina 303 de Waegwan y la bandera del Capitolio de Seúl) y el aniversario de cada batalla.
+- Una operación encadenada, «Del Naktong al Chosin»: el perímetro de Pusan, Inchon, Seúl y el embalse de Chosin, de agosto a diciembre de 1950, siempre con las Naciones Unidas como bando A. El refuerzo de la ONU son cazabombarderos a reacción con napalm; el de Corea del Norte y China, una oleada al toque de corneta con morteros.
+- Rangos de los cuatro ejércitos: los del ejército de Estados Unidos de 1950, los surcoreanos y norcoreanos romanizados y, para los voluntarios chinos, que en 1950 no tenían rangos, los cargos en pinyin (de zhanshi, soldado, a yingzhang, jefe de batallón).
+- Dos eventos de la comunidad: el aniversario del desembarco de Inchon (15 de septiembre) y el del armisticio (27 de julio).
+- Seis términos nuevos en el glosario militar: perímetro de Pusan, corneta de asalto, línea principal de resistencia, puesto avanzado, ventana de marea y táctica de infiltración nocturna.
+
+Cómo está hecho:
+
+14. datos\comandante.json. No repite las habilidades de serie: solo dice lo que cambia. «por_era» tiene una entrada «corea» (la época de los cuatro ejércitos del mod) con los cambios de cada habilidad y la habilidad nueva «napalm», con «como»: "artilleria", «arma»: "napalm" (el arma de serie del Corsair), «sonido»: "motor_f86" y «sonido_silbido»: "motor_reaccion". «por_nacion» cambia, encima de lo de la época, las de china_corea y corea_norte, y les quita el napalm con «napalm»: null. Cada cambio puede traer «nombre», «descripcion», números como «coste», «recarga», «retraso», «proyectiles», «dispersion» o «radio», «arma» (el arma cuya explosión suena y que sale en los avisos de bajas) y «sonido» (la clave que se oye: la salida de la artillería, el avión o la patrulla, la caída de la caja o la llegada de los refuerzos); «sonido_silbido» cambia el sonido de cada proyectil que llega. Con null se quita una habilidad y una habilidad nueva lleva «como» (qué hace: artilleria, humo, reconocimiento, suministros o refuerzos). Como los cambios van por época y por ejército, el mod no cambia la radio de las batallas de serie.
+
+15. datos\clima.json. Un estado nuevo en «estados»: «ventisca_chosin». El identificador lleva el nombre del mod para no chocar con la ventisca de otro mod. Cada estado lleva «como» (el estado de serie al que suena), «vista» y «oido» (lo que multiplica lo que se ve y se oye), «barro» (barro por minuto; negativo, lo seca), «frena» (lo que frena a los vehículos de tierra), «nombre» y «aviso» (lo que se dice cuando llega). Los mapas lo usan en su campo «clima»: {"dinamico": true, "inicial": "nieve", "estados": {...}}, donde los números son lo probable que es cada estado; y las operaciones, en el «clima» de cada fase.
+
+16. datos\logistica.json. Un tipo de obra nuevo en «obras», «tipos»: bunker_troncos_corea, con su nombre, coste, segundos, tamaño y sonido. Se suman a las de serie. Cada mapa dice qué obras construyen sus ingenieros con «tipos_obra».
+
+17. Las fichas de mapas\*.json tienen campos nuevos:
+- «zonas»: una lista. Una zona sin «x» ni «y» solo pone la descripción a las zonas que el generador ya llama así (las banderas y los pueblos). Una zona con «x», «y» (metros desde la esquina del mapa), «radio» y «ambiente» es un sitio nuevo. Para saber dónde caen las banderas, abre el mapa en el editor de contenidos o en el juego.
+- «secretos»: [{"tipo": "lugar", "cerca": "<bandera>", "nombre": "...", "texto": "..."}]. El generador lo pone a unos metros de la bandera «cerca»; si allí no hay sitio libre (una cima muy empinada), se le da la posición exacta con «pos»: [x, y, altura], como en la colina 851 del mapa de la Cresta del Corazón Roto.
+- «aniversario»: la fecha de la batalla, por ejemplo "1950-11-27". Ese día la batalla sale la primera en Batallas históricas.
+- «clima» y «tipos_obra», explicados arriba.
+
+18. operaciones\*.json. corea_naktong_chosin.json, con cuatro fases; en Pusan y en el Chosin la ONU es el equipo B del mapa, por eso esas fases llevan «invertir»: true. Una operación tiene «id», «orden», «nombre», «guerra», «descripcion», «narracion», «tickets», «batallones» (los intentos del atacante), «fases» (cada una con su «mapa», «nombre», «narracion», «hora» y «clima»), «refuerzos» para A y B, «final_A», «final_B» y «bandos». El bando A de la operación es siempre el mismo: si en un mapa ese ejército es el equipo B, la fase lleva «invertir»: true. Cada refuerzo trae su «sonido», «arma», «alfombra» (true: una línea de bombas; false: impactos alrededor del blanco), «impactos» y «duracion_s». Se juega en el menú Operaciones.
+
+19. datos\progresion.json. «rangos»: cada ejército y sus nueve escalones, del más bajo al más alto (los umbrales de experiencia son los de serie). El «_info» del archivo explica por qué los chinos llevan cargos y no rangos.
+
+20. datos\eventos.json. «eventos»: una lista con «id», «nombre» en los dos idiomas, «fecha» (mes y día), «mapa» y «multiplicador» de experiencia. Se añaden a los de serie por id.
+
+21. datos\glosario.json. «terminos»: cada término con su «id» y sus textos en español («termino», «definicion», «ejemplo») y en inglés («term», «definition», «example»). Se añaden al glosario de Aprender y ayuda.
+
+Los textos nuevos en español (zonas, secretos, habilidades, tiempos, obras y operaciones) tienen su traducción en idiomas\en\textos.json; el glosario y los eventos ya se escriben en los dos idiomas. Este mod no añade sonidos ni frases de voz nuevas: usa los suyos y los de serie.
+
+
+LICENCIA
+
+CC BY 4.0. Los sonidos y la música se generaron con las herramientas del proyecto (Generador de Sonidos Extendidos y herramientas\generar_musica.py) y tienen la misma licencia. Las voces que genere el proyecto con el modelo Phonon tendrán licencia CC BY-NC 4.0 (no comercial).

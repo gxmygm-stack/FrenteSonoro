@@ -1,0 +1,147 @@
+{
+ "_info": "Los dos ejércitos de la Guerra de Invierno. armas: familia genérica -> armas del ejército (la primera es la de serie). vehiculos: vehículo genérico de los mapas -> el del ejército; null = no lo tiene.",
+ "finlandia": {
+  "nombre": "Finlandia",
+  "ejercito": "Ejército finlandés",
+  "gentilicio": "finlandeses",
+  "bando": "finlandia",
+  "era": "segunda_guerra",
+  "grito": "clamor_finlandia",
+  "idioma_gritos": "fi",
+  "descripcion": "Pocos, en esquís y con ropa blanca: fusiles Mosin M/28-30, el subfusil Suomi, el fusil ametrallador Lahti-Saloranta, cócteles molotov contra los carros y cazas Fokker D.XXI.",
+  "armas": {
+   "fusil": [
+    "mosin_m28_30",
+    "mosin_m39"
+   ],
+   "carabina": [
+    "mosin_m27"
+   ],
+   "subfusil": [
+    "suomi_kp31"
+   ],
+   "ametralladora": [
+    "lahti_saloranta"
+   ],
+   "ametralladora_apoyo": [
+    "maxim_m32_33"
+   ],
+   "precision": [
+    "m28_30_tirador"
+   ],
+   "pistola": [
+    "lahti_l35"
+   ],
+   "antitanque": [
+    "lahti_l39",
+    "molotov"
+   ],
+   "granada": [
+    "granada_m32"
+   ],
+   "mortero": [
+    "mortero_81_finlandes"
+   ],
+   "ametralladora_vehiculo": [
+    "dt_montada"
+   ],
+   "lanzallamas": [],
+   "escopeta": [],
+   "pistola_silenciada": [
+    "lahti_l35"
+   ],
+   "lanzagranadas": [],
+   "claymore": [],
+   "trampa": []
+  },
+  "vehiculos": {
+   "jeep": null,
+   "blindado": null,
+   "tanque": null,
+   "tanque_pesado": null,
+   "caza": "fokker_d21",
+   "bombardero": "blenheim",
+   "antiaereo": "bofors_40",
+   "artilleria": "canon_76_1902",
+   "ametralladora_fija": "nido_maxim",
+   "lanzacohetes_movil": null,
+   "helicoptero": null,
+   "helicoptero_ataque": null,
+   "reactor": null,
+   "lancha": null,
+   "destructor": null
+  }
+ },
+ "urss_1939": {
+  "nombre": "Unión Soviética (1939)",
+  "ejercito": "Ejército Rojo de 1939",
+  "gentilicio": "soviéticos",
+  "bando": "urss_1939",
+  "era": "segunda_guerra",
+  "grito": "clamor_urss",
+  "idioma_gritos": "ru",
+  "descripcion": "Divisiones enormes atadas a las carreteras: fusiles Mosin, la ametralladora DP-28, pocos subfusiles PPD, carros T-26 y T-28, cazas I-16 y mucha artillería. Todavía no hay PPSh.",
+  "armas": {
+   "fusil": [
+    "mosin_nagant"
+   ],
+   "carabina": [
+    "svt_38"
+   ],
+   "subfusil": [
+    "ppd_34_38"
+   ],
+   "ametralladora": [
+    "dp_28"
+   ],
+   "ametralladora_apoyo": [
+    "maxim_1910"
+   ],
+   "precision": [
+    "mosin_pem"
+   ],
+   "pistola": [
+    "tokarev_tt33"
+   ],
+   "antitanque": [
+    "granada_haz"
+   ],
+   "granada": [
+    "rgd_33"
+   ],
+   "mortero": [
+    "mortero_rm38"
+   ],
+   "lanzallamas": [
+    "roks_2"
+   ],
+   "ametralladora_vehiculo": [
+    "dt_montada"
+   ],
+   "escopeta": [],
+   "pistola_silenciada": [
+    "nagant_bramit"
+   ],
+   "lanzagranadas": [],
+   "claymore": [],
+   "trampa": []
+  },
+  "vehiculos": {
+   "jeep": "gaz_m1",
+   "blindado": "zis_5",
+   "tanque": "t26",
+   "tanque_pesado": "t28",
+   "caza": "i16",
+   "bombardero": "sb2",
+   "antiaereo": "antiaereo_61k",
+   "artilleria": "canon_76_1902",
+   "ametralladora_fija": "nido_maxim",
+   "lanzacohetes_movil": null,
+   "helicoptero": null,
+   "helicoptero_ataque": null,
+   "reactor": null,
+   "lancha": null,
+   "destructor": null
+  }
+ }
+}

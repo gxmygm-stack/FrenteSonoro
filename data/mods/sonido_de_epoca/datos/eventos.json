@@ -1,0 +1,14 @@
+{
+ "_info": "Evento del mod (1.4.0): se añade a los de serie. Sin «mapa»: no destaca ninguna batalla, solo da más experiencia ese día.",
+ "eventos": [
+  {
+   "id": "se_dia_radio",
+   "nombre": {
+    "es": "Día Mundial de la Radio",
+    "en": "World Radio Day"
+   },
+   "fecha": "02-13",
+   "multiplicador": 1.25
+  }
+ ]
+}

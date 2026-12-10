@@ -1,0 +1,123 @@
+{
+ "formato": 1,
+ "id": "ultima_trinchera_04_marea_alta",
+ "nombre": "Marea alta",
+ "plantilla": "supervivencia",
+ "mapa": "ultima_trinchera_faro",
+ "ficha_mapa": {
+  "formato": 1,
+  "generador": 1,
+  "id": "ultima_trinchera_faro",
+  "orden": 313,
+  "nombre": "La isla del faro",
+  "descripcion": "El faro y el embarcadero de una isla pequeña y rocosa: el mar a un lado, las casas de los pescadores al otro y los límites del mapa cerrando el resto.",
+  "guerra": "segunda_guerra",
+  "historico": false,
+  "bioma": "puerto",
+  "paisaje": "",
+  "tamano": 500,
+  "semilla": 3104,
+  "relieve": 0.5,
+  "num_banderas": 3,
+  "num_pueblos": 1,
+  "vegetacion": 0.2,
+  "aviacion": false,
+  "armada": false,
+  "blindados": false,
+  "nombres_banderas": [
+   "El embarcadero",
+   "La casa del farero",
+   "El faro"
+  ],
+  "orden_banderas": true,
+  "equipos": {
+   "A": {
+    "nombre": "Reino Unido",
+    "nacion": "reino_unido"
+   },
+   "B": {
+    "nombre": "Alemania",
+    "nacion": "alemania"
+   }
+  },
+  "nombres_pueblos": [
+   "Punta Farola"
+  ],
+  "vehiculos": [
+   {
+    "tipo": "lancha",
+    "equipo": "A",
+    "pos": [
+     157.6,
+     78.3,
+     0.0
+    ],
+    "rumbo": 0.0
+   },
+   {
+    "tipo": "lancha",
+    "equipo": "B",
+    "pos": [
+     150.0,
+     460.0,
+     0.0
+    ],
+    "rumbo": 180.0
+   },
+   {
+    "tipo": "ametralladora_fija",
+    "equipo": "bandera",
+    "pos": [
+     355.9,
+     176.6,
+     5.1
+    ],
+    "rumbo": 0.0
+   },
+   {
+    "tipo": "ametralladora_fija",
+    "equipo": "bandera",
+    "pos": [
+     225.8,
+     263.8,
+     14.9
+    ],
+    "rumbo": 0.0
+   },
+   {
+    "tipo": "ametralladora_fija",
+    "equipo": "bandera",
+    "pos": [
+     402.9,
+     342.4,
+     9.5
+    ],
+    "rumbo": 0.0
+   }
+  ]
+ },
+ "equipo_jugador": "A",
+ "dificultad": "normal",
+ "bots": {
+  "A": 8,
+  "B": 22
+ },
+ "tickets": {
+  "A": 180,
+  "B": 150
+ },
+ "tiempo_limite": 0,
+ "objetivos": [
+  {
+   "tipo": "sobrevivir",
+   "segundos": 300
+  },
+  {
+   "tipo": "eliminar",
+   "cantidad": 25
+  }
+ ],
+ "semilla": 7104,
+ "briefing": "Oleada cuatro. En la isla del faro no hay adónde ir: aguanta cinco minutos y abate a veinticinco enemigos.",
+ "hora": "noche"
+}

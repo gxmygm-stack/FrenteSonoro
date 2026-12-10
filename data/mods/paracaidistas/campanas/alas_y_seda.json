@@ -1,0 +1,847 @@
+{
+ "formato": 1,
+ "id": "alas_y_seda",
+ "orden": 300,
+ "guerra": "segunda_guerra",
+ "nacion": "paracaidistas_britanicos",
+ "nombre": {
+  "es": "Alas y seda",
+  "en": "Wings and Silk"
+ },
+ "descripcion": {
+  "es": "Cuatro años de guerra que caen del cielo. En mayo de 1941, el cabo Paul Hartmann salta sobre los olivares de Maleme y el soldado neozelandés Jack Morrow lo espera en la cota 107. En 1944 y 1945, el cabo británico Tom Ashdown aterriza en planeador junto al puente Pegasus y al otro lado del Rin, donde un paracaidista alemán muy cansado lo está esperando.",
+  "en": "Four years of war falling from the sky. In May 1941, Corporal Paul Hartmann jumps over the olive groves of Maleme and New Zealand Private Jack Morrow waits for him on Hill 107. In 1944 and 1945, British Lance Corporal Tom Ashdown lands by glider beside Pegasus Bridge and on the far side of the Rhine, where a very tired German paratrooper is waiting for him."
+ },
+ "personajes": [
+  {
+   "id": "hartmann",
+   "nombre": "Cabo Paul Hartmann",
+   "descripcion": {
+    "es": "Paracaidista alemán del Regimiento de Asalto que saltó sobre Maleme. Hijo de un relojero de Friburgo; se alistó porque quería volar y aprendió muy pronto lo que cuesta caer.",
+    "en": "German paratrooper of the Assault Regiment that jumped over Maleme. A Freiburg watchmaker's son; he joined up because he wanted to fly and learned very quickly what it costs to fall."
+   }
+  },
+  {
+   "id": "morrow",
+   "nombre": "Soldado Jack Morrow",
+   "descripcion": {
+    "es": "Neozelandés del 22.º Batallón, en la cota 107. Esquilador de ovejas en Hawke's Bay, tirador paciente y hombre de pocas palabras.",
+    "en": "New Zealander of the 22nd Battalion, on Hill 107. A sheep shearer from Hawke's Bay, a patient shot and a man of few words."
+   }
+  },
+  {
+   "id": "tipene",
+   "nombre": "Cabo Hemi Tipene",
+   "descripcion": {
+    "es": "Del 28.º Batallón, el batallón maorí. Amigo de Morrow desde la escuela; canta cuando tiene miedo y nunca deja a nadie atrás.",
+    "en": "Of the 28th, the Māori Battalion. Morrow's friend since school; he sings when he is afraid and never leaves anyone behind."
+   }
+  },
+  {
+   "id": "ashdown",
+   "nombre": "Cabo Tom Ashdown",
+   "descripcion": {
+    "es": "Soldado británico de la compañía D del segundo batallón del Oxfordshire and Buckinghamshire, los Ox and Bucks. Aprendiz de impresor en Oxford; aterriza en planeador en Normandía y en el Rin.",
+    "en": "British soldier of D Company, Second Battalion, the Oxfordshire and Buckinghamshire, the Ox and Bucks. An apprentice printer from Oxford; he lands by glider in Normandy and on the Rhine."
+   }
+  },
+  {
+   "id": "lyle",
+   "nombre": "Sargento Frank Lyle",
+   "descripcion": {
+    "es": "Piloto de planeador del Regimiento de Pilotos de Planeador. Vuela de noche con un cronómetro y un mapa en la rodilla, y después pelea como un soldado más.",
+    "en": "Glider pilot of the Glider Pilot Regiment. He flies at night with a stopwatch and a map strapped to his knee, and afterwards fights like any other soldier."
+   }
+  }
+ ],
+ "prologo": {
+  "es": "Escucha. Tres motores que no van al mismo compás, un ronroneo áspero que hace temblar la chapa ondulada. Es mayo de 1941, en un aeródromo de polvo cerca de Atenas, y el amanecer huele a gasolina y a tomillo.\nEl cabo Paul Hartmann comprueba por cuarta vez la anilla de su paracaídas. Tiene veintidós años. Su padre arreglaba relojes en Friburgo, y él aprendió de niño a escuchar el tictac para saber si una máquina estaba sana. Ahora escucha los motores del Junkers y no sabe qué piensan.\n«Creta», dice el sargento, y señala el mar. «Dicen que allí no hay casi nadie.»\nAl otro lado de ese mar, en una colina pelada sobre un aeródromo, el soldado Jack Morrow limpia su fusil a la sombra de un olivo. Es neozelandés, esquilaba ovejas en Hawke's Bay y nunca había visto un avión de cerca hasta este año. Su amigo Hemi Tipene, del batallón maorí, le ha prometido que cuando acabe la guerra irán juntos a pescar.\nTres años después, en una base de Inglaterra, el cabo Tom Ashdown sube a un planeador de madera que cruje como un armario viejo. El piloto, el sargento Frank Lyle, lleva un cronómetro colgado del cuello.\nEsta es la historia de hombres que caían del cielo colgados de un trozo de seda, y de los que los esperaban abajo. Ninguno elegía dónde caer.",
+  "en": "Listen. Three engines that won't keep time, a rough purr that sets the corrugated metal trembling. It is May 1941, on a dusty airfield near Athens, and the dawn smells of petrol and thyme.\nCorporal Paul Hartmann checks the ring of his parachute for the fourth time. He is twenty-two. His father repaired watches in Freiburg, and as a boy he learned to listen to the ticking to know whether a mechanism was healthy. Now he listens to the Junkers' engines and cannot tell what they are thinking.\n“Crete,” says the sergeant, pointing at the sea. “They say there's hardly anyone there.”\nOn the other side of that sea, on a bare hill above an airfield, Private Jack Morrow cleans his rifle in the shade of an olive tree. He is a New Zealander, he sheared sheep in Hawke's Bay and had never seen an aeroplane up close until this year. His friend Hemi Tipene, of the Māori Battalion, has promised that when the war is over they will go fishing together.\nThree years later, at a base in England, Lance Corporal Tom Ashdown climbs into a wooden glider that creaks like an old wardrobe. The pilot, Sergeant Frank Lyle, has a stopwatch hanging round his neck.\nThis is the story of men who fell from the sky hanging from a piece of silk, and of those who waited for them below. None of them chose where to fall."
+ },
+ "epilogo": {
+  "es": "El Rin corre ancho y gris bajo la neblina de la mañana. Ya no se oyen motores. Solo el agua, los pájaros que vuelven a los árboles rotos y, de vez en cuando, una voz que llama a alguien por su nombre.\nCreta costó tanto a los paracaidistas alemanes que su mando no volvió a lanzar una gran operación aerotransportada. Los aliados sacaron la lección contraria y construyeron divisiones enteras que caían del cielo: Normandía, Holanda, el Rin. Varsity fue el último gran salto de la guerra.\nPaul Hartmann pasó el resto de la guerra y algunos meses más en un campo de prisioneros en Inglaterra. Trabajó en una granja de Oxfordshire y, años después, abrió una relojería en Friburgo. En el escaparate nunca puso ninguna foto de uniforme.\nJack Morrow volvió a Hawke's Bay en 1945, más delgado y más callado. Hemi Tipene volvió también. Fueron a pescar, como habían prometido, y casi no hablaron de Creta.\nFrank Lyle no volvió a pilotar un planeador. Decía que el silencio de un avión sin motor es lo más hermoso y lo más terrible que había oído nunca.\nTom Ashdown regresó a la imprenta de Oxford. En 1956 llegó una carta con matasellos alemán. Dentro había una foto de un taller lleno de relojes y una frase en un inglés esmerado: «Gracias por el agua.»\nLa seda de los paracaídas se convirtió, en muchos pueblos de Europa, en vestidos de novia. Es la única forma en que alguien quiso volver a verla caer.",
+  "en": "The Rhine runs wide and grey under the morning haze. No engines can be heard now. Only the water, the birds returning to the broken trees and, every now and then, a voice calling someone by name.\nCrete cost the German paratroopers so much that their command never again launched a large airborne operation. The Allies drew the opposite lesson and built whole divisions that fell from the sky: Normandy, Holland, the Rhine. Varsity was the last great drop of the war.\nPaul Hartmann spent the rest of the war, and some months more, in a prisoner-of-war camp in England. He worked on a farm in Oxfordshire and, years later, opened a watch shop in Freiburg. He never put a photograph in uniform in the window.\nJack Morrow went home to Hawke's Bay in 1945, thinner and quieter. Hemi Tipene came home too. They went fishing, as they had promised, and hardly ever spoke of Crete.\nFrank Lyle never flew a glider again. He used to say that the silence of an aircraft with no engine was the most beautiful and the most terrible thing he had ever heard.\nTom Ashdown went back to the print works in Oxford. In 1956 a letter arrived with a German postmark. Inside was a photograph of a workshop full of clocks and one sentence in careful English: “Thank you for the water.”\nIn many villages across Europe, parachute silk was turned into wedding dresses. It was the only way anyone wanted to see it fall again."
+ },
+ "misiones": [
+  {
+   "formato": 1,
+   "id": "alas_y_seda_1",
+   "nombre": {
+    "es": "Los olivos de Maleme",
+    "en": "The Olive Groves of Maleme"
+   },
+   "plantilla": "asalto",
+   "mapa": "paracaidistas_creta",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "paracaidistas_creta",
+    "orden": 300,
+    "nombre": "Creta: Maleme y la cota 107",
+    "descripcion": "20 de mayo de 1941. Los Ju 52 sueltan a los paracaidistas alemanes sobre los olivares del Tavronitis; la cota 107 domina el aeródromo de Maleme, defendido por los neozelandeses.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "montana",
+    "tamano": 1400,
+    "semilla": 41520,
+    "relieve": 0.6,
+    "num_banderas": 7,
+    "num_pueblos": 3,
+    "vegetacion": 0.55,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Cauce del Tavronitis",
+     "Puente del Tavronitis",
+     "Aeródromo de Maleme",
+     "Cota 107",
+     "Pirgos",
+     "Platanias",
+     "Galatas"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Paracaidistas alemanes",
+      "nacion": "paracaidistas_alemanes",
+      "vehiculos": {
+       "caza": "dfs230"
+      }
+     },
+     "B": {
+      "nombre": "Commonwealth (Nueva Zelanda)",
+      "nacion": "reino_unido",
+      "vehiculos": {
+       "caza": "hurricane",
+       "bombardero": "hurricane",
+       "tanque": "matilda_ii",
+       "tanque_pesado": "matilda_ii"
+      }
+     }
+    },
+    "nombres_pueblos": [
+     "Maleme",
+     "Pirgos",
+     "Platanias"
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "facil",
+   "bots": {
+    "A": 10,
+    "B": 8
+   },
+   "tickets": {
+    "A": 210,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "capturar",
+     "bandera": 1
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 2
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 3
+    },
+    {
+     "tipo": "defender",
+     "bandera": 3,
+     "segundos": 90
+    }
+   ],
+   "semilla": 3101,
+   "briefing": {
+    "es": "Creta, 20 de mayo de 1941, ocho de la mañana. Has saltado con el Regimiento de Asalto al oeste del aeródromo de Maleme. Recoge las armas de los contenedores, toma el cauce y el puente del Tavronitis y aguanta la última posición.",
+    "en": "Crete, 20 May 1941, eight in the morning. You have jumped with the Assault Regiment west of Maleme airfield. Collect the weapons from the containers, take the Tavronitis riverbed and bridge, and hold the last position."
+   },
+   "hora": "dia",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 1",
+    "en": "Chapter 1"
+   },
+   "narracion_inicio": {
+    "es": "Los tres motores del Junkers rugen a menos de doscientos metros sobre el mar. Por la puerta abierta entra un viento caliente que huele a sal. Doce hombres en pie, enganchados al cable, se miran las botas.\nSe enciende la luz roja. El jefe de salto grita algo que el viento se lleva. Hartmann siente la mano del compañero de detrás en el hombro.\n«¡Luz verde! ¡Fuera!»\nY luego nada: un segundo de caída, el tirón brutal de la seda que se abre, y el silencio. Abajo, los olivos plateados del cauce del Tavronitis. Y entonces empiezan los disparos desde la colina. Hartmann oye las balas rasgar la tela de los paracaídas que caen a su lado. Alguien grita y deja de gritar.\nToca tierra entre piedras y raíces, rueda, se suelta el arnés con los dedos temblando. Solo lleva una pistola. Las armas están en los contenedores, que han caído por todo el valle.\n«¡Contenedor a la izquierda!», susurra un muchacho de Hamburgo con la cara llena de polvo.\nPrimero, las armas. Después, el puente.",
+    "en": "The Junkers' three engines roar less than two hundred metres above the sea. A hot wind smelling of salt pours in through the open door. Twelve men on their feet, hooked to the static line, staring at their boots.\nThe red light comes on. The jumpmaster shouts something the wind carries away. Hartmann feels the hand of the man behind him on his shoulder.\n“Green light! Go!”\nThen nothing: a second of falling, the brutal jerk of the silk opening, and silence. Below, the silver olive trees of the Tavronitis riverbed. And then the firing starts from the hill. Hartmann hears bullets tearing through the canopies falling beside him. Someone screams and stops screaming.\nHe hits the ground among stones and roots, rolls, unclips the harness with trembling fingers. He has only a pistol. The weapons are in the containers, scattered all over the valley.\n“Container on the left!” whispers a boy from Hamburg, his face covered in dust.\nFirst, the weapons. Then, the bridge."
+   },
+   "narracion_fin": {
+    "es": "Al mediodía, el puente de hierro del Tavronitis es suyo. Hartmann se sienta a la sombra de un estribo y bebe el último trago de la cantimplora. El agua sabe a metal.\nEn el olivar quedan muchos paracaídas colgados de las ramas, quietos, como ropa tendida. Nadie los mira.\nEl sargento cuenta a los que quedan y deja de contar a la mitad. Arriba, en la cota 107, los neozelandeses siguen disparando. El aeródromo está ahí mismo, a menos de un kilómetro, y parece tan lejos como Alemania.",
+    "en": "By midday, the iron bridge over the Tavronitis is theirs. Hartmann sits in the shade of a pier and drinks the last mouthful from his water bottle. The water tastes of metal.\nIn the olive grove many parachutes hang from the branches, motionless, like washing on a line. Nobody looks at them.\nThe sergeant counts the men who are left and stops halfway. Up on Hill 107, the New Zealanders are still firing. The airfield is right there, less than a kilometre away, and it seems as far away as Germany."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "alas_y_seda_2",
+   "nombre": {
+    "es": "La cota 107",
+    "en": "Hill 107"
+   },
+   "plantilla": "defensa",
+   "mapa": "paracaidistas_creta",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "paracaidistas_creta",
+    "orden": 300,
+    "nombre": "Creta: Maleme y la cota 107",
+    "descripcion": "20 de mayo de 1941. Los Ju 52 sueltan a los paracaidistas alemanes sobre los olivares del Tavronitis; la cota 107 domina el aeródromo de Maleme, defendido por los neozelandeses.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "montana",
+    "tamano": 1400,
+    "semilla": 41520,
+    "relieve": 0.6,
+    "num_banderas": 7,
+    "num_pueblos": 3,
+    "vegetacion": 0.55,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Cauce del Tavronitis",
+     "Puente del Tavronitis",
+     "Aeródromo de Maleme",
+     "Cota 107",
+     "Pirgos",
+     "Platanias",
+     "Galatas"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Paracaidistas alemanes",
+      "nacion": "paracaidistas_alemanes",
+      "vehiculos": {
+       "caza": "dfs230"
+      }
+     },
+     "B": {
+      "nombre": "Commonwealth (Nueva Zelanda)",
+      "nacion": "reino_unido",
+      "vehiculos": {
+       "caza": "hurricane",
+       "bombardero": "hurricane",
+       "tanque": "matilda_ii",
+       "tanque_pesado": "matilda_ii"
+      }
+     }
+    },
+    "nombres_pueblos": [
+     "Maleme",
+     "Pirgos",
+     "Platanias"
+    ]
+   },
+   "equipo_jugador": "B",
+   "dificultad": "normal",
+   "bots": {
+    "B": 10,
+    "A": 12
+   },
+   "tickets": {
+    "B": 150,
+    "A": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "defender",
+     "bandera": 6,
+     "segundos": 120
+    },
+    {
+     "tipo": "proteger",
+     "bandera": 6,
+     "segundos": 150,
+     "vida": 900,
+     "clase_objetivo": "deposito",
+     "nombre_objetivo": "Nuestro depósito de munición"
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 12
+    }
+   ],
+   "semilla": 3102,
+   "briefing": {
+    "es": "Creta, tarde del 20 de mayo de 1941. Eres un soldado del 22.º Batallón neozelandés en la cota 107, que domina el aeródromo de Maleme. Defiende tu posición y el depósito de munición contra los paracaidistas que suben desde el Tavronitis.",
+    "en": "Crete, the afternoon of 20 May 1941. You are a soldier of the New Zealand 22nd Battalion on Hill 107, which overlooks Maleme airfield. Defend your position and the ammunition dump against the paratroopers climbing up from the Tavronitis."
+   },
+   "hora": "atardecer",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 2",
+    "en": "Chapter 2"
+   },
+   "narracion_inicio": {
+    "es": "Las cigarras no se han callado en todo el día, ni siquiera con los aviones. Jack Morrow está tumbado en su pozo de tirador, en la ladera de la cota 107, con el fusil apoyado en un saco y la boca seca de polvo.\nEsta mañana el cielo se llenó de paracaídas blancos, verdes y rojos. Los de colores llevaban las armas. Morrow disparó hasta que le quemaron los dedos. Ahora el valle del Tavronitis está lleno de hombres que se arrastran entre los olivos, y también de hombres que ya no se arrastran.\nEl teléfono de campaña lleva horas mudo. Los cables están cortados y los mensajeros no vuelven. Nadie sabe qué compañías siguen en sus puestos.\nUn cabo baja corriendo desde la cima. «Vienen por el cauce y por el puente. El mayor dice que hay que aguantar hasta la noche.»\nMorrow mete un peine nuevo en el Lee-Enfield. Al otro lado del valle, entre los olivos, alguien grita órdenes en alemán. Su voz suena tan cansada como la suya.",
+    "en": "The cicadas haven't stopped all day, not even for the planes. Jack Morrow lies in his rifle pit on the slope of Hill 107, his rifle resting on a sandbag, his mouth dry with dust.\nThis morning the sky filled with white, green and red parachutes. The coloured ones carried the weapons. Morrow fired until his fingers burned. Now the Tavronitis valley is full of men crawling among the olive trees, and of men who no longer crawl.\nThe field telephone has been silent for hours. The wires are cut and the runners don't come back. Nobody knows which companies are still in position.\nA corporal runs down from the top. “They're coming up the riverbed and over the bridge. The major says we hold until dark.”\nMorrow slides a fresh clip into the Lee-Enfield. Across the valley, among the olives, someone is shouting orders in German. His voice sounds as tired as Morrow's own."
+   },
+   "narracion_fin": {
+    "es": "Ya es de noche cuando llega la orden, de boca en boca, en voz baja: el batallón se retira de la cota. Sin contacto con las compañías y sin refuerzos, su jefe cree que ya no la puede sostener. Los historiadores todavía discuten esa decisión.\nMorrow baja la ladera en silencio, con el fusil caliente y las manos frías. Al pasar junto a la cima se vuelve. Abajo, en la oscuridad, el aeródromo de Maleme está vacío. Mañana no lo estará.",
+    "en": "It is already dark when the order comes, passed from mouth to mouth in a low voice: the battalion is pulling off the hill. With no contact with his companies and no reinforcements, its commander believes he can no longer hold it. Historians still argue about that decision.\nMorrow walks down the slope in silence, his rifle warm and his hands cold. Passing the summit, he turns. Below, in the dark, Maleme airfield lies empty. Tomorrow it won't be."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "alas_y_seda_3",
+   "nombre": {
+    "es": "El aeródromo",
+    "en": "The Airfield"
+   },
+   "plantilla": "vigia",
+   "mapa": "paracaidistas_creta",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "paracaidistas_creta",
+    "orden": 300,
+    "nombre": "Creta: Maleme y la cota 107",
+    "descripcion": "20 de mayo de 1941. Los Ju 52 sueltan a los paracaidistas alemanes sobre los olivares del Tavronitis; la cota 107 domina el aeródromo de Maleme, defendido por los neozelandeses.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "montana",
+    "tamano": 1400,
+    "semilla": 41520,
+    "relieve": 0.6,
+    "num_banderas": 7,
+    "num_pueblos": 3,
+    "vegetacion": 0.55,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Cauce del Tavronitis",
+     "Puente del Tavronitis",
+     "Aeródromo de Maleme",
+     "Cota 107",
+     "Pirgos",
+     "Platanias",
+     "Galatas"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Paracaidistas alemanes",
+      "nacion": "paracaidistas_alemanes",
+      "vehiculos": {
+       "caza": "dfs230"
+      }
+     },
+     "B": {
+      "nombre": "Commonwealth (Nueva Zelanda)",
+      "nacion": "reino_unido",
+      "vehiculos": {
+       "caza": "hurricane",
+       "bombardero": "hurricane",
+       "tanque": "matilda_ii",
+       "tanque_pesado": "matilda_ii"
+      }
+     }
+    },
+    "nombres_pueblos": [
+     "Maleme",
+     "Pirgos",
+     "Platanias"
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "normal",
+   "bots": {
+    "A": 12,
+    "B": 14
+   },
+   "tickets": {
+    "A": 150,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "puesto_tirador",
+     "bandera": 1
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 1
+    },
+    {
+     "tipo": "defender",
+     "bandera": 1,
+     "segundos": 120
+    }
+   ],
+   "semilla": 3103,
+   "clase_recomendada": "reconocimiento",
+   "hora": "dia",
+   "clima": "viento",
+   "briefing": {
+    "es": "Creta, mañana del 21 de mayo de 1941. Los neozelandeses han dejado la cota 107 durante la noche. Desde lo alto, cubre con tu fusil a tus compañeros mientras toman el borde del aeródromo de Maleme y lo aguantan para que puedan aterrizar los Ju 52.",
+    "en": "Crete, the morning of 21 May 1941. The New Zealanders abandoned Hill 107 during the night. From the high ground, cover your comrades with your rifle while they take the edge of Maleme airfield and hold it so the Ju 52s can land."
+   },
+   "capitulo": {
+    "es": "Capítulo 3",
+    "en": "Chapter 3"
+   },
+   "narracion_inicio": {
+    "es": "Al amanecer del 21 de mayo, Hartmann sube a la cota 107 esperando la muerte y solo encuentra pozos vacíos, latas de carne abiertas y una carta a medio escribir sujeta con una piedra. Los neozelandeses se han ido durante la noche.\nDesde la cima se ve todo: el mar azul, el aeródromo de Maleme, la playa y, a lo lejos, los camiones que se mueven hacia el este. La artillería de la Commonwealth sigue barriendo la pista.\nPor la radio llega una voz excitada. «Los Junkers van a aterrizar. Con tropas de montaña. Pase lo que pase.»\nHartmann mira la pista llena de cráteres. Un avión que se pose ahí es un blanco perfecto.\n«Necesito tus ojos aquí arriba», le dice el teniente, y le pone en las manos unos prismáticos. «Nuestros compañeros van a tomar el borde del aeródromo. Tú los cubres desde aquí. Avisa de cada ametralladora, de cada cañón.»\nEl viento del norte trae el zumbido de los primeros motores sobre el mar.",
+    "en": "At dawn on 21 May, Hartmann climbs Hill 107 expecting to die and finds only empty pits, open tins of bully beef and a half-written letter held down by a stone. The New Zealanders left during the night.\nFrom the top you can see everything: the blue sea, Maleme airfield, the beach and, far off, the trucks moving east. Commonwealth artillery is still sweeping the runway.\nAn excited voice comes over the radio. “The Junkers are going to land. With mountain troops. Whatever happens.”\nHartmann looks at the runway full of craters. Any aircraft that touches down there is a perfect target.\n“I need your eyes up here,” the lieutenant tells him, pressing a pair of binoculars into his hands. “Our men are going to take the edge of the airfield. You cover them from here. Call out every machine gun, every gun.”\nThe north wind brings the drone of the first engines over the sea."
+   },
+   "narracion_fin": {
+    "es": "Los Junkers aterrizan como pueden: en la pista, en la playa, entre los cráteres. Algunos se rompen al tocar el suelo y arden. Otros se detienen y vomitan hombres que corren a cubrirse antes de que llegue el siguiente obús.\nAl caer la tarde, el aeródromo de Maleme es alemán, y con él, la isla empieza a cambiar de manos.\nHartmann baja los prismáticos. Ha visto demasiados aviones partirse en dos. Piensa en su padre, inclinado sobre un reloj roto, diciendo que no todo lo que se rompe se puede arreglar.",
+    "en": "The Junkers land however they can: on the runway, on the beach, among the craters. Some break apart as they touch down and burn. Others stop and pour out men who run for cover before the next shell arrives.\nBy evening, Maleme airfield is German, and with it the island begins to change hands.\nHartmann lowers the binoculars. He has watched too many aircraft break in two. He thinks of his father, bent over a broken watch, saying that not everything that breaks can be mended."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "alas_y_seda_4",
+   "nombre": {
+    "es": "La carga del 28.º",
+    "en": "The Charge of the 28th"
+   },
+   "plantilla": "asalto",
+   "mapa": "paracaidistas_creta",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "paracaidistas_creta",
+    "orden": 300,
+    "nombre": "Creta: Maleme y la cota 107",
+    "descripcion": "20 de mayo de 1941. Los Ju 52 sueltan a los paracaidistas alemanes sobre los olivares del Tavronitis; la cota 107 domina el aeródromo de Maleme, defendido por los neozelandeses.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "montana",
+    "tamano": 1400,
+    "semilla": 41520,
+    "relieve": 0.6,
+    "num_banderas": 7,
+    "num_pueblos": 3,
+    "vegetacion": 0.55,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Cauce del Tavronitis",
+     "Puente del Tavronitis",
+     "Aeródromo de Maleme",
+     "Cota 107",
+     "Pirgos",
+     "Platanias",
+     "Galatas"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Paracaidistas alemanes",
+      "nacion": "paracaidistas_alemanes",
+      "vehiculos": {
+       "caza": "dfs230"
+      }
+     },
+     "B": {
+      "nombre": "Commonwealth (Nueva Zelanda)",
+      "nacion": "reino_unido",
+      "vehiculos": {
+       "caza": "hurricane",
+       "bombardero": "hurricane",
+       "tanque": "matilda_ii",
+       "tanque_pesado": "matilda_ii"
+      }
+     }
+    },
+    "nombres_pueblos": [
+     "Maleme",
+     "Pirgos",
+     "Platanias"
+    ]
+   },
+   "equipo_jugador": "B",
+   "dificultad": "normal",
+   "bots": {
+    "B": 14,
+    "A": 16
+   },
+   "tickets": {
+    "B": 150,
+    "A": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "capturar",
+     "bandera": 5
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 4
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 3
+    },
+    {
+     "tipo": "defender",
+     "bandera": 3,
+     "segundos": 90
+    }
+   ],
+   "semilla": 3104,
+   "briefing": {
+    "es": "Creta, noche del 21 al 22 de mayo de 1941. Con los batallones 20.º y 28.º (maorí), contraataca hacia el aeródromo de Maleme. Toma las posiciones alemanas una a una y aguanta la última antes de que amanezca.",
+    "en": "Crete, night of 21 to 22 May 1941. With the 20th and 28th (Māori) Battalions, counter-attack towards Maleme airfield. Take the German positions one by one and hold the last before dawn."
+   },
+   "hora": "noche",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 4",
+    "en": "Chapter 4"
+   },
+   "narracion_inicio": {
+    "es": "Noche del 21 al 22 de mayo. La carretera de la costa está llena de hombres que caminan en fila, sin hablar. Se oye el roce de las botas en la grava, el tintineo de las cantimploras y, muy lejos, el mar.\nEl contraataque tenía que haber empezado hace horas. Los batallones 20.º y 28.º han llegado tarde, después de esperar el relevo bajo los bombardeos. Morrow va con ellos como guía: conoce cada bancal y cada acequia entre Platanias y el aeródromo.\nA su lado camina Hemi Tipene, del batallón maorí, tarareando muy bajito una canción de su tierra.\n«¿Tienes miedo, Jack?»\n«Sí.»\n«Yo también. Por eso canto.»\nDelante, en la oscuridad, se encienden de golpe las ametralladoras alemanas. Las balas trazadoras cruzan los huertos como hilos de fuego. Alguien grita: «¡A la bayoneta!», y la fila se deshace en una carrera entre los árboles.\nHay que llegar al aeródromo antes de que salga el sol. Con la luz llegarán los aviones.",
+    "en": "Night of 21 to 22 May. The coast road is full of men walking in single file, not speaking. You hear boots scraping on gravel, the clink of water bottles and, far away, the sea.\nThe counter-attack should have started hours ago. The 20th and 28th Battalions arrived late, after waiting for their relief under bombing. Morrow goes with them as a guide: he knows every terrace and every ditch between Platanias and the airfield.\nBeside him walks Hemi Tipene of the Māori Battalion, humming a song from home very quietly.\n“Are you scared, Jack?”\n“Yes.”\n“Me too. That's why I sing.”\nAhead, in the dark, the German machine guns open up all at once. Tracer crosses the orchards like threads of fire. Someone shouts, “Fix bayonets!” and the file breaks into a run among the trees.\nThey must reach the airfield before the sun comes up. With the light will come the aircraft."
+   },
+   "narracion_fin": {
+    "es": "Llegan al borde del aeródromo con las primeras luces. Morrow ve la pista, los aviones destrozados, y a los alemanes que se atrincheran entre los restos. Después aparecen los Stukas, y la luz, que tanto esperaban los otros, cae sobre ellos.\nLlega la orden de retirarse. Empieza una retirada larga, por las montañas, hasta la playa de Esfakia, donde los barcos de la Marina Real se llevan a los que pueden.\nEn la cubierta, Hemi le pasa un cigarrillo. Ninguno de los dos lo enciende.",
+    "en": "They reach the edge of the airfield in the first light. Morrow sees the runway, the wrecked aircraft and the Germans digging in among the debris. Then the Stukas appear, and the daylight the others had waited for falls on them.\nThe order to withdraw arrives. A long retreat begins, over the mountains, down to the beach at Sphakia, where Royal Navy ships take off as many as they can.\nOn deck, Hemi passes him a cigarette. Neither of them lights it."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "alas_y_seda_5",
+   "nombre": {
+    "es": "Ham y Jam",
+    "en": "Ham and Jam"
+   },
+   "plantilla": "golpe_de_mano",
+   "mapa": "paracaidistas_pegaso",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "paracaidistas_pegaso",
+    "orden": 301,
+    "nombre": "El puente Pegasus",
+    "descripcion": "Noche del 5 al 6 de junio de 1944. Seis planeadores Horsa sueltan a la compañía D del Oxford and Bucks junto a los puentes del canal de Caen y del Orne. Hay que tomarlos intactos y aguantar.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "bocage",
+    "tamano": 1000,
+    "semilla": 60644,
+    "relieve": 0.2,
+    "num_banderas": 7,
+    "num_pueblos": 2,
+    "vegetacion": 0.55,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Ranville",
+     "Puente del Orne",
+     "Zona de aterrizaje X",
+     "Puente de Bénouville",
+     "Café Gondrée",
+     "Le Port",
+     "Bénouville"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Paracaidistas británicos",
+      "nacion": "paracaidistas_britanicos"
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania"
+     }
+    },
+    "nombres_pueblos": [
+     "Ranville",
+     "Bénouville"
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "normal",
+   "bots": {
+    "A": 5,
+    "B": 9
+   },
+   "tickets": {
+    "A": 150,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "destruir",
+     "bandera": 1,
+     "vida": 700,
+     "clase_objetivo": "puesto",
+     "nombre_objetivo": "La central de comunicaciones"
+    },
+    {
+     "tipo": "eliminar_oficial",
+     "bandera": 3,
+     "nombre_objetivo": "el comandante de la guarnición"
+    },
+    {
+     "tipo": "sobrevivir",
+     "segundos": 90
+    }
+   ],
+   "semilla": 3105,
+   "sigilo": true,
+   "guardias": true,
+   "alarma": "refuerzos",
+   "refuerzos": 4,
+   "hora": "noche",
+   "clase_recomendada": "comando",
+   "briefing": {
+    "es": "Normandía, primeros minutos del 6 de junio de 1944. Tu planeador ha aterrizado junto al puente de Bénouville. Vuela el puesto de comunicaciones del puente antes de que den la alarma, elimina al jefe de la guarnición y aguanta hasta que llegue la 6.ª División Aerotransportada.",
+    "en": "Normandy, the first minutes of 6 June 1944. Your glider has landed beside Bénouville bridge. Blow up the bridge's communications post before they raise the alarm, take out the garrison commander and hold until the 6th Airborne Division arrives."
+   },
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 5",
+    "en": "Chapter 5"
+   },
+   "narracion_inicio": {
+    "es": "Medianoche del 5 de junio de 1944, sobre la costa de Normandía. El cable de remolque se suelta con un chasquido y, de golpe, se acaba el ruido de los motores. Solo queda el viento silbando en la madera del planeador Horsa y la respiración de treinta hombres.\nEl sargento Frank Lyle mira el cronómetro a la luz de la luna. «Noventa segundos a la derecha. Luego, todo recto.» Su voz es tranquila, casi alegre.\nTom Ashdown se agarra al banco. Llevan los brazos entrelazados, como les enseñaron, para no salir despedidos al chocar. Alguien reza. Alguien se ríe sin motivo.\n«Ahí está el canal», susurra Lyle. «Y ahí el puente. Agarraos fuerte.»\nEl suelo llega de golpe: un golpe brutal, chispas de los patines contra las piedras, la madera que revienta, la alambrada que se enreda en el morro. Después, silencio.\nAshdown está vivo. Delante, a menos de cincuenta metros, la silueta negra del puente de Bénouville. Un centinela alemán se ha quedado quieto, mirando hacia el ruido.",
+    "en": "Midnight on 5 June 1944, above the Normandy coast. The tow rope releases with a snap and, suddenly, the engine noise is gone. All that remains is the wind whistling over the Horsa's wooden frame and the breathing of thirty men.\nSergeant Frank Lyle checks the stopwatch by moonlight. “Ninety seconds to starboard. Then straight ahead.” His voice is calm, almost cheerful.\nTom Ashdown grips the bench. They have their arms linked, as they were taught, so they won't be thrown forward in the crash. Someone prays. Someone laughs for no reason.\n“There's the canal,” Lyle whispers. “And there's the bridge. Hold tight.”\nThe ground arrives all at once: a brutal impact, sparks from the skids on the stones, wood bursting apart, barbed wire tangling round the nose. Then silence.\nAshdown is alive. Ahead, less than fifty metres away, the black outline of Bénouville bridge. A German sentry has frozen, staring towards the noise."
+   },
+   "narracion_fin": {
+    "es": "En diez minutos los dos puentes son suyos. El radiotelegrafista repite la contraseña una y otra vez, como quien no se lo cree: «Ham y Jam. Ham y Jam.» Ham, el puente del canal; Jam, el del río. Los dos intactos.\nEn la orilla, el café de la familia Gondrée enciende una luz detrás de una contraventana. Ashdown se sienta junto al planeador roto. Lyle tiene un corte en la frente y sonríe.\n«Cuarenta y siete yardas», dice. «Nunca había aparcado tan cerca.»\nAhora, a esperar a los alemanes. Y a los paracaidistas que tienen que venir a relevarlos.",
+    "en": "Within ten minutes both bridges are theirs. The radio operator repeats the code words over and over, as if he can't believe it: “Ham and Jam. Ham and Jam.” Ham, the canal bridge; Jam, the river bridge. Both intact.\nOn the bank, the Gondrée family's café shows a light behind a shutter. Ashdown sits down beside the broken glider. Lyle has a cut on his forehead and is smiling.\n“Forty-seven yards,” he says. “I've never parked so close.”\nNow they wait for the Germans. And for the paratroopers who are meant to come and relieve them."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "alas_y_seda_6",
+   "nombre": {
+    "es": "Humo sobre el Rin",
+    "en": "Smoke over the Rhine"
+   },
+   "plantilla": "defensa",
+   "mapa": "paracaidistas_varsity",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "paracaidistas_varsity",
+    "orden": 304,
+    "nombre": "Operación Varsity: el Rin",
+    "descripcion": "24 de marzo de 1945. El mayor salto de un solo día: dos divisiones aerotransportadas caen al otro lado del Rin, junto a Wesel, entre baterías antiaéreas y el bosque de Diersfordt.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "",
+    "tamano": 1400,
+    "semilla": 24345,
+    "relieve": 0.25,
+    "num_banderas": 7,
+    "num_pueblos": 3,
+    "vegetacion": 0.5,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Orilla del Rin",
+     "Bosque de Diersfordt",
+     "Schnappenberg",
+     "Zona de aterrizaje P",
+     "Hamminkeln",
+     "Estación de Hamminkeln",
+     "Puentes del Issel"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Paracaidistas británicos",
+      "nacion": "paracaidistas_britanicos",
+      "vehiculos": {
+       "tanque": "m22_locust"
+      }
+     },
+     "B": {
+      "nombre": "Paracaidistas alemanes",
+      "nacion": "paracaidistas_alemanes"
+     }
+    },
+    "nombres_pueblos": [
+     "Hamminkeln",
+     "Wesel",
+     "Ringenberg"
+    ]
+   },
+   "equipo_jugador": "B",
+   "dificultad": "normal",
+   "bots": {
+    "B": 14,
+    "A": 16
+   },
+   "tickets": {
+    "B": 150,
+    "A": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "defender",
+     "bandera": 6,
+     "segundos": 120
+    },
+    {
+     "tipo": "proteger",
+     "bandera": 6,
+     "segundos": 150,
+     "vida": 900,
+     "clase_objetivo": "deposito",
+     "nombre_objetivo": "Nuestro depósito de munición"
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 12
+    }
+   ],
+   "semilla": 3106,
+   "briefing": {
+    "es": "Hamminkeln, al este del Rin, 24 de marzo de 1945. Mandas un pelotón de paracaidistas alemanes muy jóvenes. Aguanta tu posición y protege el depósito de munición mientras las divisiones aerotransportadas aliadas caen a tu alrededor; lo importante es que tus muchachos sigan vivos.",
+    "en": "Hamminkeln, east of the Rhine, 24 March 1945. You lead a platoon of very young German paratroopers. Hold your position and protect the ammunition dump while the Allied airborne divisions land all around you; what matters most is keeping your boys alive."
+   },
+   "hora": "dia",
+   "clima": "niebla",
+   "capitulo": {
+    "es": "Capítulo 6",
+    "en": "Chapter 6"
+   },
+   "narracion_inicio": {
+    "es": "24 de marzo de 1945. Hace dos días que la artillería al otro lado del Rin no para, y el humo de las cortinas artificiales lo cubre todo con una niebla amarga que pica en los ojos.\nPaul Hartmann es ahora sargento. Sigue llevando el casco redondo de los paracaidistas, pero no ha vuelto a saltar desde Creta. Sus hombres tienen diecisiete años; algunos nunca han subido a un avión. Les ha enseñado a cavar, a callar y a no asomar la cabeza.\nA las diez de la mañana empieza el ruido. Primero lejano, como una tormenta que no acaba de llegar; después encima de ellos: cientos de motores, un cielo entero de aviones. Los cañones antiaéreos de Hamminkeln abren fuego todos a la vez.\nEl chaval que tiene al lado, un muchacho de Colonia que se llama Erich, señala hacia arriba con la boca abierta. El cielo se llena de seda.\nHartmann ha visto esto antes, desde el otro lado. Sabe lo que sienten los que caen. Aprieta la mandíbula y le baja la cabeza a Erich con la mano.\n«Abajo. Y no dispares hasta que te lo diga.»",
+    "en": "24 March 1945. For two days the artillery on the far side of the Rhine has not stopped, and the smoke from the screens covers everything in a bitter haze that stings the eyes.\nPaul Hartmann is a sergeant now. He still wears the paratroopers' rounded helmet, but he has not jumped again since Crete. His men are seventeen; some have never been inside an aeroplane. He has taught them to dig, to keep quiet and to keep their heads down.\nAt ten in the morning the noise begins. Distant at first, like a storm that never quite arrives; then right above them: hundreds of engines, a whole sky of aircraft. The anti-aircraft guns at Hamminkeln all open fire at once.\nThe boy beside him, a lad from Cologne called Erich, points upwards with his mouth open. The sky fills with silk.\nHartmann has seen this before, from the other side. He knows what the men falling are feeling. He clenches his jaw and pushes Erich's head down with his hand.\n“Down. And don't fire until I tell you.”"
+   },
+   "narracion_fin": {
+    "es": "Los planeadores siguen cayendo durante toda la mañana: algunos aterrizan enteros, otros arden en el aire, otros se rompen contra los árboles. Los antiaéreos derriban muchos, pero no bastan. Al mediodía, los británicos están por todas partes.\nHartmann cuenta a sus chicos. Faltan tres. Erich llora en silencio, sin soltar el fusil.\n«Se acabó», dice Hartmann, y nadie le contesta. Busca un trapo blanco en la mochila. Solo encuentra un pañuelo de seda, recortado de un paracaídas de Creta, que lleva cuatro años guardando sin saber por qué.",
+    "en": "The gliders keep coming down all morning: some land in one piece, some burn in the air, some break apart against the trees. The anti-aircraft guns bring down many, but not enough. By midday the British are everywhere.\nHartmann counts his boys. Three are missing. Erich is crying silently, still gripping his rifle.\n“It's over,” Hartmann says, and nobody answers. He looks in his pack for a white rag. All he finds is a silk handkerchief, cut from a parachute on Crete, that he has kept for four years without knowing why."
+   }
+  },
+  {
+   "formato": 1,
+   "id": "alas_y_seda_7",
+   "nombre": {
+    "es": "Los puentes del Issel",
+    "en": "The Issel Bridges"
+   },
+   "plantilla": "asalto",
+   "mapa": "paracaidistas_varsity",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "paracaidistas_varsity",
+    "orden": 304,
+    "nombre": "Operación Varsity: el Rin",
+    "descripcion": "24 de marzo de 1945. El mayor salto de un solo día: dos divisiones aerotransportadas caen al otro lado del Rin, junto a Wesel, entre baterías antiaéreas y el bosque de Diersfordt.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "",
+    "tamano": 1400,
+    "semilla": 24345,
+    "relieve": 0.25,
+    "num_banderas": 7,
+    "num_pueblos": 3,
+    "vegetacion": 0.5,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Orilla del Rin",
+     "Bosque de Diersfordt",
+     "Schnappenberg",
+     "Zona de aterrizaje P",
+     "Hamminkeln",
+     "Estación de Hamminkeln",
+     "Puentes del Issel"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Paracaidistas británicos",
+      "nacion": "paracaidistas_britanicos",
+      "vehiculos": {
+       "tanque": "m22_locust"
+      }
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania",
+      "vehiculos": {
+       "antiaereo": "flak_88"
+      }
+     }
+    },
+    "nombres_pueblos": [
+     "Hamminkeln",
+     "Wesel",
+     "Ringenberg"
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "dificil",
+   "bots": {
+    "A": 16,
+    "B": 23
+   },
+   "tickets": {
+    "A": 112,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "capturar",
+     "bandera": 1
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 3
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 2
+    },
+    {
+     "tipo": "defender",
+     "bandera": 2,
+     "segundos": 90
+    }
+   ],
+   "semilla": 3107,
+   "briefing": {
+    "es": "Operación Varsity, 24 de marzo de 1945. Has aterrizado en planeador con el segundo batallón de los Ox and Bucks junto a Hamminkeln. Toma las posiciones alemanas hasta los puentes del Issel y aguanta el contraataque.",
+    "en": "Operation Varsity, 24 March 1945. You have landed by glider with the Second Battalion of the Ox and Bucks near Hamminkeln. Take the German positions all the way to the Issel bridges and hold against the counter-attack."
+   },
+   "hora": "dia",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 7",
+    "en": "Chapter 7"
+   },
+   "narracion_inicio": {
+    "es": "El Horsa tiembla entero. Por las ventanillas entra humo y, a través del humo, Tom Ashdown ve fogonazos rojos en el suelo: los antiaéreos de Hamminkeln disparan a quemarropa contra los planeadores que bajan.\nFrank Lyle vuelve a pilotar, como en Normandía. Esta vez no hay luna ni silencio. Una ráfaga atraviesa el ala y el planeador da un bandazo.\n«Agarraos», dice Lyle, igual de tranquilo que hace nueve meses. «Esto va a doler.»\nEl golpe contra el campo arado los lanza a todos hacia delante. El morro se abre como una caja de cartón. Ashdown sale a rastras, con la Sten en la mano, a un mundo de humo, gritos y motores.\nA su alrededor, otros planeadores arden. Hay hombres que corren hacia la estación, hacia la carretera, hacia los puentes del río Issel. Esa es la misión del segundo batallón: tomar los puentes y no dejar que nadie los vuele ni los cruce.\nLyle se levanta, coge un fusil de un hombre que ya no lo necesita y se pone a su lado.\n«Los pilotos también sabemos andar, cabo. Adelante.»",
+    "en": "The whole Horsa is shaking. Smoke drifts in through the windows and, through the smoke, Tom Ashdown sees red flashes on the ground: the anti-aircraft guns at Hamminkeln firing point-blank at the gliders coming down.\nFrank Lyle is flying again, as in Normandy. This time there is no moon and no silence. A burst rips through the wing and the glider lurches.\n“Hold on,” Lyle says, as calm as he was nine months ago. “This is going to hurt.”\nThe impact with the ploughed field throws them all forward. The nose splits open like a cardboard box. Ashdown crawls out, Sten in hand, into a world of smoke, shouting and engines.\nAll around him, other gliders are burning. Men are running towards the station, towards the road, towards the bridges over the River Issel. That is the Second Battalion's task: take the bridges and let nobody blow them or cross them.\nLyle gets up, takes a rifle from a man who no longer needs it and falls in beside him.\n“Pilots can walk too, Corporal. Forward.”"
+   },
+   "narracion_fin": {
+    "es": "Al caer la tarde, los puentes del Issel son británicos. El precio ha sido terrible: casi la mitad del batallón está muerta o herida.\nEn una zanja, junto a la estación, un pequeño grupo de paracaidistas alemanes se rinde. El sargento que los manda es mayor que los demás y tiene los ojos rojos de humo. Lleva en la mano un pañuelo de seda.\nAshdown le ofrece la cantimplora. El alemán bebe despacio y le da las gracias en un inglés torpe.\n«Creta», dice después, señalando el cielo. «Mil novecientos cuarenta y uno.»\nAshdown no sabe qué contestar. Asiente. Arriba, el cielo de primavera ya está vacío.",
+    "en": "By evening, the Issel bridges are British. The price has been terrible: almost half the battalion is dead or wounded.\nIn a ditch by the station, a small group of German paratroopers surrenders. The sergeant leading them is older than the rest, his eyes red from the smoke. He is holding a silk handkerchief.\nAshdown offers him his water bottle. The German drinks slowly and thanks him in halting English.\n“Crete,” he says afterwards, pointing at the sky. “Nineteen forty-one.”\nAshdown doesn't know what to say. He nods. Above them, the spring sky is empty now."
+   }
+  }
+ ]
+}

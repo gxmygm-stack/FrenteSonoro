@@ -1,0 +1,197 @@
+{
+ "_info": "Comandante de la resistencia (1.4.0). Solo «por_nacion»: los ejércitos del mod son de la era segunda_guerra y un cambio «por_era» cambiaría también las batallas de serie. Cada habilidad lleva «como» (qué hace) cuando su nombre no es el de serie.",
+ "por_nacion": {
+  "res_francia": {
+   "artilleria": {
+    "nombre": "Sabotaje con explosivos",
+    "descripcion": "Un equipo de saboteadores coloca cargas de plástico en el punto y se retira: pocas explosiones, pero precisas. Tarda en llegar porque van a pie y de noche.",
+    "como": "artilleria",
+    "coste": 110,
+    "recarga": 220,
+    "retraso": 22,
+    "duracion": 6,
+    "proyectiles": 3,
+    "dispersion": 10,
+    "radio": 8,
+    "daño": 160,
+    "daño_vehiculo": 260,
+    "arma": "res_plastico_808"
+   },
+   "humo": {
+    "nombre": "Botes de humo",
+    "descripcion": "Botes de humo de los lanzamientos aliados: tapan la vista de los dos bandos durante 40 segundos para cruzar una calle o un claro. No tapan el sonido.",
+    "duracion": 40
+   },
+   "reconocimiento": {
+    "nombre": "Red de informadores",
+    "descripcion": "Ferroviarios, carteros y campesinos avisan por la radio clandestina de lo que han visto: marca a los enemigos de la zona en ese momento. La información envejece.",
+    "como": "reconocimiento",
+    "coste": 50,
+    "recarga": 140,
+    "retraso": 15,
+    "radio": 140,
+    "marcar_s": 6,
+    "sonido": "radio_clandestina_res"
+   },
+   "suministros": {
+    "nombre": "Lanzamiento del SOE",
+    "descripcion": "Un bombardero de Londres deja caer contenedores en paracaídas sobre el claro señalado con hogueras: Sten, munición y explosivo para 90 segundos.",
+    "retraso": 25,
+    "suministro": 200
+   },
+   "refuerzos": {
+    "nombre": "Los maquis bajan del monte",
+    "descripcion": "Tocan a rebato las campanas y bajan del monte los grupos de la zona: tu bando gana tickets (hasta 20).",
+    "sonido": "campanas_rebato_res"
+   }
+  },
+  "res_noruega": {
+   "artilleria": {
+    "nombre": "Cargas de la Compañía Linge",
+    "descripcion": "Los saboteadores de la Compañía Linge, entrenados en Escocia, vuelan el punto con explosivo plástico. Pocas cargas y bien puestas.",
+    "como": "artilleria",
+    "coste": 110,
+    "recarga": 220,
+    "retraso": 22,
+    "duracion": 6,
+    "proyectiles": 3,
+    "dispersion": 10,
+    "radio": 8,
+    "daño": 160,
+    "daño_vehiculo": 260,
+    "arma": "res_plastico_808"
+   },
+   "humo": {
+    "nombre": "Botes de humo",
+    "descripcion": "Botes de humo de los lanzamientos aliados: tapan la vista de los dos bandos durante 40 segundos para cruzar una calle o un claro. No tapan el sonido.",
+    "duracion": 40
+   },
+   "reconocimiento": {
+    "nombre": "Observadores del puerto",
+    "descripcion": "Estibadores y pescadores apuntan los barcos y las patrullas y lo pasan a una emisora escondida: marca a los enemigos de la zona en ese momento.",
+    "como": "reconocimiento",
+    "coste": 50,
+    "recarga": 140,
+    "retraso": 15,
+    "radio": 140,
+    "marcar_s": 6,
+    "sonido": "mensaje_bbc_res"
+   },
+   "suministros": {
+    "nombre": "El autobús de Shetland",
+    "descripcion": "Un pesquero noruego llega de las Shetland con armas y munición escondidas bajo la pesca: repone munición durante 90 segundos.",
+    "retraso": 25,
+    "suministro": 200,
+    "sonido": "motor_barca"
+   },
+   "refuerzos": {
+    "nombre": "Hombres de Milorg",
+    "descripcion": "Los grupos de Milorg escondidos en las montañas bajan a la ciudad: tu bando gana tickets (hasta 20).",
+    "sonido": "clamor_guerrilla_res"
+   }
+  },
+  "res_armia_krajowa": {
+   "artilleria": {
+    "nombre": "Lanzagranadas de la barricada",
+    "descripcion": "Los lanzagranadas wz. 36 de la barricada disparan una andanada corta sobre el punto: seis granadas pequeñas. Es toda la artillería del levantamiento.",
+    "como": "artilleria",
+    "coste": 90,
+    "recarga": 160,
+    "retraso": 8,
+    "duracion": 10,
+    "proyectiles": 6,
+    "dispersion": 18,
+    "radio": 6,
+    "daño": 110,
+    "daño_vehiculo": 90,
+    "arma": "res_granatnik_wz36"
+   },
+   "humo": {
+    "nombre": "Humo de los incendios",
+    "descripcion": "Se prende fuego a una casa ya perdida para que el humo tape la calle durante 40 segundos.",
+    "duracion": 40
+   },
+   "reconocimiento": {
+    "nombre": "Las enlaces",
+    "descripcion": "Las enlaces y los exploradores de las Filas Grises corren por los sótanos y traen la posición del enemigo: marca a los enemigos de la zona en ese momento.",
+    "como": "reconocimiento",
+    "coste": 50,
+    "recarga": 140,
+    "retraso": 10,
+    "radio": 110,
+    "marcar_s": 6,
+    "sonido": "radio_clandestina_res"
+   },
+   "suministros": {
+    "nombre": "Lanzamiento aliado sobre Varsovia",
+    "descripcion": "Halifax y Liberator con tripulaciones polacas, llegados desde Italia, dejan caer contenedores sobre la Ciudad Vieja: munición durante 90 segundos. Muchos caen del lado alemán.",
+    "retraso": 30,
+    "suministro": 200
+   },
+   "refuerzos": {
+    "nombre": "Una compañía por las alcantarillas",
+    "descripcion": "Una compañía de otro barrio llega por las alcantarillas: tu bando gana tickets (hasta 20).",
+    "sonido": "clamor_guerrilla_res"
+   }
+  },
+  "res_partisanos": {
+   "artilleria": {
+    "nombre": "Obús de montaña capturado",
+    "descripcion": "El obús italiano de 75 que la brigada lleva a lomos de mulas dispara unas pocas granadas: no hay más munición.",
+    "proyectiles": 5,
+    "duracion": 12,
+    "dispersion": 30,
+    "coste": 120,
+    "recarga": 240
+   },
+   "humo": null,
+   "reconocimiento": {
+    "nombre": "Exploradores de la montaña",
+    "descripcion": "Los exploradores de la brigada vigilan los pasos desde las crestas y bajan corriendo con lo que han visto: marca a los enemigos de la zona en ese momento.",
+    "como": "reconocimiento",
+    "coste": 50,
+    "recarga": 140,
+    "retraso": 15,
+    "radio": 140,
+    "marcar_s": 6,
+    "sonido": null
+   },
+   "suministros": {
+    "nombre": "Columna de mulas",
+    "descripcion": "Una columna de mulas sube con cajas de munición capturada al enemigo: repone munición durante 90 segundos.",
+    "retraso": 25,
+    "suministro": 200,
+    "sonido": "paso_tierra"
+   },
+   "refuerzos": {
+    "nombre": "Una brigada proletaria",
+    "descripcion": "Una brigada que rompió el cerco por otro paso llega a reforzar la línea: tu bando gana tickets (hasta 20).",
+    "sonido": "clamor_guerrilla_res"
+   }
+  },
+  "res_ocupacion": {
+   "artilleria": {
+    "nombre": "El tren blindado",
+    "descripcion": "El tren blindado de seguridad dispara sus cañones sobre el punto: unos 10 obuses en 14 segundos.",
+    "arma": "res_canon_tren_blindado",
+    "sonido": "tren_mercancias_res"
+   },
+   "reconocimiento": {
+    "nombre": "Avioneta Fieseler Storch",
+    "descripcion": "Una avioneta Storch vuela despacio y bajo sobre la zona y señala lo que ve: marca a los enemigos de ese momento para todo tu bando.",
+    "radio": 140
+   },
+   "suministros": {
+    "nombre": "Convoy de abastecimiento",
+    "descripcion": "Un convoy de camiones escoltado trae munición hasta el punto: repone munición a quien esté cerca durante 90 segundos.",
+    "retraso": 15,
+    "sonido": "motor_camion"
+   },
+   "refuerzos": {
+    "nombre": "Columna de seguridad",
+    "descripcion": "Llega en camiones una columna de tropas de seguridad: tu bando gana tickets (hasta 20). Se oyen los perros.",
+    "sonido": "perros_patrulla_res"
+   }
+  }
+ }
+}

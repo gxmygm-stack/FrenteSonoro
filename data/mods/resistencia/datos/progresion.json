@@ -1,0 +1,60 @@
+{
+ "_info": "Rangos de los ejércitos del mod (1.4.0), del más bajo al más alto. Los partisanos usaron hasta finales de 1943 cargos de mando (borac, desetar, vodnik, komandir...) en lugar de grados.",
+ "rangos": {
+  "res_francia": [
+   "Soldat FFI",
+   "Caporal",
+   "Caporal-chef",
+   "Sergent",
+   "Sergent-chef",
+   "Adjudant",
+   "Sous-lieutenant",
+   "Lieutenant",
+   "Capitaine"
+  ],
+  "res_partisanos": [
+   "Borac",
+   "Desetar",
+   "Vodnik",
+   "Zamjenik komandira čete",
+   "Komandir čete",
+   "Zamjenik komandanta bataljona",
+   "Komandant bataljona",
+   "Komandant brigade",
+   "Komandant divizije"
+  ],
+  "res_armia_krajowa": [
+   "Strzelec",
+   "Starszy strzelec",
+   "Kapral",
+   "Plutonowy",
+   "Sierżant",
+   "Podchorąży",
+   "Podporucznik",
+   "Porucznik",
+   "Kapitan"
+  ],
+  "res_noruega": [
+   "Menig",
+   "Visekorporal",
+   "Korporal",
+   "Sersjant",
+   "Fenrik",
+   "Løytnant",
+   "Premierløytnant",
+   "Kaptein",
+   "Major"
+  ],
+  "res_ocupacion": [
+   "Schütze",
+   "Gefreiter",
+   "Obergefreiter",
+   "Unteroffizier",
+   "Feldwebel",
+   "Leutnant",
+   "Oberleutnant",
+   "Hauptmann",
+   "Major"
+  ]
+ }
+}

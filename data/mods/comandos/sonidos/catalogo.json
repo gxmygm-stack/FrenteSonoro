@@ -1,0 +1,630 @@
+{
+ "_info": "Claves de sonido nuevas del mod, con el mismo formato que data/sonidos/catalogo.json. «receta» es lo que hace el Generador de Sonidos Extendidos; «respaldo», el sonido de serie que suena si falta el archivo.",
+ "sonidos": [
+  {
+   "clave": "disparo_de_lisle",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Carabina De Lisle: un chasquido apagado del calibre 45 y el cerrojo; casi no se oye a diez metros.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "arma_fuego",
+       "params": {
+        "calibre_mm": 11.43,
+        "canon_m": 0.21,
+        "supresor": true,
+        "subsonico": true,
+        "accion": "ninguna",
+        "casquillo": false,
+        "distancia": 3,
+        "entorno": "ninguno",
+        "mezcla_entorno": 0.0
+       },
+       "g": 1.0,
+       "dur": 0.4
+      },
+      {
+       "t": 0.25,
+       "familia": "golpe",
+       "params": {
+        "material": "acero",
+        "forma": "barra",
+        "tamano": 0.08,
+        "f1": 1900,
+        "impactor": "acero",
+        "fuerza": 0.5
+       },
+       "g": 0.35
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 0.55,
+    "lufs": -23.0
+   },
+   "variantes": 3,
+   "respaldo": "disparo_silenciado"
+  },
+  {
+   "clave": "disparo_vickers_k",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Ametralladoras Vickers K dobles del jeep del SAS: un tableteo rapidísimo y metálico.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "arma_fuego",
+       "params": {
+        "calibre_mm": 7.7,
+        "canon_m": 0.75,
+        "accion": "semiauto",
+        "casquillo": true,
+        "distancia": 12,
+        "entorno": "campo",
+        "mezcla_entorno": 0.5
+       },
+       "g": 1.0,
+       "dur": 0.6
+      },
+      {
+       "t": 0.03,
+       "familia": "golpe",
+       "params": {
+        "material": "acero",
+        "forma": "placa",
+        "tamano": 0.06,
+        "f1": 2400,
+        "impactor": "acero",
+        "fuerza": 0.5
+       },
+       "g": 0.3
+      }
+     ],
+     "sala": "campo",
+     "mezcla_sala": 0.35
+    }
+   },
+   "params": {
+    "duracion": 0.6,
+    "lufs": -14.0
+   },
+   "variantes": 3,
+   "respaldo": "disparo_ametralladora_pesada"
+  },
+  {
+   "clave": "disparo_suomi",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Subfusil Suomi KP/-31: disparo de 9 milímetros de cañón largo, más redondo que el del Sten.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "arma_fuego",
+       "params": {
+        "calibre_mm": 9.0,
+        "canon_m": 0.31,
+        "accion": "semiauto",
+        "casquillo": true,
+        "distancia": 12,
+        "entorno": "bosque",
+        "mezcla_entorno": 0.5
+       },
+       "g": 1.0,
+       "dur": 0.5
+      }
+     ],
+     "sala": "bosque",
+     "mezcla_sala": 0.35
+    }
+   },
+   "params": {
+    "duracion": 0.5,
+    "lufs": -15.0
+   },
+   "variantes": 3,
+   "respaldo": "disparo_subfusil"
+  },
+  {
+   "clave": "disparo_krag",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Fusil Krag-Jørgensen: estampido del 6,5 noruego, más agudo y con menos golpe que el Mauser.",
+   "receta": {
+    "familia": "arma_fuego",
+    "params": {
+     "calibre_mm": 6.5,
+     "canon_m": 0.76,
+     "accion": "cerrojo",
+     "casquillo": false,
+     "distancia": 10,
+     "entorno": "montana",
+     "mezcla_entorno": 0.5
+    }
+   },
+   "params": {
+    "duracion": 1.2,
+    "lufs": -14.0
+   },
+   "variantes": 3,
+   "respaldo": "disparo_fusil"
+  },
+  {
+   "clave": "motor_jeep_sas",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Jeep del SAS: el cuatro cilindros del Willys con escape libre y los bidones de agua y gasolina golpeando en la carga.",
+   "receta": {
+    "familia": "ambiente",
+    "params": {
+     "capas": [
+      {
+       "familia": "motor_cilindros",
+       "params": {
+        "configuracion": "i4",
+        "rpm": 2300,
+        "rpm_fin": 2300,
+        "perfil": "constante",
+        "carga": 0.6,
+        "silenciador": 0.25,
+        "mecanica": 0.35
+       },
+       "g": 1.0
+      }
+     ],
+     "sucesos": [
+      {
+       "familia": "golpe",
+       "params": {
+        "material": "acero",
+        "forma": "hueco",
+        "tamano": 0.35,
+        "impactor": "acero",
+        "fuerza": 0.4
+       },
+       "tasa": 1.5,
+       "g": 0.25
+      }
+     ]
+    }
+   },
+   "params": {
+    "duracion": 4.0,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "motor_jeep"
+  },
+  {
+   "clave": "canoa_remos",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Canoa plegable: el agua que corre por el casco de lona y las palas que entran en el agua a ritmo lento.",
+   "receta": {
+    "familia": "ambiente",
+    "params": {
+     "capas": [
+      {
+       "familia": "liquido",
+       "params": {
+        "tipo": "corriente",
+        "caudal": 0.4
+       },
+       "g": 0.45
+      }
+     ],
+     "sucesos": [
+      {
+       "familia": "liquido",
+       "params": {
+        "tipo": "salpicadura",
+        "caudal": 0.5
+       },
+       "tasa": 1.0,
+       "g": 0.8
+      }
+     ]
+    }
+   },
+   "params": {
+    "duracion": 4.0,
+    "lufs": -22.0
+   },
+   "variantes": 1,
+   "respaldo": "motor_barca"
+  },
+  {
+   "clave": "esquis_deslizar",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Esquís de travesía sobre la nieve dura: el roce largo de las tablas y los bastones que se clavan.",
+   "receta": {
+    "familia": "ambiente",
+    "params": {
+     "capas": [
+      {
+       "familia": "raspado",
+       "params": {
+        "material": "madera",
+        "f1": 180,
+        "superficie": "madera",
+        "velocidad": 1.6,
+        "presion": 0.25,
+        "gestos": 4
+       },
+       "g": 0.7
+      },
+      {
+       "familia": "viento",
+       "params": {
+        "velocidad": 6.0,
+        "rafagas": 0.3,
+        "silbido": 0.1
+       },
+       "g": 0.3
+      }
+     ],
+     "sucesos": [
+      {
+       "familia": "pisada",
+       "params": {
+        "superficie": "nieve",
+        "calzado": "bota",
+        "ritmo": 1.0,
+        "peso": 40
+       },
+       "tasa": 1.1,
+       "g": 0.5
+      }
+     ]
+    }
+   },
+   "params": {
+    "duracion": 4.0,
+    "lufs": -22.0
+   },
+   "variantes": 1,
+   "respaldo": "paso_nieve"
+  },
+  {
+   "clave": "lapiz_detonador",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Carga de tiempo: se aprieta contra el objetivo, se aplasta el tubo de cobre del lápiz detonador, se rompe la ampolla de ácido y se tira de la tira de seguridad.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "golpe",
+       "params": {
+        "material": "carne",
+        "forma": "placa",
+        "tamano": 0.2,
+        "impactor": "carne",
+        "fuerza": 0.5
+       },
+       "g": 0.7
+      },
+      {
+       "t": 0.45,
+       "familia": "arrugado",
+       "params": {
+        "material": "aluminio",
+        "tasa": 400,
+        "gestos": 1
+       },
+       "g": 0.6,
+       "dur": 0.3
+      },
+      {
+       "t": 0.8,
+       "familia": "golpe",
+       "params": {
+        "material": "vidrio",
+        "forma": "placa",
+        "tamano": 0.01,
+        "impactor": "acero",
+        "fuerza": 0.4
+       },
+       "g": 0.5
+      },
+      {
+       "t": 1.05,
+       "familia": "raspado",
+       "params": {
+        "material": "laton",
+        "f1": 2200,
+        "superficie": "metal",
+        "velocidad": 0.7,
+        "presion": 0.3
+       },
+       "g": 0.4,
+       "dur": 0.3
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 1.5,
+    "lufs": -20.0
+   },
+   "variantes": 2,
+   "respaldo": "carga_colocar"
+  },
+  {
+   "clave": "explosion_lewes",
+   "categoria": "efectos",
+   "grupo": "Explosiones",
+   "bucle": false,
+   "descripcion": "Bomba Lewes: un estallido seco y, enseguida, el fuego de la termita y del combustible del avión.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "explosion_tnt",
+       "params": {
+        "kg_tnt": 1.0,
+        "distancia": 25.0,
+        "suelo": "arena",
+        "escombros": 0.3,
+        "entorno": "desierto",
+        "mezcla_entorno": 0.4
+       },
+       "g": 1.0,
+       "dur": 3.0
+      },
+      {
+       "t": 0.3,
+       "familia": "fuego",
+       "params": {
+        "tipo": "incendio",
+        "tamano": 1.5,
+        "crepitar": 1.6
+       },
+       "g": 0.7,
+       "dur": 3.5
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 4.0,
+    "lufs": -14.0
+   },
+   "variantes": 2,
+   "respaldo": "explosion_carga"
+  },
+  {
+   "clave": "cortar_alambrada",
+   "categoria": "efectos",
+   "grupo": "Cuerpo y movimiento",
+   "bucle": false,
+   "descripcion": "Cizalla que corta una alambrada: el chasquido del acero y el alambre que se suelta vibrando.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "golpe",
+       "params": {
+        "material": "acero",
+        "forma": "barra",
+        "tamano": 0.05,
+        "f1": 3200,
+        "impactor": "acero",
+        "fuerza": 0.6
+       },
+       "g": 0.8
+      },
+      {
+       "t": 0.05,
+       "familia": "muelle",
+       "params": {
+        "golpes": 1,
+        "brillo": 0.8,
+        "eco_ms": 60,
+        "realim": 0.3
+       },
+       "g": 0.4,
+       "dur": 0.6
+      },
+      {
+       "t": 0.6,
+       "familia": "golpe",
+       "params": {
+        "material": "acero",
+        "forma": "barra",
+        "tamano": 0.05,
+        "f1": 3000,
+        "impactor": "acero",
+        "fuerza": 0.6
+       },
+       "g": 0.7
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 1.3,
+    "lufs": -20.0
+   },
+   "variantes": 2,
+   "respaldo": "cuchillo_golpe"
+  },
+  {
+   "clave": "nieve_helada_crujido",
+   "categoria": "efectos",
+   "grupo": "Movimiento",
+   "bucle": false,
+   "descripcion": "Pasos sobre nieve helada: la costra se rompe con un crujido que se oye lejos en la noche.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "pisada",
+       "params": {
+        "superficie": "nieve",
+        "calzado": "bota",
+        "ritmo": 1.6,
+        "peso": 85
+       },
+       "g": 1.0
+      },
+      {
+       "t": 0.02,
+       "familia": "arrugado",
+       "params": {
+        "material": "celofan",
+        "tasa": 900,
+        "gestos": 1
+       },
+       "g": 0.5,
+       "dur": 0.2
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 0.45,
+    "lufs": -22.0
+   },
+   "variantes": 4,
+   "respaldo": "paso_nieve"
+  },
+  {
+   "clave": "perro_guardian",
+   "categoria": "efectos",
+   "grupo": "Voces",
+   "bucle": false,
+   "descripcion": "Perro guardián de la guarnición: gruñe y ladra cuando huele o oye algo. Es el «grito» de la guarnición alemana.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "animal",
+       "params": {
+        "especie": "perro_grunido"
+       },
+       "g": 0.6,
+       "dur": 0.8
+      },
+      {
+       "t": 0.7,
+       "familia": "animal",
+       "params": {
+        "especie": "perro_grande",
+        "repeticiones": 3
+       },
+       "g": 1.0,
+       "dur": 1.6
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 2.4,
+    "lufs": -18.0
+   },
+   "variantes": 3,
+   "respaldo": "alarma_enemiga"
+  },
+  {
+   "clave": "generador_fabrica",
+   "categoria": "ambiente",
+   "grupo": "Ambientes",
+   "bucle": true,
+   "descripcion": "Sala de máquinas de una central eléctrica: el zumbido grave de los generadores, los ventiladores y algún chasquido.",
+   "receta": {
+    "familia": "ambiente",
+    "params": {
+     "capas": [
+      {
+       "familia": "electrico",
+       "params": {
+        "tipo": "zumbido",
+        "red": 50
+       },
+       "g": 0.6
+      },
+      {
+       "familia": "motor_electrico",
+       "params": {
+        "rpm": 500,
+        "polos": 6,
+        "dientes": 23
+       },
+       "g": 0.5
+      },
+      {
+       "familia": "ventilador",
+       "params": {
+        "aspas": 6,
+        "rpm": 700,
+        "tipo": "centrifugo"
+       },
+       "g": 0.35
+      }
+     ],
+     "sucesos": [
+      {
+       "familia": "electrico",
+       "params": {
+        "tipo": "chispa"
+       },
+       "tasa": 0.08,
+       "g": 0.2
+      }
+     ],
+     "sala": "nave",
+     "mezcla_sala": 0.4
+    }
+   },
+   "params": {
+    "duracion": 12.0,
+    "lufs": -24.0,
+    "estereo": true
+   },
+   "variantes": 1,
+   "respaldo": "amb_interior"
+  }
+ ]
+}

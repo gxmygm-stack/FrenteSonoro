@@ -1,0 +1,52 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_kokoda",
+ "orden": 129,
+ "nombre": "Sendero de Kokoda",
+ "descripcion": "1942. Australianos y japoneses en un sendero de montaña por la selva de Nueva Guinea.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "selva",
+ "tamano": 1300,
+ "semilla": 5680,
+ "relieve": 1.0,
+ "num_banderas": 5,
+ "num_pueblos": 2,
+ "vegetacion": 1.0,
+ "aviacion": false,
+ "armada": false,
+ "blindados": false,
+ "nombres_banderas": [
+  "Kokoda",
+  "Isurava",
+  "La cresta de Brigade Hill",
+  "Ioribaiwa",
+  "Imita Ridge"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Japón",
+   "nacion": "japon"
+  },
+  "B": {
+   "nombre": "Reino Unido",
+   "nacion": "reino_unido"
+  }
+ },
+ "nombres_pueblos": [
+  "Kokoda",
+  "Isurava"
+ ],
+ "aniversario": "1942-07-21",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Isurava",
+   "nombre": "El memorial de Isurava",
+   "texto": "Aquí resistieron los australianos el primer gran ataque japonés en el sendero."
+  }
+ ]
+}

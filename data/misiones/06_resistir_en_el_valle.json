@@ -1,0 +1,65 @@
+{
+ "formato": 1,
+ "id": "06_resistir_en_el_valle",
+ "nombre": "Resistir en el valle",
+ "plantilla": "defensa",
+ "mapa": "valle_del_trigo",
+ "ficha_mapa": {
+  "formato": 1,
+  "generador": 1,
+  "id": "valle_del_trigo",
+  "orden": 1,
+  "nombre": "Valle del Trigo",
+  "descripcion": "Campos de cultivo, dos pueblos y un río que parte el valle. Combate de blindados, infantería y aviación.",
+  "bioma": "campo",
+  "tamano": 1100,
+  "semilla": 1942,
+  "relieve": 0.55,
+  "num_banderas": 5,
+  "num_pueblos": 2,
+  "vegetacion": 0.55,
+  "aviacion": true,
+  "armada": false,
+  "blindados": true,
+  "equipos": {
+   "A": {
+    "nombre": "Aliados"
+   },
+   "B": {
+    "nombre": "Eje"
+   }
+  }
+ },
+ "equipo_jugador": "B",
+ "dificultad": "normal",
+ "bots": {
+  "B": 10,
+  "A": 12
+ },
+ "tickets": {
+  "B": 150,
+  "A": 150
+ },
+ "tiempo_limite": 0,
+ "objetivos": [
+  {
+   "tipo": "defender",
+   "bandera": 4,
+   "segundos": 120
+  },
+  {
+   "tipo": "proteger",
+   "bandera": 4,
+   "segundos": 150,
+   "vida": 900,
+   "clase_objetivo": "deposito",
+   "nombre_objetivo": "Nuestro depósito de munición"
+  },
+  {
+   "tipo": "eliminar",
+   "cantidad": 12
+  }
+ ],
+ "semilla": 606,
+ "briefing": "Resistir en el valle. Mapa: Valle del Trigo. Combates con los Eje. Tus objetivos, en orden: 1. Defiende El Silo durante 120 segundos. 2. Protege Nuestro depósito de munición durante 150 segundos. 3. Tu equipo debe abatir a 12 enemigos. Dificultad normal. Tu equipo tiene 150 tickets."
+}

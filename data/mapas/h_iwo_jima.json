@@ -1,0 +1,51 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_iwo_jima",
+ "orden": 126,
+ "nombre": "Iwo Jima",
+ "descripcion": "Febrero de 1945. Arena volcánica negra en la que se hunden las botas, el monte Suribachi y cuevas por todas partes.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "costa",
+ "paisaje": "volcan",
+ "tamano": 1400,
+ "semilla": 7687,
+ "relieve": 0.5,
+ "num_banderas": 7,
+ "num_pueblos": 0,
+ "vegetacion": 0.1,
+ "aviacion": true,
+ "armada": true,
+ "blindados": true,
+ "nombres_banderas": [
+  "Playa Verde",
+  "Playa Roja",
+  "El aeródromo número 1",
+  "El aeródromo número 2",
+  "La cota 382",
+  "La Picadora de Carne",
+  "Punta Kitano"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Cuerpo de Marines",
+   "nacion": "usmc"
+  },
+  "B": {
+   "nombre": "Japón",
+   "nacion": "japon"
+  }
+ },
+ "nombre_volcan": "Monte Suribachi",
+ "aniversario": "1945-02-19",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "La cota 382",
+   "nombre": "La cota 382",
+   "texto": "Parte de la línea fortificada del norte que los marines llamaron la Picadora de Carne."
+  }
+ ]
+}

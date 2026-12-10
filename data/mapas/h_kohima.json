@@ -1,0 +1,61 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_kohima",
+ "orden": 128,
+ "nombre": "Kohima",
+ "descripcion": "Abril de 1944. En las montañas de la India, británicos e indios y japoneses luchan a los dos lados de una pista de tenis.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "selva",
+ "tamano": 1200,
+ "semilla": 5692,
+ "relieve": 0.9,
+ "num_banderas": 6,
+ "num_pueblos": 2,
+ "vegetacion": 1.0,
+ "aviacion": false,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "La cresta de Kohima",
+  "La pista de tenis",
+  "Garrison Hill",
+  "Jail Hill",
+  "El bungalow del comisario",
+  "Naga Village"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Japón",
+   "nacion": "japon"
+  },
+  "B": {
+   "nombre": "Reino Unido",
+   "nacion": "reino_unido"
+  }
+ },
+ "nombres_pueblos": [
+  "Kohima",
+  "Naga Village"
+ ],
+ "aniversario": "1944-04-04",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "La pista de tenis",
+   "nombre": "La pista de tenis",
+   "texto": "Las trincheras de los dos bandos quedaron a pocos metros, a cada lado de esta pista."
+  }
+ ],
+ "clima": {
+  "dinamico": true,
+  "estados": {
+   "lluvia": 3,
+   "niebla": 2,
+   "despejado": 2
+  }
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "valle_del_trigo",
+ "orden": 1,
+ "nombre": "Valle del Trigo",
+ "descripcion": "Campos de cultivo, dos pueblos y un río que parte el valle. Combate de blindados, infantería y aviación.",
+ "bioma": "campo",
+ "tamano": 1100,
+ "semilla": 1942,
+ "relieve": 0.55,
+ "num_banderas": 5,
+ "num_pueblos": 2,
+ "vegetacion": 0.55,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "equipos": {
+  "A": {
+   "nombre": "Estados Unidos",
+   "nacion": "eeuu"
+  },
+  "B": {
+   "nombre": "Alemania",
+   "nacion": "alemania"
+  }
+ }
+}

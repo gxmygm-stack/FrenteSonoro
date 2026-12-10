@@ -1,0 +1,327 @@
+LAS ISLAS DE LA PROMESA (FILIPINAS, 1941-1945)
+Mod de ejemplo de Frente Sonoro. Versión 1.1. Necesita Frente Sonoro 1.4.0 o posterior.
+Autor: Frente Sonoro (mod de ejemplo). Licencia: CC BY 4.0 (textos, datos, sonidos y música generados para el mod).
+
+La guerra del Pacífico en Filipinas, de Bataán a Manila, contada desde los Scouts filipinos y la guerrilla. Este mod es
+también un ejemplo completo: la primera parte cuenta qué trae; la segunda, cómo está hecho, archivo por archivo y en
+qué orden, para que hagas el tuyo. Si ya has leído el LEEME del mod «paracaidistas», aquí verás las mismas piezas con
+otros trucos: un ejército que reutiliza los de serie, una carreta tirada por un carabao, ambientes y una canción en
+compás de tres por cuatro.
+
+
+==================================================================================================================
+PRIMERA PARTE: QUÉ TRAE
+==================================================================================================================
+
+EJÉRCITOS (dos nuevos; Japón y Estados Unidos son los de serie)
+1. USAFFE y Scouts filipinos (Fuerzas del Ejército de EE. UU. en el Lejano Oriente, 1941-1942). Armas: fusiles
+   Springfield M1903 y Enfield M1917 (y el M1 Garand, que algunos Scouts ya tenían), Springfield de tirador escogido sin
+   mira telescópica, subfusil Thompson M1928A1 de tambor, BAR, Colt, escopeta Winchester, granada Mk 2, carga de
+   dinamita contra carros, ametralladoras Browning M1917A1 (refrigerada por agua) y M1919, y el viejo mortero Stokes.
+   Vehículos: coche explorador M3A1, autobús requisado (transporte de tropas), carro ligero M3 Stuart, caza P-40
+   Warhawk, lancha torpedera PT, antiaéreo de 3 pulgadas, cañón GPF de 155 milímetros y nido de Browning M1917.
+2. Guerrilla filipina (USAFIP y grupos locales, 1942-1945). Armas mezcladas: Enfield, Springfield y Arisaka capturados,
+   carabina M1 (que llegaba en submarino), Thompson, BAR, la escopeta casera paltik, el bolo como cuchillo, granadas de
+   lata y Mk 2, carga de dinamita y bazuca, Browning y mortero de 60. Vehículos: la carreta de carabao (transporte en
+   el que se puede aparecer) y el nido de ametralladora. Su doctrina es la emboscada: golpear y desaparecer.
+Japón (el Ejército Imperial Japonés de serie) y Estados Unidos (el de serie, para 1944-1945) completan los bandos.
+
+MAPAS (cinco, en Batallas históricas y en Partida rápida)
+1. Bataán: la línea Abucay (enero de 1942). Japón contra la USAFFE, entre arrozales, cañaverales, selva y el monte
+   Natib. Banderas: Hermosa, Mabatang, Río Balantay, Hacienda de Abucay, Abucay, Río Calaguiman, Balanga.
+2. Corregidor y el túnel Malinta (mayo de 1942). Japón contra la USAFFE y el 4.º de Marines, con lanchas Daihatsu y
+   lanchas PT. Banderas: Punta Caballería, Punta Norte, Batería Denver, Colina del Depósito de Agua, Colina Malinta,
+   Túnel Malinta, Topside.
+3. Golfo de Leyte: la playa Roja (20 de octubre de 1944). Estados Unidos, desde el mar, contra Japón. Banderas: Playa
+   Roja, Palo, Colina 522, Río Palo, Carretera de Tacloban, Tacloban.
+4. El campo de Cabanatuan (30 de enero de 1945). Rangers y guerrilla filipina, con carretas de carabao, contra Japón.
+   Banderas: Platero, Balincarin, Río Pampanga, Campo de Pangatian, Puente del Cabu, Cabu.
+5. Manila 1945: Intramuros (febrero de 1945). Estados Unidos contra Japón en la ciudad en ruinas. Banderas:
+   Universidad de Santo Tomás, Río Pásig, Edificio de Correos, Ayuntamiento, Muralla de Intramuros, Iglesia de San
+   Agustín, Fuerte Santiago.
+
+CAMPAÑA «LAS ISLAS DE LA PROMESA» (siete misiones, en el menú Campañas)
+El protagonista es el cabo Andrés Macaraeg, Scout filipino del 57.º de Infantería. Los personajes son ficticios; las
+unidades, lugares y fechas, reales. La marcha de la muerte de Bataán no se juega: se cuenta, con sobriedad.
+  1. La línea Abucay (Bataán, defensa).
+  2. Niebla en el Natib (Bataán, emboscada de noche).
+  3. La noche del túnel Malinta (Corregidor, supervivencia).
+  4. Lluvia sobre el nipa (la guerrilla en 1944, sabotaje de noche).
+  5. La noche de Cabanatuan (el rescate de los prisioneros).
+  6. Los tejados de Manila (la guerrilla contra los tiradores, entre civiles).
+  7. Intramuros (el asalto final a la ciudad vieja).
+Con prólogo, epílogo y narración al empezar y al terminar cada misión, en español y en inglés.
+
+MISIONES SUELTAS (dos)
+- Leyte: la playa Roja (desembarco con la 24.ª División).
+- Corregidor 1945: la vuelta a la Roca (asalto difícil con el 503.º Regimiento Paracaidista).
+
+SONIDOS (doce claves nuevas)
+- disparo_enfield_m1917: el disparo largo y pesado del Enfield M1917.
+- disparo_paltik: la escopeta casera, con el tubo que vibra.
+- bolo_tajo: el tajo del bolo (el sonido del arma bolo).
+- motor_p40: el motor Allison en V del P-40.
+- motor_stuart: el motor radial de avión del M3 Stuart sobre las orugas.
+- carreta_carabao: pezuñas en el barro, ruedas de madera que crujen y algún mugido (el «motor» de la carreta).
+- carabao: el mugido grave del búfalo de agua.
+- gallos_amanecer: gallos que se contestan de casa en casa.
+- lluvia_nipa: lluvia tropical sobre los techos de nipa.
+- tunel_malinta: el túnel con eco, generadores, goteo y las bombas lejanas.
+- olas_bahia_manila: las olas de la bahía de Manila contra el malecón.
+- clamor_guerrilla: los gritos de la guerrilla al atacar.
+
+MÚSICA (cuatro pistas originales que se suman a las de serie)
+- briefing: «La promesa» (al estilo de un kundiman, en tres por cuatro: empieza en menor y se abre al mayor).
+- combate_calma: «Lluvia en Bataán» (la dórico, pizzicato como gotas).
+- combate_tension: «El túnel» (mi frigio, latido de timbal).
+- derrota: «Camino de Capas» (elegía sobria, sin bucle).
+
+VOCES: once frases nuevas en español y en inglés («¡Sulong!», aguantad la línea, la granada del Stokes que no estalla,
+al túnel, las bancas, la emboscada, el submarino, las carretas, el puente del Cabu, los civiles y «hemos vuelto»).
+Las grabaciones y la narración las genera el proyecto con su herramienta de voces.
+
+TRADUCCIÓN: todo el mod está en español y en inglés.
+
+
+==================================================================================================================
+SEGUNDA PARTE: CÓMO ESTÁ HECHO (para que hagas el tuyo)
+==================================================================================================================
+
+LA CARPETA
+    data/mods/filipinas/
+        mod.json                          la ficha del mod
+        LEEME.txt y LEEME_en.txt          este texto, en español y en inglés
+        datos/armas.json                  10 armas nuevas
+        datos/vehiculos.json              9 vehículos nuevos
+        datos/naciones.json               2 ejércitos nuevos
+        datos/ia.json                     su doctrina
+        mapas/filipinas_*.json            5 fichas de mapa
+        fuentes/campanas_filipinas.json   el guion de la campaña
+        campanas/islas_de_la_promesa.json la campaña construida (la crea la herramienta)
+        misiones/filipinas_*.json         2 misiones sueltas
+        sonidos/catalogo.json y *.ogg     el catálogo y los sonidos generados
+        musica/partituras/*.json          4 partituras
+        musica/<circunstancia>/*.ogg      las pistas generadas
+        voces/frases.json                 las frases nuevas
+        idiomas/en/textos.json            la traducción al inglés
+
+El orden de trabajo fue: ficha, armas, vehículos, ejércitos, doctrina, mapas, catálogo de sonidos y generación,
+partituras y generación, frases, guion de la campaña y construcción, misiones sueltas, traducción y comprobación.
+
+PASO 1. LA FICHA: mod.json
+Igual que la de cualquier mod: «id» filipinas (también el prefijo de mapas, frases y partituras), nombre, autor,
+versión 1.0, descripción, licencia, «activo_por_defecto»: true, «requiere_version»: "1.3.0" y «musica»: "sumar".
+
+PASO 2. LAS ARMAS: datos/armas.json
+Cada arma nueva es la copia completa de una de serie parecida con los cambios que la distinguen:
+- enfield_m1917 parte del kar98k: cargador de 6, daño 56 y el sonido nuevo disparo_enfield_m1917.
+- springfield_tirador parte del springfield_m1903a4 pero con «zoom»: false, porque en Bataán casi no había miras
+  telescópicas: un arma puede ser de la familia «precision» sin visor.
+- thompson_m1928 parte del thompson con cargador de 50 (el tambor) y el sonido de recarga recarga_tambor.
+- mortero_stokes parte del mortero_m2 con más dispersión (las granadas viejas).
+- bolo parte del «cuchillo» genérico (modo cuerpo): más daño, algo más de alcance y el sonido bolo_tajo.
+- paltik parte de la Winchester (familia escopeta): un solo cartucho, recarga lenta, ocho perdigones, mucha
+  dispersión y el sonido disparo_paltik.
+- carga_dinamita parte de la granada de mango pero con «base» antitanque, para que la lleve el soldado antitanque.
+- granada_lata parte de la Mk 2 con una mecha más larga.
+
+PASO 3. LOS VEHÍCULOS: datos/vehiculos.json
+- m3_stuart parte del Sherman: 37 milímetros, menos vida, blindaje 1, más velocidad y el «motor» motor_stuart.
+- p40_warhawk parte del P-51 con el «motor» motor_p40.
+- bus_pambusco parte del camión soviético ZiS-5 (familia blindado, sin blindaje): conductor y siete pasajeros con
+  «propias»: true. Como la familia blindado tiene «punto_aparicion», se puede aparecer en él.
+- carreta_carabao parte también del ZiS-5: velocidad máxima 3, el «motor» carreta_carabao (que es el carabao) y cinco
+  pasajeros. Es un buen ejemplo de que un «vehículo» puede ser cualquier cosa que lleve gente.
+- pt_boat parte de la patrullera PBR de Vietnam: patrón, dos ametralladores y dos pasajeros, velocidad 22.
+- m3a1_scout_car parte del jeep; antiaereo_3_pulgadas del Bofors; canon_155_gpf del obús de 105; nido_m1917 del nido
+  de Browning con la M1917 en el asiento.
+
+PASO 4. LOS EJÉRCITOS: datos/naciones.json
+- «usaffe» y «guerrilla_filipina» están escritos enteros: nombre, ejército, gentilicio, bando, era, grito,
+  descripción, todas las familias de armas y todos los vehículos genéricos (null en lo que no tienen: la guerrilla no
+  tiene carros, ni aviones, ni artillería).
+- Para que el bolo sustituya al cuchillo de combate, la guerrilla tiene «cuchillo»: ["bolo"].
+- La guerrilla tiene «blindado»: "carreta_carabao": en los mapas, donde iría su transporte blindado aparece una
+  carreta.
+- Japón y Estados Unidos no se tocan: los mapas usan «japon» y «eeuu» de serie. Así se reutiliza un ejército.
+- «grito»: clamor_guerrilla para la guerrilla y el clamor_eeuu de serie para la USAFFE.
+
+PASO 5. LA DOCTRINA: datos/ia.json
+La USAFFE defiende en profundidad y llama mucho a la artillería. La guerrilla copia la idea del Viet Cong de serie:
+«emboscada» 0,95, «golpe_y_retirada_s» 90, «bajas_para_retirada» 0,25, «recuperar_caidos»: true...
+
+PASO 6. LOS MAPAS: mapas/*.json
+- Bataán es campo con paisaje selva y vegetación 0,9; «nombre_volcan»: "Monte Natib" da nombre al monte principal.
+  En el equipo japonés, «vehiculos» cambia los carros por el Ha-Go y el Chi-Ha.
+- Corregidor es puerto con ruinas (con bioma islas, la base del bando A sería un portaaviones), «armada»: true, y los
+  japoneses llevan lanchas Daihatsu.
+- Leyte sí es costa: la base estadounidense es un portaaviones, que en el golfo de Leyte tiene todo el sentido.
+- Cabanatuan no tiene aviación («aviacion»: false) y el bando A, los Rangers, cambia su transporte y sus carros por
+  carretas de carabao («vehiculos»: {"blindado": "carreta_carabao", "tanque": "carreta_carabao"}): así aparecen tres
+  carretas en su base.
+- Manila es puerto con ruinas y vegetación 0,2.
+- Las banderas, en orden de la base del bando A a la del B, con «orden_banderas»: true.
+
+PASO 7. LOS SONIDOS: sonidos/catalogo.json
+Recetas del Generador de Sonidos Extendidos usadas aquí:
+- «arma_fuego» para el Enfield (calibre 7,62, cañón de 66 centímetros, cerrojo, entorno bosque).
+- «secuencia» para el paltik: un disparo de calibre 18,5 sin casquillo y un golpe de tubo de acero que vibra.
+- «whoosh» para el bolo (objeto espada a 26 metros por segundo).
+- «ambiente» por capas para los motores (motor_cilindros v12 para el Allison; motor de avioneta con dientes y cadena
+  para el Stuart) y para la carreta (cascos de vaca al paso, golpes de madera y mugidos de vez en cuando).
+- «animal» con la especie vaca a escala 1,4 para el carabao, y gallo para los gallos.
+- «lluvia_fisica» sobre hojas y tierra para la lluvia en el nipa; «ola_rompiente» para la bahía; «sala»: tunel para el
+  eco del túnel Malinta.
+Los usan: el Enfield (sonido), el paltik (sonido), el bolo (sonido), el P-40 y el Stuart (motor), la carreta (motor) y
+la guerrilla (grito). Los ambientes (gallos, lluvia en el nipa, túnel, olas) y el carabao suelto están en el catálogo
+como sonidos sueltos: el juego elige el ambiente de cada zona por su tipo, y un mod de ejemplo no debe cambiar los
+ambientes de serie de todos los mapas; quien quiera, puede ponerlos en su propio mod con la clave del ambiente que
+quiera sustituir (por ejemplo amb_selva).
+Generados con:
+    D:\Antigravity\GeneradorSonidosExtendidos\.venv\Scripts\python.exe herramientas\generar_sonidos.py
+        --generador D:\Antigravity\GeneradorSonidosExtendidos --catalogo data\mods\filipinas\sonidos\catalogo.json
+        --salida data\mods\filipinas\sonidos
+
+PASO 8. LA MÚSICA: musica/partituras/*.json
+- «La promesa» tiene «compas»: 3 y usa los estilos de melodía «lento3» y «medio3» y el bajo «vals3». Sus acordes
+  empiezan en mi menor y, en la segunda mitad, cambian a mayor ([0, "M"], [3, "m"], [4, "7"]...), como el kundiman.
+- «Camino de Capas» lleva «ajustes»: {"bucle": false}: las pistas de derrota no se repiten.
+- «Lluvia en Bataán» usa un ostinato de pizzicato de paso 1,5 negras, irregular como las gotas, y «lp_max» bajo para
+  que suene apagada.
+Generadas con:
+    .venv\Scripts\python.exe herramientas\generar_musica.py --mod data\mods\filipinas
+
+PASO 9. LAS VOCES: voces/frases.json
+Once frases con clave filipinas_..., grupo y texto en «es» y «en». Las grabaciones (voces/<idioma>/<voz>/) y la
+narración de la campaña (voces/<idioma>/narrador/) las genera el proyecto con herramientas\generar_voces.py.
+
+PASO 10. LA CAMPAÑA: fuentes/campanas_filipinas.json
+El guion sigue docs/guia_guion_campanas.md. Trucos de esta campaña:
+- Las misiones 1 a 3 se juegan con el bando B (la USAFFE defiende); de la 4 en adelante, con el A.
+- La misión 4 y la 6 usan «naciones»: {"A": "guerrilla_filipina"}: el mismo mapa de Cabanatuan o de Manila, pero el
+  jugador es guerrillero en vez de soldado estadounidense.
+- La plantilla de la misión 5 es «rescate»: el juego la hace de noche, con guardias, alarma y refuerzos.
+Construida con:
+    .venv\Scripts\python.exe herramientas\crear_campanas.py --mod data\mods\filipinas
+
+PASO 11. LAS MISIONES SUELTAS: misiones/*.json
+Generadas desde un script con generador_misiones.generar(ficha_mapa, plantilla, equipo, dificultad, semilla, bots, 150,
+nombre). En la de Corregidor 1945, antes de generar se cambiaron los equipos de la ficha del mapa (A: Estados Unidos con
+el 503.º Paracaidista; B: Japón): una misión lleva dentro su propia copia de la ficha del mapa, así que puede cambiar
+los bandos sin tocar el mapa. En la de Leyte se renombró el objetivo («La batería japonesa de la colina»). A las dos se
+les puso delante del briefing una introducción histórica.
+
+PASO 12. LA TRADUCCIÓN: idiomas/en/textos.json
+Todos los textos en español que no son bilingües, con su traducción. El briefing en inglés de las misiones sueltas se
+obtuvo generando el mismo briefing con el juego en inglés, para que sea igual que el que se oye.
+
+PASO 13. COMPROBAR
+Un script cargó los datos y construyó los mapas; una prueba de humo jugó 90 segundos con bots en cada mapa; y
+.venv\Scripts\python.exe -m pytest pruebas -q siguió pasando.
+
+
+==================================================================================================================
+NOTAS HISTÓRICAS Y LICENCIAS
+==================================================================================================================
+- Los personajes son ficticios; las unidades (57.º de Infantería de los Scouts filipinos, 41.ª División, 26.º de
+  Caballería, 4.º de Marines, 6.º Batallón de Rangers, 37.ª División, 503.º Paracaidista), los lugares y las fechas son
+  reales. También son reales el caza P-61 que distrajo a los guardias de Cabanatuan, las carretas de carabao y la
+  guerrilla del capitán Juan Pajota en el puente del Cabu.
+- La marcha de Bataán, las muertes en el campo de Capas y las de los civiles de Manila (unos cien mil en febrero de
+  1945, muchos asesinados por las tropas japonesas y muchos bajo los proyectiles de los dos bandos) se cuentan con
+  sobriedad, sin escenas jugables y sin detalles innecesarios.
+- El soldado japonés aparece como un ser humano: asustado, hambriento y lejos de casa. No hay símbolos ni consignas de
+  ningún régimen.
+- El epílogo recuerda la ley de 1946 que negó las pensiones a la mayoría de los veteranos filipinos y la reparación
+  parcial que llegó en 2009.
+- Licencias de juego: los Stuart y el autobús en Corregidor salen porque el mapa usa el ejército de la USAFFE entero;
+  las cifras de las armas respetan las proporciones, no los valores exactos.
+- Licencia del mod: CC BY 4.0. Los sonidos y la música se generaron por síntesis para este mod. Las voces que genere el
+  proyecto con el modelo Phonon tendrán licencia CC BY-NC 4.0 (no comercial).
+
+
+==================================================================================================================
+NOVEDADES DE LA 1.4.0
+==================================================================================================================
+La versión 1.1 del mod usa los sistemas nuevos de Frente Sonoro 1.4.0. Todo está en JSON: no hace falta programar.
+
+QUÉ TRAE
+- Un comandante para cada ejército del mod. La USAFFE de 1942 tiene poca munición y casi ningún avión: su artillería
+  de 155 dispara solo ocho obuses, el reconocimiento lo hace uno de los últimos P-40 de Bataán (se oye su motor), los
+  suministros llegan en un camión de intendencia y los refuerzos son Scouts filipinos de la reserva. La guerrilla no
+  tiene artillería: en su lugar dispara con sus dos morteros Stokes; el humo es la quema de los rastrojos de los
+  arrozales, el reconocimiento son los avisos de los informantes por la radio de la guerrilla, los suministros los
+  lanzan en paracaídas los aviones aliados, como en 1944-45, y los refuerzos son los hombres de los barrios (se oye su
+  grito). Japón y Estados Unidos son los ejércitos de serie y tienen la radio de serie.
+- Un tiempo nuevo, el monzón: suena como la tormenta, quita mucha vista y oído, llena todo de barro y atasca los
+  vehículos. Los cinco mapas tienen clima cambiante: estación seca en Bataán, Cabanatuan y Manila, tormentas de mayo en
+  Corregidor y lluvia y monzón en Leyte.
+- Obras de la selva: los ingenieros cavan pozos de tirador y levantan empalizadas de bambú (en Bataán, Cabanatuan y
+  Leyte), además de la alambrada, los nidos y los sacos de serie.
+- Zonas con nombre y descripción en los cinco mapas (se oyen al entrar y con Mayúsculas+L): los cañaverales de
+  Mabatang, los arrozales por donde se arrastraron los rangers, las trincheras de los marines en Corregidor, los
+  arrozales de Palo, la brecha de la muralla de Intramuros y las banderas principales de cada batalla.
+- Un lugar secreto en cada mapa (la iglesia de Abucay, el avión que distrajo a los guardias de Cabanatuan, el juramento
+  de Quezon en el túnel Malinta, la playa de «He vuelto» y la iglesia de San Agustín) y el aniversario de cada batalla:
+  ese día sale la primera en Batallas históricas.
+- Dos operaciones encadenadas: «La caída de Bataán y Corregidor» (1942, Japón ataca; refuerzos: bombarderos de la
+  Marina japonesa contra los últimos P-40 de Bataán) y «He vuelto» (1944-45: Leyte, Cabanatuan y Manila, Estados
+  Unidos y la guerrilla atacan; refuerzos: cazabombarderos de apoyo contra los morteros japoneses de la ciudad).
+- Rangos de la USAFFE (los del ejército de Estados Unidos de 1941) y de la guerrilla (en tagalo, del Kawal al Medyor).
+- Dos eventos: el Día del Valor, por la caída de Bataán (9 de abril), y el aniversario del desembarco de Leyte (20 de
+  octubre).
+- Cinco términos en el glosario militar: Scouts filipinos, USAFFE, marcha de la muerte de Bataán, bolo y monzón.
+
+CÓMO ESTÁ HECHO
+
+PASO 14. EL COMANDANTE: datos/comandante.json
+No repite las habilidades de serie: solo dice lo que cambia. Como la USAFFE y la guerrilla son de la época
+segunda_guerra, los cambios van en «por_nacion» y no en «por_era» (cambiar la época segunda_guerra cambiaría también
+las batallas de serie). Para cada habilidad (artilleria, humo, reconocimiento, suministros, refuerzos) se escribe lo
+que cambia: «nombre», «descripcion», números como «coste», «recarga», «retraso», «proyectiles», «radio» o «tickets»,
+«arma» (el arma cuya explosión suena: los morteros de la guerrilla usan mortero_stokes, del propio mod) y «sonido» (la
+clave que se oye: motor_p40, motor_camion, radio_estatica, clamor_eeuu, clamor_guerrilla). Con null se quita una
+habilidad, y una habilidad nueva lleva «como» (qué hace).
+
+PASO 15. EL MONZÓN Y LAS OBRAS: datos/clima.json y datos/logistica.json
+- clima.json: un estado nuevo en «estados», «monzon», con «como»: "tormenta" (suena y tapa los pasos como la tormenta),
+  «vista» y «oido» (lo que multiplica lo que se ve y se oye), «barro», «frena», «nombre» y «aviso» (lo que se dice
+  cuando llega).
+- logistica.json: dos tipos de obra en «obras», «tipos» (fil_pozo_tirador y fil_empalizada_bambu, con su nombre,
+  coste, segundos, tamaño y sonido). Cada mapa dice cuáles construyen sus ingenieros con «tipos_obra».
+
+PASO 16. LAS ZONAS, LOS SECRETOS, EL ANIVERSARIO Y EL CLIMA: mapas/*.json
+Cada ficha tiene campos nuevos:
+- «zonas»: una lista. Una zona sin «x» ni «y» solo pone la descripción a las zonas que el generador ya llama así (las
+  banderas y los pueblos), por ejemplo {"nombre": "Mabatang", "descripcion": "..."}. Una zona con «x», «y» (metros
+  desde la esquina del mapa), «radio» y «ambiente» es un sitio nuevo, como los cañaverales de Mabatang. Para saber dónde caen las
+  banderas, abre el mapa en el editor de contenidos o en el juego y elige un punto entre dos de ellas.
+- «secretos»: [{"tipo": "lugar", "cerca": "<nombre de una bandera>", "nombre": "...", "texto": "..."}]. El generador lo
+  pone a unos metros de esa bandera.
+- «aniversario»: la fecha de la batalla, AAAA-MM-DD.
+- «clima»: {"dinamico": true, "inicial": "...", "estados": {"estado": peso, ...}}. Los pesos dicen lo probable que es
+  cada estado; pueden ser de serie o del mod.
+
+PASO 17. LAS OPERACIONES: operaciones/*.json
+Una operación tiene «id», «orden», «nombre», «guerra», «descripcion», «narracion», «tickets», «batallones» (los
+intentos del atacante), «fases» (cada una con su «mapa», «nombre», «narracion», «hora» y «clima»; «invertir»: true si el
+bando A de la operación es el B de ese mapa), «refuerzos» para A y B, «final_A», «final_B» y «bandos». Cada refuerzo
+puede traer su «sonido» (la clave que se oye al llegar), «arma» (la explosión), «alfombra» (true: una línea de bombas;
+false: impactos alrededor del blanco), «impactos» y «duracion_s». Con «clima_dinamico»: true el tiempo cambia durante
+cada fase. Se juegan en el menú Operaciones.
+
+PASO 18. RANGOS, EVENTOS Y GLOSARIO: datos/progresion.json, datos/eventos.json y datos/glosario.json
+- progresion.json: «rangos»: cada ejército del mod con sus nueve rangos, del más bajo al más alto (los umbrales de
+  experiencia son los de serie).
+- eventos.json: «eventos»: una lista con «id», «nombre» en los dos idiomas, «fecha» (MM-DD), «mapa» y «multiplicador»
+  de experiencia. Se añaden a los de serie por id.
+- glosario.json: «terminos»: cada término con su «id» y sus textos en español («termino», «definicion», «ejemplo») y en
+  inglés («term», «definition», «example»). Se añaden al glosario de Aprender y ayuda.
+
+PASO 19. LA TRADUCCIÓN DE LO NUEVO
+Los textos nuevos en español (zonas, secretos, habilidades, estados del tiempo, obras y operaciones) tienen su
+traducción en idiomas/en/textos.json; el glosario y los eventos ya se escriben en los dos idiomas. Los nombres propios
+que se dicen igual en inglés (por ejemplo Mabatang, Balanga o Tacloban) no necesitan entrada.
+
+Este mod no añade sonidos ni frases de voz nuevas en la 1.4.0: usa claves que ya existían, suyas (motor_p40, clamor_guerrilla) y de
+serie (motor_camion, radio_estatica, clamor_eeuu, motor_bombardero, motor_caza, artilleria_salida).

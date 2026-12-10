@@ -1,0 +1,479 @@
+{
+ "circunstancia": "combate_calma_corea",
+ "nombre": "combate_calma_corea_01",
+ "descripcion": "Colinas en calma, en re dórico a 58: colchón de cuerdas graves, arpa escasa y una flauta que canta un motivo pentatónico propio, lejos.",
+ "tempo": 58,
+ "tonica": 38,
+ "modo": "DORICO",
+ "compas": 4,
+ "pasos": [
+  [
+   "prog",
+   [
+    [
+     [
+      0,
+      "m7"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      6,
+      "d"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      5,
+      "d"
+     ],
+     [
+      4,
+      "sus4"
+     ],
+     [
+      0,
+      "d"
+     ],
+     [
+      2,
+      "d"
+     ],
+     [
+      3,
+      "d"
+     ],
+     [
+      4,
+      "sus4"
+     ]
+    ]
+   ],
+   {
+    "compases_por": 2
+   }
+  ],
+  [
+   "capa_pad",
+   [
+    0,
+    24
+   ],
+   {
+    "lo": 45,
+    "hi": 60,
+    "n": 3,
+    "vel": 0.3,
+    "ataque": 2.4,
+    "rel": 2.0
+   }
+  ],
+  [
+   "capa_bajo",
+   [
+    0,
+    24
+   ],
+   {
+    "lo": 26,
+    "vel": 0.32,
+    "ataque": 2.0,
+    "rel": 2.0
+   }
+  ],
+  [
+   "capa_ostinato",
+   [
+    0,
+    24,
+    "arpa"
+   ],
+   {
+    "lo": 50,
+    "figura": [
+     0,
+     2,
+     1,
+     4
+    ],
+    "paso": 2,
+    "vel": 0.22,
+    "legato": 1.5
+   }
+  ],
+  [
+   "nota",
+   [
+    "maderas",
+    16,
+    1.5,
+    69,
+    0.3
+   ],
+   {
+    "ataque": 0.12,
+    "rel": 0.6
+   }
+  ],
+  [
+   "nota",
+   [
+    "maderas",
+    17.5,
+    0.5,
+    72,
+    0.3
+   ],
+   {
+    "ataque": 0.12,
+    "rel": 0.6
+   }
+  ],
+  [
+   "nota",
+   [
+    "maderas",
+    18.0,
+    1,
+    74,
+    0.3
+   ],
+   {
+    "ataque": 0.12,
+    "rel": 0.6
+   }
+  ],
+  [
+   "nota",
+   [
+    "maderas",
+    19.0,
+    1,
+    72,
+    0.3
+   ],
+   {
+    "ataque": 0.12,
+    "rel": 0.6
+   }
+  ],
+  [
+   "nota",
+   [
+    "maderas",
+    20.0,
+    2,
+    69,
+    0.3
+   ],
+   {
+    "ataque": 0.12,
+    "rel": 0.6
+   }
+  ],
+  [
+   "nota",
+   [
+    "maderas",
+    22.0,
+    1,
+    67,
+    0.3
+   ],
+   {
+    "ataque": 0.12,
+    "rel": 0.6
+   }
+  ],
+  [
+   "nota",
+   [
+    "maderas",
+    23.0,
+    1,
+    65,
+    0.3
+   ],
+   {
+    "ataque": 0.12,
+    "rel": 0.6
+   }
+  ],
+  [
+   "nota",
+   [
+    "maderas",
+    24.0,
+    3,
+    67,
+    0.3
+   ],
+   {
+    "ataque": 0.12,
+    "rel": 0.6
+   }
+  ],
+  [
+   "nota",
+   [
+    "maderas",
+    28.0,
+    1.5,
+    62,
+    0.3
+   ],
+   {
+    "ataque": 0.12,
+    "rel": 0.6
+   }
+  ],
+  [
+   "nota",
+   [
+    "maderas",
+    29.5,
+    0.5,
+    65,
+    0.3
+   ],
+   {
+    "ataque": 0.12,
+    "rel": 0.6
+   }
+  ],
+  [
+   "nota",
+   [
+    "maderas",
+    30.0,
+    1,
+    67,
+    0.3
+   ],
+   {
+    "ataque": 0.12,
+    "rel": 0.6
+   }
+  ],
+  [
+   "nota",
+   [
+    "maderas",
+    31.0,
+    1,
+    69,
+    0.3
+   ],
+   {
+    "ataque": 0.12,
+    "rel": 0.6
+   }
+  ],
+  [
+   "nota",
+   [
+    "maderas",
+    32.0,
+    4,
+    62,
+    0.3
+   ],
+   {
+    "ataque": 0.12,
+    "rel": 0.6
+   }
+  ],
+  [
+   "nota",
+   [
+    "maderas",
+    56,
+    1,
+    74,
+    0.28
+   ],
+   {
+    "ataque": 0.12,
+    "rel": 0.6
+   }
+  ],
+  [
+   "nota",
+   [
+    "maderas",
+    57,
+    1,
+    72,
+    0.28
+   ],
+   {
+    "ataque": 0.12,
+    "rel": 0.6
+   }
+  ],
+  [
+   "nota",
+   [
+    "maderas",
+    58,
+    2,
+    69,
+    0.28
+   ],
+   {
+    "ataque": 0.12,
+    "rel": 0.6
+   }
+  ],
+  [
+   "nota",
+   [
+    "maderas",
+    60,
+    1.5,
+    67,
+    0.28
+   ],
+   {
+    "ataque": 0.12,
+    "rel": 0.6
+   }
+  ],
+  [
+   "nota",
+   [
+    "maderas",
+    61.5,
+    0.5,
+    69,
+    0.28
+   ],
+   {
+    "ataque": 0.12,
+    "rel": 0.6
+   }
+  ],
+  [
+   "nota",
+   [
+    "maderas",
+    62.0,
+    2,
+    72,
+    0.28
+   ],
+   {
+    "ataque": 0.12,
+    "rel": 0.6
+   }
+  ],
+  [
+   "nota",
+   [
+    "maderas",
+    64.0,
+    1,
+    69,
+    0.28
+   ],
+   {
+    "ataque": 0.12,
+    "rel": 0.6
+   }
+  ],
+  [
+   "nota",
+   [
+    "maderas",
+    65.0,
+    1,
+    67,
+    0.28
+   ],
+   {
+    "ataque": 0.12,
+    "rel": 0.6
+   }
+  ],
+  [
+   "nota",
+   [
+    "maderas",
+    66.0,
+    1,
+    65,
+    0.28
+   ],
+   {
+    "ataque": 0.12,
+    "rel": 0.6
+   }
+  ],
+  [
+   "nota",
+   [
+    "maderas",
+    67.0,
+    1,
+    67,
+    0.28
+   ],
+   {
+    "ataque": 0.12,
+    "rel": 0.6
+   }
+  ],
+  [
+   "nota",
+   [
+    "maderas",
+    68.0,
+    4,
+    62,
+    0.28
+   ],
+   {
+    "ataque": 0.12,
+    "rel": 0.6
+   }
+  ],
+  [
+   "nota",
+   [
+    "timbal",
+    0,
+    0.5,
+    38,
+    0.18
+   ]
+  ],
+  [
+   "nota",
+   [
+    "timbal",
+    48,
+    0.5,
+    38,
+    0.16
+   ]
+  ]
+ ],
+ "ajustes": {
+  "lp_max": 2000,
+  "sonoridad": -23,
+  "reverb": 0.45,
+  "rt60": 3.0
+ }
+}

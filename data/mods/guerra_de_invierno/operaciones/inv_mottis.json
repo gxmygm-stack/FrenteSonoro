@@ -1,0 +1,53 @@
+{
+ "id": "inv_mottis",
+ "orden": 338,
+ "nombre": "Los mottis del norte",
+ "guerra": "segunda_guerra",
+ "descripcion": "Diciembre de 1939 y enero de 1940: Suomussalmi y la carretera de Raate. Dos días de emboscadas en el bosque, con los finlandeses atacando.",
+ "narracion": "Diciembre de 1939. Dos divisiones soviéticas avanzan por las carreteras del bosque para partir Finlandia por la cintura. Solo las esperan unos pocos batallones de esquiadores.",
+ "tickets": 150,
+ "batallones": 2,
+ "fases": [
+  {
+   "mapa": "guerra_de_invierno_suomussalmi",
+   "invertir": true,
+   "nombre": "El cerco de Suomussalmi",
+   "narracion": "El pueblo arde: lo han quemado sus propios vecinos para no dejar refugio al enemigo. Ahora hay que cercar a la 163.ª División.",
+   "hora": "noche",
+   "clima": "helada_carelia"
+  },
+  {
+   "mapa": "guerra_de_invierno_raate",
+   "nombre": "La carretera de Raate",
+   "narracion": "Enero de 1940. La 44.ª División viene en ayuda por la carretera de Raate: kilómetros de camiones, cañones y caballos parados en la nieve.",
+   "hora": "dia",
+   "clima": "ventisca_carelia"
+  }
+ ],
+ "refuerzos": {
+  "A": {
+   "tipo": "artilleria_pesada",
+   "nombre": "Esquiadores con cócteles molotov",
+   "sonido": "esquis_nieve",
+   "alfombra": false,
+   "arma": "molotov",
+   "impactos": 8,
+   "duracion_s": 30
+  },
+  "B": {
+   "tipo": "artilleria_pesada",
+   "nombre": "Una columna de carros T-26",
+   "sonido": "motor_t26",
+   "alfombra": false,
+   "arma": "canon_45",
+   "impactos": 8,
+   "duracion_s": 35
+  }
+ },
+ "final_A": "Dos divisiones soviéticas destruidas en los bosques del norte. El mundo entero habla de Suomussalmi.",
+ "final_B": "La columna soviética rompe el cerco y avanza hacia Oulu: Finlandia queda partida en dos.",
+ "bandos": {
+  "A": "Finlandia",
+  "B": "Unión Soviética"
+ }
+}

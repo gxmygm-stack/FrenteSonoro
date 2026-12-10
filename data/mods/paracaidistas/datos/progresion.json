@@ -1,0 +1,49 @@
+{
+ "_info": "Rangos de los ejércitos del mod (1.4.0), del más bajo al más alto. Los Fallschirmjäger eran de la Luftwaffe y usaban sus rangos; los belgas, en francés.",
+ "rangos": {
+  "paracaidistas_alemanes": [
+   "Jäger",
+   "Oberjäger",
+   "Gefreiter",
+   "Unteroffizier",
+   "Feldwebel",
+   "Oberfeldwebel",
+   "Leutnant",
+   "Oberleutnant",
+   "Hauptmann"
+  ],
+  "paracaidistas_britanicos": [
+   "Private",
+   "Lance Corporal",
+   "Corporal",
+   "Sergeant",
+   "Staff Sergeant",
+   "Company Sergeant Major",
+   "Lieutenant",
+   "Captain",
+   "Major"
+  ],
+  "paracaidistas_eeuu": [
+   "Private",
+   "Private First Class",
+   "Corporal",
+   "Sergeant",
+   "Staff Sergeant",
+   "First Sergeant",
+   "Second Lieutenant",
+   "First Lieutenant",
+   "Captain"
+  ],
+  "belgica_1940": [
+   "Soldat",
+   "Soldat de 1re classe",
+   "Caporal",
+   "Sergent",
+   "Premier sergent",
+   "Adjudant",
+   "Sous-lieutenant",
+   "Lieutenant",
+   "Capitaine-commandant"
+  ]
+ }
+}

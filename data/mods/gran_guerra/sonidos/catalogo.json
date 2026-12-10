@@ -1,0 +1,714 @@
+{
+ "_info": "Sonidos nuevos del mod, con el formato de data/sonidos/catalogo.json.",
+ "sonidos": [
+  {
+   "clave": "disparo_lebel_gg",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Disparo del Lebel: el estampido largo y seco del 8 milímetros con pólvora sin humo.",
+   "receta": {
+    "familia": "arma_fuego",
+    "params": {
+     "calibre_mm": 8.0,
+     "canon_m": 0.8,
+     "accion": "cerrojo",
+     "distancia": 10.0,
+     "angulo": 30.0,
+     "casquillo": false,
+     "entorno": "campo",
+     "mezcla_entorno": 0.4
+    }
+   },
+   "params": {
+    "duracion": 1.3,
+    "lufs": -14.0
+   },
+   "variantes": 3,
+   "respaldo": "disparo_fusil"
+  },
+  {
+   "clave": "recarga_lebel_gg",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Recarga del Lebel: el cerrojo se abre y los cartuchos entran uno a uno en el tubo, ocho chasquidos, y el cerrojo se cierra.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0.0,
+       "familia": "golpe",
+       "params": {
+        "material": "acero",
+        "forma": "barra",
+        "tamano": 0.15,
+        "impactor": "acero",
+        "fuerza": 0.8
+       },
+       "g": 0.8
+      },
+      {
+       "t": 0.45,
+       "familia": "golpe",
+       "params": {
+        "material": "laton",
+        "forma": "tubo",
+        "tamano": 0.05,
+        "impactor": "acero",
+        "fuerza": 0.55
+       },
+       "g": 0.55
+      },
+      {
+       "t": 0.75,
+       "familia": "golpe",
+       "params": {
+        "material": "laton",
+        "forma": "tubo",
+        "tamano": 0.05,
+        "impactor": "acero",
+        "fuerza": 0.55
+       },
+       "g": 0.55
+      },
+      {
+       "t": 1.05,
+       "familia": "golpe",
+       "params": {
+        "material": "laton",
+        "forma": "tubo",
+        "tamano": 0.05,
+        "impactor": "acero",
+        "fuerza": 0.55
+       },
+       "g": 0.55
+      },
+      {
+       "t": 1.3499999999999999,
+       "familia": "golpe",
+       "params": {
+        "material": "laton",
+        "forma": "tubo",
+        "tamano": 0.05,
+        "impactor": "acero",
+        "fuerza": 0.55
+       },
+       "g": 0.55
+      },
+      {
+       "t": 1.65,
+       "familia": "golpe",
+       "params": {
+        "material": "laton",
+        "forma": "tubo",
+        "tamano": 0.05,
+        "impactor": "acero",
+        "fuerza": 0.55
+       },
+       "g": 0.55
+      },
+      {
+       "t": 1.95,
+       "familia": "golpe",
+       "params": {
+        "material": "laton",
+        "forma": "tubo",
+        "tamano": 0.05,
+        "impactor": "acero",
+        "fuerza": 0.55
+       },
+       "g": 0.55
+      },
+      {
+       "t": 2.25,
+       "familia": "golpe",
+       "params": {
+        "material": "laton",
+        "forma": "tubo",
+        "tamano": 0.05,
+        "impactor": "acero",
+        "fuerza": 0.55
+       },
+       "g": 0.55
+      },
+      {
+       "t": 2.5500000000000003,
+       "familia": "golpe",
+       "params": {
+        "material": "laton",
+        "forma": "tubo",
+        "tamano": 0.05,
+        "impactor": "acero",
+        "fuerza": 0.55
+       },
+       "g": 0.55
+      },
+      {
+       "t": 3.0,
+       "familia": "golpe",
+       "params": {
+        "material": "acero",
+        "forma": "barra",
+        "tamano": 0.18,
+        "impactor": "acero",
+        "fuerza": 0.95
+       },
+       "g": 0.9
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.15
+    }
+   },
+   "params": {
+    "duracion": 3.4,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "recarga_cerrojo"
+  },
+  {
+   "clave": "disparo_chauchat_gg",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Disparo del Chauchat: lento y traqueteante, con el golpe metálico del cañón que retrocede entero.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0.0,
+       "familia": "arma_fuego",
+       "params": {
+        "calibre_mm": 8.0,
+        "canon_m": 0.47,
+        "accion": "ninguna",
+        "distancia": 10.0,
+        "angulo": 30.0,
+        "casquillo": false,
+        "entorno": "campo",
+        "mezcla_entorno": 0.4
+       },
+       "dur": 0.5,
+       "g": 1.0
+      },
+      {
+       "t": 0.05,
+       "familia": "golpe",
+       "params": {
+        "material": "acero",
+        "forma": "tubo",
+        "tamano": 0.5,
+        "impactor": "acero",
+        "fuerza": 0.8
+       },
+       "g": 0.4
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 0.6,
+    "lufs": -14.0
+   },
+   "variantes": 3,
+   "respaldo": "disparo_ametralladora"
+  },
+  {
+   "clave": "disparo_mg08_gg",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Disparo de la MG 08: golpe grave y regular de la Maxim refrigerada por agua.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0.0,
+       "familia": "arma_fuego",
+       "params": {
+        "calibre_mm": 7.92,
+        "canon_m": 0.72,
+        "accion": "ninguna",
+        "distancia": 10.0,
+        "angulo": 30.0,
+        "casquillo": false,
+        "entorno": "campo",
+        "mezcla_entorno": 0.4
+       },
+       "dur": 0.6,
+       "g": 1.0
+      },
+      {
+       "t": 0.03,
+       "familia": "golpe",
+       "params": {
+        "material": "acero",
+        "forma": "tubo",
+        "tamano": 0.6,
+        "impactor": "acero",
+        "fuerza": 0.7
+       },
+       "g": 0.3
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 0.7,
+    "lufs": -14.0,
+    "tono": -0.15
+   },
+   "variantes": 3,
+   "respaldo": "disparo_ametralladora_pesada"
+  },
+  {
+   "clave": "disparo_lewis_gg",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Disparo de la Lewis: seco y algo apagado por el radiador del cañón.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0.0,
+       "familia": "arma_fuego",
+       "params": {
+        "calibre_mm": 7.7,
+        "canon_m": 0.67,
+        "accion": "ninguna",
+        "distancia": 10.0,
+        "angulo": 30.0,
+        "casquillo": false,
+        "entorno": "campo",
+        "mezcla_entorno": 0.4
+       },
+       "dur": 0.55,
+       "g": 1.0
+      },
+      {
+       "t": 0.03,
+       "familia": "golpe",
+       "params": {
+        "material": "acero",
+        "forma": "placa",
+        "tamano": 0.3,
+        "impactor": "acero",
+        "fuerza": 0.7
+       },
+       "g": 0.3
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 0.6,
+    "lufs": -14.0
+   },
+   "variantes": 3,
+   "respaldo": "disparo_ametralladora"
+  },
+  {
+   "clave": "disparo_avion_sincronizado_gg",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Disparo de las ametralladoras de un biplano a través de la hélice.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0.0,
+       "familia": "arma_fuego",
+       "params": {
+        "calibre_mm": 7.7,
+        "canon_m": 0.7,
+        "accion": "ninguna",
+        "distancia": 4.0,
+        "angulo": 30.0,
+        "casquillo": false,
+        "entorno": "campo",
+        "mezcla_entorno": 0.4
+       },
+       "dur": 0.4,
+       "g": 1.0
+      },
+      {
+       "t": 0.03,
+       "familia": "golpe",
+       "params": {
+        "material": "acero",
+        "forma": "placa",
+        "tamano": 0.2,
+        "impactor": "acero",
+        "fuerza": 0.7
+       },
+       "g": 0.3
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 0.4,
+    "lufs": -15.0
+   },
+   "variantes": 3,
+   "respaldo": "disparo_avion"
+  },
+  {
+   "clave": "disparo_granada_fusil_gg",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Disparo de una granada de fusil: un estampido corto y el silbido de la granada que sube.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0.0,
+       "familia": "arma_fuego",
+       "params": {
+        "calibre_mm": 8.0,
+        "canon_m": 0.8,
+        "accion": "cerrojo",
+        "distancia": 10.0,
+        "angulo": 30.0,
+        "casquillo": false,
+        "entorno": "campo",
+        "mezcla_entorno": 0.4
+       },
+       "dur": 0.6,
+       "g": 0.8
+      },
+      {
+       "t": 0.05,
+       "familia": "whoosh",
+       "params": {},
+       "dur": 0.7,
+       "g": 0.5
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 1.1,
+    "lufs": -15.0
+   },
+   "variantes": 2,
+   "respaldo": "disparo_mortero_ligero"
+  },
+  {
+   "clave": "explosion_barro_gg",
+   "categoria": "efectos",
+   "grupo": "Explosiones",
+   "bucle": false,
+   "descripcion": "Explosión de un proyectil en el barro: un golpe sordo y una lluvia de tierra mojada.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0.0,
+       "familia": "explosion_tnt",
+       "params": {
+        "kg_tnt": 3.0,
+        "distancia": 40.0,
+        "suelo": "tierra",
+        "escombros": 0.4,
+        "entorno": "campo",
+        "mezcla_entorno": 0.5
+       },
+       "dur": 3.0,
+       "g": 1.0
+      },
+      {
+       "t": 0.35,
+       "familia": "barro",
+       "params": {
+        "tipo": "chapoteo",
+        "viscosidad": 2.0,
+        "ritmo": 6.0
+       },
+       "dur": 1.6,
+       "g": 0.5
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 3.2,
+    "lufs": -13.0
+   },
+   "variantes": 3,
+   "respaldo": "explosion_mortero"
+  },
+  {
+   "clave": "lanzallamas_trinchera_gg",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Lanzallamas de mochila de la Gran Guerra: un chorro de aceite ardiendo que ruge y chisporrotea.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0.0,
+       "familia": "fuego",
+       "params": {
+        "tipo": "soplete",
+        "tamano": 3.0,
+        "crepitar": 2.0
+       },
+       "dur": 0.9,
+       "g": 1.0
+      },
+      {
+       "t": 0.0,
+       "familia": "whoosh",
+       "params": {},
+       "dur": 0.5,
+       "g": 0.4
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 0.9,
+    "lufs": -14.0
+   },
+   "variantes": 2,
+   "respaldo": "lanzallamas"
+  },
+  {
+   "clave": "motor_biplano_rotativo_gg",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Motor rotativo de biplano, como el del Camel o el triplano Fokker: un zumbido áspero que se corta y vuelve con el interruptor del piloto.",
+   "receta": {
+    "familia": "ambiente",
+    "params": {
+     "capas": [
+      {
+       "familia": "motor",
+       "params": {
+        "tipo": "avioneta",
+        "rpm": 1200,
+        "rpm_fin": 1200,
+        "fallos": 0.12
+       },
+       "g": 0.9
+      },
+      {
+       "familia": "rotor",
+       "params": {
+        "tipo": "avioneta"
+       },
+       "g": 0.5
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.15
+    }
+   },
+   "params": {
+    "duracion": 4.0,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "motor_caza"
+  },
+  {
+   "clave": "motor_biplano_lineal_gg",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Motor de cilindros en línea o en V de biplano, como el del SPAD o el Fokker D.VII: un ronroneo grave y constante con la hélice de madera.",
+   "receta": {
+    "familia": "ambiente",
+    "params": {
+     "capas": [
+      {
+       "familia": "motor_cilindros",
+       "params": {
+        "configuracion": "i6",
+        "rpm": 1400,
+        "rpm_fin": 1400,
+        "perfil": "constante",
+        "carga": 0.75,
+        "silenciador": 0.05,
+        "escape_m": 0.5,
+        "mecanica": 0.4
+       },
+       "g": 0.9
+      },
+      {
+       "familia": "rotor",
+       "params": {
+        "tipo": "avioneta"
+       },
+       "g": 0.55
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.15
+    }
+   },
+   "params": {
+    "duracion": 4.0,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "motor_caza"
+  },
+  {
+   "clave": "motor_tanque_1917_gg",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Motor de carro de la Gran Guerra: un motor lento y ruidoso, cadenas que golpean y orugas que chapotean en el barro.",
+   "receta": {
+    "familia": "ambiente",
+    "params": {
+     "capas": [
+      {
+       "familia": "motor_cilindros",
+       "params": {
+        "configuracion": "i6",
+        "rpm": 900,
+        "rpm_fin": 900,
+        "perfil": "constante",
+        "carga": 0.85,
+        "silenciador": 0.2,
+        "mecanica": 0.85,
+        "escape_m": 2.0
+       },
+       "g": 0.9
+      },
+      {
+       "familia": "barro",
+       "params": {
+        "tipo": "succion",
+        "viscosidad": 2.2,
+        "ritmo": 1.5
+       },
+       "g": 0.45
+      }
+     ],
+     "sucesos": [
+      {
+       "familia": "golpe",
+       "params": {
+        "material": "acero",
+        "forma": "placa",
+        "tamano": 0.3,
+        "impactor": "acero",
+        "fuerza": 0.6
+       },
+       "tasa": 2.0,
+       "g": 0.25
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.15
+    }
+   },
+   "params": {
+    "duracion": 4.0,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "motor_tanque"
+  },
+  {
+   "clave": "silbato_asalto_gg",
+   "categoria": "efectos",
+   "grupo": "Voces",
+   "bucle": false,
+   "descripcion": "El silbato del oficial para salir de la trinchera y el grito de los hombres que suben por las escalas.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0.0,
+       "familia": "silbato",
+       "params": {
+        "tipo": "arbitro",
+        "toques": 3,
+        "duracion_toque": 0.35
+       },
+       "dur": 1.4,
+       "g": 0.9
+      },
+      {
+       "t": 1.3,
+       "familia": "multitud",
+       "params": {
+        "personas": 40,
+        "emocion": "animo",
+        "distancia": 15.0
+       },
+       "dur": 1.7,
+       "g": 0.7
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 3.0,
+    "lufs": -17.0
+   },
+   "variantes": 2
+  },
+  {
+   "clave": "campana_alarma_gas_gg",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Campana de alarma de la trinchera: un casquillo de obús colgado que se golpea deprisa para avisar a todos.",
+   "receta": {
+    "familia": "campana",
+    "params": {
+     "f_nominal": 880,
+     "material": "laton",
+     "golpes": 8,
+     "intervalo": 0.22,
+     "batido_hz": 3.0,
+     "badajo": 0.9
+    }
+   },
+   "params": {
+    "duracion": 2.4,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "prismaticos"
+  }
+ ]
+}

@@ -1,0 +1,187 @@
+KOREAN WAR (1950-1953)
+Example mod for Frente Sonoro. Version 1.1. Author: Frente Sonoro (example mod). Requires game version 1.4.0 or later.
+
+This mod adds a new era to the game, the Korean War, from 25 June 1950 to the armistice of 27 July 1953. It is also a complete example of how to make a mod that creates a whole era: the end of this text explains, file by file and command by command, how it was made.
+
+
+PART ONE: WHAT IT CONTAINS
+
+A new era, «corea», which appears under its name, Korean War, in Quick game, Historical battles and Campaigns.
+
+Four new armies.
+
+United States and the UN, the United Nations Command. Weapons:
+- M1 Garand rifle.
+- M2 (automatic, the default) and M1 carbines.
+- M3 «Grease Gun» and Thompson submachine guns.
+- Browning Automatic Rifle (BAR) and Browning M1919 machine gun.
+- M1C Garand sniper rifle (new) and Springfield M1903A4.
+- Colt M1911 pistol and High Standard silenced pistol.
+- M20 3.5-inch bazooka, the «super bazooka» (new).
+- Mk 2 grenade, M2 60 mm mortar, M2 flamethrower and Winchester M1897 shotgun.
+Vehicles: Willys jeep, M3 half-track, M46 Patton tank (new) and M26 Pershing, F-86 Sabre jet (new), F4U-4 Corsair with napalm (new), H-13 Sioux medevac helicopter (new, unarmed, with two litters), quad .50 anti-aircraft mount, 105 mm howitzer, machine-gun nest, LVT amphibious tractor and Fletcher destroyer.
+
+South Korea, the Republic of Korea Army. In June 1950 it had no tanks and no combat aircraft. Weapons:
+- M1 Garand and Type 99 Arisaka rifles (some units still had them).
+- M1 and M2 carbines, Thompson and M3 submachine guns, BAR, Browning M1919, Springfield sniper rifle and Colt M1911.
+- The 2.36-inch bazooka as default, which could not pierce the T-34/85, and the 3.5-inch super bazooka as a second choice.
+- Mk 2 grenade and M2 mortar.
+Vehicles: Willys jeep, M3 half-track, P-51 Mustang fighter, 105 mm howitzer and machine-gun nest. No tanks.
+
+North Korea, the Korean People's Army. Weapons:
+- Mosin-Nagant rifle and Mosin M44 carbine.
+- PPSh-41 submachine gun.
+- DP-28 light machine gun, Goryunov SG-43 (new) and Maxim machine guns.
+- Mosin with PU scope, Tokarev TT-33 pistol and silenced Nagant revolver.
+- PTRD-41 anti-tank rifle, F-1 grenade and 82 mm mortar.
+Vehicles: GAZ-67, ZiS-5 truck, T-34/85 tank, SU-76 assault gun (in Seoul), Yak-9 fighter, Ilyushin Il-10 ground-attack aircraft (new), MiG-15 jet (new), 61-K anti-aircraft gun, ZiS-3 gun and Maxim machine-gun nest.
+
+Chinese People's Volunteers, the People's Volunteer Army. Weapons:
+- Zhongzheng or Type 24 rifle (new) and captured Arisaka.
+- Mosin M44 carbine.
+- Type 50 (new, the Chinese copy of the PPSh), PPSh-41 and captured Thompson submachine guns.
+- ZB vz. 26 light machine gun (new) and DP-28.
+- Maxim machine gun, Mosin sniper rifle.
+- Mauser C96 (new) and Tokarev pistols.
+- Captured 2.36-inch bazooka, stick grenade and Type 31 60 mm mortar (new).
+Vehicles: almost none. A GAZ-67, the MiG-15 jet, the DShK anti-aircraft machine gun, the 82 mm mortar and the machine-gun nest. No tanks, no armoured carriers and no bombers. Their battle «cry» is the assault bugle with whistles.
+
+Bot doctrine: the Americans advance by fire and movement and call in lots of artillery; the South Koreans are cautious; the North Koreans attack in waves and at night; the Chinese volunteers infiltrate at night, encircle, close right in on the enemy so it cannot use its artillery, and throw many grenades.
+
+Six historical maps:
+- Inchon (15 September 1950): the landing from the sea, from Wolmido to Blue Beach.
+- Seoul (September 1950): barricades, the Han river and the palace.
+- The Pusan Perimeter (August 1950): the Naktong river and the «Bowling Alley».
+- The Chosin Reservoir (November and December 1950): snowy mountains at forty below, from Yudam-ni to Koto-ri, with helipads.
+- Heartbreak Ridge (September and October 1951): granite peaks and bunkers.
+- Pork Chop Hill (April and July 1953): trenches; the Chinese volunteers also appear through two tunnel entrances.
+
+A campaign, «Land of the Morning Calm», in seven missions, alternating between the viewpoints of both sides. Fictional characters: Corporal Han Min-su and his sister Han Sun-hee, Marine Sergeant Ray Delgado, the Chinese volunteer Liu Wenbin, the North Korean conscript Ri Chol-jin and Private Eddie Brooks. The missions:
+1. Rainy Sunday: with the South Korean army, defend Seoul in June 1950 while civilians cross the Han river.
+2. The Bowling Alley: with the South Korean 1st Division, hunt tanks at night at Tabu-dong with the super bazooka.
+3. September Tide: with the marines, the Inchon landing.
+4. Bugles at Yudam-ni: with the Chinese volunteers, the night assault in the snow at Chosin.
+5. To the Sea: with the marines, hold the Hagaru-ri airstrip until the wounded are out.
+6. Hill 931: with the North Korean army, defend Heartbreak Ridge.
+7. The Last Hill: with the 7th Division, hold the night on Pork Chop.
+
+Two standalone missions, in the Missions menu:
+- The Barricades of Seoul: an assault with the marines in September 1950.
+- Night Patrol at Pork Chop: an ambush in no man's land in 1953.
+
+Fifteen new sounds: the Chinese assault bugle with whistles, command whistles, North and South Korean assault cries, the shots of the super bazooka, the Type 50, the ZB vz. 26 and the SG-43, the MiG-15's cannons, the F-86 and MiG-15 jet engines, the H-13 rotor, the M46's V12 engine, the freezing Chosin wind and footsteps on ice.
+
+Four original music tracks that only play in Korean War battles: calm combat (hills with a pentatonic flute), tense combat (horn calls like distant bugles), intense combat (assault on the ridge) and stealth (a freezing night at Chosin).
+
+Eleven new voice lines (radio, orders and shouts) in Spanish and English, and the English translation of all the mod's texts.
+
+
+PART TWO: HOW IT WAS MADE, FILE BY FILE
+
+Everything is in the folder data\mods\guerra_de_corea. The folder name is the mod's identifier.
+
+1. mod.json, the mod card. It gives the identifier, the name, the author, the version, the description heard in the Mods menu, the licence, that it is switched on by default («activo_por_defecto»: true), the minimum game version («requiere_version»: "1.3.0") and that its music is added to the stock music («musica»: "sumar").
+
+2. datos\naciones.json. The first thing to think about in a new-era mod is the armies. Each one has:
+- «nombre», «ejercito», «gentilicio» and «descripcion», in Spanish (the translation goes in idiomas).
+- «era»: "corea" and «era_nombre»: "Guerra de Corea". Writing a new era in the armies is all it takes for the game to offer it in its menus under that name.
+- «armas»: for each generic family, the army's list of weapons. The first is the default and the others can be chosen when spawning. This is the great advantage of a mod: most weapons already exist in the game and only need naming. For example, North Korea uses "ppsh_41", "mosin_nagant" and "dp_28", which are stock; the United States uses "m1_garand" and "bar_m1918". Careful: if a family used by the classes (rifle, carbine, submachine gun, machine gun, support machine gun, sniper rifle, pistol, anti-tank, grenade and mortar) is left empty, the soldier gets the generic weapon; that is why all of them have at least one. Families the classes do not use (flamethrower, shotgun, grenade launcher...) can be empty: that army simply does not have them.
+- «vehiculos»: which vehicle the army places in each slot of the maps (jeep, armoured carrier, tank, fighter, bomber, anti-aircraft, artillery, machine-gun nest, helicopter, landing craft, destroyer). null means it does not have one and nothing is placed: that is why the Chinese volunteers and the South Koreans have no tanks. Stock vehicles can be used too: the T-34/85, the Pershing, the Yak-9 or the LVT.
+- «grito»: the sound played when a group of that army shouts as it attacks. The Chinese volunteers use corneta_china_asalto, a new sound from the mod.
+
+3. datos\armas.json. Only the weapons that did not exist: the M20 super bazooka, the M1C Garand, the SG-43, the Type 50, the Zhongzheng rifle, the ZB vz. 26, the Mauser C96, the Type 31 mortar and the MiG-15's cannons. Each one is a complete entry, because the game does not inherit fields when loading. The trick is to start from a similar stock weapon in data\datos\armas.json, copy it whole and change what makes it different: the Type 50 starts from the PPSh-41 and swaps the 71-round drum for a 35-round magazine; the super bazooka starts from the bazooka with more damage against armour («daño_vehiculo» and «blindaje_2»). The most important fields are «base» (the generic family, which tells the game, the bots and the sound system what it is), «nacion» (the army, for information) and «sonido» and «sonido_recarga» (keys in the sound catalogue; many here are new to the mod, such as disparo_bazuca_35 or disparo_tipo50).
+
+4. datos\vehiculos.json. The same: each new vehicle was copied from a stock one and changed. The M46 Patton starts from the M26 Pershing with more speed and the motor_m46 engine; the F-86 Sabre and the MiG-15 start from the generic jet; the Korean War Corsair starts from the stock Corsair and carries napalm; the Il-10 starts from the Il-2; the H-13 starts from the generic helicopter, with less health and speed, «punto_aparicion»: false and only three seats: the pilot and two wounded men on litters. «motor» is the engine sound key and «modelo» says which generic it comes from.
+
+5. datos\ia.json. Only the «doctrina» section, with one entry per army and the same keys as the stock doctrines in data\datos\ia.json. Numbers that also exist in the difficulty are added; the rest are taken as they are. For example, the Chinese volunteers have «ataque_nocturno»: 0.95, «infiltracion»: 0.85, «oleadas»: true and «agarrar_cinturon_m»: 40 (they close to forty metres so the enemy cannot call in artillery without hitting itself).
+
+6. mapas\*.json. Six short map cards; the game's generator builds the terrain. Each one has:
+- an «id» starting with guerra_de_corea_ and an «orden» from 300 to 305.
+- «historico»: true to appear in Historical battles, and «guerra»: "corea".
+- «bioma»: costa at Inchon (side A arrives from the sea, with a carrier, landing craft and a destroyer) and campo everywhere else (with enough relief, campo gets a river: the Han or the Naktong).
+- «paisaje»: nieve at Chosin, ruinas in Seoul, montana on Heartbreak Ridge and Pork Chop.
+- «nombres_banderas» with real places ordered from side A's base to side B's, and «orden_banderas»: true so the generator keeps that order.
+- «equipos»: side A is the attacker. A team can change a vehicle on that map only: in Seoul the North Koreans have the SU-76 assault gun («vehiculos»: {"tanque": "su76"}). And it can have tunnels on that map only: at Pork Chop the Chinese volunteers have «tuneles»: 2, because by 1953 they had dug tunnel networks under the hills.
+- «helicopteros»: true at Inchon and Chosin, so there are helipads (with the H-13).
+
+7. fuentes\campanas_guerra_de_corea.json. The campaign script, written following docs\guia_guion_campanas.md: all texts in Spanish and English, the prologue and epilogue, the characters and, for each mission, the map, the side («equipo»), the template, the difficulty, the seed, the bots, the time of day, the weather, the opening and closing narration and the briefing. This campaign has no «nacion» because each chapter belongs to a different side: the trick is «naciones», which changes one side's army for that mission only. For example, chapter 1 uses the Seoul map with {"A": "corea_sur", "B": "corea_norte"}, and chapter 2 puts South Korea on side B of the Pusan Perimeter. The campaign is built with this command, from the game folder:
+    .venv\Scripts\python.exe herramientas\crear_campanas.py --mod data\mods\guerra_de_corea
+The tool generates the objectives from each mission's seed and writes campanas\corea_calma_matutina.json. If a map or template is misspelt, it says so and writes nothing. The project's tests require every campaign to have at least seven missions.
+
+8. misiones\*.json. The two standalone missions were generated with a small program that uses the game's mission generator: juego.simulacion.generador_misiones.generar(map card, template, team, difficulty, seed, bots, 150, name). Then they were given their Spanish name and briefing, time of day and weather, and saved as JSON. They can also be made in the game, with Create and Mission generator, and copied from data\misiones_usuario to the mod's misiones folder.
+
+9. sonidos\catalogo.json and the .ogg files. The catalogue has the same format as data\sonidos\catalogo.json: key, category, group, whether it loops, description, «receta», «params» (duration and loudness), «variantes» (different takes) and «respaldo» (the stock sound played if the file is missing). The recipe can be a text or a physical family of the Generador de Sonidos Extendidos with its parameters. There is a bit of everything here: tubo_sonoro with a lip exciter for the bugle (the notes of a natural bugle, G, C, E and G), silbato for the whistles, multitud for the shouts, secuencia to combine bugle and whistles or the MiG's two cannons, arma_fuego with the ZB vz. 26's calibre and barrel, reactor for the jet engines, rotor plus a six-cylinder boxer motor_cilindros for the H-13, a V12 motor_cilindros with track teeth for the M46, layered wind for Chosin and a footstep on snow with an ice fracture for the footsteps. The files were generated with:
+    D:\Antigravity\GeneradorSonidosExtendidos\.venv\Scripts\python.exe herramientas\generar_sonidos.py --generador D:\Antigravity\GeneradorSonidosExtendidos --catalogo data\mods\guerra_de_corea\sonidos\catalogo.json --salida data\mods\guerra_de_corea\sonidos
+and checked with the same command plus --comprobar. One detail: ambience sounds are generated in stereo only if «params» includes «estereo»: true, as viento_chosin does. You can replace any .ogg with your own recording under the same name.
+An honest note: the game picks the footstep sound (paso_ plus the surface) and the ambience (amb_ plus the landscape) by itself. That is why viento_chosin and paso_hielo are in the catalogue, ready to use, but do not play on their own. If you rename viento_chosin to amb_nieve, it will replace the stock ambience on every snowy map while the mod is active, including the Second World War ones; that is why it was not done. The key silbato_asalto is not requested by any weapon either: it is there for anyone who wants to use it, for example as another army's «grito».
+
+10. musica\partituras\*.json and the tracks. Each score is a piece written with the same steps as the pieces in herramientas\generar_musica.py (the pieza_json function): tempo, tonic, mode, metre and a list of steps such as prog (the chord progression), prog_tema (the game's main theme), capa_pad, capa_bajo, capa_ostinato, capa_melodia, capa_tema, capa_timbal, capa_golpes, capa_caja, capa_bombo, platillo and nota. With «nota» whole melodies can be written by hand: that is how the flute's pentatonic motif (D, F, G, A and C) was made, and it is original. The «circunstancia» says when it plays, and since the era is new it carries the _corea suffix: combate_calma_corea, combate_tension_corea, combate_intenso_corea and sigilo_corea. These tracks only play in battles that include an army of the corea era. The tracks were generated with:
+    .venv\Scripts\python.exe herramientas\generar_musica.py --mod data\mods\guerra_de_corea
+
+11. voces\frases.json. Eleven new lines starting with corea_, each with its group (radio, orden or grito) and its text in Spanish and English. The recordings will go in voces\es\<voice>\<key>.ogg and voces\en\<voice>\<key>.ogg: the project generates them with its voice engine, and the campaign narration will go in voces\<language>\narrador. Until they exist, the game reads the text with the screen reader.
+
+12. idiomas\en\textos.json. The English translation of every text in the mod that is not already bilingual: names and descriptions of weapons, vehicles, new seats, armies, the era name, the maps, the mod and the standalone missions. The key is the exact Spanish text and the value is the English. Flag place names are not translated. The campaign does not need to be here because it is already bilingual.
+
+13. LEEME.txt and LEEME_en.txt. What you are reading, in Spanish and English.
+
+Order of work for a mod like this one:
+1. Create the folder and mod.json.
+2. Write the armies with their era, using every stock weapon and vehicle you can.
+3. Write only the missing weapons and vehicles, and the doctrine. To avoid copying by hand, this mod was made with a short program that reads the stock JSON, copies the similar weapon or vehicle, changes what is needed and writes the mod's files, just as herramientas\datos_segunda_guerra.py does for the stock ones.
+4. Write the maps and try them in Quick game.
+5. Write the campaign script and build it.
+6. Generate the standalone missions.
+7. Write the sound catalogue, generate the sounds and make the weapons, vehicles and armies use them.
+8. Write the scores and generate the music.
+9. Write the voice lines and the translation.
+10. Open the game, go into Mods and check that it shows as active; if something fails, look at data\logs\sesion.log.
+
+
+PART THREE: HISTORY AND RESPECT
+
+The dates, units, places and weapons are real: the attack of 25 June 1950, the blowing of the Han bridge with refugees on it, the super bazooka sent in July, the Pusan Perimeter, the Inchon landing and its tides, the Chinese volunteers' crossing of the Yalu, the battle of the Chosin Reservoir at forty below, the medevac helicopters flying to the MASH hospitals, Heartbreak Ridge, Pork Chop and the armistice of Panmunjom, which was not a peace. The characters are fictional. The campaign tells the experience of soldiers on both sides, the cold, the fear and the comradeship, and remembers that most of the dead were civilians. No army is presented as evil or as glorious, there is no propaganda or slogan of any regime and the player never commits crimes. Some weapon figures are adjusted for playability, keeping the real order and proportions.
+
+
+PART FOUR: WHAT IS NEW IN 1.4.0
+
+Version 1.1 of the mod uses the new systems of Frente Sonoro 1.4.0. Everything is JSON: no programming needed.
+
+What it adds:
+- A 1950 commander. For every army of the era, the artillery is the 105 mm howitzers, the reconnaissance aircraft is an RF-80 jet that arrives in six seconds (you hear the F-86's turbine), the supplies are dropped by a C-119 and the reinforcements are a replacement battalion. There is also a new ability, the napalm strike: four passes by jet fighter-bombers, expensive and slow to recharge. The Chinese volunteers have no aircraft and hardly any artillery: their hidden mortars fire a few bombs, their night scouts crawl up to the area, porters carry the ammunition on their backs and the reinforcements come out at the bugle call. The North Koreans send patrols instead of aircraft and move ammunition in ox carts at night. Neither the Chinese nor the North Koreans have napalm.
+- A new weather state, the Siberian blizzard: it sounds like snow, leaves very little visibility, covers sounds and slows vehicles a lot. All six maps have changing weather; Chosin alternates snow and blizzard.
+- A new field work, the log and sandbag bunker of the positional war, on the hill maps (Chosin, Heartbreak Ridge and Pork Chop).
+- Named zones with descriptions on all six maps (you hear them as you enter and with Shift+L): the Toktong pass, the frozen road at Chosin, the knife-edge between the peaks of Heartbreak Ridge, the Red Beach sea wall and the Inchon mud flats, the Pork Chop communication trench, the Naktong bank and the rice-sack barricades of Seoul, among others.
+- A secret place on each map (Fox Company's hill, the top of Hill 851, the Inchon sea wall ladders, the Pork Chop command post, Hill 303 at Waegwan and the Capitol flag in Seoul) and the anniversary of each battle.
+- A chained operation, «From the Naktong to Chosin»: the Pusan Perimeter, Inchon, Seoul and the Chosin Reservoir, from August to December 1950, always with the United Nations as side A. The UN reinforcement is jet fighter-bombers with napalm; North Korea and China's is a wave at the bugle call with mortars.
+- Ranks for the four armies: the 1950 US Army ones, the South and North Korean ones romanised and, for the Chinese volunteers, who had no ranks in 1950, the posts in pinyin (from zhanshi, soldier, to yingzhang, battalion commander).
+- Two community events: the anniversary of the Inchon landing (15 September) and of the armistice (27 July).
+- Six new terms in the military glossary: Pusan Perimeter, assault bugle, main line of resistance, outpost, tide window and night infiltration tactics.
+
+How it is made:
+
+14. datos\comandante.json. It does not repeat the standard abilities: it only states what changes. «por_era» has a «corea» entry (the era of the mod's four armies) with the changes to each ability and the new «napalm» ability, with «como»: "artilleria", «arma»: "napalm" (the stock Corsair weapon), «sonido»: "motor_f86" and «sonido_silbido»: "motor_reaccion". «por_nacion» changes, on top of the era, those of china_corea and corea_norte, and removes napalm from them with «napalm»: null. Each change may carry «nombre», «descripcion», numbers such as «coste», «recarga», «retraso», «proyectiles», «dispersion» or «radio», «arma» (the weapon whose explosion you hear and which appears in the casualty messages) and «sonido» (the key you hear: the artillery firing, the aircraft or patrol, the crate landing or the reinforcements arriving); «sonido_silbido» changes the sound of each incoming projectile. null removes an ability, and a new ability carries «como» (what it does: artilleria, humo, reconocimiento, suministros or refuerzos). Because the changes go by era and by army, the mod does not change the radio in the standard battles.
+
+15. datos\clima.json. A new state in «estados»: «ventisca_chosin». The identifier carries the mod's name so it does not clash with another mod's blizzard. Each state has «como» (the standard state it sounds like), «vista» and «oido» (what sight and hearing are multiplied by), «barro» (mud per minute; negative dries it), «frena» (how much it slows ground vehicles), «nombre» and «aviso» (what is said when it arrives). The maps use it in their «clima» field: {"dinamico": true, "inicial": "nieve", "estados": {...}}, where the numbers are how likely each state is; and the operations, in the «clima» of each phase.
+
+16. datos\logistica.json. A new field-work type in «obras», «tipos»: bunker_troncos_corea, with its name, cost, seconds, size and sound. They are added to the standard ones. Each map says which works its engineers build with «tipos_obra».
+
+17. The map files in mapas\*.json have new fields:
+- «zonas»: a list. A zone without «x» and «y» only adds the description to the zones the generator already gives that name (flags and villages). A zone with «x», «y» (metres from the corner of the map), «radio» and «ambiente» is a new place. To find out where the flags are, open the map in the content editor or in the game.
+- «secretos»: [{"tipo": "lugar", "cerca": "<flag>", "nombre": "...", "texto": "..."}]. The generator puts it a few metres from the flag named in «cerca»; if there is no free spot there (a very steep summit), it is given its exact position with «pos»: [x, y, height], as on Hill 851 on the Heartbreak Ridge map.
+- «aniversario»: the date of the battle, for example "1950-11-27". On that day the battle comes first in Historical battles.
+- «clima» and «tipos_obra», explained above.
+
+18. operaciones\*.json. corea_naktong_chosin.json, with four phases; at Pusan and Chosin the UN is the map's team B, so those phases carry «invertir»: true. An operation has «id», «orden», «nombre», «guerra», «descripcion», «narracion», «tickets», «batallones» (the attacker's attempts), «fases» (each with its «mapa», «nombre», «narracion», «hora» and «clima»), «refuerzos» for A and B, «final_A», «final_B» and «bandos». Side A of the operation is always the same army: if on a map that army is team B, the phase carries «invertir»: true. Each reinforcement carries its «sonido», «arma», «alfombra» (true: a line of bombs; false: impacts around the target), «impactos» and «duracion_s». It is played from the Operations menu.
+
+19. datos\progresion.json. «rangos»: each army and its nine steps, from lowest to highest (the experience thresholds are the standard ones). The file's «_info» explains why the Chinese have posts instead of ranks.
+
+20. datos\eventos.json. «eventos»: a list with «id», «nombre» in both languages, «fecha» (month and day), «mapa» and experience «multiplicador». They are added to the standard ones by id.
+
+21. datos\glosario.json. «terminos»: each term with its «id» and its texts in Spanish («termino», «definicion», «ejemplo») and in English («term», «definition», «example»). They are added to the glossary in Learn and help.
+
+The new Spanish texts (zones, secrets, abilities, weather, field works and operations) are translated in idiomas\en\textos.json; the glossary and events are already written in both languages. This mod adds no new sounds or voice lines: it uses its own and the standard ones.
+
+
+LICENCE
+
+CC BY 4.0. The sounds and music were generated with the project's tools (Generador de Sonidos Extendidos and herramientas\generar_musica.py) and carry the same licence. Voices generated by the project with the Phonon model will be licensed CC BY-NC 4.0 (non-commercial).

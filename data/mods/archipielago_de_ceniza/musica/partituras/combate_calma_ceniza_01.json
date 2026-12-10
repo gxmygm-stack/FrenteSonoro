@@ -1,0 +1,153 @@
+{
+ "circunstancia": "combate_calma_ceniza",
+ "nombre": "combate_calma_ceniza_01",
+ "descripcion": "Niebla entre las islas, en si frigio: un pedal grave, pizzicato escaso y una trompa lejana.",
+ "tempo": 58,
+ "tonica": 35,
+ "modo": "FRIGIO",
+ "compas": 4,
+ "pasos": [
+  [
+   "prog",
+   [
+    [
+     [
+      0,
+      "m"
+     ],
+     [
+      1,
+      "M"
+     ],
+     [
+      0,
+      "m"
+     ],
+     [
+      5,
+      "M"
+     ],
+     [
+      3,
+      "m"
+     ],
+     [
+      1,
+      "M"
+     ],
+     [
+      6,
+      "m"
+     ],
+     [
+      0,
+      "sus4"
+     ],
+     [
+      0,
+      "m"
+     ],
+     [
+      5,
+      "M"
+     ],
+     [
+      1,
+      "M"
+     ],
+     [
+      0,
+      "m"
+     ]
+    ]
+   ],
+   {
+    "compases_por": 2
+   }
+  ],
+  [
+   "capa_pad",
+   [
+    0,
+    24
+   ],
+   {
+    "lo": 45,
+    "hi": 59,
+    "n": 3,
+    "vel": 0.28,
+    "ataque": 2.5,
+    "rel": 2.5
+   }
+  ],
+  [
+   "capa_bajo",
+   [
+    0,
+    24
+   ],
+   {
+    "lo": 23,
+    "vel": 0.32,
+    "ataque": 2.0,
+    "rel": 2.0
+   }
+  ],
+  [
+   "capa_ostinato",
+   [
+    4,
+    20
+   ],
+   {
+    "inst": "pizz",
+    "lo": 47,
+    "figura": [
+     0,
+     2,
+     1,
+     2
+    ],
+    "paso": 2,
+    "vel": 0.26
+   }
+  ],
+  [
+   "capa_melodia",
+   [
+    8,
+    16
+   ],
+   {
+    "inst": "trompa",
+    "lo": 50,
+    "hi": 62,
+    "vel": 0.24,
+    "estilo": "lento",
+    "silencio": 0.3,
+    "ataque": 0.5,
+    "rel": 1.2
+   }
+  ],
+  [
+   "capa_melodia",
+   [
+    16,
+    22
+   ],
+   {
+    "inst": "maderas",
+    "lo": 55,
+    "hi": 67,
+    "vel": 0.22,
+    "estilo": "lento",
+    "silencio": 0.4
+   }
+  ]
+ ],
+ "ajustes": {
+  "lp_max": 1600,
+  "sonoridad": -23,
+  "reverb": 0.45
+ }
+}

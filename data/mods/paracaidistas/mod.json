@@ -1,0 +1,11 @@
+{
+ "id": "paracaidistas",
+ "nombre": "Alas y seda: operaciones aerotransportadas (1941-1945)",
+ "autor": "Frente Sonoro (mod de ejemplo)",
+ "version": "1.1",
+ "descripcion": "Paracaidistas y planeadores de la Segunda Guerra Mundial: Creta, el puente Pegasus, Eben-Emael, Nimega y el Rin. Aviones de transporte de los que se salta en paracaídas, tres ejércitos aerotransportados, cinco mapas, una campaña de siete misiones y dos misiones sueltas.",
+ "licencia": "CC BY 4.0 (textos, datos, sonidos y música generados para el mod)",
+ "activo_por_defecto": true,
+ "requiere_version": "1.4.0",
+ "musica": "sumar"
+}

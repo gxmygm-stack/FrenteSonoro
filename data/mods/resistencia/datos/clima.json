@@ -1,0 +1,29 @@
+{
+ "_info": "Estados del tiempo nuevos del mod (1.4.0). «como»: el estado de serie al que suena; «vista» y «oido» multiplican lo que ven y oyen; «barro» y «frena» como en data/datos/clima.json.",
+ "estados": {
+  "lluvia_bergen": {
+   "nombre": "llovizna de Bergen",
+   "como": "lluvia",
+   "vista": 0.85,
+   "oido": 0.85,
+   "barro": 0.2,
+   "aviso": "La llovizna de Bergen no para: moja los adoquines y tapa los pasos."
+  },
+  "niebla_vercors": {
+   "nombre": "niebla de la meseta",
+   "como": "niebla",
+   "vista": 0.35,
+   "oido": 1.0,
+   "barro": 0.05,
+   "aviso": "La niebla sube por los acantilados y cubre la meseta: no se ve a veinte pasos, pero se oye todo."
+  },
+  "humo_incendios": {
+   "nombre": "humo de los incendios",
+   "como": "niebla",
+   "vista": 0.55,
+   "oido": 0.9,
+   "barro": -0.2,
+   "aviso": "El humo de las casas en llamas tapa las calles: se ve poco y el aire huele a quemado."
+  }
+ }
+}

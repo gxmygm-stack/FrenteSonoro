@@ -1,0 +1,43 @@
+h_omaha: Playa de Omaha (segunda_guerra). A = eeuu, B = alemania. Banderas de A a B: Dog Green, Quebrada D-1 de Vierville, Easy Red, Quebrada E-1, Fox Green, Saint-Laurent-sur-Mer, Colleville-sur-Mer.
+h_pointe_du_hoc: Pointe du Hoc (segunda_guerra). A = eeuu, B = alemania. Banderas de A a B: Pie del acantilado, Casamata de observación, Los cráteres, La batería, Carretera de la costa.
+h_sainte_mere: Sainte-Mère-Église (segunda_guerra). A = eeuu, B = alemania. Banderas de A a B: Los pantanos del Merderet, La Fière, La granja, Plaza de la iglesia, Carretera de Carentan, Neuville-au-Plain.
+h_carentan: Carentan (segunda_guerra). A = eeuu, B = alemania. Banderas de A a B: La calzada, El puente número cuatro, La granja Ingouf, La estación, Plaza del mercado, Colina 30.
+h_caen: Caen (segunda_guerra). A = reino_unido, B = alemania. Banderas de A a B: Carpiquet, La abadía de Ardenne, La universidad, El castillo, Saint-Pierre, Las riberas del Orne, Vaucelles.
+h_arnhem: Puente de Arnhem (segunda_guerra). A = reino_unido, B = alemania. Banderas de A a B: Zona de salto de Wolfheze, Oosterbeek, El hotel Hartenstein, La iglesia, Extremo norte del puente, Extremo sur del puente.
+h_bastogne: Bastogne (segunda_guerra). A = alemania, B = eeuu. Banderas de A a B: Bastogne, El bosque de Jacques, Foy, Noville, Recogne, Mardasson, Bizory.
+h_hurtgen: Bosque de Hürtgen (segunda_guerra). A = eeuu, B = alemania. Banderas de A a B: Germeter, Vossenack, El barranco del Kall, Kommerscheidt, Schmidt.
+h_remagen: Puente de Remagen (segunda_guerra). A = eeuu, B = alemania. Banderas de A a B: Las colinas de Remagen, Remagen, Puente Ludendorff, orilla oeste, Puente Ludendorff, orilla este, Túnel de Erpel, Erpeler Ley.
+h_moscu: Las puertas de Moscú (segunda_guerra). A = urss, B = alemania. Banderas de A a B: Volokolamsk, El cruce de Dubosekovo, Krasnaya Polyana, Kryukovo, El canal Moscú-Volga.
+h_stalingrado: Stalingrado (segunda_guerra). A = urss, B = alemania. Banderas de A a B: Embarcadero del Volga, La casa de Pávlov, El molino de Gerhardt, La plaza del Primero de Mayo, El elevador de grano, Mamáyev Kurgán, La estación central, La fábrica de tractores.
+h_prokhorovka: Prójorovka (segunda_guerra). A = alemania, B = urss. Banderas de A a B: El terraplén del ferrocarril, El koljós Oktyabrsky, La cota 252,2, El granjero de Storozhevoye, Prójorovka, El río Psel.
+h_bagration: Operación Bagration (segunda_guerra). A = urss, B = alemania. Banderas de A a B: Los pantanos del Berézina, Bobruisk, El puente de la carretera, Vítebsk, La estación de Minsk.
+h_seelow: Colinas de Seelow (segunda_guerra). A = urss, B = alemania. Banderas de A a B: Orilla del Oder, Los diques del Oderbruch, La estación de Seelow, Seelow, Diedersdorf.
+h_berlin: Berlín (segunda_guerra). A = urss, B = alemania. Banderas de A a B: La estación de Anhalter, El puente Moltke, La casa de Himmler, El Tiergarten, La Puerta de Brandeburgo, La Ópera Kroll, El Reichstag.
+h_tobruk: Tobruk (segunda_guerra). A = alemania, B = reino_unido. Banderas de A a B: El puerto, El perímetro R33, La cota de Ras el Madauar, El Adem, Bir el Gubi.
+h_alamein: El Alamein (segunda_guerra). A = reino_unido, B = alemania. Banderas de A a B: El jardín del diablo, La cresta de Miteiriya, Kidney Ridge, Tel el Aqqaqir, El Alamein, La depresión de Qattara.
+h_kasserine: Paso de Kasserine (segunda_guerra). A = alemania, B = eeuu. Banderas de A a B: Sidi Bou Zid, El paso, Djebel Chambi, Thala, Kasserine.
+h_sicilia: Sicilia (segunda_guerra). A = eeuu, B = italia. Banderas de A a B: La playa de Gela, Piano Lupo, Niscemi, Biazzo Ridge, Ponte Olivo, Troina.
+h_cassino: Monte Cassino (segunda_guerra). A = reino_unido, B = alemania. Banderas de A a B: El río Rápido, Cassino, La cota 593, La Colina del Calvario, La cota del Monasterio, La abadía.
+h_anzio: Anzio (segunda_guerra). A = eeuu, B = alemania. Banderas de A a B: La playa de Anzio, Nettuno, La fábrica de Aprilia, El paso elevado, Cisterna.
+h_pearl_harbor: Pearl Harbor (segunda_guerra). A = japon, B = usmc. Banderas de A a B: Ford Island, Hickam Field, La fila de acorazados, El astillero, Wheeler Field.
+h_guadalcanal: Guadalcanal (segunda_guerra). A = usmc, B = japon. Banderas de A a B: Playa Roja, Henderson Field, El río Ilu, La cresta de Edson, El río Matanikau, Monte Austen.
+h_tarawa: Tarawa (segunda_guerra). A = usmc, B = japon. Banderas de A a B: Red Beach 1, Red Beach 2, El muelle largo, La pista de Betio, El búnker de mando, La punta de Takarongo.
+h_saipan: Saipán (segunda_guerra). A = usmc, B = japon. Banderas de A a B: Las playas de Charan Kanoa, El aeródromo de Aslito, La garganta de la Muerte, El monte Tapotchau, Garapan, Marpi Point.
+h_peleliu: Peleliu (segunda_guerra). A = usmc, B = japon. Banderas de A a B: Orange Beach, El aeródromo, La Punta, La cresta de Umurbrogol, La Bolsa de la China.
+h_iwo_jima: Iwo Jima (segunda_guerra). A = usmc, B = japon. Banderas de A a B: Playa Verde, Playa Roja, El aeródromo número 1, El aeródromo número 2, La cota 382, La Picadora de Carne, Punta Kitano.
+h_okinawa: Okinawa (segunda_guerra). A = usmc, B = japon. Banderas de A a B: Las playas de Hagushi, Cacto Ridge, Kakazu Ridge, Sugar Loaf Hill, El castillo de Shuri, Naha.
+h_kohima: Kohima (segunda_guerra). A = japon, B = reino_unido. Banderas de A a B: La cresta de Kohima, La pista de tenis, Garrison Hill, Jail Hill, El bungalow del comisario, Naga Village.
+h_kokoda: Sendero de Kokoda (segunda_guerra). A = japon, B = reino_unido. Banderas de A a B: Kokoda, Isurava, La cresta de Brigade Hill, Ioribaiwa, Imita Ridge.
+v_ia_drang: Valle de Ia Drang (vietnam). A = eeuu_vietnam, B = vietnam_norte. Banderas de A a B: Zona de aterrizaje X-Ray, El lecho seco del arroyo, El pelotón perdido, Zona de aterrizaje Albany, Ladera del Chu Pong.
+v_hue: Hue (vietnam). A = eeuu_vietnam, B = vietnam_norte. Banderas de A a B: El complejo del MACV, El puente del río Perfume, La universidad, La puerta Thuong Tu, La Ciudadela, La torre de la bandera, El palacio imperial.
+v_saigon_tet: Saigón, Tet de 1968 (vietnam). A = viet_cong, B = eeuu_vietnam. Banderas de A a B: El hipódromo de Phu Tho, La emisora de radio, El palacio presidencial, La embajada de Estados Unidos, El aeropuerto de Tan Son Nhut.
+v_khe_sanh: Khe Sanh (vietnam). A = vietnam_norte, B = eeuu_vietnam. Banderas de A a B: La pista de la base, El depósito de munición, La colina 861, La colina 881 Sur, La colina 950, Lang Vei.
+v_hamburger_hill: Colina Hamburguesa (vietnam). A = eeuu_vietnam, B = vietnam_norte. Banderas de A a B: Zona de aterrizaje del valle, La primera cresta, Los búnkeres de la ladera, El collado, La cima de la colina 937.
+v_cu_chi: Túneles de Cu Chi (vietnam). A = eeuu_vietnam, B = viet_cong. Banderas de A a B: El arrozal, La aldea de Ben Suc, El bosque de Ho Bo, La red de túneles, El cuartel subterráneo.
+v_long_tan: Long Tan (vietnam). A = viet_cong, B = eeuu_vietnam. Banderas de A a B: La base de Nui Dat, La linde de la plantación, Las tres chozas, El claro, La plantación de caucho de Long Tan.
+v_mekong: Delta del Mekong (vietnam). A = eeuu_vietnam, B = viet_cong. Banderas de A a B: La base flotante, El canal de Ben Tre, La aldea de pescadores, El mercado flotante, Los manglares, El puesto del Viet Cong.
+v_dak_to: Dak To (vietnam). A = eeuu_vietnam, B = vietnam_norte. Banderas de A a B: La base de fuego, La colina 724, La colina 875, La cresta de los búnkeres, Dak To.
+v_ho_chi_minh: El sendero Ho Chi Minh (vietnam). A = vietnam_norte, B = eeuu_vietnam. Banderas de A a B: El paso de Mu Gia, El depósito escondido, El vado del río, El puesto antiaéreo, Tchepone.
+v_an_loc: An Loc (vietnam). A = vietnam_norte, B = vietnam_sur. Banderas de A a B: La plantación de Quan Loi, La colina Windy, El mercado, El cuartel general, Las ruinas de An Loc.
+v_saigon_1975: Saigón, abril de 1975 (vietnam). A = vietnam_norte, B = vietnam_sur. Banderas de A a B: El puente de Newport, El aeropuerto de Tan Son Nhut, La embajada, La catedral, El palacio de la Independencia.
+v_dien_bien_phu: Dien Bien Phu (vietnam). A = vietnam_norte, B = francia_indochina. Banderas de A a B: Las montañas del Viet Minh, Béatrice, Gabrielle, Eliane, Dominique, La pista de aterrizaje, El cuartel de De Castries.

@@ -1,0 +1,11 @@
+{
+ "id": "archipielago_de_ceniza",
+ "nombre": "El Archipiélago de Ceniza",
+ "autor": "Frente Sonoro (mod de ejemplo)",
+ "version": "1.1",
+ "descripcion": "Una guerra inventada entre islas volcánicas: dos ejércitos, trece armas y ocho vehículos nuevos con sus sonidos, cinco mapas, una campaña de siete misiones, dos misiones sueltas y cuatro piezas de música propias.",
+ "licencia": "CC BY 4.0 (textos, datos, sonidos y música generados para este mod)",
+ "activo_por_defecto": true,
+ "requiere_version": "1.4.0",
+ "musica": "sumar"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "camino_a_japon",
+ "orden": 11,
+ "nombre": "El camino a Japón",
+ "guerra": "segunda_guerra",
+ "descripcion": "1945: Iwo Jima y Okinawa.",
+ "narracion": "Las últimas islas antes de Japón. El enemigo lucha desde túneles y no se rinde.",
+ "tickets": 150,
+ "batallones": 3,
+ "fases": [
+  {
+   "mapa": "h_iwo_jima",
+   "nombre": "Iwo Jima",
+   "narracion": "Febrero de 1945. Arena volcánica negra y búnkeres por todas partes.",
+   "hora": "dia",
+   "clima": "despejado"
+  },
+  {
+   "mapa": "h_okinawa",
+   "nombre": "Okinawa",
+   "narracion": "Abril a junio de 1945. La última gran batalla de la guerra.",
+   "hora": "dia",
+   "clima": "lluvia"
+  }
+ ],
+ "refuerzos": {
+  "A": {
+   "tipo": "acorazado",
+   "nombre": "Los acorazados de la flota"
+  },
+  "B": {
+   "tipo": "artilleria_pesada",
+   "nombre": "Artillería escondida en las cuevas"
+  }
+ },
+ "final_A": "Las puertas de Japón están abiertas.",
+ "final_B": "La defensa de las islas detiene la invasión.",
+ "bandos": {
+  "A": "Aliados",
+  "B": "Eje"
+ }
+}

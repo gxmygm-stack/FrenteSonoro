@@ -1,0 +1,781 @@
+{
+ "_info": "Sonidos del mod «Alas y seda». Cada clave es un archivo <clave>.ogg de esta carpeta; receta y params son lo que usa herramientas/generar_sonidos.py. paracaidas_abrir sustituye al de serie mientras el mod esté activo.",
+ "sonidos": [
+  {
+   "clave": "motor_c47",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Los dos motores radiales del C-47 Dakota: un zumbido grave con un batido lento entre los dos.",
+   "receta": {
+    "familia": "ambiente",
+    "params": {
+     "capas": [
+      {
+       "familia": "motor",
+       "params": {
+        "tipo": "avioneta",
+        "rpm": 1900
+       },
+       "g": 0.8
+      },
+      {
+       "familia": "motor",
+       "params": {
+        "tipo": "avioneta",
+        "rpm": 1936
+       },
+       "g": 0.75
+      },
+      {
+       "familia": "rotor",
+       "params": {
+        "tipo": "avioneta"
+       },
+       "g": 0.35
+      },
+      {
+       "familia": "viento",
+       "params": {
+        "velocidad": 14,
+        "rafagas": 0.2,
+        "silbido": 0.2
+       },
+       "g": 0.25
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 6.0,
+    "lufs": -18.0,
+    "tamano": 0.3
+   },
+   "variantes": 1,
+   "respaldo": "motor_bombardero"
+  },
+  {
+   "clave": "motor_ju52",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Los tres motores radiales del Junkers Ju 52: un ronroneo áspero y desacompasado y el temblor de la chapa ondulada.",
+   "receta": {
+    "familia": "ambiente",
+    "params": {
+     "capas": [
+      {
+       "familia": "motor",
+       "params": {
+        "tipo": "avioneta",
+        "rpm": 1700
+       },
+       "g": 0.75
+      },
+      {
+       "familia": "motor",
+       "params": {
+        "tipo": "avioneta",
+        "rpm": 1752
+       },
+       "g": 0.7
+      },
+      {
+       "familia": "motor",
+       "params": {
+        "tipo": "avioneta",
+        "rpm": 1663
+       },
+       "g": 0.65
+      },
+      {
+       "familia": "viento",
+       "params": {
+        "velocidad": 11,
+        "rafagas": 0.3,
+        "silbido": 0.3
+       },
+       "g": 0.2
+      }
+     ],
+     "sucesos": [
+      {
+       "familia": "golpe",
+       "params": {
+        "material": "aluminio",
+        "forma": "placa",
+        "tamano": 0.5,
+        "impactor": "acero",
+        "fuerza": 0.2
+       },
+       "tasa": 1.5,
+       "dur": 0.3,
+       "g": 0.2
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 6.0,
+    "lufs": -18.0,
+    "tamano": 0.3
+   },
+   "variantes": 1,
+   "respaldo": "motor_bombardero"
+  },
+  {
+   "clave": "planeador_viento",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Un planeador en vuelo: sin motor, solo el viento sobre la lona y la madera contrachapada, que cruje.",
+   "receta": {
+    "familia": "ambiente",
+    "params": {
+     "capas": [
+      {
+       "familia": "viento",
+       "params": {
+        "velocidad": 22,
+        "rafagas": 0.3,
+        "silbido": 0.5
+       },
+       "g": 0.9
+      },
+      {
+       "familia": "tela",
+       "params": {
+        "tipo": "ondeo",
+        "fibra": "lona",
+        "viento": 18
+       },
+       "g": 0.3
+      }
+     ],
+     "sucesos": [
+      {
+       "familia": "golpe",
+       "params": {
+        "material": "madera",
+        "forma": "placa",
+        "tamano": 0.6,
+        "impactor": "madera_dura",
+        "fuerza": 0.25
+       },
+       "tasa": 0.9,
+       "dur": 0.3,
+       "g": 0.35
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 6.0,
+    "lufs": -19.0
+   },
+   "variantes": 1,
+   "respaldo": "viento"
+  },
+  {
+   "clave": "planeador_picado",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "El planeador picando hacia la zona de aterrizaje: el viento silba cada vez más fuerte en las aristas.",
+   "receta": {
+    "familia": "ambiente",
+    "params": {
+     "capas": [
+      {
+       "familia": "viento",
+       "params": {
+        "velocidad": 34,
+        "rafagas": 0.5,
+        "silbido": 0.85
+       },
+       "g": 1.0
+      },
+      {
+       "familia": "tela",
+       "params": {
+        "tipo": "ondeo",
+        "fibra": "lona",
+        "viento": 30
+       },
+       "g": 0.35
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.15
+    }
+   },
+   "params": {
+    "duracion": 4.0,
+    "lufs": -17.0
+   },
+   "variantes": 1,
+   "respaldo": "viento"
+  },
+  {
+   "clave": "puerta_viento",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "La puerta abierta del avión de transporte: el viento ruge en el hueco y, detrás, los motores.",
+   "receta": {
+    "familia": "ambiente",
+    "params": {
+     "capas": [
+      {
+       "familia": "viento",
+       "params": {
+        "velocidad": 30,
+        "rafagas": 0.6,
+        "silbido": 0.4
+       },
+       "g": 1.0
+      },
+      {
+       "familia": "motor",
+       "params": {
+        "tipo": "avioneta",
+        "rpm": 1900
+       },
+       "g": 0.35
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.1
+    }
+   },
+   "params": {
+    "duracion": 5.0,
+    "lufs": -17.0
+   },
+   "variantes": 1,
+   "respaldo": "viento"
+  },
+  {
+   "clave": "luz_verde_salto",
+   "categoria": "efectos",
+   "grupo": "Paracaidistas",
+   "bucle": false,
+   "descripcion": "La luz verde: el timbre de la cabina y el jefe de salto que grita «¡fuera!».",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "tono",
+       "params": {
+        "f": 620,
+        "patron": "0.6,0.1",
+        "forma": "cuadrada",
+        "repetir": false
+       },
+       "dur": 0.7,
+       "g": 0.45
+      },
+      {
+       "t": 0,
+       "familia": "viento",
+       "params": {
+        "velocidad": 28,
+        "rafagas": 0.5,
+        "silbido": 0.3
+       },
+       "dur": 2.2,
+       "g": 0.35
+      },
+      {
+       "t": 0.75,
+       "familia": "voz",
+       "params": {
+        "tipo": "grito",
+        "voz": "hombre",
+        "intensidad_voz": 0.85
+       },
+       "dur": 0.6,
+       "g": 0.9
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.15
+    }
+   },
+   "params": {
+    "duracion": 2.2,
+    "lufs": -17.0
+   },
+   "variantes": 1
+  },
+  {
+   "clave": "grillo_101",
+   "categoria": "efectos",
+   "grupo": "Paracaidistas",
+   "bucle": false,
+   "descripcion": "El grillo de latón de la 101.ª en la noche de Normandía: un «clic-clac» para preguntar y dos para responder.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0.0,
+       "familia": "golpe",
+       "params": {
+        "material": "laton",
+        "forma": "placa",
+        "tamano": 0.03,
+        "f1": 3400,
+        "impactor": "acero",
+        "fuerza": 0.7
+       },
+       "g": 0.9
+      },
+      {
+       "t": 0.16,
+       "familia": "golpe",
+       "params": {
+        "material": "laton",
+        "forma": "placa",
+        "tamano": 0.03,
+        "f1": 3100,
+        "impactor": "acero",
+        "fuerza": 0.6
+       },
+       "g": 0.8
+      },
+      {
+       "t": 1.1,
+       "familia": "golpe",
+       "params": {
+        "material": "laton",
+        "forma": "placa",
+        "tamano": 0.03,
+        "f1": 3400,
+        "impactor": "acero",
+        "fuerza": 0.5
+       },
+       "g": 0.55
+      },
+      {
+       "t": 1.26,
+       "familia": "golpe",
+       "params": {
+        "material": "laton",
+        "forma": "placa",
+        "tamano": 0.03,
+        "f1": 3100,
+        "impactor": "acero",
+        "fuerza": 0.45
+       },
+       "g": 0.5
+      },
+      {
+       "t": 1.55,
+       "familia": "golpe",
+       "params": {
+        "material": "laton",
+        "forma": "placa",
+        "tamano": 0.03,
+        "f1": 3400,
+        "impactor": "acero",
+        "fuerza": 0.5
+       },
+       "g": 0.55
+      },
+      {
+       "t": 1.71,
+       "familia": "golpe",
+       "params": {
+        "material": "laton",
+        "forma": "placa",
+        "tamano": 0.03,
+        "f1": 3100,
+        "impactor": "acero",
+        "fuerza": 0.45
+       },
+       "g": 0.5
+      }
+     ],
+     "sala": "campo",
+     "mezcla_sala": 0.25
+    }
+   },
+   "params": {
+    "duracion": 2.3,
+    "lufs": -21.0
+   },
+   "variantes": 1
+  },
+  {
+   "clave": "planeador_aterrizaje",
+   "categoria": "efectos",
+   "grupo": "Paracaidistas",
+   "bucle": false,
+   "descripcion": "Un planeador que toma tierra a lo bruto: patines que rozan el suelo, madera que se astilla y el golpe final.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "raspado",
+       "params": {
+        "material": "madera",
+        "superficie": "tierra",
+        "velocidad": 3.0,
+        "presion": 0.9
+       },
+       "dur": 2.0,
+       "g": 0.8
+      },
+      {
+       "t": 0.5,
+       "familia": "golpe",
+       "params": {
+        "material": "madera",
+        "forma": "hueco",
+        "tamano": 1.5,
+        "impactor": "piedra",
+        "fuerza": 0.6
+       },
+       "g": 0.6
+      },
+      {
+       "t": 1.7,
+       "familia": "fractura",
+       "params": {
+        "material": "madera",
+        "tamano": 1.2,
+        "trozos": 80,
+        "superficie": "tierra"
+       },
+       "dur": 1.6,
+       "g": 0.9
+      },
+      {
+       "t": 1.75,
+       "familia": "golpe",
+       "params": {
+        "material": "madera",
+        "forma": "hueco",
+        "tamano": 2.0,
+        "impactor": "piedra",
+        "fuerza": 1.0
+       },
+       "g": 1.0
+      }
+     ],
+     "sala": "campo",
+     "mezcla_sala": 0.3
+    }
+   },
+   "params": {
+    "duracion": 3.6,
+    "lufs": -15.0
+   },
+   "variantes": 1
+  },
+  {
+   "clave": "remos_bote",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Un bote de lona cruzando el río a golpe de remo y de culata: chapoteos y la madera contra la borda.",
+   "receta": {
+    "familia": "ambiente",
+    "params": {
+     "capas": [
+      {
+       "familia": "liquido",
+       "params": {
+        "tipo": "corriente",
+        "caudal": 1.0
+       },
+       "g": 0.45
+      }
+     ],
+     "sucesos": [
+      {
+       "familia": "liquido",
+       "params": {
+        "tipo": "salpicadura",
+        "caudal": 1.4
+       },
+       "tasa": 1.4,
+       "dur": 0.5,
+       "g": 0.8
+      },
+      {
+       "familia": "golpe",
+       "params": {
+        "material": "madera",
+        "forma": "barra",
+        "tamano": 0.8,
+        "impactor": "madera_dura",
+        "fuerza": 0.3
+       },
+       "tasa": 0.7,
+       "dur": 0.3,
+       "g": 0.4
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 5.0,
+    "lufs": -19.0
+   },
+   "variantes": 1,
+   "respaldo": "motor_barca"
+  },
+  {
+   "clave": "disparo_fg42",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Disparo del FG 42: un 7,92 seco con el chasquido metálico de un arma demasiado ligera para su cartucho.",
+   "receta": {
+    "familia": "arma_fuego",
+    "params": {
+     "calibre_mm": 7.92,
+     "canon_m": 0.5,
+     "accion": "semiauto",
+     "distancia": 8,
+     "entorno": "campo",
+     "mezcla_entorno": 0.4
+    }
+   },
+   "params": {
+    "duracion": 0.7,
+    "lufs": -14.0
+   },
+   "variantes": 3,
+   "respaldo": "disparo_ametralladora"
+  },
+  {
+   "clave": "disparo_mg34",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Ráfaga de la MG 34: más rápida y aguda que una ametralladora aliada, menos que la MG 42.",
+   "receta": {
+    "familia": "arma_fuego",
+    "params": {
+     "calibre_mm": 7.92,
+     "canon_m": 0.627,
+     "accion": "semiauto",
+     "distancia": 10,
+     "entorno": "campo",
+     "mezcla_entorno": 0.45
+    }
+   },
+   "params": {
+    "duracion": 0.45,
+    "lufs": -13.5
+   },
+   "variantes": 3,
+   "respaldo": "disparo_ametralladora_pesada"
+  },
+  {
+   "clave": "explosion_gammon",
+   "categoria": "efectos",
+   "grupo": "Explosiones",
+   "bucle": false,
+   "descripcion": "Explosión de una granada Gammon: casi un kilo de explosivo plástico, un golpe seco y enorme.",
+   "receta": {
+    "familia": "explosion_tnt",
+    "params": {
+     "kg_tnt": 0.9,
+     "distancia": 20.0,
+     "suelo": "tierra",
+     "escombros": 0.4,
+     "entorno": "campo",
+     "mezcla_entorno": 0.4
+    }
+   },
+   "params": {
+    "duracion": 3.0,
+    "lufs": -13.0
+   },
+   "variantes": 2,
+   "respaldo": "explosion_granada"
+  },
+  {
+   "clave": "clamor_paras_uk",
+   "categoria": "efectos",
+   "grupo": "Voces",
+   "bucle": false,
+   "descripcion": "Gritos de los paracaidistas británicos al cargar, con su viejo grito de guerra del norte de África.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "multitud",
+       "params": {
+        "personas": 12,
+        "emocion": "animo",
+        "distancia": 25,
+        "sala": "campo",
+        "mezcla_sala": 0.3
+       },
+       "dur": 2.2,
+       "g": 0.8
+      },
+      {
+       "t": 0.1,
+       "familia": "voz",
+       "params": {
+        "tipo": "grito",
+        "voz": "hombre",
+        "intensidad_voz": 0.9
+       },
+       "dur": 0.8,
+       "g": 0.6
+      },
+      {
+       "t": 0.7,
+       "familia": "voz",
+       "params": {
+        "tipo": "grito",
+        "voz": "hombre",
+        "intensidad_voz": 0.8
+       },
+       "dur": 0.8,
+       "g": 0.5
+      }
+     ],
+     "sala": "campo",
+     "mezcla_sala": 0.3
+    }
+   },
+   "params": {
+    "duracion": 2.2,
+    "lufs": -18.0
+   },
+   "variantes": 2
+  },
+  {
+   "clave": "clamor_paras_eeuu",
+   "categoria": "efectos",
+   "grupo": "Voces",
+   "bucle": false,
+   "descripcion": "Gritos de los paracaidistas estadounidenses al lanzarse al asalto.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "multitud",
+       "params": {
+        "personas": 12,
+        "emocion": "animo",
+        "distancia": 25,
+        "sala": "campo",
+        "mezcla_sala": 0.3
+       },
+       "dur": 2.2,
+       "g": 0.8
+      },
+      {
+       "t": 0.1,
+       "familia": "voz",
+       "params": {
+        "tipo": "grito",
+        "voz": "hombre",
+        "intensidad_voz": 0.9
+       },
+       "dur": 0.8,
+       "g": 0.6
+      },
+      {
+       "t": 0.7,
+       "familia": "voz",
+       "params": {
+        "tipo": "grito",
+        "voz": "hombre",
+        "intensidad_voz": 0.8
+       },
+       "dur": 0.8,
+       "g": 0.5
+      }
+     ],
+     "sala": "campo",
+     "mezcla_sala": 0.3
+    }
+   },
+   "params": {
+    "duracion": 2.2,
+    "lufs": -18.0
+   },
+   "variantes": 2
+  },
+  {
+   "clave": "paracaidas_abrir",
+   "categoria": "efectos",
+   "grupo": "Cuerpo y movimiento",
+   "bucle": false,
+   "descripcion": "La seda del paracaídas que se abre de golpe sobre la cabeza: un latigazo de tela y el tirón de los atalajes.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "whoosh",
+       "params": {
+        "objeto": "capa",
+        "velocidad": 22
+       },
+       "dur": 0.5,
+       "g": 0.7
+      },
+      {
+       "t": 0.2,
+       "familia": "tela",
+       "params": {
+        "tipo": "ondeo",
+        "fibra": "nylon",
+        "viento": 26
+       },
+       "dur": 0.9,
+       "g": 0.9
+      },
+      {
+       "t": 0.45,
+       "familia": "golpe",
+       "params": {
+        "material": "cuero",
+        "forma": "placa",
+        "tamano": 0.2,
+        "impactor": "acero",
+        "fuerza": 0.5
+       },
+       "g": 0.4
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.1
+    }
+   },
+   "params": {
+    "duracion": 1.5,
+    "lufs": -20.0
+   },
+   "variantes": 1
+  }
+ ]
+}

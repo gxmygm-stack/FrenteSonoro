@@ -1,0 +1,326 @@
+THE ISLANDS OF THE PROMISE (PHILIPPINES, 1941-1945)
+Example mod for Frente Sonoro. Version 1.1. Requires Frente Sonoro 1.4.0 or later.
+Author: Frente Sonoro (example mod). Licence: CC BY 4.0 (texts, data, sounds and music generated for the mod).
+
+The Pacific War in the Philippines, from Bataan to Manila, told from the side of the Philippine Scouts and the
+guerrillas. This mod is also a complete example: the first part describes what it contains; the second, how it was
+built, file by file and in what order, so you can make your own. If you have already read the LEEME of the
+"paracaidistas" mod, here you will see the same pieces with other tricks: an army that reuses the stock ones, a cart
+drawn by a carabao, ambiences and a song in three-four time.
+
+
+==================================================================================================================
+PART ONE: WHAT IT CONTAINS
+==================================================================================================================
+
+ARMIES (two new ones; Japan and the United States are the stock ones)
+1. USAFFE and Philippine Scouts (United States Army Forces in the Far East, 1941-1942). Weapons: Springfield M1903 and
+   M1917 Enfield rifles (and the M1 Garand, which some Scouts already had), a picked marksman's Springfield without a
+   telescopic sight, drum-fed Thompson M1928A1, BAR, Colt, Winchester shotgun, Mk 2 grenade, a dynamite charge against
+   tanks, Browning M1917A1 (water-cooled) and M1919 machine guns, and the old Stokes mortar. Vehicles: M3A1 scout car,
+   requisitioned bus (troop transport), M3 Stuart light tank, P-40 Warhawk fighter, PT boat, 3-inch anti-aircraft gun,
+   155 mm GPF gun and Browning M1917 nest.
+2. Filipino guerrillas (USAFIP and local groups, 1942-1945). Mixed weapons: Enfields, Springfields and captured Arisakas,
+   M1 carbine (delivered by submarine), Thompson, BAR, the home-made paltik shotgun, the bolo as a knife, tin-can and Mk 2
+   grenades, dynamite charge and bazooka, Browning and 60 mm mortar. Vehicles: the carabao cart (a transport you can
+   spawn in) and the machine-gun nest. Their doctrine is the ambush: strike and vanish.
+Japan (the stock Imperial Japanese Army) and the United States (the stock one, for 1944-1945) complete the sides.
+
+MAPS (five, in Historical battles and Quick match)
+1. Bataan: the Abucay line (January 1942). Japan against USAFFE, among rice paddies, cane fields, jungle and Mount Natib.
+   Flags: Hermosa, Mabatang, Río Balantay, Hacienda de Abucay, Abucay, Río Calaguiman, Balanga.
+2. Corregidor and Malinta Tunnel (May 1942). Japan against USAFFE and the 4th Marines, with Daihatsu landing craft and
+   PT boats. Flags: Punta Caballería, Punta Norte, Batería Denver, Colina del Depósito de Agua, Colina Malinta, Túnel
+   Malinta, Topside.
+3. Leyte Gulf: Red Beach (20 October 1944). The United States, from the sea, against Japan. Flags: Playa Roja, Palo,
+   Colina 522, Río Palo, Carretera de Tacloban, Tacloban.
+4. The Cabanatuan camp (30 January 1945). Rangers and Filipino guerrillas, with carabao carts, against Japan. Flags:
+   Platero, Balincarin, Río Pampanga, Campo de Pangatian, Puente del Cabu, Cabu.
+5. Manila 1945: Intramuros (February 1945). The United States against Japan in the ruined city. Flags: Universidad de
+   Santo Tomás, Río Pásig, Edificio de Correos, Ayuntamiento, Muralla de Intramuros, Iglesia de San Agustín, Fuerte
+   Santiago.
+(The flag names are announced in Spanish in every language, like those of the stock maps.)
+
+THE "ISLANDS OF THE PROMISE" CAMPAIGN (seven missions, in the Campaigns menu)
+The protagonist is Corporal Andrés Macaraeg, a Philippine Scout of the 57th Infantry. The characters are fictional; the
+units, places and dates are real. The Bataan Death March is not playable: it is told, soberly.
+  1. The Abucay Line (Bataan, defence).
+  2. Mist on the Natib (Bataan, night ambush).
+  3. The Night of Malinta Tunnel (Corregidor, survival).
+  4. Rain on the Nipa (the guerrillas in 1944, night sabotage).
+  5. The Night of Cabanatuan (the prisoner rescue).
+  6. The Rooftops of Manila (the guerrillas against snipers, among civilians).
+  7. Intramuros (the final assault on the old city).
+With a prologue, an epilogue and narration at the start and end of every mission, in Spanish and English.
+
+STANDALONE MISSIONS (two)
+- Leyte: Red Beach (landing with the 24th Division).
+- Corregidor 1945: back to the Rock (hard assault with the 503rd Parachute Regiment).
+
+SOUNDS (twelve new keys)
+- disparo_enfield_m1917: the long, heavy report of the M1917 Enfield.
+- disparo_paltik: the home-made shotgun, with its ringing pipe.
+- bolo_tajo: the slash of the bolo (the bolo weapon's sound).
+- motor_p40: the P-40's Allison V engine.
+- motor_stuart: the M3 Stuart's aircraft radial engine over the tracks.
+- carreta_carabao: hooves in the mud, creaking wooden wheels and the odd low (the cart's "engine").
+- carabao: the deep low of the water buffalo.
+- gallos_amanecer: roosters answering each other from house to house.
+- lluvia_nipa: tropical rain on nipa roofs.
+- tunel_malinta: the echoing tunnel, generators, dripping and distant bombs.
+- olas_bahia_manila: Manila Bay waves against the sea wall.
+- clamor_guerrilla: the guerrillas shouting as they attack.
+
+MUSIC (four original tracks added to the stock ones)
+- briefing: "The promise" (in the style of a kundiman, in three-four: it starts in the minor and opens into the major).
+- combate_calma: "Rain on Bataan" (A Dorian, pizzicato like raindrops).
+- combate_tension: "The tunnel" (E Phrygian, a timpani heartbeat).
+- derrota: "The road to Capas" (a sober elegy, not looped).
+
+VOICES: eleven new phrases in Spanish and English ("Sulong!", hold the line, the Stokes dud, into the tunnel, the bancas,
+the ambush, the submarine, the carts, the Cabu bridge, the civilians and "we have returned"). The project generates the
+recordings and the narration with its voice tool.
+
+TRANSLATION: the whole mod is in Spanish and English.
+
+
+==================================================================================================================
+PART TWO: HOW IT WAS BUILT (so you can make your own)
+==================================================================================================================
+
+THE FOLDER
+    data/mods/filipinas/
+        mod.json                          the mod's card
+        LEEME.txt and LEEME_en.txt        this text, in Spanish and English
+        datos/armas.json                  10 new weapons
+        datos/vehiculos.json              9 new vehicles
+        datos/naciones.json               2 new armies
+        datos/ia.json                     their doctrine
+        mapas/filipinas_*.json            5 map cards
+        fuentes/campanas_filipinas.json   the campaign script
+        campanas/islas_de_la_promesa.json the built campaign (made by the tool)
+        misiones/filipinas_*.json         2 standalone missions
+        sonidos/catalogo.json and *.ogg   the catalogue and the generated sounds
+        musica/partituras/*.json          4 scores
+        musica/<circumstance>/*.ogg       the generated tracks
+        voces/frases.json                 the new phrases
+        idiomas/en/textos.json            the English translation
+
+The working order was: card, weapons, vehicles, armies, doctrine, maps, sound catalogue and generation, scores and
+generation, phrases, campaign script and build, standalone missions, translation and checks.
+
+STEP 1. THE CARD: mod.json
+The same as any mod's: "id" filipinas (also the prefix of maps, phrases and scores), name, author, version 1.0,
+description, licence, "activo_por_defecto": true, "requiere_version": "1.3.0" and "musica": "sumar".
+
+STEP 2. THE WEAPONS: datos/armas.json
+Each new weapon is a full copy of a similar stock weapon with the changes that set it apart:
+- enfield_m1917 starts from kar98k: 6-round magazine, damage 56 and the new sound disparo_enfield_m1917.
+- springfield_tirador starts from springfield_m1903a4 but with "zoom": false, because there were almost no telescopic
+  sights on Bataan: a weapon can belong to the "precision" family without a scope.
+- thompson_m1928 starts from thompson with a 50-round magazine (the drum) and the reload sound recarga_tambor.
+- mortero_stokes starts from mortero_m2 with more dispersion (the old bombs).
+- bolo starts from the generic "cuchillo" (melee mode): more damage, a little more reach and the sound bolo_tajo.
+- paltik starts from the Winchester (shotgun family): a single cartridge, slow reload, eight pellets, wide dispersion
+  and the sound disparo_paltik.
+- carga_dinamita starts from the stick grenade but with "base" antitanque, so the anti-tank soldier carries it.
+- granada_lata starts from the Mk 2 with a longer fuse.
+
+STEP 3. THE VEHICLES: datos/vehiculos.json
+- m3_stuart starts from the Sherman: 37 mm, less health, armour 1, more speed and the "motor" motor_stuart.
+- p40_warhawk starts from the P-51 with the "motor" motor_p40.
+- bus_pambusco starts from the Soviet ZiS-5 truck (blindado family, no armour): driver and seven passengers with
+  "propias": true. Since the blindado family has "punto_aparicion", you can spawn in it.
+- carreta_carabao also starts from the ZiS-5: top speed 3, the "motor" carreta_carabao (which is the carabao) and five
+  passengers. It is a good example that a "vehicle" can be anything that carries people.
+- pt_boat starts from the Vietnam PBR patrol boat: skipper, two gunners and two passengers, speed 22.
+- m3a1_scout_car starts from the jeep; antiaereo_3_pulgadas from the Bofors; canon_155_gpf from the 105 mm howitzer;
+  nido_m1917 from the Browning nest with the M1917 in the seat.
+
+STEP 4. THE ARMIES: datos/naciones.json
+- "usaffe" and "guerrilla_filipina" are written in full: name, army, demonym, side, era, battle cry, description, every
+  weapon family and every generic vehicle (null for what they lack: the guerrillas have no tanks, aircraft or
+  artillery).
+- For the bolo to replace the combat knife, the guerrillas have "cuchillo": ["bolo"].
+- The guerrillas have "blindado": "carreta_carabao": on the maps, where their armoured transport would go, a cart
+  appears.
+- Japan and the United States are not touched: the maps use the stock "japon" and "eeuu". That is how you reuse an army.
+- "grito": clamor_guerrilla for the guerrillas and the stock clamor_eeuu for USAFFE.
+
+STEP 5. THE DOCTRINE: datos/ia.json
+USAFFE defends in depth and calls for artillery a lot. The guerrillas copy the idea of the stock Viet Cong: "emboscada"
+0.95, "golpe_y_retirada_s" 90, "bajas_para_retirada" 0.25, "recuperar_caidos": true...
+
+STEP 6. THE MAPS: mapas/*.json
+- Bataan is campo with the selva landscape and vegetation 0.9; "nombre_volcan": "Monte Natib" names the main mountain.
+  In the Japanese team, "vehiculos" swaps the tanks for the Ha-Go and the Chi-Ha.
+- Corregidor is puerto with ruinas (with the islas biome, side A's base would be an aircraft carrier), "armada": true,
+  and the Japanese bring Daihatsu landing craft.
+- Leyte is costa: the American base is an aircraft carrier, which makes perfect sense in Leyte Gulf.
+- Cabanatuan has no aviation ("aviacion": false) and side A, the Rangers, swaps its transport and tanks for carabao carts
+  ("vehiculos": {"blindado": "carreta_carabao", "tanque": "carreta_carabao"}): so three carts appear at their base.
+- Manila is puerto with ruinas and vegetation 0.2.
+- The flags, in order from side A's base to side B's, with "orden_banderas": true.
+
+STEP 7. THE SOUNDS: sonidos/catalogo.json
+Extended Sound Generator recipes used here:
+- "arma_fuego" for the Enfield (calibre 7.62, 66 cm barrel, bolt action, forest surroundings).
+- "secuencia" for the paltik: an 18.5 calibre shot with no case and the knock of a ringing steel pipe.
+- "whoosh" for the bolo (object espada at 26 metres a second).
+- layered "ambiente" for the engines (motor_cilindros v12 for the Allison; light-aircraft engine with teeth and chain
+  for the Stuart) and for the cart (cow hooves at a walk, wooden knocks and the occasional low).
+- "animal" with the vaca species at scale 1.4 for the carabao, and gallo for the roosters.
+- "lluvia_fisica" on leaves and earth for the rain on the nipa; "ola_rompiente" for the bay; "sala": tunel for the echo
+  of Malinta Tunnel.
+They are used by: the Enfield (sonido), the paltik (sonido), the bolo (sonido), the P-40 and the Stuart (motor), the
+cart (motor) and the guerrillas (grito). The ambiences (roosters, rain on the nipa, tunnel, waves) and the standalone
+carabao are in the catalogue as standalone sounds: the game chooses each zone's ambience by its type, and an example mod
+should not change the stock ambiences of every map; anyone who wants to can put them in their own mod under the key of
+the ambience they want to replace (for example amb_selva).
+Generated with:
+    D:\Antigravity\GeneradorSonidosExtendidos\.venv\Scripts\python.exe herramientas\generar_sonidos.py
+        --generador D:\Antigravity\GeneradorSonidosExtendidos --catalogo data\mods\filipinas\sonidos\catalogo.json
+        --salida data\mods\filipinas\sonidos
+
+STEP 8. THE MUSIC: musica/partituras/*.json
+- "The promise" has "compas": 3 and uses the melody styles "lento3" and "medio3" and the "vals3" bass. Its chords start
+  in E minor and, in the second half, turn major ([0, "M"], [3, "m"], [4, "7"]...), like the kundiman.
+- "The road to Capas" carries "ajustes": {"bucle": false}: defeat tracks do not repeat.
+- "Rain on Bataan" uses a pizzicato ostinato with a step of 1.5 crotchets, irregular like drops, and a low "lp_max" so
+  that it sounds muffled.
+Generated with:
+    .venv\Scripts\python.exe herramientas\generar_musica.py --mod data\mods\filipinas
+
+STEP 9. THE VOICES: voces/frases.json
+Eleven phrases with keys filipinas_..., a group and text in "es" and "en". The recordings (voces/<language>/<voice>/)
+and the campaign narration (voces/<language>/narrador/) are generated by the project with herramientas\generar_voces.py.
+
+STEP 10. THE CAMPAIGN: fuentes/campanas_filipinas.json
+The script follows docs/guia_guion_campanas.md. Tricks used in this campaign:
+- Missions 1 to 3 are played with side B (USAFFE defends); from 4 onwards, with side A.
+- Missions 4 and 6 use "naciones": {"A": "guerrilla_filipina"}: the same Cabanatuan or Manila map, but the player is a
+  guerrilla instead of an American soldier.
+- Mission 5's template is "rescate": the game makes it a night mission with guards, an alarm and reinforcements.
+Built with:
+    .venv\Scripts\python.exe herramientas\crear_campanas.py --mod data\mods\filipinas
+
+STEP 11. THE STANDALONE MISSIONS: misiones/*.json
+Generated from a script with generador_misiones.generar(ficha_mapa, plantilla, equipo, dificultad, semilla, bots, 150,
+nombre). For Corregidor 1945, the teams in the map card were changed before generating (A: the United States with the
+503rd Parachute; B: Japan): a mission carries its own copy of the map card, so it can change the sides without touching
+the map. In the Leyte one the objective was renamed ("La batería japonesa de la colina"). Both got a historical
+introduction in front of the briefing.
+
+STEP 12. THE TRANSLATION: idiomas/en/textos.json
+Every Spanish text that is not bilingual, with its translation. The English briefing of the standalone missions was
+obtained by generating the same briefing with the game in English, so it matches what you hear.
+
+STEP 13. CHECKS
+A script loaded the data and built the maps; a smoke test played 90 seconds with bots on every map; and
+.venv\Scripts\python.exe -m pytest pruebas -q kept passing.
+
+
+==================================================================================================================
+HISTORICAL NOTES AND LICENCES
+==================================================================================================================
+- The characters are fictional; the units (the Philippine Scouts' 57th Infantry, 41st Division, 26th Cavalry, 4th
+  Marines, 6th Ranger Battalion, 37th Division, 503rd Parachute), places and dates are real. Also real are the P-61
+  night fighter that distracted the Cabanatuan guards, the carabao carts and Captain Juan Pajota's guerrillas at the
+  Cabu bridge.
+- The Bataan march, the deaths at the Capas camp and those of Manila's civilians (some hundred thousand in February 1945,
+  many murdered by Japanese troops and many under the shells of both sides) are told soberly, with no playable scenes
+  and no unnecessary detail.
+- The Japanese soldier appears as a human being: frightened, hungry and far from home. There are no symbols or slogans
+  of any regime.
+- The epilogue recalls the 1946 act that denied pensions to most Filipino veterans and the partial redress that came in
+  2009.
+- Game licences: the Stuarts and the bus appear on Corregidor because the map uses the whole USAFFE army; weapon figures
+  respect the real proportions, not the exact values.
+- Mod licence: CC BY 4.0. The sounds and music were synthesised for this mod. Voices the project generates with the
+  Phonon model will be licensed CC BY-NC 4.0 (non-commercial).
+
+
+==================================================================================================================
+WHAT IS NEW IN 1.4.0
+==================================================================================================================
+Version 1.1 of the mod uses the new systems of Frente Sonoro 1.4.0. Everything is JSON: no programming needed.
+
+WHAT IT ADDS
+- A commander for each army of the mod. The 1942 USAFFE has little ammunition and hardly any aircraft: its 155 mm
+  artillery fires only eight shells, reconnaissance is flown by one of the last P-40s of Bataan (you hear its engine),
+  supplies come on a supply truck and reinforcements are Philippine Scouts from the reserve. The guerrillas have no
+  artillery: instead they fire their two Stokes mortars; their smoke is burning rice-field stubble, their
+  reconnaissance is word from the informants over the guerrilla radio, their supplies are parachuted by Allied aircraft,
+  as in 1944-45, and their reinforcements are the men from the villages (you hear their shout). Japan and the United
+  States are the standard armies and keep the standard radio.
+- A new weather state, the monsoon: it sounds like a storm, greatly reduces sight and hearing, fills everything with
+  mud and bogs vehicles down. All five maps have changing weather: dry season at Bataan, Cabanatuan and Manila, May
+  storms on Corregidor and rain and monsoon on Leyte.
+- Jungle field works: engineers dig foxholes and put up bamboo stockades (at Bataan, Cabanatuan and Leyte), as well as
+  the standard wire, nests and sandbags.
+- Named zones with descriptions on all five maps (you hear them as you enter and with Shift+L): the Mabatang cane
+  fields, the paddies the Rangers crawled across, the Marines' trenches on Corregidor, the Palo rice fields, the breach
+  in the Intramuros wall and the main flags of each battle.
+- A secret place on each map (Abucay church, the plane that distracted the Cabanatuan guards, Quezon's oath at Malinta
+  tunnel, the «I have returned» beach and San Agustín church) and the anniversary of each battle: on that day it comes
+  first in Historical battles.
+- Two chained operations: «The fall of Bataan and Corregidor» (1942, Japan attacks; reinforcements: Japanese Navy
+  bombers against the last P-40s of Bataan) and «I have returned» (1944-45: Leyte, Cabanatuan and Manila, the United
+  States and the guerrillas attack; reinforcements: supporting fighter-bombers against the Japanese mortars in the city).
+- Ranks for USAFFE (those of the 1941 US Army) and for the guerrillas (in Tagalog, from Kawal to Medyor).
+- Two events: the Day of Valor, for the fall of Bataan (9 April), and the anniversary of the Leyte landing (20 October).
+- Five terms in the military glossary: Philippine Scouts, USAFFE, Bataan Death March, bolo and monsoon.
+
+HOW IT IS MADE
+
+STEP 14. THE COMMANDER: datos/comandante.json
+It does not repeat the standard abilities: it only states what changes. As USAFFE and the guerrillas belong to the
+segunda_guerra era, the changes go in «por_nacion» and not in «por_era» (changing the segunda_guerra era would also
+change the standard battles). For each ability (artilleria, humo, reconocimiento, suministros, refuerzos) you write
+what changes: «nombre», «descripcion», numbers such as «coste», «recarga», «retraso», «proyectiles», «radio» or
+«tickets», «arma» (the weapon whose explosion you hear: the guerrilla mortars use mortero_stokes, from the mod itself)
+and «sonido» (the key you hear: motor_p40, motor_camion, radio_estatica, clamor_eeuu, clamor_guerrilla). null removes an
+ability, and a new ability carries «como» (what it does).
+
+STEP 15. THE MONSOON AND THE FIELD WORKS: datos/clima.json and datos/logistica.json
+- clima.json: a new state in «estados», «monzon», with «como»: "tormenta" (it sounds like a storm and covers footsteps
+  like one), «vista» and «oido» (what sight and hearing are multiplied by), «barro», «frena», «nombre» and «aviso» (what
+  is said when it arrives).
+- logistica.json: two field-work types in «obras», «tipos» (fil_pozo_tirador and fil_empalizada_bambu, with their name,
+  cost, seconds, size and sound). Each map says which ones its engineers build with «tipos_obra».
+
+STEP 16. ZONES, SECRETS, ANNIVERSARY AND WEATHER: mapas/*.json
+Each map file has new fields:
+- «zonas»: a list. A zone without «x» and «y» only adds the description to the zones the generator already gives that
+  name (flags and villages), for example {"nombre": "Mabatang", "descripcion": "..."}. A zone with «x», «y» (metres
+  from the corner of the map), «radio» and «ambiente» is a new place, such as the Mabatang cane fields. To find out where the flags
+  are, open the map in the content editor or in the game and pick a point between two of them.
+- «secretos»: [{"tipo": "lugar", "cerca": "<flag name>", "nombre": "...", "texto": "..."}]. The generator puts it a few
+  metres from that flag.
+- «aniversario»: the date of the battle, YYYY-MM-DD.
+- «clima»: {"dinamico": true, "inicial": "...", "estados": {"state": weight, ...}}. The weights say how likely each
+  state is; they can be standard states or the mod's own.
+
+STEP 17. OPERATIONS: operaciones/*.json
+An operation has «id», «orden», «nombre», «guerra», «descripcion», «narracion», «tickets», «batallones» (the
+attacker's attempts), «fases» (each with its «mapa», «nombre», «narracion», «hora» and «clima»; «invertir»: true if
+side A of the operation is side B of that map), «refuerzos» for A and B, «final_A», «final_B» and «bandos». Each
+reinforcement may carry its «sonido» (the key heard when it arrives), «arma» (the explosion), «alfombra» (true: a line
+of bombs; false: impacts around the target), «impactos» and «duracion_s». With «clima_dinamico»: true the weather
+changes during each phase. They are played from the Operations menu.
+
+STEP 18. RANKS, EVENTS AND GLOSSARY: datos/progresion.json, datos/eventos.json and datos/glosario.json
+- progresion.json: «rangos»: each army of the mod with its nine ranks, from lowest to highest (the experience
+  thresholds are the standard ones).
+- eventos.json: «eventos»: a list with «id», «nombre» in both languages, «fecha» (MM-DD), «mapa» and experience
+  «multiplicador». They are added to the standard ones by id.
+- glosario.json: «terminos»: each term with its «id» and its texts in Spanish («termino», «definicion», «ejemplo») and
+  in English («term», «definition», «example»). They are added to the glossary in Learn and help.
+
+STEP 19. TRANSLATING THE NEW TEXTS
+The new Spanish texts (zones, secrets, abilities, weather states, field works and operations) are translated in
+idiomas/en/textos.json; the glossary and events are already written in both languages. Proper names that are the same
+in English (for example Mabatang, Balanga or Tacloban) need no entry.
+
+This mod adds no new sounds or voice lines in 1.4.0: it uses keys that already existed, its own (motor_p40, clamor_guerrilla) and
+standard ones (motor_camion, radio_estatica, clamor_eeuu, motor_bombardero, motor_caza, artilleria_salida).

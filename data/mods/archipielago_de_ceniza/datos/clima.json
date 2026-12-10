@@ -1,0 +1,22 @@
+{
+ "_info": "Estados del tiempo del Archipiélago de Ceniza (1.4.0). «como»: el estado de serie al que suena; «vista» y «oido» multiplican lo que ven y oyen bots y jugador.",
+ "estados": {
+  "lluvia_de_ceniza": {
+   "nombre": "lluvia de ceniza",
+   "como": "niebla",
+   "vista": 0.4,
+   "oido": 0.9,
+   "barro": 0.2,
+   "frena": 0.05,
+   "aviso": "Cae ceniza de la Madre Ceniza: apenas se ve a unos metros, pero se oye todo. Cruje bajo las botas."
+  },
+  "temporal": {
+   "nombre": "temporal",
+   "como": "tormenta",
+   "vista": 0.65,
+   "oido": 0.55,
+   "barro": 0.5,
+   "aviso": "Entra un temporal del sur: el viento y el mar tapan los pasos y los disparos lejanos."
+  }
+ }
+}

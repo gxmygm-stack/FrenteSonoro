@@ -1,0 +1,55 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "v_cu_chi",
+ "orden": 135,
+ "nombre": "Túneles de Cu Chi",
+ "descripcion": "1966. Operación Crimp: soldados buscan la red de túneles bajo los arrozales y la selva al noroeste de Saigón.",
+ "guerra": "vietnam",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "selva",
+ "tamano": 1200,
+ "semilla": 5654,
+ "relieve": 0.2,
+ "num_banderas": 5,
+ "num_pueblos": 3,
+ "vegetacion": 0.9,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "El arrozal",
+  "La aldea de Ben Suc",
+  "El bosque de Ho Bo",
+  "La red de túneles",
+  "El cuartel subterráneo"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Estados Unidos",
+   "nacion": "eeuu_vietnam"
+  },
+  "B": {
+   "nombre": "Viet Cong",
+   "nacion": "viet_cong",
+   "tuneles": 8
+  }
+ },
+ "nombres_pueblos": [
+  "Ben Suc",
+  "Cu Chi",
+  "Phu Hoa"
+ ],
+ "helicopteros": true,
+ "aniversario": "1966-01-08",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "La red de túneles",
+   "nombre": "Una trampilla oculta",
+   "texto": "Kilómetros de túneles con hospitales, cocinas y depósitos bajo la selva."
+  }
+ ]
+}

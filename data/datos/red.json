@@ -1,0 +1,7 @@
+{
+ "formato": 1,
+ "_ayuda": "Red y comunidad. listado: dirección http(s) de un listado público de servidores (vacía: solo se buscan servidores en la red local). Cualquiera puede montar uno con 'servidor.bat --listado' (ver docs/red_y_comunidad.md). puerto_descubrimiento: puerto UDP para encontrar servidores en la red local.",
+ "listado": "",
+ "puerto_descubrimiento": 27961,
+ "voz": {"alcance_cerca_m": 60, "max_paquetes_por_segundo": 40}
+}

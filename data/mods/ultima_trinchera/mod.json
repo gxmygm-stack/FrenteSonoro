@@ -1,0 +1,11 @@
+{
+ "id": "ultima_trinchera",
+ "nombre": "La última trinchera: supervivencia por oleadas",
+ "autor": "Frente Sonoro (mod de ejemplo)",
+ "version": "1.1",
+ "descripcion": "Un modo arcade hecho solo con datos: aguanta oleadas cada vez más duras en cuatro mapas pequeños y cerrados, con un nivel de IA nuevo, más munición y música más rítmica. Viene desactivado: actívalo en este menú.",
+ "licencia": "CC BY 4.0 (datos, textos, sonidos y música generados para este mod). Las voces que se generen con el modelo Phonon: CC BY-NC 4.0.",
+ "activo_por_defecto": false,
+ "requiere_version": "1.4.0",
+ "musica": "sustituir"
+}

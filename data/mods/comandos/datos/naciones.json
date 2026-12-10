@@ -1,0 +1,233 @@
+{
+ "_info": "Tres ejércitos nuevos. Las tablas «armas» y «vehiculos» dicen qué arma o vehículo de serie o del mod sustituye a cada genérico; null: ese ejército no lo tiene en los mapas. La guarnición alemana reutiliza las armas de «alemania».",
+ "comandos_britanicos": {
+  "nombre": "Comandos británicos",
+  "ejercito": "Comandos británicos y SAS",
+  "gentilicio": "comandos",
+  "bando": "aliados",
+  "descripcion": "Comandos del Ejército y de los Royal Marines y el Special Air Service: carabina silenciosa De Lisle, Thompson, cuchillo Fairbairn-Sykes, pistola Welrod, bombas Lewes y el jeep del SAS con Vickers K dobles.",
+  "grito": "clamor_uk",
+  "idioma_gritos": "en",
+  "era": "segunda_guerra",
+  "armas": {
+   "fusil": [
+    "smle_mk3",
+    "lee_enfield_no4"
+   ],
+   "carabina": [
+    "de_lisle"
+   ],
+   "subfusil": [
+    "thompson_uk",
+    "sten_mk2s",
+    "sten_mk2"
+   ],
+   "ametralladora": [
+    "bren"
+   ],
+   "precision": [
+    "lee_enfield_t"
+   ],
+   "pistola": [
+    "colt_m1911_comando",
+    "webley_mk4"
+   ],
+   "pistola_silenciada": [
+    "welrod"
+   ],
+   "cuchillo": [
+    "cuchillo_fairbairn"
+   ],
+   "explosivo": [
+    "bomba_lewes",
+    "mina_lapa"
+   ],
+   "granada": [
+    "mills_36",
+    "gammon_82"
+   ],
+   "antitanque": [
+    "piat"
+   ],
+   "ametralladora_apoyo": [
+    "vickers"
+   ],
+   "mortero": [
+    "mortero_2_pulgadas"
+   ],
+   "ametralladora_vehiculo": [
+    "vickers_k_doble",
+    "vickers_montada"
+   ],
+   "lanzallamas": [],
+   "escopeta": [],
+   "lanzagranadas": [],
+   "claymore": [],
+   "trampa": []
+  },
+  "vehiculos": {
+   "jeep": "jeep_sas",
+   "blindado": null,
+   "tanque": null,
+   "tanque_pesado": null,
+   "caza": null,
+   "bombardero": null,
+   "lancha": "canoa_cockle",
+   "destructor": null,
+   "portaaviones": null,
+   "antiaereo": null,
+   "artilleria": null,
+   "ametralladora_fija": "nido_vickers",
+   "helicoptero": null,
+   "helicoptero_ataque": null,
+   "reactor": null
+  }
+ },
+ "resistencia_noruega": {
+  "nombre": "Resistencia noruega",
+  "ejercito": "Kompani Linge (Compañía Independiente Noruega n.º 1)",
+  "gentilicio": "noruegos",
+  "bando": "aliados",
+  "descripcion": "Noruegos entrenados en Escocia por el SOE que volvían en paracaídas a su país: subfusil Suomi, fusil Krag-Jørgensen, explosivo plástico y esquís para cruzar la meseta helada.",
+  "grito": "clamor_uk",
+  "idioma_gritos": "en",
+  "era": "segunda_guerra",
+  "armas": {
+   "fusil": [
+    "krag_jorgensen"
+   ],
+   "carabina": [
+    "krag_m1912"
+   ],
+   "subfusil": [
+    "suomi_kp31",
+    "sten_mk2",
+    "thompson_uk"
+   ],
+   "ametralladora": [
+    "bren"
+   ],
+   "precision": [
+    "krag_m1923"
+   ],
+   "pistola": [
+    "colt_m1914"
+   ],
+   "pistola_silenciada": [
+    "welrod"
+   ],
+   "cuchillo": [
+    "cuchillo_fairbairn"
+   ],
+   "explosivo": [
+    "carga_808"
+   ],
+   "granada": [
+    "mills_36"
+   ],
+   "antitanque": [
+    "piat"
+   ],
+   "ametralladora_vehiculo": [
+    "vickers_montada"
+   ],
+   "lanzallamas": [],
+   "escopeta": [],
+   "lanzagranadas": [],
+   "claymore": [],
+   "trampa": []
+  },
+  "vehiculos": {
+   "jeep": "esquis_linge",
+   "blindado": null,
+   "tanque": null,
+   "tanque_pesado": null,
+   "caza": null,
+   "bombardero": null,
+   "lancha": "barca",
+   "destructor": null,
+   "portaaviones": null,
+   "antiaereo": null,
+   "artilleria": null,
+   "ametralladora_fija": null,
+   "helicoptero": null,
+   "helicoptero_ataque": null,
+   "reactor": null
+  }
+ },
+ "guarnicion_alemana": {
+  "nombre": "Guarnición alemana",
+  "ejercito": "Tropas alemanas de guarnición",
+  "gentilicio": "alemanes",
+  "bando": "eje",
+  "descripcion": "Centinelas, patrullas con perros y nidos de ametralladora de los puertos, fábricas y aeródromos ocupados. Las mismas armas que la Wehrmacht, pocos vehículos y una doctrina de guardias de puesto.",
+  "grito": "perro_guardian",
+  "idioma_gritos": "de",
+  "era": "segunda_guerra",
+  "armas": {
+   "fusil": [
+    "kar98k"
+   ],
+   "carabina": [
+    "gewehr_43"
+   ],
+   "subfusil": [
+    "mp40"
+   ],
+   "ametralladora": [
+    "stg44",
+    "mg42_ligera"
+   ],
+   "precision": [
+    "kar98k_zf"
+   ],
+   "pistola": [
+    "walther_p38",
+    "luger_p08"
+   ],
+   "pistola_silenciada": [
+    "walther_ppk_s"
+   ],
+   "antitanque": [
+    "panzerschreck",
+    "panzerfaust"
+   ],
+   "granada": [
+    "stielhandgranate"
+   ],
+   "ametralladora_apoyo": [
+    "mg42_apoyo"
+   ],
+   "mortero": [
+    "granatwerfer_34"
+   ],
+   "lanzallamas": [
+    "flammenwerfer_41"
+   ],
+   "ametralladora_vehiculo": [
+    "mg34_montada"
+   ],
+   "escopeta": [],
+   "lanzagranadas": [],
+   "claymore": [],
+   "trampa": []
+  },
+  "vehiculos": {
+   "jeep": "kubelwagen",
+   "blindado": null,
+   "tanque": null,
+   "tanque_pesado": null,
+   "caza": "bf109",
+   "bombardero": "ju87_stuka",
+   "lancha": "lancha_alemana",
+   "destructor": null,
+   "portaaviones": null,
+   "antiaereo": "flak_38",
+   "artilleria": null,
+   "ametralladora_fija": "nido_mg42",
+   "helicoptero": null,
+   "helicoptero_ataque": null,
+   "reactor": null
+  }
+ }
+}

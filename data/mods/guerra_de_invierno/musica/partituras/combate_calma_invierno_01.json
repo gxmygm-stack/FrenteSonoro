@@ -1,0 +1,18 @@
+{
+ "circunstancia": "combate_calma",
+ "nombre": "combate_calma_invierno_01",
+ "descripcion": "La taiga en calma, en re eólico: cuerdas lejanas como viento entre los abetos, arpa en quintas vacías y una trompa que llama a lo lejos.",
+ "tempo": 54,
+ "tonica": 38,
+ "modo": "EOLIO",
+ "compas": 3,
+ "pasos": [
+  ["prog", [[[0, "5"], [0, "5"], [5, "d"], [3, "d"], [0, "5"], [6, "d"], [4, "sus4"], [0, "5"], [3, "d"], [5, "d"], [6, "d"], [0, "5"]]], {"compases_por": 2}],
+  ["capa_pad", [0, 24], {"lo": 50, "hi": 69, "n": 3, "vel": 0.26, "ataque": 2.8, "rel": 2.5}],
+  ["capa_bajo", [0, 24], {"lo": 26, "vel": 0.28, "ataque": 2.0, "rel": 2.0}],
+  ["capa_ostinato", [0, 24, "arpa"], {"lo": 50, "figura": [0, 1, 3], "paso": 1.0, "vel": 0.24, "pan": 0.35}],
+  ["capa_melodia", [6, 12, "trompa", 50, 62], {"vel": 0.26, "estilo": "lento3", "silencio": 0.25, "ataque": 0.5, "rel": 1.2}],
+  ["capa_melodia", [16, 22, "chelos", 47, 60], {"vel": 0.26, "estilo": "lento3", "silencio": 0.3, "ataque": 0.6, "rel": 1.2}]
+ ],
+ "ajustes": {"lp_max": 1800, "sonoridad": -23, "reverb": 0.45, "rt60": 3.0}
+}

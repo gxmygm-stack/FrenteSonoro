@@ -1,0 +1,96 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "gran_guerra_belleau",
+ "orden": 333,
+ "nombre": "El bosque de Belleau",
+ "descripcion": "Junio de 1918. La 4.ª Brigada de Marines cruza un campo de trigo bajo el fuego de las ametralladoras para entrar en un bosque de rocas y árboles rotos que tardará tres semanas en tomar.",
+ "guerra": "primera_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "bocage",
+ "tamano": 1100,
+ "semilla": 1806,
+ "relieve": 0.4,
+ "num_banderas": 7,
+ "num_pueblos": 3,
+ "vegetacion": 0.85,
+ "aviacion": true,
+ "armada": false,
+ "blindados": false,
+ "nombres_banderas": [
+  "Lucy-le-Bocage",
+  "Cota 142",
+  "El campo de trigo",
+  "Linde sur del bosque",
+  "Bosque de Belleau",
+  "Bouresches",
+  "Torcy"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Estados Unidos",
+   "nacion": "gg_eeuu"
+  },
+  "B": {
+   "nombre": "Imperio alemán",
+   "nacion": "gg_alemania"
+  }
+ },
+ "nombres_pueblos": [
+  "Lucy-le-Bocage",
+  "Bouresches",
+  "Belleau"
+ ],
+ "aniversario": "1918-06-06",
+ "tipos_obra": [
+  "trinchera_gg",
+  "alambrada",
+  "caballo_frisa_gg",
+  "nido",
+  "sacos"
+ ],
+ "clima": {
+  "dinamico": true,
+  "estados": {
+   "despejado": 4,
+   "lluvia": 1,
+   "tormenta": 1
+  }
+ },
+ "zonas": [
+  {
+   "nombre": "Lucy-le-Bocage",
+   "descripcion": "El pueblo desde donde salieron los marines estadounidenses hacia el bosque, el 6 de junio de 1918."
+  },
+  {
+   "nombre": "El campo de trigo",
+   "descripcion": "Trigo verde hasta la cintura y ni una cobertura. Las ametralladoras alemanas del linde barren todo el campo."
+  },
+  {
+   "nombre": "Bosque de Belleau",
+   "descripcion": "Un bosque espeso de rocas y barrancos donde los nidos de ametralladora se apoyan unos a otros."
+  },
+  {
+   "nombre": "Bouresches",
+   "descripcion": "Un pueblo al este del bosque que los marines tomaron la primera noche y defendieron durante días."
+  },
+  {
+   "nombre": "El pabellón de caza",
+   "x": 504,
+   "y": 603,
+   "radio": 40,
+   "ambiente": "bosque",
+   "descripcion": "Un pabellón de caza de piedra en el corazón del bosque, que sirvió de puesto de mando y de puesto de socorro."
+  }
+ ],
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Bosque de Belleau",
+   "nombre": "La fuente del bulldog",
+   "texto": "Una fuente del pueblo de Belleau con cabeza de perro. Los marines la relacionan con el apodo de «perros del diablo» que, según la leyenda, les pusieron los alemanes aquí."
+  }
+ ]
+}

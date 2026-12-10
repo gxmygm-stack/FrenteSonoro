@@ -1,0 +1,95 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "ac_caldera_de_brasa",
+ "orden": 304,
+ "nombre": "La Caldera de Brasa",
+ "descripcion": "Una costa de arena negra a los pies del volcán Brasero, con fumarolas, un faro y la batería korvana que domina la bahía.",
+ "guerra": "ceniza",
+ "historico": false,
+ "bioma": "costa",
+ "paisaje": "volcan",
+ "tamano": 1300,
+ "semilla": 3105,
+ "relieve": 0.6,
+ "num_banderas": 6,
+ "num_pueblos": 1,
+ "vegetacion": 0.15,
+ "aviacion": true,
+ "armada": true,
+ "blindados": true,
+ "nombres_banderas": [
+  "La Playa de Arena Negra",
+  "Las Fumarolas",
+  "La Batería del Brasero",
+  "El Faro de Quintal",
+  "El Cráter Viejo",
+  "El Puesto de Mando del Brasero"
+ ],
+ "orden_banderas": true,
+ "nombres_pueblos": [
+  "Brasa"
+ ],
+ "nombre_volcan": "El Brasero",
+ "equipos": {
+  "A": {
+   "nombre": "Liga de las Islas Libres",
+   "nacion": "liga_islas"
+  },
+  "B": {
+   "nombre": "Protectorado de Korvan",
+   "nacion": "korvan"
+  }
+ },
+ "aniversario": "1947-07-30",
+ "tipos_obra": [
+  "sacos",
+  "ac_barricada_redes",
+  "alambrada",
+  "nido"
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "temporal",
+  "estados": {
+   "temporal": 3,
+   "tormenta": 2,
+   "lluvia_de_ceniza": 2,
+   "despejado": 1
+  }
+ },
+ "zonas": [
+  {
+   "nombre": "La Playa de Arena Negra",
+   "descripcion": "Arena volcánica negra que quema al sol. Cada obús del Martillo levanta aquí una columna de agua y arena."
+  },
+  {
+   "nombre": "Las Fumarolas",
+   "descripcion": "Grietas que echan vapor caliente con un siseo continuo. El suelo tiembla un poco bajo los pies."
+  },
+  {
+   "nombre": "La Batería del Brasero",
+   "descripcion": "Los emplazamientos de hormigón del obús Martillo, sobre los acantilados. Mientras dispare, ningún barco llega a la bahía."
+  },
+  {
+   "nombre": "El Faro de Quintal",
+   "descripcion": "Un faro pequeño que lleva el apellido del farero de Salmuera, que lo construyó de joven."
+  },
+  {
+   "nombre": "El polvorín de la batería",
+   "x": 705,
+   "y": 800,
+   "radio": 30,
+   "ambiente": "volcan",
+   "descripcion": "Una cueva cerrada con una puerta de hierro, entre la batería y el cráter, donde Korvan guarda los proyectiles del Martillo."
+  }
+ ],
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "El Cráter Viejo",
+   "nombre": "La campana hundida",
+   "texto": "En el fondo del cráter viejo hay una campana de barco medio enterrada en la escoria. Nadie sabe cómo llegó hasta aquí; los de Brasa dicen que la lanzó el volcán."
+  }
+ ]
+}
