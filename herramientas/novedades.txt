@@ -1,6 +1,3 @@
-Frente Sonoro 1.4.4.
-El juego suena bastante más fuerte: el combate lejano se oye mejor y el volumen general puede pasar del 100 %, hasta el 400 %.
-El sonido 3D funciona con cualquier auricular: si Windows pone los tuyos en 7.1, como los SteelSeries, el juego calcula el sonido envolvente por su cuenta.
-Nuevas opciones en Opciones, Sonido y música: Alcance del sonido y Salida del sonido 3D.
-Arreglado: la baliza ya no repite «Has llegado» sin parar al llegar a un vehículo en los tutoriales.
-Al descargar una actualización, cualquier tecla dice el porcentaje y los megas; Escape la cancela y la próxima vez sigue donde se quedó.
+Frente Sonoro 1.4.5.
+Arreglado: antes de cerrarse para actualizar, el aviso «Todo listo» no se oía. Ahora el juego espera a que tu lector termine de decirlo.
+Al volver a abrirse después de actualizar, el juego te dice a qué versión se ha actualizado y dónde están las novedades.

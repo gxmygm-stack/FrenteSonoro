@@ -4,7 +4,7 @@
 
 Infantería, blindados, aviones, helicópteros y barcos comparten el mismo campo de batalla en la Segunda Guerra Mundial y en la guerra de Vietnam. Todo se juega de oído: sonido binaural, voz por el lector de pantalla, línea braille y ayudas de orientación en cada mecánica.
 
-- **Versión:** 1.4.4
+- **Versión:** 1.4.5
 - **Plataforma:** Windows 10 y 11 de 64 bits, portable (no se instala)
 - **Idiomas:** español e inglés (interfaz, voces grabadas y documentación principal)
 - **Autor:** Héctor J. Benítez Corredera

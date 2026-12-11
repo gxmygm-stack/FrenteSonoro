@@ -114,7 +114,7 @@ def main() -> int:
 		try:
 			from juego.servicios import actualizador as act
 			cfg = act.configuracion_por_defecto(VERSION)
-			msg = act.leer_resultado_anterior(cfg)
+			msg = act.leer_resultado_anterior(cfg) or act.mensaje_tras_actualizar(cfg)
 			if msg:
 				app.voz.decir(msg, False, 2, 30)
 			act.confirmar_arranque(cfg)

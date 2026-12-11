@@ -4,7 +4,7 @@
 
 Infantry, armour, aircraft, helicopters and ships share the same battlefield in the Second World War and the Vietnam War. Everything is played by ear: binaural sound, speech through your screen reader, braille display support and orientation aids for every mechanic.
 
-- **Version:** 1.4.4
+- **Version:** 1.4.5
 - **Platform:** Windows 10 and 11, 64-bit, portable (no installation)
 - **Languages:** Spanish and English (interface, recorded voices and main documentation)
 - **Author:** Héctor J. Benítez Corredera

@@ -1258,6 +1258,17 @@ def limpiar_trabajo(config: Configuracion) -> None:
 			log.debug("No se pudo borrar %s", elemento, exc_info=True)
 
 
+def mensaje_tras_actualizar(config: Configuracion, argumentos: list[str] | None = None) -> str | None:
+	"""En el primer arranque de la versión nueva (el instalador la abre con ``--tras-actualizar``): que el jugador sepa
+	que se ha actualizado. El resultado «correcta» del instalador no sirve para esto: lo escribe después de que esta
+	versión confirme que arranca, y se leería en el arranque siguiente."""
+	if ARGUMENTO_TRAS_ACTUALIZAR not in (sys.argv if argumentos is None else argumentos):
+		return None
+	return _(
+		"Juego actualizado a la versión %(v)s. Las novedades están en el menú principal, en Manual y ayuda, Novedades de esta versión."
+	) % {"v": config.version_actual}
+
+
 def leer_resultado_anterior(config: Configuracion) -> str | None:
 	"""Lee lo que dejó el script y devuelve un mensaje para el usuario (o ``None``).
 
@@ -1280,7 +1291,7 @@ def leer_resultado_anterior(config: Configuracion) -> str | None:
 	estado, version, motivo = datos.get("estado", ""), datos.get("version", "?"), datos.get("motivo", "")
 	log.info("Resultado de la actualización anterior: %s (versión %s, motivo %s)", estado, version, motivo)
 	if estado == "correcta":
-		return None
+		return None                      # el aviso de «actualizado» lo da mensaje_tras_actualizar() en el primer arranque
 	if estado == "revertida":
 		omitir_version(config, version)
 		return _(

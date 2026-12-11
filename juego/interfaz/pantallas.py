@@ -1527,6 +1527,45 @@ class EsperaHilo(Pantalla):
 		pass
 
 
+class EsperaCierre(Pantalla):
+	"""Antes de cerrar para actualizar: deja que el lector termine el aviso (antes se cortaba al cerrar el juego en el
+	mismo instante) y luego lanza el instalador y cierra. Como en Puerto Bravo."""
+	no_pausa = True
+	MINIMO, MAXIMO = 3.0, 12.0
+
+	def __init__(self, app, lanzar):
+		super().__init__(app)
+		self.lanzar = lanzar
+		self.t = 0.0
+		self.hecho = False
+		self.siempre_activa = True
+
+	def actualizar(self, dt):
+		self.t += dt
+		if self.hecho:
+			return
+		hablando = time.monotonic() < getattr(self.app.voz, "ocupada_hasta", 0.0)
+		if self.t >= self.MAXIMO or (self.t >= self.MINIMO and not hablando):
+			self.hecho = True
+			try:
+				self.lanzar()
+			except Exception as e:
+				log.exception("No se pudo lanzar la instalación")
+				self.app.quitar(self)
+				self.app.voz.decir(tr("No se ha podido actualizar: {e}").format(e=e), True)
+				return
+			self.app.salir()
+
+	def tecla(self, ev):
+		pass                                    # ya está todo decidido: ninguna tecla corta el aviso
+
+	def al_entrar(self):
+		pass
+
+	def al_volver(self):
+		pass
+
+
 def megas(n: int) -> str:
 	return str(max(0, round(n / 2 ** 20)))
 
@@ -1588,9 +1627,9 @@ def _resultado_actualizacion(app, r: dict, manual: bool) -> None:
 				else:
 					app.voz.decir(tr("No se ha podido actualizar: {e}").format(e=res["error"]), True)
 				return
-			app.voz.decir(tr("Todo listo. El juego se cerrará, se instalará la versión nueva y se abrirá solo."), True)
-			act.lanzar_sustitucion(res["bat"])
-			app.salir()
+			app.voz.decir(tr("Todo listo. El juego se cierra, se actualiza a la versión {v} y vuelve a abrirse solo en unos segundos. "
+							 "Tus opciones, tu perfil y tus mapas no se tocan.").format(v=info.version), True)
+			app.poner(EsperaCierre(app, lambda: act.lanzar_sustitucion(res["bat"])))
 
 		h = threading.Thread(target=trabajo, daemon=True)
 		h.start()

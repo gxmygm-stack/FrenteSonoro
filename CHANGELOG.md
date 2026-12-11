@@ -2,6 +2,14 @@
 
 Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue la idea de «Keep a Changelog» y las versiones siguen el versionado semántico. Las novedades para jugadores, en lenguaje sencillo, están en data/docs/novedades.html.
 
+## 1.4.5, sin publicar
+
+### Avisos al actualizar (como en Puerto Bravo)
+
+- «Todo listo. El juego se cierra...» no se oía: el juego lo mandaba al lector y se cerraba en el mismo fotograma. Ahora una pantalla de espera (EsperaCierre, juego/interfaz/pantallas.py) deja que el lector termine, como mínimo 3 segundos y como máximo 12, sin que ninguna tecla lo corte, y solo entonces lanza el instalador y cierra. El aviso dice también a qué versión se actualiza y que las opciones, el perfil y los mapas no se tocan.
+- Al volver a abrirse tras actualizar, el juego no decía nada. Ahora dice «Juego actualizado a la versión x. Las novedades están en el menú principal, en Manual y ayuda, Novedades de esta versión.» (actualizador.mensaje_tras_actualizar, con la marca --tras-actualizar que pone el instalador). El resultado «correcta» del instalador no servía: se escribe después de que la versión nueva confirma que arranca y se leería en el arranque siguiente.
+- Pruebas en pruebas/test_145.py.
+
 ## 1.4.4, 2026-12-11
 
 ### Sonido binaural con cualquier dispositivo (informe adjuntos/informe_steelseries_sonido_3d.md, propuesta 4)
