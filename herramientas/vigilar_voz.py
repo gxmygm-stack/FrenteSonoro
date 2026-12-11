@@ -46,8 +46,12 @@ def _problemas(dichos: list[tuple[float, str]]) -> list[str]:
 				break
 	ts = [t for t, _ in dichos]
 	for i in range(len(ts) - MUCHAS + 1):
+		ventana = [t for _, t in dichos[i:i + MUCHAS]]
+		if any(t.startswith(("Aparición", "Apareces", "Te ha abatido")) for t in ventana):
+			continue                                   # caer y volver a aparecer: los menús hablan seguido, es lo normal
 		if ts[i + MUCHAS - 1] - ts[i] <= MUCHAS_VENTANA:
-			out.append(f"avalancha: {MUCHAS} frases en {ts[i + MUCHAS - 1] - ts[i]:.1f} s desde el segundo {ts[i]:.0f}")
+			out.append(f"avalancha: {MUCHAS} frases en {ts[i + MUCHAS - 1] - ts[i]:.1f} s desde el segundo {ts[i]:.0f}: "
+					   + " | ".join(t[:50] for _, t in dichos[i:i + MUCHAS]))
 			break
 	return out
 

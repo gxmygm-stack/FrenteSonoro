@@ -272,6 +272,21 @@ class PantallaJuego(Pantalla):
 			s = min(cerca, key=lambda s: math.dist(s["pos"][:2], pos[:2]))
 			self.grito(clave, s["id"], mi_eq, s["pos"], cada)
 
+	def _aviso_reabastecido(self, e: dict) -> None:
+		"""Las cajas de munición reponen poco a poco: se dice al empezar y al quedar completa, no con cada cargador."""
+		donde = e.get("donde", "")
+		if donde == "kit":
+			self.decir_aviso("muni_kit", tr("Has recogido munición de un caído."), 2.0, 2)
+		elif donde == "propia":
+			self.decir_aviso("muni_propia", tr("Te das munición."), 2.0, 2)
+		elif self.t - getattr(self, "_t_caja", -99) > 20:
+			self.decir_aviso("muni_caja", {"base": tr("Caja de munición de la base: vas recuperando munición."),
+											"bandera": tr("Caja de munición de la bandera: vas recuperando munición."),
+											"suministros": tr("Suministros: vas recuperando munición.")}.get(donde, tr("Vas recuperando munición.")), 2.0, 2)
+		self._t_caja = self.t
+		if e.get("lleno"):
+			self.decir_aviso("muni_llena", tr("Munición completa."), 5.0, 2)
+
 	def decir_aviso(self, clave: str, texto: str, cada: float = 3.0, prioridad: int = 1, interrumpir: bool = False) -> None:
 		"""Un aviso que no se repite antes de «cada» segundos (ni antes del intervalo mínimo de las opciones de avisos)."""
 		if not interrumpir:
@@ -741,7 +756,7 @@ class PantallaJuego(Pantalla):
 			return
 		from .mando import entrada_analogica
 		d = entrada_analogica(mando, ctx, bool(ad.get("torreta")) or (self.mi_vehiculo() is not None and datos.vehiculos().get(self.mi_vehiculo()["tipo"], {}).get("categoria") == "fijo"),
-							  self.cfg.obtener("juego.invertir_cabeceo_avion", False), float(self.cfg.obtener("juego.velocidad_giro", 120)), dt)
+							  bool(self.cfg.obtener("mando.invertir_avion", False)), float(self.cfg.obtener("juego.velocidad_giro", 120)), dt)
 		if not d:
 			return
 		e.disparo = e.disparo or d.get("disparo", False)
@@ -1090,6 +1105,8 @@ class PantallaJuego(Pantalla):
 		elif t == "reparar" and mio:
 			pct = int(100 * e.get("vida", 0) / max(1, e.get("vida_max", 1)))
 			self.decir_aviso("reparo", tr("Reparando: {p} por ciento.").format(p=pct), 2.0, 2)
+		elif t == "reabastecido" and e.get("para") == self.jid:
+			self._aviso_reabastecido(e)
 		elif t == "municion" and e.get("objetivo") == self.jid and not mio:
 			self.decir_aviso("muni", tr("Te dan munición."), 3.0, 2)
 		elif t == "municion" and mio:
@@ -1622,7 +1639,21 @@ class PantallaJuego(Pantalla):
 			b.t_ping = self.t
 			sig = b.siguiente(p, self.t, loc)
 			z = self.mapa.suelo(sig[0], sig[1], p[2])[0] + 1.6 if loc != "aire" else b.destino[2] + 2
-			self.audio.sonar("nav_baliza", (sig[0], sig[1], z), "navegacion", 0.9, ref=12.0, maximo=5000.0)
+			self.audio.sonar("nav_baliza", self.pos_baliza(p, (sig[0], sig[1], z)), "navegacion", 0.9, ref=12.0, maximo=5000.0)
+
+	BALIZA_MAX_M = 18.0
+
+	@classmethod
+	def pos_baliza(cls, oyente, punto) -> tuple:
+		"""Dónde suena el pitido: en la dirección del siguiente punto, pero a 18 metros como mucho. La distancia ya la dice
+		el ritmo del pitido; puesto en el punto de verdad (a cientos de metros en una lancha o un avión), sonaba tan flojo
+		que el motor propio lo tapaba (foro, 1.4.5)."""
+		dx, dy, dz = punto[0] - oyente[0], punto[1] - oyente[1], punto[2] - oyente[2]
+		d = math.sqrt(dx * dx + dy * dy + dz * dz)
+		if d <= cls.BALIZA_MAX_M:
+			return tuple(punto)
+		k = cls.BALIZA_MAX_M / d
+		return (oyente[0] + dx * k, oyente[1] + dy * k, oyente[2] + dz * k)
 
 	def _baliza_automatica(self) -> None:
 		"""Asistencia de navegación 3: si no hay baliza, se pone sola hacia el objetivo (el de la misión o la bandera que

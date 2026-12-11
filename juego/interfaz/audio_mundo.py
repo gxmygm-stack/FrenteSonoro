@@ -263,9 +263,28 @@ class AudioMundo:
 		for k in [k for k in self.pasos if k not in vistos]:
 			del self.pasos[k]
 
+	# El motor y el viento de tu propio vehículo suenan pegados a ti: mientras habla el lector bajan a la mitad (además de
+	# la atenuación general), para que se le entienda al despegar o acelerar (foro, 1.4.5). Sube y baja suave.
+	CABINA_HABLA = 0.5
+
+	def _factor_cabina(self) -> float:
+		import time as _time
+		voz = getattr(self.app, "voz", None)
+		hablando = voz is not None and _time.monotonic() < float(getattr(voz, "ocupada_hasta", 0.0) or 0.0)
+		objetivo = self.CABINA_HABLA if hablando else 1.0
+		ahora = self.t
+		dt = max(0.0, min(0.25, ahora - getattr(self, "_t_cabina", ahora)))
+		self._t_cabina = ahora
+		f = getattr(self, "_f_cabina", 1.0)
+		vel = 1.0 / 0.08 if objetivo < f else 1.0 / 0.5      # baja en unas centésimas, vuelve en medio segundo
+		f += (objetivo - f) * min(1.0, dt * vel)
+		self._f_cabina = f
+		return f
+
 	def _motores(self, estado: dict, yo: dict) -> None:
 		vistos = set()
 		mi_veh = yo.get("vehiculo") if yo else None
+		cabina = self._factor_cabina()
 		for v in estado.get("vehiculos", []):
 			vid = v["id"]
 			tipo = v["tipo"]
@@ -294,21 +313,23 @@ class AudioMundo:
 				ref, maximo, vol = 25.0, 600.0, 0.6
 			if mio:
 				p_rel = (0.0, 0.6, -0.4)
+				vol *= (0.55 if d.get("categoria") == "aire" else 0.7) * cabina    # el avión, a plena potencia, tapaba al lector
 			if not self.motor.sonando(h.get("motor")):
-				h["motor"] = self.motor.reproducir(clave, p_rel if mio else pos, "vehiculos", vol * (0.7 if mio else 1.0), tono, bucle=True, relativo=mio,
+				h["motor"] = self.motor.reproducir(clave, p_rel if mio else pos, "vehiculos", vol, tono, bucle=True, relativo=mio,
 												   ref=ref, maximo=maximo)
 			else:
 				self.motor.mover(h["motor"], p_rel if mio else pos)
-				self.motor.ajustar(h["motor"], vol * (0.7 if mio else 1.0), tono)
+				self.motor.ajustar(h["motor"], vol, tono)
 				s = self.motor.sonidos.get(h["motor"])
 				if s is not None:
 					s.relativo = mio
+			fc = cabina if mio else 1.0
 			if d.get("locomocion") == "oruga":
-				self._bucle_aux(h, "orugas", "orugas", pos, mio, min(1.0, vel / 4) * 0.8, 0.8 + vel / vmax * 0.5)
+				self._bucle_aux(h, "orugas", "orugas", pos, mio, min(1.0, vel / 4) * 0.8 * fc, 0.8 + vel / vmax * 0.5)
 			if d.get("categoria") == "agua":
-				self._bucle_aux(h, "agua", "olas_casco", pos, mio, 0.3 + min(1.0, vel / vmax) * 0.6, 0.9 + vel / vmax * 0.3)
+				self._bucle_aux(h, "agua", "olas_casco", pos, mio, (0.3 + min(1.0, vel / vmax) * 0.6) * fc, 0.9 + vel / vmax * 0.3)
 			if d.get("categoria") == "aire" and mio and not v.get("en_suelo"):
-				self._bucle_aux(h, "viento", "viento_altura", pos, True, min(1.0, vel / vmax) * 0.6, 0.8 + vel / vmax * 0.5)
+				self._bucle_aux(h, "viento", "viento_altura", pos, True, min(1.0, vel / vmax) * 0.45 * fc, 0.8 + vel / vmax * 0.5)
 			if v.get("llamas"):
 				self._bucle_aux(h, "fuego", "vehiculo_llamas", pos, mio, 0.8, 1.0)
 		for vid in [k for k in self.motores if k not in vistos]:
@@ -461,6 +482,13 @@ class AudioMundo:
 			if not mio and 0 < d < 120:
 				self.indicar(tr("DISPARO"), pos)
 
+			if clave == "bomba_suelta":
+				# Soltar una bomba no es un disparo: quien la suelta oye el enganche que se abre; el silbido va con la bomba
+				# mientras cae (_proyectiles) y lo oyen los de tierra, cada vez más cerca. Antes el piloto lo oía dentro de la
+				# cabeza y los de tierra lo oían arriba, en el avión.
+				if mio:
+					self.sonar("cerrojo", None, "efectos", 0.9, 0.6)
+				return
 			if not grande and d > 350:
 				self.sonar("disparo_lejano", pos, "efectos", 1.0, ref=40.0, maximo=1800.0)
 			elif grande and d > 1200:
@@ -516,7 +544,10 @@ class AudioMundo:
 
 				self.sonar("explosion_lejana", pos, "efectos", 1.0, ref=80.0, maximo=6000.0)
 			else:
-				self.sonar(clave, pos, "efectos", 1.0, ref=15.0, maximo=5000.0)
+				# Las bombas y la artillería se oyen mucho más lejos que una granada: con el mismo alcance, desde el avión
+				# la explosión de tu bomba sonaba como un golpe flojo.
+				ref = {"explosion_bomba": 45.0, "explosion_artilleria": 30.0, "explosion_objetivo": 30.0}.get(clave, 15.0)
+				self.sonar(clave, pos, "efectos", 1.0, ref=ref, maximo=5000.0)
 			if d < 70 and not e.get("agua"):
 				self.despues(0.5, "metralla", pos, "efectos", 0.8, 6.0, 120.0)
 		elif t == "vehiculo_destruido":
@@ -596,7 +627,7 @@ class AudioMundo:
 			self.sonar("curar", pos, "efectos", 0.8, ref=2.0, maximo=30.0)
 		elif t == "reparar":
 			self.sonar("reparar", pos, "efectos", 0.8, ref=3.0, maximo=40.0)
-		elif t == "municion":
+		elif t in ("municion", "reabastecido"):
 			self.sonar("municion", pos, "efectos", 0.8, ref=2.0, maximo=30.0)
 		elif t == "carga_colocada":
 			self.sonar("carga_colocar", None, "efectos", 0.8)

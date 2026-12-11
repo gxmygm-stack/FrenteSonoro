@@ -336,17 +336,7 @@ class Mando:
 			for s in sim.soldados.values():
 				if not s.vivo or s.equipo != c["equipo"] or s.vehiculo is not None or distancia(s.pos, c["pos"]) > c["radio"]:
 					continue
-				repuso = False
-				for r in s.ranuras:
-					d = r.datos
-					if d.get("modo") in ("herramienta", "observar", "cuerpo"):
-						continue
-					tope = int(d.get("reserva", 0))
-					if r.reserva < tope:
-						r.reserva = min(tope, r.reserva + max(1, int(d.get("cargador", 1))))
-						repuso = True
-				if repuso:
-					sim.evento("municion", para=s.id, quien=s.id, pos=list(s.pos))
+				sim._reponer_en_caja(s, "suministros")      # el mismo ritmo y los mismos topes que las cajas de la base
 
 	# ------------------------------------------------------------------ el bot comandante
 	def _bot(self, eq: str) -> None:

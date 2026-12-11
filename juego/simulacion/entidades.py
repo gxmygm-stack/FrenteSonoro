@@ -53,10 +53,47 @@ class Ranura:
 	arma: str
 	cargador: int = 0
 	reserva: int = 0
+	tope: int = -1          # reserva máxima propia (las granadas: las de la clase); -1 = la del arma
 
 	@property
 	def datos(self) -> dict:
 		return datos.arma(self.arma)
+
+	@property
+	def maximo(self) -> int:
+		"""La reserva máxima: la que se repone en las cajas, con el médico o recogiendo el equipo de un caído."""
+		return self.tope if self.tope >= 0 else int(self.datos.get("reserva", 0))
+
+	@property
+	def de_un_uso(self) -> bool:
+		"""Granadas, minas y cargas: «cargador» es la que tienes en la mano."""
+		return self.datos.get("modo") in ("lanzar", "colocar", "carga")
+
+	def reponer(self, cuanto: int | None = None) -> bool:
+		"""Suma munición a la reserva sin pasar del máximo. Devuelve True si ha repuesto algo."""
+		if self.datos.get("modo") in ("herramienta", "observar", "cuerpo"):
+			return False
+		if self.de_un_uso and self.cargador <= 0 and self.reserva > 0:
+			self.reserva -= 1
+			self.cargador = 1
+		maximo = self.maximo
+		if self.reserva >= maximo:
+			if self.de_un_uso and self.cargador <= 0:      # sin ninguna en la mano y la reserva llena: una a la mano
+				self.cargador = 1
+				return True
+			return False
+		paso = max(1, int(self.datos.get("cargador", 1))) if cuanto is None else max(1, int(cuanto))
+		self.reserva = min(maximo, self.reserva + paso)
+		if self.de_un_uso and self.cargador <= 0 and self.reserva > 0:
+			self.reserva -= 1
+			self.cargador = 1
+		return True
+
+	@property
+	def llena(self) -> bool:
+		if self.datos.get("modo") in ("herramienta", "observar", "cuerpo"):
+			return True
+		return self.reserva >= self.maximo and (self.cargador > 0 or not self.de_un_uso)
 
 
 def ranuras_de_clase(clase: str, principal: str = "", nacion: str = "") -> list[Ranura]:
@@ -69,7 +106,7 @@ def ranuras_de_clase(clase: str, principal: str = "", nacion: str = "") -> list[
 		d = datos.arma(a)
 		if datos.generico(a) == "granada":
 			n = int(c.get("granadas", 2))
-			out.append(Ranura(a, 1, n - 1))
+			out.append(Ranura(a, 1, n - 1, tope=max(0, n - 1)))
 		else:
 			out.append(Ranura(a, int(d.get("cargador", 0)), int(d.get("reserva", 0))))
 	return out

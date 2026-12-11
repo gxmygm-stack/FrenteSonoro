@@ -4,6 +4,27 @@ Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue
 
 ## 1.4.5, sin publicar
 
+### Munición (foro: «disparo, recargo y la munición sigue igual»)
+
+- Las cajas de munición de la base (50 m) y de las banderas propias (18 m) reponían un cargador de cada arma y una granada cada 2 segundos, sin decir nada: tirabas una granada o recargabas junto a la base y al momento volvía a estar todo, como si la munición no bajara. Ahora reponen un cargador cada 4 segundos y una granada, mina, carga o cohete cada 10, empiezan a contar al llegar, y se dice al empezar («Caja de munición de la base: vas recuperando munición») y al acabar («Munición completa»), con el sonido de la munición (Simulacion._reponer_en_caja).
+- El tope de las granadas al reponer era el del arma (4) y no el de la clase: el reconocimiento, que lleva una, acababa con cuatro. Ranura.tope, Ranura.maximo y Ranura.reponer() (juego/simulacion/entidades.py) son ahora la única forma de reponer: cajas, suministros del comandante, equipo de los caídos y caja del médico.
+- Los suministros del comandante decían «Repartes munición» a quien la recibía, y el equipo de un caído decía dos frases. Ahora todos usan el evento «reabastecido» con su aviso.
+
+### Sonido
+
+- La BAR (y las armas de los mods que usan su sonido) sonaba como una voz que dice «five»: era una grabación de película de los años 30 a 60 (craigsmith, «R12-04-Browning Machine Gun»). Ahora usa la grabación del .308 (Christian.Combrinck, CC0), un 5 % más grave y de 0,9 segundos. Créditos actualizados.
+- Bombas: al soltarla, el piloto oía el silbido de la bomba dentro de la cabeza y los de tierra lo oían arriba, en el avión; el silbido que sigue a la bomba al caer solo llegaba a los enemigos. Ahora el piloto oye el enganche que se abre, y el silbido va con la bomba para todos los que están debajo, de los dos bandos. La explosión de las bombas (y de la artillería) se oye desde mucho más lejos: desde el avión sonaba como un golpe flojo, unos segundos después, al soltar la siguiente.
+- El motor y el viento de tu propio vehículo bajan a la mitad mientras habla el lector, y el motor del avión propio suena algo más bajo: al despegar tapaba al lector.
+- La baliza suena siempre a 18 metros como mucho, en la dirección del siguiente punto (la distancia la da el ritmo): en una lancha o un avión, con el punto a cientos de metros, el motor propio la tapaba.
+
+### Heridos
+
+- Un bot que pulsaba «usar» para otra cosa (subir a un vehículo) junto a un herido grave lo agarraba, y el siguiente «usar» lo soltaba, una y otra vez: «Te arrastran a cubierto», «Te sueltan»... hasta 17 veces seguidas. Ahora un bot solo agarra al herido que ha decidido rescatar (Soldado.agarrar_a, puesto por la doctrina). Lo encontró herramientas/vigilar_voz.py, que ya no cuenta como avalancha caer y volver a aparecer.
+
+### Mando
+
+- Opción nueva «Invertir la palanca del avión» (mando.invertir_avion), aparte de la de las flechas del teclado. Quien ya tenía invertido el avión la conserva invertida.
+
 ### Avisos al actualizar (como en Puerto Bravo)
 
 - «Todo listo. El juego se cierra...» no se oía: el juego lo mandaba al lector y se cerraba en el mismo fotograma. Ahora una pantalla de espera (EsperaCierre, juego/interfaz/pantallas.py) deja que el lector termine, como mínimo 3 segundos y como máximo 12, sin que ninguna tecla lo corte, y solo entonces lanza el instalador y cierra. El aviso dice también a qué versión se actualiza y que las opciones, el perfil y los mapas no se tocan.

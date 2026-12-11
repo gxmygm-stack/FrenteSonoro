@@ -143,6 +143,7 @@ POR_DEFECTO: dict = {
 		"zona_muerta": 0.2,
 		"sensibilidad": 1.0,
 		"invertir_y": False,
+		"invertir_avion": False,          # 1.4.5: la palanca del avión, aparte de las flechas (hacia delante baja el morro)
 		"vibracion": True,
 		"asignacion": {},                 # contexto -> botón -> acción; vacío = la de serie
 		"movimiento_digital": False,      # cruceta para andar y girar, sin palancas (mando adaptativo, pulsadores)
@@ -315,6 +316,12 @@ class Config:
 					if isinstance(valor, (int, float)) and not isinstance(valor, bool) and abs(float(valor) - viejo) < 1e-6:
 						audio[clave] = nuevo                 # (un valor que no es número lo descarta después la validación)
 				audio["volumen_revisado_144"] = True
+			# 1.4.5: la palanca del avión tiene su propia opción. Quien ya había invertido el avión (que también la invertía)
+			# la conserva invertida.
+			mando = leido.get("mando") if isinstance(leido.get("mando"), dict) else None
+			juego_ = leido.get("juego") if isinstance(leido.get("juego"), dict) else None
+			if juego_ is not None and juego_.get("invertir_cabeceo_avion") is True and (mando is None or "invertir_avion" not in mando):
+				leido.setdefault("mando", {})["invertir_avion"] = True
 			self.datos = _mezclar(POR_DEFECTO, leido)
 
 	@staticmethod

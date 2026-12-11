@@ -367,6 +367,7 @@ class Doctrina:
 			else:
 				if distancia(h.pos, s.pos) < 1.8:
 					c.pendiente_usar = True                   # agarrarlo y arrastrarlo
+					s.agarrar_a = h.id
 					c.recoger = None
 				else:
 					self.cmd._fijar(c, ("recoger", rid), (h.pos[0], h.pos[1]))
@@ -1083,6 +1084,7 @@ class Doctrina:
 			return False
 		if distancia(h.pos, s.pos) < 1.8 and s.arrastrando is None:
 			c.pendiente_usar = True                            # agarrarlo
+			s.agarrar_a = h.id
 			c.fase_rescate = "agarrar"
 			return True
 		c.fase_rescate = "ir"

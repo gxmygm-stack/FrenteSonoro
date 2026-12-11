@@ -110,9 +110,18 @@ def usar(sim, s) -> bool:
 		soltar(sim, s)
 		sim.evento("arrastre", quien=s.id, herido=h.id if h else None, estado="suelta", pos=list(s.pos))
 		return True
+	# Un bot solo agarra al herido que ha decidido rescatar (doctrina: rescate o retirada). Antes, cualquier «usar» suyo
+	# junto a un herido (para subir a un vehículo, por ejemplo) lo agarraba y el siguiente lo soltaba, una y otra vez:
+	# «Te arrastran a cubierto», «Te sueltan»... sin parar (vigilar_voz, 1.4.5).
+	objetivo = getattr(s, "agarrar_a", None) if s.es_bot else None
+	if s.es_bot and objetivo is None:
+		return False
+	s.agarrar_a = None
 	c = _conf(sim)
 	mejor, md = None, float(c["distancia_agarrar"])
 	for o in sim.soldados.values():
+		if objetivo is not None and o.id != objetivo:
+			continue
 		if o.id != s.id and o.equipo == s.equipo and o.incapacitado and o.arrastrado_por is None:
 			d = math.dist(o.pos[:2], s.pos[:2])
 			if d < md and abs(o.pos[2] - s.pos[2]) < 1.5:

@@ -711,14 +711,13 @@ def _herramienta(sim: "Simulacion", s: Soldado, arma: str, d: dict) -> None:
 			sim.evento("aviso", para=s.id, texto="nadie_sin_municion")
 			return
 		for r in obj.ranuras:
-			dd = r.datos
-			if dd.get("modo") in ("herramienta", "observar"):
-				continue
-			r.reserva = min(int(dd.get("reserva", 0)) + (1 if datos.generico(r.arma) == "granada" else 0)
-, r.reserva + max(1, int(dd.get("cargador", 1))))
+			r.reponer()
 		if obj is not s:
 			s.puntos += 1
-		sim.evento("municion", quien=s.id, objetivo=obj.id, pos=list(obj.pos))
+		if obj is s:
+			sim.evento("reabastecido", para=s.id, quien=s.id, pos=list(s.pos), donde="propia", lleno=all(r.llena for r in s.ranuras))
+		else:
+			sim.evento("municion", quien=s.id, objetivo=obj.id, pos=list(obj.pos))
 	elif arma == "reparacion":
 		mejor, md = None, 1e9
 		for v in sim.vehiculos.values():
@@ -739,11 +738,7 @@ def _herramienta(sim: "Simulacion", s: Soldado, arma: str, d: dict) -> None:
 
 
 def _le_falta_municion(o: Soldado) -> bool:
-	for r in o.ranuras:
-		dd = r.datos
-		if dd.get("modo") not in ("herramienta", "observar") and r.reserva < int(dd.get("reserva", 0)):
-			return True
-	return False
+	return any(not r.llena for r in o.ranuras)
 
 
 def _aliado_delante(sim, s, alcance, condicion):

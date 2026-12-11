@@ -904,6 +904,9 @@ class MenuMando(Menu):
 			ajuste(tr("Sensibilidad de giro y puntería"), [(v / 100, f"{v} %") for v in (50, 75, 100, 125, 150, 200)], cfg.obtener("mando.sensibilidad"),
 				   lambda v: cfg.poner("mando.sensibilidad", v), tr("Lo deprisa que giras y apuntas con la palanca derecha.")),
 			casilla(tr("Invertir el eje vertical de la mira"), "mando.invertir_y", tr("Palanca derecha arriba baja la mira, como en los simuladores.")),
+			casilla(tr("Invertir la palanca del avión (hacia delante baja el morro)"), "mando.invertir_avion",
+					tr("Como en los simuladores de vuelo: palanca izquierda hacia delante baja el morro y hacia atrás lo sube. Sin marcar, hacia delante "
+					   "lo sube. Es aparte de la opción de las flechas del teclado.")),
 			casilla(tr("Vibración"), "mando.vibracion", tr("El mando vibra al recibir daño o con explosiones cercanas.")),
 			casilla(tr("Vibración como aviso: granada, disparos, daño, vida baja y banderas"), "mando.vibracion_avisos", tr("Patrones de vibración distintos para una granada cerca, disparos, daño, vida baja y banderas.")),
 			casilla(tr("Vibración direccional: vibra más el lado de la amenaza"), "mando.vibracion_direccional", tr("El motor del lado de donde viene la amenaza vibra más fuerte.")),

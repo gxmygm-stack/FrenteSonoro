@@ -640,19 +640,11 @@ class Simulacion:
 		"""Recogida automática: la munición del equipo de un caído cercano, sin cambiar de clase (el equipo desaparece)."""
 		for kid, k in list(self.kits.items()):
 			if distancia(k.pos, s.pos) < 2.5:
-				lleno = True
-				for r in s.ranuras:
-					d = r.datos
-					maximo = int(d.get("reserva", 0))
-					if d.get("modo") in ("herramienta", "observar", "cuerpo") or r.reserva >= maximo:
-						continue
-					lleno = False
-					r.reserva = min(maximo, r.reserva + max(1, int(d.get("cargador", 1))))
-				if lleno:
+				repuesto = [r.reponer() for r in s.ranuras]
+				if not any(repuesto):
 					return
 				del self.kits[kid]
-				self.evento("municion", para=s.id, quien=s.id, pos=list(s.pos))
-				self.evento("aviso", para=s.id, texto="municion_recogida")
+				self.evento("reabastecido", para=s.id, quien=s.id, pos=list(s.pos), donde="kit", lleno=all(r.llena for r in s.ranuras))
 				return
 
 	def companeros_cambiables(self, s: Soldado) -> list:
@@ -987,6 +979,31 @@ class Simulacion:
 			a.ocupante = None
 		armas_sim.explosion(self, v.pos, 8.0, 90.0, 120.0, atacante, "explosion_vehiculo", sin_evento=True, excluir_vehiculo=v.id)
 
+	# Ritmo de las cajas de munición (antes, un cargador y una granada cada 2 segundos y sin decir nada: tirabas una
+	# granada o recargabas junto a la base y al momento volvías a tenerlo todo, como si la munición no bajara).
+	CAJA_CARGADOR_S = 4.0        # un cargador de cada arma de fuego
+	CAJA_UN_USO_S = 10.0         # una granada, mina, carga o cohete
+
+	def _reponer_en_caja(self, s: Soldado, donde: str) -> None:
+		if not hasattr(s, "t_caja"):
+			s.t_caja = {}
+		repuso = False
+		for i, r in enumerate(s.ranuras):
+			if r.llena:
+				continue
+			espera = self.CAJA_UN_USO_S if (r.de_un_uso or int(r.datos.get("cargador", 1)) <= 1) else self.CAJA_CARGADOR_S
+			ultimo = s.t_caja.get(i)
+			if ultimo is None:                       # al llegar a la caja empieza a contar: no da nada al instante
+				s.t_caja[i] = self.t
+				continue
+			if self.t - ultimo >= espera and r.reponer():
+				s.t_caja[i] = self.t
+				repuso = True
+		if repuso and not s.es_bot:
+			self.evento("reabastecido", para=s.id, quien=s.id, pos=list(s.pos), donde=donde, lleno=all(r.llena for r in s.ranuras))
+		if all(r.llena for r in s.ranuras):
+			s.t_caja = {}
+
 	def _reabastecer(self) -> None:
 		"""Las cajas de munición de las bases y de las banderas propias: munición poco a poco a quien está cerca,
 		y reparación lenta de los vehículos aparcados en la base."""
@@ -1001,16 +1018,12 @@ class Simulacion:
 		for s in self.soldados.values():
 			if not s.vivo or s.vehiculo is not None:
 				continue
-			for x, y, r in puntos.get(s.equipo, []):
+			for i, (x, y, r) in enumerate(puntos.get(s.equipo, [])):
 				if math.hypot(s.pos[0] - x, s.pos[1] - y) < r:
-					for rr in s.ranuras:
-						d = rr.datos
-						if d.get("modo") in ("herramienta", "observar"):
-							continue
-						tope = int(d.get("reserva", 0))
-						if rr.reserva < tope:
-							rr.reserva = min(tope, rr.reserva + max(1, int(d.get("cargador", 1))))
+					self._reponer_en_caja(s, "base" if i == 0 and self.mapa.bases.get(s.equipo) else "bandera")
 					break
+			else:
+				s.t_caja = {}                            # lejos de las cajas: al volver, vuelve a empezar a contar
 		for v in self.vehiculos.values():
 			if v.destruido or v.categoria == "fijo" and v.tipo == "portaaviones":
 				continue

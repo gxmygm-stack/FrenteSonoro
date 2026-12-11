@@ -3578,32 +3578,32 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 ## disparo_bar.ogg
 
 - Clave: disparo_bar (Disparo pesado del fusil automático BAR.)
-- Original: R12-04-Browning Machine Gun.wav
-- Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/486042/
+- Original: 308. calliber gun shots
+- Autor: Christian.Combrinck
+- Página: https://freesound.org/people/Christian.Combrinck/sounds/764954/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 1,16, 0,61 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+16,42 dB, pico a -1,50 dBFS).
-- Nota: Su autor la describe como un fusil automático Browning grande (BAR) que dispara como una ametralladora.
+- Cambios: las mismas tomas que disparo_m14, un 5 % más graves, 0,90 segundos con fundido de salida.
+- Nota: 1.4.5: sustituye a la grabación antigua de película (craigsmith, «R12-04-Browning Machine Gun»), que en el juego sonaba como una voz que dice «five». Es un fusil del calibre .308, muy cercano al .30-06 del BAR.
 
 ## disparo_bar__2.ogg
 
 - Clave: disparo_bar (Disparo pesado del fusil automático BAR.)
-- Original: R12-04-Browning Machine Gun.wav
-- Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/486042/
+- Original: 308. calliber gun shots
+- Autor: Christian.Combrinck
+- Página: https://freesound.org/people/Christian.Combrinck/sounds/764954/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 8,13, 0,61 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+16,84 dB, pico a -1,50 dBFS).
-- Nota: Su autor la describe como un fusil automático Browning grande (BAR) que dispara como una ametralladora.
+- Cambios: las mismas tomas que disparo_m14__2, un 5 % más graves, 0,90 segundos con fundido de salida.
+- Nota: 1.4.5: sustituye a la grabación antigua de película (craigsmith, «R12-04-Browning Machine Gun»), que en el juego sonaba como una voz que dice «five». Es un fusil del calibre .308, muy cercano al .30-06 del BAR.
 
 ## disparo_bar__3.ogg
 
 - Clave: disparo_bar (Disparo pesado del fusil automático BAR.)
-- Original: R12-04-Browning Machine Gun.wav
-- Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/486042/
+- Original: 308. calliber gun shots
+- Autor: Christian.Combrinck
+- Página: https://freesound.org/people/Christian.Combrinck/sounds/764954/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 9,33, 0,61 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+21,24 dB, pico a -1,50 dBFS).
-- Nota: Su autor la describe como un fusil automático Browning grande (BAR) que dispara como una ametralladora.
+- Cambios: las mismas tomas que disparo_m14__3, un 5 % más graves, 0,90 segundos con fundido de salida.
+- Nota: 1.4.5: sustituye a la grabación antigua de película (craigsmith, «R12-04-Browning Machine Gun»), que en el juego sonaba como una voz que dice «five». Es un fusil del calibre .308, muy cercano al .30-06 del BAR.
 
 ## disparo_colt.ogg
 

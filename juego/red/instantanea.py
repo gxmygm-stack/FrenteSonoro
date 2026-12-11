@@ -67,7 +67,15 @@ def construir(sim, jugador_id: int) -> dict:
 				 "radio": b.get("radio", 14), "presentes": b.get("presentes", {})} for b in sim.banderas]
 	proy = []
 	for p in sim.proyectiles.values():
-		if p.equipo != yo.equipo and distancia(p.pos, yo.pos) < 400 or datos.generico(p.arma) in ("granada", "explosivo") and distancia(p.pos, yo.pos) < 80:
+		fam = datos.generico(p.arma)
+		if fam in ("granada", "explosivo"):
+			if distancia(p.pos, yo.pos) < 80:
+				proy.append(p.a_dict())
+			continue
+		# Lo que cae del cielo (bombas, obuses, morteros) lo oye todo el que está debajo, sea del bando que sea; lo demás,
+		# solo el del enemigo. Lo tuyo no: el piloto no oye el silbido de su bomba, se aleja hacia el suelo.
+		cae = fam in ("bombas", "bomba_caza", "mortero", "obus_artilleria", "napalm")
+		if p.dueño != yo.id and (p.equipo != yo.equipo or cae) and distancia(p.pos, yo.pos) < (700 if cae else 400):
 			proy.append(p.a_dict())
 	kits = [{"id": k.id, "clase": k.clase, "pos": k.pos} for k in sim.kits.values() if distancia(k.pos, yo.pos) < 25]
 	minas = [{"id": m.id, "pos": m.pos} for m in sim.minas.values() if m.equipo == yo.equipo and distancia(m.pos, yo.pos) < 60]

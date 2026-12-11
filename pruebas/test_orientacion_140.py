@@ -88,6 +88,7 @@ def test_hemorragia_vendaje_y_herido_grave():
 	assert a.vivo and a.incapacitado            # herido grave, no muerto
 	# Un compañero lo agarra y lo arrastra.
 	medico.pos = [a.pos[0] + 1.0, a.pos[1], a.pos[2]]
+	medico.agarrar_a = a.id                      # un bot agarra al herido que ha decidido rescatar (1.4.5)
 	assert heridas.usar(sim, medico)
 	assert a.arrastrado_por == medico.id
 	heridas.curar(sim, a)
