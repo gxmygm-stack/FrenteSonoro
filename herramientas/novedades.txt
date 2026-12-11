@@ -1,4 +1,5 @@
-Frente Sonoro 1.4.2.
-Música nueva en todo el juego y en los mods: 83 piezas orquestales, una para cada situación y cada época.
-Menús, combate en calma, con tensión e intenso, sigilo, aire, mar, victoria y derrota suenan ahora con música real, y cada época de los mods tiene la suya.
-Sigue todo lo de la 1.4.1: Escape vuelve a la partida tras la ayuda y cada arma suena siempre igual.
+Frente Sonoro 1.4.3.
+Delante y detrás se distinguen mejor: lo que suena a tu espalda llega más apagado. Y arriba y abajo también, con un toque de tono.
+Los dos realces se ajustan en Opciones, Sonido y música, Mezcla, oídos y propagación.
+El tipo de cabeza (HRTF) se elige ahora también en Opciones, Sonido y música, y el sonido binaural funciona aunque tus auriculares sean USB 7.1 o Windows esté en sonido envolvente.
+Y funciona también en ordenadores antiguos, con procesadores anteriores a 2010.

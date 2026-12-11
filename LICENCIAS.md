@@ -28,7 +28,7 @@ Simple DirectMedia Layer 2, incluida en pygame-ce, junto con sus bibliotecas de 
 
 ## NumPy
 
-NumPy 2.5.4. Cálculo numérico para el relieve de los mapas y el audio. Licencia BSD de 3 cláusulas; algunas partes incluidas tienen licencias 0BSD, MIT, zlib y CC0.
+NumPy 2.5.4. Cálculo numérico para el relieve de los mapas y el audio. Licencia BSD de 3 cláusulas; algunas partes incluidas tienen licencias 0BSD, MIT, zlib y CC0. El juego compilado lleva dos copias de la misma versión: la oficial de PyPI (lib\numpy) y otra compilada sin exigencias de procesador para equipos antiguos (lib_antiguo\numpy, de terceros\numpy_antiguo), con la misma licencia.
 
 ## soundfile y libsndfile
 

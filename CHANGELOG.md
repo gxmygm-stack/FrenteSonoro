@@ -2,6 +2,21 @@
 
 Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue la idea de «Keep a Changelog» y las versiones siguen el versionado semántico. Las novedades para jugadores, en lenguaje sencillo, están en data/docs/novedades.html.
 
+## 1.4.3, 2026-12-11
+
+### Procesadores antiguos: las dos numpy (como en Puerto Bravo)
+
+- La numpy oficial exige un procesador con las instrucciones de x86-64-v2 (SSE4.2, SSSE3, POPCNT...); en uno anterior Windows cerraba el juego con el código 0xC000001D. El juego compilado lleva ahora dos: lib\numpy, la oficial, y lib_antiguo\numpy, la misma versión compilada sin exigencias (-Dcpu-baseline=none, sin BLAS), que sigue usando las instrucciones modernas cuando las hay.
+- juego/nucleo/procesador.py pregunta a Windows qué instrucciones hay (IsProcessorFeaturePresent) antes de cargar numpy y elige; si la elegida no carga, prueba la otra, y si no carga ninguna lo dice en voz alta y en un cuadro y se cierra con normalidad. Lo usan el juego, el servidor y el editor. FRENTESONORO_NUMPY=antigua u oficial fuerza una para probar.
+- La rueda está en terceros/numpy_antiguo (la misma de Puerto Bravo, numpy 2.5.4 para Python 3.15); la compilación la coloca con herramientas/poner_numpy_antiguo.py y arranca el juego compilado también con ella forzada. Solo hay que rehacerla si cambia numpy o Python: herramientas/compilar_numpy_antiguo.bat (necesita Visual Studio con C++).
+
+### Sonido 3D (a raíz de lo que contaron los primeros jugadores en el foro de La Sala de Juegos)
+
+- Con «HRTF binaural» activado, el juego pide a OpenAL Soft salida estéreo para auriculares (channels = stereo, stereo-mode = headphones en data/config/alsoft_frente.ini). Con auriculares USB «7.1» o Windows en sonido envolvente, OpenAL sacaba sonido envolvente sin HRTF: delante y detrás sonaban casi igual y no se podía cambiar el tipo de cabeza.
+- Realce de detrás (audio.realce_detras, medio de fábrica): lo que suena a la espalda llega con menos agudos y algo más bajo, como con la oreja de verdad.
+- Realce de arriba y abajo (audio.realce_altura, suave de fábrica): variación pequeña del tono según la altura de cada sonido.
+- «Tipo de cabeza (HRTF)» también en Opciones, Sonido y música, y el juego dice por qué no hay sonido binaural cuando no lo hay (estado ALC_HRTF_STATUS_SOFT).
+
 ## 1.4.2, 2026-12-10
 
 ### Música

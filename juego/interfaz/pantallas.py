@@ -438,6 +438,9 @@ def menu_opciones(app) -> None:
 			ajuste(tr("Motor de sonido"), [("auto", tr("automático")), ("openal", tr("envolvente binaural con OpenAL")), ("estereo", tr("estéreo sencillo"))],
 				   cfg.obtener("audio.motor"), poner("audio.motor"), tr("El envolvente distingue delante y detrás con auriculares. Se aplica al volver a abrir el juego.")),
 			casilla(tr("HRTF binaural"), "audio.hrtf", tr("Desactívalo si usas altavoces. Se aplica al volver a abrir el juego.")),
+			Opcion(lambda: tr("Tipo de cabeza (HRTF): {h}").format(h=nombre_hrtf(app.motor.hrtf_actual()) if app.motor.hrtf_actual() else tr("no disponible") + ": " + app.motor.motivo_hrtf()),
+				   lambda: app.poner(MenuHRTF(app)),
+				   tr("Cada persona oye la dirección de forma distinta según la forma de su cabeza y sus orejas. Aquí eliges entre ocho perfiles: escuchas un sonido que da la vuelta a tu cabeza con cada uno y te quedas con el que mejor te sitúa delante y detrás. Se cambia al momento, sin volver a abrir el juego.")),
 			casilla(tr("Bajar los efectos mientras habla la voz"), "audio.atenuar_al_hablar", tr("Mientras habla la voz, los disparos, motores y el ambiente bajan un poco para que la entiendas bien.")),
 			casilla(tr("Sonidos tapados por paredes y relieve"), "audio.oclusion", tr("Lo que está detrás de una pared o de una colina suena más apagado, como en la realidad. Ayuda a saber si hay algo en medio.")),
 			casilla(tr("Decir también de dónde vienen los disparos"), "audio.apoyo_verbal_direccion", tr("Apoyo verbal para quien no distingue bien la dirección de los sonidos.")),
@@ -777,7 +780,13 @@ def _opciones_mezcla(app) -> list:
 			   tr("Sube o baja lo que suena por el oído izquierdo. A diferencia del equilibrio, no mueve los sonidos de sitio.")),
 		ajuste(tr("Volumen del oído derecho"), ganancia, float(cfg.obtener("audio.ganancia_derecha_db", 0.0)), poner("audio.ganancia_derecha_db"),
 			   tr("Sube o baja lo que suena por el oído derecho. A diferencia del equilibrio, no mueve los sonidos de sitio.")),
-		Opcion(lambda: tr("HRTF: {h}").format(h=nombre_hrtf(app.motor.hrtf_actual()) if app.motor.hrtf_actual() else tr("no disponible")),
+		ajuste(tr("Realce de detrás"), [(0.0, tr("sin realce")), (0.25, tr("suave")), (0.5, tr("medio")), (0.8, tr("fuerte"))],
+			   float(cfg.obtener("audio.realce_detras", 0.5)), poner("audio.realce_detras"),
+			   tr("Lo que suena a tu espalda llega más apagado, con menos agudos, como pasa con la oreja de verdad. Ayuda mucho a distinguir delante y detrás, que con auriculares se confunden fácilmente. Si aun así te cuesta, súbelo; si lo de detrás te suena demasiado sordo, bájalo.")),
+		ajuste(tr("Realce de arriba y abajo"), [(0.0, tr("sin realce")), (0.03, tr("suave")), (0.06, tr("fuerte"))],
+			   float(cfg.obtener("audio.realce_altura", 0.03)), poner("audio.realce_altura"),
+			   tr("Lo que está por encima de ti suena una pizca más agudo y lo que está por debajo, más grave: un avión sobre tu cabeza o un enemigo en el piso de abajo. El sonido envolvente apenas marca la altura con muchos auriculares; esto la hace notar. El cambio es tan pequeño que cada arma se sigue reconociendo.")),
+		Opcion(lambda: tr("Tipo de cabeza (HRTF): {h}").format(h=nombre_hrtf(app.motor.hrtf_actual()) if app.motor.hrtf_actual() else tr("no disponible") + ": " + app.motor.motivo_hrtf()),
 			   lambda: app.poner(MenuHRTF(app)),
 			   tr("El perfil de cabeza con que se calcula el sonido envolvente. Ábrelo para escuchar cada uno dando la vuelta a tu cabeza y quedarte con el que mejor te sitúa delante y detrás.")),
 	]
@@ -1072,11 +1081,11 @@ class MenuLaboratorio(Menu):
 		ops = [Opcion(tr("Recorrido guiado: ocho direcciones y tres alturas"), self._recorrido, tr("Suena un tono desde cada dirección y se dice cuál es.")),
 			   Opcion(tr("Prueba: adivina la dirección"), lambda: app.poner(PruebaDireccion(app)), tr("Diez sonidos desde direcciones al azar. Tú eliges de dónde vienen.")),
 			   Opcion(tr("Distancias: cerca, media y lejos"), self._distancias, tr("La misma señal desde muy cerca hasta muy lejos, para aprender cómo cambia el sonido con la distancia.")),
-			   Opcion(tr("Elegir el HRTF: tu perfil de cabeza"), lambda: app.poner(MenuHRTF(app)),
+			   Opcion(tr("Elegir el tipo de cabeza (HRTF)"), lambda: app.poner(MenuHRTF(app)),
 					  tr("Prueba cada perfil de sonido envolvente con un sonido que da la vuelta a tu cabeza y guarda el que mejor te sitúe delante y detrás.")),
 			   Opcion(tr("Señales de orientación"), lambda: app.poner(MenuAprenderSonidos(app, solo_grupo="Orientación (señales fijas)")),
 					  tr("Las señales fijas que te orientan: baliza, radar, puertas, escaleras, bordes y tonos de puntería. Intro hace sonar cada una.")),
-			   Opcion(lambda: tr("Motor: {m}, binaural {b}").format(m=app.motor.nombre, b=tr("sí") if app.motor.binaural else tr("no")), None,
+			   Opcion(lambda: tr("Motor: {m}, binaural {b}").format(m=app.motor.nombre, b=tr("sí") if app.motor.binaural else tr("no") + " (" + app.motor.motivo_hrtf() + ")"), None,
 					  tr("Solo informa: el motor de sonido en uso y si da sonido envolvente. Se cambia en Opciones, Sonido y música."))]
 		super().__init__(app, tr("Laboratorio de sonido 3D"), ops, intro=tr("Ponte auriculares."))
 		self._cola = []
@@ -1130,7 +1139,7 @@ class MenuHRTF(Menu):
 	def _ops(self):
 		ayuda_carpeta = tr("Puedes añadir otros HRTF: copia archivos .mhr en la carpeta data, hrtf del juego y vuelve a abrirlo. Hay bases libres de HRTF medidos, como SADIE II, que se convierten a .mhr con la herramienta makemhr de OpenAL Soft.")
 		if not self.lista:
-			return [Opcion(tr("No disponible: hace falta el motor envolvente con OpenAL y el HRTF binaural activado en Opciones, Sonido."), None, ayuda_carpeta)]
+			return [Opcion(tr("No disponible: {m}.").format(m=self.app.motor.motivo_hrtf() or tr("hace falta el motor envolvente con OpenAL y el HRTF binaural activado en Opciones, Sonido")), None, ayuda_carpeta)]
 		n = len(self.lista)
 		ops = []
 		for i, h in enumerate(self.lista):
@@ -1150,7 +1159,8 @@ class MenuHRTF(Menu):
 	def _probar(self, h):
 		def f():
 			if not self.app.motor.elegir_hrtf(h):
-				self.decir(tr("No se ha podido poner ese HRTF."))
+				m = self.app.motor.motivo_hrtf()
+				self.decir(tr("No se ha podido poner ese HRTF.") + (" " + tr("Motivo: {m}.").format(m=m) if m else ""))
 				return
 			self.decir(tr("{h}. Escucha el giro. ¿Lo oyes bien delante y detrás?").format(h=nombre_hrtf(h)))
 			self._giro(hablar=False)

@@ -15,6 +15,7 @@ Pasos:
 """
 import hashlib
 import json
+import os
 import shutil
 import subprocess
 import sys
@@ -99,11 +100,15 @@ def probar_servidor():
 def probar_juego():
 	exe = SALIDA / "FrenteSonoro.exe"
 	informe = SALIDA / "data" / "logs" / "autoprueba.txt"
-	r = subprocess.run([str(exe), "--autoprueba"], cwd=SALIDA, timeout=300)
-	texto = informe.read_text(encoding="utf-8") if informe.exists() else "sin informe"
-	print("  ", texto.replace(chr(10), "; ")[:400])
-	if r.returncode != 0 or not texto.endswith("OK"):
-		raise SystemExit("El juego compilado no pasa la autoprueba")
+	# Dos veces: con la numpy que elige el juego y forzando la de procesadores antiguos, que tiene que arrancar igual.
+	for numpy, esperada in (("", "oficial"), ("antigua", "antigua")):
+		informe.unlink(missing_ok=True)
+		entorno = dict(os.environ, FRENTESONORO_NUMPY=numpy) if numpy else {k: v for k, v in os.environ.items() if k != "FRENTESONORO_NUMPY"}
+		r = subprocess.run([str(exe), "--autoprueba"], cwd=SALIDA, timeout=300, env=entorno)
+		texto = informe.read_text(encoding="utf-8") if informe.exists() else "sin informe"
+		print("  ", texto.replace(chr(10), "; ")[:400])
+		if r.returncode != 0 or not texto.endswith("OK") or f"numpy={esperada}" not in texto:
+			raise SystemExit(f"El juego compilado no pasa la autoprueba (numpy {esperada})")
 	shutil.rmtree(SALIDA / "data" / "logs", ignore_errors=True)
 	shutil.rmtree(SALIDA / "data" / "config", ignore_errors=True)
 	shutil.rmtree(SALIDA / "data" / "temp", ignore_errors=True)
@@ -159,6 +164,8 @@ def main():
 		shutil.rmtree(SALIDA)
 	ejecutar([sys.executable, "setup_cx.py", "build_exe"])
 	arreglar_abi3t()
+	paso("numpy para procesadores antiguos")
+	ejecutar([sys.executable, str(RAIZ / "herramientas" / "poner_numpy_antiguo.py"), str(SALIDA)])
 	paso("Datos")
 
 	copiar_data()

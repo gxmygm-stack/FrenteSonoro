@@ -75,6 +75,8 @@ POR_DEFECTO: dict = {
 		"mezcla_ducking": 0.75,           # cuánto baja lo menos importante cuando suena lo crítico (0 a 1)
 		"mezcla_limitador": True,         # limitador de picos en la salida
 		"hrtf_nombre": "",                # HRTF elegido en el laboratorio; vacío: el de serie de OpenAL Soft
+		"realce_detras": 0.5,             # 1.4.3: lo de detrás suena más apagado, para distinguir delante y detrás (0 a 0.8)
+		"realce_altura": 0.03,            # 1.4.3: tono algo más agudo arriba y más grave abajo (0 a 0.06)
 		"eq_izquierdo_db": 0.0,           # agudos del oído izquierdo: positivo realza, negativo suaviza (dB)
 		"eq_derecho_db": 0.0,
 		"ganancia_izquierda_db": 0.0,     # volumen de cada oído (dB)

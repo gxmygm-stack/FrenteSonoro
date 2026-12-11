@@ -79,6 +79,8 @@ class App:
 		m.rango = c.obtener("audio.rango_dinamico", "normal")
 		m.volumen_alertas = float(c.obtener("audio.volumen_alertas", 1.0))
 		m.simplificar = bool(c.obtener("audio.simplificar_mezcla", False))
+		m.realce_detras = float(c.obtener("audio.realce_detras", 0.5))
+		m.realce_altura = float(c.obtener("audio.realce_altura", 0.03))
 		m.eq_modo = c.obtener("audio.ecualizacion", "plana")
 		m.eq_db = float(c.obtener("audio.realce_db", 6.0))
 		motor_audio.configurar(self)              # 1.4.0: ducking, limitador, HRTF, ajuste por oído, propagación y supresión
@@ -113,7 +115,7 @@ class App:
 
 		if clave.startswith("audio.volumen") or clave in ("audio.atenuar_al_hablar", "audio.mono", "audio.tono_senales", "audio.atenuacion_voz",
 
-														"audio.balance", "audio.rango_dinamico", "audio.simplificar_mezcla"):
+														"audio.balance", "audio.rango_dinamico", "audio.simplificar_mezcla", "audio.realce_detras", "audio.realce_altura"):
 
 			self.aplicar_volumenes()
 			if clave == "audio.volumen_musica":

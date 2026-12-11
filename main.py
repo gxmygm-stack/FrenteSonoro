@@ -16,6 +16,9 @@ def autoprueba() -> int:
 	partida con bots y escribe el resultado en data/logs/autoprueba.txt. La usa la compilación."""
 	import os
 	os.environ.setdefault("SDL_VIDEODRIVER", "dummy")
+	from juego.nucleo import procesador
+	if not procesador.preparar():
+		return 1
 	from juego.interfaz import app as modulo_app
 	from juego.interfaz.voz import Voz
 	from juego.nucleo import rutas
@@ -48,7 +51,7 @@ def autoprueba() -> int:
 			app.motor.general = 0.0
 		if arranque > 20:
 			raise RuntimeError(f"El juego tarda demasiado en arrancar: {arranque:.1f} s")
-		resultado = [f"arranque={arranque:.1f}s", "firma=ok", f"motor={app.motor.nombre}", f"binaural={app.motor.binaural}", f"sonidos_que_faltan={len(app.banco.faltan)}",
+		resultado = [f"arranque={arranque:.1f}s", f"numpy={procesador.estado['numpy']}", "firma=ok", f"motor={app.motor.nombre}", f"binaural={app.motor.binaural}", f"sonidos_que_faltan={len(app.banco.faltan)}",
 
 					 f"voces={len(app.voces.disponibles)}", f"vivo={j.yo.get('vivo')}", f"t={j.f.sim.t:.1f}", "OK"]
 		app.cerrar()
@@ -69,6 +72,11 @@ def main() -> int:
 	registro.iniciar(logging.INFO)
 	log = registro.log("main")
 	log.info("Arranca %s %s con Python %s", NOMBRE, VERSION, sys.version.split()[0])
+	from juego.nucleo import procesador
+	if not procesador.preparar():                          # numpy oficial o la de procesadores antiguos, antes de cargarla
+		procesador.avisar_incompatible(log)
+		return 1
+	log.info("Procesador: %s", procesador.resumen())
 	try:
 		from juego.interfaz.app import App
 		from juego.interfaz.pantallas import MenuPrincipal, buscar_actualizaciones

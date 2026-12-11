@@ -39,6 +39,7 @@ import numpy as np
 
 from ..mundo import geometria as geo
 from ..nucleo import registro, rutas
+from ..nucleo.i18n import tr
 from .mezcla import Mezcla
 
 log = registro.log("audio")
@@ -53,7 +54,7 @@ RESERVADAS_NAV = 8
 class Sonido:
 	"""Un sonido en marcha."""
 	__slots__ = ("id", "clave", "pos", "categoria", "volumen", "tono", "bucle", "relativo", "ref", "maximo", "fuente", "t0", "duracion",
-				 "oclusion", "vivo", "prioridad", "_g", "_rel", "seguir", "bus", "_g0", "_fin", "robado", "_hf", "_lf", "_ge")
+				 "oclusion", "vivo", "prioridad", "_g", "_rel", "seguir", "bus", "_g0", "_fin", "robado", "_hf", "_lf", "_ge", "_te")
 
 	def __init__(self, sid, clave, pos, categoria, volumen, tono, bucle, relativo, ref, maximo, duracion, bus=None, prioridad=None):
 		self.id = sid
@@ -74,6 +75,7 @@ class Sonido:
 		self.prioridad = PRIORIDAD.get(categoria, 1) if prioridad is None else prioridad
 		self._g = 0.0
 		self._rel = (0.0, 1.0, 0.0)
+		self._te = 1.0            # factor de tono por la altura (realce de arriba y abajo)
 		self.seguir = None
 		self.bus = bus
 		self._g0 = 0.0            # ganancia antes del bus (para saber qué suena y para el tope de voces)
@@ -150,6 +152,8 @@ class MotorAudio:
 		self.mezcla = Mezcla()              # bus de prioridades, ducking, limitador, supresión y ajuste por oído
 		self.propagador = None              # propagacion.Propagador del mapa de la partida; lo pone el sonido del mundo
 		self.propagacion = True             # opción audio.propagacion
+		self.realce_detras = 0.5            # 1.4.3: lo de detrás suena más apagado (0 nada, 0.8 mucho); ayuda a distinguir delante y detrás
+		self.realce_altura = 0.03           # 1.4.3: lo de arriba algo más agudo y lo de abajo más grave (variación del tono)
 		self.eq_en_carga = None             # motor estéreo: el ajuste de agudos por oído que llevan los sonidos cargados
 		self._app = None                    # para bajar la música con el ducking (lo pone configurar)
 		self._sup_sid: dict = {}
@@ -346,6 +350,16 @@ class MotorAudio:
 			mk = 1.0 / lf
 		elif db < 0:
 			hf *= 10 ** (db / 20.0)
+		# Realces de dirección: con un HRTF genérico delante y detrás se confunden y arriba y abajo apenas se notan.
+		dd = math.sqrt(rel[0] ** 2 + rel[1] ** 2 + rel[2] ** 2)
+		s._te = 1.0
+		if dd > 0.3 and s.pos is not None:
+			detras = max(0.0, -rel[1] / dd)                # 0 delante o al lado, 1 justo detrás
+			if detras and self.realce_detras:
+				hf *= 1.0 - self.realce_detras * detras    # como la oreja: de atrás llegan menos agudos
+				g *= 1.0 - 0.2 * self.realce_detras * detras
+			if self.realce_altura:
+				s._te = 1.0 + self.realce_altura * (rel[2] / dd)
 		if s._fin is not None:
 			f *= max(0.0, 1.0 - (time.monotonic() - s._fin) / 0.04)
 		if s.robado:
@@ -404,6 +418,10 @@ class MotorAudio:
 
 	def elegir_hrtf(self, nombre: str) -> bool:
 		return False
+
+	def motivo_hrtf(self) -> str:
+		"""Por qué no hay HRTF (para decírselo al jugador), o «» si lo hay."""
+		return tr("hace falta el motor envolvente con OpenAL (Opciones, Sonido y música, Motor de sonido)")
 
 	def poner_limitador(self, activo: bool) -> bool:
 		return False
@@ -567,7 +585,7 @@ def carpeta_hrtf():
 	return rutas.data() / "hrtf"
 
 
-def preparar_config_openal() -> str:
+def preparar_config_openal(estereo: bool = False) -> str:
 	"""Escribe data/config/alsoft_frente.ini para que OpenAL Soft busque HRTF también en data/hrtf y lo señala con
 	ALSOFT_CONF, que OpenAL Soft lee al cargarse (por eso va antes de cargar la DLL). Si el jugador ya tiene su propio
 	ALSOFT_CONF, se respeta. Devuelve la ruta usada o «»."""
@@ -578,6 +596,10 @@ def preparar_config_openal() -> str:
 		ini = rutas.config() / "alsoft_frente.ini"
 		texto = ("# Lo escribe Frente Sonoro al arrancar (juego/audio/motor.py). No hace falta tocarlo.\n[general]\n"
 				 f"hrtf-paths = {carpeta.as_posix()},\ndefault-hrtf = {HRTF_DE_SERIE}\n")
+		if estereo:
+			# El HRTF solo funciona con salida estéreo: con auriculares USB «7.1» o Windows en 5.1, OpenAL Soft sacaría
+			# sonido envolvente sin HRTF y delante y detrás sonarían casi igual. Se fuerza estéreo para auriculares.
+			texto += "channels = stereo\nstereo-mode = headphones\n"
 		if not ini.exists() or ini.read_text(encoding="utf-8") != texto:
 			ini.write_text(texto, encoding="utf-8")
 		os.environ["ALSOFT_CONF"] = str(ini)
@@ -587,8 +609,8 @@ def preparar_config_openal() -> str:
 		return ""
 
 
-def _cargar_al(ruta: str):
-	preparar_config_openal()
+def _cargar_al(ruta: str, estereo: bool = False):
+	preparar_config_openal(estereo)
 	al = ctypes.CDLL(ruta)
 	vp, ci, cu, cf = ctypes.c_void_p, ctypes.c_int, ctypes.c_uint, ctypes.c_float
 	firmas = {
@@ -643,7 +665,8 @@ class MotorOpenAL(MotorAudio):
 	def _leer_estado(self) -> None:
 		v = ctypes.c_int(0)
 		self.al.alcGetIntegerv(self.dev, ALC_HRTF_STATUS_SOFT, 1, ctypes.byref(v))
-		self.binaural = v.value == 1
+		self.hrtf_estado = v.value
+		self.binaural = v.value in (1, 3, 4)          # activado, obligado o auriculares detectados
 
 	def hrtfs(self) -> list[str]:
 		"""Los HRTF que ofrece OpenAL Soft: el de serie y los .mhr de data/hrtf (y de %AppData%\\openal\\hrtf)."""
@@ -660,6 +683,15 @@ class MotorOpenAL(MotorAudio):
 	def _indice_hrtf(self, nombre: str) -> int:
 		lista = self.hrtfs()
 		return lista.index(nombre) if nombre in lista else (lista.index(HRTF_DE_SERIE) if HRTF_DE_SERIE in lista else -1)
+
+	def motivo_hrtf(self) -> str:
+		if self.binaural:
+			return ""
+		if not self._hrtf_pedido:
+			return tr("está desactivado en Opciones, Sonido y música, HRTF binaural")
+		return {2: tr("la configuración de OpenAL Soft del equipo lo impide (archivo alsoft.ini)"),
+				5: tr("la salida de sonido de Windows no es estéreo: pon tus auriculares como estéreo en la configuración de sonido de Windows y vuelve a abrir el juego")
+				}.get(getattr(self, "hrtf_estado", 0), tr("OpenAL Soft no lo ha podido activar con este dispositivo de sonido"))
 
 	def hrtf_actual(self) -> str:
 		if not getattr(self.al, "con_hrtf", False) or not self.binaural:
@@ -703,7 +735,7 @@ class MotorOpenAL(MotorAudio):
 		ruta = ruta_dll()
 		if not ruta:
 			raise OSError("No se encuentra soft_oal.dll")
-		self.al = _cargar_al(ruta)
+		self.al = _cargar_al(ruta, estereo=bool(hrtf))
 		al = self.al
 		self.dev = al.alcOpenDevice(None)
 		if not self.dev:
@@ -821,7 +853,7 @@ class MotorOpenAL(MotorAudio):
 			x = 0.0
 		al.alSource3f(f, AL_POSITION, x, z, -y)
 		al.alSourcef(f, AL_GAIN, s._g)
-		al.alSourcef(f, AL_PITCH, max(0.25, min(4.0, s.tono)))
+		al.alSourcef(f, AL_PITCH, max(0.25, min(4.0, s.tono * s._te)))
 		fl = self.filtros.get(f)
 		if fl:
 			hf = max(0.02, min(1.0, (1.0 - 0.85 * s.oclusion) * s._hf))
@@ -1013,7 +1045,7 @@ class MotorEstereo(MotorAudio):
 		x, y, _ = s._rel
 		d = math.hypot(x, y) or 1.0
 		pan = 0.0 if self.mono else max(-1.0, min(1.0, x / d))
-		g = s._g * (0.72 if y < 0 else 1.0)
+		g = s._g * (1.0 - (0.28 + 0.3 * self.realce_detras) * min(1.0, -y / d) if y < 0 else 1.0)
 		a = (pan + 1) * math.pi / 4
 		gi, gd = self.mezcla.ganancia_oido               # ganancia de cada oído, exacta en estéreo
 		c.set_volume(min(1.0, g * math.cos(a) * gi), min(1.0, g * math.sin(a) * gd))

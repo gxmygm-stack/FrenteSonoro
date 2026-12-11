@@ -4,7 +4,7 @@
 
 Infantería, blindados, aviones, helicópteros y barcos comparten el mismo campo de batalla en la Segunda Guerra Mundial y en la guerra de Vietnam. Todo se juega de oído: sonido binaural, voz por el lector de pantalla, línea braille y ayudas de orientación en cada mecánica.
 
-- **Versión:** 1.4.2
+- **Versión:** 1.4.3
 - **Plataforma:** Windows 10 y 11 de 64 bits, portable (no se instala)
 - **Idiomas:** español e inglés (interfaz, voces grabadas y documentación principal)
 - **Autor:** Héctor J. Benítez Corredera
@@ -68,7 +68,7 @@ No hay instalación: tus opciones, perfiles y partidas se guardan en la carpeta 
 
 ## Requisitos
 
-- Windows 10 u 11 de 64 bits. No hace falta Python: el juego compilado lo lleva dentro.
+- Windows 10 u 11 de 64 bits. No hace falta Python: el juego compilado lo lleva dentro. Funciona también en equipos antiguos: si el procesador no tiene las instrucciones modernas, el juego usa una biblioteca de cálculo preparada para él.
 - Auriculares. Con altavoces se juega, pero se pierde parte de la información espacial.
 - Un lector de pantalla (NVDA, JAWS, Narrador...) o, si no hay, la voz de Windows (SAPI 5).
 - Opcional: mando de Xbox, PlayStation, Nintendo o compatible, línea braille y micrófono para el chat de voz.
@@ -88,7 +88,8 @@ No hay instalación: tus opciones, perfiles y partidas se guardan en la carpeta 
 ### Sonido
 
 - Sonido 3D binaural con OpenAL Soft: con auriculares distingues delante y detrás, arriba y abajo. Hay respaldo estéreo y mono.
-- Ocho perfiles HRTF para elegir el que mejor encaje con tus oídos: el de serie, tres calculados por el proyecto y cuatro medidos de la base SADIE II de la Universidad de York.
+- Realces de dirección ajustables: lo de detrás suena más apagado y lo de arriba algo más agudo, para no confundir delante con detrás ni arriba con abajo.
+- Ocho perfiles HRTF (tipos de cabeza) para elegir el que mejor encaje con tus oídos: el de serie, tres calculados por el proyecto y cuatro medidos de la base SADIE II de la Universidad de York.
 - Pack de grabaciones reales CC0 de serie, con el autor y el origen de cada archivo acreditados. Son 467 sonidos en el catálogo y no falta ninguno.
 - Cada arma suena siempre igual, para que la reconozcas por el oído, con una variación de tono casi imperceptible. Quien prefiera variedad puede activar «Tomas distintas en cada disparo».
 - Física del sonido: el sonido viaja a 343 m/s (la bala que pasa se oye antes que el disparo lejano), oclusión, propagación por puertas, brechas y esquinas, reverberación por paisaje, y disparos y explosiones lejanos.
@@ -360,6 +361,17 @@ Las voces se generan por idioma. Guía completa: [docs/traducir.md](docs/traduci
 4. Crea la versión en GitHub con la etiqueta `vx.y.z` y adjunta **los dos archivos**, `FrenteSonoro-x.y.z.zip` y `version.json`. El actualizador descarga el ZIP desde la misma dirección que el manifiesto.
 
 La clave privada vive solo en `herramientas\claves` y nunca se sube al repositorio. La pública está en `CLAVES_PUBLICAS_ED25519` de `juego/servicios/actualizador.py`. Si el repositorio cambia de nombre, basta con cambiar `REPOSITORIO_GITHUB` en `juego/__init__.py`.
+
+### Procesadores antiguos: las dos numpy
+
+La numpy oficial (2.4 en adelante) exige un procesador con las instrucciones de x86-64-v2 (SSE4.2, SSSE3, POPCNT y demás). En uno anterior, cargarla hace que Windows cierre el programa con el código 0xC000001D. Para Python 3.15 no hay ruedas de numpy anteriores a esa exigencia, así que el juego compilado lleva dos:
+
+- `lib\numpy`: la oficial de PyPI, para los procesadores actuales.
+- `lib_antiguo\numpy`: la misma versión, compilada sin exigencias con `-Dcpu-baseline=none` y sin BLAS. Sigue usando las instrucciones modernas cuando el procesador las tiene, porque las elige al arrancar.
+
+`juego/nucleo/procesador.py` pregunta a Windows qué instrucciones hay (`IsProcessorFeaturePresent`) antes de importar numpy y pone delante la carpeta que toca. Si la elegida no carga, prueba la otra; si no carga ninguna, el juego lo dice en voz alta y se cierra con normalidad. La variable de entorno `FRENTESONORO_NUMPY=antigua` (u `oficial`) fuerza una, para probar.
+
+La rueda para procesadores antiguos está en `terceros/numpy_antiguo`, lista para usar: `compilar.bat` la coloca en la compilación con `herramientas/poner_numpy_antiguo.py` y arranca el juego compilado también con ella. Solo hay que rehacerla si cambia la versión de numpy o la de Python, con `herramientas\compilar_numpy_antiguo.bat`, que necesita Visual Studio con las herramientas de C++. Es el mismo sistema que usa Puerto Bravo.
 
 ## Contribuir
 

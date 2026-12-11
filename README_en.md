@@ -4,7 +4,7 @@
 
 Infantry, armour, aircraft, helicopters and ships share the same battlefield in the Second World War and the Vietnam War. Everything is played by ear: binaural sound, speech through your screen reader, braille display support and orientation aids for every mechanic.
 
-- **Version:** 1.4.2
+- **Version:** 1.4.3
 - **Platform:** Windows 10 and 11, 64-bit, portable (no installation)
 - **Languages:** Spanish and English (interface, recorded voices and main documentation)
 - **Author:** Héctor J. Benítez Corredera
@@ -70,7 +70,7 @@ The interface is in Spanish by default; choose English in Options, General, Lang
 
 ## Requirements
 
-- Windows 10 or 11, 64-bit. Python is not needed: the compiled game includes it.
+- Windows 10 or 11, 64-bit. Python is not needed: the compiled game includes it. It also runs on old computers: if the processor lacks the modern instructions, the game uses a maths library prepared for it.
 - Headphones. You can play with speakers, but you lose part of the spatial information.
 - A screen reader (NVDA, JAWS, Narrator...) or, if there is none, the Windows voice (SAPI 5).
 - Optional: an Xbox, PlayStation, Nintendo or compatible controller, a braille display and a microphone for voice chat.
@@ -90,7 +90,8 @@ The interface is in Spanish by default; choose English in Options, General, Lang
 ### Sound
 
 - Binaural 3D sound with OpenAL Soft: with headphones you can tell front from back and up from down. Stereo and mono fallbacks are included.
-- Eight HRTF profiles to pick the one that best fits your ears: the default one, three computed by the project and four measured from the University of York's SADIE II database.
+- Adjustable direction cues: sounds behind you are duller and sounds above a little higher, so front is not confused with back nor up with down.
+- Eight HRTF profiles (head types) to pick the one that best fits your ears: the default one, three computed by the project and four measured from the University of York's SADIE II database.
 - A real CC0 recordings pack by default, with the author and source of every file credited. There are 467 sounds in the catalogue and none is missing.
 - Each weapon always sounds the same, so you can recognise it by ear, with an almost imperceptible change of pitch. If you prefer variety, turn on "Different takes on each shot".
 - Sound physics: sound travels at 343 m/s (a passing bullet is heard before the distant shot), occlusion, propagation through doors, breaches and corners, reverb by landscape, and distant gunfire and explosions.
@@ -364,6 +365,17 @@ Voices are generated per language. Full guide: [docs/traducir.md](docs/traducir.
 4. Create the GitHub release with the tag `vx.y.z` and attach **both files**, `FrenteSonoro-x.y.z.zip` and `version.json`. The updater downloads the ZIP from the same address as the manifest.
 
 The private key lives only in `herramientas\claves` and is never committed. The public key is in `CLAVES_PUBLICAS_ED25519` in `juego/servicios/actualizador.py`. If the repository is renamed, just change `REPOSITORIO_GITHUB` in `juego/__init__.py`.
+
+### Old processors: the two numpy builds
+
+The official numpy (2.4 onwards) requires a processor with the x86-64-v2 instructions (SSE4.2, SSSE3, POPCNT and so on). On an older one, loading it makes Windows close the program with code 0xC000001D. There are no numpy wheels for Python 3.15 without that requirement, so the compiled game ships two:
+
+- `lib\numpy`: the official one from PyPI, for current processors.
+- `lib_antiguo\numpy`: the same version, compiled with no requirements using `-Dcpu-baseline=none` and no BLAS. It still uses modern instructions when the processor has them, because it chooses them at startup.
+
+`juego/nucleo/procesador.py` asks Windows which instructions are available (`IsProcessorFeaturePresent`) before importing numpy and puts the right folder first. If the chosen one fails to load, it tries the other; if neither loads, the game says so aloud and closes normally. The environment variable `FRENTESONORO_NUMPY=antigua` (or `oficial`) forces one, for testing.
+
+The wheel for old processors is in `terceros/numpy_antiguo`, ready to use: `compilar.bat` places it in the build with `herramientas/poner_numpy_antiguo.py` and also starts the compiled game with it. It only needs rebuilding if the numpy or Python version changes, with `herramientas\compilar_numpy_antiguo.bat`, which needs Visual Studio with the C++ tools. It is the same system Puerto Bravo uses.
 
 ## Contributing
 

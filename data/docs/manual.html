@@ -863,7 +863,8 @@
 <li>Música activada o no.</li>
 <li>Pack de sonidos (ver <a href="packs.html">la guía de packs</a>). De fábrica, «Grabaciones reales (CC0)»; los sonidos sintetizados por el juego están en la lista como «Sonidos generados». Los mods pueden traer más packs.</li>
 <li>Motor de sonido: automático, envolvente binaural con OpenAL o estéreo sencillo (al volver a abrir). El automático usa OpenAL si funciona y, si no, el estéreo.</li>
-<li>HRTF binaural: desactívalo si usas altavoces (al volver a abrir).</li>
+<li>HRTF binaural: desactívalo si usas altavoces (al volver a abrir). Activado, el juego pide a Windows salida estéreo para auriculares, que es la única con la que funciona el sonido binaural, aunque tus auriculares sean USB «7.1» o Windows esté en sonido envolvente.</li>
+<li>Tipo de cabeza (HRTF): dice el perfil de cabeza en uso (o por qué no hay sonido binaural) y abre la elección de cabeza (ver el <a href="#laboratorio">laboratorio</a>). Se cambia al momento.</li>
 <li>Bajar los efectos mientras habla la voz.</li>
 <li>Sonidos tapados por paredes y relieve (oclusión).</li>
 <li>Decir también de dónde vienen los disparos.</li>
@@ -891,7 +892,9 @@
 <li><strong>Supresión</strong>: cuando te pasan balas cerca, los disparos y el ambiente se apagan (como si te taparas los oídos) y se oyen tu respiración y tu latido; vuelve a la normalidad en unos segundos. Desactivada, poca, media (de fábrica), bastante o mucha. La voz, los avisos y las señales no se apagan nunca. Los perfiles de audición reducida la traen desactivada, y los de un oído, tranquilo, memoria, infantil y primera vez, baja.</li>
 <li><strong>Agudos del oído izquierdo</strong> y <strong>Agudos del oído derecho</strong>: de menos 12 a más 12 decibelios. Más realza los agudos de ese oído (pérdida de audición en los agudos); menos los suaviza. Se suma a la ecualización general. Con auriculares y sonido envolvente, cada sonido toma el ajuste del lado del que viene (uno de frente, la media de los dos); con el motor estéreo es exacto para cada oído.</li>
 <li><strong>Volumen del oído izquierdo</strong> y <strong>Volumen del oído derecho</strong>: de menos 12 a más 6 decibelios. A diferencia del equilibrio, no mueve los sonidos de sitio.</li>
-<li><strong>HRTF</strong>: dice el perfil de cabeza en uso y abre «Elegir el HRTF» (ver el <a href="#laboratorio">laboratorio</a>).</li>
+<li><strong>Realce de detrás</strong>: lo que suena a tu espalda llega más apagado, con menos agudos, como con la oreja de verdad; ayuda a distinguir delante y detrás. Sin realce, suave, medio (de fábrica) o fuerte.</li>
+<li><strong>Realce de arriba y abajo</strong>: lo que está por encima suena una pizca más agudo y lo de abajo más grave, para notar la altura (un avión sobre ti, un enemigo en el piso de abajo). Sin realce, suave (de fábrica) o fuerte; cada arma se sigue reconociendo.</li>
+<li><strong>Tipo de cabeza (HRTF)</strong>: dice el perfil de cabeza en uso y abre su elección (ver el <a href="#laboratorio">laboratorio</a>). Si no hay sonido binaural, dice el motivo.</li>
 </ul>
 <h3>Juego y ayudas</h3>
 <ul>
@@ -984,7 +987,7 @@
 <li><strong>Recorrido guiado</strong>: suena un tono desde ocho direcciones y tres alturas, y se dice cuál es cada una.</li>
 <li><strong>Prueba: adivina la dirección</strong>: diez sonidos desde direcciones al azar; eliges de dónde vienen. Al final se dicen los aciertos y se guardan en tu perfil. Si fallas mucho delante y detrás, revisa que llevas auriculares y que el HRTF está activado, o activa el apoyo verbal de dirección.</li>
 <li><strong>Distancias</strong>: el mismo sonido muy cerca, cerca, a media distancia, lejos y muy lejos.</li>
-<li><strong>Elegir el HRTF: tu perfil de cabeza</strong>: el HRTF es cómo calcula el juego el sonido envolvente según llegue de delante, de detrás, de arriba o de un lado; cada cabeza oye distinto. Pulsa Intro en uno («HRTF 1 de 4: predeterminado, medido en una persona») y sonará un golpe que da una vuelta a tu cabeza, empezando delante y girando hacia la derecha. Escucha si lo oyes bien delante y detrás, prueba los demás y elige «Guardar el HRTF en prueba» con el que mejor te sitúe; se pondrá solo cada vez que abras el juego. Si sales sin guardar, vuelve el que tenías. De serie hay cuatro: el predeterminado de OpenAL Soft (medido en una persona real) y tres calculados con un modelo de cabeza pequeña, mediana y grande. Puedes añadir otros: copia archivos <code>.mhr</code> en la carpeta <code>data\hrtf</code> y vuelve a abrir el juego (lo explica el archivo <code>LEEME.txt</code> de esa carpeta). Solo funciona con el motor envolvente con OpenAL y el HRTF activado.</li>
+<li><strong>Elegir el tipo de cabeza (HRTF)</strong>: el HRTF es cómo calcula el juego el sonido envolvente según llegue de delante, de detrás, de arriba o de un lado; cada cabeza oye distinto. Pulsa Intro en uno («HRTF 1 de 4: predeterminado, medido en una persona») y sonará un golpe que da una vuelta a tu cabeza, empezando delante y girando hacia la derecha. Escucha si lo oyes bien delante y detrás, prueba los demás y elige «Guardar el HRTF en prueba» con el que mejor te sitúe; se pondrá solo cada vez que abras el juego. Si sales sin guardar, vuelve el que tenías. De serie hay ocho: el predeterminado de OpenAL Soft (medido en una persona real), tres calculados con un modelo de cabeza pequeña, mediana y grande, y cuatro medidos de la base SADIE II (dos cabezas artificiales y dos personas). Puedes añadir otros: copia archivos <code>.mhr</code> en la carpeta <code>data\hrtf</code> y vuelve a abrir el juego (lo explica el archivo <code>LEEME.txt</code> de esa carpeta). Solo funciona con el motor envolvente con OpenAL y el HRTF activado; si no se puede, el juego dice el motivo.</li>
 <li><strong>Señales de orientación</strong>: las señales fijas del juego.</li>
 <li>La última línea dice el motor de sonido y si es binaural.</li>
 </ul>
@@ -1176,7 +1179,8 @@
 <h2 id="problemas">Solución de problemas</h2>
 <ul>
 <li><strong>El juego no habla</strong>: comprueba que tu lector de pantalla está funcionando, o activa «Usar la voz de Windows» en Opciones, General, y vuelve a abrir el juego. Comprueba que la ventana del juego tiene el foco.</li>
-<li><strong>No distingo delante de detrás</strong>: usa auriculares bien puestos (izquierdo en la oreja izquierda), comprueba en Opciones, Sonido y música, que el motor es automático u OpenAL y que el HRTF está activado, y haz el recorrido del laboratorio. Si aun así cuesta, activa el apoyo verbal de dirección.</li>
+<li><strong>No distingo delante de detrás</strong>: usa auriculares bien puestos (izquierdo en la oreja izquierda), comprueba en Opciones, Sonido y música, que el motor es automático u OpenAL y que el HRTF está activado, y haz el recorrido del laboratorio. Prueba otro tipo de cabeza en el laboratorio y sube el «Realce de detrás» en Opciones, Sonido y música, Mezcla, oídos y propagación. Si aun así cuesta, activa el apoyo verbal de dirección.</li>
+<li><strong>No distingo arriba de abajo</strong>: con muchos auriculares el sonido envolvente apenas marca la altura. Sube el «Realce de arriba y abajo» a fuerte.</li>
 <li><strong>No suena nada o suena raro</strong>: prueba el motor «estéreo sencillo» y vuelve a abrir el juego. Si un sonido de un pack falla, vuelve al pack de serie.</li>
 <li><strong>No se abre el juego</strong>: aparece un aviso y el motivo queda en data\logs\sesion.log.</li>
 <li><strong>No puedo unirme a un servidor</strong>: comprueba la dirección y el puerto, que el servidor está en marcha, que el cortafuegos de Windows deja pasar el programa y, por Internet, que el puerto TCP está abierto en el router del servidor. Si el servidor dice que la versión de protocolo es distinta, actualiza el juego.</li>

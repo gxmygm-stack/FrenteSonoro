@@ -21,10 +21,13 @@ import time
 
 def main(argv=None) -> int:
 	from juego import NOMBRE, VERSION
-	from juego.mundo import catalogo
-	from juego.nucleo import registro
-	from juego.red.protocolo import PUERTO
+	from juego.nucleo import procesador, registro
 	registro.iniciar(logging.INFO, "servidor")
+	if not procesador.preparar():                          # numpy oficial o la de procesadores antiguos, antes de cargarla
+		procesador.avisar_incompatible(registro.log("servidor"))
+		return 1
+	from juego.mundo import catalogo
+	from juego.red.protocolo import PUERTO
 	p = argparse.ArgumentParser(description=f"Servidor dedicado de {NOMBRE} {VERSION}")
 	p.add_argument("--puerto", type=int, default=None, help=f"Puerto TCP (por defecto {PUERTO}; con --listado, 27970)")
 	p.add_argument("--mapas", default="", help="Identificadores de mapa separados por comas (por defecto, todos los de serie)")

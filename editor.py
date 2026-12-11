@@ -32,6 +32,10 @@ def principal() -> int:
 		return 1
 	import logging
 	log = logging.getLogger("frente.editor")
+	from juego.nucleo import procesador
+	if not procesador.preparar():                          # numpy oficial o la de procesadores antiguos, antes de cargarla
+		procesador.avisar_incompatible(log)
+		return 1
 	try:
 		from editor.app import main
 		return main()
