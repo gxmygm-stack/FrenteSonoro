@@ -44,7 +44,9 @@ class App:
 		self.voz = Voz(sapi=self.cfg.obtener("general.voz_sapi"), muda=pruebas)
 		self.voz.detalle = self.cfg.obtener("general.detalle_voz", "normal")
 		self.teclado = Teclado(self.cfg)
-		self.motor = motor_audio.crear(self.cfg.obtener("audio.motor", "auto"), self.cfg.obtener("audio.hrtf", True), nulo=pruebas)
+		medir = os.environ.get("FRENTESONORO_MEDIR_VOLUMEN") == "1"      # herramientas/medir_volumen.py: OpenAL de verdad, sin sonar
+		self.motor = motor_audio.crear(self.cfg.obtener("audio.motor", "auto"), self.cfg.obtener("audio.hrtf", True), nulo=pruebas and not medir,
+									   salida="medicion" if medir else os.environ.get("FRENTESONORO_SALIDA_3D") or self.cfg.obtener("audio.salida_3d", "auto"))
 		self.aplicar_volumenes()
 		self.banco = Banco(self.motor, self.cfg.obtener("audio.pack_sonidos", "serie"))
 		self.banco.armas_variadas = bool(self.cfg.obtener("audio.tomas_variadas_armas", False))
@@ -68,7 +70,7 @@ class App:
 	def aplicar_volumenes(self) -> None:
 		c = self.cfg
 		m = self.motor
-		m.general = c.obtener("audio.volumen_general", 0.9)
+		m.general = c.obtener("audio.volumen_general", 1.0)
 		for cat, clave in (("efectos", "volumen_efectos"), ("ambiente", "volumen_ambiente"), ("vehiculos", "volumen_vehiculos"),
 						   ("navegacion", "volumen_navegacion"), ("interfaz", "volumen_interfaz")):
 			m.volumenes[cat] = c.obtener(f"audio.{clave}", 0.8)
@@ -80,6 +82,7 @@ class App:
 		m.volumen_alertas = float(c.obtener("audio.volumen_alertas", 1.0))
 		m.simplificar = bool(c.obtener("audio.simplificar_mezcla", False))
 		m.realce_detras = float(c.obtener("audio.realce_detras", 0.5))
+		m.alcance = str(c.obtener("audio.alcance", "normal"))
 		m.realce_altura = float(c.obtener("audio.realce_altura", 0.03))
 		m.eq_modo = c.obtener("audio.ecualizacion", "plana")
 		m.eq_db = float(c.obtener("audio.realce_db", 6.0))
@@ -115,7 +118,7 @@ class App:
 
 		if clave.startswith("audio.volumen") or clave in ("audio.atenuar_al_hablar", "audio.mono", "audio.tono_senales", "audio.atenuacion_voz",
 
-														"audio.balance", "audio.rango_dinamico", "audio.simplificar_mezcla", "audio.realce_detras", "audio.realce_altura"):
+														"audio.balance", "audio.rango_dinamico", "audio.simplificar_mezcla", "audio.realce_detras", "audio.realce_altura", "audio.alcance"):
 
 			self.aplicar_volumenes()
 			if clave == "audio.volumen_musica":

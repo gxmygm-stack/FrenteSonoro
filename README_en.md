@@ -4,7 +4,7 @@
 
 Infantry, armour, aircraft, helicopters and ships share the same battlefield in the Second World War and the Vietnam War. Everything is played by ear: binaural sound, speech through your screen reader, braille display support and orientation aids for every mechanic.
 
-- **Version:** 1.4.3
+- **Version:** 1.4.4
 - **Platform:** Windows 10 and 11, 64-bit, portable (no installation)
 - **Languages:** Spanish and English (interface, recorded voices and main documentation)
 - **Author:** Héctor J. Benítez Corredera
@@ -90,6 +90,8 @@ The interface is in Spanish by default; choose English in Options, General, Lang
 ### Sound
 
 - Binaural 3D sound with OpenAL Soft: with headphones you can tell front from back and up from down. Stereo and mono fallbacks are included.
+- Binaural sound works with any headphones: if Windows only allows 7.1 output (USB gaming headsets, SteelSeries Sonar...), the game computes the 3D sound itself and delivers it in stereo.
+- Loudness measured like an action game (about -18 LUFS in combat), with master volume up to 400% and adjustable sound range.
 - Adjustable direction cues: sounds behind you are duller and sounds above a little higher, so front is not confused with back nor up with down.
 - Eight HRTF profiles (head types) to pick the one that best fits your ears: the default one, three computed by the project and four measured from the University of York's SADIE II database.
 - A real CC0 recordings pack by default, with the author and source of every file credited. There are 467 sounds in the catalogue and none is missing.
@@ -229,6 +231,8 @@ When it starts, the game checks for a new version. Before installing it, it chec
 - installs without touching your data;
 - rolls back if the new version does not start.
 
+While it downloads, any key tells you how it is going ("42 percent: 180 of 430 megabytes") and Escape cancels it; next time it carries on where it stopped.
+
 It never installs an older or unsigned version. In Options, Updates, you choose where to look (the game server, GitHub or both) or turn checking off.
 
 ## Help and documentation for players
@@ -324,6 +328,8 @@ All tools run without a window or sound. Run them from the project folder with `
 | `herramientas\resolver_tutoriales.py` | A robot completes the seven tutorials with their real conditions |
 | `herramientas\probar_generadores.py` | Generates 30 maps and 15 missions and checks they are playable |
 | `herramientas\probar_red.py [--voz --exe ...]` | Dedicated server with four clients, reconnection, garbage messages and voice chat |
+| `herramientas\vigilar_voz.py` | Plays tutorials, campaigns, missions, battles and mods testing the route beacon and warns if the screen reader repeats phrases non-stop |
+| `herramientas\medir_volumen.py [--escena] [--comparar]` | Real loudness (LUFS, ITU-R BS.1770) of a game or a fixed scene, computed with OpenAL without playing |
 | `herramientas\verificar_docs.py` | Links, anchors and keys in the documentation |
 | `herramientas\i18n.py comprobar --idioma en` | Untranslated texts and broken placeholders |
 | `herramientas\generar_sonidos.py --comprobar` | That no catalogue sound is missing |

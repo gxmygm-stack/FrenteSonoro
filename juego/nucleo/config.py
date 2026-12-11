@@ -40,8 +40,8 @@ POR_DEFECTO: dict = {
 	"audio": {
 		"motor": "auto",                  # auto, openal (HRTF) o estereo
 		"hrtf": True,
-		"volumen_general": 0.9,
-		"volumen_efectos": 0.9,
+		"volumen_general": 1.0,           # 1.4.4: puede pasar del 100 % (hasta 400 %); antes, 0.9
+		"volumen_efectos": 1.0,
 		"volumen_ambiente": 0.6,
 		"volumen_vehiculos": 0.8,
 		"volumen_navegacion": 1.0,
@@ -50,13 +50,16 @@ POR_DEFECTO: dict = {
 		"musica_activa": True,
 		"pack_sonidos": "real_cc0",       # las grabaciones reales; «serie» son los sonidos generados
 		"pack_revisado_13": True,         # ya se pasó al pack real por defecto de la 1.3.0
+		"volumen_revisado_144": True,     # ya se subieron los volúmenes de fábrica de la 1.4.4
+		"alcance": "normal",              # 1.4.4: realista, normal o lejos: desde dónde se oyen armas y vehículos
+		"salida_3d": "auto",              # 1.4.4: auto, directa o juego (el HRTF lo calcula el juego y sale por SDL)
 
 		"atenuar_al_hablar": True,
 		"apoyo_verbal_direccion": False,  # decir también «a tu izquierda» en los avisos de amenaza
 		"mono": False,
 		"oclusion": True,
 		"tono_senales": 1.0,              # tono de las señales de navegación (menos de 1: más graves, para pérdida de agudos)
-		"atenuacion_voz": 0.5,            # cuánto bajan los efectos mientras habla la voz (0 nada, 1 silencio)
+		"atenuacion_voz": 0.25,           # cuánto bajan los efectos mientras habla la voz (0 nada, 1 silencio); 1.4.4: antes 0.5
 		"balance": 0.0,                   # de -1 (todo a la izquierda) a 1 (todo a la derecha)
 		"ecualizacion": "plana",          # plana, realzar_agudos o suavizar_agudos
 		"realce_db": 6.0,                 # cuánto realza o suaviza los agudos (2 a 6 kHz), de 0 a 12 dB
@@ -305,6 +308,13 @@ class Config:
 				audio["pack_sonidos"] = "real_cc0"
 			if audio is not None:
 				audio["pack_revisado_13"] = True
+			# 1.4.4: el juego sonaba bajo. A quien tenía los valores de fábrica antiguos se le suben una sola vez.
+			if audio is not None and not audio.get("volumen_revisado_144"):
+				for clave, viejo, nuevo in (("volumen_general", 0.9, 1.0), ("volumen_efectos", 0.9, 1.0), ("atenuacion_voz", 0.5, 0.25)):
+					valor = audio.get(clave, viejo)
+					if isinstance(valor, (int, float)) and not isinstance(valor, bool) and abs(float(valor) - viejo) < 1e-6:
+						audio[clave] = nuevo                 # (un valor que no es número lo descarta después la validación)
+				audio["volumen_revisado_144"] = True
 			self.datos = _mezclar(POR_DEFECTO, leido)
 
 	@staticmethod

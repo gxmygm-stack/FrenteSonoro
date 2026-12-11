@@ -4,7 +4,7 @@
 
 Infantería, blindados, aviones, helicópteros y barcos comparten el mismo campo de batalla en la Segunda Guerra Mundial y en la guerra de Vietnam. Todo se juega de oído: sonido binaural, voz por el lector de pantalla, línea braille y ayudas de orientación en cada mecánica.
 
-- **Versión:** 1.4.3
+- **Versión:** 1.4.4
 - **Plataforma:** Windows 10 y 11 de 64 bits, portable (no se instala)
 - **Idiomas:** español e inglés (interfaz, voces grabadas y documentación principal)
 - **Autor:** Héctor J. Benítez Corredera
@@ -88,6 +88,8 @@ No hay instalación: tus opciones, perfiles y partidas se guardan en la carpeta 
 ### Sonido
 
 - Sonido 3D binaural con OpenAL Soft: con auriculares distingues delante y detrás, arriba y abajo. Hay respaldo estéreo y mono.
+- El sonido binaural funciona con cualquier auricular: si Windows solo deja sacar 7.1 (auriculares de juego USB, SteelSeries Sonar...), el juego calcula el sonido 3D por su cuenta y lo entrega en estéreo.
+- Volumen medido como el de un juego de acción (unos -18 LUFS en combate), con volumen general hasta el 400 % y alcance del sonido ajustable.
 - Realces de dirección ajustables: lo de detrás suena más apagado y lo de arriba algo más agudo, para no confundir delante con detrás ni arriba con abajo.
 - Ocho perfiles HRTF (tipos de cabeza) para elegir el que mejor encaje con tus oídos: el de serie, tres calculados por el proyecto y cuatro medidos de la base SADIE II de la Universidad de York.
 - Pack de grabaciones reales CC0 de serie, con el autor y el origen de cada archivo acreditados. Son 467 sonidos en el catálogo y no falta ninguno.
@@ -227,6 +229,8 @@ Al abrirse, el juego busca una versión nueva. Antes de instalarla comprueba tre
 - instala sin tocar tus datos;
 - vuelve atrás si la versión nueva no arranca.
 
+Mientras descarga, cualquier tecla dice cómo va («42 por ciento: 180 de 430 megas») y Escape la cancela; la próxima vez sigue donde se quedó.
+
 Nunca instala una versión más antigua ni una sin firmar. En Opciones, Actualizaciones, se elige dónde buscar (el servidor del juego, GitHub o los dos) o se desactiva la búsqueda.
 
 ## Ayuda y documentación para jugadores
@@ -320,6 +324,8 @@ Todas las herramientas funcionan sin ventana ni sonido. Se ejecutan desde la car
 | `herramientas\resolver_tutoriales.py` | Un robot completa los siete tutoriales con sus condiciones reales |
 | `herramientas\probar_generadores.py` | Genera 30 mapas y 15 misiones y comprueba que se pueden jugar |
 | `herramientas\probar_red.py [--voz --exe ...]` | Servidor dedicado con cuatro clientes, reconexión, mensajes basura y chat de voz |
+| `herramientas\vigilar_voz.py` | Juega tutoriales, campañas, misiones, batallas y mods probando la baliza y avisa si el lector repite frases sin parar |
+| `herramientas\medir_volumen.py [--escena] [--comparar]` | Sonoridad real (LUFS, ITU-R BS.1770) de una partida o de una escena fija, calculada con OpenAL sin sonar |
 | `herramientas\verificar_docs.py` | Enlaces, anclas y teclas de la documentación |
 | `herramientas\i18n.py comprobar --idioma en` | Textos sin traducir y huecos mal puestos |
 | `herramientas\generar_sonidos.py --comprobar` | Que no falte ningún sonido del catálogo |

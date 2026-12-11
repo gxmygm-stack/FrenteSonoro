@@ -1,4 +1,4 @@
-FRENTE SONORO 1.4.3
+FRENTE SONORO 1.4.4
 
 A 3D combined-arms war audio game set in the Second World War and the Vietnam War, accessible to blind players.
 Author: Héctor J. Benítez Corredera.
@@ -21,6 +21,7 @@ Nothing is installed. Everything of yours (options, profile, keys, maps and miss
 
 WHAT IS NEW IN 1.4
 
+- 1.4.4: while an update downloads, any key tells you how it is going; the route beacon no longer repeats "You have arrived" non-stop next to a vehicle; the game sounds much louder (the master volume can go above 100% and distant combat is easier to hear), and 3D sound works with any headphones, including gaming headsets that Windows sets to 7.1, such as SteelSeries.
 - 1.4.3: it also runs on old computers. Front and back are easier to tell apart (sounds behind you are duller), and so are up and down; the head type (HRTF) is chosen in Options, Sound and music, and binaural sound also works with USB "7.1" headphones.
 - 1.4.2: new music throughout the game and the mods: 83 orchestral pieces, one for each situation (menus, calm, tense and intense combat, stealth, air, sea, victory, defeat...) and each era.
 - 1.4.1: Escape closes the key help (F1) and returns to the game, even if you hold the key down. Each weapon always sounds the same, so you can recognise it by ear (Options, Sound and music, "Different takes on each shot" if you prefer variety).

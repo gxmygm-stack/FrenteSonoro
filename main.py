@@ -51,7 +51,7 @@ def autoprueba() -> int:
 			app.motor.general = 0.0
 		if arranque > 20:
 			raise RuntimeError(f"El juego tarda demasiado en arrancar: {arranque:.1f} s")
-		resultado = [f"arranque={arranque:.1f}s", f"numpy={procesador.estado['numpy']}", "firma=ok", f"motor={app.motor.nombre}", f"binaural={app.motor.binaural}", f"sonidos_que_faltan={len(app.banco.faltan)}",
+		resultado = [f"arranque={arranque:.1f}s", f"numpy={procesador.estado['numpy']}", "firma=ok", f"motor={app.motor.nombre}", f"binaural={app.motor.binaural}", f"salida={'juego' if getattr(app.motor, 'por_el_juego', False) else 'directa'}", f"sonidos_que_faltan={len(app.banco.faltan)}",
 
 					 f"voces={len(app.voces.disponibles)}", f"vivo={j.yo.get('vivo')}", f"t={j.f.sim.t:.1f}", "OK"]
 		app.cerrar()

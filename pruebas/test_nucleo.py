@@ -55,7 +55,7 @@ def test_config_descarta_tipos_malos(tmp_path):
 	r = tmp_path / "opciones.json"
 	r.write_text(json.dumps({"audio": {"volumen_general": "mucho", "mono": True}, "desconocida": 1}), encoding="utf-8")
 	c = Config(r)
-	assert c.obtener("audio.volumen_general") == 0.9
+	assert c.obtener("audio.volumen_general") == 1.0          # el de fábrica (desde la 1.4.4)
 	assert c.obtener("audio.mono") is True
 	assert c.obtener("desconocida") is None
 

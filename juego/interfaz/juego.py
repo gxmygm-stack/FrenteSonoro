@@ -400,8 +400,10 @@ class PantallaJuego(Pantalla):
 			self.app.musica.poner_volumen(nv)
 			self.decir(tr("Música {n} por ciento.").format(n=int(nv * 100)))
 		elif aid in ("volumen_menos", "volumen_mas"):
-			nv = round(self.cfg.obtener("audio.volumen_general", 0.9) + (0.05 if aid == "volumen_mas" else -0.05), 2)
-			nv = max(0.0, min(1.0, nv))
+			actual = float(self.cfg.obtener("audio.volumen_general", 1.0))
+			paso = 0.05 if (actual < 1.0 or (actual == 1.0 and aid == "volumen_menos")) else 0.25    # por encima del 100 %, de 25 en 25
+			nv = round(actual + (paso if aid == "volumen_mas" else -paso), 2)
+			nv = max(0.0, min(4.0, nv))
 			self.cfg.poner("audio.volumen_general", nv)
 			self.decir(tr("Volumen {n} por ciento.").format(n=int(nv * 100)))
 		elif aid == "detalle":
@@ -1598,15 +1600,19 @@ class PantallaJuego(Pantalla):
 		if loc == "aire" and self._pista_de_baliza() is not None:
 			llegada = -1.0                          # en el aire, la baliza de una pista sigue hasta aterrizar
 		if dist < llegada:
-			self.audio.sonar("nav_llegada", None, "navegacion", 1.0)
-			self.app.voz.decir(tr("Has llegado a {n}.").format(n=b.nombre), True, 3)
-			if self.tutorial is not None:
-				self.tutorial.cuenta["llegada"] = self.tutorial.cuenta.get("llegada", 0) + 1
-			if b.dinamica is None:
-				self.baliza = None
-			else:
-				b.t_ping = self.t + 6
-			return
+			# Una sola vez. Con un destino que se mueve (un vehículo, un compañero) la baliza no se quita, y antes avisaba en
+			# cada fotograma: el lector repetía «Has llegado» sin parar y no se podía seguir (foro, tutoriales de vehículos).
+			if not b.llegado:
+				b.llegado = True
+				self.audio.sonar("nav_llegada", None, "navegacion", 1.0)
+				self.app.voz.decir(tr("Has llegado a {n}.").format(n=b.nombre), True, 3)
+				if self.tutorial is not None:
+					self.tutorial.cuenta["llegada"] = self.tutorial.cuenta.get("llegada", 0) + 1
+				if b.dinamica is None:
+					self.baliza = None
+			return                                   # junto al destino, la baliza calla
+		if b.llegado and dist > llegada * 1.5 + 2:
+			b.llegado = False                        # te has alejado (o el destino se ha ido): vuelve a guiarte
 		intervalo = max(0.45, min(1.6, dist / 60.0))
 		if int(self.cfg.obtener("juego.asistencia_navegacion", 1)) >= 2:
 			sig0 = b.siguiente(p, self.t, loc)

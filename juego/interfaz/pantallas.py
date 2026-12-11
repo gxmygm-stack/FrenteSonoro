@@ -33,6 +33,11 @@ def _por_ciento(paso=5):
 	return [(round(v / 100, 2), f"{v} %") for v in range(0, 101, paso)]
 
 
+def volumenes_generales(paso=5):
+	"""Del 0 al 400 %: por encima del 100 % el juego amplifica y el limitador de picos evita que sature (1.4.4)."""
+	return _por_ciento(paso) + [(v / 100, f"{v} %") for v in (125, 150, 175, 200, 250, 300, 400)]
+
+
 # ====================================================================== menú principal
 class MenuPrincipal(Menu):
 	musica = "menu"
@@ -417,7 +422,7 @@ def menu_opciones(app) -> None:
 		packs = [(p["id"], p["nombre"]) for p in banco_sonidos.packs()]
 		def volumenes():
 			return [
-				ajuste(tr("Volumen general"), _por_ciento(), cfg.obtener("audio.volumen_general"), poner("audio.volumen_general"), tr("El volumen de todo lo que suena en el juego, salvo la voz, que lleva tu lector. En la partida, F7 y F8 lo cambian.")),
+				ajuste(tr("Volumen general"), volumenes_generales(), cfg.obtener("audio.volumen_general"), poner("audio.volumen_general"), tr("El volumen de todo lo que suena en el juego, salvo la voz, que lleva tu lector. Puede pasar del 100 % hasta el 400 % si todo te suena bajo: el limitador de picos evita que se distorsione. En la partida, F7 y F8 lo cambian.")),
 				ajuste(tr("Volumen de efectos y armas"), _por_ciento(), cfg.obtener("audio.volumen_efectos"), poner("audio.volumen_efectos"), tr("Disparos, explosiones, impactos y pasos.")),
 				ajuste(tr("Volumen de vehículos"), _por_ciento(), cfg.obtener("audio.volumen_vehiculos"), poner("audio.volumen_vehiculos"), tr("Motores de jeeps, tanques, aviones y barcos.")),
 				ajuste(tr("Volumen de ambiente"), _por_ciento(), cfg.obtener("audio.volumen_ambiente"), poner("audio.volumen_ambiente"), tr("El fondo de cada lugar: viento, pájaros, olas, batalla lejana. Bájalo si te tapa lo importante.")),
@@ -460,6 +465,12 @@ def menu_opciones(app) -> None:
 										 ("nocturno", tr("nocturno: nada muy fuerte"))], cfg.obtener("audio.rango_dinamico", "normal"), poner("audio.rango_dinamico"), tr("La diferencia entre lo flojo y lo fuerte. Reducido hace que lo flojo se oiga más; nocturno, que nada suene muy fuerte para jugar de noche.")),
 			ajuste(tr("Con sonido mono, marcar el lado de las amenazas"), [("nada", tr("no")), ("tono", tr("con un tono: agudo a la derecha, grave a la izquierda")),
 																		   ("voz", tr("diciendo izquierda o derecha"))], cfg.obtener("audio.lado_en_mono", "tono"), poner("audio.lado_en_mono"), tr("Con sonido mono no se sabe de qué lado viene algo: un tono agudo o grave, o la voz, lo marcan en los avisos de amenaza.")),
+			ajuste(tr("Alcance del sonido"), [("realista", tr("realista")), ("normal", tr("normal")), ("lejos", tr("lejos"))],
+				   cfg.obtener("audio.alcance", "normal"), poner("audio.alcance"),
+				   tr("Desde qué distancia se oyen bien los disparos, las explosiones y los vehículos. Realista: el sonido cae como en la vida real y el combate lejano se oye muy bajo. Normal, la de fábrica: se oye desde más lejos y baja más despacio, sin perder la sensación de distancia. Lejos: casi todo el combate se oye fuerte.")),
+			ajuste(tr("Salida del sonido 3D"), [("auto", tr("automática")), ("directa", tr("directa por OpenAL")), ("juego", tr("a través del juego"))],
+				   cfg.obtener("audio.salida_3d", "auto"), poner("audio.salida_3d"),
+				   tr("Cómo llega el sonido envolvente a tus auriculares. Automática: directa, y si Windows no deja sacar estéreo (auriculares de juego USB 7.1, SteelSeries Sonar y parecidos) el juego calcula el sonido binaural por su cuenta y lo entrega a Windows. A través del juego: siempre así; funciona con cualquier dispositivo. Directa: como antes. Se aplica al volver a abrir el juego.")),
 			casilla(tr("Tomas distintas en cada disparo"), "audio.tomas_variadas_armas",
 					tr("Desactivado, cada arma suena siempre igual, con un cambio de tono casi imperceptible, y la reconoces por el oído. Activado, alterna varios tiros de la misma grabación: más variado, pero cada disparo suena algo distinto.")),
 			casilla(tr("Retraso del sonido con la distancia"), "audio.retraso_por_distancia", tr("Lo lejano llega más tarde, como en la realidad: un cañón a un kilómetro se oye tres segundos después.")),
@@ -1085,7 +1096,8 @@ class MenuLaboratorio(Menu):
 					  tr("Prueba cada perfil de sonido envolvente con un sonido que da la vuelta a tu cabeza y guarda el que mejor te sitúe delante y detrás.")),
 			   Opcion(tr("Señales de orientación"), lambda: app.poner(MenuAprenderSonidos(app, solo_grupo="Orientación (señales fijas)")),
 					  tr("Las señales fijas que te orientan: baliza, radar, puertas, escaleras, bordes y tonos de puntería. Intro hace sonar cada una.")),
-			   Opcion(lambda: tr("Motor: {m}, binaural {b}").format(m=app.motor.nombre, b=tr("sí") if app.motor.binaural else tr("no") + " (" + app.motor.motivo_hrtf() + ")"), None,
+			   Opcion(lambda: tr("Motor: {m}, binaural {b}").format(m=app.motor.nombre, b=tr("sí") if app.motor.binaural else tr("no") + " (" + app.motor.motivo_hrtf() + ")")
+					  + (", " + tr("calculado por el juego") if getattr(app.motor, "por_el_juego", False) else ""), None,
 					  tr("Solo informa: el motor de sonido en uso y si da sonido envolvente. Se cambia en Opciones, Sonido y música."))]
 		super().__init__(app, tr("Laboratorio de sonido 3D"), ops, intro=tr("Ponte auriculares."))
 		self._cola = []
@@ -1477,12 +1489,15 @@ class EsperaHilo(Pantalla):
 	"""Espera a que acabe un hilo sin bloquear el juego, y luego llama a «despues». Escape la deja en segundo plano."""
 	no_pausa = True
 
-	def __init__(self, app, hilo, despues, silenciosa=False):
+	def __init__(self, app, hilo, despues, silenciosa=False, estado=None, cancelar=None):
 		super().__init__(app)
 		self.hilo = hilo
 		self.despues = despues
 		self.silenciosa = silenciosa
 		self.siempre_activa = True
+		self.estado = estado          # si lo hay, cualquier tecla dice cómo va (como en Puerto Bravo)
+		self.cancelar = cancelar      # si lo hay, Escape cancela y se espera a que el hilo lo note
+		self.cancelando = False
 
 	def actualizar(self, dt):
 		if not self.hilo.is_alive():
@@ -1491,13 +1506,42 @@ class EsperaHilo(Pantalla):
 
 	def tecla(self, ev):
 		if ev.key == pygame.K_ESCAPE:
-			self.app.quitar(self)
+			if self.cancelar is None:
+				self.app.quitar(self)
+			elif not self.cancelando:
+				self.cancelando = True
+				self.cancelar()
+				self.app.voz.decir(tr("Cancelando la descarga..."), True)
+			return
+		if self.estado is not None:
+			try:
+				texto = self.estado()
+			except Exception:
+				texto = ""
+			self.app.voz.decir(texto or tr("Preparando la descarga..."), True)
 
 	def al_entrar(self):
 		pass
 
 	def al_volver(self):
 		pass
+
+
+def megas(n: int) -> str:
+	return str(max(0, round(n / 2 ** 20)))
+
+
+def texto_progreso(fase: str, hecho: int, total: int) -> str:
+	"""Lo que se oye al pulsar una tecla mientras se descarga: «42 por ciento: 180 de 430 megas.»"""
+	if fase == "descarga":
+		if not total:
+			return tr("{m} megas descargados.").format(m=megas(hecho))
+		return tr("{p} por ciento: {m} de {t} megas.").format(p=int(100 * hecho / total), m=megas(hecho), t=megas(total))
+	if fase == "verificacion":
+		return tr("Descarga completa. Comprobando que el archivo está bien.")
+	if fase == "extraccion":
+		return tr("Descarga comprobada. Descomprimiendo: {p} por ciento.").format(p=int(100 * hecho / total) if total else 0)
+	return tr("Preparando la instalación.")
 
 
 def _resultado_actualizacion(app, r: dict, manual: bool) -> None:
@@ -1518,26 +1562,31 @@ def _resultado_actualizacion(app, r: dict, manual: bool) -> None:
 		if not act.puede_instalar(cfg):
 			app.voz.decir(tr("Desde el código fuente no se instala: descarga la versión nueva desde GitHub."), True)
 			return
-		prog = {"ultimo": -1}
+		prog = {"ultimo": -1, "texto": "", "cancelada": False}
 
 		def progreso(fase, hecho, total):
-			pct = int(100 * hecho / total) if total else 0
-			hito = pct // 25
-			if hito != prog["ultimo"]:
-				prog["ultimo"] = hito
-				app.voz.aviso(tr("{f}: {p} por ciento.").format(f=tr(fase), p=pct), 2, 4)
+			prog["texto"] = texto_progreso(fase, hecho, total)
+			if fase != "descarga":
+				return
+			hito = int(4 * hecho / total) if total else 0
+			if hito > prog["ultimo"] and 0 < hito < 4:
+				app.voz.aviso(tr("{p} por ciento.").format(p=hito * 25), 2, 4)
+			prog["ultimo"] = max(prog["ultimo"], hito)
 
 		res = {}
 
 		def trabajo():
 			try:
-				res["bat"] = act.descargar_y_preparar(cfg, info, progreso)
+				res["bat"] = act.descargar_y_preparar(cfg, info, progreso, lambda: prog["cancelada"])
 			except Exception as e:
 				res["error"] = e
 
 		def despues():
 			if "error" in res:
-				app.voz.decir(tr("No se ha podido actualizar: {e}").format(e=res["error"]), True)
+				if isinstance(res["error"], act.ErrorCancelado):
+					app.voz.decir(tr("Descarga cancelada. La próxima vez seguirá donde se quedó."), True)
+				else:
+					app.voz.decir(tr("No se ha podido actualizar: {e}").format(e=res["error"]), True)
 				return
 			app.voz.decir(tr("Todo listo. El juego se cerrará, se instalará la versión nueva y se abrirá solo."), True)
 			act.lanzar_sustitucion(res["bat"])
@@ -1545,8 +1594,9 @@ def _resultado_actualizacion(app, r: dict, manual: bool) -> None:
 
 		h = threading.Thread(target=trabajo, daemon=True)
 		h.start()
-		app.voz.decir(tr("Descargando la versión {v}...").format(v=info.version), True)
-		app.poner(EsperaHilo(app, h, despues))
+		app.voz.decir(tr("Descargando la versión {v}, {m} megas. Pulsa cualquier tecla para saber cómo va; Escape la cancela.").format(
+			v=info.version, m=megas(info.tamano)), True)
+		app.poner(EsperaHilo(app, h, despues, estado=lambda: prog["texto"], cancelar=lambda: prog.__setitem__("cancelada", True)))
 
 	def omitir():
 		act.omitir_version(cfg, info.version)

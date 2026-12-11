@@ -407,9 +407,15 @@ class Simulacion:
 		s.entrada.giro_delta = geo.limitar(gd, -180, 180)
 		s.entrada.cabeceo_delta = geo.limitar(cd, -90, 90)
 		if not s.vivo:
+			hechas = []
 			for a in e.acciones:
 				if self.frente is not None and a.startswith(("cmd_asumir", "cmd_estado", "parte_meteo", "logistica")):
 					self.frente.accion(s, a.split(":")[0], a.split(":"))
+					hechas.append(a)
+			for a in hechas:                     # ya hechas: que el paso del soldado no las repita (avisos dobles)
+				if a in s.entrada.acciones:
+					s.entrada.acciones.remove(a)
+			for a in e.acciones:
 				if a.startswith("cambiar_soldado"):
 					partes = a.split(":")
 					self.cambiar_soldado(s, int(partes[1]) if len(partes) > 1 and partes[1].isdigit() else None)

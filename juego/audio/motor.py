@@ -33,6 +33,7 @@ import ctypes
 import math
 import os
 import sys
+import threading
 import time
 
 import numpy as np
@@ -43,6 +44,7 @@ from ..nucleo.i18n import tr
 from .mezcla import Mezcla
 
 log = registro.log("audio")
+ALCANCES = {"realista": (1.0, 1.0), "normal": (2.0, 0.7), "lejos": (3.0, 0.5)}   # alcance: (multiplica la distancia de referencia, caída)
 GANANCIA_MAX = 4.0           # una fuente puede pasar de 1 (realce de agudos y ganancia por oído); el limitador protege
 SR = 44100
 CATEGORIAS = ("efectos", "vehiculos", "ambiente", "navegacion", "interfaz")
@@ -152,6 +154,7 @@ class MotorAudio:
 		self.mezcla = Mezcla()              # bus de prioridades, ducking, limitador, supresión y ajuste por oído
 		self.propagador = None              # propagacion.Propagador del mapa de la partida; lo pone el sonido del mundo
 		self.propagacion = True             # opción audio.propagacion
+		self.alcance = "normal"             # 1.4.4: realista, normal o lejos (audio.alcance)
 		self.realce_detras = 0.5            # 1.4.3: lo de detrás suena más apagado (0 nada, 0.8 mucho); ayuda a distinguir delante y detrás
 		self.realce_altura = 0.03           # 1.4.3: lo de arriba algo más agudo y lo de abajo más grave (variación del tono)
 		self.eq_en_carga = None             # motor estéreo: el ajuste de agudos por oído que llevan los sonidos cargados
@@ -312,10 +315,16 @@ class MotorAudio:
 		if balance and not s.relativo:
 			# Equilibrio: la mezcla se desplaza hacia un oído (para quien oye peor por uno de los dos).
 			rel = (rel[0] + balance * max(1.0, d * 0.5), rel[1], rel[2])
-		if d <= s.ref:
+		# Alcance del sonido (1.4.4): con «normal» las armas, explosiones y vehículos se oyen desde más lejos y caen más
+		# despacio; «realista» es la caída física de antes, que dejaba casi todo el combate muy bajo.
+		ref, caida = s.ref, 1.0
+		if s.categoria in ("efectos", "vehiculos"):
+			mult, caida = ALCANCES.get(getattr(self, "alcance", "normal"), ALCANCES["normal"])
+			ref *= mult
+		if d <= ref:
 			aten = 1.0
 		else:
-			aten = s.ref / (s.ref + 1.0 * (d - s.ref))
+			aten = ref / (ref + caida * (d - ref))
 			if d > s.maximo:
 				aten *= max(0.0, 1 - (d - s.maximo) / (s.maximo * 0.25 + 1))
 		rango = getattr(self, "rango", "normal")
@@ -327,14 +336,14 @@ class MotorAudio:
 			duck *= getattr(self, "volumen_alertas", 1.0)
 		if getattr(self, "simplificar", False) and getattr(self, "en_combate", False) and s.categoria == "ambiente":
 			duck *= 0.35                                # simplificar la mezcla: en combate, el ambiente se aparta
-		g = s.volumen * self.volumenes.get(s.categoria, 1.0) * self.general * aten * (1 - 0.55 * ocl) * duck
+		g = s.volumen * self.volumenes.get(s.categoria, 1.0) * self._general_por_fuente() * aten * (1 - 0.55 * ocl) * duck
 		if rango == "reducido":
 			g = min(0.85, g ** 0.8)                    # compresión suave: menos diferencia entre lo fuerte y lo flojo
 		elif rango == "nocturno":
 			g = min(0.65, g ** 0.65)                   # para jugar de noche: nada muy fuerte
 		elif rango == "completo":
 			g = g * 1.1
-		g = max(0.0, min(1.0, g))
+		g = max(0.0, min(GANANCIA_MAX, g))           # el volumen general puede pasar del 100 %: el limitador evita saturar
 		s._rel = rel
 		# Bus de prioridades: ducking, limitador, supresión, ajuste por oído y tope de voces.
 		mz = self.mezcla
@@ -405,6 +414,10 @@ class MotorAudio:
 				log.debug("No se pudo bajar la música", exc_info=True)
 			self._musica_puesta = objetivo
 			self._t_musica = ahora
+
+	def _general_por_fuente(self) -> float:
+		"""El volumen general entra en cada sonido; el motor OpenAL lo aplica al final, en el oyente (1.4.4)."""
+		return self.general
 
 	def estadisticas_propagacion(self) -> dict:
 		return self.propagador.estadisticas() if self.propagador is not None else {}
@@ -558,6 +571,22 @@ AL_REVERB_GAIN, AL_REVERB_GAINHF, AL_REVERB_DECAY_TIME, AL_REVERB_REFLECTIONS_GA
 AL_SOURCE_SPATIALIZE_SOFT = 0x1214
 AL_FILTER_BANDPASS, AL_BANDPASS_GAIN, AL_BANDPASS_GAINLF, AL_BANDPASS_GAINHF, AL_MAX_GAIN = 0x0003, 0x0001, 0x0002, 0x0003, 0x100E
 ALC_NUM_HRTF_SPECIFIERS_SOFT, ALC_HRTF_SPECIFIER_SOFT, ALC_HRTF_ID_SOFT, ALC_OUTPUT_LIMITER_SOFT = 0x1994, 0x1995, 0x1996, 0x199A
+# ALC_SOFT_loopback (1.4.4): OpenAL calcula el sonido con HRTF en estéreo y el juego lo saca por SDL, que lo convierte
+# al formato del dispositivo. Así el sonido binaural funciona aunque Windows solo deje abrir el dispositivo en 7.1.
+ALC_FORMAT_CHANNELS_SOFT, ALC_FORMAT_TYPE_SOFT, ALC_STEREO_SOFT, ALC_SHORT_SOFT = 0x1990, 0x1991, 0x1501, 0x1402
+ALC_HRTF_UNSUPPORTED_FORMAT_SOFT = 5
+AUDIO_S16LSB = 0x8010
+_LlamadaSDL = ctypes.CFUNCTYPE(None, ctypes.c_void_p, ctypes.c_void_p, ctypes.c_int)
+
+
+class _EspecificacionSDL(ctypes.Structure):
+	"""SDL_AudioSpec de SDL2."""
+	_fields_ = [("freq", ctypes.c_int), ("format", ctypes.c_uint16), ("channels", ctypes.c_uint8), ("silence", ctypes.c_uint8),
+				("samples", ctypes.c_uint16), ("padding", ctypes.c_uint16), ("size", ctypes.c_uint32), ("callback", _LlamadaSDL),
+				("userdata", ctypes.c_void_p)]
+
+FRECUENCIA_JUEGO = 48000             # la del cálculo propio (SDL convierte si el dispositivo usa otra)
+BLOQUE_JUEGO = 1024                  # muestras por entrega a SDL: unos 21 ms
 HRTF_DE_SERIE = "Built-In HRTF"     # el que trae OpenAL Soft dentro (SADIE II, sujeto D1)
 # ambiente -> (eco, cola en s, brillo, primeras reflexiones, cola)
 ENTORNOS = {
@@ -585,6 +614,10 @@ def carpeta_hrtf():
 	return rutas.data() / "hrtf"
 
 
+AJUSTE_VOLUMEN_HRTF_DB = 3            # lo que baja el reparto binaural (volume-adjust de OpenAL Soft, solo con HRTF)
+GANANCIA_SALIDA_DB = 6.0              # nivel de salida del juego (oyente); medido con herramientas/medir_volumen.py
+
+
 def preparar_config_openal(estereo: bool = False) -> str:
 	"""Escribe data/config/alsoft_frente.ini para que OpenAL Soft busque HRTF también en data/hrtf y lo señala con
 	ALSOFT_CONF, que OpenAL Soft lee al cargarse (por eso va antes de cargar la DLL). Si el jugador ya tiene su propio
@@ -597,6 +630,9 @@ def preparar_config_openal(estereo: bool = False) -> str:
 		texto = ("# Lo escribe Frente Sonoro al arrancar (juego/audio/motor.py). No hace falta tocarlo.\n[general]\n"
 				 f"hrtf-paths = {carpeta.as_posix()},\ndefault-hrtf = {HRTF_DE_SERIE}\n")
 		if estereo:
+			# Compensa lo que baja el nivel al repartir cada sonido con el HRTF (informe de volumen bajo, 1.4.4).
+			if not os.environ.get("FRENTESONORO_SIN_AJUSTE_HRTF"):
+				texto += f"volume-adjust = {AJUSTE_VOLUMEN_HRTF_DB}\n"
 			# El HRTF solo funciona con salida estéreo: con auriculares USB «7.1» o Windows en 5.1, OpenAL Soft sacaría
 			# sonido envolvente sin HRTF y delante y detrás sonarían casi igual. Se fuerza estéreo para auriculares.
 			texto += "channels = stereo\nstereo-mode = headphones\n"
@@ -620,7 +656,7 @@ def _cargar_al(ruta: str, estereo: bool = False):
 		"alGenSources": (None, [ci, ctypes.POINTER(cu)]), "alDeleteSources": (None, [ci, ctypes.POINTER(cu)]),
 		"alGenBuffers": (None, [ci, ctypes.POINTER(cu)]), "alDeleteBuffers": (None, [ci, ctypes.POINTER(cu)]),
 		"alBufferData": (None, [cu, ci, vp, ci, ci]), "alSourcei": (None, [cu, ci, ci]), "alSourcef": (None, [cu, ci, cf]),
-		"alSource3f": (None, [cu, ci, cf, cf, cf]), "alGetSourcei": (None, [cu, ci, ctypes.POINTER(ci)]),
+		"alSource3f": (None, [cu, ci, cf, cf, cf]), "alListenerf": (None, [ci, cf]), "alGetSourcei": (None, [cu, ci, ctypes.POINTER(ci)]),
 		"alSourcePlay": (None, [cu]), "alSourceStop": (None, [cu]), "alSourceRewind": (None, [cu]),
 	}
 	for n, (res, args) in firmas.items():
@@ -639,6 +675,14 @@ def _cargar_al(ruta: str, estereo: bool = False):
 		except AttributeError:
 			al.con_efx = False
 	# ALC_SOFT_HRTF (lista y elección de HRTF) y ALC_SOFT_output_limiter: si la DLL no las tiene, no se ofrecen.
+	al.con_loopback = True
+	for n, (res, args) in {"alcLoopbackOpenDeviceSOFT": (vp, [ctypes.c_char_p]), "alcIsRenderFormatSupportedSOFT": (ctypes.c_char, [vp, ci, ci, ci]),
+						   "alcRenderSamplesSOFT": (None, [vp, vp, ci])}.items():
+		try:
+			f = getattr(al, n)
+			f.restype, f.argtypes = res, args
+		except AttributeError:
+			al.con_loopback = False
 	al.con_hrtf = True
 	for n, (res, args) in {"alcGetString": (ctypes.c_char_p, [vp, ci]), "alcGetStringiSOFT": (ctypes.c_char_p, [vp, ci, ci]),
 						   "alcResetDeviceSOFT": (ctypes.c_char, [vp, ctypes.POINTER(ci)])}.items():
@@ -656,7 +700,10 @@ class MotorOpenAL(MotorAudio):
 
 	# ------------------------------------------------------------------ HRTF y limitador (ALC_SOFT_HRTF, ALC_SOFT_output_limiter)
 	def _atributos(self):
-		lista = [ALC_HRTF_SOFT, 1 if self._hrtf_pedido else 0]
+		lista = []
+		if getattr(self, "por_el_juego", False):
+			lista += [ALC_FORMAT_CHANNELS_SOFT, ALC_STEREO_SOFT, ALC_FORMAT_TYPE_SOFT, ALC_SHORT_SOFT, ALC_FREQUENCY, FRECUENCIA_JUEGO]
+		lista += [ALC_HRTF_SOFT, 1 if self._hrtf_pedido else 0]
 		if self._hrtf_pedido and self._hrtf_id >= 0:
 			lista += [ALC_HRTF_ID_SOFT, self._hrtf_id]
 		lista += [ALC_OUTPUT_LIMITER_SOFT, 1 if self._limitador else 0, 0]
@@ -690,7 +737,7 @@ class MotorOpenAL(MotorAudio):
 		if not self._hrtf_pedido:
 			return tr("está desactivado en Opciones, Sonido y música, HRTF binaural")
 		return {2: tr("la configuración de OpenAL Soft del equipo lo impide (archivo alsoft.ini)"),
-				5: tr("la salida de sonido de Windows no es estéreo: pon tus auriculares como estéreo en la configuración de sonido de Windows y vuelve a abrir el juego")
+				5: tr("la salida de sonido de Windows no es estéreo. Elige «a través del juego» en Opciones, Sonido y música, Salida del sonido 3D, o pon tus auriculares como estéreo en Windows, y vuelve a abrir el juego")
 				}.get(getattr(self, "hrtf_estado", 0), tr("OpenAL Soft no lo ha podido activar con este dispositivo de sonido"))
 
 	def hrtf_actual(self) -> str:
@@ -703,7 +750,8 @@ class MotorOpenAL(MotorAudio):
 		"""alcResetDeviceSOFT: cambia HRTF o limitador sin cerrar el contexto (los sonidos siguen)."""
 		if not getattr(self.al, "con_hrtf", False):
 			return False
-		ok = bool(ord(self.al.alcResetDeviceSOFT(self.dev, self._atributos())))
+		with self._cerrojo:                      # que el hilo de audio no calcule mientras OpenAL se reinicia
+			ok = bool(ord(self.al.alcResetDeviceSOFT(self.dev, self._atributos())))
 		self._leer_estado()
 		log.info("OpenAL reiniciado: %s, HRTF %s, limitador %s", "bien" if ok else "con fallo", self.hrtf_actual() or "no", self._limitador)
 		return ok
@@ -730,25 +778,142 @@ class MotorOpenAL(MotorAudio):
 		self.al.alcGetIntegerv(self.dev, ALC_OUTPUT_LIMITER_SOFT, 1, ctypes.byref(v))
 		return v.value == 1
 
-	def __init__(self, hrtf: bool = True, hrtf_nombre: str = "", limitador: bool = True):
+	# ------------------------------------------------------------------ apertura: directa o con el cálculo por el juego
+	def _abrir_directo(self) -> None:
+		al = self.al
+		self.por_el_juego = False
+		self.dev = al.alcOpenDevice(None)
+		if not self.dev:
+			raise OSError("OpenAL no ha podido abrir el dispositivo de sonido")
+		# Con HRTF de más en data/hrtf, OpenAL Soft cogería el primero de la lista: se pide el elegido (o el de serie).
+		self._hrtf_id = self._indice_hrtf(self._hrtf_nombre or HRTF_DE_SERIE)
+		self.ctx = al.alcCreateContext(self.dev, self._atributos())
+		if not self.ctx or not al.alcMakeContextCurrent(self.ctx):
+			al.alcCloseDevice(self.dev)
+			raise OSError("OpenAL no ha podido crear el contexto")
+		self._leer_estado()
+
+	def _cerrar_dispositivo(self) -> None:
+		al = self.al
+		if self._sdl is not None:
+			self._cerrando = True                # el hilo de audio deja de calcular y entrega silencio
+			try:
+				# Por ctypes: la llamada suelta el intérprete mientras SDL espera a que acabe la entrega en curso.
+				# Con pygame._sdl2 se quedaba bloqueado: el hilo de audio esperaba al intérprete y este a SDL.
+				self._sdl_lib.SDL_PauseAudioDevice(self._sdl, 1)
+				self._sdl_lib.SDL_CloseAudioDevice(self._sdl)
+			except Exception:
+				log.debug("No se pudo cerrar la salida de SDL", exc_info=True)
+			self._sdl = None
+		al.alcMakeContextCurrent(None)
+		if self.ctx:
+			al.alcDestroyContext(self.ctx)
+		if self.dev:
+			al.alcCloseDevice(self.dev)
+		self.ctx = self.dev = None
+
+	def _abrir_por_el_juego(self, con_salida: bool = True) -> None:
+		"""ALC_SOFT_loopback: OpenAL calcula el estéreo binaural y el juego lo entrega a SDL (o lo lee la medición)."""
+		al = self.al
+		if not getattr(al, "con_loopback", False):
+			raise OSError("Esta OpenAL Soft no tiene ALC_SOFT_loopback")
+		self.dev = al.alcLoopbackOpenDeviceSOFT(None)
+		if not self.dev or not ord(al.alcIsRenderFormatSupportedSOFT(self.dev, FRECUENCIA_JUEGO, ALC_STEREO_SOFT, ALC_SHORT_SOFT)):
+			raise OSError("OpenAL no puede calcular estéreo de 16 bits a 48 kHz")
+		self.por_el_juego = True
+		self._hrtf_id = self._indice_hrtf(self._hrtf_nombre or HRTF_DE_SERIE)
+		self.ctx = al.alcCreateContext(self.dev, self._atributos())
+		if not self.ctx or not al.alcMakeContextCurrent(self.ctx):
+			al.alcCloseDevice(self.dev)
+			raise OSError("OpenAL no ha podido crear el contexto del cálculo por el juego")
+		self._leer_estado()
+		if con_salida:
+			self._abrir_sdl()
+
+	def _abrir_sdl(self) -> None:
+		"""Abre una salida de audio de SDL (la de pygame-ce) que pide el estéreo a OpenAL. SDL lo convierte al formato
+		del dispositivo: en uno de 7.1 va a los canales delanteros izquierdo y derecho."""
+		import pygame
+		lib = ctypes.CDLL(os.path.join(os.path.dirname(pygame.__file__), "SDL2.dll"))
+		lib.SDL_OpenAudioDevice.restype = ctypes.c_uint32
+		lib.SDL_OpenAudioDevice.argtypes = [ctypes.c_char_p, ctypes.c_int, ctypes.POINTER(_EspecificacionSDL), ctypes.POINTER(_EspecificacionSDL), ctypes.c_int]
+		lib.SDL_PauseAudioDevice.argtypes = [ctypes.c_uint32, ctypes.c_int]
+		lib.SDL_CloseAudioDevice.argtypes = [ctypes.c_uint32]
+		lib.SDL_GetError.restype = ctypes.c_char_p
+		if not pygame.get_init():
+			pygame.init()
+		self._llamada = _LlamadaSDL(self._entregar)          # se guarda: si se pierde, SDL llamaría a memoria liberada
+		pedido, obtenido = _EspecificacionSDL(), _EspecificacionSDL()
+		pedido.freq, pedido.format, pedido.channels, pedido.samples = FRECUENCIA_JUEGO, AUDIO_S16LSB, 2, BLOQUE_JUEGO
+		pedido.callback = self._llamada
+		ident = lib.SDL_OpenAudioDevice(None, 0, ctypes.byref(pedido), ctypes.byref(obtenido), 0)
+		if not ident:
+			raise OSError("SDL no ha podido abrir la salida de audio: " + (lib.SDL_GetError() or b"").decode("utf-8", "replace"))
+		self._sdl_lib, self._sdl = lib, ident
+		self._cerrando = False
+		lib.SDL_PauseAudioDevice(ident, 0)
+
+	def _entregar(self, _datos, flujo, largo) -> None:
+		"""Lo llama SDL desde su hilo de audio: OpenAL escribe el siguiente trozo de estéreo directamente en su búfer."""
+		try:
+			if self._cerrando or not self._cerrojo.acquire(timeout=0.004):
+				ctypes.memset(flujo, 0, largo)       # cerrando o reiniciando: silencio
+				return
+			try:
+				self.al.alcRenderSamplesSOFT(self.dev, flujo, largo // 4)
+			finally:
+				self._cerrojo.release()
+			self.entregas += 1
+		except Exception:
+			ctypes.memset(flujo, 0, largo)             # nunca un error en el hilo de audio: silencio
+
+	def calcular_muestras(self, n: int) -> np.ndarray:
+		"""Sin salida de SDL (medición del volumen): las siguientes n muestras estéreo de 16 bits, como (n, 2)."""
+		buf = np.zeros((int(n), 2), dtype=np.int16)
+		if n > 0:
+			self.al.alcRenderSamplesSOFT(self.dev, buf.ctypes.data, int(n))
+		return buf
+
+	def __init__(self, hrtf: bool = True, hrtf_nombre: str = "", limitador: bool = True, salida: str = "auto"):
+		"""salida: «auto» (directa; si con HRTF Windows no da estéreo, cálculo por el juego), «directa», «juego» o
+		«medicion» (cálculo por el juego sin sonar: lo lee calcular_muestras)."""
 		super().__init__()
 		ruta = ruta_dll()
 		if not ruta:
 			raise OSError("No se encuentra soft_oal.dll")
 		self.al = _cargar_al(ruta, estereo=bool(hrtf))
 		al = self.al
-		self.dev = al.alcOpenDevice(None)
-		if not self.dev:
-			raise OSError("OpenAL no ha podido abrir el dispositivo de sonido")
 		self._hrtf_pedido = bool(hrtf)
 		self._limitador = bool(limitador)
-		# Con HRTF de más en data/hrtf, OpenAL Soft cogería el primero de la lista: se pide el elegido (o el de serie).
-		self._hrtf_id = self._indice_hrtf(hrtf_nombre or HRTF_DE_SERIE)
-		self.ctx = al.alcCreateContext(self.dev, self._atributos())
-		if not self.ctx or not al.alcMakeContextCurrent(self.ctx):
-			al.alcCloseDevice(self.dev)
-			raise OSError("OpenAL no ha podido crear el contexto")
-		self._leer_estado()
+		self._hrtf_nombre = hrtf_nombre
+		self._sdl = None
+		self._sdl_lib = None
+		self._cerrando = False
+		self._cerrojo = threading.Lock()
+		self.ctx = self.dev = None
+		self.entregas = 0
+		self.por_el_juego = False
+		self.motivo_salida = ""
+		if salida in ("juego", "medicion") and getattr(al, "con_loopback", False):
+			try:
+				self._abrir_por_el_juego(con_salida=salida == "juego")
+				self.motivo_salida = "elegido en Opciones" if salida == "juego" else "medición"
+			except Exception:
+				log.warning("No se pudo calcular el sonido por el juego; salida directa", exc_info=True)
+				self._cerrar_dispositivo()
+		if self.dev is None:
+			self._abrir_directo()
+			if salida == "auto" and hrtf and self.hrtf_estado == ALC_HRTF_UNSUPPORTED_FORMAT_SOFT and getattr(al, "con_loopback", False):
+				# El dispositivo solo se abre en 5.1 o 7.1 (auriculares de juego, SteelSeries Sonar...): el HRTF lo calcula el juego.
+				log.info("La salida de Windows no es estéreo: el sonido binaural se calcula en el juego y se entrega por SDL")
+				self._cerrar_dispositivo()
+				try:
+					self._abrir_por_el_juego()
+					self.motivo_salida = "la salida de Windows no es estéreo"
+				except Exception:
+					log.warning("No se pudo calcular el sonido por el juego; se queda la salida directa sin HRTF", exc_info=True)
+					self._cerrar_dispositivo()
+					self._abrir_directo()
 		al.alDistanceModel(AL_NONE)
 		self.libres: list[int] = []
 		self.filtros: dict[int, int] = {}
@@ -785,7 +950,8 @@ class MotorOpenAL(MotorAudio):
 					self.poner_entorno("campo")
 			except Exception:
 				log.debug("Sin eco EFX", exc_info=True)
-		log.info("OpenAL listo: binaural=%s fuentes=%d eco=%s", self.binaural, self.total_fuentes, bool(self._slot))
+		log.info("OpenAL listo: binaural=%s fuentes=%d eco=%s salida=%s", self.binaural, self.total_fuentes, bool(self._slot),
+				 f"por el juego ({self.motivo_salida})" if self.por_el_juego else "directa")
 
 	def _registrar(self, clave, muestras, sr) -> None:
 		al = self.al
@@ -871,7 +1037,21 @@ class MotorOpenAL(MotorAudio):
 	def _detener(self, s: Sonido) -> None:
 		self._soltar(s)
 
+	def _general_por_fuente(self) -> float:
+		# El volumen general va en el oyente, después del limitador de la mezcla: si fuera en cada sonido, ese
+		# limitador lo compensaría y subir el volumen apenas se notaría. El límite final lo pone el de salida de OpenAL.
+		return 1.0
+
+	def ganancia_salida(self) -> float:
+		"""Ganancia del oyente: el volumen general (hasta 400 %) por el nivel de salida del juego."""
+		base = 0.0 if os.environ.get("FRENTESONORO_SIN_AJUSTE_HRTF") else GANANCIA_SALIDA_DB
+		return max(0.0, float(self.general)) * 10 ** (base / 20.0)
+
 	def actualizar(self) -> None:
+		g = self.ganancia_salida()
+		if abs(g - getattr(self, "_g_oyente", -1.0)) > 1e-4:
+			self.al.alListenerf(AL_GAIN, g)
+			self._g_oyente = g
 		super().actualizar()
 		# Los sonidos de una vez que ya han acabado devuelven su fuente antes de tiempo.
 		estado = ctypes.c_int()
@@ -910,9 +1090,7 @@ class MotorOpenAL(MotorAudio):
 			if self._slot:
 				al.alDeleteAuxiliaryEffectSlots(1, ctypes.byref(ctypes.c_uint(self._slot)))
 				al.alDeleteEffects(1, ctypes.byref(ctypes.c_uint(self._efecto)))
-			al.alcMakeContextCurrent(None)
-			al.alcDestroyContext(self.ctx)
-			al.alcCloseDevice(self.dev)
+			self._cerrar_dispositivo()
 		except Exception:
 			log.exception("Fallo al cerrar OpenAL")
 
@@ -1101,13 +1279,14 @@ class MotorEstereo(MotorAudio):
 				pass
 
 
-def crear(preferencia: str = "auto", hrtf: bool = True, nulo: bool = False, hrtf_nombre: str = "", limitador: bool = True) -> MotorAudio:
+def crear(preferencia: str = "auto", hrtf: bool = True, nulo: bool = False, hrtf_nombre: str = "", limitador: bool = True,
+		  salida: str = "auto") -> MotorAudio:
 	"""El mejor motor posible. Nunca deja el juego sin sonido por un fallo de OpenAL: cae al estéreo."""
 	if nulo:
 		return MotorNulo()
 	if preferencia in ("auto", "openal") and os.name == "nt":
 		try:
-			return MotorOpenAL(hrtf, hrtf_nombre, limitador)
+			return MotorOpenAL(hrtf, hrtf_nombre, limitador, salida)
 		except Exception:
 			log.warning("OpenAL no disponible; se usa el motor estéreo", exc_info=True)
 	try:

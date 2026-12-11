@@ -1,4 +1,4 @@
-FRENTE SONORO 1.4.3
+FRENTE SONORO 1.4.4
 
 Audiojuego bélico en 3D de armas combinadas, ambientado en la Segunda Guerra Mundial y en la guerra de Vietnam, y accesible para personas ciegas.
 Autor: Héctor J. Benítez Corredera.
@@ -19,6 +19,7 @@ No hace falta instalar nada. Todo lo tuyo (opciones, perfil, teclas, mapas y mis
 
 QUÉ HAY DE NUEVO EN LA 1.4
 
+- 1.4.4: al descargar una actualización, cualquier tecla dice cómo va; la baliza ya no repite «Has llegado» sin parar junto a un vehículo; el juego suena bastante más fuerte (el volumen general puede pasar del 100 % y el combate lejano se oye mejor), y el sonido 3D funciona con cualquier auricular, también los de juego que Windows pone en 7.1, como los SteelSeries.
 - 1.4.3: funciona también en ordenadores antiguos. Delante y detrás se distinguen mejor (lo de detrás suena más apagado) y arriba y abajo también; el tipo de cabeza (HRTF) se elige en Opciones, Sonido y música, y el sonido binaural funciona también con auriculares USB «7.1».
 - 1.4.2: música nueva en todo el juego y en los mods: 83 piezas orquestales, una para cada situación (menús, combate en calma, tensión e intenso, sigilo, aire, mar, victoria, derrota...) y cada época.
 - 1.4.1: Escape cierra la ayuda de teclas (F1) y vuelve a la partida, aunque mantengas la tecla. Cada arma suena siempre igual, para reconocerla de oído (Opciones, Sonido y música, «Tomas distintas en cada disparo» si prefieres variedad).

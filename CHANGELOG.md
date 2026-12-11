@@ -2,6 +2,33 @@
 
 Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue la idea de «Keep a Changelog» y las versiones siguen el versionado semántico. Las novedades para jugadores, en lenguaje sencillo, están en data/docs/novedades.html.
 
+## 1.4.4, 2026-12-11
+
+### Sonido binaural con cualquier dispositivo (informe adjuntos/informe_steelseries_sonido_3d.md, propuesta 4)
+
+- Cálculo del sonido por el juego: con ALC_SOFT_loopback, OpenAL Soft calcula el estéreo binaural y el juego lo entrega a una salida de audio de SDL abierta con ctypes, que lo convierte al formato del dispositivo (en 7.1, a los canales delanteros). Opción «Salida del sonido 3D» (audio.salida_3d): automática (directa, y si con HRTF Windows no da estéreo, cálculo por el juego), directa o a través del juego. Así funciona con SteelSeries Sonar y otros auriculares que Windows solo abre en 7.1.
+- Sin bloqueos ni cortes: pausar y cerrar la salida se hace por ctypes, que suelta el intérprete (con pygame._sdl2 se bloqueaba al cerrar); el cambio de cabeza se protege con un cerrojo. Medido con 64 bots simulando a diez veces la velocidad y 48 cambios de cabeza: 492 entregas a su ritmo (21,3 ms), ninguna tarde.
+
+### Descarga de las actualizaciones (como en Puerto Bravo)
+
+- Mientras se descarga una versión nueva, cualquier tecla dice cómo va: «42 por ciento: 180 de 430 megas.», y en las fases siguientes si está comprobando, descomprimiendo o preparando la instalación. Sigue avisando sola al 25, 50 y 75 %.
+- Escape cancela la descarga de verdad y espera a que pare (antes cerraba la espera pero la descarga seguía y nunca se instalaba). La próxima vez se reanuda donde se quedó.
+- Pruebas en pruebas/test_144.py con una descarga simulada.
+
+### Baliza de ruta (foro: tutoriales del jeep y del avión)
+
+- Con una baliza hacia algo que se mueve (un vehículo, un compañero), «Has llegado» se repetía en cada fotograma, unas sesenta veces por segundo, interrumpiéndose: el lector «se enloquecía» y no se podía seguir el tutorial sin quitar la baliza con Mayúsculas B. Ahora avisa una vez, calla mientras sigues junto al destino y vuelve a guiar si te alejas (juego/interfaz/juego.py, _baliza; prueba en pruebas/test_144.py).
+- Las órdenes de mando y logística de un soldado caído (también antes de aparecer) se ejecutaban dos veces: al recibir la entrada y otra vez en el paso de la simulación. «Eres el comandante de tu bando» sonaba doble. Ahora la entrada quita las que ya ha hecho (juego/simulacion/simulacion.py).
+- herramientas/vigilar_voz.py: juega los 7 tutoriales, la primera misión de las 22 campañas, las 35 misiones sueltas, batallas históricas y un mapa de cada mod; prueba la baliza hacia cada destino del menú (llegar, quedarse, alejarse, volver, subir y bajar de los vehículos) y deja correr el combate, grabando lo que se manda al lector. Marca la misma frase 4 veces en 5 s o más de 14 frases en 2 s. Resultado: 79 partidas, 931 destinos y 8.375 frases, sin ninguna repetición.
+
+### Volumen (informe adjuntos/informe_volumen_bajo.md)
+
+- El volumen general se aplica al final, en el oyente de OpenAL, después del limitador de la mezcla, que antes anulaba cualquier subida; el límite final lo pone el limitador de salida. Nivel de salida +6 dB y +3 dB de compensación del reparto binaural (volume-adjust de OpenAL Soft).
+- Volumen general hasta el 400 % (también con F7 y F8, de 25 en 25 por encima del 100 %); de fábrica, volumen general y de efectos al 100 % y los efectos bajan un 25 % mientras habla la voz (antes 90 %, 90 % y 50 %). A quien tenía los valores de fábrica antiguos se le suben una vez (audio.volumen_revisado_144); lo que eligió el jugador se respeta.
+- Alcance del sonido (audio.alcance): realista (la caída de antes), normal (de fábrica: el doble de distancia de referencia y caída más suave) o lejos, para disparos, explosiones y vehículos. Un disparo a 60 m suena unos 10 dB más que antes.
+- Rango dinámico también en el asistente de primera vez.
+- herramientas/medir_volumen.py: sonoridad integrada (ITU-R BS.1770, validada con la señal de calibración) de una partida o de una escena fija repetible, calculada con OpenAL sin sonar. La escena pasa de -27,4 LUFS (1.4.3) a -18,4 LUFS, con un 0,001 % de muestras en el techo; una prueba comprueba que queda entre -24 y -14.
+
 ## 1.4.3, 2026-12-11
 
 ### Procesadores antiguos: las dos numpy (como en Puerto Bravo)

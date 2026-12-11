@@ -101,14 +101,22 @@ def probar_juego():
 	exe = SALIDA / "FrenteSonoro.exe"
 	informe = SALIDA / "data" / "logs" / "autoprueba.txt"
 	# Dos veces: con la numpy que elige el juego y forzando la de procesadores antiguos, que tiene que arrancar igual.
-	for numpy, esperada in (("", "oficial"), ("antigua", "antigua")):
+	# Y una tercera con el sonido binaural calculado por el juego y entregado por SDL (1.4.4).
+	for numpy, esperada, salida in (("", "oficial", ""), ("antigua", "antigua", ""), ("", "oficial", "juego")):
 		informe.unlink(missing_ok=True)
-		entorno = dict(os.environ, FRENTESONORO_NUMPY=numpy) if numpy else {k: v for k, v in os.environ.items() if k != "FRENTESONORO_NUMPY"}
+		entorno = {k: v for k, v in os.environ.items() if k not in ("FRENTESONORO_NUMPY", "FRENTESONORO_SALIDA_3D", "ALSOFT_CONF")}
+		if numpy:
+			entorno["FRENTESONORO_NUMPY"] = numpy
+		if salida:
+			entorno["FRENTESONORO_SALIDA_3D"] = salida
 		r = subprocess.run([str(exe), "--autoprueba"], cwd=SALIDA, timeout=300, env=entorno)
 		texto = informe.read_text(encoding="utf-8") if informe.exists() else "sin informe"
 		print("  ", texto.replace(chr(10), "; ")[:400])
-		if r.returncode != 0 or not texto.endswith("OK") or f"numpy={esperada}" not in texto:
-			raise SystemExit(f"El juego compilado no pasa la autoprueba (numpy {esperada})")
+		bien = r.returncode == 0 and texto.endswith("OK") and f"numpy={esperada}" in texto
+		if salida:
+			bien = bien and "salida=juego" in texto and "binaural=True" in texto
+		if not bien:
+			raise SystemExit(f"El juego compilado no pasa la autoprueba (numpy {esperada}{', salida ' + salida if salida else ''})")
 	shutil.rmtree(SALIDA / "data" / "logs", ignore_errors=True)
 	shutil.rmtree(SALIDA / "data" / "config", ignore_errors=True)
 	shutil.rmtree(SALIDA / "data" / "temp", ignore_errors=True)

@@ -298,9 +298,14 @@ class PasoAsistente(Menu):
 			app.voz.decir(tr("El sonido envolvente cambia al volver a abrir el juego."), False)
 		actual = "un_oido" if cfg.obtener("audio.mono", False) else "auriculares" if cfg.obtener("audio.hrtf", True) else "altavoces"
 		pct = [(round(v / 100, 2), f"{v} %") for v in range(0, 101, 10)]
+		from .pantallas import volumenes_generales
 		return [
-			ajuste(tr("Volumen general"), pct, cfg.obtener("audio.volumen_general", 0.9), volumen,
-				   tr("El volumen de todo el juego menos la voz, que lleva tu lector. Al cambiarlo suena una señal de prueba delante de ti.")),
+			ajuste(tr("Volumen general"), volumenes_generales(10), cfg.obtener("audio.volumen_general", 1.0), volumen,
+				   tr("El volumen de todo el juego menos la voz, que lleva tu lector. Al cambiarlo suena una señal de prueba delante de ti. Si todo te suena bajo, súbelo por encima del 100 %.")),
+			ajuste(tr("Rango dinámico"), [("completo", tr("completo: máximo realismo")), ("normal", tr("normal")), ("reducido", tr("reducido: lo flojo se oye más")),
+										 ("nocturno", tr("nocturno: nada muy fuerte"))], cfg.obtener("audio.rango_dinamico", "normal"),
+				   lambda v: (cfg.poner("audio.rango_dinamico", v), sonar3d(app, "radar_bandera", (0, 3, 0), "navegacion", 1.0)),
+				   tr("La diferencia entre lo flojo y lo fuerte. Si los pasos, los disparos lejanos o los motores te suenan demasiado bajos, elige reducido: lo flojo se oye más sin que lo fuerte moleste. Nocturno hace que nada suene muy fuerte, para jugar de noche.")),
 			ajuste(tr("Volumen de la música"), pct, cfg.obtener("audio.volumen_musica", 0.45), musica,
 				   tr("La música de los menús y de la partida. Si te tapa los sonidos del combate, bájala; en la partida, F5 y F6 la cambian.")),
 			ajuste(tr("¿Cómo escuchas?"), [("auriculares", tr("con auriculares: sonido envolvente")), ("altavoces", tr("con altavoces")),
