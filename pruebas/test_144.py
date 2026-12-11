@@ -125,7 +125,10 @@ def test_automatico_pasa_al_calculo_por_el_juego_si_windows_no_da_estereo(monkey
 			super()._leer_estado()
 			if not getattr(self, "por_el_juego", False):
 				self.hrtf_estado, self.binaural = M.ALC_HRTF_UNSUPPORTED_FORMAT_SOFT, False
-	m = SoloSieteUno(hrtf=True, salida="auto")
+	try:
+		m = SoloSieteUno(hrtf=True, salida="auto")
+	except OSError:                                                       # p. ej. las máquinas de GitHub: sin tarjeta de sonido
+		pytest.skip("este equipo no tiene dispositivo de sonido")
 	try:
 		assert m.por_el_juego and m.binaural and m.motivo_salida
 	finally:
@@ -142,9 +145,12 @@ def test_la_salida_por_sdl_entrega_y_se_cierra_sin_bloquearse_aunque_python_este
 	"""Con el controlador de audio de verdad (el de pruebas, «dummy», solo deja una salida): en un proceso aparte."""
 	import subprocess
 	codigo = (
-		"import sys, time, threading; sys.path.insert(0, r'" + RAIZ + "'); import pygame; pygame.init(); pygame.mixer.init()\n"
+		"import sys, time, threading; sys.path.insert(0, r'" + RAIZ + "'); import pygame; pygame.init()\n"
 		"from juego.audio import motor as M\n"
-		"m = M.MotorOpenAL(hrtf=True, salida='juego')\n"
+		"try:\n"
+		"    pygame.mixer.init(); m = M.MotorOpenAL(hrtf=True, salida='juego')\n"
+		"except (pygame.error, OSError):\n"
+		"    print('SIN_SALIDA'); sys.exit(0)\n"
 		"if not m.por_el_juego: print('SIN_SALIDA'); sys.exit(0)\n"
 		"t0 = time.perf_counter()\n"
 		"while time.perf_counter() - t0 < 0.6:\n"
