@@ -463,9 +463,11 @@ def test_partida_en_red_y_espectador_en_pantalla(app_robot, servidor):
 	j = partida.unirse(app, "127.0.0.1", s.puerto)
 	assert j is not None and j.red.chat is not None
 	assert app.cfg.obtener("pantalla.mapa_visual") is False          # todos a ciegas: sin mapa visual en esta partida
-	for _ in range(120):
+	for _ in range(900):
 		app.paso(1 / 30, [])
 		time.sleep(0.01)                         # que el hilo del servidor también corra
+		if any("Reglas" in x for x in app.voz.registro):
+			break                                # 1.4.7: la presentación espera su turno (la radio del cuartel va antes)
 	assert any("Reglas" in x for x in app.voz.registro)
 	j._accion("hablar_radio", "pie")                 # sin micrófono en las pruebas: lo dice y sigue
 	j.f.chat("hola escuadra", False, "escuadra")

@@ -11,6 +11,9 @@ Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue
 - La instrucción del paso ya no se pierde: si un aviso urgente vaciaba la cola de la voz antes de decirla, el tutorial se quedaba callado. Ahora se vuelve a pedir hasta que se oye (Tutorial._vigilar_instruccion).
 - Arreglado: al aparecer en cualquier partida local sin comandante (entrenamiento, tutoriales), el juego pedía el puesto de comandante por su cuenta y decía «La radio del comandante no está disponible en este modo» con un pitido de error, cortando lo que se estaba diciendo. Ahora, si lo pide el juego y no hay comandante, calla.
 - En un tutorial, el menú de aparición (al reaparecer) explica cómo se usa, con teclado o con mando, y no se dicen los eventos del día.
+- Ningún mensaje se pierde (foro): lo que interrumpe (la respuesta a una tecla, un aviso urgente) ya no vacía la cola de la voz, y si corta a medias un mensaje que no era respuesta a una tecla (un objetivo, un paso del tutorial, un aviso), ese mensaje se vuelve a decir justo después, sin repetirse en el historial (Voz._rescatar_cortado). Solo la tecla de callar lo quita todo.
+- La radio grabada del cuartel ya no suena encima del lector: si el lector está hablando, espera a que termine; y la presentación de la partida espera a que acabe la radio de inicio (antes sonaban a la vez).
+- Mientras habla el lector, los efectos y la radio bajan durante todo el mensaje (antes, solo los 4 primeros segundos).
 - Pruebas nuevas en pruebas/test_146_mando_tutorial.py.
 
 ## 1.4.6, 2026-12-12

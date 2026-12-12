@@ -188,9 +188,25 @@ class PantallaJuego(Pantalla):
 		return bool(self.cfg.obtener("audio.voces", True))
 
 	def mando(self, clave: str) -> bool:
-		"""Un aviso grabado del cuartel por radio. Lo que se diga después espera a que termine."""
+		"""Un aviso grabado del cuartel por radio. Lo que se diga después espera a que termine; y si el lector está
+		hablando, la radio espera a que acabe (antes sonaban a la vez y no se entendía ninguno, foro 1.4.7)."""
 		if not self._voces_activas():
 			return False
+		if time.monotonic() < self.app.voz.ocupada_hasta - 0.2 and self.app.voces.tiene("mando", clave):
+			self.__dict__.setdefault("_radio_pendiente", []).append((clave, time.monotonic() + 20.0))
+			return True
+		return self._mando_ya(clave)
+
+	def _radio_al_callar(self) -> None:
+		"""La radio del cuartel que esperaba a que callara el lector."""
+		pend = self.__dict__.get("_radio_pendiente")
+		if not pend or time.monotonic() < self.app.voz.ocupada_hasta or self.app.voz.cola:
+			return
+		clave, hasta = pend.pop(0)
+		if time.monotonic() <= hasta:
+			self._mando_ya(clave)
+
+	def _mando_ya(self, clave: str) -> bool:
 		mi = self.yo.get("equipo", "A")
 		dur = self.app.voces.decir("mando", clave, radio=True, volumen=0.9)
 		if dur:
@@ -318,7 +334,8 @@ class PantallaJuego(Pantalla):
 																 c=nombre_clima(clima))
 		if self.info.get("briefing"):
 			texto += " " + self.info["briefing"]
-		self.decir(texto + " " + tr("F1 para la ayuda de teclas."))
+		# En cola y no interrumpiendo: espera a que acabe la radio del cuartel de «mando_inicio» (sonaban a la vez).
+		self.app.voz.decir(texto + " " + tr("F1 para la ayuda de teclas."), False, 3, 60)
 		yo = self.yo
 		if yo:
 			self.rumbo_local = yo.get("rumbo", 0.0)
@@ -834,6 +851,7 @@ class PantallaJuego(Pantalla):
 
 	# ------------------------------------------------------------------ actualizar
 	def actualizar(self, dt: float) -> None:
+		self._radio_al_callar()
 		arriba = self.app.pila and self.app.pila[-1] is self
 		local = not getattr(self.f, "en_red", False)
 		if local:
@@ -935,7 +953,7 @@ class PantallaJuego(Pantalla):
 		puntos = self.yo.get("puntos_aparicion", []) or []
 		if not puntos:
 			return False
-		if not getattr(self.app, "pruebas", False) and time.monotonic() < getattr(self.app.voz, "ocupada_hasta", 0.0):
+		if not getattr(self.app, "pruebas", False) and (time.monotonic() < getattr(self.app.voz, "ocupada_hasta", 0.0) or getattr(self.app.voz, "cola", None)):
 			return True                          # primero se oye la presentación del tutorial entera; luego se aparece
 		quiero = str(self.tutorial.d.get("aparecer_en", "")).lower()
 		punto = next((p for p in puntos if quiero and quiero in str(p.get("nombre", "")).lower()), puntos[0])

@@ -134,3 +134,45 @@ def test_la_instruccion_se_repite_si_un_aviso_vacia_la_cola():
 def test_el_desembarco_aparece_en_la_lancha():
 	d = next(t for t in tutoriales.TUTORIALES if t["id"] == "naval")
 	assert d.get("aparecer_en") == "lancha"
+
+
+# ---------------------------------------------------------------------- 1.4.7: ningún mensaje se pierde
+def _voz():
+	from juego.interfaz.voz import Voz
+	return Voz(muda=True)
+
+
+def test_lo_que_interrumpe_no_borra_lo_pendiente():
+	v = _voz()
+	v.decir("Primero, largo y largo y largo y largo.", False, 2, 30)
+	v.decir("Aviso en cola.", False, 1, 30)
+	v.decir("Respuesta a una tecla.", True, 3)
+	assert any(m[2] == "Aviso en cola." for m in v.cola)
+
+
+def test_un_objetivo_cortado_a_medias_se_vuelve_a_decir():
+	v = _voz()
+	v.decir("Paso 1 de 8: gira con las flechas hasta mirar al este.", False, 2, 30)
+	assert v.registro[-1].startswith("Paso 1 de 8")
+	v.decir("La radio del comandante no está disponible.", True, 3)   # lo corta a medias
+	assert any(m[2].startswith("Paso 1 de 8") for m in v.cola)
+	v.ocupada_hasta = 0.0
+	v.actualizar()
+	assert v.registro[-1].startswith("Paso 1 de 8")
+	assert list(v.historial).count("Paso 1 de 8: gira con las flechas hasta mirar al este.") == 1   # una sola vez en el historial
+
+
+def test_una_tecla_cortada_por_otra_no_se_repite():
+	v = _voz()
+	v.decir("Norte.", True, 3)
+	v.decir("Noreste.", True, 3)
+	assert not v.cola
+
+
+def test_callar_lo_quita_todo():
+	v = _voz()
+	v.decir("Paso 1 de 8: gira.", False, 2, 30)
+	v.decir("Otro aviso.", False, 1, 30)
+	v.callar()
+	v.decir("Algo.", True, 3)
+	assert not v.cola

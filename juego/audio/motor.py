@@ -288,7 +288,7 @@ class MotorAudio:
 		self.oyente_rumbo = rumbo
 
 	def al_hablar(self, segundos: float) -> None:
-		self._t_voz = time.monotonic() + min(segundos, 4.0)
+		self._t_voz = time.monotonic() + min(segundos, 30.0)   # todo lo que dura el mensaje (antes, solo 4 s)
 
 	# ------------------------------------------------------------------ cálculo común
 	def _calcular(self, s: Sonido) -> None:

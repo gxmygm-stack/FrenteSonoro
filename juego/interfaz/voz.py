@@ -5,6 +5,9 @@ Reglas:
 - Prioridades: 4 emergencia, 3 interacción (respuesta a una tecla), 2 objetivo, 1 información, 0 ambiente.
   Lo que responde a una tecla interrumpe; los avisos esperan su turno en una cola corta y **caducan**: un aviso de hace
   varios segundos puede ser falso ya y no se dice. Una emergencia interrumpe siempre.
+- Ningún mensaje se pierde por otro (1.4.7, foro): lo que interrumpe ya no vacía la cola, y si corta un mensaje que no
+  era respuesta a una tecla (un objetivo, un paso del tutorial, un aviso, una emergencia) a medio decir, ese mensaje se
+  vuelve a decir después. Solo «callar» (la tecla de silencio) lo quita todo.
 - Historial que se repasa con Re Pág y Av Pág; Control + Re Pág y Control + Av Pág van al primero y al último.
 - En las pruebas (``muda=True``) no habla: guarda lo que habría dicho.
 - Nunca habla cada fotograma: quien llama decide cuándo hay algo nuevo que decir.
@@ -42,6 +45,7 @@ class Voz:
 		self.registro: list[str] = []
 		self.cola: deque = deque()
 		self.ocupada_hasta = 0.0
+		self.actual = None               # (texto, prioridad, fin, guardar) de lo que se está diciendo
 		self.al_hablar = None
 		self.velocidad = 1.0
 		self.salida = None if muda else abrir_salida(sapi)
@@ -65,8 +69,9 @@ class Voz:
 			interrumpir = True
 		if interrumpir or ahora >= self.ocupada_hasta:
 			if interrumpir:
-				self.cola.clear()
-			self._hablar(texto, interrumpir, guardar)
+				self._rescatar_cortado(texto, ahora)
+				self.cola = deque(m for m in self.cola if m[1] >= ahora)   # lo pendiente se dice después, no se tira
+			self._hablar(texto, interrumpir, guardar, prioridad)
 		else:
 			self.cola.append((prioridad, ahora + caduca, texto, guardar))
 			if len(self.cola) > 12:
@@ -84,10 +89,23 @@ class Voz:
 				texto = t[:corte + 1]
 		self.decir(texto, False, prioridad, caduca)
 
-	def _hablar(self, texto: str, interrumpir: bool, guardar: bool) -> None:
+	def _rescatar_cortado(self, nuevo: str, ahora: float) -> None:
+		"""Si lo que se está diciendo se va a cortar a medias y no era la respuesta a una tecla (prioridad 3, que la persona
+		ya ha dejado atrás al pulsar otra), vuelve a la cola para decirse después del mensaje nuevo."""
+		a = self.actual
+		if a is None or ahora >= a[2] or a[0] == nuevo or a[1] == 3 or a[1] < 1:
+			return
+		if any(m[2] == a[0] for m in self.cola):
+			return
+		caduca = 30.0 if a[1] >= 2 else 8.0
+		self.cola.append((a[1], ahora + caduca, a[0], False))     # sin volver a guardarlo en el historial
+		self.actual = None
+
+	def _hablar(self, texto: str, interrumpir: bool, guardar: bool, prioridad: int = 3) -> None:
 		ahora = time.monotonic()
 		dur = len(texto) / (CARACTERES_POR_SEGUNDO * self.velocidad) + 0.25
 		self.ocupada_hasta = ahora + dur
+		self.actual = (texto, prioridad, ahora + dur, guardar)
 		if self.al_hablar is not None:
 			try:
 				self.al_hablar(dur)
@@ -132,10 +150,11 @@ class Voz:
 		mejor = max(vivos, key=lambda m: (m[0], -m[1]))
 		vivos.remove(mejor)
 		self.cola.extend(vivos)
-		self._hablar(mejor[2], False, mejor[3])
+		self._hablar(mejor[2], False, mejor[3], mejor[0])
 
 	def callar(self) -> None:
 		self.cola.clear()
+		self.actual = None
 		self.ocupada_hasta = 0.0
 		if self.salida is None or self.muda:
 			return
