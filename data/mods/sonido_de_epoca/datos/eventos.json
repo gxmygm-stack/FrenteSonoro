@@ -5,7 +5,8 @@
    "id": "se_dia_radio",
    "nombre": {
     "es": "Día Mundial de la Radio",
-    "en": "World Radio Day"
+    "en": "World Radio Day",
+    "zh": "世界无线电日"
    },
    "fecha": "02-13",
    "multiplicador": 1.25

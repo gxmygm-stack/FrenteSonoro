@@ -9,60 +9,70 @@
    "distancia_m": 3,
    "nombre": {
     "es": "¿Qué suena en la oficina de transmisiones?",
-    "en": "What is that sound in the signals office?"
+    "en": "What is that sound in the signals office?",
+    "zh": "通信办公室里响的是什么？"
    },
    "descripcion": {
     "es": "Suena un aparato de la radio, el telégrafo o la prensa de la época. Elige cuál es entre cuatro. Sirve para reconocer los sonidos de las misiones de este mod.",
-    "en": "A device from the radio, telegraph or press of the period makes a sound. Pick which one it is out of four. It helps you recognise the sounds in this mod's missions."
+    "en": "A device from the radio, telegraph or press of the period makes a sound. Pick which one it is out of four. It helps you recognise the sounds in this mod's missions.",
+    "zh": "收音机、电报机或那个时代的印刷设备发出声音。从四个选项中选出正确的一个。用于辨认本模组任务中的声音。"
    },
    "opciones": [
     {
      "id": "teletipo",
      "sonido": "se_teletipo",
      "es": "un teletipo imprimiendo un parte",
-     "en": "a teleprinter printing a report"
+     "en": "a teleprinter printing a report",
+     "zh": "一台正在打印战报的电传打字机"
     },
     {
      "id": "maquina",
      "sonido": "se_maquina_escribir",
      "es": "una máquina de escribir",
-     "en": "a typewriter"
+     "en": "a typewriter",
+     "zh": "一台打字机"
     },
     {
      "id": "morse_cq",
      "sonido": "se_morse_cq",
      "es": "un telégrafo llamando a cualquier estación",
-     "en": "a telegraph calling any station"
+     "en": "a telegraph calling any station",
+     "zh": "一台呼叫任意电台的电报机"
     },
     {
      "id": "morse_v",
      "sonido": "se_morse_v",
      "es": "la V de la victoria en Morse",
-     "en": "the V for victory in Morse"
+     "en": "the V for victory in Morse",
+     "zh": "摩尔斯电码中的胜利字母 V"
     },
     {
      "id": "sos",
      "sonido": "se_sos_telegrafo",
      "es": "un SOS en el telégrafo de un barco",
-     "en": "an SOS on a ship's telegraph"
+     "en": "an SOS on a ship's telegraph",
+     "zh": "船用电报机发出的 SOS"
     },
     {
      "id": "dial",
      "sonido": "se_sintonizar",
      "es": "alguien buscando una emisora en el dial",
-     "en": "someone tuning the dial for a station"
+     "en": "someone tuning the dial for a station",
+     "zh": "有人在旋钮上搜寻电台"
     },
     {
      "id": "cuerda",
      "sonido": "se_gramofono_cuerda",
      "es": "dar cuerda a un gramófono",
-     "en": "winding up a gramophone"
+     "en": "winding up a gramophone",
+     "zh": "给留声机上发条"
     },
     {
      "id": "proyector",
      "sonido": "se_proyector",
      "es": "el proyector de un cine",
-     "en": "a cinema projector"
+     "en": "a cinema projector",
+     "zh": "电影放映机"
     }
    ]
   }

@@ -653,13 +653,13 @@ def describir_objetivo(sim, o: dict) -> str:
 	if tipo == "eliminar":
 		return tr("Tu equipo debe abatir a {n} enemigos.").format(n=int(o.get("cantidad", 10)))
 	if tipo == "llegar":
-		return tr("Llega a {z}.").format(z=o.get("zona") or nb or tr("el punto marcado"))
+		return tr("Llega a {z}.").format(z=tr(o["zona"]) if o.get("zona") else (nb or tr("el punto marcado")))
 	if tipo == "sobrevivir":
 		return tr("Aguanta {s} segundos.").format(s=int(o.get("segundos", 180)))
 	if tipo == "destruir_vehiculos":
 		return tr("Destruye {n} vehículos enemigos.").format(n=int(o.get("cantidad", 2)))
 	if tipo == "sigilo":
-		return tr("Llega a {z} sin que te descubran.").format(z=o.get("zona") or nb or tr("el punto marcado"))
+		return tr("Llega a {z} sin que te descubran.").format(z=tr(o["zona"]) if o.get("zona") else (nb or tr("el punto marcado")))
 	if tipo == "eliminar_oficial":
 		return tr("Elimina a {n}. Mejor en silencio, con el cuchillo por la espalda.").format(n=o.get("nombre_objetivo") or tr("el oficial enemigo"))
 	if tipo == "rescatar":
