@@ -5,10 +5,13 @@ readable `textos.json` catalogue, which the released game loads exactly like the
 
 ## What this pack covers
 
-- **`data/idiomas/zh/textos.json` — 4,803 entries, 100 % of the Spanish source catalogue.** Menus, options,
+- **`data/idiomas/zh/textos.json` — 4,874 entries, 100 % of the Spanish source catalogue.** Menus, options,
   screen-reader prompts, tutorial steps, key and gamepad descriptions, weapon/vehicle/aircraft/ship names and
   descriptions, maps and place names, sound catalogue, network and server messages, statistics, ranks, medals,
   campaign-selection strings and accessibility options.
+- **Campaign character sheets:** all 67 character names (rank + given name + surname, including nicknames) are in
+  the catalogue, and the character list now passes each name through `tr()`. The four remaining mountain names
+  (Suribachi, Tapotchau, Ap Bia, Chu Pong) were added to the place-name catalogue as well.
 - **`data/idiomas/zh/idioma.json`** — language code and display name (`简体中文`).
 - **`data/datos/*.json`** — Chinese added next to `es`/`en` for: the 50-term military glossary
   (term, definition, example), learning hints and aid-retirement notices, rule presets, shooting-range and
@@ -122,8 +125,8 @@ present, and the language is discovered simply because the folder contains `text
 
 ## Verification performed
 
-- `herramientas/i18n.py comprobar --idioma zh` → `4803 textos, 0 sin traducir, 0 con huecos mal.`
-- Extra QC: 4,803/4,803 keys present, no empty values, no duplicate ids, and the `{…}` plus `%s`/`%(…)s` token
+- `herramientas/i18n.py comprobar --idioma zh` → `4874 textos, 0 sin traducir, 0 con huecos mal.`
+- Extra QC: 4,874/4,874 keys present, no empty values, no duplicate ids, and the `{…}` plus `%s`/`%(…)s` token
   sets identical to the Spanish source for every entry.
 - Campaign check: 13/13 files, 740/740 nodes carry a non-empty `"zh"`; every file still parses as JSON and the
   insertion only adds `"zh"` keys inside the existing objects.
