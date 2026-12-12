@@ -28,6 +28,7 @@ POR_DEFECTO: dict = {
 		"menus_ciclicos": False,          # tras el último elemento de un menú, volver al primero
 		"voz_sapi": False,                # forzar la voz de Windows aunque haya lector de pantalla
 		"velocidad_sapi": 0,
+		"ritmo_lector": "rapido",         # cuánto espera el juego a que el lector acabe un mensaje: lento, normal, rapido, muy_rapido
 		"comprobar_actualizaciones": True,
 		"fuente_actualizaciones": "servidor",  # servidor, github, ambas o personalizada
 		"url_actualizaciones": "",        # la dirección personalizada (solo con la fuente «personalizada»)

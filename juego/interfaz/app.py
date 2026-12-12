@@ -43,6 +43,8 @@ class App:
 			self.pantalla = pygame.Surface((960, 600))
 		self.voz = Voz(sapi=self.cfg.obtener("general.voz_sapi"), muda=pruebas)
 		self.voz.detalle = self.cfg.obtener("general.detalle_voz", "normal")
+		from .voz import RITMOS
+		self.voz.cps = RITMOS.get(self.cfg.obtener("general.ritmo_lector", "rapido"), RITMOS["rapido"])
 		self.teclado = Teclado(self.cfg)
 		self.teclado.proveedor_estado = self.estado_teclas
 		medir = os.environ.get("FRENTESONORO_MEDIR_VOLUMEN") == "1"      # herramientas/medir_volumen.py: OpenAL de verdad, sin sonar
@@ -126,6 +128,9 @@ class App:
 				self.musica.poner_volumen(valor)
 		elif clave == "general.detalle_voz":
 			self.voz.detalle = valor
+		elif clave == "general.ritmo_lector":
+			from .voz import RITMOS
+			self.voz.cps = RITMOS.get(valor, RITMOS["rapido"])
 		elif clave == "audio.tomas_variadas_armas":
 			self.banco.armas_variadas = bool(valor)
 

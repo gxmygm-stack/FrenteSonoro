@@ -324,9 +324,11 @@ class PantallaJuego(Pantalla):
 		self.audio.motor.ocluir = self.audio._ocluir if self.cfg.obtener("audio.oclusion", True) else None
 		modo = self.info.get("nombre_modo", "")
 		if self.tutorial is not None:
-			modo = tr("Tutorial: {n}. Te daré una sola orden cada vez: haz solo eso, y cuando lo consigas oirás un sonido y te diré la siguiente. Sin prisa: aquí no hay enemigos.").format(
-				n=tr(self.tutorial.d["nombre"]))
-		texto = tr("Empieza la partida en {m}. {modo}").format(m=self.mapa.nombre, modo=modo)
+			# Corta: hasta que se dice entera no llega la primera orden.
+			from . import tutoriales
+			texto = tr("Tutorial {t}. Te daré una orden cada vez; al cumplirla oirás un sonido y la siguiente.").format(t=tutoriales.titulo(self.tutorial.d))
+		else:
+			texto = tr("Empieza la partida en {m}. {modo}").format(m=self.mapa.nombre, modo=modo)
 		hora, clima = self.estado.get("hora", "dia"), self.estado.get("clima", "despejado")
 		if hora != "dia" or clima != "despejado":
 			from .frente_cliente import nombre_clima           # 1.4.0: también los estados del tiempo de los mods
@@ -335,7 +337,7 @@ class PantallaJuego(Pantalla):
 		if self.info.get("briefing"):
 			texto += " " + self.info["briefing"]
 		# En cola y no interrumpiendo: espera a que acabe la radio del cuartel de «mando_inicio» (sonaban a la vez).
-		self.app.voz.decir(texto + " " + tr("F1 para la ayuda de teclas."), False, 3, 60)
+		self.app.voz.decir(texto if self.tutorial is not None else texto + " " + tr("F1 para la ayuda de teclas."), False, 3, 60)
 		yo = self.yo
 		if yo:
 			self.rumbo_local = yo.get("rumbo", 0.0)
@@ -953,8 +955,8 @@ class PantallaJuego(Pantalla):
 		puntos = self.yo.get("puntos_aparicion", []) or []
 		if not puntos:
 			return False
-		if not getattr(self.app, "pruebas", False) and (time.monotonic() < getattr(self.app.voz, "ocupada_hasta", 0.0) or getattr(self.app.voz, "cola", None)):
-			return True                          # primero se oye la presentación del tutorial entera; luego se aparece
+		if not getattr(self.app, "pruebas", False) and getattr(self.app.voz, "cola", None):
+			return True                          # la presentación ya va al lector; «Apareces» va en cola detrás, sin cortarla
 		quiero = str(self.tutorial.d.get("aparecer_en", "")).lower()
 		punto = next((p for p in puntos if quiero and quiero in str(p.get("nombre", "")).lower()), puntos[0])
 		self.tutorial.aparecido = True
@@ -1229,7 +1231,8 @@ class PantallaJuego(Pantalla):
 		elif t == "postura" and mio:
 			voz.decir({"pie": tr("De pie."), "agachado": tr("Agachado."), "tumbado": tr("Cuerpo a tierra.")}.get(e.get("postura"), ""), True, 3)
 		elif t == "aparicion" and mio:
-			voz.decir(tr("Apareces en {p}. Mirando al {c}.").format(p=e.get("punto", ""), c=geo.punto_cardinal(self.yo.get("rumbo", 0))), True, 3)
+			# En un tutorial no corta la presentación: va detrás (antes la cortaba, o había que esperarla entera).
+			voz.decir(tr("Apareces en {p}. Mirando al {c}.").format(p=e.get("punto", ""), c=geo.punto_cardinal(self.yo.get("rumbo", 0))), self.tutorial is None, 3, 30)
 		elif t == "eliminacion_silenciosa":
 			voz.decir(tr("Eliminación silenciosa."), False, 2, 4)
 		elif t == "sospecha":

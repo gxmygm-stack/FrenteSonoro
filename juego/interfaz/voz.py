@@ -21,7 +21,11 @@ from ..nucleo import registro
 from ..nucleo.i18n import tr
 
 log = registro.log("voz")
-CARACTERES_POR_SEGUNDO = 15.0
+CARACTERES_POR_SEGUNDO = 15.0       # la voz de Windows a velocidad 0
+# Lo que tarda el lector en decir cada carácter, según la opción «Ritmo de tu lector de pantalla». El juego espera ese
+# tiempo antes de decir el siguiente mensaje de la cola: si supone un lector lento y el tuyo es rápido, te quedas en
+# silencio esperando (1.4.7, foro). Quedarse corto no pierde nada: el lector pone en cola lo que no interrumpe.
+RITMOS = {"lento": 15.0, "normal": 22.0, "rapido": 30.0, "muy_rapido": 42.0}
 
 
 def abrir_salida(sapi: bool = False):
@@ -48,8 +52,22 @@ class Voz:
 		self.actual = None               # (texto, prioridad, fin, guardar) de lo que se está diciendo
 		self.al_hablar = None
 		self.velocidad = 1.0
+		self.cps = RITMOS["rapido"]        # caracteres por segundo del lector (la voz de Windows usa los suyos)
 		self.salida = None if muda else abrir_salida(sapi)
 		self.mostrar = None              # función(texto) para el texto grande en pantalla (baja visión)
+
+	def caracteres_por_segundo(self) -> float:
+		"""Con la voz de Windows, su velocidad; con un lector de pantalla, el ritmo elegido en las opciones."""
+		if self._es_sapi():
+			return CARACTERES_POR_SEGUNDO * self.velocidad
+		return self.cps
+
+	def _es_sapi(self) -> bool:
+		if self.salida is None:
+			return False
+		if self.__dict__.get("_sapi") is None:
+			self._sapi = "sapi" in str(self.nombre_salida()).lower()     # una vez: preguntarlo en cada mensaje cuesta
+		return self._sapi
 
 	def nombre_salida(self) -> str:
 		if self.salida is None:
@@ -103,7 +121,7 @@ class Voz:
 
 	def _hablar(self, texto: str, interrumpir: bool, guardar: bool, prioridad: int = 3) -> None:
 		ahora = time.monotonic()
-		dur = len(texto) / (CARACTERES_POR_SEGUNDO * self.velocidad) + 0.25
+		dur = len(texto) / self.caracteres_por_segundo() + 0.15
 		self.ocupada_hasta = ahora + dur
 		self.actual = (texto, prioridad, ahora + dur, guardar)
 		if self.al_hablar is not None:

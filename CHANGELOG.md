@@ -16,6 +16,11 @@ Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue
 - Mientras habla el lector, los efectos y la radio bajan durante todo el mensaje (antes, solo los 4 primeros segundos).
 - Pruebas nuevas en pruebas/test_146_mando_tutorial.py.
 
+### Sin esperas entre mensajes
+
+- El juego suponía un lector lento (15 caracteres por segundo) y esperaba ese tiempo antes de decir el siguiente mensaje: con un lector rápido había silencios, y al empezar un tutorial la primera orden tardaba unos 25 segundos. Nueva opción «Ritmo de tu lector de pantalla» (lento, normal, rápido o muy rápido; de fábrica, rápido, 30 caracteres por segundo). Quedarse corto no pierde nada: lo que no interrumpe se pone en cola en el propio lector. Con la voz de Windows se usa su velocidad.
+- Al empezar un tutorial, la presentación es corta («Tutorial 1. Moverse y orientarse, a pie…»), apareces en cuanto empieza a decirse y «Apareces en…» va detrás sin cortarla: la primera orden llega a los 6 o 7 segundos.
+
 ### Granadas como las de verdad (foro: Def-Leppard)
 
 Datos del manual de granadas del Ejército de EE. UU. (FM 3-23.30) y de las fichas de cada modelo.
