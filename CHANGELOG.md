@@ -2,7 +2,7 @@
 
 Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue la idea de «Keep a Changelog» y las versiones siguen el versionado semántico. Las novedades para jugadores, en lenguaje sencillo, están en data/docs/novedades.html.
 
-## 1.4.6, en preparación
+## 1.4.6, 2026-12-12
 
 ### Los tutoriales con mando (foro: Byron Aguilar)
 

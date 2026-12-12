@@ -1,10 +1,5 @@
-Frente Sonoro 1.4.5.
-Arreglado: antes de cerrarse para actualizar, el aviso «Todo listo» no se oía. Ahora el juego espera a que tu lector termine de decirlo.
-Al volver a abrirse después de actualizar, el juego te dice a qué versión se ha actualizado y dónde están las novedades.
-Arreglado: junto a la base o a una bandera, la munición y las granadas se rellenaban al momento y parecía que no bajaban. Ahora las cajas reponen poco a poco y te lo dicen.
-La BAR suena a disparo de verdad, las bombas suenan como deben y el motor de tu vehículo baja mientras habla el lector.
-Mando: nueva opción para invertir la palanca del avión, y cruceta arriba te encara hacia el enemigo con la mira a su altura.
-Las ametralladoras disparan a su cadencia real y las de los nidos se recalientan si no tiras en ráfagas.
-En los tutoriales, las armas y los vehículos tienen su nombre real.
-Con JAWS ya se gira con las flechas.
-Los enemigos heridos graves se avisan, los compañeros solo gritan «¡Contacto!» si lo ven, y las misiones de rescate o sabotaje ya no tienen banderas.
+Frente Sonoro 1.4.6.
+Si juegas con mando, los tutoriales te dicen los botones de tu mando en vez de las teclas: con los nombres de tu mando (Xbox, PlayStation o Nintendo) y con los botones que tengas asignados.
+Todos los pasos de los tutoriales se pueden hacer con el mando.
+Con el asistente de vuelo puesto, la palanca del mando cambia el rumbo y la altura, como las flechas.
+«Abandonar el cuerpo» elegido en la lista de acciones del mando se hace a la primera.

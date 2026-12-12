@@ -5,7 +5,7 @@ versión: las herramientas de compilación y publicación la leen de aquí.
 """
 
 NOMBRE = "Frente Sonoro"
-VERSION = "1.4.5"
+VERSION = "1.4.6"
 AUTOR = "Héctor J. Benítez Corredera"
 ANIO = "2026"
 # Repositorio de GitHub: cuando exista, basta con cambiar esta línea; el actualizador y el menú Acerca de la usan.
