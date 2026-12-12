@@ -159,7 +159,7 @@ TUTORIALES = [
 		 (es("Despega otra vez, sube a 200 metros y salta con la E. El paracaídas se abre con la P, o solo cerca del suelo."), es("Despega otra vez, sube a 200 metros y salta con {usar@avion}. El paracaídas se abre con {saltar}, o solo cerca del suelo."),
 		  lambda j, t: t.cuenta.get("paracaidas_mio", 0) >= 1),
 	 ]},
-	{"id": "naval", "nombre": es("Desembarco y barcos"), "mapa": "cabo_tormenta", "modo": "entrenamiento",
+	{"id": "naval", "nombre": es("Desembarco y barcos"), "mapa": "cabo_tormenta", "modo": "entrenamiento", "aparecer_en": "lancha",
 	 "descripcion": es("Aparecer en una lancha, navegar con la sonda, varar en la playa y desembarcar."),
 	 "pasos": [
 		 (es("Si no estás en una lancha, pulsa F11 dos veces y al aparecer elige una lancha de desembarco como punto de aparición."), es("Si no estás en una lancha, abandona el cuerpo con {reaparecer} y al aparecer elige una lancha de desembarco como punto de aparición."), lambda j, t: _veh(j) == "lancha"),
@@ -193,6 +193,9 @@ class Tutorial:
 		self.rumbo0 = None
 		self.terminado = False
 		self._dicho = False
+		self._pendiente = None             # la instrucción dicha, hasta que se oye de verdad
+		self._reintentos = 0
+		self.aparecido = False
 
 	def anotar(self, aid: str) -> None:
 		self.usadas.add(aid)
@@ -266,6 +269,22 @@ class Tutorial:
 		elif t == "bandera" and e.get("estado") == "capturada" and e.get("equipo") == j.yo.get("equipo"):
 			c["captura_nuestra"] = c.get("captura_nuestra", 0) + 1
 
+	def _vigilar_instruccion(self, j) -> None:
+		"""Si un aviso urgente vació la cola de la voz antes de decir la instrucción, se vuelve a pedir: antes se perdía
+		y el tutorial se quedaba callado (no se oía «Paso 1 de 8»)."""
+		voz = j.app.voz
+		texto = self._pendiente
+		if texto in list(getattr(voz, "historial", []))[-30:]:
+			self._pendiente = None               # ya se ha dicho
+			return
+		if any(c[2] == texto for c in getattr(voz, "cola", [])):
+			return                               # sigue esperando su turno
+		if self._reintentos >= 3:
+			self._pendiente = None
+			return
+		self._reintentos += 1
+		voz.decir(texto, False, 2, 30)
+
 	def actualizar(self, j, dt: float) -> None:
 		self.j = j
 		if self.terminado or not j.yo or not j.yo.get("vivo") and self.i == 0:
@@ -277,7 +296,11 @@ class Tutorial:
 			if self.i == 0 and not getattr(self, "_explicado", False):
 				self._explicado = True
 				extra = " " + self.ayuda_inicial()
-			j.app.voz.decir(self.texto_actual() + extra, False, 2, 30)
+			self._pendiente = self.texto_actual() + extra
+			self._reintentos = 0
+			j.app.voz.decir(self._pendiente, False, 2, 30)
+		elif self._pendiente is not None:
+			self._vigilar_instruccion(j)
 		for k in ("adelante", "atras", "izquierda", "derecha"):
 			if j.tk.pulsada(k):
 				self.ejes.add(k)

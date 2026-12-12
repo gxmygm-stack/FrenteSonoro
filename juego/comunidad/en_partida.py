@@ -386,7 +386,7 @@ class ComplementoRed:
 			partes.append(tr("Estás de espectador. Tab sigue a otro soldado y T pasa al oyente libre."))
 		if self.repeticion:
 			partes.append(tr("Repetición. F1 para sus teclas."))
-		elif not self.en_red:
+		elif not self.en_red and getattr(self.j, "tutorial", None) is None:     # en un tutorial, solo sus instrucciones
 			from . import progreso
 			ev = progreso.texto_eventos()
 			if ev:

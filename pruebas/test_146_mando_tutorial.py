@@ -110,3 +110,27 @@ def test_asistente_de_vuelo_con_la_palanca():
 	falso = SimpleNamespace(app=j.app, cfg=j.app.cfg)
 	g, c, f, l = PantallaJuego._mando_asistente(falso, 1 / 30)
 	assert g == 1.0 and c == 1.0                # a la derecha y hacia delante: más rumbo y más altura
+
+
+# ---------------------------------------------------------------------- 1.4.7: la instrucción no se pierde
+def test_la_instruccion_se_repite_si_un_aviso_vacia_la_cola():
+	from collections import deque
+	dichos = []
+	voz = SimpleNamespace(historial=deque(maxlen=400), cola=[], decir=lambda t, *a, **k: dichos.append(t))
+	t = tutoriales.Tutorial(tutoriales.TUTORIALES[0])
+	j = SimpleNamespace(app=SimpleNamespace(voz=voz))
+	t._pendiente = "Paso 1 de 8: gira."
+	t._vigilar_instruccion(j)                     # no está en la cola ni se ha dicho: un aviso urgente la borró
+	assert dichos == ["Paso 1 de 8: gira."]
+	voz.cola = [(2, 0, "Paso 1 de 8: gira.", True)]
+	t._vigilar_instruccion(j)                     # esperando su turno: no se repite
+	assert len(dichos) == 1
+	voz.cola = []
+	voz.historial.append("Paso 1 de 8: gira.")
+	t._vigilar_instruccion(j)                     # ya se oyó
+	assert t._pendiente is None and len(dichos) == 1
+
+
+def test_el_desembarco_aparece_en_la_lancha():
+	d = next(t for t in tutoriales.TUTORIALES if t["id"] == "naval")
+	assert d.get("aparecer_en") == "lancha"

@@ -136,11 +136,13 @@ def test_sin_posicion_en_menus(app_robot):
 
 def test_abandonar_desde_pausa_sobre_aparicion(app_robot):
 	"""Fallo encontrado jugando: abandonar desde la pausa abierta encima del menú de aparición dejaba ese menú arriba."""
-	from juego.interfaz.pantallas import MenuPrincipal, MenuTutoriales
+	from juego.interfaz import partida
+	from juego.interfaz.pantallas import MenuPrincipal
+	from juego.mundo import catalogo
 	app = app_robot
 	app.poner(MenuPrincipal(app))
-	app.poner(MenuTutoriales(app))
-	tecla(app, pygame.K_RETURN)
+	# Entrenamiento libre (los tutoriales ya no abren este menú al empezar: el soldado aparece solo, 1.4.7)
+	partida.iniciar_local(app, catalogo.ficha("campo_instruccion"), "entrenamiento", bots=0)
 	frames(app, 20)
 	assert type(app.pila[-1]).__name__ == "MenuAparicion"
 	assert not any(getattr(o, "es_volver", False) for o in app.pila[-1].opciones)

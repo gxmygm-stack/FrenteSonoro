@@ -104,6 +104,7 @@ class ClienteFrente:
 	def actualizar(self, dt: float) -> None:
 		if self._asumir and self.j.yo:
 			self._asumir = False
+			self._asumir_solo = True              # lo pide el juego, no la persona: si no hay comandante en este modo, en silencio
 			self.j.acciones.append("cmd_asumir")
 
 	# ------------------------------------------------------------------ teclas
@@ -170,6 +171,8 @@ class ClienteFrente:
 
 	def _ev_cmd_aviso(self, e):
 		m = e.get("motivo")
+		if m == "no_disponible" and self.__dict__.pop("_asumir_solo", False):
+			return                                # entrenamiento y tutoriales: antes cortaba la voz al aparecer (y el paso del tutorial)
 		h = nombre_habilidad(e.get("habilidad", ""), self.nacion())
 		txt = {"no_disponible": tr("La radio del comandante no está disponible en este modo."),
 			   "ya_hay_jefe": tr("Tu bando ya tiene comandante: {n}.").format(n=e.get("nombre", "")),

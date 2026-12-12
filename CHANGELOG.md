@@ -2,6 +2,17 @@
 
 Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue la idea de «Keep a Changelog» y las versiones siguen el versionado semántico. Las novedades para jugadores, en lenguaje sencillo, están en data/docs/novedades.html.
 
+## 1.4.7, en preparación
+
+### Los tutoriales se entienden desde el primer momento (foro)
+
+- Al empezar un tutorial se aparece solo en la base (en el de desembarco, en la lancha), cuando termina la presentación: antes se abría el menú de aparición, con su «Aparecer en: Base de Aliados, 1 de 8», y quien empieza no sabía que tenía que bajar hasta «Aparecer» y pulsar Intro, así que el tutorial no arrancaba (Juego._aparecer_tutorial, campo «aparecer_en» del tutorial).
+- La presentación dice qué tutorial es y cómo funciona («te daré una sola orden cada vez…») en vez de «Entrenamiento libre».
+- La instrucción del paso ya no se pierde: si un aviso urgente vaciaba la cola de la voz antes de decirla, el tutorial se quedaba callado. Ahora se vuelve a pedir hasta que se oye (Tutorial._vigilar_instruccion).
+- Arreglado: al aparecer en cualquier partida local sin comandante (entrenamiento, tutoriales), el juego pedía el puesto de comandante por su cuenta y decía «La radio del comandante no está disponible en este modo» con un pitido de error, cortando lo que se estaba diciendo. Ahora, si lo pide el juego y no hay comandante, calla.
+- En un tutorial, el menú de aparición (al reaparecer) explica cómo se usa, con teclado o con mando, y no se dicen los eventos del día.
+- Pruebas nuevas en pruebas/test_146_mando_tutorial.py.
+
 ## 1.4.6, 2026-12-12
 
 ### Los tutoriales con mando (foro: Byron Aguilar)

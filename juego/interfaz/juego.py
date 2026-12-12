@@ -307,6 +307,9 @@ class PantallaJuego(Pantalla):
 		self.mando("mando_inicio")
 		self.audio.motor.ocluir = self.audio._ocluir if self.cfg.obtener("audio.oclusion", True) else None
 		modo = self.info.get("nombre_modo", "")
+		if self.tutorial is not None:
+			modo = tr("Tutorial: {n}. Te daré una sola orden cada vez: haz solo eso, y cuando lo consigas oirás un sonido y te diré la siguiente. Sin prisa: aquí no hay enemigos.").format(
+				n=tr(self.tutorial.d["nombre"]))
 		texto = tr("Empieza la partida en {m}. {modo}").format(m=self.mapa.nombre, modo=modo)
 		hora, clima = self.estado.get("hora", "dia"), self.estado.get("clima", "despejado")
 		if hora != "dia" or clima != "despejado":
@@ -916,9 +919,30 @@ class PantallaJuego(Pantalla):
 	def _abrir_aparicion(self) -> None:
 		if self.aparicion_abierta or self.yo.get("vivo"):
 			return
+		if self.tutorial is not None and not getattr(self.tutorial, "aparecido", False) and self._aparecer_tutorial():
+			return
 		from .pantallas_partida import MenuAparicion
 		self.aparicion_abierta = True
 		self.app.poner(MenuAparicion(self.app, self))
+		if self.tutorial is not None:
+			mando = self.app.con_mando() if hasattr(self.app, "con_mando") else False
+			self.app.voz.decir(tr("En este menú, arriba y abajo van por las opciones, e izquierda y derecha cambian el punto o la clase. Cuando esté a tu gusto, baja hasta «Aparecer» y pulsa A.") if mando else
+							   tr("En este menú, las flechas arriba y abajo van por las opciones, e izquierda y derecha cambian el punto o la clase. Cuando esté a tu gusto, baja hasta «Aparecer» y pulsa Intro."), False, 2, 20)
+
+	def _aparecer_tutorial(self) -> bool:
+		"""Al empezar un tutorial se aparece solo, en la base (o donde diga el tutorial, como la lancha del desembarco):
+		el menú de aparición, con su «1 de 8», despistaba al que empieza y el primer paso no llegaba (foro, 1.4.7)."""
+		puntos = self.yo.get("puntos_aparicion", []) or []
+		if not puntos:
+			return False
+		if not getattr(self.app, "pruebas", False) and time.monotonic() < getattr(self.app.voz, "ocupada_hasta", 0.0):
+			return True                          # primero se oye la presentación del tutorial entera; luego se aparece
+		quiero = str(self.tutorial.d.get("aparecer_en", "")).lower()
+		punto = next((p for p in puntos if quiero and quiero in str(p.get("nombre", "")).lower()), puntos[0])
+		self.tutorial.aparecido = True
+		self.aparicion_abierta = True          # hasta estar vivo (_vida_y_muerte lo vuelve a poner en falso)
+		self.aparecer(punto["id"], self.yo.get("clase") or "asalto")
+		return True
 
 	def aparecer(self, punto: str, clase: str, principal: str = "") -> None:
 		self.acciones.append(f"aparecer:{punto}:{clase}:{principal}")
