@@ -1861,6 +1861,22 @@ class PantallaJuego(Pantalla):
 		obj = None
 		if self.blanco is not None:
 			obj = next((c for c in cands if c[1]["id"] == self.blanco), None)
+			if obj is None:
+				# Tu blanco ha dejado de verse: casi siempre se ha agachado o tumbado al oír tus tiros (de lejos ya no se
+				# ve) o se ha metido tras algo. Antes el tono saltaba en silencio a otro y parecía derribado sin el sonido
+				# de baja (foro, 1.4.7). Ahora se dice, el tono calla y, si vuelve a asomar, se avisa y sigue con él.
+				estado = self._estado_blanco()
+				if estado == "oculto" and self.__dict__.get("_blanco_visto", True):
+					self._blanco_visto = False
+					self.app.voz.aviso(tr("Tu blanco ya no se ve: se ha agachado, tumbado o cubierto, pero sigue vivo. Espera a que asome o elige otro."), 2, 5)
+				elif estado == "fuera":
+					self.blanco = None
+					self._blanco_visto = True
+				self.fijado = False
+				return
+			if not self.__dict__.get("_blanco_visto", True):
+				self._blanco_visto = True
+				self.app.voz.aviso(tr("Tu blanco vuelve a verse."), 2, 4)
 		if obj is None and cands:
 			obj = cands[0]
 		if obj is None:
@@ -1877,6 +1893,18 @@ class PantallaJuego(Pantalla):
 			self.audio.sonar("apuntar_fijado", None, "navegacion", 0.6)
 		self.fijado = fijado
 
+	def _estado_blanco(self) -> str:
+		"""Qué es de tu blanco elegido cuando no está entre los que se pueden elegir: «oculto» (vivo, pero tu equipo ya no
+		lo ve), «visto» (se le ve, pero no delante de ti: te has girado) o «fuera» (muerto, destruido o ya no existe)."""
+		b = self.blanco
+		if isinstance(b, str) and b.startswith("o"):
+			o = next((x for x in self.estado.get("objetivos", []) if f"o{x['id']}" == b), None)
+			return "fuera" if o is None or o.get("destruido") else "visto"
+		s = next((x for x in self.estado.get("soldados", []) if x["id"] == b), None)
+		if s is None or not s.get("vivo"):
+			return "fuera"
+		return "visto" if s.get("detectado") else "oculto"
+
 	def _elegir_blanco(self, delta: int) -> None:
 		if int(self.cfg.obtener("juego.asistencia_punteria", 2)) < 2:
 			self.decir(tr("La ayuda para elegir blanco está desactivada en las opciones."))
@@ -1889,6 +1917,7 @@ class PantallaJuego(Pantalla):
 		ids = [c[1]["id"] for c in cands]
 		i = (ids.index(self.blanco) + delta) % len(ids) if self.blanco in ids else 0
 		self.blanco = ids[i]
+		self._blanco_visto = True
 		c = cands[i]
 		s = c[1]
 		if s.get("objetivo"):
@@ -2069,6 +2098,7 @@ class PantallaJuego(Pantalla):
 				self.decir(tr("No hay ningún blanco a la vista."))
 			return
 		self.blanco = c[1]["id"]
+		self._blanco_visto = True
 		e = Entrada(acciones=[])
 		e.giro_delta = c[3]
 		e.cabeceo_delta = c[4]

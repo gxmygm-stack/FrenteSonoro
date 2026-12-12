@@ -52,6 +52,10 @@ Datos del manual de granadas del Ejército de EE. UU. (FM 3-23.30) y de las fich
   - El entrenamiento y los tutoriales ponen un nido de ametralladora en tu base: el único del campo de instrucción estaba en una bandera, a 365 metros (Entrenamiento.poner_nido).
   - Al aparecer en la base del entrenamiento se elige un punto desde el que las dianas de 15, 30, 60 y 120 metros quedan delante, a la vista y a más de 10 metros: desde algunos puntos del anillo de la base la de 15 quedaba a un lado o pegada y el Tabulador no la daba (Entrenamiento.aparicion_buena).
 
+### El blanco que se esconde (foro)
+
+- Si el enemigo que tienes elegido deja de verse (casi siempre porque se agacha o se tumba al oír tus tiros, y de lejos ya no se le ve: de pie se ve hasta 260 metros, agachado hasta 170 y tumbado hasta 70), el juego lo dice. Antes el tono de puntería saltaba en silencio a otro blanco y parecía derribado sin el sonido de baja, y luego el Tabulador lo volvía a encontrar en el mismo sitio. Ahora el tono calla, el blanco se conserva y, si vuelve a asomar, se avisa «Tu blanco vuelve a verse» (PantallaJuego._estado_blanco). Prueba nueva en pruebas/test_147_blanco_oculto.py.
+
 ### Perfiles y actualizaciones (foro)
 
 - Los perfiles dicen lo que cambian de los controles: «Ciego con experiencia» hace correr siempre (Mayúsculas para andar), y «Una mano» y «Temblor» ponen los modificadores pegajosos. Quien los elegía en el asistente no sabía por qué su soldado corría siempre o por qué oía «Control pegado para la siguiente tecla». Las descripciones y el manual lo explican, con dónde se cambia.

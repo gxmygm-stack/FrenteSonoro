@@ -4177,7 +4177,9 @@
   "Únete a un servidor o crea uno en tu red.": "Join a server or host one on your network.",
   "árbol": "tree",
   "élite": "elite",
-  "Lo hacen los modificadores pegajosos; se quitan en Opciones, Controles y automatismos.": "This is the sticky modifiers option; turn it off in Options, Controls and automation."
+  "Lo hacen los modificadores pegajosos; se quitan en Opciones, Controles y automatismos.": "This is the sticky modifiers option; turn it off in Options, Controls and automation.",
+  "Tu blanco vuelve a verse.": "Your target can be seen again.",
+  "Tu blanco ya no se ve: se ha agachado, tumbado o cubierto, pero sigue vivo. Espera a que asome o elige otro.": "Your target can no longer be seen: it has crouched, gone prone or taken cover, but it is still alive. Wait for it to show itself or pick another."
  },
  "_obsoletos": {
   " El siguiente es el {i}: «{n}».": " The next one is number {i}: \"{n}\".",
