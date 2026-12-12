@@ -4,7 +4,7 @@
 
 Infantería, blindados, aviones, helicópteros y barcos comparten el mismo campo de batalla en la Segunda Guerra Mundial y en la guerra de Vietnam. Todo se juega de oído: sonido binaural, voz por el lector de pantalla, línea braille y ayudas de orientación en cada mecánica.
 
-- **Versión:** 1.4.6
+- **Versión:** 1.4.7
 - **Plataforma:** Windows 10 y 11 de 64 bits, portable (no se instala)
 - **Idiomas:** español e inglés (interfaz, voces grabadas y documentación principal)
 - **Autor:** Héctor J. Benítez Corredera
@@ -79,6 +79,7 @@ No hay instalación: tus opciones, perfiles y partidas se guardan en la carpeta 
 ### Accesibilidad de serie
 
 - Todo se maneja con el teclado o con un mando. Todas las teclas y todos los botones se pueden cambiar. Con mando, los tutoriales dicen los botones de tu mando en vez de las teclas.
+- Arranca en el idioma de Windows: español, inglés o cualquier traducción que se añada en data\idiomas.
 - El juego habla por tu lector de pantalla y su línea braille. Los mensajes tienen prioridades: lo urgente interrumpe, los avisos viejos caducan, Control calla la voz y hay historial para repasar lo dicho.
 - Verbosidad breve, normal o detallada por canal (radio, objetivos, combate y orientación), con ejemplo al cambiarla.
 - Ayuda F1 en todas las opciones de todos los menús. Si te quedas quieto en un menú, el juego puede repetirte la opción.

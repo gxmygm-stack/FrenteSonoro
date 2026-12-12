@@ -41,13 +41,13 @@ def _errores_del_registro():
 
 def jugar(mision_id: str | None = None, mapa_id: str | None = None, modo: str = "conquista", tickets: int = 100, bots: int = 10,
 		  limite: float = 1500.0, dificultad: str = "normal", equipo: str = "A", plantilla: str | None = None, campana: str | None = None,
-		  semilla: int = 7) -> dict:
+		  semilla: int = 7, semilla_sim: int = 11) -> dict:
 	logging.basicConfig(level=logging.WARNING)
 	errores = _errores_del_registro()
 	from juego.ia.bots import Cerebro, Comandante
 	from juego.mundo import catalogo
 	from juego.simulacion import generador_misiones as gm
-	from juego.simulacion import modos
+	from juego.simulacion import datos, modos
 	from juego.simulacion.simulacion import PASO, Simulacion
 	t0 = time.perf_counter()
 	mision = None
@@ -72,7 +72,7 @@ def jugar(mision_id: str | None = None, mapa_id: str | None = None, modo: str = 
 	else:
 		ficha = catalogo.ficha(mapa_id)
 	mapa = catalogo.construir(ficha)
-	sim = Simulacion(mapa, None, {"tickets": tickets, "dificultad": dificultad}, semilla=11)
+	sim = Simulacion(mapa, None, {"tickets": tickets, "dificultad": dificultad}, semilla=semilla_sim)
 	ia = Comandante(sim, dificultad, semilla=13)
 	jugador = sim.añadir_soldado("Jugador", equipo, False, (mision or {}).get("clase_recomendada", "asalto"))
 	jugador.escuadra = 1
@@ -87,6 +87,10 @@ def jugar(mision_id: str | None = None, mapa_id: str | None = None, modo: str = 
 	c = Cerebro(jugador, ia.rng)
 	ia.cerebros[jugador.id] = c
 	cuenta = collections.Counter()
+	choques = collections.Counter()      # «tipo de vehículo/contra qué» de cada vehiculo_choque
+	roces = collections.Counter()
+	conducido = collections.Counter()    # segundos con conductor, por tipo de vehículo
+	destruidos_choque = collections.Counter()
 	objetivos_hechos = []
 	pasos = 0
 	tiempos = []
@@ -136,8 +140,18 @@ def jugar(mision_id: str | None = None, mapa_id: str | None = None, modo: str = 
 		sim.paso(PASO)
 		tiempos.append(time.perf_counter() - a)
 		pasos += 1
+		if pasos % 30 == 0:
+			for v in sim.vehiculos.values():
+				if not v.destruido and v.categoria != "fijo" and v.asientos and v.asientos[0].ocupante is not None:
+					conducido[datos.tipo_base(v.tipo)] += 1
 		for e in sim.sacar_eventos():
 			cuenta[e["tipo"]] += 1
+			if e["tipo"] in ("vehiculo_choque", "vehiculo_roce"):
+				v = sim.vehiculos.get(e.get("vehiculo"))
+				clave = f"{datos.tipo_base(v.tipo) if v else '?'}/{e.get('contra', '?')}"
+				(choques if e["tipo"] == "vehiculo_choque" else roces)[clave] += 1
+				if e["tipo"] == "vehiculo_choque" and v is not None and v.destruido:
+					destruidos_choque[clave] += 1
 			if e["tipo"] == "mision_hecho":
 				objetivos_hechos.append(round(sim.t))
 	tiempos.sort()
@@ -153,6 +167,10 @@ def jugar(mision_id: str | None = None, mapa_id: str | None = None, modo: str = 
 		"despegues": cuenta["despegue"], "aterrizajes": cuenta["aterrizaje"], "varados": cuenta["varado"], "vehiculos_destruidos": cuenta["vehiculo_destruido"],
 		"curas": cuenta["curar"], "reparaciones": cuenta["reparar"], "marcados": cuenta["marcado"], "paracaidas": cuenta["paracaidas"],
 		"vehiculos_movidos": vehiculos_usados,
+		# Conducción de los bots: choques y roces por «vehículo/contra qué», minutos conducidos y choques por minuto.
+		"choques": dict(choques.most_common()), "roces": dict(roces.most_common()), "destruidos_por_choque": dict(destruidos_choque),
+		"minutos_conducidos": {k: round(n / 60, 1) for k, n in conducido.most_common()},
+		"choques_por_minuto": round(sum(choques.values()) / max(sum(conducido.values()) / 60, 1e-9), 2) if conducido else 0.0,
 		"tick_ms": {"p50": round(tiempos[n // 2] * 1e3, 1), "p95": round(tiempos[int(n * 0.95)] * 1e3, 1), "p99": round(tiempos[int(n * 0.99)] * 1e3, 1)},
 		"errores": errores.mensajes[:5], "n_errores": len(errores.mensajes),
 	}
@@ -190,6 +208,7 @@ def main() -> int:
 	p.add_argument("--procesos", type=int, default=6)
 	p.add_argument("--plantilla", help="genera una misión de esta plantilla en --mapa")
 	p.add_argument("--campana", help="id_campaña:índice (desde 0)")
+	p.add_argument("--semilla", type=int, default=11, help="semilla de la simulación (para repetir la misma partida)")
 	a = p.parse_args()
 	if a.todo:
 		from juego.mundo import catalogo
@@ -217,7 +236,7 @@ def main() -> int:
 		(RAIZ / "data" / "logs" / "jugar_automatico.json").write_text(json.dumps(resultados, ensure_ascii=False, indent=1), encoding="utf-8")
 		malas = [r for r in resultados if r.get("excepcion") or r.get("n_errores") or not r.get("terminada")]
 		return 1 if malas else 0
-	print(json.dumps(jugar(a.mision, a.mapa, a.modo, a.tickets, a.bots, a.limite, plantilla=a.plantilla, campana=a.campana), ensure_ascii=False))
+	print(json.dumps(jugar(a.mision, a.mapa, a.modo, a.tickets, a.bots, a.limite, plantilla=a.plantilla, campana=a.campana, semilla_sim=a.semilla), ensure_ascii=False))
 	return 0
 
 

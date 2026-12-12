@@ -33,11 +33,29 @@ class Navegacion:
 				for iy in range(int(e.y0 // c), int(e.y1 // c) + 1):
 					bloq_ed.add(iy * n + ix)
 		obst = {}
+		extra = {}
+		vehiculo = loc in ("rueda", "oruga")
 		for o in m.obstaculos:
-			if o.radio >= 1.0 or o.tipo in ("sacos", "erizo", "muro", "roca", "seto", "escombros"):
-
+			grande = o.radio >= 1.0 or o.tipo in ("sacos", "erizo", "muro", "roca", "seto", "escombros")
+			if grande:
 				i = int(round(o.y / c)) * n + int(round(o.x / c))
 				obst[i] = max(obst.get(i, 0), o.radio)
+			if vehiculo:
+				# 1.4.7: para un vehículo cuentan también los árboles (antes eran invisibles y los bots se estrellaban
+				# contra ellos) y el borde de lo grande, con la anchura del vehículo. Encarecen la celda, no la cierran:
+				# un bosque se cruza si no hay otro camino. Los de cadenas tumban los árboles: les cuestan poco.
+				if grande:
+					sube = 4.0
+				elif o.tipo in ("arbol", "abeto", "bambu", "palmera"):
+					sube = 0.4 if loc == "oruga" else 1.5
+				else:
+					continue
+				r = o.radio + 2.5
+				for ix in range(int((o.x - r) / c + 0.5), int((o.x + r) / c + 0.5) + 1):
+					for iy in range(int((o.y - r) / c + 0.5), int((o.y + r) / c + 0.5) + 1):
+						if 0 <= ix < n and 0 <= iy < n:
+							i = iy * n + ix
+							extra[i] = min(6.0, extra.get(i, 0.0) + sube)
 		plataformas = m.plataformas
 		# La pendiente de cada celda no cambia en toda la partida: se calcula una vez (los costes se rehacen cuando una
 		# obra o una explosión cambian los obstáculos, 1.4.0).
@@ -86,6 +104,8 @@ class Navegacion:
 				sup = m.superficies[i]
 				if loc != "pie" and sup in (4, 5, 9):
 					coste *= 0.6                                    # los vehículos prefieren caminos
+				if i in extra:
+					coste += extra[i]
 				costes[i] = coste
 		self._costes[loc] = costes
 		return costes
@@ -253,6 +273,22 @@ class Navegacion:
 				break
 			i = mejor
 		return ((i % n) * self.c, (i // n) * self.c)
+
+	def paso_campo_recto(self, x: float, y: float, destino, loc: str = "pie", adelanto: int = 4):
+		"""Como paso_campo, pero el punto más lejano (de «adelanto» celdas a una) al que se llega en línea recta sin pisar
+		celdas cerradas ni mucho más caras. Así un vehículo no recorta la esquina de una casa, un seto o un bosquecillo
+		por ir derecho a un punto que está cuatro celdas más allá (1.4.7)."""
+		costes = self._coste_celda(loc)
+		p = None
+		for k in range(adelanto, 0, -1):
+			p = self.paso_campo(x, y, destino, loc, adelanto=k)
+			if p is None or self._recta_libre((x, y), p, costes):
+				return p
+		return p
+
+	def recta_libre(self, p, q, loc: str = "pie") -> bool:
+		"""¿Se puede ir de p a q en línea recta sin pisar celdas cerradas ni mucho más caras para esa forma de moverse?"""
+		return self._recta_libre(p, q, self._coste_celda(loc))
 
 	def _recta_libre(self, p, q, costes) -> bool:
 		d = math.hypot(q[0] - p[0], q[1] - p[1])

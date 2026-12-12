@@ -1,4 +1,4 @@
-FRENTE SONORO 1.4.6
+FRENTE SONORO 1.4.7
 
 A 3D combined-arms war audio game set in the Second World War and the Vietnam War, accessible to blind players.
 Author: Héctor J. Benítez Corredera.
@@ -21,6 +21,7 @@ Nothing is installed. Everything of yours (options, profile, keys, maps and miss
 
 WHAT IS NEW IN 1.4
 
+- 1.4.7: the game starts in the Windows language (Spanish, English or any added translation); English is now complete; new mission "Sunday at Pearl Harbor" on the anti-aircraft guns; bots no longer crash vehicles; tutorials tell you the exact name of each thing in the B list; aiming follows the enemy's posture, tells you whether the target is in range and lets you hear where your bullet lands; help to land the helicopter and announcements of who gets into your vehicle; campaign progress is no longer lost when the game is reopened.
 - 1.4.6: on the controller, the tutorials tell you your controller buttons instead of the keys and can be completed entirely with it; the flight assistant follows the controller stick.
 - 1.4.5: ammo crates refill gradually and tell you (before, ammo seemed not to go down near the base); the BAR sounds like a gunshot; bombs whistle and explode properly; your own engine gets quieter while the screen reader speaks; option to invert the plane stick; machine guns fire at their real rate and air-cooled emplaced ones overheat; weapons in the tutorials have their real names; with JAWS you can now turn with the arrows; on the controller, D-pad up faces the enemy; a badly wounded enemy is announced; rescue or sabotage missions no longer have flags; before closing to update, the game lets your screen reader finish the message, and when it opens again it tells you it has been updated.
 - 1.4.4: while an update downloads, any key tells you how it is going; the route beacon no longer repeats "You have arrived" non-stop next to a vehicle; the game sounds much louder (the master volume can go above 100% and distant combat is easier to hear), and 3D sound works with any headphones, including gaming headsets that Windows sets to 7.1, such as SteelSeries.

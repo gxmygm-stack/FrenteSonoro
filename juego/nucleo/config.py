@@ -39,6 +39,7 @@ POR_DEFECTO: dict = {
 		"perfil_activo": "personalizado", # el perfil de jugador elegido (data/datos/perfiles.json)
 	},
 	"audio": {
+		"impactos_lejanos_propios": True, # 1.4.7: oír dónde pega tu bala aunque caiga lejos
 		"motor": "auto",                  # auto, openal (HRTF) o estereo
 		"hrtf": True,
 		"volumen_general": 1.0,           # 1.4.4: puede pasar del 100 % (hasta 400 %); antes, 0.9

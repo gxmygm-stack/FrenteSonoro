@@ -179,7 +179,7 @@ class _Generador:
 		self.flags = []
 		if dadas:
 			for i, b in enumerate(dadas):
-				self.flags.append({"nombre": b.get("nombre", nombres[i % len(nombres)]), "pos": list(b["pos"][:2]), "dueño": b.get("dueño", "neutral"), "radio": b.get("radio", 14)})
+				self.flags.append({"nombre": tr(b.get("nombre", nombres[i % len(nombres)])), "pos": list(b["pos"][:2]), "dueño": b.get("dueño", "neutral"), "radio": b.get("radio", 14)})
 		else:
 			ymin, ymax = (0.36 * T, 0.8 * T) if self.bioma == "costa" else (0.4 * T, 0.8 * T) if self.bioma == "islas" else (0.25 * T, 0.75 * T)
 			intentos = 0
@@ -195,7 +195,7 @@ class _Generador:
 					continue
 				if self.bioma == "costa" and h[int(yy / CELDA), int(xx / CELDA)] < 2:
 					continue
-				self.flags.append({"nombre": nombres[len(self.flags) % len(nombres)], "pos": [xx, yy], "dueño": "neutral", "radio": 14})
+				self.flags.append({"nombre": tr(nombres[len(self.flags) % len(nombres)]), "pos": [xx, yy], "dueño": "neutral", "radio": 14})
 			# La más cercana a cada base empieza siendo de ese equipo (no en los mapas de desembarco: allí el Eje lo tiene casi todo).
 			if len(self.flags) >= 3:
 				self.flags.sort(key=lambda b: b["pos"][1])
@@ -844,7 +844,7 @@ class _Generador:
 						e = casas[rng.randrange(len(casas))]
 						pos = [round(e.escalera[0] + 1.0, 1), round(e.escalera[1] + 1.0, 1), round(e.z, 2)]
 				else:
-					cerca = next((b for b in banderas if b["nombre"] == sec.get("cerca")), None) or (banderas[i % len(banderas)] if banderas else None)
+					cerca = next((b for b in banderas if b["nombre"] in (sec.get("cerca"), tr(sec.get("cerca") or ""))), None) or (banderas[i % len(banderas)] if banderas else None)
 					if cerca is not None:
 						for intento in range(12):
 							a = rng.uniform(0, math.tau)
@@ -854,8 +854,8 @@ class _Generador:
 								pos = [round(x, 1), round(y, 1), round(mapa.altura(x, y), 2)]
 								break
 			if pos:
-				mapa.secretos.append({"id": sec.get("id", f"s{i}"), "tipo": sec.get("tipo", "lugar"), "nombre": sec.get("nombre", ""),
-									  "texto": sec.get("texto", ""), "pos": list(pos)})
+				mapa.secretos.append({"id": sec.get("id", f"s{i}"), "tipo": sec.get("tipo", "lugar"), "nombre": tr(sec.get("nombre", "")),
+									  "texto": tr(sec.get("texto", "")), "pos": list(pos)})
 
 
 def _zonas_de_ficha(self, mapa) -> None:

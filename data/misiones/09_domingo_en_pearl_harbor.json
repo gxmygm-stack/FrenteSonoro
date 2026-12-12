@@ -1,0 +1,343 @@
+{
+ "formato": 1,
+ "id": "09_domingo_en_pearl_harbor",
+ "nombre": "Domingo en Pearl Harbor",
+ "plantilla": "defensa",
+ "mapa": "h_pearl_harbor",
+ "ficha_mapa": {
+  "formato": 1,
+  "generador": 1,
+  "id": "h_pearl_harbor",
+  "orden": 121,
+  "nombre": "Pearl Harbor",
+  "descripcion": "7 de diciembre de 1941, domingo por la mañana. Los aviones japoneses atacan la base de la flota en Oahu.",
+  "guerra": "segunda_guerra",
+  "historico": true,
+  "bioma": "puerto",
+  "paisaje": "tropical",
+  "tamano": 1400,
+  "semilla": 13038,
+  "relieve": 0.4,
+  "num_banderas": 5,
+  "num_pueblos": 2,
+  "vegetacion": 0.4,
+  "aviacion": true,
+  "armada": true,
+  "blindados": true,
+  "nombres_banderas": [
+   "Ford Island",
+   "Hickam Field",
+   "La fila de acorazados",
+   "El astillero",
+   "Wheeler Field"
+  ],
+  "orden_banderas": true,
+  "equipos": {
+   "A": {
+    "nombre": "Japón",
+    "nacion": "japon"
+   },
+   "B": {
+    "nombre": "Cuerpo de Marines",
+    "nacion": "usmc"
+   }
+  },
+  "nombres_pueblos": [
+   "Pearl City",
+   "Aiea"
+  ],
+  "aniversario": "1941-12-07",
+  "secretos": [
+   {
+    "tipo": "lugar",
+    "cerca": "La fila de acorazados",
+    "nombre": "El amarre del Arizona",
+    "texto": "El acorazado Arizona se hundió en este amarre con más de mil hombres a bordo."
+   }
+  ],
+  "bases": {
+   "A": {
+    "pos": [
+     200.0,
+     160.0
+    ]
+   }
+  },
+  "banderas": [
+   {
+    "nombre": "Ford Island",
+    "pos": [
+     703.4,
+     410.1
+    ],
+    "dueño": "B"
+   },
+   {
+    "nombre": "Hickam Field",
+    "pos": [
+     871.6,
+     550.6
+    ],
+    "dueño": "B"
+   },
+   {
+    "nombre": "La fila de acorazados",
+    "pos": [
+     700.3,
+     711.4
+    ],
+    "dueño": "B"
+   },
+   {
+    "nombre": "El astillero",
+    "pos": [
+     1034.5,
+     819.8
+    ],
+    "dueño": "B"
+   },
+   {
+    "nombre": "Wheeler Field",
+    "pos": [
+     1067.5,
+     999.7
+    ],
+    "dueño": "B"
+   }
+  ],
+  "vehiculos": [
+   {
+    "tipo": "antiaereo",
+    "equipo": "B",
+    "pos": [
+     690.0,
+     712.0,
+     11.91
+    ],
+    "rumbo": 0.0
+   },
+   {
+    "tipo": "antiaereo",
+    "equipo": "B",
+    "pos": [
+     655.0,
+     688.0,
+     11.16
+    ],
+    "rumbo": 0.0
+   },
+   {
+    "tipo": "antiaereo",
+    "equipo": "B",
+    "pos": [
+     748.0,
+     690.0,
+     11.03
+    ],
+    "rumbo": 0.0
+   },
+   {
+    "tipo": "ametralladora_fija",
+    "equipo": "B",
+    "pos": [
+     712.0,
+     724.0,
+     11.93
+    ],
+    "rumbo": 0.0
+   },
+   {
+    "tipo": "ametralladora_fija",
+    "equipo": "B",
+    "pos": [
+     700.0,
+     668.0,
+     11.34
+    ],
+    "rumbo": 0.0
+   },
+   {
+    "tipo": "ametralladora_fija",
+    "equipo": "B",
+    "pos": [
+     690.0,
+     425.0,
+     1.71
+    ],
+    "rumbo": 0.0
+   },
+   {
+    "tipo": "ametralladora_fija",
+    "equipo": "B",
+    "pos": [
+     720.0,
+     420.0,
+     1.75
+    ],
+    "rumbo": 0.0
+   },
+   {
+    "tipo": "ametralladora_fija",
+    "equipo": "B",
+    "pos": [
+     858.0,
+     540.0,
+     5.47
+    ],
+    "rumbo": 0.0
+   },
+   {
+    "tipo": "ametralladora_fija",
+    "equipo": "B",
+    "pos": [
+     1020.0,
+     835.0,
+     2.0
+    ],
+    "rumbo": 0.0
+   },
+   {
+    "tipo": "ametralladora_fija",
+    "equipo": "B",
+    "pos": [
+     1055.0,
+     990.0,
+     1.72
+    ],
+    "rumbo": 0.0
+   },
+   {
+    "tipo": "antiaereo",
+    "equipo": "B",
+    "pos": [
+     678.0,
+     1270.0,
+     5.67
+    ],
+    "rumbo": 180.0
+   },
+   {
+    "tipo": "jeep",
+    "equipo": "B",
+    "pos": [
+     688.0,
+     1256.0,
+     5.67
+    ],
+    "rumbo": 0.0
+   },
+   {
+    "tipo": "jeep",
+    "equipo": "B",
+    "pos": [
+     712.0,
+     1256.0,
+     5.67
+    ],
+    "rumbo": 0.0
+   },
+   {
+    "tipo": "d3a_val",
+    "equipo": "A",
+    "pos": [
+     300.0,
+     42,
+     3.0
+    ],
+    "rumbo": 0.0
+   },
+   {
+    "tipo": "a6m_zero",
+    "equipo": "A",
+    "pos": [
+     314.0,
+     42,
+     3.0
+    ],
+    "rumbo": 0.0
+   },
+   {
+    "tipo": "b5n_kate",
+    "equipo": "A",
+    "pos": [
+     327.0,
+     42,
+     3.0
+    ],
+    "rumbo": 0.0
+   },
+   {
+    "tipo": "a6m_zero",
+    "equipo": "A",
+    "pos": [
+     300.0,
+     245,
+     3.0
+    ],
+    "rumbo": 0.0
+   },
+   {
+    "tipo": "a6m_zero",
+    "equipo": "A",
+    "pos": [
+     314.0,
+     245,
+     3.0
+    ],
+    "rumbo": 0.0
+   },
+   {
+    "tipo": "a6m_zero",
+    "equipo": "A",
+    "pos": [
+     327.0,
+     245,
+     3.0
+    ],
+    "rumbo": 0.0
+   }
+  ]
+ },
+ "equipo_jugador": "B",
+ "dificultad": "normal",
+ "bots": {
+  "B": 8,
+  "A": 8
+ },
+ "tickets": {
+  "B": 150,
+  "A": 400
+ },
+ "tiempo_limite": 0,
+ "objetivos": [
+  {
+   "tipo": "llegar",
+   "bandera": 2,
+   "radio": 45
+  },
+  {
+   "tipo": "proteger",
+   "pos": [
+    700.0,
+    698.0
+   ],
+   "segundos": 300,
+   "vida": 900,
+   "clase_objetivo": "deposito",
+   "nombre_objetivo": "el acorazado Arizona"
+  },
+  {
+   "tipo": "destruir_vehiculos",
+   "cantidad": 6
+  },
+  {
+   "tipo": "sobrevivir",
+   "segundos": 120
+  }
+ ],
+ "semilla": 1207,
+ "hora": "dia",
+ "clima": "despejado",
+ "clase_recomendada": "ingeniero",
+ "briefing": "Pearl Harbor, isla de Oahu. Domingo 7 de diciembre de 1941, las siete y cincuenta y cinco de la mañana. La flota del Pacífico duerme amarrada y media guarnición sigue de permiso cuando llega del norte el zumbido de cientos de motores: es la primera oleada japonesa. Eres un marine y no hay tiempo ni para abrocharse la camisa. Corre a la fila de acorazados, sube a un cañón antiaéreo y no dejes que los cazas Zero, los bombarderos en picado Val y los torpederos Kate hundan el acorazado Arizona. Con la B lo encuentras: en la lista se llama «Cañón antiaéreo Bofors de 40 milímetros». Hay tres junto al Arizona y otro en la base, donde apareces si no eliges la fila de acorazados. Los primeros aviones llegan en un minuto. Cuando acabe la primera oleada, derriba seis aviones y aguanta hasta que se retire la segunda oleada. Como ingeniero puedes reparar el cañón si lo acribillan."
+}

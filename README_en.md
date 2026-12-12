@@ -4,7 +4,7 @@
 
 Infantry, armour, aircraft, helicopters and ships share the same battlefield in the Second World War and the Vietnam War. Everything is played by ear: binaural sound, speech through your screen reader, braille display support and orientation aids for every mechanic.
 
-- **Version:** 1.4.6
+- **Version:** 1.4.7
 - **Platform:** Windows 10 and 11, 64-bit, portable (no installation)
 - **Languages:** Spanish and English (interface, recorded voices and main documentation)
 - **Author:** Héctor J. Benítez Corredera
@@ -81,6 +81,7 @@ The interface is in Spanish by default; choose English in Options, General, Lang
 ### Accessibility out of the box
 
 - Everything works with the keyboard or a controller. Every key and every button can be remapped. With a controller, the tutorials tell you your controller buttons instead of the keys.
+- It starts in the Windows language: Spanish, English or any translation added in data\idiomas.
 - The game speaks through your screen reader and its braille display. Messages have priorities: urgent ones interrupt, old warnings expire, Control silences speech and there is a history to review what was said.
 - Brief, normal or detailed verbosity per channel (radio, objectives, combat and orientation), with an example when you change it.
 - F1 help on every option of every menu. If you stay still in a menu, the game can repeat the option to you.

@@ -168,7 +168,7 @@ def generar(ficha_mapa: dict, plantilla: str = "asalto", equipo: str = "A", difi
 		obj.insert(rng.randrange(len(obj) + 1), extra)
 	factor = {"facil": (1.4, 0.7), "normal": (1.0, 1.0), "dificil": (0.75, 1.3)}.get(dificultad, (1.0, 1.0))
 	n_bots = {equipo: max(2, int(bots * 0.9)), otro: max(2, int(bots * factor[1]))}
-	nombre = nombre or f"{rng.choice(NOMBRES)} {rng.choice(ADJETIVOS)}"
+	nombre = nombre or f"{tr(rng.choice(NOMBRES))} {tr(rng.choice(ADJETIVOS))}"     # cada parte traducida (1.4.7)
 	ficha = {
 		"formato": 1, "id": "", "nombre": nombre, "plantilla": plantilla, "mapa": ficha_mapa.get("id", ""),
 		"ficha_mapa": {k: v for k, v in ficha_mapa.items() if not k.startswith("_")},

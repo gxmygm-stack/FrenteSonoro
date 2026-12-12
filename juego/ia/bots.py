@@ -18,7 +18,7 @@ from ..mundo import geometria as geo  # noqa: F401
 from ..nucleo import registro
 from ..simulacion import datos
 from ..simulacion.entidades import Entrada, Soldado, distancia
-from ..simulacion.vehiculos_fisica import LIMITES_ELEVACION
+from ..simulacion.vehiculos_fisica import APLASTA_ORUGA, LIMITES_ELEVACION
 from . import tactica
 
 log = registro.log("bots")
@@ -1058,15 +1058,26 @@ class Comandante:
 			return c.destino
 		if c.tarea and c.tarea[0] == "bandera" and sim.banderas:
 			hacia = tuple(sim.banderas[c.tarea[1]]["pos"])
-		elif d < 110:
+		elif d < 110 and (loc == "pie" or sim.nav.recta_libre((s.pos[0], s.pos[1]), c.destino, loc)):
 			return c.destino
+		elif d < 110:
+			# 1.4.7: un vehículo (el camión que va al puesto, la lancha a la orilla) ya no cruza en línea recta el pueblo
+			# o el bosque que tiene delante: sigue el campo de flujo hasta el mismo destino.
+			hacia = (c.destino[0], c.destino[1])
+			if not sim.nav.tiene_campo(hacia, loc):
+				if self._campos_en_paso >= 1:
+					return c.destino
+				self._campos_en_paso += 1
 		else:
 			hacia = (round(c.destino[0] / 150) * 150, round(c.destino[1] / 150) * 150)
 			if not sim.nav.tiene_campo(hacia, loc):
 				if self._campos_en_paso >= 1:
 					return c.destino                  # este paso ya se ha calculado un campo nuevo: de momento, en línea recta
 				self._campos_en_paso += 1
-		p = sim.nav.paso_campo(s.pos[0], s.pos[1], hacia, loc, adelanto=3 if loc == "pie" else 4)
+		if loc == "pie":
+			p = sim.nav.paso_campo(s.pos[0], s.pos[1], hacia, loc, adelanto=3)
+		else:
+			p = sim.nav.paso_campo_recto(s.pos[0], s.pos[1], hacia, loc, adelanto=4)   # sin recortar esquinas (1.4.7)
 		return p if p is not None else c.destino
 
 	def _salida_de_edificio(self, s: Soldado, destino):
@@ -1116,8 +1127,9 @@ class Comandante:
 			if c.enemigo is None and sim.t - c.t_visto > 25 and datos.tipo_base(v.tipo) != "artilleria":
 				c.pendiente_usar = True
 			return
-		if v.vida < v.vida_max * 0.2 and v.categoria == "aire" and not v.en_suelo:
-			c.pendiente_usar = True                   # saltar en paracaídas
+		if v.vida < v.vida_max * 0.2 and v.categoria == "aire" and not v.en_suelo and not (
+				v.datos.get("locomocion") == "helicoptero" and v.pos[2] - sim.mapa.altura(v.pos[0], v.pos[1]) < 15):
+			c.pendiente_usar = True                   # saltar en paracaídas (un helicóptero casi en el suelo se posa, 1.4.7)
 			return
 		if v.vida < v.vida_max * 0.15 and v.categoria == "tierra":
 			c.pendiente_usar = True
@@ -1167,9 +1179,17 @@ class Comandante:
 						c.pendiente_usar = True
 						c.t_parado = 0
 		elif v.categoria == "aire" and v.datos.get("locomocion") == "helicoptero":
-			b = sim.banderas[obj] if obj is not None else self._blanco_sin_banderas(s)
-			if b is not None:
-				c.destino = (b["pos"][0], b["pos"][1])
+			# Con tropas (o con armas) va a la bandera; vacío y sin armas vuelve a la base a por más. Antes esto ponía la
+			# bandera cada cuarto de segundo y el piloto, vacío, volvía a la base a 200 metros de ella: el helicóptero
+			# iba y venía en zigzag delante de la bandera (1.4.7).
+			c.heli_volver = not self._tropas_a_bordo(v) and not v.asientos[0].ranuras and not getattr(c, "heli_ir", False)
+			base = sim.mapa.bases.get(s.equipo)
+			if c.heli_volver and base is not None:
+				c.destino = (base["pos"][0], base["pos"][1])
+			else:
+				b = sim.banderas[obj] if obj is not None else self._blanco_sin_banderas(s)
+				if b is not None:
+					c.destino = (b["pos"][0], b["pos"][1])
 		elif v.categoria == "aire":
 			if obj is not None:
 				b = sim.banderas[obj]
@@ -1185,12 +1205,21 @@ class Comandante:
 		otro vehículo) está atascado: su conductor se baja. Antes se quedaba sentado para siempre, y si era jefe de
 		escuadra, sus hombres lo esperaban sin ir a por la bandera. Cuenta con el reloj de la simulación."""
 		t = self.sim.t
-		if getattr(c, "llegado", False) or abs(v.velocidad) >= 0.5 or getattr(c, "atasco_veh", None) != v.id:
-			c.t_atasco = t                        # en marcha, llegado o recién subido: empieza a contar de nuevo
+		# 1.4.7: cuenta lo que se ha alejado de verdad, no la velocidad: ir y venir marcha atrás contra el mismo árbol ya
+		# no vuelve a poner el reloj a cero. (Con su propio reloj: el de la maniobra de marcha atrás es otro.)
+		pos = getattr(v, "pos", None)
+		ref = getattr(c, "pos_atasco_veh", None)
+		if pos is None:
+			en_marcha = abs(v.velocidad) >= 0.5
+		else:
+			en_marcha = ref is None or math.hypot(pos[0] - ref[0], pos[1] - ref[1]) > 4.0
+		if getattr(c, "llegado", False) or en_marcha or getattr(c, "atasco_veh", None) != v.id:
+			c.t_atasco_veh = t                    # en marcha, llegado o recién subido: empieza a contar de nuevo
 			c.atasco_veh = v.id
+			c.pos_atasco_veh = list(pos[:2]) if pos is not None else None
 			return False
-		if t - getattr(c, "t_atasco", t) >= self.ATASCO_S:
-			c.t_atasco = t
+		if t - getattr(c, "t_atasco_veh", t) >= self.ATASCO_S:
+			c.t_atasco_veh = t
 			c.atasco_veh = None
 			return True
 		return False
@@ -1265,29 +1294,155 @@ class Comandante:
 			return e
 		# Conducir.
 		loc = v.datos.get("locomocion", "rueda")
-		punto = self._siguiente_punto(s, c, loc)
+		pv = getattr(c, "punto_veh", None)
+		if pv is None or sim.t - pv[0] > 0.2 or pv[2] != c.destino:
+			punto = self._siguiente_punto(s, c, loc)        # cinco veces por segundo basta para el rumbo
+			c.punto_veh = (sim.t, punto, c.destino)
+		else:
+			punto = pv[1]
 		if punto is None or getattr(c, "llegado", False):
 			e.adelante = -0.3 if v.velocidad > 0.5 else 0.0
 			return e
-		quiero = geo.rumbo_hacia(v.pos[0], v.pos[1], punto[0], punto[1])
+		self._conducir(c, v, e, punto)
+		return e
+
+	def _hueco(self, v, rumbo: float, largo: float, cerca: list | None = None):
+		"""Metros libres delante del vehículo en ese rumbo (hasta «largo»), lo que lo corta y, si es otro vehículo, cuál.
+
+		Barre el camino con la anchura del vehículo, con las mismas reglas que su física: edificios, obstáculos (lo que un
+		tanque tumba no cuenta), agua honda, cuestas que no sube, el borde del mapa y los demás vehículos."""
+		sim = self.sim
+		m = sim.mapa
+		d = v.datos
+		r = float(d.get("radio", 2))
+		agua = v.categoria == "agua"
+		oruga = d.get("locomocion") == "oruga"
+		cuesta = math.tan(math.radians(float(d.get("pendiente_max", 30))))
+		dx, dy, _ = geo.direccion(rumbo)
+		x0, y0, z = v.pos
+		otros = []
+		for o in (self._vehiculos_cerca(v, largo) if cerca is None else cerca):
+			ox, oy = o.pos[0] - x0, o.pos[1] - y0
+			if ox * dx + oy * dy > 0:                                              # solo lo que queda por delante
+				otros.append((o, (r + float(o.datos.get("radio", 2))) * 0.75 + 1.2))
+		paso = 2.0
+		dist = paso
+		while dist <= largo + 1e-6:
+			x, y = x0 + dx * dist, y0 + dy * dist
+			libre = dist - paso
+			if not m.dentro_mapa(x, y, 10 if agua else 8):
+				return libre, "limite", None
+			if agua:
+				if m.plataforma_en(x, y, 1.0) is not None:
+					return libre, "muelle", None
+			else:
+				if m.profundidad(x, y) > 0.8 and m.plataforma_en(x, y, z) is None:
+					return libre, "agua", None
+				px, py = -dy * r * 0.7, dx * r * 0.7
+				if m.edificio_en(x, y) is not None or m.edificio_en(x + px, y + py) is not None or m.edificio_en(x - px, y - py) is not None:
+					return libre, "edificio", None
+				ob = m.choque_obstaculo(x, y, z, r * 0.6 + 0.6)
+				if ob is not None and not (oruga and ob.tipo in APLASTA_ORUGA):
+					return libre, ob.tipo, None
+				suelo = m.suelo(x, y, z + 1.5)[0]
+				if (suelo - z) / paso > cuesta:
+					return libre, "cuesta", None
+				z = suelo
+			for o, minimo in otros:
+				if math.hypot(o.pos[0] - x, o.pos[1] - y) < minimo:
+					return libre, "vehiculo", o
+			dist += paso
+		return largo, "", None
+
+	def _vehiculos_cerca(self, v, largo: float) -> list:
+		"""Los vehículos en tierra o en el agua con los que este podría chocar en los próximos «largo» metros."""
+		r = float(v.datos.get("radio", 2))
+		x0, y0, z = v.pos
+		return [o for o in self.sim.vehiculos.values() if o is not v and not o.destruido and not (o.categoria == "aire" and not o.en_suelo)
+				and o.tipo != "portaaviones" and abs(o.pos[2] - z) <= 4 and math.hypot(o.pos[0] - x0, o.pos[1] - y0) < largo + r + 12]
+
+	def _conducir(self, c: Cerebro, v, e: Entrada, punto) -> None:
+		"""Volante y acelerador hacia el punto, mirando por delante (1.4.7). Antes iban a fondo hacia el punto y solo
+		frenaban cerca del destino: se estrellaban contra árboles, casas y los demás vehículos.
+
+		- Mira por delante una distancia que crece con la velocidad (la de frenada y un margen) y frena para no llegar a
+		  tocar lo que haya; si el camino está cortado, prueba rumbos a 20, 40, 60 y 90 grados y recuerda el rodeo.
+		- Frena para girar: cuanto más cerrada la curva, más despacio.
+		- Guarda distancia con el vehículo de delante: si va en su misma dirección, le sigue a su velocidad; si se cruzan,
+		  cede el paso el de número más bajo y el otro lo rodea.
+		- Atascado (no avanza en 3 segundos): marcha atrás suave solo si detrás hay sitio y, después, un rodeo."""
+		sim = self.sim
+		d = v.datos
+		r = float(d.get("radio", 2))
+		vmax = max(float(d.get("velocidad_max", 10)), 1.0)
+		acel = max(float(d.get("aceleracion", 3)), 0.5)
+		directo = geo.rumbo_hacia(v.pos[0], v.pos[1], punto[0], punto[1])
+		quiero = c.rodeo_rumbo if sim.t < getattr(c, "rodeo_hasta", 0.0) else directo
+		vel = max(v.velocidad, 0.0)
+		largo = geo.limitar(vel * vel / (4 * acel) + vel * 0.4 + r + 5, r + 7, 40.0)
+		# Mirar por delante cuesta: se hace cada tres pasos (una décima de segundo) y entre medias se usa lo último visto.
+		vista = getattr(c, "vista_veh", None)
+		if vista is None or vista[0] != v.id or (sim.ticks + v.id) % 3 == 0:
+			cerca = self._vehiculos_cerca(v, largo)
+			hasta_punto = math.hypot(punto[0] - v.pos[0], punto[1] - v.pos[1])
+			libre, motivo, otro = self._hueco(v, quiero, largo, cerca)
+			ceder = False
+			limite_vel = vmax
+			if libre < min(largo, hasta_punto + r):
+				sigue = None
+				if otro is not None and abs(otro.velocidad) > 1.0:
+					misma = abs(geo.dif_angulo(otro.rumbo, quiero)) < 60 and otro.velocidad > 0
+					if misma:
+						sigue = otro                          # va hacia el mismo lado: detrás de él, a su paso
+					elif v.id < otro.id:
+						ceder = True                          # se cruzan: cede el de número más bajo
+				if sigue is not None:
+					limite_vel = max(0.0, sigue.velocidad * 0.9) + math.sqrt(max(0.0, 4 * acel * (libre - 1.5)))
+				elif not ceder:
+					mejor = None
+					for delta in (20, 40, 60, 90):
+						for lado in (c.lado, -c.lado):
+							rr = geo.norm_rumbo(directo + delta * lado)
+							if self._hueco(v, rr, largo, cerca)[0] >= largo - 0.01:
+								mejor = (rr, lado)
+								break
+						if mejor:
+							break
+					if mejor is not None:
+						c.rodeo_rumbo, c.lado = mejor
+						c.rodeo_hasta = sim.t + 1.5
+						quiero = mejor[0]
+			# Lo que queda libre en la dirección en que se mueve de verdad: no pasar de la velocidad a la que aún se para.
+			libre_ya = libre if abs(geo.dif_angulo(v.rumbo, quiero)) < 8 else self._hueco(v, v.rumbo, largo, cerca)[0]
+			limite_vel = min(limite_vel, math.sqrt(max(0.0, 4 * acel * (libre_ya - 1.5))))
+			c.vista_veh = vista = (v.id, limite_vel, ceder, libre_ya)
+		_, limite_vel, ceder, libre_ya = vista
 		rel = geo.dif_angulo(v.rumbo, quiero)
 		e.lateral = geo.limitar(rel / 30.0, -1, 1)
+		e.adelante = geo.limitar(1.0 - abs(rel) / 60.0, 0.15, 1.0)  # frenar para girar
 		lejos = math.hypot(c.destino[0] - v.pos[0], c.destino[1] - v.pos[1]) if c.destino else 0
-		e.adelante = 1.0 if abs(rel) < 35 else 0.35 if abs(rel) < 90 else 0.1
 		if lejos < 40:
 			e.adelante = min(e.adelante, 0.4)
-		# Atasco de vehículo: marcha atrás un momento.
+		if ceder:
+			limite_vel = 0.0
+		e.adelante = min(e.adelante, limite_vel / vmax)
+		if e.adelante < 0.05 and libre_ya < r + 3 and abs(rel) > 30 and d.get("locomocion") == "oruga":
+			e.adelante = 0.0                                   # un tanque gira sobre sí mismo hacia el rodeo
+		# Atasco de vehículo: marcha atrás suave (no tan deprisa como para chocar) y después un rodeo.
 		if sim.t < c.desatascar_hasta:
-			e.adelante = -1.0
-			e.lateral = c.lado
-		elif c.atasco_pos is None or sim.t - c.t_atasco > 3.0:
-			if c.atasco_pos is not None and math.hypot(v.pos[0] - c.atasco_pos[0], v.pos[1] - c.atasco_pos[1]) < 1.0 and e.adelante > 0.2:
-				c.desatascar_hasta = sim.t + 2.0
-				c.lado = self.rng.choice((-1, 1))
-				c.ruta = []
+			e.adelante = -0.6 if self._hueco(v, v.rumbo + 180, r + 4)[0] >= r + 3.9 else 0.0
+			e.lateral = -c.lado
+			return
+		if c.atasco_pos is None or sim.t - c.t_atasco > 3.0:
+			if c.atasco_pos is not None and not ceder and math.hypot(v.pos[0] - c.atasco_pos[0], v.pos[1] - c.atasco_pos[1]) < 1.0:
+				atras = self._hueco(v, v.rumbo + 180, r + 6)[0]
+				c.lado = -c.lado if sim.t - getattr(c, "rodeo_hasta", -99.0) < 4.0 else self.rng.choice((-1, 1))
+				if atras >= r + 3:
+					c.desatascar_hasta = sim.t + 1.5
+				c.rodeo_rumbo = geo.norm_rumbo(directo + 60 * c.lado)
+				c.rodeo_hasta = sim.t + (1.5 if atras >= r + 3 else 0.0) + 2.5
 			c.atasco_pos = list(v.pos)
 			c.t_atasco = sim.t
-		return e
 
 	def _artilleria(self, s, c, v, a, e, dt, naval=False) -> None:
 		"""Artillería y cañón naval: elevación por la fórmula balística hacia una bandera enemiga a tiro."""
@@ -1321,37 +1476,161 @@ class Comandante:
 		e.cabeceo_delta = geo.limitar(elev - a.cabeceo, -g, g)
 		e.disparo = abs(geo.dif_angulo(a.rumbo, quiero)) < 2 and abs(elev - a.cabeceo) < 1.5
 
+	@staticmethod
+	def _tropas_a_bordo(v) -> int:
+		"""Pasajeros que van a saltar a tierra: los de los asientos sin armas (los artilleros de las puertas se quedan)."""
+		ads = v.datos.get("asientos", [])
+		return sum(1 for k, a in enumerate(v.asientos) if k > 0 and a.ocupante is not None and not (k < len(ads) and ads[k].get("armas")))
+
+	def _sitio_para_posarse(self, v, x: float, y: float) -> bool:
+		"""Llano, seco, dentro del mapa y sin casas, árboles ni otros vehículos en el giro del rotor."""
+		m = self.sim.mapa
+		r = float(v.datos.get("radio", 6))
+		if not m.dentro_mapa(x, y, 25):
+			return False
+		for dx, dy in ((0, 0), (r, 0), (-r, 0), (0, r), (0, -r)):
+			if m.es_agua(x + dx, y + dy) or m.pendiente(x + dx, y + dy) > 9:
+				return False
+		hueco = r + 5
+		for k in range(8):
+			a = math.tau * k / 8
+			if m.edificio_en(x + math.cos(a) * hueco, y + math.sin(a) * hueco) is not None:
+				return False
+		if m.edificio_en(x, y) is not None:
+			return False
+		vistos = set()
+		for dx, dy in ((0, 0), (hueco, hueco), (-hueco, hueco), (hueco, -hueco), (-hueco, -hueco)):
+			for o in m.obstaculos_cerca(x + dx, y + dy):
+				if id(o) not in vistos:
+					vistos.add(id(o))
+					if math.hypot(o.x - x, o.y - y) < o.radio + r + 2:
+						return False
+		for o in self.sim.vehiculos.values():
+			if o is not v and not o.destruido and (o.categoria != "aire" or o.en_suelo) and math.hypot(o.pos[0] - x, o.pos[1] - y) < r + 12:
+				return False
+		for cc in self.cerebros.values():                  # ni donde va a posarse otro helicóptero
+			lz = getattr(cc, "heli_lz", None)
+			if lz is not None and getattr(cc, "heli_de", None) != v.id and math.hypot(lz[0] - x, lz[1] - y) < 2 * r + 10:
+				return False
+		return True
+
+	def _zona_aterrizaje(self, v, centro, radio_max: float = 160.0):
+		"""El sitio más cercano a «centro» donde posarse sin peligro (anillos cada 12 metros). None si no hay ninguno."""
+		for dist in range(0, int(radio_max) + 1, 12):
+			n = 1 if dist == 0 else max(8, int(math.tau * dist / 14))
+			giro = self.rng.random() * math.tau
+			for k in range(n):
+				a = giro + math.tau * k / n
+				x, y = centro[0] + math.cos(a) * dist, centro[1] + math.sin(a) * dist
+				if self._sitio_para_posarse(v, x, y):
+					return (x, y)
+		return None
+
+	def _techo_delante(self, v, rumbo: float, largo: float) -> float:
+		"""Lo más alto (terreno, tejados y copas de los árboles) en el camino del helicóptero, desde donde está hasta «largo»."""
+		m = self.sim.mapa
+		dx, dy, _ = geo.direccion(rumbo)
+		alto = -1e9
+		dist = 0.0
+		while dist <= largo:
+			x, y = v.pos[0] + dx * dist, v.pos[1] + dy * dist
+			h = m.altura(x, y)
+			e = m.edificio_en(x, y)
+			if e is not None:
+				h = max(h, e.techo)
+			for o in m.obstaculos_cerca(x, y):
+				h = max(h, o.z + o.alto)
+			alto = max(alto, h)
+			dist += 10.0
+		return alto
+
 	def _pilotar_helicoptero(self, s, c, v, e: Entrada, dt, objetivo_pos) -> Entrada:
-		"""Helicóptero: subir a 45 metros, volar hacia la bandera, bajar despacio a unos 60 metros de ella, posarse,
-		esperar a que salten los pasajeros y volver a despegar. Si lleva armas, dispara a lo que vea de camino."""
+		"""Helicóptero (1.4.7): despega en vertical hasta unos 20 metros, vuela a unos 45 metros sobre lo más alto que tenga
+		delante (terreno, tejados y copas), elige una vez un sitio llano, seco y despejado cerca de la bandera, se para
+		encima y baja despacio; espera a que salten los pasajeros y vuelve a la base a por más. Vacío y sin armas espera en
+		la base a que suba alguien (si en 20 segundos no sube nadie, va a la bandera de todos modos). Si lleva armas, dispara a lo que vea de camino.
+		Antes salía a toda velocidad a ras de los árboles, solo miraba el suelo de debajo y se posaba donde estuviera:
+		en cuestas, entre árboles o al lado de una casa."""
 		sim = self.sim
 		m = sim.mapa
+		d = v.datos
+		vmax = max(float(d.get("velocidad_max", 55)), 1.0)
 		suelo = m.suelo(v.pos[0], v.pos[1], v.pos[2] + 1)[0]
 		agl = v.pos[2] - suelo
 		destino = c.destino or (m.tamano / 2, m.tamano / 2)
 		dist = math.hypot(destino[0] - v.pos[0], destino[1] - v.pos[1])
+		tropas = self._tropas_a_bordo(v)
+		volver = bool(getattr(c, "heli_volver", False))
 		if v.en_suelo:
 			c.t_posado = getattr(c, "t_posado", 0.0) + dt
-			c.llegado = dist < 140
-			pasajeros = sum(1 for a in v.asientos[1:] if a.ocupante is not None)
-			vienen = not c.llegado and any(cc.tarea == ("vehiculo", v.id) and cc.id != s.id for cc in self.cerebros.values())
-			if c.t_posado > (14 if c.llegado and pasajeros else 12 if vienen else 3) or (c.llegado and pasajeros == 0 and c.t_posado > 6):
+			c.llegado = dist < 160
+			c.heli_lz = c.heli_lz_de = None                 # posado: el sitio queda libre; al despegar se elige otro
+			vienen = any(cc.tarea == ("vehiculo", v.id) and cc.id != s.id for cc in self.cerebros.values())
+			if volver and c.llegado:
+				if c.t_posado > (45 if vienen else 20):
+					c.heli_ir = True                    # en la base y no sube nadie: va a la bandera de todos modos
+					c.heli_volver = False
+					e.cabeceo = 1.0
+					c.t_posado = 0.0
+					c.heli_despega = True
+				return e
+			if getattr(c, "heli_ir", False) and c.llegado:
+				c.heli_ir = False                       # ya está en la bandera: desde aquí, de vuelta a la base
+			if c.t_posado > (14 if c.llegado and tropas else 12 if vienen else 3) or (c.llegado and tropas == 0 and c.t_posado > 6):
 				e.cabeceo = 1.0
 				c.t_posado = 0.0
+				c.heli_despega = True
 			return e
 		c.llegado = False
-		quiero = geo.rumbo_hacia(v.pos[0], v.pos[1], destino[0], destino[1])
+		posarse = volver or tropas > 0 or getattr(c, "heli_ir", False)
+		# El sitio donde posarse: se elige una vez por destino (y otra si se ocupa).
+		clave = (round(destino[0]), round(destino[1]))
+		if posarse and dist < 500 and (getattr(c, "heli_lz_de", None) != clave or (c.heli_lz is not None and dist > 30
+				and math.hypot(c.heli_lz[0] - v.pos[0], c.heli_lz[1] - v.pos[1]) < 60 and sim.ticks % 30 == 0
+				and not self._sitio_para_posarse(v, *c.heli_lz))):
+			c.heli_lz_de = clave
+			c.heli_de = v.id
+			c.heli_lz = None
+			c.heli_lz = self._zona_aterrizaje(v, destino, 160.0) or self._zona_aterrizaje(v, destino, 320.0)
+		lz = getattr(c, "heli_lz", None) if posarse and getattr(c, "heli_lz_de", None) == clave else None
+		meta = lz if lz is not None else destino
+		dmeta = math.hypot(meta[0] - v.pos[0], meta[1] - v.pos[1])
+		quiero = geo.rumbo_hacia(v.pos[0], v.pos[1], meta[0], meta[1])
+		armado = bool(v.asientos[0].ranuras)
+		if armado and not posarse and objetivo_pos is not None and sim.t - c.t_visto < 2:
+			quiero = geo.rumbo_hacia(v.pos[0], v.pos[1], objetivo_pos[0], objetivo_pos[1])   # encarar al enemigo para tirarle
 		rel = geo.dif_angulo(v.rumbo, quiero)
 		e.lateral = geo.limitar(rel / 25.0, -1, 1)
-		pasajeros = sum(1 for a in v.asientos[1:] if a.ocupante is not None)
-		if dist > 140 or not pasajeros:
-			e.adelante = 1.0 if abs(rel) < 30 else 0.2
-			e.cabeceo = geo.limitar((45 - agl) / 10.0, -1, 1)
-			if dist < 200 and not pasajeros:
-				c.destino = tuple(m.bases.get(s.equipo, {"pos": destino})["pos"][:2])   # vacío: volver a por más tropas
+		# Altura segura: 45 metros sobre el suelo y 30 sobre lo más alto que tenga delante.
+		vista = max(60.0, abs(v.velocidad) * 5)
+		alto_delante = self._techo_delante(v, v.rumbo, vista)
+		if abs(rel) > 20:
+			alto_delante = max(alto_delante, self._techo_delante(v, quiero, vista))
+		z_crucero = max(suelo + 45, alto_delante + 30)
+		if getattr(c, "heli_despega", False):
+			if agl < 18:
+				e.adelante = 0.0                          # recién despegado: primero arriba, en vertical
+				e.cabeceo = 1.0
+				return e
+			c.heli_despega = False
+		if posarse and lz is not None and dmeta < 260:
+			# Aproximación: cada vez más despacio y más bajo hasta pararse encima del sitio; después, bajar despacio.
+			e.adelante = min(1.0, 0.3 * dmeta / vmax) if abs(rel) < 45 else 0.0
+			if dmeta < 10 and abs(v.velocidad) < 5:
+				e.cabeceo = -0.6 if agl > 12 else -0.35
+				e.adelante = min(e.adelante, 0.05)
+			else:
+				suelo_lz = m.suelo(lz[0], lz[1])[0]
+				z_quiero = max(min(z_crucero, suelo_lz + max(12.0, dmeta * 0.35)), alto_delante + 10)
+				e.cabeceo = geo.limitar((z_quiero - v.pos[2]) / 8.0, -0.6, 1.0)
 		else:
-			e.adelante = geo.limitar((dist - 60) / 80.0, -0.2, 0.4)
-			e.cabeceo = -0.6 if agl > 6 else -0.35
+			if armado and not posarse:
+				e.adelante = geo.limitar((dist - 50) / 80.0, 0.0, 1.0) if abs(rel) < 30 else 0.1
+			else:
+				e.adelante = 1.0 if abs(rel) < 30 else 0.2
+			e.cabeceo = geo.limitar((z_crucero - v.pos[2]) / 10.0, -0.6, 1.0)
+		if z_crucero - v.pos[2] > 15 or alto_delante + 8 > v.pos[2]:
+			e.adelante = min(e.adelante, 0.25)            # una loma o un tejado delante: subir antes de seguir
 		if objetivo_pos is not None and v.asientos[0].ranuras and sim.t - c.t_visto < 2:
 			e.disparo = abs(geo.dif_angulo(v.rumbo, geo.rumbo_hacia(v.pos[0], v.pos[1], objetivo_pos[0], objetivo_pos[1]))) < 5
 		return e

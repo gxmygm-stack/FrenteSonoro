@@ -119,6 +119,8 @@ def filtrar_eventos(sim, eventos: list[dict], jugador_id: int) -> list[dict]:
 				alcance = 4000.0
 			if t == "disparo" and e.get("silenciada"):
 				alcance = 60.0
+			if t == "impacto" and e.get("quien") == jugador_id:
+				alcance = 600.0                   # tu propia bala, aunque pegue lejos (1.4.7)
 			p = e["pos"]
 			if alcance <= 0 or math.dist((p[0], p[1]), (yo.pos[0], yo.pos[1])) > alcance:
 				continue

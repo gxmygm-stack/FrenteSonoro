@@ -26,6 +26,15 @@
 <h3>Respaldos: los sonidos de cada arma</h3>
 <p>Muchos sonidos tienen un respaldo: otro sonido más general que se usa si falta el suyo. Por ejemplo, el disparo de un arma histórica concreta tiene como respaldo el disparo genérico de su familia. Cuando el juego busca un sonido, mira primero la clave exacta en el pack y en los mods activos; si no está, busca su respaldo en el pack, y solo al final usa los sonidos de serie. Así, un pack de grabaciones reales que solo trae el disparo genérico de la ametralladora lo usa para todas las ametralladoras, en vez de mezclar un sonido sintético entre los reales. No hace falta grabar un sonido para cada arma histórica: basta con los genéricos, y los concretos que quieras añadir.</p>
 <p>Algunos sonidos son opcionales, como ciertas voces: si no hay ningún archivo, no suena nada en vez de un sustituto.</p>
+<h3>Un sonido para un arma concreta</h3>
+<p>El cerrojo, la recarga, el «ping» al vaciar el cargador y el disparo se pueden dar a un arma sola, sin tocar las demás. El archivo se llama como el sonido, un guion bajo y el identificador del arma (el que sale en el editor de contenidos, en Armas):</p>
+<ul>
+<li><code>cerrojo_mosin_nagant.ogg</code>: el cerrojo que se oye tras cada disparo, solo con el Mosin-Nagant. Los demás fusiles de cerrojo siguen con <code>cerrojo.ogg</code>.</li>
+<li><code>recarga_kar98k.ogg</code>: la recarga, solo con el Kar98k.</li>
+<li><code>vacio_m1_garand.ogg</code>: lo que suena al vaciar el cargador, solo con el Garand (sustituye a su «ping»). Cualquier arma puede tener el suyo.</li>
+<li><code>disparo_m1_garand.ogg</code>: el disparo, solo con esa arma.</li>
+</ul>
+<p>Las tomas también valen: <code>cerrojo_mosin_nagant__2.ogg</code>. Si el arma tiene un arma base (por ejemplo, un fusil de precisión que deriva del fusil normal), el sonido del arma base vale para ella si no tiene el suyo. Basta con poner el archivo en el pack: el juego lo encuentra solo al cargarlo.</p>
 <h3>Dónde ver las claves</h3>
 <p>La lista completa de claves, con lo que significa cada sonido, está en <code>data\sonidos\catalogo.json</code>, y los archivos de <code>data\sonidos\serie</code> se llaman como sus claves. Escribe la clave tal cual: en minúsculas, con guiones bajos. En el juego compilado el catálogo va protegido (catalogo.fsd): ábrelo con el editor (FrenteSonoroEditor.exe) o consulta la copia legible en el repositorio del proyecto en GitHub. El editor también crea packs nuevos (menú Nuevo, Pack de sonidos) y tiene una ventana para ver qué sonidos trae un pack, escucharlos y añadir, sustituir o quitar archivos. Dentro del juego, «Aprender los sonidos» reproduce cada sonido con su descripción, lo que ayuda a saber qué estás sustituyendo. El catálogo de serie tiene 282 sonidos; todos se pueden cambiar con un pack salvo las 20 señales de orientación. Los mods pueden añadir sonidos nuevos al catálogo.</p>
 <h3>Consejos para los sonidos</h3>

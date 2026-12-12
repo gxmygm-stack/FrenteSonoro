@@ -268,11 +268,14 @@ def sintetizar_sustituto(entrada: dict):
 # ------------------------------------------------------------------ el banco
 PREFIJOS_ARMA = ("disparo_", "ac_disparo_", "ac_canon_", "canon_", "canones_", "cohetes_", "recarga_", "lanzallamas")
 SUELTAS_ARMA = {"cerrojo", "garand_ping", "carga_colocar", "carga_tic", "motor_arranque"}
+# Sonidos que un pack puede dar a un arma concreta con un archivo «<prefijo><id del arma>»: cerrojo_mosin_nagant.ogg,
+# recarga_kar98k.ogg, vacio_m1_garand.ogg (el «ping» al vaciar el cargador) o disparo_m1_garand.ogg.
+PREFIJOS_POR_ARMA = ("cerrojo_", "recarga_", "vacio_", "disparo_")
 
 
 def es_arma(clave: str) -> bool:
 	"""Sonidos de un arma o máquina concreta: deben sonar igual cada vez (el tiroteo lejano no, es de muchas armas)."""
-	return clave != "disparo_lejano" and (clave in SUELTAS_ARMA or clave.startswith(PREFIJOS_ARMA))
+	return clave != "disparo_lejano" and (clave in SUELTAS_ARMA or clave.startswith(PREFIJOS_ARMA + ("cerrojo_", "vacio_")))
 
 
 class Banco:
@@ -353,6 +356,13 @@ class Banco:
 
 
 
+		# Sonidos propios de un arma que trae el pack o un mod sin estar en el catálogo: «cerrojo_mosin_nagant.ogg» suena
+		# como cerrojo solo con el Mosin-Nagant (foro, 1.4.7). Se buscan en cada carga, porque cambian con el pack.
+		self.entradas = {k: e for k, e in self.entradas.items() if not e.get("_por_arma")}
+		for k in self._claves_por_arma(pack):
+			if k not in self.entradas:
+				self.entradas[k] = {"clave": k, "descripcion": k, "opcional": True, "_por_arma": True}
+
 		# Primero se decide qué archivo va con cada clave; luego se leen todos a la vez en varios hilos.
 		archivos_de: dict = {}
 		for clave, e in self.entradas.items():
@@ -392,6 +402,44 @@ class Banco:
 			self.variantes[clave] = n
 		if self.faltan:
 			log.warning("Sonidos de serie que faltan (se usa un sustituto sintetizado): %s", ", ".join(self.faltan))
+
+	def _claves_por_arma(self, pack) -> set:
+		"""Las claves «<sonido>_<id de arma>» que hay como archivo en el pack, en las versiones de ese pack que traen los
+		mods y en los sonidos de los mods."""
+		try:
+			from ..simulacion import datos
+			armas = set(datos.armas())
+		except Exception:
+			return set()
+		carpetas = [c for c in [pack, *self._mods_pack, *self._mods] if c is not None and c.is_dir()]
+		out = set()
+		for c in carpetas:
+			for a in c.iterdir():
+				if a.suffix.lower() not in EXTENSIONES:
+					continue
+				base = a.stem.split("__")[0]
+				for prefijo in PREFIJOS_POR_ARMA:
+					if base.startswith(prefijo) and base[len(prefijo):] in armas:
+						out.add(base)
+		return out
+
+	def de_arma(self, sonido: str, arma: str, otra: str | None = None) -> str | None:
+		"""El sonido «sonido» de un arma: el suyo propio si el pack lo trae («cerrojo_mosin_nagant»); si no, ``otra`` (el
+		que dice armas.json); si no, el propio de su arma base; y si no, el genérico. None si no hay ninguno."""
+		from ..simulacion import datos
+		todas = datos.armas()
+		if self.variantes.get(f"{sonido}_{arma}"):
+			return f"{sonido}_{arma}"
+		if otra and self.variantes.get(otra):
+			return otra
+		vistos = {arma}
+		a = (todas.get(arma) or {}).get("base") if isinstance(todas.get(arma), dict) else None
+		while a and a not in vistos:
+			vistos.add(a)
+			if self.variantes.get(f"{sonido}_{a}"):
+				return f"{sonido}_{a}"
+			a = (todas.get(a) or {}).get("base") if isinstance(todas.get(a), dict) else None
+		return sonido if self.variantes.get(sonido) else None
 
 	def clave(self, clave: str) -> str:
 		n = self.variantes.get(clave, 0)

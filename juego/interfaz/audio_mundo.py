@@ -266,12 +266,19 @@ class AudioMundo:
 	# El motor y el viento de tu propio vehículo suenan pegados a ti: mientras habla el lector bajan a la mitad (además de
 	# la atenuación general), para que se le entienda al despegar o acelerar (foro, 1.4.5). Sube y baja suave.
 	CABINA_HABLA = 0.5
+	CABINA_DISPARO = 0.6        # 1.4.7 (foro): la M60 de la puerta del Huey no se oía entre el rotor y el viento
+
+	def _de_arma(self, sonido: str, arma: str, otra: str | None = None) -> str | None:
+		f = getattr(self.banco, "de_arma", None)
+		return f(sonido, arma, otra) if f else (otra if otra in self.banco.variantes else sonido if sonido in self.banco.variantes else None)
 
 	def _factor_cabina(self) -> float:
 		import time as _time
 		voz = getattr(self.app, "voz", None)
 		hablando = voz is not None and _time.monotonic() < float(getattr(voz, "ocupada_hasta", 0.0) or 0.0)
 		objetivo = self.CABINA_HABLA if hablando else 1.0
+		if self.t - self.__dict__.get("t_mi_disparo", -9.0) < 0.35:
+			objetivo = min(objetivo, self.CABINA_DISPARO)     # disparando desde tu vehículo, el motor se aparta un poco
 		ahora = self.t
 		dt = max(0.0, min(0.25, ahora - getattr(self, "_t_cabina", ahora)))
 		self._t_cabina = ahora
@@ -284,6 +291,7 @@ class AudioMundo:
 	def _motores(self, estado: dict, yo: dict) -> None:
 		vistos = set()
 		mi_veh = yo.get("vehiculo") if yo else None
+		self._en_vehiculo = mi_veh is not None
 		cabina = self._factor_cabina()
 		for v in estado.get("vehiculos", []):
 			vid = v["id"]
@@ -476,7 +484,11 @@ class AudioMundo:
 			arma = e.get("arma", "")
 			dat = datos.arma(arma)
 			fam = datos.generico(arma)
-			clave = dat.get("sonido") if dat.get("sonido") in self.banco.variantes else SONIDO_ARMA.get(fam, SONIDO_ARMA.get(arma, "disparo_fusil"))
+			clave = self.banco.de_arma("disparo", arma, dat.get("sonido")) if hasattr(self.banco, "de_arma") else None
+			if not clave or clave == "disparo":
+				clave = dat.get("sonido") if dat.get("sonido") in self.banco.variantes else SONIDO_ARMA.get(fam, SONIDO_ARMA.get(arma, "disparo_fusil"))
+			if mio:
+				self.t_mi_disparo = self.t           # el motor de tu vehículo se aparta un momento (_factor_cabina)
 			grande = clave.startswith(("canon", "bomba", "cohetes"))
 			d = 0.0 if mio or pos is None else math.dist(pos, self.oyente)
 			if not mio and 0 < d < 120:
@@ -495,19 +507,31 @@ class AudioMundo:
 				self.sonar("explosion_lejana", pos, "efectos", 0.8, ref=80.0, maximo=5000.0)
 			else:
 				tono = 1.0 + (hash((round(self.t, 3), e.get("quien"))) % 31 - 15) / 1000.0     # ±1,5 %: la misma arma, sin sonar a máquina
-				self.sonar(clave, None if mio else pos, "efectos", 0.85 if mio else 1.0, tono, ref=12.0 if grande else 7.0, maximo=4000.0 if grande else 1500.0)
+				vol = (1.0 if self.__dict__.get("_en_vehiculo") else 0.85) if mio else 1.0     # desde un vehículo, entre motores (foro, 1.4.7)
+				self.sonar(clave, None if mio else pos, "efectos", vol, tono, ref=12.0 if grande else 7.0, maximo=4000.0 if grande else 1500.0)
 			if d < 40 and dat.get("modo") == "bala":
 				p = None if mio else pos
 				self.despues(0.35 + (hash((self.t, e.get("quien"))) % 20) / 100, "casquillo", p, "efectos", 0.35, 1.5, 25.0)
 				if fam in ("fusil", "precision") and float(dat.get("cadencia", 1)) < 1.5 and not e.get("ultimo"):
-					self.despues(0.45, "cerrojo", p, "efectos", 0.6, 2.0, 30.0)
-				if e.get("ultimo") and dat.get("sonido_vacio"):
-					self.despues(0.12, dat["sonido_vacio"], p, "efectos", 0.8, 3.0, 60.0)    # el «ping» del peine del Garand
+					self.despues(0.45, self._de_arma("cerrojo", arma) or "cerrojo", p, "efectos", 0.6, 2.0, 30.0)
+				vacio = self._de_arma("vacio", arma, dat.get("sonido_vacio")) if e.get("ultimo") else None
+				if vacio and vacio != "vacio":
+					# El «ping» del peine del Garand. La recarga empieza en el mismo instante y lo tapaba: solo se oía al
+					# acabar toda la munición (foro, 1.4.7). Ahora suena más fuerte y la recarga espera a que acabe.
+					self.despues(0.12, vacio, p, "efectos", 1.0, 3.0, 60.0)
+					self.__dict__.setdefault("_vacio_de", {})[e.get("quien")] = self.t
 		elif t == "impacto":
-			if pos and math.dist(pos[:2], self.oyente[:2]) < 70:
+			d_imp = math.dist(pos[:2], self.oyente[:2]) if pos else 9e9
+			# Tu bala, aunque caiga lejos: se oye dónde pega, para saber si te quedas corto, te pasas o te desvías
+			# (foro, 1.4.7: con el fusil de precisión a 300 metros no se sabía qué pasaba con el tiro fallado).
+			lejana_mia = mio and 70 <= d_imp < 500 and self.app.cfg.obtener("audio.impactos_lejanos_propios", True)
+			if pos and (d_imp < 70 or lejana_mia):
 				m = e.get("material", "tierra")
 				clave = {"carne": "impacto_carne", "metal": "impacto_metal", "chapa": "impacto_chapa", "madera": "impacto_madera", "piedra": "impacto_piedra",
 						 "hormigon": "impacto_hormigon", "agua": "impacto_agua", "arena": "impacto_arena"}.get(m, "impacto_tierra")
+				if lejana_mia:
+					self.sonar(clave, pos, "efectos", 0.5, ref=d_imp / 6.0, maximo=600.0, retrasar=False)
+					return
 				self.sonar(clave, pos, "efectos", 0.6, ref=2.0, maximo=70.0)
 				if m in ("piedra", "metal", "hormigon") and (hash((round(self.t, 2), pos[0])) % 4) == 0:
 					self.sonar("rebote", pos, "efectos", 0.7, ref=3.0, maximo=90.0)
@@ -559,12 +583,16 @@ class AudioMundo:
 		elif t == "recarga":
 			arma = e.get("arma", "")
 			propia = datos.arma(arma).get("sonido_recarga")
-			clave = propia if propia in self.banco.variantes else \
+			clave = self._de_arma("recarga", arma, propia)
+			clave = clave if clave and clave != "recarga" else propia if propia in self.banco.variantes else \
 				{"fusil": "recarga_fusil", "precision": "recarga_fusil", "subfusil": "recarga_subfusil", "ametralladora": "recarga_ametralladora",
 				 "pistola": "recarga_pistola", "antitanque": "recarga_lanzacohetes", "ametralladora_vehiculo": "recarga_ametralladora",
 				 "canon_caza": "recarga_ametralladora"}.get(datos.generico(arma), "recarga_canon")
 
-			self.sonar(clave, None if mio else pos, "efectos", 0.8, ref=2.0, maximo=25.0)
+			if self.t - self.__dict__.get("_vacio_de", {}).get(e.get("quien"), -9.0) < 0.3:
+				self.despues(0.7, clave, None if mio else pos, "efectos", 0.8, 2.0, 25.0)     # tras el «ping» del peine
+			else:
+				self.sonar(clave, None if mio else pos, "efectos", 0.8, ref=2.0, maximo=25.0)
 		elif t == "ardiendo":
 			self.sonar("fuego", pos, "efectos", 0.8, ref=3.0, maximo=60.0)
 		elif t == "incendio" and pos:

@@ -355,16 +355,16 @@ class Mision(Modo):
 			pos = self._punto(sim, o)
 			dueño = enemigo if o["tipo"] == "destruir" else self.equipo
 			vida = float(o.get("vida", 600))
-			ob = Objetivo(sim.nuevo_id(), o.get("nombre_objetivo") or tr("Depósito de munición"), o.get("clase_objetivo", "deposito"), pos, vida, vida, dueño, 5.0)
+			ob = Objetivo(sim.nuevo_id(), _nombre_objetivo(o) or tr("Depósito de munición"), o.get("clase_objetivo", "deposito"), pos, vida, vida, dueño, 5.0)
 			sim.objetivos[ob.id] = ob
 			o["_objetivo"] = ob.id
 		if o["tipo"] == "eliminar_oficial":
-			self._personaje = self._crear_personaje(sim, enemigo, "oficial", o.get("nombre_objetivo") or tr("Oficial enemigo"), self._punto(sim, o), "reconocimiento")
+			self._personaje = self._crear_personaje(sim, enemigo, "oficial", _nombre_objetivo(o) or tr("Oficial enemigo"), self._punto(sim, o), "reconocimiento")
 		elif o["tipo"] == "rescatar":
-			self._personaje = self._crear_personaje(sim, self.equipo, "prisionero", o.get("nombre_objetivo") or tr("Prisionero"), self._punto(sim, o), "")
+			self._personaje = self._crear_personaje(sim, self.equipo, "prisionero", _nombre_objetivo(o) or tr("Prisionero"), self._punto(sim, o), "")
 		elif o["tipo"] == "recoger":
 			pos = self._punto(sim, o)
-			ob = Objetivo(sim.nuevo_id(), o.get("nombre_objetivo") or tr("Documentos secretos"), "documentos", pos, 1.0, 1.0, enemigo, 1.0)
+			ob = Objetivo(sim.nuevo_id(), _nombre_objetivo(o) or tr("Documentos secretos"), "documentos", pos, 1.0, 1.0, enemigo, 1.0)
 			sim.objetivos[ob.id] = ob
 			o["_objetivo"] = ob.id
 		sim.evento("mision_objetivo", indice=self.actual, total=len(self.objetivos), descripcion=describir_objetivo(sim, o),
@@ -633,6 +633,8 @@ def puerta_fuera(e, metros: float = 2.5) -> tuple[float, float]:
 
 def describir_objetivo(sim, o: dict) -> str:
 	"""El texto hablado de un objetivo de misión, en el idioma del juego."""
+	if isinstance(o.get("nombre_objetivo"), str) and o["nombre_objetivo"]:
+		o = dict(o, nombre_objetivo=tr(o["nombre_objetivo"]))     # 1.4.7: las misiones sueltas también se traducen
 	if isinstance(o.get("nombre_objetivo"), dict):
 		from ..nucleo import i18n
 		o = dict(o, nombre_objetivo=o["nombre_objetivo"].get(i18n.actual()) or o["nombre_objetivo"].get("es", ""))
@@ -683,3 +685,12 @@ def crear(id_modo: str, ficha_mision: dict | None = None) -> Modo:
 
 
 MODOS = ("conquista", "equipos", "entrenamiento")
+
+
+def _nombre_objetivo(o: dict) -> str:
+	"""El nombre de un objetivo de misión en el idioma del juego: texto (se traduce) o {es, en} (las campañas)."""
+	n = o.get("nombre_objetivo")
+	if isinstance(n, dict):
+		from ..nucleo import i18n
+		return n.get(i18n.actual()) or n.get("es", "")
+	return tr(n) if isinstance(n, str) and n else ""

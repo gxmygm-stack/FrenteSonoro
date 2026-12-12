@@ -477,6 +477,8 @@ def menu_opciones(app) -> None:
 			casilla(tr("Tomas distintas en cada disparo"), "audio.tomas_variadas_armas",
 					tr("Desactivado, cada arma suena siempre igual, con un cambio de tono casi imperceptible, y la reconoces por el oído. Activado, alterna varios tiros de la misma grabación: más variado, pero cada disparo suena algo distinto.")),
 			casilla(tr("Retraso del sonido con la distancia"), "audio.retraso_por_distancia", tr("Lo lejano llega más tarde, como en la realidad: un cañón a un kilómetro se oye tres segundos después.")),
+			casilla(tr("Oír dónde pega tu bala aunque caiga lejos"), "audio.impactos_lejanos_propios",
+					tr("Tus balas que pegan en el suelo, en una pared o en un vehículo lejos de ti se oyen desde donde pegan, hasta 500 metros: así sabes si te quedas corto, te pasas o te desvías. Si aciertas a un enemigo suena el acierto.")),
 			casilla(tr("Simplificar la mezcla en combate"), "audio.simplificar_mezcla", tr("En combate bajan el ambiente y la música para oír lo importante.")),
 			ajuste(tr("Volumen de las alertas (granadas, balas, daño)"), _por_ciento(), cfg.obtener("audio.volumen_alertas", 1.0), poner("audio.volumen_alertas"), tr("El volumen de los sonidos de peligro: granada a tus pies, balas que pasan cerca y daño recibido.")),
 			Opcion(tr("Motor en uso: ") + f"{app.motor.nombre}" + (tr(", binaural") if app.motor.binaural else ""), None,
@@ -877,7 +879,15 @@ def _cambiar_idioma(app):
 
 	def f(v):
 		app.cfg.poner("general.idioma", v)
-		app.voz.decir(tr("El idioma cambiará al volver a abrir el juego."), False)
+		# Se aplica ya (foro en inglés, 1.4.7: tras cambiarlo seguían saliendo menús en español hasta reiniciar). Lo que
+		# ya estaba abierto se rehace al volver a él; algún texto cargado al arrancar puede esperar a reabrir el juego.
+		i18n.cargar(v)
+		try:
+			from ..mundo import catalogo
+			catalogo._generar_cache.cache_clear()
+		except Exception:
+			pass
+		app.voz.decir(tr("Idioma cambiado. Algunos textos cambiarán del todo al volver a abrir el juego."), False)
 	return f
 
 
@@ -1443,6 +1453,9 @@ class MenuAcerca(Menu):
 
 	def _licencias(self):
 		r = rutas.base() / "LICENCIAS.md"
+		otra = rutas.base() / f"LICENSES_{i18n.actual()}.md"      # 1.4.7: la traducción, si la hay (LICENSES_en.md)
+		if i18n.actual() != "es" and otra.exists():
+			r = otra
 		try:
 			lineas = [x.strip("# ").strip() for x in r.read_text(encoding="utf-8").splitlines() if x.strip()]
 		except OSError:

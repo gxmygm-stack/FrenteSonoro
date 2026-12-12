@@ -21,6 +21,8 @@ G = 9.81
 VEL_TORRETA = {"tanque": 40, "jeep": 140, "blindado": 120, "destructor": 30, "lancha": 120, "antiaereo": 90, "artilleria": 25,
 			   "ametralladora_fija": 120, "bombardero": 90, "caza": 0}
 LIMITES_ELEVACION = {"canon": (-8, 22), "ametralladora": (-15, 50), "antiaereo": (-5, 85), "artilleria": (3, 65), "bomba": (-90, 0)}
+# Lo que un vehículo de cadenas tumba al pasar por encima (1.4.7: también abetos y bambú, que antes lo paraban en seco).
+APLASTA_ORUGA = ("arbol", "abeto", "bambu", "palmera", "sacos", "alambrada")
 
 
 def apuntar(sim: "Simulacion", v: Vehiculo, s, e: Entrada, dt: float) -> None:
@@ -181,7 +183,7 @@ def _paso_tierra(sim, v: Vehiculo, e: Entrada, dt: float) -> None:
 		return
 	ob = m.choque_obstaculo(nx, ny, v.pos[2], r * 0.6)
 	if ob is not None:
-		if oruga and ob.tipo in ("arbol", "sacos", "alambrada", "palmera") or ob.tipo in ("sacos", "alambrada") and abs(v.velocidad) > 4:
+		if oruga and ob.tipo in APLASTA_ORUGA or ob.tipo in ("sacos", "alambrada") and abs(v.velocidad) > 4:
 			m.obstaculos.remove(ob)
 			m.indexar()
 			sim.evento("aplastar", vehiculo=v.id, pos=[ob.x, ob.y, ob.z], que=ob.tipo)
@@ -430,9 +432,14 @@ def _paso_helicoptero(sim, v: Vehiculo, e: Entrada, dt: float) -> None:
 			sim.evento("vehiculo_choque", vehiculo=v.id, pos=list(v.pos), fuerza=abs(v.velocidad), contra=g[1])
 			sim.destruir_vehiculo(v, sim.soldados.get(v.ultimo_atacante) if v.ultimo_atacante else None)
 			return
-		v.pos = prev                                    # roce suave con un árbol o un tejado: se para
+		# Roce suave con un árbol o un tejado: se para y el rotor lo levanta un poco, sin daño. Antes contaba como un choque
+		# de fuerza 7 en cada paso y sin parar de bajar: un Huey que rozaba un árbol al posarse se destruía en un segundo (1.4.7).
+		v.pos = prev
 		v.velocidad = 0.0
-		_choque(sim, v, 7.0, g[1])
+		v.vz = max(v.vz, 1.5)
+		if sim.t - v.__dict__.get("t_roce", -99.0) > 1.0:
+			v.__dict__["t_roce"] = sim.t
+			sim.evento("vehiculo_roce", vehiculo=v.id, pos=list(v.pos), contra=g[1])
 		return
 	suelo, sup = m.suelo(v.pos[0], v.pos[1], v.pos[2] + 1.0)
 	if v.pos[2] <= suelo + 0.3:

@@ -330,14 +330,14 @@ def bala(sim: "Simulacion", tirador: Soldado, origen, rumbo, cabeceo, d: dict, a
 	tipo, cosa = mejor
 	if tipo == "soldado":
 		sim.dañar_soldado(cosa, float(d.get("daño", 20)) * factor, tirador, arma, origen)
-		sim.evento("impacto", pos=punto, material="carne", arma=arma)
+		sim.evento("impacto", pos=punto, material="carne", arma=arma, quien=tirador.id)
 	elif tipo == "vehiculo":
 		daño = float(d.get("daño_vehiculo", 5)) * factor_blindaje(d, int(cosa.datos.get("blindaje", 0)))
 		sim.dañar_vehiculo(cosa, daño, tirador, arma, origen)
-		sim.evento("impacto", pos=punto, material="metal" if cosa.datos.get("blindaje", 0) else "chapa", arma=arma)
+		sim.evento("impacto", pos=punto, material="metal" if cosa.datos.get("blindaje", 0) else "chapa", arma=arma, quien=tirador.id)
 	elif tipo == "objetivo":
 		_dañar_objetivo(sim, cosa, float(d.get("daño", 5)) * (0.1 if cosa.tipo == "diana" else 0.1), tirador)
-		sim.evento("impacto", pos=punto, material="metal", arma=arma)
+		sim.evento("impacto", pos=punto, material="metal", arma=arma, quien=tirador.id)
 	else:
 		g = cosa
 		material = "tierra"
@@ -350,7 +350,7 @@ def bala(sim: "Simulacion", tirador: Soldado, origen, rumbo, cabeceo, d: dict, a
 		else:
 			sup = sim.mapa.superficie_terreno(punto[0], punto[1])
 			material = {2: "arena", 3: "piedra", 5: "piedra", 9: "hormigon", 7: "madera"}.get(sup, "tierra")
-		sim.evento("impacto", pos=[round(v, 1) for v in punto], material=material, arma=arma)
+		sim.evento("impacto", pos=[round(v, 1) for v in punto], material=material, arma=arma, quien=tirador.id)
 
 
 # ------------------------------------------------------------------ lanzallamas y mortero

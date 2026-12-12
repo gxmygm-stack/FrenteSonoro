@@ -19,7 +19,7 @@ from ..mundo import geometria as geo
 from ..nucleo import registro
 from ..nucleo.i18n import tr
 from ..simulacion import datos
-from ..simulacion.entidades import Entrada
+from ..simulacion.entidades import ALTURA_PECHO, Entrada
 from . import ayudas
 from .audio_mundo import AudioMundo
 from .menus import Pantalla
@@ -1850,7 +1850,9 @@ class PantallaJuego(Pantalla):
 		for s in self.estado.get("soldados", []):
 			if s["equipo"] == mi or not s.get("vivo") or not s.get("detectado"):
 				continue
-			pos = (s["pos"][0], s["pos"][1], s["pos"][2] + 1.2)
+			# Al pecho según su postura, como lo cuenta la simulación: antes era siempre 1,2 metros y a uno tumbado
+			# (pecho a 0,25) la mira se quedaba casi un metro por encima; de lejos no se le acertaba nunca (foro, 1.4.7).
+			pos = (s["pos"][0], s["pos"][1], s["pos"][2] + ALTURA_PECHO.get(s.get("postura"), 1.25))
 			d = math.dist(p, pos)
 			if d > 450:
 				continue
@@ -1925,7 +1927,12 @@ class PantallaJuego(Pantalla):
 			if not a_tiro:
 				tono *= 0.6                      # más grave: lo apuntas, pero tu arma no llega
 			self.audio.sonar("apuntar_tono", obj[2], "navegacion", 0.45, tono, ref=10.0, maximo=1000.0)
-		fijado = err < float(self.cfg.obtener("juego.punteria_cono", 2.5))
+		# «Fijado» de verdad: dentro del cono de las opciones y, de lejos, encima del cuerpo (un metro y medio a esa
+		# distancia). Antes, a 300 metros, sonaba con la mira a 13 metros del blanco (foro, 1.4.7).
+		cono = float(self.cfg.obtener("juego.punteria_cono", 2.5))
+		if obj[5] > 1.0:
+			cono = min(cono, max(0.3, math.degrees(math.atan2(1.5, obj[5]))))
+		fijado = err < cono
 		if fijado and not self.fijado and a_tiro:
 			self.audio.sonar("apuntar_fijado", None, "navegacion", 0.6)
 		self.fijado = fijado

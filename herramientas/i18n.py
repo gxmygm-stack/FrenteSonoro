@@ -25,9 +25,10 @@ sys.path.insert(0, str(RAIZ))
 from juego.nucleo.cifrado import leer_json  # noqa: E402
 
 TABLAS = {"AVISOS", "RADIO", "ORDENES", "DIRECCIONES", "ELEVACIONES", "BIOMAS", "PUNTOS", "NOMBRE_OBSTACULO", "NOMBRES_BANDERAS", "NOMBRES_PUEBLOS",
-		  "TIPOS_EDIFICIO", "ADJETIVOS", "NOMBRES", "CLASES_OBJETIVO", "NOMBRE_EQUIPO", "CONTEXTOS", "PLANTILLAS", "SI_NO"}
+		  "TIPOS_EDIFICIO", "ADJETIVOS", "NOMBRES", "CLASES_OBJETIVO", "NOMBRE_EQUIPO", "CONTEXTOS", "PLANTILLAS", "SI_NO", "PAISAJES"}
 FUNCIONES = {"tr", "trf", "es", "_"}
-PALABRAS = {"PUNTOS", "TIPOS_EDIFICIO", "DIRECCIONES", "ELEVACIONES", "BIOMAS"}    # tablas de palabras sueltas que sí se dicen
+METODOS = {"fallo"}       # métodos cuyo primer texto se traduce dentro: «Ha ocurrido un error al {que}»
+PALABRAS = {"PUNTOS", "TIPOS_EDIFICIO", "DIRECCIONES", "ELEVACIONES", "BIOMAS", "PAISAJES"}    # tablas de palabras sueltas que sí se dicen
 HUECO = re.compile(r"\{[^{}]*\}")
 
 
@@ -49,6 +50,10 @@ def del_codigo() -> dict[str, str]:
 				continue
 			rel = r.relative_to(RAIZ).as_posix()
 			for n in ast.walk(arbol):
+				if isinstance(n, ast.Call) and isinstance(n.func, ast.Attribute) and n.func.attr in METODOS and n.args:
+					a = n.args[0]                    # app.fallo("atender el mando"): el trozo se dice traducido (1.4.7)
+					if isinstance(a, ast.Constant) and isinstance(a.value, str) and a.value.strip():
+						textos.setdefault(a.value, rel)
 				if isinstance(n, ast.Call) and isinstance(n.func, ast.Name) and n.func.id in FUNCIONES and n.args:
 					a = n.args[0]
 					if isinstance(a, ast.Constant) and isinstance(a.value, str) and a.value.strip():
@@ -61,6 +66,21 @@ def del_codigo() -> dict[str, str]:
 							if palabras and "_" not in c or not re.fullmatch(r"[a-z_0-9]+", c):          # las claves internas no se traducen
 								textos.setdefault(c, rel)
 	return textos
+
+
+def _textos_en(obj, campos) -> list[str]:
+	"""Los valores de texto de esos campos, en cualquier nivel de unos datos (sin identificadores en minúsculas_con_guion)."""
+	out = []
+	if isinstance(obj, dict):
+		for k, v in obj.items():
+			if k in campos and isinstance(v, str) and v.strip() and not re.fullmatch(r"[a-z_0-9]+", v):
+				out.append(v)
+			elif isinstance(v, (dict, list)):
+				out += _textos_en(v, campos)
+	elif isinstance(obj, list):
+		for v in obj:
+			out += _textos_en(v, campos)
+	return out
 
 
 def de_los_datos() -> dict[str, str]:
@@ -98,11 +118,65 @@ def de_los_datos() -> dict[str, str]:
 		for eq in f.get("equipos", {}).values():
 			if eq.get("nombre"):
 				textos.setdefault(eq["nombre"], f"mapas/{r.name}")
+		for c in ("nombres_banderas", "nombres_pueblos"):          # 1.4.7: los nombres de lugar se dicen traducidos
+			for n in f.get(c) or []:
+				if isinstance(n, str) and n.strip():
+					textos.setdefault(n, f"mapas/{r.name}")
+		for bb in f.get("banderas") or []:
+			if isinstance(bb, dict) and isinstance(bb.get("nombre"), str):
+				textos.setdefault(bb["nombre"], f"mapas/{r.name}")
+		for sec in f.get("secretos") or []:                 # 1.4.7: los secretos (nombre y texto) y las zonas escritas
+			for c in ("nombre", "texto"):
+				if isinstance(sec, dict) and isinstance(sec.get(c), str) and sec[c].strip():
+					textos.setdefault(sec[c], f"mapas/{r.name}")
+		for z in f.get("zonas") or []:
+			for c in ("nombre", "descripcion"):
+				if isinstance(z, dict) and isinstance(z.get(c), str) and z[c].strip():
+					textos.setdefault(z[c], f"mapas/{r.name}")
+	# 1.4.7 (traducción de la comunidad del foro en inglés): lo que se decía en español por no recogerse.
+	for r in sorted((data / "campanas").glob("*.json")) if (data / "campanas").is_dir() else []:
+		c_ = leer_json(r)
+		for mi in c_.get("misiones") or []:
+			fm = mi.get("ficha_mapa") if isinstance(mi, dict) else None
+			if not isinstance(fm, dict):
+				continue
+			for c in ("nombres_banderas", "nombres_pueblos"):
+				for n in fm.get(c) or []:
+					if isinstance(n, str) and n.strip():
+						textos.setdefault(n, f"campanas/{r.name}")
+			for sec in fm.get("secretos") or []:
+				for c in ("nombre", "texto"):
+					if isinstance(sec, dict) and isinstance(sec.get(c), str) and sec[c].strip():
+						textos.setdefault(sec[c], f"campanas/{r.name}")
+	for nombre in ("comandante", "progresion", "guerra", "glosario"):
+		ruta = data / "datos" / f"{nombre}.json"
+		if ruta.exists():
+			for t in _textos_en(leer_json(ruta), ("nombre", "descripcion")):
+				textos.setdefault(t, f"datos/{nombre}")
+	for r in sorted((data / "operaciones").glob("*.json")) if (data / "operaciones").is_dir() else []:
+		f = leer_json(r)                                    # 1.4.7: las operaciones no se recogían y salían en español
+		fuente = f"operaciones/{r.name}"
+		for c in ("nombre", "descripcion", "narracion", "final_A", "final_B"):
+			if isinstance(f.get(c), str) and f[c].strip():
+				textos.setdefault(f[c], fuente)
+		for v in (f.get("bandos") or {}).values():
+			if isinstance(v, str) and v.strip():
+				textos.setdefault(v, fuente)
+		for v in (f.get("refuerzos") or {}).values():
+			if isinstance(v, dict) and isinstance(v.get("nombre"), str):
+				textos.setdefault(v["nombre"], fuente)
+		for fase in f.get("fases") or []:
+			for c in ("nombre", "narracion"):
+				if isinstance(fase.get(c), str) and fase[c].strip():
+					textos.setdefault(fase[c], fuente)
 	for r in sorted((data / "misiones").glob("*.json")):
 		f = leer_json(r)
 		for c in ("nombre", "briefing"):
 			if f.get(c):
 				textos.setdefault(f[c], f"misiones/{r.name}")
+		for o in f.get("objetivos") or []:
+			if isinstance(o, dict) and isinstance(o.get("nombre_objetivo"), str) and o["nombre_objetivo"].strip():
+				textos.setdefault(o["nombre_objetivo"], f"misiones/{r.name}")
 	cat = leer_json(data / "sonidos" / "catalogo.json")
 	for e in cat.get("sonidos", []):
 		textos.setdefault(e.get("descripcion", ""), "sonidos/catalogo")

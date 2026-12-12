@@ -2,7 +2,38 @@
 
 Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue la idea de «Keep a Changelog» y las versiones siguen el versionado semántico. Las novedades para jugadores, en lenguaje sencillo, están en data/docs/novedades.html.
 
-## 1.4.7, en preparación
+## 1.4.7, 2026-12-12
+
+### Los bots ya no estrellan los vehículos (foro)
+
+- Medido con herramientas/jugar_automatico.py (que ahora cuenta choques y roces por vehículo y por contra qué, y acepta --semilla): en 8 partidas iguales de 15 minutos, de 938 choques de vehículos de tierra y barcas a 7 (de unos 1,7 por minuto conducido a 0,03), y los bots capturan más banderas.
+- Los conductores miran delante (más lejos cuanto más deprisa): frenan, prueban a desviarse 20, 40, 60 o 90 grados, frenan en las curvas cerradas, siguen al vehículo que va delante y ceden el paso en los cruces. Para desatascarse dan marcha atrás despacio y solo si hay sitio detrás, y luego rodean (bots._conducir, _hueco).
+- Las rutas de los vehículos ven los árboles y rodean los obstáculos grandes, y no cortan esquinas (navegacion.paso_campo_recto). Los tanques aplastan también abetos y bambú.
+- Arreglado: un helicóptero que rozaba un árbol o un tejado al posarse recibía daño en cada instante y se destruía en menos de un segundo. Ahora se para y sube un poco, sin daño.
+- Los helicópteros de los bots despegan en vertical, vuelan por encima de lo que tienen delante (relieve, tejados y copas), eligen un sitio llano y despejado para posarse y bajan despacio; el de transporte espera a la tropa en la base y la lleva a la bandera, y ya no hace eses junto a ella.
+- Pruebas en test_147_bots_conducen.py.
+
+### Domingo en Pearl Harbor (foro)
+
+- Misión suelta nueva, «Domingo en Pearl Harbor» (data/misiones/09_domingo_en_pearl_harbor.json): el 7 de diciembre de 1941, con los marines, en los Bofors de la fila de acorazados. Los aviones japoneses (Zero, Val y Kate) despegan de una pista en un islote de la bahía y vuelven a salir al derribarlos; los marines bots también manejan los cañones. Objetivos: llegar a la fila de acorazados, proteger el acorazado Arizona cinco minutos, derribar seis aviones y aguantar dos minutos más. Comprobada en simulación (se gana derribando aviones). Pruebas en test_147_pearl_harbor.py.
+- Los nombres de objetivo de las misiones sueltas («el acorazado Arizona») se traducen (modos._nombre_objetivo).
+
+### El inglés, completo (foro en inglés)
+
+- La herramienta de traducción no recogía muchos textos que el juego dice: los nombres de banderas y pueblos de los mapas y de las campañas, los secretos y las zonas de los mapas, las quince operaciones enteras, las habilidades del comandante, la progresión de armas, los nombres de la guerra dinámica, los paisajes del generador, los nombres de objetivo de las misiones y los trozos de los mensajes de error («Ha ocurrido un error al…»). Ahora los recoge todos (herramientas/i18n.py) y están traducidos: el catálogo inglés pasa de 4.216 a 4.803 textos, sin ninguno sin traducir. Gracias a sandon, del foro de audiogames.net, cuyo catálogo completado ha servido para rellenar parte.
+- Los nombres de las banderas y de los secretos se traducen al generar el mapa: en inglés se decía «The enemy has captured El astillero». Los nombres de operación generados se traducen por partes («Operation Hammer of Dawn»).
+- Cambiar el idioma en Opciones se aplica en el momento (foro: tras cambiarlo seguían saliendo menús en español hasta reiniciar).
+- Las licencias y créditos tienen versión en inglés (LICENSES_en.md), que el juego muestra cuando se juega en inglés.
+- Comprobado recorriendo en inglés todas las pantallas y dos partidas: de 2.490 frases distintas no queda ninguna en español salvo nombres propios y mensajes del propio Windows.
+
+### Puntería de lejos, el Garand y la M60 (foro: Def-Leppard)
+
+- Arreglado: la ayuda de puntería apuntaba siempre a 1,2 metros del suelo, la altura del pecho de alguien de pie. A un enemigo tumbado (pecho a 0,25) la T dejaba la mira casi un metro por encima, y de lejos no se le acertaba nunca aunque sonara el «fijado». Ahora apunta al pecho según la postura, como lo cuenta la simulación (ALTURA_PECHO).
+- El «fijado» ya no engaña de lejos: además del margen de las opciones, la mira tiene que estar a menos de metro y medio del blanco a su distancia (a 300 metros, 0,3 grados). Antes sonaba con la mira a 13 metros del blanco.
+- Tu bala se oye donde pega aunque caiga lejos (hasta 500 metros), para saber si te quedas corto o te pasas: antes los impactos solo se oían a menos de 70 metros de ti, y un fallo lejano no sonaba. Opción en Sonido.
+- El «ping» del peine del M1 Garand se oye cada vez que se vacía: la recarga automática empezaba en el mismo instante y lo tapaba, y solo se oía al gastar toda la munición. Ahora suena más fuerte y la recarga espera a que acabe.
+- La M60 de la puerta del Huey se oye: al disparar desde tu vehículo, el motor y el viento se apartan un momento (a un 60 %) y tu disparo suena más fuerte. Entre el rotor y el viento no se sabía cuándo se disparaba.
+- Los packs pueden dar un sonido a un arma concreta: cerrojo_<arma>, recarga_<arma>, vacio_<arma> o disparo_<arma> (por ejemplo cerrojo_mosin_nagant.ogg), con sus tomas; el juego los encuentra solos al cargar el pack (Banco._claves_por_arma, Banco.de_arma). Explicado en la guía de packs.
 
 ### El progreso de las campañas ya no se pierde (foro)
 

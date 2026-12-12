@@ -1,5 +1,8 @@
-Frente Sonoro 1.4.6.
-Si juegas con mando, los tutoriales te dicen los botones de tu mando en vez de las teclas: con los nombres de tu mando (Xbox, PlayStation o Nintendo) y con los botones que tengas asignados.
-Todos los pasos de los tutoriales se pueden hacer con el mando.
-Con el asistente de vuelo puesto, la palanca del mando cambia el rumbo y la altura, como las flechas.
-«Abandonar el cuerpo» elegido en la lista de acciones del mando se hace a la primera.
+Frente Sonoro 1.4.7.
+El juego arranca en el idioma de Windows: cualquier español en español, y si no está traducido, en inglés. El inglés está completo.
+Misión nueva, Domingo en Pearl Harbor: defiende la fila de acorazados desde los cañones antiaéreos Bofors.
+Los bots ya no estrellan los vehículos, y sus helicópteros despegan, vuelan y se posan bien.
+Los tutoriales dicen el nombre exacto de cada cosa en la lista de la B.
+Puntería: apunta según la postura del enemigo, dice si está a tiro, y oyes dónde pega tu bala si fallas.
+Helicóptero: dice si te puedes posar. Se dice quién sube a tu vehículo.
+Arreglado: el progreso de las campañas se perdía al volver a abrir el juego.
