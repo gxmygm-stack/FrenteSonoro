@@ -6,12 +6,13 @@ Infantería, blindados, aviones, helicópteros y barcos comparten el mismo campo
 
 - **Versión:** 1.4.7
 - **Plataforma:** Windows 10 y 11 de 64 bits, portable (no se instala)
-- **Idiomas:** español e inglés (interfaz, voces grabadas y documentación principal)
+- **Idiomas:** español, inglés y chino simplificado (interfaz y documentación principal; las voces grabadas siguen en español e inglés)
 - **Autor:** Héctor J. Benítez Corredera
 - **Licencia:** uso no comercial nombrando al proyecto (código PolyForm Noncommercial 1.0.0; contenidos CC BY-NC-SA 4.0)
 - **Descarga:** [página de versiones](https://github.com/hxebolax/FrenteSonoro/releases/latest)
 
 English version: [README_en.md](README_en.md).
+Versión en chino simplificado: [README_zh.md](README_zh.md).
 
 Frente Sonoro es un juego original inspirado en la amplitud de las grandes batallas de armas combinadas. No usa mapas, sonidos, logotipos, personajes ni código de ningún juego comercial.
 

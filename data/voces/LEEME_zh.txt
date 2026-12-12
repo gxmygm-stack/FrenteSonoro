@@ -1,0 +1,59 @@
+《声音前线》的语音
+
+本文件夹内容
+
+这里存放游戏的口头语句：队伍无线电消息、小队命令、战斗喊话和司令部提示。每句话都是一个独立的音频文件。
+
+文件按以下方式组织：先按语言分文件夹（es 为西班牙语，en 为英语），里面按语音组划分，再里面每句话一个文件。例如，第一名盟军士兵用西班牙语说的“手榴弹！”位于：
+es\aliado_1\grito_granada.ogg
+
+语音组共有七个：
+aliado_1、aliado_2 和 aliado_3：盟军士兵。
+eje_1、eje_2 和 eje_3：轴心国士兵。
+mando：司令部旁白。
+
+每种语言下还有一个 narrador 文件夹，存放战役旁白：序章、尾声，以及每场任务开始和结束时讲述的内容。文件名由战役标识加 prologo 或 epilogo，或任务编号加 inicio 或 fin 组成。例如：es\narrador\marea_de_acero_prologo.ogg 或 es\narrador\marea_de_acero_2_inicio.ogg。这些片段很长，可能超过一分钟。
+
+语句清单（含键名、各语言文本和所属组）在 frases.json 中。键名就是不带扩展名的文件名。
+
+文件本身不带无线电效果；游戏播放时会加上该效果。
+
+语音来源
+
+语音由 Gradium 的 Phonon 语音引擎生成，采用 Creative Commons 署名-非商业性使用 4.0 许可：可用于非商业目的，须注明 Gradium。详情见 CREDITOS.md。
+
+如果缺少某句话
+
+如果某个文件不存在或无法读取，游戏不会沉默：它会用读屏软件或你配置的合成语音读出该句。因此可以删除不喜欢的语音，而不会破坏游戏。
+
+如何放入自己的录音
+
+1. 录制该句。最好用单声道，首尾不要有长段静音，也不要加无线电效果。时长控制在 4 秒以内。
+2. 保存为 OGG 或 WAV。
+3. 文件名与要替换的文件完全一致，放在同一文件夹。例如，要替换第一名盟军士兵的“手榴弹！”：es\aliado_1\grito_granada.ogg 或 es\aliado_1\grito_granada.wav。
+4. 若使用 WAV，请删除同名的 OGG，避免两个文件并存。
+
+生成语音的工具绝不会用同名 WAV 覆盖语句文件，因此重新生成语音时你的 WAV 录音是安全的。若保存为 OGG，重新生成时不要使用 --forzar 选项。
+
+如何添加另一种语言
+
+1. 新建以该语言两位代码命名的文件夹，例如法语用 fr，葡萄牙语用 pt。
+2. 在里面创建七个语音组文件夹，名称相同：aliado_1、aliado_2、aliado_3、eje_1、eje_2、eje_3 和 mando。
+3. 在每个文件夹中放入语句文件，文件名与 es 文件夹中的相同。
+
+如果更愿意用语音引擎生成：在 frases.json 的每句话中加入该语言的文本（与 es、en 并列，用语言代码作键），在“voces”部分为每个语音组加入该语言的语音，然后用 --idioma 加语言代码运行工具。此时 Phonon 模型需要名为 voces_ 加语言代码的文件夹，例如 voces_fr，里面放该语言的语音。
+
+如何重新生成语音
+
+需要安装了 ptts、numpy 和 soundfile 的 Python，以及 Phonon 模型文件夹。在游戏文件夹中运行：
+
+python herramientas\generar_voces.py --motor carpeta_del_modelo --idioma es,en
+
+模型文件夹也可通过环境变量 FRENTE_MOTOR_VOZ 指定。其他选项：
+--solo 后接用逗号分隔的键名：只生成这些语句。
+--forzar：连已存在的也重新生成。
+--sapi：使用 Windows SAPI 语音代替 Phonon。
+--comprobar：不生成，只检查语句是否齐全、能否读取。
+--narrador：生成战役旁白（配合 --comprobar 时为检查），而不是语句。文本从 data\campanas 读取；可用 --campanas 指定其他文件夹。
+
+如果 Phonon 无法在这台电脑上运行，工具会提示并改用 Windows SAPI 语音。

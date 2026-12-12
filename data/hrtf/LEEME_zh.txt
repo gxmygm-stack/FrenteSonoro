@@ -1,0 +1,31 @@
+《声音前线》的 HRTF
+=====================
+
+HRTF 是 OpenAL Soft 计算环绕声时使用的“头型档案”：声音从前方、后方、上方或侧面来时，会如何变化。每个头、每只耳朵都不同，不合适的 HRTF 会把前后听混。因此游戏允许选择：3D声音实验室中的“选择 HRTF”，或“选项 → 声音与音乐 → 混音、双耳与传播 → HRTF”。
+
+本文件夹内容
+------------
+
+- “Frente Sonoro cabeza pequena”“mediana”“grande”（.mhr）：用球形头部和耳廓模型计算出的档案（Brown 与 Duda，1998）。它们不复制任何数据库，由 herramientas\crear_hrtf.py 生成，属于本项目，使用相同许可。主要改变的是双耳时间差，而时间差取决于头的大小。
+- “SADIE II cabeza artificial KU100”“SADIE II cabeza artificial KEMAR”“SADIE II persona H3”“SADIE II persona H4”（.mhr）：在两个人头测量模型和两个人身上真实测量的 HRTF，来自约克大学 SADIE II 数据库（Apache 2.0 许可；声明、修改说明和许可原文见 LICENCIA_SADIE_II.txt）。用 herramientas\convertir_sofa.py 转换。如果计算出的档案让你分不清前后，试试这些：每一个都对应不同的真实头型。
+- “predeterminado”（默认）不在本文件夹：它内置在 OpenAL Soft（soft_oal.dll）中。它测量自真人（约克大学 SADIE II 数据库，受试者 D1，Apache 2.0 许可），通常是最好的起点。
+
+如何添加自己的 HRTF
+-------------------
+
+1. 取得 .mhr 文件（OpenAL Soft 的格式）。如果你有 SOFA 格式的 HRTF，用 OpenAL Soft 源码附带的 makemhr 转换：给它一个定义文件（.def），说明每项测量来自哪个 SOFA 文件（OpenAL Soft 源码的 utils 文件夹中有示例，如 MIT_KEMAR_sofa.def），例如：
+       makemhr -i=mi_hrtf.def -o="Mi HRTF.mhr"
+2. 把它复制到本文件夹（data\hrtf），重新打开游戏。它会以文件名出现在列表中。
+
+可转换的自由许可实测 HRTF 数据库（分享结果前请核对各自许可）：
+
+- SADIE II（约克大学）：20 人，Apache 2.0。https://zenodo.org/records/12092466
+- HUTUBS（柏林工业大学）：96 人，CC BY 4.0。
+- MIT KEMAR：人头模型，可自由使用，须注明作者（Gardner 与 Martin）。
+
+游戏不会自行下载任何内容。
+
+技术细节
+--------
+
+启动时，游戏会写入 data\config\alsoft_frente.ini，把“hrtf-paths”指向本文件夹，并设置“default-hrtf = Built-In HRTF”，再通过环境变量 ALSOFT_CONF 指定它（如果你已有自己的 ALSOFT_CONF，则尊重你的设置；此时只有你的文件包含本文件夹时才会使用它）。OpenAL Soft 也会搜索 %AppData%\openal\hrtf。所选 HRTF 保存在 audio.hrtf_nombre 选项中，并在启动时通过 alcResetDeviceSOFT 应用。

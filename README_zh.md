@@ -1,0 +1,430 @@
+# 声音前线（Frente Sonoro）
+
+**一款 3D 合成兵种战争音频游戏，专为不看屏幕也能完整游玩而设计。**
+
+步兵、装甲、飞机、直升机和舰船在同一片战场上作战，背景覆盖第二次世界大战与越南战争。一切靠听觉进行：双耳声、读屏语音、盲文显示，以及贯穿每项机制的方位辅助。
+
+- **版本：** 1.4.7
+- **平台：** 64 位 Windows 10 与 11，便携版（无需安装）
+- **语言：** 西班牙语、英语与简体中文（界面与主要文档）；录制语音为西班牙语和英语
+- **作者：** Héctor J. Benítez Corredera
+- **许可：** 非商业使用并注明项目名称（代码 PolyForm Noncommercial 1.0.0；内容 CC BY-NC-SA 4.0）
+- **下载：** [版本发布页](https://github.com/hxebolax/FrenteSonoro/releases/latest)
+
+英文版：[README_en.md](README_en.md)。
+
+《声音前线》是一款原创游戏，灵感来自大规模合成兵种战役的广度。它不使用任何商业游戏的地图、声音、标志、角色或代码。
+
+## 目录
+
+**玩家部分**
+
+- [五分钟上手](#五分钟上手)
+- [系统要求](#系统要求)
+- [你会体验到什么](#你会体验到什么)
+  - [内置无障碍功能](#内置无障碍功能)
+  - [声音](#声音)
+  - [无视觉方位感](#无视觉方位感)
+  - [战斗、伤势与班组](#战斗伤势与班组)
+  - [军队、武器与载具](#军队武器与载具)
+  - [游玩方式](#游玩方式)
+  - [指挥、后勤与战线](#指挥后勤与战线)
+  - [学习游玩](#学习游玩)
+  - [多人游戏与社区](#多人游戏与社区)
+  - [自定义](#自定义)
+  - [创作内容与模组](#创作内容与模组)
+- [主要按键](#主要按键)
+- [更新](#更新)
+- [玩家帮助与文档](#玩家帮助与文档)
+
+**开发者部分**
+
+- [开发环境搭建](#开发环境搭建)
+- [项目结构](#项目结构)
+- [架构概要](#架构概要)
+- [测试与验证](#测试与验证)
+- [内容工具](#内容工具)
+- [受保护数据与编辑器](#受保护数据与编辑器)
+- [翻译](#翻译)
+- [编译与发布版本](#编译与发布版本)
+- [参与贡献](#参与贡献)
+- [技术文档](#技术文档)
+
+**另外：** [制作人员](#制作人员) · [支持项目](#支持项目) · [许可](#许可)
+
+---
+
+# 玩家部分
+
+## 五分钟上手
+
+1. 从[版本发布页](https://github.com/hxebolax/FrenteSonoro/releases/latest)下载 `FrenteSonoro-x.y.z.zip`。
+2. 解压到任意位置，会得到 `FrenteSonoro` 文件夹。
+3. 戴上耳机，运行 `FrenteSonoro.exe`。
+4. 第一次启动会打开一个八步向导：玩家档案、语音、声音、操作与辅助。每个选项按 **F1 都会说明用途**。之后可从“选项”重新打开。
+5. 推荐顺序：“学习与帮助 → 3D声音实验室”，然后“开始游戏 → 训练与教程”。
+
+无需安装：你的选项、档案和对局都保存在游戏的 `data` 文件夹中。要把游戏带到另一台电脑，复制整个文件夹即可。
+
+## 系统要求
+
+- 64 位 Windows 10 或 11。无需安装 Python：编译版已内置。老电脑也能运行：如果处理器不支持现代指令集，游戏会使用为其准备的数学库。
+- 耳机。用音箱也能玩，但会丢失部分空间信息。
+- 读屏软件（NVDA、JAWS、讲述人……）；如果没有，则使用 Windows 语音（SAPI 5）。
+- 可选：Xbox、PlayStation、Nintendo 或兼容手柄，盲文显示，以及用于语音聊天的麦克风。
+- 若要通过互联网开设对局：在作为服务器的那台电脑的路由器上开放 TCP 端口。
+
+## 你会体验到什么
+
+### 内置无障碍功能
+
+- 全部操作都可用键盘或手柄完成。所有按键和所有手柄按钮均可更改。使用手柄时，教程会播报手柄按钮而不是键盘按键。
+- 启动时跟随 Windows 语言：西班牙语、英语，或 `data\idiomas` 中新增的任何翻译。
+- 游戏通过你的读屏软件及其盲文显示朗读。消息有优先级：紧急信息会打断，旧提示会过期，Ctrl 让语音闭嘴，并可翻阅历史记录复听。
+- 可按通道设置简短、普通或详细播报（无线电、目标、战斗和方位），更改时会给出示例。
+- 所有菜单的所有选项都有 F1 帮助。若在菜单中停留不动，游戏可重复当前选项。
+- 十二种玩家档案可一次性调整大量选项：第一次接触、有经验的盲人玩家、低视力、听力受限、单手、手抖等。另有左手、自适应手柄或盲文显示等附加组件。
+- 面向低视力（大字号、高对比度、字幕、声音指示器、高对比度地图、无闪烁）、听力受限（单声道、平衡、分耳均衡、动态范围）和行动不便（切换代替按住、自动前进、防抖、确认延迟、粘滞修饰键、单手方案）的选项。
+
+### 声音
+
+- 基于 OpenAL Soft 的双耳 3D 声音：戴耳机可分辨前后、上下。另有立体声与单声道回退。
+- 双耳声音适用于任何耳机：如果 Windows 只能输出 7.1（USB 游戏耳机、SteelSeries Sonar 等），游戏会自行计算 3D 声音并以立体声输出。
+- 音量按动作游戏标准测量（战斗中约 -18 LUFS），总音量最高 400%，声音传播距离可调。
+- 可调方向增强：后方声音更闷，上方声音略尖，以免把前后、上下听混。
+- 八种 HRTF 头型，可选最贴合你耳朵的一种：默认一种、项目计算三种、约克大学 SADIE II 数据库实测四种。
+- 内置 CC0 真实录音包，逐个文件注明作者与来源。声音目录共 467 个声音，一个不缺。
+- 每种武器的声音始终一致，便于凭听觉辨认，音高变化几乎不可察觉。想要变化的人可开启“每次射击使用不同录音”。
+- 声音物理：声速 343 米/秒（掠过的子弹先于远处枪声被听到）、遮挡、经门/缺口/墙角的传播、按地形产生的混响，以及远处枪炮声。
+- 带优先级的混音：关键声音（手榴弹、掠过的子弹、受伤）会压过其他声音。另有峰值限制器和发声数上限，避免混乱。
+- 可感受到的压制：密集火力下声音会变闷，能听到呼吸和心跳。可调整或关闭。
+- 原创管弦乐覆盖每种情境与时代，模组中也有：83 首由项目提示词经 Google Flow Music 生成；每种语言录制 570 多句语音：无线电、命令、战斗喊话、司令部与战役旁白。
+
+### 无视觉方位感
+
+- “我在哪里”（L）播报最近的旗帜与战线，另有区域描述（Shift + L）。
+- 罗盘、转向下一个正方位，以及 45 度和 180 度转身。
+- 墙壁、水面、高低差、门和楼梯扫描；无需转身即可指向的方向扫描；以及按障碍物类型发出不同音调的盲杖。
+- 通用雷达、仅敌人雷达或仅载具雷达、旗帜与目标。
+- 可绕开障碍的路线信标、带网格的地图探索器，以及想前进却没动时的提示。
+- “有人看见你”和“有人瞄准你”的提示；附近即将落弹时提示“卧倒！”；丢失锁定目标时有声音提示。
+- 飞行辅助（升降速度表、地平线、近地与失速警告、高度与航向助手、自动降落）、驾驶用近距传感器和航行用测深仪。
+- 瞄准辅助可分级，且绝不会暴露你队伍真正看不见的敌人。
+
+### 战斗、伤势与班组
+
+- 七个兵种：突击、侦察、军医、工兵、反坦克、支援和特种兵。主武器在出生时选择。
+- 伤势：出血、包扎、呼叫卫生员的重伤员、拖到掩体后，以及把你扶起的军医。
+- 每次死亡的旁白：谁击倒了你、用什么、多远、从哪个方向（Ctrl + M 重复）。
+- 班组：向小队下达命令、楔形队形，以及你倒下后接管班组中的另一名士兵。
+- 潜行与狙击手：夜晚和天气会改变可见与可听范围；哨兵、警报、无声匕首，以及凭听觉猎杀狙击手。
+- 可配置的敌方智能：视觉、听觉、记忆、掩体利用、压制、士气、撤退，以及每支军队特有的战术，并对凭听觉游玩者保持公平。五种难度，其中一种可自定义。
+
+### 军队、武器与载具
+
+- 十四支真实军队：
+  - 第二次世界大战：美国、海军陆战队、英国与英联邦、苏联、德国、日本和意大利。
+  - 越南战争：美国、南越、澳大利亚与新西兰、北越、越共，以及 1954 年的法兰西联盟。
+- 215 种武器和 157 种载具，每种都有自己的声音：从 M1加兰德、Kar98k、PPSh-41 到 M16 和 AK-47；从谢尔曼、虎式、T-34 到喷火、斯图卡、休伊、眼镜蛇和幽灵。
+- 吉普车、装甲输送车、坦克、战斗机、轰炸机、登陆艇、驱逐舰、航空母舰、运输与武装直升机、喷火喷射器、内河巡逻艇和固定阵地。
+- 越共地道、陷阱，以及可在任意空地降落的直升机，让越南战争成为另一种战争。
+
+### 游玩方式
+
+- **战役：** 十三个带旁白的战役，含人物、奖章和进度。其中十个取材于二战与越南战争双方，共 103 个任务；另三个是原创故事。
+- **历史战役：** 43 场发生在真实地点的战役，从奥马哈海滩、斯大林格勒、硫磺岛，到德浪河谷、溪山、奠边府。选择阵营即可开战。
+- **行动：** 十五场把历史战役串联起来的行动，前后连贯并有增援。
+- **征服与团队对抗**，可在六张内置地图和 43 张历史地图上进行。
+- **自定义快速对局：** 地图最大 4,000 米，双方军队可选，每队最多 64 名士兵，可设时刻、天气和载具。
+- **独立任务**，目标环环相扣（夺取、防守、破坏、救援、渗透、猎杀狙击手……），也可游玩自己创建的任务。
+- **联网对抗机器人的合作模式**：波次、任务、战役和行动。
+
+### 指挥、后勤与战线
+
+- 无线电指挥官有五种技能：炮击、烟幕、侦察、补给和增援。可由玩家或机器人担任。
+- 小队集结点、补给卡车、前哨，以及固定点位的工兵工事。
+- 可预测的墙壁与胸墙破坏、随天气预报变化的天气、照明弹和探雷器。
+
+### 学习游玩
+
+- 七个引导教程：移动与方位、战斗、兵种、地面载具、航空、登陆，以及你的第一次征服。Shift + K 重复指令，Shift + O 给出提示。
+- 3D声音实验室和声音库，可试听游戏中的每个声音。
+- 靶场与听觉挑战（带奖章）：枪声来自哪个方向、是什么武器、距离多远、什么载具正在靠近。
+- 军事术语表、收录各军武器与载具的军械库、可选的自适应难度，以及随你熟练而自动撤除的辅助。
+
+### 多人游戏与社区
+
+- 权威服务器，可独立运行（`FrenteSonoroServidor.exe`）或内置在游戏中；机器人会给真人让位，重连后仍是同一名士兵。
+- 位置语音聊天（听到附近的人，且能听出方位）和小队无线电，使用 Opus 编码。文字聊天按频道用不同语音朗读。
+- 局域网服务器浏览器，以及可选的公开服务器列表。
+- 按服务器设定规则、地图投票和管理。“全员盲玩”规则让看得见与看不见的玩家条件对等。
+- 排行榜、战队、按军队划分的军衔、回放与观战模式、持久战与事件，并为新手服务器提供标记。
+
+### 自定义
+
+《声音前线》面向差异很大的玩家群体，因此几乎所有内容都能在“选项”中调整：
+
+- 各类声音的音量、混音、HRTF、均衡和左右耳音量；
+- 游戏说话多少，以及如何播报方向：时钟方位、左右、度数或正方位；
+- 距离用米或步数；
+- 瞄准、导航、飞行和驾驶辅助；
+- 自动暂停、防坠落、自动拾取和自动射击；
+- 按键、手柄（含方向振动）、按键重复和单手方案；
+- 面向低视力的画面与字幕；
+- 难度和敌人行为。
+
+### 创作内容与模组
+
+- **无障碍生成器**：地图（八种景观：雪地、废墟、丛林、火山、树篱田、草原、山地和热带）与任务。地图可听描述、用探索器走遍并保存。
+- **内容编辑器**（`FrenteSonoroEditor.exe`），支持读屏，可编辑武器、兵种、载具、地图、任务、声音、语音、语言和模组。
+- **模组：** 在“模组”菜单中启用。内置十个示例：
+  - 朝鲜战争；
+  - 大战（第一次世界大战）；
+  - 冬季战争；
+  - 抵抗与游击队；
+  - 伞兵；
+  - 菲律宾；
+  - 突击队；
+  - 最后战壕（波次生存）；
+  - 灰烬群岛（虚构战争）；
+  - 时代之声（仅音频）。
+
+  每个模组都有自己的真实声音、语音、行动和同时代指挥官。
+- **声音包、音乐包和语音包**：用同名文件覆盖，即可替换任意声音或录音。
+
+## 主要按键
+
+以下为默认按键；全部可在“选项 → 按键”中更改。完整列表见 [data/docs/teclas.html](data/docs/teclas.html)，游戏内按 F1 可播报当前可用按键。
+
+| 操作 | 按键 |
+|---|---|
+| 移动 | W、S、A、D；左 Shift 奔跑 |
+| 转身与瞄准 | 方向键；逗号和句号转 45 度；减号键转身 180 度 |
+| 姿态 | X 蹲下，Z 卧倒，J 跳跃 |
+| 射击与换弹 | 空格、R；1 到 5 切换武器；G 手榴弹；Shift + F 匕首 |
+| 载具 | E 或回车上下车；X 切换座位；I 载具状态 |
+| 我在哪里 | L；Shift + L 描述区域 |
+| 罗盘与正方位转向 | C；Ctrl + C |
+| 扫描、方向扫描与盲杖 | Q；Ctrl + Q；Alt + Q |
+| 通用、敌人与物体雷达 | N；Ctrl + N；Alt + N |
+| 路线信标与地图探索器 | B；F3 |
+| 生命、旗帜、记分板与目标 | H、O、M、K |
+| 包扎与上次死亡 | Ctrl + F；Ctrl + M |
+| 无线电、命令与切换士兵 | Y；U；Shift + U |
+| 指挥官、战报与集结点 | Ctrl + R；Ctrl + H；Ctrl + P |
+| 近距语音与小队无线电 | Alt + V；Alt + R（按住或按两次） |
+| 文字聊天 | F9 全体，F10 队伍，Shift + F9 小队 |
+| 网络与社区菜单 | Alt + M |
+| 帮助 | F1 当前按键；Shift + F1 全部操作 |
+| 重复指令与提示 | Shift + K；Shift + O |
+| 语音 | Ctrl 闭嘴；F2 重复；Page Up / Page Down 翻阅历史 |
+| 暂停 | Esc |
+
+使用手柄时，左摇杆移动，右摇杆转身和瞄准，右扳机射击，左扳机奔跑。按钮功能随情境变化，可在“选项 → 手柄”中重新分配。
+
+## 更新
+
+游戏启动时会查找新版本。安装前会核对三项：作者的数字化签名（Ed25519）、安装包大小和 SHA-256 指纹。然后：
+
+- 创建备份；
+- 安装，且不改动你的数据；
+- 若新版本无法启动，则回滚。
+
+下载过程中，按任意键都会播报进度（“42%：430 兆中的 180 兆”），Esc 取消；下次会从断点继续。
+
+绝不安装更旧的版本，也绝不安装未签名版本。在“选项 → 更新”中可选择检查位置（游戏服务器、GitHub 或两者），或关闭检查。
+
+## 玩家帮助与文档
+
+以下内容也可在游戏内“学习与帮助”中打开：
+
+- [手册](data/docs/manual.html)
+- [按键列表](data/docs/teclas.html)
+- [各版本更新内容](data/docs/novedades.html)
+- [声音包、音乐包与语音包](data/docs/packs.html)
+- [地图与任务生成器](data/docs/generadores.html)
+- [模组](data/docs/mods.html)
+- [内容编辑器](data/docs/editor.html)
+
+发现错误或有想法？请在 <https://github.com/hxebolax/FrenteSonoro/issues> 提交问题。若出现故障，原因会记录在 `data\logs\sesion.log`：请把它附在问题报告中。
+
+---
+
+# 开发者部分
+
+## 开发环境搭建
+
+需要 **64 位 Python 3.15**（标准 CPython，不是无 GIL 变体），并通过 `py` 启动器安装。
+
+```
+git clone https://github.com/hxebolax/FrenteSonoro.git
+cd FrenteSonoro
+entorno.bat
+jugar.bat
+```
+
+| 文件 | 作用 |
+|---|---|
+| `entorno.bat` | 用 `py -3.15` 创建 `.venv` 并安装 `requirements-dev.txt` |
+| `jugar.bat` | 从源码启动游戏（`main.py`） |
+| `servidor.bat` | 从源码启动专用服务器（`servidor_main.py`），选项与可执行文件相同 |
+| `editor.bat` | 内容编辑器（`editor.py`） |
+| `probar.bat` | 运行测试（`pytest pruebas`） |
+| `compilar.bat` | 测试、用 cx_Freeze 编译、数据保护、自检、打包 ZIP 并生成签名 `version.json` |
+| `publicar.bat` | 把编译版本发布到游戏服务器 |
+
+依赖（版本固定在 `requirements.txt`）：pygame-ce、numpy、soundfile、accessible-output2、pywin32、cryptography 和 wxPython；开发还需 pytest 和 cx_Freeze。OpenAL Soft 以 DLL 形式放在 `terceros/openal_soft`。设置环境变量 `FRENTE_SIN_PAUSA` 后，`.bat` 结束时不会暂停。
+
+## 项目结构
+
+```
+main.py                 游戏启动
+servidor_main.py        专用服务器
+editor.py               内容编辑器（wxPython）
+juego/
+  nucleo/               路径、选项、日志、翻译、数据加密
+  mundo/                3D 地图、地图生成器、导航、地图目录
+  simulacion/           权威模拟：士兵、武器、载具、模式、
+                        伤势、战线、指挥官、后勤、天气、行动
+  ia/                   机器人、战术与各军队条令
+  red/                  协议、服务器、客户端、快照、语音聊天
+  comunidad/            排行榜、战队、回放、持久战、事件
+  audio/                OpenAL/HRTF 引擎、混音、传播、声音库、音乐、语音
+  interfaz/             界面、对局、方位、键盘、手柄、语音、教程
+  servicios/            签名更新器
+editor/                 编辑器模型、架构与窗口
+data/                   游戏数据（武器、兵种、载具、军队、AI、档案）、
+                        地图、任务、战役、行动、模组、声音、音乐、
+                        语音、HRTF、语言与用户文档
+herramientas/           编译、签名、发布、翻译、内容生成器、
+                        测试机器人，以及真实录音流水线（sonidos_cc0）
+pruebas/                pytest 测试
+docs/                   技术文档
+terceros/               OpenAL Soft 及其许可
+```
+
+## 架构概要
+
+- **固定步长的权威模拟。** 本地对局和服务器共用同一个模拟（`juego/simulacion/simulacion.py`）。本地由客户端进程内运行；联网时服务器运行模拟，并向每名玩家发送经过过滤的快照：只包含该玩家有权知道的信息（`juego/red/instantanea.py`）。这样没人能听到不该听的内容。
+- **界面是屏幕栈**（`juego/interfaz/app.py`）。每个屏幕接收按键，通过 `voz.py` 说话，并通过声音库发声。打开或关闭屏幕的按键在松开前不会再次生效。
+- **音频。** `motor.py` 管理带 HRTF 的 OpenAL 声源。`mezcla.py` 把声音分到带优先级的总线，处理闪避、发声数上限和限制器。`propagacion.py` 计算遮挡和经门的传播路径。`sonidos.py` 按此顺序查找每个键：所选声音包、模组声音包、模组声音、回退声音、内置声音。
+- **数据优先于代码。** 武器、载具、军队、AI、规则、进度、混音以及几乎所有可调内容都放在 `data/datos/*.json`。模组通过深度合并叠加（`juego/simulacion/datos.py`）。
+- **无障碍是硬性要求。** 每个选项都有 F1 帮助（有测试检查）。所有文本都经过 `tr()` 并有翻译。键盘上的每个操作也都能在手柄上完成。
+
+更多细节见 [docs/arquitectura.md](docs/arquitectura.md)，设计取舍见 [docs/decisiones.md](docs/decisiones.md)。
+
+## 测试与验证
+
+所有工具都无需窗口和声音即可运行。在项目文件夹中用 `.venv\Scripts\python.exe` 执行。
+
+| 工具 | 检查内容 |
+|---|---|
+| `pytest pruebas` | 340 多项测试：核心、世界、模拟、AI、网络、音频、界面、模组、声音和学习 |
+| `herramientas\jugar_automatico.py --todo` | 加速游玩全部战役、任务、地图和战役（设置 `FRENTE_TODOS_LOS_MODS=1` 时也含模组），记录异常和错误 |
+| `herramientas\recorrer_pantallas.py [--idioma en]` | 机器人进入所有屏幕并更改所有选项 |
+| `herramientas\resolver_tutoriales.py` | 机器人按真实条件完成七个教程 |
+| `herramientas\probar_generadores.py` | 生成 30 张地图和 15 个任务，并检查可玩性 |
+| `herramientas\probar_red.py [--voz --exe ...]` | 专用服务器加四个客户端、重连、垃圾消息和语音聊天 |
+| `herramientas\vigilar_voz.py` | 游玩教程、战役、任务、战役和模组，测试信标，并在读屏反复播报时报警 |
+| `herramientas\medir_volumen.py [--escena] [--comparar]` | 用 OpenAL 静音计算一局或固定场景的真实响度（LUFS，ITU-R BS.1770） |
+| `herramientas\verificar_docs.py` | 文档中的链接、锚点和按键 |
+| `herramientas\i18n.py comprobar --idioma en` | 未翻译文本和错位占位符 |
+| `herramientas\generar_sonidos.py --comprobar` | 声音目录中不缺任何声音 |
+
+编译时会再次运行测试，并以自检模式启动编译后的游戏，检查启动时间、签名、音频引擎以及声音是否齐全。
+
+## 内容工具
+
+- `herramientas\datos_segunda_guerra.py` 和 `datos_vietnam.py`：军队、武器、载具和声音键。
+- `herramientas\crear_mapas_historicos.py`：43 场历史战役的地图。
+- `herramientas\crear_campanas.py [id] [--mod carpeta]`：根据 `herramientas\historia` 中的剧本生成战役（见 [docs/guia_guion_campanas.md](docs/guia_guion_campanas.md)）。
+- `herramientas\crear_perfiles.py`：玩家档案。
+- `herramientas\generar_voces.py --motor <modelo> --idioma es,en [--solo claves] [--narrador] [--mod carpeta]`：录制语音与旁白。
+- `herramientas\generar_musica.py`、`generar_sonidos.py`、`coser_bucle.py`：音乐、合成声音和循环。
+- `herramientas\crear_hrtf.py` 和 `convertir_sofa.py`：自制 HRTF 档案和 SOFA 数据库转换。
+- `herramientas\sonidos_cc0\`：真实录音流水线。只在 Freesound 搜索 CC0 并核对许可，然后按配方裁剪和归一化，写入制作人员并验证。最后一步 `una_toma_por_arma.py` 让每件武器只保留同一次录音的片段。见其 `LEEME_PROYECTO.txt`。
+- `herramientas\generar_teclas.py`：根据按键注册表重新生成 `data\docs\teclas.html`。
+
+## 受保护数据与编辑器
+
+在源码中，数据是可读的 `.json`。编译时，`data` 下所有 `.json` 都会转换为 `.fsd`：压缩、加密并签名，以免有人误改，并能检测损坏文件。若残留任何 `.json`，编译会失败。游戏两种格式都能读取。
+
+内容编辑器可打开、验证并保存这两种格式。它提供模板、撤销与重做、搜索、地图与任务测试，以及声音包管理。
+
+## 翻译
+
+源码中的文本是西班牙语，放在 `tr()` 中，通过 `data/idiomas/<代码>/textos.json` 的目录翻译。缺失的文本会显示西班牙语，因此未完成的翻译不会破坏任何东西。
+
+- `herramientas\i18n.py extraer --idioma xx` 把新文本加入目录。
+- `herramientas\i18n.py comprobar --idioma xx` 检查缺失内容。
+
+语音按语言生成。完整指南：[docs/traducir.md](docs/traducir.md)。
+
+## 编译与发布版本
+
+1. 提升 `juego/__init__.py` 中的 `VERSION`，并在 `CHANGELOG.md`、`data/docs/novedades.html` 和 `herramientas/novedades.txt` 中记录改动。
+2. 运行 `compilar.bat`。生成 `dist\FrenteSonoro`（便携版）、`dist\FrenteSonoro-x.y.z.zip` 和 `dist\version.json`；若存在私钥 `herramientas\claves\firma_ed25519.key`，还会签名。
+3. 运行 `publicar.bat`。它会核对版本、签名和 SHA-256，并把 ZIP 与清单复制到游戏服务器，也就是默认更新源。
+4. 在 GitHub 上创建标签 `vx.y.z` 的版本，并附上 **两个文件**：`FrenteSonoro-x.y.z.zip` 和 `version.json`。更新器会从与清单相同的地址下载 ZIP。
+
+私钥只保存在 `herramientas\claves`，绝不提交到仓库。公钥在 `juego/servicios/actualizador.py` 的 `CLAVES_PUBLICAS_ED25519` 中。若仓库改名，只需修改 `juego/__init__.py` 中的 `REPOSITORIO_GITHUB`。
+
+### 老处理器：两个 numpy
+
+官方 numpy（2.4 起）要求处理器支持 x86-64-v2 指令集（SSE4.2、SSSE3、POPCNT 等）。在更老的处理器上加载它，Windows 会以代码 0xC000001D 关闭程序。Python 3.15 没有低于该要求的 numpy 轮子，因此编译版内置两个：
+
+- `lib\numpy`：PyPI 官方版，用于现代处理器。
+- `lib_antiguo\numpy`：同一版本，用 `-Dcpu-baseline=none` 编译且不含 BLAS。处理器支持现代指令时仍会使用，因为它在启动时选择。
+
+`juego/nucleo/procesador.py` 在导入 numpy 前向 Windows 查询可用指令（`IsProcessorFeaturePresent`），并把对应文件夹放到前面。若所选版本加载失败，会尝试另一个；若都失败，游戏会大声说明并正常退出。环境变量 `FRENTESONORO_NUMPY=antigua`（或 `oficial`）可强制指定，便于测试。
+
+老处理器轮子放在 `terceros/numpy_antiguo`，可直接使用：`compilar.bat` 通过 `herramientas/poner_numpy_antiguo.py` 把它放进编译产物，并用它启动编译后的游戏。只有 numpy 或 Python 版本变化时才需重建，使用 `herramientas\compilar_numpy_antiguo.bat`，需要带 C++ 工具的 Visual Studio。这与《布拉沃港》使用的是同一套机制。
+
+## 参与贡献
+
+请阅读 [CONTRIBUTING.md](CONTRIBUTING.md)。三条基本规则：
+
+- 所有新内容都必须能在不看屏幕的情况下使用，带 F1 帮助，并已翻译；
+- 测试必须通过；
+- 新增内容必须使用与项目非商业用途兼容的许可。
+
+## 技术文档
+
+- [架构](docs/arquitectura.md) · [决策记录](docs/decisiones.md) · [需求矩阵](docs/requisitos.md) · [连续性：状态与后续任务](docs/continuidad.md)
+- [网络与协议](docs/red.md) · [网络与社区](docs/red_y_comunidad.md)
+- [地图与任务格式](docs/mapas_y_misiones.md) · [战役剧本](docs/guia_guion_campanas.md)
+- [声音包、音乐与语音](docs/packs.md) · [如何制作模组](docs/mods.md) · [翻译](docs/traducir.md)
+- [玩家测试指南](docs/guia_pruebas_con_jugadores.md)
+- [CHANGELOG.md](CHANGELOG.md) · [LICENCIAS.md](LICENCIAS.md)
+
+---
+
+## 制作人员
+
+- 设计、程序与指导：Héctor J. Benítez Corredera。
+- 真实录音：Freesound，CC0 或公有领域许可。每个文件的作者与来源见各声音包的 `CREDITOS.md`。
+- 合成回退声音：使用同作者的扩展声音生成器进行物理建模（MIT）。
+- 内置音乐：根据项目提示词（`adjuntos/musica/PROMPTS_MUSICA.md`）用 Google Flow Music（Lyria 模型）生成，并用 `herramientas/importar_musica.py` 处理。早期按程序生成的版本可用 `herramientas/generar_musica.py` 重现。
+- 语音：Gradium 的 Phonon 40m multilingual 模型（CC BY-NC 4.0，非商业使用）。
+- 实测 HRTF：约克大学 SADIE II 数据库（Apache 2.0）。
+- 3D 音频：OpenAL Soft。窗口与输入：pygame-ce 和 SDL。编辑器：wxPython。
+
+完整组件与许可列表见 [LICENCIAS.md](LICENCIAS.md)。
+
+联系：Mastodon <https://comunidad.nvda.es/@HXeBoLaX> · 问题反馈 <https://github.com/hxebolax/FrenteSonoro/issues>
+
+## 支持项目
+
+如果你喜欢《声音前线》并愿意支持它的开发，可以请我喝杯咖啡：<https://www.paypal.com/paypalme/hjbcdonaciones>。
+
+## 许可
+
+Copyright © 2026 Héctor J. Benítez Corredera 及《声音前线》的贡献者。
+
+你可以在非商业目的下使用、复制、修改和分发《声音前线》及其修改版，但必须注明项目《声音前线》及其作者。不得出售或用于商业目的。
+
+- 代码：PolyForm Noncommercial 1.0.0（[LICENSE](LICENSE)）。
+- 自有内容（数据、地图、战役、文本、文档、音乐与生成声音）：Creative Commons 署名-非商业性使用-相同方式共享 4.0（[LICENCIA_CONTENIDOS.txt](LICENCIA_CONTENIDOS.txt)）。
+- 1.3.1 及更早版本的代码以 GPL-3.0 发布。
+
+本软件不提供任何担保。第三方组件、声音、音乐和语音各有自己的许可，收录于 [LICENCIAS.md](LICENCIAS.md)。
