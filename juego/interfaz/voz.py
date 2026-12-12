@@ -86,8 +86,11 @@ class Voz:
 		if prioridad >= 4:
 			interrumpir = True
 		if interrumpir or ahora >= self.ocupada_hasta:
-			if interrumpir:
+			if interrumpir and prioridad != 3:
+				# Lo cortado se repite solo si lo corta el juego (una emergencia, un aviso); si lo corta una tecla tuya, es
+				# que has decidido pasar a otra cosa: repetirlo luego confundía («Pulsa la Q» cuando ya la habías pulsado).
 				self._rescatar_cortado(texto, ahora)
+			if interrumpir:
 				self.cola = deque(m for m in self.cola if m[1] >= ahora)   # lo pendiente se dice después, no se tira
 			self._hablar(texto, interrumpir, guardar, prioridad)
 		else:
@@ -169,6 +172,12 @@ class Voz:
 		vivos.remove(mejor)
 		self.cola.extend(vivos)
 		self._hablar(mejor[2], False, mejor[3], mejor[0])
+
+	def retirar(self, texto: str) -> None:
+		"""Quita de la cola un mensaje que ya no vale (la instrucción de un paso del tutorial que ya has cumplido)."""
+		self.cola = deque(m for m in self.cola if m[2] != texto)
+		if self.actual is not None and self.actual[0] == texto:
+			self.actual = None
 
 	def callar(self) -> None:
 		self.cola.clear()

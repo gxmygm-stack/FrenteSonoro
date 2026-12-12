@@ -644,7 +644,8 @@ class PantallaJuego(Pantalla):
 		radar = int(cfg.obtener("avisos.radar_periodico", 0) or 0)
 		if radar and t - getattr(self, "_t_radar_auto", 0.0) > radar:
 			self._t_radar_auto = t
-			self._radar()                            # el radar se lanza solo cada tantos segundos
+			if self.tutorial is None:
+				self._radar(automatico=True)         # el radar se lanza solo cada tantos segundos (no en los tutoriales)
 		vida = float(yo.get("vida", 100))
 		umbrales = sorted((int(u) for u in (cfg.obtener("avisos.umbrales_vida", [50, 25]) or [])), reverse=True)
 		previa = getattr(self, "_vida_anunciada", 100)
@@ -1523,7 +1524,7 @@ class PantallaJuego(Pantalla):
 		p = self.oyente()
 		self.decir(tr("{n} en línea recta: {r}; {a}.").format(n=b.nombre, r=ayudas.relativa(p, self.rumbo_oyente(), b.destino), a=ayudas.absoluta(p, b.destino)))
 
-	def _radar(self) -> None:
+	def _radar(self, automatico: bool = False) -> None:
 		yo = self.yo
 		p = self.oyente()
 		mi = yo.get("equipo")
@@ -1545,7 +1546,8 @@ class PantallaJuego(Pantalla):
 				contactos.append((1, d, s, "aliado"))
 		contactos.sort(key=lambda c: (c[0], c[1]))
 		if not contactos:
-			self.decir(tr("Sin contactos: ningún enemigo a la vista ni compañeros cerca."))
+			if not automatico:                       # el automático calla si no hay nadie (antes lo repetía cada 20 s)
+				self.decir(tr("Sin contactos: ningún enemigo a la vista ni compañeros cerca."))
 			return
 		frases = []
 		for i, (_, d, s, tipo) in enumerate(contactos[:7]):
@@ -1558,7 +1560,10 @@ class PantallaJuego(Pantalla):
 				que += " " + datos.clases().get(s.get("clase"), {}).get("nombre", "").lower()
 			frases.append(f"{que} {ayudas.relativa(p, self.rumbo_oyente(), s['pos'])}")
 			self._ping_diferido(0.35 * i, "radar_enemigo" if tipo == "enemigo" else "radar_aliado", tuple(s["pos"]))
-		self.decir(". ".join(frases) + ".")
+		if automatico:
+			self.app.voz.aviso(". ".join(frases) + ".", 1, 6)   # espera su turno: no corta lo que se está diciendo
+		else:
+			self.decir(". ".join(frases) + ".")
 
 	def _ping_diferido(self, retraso: float, clave: str, pos) -> None:
 		if not hasattr(self, "_pings"):

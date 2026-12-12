@@ -462,6 +462,9 @@ class Tutorial:
 		except Exception:
 			hecho = False
 		if hecho:
+			if self._pendiente is not None:
+				j.app.voz.retirar(self._pendiente)   # ya cumplido: si aún esperaba en la cola, no se dice
+				self._pendiente = None
 			self.i += 1
 			self.base = dict(self.cuenta)
 			self.tiempo_paso = 0.0

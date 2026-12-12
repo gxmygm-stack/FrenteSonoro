@@ -154,7 +154,7 @@ def test_un_objetivo_cortado_a_medias_se_vuelve_a_decir():
 	v = _voz()
 	v.decir("Paso 1 de 8: gira con las flechas hasta mirar al este.", False, 2, 30)
 	assert v.registro[-1].startswith("Paso 1 de 8")
-	v.decir("La radio del comandante no está disponible.", True, 3)   # lo corta a medias
+	v.decir("¡Granada delante! ¡Apártate!", True, 4)                  # una emergencia lo corta a medias
 	assert any(m[2].startswith("Paso 1 de 8") for m in v.cola)
 	v.ocupada_hasta = 0.0
 	v.actualizar()
@@ -176,3 +176,31 @@ def test_callar_lo_quita_todo():
 	v.callar()
 	v.decir("Algo.", True, 3)
 	assert not v.cola
+
+
+def test_lo_que_corta_una_tecla_tuya_no_se_repite():
+	"""Pulsar la Q nada más oír «Pulsa la Q» corta la instrucción: no tiene que volver a decirse (foro, 1.4.7)."""
+	v = _voz()
+	v.decir("Paso 4 de 8: Pulsa la Q.", False, 2, 30)
+	v.decir("Escáner: pared delante.", True, 3)
+	assert not v.cola
+
+
+def test_un_paso_cumplido_se_retira_de_la_cola():
+	v = _voz()
+	v.decir("Algo largo que se está diciendo todavía, con muchas palabras.", False, 3, 30)
+	v.decir("Paso 4 de 8: Pulsa la Q.", False, 2, 30)
+	assert any(m[2].startswith("Paso 4") for m in v.cola)
+	v.retirar("Paso 4 de 8: Pulsa la Q.")
+	assert not any(m[2].startswith("Paso 4") for m in v.cola)
+
+
+def test_el_radar_automatico_calla_si_no_hay_nadie():
+	from juego.interfaz.juego import PantallaJuego
+	dichos = []
+	falso = SimpleNamespace(yo={"equipo": "A", "pos": [0, 0, 0]}, oyente=lambda: (0.0, 0.0, 0.0), estado={"soldados": []},
+							cfg=_Cfg(), decir=lambda t, *a, **k: dichos.append(t), app=SimpleNamespace(voz=SimpleNamespace(aviso=lambda *a, **k: dichos.append(a[0]))))
+	PantallaJuego._radar(falso, automatico=True)
+	assert dichos == []
+	PantallaJuego._radar(falso)
+	assert dichos and dichos[0].startswith("Sin contactos")
