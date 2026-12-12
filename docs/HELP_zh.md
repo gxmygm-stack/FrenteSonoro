@@ -19,6 +19,21 @@ readable `textos.json` catalogue, which the released game loads exactly like the
   titles, descriptions, character sheets, prologues, epilogues, per-mission briefings, chapter headings and the
   opening/closing narration of every mission. These are read aloud by the screen reader, so they are written as
   spoken prose: short clauses, full stops instead of piled-up commas, and no stage directions.
+- **All seven HTML manuals** (`data/docs/*.html`), translated block by block with every tag, attribute, anchor and
+  internal link preserved and `<html lang="es">` switched to `lang="zh-CN"`:
+
+  | File | Blocks translated | Content |
+  | --- | --- | --- |
+  | `manual.html` | 1,036 | Full player manual: modes, classes, weapons, vehicles, AI, orientation, options, multiplayer, mods |
+  | `teclas.html` | 257 | Complete key and gamepad reference |
+  | `novedades.html` | 240 | Release notes |
+  | `editor.html` | 251 | Content editor manual |
+  | `generadores.html` | 95 | Map and mission generators |
+  | `mods.html` | 130 | Mod guide and the ten bundled example mods |
+  | `packs.html` | 84 | Sound packs, music and recorded voices |
+
+  Tag counts for `strong`, `kbd`, `a`, `ul`, `li`, `code`, `p`, `h1`–`h3`, `table`, `tr` and `td` are unchanged
+  from the Spanish source in every file, and no block was left untranslated.
 
 Campaign titles in Chinese:
 
@@ -39,11 +54,11 @@ Campaign titles in Chinese:
 | `ww2_usmc` | Mar de fuego | 火海 |
 
 ## What is not translated yet
-- **HTML manuals** (`data/docs/*.html`, 7 files). They stay in Spanish for now.
 - **Recorded voice lines** are Spanish audio; their transcript strings stay Spanish so text and audio match.
 - **Rank names** keep the national originals (`Private`, `Schütze`, `Serzhant`…), the same as the English pack.
 - **Bundled mods** (`data/mods/*`) bring their own Spanish texts; they are independent content packs and are not
-  translated here.
+  translated here. The manuals that describe them are translated, and Spanish mod/campaign titles are given in
+  Chinese with the original in brackets so players can match them in the list.
 
 ## Installation
 
@@ -86,6 +101,24 @@ present, and the language is discovered simply because the folder contains `text
 4. Campaign narrative: `Nuts` (McAuliffe's reply) is kept as the historical word with a one-word gloss;
    the Assam Regiment appears only as “Assam” and is rendered 阿萨姆团; `Dong Ap Bia` is kept as the local
    name beside 伏兽山.
+5. `teclas.html` had a version mismatch: the `title` said 1.4.7 while the `h1` said 1.4.5. The Chinese follows
+   the `title` and reads 1.4.7.
+6. `manual.html` was stale in two places: the document title said 1.3.0 and the install step told players to
+   download `FrenteSonoro-1.3.0.zip`, while the body already documents the 1.4.0 orientation aids. The Chinese
+   reads 1.4.7 in both places. The reference to the aids “de la 1.4.0” is historical and is kept.
+
+## HTML manual conventions
+
+- `<kbd>` content is translated to the key names Chinese Windows and screen readers use (`Shift`, `Ctrl`, `Alt`,
+  回车, `Esc`, `Tab`, `Home`, `End`, `Page Up`, `Page Down`, `退格`, 上箭头…), so the manuals match the in-game
+  key list.
+- Data keys, file names, folder names, command-line flags and HTML anchors stay verbatim (`base`, `nacion`,
+  `reaccion_s`, `data\mods`, `--cooperativo`, `#orientacion`), because renaming them would break the game or the
+  links.
+- Where the Spanish text lists an enum value, the Chinese gives the meaning and keeps the literal value, e.g.
+  `clima`: despejado（晴）, niebla（雾）, lluvia（雨）.
+- The `#explorador` and `#mando` anchors in `teclas.html` are preserved, so the cross-links from `manual.html`,
+  `generadores.html` and `packs.html` still land on the right section.
 
 ## Verification performed
 
@@ -94,6 +127,9 @@ present, and the language is discovered simply because the folder contains `text
   sets identical to the Spanish source for every entry.
 - Campaign check: 13/13 files, 740/740 nodes carry a non-empty `"zh"`; every file still parses as JSON and the
   insertion only adds `"zh"` keys inside the existing objects.
+- Manual check: 7/7 HTML files have `lang="zh-CN"`, every extracted block contains Chinese, `strong`, `kbd`, `a`,
+  `ul`, `li`, `code`, `p`, `h1`–`h3`, `table`, `tr` and `td` open/close counts match the source, and all internal
+  anchors (`#menus`, `#orientacion`, `#explorador`, `#mando`, `#mezcla`…) still resolve.
 - All edited JSON files parse; `data/datos` diffs only append `"zh"` values on the existing lines.
 
 ## Contributing
