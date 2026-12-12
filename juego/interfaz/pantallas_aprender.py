@@ -219,11 +219,11 @@ class PasoAsistente(Menu):
 
 	# ------------------------------------------------------------------ pasos
 	def _ops_bienvenida(self):
-		cfg = self.app.cfg
-		nombres = dict(i18n.disponibles())
-		actual = cfg.obtener("general.idioma", "es")
+		def idioma_ahora():
+			n = i18n.nombre_de(i18n.actual())
+			return tr("Idioma: {i}, el de Windows").format(i=n) if i18n.elegido_solo() else tr("Idioma: {i}").format(i=n)
 		return [Opcion(tr("Empezar"), self.a.siguiente, tr("Empieza el asistente: perfil, sonido, voz, ayudas y controles, en siete pasos cortos.")),
-				Opcion(lambda: tr("Idioma: {i}").format(i=nombres.get(actual, actual)), self._idiomas,
+				Opcion(idioma_ahora, self._idiomas,
 					   tr("Abre la lista de idiomas. Si eliges otro, el juego y la voz cambian a él y el asistente sigue en ese idioma. "
 						  "Choose your language: press Enter here.")),
 				Opcion(tr("Saltar el asistente"), self.a.preguntar_saltar,
@@ -231,19 +231,24 @@ class PasoAsistente(Menu):
 
 	def _idiomas(self):
 		cfg = self.app.cfg
-		actual = cfg.obtener("general.idioma", "es")
+		actual = cfg.obtener("general.idioma", "auto")
 
 		def elegir(v):
 			def f():
 				self.app.quitar(m)
 				if v != actual:
+					antes = i18n.actual()
 					cfg.poner("general.idioma", v)
-					i18n.cargar(v)                   # el asistente sigue ya en el idioma elegido
+					if i18n.cargar(v) == antes:      # «auto» que da el mismo idioma: no hay nada que rehacer
+						self.a.mostrar(self.a.i, 0)
+						return
+					# el asistente sigue ya en el idioma elegido
 					self.a.hechos.append(tr("Idioma cambiado. Algunos menús cambiarán al volver a abrir el juego."))
 					self.a.mostrar(self.a.i, 0)
 			return f
 		# El idioma actual va primero: Intro sin moverse no cambia nada.
-		idiomas = sorted(i18n.disponibles(), key=lambda x: x[0] != actual)
+		idiomas = [("auto", tr("Automático, el de Windows: {i}").format(i=i18n.nombre_de(i18n.elegir("auto"))))] + i18n.disponibles()
+		idiomas = sorted(idiomas, key=lambda x: x[0] != actual)
 		m = Menu(self.app, tr("Idioma"), [Opcion(nombre, elegir(codigo), tr("El juego y la voz pasan a este idioma.")) for codigo, nombre in idiomas],
 				 ayuda=tr("Elige el idioma del juego con las flechas y pulsa Intro. Choose the game language with the arrow keys and press Enter."))
 		self.app.poner(m)

@@ -76,6 +76,9 @@ class Mando:
 		self.ejes = {k: 0.0 for k in EJES_SDL.values()}
 		self.pulsados: set[str] = set()
 		self._repeticion = {}           # dirección del menú -> siguiente repetición
+		self._repeticiones = 0          # cuántas seguidas lleva la palanca en la misma dirección
+		self._esperar_centro = False    # no mover los menús hasta que la palanca vuelva al centro
+		self._en_partida_antes = False
 		self._usado_modificador = False
 		self._pegado = False             # modificador pegajoso activado
 		self.extra: list = []            # otros mandos abiertos a la vez
@@ -199,13 +202,25 @@ class Mando:
 				self.app.voz.decir(tr("Mando conectado: {n}.").format(n=self.nombre), True, 3)
 			return []
 		if t == pygame.CONTROLLERDEVICEREMOVED:
-			if self.extra:
+			# Se quita el que se ha desconectado de verdad (antes se quitaba siempre el último extra aunque se fuera el
+			# principal, que se quedaba con la palanca «empujada» para siempre y los menús bajaban o subían solos: foro, 1.4.7).
+			quitado = getattr(ev, "instance_id", None)
+			self.soltar()
+			if quitado is not None:
+				for c in list(self.extra):
+					if _id_de(c) == quitado:
+						self.extra.remove(c)
+						return []
+				if self.control is not None and _id_de(self.control) not in (quitado, None):
+					return []                    # uno que no era nuestro
+			elif self.extra:
 				self.extra.pop()
 				return []
 			if self.control is not None:
+				if self.extra:
+					self.control = self.extra.pop(0)  # el copiloto pasa a ser el principal
+					return []
 				self.control = None
-				self.pulsados.clear()
-				self.ejes = {k: 0.0 for k in self.ejes}
 				self.app.voz.decir(tr("Mando desconectado."), True, 3)
 			return []
 		if not self.activo:
@@ -297,14 +312,31 @@ class Mando:
 		except Exception:
 			self.app.fallo("hacer una acción del mando")
 
+	def soltar(self, esperar_centro: bool = True) -> None:
+		"""Olvida lo que estaba pulsado o inclinado: al desconectarse un mando, al perder o recuperar el foco la ventana."""
+		self.pulsados.clear()
+		self.ejes = {k: 0.0 for k in self.ejes}
+		self._repeticion.clear()
+		self._repeticiones = 0
+		self._esperar_centro = esperar_centro
+
 	def actualizar(self, dt: float) -> list:
 		"""Repetición de la palanca izquierda en los menús. Devuelve eventos de teclado sintéticos."""
-		if not self.activo or self.en_partida():
+		partida = self.en_partida()
+		if partida != self._en_partida_antes:
+			self._en_partida_antes = partida
+			if not partida:
+				self._esperar_centro = True      # al acabar la misión la palanca suele seguir empujada hacia delante
+		if not self.activo or partida:
 			self._repeticion.clear()
 			return []
 		out = []
 		ahora = time.monotonic()
 		ly, lx = self.eje("ly"), self.eje("lx")
+		if self._esperar_centro:
+			if abs(ly) < 0.3 and abs(lx) < 0.3:
+				self._esperar_centro = False
+			return []
 		for nombre, activo, tecla in (("abajo", ly > 0.6, pygame.K_DOWN), ("arriba", ly < -0.6, pygame.K_UP),
 									  ("derecha", lx > 0.6, pygame.K_RIGHT), ("izquierda", lx < -0.6, pygame.K_LEFT)):
 			if activo:
@@ -314,10 +346,22 @@ class Mando:
 					out.append(_tecla(tecla))
 				elif ahora >= sig:
 					self._repeticion[nombre] = ahora + int(self.cfg.obtener("mando.repeticion_intervalo_ms", 120)) / 1000.0
+					self._repeticiones += 1
+					if self._repeticiones > 40:
+						# Unos cinco segundos sin soltar: casi seguro que la palanca está desviada o el mando se ha quedado
+						# colgado. Se para hasta que vuelva al centro, para que la voz se oiga y el teclado mande.
+						self._repeticion.clear()
+						self._repeticiones = 0
+						self._esperar_centro = True
+						self.app.voz.decir(tr("La palanca izquierda del mando sigue inclinada y paro de moverme. Suéltala o céntrala. "
+											  "Si no lo está, el mando puede estar desviado: se quita en Opciones, Mando."), True, 3)
+						return []
 					out.append(_tecla(tecla))
 
 			else:
 				self._repeticion.pop(nombre, None)
+		if not self._repeticion:
+			self._repeticiones = 0
 		return out
 
 	def botones_de(self, aid: str, contexto: str) -> str:
@@ -388,3 +432,14 @@ def entrada_analogica(mando: Mando, ctx: str, asiento_torreta: bool, invertir_av
 
 
 __all__ = ["Mando", "entrada_analogica", "POR_DEFECTO", "NOMENCLATURAS", "BOTONES", "CONTEXTOS", "math"]
+
+
+def _id_de(control):
+	"""El número con que SDL identifica un mando abierto (el de sus eventos), o None si no se sabe."""
+	try:
+		return control.as_joystick().get_instance_id()
+	except Exception:
+		try:
+			return control.id
+		except Exception:
+			return None

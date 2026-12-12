@@ -21,7 +21,7 @@ log = registro.log("config")
 
 POR_DEFECTO: dict = {
 	"general": {
-		"idioma": "es",
+		"idioma": "auto",                 # «auto»: el de Windows si está traducido (cualquier español, en español); si no, inglés
 		"nombre_jugador": "Soldado",
 		"detalle_voz": "normal",          # mucho, normal o poco
 		"posicion_menus": True,           # decir «3 de 8» en los menús
@@ -192,6 +192,8 @@ POR_DEFECTO: dict = {
 
 		"formato_direccion": "reloj",     # reloj, lados (delante a la derecha) o grados
 		"municion_baja": True,            # avisar al empezar el último cargador
+		"ocupantes_vehiculo": True,       # 1.4.7: decir quién sube a tu vehículo o se baja de él
+		"a_tiro": True,                   # 1.4.7: decir si tu blanco elegido está al alcance de tu arma
 		"umbrales_vida": [50, 25],        # porcentajes de vida que se anuncian al cruzarlos
 		"descanso": 0,                    # minutos de juego para sugerir un descanso; 0 = nunca
 		"intervalo_minimo": 2.0,          # segundos mínimos entre dos avisos automáticos
@@ -252,23 +254,30 @@ POR_DEFECTO: dict = {
 		"ayudas_retiradas": {},          # opción -> valor que tenía antes de retirarse
 		"progreso_ayudas": {},           # contadores para retirar ayudas (victorias seguidas...)
 		"ajuste_ia": 0.0,                # último nivel de la dificultad adaptativa
+		"campanas": {},                  # campaña -> misiones cumplidas (1.4.7: antes se perdía al volver a abrir el juego)
+		"medallas": {},                  # medallas de las campañas
+		"misiones_hechas": [],           # las misiones cumplidas, para el perfil
 	},
 }
+
+# Secciones que guardan lo que el juego vaya apuntando aunque aquí no esté su valor de fábrica: lo que el jugador
+# ha conseguido nunca se tira al leer las opciones (1.4.7, foro: las campañas se borraban en cada arranque).
+CONSERVAN_TODO = ("perfil",)
 
 MIGRACIONES: dict[str, str] = {}          # "vieja.clave": "nueva.clave"
 
 
-def _mezclar(defecto: dict, leido: dict) -> dict:
+def _mezclar(defecto: dict, leido: dict, conservar: bool = False) -> dict:
 	out = copy.deepcopy(defecto)
 	for k, v in leido.items():
 		if k not in defecto:
-			if isinstance(defecto, dict) and not defecto:     # secciones libres (teclas)
+			if conservar or (isinstance(defecto, dict) and not defecto):     # secciones libres (teclas) y el perfil
 				out[k] = v
 			continue
 		d = defecto[k]
 		if isinstance(d, dict):
 			if isinstance(v, dict):
-				out[k] = _mezclar(d, v) if d else dict(v)
+				out[k] = _mezclar(d, v, conservar=defecto is POR_DEFECTO and k in CONSERVAN_TODO) if d else dict(v)
 		elif isinstance(d, bool):
 			if isinstance(v, bool):
 				out[k] = v

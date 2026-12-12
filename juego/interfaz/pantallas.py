@@ -396,9 +396,9 @@ def menu_opciones(app) -> None:
 		return Opcion(texto, lambda: cfg.poner(clave, not cfg.obtener(clave)), ayuda, casilla=lambda: bool(cfg.obtener(clave)))
 
 	def general():
-		idiomas = i18n.disponibles()
+		idiomas = [("auto", tr("Automático, el de Windows: {i}").format(i=i18n.nombre_de(i18n.elegir("auto"))))] + i18n.disponibles()
 		return [
-			ajuste(tr("Idioma"), idiomas, cfg.obtener("general.idioma", "es"), _cambiar_idioma(app), tr("Se aplica al volver a abrir el juego.")),
+			ajuste(tr("Idioma"), idiomas, cfg.obtener("general.idioma", "auto"), _cambiar_idioma(app), tr("Se aplica al volver a abrir el juego.")),
 			Opcion(lambda: tr("Tu nombre: {n}").format(n=cfg.obtener("general.nombre_jugador")),
 				   lambda: app.poner(EntradaTexto(app, tr("Tu nombre de soldado"), lambda v: v and cfg.poner("general.nombre_jugador", v[:24]), cfg.obtener("general.nombre_jugador"), 24)),
 				   tr("El nombre con el que te ven los demás en las partidas en red y en el marcador. Hasta 24 letras. Intro para escribirlo.")),
@@ -546,6 +546,10 @@ def menu_opciones(app) -> None:
 				   tr("Si en ese tiempo no cumples un objetivo, no te acercas a él ni capturas nada, la voz te da una pista según lo que pasa, por ejemplo "
 					  "«Pon la baliza con la B y sigue el pitido». En la partida, Mayúsculas O pide una pista cuando quieras y Mayúsculas K repite la última instrucción.")),
 			casilla(tr("Avisar al empezar el último cargador"), "avisos.municion_baja", tr("La voz dice «Último cargador» cuando ya no te queda munición de reserva.")),
+			casilla(tr("Decir quién sube a tu vehículo"), "avisos.ocupantes_vehiculo",
+					tr("Cuando alguien sube a tu vehículo o se baja, la voz dice quién y a qué asiento: así sabes si tu escuadra ya está dentro.")),
+			casilla(tr("Decir si tu blanco está a tiro"), "avisos.a_tiro",
+					tr("Al elegir blanco con Tabulador se dice si tu arma llega hasta él, y la voz avisa cuando entra o sale de su alcance. Fuera de alcance el tono de puntería suena más grave.")),
 			ajuste(tr("Avisar de la vida al bajar de"), [([50, 25], "50 y 25"), ([75, 50, 25], "75, 50 y 25"), ([30], "30"), ([], tr("nunca"))],
 				   cfg.obtener("avisos.umbrales_vida", [50, 25]), poner("avisos.umbrales_vida"), tr("La voz avisa al bajar tu vida de esos valores.")),
 			ajuste(tr("Sugerir un descanso"), [(0, tr("nunca")), (30, tr("cada media hora")), (45, tr("cada 45 minutos")), (60, tr("cada hora")), (90, tr("cada hora y media"))],

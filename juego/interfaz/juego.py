@@ -178,6 +178,23 @@ class PantallaJuego(Pantalla):
 			return v["rumbo"]
 		return self.rumbo_local
 
+	def _ocupante_mio(self, e: dict) -> bool:
+		"""Alguien sube a tu vehículo o baja de él: se dice quién y a qué asiento (foro, 1.4.7: antes solo sonaba la
+		puerta y había que cambiar de asiento para saber si la escuadra había subido al helicóptero)."""
+		v = self.mi_vehiculo()
+		if v is None or e.get("vehiculo") != v["id"] or not self.cfg.obtener("avisos.ocupantes_vehiculo", True):
+			return False
+		quien = self.nombre_soldado(e.get("quien")) or tr("Alguien")
+		if e.get("tipo") == "vehiculo_entrar":
+			asientos = datos.vehiculos().get(v["tipo"], {}).get("asientos", [])
+			i = e.get("asiento", 0)
+			sitio = asientos[i].get("nombre", "") if isinstance(i, int) and 0 <= i < len(asientos) else ""
+			texto = tr("{n} sube contigo: {a}.").format(n=quien, a=sitio) if sitio else tr("{n} sube contigo.").format(n=quien)
+		else:
+			texto = tr("{n} salta.").format(n=quien) if e.get("salto") else tr("{n} se baja.").format(n=quien)
+		self.app.voz.aviso(texto, 1, 2)
+		return True
+
 	def nombre_soldado(self, sid) -> str:
 		for s in self.estado.get("soldados", []):
 			if s["id"] == sid:
@@ -1136,6 +1153,8 @@ class PantallaJuego(Pantalla):
 			pass
 		elif t == "cambio_arma" and mio:
 			pass
+		elif t in ("vehiculo_entrar", "vehiculo_salir") and not mio and self._ocupante_mio(e):
+			pass
 		elif t == "vehiculo_entrar" and mio:
 			self._anunciar_vehiculo(e.get("vehiculo"), e.get("asiento", 0))
 		elif t == "asiento":
@@ -1143,7 +1162,11 @@ class PantallaJuego(Pantalla):
 		elif t == "vehiculo_salir" and mio:
 			self.asistente = None
 			self._parar_tonos_vuelo()
-			voz.decir(tr("Saltas del avión. P o J para abrir el paracaídas.") if e.get("salto") else tr("Bajas del vehículo."), True, 3)
+			if e.get("salto"):
+				heli = datos.vehiculos().get(next((v["tipo"] for v in self.estado.get("vehiculos", []) if v["id"] == e.get("vehiculo")), ""), {}).get("locomocion") == "helicoptero"
+				voz.decir(tr("Saltas del helicóptero. P o J para abrir el paracaídas.") if heli else tr("Saltas del avión. P o J para abrir el paracaídas."), True, 3)
+			else:
+				voz.decir(tr("Bajas del vehículo."), True, 3)
 		elif t == "vehiculo_daño":
 			v = self.mi_vehiculo()
 			if v:
@@ -1426,6 +1449,8 @@ class PantallaJuego(Pantalla):
 			partes.append(tr("alas niveladas") if abs(al) < 4 else tr("alabeo {g} grados a la {l}").format(g=int(abs(al)), l=tr("derecha") if al > 0 else tr("izquierda")))
 			if v.get("en_suelo"):
 				partes.append(tr("en tierra"))
+			elif d.get("locomocion") == "helicoptero":
+				partes.append(self._texto_posarse(v).rstrip("."))
 		elif cat in ("tierra", "agua"):
 			partes.append(tr("{k} kilómetros por hora").format(k=kmh))
 			partes.append(tr("rumbo {c}").format(c=geo.punto_cardinal(v["rumbo"])))
@@ -1883,13 +1908,25 @@ class PantallaJuego(Pantalla):
 			self.fijado = False
 			return
 		err = math.hypot(obj[3], obj[4] * 1.2)
+		# ¿Llega tu arma? (foro, 1.4.7: «me cuesta distinguir cuando tengo a alguien a tiro»). Con margen para que no
+		# cambie a cada paso en el borde: entra al 95 % del alcance y sale al pasarlo.
+		a_tiro = True
+		arma = self._alcance_arma_actual() if self.cfg.obtener("avisos.a_tiro", True) else None
+		if arma is not None:
+			antes = self.__dict__.get("_a_tiro")
+			a_tiro = obj[5] <= (arma if antes else arma * 0.95)
+			if self.blanco is not None and obj[1]["id"] == self.blanco and antes is not None and a_tiro != antes:
+				self.app.voz.aviso(tr("Blanco a tiro.") if a_tiro else tr("Blanco fuera de alcance."), 2, 2)
+			self._a_tiro = a_tiro
 		intervalo = 0.12 + min(1.0, err / 40.0)
 		if self.t - self.t_tono >= intervalo:
 			self.t_tono = self.t
 			tono = 1.6 if err < 3 else 1.0 + max(0.0, (20 - err) / 40)
+			if not a_tiro:
+				tono *= 0.6                      # más grave: lo apuntas, pero tu arma no llega
 			self.audio.sonar("apuntar_tono", obj[2], "navegacion", 0.45, tono, ref=10.0, maximo=1000.0)
 		fijado = err < float(self.cfg.obtener("juego.punteria_cono", 2.5))
-		if fijado and not self.fijado:
+		if fijado and not self.fijado and a_tiro:
 			self.audio.sonar("apuntar_fijado", None, "navegacion", 0.6)
 		self.fijado = fijado
 
@@ -1904,6 +1941,19 @@ class PantallaJuego(Pantalla):
 		if s is None or not s.get("vivo"):
 			return "fuera"
 		return "visto" if s.get("detectado") else "oculto"
+
+	def _alcance_arma_actual(self) -> float | None:
+		"""Hasta dónde llega el arma que llevas en la mano (o la del asiento): sus balas no pasan de ahí. None para lo que
+		no se apunta directo (granadas, morteros, artillería, herramientas)."""
+		ranuras, actual = self._ranuras_actuales()
+		if not ranuras or not (0 <= actual < len(ranuras)):
+			return None
+		if self.mi_vehiculo() is not None and self.asiento_datos().get("indirecto"):
+			return None
+		d = datos.arma(ranuras[actual][0])
+		if d.get("modo") in ("lanzar", "mortero", "colocar", "herramienta", "observar", "carga") or not d.get("alcance"):
+			return None
+		return float(d["alcance"])
 
 	def _elegir_blanco(self, delta: int) -> None:
 		if int(self.cfg.obtener("juego.asistencia_punteria", 2)) < 2:
@@ -1932,6 +1982,11 @@ class PantallaJuego(Pantalla):
 		alcance = self._alcance_granada() if self.contexto() == "pie" else None
 		if alcance is not None and self._granada_mia()[1] > 0 and math.dist(self.oyente()[:2], c[2][:2]) <= alcance + 1.0:
 			tiro = ", " + tr("a tiro de granada")
+		elif self.cfg.obtener("avisos.a_tiro", True):
+			arma = self._alcance_arma_actual()
+			if arma is not None:
+				self._a_tiro = c[5] <= arma
+				tiro = ", " + (tr("a tiro") if self._a_tiro else tr("fuera de alcance: tu arma llega a {a}").format(a=geo.metros(arma)))
 		self.decir(f"{que}, {ayudas.relativa(self.oyente(), self._mira()[0], c[2])}{tiro}{pos}")
 
 	# ------------------------------------------------------------------ granadas (1.4.7)
@@ -2278,13 +2333,17 @@ class PantallaJuego(Pantalla):
 				self.tonos_vuelo["horizonte"] = self.audio.motor.reproducir("horizonte_tono", pos_h, "navegacion", 0.12, 1.0, bucle=True, relativo=True)
 			self.audio.motor.mover(self.tonos_vuelo["horizonte"], pos_h)
 			self.audio.motor.ajustar(self.tonos_vuelo["horizonte"], 0.12, geo.limitar(1.0 + v.get("cabeceo", 0) / 60.0, 0.5, 2.0))
-			# Aviso de suelo.
-			if agl < 60 and vz < -3:
+			heli = d.get("locomocion") == "helicoptero"
+			# Aviso de suelo. El helicóptero baja despacio a propósito para posarse: solo se le avisa si baja tan deprisa
+			# que se estrellaría (a más de 5,5 metros por segundo se rompe al tocar).
+			if (agl < 60 and vz < -3) if not heli else (agl < 25 and vz < -4.5):
 				if self.t - self.t_avisos.get("suelo_beep", -9) > 0.4:
 					self.t_avisos["suelo_beep"] = self.t
 					self.audio.sonar("aviso_suelo", None, "navegacion", 0.9)
-				self.decir_aviso("suelo", tr("¡Suelo! ¡Sube!"), 3.0, 4, True)
-			if abs(v["vel"]) < float(d.get("velocidad_min", 38)) and self.t - self.t_avisos.get("perdida_beep", -9) > 1.0:
+				self.decir_aviso("suelo", tr("¡Suelo! ¡Sube!") if not heli else tr("¡Bajas muy deprisa! Sube un poco."), 3.0, 4, True)
+			if heli:
+				self._ayuda_posarse(v, agl)
+			elif abs(v["vel"]) < float(d.get("velocidad_min", 38)) and self.t - self.t_avisos.get("perdida_beep", -9) > 1.0:
 				self.t_avisos["perdida_beep"] = self.t
 				self.audio.sonar("perdida_alarma", None, "navegacion", 0.8)
 			# Altura cada 100 metros.
@@ -2307,6 +2366,39 @@ class PantallaJuego(Pantalla):
 				if kmh >= despegue:
 					txt += " " + tr("Velocidad de despegue: sube el morro.")
 				self.app.voz.aviso(txt, 1, 2)
+
+	def _ayuda_posarse(self, v: dict, agl: float) -> None:
+		"""Helicóptero cerca del suelo (foro, 1.4.7: «¿cómo sé dónde puedo posarme?»): por debajo de 30 metros dice la
+		altura cada 5 metros, y al bajar de 12 dice si ahí se puede posar."""
+		if not self.cfg.obtener("juego.anuncios_automaticos", True):
+			return
+		banda = int(agl // 5) if agl < 30 else None
+		if banda != self.__dict__.get("_banda_heli"):
+			bajando = banda is not None and (self.__dict__.get("_banda_heli") is None or banda < self._banda_heli)
+			self._banda_heli = banda
+			if bajando:
+				txt = tr("{a} metros.").format(a=max(1, banda * 5))
+				if banda * 5 < 12:
+					txt += " " + self._texto_posarse(v)
+				self.app.voz.aviso(txt, 1, 2)
+
+	def _texto_posarse(self, v: dict) -> str:
+		"""Si el helicóptero se puede posar justo debajo: las mismas reglas que la simulación (agua, pendiente, velocidad)."""
+		x, y, z = v["pos"]
+		_, sup = self.mapa.suelo(x, y, z + 1)
+		if sup == 6 and self.mapa.plataforma_en(x, y, z + 1) is None:
+			return tr("Debajo hay agua: aquí no te puedes posar.")
+		techo = self.mapa.edificio_en(x, y) is not None and self.mapa.plataforma_en(x, y, z + 1) is None
+		pend = self.mapa.pendiente(x, y)
+		if not techo and pend >= 14:
+			return tr("Demasiada pendiente, {g} grados: busca un sitio más llano.").format(g=int(pend))
+		nombres = {0: tr("hierba"), 1: tr("tierra"), 2: tr("arena"), 3: tr("roca"), 4: tr("camino"), 5: tr("calle empedrada"),
+				   7: tr("madera"), 8: tr("cubierta metálica"), 9: tr("hormigón"), 10: tr("nieve"), 11: tr("barro"), 12: tr("escombros"),
+				   13: tr("arena volcánica")}
+		sitio = tr("un tejado") if techo else nombres.get(sup, tr("suelo"))
+		if abs(v.get("vel", 0)) >= 12:
+			return tr("Debajo, {s}: se puede posar, pero vas muy deprisa. Frena antes de tocar.").format(s=sitio)
+		return tr("Debajo, {s}: puedes posarte. Baja despacio.").format(s=sitio)
 
 	def _guia_pista(self, v: dict, agl: float) -> None:
 		b = self.baliza

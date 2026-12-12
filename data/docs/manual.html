@@ -185,7 +185,7 @@
 <li><strong>Islas del Humo</strong>: el Archipiélago del Coral, entre la niebla, una estación de radio, un hospital y el volcán.</li>
 </ul>
 <p>Cada campaña dice cuántas misiones llevas cumplidas. Dentro puedes escuchar el prólogo (suena solo la primera vez), conocer a los personajes y elegir misión. Las misiones se juegan en orden: la siguiente se abre al cumplir la anterior, y las demás aparecen como bloqueadas. En cada misión puedes escuchar la introducción, leer el briefing y elegir tu clase al empezar (cada misión tiene una hora y un tiempo propios: muchas son de noche o con niebla). Al cumplirla se narra el final y, en la pantalla de resultados, puedes pasar a la «Siguiente misión de la campaña»; si fracasas, «Reintentar la misión». Al terminar la campaña se oye el epílogo.</p>
-<p>Las campañas tienen narración grabada en español y en inglés (en data\voces\idioma\narrador). Si falta una grabación, la lee la voz del juego. Tu progreso se guarda en tu perfil.</p>
+<p>Las campañas tienen narración grabada en español y en inglés (en data\voces\idioma\narrador). Si falta una grabación, la lee la voz del juego. Tu progreso se guarda solo en tu perfil al ganar cada misión, sin hacer nada, y se conserva al cerrar el juego y al actualizarlo.</p>
 <p>Medallas que se ganan en las misiones de campaña y se anuncian en los resultados:</p>
 <ul>
 <li>Medalla al Valor: cumplir una misión de campaña.</li>
@@ -459,6 +459,7 @@
 <ul>
 <li><kbd>Mayúsculas</kbd> + <kbd>N</kbd> dice los vehículos cercanos, si son aliados, enemigos o sin dueño, cuántos asientos libres tienen y dónde están.</li>
 <li>Para llegar a uno, pulsa <kbd>B</kbd> y elige el vehículo en la lista de la baliza: la baliza lo sigue aunque se mueva.</li>
+<li>Cuando alguien sube a tu vehículo o se baja, la voz dice quién y a qué asiento (o que ha saltado): así sabes si tu escuadra ya está dentro del helicóptero antes de despegar. Se quita en Opciones, Avisos, «Decir quién sube a tu vehículo».</li>
 <li><kbd>E</kbd> o <kbd>Intro</kbd> junto al vehículo te suben. Si el puesto de conductor está libre, entras ahí; si no, en el primer asiento libre. No puedes subir a un vehículo enemigo ocupado por enemigos.</li>
 <li>Al subir se dice el vehículo, el asiento, sus armas y, si el juego habla «normal» o «mucho», cómo se maneja.</li>
 <li><kbd>X</kbd> pasa al siguiente asiento libre. Cada asiento tiene sus armas, que se eligen con los números. En los asientos de pasajero del jeep usas tus propias armas.</li>
@@ -519,6 +520,8 @@
 <li><kbd>W</kbd> avanza y <kbd>S</kbd> retrocede despacio. Al soltarlas, va frenando hasta quedarse quieto.</li>
 <li><kbd>A</kbd> y <kbd>D</kbd>, o <kbd>Flecha izquierda</kbd> y <kbd>Flecha derecha</kbd>, giran.</li>
 <li>Aterrizar: no hace falta pista. En cualquier claro llano, para casi del todo y baja despacio. Se posa si llegas al suelo bajando a menos de unos 5 metros por segundo, a menos de unos 40 kilómetros por hora y con poca pendiente. En los últimos 12 metros el helicóptero baja despacio solo, aunque mantengas Flecha abajo: para posarte, párate y mantén la flecha. Se dice «Aterrizaje correcto» y el lugar. Si bajas deprisa, en una ladera o contra un árbol o un tejado a mucha velocidad, se estrella. Sobre el agua no se posa: se queda rozándola.</li>
+<li>Dónde posarse: por debajo de 30 metros la voz dice la altura cada 5 metros al bajar, y por debajo de 12 dice qué hay debajo y si te puedes posar: «Debajo, hierba: puedes posarte», «Demasiada pendiente», «Debajo hay agua» o que vas demasiado deprisa. Lo mismo dice la <kbd>I</kbd> mientras vuelas. Un tejado llano también sirve. En el helicóptero no suena la alarma de pérdida de los aviones (puede estar quieto en el aire), y el aviso de suelo solo salta si bajas tan deprisa que te estrellarías.</li>
+<li>Bajar a la tropa: los soldados que llevas se bajan cuando te posas. Si saltas tú en vuelo, el paracaídas se abre solo por debajo de 90 metros (opción de fábrica), así que puedes saltar desde poca altura.</li>
 <li>Los pasajeros bajan con <kbd>E</kbd>. Si el helicóptero vuela, saltas en paracaídas.</li>
 <li>Los ametralladores de las puertas apuntan con las flechas y disparan con <kbd>Espacio</kbd>, como en una torreta.</li>
 <li>Si el piloto sale o cae, el helicóptero cae. <kbd>I</kbd> dice la altura y la velocidad. El techo está a unos 450 metros.</li>
@@ -725,6 +728,7 @@
 <li>Además, al disparar con un blanco cerca de la mira (a menos de 12 grados), la mira lo sigue despacio. No funciona pilotando aviones.</li>
 </ol>
 <p>Las dianas de entrenamiento y los objetivos de las misiones también se pueden elegir con <kbd>Tabulador</kbd>.</p>
+<p><strong>¿Está a tiro?</strong> Cada arma tiene un alcance: sus balas no pasan de ahí (un fusil, unos 260 metros; un subfusil, 90; una pistola, 50). Al elegir un blanco con <kbd>Tabulador</kbd> se dice «a tiro» si tu arma llega, o «fuera de alcance» y hasta dónde llega. Mientras lo apuntas, la voz dice «Blanco a tiro» cuando entra en el alcance y «Blanco fuera de alcance» cuando sale; fuera de alcance el tono de puntería suena más grave y no suena el «fijado». No se dice con granadas, morteros ni artillería, que tienen sus propios avisos. Se quita en Opciones, Avisos, «Decir si tu blanco está a tiro».</p>
 <p>Con <kbd>T</kbd> te giras hacia el blanco y la mira sube o baja a su altura: no hace falta ajustar la altura a mano con las flechas arriba y abajo. Si no hay ningún blanco a la vista, la <kbd>T</kbd> pone la mira horizontal. Con mando, cruceta arriba elige el siguiente blanco y te encara hacia él de una vez (se puede desactivar en las opciones del mando, «Al elegir blanco con la cruceta, encararlo»), y al soltar la palanca derecha se dice cómo ha quedado la mira.</p>
 <p>Solo se elige lo que tu equipo ve. Un enemigo de pie se ve hasta unos 260 metros; agachado, hasta 170, y tumbado, hasta 70. Cuando le disparas de lejos, suele agacharse o tumbarse y entonces deja de verse: el juego dice «Tu blanco ya no se ve…», el tono de puntería calla y no salta a otro. Sigue vivo; si vuelve a asomar, se dice «Tu blanco vuelve a verse» y el tono sigue con él. Si lo matas, suena la baja.</p>
 <p>Al acertar suena un golpe; si el enemigo cae muerto se dice «Baja» con su nombre, y si queda herido grave en el suelo, «Enemigo herido grave en el suelo: todavía no está muerto». Puede arrastrarlo un compañero suyo y volver a combatir.</p>
@@ -881,7 +885,7 @@
 <p>Los cambios se guardan al momento. Algunos se aplican al volver a abrir el juego, y lo dice su ayuda (<kbd>F1</kbd>). El menú tiene, en este orden: Perfil de jugador, General, Sonido y música, Juego y ayudas, Avisos, El enemigo, Controles y automatismos, Pantalla, Teclas, Mando, Actualizaciones y Volver a las opciones de fábrica.</p>
 <h3>General</h3>
 <ul>
-<li>Idioma: español o inglés (al volver a abrir el juego). Los menús y los mensajes cambian de idioma; este manual está en español.</li>
+<li>Idioma: «Automático» (de fábrica), español o inglés (al volver a abrir el juego). En automático, el juego mira el idioma de Windows cada vez que se abre: cualquier español (de España, de México, de Estados Unidos...) arranca en español; si Windows está en un idioma que el juego tiene traducido, arranca en ese; y si no, en inglés. Un idioma nuevo se instala con solo poner su carpeta en data\idiomas: el juego lo encuentra y lo elige solo. Los menús y los mensajes cambian de idioma; este manual está en español.</li>
 <li>Tu nombre de soldado (hasta 24 letras), el que ven los demás en red.</li>
 <li>Cuánto habla el juego: mucho, normal o poco.</li>
 <li>Ritmo de tu lector de pantalla: lento, normal, rápido (de fábrica) o muy rápido. El juego espera a que el lector acabe un mensaje antes de decir el siguiente; ponlo como hable tu lector. Si lo pones más lento, te quedas en silencio esperando; si lo pones más rápido, los mensajes se ponen en cola en el lector y no se pierde ninguno. Con la voz de Windows se usa su propia velocidad.</li>
@@ -1148,7 +1152,7 @@
 <li>Si hay un mando conectado y cuál.</li>
 <li>Usar el mando (se puede desactivar sin desconectarlo).</li>
 <li>Nombres de los botones: automático según el mando, Xbox, PlayStation, Nintendo o por posición (botón inferior, derecho, izquierdo y superior).</li>
-<li>Zona muerta de las palancas, de 5 a 40 por ciento (20 de fábrica).</li>
+<li>Zona muerta de las palancas, de 5 a 40 por ciento (20 de fábrica). En los menús, si la palanca izquierda sigue empujada al acabar una partida, no mueve el menú hasta que la sueltes; y si se queda inclinada más de unos cinco segundos seguidos (una palanca desviada o un mando que se ha quedado colgado), el menú deja de moverse y la voz lo avisa. Al cambiar de ventana se olvida lo que estaba pulsado.</li>
 <li>Sensibilidad de giro y puntería, de 50 a 200 por ciento.</li>
 <li>Invertir el eje vertical de la mira.</li>
 <li>Vibración.</li>

@@ -4,6 +4,35 @@ Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue
 
 ## 1.4.7, en preparación
 
+### El progreso de las campañas ya no se pierde (foro)
+
+- Arreglado: el progreso de las campañas, sus medallas, las misiones cumplidas del perfil y la última nota del laboratorio de sonido se borraban cada vez que se volvía a abrir el juego. Se guardaban bien al ganar cada misión, pero al leer las opciones al arrancar se tiraban las claves del perfil que no estaban entre sus valores de fábrica, y el siguiente guardado las borraba del archivo. No era la actualización ni la forma de cerrar. Ahora el perfil conserva todo lo que el juego apunta (config.CONSERVAN_TODO) y «campanas», «medallas» y «misiones_hechas» tienen valor de fábrica. Lo ya perdido no se puede recuperar.
+
+### El idioma se elige solo (como Puerto Bravo)
+
+- La opción de idioma vale «Automático» de fábrica: en cada arranque se mira el idioma de Windows (GetUserDefaultUILanguage). Cualquier variante de español (es, es_ES, es_MX, es_US, es_419...) arranca en español; un idioma que el juego tiene traducido arranca en él (la variante exacta, como pt_BR, o la de su idioma); y si no está, en inglés (i18n.elegir).
+- Los idiomas no se apuntan en ningún sitio: son las carpetas de data\idiomas (y de los mods) con su textos.json. Una carpeta nueva se encuentra y se elige sola, y sale con su nombre en su lengua aunque no traiga idioma.json (tabla i18n.NOMBRES_IDIOMAS).
+- En Opciones, General, y en el asistente de la primera vez, el idioma ofrece «Automático, el de Windows» además de cada idioma. Quien ya había elegido uno lo conserva.
+- Las pruebas fijan el español con FRENTE_IDIOMA, para que pasen igual en un Windows en inglés.
+
+### Saber si el blanco está a tiro (foro)
+
+- Al elegir blanco con Tabulador se dice «a tiro» o «fuera de alcance: tu arma llega a…». Mientras se apunta, «Blanco a tiro» y «Blanco fuera de alcance» al cruzar el alcance del arma (con margen para que no se repita en el borde); fuera de alcance el tono de puntería suena más grave y no suena el «fijado». Opción en Avisos, «Decir si tu blanco está a tiro».
+
+### Quién sube a tu vehículo (foro)
+
+- Cuando alguien sube a tu vehículo o se baja, la voz dice quién y a qué asiento, o que ha saltado: antes solo sonaba la puerta y había que cambiar de asiento para saber si la escuadra estaba dentro. Opción en Avisos, «Decir quién sube a tu vehículo».
+
+### Posar el helicóptero (foro)
+
+- Por debajo de 30 metros se dice la altura cada 5 metros al bajar; por debajo de 12, qué hay debajo y si se puede posar (agua, demasiada pendiente, demasiado deprisa, o «puedes posarte»), con las mismas reglas que la simulación. La I lo dice también en vuelo.
+- Arreglado: en el helicóptero sonaba sin parar la alarma de pérdida de los aviones (quieto en el aire va despacio) y «¡Suelo! ¡Sube!» en cada bajada normal. Ahora no hay alarma de pérdida y el aviso de suelo solo salta si baja tan deprisa que se estrellaría.
+- Al saltar del helicóptero se dice «Saltas del helicóptero» en vez de «del avión».
+
+### El menú que se movía solo (foro)
+
+- Arreglado: con mando, un menú podía subir o bajar sin parar sin dejar hablar al lector. La palanca izquierda empujada al acabar una partida movía el menú de campañas nada más abrirse, y al desconectarse el mando principal teniendo otro conectado se quitaba el que no era y la palanca se quedaba «empujada» para siempre. Ahora, al volver de una partida, el menú espera a que la palanca vuelva al centro; al desconectar se quita el mando que se ha ido y se olvida lo pulsado; si la palanca sigue inclinada más de unos cinco segundos se para y se avisa; y al cambiar de ventana se olvidan las teclas y la palanca y se corta la repetición de teclas.
+
 ### Los tutoriales se entienden desde el primer momento (foro)
 
 - Al empezar un tutorial se aparece solo en la base (en el de desembarco, en la lancha), cuando termina la presentación: antes se abría el menú de aparición, con su «Aparecer en: Base de Aliados, 1 de 8», y quien empieza no sabía que tenía que bajar hasta «Aparecer» y pulsar Intro, así que el tutorial no arrancaba (Juego._aparecer_tutorial, campo «aparecer_en» del tutorial).

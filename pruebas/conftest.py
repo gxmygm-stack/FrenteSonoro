@@ -10,6 +10,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ))
 os.environ.setdefault("SDL_VIDEODRIVER", "dummy")
 os.environ.setdefault("SDL_AUDIODRIVER", "dummy")
+os.environ.setdefault("FRENTE_IDIOMA", "es")      # las pruebas, en español aunque Windows esté en otro idioma
 
 
 @pytest.fixture

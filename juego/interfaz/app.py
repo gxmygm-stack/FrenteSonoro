@@ -31,7 +31,7 @@ class App:
 	def __init__(self, pruebas: bool = False):
 		self.pruebas = pruebas
 		self.cfg = Config()
-		i18n.cargar(self.cfg.obtener("general.idioma", "es"))
+		i18n.cargar(self.cfg.obtener("general.idioma", "auto"))
 		if pruebas:
 			os.environ.setdefault("SDL_VIDEODRIVER", "dummy")
 			os.environ.setdefault("SDL_AUDIODRIVER", "dummy")
@@ -205,6 +205,28 @@ class App:
 			except Exception:
 				self.fallo("cerrar una pantalla")
 		self.poner(p)
+
+	def _olvidar_pulsadas(self, vuelve: bool) -> None:
+		"""Al irte a otra ventana y volver, se olvida lo que estaba pulsado: así una tecla o una palanca cuyo «soltar» se
+		perdió fuera no se queda repitiéndose sola (foro, 1.4.7: un menú que subía sin parar y no dejaba hablar al lector)."""
+		mando = getattr(self, "mando", None)
+		if mando is not None:
+			try:
+				mando.soltar()
+			except Exception:
+				log.debug("No se pudo soltar el mando", exc_info=True)
+		self._mod_solo = None
+		self._mod_pegado = 0
+		for nombre in ("_teclas_consumidas", "_teclas_espera", "_ultimas_teclas"):
+			v = self.__dict__.get(nombre)
+			if hasattr(v, "clear"):
+				v.clear()
+		ret = self.__dict__.get("retencion")
+		if ret is not None and hasattr(ret, "olvidar"):
+			ret.olvidar()
+		pygame.key.set_repeat()                    # corta cualquier repetición en marcha
+		if vuelve and self.pila:
+			self._repetir(self.pila[-1])
 
 	def _repetir(self, p) -> None:
 		if p.repetir_teclas:
@@ -451,6 +473,9 @@ class App:
 			if ev.type == pygame.QUIT:
 				self.salir()
 				return
+			if ev.type in (pygame.WINDOWFOCUSLOST, pygame.WINDOWFOCUSGAINED):
+				self._olvidar_pulsadas(ev.type == pygame.WINDOWFOCUSGAINED)
+				continue
 			if not self.pila:
 				continue
 			arriba = self.pila[-1]
