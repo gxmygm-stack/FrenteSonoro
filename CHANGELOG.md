@@ -52,6 +52,12 @@ Datos del manual de granadas del Ejército de EE. UU. (FM 3-23.30) y de las fich
   - El entrenamiento y los tutoriales ponen un nido de ametralladora en tu base: el único del campo de instrucción estaba en una bandera, a 365 metros (Entrenamiento.poner_nido).
   - Al aparecer en la base del entrenamiento se elige un punto desde el que las dianas de 15, 30, 60 y 120 metros quedan delante, a la vista y a más de 10 metros: desde algunos puntos del anillo de la base la de 15 quedaba a un lado o pegada y el Tabulador no la daba (Entrenamiento.aparicion_buena).
 
+### Perfiles y actualizaciones (foro)
+
+- Los perfiles dicen lo que cambian de los controles: «Ciego con experiencia» hace correr siempre (Mayúsculas para andar), y «Una mano» y «Temblor» ponen los modificadores pegajosos. Quien los elegía en el asistente no sabía por qué su soldado corría siempre o por qué oía «Control pegado para la siguiente tecla». Las descripciones y el manual lo explican, con dónde se cambia.
+- La primera vez de cada sesión que suena «… pegado para la siguiente tecla», el juego explica que son los modificadores pegajosos y dónde se quitan.
+- Actualizador: la versión nueva tiene 3 minutos para confirmar que arranca, en vez de 1. La primera vez que se abre, el antivirus puede revisar sus más de 500 MB y tardar más del minuto; entonces se volvía a la versión anterior y el juego pedía actualizar otra vez (ESPERA_SALUD). Vale para las actualizaciones que haga esta versión en adelante.
+
 ### Helicóptero
 
 - En los últimos 12 metros el helicóptero baja despacio solo (3 m/s): mantener «bajar» lo posaba a 8 m/s y se estrellaba, y había que dar toques.

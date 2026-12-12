@@ -57,7 +57,7 @@
    "id": "ciego_experto",
    "orden": 2,
    "nombre": "Ciego con experiencia",
-   "descripcion": "Ya juegas audiojuegos. El juego habla poco, va a velocidad normal y las ayudas están en las teclas, no en avisos constantes.",
+   "descripcion": "Ya juegas audiojuegos. El juego habla poco, va a velocidad normal y las ayudas están en las teclas, no en avisos constantes. Siempre corres y Mayúsculas te hace andar (se cambia en Opciones, Juego y ayudas, «Correr por defecto»).",
    "valores": {
     "general.detalle_voz": "poco",
     "general.posicion_menus": false,
@@ -210,7 +210,7 @@
    "id": "una_mano",
    "orden": 7,
    "nombre": "Una mano o movilidad reducida",
-   "descripcion": "Nada que mantener pulsado ni combinaciones a la vez. Avanzar, correr y disparar se activan y se paran con una pulsación, el arma se recarga sola y los enemigos reaccionan más despacio.",
+   "descripcion": "Nada que mantener pulsado ni combinaciones a la vez. Avanzar, correr y disparar se activan y se paran con una pulsación, el arma se recarga sola y los enemigos reaccionan más despacio. Mayúsculas, Control y Alt se quedan pegados para la tecla siguiente (se quita en Opciones, Controles y automatismos, «Modificadores pegajosos»).",
    "valores": {
     "controles.alternar": [
      "correr",
@@ -242,7 +242,7 @@
    "id": "temblor",
    "orden": 8,
    "nombre": "Temblor o pulsaciones sin querer",
-   "descripcion": "El juego ignora las pulsaciones repetidas sin querer, las teclas repiten más despacio, las palancas tienen más margen y las acciones peligrosas se confirman en un menú.",
+   "descripcion": "El juego ignora las pulsaciones repetidas sin querer, las teclas repiten más despacio, las palancas tienen más margen y las acciones peligrosas se confirman en un menú. Mayúsculas, Control y Alt se quedan pegados para la tecla siguiente (se quita en Opciones, Controles y automatismos, «Modificadores pegajosos»).",
    "valores": {
     "controles.antirrebote_ms": 350,
     "controles.retardo_aceptacion_ms": 80,

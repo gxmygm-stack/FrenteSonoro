@@ -1147,7 +1147,7 @@
   "El jeep de la ayuda estadounidense.": "The jeep from American aid.",
   "El jeep: ligero, ágil y con una ametralladora del calibre 30 en el soporte trasero.": "The jeep: light, nimble and with a .30 caliber machine gun on the rear mount.",
   "El juego dice solo, sin que pulses nada, la zona en la que entras, la altura y la velocidad del avión y el rumbo al dejar de girar. Quítalo si prefieres preguntar tú.": "The game says on its own, without you pressing anything, the zone you enter, the plane's altitude and speed, and the heading when you stop turning. Turn it off if you prefer to ask.",
-  "El juego ignora las pulsaciones repetidas sin querer, las teclas repiten más despacio, las palancas tienen más margen y las acciones peligrosas se confirman en un menú.": "The game ignores accidental repeated key presses, keys repeat more slowly, sticks have a larger dead zone and dangerous actions are confirmed in a menu.",
+  "El juego ignora las pulsaciones repetidas sin querer, las teclas repiten más despacio, las palancas tienen más margen y las acciones peligrosas se confirman en un menú. Mayúsculas, Control y Alt se quedan pegados para la tecla siguiente (se quita en Opciones, Controles y automatismos, «Modificadores pegajosos»).": "The game ignores accidental repeated key presses, keys repeat more slowly, sticks have a larger dead zone and dangerous actions are confirmed in a menu. Shift, Control and Alt stay latched for the next key (turn it off in Options, Controls and automation, \"Sticky modifiers\").",
   "El juego te recuerda el objetivo cada dos minutos, usa frases cortas, quita sonidos que distraen y se para cuando cambia lo que tienes que hacer.": "The game reminds you of the objective every two minutes, uses short sentences, removes distracting sounds and pauses when what you have to do changes.",
   "El juego y la voz pasan a este idioma.": "The game and the voice switch to this language.",
   "El lanzagranadas más sencillo, sin cohete: alcance corto.": "The simplest grenade launcher, with no rocket: short range.",
@@ -2252,7 +2252,7 @@
   "Música desactivada.": "Music off.",
   "Música {n} por ciento.": "Music {n} percent.",
   "Nada parpadea ni destella en la ventana.": "Nothing flickers or flashes in the window.",
-  "Nada que mantener pulsado ni combinaciones a la vez. Avanzar, correr y disparar se activan y se paran con una pulsación, el arma se recarga sola y los enemigos reaccionan más despacio.": "Nothing to hold down and no key combinations. Moving forward, sprinting and firing start and stop with one press, the weapon reloads automatically and enemies react more slowly.",
+  "Nada que mantener pulsado ni combinaciones a la vez. Avanzar, correr y disparar se activan y se paran con una pulsación, el arma se recarga sola y los enemigos reaccionan más despacio. Mayúsculas, Control y Alt se quedan pegados para la tecla siguiente (se quita en Opciones, Controles y automatismos, «Modificadores pegajosos»).": "Nothing to hold down and no key combinations. Moving forward, sprinting and firing start and stop with one press, the weapon reloads automatically and enemies react more slowly. Shift, Control and Alt stay latched for the next key (turn it off in Options, Controls and automation, \"Sticky modifiers\").",
   "Nadie cerca necesita munición.": "Nobody nearby needs ammo.",
   "Nadie.": "Nobody.",
   "Nakajima B5N Kate": "Nakajima B5N Kate",
@@ -3439,7 +3439,7 @@
   "Y": "Y",
   "Ya está. Te recomiendo empezar por los tutoriales.": "Done. I recommend starting with the tutorials.",
   "Ya hay una petición por radio en curso.": "A radio request is already in progress.",
-  "Ya juegas audiojuegos. El juego habla poco, va a velocidad normal y las ayudas están en las teclas, no en avisos constantes.": "You already play audio games. The game speaks little, runs at normal speed and the help is on keys, not in constant alerts.",
+  "Ya juegas audiojuegos. El juego habla poco, va a velocidad normal y las ayudas están en las teclas, no en avisos constantes. Siempre corres y Mayúsculas te hace andar (se cambia en Opciones, Juego y ayudas, «Correr por defecto»).": "You already play audio games. The game speaks little, runs at normal speed and the help is on keys, not in constant alerts. You always run and Shift makes you walk (change it in Options, Gameplay and aids, \"Run by default\").",
   "Ya la has cumplido. Intro para volver a jugarla o escuchar su introducción.": "You have already completed it. Enter to play it again or hear its introduction.",
   "Yak-9": "Yak-9",
   "ZL": "ZL",
@@ -4176,7 +4176,8 @@
   "Último. ": "Last. ",
   "Únete a un servidor o crea uno en tu red.": "Join a server or host one on your network.",
   "árbol": "tree",
-  "élite": "elite"
+  "élite": "elite",
+  "Lo hacen los modificadores pegajosos; se quitan en Opciones, Controles y automatismos.": "This is the sticky modifiers option; turn it off in Options, Controls and automation."
  },
  "_obsoletos": {
   " El siguiente es el {i}: «{n}».": " The next one is number {i}: \"{n}\".",

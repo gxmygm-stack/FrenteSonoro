@@ -90,8 +90,10 @@ DATA_ACTUALIZABLE: tuple[str, ...] = ("datos", "mapas", "misiones", "idiomas", "
 
 ARGUMENTO_TRAS_ACTUALIZAR = "--tras-actualizar"
 CAMPO_FIRMA = "firma_ed25519"
-# Segundos que la versión nueva tiene para escribir el marcador de salud.
-ESPERA_SALUD = 60
+# Segundos que la versión nueva tiene para escribir el marcador de salud. Eran 60: la primera vez que se abre una
+# versión nueva, el antivirus revisa sus más de 500 MB y el arranque puede pasar del minuto; entonces el script
+# volvía a la versión anterior y el juego pedía actualizar otra vez (foro, 1.4.7).
+ESPERA_SALUD = 180
 # Segundos que el script espera a que la aplicación se cierre. Si no se cierra
 # (el usuario canceló el cierre para guardar algo), la actualización se CANCELA:
 # nunca se mata una aplicación que puede tener trabajo sin guardar.

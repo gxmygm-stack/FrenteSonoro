@@ -371,7 +371,13 @@ class App:
 				if pegajosos and ev.key in self.MODIFICADORES and getattr(self, "_mod_solo", None) == ev.key:
 					self._mod_pegado = getattr(self, "_mod_pegado", 0) | self.MODIFICADORES[ev.key]
 					nombre = {pygame.KMOD_SHIFT: tr("Mayúsculas"), pygame.KMOD_CTRL: tr("Control"), pygame.KMOD_ALT: tr("Alt")}[self.MODIFICADORES[ev.key]]
-					self.voz.decir(tr("{m} pegado para la siguiente tecla.").format(m=nombre), True, 2)
+					texto = tr("{m} pegado para la siguiente tecla.").format(m=nombre)
+					if not getattr(self, "_pegado_explicado", False):
+						# La primera vez de la sesión se dice de dónde viene y cómo se quita: lo activan los perfiles
+						# «Una mano» y «Temblor», y quien no lo sabía no entendía el aviso (foro, 1.4.7).
+						self._pegado_explicado = True
+						texto += " " + tr("Lo hacen los modificadores pegajosos; se quitan en Opciones, Controles y automatismos.")
+					self.voz.decir(texto, True, 2)
 			out.append(ev)
 		for k, (hasta, ev) in list(espera.items()):
 			if ahora >= hasta:
