@@ -46,6 +46,11 @@ Datos del manual de granadas del Ejército de EE. UU. (FM 3-23.30) y de las fich
 - Nuevos: «Tus armas y las granadas», «Armas fijas: el nido y el antiaéreo», «Bombardear desde el avión», «Helicópteros: el Huey y el Cobra» (en la guerra de Vietnam) y «El destructor» (empiezas en su puente). Todos con su texto para mando y comprobados con el robot de tutoriales.
 - Los tutoriales pueden elegir los ejércitos («naciones»), empezar a bordo de un vehículo («empieza_en») y reponer las granadas («reponer_granadas»); los pasos cuentan desde que empiezan (Tutorial.nuevo).
 - Arreglado (foro): el paso de la granada que no llega pedía la diana de 45 metros, que está a un lado de la base y no sale con Tabulador (solo se eligen blancos de delante). Ahora es la de 60 metros, que está delante, y el paso dice cómo acercarse: encararla con la T, avanzar con la W y volver a elegirla hasta oír «a tiro de granada».
+- Arreglado (foro): lo que piden los tutoriales se encuentra. Revisados los doce, paso a paso, con lo que se oye en la lista de la B y con el Tabulador al aparecer:
+  - La lista de la B tenía solo los seis vehículos libres más cercanos; en una base hay más y el obús o el nido se quedaban fuera. Ahora también salen todos los que hay a menos de 150 metros y el más cercano de cada clase.
+  - Los pasos dicen el nombre con el que sale cada cosa en la lista: «Obús M2A1 de 105 milímetros» (antes, «la pieza de artillería»), «Nido de ametralladora estadounidense», «Cañón antiaéreo Bofors de 40 milímetros», «Jeep Willys MB», «M4 Sherman» (antes, «un tanque») y «P-51 Mustang». En el desembarco, «elige la playa más cercana» (hay nueve «La playa»).
+  - El entrenamiento y los tutoriales ponen un nido de ametralladora en tu base: el único del campo de instrucción estaba en una bandera, a 365 metros (Entrenamiento.poner_nido).
+  - Al aparecer en la base del entrenamiento se elige un punto desde el que las dianas de 15, 30, 60 y 120 metros quedan delante, a la vista y a más de 10 metros: desde algunos puntos del anillo de la base la de 15 quedaba a un lado o pegada y el Tabulador no la daba (Entrenamiento.aparicion_buena).
 
 ### Helicóptero
 

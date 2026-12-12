@@ -9,6 +9,7 @@ import math
 
 from ..mundo import geometria as geo
 from ..nucleo.i18n import tr
+from . import datos
 from .entidades import Objetivo
 
 VEL_CAPTURA = 0.07          # por segundo y por soldado de ventaja (hasta 3): unos 14 s con uno solo, desde neutral
@@ -128,6 +129,27 @@ class Entrenamiento(Modo):
 		sim.tickets = {"A": 9999, "B": 9999}
 		self._dianas_t: dict = {}
 		self.poner_dianas(sim)
+		self.poner_nido(sim)
+
+	def poner_nido(self, sim) -> None:
+		"""Un nido de ametralladora en la base del jugador, para practicar (el tutorial «Armas fijas» lo pide): en los
+		mapas generados los nidos están junto a las banderas, lejos, y en el campo de instrucción no había ninguno cerca
+		(foro, 1.4.7). Detrás de la base, a unos 25 metros, sin tapar las dianas; mira hacia el enemigo."""
+		base = sim.mapa.bases.get("A")
+		if not base or any(v.equipo == "A" and datos.tipo_base(v.tipo) == "ametralladora_fija" and
+						   math.dist(v.pos[:2], base["pos"][:2]) < 120 for v in sim.vehiculos.values()):
+			return
+		bx, by = base["pos"][:2]
+		obj = sim._bandera_objetivo("A", (bx, by))
+		frente = geo.rumbo_hacia(bx, by, *obj["pos"]) if obj else 0.0
+		for giro in (180, 150, 210, 120, 240, 90, 270):
+			dx, dy, _ = geo.direccion((frente + giro) % 360)
+			x, y = bx + dx * 25, by + dy * 25
+			if sim.mapa.edificio_en(x, y) is not None or sim.mapa.es_agua(x, y) or \
+					any(math.dist((x, y), v.pos[:2]) < 8 for v in sim.vehiculos.values()):
+				continue
+			sim.crear_vehiculo({"tipo": "ametralladora_fija", "equipo": "A", "pos": [x, y], "rumbo": frente})
+			return
 
 	def poner_dianas(self, sim) -> None:
 		"""Dianas de práctica cerca de la base del jugador: a 15, 30, 60 y 120 metros, a distintos rumbos."""
@@ -135,6 +157,7 @@ class Entrenamiento(Modo):
 		if not base:
 			return
 		bx, by = base["pos"]
+		self._dianas_frente: list = []
 		if sim.mapa.plataformas and sim.mapa.plataforma_en(bx, by) is not None:
 			return
 		for i, (dist, rumbo) in enumerate(((15, 0), (30, 40), (60, 320), (120, 0), (45, 90), (45, 270))):
@@ -145,6 +168,29 @@ class Entrenamiento(Modo):
 			z = sim.mapa.altura(x, y) + 1.2
 			o = Objetivo(sim.nuevo_id(), tr("Diana a {d} metros").format(d=dist), "diana", [x, y, z], 6.0, 6.0, "B", radio=0.6)
 			sim.objetivos[o.id] = o
+			if dist != 45:
+				self._dianas_frente.append(o.id)     # las de delante; las dos de 45 están a los lados
+
+	def aparicion_buena(self, sim, equipo: str, p) -> bool:
+		"""Desde este punto de aparición de la base, ¿quedan delante (a menos de 70 grados de hacia donde se mira al
+		aparecer), a la vista y a más de 10 metros las dianas de 15, 30, 60 y 120 metros? Las apariciones forman un anillo
+		alrededor del centro y desde algunas la de 15 quedaba a un lado o pegada, y el Tabulador no la elegía (foro, 1.4.7)."""
+		if equipo != "A":
+			return True
+		x, y = p[0], p[1]
+		obj = sim._bandera_objetivo(equipo, (x, y))
+		if obj is None:
+			return True
+		rumbo = geo.rumbo_hacia(x, y, *obj["pos"])
+		ojos = (x, y, sim.mapa.altura(x, y) + 1.6)
+		for oid in getattr(self, "_dianas_frente", ()):
+			o = sim.objetivos.get(oid)
+			if o is None:
+				continue
+			if abs(geo.dif_angulo(rumbo, geo.rumbo_hacia(x, y, o.pos[0], o.pos[1]))) > 70 or math.dist(ojos, o.pos) < 10 \
+					or not sim.mapa.vision(ojos, o.pos):
+				return False
+		return True
 
 	def paso(self, sim, dt: float) -> None:
 		for o in sim.objetivos.values():

@@ -83,3 +83,34 @@ def test_las_dianas_que_pide_el_tutorial_salen_con_tabulador(app_robot):
 			for m in re.findall(r"diana de (\d+) metros", paso[0]):
 				assert f"Diana a {m} metros" in nombres, (tid, m, nombres)
 		j.salir_partida()
+
+
+def test_lo_que_el_paso_dice_que_esta_en_la_baliza_esta(app_robot):
+	"""Foro: el paso pedía «la pieza de artillería de la base» (en la lista de la B, «Obús M2A1...») y «el nido de
+	ametralladora», que no estaba en la base; y la lista solo tenía los seis vehículos más cercanos. Todo lo que un paso
+	dice que «se llama» de una forma en la lista tiene que salir en ella, también lejos de la base."""
+	import re
+	from juego.interfaz.pantallas_partida import MenuBaliza
+	app = app_robot
+	revisados = 0
+	for d in tutoriales.TUTORIALES:
+		nombres = [n for paso in d["pasos"] for n in re.findall(r"se llama «([^»]+)»", paso[0])]
+		if not nombres:
+			continue
+		j, d = _jugar(app, d["id"])
+		for _ in range(300):
+			app.paso(1 / 30, [])
+			if j.yo.get("vivo"):
+				break
+		assert j.yo.get("vivo"), d["id"]
+		s = j.f.sim.soldados[j.jid]
+		for desvio in (0, 70):                 # en la base y lejos, como quien ha paseado en tanque
+			s.pos = [s.pos[0] + desvio, s.pos[1], s.pos[2]]
+			for _ in range(5):
+				app.paso(1 / 30, [])
+			textos = " | ".join(str(o.texto() if callable(o.texto) else o.texto) for o in MenuBaliza(app, j).opciones)
+			for n in nombres:
+				assert n in textos, (d["id"], desvio, n, textos)
+		revisados += 1
+		j.salir_partida()
+	assert revisados >= 2

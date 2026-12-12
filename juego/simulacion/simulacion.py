@@ -314,7 +314,8 @@ class Simulacion:
 		elif elegido["id"] == "base":
 
 			base = self.mapa.bases[s.equipo]
-			p = self.rng.choice(base["apariciones"])
+			buenas = [q for q in base["apariciones"] if getattr(self.modo, "aparicion_buena", lambda *_: True)(self, s.equipo, q)]
+			p = self.rng.choice(buenas or base["apariciones"])
 			x, y = p[0] + self.rng.uniform(-1.5, 1.5), p[1] + self.rng.uniform(-1.5, 1.5)
 		else:
 			a = self.rng.uniform(0, math.tau)

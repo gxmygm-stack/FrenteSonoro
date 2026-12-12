@@ -393,7 +393,14 @@ class MenuBaliza(Menu):
 				ops.append(Opcion(f"{o['nombre']}, {ayudas.relativa(p, j.rumbo_oyente(), o['pos'], False)}", poner(o["nombre"], o["pos"])))
 		vs = sorted((v for v in j.estado.get("vehiculos", []) if not v.get("destruido") and (v["equipo"] in (mi, "")) and any(a[0] is None for a in v["asientos"])
 					 and v["tipo"] != "portaaviones"), key=lambda v: math.dist(p[:2], v["pos"][:2]))
-		for v in vs[:6]:
+		# Los seis más cercanos, todos los de alrededor (150 m) y el más cercano de cada clase (nido, obús, avión...):
+		# en una base hay más de seis y el que pedía el tutorial se quedaba fuera de la lista (foro, 1.4.7).
+		clases_vistas = set()
+		for n, v in enumerate(vs):
+			clase = datos.tipo_base(v["tipo"])
+			if n >= 6 and math.dist(p[:2], v["pos"][:2]) > 150 and clase in clases_vistas:
+				continue
+			clases_vistas.add(clase)
 			nombre = datos.vehiculos().get(v["tipo"], {}).get("nombre", v["tipo"])
 			vid = v["id"]
 
