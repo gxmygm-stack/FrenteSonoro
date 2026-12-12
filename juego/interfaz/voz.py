@@ -50,6 +50,7 @@ class Voz:
 		self.cola: deque = deque()
 		self.ocupada_hasta = 0.0
 		self.actual = None               # (texto, prioridad, fin, guardar) de lo que se está diciendo
+		self._repetidos: deque = deque(maxlen=20)   # los últimos mensajes ya repetidos tras un corte
 		self.al_hablar = None
 		self.velocidad = 1.0
 		self.cps = RITMOS["rapido"]        # caracteres por segundo del lector (la voz de Windows usa los suyos)
@@ -86,9 +87,10 @@ class Voz:
 		if prioridad >= 4:
 			interrumpir = True
 		if interrumpir or ahora >= self.ocupada_hasta:
-			if interrumpir and prioridad != 3:
-				# Lo cortado se repite solo si lo corta el juego (una emergencia, un aviso); si lo corta una tecla tuya, es
-				# que has decidido pasar a otra cosa: repetirlo luego confundía («Pulsa la Q» cuando ya la habías pulsado).
+			if interrumpir and prioridad >= 4:
+				# Lo cortado se repite solo si lo corta una emergencia del juego («¡Granada!»). Lo que corta una tecla tuya
+				# (el rumbo al girar, el escáner...) no: has decidido pasar a otra cosa, y repetirlo confundía («Pulsa la
+				# Q» cuando ya la habías pulsado, o el paso 1 otra vez con cada flecha, 1.4.7).
 				self._rescatar_cortado(texto, ahora)
 			if interrumpir:
 				self.cola = deque(m for m in self.cola if m[1] >= ahora)   # lo pendiente se dice después, no se tira
@@ -116,6 +118,9 @@ class Voz:
 		a = self.actual
 		if a is None or ahora >= a[2] or a[0] == nuevo or a[1] == 3 or a[1] < 1:
 			return
+		if a[0] in self._repetidos:
+			return                                       # cada mensaje se repite una vez como mucho
+		self._repetidos.append(a[0])
 		if any(m[2] == a[0] for m in self.cola):
 			return
 		caduca = 30.0 if a[1] >= 2 else 8.0
@@ -174,10 +179,12 @@ class Voz:
 		self._hablar(mejor[2], False, mejor[3], mejor[0])
 
 	def retirar(self, texto: str) -> None:
-		"""Quita de la cola un mensaje que ya no vale (la instrucción de un paso del tutorial que ya has cumplido)."""
-		self.cola = deque(m for m in self.cola if m[2] != texto)
-		if self.actual is not None and self.actual[0] == texto:
+		"""Quita lo que ya no vale (la instrucción de un paso del tutorial que ya has cumplido): de la cola, sea el
+		mensaje o una pista que lo contenga, y de lo que se está diciendo, para que un corte no lo haga repetir."""
+		self.cola = deque(m for m in self.cola if texto not in m[2])
+		if self.actual is not None and texto in self.actual[0]:
 			self.actual = None
+		self._repetidos.append(texto)
 
 	def callar(self) -> None:
 		self.cola.clear()

@@ -204,3 +204,23 @@ def test_el_radar_automatico_calla_si_no_hay_nadie():
 	assert dichos == []
 	PantallaJuego._radar(falso)
 	assert dichos and dichos[0].startswith("Sin contactos")
+
+
+def test_el_rumbo_al_girar_no_repite_el_paso():
+	"""Cada flecha dice el rumbo cortando el paso 1: el paso no tiene que volver a sonar con cada flecha (foro, 1.4.7)."""
+	v = _voz()
+	v.decir("Paso 1 de 8: Gira con las flechas izquierda y derecha hasta mirar al este.", False, 2, 30)
+	for _ in range(5):
+		v.decir("noroeste", True, 1)              # respuesta a la flecha, interrumpe con prioridad 1
+	assert not any(m[2].startswith("Paso 1") for m in v.cola)
+
+
+def test_un_mensaje_se_repite_una_vez_como_mucho():
+	v = _voz()
+	v.decir("Objetivo: toma la bandera del puente.", False, 2, 30)
+	v.decir("¡Granada delante!", True, 4)
+	assert sum(m[2].startswith("Objetivo") for m in v.cola) == 1
+	v.ocupada_hasta = 0.0
+	v.actualizar()                                # se repite
+	v.decir("¡Granada detrás!", True, 4)          # y otra emergencia lo vuelve a cortar
+	assert not any(m[2].startswith("Objetivo") for m in v.cola)

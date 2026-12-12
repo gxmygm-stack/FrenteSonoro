@@ -462,9 +462,10 @@ class Tutorial:
 		except Exception:
 			hecho = False
 		if hecho:
-			if self._pendiente is not None:
-				j.app.voz.retirar(self._pendiente)   # ya cumplido: si aún esperaba en la cola, no se dice
-				self._pendiente = None
+			# Ya cumplido: su instrucción no se dice si aún esperaba, ni se repite si un aviso la corta, ni vuelve en una
+			# pista (antes, en el helicóptero, «¡Suelo! ¡Sube!» cortaba el paso 4 y sonaba después del 5).
+			j.app.voz.retirar(tr("Paso {i} de {n}:").format(i=self.i + 1, n=len(self.d["pasos"])))
+			self._pendiente = None
 			self.i += 1
 			self.base = dict(self.cuenta)
 			self.tiempo_paso = 0.0
