@@ -4,55 +4,55 @@
  "conjuntos": {
   "estandar": {
    "orden": 1,
-   "nombre": {"es": "Estándar", "en": "Standard"},
-   "descripcion": {"es": "Todas las ayudas, todos los vehículos y sin fuego amigo.", "en": "All aids, all vehicles and no friendly fire."},
+   "nombre": {"es": "Estándar", "en": "Standard", "zh": "标准"},
+   "descripcion": {"es": "Todas las ayudas, todos los vehículos y sin fuego amigo.", "en": "All aids, all vehicles and no friendly fire.", "zh": "全部辅助、全部载具，无友军伤害。"},
    "vehiculos": "todos", "fuego_amigo": false, "tickets": null, "reaparicion": null, "heridas": true,
    "ayudas": {"fijacion_blanco": true, "giro_instantaneo": true, "aviso_te_apuntan": true, "aviso_te_han_visto": true, "mapa_visual": true},
    "a_ciegas": false, "chat_voz": true, "voz_enemigos": true, "principiantes": false, "voto_mapa": true, "puntos": 1.0
   },
   "principiantes": {
    "orden": 2,
-   "nombre": {"es": "Principiantes", "en": "Beginners"},
-   "descripcion": {"es": "Servidor acogedor: todas las ayudas, sin fuego amigo, reaparición rápida y más tickets.", "en": "Welcoming server: all aids, no friendly fire, quick respawn and more tickets."},
+   "nombre": {"es": "Principiantes", "en": "Beginners", "zh": "新手"},
+   "descripcion": {"es": "Servidor acogedor: todas las ayudas, sin fuego amigo, reaparición rápida y más tickets.", "en": "Welcoming server: all aids, no friendly fire, quick respawn and more tickets.", "zh": "友好服务器：全部辅助、无友军伤害、快速重生和更多票数。"},
    "tickets": 300, "reaparicion": 4, "principiantes": true, "voz_enemigos": false, "heridas": false
   },
   "asistido": {
    "orden": 3,
-   "nombre": {"es": "Asistido", "en": "Assisted"},
-   "descripcion": {"es": "Todas las ayudas de orientación y de puntería; sin aviones.", "en": "All orientation and aiming aids; no aircraft."},
+   "nombre": {"es": "Asistido", "en": "Assisted", "zh": "辅助"},
+   "descripcion": {"es": "Todas las ayudas de orientación y de puntería; sin aviones.", "en": "All orientation and aiming aids; no aircraft.", "zh": "全部导航与瞄准辅助；无飞机。"},
    "vehiculos": "sin_aviones"
   },
   "competitivo": {
    "orden": 4,
-   "nombre": {"es": "Competitivo", "en": "Competitive"},
-   "descripcion": {"es": "Sin fijación de blanco, sin giro instantáneo y sin aviso de que te apuntan. Fuego amigo.", "en": "No target lock, no instant turn and no aim warning. Friendly fire."},
+   "nombre": {"es": "Competitivo", "en": "Competitive", "zh": "竞技"},
+   "descripcion": {"es": "Sin fijación de blanco, sin giro instantáneo y sin aviso de que te apuntan. Fuego amigo.", "en": "No target lock, no instant turn and no aim warning. Friendly fire.", "zh": "无目标锁定、无瞬间转向、无被瞄准警告。友军伤害开启。"},
    "fuego_amigo": true,
    "ayudas": {"fijacion_blanco": false, "giro_instantaneo": false, "aviso_te_apuntan": false, "aviso_te_han_visto": true, "mapa_visual": true}
   },
   "realista": {
    "orden": 5,
-   "nombre": {"es": "Realista", "en": "Realistic"},
-   "descripcion": {"es": "Sin ayudas de puntería ni avisos, fuego amigo, heridas y reaparición lenta.", "en": "No aiming aids or warnings, friendly fire, wounds and slow respawn."},
+   "nombre": {"es": "Realista", "en": "Realistic", "zh": "写实"},
+   "descripcion": {"es": "Sin ayudas de puntería ni avisos, fuego amigo, heridas y reaparición lenta.", "en": "No aiming aids or warnings, friendly fire, wounds and slow respawn.", "zh": "无瞄准辅助和警告，友军伤害开启，受伤系统开启，重生缓慢。"},
    "fuego_amigo": true, "reaparicion": 15, "heridas": true,
    "ayudas": {"fijacion_blanco": false, "giro_instantaneo": false, "aviso_te_apuntan": false, "aviso_te_han_visto": false, "mapa_visual": false}
   },
   "sin_vehiculos": {
    "orden": 6,
-   "nombre": {"es": "Solo infantería", "en": "Infantry only"},
-   "descripcion": {"es": "Sin ningún vehículo: todo a pie.", "en": "No vehicles at all: everything on foot."},
+   "nombre": {"es": "Solo infantería", "en": "Infantry only", "zh": "仅步兵"},
+   "descripcion": {"es": "Sin ningún vehículo: todo a pie.", "en": "No vehicles at all: everything on foot.", "zh": "没有任何载具：全部步行。"},
    "vehiculos": "solo_infanteria"
   },
   "todos_a_ciegas": {
    "orden": 7,
-   "nombre": {"es": "Todos a ciegas", "en": "Everyone blind"},
-   "descripcion": {"es": "Nadie ve el mapa: solo el oído. Un reto también para quien ve.", "en": "Nobody sees the map: only hearing. A challenge for sighted players too."},
+   "nombre": {"es": "Todos a ciegas", "en": "Everyone blind", "zh": "全员盲视"},
+   "descripcion": {"es": "Nadie ve el mapa: solo el oído. Un reto también para quien ve.", "en": "Nobody sees the map: only hearing. A challenge for sighted players too.", "zh": "谁都看不见地图：只靠听觉。对能看见的人同样是个挑战。"},
    "a_ciegas": true,
    "ayudas": {"fijacion_blanco": true, "giro_instantaneo": true, "aviso_te_apuntan": true, "aviso_te_han_visto": true, "mapa_visual": false}
   },
   "cooperativo": {
    "orden": 8,
-   "nombre": {"es": "Cooperativo", "en": "Co-op"},
-   "descripcion": {"es": "Para jugar juntos contra los bots: todas las ayudas, sin fuego amigo y sin votación de mapa.", "en": "To play together against bots: all aids, no friendly fire and no map vote."},
+   "nombre": {"es": "Cooperativo", "en": "Co-op", "zh": "合作"},
+   "descripcion": {"es": "Para jugar juntos contra los bots: todas las ayudas, sin fuego amigo y sin votación de mapa.", "en": "To play together against bots: all aids, no friendly fire and no map vote.", "zh": "与机器人一起游玩：全部辅助、无友军伤害、无地图投票。"},
    "voto_mapa": false, "voz_enemigos": false
   }
  }

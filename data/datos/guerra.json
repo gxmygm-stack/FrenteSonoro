@@ -3,8 +3,8 @@
  "_ayuda": "Guerra persistente ligera (servidor.bat --guerra id). Cada región tiene un mapa, sus vecinas y su dueño al empezar (A o B). Tras cada partida, si gana el bando que no tiene la región en disputa, la conquista; el estado se guarda en data/servidor/guerra_<id>.json.",
  "frentes": {
   "europa": {
-   "nombre": {"es": "Frente de Europa", "en": "European front"},
-   "bandos": {"A": {"es": "Aliados", "en": "Allies"}, "B": {"es": "Eje", "en": "Axis"}},
+   "nombre": {"es": "Frente de Europa", "en": "European front", "zh": "欧洲战线"},
+   "bandos": {"A": {"es": "Aliados", "en": "Allies", "zh": "盟军"}, "B": {"es": "Eje", "en": "Axis", "zh": "轴心国"}},
    "regiones": [
     {"id": "omaha", "nombre": "Omaha", "mapa": "h_omaha", "vecinas": ["pointe_du_hoc", "carentan"], "dueño": "A"},
     {"id": "pointe_du_hoc", "nombre": "Pointe du Hoc", "mapa": "h_pointe_du_hoc", "vecinas": ["omaha", "sainte_mere"], "dueño": "A"},
@@ -20,8 +20,8 @@
    ]
   },
   "pacifico": {
-   "nombre": {"es": "Frente del Pacífico", "en": "Pacific front"},
-   "bandos": {"A": {"es": "Aliados", "en": "Allies"}, "B": {"es": "Japón", "en": "Japan"}},
+   "nombre": {"es": "Frente del Pacífico", "en": "Pacific front", "zh": "太平洋战线"},
+   "bandos": {"A": {"es": "Aliados", "en": "Allies", "zh": "盟军"}, "B": {"es": "Japón", "en": "Japan", "zh": "日本"}},
    "regiones": [
     {"id": "pearl_harbor", "nombre": "Pearl Harbor", "mapa": "h_pearl_harbor", "vecinas": ["guadalcanal"], "dueño": "A"},
     {"id": "guadalcanal", "nombre": "Guadalcanal", "mapa": "h_guadalcanal", "vecinas": ["pearl_harbor", "tarawa", "kokoda"], "dueño": "B"},
