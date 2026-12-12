@@ -45,6 +45,7 @@ Datos del manual de granadas del Ejército de EE. UU. (FM 3-23.30) y de las fich
 - Doce tutoriales numerados y agrupados (a pie, en tierra, en el aire, en el mar y la batalla); al completar uno se dice cuál es el siguiente.
 - Nuevos: «Tus armas y las granadas», «Armas fijas: el nido y el antiaéreo», «Bombardear desde el avión», «Helicópteros: el Huey y el Cobra» (en la guerra de Vietnam) y «El destructor» (empiezas en su puente). Todos con su texto para mando y comprobados con el robot de tutoriales.
 - Los tutoriales pueden elegir los ejércitos («naciones»), empezar a bordo de un vehículo («empieza_en») y reponer las granadas («reponer_granadas»); los pasos cuentan desde que empiezan (Tutorial.nuevo).
+- Arreglado (foro): el paso de la granada que no llega pedía la diana de 45 metros, que está a un lado de la base y no sale con Tabulador (solo se eligen blancos de delante). Ahora es la de 60 metros, que está delante, y el paso dice cómo acercarse: encararla con la T, avanzar con la W y volver a elegirla hasta oír «a tiro de granada».
 
 ### Helicóptero
 

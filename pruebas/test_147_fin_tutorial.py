@@ -62,3 +62,24 @@ def test_la_pausa_de_un_tutorial_lleva_a_la_lista(app_robot):
 	textos = [str(o.texto) for o in app.pila[-1].opciones]
 	assert textos.index("Volver a los tutoriales") == textos.index("Abandonar la partida") - 1
 	j.salir_partida()
+
+
+def test_las_dianas_que_pide_el_tutorial_salen_con_tabulador(app_robot):
+	"""Foro: el paso pedía la diana de 45 metros, que está a un lado y el Tabulador no la elige (solo blancos de delante).
+	Las que nombra cada paso tienen que estar entre las que se eligen nada más aparecer."""
+	import re
+	app = app_robot
+	for tid in ("combate", "armas"):
+		j, d = _jugar(app, tid)
+		for _ in range(300):
+			app.paso(1 / 30, [])
+			if j.yo.get("vivo"):
+				break
+		assert j.yo.get("vivo"), tid
+		for _ in range(10):
+			app.paso(1 / 30, [])
+		nombres = " | ".join(c[1].get("nombre", "") for c in j._candidatos())
+		for paso in d["pasos"]:
+			for m in re.findall(r"diana de (\d+) metros", paso[0]):
+				assert f"Diana a {m} metros" in nombres, (tid, m, nombres)
+		j.salir_partida()

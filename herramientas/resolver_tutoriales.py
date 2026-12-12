@@ -233,7 +233,7 @@ def resolver(r, tid) -> tuple[bool, str]:
 				r.frames(200)                            # que estalle antes la granada anterior (el robot se teletransporta)
 				if i == 5:
 					r.tecla(K.K_z); r.frames(20)
-				metros = {3: "15", 4: "45", 5: "15"}[i]
+				metros = {3: "15", 4: "60", 5: "15"}[i]
 				dianas = [o for o in j.f.sim.objetivos.values() if o.tipo == "diana" and metros + " " in o.nombre]
 
 				def a_la_vista(distancia):
@@ -256,10 +256,10 @@ def resolver(r, tid) -> tuple[bool, str]:
 					return False
 
 				if i == 4:
-					if a_la_vista(44.0):
-						r.tecla(K.K_g); r.frames(5)      # desde 44 metros no llega: se avisa y no se gasta
+					if a_la_vista(58.0):
+						r.tecla(K.K_g); r.frames(5)      # desde 58 metros no llega: se avisa y no se gasta
 					if not any("Fuera de tiro" in x for x in r.app.voz.registro):
-						return False, "no avisó de que la diana de 45 metros está fuera de tiro: " + repr([(o.id, o.destruido, j.mapa.vision(j.oyente(), o.pos), round(j.rumbo_local), j.f.sim.soldados[j.jid].rumbo, [c[1]["id"] for c in j._candidatos()]) for o in dianas])
+						return False, "no avisó de que la diana de 60 metros está fuera de tiro: " + repr([(o.id, o.destruido, j.mapa.vision(j.oyente(), o.pos), round(j.rumbo_local), j.f.sim.soldados[j.jid].rumbo, [c[1]["id"] for c in j._candidatos()]) for o in dianas])
 				lejos = {3: 12.0, 4: 22.0, 5: 11.0}[i]
 
 				def lanzar(k):
