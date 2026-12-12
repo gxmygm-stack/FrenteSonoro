@@ -2,6 +2,18 @@
 
 Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue la idea de «Keep a Changelog» y las versiones siguen el versionado semántico. Las novedades para jugadores, en lenguaje sencillo, están en data/docs/novedades.html.
 
+## 1.4.6, en preparación
+
+### Los tutoriales con mando (foro: Byron Aguilar)
+
+- Quien juega con mando oye cada paso de los tutoriales con los botones de su mando, con sus nombres (Xbox, PlayStation, Nintendo o por posición) y con los botones que tenga asignados en Opciones, Mando; las palancas y los gatillos siguen el esquema elegido (zurdo, una mano, cruceta). Las acciones que no tienen botón propio se explican con la lista de todas las acciones. Se usa el texto del mando cuando lo último que se ha tocado es el mando, y el del teclado cuando es el teclado (App.con_mando, Mando.t_uso); si alguien cambia a mitad, el paso se repite con el bueno al pedirlo.
+- Todos los pasos se pueden hacer con el mando: cambiar de arma con el botón de siguiente arma cuenta para el paso de «saca la pistola», y girar y frenar el jeep con la palanca cuenta para el paso de conducir.
+- Al empezar un tutorial con mando se dice cómo repetir el paso (botón Vista y cruceta izquierda) y dónde está «Pedir una pista».
+- El asistente de vuelo obedece al mando: cada empujón de la palanca a un lado cambia el rumbo deseado 15 grados y hacia delante o atrás la altura 25 metros, como las flechas; antes, con el asistente puesto, el mando no hacía nada.
+- «Abandonar el cuerpo» elegido en la lista de todas las acciones se hace a la primera (elegirlo ya es la confirmación), y el aviso de «pulsa otra vez F11» no nombra la tecla a quien juega con mando.
+- La ayuda de botones dice que el estado se oye con el botón Vista solo.
+- Pruebas nuevas en pruebas/test_146_mando_tutorial.py.
+
 ## 1.4.5, 2026-12-12
 
 ### Armas con su cadencia y su nombre reales (foro: Def-Leppard y tyrion-lannister)

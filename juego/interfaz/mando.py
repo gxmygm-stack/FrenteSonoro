@@ -80,6 +80,7 @@ class Mando:
 		self._pegado = False             # modificador pegajoso activado
 		self.extra: list = []            # otros mandos abiertos a la vez
 		self.captura = None              # función(botón) mientras se asigna un botón en Opciones
+		self.t_uso = 0.0                 # cuándo se tocó el mando por última vez (los tutoriales hablan del mando si es lo último usado)
 
 		try:
 			from pygame._sdl2 import controller
@@ -213,12 +214,15 @@ class Mando:
 			nombre = EJES_SDL.get(ev.axis)
 			if nombre:
 				self.ejes[nombre] = max(-1.0, min(1.0, ev.value / 32767.0))
+				if abs(self.ejes[nombre]) > 0.5:
+					self.t_uso = time.monotonic()
 			return []
 		if t in (pygame.CONTROLLERBUTTONDOWN, pygame.CONTROLLERBUTTONUP):
 			b = BOTONES_SDL.get(ev.button)
 			if b is None:
 				return []
 			if t == pygame.CONTROLLERBUTTONDOWN:
+				self.t_uso = time.monotonic()
 				self.pulsados.add(b)
 				if self._pegado and b != MODIFICADOR:
 					self.pulsados.add(MODIFICADOR)           # modificador pegajoso: la segunda capa para este botón
@@ -281,6 +285,8 @@ class Mando:
 		try:
 			if aid == "arma_sig":
 				juego.acciones.append("arma_sig")
+				if getattr(juego, "tutorial", None) is not None:
+					juego.tutorial.anotar("arma_sig")  # el paso de cambiar de arma se puede hacer con el mando
 			else:
 				juego._accion(aid, ctx)
 				if aid in ("blanco_sig", "blanco_ant") and ctx != "avion" and self.cfg.obtener("mando.encarar_al_elegir", True):
@@ -318,6 +324,8 @@ class Mando:
 		"""Con qué botones del mando se hace una acción en ese contexto ("" si con ninguno)."""
 		out = [self.nombre_boton(b) for b, a in self.asignacion(contexto if contexto in CONTEXTOS else "pie").items() if a == aid]
 		out += [self.nombre_boton(MODIFICADOR + "+" + b) for b, a in self.asignacion("segunda").items() if a == aid]
+		if aid == "estado" and not self.cfg.obtener("mando.modificador_pegajoso", False):
+			out.append(tr("{v} solo (sin otro botón)").format(v=self.nombre_boton(MODIFICADOR)))
 		return tr(" o ").join(out)
 
 	def texto_asignacion(self, contexto: str) -> list[str]:

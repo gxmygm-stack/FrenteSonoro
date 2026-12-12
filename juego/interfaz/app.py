@@ -392,6 +392,14 @@ class App:
 				self.gancho_flechas.iniciar()        # ve las flechas antes que JAWS (solo mira, las deja pasar)
 		return cache[1]
 
+	def con_mando(self) -> bool:
+		"""¿Se juega con el mando? Hay uno activo y es lo último que se ha tocado (o no se ha tocado nada aún). Los
+		tutoriales y algunos avisos dicen entonces los botones del mando en vez de las teclas."""
+		mando = self.__dict__.get("mando")
+		if mando is None or not mando.activo:
+			return False
+		return mando.t_uso >= self.__dict__.get("t_teclado", 0.0)
+
 	def estado_teclas(self):
 		"""Las teclas pulsadas ahora, contando las que el lector reenvía como pulsaciones sueltas."""
 		from .teclado import EstadoTeclas
@@ -446,6 +454,8 @@ class App:
 						ultimas[ev.key] = ahora
 					consumidas = self.__dict__.setdefault("_teclas_consumidas", set())
 					real = not getattr(ev, "mando", False)
+					if real:
+						self.t_teclado = time.monotonic()
 					if real and ev.key in consumidas:
 						continue                         # repetición de la tecla que acaba de abrir o cerrar una pantalla
 					arriba.tecla(ev)

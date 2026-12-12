@@ -405,7 +405,7 @@ class PantallaJuego(Pantalla):
 	def _accion(self, aid: str, ctx: str) -> None:
 		v = self.mi_vehiculo()
 		if self.tutorial is not None:
-			self.tutorial.usadas.add(aid)
+			self.tutorial.anotar(aid)
 		self.guia.al_accion(aid)                 # repetir_instruccion y pista, y cuenta el uso de las ayudas
 		if self.red.accion(aid, ctx):
 			return
@@ -462,7 +462,10 @@ class PantallaJuego(Pantalla):
 				self.decir(tr("Vuelves a elegir dónde aparecer."))
 			else:
 				self.t_reaparecer = self.t
-				self.decir(tr("Pulsa otra vez F11 para abandonar el cuerpo y volver a aparecer."))
+				if self.app.con_mando() if hasattr(self.app, "con_mando") else False:
+					self.decir(tr("Vuelve a hacerlo para abandonar el cuerpo y volver a aparecer."))
+				else:
+					self.decir(tr("Pulsa otra vez F11 para abandonar el cuerpo y volver a aparecer."))
 		elif aid == "donde":
 			self.decir(self.orient.donde())
 		elif aid == "describir_zona":
@@ -743,7 +746,8 @@ class PantallaJuego(Pantalla):
 		elif ctx == "avion":
 			invertir = self.cfg.obtener("juego.invertir_cabeceo_avion", False)
 			if self.asistente is not None:
-				self._asistente_vuelo(e, gir, cab, fwd, lat, dt)
+				mg, mc, mf, ml = self._mando_asistente(dt)
+				self._asistente_vuelo(e, gir or mg, cab or mc, fwd or mf, lat or ml, dt)
 			else:
 				e.adelante = fwd
 				e.lateral = lat
@@ -2059,6 +2063,20 @@ class PantallaJuego(Pantalla):
 		e.cabeceo = geo.limitar((quiero_cab - v.get("cabeceo", 0)) / 8.0, -1, 1)
 		e.adelante = geo.limitar((vel_obj - abs(v["vel"])) / 6.0, -1, 1)
 		e.lateral = 0.0
+
+	def _mando_asistente(self, dt: float) -> tuple:
+		"""Con el asistente de vuelo, el mando hace lo de las flechas: cada empujón de la palanca de alabeo a un lado cambia el
+		rumbo deseado 15 grados, y hacia delante o atrás la altura 25 metros; la otra palanca sigue siendo acelerador y timón."""
+		mando = getattr(self.app, "mando", None)
+		if mando is None or not mando.activo:
+			return 0.0, 0.0, 0.0, 0.0
+		from .mando import entrada_analogica
+		d = entrada_analogica(mando, "avion", False, bool(self.cfg.obtener("mando.invertir_avion", False)), 0.0, dt)
+		if not d:
+			return 0.0, 0.0, 0.0, 0.0
+		def escalon(v):
+			return (1.0 if v > 0 else -1.0) if abs(v) > 0.6 else 0.0
+		return escalon(d.get("giro", 0.0)), escalon(d.get("cabeceo", 0.0)), d.get("adelante", 0.0), d.get("lateral", 0.0)
 
 	def _asistente_vuelo(self, e: Entrada, gir, cab, fwd, lat, dt) -> None:
 		v = self.mi_vehiculo()

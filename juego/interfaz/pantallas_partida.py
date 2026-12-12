@@ -195,6 +195,8 @@ def menu_acciones(app, juego, ctx: str) -> None:
 		def hacer(aid=a.id):
 			app.quitar(m)
 			try:
+				if aid == "reaparecer":
+					juego.t_reaparecer = juego.t         # elegirla en la lista ya es la confirmación: no hay que elegirla dos veces
 				juego._accion(aid, juego.contexto())
 			except Exception:
 				app.fallo("hacer una acción")

@@ -1,0 +1,112 @@
+"""1.4.6 (foro, Byron Aguilar): los tutoriales hablan del mando a quien juega con mando, todos sus pasos se pueden hacer con
+él, y el asistente de vuelo obedece a las palancas."""
+from types import SimpleNamespace
+
+import pygame
+import pytest
+
+from juego.interfaz import tutoriales
+from juego.interfaz.mando import Mando
+
+
+class _Cfg:
+	def __init__(self, **valores):
+		self.v = dict(valores)
+
+	def obtener(self, clave, defecto=None):
+		return self.v.get(clave, defecto)
+
+	def poner(self, clave, valor):
+		self.v[clave] = valor
+
+
+def _juego(con_mando=True, **opciones):
+	from juego.interfaz.teclado import Teclado
+	app = SimpleNamespace(cfg=_Cfg(**opciones), voz=SimpleNamespace(decir=lambda *a, **k: None), pila=[])
+	mando = Mando(app)
+	mando.control = object()                   # un mando conectado (falso)
+	mando.nombre = "Xbox Wireless Controller"
+	app.mando = mando
+	app.con_mando = lambda: con_mando
+	return SimpleNamespace(app=app, tk=Teclado(app.cfg))
+
+
+def test_todos_los_pasos_tienen_texto_para_mando_y_se_pueden_decir():
+	j = _juego()
+	sin_mando = []
+	for d in tutoriales.TUTORIALES:
+		for i, paso in enumerate(d["pasos"]):
+			if len(paso) < 3:
+				sin_mando.append((d["id"], i))
+				continue
+			txt = tutoriales.texto_mando(j, paso[1])
+			assert txt, (d["id"], i)
+			assert "{" not in txt and "}" not in txt, txt
+	assert sin_mando == [("conquista", 2)]       # «quédate en la zona de captura» no nombra teclas
+
+
+def test_el_paso_dice_los_botones_del_mando_y_si_no_las_teclas():
+	d = next(t for t in tutoriales.TUTORIALES if t["id"] == "movimiento")
+	t = tutoriales.Tutorial(d)
+	t.j = _juego(con_mando=True)
+	texto = t.texto_actual()
+	assert "palanca derecha" in texto and "flechas" not in texto
+	assert "Botón Vista y B te dice el rumbo" in texto           # la brújula, en la segunda capa
+	t.j = _juego(con_mando=False)
+	assert "flechas" in t.texto_actual()
+
+
+def test_con_mando_de_playstation_se_dicen_sus_nombres():
+	j = _juego(**{"mando.nombres": "ps"})
+	assert tutoriales.texto_mando(j, "Agáchate con {agachar}.") == "Agáchate con Círculo."
+	assert "R2" in tutoriales.texto_mando(j, "{gatillo_disparo}")
+
+
+def test_acciones_sin_boton_van_a_la_lista_de_acciones():
+	j = _juego()
+	txt = tutoriales.texto_mando(j, "Saca el equipo con {herramienta}.")
+	assert "lista de acciones" in txt and "Sacar el equipo de tu clase" in txt
+	txt = tutoriales.texto_mando(j, "{reaparecer}")
+	assert "pulsa dos veces" not in txt         # desde la lista se abandona el cuerpo a la primera
+
+
+def test_el_estado_con_vista_solo():
+	j = _juego()
+	assert "solo" in j.app.mando.botones_de("estado", "pie")
+
+
+@pytest.mark.parametrize("esquema, andar, disparo", [("estandar", "la palanca izquierda", "gatillo derecho"),
+													  ("zurdo", "la palanca derecha", "gatillo izquierdo"),
+													  ("digital", "la cruceta", "gatillo derecho")])
+def test_las_palancas_siguen_el_esquema(esquema, andar, disparo):
+	j = _juego(**{"mando.esquema": esquema})
+	p = tutoriales._palancas(j.app.mando)
+	assert p["palanca_andar"] == andar and p["gatillo_disparo"] == disparo
+
+
+def test_cambiar_de_arma_con_el_mando_completa_el_paso():
+	d = next(t for t in tutoriales.TUTORIALES if t["id"] == "combate")
+	cond = d["pasos"][3][-1]
+	t = tutoriales.Tutorial(d)
+	assert not cond(None, t)
+	t.anotar("arma_sig")
+	t.anotar("arma_sig")
+	assert cond(None, t)
+
+
+def test_el_mando_marca_que_se_juega_con_el():
+	j = _juego()
+	m = j.app.mando
+	assert m.t_uso == 0.0
+	m.evento(pygame.event.Event(pygame.CONTROLLERAXISMOTION, axis=0, value=30000))
+	assert m.t_uso > 0.0
+
+
+def test_asistente_de_vuelo_con_la_palanca():
+	from juego.interfaz.juego import PantallaJuego
+	j = _juego()
+	j.app.mando.ejes["lx"] = 1.0
+	j.app.mando.ejes["ly"] = -1.0
+	falso = SimpleNamespace(app=j.app, cfg=j.app.cfg)
+	g, c, f, l = PantallaJuego._mando_asistente(falso, 1 / 30)
+	assert g == 1.0 and c == 1.0                # a la derecha y hacia delante: más rumbo y más altura
