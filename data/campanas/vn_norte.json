@@ -7,11 +7,11 @@
  "nombre": {
   "es": "El largo camino al sur",
   "en": "The Long Road South"
- },
+ , "zh": "南行长路"},
  "descripcion": {
   "es": "Veintidós años de guerra a través de los ojos de un campesino del delta del río Rojo. Tran Van Lam empieza como recluta en Dien Bien Phu en 1954 y termina ante el palacio de la Independencia de Saigón en 1975, después de cruzar el sendero Ho Chi Minh, Ia Drang, Dak To, Khe Sanh, Hue, la colina 937 y An Loc.",
   "en": "Twenty-two years of war through the eyes of a farmer from the Red River delta. Tran Van Lam starts as a recruit at Dien Bien Phu in 1954 and ends in front of the Independence Palace in Saigon in 1975, after crossing the Ho Chi Minh Trail, Ia Drang, Dak To, Khe Sanh, Hue, Hill 937 and An Loc."
- },
+ , "zh": "二十二年的战争，透过红河三角洲一个农民的眼睛：陈文林1954年在奠边府是个新兵，1975年站在西贡独立宫前，其间走过胡志明小道、德浪河谷、达多、溪山、顺化、937高地和安禄。"},
  "personajes": [
   {
    "id": "lam",
@@ -19,7 +19,7 @@
    "descripcion": {
     "es": "Protagonista. Hijo de campesinos de la provincia de Thai Binh. Recluta a los dieciocho años en Dien Bien Phu y capitán a los cuarenta en Saigón. Callado y paciente, lleva un cuaderno escolar con los nombres de todos los compañeros que ha perdido.",
     "en": "Protagonist. Son of farmers from Thai Binh province. A recruit at eighteen at Dien Bien Phu and a captain at forty in Saigon. Quiet and patient, he keeps a school notebook with the names of every comrade he has lost."
-   }
+   , "zh": "主角。太平省农民的儿子。十八岁在奠边府当新兵，四十岁在西贡当上尉。沉默、有耐心，随身带着一本作业本，记着所有失去的战友的名字。"}
   },
   {
    "id": "tuan",
@@ -27,7 +27,7 @@
    "descripcion": {
     "es": "Amigo de Lam desde la primera marcha. Flaco, charlatán y siempre con hambre. Ayudó a subir a mano los cañones de Dien Bien Phu y acabó de jefe de pieza de mortero. Hace reír a todos cuando nadie tiene ganas.",
     "en": "Lam's friend since the first march. Skinny, talkative and always hungry. He helped haul the guns up the hills at Dien Bien Phu by hand and ended up commanding a mortar crew. He makes everyone laugh when nobody feels like it."
-   }
+   , "zh": "从第一次行军起就是林的朋友。瘦、话多、永远饿。曾亲手把奠边府的火炮推上山，后来当上迫击炮班长。谁都没力气笑的时候，他能把大家逗笑。"}
   },
   {
    "id": "hoa",
@@ -35,7 +35,7 @@
    "descripcion": {
     "es": "Maestra de la aldea de Lam y su esposa desde 1958. En 1966 se presenta voluntaria a las brigadas de jóvenes que rellenan cráteres en el sendero Ho Chi Minh. Su voz llega casi siempre en cartas que tardan meses.",
     "en": "The schoolteacher of Lam's village and his wife since 1958. In 1966 she volunteers for the youth brigades that fill bomb craters on the Ho Chi Minh Trail. Her voice arrives almost always in letters that take months."
-   }
+   , "zh": "林所在村子的教师，1958年起成为他的妻子。1966年自愿参加在胡志明小道上填弹坑的青年突击队。她的声音多半写在要走几个月的信里。"}
   },
   {
    "id": "khoa",
@@ -43,7 +43,7 @@
    "descripcion": {
     "es": "Estudiante de matemáticas de Hanói, radiotelegrafista de la compañía desde 1965. Escribe poemas en un diario y hace preguntas que los demás prefieren no hacerse.",
     "en": "A mathematics student from Hanoi and the company's radio operator from 1965. He writes poems in a diary and asks questions the others would rather not ask."
-   }
+   , "zh": "河内数学系学生，1965年起任连里的报务员。在日记里写诗，也提一些别人宁愿不去想的问题。"}
   },
   {
    "id": "mai",
@@ -51,17 +51,17 @@
    "descripcion": {
     "es": "Cirujana del Ejército Popular en los hospitales escondidos de la selva. Opera a la luz de una lámpara de aceite, con el generador de una bicicleta, y no deja que nadie se rinda en su mesa.",
     "en": "A People's Army surgeon in the hidden jungle hospitals. She operates by the light of an oil lamp, with a bicycle generator, and lets no one give up on her table."
-   }
+   , "zh": "人民军外科医生，在丛林里的隐蔽医院工作。在油灯下做手术，用自行车发电机供电，从不让任何人死在她的手术台上。"}
   }
  ],
  "prologo": {
   "es": "Escucha. Lluvia fina sobre un tejado de paja, un búfalo que resopla en el establo y, muy lejos, el tambor de la aldea que llama a reunión. Es el invierno de 1953 en la provincia de Thai Binh, en el delta del río Rojo. Tran Van Lam tiene dieciocho años, las manos agrietadas de plantar arroz y un hatillo con dos camisas, una manta y un puñado de sal.\nSu madre le cose en el forro de la chaqueta una bolsita de arroz tostado. «Para cuando no haya nada», le dice, y no llora delante de él.\nEn la plaza esperan otros muchachos como él. Ninguno ha visto nunca una montaña. Ninguno ha disparado un fusil. Los apuntan en una lista, les dan sandalias hechas con neumáticos viejos y los ponen a caminar hacia el noroeste, siempre de noche, para que no los vean los aviones franceses.\nEn la columna camina a su lado un chico flaco y charlatán, Pham Duc Tuan, que no deja de hablar de su pueblo y de la sopa de su abuela. «Dicen que allí arriba los cañones se suben a mano, Lam. A mano. Yo, que no subo ni el cubo del pozo sin quejarme.»\nLam todavía no sabe que esa marcha durará veintidós años. Que conocerá la selva, el hambre, el trueno de los bombarderos y el silencio de los que no vuelven. Que se casará con la maestra de su aldea y la verá muy pocas veces. Que llevará en un cuaderno los nombres de sus compañeros muertos, para que alguien los recuerde.\nAhora solo oye la lluvia, sus pasos en el barro y la voz de Tuan. Delante, muy lejos, en un valle rodeado de montañas, los franceses han construido una fortaleza. Se llama Dien Bien Phu.",
   "en": "Listen. Fine rain on a thatched roof, a water buffalo snorting in its pen and, far away, the village drum calling people together. It is the winter of 1953 in Thai Binh province, in the Red River delta. Tran Van Lam is eighteen, with hands cracked from planting rice and a bundle holding two shirts, a blanket and a fistful of salt.\nHis mother sews a little pouch of toasted rice into the lining of his jacket. “For when there's nothing else,” she says, and she does not cry in front of him.\nIn the square, other boys like him are waiting. None of them has ever seen a mountain. None of them has ever fired a rifle. Their names go on a list, they are handed sandals cut from old tyres, and they are set walking north-west, always by night, so the French planes won't see them.\nBeside him in the column walks a skinny, talkative boy, Pham Duc Tuan, who never stops talking about his village and his grandmother's soup. “They say up there they carry the guns up the hills by hand, Lam. By hand. And I can't even lift the well bucket without complaining.”\nLam does not know yet that this march will last twenty-two years. That he will come to know the jungle, hunger, the thunder of the bombers and the silence of those who don't come back. That he will marry his village schoolteacher and see her very rarely. That he will carry the names of his dead comrades in a notebook, so that someone remembers them.\nFor now he only hears the rain, his own steps in the mud and Tuan's voice. Ahead, far away, in a valley ringed by mountains, the French have built a fortress. It is called Dien Bien Phu."
- },
+ , "zh": "听。细雨落在茅草屋顶上，牛棚里水牛在喷鼻息，很远的地方，村里的鼓在召集开会。这是1953年冬天，红河三角洲的太平省。陈文林十八岁，双手因为插秧裂了口子，背着一个小包袱，里面两件衬衫、一条毯子、一把盐。\n母亲在他外套衬里缝了一小袋炒米。“没东西吃的时候用。”她说，没有当着他的面哭。\n广场上等着别的和他一样的年轻人。谁都没见过山。谁都没开过枪。有人把他们记上名单，发给他们用旧轮胎做的凉鞋，让他们朝西北走，总是夜里走，免得被法国飞机看见。\n队伍里走在他身边的是个瘦瘦的话篓子，范文俊，嘴不停地说着自己的村子和他奶奶做的汤。“听说那边的炮都是靠人推上去的，林。靠人。我连井里的桶都懒得提。”\n林还不知道，这次行军会持续二十二年。不知道他会认识丛林、饥饿、轰炸机的雷鸣，和不归者的沉默。不知道他会娶村里的教师，却很少见到她。不知道他会在一个本子里记下死去战友的名字，好让有人记得他们。\n现在他只听见雨、自己踩在泥里的脚步，还有俊的声音。前方很远的地方，在一个群山环绕的谷地里，法国人建了一座要塞。它叫奠边府。"},
  "epilogo": {
   "es": "Escucha. Una tarde de mayo de 1975, en la estación de Hanói, silban las locomotoras y la gente se empuja en los andenes buscando una cara conocida. Hay flores, hay gritos de alegría y hay madres que preguntan nombres en voz baja y reciben silencios.\nTran Van Lam baja del tren con el uniforme gastado y una mochila casi vacía. Tiene cuarenta años y el pelo gris en las sienes. En el andén, Nguyen Thi Hoa lo mira un momento sin reconocerlo, y luego sí. No se abrazan enseguida. Se cogen de las manos, como dos personas que temen que el otro vuelva a desaparecer.\n«Has tardado», dice ella.\n«El camino era largo», contesta él.\nEsa noche, en la aldea, Lam abre el cuaderno donde ha ido apuntando nombres durante veintidós años. El primero es el de su jefe de sección en Béatrice. Uno de los últimos dice: Pham Duc Tuan, colina 937. Le Minh Khoa los lee en voz alta, despacio, y la doctora Vu Thi Mai, que ha venido con ellos, enciende una varilla de incienso por cada página.\nLa guerra se llevó a más de un millón de combatientes del Norte y del Frente, a cientos de miles de soldados del Sur, a cerca de sesenta mil estadounidenses y a tantos civiles que nadie sabrá nunca la cifra exacta. Ese mismo mes, en el Sur, muchas familias empezaban el exilio o veían a sus hombres partir hacia los campos de reeducación. Todavía hoy, familias de todos los bandos siguen buscando a sus desaparecidos.\nLam cierra el cuaderno. Fuera croan las ranas en los arrozales, igual que cuando tenía dieciocho años. Hoa le pone la mano en el hombro.\n«Ahora, a vivir», le dice. «También por ellos.»\nAsí termina El largo camino al sur.",
   "en": "Listen. One afternoon in May 1975, at Hanoi station, locomotives whistle and people push along the platforms looking for a familiar face. There are flowers, there are shouts of joy, and there are mothers who quietly ask for names and are answered with silence.\nTran Van Lam steps down from the train in a worn uniform with an almost empty pack. He is forty and grey at the temples. On the platform, Nguyen Thi Hoa looks at him for a moment without recognising him, and then she does. They do not embrace straight away. They hold hands, like two people afraid the other might disappear again.\n“You took your time,” she says.\n“It was a long road,” he answers.\nThat night, in the village, Lam opens the notebook in which he has been writing names for twenty-two years. The first is his section leader's at Béatrice. One of the last reads: Pham Duc Tuan, Hill 937. Le Minh Khoa reads them aloud, slowly, and Doctor Vu Thi Mai, who has come with them, lights a stick of incense for each page.\nThe war took more than a million fighters of the North and the Front, hundreds of thousands of Southern soldiers, nearly sixty thousand Americans, and so many civilians that no one will ever know the exact number. That same month, in the South, many families were beginning exile or watching their men leave for re-education camps. Even today, families on every side are still searching for their missing.\nLam closes the notebook. Outside, the frogs are croaking in the paddies, just as they did when he was eighteen. Hoa rests her hand on his shoulder.\n“Now we live,” she says. “For them too.”\nSo ends The Long Road South."
- },
+ , "zh": "听。1975年5月的一个下午，河内火车站，机车鸣笛，人们在月台上挤来挤去，寻找一张熟悉的脸。有花，有欢呼，也有母亲低声念着名字，得到的却是沉默。\n陈文林穿着磨旧的军装，背着一个几乎空了的背包走下火车。他四十岁，鬓角已白。月台上，阮氏花看了他一会儿，没认出来，然后认出来了。他们没有立刻拥抱。他们握住彼此的手，像两个害怕对方又会消失的人。\n“你回来得太晚了。”她说。\n“路太长了。”他回答。\n那晚，在村里，林打开那本记了二十二年名字的本子。第一个是他贝阿特丽斯阵地的班长。最后几个里有：范文俊，937高地。黎明科慢慢地大声念出来，和他们一起来的武氏梅医生每念一页就点一炷香。\n这场战争夺走了北方和民族解放阵线一百多万战士、南越数十万士兵、近六万美国人的生命，还有不计其数的平民，谁也不会知道确切数字。同一个月，在南方，许多家庭开始流亡，或者看着家里的男人被送往再教育营。直到今天，各方的家庭仍在寻找失踪的亲人。\n林合上本子。外面，稻田里青蛙在叫，和他十八岁时一样。花把手放在他肩上。\n“现在，好好活。”她说，“也为了他们。”\n《南行长路》就这样结束了。"},
  "misiones": [
   {
    "formato": 1,
@@ -69,7 +69,7 @@
    "nombre": {
     "es": "La colina de Béatrice",
     "en": "The Hill Called Béatrice"
-   },
+   , "zh": "贝阿特丽斯高地"},
    "plantilla": "asalto",
    "mapa": "v_dien_bien_phu",
    "ficha_mapa": {
@@ -151,21 +151,21 @@
    "briefing": {
     "es": "13 de marzo de 1954, al atardecer. La división 312 del Viet Minh abre la batalla de Dien Bien Phu con el asalto al puesto francés de Béatrice, en la colina Him Lam. Cuando calle la artillería, sal de las trincheras, toma una a una las posiciones francesas y aguanta en la última. Escucha las ametralladoras de los fortines: no corras en línea recta hacia ellas.",
     "en": "The thirteenth of March, 1954, at dusk. The Viet Minh 312th Division opens the battle of Dien Bien Phu by storming the French strongpoint Béatrice, on Him Lam hill. When the artillery falls silent, leave the trenches, take the French positions one by one and hold the last. Listen for the machine guns in the blockhouses: never run straight at them."
-   },
+   , "zh": "1954年3月13日黄昏。越盟第312师强攻兴兰高地上的法军贝阿特丽斯据点，拉开奠边府战役。炮火停下后，钻出战壕，逐一夺取法军阵地，守住最后一处。注意碉堡里的机枪：不要直线冲过去。"},
    "hora": "atardecer",
    "clima": "despejado",
    "capitulo": {
     "es": "Capítulo 1",
     "en": "Chapter 1"
-   },
+   , "zh": "第一章"},
    "narracion_inicio": {
     "es": "Cinco de la tarde del 13 de marzo de 1954. Durante semanas solo se ha oído el roce de las palas y el crujido de las cuerdas con las que cientos de hombres subían los cañones por las laderas. Ahora, de golpe, la montaña entera ruge. Los cañones de 105 salen de sus refugios, disparan y vuelven a esconderse. Abajo, en la colina de Béatrice, la tierra salta en columnas de humo.\nLam está tumbado en la trinchera de aproximación, con la cara contra la tierra seca. Cuenta los segundos entre los estampidos y los golpes de su propio corazón.\nTuan le da un codazo. «¿Lo oyes? Esos son los cañones que subimos nosotros. Que nadie vuelva a decir que no sirvo para nada.»\nEl jefe de sección, un hombre mayor que ya combatió en la frontera china, pasa agachado por detrás. «Cuando calle la artillería, corred hasta las alambradas. Los zapadores abrirán paso con los tubos de explosivo. No os paréis a mirar a nadie, ni siquiera a los nuestros. Los sanitarios vienen detrás.»\nLam aprieta el fusil, un viejo Mosin que pesa más que su miedo. La luz se pone naranja sobre las montañas. Entonces suena el silbato.",
     "en": "Five in the afternoon, the thirteenth of March, 1954. For weeks the only sounds have been the scrape of shovels and the creak of the ropes as hundreds of men hauled the guns up the slopes. Now, all at once, the whole mountain roars. The 105 millimetre guns roll out of their shelters, fire, and roll back into hiding. Below, on the hill the French call Béatrice, the earth leaps up in columns of smoke.\nLam lies in the approach trench, his face pressed to the dry earth. He counts the seconds between the blasts and the beats of his own heart.\nTuan nudges him. “Hear that? Those are the guns we carried up. Nobody can say I'm good for nothing now.”\nThe section leader, an older man who fought on the Chinese border, passes behind them, crouching. “When the artillery stops, run for the wire. The sappers will blow a path with the explosive tubes. Don't stop to look at anyone, not even our own. The medics are coming behind.”\nLam grips his rifle, an old Mosin that weighs more than his fear. The light turns orange over the mountains. Then the whistle blows."
-   },
+   , "zh": "1954年3月13日下午五点。几个星期以来，只听得见铁锹的摩擦声，和几百人用绳索把火炮拉上山坡时绳子的吱嘎声。现在，整座山突然咆哮起来。105毫米炮从掩体里推出，开火，又藏回去。山下，贝阿特丽斯高地上，泥土夹着烟柱腾起。\n林趴在接近壕里，脸贴着干土。他数着炮响和自己心跳之间的秒数。\n俊用胳膊肘碰他。“听见没？那就是我们推上来的炮。以后谁也别再说我没用。”\n班长是个在中国边境打过仗的老兵，弯着腰从后面过来。“炮一停，就冲向铁丝网。工兵会用爆破筒开路。别停下来看任何人，哪怕是自己人。卫生员跟在后面。”\n林握紧步枪，一支比他的恐惧还重的老莫辛纳甘。山上的光变成橘色。然后哨声响了。"},
    "narracion_fin": {
     "es": "Pasada la medianoche, Béatrice ha caído. En las trincheras se oyen gemidos de los dos bandos, y los sanitarios van y vienen con linternas tapadas con la mano. Lam se sienta en un cráter y descubre que le tiemblan las manos. Tuan le pasa la cantimplora sin decir nada.\nMás tarde, a la luz de una vela, Lam abre un cuaderno escolar y escribe el primer nombre: el de su jefe de sección. No sabe todavía que la lista será muy larga.",
     "en": "Past midnight, Béatrice has fallen. Groans rise from the trenches on both sides, and the medics come and go with their torches shaded by a hand. Lam sits down in a crater and finds that his hands are shaking. Tuan passes him the canteen without a word.\nLater, by candlelight, Lam opens a school notebook and writes the first name: his section leader's. He does not know yet that the list will be very long."
-   }
+   , "zh": "过了午夜，贝阿特丽斯陷落。战壕里传来双方的呻吟，卫生员用手遮着手电来来去去。林坐在一个弹坑里，发现自己的手在抖。俊什么也没说，把水壶递给他。\n后来，在烛光下，林打开一本作业本，写下第一个名字：他的班长。他还不知道，这份名单会很长。"}
   },
   {
    "formato": 1,
@@ -173,7 +173,7 @@
    "nombre": {
     "es": "La noche de la mina",
     "en": "The Night of the Mine"
-   },
+   , "zh": "地雷之夜"},
    "plantilla": "sabotaje",
    "mapa": "v_dien_bien_phu",
    "ficha_mapa": {
@@ -255,21 +255,21 @@
    "briefing": {
     "es": "Noche del 6 de mayo de 1954, bajo la lluvia del monzón. Mientras estalla la mina bajo la colina A1 y empieza el último asalto, tu sección debe cruzar las líneas francesas, llegar al centro del valle y volar un depósito de munición. Después, vuelve a tus trincheras. La lluvia tapa tus pasos, pero también los de las patrullas enemigas.",
     "en": "The night of the sixth of May, 1954, in the monsoon rain. As the mine under Hill A1 goes off and the final assault begins, your section must slip through the French lines, reach the centre of the valley and blow up an ammunition dump. Then make your way back to your own trenches. The rain hides your footsteps, but it hides the enemy patrols' too."
-   },
+   , "zh": "1954年5月6日夜，季风暴雨中。A1高地下的地雷引爆、最后总攻开始时，你的排要穿过法军防线，抵达谷地中央，炸毁一座弹药库。然后返回自己的战壕。雨会盖住你的脚步，也会盖住敌方巡逻队的。"},
    "hora": "noche",
    "clima": "lluvia",
    "capitulo": {
     "es": "Capítulo 2",
     "en": "Chapter 2"
-   },
+   , "zh": "第二章"},
    "narracion_inicio": {
     "es": "Lluvia. Desde abril no ha dejado de llover y las trincheras son canales de barro que llegan a las rodillas. Por encima, invisibles entre las nubes, zumban los aviones de transporte franceses. Se oye el chasquido de los paracaídas al abrirse. Muchos caen del lado equivocado, y los hombres de Lam ya fuman tabaco francés y comen queso en lata.\nEs la noche del 6 de mayo de 1954. Lleva casi dos meses en este valle. Ha aprendido a cavar en silencio, a dormir de pie y a distinguir por el silbido si un proyectil va a caer cerca.\nTuan chapotea a su lado. «Dicen que los de la 316 llevan semanas cavando un túnel bajo la colina A1. Que han metido allí una tonelada de explosivo. Una tonelada, Lam. Cuando estalle, se va a oír en Hanói.»\nEl comisario de la compañía reúne a la sección bajo un plástico. «Esta noche, cuando estalle la mina, todo el frente ataca a la vez. Nosotros no vamos a la colina. Vamos al depósito de munición francés junto al río. Entráis, lo voláis y volvéis. Nada más.»\nLam se ata las sandalias y comprueba las cargas. El agua le corre por la nuca.",
     "en": "Rain. It has not stopped raining since April, and the trenches are channels of knee-deep mud. Overhead, invisible in the clouds, French transport planes drone past. You hear the crack of parachutes opening. Many land on the wrong side, and Lam's men are already smoking French tobacco and eating tinned cheese.\nIt is the night of the sixth of May, 1954. He has spent nearly two months in this valley. He has learned to dig in silence, to sleep standing up, and to tell from the whistle whether a shell will land close.\nTuan splashes along beside him. “They say the 316th have been digging a tunnel under Hill A1 for weeks. That they've packed a ton of explosive in there. A ton, Lam. When it goes off, they'll hear it in Hanoi.”\nThe company's political officer gathers the section under a plastic sheet. “Tonight, when the mine goes off, the whole front attacks at once. We are not going to the hill. We are going to the French ammunition dump by the river. You go in, you blow it, you come back. That is all.”\nLam ties his sandals and checks the charges. Water runs down the back of his neck."
-   },
+   , "zh": "雨。从四月起就没停过，战壕成了齐膝的泥水渠。头顶云层里，法国运输机在嗡嗡作响。能听见降落伞张开的噗响。许多物资落到了错误的一侧，林的士兵已经抽上法国香烟，吃上罐头奶酪了。\n这是1954年5月6日夜。他在这个谷地待了快两个月。他学会了无声挖掘、站着睡觉，也学会了凭呼啸声判断炮弹会不会落在附近。\n俊在他旁边趟着泥水。“听说316师的人在A1高地下面挖了好几个星期的坑道。往里塞了一吨炸药。一吨，林。炸起来河内都听得见。”\n连指导员把排集合在一块塑料布下。“今晚地雷一响，全线同时进攻。我们不去高地。我们去河边法军的弹药库。进去，炸掉，回来。就这些。”\n林系好凉鞋，检查炸药。水顺着他的后颈往下流。"},
    "narracion_fin": {
     "es": "El 7 de mayo, al caer la tarde, el valle se queda en silencio por primera vez en cincuenta y cinco días. En el cuartel de De Castries asoman trapos blancos. Lam ve pasar en fila a los prisioneros: legionarios, marroquíes, vietnamitas del otro bando, todos cubiertos de barro y con la mirada perdida. Un herido le pide agua en francés. Lam le da su cantimplora.\nSon más de once mil. Muchos no sobrevivirán a la larga marcha hacia los campos. Lam no lo sabe aún. Solo sabe que, por esta noche, nadie va a disparar.",
     "en": "On the seventh of May, as evening falls, the valley goes quiet for the first time in fifty-five days. White rags appear at De Castries' headquarters. Lam watches the prisoners file past: legionnaires, Moroccans, Vietnamese from the other side, all caked in mud and staring at nothing. A wounded man asks him for water in French. Lam gives him his canteen.\nThere are more than eleven thousand of them. Many will not survive the long march to the camps. Lam does not know that yet. He only knows that tonight, no one is going to shoot."
-   }
+   , "zh": "5月7日傍晚，谷地五十五天来第一次安静下来。德卡斯特里的指挥所里伸出白布。林看着俘虏列队走过：外籍军团、摩洛哥人、另一边的越南人，个个满身泥浆，目光茫然。一名伤员用法语向他要水。林把自己的水壶递给他。\n俘虏有一万一千多人。许多人活不过通往战俘营的长途行军。林还不知道。他只知道，今晚不会再有人开枪。"}
   },
   {
    "formato": 1,
@@ -277,7 +277,7 @@
    "nombre": {
     "es": "Las antenas de la montaña",
     "en": "The Antennas on the Mountain"
-   },
+   , "zh": "山上的天线"},
    "plantilla": "infiltracion",
    "mapa": "v_ho_chi_minh",
    "ficha_mapa": {
@@ -357,21 +357,21 @@
    "briefing": {
     "es": "Octubre de 1965, en el sendero Ho Chi Minh, en Laos. Un puesto enemigo con antenas de radio guía a los aviones contra las columnas que bajan al sur. Avanza de noche bajo la lluvia por la selva, llega a la zona indicada, destruye el puesto de radio y aguanta hasta que tu sección pueda retirarse. Escucha los motores en el cielo: si se acercan, busca cobertura bajo los árboles.",
     "en": "October 1965, on the Ho Chi Minh Trail in Laos. An enemy post with radio antennas is guiding aircraft onto the columns heading south. Move by night through the jungle in the rain, reach the marked area, destroy the radio post and hold out until your section can pull back. Listen for engines overhead: if they come close, take cover under the trees."
-   },
+   , "zh": "1965年10月，老挝境内的胡志明小道。一个带无线电天线的敌军哨所在引导飞机攻击南下的队伍。雨夜沿丛林推进，抵达指定区域，摧毁电台哨所，坚持到你的排能够撤离。听天上的发动机：它们靠近时就到树下隐蔽。"},
    "hora": "noche",
    "clima": "lluvia",
    "capitulo": {
     "es": "Capítulo 3",
     "en": "Chapter 3"
-   },
+   , "zh": "第三章"},
    "narracion_inicio": {
     "es": "Pasos. Cientos de pasos en el barro, en fila, sin una palabra. Crujen las mochilas, cruje el bambú, y de vez en cuando alguien resbala y ahoga una maldición. Es octubre de 1965, en la cordillera de Truong Son, en Laos. Hace once años de Dien Bien Phu.\nTran Van Lam es sargento en el regimiento 66 y lleva dos meses caminando hacia el sur por el sendero. Le han caído las uñas de los pies y dos de sus hombres se han quedado atrás, temblando de malaria, en una estación de paso.\nA su lado camina el nuevo radiotelegrafista, Le Minh Khoa, un estudiante de Hanói con gafas sujetas con un cordel. «Sargento, ¿sabe cuántos pasos hay hasta las tierras altas? Lo he calculado. Unos dos millones.»\n«Pues no los cuentes en voz alta», responde Tuan desde atrás.\nEn el bolsillo del pecho, Lam guarda la última carta de Hoa: «En la escuela me preguntan por ti. Les digo que caminas mucho.»\nEsta noche, el jefe de compañía trae una noticia. En un monte junto al vado hay un puesto enemigo con antenas. Desde allí guían a los aviones contra las columnas. Hay que destruirlo.",
     "en": "Footsteps. Hundreds of footsteps in the mud, in single file, without a word. Packs creak, bamboo creaks, and now and then someone slips and swallows a curse. It is October 1965, in the Truong Son range, in Laos. Eleven years have passed since Dien Bien Phu.\nTran Van Lam is a sergeant in the 66th Regiment, and he has been walking south down the trail for two months. His toenails have fallen off, and two of his men were left behind at a way station, shaking with malaria.\nBeside him walks the new radio operator, Le Minh Khoa, a student from Hanoi whose glasses are tied on with string. “Sergeant, do you know how many steps it is to the Highlands? I worked it out. About two million.”\n“Then don't count them out loud,” Tuan calls from behind.\nIn his breast pocket, Lam keeps Hoa's last letter: “At school they ask me about you. I tell them you are doing a lot of walking.”\nTonight the company commander brings news. On a hill by the ford there is an enemy post with antennas. From there they guide the planes onto the columns. It has to be destroyed."
-   },
+   , "zh": "脚步。几百双脚踩在泥里，成单列，一声不吭。背包吱嘎，竹子吱嘎，偶尔有人滑倒，把一句脏话咽回去。这是1965年10月，老挝境内的长山山脉。距奠边府已经十一年。\n陈文林是第66团的军士，沿小道向南已经走了两个月。他的脚指甲都掉了，两名部下因疟疾发抖，留在了途中一个驿站。\n走在他身边的是新来的报务员黎明科，一个河内学生，眼镜用绳子绑着。“军士，您知道到高原要走多少步吗？我算过。大约两百万步。”\n“那就别大声数。”俊从后面说。\n林胸前的口袋里装着花最近的一封信：“学校里有人问我你在哪儿。我说你走了很多路。”\n今晚，连长带来一个消息。渡口旁的一座山上，有个带天线的敌军哨所。他们从那里引导飞机攻击队伍。必须拔掉它。"},
    "narracion_fin": {
     "es": "Las antenas arden y la lluvia apaga las llamas poco a poco. Al amanecer, la columna cruza el vado sin que llegue ningún avión. Khoa se seca las gafas con la camisa. «Dos millones menos unos cuantos», murmura.\nEn la estación de paso, una muchacha de las brigadas de jóvenes le da a Lam una carta. Es de Hoa. Dice que se ha presentado voluntaria para rellenar cráteres en el sendero. «Así caminaremos por el mismo camino, aunque no nos veamos.»",
     "en": "The antennas burn, and the rain slowly puts out the flames. At dawn the column crosses the ford and no plane comes. Khoa wipes his glasses on his shirt. “Two million, minus a few,” he murmurs.\nAt the way station, a girl from the youth brigades hands Lam a letter. It is from Hoa. She has volunteered to fill bomb craters on the trail. “That way we'll be walking the same road, even if we never see each other.”"
-   }
+   , "zh": "天线烧了起来，雨一点点把火浇灭。天亮时，队伍越过渡口，没有一架飞机来。科用衬衫擦着眼镜。“两百万步，少那么几步。”他嘟囔着。\n在驿站，青年突击队的一个姑娘递给林一封信。是花的。她说她自愿报名去小道上填弹坑。“这样我们就在同一条路上走，虽然见不着面。”"}
   },
   {
    "formato": 1,
@@ -379,7 +379,7 @@
    "nombre": {
     "es": "La hierba alta de Albany",
     "en": "The Tall Grass at Albany"
-   },
+   , "zh": "奥尔巴尼的高草"},
    "plantilla": "emboscada",
    "mapa": "v_ia_drang",
    "ficha_mapa": {
@@ -456,19 +456,19 @@
    "briefing": {
     "es": "17 de noviembre de 1965, cerca de la zona de aterrizaje Albany, en el valle de Ia Drang. Un batallón estadounidense avanza en columna por la hierba alta. Llega a la posición de emboscada, abre fuego por sorpresa desde muy cerca y aguanta su reacción. Pegarte al enemigo es tu mejor protección contra la aviación: no te alejes al descubierto.",
     "en": "The seventeenth of November, 1965, near Landing Zone Albany in the Ia Drang valley. An American battalion is moving in column through the tall grass. Reach the ambush position, open fire by surprise at close range and hold out against their response. Staying close to the enemy is your best protection from air strikes: do not pull back into the open."
-   },
+   , "zh": "1965年11月17日，德浪河谷奥尔巴尼着陆区附近。一个美军营成纵队穿过高草。到达伏击位置，从极近距离突然开火，顶住他们的反应。贴住敌人是你对付航空兵最好的保护：不要脱离到开阔地。"},
    "capitulo": {
     "es": "Capítulo 4",
     "en": "Chapter 4"
-   },
+   , "zh": "第四章"},
    "narracion_inicio": {
     "es": "Un trueno que no viene de las nubes. Desde hace dos días, los bombarderos B-52 vuelan tan alto que no se oyen hasta que la montaña de Chu Pong empieza a temblar. Primero un rumor lejano, luego la tierra que salta bajo el cuerpo, y luego un silencio que zumba en los oídos.\nEs el 17 de noviembre de 1965, en el valle de Ia Drang, en las tierras altas centrales. Hace calor seco. La hierba de elefante es más alta que un hombre y huele a polvo.\nLos estadounidenses han llegado en helicópteros. Durante tres días han combatido en el claro que llaman X-Ray, y muchos compañeros de Lam no han vuelto. Ahora una columna enemiga camina hacia otro claro, más al norte. Van cansados, sin dormir, en fila por la hierba.\nEl jefe de batallón ha dado la orden: agarrarse al cinturón del enemigo. Acercarse tanto que sus aviones y su artillería no puedan disparar sin herir a los suyos.\nKhoa susurra con la boca seca. «Sargento, ¿y si nos ven antes?»\n«No nos verán», dice Lam. «En esta hierba nadie ve a nadie. Por eso hay que oír.»",
     "en": "Thunder that does not come from the clouds. For two days the B-52 bombers have flown so high that you cannot hear them until the Chu Pong mountain begins to shake. First a distant rumble, then the ground jumping under your body, then a silence that rings in your ears.\nIt is the seventeenth of November, 1965, in the Ia Drang valley, in the Central Highlands. The heat is dry. The elephant grass is taller than a man and smells of dust.\nThe Americans came in by helicopter. For three days they fought in the clearing they call X-Ray, and many of Lam's comrades did not come back. Now an enemy column is walking towards another clearing, further north. They are tired, sleepless, strung out in single file through the grass.\nThe battalion commander has given the order: grab the enemy by the belt. Get so close that their planes and artillery cannot fire without hitting their own.\nKhoa whispers with a dry mouth. “Sergeant, what if they see us first?”\n“They won't,” Lam says. “In this grass nobody sees anybody. That's why you have to listen.”"
-   },
+   , "zh": "一声不是从云里来的雷。两天来，B-52轰炸机飞得那么高，直到触芃山开始颤抖才听得见。先是一阵遥远的嗡鸣，然后身下的土地跳起来，接着是一种在耳朵里嗡嗡作响的寂静。\n这是1965年11月17日，中部高原的德浪河谷。干热。象草比人还高，散发着尘土味。\n美国人乘直升机来了。三天来他们在那个叫 X 光的空地上作战，林的许多战友没有回来。现在一支敌军纵队正走向北面另一片空地。他们疲惫、缺觉，成单列走在草里。\n营长下了命令：贴住敌人的腰带。靠得足够近，让他们的飞机和炮兵不敢开火，免得伤到自己人。\n科口干舌燥地低声说：“军士，要是他们先看见我们呢？”\n“他们看不见我们，”林说，“这种草里谁也看不见谁。所以才要用耳朵。”"},
    "narracion_fin": {
     "es": "Al caer la tarde, el combate se deshace en cientos de pequeños combates entre la hierba. Llegan los aviones y el napalm, y el aire huele a gasolina y a tierra quemada. Lam arrastra a Khoa, herido en el brazo, hasta el borde del bosque.\nEntre la hierba ve a un soldado estadounidense muy joven, muerto, con una fotografía caída junto a la mano. Una chica sonriendo delante de una casa de madera. Lam la mira un momento y la deja donde estaba. Esa noche apunta catorce nombres en su cuaderno.",
     "en": "By late afternoon the fight breaks apart into hundreds of small fights in the grass. The planes come, and the napalm, and the air smells of petrol and scorched earth. Lam drags Khoa, wounded in the arm, to the edge of the woods.\nIn the grass he sees a very young American soldier, dead, a photograph fallen beside his hand. A girl smiling in front of a wooden house. Lam looks at it for a moment and leaves it where it lies. That night he writes fourteen names in his notebook."
-   }
+   , "zh": "傍晚，战斗化整为零，变成草丛间几百场小战斗。飞机来了，凝固汽油弹落下，空气里是汽油和烧焦泥土的味道。林把手臂受伤的科拖到树林边缘。\n草里，他看见一名非常年轻的美军士兵，死了，手边落着一张照片。一个姑娘在一座木屋前笑着。林看了一会儿，把照片放回原处。那晚，他在本子上记下十四个名字。"}
   },
   {
    "formato": 1,
@@ -476,7 +476,7 @@
    "nombre": {
     "es": "Los búnkeres de Dak To",
     "en": "The Bunkers of Dak To"
-   },
+   , "zh": "达多的碉堡"},
    "plantilla": "supervivencia",
    "mapa": "v_dak_to",
    "ficha_mapa": {
@@ -547,21 +547,21 @@
    "briefing": {
     "es": "Noviembre de 1967, en las colinas de Dak To. Tu batallón defiende una red de búnkeres en la selva mientras los paracaidistas estadounidenses asaltan las laderas con apoyo de aviación. Aguanta en tus posiciones el tiempo necesario y frena a los asaltantes. La niebla tapa la vista: guíate por las voces y los disparos de los que suben.",
     "en": "November 1967, in the hills around Dak To. Your battalion holds a network of jungle bunkers while American paratroopers assault the slopes with air support. Hold your positions for as long as needed and stop the attackers. The fog blinds everyone: follow the voices and gunfire of the men climbing towards you."
-   },
+   , "zh": "1967年11月，达多的群山。你的营在丛林中守卫一片碉堡网，美军伞兵在航空支援下强攻山坡。在阵地上坚持到必要的时间，遏制进攻者。雾会遮住视线：靠向上推进者的说话声和枪声判断。"},
    "hora": "dia",
    "clima": "niebla",
    "capitulo": {
     "es": "Capítulo 5",
     "en": "Chapter 5"
-   },
+   , "zh": "第五章"},
    "narracion_inicio": {
     "es": "Gotas. La niebla de la mañana se condensa en las hojas de la selva y cae sobre el techo de troncos del búnker, una gota, otra, otra. Dentro huele a tierra mojada, a sudor y a arroz frío. Por la tronera solo se ve blanco.\nEs noviembre de 1967, en las montañas de Kon Tum, cerca de la frontera con Laos y Camboya. Durante meses, el regimiento de Lam ha cavado aquí una red de búnkeres unidos por trincheras, con techos de tres capas de troncos y tierra. Ahora los paracaidistas estadounidenses suben por las laderas, colina tras colina.\nTuan se ha quedado en el Norte, instruyendo reclutas. Lam echa de menos sus bromas. Khoa, ya curado, prueba la radio en un rincón. «Sargento, el batallón dice que aguantemos hasta la noche. Después, retirada hacia la frontera.»\nFuera se oye un rumor que crece. No es la lluvia. Son los aviones.\n«Abajo todos», dice Lam. «Boca abierta, para que no os revienten los oídos.»\nLa tierra salta, el polvo cae del techo, y después, entre los ecos, llegan las voces de los soldados que suben.",
     "en": "Drops. The morning fog gathers on the jungle leaves and falls on the log roof of the bunker, one drop, another, another. Inside it smells of wet earth, sweat and cold rice. Through the firing slit there is only white.\nIt is November 1967, in the mountains of Kon Tum, near the borders with Laos and Cambodia. For months Lam's regiment has dug a network of bunkers here, linked by trenches, with roofs of three layers of logs and earth. Now the American paratroopers are climbing the slopes, hill after hill.\nTuan has stayed in the North, training recruits. Lam misses his jokes. Khoa, healed now, is testing the radio in a corner. “Sergeant, battalion says hold until nightfall. After that, withdraw towards the border.”\nOutside, a rumble grows. It is not rain. It is the planes.\n“Everyone down,” Lam says. “Mouths open, so your eardrums don't burst.”\nThe earth jumps, dust falls from the roof, and then, through the echoes, come the voices of the soldiers climbing."
-   },
+   , "zh": "水滴。晨雾在丛林叶片上凝结，落在碉堡的圆木顶上，一滴，又一滴。里面是湿土、汗水和冷米饭的味道。从射击孔望出去，只有一片白。\n这是1967年11月，昆嵩山区，靠近老挝和柬埔寨边境。几个月来，林的团在这里挖出一片由战壕连接的碉堡网，顶盖铺着三层圆木和泥土。现在，美军伞兵正一座山一座山地往上攻。\n俊留在了北方训练新兵。林想念他的玩笑。已经痊愈的科在角落里试电台。“军士，营里说坚持到晚上。然后向边境撤退。”\n外面传来越来越大的轰鸣。不是雨。是飞机。\n“都下去，”林说，“张开嘴，别让耳朵被震破。”\n大地跳起，尘土从顶上落下，然后，在回声之间，传来向上攀爬的士兵的声音。"},
    "narracion_fin": {
     "es": "Al anochecer llega la orden de retirada. Los hombres salen de los búnkeres arrastrándose y bajan hacia la frontera por senderos que solo ellos conocen, con los heridos en hamacas colgadas de palos de bambú. Lam lleva un trozo de metralla en el costado y no lo dice hasta que se cae.\nSe despierta bajo tierra, a la luz de una lámpara de aceite. Una mujer con bata manchada le sujeta la muñeca. «Soy la doctora Mai. No te muevas. Aún te queda mucha guerra, sargento, y yo no pienso desperdiciar mi hilo.»",
     "en": "At nightfall the order to withdraw arrives. The men crawl out of the bunkers and slip down towards the border along paths only they know, carrying the wounded in hammocks slung from bamboo poles. Lam has a piece of shrapnel in his side and says nothing until he collapses.\nHe wakes underground, by the light of an oil lamp. A woman in a stained gown is holding his wrist. “I'm Doctor Mai. Don't move. You've a lot of war left in you, Sergeant, and I'm not wasting my thread.”"
-   }
+   , "zh": "黄昏时，撤退命令到了。士兵们爬出碉堡，沿着只有他们认得的小路下山去边境，伤员躺在挂在竹竿上的吊床里。林肋部带着一块弹片，一直没说，直到倒下。\n他在地下醒来，油灯的光里。一个白大褂上沾着血的女人握着他的手腕。“我是梅医生。别动。你还有的是仗要打，军士，我可不想浪费我的线。”"}
   },
   {
    "formato": 1,
@@ -569,7 +569,7 @@
    "nombre": {
     "es": "Niebla sobre Khe Sanh",
     "en": "Fog over Khe Sanh"
-   },
+   , "zh": "溪山雾"},
    "plantilla": "asalto",
    "mapa": "v_khe_sanh",
    "ficha_mapa": {
@@ -653,21 +653,21 @@
    "briefing": {
     "es": "Noche del 20 al 21 de enero de 1968, en Khe Sanh. Empieza el cerco de la base de los marines. Avanza con tu compañía entre la niebla, toma una a una las posiciones enemigas y aguanta en la última frente al contraataque. Los morteros de tu bando marcan el ritmo: cuando callen, corre.",
     "en": "The night of the twentieth to the twenty-first of January, 1968, at Khe Sanh. The siege of the Marine base begins. Advance with your company through the fog, take the enemy positions one by one and hold the last against the counter-attack. Your own mortars set the rhythm: when they fall silent, run."
-   },
+   , "zh": "1968年1月20日至21日夜，溪山。陆战队基地的包围战开始。带你的连在雾中推进，逐一夺取敌军阵地，在最后一处顶住反扑。我方的迫击炮控制节奏：它们一停，你就跑。"},
    "hora": "noche",
    "clima": "niebla",
    "capitulo": {
     "es": "Capítulo 6",
     "en": "Chapter 6"
-   },
+   , "zh": "第六章"},
    "narracion_inicio": {
     "es": "Llovizna fría, de esa que en el centro del país llaman crachin. No cae: flota. Moja la ropa sin que se oiga, y la niebla es tan espesa que Lam no ve la mano del hombre que tiene delante.\nEs la medianoche del 20 al 21 de enero de 1968, en las colinas que rodean la base de los marines en Khe Sanh, junto a la frontera de Laos. Después de Dak To y del hospital, a Lam lo han destinado a la división 325. Allí, en una trinchera recién cavada, alguien le ha dado un abrazo que casi le rompe las costillas.\n«¡Lam! ¡Te daba por muerto!» Era Tuan, ahora jefe de una pieza de mortero, más flaco que nunca y con la misma sonrisa. «Me han mandado a cuidar de ti. Bueno, no. Pero cuidaré igual.»\nLlevan semanas cavando trincheras de aproximación hacia las colinas, de noche, como en Dien Bien Phu. Los mayores lo dicen en voz baja: esto se parece demasiado a aquel valle.\nKhoa ajusta la radio. «Hora cero en tres minutos.»\nTuan se aleja hacia sus morteros. «Cuando oigas los míos, corre. Y no me hagas venir a buscarte.»",
     "en": "Cold drizzle, the kind they call crachin in the centre of the country. It doesn't fall: it floats. It soaks your clothes without a sound, and the fog is so thick that Lam cannot see the hand of the man in front of him.\nIt is midnight between the twentieth and twenty-first of January, 1968, in the hills around the Marine base at Khe Sanh, near the Laotian border. After Dak To and the hospital, Lam has been posted to the 325th Division. There, in a freshly dug trench, someone hugged him hard enough to crack his ribs.\n“Lam! I thought you were dead!” It was Tuan, now in charge of a mortar crew, thinner than ever and with the same grin. “They sent me to look after you. Well, no. But I'll do it anyway.”\nFor weeks they have been digging approach trenches towards the hills, at night, just as at Dien Bien Phu. The older men say it quietly: this is too much like that valley.\nKhoa adjusts the radio. “Zero hour in three minutes.”\nTuan heads off towards his mortars. “When you hear mine, run. And don't make me come looking for you.”"
-   },
+   , "zh": "冷毛毛雨，这个国家中部的人叫它克拉钦。它不是落下来：是浮着。浸湿衣服却听不见声音，雾浓得林看不见面前那个人的手。\n这是1968年1月20日至21日午夜，溪山陆战队基地周围的群山，靠近老挝边境。达多和医院之后，林被派到第325师。在那里，一条新挖的战壕里，有人抱住他，差点把他肋骨勒断。\n“林！我以为你死了！”是俊，现在是一个迫击炮班的班长，比从前更瘦，笑容还是老样子。“他们派我来照顾你。好吧，不是。但我照样照顾。”\n几个星期来，他们像在奠边府那样，夜里挖接近壕，一点点逼近山头。年长的人低声说：这里太像那个谷地了。\n科调好电台。“三分钟后零时。”\n俊朝他的迫击炮走去。“听见我的炮响就跑。别让我去找你。”"},
    "narracion_fin": {
     "es": "Al amanecer, un proyectil alcanza el gran depósito de munición de la base. La explosión es tan fuerte que la niebla parece abrirse un instante. Durante horas siguen estallando cajas, como una tormenta que no termina.\nPero la base no cae. Empiezan setenta y siete días de cerco. Los bombarderos vuelven cada pocas horas, y los hombres de Lam aprenden a vivir bajo tierra, a moverse solo de noche y a hablar en susurros, porque dicen que los americanos han sembrado la selva de aparatos que escuchan.",
     "en": "At dawn a shell hits the base's main ammunition dump. The blast is so huge that the fog seems to tear open for a moment. For hours, crates keep exploding, like a storm that will not end.\nBut the base does not fall. Seventy-seven days of siege begin. The bombers return every few hours, and Lam's men learn to live underground, to move only at night and to speak in whispers, because they say the Americans have sown the jungle with devices that listen."
-   }
+   , "zh": "天亮时，一枚炮弹击中了基地的大弹药库。爆炸猛得仿佛雾都裂开了一瞬。箱子接连炸了几个小时，像一场停不下来的暴风雨。\n但基地没有陷落。七十七天的围城开始了。轰炸机每隔几小时就来一次，林的士兵学会在地下生活，只在夜里活动，说话用耳语，因为据说美国人在丛林里撒满了会偷听的装置。"}
   },
   {
    "formato": 1,
@@ -675,7 +675,7 @@
    "nombre": {
     "es": "Las murallas de Hue",
     "en": "The Walls of Hue"
-   },
+   , "zh": "顺化的城墙"},
    "plantilla": "francotirador",
    "mapa": "v_hue",
    "ficha_mapa": {
@@ -763,19 +763,19 @@
    "briefing": {
     "es": "Febrero de 1968, en la Ciudadela de Hue. Los marines estadounidenses y las tropas de Vietnam del Sur avanzan por las calles con carros. Sube a una torre de la muralla y, desde lo alto, frena a los que avanzan hacia tu posición. Dispara solo a soldados enemigos: escucha los motores y las órdenes en inglés para saber por dónde llegan.",
     "en": "February 1968, in the Citadel of Hue. American Marines and South Vietnamese troops are pushing through the streets with tanks. Climb a tower on the wall and, from up high, hold back those advancing on your position. Fire only at enemy soldiers: listen for engines and orders in English to know where they are coming from."
-   },
+   , "zh": "1968年2月，顺化皇城。美国海军陆战队和南越部队在坦克掩护下沿街推进。登上城墙的一座塔楼，从高处遏制向你阵地推进的敌人。只向敌方士兵射击：听发动机和英语口令，判断他们从哪个方向来。"},
    "capitulo": {
     "es": "Capítulo 7",
     "en": "Chapter 7"
-   },
+   , "zh": "第七章"},
    "narracion_inicio": {
     "es": "Campanas que ya nadie toca. El viento mueve las cuerdas de un templo y el bronce suena solo, muy flojo, entre el estruendo de los cañones. Llueve sobre Hue, la antigua ciudad imperial, una lluvia gris y fría que dura ya semanas.\nEs febrero de 1968. En la noche del Tet, el Año Nuevo lunar, las fuerzas del Norte y del Frente tomaron casi toda la ciudad. Ahora los marines estadounidenses y los soldados de Vietnam del Sur la recuperan calle a calle. El regimiento de Lam ha llegado desde Khe Sanh como refuerzo, de noche, por los arrozales inundados.\nLam sube con Khoa a una torre de la muralla de la Ciudadela, sobre una de las puertas. Abajo se oyen motores de carros, gritos en inglés y el golpe seco de los cohetes contra las paredes.\nKhoa mira la ciudad por una grieta. Ha leído poemas sobre el río Perfume desde niño. «Nunca pensé que la vería así», dice. «Aquí vivía gente, sargento. Gente que no tenía nada que ver.»\nLam no responde. Le pasa los cargadores de repuesto del fusil con mira y señala la calle. «Tú cuentas. Yo disparo. Que no pasen de la esquina.»",
     "en": "Bells that no one rings any more. The wind stirs the ropes of a temple, and the bronze sounds by itself, very faintly, beneath the roar of the guns. Rain falls on Hue, the old imperial city, a grey, cold rain that has lasted for weeks.\nIt is February 1968. On the night of Tet, the lunar New Year, the forces of the North and the Front took almost the whole city. Now the American Marines and South Vietnamese soldiers are winning it back street by street. Lam's regiment has come from Khe Sanh as reinforcements, by night, across the flooded paddies.\nLam climbs with Khoa into a tower on the wall of the Citadel, above one of the gates. Below, tank engines growl, voices shout in English and rockets thud against the walls.\nKhoa looks at the city through a crack. He has read poems about the Perfume River since he was a child. “I never thought I'd see it like this,” he says. “People lived here, Sergeant. People who had nothing to do with any of this.”\nLam does not answer. He hands Khoa the scoped rifle's spare clips and points at the street. “You count. I shoot. They don't get past the corner.”"
-   },
+   , "zh": "再没人敲的钟。风吹动寺庙的钟绳，青铜自己响起来，很轻，在炮声中。顺化在下雨，这座古都，一场灰冷的大雨已经下了几个星期。\n这是1968年2月。春节之夜，北方和民族解放阵线的部队拿下了几乎整座城市。现在，美国海军陆战队和南越士兵正在一条街一条街地夺回它。林的团从溪山赶来增援，夜里穿过被水淹没的稻田。\n林和科登上皇城城墙的一座塔楼，在一道城门上方。下面传来坦克发动机、英语喊叫，和火箭弹撞在墙上的闷响。\n科从一道裂缝里望着城市。他从小就读关于香江的诗。“我从没想过会这样看见它，”他说，“这里住过人，军士。跟这一切没关系的人。”\n林没有回答。他把带瞄准镜步枪的备用弹匣递给他，指了指街道。“你数。我打。别让他们过街角。”"},
    "narracion_fin": {
     "es": "En la noche del 24 de febrero, los últimos defensores cruzan el foso y salen de la Ciudadela hacia el oeste. Detrás queda una ciudad en ruinas, con palacios y templos destrozados.\nAños después, Lam conocería toda la verdad de aquel mes. Miles de civiles murieron bajo las bombas y el fuego de todos los bandos. Y más de dos mil vecinos de Hue, funcionarios, maestros, religiosos, gente corriente, fueron ejecutados por las fuerzas del Norte y del Frente y enterrados en fosas. Khoa nunca volvió a escribir un poema sobre el río Perfume.",
     "en": "On the night of the twenty-fourth of February, the last defenders cross the moat and slip out of the Citadel to the west. Behind them lies a city in ruins, its palaces and temples shattered.\nYears later, Lam would learn the whole truth about that month. Thousands of civilians died under the bombs and gunfire of every side. And more than two thousand people of Hue, officials, teachers, clergy, ordinary people, were executed by the forces of the North and the Front and buried in mass graves. Khoa never wrote another poem about the Perfume River."
-   }
+   , "zh": "2月24日夜，最后的守军越过护城河，从皇城向西撤出。身后留下一座废墟之城，宫殿和寺庙尽毁。\n多年以后，林才会知道那个月的全部真相。数千平民死于各方的炸弹和炮火。还有两千多名顺化居民——公务员、教师、宗教人士、普通人——被北方和民族解放阵线的部队处决，埋进尸坑。科再也没有写过关于香江的诗。"}
   },
   {
    "formato": 1,
@@ -783,7 +783,7 @@
    "nombre": {
     "es": "La montaña de la bestia agazapada",
     "en": "The Mountain of the Crouching Beast"
-   },
+   , "zh": "伏兽山"},
    "plantilla": "defensa",
    "mapa": "v_hamburger_hill",
    "ficha_mapa": {
@@ -861,21 +861,21 @@
    "briefing": {
     "es": "18 de mayo de 1969, en la colina 937, en el valle de A Shau. Bajo una tormenta, los paracaidistas de la 101 División Aerotransportada lanzan otro asalto contra los búnkeres de tu regimiento. Defiende tu posición, protege el depósito de munición y abate a los asaltantes. La tormenta tapa los pasos: atento a los disparos que vienen de las crestas.",
     "en": "The eighteenth of May, 1969, on Hill 937 in the A Shau valley. In a thunderstorm, paratroopers of the 101st Airborne Division launch another assault on your regiment's bunkers. Hold your position, protect the ammunition dump and bring down the attackers. The storm drowns out footsteps: listen for gunfire coming from the ridges."
-   },
+   , "zh": "1969年5月18日，阿绍谷937高地。暴风雨中，第101空降师的伞兵又一次向你的团的碉堡发起突击。守住阵地，保护弹药库，击退进攻者。暴风雨会掩盖脚步：注意山脊上传来的枪声。"},
    "hora": "dia",
    "clima": "tormenta",
    "capitulo": {
     "es": "Capítulo 8",
     "en": "Chapter 8"
-   },
+   , "zh": "第八章"},
    "narracion_inicio": {
     "es": "Truenos de verdad, esta vez. La tormenta estalla sobre la montaña y el agua baja por las trincheras como un río rojo. Se mezclan los rayos con las bombas, y ya nadie sabe qué ruido viene del cielo y cuál de los hombres.\nEs el 18 de mayo de 1969, en el valle de A Shau, a menos de dos kilómetros de Laos. Los montañeses llaman a esta cumbre Dong Ap Bia, la montaña de la bestia agazapada. Los mapas enemigos la llaman colina 937. El regimiento 29, el de Lam, la defiende desde hace una semana desde búnkeres excavados entre las raíces.\nLos estadounidenses de la 101 han subido una y otra vez. Una y otra vez los han rechazado. Arriba ya no quedan árboles, solo troncos partidos y barro.\nTuan llega reptando con una caja de proyectiles de mortero. Está cubierto de barro hasta las cejas. «Lam, si salimos de esta, en mi boda bailas tú primero. Es una orden.»\n«Tú no tienes novia.»\n«Detalles.»\nKhoa grita desde la radio. «¡Suben otra vez por la cresta del norte!»\nLam se seca la cara con la manga. «A vuestros puestos.»",
     "en": "Real thunder, this time. The storm breaks over the mountain and water runs down the trenches like a red river. Lightning mixes with bombs, and no one can tell any more which noise comes from the sky and which from men.\nIt is the eighteenth of May, 1969, in the A Shau valley, less than two kilometres from Laos. The mountain people call this summit Dong Ap Bia, the mountain of the crouching beast. The enemy's maps call it Hill 937. Lam's unit, the 29th Regiment, has held it for a week from bunkers dug in among the roots.\nThe Americans of the 101st have climbed again and again. Again and again they have been thrown back. At the top there are no trees left, only splintered trunks and mud.\nTuan crawls up with a box of mortar rounds. He is covered in mud to the eyebrows. “Lam, if we get out of this, you dance first at my wedding. That's an order.”\n“You haven't got a girlfriend.”\n“Details.”\nKhoa shouts from the radio. “They're coming up the north ridge again!”\nLam wipes his face on his sleeve. “To your posts.”"
-   },
+   , "zh": "真正的雷，这一次。暴风雨在山上炸开，水像一条红河顺着战壕往下流。闪电和炸弹混在一起，已经没人分得清哪种响声来自天上，哪种来自人。\n这是1969年5月18日，阿绍谷，距老挝不到两公里。山民把这座山峰叫作 Dong Ap Bia，伏兽山。敌方地图叫它937高地。林的第29团已经在树根间挖出的碉堡里守了一个星期。\n第101师的美军一次又一次攻上来。一次又一次被击退。山上已经没有树，只剩断木和泥。\n俊抱着一箱迫击炮弹爬过来，泥糊到眉毛。“林，要是我们能活着出去，我的婚礼上你先跳。这是命令。”\n“你连女朋友都没有。”\n“细节。”\n科在电台那边喊：“他们又从北面山脊上来了！”\n林用袖子擦脸。“各就各位。”"},
    "narracion_fin": {
     "es": "En la noche del 19 al 20 de mayo, lo que queda del regimiento baja por la ladera oeste hacia Laos. Lam no lleva a Tuan. Un proyectil cayó junto a su mortero al atardecer, y lo enterraron deprisa, bajo la lluvia, con su nombre escrito en un trozo de lata.\nMás tarde sabrán que los estadounidenses llamaron a esta montaña la colina Hamburguesa, y que la abandonaron dos semanas después de tomarla. Lam escribe en su cuaderno: Pham Duc Tuan, colina 937. Después se queda mucho rato mirando la página.",
     "en": "On the night of the nineteenth to the twentieth of May, what is left of the regiment slips down the western slope towards Laos. Lam is not carrying Tuan. A shell landed beside his mortar at dusk, and they buried him quickly, in the rain, with his name scratched on a piece of tin.\nLater they will learn that the Americans called this mountain Hamburger Hill, and that they left it two weeks after taking it. Lam writes in his notebook: Pham Duc Tuan, Hill 937. Then he sits for a long time, looking at the page."
-   }
+   , "zh": "5月19日至20日夜，团里剩下的人沿西坡向老挝撤去。林没能带走俊。傍晚时分，一枚炮弹落在他的迫击炮旁，他们冒着雨匆匆把他埋了，用一块铁皮写上他的名字。\n后来他们才知道，美国人把这座山叫作汉堡山，并在攻占两周后放弃了它。林在本子上写：范文俊，937高地。然后他盯着那一页看了很久。"}
   },
   {
    "formato": 1,
@@ -883,7 +883,7 @@
    "nombre": {
     "es": "Las colinas de la carretera 9",
     "en": "The Hills above Route 9"
-   },
+   , "zh": "9号公路的群山"},
    "plantilla": "golpe_de_mano",
    "mapa": "v_ho_chi_minh",
    "ficha_mapa": {
@@ -969,20 +969,20 @@
    "briefing": {
     "es": "Febrero de 1971, en Laos, durante la ofensiva de Vietnam del Sur contra el sendero. Con un grupo pequeño, entra de noche en una base enemiga en lo alto de una colina, vuela su puesto de radio y elimina a su comandante. Después aguanta hasta que tus hombres se retiren. Muévete agachado y en silencio: si salta la alarma, llegarán refuerzos.",
     "en": "February 1971, in Laos, during the South Vietnamese offensive against the trail. With a small team, get into an enemy hilltop base by night, blow up its radio post and take out its commander. Then hold on until your men have pulled out. Stay low and quiet: if the alarm goes up, reinforcements will come."
-   },
+   , "zh": "1971年2月，老挝，南越进攻小道期间。带一支小分队夜间潜入山顶一座敌军基地，炸毁其电台哨所，干掉其指挥官。然后坚持到你的士兵撤离。弯腰、静默移动：警报一响，增援就会赶到。"},
    "clima": "despejado",
    "capitulo": {
     "es": "Capítulo 9",
     "en": "Chapter 9"
-   },
+   , "zh": "第九章"},
    "narracion_inicio": {
     "es": "Palas. En plena noche, cientos de palas rascan la tierra a la vez, y se oye cómo caen piedras en los cestos. Son las brigadas de jóvenes voluntarios, casi todas muchachas, rellenando los cráteres de la última pasada de los aviones antes de que amanezca.\nEs febrero de 1971, en Laos, junto al sendero. Las tropas de Vietnam del Sur han cruzado la frontera por la carretera 9 para cortar el camino en Tchepone, con helicópteros estadounidenses que las llevan de colina en colina.\nLam es ahora teniente. Al llegar a la estación de paso, una voz le hace detenerse en seco. «¿Has vuelto a perder peso, o es que ya no me reconoces?»\nEs Hoa. Lleva un sombrero de hoja de palma, las manos llenas de ampollas y una pala al hombro. Hace cinco años que no se ven. Hablan una hora, sentados en un tronco. Ella le cuenta lo de Dong Loc: diez compañeras suyas muertas por una bomba mientras rellenaban un cráter. Él le cuenta lo de Tuan.\nLuego suena el silbato. Hoa le aprieta la mano. «Vuelve. No te lo pido. Te lo mando.»\nLam se va con sus hombres hacia la base enemiga de la colina.",
     "en": "Shovels. In the dead of night, hundreds of shovels scrape the earth at once, and you hear stones dropping into baskets. These are the youth volunteer brigades, almost all of them young women, filling in the craters from the last air raid before dawn.\nIt is February 1971, in Laos, beside the trail. South Vietnamese troops have crossed the border along Route 9 to cut the trail at Tchepone, carried from hill to hill by American helicopters.\nLam is a lieutenant now. When he reaches the way station, a voice stops him dead. “Have you lost weight again, or don't you recognise me any more?”\nIt is Hoa. She wears a palm-leaf hat, her hands are covered in blisters and there is a shovel on her shoulder. They have not seen each other for five years. They talk for an hour, sitting on a log. She tells him about Dong Loc: ten of her friends killed by a bomb while filling a crater. He tells her about Tuan.\nThen the whistle blows. Hoa squeezes his hand. “Come back. I'm not asking. I'm ordering.”\nLam leaves with his men for the enemy base on the hill."
-   },
+   , "zh": "铁锹。深夜里，几百把铁锹同时在刮土，能听见石块落进筐里的声音。是青年志愿队，几乎全是姑娘，在天亮前把飞机上一轮轰炸留下的弹坑填平。\n这是1971年2月，老挝，小道旁。南越部队沿9号公路越过边境，企图在车邦切断这条通道，美国直升机把他们一山一山地运送。\n林现在是中尉。到了驿站，一个声音让他猛地停住。“你是又瘦了，还是已经认不出我了？”\n是花。她戴着棕榈叶帽，满手水泡，肩上扛着一把铁锹。五年没见了。他们坐在一截木头上聊了一个小时。她跟他讲同禄的事：十个同伴在填弹坑时被一枚炸弹炸死。他跟她讲俊。\n然后哨声响了。花握紧他的手。“回来。这不是请求。这是命令。”\n林带着士兵向山上的敌军基地出发。"},
    "narracion_fin": {
     "es": "La base de la colina queda en silencio, sin radio y sin mando, y los helicópteros que esa mañana debían reforzarla no encuentran a nadie que les conteste. En las semanas siguientes, las tropas del Sur se retiran hacia la frontera bajo un fuego terrible. Muchos de sus soldados se agarran a los patines de los helicópteros para salir.\nLam vuelve a la estación de paso. Hoa ya se ha ido con su brigada más al sur. En el tronco donde hablaron ha dejado una flor de selva atada con un hilo.",
     "en": "The hilltop base falls silent, with no radio and no command, and the helicopters meant to reinforce it that morning find no one to answer them. In the weeks that follow, the Southern troops withdraw towards the border under terrible fire. Many of their soldiers cling to helicopter skids to get out.\nLam returns to the way station. Hoa has already moved further south with her brigade. On the log where they talked, she has left a jungle flower tied with a thread."
-   }
+   , "zh": "山上的基地陷入沉默，没有电台，也没有指挥，那天早上本该来增援的直升机找不到任何回应。接下来的几周，南越部队在猛烈的火力下向边境撤退。许多士兵抓着直升机的起落架才得以离开。\n林回到驿站。花已经随她的突击队往更南边去了。在他们谈话的那截木头上，她留下一朵用线系着的野花。"}
   },
   {
    "formato": 1,
@@ -990,7 +990,7 @@
    "nombre": {
     "es": "Las ruinas de An Loc",
     "en": "The Ruins of An Loc"
-   },
+   , "zh": "安禄废墟"},
    "plantilla": "contrafrancotirador",
    "mapa": "v_an_loc",
    "ficha_mapa": {
@@ -1067,19 +1067,19 @@
    "briefing": {
     "es": "Abril de 1972, en An Loc, durante la ofensiva de Pascua. Tiradores de Vietnam del Sur escondidos en las ruinas tienen clavada a tu compañía. Encuéntralos por el sonido de sus disparos, neutralízalos y toma su posición. Cada disparo te dice desde dónde tiran: no asomes dos veces por el mismo sitio.",
     "en": "April 1972, in An Loc, during the Easter Offensive. South Vietnamese marksmen hidden in the ruins have your company pinned down. Find them by the sound of their shots, neutralise them and take their position. Every shot tells you where they are firing from: never show yourself twice in the same place."
-   },
+   , "zh": "1972年4月，安禄，复活节攻势期间。藏身废墟的南越射手压制着你的连队。靠枪声找到他们，逐个消灭并占领其阵地。每一声枪响都在告诉你他们从哪里射击：不要在同一个位置探头两次。"},
    "capitulo": {
     "es": "Capítulo 10",
     "en": "Chapter 10"
-   },
+   , "zh": "第十章"},
    "narracion_inicio": {
     "es": "Metal que arde. En la calle principal de An Loc, un carro T-54 echa humo negro con la torreta abierta, y el olor a goma quemada llega hasta el sótano donde se esconde la compañía. Cada pocos minutos, un disparo seco desde algún tejado, y alguien que cae.\nEs abril de 1972, en la provincia de Binh Long, entre plantaciones de caucho, a cien kilómetros al norte de Saigón. La gran ofensiva del Norte ha llegado hasta esta pequeña ciudad. Los carros entraron los primeros, sin infantería, y los soldados del Sur los destruyeron uno a uno con lanzacohetes desde las ventanas.\nLam es capitán. Khoa, su radiotelegrafista de siempre, ya tiene canas a los veintisiete años. «Los del Sur no se van, capitán. Rangers, gente de la provincia, paracaidistas. Defienden su ciudad.»\n«Lo sé», dice Lam. «Por eso hay que tener cuidado.»\nEn el sótano, la doctora Mai venda a un herido con la venda de otro. Ha llegado esta mañana desde el hospital de la plantación. «Tengo diez heridos de bala en la cabeza y el cuello», dice. «Son tiradores, Lam. Están en las ruinas. Encuéntralos, o mañana tendré veinte.»",
     "en": "Burning metal. On An Loc's main street a T-54 tank pours black smoke from its open turret, and the smell of burning rubber reaches the cellar where the company is hiding. Every few minutes there is a single sharp shot from a rooftop, and someone falls.\nIt is April 1972, in Binh Long province, among the rubber plantations a hundred kilometres north of Saigon. The North's great offensive has reached this small town. The tanks went in first, without infantry, and the Southern soldiers destroyed them one by one with rocket launchers from the windows.\nLam is a captain. Khoa, his radio operator as ever, is already grey at twenty-seven. “The Southerners aren't leaving, Captain. Rangers, local militia, paratroopers. They're defending their town.”\n“I know,” says Lam. “That's why we have to be careful.”\nIn the cellar, Doctor Mai is binding one wounded man with another's bandage. She came this morning from the hospital in the plantation. “I have ten men shot in the head and neck,” she says. “Those are marksmen, Lam. They're in the ruins. Find them, or tomorrow I'll have twenty.”"
-   },
+   , "zh": "燃烧的金属。安禄主街上，一辆T-54坦克炮塔敞开，冒着黑烟，烧橡胶的味道一直飘到连队藏身的地下室。每隔几分钟，某处屋顶就传来一声干脆的枪响，然后有人倒下。\n这是1972年4月，平隆省，橡胶园之间，西贡以北一百公里。北方的大攻势打到了这座小城。坦克最先冲进来，没有步兵伴随，南越士兵从窗口用火箭筒把它们一辆辆打掉。\n林是上尉。科，他多年的报务员，二十七岁就有了白发。“南方人不走，上尉。游骑兵、本省部队、伞兵。他们在守自己的城。”\n“我知道，”林说，“所以才要小心。”\n地下室里，梅医生用别人的绷带给一个伤员包扎。她今天早上从种植园医院赶来。“我这儿有十个头部和颈部中弹的伤员，”她说，“是射手，林。他们在废墟里。找到他们，不然明天我就会有二十个。”"},
    "narracion_fin": {
     "es": "Los tiradores callan, pero An Loc no cae. Durante semanas los bombarderos B-52 atacan los alrededores cada hora, y las calles se convierten en un campo de cráteres. En junio, el cerco se rompe.\nUna noche, Lam escucha por la radio de Khoa una emisora del Sur. Una mujer lee los nombres de los defensores muertos, uno tras otro, con la misma voz cansada con la que él lee su cuaderno. Khoa apaga la radio. Ninguno de los dos dice nada.",
     "en": "The marksmen fall silent, but An Loc does not fall. For weeks the B-52 bombers strike around the town every hour, and the streets become a field of craters. In June the siege is broken.\nOne night, on Khoa's radio, Lam hears a Southern station. A woman reads out the names of the fallen defenders, one after another, in the same tired voice he uses to read his notebook. Khoa switches the radio off. Neither of them says a word."
-   }
+   , "zh": "射手们沉默了，但安禄没有陷落。几个星期里，B-52每小时轰炸周边一次，街道变成一片弹坑。六月，包围被打破。\n一天夜里，林在科的电台里听到一家南方电台。一个女人念着阵亡守军的名字，一个接一个，用的正是他念自己本子时那种疲惫的声音。科关掉电台。两个人都没说话。"}
   },
   {
    "formato": 1,
@@ -1087,7 +1087,7 @@
    "nombre": {
     "es": "Las puertas del palacio",
     "en": "The Palace Gates"
-   },
+   , "zh": "宫门"},
    "plantilla": "asalto",
    "mapa": "v_saigon_1975",
    "ficha_mapa": {
@@ -1170,21 +1170,21 @@
    "briefing": {
     "es": "30 de abril de 1975, en Saigón. Las columnas del Norte entran en la ciudad mientras los últimos helicópteros se marchan hacia el mar. Avanza con tu batallón desde el puente de Newport, toma las posiciones que aún defienden las tropas del Sur y aguanta en la última, camino del palacio de la Independencia. Respeta a quien se rinda y a los civiles.",
     "en": "The thirtieth of April, 1975, in Saigon. Northern columns roll into the city as the last helicopters leave for the sea. Advance with your battalion from the Newport bridge, take the positions still held by Southern troops and hold the last, on the road to the Independence Palace. Respect anyone who surrenders, and the civilians."
-   },
+   , "zh": "1975年4月30日，西贡。北方纵队进城，最后一批直升机飞向大海。率你的营从新港桥推进，夺取南越部队仍在防守的阵地，在最后一处顶住，直取独立宫。尊重投降者和平民。"},
    "hora": "dia",
    "clima": "despejado",
    "capitulo": {
     "es": "Capítulo 11",
     "en": "Chapter 11"
-   },
+   , "zh": "第十一章"},
    "narracion_inicio": {
     "es": "Rotores. Por encima de Saigón, los helicópteros van y vienen hacia el mar desde antes del amanecer, cargados de gente que se marcha. En la avenida se oyen motores de carros, cadenas sobre el asfalto y, de vez en cuando, ráfagas cerca de los puentes.\nEs la mañana del 30 de abril de 1975. La columna de Lam ha cruzado el puente de Newport sobre el río Saigón. Él va sentado sobre un carro, con Khoa a su lado y la radio en las rodillas. Tiene cuarenta años. Hace veintiuno que salió de su aldea.\nPor las aceras hay uniformes tirados, botas, cascos. Algunos soldados del Sur todavía combaten en los cruces; otros, sentados en el bordillo, miran pasar los carros sin moverse. Hay vecinos que se asoman a las ventanas. Hay miedo en todas las caras.\nEl comandante del batallón repite la orden por radio. «Al que se rinda, se le respeta. A los civiles, ni tocarlos. Quiero llegar al palacio sin una sola baja más de las necesarias.»\nKhoa se inclina hacia Lam. «Capitán, ¿qué piensa hacer mañana?»\nLam mira la ciudad. «Dormir», dice. «Y escribir a Hoa una carta que no tenga que esperar.»",
     "en": "Rotors. Over Saigon, helicopters have been shuttling out to sea since before dawn, full of people leaving. On the avenue you hear tank engines, tracks on asphalt and, now and then, bursts of fire near the bridges.\nIt is the morning of the thirtieth of April, 1975. Lam's column has crossed the Newport bridge over the Saigon River. He rides on top of a tank, with Khoa beside him and the radio on his knees. He is forty. It has been twenty-one years since he left his village.\nAlong the pavements lie discarded uniforms, boots, helmets. Some Southern soldiers are still fighting at the crossroads; others sit on the kerb and watch the tanks go by without moving. Residents peer from the windows. There is fear on every face.\nThe battalion commander repeats the order over the radio. “Anyone who surrenders is to be respected. Civilians are not to be touched. I want to reach the palace without a single death more than necessary.”\nKhoa leans towards Lam. “Captain, what are you going to do tomorrow?”\nLam looks at the city. “Sleep,” he says. “And write Hoa a letter that doesn't have to wait.”"
-   },
+   , "zh": "旋翼。西贡上空，直升机从天亮前就不停地往返海上，满载着离开的人。大道上传来坦克发动机、履带碾过柏油的声音，偶尔还有桥附近的连发枪声。\n这是1975年4月30日上午。林的纵队已经越过西贡河上的新港桥。他坐在一辆坦克上，科在身边，电台搁在膝上。他四十岁。离开村子已经二十一年。\n人行道上扔着军装、靴子、头盔。一些南越士兵还在路口抵抗；另一些坐在路缘上，看着坦克驶过，一动不动。有居民从窗户里探头。每张脸上都有恐惧。\n营长在电台里重复命令。“投降的人，尊重他。平民，一根手指都不许碰。我要走到独立宫，不多流一滴不必要的血。”\n科凑近林。“上尉，明天您打算做什么？”\n林望着城市。“睡觉，”他说，“然后给花写一封信，一封不用等的信。”"},
    "narracion_fin": {
     "es": "Poco antes del mediodía, los carros derriban la verja del palacio de la Independencia. Por la radio, el presidente del Sur anuncia la rendición. Luego, un silencio extraño cae sobre la ciudad.\nLam se sienta en la escalinata. A pocos metros, un soldado del Sur de su misma edad se ha quitado la guerrera y la sostiene en las manos, sin saber qué hacer con ella. Lam le ofrece agua. El hombre bebe y le devuelve la cantimplora. Ninguno sabe qué decir. Para uno, la guerra ha terminado con una victoria. Para el otro, con una pérdida. Los dos tienen madre.",
     "en": "Shortly before noon, the tanks smash through the gates of the Independence Palace. Over the radio, the Southern president announces the surrender. Then a strange silence falls over the city.\nLam sits down on the steps. A few metres away, a Southern soldier his own age has taken off his tunic and is holding it in his hands, not knowing what to do with it. Lam offers him water. The man drinks and hands back the canteen. Neither knows what to say. For one of them, the war has ended in victory. For the other, in loss. Both of them have mothers."
-   }
+   , "zh": "临近中午，坦克撞开独立宫的铁门。电台里，南越总统宣布投降。然后，一种奇怪的寂静落在这座城市上。\n林坐在台阶上。几米外，一个和他同龄的南越士兵脱下军装上衣，拿在手里，不知道该怎么办。林递给他水。那人喝了，把水壶还给他。谁都不知道该说什么。对一个人来说，战争以胜利结束。对另一个人来说，以失去结束。两个人都有母亲。"}
   }
  ]
 }

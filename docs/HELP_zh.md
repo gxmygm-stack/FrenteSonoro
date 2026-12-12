@@ -15,12 +15,30 @@ readable `textos.json` catalogue, which the released game loads exactly like the
   listening challenges, medal names, community events, and persistent-war fronts and sides.
 - **Small i18n fix:** war-front region names now go through `tr()`, so they follow the catalogue instead of
   always showing the Spanish name.
+- **All 13 built-in campaign narratives** (`data/campanas/*.json`, 740 long texts, about 275,000 characters):
+  titles, descriptions, character sheets, prologues, epilogues, per-mission briefings, chapter headings and the
+  opening/closing narration of every mission. These are read aloud by the screen reader, so they are written as
+  spoken prose: short clauses, full stops instead of piled-up commas, and no stage directions.
+
+Campaign titles in Chinese:
+
+| File | Spanish title | Chinese title |
+| --- | --- | --- |
+| `arena_y_sed` | Arenas de Kasbah | 沙与渴 |
+| `islas_del_humo` | Archipiélago del Humo | 硝烟群岛 |
+| `marea_de_acero` | Marea de Acero | 钢铁潮汐 |
+| `vn_sur` | El olvidado | 被遗忘的人 |
+| `vn_eeuu` | Cielos de cobre | 铜色天空 |
+| `vn_norte` | El largo camino al sur | 南行长路 |
+| `vn_vietcong` | Bajo la tierra | 地下 |
+| `ww2_alemania` | El largo invierno | 漫长的冬天 |
+| `ww2_eeuu` | De Normandía al Rin | 从诺曼底到莱茵河 |
+| `ww2_japon` | Flores de ceniza | 灰烬之花 |
+| `ww2_uk` | Ratas del desierto, tigres de la selva | 沙漠之鼠，丛林之虎 |
+| `ww2_urss` | La Gran Guerra Patria | 伟大卫国战争 |
+| `ww2_usmc` | Mar de fuego | 火海 |
 
 ## What is not translated yet
-
-- **Campaign narrative** (`data/campanas/*.json`, 740 long texts, about 275,000 characters) is being translated
-  progressively: 4 of the 13 built-in campaigns (179 texts) are included so far; the rest fall back to Spanish
-  by design.
 - **HTML manuals** (`data/docs/*.html`, 7 files). They stay in Spanish for now.
 - **Recorded voice lines** are Spanish audio; their transcript strings stay Spanish so text and audio match.
 - **Rank names** keep the national originals (`Private`, `Schütze`, `Serzhant`…), the same as the English pack.
@@ -65,12 +83,17 @@ present, and the language is discovered simply because the folder contains `text
 2. Three entries are truncated (`… con pulsar la palanca`, `… pulsando la palanca`); the Chinese completes the
    meaning as “by pressing the stick”.
 3. `cada hora y media` (every hour and a half) and `cada media hora` (every half hour) are kept distinct.
+4. Campaign narrative: `Nuts` (McAuliffe's reply) is kept as the historical word with a one-word gloss;
+   the Assam Regiment appears only as “Assam” and is rendered 阿萨姆团; `Dong Ap Bia` is kept as the local
+   name beside 伏兽山.
 
 ## Verification performed
 
 - `herramientas/i18n.py comprobar --idioma zh` → `4803 textos, 0 sin traducir, 0 con huecos mal.`
 - Extra QC: 4,803/4,803 keys present, no empty values, no duplicate ids, and the `{…}` plus `%s`/`%(…)s` token
   sets identical to the Spanish source for every entry.
+- Campaign check: 13/13 files, 740/740 nodes carry a non-empty `"zh"`; every file still parses as JSON and the
+  insertion only adds `"zh"` keys inside the existing objects.
 - All edited JSON files parse; `data/datos` diffs only append `"zh"` values on the existing lines.
 
 ## Contributing
