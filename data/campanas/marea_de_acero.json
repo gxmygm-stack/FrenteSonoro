@@ -5,11 +5,11 @@
  "nombre": {
   "es": "Marea de Acero",
   "en": "Tide of Steel"
- },
+ , "zh": "钢铁潮汐"},
  "descripcion": {
   "es": "Un desembarco en la costa de Europa y el largo avance tierra adentro. El sargento Julián Arce y la 3.ª Compañía del Batallón Gaviota cruzan playas, setos, campanarios y muelles hasta el cruce de caminos donde se decide todo.",
   "en": "A landing on the coast of Europe and the long push inland. Sergeant Julián Arce and Third Company of the Seagull Battalion fight across beaches, hedgerows, bell towers and docks to the crossroads where everything will be decided."
- },
+ , "zh": "一次欧洲海岸登陆，以及随后漫长的向内陆推进。胡利安·阿尔塞中士和海鸥营第三连穿过海滩、树篱、钟楼和码头，直到那个决定一切的路口。"},
  "personajes": [
   {
    "id": "arce",
@@ -17,7 +17,7 @@
    "descripcion": {
     "es": "Protagonista. Jefe de escuadra de la 3.ª Compañía del Batallón Gaviota. Antiguo pescador, habla poco y escucha mucho.",
     "en": "Protagonist. Squad leader of Third Company, Seagull Battalion. A former fisherman who says little and listens a lot."
-   }
+   , "zh": "主角。海鸥营第三连的小队长。原是渔民，话少，听得多。"}
   },
   {
    "id": "vidal",
@@ -25,7 +25,7 @@
    "descripcion": {
     "es": "Radiotelegrafista de la compañía. Voz tranquila incluso bajo el fuego; es la que une a la escuadra con el resto del mundo.",
     "en": "The company's radio operator. A calm voice even under fire; she is the squad's link with the rest of the world."
-   }
+   , "zh": "连里的报务员。即使炮火之下声音也平静；她是小队与外界之间的那条线。"}
   },
   {
    "id": "molina",
@@ -33,7 +33,7 @@
    "descripcion": {
     "es": "Ingeniero y zapador. Bromista incorregible, capaz de desarmar una mina mientras silba.",
     "en": "Engineer and sapper. An incorrigible joker who can disarm a mine while whistling."
-   }
+   , "zh": "工兵兼爆破手。不可救药的玩笑大王，能一边吹口哨一边拆地雷。"}
   },
   {
    "id": "duret",
@@ -41,7 +41,7 @@
    "descripcion": {
     "es": "Enlace de la resistencia local. Conoce cada callejón del puerto y cada granja del valle.",
     "en": "Liaison for the local resistance. She knows every alley of the harbour and every farm in the valley."
-   }
+   , "zh": "当地抵抗组织的联络员。港口每条小巷、山谷每座农庄，她都认得。"}
   },
   {
    "id": "halder",
@@ -49,17 +49,17 @@
    "descripcion": {
     "es": "Comandante del Eje en la región. Nunca se le ve: solo se le oye, por los altavoces del puerto y por la radio.",
     "en": "Axis commander of the region. He is never seen, only heard, over the harbour loudspeakers and on the radio."
-   }
+   , "zh": "该地区的轴心国指挥官。从没人见过他：只从港口的扩音器和无线电里听到他。"}
   }
  ],
  "prologo": {
   "es": "Escucha. Bajo la cubierta del transporte, el casco cruje con cada ola y huele a gasóleo y a sal. Cien hombres respiran en la oscuridad. Alguien reza en voz baja; alguien reparte cigarrillos que nadie enciende. Por encima, el viento silba entre los cables y, muy lejos, retumba la costa como un tambor cansado.\nEl sargento Julián Arce escribe una carta apoyada en la rodilla. El lápiz rasca el papel. «Madre: mañana veré otra playa. No se parece a la nuestra. Aquí el mar suena a hierro.»\nA su lado, la cabo Nora Vidal ajusta los auriculares de la radio. Entre chasquidos de estática llega una voz lejana, recortada, que repite números y nombres de mareas.\n«Sargento, confirmado. Esta noche salimos nosotros primero. Antes que nadie.»\nDesde la litera de arriba, Pepe Molina asoma la cabeza. «¿Primero? Qué honor. ¿Dan medalla por llegar pronto o solo por volver?»\nNadie ríe, pero alguien sonríe. Arce dobla la carta, la guarda junto al pecho y escucha el mar. Mañana empieza la Marea de Acero.",
   "en": "Listen. Below the deck of the troopship the hull groans with every wave, and the air smells of diesel and salt. A hundred men breathe in the dark. Someone prays under his breath; someone hands out cigarettes nobody lights. Overhead, the wind whistles through the rigging and, far away, the coast rumbles like a tired drum.\nSergeant Julián Arce writes a letter against his knee. The pencil scratches the paper. “Mother: tomorrow I'll see another beach. It's nothing like ours. Here the sea sounds like iron.”\nBeside him, Corporal Nora Vidal settles her radio headphones. Through crackles of static comes a distant, broken voice reading numbers and tide times.\n“Sergeant, confirmed. Tonight we go in first. Before anyone else.”\nFrom the bunk above, Pepe Molina pokes his head out. “First? What an honour. Do they give medals for arriving early, or only for coming back?”\nNobody laughs, but someone smiles. Arce folds the letter, tucks it against his chest and listens to the sea. Tomorrow the Tide of Steel begins."
- },
+ , "zh": "听。运输舰的舱板下，舰体随着每一道浪吱嘎作响，空气里是柴油和盐的味道。一百个人在黑暗里呼吸。有人在低声祈祷；有人在分发谁也没点着的香烟。头顶上，风在缆绳间呼啸，很远的地方，海岸像一面疲惫的鼓在闷响。\n胡利安·阿尔塞中士把信纸垫在膝盖上写信。铅笔划过纸面。“母亲：明天我会看见另一片海滩。它不像我们的那片。这里的海，听起来像铁。”\n他身旁，诺拉·比达尔下士在调无线电耳机。静电的噼啪声里，传来一个遥远、断续的声音，反复念着数字和潮汐的名字。\n“中士，确认了。今晚我们先上。比谁都先。”\n上铺的佩佩·莫利纳探出头。“我们先上？多大的荣幸。是给早到发勋章，还是只给活着回来发？”\n没人笑，但有人露出了笑容。阿尔塞折好信，贴在胸前，听着海。明天，《钢铁潮汐》开始了。"},
  "epilogo": {
   "es": "El cruce de caminos está en silencio por primera vez en semanas. Se oyen cosas olvidadas: un gallo, una puerta que se abre, el agua de una fuente. Los motores de los tanques se apagan uno a uno, como animales que por fin se tumban a dormir.\nEn la radio de Nora Vidal suena una última vez la voz del coronel Halder-Sohm, ya sin altavoces ni eco. «Mis hombres dejan las armas. Les pido que los traten con decencia.» Luego, solo estática.\nClaire Duret camina entre las casas y llama a la gente por su nombre. Las ventanas se abren despacio.\nPepe Molina se sienta en un muro y, por una vez, no hace ningún chiste. «Sargento, ¿y ahora qué?»\nArce mira el camino que sigue hacia el este. «Ahora escribimos a casa. Y mañana, a seguir andando.»\nNora pliega la antena. Le han llegado órdenes nuevas: un traslado lejos, a un barco, a otro océano. Se despide con un apretón de manos que dura un poco más de la cuenta. «Cuídense. Les estaré escuchando.»\nEl viento mueve el trigo. Ha pasado la marea.",
   "en": "The crossroads is silent for the first time in weeks. Forgotten sounds return: a rooster, a door opening, water running in a fountain. The tank engines shut down one by one, like animals finally lying down to sleep.\nOn Nora Vidal's radio, Colonel Halder-Sohm's voice comes through one last time, without loudspeakers or echo. “My men are laying down their arms. I ask that you treat them decently.” Then only static.\nClaire Duret walks between the houses calling people by name. Windows open slowly.\nPepe Molina sits on a wall and, for once, has no joke ready. “Sergeant, what now?”\nArce looks at the road running east. “Now we write home. And tomorrow, we keep walking.”\nNora folds the antenna. New orders have arrived for her: a transfer far away, to a ship, on another ocean. Her handshake lasts a moment longer than it should. “Look after yourselves. I'll be listening.”\nThe wind stirs the wheat. The tide has passed."
- },
+ , "zh": "路口几周来第一次安静下来。能听见一些被遗忘的声音：一只公鸡、一扇打开的门、一眼泉水的流淌。坦克的发动机一台台熄火，像终于躺下睡去的牲口。\n诺拉·比达尔的电台里最后一次响起哈尔德-索姆上校的声音，不再有扩音器和回声。“我的士兵放下武器。我请求你们体面地对待他们。”然后，只剩静电。\n克莱尔·迪雷在房屋之间走着，挨个叫人们名字。窗户一扇扇慢慢打开。\n佩佩·莫利纳坐在一堵墙上，这一次没有讲笑话。“中士，现在呢？”\n阿尔塞望着继续向东的路。“现在，给家里写信。明天，接着走。”\n诺拉收起天线。新的命令到了：调往远方，上一艘船，去另一片大洋。她握手告别，握得比该有的久了一点。“保重。我会听着你们的。”\n风吹动麦子。潮水已经过去了。"},
  "misiones": [
   {
    "formato": 1,
@@ -67,7 +67,7 @@
    "nombre": {
     "es": "La víspera",
     "en": "The Eve"
-   },
+   , "zh": "前夜"},
    "plantilla": "infiltracion",
    "mapa": "cabo_tormenta",
    "ficha_mapa": {
@@ -131,21 +131,21 @@
    "briefing": {
     "es": "Infiltración nocturna en Cabo Tormenta antes del desembarco. Entra por la playa con niebla, avanza sin ser detectado hasta los puntos marcados y cumple los objetivos en silencio. Evita a los centinelas, muévete agachado cerca de las patrullas y no dispares si no es imprescindible: si salta la alarma, llegarán refuerzos y la misión se complicará.",
     "en": "Night infiltration at Cabo Tormenta before the landing. Come in over the beach under cover of fog, reach the marked points without being detected and complete the objectives quietly. Avoid the sentries, stay crouched near patrols and only fire if you must: if the alarm goes off, reinforcements will arrive and the mission will get much harder."
-   },
+   , "zh": "登陆前夜在风暴角渗透。趁雾从海滩进入，不被发现地推进到标记点，静默完成任务。避开哨兵，靠近巡逻队时弯腰移动，非必要不开枪：警报一响，增援就会赶到，任务会变得棘手。"},
    "hora": "noche",
    "clima": "niebla",
    "capitulo": {
     "es": "Capítulo 1",
     "en": "Chapter 1"
-   },
+   , "zh": "第一章"},
    "narracion_inicio": {
     "es": "Medianoche. El motor del bote neumático se apaga y solo queda el chapoteo de los remos. La niebla es tan espesa que el faro de Cabo Tormenta es apenas un latido pálido. Las olas rompen en la arena con un rumor lento, y entre rumor y rumor se oyen botas sobre grava: un centinela que da vueltas para no dormirse.\nNora Vidal susurra por el auricular, con la voz más baja que nunca. «Gaviota Tres, el barco escucha. Ni un disparo, sargento. Si suena la sirena, mañana nos estarán esperando.»\nMolina, a la espalda de Arce, muerde las palabras. «Alicates listos. Si la alambrada canta, canto yo más fuerte.»\nEl casco del bote roza el fondo. Arce salta al agua, que le llega a las rodillas y está helada. Delante, en la niebla, alguien tose y escupe. Hay que moverse despacio. Hay que escuchar.",
     "en": "Midnight. The dinghy's motor cuts out and only the splash of oars remains. The fog is so thick that the Cabo Tormenta lighthouse is little more than a pale heartbeat. Waves break on the sand with a slow murmur, and between each murmur come boots on gravel: a sentry pacing to stay awake.\nNora Vidal whispers through the earpiece, quieter than ever. “Seagull Three, the ship is listening. Not a single shot, Sergeant. If that siren sounds, they'll be waiting for us tomorrow.”\nBehind Arce, Molina bites off his words. “Cutters ready. If the wire sings, I'll sing louder.”\nThe hull scrapes bottom. Arce drops into knee-deep water, ice cold. Ahead, in the fog, someone coughs and spits. Move slowly. Listen."
-   },
+   , "zh": "午夜。橡皮艇的发动机熄了，只剩下船桨划水的哗啦声。雾浓得让风暴角的灯塔只剩一点苍白的心跳。海浪缓缓拍上沙滩，在浪声与浪声之间，能听见碎石上的靴子声：一名哨兵来回走动，不让自己睡着。\n诺拉·比达尔在耳机里低语，声音比任何时候都轻。“海鸥三号，舰上在听。一枪都不许放，中士。要是汽笛响了，明天他们就在等我们了。”\n阿尔塞背后的莫利纳咬着字说：“钳子准备好了。铁丝网要是叫唤，我叫得比它响。”\n艇壳擦到水底。阿尔塞跳进没膝的冰水里。前方雾中，有人咳嗽、吐痰。必须慢慢移动。必须听。"},
    "narracion_fin": {
     "es": "El bote se aleja de la orilla sin ruido. A su espalda, la costa sigue dormida: ninguna sirena, ningún grito. Nora habla por la radio y, por primera vez esa noche, se le nota que sonríe. «Marcas recibidas. La artillería del barco ya sabe dónde mirar.» Molina suspira. «Me debéis una alambrada entera.» Arce no contesta. Mira hacia el faro y piensa en la mañana.",
     "en": "The dinghy slips away from the shore without a sound. Behind them the coast sleeps on: no siren, no shout. Nora speaks into the radio and, for the first time that night, you can hear her smile. “Markers received. The ship's guns know where to look.” Molina sighs. “You owe me a whole fence.” Arce doesn't answer. He looks back at the lighthouse and thinks about the morning."
-   }
+   , "zh": "小艇无声地离开岸边。身后，海岸仍在沉睡：没有汽笛，没有喊声。诺拉在无线电里说话，这一夜第一次听出她在笑。“标记收到。舰炮已经知道该往哪儿看了。”莫利纳叹了口气。“你们欠我一整道铁丝网。”阿尔塞没有回答。他望向灯塔，想着天亮。"}
   },
   {
    "formato": 1,
@@ -153,7 +153,7 @@
    "nombre": {
     "es": "Cabeza de playa",
     "en": "Beachhead"
-   },
+   , "zh": "滩头阵地"},
    "plantilla": "desembarco",
    "mapa": "cabo_tormenta",
    "ficha_mapa": {
@@ -221,21 +221,21 @@
    "briefing": {
     "es": "Desembarco en Cabo Tormenta. Llegarás a la playa en lancha con el resto del batallón y apoyo aéreo. Sal del agua lo antes posible, busca cobertura en la arena y avanza hacia los búnkeres y el faro para tomar las posiciones enemigas. El viento del mar tapa parte de los sonidos: presta atención a las ametralladoras de los búnkeres.",
     "en": "Landing at Cabo Tormenta. You will reach the beach by landing craft with the rest of the battalion and air support. Get out of the water fast, find cover on the sand and push towards the bunkers and the lighthouse to take the enemy positions. The sea wind masks some sounds: keep an ear on the bunker machine guns."
-   },
+   , "zh": "风暴角登陆。你将随全营乘登陆艇上岸，并有航空支援。尽快离开水面，在沙滩上寻找掩护，向碉堡和灯塔推进，夺取敌军阵地。海风会盖住部分声音：注意碉堡里的机枪。"},
    "hora": "dia",
    "clima": "viento",
    "capitulo": {
     "es": "Capítulo 2",
     "en": "Chapter 2"
-   },
+   , "zh": "第二章"},
    "narracion_inicio": {
     "es": "Amanece gris. La lancha de desembarco sube y baja sobre las olas y cada golpe del casco resuena en el estómago. El motor ruge, el agua salpica por la rampa y alguien vomita en silencio. Por encima pasan los cazas, tan bajos que su rugido aplasta todas las voces. A lo lejos, los cañones del barco golpean la costa: un trueno, un silbido largo, otro trueno.\nNora grita para hacerse oír por encima del viento. «¡Treinta segundos! Los nidos que marcasteis anoche están callados, sargento. Los otros no.»\nMolina se aprieta el casco. «Si alguien pierde las botas en la arena, que no me las pida a mí.»\nArce agarra el borde de la rampa. Se oye el chirrido de las cadenas. «Cuando baje, corred. No os paréis en el agua. ¡Vamos, Gaviota!»",
     "en": "A grey dawn. The landing craft rises and falls on the swell, and every slam of the hull echoes in your stomach. The engine roars, spray comes over the ramp, and someone is quietly sick. Fighters pass overhead, so low their roar flattens every voice. Out at sea, the ship's guns pound the coast: thunder, a long whistle, more thunder.\nNora shouts over the wind. “Thirty seconds! The nests you marked last night are quiet, Sergeant. The others aren't.”\nMolina jams his helmet down. “If anyone loses their boots in the sand, don't come asking for mine.”\nArce grips the edge of the ramp. The chains screech. “When it drops, run. Don't stop in the water. Go, Seagull!”"
-   },
+   , "zh": "天亮时一片灰。登陆艇在浪上起伏，每一次艇底撞击都震到胃里。发动机咆哮，海水从跳板溅进来，有人默默地吐了。战斗机从头顶掠过，低得它们的轰鸣压住了所有说话声。远处，舰炮轰击海岸：一声雷，一阵长长的呼啸，又一声雷。\n诺拉大声喊，好盖过风。“三十秒！你们昨晚标出的机枪巢哑了，中士。别的没有。”\n莫利纳扶紧头盔。“谁要在沙滩上丢了靴子，别来找我要。”\n阿尔塞抓住跳板边缘。链条吱嘎作响。“跳下去就跑。别停在水里。前进，海鸥！”"},
    "narracion_fin": {
     "es": "Sobre el faro ondea la bandera aliada y el viento la hace chasquear como un látigo. En la playa, las lanchas siguen llegando; se oyen motores, órdenes y, por fin, alguna risa nerviosa. Nora informa con voz ronca. «Cabeza de playa asegurada. Gaviota Tres, todos presentes.» Molina se deja caer en la arena. «La próxima vez, que nos dejen en el puerto, como a la gente decente.»",
     "en": "The Allied flag flies over the lighthouse, snapping in the wind like a whip. On the beach the landing craft keep coming; engines, orders and, at last, a few nervous laughs. Nora reports in a hoarse voice. “Beachhead secured. Seagull Three, all present.” Molina drops onto the sand. “Next time, they can drop us at the harbour like decent people.”"
-   }
+   , "zh": "灯塔上飘扬着盟军旗帜，风把它抽得啪啪作响。海滩上，登陆艇还在不断靠岸；发动机声、口令声，还有终于响起的几声紧张的笑。诺拉用沙哑的声音报告。“滩头阵地已确保。海鸥三号，全员都在。”莫利纳一屁股坐进沙里。“下次让他们把我们送到港口，像体面人那样。”"}
   },
   {
    "formato": 1,
@@ -243,7 +243,7 @@
    "nombre": {
     "es": "Los setos",
     "en": "The Hedgerows"
-   },
+   , "zh": "树篱"},
    "plantilla": "cazacarros",
    "mapa": "valle_del_trigo",
    "ficha_mapa": {
@@ -299,21 +299,21 @@
    "briefing": {
     "es": "Caza de carros en el Valle del Trigo. Los blindados enemigos se mueven entre setos y granjas. Localízalos por el ruido de los motores y las orugas, acércate por los flancos o por detrás, donde su blindaje es más débil, y destrúyelos con armas anticarro o cargas. No te quedes delante de un cañón.",
     "en": "Tank hunting in the Valle del Trigo. Enemy armour is moving between hedgerows and farms. Locate the tanks by the sound of their engines and tracks, approach from the flanks or the rear, where their armour is weakest, and destroy them with anti-tank weapons or charges. Never stay in front of a gun barrel."
-   },
+   , "zh": "小麦谷反坦克战。敌方装甲车在树篱和农庄之间移动。靠发动机和履带的声音定位，从侧翼或后方接近——那里装甲最薄——用反坦克武器或炸药摧毁它们。别站在炮口正面。"},
    "hora": "dia",
    "clima": "despejado",
    "capitulo": {
     "es": "Capítulo 3",
     "en": "Chapter 3"
-   },
+   , "zh": "第三章"},
    "narracion_inicio": {
     "es": "Tierra adentro el mundo cambia de sonido. Ya no hay olas: hay abejas, trigo que susurra y setos tan altos y espesos que cada campo es una habitación cerrada. Un perro ladra en una granja vacía. Y, de pronto, por encima de todo, un chirrido de orugas y el gruñido grave de un motor que no es nuestro.\nNora baja la voz. «Reconocimiento confirma blindados en el Valle del Trigo. Se esconden detrás de los setos y disparan a todo lo que asoma.»\nMolina palmea la bolsa de cargas como quien acaricia un gato. «Un tanque es una lata con mal carácter. Hay que acercarse por donde no mira.»\nArce escucha. El motor se para, arranca, vuelve a pararse. «Por el ruido sabremos dónde está. Silencio y paciencia.»",
     "en": "Inland, the world sounds different. No more waves: there are bees, whispering wheat, and hedgerows so tall and thick that every field is a closed room. A dog barks at an empty farm. And then, above it all, the squeal of tracks and the deep growl of an engine that isn't ours.\nNora lowers her voice. “Recon confirms armour in the Valle del Trigo. They're hiding behind the hedges and firing at anything that shows itself.”\nMolina pats his satchel of charges like someone stroking a cat. “A tank is just a tin can with a bad temper. You get close where it isn't looking.”\nArce listens. The engine stops, starts, stops again. “The noise will tell us where it is. Quiet, and patience.”"
-   },
+   , "zh": "进入内陆，世界的声音变了。不再有海浪：只有蜜蜂、低语的麦子，还有又高又密的树篱，让每一块田都像一间关起来的屋子。一座空农庄里，一条狗在叫。忽然，压过一切，传来履带的刺耳声和一台不属于我们的发动机的低吼。\n诺拉压低声音。“侦察确认小麦谷有装甲车。它们躲在树篱后面，朝任何露头的东西开火。”\n莫利纳拍拍炸药包，像在摸一只猫。“坦克就是一只脾气坏的铁皮罐头。得从它看不见的地方靠近。”\n阿尔塞听着。发动机停下，启动，又停下。“听声音就知道它在哪儿。安静，耐心。”"},
    "narracion_fin": {
     "es": "El último motor enemigo tose y se apaga. Por encima de los setos se eleva un humo negro que el viento arrastra hacia el campanario del pueblo. Vuelven las abejas. Molina se limpia las manos en el pantalón. «¿Veis? Latas con mal carácter.» Nora transmite la noticia y se queda escuchando un momento. «Sargento... desde el campanario de Saint-Aubert alguien nos está mirando.»",
     "en": "The last enemy engine coughs and dies. Black smoke rises over the hedgerows and the wind carries it towards the village bell tower. The bees come back. Molina wipes his hands on his trousers. “See? Tin cans with a bad temper.” Nora sends the news and then pauses, listening. “Sergeant... someone in the Saint-Aubert bell tower is watching us.”"
-   }
+   , "zh": "最后一台敌方发动机咳了几声，熄了。树篱上方升起黑烟，被风拖向村庄的钟楼。蜜蜂回来了。莫利纳在裤子上擦手。“看见没？脾气坏的罐头。”诺拉通报完消息，又听了一会儿。“中士……圣奥贝尔的钟楼上，有人在看着我们。”"}
   },
   {
    "formato": 1,
@@ -321,7 +321,7 @@
    "nombre": {
     "es": "El campanario de Saint-Aubert",
     "en": "The Bell Tower of Saint-Aubert"
-   },
+   , "zh": "圣奥贝尔的钟楼"},
    "plantilla": "francotirador",
    "mapa": "valle_del_trigo",
    "ficha_mapa": {
@@ -384,19 +384,19 @@
    "briefing": {
     "es": "Francotirador en el campanario de Saint-Aubert. Sube a lo alto de la torre y mantén la posición contra las oleadas enemigas que llegan por el valle. Usa la altura y el oído: escucha por dónde se acercan, apunta con calma y no dejes que lleguen a la iglesia. Cada oleada será más fuerte que la anterior.",
     "en": "Sniper in the Saint-Aubert bell tower. Climb to the top of the tower and hold your position against the enemy waves coming up the valley. Use the height and your ears: listen to where they approach, aim calmly and do not let them reach the church. Each wave will be stronger than the last."
-   },
+   , "zh": "圣奥贝尔钟楼狙击。爬到塔顶，顶住从山谷涌来的敌军波次，守住阵地。利用高度和听觉：听他们从哪个方向靠近，冷静瞄准，别让他们靠近教堂。每一波都会比上一波更强。"},
    "capitulo": {
     "es": "Capítulo 4",
     "en": "Chapter 4"
-   },
+   , "zh": "第四章"},
    "narracion_inicio": {
     "es": "Saint-Aubert huele a pan quemado y a piedra caliente. La plaza está desierta; una contraventana golpea con el viento, una y otra vez. Claire Duret, de la resistencia, espera en la puerta de la iglesia con una llave enorme en la mano.\n«El enemigo se ha ido del campanario esta mañana, pero volverán al anochecer. Desde arriba se domina todo el valle.»\nLa escalera de caracol sube a oscuras; cada peldaño cruje y la cuerda de la campana roza la pared. Arriba, el aire es fresco y se oye el valle entero: carros lejanos, órdenes en otro idioma, el trigo agitándose.\nNora habla desde abajo, por la radio. «Vienen por el camino del molino y por los huertos. Muchos, sargento.»\nArce apoya el fusil en la piedra. «Que vengan. Desde aquí los oigo antes de que me vean.»",
     "en": "Saint-Aubert smells of burnt bread and warm stone. The square is deserted; a shutter bangs in the wind, again and again. Claire Duret of the resistance waits at the church door with a huge key in her hand.\n“The enemy left the bell tower this morning, but they'll be back at dusk. From up there you can see the whole valley.”\nThe spiral staircase climbs into darkness; every step creaks, and the bell rope brushes the wall. At the top the air is cool and the whole valley is audible: distant carts, orders in another language, the wheat rippling.\nNora speaks from below, on the radio. “They're coming by the mill road and through the orchards. A lot of them, Sergeant.”\nArce rests his rifle on the stone. “Let them come. Up here I hear them before they see me.”"
-   },
+   , "zh": "圣奥贝尔闻起来像烤焦的面包和发烫的石头。广场空无一人；一扇百叶窗被风一遍遍拍响。抵抗组织的克莱尔·迪雷在教堂门口等着，手里握着一把巨大的钥匙。\n“敌人今天早上离开了钟楼，但黄昏会回来。从上面能俯瞰整个山谷。”\n螺旋楼梯在黑暗里向上延伸；每一级都吱嘎作响，钟绳蹭着墙壁。上面空气清凉，整个山谷的声音都听得见：远处的坦克、另一种语言的口令、翻动的麦子。\n诺拉在下面通过无线电说话。“他们从磨坊路和果园那边来。很多人，中士。”\n阿尔塞把步枪架在石头上。“让他们来。从这里，我比他们看见我更早听见他们。”"},
    "narracion_fin": {
     "es": "Cae la noche y el valle se queda quieto. Arce baja la escalera con las piernas entumecidas. Al tocar el suelo, Claire hace sonar la campana una sola vez, larga y grave, y desde las granjas responden voces. «Es para que sepan que el pueblo es nuestro otra vez.» Luego baja la voz. «Tengo un trabajo para usted, sargento. En el puerto. Y necesitará otro uniforme.»",
     "en": "Night falls and the valley goes still. Arce comes down the stairs on numb legs. As he reaches the floor, Claire rings the bell once, long and deep, and voices answer from the farms. “So they know the village is ours again.” Then she lowers her voice. “I have a job for you, Sergeant. At the harbour. And you'll need a different uniform.”"
-   }
+   , "zh": "夜幕落下，山谷静了下来。阿尔塞双腿发麻地走下楼梯。脚一落地，克莱尔敲响大钟，只一声，悠长而低沉，农庄那边有人声回应。“这是让他们知道，村子又回到我们手里了。”然后她压低声音。“中士，我有件活儿给您。在港口。您还需要另一身军装。”"}
   },
   {
    "formato": 1,
@@ -404,7 +404,7 @@
    "nombre": {
     "es": "Papeles",
     "en": "Papers"
-   },
+   , "zh": "文件"},
    "plantilla": "sigilo",
    "mapa": "puerto_esperanza",
    "ficha_mapa": {
@@ -478,20 +478,20 @@
    "briefing": {
     "es": "Sigilo nocturno en Puerto Esperanza. Entra en la zona enemiga sin ser descubierto, localiza al oficial que guarda los documentos, neutralízalo en silencio con el cuchillo, roba los papeles y vuelve al punto de partida. Muévete agachado, evita las luces y las patrullas y no corras cerca de los guardias: si dan la alarma, el puerto entero se te echará encima.",
     "en": "Night stealth in Puerto Esperanza. Get into the enemy area undetected, find the officer who holds the documents, take him out silently with the knife, steal the papers and return to your starting point. Stay crouched, avoid lights and patrols, and don't run near the guards: if they raise the alarm, the whole harbour will come down on you."
-   },
+   , "zh": "希望港夜间潜行。不被发现地进入敌方区域，找到保管文件的军官，用刀无声解决他，偷走文件，返回出发点。弯腰移动，避开灯光和巡逻队，别在守卫附近奔跑：一旦他们拉响警报，整个港口都会扑向你。"},
    "clima": "despejado",
    "capitulo": {
     "es": "Capítulo 5",
     "en": "Chapter 5"
-   },
+   , "zh": "第五章"},
    "narracion_inicio": {
     "es": "Puerto Esperanza nunca duerme del todo. Las grúas chirrían, las cadenas golpean los cascos de los barcos y las gaviotas discuten sobre los tejados. Por los altavoces del muelle, una voz educada y metálica repite avisos de toque de queda: es el coronel Halder-Sohm, que habla a la ciudad como si fuera suya.\nEn un almacén que huele a pescado y a brea, Claire Duret abotona el uniforme enemigo que le ha conseguido a Arce. «Le queda grande. Mejor: nadie mira a un soldado desaliñado.»\nNora, escondida con la radio en una barca, susurra. «El oficial de mapas trabaja de noche en el edificio del puerto. Si tiene los planos, los tiene encima o en su mesa.»\nArce guarda el cuchillo en la bota. Fuera, una patrulla pasa cantando. Hay que caminar como uno de ellos y respirar despacio.",
     "en": "Puerto Esperanza never quite sleeps. Cranes screech, chains knock against hulls, gulls argue on the rooftops. From the dock loudspeakers a polite, metallic voice repeats curfew notices: Colonel Halder-Sohm, speaking to the town as if it belonged to him.\nIn a warehouse that smells of fish and tar, Claire Duret buttons up the enemy uniform she has found for Arce. “It's too big. Good: nobody looks twice at a scruffy soldier.”\nNora, hidden with the radio in a moored boat, whispers. “The map officer works nights in the harbour building. If he has the plans, they're on him or on his desk.”\nArce slides the knife into his boot. Outside, a patrol passes, singing. He has to walk like one of them and breathe slowly."
-   },
+   , "zh": "希望港从不会彻底睡去。起重机吱呀作响，铁链撞击船壳，海鸥在屋顶上争吵。码头的扩音器里，一个礼貌而金属般的声音反复播报宵禁通知：那是哈尔德-索姆上校，他对这座城市说话，仿佛它是他的。\n在一间满是鱼腥和沥青味的仓库里，克莱尔·迪雷帮阿尔塞扣上弄来的敌军制服。“有点大。更好：没人会多看一眼邋遢的士兵。”\n诺拉抱着电台藏在一艘小船里，低声说：“地图军官夜里在港务楼办公。他要是带着图纸，就在身上或桌上。”\n阿尔塞把刀收进靴筒。外面，一支巡逻队唱着歌走过。得像他们中的一员那样走路，慢慢呼吸。"},
    "narracion_fin": {
     "es": "Los papeles crujen dentro de la chaqueta. Detrás, el puerto sigue en calma y los altavoces repiten el mismo aviso de siempre: nadie ha dado la alarma. En el almacén, Claire extiende los planos sobre un barril y ahoga una exclamación. «Aquí están todas sus baterías... y una granja marcada en rojo.» Nora escucha la radio y palidece. «Sargento, han derribado un bombardero cerca de esa granja. Hay supervivientes.»",
     "en": "The papers rustle inside his jacket. Behind him, the harbour is still calm and the loudspeakers repeat the usual notice: nobody has raised the alarm. In the warehouse, Claire spreads the plans across a barrel and catches her breath. “All their batteries are here... and a farm marked in red.” Nora listens to the radio and goes pale. “Sergeant, a bomber came down near that farm. There are survivors.”"
-   }
+   , "zh": "文件在夹克里窸窣作响。身后，港口依旧平静，扩音器重复着那套老通知：没有人拉响警报。仓库里，克莱尔把图纸摊在一只木桶上，硬生生压住一声惊呼。“他们所有的炮台都在这儿……还有一座用红笔标出的农庄。”诺拉听着电台，脸色发白。“中士，一架轰炸机在那座农庄附近被击落了。有幸存者。”"}
   },
   {
    "formato": 1,
@@ -499,7 +499,7 @@
    "nombre": {
     "es": "Prisioneros",
     "en": "Prisoners"
-   },
+   , "zh": "俘虏"},
    "plantilla": "rescate",
    "mapa": "valle_del_trigo",
    "ficha_mapa": {
@@ -564,20 +564,20 @@
    "briefing": {
     "es": "Rescate nocturno bajo la lluvia en el Valle del Trigo. Acércate a la granja donde retienen al prisionero, elimina o esquiva a los guardias, libéralo y llévalo de vuelta a la zona segura. El prisionero te seguirá: no corras demasiado lejos de él y protégelo durante la huida. La lluvia tapa tus pasos, pero también los del enemigo.",
     "en": "Night rescue in the rain in the Valle del Trigo. Approach the farm where the prisoner is held, take out or slip past the guards, free him and bring him back to the safe zone. The prisoner will follow you: don't get too far ahead and protect him during the escape. The rain covers your footsteps, but it covers the enemy's too."
-   },
+   , "zh": "小麦谷雨夜营救。接近关押俘虏的农庄，消灭或避开守卫，救出他并带回安全区。俘虏会跟着你：别跑得离他太远，逃跑途中保护他。雨会盖住你的脚步，也会盖住敌人的。"},
    "clima": "lluvia",
    "capitulo": {
     "es": "Capítulo 6",
     "en": "Chapter 6"
-   },
+   , "zh": "第六章"},
    "narracion_inicio": {
     "es": "Llueve sin parar. El agua tamborilea sobre los cascos, gotea de los aleros y convierte los caminos en barro que chupa las botas. Es buena noche para no ser oído y mala para todo lo demás.\nClaire guía a la escuadra por un sendero entre manzanos. «La granja de los Lemoine. Tienen a los aviadores en el granero. Uno no puede caminar.»\nDesde la granja llega música de un gramófono, risas y el ladrido ronco de un perro atado.\nMolina tirita. «Con este barro, si me caigo, me encontraréis en primavera.»\nNora habla con la voz más seria de toda la campaña. «Sargento, el mando no puede enviar a nadie más esta noche. Si no los sacamos nosotros, no los saca nadie.»\nArce se seca la cara con la manga, inútilmente. «Entonces los sacamos nosotros.»",
     "en": "It won't stop raining. Water drums on helmets, drips from the eaves and turns the lanes into mud that sucks at your boots. A good night for not being heard, and a bad one for everything else.\nClaire leads the squad along a path between apple trees. “The Lemoine farm. They're holding the airmen in the barn. One of them can't walk.”\nFrom the farmhouse come gramophone music, laughter and the hoarse barking of a chained dog.\nMolina shivers. “In this mud, if I fall over, you'll find me in spring.”\nNora speaks in the most serious voice of the whole campaign. “Sergeant, command can't send anyone else tonight. If we don't get them out, nobody will.”\nArce wipes his face with his sleeve, uselessly. “Then we get them out.”"
-   },
+   , "zh": "雨下个不停。水点敲着头盔，从屋檐滴落，把道路变成吸住靴子的泥浆。这样的夜适合不被人听见，别的都不适合。\n克莱尔带着小队走一条苹果园间的小径。“勒穆瓦纳家的农庄。他们把飞行员关在谷仓里。有一个走不了路。”\n农庄那边传来留声机的音乐、笑声，还有一条被拴着的狗的低哑吠叫。\n莫利纳打着哆嗦。“这种泥，我要是摔了，你们得春天才能找到我。”\n诺拉用整个战役里最严肃的声音说话。“中士，指挥部今晚派不出别人了。我们不去救，就没人去救。”\n阿尔塞用袖子擦脸，毫无用处。“那我们去救。”"},
    "narracion_fin": {
     "es": "El jeep arranca con un rugido y se aleja patinando en el barro. Detrás, en la granja, por fin suenan silbatos y gritos, pero ya es tarde. El aviador herido murmura algo en voz baja; Claire le sujeta la mano. «Dice que nunca había oído una lluvia tan bonita.» Nora cierra la transmisión. «Todos fuera. Mañana, el cruce de caminos.»",
     "en": "The jeep roars off and slides away through the mud. Behind them, at the farm, whistles and shouts finally ring out, but it's too late. The wounded airman murmurs something; Claire holds his hand. “He says he's never heard such beautiful rain.” Nora closes the channel. “Everyone's out. Tomorrow, the crossroads.”"
-   }
+   , "zh": "吉普车一声咆哮发动，打着滑驶进泥里。身后农庄里终于响起哨声和喊叫，但已经晚了。受伤的飞行员低声说着什么；克莱尔握住他的手。“他说他从没听过这么好听的雨。”诺拉结束通话。“都出来了。明天，路口。”"}
   },
   {
    "formato": 1,
@@ -585,7 +585,7 @@
    "nombre": {
     "es": "Tormenta de hierro",
     "en": "Iron Storm"
-   },
+   , "zh": "铁风暴"},
    "plantilla": "asalto",
    "mapa": "valle_del_trigo",
    "ficha_mapa": {
@@ -650,21 +650,21 @@
    "briefing": {
     "es": "Asalto final al cruce de caminos del Valle del Trigo, en plena tormenta. Avanza con todo el batallón, tanques y apoyo aéreo y toma las posiciones enemigas una a una. Usa los vehículos, coordina con tu escuadra y no te quedes al descubierto: los truenos ocultan el sonido de la artillería.",
     "en": "Final assault on the Valle del Trigo crossroads, in the middle of a storm. Advance with the whole battalion, tanks and air support and take the enemy positions one by one. Use the vehicles, work with your squad and don't stay in the open: the thunder hides the sound of incoming artillery."
-   },
+   , "zh": "风暴中向小麦谷路口发起最终突击。随全营、坦克和航空支援推进，逐一夺取敌军阵地。利用载具，与小队协同，别暴露在开阔地：雷声会掩住炮声。"},
    "hora": "dia",
    "clima": "tormenta",
    "capitulo": {
     "es": "Capítulo 7",
     "en": "Chapter 7"
-   },
+   , "zh": "第七章"},
    "narracion_inicio": {
     "es": "El cielo se ha puesto negro y no es solo humo. Retumban truenos de verdad entre los disparos de artillería, y cuesta distinguir unos de otros. En el camino, decenas de motores calientan a la vez: tanques, camiones, jeeps. El suelo vibra bajo las botas.\nPor la radio, entre chisporroteos, llega la voz del coronel Halder-Sohm, que ha descubierto la frecuencia aliada. «Sargento Arce, ¿verdad? Su fama le precede. El cruce es mío. Den media vuelta y nadie más tendrá que morir hoy.»\nNora corta la transmisión con un golpe seco. «No le hagas caso. Las órdenes son las mismas: tomar el cruce entero.»\nMolina, por una vez, habla en serio. «Sargento... ha sido un honor llegar pronto.»\nArce se levanta. «Todavía no hemos llegado. ¡Gaviota, adelante!»",
     "en": "The sky has turned black, and not only from smoke. Real thunder rolls between the artillery rounds, and it is hard to tell one from the other. On the road, dozens of engines warm up at once: tanks, trucks, jeeps. The ground trembles beneath your boots.\nThrough the crackle of the radio comes Colonel Halder-Sohm's voice; he has found the Allied frequency. “Sergeant Arce, isn't it? Your reputation precedes you. The crossroads is mine. Turn back, and nobody else has to die today.”\nNora cuts him off with a sharp click. “Ignore him. Orders haven't changed: take the whole crossroads.”\nFor once, Molina speaks seriously. “Sergeant... it's been an honour arriving early.”\nArce stands up. “We haven't arrived yet. Seagull, forward!”"
-   },
+   , "zh": "天空黑了下来，而且不只是烟。真正的雷声在炮声中滚动，很难分辨哪个是哪个。路上，几十台发动机同时预热：坦克、卡车、吉普。大地在靴底震动。\n无线电里，伴着杂音，传来哈尔德-索姆上校的声音——他发现了盟军的频率。“阿尔塞中士，对吧？您的大名如雷贯耳。路口是我的。掉头回去，今天就不用再死人了。”\n诺拉啪地切断通话。“别理他。命令不变：拿下整个路口。”\n莫利纳这一次说得很认真。“中士……能早到，是我的荣幸。”\n阿尔塞站起身。“我们还没到。海鸥，前进！”"},
    "narracion_fin": {
     "es": "La lluvia apaga los últimos incendios. Las banderas aliadas ondean sobre el cruce y los motores enemigos se alejan hacia el este o se callan para siempre. La radio crepita: es Halder-Sohm, con una voz más cansada que orgullosa. «Ustedes ganan, sargento. Que termine.» Arce baja el arma y, por primera vez en muchos días, oye su propia respiración.",
     "en": "The rain puts out the last fires. Allied flags fly over the crossroads, and the enemy engines either fade away to the east or fall silent for good. The radio crackles: Halder-Sohm, sounding more tired than proud. “You win, Sergeant. Let it end.” Arce lowers his weapon and, for the first time in many days, hears his own breathing."
-   }
+   , "zh": "雨浇灭了最后的火头。盟军旗帜在路口上空飘扬，敌方的发动机向东远去，或者永远沉默了。无线电沙沙作响：是哈尔德-索姆，声音比骄傲更疲惫。“你们赢了，中士。让它结束吧。”阿尔塞放下武器，许多天以来第一次，听见了自己的呼吸。"}
   }
  ]
 }

@@ -18,8 +18,9 @@ readable `textos.json` catalogue, which the released game loads exactly like the
 
 ## What is not translated yet
 
-- **Campaign narrative** (`data/campanas/*.json`, 740 long texts, about 275,000 characters). It falls back to
-  Spanish by design; a narrative pass is planned as a separate change.
+- **Campaign narrative** (`data/campanas/*.json`, 740 long texts, about 275,000 characters) is being translated
+  progressively: 4 of the 13 built-in campaigns (179 texts) are included so far; the rest fall back to Spanish
+  by design.
 - **HTML manuals** (`data/docs/*.html`, 7 files). They stay in Spanish for now.
 - **Recorded voice lines** are Spanish audio; their transcript strings stay Spanish so text and audio match.
 - **Rank names** keep the national originals (`Private`, `Schütze`, `Serzhant`…), the same as the English pack.

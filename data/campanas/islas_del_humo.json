@@ -5,11 +5,11 @@
  "nombre": {
   "es": "Islas del Humo",
   "en": "Islands of Smoke"
- },
+ , "zh": "硝烟群岛"},
  "descripcion": {
   "es": "La guerra en un archipiélago tropical, contada desde el mar, el aire y la selva. El marinero Ernesto Salas, del destructor Albatros, lucha isla a isla mientras su hermana Rosa cuida a los heridos en un hospital de campaña.",
   "en": "War in a tropical archipelago, told from the sea, the air and the jungle. Seaman Ernesto Salas of the destroyer Albatros fights island by island while his sister Rosa tends the wounded in a field hospital."
- },
+ , "zh": "热带群岛上的战争，从海上、空中和丛林三个视角讲述。信天翁号驱逐舰的水兵埃内斯托·萨拉斯一岛一岛地战斗，而他的姐姐罗莎在野战医院里照料伤员。"},
  "personajes": [
   {
    "id": "ernesto",
@@ -17,7 +17,7 @@
    "descripcion": {
     "es": "Protagonista. Marinero del destructor Albatros que aprende el oficio de radio sobre la marcha. Joven, nervioso y valiente cuando hace falta.",
     "en": "Protagonist. A seaman on the destroyer Albatros who learns radio work on the job. Young, nervous, and brave when it counts."
-   }
+   , "zh": "主角。信天翁号驱逐舰的水兵，在实战中学会了无线电。年轻、紧张，但该勇敢的时候绝不退缩。"}
   },
   {
    "id": "rosa",
@@ -25,7 +25,7 @@
    "descripcion": {
     "es": "Hermana mayor de Ernesto, enfermera en el hospital de campaña de Isla del Faro. Sus cartas son lo que mantiene a Ernesto en pie.",
     "en": "Ernesto's older sister, a nurse at the Isla del Faro field hospital. Her letters are what keep Ernesto going."
-   }
+   , "zh": "埃内斯托的姐姐，灯塔岛野战医院的护士。她的来信是支撑埃内斯托的力量。"}
   },
   {
    "id": "valverde",
@@ -33,7 +33,7 @@
    "descripcion": {
     "es": "Comandante del Albatros. Exigente, justa y con una voz que se oye por encima de cualquier tormenta.",
     "en": "Commanding officer of the Albatros. Demanding, fair, and with a voice that carries over any storm."
-   }
+   , "zh": "信天翁号舰长。要求严格、处事公正，她的声音能盖过任何风暴。"}
   },
   {
    "id": "vidal",
@@ -41,17 +41,17 @@
    "descripcion": {
     "es": "Radiotelegrafista veterana del desembarco en Europa, trasladada al Pacífico. Enseña a Ernesto a escuchar entre la estática.",
     "en": "A veteran radio operator from the landing in Europe, transferred to the Pacific. She teaches Ernesto to listen through the static."
-   }
+   , "zh": "经历过欧洲登陆作战的老资格报务员，后被调往太平洋。她教会埃内斯托在静电噪声中辨听。"}
   }
  ],
  "prologo": {
   "es": "La noche en cubierta tiene su propio idioma. El casco del destructor Albatros corta el agua con un siseo largo; las chimeneas respiran; en algún lugar, una escotilla mal cerrada golpea al ritmo de las olas. Y, por debajo de todo, el zumbido grave de las máquinas, que se mete en los huesos.\nEl marinero Ernesto Salas lee una carta a la luz roja de la sala de radio. Es de su hermana Rosa. «Aquí todo huele a sal y a desinfectante. Los heridos me preguntan por el mar y yo les hablo de ti. No hagas tonterías, hermanito.»\nSe abre la puerta. Entra una mujer de voz tranquila con una taza de café. «Cabo Nora Vidal. Vengo de Europa. Me han dicho que eres el nuevo de la radio.»\n«Solo sé cambiar de frecuencia, cabo.»\nNora se sienta y le pone los auriculares. «Entonces empezamos por lo importante. Cierra los ojos. Debajo de la estática siempre hay algo. Hay que aprender a oírlo.»\nPor el altavoz suena la capitana Valverde: «Rumbo a las islas. Zafarrancho al amanecer.»",
   "en": "Night on deck has a language of its own. The hull of the destroyer Albatros cuts the water with a long hiss; the funnels breathe; somewhere a badly latched hatch bangs in time with the waves. And beneath it all, the deep hum of the engines that gets into your bones.\nSeaman Ernesto Salas reads a letter by the red light of the radio room. It's from his sister Rosa. “Everything here smells of salt and disinfectant. The wounded ask me about the sea and I tell them about you. Don't do anything stupid, little brother.”\nThe door opens. A woman with a calm voice comes in holding a mug of coffee. “Corporal Nora Vidal. I've come from Europe. I'm told you're the new radio man.”\n“All I know is how to change frequency, Corporal.”\nNora sits down and puts the headphones on him. “Then we start with what matters. Close your eyes. Under the static there's always something. You have to learn to hear it.”\nCaptain Valverde's voice comes over the speaker: “Course for the islands. Battle stations at dawn.”"
- },
+ , "zh": "夜里的甲板有自己的语言。信天翁号的舰艏划开海水，拖出一声长长的嘶响；烟囱在呼吸；某处，一扇没关严的舱门随着浪的节奏砰砰作响。而在这一切之下，是机器低沉的嗡鸣，一直钻进骨头里。\n水兵埃内斯托·萨拉斯在无线电室的红灯下读一封信。是姐姐罗莎写来的。“这里到处是盐和消毒水的味道。伤员们问我海是什么样，我就跟他们讲你。别干傻事，弟弟。”\n门开了。一个声音平静的女人端着一杯咖啡走进来。“诺拉·比达尔下士。我从欧洲来。听说你是无线电室新来的。”\n“我只会换频率，下士。”\n诺拉坐下，把耳机戴在他头上。“那我们就从最重要的开始。闭上眼睛。静电下面总有点什么。得学会听见它。”\n扬声器里传来巴尔韦德舰长：“航向群岛。天亮时全员战备。”"},
  "epilogo": {
   "es": "La lluvia ha parado. Sobre la última isla flota todavía una nube de ceniza, pero el volcán ya solo gruñe de vez en cuando, como un perro viejo. En la playa, las lanchas van y vienen cargadas de heridos, de cajas, de hombres agotados que por fin se ríen.\nErnesto Salas encuentra a su hermana bajo la carpa del hospital, vendando la mano de un marinero. Rosa levanta la vista y deja caer la venda. Durante un rato no se dicen nada. Se oye el mar, el generador, una radio lejana que toca música.\n«Te dije que no hicieras tonterías», dice ella al fin, con la voz rota.\n«Hice las justas.»\nPor la radio portátil llega la voz de Nora Vidal, desde el Albatros. «Salas, aquí la cabo Vidal. Escucha bien la frecuencia de la flota.» Ernesto escucha. Debajo de la estática hay una sola palabra, repetida por cien voces en barcos distintos: alto el fuego.\nLa capitana Valverde hace sonar la sirena del destructor, larga, una sola vez. Los pájaros vuelven a la selva. Las islas, por fin, dejan de humear.",
   "en": "The rain has stopped. A cloud of ash still hangs over the last island, but the volcano only growls now and then, like an old dog. On the beach the boats come and go, loaded with wounded, crates, and exhausted men who are finally laughing.\nErnesto Salas finds his sister under the hospital tent, bandaging a sailor's hand. Rosa looks up and drops the bandage. For a while neither of them speaks. There is the sea, the generator, a distant radio playing music.\n“I told you not to do anything stupid,” she says at last, her voice breaking.\n“Only as much as I had to.”\nNora Vidal's voice comes over the portable radio from the Albatros. “Salas, Corporal Vidal here. Listen carefully to the fleet frequency.” Ernesto listens. Beneath the static is a single phrase, repeated by a hundred voices on a hundred ships: ceasefire.\nCaptain Valverde sounds the destroyer's siren, long, just once. The birds return to the jungle. At last, the islands stop smoking."
- },
+ , "zh": "雨停了。最后一座岛上空还浮着一团灰云，但火山只是偶尔低吼一声，像一条老狗。海滩上，登陆艇来来往往，载着伤员、箱子，还有终于笑出声来的筋疲力尽的士兵。\n埃内斯托·萨拉斯在医院帐篷下找到姐姐，她正在给一名水兵缠手。罗莎抬起头，绷带掉在地上。有好一会儿，两人谁也没说话。只听得见海、发电机，和远处收音机里的音乐。\n“我跟你说过别干傻事。”她终于开口，声音哑了。\n“我只干了该干的。”\n便携电台里传来诺拉·比达尔的声音，从信天翁号上。“萨拉斯，我是比达尔下士。仔细听舰队的频率。”埃内斯托听着。静电之下只有一个词，被不同船上一百个声音重复着：停火。\n巴尔韦德舰长拉响驱逐舰的汽笛，长长的，只响了一声。鸟儿飞回丛林。群岛终于不再冒烟。"},
  "misiones": [
   {
    "formato": 1,
@@ -59,7 +59,7 @@
    "nombre": {
     "es": "Rumbo a la niebla",
     "en": "Into the Fog"
-   },
+   , "zh": "驶向浓雾"},
    "plantilla": "contrafrancotirador",
    "mapa": "archipielago_coral",
    "ficha_mapa": {
@@ -119,19 +119,19 @@
    "briefing": {
     "es": "Contrafrancotirador en el Archipiélago del Coral, con niebla. Varios tiradores enemigos están escondidos en la selva. Localízalos por el sonido de sus disparos y su eco, acércate cubierto y elimínalos. Cuando hayas acabado con ellos, toma la posición marcada para asegurar la zona de descarga.",
     "en": "Counter-sniper mission in the Archipiélago del Coral, in fog. Several enemy snipers are hidden in the jungle. Track them by the sound of their shots and the echo, close in under cover and take them out. Once they are dealt with, capture the marked position to secure the unloading area."
-   },
+   , "zh": "珊瑚群岛反狙击作战，有雾。几名敌方射手藏在丛林里。靠枪声和回声定位他们，隐蔽接近并消灭。解决他们之后，占领标记阵地，确保卸载区安全。"},
    "capitulo": {
     "es": "Capítulo 1",
     "en": "Chapter 1"
-   },
+   , "zh": "第一章"},
    "narracion_inicio": {
     "es": "La niebla ha envuelto el archipiélago como algodón mojado. El Albatros avanza a paso de tortuga y la sonda hace ping, ping, ping contra los arrecifes. Detrás vienen los barcos del convoy, invisibles: solo se oyen sus sirenas, graves, llamándose unos a otros.\nEn la isla de fondeo, el grupo de tierra descarga cajas en la playa. Ernesto está entre ellos. Las olas lamen la arena; los cangrejos crujen entre las rocas; y, de vez en cuando, un disparo seco cae desde la selva.\nLa capitana Valverde habla por radio, cortante. «Tiradores en los árboles. No podemos descargar con ellos ahí. Salas, tú tienes buen oído. Encuéntralos.»\nNora añade en voz baja: «Cada disparo tiene su eco. Cuenta el tiempo entre el chasquido y el eco y sabrás a qué distancia está.»\nErnesto traga saliva y se adentra en la niebla.",
     "en": "The fog has wrapped the archipelago like wet cotton. The Albatros creeps forward, and the sounder goes ping, ping, ping against the reefs. The convoy ships follow, invisible: all you hear are their deep sirens, calling to one another.\nOn the anchorage island, the shore party is unloading crates on the beach. Ernesto is among them. Waves lap at the sand; crabs click among the rocks; and every so often a sharp shot falls from the jungle.\nCaptain Valverde comes over the radio, clipped. “Snipers in the trees. We can't unload with them there. Salas, you've got good ears. Find them.”\nNora adds quietly, “Every shot has its echo. Count the time between the crack and the echo and you'll know how far away he is.”\nErnesto swallows and steps into the fog."
-   },
+   , "zh": "浓雾像湿棉花一样裹住群岛。信天翁号像乌龟一样缓慢前进，测深仪对着礁石一声声地响：嘀，嘀，嘀。后面跟着护航船队，看不见，只听得见它们低沉的汽笛彼此呼应。\n在锚泊的岛上，登陆组正在海滩上卸箱子。埃内斯托就在其中。海浪舔着沙滩；螃蟹在石缝间窸窣作响；偶尔，一声干脆的枪响从丛林里落下。\n巴尔韦德舰长在无线电里说话，语气锋利。“树上有射手。他们在，我们就没法卸货。萨拉斯，你耳朵好。把他们找出来。”\n诺拉低声补充：“每一声枪响都有回声。数一数枪响和回声之间的时间，就知道距离。”\n埃内斯托咽了口唾沫，走进雾里。"},
    "narracion_fin": {
     "es": "Los disparos desde la selva se han callado. En la playa vuelve el ruido bueno: cajas que caen en la arena, cabos que se tensan, marineros que silban. Nora le da una palmada en la espalda. «Para ser tu primer día, no ha estado mal.» Ernesto se sienta en una caja y escribe dos líneas a Rosa: «Hoy he escuchado la selva. Da miedo, pero se le puede entender.»",
     "en": "The shots from the jungle have stopped. The good noise returns to the beach: crates dropping on sand, lines pulled taut, sailors whistling. Nora slaps him on the back. “Not bad for your first day.” Ernesto sits on a crate and writes two lines to Rosa: “Today I listened to the jungle. It's frightening, but you can understand it.”"
-   }
+   , "zh": "丛林里的枪声停了。海滩上又响起好的声音：箱子落进沙里，缆绳绷紧，水兵们吹着口哨。诺拉拍了拍他的背。“作为第一天，不算差。”埃内斯托坐在一只箱子上，给罗莎写了两行：“今天我听见了丛林。它很吓人，但能听懂。”"}
   },
   {
    "formato": 1,
@@ -139,7 +139,7 @@
    "nombre": {
     "es": "La estación de radio",
     "en": "The Radio Station"
-   },
+   , "zh": "无线电台"},
    "plantilla": "infiltracion",
    "mapa": "archipielago_coral",
    "ficha_mapa": {
@@ -203,21 +203,21 @@
    "briefing": {
     "es": "Infiltración nocturna en el Archipiélago del Coral, bajo la lluvia. Desembarca en silencio, sube por la selva evitando patrullas y centinelas y cumple los objetivos sin ser detectado. Muévete agachado y no dispares si no es imprescindible: si suena la alarma, llegarán refuerzos.",
     "en": "Night infiltration in the Archipiélago del Coral, in the rain. Land quietly, climb through the jungle avoiding patrols and sentries, and complete the objectives without being detected. Stay crouched and only fire if you must: if the alarm sounds, reinforcements will arrive."
-   },
+   , "zh": "珊瑚群岛夜间渗透，雨中行动。静默登陆，沿丛林上行，避开巡逻队和哨兵，不被发现地完成任务。弯腰移动，非必要不开枪：警报一响，增援就会赶到。"},
    "hora": "noche",
    "clima": "lluvia",
    "capitulo": {
     "es": "Capítulo 2",
     "en": "Chapter 2"
-   },
+   , "zh": "第二章"},
    "narracion_inicio": {
     "es": "Llueve a cántaros sobre el mar. El bote avanza a remo y cada gota que cae sobre el agua suena como un aplauso diminuto. En la isla, la selva gotea, croa y zumba. Arriba, en la colina, una estación de radio enemiga avisa a sus barcos de cada movimiento del convoy.\nNora le ha prestado a Ernesto sus auriculares viejos. «Si cortas sus cables, se quedan sordos. Si además te traes lo que guardan, nosotros oímos todo lo que digan.»\nLa capitana Valverde se despide desde el Albatros. «Volvemos a recogerte antes del amanecer. Sin luces y sin ruido, marinero.»\nEl bote toca la arena. Ernesto salta, se agacha bajo las hojas mojadas y escucha. Sobre su cabeza, en un árbol, una rama cruje. No es el viento: es un centinela que cambia de postura.",
     "en": "Rain is pouring onto the sea. The boat moves under oars, and every drop on the water sounds like a tiny round of applause. On the island the jungle drips, croaks and hums. Up on the hill, an enemy radio station warns their ships of every move the convoy makes.\nNora has lent Ernesto her old headphones. “Cut their cables and they go deaf. Bring back what they keep in there and we hear everything they say.”\nCaptain Valverde signs off from the Albatros. “We'll pick you up before dawn. No lights and no noise, sailor.”\nThe boat touches sand. Ernesto jumps out, ducks under the wet leaves and listens. Above his head, in a tree, a branch creaks. It isn't the wind: it's a sentry shifting his weight."
-   },
+   , "zh": "大雨倾盆落在海上。小艇靠桨前进，每一滴雨打在水面上都像一声微小的掌声。岛上，丛林在滴水、蛙鸣、虫响。高处山坡上，一座敌方无线电台正把船队的每一次动向通报给他们的军舰。\n诺拉把自己的旧耳机借给了埃内斯托。“切断他们的线，他们就聋了。要是再把他们的存档带回来，他们说什么我们都能听见。”\n巴尔韦德舰长从信天翁号上告别。“天亮前我们回来接你。不许开灯，不许出声，水兵。”\n小艇触到沙滩。埃内斯托跳下去，蹲在湿叶子下面听。头顶的树上，一根树枝咯吱一响。不是风：是哨兵换了个姿势。"},
    "narracion_fin": {
     "es": "En la sala de radio del Albatros, Nora gira los diales y sonríe por primera vez en toda la noche. «Silencio total en su frecuencia. Están sordos.» Ernesto, empapado y temblando, deja sobre la mesa todo lo que ha traído. La capitana Valverde lo mira de arriba abajo. «Salas, vaya a cambiarse. Y luego vuelva: tenemos un desembarco que preparar.»",
     "en": "In the Albatros radio room, Nora turns the dials and smiles for the first time all night. “Total silence on their frequency. They've gone deaf.” Ernesto, soaked and shivering, sets everything he has brought on the table. Captain Valverde looks him up and down. “Salas, go and change. Then come back: we have a landing to plan.”"
-   }
+   , "zh": "信天翁号的无线电室里，诺拉转动旋钮，整夜第一次露出笑容。“他们的频率彻底安静了。他们聋了。”浑身湿透、发抖的埃内斯托把带回来的东西放在桌上。巴尔韦德舰长上下打量他。“萨拉斯，去换身衣服。然后回来：我们有一场登陆要准备。”"}
   },
   {
    "formato": 1,
@@ -225,7 +225,7 @@
    "nombre": {
     "es": "Desembarco en Isla Ceniza",
     "en": "Landing on Ash Island"
-   },
+   , "zh": "灰烬岛登陆"},
    "plantilla": "desembarco",
    "mapa": "archipielago_coral",
    "ficha_mapa": {
@@ -293,21 +293,21 @@
    "briefing": {
     "es": "Desembarco en el Archipiélago del Coral. Llegarás en lancha con apoyo naval y aéreo desde el portaaviones. Sal del agua rápido, busca cobertura y avanza tierra adentro para tomar las posiciones enemigas, incluida la zona de la pista. Usa los vehículos que encuentres y no te quedes parado en la playa.",
     "en": "Landing in the Archipiélago del Coral. You will arrive by landing craft with naval and air support from the carrier. Get out of the water quickly, find cover and push inland to take the enemy positions, including the airstrip area. Use any vehicles you find and don't stop on the beach."
-   },
+   , "zh": "珊瑚群岛登陆。你将乘登陆艇，在航母的舰炮和航空支援下上岸。迅速离开水面，寻找掩护，向内陆推进，夺取敌军阵地，包括跑道区域。利用沿途找到的载具，不要在滩头停留。"},
    "hora": "dia",
    "clima": "despejado",
    "capitulo": {
     "es": "Capítulo 3",
     "en": "Chapter 3"
-   },
+   , "zh": "第三章"},
    "narracion_inicio": {
     "es": "Amanecer en el portaaviones. Los motores de los cazas arrancan uno tras otro, con toses y rugidos, y el viento de cubierta arrastra el olor a gasolina. Abajo, en el agua, las lanchas de desembarco hacen cola junto al casco, golpeándose con las olas.\nIsla Ceniza se recorta en el horizonte: una playa clara, la selva y, en el centro, la pista de aviación que todo el mundo quiere.\nLa capitana Valverde habla por la radio de la flota. «El Albatros cubre la playa con fuego naval. Sin esa pista, nuestros aviones no tienen dónde posarse. Hay que tomarla hoy.»\nNora le aprieta el hombro a Ernesto antes de que baje por la red. «Escucha a tu alrededor. Las balas silban. Si dejas de oír el silbido, es que pasaron lejos.»\nLa lancha se separa del barco. El motor ruge. Rumbo a la playa.",
     "en": "Dawn on the carrier. Fighter engines start one after another, coughing and roaring, and the deck wind carries the smell of petrol. Down on the water, landing craft queue along the hull, banging against the waves.\nAsh Island stands out on the horizon: a pale beach, the jungle and, in the middle, the airstrip everyone wants.\nCaptain Valverde speaks on the fleet radio. “The Albatros will cover the beach with naval fire. Without that strip, our planes have nowhere to land. We take it today.”\nNora squeezes Ernesto's shoulder before he climbs down the net. “Listen around you. Bullets whistle. If you stop hearing the whistle, they went wide.”\nThe landing craft pulls away from the ship. The engine roars. Heading for the beach."
-   },
+   , "zh": "航母上的黎明。战斗机的发动机一台接一台启动，咳嗽着、咆哮着，甲板上的风卷着汽油味。下方水面上，登陆艇贴着舰体排成一列，随着浪互相碰撞。\n灰烬岛在水平线上显出轮廓：一道浅色的海滩、丛林，以及正中央那条所有人都想要的机场跑道。\n巴尔韦德舰长通过舰队电台讲话。“信天翁号用舰炮覆盖海滩。没有那条跑道，我们的飞机就没有地方降落。今天必须拿下。”\n诺拉在埃内斯托沿网梯下船前捏了捏他的肩膀。“听你周围。子弹会嗖嗖响。要是听不见嗖声了，说明它们飞远了。”\n登陆艇离开军舰。发动机咆哮。驶向海滩。"},
    "narracion_fin": {
     "es": "El primer caza aliado toca la pista con un chirrido de ruedas y la tropa lo recibe con gritos. Ernesto, con la arena metida hasta en los dientes, se sienta junto a un búnker silencioso. Por la radio, Nora le pasa un mensaje que acaba de llegar del hospital de Isla del Faro. Es de Rosa: «Me dicen que estás en tierra. Ven a verme cuando puedas.»",
     "en": "The first Allied fighter touches down on the strip with a squeal of tyres and the troops greet it with cheers. Ernesto, with sand even in his teeth, sits by a silent bunker. On the radio, Nora relays a message just in from the Isla del Faro hospital. It's from Rosa: “They tell me you're ashore. Come and see me when you can.”"
-   }
+   , "zh": "第一架盟军战斗机轮胎尖叫着落在跑道上，部队爆发出欢呼。埃内斯托满嘴是沙，坐在一座沉默的碉堡旁。无线电里，诺拉转来一条刚从灯塔岛医院发来的消息。是罗莎：“他们说你上岸了。有空来看看我。”"}
   },
   {
    "formato": 1,
@@ -315,7 +315,7 @@
    "nombre": {
     "es": "El ojo del atolón",
     "en": "Eye of the Atoll"
-   },
+   , "zh": "环礁之眼"},
    "plantilla": "vigia",
    "mapa": "archipielago_coral",
    "ficha_mapa": {
@@ -379,19 +379,19 @@
    "briefing": {
     "es": "Vigía en el Archipiélago del Coral. Desde un punto alto, cubre a tu escuadra mientras avanza para tomar la posición enemiga. Escucha los pasos y los disparos, elimina a los enemigos que amenacen a tus compañeros y no dejes que los rodeen. Si tu escuadra cae, la misión fracasa.",
     "en": "Overwatch in the Archipiélago del Coral. From a high vantage point, cover your squad as they advance to capture the enemy position. Listen for footsteps and gunfire, take out any enemy who threatens your teammates and don't let them be surrounded. If your squad falls, the mission fails."
-   },
+   , "zh": "珊瑚群岛哨戒任务。从高处掩护你的小队推进，夺取敌方阵地。听脚步声和枪声，消灭威胁战友的敌人，别让他们被包围。小队全灭则任务失败。"},
    "capitulo": {
     "es": "Capítulo 4",
     "en": "Chapter 4"
-   },
+   , "zh": "第四章"},
    "narracion_inicio": {
     "es": "Al otro lado de Isla Ceniza, el enemigo se ha metido bajo tierra. Hay búnkeres y túneles en la ladera; de sus bocas sale un aire frío y húmedo y, a veces, voces que resuenan como dentro de una campana.\nLa escuadra va a tomar la entrada principal. Ernesto no irá con ellos. Lo han subido a una roca alta sobre el atolón, con un fusil de mira y la radio.\nNora lo guía desde el puesto de mando. «Desde arriba lo oyes todo: las olas, los pájaros, los pasos. Tú eres sus ojos, Salas. Si alguien sale de un túnel por detrás de ellos, avisa y dispara.»\nPor la radio, el jefe de escuadra habla jadeando. «Marinero, cúbrenos bien. Hay agujeros por todas partes.»\nEl sol cae hacia el mar. Las cigarras empiezan a cantar. Ernesto apoya la mejilla en la culata y respira despacio.",
     "en": "On the far side of Ash Island, the enemy has gone underground. There are bunkers and tunnels in the hillside; cold, damp air breathes out of their mouths, and sometimes voices that ring as if inside a bell.\nThe squad is going to take the main entrance. Ernesto won't go with them. They've put him on a high rock above the atoll, with a scoped rifle and the radio.\nNora guides him from the command post. “From up there you hear everything: the waves, the birds, the footsteps. You're their eyes, Salas. If anyone comes out of a tunnel behind them, call it and fire.”\nOn the radio, the squad leader speaks between breaths. “Sailor, cover us well. There are holes everywhere.”\nThe sun sinks towards the sea. The cicadas begin to sing. Ernesto rests his cheek on the stock and breathes slowly."
-   },
+   , "zh": "灰烬岛的另一侧，敌人钻进了地下。山坡上有碉堡和地道；洞口吹出阴冷潮湿的风，有时还传出像在钟里回响的人声。\n小队要去夺取主入口。埃内斯托不跟他们去。他被安排到环礁上方一块高岩上，带着一支带瞄准镜的步枪和电台。\n诺拉从指挥所引导他。“从上面你什么都听得见：海浪、鸟、脚步。你是他们的眼睛，萨拉斯。要是有人从他们背后的地道出来，报警，开枪。”\n无线电里，小队长喘着气说：“水兵，掩护好我们。到处都是洞口。”\n太阳向海面沉去。蝉开始鸣叫。埃内斯托把脸颊贴上枪托，慢慢呼吸。"},
    "narracion_fin": {
     "es": "La bandera aliada sube sobre la entrada de los túneles. Desde la roca, Ernesto oye a la escuadra gritar su nombre y, por primera vez, se ríe en voz alta. Pero la alegría dura poco. Nora habla por la radio con voz tensa. «Salas, baja de ahí. Hay movimiento enemigo hacia Isla del Faro. Hacia el hospital.»",
     "en": "The Allied flag goes up over the tunnel entrance. From the rock, Ernesto hears the squad shouting his name and, for the first time, he laughs out loud. But the joy doesn't last. Nora's voice on the radio is tight. “Salas, get down from there. Enemy movement towards Isla del Faro. Towards the hospital.”"
-   }
+   , "zh": "盟军旗帜升上地道入口上方。岩石上，埃内斯托听见小队喊他的名字，第一次放声笑了。但喜悦没有持续多久。诺拉在无线电里声音发紧。“萨拉斯，下来。敌军有动向，朝灯塔岛去了。朝医院去了。”"}
   },
   {
    "formato": 1,
@@ -399,7 +399,7 @@
    "nombre": {
     "es": "El hospital",
     "en": "The Hospital"
-   },
+   , "zh": "医院"},
    "plantilla": "supervivencia",
    "mapa": "cabo_tormenta",
    "ficha_mapa": {
@@ -455,21 +455,21 @@
    "briefing": {
     "es": "Supervivencia nocturna en Cabo Tormenta. Defiende la zona del hospital contra las oleadas enemigas que llegan desde la playa y aguanta hasta que llegue la ayuda. El viento tapa los motores y los pasos: escucha con atención, cambia de posición y ahorra munición. Cada minuto cuenta.",
     "en": "Night survival at Cabo Tormenta. Defend the hospital area against the enemy waves coming up from the beach and hold out until help arrives. The wind masks engines and footsteps: listen carefully, change position and conserve ammunition. Every minute counts."
-   },
+   , "zh": "风暴角夜间生存。守住医院区域，抵挡从海滩涌来的敌军波次，坚持到援军抵达。风会盖住发动机和脚步声：仔细听，变换位置，节省弹药。每一分钟都关键。"},
    "hora": "noche",
    "clima": "viento",
    "capitulo": {
     "es": "Capítulo 5",
     "en": "Chapter 5"
-   },
+   , "zh": "第五章"},
    "narracion_inicio": {
     "es": "Isla del Faro, de noche. El faro gira despacio y su motor zumba como un insecto enorme. Bajo él, en las casas de piedra de los antiguos fareros, está el hospital de campaña: catres, lámparas de aceite, un generador que tose y heridos que respiran con dificultad.\nRosa Salas abraza a su hermano tan fuerte que se le cae el casco. «Eres un idiota. Te dije que no vinieras.»\n«Me dijiste que viniera cuando pudiera.»\nDesde la playa llega el ruido que nadie quería oír: motores de lanchas enemigas, voces, el chasquido de las armas al cargarse.\nLa capitana Valverde habla por radio desde el mar, con el viento rugiendo detrás. «Salas, el Albatros está en camino, pero el temporal nos frena. Aguanten en el hospital hasta que lleguemos. Que no entre nadie.»\nRosa coge una lámpara. «Yo me ocupo de los heridos. Tú ocúpate de que sigan vivos.»",
     "en": "Isla del Faro, at night. The lighthouse turns slowly and its motor hums like a huge insect. Below it, in the old keepers' stone cottages, is the field hospital: camp beds, oil lamps, a coughing generator and wounded men breathing hard.\nRosa Salas hugs her brother so hard his helmet falls off. “You idiot. I told you not to come.”\n“You told me to come when I could.”\nFrom the beach comes the sound nobody wanted to hear: enemy boat engines, voices, the clack of weapons being loaded.\nCaptain Valverde radios from the sea, the wind roaring behind her. “Salas, the Albatros is on its way, but the gale is slowing us down. Hold the hospital until we get there. Let nobody in.”\nRosa picks up a lamp. “I'll take care of the wounded. You make sure they stay alive.”"
-   },
+   , "zh": "灯塔岛，夜里。灯塔缓慢旋转，电机嗡嗡作响，像一只巨大的昆虫。塔下，旧灯塔看守人的石屋里就是野战医院：行军床、油灯、一台咳嗽的发电机，还有呼吸困难着的伤员。\n罗莎·萨拉斯抱住弟弟，抱得太紧，他的头盔都掉了。“你这个白痴。我跟你说过别来。”\n“你说过能来的时候就来。”\n海滩方向传来谁都不想听见的声音：敌方登陆艇的发动机、人声、武器上膛的咔嗒声。\n巴尔韦德舰长从海上通过无线电讲话，身后风声咆哮。“萨拉斯，信天翁号正在赶来，但风暴拖住了我们。守住医院，等我们到。一个人都不许放进去。”\n罗莎拿起一盏灯。“我管伤员。你负责让他们活着。”"},
    "narracion_fin": {
     "es": "Una sirena larga corta el viento: el Albatros entra en la bahía con los cañones tronando. Las lanchas enemigas se retiran. En el hospital, Rosa apaga la lámpara y se sienta en el suelo, agotada, junto a su hermano. «Ha sido la noche más larga de mi vida.» Por la radio, Nora trae otra noticia: dos pilotos han caído en la selva de una isla vecina.",
     "en": "A long siren cuts through the wind: the Albatros sweeps into the bay with its guns thundering. The enemy boats pull back. In the hospital, Rosa puts out her lamp and sits on the floor beside her brother, exhausted. “That was the longest night of my life.” On the radio, Nora brings more news: two pilots have gone down in the jungle of a neighbouring island."
-   }
+   , "zh": "一声长笛划破风声：信天翁号驶入海湾，舰炮轰鸣。敌方登陆艇撤退。医院里，罗莎熄了灯，筋疲力尽地坐到弟弟身边的地上。“这是我一生中最长的一夜。”无线电里，诺拉又带来一条消息：两名飞行员坠落在邻岛的丛林里。"}
   },
   {
    "formato": 1,
@@ -477,7 +477,7 @@
    "nombre": {
     "es": "Pilotos perdidos",
     "en": "Lost Pilots"
-   },
+   , "zh": "失踪的飞行员"},
    "plantilla": "rescate",
    "mapa": "archipielago_coral",
    "ficha_mapa": {
@@ -542,20 +542,20 @@
    "briefing": {
     "es": "Rescate nocturno bajo la lluvia en el Archipiélago del Coral. Atraviesa la selva, llega a la posición donde retienen al prisionero, libéralo y llévalo de vuelta a la zona segura. El prisionero te seguirá: protégelo y no te alejes de él. La lluvia y la selva tapan los sonidos; las patrullas son muchas y están alerta.",
     "en": "Night rescue in the rain in the Archipiélago del Coral. Cross the jungle, reach the position where the prisoner is held, free him and bring him back to the safe zone. The prisoner will follow you: protect him and stay close. Rain and jungle swallow sounds; the patrols are many and alert."
-   },
+   , "zh": "珊瑚群岛雨夜营救。穿过丛林，抵达关押俘虏的位置，救出他并带回安全区。俘虏会跟着你：保护他，别离他太远。雨和丛林会掩盖声音；巡逻队很多，而且警惕。"},
    "clima": "lluvia",
    "capitulo": {
     "es": "Capítulo 6",
     "en": "Chapter 6"
-   },
+   , "zh": "第六章"},
    "narracion_inicio": {
     "es": "El hidroavión vuela bajo, por debajo de las nubes, y la lluvia golpea el fuselaje como piedrecitas. La piloto, una teniente de voz seca que vino del frente del desierto, habla por encima del ruido de los motores.\n«Los dejo en la playa norte y espero en la ensenada. Tienen hasta que deje de llover. Después, me ven desde cualquier sitio.»\nErnesto asiente. En la radio, Nora sigue la señal débil de los pilotos caídos. «Siguen vivos. Uno está herido. Los tienen en un puesto de guardia en la selva.»\nEl hidroavión se posa sobre el agua con un golpe y un chapoteo. Ernesto salta al mar, que está tibio, y nada hasta la arena. La selva, de noche y con lluvia, es un muro de ruido: agua, ranas, hojas. Y, en algún lugar, risas de soldados alrededor de una radio.",
     "en": "The seaplane flies low beneath the clouds, rain rattling on the fuselage like pebbles. The pilot, a lieutenant with a dry voice who came from the desert front, speaks over the roar of the engines.\n“I'll drop you on the north beach and wait in the cove. You have until the rain stops. After that, they'll see me from anywhere.”\nErnesto nods. On the radio, Nora is following the faint signal of the downed pilots. “They're still alive. One is wounded. They're being held at a guard post in the jungle.”\nThe seaplane hits the water with a thump and a splash. Ernesto drops into the sea, which is warm, and swims to the sand. The jungle at night, in the rain, is a wall of noise: water, frogs, leaves. And somewhere, soldiers laughing around a radio."
-   },
+   , "zh": "水上飞机低飞在云层下，雨点像小石子一样打在机身上。飞行员是个声音干脆的女中尉，从沙漠战线调来，她压过发动机的噪声说话。\n“我把你们放在北滩，在湾里等。你们有到雨停为止的时间。之后，在任何地方看见我都行。”\n埃内斯托点头。无线电里，诺拉在追踪坠落飞行员的微弱信号。“他们还活着。一个受伤了。他们被关在丛林里的一个哨所。”\n水上飞机落水，一记闷响，溅起水花。埃内斯托跳进温暖的海里，游向沙滩。夜雨中的丛林是一堵声音的墙：水声、蛙鸣、树叶。还有某处，士兵们围着一台收音机的笑声。"},
    "narracion_fin": {
     "es": "El hidroavión despega pesado, rozando las olas, con todos a bordo. La piloto se ríe por el intercomunicador. «Rescatar gente perdida en sitios imposibles. Esto ya lo he hecho antes, en otra arena.» El piloto herido aprieta la mano de Ernesto. Por la radio, la capitana Valverde da la orden que todos esperaban y temían: «Mañana, la última isla.»",
     "en": "The seaplane lifts off heavily, skimming the waves, with everyone aboard. The pilot laughs over the intercom. “Rescuing lost people from impossible places. I've done this before, on different sand.” The wounded pilot squeezes Ernesto's hand. On the radio, Captain Valverde gives the order everyone has been waiting for and dreading: “Tomorrow, the last island.”"
-   }
+   , "zh": "水上飞机满载着人，擦着浪头沉重起飞。飞行员在通话器里笑了。“在不可能的地方救人。这活儿我以前干过，在另一片沙地上。”受伤的飞行员握住埃内斯托的手。无线电里，巴尔韦德舰长下达了所有人都在等待又害怕的命令：“明天，最后一座岛。”"}
   },
   {
    "formato": 1,
@@ -563,7 +563,7 @@
    "nombre": {
     "es": "El volcán",
     "en": "The Volcano"
-   },
+   , "zh": "火山"},
    "plantilla": "asalto",
    "mapa": "archipielago_coral",
    "ficha_mapa": {
@@ -628,21 +628,21 @@
    "briefing": {
     "es": "Asalto final en el Archipiélago del Coral, bajo una tormenta tropical. Avanza con toda la fuerza aliada, vehículos y apoyo aéreo y naval, y toma las posiciones enemigas una a una. La lluvia, los truenos y el volcán tapan muchos sonidos: no avances solo, usa la cobertura y recupera cualquier posición perdida.",
     "en": "Final assault in the Archipiélago del Coral, in a tropical storm. Advance with the full Allied force, vehicles, and air and naval support, and take the enemy positions one by one. Rain, thunder and the volcano drown out many sounds: don't advance alone, use cover and retake any position you lose."
-   },
+   , "zh": "珊瑚群岛最终突击，热带风暴中。随全部盟军兵力推进，配属载具、航空与舰炮支援，逐一夺取敌军阵地。雨、雷和火山会掩盖许多声音：不要单独推进，利用掩护，夺回任何失守的阵地。"},
    "hora": "dia",
    "clima": "tormenta",
    "capitulo": {
     "es": "Capítulo 7",
     "en": "Chapter 7"
-   },
+   , "zh": "第七章"},
    "narracion_inicio": {
     "es": "La última isla tiene un volcán que no ha dejado de rugir en toda la noche. El cielo es una mezcla de nubes de tormenta y ceniza, y la lluvia cae tibia y sucia. Cada pocos minutos la tierra tiembla y el mar responde con un golpe de ola.\nToda la flota está aquí. Los cañones del Albatros truenan, los cazas cruzan por encima de las nubes, las lanchas esperan su turno. Por la radio, cien voces se pisan unas a otras.\nLa capitana Valverde corta el ruido con su voz. «Esta es la última. Después de hoy, nadie más tendrá que bajar a estas playas. Salas, quiero oír su voz en la radio cuando acabe el día.»\nNora habla solo para él. «Debajo de la estática siempre hay algo, ¿recuerdas? Hoy tiene que ser buena noticia.»\nErnesto se ajusta el casco. Rosa le ha cosido una medalla de la Virgen del Mar en el forro.",
     "en": "The last island has a volcano that has roared all night long. The sky is a mix of storm clouds and ash, and the rain falls warm and dirty. Every few minutes the ground shakes and the sea answers with a surge of waves.\nThe whole fleet is here. The Albatros guns thunder, fighters cross above the clouds, landing craft wait their turn. On the radio, a hundred voices talk over one another.\nCaptain Valverde cuts through the noise. “This is the last one. After today, nobody else will have to come ashore on these beaches. Salas, I want to hear your voice on the radio when the day is done.”\nNora speaks just to him. “Under the static there's always something, remember? Today it has to be good news.”\nErnesto adjusts his helmet. Rosa has sewn a small medal of Our Lady of the Sea into the lining."
-   },
+   , "zh": "最后一座岛上的火山整夜都在咆哮。天空是暴风云与火山灰的混合，雨温热而肮脏。每隔几分钟，大地就颤抖一次，海面便以一记浪头回应。\n整支舰队都在这里。信天翁号的舰炮轰鸣，战斗机掠过云层，登陆艇在等待轮次。无线电里，上百个声音互相压过。\n巴尔韦德舰长的声音压住嘈杂。“这是最后一座。过了今天，再没人需要登上这些海滩。萨拉斯，今天结束时，我要在无线电里听见你的声音。”\n诺拉只对他说：“静电下面总有点什么，记得吗？今天那得是好消息。”\n埃内斯托扶正头盔。罗莎在衬里上给他缝了一枚海之圣母的徽章。"},
    "narracion_fin": {
     "es": "Las banderas aliadas ondean sobre toda la isla y el volcán, como si también estuviera cansado, solo deja escapar un suspiro de humo. Ernesto pulsa el botón de la radio. Le tiembla la voz. «Aquí Salas. Isla tomada. Repito: isla tomada.» Por el altavoz del Albatros se oye a la tripulación aplaudir. Nora no dice nada; solo deja abierto el canal para que él lo oiga.",
     "en": "Allied flags fly across the whole island, and the volcano, as if it too were tired, lets out only a sigh of smoke. Ernesto presses the radio switch. His voice is shaking. “Salas here. Island taken. I repeat: island taken.” Over the Albatros loudspeaker the crew can be heard applauding. Nora says nothing; she just leaves the channel open so he can hear it."
-   }
+   , "zh": "盟军旗帜在全岛飘扬，火山仿佛也累了，只吐出一口烟。埃内斯托按下无线电按钮，声音发抖。“这里是萨拉斯。岛已拿下。重复：岛已拿下。”信天翁号的扬声器里传来舰员的掌声。诺拉什么也没说，只是把频道一直开着，让他听见。"}
   }
  ]
 }

@@ -7,11 +7,11 @@
  "nombre": {
   "es": "Los olvidados",
   "en": "The Forgotten"
- },
+ , "zh": "被遗忘的人"},
  "descripcion": {
   "es": "De 1968 a 1975, una compañía paracaidista del Ejército de la República de Vietnam combate por su país desde la noche del Tet hasta la caída de Saigón: Tan Son Nhut, Hue, el delta del Mekong y el cerco de An Loc. El teniente Lam, el viejo sargento Tu, el joven Khoa y Mai, la enfermera, viven una guerra que el mundo casi no recuerda contada desde su lado.",
   "en": "From 1968 to 1975, a paratrooper company of the Army of the Republic of Vietnam fights for its country from the night of Tet to the fall of Saigon: Tan Son Nhut, Hue, the Mekong Delta and the siege of An Loc. Lieutenant Lam, old Sergeant Tu, young Khoa and Mai the nurse live through a war the world has almost forgotten to tell from their side."
- },
+ , "zh": "1968年至1975年，一支越南共和国军伞兵连从顺化春节之夜到西贡陷落，为自己的国家而战：新山一、顺化、湄公河三角洲、安禄之围。林中尉、老军士秀、年轻的科，还有护士梅，经历着一场世界几乎不再记得的战争——从他们这一侧讲述。"},
  "personajes": [
   {
    "id": "lam",
@@ -19,7 +19,7 @@
    "descripcion": {
     "es": "Protagonista. Oficial paracaidista nacido en Hue, hijo de una maestra. Callado, justo, incapaz de dejar atrás a uno de sus hombres. Será capitán en An Loc.",
     "en": "Protagonist. A paratrooper officer born in Hue, a schoolteacher's son. Quiet, fair, unable to leave any of his men behind. He will be a captain at An Loc."
-   }
+   , "zh": "主角。出生在顺化的伞兵军官，母亲是教师。沉默、公正，无法把任何一个部下丢下。到安禄时他已是上尉。"}
   },
   {
    "id": "tu",
@@ -27,7 +27,7 @@
    "descripcion": {
     "es": "El veterano. Saltó sobre Dien Bien Phu en 1954 con los paracaidistas vietnamitas de la Unión Francesa. Fuma, escucha y dice lo justo. Dice que solo le asustan los mosquitos.",
     "en": "The veteran. He jumped into Dien Bien Phu in 1954 with the Vietnamese paratroopers of the French Union. He smokes, listens and says only what is needed. He claims only mosquitoes scare him."
-   }
+   , "zh": "老兵。1954年随法属联邦的越南伞兵空降奠边府。抽烟、倾听，只说该说的话。他说自己只怕蚊子。"}
   },
   {
    "id": "khoa",
@@ -35,7 +35,7 @@
    "descripcion": {
     "es": "Recluta de diecisiete años de Ben Tre, en el delta. Canta las canciones antiguas del sur con una voz que hace callar a todos. Llegará a sargento.",
     "en": "A seventeen-year-old recruit from Ben Tre, in the Delta. He sings the old southern songs in a voice that silences everyone. He will rise to sergeant."
-   }
+   , "zh": "来自三角洲槟椥的十七岁新兵。唱南方的老歌，嗓音一开，所有人都会安静。后来当上了军士。"}
   },
   {
    "id": "mai",
@@ -43,7 +43,7 @@
    "descripcion": {
     "es": "Enfermera militar y esposa de Lam. Vive con sus hijos en el campamento de las familias paracaidistas de Saigón. Lleva el nombre de la flor amarilla del Tet.",
     "en": "A military nurse and Lam's wife. She lives with their children in the paratroopers' family camp in Saigon. She is named after the yellow flower of Tet."
-   }
+   , "zh": "军中护士，林的妻子。带着孩子住在西贡伞兵家属营区。她的名字就是春节里那种黄花的名字。"}
   },
   {
    "id": "whitley",
@@ -51,17 +51,17 @@
    "descripcion": {
     "es": "Asesor estadounidense de la compañía, de Texas. Habla vietnamita con acento del delta. Se marcha con su ejército en 1973, pero no se olvida de sus amigos.",
     "en": "The company's American adviser, from Texas. He speaks Vietnamese with a Delta accent. He leaves with his army in 1973, but he does not forget his friends."
-   }
+   , "zh": "连里的美国顾问，来自得克萨斯。说越南语带着三角洲口音。1973年随美军撤离，但从未忘记这些朋友。"}
   }
  ],
  "prologo": {
   "es": "Escucha. Es la víspera del Tet de 1968, el Año del Mono, en el campamento de las familias paracaidistas de Saigón. Huele a incienso, a pasteles de arroz envueltos en hojas de plátano que hierven desde ayer en grandes ollas y a la pólvora de los primeros petardos. En cada puerta hay una rama de flores amarillas de albaricoque, la flor mai, que en el sur anuncia el año nuevo.\nEl teniente Tran Quoc Lam sostiene a su hija pequeña en brazos y mira cómo su mujer, Mai, que se llama como la flor, coloca fruta en el altar de los antepasados. Es enfermera militar y tiene las manos más firmes que Lam ha visto nunca.\nEl sargento Nguyen Van Tu fuma en el escalón de la casa. Tiene casi cincuenta años. Saltó en paracaídas sobre Dien Bien Phu en 1954, con los franceses, y desde entonces dice que ya no le asusta nada salvo los mosquitos.\nEl soldado Vo Minh Khoa, de diecisiete años, recién llegado del delta, canta una canción antigua de su tierra con una voz que hace callar a los vecinos. Al terminar, se ruboriza.\nSe ha anunciado una tregua por la fiesta y la mitad del ejército está de permiso. Pero el batallón de Lam vuela mañana hacia el norte. Lam piensa en su madre, que vive en Hue, y en la carta que todavía no le ha escrito.\nA medianoche suenan todos los petardos de Saigón a la vez. Lam abraza a su familia y se pone la boina roja. No sabe que esta es la última noche tranquila en mucho tiempo. Así empiezan los olvidados.",
   "en": "Listen. It is the eve of Tet 1968, the Year of the Monkey, in the paratroopers' family camp in Saigon. It smells of incense, of rice cakes wrapped in banana leaves that have been simmering in big pots since yesterday, and of the powder of the first firecrackers. On every door hangs a branch of yellow apricot blossom, the mai flower, which in the South announces the new year.\nLieutenant Tran Quoc Lam holds his little daughter in his arms and watches his wife, Mai, who is named after the flower, set fruit on the ancestors' altar. She is a military nurse and has the steadiest hands Lam has ever seen.\nSergeant Nguyen Van Tu smokes on the doorstep. He is nearly fifty. He parachuted into Dien Bien Phu in 1954, with the French, and ever since he has said that nothing scares him except mosquitoes.\nPrivate Vo Minh Khoa, seventeen and fresh from the Delta, sings an old song from his homeland in a voice that silences the neighbours. When he finishes, he blushes.\nA truce has been announced for the holiday and half the army is on leave. But Lam's battalion flies north tomorrow. Lam thinks of his mother, who lives in Hue, and of the letter he still hasn't written her.\nAt midnight every firecracker in Saigon goes off at once. Lam hugs his family and puts on his red beret. He doesn't know this is the last quiet night for a long time. This is how the forgotten begin."
- },
+ , "zh": "听。这是1968年春节前夕，猴年，西贡伞兵家属营区。空气里有香火味，有昨天起就在大锅里煮着的、用芭蕉叶包着的年粽味，还有最早几串鞭炮的火药味。每家门口都插着一枝黄花——梅枝，在南方，它宣告新年的到来。\n陈国林中尉抱着小女儿，看着妻子梅——她的名字就是那种花——把水果摆上祖先祭台。她是军中护士，那双手是林见过最稳的手。\n阮文秀军士坐在屋前台阶上抽烟。他快五十岁了。1954年，他跟着法国人在奠边府跳过伞，从那以后他就说，除了蚊子，他什么都不怕。\n十七岁的士兵武明科刚从三角洲来，唱着家乡的一首老歌，嗓音一开，邻居们都静了下来。唱完，他红了脸。\n节日期间宣布了停火，半数部队都在休假。但林的营明天就要飞往北方。林想着住在顺化的母亲，想着那封还没写出的信。\n午夜，西贡所有鞭炮同时炸响。林拥抱家人，戴上红色贝雷帽。他不知道，这是很久以来最后一个平静的夜晚。《被遗忘的人》就这样开始了。"},
  "epilogo": {
   "es": "Escucha. Es la noche del Tet de 1995 en un barrio de California que los vecinos llaman la Pequeña Saigón. Huele a incienso y a pasteles de arroz envueltos en hojas, igual que hace veintisiete años. En el altar de los antepasados hay una rama de flores amarillas, aunque aquí cuesta mucho encontrarlas.\nTran Quoc Lam tiene el pelo blanco y anda despacio. Después de la guerra pasó siete años en campos de reeducación, en el norte, cortando bambú y aprendiendo a callar. Cuando salió, tardó otros diez en poder reunirse con su familia. Mai lo esperó todo ese tiempo y sacó adelante a los niños, que ya tienen hijos propios.\nEsta noche llega una carta de Vietnam. Es de Khoa. Se quedó en Ben Tre, se casó y tiene una barca y cuatro nietos. Escribe que a veces, en el mercado, habla con un antiguo soldado del Norte que también perdió a sus amigos. Hablan de pesca. No hablan de la guerra.\nA las doce en punto llama por teléfono Frank Whitley desde Texas, como cada año.\nCuando suenan los petardos, Lam cierra los ojos. Piensa en el sargento Tu, bajo su árbol de caucho en An Loc. Piensa en su madre, en el maestro de los jazmines, en los muchachos de boina roja que no tienen tumba. Piensa en los otros muchachos, los del Norte, que también tenían madres.\nPara unos, abril de 1975 fue la reunificación. Para otros, el principio del exilio. Lam ha aprendido a sostener las dos verdades en la misma mano.\nMai le pone una taza de té delante. «Ya estás en casa», le dice. Y por primera vez en veinte años, él la cree.",
   "en": "Listen. It is the night of Tet 1995, in a Californian neighbourhood the locals call Little Saigon. It smells of incense and of rice cakes wrapped in leaves, just as it did twenty-seven years ago. On the ancestors' altar there is a branch of yellow blossom, though it is hard to find here.\nTran Quoc Lam's hair is white now, and he walks slowly. After the war he spent seven years in re-education camps in the North, cutting bamboo and learning to keep silent. When he came out it took him another ten years to be reunited with his family. Mai waited all that time and raised the children, who now have children of their own.\nTonight a letter arrives from Vietnam. It is from Khoa. He stayed in Ben Tre, married, and has a boat and four grandchildren. He writes that sometimes, at the market, he talks with a former Northern soldier who also lost his friends. They talk about fishing. They don't talk about the war.\nAt midnight on the dot, Frank Whitley phones from Texas, as he does every year.\nWhen the firecrackers go off, Lam closes his eyes. He thinks of Sergeant Tu, under his rubber tree at An Loc. He thinks of his mother, of the schoolteacher with the jasmine, of the boys in red berets who have no grave. He thinks of the other boys, the ones from the North, who had mothers too.\nFor some, April 1975 was reunification. For others, the beginning of exile. Lam has learned to hold both truths in the same hand.\nMai sets a cup of tea in front of him. “You're home now,” she says. And for the first time in twenty years, he believes her."
- },
+ , "zh": "听。这是1995年春节之夜，加利福尼亚一个被邻居们叫作“小西贡”的街区。空气里有香火味和粽叶包着的年粽味，跟二十七年前一样。祖先祭台上摆着一枝黄花，尽管在这里很难找到。\n陈国林头发白了，走路很慢。战后他在北方的再教育营待了七年，砍竹子，学着沉默。出来后，又过了十年才得以与家人团聚。梅等了他那么久，把孩子们拉扯大，如今孩子们也有了自己的孩子。\n今晚来了一封越南的信。是科写的。他留在槟椥，结了婚，有一条船，四个孙辈。他写道，有时在集市上，他会跟一个同样失去战友的北方老兵聊天。他们聊打鱼。不聊战争。\n午夜整，得克萨斯的弗兰克·惠特利打来电话，像每年一样。\n鞭炮响起时，林闭上眼睛。他想起安禄那棵橡胶树下的秀军士。想起母亲，想起种茉莉的老师，想起那些没有坟墓的红贝雷帽青年。也想起另一些青年，北方的青年，他们也有母亲。\n对一些人来说，1975年4月是统一。对另一些人来说，是流亡的开始。林学会了把两个真相握在同一只手里。\n梅把一杯茶放在他面前。“你已经到家了。”她说。二十年来第一次，他相信了。"},
  "misiones": [
   {
    "formato": 1,
@@ -69,7 +69,7 @@
    "nombre": {
     "es": "El Año del Mono",
     "en": "The Year of the Monkey"
-   },
+   , "zh": "猴年"},
    "plantilla": "defensa",
    "mapa": "v_saigon_tet",
    "ficha_mapa": {
@@ -152,21 +152,21 @@
    "briefing": {
     "es": "Treinta y uno de enero de 1968, la noche del Tet. Con la mitad del ejército de permiso por la tregua, el Frente Nacional de Liberación ataca Saigón por sorpresa. Con el 8.º Batallón Paracaidista, defiende tu posición en la base aérea de Tan Son Nhut, protege el depósito de munición y rechaza a los atacantes.",
     "en": "The thirty-first of January 1968, the night of Tet. With half the army on leave for the truce, the National Liberation Front launches a surprise attack on Saigon. With the 8th Airborne Battalion, defend your position at Tan Son Nhut air base, protect the ammunition depot and drive back the attackers."
-   },
+   , "zh": "1968年1月31日，春节之夜。由于停火，半数部队休假，民族解放阵线突袭西贡。随第八伞兵营防守新山一空军基地的阵地，保护弹药库，击退进攻者。"},
    "hora": "noche",
    "clima": "despejado",
    "capitulo": {
     "es": "Capítulo 1",
     "en": "Chapter 1"
-   },
+   , "zh": "第一章"},
    "narracion_inicio": {
     "es": "Madrugada del treinta y uno de enero de 1968, base aérea de Tan Son Nhut. El Octavo Batallón Paracaidista espera junto a la pista el avión que debe llevarlo al norte por la mañana. Lam se despidió de su familia a medianoche, entre petardos y flores. Todavía le huelen las manos a incienso.\nLos hombres duermen sobre las mochilas. Khoa tararea para no dormirse. El sargento Tu está despierto, como siempre, sentado con el fusil sobre las rodillas, escuchando.\nHacia las tres, Tu levanta la cabeza. «Teniente. Eso no son petardos.»\nLam escucha. Al otro lado de la alambrada, por el oeste de la base, suenan ráfagas cortas y secas y la explosión de un cohete. Las sirenas empiezan a aullar. Un oficial de la fuerza aérea pasa corriendo, sin casco.\n«¡Han entrado en el perímetro! ¡Paracaidistas, a la puerta oeste!»\nKhoa mira a Lam con los ojos muy abiertos. Es su primera vez. Lam le pone la mano en el hombro. «Quédate al lado del sargento. Haz lo que haga él.»\nLos hombres se levantan sin una palabra. El batallón que iba a volar al norte combatirá esta noche en su propia ciudad.",
     "en": "The early hours of the thirty-first of January 1968, Tan Son Nhut air base. The Eighth Airborne Battalion waits beside the runway for the plane that is to take it north in the morning. Lam said goodbye to his family at midnight, among firecrackers and flowers. His hands still smell of incense.\nThe men sleep on their packs. Khoa hums to stay awake. Sergeant Tu is awake, as always, sitting with his rifle across his knees, listening.\nAround three, Tu raises his head. “Lieutenant. Those aren't firecrackers.”\nLam listens. Beyond the wire, on the west side of the base, come short, dry bursts and the blast of a rocket. The sirens start to wail. An air force officer runs past without a helmet.\n“They're inside the perimeter! Paratroopers, to the west gate!”\nKhoa looks at Lam with wide eyes. It's his first time. Lam puts a hand on his shoulder. “Stay next to the sergeant. Do what he does.”\nThe men get up without a word. The battalion that was meant to fly north will fight tonight in its own city."
-   },
+   , "zh": "1968年1月31日凌晨，新山一空军基地。第八伞兵营在跑道旁等待早晨送他们北上的飞机。午夜时分，林在鞭炮和花丛中与家人告别。他的手上还留着香火味。\n士兵们枕着背包睡下。科哼着歌不让自己睡着。秀军士像往常一样醒着，抱着步枪坐在那里，听着。\n将近三点，秀抬起头。“中尉。那不是鞭炮。”\n林听着。铁丝网另一侧，基地西面，传来短促干脆的点射和一声火箭弹爆炸。警报开始嚎叫。一名空军军官跑过，没戴头盔。\n“他们进了外围！伞兵，去西门！”\n科睁大眼睛看着林。这是他的第一次。林把手放在他肩上。“跟紧军士。他做什么，你就做什么。”\n士兵们一言不发地起身。本该飞往北方的这个营，今夜要在自己的城市里作战。"},
    "narracion_fin": {
     "es": "Amanece con humo sobre la pista. Los atacantes se han retirado, dejando atrás a sus muertos. Por la radio llegan nombres que dan escalofríos: la embajada estadounidense, el palacio, la emisora nacional, Cholon. Lam se acerca a uno de los guerrilleros caídos, casi un niño, y le cierra los ojos. Tu enciende un cigarrillo. «Ellos también tenían familia esta noche, teniente.» Khoa, temblando, mira el cielo. El avión hacia el norte no saldrá hoy. Ni mañana.",
     "en": "Dawn comes with smoke over the runway. The attackers have pulled back, leaving their dead behind. Names come over the radio that send a chill down the spine: the American embassy, the palace, the national radio station, Cholon. Lam goes over to one of the fallen guerrillas, barely more than a boy, and closes his eyes. Tu lights a cigarette. “They had families tonight too, Lieutenant.” Khoa, shaking, looks up at the sky. The plane north won't leave today. Or tomorrow."
-   }
+   , "zh": "天亮时，跑道上空飘着烟。进攻者已经撤退，留下他们的死者。无线电里传来令人发冷的地名：美国大使馆、总统府、国家广播电台、堤岸。林走到一名倒下的游击队员身边，那几乎还是个孩子，他替他合上眼睛。秀点起一支烟。“他们今晚也有家人，中尉。”科抖着，望向天空。飞往北方的飞机今天不会起飞。明天也不会。"}
   },
   {
    "formato": 1,
@@ -174,7 +174,7 @@
    "nombre": {
     "es": "Calles de Saigón",
     "en": "Streets of Saigon"
-   },
+   , "zh": "西贡街头"},
    "plantilla": "contrafrancotirador",
    "mapa": "v_saigon_tet",
    "ficha_mapa": {
@@ -252,19 +252,19 @@
    "briefing": {
     "es": "Primero de febrero de 1968. Los combates del Tet siguen en los barrios de Saigón y tiradores del Frente Nacional de Liberación dominan las calles desde los tejados. Localízalos por el sonido de sus disparos, neutralízalos uno a uno y asegura la zona. Las casas están llenas de civiles: dispara solo cuando estés seguro.",
     "en": "The first of February 1968. The Tet fighting goes on in the districts of Saigon, and National Liberation Front snipers dominate the streets from the rooftops. Find them by the sound of their shots, take them out one by one and secure the area. The houses are full of civilians: only fire when you are sure."
-   },
+   , "zh": "1968年2月1日。春节攻势在西贡各街区继续，民族解放阵线的射手占据屋顶，控制街道。靠枪声定位他们，逐个消灭，确保区域安全。房屋里满是平民：只有确认目标才开枪。"},
    "capitulo": {
     "es": "Capítulo 2",
     "en": "Chapter 2"
-   },
+   , "zh": "第二章"},
    "narracion_inicio": {
     "es": "Primero de febrero de 1968. Saigón ya no suena a fiesta. Suena a helicópteros, a sirenas y a disparos aislados que rebotan entre las casas. En los barrios del oeste, hacia el hipódromo de Phu Tho, los guerrilleros siguen escondidos en las azoteas y en los pisos altos.\nLa compañía de Lam avanza calle por calle. Las tiendas tienen las persianas bajadas, pero en los portales quedan restos de la fiesta: papeles rojos de los petardos, una rama de flor mai pisoteada, una bicicleta caída con un regalo atado al manillar.\nDe una ventana sale un disparo. Un soldado se dobla y cae junto a un puesto de sopa. Luego, silencio.\nEl sargento Tu se pega a la pared y se toca la oreja. «Uno en el tejado de la farmacia. Otro más lejos, por el eco. Saben lo que hacen.»\nKhoa sostiene el fusil con las dos manos. En el piso de arriba de una casa se oye llorar a un bebé.\nLam habla despacio, para que todos le entiendan. «Aquí viven familias. Nadie dispara a una ventana si no ve un arma en ella. Los buscamos por el sonido. Uno a uno.»",
     "en": "The first of February 1968. Saigon no longer sounds like a festival. It sounds of helicopters, sirens and stray shots bouncing between the houses. In the western districts, towards the Phu Tho racetrack, the guerrillas are still hidden on rooftops and upper floors.\nLam's company moves street by street. The shops have their shutters down, but the doorways still hold the remains of the holiday: red firecracker paper, a trampled branch of mai blossom, a fallen bicycle with a present tied to its handlebars.\nA shot comes from a window. A soldier doubles over and falls beside a soup stall. Then silence.\nSergeant Tu presses against the wall and touches his ear. “One on the pharmacy roof. Another further off, by the echo. They know what they're doing.”\nKhoa grips his rifle with both hands. Upstairs in one of the houses, a baby is crying.\nLam speaks slowly, so that everyone understands. “Families live here. Nobody fires at a window unless he sees a weapon in it. We find them by sound. One at a time.”"
-   },
+   , "zh": "1968年2月1日。西贡听起来不再像过节。它听起来像直升机、警报，和在各家各户之间弹跳的零星枪声。西城、富寿赛马场一带，游击队员仍藏在屋顶和高层里。\n林的连队一条街一条街地推进。店铺都拉下了卷帘门，但门廊里还留着节日的痕迹：红色的鞭炮纸屑、一枝被踩烂的梅枝、一辆倒下的自行车，车把上还绑着礼物。\n一扇窗里射出一枪。一名士兵弯下腰，倒在一个汤摊旁。然后是寂静。\n秀军士贴住墙，摸了摸耳朵。“药房屋顶上一个。更远还有一个，听回声。他们知道自己在干什么。”\n科双手握着步枪。一栋房子的楼上，有婴儿在哭。\n林慢慢地说，让每个人都听懂。“这里住着人家。看不见武器，就不许朝窗户开枪。我们靠声音找他们。一个一个来。”"},
    "narracion_fin": {
     "es": "Los tejados están en silencio. La compañía saca de un sótano a tres familias que llevaban dos días sin agua. Esa tarde, por la radio, se habla de algo que ha ocurrido en otra calle de la ciudad: un general ha ejecutado a un prisionero delante de un fotógrafo. La foto dará la vuelta al mundo. Lam apaga la radio. Nadie dice nada durante mucho rato. Al fin, Tu habla en voz baja. «Nosotros no somos eso, teniente.» «No», dice Lam. «No lo seremos.»",
     "en": "The rooftops are silent. The company brings three families up from a cellar where they had gone two days without water. That afternoon the radio talks about something that happened on another street in the city: a general has executed a prisoner in front of a photographer. The picture will go around the world. Lam switches off the radio. Nobody says anything for a long time. At last Tu speaks quietly. “That isn't us, Lieutenant.” “No,” says Lam. “It won't be.”"
-   }
+   , "zh": "屋顶安静了。连队从一处地窖里救出三户人家，他们两天没喝水了。那天下午，无线电里说着城里另一条街上发生的事：一名将军在摄影师面前处决了一名俘虏。那张照片将传遍世界。林关掉电台。很久没人说话。最后，秀低声开口。“我们不是那种人，中尉。”“不是，”林说，“我们不会成为那种人。”"}
   },
   {
    "formato": 1,
@@ -272,7 +272,7 @@
    "nombre": {
     "es": "La ciudad de mi madre",
     "en": "My Mother's City"
-   },
+   , "zh": "母亲的城市"},
    "plantilla": "asalto",
    "mapa": "v_hue",
    "ficha_mapa": {
@@ -358,21 +358,21 @@
    "briefing": {
     "es": "Febrero de 1968, batalla de Hue. Las tropas de Vietnam del Sur y los marines estadounidenses luchan por recuperar la antigua capital imperial, tomada por el Ejército Popular de Vietnam en la noche del Tet. Con tu batallón paracaidista, avanza bajo la llovizna, toma las posiciones enemigas una a una y aguanta en la última.",
     "en": "February 1968, the battle of Hue. South Vietnamese troops and American Marines fight to retake the old imperial capital, seized by the People's Army of Vietnam on the night of Tet. With your airborne battalion, advance through the drizzle, take the enemy positions one by one and hold the last."
-   },
+   , "zh": "1968年2月，顺化战役。南越军队和美国海军陆战队为夺回这座在春节之夜被越南人民军占领的古都而战。随你的伞兵营在细雨中推进，逐一夺取敌军阵地，并守住最后一处。"},
    "hora": "dia",
    "clima": "lluvia",
    "capitulo": {
     "es": "Capítulo 3",
     "en": "Chapter 3"
-   },
+   , "zh": "第三章"},
    "narracion_inicio": {
     "es": "Febrero de 1968, Hue. Por fin el batallón ha volado al norte, pero no al destino previsto. Lo han mandado a la antigua capital imperial, la ciudad donde nació Lam, ocupada por el ejército de Vietnam del Norte desde la noche del Tet.\nLlueve sin parar. Es el crachin, una llovizna fría y fina que se mete por el cuello y empaña las gafas. Las nubes tapan las torres de la Ciudadela. Los camiones avanzan despacio entre escombros, y en las cunetas hay muebles, ropa, una cuna.\nLam no sabe nada de su madre desde antes de la fiesta. Vive en una casa de madera junto al río Perfume, con un jardín de jazmines y un maestro de escuela como vecino.\nTu camina a su lado sin preguntar. Lo sabe. Al cabo de un rato le ofrece una galleta de arroz. «Primero la ciudad, teniente. Luego su madre. Así la encontraremos antes.»\nKhoa mira las murallas, enormes bajo la lluvia. «Mi abuelo decía que aquí vivía el emperador.»\n«Aquí vive mucha gente», contesta Lam. «Vamos a devolverles su ciudad.»\nPor delante, las ametralladoras empiezan a sonar desde las puertas.",
     "en": "February 1968, Hue. The battalion has flown north at last, but not where it was meant to go. It has been sent to the old imperial capital, the city where Lam was born, held by the North Vietnamese army since the night of Tet.\nIt rains without stopping. It is the crachin, a fine cold drizzle that creeps down your collar and fogs your glasses. Clouds hide the towers of the Citadel. The trucks crawl through rubble, and in the ditches there is furniture, clothing, a cradle.\nLam has heard nothing from his mother since before the holiday. She lives in a wooden house by the Perfume River, with a jasmine garden and a schoolteacher for a neighbour.\nTu walks beside him without asking. He knows. After a while he offers him a rice cracker. “The city first, Lieutenant. Then your mother. That way we'll find her sooner.”\nKhoa looks up at the walls, huge in the rain. “My grandfather said the emperor lived here.”\n“A lot of people live here,” Lam answers. “We're going to give them back their city.”\nAhead, machine guns start firing from the gates."
-   },
+   , "zh": "1968年2月，顺化。营终于飞到了北方，但不是原定的目的地。他们被派往古都——林出生的城市，自春节之夜起被北越军队占领。\n雨下个不停。这是“克拉钦”，一种冷而细的毛毛雨，钻进衣领，糊住眼镜。云层遮住了皇城的塔楼。卡车在瓦砾间缓慢前进，路沟里有家具、衣服，还有一只摇篮。\n从节前起，林就再没有母亲的消息。她住在香江边的一座木屋里，院子里种着茉莉，邻居是一位小学教师。\n秀走在他身边，什么也不问。他知道。走了一会儿，他递过来一块米饼。“先拿下城市，中尉。然后再找您母亲。这样反而更快找到她。”\n科望着雨中的城墙，那么巨大。“我祖父说，皇帝就住在这里。”\n“这里住着很多人，”林回答，“我们要把他们的城市还给他们。”\n前方，城门处的机枪开始响了。"},
    "narracion_fin": {
     "es": "La madre de Lam está viva. La encuentran en el sótano de una pagoda, con otras veinte personas, flaca y cubierta de polvo, rezando. Le toca la cara a su hijo como si no creyera que es él. El maestro de escuela, el vecino de los jazmines, no está. Se lo llevaron una noche, dicen, con una lista de nombres. Semanas después aparecerán las fosas. Lam sostiene a su madre bajo la lluvia y no sabe qué decirle. Mai, por carta, le escribirá solo una frase: «Vuelve a casa entero.»",
     "en": "Lam's mother is alive. They find her in the cellar of a pagoda with twenty other people, thin and covered in dust, praying. She touches her son's face as if she can't believe it is him. The schoolteacher, the neighbour with the jasmine, is gone. They took him away one night, people say, with a list of names. Weeks later the graves will be found. Lam holds his mother in the rain and doesn't know what to say to her. Mai will write him a letter with a single sentence: “Come home in one piece.”"
-   }
+   , "zh": "林的母亲还活着。他们在一座佛塔的地窖里找到她，和另外二十来个人挤在一起，瘦削，满身尘土，正在祈祷。她摸着儿子的脸，仿佛不敢相信是他。那位小学教师、种茉莉的邻居，不在了。人们说，一天夜里，有人拿着一份名单把他带走了。几周后，乱葬坑会被人发现。林在雨中扶着母亲，不知道该对她说什么。梅在信里只写了一句：“完整地回家。”"}
   },
   {
    "formato": 1,
@@ -380,7 +380,7 @@
    "nombre": {
     "es": "El piloto del delta",
     "en": "The Delta Pilot"
-   },
+   , "zh": "三角洲的飞行员"},
    "plantilla": "rescate",
    "mapa": "v_mekong",
    "ficha_mapa": {
@@ -463,20 +463,20 @@
    "briefing": {
     "es": "Agosto de 1969, delta del Mekong. Un piloto de la Fuerza Aérea de Vietnam del Sur ha sido derribado y se esconde herido cerca de las posiciones del Frente Nacional de Liberación. De noche y bajo el monzón, avanza sin ser visto, encuéntralo y tráelo de vuelta con vida. Si salta la alarma, llegarán refuerzos enemigos.",
     "en": "August 1969, the Mekong Delta. A South Vietnamese Air Force pilot has been shot down and is hiding, wounded, near the National Liberation Front's positions. At night and under the monsoon, move in unseen, find him and bring him back alive. If the alarm is raised, enemy reinforcements will come."
-   },
+   , "zh": "1969年8月，湄公河三角洲。一名南越空军飞行员被击落，受伤后藏在民族解放阵线阵地附近。趁夜色和季风，不被发现地推进，找到他，把他活着带回来。警报一响，敌方增援就会赶到。"},
    "clima": "lluvia",
    "capitulo": {
     "es": "Capítulo 4",
     "en": "Chapter 4"
-   },
+   , "zh": "第四章"},
    "narracion_inicio": {
     "es": "Agosto de 1969, delta del Mekong, provincia de Ben Tre. Es la tierra de Khoa. Ha crecido entre canales como estos, oyendo cantar a su madre mientras remaba.\nEsta tarde, un avión Skyraider de la fuerza aérea survietnamita ha caído en los manglares. El piloto ha saltado en paracaídas y ha hablado una sola vez por su radio de emergencia antes de callar. Está vivo y herido, escondido en algún lugar entre el canal y el puesto del Frente.\nHa anochecido y el monzón descarga con fuerza. La lluvia golpea las hojas de las palmeras de agua y tapa el ruido de los remos. Tres sampanes avanzan en fila con la sección de Lam a bordo. El capitán Whitley, el asesor estadounidense, va en el último con la radio, listo para pedir un helicóptero.\nKhoa va en la proa. Conoce el canal. Susurra sin volverse. «A la izquierda hay un dique. Detrás, una aldea de pescadores. Si los perros ladran, nos habrán oído.»\nTu le da un golpe suave en la espalda. «Mira tú, el chico del delta. Esta noche el teniente eres tú.»\nLam sonríe en la oscuridad. «Nadie dispara si no es para salvar al piloto. Entramos callados y salimos callados.»",
     "en": "August 1969, the Mekong Delta, Ben Tre province. This is Khoa's country. He grew up among canals like these, listening to his mother sing as she rowed.\nThis afternoon a South Vietnamese air force Skyraider went down in the mangroves. The pilot bailed out and spoke once on his emergency radio before falling silent. He is alive and wounded, hidden somewhere between the canal and the Front's outpost.\nNight has fallen and the monsoon is pouring down. Rain drums on the water-palm fronds and covers the sound of the oars. Three sampans move in single file with Lam's platoon aboard. Captain Whitley, the American adviser, rides in the last one with the radio, ready to call in a helicopter.\nKhoa is in the bow. He knows this canal. He whispers without turning round. “There's a dyke on the left. Behind it, a fishing village. If the dogs bark, they'll have heard us.”\nTu gives him a gentle pat on the back. “Look at you, Delta boy. Tonight you're the lieutenant.”\nLam smiles in the dark. “Nobody fires unless it's to save the pilot. We go in quiet and we come out quiet.”"
-   },
+   , "zh": "1969年8月，湄公河三角洲，槟椥省。这是科的家乡。他就在这样的水道间长大，听着母亲一边划船一边唱歌。\n今天下午，一架南越空军的“天袭者”坠入红树林。飞行员跳了伞，用应急电台说过一次话，然后就没有声音了。他活着，受了伤，藏在运河与阵线哨所之间的某个地方。\n天已黑，季风猛地下起来。雨点打在椰叶上，盖住了桨声。三条舢板排成一列前进，载着林的排。美国顾问惠特利上尉在最后一条船上，带着电台，随时准备呼叫直升机。\n科在船头。他熟悉这条运河。他不回头，低声说：“左边有一道堤。后面是渔村。狗一叫，我们就暴露了。”\n秀轻轻拍了他一下背。“瞧瞧，三角洲的小子。今晚中尉是你。”\n林在黑暗里笑了。“不为救飞行员，谁也不许开枪。我们悄悄地进，悄悄地出。”"},
    "narracion_fin": {
     "es": "El piloto se llama Hoang, tiene veinticuatro años y una pierna rota. Khoa lo lleva a cuestas por el barro hasta el sampán sin una queja. Al amanecer los recoge el helicóptero que ha pedido Whitley. Antes de subir, Hoang aprieta la mano de Khoa. «Te debo la vida, hermano. Si alguna vez paso por tu aldea, te llevo a volar.» Khoa se ríe por primera vez en semanas. Esa noche, en el campamento, vuelve a cantar. Lam lo escucha y piensa en lo que costará reconstruir todo esto.",
     "en": "The pilot's name is Hoang; he is twenty-four and has a broken leg. Khoa carries him on his back through the mud to the sampan without a word of complaint. At dawn the helicopter Whitley called for picks them up. Before he is lifted aboard, Hoang squeezes Khoa's hand. “I owe you my life, brother. If I ever pass through your village, I'll take you flying.” Khoa laughs for the first time in weeks. That night, in camp, he sings again. Lam listens and thinks about what it will cost to rebuild all this."
-   }
+   , "zh": "飞行员叫黄，二十四岁，一条腿断了。科背着他，踩着泥走到舢板，一声抱怨也没有。天亮时，惠特利叫来的直升机接走了他们。上机前，黄握住科的手。“我欠你一条命，兄弟。哪天路过你的村子，我带你飞。”科几周来第一次笑了。那晚在营地里，他又唱起歌。林听着，想着重建这一切要付出多大代价。"}
   },
   {
    "formato": 1,
@@ -484,7 +484,7 @@
    "nombre": {
     "es": "Carros en las calles",
     "en": "Tanks in the Streets"
-   },
+   , "zh": "街上的坦克"},
    "plantilla": "cazacarros",
    "mapa": "v_an_loc",
    "ficha_mapa": {
@@ -557,21 +557,21 @@
    "briefing": {
     "es": "Abril de 1972, ofensiva de Pascua. Tres divisiones del Ejército Popular de Vietnam, con carros T-54 y PT-76, cercan la ciudad de An Loc, defendida por el Ejército de la República de Vietnam. Destruye con los lanzacohetes ligeros los carros que entran en las calles y recupera la posición perdida.",
     "en": "April 1972, the Easter Offensive. Three divisions of the People's Army of Vietnam, with T-54 and PT-76 tanks, besiege the town of An Loc, held by the Army of the Republic of Vietnam. Destroy the tanks entering the streets with light rocket launchers and retake the lost position."
-   },
+   , "zh": "1972年4月，复活节攻势。越南人民军三个师带着T-54和PT-76坦克包围安禄，守军是越南共和国军。用轻型火箭筒摧毁驶入街道的坦克，并夺回失守的阵地。"},
    "hora": "dia",
    "clima": "despejado",
    "capitulo": {
     "es": "Capítulo 5",
     "en": "Chapter 5"
-   },
+   , "zh": "第五章"},
    "narracion_inicio": {
     "es": "Abril de 1972, An Loc, unos cien kilómetros al norte de Saigón. Ya casi no quedan soldados estadounidenses en Vietnam. Quedan los asesores, como el capitán Frank Whitley, que lleva tres años con el batallón y habla un vietnamita con acento del delta que hace reír a Khoa.\nLam es ahora capitán. Su compañía ha llegado en helicóptero a las colinas que rodean la ciudad, entre las plantaciones de caucho. Desde allí se ve An Loc: tejados rotos, humo, el mercado ardiendo. Tres divisiones del Norte la rodean y, por primera vez, traen carros de combate.\nSe oyen antes de verse. Un rugido grave de motor diésel y el chirrido de las cadenas sobre el asfalto. Un T-54 dobla la esquina de la calle mayor, despacio, girando la torreta como si olfateara.\nKhoa, que ya es cabo, abre el tubo de un lanzacohetes ligero con un chasquido. Le tiemblan las manos, pero solo un poco.\nTu se tumba a su lado. «No le tengas miedo. Es grande y es sordo. Déjalo acercarse, apunta al costado y no al frente.»\nWhitley habla por la radio con los aviones. Lam levanta la mano. «Esperad. Esperad. Ahora.»",
     "en": "April 1972, An Loc, about a hundred kilometres north of Saigon. There are hardly any American soldiers left in Vietnam. The advisers remain, like Captain Frank Whitley, who has been with the battalion for three years and speaks Vietnamese with a Delta accent that makes Khoa laugh.\nLam is a captain now. His company has come in by helicopter to the hills around the town, among the rubber plantations. From there you can see An Loc: broken roofs, smoke, the market burning. Three Northern divisions surround it and, for the first time, they have brought tanks.\nYou hear them before you see them. The deep growl of a diesel engine and the squeal of tracks on asphalt. A T-54 turns the corner of the main street slowly, swinging its turret as if it were sniffing the air.\nKhoa, a corporal now, snaps open the tube of a light rocket launcher. His hands are shaking, but only a little.\nTu lies down beside him. “Don't be afraid of it. It's big and it's deaf. Let it come close, aim for the side, not the front.”\nWhitley is on the radio with the aircraft. Lam raises his hand. “Wait. Wait. Now.”"
-   },
+   , "zh": "1972年4月，安禄，西贡以北约一百公里。越南境内几乎已经没有美军士兵。留下的只有顾问，比如弗兰克·惠特利上尉——他跟着这个营三年了，说的越南语带着三角洲口音，总把科逗笑。\n林现在是上尉。他的连乘直升机抵达城外的丘陵，落在橡胶种植园之间。从那里能看见安禄：破碎的屋顶、浓烟、燃烧的集市。北方三个师包围着它，而且第一次带来了坦克。\n它们先被听见，才被看见。柴油机低沉的咆哮，履带碾过柏油路的刺响。一辆T-54慢慢拐过主街的街角，转动炮塔，像在嗅闻。\n已经是下士的科啪地打开一具轻型火箭筒的筒盖。他的手在抖，但只抖了一点。\n秀趴在他身边。“别怕它。它又大又聋。放它靠近，瞄侧面，不要瞄正面。”\n惠特利通过无线电与飞机通话。林举起手。“等等。再等等。现在。”"},
    "narracion_fin": {
     "es": "Dos carros arden en la calle, con un humo negro que sube recto hacia el cielo. Sus tripulantes han salido y han huido entre las ruinas; nadie les dispara por la espalda. Por la ciudad corre la noticia de que los carros pueden ser vencidos, y en las trincheras de An Loc se oyen gritos de alivio. Khoa se sienta contra una pared, con el lanzacohetes vacío en el regazo, y se echa a reír y a llorar a la vez. Tu le pasa el brazo por los hombros. «Ya está, cabo. Ya está.»",
     "en": "Two tanks are burning in the street, black smoke rising straight into the sky. Their crews have climbed out and fled through the ruins; nobody shoots them in the back. Word spreads through the town that the tanks can be beaten, and cries of relief rise from the trenches of An Loc. Khoa sits against a wall with the empty launcher in his lap and starts laughing and crying at the same time. Tu puts an arm round his shoulders. “It's done, Corporal. It's done.”"
-   }
+   , "zh": "两辆坦克在街上燃烧，黑烟笔直地升向天空。乘员已经逃出，消失在废墟间；没有人朝他们背后开枪。城里传开消息：坦克是可以打败的。安禄的战壕里响起如释重负的喊声。科靠着墙坐下，空火箭筒搁在膝上，又笑又哭。秀把手臂搭在他肩上。“好了，下士。好了。”"}
   },
   {
    "formato": 1,
@@ -579,7 +579,7 @@
    "nombre": {
     "es": "Treinta horas",
     "en": "Thirty Hours"
-   },
+   , "zh": "三十小时"},
    "plantilla": "supervivencia",
    "mapa": "v_an_loc",
    "ficha_mapa": {
@@ -652,21 +652,21 @@
    "briefing": {
     "es": "Once de mayo de 1972. Tras un mes de cerco, el Ejército Popular de Vietnam lanza su asalto más fuerte contra An Loc, mientras los B-52 bombardean sus posiciones cada cincuenta y cinco minutos. Aguanta las oleadas en tu sector de las ruinas y abate a los atacantes hasta que el ataque se rompa.",
     "en": "The eleventh of May 1972. After a month of siege, the People's Army of Vietnam launches its heaviest assault on An Loc, while B-52s strike its positions every fifty-five minutes. Hold your sector of the ruins against the waves and cut down the attackers until the assault breaks."
-   },
+   , "zh": "1972年5月11日。围城一个月后，越南人民军对安禄发起最强进攻，B-52每五十五分钟轰炸一次他们的阵地。在你这片废墟防区顶住波次，击退进攻者，直到攻势崩溃。"},
    "hora": "noche",
    "clima": "despejado",
    "capitulo": {
     "es": "Capítulo 6",
     "en": "Chapter 6"
-   },
+   , "zh": "第六章"},
    "narracion_inicio": {
     "es": "Madrugada del once de mayo de 1972. Llevan un mes cercados en An Loc. La ciudad es un montón de ruinas; los paracaídas con víveres caen a menudo fuera de las líneas, y el agua se raciona por tazas. Los heridos esperan en los sótanos una evacuación que no llega.\nEsta noche el Norte va a lanzar su ataque más fuerte. Todos lo saben. Se nota en el silencio, en los perros que no ladran, en las ranas que se han callado.\nWhitley se ha pasado la tarde en la radio. Vuelve con una noticia. «Bombarderos B-52 toda la noche y todo el día. Cada cincuenta y cinco minutos. Treinta horas seguidas. Tenéis que aguantar entre bombardeo y bombardeo.»\nTu limpia su fusil a la luz de una vela. Ha sacado una foto vieja: un joven paracaidista sobre la hierba, en 1954. Se la enseña a Khoa. «Dien Bien Phu. Allí también nos rodearon. Y aquí estoy.»\nAntes del alba empieza la artillería. Primero lejos; luego encima. La tierra salta. Lam se pone el casco y mira a sus hombres uno a uno, a la luz de las explosiones. «Nadie se mueve de aquí. Esta noche, An Loc no cae.»",
     "en": "The early hours of the eleventh of May 1972. They have been surrounded in An Loc for a month. The town is a heap of ruins; supply parachutes often land outside the lines, and water is rationed by the cup. The wounded wait in cellars for an evacuation that never comes.\nTonight the North is going to launch its heaviest attack. Everyone knows it. You can feel it in the silence, in the dogs that don't bark, in the frogs that have gone quiet.\nWhitley has spent the afternoon on the radio. He comes back with news. “B-52s all night and all day. Every fifty-five minutes. Thirty hours straight. You have to hold between one strike and the next.”\nTu cleans his rifle by candlelight. He has taken out an old photo: a young paratrooper standing in the grass, in 1954. He shows it to Khoa. “Dien Bien Phu. They surrounded us there too. And here I am.”\nBefore dawn the artillery begins. Far off at first; then right on top of them. The earth jumps. Lam puts on his helmet and looks at his men one by one in the light of the explosions. “Nobody moves from here. Tonight, An Loc does not fall.”"
-   },
+   , "zh": "1972年5月11日凌晨。他们被困在安禄已经一个月。城市成了一堆废墟；补给伞常常落到防线之外，水按杯分配。伤员在地下室里等着永远不会到来的撤离。\n今夜北方要发起最强的一击。所有人都知道。这从寂静里听得出来，从不叫的狗身上听得出来，从沉默的青蛙身上听得出来。\n惠特利在电台前待了一下午。他回来带来一个消息。“B-52轰炸机，整夜，整天。每五十五分钟一次。连续三十个小时。你们得在两次轰炸之间撑住。”\n秀在烛光下擦枪。他掏出一张旧照片：1954年，一个年轻的伞兵站在草地上。他拿给科看。“奠边府。那儿我们也曾被包围。可我还在这儿。”\n天亮前，炮击开始了。先是在远处，然后落到头顶。土地跳起来。林戴上头盔，借着爆炸的光，一个个看他的士兵。“谁也不许离开这里。今夜，安禄不会陷落。”"},
    "narracion_fin": {
     "es": "Amanece el doce de mayo. Los bombarderos siguen pasando, tan altos que no se ven, y la tierra tiembla cada cincuenta y cinco minutos. El ataque se ha roto contra las ruinas. An Loc resiste. Pero el sargento Nguyen Van Tu no ha visto el amanecer. Lo encuentran sentado en su trinchera, con la foto de 1954 en el bolsillo del pecho. Khoa lo cubre con su propio poncho. Lo entierran esa tarde bajo un árbol de caucho, entre dos bombardeos. Lam no puede hablar. Khoa sí: canta.",
     "en": "Dawn breaks on the twelfth of May. The bombers keep passing, too high to see, and the ground shakes every fifty-five minutes. The attack has broken against the ruins. An Loc holds. But Sergeant Nguyen Van Tu did not see the dawn. They find him sitting in his trench with the 1954 photo in his breast pocket. Khoa covers him with his own poncho. They bury him that afternoon under a rubber tree, between two strikes. Lam cannot speak. Khoa can: he sings."
-   }
+   , "zh": "5月12日天亮。轰炸机仍在掠过，高得看不见，大地每五十五分钟颤抖一次。进攻在废墟前破碎了。安禄守住了。但阮文秀军士没有看到日出。他们在他战壕里找到他，坐姿，胸前口袋里装着1954年的那张照片。科用自己的雨披盖住他。那天下午，在两次轰炸之间，他们把他葬在一棵橡胶树下。林说不出话。科能：他唱歌。"}
   },
   {
    "formato": 1,
@@ -674,7 +674,7 @@
    "nombre": {
     "es": "El puente de Newport",
     "en": "The Newport Bridge"
-   },
+   , "zh": "新港桥"},
    "plantilla": "defensa",
    "mapa": "v_saigon_1975",
    "ficha_mapa": {
@@ -757,21 +757,21 @@
    "briefing": {
     "es": "Veintiocho de abril de 1975. Tras la caída de Xuan Loc, el Ejército Popular de Vietnam cerca Saigón y aviones capturados bombardean el aeropuerto. Defiende con tu compañía los accesos al puente de Newport, protege el depósito de munición y contén a los atacantes mientras los refugiados cruzan hacia la ciudad.",
     "en": "The twenty-eighth of April 1975. After the fall of Xuan Loc, the People's Army of Vietnam closes in on Saigon and captured aircraft bomb the airport. Defend the approaches to the Newport Bridge with your company, protect the ammunition depot and hold back the attackers while the refugees cross into the city."
-   },
+   , "zh": "1975年4月28日。春禄失守后，越南人民军包围西贡，缴获的飞机轰炸机场。率你的连队防守新港桥的通道，保护弹药库，在难民渡河入城时牵制进攻者。"},
    "hora": "atardecer",
    "clima": "despejado",
    "capitulo": {
     "es": "Capítulo 7",
     "en": "Chapter 7"
-   },
+   , "zh": "第七章"},
    "narracion_inicio": {
     "es": "Veintiocho de abril de 1975, al atardecer. Saigón está rodeada. En marzo cayeron las tierras altas, luego Hue, luego Da Nang. En Xuan Loc, la Decimoctava División y la brigada paracaidista de Lam aguantaron casi dos semanas, y después tuvieron que replegarse hacia la capital.\nLos estadounidenses se fueron hace dos años. Whitley con ellos. Ha vuelto como civil y trabaja en el complejo de la agencia de defensa, junto al aeropuerto. Por las noches llama a Lam por radio para preguntarle cómo está.\nLa compañía de Lam defiende los accesos al puente de Newport, sobre el río Saigón. Por la carretera llegan refugiados sin parar: bicicletas con colchones atados, carros, motos con familias enteras. Khoa, ya sargento, les abre paso con la voz tranquila que aprendió de Tu.\nSobre la ciudad pasan aviones de ataque con insignias del Sur. Pero ya no son del Sur: van hacia el aeropuerto, y las bombas empiezan a caer sobre Tan Son Nhut.\nLam escucha las explosiones y luego, por la radio, la voz de Mai desde el hospital. «Estamos bien. Los niños están conmigo. Aguanta tú.»\nAl otro lado del río suenan los primeros carros.",
     "en": "The twenty-eighth of April 1975, at dusk. Saigon is surrounded. In March the Highlands fell, then Hue, then Da Nang. At Xuan Loc the Eighteenth Division and Lam's airborne brigade held out for almost two weeks, and then had to fall back towards the capital.\nThe Americans left two years ago. Whitley with them. He has come back as a civilian and works at the defence agency compound beside the airport. In the evenings he calls Lam on the radio to ask how he is.\nLam's company is defending the approaches to the Newport Bridge over the Saigon River. Refugees pour along the road without end: bicycles with mattresses tied on, carts, motorbikes carrying whole families. Khoa, a sergeant now, clears the way for them in the calm voice he learned from Tu.\nAttack planes with Southern markings fly over the city. But they no longer belong to the South: they are heading for the airport, and bombs begin to fall on Tan Son Nhut.\nLam listens to the explosions and then, on the radio, to Mai's voice from the hospital. “We're fine. The children are with me. You hold on.”\nOn the far side of the river, the first tanks can be heard."
-   },
+   , "zh": "1975年4月28日，黄昏。西贡已被包围。三月，高原失守，接着是顺化，接着是岘港。在春禄，第十八师和林的伞兵旅坚守了近两周，随后不得不向首都撤退。\n美国人两年前走了。惠特利也走了。他以平民身份回来，在机场旁的国防机构综合体工作。夜里他会用无线电呼叫林，问他怎么样。\n林的连队防守西贡河上新港桥的通道。公路上，难民源源不断：绑着床垫的自行车、手推车、载着全家的摩托车。已经是军士的科用从秀那里学来的平静声音给他们让路。\n城市上空飞过带有南方标志的攻击机。但它们已不属于南方：它们飞向机场，炸弹开始落在新山一。"},
    "narracion_fin": {
     "es": "Cae la noche y el puente sigue en pie. Los refugiados ya no pasan; la carretera está vacía, llena de sandalias perdidas y de maletas abiertas. Por la radio dicen que el general Duong Van Minh ha jurado como presidente y que quiere negociar. Nadie se lo cree. Khoa reparte el último arroz de la compañía y deja su ración a un niño que se ha quedado dormido en una cuneta junto a su abuela. Lam llama a Whitley. «Frank. Mañana necesito que saques a mi familia.» Hay un silencio largo. «Lo haré.»",
     "en": "Night falls and the bridge still stands. The refugees have stopped coming; the road is empty, littered with lost sandals and open suitcases. The radio says General Duong Van Minh has been sworn in as president and wants to negotiate. Nobody believes it. Khoa hands out the company's last rice and leaves his own share for a child asleep in a ditch beside his grandmother. Lam calls Whitley. “Frank. Tomorrow I need you to get my family out.” There is a long silence. “I will.”"
-   }
+   , "zh": "夜幕落下，桥还立着。难民不再过来了；公路空荡荡的，满是丢失的凉鞋和敞开的行李箱。无线电里说，杨文明将军已宣誓就任总统，想要谈判。没人相信。科把连里最后的米分下去，把自己的口粮留给一个和祖母一起睡在路沟里的孩子。林呼叫惠特利。“弗兰克。明天，我需要你把我的家人带出去。”长久的沉默。“我会的。”"}
   },
   {
    "formato": 1,
@@ -779,7 +779,7 @@
    "nombre": {
     "es": "El último helicóptero",
     "en": "The Last Helicopter"
-   },
+   , "zh": "最后一架直升机"},
    "plantilla": "evacuacion",
    "mapa": "v_saigon_1975",
    "ficha_mapa": {
@@ -854,21 +854,21 @@
    "briefing": {
     "es": "Veintinueve de abril de 1975, Operación Frequent Wind. Mientras los helicópteros evacuan Saigón hacia los barcos que esperan en alta mar, el Ejército Popular de Vietnam entra en la ciudad. Defiende el patio del colegio donde aterrizará el helicóptero de las familias de tu compañía y aguanta hasta que despegue.",
     "en": "The twenty-ninth of April 1975, Operation Frequent Wind. While helicopters evacuate Saigon to the ships waiting out at sea, the People's Army of Vietnam enters the city. Defend the schoolyard where the helicopter for your company's families will land, and hold on until it takes off."
-   },
+   , "zh": "1975年4月29日，“常风行动”。直升机把西贡人员撤往海上待命的军舰，越南人民军同时进城。守住学校操场——接你连队家属的直升机会在那里降落——坚持到它起飞。"},
    "hora": "noche",
    "clima": "despejado",
    "capitulo": {
     "es": "Capítulo 8",
     "en": "Chapter 8"
-   },
+   , "zh": "第八章"},
    "narracion_inicio": {
     "es": "Veintinueve de abril de 1975. En la emisora de las fuerzas estadounidenses, una voz anuncia que en Saigón la temperatura sube, y después suena una canción de Navidad en pleno abril. Es la señal. Empieza la evacuación.\nDesde entonces, los helicópteros cruzan el cielo hacia los barcos que esperan en alta mar. Las calles están llenas de gente que corre hacia la embajada, hacia el aeropuerto, hacia el puerto. Hay papeles quemándose en los patios y un ruido de rotores que no se apaga nunca.\nWhitley ha cumplido su palabra. Un helicóptero vendrá a recoger a las familias de la compañía en el patio de un colegio, cerca del río, si alguien mantiene el patio abierto. Mai está allí con los niños, una maleta pequeña y la foto de la boda.\nLam ha decidido quedarse. Sus hombres no tienen helicóptero, y él no va a dejarlos.\nYa es de noche. Alrededor del colegio, los disparos suenan cada vez más cerca. Khoa coloca a la sección en los muros y habla con calma, como hablaba Tu.\nMai no le pide a Lam que venga. Lo conoce. Solo le arregla el cuello de la camisa. «Vuelve a casa entero.»\nArriba, en la oscuridad, empieza a sonar un rotor.",
     "en": "The twenty-ninth of April 1975. On the American forces radio station a voice announces that the temperature in Saigon is rising, and then a Christmas song plays in the middle of April. That's the signal. The evacuation has begun.\nSince then, helicopters have been crossing the sky towards the ships waiting out at sea. The streets are full of people running for the embassy, the airport, the harbour. Papers burn in courtyards, and the noise of rotors never stops.\nWhitley has kept his word. A helicopter will come for the company's families in a schoolyard near the river, if someone keeps the yard open. Mai is there with the children, a small suitcase and their wedding photo.\nLam has decided to stay. His men have no helicopter, and he will not leave them.\nIt is night now. Around the school, the shooting is getting closer and closer. Khoa places the platoon along the walls and speaks calmly, the way Tu used to.\nMai doesn't ask Lam to come. She knows him. She only straightens his collar. “Come home in one piece.”\nOverhead, in the dark, a rotor begins to beat."
-   },
+   , "zh": "1975年4月29日。美军电台里，一个声音宣布西贡气温正在升高，随后在四月里放起了一首圣诞歌曲。这是信号。撤离开始了。\n从那时起，直升机不断掠过天空，飞向海上等待的军舰。街上满是奔向大使馆、机场、港口的人。院子里在烧文件，旋翼的轰鸣声一刻不停。\n惠特利兑现了诺言。只要有人守住操场，一架直升机就会来河边一所学校的操场接走连里的家属。梅带着孩子、一只小箱子和那张结婚照，在那里等着。\n林决定留下。他的士兵没有直升机，他不会丢下他们。\n天已经黑了。学校周围，枪声越来越近。科把排部署在墙边，平静地说话，像秀当年那样。\n梅没有求林一起走。她了解他。她只是替他理了理衣领。“完整地回家。”\n头顶的黑暗里，旋翼开始转动。"},
    "narracion_fin": {
     "es": "El helicóptero se eleva con Mai y los niños hacia el mar. Lam lo sigue con la vista hasta que solo queda el ruido. Al amanecer del treinta de abril se oye por la radio la voz del presidente Minh: ordena a sus soldados dejar las armas. Lam reúne a la compañía en el patio del colegio. Dejan los fusiles en el suelo, ordenados. Khoa se quita la boina roja y la dobla con cuidado. A mediodía, un soldado del Norte, joven y cansado, les ofrece agua de su cantimplora. Khoa bebe. La guerra ha terminado.",
     "en": "The helicopter lifts off towards the sea with Mai and the children aboard. Lam follows it with his eyes until only the sound is left. At dawn on the thirtieth of April, President Minh's voice comes over the radio: he orders his soldiers to lay down their arms. Lam gathers the company in the schoolyard. They set their rifles on the ground in neat rows. Khoa takes off his red beret and folds it carefully. At midday a Northern soldier, young and tired, offers them water from his canteen. Khoa drinks. The war is over."
-   }
+   , "zh": "直升机载着梅和孩子们升向大海。林目送它，直到只剩下声音。4月30日黎明，无线电里传来杨文明总统的声音：他命令士兵放下武器。林把连队集合在学校操场上。他们把步枪放在地上，摆得整整齐齐。科摘下红色贝雷帽，小心折好。中午，一名年轻而疲惫的北方士兵把自己的水壶递给他们。科喝了。战争结束了。"}
   }
  ]
 }
