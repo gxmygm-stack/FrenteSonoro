@@ -363,8 +363,32 @@ class PantallaJuego(Pantalla):
 		except Exception:
 			self.app.fallo("hacer una acción de la partida")
 
+	def _lector_reenvia(self) -> bool:
+		f = getattr(self.app, "lector_reenvia_teclas", None)
+		return bool(f()) if f is not None else False
+
+	def _avisar_al_parar(self, ctx: str, gir: float, cab: float) -> None:
+		"""Con JAWS, cada repetición de la flecha llega como pulsar y soltar: el rumbo o la mira se dirían sin parar.
+		Aquí se dicen cuando el giro o la subida paran de verdad."""
+		if ctx != "pie":
+			self._jaws_giro = self._jaws_mira = False
+			return
+		if gir:
+			self._jaws_giro = True
+		elif self.__dict__.get("_jaws_giro"):
+			self._jaws_giro = False
+			if self.cfg.obtener("juego.anuncios_automaticos", True):
+				self.app.voz.decir(geo.punto_cardinal(self.rumbo_local), True, 1)
+		if cab:
+			self._jaws_mira = True
+		elif self.__dict__.get("_jaws_mira"):
+			self._jaws_mira = False
+			self.app.voz.decir(self._texto_cabeceo(self.yo.get("cabeceo", 0)), True, 1)
+
 	def soltar(self, ev) -> None:
 		ctx = self.contexto()
+		if self._lector_reenvia() and ev.key in (pygame.K_LEFT, pygame.K_RIGHT, pygame.K_UP, pygame.K_DOWN):
+			return                                   # con JAWS lo dice _avisar_al_parar, cuando paras de verdad
 		if ctx == "pie" and ev.key in [k for k, _ in self.tk.acciones["girar_izq"].combos + self.tk.acciones["girar_der"].combos]:
 			if self.cfg.obtener("juego.anuncios_automaticos", True):
 				self.app.voz.decir(geo.punto_cardinal(self.rumbo_local), True, 1)
@@ -685,7 +709,7 @@ class PantallaJuego(Pantalla):
 		e = Entrada(acciones=[])
 		ctx = self.contexto()
 		tk = self.tk
-		est = pygame.key.get_pressed()
+		est = self.app.estado_teclas() if hasattr(self.app, "estado_teclas") else pygame.key.get_pressed()
 		p = lambda a: self._alternada(a, tk.pulsada(a, est))
 
 		vel_giro = float(self.cfg.obtener("juego.velocidad_giro", 120))
@@ -701,6 +725,8 @@ class PantallaJuego(Pantalla):
 		lat = (1.0 if p("derecha") else 0.0) - (1.0 if p("izquierda") else 0.0)
 		gir = (1.0 if p("girar_der") else 0.0) - (1.0 if p("girar_izq") else 0.0)
 		cab = (1.0 if p("mira_arriba") else 0.0) - (1.0 if p("mira_abajo") else 0.0)
+		if self._lector_reenvia():
+			self._avisar_al_parar(ctx, gir, cab)
 		e.disparo = p("disparar")
 		correr = p("correr")
 		if self.cfg.obtener("juego.correr_por_defecto", False):
@@ -772,9 +798,32 @@ class PantallaJuego(Pantalla):
 		e.cabeceo = mezcla(e.cabeceo, d.get("cabeceo", 0.0))
 		gd = d.get("giro_delta", 0.0)
 		e.giro_delta += gd
-		e.cabeceo_delta += d.get("cabeceo_delta", 0.0)
+		cd = d.get("cabeceo_delta", 0.0)
+		e.cabeceo_delta += cd
 		if ctx == "pie" and gd:
 			self.rumbo_local = geo.norm_rumbo(self.rumbo_local + gd)
+		self._avisar_mira_palanca(ctx, ad, bool(cd))
+
+	def _avisar_mira_palanca(self, ctx: str, ad: dict, moviendo: bool) -> None:
+		"""Con la palanca derecha se sube y se baja la mira (a pie) o el cañón (en una torreta). Al soltarla se dice cómo
+		ha quedado, igual que al soltar las flechas arriba y abajo del teclado."""
+		if moviendo:
+			self._mira_palanca_t = self.t
+			return
+		desde = self.__dict__.get("_mira_palanca_t")
+		if desde is None or self.t - desde < 0.25:
+			return                                   # sigue moviéndose (o acaba de soltarla: se espera un momento)
+		self._mira_palanca_t = None
+		if ctx == "pie":
+			self.app.voz.decir(self._texto_cabeceo(self.yo.get("cabeceo", 0)), True, 1)
+		elif ad.get("torreta"):
+			v = self.mi_vehiculo()
+			if v is not None:
+				try:
+					c = v["asientos"][self.yo.get("asiento", 0)][2]
+				except (IndexError, KeyError, TypeError):
+					return
+				self.app.voz.decir(self._texto_cabeceo(c), True, 1)
 
 	# ------------------------------------------------------------------ actualizar
 	def actualizar(self, dt: float) -> None:
@@ -919,8 +968,16 @@ class PantallaJuego(Pantalla):
 			if self.cfg.obtener("audio.apoyo_verbal_direccion", False) and e.get("desde") and yo.get("pos"):
 				rel = geo.dif_angulo(self.rumbo_oyente(), geo.rumbo_hacia(yo["pos"][0], yo["pos"][1], e["desde"][0], e["desde"][1]))
 				self.decir_aviso("bala", tr("Te disparan desde {l}.").format(l=geo.lado(rel)), 4.0, 2)
+		elif t == "arma_caliente" and e.get("para") == self.jid:
+			self.decir_aviso("calor", tr("El cañón se calienta: dispara en ráfagas cortas."), 10.0, 2)
+		elif t == "arma_recalentada" and e.get("para") == self.jid:
+			voz.decir(tr("¡Cañón al rojo! No dispara hasta que se enfríe, unos {s} segundos.").format(s=e.get("segundos", 15)), True, 3)
+		elif t == "arma_enfriada" and e.get("para") == self.jid:
+			voz.decir(tr("Cañón enfriado: puedes volver a disparar."), True, 2)
 		elif t == "acierto":
 			self.audio.sonar("baja" if e.get("mata") else "acierto", None, "interfaz", 0.7)
+			if e.get("derriba"):
+				self.decir_aviso("derriba", tr("Enemigo herido grave en el suelo: todavía no está muerto."), 3.0, 2)
 		elif t == "muerte":
 			if e.get("victima") == self.jid:
 				txt = self.orient.narrar_muerte(e)
@@ -1068,7 +1125,7 @@ class PantallaJuego(Pantalla):
 				self.decir_aviso("herido_" + str(e.get("quien")), tr("{n} herido grave {r}: llévale un botiquín o arrástralo con {u}.").format(
 					n=nombre, r=ayudas.relativa(self.oyente(), self.rumbo_oyente(), e["pos"], False), u=self.tk.texto_teclas("usar")), 10.0, 2)
 			else:
-				self.decir_aviso("sanitario_" + str(e.get("quien")), tr("{n}: ¡Sanitario!").format(n=nombre), 6.0, 1)
+				self.decir_aviso("sanitario", tr("{n}: ¡Sanitario!").format(n=nombre), 5.0, 1)   # varios a la vez: una sola frase (el grito suena de cada uno)
 			self.grito("grito_sanitario", e.get("quien"), e.get("equipo", "A"), e["pos"], 5.0)
 
 		elif t == "reanimado" and e.get("pos"):
@@ -1343,6 +1400,8 @@ class PantallaJuego(Pantalla):
 		yo = self.yo
 		bs = self.estado.get("banderas", [])
 		if not bs:
+			if self.estado.get("modo") == "mision":
+				return tr("En esta misión no hay banderas que tomar: la K te dice el objetivo y la baliza te lleva hasta él.")
 			return tr("En este modo no hay banderas.")
 		mi_eq = yo.get("equipo", "A")
 		frases = []
@@ -1641,6 +1700,7 @@ class PantallaJuego(Pantalla):
 			z = self.mapa.suelo(sig[0], sig[1], p[2])[0] + 1.6 if loc != "aire" else b.destino[2] + 2
 			self.audio.sonar("nav_baliza", self.pos_baliza(p, (sig[0], sig[1], z)), "navegacion", 0.9, ref=12.0, maximo=5000.0)
 
+	ALCANCE_GRITO_CONTACTO = 150.0        # metros: más lejos, el compañero no grita «¡contacto!» (no lo ve)
 	BALIZA_MAX_M = 18.0
 
 	@classmethod
@@ -1849,11 +1909,17 @@ class PantallaJuego(Pantalla):
 		compas = [s for s in self.estado.get("soldados", []) if s["equipo"] == mi and s.get("vivo") and s.get("bot") and math.dist(s["pos"][:2], yo["pos"][:2]) < 60]
 		if not compas:
 			return
+		# Realismo: solo grita quien puede tenerlo delante. Que el equipo sepa de un enemigo a 400 metros (lo ha visto
+		# otro, lejos) no hace gritar «¡contacto!» al compañero de al lado: así no se delata sin motivo ni lo dice con
+		# nada a la vista.
+		par = next(((c, n) for n in sorted(nuevos, key=lambda n: math.dist(n["pos"][:2], yo["pos"][:2]))
+					for c in compas if math.dist(c["pos"][:2], n["pos"][:2]) <= self.ALCANCE_GRITO_CONTACTO), None)
+		if par is None:
+			return
 		self.t_avisos["contacto"] = self.t
-		c = compas[0]
+		c, n = par
 		self.grito("grito_contacto", c["id"], mi, c["pos"], intervalo)
 		if self.cfg.obtener("general.detalle_voz", "normal") != "poco":
-			n = nuevos[0]
 			# «direccion» (ia.json, avisos): relativa a donde miras («a tu derecha»), absoluta (punto cardinal) o ninguna.
 			forma = str(av.get("direccion", "relativa"))
 			if forma == "ninguna":
@@ -1870,7 +1936,11 @@ class PantallaJuego(Pantalla):
 		cands = self._candidatos()
 		c = next((x for x in cands if x[1]["id"] == self.blanco), None) or (cands[0] if cands else None)
 		if c is None:
-			self.decir(tr("No hay ningún blanco a la vista."))
+			if self.contexto() == "pie" and abs(self.yo.get("cabeceo", 0)) >= 2:
+				self.acciones.append("__horizontal")   # sin blanco, la mira vuelve a la horizontal
+				self.decir(tr("No hay ningún blanco a la vista. Mira horizontal."))
+			else:
+				self.decir(tr("No hay ningún blanco a la vista."))
 			return
 		self.blanco = c[1]["id"]
 		e = Entrada(acciones=[])

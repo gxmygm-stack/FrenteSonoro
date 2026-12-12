@@ -144,6 +144,7 @@ POR_DEFECTO: dict = {
 		"sensibilidad": 1.0,
 		"invertir_y": False,
 		"invertir_avion": False,          # 1.4.5: la palanca del avión, aparte de las flechas (hacia delante baja el morro)
+		"encarar_al_elegir": True,        # 1.4.5: con mando, elegir blanco con la cruceta ya te encara hacia él
 		"vibracion": True,
 		"asignacion": {},                 # contexto -> botón -> acción; vacío = la de serie
 		"movimiento_digital": False,      # cruceta para andar y girar, sin palancas (mando adaptativo, pulsadores)
@@ -225,6 +226,7 @@ POR_DEFECTO: dict = {
 		"repeticion_retardo_ms": 400,     # al mantener una tecla, cuándo empieza a repetirse
 		"repeticion_intervalo_ms": 45,    # y cada cuánto se repite
 		"modificadores_pegajosos": False, # Mayúsculas, Control y Alt se pulsan y se sueltan antes de la tecla
+		"flechas_lector": False,          # dar por mantenidas las teclas que el lector reenvía sueltas (con JAWS va solo)
 		"esquema_teclado": "completo",    # completo, mano_izquierda, mano_derecha o sencillo
 		"confirmar_peligrosas": "doble",  # reaparecer y abandonar: doble pulsación o un menú de confirmación
 	},

@@ -146,7 +146,7 @@
 <h3>Entrenamiento libre</h3>
 <p>Sin enemigos ni tickets. Junto a la base hay dianas de práctica a 15, 30, 45, 60 y 120 metros; cuando derribas una, vuelve a levantarse a los pocos segundos. Puedes usar todos los vehículos del mapa. Se abre desde Entrenamiento y tutoriales, «Entrenamiento libre en cualquier mapa».</p>
 <h3>Misiones</h3>
-<p>Una misión es una lista de objetivos que hay que cumplir en orden: capturar o defender una bandera, destruir o proteger un depósito, abatir enemigos, llegar a un lugar, aguantar un tiempo o destruir vehículos. Al empezar se oye el briefing, y la <kbd>K</kbd> repite en todo momento el objetivo actual y dónde está. Si cumples todos, ganas; si pierdes lo que tenías que proteger o tu equipo se queda sin tickets, la misión fracasa.</p>
+<p>Una misión es una lista de objetivos que hay que cumplir en orden: capturar o defender una bandera, destruir o proteger un depósito, abatir enemigos, llegar a un lugar, aguantar un tiempo o destruir vehículos. Al empezar se oye el briefing, y la <kbd>K</kbd> repite en todo momento el objetivo actual y dónde está. Si cumples todos, ganas; si pierdes lo que tenías que proteger o tu equipo se queda sin tickets, la misión fracasa. Las banderas solo cuentan en las misiones que piden tomar o defender una; en un rescate, un sabotaje o una infiltración no hay banderas que capturar, y la <kbd>O</kbd> te recuerda que la <kbd>K</kbd> te da el objetivo.</p>
 <p>Además de las campañas, hay ocho misiones sueltas de serie (en Jugar, «Misiones»):</p>
 <ol>
 <li>Bautismo de fuego, en el Valle del Trigo.</li>
@@ -460,7 +460,7 @@
 <h3>Emplazamientos fijos</h3>
 <p>No se mueven: las flechas giran y elevan el arma y <kbd>Espacio</kbd> dispara.</p>
 <ul>
-<li><strong>Nido de ametralladora</strong>: ametralladora pesada.</li>
+<li><strong>Nido de ametralladora</strong>: la ametralladora pesada de cada ejército (Browning M1919, Vickers, Maxim, MG 42, Tipo 92, Breda 37, M60, DShK...). Las refrigeradas por aire se recalientan: tras unos 150 disparos seguidos el cañón se pone al rojo y no dispara hasta que se enfría, unos 15 segundos. El juego avisa antes («dispara en ráfagas cortas»), al rojo y cuando vuelve a estar lista. Las refrigeradas por agua (Maxim, Vickers, MG 08, Browning M1917) aguantan el fuego seguido casi sin límite, como las de verdad.</li>
 <li><strong>Cañón antiaéreo</strong>: dispara contra aviones hasta casi en vertical.</li>
 <li><strong>Pieza de artillería</strong>: tiro indirecto. Las flechas arriba y abajo cambian la elevación entre 3 y 65 grados, y con ella el alcance; <kbd>I</kbd> dice el alcance aproximado. Para acertar a una bandera, mírala con la baliza o el explorador del mapa, apunta hacia ella y ajusta la elevación hasta que el alcance coincida con la distancia.</li>
 </ul>
@@ -710,6 +710,8 @@
 <li>Además, al disparar con un blanco cerca de la mira (a menos de 12 grados), la mira lo sigue despacio. No funciona pilotando aviones.</li>
 </ol>
 <p>Las dianas de entrenamiento y los objetivos de las misiones también se pueden elegir con <kbd>Tabulador</kbd>.</p>
+<p>Con <kbd>T</kbd> te giras hacia el blanco y la mira sube o baja a su altura: no hace falta ajustar la altura a mano con las flechas arriba y abajo. Si no hay ningún blanco a la vista, la <kbd>T</kbd> pone la mira horizontal. Con mando, cruceta arriba elige el siguiente blanco y te encara hacia él de una vez (se puede desactivar en las opciones del mando, «Al elegir blanco con la cruceta, encararlo»), y al soltar la palanca derecha se dice cómo ha quedado la mira.</p>
+<p>Al acertar suena un golpe; si el enemigo cae muerto se dice «Baja» con su nombre, y si queda herido grave en el suelo, «Enemigo herido grave en el suelo: todavía no está muerto». Puede arrastrarlo un compañero suyo y volver a combatir.</p>
 <p>Si no distingues bien de dónde vienen los disparos, activa «Decir también de dónde vienen los disparos» en Opciones, Sonido y música. Cuando te hieren, siempre se dice desde qué lado.</p>
 
 <h2 id="vuelo">Ayudas de vuelo</h2>
@@ -951,6 +953,7 @@
 <li>Tiempo que hay que mantener una tecla para que cuente: nada, 80, 150, 250 o 400 milisegundos. Así no cuentan los roces sin querer.</li>
 <li>Repetición de teclas: cuánto espera una tecla mantenida antes de empezar a repetirse (de 250 a 1.500 milisegundos) y a qué ritmo se repite. Más lento si se te repiten las teclas sin querer.</li>
 <li>Modificadores pegajosos: <kbd>Mayúsculas</kbd>, <kbd>Control</kbd> y <kbd>Alt</kbd> se pulsan y se sueltan antes de la otra tecla, sin mantenerlos. Para jugar con una mano o con un solo dedo.</li>
+<li>Flechas reenviadas por el lector de pantalla: JAWS no deja las flechas pulsadas dentro del juego, las manda pulsadas y soltadas una y otra vez, y así no se giraba. Con JAWS el juego lo reconoce solo; marca esta casilla si te pasa lo mismo con otro lector.</li>
 <li>Esquema de teclado (ver más abajo): completo, mano derecha, mano izquierda o sencillo.</li>
 <li>Confirmar reaparecer: pulsando dos veces <kbd>F11</kbd> (de fábrica) o con una pregunta de sí o no.</li>
 <li>Protección contra caídas y agua profunda: a pie, el juego no te deja caer por un desnivel peligroso ni meterte en agua profunda sin insistir.</li>
@@ -1133,6 +1136,7 @@
 <li>Zona muerta de los gatillos: de 5 a 90 por ciento. Más alta si los rozas sin querer.</li>
 <li>Cuánto hay que apretar los gatillos: 10, 25, 50, 75 o 90 por ciento.</li>
 <li>Modificador pegajoso: pulsar y soltar Vista activa la segunda capa para el siguiente botón, sin tener que mantenerlo. Si se te hace incómodo mantener Vista con la cruceta, actívalo; además, en «Asignar los botones» puedes poner en la primera capa las acciones que más uses.</li>
+<li>Al elegir blanco con la cruceta, encararlo: cruceta arriba elige el siguiente enemigo a la vista y te gira hacia él, con la mira a su altura (activado de fábrica). Sin blanco, la mira vuelve a la horizontal.</li>
 <li>Invertir la palanca del avión: como en los simuladores de vuelo, palanca izquierda hacia delante baja el morro. Sin marcar, hacia delante lo sube. Es aparte de la opción de las flechas del teclado.</li>
 <li>Aceptar varios mandos a la vez (copiloto): con dos mandos conectados, los dos manejan al mismo soldado, para jugar con ayuda de otra persona. Activado de fábrica.</li>
 <li>Esquema del mando: estándar; zurdo (palancas y gatillos cambiados); una mano izquierda (la palanca izquierda anda y gira); una mano derecha (la palanca derecha anda y gira); o digital (con la cruceta, sin palancas). Para jugar con una sola mano o con un mando adaptativo.</li>
@@ -1200,6 +1204,7 @@
 <li><strong>No puedo unirme a un servidor</strong>: comprueba la dirección y el puerto, que el servidor está en marcha, que el cortafuegos de Windows deja pasar el programa y, por Internet, que el puerto TCP está abierto en el router del servidor. Si el servidor dice que la versión de protocolo es distinta, actualiza el juego.</li>
 <li><strong>Las opciones se han estropeado</strong>: el juego aparta el archivo dañado como opciones.corrupto (con su extensión) y recupera la copia anterior. También puedes usar «Volver a las opciones de fábrica».</li>
 <li><strong>El mando no hace nada</strong>: comprueba en Opciones, Mando, que aparece como conectado y que «Usar el mando» está activado. El juego usa la API de mandos de SDL: los mandos que Windows no reconoce como mando de juego pueden no funcionar.</li>
+<li><strong>Con JAWS no puedo girar con las flechas</strong>: JAWS se queda las flechas y se las vuelve a mandar al juego pulsadas y soltadas. Desde la 1.4.5, cuando el juego habla por JAWS, mira el teclado antes que JAWS (sin quitarle ninguna tecla) y sabe si mantienes la flecha; el rumbo se dice al parar de girar. Con NVDA, Narrador o la voz de Windows no hace nada de esto. Si aun así no giras, marca «Flechas reenviadas por el lector de pantalla» en Opciones, Controles y automatismos. También puedes pasar las flechas a la partida con la tecla de JAWS para dejar pasar la siguiente tecla (Insert + 3).</li>
 <li><strong>Una tecla no hace nada</strong>: puede que la hayas cambiado. Mira Opciones, Teclas, o pulsa <kbd>F1</kbd> en la partida.</li>
 <li><strong>Un mod no aparece o no hace nada</strong>: comprueba que su carpeta está dentro de data\mods y que tiene el archivo mod.json, que está activo en el menú Mods y que has vuelto a abrir el juego. Si un archivo del mod tiene un error, se anota en data\logs\sesion.log.</li>
 <li><strong>No puedo cambiar de soldado</strong>: solo se puede con compañeros vivos de tu pelotón a menos de 300 metros, esperando unos 12 segundos entre cambios y no justo después de recibir un disparo.</li>

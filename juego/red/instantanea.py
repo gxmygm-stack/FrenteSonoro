@@ -65,6 +65,8 @@ def construir(sim, jugador_id: int) -> dict:
 	vehiculos = [v.a_dict() for v in sim.vehiculos.values() if distancia(v.pos, yo.pos) < 2500 or v.id == yo.vehiculo]
 	banderas = [{"nombre": b["nombre"], "pos": b["pos"], "dueño": b["dueño"], "progreso": round(b["progreso"], 3), "disputa": b.get("disputa", False),
 				 "radio": b.get("radio", 14), "presentes": b.get("presentes", {})} for b in sim.banderas]
+	if getattr(sim.modo, "id", "") == "mision" and not getattr(sim.modo, "usa_banderas", True):
+		banderas = []                    # misión sin banderas que tomar: no se presentan como banderas
 	proy = []
 	for p in sim.proyectiles.values():
 		fam = datos.generico(p.arma)

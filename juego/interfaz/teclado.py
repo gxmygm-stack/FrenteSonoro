@@ -163,6 +163,7 @@ class Teclado:
 	def __init__(self, cfg=None):
 		self.acciones = {a[0]: Accion(*a) for a in _ACCIONES}
 		self.cfg = cfg
+		self.proveedor_estado = None      # función que da el estado de las teclas (la app suma las que reenvía JAWS)
 		if cfg is not None:
 			for aid, combos in (cfg.obtener("teclas", {}) or {}).items():
 				if aid in self.acciones and isinstance(combos, list):
@@ -232,7 +233,8 @@ class Teclado:
 
 	def pulsada(self, aid: str, estado=None) -> bool:
 		"""¿Está pulsada ahora alguna tecla de esta acción? (para las que se mantienen)."""
-		estado = estado if estado is not None else pygame.key.get_pressed()
+		if estado is None:
+			estado = self.proveedor_estado() if self.proveedor_estado is not None else pygame.key.get_pressed()
 		for k, _ in self.acciones[aid].combos:
 			try:
 				if estado[k]:
@@ -280,3 +282,59 @@ class Teclado:
 
 
 CONTEXTOS = {"pie": es("A pie"), "vehiculo": es("En vehículo"), "avion": es("Pilotando un avión"), "general": es("En cualquier momento")}
+
+
+class RetencionLector:
+	"""Teclas que el lector de pantalla reenvía en vez de dejarlas pasar.
+
+	JAWS captura las flechas incluso dentro del juego: cuando las mantienes no las deja pulsadas, sino que manda al juego
+	una pulsación y una suelta casi a la vez, y las repite a su ritmo (la repetición del teclado de Windows). El juego,
+	que mira si la flecha sigue pulsada para girar, no la veía nunca abajo y no giraba. Aquí se reconocen esas
+	pulsaciones relámpago (soltadas en menos de ``RELAMPAGO`` segundos) y la tecla se da por mantenida un momento: al
+	principio lo que tarda Windows en empezar a repetir y, mientras siguen llegando repeticiones, muy poco más. Solo se
+	usa con JAWS como salida de voz, para no cambiar nada a quien usa NVDA o Narrador."""
+
+	RELAMPAGO = 0.045        # una pulsación humana dura más; la reenviada por el lector, casi nada
+	PRIMERA = 0.55           # lo que tarda la repetición del teclado en arrancar
+	SIGUIENTES = 0.14        # mientras se repite, cuánto aguanta sin una repetición nueva
+
+	def __init__(self) -> None:
+		self._bajada: dict[int, float] = {}
+		self._hasta: dict[int, float] = {}
+		self._ultima: dict[int, float] = {}
+
+	def registrar(self, tipo: int, tecla: int, ahora: float) -> None:
+		if tipo == pygame.KEYDOWN:
+			self._bajada[tecla] = ahora
+		elif tipo == pygame.KEYUP:
+			bajada = self._bajada.pop(tecla, None)
+			if bajada is None or ahora - bajada > self.RELAMPAGO:
+				self._hasta.pop(tecla, None)     # suelta de verdad: deja de contar al momento
+				self._ultima.pop(tecla, None)
+				return
+			seguida = ahora - self._ultima.get(tecla, -9.0) < self.PRIMERA + 0.1
+			self._ultima[tecla] = ahora
+			self._hasta[tecla] = ahora + (self.SIGUIENTES if seguida else self.PRIMERA)
+
+	def retenida(self, tecla: int, ahora: float) -> bool:
+		return self._hasta.get(tecla, 0.0) > ahora
+
+	def olvidar(self) -> None:
+		self._bajada.clear()
+		self._hasta.clear()
+		self._ultima.clear()
+
+
+class EstadoTeclas:
+	"""El estado de ``pygame.key.get_pressed()`` más las teclas que el lector reenvía (ver ``RetencionLector``) y, con
+	JAWS, las flechas que de verdad están abajo según el gancho de teclado (``gancho_jaws``)."""
+
+	def __init__(self, estado, retencion: RetencionLector | None, ahora: float, fisicas=None) -> None:
+		self.estado, self.retencion, self.ahora, self.fisicas = estado, retencion, ahora, fisicas
+
+	def __getitem__(self, tecla: int) -> bool:
+		if self.estado[tecla]:
+			return True
+		if self.fisicas is not None and self.fisicas.pulsada(tecla):
+			return True
+		return bool(self.retencion is not None and self.retencion.retenida(tecla, self.ahora))

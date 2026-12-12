@@ -79,7 +79,7 @@ TUTORIALES = [
 	{"id": "aviacion", "nombre": es("Aviación: despegar, volar y aterrizar"), "mapa": "campo_instruccion", "modo": "entrenamiento",
 	 "descripcion": es("El caza, el despegue, los tonos de vuelo, el asistente de altura y rumbo, la guía de pista y el paracaídas."),
 	 "pasos": [
-		 (es("Pulsa la B y elige el Caza libre; ve hasta él y sube con la E."), lambda j, t: _veh(j) == "caza"),
+		 (es("Pulsa la B y elige el caza P-51 Mustang libre; ve hasta él y sube con la E."), lambda j, t: _veh(j) == "caza"),
 		 (es("Mantén la W para dar acelerador. Al pasar de 150 kilómetros por hora, mantén la flecha arriba para levantar el morro y despegar."),
 		  lambda j, t: _veh(j) == "caza" and not (j.mi_vehiculo() or {}).get("en_suelo", True)),
 		 (es("Sube hasta 150 metros sobre el suelo. Un tono agudo es que subes; uno grave, que bajas. Si suena la bocina de pérdida, baja el morro."),

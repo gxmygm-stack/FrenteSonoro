@@ -86,6 +86,63 @@ def _terminar_recarga(sim: "Simulacion", dueño) -> None:
 		r.reserva -= falta
 
 
+CALOR_MAXIMO = 150.0       # disparos seguidos que aguanta el cañón de una ametralladora de nido refrigerada por aire
+CALOR_ENFRIA_S = 6.0       # disparos de calor que pierde por segundo
+CALOR_VUELVE = 0.4         # recalentada, vuelve a disparar cuando baja a este 40 %
+
+
+def _se_recalienta(sim: "Simulacion", s: Soldado, d: dict) -> bool:
+	"""Solo las ametralladoras de los nidos y emplazamientos fijos refrigeradas por aire. Las de agua (Maxim, Vickers,
+	MG 08, Browning M1917) aguantan fuego seguido casi sin límite, como las de verdad."""
+	if s.vehiculo is None or d.get("arquetipo") != "ametralladora" or not d.get("automatica") or d.get("refrigeracion") == "agua":
+		return False
+	v = sim.vehiculos.get(s.vehiculo)
+	return v is not None and v.categoria == "fijo"
+
+
+def _recalentada(sim: "Simulacion", s: Soldado, dueño, d: dict) -> bool:
+	"""El cañón se calienta con cada disparo y se enfría solo. Al rojo no dispara hasta que se enfría un poco: así no se
+	puede barrer sin parar, hay que tirar en ráfagas. True: este disparo no sale."""
+	if not _se_recalienta(sim, s, d):
+		return False
+	maximo = float(d.get("calor_maximo", CALOR_MAXIMO))
+	calor = max(0.0, float(getattr(dueño, "calor", 0.0)) - CALOR_ENFRIA_S * (sim.t - float(getattr(dueño, "t_calor", sim.t))))
+	dueño.t_calor = sim.t
+	if getattr(dueño, "recalentada", False):
+		if calor > maximo * CALOR_VUELVE:
+			dueño.calor = calor
+			dueño.prox_disparo = sim.t + 0.25
+			return True
+		dueño.recalentada = False
+		sim.evento("arma_enfriada", para=s.id, pos=list(s.pos))
+	calor += 1.0
+	dueño.calor = calor
+	if calor >= maximo:
+		dueño.recalentada = True
+		sim.evento("arma_recalentada", para=s.id, quien=s.id, pos=list(s.pos),
+				   segundos=round(maximo * (1 - CALOR_VUELVE) / CALOR_ENFRIA_S))
+	elif calor >= maximo * 0.8 and not getattr(dueño, "aviso_calor", False):
+		dueño.aviso_calor = True
+		sim.evento("arma_caliente", para=s.id, pos=list(s.pos))
+	if calor < maximo * 0.5:
+		dueño.aviso_calor = False
+	return False
+
+
+def _siguiente_disparo(sim: "Simulacion", dueño, d: dict, dt: float) -> float:
+	"""Cuándo puede salir el disparo siguiente.
+
+	La simulación avanza a pasos de 1/30 de segundo y solo dispara en un paso. Si el siguiente disparo se contara desde
+	el paso en que sale este, una MG 34 de 840 disparos por minuto (uno cada 2,1 pasos) dispararía uno cada 3 pasos, 600
+	por minuto, y la MG 42 bajaría de 1200 a 900. Con fuego seguido se cuenta desde la hora exacta en que tocaba el
+	disparo, no desde el paso en que salió, y así la cadencia media es la real del arma."""
+	intervalo = 1.0 / max(0.01, float(d.get("cadencia", 1)))
+	previsto = float(getattr(dueño, "prox_disparo", 0.0) or 0.0)
+	if d.get("automatica") and sim.t - max(dt, 1e-3) * 1.5 < previsto <= sim.t:
+		return previsto + intervalo           # ráfaga seguida: se arrastra el resto del paso
+	return sim.t + intervalo
+
+
 # ------------------------------------------------------------------ cada paso
 def paso_armas_soldado(sim: "Simulacion", s: Soldado, dt: float) -> None:
 	ranuras, dueño = _ranuras_de(sim, s)
@@ -122,8 +179,10 @@ def paso_armas_soldado(sim: "Simulacion", s: Soldado, dt: float) -> None:
 			sim.evento("sin_municion", para=s.id, arma=r.arma)
 			dueño.prox_disparo = sim.t + 0.5
 		return
+	if _recalentada(sim, s, dueño, d):
+		return
 	r.cargador -= 1
-	dueño.prox_disparo = sim.t + 1.0 / float(d.get("cadencia", 1))
+	dueño.prox_disparo = _siguiente_disparo(sim, dueño, d, dt)
 	if s.vehiculo is not None:
 		v = sim.vehiculos[s.vehiculo]
 		origen, rumbo, cabeceo = punto_de_tiro_vehiculo(v, s.asiento)

@@ -667,6 +667,7 @@ def menu_opciones(app) -> None:
 			ajuste(tr("Repetición de teclas: ritmo"), [(v, f"{v} ms") for v in (30, 45, 80, 120, 200, 300)], cfg.obtener("controles.repeticion_intervalo_ms", 45),
 				   poner("controles.repeticion_intervalo_ms"), tr("Al mantener una tecla, cada cuánto se repite. Más tiempo, más despacio.")),
 			casilla(tr("Modificadores pegajosos: Mayúsculas, Control y Alt se pulsan y se sueltan antes de la tecla"), "controles.modificadores_pegajosos", tr("Para jugar con una mano: pulsas y sueltas Mayúsculas, Control o Alt y se aplica a la siguiente tecla.")),
+			casilla(tr("Flechas reenviadas por el lector de pantalla"), "controles.flechas_lector", tr("JAWS no deja las flechas pulsadas dentro del juego: las manda pulsadas y soltadas una y otra vez, y así no se gira. Con JAWS el juego ya lo arregla solo; marca esta casilla si te pasa lo mismo con otro lector. Mientras mantienes la flecha, giras; al soltarla, paras.")),
 			ajuste(tr("Esquema de teclado"), [("completo", tr("completo")), ("mano_derecha", tr("mano derecha: teclado numérico")),
 											  ("mano_izquierda", tr("mano izquierda: alrededor de W A S D")), ("sencillo", tr("sencillo: el acento abre la lista de acciones"))],
 				   cfg.obtener("controles.esquema_teclado", "completo"), poner("controles.esquema_teclado"),
@@ -907,6 +908,10 @@ class MenuMando(Menu):
 			casilla(tr("Invertir la palanca del avión (hacia delante baja el morro)"), "mando.invertir_avion",
 					tr("Como en los simuladores de vuelo: palanca izquierda hacia delante baja el morro y hacia atrás lo sube. Sin marcar, hacia delante "
 					   "lo sube. Es aparte de la opción de las flechas del teclado.")),
+			casilla(tr("Al elegir blanco con la cruceta, encararlo"), "mando.encarar_al_elegir",
+					tr("Con el teclado eliges el blanco con el Tabulador y lo encaras con la T. Con el mando, cruceta arriba elige el "
+					   "siguiente enemigo a la vista y, con esta casilla marcada, te gira hacia él y sube o baja la mira a su altura; "
+					   "solo te queda disparar. Si no hay ningún blanco, la mira vuelve a la horizontal.")),
 			casilla(tr("Vibración"), "mando.vibracion", tr("El mando vibra al recibir daño o con explosiones cercanas.")),
 			casilla(tr("Vibración como aviso: granada, disparos, daño, vida baja y banderas"), "mando.vibracion_avisos", tr("Patrones de vibración distintos para una granada cerca, disparos, daño, vida baja y banderas.")),
 			casilla(tr("Vibración direccional: vibra más el lado de la amenaza"), "mando.vibracion_direccional", tr("El motor del lado de donde viene la amenaza vibra más fuerte.")),

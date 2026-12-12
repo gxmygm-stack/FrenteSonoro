@@ -1130,6 +1130,8 @@ class Comandante:
 				self._fijar(c, ("camion", v.id), (dest[0], dest[1]))
 				c.llegado = math.hypot(dest[0] - v.pos[0], dest[1] - v.pos[1]) < dest[2]
 				c.t_parado = 0
+				if self._atascado(c, v):
+					c.pendiente_usar = True              # el camión no pasa: se baja y sigue a pie (si no, su escuadra lo esperaba siempre)
 				return
 		obj = self._bandera_deseada(s)
 		if v.categoria == "tierra":
@@ -1138,7 +1140,9 @@ class Comandante:
 				self._fijar(c, ("bandera", obj), (b["pos"][0], b["pos"][1]))
 				d = math.hypot(b["pos"][0] - v.pos[0], b["pos"][1] - v.pos[1])
 				c.llegado = d < 30
-				if c.llegado and datos.tipo_base(v.tipo) != "tanque":
+				if self._atascado(c, v):
+					c.pendiente_usar = True
+				elif c.llegado and datos.tipo_base(v.tipo) != "tanque":
 					c.t_parado += 0.25
 					if c.t_parado > 2.5:
 						c.pendiente_usar = True
@@ -1173,6 +1177,23 @@ class Comandante:
 			else:
 				T = sim.mapa.tamano
 				c.destino = (T / 2, T / 2)
+
+	ATASCO_S = 20.0
+
+	def _atascado(self, c: Cerebro, v) -> bool:
+		"""Un vehículo de tierra que quiere ir a un sitio y lleva ATASCO_S segundos sin moverse (una cuesta, un edificio,
+		otro vehículo) está atascado: su conductor se baja. Antes se quedaba sentado para siempre, y si era jefe de
+		escuadra, sus hombres lo esperaban sin ir a por la bandera. Cuenta con el reloj de la simulación."""
+		t = self.sim.t
+		if getattr(c, "llegado", False) or abs(v.velocidad) >= 0.5 or getattr(c, "atasco_veh", None) != v.id:
+			c.t_atasco = t                        # en marcha, llegado o recién subido: empieza a contar de nuevo
+			c.atasco_veh = v.id
+			return False
+		if t - getattr(c, "t_atasco", t) >= self.ATASCO_S:
+			c.t_atasco = t
+			c.atasco_veh = None
+			return True
+		return False
 
 	def _blanco_sin_banderas(self, s: Soldado) -> dict | None:
 		"""Sin banderas (combate por equipos): el enemigo detectado más cercano o, si no, su base."""

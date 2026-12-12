@@ -283,6 +283,11 @@ class Mando:
 				juego.acciones.append("arma_sig")
 			else:
 				juego._accion(aid, ctx)
+				if aid in ("blanco_sig", "blanco_ant") and ctx != "avion" and self.cfg.obtener("mando.encarar_al_elegir", True):
+					if getattr(juego, "blanco", None) is not None:
+						juego._encarar()                 # con mando no hay T: elegir el blanco ya te encara (mira arriba o abajo incluida)
+					elif ctx == "pie" and abs((juego.yo or {}).get("cabeceo", 0)) >= 2:
+						juego.acciones.append("__horizontal")   # sin blanco: la mira vuelve a la horizontal
 		except Exception:
 			self.app.fallo("hacer una acción del mando")
 

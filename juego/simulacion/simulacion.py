@@ -892,11 +892,18 @@ class Simulacion:
 			s.ultimo_atacante = atacante.id
 		self.evento("daño", para=s.id, quien=s.id, cantidad=round(cantidad, 1), desde=list(desde) if desde else None, arma=arma, pos=list(s.pos),
 					vida=round(max(0, s.vida), 1))
-		if atacante is not None and atacante.id != s.id:
-			self.evento("acierto", para=atacante.id, objetivo="soldado", mata=s.vida <= 0, pos=list(s.pos))
+		aviso = atacante is not None and atacante.id != s.id
 		if s.vida > 0:
+			if aviso:
+				self.evento("acierto", para=atacante.id, objetivo="soldado", mata=False, pos=list(s.pos))
 			heridas.al_herir(self, s, cantidad, arma)
-		elif not heridas.evitar_muerte(self, s, cantidad, atacante, arma):
+		elif heridas.evitar_muerte(self, s, cantidad, atacante, arma):
+			# Herido grave en el suelo, no muerto: quien disparó lo sabe (antes sonaba como una baja y no lo era).
+			if aviso:
+				self.evento("acierto", para=atacante.id, objetivo="soldado", mata=False, derriba=True, pos=list(s.pos), victima=s.id)
+		else:
+			if aviso:
+				self.evento("acierto", para=atacante.id, objetivo="soldado", mata=True, pos=list(s.pos))
 			self.matar(s, atacante, arma)
 
 

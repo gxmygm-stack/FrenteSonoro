@@ -224,6 +224,9 @@ class Mision(Modo):
 	def __init__(self, ficha: dict):
 		self.ficha = ficha
 		self.objetivos = [dict(o) for o in ficha.get("objetivos", [])]
+		# Las banderas solo existen si algún objetivo es tomarlas o defenderlas. En un rescate, un sabotaje o una
+		# infiltración los puntos del mapa son solo lugares: nadie las captura ni se anuncian (1.4.5, foro).
+		self.usa_banderas = any(o.get("tipo") in ("capturar", "defender") for o in self.objetivos)
 		self.actual = 0
 		self.equipo = ficha.get("equipo_jugador", "A")
 		self.jugador_id = None

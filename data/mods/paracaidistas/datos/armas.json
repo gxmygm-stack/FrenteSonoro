@@ -314,6 +314,7 @@
  },
  "maxim_mle08_be": {
   "nombre": "Ametralladora Maxim belga",
+  "refrigeracion": "agua",
   "descripcion": "Ametralladora pesada refrigerada por agua, la de las casamatas y los bloques del fuerte.",
   "base": "ametralladora_apoyo",
   "nacion": "belgica_1940",

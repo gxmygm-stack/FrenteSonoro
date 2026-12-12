@@ -2,7 +2,33 @@
 
 Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue la idea de «Keep a Changelog» y las versiones siguen el versionado semántico. Las novedades para jugadores, en lenguaje sencillo, están en data/docs/novedades.html.
 
-## 1.4.5, sin publicar
+## 1.4.5, 2026-12-12
+
+### Armas con su cadencia y su nombre reales (foro: Def-Leppard y tyrion-lannister)
+
+- La cadencia de las armas automáticas era más baja que la real: la simulación avanza a pasos de 1/30 de segundo y el disparo siguiente contaba desde el paso en que salía el anterior, así que la MG 34 (840 por minuto, uno cada 2,1 pasos) disparaba uno cada 3 pasos, 600 por minuto, y la MG 42 bajaba de 1.200 a 900. Ahora, con fuego seguido, se cuenta desde la hora exacta en que tocaba el disparo (armas_sim._siguiente_disparo) y la cadencia media es la del arma.
+- Cadencias y cargadores revisados con los históricos: MG 42 1.200 por minuto (antes 1.080), ametralladora ligera Tipo 99 810 (450), Tipo 92 450 (420), carabina M2 750 (540), Bren 510 (480), DShK 600 (540), Maxim M/32-33 840 (660); peines de 20 de la Breda 37 (40), MAC 50 de 9 balas y High Standard HDM de 10.
+- Cada nido lleva su ametralladora: el nido Vickers montaba una Besa de tanque, el Maxim una DT, el estadounidense y el de M60 una M2 del calibre 50 y el italiano una Breda 38 de tanque. Ahora Browning M1919, Vickers, Maxim 1910, M60 y Breda 37.
+- Las ametralladoras de los nidos y emplazamientos refrigeradas por aire se recalientan: unos 150 disparos seguidos y el cañón se pone al rojo; no dispara hasta que se enfría (unos 15 segundos). Se avisa al 80 % («dispara en ráfagas cortas»), al rojo y al enfriarse. Las refrigeradas por agua (Maxim, Vickers, MG 08, Browning M1917) aguantan casi sin límite, como las de verdad (campo «refrigeracion» de armas.json).
+- Los tutoriales daban armas genéricas («Fusil de precisión», «Pistola»): el campo de instrucción no tenía ejércitos. Ahora es estadounidense contra alemán, con armas y vehículos reales (Garand, Thompson, Willys, Sherman, P-51...).
+
+### Puntería y mando (foro: Def-Leppard)
+
+- Con mando, a pie no había forma de encarar el blanco: la T del teclado no tenía botón. Ahora cruceta arriba elige el siguiente enemigo a la vista y te gira hacia él, subiendo o bajando la mira a su altura (opción «Al elegir blanco con la cruceta, encararlo», mando.encarar_al_elegir, de fábrica activada). Sin blanco, la mira vuelve a la horizontal; la T del teclado hace lo mismo.
+- La palanca derecha sube y baja la mira, pero no decía cómo quedaba: al soltarla dice «mira 12 grados arriba» o «mira horizontal», igual que las flechas del teclado. En una torreta, el ángulo del cañón.
+- Dejar a un enemigo herido grave en el suelo sonaba como una baja y no se decía nada. Ahora se dice «Enemigo herido grave en el suelo: todavía no está muerto»; la baja sigue diciéndose con su nombre.
+
+### JAWS (foro: tyrion-lannister)
+
+- Con JAWS, las flechas no giraban dentro de la partida y el juego decía el rumbo sin parar: JAWS captura las flechas con su gancho de teclado y las reenvía pulsadas y soltadas una y otra vez. Ahora, solo cuando la voz sale por JAWS: (1) el juego pone su propio gancho de teclado de bajo nivel (WH_KEYBOARD_LL, juego/interfaz/gancho_jaws.py), que Windows llama antes que el de JAWS por ser el último; solo mira qué flechas están abajo de verdad (descarta las reenviadas, marcadas LLKHF_INJECTED) y deja pasar todas las teclas, así que JAWS sigue igual; (2) como respaldo, si JAWS se pone delante, las pulsaciones relámpago se dan por mantenidas mientras siguen llegando (teclado.RetencionLector); (3) el rumbo y la altura de la mira se dicen al parar de verdad, no en cada repetición. Con NVDA, Narrador o la voz de Windows no se instala nada. Con otro lector que haga lo mismo se puede activar en Opciones, Controles y automatismos, «Flechas reenviadas por el lector de pantalla».
+
+### Realismo del combate (foro: tyrion-lannister, Geralt de Rivia y Def-Leppard)
+
+- El compañero que tenías al lado gritaba «¡Contacto!» en cuanto alguien de tu equipo veía a un enemigo, aunque estuviera a cientos de metros y él no viera nada. Ahora solo grita quien tiene al enemigo a 150 metros como mucho.
+- Varios compañeros pidiendo sanitario a la vez se decían todos seguidos (lo marcó vigilar_voz en «La última trinchera»): ahora el lector lo dice una vez cada 5 segundos, y el grito sigue sonando desde cada uno.
+- Un vehículo de tierra de un bot que se atascaba (los camiones de suministro, sobre todo, en una cuesta o contra un edificio) dejaba al conductor sentado para siempre; si era jefe de escuadra, sus hombres lo esperaban con «seguidme» y nadie iba a por la bandera del centro: la partida se quedaba en tablas. Ahora, con 20 segundos atascado (contados con el reloj de la simulación), se baja y sigue a pie (Comandante._atascado). En el campo de instrucción, 10 partidas de bots seguidas terminan todas; antes, 2 de cada 11 se quedaban en tablas.
+- En las misiones de rescate, sabotaje, infiltración y demás, las banderas se capturaban y se anunciaban aunque no pintaran nada. Ahora una misión solo tiene banderas si algún objetivo es tomarlas o defenderlas; si no, los puntos del mapa son lugares, y la O dice que la K da el objetivo.
+
 
 ### Munición (foro: «disparo, recargo y la munición sigue igual»)
 

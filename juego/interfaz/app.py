@@ -44,6 +44,7 @@ class App:
 		self.voz = Voz(sapi=self.cfg.obtener("general.voz_sapi"), muda=pruebas)
 		self.voz.detalle = self.cfg.obtener("general.detalle_voz", "normal")
 		self.teclado = Teclado(self.cfg)
+		self.teclado.proveedor_estado = self.estado_teclas
 		medir = os.environ.get("FRENTESONORO_MEDIR_VOLUMEN") == "1"      # herramientas/medir_volumen.py: OpenAL de verdad, sin sonar
 		self.motor = motor_audio.crear(self.cfg.obtener("audio.motor", "auto"), self.cfg.obtener("audio.hrtf", True), nulo=pruebas and not medir,
 									   salida="medicion" if medir else os.environ.get("FRENTESONORO_SALIDA_3D") or self.cfg.obtener("audio.salida_3d", "auto"))
@@ -373,8 +374,44 @@ class App:
 				out.append(ev)                           # se ha mantenido lo bastante: cuenta
 		return out
 
+	def lector_reenvia_teclas(self) -> bool:
+		"""¿La voz sale por JAWS? JAWS reenvía las flechas pulsando y soltando a la vez (ver ``RetencionLector``)."""
+		ahora = time.monotonic()
+		cache = self.__dict__.get("_jaws_cache")
+		if cache is None or ahora - cache[0] > 5.0:
+			try:
+				nombre = str(self.voz.nombre_salida()).lower()
+			except Exception:
+				nombre = ""
+			forzar = getattr(self, "cfg", None) is not None and bool(self.cfg.obtener("controles.flechas_lector", False))
+			cache = (ahora, forzar or "jaws" in nombre)
+			self._jaws_cache = cache
+			if cache[1] and not self.pruebas and self.__dict__.get("gancho_flechas") is None:
+				from .gancho_jaws import GanchoFlechas
+				self.gancho_flechas = GanchoFlechas()
+				self.gancho_flechas.iniciar()        # ve las flechas antes que JAWS (solo mira, las deja pasar)
+		return cache[1]
+
+	def estado_teclas(self):
+		"""Las teclas pulsadas ahora, contando las que el lector reenvía como pulsaciones sueltas."""
+		from .teclado import EstadoTeclas
+		ret = self.__dict__.get("retencion")
+		jaws = self.lector_reenvia_teclas()
+		gancho = self.__dict__.get("gancho_flechas") if jaws else None
+		fisicas = gancho.estado if gancho is not None and gancho.activo and pygame.key.get_focused() else None
+		return EstadoTeclas(pygame.key.get_pressed(), ret if jaws else None, time.monotonic(), fisicas)
+
 	def paso(self, dt: float, eventos=None) -> None:
 		lista = self._filtrar_teclas(list(eventos if eventos is not None else pygame.event.get()))
+		if self.lector_reenvia_teclas():
+			from .teclado import RetencionLector
+			ret = self.__dict__.get("retencion")
+			if ret is None:
+				ret = self.retencion = RetencionLector()
+			ahora = time.monotonic()
+			for ev in lista:
+				if ev.type in (pygame.KEYDOWN, pygame.KEYUP) and not getattr(ev, "mando", False):
+					ret.registrar(ev.type, ev.key, ahora)
 
 		mando = getattr(self, "mando", None)
 		if mando is not None:
@@ -447,6 +484,11 @@ class App:
 
 	def cerrar(self) -> None:
 		log.info("Cerrando el juego")
+		try:
+			if self.__dict__.get("gancho_flechas") is not None:
+				self.gancho_flechas.parar()
+		except Exception:
+			log.exception("Fallo al quitar el gancho de las flechas")
 		try:
 			self.cfg.guardar()
 			self.musica.parar()

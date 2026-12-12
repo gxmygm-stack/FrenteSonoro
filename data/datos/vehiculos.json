@@ -969,7 +969,7 @@
    {
     "nombre": "ametrallador",
     "armas": [
-     "ametralladora_vehiculo"
+     "browning_m1919"
     ],
     "torreta": true
    }
@@ -1636,7 +1636,7 @@
    {
     "nombre": "ametrallador",
     "armas": [
-     "ametralladora_vehiculo"
+     "vickers"
     ],
     "torreta": true
    }
@@ -2104,7 +2104,7 @@
    {
     "nombre": "ametrallador",
     "armas": [
-     "ametralladora_vehiculo"
+     "maxim_1910"
     ],
     "torreta": true
    }
@@ -3605,7 +3605,7 @@
    {
     "nombre": "ametrallador",
     "armas": [
-     "ametralladora_vehiculo"
+     "breda_37"
     ],
     "torreta": true
    }
@@ -4263,7 +4263,7 @@
    {
     "nombre": "ametrallador",
     "armas": [
-     "ametralladora_vehiculo"
+     "m60"
     ],
     "torreta": true
    }
@@ -4681,7 +4681,7 @@
    {
     "nombre": "ametrallador",
     "armas": [
-     "ametralladora_vehiculo"
+     "m60"
     ],
     "torreta": true
    }
@@ -5675,7 +5675,7 @@
    {
     "nombre": "ametrallador",
     "armas": [
-     "ametralladora_vehiculo"
+     "m60_aus"
     ],
     "torreta": true
    }

@@ -373,6 +373,7 @@
  },
  "gg_mg08_15": {
   "nombre": "Ametralladora ligera MG 08/15",
+  "refrigeracion": "agua",
   "arquetipo": "ametralladora",
   "modo": "bala",
   "daño": 26,
@@ -396,6 +397,7 @@
  },
  "gg_mg08": {
   "nombre": "Ametralladora MG 08",
+  "refrigeracion": "agua",
   "arquetipo": "ametralladora",
   "modo": "bala",
   "daño": 27,
@@ -576,6 +578,7 @@
  },
  "gg_mg08_montada": {
   "nombre": "Ametralladora MG 08 montada",
+  "refrigeracion": "agua",
   "arquetipo": "ametralladora",
   "modo": "bala",
   "daño": 26,
@@ -795,6 +798,7 @@
  },
  "gg_vickers_montada": {
   "nombre": "Ametralladora Vickers montada",
+  "refrigeracion": "agua",
   "arquetipo": "ametralladora",
   "modo": "bala",
   "daño": 26,
@@ -881,6 +885,7 @@
  },
  "gg_browning_m1917": {
   "nombre": "Ametralladora Browning M1917",
+  "refrigeracion": "agua",
   "arquetipo": "ametralladora",
   "modo": "bala",
   "daño": 26,

@@ -17,10 +17,12 @@
  "blindados": true,
  "equipos": {
   "A": {
-   "nombre": "Aliados"
+   "nombre": "Aliados",
+   "nacion": "eeuu"
   },
   "B": {
-   "nombre": "Eje"
+   "nombre": "Eje",
+   "nacion": "alemania"
   }
  }
 }
