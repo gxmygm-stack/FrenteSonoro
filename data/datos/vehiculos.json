@@ -4212,7 +4212,7 @@
    {
     "nombre": "artillero",
     "armas": [
-     "canon_antiaereo"
+     "canon_antiaereo_doble"
     ],
     "torreta": true
    }

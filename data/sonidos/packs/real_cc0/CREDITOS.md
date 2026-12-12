@@ -117,32 +117,32 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 ## canon_antiaereo.ogg
 
 - Clave: canon_antiaereo (Cañón antiaéreo: golpes rítmicos y metálicos.)
-- Original: R12-33-Large Automatic Artillery.wav
-- Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/486028/
+- Original: Mk 46 30mm gun - automatic fire
+- Autor: qubodup
+- Página: https://freesound.org/people/qubodup/sounds/162259/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 2,12, 0,60 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+12,56 dB, pico a -1,50 dBFS).
-- Nota: Cañón automático grande de una colección antigua de efectos, de tiro lento y rítmico como el Bofors de 40 milímetros; su autor no dice el modelo.
+- Cambios: recortado desde el segundo 23,52, 1,00 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+4,06 dB, pico a -1,50 dBFS).
+- Nota: Cañón automático Mk 46 de 30 milímetros disparando de verdad (vídeo del Gobierno de Estados Unidos), en disparos sueltos: el juego da a cada antiaéreo su cadencia real, como el «pom, pom» lento del Bofors de 40 milímetros.
 
 ## canon_antiaereo__2.ogg
 
 - Clave: canon_antiaereo (Cañón antiaéreo: golpes rítmicos y metálicos.)
-- Original: R12-33-Large Automatic Artillery.wav
-- Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/486028/
+- Original: Mk 46 30mm gun - automatic fire
+- Autor: qubodup
+- Página: https://freesound.org/people/qubodup/sounds/162259/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 2,60, 1,20 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+11,44 dB, pico a -1,50 dBFS).
-- Nota: Cañón automático grande de una colección antigua de efectos, de tiro lento y rítmico como el Bofors de 40 milímetros; su autor no dice el modelo.
+- Cambios: recortado desde el segundo 10,08, 0,95 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+2,64 dB, pico a -1,50 dBFS).
+- Nota: Cañón automático Mk 46 de 30 milímetros disparando de verdad (vídeo del Gobierno de Estados Unidos), en disparos sueltos: el juego da a cada antiaéreo su cadencia real, como el «pom, pom» lento del Bofors de 40 milímetros.
 
 ## canon_antiaereo__3.ogg
 
 - Clave: canon_antiaereo (Cañón antiaéreo: golpes rítmicos y metálicos.)
-- Original: R12-33-Large Automatic Artillery.wav
-- Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/486028/
+- Original: Mk 46 30mm gun - automatic fire
+- Autor: qubodup
+- Página: https://freesound.org/people/qubodup/sounds/162259/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 3,80, 1,25 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+11,83 dB, pico a -1,50 dBFS).
-- Nota: Cañón automático grande de una colección antigua de efectos, de tiro lento y rítmico como el Bofors de 40 milímetros; su autor no dice el modelo.
+- Cambios: recortado desde el segundo 0,16, 0,30 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-8,19 dB, pico a -6,83 dBFS).
+- Nota: Cañón automático Mk 46 de 30 milímetros disparando de verdad (vídeo del Gobierno de Estados Unidos), en disparos sueltos: el juego da a cada antiaéreo su cadencia real, como el «pom, pom» lento del Bofors de 40 milímetros.
 
 ## canon_artilleria.ogg
 
@@ -156,11 +156,11 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 ## canon_artilleria__2.ogg
 
 - Clave: canon_artilleria (Pieza de artillería al disparar: un trueno corto.)
-- Original: Artillery Gunfire
-- Autor: qubodup
-- Página: https://freesound.org/people/qubodup/sounds/239137/
+- Original: GUNArtl_69thFieldArtilleryGun01_InMotionAudio_FREESampleSunday.wav
+- Autor: InMotionAudio
+- Página: https://freesound.org/people/InMotionAudio/sounds/702245/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 5,09, 1,48 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-2,43 dB, pico a -2,13 dBFS).
+- Cambios: se usa entero (2,11 segundos); pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-0,95 dB, pico a -1,50 dBFS).
 
 ## disparo_lanzacohetes.ogg
 

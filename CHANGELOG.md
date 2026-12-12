@@ -56,6 +56,11 @@ Datos del manual de granadas del Ejército de EE. UU. (FM 3-23.30) y de las fich
 
 - Si el enemigo que tienes elegido deja de verse (casi siempre porque se agacha o se tumba al oír tus tiros, y de lejos ya no se le ve: de pie se ve hasta 260 metros, agachado hasta 170 y tumbado hasta 70), el juego lo dice. Antes el tono de puntería saltaba en silencio a otro blanco y parecía derribado sin el sonido de baja, y luego el Tabulador lo volvía a encontrar en el mismo sitio. Ahora el tono calla, el blanco se conserva y, si vuelve a asomar, se avisa «Tu blanco vuelve a verse» (PantallaJuego._estado_blanco). Prueba nueva en pruebas/test_147_blanco_oculto.py.
 
+### El cañón antiaéreo suena como uno de verdad
+
+- Sonido nuevo: disparos sueltos de un cañón automático real, el Mk 46 de 30 milímetros (grabación del Gobierno de Estados Unidos, dominio público), cada uno con su eco. Antes era una grabación antigua de película, apagada, y dos de sus tres tomas traían dos y tres disparos: como el juego hace sonar una toma por disparo, las ráfagas se pisaban.
+- Cadencia real: el antiaéreo de 40 milímetros, como el Bofors, dispara 2 veces por segundo (unos 120 por minuto), no 4; cada proyectil hace más daño (110 en vez de 60; a vehículos, 130 en vez de 70), así que contra los aviones rinde parecido. El M42 Duster lleva dos cañones de 40 milímetros y dispara 4 por segundo («canon_antiaereo_doble»).
+
 ### Perfiles y actualizaciones (foro)
 
 - Los perfiles dicen lo que cambian de los controles: «Ciego con experiencia» hace correr siempre (Mayúsculas para andar), y «Una mano» y «Temblor» ponen los modificadores pegajosos. Quien los elegía en el asistente no sabía por qué su soldado corría siempre o por qué oía «Control pegado para la siguiente tecla». Las descripciones y el manual lo explican, con dónde se cambia.

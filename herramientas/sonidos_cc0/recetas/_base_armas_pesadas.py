@@ -5,12 +5,16 @@ from _comun import *
 a("disparo_minigun", 165042, 8.0, 0.7)                  # rob762x51: Garwood M134G a 1,2 m
 a("disparo_minigun__2", 85246, 12.5, 0.8)               # rob762x51: M134 a unos 60 m
 
-# Cañón antiaéreo: cañón automático grande de tiro lento y rítmico (tipo Bofors)
-a("canon_antiaereo", 486028, 2.12, 0.6)
-a("canon_antiaereo__2", 486028, 2.60, 1.2)
-a("canon_antiaereo__3", 486028, 3.80, 1.25)
-NOTE["canon_antiaereo"] = ("Cañón automático grande de una colección antigua de efectos, de tiro lento y rítmico como el "
-                           "Bofors de 40 milímetros; su autor no dice el modelo.")
+# Cañón antiaéreo (1.4.7, foro): disparos sueltos de un cañón automático real. Antes era una grabación antigua de
+# película, apagada, y dos de sus tres tomas traían dos y tres disparos cada una: como el juego hace sonar una toma por
+# disparo, las ráfagas se pisaban. Ahora, tres disparos sueltos del Mk 46 de 30 mm (el último de cada ráfaga, con su
+# cola entera, y el primero de la grabación, cortado antes del siguiente).
+a("canon_antiaereo", 162259, 23.52, 1.0)
+a("canon_antiaereo__2", 162259, 10.08, 0.95)
+a("canon_antiaereo__3", 162259, 0.16, 0.30)
+NOTE["canon_antiaereo"] = ("Cañón automático Mk 46 de 30 milímetros disparando de verdad (vídeo del Gobierno de Estados "
+                           "Unidos), en disparos sueltos: el juego da a cada antiaéreo su cadencia real, como el «pom, pom» "
+                           "lento del Bofors de 40 milímetros.")
 
 # Artillería: se cambia la segunda toma (tenía mucho ruido de fondo) por un cañón de campaña limpio
 a("canon_artilleria", 239137, 3.07, 1.99)
