@@ -616,7 +616,13 @@ class Simulacion:
 		elif nombre == "arma_sig":
 			armas_sim.cambiar_arma(self, s, None)
 		elif nombre == "granada":
-			armas_sim.lanzar_granada_rapida(self, s)
+			destino = None
+			if len(partes) >= 4:
+				try:
+					destino = (float(partes[1]), float(partes[2]), float(partes[3]))   # el blanco elegido
+				except ValueError:
+					destino = None
+			armas_sim.lanzar_granada_rapida(self, s, destino)
 		elif nombre == "cuchillo":
 			armas_sim.cuchillada(self, s)
 		elif nombre == "marcar":

@@ -398,6 +398,10 @@ def _paso_helicoptero(sim, v: Vehiculo, e: Entrada, dt: float) -> None:
 		v.rumbo = geo.norm_rumbo(v.rumbo + geo.limitar((e.lateral or 0.0) + (e.giro or 0.0), -1, 1) * giro * dt)
 		objetivo_vz = geo.limitar(e.cabeceo, -1, 1) * subida
 		v.alabeo = geo.limitar((e.lateral or e.giro) * 18, -25, 25)
+		if objetivo_vz < -3.0 and v.pos[2] - m.altura(v.pos[0], v.pos[1]) < 12.0:
+			# Cerca del suelo el piloto tira del colectivo y baja despacio: mantener «bajar» ya no estrella el helicóptero
+			# (antes bajaba a 8 m/s y se posaba solo por debajo de 5,5: había que dar toques, 1.4.7).
+			objetivo_vz = -3.0
 	else:
 		_acelerar(v, 0.0, acel * 0.5, dt)
 		objetivo_vz = -9.0                              # autorrotación: cae, cada vez más deprisa

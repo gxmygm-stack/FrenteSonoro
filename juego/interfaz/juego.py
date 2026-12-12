@@ -585,7 +585,7 @@ class PantallaJuego(Pantalla):
 			self.acciones.append(f"arma:{aid[5:]}")
 			self._anunciar_arma(int(aid[5:]) - 1)
 		elif aid == "granada":
-			self.acciones.append("granada")
+			self._lanzar_granada()
 		elif aid == "cuchillo":
 			self.acciones.append("cuchillo")
 		elif aid == "herramienta":
@@ -976,6 +976,10 @@ class PantallaJuego(Pantalla):
 		t = e["tipo"]
 		yo = self.yo
 		mi_eq = yo.get("equipo", "A")
+		if t == "granada_cae":
+			self._granada_caida(e)
+		elif t == "sin_armar" and e.get("quien") == self.jid:
+			self.app.voz.aviso(tr("No ha estallado: demasiado cerca para que se arme la granada. El M79 necesita unos 14 metros."), 2, 4)
 		if self.tutorial is not None:
 			try:
 				self.tutorial.al_evento(self, e)
@@ -1009,7 +1013,11 @@ class PantallaJuego(Pantalla):
 			lado = ""
 			if pos and yo.get("pos"):
 				lado = geo.lado(geo.dif_angulo(self.rumbo_oyente(), geo.rumbo_hacia(yo["pos"][0], yo["pos"][1], pos[0], pos[1])))
-			self.decir_aviso("granada", tr("¡Granada {l}! ¡Apártate!").format(l=lado), 2.0, 4, True)
+			if e.get("quien") == self.jid:
+				# La tuya, demasiado cerca: su metralla también te alcanza (la Mk 2 hiere a unos 10 metros).
+				self.decir_aviso("granada", tr("¡Tu granada ha caído muy cerca, {l}! ¡Al suelo o apártate!").format(l=lado), 2.0, 4, True)
+			else:
+				self.decir_aviso("granada", tr("¡Granada {l}! ¡Apártate!").format(l=lado), 2.0, 4, True)
 		elif t == "bala_pasa":
 			if self.cfg.obtener("audio.apoyo_verbal_direccion", False) and e.get("desde") and yo.get("pos"):
 				rel = geo.dif_angulo(self.rumbo_oyente(), geo.rumbo_hacia(yo["pos"][0], yo["pos"][1], e["desde"][0], e["desde"][1]))
@@ -1883,7 +1891,71 @@ class PantallaJuego(Pantalla):
 		else:
 			que = tr("enemigo") + " " + datos.clases().get(s.get("clase"), {}).get("nombre", "").lower()
 		pos = f", {i + 1} {tr('de')} {len(cands)}" if self.cfg.obtener("general.posicion_menus", True) else ""
-		self.decir(f"{que}, {ayudas.relativa(self.oyente(), self._mira()[0], c[2])}{pos}")
+		tiro = ""
+		alcance = self._alcance_granada() if self.contexto() == "pie" else None
+		if alcance is not None and self._granada_mia()[1] > 0 and math.dist(self.oyente()[:2], c[2][:2]) <= alcance + 1.0:
+			tiro = ", " + tr("a tiro de granada")
+		self.decir(f"{que}, {ayudas.relativa(self.oyente(), self._mira()[0], c[2])}{tiro}{pos}")
+
+	# ------------------------------------------------------------------ granadas (1.4.7)
+	def _granada_mia(self):
+		"""(id del arma, cuántas quedan) de la granada que llevas, o None."""
+		for r in (self.yo or {}).get("ranuras", []):
+			if datos.generico(r[0]) == "granada" and datos.arma(r[0]).get("modo") == "lanzar":
+				return r[0], int(r[1]) + int(r[2])
+		return None
+
+	def _alcance_granada(self) -> float | None:
+		g = self._granada_mia()
+		if g is None:
+			return None
+		from ..simulacion.armas_sim import alcance_granada
+		return alcance_granada(datos.arma(g[0]), (self.yo or {}).get("postura", "pie"))
+
+	def _lanzar_granada(self) -> None:
+		"""Con un blanco elegido (Tabulador o cruceta), la granada va hacia él si está a tiro; si está más lejos, se dice y no
+		se gasta. Sin blanco, cae delante: más cerca cuanto más bajas la mira. Al caer se dice dónde (a qué distancia del
+		blanco o de ti), porque una granada lejana no se oye caer (foro, 1.4.7)."""
+		self._granada_blanco = None
+		alcance = self._alcance_granada()
+		if alcance is None or self.contexto() != "pie" or self.blanco is None:
+			self.acciones.append("granada")
+			return
+		c = next((x for x in self._candidatos() if x[1]["id"] == self.blanco), None)
+		if c is None:
+			self.app.voz.aviso(tr("Tu blanco ya no está a la vista: la granada cae delante de ti."), 3, 4)
+			self.blanco = None
+			self.acciones.append("granada")
+			return
+		pos = c[2]
+		dist = math.dist(self.oyente()[:2], pos[:2])
+		if dist > alcance + 1.0:
+			self.decir(tr("Fuera de tiro de granada: el blanco está a {d} y {p} llegas a unos {a}. Acércate, o lánzala sin blanco elegido.").format(
+				d=geo.metros(dist), p=self._texto_postura(), a=geo.metros(alcance)))
+			return
+		suelo = self.mapa.altura(pos[0], pos[1])
+		self.acciones.append(f"granada:{pos[0]:.1f}:{pos[1]:.1f}:{suelo:.1f}")
+		self._granada_blanco = (pos[0], pos[1], suelo)
+
+	def _texto_postura(self) -> str:
+		return {"agachado": tr("agachado"), "tumbado": tr("tumbado")}.get((self.yo or {}).get("postura"), tr("de pie"))
+
+	def _granada_caida(self, e: dict) -> None:
+		"""Dónde ha caído tu granada."""
+		pos = e.get("pos")
+		if e.get("quien") != self.jid or not pos:
+			return
+		b = getattr(self, "_granada_blanco", None)
+		if b is not None:
+			d = math.dist(pos[:2], b[:2])
+			if self.tutorial is not None and d <= 5.0:
+				self.tutorial.cuenta["granada_buena"] = self.tutorial.cuenta.get("granada_buena", 0) + 1
+				if (self.yo or {}).get("postura") == "tumbado":
+					self.tutorial.cuenta["granada_tumbado"] = self.tutorial.cuenta.get("granada_tumbado", 0) + 1
+			txt = tr("Cae junto al blanco.") if d < 2.0 else tr("Cae a {d} del blanco.").format(d=geo.metros(d))
+		else:
+			txt = tr("Cae a {d} de ti.").format(d=geo.metros(math.dist(pos[:2], self.oyente()[:2])))
+		self.app.voz.aviso(txt, 2, 4)
 
 	def _girar_atacante(self) -> None:
 		yo = self.yo

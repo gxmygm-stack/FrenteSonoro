@@ -430,16 +430,51 @@ def _lanzar_proyectil(sim, s, origen, rumbo, cabeceo, d, arma, disp, vel_base, e
 		sim.evento("bomba_cae", pos=list(origen), proyectil=p.id, equipo=s.equipo)
 
 
-def _lanzar_granada(sim, s, arma, d) -> None:
-	vel = float(d.get("velocidad", 17))
-	dx, dy, dz = geo.direccion(s.rumbo, s.cabeceo + 18)
+# Lanzamiento de granadas (1.4.7, foro; FM 3-23.30 del Ejército de EE. UU.): de pie un soldado medio lanza 30-40 metros
+# en arco, a unos 40 grados; de rodillas, algo menos, y tumbado, la mitad. Con un blanco elegido, la granada va hacia él
+# (lo que hace el soldado de verdad: mira y lanza); sin blanco, cae delante, más cerca cuanto más bajas la mira.
+ANGULO_LANZAMIENTO = 40.0
+ALCANCE_POSTURA = {"pie": 1.0, "agachado": 0.8, "tumbado": 0.5}
+
+
+def alcance_granada(d: dict, postura: str = "pie") -> float:
+	"""Metros a los que llega una granada de mano según la postura de quien la lanza."""
+	return float(d.get("alcance_lanzamiento", 30)) * ALCANCE_POSTURA.get(postura, 1.0)
+
+
+def _velocidad_para(distancia: float, desnivel: float) -> float:
+	"""Velocidad de salida para caer a «distancia» metros con el ángulo de lanzamiento (desnivel: destino menos mano)."""
+	a = math.radians(ANGULO_LANZAMIENTO)
+	den = 2 * math.cos(a) ** 2 * (distancia * math.tan(a) - desnivel)
+	if den <= 0.05:
+		return 6.0
+	return math.sqrt(GRAVEDAD * distancia ** 2 / den)
+
+
+def _lanzar_granada(sim, s, arma, d, destino=None) -> None:
 	o = s.ojos
+	maximo = alcance_granada(d, s.postura)
+	if destino is not None:
+		dist = math.hypot(destino[0] - o[0], destino[1] - o[1])
+		rumbo = geo.rumbo_hacia(o[0], o[1], destino[0], destino[1]) if dist > 0.5 else s.rumbo
+		dist = min(dist, maximo)
+		# Nadie acierta exacto: en las prácticas del FM cuenta si estalla a menos de 5 m del blanco a 20-40 m.
+		dist = max(2.0, dist + sim.rng.gauss(0, 0.05 * dist + 0.4))
+		rumbo += sim.rng.gauss(0, 3.0)
+		desnivel = float(destino[2]) - o[2] if math.hypot(destino[0] - o[0], destino[1] - o[1]) <= maximo else 0.0
+	else:
+		# Sin blanco: mirando al frente cae a unos tres cuartos del alcance; mirando arriba, más lejos; abajo, más cerca.
+		dist = maximo * max(0.25, min(1.0, 0.75 + s.cabeceo / 40.0))
+		rumbo = s.rumbo
+		desnivel = sim.mapa.altura(o[0] + geo.direccion(rumbo)[0] * dist, o[1] + geo.direccion(rumbo)[1] * dist) - o[2]
+	vel = _velocidad_para(dist, desnivel)
+	dx, dy, dz = geo.direccion(rumbo, ANGULO_LANZAMIENTO)
 	p = Proyectil(sim.nuevo_id(), arma, [o[0], o[1], o[2]], [dx * vel, dy * vel, dz * vel], s.id, s.equipo, mecha=float(d.get("mecha", 3.5)))
 	sim.proyectiles[p.id] = p
 
 
-def lanzar_granada_rapida(sim, s) -> None:
-	"""Lanzar una granada sin cambiar de arma (tecla propia)."""
+def lanzar_granada_rapida(sim, s, destino=None) -> None:
+	"""Lanzar una granada sin cambiar de arma (tecla propia); con destino, hacia ese punto (el blanco elegido)."""
 	if s.vehiculo is not None:
 		return
 	for i, r in enumerate(s.ranuras):
@@ -458,7 +493,7 @@ def lanzar_granada_rapida(sim, s) -> None:
 				r.cargador = 1
 			s.prox_disparo = sim.t + 1.0
 			sim.evento("disparo", quien=s.id, arma=r.arma, pos=list(s.ojos), equipo=s.equipo, rumbo=round(s.rumbo, 1))
-			_lanzar_granada(sim, s, r.arma, r.datos)
+			_lanzar_granada(sim, s, r.arma, r.datos, destino)
 			return
 	sim.evento("aviso", para=s.id, texto="sin_granadas")
 
@@ -521,6 +556,23 @@ def _colocar_mina(sim, s, arma) -> None:
 	sim.evento("mina_colocada", quien=s.id, para=s.id, pos=list(m.pos), equipo=s.equipo, arma=arma)
 
 
+def _rodar_granada(sim, p, dt: float) -> None:
+	"""La granada rueda por el suelo hasta pararse (rozamiento) o dar con algo; cuesta abajo rueda más."""
+	vx, vy = p.rodar
+	nx, ny = p.pos[0] + vx * dt, p.pos[1] + vy * dt
+	z0 = sim.mapa.suelo(p.pos[0], p.pos[1], p.pos[2] + 0.5)[0]
+	z1 = sim.mapa.suelo(nx, ny, p.pos[2] + 0.5)[0]
+	if sim.mapa.rayo((p.pos[0], p.pos[1], p.pos[2] + 0.1), (nx, ny, z1 + 0.1), paso=0.5) is not None or z1 - z0 > 0.3:
+		p.rodar = [0.0, 0.0]
+		return
+	pendiente = (z0 - z1) / max(0.01, math.hypot(nx - p.pos[0], ny - p.pos[1]))
+	v = math.hypot(vx, vy)
+	nueva = max(0.0, v - (4.0 - 6.0 * max(-0.5, min(0.5, pendiente))) * dt)
+	f = nueva / v if v > 0 else 0.0
+	p.rodar = [vx * f, vy * f]
+	p.pos = [nx, ny, z1 + 0.1]
+
+
 def paso_proyectiles(sim: "Simulacion", dt: float) -> None:
 	for pid in list(sim.proyectiles):
 		p = sim.proyectiles.get(pid)
@@ -538,14 +590,21 @@ def paso_proyectiles(sim: "Simulacion", dt: float) -> None:
 				suelo, _ = sim.mapa.suelo(p.pos[0], p.pos[1], prev[2])
 				if g is not None or p.pos[2] <= suelo:
 					t = g[0] if g else 1.0
+					choca = g is not None and p.pos[2] > suelo + 0.3          # contra una pared, no contra el suelo
 					p.pos = [prev[0] + (p.pos[0] - prev[0]) * t * 0.9, prev[1] + (p.pos[1] - prev[1]) * t * 0.9, 0]
 					p.pos[2] = sim.mapa.suelo(p.pos[0], p.pos[1], prev[2])[0] + 0.1
 					p.parado = True
+					# Al caer rueda un poco (FM: rueda en pendiente); contra una pared se queda al pie.
+					p.__dict__["rodar"] = [0.0, 0.0] if choca or sim.mapa.es_agua(p.pos[0], p.pos[1]) else [p.vel[0] * 0.2, p.vel[1] * 0.2]
 					p.vel = [0.0, 0.0, 0.0]
-					sim.evento("granada_cae", pos=list(p.pos), agua=sim.mapa.es_agua(p.pos[0], p.pos[1]))
+					sim.evento("granada_cae", pos=list(p.pos), agua=sim.mapa.es_agua(p.pos[0], p.pos[1]), quien=p.dueño)
 					for o in sim.soldados.values():
 						if o.vivo and distancia(o.pos, p.pos) < 11:
-							sim.evento("granada_cerca", para=o.id, pos=list(p.pos))
+							sim.evento("granada_cerca", para=o.id, pos=list(p.pos), quien=p.dueño, radio=float(d.get("radio", 8)))
+					if d.get("impacto"):
+						p.mecha = 0.0                    # espoleta de percusión (SRCM 35): estalla al tocar el suelo
+			elif p.__dict__.get("rodar") and (abs(p.rodar[0]) + abs(p.rodar[1])) > 0.05:
+				_rodar_granada(sim, p, dt)
 			if p.mecha <= 0:
 				del sim.proyectiles[pid]
 				explosion(sim, p.pos, float(d.get("radio", 8)), float(d.get("daño", 100)), float(d.get("daño_vehiculo", 80)),
@@ -591,6 +650,16 @@ def paso_proyectiles(sim: "Simulacion", dt: float) -> None:
 		if punto is None and (p.t > 25 or not sim.mapa.dentro_mapa(p.pos[0], p.pos[1], -200) or p.pos[2] < -30):
 			del sim.proyectiles[pid]
 			continue
+		if punto is not None and d.get("armado_min") and p.t * float(d.get("velocidad", 60)) < float(d["armado_min"]):
+			# Granada de 40 mm del M79: se arma tras recorrer 14-27 metros; más cerca golpea pero no estalla.
+			del sim.proyectiles[pid]
+			sim.evento("sin_armar", pos=[round(v, 1) for v in punto], quien=p.dueño, para=p.dueño)
+			if directo is None:
+				for o in sim.soldados.values():
+					if o.vivo and o.id != p.dueño and distancia(o.pecho, punto) < 0.8:
+						sim.dañar_soldado(o, 35.0, sim.soldados.get(p.dueño), p.arma, prev)   # el golpe del proyectil
+						break
+			continue
 		if punto is not None:
 			del sim.proyectiles[pid]
 			atacante = sim.soldados.get(p.dueño)
@@ -625,6 +694,11 @@ def explosion(sim: "Simulacion", pos, radio: float, daño: float, daño_veh: flo
 			f = (1 - dist / radio) ** 0.8
 			if not sim.mapa.vision((pos[0], pos[1], pos[2] + 0.5), o.pecho):
 				f *= 0.3
+			nido = sim.vehiculos.get(o.vehiculo) if o.vehiculo is not None else None
+			if nido is not None and nido.categoria == "fijo" and nido.datos.get("parapeto", True):
+				# El parapeto del nido para la metralla de fuera; si la granada cae dentro, el espacio cerrado la agrava.
+				dentro = math.hypot(nido.pos[0] - pos[0], nido.pos[1] - pos[1]) <= float(nido.datos.get("radio", 2)) + 0.5
+				f *= 1.3 if dentro else 0.25
 			sim.dañar_soldado(o, daño * f, atacante, arma, pos)
 		if o.vivo and dist < radio * 2.2 and o.vehiculo is None:
 			o.escopetado_hasta = sim.t + 1.5

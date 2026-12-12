@@ -364,7 +364,7 @@ class MenuTutoriales(Menu):
 		ops = []
 		for t in tutoriales.TUTORIALES:
 			marca = tr(", hecho") if t["id"] in hechos else ""
-			ops.append(Opcion(tr(t["nombre"]) + marca, self._iniciar(t), tr(t["descripcion"])))
+			ops.append(Opcion(tutoriales.titulo(t) + marca, self._iniciar(t), tr(t["descripcion"])))
 		ops.append(Opcion(tr("Entrenamiento libre en cualquier mapa, sin enemigos"), self._libre, tr("Todos los vehículos y dianas de práctica, sin presión.")))
 		super().__init__(app, tr("Entrenamiento y tutoriales"), ops)
 

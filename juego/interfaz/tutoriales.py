@@ -96,8 +96,10 @@ def texto_mando(j, plantilla: str) -> str | None:
 	return re.sub(r"(^|[.!?]\s+)(\w)", lambda m: m.group(1) + m.group(2).upper(), txt)   # «botón Vista…» al empezar una frase
 
 
+GRUPOS = {"pie": es("a pie"), "tierra": es("en tierra"), "aire": es("en el aire"), "mar": es("en el mar"), "batalla": es("la batalla")}
+
 TUTORIALES = [
-	{"id": "movimiento", "nombre": es("Moverse y orientarse"), "mapa": "campo_instruccion", "modo": "entrenamiento",
+	{"id": "movimiento", "grupo": "pie", "nombre": es("Moverse y orientarse"), "mapa": "campo_instruccion", "modo": "entrenamiento",
 	 "descripcion": es("Girar, andar, saber dónde estás, el escáner, la baliza de ruta y las posturas."),
 	 "pasos": [
 		 (es("Gira con las flechas izquierda y derecha hasta mirar al este. La C te dice el rumbo."), es("Gira con {palanca_girar} a los lados hasta mirar al este. {brujula} te dice el rumbo."), lambda j, t: abs(geo.dif_angulo(j.rumbo_local, 90)) < 25),
@@ -110,17 +112,42 @@ TUTORIALES = [
 		 (es("Túmbate con la Z y levántate con la J."), es("Túmbate con {tumbar} y levántate con {saltar}."), lambda j, t: t.cuenta.get("postura_tumbado", 0) >= 1 and j.yo.get("postura") == "pie"),
 		 (es("Salta con la J."), es("Salta con {saltar}."), lambda j, t: t.cuenta.get("salto", 0) >= 1),
 	 ]},
-	{"id": "combate", "nombre": es("Combate a pie"), "mapa": "campo_instruccion", "modo": "entrenamiento",
+	{"id": "combate", "grupo": "pie", "nombre": es("Combate a pie"), "mapa": "campo_instruccion", "modo": "entrenamiento",
 	 "descripcion": es("Apuntar con ayuda, disparar, recargar, cambiar de arma y lanzar granadas contra dianas."),
 	 "pasos": [
 		 (es("Delante de la base hay dianas. Pulsa Tabulador para elegir una: oirás un pitido desde ella, más rápido cuanto mejor apuntas."), es("Delante de la base hay dianas. Pulsa {blanco_sig} para elegir una: oirás un pitido desde ella, más rápido cuanto mejor apuntas."), lambda j, t: "blanco_sig" in t.usadas),
 		 (es("Pulsa la T para girarte hacia la diana elegida y dispara con Espacio hasta derribarla."), es("Pulsa {encarar_mando} para girarte hacia la diana elegida y dispara con {gatillo_disparo} hasta derribarla."), lambda j, t: t.cuenta.get("diana", 0) >= 1),
 		 (es("Recarga con la R."), es("Recarga con {recargar}."), lambda j, t: t.cuenta.get("recarga_mia", 0) >= 1),
 		 (es("Saca la pistola con el 2 y vuelve al arma principal con el 1."), es("Cambia de arma con {arma_sig} y vuelve a pulsarlo hasta tener otra vez el arma principal; cada vez se dice cuál llevas."), lambda j, t: "arma_2" in t.usadas and "arma_1" in t.usadas or t.veces.get("arma_sig", 0) >= 2),
-		 (es("Lanza una granada con la G. Explota a los tres segundos y medio."), es("Lanza una granada con {granada}. Explota a los tres segundos y medio."), lambda j, t: t.cuenta.get("granada_mia", 0) >= 1),
+		 (es("Elige con Tabulador la diana de 15 metros y lanza una granada con la G: va hacia ella y estalla a los cuatro o cinco segundos. El tutorial «Tus armas y las granadas» lo explica a fondo."), es("Elige con {blanco_sig} la diana de 15 metros y lanza una granada con {granada}: va hacia ella y estalla a los cuatro o cinco segundos. El tutorial «Tus armas y las granadas» lo explica a fondo."), lambda j, t: t.cuenta.get("granada_mia", 0) >= 1),
 		 (es("Derriba tres dianas más. Tumbado o agachado apuntas mejor."), es("Derriba tres dianas más con {blanco_sig} y {gatillo_disparo}. Tumbado o agachado apuntas mejor."), lambda j, t: t.cuenta.get("diana", 0) >= 4),
 	 ]},
-	{"id": "clases", "nombre": es("Clases, equipo y escuadra"), "mapa": "campo_instruccion", "modo": "entrenamiento",
+	{"id": "armas", "grupo": "pie", "nombre": es("Tus armas y las granadas"), "mapa": "campo_instruccion", "modo": "entrenamiento", "reponer_granadas": True,
+	 "descripcion": es("Qué llevas en cada ranura, la munición, las ráfagas cortas y las granadas: a tiro, hacia el blanco, tumbado y contra un nido. Aquí no se te acaban las granadas."),
+	 "pasos": [
+		 (es("Pulsa el 1, el 2 y el 3: oirás qué llevas en cada ranura. Vuelve al arma principal con el 1."),
+		  es("Cambia de arma con {arma_sig} varias veces: oirás qué llevas en cada ranura. Sigue hasta volver al arma principal."),
+		  lambda j, t: {"arma_1", "arma_2", "arma_3"} <= t.usadas or t.veces.get("arma_sig", 0) >= 3),
+		 (es("Pulsa la H: tu vida, el arma que llevas, las balas del cargador y las de reserva, y cuántas granadas te quedan."),
+		  es("Pulsa {estado}: tu vida, el arma que llevas, las balas del cargador y las de reserva, y cuántas granadas te quedan."),
+		  lambda j, t: "estado" in t.usadas),
+		 (es("Elige una diana con Tabulador, encárala con la T y dispárale en ráfagas cortas, de dos o tres tiros: el arma se levanta menos y aciertas más. Derríbala."),
+		  es("Elige una diana con {blanco_sig}, que ya te encara, y dispárale en ráfagas cortas con {gatillo_disparo}, de dos o tres tiros: el arma se levanta menos y aciertas más. Derríbala."),
+		  lambda j, t: t.cuenta.get("diana", 0) >= 1),
+		 (es("Ahora las granadas. Elige con Tabulador la diana de 15 metros: al elegirla oirás «a tiro de granada». Pulsa la G y la granada irá hacia ella; luego se dice dónde ha caído. Lánzala desde más de 10 metros: su metralla también alcanza a quien está cerca."),
+		  es("Ahora las granadas. Elige con {blanco_sig} la diana de 15 metros: al elegirla oirás «a tiro de granada». Pulsa {granada} y la granada irá hacia ella; luego se dice dónde ha caído. Lánzala desde más de 10 metros: su metralla también alcanza a quien está cerca."),
+		  lambda j, t: t.cuenta.get("granada_buena", 0) >= 1),
+		 (es("Elige la diana de 45 metros y pulsa la G: de pie una granada llega a unos 30 o 40 metros, así que el juego te dice que no llega y no la gasta. Acércate hasta que, al elegirla, oigas «a tiro de granada», y lánzala."),
+		  es("Elige la diana de 45 metros y pulsa {granada}: de pie una granada llega a unos 30 o 40 metros, así que el juego te dice que no llega y no la gasta. Acércate hasta que, al elegirla, oigas «a tiro de granada», y lánzala."),
+		  lambda j, t: t.cuenta.get("granada_buena", 0) >= 2),
+		 (es("Túmbate con la Z y lanza una granada a una diana cercana. Tumbado llegas a la mitad de lejos, unos 15 metros, pero te expones mucho menos. Si no está a tiro, acércate arrastrándote."),
+		  es("Túmbate con {tumbar} y lanza una granada a una diana cercana. Tumbado llegas a la mitad de lejos, unos 15 metros, pero te expones mucho menos. Si no está a tiro, acércate arrastrándote."),
+		  lambda j, t: t.cuenta.get("granada_tumbado", 0) >= 1),
+		 (es("Último consejo: contra un nido de ametralladora, el parapeto para la metralla y la granada solo hace daño de verdad si cae dentro. Acércate por un lado, donde no te apunta, elígelo y lánzala desde cerca. Sin blanco elegido, la granada cae delante de ti, más cerca cuanto más bajas la mira. Para terminar, recarga con la R."),
+		  es("Último consejo: contra un nido de ametralladora, el parapeto para la metralla y la granada solo hace daño de verdad si cae dentro. Acércate por un lado, donde no te apunta, elígelo y lánzala desde cerca. Sin blanco elegido, la granada cae delante de ti, más cerca cuanto más bajas la mira. Para terminar, recarga con {recargar}."),
+		  lambda j, t: t.cuenta.get("recarga_mia", 0) >= 1),
+	 ]},
+	{"id": "clases", "grupo": "pie", "nombre": es("Clases, equipo y escuadra"), "mapa": "campo_instruccion", "modo": "entrenamiento",
 	 "descripcion": es("El estado, el equipo de clase, la radio, las órdenes y recoger el equipo de otro."),
 	 "pasos": [
 		 (es("Pulsa la H para oír tu vida, tu arma y tu munición."), es("Pulsa {estado} para oír tu vida, tu arma y tu munición."), lambda j, t: "estado" in t.usadas),
@@ -131,7 +158,7 @@ TUTORIALES = [
 		 (es("Como médico, mantén Espacio con el botiquín en la mano (F) para curarte. Si ya tienes toda la vida, este paso cuenta igual al usarlo."), es("Como médico, saca el botiquín ({herramienta}) y mantén {gatillo_disparo} para curarte. Si ya tienes toda la vida, este paso cuenta igual al usarlo."),
 		  lambda j, t: t.cuenta.get("curar_mio", 0) >= 1 or ("herramienta" in t.usadas and j.yo.get("vida", 0) >= 100 and t.tiempo_paso > 6)),
 	 ]},
-	{"id": "terrestres", "nombre": es("Vehículos terrestres y emplazamientos"), "mapa": "campo_instruccion", "modo": "entrenamiento",
+	{"id": "terrestres", "grupo": "tierra", "nombre": es("Vehículos de tierra: jeep, tanque y artillería"), "mapa": "campo_instruccion", "modo": "entrenamiento",
 	 "descripcion": es("Subir al jeep, conducir, cambiar de asiento, el tanque y su torreta, y la artillería."),
 	 "pasos": [
 		 (es("Pulsa la B y elige el Jeep libre; sigue la baliza hasta él y sube con la E."), es("Pulsa {baliza} y elige el Jeep libre; sigue la baliza hasta él y sube con {usar}."), lambda j, t: _veh(j) == "jeep"),
@@ -144,7 +171,29 @@ TUTORIALES = [
 		 (es("Baja del tanque y sube a la pieza de artillería de la base. Con las flechas arriba y abajo cambia el alcance; la I lo dice. Dispara una vez."), es("Baja del tanque con {usar@vehiculo} y sube a la pieza de artillería de la base. Moviendo {palanca_girar} hacia delante y hacia atrás cambia el alcance; {info_vehiculo@vehiculo} lo dice. Dispara una vez."),
 		  lambda j, t: _veh(j) == "artilleria" and t.cuenta.get("disparo_mio", 0) >= 2),
 	 ]},
-	{"id": "aviacion", "nombre": es("Aviación: despegar, volar y aterrizar"), "mapa": "campo_instruccion", "modo": "entrenamiento",
+	{"id": "fijos", "grupo": "tierra", "nombre": es("Armas fijas: el nido y el antiaéreo"), "mapa": "campo_instruccion", "modo": "entrenamiento",
+	 "descripcion": es("El nido de ametralladora y su recalentamiento, y el cañón antiaéreo que dispara al cielo."),
+	 "pasos": [
+		 (es("Pulsa la B y elige el nido de ametralladora; sigue la baliza hasta él y súbete con la E."),
+		  es("Pulsa {baliza} y elige el nido de ametralladora; sigue la baliza hasta él y súbete con {usar}."),
+		  lambda j, t: _veh(j) == "ametralladora_fija"),
+		 (es("En un arma fija, las flechas la giran y la suben o la bajan; tú no te mueves. Gírala y pulsa la I para oír hacia dónde apunta."),
+		  es("En un arma fija, {palanca_girar} la gira y la sube o la baja; tú no te mueves. Gírala y pulsa {info_vehiculo@vehiculo} para oír hacia dónde apunta."),
+		  lambda j, t: "info_vehiculo" in t.usadas),
+		 (es("Dispara con Espacio en ráfagas cortas: un segundo y sueltas. Así el arma no se recalienta y aciertas más."),
+		  es("Dispara con {gatillo_disparo} en ráfagas cortas: un segundo y sueltas. Así el arma no se recalienta y aciertas más."),
+		  lambda j, t: t.nuevo("disparo_mio") >= 15),
+		 (es("Ahora mantén Espacio sin soltar, para conocer el aviso: tras muchos disparos seguidos el juego dice que el arma se calienta y, al rojo, deja de disparar hasta que se enfría. Las refrigeradas por agua, como la Maxim o la Vickers, casi no se calientan."),
+		  es("Ahora mantén {gatillo_disparo} sin soltar, para conocer el aviso: tras muchos disparos seguidos el juego dice que el arma se calienta y, al rojo, deja de disparar hasta que se enfría. Las refrigeradas por agua, como la Maxim o la Vickers, casi no se calientan."),
+		  lambda j, t: t.cuenta.get("caliente", 0) >= 1 or t.nuevo("disparo_mio") >= 170),
+		 (es("Baja con la E. Busca con la B el cañón antiaéreo de tu base y súbete."),
+		  es("Baja con {usar@vehiculo}. Busca con {baliza} el cañón antiaéreo de tu base y súbete."),
+		  lambda j, t: _veh(j) == "antiaereo"),
+		 (es("El antiaéreo apunta hasta casi en vertical: sube el cañón con la flecha arriba y dispara una ráfaga al cielo. Sus proyectiles estallan solos cuando pasan cerca de un avión, así que basta con apuntar por delante de él."),
+		  es("El antiaéreo apunta hasta casi en vertical: sube el cañón con {palanca_girar} hacia delante y dispara una ráfaga al cielo con {gatillo_disparo}. Sus proyectiles estallan solos cuando pasan cerca de un avión, así que basta con apuntar por delante de él."),
+		  lambda j, t: _veh(j) == "antiaereo" and t.nuevo("disparo_mio") >= 4),
+	 ]},
+	{"id": "aviacion", "grupo": "aire", "nombre": es("Aviación: despegar, volar y aterrizar"), "mapa": "campo_instruccion", "modo": "entrenamiento",
 	 "descripcion": es("El caza, el despegue, los tonos de vuelo, el asistente de altura y rumbo, la guía de pista y el paracaídas."),
 	 "pasos": [
 		 (es("Pulsa la B y elige el caza P-51 Mustang libre; ve hasta él y sube con la E."), es("Pulsa {baliza} y elige el caza P-51 Mustang libre; ve hasta él y sube con {usar}."), lambda j, t: _veh(j) == "caza"),
@@ -159,7 +208,50 @@ TUTORIALES = [
 		 (es("Despega otra vez, sube a 200 metros y salta con la E. El paracaídas se abre con la P, o solo cerca del suelo."), es("Despega otra vez, sube a 200 metros y salta con {usar@avion}. El paracaídas se abre con {saltar}, o solo cerca del suelo."),
 		  lambda j, t: t.cuenta.get("paracaidas_mio", 0) >= 1),
 	 ]},
-	{"id": "naval", "nombre": es("Desembarco y barcos"), "mapa": "cabo_tormenta", "modo": "entrenamiento", "aparecer_en": "lancha",
+	{"id": "bombas", "grupo": "aire", "nombre": es("Bombardear desde el avión"), "mapa": "campo_instruccion", "modo": "entrenamiento",
+	 "descripcion": es("Despegar con el caza, poner el asistente, soltar la bomba a tiempo y volver a la pista. Antes, haz el tutorial de aviación."),
+	 "pasos": [
+		 (es("Pulsa la B y elige tu caza; ve hasta él y sube con la E."), es("Pulsa {baliza} y elige tu caza; ve hasta él y sube con {usar}."),
+		  lambda j, t: _veh(j) == "caza"),
+		 (es("Despega: mantén la W y, al pasar de 150 kilómetros por hora, mantén la flecha arriba."),
+		  es("Despega: da acelerador manteniendo {palanca_acelerador} y, al pasar de 150 kilómetros por hora, mantén {palanca_morro}."),
+		  lambda j, t: _veh(j) == "caza" and not (j.mi_vehiculo() or {}).get("en_suelo", True)),
+		 (es("Sube hasta 150 metros y activa el asistente de vuelo con Retroceso: así el avión vuela recto y tú solo piensas en la bomba."),
+		  es("Sube hasta 150 metros y activa el asistente de vuelo con {asistente_vuelo@avion}: así el avión vuela recto y tú solo piensas en la bomba."),
+		  lambda j, t: j.asistente is not None and _agl(j) > 120),
+		 (es("Cambia a la bomba con el 2 y suéltala con Espacio. La bomba conserva la velocidad del avión y cae en curva hacia delante: en un blanco de verdad, suéltala unos cientos de metros antes de llegar."),
+		  es("Cambia a la bomba con {arma_sig@avion} y suéltala con {gatillo_disparo}. La bomba conserva la velocidad del avión y cae en curva hacia delante: en un blanco de verdad, suéltala unos cientos de metros antes de llegar."),
+		  lambda j, t: t.cuenta.get("bomba_mia", 0) >= 1),
+		 (es("Escucha el silbido y la explosión. Vuelve a casa: pulsa la B, elige tu pista y, con el asistente puesto, el avión aterriza solo. En el bombardero, el segundo asiento (la X) es el del bombardero: sus bombas caen hacia abajo, justo debajo del avión."),
+		  es("Escucha el silbido y la explosión. Vuelve a casa: pulsa {baliza@avion}, elige tu pista y, con el asistente puesto, el avión aterriza solo. En el bombardero, el segundo asiento ({asiento_sig@avion}) es el del bombardero: sus bombas caen hacia abajo, justo debajo del avión."),
+		  lambda j, t: t.nuevo("aterrizaje") >= 1),
+	 ]},
+	{"id": "helicopteros", "grupo": "aire", "nombre": es("Helicópteros: el Huey y el Cobra"), "mapa": "campo_instruccion", "modo": "entrenamiento",
+	 "naciones": {"A": "eeuu_vietnam", "B": "vietnam_norte"},
+	 "descripcion": es("Despegar, quedarse quieto en el aire, avanzar, girar y posarse en un claro; la ametralladora de la puerta y los cohetes del helicóptero de ataque. Es la guerra de Vietnam."),
+	 "pasos": [
+		 (es("Pulsa la B y elige el helicóptero UH-1 Huey libre; ve hasta él y sube con la E."), es("Pulsa {baliza} y elige el helicóptero UH-1 Huey libre; ve hasta él y sube con {usar}."),
+		  lambda j, t: _veh(j) == "helicoptero"),
+		 (es("Despega manteniendo la flecha arriba y sube hasta 40 metros; la I te dice la altura. Si sueltas la flecha, el helicóptero se queda quieto en el aire."),
+		  es("Despega empujando {palanca_alabeo} hacia delante y sube hasta 40 metros; {info_vehiculo@avion} te dice la altura. Si la sueltas, el helicóptero se queda quieto en el aire."),
+		  lambda j, t: _veh(j) == "helicoptero" and _agl(j) > 40),
+		 (es("Avanza con la W hasta pasar de 60 kilómetros por hora. Al soltarla, frena solo hasta quedarse quieto."),
+		  es("Avanza con {palanca_girar} hacia delante hasta pasar de 60 kilómetros por hora. Al soltarla, frena solo hasta quedarse quieto."),
+		  lambda j, t: _veh(j) == "helicoptero" and (j.mi_vehiculo() or {}).get("vel", 0) * 3.6 > 60),
+		 (es("Gira con la A y la D, o con las flechas izquierda y derecha, hasta dar media vuelta."),
+		  es("Gira moviendo {palanca_alabeo} a los lados hasta dar media vuelta."),
+		  lambda j, t: _veh(j) == "helicoptero" and t.cambio_rumbo(j) > 150),
+		 (es("Posa el helicóptero: suelta la W y espera a que se pare. Luego mantén la flecha abajo: cerca del suelo baja despacio solo. Se posa en cualquier claro llano si llegas parado; en una ladera o deprisa, se estrella."),
+		  es("Posa el helicóptero: suelta la palanca y espera a que se pare. Luego tira de {palanca_alabeo} hacia atrás y mantenla: cerca del suelo baja despacio solo. Se posa en cualquier claro llano si llegas parado; en una ladera o deprisa, se estrella."),
+		  lambda j, t: t.nuevo("aterrizaje") >= 1),
+		 (es("Pasa a la ametralladora de la puerta con la X. Apunta con las flechas y dispara una ráfaga con Espacio. En combate, un compañero pilota y tú cubres el aterrizaje desde aquí."),
+		  es("Pasa a la ametralladora de la puerta con {asiento_sig@vehiculo}. Apunta con {palanca_girar} y dispara una ráfaga con {gatillo_disparo}. En combate, un compañero pilota y tú cubres el aterrizaje desde aquí."),
+		  lambda j, t: _veh(j) == "helicoptero" and (j.yo or {}).get("asiento", 0) > 0 and t.nuevo("disparo_mio") >= 3),
+		 (es("Baja con la E y súbete al helicóptero de ataque AH-1 Cobra. Despega y dispara un cohete con Espacio: el piloto lleva cohetes en la ranura 1 y una ametralladora rotativa en la 2. No lleva pasajeros."),
+		  es("Baja con {usar@vehiculo} y súbete al helicóptero de ataque AH-1 Cobra. Despega y dispara un cohete con {gatillo_disparo}: el piloto lleva cohetes y una ametralladora rotativa, que cambias con {arma_sig@avion}. No lleva pasajeros."),
+		  lambda j, t: _veh(j) == "helicoptero_ataque" and t.nuevo("disparo_mio") >= 1),
+	 ]},
+	{"id": "naval", "grupo": "mar", "nombre": es("Desembarco y barcos"), "mapa": "cabo_tormenta", "modo": "entrenamiento", "aparecer_en": "lancha",
 	 "descripcion": es("Aparecer en una lancha, navegar con la sonda, varar en la playa y desembarcar."),
 	 "pasos": [
 		 (es("Si no estás en una lancha, pulsa F11 dos veces y al aparecer elige una lancha de desembarco como punto de aparición."), es("Si no estás en una lancha, abandona el cuerpo con {reaparecer} y al aparecer elige una lancha de desembarco como punto de aparición."), lambda j, t: _veh(j) == "lancha"),
@@ -167,7 +259,26 @@ TUTORIALES = [
 		 (es("Acelera con la W hacia el pitido de la baliza. Cuando haya poco fondo sonará la sonda."), es("Acelera empujando {palanca_andar} hacia delante, hacia el pitido de la baliza. Cuando haya poco fondo sonará la sonda."), lambda j, t: t.cuenta.get("varado", 0) >= 1),
 		 (es("Has varado. Desembarca con la E y camina hasta la arena."), es("Has varado. Desembarca con {usar@vehiculo} y camina hasta la arena."), lambda j, t: _veh(j) is None and j.yo.get("vivo") and not j.mapa.es_agua(*j.yo["pos"][:2])),
 	 ]},
-	{"id": "conquista", "nombre": es("Tu primera conquista"), "mapa": "campo_instruccion", "modo": "conquista", "bots": 3, "dificultad": "facil",
+	{"id": "destructor", "grupo": "mar", "nombre": es("El destructor"), "mapa": "cabo_tormenta", "modo": "entrenamiento", "empieza_en": "destructor",
+	 "descripcion": es("Empiezas en el puente de un destructor: navegar en aguas profundas, la sonda, el cañón naval y el antiaéreo de a bordo."),
+	 "pasos": [
+		 (es("Estás en el puente del destructor, como capitán. Pulsa la I: oirás su estado, la velocidad y la profundidad del agua."),
+		  es("Estás en el puente del destructor, como capitán. Pulsa {info_vehiculo@vehiculo}: oirás su estado, la velocidad y la profundidad del agua."),
+		  lambda j, t: _veh(j) == "destructor" and "info_vehiculo" in t.usadas),
+		 (es("Navega: mantén la W hasta pasar de 20 kilómetros por hora y gira con la A y la D. Un barco tan grande tarda en arrancar y en girar."),
+		  es("Navega: empuja {palanca_andar} hacia delante hasta pasar de 20 kilómetros por hora y gírala a los lados. Un barco tan grande tarda en arrancar y en girar."),
+		  lambda j, t: _veh(j) == "destructor" and (j.mi_vehiculo() or {}).get("vel", 0) * 3.6 > 20),
+		 (es("El destructor necesita 4 metros de agua. Cuando haya poco fondo delante sonará la sonda, más aguda y seguida cuanto menos quede: entonces frena con la S y vira. Gira ahora hasta dar media vuelta."),
+		  es("El destructor necesita 4 metros de agua. Cuando haya poco fondo delante sonará la sonda, más aguda y seguida cuanto menos quede: entonces frena tirando de {palanca_andar} y vira. Gira ahora hasta dar media vuelta."),
+		  lambda j, t: _veh(j) == "destructor" and t.cambio_rumbo(j) > 150),
+		 (es("Dispara el cañón naval con Espacio. Llega a 1.500 metros: las flechas arriba y abajo cambian la elevación, y con ella el alcance, como en la artillería."),
+		  es("Dispara el cañón naval con {gatillo_disparo}. Llega a 1.500 metros: {palanca_girar} hacia delante y hacia atrás cambia la elevación, y con ella el alcance, como en la artillería."),
+		  lambda j, t: _veh(j) == "destructor" and t.nuevo("disparo_mio") >= 1),
+		 (es("Pasa al puesto antiaéreo con la X y dispara una ráfaga al cielo: protege al barco de los aviones. Mientras no haya nadie al timón, el destructor se para."),
+		  es("Pasa al puesto antiaéreo con {asiento_sig@vehiculo} y dispara una ráfaga al cielo con {gatillo_disparo}: protege al barco de los aviones. Mientras no haya nadie al timón, el destructor se para."),
+		  lambda j, t: _veh(j) == "destructor" and (j.yo or {}).get("asiento", 0) == 1 and t.nuevo("disparo_mio") >= 3),
+	 ]},
+	{"id": "conquista", "grupo": "batalla", "nombre": es("Tu primera conquista"), "mapa": "campo_instruccion", "modo": "conquista", "bots": 3, "dificultad": "facil",
 	 "descripcion": es("Una batalla corta contra pocos bots fáciles: capturar una bandera."),
 	 "pasos": [
 		 (es("Pulsa la O para oír el estado de las banderas."), es("Pulsa {banderas} para oír el estado de las banderas."), lambda j, t: "banderas" in t.usadas),
@@ -184,7 +295,9 @@ class Tutorial:
 		self.i = 0
 		self.usadas: set[str] = set()
 		self.veces: dict = {}
+		self.base: dict = {}               # la cuenta al empezar el paso actual (para «desde este paso»)
 		self.j = None
+		self._a_bordo = False
 		self.cuenta: dict = {}
 		self.ejes: set[str] = set()
 		self.t_paso = 0.0
@@ -196,6 +309,10 @@ class Tutorial:
 		self._pendiente = None             # la instrucción dicha, hasta que se oye de verdad
 		self._reintentos = 0
 		self.aparecido = False
+
+	def nuevo(self, clave: str) -> int:
+		"""Cuántas veces ha pasado algo desde que empezó el paso actual."""
+		return self.cuenta.get(clave, 0) - self.base.get(clave, 0)
 
 	def anotar(self, aid: str) -> None:
 		self.usadas.add(aid)
@@ -257,6 +374,8 @@ class Tutorial:
 			c["recarga_mia"] = c.get("recarga_mia", 0) + 1
 		elif t == "disparo" and mio:
 			c["disparo_mio"] = c.get("disparo_mio", 0) + 1
+			if datos.arma(e.get("arma", "")).get("arquetipo") == "bomba":
+				c["bomba_mia"] = c.get("bomba_mia", 0) + 1
 			if datos.generico(e.get("arma", "")) == "granada":
 				c["granada_mia"] = c.get("granada_mia", 0) + 1
 		elif t == "radio" and mio:
@@ -264,10 +383,34 @@ class Tutorial:
 			c[k] = c.get(k, 0) + 1
 		elif t == "curar" and mio:
 			c["curar_mio"] = c.get("curar_mio", 0) + 1
+		elif t == "arma_caliente" and e.get("para") == j.jid:
+			c["caliente"] = c.get("caliente", 0) + 1
 		elif t == "paracaidas" and mio:
 			c["paracaidas_mio"] = c.get("paracaidas_mio", 0) + 1
 		elif t == "bandera" and e.get("estado") == "capturada" and e.get("equipo") == j.yo.get("equipo"):
 			c["captura_nuestra"] = c.get("captura_nuestra", 0) + 1
+
+	def _subir_a_bordo(self, j) -> None:
+		"""Tutoriales que empiezan a bordo (el destructor está fondeado lejos del portaaviones): al aparecer, al puesto de mando."""
+		sim = getattr(getattr(j, "f", None), "sim", None)
+		s = sim.soldados.get(j.jid) if sim is not None else None
+		if s is None or not s.vivo:
+			return
+		self._a_bordo = True
+		v = next((v for v in sim.vehiculos.values() if not v.destruido and datos.tipo_base(v.tipo) == self.d["empieza_en"]
+				  and v.equipo in (s.equipo, "") and v.asientos and v.asientos[0].ocupante is None), None)
+		if v is not None and s.vehiculo is None:
+			sim._subir(s, v, 0)
+
+	def _reponer_granadas(self, j) -> None:
+		"""En el tutorial de armas no se acaban las granadas (partida local: se repone en la simulación)."""
+		sim = getattr(getattr(j, "f", None), "sim", None)
+		s = sim.soldados.get(j.jid) if sim is not None else None
+		if s is None:
+			return
+		for r in s.ranuras:
+			if datos.generico(r.arma) == "granada" and r.cargador + r.reserva < 2:
+				r.reserva += 2
 
 	def _vigilar_instruccion(self, j) -> None:
 		"""Si un aviso urgente vació la cola de la voz antes de decir la instrucción, se vuelve a pedir: antes se perdía
@@ -304,6 +447,10 @@ class Tutorial:
 		for k in ("adelante", "atras", "izquierda", "derecha"):
 			if j.tk.pulsada(k):
 				self.ejes.add(k)
+		if self.d.get("reponer_granadas"):
+			self._reponer_granadas(j)
+		if self.d.get("empieza_en") and not self._a_bordo:
+			self._subir_a_bordo(j)
 		mando = getattr(j.app, "mando", None)
 		if mando is not None and mando.activo:
 			for eje in ("lx", "rx", "ly", "ry"):          # con el mando, mover una palanca cuenta como esas teclas
@@ -316,6 +463,7 @@ class Tutorial:
 			hecho = False
 		if hecho:
 			self.i += 1
+			self.base = dict(self.cuenta)
 			self.tiempo_paso = 0.0
 			self.inicio = None
 			self.rumbo0 = None
@@ -327,17 +475,30 @@ class Tutorial:
 				hechos.add(self.d["id"])
 				p["tutoriales_hechos"] = sorted(hechos)
 				j.cfg.poner("perfil", p)
-				j.app.voz.decir(tr("¡Tutorial completado: {n}! Puedes seguir practicando o salir con Escape.").format(n=tr(self.d["nombre"])), False, 3, 20)
+				sig = siguiente(self.d["id"])
+				extra = tr(" El siguiente es el {i}: «{n}».").format(i=TUTORIALES.index(sig) + 1, n=tr(sig["nombre"])) if sig else ""
+				j.app.voz.decir(tr("¡Tutorial completado: {n}! Puedes seguir practicando o salir con Escape.").format(n=tr(self.d["nombre"])) + extra, False, 3, 30)
 			else:
 				self._dicho = False
 				self.ejes.clear()
+
+
+def siguiente(tid: str) -> dict | None:
+	ids = [d["id"] for d in TUTORIALES]
+	return TUTORIALES[ids.index(tid) + 1] if tid in ids and ids.index(tid) + 1 < len(TUTORIALES) else None
+
+
+def titulo(definicion: dict) -> str:
+	"""«3. Tus armas y las granadas, a pie»: el número de orden y el grupo, para saber qué viene antes y después."""
+	n = TUTORIALES.index(definicion) + 1 if definicion in TUTORIALES else 0
+	return tr("{i}. {n}, {g}").format(i=n, n=tr(definicion["nombre"]), g=tr(GRUPOS.get(definicion.get("grupo", ""), "")))
 
 
 def iniciar(app, definicion: dict) -> None:
 	ficha = catalogo.ficha(definicion["mapa"]) or catalogo.fichas()[0]
 	t = Tutorial(definicion)
 	partida.iniciar_local(app, ficha, definicion.get("modo", "entrenamiento"), bots=definicion.get("bots", 0), dificultad=definicion.get("dificultad", "facil"),
-						  tickets=100, equipo="A", tutorial=t)
+						  tickets=100, equipo="A", tutorial=t, naciones=definicion.get("naciones"))
 
 
 __all__ = ["TUTORIALES", "Tutorial", "iniciar", "datos"]

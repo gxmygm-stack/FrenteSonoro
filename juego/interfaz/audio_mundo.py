@@ -515,7 +515,7 @@ class AudioMundo:
 			self.sonar("bala_pasa", pos, "efectos", 1.0, ref=2.0, maximo=10.0, retrasar=False)
 			self.marcar_lado(e.get("desde") or pos)
 			self.indicar(tr("TE DISPARAN"), e.get("desde") or pos)
-		elif t == "granada_cae" and pos and math.dist(pos, self.oyente) < 15:
+		elif t == "granada_cae" and pos and (math.dist(pos, self.oyente) < 15 or e.get("quien") == self.jugador_id):
 			self.sonar("granada_cae", pos, "efectos", 0.9, ref=3.0, maximo=40.0)
 			self.indicar(tr("GRANADA"), pos)
 

@@ -112,6 +112,30 @@ def aparecer_en(r, j, contiene=None, clase=None):
 	r.frames(10)
 
 
+def _agl_robot(j):
+	v = j.mi_vehiculo()
+	return v["pos"][2] - j.mapa.altura(v["pos"][0], v["pos"][1]) if v else 0.0
+
+
+def elegir(r, j, objetivo, distancia=None):
+	"""Coloca al soldado a «distancia» metros de una diana (o la deja donde está), la encara y la elige como blanco."""
+	from juego.mundo import geometria as geo
+	s = j.f.sim.soldados[j.jid]
+	if distancia is not None and s.vehiculo is None:
+		bx, by = objetivo.pos[0], objetivo.pos[1]
+		dx, dy = s.pos[0] - bx, s.pos[1] - by
+		n = math.hypot(dx, dy) or 1.0
+		if True:
+			x, y = bx + dx / n * distancia, by + dy / n * distancia
+			s.pos = [x, y, j.mapa.suelo(x, y, objetivo.pos[2] + 2)[0]]
+	rumbo = geo.rumbo_hacia(s.pos[0], s.pos[1], objetivo.pos[0], objetivo.pos[1])
+	s.rumbo = rumbo
+	j.rumbo_local = rumbo
+	r.frames(2)
+	j.blanco = f"o{objetivo.id}"
+	r.frames(1)
+
+
 def paso_hasta(r, j, cond, segundos, accion=None):
 	t = j.tutorial
 	inicio = t.i
@@ -189,7 +213,63 @@ def resolver(r, tid) -> tuple[bool, str]:
 			elif i == 3:
 				r.tecla(K.K_2); r.frames(5); r.tecla(K.K_1); ok = paso_hasta(r, j, None, 2)
 			elif i == 4:
-				r.tecla(K.K_g); ok = paso_hasta(r, j, None, 3)
+				d15 = next(o for o in j.f.sim.objetivos.values() if o.tipo == "diana" and "15 " in o.nombre)
+				elegir(r, j, d15, 14.0); r.tecla(K.K_g); ok = paso_hasta(r, j, None, 3)
+		elif tid == "armas":
+			if i == 0:
+				r.tecla(K.K_1); r.tecla(K.K_2); r.tecla(K.K_3); r.frames(3); r.tecla(K.K_1); ok = paso_hasta(r, j, None, 2)
+			elif i == 1:
+				r.tecla(K.K_h); ok = paso_hasta(r, j, None, 1)
+			elif i == 2:
+				def disparar(k):
+					if k % 20 == 0:
+						r.tecla(K.K_t)
+					if k % 60 == 0:
+						r.tecla(K.K_TAB)
+					r.mantener(K.K_SPACE) if k % 10 < 3 else r.soltar()   # ráfagas cortas
+				ok = paso_hasta(r, j, None, 60, disparar)
+				r.soltar()
+			elif i in (3, 4, 5):
+				r.frames(200)                            # que estalle antes la granada anterior (el robot se teletransporta)
+				if i == 5:
+					r.tecla(K.K_z); r.frames(20)
+				metros = {3: "15", 4: "45", 5: "15"}[i]
+				dianas = [o for o in j.f.sim.objetivos.values() if o.tipo == "diana" and metros + " " in o.nombre]
+
+				def a_la_vista(distancia):
+					"""Se pone a esa distancia de una diana que se vea (como quien elige con Tabulador) y la elige."""
+					sim_s = j.f.sim.soldados[j.jid]
+					for o in dianas:
+						if o.destruido:
+							continue
+						for ang in range(0, 360, 30):      # dando la vuelta a la diana hasta verla
+							x = o.pos[0] + math.cos(math.radians(ang)) * distancia
+							y = o.pos[1] + math.sin(math.radians(ang)) * distancia
+							if j.mapa.edificio_en(x, y) is not None or j.mapa.es_agua(x, y):
+								continue
+							sim_s.pos = [x, y, j.mapa.suelo(x, y, o.pos[2] + 2)[0]]
+							elegir(r, j, o, None)
+							r.frames(3)
+							if f"o{o.id}" in [c[1]["id"] for c in j._candidatos()]:
+								j.blanco = f"o{o.id}"
+								return True
+					return False
+
+				if i == 4:
+					if a_la_vista(44.0):
+						r.tecla(K.K_g); r.frames(5)      # desde 44 metros no llega: se avisa y no se gasta
+					if not any("Fuera de tiro" in x for x in r.app.voz.registro):
+						return False, "no avisó de que la diana de 45 metros está fuera de tiro: " + repr([(o.id, o.destruido, j.mapa.vision(j.oyente(), o.pos), round(j.rumbo_local), j.f.sim.soldados[j.jid].rumbo, [c[1]["id"] for c in j._candidatos()]) for o in dianas])
+				lejos = {3: 12.0, 4: 22.0, 5: 11.0}[i]
+
+				def lanzar(k):
+					if k % 150 == 0 and a_la_vista(lejos):
+						r.tecla(K.K_g)
+				ok = paso_hasta(r, j, None, 40, lanzar)
+				if i == 5:
+					r.tecla(K.K_z); r.frames(20)
+			elif i == 6:
+				r.frames(30); r.tecla(K.K_r); ok = paso_hasta(r, j, None, 4)
 		elif tid == "clases":
 			if i == 0:
 				r.tecla(K.K_h); ok = paso_hasta(r, j, None, 1)
@@ -268,6 +348,87 @@ def resolver(r, tid) -> tuple[bool, str]:
 								lambda k: r.mantener(K.K_w, K.K_UP) if (j.mi_vehiculo() or {}).get("cabeceo", 0) < 14 else r.mantener(K.K_w))
 				r.soltar(); r.tecla(K.K_e); r.frames(2); r.tecla(K.K_p)
 				ok = paso_hasta(r, j, None, 5)
+		elif tid == "fijos":
+			if i == 0:
+				subir(r, j, "ametralladora_fija"); ok = paso_hasta(r, j, None, 2)
+			elif i == 1:
+				r.mantener(K.K_LEFT); r.frames(10); r.soltar(); r.tecla(K.K_i); ok = paso_hasta(r, j, None, 2)
+			elif i == 2:
+				ok = paso_hasta(r, j, None, 20, lambda k: r.mantener(K.K_SPACE) if k % 45 < 30 else r.soltar())
+				r.soltar()
+			elif i == 3:
+				ok = paso_hasta(r, j, None, 40, lambda k: r.mantener(K.K_SPACE))
+				r.soltar()
+			elif i == 4:
+				r.tecla(K.K_e); r.frames(5); subir(r, j, "antiaereo"); ok = paso_hasta(r, j, None, 2)
+			elif i == 5:
+				r.mantener(K.K_UP); r.frames(40); r.soltar()
+				ok = paso_hasta(r, j, None, 10, lambda k: r.mantener(K.K_SPACE))
+				r.soltar()
+		elif tid == "bombas":
+			if i == 0:
+				subir(r, j, "caza"); ok = paso_hasta(r, j, None, 2)
+			elif i == 1:
+				ok = paso_hasta(r, j, None, 30, lambda k: r.mantener(K.K_w, K.K_UP) if (j.mi_vehiculo() or {}).get("vel", 0) > 45 else r.mantener(K.K_w))
+			elif i == 2:
+				ok = paso_hasta(r, j, lambda: _agl_robot(j) > 160, 60,
+								lambda k: r.mantener(K.K_w, K.K_UP) if (j.mi_vehiculo() or {}).get("cabeceo", 0) < 14 else r.mantener(K.K_w))
+				r.soltar(); r.tecla(K.K_BACKSPACE); ok = paso_hasta(r, j, None, 3)
+			elif i == 3:
+				r.tecla(K.K_2); r.frames(5)
+				ok = paso_hasta(r, j, None, 6, lambda k: r.mantener(K.K_SPACE) if k % 20 < 3 else r.soltar())
+				r.soltar()
+			elif i == 4:
+				r.tecla(K.K_1); r.tecla(K.K_b); r.frames(2)
+				m = r.app.pila[-1]
+				for k, o in enumerate(m.opciones):
+					if "Pista de Aliados" in str(o.texto if not callable(o.texto) else o.texto()):
+						m.pos = k
+						break
+				r.tecla(K.K_RETURN); r.frames(2)
+				ok = paso_hasta(r, j, None, 240)
+		elif tid == "helicopteros":
+			if i == 0:
+				subir(r, j, "helicoptero"); ok = paso_hasta(r, j, None, 2)
+			elif i == 1:
+				ok = paso_hasta(r, j, None, 20, lambda k: r.mantener(K.K_UP))
+				r.soltar()
+			elif i == 2:
+				ok = paso_hasta(r, j, None, 20, lambda k: r.mantener(K.K_w))
+				r.soltar()
+			elif i == 3:
+				ok = paso_hasta(r, j, None, 20, lambda k: r.mantener(K.K_d))
+				r.soltar()
+			elif i == 4:
+				paso_hasta(r, j, lambda: abs((j.mi_vehiculo() or {}).get("vel", 0)) < 0.5, 20)
+				ok = paso_hasta(r, j, None, 40, lambda k: r.mantener(K.K_DOWN))
+				r.soltar()
+			elif i == 5:
+				r.tecla(K.K_x); r.frames(3)
+				ok = paso_hasta(r, j, None, 6, lambda k: r.mantener(K.K_SPACE))
+				r.soltar()
+			elif i == 6:
+				r.tecla(K.K_e); r.frames(5); subir(r, j, "helicoptero_ataque")
+				ok = paso_hasta(r, j, lambda: _agl_robot(j) > 15, 10, lambda k: r.mantener(K.K_UP))
+				r.soltar()
+				ok = paso_hasta(r, j, None, 6, lambda k: r.mantener(K.K_SPACE) if k % 20 < 3 else r.soltar())
+				r.soltar()
+		elif tid == "destructor":
+			if i == 0:
+				paso_hasta(r, j, lambda: j.mi_vehiculo() is not None, 5)
+				r.tecla(K.K_i); ok = paso_hasta(r, j, None, 2)
+			elif i == 1:
+				ok = paso_hasta(r, j, None, 60, lambda k: r.mantener(K.K_w))
+			elif i == 2:
+				ok = paso_hasta(r, j, None, 90, lambda k: r.mantener(K.K_w, K.K_d))
+				r.soltar()
+			elif i == 3:
+				ok = paso_hasta(r, j, None, 8, lambda k: r.mantener(K.K_SPACE))
+				r.soltar()
+			elif i == 4:
+				r.tecla(K.K_x); r.frames(3)
+				ok = paso_hasta(r, j, None, 6, lambda k: r.mantener(K.K_SPACE))
+				r.soltar()
 		elif tid == "naval":
 			if i == 0:
 				ok = paso_hasta(r, j, None, 2)

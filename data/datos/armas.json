@@ -104,13 +104,14 @@
   "cargador": 1,
   "reserva": 3,
   "recarga": 0.6,
-  "mecha": 3.5,
+  "mecha": 4.0,
   "velocidad": 17,
   "daño_vehiculo": 90,
   "blindaje_1": 0.6,
   "blindaje_2": 0.25,
   "sonido": "granada_lanzar",
-  "sonido_explosion": "explosion_granada"
+  "sonido_explosion": "explosion_granada",
+  "alcance_lanzamiento": 30
  },
  "antitanque": {
   "nombre": "Lanzacohetes antitanque",
@@ -738,13 +739,13 @@
   "arquetipo": "granada",
   "modo": "lanzar",
   "daño": 120,
-  "radio": 8,
+  "radio": 10,
   "alcance": 35,
   "cadencia": 0.8,
   "cargador": 1,
   "reserva": 3,
   "recarga": 0.6,
-  "mecha": 4.0,
+  "mecha": 4.5,
   "velocidad": 17,
   "daño_vehiculo": 90,
   "blindaje_1": 0.6,
@@ -753,7 +754,8 @@
   "sonido_explosion": "explosion_granada",
   "descripcion": "La granada «piña» de fragmentación, con su mecha de unos cuatro segundos.",
   "base": "granada",
-  "nacion": "eeuu"
+  "nacion": "eeuu",
+  "alcance_lanzamiento": 30
  },
  "browning_m1919": {
   "nombre": "Ametralladora Browning M1919A4",
@@ -1050,13 +1052,13 @@
   "arquetipo": "granada",
   "modo": "lanzar",
   "daño": 120,
-  "radio": 8,
+  "radio": 9,
   "alcance": 35,
   "cadencia": 0.8,
   "cargador": 1,
   "reserva": 3,
   "recarga": 0.6,
-  "mecha": 3.5,
+  "mecha": 4.0,
   "velocidad": 17,
   "daño_vehiculo": 90,
   "blindaje_1": 0.6,
@@ -1065,7 +1067,8 @@
   "sonido_explosion": "explosion_granada",
   "descripcion": "La granada de fragmentación británica, con su palanca que salta al lanzarla.",
   "base": "granada",
-  "nacion": "reino_unido"
+  "nacion": "reino_unido",
+  "alcance_lanzamiento": 27
  },
  "vickers": {
   "nombre": "Ametralladora Vickers",
@@ -1363,13 +1366,13 @@
   "arquetipo": "granada",
   "modo": "lanzar",
   "daño": 120,
-  "radio": 9,
+  "radio": 10,
   "alcance": 35,
   "cadencia": 0.8,
   "cargador": 1,
   "reserva": 3,
   "recarga": 0.6,
-  "mecha": 3.5,
+  "mecha": 3.8,
   "velocidad": 17,
   "daño_vehiculo": 90,
   "blindaje_1": 0.6,
@@ -1378,7 +1381,8 @@
   "sonido_explosion": "explosion_granada",
   "descripcion": "La «limonka», granada defensiva de fragmentación de mucho alcance.",
   "base": "granada",
-  "nacion": "urss"
+  "nacion": "urss",
+  "alcance_lanzamiento": 35
  },
  "maxim_1910": {
   "nombre": "Ametralladora Maxim 1910",
@@ -1736,7 +1740,8 @@
   "sonido_explosion": "explosion_granada",
   "descripcion": "La granada alemana de mango de madera: se lanza más lejos pero tiene menos metralla.",
   "base": "granada",
-  "nacion": "alemania"
+  "nacion": "alemania",
+  "alcance_lanzamiento": 40
  },
  "mg42_apoyo": {
   "nombre": "Ametralladora MG 42 sobre trípode",
@@ -2012,7 +2017,7 @@
   "arquetipo": "granada",
   "modo": "lanzar",
   "daño": 120,
-  "radio": 8,
+  "radio": 7,
   "alcance": 35,
   "cadencia": 0.8,
   "cargador": 1,
@@ -2027,7 +2032,8 @@
   "sonido_explosion": "explosion_granada",
   "descripcion": "Granada que se activa golpeando la espoleta contra el casco o una piedra.",
   "base": "granada",
-  "nacion": "japon"
+  "nacion": "japon",
+  "alcance_lanzamiento": 30
  },
  "type_92_hmg": {
   "nombre": "Ametralladora pesada Tipo 92",
@@ -2274,7 +2280,9 @@
   "sonido_explosion": "explosion_granada",
   "descripcion": "La «diablo rojo», pequeña granada ofensiva de percusión.",
   "base": "granada",
-  "nacion": "italia"
+  "nacion": "italia",
+  "alcance_lanzamiento": 25,
+  "impacto": true
  },
  "breda_37": {
   "nombre": "Ametralladora pesada Breda 37",
@@ -3111,7 +3119,8 @@
   "sonido_recarga": "recarga_m79",
   "sonido_explosion": "explosion_granada",
   "base": "lanzagranadas",
-  "nacion": "eeuu_vietnam"
+  "nacion": "eeuu_vietnam",
+  "armado_min": 14
  },
  "m72_law": {
   "nombre": "Lanzacohetes M72 LAW",
@@ -3142,13 +3151,13 @@
   "arquetipo": "granada",
   "modo": "lanzar",
   "daño": 120,
-  "radio": 8,
+  "radio": 12,
   "alcance": 35,
   "cadencia": 0.8,
   "cargador": 1,
   "reserva": 3,
   "recarga": 0.6,
-  "mecha": 3.5,
+  "mecha": 4.5,
   "velocidad": 17,
   "daño_vehiculo": 90,
   "blindaje_1": 0.6,
@@ -3157,7 +3166,8 @@
   "sonido_explosion": "explosion_granada",
   "descripcion": "La granada «limón» de fragmentación.",
   "base": "granada",
-  "nacion": "eeuu_vietnam"
+  "nacion": "eeuu_vietnam",
+  "alcance_lanzamiento": 40
  },
  "m18_claymore": {
   "nombre": "Mina Claymore M18A1",
@@ -3495,7 +3505,8 @@
   "sonido_recarga": "recarga_m79",
   "sonido_explosion": "explosion_granada",
   "base": "lanzagranadas",
-  "nacion": "vietnam_sur"
+  "nacion": "vietnam_sur",
+  "armado_min": 14
  },
  "m72_arvn": {
   "nombre": "Lanzacohetes M72 LAW",
@@ -3526,13 +3537,13 @@
   "arquetipo": "granada",
   "modo": "lanzar",
   "daño": 120,
-  "radio": 8,
+  "radio": 12,
   "alcance": 35,
   "cadencia": 0.8,
   "cargador": 1,
   "reserva": 3,
   "recarga": 0.6,
-  "mecha": 3.5,
+  "mecha": 4.5,
   "velocidad": 17,
   "daño_vehiculo": 90,
   "blindaje_1": 0.6,
@@ -3541,7 +3552,8 @@
   "sonido_explosion": "explosion_granada",
   "descripcion": "Granada de fragmentación.",
   "base": "granada",
-  "nacion": "vietnam_sur"
+  "nacion": "vietnam_sur",
+  "alcance_lanzamiento": 40
  },
  "claymore_arvn": {
   "nombre": "Mina Claymore",
@@ -3771,7 +3783,7 @@
   "arquetipo": "granada",
   "modo": "lanzar",
   "daño": 120,
-  "radio": 7,
+  "radio": 6,
   "alcance": 35,
   "cadencia": 0.8,
   "cargador": 1,
@@ -3786,7 +3798,8 @@
   "sonido_explosion": "explosion_granada",
   "descripcion": "Granada de mango de madera de origen chino.",
   "base": "granada",
-  "nacion": "vietnam_norte"
+  "nacion": "vietnam_norte",
+  "alcance_lanzamiento": 35
  },
  "mortero_82": {
   "nombre": "Mortero de 82 milímetros",
@@ -4060,7 +4073,7 @@
   "arquetipo": "granada",
   "modo": "lanzar",
   "daño": 100,
-  "radio": 6,
+  "radio": 5,
   "alcance": 35,
   "cadencia": 0.8,
   "cargador": 1,
@@ -4075,7 +4088,8 @@
   "sonido_explosion": "explosion_granada",
   "descripcion": "Granada de lata hecha en talleres de la jungla: poco fiable.",
   "base": "granada",
-  "nacion": "viet_cong"
+  "nacion": "viet_cong",
+  "alcance_lanzamiento": 25
  },
  "punji": {
   "nombre": "Trampa de estacas punji",
@@ -4325,13 +4339,13 @@
   "arquetipo": "granada",
   "modo": "lanzar",
   "daño": 120,
-  "radio": 8,
+  "radio": 6,
   "alcance": 35,
   "cadencia": 0.8,
   "cargador": 1,
   "reserva": 3,
   "recarga": 0.6,
-  "mecha": 3.5,
+  "mecha": 4.0,
   "velocidad": 17,
   "daño_vehiculo": 90,
   "blindaje_1": 0.6,
@@ -4340,7 +4354,8 @@
   "sonido_explosion": "explosion_granada",
   "descripcion": "Granada ofensiva francesa.",
   "base": "granada",
-  "nacion": "francia_indochina"
+  "nacion": "francia_indochina",
+  "alcance_lanzamiento": 30
  },
  "browning_fr": {
   "nombre": "Ametralladora Browning M1919",
@@ -4565,7 +4580,8 @@
   "sonido_recarga": "recarga_m79",
   "sonido_explosion": "explosion_granada",
   "base": "lanzagranadas",
-  "nacion": "australia_vietnam"
+  "nacion": "australia_vietnam",
+  "armado_min": 14
  },
  "m72_aus": {
   "nombre": "Lanzacohetes M72 LAW",
@@ -4596,13 +4612,13 @@
   "arquetipo": "granada",
   "modo": "lanzar",
   "daño": 120,
-  "radio": 8,
+  "radio": 12,
   "alcance": 35,
   "cadencia": 0.8,
   "cargador": 1,
   "reserva": 3,
   "recarga": 0.6,
-  "mecha": 3.5,
+  "mecha": 4.5,
   "velocidad": 17,
   "daño_vehiculo": 90,
   "blindaje_1": 0.6,
@@ -4611,7 +4627,8 @@
   "sonido_explosion": "explosion_granada",
   "descripcion": "Granada de fragmentación.",
   "base": "granada",
-  "nacion": "australia_vietnam"
+  "nacion": "australia_vietnam",
+  "alcance_lanzamiento": 40
  },
  "claymore_aus": {
   "nombre": "Mina Claymore",

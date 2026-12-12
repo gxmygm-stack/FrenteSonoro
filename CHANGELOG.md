@@ -16,6 +16,30 @@ Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue
 - Mientras habla el lector, los efectos y la radio bajan durante todo el mensaje (antes, solo los 4 primeros segundos).
 - Pruebas nuevas en pruebas/test_146_mando_tutorial.py.
 
+### Granadas como las de verdad (foro: Def-Leppard)
+
+Datos del manual de granadas del Ejército de EE. UU. (FM 3-23.30) y de las fichas de cada modelo.
+
+- Alcance real según la postura: de pie, el de cada granada (Mk 2, 30 metros; M26, 40; de mango alemana, 40; F-1, 35; Mills, 27; SRCM 35, 25...); agachado, el 80 %, y tumbado, la mitad. Antes todas salían a 17 m/s y llegaban a unos 19 metros.
+- Con un blanco elegido, la granada va hacia él en arco de 40 grados, con un error realista; si está fuera de alcance, se dice con la distancia y no se gasta. Sin blanco, cae delante: a tres cuartos del alcance mirando al frente, más lejos o más cerca según la mira (armas_sim._lanzar_granada, campo «alcance_lanzamiento»).
+- Al elegir un blanco al que llegas se dice «a tiro de granada», y al caer tu granada se dice a cuántos metros del blanco o de ti ha quedado; su caída se oye aunque esté lejos.
+- Espoletas y radios reales: Mk 2 y M26, 4,5 segundos; Mills, 4; F-1, 3,8; la SRCM 35 italiana estalla al tocar el suelo («impacto»). La M26 hiere a 12 metros y la Mk 2 y la F-1, a 10.
+- La granada rueda un poco al caer, más cuesta abajo; contra una pared se queda al pie.
+- El parapeto de los nidos y emplazamientos fijos para la metralla de fuera (25 %); si la granada cae dentro, hace más daño (130 %).
+- La granada de 40 mm del M79 se arma a los 14 metros: más cerca golpea sin estallar, y se avisa.
+- Si tu propia granada cae muy cerca, se avisa como tuya («¡Tu granada ha caído muy cerca!»).
+- Los bots lanzan sus granadas hacia su enemigo con el mismo cálculo.
+
+### Tutoriales para manejarlo todo, en orden
+
+- Doce tutoriales numerados y agrupados (a pie, en tierra, en el aire, en el mar y la batalla); al completar uno se dice cuál es el siguiente.
+- Nuevos: «Tus armas y las granadas», «Armas fijas: el nido y el antiaéreo», «Bombardear desde el avión», «Helicópteros: el Huey y el Cobra» (en la guerra de Vietnam) y «El destructor» (empiezas en su puente). Todos con su texto para mando y comprobados con el robot de tutoriales.
+- Los tutoriales pueden elegir los ejércitos («naciones»), empezar a bordo de un vehículo («empieza_en») y reponer las granadas («reponer_granadas»); los pasos cuentan desde que empiezan (Tutorial.nuevo).
+
+### Helicóptero
+
+- En los últimos 12 metros el helicóptero baja despacio solo (3 m/s): mantener «bajar» lo posaba a 8 m/s y se estrellaba, y había que dar toques.
+
 ## 1.4.6, 2026-12-12
 
 ### Los tutoriales con mando (foro: Byron Aguilar)

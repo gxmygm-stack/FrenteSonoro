@@ -739,7 +739,7 @@ class Comandante:
 				c.t_granada = sim.t + 4.0
 				oculto = not sim.mapa.vision(s.ojos, objetivo_pos)
 				if self.rng.random() < float(p.get("granadas", 0.45)) * (0.6 if oculto else 0.25):
-					e.acciones.append("granada")       # mejor contra quien se esconde detrás de algo
+					e.acciones.append("granada:%.1f:%.1f:%.1f" % (objetivo_pos[0], objetivo_pos[1], sim.mapa.altura(objetivo_pos[0], objetivo_pos[1])))  # hacia él (mejor contra quien se esconde)
 			if d_obj < 2.3 and objetivo_veh is None:
 				e.acciones.append("cuchillo")              # cuerpo a cuerpo: el cuchillo es más rápido que apuntar
 			if sim.t < c.banzai_hasta or sim.t < c.retirada_hasta:
