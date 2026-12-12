@@ -6,11 +6,13 @@
  "nacion": "eeuu",
  "nombre": {
   "es": "Cinco noches",
-  "en": "Five Nights"
+  "en": "Five Nights",
+  "zh": "五夜"
  },
  "descripcion": {
   "es": "Otoño de 1944, en un frente sin nombre. Un pelotón estadounidense se queda atrás para cubrir la retirada y tiene que aguantar cinco noches seguidas, cada una en un sitio distinto, mientras se repliega hacia el mar. Una granja, una iglesia, un fuerte viejo y un faro: y una campana que avisa cuando vienen.",
-  "en": "Autumn 1944, on a front with no name. An American platoon stays behind to cover the withdrawal and must hold out for five nights in a row, each one in a different place, as it falls back towards the sea. A farm, a church, an old fort and a lighthouse: and a bell that warns them when the enemy comes."
+  "en": "Autumn 1944, on a front with no name. An American platoon stays behind to cover the withdrawal and must hold out for five nights in a row, each one in a different place, as it falls back towards the sea. A farm, a church, an old fort and a lighthouse: and a bell that warns them when the enemy comes.",
+  "zh": "1944 年秋，一条无名战线。一支美军小队留在后方掩护撤退，必须在向海边退却的途中连续坚守五个夜晚，每夜换一个地方。一座农场、一座教堂、一座旧堡垒和一座灯塔：还有一口在敌人来时敲响的钟。"
  },
  "personajes": [
   {
@@ -18,7 +20,8 @@
    "nombre": "Sargento Amos Kettering",
    "descripcion": {
     "es": "Protagonista. Veterano del pelotón, granjero de Ohio antes de la guerra. Habla poco, oye mucho y silba cuando limpia el fusil.",
-    "en": "Protagonist. The platoon's veteran, an Ohio farmer before the war. He says little, hears everything and whistles while he cleans his rifle."
+    "en": "Protagonist. The platoon's veteran, an Ohio farmer before the war. He says little, hears everything and whistles while he cleans his rifle.",
+    "zh": "主角。小队里的老兵，战前是俄亥俄州的农民。话少，耳朵灵，擦枪时爱吹口哨。"
    }
   },
   {
@@ -26,7 +29,8 @@
    "nombre": "Cabo Danny Pike",
    "descripcion": {
     "es": "Radiotelegrafista de diecinueve años. Cuenta los segundos en voz alta cuando está nervioso, y está nervioso casi siempre.",
-    "en": "Nineteen-year-old radio operator. He counts the seconds out loud when he is nervous, and he is nervous almost all the time."
+    "en": "Nineteen-year-old radio operator. He counts the seconds out loud when he is nervous, and he is nervous almost all the time.",
+    "zh": "十九岁的无线电员。紧张时会把秒数念出声，而他几乎总是紧张。"
    }
   },
   {
@@ -34,7 +38,8 @@
    "nombre": "Soldado Sal Russo",
    "descripcion": {
     "es": "Ametrallador. Fue cocinero en un restaurante de Brooklyn y tiene un chiste para cada ocasión, sobre todo para las malas.",
-    "en": "Machine gunner. He was a cook in a Brooklyn restaurant and has a joke for every occasion, especially the bad ones."
+    "en": "Machine gunner. He was a cook in a Brooklyn restaurant and has a joke for every occasion, especially the bad ones.",
+    "zh": "机枪手。战前在布鲁克林一家餐馆当厨子，什么场合都有一句笑话，越是糟糕的场合越有。"
    }
   },
   {
@@ -42,17 +47,20 @@
    "nombre": "Sanitario Eli Brandt",
    "descripcion": {
     "es": "El sanitario, al que todos llaman Doc. Sus abuelos llegaron de Alemania y él habla algo de alemán. Venda a quien haga falta, sin preguntar de qué lado es.",
-    "en": "The medic, whom everyone calls Doc. His grandparents came from Germany and he speaks a little German. He bandages whoever needs it, without asking which side they are on."
+    "en": "The medic, whom everyone calls Doc. His grandparents came from Germany and he speaks a little German. He bandages whoever needs it, without asking which side they are on.",
+    "zh": "卫生员，大家都叫他“医生”。祖父母来自德国，他会一点德语。谁需要就给谁包扎，不问对方是哪一边的。"
    }
   }
  ],
  "prologo": {
   "es": "Escucha. La lluvia de octubre golpea la lona del camión, y el motor tose cuesta arriba como un viejo resfriado. Detrás, muy lejos, retumban los cañones. Delante, nada: bosque, barro y una carretera que baja hacia el mar.\nEl sargento Amos Kettering cuenta cabezas en la oscuridad. Cuatro. El resto de la compañía se marchó esta tarde con la columna; ellos se quedan atrás para cubrir la retirada. Nadie lo dice en voz alta, pero todos lo saben: van a estar solos.\nEl cabo Danny Pike abraza la radio como si fuera un gato. «Sargento, el mando dice que la costa está a cinco noches de marcha. Que cada noche paremos en un sitio y aguantemos hasta que pase la columna.»\nSal Russo, sentado sobre la caja de la ametralladora, levanta la mano. «Una pregunta. ¿Las cinco noches incluyen desayuno?»\nEl sanitario Eli Brandt se ríe por la nariz sin dejar de contar vendas. «Incluyen vendas, Sal. Muchas vendas.»\nKettering no sonríe, pero tampoco le manda callar. Conoce esas bromas: son las que mantienen despierta a la gente.\nEl camión frena. Se oye un perro, una veleta que chirría y el viento entre las tablas de un granero. Kettering salta al barro.\n«Primera parada, muchachos. Esta noche, oídos abiertos. Cuando suene la campana, es que vienen.»",
-  "en": "Listen. The October rain drums on the truck's canvas, and the engine coughs uphill like an old man with a cold. Behind them, far away, the guns rumble. Ahead, nothing: forest, mud and a road running down towards the sea.\nSergeant Amos Kettering counts heads in the dark. Four. The rest of the company left this afternoon with the column; they are staying behind to cover the withdrawal. Nobody says it out loud, but everybody knows: they will be on their own.\nCorporal Danny Pike hugs the radio as if it were a cat. “Sergeant, command says the coast is five nights' march away. Every night we stop somewhere and hold until the column gets past.”\nSal Russo, sitting on the machine gun crate, raises his hand. “One question. Do the five nights include breakfast?”\nThe medic, Eli Brandt, snorts a laugh and keeps counting bandages. “They include bandages, Sal. Lots of bandages.”\nKettering doesn't smile, but he doesn't tell him to be quiet either. He knows those jokes: they are what keep people awake.\nThe truck brakes. A dog barks, a weathervane creaks, and the wind whistles through the boards of a barn. Kettering jumps down into the mud.\n“First stop, boys. Tonight, keep your ears open. When the bell rings, they're coming.”"
+  "en": "Listen. The October rain drums on the truck's canvas, and the engine coughs uphill like an old man with a cold. Behind them, far away, the guns rumble. Ahead, nothing: forest, mud and a road running down towards the sea.\nSergeant Amos Kettering counts heads in the dark. Four. The rest of the company left this afternoon with the column; they are staying behind to cover the withdrawal. Nobody says it out loud, but everybody knows: they will be on their own.\nCorporal Danny Pike hugs the radio as if it were a cat. “Sergeant, command says the coast is five nights' march away. Every night we stop somewhere and hold until the column gets past.”\nSal Russo, sitting on the machine gun crate, raises his hand. “One question. Do the five nights include breakfast?”\nThe medic, Eli Brandt, snorts a laugh and keeps counting bandages. “They include bandages, Sal. Lots of bandages.”\nKettering doesn't smile, but he doesn't tell him to be quiet either. He knows those jokes: they are what keep people awake.\nThe truck brakes. A dog barks, a weathervane creaks, and the wind whistles through the boards of a barn. Kettering jumps down into the mud.\n“First stop, boys. Tonight, keep your ears open. When the bell rings, they're coming.”",
+  "zh": "听。十月的雨敲打着卡车篷布，发动机像得了重感冒的老人一样喘着粗气爬坡。身后很远的地方，火炮在轰鸣。前方什么也没有：森林、泥泞，和一条下坡通往大海的公路。\n阿莫斯·凯特林中士在黑暗中数人头。四个。连里其余的人今天下午随纵队走了；他们留下掩护撤退。没人说出口，但大家都知道：他们要孤军奋战了。\n下士丹尼·派克抱着电台，像抱着一只猫。“中士，指挥部说海岸还有五夜的路程。每晚在一个地方停下，坚持到纵队通过。”\n萨尔·鲁索坐在机枪箱上举起手。“问一句。这五夜包括早饭吗？”\n卫生员伊莱·布兰特从鼻子里笑出声，手里还在数绷带。“包括绷带，萨尔。很多绷带。”\n凯特林没有笑，但也没叫他闭嘴。他熟悉这些玩笑：正是它们让大家保持清醒。\n卡车停下。传来一声狗叫、风向标吱呀作响，还有风穿过谷仓木板的声音。凯特林跳进泥里。\n“第一站，弟兄们。今晚耳朵放亮。钟声一响，就是他们来了。”"
  },
  "epilogo": {
   "es": "Amanece sobre el mar. La tormenta se ha ido hacia el norte y deja olas largas y cansadas que mecen la lancha como una cuna. El motor ronronea. Las gaviotas gritan. Por primera vez en cinco noches, nadie dispara.\nEl cabo Danny Pike tiene la campana en el regazo. No la ha soltado desde la granja. La gira despacio y el badajo suena, muy bajito, una sola vez.\n«Ya está», dice. «Se acabó la cuenta atrás.»\nSal Russo, tumbado sobre unos sacos, abre un ojo. «Cinco noches. Y yo sigo sin desayunar. Pienso escribir una queja muy seria.»\nEl sanitario Eli Brandt se mira las manos. Las tiene limpias por primera vez en una semana. Piensa en el soldado alemán al que vendó en la puerta del fuerte, en cómo le dio las gracias en voz baja, y espera que alguien lo haya encontrado.\nEl sargento Amos Kettering mira la costa que se aleja. Desde aquí se ve todavía el faro, pequeño, apagado. Allí detrás quedan la granja del silo, la iglesia del cruce y el fuerte de la colina. Lugares que no salen en ningún mapa y que él no va a olvidar.\nSaca el silbato del bolsillo, lo mira y lo guarda otra vez. No hace falta.\n«Dormid, muchachos», dice. «Esta noche no viene nadie.»\nY por fin, el pelotón duerme.",
-  "en": "Dawn breaks over the sea. The storm has moved north and left long, tired waves that rock the boat like a cradle. The engine purrs. Gulls cry. For the first time in five nights, nobody is shooting.\nCorporal Danny Pike has the bell in his lap. He hasn't let go of it since the farm. He turns it slowly and the clapper rings, very softly, just once.\n“That's it,” he says. “The countdown's over.”\nSal Russo, lying on some sacks, opens one eye. “Five nights. And I still haven't had breakfast. I'm going to write a very serious complaint.”\nThe medic, Eli Brandt, looks at his hands. They are clean for the first time in a week. He thinks about the German soldier he bandaged at the fort gate, about the way he whispered his thanks, and he hopes someone found him.\nSergeant Amos Kettering watches the coast slip away. From here he can still see the lighthouse, small and dark. Behind it lie the farm with the silo, the church at the crossroads and the fort on the hill. Places that are on no map, and that he will never forget.\nHe takes the whistle out of his pocket, looks at it and puts it away again. No need.\n“Get some sleep, boys,” he says. “Nobody's coming tonight.”\nAnd at last, the platoon sleeps."
+  "en": "Dawn breaks over the sea. The storm has moved north and left long, tired waves that rock the boat like a cradle. The engine purrs. Gulls cry. For the first time in five nights, nobody is shooting.\nCorporal Danny Pike has the bell in his lap. He hasn't let go of it since the farm. He turns it slowly and the clapper rings, very softly, just once.\n“That's it,” he says. “The countdown's over.”\nSal Russo, lying on some sacks, opens one eye. “Five nights. And I still haven't had breakfast. I'm going to write a very serious complaint.”\nThe medic, Eli Brandt, looks at his hands. They are clean for the first time in a week. He thinks about the German soldier he bandaged at the fort gate, about the way he whispered his thanks, and he hopes someone found him.\nSergeant Amos Kettering watches the coast slip away. From here he can still see the lighthouse, small and dark. Behind it lie the farm with the silo, the church at the crossroads and the fort on the hill. Places that are on no map, and that he will never forget.\nHe takes the whistle out of his pocket, looks at it and puts it away again. No need.\n“Get some sleep, boys,” he says. “Nobody's coming tonight.”\nAnd at last, the platoon sleeps.",
+  "zh": "海上天亮了。风暴向北移去，留下漫长而疲惫的波浪，像摇篮一样晃着小艇。发动机低声轰鸣。海鸥在叫。五个夜晚以来，第一次没有人开枪。\n下士丹尼·派克把钟放在膝上。从农场起他就没松过手。他慢慢转动它，钟舌很轻地响了一声，只有一声。\n“结束了，”他说。“倒计时结束了。”\n萨尔·鲁索躺在几个沙袋上，睁开一只眼。“五夜。我还是没吃上早饭。我要写一封非常严肃的投诉信。”\n卫生员伊莱·布兰特看着自己的双手。一个星期以来第一次，它们是干净的。他想起在堡垒大门给包扎的那个德国士兵，想起那人如何低声道谢，他希望有人找到了他。\n阿莫斯·凯特林中士望着远去的海岸。从这里还能看见灯塔，小小的，熄灭了。身后留下的是筒仓农场、十字路口教堂和山丘堡垒。那些地图上找不到、而他不会忘记的地方。\n他从口袋里掏出哨子，看了看，又放回去。不需要了。\n“睡吧，弟兄们，”他说。“今晚没人会来。”\n终于，小队睡着了。"
  },
  "misiones": [
   {
@@ -60,7 +68,8 @@
    "id": "cinco_noches_1",
    "nombre": {
     "es": "Primera noche: el silo",
-    "en": "First Night: The Silo"
+    "en": "First Night: The Silo",
+    "zh": "第一夜：筒仓"
    },
    "plantilla": "supervivencia",
    "mapa": "ultima_trinchera_granja",
@@ -160,21 +169,25 @@
    "semilla": 6101,
    "briefing": {
     "es": "Defended la granja del silo y aguantad doscientos cuarenta segundos mientras pasa la columna. Además, hay que abatir a veinte enemigos. Cada campanazo anuncia una oleada nueva: cuando suene, girad hacia los maizales y escuchad las pisadas antes de disparar.",
-    "en": "Defend the silo farm and hold out for two hundred and forty seconds while the column gets past. You also need to bring down twenty enemies. Every ring of the bell announces a new wave: when you hear it, turn towards the cornfields and listen for footsteps before you fire."
+    "en": "Defend the silo farm and hold out for two hundred and forty seconds while the column gets past. You also need to bring down twenty enemies. Every ring of the bell announces a new wave: when you hear it, turn towards the cornfields and listen for footsteps before you fire.",
+    "zh": "守住筒仓农场，在纵队通过时坚持二百四十秒。此外还要击倒二十名敌人。每一声钟响都宣告新一波进攻：钟响时转向玉米地，先听脚步声再开枪。"
    },
    "hora": "noche",
    "clima": "despejado",
    "capitulo": {
     "es": "Noche 1",
-    "en": "Night 1"
+    "en": "Night 1",
+    "zh": "第1夜"
    },
    "narracion_inicio": {
     "es": "Noche despejada. Las estrellas están tan limpias que casi se oyen. El silo de la granja cruje con el viento, y en el granero una puerta suelta golpea, golpea y golpea. Russo la ha atado dos veces. La puerta va ganando.\nPike ha encontrado una campana vieja en la casa de labor y la ha colgado del porche. «Cuando los vea llegar, la toco. Una oleada, un campanazo. Así de fácil.»\n«¿Y si vienen todos a la vez?», pregunta Russo.\n«Entonces la toco muy deprisa.»\nKettering reparte los puestos: Russo con la ametralladora junto al silo, Brandt en la casa de labor, Pike entre el granero y la radio. Él irá allí donde se oiga el problema.\nAl este, entre los maizales secos, crujen los tallos. Pisadas en la tierra blanda. Voces bajas en alemán: órdenes cortas y cansadas, de hombres tan lejos de casa como ellos.\nPike levanta el mazo. Respira hondo.\nSuena el primer campanazo. Empieza la cuenta atrás.",
-    "en": "A clear night. The stars are so sharp you can almost hear them. The farm silo creaks in the wind, and in the barn a loose door bangs, and bangs, and bangs. Russo has tied it shut twice. The door is winning.\nPike has found an old bell in the farmhouse and hung it from the porch. “When I see them coming, I ring it. One wave, one ring. Easy.”\n“And what if they all come at once?” asks Russo.\n“Then I ring it really fast.”\nKettering hands out positions: Russo with the machine gun by the silo, Brandt in the farmhouse, Pike between the barn and the radio. He will go wherever the trouble sounds loudest.\nTo the east, among the dry cornstalks, something rustles. Footsteps in soft earth. Low voices in German: short, tired orders from men as far from home as they are.\nPike lifts the mallet. He takes a deep breath.\nThe first ring sounds. The countdown begins."
+    "en": "A clear night. The stars are so sharp you can almost hear them. The farm silo creaks in the wind, and in the barn a loose door bangs, and bangs, and bangs. Russo has tied it shut twice. The door is winning.\nPike has found an old bell in the farmhouse and hung it from the porch. “When I see them coming, I ring it. One wave, one ring. Easy.”\n“And what if they all come at once?” asks Russo.\n“Then I ring it really fast.”\nKettering hands out positions: Russo with the machine gun by the silo, Brandt in the farmhouse, Pike between the barn and the radio. He will go wherever the trouble sounds loudest.\nTo the east, among the dry cornstalks, something rustles. Footsteps in soft earth. Low voices in German: short, tired orders from men as far from home as they are.\nPike lifts the mallet. He takes a deep breath.\nThe first ring sounds. The countdown begins.",
+    "zh": "晴朗的夜晚。星星干净得几乎能听见。农场的筒仓在风中嘎吱作响，谷仓里一扇松脱的门不停拍打、拍打、拍打。鲁索已经绑了它两次。门快赢了。\n派克在农舍里找到一口旧钟，挂在门廊上。“我看见他们来就敲。一波，一声钟。就这么简单。”\n“要是他们一起上来呢？”鲁索问。\n“那我就敲得很快。”\n凯特林分配位置：鲁索带机枪守在筒仓旁，布兰特在农舍，派克在谷仓和电台之间。他本人哪里出问题就去哪里。\n东边干枯的玉米地里，秸秆在响。软土上的脚步声。低沉的德语：简短而疲惫的命令，来自和他们一样远离家乡的人。\n派克举起钟槌。深吸一口气。\n第一声钟响。倒计时开始。"
    },
    "narracion_fin": {
     "es": "A lo lejos suena una sirena, larga y ronca: la columna ya ha pasado. El maizal se queda quieto. Brandt venda la mano de Russo, que se la ha quemado con el cañón de la ametralladora.\n«Te dije que usaras el guante.»\n«El guante es para los aficionados, Doc.»\nPike descuelga la campana y la mete en la mochila. «Por si acaso», dice. Nadie le lleva la contraria.\nKettering mira el cielo. Ya clarea por el este. Toca caminar otra vez hacia el mar.",
-    "en": "In the distance a siren wails, long and hoarse: the column has made it through. The cornfield falls still. Brandt bandages Russo's hand, burned on the barrel of the machine gun.\n“I told you to wear the glove.”\n“Gloves are for amateurs, Doc.”\nPike takes the bell down and packs it in his rucksack. “Just in case,” he says. Nobody argues.\nKettering looks at the sky. It is already growing light in the east. Time to walk towards the sea again."
+    "en": "In the distance a siren wails, long and hoarse: the column has made it through. The cornfield falls still. Brandt bandages Russo's hand, burned on the barrel of the machine gun.\n“I told you to wear the glove.”\n“Gloves are for amateurs, Doc.”\nPike takes the bell down and packs it in his rucksack. “Just in case,” he says. Nobody argues.\nKettering looks at the sky. It is already growing light in the east. Time to walk towards the sea again.",
+    "zh": "远处响起一声悠长而沙哑的警报：纵队已经通过。玉米地安静下来。布兰特给鲁索包扎手，他被机枪枪管烫伤了。\n“我告诉过你戴手套。”\n“手套是给业余选手的，医生。”\n派克取下钟，塞进背包。“以防万一，”他说。没人反驳。\n凯特林望向天空。东边已经泛白。又该向海边走了。"
    }
   },
   {
@@ -182,7 +195,8 @@
    "id": "cinco_noches_2",
    "nombre": {
     "es": "Segunda noche: el campanario",
-    "en": "Second Night: The Bell Tower"
+    "en": "Second Night: The Bell Tower",
+    "zh": "第二夜：钟楼"
    },
    "plantilla": "francotirador",
    "mapa": "ultima_trinchera_iglesia",
@@ -293,19 +307,23 @@
    "clima": "niebla",
    "briefing": {
     "es": "Subid al campanario de la iglesia: es el puesto de tirador. Desde arriba, contened las oleadas que llegan cada medio minuto y abatid a ocho enemigos; después, aguantad noventa segundos más. Con esta niebla no se ve nada: guiaos por las pisadas en la grava y por el lado del que llegan.",
-    "en": "Climb the church bell tower: it is the sniper post. From up there, hold back the waves that arrive every half minute and bring down eight enemies; then hold out for ninety more seconds. In this fog you can't see a thing: follow the footsteps on the gravel and the side they come from."
+    "en": "Climb the church bell tower: it is the sniper post. From up there, hold back the waves that arrive every half minute and bring down eight enemies; then hold out for ninety more seconds. In this fog you can't see a thing: follow the footsteps on the gravel and the side they come from.",
+    "zh": "爬上教堂钟楼：那是狙击位。从高处挡住每半分钟到来的一波进攻，并击倒八名敌人；然后再坚守九十秒。这样的雾里什么也看不见：靠砾石上的脚步声和敌人来向判断。"
    },
    "capitulo": {
     "es": "Noche 2",
-    "en": "Night 2"
+    "en": "Night 2",
+    "zh": "第2夜"
    },
    "narracion_inicio": {
     "es": "Niebla. Tanta que el cruce de caminos parece una habitación sin paredes. El agua gotea de los aleros de la iglesia y, en el cementerio, una verja se mueve sola con un quejido de hierro.\nPike pega la oreja a la radio. «Sargento, el mando dice que llegan por los tres caminos. Una patrulla cada medio minuto, más o menos.»\n«¿Más o menos?», pregunta Russo. «¿Qué clase de horario es ese?»\nKettering mira hacia arriba, aunque no se ve nada. «Desde el campanario se oye todo el cruce. Subo yo con el fusil de mira. Russo, tú en la puerta de la iglesia. Brandt, en la sacristía. Pike, conmigo.»\nPike sube los escalones de madera detrás de él, contando cada uno en voz baja. Arriba hace frío y huele a palomas. La campana de la iglesia cuelga sobre sus cabezas, enorme y callada.\n«Esta sí que es una campana de verdad», susurra Pike.\n«No la toques. Ya sonará sola.»\nAbajo, en la niebla, crujen unas botas sobre la grava.",
-    "en": "Fog. So thick that the crossroads feels like a room without walls. Water drips from the church eaves and, in the cemetery, a gate swings by itself with an iron groan.\nPike presses his ear to the radio. “Sergeant, command says they're coming down all three roads. One patrol every half minute, more or less.”\n“More or less?” asks Russo. “What kind of timetable is that?”\nKettering looks up, though there's nothing to see. “From the bell tower you can hear the whole crossroads. I'm going up with the scoped rifle. Russo, you take the church door. Brandt, the sacristy. Pike, with me.”\nPike climbs the wooden steps behind him, counting each one under his breath. Up top it is cold and smells of pigeons. The church bell hangs over their heads, huge and silent.\n“Now that's a real bell,” whispers Pike.\n“Don't touch it. It'll ring by itself soon enough.”\nBelow, in the fog, boots crunch on gravel."
+    "en": "Fog. So thick that the crossroads feels like a room without walls. Water drips from the church eaves and, in the cemetery, a gate swings by itself with an iron groan.\nPike presses his ear to the radio. “Sergeant, command says they're coming down all three roads. One patrol every half minute, more or less.”\n“More or less?” asks Russo. “What kind of timetable is that?”\nKettering looks up, though there's nothing to see. “From the bell tower you can hear the whole crossroads. I'm going up with the scoped rifle. Russo, you take the church door. Brandt, the sacristy. Pike, with me.”\nPike climbs the wooden steps behind him, counting each one under his breath. Up top it is cold and smells of pigeons. The church bell hangs over their heads, huge and silent.\n“Now that's a real bell,” whispers Pike.\n“Don't touch it. It'll ring by itself soon enough.”\nBelow, in the fog, boots crunch on gravel.",
+    "zh": "雾。浓得让十字路口像一间没有墙的房间。水从教堂屋檐滴下，墓地里一道铁门自己晃动，发出铁锈般的呻吟。\n派克把耳朵贴在电台上。“中士，指挥部说他们从三条路来。大约每半分钟一支巡逻队。”\n“大约？”鲁索问。“这算什么时间表？”\n凯特林抬头看，尽管什么也看不见。“从钟楼上能听见整个路口。我带瞄准镜步枪上去。鲁索守教堂门口。布兰特在圣器室。派克跟我来。”\n派克跟在他身后爬木楼梯，低声数着每一级。上面很冷，有鸽子的气味。教堂的钟悬在他们头顶，巨大而沉默。\n“这才叫真正的钟。”派克低声说。\n“别碰它。它自己会响。”\n下面雾里，靴子踩在砾石上嘎吱作响。"
    },
    "narracion_fin": {
     "es": "Con la primera luz, la niebla se levanta despacio, como un telón. El cruce está vacío. Solo se oye la verja del cementerio, que sigue quejándose.\nPike baja del campanario con las piernas temblando. «He contado cada oleada. Todas. Ahora no me acuerdo de ningún número.»\nRusso le da una palmada en el hombro. «Tranquilo, chaval. Yo tampoco me acuerdo, y no conté ninguna.»\nKettering deja el fusil y escucha el camino del oeste. Allí arriba, en una colina, espera un fuerte viejo.",
-    "en": "With the first light, the fog lifts slowly, like a curtain. The crossroads is empty. All you can hear is the cemetery gate, still groaning.\nPike comes down from the bell tower on shaking legs. “I counted every wave. Every single one. And now I can't remember a single number.”\nRusso claps him on the shoulder. “Easy, kid. I can't remember either, and I didn't count any.”\nKettering lowers the rifle and listens to the western road. Up there, on a hill, an old fort is waiting."
+    "en": "With the first light, the fog lifts slowly, like a curtain. The crossroads is empty. All you can hear is the cemetery gate, still groaning.\nPike comes down from the bell tower on shaking legs. “I counted every wave. Every single one. And now I can't remember a single number.”\nRusso claps him on the shoulder. “Easy, kid. I can't remember either, and I didn't count any.”\nKettering lowers the rifle and listens to the western road. Up there, on a hill, an old fort is waiting.",
+    "zh": "第一缕光照来，雾像幕布一样缓缓升起。十字路口空了。只听见墓地的铁门还在呻吟。\n派克双腿发抖地走下钟楼。“我数了每一波。全部。现在一个数字也想不起来了。”\n鲁索拍拍他的肩。“放松，小伙子。我也想不起来，而且我一波都没数。”\n凯特林放下步枪，听西边的路。那边山上，有一座旧堡垒在等着。"
    }
   },
   {
@@ -313,7 +331,8 @@
    "id": "cinco_noches_3",
    "nombre": {
     "es": "Tercera noche: la puerta del fuerte",
-    "en": "Third Night: The Fort Gate"
+    "en": "Third Night: The Fort Gate",
+    "zh": "第三夜：堡垒大门"
    },
    "plantilla": "defensa",
    "mapa": "ultima_trinchera_fuerte",
@@ -423,21 +442,25 @@
    "semilla": 6103,
    "briefing": {
     "es": "Defended la bandera de La puerta del fuerte durante ciento veinte segundos y proteged nuestro depósito de munición durante ciento cincuenta. Además, abatid a doce enemigos. La lluvia tapa los pasos lejanos: quedaos cerca de la puerta, que es por donde tienen que entrar, y volved al depósito si oís pelea dentro del patio.",
-    "en": "Defend the flag at The Fort Gate for one hundred and twenty seconds and protect our ammunition dump for one hundred and fifty. You also need to bring down twelve enemies. The rain drowns out distant footsteps: stay close to the gate, because that is where they have to come in, and fall back to the dump if you hear fighting inside the courtyard."
+    "en": "Defend the flag at The Fort Gate for one hundred and twenty seconds and protect our ammunition dump for one hundred and fifty. You also need to bring down twelve enemies. The rain drowns out distant footsteps: stay close to the gate, because that is where they have to come in, and fall back to the dump if you hear fighting inside the courtyard.",
+    "zh": "守住堡垒大门的旗帜一百二十秒，并保护我方弹药库一百五十秒。此外击倒十二名敌人。雨水会盖住远处的脚步声：待在城门附近，因为敌人只能从那里进来；如果听到院子里有战斗，就回弹药库。"
    },
    "hora": "noche",
    "clima": "lluvia",
    "capitulo": {
     "es": "Noche 3",
-    "en": "Night 3"
+    "en": "Night 3",
+    "zh": "第3夜"
    },
    "narracion_inicio": {
     "es": "Lluvia sobre piedra. El fuerte de la colina es tan viejo que nadie sabe quién lo construyó, pero sus muros todavía paran balas. El agua corre por las almenas, cae en cascada al patio de armas y suena como un río pequeño.\nEn el sótano del torreón, Brandt ha encontrado algo mejor que un río: cajas. «Es nuestro depósito de munición», dice Pike, encantado. «Si lo perdemos, mañana tiramos piedras.»\n«Yo tiro muy bien las piedras», asegura Russo. «Pregunta a cualquier ventana de Brooklyn.»\nKettering recorre la muralla con la mano en el muro mojado. La puerta del fuerte es el único camino de entrada para un pelotón entero. Si cae la puerta, cae el depósito. Si cae el depósito, cae todo.\nPike sube la campana a lo alto de la puerta y la ata con un cordel. El viento la balancea y le arranca un tintineo nervioso.\nAbajo, en la ladera, un motor se para. Puertas metálicas. Pasos en el barro.\nLa campana suena de verdad.",
-    "en": "Rain on stone. The fort on the hill is so old nobody knows who built it, but its walls still stop bullets. Water runs along the battlements, pours down into the parade ground and sounds like a small river.\nIn the cellar of the keep, Brandt has found something better than a river: crates. “It's our ammunition dump,” says Pike, delighted. “If we lose it, tomorrow we're throwing rocks.”\n“I'm great at throwing rocks,” Russo assures him. “Ask any window in Brooklyn.”\nKettering walks the wall with one hand on the wet stone. The fort gate is the only way in for a whole platoon. If the gate falls, the dump falls. If the dump falls, everything falls.\nPike hauls the bell up above the gate and ties it on with a cord. The wind sways it and shakes a nervous jingle out of it.\nDown the slope, an engine stops. Metal doors. Footsteps in the mud.\nThe bell rings for real."
+    "en": "Rain on stone. The fort on the hill is so old nobody knows who built it, but its walls still stop bullets. Water runs along the battlements, pours down into the parade ground and sounds like a small river.\nIn the cellar of the keep, Brandt has found something better than a river: crates. “It's our ammunition dump,” says Pike, delighted. “If we lose it, tomorrow we're throwing rocks.”\n“I'm great at throwing rocks,” Russo assures him. “Ask any window in Brooklyn.”\nKettering walks the wall with one hand on the wet stone. The fort gate is the only way in for a whole platoon. If the gate falls, the dump falls. If the dump falls, everything falls.\nPike hauls the bell up above the gate and ties it on with a cord. The wind sways it and shakes a nervous jingle out of it.\nDown the slope, an engine stops. Metal doors. Footsteps in the mud.\nThe bell rings for real.",
+    "zh": "雨打石头。山丘上的堡垒太古老，没人知道是谁建的，但它的墙仍能挡子弹。水顺着城垛流下，瀑布般落进阅兵场，听起来像一条小河。\n在主楼地窖里，布兰特找到了比小河更好的东西：箱子。“这是我们的弹药库，”派克得意地说。“要是丢了，明天我们就扔石头。”\n“我扔石头很准，”鲁索保证。“去问布鲁克林的任何一扇窗户。”\n凯特林手扶湿墙走过城墙。堡垒大门是整支小队唯一的入口。门失守，弹药库就失守。弹药库失守，一切都完了。\n派克把钟扛到大门顶上，用绳子绑好。风吹得它摇晃，发出紧张的叮当声。\n山下，一台发动机熄火。金属车门。泥里的脚步声。\n钟真的响了。"
    },
    "narracion_fin": {
     "es": "La lluvia sigue, pero los disparos han parado. La puerta aguanta. El depósito también, aunque las cajas suenan cada vez más huecas cuando Russo las golpea con los nudillos.\n«Malas noticias», dice. «Nos quedan más chistes que balas.»\nPike escucha la radio durante un rato largo. Luego se quita los auriculares. «Sargento, la columna se ha retrasado. Tenemos que quedarnos aquí otra noche. Dicen que mandarán algo por el aire.»\nKettering mira el cielo negro. «Pues habrá que escuchar también el cielo.»",
-    "en": "The rain keeps falling, but the shooting has stopped. The gate holds. So does the dump, though the crates sound more and more hollow when Russo knocks on them.\n“Bad news,” he says. “We've got more jokes than bullets.”\nPike listens to the radio for a long while. Then he takes off the headphones. “Sergeant, the column's been delayed. We have to stay here another night. They say they'll send something by air.”\nKettering looks up at the black sky. “Then we'll have to listen to the sky as well.”"
+    "en": "The rain keeps falling, but the shooting has stopped. The gate holds. So does the dump, though the crates sound more and more hollow when Russo knocks on them.\n“Bad news,” he says. “We've got more jokes than bullets.”\nPike listens to the radio for a long while. Then he takes off the headphones. “Sergeant, the column's been delayed. We have to stay here another night. They say they'll send something by air.”\nKettering looks up at the black sky. “Then we'll have to listen to the sky as well.”",
+    "zh": "雨还在下，但枪声停了。大门守住了。弹药库也守住了，尽管鲁索用指节敲箱子时，声音越来越空。\n“坏消息，”他说。“我们的笑话比子弹多了。”\n派克听了很久电台，然后摘下耳机。“中士，纵队延误了。我们得在这里再待一夜。他们说会空投一些东西。”\n凯特林望着漆黑的天空。“那就也得听着天空。”"
    }
   },
   {
@@ -445,7 +468,8 @@
    "id": "cinco_noches_4",
    "nombre": {
     "es": "Cuarta noche: la caja del cielo",
-    "en": "Fourth Night: The Crate from the Sky"
+    "en": "Fourth Night: The Crate from the Sky",
+    "zh": "第四夜：天降之箱"
    },
    "plantilla": "supervivencia",
    "mapa": "ultima_trinchera_fuerte",
@@ -546,21 +570,25 @@
    "semilla": 6104,
    "briefing": {
     "es": "Aguantad en el fuerte doscientos cuarenta segundos y abatid a veinte enemigos; esta noche vienen muchos más que ayer. La munición escasea: cuando oigáis caer la caja en paracaídas, id a por ella antes de que se acabe el cargador. El viento mueve la campana, así que fiaos sobre todo de los pasos.",
-    "en": "Hold the fort for two hundred and forty seconds and bring down twenty enemies; tonight there are far more of them than yesterday. Ammunition is scarce: when you hear the parachute crate land, go and get it before your magazine runs dry. The wind sways the bell, so trust the footsteps above all."
+    "en": "Hold the fort for two hundred and forty seconds and bring down twenty enemies; tonight there are far more of them than yesterday. Ammunition is scarce: when you hear the parachute crate land, go and get it before your magazine runs dry. The wind sways the bell, so trust the footsteps above all.",
+    "zh": "在堡垒坚守二百四十秒，击倒二十名敌人；今晚来的人比昨天多得多。弹药紧缺：听到箱子伞降落地，就在弹匣打空前跑去取。风会吹动钟，所以主要靠脚步声判断。"
    },
    "hora": "noche",
    "clima": "viento",
    "capitulo": {
     "es": "Noche 4",
-    "en": "Night 4"
+    "en": "Night 4",
+    "zh": "第4夜"
    },
    "narracion_inicio": {
     "es": "Viento. Aúlla entre las almenas, silba por las aspilleras y hace sonar la campana de Pike sin que nadie la toque. Esta noche cuesta distinguir el aviso del capricho del aire.\nRusso cuenta los cartuchos uno a uno, como un tendero cuenta monedas. «Treinta y dos, treinta y tres... Sargento, esto ya no es munición. Es una colección.»\nBrandt ha bajado al sótano a un soldado alemán herido que encontraron esta mañana junto a la puerta. Le ha vendado la pierna y le ha dado agua. El hombre duerme. Nadie ha dicho nada; nadie tenía que decirlo.\nEntonces, por encima del viento, se oye un motor de avión. Pasa bajo, una sola vez, y se aleja.\n«¡Ahí está!», grita Pike. «Han soltado una caja en paracaídas. Si oís cómo cae, id a por ella.»\nKettering asiente. Luego escucha la ladera. No son pasos de una patrulla. Son muchos más.\nLa campana suena, y esta vez no es el viento.",
-    "en": "Wind. It howls between the battlements, whistles through the arrow slits and rings Pike's bell without anyone touching it. Tonight it is hard to tell the warning from the whims of the air.\nRusso counts his cartridges one by one, like a shopkeeper counting coins. “Thirty-two, thirty-three... Sergeant, this isn't ammunition any more. It's a collection.”\nBrandt has carried a wounded German soldier down to the cellar, a man they found by the gate this morning. He has bandaged his leg and given him water. The man is asleep. Nobody has said anything; nobody needed to.\nThen, above the wind, comes the drone of an aircraft. It passes low, just once, and fades away.\n“There it is!” shouts Pike. “They've dropped a crate by parachute. If you hear it land, go and get it.”\nKettering nods. Then he listens to the slope. That isn't one patrol. That's many more.\nThe bell rings, and this time it isn't the wind."
+    "en": "Wind. It howls between the battlements, whistles through the arrow slits and rings Pike's bell without anyone touching it. Tonight it is hard to tell the warning from the whims of the air.\nRusso counts his cartridges one by one, like a shopkeeper counting coins. “Thirty-two, thirty-three... Sergeant, this isn't ammunition any more. It's a collection.”\nBrandt has carried a wounded German soldier down to the cellar, a man they found by the gate this morning. He has bandaged his leg and given him water. The man is asleep. Nobody has said anything; nobody needed to.\nThen, above the wind, comes the drone of an aircraft. It passes low, just once, and fades away.\n“There it is!” shouts Pike. “They've dropped a crate by parachute. If you hear it land, go and get it.”\nKettering nods. Then he listens to the slope. That isn't one patrol. That's many more.\nThe bell rings, and this time it isn't the wind.",
+    "zh": "风。它在城垛间呼啸，从射孔里吹出哨音，还让派克的钟自己响起来。今晚很难分清是警报还是风的任性。\n鲁索一枚一枚数子弹，像店主数硬币。“三十二，三十三……中士，这已经不是弹药了。这是收藏品。”\n布兰特把今早在城门旁发现的一名德国伤兵带进了地窖。他给对方包扎了腿，喂了水。那人睡着了。没人说什么；也没人需要说。\n这时，风里传来飞机发动机声。它低飞而过，只一次，然后远去。\n“在那儿！”派克喊。“他们空投了一个箱子。听到它落地的声音，就去拿。”\n凯特林点头，然后听山坡。那不是一支巡逻队的脚步。人多得多。\n钟响了，这次不是风。"
    },
    "narracion_fin": {
     "es": "Al amanecer, el viento se cansa antes que ellos. La sirena suena a lo lejos: la columna, por fin, ha pasado.\nRusso abraza la caja del paracaídas como si fuera un pavo de Navidad. «La próxima vez, que manden también una cafetera.»\nBrandt sube del sótano. El soldado alemán se queda; sus compañeros lo encontrarán dentro de una hora. Antes de irse, le ha dicho «danke» en voz baja.\nPike escucha la radio. «Última parada, sargento. Una isla con un faro. Allí nos recogen.»",
-    "en": "At dawn the wind tires before they do. The siren sounds in the distance: the column has finally got through.\nRusso hugs the parachute crate like a Christmas turkey. “Next time, tell them to send a coffee pot too.”\nBrandt comes up from the cellar. The German soldier stays behind; his own side will find him within the hour. Before they left, he whispered “danke”.\nPike listens to the radio. “Last stop, Sergeant. An island with a lighthouse. That's where they pick us up.”"
+    "en": "At dawn the wind tires before they do. The siren sounds in the distance: the column has finally got through.\nRusso hugs the parachute crate like a Christmas turkey. “Next time, tell them to send a coffee pot too.”\nBrandt comes up from the cellar. The German soldier stays behind; his own side will find him within the hour. Before they left, he whispered “danke”.\nPike listens to the radio. “Last stop, Sergeant. An island with a lighthouse. That's where they pick us up.”",
+    "zh": "天快亮时，风先累了。远处响起警报：纵队终于通过了。\n鲁索抱着降落伞箱子，像抱着一只圣诞火鸡。“下次让他们再空投一台咖啡机。”\n布兰特从地窖上来。那名德国士兵留下；他的同伴一小时后会找到他。临走前，他低声说了句“谢谢”。\n派克听着电台。“最后一站，中士。一座有灯塔的岛。我们在那里上船。”"
    }
   },
   {
@@ -568,7 +596,8 @@
    "id": "cinco_noches_5",
    "nombre": {
     "es": "Quinta noche: el faro",
-    "en": "Fifth Night: The Lighthouse"
+    "en": "Fifth Night: The Lighthouse",
+    "zh": "第五夜：灯塔"
    },
    "plantilla": "evacuacion",
    "mapa": "ultima_trinchera_faro",
@@ -690,21 +719,25 @@
    "semilla": 6105,
    "briefing": {
     "es": "Defended El embarcadero durante ciento ochenta segundos, hasta que lleguen las lanchas de evacuación, y abatid a ocho enemigos. Esta noche el enemigo ataca sin retirarse nunca. No os alejéis del embarcadero: dejad que vengan por el istmo y escuchad los pasos sobre la madera, que delatan a quien ya está demasiado cerca.",
-    "en": "Defend The Jetty for one hundred and eighty seconds, until the evacuation boats arrive, and bring down eight enemies. Tonight the enemy attacks and never falls back. Don't stray from the jetty: let them come across the causeway and listen for footsteps on the planks, which give away anyone who is already too close."
+    "en": "Defend The Jetty for one hundred and eighty seconds, until the evacuation boats arrive, and bring down eight enemies. Tonight the enemy attacks and never falls back. Don't stray from the jetty: let them come across the causeway and listen for footsteps on the planks, which give away anyone who is already too close.",
+    "zh": "守住栈桥一百八十秒，直到撤离小艇到达，并击倒八名敌人。今晚敌人进攻时绝不撤退。不要离开栈桥：让他们从地峡过来，听木板上的脚步声，那会暴露已经靠得太近的人。"
    },
    "hora": "noche",
    "clima": "tormenta",
    "capitulo": {
     "es": "Noche 5",
-    "en": "Night 5"
+    "en": "Night 5",
+    "zh": "第5夜"
    },
    "narracion_inicio": {
     "es": "Tormenta. Las olas revientan contra las rocas de la isla con golpes que se sienten en el pecho. Los truenos ruedan sobre el mar, y entre trueno y trueno zumba la lámpara del faro, que gira y gira sin que nadie la cuide.\nEl embarcadero cruje bajo las botas. Es estrecho, resbaladizo y huele a algas. Allí llegarán las lanchas.\n«Tres minutos», grita Pike por encima del viento. «Las lanchas vienen en tres minutos.»\n«Tres minutos», repite Russo. «Puedo aguantar la respiración tres minutos. Bueno, casi.»\nBrandt ha instalado su botiquín en la casa del farero. Kettering coloca a Russo en la punta del embarcadero y a Pike detrás de él, con la radio y la campana.\nAl otro lado del istmo se oyen motores, puertas, órdenes. Esta noche no va a haber patrullas cansadas. Esta noche vienen todos, y no piensan retirarse.\nKettering se sube el cuello del abrigo.\n«Última noche, muchachos. Hasta que oigamos las lanchas, nadie se mueve del embarcadero.»\nSuena la campana.",
-    "en": "Storm. Waves burst against the island rocks with blows you can feel in your chest. Thunder rolls over the sea, and between the claps the lighthouse lamp hums, turning and turning with no one to tend it.\nThe jetty creaks under their boots. It is narrow, slippery and smells of seaweed. That is where the boats will come in.\n“Three minutes,” Pike shouts over the wind. “The boats are three minutes out.”\n“Three minutes,” Russo repeats. “I can hold my breath for three minutes. Well, nearly.”\nBrandt has set up his kit in the keeper's house. Kettering puts Russo at the end of the jetty and Pike behind him, with the radio and the bell.\nAcross the causeway come engines, doors, orders. Tonight there will be no tired patrols. Tonight they are all coming, and they don't intend to fall back.\nKettering turns up his collar.\n“Last night, boys. Until we hear those boats, nobody leaves the jetty.”\nThe bell rings."
+    "en": "Storm. Waves burst against the island rocks with blows you can feel in your chest. Thunder rolls over the sea, and between the claps the lighthouse lamp hums, turning and turning with no one to tend it.\nThe jetty creaks under their boots. It is narrow, slippery and smells of seaweed. That is where the boats will come in.\n“Three minutes,” Pike shouts over the wind. “The boats are three minutes out.”\n“Three minutes,” Russo repeats. “I can hold my breath for three minutes. Well, nearly.”\nBrandt has set up his kit in the keeper's house. Kettering puts Russo at the end of the jetty and Pike behind him, with the radio and the bell.\nAcross the causeway come engines, doors, orders. Tonight there will be no tired patrols. Tonight they are all coming, and they don't intend to fall back.\nKettering turns up his collar.\n“Last night, boys. Until we hear those boats, nobody leaves the jetty.”\nThe bell rings.",
+    "zh": "风暴。海浪拍碎在岛礁上，震动直透胸口。雷声在海面上滚动，雷声之间，灯塔的灯嗡嗡转动，转了又转，无人照看。\n栈桥在靴子下嘎吱作响。它狭窄、湿滑，带着海藻的气味。小艇会到这里。\n“三分钟，”派克迎着风喊。“小艇三分钟后到。”\n“三分钟，”鲁索重复。“我能憋气三分钟。差不多吧。”\n布兰特把急救箱安置在守塔人小屋里。凯特林把鲁索放在栈桥末端，派克带着电台和钟守在他身后。\n地峡另一边传来发动机、车门和命令声。今晚不会有疲惫的巡逻队。今晚他们全体出动，而且不打算撤退。\n凯特林竖起大衣领子。\n“最后一夜，弟兄们。听到小艇之前，谁都不许离开栈桥。”\n钟响了。"
    },
    "narracion_fin": {
     "es": "Primero es solo un zumbido entre los truenos. Luego, un rugido de motores que crece y crece. Las lanchas llegan al embarcadero golpeando la madera, y una voz grita desde la proa: «¡Arriba, deprisa!»\nRusso sube el primero, con la ametralladora en brazos. Brandt ayuda a Pike, que no suelta la campana. Kettering sube el último, como siempre.\nLa lancha da la vuelta. El faro gira a su espalda, iluminando una isla que ya no tiene que defender nadie.",
-    "en": "At first it's just a hum between the thunderclaps. Then a roar of engines that grows and grows. The boats bump against the jetty, and a voice shouts from the bow: “Get aboard, quickly!”\nRusso climbs in first, cradling the machine gun. Brandt helps Pike, who won't let go of the bell. Kettering boards last, as always.\nThe boat swings round. Behind them the lighthouse turns, lighting up an island that nobody has to defend any more."
+    "en": "At first it's just a hum between the thunderclaps. Then a roar of engines that grows and grows. The boats bump against the jetty, and a voice shouts from the bow: “Get aboard, quickly!”\nRusso climbs in first, cradling the machine gun. Brandt helps Pike, who won't let go of the bell. Kettering boards last, as always.\nThe boat swings round. Behind them the lighthouse turns, lighting up an island that nobody has to defend any more.",
+    "zh": "起初只是雷声中的一阵嗡鸣。接着，发动机的咆哮越来越响。小艇撞着木栈桥靠上来，船头有人喊：“上来，快！”\n鲁索第一个上船，抱着机枪。布兰特扶着派克，派克不肯放下钟。凯特林像往常一样最后一个上船。\n小艇调头。灯塔在他身后转动，照亮一座再也无需任何人防守的岛。"
    }
   }
  ]

@@ -12,6 +12,11 @@
     "term": "Wave",
     "definition": "An enemy attack that arrives all at once, with many soldiers together, followed by a lull before the next one.",
     "example": "Between waves, pick up ammunition and get back to your position before the bell rings."
+   },
+   "zh": {
+    "termino": "波次",
+    "definicion": "一波同时涌来大量士兵的敌军进攻，之后有一段间歇，然后才是下一波。",
+    "ejemplo": "波次之间，捡起弹药，在钟响前回到阵地。"
    }
   },
   {
@@ -25,6 +30,11 @@
     "term": "Watch",
     "definition": "The time when one soldier keeps watch while the others rest. At night, the sentry listens more than he looks.",
     "example": "In «First Watch» the platoon holds its first turn at the silo."
+   },
+   "zh": {
+    "termino": "岗哨",
+    "definicion": "一名士兵警戒、其他人休息的时间。夜里，哨兵更多靠听而不是看。",
+    "ejemplo": "在“第一班岗”中，小队在筒仓熬过第一班岗。"
    }
   },
   {
@@ -38,6 +48,11 @@
     "term": "Fallback position",
     "definition": "A place prepared behind the main one to fall back to if it falls, without having to run across open ground.",
     "example": "If you lose the fort gate, the fallback position is the parade ground."
+   },
+   "zh": {
+    "termino": "预备阵地",
+    "definicion": "主阵地后方准备好的位置，主阵地失守时可退到那里，不必逃向开阔地。",
+    "ejemplo": "如果丢了堡垒大门，预备阵地就是阅兵场。"
    }
   },
   {
@@ -51,6 +66,11 @@
     "term": "Tin-can wire",
     "definition": "A wire strung in front of the position with empty tins hanging from it: if someone touches it at night, it rattles and gives the enemy away.",
     "example": "When you hear the tins on the wire, the assault is a few metres away."
+   },
+   "zh": {
+    "termino": "罐头铁丝网",
+    "definicion": "阵地前拉起的铁丝，挂着空罐头；夜里有人碰到就会响，暴露敌人。",
+    "ejemplo": "听到铁丝上的罐头响，突击队离你只有几米了。"
    }
   }
  ]

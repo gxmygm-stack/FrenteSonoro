@@ -1,0 +1,166 @@
+最后战壕：波次生存
+《声音前线》示例模组。版本 1.1。作者：Frente Sonoro（示例模组）。
+许可：数据、文本、声音和音乐均为 CC BY 4.0，全部为本模组生成。
+若使用 Phonon 模型生成语音，语音为 CC BY-NC 4.0，仅限非商业使用。
+需要《声音前线》1.4.0 或更高版本。
+
+
+为什么默认关闭
+
+本模组会改动影响所有对局的内容，而不只是它自己的对局：
+- 把所有军队手枪类武器的备用弹药翻倍；
+- 在 combate_intenso 和 combate_tension 情境中，它的战斗音乐“替换”内置音乐（“musica”: “sustituir”）；
+- 它的波次音效会替换所有任务中“新目标”“目标完成”和“票数不足”的提示音。
+因此它带有“activo_por_defecto”: false。此外，游戏测试要求每个启用的战役至少有七个任务，而《五夜》只有五个：模组启用时该测试无法通过。
+要游玩，请在“模组”菜单中启用并重新打开游戏。要回到普通游戏，同样停用它。
+
+
+内容
+
+一个只用数据、不改代码做成的街机模式：顶住一波比一波凶狠的敌人。
+
+- 四张 500 到 600 米的小型封闭地图，每张三个阵地：
+  山丘堡垒、筒仓农场、十字路口教堂（带钟楼）和灯塔岛。
+- 八个递进的独立任务（在“任务”中），从“第一班岗”到“最后战壕”。
+  每个任务需要坚守更久、击倒更多敌人，敌方士兵也更多。
+  最后两个使用新的“人海”智能。
+- 一个短战役《五夜》，配轻量旁白：一支孤立的小队一边向海边撤退，一边坚守五个夜晚。
+- 新的“人海”智能等级：反应快、缺少谨慎、极具攻击性，且绝不撤退。
+- 平衡改动：备用弹药翻倍，弹药箱更慷慨。
+- 四首节奏更强、更有力的战斗音乐。
+- 八种新音效：波次钟声、倒计时、波次结束警报、伞降弹药箱、敌方冲锋哨、照明弹、铁丝罐头和沙袋。
+- 九句新语音及英语翻译。
+
+
+制作方法，逐文件说明
+
+全部内容位于 data\mods\ultima_trinchera。没有改动任何内置内容：游戏启动时会把模组内容叠加在原有内容之上。
+制作顺序如下。
+
+1. 清单：mod.json
+
+包含 "activo_por_defecto": false（原因见上）和 "musica": "sustituir"。
+使用“sustituir”时，模组提供曲目的情境（combate_intenso 和 combate_tension）只播放模组音乐。
+其他情境（菜单、潜行、胜利……）仍播放内置音乐。
+
+2. 平衡：datos\armas.json
+
+本文件演示如何修改已有武器：只写它的标识符和要改的字段。
+例如 "kar98k": {"reserva": 80} 保持 Kar98k 其他一切不变，只给它 80 发备用弹药。
+该文件由一个遍历 data\datos\armas.json 的脚本生成：
+- 手枪类武器（步枪、卡宾枪、冲锋枪、机枪、支援机枪、精确步枪、手枪和霰弹枪），无论通用还是各军队专用，备用弹药均为内置值的两倍；
+- 迫击炮和反坦克武器增加一半；
+- "granada": {"reserva": 4}；
+- "abastecimiento"（军医的弹药箱）为 "potencia": 2，声音改为伞降箱子："sonido": "caja_municion_paracaidas"。
+
+3. 智能：datos\ia.json
+
+在“dificultad”表中加入“人海”等级，包含完整等级的全部数值，与内置等级相同：
+- reaccion_s 0.4：反应迅速；
+- agresividad 1.0、prudencia 0.05：几乎不找掩体就推进；
+- moral_base 1.0、umbral_retirada 0.0：绝不撤退；
+- 枪法（error_minimo_grados 1.1、intervalo_impacto_s 1.0）为普通士兵水平，以保证公平；
+- proporcion_bots 1.3：士兵数量多三分之一。
+还加入 "niveles_juego": {"horda": "horda"}。
+任务中写 "dificultad": "horda" 即可使用。注意：该任务双方都会使用此等级。
+各军队的条令仍会叠加其上，与内置等级相同。
+
+4. 地图：mapas\*.json
+
+四张 500 到 600 米的地图，带 "historico": false，“orden”为 310 到 313，三个旗帜，
+并且 "aviacion"、"armada" 和 "blindados" 均为 false：没有飞机、军舰或坦克。
+新增的是“vehiculos”列表。若地图带有列表形式的 "vehiculos"，生成器只放置这些载具，不放其他。
+每张地图生成一次后，移除基地的火炮和防空炮，只保留旗帜处的机枪巢，岛上保留小艇。每辆载具带通用类型、阵营和位置。
+十字路口教堂有带钟楼的教堂：防守类任务把它用作狙击位。
+要让地图成为岛屿，使用“puerto”生物群系：海在一侧，其余由地图边界封闭。
+“islas”生物群系会把 A 方基地放在航空母舰上。
+
+5. 独立任务：misiones\*.json
+
+一个脚本为每个任务调用游戏的任务生成器：
+    juego.simulacion.generador_misiones.generar(ficha_del_mapa, plantilla, "A", dificultad, semilla, bots, 150, nombre)
+使用 supervivencia、defensa、francotirador（从钟楼压制）和 evacuación 模板，
+难度为 facil、normal、dificil 和 horda。
+然后逐个手动调整 JSON：
+- 增加 sobrevivir、defender 和 contener 目标的“segundos”；
+- 增加 eliminar 和 contener 目标的“cantidad”；
+- 增加“bots”中的敌军士兵：从第一关的 12 人到最后一关的 32 人；
+- 前几关增加玩家的“tickets”；
+- 添加目标：第 7 关先爬上钟楼并压制十五名进攻者；
+  第 8 关先守住灯塔五分钟；
+- 每关设置 "hora": "noche" 和自写“briefing”。
+“contener”目标包含以下字段：“cantidad”（你必须取得的击杀数）、“oleada”（每波出场的进攻者人数）、
+“cada”（波次间隔秒数）和“segundos”（最长时间）。
+
+6. 战役：fuentes\campanas_ultima_trinchera.json 和 campanas\cinco_noches.json
+
+双语剧本遵循 docs\guia_guion_campanas.md。第五夜使用 "dificultad": "horda"。
+用以下命令构建：
+    .venv\Scripts\python.exe herramientas\crear_campanas.py --mod data\mods\ultima_trinchera
+注意：该工具会在已启用的模组中查找地图。
+由于本模组默认关闭，构建前必须先启用（在“模组”菜单中，或临时把 mod.json 的
+"activo_por_defecto" 改为 true），完成后再恢复原状。
+
+7. 音效：sonidos\catalogo.json 和 sonidos\*.ogg
+
+八个新键名，带扩展声音生成器的配方和回退声音：
+campana_oleada、cuenta_atras、sirena_fin_oleada、caja_municion_paracaidas、silbato_oleada、bengala_iluminacion、latas_alambre 和 sacos_terreros。
+用以下命令生成：
+    D:\Antigravity\GeneradorSonidosExtendidos\.venv\Scripts\python.exe herramientas\generar_sonidos.py --generador D:\Antigravity\GeneradorSonidosExtendidos --catalogo data\mods\ultima_trinchera\sonidos\catalogo.json --salida data\mods\ultima_trinchera\sonidos
+此外，模组还演示如何替换内置音效：只需在 sonidos\ 中放入同名键的文件。
+- mision_objetivo.ogg 是 campana_oleada.ogg 的副本：每个新目标（这里就是新一波）都用钟声提示。
+- mision_hecho.ogg 是 sirena_fin_oleada.ogg 的副本：完成目标时响起来警报。
+- tickets_bajos.ogg 是 cuenta_atras.ogg 的副本。
+模组音效优先于内置音效，除非玩家使用的声音包包含该键名。
+
+8. 音乐：musica\partituras\*.json 和 musica\combate_intenso、musica\combate_tension
+
+四份使用 pieza_json 步骤的乐谱（herramientas\generar_musica.py）：
+- combate_intenso_trinchera_01：G 小调，150 拍/分，四分音符底鼓与奔驰节奏；
+- combate_intenso_trinchera_02：E 弗里几亚调，160 拍/分，不间断的十六分音符；
+- combate_tension_trinchera_01：D 小调，120 拍/分，弦乐“时钟”；
+- combate_tension_trinchera_02：C 小调，126 拍/分。
+用以下命令生成：
+    .venv\Scripts\python.exe herramientas\generar_musica.py --mod data\mods\ultima_trinchera
+
+9. 语音：voces\frases.json
+
+九句新的西班牙语和英语语句：波次、弹药、侧翼和照明弹提示。
+录音尚未提供：将用 herramientas\generar_voces.py --mod data\mods\ultima_trinchera 生成。
+这些语句进入模组语音库：内置游戏还不会主动说出它们。
+
+10. 翻译：idiomas\en\textos.json
+
+把地图和地点、任务、音效、模组清单的名称与描述，以及“horda”（horde）译成英语。
+
+
+游玩建议
+
+选择有墙的阵地，注意听：钟声提示每一波开始，警报提示结束。
+军医会分发弹药：他的箱子听起来像伞降的弹药箱。
+在教堂里爬上钟楼：从上面能听到进攻者沿四条公路接近。
+
+
+1.4.0 新内容
+
+模组 1.1 版使用了《声音前线》1.4.0 的一些新系统，全部基于 JSON。它使用内置军队，因此不改变任何人的指挥官或军衔：只在自己的地图和联网游戏中添加内容。
+
+包含：
+- 四张地图上带名称和描述的“区域”（进入时以及按 Shift+L 时播报）：筒仓、谷仓和农舍；十字路口、教堂和墓地；堡垒大门、阅兵场和主楼；栈桥、守塔人小屋和灯塔。每张地图还有一个新地点：杏树林、路边沟、北墙和海角礁石。
+- 每张地图一个秘密地点：筒仓上的刻痕、钟绳、主楼铭文和守塔人日志。地点均为虚构，因此地图没有纪念日。
+- 四张地图的动态天气：农场有雾，教堂有雨，堡垒和灯塔岛有风。
+- 一个串联行动“向海”：《五夜》中小队四天的撤退，从筒仓农场到灯塔岛。进攻方（行动的 A 方）是敌人，在四张地图上都是第二队，因此每个阶段都带“invertir”: true。你可以扮演双方。敌方增援是突击连的迫击炮，以冲锋哨宣告；小队增援是照明弹和失踪营的迫击炮火力。
+- 一个服务器规则集“最后战壕”：仅步兵、重生缓慢、无视觉地图。
+- 军事术语表四个新词条：波次、岗哨、预备阵地和罐头铁丝网。
+由于模组默认关闭，只有在“模组”菜单中启用后才会出现这些内容。
+
+制作方法：
+- mapas\*.json：“zonas”（没有“x”“y”的区域描述同名旗帜；带“x”“y”“radio”和“ambiente”的是新地点）、“secretos”（[{"tipo": "lugar", "cerca": "El silo", "nombre": "...", "texto": "..."}]：生成器把它放在该旗帜附近）和“clima”（{"dinamico": true, "inicial": "niebla", "estados": {"niebla": 3, "lluvia": 2, "despejado": 1}}，数字表示各状态出现的概率）。
+- operaciones\ut_hacia_el_mar.json：“id”“orden”“nombre”“guerra”“descripcion”“narracion”“tickets”“batallones”“fases”（每个阶段含“mapa”“nombre”“narracion”“hora”“clima”和“invertir”）、A/B 的“refuerzos”（含“sonido”：silbato_oleada 和 bengala_iluminacion，本模组的键名；“alfombra”: false 表示弹着点分散在目标周围；“impactos”和“duracion_s”）、“final_A”“final_B”和“bandos”。在“行动”菜单中游玩。
+- datos\reglas.json：“conjuntos”，其中 ut_ultima_trinchera 规则集带双语名称和描述、“vehiculos”: "solo_infanteria"、“reaparicion”: 25 和“ayudas”: {"mapa_visual": false}。未写出的内容取自内置“estandar”规则集。
+- datos\glosario.json：“terminos”，每个带“id”以及西班牙语（“termino”“definicion”“ejemplo”）和英语（“term”“definition”“example”）文本。
+区域、秘密地点和行动的新西班牙语文本在 idiomas\en\textos.json 中有英语翻译。没有新音效或语音。
+
+1.4.2 起的音乐
+
+本模组当前播放的音乐曲目（文件名以 _flow 结尾）根据项目提示词（adjuntos\musica\PROMPTS_MUSICA.md）用 Google Flow Music 生成，并用 herramientas\importar_musica.py 处理。按项目内容许可 CC BY-NC-SA 4.0（非商业使用）分发。musica\partituras 中的乐谱仍保留，作为编写模组音乐的示例，并可用 herramientas\generar_musica.py 重现合成版本。

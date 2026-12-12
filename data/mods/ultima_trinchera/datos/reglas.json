@@ -5,11 +5,13 @@
    "orden": 31,
    "nombre": {
     "es": "La última trinchera",
-    "en": "The last trench"
+    "en": "The last trench",
+    "zh": "最后战壕"
    },
    "descripcion": {
     "es": "Solo infantería, reaparición lenta y sin mapa visual: cada baja pesa y hay que defender juntos.",
-    "en": "Infantry only, slow respawn and no visual map: every casualty counts and you have to defend together."
+    "en": "Infantry only, slow respawn and no visual map: every casualty counts and you have to defend together.",
+    "zh": "仅步兵，重生缓慢，无视觉地图：每次阵亡都很重要，必须一起防守。"
    },
    "vehiculos": "solo_infanteria",
    "fuego_amigo": false,

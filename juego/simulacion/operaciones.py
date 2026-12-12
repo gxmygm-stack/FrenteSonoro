@@ -216,7 +216,7 @@ class Refuerzo:
 		llegada = float(r.get("llegada_s", 20))
 		otro = "B" if eq == "A" else "A"
 		sim.tickets[eq] = sim.tickets.get(eq, 0) + int(r.get("tickets", 10))
-		self.f.a_todos("refuerzo_llega", equipo=eq, tipo_refuerzo=tipo, nombre=r.get("nombre", ""), segundos=llegada,
+		self.f.a_todos("refuerzo_llega", equipo=eq, tipo_refuerzo=tipo, nombre=tr(r.get("nombre", "")), segundos=llegada,
 					   sonido=str(r.get("sonido") or self.SONIDOS.get(tipo, "refuerzo_bombarderos")))
 		# Blanco: la bandera enemiga más cercana a las propias (o la base enemiga).
 		propias = [b["pos"] for b in sim.banderas if b["dueño"] == eq] or [sim.mapa.bases.get(eq, {}).get("pos", [sim.mapa.tamano / 2] * 2)]
