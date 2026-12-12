@@ -155,6 +155,13 @@ def menu_pausa(app, juego) -> None:
 				  tr("Recorre el mapa con las flechas sin moverte, para saber dónde está cada cosa.")),
 		   Opcion(tr("Opciones"), lambda: menu_opciones(app), tr("Todas las opciones del juego; los cambios se notan al volver a la partida.")),
 		   Opcion(tr("Abandonar la partida"), abandonar, tr("Sale de la partida y vuelve al menú. Pregunta antes."))]
+	if getattr(juego, "tutorial", None) is not None:
+		from . import tutoriales
+
+		def a_la_lista():
+			confirmar(app, tr("¿Volver a la lista de tutoriales? Este tutorial volverá a empezar desde el principio si lo eliges otra vez."),
+					  lambda: (app.quitar(m), tutoriales.volver_a_la_lista(juego)))
+		ops.insert(len(ops) - 1, Opcion(tr("Volver a los tutoriales"), a_la_lista, tr("Sale de este tutorial y vuelve a la lista de tutoriales. Pregunta antes.")))
 	titulo = tr("Pausa") if not getattr(juego.f, "en_red", False) else tr("Menú de la partida (la partida en red sigue)")
 	m = Menu(app, titulo, ops, al_escape=continuar, con_volver=False)
 	app.poner(m)

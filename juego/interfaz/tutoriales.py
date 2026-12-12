@@ -479,12 +479,52 @@ class Tutorial:
 				hechos.add(self.d["id"])
 				p["tutoriales_hechos"] = sorted(hechos)
 				j.cfg.poner("perfil", p)
-				sig = siguiente(self.d["id"])
-				extra = tr(" El siguiente es el {i}: «{n}».").format(i=TUTORIALES.index(sig) + 1, n=tr(sig["nombre"])) if sig else ""
-				j.app.voz.decir(tr("¡Tutorial completado: {n}! Puedes seguir practicando o salir con Escape.").format(n=tr(self.d["nombre"])) + extra, False, 3, 30)
+				menu_final(j, self.d, hechos)
 			else:
 				self._dicho = False
 				self.ejes.clear()
+
+
+def menu_final(j, d: dict, hechos: set) -> None:
+	"""Al completar un tutorial: pasar al siguiente, seguir practicando aquí o volver a la lista. Al completar el último,
+	la enhorabuena (foro, 1.4.7: antes solo se decía cuál era el siguiente y había que salir a buscarlo)."""
+	from .menus import Menu, Opcion
+	app = j.app
+	sig = siguiente(d["id"])
+
+	def practicar():
+		app.quitar(m)
+		app.voz.decir(tr("Sigue practicando. Escape abre el menú de pausa, con «Volver a los tutoriales»."), True, 3)
+
+	ops = []
+	if sig is not None:
+		titulo_menu = tr("¡Tutorial completado: {n}!").format(n=tr(d["nombre"]))
+		ops.append(Opcion(tr("Pasar al siguiente: {t}").format(t=titulo(sig)), lambda: pasar_a(j, sig), tr(sig["descripcion"])))
+	else:
+		todos = all(t["id"] in hechos for t in TUTORIALES)
+		titulo_menu = (tr("¡Enhorabuena! Has completado los {n} tutoriales: ya sabes manejarlo todo, a pie, en tierra, en el aire y en el mar. Ahora, a la batalla.").format(n=len(TUTORIALES))
+					   if todos else tr("¡Tutorial completado: {n}! Era el último. Te quedan otros por hacer: en la lista se ve cuáles están hechos.").format(n=tr(d["nombre"])))
+	ops.append(Opcion(tr("Seguir practicando aquí"), practicar, tr("Te quedas en este campo, sin instrucciones, para practicar lo que quieras.")))
+	ops.append(Opcion(tr("Volver a los tutoriales"), lambda: volver_a_la_lista(j), tr("Sale de aquí y vuelve a la lista de tutoriales, con los hechos marcados.")))
+	if sig is None:
+		ops.append(Opcion(tr("Ir al menú principal"), lambda: j.salir_partida(), tr("Sale al menú principal para jugar una batalla, una campaña o en red.")))
+	m = Menu(app, titulo_menu, ops, al_escape=practicar, con_volver=False)
+	app.poner(m)
+
+
+def volver_a_la_lista(j) -> None:
+	from .pantallas import MenuTutoriales
+	app = j.app
+	j.salir_partida()
+	app.poner(MenuTutoriales(app))
+
+
+def pasar_a(j, definicion: dict) -> None:
+	from .pantallas import MenuTutoriales
+	app = j.app
+	j.salir_partida()
+	app.poner(MenuTutoriales(app))              # al acabar o salir del siguiente, se vuelve a la lista
+	iniciar(app, definicion)
 
 
 def siguiente(tid: str) -> dict | None:

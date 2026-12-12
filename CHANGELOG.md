@@ -24,6 +24,8 @@ Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue
 - Un mensaje que cortas tú pulsando una tecla ya no se repite después: al pulsar la Q nada más oír «Pulsa la Q», la instrucción volvía a sonar aunque ya la hubieras cumplido. Solo se repite lo que corta una emergencia del juego («¡Granada!»), y una vez como mucho: el rumbo que se dice al girar con las flechas cortaba el paso 1 y lo volvía a poner en cola con cada flecha. Y al cumplir un paso del tutorial, su instrucción se retira de la cola si aún no se había dicho (Voz.retirar).
 - El radar automático (Opciones, Avisos; el perfil «Primera vez» lo pone cada 20 segundos) calla si no hay nadie (antes repetía «Sin contactos» cada vez), espera su turno sin cortar lo que se está diciendo y no suena en los tutoriales.
 
+- Al completar un tutorial se abre un menú: pasar al siguiente, seguir practicando ahí o volver a la lista de tutoriales (con los hechos marcados). El último da la enhorabuena si están todos hechos y ofrece ir al menú principal (tutoriales.menu_final). En la pausa de un tutorial, «Volver a los tutoriales» encima de «Abandonar la partida». Pruebas en pruebas/test_147_fin_tutorial.py.
+
 ### Granadas como las de verdad (foro: Def-Leppard)
 
 Datos del manual de granadas del Ejército de EE. UU. (FM 3-23.30) y de las fichas de cada modelo.
