@@ -9,7 +9,7 @@ protected `.fsd` files. Seven small `.py` modules fix names that the original co
 
 | Area | Chinese |
 | --- | --- |
-| Base UI catalogue (`data/idiomas/zh/textos.json`) | 4,876 of 4,876 entries |
+| Base UI catalogue (`data/idiomas/zh/textos.json`) | 4,877 of 4,877 entries |
 | Ten bundled mods' UI catalogues | 2,108 entries, 100 % of each mod's English catalogue |
 | Base campaigns (`data/campanas/*.json`) | 13 of 13, 740 nodes |
 | Mod campaigns | 9 of 9, 387 nodes (22 campaigns in total, 1,127 nodes) |
@@ -21,7 +21,7 @@ protected `.fsd` files. Seven small `.py` modules fix names that the original co
 | Developer guides | `docs/mods_zh.md`, `docs/packs_zh.md`, `docs/traducir_zh.md` |
 | Player/developer docs | `README_zh.md`, `LEEME_zh.txt`, `CHANGELOG_zh.md`, folder guides, `docs/HELP_zh.md` |
 
-Totals: **6,984 UI/data catalogue entries** (4,876 base + 2,108 mod), **196 voice-line strings**, **22 campaigns /
+Totals: **6,985 UI/data catalogue entries** (4,877 base + 2,108 mod), **196 voice-line strings**, **22 campaigns /
 1,127 nodes**, **7 manuals**, **94 maps**, **36 standalone missions**, **27 operations**.
 
 The ten mods and their key counts:
@@ -124,8 +124,8 @@ and the language is discovered because the folder contains `textos.json`.
 
 ## Verification performed
 
-- `python herramientas/i18n.py comprobar --idioma zh` → `4876 textos, 0 sin traducir, 0 con huecos mal.`
-- Extra QC: 4,876/4,876 base keys present, no empty values, no duplicate ids, and the `{…}` plus `%s`/`%(…)s`
+- `python herramientas/i18n.py comprobar --idioma zh` → `4877 textos, 0 sin traducir, 0 con huecos mal.`
+- Extra QC: 4,877/4,877 base keys present, no empty values, no duplicate ids, and the `{…}` plus `%s`/`%(…)s`
   token sets identical to the Spanish source for every entry.
 - Base campaigns: 13/13 files, 740/740 nodes carry a non-empty `"zh"`.
 - Mod catalogues: 2,108 entries; every English key is covered, and the extra keys are intentional names that only
