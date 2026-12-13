@@ -43,7 +43,7 @@ Versión 1.2.0: 174 entradas; 20 sintéticas y 154 sustituibles con packs. Las d
 
 Los mods pueden traer también packs completos en `data/mods/<id>/packs/<pack>/`: salen en la lista de packs de Opciones junto a los de `data/sonidos/packs`. El mod de ejemplo «Sonido de época» trae el pack `archivo_1940` (las grabaciones reales filtradas como un noticiario de los años cuarenta).
 
-Al cambiar de pack en Opciones, el banco se recarga en el momento.
+Al cambiar de pack, la ecualización o su fuerza en Opciones (y, con el motor estéreo, los agudos de cada oído), el banco se recarga en segundo plano desde la 1.4.8 (`Banco.recargar`): unos hilos de trabajo leen, decodifican y ecualizan, y el hilo principal instala las claves poco a poco, cada una con todas sus tomas de golpe. La voz avisa al empezar, cada 25 % si dura más de un segundo y al acabar. Los bucles que ya suenan siguen con su búfer anterior hasta que vuelven a empezar. Cada toma de un disparo debe ser un solo disparo: el juego hace sonar una toma por disparo, a la cadencia del arma.
 
 ### Formato de un pack
 

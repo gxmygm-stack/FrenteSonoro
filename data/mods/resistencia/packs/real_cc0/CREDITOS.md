@@ -11,8 +11,8 @@ Todas proceden de Freesound (freesound.org) y su página indica la licencia Crea
 - Autor: Franki-01234
 - Página: https://freesound.org/people/Franki-01234/sounds/201672/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 0,15, 1,32 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+0,43 dB, pico a -3,92 dBFS).
-- Nota: No hay grabación CC0 del Błyskawica. Tomas 1 y 2: ráfagas reales de MP5 (9 mm, con fogueo, en la calle); toma 3: ráfaga de Thompson (.45) de un archivo de época.
+- Cambios: recortado desde el segundo 1,65, 0,64 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+3,34 dB, pico a -1,50 dBFS).
+- Nota: No hay grabación CC0 del Błyskawica; se usa el último disparo de una ráfaga real de MP5 (9 mm, con fogueo, en la calle).
 
 ## disparo_escopeta_caza_res.ogg
 
@@ -37,32 +37,12 @@ Todas proceden de Freesound (freesound.org) y su página indica la licencia Crea
 ## disparo_zb26_res.ogg
 
 - Clave: disparo_zb26_res (Disparo del ZB 26: ritmo regular y preciso, como el del Bren.)
-- Original: S20-23 distant sound of a Bren machine gun.wav
-- Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/675591/
+- Original: short burst from a light machine gun
+- Autor: barryshamir
+- Página: https://freesound.org/people/barryshamir/sounds/834247/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 0,05, 1,50 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+9,62 dB, pico a -1,50 dBFS).
-- Nota: Ráfagas de un Bren lejano (el Bren es el descendiente directo del ZB 26), de un archivo de época.
-
-## disparo_zb26_res__2.ogg
-
-- Clave: disparo_zb26_res (Disparo del ZB 26: ritmo regular y preciso, como el del Bren.)
-- Original: S20-23 distant sound of a Bren machine gun.wav
-- Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/675591/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 5,85, 1,45 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+9,21 dB, pico a -2,37 dBFS).
-- Nota: Ráfagas de un Bren lejano (el Bren es el descendiente directo del ZB 26), de un archivo de época.
-
-## disparo_zb26_res__3.ogg
-
-- Clave: disparo_zb26_res (Disparo del ZB 26: ritmo regular y preciso, como el del Bren.)
-- Original: S20-23 distant sound of a Bren machine gun.wav
-- Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/675591/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 11,70, 1,43 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+5,40 dB, pico a -2,93 dBFS).
-- Nota: Ráfagas de un Bren lejano (el Bren es el descendiente directo del ZB 26), de un archivo de época.
+- Cambios: recortado desde el segundo 1,06, 1,00 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+25,90 dB, pico a -1,50 dBFS).
+- Nota: La única grabación CC0 de una Bren está tomada tan lejos que sus tiros se funden; se usa una ametralladora ligera real grabada de cerca (su autor no dice el modelo): el último disparo de una ráfaga corta; no es el ZB 26.
 
 ## radio_clandestina_res.ogg
 

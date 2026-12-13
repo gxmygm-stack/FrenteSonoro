@@ -10,14 +10,18 @@
 from __future__ import annotations
 
 import json
+import os
+import queue
 import random
+import threading
+import time
 
 import numpy as np
 
 from ..nucleo import registro, rutas
 from ..nucleo.cifrado import existe, leer_json
 from ..nucleo.i18n import tr
-from .motor import SR, MotorAudio, leer_en_paralelo
+from .motor import SR, MotorAudio, cargar_archivo
 
 log = registro.log("sonidos")
 EXTENSIONES = (".ogg", ".wav", ".flac", ".mp3")
@@ -278,7 +282,88 @@ def es_arma(clave: str) -> bool:
 	return clave != "disparo_lejano" and (clave in SUELTAS_ARMA or clave.startswith(PREFIJOS_ARMA + ("cerrojo_", "vacio_")))
 
 
+class _Indice:
+	"""Los archivos de sonido de una carpeta, leída una sola vez con os.scandir (1.4.9). Sustituye a un exists() por
+	extensión y un glob() por clave: con 877 claves y varias carpetas eran miles de consultas al disco en cada carga.
+	Devuelve lo mismo que antes, sin distinguir mayúsculas y minúsculas, como Windows."""
+
+	def __init__(self, carpeta):
+		self.carpeta = carpeta
+		self.exactos: dict = {}        # «nombre.ext» en minúsculas -> ruta
+		self.tomas: dict = {}          # (clave en minúsculas, extensión) -> [(nombre en minúsculas, ruta)] ordenada
+		self.nombres: list = []        # el nombre de cada archivo de sonido, tal cual
+		try:
+			with os.scandir(carpeta) as it:
+				archivos = [e.name for e in it if e.is_file()]
+		except OSError:
+			archivos = []
+		for nombre in archivos:
+			bajo = nombre.lower()
+			raiz, ext = os.path.splitext(bajo)
+			if ext not in EXTENSIONES:
+				continue
+			ruta = carpeta / nombre
+			self.exactos[bajo] = ruta
+			self.nombres.append(nombre)
+			if "__" in raiz:
+				self.tomas.setdefault((raiz.split("__")[0], ext), []).append((bajo, ruta))
+		for lista in self.tomas.values():
+			lista.sort()
+
+	def archivos(self, clave: str) -> list:
+		"""«clave.ext» (la primera extensión que haya) y después las tomas «clave__*.ext», por extensión y en orden."""
+		bajo = clave.lower()
+		out = []
+		for ext in EXTENSIONES:
+			r = self.exactos.get(bajo + ext)
+			if r is not None:
+				out.append(r)
+				break
+		for ext in EXTENSIONES:
+			if "__" in bajo:                       # una clave con «__» (ninguna del catálogo): se busca a mano
+				pre = bajo + "__"
+				out += [r for n, r in sorted(self.exactos.items()) if n.startswith(pre) and n.endswith(ext)]
+			else:
+				out += [r for _n, r in self.tomas.get((bajo, ext), [])]
+		return out
+
+
+class _Carga:
+	"""Una carga de sonidos en marcha (1.4.9). Los hilos de trabajo leen, decodifican y ecualizan cada clave y dejan el
+	resultado en una cola; el hilo principal los pone en el motor poco a poco (Banco.actualizar), unos milisegundos
+	por fotograma, cambiando cada clave con todas sus tomas de golpe."""
+
+	def __init__(self, ident: int, pack: str, ajustes, motivo: str, avisar: bool, hilos: int = 2):
+		self.id = ident
+		self.hilos = hilos
+		self.pack = pack
+		self.ajustes = ajustes
+		self.motivo = motivo
+		self.avisar = avisar
+		self.cancelada = threading.Event()
+		self.cola: queue.Queue = queue.Queue(maxsize=Banco.COLA_MAXIMA)
+		self.plan: dict | None = None
+		self.total = 0                   # claves que hay que repasar (se sabe al acabar el plan)
+		self.hechos = 0
+		self.lista = False               # los hilos han terminado de preparar
+		self.cuarto = 0                  # el último cuarto (25, 50, 75 %) avisado
+		self.t0 = time.perf_counter()
+		# Lo que había al empezar (copias: el hilo de trabajo no mira lo que cambia el principal).
+		self.entradas: dict = {}
+		self.puesto: dict = {}
+		self.variantes: dict = {}
+		self.formas: dict = {}
+		self.claves_estereo: set = set()
+
+
 class Banco:
+	COLA_MAXIMA = 32                     # claves preparadas esperando al hilo principal (acota la memoria)
+	HILOS = 2                            # hilos de trabajo en segundo plano: con más no acaba antes (la FFT no se reparte)
+	#                                      y el juego y la salida de SDL esperan más al GIL (medido: 4 hilos, 7 ms de retraso)
+	HILOS_ARRANQUE = 8                   # al abrir el juego se espera a la carga: ahí sí se leen más archivos a la vez
+	PRESUPUESTO = 0.004                  # segundos por fotograma para poner sonidos en el motor
+	AVISO_PROGRESO_TRAS = 1.0            # los avisos del 25, 50 y 75 % solo si la carga dura más que esto
+
 	def __init__(self, motor: MotorAudio, pack: str = "serie"):
 		self.motor = motor
 		self.pack = pack
@@ -286,130 +371,378 @@ class Banco:
 		self.entradas = {e["clave"]: e for e in catalogo()}
 		self.faltan: list[str] = []
 		self.prestados: list[str] = []
+		self.rutas: dict = {}
 		self.rng = random.Random()
 		self.armas_variadas = False                  # audio.tomas_variadas_armas
+		self.al_avisar = None                        # función(evento, motivo, por_ciento): «inicio», «progreso», «fin»
+		self._formas: dict = {}                      # (fuente, estéreo) -> (muestras sin ecualizar, frecuencia)
+		self._usos: dict = {}                        # (fuente, estéreo) -> cuántas tomas puestas la usan
+		self._puesto: dict = {}                      # toma («clave» o «clave#2») -> ((fuente, estéreo), ajustes)
+		self._tomas_de: dict = {}                    # clave -> {tomas puestas}
+		self._carga: _Carga | None = None
+		self._objetivo = None                        # (pack, ajustes) de la última carga pedida
+		self._n_cargas = 0
 		self.cargar()
 
-	def _archivos(self, carpeta, clave):
-		out = []
-		for ext in EXTENSIONES:
-			p = carpeta / f"{clave}{ext}"
-			if p.exists():
-				out.append(p)
-				break
-		for ext in EXTENSIONES:
-			out += sorted(carpeta.glob(f"{clave}__*{ext}"))
-		return out
+	# ------------------------------------------------------------------ cargar
+	def cargar(self) -> None:
+		"""Carga todo y espera a que acabe (al abrir el juego). Los cambios de pack y de ecualización usan recargar()."""
+		self._empezar("arranque", avisar=False, hilos=self.HILOS_ARRANQUE)
+		self.esperar()
 
-	def _cadena(self, clave: str) -> list[str]:
+	def recargar(self, pack: str | None = None, motivo: str = "pack") -> bool:
+		"""Vuelve a preparar los sonidos en segundo plano, sin congelar el juego: otro pack, otra ecualización u otro
+		ajuste de agudos por oído (motivo «pack», «ecualizacion» u «oido»). Si ya había una carga en marcha, se cancela
+		y empieza esta. False si no hay nada que cambiar."""
+		if pack is not None:
+			self.pack = pack
+		if (self.pack, self._ajustes()) == self._objetivo:
+			return False
+		self._empezar(motivo, avisar=True)
+		return True
+
+	def cargando(self) -> bool:
+		return self._carga is not None
+
+	def progreso(self) -> float:
+		"""De 0 a 1: lo que lleva hecho la carga en marcha (1 si no hay ninguna)."""
+		c = self._carga
+		if c is None:
+			return 1.0
+		return c.hechos / c.total if c.total else 0.0
+
+	def cancelar(self) -> None:
+		c = self._carga
+		if c is not None:
+			c.cancelada.set()
+			self._carga = None
+			self._objetivo = None                    # lo puesto es una mezcla: la próxima recarga no se salta
+
+	def esperar(self, tope: float | None = None) -> bool:
+		"""Pone en el motor todo lo que vaya llegando hasta que acabe la carga (o pase el tope, en segundos)."""
+		c = self._carga
+		t0 = time.perf_counter()
+		while c is not None and self._carga is c:
+			try:
+				item = c.cola.get(timeout=0.05)
+			except queue.Empty:
+				item = None
+			if item is not None:
+				self._instalar(c, item)
+			self.actualizar(None)
+			if tope is not None and time.perf_counter() - t0 > tope:
+				return False
+		return True
+
+	def actualizar(self, presupuesto: float | None = PRESUPUESTO) -> None:
+		"""Una vez por fotograma (App.paso): pone en el motor las claves preparadas, sin pasar del presupuesto."""
+		c = self._carga
+		if c is None:
+			return
+		t0 = time.perf_counter()
+		while self._carga is c:
+			if presupuesto is not None and time.perf_counter() - t0 >= presupuesto:
+				break
+			try:
+				item = c.cola.get_nowait()
+			except queue.Empty:
+				break
+			self._instalar(c, item)
+		if self._carga is not c:
+			return
+		if c.total and c.avisar:
+			cuarto = min(3, c.hechos * 4 // c.total)
+			if cuarto > c.cuarto:
+				c.cuarto = cuarto
+				if time.perf_counter() - c.t0 >= self.AVISO_PROGRESO_TRAS:
+					self._avisar("progreso", c, 25 * cuarto)
+		if c.lista and c.cola.empty():
+			self._terminar(c)
+
+	# ------------------------------------------------------------------ por dentro
+	def _ajustes(self):
+		f = getattr(self.motor, "ajustes_carga", None)
+		return f() if callable(f) else None
+
+	def _avisar(self, evento: str, c: _Carga, por_ciento: int) -> None:
+		if self.al_avisar is not None:
+			try:
+				self.al_avisar(evento, c.motivo, por_ciento)
+			except Exception:
+				log.exception("Fallo al avisar de la carga de sonidos")
+
+	def _empezar(self, motivo: str, avisar: bool, hilos: int | None = None) -> None:
+		self.cancelar()
+		self._n_cargas += 1
+		c = _Carga(self._n_cargas, self.pack, self._ajustes(), motivo, avisar, hilos or self.HILOS)
+		# Las camas de ambiente se quedan en estéreo en el motor OpenAL (se anclan al mundo con sus dos canales).
+		self.motor.claves_estereo = {k for k, e in self.entradas.items() if k.startswith("amb_") and e.get("bucle")
+									 and k not in self.AMBIENTES_SITUADOS}
+		c.claves_estereo = set(self.motor.claves_estereo)
+		c.entradas = self.entradas
+		c.puesto = dict(self._puesto)
+		c.variantes = dict(self.variantes)
+		c.formas = dict(self._formas) if getattr(self.motor, "conservar_formas", False) else {}
+		self._carga = c
+		self._objetivo = (c.pack, c.ajustes)
+		threading.Thread(target=self._trabajar, args=(c,), name="carga-sonidos", daemon=True).start()
+		if avisar:
+			self._avisar("inicio", c, 0)
+
+	def _trabajar(self, c: _Carga) -> None:
+		"""Hilo de trabajo: el plan (qué archivo va con cada clave) y después las claves, en varios hilos."""
+		try:
+			plan = self._planificar(c)
+			c.plan = plan
+			necesarias = {(f, cl in c.claves_estereo) for cl, fs in plan["grupos"] for f in (fs if fs is not None else ["sint:" + cl])}
+			c.formas = {k: v for k, v in c.formas.items() if k in necesarias}     # las demás no hacen falta (memoria)
+			c.total = len(plan["grupos"])
+			pendientes: queue.SimpleQueue = queue.SimpleQueue()
+			for g in plan["grupos"]:
+				pendientes.put(g)
+
+			def obrero():
+				while not c.cancelada.is_set():
+					try:
+						g = pendientes.get_nowait()
+					except queue.Empty:
+						return
+					try:
+						item = self._preparar_grupo(c, g)
+					except Exception:
+						log.exception("No se pudo preparar el sonido %s", g[0])
+						item = self._sustituto(c, g[0])
+					self._entregar(c, item)
+			hilos = [threading.Thread(target=obrero, name="carga-sonidos", daemon=True) for _ in range(max(1, min(c.hilos, os.cpu_count() or 2)))]
+			for h in hilos:
+				h.start()
+			for h in hilos:
+				h.join()
+		except Exception:
+			log.exception("No se pudo preparar la carga de sonidos")
+		finally:
+			c.lista = True
+
+	def _entregar(self, c: _Carga, item) -> None:
+		"""Deja una clave preparada en la cola; si está llena, espera (sin pasar de la memoria acotada) salvo que se cancele."""
+		while not c.cancelada.is_set():
+			try:
+				c.cola.put(item, timeout=0.1)
+				return
+			except queue.Full:
+				continue
+
+	def _planificar(self, c: _Carga) -> dict:
+		"""Qué archivos van con cada clave, sin leer ninguno. No toca el banco: va en el hilo de trabajo."""
+		from ..nucleo import mods
+		serie = rutas.sonidos() / "serie"
+		pack = ruta_pack(c.pack)
+		con_pack = pack is not None and pack.is_dir()
+		mods_sonidos = list(reversed(mods.carpetas("sonidos")))   # el último mod de la lista gana
+		# Un mod puede traer sus sonidos en la versión de un pack (packs/real_cc0/...): con ese pack elegido, ganan
+		# a los sintéticos del mod; con el pack de serie («sonidos generados») suenan los sintéticos.
+		mods_pack = [x for x in reversed(mods.carpetas("packs", c.pack)) if c.pack and c.pack != "serie"
+					 and (pack is None or x.resolve() != pack.resolve())]
+		indices: dict = {}
+
+		def indice(carpeta) -> _Indice:
+			i = indices.get(carpeta)
+			if i is None:
+				i = indices[carpeta] = _Indice(carpeta)
+			return i
+		# Sonidos propios de un arma que trae el pack o un mod sin estar en el catálogo: «cerrojo_mosin_nagant.ogg» suena
+		# como cerrojo solo con el Mosin-Nagant (foro, 1.4.7). Se buscan en cada carga, porque cambian con el pack.
+		entradas = {k: e for k, e in c.entradas.items() if not e.get("_por_arma")}
+		carpetas = [x for x in [pack if con_pack else None, *mods_pack, *mods_sonidos] if x is not None and x.is_dir()]
+		for k in sorted(self._claves_por_arma(carpetas, indice)):
+			if k not in entradas:
+				entradas[k] = {"clave": k, "descripcion": k, "opcional": True, "_por_arma": True}
+		prestados: list = []
+		grupos: list = []
+		for clave in entradas:
+			if c.cancelada.is_set():
+				break
+			if entradas[clave].get("sintetico"):
+				grupos.append((clave, None))
+				continue
+			lista = self._buscar(indice, pack if con_pack else None, mods_pack, mods_sonidos, serie, clave, entradas, prestados)
+			grupos.append((clave, [str(a) for a in lista]))
+		return {"entradas": entradas, "grupos": grupos, "prestados": prestados}
+
+	@staticmethod
+	def _toma(clave: str, i: int) -> str:
+		return clave if i == 0 else f"{clave}#{i + 1}"
+
+	def _preparar_grupo(self, c: _Carga, g) -> tuple:
+		"""Lee, decodifica y ecualiza las tomas de una clave (en un hilo de trabajo). Nada de esto toca el motor."""
+		clave, archivos = g
+		e = c.plan["entradas"].get(clave, {})
+		estereo = clave in c.claves_estereo
+		fuentes = ["sint:" + clave] if archivos is None else archivos
+		# ¿Ya está puesta tal cual (mismo archivo, mismos ajustes)? Entonces no hay nada que hacer.
+		if fuentes and c.variantes.get(clave) == len(fuentes) and all(
+				c.puesto.get(self._toma(clave, i)) == ((f, estereo), c.ajustes) for i, f in enumerate(fuentes)):
+			return ("igual", clave, len(fuentes))
+		forma_de = getattr(self.motor, "forma", None)
+		preparar = getattr(self.motor, "preparar", None)
+		tomas = []
+		for f in fuentes:
+			if c.cancelada.is_set():
+				return ("nada", clave)
+			fs = c.formas.get((f, estereo))
+			if fs is None:
+				if archivos is None:
+					w = sintetizar_navegacion(clave)
+					if w is None:
+						return ("nada", clave)
+					bruto, sr = _i16(w), SR
+				else:
+					r = cargar_archivo(f)
+					if r is None:
+						continue
+					bruto, sr = r
+				fs = (forma_de(clave, bruto, sr) if forma_de else bruto, sr)
+			nombre = self._toma(clave, len(tomas))
+			listo = preparar(nombre, fs[0], fs[1], c.ajustes) if preparar else None
+			tomas.append((nombre, (f, estereo), fs, listo))
+		if not tomas:
+			if e.get("opcional"):
+				return ("vacia", clave)         # voces opcionales: si no hay grabación, no suenan (nada de pitidos)
+			return self._sustituto(c, clave)
+		return ("tomas", clave, tomas)
+
+	def _sustituto(self, c: _Carga, clave: str) -> tuple:
+		"""Falta el archivo de serie (o no se ha podido leer): un sustituto sintetizado, para no quedarse mudo."""
+		e = (c.plan or {}).get("entradas", {}).get(clave) or {"clave": clave}
+		bruto = _i16(sintetizar_sustituto(e))
+		forma_de = getattr(self.motor, "forma", None)
+		preparar = getattr(self.motor, "preparar", None)
+		fs = (forma_de(clave, bruto, SR) if forma_de else bruto, SR)
+		fuente = ("sust:" + clave, clave in c.claves_estereo)
+		return ("tomas", clave, [(clave, fuente, fs, preparar(clave, fs[0], SR, c.ajustes) if preparar else None)])
+
+	def _instalar(self, c: _Carga, item) -> None:
+		"""Hilo principal: pone en el motor todas las tomas de una clave de golpe (y quita las que sobran)."""
+		c.hechos += 1
+		tipo, clave = item[0], item[1]
+		if tipo == "nada":
+			return
+		if tipo == "igual":
+			self.variantes[clave] = item[2]
+			return
+		if tipo == "vacia":
+			for nombre in list(self._tomas_de.get(clave, ())):
+				self._quitar(nombre)
+			self.variantes[clave] = 0
+			return
+		nuevas = set()
+		conservar = getattr(self.motor, "conservar_formas", False)
+		for nombre, fuente, fs, listo in item[2]:
+			if listo is None:
+				self.motor.registrar(nombre, fs[0], fs[1])          # un motor sin preparar() (pruebas)
+			else:
+				self.motor.instalar(nombre, listo)
+			self._apuntar(nombre, (fuente, c.ajustes))
+			if conservar:
+				self._formas[fuente] = fs
+			nuevas.add(nombre)
+		for nombre in list(self._tomas_de.get(clave, ())):
+			if nombre not in nuevas:
+				self._quitar(nombre)                                 # una toma que el pack nuevo no trae
+		self._tomas_de[clave] = nuevas
+		self.variantes[clave] = len(nuevas)
+
+	def _apuntar(self, nombre: str, firma) -> None:
+		viejo = self._puesto.get(nombre)
+		self._puesto[nombre] = firma
+		self._tomas_de.setdefault(nombre.split("#")[0], set()).add(nombre)
+		self._usos[firma[0]] = self._usos.get(firma[0], 0) + 1
+		if viejo is not None:
+			self._soltar_fuente(viejo[0])
+
+	def _soltar_fuente(self, fuente) -> None:
+		n = self._usos.get(fuente, 0) - 1
+		if n > 0:
+			self._usos[fuente] = n
+		else:
+			self._usos.pop(fuente, None)
+			self._formas.pop(fuente, None)                          # nadie la usa: fuera de la memoria
+
+	def _quitar(self, nombre: str) -> None:
+		viejo = self._puesto.pop(nombre, None)
+		self._tomas_de.get(nombre.split("#")[0], set()).discard(nombre)
+		if viejo is not None:
+			self._soltar_fuente(viejo[0])
+		quitar = getattr(self.motor, "quitar", None)
+		if quitar is not None:
+			quitar(nombre)
+
+	def _terminar(self, c: _Carga) -> None:
+		self._carga = None
+		plan = c.plan
+		if plan is None:
+			log.warning("La carga de sonidos no ha podido hacer el plan; se quedan los sonidos de antes")
+			self._objetivo = None
+			return
+		claves = {g[0] for g in plan["grupos"]}
+		for clave in list(self._tomas_de):
+			if clave not in claves:                                  # claves de arma del pack anterior
+				for nombre in list(self._tomas_de[clave]):
+					self._quitar(nombre)
+				self._tomas_de.pop(clave, None)
+				self.variantes.pop(clave, None)
+		self.entradas = plan["entradas"]
+		self.prestados = plan["prestados"]
+		self.rutas = {n: f[0][0] for n, f in self._puesto.items() if not f[0][0].startswith(("sint:", "sust:"))}
+		self.faltan = [g[0] for g in plan["grupos"] if str((self._puesto.get(g[0]) or (("",),))[0][0]).startswith("sust:")]
+		if self.faltan:
+			log.warning("Sonidos de serie que faltan (se usa un sustituto sintetizado): %s", ", ".join(self.faltan))
+		log.info("Sonidos cargados (%s, pack %s): %d claves en %.2f s", c.motivo, c.pack, c.total, time.perf_counter() - c.t0)
+		if c.avisar:
+			self._avisar("fin", c, 100)
+
+	def _cadena(self, clave: str, entradas: dict | None = None) -> list[str]:
 		"""La clave y sus respaldos («disparo_mg42» -> «disparo_ametralladora_pesada»...), sin repetir."""
+		entradas = self.entradas if entradas is None else entradas
 		out = [clave]
 		while len(out) < 5:
-			r = self.entradas.get(out[-1], {}).get("respaldo")
+			r = entradas.get(out[-1], {}).get("respaldo")
 			if not r or r in out:
 				break
 			out.append(r)
 		return out
 
-	def _buscar(self, pack, serie, clave: str) -> list:
+	def _buscar(self, indice, pack, mods_pack, mods_sonidos, serie, clave: str, entradas: dict, prestados: list) -> list:
 		"""Los archivos de un sonido. Primero el pack (la clave y, si no la trae, su respaldo: así un pack de grabaciones
 		reales no mezcla un sonido sintético entre los reales), luego los de serie con el mismo orden."""
-		cadena = self._cadena(clave)
-		con_pack = pack is not None and pack.is_dir()
+		cadena = self._cadena(clave, entradas)
 		# 1) la clave exacta: en el pack y, si no, en los mods (un sonido nuevo de un mod gana al respaldo del pack);
 		# 2) los respaldos, en el mismo orden; 3) los de serie.
 		for c in cadena:
-			if con_pack:
-				a = self._archivos(pack, c)
+			if pack is not None:
+				a = indice(pack).archivos(c)
 				if a:
 					return a
-			for carpeta_mod in self._mods_pack:     # la versión de ese mismo pack que trae un mod (sus grabaciones reales)
-				a = self._archivos(carpeta_mod, c)
+			for carpeta_mod in mods_pack:          # la versión de ese mismo pack que trae un mod (sus grabaciones reales)
+				a = indice(carpeta_mod).archivos(c)
 				if a:
 					return a
-			for carpeta_mod in self._mods:
-
-				a = self._archivos(carpeta_mod, c)
+			for carpeta_mod in mods_sonidos:
+				a = indice(carpeta_mod).archivos(c)
 				if a:
 					return a
-
 		for c in cadena:
-			a = self._archivos(serie, c)
+			a = indice(serie).archivos(c)
 			if a:
 				if c != clave:
-					self.prestados.append(clave)
+					prestados.append(clave)
 				return a
 		return []
 
 	# 1.4.9: ambientes que se colocan en puntos del mundo (tienen que ser mono); las demás camas «amb_» siguen en estéreo.
 	AMBIENTES_SITUADOS = {"amb_batalla_lejana", "amb_noche", "amb_fauna_dia", "amb_fauna_noche", "amb_cigarras"}
 
-	def cargar(self) -> None:
-		serie = rutas.sonidos() / "serie"
-		pack = ruta_pack(self.pack)
-		# Las camas de ambiente se quedan en estéreo en el motor OpenAL (se anclan al mundo con sus dos canales).
-		self.motor.claves_estereo = {k for k, e in self.entradas.items() if k.startswith("amb_") and e.get("bucle")
-									 and k not in self.AMBIENTES_SITUADOS}
-
-		self.faltan = []
-		self.prestados = []
-		from ..nucleo import mods
-		self._mods = list(reversed(mods.carpetas("sonidos")))   # el último mod de la lista gana
-		# Un mod puede traer sus sonidos en la versión de un pack (packs/real_cc0/...): con ese pack elegido, ganan
-		# a los sintéticos del mod; con el pack de serie («sonidos generados») suenan los sintéticos.
-		self._mods_pack = [c for c in reversed(mods.carpetas("packs", self.pack)) if self.pack and self.pack != "serie"
-						   and (pack is None or c.resolve() != pack.resolve())]
-
-
-
-		# Sonidos propios de un arma que trae el pack o un mod sin estar en el catálogo: «cerrojo_mosin_nagant.ogg» suena
-		# como cerrojo solo con el Mosin-Nagant (foro, 1.4.7). Se buscan en cada carga, porque cambian con el pack.
-		self.entradas = {k: e for k, e in self.entradas.items() if not e.get("_por_arma")}
-		for k in self._claves_por_arma(pack):
-			if k not in self.entradas:
-				self.entradas[k] = {"clave": k, "descripcion": k, "opcional": True, "_por_arma": True}
-
-		# Primero se decide qué archivo va con cada clave; luego se leen todos a la vez en varios hilos.
-		archivos_de: dict = {}
-		for clave, e in self.entradas.items():
-			if not e.get("sintetico"):
-				archivos_de[clave] = self._buscar(pack, serie, clave)
-		self.rutas: dict = {}
-		todos = [(clave if i == 0 else f"{clave}#{i + 1}", str(a)) for clave, lista in archivos_de.items() for i, a in enumerate(lista)]
-		leidos = dict(zip((n for n, _ in todos), leer_en_paralelo([r for _, r in todos])))
-		for nombre, ruta in todos:
-			if leidos.get(nombre) is not None:
-				self.rutas[nombre] = ruta
-		for clave, e in self.entradas.items():
-			if e.get("sintetico"):
-				w = sintetizar_navegacion(clave)
-				if w is not None:
-					self.motor.registrar(clave, _i16(w), SR)
-					self.variantes[clave] = 1
-				continue
-			archivos = archivos_de[clave]
-
-			n = 0
-			for i, a in enumerate(archivos):
-				nombre = clave if i == 0 else f"{clave}#{i + 1}"
-				r = leidos.get(nombre)
-				if r is not None:
-					self.motor.registrar(nombre, r[0], r[1])
-					n += 1
-
-			if n == 0 and e.get("opcional"):
-				self.variantes[clave] = 0          # voces opcionales: si no hay grabación, no suenan (nada de pitidos)
-				continue
-			if n == 0:
-				self.faltan.append(clave)
-				self.motor.registrar(clave, _i16(sintetizar_sustituto(e)), SR)
-				n = 1
-
-			self.variantes[clave] = n
-		if self.faltan:
-			log.warning("Sonidos de serie que faltan (se usa un sustituto sintetizado): %s", ", ".join(self.faltan))
-
-	def _claves_por_arma(self, pack) -> set:
+	def _claves_por_arma(self, carpetas, indice) -> set:
 		"""Las claves «<sonido>_<id de arma>» que hay como archivo en el pack, en las versiones de ese pack que traen los
 		mods y en los sonidos de los mods."""
 		try:
@@ -417,13 +750,10 @@ class Banco:
 			armas = set(datos.armas())
 		except Exception:
 			return set()
-		carpetas = [c for c in [pack, *self._mods_pack, *self._mods] if c is not None and c.is_dir()]
 		out = set()
 		for c in carpetas:
-			for a in c.iterdir():
-				if a.suffix.lower() not in EXTENSIONES:
-					continue
-				base = a.stem.split("__")[0]
+			for nombre in indice(c).nombres:
+				base = os.path.splitext(nombre)[0].split("__")[0]
 				for prefijo in PREFIJOS_POR_ARMA:
 					if base.startswith(prefijo) and base[len(prefijo):] in armas:
 						out.add(base)

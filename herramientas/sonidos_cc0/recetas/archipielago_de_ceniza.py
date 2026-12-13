@@ -7,14 +7,16 @@ multi("ac_disparo_marea", 385785, [(0.03, 1.5)], first=3, fo=0.5)
 NOTE["ac_disparo_marea"] = ("El fusil Marea es inventado; se usan fusiles reales de la misma época: un Lee-Enfield del calibre "
                             ".303 (dos tomas) y un M1 Garand (tercera toma).")
 
-multi("ac_disparo_gaviota", 201672, [(0.20, 0.55), (0.95, 0.55)], fo=0.2)
-multi("ac_disparo_gaviota", 201671, [(0.08, 0.55)], first=3, fo=0.2)
+# 1.4.8 (foro): un solo disparo por toma, con su cola; el juego pone la cadencia del arma (antes, tramos de ráfaga).
+a("ac_disparo_gaviota", 201672, 1.652, 0.64)
 NOTE["ac_disparo_gaviota"] = ("El subfusil Gaviota es inventado; se usa un subfusil MP5 de 9 milímetros real, de cadencia alta, "
-                              "disparando cartuchos de fogueo en una calle durante un rodaje (tramos cortos de ráfaga).")
+                              "disparando cartuchos de fogueo en una calle durante un rodaje (el último disparo de la ráfaga, con su cola).")
 
-multi("ac_disparo_remora", 675591, [(5.90, 0.75), (11.75, 0.75), (18.33, 0.75)], fo=0.3)
-NOTE["ac_disparo_remora"] = ("El fusil ametrallador Rémora es inventado; se usa un fusil ametrallador real de la época, la Bren, "
-                             "oída a cierta distancia, de una colección antigua de efectos de sonido (ráfagas cortas).")
+# 1.4.8 (foro): un solo disparo por toma, con su cola; el juego pone la cadencia del arma (antes, tramos de ráfaga).
+a("ac_disparo_remora", 834247, 1.056, 0.80)
+NOTE["ac_disparo_remora"] = ("El fusil ametrallador Rémora es inventado; se usa una ametralladora ligera real grabada de cerca "
+                             "(el último disparo de una ráfaga corta, con su cola; la Bren lejana que se usaba antes no deja "
+                             "separar los tiros).")
 
 multi("ac_disparo_redera", 159710, [(0.05, 1.1)], fo=0.4)
 multi("ac_disparo_redera", 427595, [(0.04, 1.2)], first=2, fo=0.4)
@@ -44,13 +46,15 @@ NOTE["ac_disparo_korvan"] = ("El fusil Korvan es inventado; se usan fusiles de c
 a("ac_cerrojo_korvan", 802673, 0.0, None, fo=0.1)
 NOTE["ac_cerrojo_korvan"] = "Es el cerrojo de un fusil Mauser 98k de verdad, del mismo autor que el disparo del Mauser."
 
-multi("ac_disparo_legion", 675603, [(1.40, 0.6), (3.55, 0.6), (4.55, 0.6)], fo=0.2)
+# 1.4.8 (foro): un solo disparo por toma, con su cola; el juego pone la cadencia del arma (antes, tramos de ráfaga).
+multi("ac_disparo_legion", 675603, [(3.076, 0.53), (5.634, 0.34)])
 NOTE["ac_disparo_legion"] = ("El subfusil K-12 es inventado; se usa un subfusil Thompson del calibre 45, de cadencia más lenta y "
-                             "golpe más grave, de una colección antigua de efectos de sonido (tramos cortos de ráfaga).")
+                             "golpe más grave, de una colección antigua de efectos de sonido (el último disparo de dos ráfagas, con su cola).")
 
-multi("ac_disparo_yunque", 239138, [(0.0, 0.85), (1.10, 0.9), (2.66, 0.9)], fo=0.3)
+# 1.4.8 (foro): un solo disparo por toma, con su cola; el juego pone la cadencia del arma (antes, tramos de ráfaga).
+a("ac_disparo_yunque", 239138, 3.230, 0.48)
 NOTE["ac_disparo_yunque"] = ("La ametralladora Yunque es inventada; se usa una ametralladora pesada real del calibre 50, de "
-                             "golpe grave y cadencia lenta (ráfagas cortas en unas prácticas, vídeo del Gobierno de Estados Unidos).")
+                             "golpe grave y cadencia lenta (el último disparo de una ráfaga en unas prácticas, vídeo del Gobierno de Estados Unidos).")
 
 multi("ac_disparo_trueno", 675581, [(0.03, 2.4)], fo=0.8)
 multi("ac_disparo_trueno", 438531, [(2.40, 2.4)], first=2, fo=0.8)

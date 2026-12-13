@@ -53,9 +53,48 @@ Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue
 - Ambientes anclados (juego/audio/ambiente_mundo.py): el oleaje en la orilla de verdad, las hojas en las copas, el frente desde donde se combate y la lluvia según dónde estés.
 - Eco grabado en lugares reales (convolución): el juego trae cinco respuestas al impulso en data/sonidos/ir. Iglesia: St Andrew's Church; búnker: sala del reactor nuclear R1 de Estocolmo; túnel: Innocent Railway Tunnel de Edimburgo; bosque: Wheldrake Wood de York (las cuatro de OpenAIR, Universidad de York, CC BY 4.0); cabina de los blindados: interior de un ascensor (Freesound, CC0). Autores, cambios y licencias en data/sonidos/ir/CREDITOS.md y en LICENCIAS.md. Donde no hay grabación sigue el eco calculado.
 - Seguimiento de cabeza con OpenTrack (juego/audio/seguimiento_cabeza.py), submenú «Seguimiento de cabeza (OpenTrack)»: salida «UDP over network», dirección 127.0.0.1 y puerto 4242, con una webcam o con auriculares con giróscopo. Gira solo el oído, nunca el arma. Desactivado de fábrica.
-- Modo escucha: mantener la tecla 6 quieto y agachado o tumbado baja el ambiente y el combate lejano y sube los pasos, las recargas y los roces cercanos. En el mando no tiene botón de fábrica: se pone en Opciones, Mando, Botones a pie.
+- Modo escucha: mantener la tecla 7 quieto y agachado o tumbado baja el ambiente y el combate lejano y sube los pasos, las recargas y los roces cercanos. En el mando no tiene botón de fábrica: se pone en Opciones, Mando, Botones a pie.
 - Opciones, Mando, «Vibración del entorno»: el mando vibra con las balas que te rozan (más por su lado), los rebotes en tu blindaje, la onda expansiva, los baches y choques de tu vehículo, el traqueteo del avión antes de la pérdida y un temblor grave cuando un tanque enemigo está a menos de 50 metros. Activada de fábrica.
 - 46 sonidos nuevos con grabaciones reales CC0 de Freesound. Los de realismo los añade herramientas/sonidos_realismo.py, con un sonido de respaldo para cada uno: restallido y silbido de las balas, rebotes y penetraciones en el blindaje, casquillos y granadas según el suelo, cascotes, metralla, onda expansiva, suspensión, derrapes, motor que tose, munición que estalla, viento en el fuselaje, fauna, lluvia en el tejado, las hojas y el metal, olas, ropa, cuerpo a tierra, bípode, últimas balas del cargador y cañón caliente. Los otros tres son el clamor y la corneta chinos y una multitud en la orilla. El catálogo de serie tiene ya 382 sonidos. Créditos en data/sonidos/packs/real_cc0/CREDITOS.md.
+
+### Ajustes de sonido instantáneos (foro)
+
+- En el foro avisaron de que el juego se congelaba hasta 50 segundos al cambiar el pack o la ecualización, a veces con un bucle de sonido horrible. Ahora «Pack de sonidos», «Ecualización», su fuerza y los agudos de cada oído del motor estéreo se aplican en segundo plano (Banco.recargar en juego/audio/sonidos.py): unos hilos de trabajo leen, decodifican y ecualizan, y el hilo principal pone las claves poco a poco, cada una con todas sus tomas de golpe. El menú sigue respondiendo y ninguna clave se queda sin sonido.
+- La voz avisa al empezar («Cargando el pack...», «Aplicando la ecualización...» o «Aplicando el ajuste de agudos de cada oído...»), cada 25 % si la carga dura más de un segundo («50 % cargado.») y al acabar («Pack cargado.», «Ecualización aplicada.»). Al acabar un pack suena el sonido de aceptar. Vale también al cambiar de perfil y al volver a las opciones de fábrica (App._revisar_sonidos).
+- Lo que sonaba en bucle (motores, ambientes) sigue con el sonido anterior hasta que vuelve a empezar: OpenAL no deja borrar un búfer que suena, así que se borra cuando su fuente lo suelta.
+- La ecualización es mucho más rápida: usa una FFT de longitud rápida (factores 2, 3 y 5) y el cálculo tarda de 2 a 7 veces menos con la misma curva (menos de 0,5 dB de diferencia). Con el motor OpenAL, el banco guarda las muestras sin ecualizar, así que cambiarla ya no vuelve a leer el disco; el motor estéreo sí las relee, pero en segundo plano.
+- El arranque es más rápido: cada carpeta de sonidos se lee una sola vez (os.scandir) y OpenAL ya no guarda una segunda copia de cada sonido (unos 270 MB menos).
+- «HRTF binaural», «Motor de sonido» y «Salida del sonido 3D» siguen aplicándose al volver a abrir el juego.
+- Herramienta nueva para desarrolladores: herramientas/medir_opciones_sonido.py cronometra cada opción de Opciones, Sonido y música (y de sus submenús) con el motor de verdad y sin sonar: lo que tarda en el hilo principal, lo que deja en segundo plano y el fotograma más largo. Usa unas opciones temporales y no toca las tuyas.
+
+### Un solo disparo por toma (foro)
+
+- En el foro avisaron de que el MP 40 y el StG 44 sonaban a ráfaga con un solo tiro y de que en automático las ráfagas se superponían. Desde la 1.4.8 el juego hace sonar una toma por disparo, a la cadencia del arma, así que cada toma tiene que ser un solo disparo.
+- 124 grabaciones del pack real (data/sonidos/packs/real_cc0) y de los packs reales de los mods se han recortado a un solo disparo, con su cola de eco (recetas de herramientas/sonidos_cc0; créditos al día en cada CREDITOS.md).
+- Grabaciones nuevas, también CC0 de Freesound, para la Bren, la M60 y la Tipo 99.
+- 13 ametralladoras del pack «Sonidos generados» (el de serie, data/sonidos/serie) sonaban como una ametralladora retro de 8 bits: arregladas.
+
+### Minas antipersona (foro)
+
+- El ingeniero lleva minas antipersona en la ranura 4, detrás de la antitanque (data/datos/clases.json). En la Segunda Guerra Mundial, cada ejército la suya: la mina S 35 alemana (la «Bouncing Betty» de los aliados), la M2 saltadora estadounidense (también los marines y la Fuerza X china), la POMZ-2 soviética (también el 1.er Ejército Polaco del Este) y una genérica para el resto de ejércitos. En Vietnam, el ingeniero también lleva la genérica en esa ranura.
+- Saltan cuando un enemigo a pie la pisa o tropieza con el cable; los vehículos no las activan, ni los compañeros. Usan la lógica de minas antipersona que ya había (armas_sim._mina_antipersona). Cuentan para el límite de seis minas puestas y el detector de minas las encuentra.
+- Las pone herramientas/datos_minas.py (idempotente; va después de datos_segunda_guerra.py, datos_polonia.py y datos_china.py, que reescriben naciones.json).
+
+### Teclas
+
+- La tecla 6 es ahora «Arma o ranura 6» (arma_6), porque las clases pueden tener 6 armas y el ingeniero las tiene.
+- El modo escucha pasa a la tecla 7, mantenida.
+- En el editor, las clases admiten 6 ranuras (editor/modelo.py y editor/plantillas.py).
+- teclas.html, teclas_en.html y teclas_zh.html, al día.
+
+### El tabulador, solo a tiro (foro)
+
+- Opción nueva en Opciones, Juego y ayudas, junto a «Ayuda de puntería»: «El tabulador solo elige enemigos a tiro de tu arma» (juego.tab_solo_a_tiro, desactivada). Con ella, Tab solo pasa por los enemigos a los que llega el arma que llevas en la mano.
+- Si no hay ninguno a tiro, lo dice: «Hay 3 enemigos a la vista, pero ninguno a tiro: tu arma llega a 50 metros».
+
+### Estadísticas más claras (foro)
+
+- Donde decía «bajas» y «caídas» ahora dice «enemigos abatidos» y «caído N veces»: en el marcador (M y Mayúsculas + M), en el resumen al acabar la partida y en el perfil.
 
 ### Motor
 
@@ -88,6 +127,7 @@ Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue
 
 - test_148_idiomas.py (el respaldo en inglés, los catálogos completos y que cada manual y LEEME tenga su traducción) y test_148_polonia.py (los ejércitos, las escuadras aliadas, la intercepción y los secretos que suenan).
 - test_149_fisica.py (balística, penetración, blindaje, subsistemas, granadas, onda expansiva, viento y vehículos), test_149_audio.py (el realismo del sonido 3D, los ecos, OpenTrack y el modo escucha) y test_149_china.py (los tres ejércitos, los mapas, las operaciones y la campaña).
+- test_149_ajustes_rapidos.py (la ecualización rápida e igual que antes, la carga en segundo plano con sus avisos y que ningún sonido se quede sin búfer) y test_149_foro.py (las minas antipersona del ingeniero, la opción del tabulador y las estadísticas).
 
 ## 1.4.7, 2026-12-12
 

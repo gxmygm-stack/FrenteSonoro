@@ -124,7 +124,7 @@
 </ul></li>
 <li><strong>Options</strong>: player profile, language, voice, menus, sound and music, aids, alerts, the enemy, controls, display, controller, keys and updates.</li>
 <li><strong>Mods</strong>: the installed mods; from here you enable them, disable them and read what each one includes (see <a href="#mods">Mods</a>).</li>
-<li><strong>Your profile</strong>: your matches, victories, kills, captures, campaigns, medals and completed tutorials.</li>
+<li><strong>Your profile</strong>: your matches, victories, enemies killed, captures, campaigns, medals and completed tutorials.</li>
 <li><strong>About and updates</strong>: version, author, a link to buy the author a coffee, project page, report a bug, the author's Mastodon, check for updates and licenses.</li>
 <li><strong>Exit</strong>: asks for confirmation.</li>
 </ul>
@@ -232,7 +232,7 @@
 </ul>
 <p>The maps have terrain relief, rivers and coasts, buildings of several floors with doors and stairs, different surfaces (grass, earth, sand, rock, track, cobbled street, water, wood, metal deck, concrete, snow, mud, rubble and volcanic sand) that sound different when you step on them, airstrips and zones with their own soundscape.</p>
 <h3>End of the match</h3>
-<p>At the end it says whether you won, lost or drew, the reason and your summary: kills, deaths, captures and points. From there you can view the scoreboard, play again (in quick matches) or go back to the main menu. The result is added to your profile.</p>
+<p>At the end it says whether you won, lost or drew, the reason and your summary: enemies killed, times you fell, captures and points (for example, "12 enemies killed, fell 3 times, 2 captures and 450 points"). From there you can view the scoreboard, play again (in quick matches) or go back to the main menu. The result is added to your profile.</p>
 <p>Leave the match, from the pause menu or from the spawn menu, asks for confirmation and takes you straight to the main menu.</p>
 
 <h2 id="historicas">Historical battles and landscapes</h2>
@@ -355,7 +355,7 @@
 <p>When you jump from a plane in flight (with <kbd>E</kbd>) you go into free fall. Open the parachute with <kbd>P</kbd> or with <kbd>J</kbd>. If you do not open it, it opens by itself close to the ground.</p>
 
 <h2 id="clases">The seven classes</h2>
-<p>Each class's weapons are in slots 1 to 5, in this order. Here they are given by their generic name: each army puts in its own (see <a href="#ejercitos">Real armies and their arsenal</a>). The numbers <kbd>1</kbd> to <kbd>5</kbd> change slot, <kbd>Shift</kbd> + <kbd>Q</kbd> moves to the next weapon, and <kbd>F</kbd> takes out your class equipment directly (if you already have it out, it moves to the next item: the medic switches between medkit and ammo box). <kbd>G</kbd> throws a grenade without changing weapon.</p>
+<p>Each class's weapons are in slots 1 to 6, in this order: the engineer uses all six and the other classes, four or five. Here they are given by their generic name: each army puts in its own (see <a href="#ejercitos">Real armies and their arsenal</a>). The numbers <kbd>1</kbd> to <kbd>6</kbd> change slot, <kbd>Shift</kbd> + <kbd>Q</kbd> moves to the next weapon, and <kbd>F</kbd> takes out your class equipment directly (if you already have it out, it moves to the next item: the medic switches between medkit and ammo box). <kbd>G</kbd> throws a grenade without changing weapon.</p>
 <h3 id="granadas">Grenades</h3>
 <p>Grenades are thrown like real ones, following the United States Army grenade manual and the data sheet of each one:</p>
 <ul>
@@ -378,7 +378,7 @@
 <h3>Medic</h3>
 <p>Submachine gun, pistol, medkit, ammo box and two grenades. Heals wounded teammates and themselves, and hands out ammunition.</p>
 <h3>Engineer</h3>
-<p>Bolt-action rifle, repair wrench, anti-tank mines, explosive charges and one grenade. In Vietnam, instead of anti-tank mines, American, South Vietnamese and North Vietnamese engineers carry directional mines, and Viet Cong engineers, punji stake traps. Repairs vehicles and emplacements (scoring points with those of their team and those that belong to nobody) and lays mines against armour.</p>
+<p>Six weapons, in this order: bolt-action rifle (slot 1), repair wrench (2), anti-tank mines (3), anti-personnel mines (4), explosive charges (5) and one grenade (6). In Vietnam, instead of anti-tank mines, American, South Vietnamese and North Vietnamese engineers carry directional mines, and Viet Cong engineers, punji stake traps; in slot 4 they carry the generic anti-personnel mine. See <a href="#minas-antipersona">Anti-personnel mines</a>. Repairs vehicles and emplacements (scoring points with those of their team and those that belong to nobody) and lays mines against armour and infantry.</p>
 <h3>Anti-tank</h3>
 <p>Rocket launcher against armour, ships and emplacements, pistol and two grenades. Some armies carry anti-tank rifles instead of rocket launchers: the Soviet PTRD or the Italian Solothurn fire a huge bullet from far away that pierces light and medium armour. It is a little slower than the other classes.</p>
 <h3>Support</h3>
@@ -412,6 +412,7 @@
 <li><strong>Combat knife</strong>: damage 55 from the front, at 2.2 metres; from behind or without being seen, it kills.</li>
 <li><strong>Explosive charge</strong> (commando and engineer): damage 260 within 11 metres and 1,100 against vehicles; it explodes 10 seconds after being placed, beeping in the meantime. You carry two.</li>
 <li><strong>Anti-tank mine</strong> (engineer): you carry four. It is placed in front of you with <kbd>Space</kbd>. It explodes when an enemy vehicle drives over it, with 500 damage to the vehicle and 150 to people within 5 metres. Your team's vehicles with people inside do not set it off. Each soldier can have up to six mines placed: when you place the seventh, the oldest disappears.</li>
+<li><strong>Anti-personnel mine</strong> (engineer, slot 4): you carry three. It is placed in front of you with <kbd>Space</kbd>. It goes off when an enemy on foot steps on it or trips its wire, and its shrapnel reaches about seven metres. Neither vehicles nor your teammates set it off. It counts towards the limit of six mines placed. See <a href="#minas-antipersona">Anti-personnel mines</a>.</li>
 </ul>
 <h3>Class equipment</h3>
 <ul>
@@ -458,6 +459,15 @@
 <p>Main weapon of the assault class in Vietnam (the M79 and its copies). It fires a 40 millimetre grenade in a curve, with a hollow "bloop"; it explodes on hitting something, with a radius of 6 metres. At long distances, raise your aim a little with <kbd>Up arrow</kbd>.</p>
 <h3>Anti-tank rifle</h3>
 <p>Some World War II armies, such as the Soviet and the Italian, give the anti-tank class a large-calibre single-shot rifle instead of a rocket launcher: it reaches 350 or 400 metres, pierces light and medium armour and does hardly anything to heavy tanks.</p>
+<h3 id="minas-antipersona">Anti-personnel mines</h3>
+<p>Since version 1.4.8, the engineer carries anti-personnel mines in slot 4, after the anti-tank mine: take them out with the <kbd>4</kbd> key. They are placed in front of you with <kbd>Space</kbd> and stay buried. They go off when an enemy on foot steps on one or trips its wire, at a little over a metre. Vehicles don't set them off, and neither do your teammates. In the Second World War, each army carries its own:</p>
+<ul>
+<li><strong>Germany</strong>: the S-mine 35, which the Allies called the "Bouncing Betty". When stepped on it clicks, leaps to waist height and bursts with three hundred and fifty steel balls. It does the most damage: its shrapnel reaches about nine metres.</li>
+<li><strong>United States</strong>, also the Marines and the Chinese X Force: the M2 bounding mine, a copy of the German one. It throws a 60 millimetre mortar bomb into the air that bursts just above the ground, and reaches about eight metres.</li>
+<li><strong>Soviet Union</strong>, also the Polish 1st Army in the East: the POMZ-2, a cast-iron body on a stake, with a tripwire at ground level. It does less damage and reaches about six metres, but its wire sets it off from a little further away.</li>
+<li><strong>The other armies</strong>: a generic anti-personnel mine, with shrapnel up to about seven metres. In Vietnam, the engineer carries this one too.</li>
+</ul>
+<p>The engineer's mine detector (<kbd>Control</kbd> + <kbd>Z</kbd>) also finds enemy anti-personnel mines.</p>
 <h3>Directional mine</h3>
 <p>The Claymore and its copies, in the engineer's mine slot in Vietnam. It is placed with <kbd>Space</kbd> in front of you, facing the way you are facing: turn to face the path the enemy will come along before you place it. It goes off by itself when an enemy comes within 9 metres inside its forward fan, and sweeps that fan up to 25 metres. It does not go off from behind or from the sides. Careful: its fan wounds anyone in front of it, including your own side.</p>
 <h3>Punji stake traps</h3>
@@ -672,6 +682,7 @@
 <li><strong>Sound takes time to arrive</strong>: it travels at 343 metres per second, as in reality. Shots and explosions more than 60 metres away arrive late: at 340 metres, one second later. That is why, if someone fires at you from far away, you first hear the crack of the bullet passing close and then the report of the shot. The difference tells you how far away the shooter is.</li>
 <li><strong>Distant things sound distant</strong>: small-arms fire more than 350 metres away is heard as the muffled echo of a distant firefight, and explosions more than 900 metres away (and cannon fire more than 1,200 away) as a deep rumble.</li>
 <li><strong>Nearby weapons</strong>: within 40 metres you hear the cases falling, and after each shot from a bolt-action or sniper rifle, the bolt.</li>
+<li><strong>One shot, one sound</strong>: each weapon recording is a single shot. On automatic, the game chains the shots at the weapon's real rate of fire, so a single shot never sounds like a burst and bursts don't pile up.</li>
 <li><strong>Impacts</strong>: each material sounds different (earth, flesh, metal, sheet metal, wood, stone, concrete, water, sand), and on stone, metal or concrete you sometimes hear a bullet ricochet, whistling.</li>
 <li><strong>Nearby explosions</strong>: within 70 metres, after the blast, earth, stones and shrapnel come down.</li>
 <li><strong>Vehicles</strong>: when someone takes the wheel of a stopped vehicle you hear the engine start. A plane skimming past at full speed sounds with its fly-by.</li>
@@ -717,7 +728,7 @@
 <h3 id="ecos">Echoes from the walls and the cane</h3>
 <p>Your footsteps, your shots, the click of the cane (<kbd>Alt</kbd> + <kbd>Q</kbd>) and the voices next to you come back from walls less than 15 metres away, with a delay of milliseconds and more or less muffled depending on the material. That way you notice a wall as you pass it, a narrow alley, the ceiling of a room or the deck of a bridge. An open door or breach is a gap: nothing comes back from that side. It is the echolocation that many blind people use. It is turned off with "Echoes from nearby walls".</p>
 <h3 id="modo-escucha">Listening mode</h3>
-<p>Hold the <kbd>6</kbd> key while standing still and crouched or prone: you hold your breath, the ambience, the music and distant combat go down, and nearby footsteps, reloads and rustles come up and sound clearer. When you release it, or if you move or stand up, everything goes back to normal. On the controller it has no default button: assign it in Options, Controller, Buttons on foot; it is held just like the key.</p>
+<p>Hold the <kbd>7</kbd> key while standing still and crouched or prone: you hold your breath, the ambience, the music and distant combat go down, and nearby footsteps, reloads and rustles come up and sound clearer. When you release it, or if you move or stand up, everything goes back to normal. On the controller it has no default button: assign it in Options, Controller, Buttons on foot; it is held just like the key.</p>
 <h3>Head tracking</h3>
 <p>With the free program OpenTrack you can really turn your head and have the sound turn with it, without moving the weapon or the soldier. It is the best way to resolve the confusion between front and back. How to set it up: see <a href="#opentrack">Head tracking (OpenTrack)</a>.</p>
 
@@ -736,7 +747,7 @@
 <li><kbd>Shift</kbd> + <kbd>H</kbd>: goes over the recent important sounds (enemy shots, grenades, alarm...), saying what it was, where and how long ago, and playing a signal from each place.</li>
 <li><kbd>Shift</kbd> + <kbd>T</kbd>: turns you towards whoever last fired at you.</li>
 <li><kbd>O</kbd>: the flags, who owns them, whether they are contested and where they are.</li>
-<li><kbd>M</kbd>: both teams' tickets, each team's flags and your kills, deaths and points. <kbd>Shift</kbd> + <kbd>M</kbd> opens the full scoreboard with all the soldiers.</li>
+<li><kbd>M</kbd>: both teams' tickets, each team's flags, how many enemies you have killed, how many times you have fallen and your points. <kbd>Shift</kbd> + <kbd>M</kbd> opens the full scoreboard with all the soldiers.</li>
 <li><kbd>K</kbd>: the current objective (of the mission, the tutorial or the mode) and where it is.</li>
 </ul>
 <h3>Automatic signals</h3>
@@ -792,6 +803,7 @@
 <p>Bullets drop with distance, take time to arrive and drift with the wind: the aim assist already takes this into account and aims a little higher at a distant target, ahead of one who is running and into the wind.</p>
 <p>The assist aims at the chest according to the enemy's stance: standing, crouching or prone. <strong>If you miss by a long way</strong>, you hear where your bullet hits, from where it lands (up to 500 metres), so you know whether you are short, long or off to one side; if you hit, the hit sound plays. With the sniper rifle, prone and still you hit more: standing and moving, the bullet spreads a lot. It is turned off in Options, Sound, "Hear where your bullet lands even when it falls far away".</p>
 <p><strong>Is it in range?</strong> Each weapon has a range: its bullets do not go beyond it (a rifle, about 260 metres; a submachine gun, 90; a pistol, 50). When you choose a target with <kbd>Tab</kbd> the game says "in range" if your weapon reaches it, or "out of range" and how far it reaches. While you aim at it, the voice says "Target in range." when it comes into range and "Target out of range." when it leaves; out of range the aiming tone sounds lower and "locked" does not sound. It is not said with grenades, mortars or artillery, which have their own alerts. It is turned off in Options, Alerts, "Say whether your target is in range".</p>
+<p><strong>Only those in range.</strong> If you tick "Tab only picks enemies within range of your weapon", in Options, Gameplay and aids (it comes turned off), <kbd>Tab</kbd> only goes through the enemies your weapon in hand can reach: with a pistol, those under a hundred metres; with a sniper rifle, many more. If there are enemies in sight but none in range, it picks none and tells you your weapon's range, for example: "3 enemies in sight, but none within range: your weapon reaches 50 metres".</p>
 <p>With <kbd>T</kbd> you turn towards the target and your aim goes up or down to its height: you do not need to adjust the height by hand with the up and down arrows. If there is no target in sight, <kbd>T</kbd> levels your aim. With a controller, D-pad up chooses the next target and turns you to face it in one go (this can be turned off in the controller options, "Face the target when choosing it with the D-pad"), and when you release the right stick the game says where your aim ended up.</p>
 <p>Only what your team sees can be chosen. A standing enemy can be seen up to about 260 metres; crouching, up to 170, and prone, up to 70. When you fire at them from far away, they usually crouch or go prone and then can no longer be seen: the game says "Your target can no longer be seen…", the aiming tone goes quiet and it does not jump to another target. They are still alive; if they show themselves again, the game says "Your target can be seen again." and the tone follows them again. If you kill them, the kill sound plays.</p>
 <p>When you hit, a thud sounds; if the enemy falls dead the game says "Kill" with their name, and if they are left badly wounded on the ground, "Enemy badly wounded on the ground: not dead yet." One of their comrades can drag them away and they can fight again.</p>
@@ -964,7 +976,7 @@
 <li>Realistic 3D sound (a submenu, see <a href="#realismo-sonido">Realistic 3D sound</a>).</li>
 <li>Head tracking (OpenTrack) (a submenu, see <a href="#opentrack">Head tracking (OpenTrack)</a>).</li>
 <li>Music on or off.</li>
-<li>Sound pack (see <a href="packs_en.html">the packs guide</a>). By default, "Real recordings (CC0)"; the sounds synthesised by the game are in the list as "Generated sounds". Mods can bring more packs.</li>
+<li>Sound pack (see <a href="packs_en.html">the packs guide</a>). By default, "Real recordings (CC0)"; the sounds synthesised by the game are in the list as "Generated sounds". Mods can bring more packs. When you change it, the pack loads in the background and the menu keeps responding: the voice says "Loading the pack...", how much has loaded every 25% if it takes more than a second, and "Pack loaded." when it finishes, with the accept sound. Anything already playing in a loop, such as an engine or an ambience, keeps the previous sound until it starts again.</li>
 <li>Sound engine: automatic, binaural surround with OpenAL or simple stereo (when you reopen). Automatic uses OpenAL if it works and, if not, stereo.</li>
 <li>HRTF binaural: turn it off if you use speakers (when you reopen). When it is on, the game asks Windows for stereo headphone output, which is the only one binaural sound works with, even if your headphones are USB "7.1" or Windows is set to surround sound.</li>
 <li>3D sound output: automatic (default), direct through OpenAL or through the game. Through the game, the game itself calculates the binaural sound and hands it to Windows in stereo: it works with any device, including gaming headsets that Windows only opens in 7.1 (SteelSeries with Sonar and similar). Automatic does this by itself when needed. It takes effect when you reopen the game.</li>
@@ -978,8 +990,8 @@
 <li>Also have the screen reader read recorded radio messages.</li>
 <li>How much the effects duck while the voice speaks: 0, 25, 50, 75 or 90 percent.</li>
 <li>Balance between the ears: fully left, more to the left, centred, more to the right or fully right. For people who hear worse in one ear: it shifts sounds towards the other.</li>
-<li>Equalization: flat, boost the treble or soften the treble. Boosting the treble helps with high-frequency hearing loss; softening it helps people who are bothered by shrill sounds. It takes effect immediately.</li>
-<li>How much the high frequencies are boosted or softened: from 2 to 12 decibels.</li>
+<li>Equalization: flat, boost the treble or soften the treble. Boosting the treble helps with high-frequency hearing loss; softening it helps people who are bothered by shrill sounds. It is applied in the background, without stopping the game: the voice says "Applying the equalization...", how much is done every 25% if it takes more than a second, and "Equalization applied." when it finishes.</li>
+<li>How much the high frequencies are boosted or softened: from 2 to 12 decibels. It is also applied in the background, with the same messages.</li>
 <li>Dynamic range: full (maximum realism), normal, reduced (quiet sounds are heard more) or night (nothing sounds very loud). Reduced helps if you hear little or play with speakers; night, if you play at night or with children nearby.</li>
 <li>With mono sound, mark the side of threats: no, with a tone (high on the right, low on the left) or by saying left or right. For people who hear with only one ear and use mono sound.</li>
 <li>Different takes on each shot: off by default, each weapon always sounds the same (with an almost imperceptible change of pitch) and you recognise it by ear. When on, it alternates several shots from the same recording: more varied, but each shot sounds slightly different. Explosions, impacts and footsteps always vary.</li>
@@ -995,7 +1007,7 @@
 <li><strong>Peak limiter</strong>: prevents the sum of many shots and explosions from saturating and distorting. It briefly lowers the whole mix just enough; the voice, alerts and signals are not lowered. On by default.</li>
 <li><strong>Sound that wraps around walls</strong>: a shot around a corner or inside a house is heard coming through the door or around the corner, clearer than through the wall, and from that side. If the way around is very long, it sounds muffled through the wall, as before. It needs "Sounds muffled by walls and terrain". On by default.</li>
 <li><strong>Suppression</strong>: when bullets pass close to you, shots and ambience become muffled (as if you were covering your ears) and you hear your breathing and heartbeat; it returns to normal in a few seconds. Off, little, medium (default), quite a lot or a lot. The voice, alerts and signals are never muffled. The reduced hearing profiles have it off, and the one-ear, relaxed, memory, children and first time profiles have it low.</li>
-<li><strong>Left ear treble</strong> and <strong>Right ear treble</strong>: from minus 12 to plus 12 decibels. More boosts that ear's treble (high-frequency hearing loss); less softens it. It is added to the general equalization. With headphones and surround sound, each sound takes the setting of the side it comes from (one from the front, the average of both); with the stereo engine it is exact for each ear.</li>
+<li><strong>Left ear treble</strong> and <strong>Right ear treble</strong>: from minus 12 to plus 12 decibels. More boosts that ear's treble (high-frequency hearing loss); less softens it. It is added to the general equalization. With headphones and surround sound, each sound takes the setting of the side it comes from (one from the front, the average of both); with the stereo engine it is exact for each ear. With the stereo engine it is applied in the background: the voice says "Applying the per-ear treble adjustment..." and, when it finishes, "Per-ear treble adjustment applied.".</li>
 <li><strong>Left ear volume</strong> and <strong>Right ear volume</strong>: from minus 12 to plus 6 decibels. Unlike balance, it does not move sounds from their place.</li>
 <li><strong>Behind cue</strong>: what sounds behind you arrives more muffled, with less treble, as with a real ear; it helps you tell front from back. No cue, soft, medium (default) or strong.</li>
 <li><strong>Up and down cue</strong>: what is above sounds a touch higher and what is below lower, so you notice height (a plane over you, an enemy on the floor below). No cue, soft (default) or strong; each weapon can still be recognised.</li>
@@ -1023,7 +1035,7 @@
 <li><strong>Footsteps in mud, clothing and going prone</strong>: with mud or rain, footsteps splash; clothing and gear rustle when you start running, turn quickly or change weapon; and going prone sounds different depending on the ground.</li>
 <li><strong>Concussion after a very close explosion</strong>: if something big blows up a few metres away, your hearing shuts down for a few seconds and comes back little by little. Turn it off if losing information bothers you.</li>
 <li><strong>Ringing in the ears after the explosion</strong> (off by default): on top of the concussion, a very soft high-pitched ringing that fades in two or three seconds. It is off by default because high-pitched tones bother or hurt some people.</li>
-<li><strong>Listening mode: key</strong>: it only says the listening mode key (by default, <kbd>6</kbd>). See <a href="#modo-escucha">Listening mode</a>.</li>
+<li><strong>Listening mode: key</strong>: it only says the listening mode key (by default, <kbd>7</kbd>). See <a href="#modo-escucha">Listening mode</a>.</li>
 </ul>
 <h3 id="opentrack">Head tracking (OpenTrack)</h3>
 <p>With OpenTrack, a free program, you really turn your head and the game's sound turns with it: only the hearing, without moving the weapon or the soldier. By turning your head a little you know at once whether a sound is in front or behind. An ordinary webcam works, or headphones with a gyroscope (a motion sensor, IMU) with their bridge program. It is in Options, Sound and music, "Head tracking (OpenTrack)", and it is off by default.</p>
@@ -1045,6 +1057,7 @@
 <ul>
 <li>Default bot difficulty: easy (recruit), normal (regular), hard (veteran), elite or custom.</li>
 <li>Aim assist: none, guide tone, tone and target selection, or also follow the target when firing.</li>
+<li>Tab only picks enemies within range of your weapon (off by default): <kbd>Tab</kbd> only goes through the enemies your weapon in hand can reach. If there are enemies in sight but none in range, it tells you, with your weapon's range. See <a href="#punteria">Aiming: the aim assist</a>.</li>
 <li>Run by default (Shift to walk).</li>
 <li>Contact radar (<kbd>N</kbd>): visible enemies and teammates, teammates only, or off. Without the enemy radar the game is more realistic: only what you hear counts.</li>
 <li>Game speed: half, three quarters or normal. Everything happens more slowly, for learning; offline games only.</li>
@@ -1141,7 +1154,7 @@
 <p>All the sounds in the game by group (weapons, explosions, impacts, body and movement, vehicles, ambiences, match, orientation and menus), with what each one means, including the realism ones: cases, bolt, ricochets, distant shots and explosions, shrapnel, engine start, plane fly-by, air-raid siren and breathing. <kbd>Enter</kbd> plays the sound. There is also a search by word.</p>
 
 <h2 id="perfil">Your profile</h2>
-<p>Matches, victories and defeats, kills, deaths, captures, minutes played, tutorials completed, missions completed and the result of the lab's last direction test.</p>
+<p>Matches, victories and defeats, enemies killed, times you fell, captures, minutes played, tutorials completed, missions completed and the result of the lab's last direction test.</p>
 
 <h2 id="generadores">Map and mission generators</h2>
 <p>From the Create group in the main menu you can create new maps and missions with spoken menus, hear their description, go through them with the explorer and save them to play. They are explained in <a href="generadores_en.html">the generators guide</a>.</p>
@@ -1334,6 +1347,7 @@
 <li><strong>Everything sounds quiet</strong>: raise the master volume above 100% (up to 400%; the limiter prevents distortion), set "Sound range" to far and the dynamic range to reduced, in Options, Sound and music. Also check the Windows volume and your headphones' software volume.</li>
 <li><strong>There is no 3D sound with my gaming headset</strong>: if Windows opens it in 7.1 (SteelSeries with Sonar, USB "7.1" headsets...), set "3D sound output" to "through the game" (automatic already does this by itself) and reopen the game. If its software has virtual surround sound, turn it off: the game already does its own.</li>
 <li><strong>I cannot tell up from down</strong>: with many headphones surround sound barely conveys height. Raise the "Up and down cue" to strong.</li>
+<li><strong>I change the pack or the equalization and don't notice the change</strong>: it is prepared in the background, without stopping the game. Wait for the voice to say "Pack loaded." or "Equalization applied.". Sounds playing in a loop change when they start again. "HRTF binaural", "Sound engine" and "3D sound output" are applied when you reopen the game.</li>
 <li><strong>Nothing sounds or it sounds strange</strong>: try the "simple stereo" engine and reopen the game. If a sound from a pack fails, go back to the built-in pack.</li>
 <li><strong>The game does not open</strong>: a message appears and the reason is recorded in data\logs\sesion.log.</li>
 <li><strong>I cannot join a server</strong>: check the address and port, that the server is running, that Windows Firewall lets the program through and, over the Internet, that the TCP port is open on the server's router. If the server says the protocol version is different, update the game.</li>

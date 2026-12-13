@@ -144,6 +144,11 @@ def process(name, sid, start, length, o):
     a = int(start * SR)
     b = len(x) if length is None else min(len(x), int((start + length + xf) * SR))
     seg = x[a:b].copy()
+    if o.get("tono"):                          # tono=0.95: se reproduce un 5 % más lento, y por eso más grave
+        f = float(o["tono"])
+        n = len(seg)
+        idx = np.arange(int(round(n / f))) * f
+        seg = np.stack([np.interp(idx, np.arange(n), seg[:, c]) for c in range(seg.shape[1])], axis=1).astype(np.float32)
     if not (stereo_ok and o.get("stereo", True)) or seg.shape[1] == 1:
         seg = seg.mean(axis=1, keepdims=True)
     seg -= seg.mean(axis=0)

@@ -12,21 +12,23 @@ a("recarga_lebel_gg", 505201, 19.7, 6.0, fo=0.2)
 NOTE["recarga_lebel_gg"] = ("No hay grabación CC0 del Lebel; se usa un Mauser de 8 milímetros cargado cartucho a cartucho "
                             "y el cerrojo que se cierra al final.")
 
-auto("disparo_chauchat_gg", 486042, [1, 2], peaks=True, floor=-8, maxlen=0.6, mingap2=0.4, region=(4.5, 12.0), fo=0.25)
-a("disparo_chauchat_gg__3", 486042, 6.94, 0.55, fo=0.25)
+# 1.4.8 (foro): un solo disparo por toma, con su cola; el juego pone la cadencia del arma (antes, tramos de ráfaga).
+multi("disparo_chauchat_gg", 486042, [(1.080, 0.74), (8.050, 0.80)])
 NOTE["disparo_chauchat_gg"] = ("No hay grabación CC0 del Chauchat; se usa el fusil automático Browning (BAR), el otro fusil "
-                               "ametrallador de 1918, de una colección antigua de efectos de sonido.")
+                               "ametrallador de 1918, de una colección antigua de efectos de sonido (el último disparo de dos ráfagas).")
 
 auto("disparo_mg08_gg", 486052, [1, 2, 3], peaks=True, floor=-4, maxlen=0.6, mingap2=0.25, fo=0.2)
 NOTE["disparo_mg08_gg"] = ("No hay grabación CC0 de la MG 08; se usa una ametralladora antigua de una colección de efectos de "
                            "sonido, con la cadencia lenta y regular de la Maxim; su autor no dice el modelo.")
 
-auto("disparo_lewis_gg", 675604, [1, 2, 3], peaks=True, floor=-5, maxlen=0.5, mingap2=0.2, fo=0.2)
+# 1.4.8 (foro): un solo disparo por toma, con su cola; el juego pone la cadencia del arma (antes, tramos de ráfaga).
+multi("disparo_lewis_gg", 675604, [(3.368, 0.52), (23.620, 0.38)])
 NOTE["disparo_lewis_gg"] = ("No hay grabación CC0 de la Lewis; se usan ametralladoras oídas a media distancia de una colección "
-                            "antigua de efectos de sonido; su autor no dice el modelo.")
+                            "antigua de efectos de sonido (el último disparo de dos ráfagas); su autor no dice el modelo.")
 
-multi("disparo_avion_sincronizado_gg", 437792, [(8.66, 0.45), (9.84, 0.45), (10.44, 0.5)], fo=0.15)
-NOTE["disparo_avion_sincronizado_gg"] = ("No hay grabación CC0 de un biplano disparando; se usan tramos cortos de ráfaga de las ametralladoras de un caza de la "
+# 1.4.8 (foro): un solo disparo por toma, con su cola; el juego pone la cadencia del arma (antes, tramos de ráfaga).
+a("disparo_avion_sincronizado_gg", 437792, 1.100, 0.40)
+NOTE["disparo_avion_sincronizado_gg"] = ("No hay grabación CC0 de un biplano disparando; se usa el último disparo de una ráfaga de las ametralladoras de un caza de la "
                                          "Segunda Guerra Mundial oídas desde la cabina, con el motor de fondo, de una colección "
                                          "antigua de efectos de sonido.")
 

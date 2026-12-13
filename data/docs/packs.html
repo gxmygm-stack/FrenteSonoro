@@ -42,6 +42,7 @@
 <li>Los efectos que suenan en 3D (disparos, pasos, motores, impactos) deben ser mono: el juego los coloca en el espacio. Los ambientes pueden ser estéreo.</li>
 <li>Los sonidos en bucle (motores, ambientes) deben empezar y terminar de forma que el salto no se note.</li>
 <li>Sin silencios largos al principio: el sonido debe arrancar en cuanto pasa la acción.</li>
+<li>Un disparo por archivo, también en las armas automáticas: el juego hace sonar una toma por cada disparo, a la cadencia real del arma. Si el archivo trae una ráfaga, un solo tiro sonará a ráfaga y en automático las ráfagas se amontonarán. Lo mejor es el último disparo de una ráfaga, con su cola de eco limpia.</li>
 <li>No los subas al máximo: deja margen para que se mezclen.</li>
 </ul>
 <h3>Sonidos que no se pueden cambiar</h3>
@@ -49,7 +50,7 @@
 <h3>Elegir un pack en el juego</h3>
 <ol>
 <li>Copia la carpeta del pack dentro de <code>data\sonidos\packs</code>.</li>
-<li>En el juego: Opciones, Sonido y música, «Pack de sonidos». Elige el pack con las flechas izquierda y derecha. Se carga al momento.</li>
+<li>En el juego: Opciones, Sonido y música, «Pack de sonidos». Elige el pack con las flechas izquierda y derecha. Se carga en segundo plano, sin parar el juego: la voz dice «Cargando el pack...» y, al acabar, «Pack cargado.».</li>
 <li>Para volver a los sonidos generados por síntesis, elige «Sonidos generados»; para volver a las grabaciones reales, «Grabaciones reales (CC0)».</li>
 </ol>
 <h3>Compartir un pack</h3>

@@ -21,8 +21,8 @@ Todas proceden de Freesound (freesound.org) y su página indica la licencia Crea
 - Autor: Cymeon
 - Página: https://freesound.org/people/Cymeon/sounds/205901/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 6,13, 0,60 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-0,03 dB, pico a -1,50 dBFS).
-- Nota: No hay grabación CC0 de la Vickers K; se usan tramos cortos de ráfaga de una ametralladora rápida de verdad disparando cartuchos de fogueo en un rodaje (se oyen de fondo los ventiladores del plató).
+- Cambios: recortado desde el segundo 28,53, 0,80 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+4,00 dB, pico a -1,50 dBFS).
+- Nota: No hay grabación CC0 de la Vickers K; se usa el último disparo de tres ráfagas de una ametralladora rápida de verdad disparando cartuchos de fogueo en un rodaje (se oyen de fondo los ventiladores del plató).
 
 ## disparo_vickers_k__2.ogg
 
@@ -31,8 +31,8 @@ Todas proceden de Freesound (freesound.org) y su página indica la licencia Crea
 - Autor: Cymeon
 - Página: https://freesound.org/people/Cymeon/sounds/205901/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 27,62, 0,60 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-3,52 dB, pico a -5,65 dBFS).
-- Nota: No hay grabación CC0 de la Vickers K; se usan tramos cortos de ráfaga de una ametralladora rápida de verdad disparando cartuchos de fogueo en un rodaje (se oyen de fondo los ventiladores del plató).
+- Cambios: recortado desde el segundo 9,31, 0,80 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+3,04 dB, pico a -1,50 dBFS).
+- Nota: No hay grabación CC0 de la Vickers K; se usa el último disparo de tres ráfagas de una ametralladora rápida de verdad disparando cartuchos de fogueo en un rodaje (se oyen de fondo los ventiladores del plató).
 
 ## disparo_vickers_k__3.ogg
 
@@ -41,8 +41,8 @@ Todas proceden de Freesound (freesound.org) y su página indica la licencia Crea
 - Autor: Cymeon
 - Página: https://freesound.org/people/Cymeon/sounds/205901/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 28,15, 0,60 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-3,15 dB, pico a -5,23 dBFS).
-- Nota: No hay grabación CC0 de la Vickers K; se usan tramos cortos de ráfaga de una ametralladora rápida de verdad disparando cartuchos de fogueo en un rodaje (se oyen de fondo los ventiladores del plató).
+- Cambios: recortado desde el segundo 6,50, 0,80 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+1,83 dB, pico a -1,50 dBFS).
+- Nota: No hay grabación CC0 de la Vickers K; se usa el último disparo de tres ráfagas de una ametralladora rápida de verdad disparando cartuchos de fogueo en un rodaje (se oyen de fondo los ventiladores del plató).
 
 ## disparo_suomi.ogg
 

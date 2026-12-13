@@ -34,6 +34,7 @@ RECETA recetas/<mod>.py (ver recetas/_comun.py y el ejemplo recetas/archipielago
   NOTE["clave"] = "texto en español"   # obligatorio cuando el sonido no es exactamente el objeto real descrito
   opciones: loop=segundos_de_fundido (OBLIGATORIO en claves BUCLE, p. ej. loop=1.5), fo=fundido salida, fi=fundido entrada,
             lufs=volumen objetivo (por defecto -18), peak, trim=False, hp=Hz (quitar graves/viento), stereo=False
+            tono=0.95 (se reproduce un 5 % más lento y más grave; lo usa el BAR, que comparte tomas con el M14)
   Variantes: la columna variantes dice cuántas tomas quiere el juego (clave, clave__2, clave__3...). Mejor tomas distintas
   (otro disparo, otro tramo, otra grabación) que repetir la misma.
 
@@ -44,8 +45,9 @@ NORMAS
      de arma, motor del mismo tipo: radial, rotativo, V12, turbina, diésel...) y pon una NOTE explicándolo. Nada de música,
      nada de sonidos de videojuego sintetizados si hay grabación real, nada de voces con palabras en inglés reconocibles en
      sonidos que no sean voces (los "clamor_*" son gritos de grupo: valen gritos de multitud/carga sin palabras claras).
-  3. Disparos: un disparo por archivo, < 2,5 s, con su cola de eco; las ráfagas de ametralladora: un tramo corto de ráfaga
-     (0,4-1,5 s). Explosiones < 4 s. Bucles (motores, ambientes): motores 4-12 s, ambientes 18-40 s, regulares, sin
+  3. Disparos: un disparo por archivo, < 2,5 s, con su cola de eco, también en las armas automáticas (desde 1.4.8 el juego
+     hace sonar una toma por disparo a la cadencia del arma: un tramo de ráfaga se oye como varias ráfagas pisadas). Lo
+     mejor es el último disparo de una ráfaga, con su cola limpia. Explosiones < 4 s. Bucles (motores, ambientes): motores 4-12 s, ambientes 18-40 s, regulares, sin
      golpes sueltos que delaten la costura. Usa an.py --env para elegir tramos limpios (sin aplausos, voces o golpes de micro).
   4. Toca SOLO: recetas/<tus mods>.py, logs/<tus mods>.json y data/mods/<tus mods>/packs/real_cc0/. Nada más del juego.
      No borres ni cambies los sintéticos de data/mods/<mod>/sonidos/.

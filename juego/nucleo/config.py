@@ -115,6 +115,7 @@ POR_DEFECTO: dict = {
 	"juego": {
 		"dificultad": "normal",          # facil, normal, dificil
 		"asistencia_punteria": 2,         # 0 nada, 1 tono guía, 2 tono y fijar objetivo, 3 giro automático
+		"tab_solo_a_tiro": False,         # 1.4.8 (foro): el tabulador solo da los enemigos a tiro de tu arma
 		"retirar_ayudas": False,          # las ayudas se quitan solas, con aviso, cuando mejoras (data/datos/aprendizaje.json)
 		"correr_por_defecto": False,
 		"velocidad_juego": 1.0,           # partidas sin conexión: 0.5, 0.75 o 1

@@ -61,6 +61,8 @@ for r in sorted(log, key=key):
         ch.append("se mantiene en estéreo")
     ch.append(f"convertido en bucle sin cortes con un fundido cruzado de {num(o['loop'])} segundos" if r["loop"]
               else "silencio inicial quitado y fundido de salida")
+    if o.get("tono"):
+        ch.append(f"un {round((1 - o['tono']) * 100)} % más lento y más grave")
     if o.get("hp"):
         ch.append(f"graves por debajo de {int(o['hp'])} Hz atenuados")
     ch.append(f"volumen ajustado ({'+' if r['gain'] >= 0 else ''}{num(r['gain'])} dB, pico a {num(r['peak'])} dBFS)")

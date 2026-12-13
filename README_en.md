@@ -96,13 +96,13 @@ The interface is in Spanish by default; choose English in Options, General, Lang
 - Loudness measured like an action game (about -18 LUFS in combat), with master volume up to 400% and adjustable sound range.
 - Adjustable direction cues: sounds behind you are duller and sounds above a little higher, so front is not confused with back nor up with down.
 - Eight HRTF profiles (head types) to pick the one that best fits your ears: the default one, three computed by the project and four measured from the University of York's SADIE II database.
-- A real CC0 recordings pack by default, with the author and source of every file credited. The built-in catalogue has 382 sounds (46 new in 1.4.8) and none is missing.
+- A real CC0 recordings pack by default, with the author and source of every file credited. The built-in catalogue has 382 sounds (46 new in 1.4.8) and none is missing. Each weapon recording is a single shot: on automatic, the game chains them at the weapon's real rate of fire.
 - Each weapon always sounds the same, so you can recognise it by ear, with an almost imperceptible change of pitch. If you prefer variety, turn on "Different takes on each shot".
 - Sound physics: sound travels at 343 m/s (a passing bullet is heard before the distant shot), occlusion, propagation through doors, breaches and corners, reverb by landscape, and distant gunfire and explosions.
 - A priority mix: critical sounds (grenades, passing bullets, damage) push the rest aside. A peak limiter and a voice cap keep it from turning into chaos.
 - Suppression you can feel: under heavy fire the sound dulls and you hear your breathing and heartbeat. It can be adjusted or turned off.
 - Realistic 3D sound (1.4.8), each part with its own checkbox in Options, Sound and music, "Realistic 3D sound": Doppler effect, high frequencies that fade with distance, the echo of each place, cockpit and armour, occlusion by material, ambient sounds anchored in the world, wildlife that falls silent with gunfire, layered explosions, exact rate of fire and three mix profiles. A passing bullet cracks right where it passes.
-- Echoes from nearby walls, like echolocation: your footsteps, your shots and the cane come back from the walls. Listening mode (the 6 key, still and crouched or prone) to hear nearby footsteps.
+- Echoes from nearby walls, like echolocation: your footsteps, your shots and the cane come back from the walls. Listening mode (the 7 key, held down, still and crouched or prone) to hear nearby footsteps.
 - Head tracking with OpenTrack (output "UDP over network", 127.0.0.1, port 4242): with a webcam or headphones with a gyroscope, you turn your head and the sound turns with it.
 
 ### Realistic physics
@@ -119,11 +119,11 @@ Since 1.4.8 the game has its own physics, identical in the offline game and on t
 - A route beacon that goes around obstacles, a map explorer with a grid, and a warning when you try to move forward but don't move.
 - "You've been spotted" and "you're being aimed at" warnings, "get down!" when artillery is about to land nearby, and a sound when you lose your locked target.
 - Flight aids (variometer, horizon, ground and stall warnings, altitude and heading assistant, automatic landing), a proximity sensor for driving and a sonar for sailing.
-- Aim assist is adjustable and never reveals an enemy your team can't really see.
+- Aim assist is adjustable and never reveals an enemy your team can't really see. If you like, Tab only picks the enemies within range of your weapon.
 
 ### Combat, wounds and platoon
 
-- Seven classes: assault, recon, medic, engineer, anti-tank, support and commando. You choose your main weapon when you spawn.
+- Seven classes: assault, recon, medic, engineer, anti-tank, support and commando. You choose your main weapon when you spawn. The engineer carries six weapons, including anti-tank and anti-personnel mines (in the Second World War, his army's own: the German S-mine 35, the American M2 or the Soviet POMZ-2).
 - Wounds: bleeding, bandaging, critically wounded soldiers calling for a medic, dragging to cover and medics who get you back up.
 - Every death is narrated: who killed you, with what, how far away and from where (Control + M repeats it).
 - Platoon: orders to your squad, wedge formation and control of another platoon soldier when you fall.
@@ -211,12 +211,12 @@ These are the defaults; all of them can be changed in Options, Keys. The full li
 | Move | W, S, A and D; left Shift runs |
 | Turn and aim | Arrows; Comma and Period turn 45 degrees; Minus turns around |
 | Stance | X crouch, Z prone, J jump |
-| Fire and reload | Space, R; 1 to 5 switch weapons; G grenade; Shift + F knife |
+| Fire and reload | Space, R; 1 to 6 switch weapons; G grenade; Shift + F knife |
 | Vehicles | E or Enter get in and out; X change seat; I vehicle status |
 | Where am I | L; Shift + L describes the area |
 | Compass and cardinal turn | C; Control + C |
 | Scanner, directional scanner and cane | Q; Control + Q; Alt + Q |
-| Listening mode (still and crouched or prone) | 6, held down |
+| Listening mode (still and crouched or prone) | 7, held down |
 | General, enemy and object radar | N; Control + N; Alt + N |
 | Route beacon and map explorer | B; F3 |
 | Health, flags, scoreboard and objective | H, O, M, K |

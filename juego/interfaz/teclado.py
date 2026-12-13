@@ -34,7 +34,7 @@ _ACCIONES = [
 	("bajar", es("Bajar una planta por la escalera"), "pie", [(K.K_END, "")], False),
 	("paracaidas", es("Abrir el paracaídas"), "pie", [(K.K_p, "")], False),
 	# 1.4.9: aguzar el oído (juego/interfaz/audio_mundo.py, _escuchar)
-	("escuchar", es("Modo escucha mientras la mantienes, quieto y agachado o cuerpo a tierra: baja el ambiente y suben los pasos y las recargas cercanos"), "pie", [(K.K_6, "")], True),
+	("escuchar", es("Modo escucha mientras la mantienes, quieto y agachado o cuerpo a tierra: baja el ambiente y suben los pasos y las recargas cercanos"), "pie", [(K.K_7, "")], True),
 	# Combate
 	("disparar", es("Disparar o usar el equipo mientras la mantienes"), "general", [(K.K_SPACE, "")], True),
 	("recargar", es("Recargar"), "general", [(K.K_r, "")], False),
@@ -43,6 +43,7 @@ _ACCIONES = [
 	("arma_3", es("Arma o ranura 3"), "general", [(K.K_3, "")], False),
 	("arma_4", es("Arma o ranura 4"), "general", [(K.K_4, "")], False),
 	("arma_5", es("Arma o ranura 5"), "general", [(K.K_5, "")], False),
+	("arma_6", es("Arma o ranura 6"), "general", [(K.K_6, "")], False),
 	("granada", es("Lanzar una granada sin cambiar de arma"), "pie", [(K.K_g, "")], False),
 	("cuchillo", es("Cuchillada rápida: por la espalda o sin que te vean, elimina en silencio"), "pie", [(K.K_f, "shift")], False),
 	("vendar", es("Vendarte si sangras: quédate quieto tres segundos"), "pie", [(K.K_f, "ctrl")], False),

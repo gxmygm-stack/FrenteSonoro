@@ -1519,7 +1519,7 @@ class PantallaJuego(Pantalla):
 		txt = tr("Tickets: nosotros {a}, ellos {b}.").format(a=tk.get(mi, 0), b=tk.get(otro, 0))
 		if bs:
 			txt += " " + tr("Banderas: {a} nuestras, {b} suyas.").format(a=mias, b=suyas)
-		txt += " " + tr("Tú: {b} bajas, {m} caídas, {p} puntos.").format(b=yo.get("bajas", 0), m=yo.get("muertes", 0), p=yo.get("puntos", 0))
+		txt += " " + tr("Tú: {b} enemigos abatidos, caído {m} veces, {p} puntos.").format(b=yo.get("bajas", 0), m=yo.get("muertes", 0), p=yo.get("puntos", 0))
 		return txt
 
 	def _texto_objetivo(self) -> str:
@@ -2018,6 +2018,17 @@ class PantallaJuego(Pantalla):
 			self.blanco = None
 			self.decir(tr("No hay enemigos a la vista delante de ti."))
 			return
+		if self.cfg.obtener("juego.tab_solo_a_tiro", False):
+			# 1.4.8 (foro): el tabulador solo da los enemigos a los que llega tu arma de ahora.
+			arma = self._alcance_arma_actual()
+			if arma is not None:
+				a_tiro = [c for c in cands if c[5] <= arma]
+				if not a_tiro:
+					self.blanco = None
+					self.decir(tr("Hay {n} enemigos a la vista, pero ninguno a tiro: tu arma llega a {a}.").format(
+						n=len(cands), a=geo.metros(arma)))
+					return
+				cands = a_tiro
 		ids = [c[1]["id"] for c in cands]
 		i = (ids.index(self.blanco) + delta) % len(ids) if self.blanco in ids else 0
 		self.blanco = ids[i]

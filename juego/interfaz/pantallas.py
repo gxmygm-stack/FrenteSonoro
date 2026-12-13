@@ -496,6 +496,8 @@ def menu_opciones(app) -> None:
 				   tr("Lo bien que ven, oyen, apuntan y reaccionan los enemigos en la partida rápida y las batallas. Las misiones traen la suya. Personalizado usa lo que pongas en data, datos, ia.json.")),
 			ajuste(tr("Ayuda de puntería"), [(0, tr("ninguna")), (1, tr("tono guía")), (2, tr("tono y elegir blanco con Tab y T")), (3, tr("además, la mira sigue al blanco al disparar"))],
 				   cfg.obtener("juego.asistencia_punteria"), poner("juego.asistencia_punteria"), tr("Solo ayuda con enemigos que tu equipo ve de verdad.")),
+			casilla(tr("El tabulador solo elige enemigos a tiro de tu arma"), "juego.tab_solo_a_tiro",
+					tr("Si lo marcas, Tab solo pasa por los enemigos a los que llega el arma que llevas en la mano: una pistola, los de menos de cien metros; un fusil de tirador, muchos más. Si hay enemigos a la vista pero ninguno a tiro, te lo dice con el alcance de tu arma.")),
 			casilla(tr("Correr por defecto (Mayúsculas para andar)"), "juego.correr_por_defecto", tr("Si lo marcas, siempre corres y Mayúsculas te hace andar. Correr hace más ruido.")),
 			ajuste(tr("Radar de contactos (N)"), [("completo", tr("enemigos a la vista y compañeros")), ("aliados", tr("solo compañeros")), ("no", tr("desactivado"))],
 				   cfg.obtener("juego.radar", "completo"), poner("juego.radar"), tr("Para más realismo, sin radar de enemigos: solo lo que oyes.")),
@@ -999,11 +1001,9 @@ def _cambiar_idioma(app):
 
 def _cambiar_pack(app):
 	def f(v):
+		# 1.4.9: el pack se carga en segundo plano (App._revisar_sonidos): el menú sigue respondiendo y la voz avisa
+		# al empezar, cada 25 % y al acabar.
 		app.cfg.poner("audio.pack_sonidos", v)
-		app.voz.decir(tr("Cargando el pack..."), True)
-		app.banco.pack = v
-		app.banco.cargar()
-		app.sonar("ui_aceptar")
 	return f
 
 

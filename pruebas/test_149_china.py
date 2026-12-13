@@ -11,7 +11,7 @@ from juego.simulacion import campanas, datos, modos
 from juego.simulacion.simulacion import PASO, Simulacion
 
 NACIONES = ("china", "china_x", "japon_1937")
-GENERICAS_A_PROPOSITO = {"botiquin", "reparacion", "prismaticos", "cuchillo", "mina", "explosivo", "abastecimiento"}
+GENERICAS_A_PROPOSITO = {"botiquin", "reparacion", "prismaticos", "cuchillo", "mina", "mina_ap", "explosivo", "abastecimiento"}
 MAPAS = ("h_shanghai_sihang", "h_taierzhuang", "h_changsha", "h_yenangyaung", "h_hukawng", "h_myitkyina")
 
 

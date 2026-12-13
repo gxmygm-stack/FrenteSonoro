@@ -40,31 +40,58 @@ NOTE["disparo_m79"] = ("No hay grabación CC0 del M79; se usan dos grabaciones d
                        "granada de 40 milímetros con el mismo «bloop».")
 
 # DShK: faltaba la tercera toma; se añade una ametralladora Browning M2 del calibre 50 en combate real
-a("disparo_dshk", 249146, 17.95, 0.51)
-a("disparo_dshk__2", 249146, 8.72, 0.51)
-a("disparo_dshk__3", 339976, 0.85, 1.0)                 # ikbenraar: M2 .50 en Telskuf (Irak)
-NOTE["disparo_dshk"] = ("No hay grabación CC0 de la DShK; se usan ametralladoras pesadas del calibre 50 (12,7 milímetros, "
-                        "el mismo de la DShK); la tercera toma es una Browning M2 disparando en combate real.")
+# 1.4.8 (foro): un solo disparo por archivo. El juego hace sonar una toma por disparo, a la cadencia real del arma;
+# las tomas que eran tramos de ráfaga sonaban a ráfaga con un solo tiro y se pisaban en automático. Ahora cada toma
+# es el último disparo de una ráfaga (o un disparo suelto), con su cola limpia, cortado antes de cualquier otro tiro.
+a("disparo_dshk", 249146, 17.914, 0.80)
+NOTE["disparo_dshk"] = ("No hay grabación CC0 de la DShK; se usa una ametralladora pesada del calibre 50 (12,7 milímetros, "
+                        "el mismo de la DShK): el último disparo de una ráfaga, con su cola.")
 
 # Bren: tres ráfagas distintas de la misma grabación de una Bren (antes, dos tomas y una muy corta)
-multi("disparo_bren", 675591, [(0.15, 1.0), (5.93, 1.0), (18.36, 1.0)])
-NOTE["disparo_bren"] = "Es una ametralladora Bren oída a cierta distancia, de una colección antigua de efectos de sonido."
+# La única Bren CC0 (craigsmith, 675591) está grabada tan lejos que los tiros se funden: no tiene ningún disparo suelto.
+a("disparo_bren", 834247, 1.056, 1.0)
+NOTE["disparo_bren"] = ("La única grabación CC0 de una Bren está tomada tan lejos que sus tiros se funden y no se puede sacar "
+                        "uno suelto; se usa una ametralladora ligera real grabada de cerca (con una Zoom H5; su autor no dice "
+                        "el modelo): el último disparo de una ráfaga corta, con su cola.")
 
 # DP-28: antes una sola toma, muy rápida (unos 1000 disparos por minuto) y casi saturada;
 # ahora ráfagas limpias de una ametralladora ligera de época, de cadencia parecida (unos 600 por minuto)
-multi("disparo_dp28", 675593, [(10.45, 1.0), (13.72, 0.95), (18.36, 0.9)])
-NOTE["disparo_dp28"] = ("No hay grabación CC0 de la DP-28; se usan ráfagas de una ametralladora ligera de época, de cadencia "
-                        "parecida, de una colección antigua de efectos de sonido; su autor no dice el modelo.")
+a("disparo_dp28", 675593, 4.216, 0.92)
+NOTE["disparo_dp28"] = ("No hay grabación CC0 de la DP-28; se usa una ametralladora ligera de época, de cadencia parecida, de "
+                        "una colección antigua de efectos de sonido (el último disparo de una ráfaga, con su cola: en las demás "
+                        "los tiros se funden); su autor no dice el modelo.")
 
 # Tipo 99: antes recortes de 0,2 segundos de una batalla con mucho ruido de fondo
-multi("disparo_type99", 675593, [(21.62, 0.95), (25.98, 0.95), (30.70, 0.9)])
-NOTE["disparo_type99"] = ("No hay grabación CC0 de la Tipo 99; se usan ráfagas limpias de una ametralladora ligera de época, "
-                          "de una colección antigua de efectos de sonido; su autor no dice el modelo.")
+multi("disparo_type99", 486052, [(2.580, 0.80), (15.438, 0.80), (11.050, 0.80)])
+NOTE["disparo_type99"] = ("No hay grabación CC0 de la Tipo 99; se usa una ametralladora de época sin ambiente, de una colección "
+                          "antigua de efectos de sonido (el último disparo de tres ráfagas, con su cola, distintos de los de la "
+                          "Tipo 92 y la Breda); su autor no dice el modelo. Antes era otra grabación en la que los tiros de "
+                          "cada ráfaga se funden y no se puede sacar uno suelto.")
 
 # Tipo 92 y Breda: ametralladora antigua lenta (unos 460 disparos por minuto, como ellas) y sin ambiente
-multi("disparo_type92", 486052, [(1.45, 0.55), (12.25, 0.6), (16.95, 0.6)])
-NOTE["disparo_type92"] = ("No hay grabación CC0 de la Tipo 92; se usan ráfagas cortas de una ametralladora antigua de "
-                          "cadencia lenta, parecida a la suya, de una colección antigua de efectos de sonido.")
-multi("disparo_breda", 486052, [(3.78, 0.8), (19.78, 0.8)])
-NOTE["disparo_breda"] = ("No hay grabación CC0 de la Breda; se usan ráfagas de una ametralladora antigua de cadencia lenta, "
-                         "parecida a la suya, de una colección antigua de efectos de sonido.")
+multi("disparo_type92", 486052, [(7.106, 0.80), (22.224, 0.62), (13.338, 0.80)])
+NOTE["disparo_type92"] = ("No hay grabación CC0 de la Tipo 92; se usa una ametralladora antigua de cadencia lenta, parecida "
+                          "a la suya, de una colección antigua de efectos de sonido (el último disparo de tres ráfagas, con su "
+                          "cola).")
+multi("disparo_breda", 486052, [(5.120, 0.80), (18.346, 0.80)])
+NOTE["disparo_breda"] = ("No hay grabación CC0 de la Breda; se usa una ametralladora antigua de cadencia lenta, parecida a la "
+                         "suya, de una colección antigua de efectos de sonido (el último disparo de dos ráfagas, con su cola, "
+                         "distintos de los de la Tipo 92).")
+
+# Más ametralladoras que traían varios disparos en cada toma (1.4.8, foro)
+multi("disparo_ametralladora_pesada", 160355, [(2.268, 0.28), (3.842, 0.28)])
+NOTE["disparo_ametralladora_pesada"] = ("Ametralladora del calibre 50 de un vehículo antiaéreo Avenger en unas prácticas: "
+                                        "disparos sueltos, cortados antes del siguiente.")
+a("disparo_avion", 239138, 3.230, 0.48)
+NOTE["disparo_avion"] = ("Es una ametralladora del calibre 50, el de las Browning M2 de las alas de muchos cazas de la época: "
+                         "el último disparo de una ráfaga, con su cola.")
+multi("disparo_browning_50", 183656, [(28.066, 0.90), (32.666, 0.90), (30.420, 0.90)])
+NOTE["disparo_browning_50"] = ("Es una ametralladora del calibre 50 montada en un vehículo (vídeo del Gobierno de Estados "
+                               "Unidos): disparos sueltos o el último de una ráfaga, con su cola.")
+multi("disparo_m60", 205901, [(28.534, 0.80), (9.314, 0.80), (5.142, 0.80)])
+NOTE["disparo_m60"] = ("No hay grabación CC0 de la M60 con disparos sueltos (la de una GPMG británica con alondras, que se usaba "
+                       "antes, solo trae ráfagas cuyos tiros se funden); se usa una ametralladora real disparando cartuchos "
+                       "de fogueo en un rodaje (el último disparo de tres ráfagas, con su cola); su autor no dice el modelo.")
+multi("disparo_maxim", 802672, [(13.938, 0.80), (32.948, 0.80), (21.484, 0.80)])
+NOTE["disparo_maxim"] = ("Son ametralladoras de principios del siglo XX, como la Maxim, disparando cartuchos de fogueo en una "
+                         "recreación histórica; su autor no dice el modelo exacto. Cada toma es un disparo con su cola.")

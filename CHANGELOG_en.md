@@ -53,9 +53,48 @@ All important changes to Sound Front are recorded here. The format follows the i
 - Anchored ambiences (juego/audio/ambiente_mundo.py): the surf on the real shore, the leaves in the treetops, the front from where the fighting is and the rain depending on where you are.
 - Echo recorded in real places (convolution): the game ships five impulse responses in data/sonidos/ir. Church: St Andrew's Church; bunker: the R1 nuclear reactor hall in Stockholm; tunnel: Innocent Railway Tunnel in Edinburgh; forest: Wheldrake Wood in York (these four from OpenAIR, University of York, CC BY 4.0); armoured vehicle cockpit: the inside of a lift (Freesound, CC0). Authors, changes and licences in data/sonidos/ir/CREDITOS.md and in LICENSES_en.md. Where there is no recording, the calculated echo is still used.
 - Head tracking with OpenTrack (juego/audio/seguimiento_cabeza.py), submenu "Head tracking (OpenTrack)": output "UDP over network", address 127.0.0.1 and port 4242, with a webcam or headphones with a gyroscope. Only the hearing turns, never the weapon. Off by default.
-- Listening mode: holding the 6 key while still and crouched or prone lowers the ambience and distant combat and raises nearby footsteps, reloads and rustles. On the controller it has no default button: assign it in Options, Controller, Buttons on foot.
+- Listening mode: holding the 7 key while still and crouched or prone lowers the ambience and distant combat and raises nearby footsteps, reloads and rustles. On the controller it has no default button: assign it in Options, Controller, Buttons on foot.
 - Options, Controller, "Environmental vibration": the controller vibrates with bullets that graze you (more on their side), ricochets off your armour, the blast wave, your vehicle's bumps and crashes, the plane's buffeting before a stall and a deep rumble when an enemy tank is less than 50 metres away. On by default.
 - 46 new sounds with real CC0 recordings from Freesound. The realism ones are added by herramientas/sonidos_realismo.py, each with a fallback sound: bullet crack and whistle, ricochets and penetrations on armour, casings and grenades by surface, falling debris, shrapnel, blast wave, suspension, skids, a coughing engine, ammunition cooking off, wind on the fuselage, wildlife, rain on the roof, the leaves and metal, waves, clothing, going prone, bipod, last rounds in the magazine and a hot barrel. The other three are the Chinese roar and bugle and a crowd on the shore. The built-in catalogue now has 382 sounds. Credits in data/sonidos/packs/real_cc0/CREDITOS.md.
+
+### Instant sound settings (forum)
+
+- On the forum people reported that the game froze for up to 50 seconds when changing the pack or the equalization, sometimes with a horrible sound loop. Now "Sound pack", "Equalization", its strength and the per-ear treble of the stereo engine are applied in the background (Banco.recargar in juego/audio/sonidos.py): worker threads read, decode and equalize, and the main thread puts the keys in little by little, each one with all its takes at once. The menu keeps responding and no key is left without sound.
+- The voice tells you when it starts ("Loading the pack...", "Applying the equalization..." or "Applying the per-ear treble adjustment..."), every 25% if loading takes more than a second ("50% loaded.") and when it finishes ("Pack loaded.", "Equalization applied."). When a pack finishes, the accept sound plays. This also applies when changing profile and when going back to the factory options (App._revisar_sonidos).
+- Anything that was playing in a loop (engines, ambiences) keeps the previous sound until it starts again: OpenAL doesn't allow deleting a buffer that is playing, so it is deleted when its source releases it.
+- Equalization is much faster: it uses a fast-length FFT (factors 2, 3 and 5) and the calculation takes 2 to 7 times less with the same curve (less than 0.5 dB of difference). With the OpenAL engine, the bank keeps the samples without equalization, so changing it no longer reads the disk again; the stereo engine does reread them, but in the background.
+- Startup is faster: each sound folder is read only once (os.scandir) and OpenAL no longer keeps a second copy of each sound (about 270 MB less).
+- "HRTF binaural", "Sound engine" and "3D sound output" are still applied when you reopen the game.
+- New tool for developers: herramientas/medir_opciones_sonido.py times each option in Options, Sound and music (and its submenus) with the real engine and without playing sound: how long it takes on the main thread, what it leaves in the background and the longest frame. It uses temporary options and doesn't touch yours.
+
+### One shot per take (forum)
+
+- On the forum people reported that the MP 40 and the StG 44 sounded like a burst with a single shot, and that on automatic the bursts overlapped. Since 1.4.8 the game plays one take per shot, at the weapon's rate of fire, so each take has to be a single shot.
+- 124 recordings of the real pack (data/sonidos/packs/real_cc0) and of the mods' real packs have been trimmed to a single shot, with their echo tail (recipes in herramientas/sonidos_cc0; credits updated in each CREDITOS.md).
+- New recordings, also CC0 from Freesound, for the Bren, the M60 and the Type 99.
+- 13 machine guns of the "Generated sounds" pack (the default one, data/sonidos/serie) sounded like a retro 8-bit machine gun: fixed.
+
+### Anti-personnel mines (forum)
+
+- The engineer carries anti-personnel mines in slot 4, after the anti-tank mine (data/datos/clases.json). In the Second World War, each army has its own: the German S-mine 35 (the Allies' "Bouncing Betty"), the American M2 bounding mine (also the Marines and the Chinese X Force), the Soviet POMZ-2 (also the Polish 1st Army in the East) and a generic one for the other armies. In Vietnam, the engineer also carries the generic one in that slot.
+- They go off when an enemy on foot steps on one or trips the wire; vehicles don't set them off, and neither do teammates. They use the anti-personnel mine logic the game already had (armas_sim._mina_antipersona). They count towards the limit of six mines placed and the mine detector finds them.
+- They are added by herramientas/datos_minas.py (idempotent; it runs after datos_segunda_guerra.py, datos_polonia.py and datos_china.py, which rewrite naciones.json).
+
+### Keys
+
+- The 6 key is now "Weapon or slot 6" (arma_6), because classes can have 6 weapons and the engineer does.
+- Listening mode moves to the 7 key, held down.
+- In the editor, classes accept 6 slots (editor/modelo.py and editor/plantillas.py).
+- teclas.html, teclas_en.html and teclas_zh.html, up to date.
+
+### Tab, only in range (forum)
+
+- New option in Options, Gameplay and aids, next to "Aim assist": "Tab only picks enemies within range of your weapon" (juego.tab_solo_a_tiro, off). With it, Tab only goes through the enemies your weapon in hand can reach.
+- If none are in range, it says so: "3 enemies in sight, but none within range: your weapon reaches 50 metres".
+
+### Clearer statistics (forum)
+
+- Where it said "kills" and "deaths" it now says "enemies killed" and "fell N times": on the scoreboard (M and Shift + M), in the summary at the end of the match and in the profile.
 
 ### Engine
 
@@ -88,6 +127,7 @@ All important changes to Sound Front are recorded here. The format follows the i
 
 - test_148_idiomas.py (the English fallback, the complete catalogues and that every manual and LEEME has its translation) and test_148_polonia.py (the armies, the allied squads, the interception and the secrets that make sound).
 - test_149_fisica.py (ballistics, penetration, armour, subsystems, grenades, blast wave, wind and vehicles), test_149_audio.py (3D sound realism, the echoes, OpenTrack and listening mode) and test_149_china.py (the three armies, the maps, the operations and the campaign).
+- test_149_ajustes_rapidos.py (the fast equalization, the same as before, the background loading with its messages and that no sound is left without a buffer) and test_149_foro.py (the engineer's anti-personnel mines, the Tab option and the statistics).
 
 ## 1.4.7, 2026-12-12
 

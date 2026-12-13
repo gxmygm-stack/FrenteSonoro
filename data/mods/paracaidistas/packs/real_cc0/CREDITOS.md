@@ -119,28 +119,8 @@ Todas proceden de Freesound (freesound.org) y su página indica la licencia Crea
 - Autor: craigsmith
 - Página: https://freesound.org/people/craigsmith/sounds/675593/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 0,20, 1,48 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+8,41 dB, pico a -3,52 dBFS).
-- Nota: Ráfagas de una ametralladora ligera de época grabada en sonido óptico (modelo no identificado); no es una MG 34 confirmada.
-
-## disparo_mg34__2.ogg
-
-- Clave: disparo_mg34 (Ráfaga de la MG 34: más rápida y aguda que una ametralladora aliada, menos que la MG 42.)
-- Original: S19-02 Light machine gun from optical.wav
-- Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/675593/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 3,45, 1,45 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+6,08 dB, pico a -3,09 dBFS).
-- Nota: Ráfagas de una ametralladora ligera de época grabada en sonido óptico (modelo no identificado); no es una MG 34 confirmada.
-
-## disparo_mg34__3.ogg
-
-- Clave: disparo_mg34 (Ráfaga de la MG 34: más rápida y aguda que una ametralladora aliada, menos que la MG 42.)
-- Original: S19-02 Light machine gun from optical.wav
-- Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/675593/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 6,10, 1,34 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+6,34 dB, pico a -3,40 dBFS).
-- Nota: Ráfagas de una ametralladora ligera de época grabada en sonido óptico (modelo no identificado); no es una MG 34 confirmada.
+- Cambios: recortado desde el segundo 4,22, 1,20 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+9,78 dB, pico a -1,50 dBFS).
+- Nota: Último disparo de una ráfaga (en las demás los tiros se funden) de una ametralladora ligera de época grabada en sonido óptico (modelo no identificado); no es una MG 34 confirmada.
 
 ## explosion_gammon.ogg
 

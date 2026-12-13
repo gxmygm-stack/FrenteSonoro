@@ -49,7 +49,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: qubodup
 - Página: https://freesound.org/people/qubodup/sounds/160355/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 2,27, 0,75 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+3,35 dB, pico a -1,50 dBFS).
+- Cambios: recortado desde el segundo 2,27, 0,28 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+3,36 dB, pico a -1,50 dBFS).
+- Nota: Ametralladora del calibre 50 de un vehículo antiaéreo Avenger en unas prácticas: disparos sueltos, cortados antes del siguiente.
 
 ## disparo_ametralladora_pesada__2.ogg
 
@@ -58,16 +59,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: qubodup
 - Página: https://freesound.org/people/qubodup/sounds/160355/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 3,38, 0,75 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+3,67 dB, pico a -2,98 dBFS).
-
-## disparo_ametralladora_pesada__3.ogg
-
-- Clave: disparo_ametralladora_pesada (Ametralladora pesada de vehículo o nido: disparo grave; en ráfaga se repite despacio.)
-- Original: Air Defense Artillery Avenger Training .50cal (tH4YBTw8vk8).flac
-- Autor: qubodup
-- Página: https://freesound.org/people/qubodup/sounds/160355/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 4,45, 0,75 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+6,95 dB, pico a -1,50 dBFS).
+- Cambios: recortado desde el segundo 3,84, 0,28 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+8,41 dB, pico a -2,41 dBFS).
+- Nota: Ametralladora del calibre 50 de un vehículo antiaéreo Avenger en unas prácticas: disparos sueltos, cortados antes del siguiente.
 
 ## disparo_avion.ogg
 
@@ -76,25 +69,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: qubodup
 - Página: https://freesound.org/people/qubodup/sounds/239138/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 1,73, 0,55 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-2,21 dB, pico a -2,42 dBFS).
-
-## disparo_avion__2.ogg
-
-- Clave: disparo_avion (Ametralladoras de ala de un avión: disparo agudo que en ráfaga suena como un tableteo rápido.)
-- Original: 50 Cal MG
-- Autor: qubodup
-- Página: https://freesound.org/people/qubodup/sounds/239138/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 0,45, 0,60 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-1,34 dB, pico a -1,50 dBFS).
-
-## disparo_avion__3.ogg
-
-- Clave: disparo_avion (Ametralladoras de ala de un avión: disparo agudo que en ráfaga suena como un tableteo rápido.)
-- Original: 50 Cal MG
-- Autor: qubodup
-- Página: https://freesound.org/people/qubodup/sounds/239138/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 3,22, 0,45 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-1,61 dB, pico a -1,67 dBFS).
+- Cambios: recortado desde el segundo 3,23, 0,48 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-1,66 dB, pico a -1,72 dBFS).
+- Nota: Es una ametralladora del calibre 50, el de las Browning M2 de las alas de muchos cazas de la época: el último disparo de una ráfaga, con su cola.
 
 ## disparo_pistola.ogg
 
@@ -229,48 +205,18 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: klangfabrik
 - Página: https://freesound.org/people/klangfabrik/sounds/249146/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 17,95, 0,51 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+12,01 dB, pico a -1,50 dBFS).
-- Nota: No hay grabación CC0 de la DShK; se usan ametralladoras pesadas del calibre 50 (12,7 milímetros, el mismo de la DShK); la tercera toma es una Browning M2 disparando en combate real.
-
-## disparo_dshk__2.ogg
-
-- Clave: disparo_dshk (La DShK: golpes muy graves y lentos de 12,7 milímetros.)
-- Original: 50 CAL Machine Gun.wav
-- Autor: klangfabrik
-- Página: https://freesound.org/people/klangfabrik/sounds/249146/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 8,72, 0,51 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+14,76 dB, pico a -1,50 dBFS).
-- Nota: No hay grabación CC0 de la DShK; se usan ametralladoras pesadas del calibre 50 (12,7 milímetros, el mismo de la DShK); la tercera toma es una Browning M2 disparando en combate real.
+- Cambios: recortado desde el segundo 17,91, 0,80 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+3,18 dB, pico a -1,50 dBFS).
+- Nota: No hay grabación CC0 de la DShK; se usa una ametralladora pesada del calibre 50 (12,7 milímetros, el mismo de la DShK): el último disparo de una ráfaga, con su cola.
 
 ## disparo_bren.ogg
 
 - Clave: disparo_bren (Disparo regular y preciso del Bren.)
-- Original: S20-23 distant sound of a Bren machine gun.wav
-- Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/675591/
+- Original: short burst from a light machine gun
+- Autor: barryshamir
+- Página: https://freesound.org/people/barryshamir/sounds/834247/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 0,15, 0,99 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+10,24 dB, pico a -2,33 dBFS).
-- Nota: Es una ametralladora Bren oída a cierta distancia, de una colección antigua de efectos de sonido.
-
-## disparo_bren__2.ogg
-
-- Clave: disparo_bren (Disparo regular y preciso del Bren.)
-- Original: S20-23 distant sound of a Bren machine gun.wav
-- Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/675591/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 5,93, 1,00 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+9,36 dB, pico a -2,23 dBFS).
-- Nota: Es una ametralladora Bren oída a cierta distancia, de una colección antigua de efectos de sonido.
-
-## disparo_bren__3.ogg
-
-- Clave: disparo_bren (Disparo regular y preciso del Bren.)
-- Original: S20-23 distant sound of a Bren machine gun.wav
-- Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/675591/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 18,36, 1,00 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+10,58 dB, pico a -1,74 dBFS).
-- Nota: Es una ametralladora Bren oída a cierta distancia, de una colección antigua de efectos de sonido.
+- Cambios: recortado desde el segundo 1,06, 1,00 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+25,90 dB, pico a -1,50 dBFS).
+- Nota: La única grabación CC0 de una Bren está tomada tan lejos que sus tiros se funden y no se puede sacar uno suelto; se usa una ametralladora ligera real grabada de cerca (con una Zoom H5; su autor no dice el modelo): el último disparo de una ráfaga corta, con su cola.
 
 ## disparo_dp28.ogg
 
@@ -279,58 +225,38 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: craigsmith
 - Página: https://freesound.org/people/craigsmith/sounds/675593/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 10,45, 0,92 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+4,16 dB, pico a -5,00 dBFS).
-- Nota: No hay grabación CC0 de la DP-28; se usan ráfagas de una ametralladora ligera de época, de cadencia parecida, de una colección antigua de efectos de sonido; su autor no dice el modelo.
-
-## disparo_dp28__2.ogg
-
-- Clave: disparo_dp28 (Ráfaga de la ametralladora ligera DP-28.)
-- Original: S19-02 Light machine gun from optical.wav
-- Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/675593/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 13,72, 0,89 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+3,95 dB, pico a -5,42 dBFS).
-- Nota: No hay grabación CC0 de la DP-28; se usan ráfagas de una ametralladora ligera de época, de cadencia parecida, de una colección antigua de efectos de sonido; su autor no dice el modelo.
-
-## disparo_dp28__3.ogg
-
-- Clave: disparo_dp28 (Ráfaga de la ametralladora ligera DP-28.)
-- Original: S19-02 Light machine gun from optical.wav
-- Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/675593/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 18,36, 0,86 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+6,90 dB, pico a -5,24 dBFS).
-- Nota: No hay grabación CC0 de la DP-28; se usan ráfagas de una ametralladora ligera de época, de cadencia parecida, de una colección antigua de efectos de sonido; su autor no dice el modelo.
+- Cambios: recortado desde el segundo 4,22, 0,92 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+9,78 dB, pico a -1,50 dBFS).
+- Nota: No hay grabación CC0 de la DP-28; se usa una ametralladora ligera de época, de cadencia parecida, de una colección antigua de efectos de sonido (el último disparo de una ráfaga, con su cola: en las demás los tiros se funden); su autor no dice el modelo.
 
 ## disparo_type99.ogg
 
 - Clave: disparo_type99 (Ráfaga lenta de la ametralladora ligera Tipo 99.)
-- Original: S19-02 Light machine gun from optical.wav
+- Original: R30-31-Old Machine Gun Without Ambience.wav
 - Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/675593/
+- Página: https://freesound.org/people/craigsmith/sounds/486052/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 21,62, 0,89 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+4,63 dB, pico a -4,68 dBFS).
-- Nota: No hay grabación CC0 de la Tipo 99; se usan ráfagas limpias de una ametralladora ligera de época, de una colección antigua de efectos de sonido; su autor no dice el modelo.
+- Cambios: recortado desde el segundo 2,58, 0,80 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+14,66 dB, pico a -1,50 dBFS).
+- Nota: No hay grabación CC0 de la Tipo 99; se usa una ametralladora de época sin ambiente, de una colección antigua de efectos de sonido (el último disparo de tres ráfagas, con su cola, distintos de los de la Tipo 92 y la Breda); su autor no dice el modelo. Antes era otra grabación en la que los tiros de cada ráfaga se funden y no se puede sacar uno suelto.
 
 ## disparo_type99__2.ogg
 
 - Clave: disparo_type99 (Ráfaga lenta de la ametralladora ligera Tipo 99.)
-- Original: S19-02 Light machine gun from optical.wav
+- Original: R30-31-Old Machine Gun Without Ambience.wav
 - Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/675593/
+- Página: https://freesound.org/people/craigsmith/sounds/486052/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 25,98, 0,89 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+4,60 dB, pico a -5,82 dBFS).
-- Nota: No hay grabación CC0 de la Tipo 99; se usan ráfagas limpias de una ametralladora ligera de época, de una colección antigua de efectos de sonido; su autor no dice el modelo.
+- Cambios: recortado desde el segundo 15,44, 0,80 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+15,22 dB, pico a -1,50 dBFS).
+- Nota: No hay grabación CC0 de la Tipo 99; se usa una ametralladora de época sin ambiente, de una colección antigua de efectos de sonido (el último disparo de tres ráfagas, con su cola, distintos de los de la Tipo 92 y la Breda); su autor no dice el modelo. Antes era otra grabación en la que los tiros de cada ráfaga se funden y no se puede sacar uno suelto.
 
 ## disparo_type99__3.ogg
 
 - Clave: disparo_type99 (Ráfaga lenta de la ametralladora ligera Tipo 99.)
-- Original: S19-02 Light machine gun from optical.wav
+- Original: R30-31-Old Machine Gun Without Ambience.wav
 - Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/675593/
+- Página: https://freesound.org/people/craigsmith/sounds/486052/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 30,70, 0,80 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+4,70 dB, pico a -5,46 dBFS).
-- Nota: No hay grabación CC0 de la Tipo 99; se usan ráfagas limpias de una ametralladora ligera de época, de una colección antigua de efectos de sonido; su autor no dice el modelo.
+- Cambios: recortado desde el segundo 11,05, 0,80 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+14,01 dB, pico a -1,50 dBFS).
+- Nota: No hay grabación CC0 de la Tipo 99; se usa una ametralladora de época sin ambiente, de una colección antigua de efectos de sonido (el último disparo de tres ráfagas, con su cola, distintos de los de la Tipo 92 y la Breda); su autor no dice el modelo. Antes era otra grabación en la que los tiros de cada ráfaga se funden y no se puede sacar uno suelto.
 
 ## disparo_type92.ogg
 
@@ -339,8 +265,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: craigsmith
 - Página: https://freesound.org/people/craigsmith/sounds/486052/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 1,45, 0,55 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+13,16 dB, pico a -2,96 dBFS).
-- Nota: No hay grabación CC0 de la Tipo 92; se usan ráfagas cortas de una ametralladora antigua de cadencia lenta, parecida a la suya, de una colección antigua de efectos de sonido.
+- Cambios: recortado desde el segundo 7,11, 0,80 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+14,09 dB, pico a -1,50 dBFS).
+- Nota: No hay grabación CC0 de la Tipo 92; se usa una ametralladora antigua de cadencia lenta, parecida a la suya, de una colección antigua de efectos de sonido (el último disparo de tres ráfagas, con su cola).
 
 ## disparo_type92__2.ogg
 
@@ -349,8 +275,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: craigsmith
 - Página: https://freesound.org/people/craigsmith/sounds/486052/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 12,25, 0,53 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+12,89 dB, pico a -2,64 dBFS).
-- Nota: No hay grabación CC0 de la Tipo 92; se usan ráfagas cortas de una ametralladora antigua de cadencia lenta, parecida a la suya, de una colección antigua de efectos de sonido.
+- Cambios: recortado desde el segundo 22,22, 0,62 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+14,16 dB, pico a -1,50 dBFS).
+- Nota: No hay grabación CC0 de la Tipo 92; se usa una ametralladora antigua de cadencia lenta, parecida a la suya, de una colección antigua de efectos de sonido (el último disparo de tres ráfagas, con su cola).
 
 ## disparo_type92__3.ogg
 
@@ -359,8 +285,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: craigsmith
 - Página: https://freesound.org/people/craigsmith/sounds/486052/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 16,95, 0,35 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+12,45 dB, pico a -4,01 dBFS).
-- Nota: No hay grabación CC0 de la Tipo 92; se usan ráfagas cortas de una ametralladora antigua de cadencia lenta, parecida a la suya, de una colección antigua de efectos de sonido.
+- Cambios: recortado desde el segundo 13,34, 0,80 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+14,87 dB, pico a -1,50 dBFS).
+- Nota: No hay grabación CC0 de la Tipo 92; se usa una ametralladora antigua de cadencia lenta, parecida a la suya, de una colección antigua de efectos de sonido (el último disparo de tres ráfagas, con su cola).
 
 ## disparo_breda.ogg
 
@@ -369,8 +295,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: craigsmith
 - Página: https://freesound.org/people/craigsmith/sounds/486052/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 3,78, 0,80 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+12,14 dB, pico a -3,48 dBFS).
-- Nota: No hay grabación CC0 de la Breda; se usan ráfagas de una ametralladora antigua de cadencia lenta, parecida a la suya, de una colección antigua de efectos de sonido.
+- Cambios: recortado desde el segundo 5,12, 0,80 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+13,99 dB, pico a -1,50 dBFS).
+- Nota: No hay grabación CC0 de la Breda; se usa una ametralladora antigua de cadencia lenta, parecida a la suya, de una colección antigua de efectos de sonido (el último disparo de dos ráfagas, con su cola, distintos de los de la Tipo 92).
 
 ## disparo_breda__2.ogg
 
@@ -379,8 +305,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: craigsmith
 - Página: https://freesound.org/people/craigsmith/sounds/486052/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 19,78, 0,64 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+12,13 dB, pico a -3,68 dBFS).
-- Nota: No hay grabación CC0 de la Breda; se usan ráfagas de una ametralladora antigua de cadencia lenta, parecida a la suya, de una colección antigua de efectos de sonido.
+- Cambios: recortado desde el segundo 18,35, 0,80 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+14,48 dB, pico a -1,50 dBFS).
+- Nota: No hay grabación CC0 de la Breda; se usa una ametralladora antigua de cadencia lenta, parecida a la suya, de una colección antigua de efectos de sonido (el último disparo de dos ráfagas, con su cola, distintos de los de la Tipo 92).
 
 ## canon_tanque.ogg
 
@@ -3267,28 +3193,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: areniporgen
 - Página: https://freesound.org/people/areniporgen/sounds/740896/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 0,00, 0,87 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+0,11 dB, pico a -1,97 dBFS).
-- Nota: No hay grabación CC0 real del PPSh-41 (la única que se llama así está hecha golpeando un recipiente); se usan ráfagas reales de un subfusil FN P90 grabado en exterior, de cadencia muy rápida como el PPSh (unos 900 disparos por minuto), que da el mismo zumbido continuo.
-
-## disparo_ppsh__2.ogg
-
-- Clave: disparo_ppsh (El zumbido continuo del PPSh-41.)
-- Original: FN P90 (Full Auto)
-- Autor: areniporgen
-- Página: https://freesound.org/people/areniporgen/sounds/740896/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 1,40, 0,90 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-0,21 dB, pico a -2,40 dBFS).
-- Nota: No hay grabación CC0 real del PPSh-41 (la única que se llama así está hecha golpeando un recipiente); se usan ráfagas reales de un subfusil FN P90 grabado en exterior, de cadencia muy rápida como el PPSh (unos 900 disparos por minuto), que da el mismo zumbido continuo.
-
-## disparo_ppsh__3.ogg
-
-- Clave: disparo_ppsh (El zumbido continuo del PPSh-41.)
-- Original: FN P90 (Full Auto)
-- Autor: areniporgen
-- Página: https://freesound.org/people/areniporgen/sounds/740896/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 2,15, 1,00 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-0,30 dB, pico a -2,24 dBFS).
-- Nota: No hay grabación CC0 real del PPSh-41 (la única que se llama así está hecha golpeando un recipiente); se usan ráfagas reales de un subfusil FN P90 grabado en exterior, de cadencia muy rápida como el PPSh (unos 900 disparos por minuto), que da el mismo zumbido continuo.
+- Cambios: recortado desde el segundo 2,97, 0,70 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+3,26 dB, pico a -1,50 dBFS).
+- Nota: No hay grabación CC0 real del PPSh-41 (la única que se llama así está hecha golpeando un recipiente); se usa un subfusil FN P90 grabado en exterior, de cadencia muy rápida como el PPSh (unos 900 disparos por minuto): el último disparo de su ráfaga, con su cola. El juego lo repite a la cadencia del arma.
 
 ## disparo_type100.ogg
 
@@ -3297,18 +3203,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: Franki-01234
 - Página: https://freesound.org/people/Franki-01234/sounds/201671/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 0,83, 0,60 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-2,17 dB, pico a -2,31 dBFS).
-- Nota: No hay grabación CC0 del subfusil japonés Tipo 100; se usa el más parecido: un subfusil MP5 de 9 milímetros, cartucho de pistola débil como el del Tipo 100, disparando cartuchos de fogueo en una calle durante un rodaje (tramos cortos de ráfaga, uno de ellos oído más lejos).
-
-## disparo_type100__2.ogg
-
-- Clave: disparo_type100 (Ráfaga del subfusil japonés Tipo 100, de cartucho débil.)
-- Original: MP5 submachine gun down the street.aif
-- Autor: Franki-01234
-- Página: https://freesound.org/people/Franki-01234/sounds/201671/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 1,25, 0,60 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-2,76 dB, pico a -2,95 dBFS).
-- Nota: No hay grabación CC0 del subfusil japonés Tipo 100; se usa el más parecido: un subfusil MP5 de 9 milímetros, cartucho de pistola débil como el del Tipo 100, disparando cartuchos de fogueo en una calle durante un rodaje (tramos cortos de ráfaga, uno de ellos oído más lejos).
+- Cambios: recortado desde el segundo 1,70, 0,72 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-0,52 dB, pico a -1,50 dBFS).
+- Nota: No hay grabación CC0 del subfusil japonés Tipo 100; se usa el más parecido: un subfusil MP5 de 9 milímetros, cartucho de pistola débil como el del Tipo 100, disparando cartuchos de fogueo en una calle durante un rodaje (el último disparo de la ráfaga, con su cola).
 
 ## disparo_mp40.ogg
 
@@ -3317,8 +3213,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: rakurka
 - Página: https://freesound.org/people/rakurka/sounds/187534/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 0,04, 0,95 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-0,91 dB, pico a -1,95 dBFS).
-- Nota: Tomas 1 y 2: un MP 40 alemán de verdad, grabado de cerca y de lejos. Toma 3: no hay más grabaciones CC0 del MP 40; es un subfusil MP5 del mismo calibre (9 milímetros) disparando fogueo en una calle.
+- Cambios: recortado desde el segundo 0,65, 0,40 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+0,32 dB, pico a -1,50 dBFS).
+- Nota: Un MP 40 alemán de verdad, grabado de cerca y de lejos: el último disparo de cada una de sus dos ráfagas, con su cola.
 
 ## disparo_mp40__2.ogg
 
@@ -3327,8 +3223,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: rakurka
 - Página: https://freesound.org/people/rakurka/sounds/187534/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 1,02, 0,95 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-0,21 dB, pico a -1,50 dBFS).
-- Nota: Tomas 1 y 2: un MP 40 alemán de verdad, grabado de cerca y de lejos. Toma 3: no hay más grabaciones CC0 del MP 40; es un subfusil MP5 del mismo calibre (9 milímetros) disparando fogueo en una calle.
+- Cambios: recortado desde el segundo 1,71, 0,31 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+0,11 dB, pico a -1,50 dBFS).
+- Nota: Un MP 40 alemán de verdad, grabado de cerca y de lejos: el último disparo de cada una de sus dos ráfagas, con su cola.
 
 ## disparo_arisaka.ogg
 
@@ -3337,8 +3233,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: craigsmith
 - Página: https://freesound.org/people/craigsmith/sounds/675660/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 0,03, 2,00 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+5,69 dB, pico a -1,50 dBFS).
-- Nota: Disparos de un fusil japonés de una colección antigua de efectos de sonido grabada en película (seguramente un Arisaka, aunque el título no dice el modelo), con el eco del campo y pájaros al fondo.
+- Cambios: recortado desde el segundo 0,03, 1,30 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+5,69 dB, pico a -1,50 dBFS).
+- Nota: Disparos de un fusil japonés de una colección antigua de efectos de sonido grabada en película (seguramente un Arisaka, aunque el título no dice el modelo), con el eco del campo y pájaros al fondo; un disparo por toma.
 
 ## disparo_arisaka__2.ogg
 
@@ -3347,8 +3243,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: craigsmith
 - Página: https://freesound.org/people/craigsmith/sounds/675660/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 5,35, 2,00 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+6,18 dB, pico a -1,50 dBFS).
-- Nota: Disparos de un fusil japonés de una colección antigua de efectos de sonido grabada en película (seguramente un Arisaka, aunque el título no dice el modelo), con el eco del campo y pájaros al fondo.
+- Cambios: recortado desde el segundo 1,46, 2,00 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+10,34 dB, pico a -1,50 dBFS).
+- Nota: Disparos de un fusil japonés de una colección antigua de efectos de sonido grabada en película (seguramente un Arisaka, aunque el título no dice el modelo), con el eco del campo y pájaros al fondo; un disparo por toma.
 
 ## disparo_arisaka__3.ogg
 
@@ -3357,8 +3253,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: craigsmith
 - Página: https://freesound.org/people/craigsmith/sounds/675660/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 10,45, 2,10 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+5,30 dB, pico a -1,50 dBFS).
-- Nota: Disparos de un fusil japonés de una colección antigua de efectos de sonido grabada en película (seguramente un Arisaka, aunque el título no dice el modelo), con el eco del campo y pájaros al fondo.
+- Cambios: recortado desde el segundo 6,27, 0,95 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+11,97 dB, pico a -1,50 dBFS).
+- Nota: Disparos de un fusil japonés de una colección antigua de efectos de sonido grabada en película (seguramente un Arisaka, aunque el título no dice el modelo), con el eco del campo y pájaros al fondo; un disparo por toma.
 
 ## disparo_carcano.ogg
 
@@ -3396,18 +3292,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: Franki-01234
 - Página: https://freesound.org/people/Franki-01234/sounds/201672/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 1,66, 0,61 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+3,34 dB, pico a -1,50 dBFS).
-- Nota: No hay grabación CC0 del Sten; se usa el más parecido: un subfusil MP5, también del calibre 9 milímetros, disparando cartuchos de fogueo en una calle durante un rodaje (dos grabaciones, una más cerca y otra más lejos).
-
-## disparo_sten__2.ogg
-
-- Clave: disparo_sten (Traqueteo seco y metálico del Sten.)
-- Original: MP5 submachine gun down the block.aif
-- Autor: Franki-01234
-- Página: https://freesound.org/people/Franki-01234/sounds/201672/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 0,22, 0,59 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+0,31 dB, pico a -4,04 dBFS).
-- Nota: No hay grabación CC0 del Sten; se usa el más parecido: un subfusil MP5, también del calibre 9 milímetros, disparando cartuchos de fogueo en una calle durante un rodaje (dos grabaciones, una más cerca y otra más lejos).
+- Cambios: recortado desde el segundo 1,65, 0,64 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+3,34 dB, pico a -1,50 dBFS).
+- Nota: No hay grabación CC0 del Sten; se usa el más parecido: un subfusil MP5, también del calibre 9 milímetros, disparando cartuchos de fogueo en una calle durante un rodaje (el último disparo de la ráfaga, con su cola).
 
 ## disparo_lee_enfield.ogg
 
@@ -3426,28 +3312,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: Franki-01234
 - Página: https://freesound.org/people/Franki-01234/sounds/201669/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 0,32, 0,72 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+2,00 dB, pico a -3,01 dBFS).
-- Nota: No hay grabación CC0 del StG 44; se usa la más parecida: un fusil de asalto AK-47, de cadencia parecida (unos 600 disparos por minuto), disparando cartuchos de fogueo en una calle durante un rodaje (tres tramos de la ráfaga).
-
-## disparo_stg44__2.ogg
-
-- Clave: disparo_stg44 (Ráfaga del fusil de asalto StG 44.)
-- Original: AK47 down the block.aif
-- Autor: Franki-01234
-- Página: https://freesound.org/people/Franki-01234/sounds/201669/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 1,05, 0,75 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+2,19 dB, pico a -2,85 dBFS).
-- Nota: No hay grabación CC0 del StG 44; se usa la más parecida: un fusil de asalto AK-47, de cadencia parecida (unos 600 disparos por minuto), disparando cartuchos de fogueo en una calle durante un rodaje (tres tramos de la ráfaga).
-
-## disparo_stg44__3.ogg
-
-- Clave: disparo_stg44 (Ráfaga del fusil de asalto StG 44.)
-- Original: AK47 down the block.aif
-- Autor: Franki-01234
-- Página: https://freesound.org/people/Franki-01234/sounds/201669/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 2,15, 0,90 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+3,83 dB, pico a -1,50 dBFS).
-- Nota: No hay grabación CC0 del StG 44; se usa la más parecida: un fusil de asalto AK-47, de cadencia parecida (unos 600 disparos por minuto), disparando cartuchos de fogueo en una calle durante un rodaje (tres tramos de la ráfaga).
+- Cambios: recortado desde el segundo 2,15, 1,00 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+3,83 dB, pico a -1,50 dBFS).
+- Nota: No hay grabación CC0 del StG 44; se usa la más parecida: un fusil de asalto AK-47, de cadencia parecida (unos 600 disparos por minuto), disparando cartuchos de fogueo en una calle durante un rodaje (el último disparo de la ráfaga, con su eco en la calle).
 
 ## disparo_rpd.ogg
 
@@ -3456,28 +3322,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: MultiMax2121
 - Página: https://freesound.org/people/MultiMax2121/sounds/156897/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 1,35, 0,51 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+8,15 dB, pico a -1,50 dBFS).
-- Nota: Es una ametralladora ligera RPD de verdad.
-
-## disparo_rpd__2.ogg
-
-- Clave: disparo_rpd (Ráfaga de la RPD.)
-- Original: RPD gun shots.mp3
-- Autor: MultiMax2121
-- Página: https://freesound.org/people/MultiMax2121/sounds/156897/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 14,56, 0,51 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+8,23 dB, pico a -1,50 dBFS).
-- Nota: Es una ametralladora ligera RPD de verdad.
-
-## disparo_rpd__3.ogg
-
-- Clave: disparo_rpd (Ráfaga de la RPD.)
-- Original: RPD gun shots.mp3
-- Autor: MultiMax2121
-- Página: https://freesound.org/people/MultiMax2121/sounds/156897/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 6,70, 0,60 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+6,80 dB, pico a -3,33 dBFS).
-- Nota: Es una ametralladora ligera RPD de verdad.
+- Cambios: recortado desde el segundo 18,94, 0,80 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+20,36 dB, pico a -1,50 dBFS).
+- Nota: Es una ametralladora ligera RPD de verdad (el último disparo de una de sus ráfagas, con su cola; en las demás el disparo siguiente llega antes de que se apague).
 
 ## disparo_revolver.ogg
 
@@ -3535,7 +3381,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: craigsmith
 - Página: https://freesound.org/people/craigsmith/sounds/675603/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 5,44, 0,51 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+3,72 dB, pico a -1,50 dBFS).
+- Cambios: recortado desde el segundo 3,08, 0,53 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+3,63 dB, pico a -1,50 dBFS).
+- Nota: Un subfusil Thompson de una colección antigua de efectos de sonido grabada en película: el último disparo de dos de sus ráfagas, con su cola.
 
 ## disparo_thompson__2.ogg
 
@@ -3544,16 +3391,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: craigsmith
 - Página: https://freesound.org/people/craigsmith/sounds/675603/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 3,09, 0,51 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+3,62 dB, pico a -1,50 dBFS).
-
-## disparo_thompson__3.ogg
-
-- Clave: disparo_thompson (Ráfaga grave y contundente del Thompson del calibre 45.)
-- Original: S31-16 Tommy gun busts; machine gun.wav
-- Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/675603/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 1,09, 0,36 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+1,89 dB, pico a -1,50 dBFS).
+- Cambios: recortado desde el segundo 5,63, 0,34 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+9,56 dB, pico a -1,50 dBFS).
+- Nota: Un subfusil Thompson de una colección antigua de efectos de sonido grabada en película: el último disparo de dos de sus ráfagas, con su cola.
 
 ## disparo_m3.ogg
 
@@ -3562,7 +3401,7 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: BlacklightKabuki
 - Página: https://freesound.org/people/BlacklightKabuki/sounds/368805/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 0,06, 0,84 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-3,47 dB, pico a -1,50 dBFS).
+- Cambios: recortado desde el segundo 0,99, 1,00 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-1,84 dB, pico a -1,50 dBFS).
 - Nota: No hay grabación CC0 del subfusil M3; se usa la más parecida: disparos reales de munición del calibre 45, el mismo grosor de bala, con un arma corta.
 
 ## disparo_m3__2.ogg
@@ -3572,7 +3411,7 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: BlacklightKabuki
 - Página: https://freesound.org/people/BlacklightKabuki/sounds/368805/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 0,93, 1,00 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-5,43 dB, pico a -2,42 dBFS).
+- Cambios: recortado desde el segundo 0,05, 0,85 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-3,47 dB, pico a -1,50 dBFS).
 - Nota: No hay grabación CC0 del subfusil M3; se usa la más parecida: disparos reales de munición del calibre 45, el mismo grosor de bala, con un arma corta.
 
 ## disparo_bar.ogg
@@ -3582,8 +3421,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: Christian.Combrinck
 - Página: https://freesound.org/people/Christian.Combrinck/sounds/764954/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: las mismas tomas que disparo_m14, un 5 % más graves, 0,90 segundos con fundido de salida.
-- Nota: 1.4.5: sustituye a la grabación antigua de película (craigsmith, «R12-04-Browning Machine Gun»), que en el juego sonaba como una voz que dice «five». Es un fusil del calibre .308, muy cercano al .30-06 del BAR.
+- Cambios: recortado desde el segundo 8,69, 0,66 segundos de duración; silencio inicial quitado y fundido de salida; un 5 % más lento y más grave; volumen ajustado (-1,29 dB, pico a -1,50 dBFS).
+- Nota: 1.4.5: sustituye a la grabación antigua de película (craigsmith, «R12-04-Browning Machine Gun»), que en el juego sonaba como una voz que dice «five». Es un fusil del calibre .308, muy cercano al .30-06 del BAR (las mismas tomas que el M14, un 5 % más graves). 1.4.8: un solo disparo por toma; antes alguna traía dos.
 
 ## disparo_bar__2.ogg
 
@@ -3592,18 +3431,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: Christian.Combrinck
 - Página: https://freesound.org/people/Christian.Combrinck/sounds/764954/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: las mismas tomas que disparo_m14__2, un 5 % más graves, 0,90 segundos con fundido de salida.
-- Nota: 1.4.5: sustituye a la grabación antigua de película (craigsmith, «R12-04-Browning Machine Gun»), que en el juego sonaba como una voz que dice «five». Es un fusil del calibre .308, muy cercano al .30-06 del BAR.
-
-## disparo_bar__3.ogg
-
-- Clave: disparo_bar (Disparo pesado del fusil automático BAR.)
-- Original: 308. calliber gun shots
-- Autor: Christian.Combrinck
-- Página: https://freesound.org/people/Christian.Combrinck/sounds/764954/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: las mismas tomas que disparo_m14__3, un 5 % más graves, 0,90 segundos con fundido de salida.
-- Nota: 1.4.5: sustituye a la grabación antigua de película (craigsmith, «R12-04-Browning Machine Gun»), que en el juego sonaba como una voz que dice «five». Es un fusil del calibre .308, muy cercano al .30-06 del BAR.
+- Cambios: recortado desde el segundo 12,18, 0,76 segundos de duración; silencio inicial quitado y fundido de salida; un 5 % más lento y más grave; volumen ajustado (-3,90 dB, pico a -2,42 dBFS).
+- Nota: 1.4.5: sustituye a la grabación antigua de película (craigsmith, «R12-04-Browning Machine Gun»), que en el juego sonaba como una voz que dice «five». Es un fusil del calibre .308, muy cercano al .30-06 del BAR (las mismas tomas que el M14, un 5 % más graves). 1.4.8: un solo disparo por toma; antes alguna traía dos.
 
 ## disparo_colt.ogg
 
@@ -3657,8 +3486,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: qubodup
 - Página: https://freesound.org/people/qubodup/sounds/183656/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 3,08, 0,80 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-0,90 dB, pico a -1,50 dBFS).
-- Nota: Es una ametralladora del calibre 50 montada en un vehículo (vídeo del Gobierno de Estados Unidos).
+- Cambios: recortado desde el segundo 28,07, 0,90 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-0,78 dB, pico a -1,50 dBFS).
+- Nota: Es una ametralladora del calibre 50 montada en un vehículo (vídeo del Gobierno de Estados Unidos): disparos sueltos o el último de una ráfaga, con su cola.
 
 ## disparo_browning_50__2.ogg
 
@@ -3667,8 +3496,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: qubodup
 - Página: https://freesound.org/people/qubodup/sounds/183656/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 8,29, 0,90 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-0,85 dB, pico a -1,50 dBFS).
-- Nota: Es una ametralladora del calibre 50 montada en un vehículo (vídeo del Gobierno de Estados Unidos).
+- Cambios: recortado desde el segundo 32,67, 0,90 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-0,07 dB, pico a -1,50 dBFS).
+- Nota: Es una ametralladora del calibre 50 montada en un vehículo (vídeo del Gobierno de Estados Unidos): disparos sueltos o el último de una ráfaga, con su cola.
 
 ## disparo_browning_50__3.ogg
 
@@ -3677,8 +3506,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: qubodup
 - Página: https://freesound.org/people/qubodup/sounds/183656/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 11,50, 0,90 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-0,94 dB, pico a -1,50 dBFS).
-- Nota: Es una ametralladora del calibre 50 montada en un vehículo (vídeo del Gobierno de Estados Unidos).
+- Cambios: recortado desde el segundo 30,42, 0,90 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-2,78 dB, pico a -2,42 dBFS).
+- Nota: Es una ametralladora del calibre 50 montada en un vehículo (vídeo del Gobierno de Estados Unidos): disparos sueltos o el último de una ráfaga, con su cola.
 
 ## recarga_revolver.ogg
 
@@ -3747,8 +3576,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: Walking.With.Microphones
 - Página: https://freesound.org/people/Walking.With.Microphones/sounds/802672/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 8,45, 0,51 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-0,62 dB, pico a -1,50 dBFS).
-- Nota: Son ametralladoras de principios del siglo XX, como la Maxim, disparando cartuchos de fogueo en una recreación histórica; su autor no dice el modelo exacto.
+- Cambios: recortado desde el segundo 13,94, 0,80 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-0,82 dB, pico a -1,50 dBFS).
+- Nota: Son ametralladoras de principios del siglo XX, como la Maxim, disparando cartuchos de fogueo en una recreación histórica; su autor no dice el modelo exacto. Cada toma es un disparo con su cola.
 
 ## disparo_maxim__2.ogg
 
@@ -3757,8 +3586,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: Walking.With.Microphones
 - Página: https://freesound.org/people/Walking.With.Microphones/sounds/802672/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 33,03, 0,51 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+7,94 dB, pico a -1,50 dBFS).
-- Nota: Son ametralladoras de principios del siglo XX, como la Maxim, disparando cartuchos de fogueo en una recreación histórica; su autor no dice el modelo exacto.
+- Cambios: recortado desde el segundo 32,95, 0,80 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-1,06 dB, pico a -1,50 dBFS).
+- Nota: Son ametralladoras de principios del siglo XX, como la Maxim, disparando cartuchos de fogueo en una recreación histórica; su autor no dice el modelo exacto. Cada toma es un disparo con su cola.
 
 ## disparo_maxim__3.ogg
 
@@ -3767,8 +3596,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: Walking.With.Microphones
 - Página: https://freesound.org/people/Walking.With.Microphones/sounds/802672/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 31,59, 0,24 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+9,98 dB, pico a -1,50 dBFS).
-- Nota: Son ametralladoras de principios del siglo XX, como la Maxim, disparando cartuchos de fogueo en una recreación histórica; su autor no dice el modelo exacto.
+- Cambios: recortado desde el segundo 21,48, 0,80 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-0,90 dB, pico a -1,50 dBFS).
+- Nota: Son ametralladoras de principios del siglo XX, como la Maxim, disparando cartuchos de fogueo en una recreación histórica; su autor no dice el modelo exacto. Cada toma es un disparo con su cola.
 
 ## disparo_mosin.ogg
 
@@ -3996,8 +3825,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: qubodup
 - Página: https://freesound.org/people/qubodup/sounds/187677/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 1,74, 1,20 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-1,33 dB, pico a -1,50 dBFS).
-- Nota: Soldados estadounidenses disparando el fusil M16 en unas prácticas (vídeo del Gobierno de Estados Unidos).
+- Cambios: recortado desde el segundo 3,21, 1,18 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-2,43 dB, pico a -1,50 dBFS).
+- Nota: Soldados estadounidenses disparando el fusil M16 en unas prácticas (vídeo del Gobierno de Estados Unidos): disparos sueltos o el último de una ráfaga, con su cola.
 
 ## disparo_m16__2.ogg
 
@@ -4006,8 +3835,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: qubodup
 - Página: https://freesound.org/people/qubodup/sounds/187677/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 3,22, 1,19 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-2,43 dB, pico a -1,50 dBFS).
-- Nota: Soldados estadounidenses disparando el fusil M16 en unas prácticas (vídeo del Gobierno de Estados Unidos).
+- Cambios: recortado desde el segundo 6,64, 1,20 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-1,30 dB, pico a -1,50 dBFS).
+- Nota: Soldados estadounidenses disparando el fusil M16 en unas prácticas (vídeo del Gobierno de Estados Unidos): disparos sueltos o el último de una ráfaga, con su cola.
 
 ## disparo_m16__3.ogg
 
@@ -4016,8 +3845,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: qubodup
 - Página: https://freesound.org/people/qubodup/sounds/187677/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 6,50, 1,19 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-2,88 dB, pico a -2,42 dBFS).
-- Nota: Soldados estadounidenses disparando el fusil M16 en unas prácticas (vídeo del Gobierno de Estados Unidos).
+- Cambios: recortado desde el segundo 1,79, 1,20 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-1,00 dB, pico a -1,50 dBFS).
+- Nota: Soldados estadounidenses disparando el fusil M16 en unas prácticas (vídeo del Gobierno de Estados Unidos): disparos sueltos o el último de una ráfaga, con su cola.
 
 ## recarga_m16.ogg
 
@@ -4036,7 +3865,7 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: Christian.Combrinck
 - Página: https://freesound.org/people/Christian.Combrinck/sounds/764954/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 2,33, 1,51 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (-5,51 dB, pico a -3,33 dBFS).
+- Cambios: recortado desde el segundo 8,69, 0,63 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (-1,29 dB, pico a -1,50 dBFS).
 - Nota: Es un fusil del calibre .308 (7,62 milímetros OTAN), el mismo cartucho del M14.
 
 ## disparo_m14__2.ogg
@@ -4046,48 +3875,38 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: Christian.Combrinck
 - Página: https://freesound.org/people/Christian.Combrinck/sounds/764954/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 8,69, 1,51 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (-0,15 dB, pico a -1,50 dBFS).
-- Nota: Es un fusil del calibre .308 (7,62 milímetros OTAN), el mismo cartucho del M14.
-
-## disparo_m14__3.ogg
-
-- Clave: disparo_m14 (Disparo del M14: estampido potente del 7,62.)
-- Original: 308. calliber gun shots
-- Autor: Christian.Combrinck
-- Página: https://freesound.org/people/Christian.Combrinck/sounds/764954/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 14,33, 1,06 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+1,39 dB, pico a -1,50 dBFS).
+- Cambios: recortado desde el segundo 12,18, 0,72 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (-4,07 dB, pico a -2,42 dBFS).
 - Nota: Es un fusil del calibre .308 (7,62 milímetros OTAN), el mismo cartucho del M14.
 
 ## disparo_m60.ogg
 
 - Clave: disparo_m60 (Ráfaga de la M60: golpes graves y pausados.)
-- Original: Lark with MG.aif
-- Autor: surrey_film
-- Página: https://freesound.org/people/surrey_film/sounds/86346/
+- Original: Machine gun firing (blanks. In studio shoot).wav
+- Autor: Cymeon
+- Página: https://freesound.org/people/Cymeon/sounds/205901/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 4,97, 0,46 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+1,93 dB, pico a -1,50 dBFS).
-- Nota: No hay grabación CC0 de la M60; se usa la más parecida: una ametralladora GPMG británica del mismo calibre (7,62 milímetros OTAN) disparando cartuchos de fogueo en unas maniobras; al fondo cantan alondras.
+- Cambios: recortado desde el segundo 28,53, 0,80 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+4,00 dB, pico a -1,50 dBFS).
+- Nota: No hay grabación CC0 de la M60 con disparos sueltos (la de una GPMG británica con alondras, que se usaba antes, solo trae ráfagas cuyos tiros se funden); se usa una ametralladora real disparando cartuchos de fogueo en un rodaje (el último disparo de tres ráfagas, con su cola); su autor no dice el modelo.
 
 ## disparo_m60__2.ogg
 
 - Clave: disparo_m60 (Ráfaga de la M60: golpes graves y pausados.)
-- Original: Lark with MG.aif
-- Autor: surrey_film
-- Página: https://freesound.org/people/surrey_film/sounds/86346/
+- Original: Machine gun firing (blanks. In studio shoot).wav
+- Autor: Cymeon
+- Página: https://freesound.org/people/Cymeon/sounds/205901/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 13,95, 0,44 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+7,79 dB, pico a -1,50 dBFS).
-- Nota: No hay grabación CC0 de la M60; se usa la más parecida: una ametralladora GPMG británica del mismo calibre (7,62 milímetros OTAN) disparando cartuchos de fogueo en unas maniobras; al fondo cantan alondras.
+- Cambios: recortado desde el segundo 9,31, 0,80 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+3,04 dB, pico a -1,50 dBFS).
+- Nota: No hay grabación CC0 de la M60 con disparos sueltos (la de una GPMG británica con alondras, que se usaba antes, solo trae ráfagas cuyos tiros se funden); se usa una ametralladora real disparando cartuchos de fogueo en un rodaje (el último disparo de tres ráfagas, con su cola); su autor no dice el modelo.
 
 ## disparo_m60__3.ogg
 
 - Clave: disparo_m60 (Ráfaga de la M60: golpes graves y pausados.)
-- Original: Lark with MG.aif
-- Autor: surrey_film
-- Página: https://freesound.org/people/surrey_film/sounds/86346/
+- Original: Machine gun firing (blanks. In studio shoot).wav
+- Autor: Cymeon
+- Página: https://freesound.org/people/Cymeon/sounds/205901/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 8,40, 0,46 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+11,99 dB, pico a -1,50 dBFS).
-- Nota: No hay grabación CC0 de la M60; se usa la más parecida: una ametralladora GPMG británica del mismo calibre (7,62 milímetros OTAN) disparando cartuchos de fogueo en unas maniobras; al fondo cantan alondras.
+- Cambios: recortado desde el segundo 5,14, 0,80 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+2,02 dB, pico a -1,50 dBFS).
+- Nota: No hay grabación CC0 de la M60 con disparos sueltos (la de una GPMG británica con alondras, que se usaba antes, solo trae ráfagas cuyos tiros se funden); se usa una ametralladora real disparando cartuchos de fogueo en un rodaje (el último disparo de tres ráfagas, con su cola); su autor no dice el modelo.
 
 ## disparo_ak47.ogg
 

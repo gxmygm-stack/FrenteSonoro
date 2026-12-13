@@ -226,7 +226,7 @@ def mostrar_marcador(app, fuente) -> None:
 		lineas.append(tr("{n}: {t} tickets, {b} banderas.").format(n=tr(d.get("nombre", eq)), t=d.get("tickets", 0), b=d.get("banderas", 0)))
 		for i, j in enumerate(d.get("jugadores", []), 1):
 			bot = tr(" (bot)") if j.get("bot") else ""
-			lineas.append(tr("{i}. {n}{b}: {p} puntos, {k} bajas, {m} caídas.").format(i=i, n=j["nombre"], b=bot, p=j["puntos"], k=j["bajas"], m=j["muertes"]))
+			lineas.append(tr("{i}. {n}{b}: {p} puntos, {k} enemigos abatidos, caído {m} veces.").format(i=i, n=j["nombre"], b=bot, p=j["puntos"], k=j["bajas"], m=j["muertes"]))
 	if not lineas:
 		lineas = [tr("El marcador todavía no ha llegado del servidor. Vuelve a intentarlo.")]
 	app.poner(Dialogo(app, tr("Marcador"), lineas))
@@ -255,7 +255,7 @@ class PantallaFin(Menu):
 			self.musica = "derrota"
 		motivo = {"tickets": tr("Un equipo se ha quedado sin tickets."), "tiempo": tr("Se ha acabado el tiempo."), "mision": tr("Misión cumplida."),
 				  "mision_fallida": tr("La misión ha fracasado.")}.get(est.get("motivo"), "")
-		resumen = tr("{b} bajas, {m} caídas, {c} capturas y {p} puntos.").format(b=yo.get("bajas", 0), m=yo.get("muertes", 0), c=yo.get("capturas", 0),
+		resumen = tr("{b} enemigos abatidos, caído {m} veces, {c} capturas y {p} puntos.").format(b=yo.get("bajas", 0), m=yo.get("muertes", 0), c=yo.get("capturas", 0),
 																				   p=yo.get("puntos", 0))
 		self._registrar_perfil(gana == mi, yo)
 		self.medallas = []

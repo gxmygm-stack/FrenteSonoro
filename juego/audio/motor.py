@@ -168,23 +168,60 @@ ALERTAS = {
 "granada_cae", "bala_pasa", "alarma_daño", "metralla", "latido", "sin_municion", "trampa_punji", "explosion_granada"}
 
 
+def longitud_rapida(n: int) -> int:
+	"""La longitud más corta, igual o mayor que n, cuyos únicos factores son 2, 3 y 5 (número «5-smooth»): la FFT de
+	numpy (pocketfft) es rapidísima con ellas y lentísima con un primo grande. Es lo que hace scipy.fft.next_fast_len
+	para las FFT reales; aquí no hace falta scipy."""
+	n = int(n)
+	if n <= 6:
+		return max(1, n)
+	mejor = 1 << (n - 1).bit_length()                # la potencia de 2 siempre vale
+	p5 = 1
+	while p5 < mejor:
+		p35 = p5
+		while p35 < mejor:
+			q = -(-n // p35)                           # techo de n / p35
+			c = p35 * (1 << (q - 1).bit_length())
+			if c == n:
+				return n
+			if c < mejor:
+				mejor = c
+			p35 *= 3
+		p5 *= 5
+	return mejor
+
+
+def curva_ecualizacion(f: np.ndarray, modo: str, db: float) -> np.ndarray:
+	"""La ganancia, en decibelios, de la ecualización para cada frecuencia f (Hz): sube de 1,5 a 3 kHz, se queda
+	hasta 7 kHz y vuelve a bajar hasta 11 kHz."""
+	ganancia_db = db if modo == "realzar_agudos" else -db
+	curva = np.clip((f - 1500.0) / 1500.0, 0.0, 1.0)
+	curva *= np.clip(1.0 - (f - 7000.0) / 4000.0, 0.0, 1.0)
+	return ganancia_db * curva
+
+
 def ecualizar(muestras: np.ndarray, sr: int, modo: str, db: float) -> np.ndarray:
 	"""Realza o suaviza la zona de 2 a 6 kHz (pérdida de audición en los agudos, o agudos molestos). Se aplica al cargar
-	cada sonido, así que no gasta nada durante la partida."""
-	x = muestras.astype(np.float64)
+	cada sonido, así que no gasta nada durante la partida.
+
+	1.4.9: la FFT se hace con una longitud rápida (relleno con silencio hasta un número 5-smooth, y se recorta después).
+	Antes se hacía con la longitud exacta del sonido y, si era un número primo grande, una sola FFT tardaba cientos de
+	milisegundos: cambiar la ecualización con 877 sonidos tardaba 25 s. La curva es la misma (las pruebas lo miden)."""
+	x = np.asarray(muestras)
+	if x.ndim == 1:
+		x = x[:, None]
 	n = len(x)
-	if n < 64:
+	if n < 64 or not db:
 		return muestras
-	f = np.fft.rfftfreq(n, 1.0 / sr)
-	ganancia_db = db if modo == "realzar_agudos" else -db
-	curva = np.clip((f - 1500.0) / 1500.0, 0.0, 1.0)                   # sube de 1,5 a 3 kHz y se queda
-	curva *= np.clip(1.0 - (f - 7000.0) / 4000.0, 0.0, 1.0)            # y vuelve a bajar a partir de 7 kHz
-	factor = 10 ** (ganancia_db * curva / 20.0)
-	y = np.fft.irfft(np.fft.rfft(x, axis=0) * factor[:, None], n, axis=0)
+	largo = longitud_rapida(n)
+	f = np.fft.rfftfreq(largo, 1.0 / sr)
+	factor = 10 ** (curva_ecualizacion(f, modo, db) / 20.0)
+	y = np.fft.irfft(np.fft.rfft(x.astype(np.float64), largo, axis=0) * factor[:, None], largo, axis=0)[:n]
 	pico = np.abs(y).max() or 1.0
 	if pico > 32000:
 		y *= 32000.0 / pico
-	return y.astype(np.int16)
+	y = y.astype(np.int16)
+	return y if np.asarray(muestras).ndim > 1 else y[:, 0]
 
 
 class MotorAudio:
@@ -239,13 +276,49 @@ class MotorAudio:
 		self._retardo_nativo = False
 
 	# ------------------------------------------------------------------ registro de sonidos
-	def registrar(self, clave: str, muestras: np.ndarray, sr: int = SR) -> None:
+	# 1.4.9: registrar un sonido se hace en tres pasos para poder cargar en segundo plano (Banco.recargar):
+	#   forma(): las muestras tal como se guardan sin ecualizar (el banco las conserva: cambiar la ecualización no
+	#            vuelve a leer el disco); preparar(): ecualizar y lo demás que es pesado. Los dos son puros (no tocan
+	#            el motor) y pueden ir en un hilo de trabajo; numpy y libsndfile sueltan el GIL.
+	#   instalar(): lo pone en el motor de golpe. Solo en el hilo principal, y es rápido.
+	conservar_formas = True             # el banco guarda las formas (ver arriba); el motor estéreo no (memoria)
+
+	def ajustes_carga(self) -> tuple:
+		"""Lo que cambia cómo se preparan los sonidos: la ecualización y, en el motor estéreo, el ajuste de agudos de
+		cada oído. Dos cargas con los mismos ajustes dan los mismos sonidos."""
+		modo = getattr(self, "eq_modo", "plana") or "plana"
+		db = float(getattr(self, "eq_db", 6.0) or 0.0)
+		eq = ("plana", 0.0) if modo == "plana" or not db else (str(modo), db)
+		oido = tuple(float(x) for x in self.eq_en_carga) if self.eq_en_carga is not None else None
+		return (eq, oido)
+
+	def forma(self, clave: str, muestras: np.ndarray, sr: int) -> np.ndarray:
+		"""Las muestras sin ecualizar como las guarda el banco: int16, con forma (n, canales)."""
+		muestras = np.asarray(muestras)
 		if muestras.ndim == 1:
 			muestras = muestras[:, None]
-		if getattr(self, "eq_modo", "plana") != "plana" and not clave.startswith(("voz/", "radio/")):
-			muestras = ecualizar(muestras, sr, self.eq_modo, getattr(self, "eq_db", 6.0))
-		self.duraciones[clave] = len(muestras) / float(sr)
-		self._registrar(clave, np.ascontiguousarray(muestras.astype(np.int16)), sr)
+		return muestras if muestras.dtype == np.int16 else muestras.astype(np.int16)
+
+	def preparar(self, clave: str, forma: np.ndarray, sr: int, ajustes: tuple | None = None) -> tuple:
+		"""Lo pesado de registrar un sonido, sin tocar el motor. Devuelve lo que necesita instalar()."""
+		(modo, db), _oido = self.ajustes_carga() if ajustes is None else ajustes
+		if modo != "plana" and not clave.startswith(("voz/", "radio/")):
+			forma = ecualizar(forma, sr, modo, db)
+		return (np.ascontiguousarray(forma, dtype=np.int16), sr, len(forma) / float(sr))
+
+	def instalar(self, clave: str, preparado: tuple) -> None:
+		"""Pone en el motor un sonido preparado; sustituye de golpe al que hubiera con esa clave."""
+		datos, sr, duracion = preparado
+		self.duraciones[clave] = duracion
+		self._registrar(clave, datos, sr)
+
+	def registrar(self, clave: str, muestras: np.ndarray, sr: int = SR) -> None:
+		self.instalar(clave, self.preparar(clave, self.forma(clave, muestras, sr), sr))
+
+	def quitar(self, clave: str) -> None:
+		"""Olvida un sonido (por ejemplo, una toma que el pack nuevo ya no trae)."""
+		self.buffers.pop(clave, None)
+		self.duraciones.pop(clave, None)
 
 	def _registrar(self, clave, muestras, sr) -> None:
 		self.buffers[clave] = (muestras, sr)
@@ -1614,18 +1687,30 @@ class MotorOpenAL(MotorAudio):
 			self._poner_eax(nombre, nuevo)
 		al.alGetError()
 
+	def _en_estereo(self, clave: str) -> bool:
+		"""1.4.9: las camas de ambiente estéreo se quedan en estéreo (sus canales se anclan a puntos del mundo con
+		AL_EXT_STEREO_ANGLES); todo lo demás se pasa a mono para poder situarlo en 3D."""
+		return clave.split("#")[0] in getattr(self, "claves_estereo", ()) and bool(self.ext.get("angulos"))
+
+	def forma(self, clave: str, muestras: np.ndarray, sr: int) -> np.ndarray:
+		"""En OpenAL la forma ya va en mono (salvo las camas estéreo): es lo que se sube, y ocupa la mitad."""
+		muestras = super().forma(clave, muestras, sr)
+		if muestras.shape[1] > 1 and not self._en_estereo(clave):
+			muestras = (muestras.astype(np.int32).mean(axis=1)).astype(np.int16)[:, None]
+		elif muestras.shape[1] > 2:
+			muestras = np.ascontiguousarray(muestras[:, :2])
+		return muestras
+
 	def _registrar(self, clave, muestras, sr) -> None:
 		al = self.al
-		# 1.4.9: las camas de ambiente estéreo se quedan en estéreo (sus canales se anclan a puntos del mundo con
-		# AL_EXT_STEREO_ANGLES); todo lo demás se pasa a mono para poder situarlo en 3D.
-		estereo = (muestras.shape[1] > 1 and clave.split("#")[0] in getattr(self, "claves_estereo", ()) and self.ext.get("angulos"))
+		estereo = muestras.ndim > 1 and muestras.shape[1] > 1 and self._en_estereo(clave)
 		if estereo:
 			datos = np.ascontiguousarray(muestras[:, :2])
 			formato = AL_FORMAT_STEREO16
 		else:
-			if muestras.shape[1] > 1:
+			if muestras.ndim > 1 and muestras.shape[1] > 1:
 				muestras = (muestras.astype(np.int32).mean(axis=1)).astype(np.int16)[:, None]   # mono: se puede situar en 3D
-			datos = np.ascontiguousarray(muestras[:, 0])
+			datos = np.ascontiguousarray(muestras[:, 0] if muestras.ndim > 1 else muestras)
 			formato = AL_FORMAT_MONO16
 		b = ctypes.c_uint()
 		al.alGetError()                                  # que un error viejo no se tome por uno de este sonido
@@ -1636,9 +1721,36 @@ class MotorOpenAL(MotorAudio):
 			return
 		viejo = self.buffers.get(clave)
 		self.__dict__.setdefault("canales", {})[clave] = 2 if estereo else 1
-		self.buffers[clave] = (b.value, datos)          # los datos se guardan: OpenAL Soft copia, pero así no hay dudas
+		# alBufferData copia los datos (OpenAL Soft, LoadData): no hace falta guardar otra copia aquí. Antes se
+		# guardaba y eran unos 270 MB repetidos; ahora el banco guarda las muestras sin ecualizar (Banco._formas).
+		self.buffers[clave] = (b.value, None)
 		if viejo:
-			al.alDeleteBuffers(1, ctypes.byref(ctypes.c_uint(viejo[0])))
+			self._borrar_buffer(viejo[0])
+
+	def _borrar_buffer(self, b: int) -> None:
+		"""Borra un búfer. Si una fuente lo está tocando (un bucle de motor, un ambiente), OpenAL no deja borrarlo
+		(AL_INVALID_OPERATION, «Deleting in-use buffer») y no borra nada: se queda apuntado y se vuelve a intentar
+		cuando la fuente lo suelte (actualizar). Así cambiar de pack nunca corta lo que suena ni pierde búferes."""
+		al = self.al
+		al.alGetError()
+		al.alDeleteBuffers(1, ctypes.byref(ctypes.c_uint(b)))
+		if al.alGetError() != 0:
+			self.__dict__.setdefault("_por_borrar", []).append(b)
+
+	def _borrar_pendientes(self) -> None:
+		pendientes = self.__dict__.get("_por_borrar")
+		if not pendientes:
+			return
+		self._por_borrar = []
+		for b in pendientes:
+			self._borrar_buffer(b)
+
+	def quitar(self, clave: str) -> None:
+		viejo = self.buffers.get(clave)
+		super().quitar(clave)
+		self.__dict__.get("canales", {}).pop(clave, None)
+		if viejo:
+			self._borrar_buffer(viejo[0])
 
 	def _tomar_fuente(self, s: Sonido) -> int | None:
 		reservar = RESERVADAS_NAV if s.categoria != "navegacion" else 0
@@ -1818,6 +1930,10 @@ class MotorOpenAL(MotorAudio):
 				self.al.alGetSourcei(s.fuente, AL_SOURCE_STATE, ctypes.byref(estado))
 				if estado.value != AL_PLAYING and time.monotonic() - s.t0 > 0.05:
 					self.parar(s.id)
+		if self.__dict__.get("_por_borrar"):
+			self._t_borrar = getattr(self, "_t_borrar", 0) + 1
+			if self._t_borrar % 30 == 0:                 # cada medio segundo: los búferes viejos que ya nadie toca
+				self._borrar_pendientes()
 
 	def poner_entorno(self, entorno: str) -> None:
 		"""El eco del exterior (o, sin el eco realista, el único eco, que sigue al ambiente donde estás, como antes)."""
@@ -1876,8 +1992,8 @@ class MotorOpenAL(MotorAudio):
 				al.alDeleteSources(1, ctypes.byref(ctypes.c_uint(f)))
 			for fl in self.filtros.values():
 				al.alDeleteFilters(1, ctypes.byref(ctypes.c_uint(fl)))
-			for b in self.buffers.values():
-				al.alDeleteBuffers(1, ctypes.byref(ctypes.c_uint(b[0])))
+			for b in [v[0] for v in self.buffers.values()] + list(self.__dict__.get("_por_borrar", [])):
+				al.alDeleteBuffers(1, ctypes.byref(ctypes.c_uint(b)))
 			for sl, e, _t in getattr(self, "_ranuras", {}).values():
 				al.alDeleteAuxiliaryEffectSlots(1, ctypes.byref(ctypes.c_uint(sl)))
 				al.alDeleteEffects(1, ctypes.byref(ctypes.c_uint(e)))
@@ -1986,7 +2102,17 @@ class MotorEstereo(MotorAudio):
 		pygame.mixer.set_num_channels(48)
 		self.eq_en_carga = (0.0, 0.0)       # aquí el ajuste de agudos por oído es exacto: se aplica a cada canal al cargar
 
-	def _registrar(self, clave, muestras, sr) -> None:
+	# Aquí el banco no guarda las formas: los sonidos de pygame ya ocupan el doble (estéreo a 48 kHz) y guardar además
+	# las muestras sin ecualizar serían unos 350 MB más. Cambiar la ecualización vuelve a leer el disco, pero en
+	# segundo plano, sin congelar el juego.
+	conservar_formas = False
+
+	def preparar(self, clave: str, forma: np.ndarray, sr: int, ajustes: tuple | None = None) -> tuple:
+		"""La ecualización general, el paso a 48 kHz y a estéreo y el ajuste de agudos de cada oído (exacto aquí, canal
+		por canal). Puede ir en un hilo de trabajo."""
+		ajustes = self.ajustes_carga() if ajustes is None else ajustes
+		datos, sr, duracion = super().preparar(clave, forma, sr, ajustes)
+		muestras = datos if datos.ndim > 1 else datos[:, None]
 		if sr != SR:
 			n = int(len(muestras) * SR / sr)
 			idx = np.linspace(0, len(muestras) - 1, n).astype(int)
@@ -1994,11 +2120,17 @@ class MotorEstereo(MotorAudio):
 		if muestras.shape[1] == 1:
 			muestras = np.repeat(muestras, 2, axis=1)
 		muestras = muestras[:, :2]
-		if any(self.eq_en_carga or ()):
+		oido = ajustes[1] or (0.0, 0.0)
+		if any(oido):
 			muestras = muestras.copy()
-		for canal, db in enumerate(self.eq_en_carga or (0.0, 0.0)):
+		for canal, db in enumerate(oido):
 			if db:
 				muestras[:, canal:canal + 1] = ecualizar(muestras[:, canal:canal + 1], SR, "realzar_agudos" if db > 0 else "suavizar_agudos", abs(db))
+		return (np.ascontiguousarray(muestras), SR, duracion)
+
+	def _registrar(self, clave, muestras, sr) -> None:
+		if sr != SR or muestras.ndim == 1 or muestras.shape[1] != 2:
+			muestras, sr, _ = self.preparar(clave, self.forma(clave, muestras, sr), sr, (("plana", 0.0), self.ajustes_carga()[1]))
 		self.buffers[clave] = self.pg.sndarray.make_sound(np.ascontiguousarray(muestras))
 
 	def _iniciar(self, s: Sonido) -> None:
@@ -2148,7 +2280,7 @@ def configurar(app) -> None:
 		banco = getattr(app, "banco", None)
 		if banco is not None:
 			try:
-				banco.cargar()
+				banco.recargar(motivo="oido")     # 1.4.9: en segundo plano, sin congelar el juego
 			except Exception:
 				log.exception("No se pudieron recargar los sonidos")
 	if not getattr(app, "_oyente_mezcla", False) and hasattr(c, "oyentes"):

@@ -1,8 +1,8 @@
 Frente Sonoro 1.4.8.
-Polonia en la guerra: tres ejércitos polacos y la Alemania de 1939, cinco campañas, dieciocho batallas, misiones de cazas y el levantamiento de Varsovia en el mod La resistencia.
-China en la guerra: China de 1937, la Fuerza X de Birmania y el Japón de 1937, el sable dadao, seis batallas, dos operaciones y la campaña Ocho años.
-Física realista: las balas caen y se las lleva el viento, atraviesan setos y madera pero no piedra; los carros tienen blindaje por caras, rebotes y averías.
-Granadas que rebotan, onda expansiva, cráteres que cubren y vehículos con peso que derrapan sin volcar.
-Sonido 3D realista en Opciones, Sonido y música: Doppler, eco de cada sitio, ecos de las paredes, modo escucha con el 6 y seguimiento de cabeza con OpenTrack.
-46 sonidos nuevos con grabaciones reales y vibración del entorno en el mando.
-El juego ya está en chino simplificado, lo que falte en un idioma se dice en inglés y los manuales están en inglés y en chino. Todo está en Novedades, dentro de Manual y ayuda.
+Polonia y China en la guerra: siete ejércitos nuevos, cinco campañas polacas y la china «Ocho años», veinticuatro batallas, misiones de cazas y el levantamiento de Varsovia.
+Física realista: las balas caen y se las lleva el viento; blindaje por caras, rebotes y averías; granadas que rebotan, cráteres y vehículos con peso.
+Sonido 3D realista: Doppler, eco de cada sitio y de las paredes, modo escucha con la tecla 7, OpenTrack, 46 sonidos reales nuevos y vibración del entorno en el mando.
+El pack de sonidos y la ecualización se aplican sin congelar el juego, y cada grabación de un arma es un solo disparo.
+El ingeniero lleva minas antipersona en la ranura 4; la tecla 6 es ahora el arma o ranura 6.
+Opción para que el tabulador solo elija enemigos a tiro, y estadísticas más claras: enemigos abatidos y veces caído.
+El juego ya está en chino, lo que falte en un idioma se dice en inglés y los manuales están en inglés y en chino. Todo, en Novedades, dentro de Manual y ayuda.

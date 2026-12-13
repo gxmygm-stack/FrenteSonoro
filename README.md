@@ -95,13 +95,13 @@ No hay instalación: tus opciones, perfiles y partidas se guardan en la carpeta 
 - Volumen medido como el de un juego de acción (unos -18 LUFS en combate), con volumen general hasta el 400 % y alcance del sonido ajustable.
 - Realces de dirección ajustables: lo de detrás suena más apagado y lo de arriba algo más agudo, para no confundir delante con detrás ni arriba con abajo.
 - Ocho perfiles HRTF (tipos de cabeza) para elegir el que mejor encaje con tus oídos: el de serie, tres calculados por el proyecto y cuatro medidos de la base SADIE II de la Universidad de York.
-- Pack de grabaciones reales CC0 de serie, con el autor y el origen de cada archivo acreditados. El catálogo de serie tiene 382 sonidos (46 nuevos en la 1.4.8) y no falta ninguno.
+- Pack de grabaciones reales CC0 de serie, con el autor y el origen de cada archivo acreditados. El catálogo de serie tiene 382 sonidos (46 nuevos en la 1.4.8) y no falta ninguno. Cada grabación de un arma es un solo disparo: en automático, el juego los encadena a la cadencia real del arma.
 - Cada arma suena siempre igual, para que la reconozcas por el oído, con una variación de tono casi imperceptible. Quien prefiera variedad puede activar «Tomas distintas en cada disparo».
 - Física del sonido: el sonido viaja a 343 m/s (la bala que pasa se oye antes que el disparo lejano), oclusión, propagación por puertas, brechas y esquinas, reverberación por paisaje, y disparos y explosiones lejanos.
 - Mezcla con prioridades: lo crítico (granadas, balas que pasan, daño) aparta lo demás. Hay limitador de picos y un tope de voces para que nunca sea un caos.
 - Supresión que se siente: bajo fuego intenso el sonido se apaga, se oyen la respiración y el latido. Se puede ajustar o quitar.
 - Sonido 3D realista (1.4.8), cada parte con su casilla en Opciones, Sonido y música, «Realismo del sonido 3D»: efecto Doppler, agudos que se pierden con la distancia, eco de cada sitio, cabina y blindaje, oclusión según el material, ambientes en su sitio del mundo, fauna que se calla con los disparos, explosiones por capas, cadencia exacta de las armas y tres perfiles de mezcla. La bala que pasa da su chasquido justo por donde pasa.
-- Ecos de las paredes cercanas, como la ecolocalización: tus pasos, tus disparos y el bastón vuelven desde las paredes. Modo escucha (tecla 6, quieto y agachado o tumbado) para oír los pasos cercanos.
+- Ecos de las paredes cercanas, como la ecolocalización: tus pasos, tus disparos y el bastón vuelven desde las paredes. Modo escucha (tecla 7, mantenida, quieto y agachado o tumbado) para oír los pasos cercanos.
 - Seguimiento de cabeza con OpenTrack (salida «UDP over network», 127.0.0.1, puerto 4242): con una webcam o unos auriculares con giróscopo, giras la cabeza y el sonido gira con ella.
 
 ### Física realista
@@ -118,11 +118,11 @@ Desde la 1.4.8 el juego tiene su propia física, la misma en el juego sin conexi
 - Baliza de ruta que rodea obstáculos, explorador del mapa con cuadrícula y aviso cuando intentas avanzar y no te mueves.
 - Avisos de «te han visto» y «te apuntan», «¡cuerpo a tierra!» si va a caer artillería cerca, y sonido al perder el blanco fijado.
 - Ayudas de vuelo (variómetro, horizonte, aviso de suelo y de pérdida, asistente de altura y rumbo, aterrizaje automático), sensor de proximidad para conducir y sonda para navegar.
-- La ayuda de puntería es graduable y nunca revela a un enemigo que tu equipo no ve de verdad.
+- La ayuda de puntería es graduable y nunca revela a un enemigo que tu equipo no ve de verdad. Si quieres, el tabulador solo elige los enemigos a tiro de tu arma.
 
 ### Combate, heridas y pelotón
 
-- Siete clases: asalto, reconocimiento, médico, ingeniero, antitanque, apoyo y comando. El arma principal se elige al aparecer.
+- Siete clases: asalto, reconocimiento, médico, ingeniero, antitanque, apoyo y comando. El arma principal se elige al aparecer. El ingeniero lleva seis armas, entre ellas minas antitanque y antipersona (en la Segunda Guerra Mundial, la de su ejército: la S 35 alemana, la M2 estadounidense o la POMZ-2 soviética).
 - Heridas: hemorragia, vendaje, herido grave que pide sanitario, arrastre a cubierto y médicos que te levantan.
 - Narración de cada muerte: quién te abatió, con qué, a qué distancia y desde dónde (Control + M la repite).
 - Pelotón: órdenes a tu escuadra, formación en cuña y control de otro soldado del pelotón cuando caes.
@@ -210,12 +210,12 @@ Estas son las de fábrica; todas se cambian en Opciones, Teclas. La lista comple
 | Moverse | W, S, A y D; Mayúsculas izquierda corre |
 | Girar y apuntar | Flechas; Coma y Punto giran 45 grados; Guion da media vuelta |
 | Postura | X agacharse, Z cuerpo a tierra, J saltar |
-| Disparar y recargar | Espacio, R; 1 a 5 cambian de arma; G granada; Mayúsculas + F cuchillo |
+| Disparar y recargar | Espacio, R; 1 a 6 cambian de arma; G granada; Mayúsculas + F cuchillo |
 | Vehículos | E o Intro subir y bajar; X cambiar de asiento; I estado del vehículo |
 | Dónde estoy | L; Mayúsculas + L describe la zona |
 | Brújula y giro cardinal | C; Control + C |
 | Escáner, escáner direccional y bastón | Q; Control + Q; Alt + Q |
-| Modo escucha (quieto y agachado o tumbado) | 6, mantenida |
+| Modo escucha (quieto y agachado o tumbado) | 7, mantenida |
 | Radar general, de enemigos y de objetos | N; Control + N; Alt + N |
 | Baliza de ruta y explorador del mapa | B; F3 |
 | Vida, banderas, marcador y objetivo | H, O, M, K |

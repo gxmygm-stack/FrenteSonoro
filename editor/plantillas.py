@@ -215,11 +215,11 @@ def _plantilla_clase(doc, ruta) -> Plantilla:
 	base = _base(doc, modelo.CLASES)
 	armas = _base(doc, modelo.ARMAS)
 	modelo_clase = next((copy.deepcopy(v) for v in base.values() if isinstance(v, dict)), {})
-	ranuras = list(modelo_clase.get("armas", []))[:5]
+	ranuras = list(modelo_clase.get("armas", []))[:6]
 	campos = [Campo("id", "Identificador", "id", defecto="clase_nueva", ayuda="Nombre interno de la clase, sin espacios ni tildes."),
 			  Campo("nombre", "Nombre", defecto="Clase nueva"),
 			  Campo("descripcion", "Descripción", "largo", defecto="", ayuda="Lo que se lee al elegir la clase.")]
-	for i in range(5):
+	for i in range(6):
 		campos.append(Campo(f"ranura{i + 1}", f"Ranura {i + 1}", "eleccion", _opciones_ids(armas, "(vacía)"), ranuras[i] if i < len(ranuras) else NINGUNA,
 							f"Arma de la ranura {i + 1}: se elige en el juego con la tecla {i + 1}."))
 	campos.append(Campo("principales", "Otras armas principales permitidas (separadas por comas)", defecto=", ".join(modelo_clase.get("principales", [])),
@@ -230,7 +230,7 @@ def _plantilla_clase(doc, ruta) -> Plantilla:
 
 	def construir(v):
 		ident = comprobar_id(v["id"])
-		elegidas = [v[f"ranura{i + 1}"] for i in range(5) if v.get(f"ranura{i + 1}")]
+		elegidas = [v[f"ranura{i + 1}"] for i in range(6) if v.get(f"ranura{i + 1}")]
 		if not elegidas:
 			raise ErrorEdicion("La clase necesita al menos un arma.")
 		principales = [a.strip() for a in (v.get("principales") or "").split(",") if a.strip()]
@@ -244,7 +244,7 @@ def _plantilla_clase(doc, ruta) -> Plantilla:
 		if principales:
 			clase["principales"] = principales
 		return ident, clase
-	return Plantilla("clase", "Clase nueva", "Crea una clase de soldado con sus armas en las ranuras 1 a 5.", (), campos, construir,
+	return Plantilla("clase", "Clase nueva", "Crea una clase de soldado con sus armas en las ranuras 1 a 6.", (), campos, construir,
 					 despues_de=_dentro(ruta, 0))
 
 

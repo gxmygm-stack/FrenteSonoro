@@ -8,8 +8,9 @@ NOTE["disparo_de_lisle"] = ("No hay grabación CC0 de la carabina De Lisle; se u
                             "las dos primeras tomas son del mismo calibre .45 ACP (una FN FNX-45 con silenciador SilencerCo "
                             "Osprey y una Colt 1911 con silenciador) y la tercera, una SIG Sauer P226 de 9 milímetros con silenciador.")
 
-multi("disparo_vickers_k", 205901, [(6.13, 0.6), (27.62, 0.6), (28.15, 0.6)], fo=0.2)
-NOTE["disparo_vickers_k"] = ("No hay grabación CC0 de la Vickers K; se usan tramos cortos de ráfaga de una ametralladora rápida "
+# 1.4.8 (foro): un solo disparo por toma, con su cola; el juego pone la cadencia del arma (antes, tramos de ráfaga).
+multi("disparo_vickers_k", 205901, [(28.534, 0.80), (9.314, 0.80), (6.498, 0.80)])
+NOTE["disparo_vickers_k"] = ("No hay grabación CC0 de la Vickers K; se usa el último disparo de tres ráfagas de una ametralladora rápida "
                              "de verdad disparando cartuchos de fogueo en un rodaje (se oyen de fondo los ventiladores del plató).")
 
 auto("disparo_suomi", 201672, [1], peaks=True, floor=-6, maxlen=0.5, mingap2=0.15, fo=0.25)
