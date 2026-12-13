@@ -16,6 +16,7 @@ import random
 
 from ..mundo import geometria as geo  # noqa: F401
 from ..nucleo import registro
+from ..nucleo.i18n import tr
 from ..simulacion import datos
 from ..simulacion.entidades import Entrada, Soldado, distancia
 from ..simulacion.vehiculos_fisica import APLASTA_ORUGA, LIMITES_ELEVACION
@@ -165,11 +166,11 @@ class Comandante:
 		for i in range(cantidad):
 			nombre = None
 			for _ in range(50):
-				n = f"{self.rng.choice(RANGOS)} {self.rng.choice(NOMBRES)}"
+				n = f"{tr(self.rng.choice(RANGOS))} {self.rng.choice(NOMBRES)}"
 				if n not in usados:
 					nombre = n
 					break
-			nombre = nombre or f"Bot {self.sim._id + 1}"
+			nombre = nombre or tr("Bot {n}").format(n=self.sim._id + 1)
 			usados.add(nombre)
 			s = self.sim.añadir_soldado(nombre, equipo, True, self._clase_para(equipo, i))
 			s.__dict__["factor_recarga"] = float(self.perfil(equipo).get("recarga_factor", 1.0) or 1.0)

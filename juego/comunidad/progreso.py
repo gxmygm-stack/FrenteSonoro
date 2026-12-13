@@ -59,7 +59,7 @@ def indice_rango(xp: float) -> int:
 def nombre_rango(xp: float, nacion: str = "") -> str:
 	r = config_progresion().get("rangos", {})
 	lista = r.get(nacion) or r.get("generico") or ["Soldado"]
-	return lista[min(indice_rango(xp), len(lista) - 1)]
+	return tr(lista[min(indice_rango(xp), len(lista) - 1)])
 
 
 def siguiente_rango(xp: float) -> int | None:
@@ -97,7 +97,7 @@ def aplicar_variantes(elegidas: dict) -> dict:
 		ficha = datos.armas().get(arma)
 		if v and ficha is not None:
 			previo[arma] = ficha.get("nombre")
-			ficha["nombre"] = v["nombre"]
+			ficha["nombre"] = tr(v["nombre"])
 	return previo
 
 

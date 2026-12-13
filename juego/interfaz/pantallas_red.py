@@ -434,7 +434,7 @@ class MenuProgreso(Menu):
 		for arma, vs in progreso.config_progresion().get("variantes", {}).items():
 			elegidas = cfg.obtener("red.variantes", {}) or {}
 			valores = [("", datos.arma(arma).get("nombre", arma) + " " + tr("(de serie)"))]
-			valores += [(v["id"], v["nombre"]) for v in desbloq.get(arma, [])]
+			valores += [(v["id"], tr(v["nombre"])) for v in desbloq.get(arma, [])]
 			bloqueadas = len(vs) - len(desbloq.get(arma, []))
 
 			def poner(v, arma=arma):

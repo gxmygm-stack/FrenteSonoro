@@ -137,27 +137,28 @@ class MenuMods(Menu):
 		lista = self.mods.listar()
 		if not lista:
 			return [Opcion(tr("No hay mods instalados. Se ponen en la carpeta data/mods."), None, tr("Un mod es una carpeta con mapas, misiones, sonidos o armas nuevos. La guía de mods, en Manual y ayuda, explica cómo instalarlos."))]
-		return [Opcion(lambda m=m: f"{m['nombre']}, {tr('activo') if m['activo'] else tr('desactivado')}", lambda m=m: self._abrir(m),
-					   lambda m=m: str(m.get("descripcion", ""))) for m in lista]
+		return [Opcion(lambda m=m: f"{tr(m['nombre'])}, {tr('activo') if m['activo'] else tr('desactivado')}", lambda m=m: self._abrir(m),
+					   lambda m=m: tr(str(m.get("descripcion", "")))) for m in lista]
 
 	def _abrir(self, m):
 		mods = self.mods
+		nombre = tr(str(m.get("nombre", "")))
 
 		def alternar():
 			actual = next((x for x in mods.listar() if x["id"] == m["id"]), m)
 			mods.activar(m["id"], not actual["activo"])
-			self.decir(tr("{n} se activará al reiniciar el juego.").format(n=m["nombre"]) if not actual["activo"]
-					   else tr("{n} se desactivará al reiniciar el juego.").format(n=m["nombre"]))
+			self.decir(tr("{n} se activará al reiniciar el juego.").format(n=nombre) if not actual["activo"]
+					   else tr("{n} se desactivará al reiniciar el juego.").format(n=nombre))
 
 		def estado():
 			actual = next((x for x in mods.listar() if x["id"] == m["id"]), m)
 			return tr("Desactivar") if actual["activo"] else tr("Activar")
-		info = tr("{n}, versión {v}, de {a}. Licencia: {l}.").format(n=m["nombre"], v=m.get("version", "1.0"), a=m.get("autor", tr("autor desconocido")),
-																   l=m.get("licencia", tr("sin indicar")))
+		info = tr("{n}, versión {v}, de {a}. Licencia: {l}.").format(n=nombre, v=m.get("version", "1.0"), a=tr(str(m.get("autor", tr("autor desconocido")))),
+																   l=tr(str(m.get("licencia", tr("sin indicar")))))
 		ops = [Opcion(estado, alternar, tr("Activa o desactiva este mod. El cambio se aplica al volver a abrir el juego.")),
-			   Opcion(tr("Leer qué trae y cómo está hecho"), lambda: self.app.poner(Dialogo(self.app, m["nombre"], mods.leeme(m))), tr("Lee el archivo LEEME del mod línea a línea.")),
+			   Opcion(tr("Leer qué trae y cómo está hecho"), lambda: self.app.poner(Dialogo(self.app, nombre, tr(mods.leeme(m)))), tr("Lee el archivo LEEME del mod línea a línea.")),
 			   Opcion(tr("Información"), lambda: self.decir(info), tr("Dice la versión, el autor y la licencia del mod."))]
-		self.app.poner(Menu(self.app, m["nombre"], ops))
+		self.app.poner(Menu(self.app, nombre, ops))
 
 
 # ====================================================================== partida rápida
