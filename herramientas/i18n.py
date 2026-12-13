@@ -115,6 +115,8 @@ def de_los_datos() -> dict[str, str]:
 		for c in ("nombre", "descripcion"):
 			if f.get(c):
 				textos.setdefault(f[c], f"mapas/{r.name}")
+		if isinstance(f.get("nombre_volcan"), str) and f["nombre_volcan"].strip():
+			textos.setdefault(f["nombre_volcan"], f"mapas/{r.name}")
 		for eq in f.get("equipos", {}).values():
 			if eq.get("nombre"):
 				textos.setdefault(eq["nombre"], f"mapas/{r.name}")
@@ -175,8 +177,30 @@ def de_los_datos() -> dict[str, str]:
 			if f.get(c):
 				textos.setdefault(f[c], f"misiones/{r.name}")
 		for o in f.get("objetivos") or []:
-			if isinstance(o, dict) and isinstance(o.get("nombre_objetivo"), str) and o["nombre_objetivo"].strip():
-				textos.setdefault(o["nombre_objetivo"], f"misiones/{r.name}")
+			if isinstance(o, dict):
+				for c in ("nombre_objetivo", "zona"):
+					if isinstance(o.get(c), str) and o[c].strip():
+						textos.setdefault(o[c], f"misiones/{r.name}")
+		fm = f.get("ficha_mapa") if isinstance(f.get("ficha_mapa"), dict) else {}
+		for c in ("nombre", "descripcion"):
+			if isinstance(fm.get(c), str) and fm[c].strip():
+				textos.setdefault(fm[c], f"misiones/{r.name}")
+		if isinstance(fm.get("nombre_volcan"), str) and fm["nombre_volcan"].strip():
+			textos.setdefault(fm["nombre_volcan"], f"misiones/{r.name}")
+		for c in ("nombres_banderas", "nombres_pueblos"):
+			for n in fm.get(c) or []:
+				if isinstance(n, str) and n.strip():
+					textos.setdefault(n, f"misiones/{r.name}")
+		for bb in fm.get("banderas") or []:
+			if isinstance(bb, dict) and isinstance(bb.get("nombre"), str):
+				textos.setdefault(bb["nombre"], f"misiones/{r.name}")
+		for sec in fm.get("secretos") or []:
+			for c in ("nombre", "texto"):
+				if isinstance(sec, dict) and isinstance(sec.get(c), str) and sec[c].strip():
+					textos.setdefault(sec[c], f"misiones/{r.name}")
+		for eq in (fm.get("equipos") or {}).values():
+			if isinstance(eq, dict) and isinstance(eq.get("nombre"), str) and eq["nombre"].strip():
+				textos.setdefault(eq["nombre"], f"misiones/{r.name}")
 	cat = leer_json(data / "sonidos" / "catalogo.json")
 	for e in cat.get("sonidos", []):
 		textos.setdefault(e.get("descripcion", ""), "sonidos/catalogo")

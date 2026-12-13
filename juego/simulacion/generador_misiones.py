@@ -282,6 +282,9 @@ def _leer_misiones(archivos) -> list[dict]:
 				f["nombre"] = tr(f.get("nombre", r.stem))
 				f["briefing"] = tr(f.get("briefing", ""))
 				f["ficha_mapa"]["nombre"] = tr(f["ficha_mapa"].get("nombre", ""))
+				for o in f.get("objetivos", []):
+					if isinstance(o.get("nombre_objetivo"), str) and o["nombre_objetivo"]:
+						o["nombre_objetivo"] = tr(o["nombre_objetivo"])
 			out.append(f)
 	return out
 
