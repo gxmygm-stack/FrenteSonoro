@@ -100,11 +100,11 @@ and the language is discovered because the folder contains `textos.json`.
 4. Campaign narrative: `Nuts` (McAuliffe's reply) is kept as the historical word with a one-word gloss;
    the Assam Regiment appears only as “Assam” and is rendered 阿萨姆团; `Dong Ap Bia` is kept as the local
    name beside 伏兽山.
-5. `teclas.html` had a version mismatch: the `title` said 1.4.7 while the `h1` said 1.4.5. The Chinese follows
-   the `title` and reads 1.4.7.
-6. `manual.html` was stale in two places: the document title said 1.3.0 and the install step told players to
-   download `FrenteSonoro-1.3.0.zip`, while the body already documents the 1.4.0 orientation aids. The Chinese
-   reads 1.4.7 in both places. The reference to the aids “de la 1.4.0” is historical and is kept.
+5. The source `teclas.html` had a version mismatch: the `title` said 1.4.7 while the `h1` said 1.4.5. The Chinese
+   `teclas_zh.html` follows the `title` and reads 1.4.7.
+6. The source `manual.html` was stale in two places: the document title said 1.3.0 and the install step told players
+   to download `FrenteSonoro-1.3.0.zip`, while the body already documents the 1.4.0 orientation aids. The Chinese
+   `manual_zh.html` reads 1.4.7 in both places. The reference to the aids “de la 1.4.0” is historical and is kept.
 7. `data/mods/filipinas/campanas/islas_de_la_promesa.json`, mission 5, names the rescue objective
    `el piloto derribado` (“the downed pilot”), but the mission rescues the prisoner Harlan, not a pilot. The
    Chinese uses 战俘 and registers the key `el prisionero`; the source objective name should be corrected.
