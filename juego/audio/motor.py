@@ -925,8 +925,22 @@ def ganancias_ranuras(recinto_oyente: str) -> dict:
 AL_EFFECT_CONVOLUTION_SOFT = 0xA000
 AL_FORMAT_MONO_FLOAT32, AL_FORMAT_STEREO_FLOAT32 = 0x10010, 0x10011
 TIPOS_IR = ("iglesia", "hormigon", "tunel", "bosque", "metal")
-GANANCIA_IR = 0.3                 # nivel del eco grabado (la respuesta se normaliza a energía 1)
+# Nivel del eco grabado: ganancia de la ranura = GANANCIA_IR x FACTOR_IR[tipo] x FACTOR_RANURA_IR[ranura] (como mucho
+# 1, el máximo de OpenAL). Calibrado con el motor OpenAL real en modo medición y las grabaciones de serie: un chasquido
+# a 5 m en el sitio del oyente; se compara la energía del eco entre 0,1 y 0,5 s con la del eco EAX de ese mismo sitio.
+# Diferencia con el EAX (dB)       cabina blindado  metal  búnker  iglesia  bosque  túnel
+#   antes (con directo, 0,3/0,3)        +31,0       +18,6  +15,7   +10,5    +3,4   -3,5
+#   sin directo, factores a 1           +31,7       +19,3  +16,2   +13,1    +9,6   -1,4
+#   ahora (estos factores)               -0,1        0,0    +0,8    0,0     -0,1   -2,9
+# Antes el eco grabado llegaba a sonar más fuerte que el propio sonido directo (búnker y metal). Ahora el pico del eco
+# queda entre 7 y 30 dB por debajo del pico directo, y entre 0,1 y 0,5 s el eco nunca pasa de la energía del sonido
+# directo (el túnel se queda 3 dB por debajo de su EAX, que sí la pasaba). Con otras grabaciones hay que volver a medir.
+GANANCIA_IR = 1.0                 # la cola, sin el directo, se normaliza a energía 1
+FACTOR_IR = {"iglesia": 0.22, "hormigon": 0.155, "tunel": 0.84, "bosque": 0.33, "metal": 0.108}
+FACTOR_RANURA_IR = {"interior": 1.0, "exterior": 1.0, "cabina": 0.24}   # el eco EAX de la cabina es 12 dB más bajo
 MAX_IR_S = 3.0
+IR_SIN_DIRECTO_S = 0.003          # se descarta el sonido directo: hasta 3 ms después del pico (ya suena el sonido seco)
+IR_FUNDIDO_S = 0.001              # fundido de entrada de la cola que queda
 
 
 def carpeta_ir():
@@ -949,15 +963,31 @@ def buscar_irs(carpeta=None) -> dict:
 	return out
 
 
-def preparar_ir(muestras: np.ndarray) -> np.ndarray:
-	"""Respuesta al impulso en float32, como mucho MAX_IR_S segundos (a 48 kHz) y con energía 1 por canal."""
+def preparar_ir(muestras: np.ndarray, sr: int = 48000, quitar_directo: bool = True) -> np.ndarray:
+	"""Respuesta al impulso en float32 para la ranura de convolución. Como el juego ya hace sonar el sonido seco, se
+	quita el sonido directo de la grabación: todo hasta IR_SIN_DIRECTO_S después del pico más fuerte, con un fundido de
+	entrada corto. Lo que queda (las reflexiones y la cola) dura como mucho MAX_IR_S segundos y tiene energía 1 por
+	canal, así que el nivel lo deciden solo GANANCIA_IR y sus factores, sea cual sea la grabación."""
 	x = np.asarray(muestras, dtype=np.float32)
 	if x.ndim == 1:
 		x = x[:, None]
-	x = x[: int(MAX_IR_S * 48000), :2]
+	x = x[:, :2]
+	sr = max(1, int(sr))
+	if quitar_directo and len(x):
+		pico = int(np.argmax(np.abs(x).max(axis=1)))
+		x = x[min(len(x), pico + int(round(IR_SIN_DIRECTO_S * sr))):].copy()
+		f = min(len(x), int(round(IR_FUNDIDO_S * sr)))
+		if f > 0:
+			x[:f] *= (0.5 - 0.5 * np.cos(np.linspace(0.0, np.pi, f, dtype=np.float32)))[:, None]
+	x = x[: int(MAX_IR_S * sr)]
 	e = np.sqrt((x.astype(np.float64) ** 2).sum(axis=0))
 	e[e < 1e-9] = 1.0
 	return np.ascontiguousarray((x / e).astype(np.float32))
+
+
+def ganancia_ir(tipo: str | None, ranura: str | None) -> float:
+	"""Ganancia de la ranura de convolución para ese tipo de grabación en esa ranura (sin contar el fundido de ranuras)."""
+	return GANANCIA_IR * FACTOR_IR.get(tipo or "", 1.0) * FACTOR_RANURA_IR.get(ranura or "", 1.0)
 
 
 def elegir_ir(recinto_oyente: str, tipo_interior: str, tipo_cabina: str, entorno: str, disponibles) -> tuple[str | None, str | None]:
@@ -1506,7 +1536,7 @@ class MotorOpenAL(MotorAudio):
 			try:
 				import soundfile as sf
 				datos, sr = sf.read(str(self._irs[tipo]), dtype="float32", always_2d=True)
-				x = preparar_ir(datos)
+				x = preparar_ir(datos, int(sr))
 				bb = ctypes.c_uint()
 				al.alGetError()
 				al.alGenBuffers(1, ctypes.byref(bb))
@@ -1562,7 +1592,7 @@ class MotorOpenAL(MotorAudio):
 		ranura_conv = self.conv_actual[0]
 		objetivo["convolucion"] = 0.0
 		if ranura_conv is not None:
-			objetivo["convolucion"] = objetivo.get(ranura_conv, 0.0) * GANANCIA_IR / 0.3
+			objetivo["convolucion"] = objetivo.get(ranura_conv, 0.0) * ganancia_ir(self.conv_actual[1], ranura_conv)
 			objetivo[ranura_conv] = 0.0                  # esa ranura la sustituye el eco grabado
 		for nombre, (sl, _e, _t) in self._ranuras.items():
 			g = self._g_ranuras.get(nombre, 0.0)

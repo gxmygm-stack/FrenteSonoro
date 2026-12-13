@@ -80,6 +80,13 @@ OpenAL Soft，由 Chris Robinson 及贡献者开发。用于带 HRTF 的 3D 音�
 
 音效包 data/sonidos/packs/real_cc0 包含 360 段取自 Freesound（freesound.org）的真实录音。每段录音的页面上都标明了知识共享 0 许可证（CC0 1.0，公有领域贡献），其中一些来自美国政府的视频，属于公有领域。可以使用、修改和分享，无需征得许可。尽管如此，该文件夹中的 CREDITOS.md 文件仍为每个文件列出了原标题、作者或上传者、页面地址、许可证以及所做的修改（剪裁、转为单声道、标准化和转换为 OGG）。
 
+## 脉冲响应（在真实地点录制的回声）
+
+文件夹 data/sonidos/ir 包含游戏用于卷积混响的五个脉冲响应。该文件夹中的 CREDITOS.md 文件为每个脉冲响应列出了地点、作者、页面、许可证以及所做的修改（转为 48 kHz、去掉开头的静音、尾部最多剪裁到 3 秒以及标准化）。
+
+- ir_iglesia.wav、ir_hormigon.wav、ir_tunel.wav 和 ir_bosque.wav 来自约克大学音频实验室（Audiolab）的开放脉冲响应库 OpenAIR（Open Acoustic Impulse Response Library），采用知识共享署名 4.0 国际许可证（CC BY 4.0），https://creativecommons.org/licenses/by/4.0/。按其页面要求署名：www.openairlib.net；Audiolab, University of York。教堂：St Andrew's Church，作者 Damian T. Murphy。混凝土：R1 Nuclear Reactor Hall（KTH，斯德哥尔摩），作者 Dr. Damian T. Murphy。隧道：Innocent Railway Tunnel（爱丁堡），作者 Andrew Chadwick 和 Simon Shelley。森林：Abies Grandis Forest, Wheldrake Wood（约克），作者 Sinuo Feng、Frank Stevens、Andrew Chadwick 和 Richie Cully。已按上文所述进行修改。
+- ir_metal.wav 是 Freesound 上 djericmark 的“Elevator Interior IR”（https://freesound.org/people/djericmark/sounds/724550/），采用知识共享 0 许可证（CC0 1.0）。
+
 ## 音乐
 
 内置音乐（data/musica 以及模组中的音乐）：

@@ -422,6 +422,7 @@ Lee [CONTRIBUTING.md](CONTRIBUTING.md). Las colaboraciones con código se agrade
 - Voces: modelo Phonon 40m multilingual de Gradium (CC BY-NC 4.0, uso no comercial).
 - Traducción al chino simplificado: gxmygm-stack (comunidad). Ayuda con la traducción al inglés: sandon (foro de audiogames.net). Ideas e historia de los soldados polacos: MichalBrajer123. La idea del ejército chino: piano777wzy.
 - HRTF medidos: base SADIE II, Universidad de York (Apache 2.0).
+- Eco grabado en lugares reales (respuestas al impulso): cuatro de OpenAIR, Audiolab de la Universidad de York (CC BY 4.0, www.openairlib.net), y una de Freesound (CC0). Autores y cambios en `data/sonidos/ir/CREDITOS.md`.
 - Audio 3D: OpenAL Soft. Ventana y entrada: pygame-ce y SDL. Editor: wxPython.
 
 La lista completa de componentes y licencias está en [LICENCIAS.md](LICENCIAS.md).

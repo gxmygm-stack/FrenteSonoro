@@ -423,6 +423,7 @@ terceros/               OpenAL Soft 及其许可
 - 语音：Gradium 的 Phonon 40m multilingual 模型（CC BY-NC 4.0，非商业使用）。
 - 简体中文翻译：gxmygm-stack（社区）。英文翻译协助：sandon（audiogames.net 论坛）。波兰士兵的构想与历史资料：MichalBrajer123。中国军队的构想：piano777wzy。
 - 实测 HRTF：约克大学 SADIE II 数据库（Apache 2.0）。
+- 在真实地点录制的回声（脉冲响应）：四个来自约克大学音频实验室的 OpenAIR（CC BY 4.0，www.openairlib.net），一个来自 Freesound（CC0）。作者和修改见 `data/sonidos/ir/CREDITOS.md`。
 - 3D 音频：OpenAL Soft。窗口与输入：pygame-ce 和 SDL。编辑器：wxPython。
 
 完整组件与许可列表见 [LICENCIAS.md](LICENCIAS.md)。

@@ -78,6 +78,13 @@ The example pack (data/sonidos/packs/ejemplo) was made with the same tool and is
 
 The pack data/sonidos/packs/real_cc0 contains 360 real recordings taken from Freesound (freesound.org). Each one carries the Creative Commons 0 licence on its page (CC0 1.0, public domain dedication), and some come from United States Government videos, which are in the public domain. They can be used, changed and shared without asking for permission. Even so, the CREDITOS.md file in that folder gives, for each file, the original title, the author or uploader, the address of its page, the licence and the changes made (trimming, conversion to mono, normalisation and conversion to OGG).
 
+## Impulse responses (echo recorded in real places)
+
+The folder data/sonidos/ir contains five impulse responses that the game uses for convolution reverb. The CREDITOS.md file in that folder gives, for each one, the place, the authors, the page, the licence and the changes made (conversion to 48 kHz, leading silence removed, tail trimmed to 3 seconds at most and normalisation).
+
+- ir_iglesia.wav, ir_hormigon.wav, ir_tunel.wav and ir_bosque.wav come from OpenAIR, the Open Acoustic Impulse Response Library of the Audiolab at the University of York, and are under the Creative Commons Attribution 4.0 International licence (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/. Attribution, as their pages ask: www.openairlib.net; Audiolab, University of York. Church: St Andrew's Church, by Damian T. Murphy. Concrete: R1 Nuclear Reactor Hall (KTH, Stockholm), by Dr. Damian T. Murphy. Tunnel: Innocent Railway Tunnel (Edinburgh), by Andrew Chadwick and Simon Shelley. Forest: Abies Grandis Forest, Wheldrake Wood (York), by Sinuo Feng, Frank Stevens, Andrew Chadwick and Richie Cully. They have been modified as stated above.
+- ir_metal.wav is "Elevator Interior IR", by djericmark on Freesound (https://freesound.org/people/djericmark/sounds/724550/), under the Creative Commons 0 licence (CC0 1.0).
+
 ## Music
 
 The built-in music (data/musica and that of the mods):

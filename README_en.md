@@ -427,6 +427,7 @@ These documents are written in Spanish.
 - Voices: Gradium's Phonon 40m multilingual model (CC BY-NC 4.0, non-commercial use).
 - Simplified Chinese translation: gxmygm-stack (community). Help with the English translation: sandon (audiogames.net forum). Ideas and history of the Polish soldiers: MichalBrajer123. The idea of the Chinese army: piano777wzy.
 - Measured HRTFs: SADIE II database, University of York (Apache 2.0).
+- Echo recorded in real places (impulse responses): four from OpenAIR, Audiolab at the University of York (CC BY 4.0, www.openairlib.net), and one from Freesound (CC0). Authors and changes in `data/sonidos/ir/CREDITOS.md`.
 - 3D audio: OpenAL Soft. Window and input: pygame-ce and SDL. Editor: wxPython.
 
 The full list of components and licences is in [LICENCIAS.md](LICENCIAS.md).

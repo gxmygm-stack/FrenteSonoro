@@ -620,5 +620,52 @@ def test_eleccion_de_la_respuesta_al_impulso(tmp_path):
 	assert M.elegir_ir("interior", "iglesia", "blindado", "campo", irs) == ("interior", "iglesia")
 	assert M.elegir_ir("interior", "madera", "blindado", "campo", irs) == (None, None)      # sin grabación: EAX
 	assert M.elegir_ir("exterior", "iglesia", "blindado", "bosque", irs) == (None, None)
-	x = M.preparar_ir(np.ones((10 * 48000,), dtype=np.float32))
+	x = M.preparar_ir(np.ones((10 * 48000,), dtype=np.float32), quitar_directo=False)
 	assert x.shape == (int(M.MAX_IR_S * 48000), 1) and abs(float((x.astype(np.float64) ** 2).sum()) - 1.0) < 1e-4
+	x = M.preparar_ir(np.ones((10 * 96000,), dtype=np.float32), 96000, quitar_directo=False)
+	assert x.shape == (int(M.MAX_IR_S * 96000), 1)                                         # los segundos, a su frecuencia
+
+
+def test_la_respuesta_al_impulso_pierde_el_sonido_directo():
+	sr = 48000
+	t = np.arange(sr) / sr
+	cola = (np.random.default_rng(3).standard_normal((sr, 2)) * np.exp(-t / 0.2)[:, None] * 0.05).astype(np.float32)
+	ir = np.zeros((sr + 1000, 2), dtype=np.float32)
+	ir[1000:] = cola
+	ir[1000] = [1.0, 0.9]                         # el directo: un pico enorme a los 1000 de silencio inicial
+	x = M.preparar_ir(ir, sr)
+	corte = 1000 + int(round(M.IR_SIN_DIRECTO_S * sr))
+	assert 0.0025 <= M.IR_SIN_DIRECTO_S <= 0.005
+	assert len(x) == len(ir) - corte                            # fuera el silencio, el directo y lo de justo después
+	assert abs(float(x[0, 0])) < 1e-6                           # empieza con un fundido de entrada
+	assert np.allclose((x.astype(np.float64) ** 2).sum(axis=0), 1.0, atol=1e-4)   # la cola, a energía 1 por canal
+	f = int(round(M.IR_FUNDIDO_S * sr))
+	esperado = cola[corte - 1000 + f:] / np.sqrt((cola[corte - 1000:].astype(np.float64) ** 2).sum(axis=0)).astype(np.float32)
+	assert np.abs(x[f:] - esperado).max() < 0.05 * np.abs(esperado).max()       # el resto es la cola grabada
+
+
+def test_ganancia_del_eco_grabado_en_su_rango():
+	for tipo in M.TIPOS_IR:
+		for ranura in ("interior", "exterior", "cabina"):
+			assert 0.0 < M.ganancia_ir(tipo, ranura) <= 1.0                         # AL_EFFECTSLOT_GAIN va de 0 a 1
+	# calibradas con el motor real a ±3 dB del eco EAX de cada sitio (ver el comentario de FACTOR_IR)
+	assert 0.15 <= M.ganancia_ir("iglesia", "interior") <= 0.3
+	assert 0.1 <= M.ganancia_ir("hormigon", "interior") <= 0.2
+	assert 0.6 <= M.ganancia_ir("tunel", "interior") <= 1.0
+	assert 0.25 <= M.ganancia_ir("bosque", "exterior") <= 0.45
+	assert 0.07 <= M.ganancia_ir("metal", "interior") <= 0.15
+	assert M.ganancia_ir("metal", "cabina") < M.ganancia_ir("metal", "interior") * 0.5    # la cabina, mucho más seca
+	assert M.ganancia_ir("desconocido", None) == M.GANANCIA_IR
+
+
+def test_las_grabaciones_de_serie_estan_y_tienen_creditos():
+	irs = M.buscar_irs()
+	assert set(irs) == set(M.TIPOS_IR)
+	creditos = (M.carpeta_ir() / "CREDITOS.md").read_text(encoding="utf-8")
+	import soundfile as sf
+	for tipo, ruta in irs.items():
+		assert ruta.name in creditos
+		datos, sr = sf.read(str(ruta), dtype="float32", always_2d=True)
+		assert sr in (44100, 48000) and datos.shape[1] in (1, 2) and len(datos) <= M.MAX_IR_S * sr + 1
+		x = M.preparar_ir(datos, sr)
+		assert len(x) > 0.2 * sr and np.isfinite(x).all()
