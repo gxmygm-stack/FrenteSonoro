@@ -1,0 +1,61 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_falaise",
+ "orden": 154,
+ "nombre": "Falaise y la Maczuga",
+ "descripcion": "Agosto de 1944. Los carros de la 1.ª División Acorazada polaca cruzan los trigales al sur de Caen y cierran la bolsa de Falaise en la cota 262, la «Maczuga».",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "",
+ "tamano": 1700,
+ "semilla": 6618,
+ "relieve": 0.35,
+ "num_banderas": 7,
+ "num_pueblos": 3,
+ "vegetacion": 0.35,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Cramesnil",
+  "Saint-Aignan-de-Cramesnil",
+  "Cintheaux",
+  "Trun",
+  "Coudehard",
+  "Chambois",
+  "Cota 262 Norte"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Polonia",
+   "nacion": "polonia_oeste"
+  },
+  "B": {
+   "nombre": "Alemania",
+   "nacion": "alemania"
+  }
+ },
+ "nombres_pueblos": [
+  "Saint-Aignan-de-Cramesnil",
+  "Trun",
+  "Mont-Ormel"
+ ],
+ "aniversario": "1944-08-08",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Cota 262 Norte",
+   "nombre": "El Zameczek",
+   "texto": "Un pabellón de caza que los polacos llamaban «el castillito». Aquí se custodiaba a los prisioneros, y contra él cayeron los ataques del 20 de agosto de 1944."
+  },
+  {
+   "tipo": "lugar",
+   "cerca": "Cota 262 Norte",
+   "nombre": "El cartel canadiense",
+   "texto": "Al llegar a la cota, los zapadores canadienses pusieron un cartel que decía en inglés «A Polish Battlefield»: un campo de batalla polaco."
+  }
+ ]
+}

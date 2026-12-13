@@ -125,7 +125,7 @@ class Menu(Pantalla):
 		cfg = getattr(self.app, "cfg", None)
 		if cfg is not None and not cfg.obtener("general.posicion_menus", True):
 			return ""
-		return f", {self.pos + 1} {tr('de')} {len(ops)}"
+		return tr(", {i} de {n}").format(i=self.pos + 1, n=len(ops))     # 1.4.8: frase entera («，第3项，共8项» en chino)
 
 	def poner_opciones(self, opciones) -> None:
 		self._opciones = opciones

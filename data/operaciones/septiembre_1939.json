@@ -1,0 +1,56 @@
+{
+ "id": "septiembre_1939",
+ "orden": 16,
+ "nombre": "Septiembre de 1939",
+ "guerra": "segunda_guerra",
+ "descripcion": "1939: Westerplatte, Mokra, Wizna y las barricadas de Varsovia. Alemania invade Polonia.",
+ "narracion": "Primero de septiembre de 1939. Al amanecer, Alemania ataca Polonia por tierra, mar y aire. Los polacos tienen menos de todo, salvo voluntad de resistir.",
+ "tickets": 150,
+ "batallones": 3,
+ "fases": [
+  {
+   "mapa": "h_westerplatte",
+   "nombre": "Westerplatte",
+   "narracion": "Un acorazado abre fuego contra el depósito polaco de la península, a la entrada del puerto de Danzig.",
+   "hora": "dia",
+   "clima": "despejado"
+  },
+  {
+   "mapa": "h_mokra",
+   "nombre": "Mokra",
+   "narracion": "La caballería de Volinia, pie a tierra, espera a la 4.ª División Panzer junto a la vía del tren blindado.",
+   "hora": "dia",
+   "clima": "despejado"
+  },
+  {
+   "mapa": "h_wizna",
+   "nombre": "Wizna",
+   "narracion": "Un puñado de búnkeres sobre el Narew contra todo un cuerpo blindado.",
+   "hora": "dia",
+   "clima": "despejado"
+  },
+  {
+   "mapa": "h_varsovia_1939",
+   "nombre": "Varsovia",
+   "narracion": "Los carros llegan a Ochota. La capital levanta barricadas con tranvías volcados.",
+   "hora": "atardecer",
+   "clima": "despejado"
+  }
+ ],
+ "refuerzos": {
+  "A": {
+   "tipo": "bombarderos",
+   "nombre": "Los Stukas"
+  },
+  "B": {
+   "tipo": "tren_blindado",
+   "nombre": "El tren blindado Śmiały"
+  }
+ },
+ "final_A": "Varsovia capitula.",
+ "final_B": "Polonia sigue resistiendo.",
+ "bandos": {
+  "A": "Alemania",
+  "B": "Polonia"
+ }
+}

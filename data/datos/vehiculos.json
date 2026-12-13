@@ -5684,5 +5684,789 @@
   "base": "ametralladora_fija",
   "modelo": "ametralladora_fija",
   "nacion": "australia_vietnam"
+ },
+ "7tp": {
+  "nombre": "Carro ligero 7TP",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 560,
+  "blindaje": 1,
+  "velocidad_max": 13,
+  "marcha_atras": 5,
+  "aceleracion": 2.5,
+  "giro": 40,
+  "radio": 3.5,
+  "alto": 2.3,
+  "reaparicion": 60,
+  "motor": "motor_tanque_diesel",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_37",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "cargador",
+    "armas": [],
+    "protegido": true
+   }
+  ],
+  "descripcion": "El mejor carro polaco de 1939: blindaje fino, tres tripulantes y un cañón Bofors de 37 milímetros que perforaba cualquier carro alemán de la campaña. Fue de los primeros carros del mundo con motor diésel.",
+  "base": "tanque",
+  "modelo": "tanque",
+  "nacion": "polonia_1939"
+ },
+ "tks": {
+  "nombre": "Tanqueta TKS",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 320,
+  "blindaje": 1,
+  "velocidad_max": 18,
+  "marcha_atras": 6,
+  "aceleracion": 3.5,
+  "giro": 45,
+  "radio": 2.2,
+  "alto": 1.3,
+  "reaparicion": 45,
+  "motor": "motor_blindado",
+  "pendiente_max": 34,
+  "punto_aparicion": false,
+  "asientos": [
+   {
+    "nombre": "conductor",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "jefe y ametrallador",
+    "armas": [
+     "hotchkiss_wz25"
+    ],
+    "torreta": true,
+    "protegido": true
+   }
+  ],
+  "descripcion": "Tanqueta de reconocimiento de dos tripulantes, baja y rápida, con una ametralladora Hotchkiss y solo 10 milímetros de blindaje. Polonia fabricó unas 575 tanquetas TK y TKS.",
+  "base": "blindado",
+  "modelo": "blindado",
+  "nacion": "polonia_1939"
+ },
+ "polski_fiat_508": {
+  "nombre": "Polski Fiat 508 «Łazik»",
+  "categoria": "tierra",
+  "locomocion": "rueda",
+  "vida": 300,
+  "blindaje": 0,
+  "velocidad_max": 20,
+  "marcha_atras": 8,
+  "aceleracion": 6,
+  "giro": 70,
+  "radio": 2.2,
+  "alto": 1.8,
+  "reaparicion": 30,
+  "motor": "motor_jeep",
+  "pendiente_max": 30,
+  "asientos": [
+   {
+    "nombre": "conductor",
+    "armas": []
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "pasajero",
+    "armas": [],
+    "propias": true
+   },
+   {
+    "nombre": "pasajero trasero",
+    "armas": [],
+    "propias": true
+   }
+  ],
+  "descripcion": "Coche ligero militar fabricado en Varsovia con licencia Fiat: llevaba oficiales, enlaces y armas de apoyo.",
+  "base": "jeep",
+  "modelo": "jeep",
+  "nacion": "polonia_1939"
+ },
+ "pzl_p11c": {
+  "nombre": "PZL P.11c",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 230,
+  "blindaje": 0,
+  "velocidad_max": 100,
+  "velocidad_min": 38,
+  "despegue": 42,
+  "aceleracion": 14,
+  "giro": 70,
+  "radio": 5,
+  "alto": 3,
+  "reaparicion": 60,
+  "motor": "motor_caza_radial",
+  "techo": 900,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza",
+     "bomba_caza"
+    ],
+    "protegido": true
+   }
+  ],
+  "descripcion": "Caza polaco de ala de gaviota y motor radial: muy ágil, pero más lento que los Messerschmitt y con solo dos o cuatro ametralladoras. Casi ninguno llevaba radio: los pilotos se entendían por señas.",
+  "base": "caza",
+  "modelo": "caza",
+  "nacion": "polonia_1939"
+ },
+ "pzl_37_los": {
+  "nombre": "PZL.37 Łoś",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 460,
+  "blindaje": 0,
+  "velocidad_max": 102,
+  "velocidad_min": 40,
+  "despegue": 46,
+  "aceleracion": 9,
+  "giro": 40,
+  "radio": 9,
+  "alto": 4,
+  "reaparicion": 90,
+  "motor": "motor_bombardero",
+  "techo": 900,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "bombardero",
+    "armas": [
+     "bombas"
+    ],
+    "protegido": true,
+    "mira_bombas": true
+   },
+   {
+    "nombre": "ametrallador dorsal",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true,
+    "mira_atras": true
+   },
+   {
+    "nombre": "ametrallador ventral",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true,
+    "mira_atras": true
+   }
+  ],
+  "descripcion": "Bombardero medio bimotor polaco, moderno y rápido para 1939: atacó de día las columnas blindadas alemanas.",
+  "base": "bombardero",
+  "modelo": "bombardero",
+  "nacion": "polonia_1939"
+ },
+ "bofors_40_wz36": {
+  "nombre": "Cañón antiaéreo Bofors wz. 36 de 40 milímetros",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 420,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.6,
+  "alto": 2.2,
+  "reaparicion": 45,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "artillero",
+    "armas": [
+     "canon_antiaereo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "El Bofors fabricado en Polonia: unos 120 disparos por minuto contra los Stukas.",
+  "base": "antiaereo",
+  "modelo": "antiaereo",
+  "nacion": "polonia_1939"
+ },
+ "armata_75_wz97": {
+  "nombre": "Cañón de campaña de 75 milímetros wz. 1897",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 420,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.8,
+  "alto": 2.0,
+  "reaparicion": 45,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "artillero",
+    "armas": [
+     "obus_artilleria"
+    ],
+    "torreta": true,
+    "indirecto": true
+   }
+  ],
+  "descripcion": "El famoso «75» francés, la pieza de la artillería ligera polaca, arrastrada por seis caballos.",
+  "base": "artilleria",
+  "modelo": "artilleria",
+  "nacion": "polonia_1939"
+ },
+ "nido_ckm_wz30": {
+  "nombre": "Nido de ametralladora ckm wz. 30",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 250,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.2,
+  "alto": 1.4,
+  "reaparicion": 40,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ckm_wz30"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Una ckm wz. 30 sobre trípode tras sacos terreros o en un búnker de hormigón.",
+  "base": "ametralladora_fija",
+  "modelo": "ametralladora_fija",
+  "nacion": "polonia_1939"
+ },
+ "orp_blyskawica": {
+  "nombre": "Destructor ORP Błyskawica",
+  "categoria": "agua",
+  "locomocion": "agua_profunda",
+  "vida": 2200,
+  "blindaje": 2,
+  "velocidad_max": 11,
+  "marcha_atras": 3,
+  "aceleracion": 1.2,
+  "giro": 12,
+  "radio": 12,
+  "alto": 10,
+  "reaparicion": 120,
+  "motor": "motor_buque",
+  "calado": 4,
+  "asientos": [
+   {
+    "nombre": "capitán",
+    "armas": [
+     "canon_naval"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "antiaéreo",
+    "armas": [
+     "canon_antiaereo"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Destructor polaco de construcción británica y muy bien armado. Zarpó hacia Gran Bretaña el 29 de agosto de 1939 con el plan «Pekín» y combatió toda la guerra junto a la Marina Real.",
+  "base": "destructor",
+  "modelo": "destructor",
+  "nacion": "polonia_1939"
+ },
+ "sherman_v_pl": {
+  "nombre": "Sherman V",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 900,
+  "blindaje": 2,
+  "velocidad_max": 13,
+  "marcha_atras": 5,
+  "aceleracion": 2.5,
+  "giro": 36,
+  "radio": 3.5,
+  "alto": 2.7,
+  "reaparicion": 60,
+  "motor": "motor_tanque",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_75",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "El Sherman M4A4 con su nombre británico: el carro de la 1.ª División Acorazada de Maczek en Normandía y, con el Sherman III, de la 2.ª Brigada Acorazada en Italia.",
+  "base": "tanque",
+  "modelo": "tanque",
+  "nacion": "polonia_oeste"
+ },
+ "hurricane_303": {
+  "nombre": "Hawker Hurricane Mk I (escuadrón 303)",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 270,
+  "blindaje": 0,
+  "velocidad_max": 122,
+  "velocidad_min": 38,
+  "despegue": 42,
+  "aceleracion": 14,
+  "giro": 60,
+  "radio": 5,
+  "alto": 3,
+  "reaparicion": 60,
+  "motor": "motor_caza",
+  "techo": 900,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza",
+     "bomba_caza"
+    ],
+    "protegido": true
+   }
+  ],
+  "descripcion": "El Hurricane de ocho ametralladoras del escuadrón polaco 303 «Kościuszko», el que más derribos reclamó en la batalla de Inglaterra.",
+  "base": "caza",
+  "modelo": "caza",
+  "nacion": "polonia_oeste"
+ },
+ "panzer_ii": {
+  "nombre": "Panzer II",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 520,
+  "blindaje": 1,
+  "velocidad_max": 14,
+  "marcha_atras": 5,
+  "aceleracion": 2.5,
+  "giro": 42,
+  "radio": 3.5,
+  "alto": 2.7,
+  "reaparicion": 60,
+  "motor": "motor_tanque",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_20mm",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Carro ligero de tres tripulantes con un cañón automático de 20 milímetros y unos 14 milímetros de blindaje; con el Panzer I era el grueso de las divisiones blindadas en Polonia.",
+  "base": "tanque",
+  "modelo": "tanque",
+  "nacion": "alemania_1939"
+ },
+ "panzer_38t": {
+  "nombre": "Panzer 38(t)",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 640,
+  "blindaje": 1,
+  "velocidad_max": 14,
+  "marcha_atras": 5,
+  "aceleracion": 2.5,
+  "giro": 40,
+  "radio": 3.5,
+  "alto": 2.7,
+  "reaparicion": 60,
+  "motor": "motor_tanque",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_37",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Carro checo incautado con cañón de 37 milímetros, fiable y rápido; el mejor carro alemán de 1939, aunque en Polonia solo lo llevaba la 3.ª División Ligera.",
+  "base": "tanque",
+  "modelo": "tanque_pesado",
+  "nacion": "alemania_1939"
+ },
+ "sdkfz_231": {
+  "nombre": "Autoblindado pesado Sd.Kfz. 231 de ocho ruedas",
+  "categoria": "tierra",
+  "locomocion": "rueda",
+  "vida": 480,
+  "blindaje": 1,
+  "velocidad_max": 22,
+  "marcha_atras": 6,
+  "aceleracion": 3.5,
+  "giro": 45,
+  "radio": 3.2,
+  "alto": 2.5,
+  "reaparicion": 45,
+  "motor": "motor_blindado",
+  "pendiente_max": 34,
+  "punto_aparicion": false,
+  "asientos": [
+   {
+    "nombre": "conductor",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "artillero",
+    "armas": [
+     "canon_20mm",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   }
+  ],
+  "descripcion": "Autoblindado de reconocimiento con cañón de 20 milímetros y ametralladora; podía conducirse igual hacia delante que hacia atrás.",
+  "base": "blindado",
+  "modelo": "blindado",
+  "nacion": "alemania_1939"
+ },
+ "bf109e": {
+  "nombre": "Messerschmitt Bf 109 E «Emil»",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 260,
+  "blindaje": 0,
+  "velocidad_max": 130,
+  "velocidad_min": 38,
+  "despegue": 42,
+  "aceleracion": 14,
+  "giro": 62,
+  "radio": 5,
+  "alto": 3,
+  "reaparicion": 60,
+  "motor": "motor_caza",
+  "techo": 900,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza",
+     "bomba_caza"
+    ],
+    "protegido": true
+   }
+  ],
+  "descripcion": "El caza alemán de 1939 y 1940, con motor de inyección y cañones en las alas: el rival de los PZL, los Hurricane y los Spitfire.",
+  "base": "caza",
+  "modelo": "caza",
+  "nacion": "alemania_1939"
+ },
+ "he111": {
+  "nombre": "Heinkel He 111",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 520,
+  "blindaje": 0,
+  "velocidad_max": 95,
+  "velocidad_min": 40,
+  "despegue": 46,
+  "aceleracion": 9,
+  "giro": 36,
+  "radio": 9,
+  "alto": 4,
+  "reaparicion": 90,
+  "motor": "motor_bombardero",
+  "techo": 900,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "bombardero",
+    "armas": [
+     "bombas"
+    ],
+    "protegido": true,
+    "mira_bombas": true
+   },
+   {
+    "nombre": "ametrallador dorsal",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true,
+    "mira_atras": true
+   },
+   {
+    "nombre": "ametrallador ventral",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true,
+    "mira_atras": true
+   }
+  ],
+  "descripcion": "Bombardero medio bimotor de morro acristalado: el gran bombardero de la Luftwaffe en Polonia y en la batalla de Inglaterra, defendido por ametralladoras sueltas.",
+  "base": "bombardero",
+  "modelo": "bombardero",
+  "nacion": "alemania_1939"
+ },
+ "do17": {
+  "nombre": "Dornier Do 17",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 440,
+  "blindaje": 0,
+  "velocidad_max": 100,
+  "velocidad_min": 40,
+  "despegue": 46,
+  "aceleracion": 9,
+  "giro": 40,
+  "radio": 9,
+  "alto": 4,
+  "reaparicion": 90,
+  "motor": "motor_bombardero",
+  "techo": 900,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "bombardero",
+    "armas": [
+     "bombas"
+    ],
+    "protegido": true,
+    "mira_bombas": true
+   },
+   {
+    "nombre": "ametrallador dorsal",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true,
+    "mira_atras": true
+   },
+   {
+    "nombre": "ametrallador ventral",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true,
+    "mira_atras": true
+   }
+  ],
+  "descripcion": "El «lápiz volador», bombardero bimotor de fuselaje muy fino; atacó Polonia, Francia y Gran Bretaña.",
+  "base": "bombardero",
+  "modelo": "bombardero",
+  "nacion": "alemania_1939"
+ },
+ "schleswig_holstein": {
+  "nombre": "Acorazado escuela Schleswig-Holstein",
+  "categoria": "agua",
+  "locomocion": "agua_profunda",
+  "vida": 3200,
+  "blindaje": 2,
+  "velocidad_max": 8,
+  "marcha_atras": 3,
+  "aceleracion": 1.2,
+  "giro": 9,
+  "radio": 12,
+  "alto": 10,
+  "reaparicion": 120,
+  "motor": "motor_buque",
+  "calado": 4,
+  "asientos": [
+   {
+    "nombre": "capitán",
+    "armas": [
+     "canon_naval"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "antiaéreo",
+    "armas": [
+     "canon_antiaereo"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Viejo acorazado de antes de la Primera Guerra Mundial con cañones de 280 milímetros: sus disparos contra Westerplatte el 1 de septiembre de 1939 abrieron la guerra.",
+  "base": "destructor",
+  "modelo": "destructor",
+  "nacion": "alemania_1939"
+ },
+ "flak_30": {
+  "nombre": "Flak 30 de 20 milímetros",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 420,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.6,
+  "alto": 2.2,
+  "reaparicion": 45,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "artillero",
+    "armas": [
+     "canon_20mm"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "El antiaéreo ligero alemán de 1939, de tiro rápido; el Flak 38, más rápido aún, llegó después.",
+  "base": "antiaereo",
+  "modelo": "antiaereo",
+  "nacion": "alemania_1939"
+ },
+ "nido_mg34": {
+  "nombre": "Nido de MG 34",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 250,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.2,
+  "alto": 1.4,
+  "reaparicion": 40,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "mg34_apoyo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Una MG 34 sobre trípode tras sacos terreros.",
+  "base": "ametralladora_fija",
+  "modelo": "ametralladora_fija",
+  "nacion": "alemania_1939"
+ },
+ "kfz1_stoewer": {
+  "nombre": "Coche ligero Stoewer Kfz. 1",
+  "categoria": "tierra",
+  "locomocion": "rueda",
+  "vida": 300,
+  "blindaje": 0,
+  "velocidad_max": 22,
+  "marcha_atras": 8,
+  "aceleracion": 6,
+  "giro": 70,
+  "radio": 2.2,
+  "alto": 1.8,
+  "reaparicion": 30,
+  "motor": "motor_kubelwagen",
+  "pendiente_max": 30,
+  "asientos": [
+   {
+    "nombre": "conductor",
+    "armas": []
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "pasajero",
+    "armas": [],
+    "propias": true
+   },
+   {
+    "nombre": "pasajero trasero",
+    "armas": [],
+    "propias": true
+   }
+  ],
+  "descripcion": "El «Einheits-PKW», coche todoterreno de mando de la Wehrmacht en 1939; el Kübelwagen no llegó hasta 1940.",
+  "base": "jeep",
+  "modelo": "jeep",
+  "nacion": "alemania_1939"
  }
 }

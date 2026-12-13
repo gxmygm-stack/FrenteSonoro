@@ -1,6 +1,7 @@
 """Voces grabadas de los soldados y del mando: mensajes de radio, órdenes, gritos de combate y avisos del cuartel.
 
 - Frases en data/voces/frases.json; grabaciones en data/voces/<idioma>/<voz>/<clave>.ogg (si falta el idioma, español).
+- Voces de un ejército en su idioma, sea cual sea el del juego: data/voces/nacionales/<nación>_<n>/<clave>.ogg.
 - Voces: aliado_1..3 y eje_1..3 (cada soldado tiene siempre la misma, según su número) y mando (el cuartel general).
 - Cada grabación se carga dos veces: tal cual, para los gritos que suenan en 3D desde quien grita, y «por radio»
   (filtro de banda, saturación suave y estática) para la radio y el mando.
@@ -68,6 +69,11 @@ class Voces:
 		self._narradores = []
 		self._carpeta_narrador = carpeta / "narrador" if (carpeta / "narrador").is_dir() else base / "es" / "narrador"
 		carpetas_voz = [carpeta] if carpeta.is_dir() else []
+		# 1.4.8: voces de un ejército en su propio idioma (data/voces/nacionales/<nación>_1...): un soldado polaco grita
+		# en polaco aunque el juego esté en español o en inglés. Se usan con «voces_nacionales» (juego._voz_soldado).
+		for c in [base] + list(mods.carpetas("voces")):
+			if (c / "nacionales").is_dir():
+				carpetas_voz.append(c / "nacionales")
 		for c in mods.carpetas("voces"):
 			cm = c / idioma if (c / idioma).is_dir() else c / "es"
 			if cm.is_dir():
@@ -162,4 +168,4 @@ class Voces:
 
 	def texto(self, clave: str) -> str:
 		f = self.frases.get(clave, {})
-		return f.get(i18n.actual()) or f.get("es") or clave
+		return i18n.de_dict(f, clave) if f else clave

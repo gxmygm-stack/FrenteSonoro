@@ -1,0 +1,62 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_kolobrzeg",
+ "orden": 158,
+ "nombre": "Kołobrzeg",
+ "descripcion": "Del 4 al 18 de marzo de 1945. El 1.er Ejército polaco asedia la fortaleza de Kolberg, una ciudad portuaria del Báltico llena de refugiados, calle a calle hasta el faro y la playa.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "puerto",
+ "paisaje": "ruinas",
+ "tamano": 1300,
+ "semilla": 9048,
+ "relieve": 0.15,
+ "num_banderas": 7,
+ "num_pueblos": 4,
+ "vegetacion": 0.25,
+ "aviacion": true,
+ "armada": true,
+ "blindados": true,
+ "nombres_banderas": [
+  "Los Cuarteles Blancos y Rojos",
+  "La estación",
+  "La calle Trzebiatowska",
+  "La fábrica de gas",
+  "La colegiata",
+  "La Wyspa Solna",
+  "El puerto y el faro"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Polonia",
+   "nacion": "polonia_este"
+  },
+  "B": {
+   "nombre": "Alemania",
+   "nacion": "alemania"
+  }
+ },
+ "nombres_pueblos": [
+  "Kołobrzeg",
+  "Stare Miasto",
+  "Wyspa Solna",
+  "El barrio del balneario"
+ ],
+ "aniversario": "1945-03-04",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "La estación",
+   "nombre": "Los restos del tren blindado",
+   "texto": "El tren blindado alemán Panzerzug 72A combatió en la defensa de la fortaleza y quedó destruido junto a la estación."
+  },
+  {
+   "tipo": "lugar",
+   "cerca": "El puerto y el faro",
+   "nombre": "La playa de las bodas con el mar",
+   "texto": "El 18 de marzo de 1945, en esta playa, el cabo Franciszek Niewidziajło, del 7.º Regimiento de Infantería, arrojó un anillo al mar en nombre de sus compañeros: las bodas de Polonia con el mar."
+  }
+ ]
+}

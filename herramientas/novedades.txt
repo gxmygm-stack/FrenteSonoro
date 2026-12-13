@@ -1,8 +1,8 @@
-Frente Sonoro 1.4.7.
-El juego arranca en el idioma de Windows: cualquier español en español, y si no está traducido, en inglés. El inglés está completo.
-Misión nueva, Domingo en Pearl Harbor: defiende la fila de acorazados desde los cañones antiaéreos Bofors.
-Los bots ya no estrellan los vehículos, y sus helicópteros despegan, vuelan y se posan bien.
-Los tutoriales dicen el nombre exacto de cada cosa en la lista de la B.
-Puntería: apunta según la postura del enemigo, dice si está a tiro, y oyes dónde pega tu bala si fallas.
-Helicóptero: dice si te puedes posar. Se dice quién sube a tu vehículo.
-Arreglado: el progreso de las campañas se perdía al volver a abrir el juego.
+Frente Sonoro 1.4.8.
+Polonia en la guerra: tres ejércitos polacos y la Alemania de 1939, con sus armas y vehículos de verdad.
+Cinco campañas nuevas: Septiembre, Los del 303, El camino de Anders, La Maza y De Lenino a Berlín, y dieciocho batallas históricas nuevas.
+El mod La resistencia trae la campaña Sesenta y tres días, del levantamiento de Varsovia.
+Misiones de cazas: suena la alarma, corres a tu Hurricane y derribas a los bombarderos.
+El juego ya está en chino simplificado, y lo que falte en un idioma se dice en inglés.
+Todos los manuales, en inglés y en chino.
+Todo está en Novedades, dentro de Manual y ayuda.

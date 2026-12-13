@@ -53,7 +53,13 @@ def get(dlroot, sid):
     mp = os.path.join(META, sid + ".json")
     if os.path.exists(mp):
         m = json.load(open(mp, encoding="utf8"))
-        print("cached", sid, m["licence"], m["title"]); return
+        print("cached", sid, m["licence"], m["title"])
+        d = os.path.join(dlroot, sid)
+        if m.get("ok") and m.get("hq") and not os.path.exists(os.path.join(d, sid + ".mp3")):
+            os.makedirs(d, exist_ok=True)       # licencia ya comprobada: solo falta la vista previa en esta carpeta
+            data, _ = fetch(m["hq"], binary=True)
+            open(os.path.join(d, sid + ".mp3"), "wb").write(data)
+        return
     t, final = fetch("https://freesound.org/s/%s/" % sid)
     lic = re.search(r'title="Go to the full license text" href="([^"]+)"[^>]*>([^<]+)</a>', t)
     title = html.unescape(re.search(r'<meta property="og:title" content="([^"]*)"', t).group(1))

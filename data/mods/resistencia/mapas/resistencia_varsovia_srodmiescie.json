@@ -1,0 +1,104 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "resistencia_varsovia_srodmiescie",
+ "orden": 346,
+ "nombre": "Varsovia: el centro y la PAST",
+ "descripcion": "Agosto de 1944. En el centro de Varsovia, rodeado de barrios en manos de los insurgentes, el edificio de la compañía telefónica, la PAST, sigue siendo una fortaleza alemana con nidos de ametralladora en lo alto de su torre.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "ruinas",
+ "tamano": 900,
+ "semilla": 2008,
+ "relieve": 0.1,
+ "num_banderas": 5,
+ "num_pueblos": 2,
+ "vegetacion": 0.05,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Calle Marszałkowska",
+  "Calle Zielna",
+  "Edificio de la PAST",
+  "Torre de la PAST",
+  "Krakowskie Przedmieście"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Armia Krajowa",
+   "nacion": "res_armia_krajowa",
+   "vehiculos": {
+    "tanque": "res_barricada",
+    "blindado": "res_barricada"
+   }
+  },
+  "B": {
+   "nombre": "Fuerzas de ocupación",
+   "nacion": "res_ocupacion",
+   "vehiculos": {
+    "tanque": "stug_iii",
+    "artilleria": "nebelwerfer"
+   }
+  }
+ },
+ "nombres_pueblos": [
+  "Śródmieście",
+  "Mirów"
+ ],
+ "aniversario": "1944-08-20",
+ "tipos_obra": [
+  "barricada_res",
+  "sacos",
+  "nido"
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "humo_incendios",
+  "estados": {
+   "despejado": 3,
+   "humo_incendios": 3,
+   "lluvia": 1
+  }
+ },
+ "zonas": [
+  {
+   "nombre": "Calle Marszałkowska",
+   "descripcion": "La gran calle del centro, cortada por barricadas de adoquines, tranvías volcados y muebles sacados de las casas."
+  },
+  {
+   "nombre": "Calle Zielna",
+   "descripcion": "Una calle estrecha de casas altas. Desde las ventanas de la PAST, las ametralladoras alemanas la barren de punta a punta."
+  },
+  {
+   "nombre": "Edificio de la PAST",
+   "descripcion": "El edificio de la compañía telefónica, en la calle Zielna 37 y 39: muros gruesos, rejas en las ventanas y unos ciento cincuenta alemanes dentro. Se combate en él desde el 2 de agosto."
+  },
+  {
+   "nombre": "Torre de la PAST",
+   "descripcion": "La torre del rascacielos, con su observatorio y nidos de ametralladora: desde arriba se domina todo el centro."
+  },
+  {
+   "nombre": "Krakowskie Przedmieście",
+   "descripcion": "La avenida real que lleva al Castillo, con sus palacios y sus iglesias. En agosto de 1944 es todavía un eje alemán en mitad de la ciudad sublevada."
+  },
+  {
+   "nombre": "Los pasos entre sótanos",
+   "x": 450,
+   "y": 470,
+   "radio": 45,
+   "ambiente": "ruinas",
+   "descripcion": "Agujeros abiertos a pico en las paredes de los sótanos: por aquí se cruza el centro sin salir a la calle, entre civiles refugiados, colchones y cubos de agua."
+  }
+ ],
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Edificio de la PAST",
+   "nombre": "Las bombas de bomberos",
+   "texto": "Para tomar la PAST, en la madrugada del 20 de agosto de 1944, los insurgentes del batallón «Kiliński» hicieron lanzallamas con bombas de bomberos y prendieron fuego al edificio. Desde entonces, la PAST quedó en manos polacas hasta el final del levantamiento."
+  }
+ ]
+}

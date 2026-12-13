@@ -20,7 +20,8 @@ GUION = RAIZ / "herramientas" / "historia" / "campanas.json"
 COPIAR = ("nombre", "capitulo", "narracion_inicio", "narracion_fin", "briefing")
 NOMBRES_NACION = {"eeuu": "Estados Unidos", "usmc": "Cuerpo de Marines", "reino_unido": "Reino Unido", "urss": "Unión Soviética", "alemania": "Alemania",
 				  "japon": "Japón", "italia": "Italia", "eeuu_vietnam": "Estados Unidos", "vietnam_sur": "Vietnam del Sur", "vietnam_norte": "Vietnam del Norte",
-				  "viet_cong": "Viet Cong", "francia_indochina": "Unión Francesa", "australia_vietnam": "Australia y Nueva Zelanda"}
+				  "viet_cong": "Viet Cong", "francia_indochina": "Unión Francesa", "australia_vietnam": "Australia y Nueva Zelanda",
+				  "polonia_1939": "Polonia", "polonia_oeste": "Polonia", "polonia_este": "Polonia", "alemania_1939": "Alemania"}
 
 
 
@@ -36,6 +37,21 @@ def construir(c: dict) -> dict:
 			for eq, n in m["naciones"].items():
 				from juego.simulacion import datos as _datos
 				f["equipos"][eq] = {"nombre": NOMBRES_NACION.get(n) or _datos.nacion(n).get("nombre", n), "nacion": n}
+		# 1.4.8: escuadras de otro ejército en un equipo (polacos con los británicos en Tobruk), solo en las misiones cuyo
+		# guion lo dice con «aliados»: {"B": [{"nacion": "polonia_oeste", "proporcion": 0.3}]}. Las demás no las heredan
+		# del mapa, porque un mapa abarca meses y los aliados no estaban siempre (Tobruk en abril de 1941, sin polacos).
+		f = json.loads(json.dumps(f))
+		for eq, info in f.get("equipos", {}).items():
+			info.pop("aliados", None)
+			if (m.get("aliados") or {}).get(eq):
+				info["aliados"] = m["aliados"][eq]
+			# Vehículos de un equipo solo en esta misión: {"A": {"tanque": ""}} quita el carro (los Panther capturados
+			# en Varsovia no existen hasta el 2 de agosto); {"A": {"tanque": "id"}} lo cambia.
+			if (m.get("vehiculos") or {}).get(eq):
+				info["vehiculos"] = {**(info.get("vehiculos") or {}), **m["vehiculos"][eq]}
+		# 1.4.8: aviones de más en la pista de cada equipo solo en esta misión (misiones de cazas): {"B": {"caza": 4}, "A": {...}}.
+		if m.get("escuadrillas"):
+			f["escuadrillas"] = m["escuadrillas"]
 		f = {k: v for k, v in f.items() if not k.startswith("_")}
 		nombre_es = m["nombre"]["es"] if isinstance(m["nombre"], dict) else m["nombre"]
 		ficha = gm.generar(f, m["plantilla"], m.get("equipo", "A"), m.get("dificultad", "normal"), int(m["semilla"]), int(m.get("bots", 10)), 150,
@@ -57,6 +73,32 @@ def construir(c: dict) -> dict:
 			raise SystemExit(f"{ficha['id']}: {errores}")
 		salida["misiones"].append(ficha)
 	return salida
+
+
+def _es_texto_por_idioma(d) -> bool:
+	return isinstance(d, dict) and isinstance(d.get("es"), str) and all(isinstance(v, str) for v in d.values())
+
+
+def conservar_idiomas(nuevo, viejo):
+	"""Copia al resultado nuevo las traducciones que solo están en el archivo ya generado (por ejemplo el chino, que
+	llega de la comunidad directamente a data/campanas y no está en el guion). Una traducción solo se conserva si el
+	texto español no ha cambiado: si cambió, está vieja y el juego dirá ese texto en inglés hasta que se traduzca."""
+	if _es_texto_por_idioma(nuevo) and _es_texto_por_idioma(viejo):
+		if viejo.get("es") == nuevo.get("es"):
+			for k, v in viejo.items():
+				nuevo.setdefault(k, v)
+		return nuevo
+	if isinstance(nuevo, dict) and isinstance(viejo, dict):
+		for k, v in nuevo.items():
+			if k in viejo:
+				nuevo[k] = conservar_idiomas(v, viejo[k])
+	elif isinstance(nuevo, list) and isinstance(viejo, list):
+		por_id = {x.get("id"): x for x in viejo if isinstance(x, dict) and x.get("id")}
+		for i, v in enumerate(nuevo):
+			antes = por_id.get(v.get("id")) if isinstance(v, dict) and v.get("id") else (viejo[i] if i < len(viejo) else None)
+			if antes is not None:
+				nuevo[i] = conservar_idiomas(v, antes)
+	return nuevo
 
 
 def main() -> int:
@@ -81,6 +123,9 @@ def main() -> int:
 			continue
 
 		out = construir(c)
+		previo = destino / f"{c['id']}.json"
+		if previo.exists():
+			out = conservar_idiomas(out, json.loads(previo.read_text(encoding="utf-8")))
 		(destino / f"{c['id']}.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
 		print(f"{c['id']}: {len(out['misiones'])} misiones: " + ", ".join(f"{m['plantilla']}" for m in out["misiones"]))
 	return 0

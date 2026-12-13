@@ -82,6 +82,17 @@ CATEGORIAS_SONIDO = ("efectos", "interfaz", "navegacion", "vehiculos", "ambiente
 GRUPOS_FRASE = ("radio", "orden", "grito", "mando")
 HORAS = ("dia", "atardecer", "noche")
 CLIMAS = ("despejado", "niebla", "lluvia", "tormenta", "viento")
+
+
+def climas_de_mods(data: Path) -> tuple:
+	"""Los estados del tiempo que añaden los mods en datos/clima.json («humo_incendios» de Varsovia): también valen."""
+	out = []
+	for c in sorted((Path(data) / "mods").glob("*/datos/clima.json")) if (Path(data) / "mods").is_dir() else []:
+		try:
+			out += [k for k in (cifrado.leer_json(c).get("estados") or {}) if k not in CLIMAS and k not in out]
+		except (OSError, ValueError):
+			continue
+	return tuple(out)
 ALARMAS = ("refuerzos", "falla")
 # Objetivos que necesitan un lugar: una bandera, una zona (solo sigilo y llegar) o una posición [x, y].
 CON_LUGAR = ("llegar", "sigilo", "eliminar_oficial", "rescatar", "recoger", "puesto_tirador", "contener", "contrafrancotirador")
@@ -624,7 +635,8 @@ def _validar_mision(ficha: dict, ruta: Path | None) -> list[str]:
 						zonas = set()
 				if zonas and o[c] not in zonas:
 					errores.append(f"El objetivo {i}: la zona «{o[c]}» no existe en el mapa.")
-	for c, valores in (("hora", HORAS), ("clima", CLIMAS), ("alarma", ALARMAS)):
+	climas = CLIMAS + climas_de_mods(data_de(ruta) if ruta is not None else rutas.data())
+	for c, valores in (("hora", HORAS), ("clima", climas), ("alarma", ALARMAS)):
 		if c in ficha and ficha[c] not in valores:
 			errores.append(f"«{c}» debe ser uno de estos: {', '.join(valores)}.")
 	for c in ("sigilo", "guardias"):

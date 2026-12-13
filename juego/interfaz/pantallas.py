@@ -1420,8 +1420,8 @@ class MenuAyuda(Menu):
 		super().__init__(app, tr("Manual y ayuda"), ops)
 
 	def _abrir_doc(self, nombre):
-		idioma = i18n.actual()
-		cand = [rutas.docs() / nombre.replace(".html", f"_{idioma}.html"), rutas.docs() / nombre]
+		# 1.4.8: el manual en el idioma del juego; si no lo hay, en inglés; y al final el español, el original.
+		cand = [rutas.docs() / (nombre if c == i18n.ORIGEN else nombre.replace(".html", f"_{c}.html")) for c in i18n.cadena()]
 		for c in cand:
 			if c.exists():
 				self.app.abrir_web(c.as_uri())
@@ -1454,9 +1454,13 @@ class MenuAcerca(Menu):
 
 	def _licencias(self):
 		r = rutas.base() / "LICENCIAS.md"
-		otra = rutas.base() / f"LICENSES_{i18n.actual()}.md"      # 1.4.7: la traducción, si la hay (LICENSES_en.md)
-		if i18n.actual() != "es" and otra.exists():
-			r = otra
+		for codigo in i18n.cadena():                            # 1.4.8: la de tu idioma, o la inglesa, o la española
+			otra = rutas.base() / f"LICENSES_{codigo}.md"
+			if codigo != i18n.ORIGEN and otra.exists():
+				r = otra
+				break
+			if codigo == i18n.ORIGEN:
+				break
 		try:
 			lineas = [x.strip("# ").strip() for x in r.read_text(encoding="utf-8").splitlines() if x.strip()]
 		except OSError:

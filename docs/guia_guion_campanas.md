@@ -7,7 +7,9 @@ Este documento es la guía para escribir campañas nuevas de Frente Sonoro (pers
 
     {"campanas": [ { ...campaña... }, { ...otra... } ]}
 
-Campos de la campaña (los textos van siempre en los dos idiomas: {"es": "...", "en": "..."}):
+Campos de la campaña (los textos van siempre en los dos idiomas: {"es": "...", "en": "..."}). Las traducciones a otros
+idiomas (por ejemplo "zh") se añaden después en el archivo generado de data/campanas: crear_campanas.py las conserva
+mientras el texto español no cambie; si cambia, ese texto se dice en inglés hasta que se vuelva a traducir.
 
 - `id`: identificador sin espacios (por ejemplo `ww2_urss`).
 - `orden`: número para ordenar el menú (las de serie de la Segunda Guerra Mundial del 10 al 29, las de Vietnam del 30 al 49).
@@ -23,8 +25,15 @@ Campos de cada misión:
 - `mapa`: id de un mapa de `data/mapas` (los históricos empiezan por `h_` y `v_`; ver la lista en herramientas/crear_mapas_historicos.py).
 - `equipo`: `A` o `B`, el bando del mapa en el que juega el jugador. En los mapas históricos el bando A es el que ataca.
 - `naciones` (opcional): {"A": "...", "B": "..."} para cambiar el ejército de un bando solo en esta misión.
+- `aliados` (opcional, 1.4.8): {"B": [{"nacion": "polonia_oeste", "proporcion": 0.35}]} para que parte de las escuadras de un
+  bando sean de otro ejército solo en esta misión (los polacos con los británicos en Tobruk en octubre de 1941). Las misiones
+  que no lo dicen no heredan los aliados del mapa, porque un mapa abarca meses y los aliados no estaban siempre.
+- `vehiculos` (opcional, 1.4.8): {"A": {"tanque": ""}} quita o cambia vehículos de un bando solo en esta misión (en la
+  «Hora W» de Varsovia todavía no hay Panther capturados).
+- `escuadrillas` (opcional, 1.4.8): {"B": {"caza": 4}, "A": {"caza": 3, "bombardero": 5}} pone aviones de más en la pista
+  de cada bando solo en esta misión (hasta seis de cada tipo; las misiones de cazas del escuadrón 303).
 - `plantilla`: asalto, defensa, sabotaje, infiltracion, cazacarros, desembarco, supervivencia, sigilo, rescate, golpe_de_mano,
-  francotirador, contrafrancotirador, vigia, duelo, emboscada, helitransporte, evacuacion o tuneles
+  francotirador, contrafrancotirador, vigia, duelo, emboscada, helitransporte, evacuacion, tuneles o intercepcion
   (qué hace cada una: PLANTILLAS en juego/simulacion/generador_misiones.py).
 - `dificultad`: facil, normal o dificil (que suba a lo largo de la campaña).
 - `semilla`: número entero distinto en cada misión (genera los objetivos).

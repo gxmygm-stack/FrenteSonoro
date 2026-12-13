@@ -1,0 +1,51 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_gazala",
+ "orden": 150,
+ "nombre": "Gazala",
+ "descripcion": "Del 15 al 17 de diciembre de 1941. La Brigada de los Cárpatos ataca las cotas fortificadas de la línea de Gazala; en la cota 183, los Universal Carrier cargan como caballería sobre orugas.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "desierto",
+ "paisaje": "",
+ "tamano": 1400,
+ "semilla": 5659,
+ "relieve": 0.3,
+ "num_banderas": 5,
+ "num_pueblos": 1,
+ "vegetacion": 0.05,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Ain el-Gazala",
+  "La cota 183",
+  "La cota 187",
+  "La Via Balbia",
+  "El wadi de aproximación"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Italia",
+   "nacion": "italia"
+  },
+  "B": {
+   "nombre": "Polonia",
+   "nacion": "polonia_oeste"
+  }
+ },
+ "nombres_pueblos": [
+  "Ain el-Gazala"
+ ],
+ "aniversario": "1941-12-15",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "La cota 183",
+   "nombre": "La cota 183",
+   "texto": "El 16 de diciembre de 1941, los polacos tomaron esta cota con apoyo de los Universal Carrier. Dentro, el motor no dejaba oír nada, y las órdenes se daban con gestos y golpes en el hombro."
+  }
+ ]
+}

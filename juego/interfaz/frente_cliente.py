@@ -498,6 +498,8 @@ class ClienteFrente:
 		from ..simulacion import metajuego
 		nuevo = metajuego.guardar_secreto(self.cfg, e.get("mapa", ""), e.get("id", ""))
 		self._sonar("secreto", None, 0.8, cat="interfaz")
+		if e.get("sonido") and e.get("pos"):
+			self._sonar(e["sonido"], tuple(e["pos"]), 1.0, cat="efectos")
 		titulo = tr("Documento encontrado") if e.get("clase") == "documento" else tr("Lugar histórico")
 		txt = f"{titulo}: {tr(e.get('nombre', ''))}. {tr(e.get('texto', ''))}"
 		if nuevo:

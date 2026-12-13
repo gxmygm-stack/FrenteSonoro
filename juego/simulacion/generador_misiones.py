@@ -38,6 +38,7 @@ PLANTILLAS = {
 	"helitransporte": (es("Asalto en helicóptero"), es("Llegar en helicóptero a una zona de aterrizaje junto al enemigo, tomarla y aguantar.")),
 	"evacuacion": (es("Evacuación"), es("Defender una zona de aterrizaje rodeada hasta que llegue la evacuación.")),
 	"tuneles": (es("Limpieza de túneles"), es("Encontrar y volar las entradas de una red de túneles y salir con vida.")),
+	"intercepcion": (es("Intercepción aérea"), es("Sonar la alarma, correr al avión, despegar y derribar a los bombarderos y cazas enemigos antes de que lleguen.")),
 	"mixta": (es("Mixta al azar"), es("Una mezcla al azar de objetivos de todo tipo.")),
 }
 ADJETIVOS = ["de Acero", "Relámpago", "Silenciosa", "de Hierro", "del Alba", "Tormenta", "de Fuego", "Nocturna", "del Trueno", "de Ceniza", "Vigía", "del Halcón"]
@@ -158,6 +159,10 @@ def generar(ficha_mapa: dict, plantilla: str = "asalto", equipo: str = "A", difi
 			obj.append({"tipo": "destruir", "bandera": i, "vida": 350, "clase_objetivo": "deposito",
 						"nombre_objetivo": tr("La entrada principal del túnel") if k == 0 else tr("El depósito subterráneo")})
 		obj.append({"tipo": "sobrevivir", "segundos": 60})
+	elif plantilla_real == "intercepcion":
+		# 1.4.8: misión de cazas (el escuadrón 303 en la batalla de Inglaterra). Derribar aviones y aguantar el ataque.
+		obj.append({"tipo": "destruir_vehiculos", "cantidad": {"facil": 3, "normal": 5, "dificil": 7}.get(dificultad, 5)})
+		obj.append({"tipo": "sobrevivir", "segundos": 150})
 	elif plantilla_real == "supervivencia":
 
 		obj.append({"tipo": "sobrevivir", "segundos": 240})
@@ -191,6 +196,11 @@ def generar(ficha_mapa: dict, plantilla: str = "asalto", equipo: str = "A", difi
 		ficha["ficha_mapa"]["helicopteros"] = True
 	if plantilla_real == "tuneles":
 		ficha["clase_recomendada"] = "ingeniero"
+	if plantilla_real == "intercepcion":
+		fm = ficha["ficha_mapa"]
+		fm["aviacion"] = True
+		fm.setdefault("escuadrillas", {equipo: {"caza": 3}, otro: {"caza": 2, "bombardero": 3}})
+		ficha["hora"] = ficha.get("hora") or "dia"
 	if plantilla_real in ("francotirador", "contrafrancotirador", "vigia", "duelo"):
 
 		ficha["clase_recomendada"] = "reconocimiento"

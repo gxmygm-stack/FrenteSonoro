@@ -1,0 +1,54 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_piedimonte",
+ "orden": 151,
+ "nombre": "Piedimonte San Germano",
+ "descripcion": "Del 20 al 25 de mayo de 1944. En la línea Senger, detrás de Monte Cassino, un pueblo de piedra en la ladera con búnkeres y torretas de carro enterradas domina la Via Casilina.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "montana",
+ "tamano": 1300,
+ "semilla": 10293,
+ "relieve": 0.85,
+ "num_banderas": 6,
+ "num_pueblos": 2,
+ "vegetacion": 0.4,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "La Via Casilina",
+  "Villa Santa Lucia",
+  "Piedimonte San Germano",
+  "La iglesia del pueblo alto",
+  "Passo Corno",
+  "Monte Cairo"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Polonia",
+   "nacion": "polonia_oeste"
+  },
+  "B": {
+   "nombre": "Alemania",
+   "nacion": "alemania"
+  }
+ },
+ "nombres_pueblos": [
+  "Piedimonte San Germano",
+  "Villa Santa Lucia"
+ ],
+ "nombre_volcan": "Monte Cairo",
+ "aniversario": "1944-05-20",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Villa Santa Lucia",
+   "nombre": "El camino de los dieciséis carros",
+   "texto": "El 20 de mayo de 1944, un grupo de dieciséis carros polacos subió por aquí hacia Piedimonte sin infantería ni reconocimiento. Cuando Piedimonte cayó, solo uno seguía en servicio."
+  }
+ ]
+}

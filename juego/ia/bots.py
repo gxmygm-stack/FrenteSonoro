@@ -163,16 +163,22 @@ class Comandante:
 		if con_jugador is None and cantidad > 0 and humanos and equipo not in humanos and self.sim.t < 1.0 \
 				and getattr(self.sim.modo, "id", "") != "oleadas":
 			cantidad = max(1, round(cantidad * float(self.perfil(equipo).get("proporcion_bots", 1.0) or 1.0)))
+		aliadas = self._escuadras_aliadas(equipo, cantidad, escuadra_jugador if con_jugador is not None else 0)
 		for i in range(cantidad):
+			escuadra = 1 + i // 4 if equipo != "" else 0
+			nac = aliadas.get(escuadra, "") if not (con_jugador is not None and i < peloton) else ""
+			ficha_nac = datos.nacion(nac) if nac else {}
+			rangos = ficha_nac.get("rangos_bot") or RANGOS
+			nombres = ficha_nac.get("nombres_bot") or NOMBRES
 			nombre = None
 			for _ in range(50):
-				n = f"{tr(self.rng.choice(RANGOS))} {self.rng.choice(NOMBRES)}"
+				n = f"{tr(self.rng.choice(rangos))} {self.rng.choice(nombres)}"
 				if n not in usados:
 					nombre = n
 					break
 			nombre = nombre or tr("Bot {n}").format(n=self.sim._id + 1)
 			usados.add(nombre)
-			s = self.sim.añadir_soldado(nombre, equipo, True, self._clase_para(equipo, i))
+			s = self.sim.añadir_soldado(nombre, equipo, True, self._clase_para(equipo, i), nacion=nac)
 			s.__dict__["factor_recarga"] = float(self.perfil(equipo).get("recarga_factor", 1.0) or 1.0)
 			s.escuadra = 1 + i // 4 if equipo != "" else 0
 			if con_jugador is not None and i < peloton:
@@ -182,6 +188,23 @@ class Comandante:
 			self.cerebros[s.id] = Cerebro(s, self.rng)
 			creados.append(s)
 		return creados
+
+	def _escuadras_aliadas(self, equipo: str, cantidad: int, escuadra_jugador: int) -> dict[int, str]:
+		"""Qué escuadras del equipo son de otro ejército (equipos.X.aliados en la ficha del mapa): {escuadra: nación}.
+		Se toman las últimas escuadras, nunca la del jugador, y al menos una por aliado si caben."""
+		aliados = self.sim.aliados_de(equipo) if hasattr(self.sim, "aliados_de") else []
+		if not aliados or cantidad <= 0:
+			return {}
+		total = max(1, (cantidad + 3) // 4)
+		libres = [e for e in range(total, 0, -1) if e != escuadra_jugador]
+		out: dict[int, str] = {}
+		for a in aliados:
+			n = max(1, round(total * float(a.get("proporcion", 0.3) or 0.3)))
+			for _ in range(n):
+				if not libres:
+					break
+				out[libres.pop(0)] = str(a["nacion"])
+		return out
 
 	def _clase_para(self, equipo: str, i: int) -> str:
 		orden = ["asalto", "medico", "antitanque", "ingeniero", "reconocimiento", "apoyo", "asalto", "medico", "comando", "antitanque", "asalto", "ingeniero",

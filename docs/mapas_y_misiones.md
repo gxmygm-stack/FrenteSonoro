@@ -66,6 +66,13 @@ Entre paréntesis, el valor por defecto que pone `ficha_por_defecto` cuando falt
 - `ambiente`: el ambiente sonoro general del mapa; suena el sonido `amb_<ambiente>` (por ejemplo `"ambiente": "geiseres"`, si un mod trae `amb_geiseres`).
 - `pasos`: cambia el sonido de los pasos según el suelo, por ejemplo `{"nieve": "paso_hielo"}`.
 
+### Campos de la 1.4.8
+
+- `equipos.X.aliados`: escuadras de otro ejército dentro del equipo X, como `[{"nacion": "polonia_oeste", "proporcion": 0.35}]`. Al crear los bots, esa proporción de escuadras (al menos una, empezando por las últimas y nunca la del jugador) es de esa nación: sus armas, sus nombres y rangos (`rangos_bot` y `nombres_bot` de la nación), su grito y sus voces nacionales. Una nación que no existe se ignora.
+- `equipos.X.vehiculos`: como antes, cambia el vehículo de un tipo en ese mapa; ahora un valor vacío (`"tanque": ""`) lo quita aunque el ejército lo tenga. `null` no sirve: el juego vuelve al del ejército.
+- `escuadrillas`: aviones de más junto a la pista de cada equipo, en fila por la calle derecha: `{"A": {"caza": 2, "bombardero": 3}, "B": {"caza": 3}}` (hasta seis de cada tipo). La plantilla `intercepcion` lo pone sola si la ficha no lo trae.
+- `secretos[].sonido`: la clave de un sonido que suena desde el secreto cada diez o quince segundos cuando el jugador está a menos de 60 metros, y al encontrarlo (por ejemplo `"oso_wojtek"` en Monte Cassino). Así se encuentra de oído.
+
 Superficies nuevas del suelo (`mapa.SUPERFICIES`): 10 nieve, 11 barro, 12 escombros y 13 arena volcánica, cada una con su sonido de pasos.
 
 ### Campos opcionales para fijar el mapa a mano
@@ -191,12 +198,13 @@ La dificultad cambia los números: en fácil, el equipo del jugador tiene un 40 
 - `helitransporte` (Asalto en helicóptero): llegar a menos de 70 metros de la primera bandera enemiga, capturarla y defenderla 120 segundos. Activa `helicopteros` en la ficha del mapa.
 - `evacuacion`: defender la última bandera propia 180 segundos y abatir 8 enemigos. Activa `helicopteros`.
 - `tuneles` (Limpieza de túneles): destruir «La entrada principal del túnel» y «El depósito subterráneo» (vida 350 cada uno) en las dos primeras banderas enemigas y aguantar 60 segundos. Clase recomendada `ingeniero`.
+- `intercepcion` (Intercepción aérea, 1.4.8): destruir 3, 5 o 7 aviones (según la dificultad) y aguantar 150 segundos. Activa `aviacion` y, si la ficha no las trae, pone `escuadrillas`: tres cazas más para el jugador y dos cazas y tres bombarderos más para el enemigo. De día salvo que la misión diga otra hora.
 
-La lista completa de plantillas es: `asalto`, `defensa`, `sabotaje`, `infiltracion`, `cazacarros`, `desembarco`, `supervivencia`, `sigilo`, `rescate`, `golpe_de_mano`, `francotirador`, `contrafrancotirador`, `vigia`, `duelo`, `emboscada`, `helitransporte`, `evacuacion`, `tuneles` y `mixta`. Están en `PLANTILLAS` de `juego/simulacion/generador_misiones.py`.
+La lista completa de plantillas es: `asalto`, `defensa`, `sabotaje`, `infiltracion`, `cazacarros`, `desembarco`, `supervivencia`, `sigilo`, `rescate`, `golpe_de_mano`, `francotirador`, `contrafrancotirador`, `vigia`, `duelo`, `emboscada`, `helitransporte`, `evacuacion`, `tuneles`, `intercepcion` y `mixta`. Están en `PLANTILLAS` de `juego/simulacion/generador_misiones.py`.
 
 ## Mapas históricos (1.3.0)
 
-`herramientas/crear_mapas_historicos.py` escribe 43 fichas con lugares reales: 30 de la Segunda Guerra Mundial (`data/mapas/h_*.json`) y 13 de Vietnam (`v_*.json`), con `orden` del 100 al 142. Cada una tiene su bioma, su paisaje, sus banderas en orden (`orden_banderas`), sus pueblos y los dos ejércitos; el bando `A` es siempre el que ataca. Las campañas de los dos lados usan el mismo mapa. Fuentes: `adjuntos/investigacion_segunda_guerra.md` y `adjuntos/investigacion_vietnam.md`. La prueba `test_mapas_historicos_generan_y_banderas_en_orden` comprueba que se generan y que las banderas salen en orden.
+`herramientas/crear_mapas_historicos.py` escribe 61 fichas con lugares reales: 48 de la Segunda Guerra Mundial (`data/mapas/h_*.json`, de ellas 18 de la 1.4.8 sobre los soldados polacos) y 13 de Vietnam (`v_*.json`). Cada una tiene su bioma, su paisaje, sus banderas en orden (`orden_banderas`), sus pueblos y los dos ejércitos; el bando `A` es siempre el que ataca. Las campañas de los dos lados usan el mismo mapa. Fuentes: `adjuntos/investigacion_segunda_guerra.md` y `adjuntos/investigacion_vietnam.md`. La prueba `test_mapas_historicos_generan_y_banderas_en_orden` comprueba que se generan y que las banderas salen en orden.
 
 - Segunda Guerra Mundial: Playa de Omaha, Pointe du Hoc, Sainte-Mère-Église, Carentan, Caen, Puente de Arnhem, Bastogne, Bosque de Hürtgen, Puente de Remagen, Las puertas de Moscú, Stalingrado, Prójorovka, Operación Bagration, Colinas de Seelow, Berlín, Tobruk, El Alamein, Paso de Kasserine, Sicilia, Monte Cassino, Anzio, Pearl Harbor, Guadalcanal, Tarawa, Saipán, Peleliu, Iwo Jima, Okinawa, Kohima y Sendero de Kokoda.
 - Vietnam: Valle de Ia Drang, Saigón (Tet de 1968), Hue, Colina Hamburguesa, Túneles de Cu Chi, Long Tan, Delta del Mekong, Dak To, El sendero Ho Chi Minh, Khe Sanh, An Loc, Saigón (abril de 1975) y Dien Bien Phu.

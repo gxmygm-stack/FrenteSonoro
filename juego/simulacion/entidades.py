@@ -166,6 +166,8 @@ class Soldado:
 	vendando_hasta: float = 0.0
 	arrastrando: int | None = None     # id del herido al que arrastra
 	arrastrado_por: int | None = None
+	# 1.4.8: la nación del soldado si no es la de su equipo (una escuadra polaca con los británicos en Monte Cassino)
+	nacion: str = ""
 
 	@property
 	def incapacitado(self) -> bool:
@@ -193,6 +195,8 @@ class Soldado:
 			 "vel": round(self.velocidad, 2), "mov": self.moviendose, "arma": self.ranura.arma if self.ranura else "", "escuadra": self.escuadra}
 		if self.incapacitado:
 			d["herido"] = True
+		if self.nacion:
+			d["nac"] = self.nacion
 		if completo:
 			d.update({"supresion": round(self.supresion, 2), "sangrado": round(self.sangrado, 2), "incapacitado_hasta": round(self.incapacitado_hasta, 1), "vendando_hasta": round(self.vendando_hasta, 1),
 					  "arrastrando": self.arrastrando, "arrastrado_por": self.arrastrado_por})

@@ -1,0 +1,110 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "resistencia_varsovia_czerniakow",
+ "orden": 348,
+ "nombre": "Varsovia: Czerniaków",
+ "descripcion": "Septiembre de 1944. Una franja de casas en ruinas y fábricas a la orilla del Vístula. Los insurgentes la defienden calle a calle, y de noche, en barcas, llegan desde la otra orilla soldados del Primer Ejército polaco.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "puerto",
+ "paisaje": "ruinas",
+ "tamano": 1000,
+ "semilla": 1609,
+ "relieve": 0.2,
+ "num_banderas": 5,
+ "num_pueblos": 2,
+ "vegetacion": 0.1,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Calle Ludna",
+  "Calle Okrętowa",
+  "Puerto de Czerniaków",
+  "Solec 53",
+  "Wilanowska 1"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Fuerzas de ocupación",
+   "nacion": "res_ocupacion",
+   "vehiculos": {
+    "tanque": "stug_iii",
+    "artilleria": "nebelwerfer"
+   }
+  },
+  "B": {
+   "nombre": "Armia Krajowa",
+   "nacion": "res_armia_krajowa",
+   "vehiculos": {
+    "tanque": "res_barricada",
+    "blindado": "res_barricada"
+   }
+  }
+ },
+ "nombres_pueblos": [
+  "Czerniaków",
+  "Solec"
+ ],
+ "aniversario": "1944-09-16",
+ "tipos_obra": [
+  "barricada_res",
+  "sacos",
+  "nido"
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "humo_incendios",
+  "estados": {
+   "despejado": 2,
+   "humo_incendios": 3,
+   "niebla": 1
+  }
+ },
+ "zonas": [
+  {
+   "nombre": "Calle Ludna",
+   "descripcion": "Una calle de casas de vecinos que baja hacia el río, con las fachadas abiertas por los obuses."
+  },
+  {
+   "nombre": "Calle Okrętowa",
+   "descripcion": "La calle de los barcos: almacenes, talleres y vallas de madera entre la ciudad y la orilla."
+  },
+  {
+   "nombre": "Puerto de Czerniaków",
+   "descripcion": "El puerto fluvial, con sus grúas paradas y el agua mansa del Vístula. Las ametralladoras alemanas barren la orilla día y noche."
+  },
+  {
+   "nombre": "Solec 53",
+   "descripcion": "Una de las dos últimas casas de la cabeza de puente. Insurgentes y soldados del Primer Ejército la defendieron hasta el 22 de septiembre."
+  },
+  {
+   "nombre": "Wilanowska 1",
+   "descripcion": "La casa de la calle Wilanowska número 1, junto al río: el último reducto de Czerniaków, con los heridos en el sótano."
+  },
+  {
+   "nombre": "La orilla de las barcas",
+   "x": 420,
+   "y": 520,
+   "radio": 50,
+   "ambiente": "playa",
+   "descripcion": "Arena, juncos y pontones rotos. Aquí llegan de noche las barcas desde Saska Kępa, bajo las bengalas, y aquí esperan los heridos para cruzar."
+  }
+ ],
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Puerto de Czerniaków",
+   "nombre": "Los que no llegaron a la orilla",
+   "texto": "En el cruce del Vístula del 19 de septiembre de 1944 murió en el río Helena Junkiewicz, jefa de un pelotón de ametralladoras de la sexta compañía del Primer Ejército. Más de mil soldados de ese ejército cruzaron a Czerniaków entre el 16 y el 23 de septiembre; casi ninguno volvió."
+  },
+  {
+   "tipo": "lugar",
+   "cerca": "Solec 53",
+   "nombre": "Czerniaków en lucha",
+   "texto": "Los insurgentes de Czerniaków publicaban su propio periódico, «Czerniaków w Walce», «Czerniaków en lucha», impreso entre las ruinas mientras duró la defensa."
+  }
+ ]
+}

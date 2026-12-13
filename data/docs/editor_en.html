@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sound Front content editor manual</title>
+<style>
+body { font-family: Segoe UI, Arial, sans-serif; line-height: 1.5; max-width: 50em; margin: 1em auto; padding: 0 1em; }
+kbd { font-family: inherit; font-weight: bold; }
+</style>
+</head>
+<body>
+<main>
+<h1>Sound Front content editor manual</h1>
+<p>The editor changes all of the game's content and creates new content: weapons, classes, vehicles, armies (nations), bot intelligence, player profiles, maps, missions, campaigns, sounds, sound packs, voice lines, languages and complete mods (with their info file, maps, music scores and translations).</p>
+<p>It works entirely with the keyboard and a screen reader (NVDA, JAWS or Narrator). Every command speaks its result and shows it in the status bar.</p>
+
+<h2>How to open it</h2>
+<ul>
+<li>Run <strong>editor.bat</strong>, in the game folder.</li>
+<li>Or, from a console: <code>.venv\Scripts\pythonw.exe editor.py</code>.</li>
+<li>If something fails, the editor shows a message and writes it to <strong>data\logs\editor.log</strong>.</li>
+</ul>
+
+<h2>Protected and readable files</h2>
+<p>Each data file exists in one of these two forms, never both at once:</p>
+<ul>
+<li><strong>Protected</strong>, with the <strong>.fsd</strong> extension (Sound Front data). It is encrypted and signed: you cannot open or change it with a text editor, and the game rejects a tampered or damaged file. In the compiled game, all data is .fsd.</li>
+<li><strong>Readable</strong>, with the <strong>.json</strong> extension. Any text editor can read and change it. This is the form used in the source code and in hand-written mods.</li>
+</ul>
+<p>The editor opens both forms the same way. The file list says whether each file is protected or readable.</p>
+
+<h2>The window</h2>
+<p>It has three areas, in this order when you press <kbd>Tab</kbd>:</p>
+<ol>
+<li><strong>File list</strong> (<kbd>Alt+L</kbd>): a tree with one branch per category: Weapons, Classes, Vehicles, Armies (nations), Bot intelligence, Player profiles, Standard maps, Your maps, Standard missions, Your missions, Campaigns, Sounds, Sound packs, Voices, Languages and Mods. Press <kbd>Enter</kbd> to open the selected file.</li>
+<li><strong>Structure</strong> (<kbd>Alt+T</kbd>): the content of the open file, as a tree. Each item reads like this: "key: short value, type". For example, "daño: 55, integer" or "fusil: Bolt-action rifle, object with 16 fields". The right and left arrows expand and collapse.</li>
+<li><strong>Value</strong> (<kbd>Alt+V</kbd>): the editor for the item selected in the structure.
+<ul>
+<li>Text and numbers: a text field. <kbd>Enter</kbd> or leaving the field applies the change; <kbd>Escape</kbd> undoes it and goes back to the structure. Long texts have a multi-line field: apply them with the <strong>Apply change</strong> button (<kbd>Alt+C</kbd>) or by leaving the field.</li>
+<li>Yes or no: a check box. The space bar toggles it and the change applies at once.</li>
+<li>Values from a fixed list: a drop-down list that applies at once. These include the biome of a map; the type and class of a mission objective; the time of day, weather, alarm and recommended class of a mission; the weapons of a class (including the primary ones) and of a seat; the voice of a character; the mode of a weapon; the category and locomotion of a vehicle; the category of a sound; the group of a voice line; the team (A or B) and the owner (neutral, A or B); and the difficulty. Also the new fields: the landscape and the war (era) of a map; the army of a team and the vehicles that replace its generic ones; the team of a hand-placed vehicle (neutral, A, B or flag); the family ("base"), model and nation of a weapon or vehicle; the weapons and vehicles of an army, its era and its side; the bot intelligence levels; the music of a mod; and the mode of a music score. Empty text reads "(empty)". In an army's vehicles, "(empty: null, it has none)" means that army does not have that vehicle.</li>
+<li>Objects and lists: a read-only field with a summary. Their contents are edited from the structure.</li>
+</ul>
+</li>
+</ol>
+<p>Below these are <strong>Information</strong> (<kbd>Alt+I</kbd>), with the path, the type, <strong>what the field is for</strong> (for example, what "napalm" is in a weapon or "reaccion_s" in the bot intelligence, with its range), the possible values and the file's documentation, and the <strong>Save</strong> (<kbd>Alt+G</kbd>) and <strong>Test map</strong> (<kbd>Alt+P</kbd>) buttons.</p>
+
+<h2>Editing</h2>
+<p>These commands are in the Edit menu and in the structure's context menu (Applications key or <kbd>Shift+F10</kbd>):</p>
+<ul>
+<li><strong>Undo</strong> (<kbd>Control+Z</kbd>) and <strong>Redo</strong> (<kbd>Control+Y</kbd>). They undo any change: a value, an added or deleted item, a template, an import. They keep the last 50 changes. If the focus is in a text field with something typed in it, they first undo what you typed in that field.</li>
+<li><strong>Add</strong> (<kbd>Control+N</kbd>): asks where (inside the selected item or next to it), the key name if it is an object, and the value type. The option "Copy of the last sibling item" brings all the fields already filled in.</li>
+<li><strong>Add from template</strong> (<kbd>Control+T</kbd>): creates a complete item with a form. The templates offered depend on the open file and the selected item: they are explained below.</li>
+<li><strong>Duplicate</strong> (<kbd>Control+D</kbd>): copies the item just below it. In an object, the copy gets the original's name plus "_copia".</li>
+<li><strong>Delete</strong> (<kbd>Delete</kbd> in the structure): asks for confirmation. If you delete a weapon that a class or vehicle uses, the warning says so.</li>
+<li><strong>Move up</strong> and <strong>Move down</strong> (<kbd>Alt+Up arrow</kbd> and <kbd>Alt+Down arrow</kbd>): change the order, for example of a mission's objectives.</li>
+<li><strong>Rename key</strong> (<kbd>F2</kbd>): changes the identifier of an item in an object. If the item has an "id" field, that changes too. If other files use the old name, the editor warns you so you can change it there as well.</li>
+<li><strong>Edit the value</strong> (<kbd>F6</kbd>, or <kbd>Enter</kbd> on a value): moves the focus to the value editor.</li>
+<li><strong>Find</strong> (<kbd>Control+F</kbd>), <strong>Find next</strong> (<kbd>F3</kbd>) and <strong>Find previous</strong> (<kbd>Shift+F3</kbd>): search keys and values.</li>
+<li><strong>Go to the next untranslated text</strong> (<kbd>F4</kbd>): in a translation catalog, goes to the next empty text and puts the focus on its value so you can type the translation.</li>
+</ul>
+<p>Keys that start with an underscore, like "_info", are documentation: the game does not use them.</p>
+
+<h2>Templates</h2>
+<p>A template is a form with one label per field. When you accept it, the item is added in its place and selected in the structure. If some data is not valid, for example an identifier with spaces or one that already exists, the editor says so and the form stays open so you can fix it. Everything can be undone with <kbd>Control+Z</kbd>.</p>
+<p>Identifiers (of weapons, classes, vehicles, sounds, voice lines, packs) may only contain lowercase letters without accents, numbers and underscores, like "fusil_largo".</p>
+<h3>In weapons</h3>
+<ul>
+<li><strong>New weapon</strong>: identifier, name, family (base), army (nation) and firing mode.
+<ul>
+<li>The <strong>family</strong> is the generic weapon it comes from: rifle, carbine, submachine gun, machine gun, mortar, flamethrower, shotgun... All its values are copied and "base" is set. Each army uses its own weapon instead of the generic one. Choose "none" to create a new generic weapon.</li>
+<li>The <strong>nation</strong> is the army it belongs to (for information).</li>
+<li>There are ten modes: bullet, projectile, throw, place, tool, observe, melee (knife and blows), charge (explosives that are placed and detonated), flame (flamethrower) and mortar (arcing fire). With a family chosen, "the family's" uses the family's mode; without a family, a weapon of the same mode is copied.</li>
+</ul></li>
+</ul>
+<h3>In classes</h3>
+<ul>
+<li><strong>New class</strong>: identifier, name, description, the weapon in each slot from 1 to 5 (chosen from the existing weapons), the other allowed primary weapons, grenades, health and speed.</li>
+<li><strong>Allowed primary weapon</strong>: with a class selected, adds a weapon to its "principales" list: the weapons that can be chosen for slot 1 before the match. Validation checks that they exist.</li>
+<li><strong>Weapon for the class</strong>: with a class selected, adds another existing weapon to its slots.</li>
+</ul>
+<h3>In vehicles</h3>
+<ul>
+<li><strong>New vehicle</strong>: identifier, name, family (base), army (nation), category (land, air, water or fixed) and the weapon of the first seat. With a family (jeep, tanque, caza, helicoptero...), it copies that generic vehicle with its seats and weapons, and sets "base" and "modelo"; each army places it wherever the map places that generic vehicle. Without a family, it copies a vehicle of the same category. A helicopter is in the air category with "helicoptero" locomotion.</li>
+<li><strong>Seat</strong>: with a vehicle selected, adds a seat with its name, its weapon and whether the weapon turns with the arrows (turret). The first seat in the list is the driver's.</li>
+<li><strong>Seat weapon</strong>: with a seat selected, adds another weapon to that seat.</li>
+</ul>
+<h3>In maps (and in a mission's map)</h3>
+<ul>
+<li><strong>Hand-placed flag</strong>: name, position, starting owner and capture radius. As soon as you place a flag by hand, the map stops generating its own and uses only the ones in the list (1 to 10).</li>
+<li><strong>Hand-placed vehicle</strong>: type, team, position, height and heading. Same as flags: with the first one, the map stops placing its own.</li>
+<li><strong>Fixed base position</strong>: where the base of team A or B is.</li>
+<li><strong>Custom name for the flags</strong> and <strong>for the villages</strong>: lists of names the map uses instead of the standard ones.</li>
+<li><strong>Army of team A</strong> (or B): if the team does not name its nation yet, choose it from the standard armies and those from mods.</li>
+<li><strong>Team A's own vehicle</strong> (or B's): replaces, for that team only, a generic vehicle on the map with another (for example tanque with panzer_iii).</li>
+<li><strong>Missing map field</strong>: puts back a field of the map file with its default value, including the new ones: paisaje, guerra, historico, orden_banderas, nombres_banderas, nombre_volcan and helicopteros.</li>
+</ul>
+<p>Positions are in metres: first the east-west coordinate (x) and then the north-south one (y), from the corner of the map, from 0 to the map size. Heading is in degrees, with 0 to the north.</p>
+<h3>In missions</h3>
+<p>There is a template for each objective type, with its data. Flags are chosen by their number and name on the mission's map. Where a place is asked for, you can give a flag, a position (two numbers in metres separated by a space, like "550 300", which takes priority over the flag) or, for reach and stealth objectives, a map zone.</p>
+<ul>
+<li><strong>Capture</strong> a flag.</li>
+<li><strong>Defend</strong> a flag for some seconds.</li>
+<li><strong>Destroy</strong> a target next to a flag: health, class (depot, radar, battery, bridge or command post) and the name that is spoken.</li>
+<li><strong>Protect</strong> one of your own targets for some seconds.</li>
+<li><strong>Eliminate</strong>: take down a number of enemies.</li>
+<li><strong>Reach</strong> a zone, a flag or a position, with a radius.</li>
+<li><strong>Survive</strong>: hold out for some seconds.</li>
+<li><strong>Destroy vehicles</strong>: enemy vehicles.</li>
+<li><strong>Stealth</strong>: reach a place without being spotted, with a radius.</li>
+<li><strong>Eliminate an officer</strong>: in a place, with his name.</li>
+<li><strong>Rescue</strong> a prisoner: place, name, arrival radius and, if you want, the extraction zone (otherwise, your base).</li>
+<li><strong>Collect</strong> documents or items: place and name of what is collected.</li>
+<li><strong>Sniper post</strong>: climb to the top of a building. The game picks the tallest building near the place; the name is optional.</li>
+<li><strong>Hold back</strong>: from your post, take down a number of enemies who arrive in waves: enemies per wave, seconds between waves, seconds you must hold out (0 to not count time) and seconds you can be away from the post before failing.</li>
+<li><strong>Hunt snipers</strong>: how many enemy marksmen are hidden near the place.</li>
+<li><strong>Missing mission field</strong>: adds a setting with its default value (see "Mission settings").</li>
+</ul>
+<p>Objectives are completed in order: move them with Move up and Move down. Then use "Rebuild the mission briefing" so the briefing text describes the new objectives.</p>
+<h3>Mission settings</h3>
+<p>Besides the team, difficulty, tickets and soldiers, a mission can have these fields, which you edit in the structure (if they are missing, add them with the "Missing mission field" template):</p>
+<ul>
+<li><strong>hora</strong>: dia (day), atardecer (dusk) or noche (night).</li>
+<li><strong>clima</strong>: despejado (clear), niebla (fog), lluvia (rain), tormenta (storm) or viento (wind).</li>
+<li><strong>sigilo</strong>: yes or no. A mission where you must not be spotted.</li>
+<li><strong>guardias</strong>: yes or no. There are guards who can raise the alarm.</li>
+<li><strong>alarma</strong>: what happens if it goes off: refuerzos (enemies arrive) or falla (the mission is lost).</li>
+<li><strong>refuerzos</strong>: how many enemies arrive with the alarm.</li>
+<li><strong>clase_recomendada</strong>: the class the player starts with, chosen from the existing classes.</li>
+<li><strong>tiempo_limite</strong>: seconds to complete the mission; 0 means no limit.</li>
+</ul>
+<p>The New menu, Mission, offers all the templates of the game's generator: assault, defense, sabotage, infiltration, tank hunter, landing, survival, silent infiltration, rescue, commando raid, sniper, sniper hunt, guardian angel, marksmen's duel and mixed. The stealth ones already include time of day, guards, alarm and recommended class.</p>
+<h3>In campaigns</h3>
+<ul>
+<li><strong>Mission copied from a file</strong>: copies a standard mission or one of yours into the campaign, with its map and objectives, and adds the chapter title and the opening and closing narration, in Spanish and in English.</li>
+<li><strong>Generated mission</strong>: generates a mission with the game's generator (map, template, team, difficulty, name and seed) and adds the chapter and narration.</li>
+<li><strong>Character</strong>: identifier, name, voice (from the game's voices) and description in Spanish and in English.</li>
+<li><strong>Text in another language</strong>: with a per-language text selected (for example the campaign name), adds another language to it, like "fr".</li>
+<li>With a campaign mission selected (or something inside it), the templates for its objectives and its map are offered too.</li>
+</ul>
+<h3>In the sound catalog, voices and languages</h3>
+<ul>
+<li><strong>New catalog sound</strong>: key, category, group, whether it loops, description, generator recipe and number of variants.</li>
+<li><strong>New voice line</strong>: key, Spanish text, English text and group (radio, order, shout or command).</li>
+<li><strong>New voice</strong>: key, team, gender, description and the generator's voices.</li>
+<li><strong>Translated text</strong>: the original Spanish text and its translation. Keep the placeholders in braces, like {n}.</li>
+</ul>
+<h3>In armies (nations)</h3>
+<ul>
+<li><strong>New army</strong>: identifier, name, army name, plural demonym, side, era (segunda_guerra, vietnam or a new one you type, like "corea"), name of the new era, description and, if you want, the army whose weapon and vehicle tables are copied.</li>
+<li><strong>Weapons of a family</strong>: with an army selected, says which weapon it uses instead of a generic one. With no weapon, the list stays empty: the army does not have it.</li>
+<li><strong>Weapon for the family</strong>: with a family's list selected (for example eeuu, armas, subfusil), adds another weapon; the first one is the default and the others are chosen when spawning.</li>
+<li><strong>Army vehicle</strong>: says which vehicle it places where maps place a generic one. "None" saves null: the army does not have it and it is not placed.</li>
+</ul>
+<h3>In bot intelligence</h3>
+<ul>
+<li><strong>Army doctrine</strong>: choose an army that has no doctrine yet and give it aggressiveness and caution (added to the difficulty level) and its preferred combat distance. The other fields are added with Add or copied from another doctrine.</li>
+<li><strong>Difficulty level</strong>: copies a level (recluta, regular, veterano, elite) under another name so you can change its parameters.</li>
+<li><strong>Menu or mission difficulty</strong>: says which level a difficulty uses. A mission can use a new level by putting it in its "dificultad" field.</li>
+</ul>
+<h3>In player profiles</h3>
+<ul>
+<li><strong>Player profile</strong> and <strong>Profile add-on</strong>: identifier, name, description (what F1 says in the game) and, if you want, another profile's options as a starting point. Profiles get the next order number.</li>
+<li><strong>Option for the profile</strong>: with a profile or add-on selected, adds a game option ("seccion.clave", like juego.dificultad or audio.hrtf) with its factory value, to change it later. The list only offers options that exist and that a profile may change (never the language, name, keys or statistics).</li>
+</ul>
+<h3>In a mod</h3>
+<ul>
+<li><strong>Change a standard item</strong>: copies a standard weapon, class, vehicle or army into the mod, whole or only the fields you type separated by commas (for example "daño, alcance"). Then change its values.</li>
+</ul>
+
+<h2>New weapon, vehicle and map fields</h2>
+<p>When you select any of these fields in the structure, Information and <kbd>Control+H</kbd> say what it is for.</p>
+<ul>
+<li>Weapons: <strong>base</strong> (generic family), <strong>nacion</strong>, <strong>perdigones</strong> (shotguns), <strong>emplazada</strong> (machine gun accurate only when crouching or prone), <strong>ruido</strong> (metres at which the shot is heard), <strong>napalm</strong> (object with radio, duracion and daño), <strong>antipersona</strong>, <strong>direccional</strong>, <strong>activacion</strong> and <strong>sin_explosion</strong> (mines and traps), <strong>sonido_vacio</strong>, <strong>alcance_min</strong> (mortars) and <strong>cono</strong> (flamethrowers).</li>
+<li>Vehicles: <strong>base</strong>, <strong>modelo</strong>, <strong>nacion</strong>, <strong>sirena</strong> (sound when diving), <strong>subida</strong> (helicopters) and the <strong>helicoptero</strong> locomotion.</li>
+<li>Maps: <strong>paisaje</strong> (nieve, ruinas, selva, volcan, bocage, estepa, montana, tropical or empty), <strong>guerra</strong>, <strong>historico</strong> (appears in Historical battles), <strong>nombres_banderas</strong> with <strong>orden_banderas</strong>, <strong>nombre_volcan</strong>, <strong>helicopteros</strong> and, in each team, <strong>nacion</strong>, <strong>vehiculos</strong> (generic type: vehicle) and <strong>tuneles</strong>.</li>
+</ul>
+
+<h2>New menu</h2>
+<p>Creates content without having to find the file first:</p>
+<ul>
+<li><strong>Weapon</strong>, <strong>Class</strong>, <strong>Vehicle</strong> and <strong>Army (nation)</strong>: open the standard file and the matching template. If a mod file of the same type is already open, they create the item in the mod.</li>
+<li><strong>Bot intelligence</strong> and <strong>Player profile</strong>: open their file (or the open mod's) and offer their templates.</li>
+<li><strong>Map</strong> (<kbd>Control+Shift+M</kbd>): asks for name, biome and seed, and creates a map file with all the generator's fields. It is saved in Your maps when you press Save.</li>
+<li><strong>Mission</strong> (<kbd>Control+Shift+I</kbd>): asks for the map, template (assault, defense, sabotage, infiltration, tank hunter, landing, survival or mixed), team, difficulty, name and seed. It generates the mission with its objectives and briefing. It is saved in Your missions.</li>
+<li><strong>Catalog sound</strong>, <strong>Voice line</strong> and <strong>Translated text</strong>: open their file and the template. For a translated text, if there are several languages, it asks which one.</li>
+<li><strong>Language</strong>: asks for the code (like fr or pt_br) and the language's name in that language. It creates data\idiomas\code with the catalog of all the game's texts untranslated and opens it. <kbd>F4</kbd> takes you from one untranslated text to the next. Anything left untranslated appears in Spanish.</li>
+<li><strong>Sound pack</strong>: asks for identifier, name, author, version, description and license. It creates data\sonidos\packs\identifier with its info file and opens the pack's sound list.</li>
+<li><strong>Campaign</strong> (letter ñ): asks for identifier, name in Spanish and in English, team and description. It creates data\campanas\identifier with no missions and opens it; then add missions and characters with <kbd>Control+T</kbd>.</li>
+<li><strong>Mod</strong>: asks for the mod's info (identifier, name, author, version, description, license, game version it needs, whether its music adds to or replaces the standard music, and whether it is active when installed) and which files it starts with (weapons, classes, vehicles, armies, bot intelligence, sound catalog and voice lines). It creates data\mods\identifier with its mod.json, a LEEME.txt and all its folders, and opens the info file. See "Mods".</li>
+</ul>
+<p>New maps, missions, campaigns, packs, mods and languages are created protected in the compiled game and readable in the source code.</p>
+
+<h2>Campaigns</h2>
+<p>A campaign links missions together with a story. Its file is in data\campanas and has:</p>
+<ul>
+<li><strong>id</strong> (the identifier), <strong>orden</strong> (its position in the campaign list) and <strong>equipo</strong> (A or B).</li>
+<li><strong>nombre</strong>, <strong>descripcion</strong>, <strong>prologo</strong> and <strong>epilogo</strong>: per-language texts, with one key per language ("es", "en"...). Spanish is required in the name; anything missing in a language is spoken in Spanish.</li>
+<li><strong>personajes</strong>: the list of characters, each with id, name, voice and description per language.</li>
+<li><strong>misiones</strong>: the ordered list of missions. Each one is a complete mission (with its map, objectives and settings) plus <strong>capitulo</strong>, <strong>narracion_inicio</strong> and <strong>narracion_fin</strong> per language.</li>
+</ul>
+<p>Missions are reordered with Move up and Move down (<kbd>Alt+Up arrow</kbd> and <kbd>Alt+Down arrow</kbd>), deleted with <kbd>Delete</kbd>, and everything can be undone with <kbd>Control+Z</kbd>. With a mission selected, <strong>Test mission</strong> (<kbd>Shift+F5</kbd>) describes it with its chapter and narration, <strong>Test map</strong> (<kbd>F5</kbd>) describes its map and <strong>Rebuild the briefing</strong> writes its briefing. Validation uses the game's own and also checks each mission as if it were a separate file, the per-language texts and that no characters are repeated. A campaign with no missions does not appear in the game.</p>
+
+<h2>Sound packs</h2>
+<p>A pack replaces the standard sounds it includes; the rest keep sounding as usual. The pack's files are named after the catalog key (for example, disparo_fusil.ogg), and variants carry a number (disparo_fusil__2.ogg). Ogg, wav, flac and mp3 are supported.</p>
+<p><strong>Pack sounds</strong> (<kbd>F9</kbd>, Sounds menu) opens a window with:</p>
+<ul>
+<li><strong>Show</strong> (<kbd>Alt+M</kbd>): all sounds, the ones the pack includes or the ones it does not.</li>
+<li><strong>Sounds</strong> (<kbd>Alt+S</kbd>): the list. Each sound says its key, whether it is in the pack (and how many variants), whether it comes from the standard set, whether it is missing or the game generates it, and its description.</li>
+<li><strong>Listen</strong> (<kbd>Alt+E</kbd>, or <kbd>Enter</kbd> in the list): plays the pack's sound, or the standard one if the pack does not include it. <strong>Listen to the standard one</strong> (<kbd>Alt+R</kbd>) and <strong>Stop</strong> (<kbd>Alt+D</kbd>).</li>
+<li><strong>Add or replace</strong> (<kbd>Alt+A</kbd>): you choose a sound file and it is copied into the pack with the key's name, removing whatever was there.</li>
+<li><strong>Add variant</strong> (<kbd>Alt+V</kbd>): copies it as one more version of that key.</li>
+<li><strong>Remove from pack</strong> (<kbd>Alt+Q</kbd>): deletes that key's files in the pack from the disk. It asks for confirmation.</li>
+<li><strong>Summary</strong> (<kbd>Alt+N</kbd>): a report of what the pack includes and does not include, and of files that do not match any key.</li>
+</ul>
+<p>Sounds marked "synthetic" are generated by the game itself and cannot be changed with packs.</p>
+
+<h2>Listening to sounds</h2>
+<ul>
+<li><strong>Play the selected sound</strong> (<kbd>F8</kbd>): with a sound selected in the catalog, plays its standard version; with a voice line selected in the voices, plays its first clip recorded in Spanish; with a field that holds a sound key (for example a weapon's "sonido" or a vehicle's "motor"), plays that sound.</li>
+<li><strong>Stop the sound</strong> (<kbd>Shift+F8</kbd>).</li>
+</ul>
+
+<h2>Saving</h2>
+<ul>
+<li><strong>Save</strong> (<kbd>Control+S</kbd>): keeps the file's form. Protected stays protected and readable stays readable.</li>
+<li><strong>Save protected (.fsd)</strong> (<kbd>Control+Shift+P</kbd>): saves the file as .fsd and removes the .json.</li>
+<li><strong>Save readable (.json)</strong> (<kbd>Control+Shift+L</kbd>): saves the file as .json and removes the .fsd.</li>
+<li>Before writing, the editor checks the file (see "Validation"). If there are errors, it shows them in a field you can read line by line, and you can cancel or save anyway.</li>
+<li>The previous version is kept as a copy with the <strong>.bak</strong> extension (for example, armas.json.bak or armas.fsd.bak). Writing is atomic: a power cut does not leave the file half-written.</li>
+<li><strong>Export a copy</strong> (<kbd>Control+E</kbd>): saves a copy to another file without changing the open one. In the save dialog, choose the type "Readable JSON (*.json)" or "Protected Sound Front data (*.fsd)".</li>
+<li><strong>Import</strong> (<kbd>Control+I</kbd>): replaces the content of the open file with that of another file, .json or .fsd. Nothing is written until you save, and it can be undone.</li>
+<li>When you close the editor or open another file with unsaved changes, the editor asks: Save, Don't save or Cancel.</li>
+</ul>
+<p>The open and import dialogs show .fsd and .json files together; in their file type list you can choose to see only one of the two forms.</p>
+
+<h2>Testing</h2>
+<ul>
+<li><strong>Test map</strong> (<kbd>F5</kbd>): generates the open map, or the open mission's map, and describes what it contains: flags with their number, name, owner and position; bases; villages; buildings by type; zones; airstrips; vehicles by team and type; water and heights.</li>
+<li><strong>Test mission</strong> (<kbd>Shift+F5</kbd>): describes the open mission: map, team, difficulty, tickets, soldiers, the objectives as the game will speak them, the briefing and its errors. It warns if the saved briefing no longer matches the objectives.</li>
+<li><strong>Rebuild the mission briefing</strong>: rewrites the briefing with the current objectives.</li>
+</ul>
+<p>Summaries open in a read-only field that you read line by line; the "Copy all" button copies them to the clipboard.</p>
+
+<h2>Validation</h2>
+<p><strong>Validate the open file</strong> (<kbd>F7</kbd>) and <strong>Validate everything</strong> (<kbd>Control+F7</kbd>) check, among other things:</p>
+<ul>
+<li>That the weapons of each class (including the primary ones) and of each vehicle seat exist, and that a class has no more than 5.</li>
+<li>That weapon and vehicle sounds (sonido, recarga, explosion, vacio, motor, sirena) are in the sound catalog; in a mod, also in its own catalog or in its sounds folder.</li>
+<li>The new weapon and vehicle fields: that the family ("base"), model and nation exist; that napalm has radio, duracion and daño; perdigones from 1 up; cono between 0 and 180 degrees; alcance_min less than the range; yes or no in emplazada, antipersona, direccional and sin_explosion; the locomotion, and that a helicopter is an air vehicle.</li>
+<li>In armies: that each family and each weapon in its weapon table exist, that each type and each vehicle in its vehicle table exist (or are null), that the era is text, that tunnels are a whole number and, in a new army, that it has a name, army name, demonym and era.</li>
+<li>In bot intelligence: that each level parameter is within its range (for example reaccion_s from 0 to 10, vista from 0 to 3, probabilities from 0 to 1), that bursts and pauses are [minimum, maximum], that the custom level starts from an existing level and changes existing parameters, that doctrines belong to existing armies and their sums are reasonable, the fairness, the dynamic adjustment, the squad, and that each menu difficulty uses an existing level.</li>
+<li>In player profiles: identifiers not repeated, a name, and that each "seccion.clave" option exists in the game options, has the same type (yes or no, number, text or list) and is not one that a profile never changes.</li>
+<li>In a mod's info file: that its id is its folder name, the name, the game version it needs and the music (sumar or sustituir). In music scores: situation, tempo, tonic, mode, time signature and steps.</li>
+<li>Weapon modes, vehicle categories, and that numbers (damage, range, health...) are not negative.</li>
+<li>In maps: biome, landscape, size (500 to 4000 metres), number of flags (1 to 10) and of villages (0 to 6), terrain and vegetation between 0 and 1, team names, that hand-placed flags and vehicles are inside the map and of existing types, and the new fields: guerra, historico, orden_banderas, nombres_banderas (no empty ones and 10 at most), helicopteros, and in each team that its nation and vehicles exist and tunnels are a whole number.</li>
+<li>In missions: the same for their map, the type of each objective, that the objectives' flags exist on the map, that positions are inside the map, that zones exist, that objectives that need a place have one, that seconds, amounts, waves, health and radius are greater than zero, and the settings: time of day, weather, alarm, stealth, guards, reinforcements, time limit, that the recommended class exists and that the difficulty is one from the menu or a bot intelligence level (including those its mod brings).</li>
+<li>In campaigns: the game's validation, each mission, the per-language texts and repeated characters.</li>
+<li>In the sound catalog: repeated keys and categories. In voices: that each line has Spanish text. In languages: that each translation keeps the placeholders in braces.</li>
+</ul>
+<p>Mods are not required to have every field, because a mod only includes what it changes.</p>
+
+<h2>Tools</h2>
+<ul>
+<li><strong>Protect a file</strong>: converts a .json into a .fsd.</li>
+<li><strong>Unprotect a file</strong>: converts a .fsd into a .json.</li>
+<li><strong>Protect all files in data</strong>: protects all content files that are still readable. It asks for confirmation. It does not touch settings, saved games or logs.</li>
+<li><strong>Manage mods</strong> (<kbd>Control+Shift+O</kbd>): the list of installed mods. See "Mods".</li>
+<li><strong>Refresh the file list</strong> (<kbd>Control+R</kbd>, File menu): reads the folders again.</li>
+</ul>
+
+<h2>Help</h2>
+<ul>
+<li><kbd>F1</kbd>: this manual.</li>
+<li><kbd>Control+H</kbd>: says what the focused control is and what it is for. It also works in dialogs and in template forms.</li>
+</ul>
+
+<h2>Key list</h2>
+<h3>File</h3>
+<ul>
+<li><kbd>Control+O</kbd>: open a .fsd or .json file.</li>
+<li><kbd>Control+S</kbd>: save.</li>
+<li><kbd>Control+Shift+P</kbd>: save protected (.fsd).</li>
+<li><kbd>Control+Shift+L</kbd>: save readable (.json).</li>
+<li><kbd>Control+E</kbd>: export a copy.</li>
+<li><kbd>Control+I</kbd>: import.</li>
+<li><kbd>Control+R</kbd>: refresh the file list.</li>
+</ul>
+<h3>Edit</h3>
+<ul>
+<li><kbd>Control+Z</kbd> and <kbd>Control+Y</kbd>: undo and redo.</li>
+<li><kbd>Control+N</kbd>: add.</li>
+<li><kbd>Control+T</kbd>: add from template.</li>
+<li><kbd>Control+D</kbd>: duplicate.</li>
+<li><kbd>Delete</kbd> (in the structure): delete.</li>
+<li><kbd>Alt+Up arrow</kbd> and <kbd>Alt+Down arrow</kbd>: move up and move down.</li>
+<li><kbd>F2</kbd>: rename key.</li>
+<li><kbd>F6</kbd>: go to the value editor.</li>
+<li><kbd>Control+F</kbd>, <kbd>F3</kbd>, <kbd>Shift+F3</kbd>: find, next and previous.</li>
+<li><kbd>F4</kbd>: next untranslated text.</li>
+</ul>
+<h3>New</h3>
+<ul>
+<li><kbd>Control+Shift+M</kbd>: new map.</li>
+<li><kbd>Control+Shift+I</kbd>: new mission.</li>
+<li>The rest, with <kbd>Alt+N</kbd> and each item's letter: A weapon, C class, V vehicle, E army, B bot intelligence, J player profile, S sound, F voice line, T text, D language, P pack, O mod, Ñ campaign.</li>
+</ul>
+<h3>Tools, sounds and help</h3>
+<ul>
+<li><kbd>F5</kbd>: test map.</li>
+<li><kbd>Shift+F5</kbd>: test mission (also the selected mission of a campaign).</li>
+<li><kbd>F7</kbd>: validate the open file.</li>
+<li><kbd>Control+F7</kbd>: validate everything.</li>
+<li><kbd>F8</kbd> and <kbd>Shift+F8</kbd>: play and stop the selected sound.</li>
+<li><kbd>F9</kbd>: pack sounds.</li>
+<li><kbd>Control+Shift+O</kbd>: manage mods.</li>
+<li><kbd>F1</kbd>: manual.</li>
+<li><kbd>Control+H</kbd>: help for the focused control.</li>
+</ul>
+<h3>Go to each area</h3>
+<ul>
+<li><kbd>Alt+L</kbd>: file list.</li>
+<li><kbd>Alt+T</kbd>: structure.</li>
+<li><kbd>Alt+V</kbd>: value.</li>
+<li><kbd>Alt+C</kbd>: apply change.</li>
+<li><kbd>Alt+I</kbd>: information.</li>
+<li><kbd>Alt+G</kbd>: Save button.</li>
+<li><kbd>Alt+P</kbd>: Test map button.</li>
+</ul>
+<p>Menus open with <kbd>Alt</kbd> and their letter: A File, E Edit, N New, H Tools, S Sounds, Y Help.</p>
+
+<h2>Mods</h2>
+<p>A mod extends the game without touching anything standard. It lives in <strong>data\mods\identifier</strong> and has:</p>
+<ul>
+<li><strong>mod.json</strong>, the info file: id (the folder name), nombre, autor, version, descripcion, licencia, activo_por_defecto (yes or no), requiere_version (like 1.3.0) and musica (sumar or sustituir).</li>
+<li><strong>LEEME.txt</strong>: what is read in the game's Mods menu.</li>
+<li><strong>datos</strong>: weapons, classes, vehicles, nations (armies) and ia (bot intelligence). You only need to write what changes: for example, a "fusil" object with only the "daño" field. A new identifier adds a complete item. In nations, the weapon and vehicle tables of a standard army are merged too.</li>
+<li><strong>mapas</strong>, <strong>misiones</strong> and <strong>campanas</strong>: files like the standard ones. <strong>fuentes</strong>: the campaign scripts.</li>
+<li><strong>sonidos</strong>: catalogo.json with the new keys and the sound files. <strong>packs</strong>: complete sound packs.</li>
+<li><strong>musica\partituras</strong>: music scores in JSON.</li>
+<li><strong>voces</strong>: frases.json and the recordings. <strong>idiomas</strong>: translations (idiomas\code\textos.json).</li>
+</ul>
+<p>All its JSON files appear in the file list, in the Mods branch, with their path inside the mod (for example "comandos/datos/naciones.json"), and are edited, validated and saved like the standard ones. Validating a mod file takes into account what the mod itself brings: its weapons, vehicles, armies, sounds and difficulty levels.</p>
+<p><strong>Manage mods</strong> (Tools menu, <kbd>Control+Shift+O</kbd>) opens a window with:</p>
+<ul>
+<li><strong>Mods</strong> (<kbd>Alt+M</kbd>): the list of installed mods. Each one says its name, whether it is enabled or disabled, its version and its author. The <kbd>Space bar</kbd> enables or disables it and <kbd>Enter</kbd> opens its info file.</li>
+<li><strong>Details of the selected mod</strong> (<kbd>Alt+D</kbd>): its info and how many files it has in each folder, read-only.</li>
+<li><strong>Enable or disable</strong> (<kbd>Alt+A</kbd>): saves it in data\config\mods.json, just like the game's Mods menu. It applies when you open the game again.</li>
+<li><strong>Open the info file (mod.json)</strong> (<kbd>Alt+F</kbd>) and <strong>Open another mod file</strong> (<kbd>Alt+O</kbd>): close the window and open the file in the editor.</li>
+<li><strong>New mod</strong> (<kbd>Alt+N</kbd>) and <strong>Close</strong> (<kbd>Alt+E</kbd> or <kbd>Escape</kbd>).</li>
+</ul>
+<p>In the new mod form, each field has its letter: I identifier, N name, U author, V version, D description, L license, J game version, M music, F active by default, and the files: R weapons, S classes, H vehicles, E armies, G bot intelligence, O sound catalog and Z voice lines. The full guide to making mods is in docs\mods.md.</p>
+</main>
+</body>
+</html>

@@ -422,6 +422,14 @@
      "briefing": {
       "es": "Berlín, 30 de abril de 1945. Último asalto hacia el Reichstag. Cruza de nuevo el puente Moltke, toma la casa de Himmler y llega al Tiergarten, y aguanta allí para cubrir el flanco de las compañías que asaltan el Reichstag. Es la misión más dura de la campaña: avanza de cobertura en cobertura y no te separes de tu sección.",
       "en": "Berlin, 30 April 1945. The final assault towards the Reichstag. Cross the Moltke Bridge again, take Himmler's house and reach the Tiergarten, then hold there to cover the flank of the companies storming the Reichstag. This is the hardest mission of the campaign: move from cover to cover and stay with your section."
+     },
+     "aliados": {
+      "A": [
+       {
+        "nacion": "polonia_este",
+        "proporcion": 0.3
+       }
+      ]
      }
     }
    ]
@@ -548,6 +556,14 @@
      "briefing": {
       "es": "Tobruk, octubre de 1941. Las patrullas nocturnas dominan la tierra de nadie del perímetro. Llega sin ser visto al camino de la cota de Ras el Madauar, tiende la emboscada a la patrulla alemana y aguanta su reacción antes de volver a las líneas. No abras fuego hasta tenerlos cerca.",
       "en": "Tobruk, October 1941. Night patrols rule the no man's land around the perimeter. Reach the track by Ras el Madauar hill unseen, ambush the German patrol and hold out against their response before heading back to the lines. Don't open fire until they are close."
+     },
+     "aliados": {
+      "B": [
+       {
+        "nacion": "polonia_oeste",
+        "proporcion": 0.35
+       }
+      ]
      }
     },
     {

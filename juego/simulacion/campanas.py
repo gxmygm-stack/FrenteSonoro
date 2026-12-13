@@ -30,7 +30,7 @@ MEDALLAS = {
 def texto(v) -> str:
 	"""Un texto de campaña en el idioma del juego."""
 	if isinstance(v, dict):
-		return v.get(i18n.actual()) or v.get("es") or next(iter(v.values()), "")
+		return i18n.de_dict(v)
 	return tr(v) if isinstance(v, str) else ""
 
 

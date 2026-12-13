@@ -1,0 +1,904 @@
+{
+ "formato": 1,
+ "id": "pl_anders",
+ "orden": 24,
+ "guerra": "segunda_guerra",
+ "nacion": "polonia_oeste",
+ "nombre": {
+  "es": "El camino de Anders",
+  "en": "Anders' Road",
+  "zh": "安德斯之路"
+ },
+ "descripcion": {
+  "es": "De los campos soviéticos a Bolonia, de 1941 a 1945. Un fusilero de los Cárpatos que llegó al desierto por Rumanía y Siria, un ulano que salió de la nieve por el mar Caspio y un conductor de camión cuyo mejor amigo es un oso. Tobruk, Gazala, Monte Cassino, Piedimonte, Ancona y Bolonia con los polacos del general Anders.",
+  "en": "From the Soviet camps to Bologna, 1941 to 1945. A Carpathian rifleman who reached the desert through Romania and Syria, an uhlan who came out of the snow across the Caspian Sea, and a lorry driver whose best friend is a bear. Tobruk, Gazala, Monte Cassino, Piedimonte, Ancona and Bologna with General Anders' Poles.",
+  "zh": "从苏联劳改营到博洛尼亚，从1941年到1945年。一名经罗马尼亚和叙利亚来到沙漠的喀尔巴阡步兵，一名从雪原中走出、渡过里海的枪骑兵，还有一名卡车司机，他最好的朋友是一头熊。跟随安德斯将军的波兰人，转战托布鲁克、加扎拉、卡西诺山、皮耶迪蒙特、安科纳和博洛尼亚。"
+ },
+ "personajes": [
+  {
+   "id": "krol",
+   "nombre": "Sargento Zbigniew Król",
+   "descripcion": {
+    "es": "Fusilero de la Brigada de los Cárpatos. En septiembre de 1939 cruzó a Rumanía con su compañía, y por Siria y Palestina llegó al desierto. Seco, desconfiado y el mejor patrullero de su batallón.",
+    "en": "A rifleman of the Carpathian Brigade. In September 1939 he crossed into Romania with his company, and by way of Syria and Palestine reached the desert. Curt, wary, and the best patrol leader in his battalion.",
+    "zh": "喀尔巴阡步兵旅的步兵。1939年9月，他随连队越境进入罗马尼亚，又经叙利亚和巴勒斯坦来到沙漠。冷淡、多疑，是全营最好的巡逻兵。"
+   }
+  },
+  {
+   "id": "kwiatkowski",
+   "nombre": "Ulano Antoni Kwiatkowski",
+   "descripcion": {
+    "es": "El ulano de Mokra. Prisionero de los soviéticos en 1939, pasó dos inviernos talando árboles en el norte. Salió con la amnistía de 1941, se alistó con Anders y ahora sirve en el 12.º Regimiento de Ulanos de Podolia.",
+    "en": "The uhlan from Mokra. Taken prisoner by the Soviets in 1939, he spent two winters felling trees in the north. Released under the 1941 amnesty, he joined Anders and now serves in the 12th Podolian Uhlan Regiment.",
+    "zh": "莫克拉的枪骑兵。1939年被苏联人俘虏，在北方伐木度过了两个冬天。1941年大赦后获释，加入安德斯的部队，现在在第12波多利亚枪骑兵团服役。"
+   }
+  },
+  {
+   "id": "dudek",
+   "nombre": "Cabo Ryszard Dudek",
+   "descripcion": {
+    "es": "Conductor de la 22.ª Compañía de Suministro de Artillería. Comparte tienda, cigarrillos y cerveza con Wojtek, el oso de la compañía, y jura que el oso entiende el polaco mejor que algunos oficiales.",
+    "en": "A driver in the 22nd Artillery Supply Company. He shares his tent, cigarettes and beer with Wojtek, the company bear, and swears the bear understands Polish better than some officers.",
+    "zh": "第22炮兵补给连的司机。他和连里的熊沃伊泰克同住一顶帐篷，分享香烟和啤酒，还发誓说这头熊听得懂波兰语，比有些军官还强。"
+   }
+  }
+ ],
+ "prologo": {
+  "es": "Diecisiete de septiembre de mil novecientos treinta y nueve. Mientras Polonia combate contra Alemania en el oeste, el Ejército Rojo cruza la frontera del este. Cientos de miles de polacos, soldados y civiles, acaban en campos de trabajo de Siberia y Kazajistán o en las cárceles soviéticas.\nAntoni Kwiatkowski, el ulano de Mokra, pasa dos inviernos talando árboles en el norte. Aprende que el hambre tiene sonido: el de las cucharas raspando el fondo de una lata vacía.\nEn junio de mil novecientos cuarenta y uno, Alemania invade la Unión Soviética, y de repente Moscú necesita aliados. Se firma un acuerdo con el gobierno polaco de Londres. Los presos polacos son «amnistiados», aunque nunca cometieron ningún delito. Y un general recién salido de la cárcel de la Lubianka, Władysław Anders, recibe el mando de un ejército que hay que crear de la nada.\nLos voluntarios llegan a Buzułuk famélicos, con harapos, algunos descalzos. Duermen en tiendas de lona con un frío terrible. Pasan lista cada mañana entre toses de tifus. Anders busca a miles de oficiales que nunca aparecen. Nadie sabe todavía dónde están.\nEn la primavera de mil novecientos cuarenta y dos llegan por fin los barcos. Cruzan el mar Caspio desde Krasnowodsk hasta Pahlevi, en Irán. Antoni pisa la playa entre gaviotas y voces en polaco. Hay pan blanco, y muchos comen tanto que enferman.\nMientras tanto, otros polacos ya combaten. Los que escaparon por Rumanía en mil novecientos treinta y nueve forman la Brigada de Fusileros de los Cárpatos. En agosto de mil novecientos cuarenta y uno desembarcan de noche en un puerto sitiado de Libia. Se llama Tobruk.",
+  "en": "The seventeenth of September, nineteen thirty-nine. While Poland fights Germany in the west, the Red Army crosses the eastern border. Hundreds of thousands of Poles, soldiers and civilians, end up in labour camps in Siberia and Kazakhstan or in Soviet prisons.\nAntoni Kwiatkowski, the uhlan from Mokra, spends two winters felling trees in the north. He learns that hunger has a sound: spoons scraping the bottom of an empty tin.\nIn June nineteen forty-one Germany invades the Soviet Union, and suddenly Moscow needs allies. An agreement is signed with the Polish government in London. The Polish prisoners are “amnestied”, although they never committed any crime. And a general just out of the Lubyanka prison, Władysław Anders, is given command of an army that has to be built from nothing.\nThe volunteers reach Buzuluk starving, in rags, some barefoot. They sleep in canvas tents in terrible cold. Every morning there is a roll call among the coughing of typhus. Anders searches for thousands of officers who never turn up. Nobody knows yet where they are.\nIn the spring of nineteen forty-two the ships come at last. They cross the Caspian Sea from Krasnovodsk to Pahlevi, in Iran. Antoni steps onto the beach among gulls and Polish voices. There is white bread, and many eat so much that they fall ill.\nMeanwhile, other Poles are already fighting. Those who escaped through Romania in nineteen thirty-nine have formed the Carpathian Rifle Brigade. In August nineteen forty-one they land by night in a besieged Libyan port. Its name is Tobruk.",
+  "zh": "一九三九年九月十七日。波兰正在西线抵抗德国，红军却越过了东部边境。数十万波兰人，有士兵也有平民，被送进西伯利亚和哈萨克斯坦的劳改营，或者关进苏联的监狱。\n莫克拉的枪骑兵安东尼·克维亚特科夫斯基，在北方伐木度过了两个冬天。他知道了饥饿也有声音：那是勺子刮着空罐头底的声音。\n一九四一年六月，德国入侵苏联，莫斯科忽然需要盟友了。苏联同伦敦的波兰政府签了协议。波兰囚犯被“大赦”，尽管他们从没犯过任何罪。一位刚从卢比扬卡监狱出来的将军，瓦迪斯瓦夫·安德斯，接过了一支需要从零建起的军队。\n志愿者们来到布祖卢克时饿得皮包骨头，衣衫褴褛，有的还光着脚。他们睡在帆布帐篷里，冷得可怕。每天早上点名，咳嗽声里夹着斑疹伤寒。安德斯在寻找成千上万名军官，可他们始终没有出现。那时还没人知道他们在哪里。\n一九四二年春天，船终于来了。他们从克拉斯诺沃茨克渡过里海，到达伊朗的巴列维港。安东尼踏上海滩，四周是海鸥和说波兰语的声音。这里有白面包，许多人吃得太多，病倒了。\n与此同时，另一些波兰人已经在作战。一九三九年经罗马尼亚逃出来的人，组成了喀尔巴阡步兵旅。一九四一年八月，他们趁夜在利比亚一个被围的港口登陆。那地方叫托布鲁克。"
+ },
+ "epilogo": {
+  "es": "Bolonia, veintiuno de abril de mil novecientos cuarenta y cinco. Suenan las campanas de todas las iglesias. Los vecinos tiran flores a los soldados polacos, y una anciana besa la mano de Zbigniew Król, que no sabe qué hacer con ella.\nDos semanas más tarde, la guerra termina en Europa. Pero para los soldados del II Cuerpo no hay regreso. Los aliados han aceptado que la mitad oriental de Polonia quede para la Unión Soviética. Las casas de Antoni Kwiatkowski y de miles de sus compañeros están ahora al otro lado de una frontera nueva. Y el país que les espera tiene un gobierno impuesto desde Moscú.\nLa mayoría decide no volver. Se quedan en Gran Bretaña, en Canadá, en Argentina, en Australia. Trabajan en minas, en fábricas, en granjas. Algunos no vuelven a ver nunca a sus familias.\nWojtek también se queda. Tras la desmovilización, en noviembre de mil novecientos cuarenta y siete, lo llevan al zoo de Edimburgo. Durante años, antiguos soldados polacos van a verlo y le hablan en polaco por encima de la verja. Muere allí en mil novecientos sesenta y tres.\nEl general Anders muere en Londres en mil novecientos setenta. Pidió descansar con sus soldados, y está enterrado con ellos en el cementerio polaco de Monte Cassino, en el valle que los polacos llaman de la Muerte.\nRyszard Dudek, Zbigniew Król y Antoni Kwiatkowski envejecen en Escocia. Cada dieciocho de mayo, a mediodía, uno de ellos pone en la radio el toque de trompeta de Cracovia. Y el toque se interrumpe, como siempre, en mitad de una nota.",
+  "en": "Bologna, the twenty-first of April, nineteen forty-five. The bells of every church are ringing. People throw flowers at the Polish soldiers, and an old woman kisses the hand of Zbigniew Król, who does not know what to do about it.\nTwo weeks later the war in Europe is over. But for the soldiers of II Corps there is no going home. The Allies have accepted that the eastern half of Poland will go to the Soviet Union. The homes of Antoni Kwiatkowski and thousands of his comrades now lie on the far side of a new border. And the country waiting for them has a government imposed from Moscow.\nMost decide not to go back. They stay in Britain, in Canada, in Argentina, in Australia. They work in mines, in factories, on farms. Some never see their families again.\nWojtek stays too. After demobilisation, in November nineteen forty-seven, he is taken to Edinburgh Zoo. For years former Polish soldiers come to see him and talk to him in Polish over the railings. He dies there in nineteen sixty-three.\nGeneral Anders dies in London in nineteen seventy. He asked to rest with his soldiers, and is buried among them in the Polish cemetery at Monte Cassino, in the valley the Poles call the Valley of Death.\nRyszard Dudek, Zbigniew Król and Antoni Kwiatkowski grow old in Scotland. Every eighteenth of May, at noon, one of them puts the Kraków trumpet call on the radio. And the call breaks off, as it always does, in the middle of a note.",
+  "zh": "博洛尼亚，一九四五年四月二十一日。所有教堂的钟都响了。居民们向波兰士兵抛撒鲜花，一位老太太亲吻兹比格涅夫·克鲁尔的手，他不知道该怎么办才好。\n两个星期后，欧洲的战争结束了。可是对第二军的士兵来说，已经无家可回。盟国同意把波兰东半部划给苏联。安东尼·克维亚特科夫斯基和成千上万战友的家，如今在一条新边界的另一边。而等着他们的那个国家，政府是由莫斯科强加的。\n大多数人决定不回去。他们留在了英国、加拿大、阿根廷和澳大利亚。他们在矿井、工厂和农场里干活。有些人再也没见过自己的家人。\n沃伊泰克也留了下来。一九四七年十一月复员之后，它被送进爱丁堡动物园。许多年里，波兰老兵们去看它，隔着栏杆用波兰语跟它说话。一九六三年，它死在那里。\n安德斯将军一九七零年在伦敦去世。他请求和他的士兵们长眠在一起，如今就葬在卡西诺山的波兰公墓，和他们在一起，在那条被波兰人称为死亡谷的山谷里。\n里沙德·杜德克、兹比格涅夫·克鲁尔和安东尼·克维亚特科夫斯基在苏格兰慢慢老去。每年五月十八日中午，他们中总有一个人会在收音机里放克拉科夫的号角曲。号角曲像往常一样，在一个音的中间戛然而止。"
+ },
+ "misiones": [
+  {
+   "formato": 1,
+   "id": "pl_anders_1",
+   "nombre": {
+    "es": "Las ratas del Medauar",
+    "en": "The Rats of Medauar",
+    "zh": "马道尔的老鼠"
+   },
+   "plantilla": "emboscada",
+   "mapa": "h_tobruk",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_tobruk",
+    "orden": 115,
+    "nombre": "Tobruk",
+    "descripcion": "1941. Las «ratas de Tobruk» aguantan meses de asedio en el desierto libio.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "desierto",
+    "paisaje": "",
+    "tamano": 1400,
+    "semilla": 5879,
+    "relieve": 0.3,
+    "num_banderas": 5,
+    "num_pueblos": 2,
+    "vegetacion": 0.2,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "El puerto",
+     "El perímetro R33",
+     "La cota de Ras el Madauar",
+     "El Adem",
+     "Bir el Gubi"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Alemania",
+      "nacion": "alemania",
+      "vehiculos": {
+       "tanque": "panzer_iii"
+      }
+     },
+     "B": {
+      "nombre": "Polonia",
+      "nacion": "polonia_oeste",
+      "aliados": [
+       {
+        "nacion": "reino_unido",
+        "proporcion": 0.3
+       }
+      ]
+     }
+    },
+    "nombres_pueblos": [
+     "Tobruk",
+     "El Adem"
+    ],
+    "aniversario": "1941-04-10",
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "El perímetro R33",
+      "nombre": "Un puesto del perímetro",
+      "texto": "Los defensores, llamados «las ratas de Tobruk», resistieron aquí meses de asedio."
+     }
+    ]
+   },
+   "equipo_jugador": "B",
+   "dificultad": "facil",
+   "bots": {
+    "B": 9,
+    "A": 7
+   },
+   "tickets": {
+    "B": 210,
+    "A": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "llegar",
+     "bandera": 2,
+     "radio": 30
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 6
+    },
+    {
+     "tipo": "sobrevivir",
+     "segundos": 90
+    }
+   ],
+   "semilla": 43001,
+   "hora": "noche",
+   "clima": "despejado",
+   "clase_recomendada": "apoyo",
+   "briefing": {
+    "es": "Tobruk, octubre de 1941. La Brigada de Fusileros de los Cárpatos defiende el saliente de Medauar, en el lado oeste del perímetro, el más expuesto. Sal de noche a la tierra de nadie, llega sin ser visto a la cota de Ras el Madauar, espera a la patrulla enemiga, ábrele fuego por sorpresa y aguanta su reacción. No dispares hasta tenerlos cerca.",
+    "en": "Tobruk, October 1941. The Carpathian Rifle Brigade holds the Medauar salient on the western side of the perimeter, the most exposed. Go out into no man's land at night, reach Ras el Madauar hill unseen, wait for the enemy patrol, open fire by surprise and hold out against their response. Don't fire until they are close.",
+    "zh": "托布鲁克，1941年10月。喀尔巴阡步兵旅防守马道尔突出部，它位于环形防线西侧，是最暴露的地段。趁夜进入无人区，不被发现地摸到拉斯马道尔高地，等待敌军巡逻队，突然向他们开火，并顶住他们的反击。等他们靠近再开火。"
+   },
+   "capitulo": {
+    "es": "Capítulo 1",
+    "en": "Chapter 1",
+    "zh": "第一章"
+   },
+   "narracion_inicio": {
+    "es": "Noche de octubre en Tobruk. El desierto se enfría deprisa, y el viento trae una arena fina que se mete entre los dientes. En el puesto avanzado del saliente de Medauar, Zbigniew Król se rasca una picadura de pulga y escucha.\nLlevan semanas sin relevo. Lo normal eran cuatro; ellos ya han perdido la cuenta. Las moscas de día, las pulgas de noche, el agua racionada. Y casi cada día, la artillería.\nLos australianos se han ido. Les dejaron los puestos de hormigón, las alambradas y un apodo que les puso la radio alemana con desprecio: las ratas de Tobruk. Los polacos lo llevan con orgullo.\nEsta noche toca patrulla. Król se ennegrece la cara con hollín, se cuelga el subfusil Thompson y comprueba que nada tintinee. Seis hombres en fila, agachados, entre minas y alambre de espino.\nAl frente, en la oscuridad, la cota de Ras el Madauar. Por allí vendrá esta noche una patrulla enemiga. Siempre los oyen antes de verlos: una lata que rueda, una palabra en italiano, una bota sobre la grava.\nKról se tumba detrás de una piedra. Respira despacio. Espera.",
+    "en": "An October night at Tobruk. The desert cools quickly, and the wind carries a fine sand that gets between your teeth. In the forward post of the Medauar salient, Zbigniew Król scratches a flea bite and listens.\nThey have gone weeks without relief. Four was normal; they have lost count. Flies by day, fleas by night, rationed water. And almost every day, the shelling.\nThe Australians have gone. They left behind the concrete posts, the wire and a nickname German radio gave them with contempt: the Rats of Tobruk. The Poles wear it with pride.\nTonight is patrol night. Król blackens his face with soot, slings his Thompson gun and checks that nothing rattles. Six men in file, crouching, between the mines and the barbed wire.\nAhead in the darkness is Ras el Madauar hill. An enemy patrol will come that way tonight. They always hear them before they see them: a rolling tin, a word in Italian, a boot on gravel.\nKról lies down behind a rock. He breathes slowly. He waits.",
+    "zh": "托布鲁克，十月的夜晚。沙漠凉得很快，风卷来细沙，钻进牙缝里。在马道尔突出部的前哨阵地上，兹比格涅夫·克鲁尔挠着一个跳蚤咬的包，侧耳听着。\n他们已经好几个星期没换防了。通常是四个星期；他们早就数不清了。白天是苍蝇，夜里是跳蚤，水按量配给。几乎每天，还有炮击。\n澳大利亚人已经走了。他们留下了混凝土阵地、铁丝网，还有一个绰号，那是德国电台轻蔑地给他们起的：托布鲁克老鼠。波兰人却把它当成骄傲。\n今晚轮到巡逻。克鲁尔用烟灰把脸抹黑，挎上汤普森冲锋枪，检查身上没有任何东西会叮当作响。六个人排成一列，弯着腰，在地雷和铁丝网之间前进。\n前方黑暗中，是拉斯马道尔高地。今晚，一支敌军巡逻队会从那边过来。他们总是先听到，再看到：一个滚动的罐头，一句意大利话，一只靴子踩在碎石上。\n克鲁尔趴到一块石头后面。慢慢呼吸。等着。"
+   },
+   "narracion_fin": {
+    "es": "La patrulla enemiga se deshace bajo el fuego cruzado. Al amanecer, Król y sus hombres vuelven a la línea con un prisionero que no para de rezar. El oficial de información se frota las manos.\nPasarán semanas así. Hasta que, en la noche del nueve al diez de diciembre, el cerco se rompe por fin. A las cinco y media de la mañana, un capitán polaco clava la bandera blanca y roja en lo alto de Ras el Madauar. Król la ve ondear desde abajo, con el fusil en la mano, y por primera vez en meses se ríe.",
+    "en": "The enemy patrol falls apart under the crossfire. At dawn Król and his men come back to the line with a prisoner who will not stop praying. The intelligence officer rubs his hands.\nWeeks will pass like this. Until, on the night of the ninth to the tenth of December, the siege is finally broken. At half past five in the morning a Polish captain plants the white and red flag on top of Ras el Madauar. Król watches it fly from below, rifle in hand, and for the first time in months he laughs.",
+    "zh": "敌军巡逻队在交叉火力下溃散了。天亮时，克鲁尔和他的人带着一个不停祈祷的俘虏回到防线。情报军官高兴得直搓手。\n这样的日子还要过好几个星期。直到十二月九日夜里到十日，包围终于被打破了。早上五点半，一名波兰上尉把白红两色的国旗插上了拉斯马道尔高地的顶上。克鲁尔握着步枪，在下面看着它飘扬，几个月来第一次笑了。"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "pl_anders_2",
+   "nombre": {
+    "es": "La carga de los carriers",
+    "en": "The Carrier Charge",
+    "zh": "通用运输车的冲锋"
+   },
+   "plantilla": "asalto",
+   "mapa": "h_gazala",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_gazala",
+    "orden": 150,
+    "nombre": "Gazala",
+    "descripcion": "Del 15 al 17 de diciembre de 1941. La Brigada de los Cárpatos ataca las cotas fortificadas de la línea de Gazala; en la cota 183, los Universal Carrier cargan como caballería sobre orugas.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "desierto",
+    "paisaje": "",
+    "tamano": 1400,
+    "semilla": 5659,
+    "relieve": 0.3,
+    "num_banderas": 5,
+    "num_pueblos": 1,
+    "vegetacion": 0.05,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Ain el-Gazala",
+     "La cota 183",
+     "La cota 187",
+     "La Via Balbia",
+     "El wadi de aproximación"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Italia",
+      "nacion": "italia"
+     },
+     "B": {
+      "nombre": "Polonia",
+      "nacion": "polonia_oeste"
+     }
+    },
+    "nombres_pueblos": [
+     "Ain el-Gazala"
+    ],
+    "aniversario": "1941-12-15",
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "La cota 183",
+      "nombre": "La cota 183",
+      "texto": "El 16 de diciembre de 1941, los polacos tomaron esta cota con apoyo de los Universal Carrier. Dentro, el motor no dejaba oír nada, y las órdenes se daban con gestos y golpes en el hombro."
+     }
+    ]
+   },
+   "equipo_jugador": "B",
+   "dificultad": "normal",
+   "bots": {
+    "B": 12,
+    "A": 14
+   },
+   "tickets": {
+    "B": 150,
+    "A": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "capturar",
+     "bandera": 3
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 2
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 1
+    },
+    {
+     "tipo": "defender",
+     "bandera": 1,
+     "segundos": 90
+    }
+   ],
+   "semilla": 43002,
+   "briefing": {
+    "es": "Gazala, 16 de diciembre de 1941. Tras levantar el cerco de Tobruk, la Brigada de los Cárpatos ataca la línea italo-alemana de Gazala. Toma la carretera de la costa y la cota 187, rechaza el contraataque de los bersaglieri de la división Trento y, con el apoyo de los Universal Carrier, asalta la cota 183 y aguanta en ella.",
+    "en": "Gazala, 16 December 1941. With the siege of Tobruk lifted, the Carpathian Brigade attacks the Italian and German line at Gazala. Take the coast road and Hill 187, beat off the counter-attack by the Bersaglieri of the Trento Division and, with the Universal Carriers in support, storm Hill 183 and hold it.",
+    "zh": "加扎拉，1941年12月16日。解除托布鲁克之围后，喀尔巴阡步兵旅进攻意德两军的加扎拉防线。夺取沿海公路和187高地，击退特伦托师贝尔萨利埃里狙击兵的反击，然后在通用运输车的支援下，强攻183高地并坚守在那里。"
+   },
+   "hora": "dia",
+   "clima": "viento",
+   "capitulo": {
+    "es": "Capítulo 2",
+    "en": "Chapter 2",
+    "zh": "第二章"
+   },
+   "narracion_inicio": {
+    "es": "Dieciséis de diciembre. Sopla un viento frío del norte, y el polvo se levanta en remolinos sobre la llanura de piedra. Delante, a lo lejos, dos lomas casi iguales: la cota 187 y la cota 183. Los italianos las han llenado de búnkeres, nidos de ametralladora y cañones antitanque.\nZbigniew Król está tumbado con su sección detrás de un montón de piedras. Han llegado a la 187, y ahora llega el contraataque. Se oyen cornetas y un grito de muchas gargantas. Son los bersaglieri del séptimo regimiento, los de las plumas en el casco. Vienen corriendo, como siempre.\n«¡Ognia!» Fuego. Las Bren tabletean, los fusiles Lee-Enfield restallan. Los bersaglieri caen, se levantan, vuelven a caer, y por fin se retiran.\nEntonces llega un rugido de motores por detrás. Los Universal Carrier, pequeños, abiertos, con una ametralladora en la proa, avanzan en línea como un escuadrón de caballería. Dentro, el ruido es tan fuerte que no se oye ni una palabra. El jefe da las órdenes con la mano y con golpes en el hombro del conductor.\nKról sube al último carrier de la fila. Alguien le golpea el casco. Adelante.",
+    "en": "The sixteenth of December. A cold wind blows from the north, and dust spins in eddies over the stony plain. Ahead in the distance are two almost identical rises: Hill 187 and Hill 183. The Italians have filled them with bunkers, machine-gun nests and anti-tank guns.\nZbigniew Król lies with his section behind a pile of stones. They have reached 187, and now the counter-attack is coming. Bugles sound, and a shout from many throats. It is the Bersaglieri of the 7th Regiment, the ones with feathers on their helmets. They come at the run, as they always do.\n“Ognia!” Fire. The Brens chatter, the Lee-Enfields crack. The Bersaglieri fall, get up, fall again, and at last pull back.\nThen engines roar behind them. The Universal Carriers, small and open, a machine gun in the bow, advance in line like a cavalry squadron. Inside, the noise is so loud no one can hear a word. The commander gives orders with his hand and with taps on the driver's shoulder.\nKról climbs into the last carrier in the line. Someone thumps his helmet. Forward.",
+    "zh": "十二月十六日。北方刮来冷风，尘土在石头平原上卷成一个个旋涡。前方远处，是两座几乎一模一样的小山：187高地和183高地。意大利人在上面布满了碉堡、机枪巢和反坦克炮。\n兹比格涅夫·克鲁尔和他的班趴在一堆石头后面。他们已经拿下了187高地，现在反击来了。传来军号声，还有许多人齐声的呐喊。那是第七团的贝尔萨利埃里狙击兵，头盔上插着羽毛。他们一路跑着冲过来，一向如此。\n“Ognia！”开火。布伦机枪哒哒作响，李-恩菲尔德步枪噼啪地打。贝尔萨利埃里狙击兵倒下，爬起来，又倒下，终于退了回去。\n这时，身后传来发动机的轰鸣。通用运输车，小小的，敞着顶，车头架着一挺机枪，排成一线前进，像一个骑兵中队。车里吵得连一句话都听不见。车长用手势下令，用拍司机肩膀来指挥。\n克鲁尔爬上队列里最后一辆运输车。有人拍了拍他的头盔。前进。"
+   },
+   "narracion_fin": {
+    "es": "La cota 183 cae. De los búnkeres salen italianos con las manos en alto, cientos de ellos, y algunas decenas de alemanes. Los cuentan tres veces y siempre sale un número distinto.\nEsa noche, Król comparte su agua con un prisionero de su edad, un muchacho que le enseña la foto de su novia. No hablan el mismo idioma, pero los dos saben lo que significa una foto doblada mil veces.\nMeses después, en Palestina, la brigada recibe a miles de recién llegados de Rusia. Flacos, enfermos, con la mirada perdida. Entre ellos, un ulano que se llama Antoni.",
+    "en": "Hill 183 falls. Out of the bunkers come Italians with their hands up, hundreds of them, and a few dozen Germans. They are counted three times and the number comes out different every time.\nThat night Król shares his water with a prisoner his own age, a lad who shows him a photo of his girl. They do not speak the same language, but both know what a photo folded a thousand times means.\nMonths later, in Palestine, the brigade takes in thousands of new arrivals from Russia. Thin, sick, staring into nowhere. Among them is an uhlan called Antoni.",
+    "zh": "183高地拿下了。意大利人举着双手从碉堡里走出来，有好几百人，还有几十个德国人。俘虏数了三遍，每次数出来的都不一样。\n那天夜里，克鲁尔把水分给一个和他同龄的俘虏，那是个小伙子，给他看自己女朋友的照片。他们语言不通，可两个人都明白，一张折了上千次的照片意味着什么。\n几个月后，在巴勒斯坦，旅里迎来了成千上万刚从俄国来的人。他们瘦弱，生着病，眼神空洞。其中有一个枪骑兵，名叫安东尼。"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "pl_anders_3",
+   "nombre": {
+    "es": "Góra Ofiarna",
+    "en": "Góra Ofiarna",
+    "zh": "牺牲之山"
+   },
+   "plantilla": "supervivencia",
+   "mapa": "h_cassino",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_cassino",
+    "orden": 119,
+    "nombre": "Monte Cassino",
+    "descripcion": "Invierno y primavera de 1944. La abadía en lo alto, el pueblo en ruinas y el río Rápido: cuatro batallas para abrir el camino a Roma.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "montana",
+    "tamano": 1400,
+    "semilla": 6802,
+    "relieve": 0.9,
+    "num_banderas": 6,
+    "num_pueblos": 2,
+    "vegetacion": 0.3,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "El río Rápido",
+     "Cassino",
+     "La cota 593",
+     "La Colina del Calvario",
+     "La cota del Monasterio",
+     "La abadía"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Polonia",
+      "nacion": "polonia_oeste"
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania"
+     }
+    },
+    "nombres_pueblos": [
+     "Cassino",
+     "Caira"
+    ],
+    "nombre_volcan": "Monte Cassino",
+    "aniversario": "1944-01-17",
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "La abadía",
+      "nombre": "Las ruinas de la abadía",
+      "texto": "El monasterio fue bombardeado y sus ruinas se convirtieron en una fortaleza."
+     },
+     {
+      "tipo": "lugar",
+      "cerca": "La cota 593",
+      "nombre": "Góra Ofiarna",
+      "texto": "Los polacos llaman a la cota 593 «Góra Ofiarna», el monte del Sacrificio. La 3.ª División de Fusileros de los Cárpatos luchó por ella del 12 al 17 de mayo de 1944; allí está su monumento."
+     },
+     {
+      "tipo": "lugar",
+      "cerca": "La cota 593",
+      "nombre": "Wojtek, el oso de la 22.ª Compañía",
+      "texto": "Un oso pardo encontrado de cachorro en Irán y alistado como soldado en la 22.ª Compañía de Suministro de Artillería del II Cuerpo polaco. Según contaban sus compañeros, en Monte Cassino ayudaba a cargar cajas de proyectiles.",
+      "sonido": "oso_wojtek"
+     }
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "normal",
+   "bots": {
+    "A": 16,
+    "B": 18
+   },
+   "tickets": {
+    "A": 150,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "sobrevivir",
+     "segundos": 240
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 20
+    }
+   ],
+   "semilla": 43003,
+   "briefing": {
+    "es": "Monte Cassino, 12 de mayo de 1944, a la una de la madrugada. El II Cuerpo polaco ataca el macizo por el norte. El 2.º batallón de los Cárpatos toma la cota 593, a la que los polacos llamarán Góra Ofiarna, el monte del Sacrificio. Aguanta en la cota bajo el fuego de los paracaidistas alemanes, rechaza sus contraataques y abate a todos los que puedas.",
+    "en": "Monte Cassino, 12 May 1944, one in the morning. Polish II Corps attacks the massif from the north. The 2nd Carpathian Battalion takes Hill 593, which the Poles will call Góra Ofiarna, the Hill of Sacrifice. Hold the hill under fire from the German paratroopers, beat back their counter-attacks and cut down as many as you can.",
+    "zh": "卡西诺山，1944年5月12日，凌晨一点。波兰第二军从北面进攻山地。喀尔巴阡第2营夺取593高地，波兰人后来称它为 Góra Ofiarna，也就是“牺牲之山”。在德军伞兵的火力下坚守高地，击退他们的反击，尽可能多地消灭敌人。"
+   },
+   "hora": "noche",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 3",
+    "en": "Chapter 3",
+    "zh": "第三章"
+   },
+   "narracion_inicio": {
+    "es": "Once de mayo, once de la noche. Cientos de cañones aliados disparan a la vez a lo largo de todo el frente. El estruendo no se oye: se siente en el estómago, en los dientes, en las rodillas. El cielo sobre el valle del Liri se vuelve blanco.\nEn la retaguardia, Ryszard Dudek descarga cajas de proyectiles de su camión. A su lado, Wojtek resopla y se balancea sobre las patas traseras. Según contarán después sus compañeros, el oso ayudará a cargar cajas esa noche como uno más.\nMás arriba, en el monte, Zbigniew Król y su sección esperan entre las rocas. No han podido patrullar antes del ataque: el mando británico lo prohibió, para que los alemanes no supieran que había polacos enfrente. Van a atacar a ciegas.\nA la una, la orden. Suben por una ladera de piedra suelta, entre matorrales quemados y restos de batallas anteriores. Los paracaidistas alemanes los esperan en búnkeres excavados en la roca. Las ametralladoras rasgan el aire con un sonido de tela rota. Los morteros silban, y los lanzacohetes mugen como vacas.\nKról llega a la cima con la mitad de sus hombres. La cota 593 es suya. Ahora hay que conservarla.",
+    "en": "The eleventh of May, eleven at night. Hundreds of Allied guns fire at once along the whole front. You do not hear the roar: you feel it in your stomach, your teeth, your knees. The sky over the Liri valley turns white.\nIn the rear, Ryszard Dudek unloads crates of shells from his lorry. Beside him Wojtek huffs and sways on his hind legs. According to what his comrades will later tell, the bear will help carry crates that night like one of them.\nHigher up the mountain, Zbigniew Król and his section wait among the rocks. They were not allowed to patrol before the attack: the British command forbade it, so the Germans would not know there were Poles opposite. They are going in blind.\nAt one o'clock, the order. They climb a slope of loose stone, through burnt scrub and the debris of earlier battles. The German paratroopers wait in bunkers cut into the rock. The machine guns rip the air with a sound like tearing cloth. Mortars whistle, and the rocket launchers moo like cattle.\nKról reaches the top with half his men. Hill 593 is theirs. Now they have to keep it.",
+    "zh": "五月十一日，晚上十一点。数百门盟军火炮在整条战线上同时开火。那轰鸣听不见，却能感觉到：在胃里，在牙齿里，在膝盖里。利里河谷上空一片雪白。\n后方，里沙德·杜德克正从卡车上卸炮弹箱。沃伊泰克在他身旁喷着鼻息，用后腿站着摇来晃去。据战友们后来说，那天夜里，这头熊也像大家一样帮着搬箱子。\n山上更高处，兹比格涅夫·克鲁尔和他的班在岩石间等待。进攻前他们没能侦察：英军指挥部禁止了，好让德国人不知道对面是波兰人。他们要摸黑进攻。\n一点钟，命令下来了。他们爬上碎石山坡，穿过烧焦的灌木和以前战斗留下的残骸。德军伞兵在凿进岩石的碉堡里等着他们。机枪撕裂空气，像布被扯破的声音。迫击炮弹呼啸着落下，火箭炮像牛一样哞哞吼叫。\n克鲁尔带着一半的人爬上了山顶。593高地是他们的了。现在得守住它。"
+   },
+   "narracion_fin": {
+    "es": "Cinco contraataques. Cinco veces suben los paracaidistas por la ladera, y cinco veces los rechazan con granadas, con bayonetas, con piedras. Pero la cota de al lado, la 569, no cae, y desde allí los ametrallan de flanco.\nAl final del día llega la orden de volver a las bases de partida. Bajan cargando a los heridos. Solo la división de Król ha perdido unos setecientos hombres en un día.\nAbajo, en el campamento, Dudek le da un cigarrillo. Wojtek se acerca, lo olfatea y se lo quita de la mano. Król se ríe sin ganas. Dentro de cinco días tendrán que volver a subir.",
+    "en": "Five counter-attacks. Five times the paratroopers come up the slope, and five times they are thrown back with grenades, with bayonets, with stones. But the next hill, 569, does not fall, and from there they are raked with flanking fire.\nAt the end of the day the order comes to return to the start line. They come down carrying the wounded. Król's division alone has lost some seven hundred men in a single day.\nDown in the camp, Dudek gives him a cigarette. Wojtek comes over, sniffs it and takes it out of his hand. Król laughs without meaning it. In five days they will have to climb again.",
+    "zh": "五次反击。伞兵五次冲上山坡，他们五次把敌人打退，用手榴弹，用刺刀，用石头。可是旁边的569高地没有拿下，敌人从那里用机枪侧射他们。\n天黑时，命令下来了：撤回出发阵地。他们背着伤员下山。仅克鲁尔所在的师，一天就损失了大约七百人。\n山下营地里，杜德克递给他一支烟。沃伊泰克凑过来，闻了闻，从他手里把烟抢走了。克鲁尔勉强笑了笑。五天后，他们还得再爬上去。"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "pl_anders_4",
+   "nombre": {
+    "es": "El hejnał",
+    "en": "The Hejnał",
+    "zh": "号角曲 Hejnał"
+   },
+   "plantilla": "rescate",
+   "mapa": "h_cassino",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_cassino",
+    "orden": 119,
+    "nombre": "Monte Cassino",
+    "descripcion": "Invierno y primavera de 1944. La abadía en lo alto, el pueblo en ruinas y el río Rápido: cuatro batallas para abrir el camino a Roma.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "montana",
+    "tamano": 1400,
+    "semilla": 6802,
+    "relieve": 0.9,
+    "num_banderas": 6,
+    "num_pueblos": 2,
+    "vegetacion": 0.3,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "El río Rápido",
+     "Cassino",
+     "La cota 593",
+     "La Colina del Calvario",
+     "La cota del Monasterio",
+     "La abadía"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Polonia",
+      "nacion": "polonia_oeste"
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania"
+     }
+    },
+    "nombres_pueblos": [
+     "Cassino",
+     "Caira"
+    ],
+    "nombre_volcan": "Monte Cassino",
+    "aniversario": "1944-01-17",
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "La abadía",
+      "nombre": "Las ruinas de la abadía",
+      "texto": "El monasterio fue bombardeado y sus ruinas se convirtieron en una fortaleza."
+     },
+     {
+      "tipo": "lugar",
+      "cerca": "La cota 593",
+      "nombre": "Góra Ofiarna",
+      "texto": "Los polacos llaman a la cota 593 «Góra Ofiarna», el monte del Sacrificio. La 3.ª División de Fusileros de los Cárpatos luchó por ella del 12 al 17 de mayo de 1944; allí está su monumento."
+     },
+     {
+      "tipo": "lugar",
+      "cerca": "La cota 593",
+      "nombre": "Wojtek, el oso de la 22.ª Compañía",
+      "texto": "Un oso pardo encontrado de cachorro en Irán y alistado como soldado en la 22.ª Compañía de Suministro de Artillería del II Cuerpo polaco. Según contaban sus compañeros, en Monte Cassino ayudaba a cargar cajas de proyectiles.",
+      "sonido": "oso_wojtek"
+     }
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "dificil",
+   "bots": {
+    "A": 3,
+    "B": 12
+   },
+   "tickets": {
+    "A": 112,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "sigilo",
+     "bandera": 3,
+     "radio": 30
+    },
+    {
+     "tipo": "rescatar",
+     "bandera": 5,
+     "nombre_objetivo": {
+      "es": "los heridos alemanes de la abadía",
+      "en": "the German wounded in the abbey",
+      "zh": "修道院里的德军伤员"
+     },
+     "radio": 35
+    }
+   ],
+   "semilla": 43004,
+   "sigilo": true,
+   "guardias": true,
+   "alarma": "refuerzos",
+   "refuerzos": 6,
+   "hora": "dia",
+   "clase_recomendada": "comando",
+   "briefing": {
+    "es": "Monte Cassino, 18 de mayo de 1944, por la mañana. Tras el segundo asalto a la cota 593 y al Colle Sant'Angelo, los paracaidistas alemanes han abandonado el monasterio durante la noche. Con la patrulla del 12.º de Ulanos de Podolia, cruza sin ser visto hasta la Colina del Calvario, entra en las ruinas de la abadía, toma prisioneros a los heridos alemanes que se han quedado dentro y tráelos a nuestras líneas. Puede quedar algún enemigo: muévete despacio y en silencio.",
+    "en": "Monte Cassino, the morning of 18 May 1944. After the second assault on Hill 593 and Colle Sant'Angelo, the German paratroopers have abandoned the monastery during the night. With the patrol of the 12th Podolian Uhlans, cross unseen to Calvary Hill, enter the ruins of the abbey, take the German wounded left inside as prisoners and bring them back to our lines. Some enemies may remain: move slowly and quietly.",
+    "zh": "卡西诺山，1944年5月18日上午。在对593高地和圣安杰洛山的第二次突击之后，德军伞兵已在夜里放弃了修道院。随第12波多利亚枪骑兵团的巡逻队，不被发现地越过卡尔瓦里奥山，进入修道院废墟，俘虏留在里面的德军伤员，把他们带回我方防线。可能还有零星敌人：慢慢移动，保持安静。"
+   },
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 4",
+    "en": "Chapter 4",
+    "zh": "第四章"
+   },
+   "narracion_inicio": {
+    "es": "Diecisiete de mayo. El segundo asalto dura todo el día. Los polacos recuperan la cota 593 y suben al Colle Sant'Angelo, pero los paracaidistas contraatacan una y otra vez, y por un momento parece que todo se hunde. Entonces, entre el humo, un sargento empieza a cantar el himno nacional. Otro se le une, y otro. Los hombres que retrocedían se dan la vuelta. La línea aguanta.\nEsa noche llegan noticias del valle: los británicos y los franceses han rodeado el monte por abajo. Al amanecer del dieciocho, el monasterio está en silencio.\nAntoni Kwiatkowski forma parte de una pequeña patrulla del 12.º de Ulanos de Podolia, al mando de un subteniente. Tienen que entrar en las ruinas y ver qué queda. Delante hay un campo de minas de unos trescientos metros. Nadie sabe si los alemanes se han ido de verdad.\nAntoni mira dónde pisa el hombre de delante y pone la bota exactamente en el mismo sitio. El sol calienta la piedra. Huele a muerte, a tomillo y a polvo de cal. No se oye un solo disparo.\nArriba, los muros de la abadía, rotos, enormes, parecen esperar.",
+    "en": "The seventeenth of May. The second assault lasts all day. The Poles retake Hill 593 and climb onto Colle Sant'Angelo, but the paratroopers counter-attack again and again, and for a moment everything seems to be collapsing. Then, through the smoke, a sergeant starts singing the national anthem. Another joins him, and another. Men who were falling back turn round. The line holds.\nThat night news comes up from the valley: the British and the French have outflanked the mountain below. At dawn on the eighteenth the monastery is silent.\nAntoni Kwiatkowski is part of a small patrol of the 12th Podolian Uhlans, led by a second lieutenant. They must enter the ruins and see what is left. Ahead lies a minefield some three hundred metres long. Nobody knows whether the Germans have really gone.\nAntoni watches where the man in front treads and puts his boot in exactly the same place. The sun warms the stone. It smells of death, thyme and lime dust. Not a single shot is heard.\nAbove them the abbey walls, broken and enormous, seem to be waiting.",
+    "zh": "五月十七日。第二次突击打了一整天。波兰人夺回了593高地，攻上了圣安杰洛山，可是伞兵一次又一次反击，有那么一阵，一切似乎都要崩溃了。这时，在硝烟中，一名军士唱起了国歌。又一个人跟着唱，接着又是一个。正在后退的人们转过身来。防线守住了。\n那天夜里，山谷里传来消息：英国人和法国人已经从山下包围了这座山。十八日天亮时，修道院一片寂静。\n安东尼·克维亚特科夫斯基是第12波多利亚枪骑兵团一支小巡逻队的成员，由一名少尉带领。他们要进入废墟，看看还剩下什么。前面是一片大约三百米宽的雷区。没人知道德国人是不是真的走了。\n安东尼盯着前面那个人的落脚处，把靴子踩在一模一样的地方。太阳晒热了石头。空气里是死亡、百里香和石灰粉尘的气味。听不到一声枪响。\n上方，修道院的残墙破碎而巨大，仿佛在等待着。"
+   },
+   "narracion_fin": {
+    "es": "Dentro de las ruinas no hay combate. Hay dieciséis alemanes heridos y tres sanitarios que los cuidan, y que levantan las manos sin decir nada. Un cabo de la patrulla cose allí mismo un banderín con trozos de tela, y lo cuelgan de los escombros. Después sube la bandera polaca, que un sargento llevaba en el macuto.\nA mediodía, un trompeta sube a lo más alto de las ruinas y toca el hejnał, el toque de la torre de Santa María de Cracovia. Las notas bajan por el monte, sobre las tumbas recientes. Y se cortan de golpe en mitad de una nota, como se cortan desde hace siglos en recuerdo del trompetero que, según la leyenda, murió tocando.\nAntoni llora sin vergüenza. A su lado, nadie le mira.",
+    "en": "Inside the ruins there is no fighting. There are sixteen wounded Germans and three medics caring for them, who raise their hands without a word. A corporal of the patrol sews a pennant from scraps of cloth on the spot, and they hang it from the rubble. Then the Polish flag goes up, which a sergeant had been carrying in his pack.\nAt noon a trumpeter climbs to the highest point of the ruins and plays the hejnał, the call from St Mary's tower in Kraków. The notes roll down the mountain, over the fresh graves. And they break off suddenly in the middle of a note, as they have for centuries, in memory of the trumpeter who, the legend says, died playing.\nAntoni weeps without shame. Beside him, nobody looks.",
+    "zh": "废墟里没有战斗。只有十六个德军伤员和照料他们的三名卫生员，他们一言不发地举起了手。巡逻队的一名下士就地用碎布缝了一面小旗，挂在瓦砾上。随后升起了波兰国旗，那是一名军士装在背包里带来的。\n中午，一名号手登上废墟的最高处，吹响了 hejnał，那是克拉科夫圣母教堂塔楼上的号角曲。号声沿着山坡飘下，飘过新坟。然后在一个音的中间戛然而止，几百年来一直如此，为了纪念那位号手，据传说，他就是在吹号时死去的。\n安东尼毫不掩饰地哭了。身边没有人看他。"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "pl_anders_5",
+   "nombre": {
+    "es": "La línea Senger",
+    "en": "The Senger Line",
+    "zh": "森格防线"
+   },
+   "plantilla": "cazacarros",
+   "mapa": "h_piedimonte",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_piedimonte",
+    "orden": 151,
+    "nombre": "Piedimonte San Germano",
+    "descripcion": "Del 20 al 25 de mayo de 1944. En la línea Senger, detrás de Monte Cassino, un pueblo de piedra en la ladera con búnkeres y torretas de carro enterradas domina la Via Casilina.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "montana",
+    "tamano": 1300,
+    "semilla": 10293,
+    "relieve": 0.85,
+    "num_banderas": 6,
+    "num_pueblos": 2,
+    "vegetacion": 0.4,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "La Via Casilina",
+     "Villa Santa Lucia",
+     "Piedimonte San Germano",
+     "La iglesia del pueblo alto",
+     "Passo Corno",
+     "Monte Cairo"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Polonia",
+      "nacion": "polonia_oeste"
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania"
+     }
+    },
+    "nombres_pueblos": [
+     "Piedimonte San Germano",
+     "Villa Santa Lucia"
+    ],
+    "nombre_volcan": "Monte Cairo",
+    "aniversario": "1944-05-20",
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "Villa Santa Lucia",
+      "nombre": "El camino de los dieciséis carros",
+      "texto": "El 20 de mayo de 1944, un grupo de dieciséis carros polacos subió por aquí hacia Piedimonte sin infantería ni reconocimiento. Cuando Piedimonte cayó, solo uno seguía en servicio."
+     }
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "normal",
+   "bots": {
+    "A": 14,
+    "B": 16
+   },
+   "tickets": {
+    "A": 150,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "destruir_vehiculos",
+     "cantidad": 3
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 1
+    }
+   ],
+   "semilla": 43005,
+   "briefing": {
+    "es": "Piedimonte San Germano, del 20 al 25 de mayo de 1944. Detrás de Monte Cassino, los alemanes se han hecho fuertes en la línea Senger, con búnkeres, nidos de ametralladora y torretas de carro enterradas. Con los carros del 6.º Regimiento Acorazado «Niños de Lwów», destruye los blindados enemigos y toma Villa Santa Lucia, a las puertas del pueblo.",
+    "en": "Piedimonte San Germano, 20 to 25 May 1944. Behind Monte Cassino the Germans have dug in on the Senger Line, with bunkers, machine-gun nests and buried tank turrets. With the tanks of the 6th Armoured Regiment, the “Children of Lwów”, destroy the enemy armour and take Villa Santa Lucia, at the gates of the town.",
+    "zh": "皮耶迪蒙特圣杰尔马诺，1944年5月20日至25日。在卡西诺山后面，德国人据守森格防线，那里有碉堡、机枪巢和埋入地下的坦克炮塔。与第6装甲团“利沃夫之子”的坦克一起，摧毁敌军装甲车辆，夺取镇口的维拉圣卢西亚。"
+   },
+   "hora": "dia",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 5",
+    "en": "Chapter 5",
+    "zh": "第五章"
+   },
+   "narracion_inicio": {
+    "es": "Veinte de mayo. Desde la Via Casilina, en el valle, Piedimonte San Germano parece un belén: casas de piedra amontonadas en la ladera, una iglesia arriba y el Monte Cairo detrás. Pero en cada casa hay un nido de ametralladora, y entre las casas, torretas de carro enterradas en hormigón que apuntan al valle.\nLos Sherman del sexto regimiento, el de los Niños de Lwów, arrancan uno tras otro. El ruido de los motores llena el valle y hace volar a las golondrinas.\nZbigniew Król va a pie junto a ellos con su sección. No le gusta. Sabe que los carros sin infantería son ataúdes, y que la infantería sin carros es carne. Juntos, quizá, tengan una oportunidad.\nMás arriba, los ulanos de Poznań suben hacia el Monte Cairo y el Passo Corno por sendas de cabras, con mulas cargadas de munición.\nUn proyectil antitanque pasa silbando y rebota en una piedra con un sonido de campana. El primer Sherman se detiene, humeando. La escotilla se abre. «¡Sanitario!»\nKról se agacha detrás de un muro. «Que alguien encuentre de dónde dispara ese cañón.»",
+    "en": "The twentieth of May. From the Via Casilina in the valley, Piedimonte San Germano looks like a nativity scene: stone houses piled on the hillside, a church at the top and Monte Cairo behind. But in every house there is a machine-gun nest, and between the houses, tank turrets set in concrete pointing at the valley.\nThe Shermans of the 6th Regiment, the Children of Lwów, start up one after another. The roar of their engines fills the valley and sends the swallows flying.\nZbigniew Król goes on foot beside them with his section. He does not like it. He knows tanks without infantry are coffins, and infantry without tanks is meat. Together, perhaps, they stand a chance.\nHigher up, the Poznań uhlans climb towards Monte Cairo and Passo Corno along goat tracks, with mules loaded with ammunition.\nAn anti-tank round whistles past and glances off a rock with a sound like a bell. The first Sherman stops, smoking. The hatch opens. “Medic!”\nKról crouches behind a wall. “Somebody find where that gun is firing from.”",
+    "zh": "五月二十日。从山谷里的卡西利纳大道望去，皮耶迪蒙特圣杰尔马诺像一座圣诞马槽模型：石头房子挤在山坡上，上面是一座教堂，后面是卡伊罗山。可是每座房子里都有一个机枪巢，房子之间，还有浇筑在混凝土里的坦克炮塔，对准山谷。\n第六团，也就是“利沃夫之子”团的谢尔曼坦克，一辆接一辆地发动。发动机的轰鸣灌满山谷，惊飞了燕子。\n兹比格涅夫·克鲁尔带着他的班，步行跟在坦克旁边。他不喜欢这样。他知道，没有步兵的坦克是棺材，没有坦克的步兵是活靶子。两者在一起，也许还有机会。\n山上更高处，波兹南枪骑兵正赶着驮满弹药的骡子，沿着山羊走的小路爬向卡伊罗山和科尔诺山口。\n一发反坦克炮弹呼啸而过，打在石头上弹开，发出敲钟一样的声音。第一辆谢尔曼停了下来，冒着烟。舱盖打开了。“卫生员！”\n克鲁尔蹲到一堵墙后面。“谁去找找那门炮是从哪儿打的。”"
+   },
+   "narracion_fin": {
+    "es": "Piedimonte cae a finales de mayo, después de días de combate casa por casa. De los dieciséis carros que subieron el primer día sin apoyo, solo uno seguía en servicio cuando cayó el pueblo.\nEn Monte Cassino y Piedimonte, el II Cuerpo ha perdido más de novecientos muertos y casi tres mil heridos. Los entierran en el valle, en un cementerio que irá creciendo ladera arriba.\nKról escribe sus nombres en un cuaderno. Cuando acaba la página, pasa a la siguiente.",
+    "en": "Piedimonte falls at the end of May, after days of house-to-house fighting. Of the sixteen tanks that went up unsupported on the first day, only one was still running when the town fell.\nAt Monte Cassino and Piedimonte, II Corps has lost more than nine hundred dead and nearly three thousand wounded. They are buried in the valley, in a cemetery that will grow up the hillside.\nKról writes their names in a notebook. When he reaches the end of the page, he turns to the next.",
+    "zh": "经过几天逐屋争夺，皮耶迪蒙特在五月底陷落。第一天在没有支援的情况下冲上去的十六辆坦克，到镇子陷落时，只剩一辆还能作战。\n在卡西诺山和皮耶迪蒙特，第二军阵亡九百多人，负伤近三千人。他们被安葬在山谷里，那座公墓会顺着山坡一点点向上扩展。\n克鲁尔把他们的名字写在一个本子上。写满一页，就翻到下一页。"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "pl_anders_6",
+   "nombre": {
+    "es": "El puerto de Ancona",
+    "en": "The Port of Ancona",
+    "zh": "安科纳港"
+   },
+   "plantilla": "infiltracion",
+   "mapa": "h_ancona",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_ancona",
+    "orden": 152,
+    "nombre": "Ancona",
+    "descripcion": "17 y 18 de julio de 1944. La única operación independiente del II Cuerpo polaco: los blindados flanquean por Monte della Crescia, cortan la costa en Chiaravalle y entran en el puerto.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "costa",
+    "paisaje": "",
+    "tamano": 1500,
+    "semilla": 5676,
+    "relieve": 0.5,
+    "num_banderas": 7,
+    "num_pueblos": 5,
+    "vegetacion": 0.4,
+    "aviacion": true,
+    "armada": true,
+    "blindados": true,
+    "nombres_banderas": [
+     "Castelfidardo",
+     "Osimo",
+     "Monte della Crescia",
+     "Offagna",
+     "Chiaravalle",
+     "Torrette",
+     "El puerto de Ancona"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Polonia",
+      "nacion": "polonia_oeste"
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania"
+     }
+    },
+    "nombres_pueblos": [
+     "Castelfidardo",
+     "Osimo",
+     "Offagna",
+     "Chiaravalle",
+     "Ancona"
+    ],
+    "aniversario": "1944-07-17",
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "Castelfidardo",
+      "nombre": "El camino de Loreto",
+      "texto": "Cerca de aquí, en Loreto, soldados de la 3.ª División de los Cárpatos apagaron el incendio de la basílica tras un bombardeo alemán. En Loreto está el cementerio militar polaco de la campaña del Adriático."
+     }
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "normal",
+   "bots": {
+    "A": 16,
+    "B": 18
+   },
+   "tickets": {
+    "A": 150,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "llegar",
+     "zona": "La playa 3",
+     "radio": 30
+    },
+    {
+     "tipo": "destruir",
+     "bandera": 6,
+     "vida": 400,
+     "clase_objetivo": "radar",
+     "nombre_objetivo": {
+      "es": "Los barcos alemanes del puerto",
+      "en": "The German ships in the harbour",
+      "zh": "港里的德国船"
+     }
+    },
+    {
+     "tipo": "sobrevivir",
+     "segundos": 90
+    }
+   ],
+   "semilla": 43006,
+   "briefing": {
+    "es": "Ancona, 17 y 18 de julio de 1944. En su única operación independiente, el II Cuerpo polaco flanquea la defensa alemana por las colinas del interior. Avanza tras las líneas enemigas, llega al puerto antes de que zarpen los barcos que evacúan a la guarnición, destrúyelos y aguanta hasta que lleguen los tuyos.",
+    "en": "Ancona, 17 and 18 July 1944. In its only independent operation, Polish II Corps outflanks the German defence through the inland hills. Push on behind the enemy lines, reach the port before the ships evacuating the garrison can sail, destroy them and hold until your comrades arrive.",
+    "zh": "安科纳，1944年7月17日和18日。在唯一一次独立作战中，波兰第二军从内陆的丘陵迂回德军防线。深入敌后推进，在撤离守军的船只起航之前赶到港口，摧毁它们，并坚守到自己人赶到。"
+   },
+   "hora": "dia",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 6",
+    "en": "Chapter 6",
+    "zh": "第六章"
+   },
+   "narracion_inicio": {
+    "es": "Diecisiete de julio. Calor de verano en el Adriático, chicharras en los olivos y polvo blanco en todos los caminos. Las colinas son de viñas y trigo, y en lo alto de cada una hay un pueblo de ladrillo con su campanario.\nEsta vez los polacos no atacan de frente. Los carros y los ulanos de Poznań suben por el interior, hacia Monte della Crescia, para caer sobre la costa por detrás de los alemanes. Si llegan a Chiaravalle, cortarán la carretera y la guarnición de Ancona quedará encerrada.\nZbigniew Król y su sección van subidos en la parte trasera de los carros, agarrados a lo que pueden. Por la radio de la torreta, una voz repite: «Rápido. No os paréis en los pueblos.»\nLos vecinos salen a las puertas al oír los motores, con miedo, hasta que oyen hablar en polaco. Entonces una mujer corre con una cesta de melocotones y la lanza hacia los soldados.\nDesde la última colina se ve por fin el mar. Y en el puerto, humo de chimeneas. Los alemanes están cargando barcos.",
+    "en": "The seventeenth of July. Adriatic summer heat, cicadas in the olive trees and white dust on every road. The hills are vines and wheat, and on top of each one sits a brick town with its bell tower.\nThis time the Poles are not attacking head-on. The tanks and the Poznań uhlans swing inland, towards Monte della Crescia, to fall on the coast behind the Germans. If they reach Chiaravalle they will cut the road and the Ancona garrison will be trapped.\nZbigniew Król and his section ride on the back decks of the tanks, hanging on to whatever they can. Over the turret radio a voice keeps repeating: “Fast. Don't stop in the villages.”\nPeople come to their doors at the sound of the engines, frightened, until they hear Polish being spoken. Then a woman runs out with a basket of peaches and throws it to the soldiers.\nFrom the last hill they can see the sea at last. And in the port, smoke from funnels. The Germans are loading ships.",
+    "zh": "七月十七日。亚得里亚海边的夏日酷热，橄榄树上蝉鸣不断，每条路上都是白色的尘土。山丘上种着葡萄和小麦，每座山顶上都有一个砖砌的村子，带着钟楼。\n这一次，波兰人不从正面进攻。坦克和波兹南枪骑兵从内陆向克雷夏山爬去，要从德国人背后杀向海岸。如果他们赶到基亚拉瓦莱，就能切断公路，安科纳的守军就会被困住。\n兹比格涅夫·克鲁尔和他的班搭在坦克后部，能抓什么就抓什么。炮塔的电台里，一个声音反复说着：“快。别在村子里停。”\n居民们听到发动机声，害怕地走到门口，直到听见有人说波兰语。这时，一个女人提着一篮桃子跑过来，朝士兵们扔了过去。\n从最后一座山丘上，终于望见了大海。港口里，烟囱冒着烟。德国人正在装船。"
+   },
+   "narracion_fin": {
+    "es": "El dieciocho de julio, a las dos y media de la tarde, los ulanos de los Cárpatos y el 2.º batallón de fusileros entran en Ancona. La brigada acorazada polaca ha hundido tres barcos alemanes que intentaban escapar.\nEl puerto está destrozado, pero funcionará pronto, y por él llegarán los suministros de todo el ejército.\nUnos días antes, en Loreto, soldados polacos habían apagado el incendio de la basílica después de un bombardeo. Król estuvo allí. Todavía tiene las uñas negras de hollín.",
+    "en": "On the eighteenth of July, at half past two in the afternoon, the Carpathian Uhlans and the 2nd Rifle Battalion enter Ancona. The Polish armoured brigade has sunk three German ships trying to escape.\nThe port is wrecked, but it will soon be working, and supplies for the whole army will come through it.\nA few days earlier, at Loreto, Polish soldiers had put out the fire in the basilica after a bombing raid. Król was there. His fingernails are still black with soot.",
+    "zh": "七月十八日下午两点半，喀尔巴阡枪骑兵团和第2步兵营开进了安科纳。波兰装甲旅击沉了三艘企图逃走的德国船。\n港口被破坏得很厉害，但很快就能恢复使用，整个集团军的补给都将从这里运进来。\n几天前，在洛雷托，一次轰炸之后，波兰士兵扑灭了大教堂的大火。克鲁尔当时就在那里。他的指甲里至今还嵌着黑黑的烟灰。"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "pl_anders_7",
+   "nombre": {
+    "es": "Los primeros en Bolonia",
+    "en": "First into Bologna",
+    "zh": "最先进入博洛尼亚"
+   },
+   "plantilla": "asalto",
+   "mapa": "h_bolonia",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_bolonia",
+    "orden": 153,
+    "nombre": "Bolonia",
+    "descripcion": "Del 9 al 21 de abril de 1945. Operación Buckland: los polacos cruzan los diques del Senio y del Santerno, persiguen a los paracaidistas por la llanura del Po y entran los primeros en Bolonia.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "",
+    "tamano": 1700,
+    "semilla": 6665,
+    "relieve": 0.15,
+    "num_banderas": 7,
+    "num_pueblos": 4,
+    "vegetacion": 0.5,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Los diques del Senio",
+     "Castel Bolognese",
+     "El río Santerno",
+     "Imola",
+     "Castel San Pietro Terme",
+     "El río Idice",
+     "Piazza Maggiore"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Polonia",
+      "nacion": "polonia_oeste"
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania"
+     }
+    },
+    "nombres_pueblos": [
+     "Castel Bolognese",
+     "Imola",
+     "Castel San Pietro Terme",
+     "Bolonia"
+    ],
+    "aniversario": "1945-04-09",
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "Piazza Maggiore",
+      "nombre": "La plaza de los liberadores",
+      "texto": "El 21 de abril de 1945, hacia las seis de la mañana, el 9.º Batallón de Fusileros de los Cárpatos entró el primero en Bolonia. La ciudad acuñó después medallas para los liberadores que entraron primero."
+     }
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "dificil",
+   "bots": {
+    "A": 19,
+    "B": 28
+   },
+   "tickets": {
+    "A": 112,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "capturar",
+     "bandera": 1
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 2
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 3
+    },
+    {
+     "tipo": "defender",
+     "bandera": 3,
+     "segundos": 90
+    }
+   ],
+   "semilla": 43007,
+   "briefing": {
+    "es": "Río Senio, 9 de abril de 1945. Última ofensiva en Italia. Tras los diques del Senio esperan los paracaidistas alemanes, al mando del mismo general que los mandaba en Monte Cassino. Cruza los diques, toma Castel Bolognese, pasa el Santerno y llega a Imola; aguanta allí el contraataque. Delante queda Bolonia.",
+    "en": "The Senio river, 9 April 1945. The last offensive in Italy. Behind the Senio dykes wait German paratroopers, under the same general who commanded them at Monte Cassino. Cross the dykes, take Castel Bolognese, get over the Santerno and reach Imola; hold there against the counter-attack. Bologna lies ahead.",
+    "zh": "塞尼奥河，1945年4月9日。意大利的最后一次攻势。塞尼奥河的河堤后面，德军伞兵在等待，指挥他们的正是在卡西诺山指挥他们的那位将军。越过河堤，夺取卡斯特尔博洛涅塞，渡过圣特尔诺河，抵达伊莫拉，在那里顶住反击。前方就是博洛尼亚。"
+   },
+   "hora": "atardecer",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 7",
+    "en": "Chapter 7",
+    "zh": "第七章"
+   },
+   "narracion_inicio": {
+    "es": "Nueve de abril de mil novecientos cuarenta y cinco. La primavera ha llegado a la llanura del Po. Los almendros están en flor y las ranas cantan en los canales. Delante, los diques del Senio, altos como casas, excavados por los alemanes como un hormiguero.\nPor la tarde empiezan los bombarderos aliados. Pasan por encima en oleadas, y el suelo tiembla. Pero algunas bombas caen demasiado cerca: sobre las trincheras polacas. Gritos, humo, nombres que se llaman y no contestan.\nZbigniew Król se levanta del barro, aturdido. A su lado, un muchacho de su sección no se levanta.\nDespués, la artillería. Y después, los lanzallamas, que escupen fuego contra el dique con un rugido de horno. El aire huele a gasolina quemada.\n«Naprzód!» Król sube por el dique con los demás, cruza el agua helada del Senio y vuelve a subir. Al otro lado están los paracaidistas alemanes. Los mismos de Cassino, dicen. El mismo general.\nEs la última batalla. Todos lo saben. Nadie quiere ser el último en morir.",
+    "en": "The ninth of April, nineteen forty-five. Spring has come to the Po plain. The almond trees are in blossom and frogs sing in the canals. Ahead are the Senio dykes, high as houses, burrowed through by the Germans like an anthill.\nIn the afternoon the Allied bombers begin. They pass overhead in waves and the ground shakes. But some bombs fall too close: onto the Polish trenches. Screams, smoke, names called out that do not answer.\nZbigniew Król gets up out of the mud, dazed. Beside him a lad from his section does not get up.\nThen the artillery. And then the flamethrowers, spitting fire at the dyke with the roar of a furnace. The air smells of burnt petrol.\n“Naprzód!” Król climbs the dyke with the others, crosses the icy water of the Senio and climbs again. On the other side are the German paratroopers. The same ones as at Cassino, they say. The same general.\nIt is the last battle. Everyone knows it. Nobody wants to be the last to die.",
+    "zh": "一九四五年四月九日。春天来到了波河平原。杏树开了花，青蛙在水渠里鸣叫。前方是塞尼奥河的河堤，有房子那么高，被德国人挖得像个蚁穴。\n下午，盟军轰炸机开始出动。它们一波接一波从头顶飞过，大地在颤抖。可是有些炸弹落得太近了：落在了波兰人的战壕上。喊叫声，硝烟，有人一遍遍喊着名字，却没人应答。\n兹比格涅夫·克鲁尔从泥里爬起来，头昏脑涨。他身边，班里的一个小伙子没有起来。\n接着是炮击。再接着是火焰喷射器，像炉膛一样咆哮着向河堤喷火。空气里是烧焦汽油的味道。\n“Naprzód！”前进！克鲁尔和大家一起爬上河堤，蹚过冰冷的塞尼奥河水，又爬了上去。对岸就是德军伞兵。听说就是卡西诺的那些人。同一个将军。\n这是最后一战。人人都知道。谁也不想做最后一个死去的人。"
+   },
+   "narracion_fin": {
+    "es": "Imola cae el catorce. Castel San Pietro, el diecisiete. El veinte cruzan el Idice. Y el veintiuno de abril, hacia las seis de la mañana, el 9.º Batallón de Fusileros de los Cárpatos entra el primero en Bolonia y cuelga la bandera polaca.\nKról llega poco después, a pie, con las botas rotas. La plaza está llena de gente que grita, que llora, que aplaude. Alguien toca una campana. Alguien le pone una flor en el cañón del fusil.\nSe sienta en las escaleras de una iglesia y cierra los ojos. Ha caminado desde los Cárpatos hasta aquí. Y todavía no sabe que no podrá volver a casa.",
+    "en": "Imola falls on the fourteenth. Castel San Pietro on the seventeenth. On the twentieth they cross the Idice. And on the twenty-first of April, at around six in the morning, the 9th Carpathian Rifle Battalion is the first into Bologna and raises the Polish flag.\nKról arrives soon after, on foot, his boots in pieces. The square is full of people shouting, crying, applauding. Someone rings a bell. Someone puts a flower in the muzzle of his rifle.\nHe sits on the steps of a church and closes his eyes. He has walked all the way here from the Carpathians. And he does not yet know he will never be able to go home.",
+    "zh": "伊莫拉在十四日陷落。卡斯特尔圣彼得罗，十七日。二十日，他们渡过伊迪切河。四月二十一日早上六点左右，喀尔巴阡第九步兵营第一个开进博洛尼亚，挂起了波兰国旗。\n不久之后，克鲁尔也到了，步行而来，靴子已经破了。广场上挤满了人，有人喊，有人哭，有人鼓掌。有人敲响了一口钟。有人在他的枪管里插了一朵花。\n他坐在一座教堂的台阶上，闭上了眼睛。他从喀尔巴阡山一路走到了这里。可他还不知道，自己再也回不了家了。"
+   }
+  }
+ ]
+}

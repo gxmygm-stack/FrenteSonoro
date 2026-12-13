@@ -25,16 +25,15 @@ def _leer(nombre: str) -> dict:
 # ------------------------------------------------------------------ glosario
 def glosario() -> list[dict]:
 	"""Los términos en el idioma del juego, por orden alfabético: [{"id", "termino", "definicion", "ejemplo"}]."""
-	from ..nucleo.i18n import actual
+	from ..nucleo.i18n import actual, cadena
 	idioma = actual()
 	out = []
 	from . import datos as _datos                      # 1.4.0: los mods pueden añadir términos (datos/glosario.json)
 	for t in _datos._leer("glosario").get("terminos", []):
-		fuente = t.get(idioma) or t.get("es") or {}
-		base = t.get("es") or {}
+		fuentes = [t[c] for c in cadena(idioma) if isinstance(t.get(c), dict)]   # el idioma, el inglés y el español
 		e = {"id": t.get("id", "")}
 		for campo, nombres in CAMPOS.items():
-			e[campo] = next((fuente[n] for n in nombres if fuente.get(n)), "") or next((base[n] for n in nombres if base.get(n)), "")
+			e[campo] = next((f[n] for f in fuentes for n in nombres if f.get(n)), "")
 		if e["termino"]:
 			out.append(e)
 	import unicodedata

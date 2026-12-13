@@ -1,0 +1,1286 @@
+{
+ "formato": 1,
+ "id": "res_63_dias",
+ "orden": 341,
+ "guerra": "segunda_guerra",
+ "nacion": "res_armia_krajowa",
+ "nombre": {
+  "es": "Sesenta y tres días",
+  "en": "Sixty-Three Days",
+  "zh": "六十三天"
+ },
+ "descripcion": {
+  "es": "El levantamiento de Varsovia, del 1 de agosto al 2 de octubre de 1944, con el Ejército Nacional polaco. Un scout del batallón «Zośka», una sanitaria del batallón «Parasol», un viejo técnico de teléfonos y un soldado del Primer Ejército polaco que cruza el Vístula. Siete misiones en Wola, el centro, Krakowskie Przedmieście, Czerniaków y Mokotów: asalto, defensa, sigilo y rescate.",
+  "en": "The Warsaw Uprising, from 1 August to 2 October 1944, with the Polish Home Army. A scout of the «Zośka» battalion, a medic of the «Parasol» battalion, an old telephone engineer and a soldier of the Polish First Army who crosses the Vistula. Seven missions in Wola, the city centre, Krakowskie Przedmieście, Czerniaków and Mokotów: assault, defence, stealth and rescue.",
+  "zh": "华沙起义，1944年8月1日至10月2日，与波兰家乡军并肩作战。“佐希卡”营的一名童子军、“帕拉索尔”营的一名女卫生员、一位年迈的电话技师，以及一名渡过维斯瓦河的波兰第一集团军士兵。七个任务，分布在沃拉、市中心、克拉科夫郊区街、切尔尼亚库夫和莫科托夫：突击、防御、潜行和营救。"
+ },
+ "personajes": [
+  {
+   "id": "malinowski",
+   "nombre": "Piotr «Grom» Malinowski",
+   "descripcion": {
+    "es": "Scout de las Filas Grises en el batallón «Zośka», de diecinueve años. «Grom» quiere decir trueno. Ha estudiado el bachillerato en clases clandestinas y nunca ha disparado contra nadie.",
+    "en": "A nineteen-year-old Grey Ranks scout in the «Zośka» battalion. «Grom» means thunder. He finished school in clandestine classes and has never fired at anyone.",
+    "zh": "“佐希卡”营的灰色军团童子军，十九岁。“格罗姆”的意思是雷。他在地下课堂读完了中学，从来没有向任何人开过枪。"
+   }
+  },
+  {
+   "id": "szymanska",
+   "nombre": "Irena «Kropka» Szymańska",
+   "descripcion": {
+    "es": "Sanitaria del batallón «Parasol», de veintidós años. «Kropka» quiere decir punto: es pequeña y no se para nunca. Más tarde será guía en las alcantarillas.",
+    "en": "A twenty-two-year-old medic of the «Parasol» battalion. «Kropka» means dot: she is small and never stops. Later she becomes a guide in the sewers.",
+    "zh": "“帕拉索尔”营的女卫生员，二十二岁。“克罗普卡”的意思是小圆点：她个子小，从不停下。后来她成为下水道的向导。"
+   }
+  },
+  {
+   "id": "wrobel",
+   "nombre": "Stanisław «Stary» Wróbel",
+   "descripcion": {
+    "es": "Técnico de la compañía de teléfonos, de cincuenta y dos años. «Stary» quiere decir el viejo. Trabajó veinte años en el edificio de la PAST y lo conoce de memoria.",
+    "en": "A fifty-two-year-old engineer at the telephone company. «Stary» means the old man. He worked for twenty years in the PAST building and knows it by heart.",
+    "zh": "电话公司的技师，五十二岁。“斯塔雷”的意思是老头。他在电话公司大楼工作了二十年，对那里了如指掌。"
+   }
+  },
+  {
+   "id": "dudek",
+   "nombre": "Mikołaj Dudek",
+   "descripcion": {
+    "es": "Soldado del noveno regimiento de infantería del Primer Ejército polaco, el que se formó en la Unión Soviética. Tiene veinte años y nunca ha estado en Varsovia.",
+    "en": "A soldier of the 9th Infantry Regiment of the Polish First Army, the army formed in the Soviet Union. He is twenty and has never been to Warsaw.",
+    "zh": "波兰第一集团军第九步兵团的士兵，这支军队是在苏联组建的。他二十岁，从没到过华沙。"
+   }
+  }
+ ],
+ "prologo": {
+  "es": "Escucha. Es la tarde del treinta y uno de julio de mil novecientos cuarenta y cuatro, y Varsovia suena casi como siempre. Chirrían los tranvías en las curvas, ladra un perro en un patio, una radio alemana da noticias que nadie se cree. Pero desde hace días, de noche, llega del este un rumor sordo y lejano. El frente se acerca.\nEn un piso de Wola, Piotr Malinowski, al que sus compañeros de los scouts llaman «Grom», trueno, limpia una pistola Vis envuelta en un trapo con aceite. Tiene diecinueve años y lleva casi cinco aprendiendo a escondidas: clases clandestinas, ejercicios en el bosque, nombres falsos.\nEn un sótano del mismo barrio, Irena Szymańska, «Kropka», cuenta vendas y frascos de yodo para el batallón «Parasol». Los ha conseguido de uno en uno, en farmacias distintas, para no levantar sospechas.\nEn el centro, Stanisław Wróbel, «Stary», el viejo, dibuja de memoria en una hoja de cuaderno los pasillos del edificio de la compañía telefónica, la PAST, donde trabajó veinte años. Ahora está lleno de soldados alemanes.\nPronto llegará la orden. La llaman la hora W. A las cinco de la tarde, en toda la ciudad, miles de personas se atarán al brazo un brazalete blanco y rojo. Tienen muy pocas armas: muchos saldrán a la calle con una pistola, con una granada hecha en un taller clandestino o con las manos vacías.\nNadie sabe todavía que serán sesenta y tres días.",
+  "en": "Listen. It is the evening of the thirty-first of July, nineteen forty-four, and Warsaw sounds almost as it always does. Trams squeal on the bends, a dog barks in a courtyard, a German radio reads out news that nobody believes. But for days now, at night, a dull, distant rumble has been coming from the east. The front is getting closer.\nIn a flat in Wola, Piotr Malinowski, whom his fellow scouts call «Grom», thunder, cleans a Vis pistol wrapped in an oily rag. He is nineteen and has spent almost five years learning in secret: clandestine classes, drills in the forest, false names.\nIn a cellar in the same district, Irena Szymańska, «Kropka», counts bandages and bottles of iodine for the «Parasol» battalion. She got them one at a time, from different chemists, so as not to raise suspicion.\nIn the city centre, Stanisław Wróbel, «Stary», the old man, draws from memory on a page of an exercise book the corridors of the telephone company building, the PAST, where he worked for twenty years. Now it is full of German soldiers.\nThe order will come soon. They call it W-Hour. At five in the afternoon, all over the city, thousands of people will tie a red and white armband round their arm. They have very few weapons: many will go out into the street with a pistol, with a grenade made in a secret workshop, or with empty hands.\nNobody knows yet that it will last sixty-three days.",
+  "zh": "听。这是1944年7月31日的傍晚，华沙听起来几乎和往常一样。电车在弯道上吱吱作响，院子里一条狗在叫，一台德国电台播着没人相信的新闻。但这几天，每到夜里，东方都传来一阵低沉而遥远的轰鸣。前线越来越近了。\n在沃拉的一套公寓里，彼得·马利诺夫斯基，童子军伙伴们叫他“格罗姆”，也就是雷，正在擦一把裹在油布里的维斯手枪。他十九岁，已经偷偷学了将近五年：地下课堂、林中操练、假名字。\n在同一街区的一个地下室里，伊雷娜·希曼斯卡，“克罗普卡”，正在为“帕拉索尔”营清点绷带和碘酒瓶。她是一样一样、在不同的药店里弄来的，免得引起怀疑。\n在市中心，斯坦尼斯瓦夫·弗鲁贝尔，“斯塔雷”，也就是老头，正凭记忆在练习本上画出电话公司大楼的走廊。他在那座大楼里工作了二十年。现在楼里挤满了德国兵。\n命令很快就会下达。人们叫它“W时”。下午五点，全城成千上万的人会在胳膊上系上红白臂章。他们的武器少得可怜：很多人上街时只有一把手枪、一枚地下工坊做的手榴弹，或者两手空空。\n还没有人知道，这一切会持续六十三天。"
+ },
+ "epilogo": {
+  "es": "Tres días después de Mokotów cayó Żoliborz, en el norte. Su jefe, el teniente coronel «Żywiciel», herido, no quería rendirse, pero acató la orden. El dos de octubre de mil novecientos cuarenta y cuatro, en Ożarów, se firmó la capitulación de todo el levantamiento. Esa noche, por primera vez en sesenta y tres días, Varsovia no oyó disparos.\nLos insurgentes salieron de la ciudad como prisioneros de guerra, en columnas, con el brazalete blanco y rojo todavía en el brazo. Habían muerto o desaparecido unos dieciséis mil. Los civiles muertos fueron muchos más: entre ciento cincuenta mil y doscientos mil. Unos setecientos mil vecinos fueron expulsados de la ciudad, y detrás de ellos la ciudad vacía fue destruida casa por casa.\nStanisław Wróbel salió con la columna del centro. Al pasar por la calle Zielna miró la torre de la PAST, negra de humo, y se quitó la gorra. Irena Szymańska iba a su lado, con la bolsa de vendas vacía. Entre los dos caminaba Jurek, cojeando, contando los pasos en voz baja, como ella le había enseñado en las alcantarillas.\nDe Piotr Malinowski, «Grom», nunca supieron con certeza qué fue. Alguien dijo haberlo visto en Mokotów los últimos días, con la misma Vis y el brazalete roto.\nMikołaj Dudek fue de los pocos soldados del Primer Ejército que volvieron de Czerniaków. Cruzó el río de noche, agarrado a una tabla, bajo las bengalas.\nDurante sesenta y tres días, la emisora de los insurgentes, «Błyskawica», abrió sus programas con unas notas de la Warszawianka, una melodía de mil ochocientos treinta y uno, de otro levantamiento. Hoy, cada uno de agosto a las cinco de la tarde, suenan las sirenas y Varsovia entera se detiene un minuto, en silencio, escuchando.",
+  "en": "Three days after Mokotów, Żoliborz in the north fell. Its commander, Lieutenant Colonel «Żywiciel», wounded, did not want to surrender, but he obeyed the order. On the second of October, nineteen forty-four, at Ożarów, the capitulation of the whole Uprising was signed. That night, for the first time in sixty-three days, Warsaw heard no shooting.\nThe insurgents left the city as prisoners of war, in columns, with the red and white armband still on their arm. Some sixteen thousand of them had been killed or were missing. Far more civilians died: between one hundred and fifty and two hundred thousand. Some seven hundred thousand people were driven out of the city, and behind them the empty city was destroyed house by house.\nStanisław Wróbel left with the column from the city centre. As he passed Zielna Street he looked at the PAST tower, black with smoke, and took off his cap. Irena Szymańska walked beside him, her bag of bandages empty. Between them limped Jurek, quietly counting his steps, the way she had taught him in the sewers.\nWhat became of Piotr Malinowski, «Grom», they never knew for certain. Someone said they had seen him in Mokotów in the last days, with the same Vis and a torn armband.\nMikołaj Dudek was one of the few First Army soldiers who came back from Czerniaków. He crossed the river at night, clinging to a plank, under the flares.\nFor sixty-three days the insurgents' radio station, «Błyskawica», opened its broadcasts with a few notes of the Warszawianka, a melody from eighteen thirty-one, from another uprising. Today, every first of August at five in the afternoon, the sirens sound and the whole of Warsaw stands still for a minute, in silence, listening.",
+  "zh": "莫科托夫陷落三天后，北边的若利博尔兹也陷落了。那里的指挥官“日维契尔”中校负了伤，他不想投降，但还是服从了命令。1944年10月2日，在奥扎鲁夫，整个起义的投降书签署了。那天夜里，六十三天来第一次，华沙听不到枪声。\n起义者作为战俘排成纵队走出城市，胳膊上还戴着红白臂章。他们中约有一万六千人阵亡或失踪。死去的平民多得多：十五万到二十万人。约七十万居民被赶出城市，而在他们身后，空城被一栋一栋地摧毁。\n斯坦尼斯瓦夫·弗鲁贝尔随市中心的纵队离开。经过杰尔纳街时，他望了一眼被烟熏黑的电话公司大楼塔楼，摘下了帽子。伊雷娜·希曼斯卡走在他身边，绷带包已经空了。尤雷克一瘸一拐地走在两人中间，小声数着步子，就像她在下水道里教他的那样。\n彼得·马利诺夫斯基，“格罗姆”，后来怎样了，他们始终不能确定。有人说最后那几天在莫科托夫见过他，还是那把维斯手枪，臂章已经撕破。\n米科瓦伊·杜德克是少数从切尔尼亚库夫回来的第一集团军士兵之一。他在夜里抱着一块木板，在照明弹下渡过了河。\n六十三天里，起义者的电台“闪电”每次开播都会奏响几小节《华沙曲》，那是1831年的旋律，来自另一次起义。今天，每年8月1日下午五点，警报响起，整个华沙静止一分钟，默默聆听。"
+ },
+ "misiones": [
+  {
+   "formato": 1,
+   "id": "res_63_dias_1",
+   "nombre": {
+    "es": "Hora W",
+    "en": "W-Hour",
+    "zh": "W时"
+   },
+   "plantilla": "asalto",
+   "mapa": "resistencia_varsovia_wola",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "resistencia_varsovia_wola",
+    "orden": 345,
+    "nombre": "Varsovia: Wola",
+    "descripcion": "Agosto de 1944. Wola, el barrio obrero del oeste, es la puerta por la que llegan los refuerzos alemanes. Aquí combate la agrupación «Radosław», con los batallones de scouts «Zośka» y «Parasol», entre fábricas, cementerios y las ruinas del antiguo gueto.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "ruinas",
+    "tamano": 1000,
+    "semilla": 1944,
+    "relieve": 0.15,
+    "num_banderas": 6,
+    "num_pueblos": 2,
+    "vegetacion": 0.15,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Pałacyk Michlera",
+     "Calle Młynarska",
+     "Cementerio Evangélico",
+     "Calle Okopowa",
+     "Calle Gęsia",
+     "Gęsiówka"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Armia Krajowa",
+      "nacion": "res_armia_krajowa",
+      "vehiculos": {
+       "blindado": "res_barricada",
+       "tanque": ""
+      }
+     },
+     "B": {
+      "nombre": "Fuerzas de ocupación",
+      "nacion": "res_ocupacion",
+      "vehiculos": {
+       "tanque": "stug_iii",
+       "artilleria": "nebelwerfer"
+      }
+     }
+    },
+    "nombres_pueblos": [
+     "Wola",
+     "Muranów"
+    ],
+    "aniversario": "1944-08-05",
+    "tipos_obra": [
+     "barricada_res",
+     "sacos",
+     "nido"
+    ],
+    "clima": {
+     "dinamico": true,
+     "inicial": "despejado",
+     "estados": {
+      "despejado": 3,
+      "humo_incendios": 3,
+      "lluvia": 1
+     }
+    },
+    "zonas": [
+     {
+      "nombre": "Pałacyk Michlera",
+      "descripcion": "El palacete de Michler, en la calle Wolska: una casa señorial con jardín que defendió la primera compañía del batallón «Parasol»."
+     },
+     {
+      "nombre": "Calle Młynarska",
+      "descripcion": "La calle de los cementerios y de la cochera de tranvías, entre muros largos de ladrillo."
+     },
+     {
+      "nombre": "Cementerio Evangélico",
+      "descripcion": "Lápidas, panteones y árboles viejos junto a la calle Młynarska. Entre las tumbas se oye cada paso sobre la grava."
+     },
+     {
+      "nombre": "Calle Okopowa",
+      "descripcion": "La calle larga que separa los cementerios de las ruinas del gueto. Aquí la agrupación «Radosław» capturó dos carros Panther el 2 de agosto."
+     },
+     {
+      "nombre": "Calle Gęsia",
+      "descripcion": "La calle de la Oca, que da nombre al campo: a un lado, el muro y las torres de vigilancia; al otro, montañas de cascotes."
+     },
+     {
+      "nombre": "Gęsiówka",
+      "descripcion": "El campo de concentración de la calle Gęsia, entre muros y alambradas, guardado por unos noventa SS. Dentro trabajan presos judíos traídos de media Europa."
+     },
+     {
+      "nombre": "El antiguo gueto",
+      "x": 640,
+      "y": 640,
+      "radio": 60,
+      "ambiente": "ruinas",
+      "descripcion": "Un desierto de escombros: el gueto que los alemanes arrasaron después del levantamiento judío de 1943. No queda en pie casi ninguna casa y el viento levanta polvo de ladrillo."
+     }
+    ],
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "Calle Okopowa",
+      "nombre": "Donde se capturaron los Panther",
+      "texto": "En esta zona de la calle Okopowa, el 2 de agosto de 1944, la agrupación «Radosław» capturó dos carros Panther. Con ellos se formó el pelotón acorazado de Wacław Micuta «Wacek». Uno, de nombre oficial «Pudel», era para todos «Magda»."
+     }
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "facil",
+   "bots": {
+    "A": 12,
+    "B": 9
+   },
+   "tickets": {
+    "A": 210,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "capturar",
+     "bandera": 1
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 2
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 3
+    },
+    {
+     "tipo": "defender",
+     "bandera": 3,
+     "segundos": 90
+    }
+   ],
+   "semilla": 4201,
+   "briefing": {
+    "es": "Varsovia, uno de agosto de mil novecientos cuarenta y cuatro, la hora W. Con el batallón «Zośka», toma una a una las posiciones de Wola: la calle Młynarska, el Cementerio Evangélico y la calle Okopowa, y aguanta en la última. Tenéis muy pocas armas: no malgastes la munición y avanza a cubierto, de portal en portal.",
+    "en": "Warsaw, the first of August, nineteen forty-four, W-Hour. With the «Zośka» battalion, take the positions in Wola one by one: Młynarska Street, the Evangelical Cemetery and Okopowa Street, and hold the last. You have very few weapons: don't waste ammunition and move under cover, from doorway to doorway.",
+    "zh": "华沙，1944年8月1日，W时。与“佐希卡”营一起，逐一夺取沃拉的阵地：姆维纳尔斯卡街、福音派公墓和奥科波瓦街，并守住最后一处。你们的武器很少：不要浪费弹药，借助掩护，从一个门洞移动到另一个门洞。"
+   },
+   "hora": "dia",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 1",
+    "en": "Chapter 1",
+    "zh": "第一章"
+   },
+   "narracion_inicio": {
+    "es": "Wola, uno de agosto de mil novecientos cuarenta y cuatro. Faltan diez minutos para las cinco de la tarde. En el portal de una casa de vecinos de la calle Okopowa, quince muchachos del batallón «Zośka» esperan apretados, sin hablar. Fuera se oye un tranvía que frena, un carro de caballos sobre los adoquines, una madre que llama a su hijo desde una ventana. Todo parece normal.\nPiotr Malinowski nota el peso de la Vis en el bolsillo del abrigo. Es la única pistola de su sección. Además tienen dos granadas Filipinka y un subfusil Sten que alguien ha traído enrollado en una alfombra. Los demás llevan las manos vacías. El jefe de la sección, un estudiante de Ingeniería al que llaman «Kruk», mira el reloj.\n«Las armas que nos faltan las tienen ellos», susurra. «Si alguien cae, se recoge su arma. El que no tenga, que no se separe del que tiene.»\nDe pronto, en algún sitio, suena un disparo. Luego otro. Luego cien a la vez. Son las cinco. Piotr saca el brazalete blanco y rojo, y le tiemblan tanto las manos que se lo tiene que atar un compañero.",
+    "en": "Wola, the first of August, nineteen forty-four. It is ten minutes to five in the afternoon. In the doorway of a tenement on Okopowa Street, fifteen boys of the «Zośka» battalion wait, packed together, silent. Outside you can hear a tram braking, a horse and cart on the cobbles, a mother calling her son from a window. Everything seems normal.\nPiotr Malinowski feels the weight of the Vis in his coat pocket. It is the only pistol in his section. They also have two Filipinka grenades and a Sten gun that someone brought in rolled up in a carpet. The others are empty-handed. The section leader, an engineering student they call «Kruk», looks at his watch.\n“The weapons we're missing, they've got,” he whispers. “If someone falls, pick up his gun. If you haven't got one, stick to someone who has.”\nSuddenly, somewhere, a shot rings out. Then another. Then a hundred at once. It is five o'clock. Piotr takes out his red and white armband, and his hands are shaking so badly that a friend has to tie it on for him.",
+    "zh": "沃拉，1944年8月1日。离下午五点还有十分钟。在奥科波瓦街一栋公寓楼的门洞里，“佐希卡”营的十五个小伙子挤在一起，一声不吭。外面能听到电车刹车，马车走在石子路上，一位母亲从窗口喊她的儿子。一切看上去都很平常。\n彼得·马利诺夫斯基感觉到大衣口袋里维斯手枪的分量。这是全排唯一的一把手枪。另外他们还有两枚菲利宾卡手榴弹，和一支有人卷在地毯里带来的斯登冲锋枪。其他人两手空空。排长是个工科大学生，大家叫他“克鲁克”，他看了看表。\n“我们缺的武器，在他们手里，”他低声说，“谁倒下了，就捡起他的枪。没有枪的，紧跟着有枪的人。”\n突然，不知什么地方响了一枪。接着又一枪。接着上百枪一齐响起。五点了。彼得掏出红白臂章，手抖得太厉害，只好让一个伙伴替他系上。"
+   },
+   "narracion_fin": {
+    "es": "Al anochecer, la sección de Piotr tiene tres fusiles más, un subfusil alemán y un casco demasiado grande que nadie quiere ponerse. Han muerto dos compañeros a los que conocía desde el colegio. Por toda la ciudad siguen sonando disparos y, en muchas casas, alguien ha colgado del balcón una bandera blanca y roja que llevaba cinco años escondida. Esa noche, nadie en Wola duerme de verdad. Piotr se queda sentado en una escalera, con la Vis en la mano, y escucha la ciudad como si fuera la primera vez.",
+    "en": "By nightfall Piotr's section has three more rifles, a German submachine gun and a helmet too big for anyone to want to wear. Two friends he had known since school are dead. Shots are still ringing out across the city and, in many houses, someone has hung from the balcony a red and white flag that had been hidden for five years. That night nobody in Wola really sleeps. Piotr sits on a staircase with the Vis in his hand and listens to the city as if for the first time.",
+    "zh": "天黑时，彼得的排多了三支步枪、一支德国冲锋枪，还有一顶太大、谁都不想戴的钢盔。两个他从上学时就认识的伙伴牺牲了。全城仍在响着枪声，许多人家的阳台上挂出了藏了五年的红白旗。那天夜里，沃拉没有人真正睡着。彼得坐在楼梯上，手里握着维斯手枪，倾听着这座城市，仿佛第一次听见它。"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "res_63_dias_2",
+   "nombre": {
+    "es": "Gęsiówka",
+    "en": "Gęsiówka",
+    "zh": "盖肖夫卡"
+   },
+   "plantilla": "infiltracion",
+   "mapa": "resistencia_varsovia_wola",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "resistencia_varsovia_wola",
+    "orden": 345,
+    "nombre": "Varsovia: Wola",
+    "descripcion": "Agosto de 1944. Wola, el barrio obrero del oeste, es la puerta por la que llegan los refuerzos alemanes. Aquí combate la agrupación «Radosław», con los batallones de scouts «Zośka» y «Parasol», entre fábricas, cementerios y las ruinas del antiguo gueto.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "ruinas",
+    "tamano": 1000,
+    "semilla": 1944,
+    "relieve": 0.15,
+    "num_banderas": 6,
+    "num_pueblos": 2,
+    "vegetacion": 0.15,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Pałacyk Michlera",
+     "Calle Młynarska",
+     "Cementerio Evangélico",
+     "Calle Okopowa",
+     "Calle Gęsia",
+     "Gęsiówka"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Armia Krajowa",
+      "nacion": "res_armia_krajowa",
+      "vehiculos": {
+       "blindado": "res_barricada"
+      }
+     },
+     "B": {
+      "nombre": "Fuerzas de ocupación",
+      "nacion": "res_ocupacion",
+      "vehiculos": {
+       "tanque": "stug_iii",
+       "artilleria": "nebelwerfer"
+      }
+     }
+    },
+    "nombres_pueblos": [
+     "Wola",
+     "Muranów"
+    ],
+    "aniversario": "1944-08-05",
+    "tipos_obra": [
+     "barricada_res",
+     "sacos",
+     "nido"
+    ],
+    "clima": {
+     "dinamico": true,
+     "inicial": "despejado",
+     "estados": {
+      "despejado": 3,
+      "humo_incendios": 3,
+      "lluvia": 1
+     }
+    },
+    "zonas": [
+     {
+      "nombre": "Pałacyk Michlera",
+      "descripcion": "El palacete de Michler, en la calle Wolska: una casa señorial con jardín que defendió la primera compañía del batallón «Parasol»."
+     },
+     {
+      "nombre": "Calle Młynarska",
+      "descripcion": "La calle de los cementerios y de la cochera de tranvías, entre muros largos de ladrillo."
+     },
+     {
+      "nombre": "Cementerio Evangélico",
+      "descripcion": "Lápidas, panteones y árboles viejos junto a la calle Młynarska. Entre las tumbas se oye cada paso sobre la grava."
+     },
+     {
+      "nombre": "Calle Okopowa",
+      "descripcion": "La calle larga que separa los cementerios de las ruinas del gueto. Aquí la agrupación «Radosław» capturó dos carros Panther el 2 de agosto."
+     },
+     {
+      "nombre": "Calle Gęsia",
+      "descripcion": "La calle de la Oca, que da nombre al campo: a un lado, el muro y las torres de vigilancia; al otro, montañas de cascotes."
+     },
+     {
+      "nombre": "Gęsiówka",
+      "descripcion": "El campo de concentración de la calle Gęsia, entre muros y alambradas, guardado por unos noventa SS. Dentro trabajan presos judíos traídos de media Europa."
+     },
+     {
+      "nombre": "El antiguo gueto",
+      "x": 640,
+      "y": 640,
+      "radio": 60,
+      "ambiente": "ruinas",
+      "descripcion": "Un desierto de escombros: el gueto que los alemanes arrasaron después del levantamiento judío de 1943. No queda en pie casi ninguna casa y el viento levanta polvo de ladrillo."
+     }
+    ],
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "Calle Okopowa",
+      "nombre": "Donde se capturaron los Panther",
+      "texto": "En esta zona de la calle Okopowa, el 2 de agosto de 1944, la agrupación «Radosław» capturó dos carros Panther. Con ellos se formó el pelotón acorazado de Wacław Micuta «Wacek». Uno, de nombre oficial «Pudel», era para todos «Magda»."
+     }
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "normal",
+   "bots": {
+    "A": 10,
+    "B": 12
+   },
+   "tickets": {
+    "A": 150,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "llegar",
+     "zona": "Calle Okopowa",
+     "radio": 30
+    },
+    {
+     "tipo": "destruir",
+     "bandera": 5,
+     "vida": 400,
+     "clase_objetivo": "radar",
+     "nombre_objetivo": {
+      "es": "la puerta del campo de Gęsiówka",
+      "en": "the gate of the Gęsiówka camp",
+      "zh": "盖肖夫卡集中营的大门"
+     }
+    },
+    {
+     "tipo": "sobrevivir",
+     "segundos": 90
+    }
+   ],
+   "semilla": 4202,
+   "briefing": {
+    "es": "Varsovia, cinco de agosto de mil novecientos cuarenta y cuatro. Con el batallón «Zośka» y el Panther capturado al que llaman «Magda», llega a la calle Okopowa, cruza las ruinas del gueto, vuela la puerta del campo de Gęsiówka y aguanta mientras salen los presos. Sube al Panther si puedes: su cañón es la llave de la puerta.",
+    "en": "Warsaw, the fifth of August, nineteen forty-four. With the «Zośka» battalion and the captured Panther they call «Magda», reach Okopowa Street, cross the ghetto ruins, blow in the gate of the Gęsiówka camp and hold on while the prisoners come out. Get into the Panther if you can: its gun is the key to the gate.",
+    "zh": "华沙，1944年8月5日。与“佐希卡”营和那辆被称为“玛格达”的缴获豹式坦克一起，到达奥科波瓦街，穿过隔离区废墟，炸开盖肖夫卡集中营的大门，坚守到囚犯们全部出来。尽量登上豹式坦克：它的炮就是打开大门的钥匙。"
+   },
+   "hora": "dia",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 2",
+    "en": "Chapter 2",
+    "zh": "第二章"
+   },
+   "narracion_inicio": {
+    "es": "Calle Okopowa, mañana del cinco de agosto. Se oye algo que nadie en Varsovia había oído nunca de este lado: el motor de un Panther que arranca, un rugido grave que hace vibrar los pocos cristales que quedan, y luego el chirrido de las cadenas sobre los adoquines.\nEl carro lo capturaron hace tres días aquí mismo. Su nombre oficial es «Pudel», pero todos lo llaman «Magda». Es del pelotón acorazado de Wacław Micuta, «Wacek».\nAl otro lado de las ruinas del gueto está Gęsiówka, el campo de concentración de la calle Gęsia. Dentro hay presos judíos traídos de media Europa: griegos, húngaros, franceses. Los guardan unos noventa SS.\nCuatro muchachos del batallón «Zośka» fueron a pedir permiso a «Radosław» para atacar. Lo dio con una condición: que fueran pocos, y voluntarios. Piotr Malinowski va en el pelotón de «Felek», el que entrará primero.\n«Magda dispara a la puerta», explica el jefe. «Cuando caiga, entramos nosotros. Y nada de tirar hacia los barracones: ahí dentro están ellos.»\nEl Panther avanza. Piotr camina detrás, pegado al blindaje caliente, y oye el eco de las cadenas en el desierto de escombros.",
+    "en": "Okopowa Street, the morning of the fifth of August. There is a sound nobody in Warsaw has ever heard from this side: a Panther engine starting up, a deep roar that rattles the few panes of glass still left, and then the squeal of tracks on the cobbles.\nThey captured the tank right here three days ago. Its official name is «Pudel», but everyone calls it «Magda». It belongs to the armoured platoon of Wacław Micuta, «Wacek».\nOn the other side of the ghetto ruins lies Gęsiówka, the concentration camp on Gęsia Street. Inside are Jewish prisoners brought from all over Europe: Greeks, Hungarians, Frenchmen. Some ninety SS men guard them.\nFour boys of the «Zośka» battalion went to ask «Radosław» for permission to attack. He gave it on one condition: that only a few went, and only volunteers. Piotr Malinowski is in «Felek»'s platoon, the one that will go in first.\n“Magda fires at the gate,” the leader explains. “When it goes down, we go in. And no shooting towards the huts: that's where they are.”\nThe Panther moves off. Piotr walks behind it, pressed against the warm armour, and hears the tracks echo across the desert of rubble.",
+    "zh": "奥科波瓦街，8月5日上午。传来一种华沙人从没在自己这边听到过的声音：一辆豹式坦克的发动机启动了，低沉的轰鸣震得仅存的几块玻璃嗡嗡作响，接着是履带碾过石子路的尖啸。\n这辆坦克三天前就在这里缴获。它的正式名字是“普德尔”，但大家都叫它“玛格达”。它属于瓦茨瓦夫·米楚塔，“瓦采克”的装甲排。\n在犹太隔离区废墟的另一边，是盖肖夫卡，盖夏街上的集中营。里面关着从欧洲各地押来的犹太囚犯：希腊人、匈牙利人、法国人。看守他们的是大约九十名党卫军。\n“佐希卡”营的四个小伙子去向“拉多斯瓦夫”请求进攻。他同意了，但有一个条件：人要少，而且必须是志愿者。彼得·马利诺夫斯基在“费莱克”的排里，这个排第一个冲进去。\n“玛格达先轰大门，”排长解释道，“大门一倒，我们就冲进去。不许朝营房开枪：他们就在里面。”\n豹式坦克开动了。彼得跟在后面，贴着发烫的装甲，听着履带的回声在瓦砾荒原上回荡。"
+   },
+   "narracion_fin": {
+    "es": "El cañón de «Magda» voló la puerta y el combate duró hora y media. Después, silencio. Y luego, voces en muchos idiomas que salen de los barracones. Un hombre delgadísimo, con el traje de rayas, se acerca a Piotr y le dice algo en griego. Piotr no entiende las palabras, pero entiende el abrazo. Aquel día salieron libres trescientos cuarenta y ocho presos, y solo murieron dos insurgentes. Muchos de los liberados pidieron un arma y se quedaron a luchar con los batallones. La mayoría no sobrevivió al levantamiento.",
+    "en": "Magda's gun blew in the gate and the fight lasted an hour and a half. Then silence. And then voices in many languages coming from the huts. A painfully thin man in striped prison clothes comes up to Piotr and says something in Greek. Piotr does not understand the words, but he understands the embrace. That day three hundred and forty-eight prisoners walked free, and only two insurgents were killed. Many of those freed asked for a weapon and stayed to fight with the battalions. Most of them did not survive the Uprising.",
+    "zh": "“玛格达”的炮轰开了大门，战斗持续了一个半小时。然后是寂静。接着，营房里传出各种语言的声音。一个瘦得皮包骨、穿着条纹囚服的男人走到彼得面前，用希腊语说了些什么。彼得听不懂那些话，但他懂那个拥抱。那天，三百四十八名囚犯重获自由，起义者只牺牲了两人。许多获释者要了一件武器，留下来和各营一起战斗。他们中的大多数没有活过这场起义。"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "res_63_dias_3",
+   "nombre": {
+    "es": "El palacete de Michler",
+    "en": "Michler's Palace",
+    "zh": "米赫勒宫"
+   },
+   "plantilla": "defensa",
+   "mapa": "resistencia_varsovia_wola",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "resistencia_varsovia_wola",
+    "orden": 345,
+    "nombre": "Varsovia: Wola",
+    "descripcion": "Agosto de 1944. Wola, el barrio obrero del oeste, es la puerta por la que llegan los refuerzos alemanes. Aquí combate la agrupación «Radosław», con los batallones de scouts «Zośka» y «Parasol», entre fábricas, cementerios y las ruinas del antiguo gueto.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "ruinas",
+    "tamano": 1000,
+    "semilla": 1944,
+    "relieve": 0.15,
+    "num_banderas": 6,
+    "num_pueblos": 2,
+    "vegetacion": 0.15,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Pałacyk Michlera",
+     "Calle Młynarska",
+     "Cementerio Evangélico",
+     "Calle Okopowa",
+     "Calle Gęsia",
+     "Gęsiówka"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Armia Krajowa",
+      "nacion": "res_armia_krajowa",
+      "vehiculos": {
+       "blindado": "res_barricada"
+      }
+     },
+     "B": {
+      "nombre": "Fuerzas de ocupación",
+      "nacion": "res_ocupacion",
+      "vehiculos": {
+       "tanque": "stug_iii",
+       "artilleria": "nebelwerfer"
+      }
+     }
+    },
+    "nombres_pueblos": [
+     "Wola",
+     "Muranów"
+    ],
+    "aniversario": "1944-08-05",
+    "tipos_obra": [
+     "barricada_res",
+     "sacos",
+     "nido"
+    ],
+    "clima": {
+     "dinamico": true,
+     "inicial": "despejado",
+     "estados": {
+      "despejado": 3,
+      "humo_incendios": 3,
+      "lluvia": 1
+     }
+    },
+    "zonas": [
+     {
+      "nombre": "Pałacyk Michlera",
+      "descripcion": "El palacete de Michler, en la calle Wolska: una casa señorial con jardín que defendió la primera compañía del batallón «Parasol»."
+     },
+     {
+      "nombre": "Calle Młynarska",
+      "descripcion": "La calle de los cementerios y de la cochera de tranvías, entre muros largos de ladrillo."
+     },
+     {
+      "nombre": "Cementerio Evangélico",
+      "descripcion": "Lápidas, panteones y árboles viejos junto a la calle Młynarska. Entre las tumbas se oye cada paso sobre la grava."
+     },
+     {
+      "nombre": "Calle Okopowa",
+      "descripcion": "La calle larga que separa los cementerios de las ruinas del gueto. Aquí la agrupación «Radosław» capturó dos carros Panther el 2 de agosto."
+     },
+     {
+      "nombre": "Calle Gęsia",
+      "descripcion": "La calle de la Oca, que da nombre al campo: a un lado, el muro y las torres de vigilancia; al otro, montañas de cascotes."
+     },
+     {
+      "nombre": "Gęsiówka",
+      "descripcion": "El campo de concentración de la calle Gęsia, entre muros y alambradas, guardado por unos noventa SS. Dentro trabajan presos judíos traídos de media Europa."
+     },
+     {
+      "nombre": "El antiguo gueto",
+      "x": 640,
+      "y": 640,
+      "radio": 60,
+      "ambiente": "ruinas",
+      "descripcion": "Un desierto de escombros: el gueto que los alemanes arrasaron después del levantamiento judío de 1943. No queda en pie casi ninguna casa y el viento levanta polvo de ladrillo."
+     }
+    ],
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "Calle Okopowa",
+      "nombre": "Donde se capturaron los Panther",
+      "texto": "En esta zona de la calle Okopowa, el 2 de agosto de 1944, la agrupación «Radosław» capturó dos carros Panther. Con ellos se formó el pelotón acorazado de Wacław Micuta «Wacek». Uno, de nombre oficial «Pudel», era para todos «Magda»."
+     }
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "normal",
+   "bots": {
+    "A": 12,
+    "B": 14
+   },
+   "tickets": {
+    "A": 150,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "defender",
+     "bandera": 0,
+     "segundos": 120
+    },
+    {
+     "tipo": "proteger",
+     "bandera": 0,
+     "segundos": 150,
+     "vida": 900,
+     "clase_objetivo": "deposito",
+     "nombre_objetivo": {
+      "es": "la munición del batallón «Parasol»",
+      "en": "the «Parasol» battalion's ammunition",
+      "zh": "“帕拉索尔”营的弹药"
+     }
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 12
+    }
+   ],
+   "semilla": 4203,
+   "briefing": {
+    "es": "Wola, agosto de mil novecientos cuarenta y cuatro. Con el batallón «Parasol», defiende el palacete de Michler el tiempo que haga falta para que los civiles huyan hacia la Ciudad Vieja: aguanta tu posición, protege la munición del batallón y rechaza los asaltos. Escucha los motores: el enemigo trae cañones de asalto.",
+    "en": "Wola, August nineteen forty-four. With the «Parasol» battalion, defend Michler's Palace for as long as it takes for the civilians to escape towards the Old Town: hold your position, protect the battalion's ammunition and drive back the assaults. Listen for engines: the enemy has assault guns.",
+    "zh": "沃拉，1944年8月。与“帕拉索尔”营一起，坚守米赫勒宫，直到平民逃往老城：守住阵地，保护营里的弹药，击退敌人的进攻。注意听发动机声：敌人带来了突击炮。"
+   },
+   "hora": "dia",
+   "clima": "humo_incendios",
+   "capitulo": {
+    "es": "Capítulo 3",
+    "en": "Chapter 3",
+    "zh": "第三章"
+   },
+   "narracion_inicio": {
+    "es": "Wola, agosto de mil novecientos cuarenta y cuatro. Desde el sábado cinco, por la calle Wolska llega un humo negro que tapa el sol, y con el humo, un ruido que Irena Szymańska no olvidará nunca: disparos sueltos, casa por casa, y entre disparo y disparo, silencio.\nLas unidades de Reinefarth y de Dirlewanger, con la brigada de Kamiński, avanzan por el barrio. No luchan solo contra los insurgentes. En los patios de las fábricas y de los hospitales están matando a los vecinos de Wola: hombres, mujeres y niños. Los varsovianos llamarán a aquel día el sábado negro. Nadie sabe cuántos murieron: entre quince mil y sesenta y cinco mil, según quién los cuente.\nEn el palacete de Michler, una casa señorial con jardín, la primera compañía del batallón «Parasol» se prepara para aguantar. Irena ha montado el puesto de socorro en la bodega, entre botellas vacías y sacos terreros. Por la puerta de atrás no dejan de pasar familias que huyen hacia la Ciudad Vieja, con un niño en brazos o una maleta de cartón.\n«Mientras estemos aquí, ellos pueden pasar», dice el jefe de la compañía.\nIrena se ata el delantal, comprueba la bolsa de vendas y sube la escalera hacia el ruido.",
+    "en": "Wola, August nineteen forty-four. Since Saturday the fifth, black smoke has been drifting along Wolska Street, blotting out the sun, and with the smoke comes a sound Irena Szymańska will never forget: single shots, house by house, and between one shot and the next, silence.\nThe units of Reinefarth and Dirlewanger, with Kamiński's brigade, are moving through the district. They are not only fighting the insurgents. In the yards of the factories and the hospitals they are killing the people of Wola: men, women and children. The people of Warsaw will call that day Black Saturday. Nobody knows how many died: between fifteen and sixty-five thousand, depending on who is counting.\nIn Michler's Palace, a manor house with a garden, the first company of the «Parasol» battalion is getting ready to hold out. Irena has set up the aid post in the wine cellar, among empty bottles and sandbags. Through the back door families keep passing, fleeing towards the Old Town with a child in their arms or a cardboard suitcase.\n“As long as we're here, they can get through,” says the company commander.\nIrena ties on her apron, checks her bag of bandages and climbs the stairs towards the noise.",
+    "zh": "沃拉，1944年8月。从5日星期六起，黑烟顺着沃尔斯卡街飘来，遮住了太阳。伴随黑烟而来的，是伊雷娜·希曼斯卡永远忘不了的声音：零星的枪声，一栋房子接一栋房子，两声枪响之间，是寂静。\n赖内法特和迪尔勒万格的部队，连同卡明斯基的旅，正在穿过这个街区。他们不只是在和起义者作战。在工厂和医院的院子里，他们正在屠杀沃拉的居民：男人、女人和孩子。华沙人后来把那一天叫做“黑色星期六”。没有人知道死了多少人：一万五千到六万五千，说法各不相同。\n在米赫勒宫，一座带花园的宅邸里，“帕拉索尔”营第一连正准备坚守。伊雷娜把救护站设在酒窖里，周围是空瓶子和沙袋。后门不断有一家家人经过，逃往老城，怀里抱着孩子，或者提着一只纸板箱。\n“只要我们还在这里，他们就能过去，”连长说。\n伊雷娜系好围裙，检查了一下绷带包，顺着楼梯朝枪声走去。"
+   },
+   "narracion_fin": {
+    "es": "El palacete aguantó lo suficiente. Por detrás de sus muros pasaron cientos de personas hacia la Ciudad Vieja. Irena vendó heridos hasta que se le acabaron las vendas, y luego siguió con sábanas rotas a tiras. Pocos días después, la agrupación «Radosław» se replegó también hacia la Ciudad Vieja. Irena salió de las últimas, con un muchacho herido apoyado en el hombro, y no miró atrás. Del barrio obrero, de sus fábricas y de sus vecinos, quedaba muy poco.",
+    "en": "The palace held long enough. Hundreds of people passed behind its walls towards the Old Town. Irena dressed wounds until she ran out of bandages, and then carried on with sheets torn into strips. A few days later the «Radosław» group also fell back towards the Old Town. Irena was among the last to leave, with a wounded boy leaning on her shoulder, and she did not look back. Of the workers' district, its factories and its people, very little was left.",
+    "zh": "宅邸守住了足够长的时间。几百人从它的墙后经过，逃往老城。伊雷娜一直包扎伤员，直到绷带用完，然后把床单撕成布条接着包。几天后，“拉多斯瓦夫”集群也撤向老城。伊雷娜是最后离开的人之一，肩上扶着一个受伤的男孩，没有回头。这个工人街区，它的工厂和它的居民，已所剩无几。"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "res_63_dias_4",
+   "nombre": {
+    "es": "La PAST",
+    "en": "The PAST Building",
+    "zh": "电话公司大楼"
+   },
+   "plantilla": "asalto",
+   "mapa": "resistencia_varsovia_srodmiescie",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "resistencia_varsovia_srodmiescie",
+    "orden": 346,
+    "nombre": "Varsovia: el centro y la PAST",
+    "descripcion": "Agosto de 1944. En el centro de Varsovia, rodeado de barrios en manos de los insurgentes, el edificio de la compañía telefónica, la PAST, sigue siendo una fortaleza alemana con nidos de ametralladora en lo alto de su torre.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "ruinas",
+    "tamano": 900,
+    "semilla": 2008,
+    "relieve": 0.1,
+    "num_banderas": 5,
+    "num_pueblos": 2,
+    "vegetacion": 0.05,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Calle Marszałkowska",
+     "Calle Zielna",
+     "Edificio de la PAST",
+     "Torre de la PAST",
+     "Krakowskie Przedmieście"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Armia Krajowa",
+      "nacion": "res_armia_krajowa",
+      "vehiculos": {
+       "tanque": "res_barricada",
+       "blindado": "res_barricada"
+      }
+     },
+     "B": {
+      "nombre": "Fuerzas de ocupación",
+      "nacion": "res_ocupacion",
+      "vehiculos": {
+       "tanque": "stug_iii",
+       "artilleria": "nebelwerfer"
+      }
+     }
+    },
+    "nombres_pueblos": [
+     "Śródmieście",
+     "Mirów"
+    ],
+    "aniversario": "1944-08-20",
+    "tipos_obra": [
+     "barricada_res",
+     "sacos",
+     "nido"
+    ],
+    "clima": {
+     "dinamico": true,
+     "inicial": "humo_incendios",
+     "estados": {
+      "despejado": 3,
+      "humo_incendios": 3,
+      "lluvia": 1
+     }
+    },
+    "zonas": [
+     {
+      "nombre": "Calle Marszałkowska",
+      "descripcion": "La gran calle del centro, cortada por barricadas de adoquines, tranvías volcados y muebles sacados de las casas."
+     },
+     {
+      "nombre": "Calle Zielna",
+      "descripcion": "Una calle estrecha de casas altas. Desde las ventanas de la PAST, las ametralladoras alemanas la barren de punta a punta."
+     },
+     {
+      "nombre": "Edificio de la PAST",
+      "descripcion": "El edificio de la compañía telefónica, en la calle Zielna 37 y 39: muros gruesos, rejas en las ventanas y unos ciento cincuenta alemanes dentro. Se combate en él desde el 2 de agosto."
+     },
+     {
+      "nombre": "Torre de la PAST",
+      "descripcion": "La torre del rascacielos, con su observatorio y nidos de ametralladora: desde arriba se domina todo el centro."
+     },
+     {
+      "nombre": "Krakowskie Przedmieście",
+      "descripcion": "La avenida real que lleva al Castillo, con sus palacios y sus iglesias. En agosto de 1944 es todavía un eje alemán en mitad de la ciudad sublevada."
+     },
+     {
+      "nombre": "Los pasos entre sótanos",
+      "x": 450,
+      "y": 470,
+      "radio": 45,
+      "ambiente": "ruinas",
+      "descripcion": "Agujeros abiertos a pico en las paredes de los sótanos: por aquí se cruza el centro sin salir a la calle, entre civiles refugiados, colchones y cubos de agua."
+     }
+    ],
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "Edificio de la PAST",
+      "nombre": "Las bombas de bomberos",
+      "texto": "Para tomar la PAST, en la madrugada del 20 de agosto de 1944, los insurgentes del batallón «Kiliński» hicieron lanzallamas con bombas de bomberos y prendieron fuego al edificio. Desde entonces, la PAST quedó en manos polacas hasta el final del levantamiento."
+     }
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "normal",
+   "bots": {
+    "A": 10,
+    "B": 12
+   },
+   "tickets": {
+    "A": 150,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "capturar",
+     "bandera": 1
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 2
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 3
+    },
+    {
+     "tipo": "defender",
+     "bandera": 3,
+     "segundos": 90
+    }
+   ],
+   "semilla": 4204,
+   "briefing": {
+    "es": "Varsovia, noche del diecinueve al veinte de agosto de mil novecientos cuarenta y cuatro. Con el batallón «Kiliński», cruza la calle Zielna, entra en el edificio de la PAST y sube hasta su torre; después, aguanta arriba. Es de noche y hay humo: guíate por el oído y por el traqueteo de las ametralladoras de la torre.",
+    "en": "Warsaw, the night of the nineteenth to the twentieth of August, nineteen forty-four. With the «Kiliński» battalion, cross Zielna Street, get into the PAST building and climb to its tower; then hold on up there. It is night and there is smoke: find your way by ear and by the rattle of the machine guns in the tower.",
+    "zh": "华沙，1944年8月19日至20日夜。与“基林斯基”营一起，穿过杰尔纳街，攻入电话公司大楼，一直冲上塔楼，然后在上面坚守。这是夜里，又有浓烟：靠耳朵辨别方向，听塔楼上机枪的哒哒声。"
+   },
+   "hora": "noche",
+   "clima": "humo_incendios",
+   "capitulo": {
+    "es": "Capítulo 4",
+    "en": "Chapter 4",
+    "zh": "第四章"
+   },
+   "narracion_inicio": {
+    "es": "Centro de Varsovia, noche del diecinueve al veinte de agosto. Hace casi tres semanas que el edificio de la compañía telefónica, la PAST, es una isla alemana en mitad de la ciudad sublevada. Desde su torre, las ametralladoras barren la calle Zielna, y quien cruza de un portal a otro lo hace corriendo y agachado.\nStanisław Wróbel trabajó veinte años en ese edificio. Conoce cada escalera, cada pasillo, la sala donde las telefonistas enchufaban las clavijas. Ahora está en un patio a oscuras con los hombres del batallón «Kiliński», que tienen la orden de tomarlo esta noche.\nHuele a gasolina. Los zapadores han hecho lanzallamas con bombas de bomberos: un depósito, una manguera de lona y una bomba de mano que chirría al probarla. Otros preparan una carga de explosivo para el tercer piso.\n«Señor Wróbel», le pregunta un chaval con casco de bombero, «¿por dónde se sube más rápido?»\nStanisław señala en la oscuridad. «Por la escalera de servicio. Treinta y dos escalones hasta el primer rellano. Contadlos.»\nHacia las dos de la madrugada, la carga estalla en el tercer piso y la noche se llena de cristales.",
+    "en": "Central Warsaw, the night of the nineteenth to the twentieth of August. For almost three weeks the telephone company building, the PAST, has been a German island in the middle of the city in revolt. From its tower, machine guns sweep Zielna Street, and anyone crossing from one doorway to another does it running and bent double.\nStanisław Wróbel worked in that building for twenty years. He knows every staircase, every corridor, the room where the switchboard girls plugged in the cords. Now he is in a dark courtyard with the men of the «Kiliński» battalion, who have orders to take it tonight.\nIt smells of petrol. The sappers have made flamethrowers out of fire pumps: a tank, a canvas hose and a hand pump that squeals when they test it. Others are getting an explosive charge ready for the third floor.\n“Mr Wróbel,” asks a lad in a fireman's helmet, “what's the quickest way up?”\nStanisław points into the dark. “The service stairs. Thirty-two steps to the first landing. Count them.”\nAt about two in the morning the charge goes off on the third floor and the night fills with flying glass.",
+    "zh": "华沙市中心，8月19日至20日夜。将近三个星期以来，电话公司大楼一直是起义城市中央的一座德国孤岛。机枪从它的塔楼上扫射杰尔纳街，谁要从一个门洞跑到另一个门洞，都得弯着腰飞跑。\n斯坦尼斯瓦夫·弗鲁贝尔在这座大楼里工作了二十年。他熟悉每一道楼梯、每一条走廊，还有接线员们插接线塞的那间大厅。现在他和“基林斯基”营的人一起待在一个漆黑的院子里，他们奉命今夜拿下大楼。\n空气里有汽油味。工兵们用消防水泵做成了火焰喷射器：一个油罐、一根帆布水带，还有一台试压时吱吱作响的手摇泵。另一些人在准备送上三楼的炸药包。\n“弗鲁贝尔先生，”一个戴消防头盔的小伙子问，“从哪儿上去最快？”\n斯坦尼斯瓦夫朝黑暗中一指。“走后勤楼梯。到第一个平台有三十二级台阶。数着走。”\n凌晨两点左右，炸药在三楼爆炸，夜空中满是飞溅的玻璃。"
+   },
+   "narracion_fin": {
+    "es": "El fuego subió piso a piso, y cuando llegó a lo alto, los alemanes que quedaban salieron de la PAST con las manos en alto. Fueron más de cien prisioneros. Stanisław subió por la escalera de servicio hasta la torre, entre el humo, y desde allí vio media ciudad ardiendo y la otra media todavía en pie. Abajo, en la calle Zielna, la gente salía de los portales sin correr por primera vez en semanas. La PAST quedó en manos polacas hasta el final del levantamiento.",
+    "en": "The fire climbed floor by floor, and when it reached the top, the Germans who were left came out of the PAST with their hands up. There were more than a hundred prisoners. Stanisław climbed the service stairs to the tower through the smoke, and from there he saw half the city burning and the other half still standing. Below, in Zielna Street, people came out of the doorways without running for the first time in weeks. The PAST stayed in Polish hands until the end of the Uprising.",
+    "zh": "大火一层一层往上烧，烧到顶层时，剩下的德国兵举着双手走出了大楼。俘虏超过一百人。斯坦尼斯瓦夫顺着后勤楼梯穿过浓烟爬上塔楼，从那里望见半座城市在燃烧，另一半还立着。楼下的杰尔纳街上，人们几个星期来第一次不用奔跑就走出了门洞。电话公司大楼一直留在波兰人手中，直到起义结束。"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "res_63_dias_5",
+   "nombre": {
+    "es": "La Santa Cruz",
+    "en": "Holy Cross",
+    "zh": "圣十字"
+   },
+   "plantilla": "asalto",
+   "mapa": "resistencia_varsovia_krakowskie",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "resistencia_varsovia_krakowskie",
+    "orden": 347,
+    "nombre": "Varsovia: Krakowskie Przedmieście",
+    "descripcion": "Agosto de 1944. Entre Powiśle, junto al Vístula, y la avenida real de Krakowskie Przedmieście, los alemanes defienden la iglesia de la Santa Cruz, el cuartel de policía y la Universidad, convertida en fortaleza.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "ruinas",
+    "tamano": 900,
+    "semilla": 2308,
+    "relieve": 0.18,
+    "num_banderas": 5,
+    "num_pueblos": 2,
+    "vegetacion": 0.1,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Calle Tamka",
+     "Nowy Świat",
+     "Iglesia de la Santa Cruz",
+     "Cuartel de policía",
+     "Universidad de Varsovia"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Armia Krajowa",
+      "nacion": "res_armia_krajowa",
+      "vehiculos": {
+       "tanque": "sdkfz_251"
+      }
+     },
+     "B": {
+      "nombre": "Fuerzas de ocupación",
+      "nacion": "res_ocupacion",
+      "vehiculos": {
+       "tanque": "stug_iii",
+       "artilleria": "nebelwerfer"
+      }
+     }
+    },
+    "nombres_pueblos": [
+     "Powiśle",
+     "Krakowskie Przedmieście"
+    ],
+    "aniversario": "1944-08-23",
+    "tipos_obra": [
+     "barricada_res",
+     "sacos",
+     "nido"
+    ],
+    "clima": {
+     "dinamico": true,
+     "inicial": "humo_incendios",
+     "estados": {
+      "despejado": 3,
+      "humo_incendios": 3,
+      "lluvia": 1
+     }
+    },
+    "zonas": [
+     {
+      "nombre": "Calle Tamka",
+      "descripcion": "La calle que baja en cuesta hacia Powiśle y el Vístula. En un taller de la esquina con la calle Topiel se construye en secreto el autoblindado «Kubuś»."
+     },
+     {
+      "nombre": "Nowy Świat",
+      "descripcion": "La calle del Mundo Nuevo, de casas bajas con tiendas y cafés, ahora con los escaparates rotos y las persianas metálicas agujereadas."
+     },
+     {
+      "nombre": "Iglesia de la Santa Cruz",
+      "descripcion": "La iglesia barroca de la Santa Cruz, en Krakowskie Przedmieście. Sus campanas callan; en su nave hay soldados alemanes y ametralladoras."
+     },
+     {
+      "nombre": "Cuartel de policía",
+      "descripcion": "El cuartel de la policía en Krakowskie Przedmieście número 1, junto a la iglesia: muros de piedra y ventanas con sacos terreros."
+     },
+     {
+      "nombre": "Universidad de Varsovia",
+      "descripcion": "Los edificios de la Universidad, tras su verja: una fortaleza alemana que los insurgentes atacaron dos veces sin conseguir tomarla."
+     },
+     {
+      "nombre": "El taller de Kubuś",
+      "x": 380,
+      "y": 300,
+      "radio": 35,
+      "ambiente": "ruinas",
+      "descripcion": "El taller de Stanisław Kwiatkowski, en la esquina de las calles Tamka y Topiel. Huele a aceite y a metal caliente, y el martilleo sobre la chapa no para ni de noche."
+     }
+    ],
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "Iglesia de la Santa Cruz",
+      "nombre": "La herida de los Goliath",
+      "texto": "Después de que los insurgentes tomaran la iglesia de la Santa Cruz el 23 de agosto de 1944, los alemanes destruyeron casi la mitad del templo con minas Goliath: pequeños vehículos de cadenas, dirigidos por cable y cargados de explosivo."
+     },
+     {
+      "tipo": "lugar",
+      "cerca": "Calle Tamka",
+      "nombre": "El autoblindado que se conserva",
+      "texto": "El «Kubuś» se construyó entre el 10 y el 23 de agosto de 1944 sobre un camión Chevrolet fabricado en Polonia, con una ametralladora y un lanzallamas. Lo diseñó el ingeniero Walerian Bielecki para la agrupación «Krybar». Atacó dos veces la Universidad y todavía se conserva."
+     }
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "dificil",
+   "bots": {
+    "A": 12,
+    "B": 18
+   },
+   "tickets": {
+    "A": 112,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "capturar",
+     "bandera": 1
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 2
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 3
+    },
+    {
+     "tipo": "defender",
+     "bandera": 3,
+     "segundos": 90
+    }
+   ],
+   "semilla": 4205,
+   "briefing": {
+    "es": "Varsovia, veintitrés de agosto de mil novecientos cuarenta y cuatro, antes del amanecer. Con los grupos «Bartkiewicz» y «Harnaś», cruza Nowy Świat, toma la iglesia de la Santa Cruz y el cuartel de policía de Krakowskie Przedmieście, y aguanta en el cuartel. No te acerques a la Universidad: es una fortaleza.",
+    "en": "Warsaw, the twenty-third of August, nineteen forty-four, before dawn. With the «Bartkiewicz» and «Harnaś» groups, cross Nowy Świat, take the Holy Cross church and the police headquarters on Krakowskie Przedmieście, and hold the headquarters. Keep away from the University: it is a fortress.",
+    "zh": "华沙，1944年8月23日，天亮之前。与“巴特凯维奇”和“哈尔纳希”战斗群一起，穿过新世界街，夺取圣十字教堂和克拉科夫郊区街的警察总部，并守住警察总部。不要靠近华沙大学：那是一座堡垒。"
+   },
+   "hora": "noche",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 5",
+    "en": "Chapter 5",
+    "zh": "第五章"
+   },
+   "narracion_inicio": {
+    "es": "Krakowskie Przedmieście, veintitrés de agosto, las tres y media de la madrugada. Silencio. Solo se oye el crujido de los cristales rotos bajo las botas y, muy lejos, el mugido de los lanzacohetes que los varsovianos llaman «vacas». Desde hace unos días cae también sobre la ciudad algo peor: los obuses de un mortero gigante, de más de dos mil kilos cada uno. Cuando uno cae, los sótanos tiemblan durante segundos.\nStanisław Wróbel arrastra un carrete de cable telefónico. Lo han mandado con los grupos «Bartkiewicz» y «Harnaś» para tender una línea hasta la iglesia de la Santa Cruz en cuanto la tomen. Son unos doscientos ochenta insurgentes, repartidos por los portales de Nowy Świat. Enfrente, la iglesia y el cuartel de policía, llenos de alemanes.\nDesde Powiśle sube un ruido extraño: un motor de camión que tose y un tintineo de chapa. Es el «Kubuś», el autoblindado que han construido en un taller de la calle Tamka. Va hacia la Universidad con los de «Krybar» y un semioruga capturado al que llaman «Jaś».\n«Ese trasto no aguanta un tiro», murmura alguien.\n«Ese trasto lo ha hecho la gente del barrio», contesta Stanisław. «Aguantará.»\nUna bengala sube al cielo. Empieza el asalto.",
+    "en": "Krakowskie Przedmieście, the twenty-third of August, half past three in the morning. Silence. All you can hear is broken glass crunching under boots and, far away, the mooing of the rocket launchers the people of Warsaw call «cows». For a few days now something worse has been falling on the city too: the shells of a giant mortar, more than two thousand kilos each. When one lands, the cellars shake for seconds.\nStanisław Wróbel is dragging a reel of telephone cable. They have sent him with the «Bartkiewicz» and «Harnaś» groups to run a line to the Holy Cross church as soon as it is taken. There are about two hundred and eighty insurgents, spread among the doorways of Nowy Świat. Opposite them, the church and the police headquarters, full of Germans.\nA strange noise comes up from Powiśle: a lorry engine coughing and a jingle of sheet metal. It is «Kubuś», the armoured car they built in a workshop on Tamka Street. It is heading for the University with the «Krybar» men and a captured half-track they call «Jaś».\n“That contraption won't take a single hit,” someone mutters.\n“That contraption was made by the people round here,” Stanisław answers. “It'll hold.”\nA flare climbs into the sky. The assault begins.",
+    "zh": "克拉科夫郊区街，8月23日，凌晨三点半。一片寂静。只听得见碎玻璃在靴子下咯吱作响，还有远处火箭炮的哞哞声，华沙人把它们叫做“母牛”。这几天，城里还落下了更可怕的东西：一门巨型臼炮的炮弹，每发两千多公斤。每落下一发，地下室都要震上好几秒。\n斯坦尼斯瓦夫·弗鲁贝尔拖着一卷电话线。他被派到“巴特凯维奇”和“哈尔纳希”两个战斗群，等圣十字教堂一拿下，就把电话线拉过去。大约二百八十名起义者分散在新世界街的各个门洞里。对面就是教堂和警察总部，里面全是德国兵。\n从波维希莱传来一阵奇怪的声音：一台卡车发动机在咳嗽，铁皮叮当作响。那是“库布斯”，人们在坦卡街一家作坊里造出的装甲车。它正和“克雷巴尔”的人，还有一辆被叫做“亚希”的缴获半履带车，一起开向华沙大学。\n“那破玩意儿挨一枪都扛不住，”有人嘀咕。\n“那破玩意儿是这片街坊亲手造的，”斯坦尼斯瓦夫答道，“扛得住。”\n一颗信号弹升上天空。进攻开始了。"
+   },
+   "narracion_fin": {
+    "es": "Antes de que acabara el día, la iglesia de la Santa Cruz y el cuartel de policía estaban en manos de los insurgentes, y también la pequeña PAST de la calle Piusa XI. Stanisław tendió su cable hasta la sacristía, y la primera llamada fue para decir una sola palabra: «Nuestra». En la Universidad, en cambio, el ataque fracasó: al «Kubuś» le reventaron las ruedas y tuvo que retirarse. Volvería a intentarlo el dos de septiembre, otra vez sin éxito. Los insurgentes guardaron el cuartel de policía hasta el ocho de septiembre. En los días siguientes, los alemanes destruyeron casi media iglesia con minas Goliath.",
+    "en": "Before the day was out, the Holy Cross church and the police headquarters were in insurgent hands, and so was the little PAST on Piusa XI Street. Stanisław ran his cable to the sacristy, and the first call was to say a single word: “Ours.” At the University, however, the attack failed: Kubuś had its tyres shot out and had to pull back. It would try again on the second of September, again without success. The insurgents held the police headquarters until the eighth of September. In the days that followed, the Germans destroyed almost half the church with Goliath mines.",
+    "zh": "天黑之前，圣十字教堂和警察总部都落入起义者手中，皮乌萨十一世街上的“小电话公司大楼”也拿下了。斯坦尼斯瓦夫把电话线一直拉到圣器室，打出的第一个电话只说了一个词：“我们的。”而在华沙大学，进攻失败了：“库布斯”的轮胎被打爆，只好撤回。9月2日它再次进攻，依然没有成功。起义者一直守着警察总部，直到9月8日。此后几天，德军用歌利亚遥控炸药车炸毁了几乎半座教堂。"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "res_63_dias_6",
+   "nombre": {
+    "es": "Czerniaków",
+    "en": "Czerniaków",
+    "zh": "切尔尼亚库夫"
+   },
+   "plantilla": "defensa",
+   "mapa": "resistencia_varsovia_czerniakow",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "resistencia_varsovia_czerniakow",
+    "orden": 348,
+    "nombre": "Varsovia: Czerniaków",
+    "descripcion": "Septiembre de 1944. Una franja de casas en ruinas y fábricas a la orilla del Vístula. Los insurgentes la defienden calle a calle, y de noche, en barcas, llegan desde la otra orilla soldados del Primer Ejército polaco.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "puerto",
+    "paisaje": "ruinas",
+    "tamano": 1000,
+    "semilla": 1609,
+    "relieve": 0.2,
+    "num_banderas": 5,
+    "num_pueblos": 2,
+    "vegetacion": 0.1,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Calle Ludna",
+     "Calle Okrętowa",
+     "Puerto de Czerniaków",
+     "Solec 53",
+     "Wilanowska 1"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Fuerzas de ocupación",
+      "nacion": "res_ocupacion",
+      "vehiculos": {
+       "tanque": "stug_iii",
+       "artilleria": "nebelwerfer"
+      }
+     },
+     "B": {
+      "nombre": "Armia Krajowa",
+      "nacion": "res_armia_krajowa",
+      "vehiculos": {
+       "tanque": "res_barricada",
+       "blindado": "res_barricada"
+      },
+      "aliados": [
+       {
+        "nacion": "polonia_este",
+        "proporcion": 0.5
+       }
+      ]
+     }
+    },
+    "nombres_pueblos": [
+     "Czerniaków",
+     "Solec"
+    ],
+    "aniversario": "1944-09-16",
+    "tipos_obra": [
+     "barricada_res",
+     "sacos",
+     "nido"
+    ],
+    "clima": {
+     "dinamico": true,
+     "inicial": "humo_incendios",
+     "estados": {
+      "despejado": 2,
+      "humo_incendios": 3,
+      "niebla": 1
+     }
+    },
+    "zonas": [
+     {
+      "nombre": "Calle Ludna",
+      "descripcion": "Una calle de casas de vecinos que baja hacia el río, con las fachadas abiertas por los obuses."
+     },
+     {
+      "nombre": "Calle Okrętowa",
+      "descripcion": "La calle de los barcos: almacenes, talleres y vallas de madera entre la ciudad y la orilla."
+     },
+     {
+      "nombre": "Puerto de Czerniaków",
+      "descripcion": "El puerto fluvial, con sus grúas paradas y el agua mansa del Vístula. Las ametralladoras alemanas barren la orilla día y noche."
+     },
+     {
+      "nombre": "Solec 53",
+      "descripcion": "Una de las dos últimas casas de la cabeza de puente. Insurgentes y soldados del Primer Ejército la defendieron hasta el 22 de septiembre."
+     },
+     {
+      "nombre": "Wilanowska 1",
+      "descripcion": "La casa de la calle Wilanowska número 1, junto al río: el último reducto de Czerniaków, con los heridos en el sótano."
+     },
+     {
+      "nombre": "La orilla de las barcas",
+      "x": 420,
+      "y": 520,
+      "radio": 50,
+      "ambiente": "playa",
+      "descripcion": "Arena, juncos y pontones rotos. Aquí llegan de noche las barcas desde Saska Kępa, bajo las bengalas, y aquí esperan los heridos para cruzar."
+     }
+    ],
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "Puerto de Czerniaków",
+      "nombre": "Los que no llegaron a la orilla",
+      "texto": "En el cruce del Vístula del 19 de septiembre de 1944 murió en el río Helena Junkiewicz, jefa de un pelotón de ametralladoras de la sexta compañía del Primer Ejército. Más de mil soldados de ese ejército cruzaron a Czerniaków entre el 16 y el 23 de septiembre; casi ninguno volvió."
+     },
+     {
+      "tipo": "lugar",
+      "cerca": "Solec 53",
+      "nombre": "Czerniaków en lucha",
+      "texto": "Los insurgentes de Czerniaków publicaban su propio periódico, «Czerniaków w Walce», «Czerniaków en lucha», impreso entre las ruinas mientras duró la defensa."
+     }
+    ]
+   },
+   "equipo_jugador": "B",
+   "dificultad": "dificil",
+   "bots": {
+    "B": 14,
+    "A": 20
+   },
+   "tickets": {
+    "B": 112,
+    "A": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "defender",
+     "bandera": 4,
+     "segundos": 120
+    },
+    {
+     "tipo": "proteger",
+     "bandera": 4,
+     "segundos": 150,
+     "vida": 900,
+     "clase_objetivo": "deposito",
+     "nombre_objetivo": {
+      "es": "las barcas escondidas en la orilla",
+      "en": "the boats hidden on the riverbank",
+      "zh": "藏在河岸边的小船"
+     }
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 12
+    }
+   ],
+   "semilla": 4206,
+   "briefing": {
+    "es": "Czerniaków, septiembre de mil novecientos cuarenta y cuatro. Con los insurgentes de «Radosław» y los soldados del Primer Ejército polaco que han cruzado el Vístula, defiende la casa de Wilanowska número uno: aguanta tu posición, protege las barcas escondidas en la orilla y rechaza los asaltos. Los alemanes atacan desde la escarpa con infantería, cañones de asalto y lanzacohetes.",
+    "en": "Czerniaków, September nineteen forty-four. With the «Radosław» insurgents and the Polish First Army soldiers who have crossed the Vistula, defend the house at number one Wilanowska Street: hold your position, protect the boats hidden on the riverbank and drive back the assaults. The Germans attack from the escarpment with infantry, assault guns and rocket launchers.",
+    "zh": "切尔尼亚库夫，1944年9月。与“拉多斯瓦夫”的起义者和渡过维斯瓦河的波兰第一集团军士兵一起，坚守维拉诺夫斯卡街一号：守住阵地，保护藏在河岸边的小船，击退敌人的进攻。德军从陡坡上发起进攻，有步兵、突击炮和火箭炮。"
+   },
+   "hora": "dia",
+   "clima": "humo_incendios",
+   "capitulo": {
+    "es": "Capítulo 6",
+    "en": "Chapter 6",
+    "zh": "第六章"
+   },
+   "narracion_inicio": {
+    "es": "Czerniaków, diecinueve de septiembre. El Vístula huele a barro y a gasóleo quemado. Desde lo alto de la escarpa, las ametralladoras alemanas barren la orilla, y cada pocos minutos se oye el mugido de las «vacas» y el derrumbe de otra casa.\nLo que queda de la agrupación «Radosław» llegó aquí desde la Ciudad Vieja, por las alcantarillas y por el centro. Piotr Malinowski e Irena Szymańska se encontraron por casualidad en un portal de la calle Wilanowska. Se abrazaron sin decir nada. Ninguno de los dos preguntó por los demás.\nDesde hace tres noches llegan barcas desde Saska Kępa, al otro lado del río. Las bengalas lo pintan todo de blanco y el agua salta alrededor por los disparos. De las barcas bajan soldados del noveno regimiento del Primer Ejército polaco, el que se formó en la Unión Soviética, con gorras de cuatro picos, el águila sin corona y subfusiles de tambor.\nUno de ellos, Mikołaj Dudek, de veinte años, se sienta junto a Piotr en el sótano de Wilanowska número uno. Le ofrece tabaco liado en papel de periódico.\n«¿Esto es Varsovia?», pregunta, mirando las ruinas.\n«Era», contesta Piotr. Y le da la mitad de su pan.",
+    "en": "Czerniaków, the nineteenth of September. The Vistula smells of mud and burnt diesel. From the top of the escarpment German machine guns sweep the riverbank, and every few minutes you hear the mooing of the «cows» and another house collapsing.\nWhat is left of the «Radosław» group came here from the Old Town, through the sewers and through the city centre. Piotr Malinowski and Irena Szymańska ran into each other by chance in a doorway on Wilanowska Street. They hugged without a word. Neither of them asked about the others.\nFor three nights now boats have been coming across from Saska Kępa, on the far side of the river. The flares paint everything white and the water leaps around them under fire. Out of the boats climb soldiers of the 9th Regiment of the Polish First Army, the army formed in the Soviet Union, in four-cornered caps with the crownless eagle, carrying drum-fed submachine guns.\nOne of them, twenty-year-old Mikołaj Dudek, sits down next to Piotr in the cellar of number one Wilanowska Street. He offers him tobacco rolled in newspaper.\n“Is this Warsaw?” he asks, looking at the ruins.\n“It was,” Piotr answers. And he gives him half his bread.",
+    "zh": "切尔尼亚库夫，9月19日。维斯瓦河散发着泥浆和烧焦柴油的气味。德军机枪从陡坡顶上扫射河岸，每隔几分钟就能听到“母牛”的哞叫，接着又是一栋房子倒塌。\n“拉多斯瓦夫”集群剩下的人，是从老城经下水道、再穿过市中心来到这里的。彼得·马利诺夫斯基和伊雷娜·希曼斯卡在维拉诺夫斯卡街的一个门洞里偶然相遇。两人一句话没说，紧紧拥抱。谁也没有问起其他人。\n这三个夜里，一直有小船从河对岸的萨斯卡肯帕划过来。照明弹把一切照得惨白，子弹打得四周水花飞溅。从船上下来的是波兰第一集团军第九团的士兵，这支军队是在苏联组建的。他们戴着四角帽，帽上是没有王冠的鹰徽，手里拿着弹鼓冲锋枪。\n其中一个叫米科瓦伊·杜德克，二十岁，在维拉诺夫斯卡街一号的地下室里坐到彼得身边。他递给彼得一支用报纸卷的烟。\n“这就是华沙吗？”他望着废墟问。\n“曾经是，”彼得答道。然后把自己的面包分了一半给他。"
+   },
+   "narracion_fin": {
+    "es": "Aquella noche, «Radosław» dio la orden: salir por las alcantarillas hacia Mokotów. Los batallones «Czata» y «Broda» se quedaron para cubrir la salida, y con ellos los soldados del Primer Ejército. Mikołaj estrechó la mano de Piotr junto a la boca de la alcantarilla. «Nos vemos en Varsovia», le dijo, como si no estuvieran ya en ella. La cabeza de puente cayó el veintitrés de septiembre. Más de mil soldados del Primer Ejército habían cruzado el río; casi ninguno volvió. Después de la caída, los alemanes asesinaron a unos doscientos prisioneros.",
+    "en": "That night «Radosław» gave the order: out through the sewers to Mokotów. The «Czata» and «Broda» battalions stayed behind to cover the withdrawal, and with them the First Army soldiers. Mikołaj shook Piotr's hand by the manhole. “See you in Warsaw,” he said, as if they were not already there. The bridgehead fell on the twenty-third of September. More than a thousand First Army soldiers had crossed the river; hardly any came back. After it fell, the Germans murdered some two hundred prisoners.",
+    "zh": "那天夜里，“拉多斯瓦夫”下达了命令：经下水道撤往莫科托夫。“查塔”营和“布罗达”营留下来掩护撤退，第一集团军的士兵也和他们一起留下。米科瓦伊在下水道口握了握彼得的手。“华沙见，”他说，好像他们并不已经身在华沙。桥头堡在9月23日陷落。第一集团军有一千多名士兵渡过了河，几乎没有人回来。陷落之后，德军杀害了大约两百名俘虏。"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "res_63_dias_7",
+   "nombre": {
+    "es": "Kanały",
+    "en": "Kanały",
+    "zh": "下水道"
+   },
+   "plantilla": "rescate",
+   "mapa": "resistencia_varsovia_mokotow",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "resistencia_varsovia_mokotow",
+    "orden": 349,
+    "nombre": "Varsovia: Mokotów",
+    "descripcion": "Septiembre de 1944. Mokotów, el barrio del sur, de villas y edificios modernos, aguanta casi dos meses con el regimiento «Baszta». Al final, la única salida hacia el centro es por las alcantarillas.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "ruinas",
+    "tamano": 900,
+    "semilla": 2709,
+    "relieve": 0.2,
+    "num_banderas": 5,
+    "num_pueblos": 2,
+    "vegetacion": 0.25,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Calle Puławska",
+     "La boca de alcantarilla",
+     "Calle Dworkowa",
+     "La escarpa",
+     "Królikarnia"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Armia Krajowa",
+      "nacion": "res_armia_krajowa",
+      "vehiculos": {
+       "tanque": "res_barricada",
+       "blindado": "res_barricada"
+      }
+     },
+     "B": {
+      "nombre": "Fuerzas de ocupación",
+      "nacion": "res_ocupacion",
+      "vehiculos": {
+       "tanque": "stug_iii",
+       "artilleria": "nebelwerfer"
+      }
+     }
+    },
+    "nombres_pueblos": [
+     "Mokotów"
+    ],
+    "aniversario": "1944-09-27",
+    "tipos_obra": [
+     "barricada_res",
+     "sacos",
+     "nido"
+    ],
+    "clima": {
+     "dinamico": true,
+     "inicial": "despejado",
+     "estados": {
+      "despejado": 3,
+      "humo_incendios": 2,
+      "lluvia": 1
+     }
+    },
+    "zonas": [
+     {
+      "nombre": "Calle Puławska",
+      "descripcion": "La avenida que cruza Mokotów de norte a sur, con barricadas cada pocas casas y las villas de los lados con los jardines arrasados."
+     },
+     {
+      "nombre": "La boca de alcantarilla",
+      "descripcion": "Una tapa de hierro en medio de la calle. Debajo, una escalera de pates y el ruido del agua: el camino hacia el centro de la ciudad."
+     },
+     {
+      "nombre": "Calle Dworkowa",
+      "descripcion": "Una calle en lo alto de la escarpa, en manos alemanas. Por una boca de alcantarilla de esta calle salieron insurgentes perdidos el 27 de septiembre."
+     },
+     {
+      "nombre": "La escarpa",
+      "descripcion": "El talud que separa el Mokotów alto del bajo, con escaleras, árboles y casas colgadas sobre el desnivel."
+     },
+     {
+      "nombre": "Królikarnia",
+      "descripcion": "El palacete blanco de Królikarnia, sobre la escarpa, con su parque: el extremo sur del barrio."
+     },
+     {
+      "nombre": "El colector",
+      "x": 300,
+      "y": 250,
+      "radio": 35,
+      "ambiente": "ruinas",
+      "descripcion": "Un túnel de ladrillo de poco más de un metro de alto, con agua sucia hasta la cintura. Se avanza encorvado, agarrado a una cuerda y sin hablar: arriba, en la calle, los alemanes escuchan."
+     }
+    ],
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "Calle Dworkowa",
+      "nombre": "La boca de la calle Dworkowa",
+      "texto": "El 27 de septiembre de 1944, un grupo de insurgentes se perdió en las alcantarillas y salió por la boca de Dworkowa 3 y 5, donde esperaban los alemanes. Unos ciento cincuenta fueron fusilados en la escarpa."
+     }
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "dificil",
+   "bots": {
+    "A": 3,
+    "B": 8
+   },
+   "tickets": {
+    "A": 112,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "sigilo",
+     "bandera": 2,
+     "radio": 30
+    },
+    {
+     "tipo": "rescatar",
+     "bandera": 4,
+     "nombre_objetivo": {
+      "es": "Jurek, el mensajero herido",
+      "en": "Jurek, the wounded messenger",
+      "zh": "受伤的通信员尤雷克"
+     },
+     "radio": 35
+    }
+   ],
+   "semilla": 4207,
+   "sigilo": true,
+   "guardias": true,
+   "alarma": "refuerzos",
+   "refuerzos": 6,
+   "hora": "noche",
+   "clase_recomendada": "comando",
+   "briefing": {
+    "es": "Mokotów, noche del veintiséis de septiembre de mil novecientos cuarenta y cuatro. Pasa sin que te descubran junto a la calle Dworkowa, donde están los alemanes, llega al sótano de Królikarnia, libera a Jurek, el mensajero herido, y tráelo hasta la boca de alcantarilla de la calle Puławska. No dispares si no hace falta: cualquier ruido se oye en toda la calle.",
+    "en": "Mokotów, the night of the twenty-sixth of September, nineteen forty-four. Slip past Dworkowa Street, where the Germans are, without being spotted, reach the cellar at Królikarnia, free Jurek, the wounded messenger, and bring him back to the manhole on Puławska Street. Don't shoot unless you have to: any noise carries down the whole street.",
+    "zh": "莫科托夫，1944年9月26日夜。悄悄经过德军所在的德沃尔科瓦街，不要被发现，到达克鲁利卡尔尼亚的地下室，救出受伤的通信员尤雷克，把他带回普瓦夫斯卡街的下水道口。非必要不要开枪：任何声响都会传遍整条街。"
+   },
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 7",
+    "en": "Chapter 7",
+    "zh": "第七章"
+   },
+   "narracion_inicio": {
+    "es": "Mokotów, noche del veintiséis de septiembre. El barrio de las villas y los jardines es ahora un laberinto de muros caídos. Desde hace tres días, los alemanes atacan con carros, artillería y aviones, y el regimiento «Baszta» retrocede calle a calle. Esta noche empieza la evacuación hacia el centro, por las alcantarillas.\nIrena Szymańska ya conoce ese camino. Llegó a Mokotów desde Czerniaków por debajo de la tierra: horas encorvada en la oscuridad, con el agua por la cintura, agarrada a la cuerda y al hombro de Piotr. Desde entonces es guía: de las que bajan primero y suben las últimas.\nJunto a la boca de la calle Puławska se forma una fila silenciosa. Pero falta alguien. Jurek, un mensajero de los scouts de catorce años, salió al anochecer con un recado hacia el sur y no ha vuelto. Dicen que está herido, escondido en un sótano cerca de Królikarnia, al otro lado de las líneas.\n«No hay tiempo», dice el oficial.\n«Hay tiempo hasta que baje el último», contesta Irena. «Y la última soy yo.»\nSe quita las botas para no hacer ruido, se cuelga del cuello la linterna apagada y sale a la noche.",
+    "en": "Mokotów, the night of the twenty-sixth of September. The district of villas and gardens is now a maze of fallen walls. For three days the Germans have been attacking with tanks, artillery and aircraft, and the «Baszta» regiment is falling back street by street. Tonight the evacuation to the city centre begins, through the sewers.\nIrena Szymańska already knows the way. She came to Mokotów from Czerniaków underground: hours bent double in the dark, waist-deep in water, holding on to the rope and to Piotr's shoulder. Since then she has been a guide: one of those who go down first and come up last.\nBy the manhole on Puławska Street a silent queue is forming. But someone is missing. Jurek, a fourteen-year-old scout messenger, went out at dusk with a message for the south and has not come back. They say he is wounded, hiding in a cellar near Królikarnia, on the other side of the lines.\n“There's no time,” says the officer.\n“There's time until the last one goes down,” Irena answers. “And the last one is me.”\nShe takes off her boots so as not to make a sound, hangs the unlit torch round her neck and goes out into the night.",
+    "zh": "莫科托夫，9月26日夜。这个满是别墅和花园的街区，如今成了倒塌墙壁组成的迷宫。三天来，德军用坦克、大炮和飞机进攻，“巴什塔”团一条街一条街地后退。今夜，经下水道向市中心的撤离开始了。\n伊雷娜·希曼斯卡已经认得这条路。她是从切尔尼亚库夫经地下来到莫科托夫的：在黑暗中弯着腰走了几个小时，水没到腰，一手抓着绳子，一手扶着彼得的肩膀。从那以后，她成了向导：最先下去、最后上来的那种人。\n普瓦夫斯卡街的下水道口旁，排起了一条沉默的队伍。但少了一个人。尤雷克，一个十四岁的童子军通信员，黄昏时带着口信往南去了，一直没回来。听说他受了伤，躲在克鲁利卡尔尼亚附近的一个地下室里，在战线的另一边。\n“没时间了，”军官说。\n“最后一个人下去之前，都有时间，”伊雷娜答道，“而最后一个就是我。”\n她脱下靴子免得发出声响，把没点亮的手电挂在脖子上，走进了夜色。"
+   },
+   "narracion_fin": {
+    "es": "Irena volvió con Jurek a la espalda poco antes del amanecer. Bajaron juntos por la boca de Puławska, y en la oscuridad del colector ella guió a su grupo hasta el centro, contando las calles por el eco del agua. No todos tuvieron esa suerte. Un grupo se perdió en los túneles y salió en la calle Dworkowa, donde esperaban los alemanes: unos ciento cincuenta fueron fusilados en la escarpa. A las diez de la mañana del veintisiete de septiembre, Mokotów capituló. Irena salió a la luz en el centro y tardó mucho en poder abrir los ojos.",
+    "en": "Irena came back with Jurek on her back shortly before dawn. They went down together through the Puławska manhole, and in the darkness of the sewer she led her group to the city centre, counting the streets by the echo of the water. Not everyone was so lucky. One group got lost in the tunnels and came out on Dworkowa Street, where the Germans were waiting: some hundred and fifty were shot on the escarpment. At ten in the morning on the twenty-seventh of September, Mokotów capitulated. Irena came out into the light in the city centre and it was a long time before she could open her eyes.",
+    "zh": "天亮前不久，伊雷娜背着尤雷克回来了。他们一起从普瓦夫斯卡街的入口下去，在下水道的黑暗中，她带着自己那一组人走到了市中心，靠水声的回响数着走过的街道。不是每个人都这么幸运。有一组人在隧道里迷了路，从德沃尔科瓦街钻了出来，德国人正等在那里：大约一百五十人在陡坡上被枪杀。9月27日上午十点，莫科托夫投降。伊雷娜在市中心重见天日，过了很久才能睁开眼睛。"
+   }
+  }
+ ]
+}

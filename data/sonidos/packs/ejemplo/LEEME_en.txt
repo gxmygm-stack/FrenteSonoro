@@ -1,0 +1,41 @@
+Sound Front example sound pack
+
+What a sound pack is
+
+A sound pack is a folder inside data\sonidos\packs that replaces some of the game's sounds with others. This folder, ejemplo, is a sample pack: it is for testing the system and as a model for making your own.
+
+What a pack contains
+
+1. A pack.json file with these fields: nombre, autor, version, descripcion and licencia (name, author, version, description and licence). Look at the pack.json in this folder and copy it.
+2. The sound files. Each file is named exactly like the key of the sound it replaces, followed by the extension. Three formats are accepted: ogg, wav and flac. For example, disparo_fusil.ogg replaces the bolt-action rifle shot.
+3. If you want several takes of the same sound, so it does not always sound the same, add two underscores and a number: disparo_fusil__2.ogg, disparo_fusil__3.ogg, and so on. The game picks a take at random each time.
+
+Where to see the keys
+
+The full list of keys, with a description of each sound, is in the data\sonidos\catalogo.json file. The names of the built-in files, in the data\sonidos\serie folder, are also the keys. Write the key exactly as it is: in lower case, with underscores and without changing any letter.
+
+What happens with missing sounds
+
+You do not need to replace them all. Any sound your pack does not include plays with the game's default sound.
+
+Sounds that cannot be changed
+
+Navigation and orientation signals cannot be replaced with a pack: the beacon, the wall, water, door, stairs and edge warnings, the radar, the aiming aid, the aircraft variometer and horizon, the proximity sensor, the probe, the grenade warning, the danger signal and the north mark. The game generates them itself so they always sound the same and can be recognized. If you add files with those keys, the game does not use them.
+
+How to choose the pack in the game
+
+1. Copy the pack folder into data\sonidos\packs.
+2. In the game, go to Options, then Sound and music, and find the Sound pack option.
+3. Choose the pack by its name, the one you put in pack.json. To go back to the original sounds, choose the default sounds in that same option.
+
+What is in this example pack
+
+1. disparo_fusil.ogg, disparo_fusil__2.ogg and disparo_fusil__3.ogg: another bolt-action rifle shot, drier, made with the physical firearm model, 7.92 millimetre calibre.
+2. ui_mover.ogg: a wooden click for moving through the menus.
+3. explosion_granada.ogg: a deeper grenade with more earth.
+
+Licence and credits
+
+If you share a pack, put the licence of the sounds and the name of their author in pack.json. Use only sounds you made yourself or that have a licence that allows sharing them, such as CC0 or CC BY, and if the licence asks you to credit the author, credit them in the pack description or in a text file inside the folder.
+
+The sounds in this example pack were made by physical modelling synthesis with the Generador de Sonidos Extendidos (Extended Sound Generator), by Héctor J. Benítez Corredera, under the MIT licence. They contain no recordings. They are offered under the CC0 licence: you can use and change them however you like.

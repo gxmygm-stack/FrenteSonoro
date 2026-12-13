@@ -1,0 +1,54 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_wizna",
+ "orden": 145,
+ "nombre": "Wizna",
+ "descripcion": "Del 7 al 10 de septiembre de 1939. Unos setecientos hombres del capitán Raginis en una línea de búnkeres sobre el Narew y los pantanos del Biebrza, contra el cuerpo blindado de Guderian.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "",
+ "tamano": 1300,
+ "semilla": 4964,
+ "relieve": 0.2,
+ "num_banderas": 7,
+ "num_pueblos": 2,
+ "vegetacion": 0.4,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Búnker de Giełczyn",
+  "El puente del Narew",
+  "Wizna",
+  "Búnker de Kurpiki",
+  "Búnker de Maliszewo",
+  "Grądy-Woniecko",
+  "Góra Strękowa"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Alemania",
+   "nacion": "alemania_1939"
+  },
+  "B": {
+   "nombre": "Polonia",
+   "nacion": "polonia_1939"
+  }
+ },
+ "nombres_pueblos": [
+  "Wizna",
+  "Grądy-Woniecko"
+ ],
+ "aniversario": "1939-09-07",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Góra Strękowa",
+   "nombre": "El búnker de mando de Raginis",
+   "texto": "Desde aquí dirigió la defensa el capitán Władysław Raginis. El 10 de septiembre de 1939 ordenó salir a sus últimos hombres y se quitó la vida con una granada. Sus restos y los del teniente Brykalski descansan hoy en Góra Strękowa."
+  }
+ ]
+}

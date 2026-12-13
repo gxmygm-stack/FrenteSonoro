@@ -219,6 +219,8 @@ def vehiculo_nacional(tipo: str, id_nacion: str, cambios: dict | None = None) ->
 	"""El vehículo de una nación para un tipo genérico del mapa («tanque» -> «m4_sherman»). Los históricos no cambian."""
 	if cambios and tipo in cambios and cambios[tipo] in vehiculos():
 		return cambios[tipo]
+	if cambios and tipo in cambios and not cambios[tipo]:
+		return ""                       # 1.4.8: el mapa o la misión lo quita («tanque": ""), aunque el ejército lo tenga
 	if not id_nacion or vehiculos().get(tipo, {}).get("nacion"):
 		return tipo
 	mapa = nacion(id_nacion).get("vehiculos", {})

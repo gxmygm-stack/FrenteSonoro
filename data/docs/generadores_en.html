@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sound Front map and mission generators</title>
+<style>body{font-family:Segoe UI,Arial,sans-serif;font-size:1.1em;line-height:1.5;max-width:50em;margin:1em auto;padding:0 1em}kbd{font-family:inherit;font-weight:bold}code{font-family:Consolas,monospace}</style>
+</head>
+<body>
+<h1>Sound Front map and mission generators</h1>
+<p>The generators let you create new maps and missions without drawing anything: you choose a few settings and the game builds the rest, always the same way for the same settings. Everything is done with spoken menus, and you can listen to it and explore it before saving. Back to the <a href="manual_en.html">manual</a>.</p>
+
+<h2 id="mapas">Map generator</h2>
+<p>Main menu, Create, "Map generator". Change each setting with <kbd>Left arrow</kbd> and <kbd>Right arrow</kbd>; type texts with <kbd>Enter</kbd>. <kbd>F1</kbd> explains each option.</p>
+<h3>Settings</h3>
+<ul>
+<li><strong>Name</strong> and <strong>Description</strong>: you type them. The name is required.</li>
+<li><strong>Biome</strong>: countryside and villages (valleys and a river with a ford and a bridge), desert (dunes and an oasis), coast with a landing (the Allies attack from an aircraft carrier), islands (reachable only by sea and air) or port city (docks and a bay). Choosing coast, islands or port turns on the navy.</li>
+<li><strong>Landscape</strong>: the biome's own, snow, ruined city, jungle, volcanic island, bocage (fields with tall hedges), flat steppe, mountain or tropics. It changes the vegetation, ground, footsteps, ambience and echo.</li>
+<li><strong>First side's army</strong> and <strong>Second side's army</strong>: generic weapons and vehicles, or those of a real army from any war, including mod armies. <kbd>F1</kbd> describes the army. The first side is the attacker.</li>
+<li><strong>Helipads</strong>: yes or no. Places helicopters at the bases, for the armies that have them (Vietnam and, with its mod, Korea).</li>
+<li><strong>Size</strong>: from 600 to 4,000 metres per side. In Quick match any map can be enlarged to double or triple size, up to 4,000. Coast and island maps are at least 1,000 metres, even if you choose less: the aircraft carrier and the boats need open sea.</li>
+<li><strong>Terrain</strong>: from 0 to 100 percent, how much the hills rise and fall.</li>
+<li><strong>Flags</strong>: from 1 to 10. With three or more, the flag nearest each base starts out belonging to that team (on landing maps, the Axis starts with half).</li>
+<li><strong>Villages</strong>: from 0 to 6, with houses, barns, a church, warehouses and other buildings with several floors.</li>
+<li><strong>Vegetation</strong>: from 0 to 100 percent trees and scrub.</li>
+<li><strong>Air force</strong>: airstrips, fighters and bombers.</li>
+<li><strong>Armor</strong>: jeeps, transports and tanks.</li>
+<li><strong>Navy</strong>: boats and destroyers wherever there is water.</li>
+<li><strong>Seed</strong>: a number. The same seed with the same settings always produces the same map. "Another random seed" changes the number.</li>
+</ul>
+<h3>Test and save</h3>
+<ul>
+<li><strong>Generate and describe</strong>: builds the map and describes it line by line: size, biome, where the bases are, each flag (who owns it, where it is, its grid square and its height), the villages and how many buildings they have, the airstrips, how much of the map is water, the vehicles and how many obstacles there are. If a setting is not valid, it says what to fix.</li>
+<li><strong>Explore the map</strong>: opens the explorer at the centre of the map. The arrows move you around the map 25 metres at a time (with <kbd>Shift</kbd>, 100 at a time; with <kbd>Control</kbd>, 5 at a time), <kbd>P</kbd> lists the places and <kbd>Escape</kbd> goes back. See <a href="teclas_en.html#explorador">the explorer keys</a>.</li>
+<li><strong>Save the map</strong>: saves it in <code>data\mapas_usuario</code>. From then on it appears, marked "(you)", in Quick match and in the mission generator.</li>
+<li><strong>Save and play a quick match</strong>: saves it and starts a conquest match on it.</li>
+<li><strong>Open one of your maps to change it</strong>: lists your maps so you can open one or delete it (it asks for confirmation).</li>
+</ul>
+<p>Generating a large map takes a few seconds; meanwhile the game says "Generating...".</p>
+
+<h2 id="misiones">Mission generator</h2>
+<p>Main menu, Create, "Mission generator". It creates a mission with objectives in order from a template, on any map, standard or yours.</p>
+<h3>Settings</h3>
+<ul>
+<li><strong>Map</strong>.</li>
+<li><strong>Template</strong> (<kbd>F1</kbd> describes it):
+<ul>
+<li>Assault: take the enemy flags one by one and hold the last one.</li>
+<li>Defense: hold your positions, protect a depot and take down enemies.</li>
+<li>Sabotage: infiltrate, blow up an enemy depot and return to base.</li>
+<li>Infiltration: go deep behind enemy lines, destroy a radar and stay alive.</li>
+<li>Tank Hunter: destroy enemy armor and take their flag.</li>
+<li>Landing: reach the beach from the sea, take the coast and silence a battery.</li>
+<li>Survival: hold out against waves and take down many enemies.</li>
+<li>Silent Infiltration: at night and unseen, get behind the lines, eliminate an officer with the knife and take his documents.</li>
+<li>Rescue: slip into enemy territory, free a prisoner and bring him back alive.</li>
+<li>Commando Raid: a commando that blows up a target with explosive charges and eliminates the commanding officer.</li>
+<li>Sniper: climb a bell tower or a tower and, from up high, slow down the advancing enemy.</li>
+<li>Sniper Hunt: find the enemy marksmen hidden up high by sound and neutralize them.</li>
+<li>Guardian Angel: from a high position, cover your comrades while they take and hold a flag.</li>
+<li>Marksmen's Duel: you alone, at night or in fog, against an enemy ace and his spotters.</li>
+<li>Ambush: at night or in the rain, wait for the enemy on a trail, open fire by surprise and hold out against their reaction. Objectives: reach a point on the trail, take down enemies (6, 10 or 14 depending on the difficulty) and hold out for 90 seconds.</li>
+<li>Helicopter assault: fly in by helicopter to a landing zone next to an enemy flag, take it and defend it for two minutes. The map has helipads at the bases.</li>
+<li>Evacuation: defend a surrounded friendly landing zone for three minutes and take down eight enemies until the evacuation arrives. The map has helipads.</li>
+<li>Tunnel clearing: blow up the main entrance of a tunnel and an underground depot in enemy territory, and hold out for one minute to get out alive.</li>
+<li>Random mix: a random template with an extra objective.</li>
+<li>Silent Infiltration, Rescue, Commando Raid and Duel are stealth missions: at night or at dusk, with guards and an alarm (if it goes off, reinforcements arrive), and they recommend the commando class. The marksman ones (Sniper, Sniper Hunt, Guardian Angel and Duel) recommend recon and choose the time of day and the weather from the seed. Ambush is at night or at dusk and recommends the support class; Tunnel clearing recommends the engineer. The rest take place by day with clear skies.</li>
+</ul></li>
+<li><strong>Your team</strong>: Allies or Axis.</li>
+<li><strong>Difficulty</strong>: easy (recruit), normal (regular), hard (veteran), elite or custom. It sets the enemy's level. Also, on easy your team has more tickets and the enemy fewer soldiers; on hard, the other way round.</li>
+<li><strong>Soldiers per team</strong>: from 4 to 20.</li>
+<li><strong>Tickets</strong>: from 50 to 300.</li>
+<li><strong>Name</strong>: leave empty for an automatic one, like "Operation Hammer of Steel".</li>
+<li><strong>Seed</strong>: <kbd>Enter</kbd> picks a random one for another variant of the same template.</li>
+</ul>
+<h3>Generate, change, play and save</h3>
+<ul>
+<li><strong>Generate and hear the briefing</strong>: creates the mission and opens the briefing so you can read it line by line. After that, the other options appear.</li>
+<li><strong>Edit the objectives</strong>: lists the objectives in order. <kbd>Enter</kbd> on one lets you change its flag, its seconds, its amount or its place depending on the type, or move it up, move it down or remove it (at least one always remains). "Add an objective" puts it at the end. The briefing is rebuilt automatically.</li>
+<li><strong>Play</strong>: you play it without saving it.</li>
+<li><strong>Save</strong>: saves it in <code>data\misiones_usuario</code>. It appears in the Missions menu with "Yours:" in front, and you can also delete it from there.</li>
+</ul>
+<h3>Objective types</h3>
+<ul>
+<li><strong>Capture a flag</strong>: completed when the flag belongs to your team.</li>
+<li><strong>Defend a flag</strong> for some seconds: the time starts again if you lose it.</li>
+<li><strong>Destroy a depot</strong> (or a radar, a coastal battery, a bridge, a command post) next to a flag.</li>
+<li><strong>Take down enemies</strong>: your team must take down a given number.</li>
+<li><strong>Reach a place</strong>: a map zone or a flag.</li>
+<li><strong>Hold out for a time</strong>.</li>
+<li><strong>Protect a friendly depot</strong> for some seconds: if it is destroyed, the mission fails.</li>
+<li><strong>Destroy enemy vehicles</strong>: a given number.</li>
+<li><strong>Reach unseen</strong> (stealth): reach a place without setting off the alarm.</li>
+<li><strong>Eliminate an officer</strong>: a specific enemy, best with the knife from behind.</li>
+<li><strong>Rescue a prisoner</strong>: get close to free him (then he follows you) and take him to the extraction point; if he dies, the mission fails.</li>
+<li><strong>Collect documents</strong>: with <kbd>E</kbd> next to them.</li>
+<li><strong>Sniper post</strong>: climb to the top of a bell tower or tall building; the beacon leads to its door.</li>
+<li><strong>Hold back</strong>: from the post, take down the enemies who arrive in waves; if you leave it for more than 45 seconds, you fail.</li>
+<li><strong>Sniper hunt</strong>: neutralize the marksmen hidden on upper floors.</li>
+</ul>
+<p>In a match, <kbd>K</kbd> says the current objective and where it is, and the beacon (<kbd>B</kbd>) has "Mission objective" as its first destination. Targets that must be destroyed can be selected with the aim assist (<kbd>Tab</kbd>).</p>
+
+<h2 id="editor">The generators in the editor</h2>
+<p>The content editor, FrenteSonoroEditor.exe (you can also open it from Create, "Open the content editor"), uses the same generators. Its menus and shortcuts are in the <a href="editor_en.html">editor manual</a>; in short:</p>
+<ul>
+<li>New, "Map" (<kbd>Control</kbd> + <kbd>Shift</kbd> + <kbd>M</kbd>): asks for name, biome and seed and creates a map file with all the generator's fields, so you can adjust each one. It is saved in "Your maps".</li>
+<li>New, "Mission" (<kbd>Control</kbd> + <kbd>Shift</kbd> + <kbd>I</kbd>): asks for map, template, team, difficulty, name and seed, and generates the mission with its objectives and briefing. It is saved in "Your missions".</li>
+<li>Tools, "Test map" (<kbd>F5</kbd>): generates the open map (or the open mission's map) and describes what it contains: flags, bases, villages, buildings, zones, airstrips, vehicles, water and heights.</li>
+<li>Tools, "Test mission" (<kbd>Shift</kbd> + <kbd>F5</kbd>): describes the mission as the game will speak it and warns if the briefing no longer matches the objectives.</li>
+<li>Tools, "Rebuild the mission briefing": rewrites the briefing with the current objectives.</li>
+<li>Tools, "Validate the open file" (<kbd>F7</kbd>): checks the map file or mission against the game's rules.</li>
+<li>Flags, objectives and vehicles are added with templates, and every change can be undone with <kbd>Control</kbd> + <kbd>Z</kbd>.</li>
+</ul>
+<p>In the editor you can change fields that the game's menus do not offer, such as the position and name of each flag, the names of flags and villages, the position of the bases or the exact list of vehicles. All the details are in the <a href="editor_en.html">editor manual</a>.</p>
+
+<h2 id="archivos">The files</h2>
+<ul>
+<li>Standard maps: <code>data\mapas</code>. Your maps: <code>data\mapas_usuario</code>.</li>
+<li>Standard missions: <code>data\misiones</code>. Your missions: <code>data\misiones_usuario</code>.</li>
+<li>They are .json files in the source code and protected .fsd files in the compiled game (the game reads both). A map is a short file (biome, size, seed, terrain and little else) and the game builds the 3D map from it, the same way on your computer, on the server and on the other players' computers. A mission stores its map file inside it, so it can be shared on its own.</li>
+<li>To share a map or a mission, copy its file into the same folder on the other player's computer.</li>
+</ul>
+<p>Back to the <a href="manual_en.html">manual</a>.</p>
+</body>
+</html>

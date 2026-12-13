@@ -1,0 +1,42 @@
+{
+ "id": "bzura_1939",
+ "orden": 17,
+ "nombre": "El Bzura",
+ "guerra": "segunda_guerra",
+ "descripcion": "Septiembre de 1939: la única gran contraofensiva polaca y la retirada por el bosque de Kampinos hacia Varsovia.",
+ "narracion": "Noche del 9 de septiembre de 1939. Dos ejércitos polacos que se retiraban se dan la vuelta y cruzan el Bzura.",
+ "tickets": 150,
+ "batallones": 3,
+ "fases": [
+  {
+   "mapa": "h_bzura",
+   "nombre": "El Bzura",
+   "narracion": "Contraataque nocturno contra el flanco de una división alemana.",
+   "hora": "noche",
+   "clima": "despejado"
+  },
+  {
+   "mapa": "h_kampinos",
+   "nombre": "El bosque de Kampinos",
+   "narracion": "Romper el cerco y llegar a Varsovia entre los pinos.",
+   "hora": "noche",
+   "clima": "niebla"
+  }
+ ],
+ "refuerzos": {
+  "A": {
+   "tipo": "artilleria_pesada",
+   "nombre": "Las baterías polacas de setenta y cinco milímetros"
+  },
+  "B": {
+   "tipo": "bombarderos",
+   "nombre": "Los bombarderos de la Luftwaffe"
+  }
+ },
+ "final_A": "Los polacos llegan a Varsovia.",
+ "final_B": "El cerco se cierra sobre el Bzura.",
+ "bandos": {
+  "A": "Polonia",
+  "B": "Alemania"
+ }
+}

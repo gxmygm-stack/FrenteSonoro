@@ -1,0 +1,101 @@
+Sound Front music
+
+This folder holds the game's music. The pieces (their names end in _flow_NN) were generated with Google Flow Music from the project's prompts; the earlier versions, composed procedurally, can be recreated with herramientas\generar_musica.py. To replace a piece with your own, use herramientas\importar_musica.py or copy your file into the folder. There is one subfolder for each situation in the game. When that situation comes up, the game picks a piece from the matching folder and plays it.
+
+
+The folders and when each one plays
+
+menu: the main menu. A solemn, heroic orchestral march.
+
+carga: the loading screen, while a match or a map is being prepared. A short, calm tension background.
+
+briefing: the briefing before a mission, when the objectives are explained. Military snare drum and low strings.
+
+entrenamiento: the training ground. A light, lively march.
+
+combate_calma: during the match, when there has been no fighting nearby for a while. It is very discreet, low music, so it does not cover the game sounds, which are what guide you.
+
+combate_tension: during the match, when enemies are near or a flag is being contested. An insistent rhythm that warns you something is about to happen.
+
+combate_intenso: during the match, in the thick of combat. Driving percussion and brass, leaving room for the gunfire.
+
+aire: while you fly a plane.
+
+mar: in naval operations and landings, on board a ship or a landing craft.
+
+victoria: when you win a match or mission. A short fanfare that does not repeat.
+
+derrota: when you lose a match or mission. A short, sad piece that does not repeat.
+
+creditos: the credits screen.
+
+generador: the map and mission generator screens. A calm background for thinking.
+
+sigilo: stealth missions while you have not been discovered (night infiltrations, rescues, raids). Very restrained. If it is empty, the combate_calma music plays.
+
+
+Folders for each era
+
+Some folders end with the name of an era, for example combate_intenso_vietnam. Those folders only play in battles of that era, and there they are used instead of the normal folder. If the era folder does not exist or is empty, the normal one plays. They never play in Second World War battles. The era of a battle is the era of the armies fighting on its map.
+
+The Vietnam War comes with the game. Its folders are right here:
+
+briefing_vietnam: the briefing. A dry string ostinato, a restrained snare drum and a humid pad.
+
+combate_calma_vietnam: the calm during the match, patrolling through the jungle. Very discreet, low and humid.
+
+combate_tension_vietnam: enemies nearby. A dry, insistent pulse of strings and timpani.
+
+combate_intenso_vietnam: full combat. Dry, driving percussion and off-beat brass.
+
+sigilo_vietnam: night stealth missions in the jungle. Very restrained. If it is empty, the sigilo music plays.
+
+aire_vietnam: while you fly a helicopter or a plane. An ostinato that recalls the beat of the rotor blades.
+
+victoria_vietnam: when you win. Short, sober and not looped.
+
+derrota_vietnam: when you lose. A short elegy, not looped.
+
+Eras of the example mods: the Korean War (folders ending in _corea), the First World War (ending in _primera_guerra) and the fictional world of The Archipelago of Ash (ending in _ceniza). For each one you can use briefing, combate_calma, combate_intenso and victoria, for example briefing_corea, combate_calma_primera_guerra or victoria_ceniza. Normally those folders go inside the mod itself, in data\mods\<mod folder>\musica\, so the music travels with the mod; if you create them here, in data\musica, they also work. Any other situation in those eras uses the normal folder.
+
+
+Using your own music
+
+You can copy your own music files into any of these folders. The game accepts OGG, MP3, WAV and FLAC files.
+
+If you leave several files in a folder, the game picks one at random each time that situation starts. That way you can add new pieces to the ones already there.
+
+If you want only your music to play, delete the files already in the folder and leave yours.
+
+Do not rename the folders: the game looks for them by their exact name. File names, on the other hand, can be whatever you like.
+
+If a folder is left empty, no music plays in that situation.
+
+For the format, OGG or MP3 at 44,100 Hz in stereo is recommended. Try to keep the music from being too loud: the game mixes it below the sound effects, which are what give you the information.
+
+In the project's adjuntos\musica folder there is a file called PROMPTS_MUSICA.md with a complete prompt for each folder, including the era folders, ready to paste as is into an artificial intelligence music generator. Next to it is PROMPTS_MUSICA.html, the same information as a web page with a "Copiar" (Copy) button for each prompt, in English and in Spanish.
+
+
+The music that comes with the game
+
+The files that come in these folders, with names like menu_01.ogg or combate_intenso_02.ogg, are placeholder music. They were created by computer with the herramientas\generar_musica.py program, without recordings. You can safely delete them once you have your own music.
+
+If you delete them and want them back, run this command from the game folder:
+
+.venv\Scripts\python.exe herramientas\generar_musica.py
+
+That command only recreates the files that are missing. To remake all of them, add --forzar at the end. To remake only some folders, add --solo followed by their names separated by commas, for example --solo menu,aire. The Vietnam War tracks are written as scores in herramientas\musica\partituras\vietnam.json, which you can edit; you remake them, for example, with --solo combate_intenso_vietnam --forzar.
+
+
+How the game plays music
+
+When the situation changes, for example from calm to combat, the piece that was playing fades out and the new one comes in with a fade of one and a half seconds, with no abrupt cuts. During combat, changes between calm, tension and intense are grouped so the music does not jump from piece to piece: at most it changes once every 8 seconds.
+
+Music loops for as long as the situation lasts. The built-in pieces are prepared so the jump from the end back to the start is not noticeable. If you use your own music, ideally it should also start and end so the loop is smooth.
+
+The victory and defeat pieces play only once and do not repeat.
+
+
+Music volume and turning music off
+
+The music volume and the option to turn it on or off are in the Options menu, in the Sound and music section.

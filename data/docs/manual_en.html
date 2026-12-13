@@ -1,0 +1,1280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sound Front 1.4.8 manual</title>
+<style>body{font-family:Segoe UI,Arial,sans-serif;font-size:1.1em;line-height:1.5;max-width:50em;margin:1em auto;padding:0 1em}kbd{font-family:inherit;font-weight:bold}</style>
+</head>
+<body>
+<h1>Sound Front 1.4.8 manual</h1>
+<p>Sound Front (Frente Sonoro) is a three-dimensional war audio game set in World War II and the Vietnam War, with combined-arms battles: infantry, armour, planes, helicopters and ships on the same battlefield. Each side fights with the real weapons and vehicles of its army. It is made to be played from start to finish without looking at the screen, with the keyboard, a screen reader or the Windows voice, and headphones.</p>
+<p>You navigate this manual by headings: with NVDA or JAWS, the <kbd>H</kbd> key jumps to the next heading and the number <kbd>2</kbd> to the next main section. The full list of keys is in a separate document: <a href="teclas_en.html">Sound Front keys</a>.</p>
+
+<h2 id="indice">Contents</h2>
+<ul>
+<li><a href="#primeros-pasos">Getting started</a></li>
+<li><a href="#menus">Moving around the menus</a></li>
+<li><a href="#menu-principal">The main menu</a></li>
+<li><a href="#modos">Game modes</a></li>
+<li><a href="#historicas">Historical battles and landscapes</a></li>
+<li><a href="#ejercitos">Real armies and their arsenal</a></li>
+<li><a href="#aparicion">Spawning, falling and spawning again</a></li>
+<li><a href="#peloton">Your squad: switching soldiers and formation</a></li>
+<li><a href="#a-pie">Moving on foot</a></li>
+<li><a href="#clases">The seven classes</a></li>
+<li><a href="#armas">Weapons and equipment</a></li>
+<li><a href="#armas-nuevas">Heavy weapons, mines and traps</a></li>
+<li><a href="#apoyo">Healing, repairing, ammunition and mines</a></li>
+<li><a href="#vehiculos">Vehicles and emplacements</a></li>
+<li><a href="#vietnam">Vietnam: helicopters, napalm, tunnels and rivers</a></li>
+<li><a href="#enemigo">How the enemy thinks</a></li>
+<li><a href="#sigilo">Stealth, night and weather</a></li>
+<li><a href="#francotirador">Snipers and bell towers</a></li>
+<li><a href="#supresion">Suppressive fire</a></li>
+<li><a href="#sonido-mundo">How the battlefield sounds</a></li>
+<li><a href="#orientacion">Finding your way without sight</a></li>
+<li><a href="#orientacion-combate">Orientation and combat: aids in 1.4.0</a></li>
+<li><a href="#punteria">Aiming: the aim assist</a></li>
+<li><a href="#vuelo">Flight aids</a></li>
+<li><a href="#radio">Radio, orders and chat</a></li>
+<li><a href="#mando-logistica">Commander, logistics, destruction and weather</a></li>
+<li><a href="#operaciones">Operations, champion, secrets and anniversaries</a></li>
+<li><a href="#voz">What the game says and the voices</a></li>
+<li><a href="#tutoriales">Training and tutorials</a></li>
+<li><a href="#aprender">Learning by playing: assistant, shooting range, challenges, glossary and hints</a></li>
+<li><a href="#perfiles">Player profiles</a></li>
+<li><a href="#opciones">Options</a></li>
+<li><a href="#laboratorio">3D sound lab and learning the sounds</a></li>
+<li><a href="#perfil">Your profile</a></li>
+<li><a href="#generadores">Map and mission generators</a></li>
+<li><a href="#multijugador">Multiplayer</a></li>
+<li><a href="#actualizaciones">Updates</a></li>
+<li><a href="#mando">Playing with a controller</a></li>
+<li><a href="#mods">Mods</a></li>
+<li><a href="#personalizar">Sound packs, music, voices and editor</a></li>
+<li><a href="#problemas">Troubleshooting</a></li>
+<li><a href="#archivos">Where the game stores everything</a></li>
+<li><a href="#creditos">Credits and contact</a></li>
+</ul>
+
+<h2 id="primeros-pasos">Getting started</h2>
+<h3>What you need</h3>
+<ul>
+<li>64-bit Windows 10 or 11. You do not need to install Python: the compiled game includes it.</li>
+<li>Headphones. The sound is binaural (HRTF): with headphones you can tell front from back and up from down. You can play with speakers, but you lose part of that information; in that case turn off "HRTF binaural" in Options, Sound and music.</li>
+<li>A screen reader (NVDA, JAWS, Narrator or another). If none is running, the game speaks with the Windows voice (SAPI).</li>
+<li>Optional: an Xbox, PlayStation, Nintendo or compatible controller. Everything can also be done with the keyboard.</li>
+</ul>
+<h3>Installing</h3>
+<ol>
+<li>Download the file FrenteSonoro-1.4.8.zip from the project's releases page on GitHub: <a href="https://github.com/hxebolax/FrenteSonoro/releases">https://github.com/hxebolax/FrenteSonoro/releases</a>.</li>
+<li>Unzip it wherever you like, for example in Documents. You get a folder called FrenteSonoro.</li>
+<li>Open the folder and run FrenteSonoro.exe.</li>
+</ol>
+<p>The game is portable: it installs nothing in Windows and does not write to the registry. Everything that is yours (options, profile, keys, the maps and missions you create, logs) is saved in the data folder, inside the game folder. To take it to another computer, copy the whole folder.</p>
+<h3>The first time</h3>
+<p>When you open it for the first time, the setup assistant opens (see <a href="#aprender">Learning by playing</a>): language, player profile, sound and headphones, voice, level of aids, and keyboard or controller, step by step. On each option, <kbd>F1</kbd> says what it is for. If you do not know which profile to choose, choose "First time". After that, we recommend this order:</p>
+<ol>
+<li>Learn and help, 3D sound lab: check with your headphones that you can tell the directions apart.</li>
+<li>Play, Training and tutorials: start with "Movement and orientation" and continue in order.</li>
+<li>A quick match on the Training Ground, with few soldiers and easy bots.</li>
+</ol>
+<p>The game window shows the last message in large print, for people with low vision. The game needs the keyboard focus: if you switch to another window with <kbd>Alt</kbd> + <kbd>Tab</kbd>, go back to the game window to keep playing.</p>
+
+<h2 id="menus">Moving around the menus</h2>
+<p>All menus work the same way. When they open, they say their title and the option you are on with its position, for example "Play, 1 of 7". If you prefer not to hear the position, turn off "Say the position in menus" in Options, General.</p>
+<ul>
+<li><kbd>Up arrow</kbd> and <kbd>Down arrow</kbd> move through the options; <kbd>Home</kbd> and <kbd>End</kbd> go to the first and the last; <kbd>Page Up</kbd> and <kbd>Page Down</kbd> jump ten at a time.</li>
+<li><kbd>Enter</kbd> or <kbd>Space</kbd> choose the option or check and uncheck a checkbox.</li>
+<li>Settings say their value ("Bot difficulty: normal") and are changed with <kbd>Left arrow</kbd> and <kbd>Right arrow</kbd>.</li>
+<li>Pressing a letter jumps to the next option that starts with it.</li>
+<li><kbd>F1</kbd> explains the option you are on. <kbd>F2</kbd> repeats the last message.</li>
+<li><kbd>Escape</kbd> goes back. All menus also end with the option "Back", which does the same, except the main menu, yes-or-no questions and the menus that already have their own way out: the pause menu (Continue and Leave the match), the spawn menu, the results (Back to the main menu) and the update notice (Later).</li>
+<li>If you turn on "Wrapping menus" in Options, General, moving past the last option to the first, or the other way round, wraps the menu around; the edge sound plays so you know you have wrapped.</li>
+<li>They can also be used with a controller: see <a href="#mando">Playing with a controller</a>.</li>
+</ul>
+<p>Long texts (scoreboard, briefing, key help, a map's description) are read line by line with the arrows, and are closed with <kbd>Enter</kbd> or <kbd>Escape</kbd>. When you type text, the game says each letter; <kbd>Backspace</kbd> deletes, <kbd>Enter</kbd> accepts and <kbd>Escape</kbd> cancels. All of this is detailed in <a href="teclas_en.html#menus">the list of keys</a>.</p>
+
+<h2 id="menu-principal">The main menu</h2>
+<p>The main menu has eight options; the first three open a group:</p>
+<ul>
+<li><strong>Play</strong>:
+<ul>
+<li>Campaigns: stories from World War II and Vietnam, from both sides, plus three original stories, with narration and characters. They are grouped by war.</li>
+<li>Historical battles: the 61 real battles, with their places and their armies.</li>
+<li>Quick match: a battle against bots on the map, mode, war and armies you choose.</li>
+<li>Missions: standalone built-in missions and the ones you have created.</li>
+<li>Training and tutorials: guided step-by-step practice and free training with no enemies.</li>
+<li>Multiplayer: join a server or host a game on your network.</li>
+</ul></li>
+<li><strong>Create</strong>:
+<ul>
+<li>Mission generator: creates new missions on any map from a template.</li>
+<li>Map generator: creates new maps by choosing biome, landscape, the armies of both sides, helipads, size, terrain relief, flags, villages, vegetation, air force, armour and navy.</li>
+<li>Open the content editor: opens the editor in another window (FrenteSonoroEditor.exe); the game stays open.</li>
+</ul></li>
+<li><strong>Learn and help</strong>:
+<ul>
+<li>Learn the sounds: all the sounds in the game, by group, with what they mean.</li>
+<li>Arsenal: weapons and vehicles of each army, with their data and their sound (see <a href="#ejercitos">Real armies and their arsenal</a>).</li>
+<li>3D sound lab: check that you can tell the directions of sound apart.</li>
+<li>Manual and help: opens this manual and the other guides in the browser (also the <a href="mods_en.html">mods guide</a>), reads the list of keys and opens the error log folder.</li>
+</ul></li>
+<li><strong>Options</strong>: player profile, language, voice, menus, sound and music, aids, alerts, the enemy, controls, display, controller, keys and updates.</li>
+<li><strong>Mods</strong>: the installed mods; from here you enable them, disable them and read what each one includes (see <a href="#mods">Mods</a>).</li>
+<li><strong>Your profile</strong>: your matches, victories, kills, captures, campaigns, medals and completed tutorials.</li>
+<li><strong>About and updates</strong>: version, author, a link to buy the author a coffee, project page, report a bug, the author's Mastodon, check for updates and licenses.</li>
+<li><strong>Exit</strong>: asks for confirmation.</li>
+</ul>
+
+<h2 id="modos">Game modes</h2>
+<p>All modes have two sides. On the built-in maps they are the Allies and the Axis; in the historical battles, the real armies that fought there (for example, the United States against Germany at Omaha, or the Viet Cong against Australia at Long Tan). The first side is always the attacker. On landing maps (coast and islands), the first side arrives from the sea with an aircraft carrier and the second defends the land.</p>
+<h3>Conquest</h3>
+<p>This is the main mode. Each team starts with a number of tickets (200 by default). The team that leaves the other with no tickets wins.</p>
+<ul>
+<li>Each death costs its team one ticket.</li>
+<li>Flags are captured by staying in their capture zone, which has a radius of 14 metres. A single soldier takes about 14 seconds to take a neutral flag; with more teammates than enemies in the zone it goes faster (an advantage of up to three counts). An enemy flag is first neutralised and then taken, so it takes twice as long.</li>
+<li>Soldiers on foot and in ground vehicles count in the capture zone; planes and ships do not.</li>
+<li>The team with fewer flags slowly loses tickets when the other has at least half of them: one ticket every 12 seconds for each flag of difference, up to two.</li>
+<li>Your team's flags are spawn points and have ammunition.</li>
+<li>The game warns you when a team has 100, 50, 25 and 10 tickets left.</li>
+<li>If you set a time limit, when it runs out the team with more tickets wins.</li>
+</ul>
+<h3>Team battle</h3>
+<p>No flags: each death takes one ticket from its team and the team that holds out wins.</p>
+<h3>Free training</h3>
+<p>No enemies and no tickets. Next to the base there are practice targets: ahead, at 15, 30, 60 and 120 metres, and to the sides, two more at 45 metres (to pick them with Tab, turn towards them). When you spawn at the base you face the four ahead, and at the base there is a machine-gun nest to practise with; when you knock a target down, it stands up again a few seconds later. You can use all the vehicles on the map. It opens from Training and tutorials, "Free training on any map".</p>
+<h3>Missions</h3>
+<p>A mission is a list of objectives to complete in order: capture or defend a flag, destroy or protect a depot, kill enemies, reach a place, hold out for a time or destroy vehicles. At the start you hear the briefing, and <kbd>K</kbd> repeats the current objective and where it is at any time. If you complete them all, you win; if you lose what you had to protect or your team runs out of tickets, the mission fails. Flags only count in missions that ask you to take or defend one; in a rescue, a sabotage or an infiltration there are no flags to capture, and <kbd>O</kbd> reminds you that <kbd>K</kbd> gives you the objective.</p>
+<p>Besides the campaigns, there are nine built-in standalone missions (in Play, "Missions"):</p>
+<ol>
+<li>Baptism of Fire, in Wheat Valley.</li>
+<li>Sandstorm, in Kasbah Sands.</li>
+<li>Beachhead, in Cape Storm.</li>
+<li>Night in the Port, in Port Hope.</li>
+<li>The Oasis, in Kasbah Sands (with the Axis).</li>
+<li>Hold the Valley, in Wheat Valley (with the Axis).</li>
+<li>Coral Islands, in the Coral Archipelago.</li>
+<li>Final Assault, in Port Hope.</li>
+<li>Sunday at Pearl Harbor, in Pearl Harbor (with the Marines): on 7 December 1941, on the Bofors anti-aircraft guns of Battleship Row, against the Japanese Zeros, Vals and Kates taking off from an island in the bay. You must protect the battleship Arizona, shoot down six planes and hold out against the second wave.</li>
+</ol>
+<p>In each mission's menu you can play it, read the briefing line by line and choose your class at the start. Completed missions are marked "completed". Your own missions can be deleted from that same menu.</p>
+<h3 id="campanas">Campaigns</h3>
+<p>In Play, "Campaigns", you first choose the war: World War II, Vietnam War or Original stories (and the eras that mods bring). Each group says how many campaigns it has. Inside, each campaign belongs to one army: it says its name, the side and how many missions you have completed.</p>
+<p>World War II campaigns, eleven, from both sides:</p>
+<ul>
+<li><strong>From Normandy to the Rhine</strong> (United States, 12 missions): two brothers, a paratrooper of the 101st and a Ranger, from Sainte-Mère-Église and Omaha to Bastogne and Remagen.</li>
+<li><strong>The Great Patriotic War</strong> (Soviet Union, 12 missions): a rifle section from the snow of Moscow to the ruins of Berlin.</li>
+<li><strong>Desert Rats, Jungle Tigers</strong> (United Kingdom and Commonwealth, 10 missions): from Tobruk and El Alamein to Kohima, Monte Cassino and Arnhem.</li>
+<li><strong>Sea of Fire</strong> (Marine Corps, 10 missions): from Pearl Harbor to Guadalcanal, Tarawa, Saipan, Peleliu, Iwo Jima and Okinawa.</li>
+<li><strong>The Long Winter</strong> (Germany, 10 missions): a German platoon from the Libyan desert to Moscow, Normandy and Berlin, told without any glory.</li>
+<li><strong>Flowers of Ash</strong> (Japan, 9 missions): five young men from a fishing village, from New Guinea and Guadalcanal to India and the Pacific islands.</li>
+<li><strong>September</strong> (Poland, 1939, 6 missions): from Westerplatte and the cavalry at Mokra to the bunkers of Wizna, the barricades of Warsaw, the Bzura and the Kampinos forest. Almost all of them are about holding out: that is how that month was.</li>
+<li><strong>The 303</strong> (Poland, forces in the West, 5 missions): the Polish No. 303 Squadron in the Battle of Britain, in 1940. The alarm sounds at Northolt, you run to your Hurricane, take off and shoot down the bombers.</li>
+<li><strong>Anders' Road</strong> (Poland, forces in the West, 7 missions): from the Soviet camps to Tobruk, Gazala, Monte Cassino, Piedimonte, Ancona and Bologna.</li>
+<li><strong>The Mace</strong> (Poland, forces in the West, 5 missions): Maczek's armoured division at Falaise and Hill 262, Sosabowski's paratroopers at Driel and the liberation of Breda without artillery.</li>
+<li><strong>From Lenino to Berlin</strong> (Poland, 1st Army in the East, 5 missions): from Lenino to Kołobrzeg, the Oder and the Polish flag over Berlin's Victory Column.</li>
+</ul>
+<p>Vietnam War campaigns, four:</p>
+<ul>
+<li><strong>Copper Skies</strong> (United States, 12 missions): the air cavalry and the Marines, from Ia Drang to Hill 937.</li>
+<li><strong>The Long Road South</strong> (North Vietnam, 11 missions): a peasant from the Red River delta, from Dien Bien Phu in 1954 to Saigon in 1975.</li>
+<li><strong>Beneath the Earth</strong> (Viet Cong, 9 missions): a guerrilla cell in the tunnels of Cu Chi, Long Tan, the Mekong Delta and Tet.</li>
+<li><strong>The Forgotten</strong> (South Vietnam, 8 missions): a South Vietnamese paratrooper company, from Tet to the fall of Saigon.</li>
+</ul>
+<p>That makes 103 new missions in real places. The characters are fictional, within real units and events, and the stories of all sides are told with respect: fear, comradeship and the cost of war, without glorifying anyone.</p>
+<p>In "Original stories" you still have the three campaigns from the previous version, with seven missions each:</p>
+<ul>
+<li><strong>Tide of Steel</strong>: from the landing at Cape Storm to the iron storm of Wheat Valley, by way of the bell tower of Saint-Aubert, some stolen papers and the rescue of prisoners.</li>
+<li><strong>Sand and Thirst</strong>: the Kasbah desert, from a forced landing to a marksmen's duel in the dunes.</li>
+<li><strong>Islands of Smoke</strong>: the Coral Archipelago, amid fog, a radio station, a hospital and the volcano.</li>
+</ul>
+<p>Each campaign says how many missions you have completed. Inside you can listen to the prologue (it plays by itself only the first time), meet the characters and choose a mission. Missions are played in order: the next one unlocks when you complete the previous one, and the others are shown as locked. In each mission you can listen to the introduction, read the briefing and choose your class at the start (each mission has its own time of day and weather: many are at night or in fog). When you complete it, the ending is narrated and, on the results screen, you can go on to the "Next campaign mission"; if you fail, "Retry the mission". When you finish the campaign you hear the epilogue.</p>
+<p>The campaigns have recorded narration in Spanish and in English (in data\voces\idioma\narrador). If a recording is missing, the game voice reads it. Your progress is saved automatically in your profile each time you win a mission, without doing anything, and it is kept when you close the game and when you update it.</p>
+<p>Medals earned in campaign missions and announced in the results:</p>
+<ul>
+<li>Medal of Valor: complete a campaign mission.</li>
+<li>Ghost Medal: complete a stealth mission without the alarm going off.</li>
+<li>Untouchable Cross: complete a mission without falling even once.</li>
+<li>Marksman Badge: kill ten or more enemies in one mission.</li>
+<li>Campaign Star: finish a whole campaign.</li>
+</ul>
+<h3>Quick match</h3>
+<p>Before starting you choose:</p>
+<ul>
+<li>Map (as you move, <kbd>F1</kbd> reads its description).</li>
+<li>Mode: Conquest or Team battle.</li>
+<li>War: "the map's", World War II or Vietnam War (and the eras from mods). It changes the weapons, the vehicles, the sounds and the shouts of both sides. When you choose a war, two typical armies of that war are set: the United States against Germany in World War II, and the United States against North Vietnam in Vietnam.</li>
+<li>First side's army and Second side's army: "the map's" or any of the armies of that war. If you have not chosen a war, they all appear with their era in brackets. <kbd>F1</kbd> describes the army.</li>
+<li>Your side: the first or the second, with the name of its army. You can play with either of them.</li>
+<li>Map size: the default, one and a half times, double or triple (up to 4,000 metres per side). The map is generated again from its seed.</li>
+<li>Soldiers per team, counting you: from 2 to 64. With 16 per team there are 32 combatants; with more than 32 per team you need a powerful computer.</li>
+<li>Your squad: from 0 (you go alone) to 12 soldiers with you, who follow your orders.</li>
+<li>Time of day: day, dusk or night.</li>
+<li>Weather: clear, fog, rain, storm or wind.</li>
+<li>Vehicles: all, no planes, no tanks or armour, or none (infantry only).</li>
+<li>Respawn time: from 3 to 30 seconds (6 by default).</li>
+<li>Bot difficulty: easy (recruit), normal (regular), hard (veteran), elite or custom. These are the levels of the enemy's intelligence (see <a href="#enemigo">How the enemy thinks</a>).</li>
+<li>Tickets: from 50 to 500.</li>
+<li>Time limit: no limit, 10, 20 or 30 minutes.</li>
+</ul>
+<h3>The built-in maps</h3>
+<ul>
+<li><strong>Wheat Valley</strong> (countryside): farm fields, two villages and a river that splits the valley. Armour, infantry and aircraft.</li>
+<li><strong>Kasbah Sands</strong> (desert): dunes and stony ground, an oasis and some ruins. Ground for tanks and fighters.</li>
+<li><strong>Cape Storm</strong> (coast): a landing on a fortified coast. The Allies arrive from the aircraft carrier in landing craft and planes; the Axis defends the beach, the lighthouse and the bunkers.</li>
+<li><strong>Port Hope</strong> (port): a port city with docks, warehouses and a bay. House-to-house fighting, on the docks and on the water.</li>
+<li><strong>Coral Archipelago</strong> (islands): islands separated by the sea; you can only get there by boat or by plane.</li>
+<li><strong>Training Ground</strong> (countryside): a small valley for learning, with a base with vehicles and planes, a village, three flags and targets.</li>
+</ul>
+<p>The maps have terrain relief, rivers and coasts, buildings of several floors with doors and stairs, different surfaces (grass, earth, sand, rock, track, cobbled street, water, wood, metal deck, concrete, snow, mud, rubble and volcanic sand) that sound different when you step on them, airstrips and zones with their own soundscape.</p>
+<h3>End of the match</h3>
+<p>At the end it says whether you won, lost or drew, the reason and your summary: kills, deaths, captures and points. From there you can view the scoreboard, play again (in quick matches) or go back to the main menu. The result is added to your profile.</p>
+<p>Leave the match, from the pause menu or from the spawn menu, asks for confirmation and takes you straight to the main menu.</p>
+
+<h2 id="historicas">Historical battles and landscapes</h2>
+<p>In Play, "Historical battles", you find the game's 61 real battles. The menu is the same as the quick match menu, but the first option, "Battle", only goes through the historical maps and says their war. <kbd>F1</kbd> on a battle reads its description: the date and what happened. The flags carry the names of the real places, in order, from the attacking side's base to the defending side's base, and the villages are named after the real ones. Each side fights with its own army, although you can change it in the menu.</p>
+<p>The historical battles can also be chosen in the quick match, alongside the built-in maps, and they are the settings of the new campaigns.</p>
+<h3>World War II, 48 battles</h3>
+<ul>
+<li>Western Europe: Omaha Beach, Pointe du Hoc, Sainte-Mère-Église, Carentan, Caen, Arnhem Bridge, Bastogne, Hürtgen Forest, Remagen Bridge.</li>
+<li>Eastern Front: The Gates of Moscow, Stalingrad, Prokhorovka, Operation Bagration, Seelow Heights, Berlin.</li>
+<li>Africa and Italy: Tobruk, El Alamein, Kasserine Pass, Sicily, Monte Cassino, Anzio.</li>
+<li>Pacific and Asia: Pearl Harbor, Guadalcanal, Tarawa, Saipan, Peleliu, Iwo Jima, Okinawa, Kohima, Kokoda Track.</li>
+<li>Poland and its soldiers: Westerplatte, Mokra, Wizna, Warsaw in 1939, the Bzura, the Kampinos forest, the Battle of Britain, Gazala, Piedimonte San Germano, Ancona, Bologna, Falaise and Hill 262, Driel, Breda, Lenino, Kołobrzeg, Siekierki and Charlottenburg in Berlin.</li>
+</ul>
+<h3>Vietnam War, 13 battles</h3>
+<ul>
+<li>Dien Bien Phu (1954), Ia Drang Valley, Hue, Saigon during the 1968 Tet, Hamburger Hill, Khe Sanh, Cu Chi Tunnels, Long Tan, Dak To, The Ho Chi Minh Trail, Mekong Delta, An Loc and Saigon in April 1975.</li>
+</ul>
+<p>Mods can add more battles: they appear in this same list.</p>
+<h3>The landscapes</h3>
+<p>Besides its shape (countryside, desert, coast, islands or port), each map can have a landscape that changes the vegetation, the ground you walk on, the ambience you hear and the echo of the place:</p>
+<ul>
+<li><strong>Snow</strong>: fir forests and snowy ground that crunches underfoot. For example, Bastogne or Moscow.</li>
+<li><strong>Ruins</strong>: a bombed city, with many more buildings, streets of rubble, debris and craters. Long echo between the walls. For example, Stalingrad, Berlin or Hue.</li>
+<li><strong>Jungle</strong>: very thick vegetation of trees, palms and bamboo, and muddy ground. For example, Guadalcanal, Ia Drang or Cu Chi.</li>
+<li><strong>Volcano</strong>: a large volcanic mountain next to the shore, rocks and volcanic sand. For example, Iwo Jima.</li>
+<li><strong>Bocage</strong>: fields enclosed by tall hedgerows, as in Normandy. For example, Carentan or Omaha.</li>
+<li><strong>Steppe</strong>: almost flat with very few trees: you can see and shoot from far away. For example, Prokhorovka.</li>
+<li><strong>Mountain</strong>: much higher relief, rocks and forest on the slopes, and valley echo. For example, Monte Cassino, Khe Sanh or Dien Bien Phu.</li>
+<li><strong>Tropics</strong>: palm groves. For example, Tarawa or Okinawa.</li>
+</ul>
+<p>When you enter a zone its name is spoken, as always ("the snowy forest", "the jungle", "the ruined park"...). The <kbd>L</kbd> key says the ground you are standing on. The echo of the place can only be heard with the surround sound engine (OpenAL).</p>
+
+<h2 id="ejercitos">Real armies and their arsenal</h2>
+<p>Each side fights with a real army and its arsenal of the period: about 230 historical weapons and 180 historical vehicles, each with its own sound. The classes are the same for everyone, but each army puts its own weapons in each slot: the rifle of the 1944 American soldier is the M1 Garand, the German's is the Kar98k, and the Soviet's, the Mosin-Nagant. If an army did not have a weapon or a vehicle, it does not have it in the game: for example, the Viet Cong has no tanks or planes.</p>
+<h3>World War II</h3>
+<ul>
+<li><strong>United States</strong>: M1 Garand, M1 carbine, Thompson, BAR, trench shotgun, bazooka, Browning machine gun, 60 millimetre mortar and flamethrower. Sherman, Pershing, M3 half-track, Mustang and B-25.</li>
+<li><strong>Marine Corps</strong>: the same weapons, with the Corsair fighter, the Dauntless bomber and the LVT amphibian for landings.</li>
+<li><strong>United Kingdom and Commonwealth</strong>: Lee-Enfield, Sten, Bren, De Lisle silent carbine, PIAT, Vickers machine gun and flamethrower. Cromwell, Churchill, Universal Carrier, Spitfire and Mosquito.</li>
+<li><strong>Soviet Union</strong>: Mosin-Nagant, PPSh-41, DP-28, PTRD anti-tank rifle, Maxim machine gun. T-34, KV-1, Katyusha rockets, Yak-9 and Il-2.</li>
+<li><strong>Germany</strong>: Kar98k, MP40, StG 44, MG42, Panzerschreck and Panzerfaust, stick grenade. Panzer IV, Tiger, half-track, Bf 109 and the Stuka.</li>
+<li><strong>Japan</strong>: Arisaka, Type 100 submachine gun, Type 99 and Type 92 machine guns, light mortar and flamethrower. Chi-Ha, the Zero fighter and the Val bomber.</li>
+<li><strong>Italy</strong>: Carcano, Beretta MAB 38, Breda, Solothurn anti-tank rifle. M13/40 tank, Macchi C.202 fighter and SM.79 bomber. It has no flamethrower.</li>
+<li><strong>Poland (1939)</strong>: Karabinek wz. 29 rifle, wz. 98 carbine, wz. 28 automatic rifle, wz. 35 "Ur" anti-tank rifle, Vis pistol, ckm wz. 30 machine gun and wz. 36 grenade launcher. 7TP tank, TKS tankette, PZL P.11c fighter, PZL.37 Łoś bomber and the destroyer ORP Błyskawica. It had no standard-issue submachine guns (the Mors, of which about thirty-six were made, can be chosen as a rarity) or scoped sniper rifle.</li>
+<li><strong>Poland, forces in the West</strong>: British equipment (Lee-Enfield, Sten, Bren, PIAT and the Boys anti-tank rifle of Tobruk), the Sherman V, the Sherman Firefly and the Hurricane of No. 303 Squadron.</li>
+<li><strong>Poland, 1st Army in the East</strong>: Soviet equipment (Mosin and its M44 carbine, PPSh, DP-28), T-34-85, IS-2, Yak-9 and Il-2.</li>
+<li><strong>Germany (1939-1940)</strong>: the army of the start of the war: MP 38, MG 34, PzB 39 anti-tank rifle, Panzer II, Panzer 38(t), Sd.Kfz. 231 armoured car, Bf 109 E, He 111 and Do 17. Still without Panzerfaust, MP 40 or Panther.</li>
+</ul>
+<p>In some battles soldiers of two armies fight together, as they did in reality: at Tobruk, in October 1941, some of the British squads are Polish, from the Carpathian Brigade; in Berlin's Tiergarten, on 30 April 1945, some of the Soviet ones are from the Polish "Kościuszko" division. Each one carries its own weapons, names and battle cries. Your squad is always from your own army.</p>
+<h3>Vietnam War</h3>
+<ul>
+<li><strong>United States</strong>: M16, M14, M60 machine gun, Ithaca shotgun, M79 grenade launcher, M72 rocket, Claymore mine and flamethrower. Huey and Cobra helicopters, F-4 Phantom jet, Skyraider attack plane, M113 carrier, Patton tank and PBR river patrol boat.</li>
+<li><strong>South Vietnam</strong>: M16, M2 carbine, Garand, BAR, Thompson and M79. Huey, M41 tank, F-5 and boats.</li>
+<li><strong>Australia and New Zealand</strong>: L1A1 rifle, Owen submachine gun, M60, M79 and Claymore. Centurion tank, M113 and Huey.</li>
+<li><strong>North Vietnam</strong>: AK-47, SKS, RPD, RPG rocket launcher and flamethrower. T-55 and PT-76 tanks, MiG-21 and MiG-17, ZPU anti-aircraft gun and sampans. It also spawns through tunnels.</li>
+<li><strong>Viet Cong</strong>: Type 56 rifle, SKS, MAT-49, RPD, RPG-2, punji stake traps and home-made mines. No tanks or planes; it spawns through hidden tunnels.</li>
+<li><strong>French Union</strong> (Indochina, 1954): MAS-36, MAT-49, FM 24/29 light machine gun, bazooka. Chaffee tank, Bearcat fighter and the Dakota.</li>
+</ul>
+<h3>The Arsenal</h3>
+<p>In Learn and help, "Arsenal: weapons and vehicles of each army", you can get to know them all without playing:</p>
+<ol>
+<li>Choose the war.</li>
+<li>Choose the army. <kbd>F1</kbd> describes it.</li>
+<li>Go through the list with the arrows: first the weapons (name, damage, rounds per magazine and range) and then the vehicles (name, speed and armour). As you move, or with <kbd>F1</kbd>, it says what each one is.</li>
+<li><kbd>Enter</kbd> plays its sound: the weapon's shot, or the vehicle's engine for four seconds.</li>
+</ol>
+<p>That way you learn by ear what is shooting at you: the "ping" of the Garand when it empties, the buzzsaw of the MG42 or the "whop-whop" of a Huey.</p>
+
+<h2 id="aparicion">Spawning, falling and spawning again</h2>
+<p>At the start and each time you fall, the spawn menu opens:</p>
+<ul>
+<li><strong>Spawn at</strong>: with <kbd>Left arrow</kbd> and <kbd>Right arrow</kbd> you choose your team's base (or the aircraft carrier), one of your team's flags, a friendly vehicle that is a spawn point and has room (armoured carrier, landing craft, transport helicopter or patrol boat) or, if your army has them, a tunnel entrance. After your first death it also says in which direction and how far away each point is.</li>
+<li><strong>Class</strong>: with <kbd>Left arrow</kbd> and <kbd>Right arrow</kbd>; <kbd>F1</kbd> describes the class and says which weapons it carries with your army.</li>
+<li><strong>Main weapon</strong>: the weapon in slot 1, chosen from those of the class and your army (for example, the American assault soldier can carry the BAR, the Thompson, the M3, the M1 carbine or the shotgun). <kbd>F1</kbd> describes the weapon.</li>
+<li><strong>Spawn</strong>: enters combat. If you cannot yet, it says how many seconds are left. Between one death and the next spawn there are 6 seconds by default (in a quick match this can be changed).</li>
+<li><strong>Take control of a squadmate</strong>: only appears if you have squadmates still alive. Instead of waiting, you keep fighting in the body of one of them (see <a href="#peloton">Your squad</a>).</li>
+<li>It also has Scoreboard, Flag status, Explore the map and Leave the match.</li>
+</ul>
+<p>When you spawn, it says where you are and which compass point you are facing. If you want to change class or place without waiting to fall, press <kbd>F11</kbd> twice in a row: you leave the body and return to the spawn menu (in conquest it costs a ticket, like any death).</p>
+<p>When a soldier falls, they leave their kit on the ground. If you go up to it and press <kbd>E</kbd>, you pick it up and switch to their class with their kit.</p>
+<p>If a team runs out of tickets it can no longer respawn. If a team's aircraft carrier is destroyed, that team loses the base as a spawn point.</p>
+
+<h2 id="peloton">Your squad: switching soldiers and formation</h2>
+<p>You lead a squad of bots (in a quick match you choose from 0 to 12). They follow you, carry out your orders (<kbd>U</kbd>) and report the enemies they see.</p>
+<h3>Wedge formation</h3>
+<p>When they follow you, your squadmates move in a wedge behind you: each one always in the same slot, in two wings opening backwards, so they do not block your line of fire. When things are calm they stay about 4 to 8 metres away; inside a building, closer, at 3 to 5; in combat they spread out to 8 to 15 metres.</p>
+<h3>Switching soldiers</h3>
+<p>You can move into the body of another living soldier in your squad, as in classic tactical games:</p>
+<ul>
+<li>Press <kbd>Shift</kbd> + <kbd>U</kbd> to take control of the next squadmate. With a controller, holding View, press Y. Only living squadmates less than 300 metres away count.</li>
+<li>You take their place, with their health, their class, their weapons and their stance, and the bot keeps the body you leave. The game says "You are now" with their name, their class, their health and their stance, and the squadmate answers over the radio.</li>
+<li>If you are in a vehicle or they are in one, the switch respects the seats.</li>
+<li>You have to wait about 12 seconds between one switch and the next.</li>
+<li>You cannot switch right after being hit, nor to a squadmate who has just been wounded: the game says "Not now: you're under fire. Get to cover first."</li>
+<li>If nobody is left, it says "There's no squadmate you can take over."</li>
+</ul>
+<p>When you fall, you do not need to wait to respawn: press <kbd>Shift</kbd> + <kbd>U</kbd>, or choose "Take control of a squadmate" in the spawn menu. That option gives the list of your living squadmates with their class, direction and distance, so you can choose which one to switch to.</p>
+<p>It only works with your squad of bots. In multiplayer you cannot take over another person's body.</p>
+
+<h2 id="a-pie">Moving on foot</h2>
+<ul>
+<li><kbd>W</kbd> and <kbd>S</kbd> move forward and back; <kbd>A</kbd> and <kbd>D</kbd> step sideways.</li>
+<li><kbd>Left arrow</kbd> and <kbd>Right arrow</kbd> turn while you hold them (at 120 degrees per second by default; this can be changed in Options). When you release them, the compass point you are facing is spoken.</li>
+<li><kbd>Comma</kbd> and <kbd>Period</kbd> turn 45 degrees at once; <kbd>Hyphen</kbd> turns you around.</li>
+<li><kbd>Up arrow</kbd> and <kbd>Down arrow</kbd> raise and lower your aim; when you release them the degrees are spoken. <kbd>0</kbd> levels your aim.</li>
+<li><kbd>Left Shift</kbd> runs while you hold it. If you turn on "Run by default", the same key makes you walk.</li>
+<li><kbd>X</kbd> crouches or stands up; <kbd>Z</kbd> goes prone or stands up; <kbd>J</kbd> jumps or stands up.</li>
+</ul>
+<p>Approximate speeds: walking 3.3 metres per second, running 5.6, crouching 1.7, prone 0.8 and swimming 1.4. Crouching and prone you aim better and you can only be seen from closer: standing, you can be seen from up to about 260 metres, crouching from about 170 and prone from about 70, as long as there is a line of sight.</p>
+<p>Footsteps sound according to the ground. If you bump into something, it says what is blocking your way: wall, obstacle, vehicle, step too high, slope too steep or railing. Falls from a height cause damage. If you hold the forward key for more than two and a half seconds without moving, the game warns you: "You're not moving forward. Press Q to find out what's ahead of you, or turn and try another way."</p>
+<h3>Buildings and stairs</h3>
+<p>When you enter a building, its name and how many floors it has are spoken, and when you leave, "You go outside." Nearby doors play a signal from where they are. When you reach the stairs another signal plays and the game says "Stairs: home to go up, end to go down." <kbd>Home</kbd> goes up one floor and <kbd>End</kbd> goes down one; the floor is spoken, or "Roof." If you are not next to the stairs, the game tells you to use the scanner (<kbd>Q</kbd>) to find them.</p>
+<h3>Water and map limits</h3>
+<p>In deep water you swim slowly and cannot shoot. If you get close to the edge of the battlefield, you are warned: "You're leaving the battlefield. Turn back."</p>
+<h3>Parachute</h3>
+<p>When you jump from a plane in flight (with <kbd>E</kbd>) you go into free fall. Open the parachute with <kbd>P</kbd> or with <kbd>J</kbd>. If you do not open it, it opens by itself close to the ground.</p>
+
+<h2 id="clases">The seven classes</h2>
+<p>Each class's weapons are in slots 1 to 5, in this order. Here they are given by their generic name: each army puts in its own (see <a href="#ejercitos">Real armies and their arsenal</a>). The numbers <kbd>1</kbd> to <kbd>5</kbd> change slot, <kbd>Shift</kbd> + <kbd>Q</kbd> moves to the next weapon, and <kbd>F</kbd> takes out your class equipment directly (if you already have it out, it moves to the next item: the medic switches between medkit and ammo box). <kbd>G</kbd> throws a grenade without changing weapon.</p>
+<h3 id="granadas">Grenades</h3>
+<p>Grenades are thrown like real ones, following the United States Army grenade manual and the data sheet of each one:</p>
+<ul>
+<li><strong>Towards the chosen target.</strong> If you have chosen a target with <kbd>Tab</kbd> (or the D-pad), <kbd>G</kbd> throws the grenade towards it, in an arc. Nobody is exact: it lands a few metres away. When you choose a target you can reach, the game says "within grenade range".</li>
+<li><strong>Out of range.</strong> If the target is further than you can throw, the game tells you so with the distance and does not waste the grenade: get closer.</li>
+<li><strong>No target.</strong> The grenade lands in front of you: looking straight ahead, at about three quarters of your range; aiming higher, further; aiming lower, closer.</li>
+<li><strong>Where it lands.</strong> When it lands, the game says how many metres from the target (or from you) it ended up, because you cannot hear a distant grenade land. When it hits the ground it rolls a little, more so downhill; against a wall it stays at the foot of it.</li>
+<li><strong>Range by stance.</strong> Standing, you throw about 30 or 40 metres; crouching, somewhat less (80%), and prone, half, about 15 metres, but you are much less exposed.</li>
+<li><strong>Each grenade is like the real one.</strong> The American Mk 2 reaches 30 metres, explodes after 4.5 seconds and wounds within about 10; the Vietnam-era M26 reaches 40 and wounds within 12; the German stick grenade is thrown further, to 40, with less shrapnel; the Soviet F-1 wounds within 10; the British Mills explodes after 4 seconds; the Italian SRCM 35 explodes on hitting the ground, with no delay.</li>
+<li><strong>Watch out for your own.</strong> Its shrapnel hits you if it lands close: throw it from more than 10 metres. If it lands very close, you are warned: "Your grenade has landed very close!".</li>
+<li><strong>Nests and bunkers.</strong> The parapet of a machine-gun nest stops shrapnel from outside; the grenade only does real damage if it lands inside, and then more, because it is enclosed. Approach from a side where the gun is not pointing, and throw it from close up.</li>
+<li><strong>Vehicles.</strong> A hand grenade does hardly anything to an armoured vehicle; that is what the rocket launcher and the charges are for.</li>
+<li><strong>The M79</strong> fires its 40 millimetre grenade much further, but it only arms after travelling about 14 metres: at point-blank range it hits without exploding, and you are warned.</li>
+</ul>
+<p>The tutorial "Your weapons and grenades" practises all of this with targets, and in it you never run out of grenades.</p>
+<h3>Assault</h3>
+<p>Light machine gun for medium range, pistol and four grenades. It is the toughest class at close quarters.</p>
+<h3>Recon</h3>
+<p>Sniper rifle for long range, pistol, binoculars and one grenade. With the binoculars in your hands, <kbd>Space</kbd> marks the enemies you see ahead: your whole team detects them for 20 seconds, and you score a point.</p>
+<h3>Medic</h3>
+<p>Submachine gun, pistol, medkit, ammo box and two grenades. Heals wounded teammates and themselves, and hands out ammunition.</p>
+<h3>Engineer</h3>
+<p>Bolt-action rifle, repair wrench, anti-tank mines, explosive charges and one grenade. In Vietnam, instead of anti-tank mines, American, South Vietnamese and North Vietnamese engineers carry directional mines, and Viet Cong engineers, punji stake traps. Repairs vehicles and emplacements (scoring points with those of their team and those that belong to nobody) and lays mines against armour.</p>
+<h3>Anti-tank</h3>
+<p>Rocket launcher against armour, ships and emplacements, pistol and two grenades. Some armies carry anti-tank rifles instead of rocket launchers: the Soviet PTRD or the Italian Solothurn fire a huge bullet from far away that pierces light and medium armour. It is a little slower than the other classes.</p>
+<h3>Support</h3>
+<p>New class: belt-fed machine gun (slot 1), pistol (2), light mortar (3), two grenades (4) and knife (5). It is the suppressive fire class: the machine gun has a 100-round belt and plenty in reserve, but it is only accurate crouching or prone; standing, the bullets go everywhere. The mortar fires shells in an arc over walls and hedges (see <a href="#armas-nuevas">Heavy weapons, mines and traps</a>). It is somewhat slower than the other classes. Instead of the belt-fed machine gun it can carry its army's light machine gun.</p>
+<h3>Commando</h3>
+<p>Stealth and infiltration specialist: submachine gun, silenced pistol, knife, explosive charges and one grenade. It is a little faster than the other classes. See <a href="#sigilo">Stealth, night and weather</a>.</p>
+<p>All classes carry a knife (<kbd>Shift</kbd> + <kbd>F</kbd>). The engineer also carries explosive charges. In the spawn menu you choose the main weapon from those of each class, if its army has them: assault (light machine gun, submachine gun, carbine, shotgun or grenade launcher), recon (sniper rifle or bolt-action rifle), medic (submachine gun, carbine or rifle), engineer (rifle, carbine, submachine gun, shotgun or flamethrower), anti-tank (its army's rocket launcher or anti-tank rifle), support (belt-fed machine gun or light machine gun) and commando (submachine gun or carbine).</p>
+<p>All classes have 100 health points.</p>
+
+<h2 id="armas">Weapons and equipment</h2>
+<p>How to shoot:</p>
+<ul>
+<li><kbd>Space</kbd> fires. Automatic weapons (submachine gun, light machine gun and machine guns) fire while you hold it; the others, once per press.</li>
+<li><kbd>R</kbd> reloads. When you empty the magazine it reloads by itself if you have reserve ammunition.</li>
+<li><kbd>H</kbd> says your health, your class, the weapon in your hands with its ammunition and the grenades you have left.</li>
+<li>Spread increases when you move and run, and decreases crouching (a third less) and prone (more than half less). Bullet damage drops with distance.</li>
+<li>When you hit, a confirmation sound plays, and a different one if you kill the enemy; the game says "Kill" with their name.</li>
+</ul>
+<h3>Infantry weapons</h3>
+<p>Damage figures are health points (a soldier has 100). Rate of fire is shots per second.</p>
+<ul>
+<li><strong>Bolt-action rifle</strong> (engineer): damage 55, range 260 metres, 0.9 shots per second, 5-round magazine and 40 in reserve, 3.2 second reload. Very accurate.</li>
+<li><strong>Submachine gun</strong> (medic): damage 18, range 90 metres, automatic at 10 shots per second, 32-round magazine and 192 in reserve, 2.6 second reload.</li>
+<li><strong>Light machine gun</strong> (assault): damage 24, range 160 metres, automatic at 7.5 shots per second, 20-round magazine and 160 in reserve, 3 second reload.</li>
+<li><strong>Sniper rifle</strong> (recon): damage 95, range 450 metres, 0.7 shots per second, 5-round magazine and 30 in reserve, 3.6 second reload. The most accurate.</li>
+<li><strong>Pistol</strong>: damage 28, range 50 metres, 3.5 shots per second, 8-round magazine and 40 in reserve, 1.8 second reload.</li>
+<li><strong>Grenade</strong>: damage 120 within a radius of 8 metres, thrown about 35 metres, explodes after 3.5 seconds. If one lands near you, a warning sounds and the game says on which side: get away.</li>
+<li><strong>Anti-tank rocket launcher</strong>: damage 110 to people within 4 metres and 320 against vehicles, range 220 metres, one rocket loaded and 6 in reserve, 3.5 second reload. The rocket flies at 85 metres per second and drops a little: aim slightly above at long distances.</li>
+<li><strong>Light carbine</strong>: damage 34, range 180 metres, 3 shots per second, 15-round magazine and 90 in reserve, 2.4 second reload.</li>
+<li><strong>Silenced pistol</strong> (commando): damage 30, range 45 metres, 8-round magazine and 40 in reserve. It can barely be heard: about 30 metres.</li>
+<li><strong>Combat knife</strong>: damage 55 from the front, at 2.2 metres; from behind or without being seen, it kills.</li>
+<li><strong>Explosive charge</strong> (commando and engineer): damage 260 within 11 metres and 1,100 against vehicles; it explodes 10 seconds after being placed, beeping in the meantime. You carry two.</li>
+<li><strong>Anti-tank mine</strong> (engineer): you carry four. It is placed in front of you with <kbd>Space</kbd>. It explodes when an enemy vehicle drives over it, with 500 damage to the vehicle and 150 to people within 5 metres. Your team's vehicles with people inside do not set it off. Each soldier can have up to six mines placed: when you place the seventh, the oldest disappears.</li>
+</ul>
+<h3>Class equipment</h3>
+<ul>
+<li><strong>Medkit</strong> (medic): hold <kbd>Space</kbd> while facing a wounded teammate less than 3 metres away; it heals 18 points per second. If nobody wounded is in front of you and you are wounded, you heal yourself.</li>
+<li><strong>Ammo box</strong> (medic): hold <kbd>Space</kbd> while facing a teammate on foot less than 4 metres away who is short of ammunition; if there is none and you are short, you give it to yourself.</li>
+<li><strong>Repair wrench</strong> (engineer): hold <kbd>Space</kbd> next to a damaged vehicle or emplacement (6 metres); it repairs 40 points per second and the percentage is spoken.</li>
+<li><strong>Binoculars</strong> (recon): mark enemies up to 600 metres away in the direction you are facing.</li>
+</ul>
+<h3 id="reponer_municion">Where to get ammunition back</h3>
+<ul>
+<li><strong>Your base's ammo crates</strong> (up to about 50 metres from it) <strong>and your team's flags</strong> (about 18 metres): while on foot, you get back one magazine for each weapon every 4 seconds, and one grenade, mine, charge or rocket every 10 seconds. At the start the game says "Base ammo crate: you are getting ammunition back." and, when you have everything, "Ammunition full."</li>
+<li><strong>Commander's supplies</strong>: the crate your commander drops works the same way while it lasts.</li>
+<li><strong>A fallen soldier's kit</strong>: walking over it picks up their ammunition.</li>
+<li><strong>The medic</strong>, with their ammo box.</li>
+</ul>
+<p>Each class carries its own grenades: assault, four; medic, anti-tank, support and skier, two; recon, engineer and commando, one. Resupplying never goes above those.</p>
+<h3>Armour</h3>
+<p>Vehicles have light armour (jeep, planes), medium armour (armoured carrier, landing craft, emplacements) or heavy armour (tank, destroyer, aircraft carrier). Infantry bullets do very little to medium armour and nothing to heavy armour. Against them, use the rocket launcher, mines, grenades (less effective), cannons, bombs and artillery.</p>
+<h3>Vehicle weapons</h3>
+<ul>
+<li><strong>Tank cannon</strong>: damage 140 within 5 metres and 300 against vehicles, range 600 metres, one shot every 4 seconds, 40 shells in reserve.</li>
+<li><strong>Heavy machine gun</strong> (jeep, armoured carrier, tank, landing craft, destroyer, bomber and nests): damage 26, range 220 metres, 9 shots per second, 100-round belt and 600 in reserve.</li>
+<li><strong>Wing machine guns</strong> (fighter and the bomber's pilot): damage 30, range 400 metres, 14 shots per second, 300 and 900 in reserve.</li>
+<li><strong>Light bomb</strong> (fighter): damage 200 within 14 metres and 450 against vehicles; two loaded and six in reserve. The bomb keeps the plane's speed: release it before you reach the target.</li>
+<li><strong>Bombs</strong> (the bomber's bombardier seat): damage 260 within 18 metres and 600 against vehicles; eight loaded and sixteen in reserve. They fall straight down from the plane.</li>
+<li><strong>Naval gun</strong> (destroyer): damage 180 within 12 metres, range 1,500 metres, two loaded and 60 in reserve.</li>
+<li><strong>Anti-aircraft gun</strong> (destroyer and anti-aircraft emplacement, such as the 40 millimetre Bofors): damage 110 within 10 metres, range 900 metres, 2 shots per second, the slow "pom, pom" of the real one, with a proximity fuse: it explodes if it passes within 14 metres of a plane. The M42 Duster carries two and fires 4 per second.</li>
+<li><strong>Artillery howitzer</strong> (artillery piece): damage 200 within 15 metres and 400 against vehicles, indirect fire in an arc, from 60 to almost 2,000 metres depending on elevation.</li>
+</ul>
+<p>Your team's bases and flags slowly resupply ammunition to whoever is nearby (at the base, up to 50 metres; at a flag, up to 18), and vehicles parked at the base are slowly repaired and rearmed.</p>
+
+<h2 id="armas-nuevas">Heavy weapons, mines and traps</h2>
+<p>These weapons each have their own way of being used. Only the armies that really used them have them.</p>
+<h3>Belt-fed machine gun</h3>
+<p>The support class's main weapon. A 100-round belt, 9 shots per second and 260 metres range, with a long 6 second reload. It is only accurate crouching (<kbd>X</kbd>) or prone (<kbd>Z</kbd>): get down before you fire. Even if you miss, nearby bursts force the enemy to take cover (see <a href="#supresion">Suppressive fire</a>).</p>
+<h3>Light mortar</h3>
+<p>Support slot 3. You do not need to work out the elevation: when you fire with <kbd>Space</kbd>, the mortar finds by itself the distance to the nearest enemy in front of you, in a narrow fan, between 40 and 320 metres (with an enemy marked by binoculars or by radio, the fan is somewhat wider). If there is none, it fires at 120 metres. The game says "Mortar at" and the metres. The shell goes up very high, falls with some spread over walls, hedges and trenches and explodes with a radius of 9 metres. You carry one shell loaded and 12 in reserve. Turn towards the enemy with the aim assist (<kbd>Tab</kbd> and <kbd>T</kbd>) and fire.</p>
+<h3>Shotgun</h3>
+<p>Main weapon of the assault or engineer class in the armies that have one (the American trench shotgun of 1944 and the Ithaca in Vietnam). Each shot fires nine pellets: devastating at a few metres and almost useless beyond 38 metres.</p>
+<h3>Flamethrower</h3>
+<p>Main weapon of the engineer in the armies that have one. Hold <kbd>Space</kbd> to throw a jet of fire about 25 metres in front of you, in a cone that widens close up. It burns enemies even inside a bunker (the fire gets in through the embrasures), but it does not go through solid walls. It does little damage to armour. It has little fuel: 80 bursts of fire and a single reload.</p>
+<h3>Grenade launcher</h3>
+<p>Main weapon of the assault class in Vietnam (the M79 and its copies). It fires a 40 millimetre grenade in a curve, with a hollow "bloop"; it explodes on hitting something, with a radius of 6 metres. At long distances, raise your aim a little with <kbd>Up arrow</kbd>.</p>
+<h3>Anti-tank rifle</h3>
+<p>Some World War II armies, such as the Soviet and the Italian, give the anti-tank class a large-calibre single-shot rifle instead of a rocket launcher: it reaches 350 or 400 metres, pierces light and medium armour and does hardly anything to heavy tanks.</p>
+<h3>Directional mine</h3>
+<p>The Claymore and its copies, in the engineer's mine slot in Vietnam. It is placed with <kbd>Space</kbd> in front of you, facing the way you are facing: turn to face the path the enemy will come along before you place it. It goes off by itself when an enemy comes within 9 metres inside its forward fan, and sweeps that fan up to 25 metres. It does not go off from behind or from the sides. Careful: its fan wounds anyone in front of it, including your own side.</p>
+<h3>Punji stake traps</h3>
+<p>The Viet Cong's, in their engineer's mine slot. They are placed with <kbd>Space</kbd> in front of you. They make no noise and do not explode: they wound whoever steps on them. If you step on one, the game says "A trap! You stepped on punji stakes." When you play against the Viet Cong, walk slowly on the trails.</p>
+<h3>The Garand "ping"</h3>
+<p>The American M1 Garand rifle fires eight rounds without working a bolt and, when it empties, ejects the clip with a metallic "ping". You hear it on yours and on nearby enemies' rifles: it is the sign that that soldier is reloading.</p>
+
+<h2 id="apoyo">Healing, repairing, ammunition and mines</h2>
+<ul>
+<li>If you are wounded, call for a medic over the radio (<kbd>Y</kbd>, "I need a medic!"). When you are healed the game says "You're healed" with your health.</li>
+<li>If you are short of ammunition, ask for it over the radio or go back to one of your flags or to the base.</li>
+<li>If your vehicle is damaged, ask for repairs over the radio; an engineer with the wrench repairs it. Below 30 percent an alarm sounds. If it catches fire, you are warned: get out with <kbd>E</kbd> or ask for repairs.</li>
+<li>Destroyed vehicles reappear at their starting point after a while: the jeep after 30 seconds, the tank after 60, the bomber after 90 and the destroyer after 120, for example.</li>
+</ul>
+
+<h2 id="vehiculos">Vehicles and emplacements</h2>
+<h3>What they all have in common</h3>
+<ul>
+<li><kbd>Shift</kbd> + <kbd>N</kbd> lists nearby vehicles, whether they are friendly, enemy or unowned, how many free seats they have and where they are.</li>
+<li>To get to one, press <kbd>B</kbd> and choose the vehicle in the beacon list: the beacon follows it even if it moves.</li>
+<li>When someone gets into or out of your vehicle, the voice says who and which seat (or that they jumped): that way you know whether your squad is already inside the helicopter before you take off. It can be turned off in Options, Alerts, "Say who gets into your vehicle".</li>
+<li><kbd>E</kbd> or <kbd>Enter</kbd> next to the vehicle gets you in. If the driver's seat is free, you go there; if not, into the first free seat. You cannot get into an enemy vehicle occupied by enemies.</li>
+<li>When you get in, the game says the vehicle, the seat, its weapons and, if the game's verbosity is "normal" or "a lot", how it is handled.</li>
+<li><kbd>X</kbd> moves to the next free seat. Each seat has its own weapons, chosen with the numbers. In the jeep's passenger seats you use your own weapons.</li>
+<li><kbd>I</kbd> gives the status: name and seat, damage in percent, speed, heading, weapon ammunition, occupied seats and, depending on the vehicle, altitude, throttle, pitch and bank, water depth, where the turret is pointing and the artillery range.</li>
+<li><kbd>E</kbd> gets you out. From a plane in flight, <kbd>E</kbd> means bailing out with a parachute.</li>
+</ul>
+<h3>Ground vehicles</h3>
+<p>The driver accelerates with <kbd>W</kbd>, brakes and reverses with <kbd>S</kbd>, and steers with <kbd>A</kbd> and <kbd>D</kbd> (in the jeep and the carrier, also with the left and right arrows). Tracked vehicles turn even when stopped. They cannot enter deep water or climb slopes that are too steep; you are warned. When you drive towards a wall or obstacle the proximity sensor sounds, higher and faster the closer you get.</p>
+<ul>
+<li><strong>Jeep</strong>: fast (up to about 86 kilometres per hour) and fragile (300 health, light armour). Four seats: driver, gunner with a turret-mounted heavy machine gun, passenger and rear passenger.</li>
+<li><strong>Armoured carrier</strong>: up to about 54 kilometres per hour, 650 health, medium armour. Five protected seats: the driver operates a fixed forward-facing heavy machine gun and carries four passengers. It is a mobile spawn point for its team while it has room.</li>
+<li><strong>Tank</strong>: up to about 43 kilometres per hour, 950 health, heavy armour. Two seats. The first, commander and gunner, drives and also operates the turret with the cannon (slot 1) and a machine gun (slot 2); the arrows move the turret separately from the hull, more slowly than a person turns. The second is a turret gunner, exposed.</li>
+</ul>
+<h3>Fixed emplacements</h3>
+<p>They do not move: the arrows traverse and elevate the weapon and <kbd>Space</kbd> fires.</p>
+<ul>
+<li><strong>Machine-gun nest</strong>: each army's heavy machine gun (Browning M1919, Vickers, Maxim, MG 42, Type 92, Breda 37, M60, DShK...). Air-cooled ones overheat: after about 150 shots in a row the barrel glows red and will not fire until it cools down, about 15 seconds. The game warns you beforehand ("fire in short bursts"), when it is red-hot and when it is ready again. Water-cooled ones (Maxim, Vickers, MG 08, Browning M1917) can sustain fire almost without limit, like the real ones.</li>
+<li><strong>Anti-aircraft gun</strong>: fires at planes, up to almost vertical.</li>
+<li><strong>Artillery piece</strong>: indirect fire. The up and down arrows change the elevation between 3 and 65 degrees, and with it the range; <kbd>I</kbd> says the approximate range. To hit a flag, look it up with the beacon or the map explorer, aim towards it and adjust the elevation until the range matches the distance.</li>
+</ul>
+<h3>Planes</h3>
+<p>Planes really fly: speed keeps them up, banking makes them turn and below a minimum speed they stall.</p>
+<ul>
+<li><strong>Fighter</strong>: one pilot seat with wing machine guns (slot 1) and a light bomb (slot 2). 260 health. Top speed about 470 kilometres per hour; minimum about 137; takes off from about 151. Ceiling of 900 metres.</li>
+<li><strong>Bomber</strong>: 480 health, up to about 360 kilometres per hour, minimum about 144, takes off from about 166. Three seats: pilot with wing machine guns, bombardier with the bombs (they fall straight down) and tail gunner with a rear-facing machine gun.</li>
+</ul>
+<p>Pilot controls:</p>
+<ul>
+<li><kbd>W</kbd> and <kbd>S</kbd> raise and lower the throttle gradually. <kbd>I</kbd> says the percentage.</li>
+<li><kbd>Up arrow</kbd> raises the nose and <kbd>Down arrow</kbd> lowers it (the other way round if you turn on "Invert plane pitch").</li>
+<li><kbd>Left arrow</kbd> and <kbd>Right arrow</kbd> bank: they tilt the wings and the plane turns to that side. When you release them, the wings slowly level out by themselves.</li>
+<li><kbd>A</kbd> and <kbd>D</kbd> move the rudder: a gentle turn without banking. On the ground, below 90 kilometres per hour, they are also used to taxi.</li>
+<li><kbd>Backspace</kbd> turns the flight assistant on or off (see below).</li>
+</ul>
+<p>Taking off: get in with <kbd>E</kbd>, hold <kbd>W</kbd> to open the throttle and keep straight down the runway. The speed is spoken every 30 kilometres per hour and, when you reach takeoff speed, "raise the nose". Then hold <kbd>Up arrow</kbd>. The game says "Takeoff. You're airborne." If you leave the runway or the deck without enough speed, you are warned: lower the nose and accelerate.</p>
+<p>Landing: choose your runway with <kbd>B</kbd> to hear the runway guidance. You must touch down on flat ground (runway, carrier deck, track, grass, earth or sand with little slope, never on water), with the wings almost level (less than 22 degrees of bank), the nose between 12 degrees down and 16 up, descending slowly (less than 7.5 metres per second) and at low speed (less than 62 percent of top speed: about 290 kilometres per hour for the fighter and 223 for the bomber). Otherwise the plane crashes. When you touch down the game says "Successful landing" and the place; brake with <kbd>S</kbd> with the throttle at zero.</p>
+<p>Automatic landing: if you turn on the flight assistant (<kbd>Backspace</kbd>) with the beacon pointing at a runway, including the carrier deck, the plane does it by itself. The game says "Automatic approach" and the runway's name; the assistant flies to an entry point about 900 metres before the runway, lines up, descends along a gentle glide path at approach speed, touches down and brakes to a stop. When it stops it says "Plane stopped" and switches off. It chooses the landing direction that keeps the approach inside the map. At any time, <kbd>Backspace</kbd> gives you back the controls.</p>
+<p>If you crash into a building, an obstacle, the ground or the water, the plane is destroyed.</p>
+<h3>Ships</h3>
+<p>Ships only sail in water deep enough for their draught. They are driven like ground vehicles: <kbd>W</kbd>, <kbd>S</kbd>, <kbd>A</kbd> and <kbd>D</kbd>. When the water ahead gets shallow, the depth sounder plays, higher and faster the less depth is left. <kbd>I</kbd> says the depth.</p>
+<ul>
+<li><strong>Landing craft</strong>: 380 health, medium armour, up to about 43 kilometres per hour, draught of 0.8 metres. Six seats: pilot, turret gunner and four protected passengers. It is a spawn point. It can beach on the shore: when it arrives the game says "Landing craft beached" and the place; press <kbd>E</kbd> to go ashore.</li>
+<li><strong>Destroyer</strong>: 2,200 health, heavy armour, up to about 40 kilometres per hour, draught of 4 metres: deep water only. Three turret seats: captain with the naval gun (and the helm), anti-aircraft gunner and machine gunner.</li>
+<li><strong>Aircraft carrier</strong>: the Allies' naval base on coast and island maps. It does not move. It has 6,000 health and heavy armour; the planes are on its deck and that is where you spawn. It has railings: you do not fall off while walking. If it is destroyed, its team loses the base as a spawn point.</li>
+</ul>
+
+<h3>Historical vehicles</h3>
+<p>The vehicles above are the generic ones on the built-in maps. With a real army, each one becomes that army's own: the tank is a Sherman, a Panzer IV, a T-34 or a Chi-Ha; the fighter, a Mustang, a Spitfire, a Bf 109 or a Zero. Some armies also have heavy tanks (Pershing, Churchill, Tiger, KV-1) or vehicles of their own, such as the Katyusha rockets. They are handled the same as their generic version; what changes is health, armour, speed, weapons and, above all, the engine sound. The German dive bomber, the Stuka, wails with its siren as it dives. The Vietnam vehicles are in the next section.</p>
+
+<h2 id="vietnam">Vietnam: helicopters, napalm, tunnels and rivers</h2>
+<p>In the Vietnam battles, or on any map if you choose the Vietnam War in the quick match, war changes: helicopters, jets, napalm, tunnels, traps and boats on the rivers.</p>
+<h3>Transport helicopters</h3>
+<p>The Huey and others of its class carry a squad: pilot, two door gunners on the left and right doors and four passengers. If any army in the match has helicopters, each base has a helipad with two transport helicopters and one attack helicopter (on the aircraft carrier, one on the deck).</p>
+<ul>
+<li>You get in with <kbd>E</kbd>, like any vehicle. The transport helicopter is also a spawn point: it appears in the spawn menu while it has room, even in the air.</li>
+<li>Taking off: on the ground, hold <kbd>Up arrow</kbd>.</li>
+<li><kbd>Up arrow</kbd> and <kbd>Down arrow</kbd> climb and descend (the other way round if you turn on "Invert plane pitch"). If you release them, the helicopter hovers in the air at that height.</li>
+<li><kbd>W</kbd> moves forward and <kbd>S</kbd> moves slowly back. When you release them, it slows down until it stops.</li>
+<li><kbd>A</kbd> and <kbd>D</kbd>, or <kbd>Left arrow</kbd> and <kbd>Right arrow</kbd>, turn.</li>
+<li>Landing: no runway is needed. In any flat clearing, come almost to a stop and descend slowly. It sets down if you reach the ground descending at less than about 5 metres per second, at less than about 40 kilometres per hour and on a gentle slope. In the last 12 metres the helicopter descends slowly by itself, even if you hold Down arrow: to set down, stop and hold the arrow. The game says "Successful landing" and the place. If you descend fast, on a hillside or into a tree or a roof at high speed, it crashes. It does not set down on water: it stays skimming it.</li>
+<li>Where to set down: below 30 metres the voice says the altitude every 5 metres as you descend, and below 12 it says what is underneath and whether you can land: "Below, grass: you can land", "Too steep", "There is water below" or that you are going too fast. <kbd>I</kbd> says the same while you fly. A flat roof also works. In the helicopter the planes' stall alarm does not sound (it can hover), and the ground warning only goes off if you are descending so fast that you would crash.</li>
+<li>Dropping off troops: the soldiers you carry get out when you set down. If you jump yourself in flight, the parachute opens by itself below 90 metres (default option), so you can jump from a low height.</li>
+<li>Passengers get out with <kbd>E</kbd>. If the helicopter is flying, you bail out with a parachute.</li>
+<li>The door gunners aim with the arrows and fire with <kbd>Space</kbd>, as in a turret.</li>
+<li>If the pilot gets out or falls, the helicopter goes down. <kbd>I</kbd> says the altitude and the speed. The ceiling is at about 450 metres.</li>
+</ul>
+<p>With a controller, the left stick turns (left and right) and climbs or descends (up and down), and the right stick moves forward or back (up and down).</p>
+<h3>Attack helicopters</h3>
+<p>The Cobra and others of its class are narrower and faster. Two seats: the pilot has rockets (slot 1) and a rotary machine gun (slot 2), and the gunner, a rotary machine gun and a turret grenade launcher. They are flown like the transport ones, but they carry no passengers and are not spawn points.</p>
+<h3>Jets</h3>
+<p>The F-4 Phantom, the MiG-21 and the other jets are flown like planes (see <a href="#vehiculos">Planes</a>), but much faster: they take off at about 250 kilometres per hour and stall below about 216. They pass so fast that their roar arrives after they have gone by. They carry a cannon (slot 1) and napalm (slot 2). The A-1 Skyraider, a propeller plane, carries a cannon, napalm and bombs.</p>
+<h3>Napalm</h3>
+<p>Napalm bombs are released like light bombs: they keep the plane's speed, so release them before you reach the target. When they land, they set fire to an area of about 24 metres radius for about 18 seconds. The fire burns anyone inside it and damages unarmoured vehicles; anyone inside a closed armoured vehicle does not burn. If you are near a fire, the game says "Napalm! Fire" with its direction, and "get out of there". Get out in the opposite direction.</p>
+<h3>Tunnels</h3>
+<p>The Viet Cong and the North Vietnamese army have hidden tunnel entrances in their half of the map, near their flags: the Viet Cong, five; North Vietnam, two; on the Cu Chi tunnels map, the Viet Cong has eight.</p>
+<ul>
+<li>If you play with them, the entrances appear in the spawn menu as "Tunnel entrance 1", "Tunnel entrance 2"... You spawn next to it, by surprise.</li>
+<li>If you play against them, an explosion on top of an entrance (grenade, charge, rocket, mortar or bomb) collapses it and it can no longer be used. The game says "Enemy tunnel collapsed", and you score points. If they collapse one of yours, the game says "They've collapsed our tunnel entrance".</li>
+<li>In tunnel-clearing missions you have to find and blow up their entrances. The beacon (<kbd>B</kbd>) takes you to the objective.</li>
+</ul>
+<h3>Traps</h3>
+<p>Punji stake traps cannot be heard or seen until you step on them (see <a href="#armas-nuevas">Punji stake traps</a>). The home-made directional mines of the Viet Cong and North Vietnam go off when you enter their fan.</p>
+<h3>Patrol boats and sampans</h3>
+<p>On the delta rivers there are PBR river patrol boats (coxswain, bow and stern gunners and two passengers) and slow wooden sampans for carrying men. They are handled like the landing craft, have a very shallow draught, can beach on the bank and are spawn points.</p>
+
+<h2 id="enemigo">How the enemy thinks</h2>
+<p>The soldiers controlled by the computer (the bots) have the same information a person would have and follow rules designed so that someone playing by ear does not die without knowing why.</p>
+<h3>What an enemy perceives</h3>
+<ul>
+<li><strong>Field of view</strong>: nobody sees behind them. A recruit sees about 120 degrees in front of them and an elite soldier, 180; at very close range, they notice almost everything.</li>
+<li><strong>Gradual detection</strong>: seeing is not noticing. The enemy takes a moment to realise you are there, longer if you are far away, crouching or prone, still or in the dark, and shorter if you have just fired.</li>
+<li><strong>Hearing</strong>: your footsteps, your shots and your explosions make them turn towards the noise. Crouching or prone you make less noise.</li>
+<li><strong>Memory</strong>: if they lose sight of you, they remember where they last saw you for a few seconds, search for you there and fire towards that spot.</li>
+</ul>
+<h3>How they fight</h3>
+<ul>
+<li><strong>Aim that tightens</strong>: the first shots go wide and close in while they keep you in their sights. If you move, or if you fire close to them, they miss more again.</li>
+<li><strong>Cover</strong>: they look for walls, rocks and buildings between you and them.</li>
+<li><strong>Suppression</strong>: machine guns fire bursts into your area so you do not show yourself while their comrades advance. It also works against them: with a lot of bullets whistling close by, an enemy stops peeking out and keeps their head down until they recover (high-level ones recover sooner).</li>
+<li><strong>Fire and movement</strong>: many squads split into two groups that take turns every few seconds: one fires while the other rushes to the next cover, without firing. You hear "Go, go!" when the advancing group sets off. The higher the level, the more often they do it.</li>
+<li><strong>Flanking</strong>: some try to get round you on one side, unless you turn off "The enemy can surround and flank you" in Options, The enemy.</li>
+<li><strong>Morale and retreat</strong>: nearby casualties, suppression and wounds lower their morale. When it is very low, they fall back towards their nearest flag. </li>
+<li><strong>Banzai charge</strong>: Japanese soldiers, instead of retreating, sometimes charge at you desperately.</li>
+<li><strong>Artillery</strong>: if the enemy side has a commander (Conquest and Team battle) and one of their soldiers sees a group of two or three of you, they can call in artillery over the radio. You hear them shout "Requesting artillery fire!" if you are close. The battery takes time to fire (longer on the easy levels), never lands right on top of you the first time, and each shell whistles for at least two and a half seconds before it lands: if you hear the firing or the whistle, move. They never call it on a spot where any of their own are close.</li>
+<li><strong>Radio</strong>: what one enemy sees takes a few seconds to reach their comrades (four on easy, one on elite).</li>
+</ul>
+<h3>Each army, its own doctrine</h3>
+<p>Each army fights in its own way. Its doctrine changes how aggressive or cautious it is, how many grenades it throws, its morale, when it retreats, how much weight it gives the machine gun, whether it sets ambushes and whether it attacks more at night. For example: the Germans organise their fire around the machine gun; the Soviets are more aggressive and hold out longer before retreating; the Japanese almost never retreat and can launch a banzai charge; the Viet Cong sets ambushes: if you have not seen them, they do not open fire until you are very close, about 30 metres, and they come out of their tunnels. North Vietnam and the Australians also set ambushes. At night everyone is somewhat more aggressive, and the Soviets, the Japanese, the Viet Cong and North Vietnam much more so.</p>
+<p>What each one does, in more detail:</p>
+<ul>
+<li><strong>Germany</strong>: the squad revolves around its machine gun. It has fire discipline: if you have not spotted it, it does not give itself away by firing from very far. It fires by surprise, in short bursts, and after 5 or 10 seconds moves to another piece of cover. It sets up a second line behind its most forward flag and, if you take a flag from it, it counterattacks immediately.</li>
+<li><strong>Soviet Union</strong>: attacks in waves. Its fallen do not come back one by one: they wait and come out all together every 20 seconds, with a battle cry, and advance at a jog, firing without stopping to take cover. It also calls in artillery.</li>
+<li><strong>Japan</strong>: waves every 25 seconds and a banzai charge when morale collapses. It infiltrates, above all at night: some approach crouching, walking, without firing until you are about 25 metres away, and then attack with grenades and bayonets. Its snipers settle by a tree in front of their lines, motionless, and do not fire until you are about 30 metres away. When it loses you, one soldier stands up and fires into the air towards where you were so that you answer and give yourself away.</li>
+<li><strong>United States, United Kingdom, Australia and the French in Indochina</strong>: fire and movement by groups and a lot of artillery; in Vietnam the Americans call it in sooner and it arrives sooner, and they board their side's helicopters to travel far.</li>
+<li><strong>Viet Cong</strong>: sets ambushes and does not open fire until you are about 30 metres away. It sticks close to you, within 30 metres, so your artillery and air force cannot act ("hugging the belt"). It hits and withdraws: after two minutes of combat, or if it loses a fifth of the squad, it shouts "Fall back!" and leaves, if possible to a tunnel entrance, and if it can it drags its wounded away. If you attack it before it has fired, it usually breaks contact. When things are calm it places punji stake traps on the approaches to its flags, facing you: they wound you when you step on them (the game says "A trap!"), but they do not kill you at full health, and the engineer's mine detector finds them.</li>
+<li><strong>North Vietnam</strong>: defence in depth, infiltration and sappers: at night, some engineers creep up to one of your fixed weapons or objectives and place a charge on it (it makes a sound when placed and takes 10 seconds to explode). It fires at helicopters and planes flying low; the other armies do not waste rifle bullets on a plane.</li>
+</ul>
+<p>All of this is in the file data\datos\ia.json, in each army's "doctrina" (doctrine) section, and it can be changed or used in a mod.</p>
+<h3>Fair rules for playing by ear</h3>
+<ul>
+<li><strong>Grace on spawning</strong>: for the first few seconds after you spawn, the enemy does not fully detect you.</li>
+<li><strong>Warning shot</strong>: almost always, the first shot from an enemy who has just seen you passes close, whistling, without hitting you: now you know they have seen you and where it is coming from.</li>
+<li><strong>Limited shooters</strong>: only a few enemies at a time can fire at you intending to hit (one on the easiest levels).</li>
+<li><strong>Warning and grace</strong>: when an enemy spots you they shout "Contact!" if you are close, and for a moment (almost two seconds on easy, less than one on elite) their shots only pass close.</li>
+<li><strong>Unknown shooter</strong>: if neither you nor your team have heard or seen a shooter, their first two seconds of fire are warnings. By firing, they give themselves away.</li>
+<li><strong>Fair hearing</strong>: an enemy never hears you from further away than you would hear them.</li>
+<li><strong>Suppression to one side</strong>: suppressive fire against you whistles past a few metres away, not right on you.</li>
+<li><strong>Artillery with warning</strong>: always with delay, error and a whistle (see above).</li>
+</ul>
+<h3>Levels and settings</h3>
+<p>There are five skill levels, chosen in the difficulty setting of the quick match, the historical battles, the mission generator, the network game and, by default, in Options, Gameplay and aids:</p>
+<ul>
+<li>Easy (recruit): reacts slowly, sees less and misses a lot.</li>
+<li>Normal (regular).</li>
+<li>Hard (veteran).</li>
+<li>Elite: reacts very quickly, sees 180 degrees and sharpens its aim straight away.</li>
+<li>Custom: the one you define in the file data\datos\ia.json. By default it starts from regular with somewhat better aim and more enemies.</li>
+</ul>
+<p>In Options, "The enemy", you can adjust without touching files, in offline games only:</p>
+<ul>
+<li>Enemy reaction speed: from very slow to very fast.</li>
+<li>Enemy accuracy: from very poor to much better.</li>
+<li>Enemy aggressiveness: from cautious to very aggressive.</li>
+<li>The enemy can surround and flank you: yes or no.</li>
+</ul>
+<p>The level also changes tactics: how well squads coordinate (fire and movement, artillery), how long the radio takes, the accuracy and delay of their artillery, how fast they reload and recover from suppression, and how many enemies there are at the start of an offline game (80% of the scenario's number on easy, 110% on hard and 125% on elite).</p>
+<h3>Your squad</h3>
+<ul>
+<li>They copy your stance shortly after you change it: if you crouch or go prone, so do they.</li>
+<li>They do not stand in front of you, in your line of fire: if one gets in the way, they step aside.</li>
+<li>They take cover near you and, if they end up very far away, they run back.</li>
+<li>As long as the enemy does not know about you, they do not open fire from far away: they wait for you to fire, for you to be spotted or for the enemy to be very close.</li>
+<li>They run from grenades, hit the ground for a few seconds when a sniper fires at them, and deal first with the enemy who is close to you.</li>
+<li>They hit somewhat less than an enemy of the same level, and even less against one you cannot hear: that way the kills are yours and you know what is going on.</li>
+<li>Without orders from you, roughly half stay with you and the rest act on their own. Any order (including "Free") overrides this.</li>
+<li>If you are badly wounded (with wounds turned on), one of them comes for you, drags you a few metres into cover, away from the enemy, and if they are a medic, revives you with the medkit. They do the same with wounded teammates.</li>
+<li>They report new enemies by saying where they are coming from relative to you. In a stealth mission, until the alarm goes off, they whisper and can only be heard up close.</li>
+</ul>
+
+<h2 id="sigilo">Stealth, night and weather</h2>
+<p>The time of day and the weather change what can be seen and heard, for you and for the enemy:</p>
+<ul>
+<li>At night you can see less than half as far; at dusk, three quarters. Fog takes away more than half of your sight; rain and storms, somewhat less.</li>
+<li>Rain, wind and above all storms cover footsteps and distant sounds.</li>
+<li>You make noise when you move: standing, you can be heard at about 15 metres, crouching at about 6 and prone at about 3. A shot can be heard hundreds of metres away; the silenced pistol, about 30.</li>
+<li>You hear the rain, the crickets at night and the thunder of storms.</li>
+</ul>
+<h3>Stealth missions</h3>
+<ul>
+<li>There are guards at their posts. If an enemy sees or hears you, the alarm goes off (a siren sounds): depending on the mission, it fails or reinforcements arrive and the guards come for you. Reaching a place "without being spotted" fails if the alarm goes off.</li>
+<li><strong>Knife</strong> (<kbd>Shift</kbd> + <kbd>F</kbd>; with a controller, press the right stick): a close-quarters strike, at about 2 metres. From behind, or against an enemy who has not seen you, it kills silently. All classes carry it (the medic has no slot for it, only this key).</li>
+<li><strong>Explosive charges</strong> (commando and engineer): placed with <kbd>Space</kbd>, they explode after 10 seconds; meanwhile, they beep. Get away.</li>
+<li><strong>Documents</strong>: picked up with <kbd>E</kbd> next to them.</li>
+<li><strong>Prisoners</strong>: go up to one to free them and they follow you; get them to the extraction point alive.</li>
+<li><strong>Officers</strong>: a specific enemy who must be eliminated, preferably silently.</li>
+</ul>
+<h2 id="francotirador">Snipers and bell towers</h2>
+<ul>
+<li>Village churches have four floors: their bell tower is the best sniper post.</li>
+<li>In a "sniper post" objective, the beacon takes you to the building's door; inside, look for the stairs (the scanner, <kbd>Q</kbd>, tells you where they are) and go up with <kbd>Home</kbd> to the very top.</li>
+<li>In "hold off", you shoot the enemies who arrive in waves from your post. If you leave the post for more than 45 seconds, the mission fails.</li>
+<li>In "Sniper Hunt", there are enemy marksmen hidden on upper floors. Listen to where the shots come from (sound takes time to arrive: the crack of the bullet comes before the shot) and use <kbd>Shift</kbd> + <kbd>T</kbd>, which turns you towards the last one who fired at you.</li>
+</ul>
+<h2 id="supresion">Suppressive fire</h2>
+<p>Bullets passing close worsen your aim for a while; the bots' too, and they often hit the ground. Firing close to an enemy, even if you do not hit them, forces them to take cover. Your squadmates call out when they see a new enemy.</p>
+
+<h2 id="sonido-mundo">How the battlefield sounds</h2>
+<p>Everything that happens sounds from where it happens, in 3D, and with details that help you understand the scene without seeing it:</p>
+<ul>
+<li><strong>Sound takes time to arrive</strong>: it travels at 343 metres per second, as in reality. Shots and explosions more than 60 metres away arrive late: at 340 metres, one second later. That is why, if someone fires at you from far away, you first hear the crack of the bullet passing close and then the report of the shot. The difference tells you how far away the shooter is.</li>
+<li><strong>Distant things sound distant</strong>: small-arms fire more than 350 metres away is heard as the muffled echo of a distant firefight, and explosions more than 900 metres away (and cannon fire more than 1,200 away) as a deep rumble.</li>
+<li><strong>Nearby weapons</strong>: within 40 metres you hear the cases falling, and after each shot from a bolt-action or sniper rifle, the bolt.</li>
+<li><strong>Impacts</strong>: each material sounds different (earth, flesh, metal, sheet metal, wood, stone, concrete, water, sand), and on stone, metal or concrete you sometimes hear a bullet ricochet, whistling.</li>
+<li><strong>Nearby explosions</strong>: within 70 metres, after the blast, earth, stones and shrapnel come down.</li>
+<li><strong>Vehicles</strong>: when someone takes the wheel of a stopped vehicle you hear the engine start. A plane skimming past at full speed sounds with its fly-by.</li>
+<li><strong>Air-raid siren</strong>: if you are near your base and enemy planes approach, the base siren sounds.</li>
+<li><strong>Your body</strong>: after running for about seven seconds in a row you hear your heavy breathing, which calms down when you stop; with low health you hear your heartbeat.</li>
+</ul>
+<p>The built-in catalogue has 282 sounds, including those of every weapon and every historical vehicle; mods can add more. You can listen to all of them with their explanation in Learn and help, "Learn the sounds", and each army's in the Arsenal. All of them can be changed with packs except 20: the orientation signals, which never change.</p>
+
+<h2 id="orientacion">Finding your way without sight</h2>
+<h3>Axes, headings and clock positions</h3>
+<p>North is towards the top of the map. Headings are compass headings: 0 degrees is north, 90 east, 180 south and 270 west. Directions relative to you are given as clock positions: "at 12 o'clock" is ahead, "at 3 o'clock" to your right, "at 6 o'clock" behind and "at 9 o'clock" to your left. Distances are given in metres, and if something is higher or lower than you, by how much.</p>
+<p>The map has a 100 metre grid: columns are letters from west to east (A, B, C...) and rows are numbers from south to north (1, 2, 3...). So "D7" is between 300 and 400 metres east of the west edge and between 600 and 700 metres north of the south edge.</p>
+<h3>Queries</h3>
+<ul>
+<li><kbd>L</kbd>, where am I: the name of the place, the grid square, whether you are inside a building and on which floor (or on its roof), the type of ground, the altitude and which way you are facing.</li>
+<li><kbd>C</kbd>, compass: compass point and degrees.</li>
+<li><kbd>Shift</kbd> + <kbd>C</kbd>: elevation of your aim or of the turret.</li>
+<li><kbd>Q</kbd>, scanner: like a cane, it looks in eight directions at chest height up to 30 metres and says what is in each one (wall, wall of such-and-such building, tree, rock, sandbags, low wall, barbed wire, water, steep slope) and how far away, or "free" in the four main ones. It warns you before deep water and drops of more than two and a half metres. It ends with the ground you are standing on, the nearby doors and the stairs if you are in a building.</li>
+<li><kbd>N</kbd>, radar: the enemies your team can see and the teammates within 150 metres, nearest first, with their class or vehicle and their direction. Each one also plays a signal from where it is, different for enemies and allies.</li>
+<li><kbd>Shift</kbd> + <kbd>N</kbd>: nearby vehicles.</li>
+<li><kbd>Shift</kbd> + <kbd>H</kbd>: goes over the recent important sounds (enemy shots, grenades, alarm...), saying what it was, where and how long ago, and playing a signal from each place.</li>
+<li><kbd>Shift</kbd> + <kbd>T</kbd>: turns you towards whoever last fired at you.</li>
+<li><kbd>O</kbd>: the flags, who owns them, whether they are contested and where they are.</li>
+<li><kbd>M</kbd>: both teams' tickets, each team's flags and your kills, deaths and points. <kbd>Shift</kbd> + <kbd>M</kbd> opens the full scoreboard with all the soldiers.</li>
+<li><kbd>K</kbd>: the current objective (of the mission, the tutorial or the mode) and where it is.</li>
+</ul>
+<h3>Automatic signals</h3>
+<p>While you walk, the game warns you with short sounds if there is a wall or obstacle, deep water or a drop ahead of you. Nearby doors sound from where they are, and so do stairs. Also, if automatic announcements are turned on, the game speaks when you enter a zone ("You enter San Telmo."), a building or a capture zone (with who owns the flag), the capture progress in quarters and, when you release the turn arrows, the compass point. These orientation signals never change with sound packs or between versions, so you only have to learn them once.</p>
+<h3>The route beacon</h3>
+<p>The beacon is a beep that leads you to a destination along a passable route, going around buildings, water and drops: it sounds from the next point on the route, not from the destination in a straight line. The closer you are, the faster it beeps.</p>
+<ul>
+<li><kbd>B</kbd> opens the list of destinations: the mission objective, the flags (with their owner and direction), your base, the airstrips, the objectives to destroy, free vehicles (the six nearest, all those within 150 metres and the nearest of each type, such as the nest or the howitzer; the beacon follows them if they move), the villages, beaches, ports and woods, and your human teammates.</li>
+<li><kbd>V</kbd> says which way the next stretch of the route is and how many metres are left.</li>
+<li><kbd>Shift</kbd> + <kbd>V</kbd> says the direction and straight-line distance to the destination.</li>
+<li><kbd>Control</kbd> + <kbd>V</kbd>, on foot, turns you towards the next stretch of the route (with navigation assistance at level 1 or higher, which is the default).</li>
+<li><kbd>Shift</kbd> + <kbd>B</kbd> turns the beacon off.</li>
+</ul>
+<p>When you arrive a signal plays and the game says "You've reached". The route is recalculated by itself every few seconds and if you stray far from it. The route takes into account how you are moving: on foot, in a wheeled or tracked vehicle, by boat or by plane (in the air, the beacon goes in a straight line).</p>
+<h3>The map explorer</h3>
+<p><kbd>F3</kbd> opens the explorer: a cursor that moves around the map without moving your soldier, so you can learn where everything is. The arrows move it 25 metres north, south, east or west (with <kbd>Shift</kbd>, 100; with <kbd>Control</kbd>, 5). At each point it says the grid square, the place, the building or the ground and its altitude (or the water depth), and the nearby flags, airstrips and vehicles. <kbd>D</kbd> says where the cursor is relative to you, <kbd>P</kbd> lists places to jump to one, <kbd>Home</kbd> returns to your position and <kbd>Enter</kbd> sets the beacon on the cursor. <kbd>Escape</kbd> exits. In an offline game, the game pauses while you explore.</p>
+
+<h2 id="orientacion-combate">Orientation and combat: aids in 1.4.0</h2>
+<p>They are all adjusted in Options, "Orientation and combat", and each option explains what it does with <kbd>F1</kbd>.</p>
+<h3>Where am I, zones and status</h3>
+<p><kbd>L</kbd> says the place, the floor, the altitude, which way you are facing, the nearest flag and the nearest front (the closest flag that is not yours). When you enter a named zone (a village, a hill, a beach) a soft alert plays and its name is spoken; <kbd>Shift</kbd> + <kbd>L</kbd> describes it. Maps and mods can define their own zones with their description. The status (the status key) adds your stance, whether you are bleeding, both sides' tickets and how many are still alive in your squad.</p>
+<h3>Radar with filters</h3>
+<p><kbd>N</kbd> is the radar with the categories, range and number of contacts you choose in the options. <kbd>Control</kbd> + <kbd>N</kbd> is the enemies-only radar; <kbd>Alt</kbd> + <kbd>N</kbd>, the one for free vehicles, flags and objectives. Each contact sounds from where it is while it is spoken.</p>
+<h3>Turning to a compass point</h3>
+<p><kbd>Control</kbd> + <kbd>C</kbd> turns you to the next compass point clockwise: north, east, south, west. To turn towards the beacon there is <kbd>Control</kbd> + <kbd>V</kbd>. In a plane it only says how many degrees you need to turn. A server can forbid instant turning in its rules.</p>
+<h3>Directional scanner</h3>
+<p><kbd>Control</kbd> + <kbd>Q</kbd> opens a scanner you can point without turning: the left and right arrows move the beam, up and down change the range, and each time you hear an echo from whatever is in that direction and the game says what it is and how far away, along with the enemies your team sees in that beam. <kbd>Enter</kbd> turns you that way and <kbd>Escape</kbd> returns to the game, which does not pause.</p>
+<h3>The cane</h3>
+<p><kbd>Alt</kbd> + <kbd>Q</kbd> does a quick sweep from left to right at ground level, with one sound per direction: a dull thud is a wall or a building, a click is a hedge, barbed wire or something you can jump over, a falling tone is water or a drop, and a soft breath is open space. Each sound comes from where the thing it touches is.</p>
+<h3>Edges and "you can do it here"</h3>
+<p>When you walk towards a steep drop or deep water, a low scraping sound plays that rises the closer you get, before you reach the edge. Fall protection (Gameplay and aids) also stops you. Next to a low wall, some sandbags or barbed wire a soft double beep plays and the game says what you can do: jump over it, take cover or go around it.</p>
+<h3>Combat alerts</h3>
+<p>When an enemy sees you, a tense breath sounds from the side of whoever is watching you (in stealth missions the voice also says so). When a marksman, a cannon or an anti-aircraft gun aims at you, a thin, distant beep sounds from where it is and, with a controller, the side of the threat vibrates. If an artillery shell, a mortar round or a bomb is going to land within 25 metres, a teammate shouts "Take cover!" (or the game voice says it) with time for you to go prone with <kbd>Z</kbd>.</p>
+<h3>Aiming</h3>
+<p>On top of what the aim assist already did: an alert plays when you lose the locked target, a short tone repeats faster and higher the closer the chosen target is, and when you kill it the next visible enemy is chosen automatically.</p>
+<h3>When you fall</h3>
+<p>The game says who killed you, their class, with which weapon or vehicle, how far away and from where: the compass point, the roof or the inside of a building, or the zone. <kbd>Control</kbd> + <kbd>M</kbd> repeats it. In the options it can be set to "only who" or "only where you fell".</p>
+<h3>Wounds: bleeding, bandaging and the badly wounded</h3>
+<p>A bullet that does not kill you makes you bleed: a muffled heartbeat sounds every few seconds and your health drops little by little. To bandage yourself, stand still and press <kbd>Control</kbd> + <kbd>F</kbd>: it takes three seconds and, if you move, it is interrupted. A medic also stops the bleeding.</p>
+<p>A lethal bullet hit does not always kill outright: it leaves you badly wounded on the ground for a few seconds (25 by default), unable to move, while you call for a medic. Your teammates hear you shout "Medic!" from where you are. A medic with their medkit gets you back on your feet, and any teammate can grab you with use (<kbd>E</kbd>) and drag you to cover while the medic arrives; using it again lets you go. If nobody comes, you die. Bot medics go to the wounded and the enemy stops firing at anyone who is already down. All of this can be turned off in the options (then you die instantly, as before).</p>
+<h3>How much is said</h3>
+<p>The radio, the objectives, the combat alerts and orientation each have their own level of detail: brief (only the essentials, for example "Flag B lost."), normal or detailed (also where, for example "The enemy has captured B, Saint-Lô farm, at 2 o'clock, 200 metres."). When you change it in the options you hear an example. In Alerts you can ask for a menu to repeat the option you are on if you have not pressed anything for a while.</p>
+
+<h2 id="punteria">Aiming: the aim assist</h2>
+<p>The aim assist only works with enemies your team really sees (by line of sight, marked with binoculars or by radio, or who give themselves away by firing) and who are in front of you less than 450 metres away. It never reveals anyone hidden. It has four levels, in Options, Gameplay and aids:</p>
+<ol start="0">
+<li>None.</li>
+<li>Guide tone: a beep sounds from the most centred enemy; faster and higher the better you aim, and a "locked" sound when you are right on them. At long range, "locked" requires you to be truly on the body (at 300 metres, less than half a degree), so if it sounds, the shot goes into the body.</li>
+<li>Tone and target selection (default): in addition, <kbd>Tab</kbd> chooses the next visible enemy (and <kbd>Shift</kbd> + <kbd>Tab</kbd> the previous one), saying what it is, where it is and how many there are; <kbd>T</kbd> turns you towards the chosen target.</li>
+<li>In addition, when you fire with a target close to your sights (within 12 degrees), your aim follows it slowly. It does not work when flying planes.</li>
+</ol>
+<p>Training targets and mission objectives can also be chosen with <kbd>Tab</kbd>.</p>
+<p>The assist aims at the chest according to the enemy's stance: standing, crouching or prone. <strong>If you miss by a long way</strong>, you hear where your bullet hits, from where it lands (up to 500 metres), so you know whether you are short, long or off to one side; if you hit, the hit sound plays. With the sniper rifle, prone and still you hit more: standing and moving, the bullet spreads a lot. It is turned off in Options, Sound, "Hear where your bullet lands even when it falls far away".</p>
+<p><strong>Is it in range?</strong> Each weapon has a range: its bullets do not go beyond it (a rifle, about 260 metres; a submachine gun, 90; a pistol, 50). When you choose a target with <kbd>Tab</kbd> the game says "in range" if your weapon reaches it, or "out of range" and how far it reaches. While you aim at it, the voice says "Target in range." when it comes into range and "Target out of range." when it leaves; out of range the aiming tone sounds lower and "locked" does not sound. It is not said with grenades, mortars or artillery, which have their own alerts. It is turned off in Options, Alerts, "Say whether your target is in range".</p>
+<p>With <kbd>T</kbd> you turn towards the target and your aim goes up or down to its height: you do not need to adjust the height by hand with the up and down arrows. If there is no target in sight, <kbd>T</kbd> levels your aim. With a controller, D-pad up chooses the next target and turns you to face it in one go (this can be turned off in the controller options, "Face the target when choosing it with the D-pad"), and when you release the right stick the game says where your aim ended up.</p>
+<p>Only what your team sees can be chosen. A standing enemy can be seen up to about 260 metres; crouching, up to 170, and prone, up to 70. When you fire at them from far away, they usually crouch or go prone and then can no longer be seen: the game says "Your target can no longer be seen…", the aiming tone goes quiet and it does not jump to another target. They are still alive; if they show themselves again, the game says "Your target can be seen again." and the tone follows them again. If you kill them, the kill sound plays.</p>
+<p>When you hit, a thud sounds; if the enemy falls dead the game says "Kill" with their name, and if they are left badly wounded on the ground, "Enemy badly wounded on the ground: not dead yet." One of their comrades can drag them away and they can fight again.</p>
+<p>If you cannot tell well where shots are coming from, turn on "Also say where shots come from" in Options, Sound and music. When you are wounded, the side it came from is always spoken.</p>
+
+<h2 id="vuelo">Flight aids</h2>
+<ul>
+<li><strong>Variometer</strong>: a soft continuous tone that rises in pitch when the plane climbs and falls when it descends.</li>
+<li><strong>Horizon</strong>: another tone that moves to the left or right according to the bank, and changes pitch with the nose.</li>
+<li><strong>Altitude</strong>: spoken every 100 metres above the ground.</li>
+<li><strong>Ground warning</strong>: if you descend fast below 60 metres, beeps sound and the game says "Ground! Pull up!".</li>
+<li><strong>Stall</strong>: below the minimum speed a horn sounds; the game says "Stall! Lower the nose and accelerate."</li>
+<li><strong>Flight assistant</strong> (<kbd>Backspace</kbd>): holds a heading and an altitude for you. When you turn it on it takes your current heading and altitude (at least 80 metres). Each press of the left or right arrow changes the desired heading by 15 degrees, and each press of the up or down arrow changes the desired altitude by 25 metres (between 40 and 850). You still handle the throttle. Close to the ground it raises the nose by itself. On the ground, with the assistant on, the plane raises its nose by itself when it reaches takeoff speed. <kbd>Backspace</kbd> again returns to manual controls. If the beacon is pointing at a runway, the assistant does the approach, the landing and the braking by itself (see <a href="#vehiculos">Planes</a>).</li>
+<li><strong>Runway guidance</strong>: if the beacon is pointing at a runway, every few seconds the game says the distance to the runway, how many degrees to turn and which way, your altitude and your speed, and whether you should descend or are too low.</li>
+</ul>
+
+<h2 id="radio">Radio, orders and chat</h2>
+<h3>Radio</h3>
+<p><kbd>Y</kbd> opens the radio menu. Your whole team hears the messages, in the voice of the soldier who says them and with a radio effect: Roger, Negative, Thanks, I need a medic, I need ammo, I need repairs, Enemy spotted, Cover me, Attack, Defend the position, Fall back, I need a ride, Get in, we're moving, Requesting air support, Requesting artillery fire and The flag is in danger. "Enemy spotted!" also marks the enemies you see ahead for your team for 10 seconds.</p>
+<h3>Orders to your squad</h3>
+<p><kbd>U</kbd> opens the orders. Your squad's bots carry them out and one answers "Understood!": Follow me, Cover me, Defend here, Attack a flag (you choose which), Flank a flag from the side, Regroup on me, Hold fire (they do not fire unless fired upon), Get in my vehicle and Free (act on your own). In a quick match you choose how many soldiers your squad has.</p>
+<h3>Chat</h3>
+<p><kbd>F9</kbd> writes a message to everyone and <kbd>F10</kbd> to your team only (up to 200 characters). Incoming messages are read with who sent them.</p>
+
+<h2 id="mando-logistica">Commander, logistics, destruction and weather</h2>
+<p>Since version 1.4.0, Conquest and Team battle have a command layer inspired by Hell Let Loose, Squad, Arma Reforger, Foxhole and Battlefield, adapted for playing by ear. Everything can be turned on or off in Options, "Command, logistics and weather", and its numbers are in <code>data/datos/comandante.json</code>, <code>logistica.json</code> and <code>clima.json</code>.</p>
+<h3>The commander's radio</h3>
+<p>In solo play you are your side's commander (the other side's is a bot, which uses the same radio with what its team sees). <kbd>Control</kbd> + <kbd>R</kbd> opens the commander's radio with its abilities: artillery, smoke screen, reconnaissance plane, supply drop and reinforcements. Each one says whether it is ready or how many seconds are left, and how many command points it costs. Points go up by themselves over time, and faster the more flags you hold.</p>
+<p>Then you choose where: a flag, a contact from the last reconnaissance photo, your beacon's destination, 100, 200 or 300 metres in front of you, or "By sector" (direction and distance from where you are). The request goes over the radio and takes a few seconds: if you are wounded or suppressed during that time, it is cut off ("Say again, over") and nothing is spent. If it goes through, you hear "Roger." and how long it will take.</p>
+<ul>
+<li><strong>Artillery</strong>: about ten shells in a circle of about 30 metres. Before each one you hear its whistle. If it lands near you, the game shouts "Take cover!".</li>
+<li><strong>Smoke</strong>: blocks both sides' view for 45 seconds, but not the sound.</li>
+<li><strong>Reconnaissance plane</strong>: a plane flies over and leaves a "photo" of the enemies that were in the area at that moment: "Photo from 0 seconds ago: 3 infantry at 2 o'clock, 120 metres". The photo is not updated: <kbd>Control</kbd> + <kbd>G</kbd> repeats it, saying how old it is.</li>
+<li><strong>Supplies</strong>: a crate drops by parachute that restocks ammunition for whoever is nearby and adds supply to the nearest outpost.</li>
+<li><strong>Reinforcements</strong>: your side gains tickets.</li>
+</ul>
+<h3>Squad rally point</h3>
+<p><kbd>Control</kbd> + <kbd>P</kbd> places your squad's rally point where you are. It cannot be placed with enemies within 50 metres, and you have to wait a minute before placing another. Your squad (you and your squadmates) can respawn there: you spawn in waves, every 20 seconds ("You will respawn with the wave in 12 seconds"). If an enemy comes within 30 metres, the point is lost and you hear it: "Rally point lost! There are enemies near it". That alert is information: now you know where there are enemies.</p>
+<h3>Trucks, outposts and construction</h3>
+<p>Each side has a supply truck at its base. When you get in it tells you how much it is carrying ("Truck: 800 of supplies."). Stop next to an outpost (they are between the bases and the flags) and it unloads by itself; you earn points for every 100 you unload. An outpost with 100 or more supply is a spawn point for your side, and each spawn uses up a little. If the enemy stays next to your outpost with nobody defending it, they sabotage it and you are warned. The truck is reloaded at the base. Bots also act as truck drivers: they take the truck to the outpost that needs it most and other bots escort it. Bot squads place their own rally points.</p>
+<p>The engineer builds defences at fixed points on the map, near the flags: sandbags, barbed wire, machine-gun nests and bunkers. Press <kbd>Control</kbd> + <kbd>K</kbd>: if you are far away, it tells you which is the nearest construction site and where; if you are next to it, you start building. Stay still: you hear the shovel or the hammer and a tone that rises with progress, and the game announces each quarter. If you move, construction pauses. It costs supply from your nearest outpost or from the base reserve. Bot engineers also build. Structures can be blown up and rebuilt.</p>
+<p><kbd>Control</kbd> + <kbd>H</kbd> gives the report: the current and expected weather, the supply reserve, your outposts, your truck, your rally point, the nearest construction sites and the last thing destroyed.</p>
+<h3>Predictable destruction</h3>
+<p>Some specific walls and parapets can be broken with explosives, rockets, cannon or artillery: there is usually one wall in the house nearest each flag and one sandbag parapet. When one breaks you hear it collapse and it is announced: "The north wall of the Robledal church has been opened: you can now go through and see through there". The breach changes where you can walk, what bots can see and what blocks sound.</p>
+<h3>Flare and mine detector</h3>
+<p><kbd>Control</kbd> + <kbd>T</kbd> fires a flare about 80 metres ahead (two per life). When it lights up it reveals the enemies in the area for a few seconds: "Flare: 3 enemies in sight; the nearest at 12 o'clock, 85 metres". But it gives you away: the enemy knows where you are.</p>
+<p>The engineer has a mine detector: <kbd>Control</kbd> + <kbd>Z</kbd> turns it on and off. It beeps faster and higher the closer an enemy mine is, and every few seconds it says how many metres away it is. Its hum can be heard: nearby enemies hear you.</p>
+<h3>Changing weather</h3>
+<p>With "changing" weather when creating the match, or in the battles that call for it (Bastogne, Hürtgen, Khe Sanh, Long Tan...), the weather changes during the match: clear, wind, fog, rain, storm or snow. Two minutes before, a report comes over the radio: "Weather report: storm in 2 minutes." Rain and storms cover footsteps and reduce everyone's hearing; fog and snow reduce sight; rain leaves mud, and mud and snow slow down ground vehicles. The "Changing weather" option can be "when the map asks for it", "always" or "never".</p>
+
+<h2 id="operaciones">Operations, champion, secrets and anniversaries</h2>
+<h3>Operations</h3>
+<p>Play, Operations: a historical battle over 2 to 4 maps in a row, one "day" each, like the Operations of Battlefield 1 and the Grand Operations of Battlefield V. There are 21 operations that link historical battles together: Overlord, the German border, from Moscow to Kursk, towards Berlin, the desert, Italy, the Pacific islands, the Tet offensive, the Vietnam highlands, September 1939, the Polish II Corps in Italy, Maczek in 1944, from Lenino to Berlin and more. You choose your side, the soldiers, your squad and the difficulty.</p>
+<p>Before each day the narrator gives the briefing. What happens one day changes the next: the tickets each side starts with depend on those it had left, and whoever lost a lot of armour starts with less ("The Allies start with 2 fewer armoured vehicles because of the previous day's losses."). The attacking side has three battalions: if it loses a day, it repeats that front with the next battalion; if it runs out of battalions, it loses the operation. The side that is far behind on tickets receives reinforcement that you can hear arriving: an armoured train, a battleship shelling the coast, bombers or B-52s. An operation in progress is saved: you can continue it another day from the same menu.</p>
+<h3>Round champion</h3>
+<p>Whoever chains five kills without falling becomes the round champion and is announced over the radio: "Warning: enemy Kurt has 8 kills in a row." Taking them down earns extra points.</p>
+<h3>Secrets</h3>
+<p>Each map hides secrets: intelligence documents inside some building and, in the historical battles, a real place next to a flag (the bell tower of Sainte-Mère-Église, Pavlov's House, Hill 252.2...). When you find them they are announced with their story and saved in your profile. Some of them can be heard: at Monte Cassino, Wojtek the bear growls and snorts when you are less than sixty metres away; follow him by ear.</p>
+<h3>Anniversaries</h3>
+<p>On the date of a real battle (for example, 6 June for Normandy), that battle appears first in Historical battles with "anniversary: 82 years ago today".</p>
+
+<h2 id="voz">What the game says and the voices</h2>
+<p>The game speaks through your screen reader (and its braille display) or, if there is none, through the Windows voice. You can force the Windows voice in Options, General.</p>
+<ul>
+<li>Urgent things (you are hit, a grenade nearby, stall, ground) interrupt; so does whatever answers a key you pressed. Less important messages wait their turn and, if they become stale, they are not spoken: that way you do not hear things that are no longer true.</li>
+<li><kbd>Left Control</kbd> or <kbd>Right Control</kbd> silence the voice immediately.</li>
+<li><kbd>Shift</kbd> + <kbd>F1</kbd> opens the list of all actions: choose one with the arrows and <kbd>Enter</kbd> and it is done. It is the way to reach any action with a controller.</li>
+<li><kbd>F2</kbd> repeats the last message. <kbd>Page Up</kbd> and <kbd>Page Down</kbd> go through the message history; <kbd>Control</kbd> + <kbd>Page Up</kbd> and <kbd>Control</kbd> + <kbd>Page Down</kbd> go to the first and the last.</li>
+<li><kbd>F12</kbd> changes how much the game talks: a lot (also who kills whom), normal or little (no key explanations or minor alerts).</li>
+<li>While the voice is speaking, the effects are turned down a little (this can be turned off in Options).</li>
+</ul>
+<h3>Recorded voices</h3>
+<p>Radio messages, orders, battle cries ("Grenade!", "Reloading!", "Man down!", "Tank!", "Plane!") and headquarters announcements (match start, flag captured, lost or contested, low tickets, new or completed objective, victory and defeat) play with recorded voices: three voices per side and the command narrator. The shouts sound in 3D from whoever shouts; the radio and command, with a radio effect. If a recording is missing, the screen reader says the message: it is never lost. In Options, Sound and music you can turn off the recorded voices or ask the screen reader to read the radio messages as well.</p>
+<h3>Music</h3>
+<p>The music changes with the situation: menu, loading, briefing, training, combat when calm, tense or intense, in the air, at sea, victory, defeat, stealth and generators. In the Vietnam battles, music of that era plays in the mission menu, in combat, in the air, in stealth, in victory and in defeat. Mods can bring music of their era. In combat it changes at most once every 8 seconds. <kbd>F4</kbd> turns it off or on, <kbd>F5</kbd> and <kbd>F6</kbd> lower and raise its volume, and <kbd>F7</kbd> and <kbd>F8</kbd> the master volume: in steps of 5 percent up to 100% and, above that, in steps of 25 up to 400%.</p>
+
+<h2 id="tutoriales">Training and tutorials</h2>
+<p>Each tutorial is a real match with spoken step-by-step instructions. At the start the game says which tutorial it is; then you spawn alone at the base, without going through the spawn menu, and the first step is spoken, for example "Step 1 of 8: turn with the arrows…". The game gives you one instruction at a time and waits as long as needed; when you achieve it an alert plays and it tells you the next one. A step only counts as done when you have really done it. <kbd>K</kbd> repeats the current step's instruction. At the end the game says "Tutorial complete", it is recorded in your profile and a menu opens: go on to the next tutorial, keep practising right there or go back to the list of tutorials. When you complete the last one, if you have done them all, the game congratulates you and offers to take you to the main menu. During a tutorial, the pause menu (<kbd>Escape</kbd>) has "Back to the tutorials" just above "Leave the match".</p>
+<p>If you play with a controller, each step tells you your controller's buttons instead of the keys: with their names (Xbox, PlayStation or Nintendo), with the buttons you have assigned in Options, Controller, and with the sticks of the layout you have chosen (left-handed, one hand or D-pad). Anything without its own button is done from the list of all actions (View button and pressing the left stick). The game uses the controller wording when the last thing you touched was the controller, and the keyboard wording when it was the keyboard. With a controller, View button and D-pad left repeat the step.</p>
+<p>They are ordered so that, when you finish the last one, you know how to handle everything. In the menu they are numbered and shown with their group ("3. Your weapons and grenades, on foot"), and when you complete one the game says which is next.</p>
+<ol>
+<li><strong>Movement and orientation</strong> (on foot): turning, walking, where you are, the scanner, the route beacon and stances.</li>
+<li><strong>Infantry combat</strong> (on foot): assisted aiming, firing, reloading, changing weapon and a first grenade.</li>
+<li><strong>Your weapons and grenades</strong> (on foot): what you carry in each slot, ammunition, short bursts and grenades: in range, towards the target, out of range, prone and against a nest. In this one you never run out of grenades.</li>
+<li><strong>Classes, gear and squad</strong> (on foot): status, class equipment, the radio, orders, changing class and healing.</li>
+<li><strong>Land vehicles: jeep, tank and artillery</strong> (on the ground): getting into the jeep, driving, changing seat, the tank and its turret, and artillery.</li>
+<li><strong>Fixed weapons: the nest and the anti-aircraft gun</strong> (on the ground): turning and aiming a fixed weapon, short bursts, the overheating warning and the anti-aircraft gun.</li>
+<li><strong>Aviation: take off, fly and land</strong> (in the air): the fighter, takeoff, the flight tones, the assistant, runway guidance and the parachute.</li>
+<li><strong>Bombing from the plane</strong> (in the air): taking off, turning on the assistant, releasing the bomb in time and returning to the runway; and how the bomber's second seat drops bombs.</li>
+<li><strong>Helicopters: the Huey and the Cobra</strong> (in the air, Vietnam War): taking off, hovering, moving forward, turning, setting down in a clearing, the door machine gun and the attack helicopter's rockets.</li>
+<li><strong>Landings and ships</strong> (at sea): spawning in a landing craft, sailing with the depth sounder, beaching on the shore and going ashore.</li>
+<li><strong>The destroyer</strong> (at sea): you start on its bridge; sailing in deep water, the depth sounder, the naval gun and the on-board anti-aircraft gun.</li>
+<li><strong>Your First Conquest</strong> (the battle): a short battle against a few easy bots to capture a flag.</li>
+</ol>
+<p>The last item in the menu is free training on any map, with no enemies.</p>
+
+<h2 id="aprender">Learning by playing: assistant, shooting range, challenges, glossary and hints</h2>
+<h3>The setup assistant</h3>
+<p>It opens by itself the first time, and whenever you want from Options, "Initial setup assistant". It has eight short steps: welcome and language, your player profile, profile add-ons (one hand, adaptive controller, one ear, speakers, braille, Windows voice), sound and headphones (volume, music, how you listen, a front, right, back and left test and the 3D sound lab), the voice (how much the game talks, Windows voice and its speed, plain language), the level of aids (many, normal, few or none, difficulty, adaptive difficulty and withdrawing aids as you improve) and keyboard or controller. Each step has "Next", "Back" (also with <kbd>Escape</kbd>) and "Skip the rest of the wizard"; whatever you have already chosen is kept. <kbd>F1</kbd> explains each option. At the end you can go straight to the tutorials or to the shooting range.</p>
+<p>The voice speed only changes the Windows voice. If you use NVDA, JAWS or Narrator, your screen reader decides the speed.</p>
+<h3>Shooting range and listening challenges</h3>
+<p>In Learn and help, "Shooting range and listening challenges". It is practice without pressure, with a spoken score and bronze, silver and gold medals that are saved in your profile (the option "Your medals" reads them).</p>
+<ul>
+<li><strong>Shooting range</strong> (recruit, veteran and elite): each target sounds from where it is with a metallic clang. Turn with the left and right arrows (with <kbd>Shift</kbd>, one degree at a time) until you hear it right in front of you and fire with <kbd>Space</kbd> or <kbd>Enter</kbd>. If you miss, the voice says whether the target is further to the right or to the left. <kbd>C</kbd> says the score and <kbd>Escape</kbd> ends. With a controller: D-pad to turn and A to fire. On veteran each target leaves after ten seconds, and on elite it also moves.</li>
+<li><strong>Where is the shot coming from?</strong>: choose from eight directions.</li>
+<li><strong>Which weapon is it?</strong>: choose from four weapons.</li>
+<li><strong>How far?</strong>: close, medium distance, far or very far.</li>
+<li><strong>Which vehicle is approaching?</strong>: choose from four vehicles.</li>
+</ul>
+<p>In the challenges, "Repeat the sound" plays it again. The sooner you answer, the more points you get. The sounds are those of the pack you have chosen.</p>
+<h3>Military glossary</h3>
+<p>In Learn and help, "Military glossary": more than forty words from the game and from war (flank, suppression, ticket, hill, ambush...). The arrows move through them, <kbd>F1</kbd> says the definition, <kbd>Enter</kbd> reads it with an example and a letter jumps to the ones starting with it. "Search for a term" looks for a word in the names and in the definitions.</p>
+<h3>Repeating the last instruction and asking for a hint</h3>
+<p>In any match, tutorial, mission or campaign:</p>
+<ul>
+<li><kbd>Shift</kbd> + <kbd>K</kbd>: repeats the last instruction or order: the tutorial step, the mission objective with its briefing or the last order you were given over the radio. <kbd>K</kbd> on its own still says the current objective and which way it is.</li>
+<li><kbd>Shift</kbd> + <kbd>O</kbd>: asks for a hint about what to do now.</li>
+</ul>
+<p>Also, if you have not made progress for a while (without completing an objective, getting closer to it or capturing anything), the game gives you a hint based on what is happening: the tutorial step still to do, which way the objective is and how to set the beacon, what to do if something is blocking your way or how to find a flag. The time is chosen in Options, Alerts, "Give a hint if you have not made progress for a while" (by default, three minutes; "never" turns them off). With a controller, both actions are in the list of all actions.</p>
+<h3>Adaptive difficulty</h3>
+<p>Optional and off by default: Options, The enemy, "Adaptive difficulty". If you fall many times, the enemy aims and reacts a little worse; if you do not fall and keep killing enemies, a little better. Never more than <code>data/datos/ia.json</code> allows (section <code>ajuste_dinamico</code>, by default 15% up or down), changes only take effect when nobody is shooting at you and the voice always announces them. The level is kept for the next match. Offline only.</p>
+<h3>Aids withdrawn as you improve</h3>
+<p>Optional and off by default: Options, Gameplay and aids, "Withdraw assists as you improve". If you win three matches in a row, automatic reload and automatic weapon switching are removed; with many kills over several matches in a row, automatic fire and automatic aim turning; and after five matches without falling, fall protection. At the end of the match the voice tells you what has been removed and why. "Re-enable removed aids", in the same menu, gives them back. The rules are in <code>data/datos/aprendizaje.json</code>.</p>
+<h3>Log for testers</h3>
+<p>For people testing the game with the author: Options, General, "Anonymous log for testers" (off by default). It saves in <code>data/logs</code> a file starting with <code>pruebas_</code> with anonymous data: time to each objective, deaths from falls, how many times you use the radar and the aids, and the menus where you get stuck. It does not save your name or anything personal and it is never sent by itself: if you want to help, you send it by hand. "Open the test log folder" opens the folder.</p>
+
+<h2 id="perfiles">Player profiles</h2>
+<p>A player profile is a set of options designed for a type of person: it changes many options at once and afterwards you can adjust each one by hand. You choose it the first time you open the game and, whenever you want, in Options, the first option: "Player profile", which says the profile you have.</p>
+<ol>
+<li>Go through the profiles with the arrows. <kbd>F1</kbd> says what each one does.</li>
+<li>Press <kbd>Enter</kbd> on the one you want. The add-ons menu opens.</li>
+<li>Check with <kbd>Enter</kbd> the add-ons you need on top of the profile. Each one says whether it is checked.</li>
+<li>Choose "Apply the profile". The game says how many options have changed.</li>
+</ol>
+<p>The twelve profiles:</p>
+<ul>
+<li><strong>First time</strong>: you have never played a game like this. Everything goes more slowly, enemies are slow to react, the game explains each key and guides you to the objective.</li>
+<li><strong>Experienced blind player</strong>: you already play audio games. The game talks little, runs at normal speed and the aids are on keys, not in constant alerts. You always run and <kbd>Shift</kbd> makes you walk; this is changed in Options, "Gameplay and aids", "Run by default".</li>
+<li><strong>Full realism</strong>: no aim assist and no enemy radar, with friendly fire, flanking enemies and more damage. Only your hearing.</li>
+<li><strong>Low vision</strong>: very large yellow text on black, full screen, everything spoken is also written, and a simple high-contrast map. The voice stays on.</li>
+<li><strong>Reduced hearing</strong>: you hear little or lose the high frequencies. Signals sound lower and clearer, the treble is boosted, background noise is lowered, the direction of shots is spoken and the controller vibrates with dangers.</li>
+<li><strong>I hear with only one ear</strong>: everything sounds on both sides. A distinct tone marks what comes from the left or the right, the voice says the direction and the controller vibrates on the side of the danger.</li>
+<li><strong>One hand or reduced mobility</strong>: nothing to hold down. Moving forward, running and firing are started and stopped with one press, the weapon reloads by itself and enemies react more slowly. <kbd>Shift</kbd>, <kbd>Control</kbd> and <kbd>Alt</kbd> stay latched for the next key ("Control latched for the next key."); this is turned off in Options, "Controls and automation", "Sticky modifiers".</li>
+<li><strong>Tremor or accidental key presses</strong>: the game ignores accidental repeated presses, keys repeat more slowly, the sticks have a larger dead zone and respawning is confirmed with a question. It also turns on sticky modifiers, like the previous profile.</li>
+<li><strong>Help with remembering and focusing</strong>: the game reminds you of the objective every two minutes, uses short sentences, removes distracting sounds and pauses when what you have to do changes.</li>
+<li><strong>Children</strong>: for girls and boys. No screams or graphic sounds, moderate volume to protect hearing, simple sentences, distances in steps and a reminder to take a break every 45 minutes.</li>
+<li><strong>Relaxed play</strong>: more time for everything, boosted high sounds and lower signals, keys that do not repeat by themselves and the objective recalled often.</li>
+<li><strong>Custom</strong>: your own settings. Choosing it changes nothing.</li>
+</ul>
+<p>The seven add-ons: I play with my left hand, I play with my right hand, adaptive controller or switches, I hear with only one ear, I play with speakers and no headphones, I use a braille display, and I prefer the Windows voice.</p>
+<p>Everything each profile does is made of normal options from the Options menu: after applying it you can change any of them. As soon as you change a single option, the profile becomes "Custom", because it is no longer exactly the one you chose.</p>
+
+<h2 id="opciones">Options</h2>
+<p>Changes are saved immediately. Some take effect when you reopen the game, and their help (<kbd>F1</kbd>) says so. The menu has, in this order: Player profile, General, Sound and music, Gameplay and aids, Alerts, The enemy, Controls and automation, Display, Keys, Controller, Updates and Restore factory options.</p>
+<h3>General</h3>
+<ul>
+<li>Language: "automatic" (default), Spanish, English or Simplified Chinese (applied at once; some texts change completely when you reopen the game). On automatic, the game checks the Windows language each time it opens: any Spanish (from Spain, Mexico, the United States...) starts in Spanish; if Windows is in a language the game has a translation for, it starts in that one; and if not, in English. A new language is installed just by putting its folder in data\idiomas: the game finds it and selects it by itself. If a language is missing some text, it is said in English. The menus, messages, campaigns and manuals change language: the game opens the manual in the language you use (in English if yours does not have one).</li>
+<li>Your soldier name (up to 24 letters), the one others see on the network.</li>
+<li>How much the game talks: a lot, normal or little.</li>
+<li>Pace of your screen reader: slow, normal, fast (default) or very fast. The game waits for the screen reader to finish a message before saying the next; set it to match how your screen reader speaks. If you set it slower, you are left in silence waiting; if you set it faster, messages queue up in the screen reader and none are lost. With the Windows voice its own speed is used.</li>
+<li>Use the Windows voice even when a screen reader is running (when you reopen).</li>
+<li>Automatic announcements: zones, altitude, speed and heading when turning.</li>
+<li>Say the position in menus, like "3 of 8".</li>
+<li>Wrapping menus: after the last option you go back to the first.</li>
+</ul>
+<h3>Sound and music</h3>
+<ul>
+<li>Volumes (a submenu): master, effects and weapons, vehicles, ambience, orientation signals, menus and music. At the end, <strong>Reset accessible volumes</strong> sets volumes designed so you hear the important things well: effects somewhat low, ambience and music low, signals and alerts at maximum, setting aside the less important "quite a lot" and the limiter on.</li>
+<li>Mix, ears and propagation (a submenu, see <a href="#mezcla">Mix, ears and propagation</a>).</li>
+<li>Music on or off.</li>
+<li>Sound pack (see <a href="packs_en.html">the packs guide</a>). By default, "Real recordings (CC0)"; the sounds synthesised by the game are in the list as "Generated sounds". Mods can bring more packs.</li>
+<li>Sound engine: automatic, binaural surround with OpenAL or simple stereo (when you reopen). Automatic uses OpenAL if it works and, if not, stereo.</li>
+<li>HRTF binaural: turn it off if you use speakers (when you reopen). When it is on, the game asks Windows for stereo headphone output, which is the only one binaural sound works with, even if your headphones are USB "7.1" or Windows is set to surround sound.</li>
+<li>3D sound output: automatic (default), direct through OpenAL or through the game. Through the game, the game itself calculates the binaural sound and hands it to Windows in stereo: it works with any device, including gaming headsets that Windows only opens in 7.1 (SteelSeries with Sonar and similar). Automatic does this by itself when needed. It takes effect when you reopen the game.</li>
+<li>Sound range: realistic, normal (default) or far. From what distance shots, explosions and vehicles can be heard clearly; with realistic, distant combat sounds very quiet, as in real life.</li>
+<li>Head type (HRTF): says the head profile in use (or why there is no binaural sound) and opens the head selection (see the <a href="#laboratorio">lab</a>). It changes immediately.</li>
+<li>Lower effects while the voice is speaking.</li>
+<li>Sounds muffled by walls and terrain (occlusion).</li>
+<li>Also say where shots come from.</li>
+<li>Mono sound, for people who hear with only one ear.</li>
+<li>Recorded radio voices, shouts and command.</li>
+<li>Also have the screen reader read recorded radio messages.</li>
+<li>How much the effects duck while the voice speaks: 0, 25, 50, 75 or 90 percent.</li>
+<li>Balance between the ears: fully left, more to the left, centred, more to the right or fully right. For people who hear worse in one ear: it shifts sounds towards the other.</li>
+<li>Equalization: flat, boost the treble or soften the treble. Boosting the treble helps with high-frequency hearing loss; softening it helps people who are bothered by shrill sounds. It takes effect immediately.</li>
+<li>How much the high frequencies are boosted or softened: from 2 to 12 decibels.</li>
+<li>Dynamic range: full (maximum realism), normal, reduced (quiet sounds are heard more) or night (nothing sounds very loud). Reduced helps if you hear little or play with speakers; night, if you play at night or with children nearby.</li>
+<li>With mono sound, mark the side of threats: no, with a tone (high on the right, low on the left) or by saying left or right. For people who hear with only one ear and use mono sound.</li>
+<li>Different takes on each shot: off by default, each weapon always sounds the same (with an almost imperceptible change of pitch) and you recognise it by ear. When on, it alternates several shots from the same recording: more varied, but each shot sounds slightly different. Explosions, impacts and footsteps always vary.</li>
+<li>Sound delay with distance: distant things arrive later, as in reality (a cannon a kilometre away is heard about three seconds later). On by default; turn it off if you prefer to hear everything instantly.</li>
+<li>Simplify the mix in combat: in combat, ambience and music are lowered so you can hear what matters. Useful if you find it hard to separate sounds.</li>
+<li>Alert volume (grenades, passing bullets, damage and danger), separate from the other effects.</li>
+<li>The last line says which sound engine is in use.</li>
+</ul>
+<h3 id="mezcla">Mix, ears and propagation</h3>
+<p>The game ranks what sounds by importance: first the voice and danger alerts (grenade at your feet, passing bullets, damage), then radio voices and voice chat, then nearby shots and explosions, vehicles and, last, ambience and music. When something important sounds, less important things drop for a moment so it can be understood, and come back gradually. Orientation signals (beacon, radar, aiming) never drop. There is also a maximum number of sounds of each type at once: in a bombardment with 32 soldiers, if more shots arrive than fit, the furthest and quietest is dropped, so nearby things are always heard.</p>
+<ul>
+<li><strong>Set aside the less important when something critical sounds</strong>: nothing, a little, medium, quite a lot (default) or a lot.</li>
+<li><strong>Peak limiter</strong>: prevents the sum of many shots and explosions from saturating and distorting. It briefly lowers the whole mix just enough; the voice, alerts and signals are not lowered. On by default.</li>
+<li><strong>Sound that wraps around walls</strong>: a shot around a corner or inside a house is heard coming through the door or around the corner, clearer than through the wall, and from that side. If the way around is very long, it sounds muffled through the wall, as before. It needs "Sounds muffled by walls and terrain". On by default.</li>
+<li><strong>Suppression</strong>: when bullets pass close to you, shots and ambience become muffled (as if you were covering your ears) and you hear your breathing and heartbeat; it returns to normal in a few seconds. Off, little, medium (default), quite a lot or a lot. The voice, alerts and signals are never muffled. The reduced hearing profiles have it off, and the one-ear, relaxed, memory, children and first time profiles have it low.</li>
+<li><strong>Left ear treble</strong> and <strong>Right ear treble</strong>: from minus 12 to plus 12 decibels. More boosts that ear's treble (high-frequency hearing loss); less softens it. It is added to the general equalization. With headphones and surround sound, each sound takes the setting of the side it comes from (one from the front, the average of both); with the stereo engine it is exact for each ear.</li>
+<li><strong>Left ear volume</strong> and <strong>Right ear volume</strong>: from minus 12 to plus 6 decibels. Unlike balance, it does not move sounds from their place.</li>
+<li><strong>Behind cue</strong>: what sounds behind you arrives more muffled, with less treble, as with a real ear; it helps you tell front from back. No cue, soft, medium (default) or strong.</li>
+<li><strong>Up and down cue</strong>: what is above sounds a touch higher and what is below lower, so you notice height (a plane over you, an enemy on the floor below). No cue, soft (default) or strong; each weapon can still be recognised.</li>
+<li><strong>Head type (HRTF)</strong>: says the head profile in use and opens its selection (see the <a href="#laboratorio">lab</a>). If there is no binaural sound, it says why.</li>
+</ul>
+<h3>Gameplay and aids</h3>
+<ul>
+<li>Default bot difficulty: easy (recruit), normal (regular), hard (veteran), elite or custom.</li>
+<li>Aim assist: none, guide tone, tone and target selection, or also follow the target when firing.</li>
+<li>Run by default (Shift to walk).</li>
+<li>Contact radar (<kbd>N</kbd>): visible enemies and teammates, teammates only, or off. Without the enemy radar the game is more realistic: only what you hear counts.</li>
+<li>Game speed: half, three quarters or normal. Everything happens more slowly, for learning; offline games only.</li>
+<li>Invert plane pitch.</li>
+<li>Turning speed: from 45 to 240 degrees per second.</li>
+<li>Default soldiers per team and tickets.</li>
+<li>Friendly fire (off by default).</li>
+<li>Navigation assistance, in four levels: only the usual queries; in addition, <kbd>Control</kbd> + <kbd>V</kbd> turns you towards the next stretch of the beacon route (default); in addition, the beacon beeps faster when you are facing the right way; and in addition, the beacon sets itself to the mission objective. The higher levels are for beginners or people who easily lose their bearings.</li>
+<li>Auto fire when the target is locked: with the aim assist at level 2 or 3, the weapon fires by itself when your sights are on the target. For people who cannot aim and fire at the same time.</li>
+<li>Margin for the target to count as locked: from 1 to 8 degrees. More margin, easier.</li>
+<li>How strongly the sight follows the target (aim assist level 3): 25, 50, 75 or 100 percent.</li>
+<li>Automatic pause when offline: no (only with <kbd>Escape</kbd>), when opening menus (default), or when opening menus and with each new objective, so you have time to listen to it.</li>
+<li>Damage you take: none, 25, 50, 75, 100 or 150 percent. An aid for learning without pressure; offline games only.</li>
+</ul>
+<h3>Alerts</h3>
+<ul>
+<li>Remind me of the objective: never, or every 1, 2, 3, 5 or 10 minutes if it has not changed.</li>
+<li>Warn when starting the last magazine.</li>
+<li>Warn about health when it drops below: 50 and 25 (default), 75, 50 and 25, only 30, or never.</li>
+<li>Suggest a break: never, every half hour, every 45 minutes, every hour or every hour and a half of play.</li>
+<li>Mild content: no groans or graphic sounds.</li>
+<li>Minimum time between alerts: from half a second to 10 seconds. More time, fewer alerts in a row; useful if they pile up.</li>
+<li>Key explanations: always, the first time (default) or never.</li>
+<li>Plain language: shorter alerts, with only the essentials. For people who are overwhelmed by long sentences, for children or for playing faster.</li>
+<li>Automatic radar: never, or every 10, 20, 30 or 60 seconds the game reads the radar without you pressing <kbd>N</kbd>. It only speaks if there is someone (if there is nobody, it stays quiet), waits its turn without cutting off what is being said and does not play in tutorials. The "First time" profile sets it to every 20 seconds.</li>
+<li>Distances in metres or in steps.</li>
+<li>How directions are spoken: like a clock ("at 3 o'clock", default), with sides ("ahead to the right"), in degrees ("40 degrees to the right") or with compass points.</li>
+<li>Exact distances: "32 metres". If you turn it off, the game says close, medium range or far.</li>
+<li>Braille display: everything, only the essentials of each message, or only the important ones. So the braille display does not fill up with minor alerts.</li>
+</ul>
+<h3>The enemy</h3>
+<p>The enemy's reaction speed, accuracy and aggressiveness, and whether they can surround and flank you. Offline games only. See <a href="#enemigo">How the enemy thinks</a>.</p>
+<h3>Controls and automation</h3>
+<ul>
+<li>Auto advance: one press of <kbd>W</kbd> to start moving forward and another to stop.</li>
+<li>Sprint with one press instead of holding.</li>
+<li>Fire with one press instead of holding: one press of <kbd>Space</kbd> starts firing and another stops.</li>
+<li>Ignore accidental repeated key presses: no, 150, 250, 350 or 500 milliseconds. The same key within that time does not count. Designed for tremor.</li>
+<li>How long a key must be held for it to count: none, 80, 150, 250 or 400 milliseconds. That way accidental brushes do not count.</li>
+<li>Key repeat: how long a held key waits before it starts repeating (from 250 to 1,500 milliseconds) and how fast it repeats. Slower if keys repeat on you by accident.</li>
+<li>Sticky modifiers: <kbd>Shift</kbd>, <kbd>Control</kbd> and <kbd>Alt</kbd> are pressed and released before the other key, without holding them. For playing with one hand or a single finger.</li>
+<li>Arrow keys resent by the screen reader: JAWS does not leave the arrows held down inside the game; it sends them pressed and released over and over, and so turning did not work. With JAWS the game detects this by itself; check this box if the same happens to you with another screen reader.</li>
+<li>Keyboard layout (see below): full, right hand, left hand or simple.</li>
+<li>Confirm respawn: by pressing <kbd>F11</kbd> twice (default) or with a yes-or-no question.</li>
+<li>Protection against falls and deep water: on foot, the game does not let you fall down a dangerous drop or walk into deep water unless you insist.</li>
+<li>Pick up ammunition from the fallen as you pass, without pressing anything.</li>
+<li>Reload automatically.</li>
+<li>Switch weapons automatically when you run out of ammunition.</li>
+</ul>
+<h4>Keyboard layouts</h4>
+<ul>
+<li><strong>Full</strong>: the usual keys.</li>
+<li><strong>Right hand</strong>: adds the numeric keypad to your keys. 8 and 2 move forward and back, 4 and 6 turn, 7 and 9 step sideways, 0 fires, numeric keypad Enter uses, plus reloads, minus crouches, asterisk throws a grenade, slash moves to the next weapon, 5 opens the list of all actions, the decimal point says your status, 1 runs and 3 makes you go prone.</li>
+<li><strong>Left hand</strong>: everything around W, A, S and D. A and D turn instead of stepping; Q and E step sideways; F or Enter use; the grave accent (the key to the left of 1) opens the list of all actions; Shift plus Q is the scanner and Shift plus E takes out your class equipment.</li>
+<li><strong>Simple</strong>: your usual keys, and in addition the grave accent or Control plus Enter open the list of all actions, from which you can do anything with the arrows and Enter.</li>
+</ul>
+<p>The list of keys (<kbd>F1</kbd> during the match and Options, Keys) gives the keys of the layout you use.</p>
+<h3>Display</h3>
+<ul>
+<li>Font size: from 20 to 120.</li>
+<li>Colors: normal, high contrast, yellow on black or black on white.</li>
+<li>Full screen.</li>
+<li>Show on screen what the voice says (subtitles), on by default.</li>
+<li>Large arrows toward important sounds: a large indicator at the bottom of the screen shows where each important sound comes from. For people with some sight and little hearing.</li>
+<li>Simple high-contrast map during the match, on the right of the screen: you, with an arrow showing where you are facing, the flags in their owner's colour and the enemies your team sees. For low vision.</li>
+<li>No flashes or flickering (on by default). For people sensitive to flashing light.</li>
+<li>Pitch of the orientation cues: very low, low, somewhat low, normal or high. Lower if you have high-frequency hearing loss.</li>
+</ul>
+<h3>Controller</h3>
+<p>Controller options and button assignment: see <a href="#mando">Playing with a controller</a>.</p>
+<h3>Keys</h3>
+<p>All the in-game actions with their keys. <kbd>Enter</kbd> on one to change it; at the end, "Restore all to factory defaults". See <a href="teclas_en.html">the list of keys</a>.</p>
+<h3>Updates</h3>
+<ul>
+<li>Check for updates when the game starts.</li>
+<li>Look for updates on: the game server, GitHub, both (the newest version wins and, if one fails, the other is used) or a custom address.</li>
+<li>Custom address of the version.json file, for the previous option.</li>
+<li>Check now.</li>
+</ul>
+<h3>Restore factory options</h3>
+<p>Asks for confirmation. Your profile is kept.</p>
+
+<h2 id="laboratorio">3D sound lab and learning the sounds</h2>
+<h3>3D sound lab</h3>
+<ul>
+<li><strong>Guided tour</strong>: a tone plays from eight directions and three heights, and the game says which one each is.</li>
+<li><strong>Test: guess the direction</strong>: ten sounds from random directions; you choose where they come from. At the end your correct answers are announced and saved in your profile. If you often miss front and back, check that you are wearing headphones and that HRTF is on, or turn on the spoken direction support.</li>
+<li><strong>Distances</strong>: the same sound very close, close, at medium distance, far and very far.</li>
+<li><strong>Choose the head type (HRTF)</strong>: the HRTF is how the game calculates surround sound depending on whether it arrives from in front, behind, above or from one side; each head hears differently. Press Enter on one ("HRTF 1 of 4: default, measured on a person") and a knock will circle your head, starting in front and turning to the right. Listen to whether you hear it clearly in front and behind, try the others and choose "Save the HRTF being tested" with the one that places sounds best for you; it will be set automatically every time you open the game. If you leave without saving, the one you had comes back. Eight are included: the OpenAL Soft default (measured on a real person), three calculated with a model of a small, medium and large head, and four measured from the SADIE II database (two artificial heads and two people). You can add others: copy <code>.mhr</code> files into the <code>data\hrtf</code> folder and reopen the game (the <code>LEEME.txt</code> file in that folder explains how). It only works with the OpenAL surround engine and HRTF on; if it cannot, the game says why.</li>
+<li><strong>Orientation cues</strong>: the game's fixed signals.</li>
+<li>The last line says the sound engine and whether it is binaural.</li>
+</ul>
+<h3>Learn the sounds</h3>
+<p>All the sounds in the game by group (weapons, explosions, impacts, body and movement, vehicles, ambiences, match, orientation and menus), with what each one means, including the realism ones: cases, bolt, ricochets, distant shots and explosions, shrapnel, engine start, plane fly-by, air-raid siren and breathing. <kbd>Enter</kbd> plays the sound. There is also a search by word.</p>
+
+<h2 id="perfil">Your profile</h2>
+<p>Matches, victories and defeats, kills, deaths, captures, minutes played, tutorials completed, missions completed and the result of the lab's last direction test.</p>
+
+<h2 id="generadores">Map and mission generators</h2>
+<p>From the Create group in the main menu you can create new maps and missions with spoken menus, hear their description, go through them with the explorer and save them to play. They are explained in <a href="generadores_en.html">the generators guide</a>.</p>
+<p>The mission generator has four new templates, designed for Vietnam but valid on any map:</p>
+<ul>
+<li><strong>Ambush</strong>: at night or at dusk, sometimes with rain or fog. Reach a point on the trail, kill the enemies who pass by surprise and hold out for 90 seconds against their reaction. The support class is suggested.</li>
+<li><strong>Helicopter assault</strong>: arrive by helicopter at the landing zone next to an enemy flag, take it and defend it for two minutes. The map has helipads.</li>
+<li><strong>Evacuation</strong>: defend one of your own surrounded landing zones for three minutes and kill eight enemies until the evacuation arrives. The map has helipads.</li>
+<li><strong>Tunnel clearing</strong>: find and blow up the main entrance of a tunnel and an underground depot, and hold out for a minute to get out alive. The engineer class is suggested.</li>
+<li><strong>Air interception</strong>: the alarm sounds, you run to your fighter (you find it with <kbd>B</kbd>), take off, shoot down the enemy planes and withstand their attack. Both sides have extra planes next to the runway.</li>
+</ul>
+
+<h2 id="multijugador">Multiplayer</h2>
+<h3>Finding matches</h3>
+<p>Main menu, Play, Multiplayer, "Find matches". The game asks the servers on your local network and, if one is configured, the public Internet list. Each server reads like this: "Frente Hispano. Conquest, Stalingrad. 12 of 32. Ping 40. Rules: assisted, no planes. Beginners. Voice chat." The arrows go through the list, a letter jumps to the server whose name starts with it, <kbd>F5</kbd> searches again and <kbd>Enter</kbd> opens the server: join, watch as a spectator or see its player and clan rankings. At the end of the list, "Show" filters (beginners only, with voice chat, co-op, with free slots or everyone blind) and "Sort by" sorts by ping, players or name.</p>
+<p>Servers marked "Beginners." are welcoming: all aids, no friendly fire and quick respawn. They are a good place to start.</p>
+<h3>Joining a match by its address</h3>
+<ol>
+<li>Main menu, Play, Multiplayer.</li>
+<li>"Server address": type the IP or the name of the computer acting as the server.</li>
+<li>"Port": 27960 by default.</li>
+<li>"Join".</li>
+</ol>
+<p>You join the team with fewer people; bots give up their place to people who arrive. You can join a match already in progress. If the connection drops, the game says so and tries to reconnect by itself, six times in a row; the server keeps your place for two minutes, so if it succeeds you come back with the same soldier. If not, the game says it could not reconnect: press <kbd>Escape</kbd> to leave.</p>
+<p>Online, the <kbd>Escape</kbd> menu does not pause the match: it carries on while you use it. The full scoreboard may take a moment to arrive from the server.</p>
+<p>When you join, the server's rules are spoken, for example "Rules: Competitive, friendly fire, no target lock". Aids the server does not allow are switched off by themselves for the duration of the match and come back when you leave. With the "everyone blind" rule, nobody sees the visual map: it is a challenge for sighted players too.</p>
+<h3>Voice chat and squad radio</h3>
+<ul>
+<li><kbd>Alt</kbd> + <kbd>V</kbd>: talk to those nearby. Your voice comes from your soldier, in 3D: it is heard by those within about 60 metres, including the enemy if the server rules allow it.</li>
+<li><kbd>Alt</kbd> + <kbd>R</kbd>: talk over your squad radio. It is heard across the whole map, with a radio filter, only in your squad. The radio click sounds when you start and, if you want, the game says who is talking.</li>
+<li>With a controller: the Share button (Xbox), the microphone button (PlayStation) or the capture button (Nintendo) talks to those nearby, and the touchpad over the radio. They can be changed in Options, Controller.</li>
+<li>By default you talk while you hold the key or button. In Options, Network and community, "How it speaks", you can choose for one press to start and another to stop.</li>
+<li>You need a microphone and the sounddevice module (it comes with the game). Without it you cannot talk, but you can hear the others.</li>
+</ul>
+<h3>Text chat</h3>
+<p><kbd>F9</kbd> writes to everyone, <kbd>F10</kbd> to your team and <kbd>Shift</kbd> + <kbd>F9</kbd> to your squad. Messages are read with a different Windows voice for each channel (the squad one, with a radio filter) and effects are lowered while they play. In Options, Network and community, you can choose the voice for each channel or have them read by your screen reader.</p>
+<h3>The in-match network menu</h3>
+<p><kbd>Alt</kbd> + <kbd>M</kbd> (with a controller, View and the Share button) opens the network and community menu: players (to mute or unmute someone), server rules, change squad, turn voice chat on or off, who is talking, your stats on the server, the player and clan rankings, the war report and server administration.</p>
+<h3>Voting for the next map</h3>
+<p>When a match ends, "Vote for the next map" opens: arrows to choose and <kbd>Enter</kbd> to vote (you can change your vote). The time left is announced at 10 and at 5 seconds. The map with the most votes wins; in a tie, the next one in the rotation. Then the new match starts on the same server without leaving.</p>
+<h3>Co-op against bots</h3>
+<p>Two to four people, on the same team, against the artificial intelligence. When creating the match, "Co-op against bots" offers:</p>
+<ul>
+<li>Waves mode: you defend your base against ever larger waves of enemies. Between waves there is a breather, announced over the radio. Lives (tickets) are shared by the whole group.</li>
+<li>A mission: anyone in the group can complete each objective.</li>
+<li>A whole campaign: mission after mission; if you lose, the same one is repeated.</li>
+</ul>
+<h3>Spectator and replays</h3>
+<p>"Watch as a spectator" joins without playing. <kbd>Tab</kbd> follows the next soldier and <kbd>Shift</kbd> + <kbd>Tab</kbd> the previous one; <kbd>T</kbd> switches to the free listener, which moves with the walk and turn keys. The information keys work as usual.</p>
+<p>Offline matches are recorded automatically (Options, Network and community). In Multiplayer, "Replays", you choose one and listen to it again with all its sound: <kbd>Tab</kbd> follows another soldier, <kbd>T</kbd> free listener, <kbd>R</kbd> pause, <kbd>1</kbd> to <kbd>5</kbd> the speed (from half to eight times), <kbd>Comma</kbd> and <kbd>Period</kbd> skip 30 seconds back or forward and <kbd>K</kbd> says which minute you are at. <kbd>F1</kbd> repeats this.</p>
+<h3>Progress, ranks, badges and clans</h3>
+<p>You earn experience for kills and flags, but also for healing, reviving, repairing, giving ammunition and dragging the wounded. Experience gives each army's historical ranks (private, corporal, sergeant...; Gefreiter or Feldwebel with Germany; Yefreytor or Serzhant with the Soviet Union) and badges, never advantages. With rank you unlock period variants of some weapons: same performance, only the name changes. Everything is in Multiplayer, "My progress": your stats, your clan tag (up to 6 letters, shown on servers and adding your stats to the clan's), the period variants and the local ranking. Online, each server keeps its own stats and rankings.</p>
+<p>Community events (double-points weekends, battle anniversaries) are announced at the start and are in Multiplayer, "Today's events".</p>
+<h3>Hosting a match on your computer</h3>
+<p>"Host a game on this computer" opens a server inside the game and joins you to it. You choose map, mode, bots per team (from 0 to 16), tickets and difficulty. The others join with your IP and the port. "Close the server on this computer" closes it.</p>
+<h3>Dedicated server</h3>
+<p>The dedicated server has no window or sound: it only runs the match for the others. Run FrenteSonoroServidor.exe (in the source code, servidor.bat). It accepts these options:</p>
+<ul>
+<li>--puerto: TCP port (27960 by default).</li>
+<li>--mapas: map identifiers separated by commas, for example valle_del_trigo,cabo_tormenta. By default, all the built-in maps except the Training Ground.</li>
+<li>--modo: conquista or equipos.</li>
+<li>--bots: soldiers per team (12 by default).</li>
+<li>--tickets: tickets per team (200).</li>
+<li>--dificultad: facil, normal, dificil, elite or personalizado.</li>
+<li>--max: maximum number of people connected (32).</li>
+<li>--nombre: server name.</li>
+<li>--reglas: rule set from data, datos, reglas.json: estandar, principiantes, asistido, competitivo, realista, sin_vehiculos, todos_a_ciegas or cooperativo. You can add your own.</li>
+<li>--cooperativo: oleadas, mision:identifier or campana:identifier (for example campana:ww2_eeuu). With --oleadas you choose how many and with --apoyo how many bots help you.</li>
+<li>--operacion: a chained operation (for example overlord): the server plays its days in a row, the narrator tells each day to everyone, tickets and armour lost carry over to the next day and progress is saved. With --operacion-bando A (or B) all the people play together on the attacking (or defending) side against the bots.</li>
+<li>--guerra: persistent war, europa or pacifico. Each match moves the front line, which is saved; when you join, the war report is read.</li>
+<li>--admin: administrator password. With it, from the in-match network menu, Administration: kick, ban and unban, skip or change map, map rotation and messages to everyone.</li>
+<li>--grabar: saves the server's matches in data, repeticiones.</li>
+<li>--espectadores: maximum number of spectators (8).</li>
+<li>--publicar: address of the public list where the server is announced. On your local network, players find it by themselves.</li>
+<li>--listado: instead of a match, serves the public list of servers (port 27970 by default).</li>
+</ul>
+<p>Example: FrenteSonoroServidor.exe --puerto 27960 --mapas valle_del_trigo,cabo_tormenta --modo conquista --bots 12 --tickets 250</p>
+<p>When a match ends, another starts 25 seconds later on the next map in the list. To play over the Internet, forward the TCP port on your router to the server computer. It is closed with <kbd>Control</kbd> + <kbd>C</kbd> in its console window.</p>
+<p>The server is in charge of everything: it validates movement, damage, ammunition, rate of fire, captures, tickets and seats, and tells each player only what they can know (the enemies their team sees or hears very close). Clients and server must have the same protocol version; if not, the server says so when you connect.</p>
+
+<h2 id="actualizaciones">Updates</h2>
+<p>When it opens, the game checks in the background whether there is a new version (this can be turned off in Options, Updates). You can also check from the main menu, in About and updates, "Check for updates". If there is one, it offers to read what's new, update now, later or skip that version.</p>
+<p>When updating, the game downloads the ZIP of the new version, checks its digital signature, its size and its SHA-256 fingerprint, closes, makes a backup, installs the new version without touching your data (options, profile, keys, your maps and missions) and reopens by itself. If the new version does not start properly, it goes back to the previous one. It never installs an older version than the one you have, nor a file without a valid signature.</p>
+<p>While downloading, the game tells you at 25, 50 and 75 percent. Press any key to find out how it is going: "42 percent: 180 of 430 megabytes". <kbd>Escape</kbd> cancels the download; next time it resumes where it left off, without starting from scratch.</p>
+<p>By default, the game looks for versions on the game server (https://xebolax.synology.me/FrenteSonoro/version.json). In Options, Updates, "Look for updates on", you can choose GitHub, both or a custom address. All versions are signed: only what the author signs is installed, wherever it comes from. Nothing is installed when running from the source code: you have to download the new version.</p>
+
+<h2 id="mando">Playing with a controller</h2>
+<p>You can play with an Xbox, PlayStation, Nintendo or compatible controller, at the same time as the keyboard. Just connect it, even with the game open: the game says "Controller connected" with its name, and "Controller disconnected." if it is unplugged. Everything the controller does can be done with the keyboard.</p>
+<h3>In the menus</h3>
+<ul>
+<li>D-pad or left stick: move (up and down) and change settings (left and right). The stick repeats if you hold it.</li>
+<li>A: accept. B or the Menu button: back. Y: help for the option, like <kbd>F1</kbd>. X: repeat the last message. LB and RB: ten options up or down. View: first option.</li>
+</ul>
+<h3>In the match</h3>
+<ul>
+<li>On foot, the left stick walks and steps sideways, and the right stick turns and raises or lowers your aim.</li>
+<li>In a vehicle, the left stick accelerates, brakes and steers, and the right stick moves the turret or the weapon.</li>
+<li>When flying, the left stick banks and raises or lowers the nose, and the right stick handles the throttle (up and down) and the rudder (left and right). With the flight assistant on, the left stick does what the arrows do: each push to one side changes the desired heading by 15 degrees, and forward or back the desired altitude by 25 metres; the right stick still handles the throttle.</li>
+<li>The right trigger fires and the left one runs.</li>
+<li>The buttons do the same actions as the keys, with a different assignment on foot, in a vehicle and when flying. For example, on foot: A jumps, B crouches, X reloads, Y uses, LB throws a grenade, RB moves to the next weapon, the D-pad chooses target, scanner, beacon and radar, and the Menu button opens the pause menu.</li>
+<li>Holding the View button (Share or Create on PlayStation, minus on Nintendo), the buttons do a second action: where am I, compass, flags, scoreboard, beacon route stretch, direct heading, objective, nearby vehicles, radio, orders, key help, status and repeat. Pressed on its own, View says your status.</li>
+<li>When you fall, A or Y open the spawn menu.</li>
+<li>Everything you can do with the keyboard can be done with the controller. Anything without its own button is in the list of all actions: View and press the left stick (in a vehicle and when flying, just press the left stick). There you choose the action with the D-pad and A.</li>
+<li>To type (your name, an address, the chat): D-pad up and down choose the letter, LB and RB jump ten at a time, right types it, left deletes, X reads what you have typed, A accepts and B cancels.</li>
+<li>In the map explorer: the D-pad moves the cursor, LB and RB change the step (5, 25 or 100 metres), X says where the cursor is, Y twice opens the list of places, View returns to your position, A sets the beacon and B exits.</li>
+<li>The controller vibrates when you take damage and with nearby explosions, more the closer they are.</li>
+<li>Switch to another soldier in your squad: hold View and press Y.</li>
+<li>Next weapon: RB on foot, in a vehicle and when flying.</li>
+</ul>
+<p>The full list of default buttons is in <a href="teclas_en.html#mando">the list of keys</a>.</p>
+<h3>Controller options</h3>
+<p>In Options, Controller:</p>
+<ul>
+<li>Whether a controller is connected and which one.</li>
+<li>Use the controller (it can be turned off without disconnecting it).</li>
+<li>Button names: automatic according to the controller, Xbox, PlayStation, Nintendo or by position (bottom, right, left and top button).</li>
+<li>Stick dead zone, from 5 to 40 percent (20 by default). In the menus, if the left stick is still pushed when a match ends, it does not move the menu until you release it; and if it stays tilted for more than about five seconds in a row (a drifting stick or a controller that has hung), the menu stops moving and the voice warns you. When you switch windows, whatever was pressed is forgotten.</li>
+<li>Turning and aiming sensitivity, from 50 to 200 percent.</li>
+<li>Invert the sight's vertical axis.</li>
+<li>Vibration.</li>
+<li>Vibration as an alert: the controller vibrates when you are wounded, with a grenade nearby, with bullets passing close to you, when your health drops below the warning thresholds and when your team captures a flag.</li>
+<li>Directional vibration: with vibration as an alert, the side of the controller the threat comes from (the damage, the grenade or the bullets) vibrates more.</li>
+<li>Vibration strength: 25, 50, 75 or 100 percent.</li>
+<li>Walk and turn with the D-pad, no sticks: on foot, D-pad up and down walk forward and back, and left and right turn. Designed for adaptive controllers and switches. Holding View, the D-pad still does its second action.</li>
+<li>Swap the left and right sticks.</li>
+<li>Trigger dead zone: from 5 to 90 percent. Higher if you brush them by accident.</li>
+<li>How far the triggers must be pressed: 10, 25, 50, 75 or 90 percent.</li>
+<li>Sticky modifier: pressing and releasing View activates the second layer for the next button, without having to hold it. If holding View with the D-pad is uncomfortable, turn it on; also, in "Assign the buttons" you can put the actions you use most on the first layer.</li>
+<li>Face the target when choosing it with the D-pad: D-pad up chooses the next visible enemy and turns you towards it, with your aim at its height (on by default). With no target, your aim returns to horizontal.</li>
+<li>Invert the plane stick: as in flight simulators, pushing the left stick forward lowers the nose. Unchecked, pushing it forward raises it. This is separate from the keyboard arrows option.</li>
+<li>Accept several controllers at once (copilot): with two controllers connected, both control the same soldier, so you can play with help from another person. On by default.</li>
+<li>Controller layout: standard; left-handed (sticks and triggers swapped); left hand only (the left stick walks and turns); right hand only (the right stick walks and turns); or digital (with the D-pad, no sticks). For playing with one hand or with an adaptive controller.</li>
+<li>Turn stick response: linear, quadratic (fine in the centre, default) or smooth (very fine in the centre). Smooth helps you aim precisely or if your hand shakes.</li>
+<li>Menu repeat: how long the held stick waits before repeating and how fast it repeats.</li>
+<li>Buttons on foot, in vehicles, when flying and second layer: <kbd>Enter</kbd> on a button to choose what it does, or "nothing". An action can only be on one button in each context.</li>
+<li>Test the controller: each button you press says its name and what it does on foot. You exit with <kbd>Escape</kbd> or by pressing B twice in a row.</li>
+<li>Factory buttons.</li>
+<li>How to use the controller: a spoken summary.</li>
+</ul>
+<p>The player profiles and their add-ons (for example "Adaptive controller or switches", "Reduced hearing" or "I hear with only one ear") already change several of these options for you.</p>
+
+<h2 id="mods">Mods</h2>
+<p>A mod extends the game without touching anything built in: armies, weapons, vehicles, maps, missions, campaigns, sounds, music, voices or translations. The game comes with ten finished example mods; they are all enabled except "The Last Trench".</p>
+<h3>Enabling and disabling a mod</h3>
+<ol>
+<li>In the main menu, choose "Mods". You hear the list of installed mods, each with its name and whether it is enabled or disabled. <kbd>F1</kbd> says its description.</li>
+<li>Press <kbd>Enter</kbd> on one. Its menu has three options: "Enable" or "Disable", "Read what it includes and how it's made" (its README, line by line; with the game in English, the English README) and "Information" (version, author and licence).</li>
+<li>Choose "Enable" or "Disable". The game says "will be enabled when you restart the game" or "will be disabled when you restart the game".</li>
+<li>Exit the game and open it again. Mod changes only take effect when you reopen the game.</li>
+</ol>
+<h3>Installing a mod</h3>
+<p>Copy the mod's folder into data\mods, in the game folder, and reopen the game. It appears in the Mods menu. To remove it completely, delete its folder.</p>
+<h3>Where what a mod brings appears</h3>
+<ul>
+<li>Its armies and its era, in the quick match (War and armies) and in the Arsenal.</li>
+<li>Its historical maps, in Historical battles and in the quick match.</li>
+<li>Its campaigns, in Campaigns, under their war.</li>
+<li>Its standalone missions, in Missions.</li>
+<li>Its sound packs, in Options, Sound and music, Sound pack.</li>
+<li>Its music, sounds and voices play by themselves in matches.</li>
+</ul>
+<h3>The ten example mods</h3>
+<ul>
+<li><strong>Korean War (1950-1953)</strong>: a new era with four armies (the United States and the UN, South Korea, North Korea and the Chinese People's Volunteers), six historical maps, a seven-mission campaign that alternates sides and two standalone missions.</li>
+<li><strong>Winter War (Finland, 1939-1940)</strong>: Finland against the Soviet Union in the snow, with five maps, a seven-mission Finnish campaign and two standalone missions.</li>
+<li><strong>The Great War (1914-1918)</strong>: World War I as a new era, with four armies, five maps of trenches and mud, the campaign "Letters from the Mud" and two standalone missions.</li>
+<li><strong>Resistance and Partisans (1941-1945)</strong>: the French Resistance, the Yugoslav Partisans, the Armia Krajowa and the Norwegian resistance against the occupation, with five maps, a seven-mission campaign and two standalone missions.</li>
+<li><strong>Wings and Silk</strong>: paratroopers and gliders at Crete, Pegasus Bridge, Eben-Emael, Nijmegen and the Rhine, with transport planes you jump from, five maps, a seven-mission campaign and two standalone missions.</li>
+<li><strong>The Islands of the Promise (Philippines, 1941-1945)</strong>: from Bataan and Corregidor to Leyte, Cabanatuan and Manila, with the Philippine Scouts and the guerrillas, five maps, a seven-mission campaign and two standalone missions.</li>
+<li><strong>Special Operations (1940-1945)</strong>: stealth and sabotage with the British Commandos, the SAS and the Norwegian resistance, five maps, a seven-mission campaign and three standalone missions.</li>
+<li><strong>The Last Trench</strong>: wave survival on four small maps, with eight missions and a short campaign. It comes disabled because it changes the ammunition, the music and some alerts in all matches.</li>
+<li><strong>The Archipelago of Ash</strong>: an invented war between volcanic islands, with its own era, two armies, five maps, a seven-mission campaign and two standalone missions.</li>
+<li><strong>Period Sound</strong>: an audio mod with the "Archive recordings" pack, which sounds like a 1940s newsreel, new music, period radio phrases and two example missions.</li>
+</ul>
+<p>Each one in more detail, and how to make your own, is in <a href="mods_en.html">the mods guide</a>. Each mod also explains in its README, in Spanish and in English, what it includes and how it is made.</p>
+
+<h2 id="personalizar">Sound packs, music, voices and editor</h2>
+<ul>
+<li>You can change the sounds with packs, put your own music for each situation and replace the recorded voices with your own. It is all in <a href="packs_en.html">the guide to sound, music and voice packs</a>.</li>
+<li>The compiled game's data (weapons, classes, vehicles, maps, missions, catalogues, languages, voices and your options) are in protected .fsd files: compressed, encrypted and signed, which cannot be opened or changed with a text editor. To view and change them there is the content editor, FrenteSonoroEditor.exe, in the same folder as the game; it also opens from Create, "Open the content editor".</li>
+<li>The editor is accessible with a screen reader and lets you create almost everything from templates (weapons, classes, vehicles, maps, missions, catalogue sounds, voice phrases, translated texts, new languages, sound packs and mods), listen to sounds, manage the sounds of a pack, validate against the game's rules, undo and redo, and save as protected .fsd or as readable .json. It has its own manual: <a href="editor_en.html">editor manual</a>.</li>
+<li>Mods extend the game with armies, weapons, maps, campaigns, sounds and music: see <a href="#mods">Mods</a>.</li>
+</ul>
+
+<h2 id="problemas">Troubleshooting</h2>
+<ul>
+<li><strong>The game does not speak</strong>: check that your screen reader is running, or turn on "Use the Windows voice" in Options, General, and reopen the game. Check that the game window has the focus.</li>
+<li><strong>I cannot tell front from back</strong>: wear your headphones properly (left one on the left ear), check in Options, Sound and music, that the engine is automatic or OpenAL and that HRTF is on, and do the lab's guided tour. Try another head type in the lab and raise the "Behind cue" in Options, Sound and music, Mix, ears and propagation. If it is still hard, turn on the spoken direction support.</li>
+<li><strong>Everything sounds quiet</strong>: raise the master volume above 100% (up to 400%; the limiter prevents distortion), set "Sound range" to far and the dynamic range to reduced, in Options, Sound and music. Also check the Windows volume and your headphones' software volume.</li>
+<li><strong>There is no 3D sound with my gaming headset</strong>: if Windows opens it in 7.1 (SteelSeries with Sonar, USB "7.1" headsets...), set "3D sound output" to "through the game" (automatic already does this by itself) and reopen the game. If its software has virtual surround sound, turn it off: the game already does its own.</li>
+<li><strong>I cannot tell up from down</strong>: with many headphones surround sound barely conveys height. Raise the "Up and down cue" to strong.</li>
+<li><strong>Nothing sounds or it sounds strange</strong>: try the "simple stereo" engine and reopen the game. If a sound from a pack fails, go back to the built-in pack.</li>
+<li><strong>The game does not open</strong>: a message appears and the reason is recorded in data\logs\sesion.log.</li>
+<li><strong>I cannot join a server</strong>: check the address and port, that the server is running, that Windows Firewall lets the program through and, over the Internet, that the TCP port is open on the server's router. If the server says the protocol version is different, update the game.</li>
+<li><strong>The options have become corrupted</strong>: the game sets the damaged file aside as opciones.corrupto (with its extension) and restores the previous copy. You can also use "Restore factory options".</li>
+<li><strong>The controller does nothing</strong>: check in Options, Controller, that it shows as connected and that "Use the controller" is on. The game uses SDL's game controller API: controllers that Windows does not recognise as game controllers may not work.</li>
+<li><strong>With JAWS I cannot turn with the arrows</strong>: JAWS keeps the arrows and sends them back to the game pressed and released. Since 1.4.5, when the game speaks through JAWS, it reads the keyboard before JAWS does (without taking any key away from it) and knows whether you are holding the arrow; the heading is spoken when you stop turning. With NVDA, Narrator or the Windows voice none of this happens. If you still cannot turn, check "Arrow keys resent by the screen reader" in Options, Controls and automation. You can also pass the arrows through to the game with the JAWS pass-key-through command (Insert + 3).</li>
+<li><strong>A key does nothing</strong>: you may have changed it. Look in Options, Keys, or press <kbd>F1</kbd> in the match.</li>
+<li><strong>A mod does not appear or does nothing</strong>: check that its folder is inside data\mods and that it has the mod.json file, that it is enabled in the Mods menu and that you have reopened the game. If a file in the mod has an error, it is noted in data\logs\sesion.log.</li>
+<li><strong>I cannot switch soldiers</strong>: it only works with living squadmates less than 300 metres away, waiting about 12 seconds between switches and not right after being hit.</li>
+<li><strong>I cannot find one of my maps or missions</strong>: user maps and missions are saved in data\mapas_usuario and data\misiones_usuario. If one is damaged, it is ignored and noted in the log.</li>
+</ul>
+<p>To report a bug, use "Report a bug or suggest an idea" in About and updates, which opens <a href="https://github.com/hxebolax/FrenteSonoro/issues">the project's issues page</a>. Attach the log file of the session in which it happened.</p>
+
+<h2 id="archivos">Where the game stores everything</h2>
+<p>Everything is inside the game's data folder. In the compiled game, data files have the .fsd extension (protected); in the source code, .json (readable). The game reads both: a hand-written .json, for example a pack's or a mod's pack.json, still works.</p>
+<ul>
+<li>data\config\opciones.fsd (opciones.json when running from the source code): your options, keys, controller buttons and profile. When saving, a copy opciones.bak is kept.</li>
+<li>data\logs: the logs. sesion.log is the current session and the last five are kept (sesion.1.log and onwards). The dedicated server and the editor write their own. The logs contain no personal data. They are opened from Manual and help, "Open the error log folder".</li>
+<li>data\mapas_usuario and data\misiones_usuario: what you create with the generators.</li>
+<li>data\sonidos\packs: the sound packs.</li>
+<li>data\mods: the mods, one folder per mod. Which mods you have enabled or disabled is saved in data\config\mods.json.</li>
+<li>data\musica: the music, one folder per situation.</li>
+<li>data\voces: the recorded voices.</li>
+<li>data\docs: this manual and the other guides.</li>
+<li>data\temp: temporary files, for example from updates.</li>
+</ul>
+
+<h2 id="creditos">Credits and contact</h2>
+<p>Sound Front (Frente Sonoro) is the work of Héctor J. Benítez Corredera. It can be used, copied, modified and shared for non-commercial purposes and crediting the project: the code is licensed under the PolyForm Noncommercial 1.0.0 licence and the content under Creative Commons Attribution-NonCommercial-ShareAlike 4.0. Selling it is not allowed. The licences of third-party components, sounds, music and voices are in the file LICENCIAS.md, which can also be read from About and updates, "Licenses and credits".</p>
+<ul>
+<li>Project page: <a href="https://github.com/hxebolax/FrenteSonoro">https://github.com/hxebolax/FrenteSonoro</a></li>
+<li>The author's Mastodon: <a href="https://comunidad.nvda.es/@HXeBoLaX">https://comunidad.nvda.es/@HXeBoLaX</a></li>
+<li>If you like the game, you can <a href="https://www.paypal.com/paypalme/hjbcdonaciones">buy me a coffee</a>.</li>
+</ul>
+<p>Other guides: <a href="teclas_en.html">keys</a>, <a href="novedades_en.html">what's new</a>, <a href="packs_en.html">sound, music and voice packs</a>, <a href="generadores_en.html">map and mission generators</a>, <a href="mods_en.html">mods</a> and <a href="editor_en.html">editor</a>.</p>
+</body>
+</html>

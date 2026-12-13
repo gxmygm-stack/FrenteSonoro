@@ -4,9 +4,9 @@
 
 Infantry, armour, aircraft, helicopters and ships share the same battlefield in the Second World War and the Vietnam War. Everything is played by ear: binaural sound, speech through your screen reader, braille display support and orientation aids for every mechanic.
 
-- **Version:** 1.4.7
+- **Version:** 1.4.8
 - **Platform:** Windows 10 and 11, 64-bit, portable (no installation)
-- **Languages:** Spanish and English (interface, recorded voices and main documentation)
+- **Languages:** Spanish, English and Simplified Chinese (interface and main documentation; the recorded voices are still in Spanish and English)
 - **Author:** Héctor J. Benítez Corredera
 - **Licence:** non-commercial use crediting the project (code PolyForm Noncommercial 1.0.0; content CC BY-NC-SA 4.0)
 - **Download:** [releases page](https://github.com/hxebolax/FrenteSonoro/releases/latest)
@@ -81,7 +81,7 @@ The interface is in Spanish by default; choose English in Options, General, Lang
 ### Accessibility out of the box
 
 - Everything works with the keyboard or a controller. Every key and every button can be remapped. With a controller, the tutorials tell you your controller buttons instead of the keys.
-- It starts in the Windows language: Spanish, English or any translation added in data\idiomas.
+- It starts in the Windows language: Spanish, English, Simplified Chinese or any translation added in data\idiomas. Anything missing in a language is said in English.
 - The game speaks through your screen reader and its braille display. Messages have priorities: urgent ones interrupt, old warnings expire, Control silences speech and there is a history to review what was said.
 - Brief, normal or detailed verbosity per channel (radio, objectives, combat and orientation), with an example when you change it.
 - F1 help on every option of every menu. If you stay still in a menu, the game can repeat the option to you.
@@ -124,19 +124,19 @@ The interface is in Spanish by default; choose English in Options, General, Lang
 
 ### Armies, weapons and vehicles
 
-- Fourteen real armies:
-  - Second World War: United States, Marine Corps, United Kingdom and Commonwealth, Soviet Union, Germany, Japan and Italy.
+- Eighteen real armies:
+  - Second World War: United States, Marine Corps, United Kingdom and Commonwealth, Soviet Union, Germany (and the 1939-1940 one), Japan, Italy and Poland in its three armies: the 1939 army, the Armed Forces in the West and the 1st Army in the East.
   - Vietnam War: United States, South Vietnam, Australia and New Zealand, North Vietnam, the Viet Cong and the 1954 French Union.
-- 215 weapons and 157 vehicles, each with its own sound: from the M1 Garand, the Kar98k or the PPSh-41 to the M16 and the AK-47; from the Sherman, the Tiger and the T-34 to the Spitfire, the Stuka, the Huey, the Cobra and the Phantom.
+- 234 weapons and 178 vehicles, each with its own sound: from the M1 Garand, the Kar98k or the PPSh-41 to the M16 and the AK-47; from the Sherman, the Tiger and the T-34 to the Spitfire, the Stuka, the Huey, the Cobra and the Phantom.
 - Jeeps, armoured transports, tanks, fighters, bombers, landing craft, destroyers, aircraft carriers, transport and attack helicopters, jets with napalm, river patrol boats and fixed emplacements.
 - Viet Cong tunnels, traps and helicopters that land in any clearing make Vietnam a different war.
 
 ### Ways to play
 
-- **Campaigns:** thirteen narrated campaigns, with characters, medals and progress. Ten are from both sides of the Second World War and Vietnam, with 103 missions, and three are original stories.
-- **Historical battles:** 43 battles in real places, from Omaha Beach, Stalingrad or Iwo Jima to Ia Drang, Khe Sanh or Dien Bien Phu. Choose a side and play.
-- **Operations:** fifteen operations that chain historical battles, with continuity from one to the next and reinforcements.
-- **Conquest and team deathmatch**, on six standard maps and the 43 historical ones.
+- **Campaigns:** eighteen narrated campaigns, with characters, medals and progress. Fifteen are from both sides of the Second World War and Vietnam, with 131 missions (five of them about Polish soldiers: from Westerplatte and No. 303 Squadron to Monte Cassino, Falaise and Berlin), and three are original stories.
+- **Historical battles:** 61 battles in real places, from Omaha Beach, Westerplatte, Stalingrad or Iwo Jima to Ia Drang, Khe Sanh or Dien Bien Phu. Choose a side and play.
+- **Operations:** twenty-one operations that chain historical battles, with continuity from one to the next and reinforcements.
+- **Conquest and team deathmatch**, on six standard maps and the 61 historical ones.
 - **Custom quick match:** maps up to 4,000 metres, the army of each side, up to 64 soldiers per team, time of day, weather and vehicles.
 - **Single missions** with chained objectives (capture, defend, sabotage, rescue, infiltrate, hunt snipers...) and the ones you create.
 - **Co-op against bots** online: waves, missions, campaigns and operations.
@@ -340,7 +340,8 @@ The build runs the tests again and also starts the compiled game in self-test mo
 ## Content tools
 
 - `herramientas\datos_segunda_guerra.py` and `datos_vietnam.py`: armies, weapons, vehicles and sound keys.
-- `herramientas\crear_mapas_historicos.py`: the maps of the 43 historical battles.
+- `herramientas\datos_polonia.py`: the three Polish armies and the Germany of 1939-1940. It only adds its own data; if `datos_segunda_guerra.py` is run again, run it afterwards.
+- `herramientas\crear_mapas_historicos.py`: the maps of the 61 historical battles.
 - `herramientas\crear_campanas.py [id] [--mod folder]`: campaigns from the scripts in `herramientas\historia` (see [docs/guia_guion_campanas.md](docs/guia_guion_campanas.md)).
 - `herramientas\crear_perfiles.py`: the player profiles.
 - `herramientas\generar_voces.py --motor <model> --idioma es,en [--solo keys] [--narrador] [--mod folder]`: recorded voices and narration.
@@ -357,7 +358,7 @@ The content editor opens, validates and saves both. It includes templates, undo 
 
 ## Translating
 
-Texts are written in Spanish in the code, inside `tr()`, and translated with catalogues in `data/idiomas/<code>/textos.json`. Anything missing falls back to Spanish, so a partial translation breaks nothing.
+Texts are written in Spanish in the code, inside `tr()`, and translated with catalogues in `data/idiomas/<code>/textos.json`. Anything missing in a language falls back to English (and, if it is not in English either, to Spanish), so a partial translation breaks nothing.
 
 - `herramientas\i18n.py extraer --idioma xx` adds new texts to the catalogue.
 - `herramientas\i18n.py comprobar --idioma xx` checks what is missing.
@@ -386,7 +387,7 @@ The wheel for old processors is in `terceros/numpy_antiguo`, ready to use: `comp
 
 ## Contributing
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md). There are three basic rules:
+Read [CONTRIBUTING_en.md](CONTRIBUTING_en.md). Contributions with code are truly appreciated; AI-generated requests that come without code are closed (CONTRIBUTING explains why). There are three basic rules:
 
 - everything new must be usable without seeing the screen, with F1 help, and translated;
 - the tests must pass;
@@ -412,6 +413,7 @@ These documents are written in Spanish.
 - Synthetic fallback sounds: physical modelling with the Extended Sound Generator, by the same author (MIT).
 - Default music: generated with Google Flow Music (Lyria models) from the project's own prompts and prepared with `herramientas/importar_musica.py`. The earlier procedurally composed versions can be recreated with `herramientas/generar_musica.py`.
 - Voices: Gradium's Phonon 40m multilingual model (CC BY-NC 4.0, non-commercial use).
+- Simplified Chinese translation: gxmygm-stack (community). Help with the English translation: sandon (audiogames.net forum). Ideas and history of the Polish soldiers: MichalBrajer123.
 - Measured HRTFs: SADIE II database, University of York (Apache 2.0).
 - 3D audio: OpenAL Soft. Window and input: pygame-ce and SDL. Editor: wxPython.
 

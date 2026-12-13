@@ -6254,6 +6254,48 @@
     "tono": -3.0
    },
    "respaldo": "chat"
+  },
+  {
+   "clave": "clamor_polonia",
+   "categoria": "efectos",
+   "grupo": "Voces",
+   "bucle": false,
+   "descripcion": "Gritos de soldados polacos al atacar: «¡Hurra!» y «¡Naprzód!».",
+   "receta": "grupo de soldados gritando hurra al atacar",
+   "params": {
+    "duracion": 2.5,
+    "lufs": -18.0
+   },
+   "variantes": 2,
+   "opcional": true
+  },
+  {
+   "clave": "oso_wojtek",
+   "categoria": "efectos",
+   "grupo": "Ambiente",
+   "bucle": false,
+   "descripcion": "El oso Wojtek, el soldado oso del II Cuerpo Polaco, gruñe y resopla.",
+   "receta": "oso pardo que gruñe y resopla",
+   "params": {
+    "duracion": 3.0,
+    "lufs": -20.0
+   },
+   "variantes": 2,
+   "opcional": true
+  },
+  {
+   "clave": "campana_alarma",
+   "categoria": "efectos",
+   "grupo": "Partida",
+   "bucle": false,
+   "descripcion": "Campana de alarma de un aeródromo de la RAF: ¡todos a los aviones!",
+   "receta": "campana de alarma eléctrica que suena sin parar",
+   "params": {
+    "duracion": 4.0,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "opcional": true
   }
  ]
 }

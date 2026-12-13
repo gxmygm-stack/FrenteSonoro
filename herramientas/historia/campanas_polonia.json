@@ -1,0 +1,1251 @@
+{
+ "campanas": [
+  {
+   "id": "pl_septiembre",
+   "orden": 22,
+   "guerra": "segunda_guerra",
+   "nacion": "polonia_1939",
+   "nombre": {
+    "es": "Septiembre",
+    "en": "September"
+   },
+   "descripcion": {
+    "es": "Septiembre de 1939. Cinco soldados polacos en la primera campaña de la guerra: un cabo en Westerplatte, un ulano en Mokra, un guardia de fronteras en los búnkeres de Wizna, un tranviario en las barricadas de Varsovia y un alférez de caballería en el Bzura. No pueden ganar. Su misión es aguantar.",
+    "en": "September 1939. Five Polish soldiers in the first campaign of the war: a corporal at Westerplatte, an uhlan at Mokra, a border guard in the Wizna bunkers, a tram driver on the Warsaw barricades and a cavalry second lieutenant on the Bzura. They cannot win. Their mission is to hold out."
+   },
+   "personajes": [
+    {
+     "id": "wrobel",
+     "nombre": "Cabo Jan Wróbel",
+     "descripcion": {
+      "es": "Cabo de la guarnición de Westerplatte, hijo de un carpintero de Cracovia. Tiene veintitrés años y conoce cada sendero del bosque de la península. Silba cuando está nervioso.",
+      "en": "A corporal in the Westerplatte garrison, the son of a Kraków carpenter. He is twenty-three and knows every path in the peninsula's woods. He whistles when he is nervous."
+     }
+    },
+    {
+     "id": "kwiatkowski",
+     "nombre": "Ulano Antoni Kwiatkowski",
+     "descripcion": {
+      "es": "Ulano de la Brigada de Caballería de Volinia, de una aldea cerca de Łuck. Cuida de su yegua mejor que de sí mismo y lleva un fusil antitanque que vio por primera vez el día que abrieron unas cajas selladas.",
+      "en": "An uhlan of the Volhynian Cavalry Brigade, from a village near Łuck. He looks after his mare better than himself and carries an anti-tank rifle he first saw the day some sealed crates were opened."
+     }
+    },
+    {
+     "id": "nowicki",
+     "nombre": "Fusilero Czesław Nowicki",
+     "descripcion": {
+      "es": "Soldado del Cuerpo de Protección de Fronteras en la línea de Wizna. Hijo de pescadores del Narew, oye un motor sobre el agua antes que nadie.",
+      "en": "A soldier of the Border Protection Corps on the Wizna line. The son of Narew fishermen, he hears an engine over the water before anyone else."
+     }
+    },
+    {
+     "id": "lewandowski",
+     "nombre": "Cabo Marian Lewandowski",
+     "descripcion": {
+      "es": "Cabo del 40.º Regimiento de Infantería «Niños de Lwów», de guarnición en Varsovia. Conducía tranvías antes de la guerra y sabe exactamente cuánto pesa uno y cómo se vuelca.",
+      "en": "A corporal of the 40th Infantry Regiment, the “Children of Lwów”, stationed in Warsaw. He drove trams before the war and knows exactly how much one weighs and how to tip it over."
+     }
+    },
+    {
+     "id": "sikora",
+     "nombre": "Alférez Witold Sikora",
+     "descripcion": {
+      "es": "Alférez del 17.º Regimiento de Ulanos de Wielkopolska, recién salido de la escuela de caballería. Escribe a su madre cartas que no llega a enviar.",
+      "en": "A second lieutenant of the 17th Greater Poland Uhlan Regiment, fresh out of cavalry school. He writes letters to his mother that he never manages to send."
+     }
+    }
+   ],
+   "prologo": {
+    "es": "Treinta y uno de agosto de mil novecientos treinta y nueve. Es una noche templada de final de verano. En los cuarteles de toda Polonia suenan las radios: la movilización ha llegado tarde, y muchos reservistas todavía viajan en trenes atestados, con la maleta de cartón entre las rodillas.\nEn Westerplatte, una península de arena y pinos a la entrada del puerto de Danzig, el cabo Jan Wróbel hace la ronda junto al muro de ladrillo. Al otro lado del canal está amarrado un viejo acorazado alemán, el Schleswig-Holstein, que llegó hace unos días de visita de cortesía.\nCerca de Częstochowa, el ulano Antoni Kwiatkowski cepilla a su yegua a la luz de un farol. Junto al Narew, el fusilero Czesław Nowicki escucha el agua contra los pilotes del puente de Wizna. En Varsovia, el cabo Marian Lewandowski oye pasar el último tranvía de la noche. Y en un pueblo de Wielkopolska, el alférez Witold Sikora escribe a su madre que no se preocupe.\nNinguno lo sabe todavía, pero Polonia va a ser atacada por dos lados. Alemania tiene más carros, más aviones y más cañones. Polonia tiene hombres que saben que les toca aguantar.\nEsta campaña no se gana. Se resiste. Cada hora que aguantes es una hora que el país gana para los que vienen detrás.",
+    "en": "The thirty-first of August, nineteen thirty-nine. A mild late-summer night. Radios are playing in barracks all over Poland: mobilisation has come late, and many reservists are still travelling in crowded trains, cardboard suitcases between their knees.\nAt Westerplatte, a peninsula of sand and pines at the mouth of the port of Danzig, Corporal Jan Wróbel walks his round along the brick wall. Across the canal lies an old German battleship, the Schleswig-Holstein, which arrived a few days ago on a courtesy visit.\nNear Częstochowa, Uhlan Antoni Kwiatkowski brushes his mare by lantern light. By the Narew, Rifleman Czesław Nowicki listens to the water against the piles of the Wizna bridge. In Warsaw, Corporal Marian Lewandowski hears the last tram of the night go by. And in a Greater Poland village, Second Lieutenant Witold Sikora writes to his mother not to worry.\nNone of them knows it yet, but Poland is about to be attacked from two sides. Germany has more tanks, more aircraft and more guns. Poland has men who know their job is to hold on.\nThis campaign cannot be won. It is resisted. Every hour you hold is an hour the country gains for those who come after."
+   },
+   "epilogo": {
+    "es": "El veintiocho de septiembre capitula Varsovia, sin agua, sin luz y con miles de civiles muertos bajo las ruinas. El diecisiete, el Ejército Rojo había cruzado la frontera del este. Entre dos ejércitos, Polonia ya no puede sostener el frente.\nPero aún queda un último combate. Cerca de Kock, en las tierras de Lublin, el general Franciszek Kleeberg reúne a unos dieciocho mil hombres de muchas unidades deshechas. Del dos al cinco de octubre ganan sus combates contra dos divisiones motorizadas alemanas. Sin munición ni comida, capitulan el seis. Es el final de la campaña de septiembre.\nEl cabo Jan Wróbel salió de Westerplatte el siete de septiembre con las manos en alto, vivo, como la mayoría de sus compañeros. No murieron todos, como diría la leyenda: se rindieron después de siete días, cuando les habían pedido doce horas.\nCzesław Nowicki es uno de los pocos que salieron de los búnkeres de Wizna. Marian Lewandowski va a un campo de prisioneros. Antoni Kwiatkowski cae en manos soviéticas y acaba en un tren hacia el este, hacia la nieve.\nTras la caída de Varsovia, Witold Sikora se quita el uniforme y cruza a pie las montañas hacia Hungría. Como él, decenas de miles de soldados polacos salen del país por Rumanía y Hungría para seguir luchando en Francia y en Gran Bretaña: pilotos, marinos, carristas. Otros, desde los campos soviéticos, formarán años después dos ejércitos más, uno en el Oeste y otro en el Este.\nPolonia ha perdido la campaña. No ha firmado la rendición. La guerra de esos hombres no ha hecho más que empezar.",
+    "en": "On the twenty-eighth of September Warsaw capitulates, without water, without light, with thousands of civilians dead under the ruins. On the seventeenth the Red Army had crossed the eastern border. Caught between two armies, Poland can no longer hold a front.\nBut one last fight remains. Near Kock, in the Lublin country, General Franciszek Kleeberg gathers some eighteen thousand men from many shattered units. From the second to the fifth of October they win their engagements against two German motorised divisions. Out of ammunition and food, they capitulate on the sixth. It is the end of the September campaign.\nCorporal Jan Wróbel walked out of Westerplatte on the seventh of September with his hands up, alive, like most of his comrades. They did not all die, as legend would claim: they surrendered after seven days, when they had been asked for twelve hours.\nCzesław Nowicki is one of the few who came out of the Wizna bunkers. Marian Lewandowski goes to a prison camp. Antoni Kwiatkowski falls into Soviet hands and ends up on a train heading east, towards the snow.\nAfter Warsaw falls, Witold Sikora takes off his uniform and crosses the mountains into Hungary on foot. Like him, tens of thousands of Polish soldiers leave the country through Romania and Hungary to keep fighting in France and Britain: pilots, sailors, tank crews. Others, from the Soviet camps, will years later form two more armies, one in the West and one in the East.\nPoland has lost the campaign. It has not signed a surrender. For these men the war has only just begun."
+   },
+   "misiones": [
+    {
+     "mapa": "h_westerplatte",
+     "equipo": "B",
+     "plantilla": "supervivencia",
+     "dificultad": "facil",
+     "semilla": 41001,
+     "bots": 10,
+     "hora": "dia",
+     "clima": "despejado",
+     "nombre": {
+      "es": "Doce horas",
+      "en": "Twelve Hours"
+     },
+     "capitulo": {
+      "es": "Capítulo 1",
+      "en": "Chapter 1"
+     },
+     "briefing": {
+      "es": "Westerplatte, 1 de septiembre de 1939. Unos doscientos soldados polacos defienden el depósito militar de la península contra la infantería de marina alemana, la policía de Danzig y los cañones del acorazado Schleswig-Holstein. Aguanta en tus posiciones y abate a los asaltantes que entran por el muro y por el bosque. Os pidieron doce horas: cada minuto cuenta.",
+      "en": "Westerplatte, 1 September 1939. Some two hundred Polish soldiers defend the military depot on the peninsula against German naval infantry, the Danzig police and the guns of the battleship Schleswig-Holstein. Hold your positions and cut down the attackers coming through the wall and the woods. You were asked for twelve hours: every minute counts."
+     },
+     "narracion_inicio": {
+      "es": "Cuatro y cuarenta y cinco de la mañana. Jan Wróbel no oye el primer cañonazo: lo siente. El suelo de la garita salta bajo sus botas y le cae encima una lluvia de ladrillo y arena. Luego llega el sonido, un trueno que rueda sobre el agua del canal. Es el Schleswig-Holstein, el acorazado que llevaba días amarrado enfrente como un invitado.\nLos proyectiles abren un boquete en el muro del sur. Entre el humo se oyen silbatos, órdenes en alemán y el traqueteo de las ametralladoras. La infantería de marina avanza por la vía del tren hacia los puestos avanzados.\nEl sargento de la garita reparte cargadores sin levantar la voz. «Wróbel, al puesto del transbordador. Que no pasen por el bosque.»\nJan corre agachado entre los pinos. Huele a resina y a pólvora. Desde el cuartel, alguien grita que han avisado a Varsovia. Les pidieron aguantar doce horas.\nJan carga el fusil, apoya la mejilla en la culata y escucha. Pasos en la arena. Ramas que se rompen. Ya vienen.",
+      "en": "Four forty-five in the morning. Jan Wróbel does not hear the first shot: he feels it. The guardhouse floor jumps under his boots and a rain of brick and sand falls on him. Then the sound arrives, thunder rolling across the water of the canal. It is the Schleswig-Holstein, the battleship that had been moored opposite for days like a guest.\nThe shells blow a hole in the southern wall. Through the smoke come whistles, orders in German and the rattle of machine guns. The naval infantry advance along the railway towards the outposts.\nThe guardhouse sergeant hands out clips without raising his voice. “Wróbel, the ferry post. Don't let them through the woods.”\nJan runs, crouching, between the pines. It smells of resin and gunpowder. From the barracks someone shouts that Warsaw has been told. They were asked to hold for twelve hours.\nJan loads his rifle, rests his cheek on the stock and listens. Footsteps in the sand. Branches snapping. They are coming."
+     },
+     "narracion_fin": {
+      "es": "Hacia el mediodía, el segundo asalto se deshace entre los árboles. El bosque se queda en silencio, salvo los gemidos de los heridos de los dos lados. Jan bebe agua tibia de la cantimplora y se da cuenta de que no ha comido desde ayer.\nPasarán siete días. Mañana llegarán los Stukas, con una sirena que parece un grito. Después, un tren de cisternas ardiendo, los lanzallamas y el hambre. Y por la radio, en toda Polonia, una frase que se repetirá cada día: «Westerplatte sigue defendiéndose».",
+      "en": "Towards midday the second assault falls apart among the trees. The woods go quiet except for the moans of the wounded on both sides. Jan drinks warm water from his canteen and realises he has not eaten since yesterday.\nSeven days will pass. Tomorrow the Stukas will come, with a siren like a scream. Then a train of burning tank wagons, the flamethrowers and the hunger. And on the radio, all over Poland, a phrase repeated every day: “Westerplatte is still defending itself.”"
+     }
+    },
+    {
+     "mapa": "h_mokra",
+     "equipo": "B",
+     "plantilla": "cazacarros",
+     "dificultad": "facil",
+     "semilla": 41002,
+     "bots": 12,
+     "hora": "dia",
+     "clima": "despejado",
+     "nombre": {
+      "es": "Los trigales de Mokra",
+      "en": "The Fields of Mokra"
+     },
+     "capitulo": {
+      "es": "Capítulo 2",
+      "en": "Chapter 2"
+     },
+     "briefing": {
+      "es": "Mokra, 1 de septiembre de 1939. La Brigada de Caballería de Volinia combate pie a tierra contra la 4.ª División Panzer. Con los cañones antitanque y los fusiles Ur, destruye los carros alemanes que cruzan los campos y recupera el pueblo de Mokra. El tren blindado Śmiały te apoya desde la vía.",
+      "en": "Mokra, 1 September 1939. The Volhynian Cavalry Brigade fights dismounted against the 4th Panzer Division. With the anti-tank guns and the Ur rifles, destroy the German tanks crossing the fields and retake the village of Mokra. The armoured train Śmiały supports you from the railway."
+     },
+     "narracion_inicio": {
+      "es": "Al amanecer, el humo llega antes que los carros. Arden los tejados de madera de las aldeas del oeste, y el viento lo arrastra todo sobre los campos segados. Antoni Kwiatkowski ha dejado su yegua con los caballistas, detrás del bosque, y ahora está tumbado en una zanja con el fusil antitanque.\nHace pocos días abrieron unas cajas selladas. Ponía «equipo óptico». Dentro había un fusil largo y pesado, con un freno de boca como una campana. El sargento les enseñó a usarlo en una tarde: apuntar bajo, a la oruga o al costado, y taparse los oídos.\nAhora se oye el rumor. Motores de gasolina, muchos, y el chirrido de las cadenas. Carros ligeros, rápidos, con ametralladoras y cañones pequeños.\nDetrás, por la vía del tren, llega otro sonido: un resoplido de vapor y el golpe metálico de los vagones blindados. Es el Śmiały. Sus cañones disparan primero, y el aire tiembla.\n«¡Czołgi!», grita alguien. ¡Carros! Antoni quita el seguro. Tiene cuatro balas en el cargador.",
+      "en": "At dawn the smoke arrives before the tanks. The wooden roofs of the villages to the west are burning, and the wind drags everything over the harvested fields. Antoni Kwiatkowski has left his mare with the horse-holders behind the wood, and now he lies in a ditch with the anti-tank rifle.\nA few days ago they opened some sealed crates. The label said “optical equipment”. Inside was a long, heavy rifle with a muzzle brake like a bell. The sergeant taught them to use it in one afternoon: aim low, at the track or the side, and cover your ears.\nNow the rumble comes. Petrol engines, many of them, and the squeal of tracks. Light, fast tanks with machine guns and small cannon.\nBehind, along the railway, comes another sound: a hiss of steam and the metallic clank of armoured wagons. It is the Śmiały. Its guns fire first, and the air shakes.\n“Czołgi!” someone yells. Tanks! Antoni takes off the safety. He has four rounds in the magazine."
+     },
+     "narracion_fin": {
+      "es": "Al caer la tarde, los carros alemanes vuelven a sus posiciones de partida. En los campos quedan cascos de acero humeando y caballos muertos que Antoni no quiere mirar. La brigada ha ganado su primer día.\nPor la noche llega la orden de retirarse hacia el este: Kłobuck ha caído y el frente se mueve más deprisa que los caballos. Antoni monta en su yegua con el fusil antitanque cruzado a la espalda. Le zumban los oídos. Ha disparado muchas veces. No sabe a cuántos ha acertado.",
+      "en": "As evening falls the German tanks pull back to their start lines. In the fields lie smoking steel hulls and dead horses Antoni does not want to look at. The brigade has won its first day.\nAt night the order comes to withdraw eastwards: Kłobuck has fallen and the front is moving faster than the horses. Antoni mounts his mare with the anti-tank rifle slung across his back. His ears are ringing. He has fired many times. He does not know how many he hit."
+     }
+    },
+    {
+     "mapa": "h_wizna",
+     "equipo": "B",
+     "plantilla": "defensa",
+     "dificultad": "normal",
+     "semilla": 41003,
+     "bots": 14,
+     "hora": "dia",
+     "clima": "despejado",
+     "nombre": {
+      "es": "Los búnkeres del Narew",
+      "en": "The Narew Bunkers"
+     },
+     "capitulo": {
+      "es": "Capítulo 3",
+      "en": "Chapter 3"
+     },
+     "briefing": {
+      "es": "Wizna, 9 de septiembre de 1939. Unos setecientos hombres del capitán Władysław Raginis defienden una línea de búnkeres a medio terminar contra el cuerpo blindado del general Guderian. Defiende el búnker de mando de Góra Strękowa, protege el depósito de munición y abate a los zapadores que se acercan a las troneras. No hay refuerzos: cada hora que aguantes retrasa a los blindados.",
+      "en": "Wizna, 9 September 1939. Some seven hundred men under Captain Władysław Raginis hold a half-finished line of bunkers against General Guderian's armoured corps. Defend the Góra Strękowa command bunker, protect the ammunition store and cut down the sappers creeping up to the loopholes. There are no reinforcements: every hour you hold delays the panzers."
+     },
+     "narracion_inicio": {
+      "es": "Dentro del búnker, todo suena dos veces. El disparo y su eco contra el hormigón. Las botas en la escalera de hierro. La respiración de los compañeros, que se acelera cuando se apaga el ventilador.\nCzesław Nowicki pega el ojo a la tronera. Fuera, los pantanos del Biebrza humean con la niebla de la mañana. El puente del Narew ya no existe: los zapadores polacos lo volaron hace dos días, y desde entonces los alemanes buscan un paso. Hoy lo han encontrado, junto a Kurpiki.\nLlegan por la carretera porque el pantano se traga las orugas. Carros, camiones, infantería en fila. Detrás, el silbido de la artillería.\nPor el teléfono de campaña llega la voz tranquila del capitán Raginis. Ha jurado con el teniente Brykalski no abandonar vivo la posición. A sus hombres no les pide lo mismo. Solo les pide tiempo.\n«Nowicki, la ametralladora. Que no se acerquen a las troneras.»\nCzesław tira de la palanca de carga. El cerrojo suena como una puerta que se cierra.",
+      "en": "Inside the bunker everything sounds twice. The shot and its echo off the concrete. Boots on the iron ladder. The breathing of comrades, quickening whenever the fan stops.\nCzesław Nowicki presses his eye to the loophole. Outside, the Biebrza marshes steam in the morning mist. The Narew bridge is gone: Polish sappers blew it two days ago, and since then the Germans have been looking for a way across. Today they have found one, by Kurpiki.\nThey come along the road because the marsh swallows tracks. Tanks, lorries, infantry in file. Behind them, the whistle of artillery.\nOver the field telephone comes Captain Raginis's calm voice. He and Lieutenant Brykalski have sworn not to leave the position alive. He does not ask the same of his men. He only asks them for time.\n“Nowicki, the machine gun. Keep them away from the loopholes.”\nCzesław pulls the cocking handle. The bolt sounds like a door closing."
+     },
+     "narracion_fin": {
+      "es": "Al anochecer, los carros ya han pasado por el norte. Uno a uno, los búnkeres se quedan ciegos: les tapan las troneras, les cortan los cables, les ponen cargas junto a los respiraderos. El de Góra Strękowa aguanta hasta la mañana del diez.\nEntonces el capitán Raginis ordena salir a sus hombres. Él se queda dentro. Se oye una sola explosión.\nCzesław sale a la luz con las manos en alto, entre los pocos que quedan. Han hecho perder días a un cuerpo de ejército entero. Él no lo sabe. Solo sabe que fuera huele a hierba mojada y que está vivo.",
+      "en": "By nightfall the tanks have already got through in the north. One by one the bunkers go blind: their loopholes are blocked, their cables cut, charges laid against their air vents. Góra Strękowa holds until the morning of the tenth.\nThen Captain Raginis orders his men out. He stays inside. A single explosion is heard.\nCzesław steps into the light with his hands up, among the few who are left. They have cost an entire army corps days. He does not know that. He only knows that outside it smells of wet grass, and that he is alive."
+     }
+    },
+    {
+     "mapa": "h_varsovia_1939",
+     "equipo": "B",
+     "plantilla": "emboscada",
+     "dificultad": "normal",
+     "semilla": 41004,
+     "bots": 16,
+     "hora": "atardecer",
+     "clima": "despejado",
+     "nombre": {
+      "es": "Tranvías volcados",
+      "en": "Overturned Trams"
+     },
+     "capitulo": {
+      "es": "Capítulo 4",
+      "en": "Chapter 4"
+     },
+     "briefing": {
+      "es": "Varsovia, 8 de septiembre de 1939. Los carros de la 4.ª División Panzer entran por Ochota creyendo que la capital no se defenderá. Llega a la barricada de la calle Grójecka, espera a que los carros entren en la calle, ábreles fuego por sorpresa y aguanta su reacción. Los vecinos luchan contigo.",
+      "en": "Warsaw, 8 September 1939. The tanks of the 4th Panzer Division drive into Ochota believing the capital will not be defended. Get to the barricade on Grójecka Street, wait for the tanks to enter the street, open fire by surprise and hold out against their response. The townspeople are fighting with you."
+     },
+     "narracion_inicio": {
+      "es": "Las cinco de la tarde. Ochota huele a gasolina y a pan recién hecho de una panadería que nadie ha cerrado. Marian Lewandowski y sus compañeros del cuarenta regimiento han pasado el día volcando tranvías. Él sabe cómo: conducía uno hasta hace una semana. Se rompen los cristales, el vagón gime y cae de costado con un golpe que hace temblar la calle.\nLos vecinos traen lo que tienen. Muebles, adoquines, sacos de arena, colchones. Una mujer llena botellas de gasolina en el portal de su casa.\nDesde una ventana abierta, una radio repite la voz del alcalde Starzyński. Pide calma. Pide resistencia. Dice que Varsovia no se rendirá.\nEntonces se oye el ruido de cadenas sobre los adoquines, rebotando en las fachadas. Los carros alemanes vienen confiados, en columna, por la calle Grójecka. Detrás de un tranvía volcado, un cañón de setenta y cinco milímetros espera con la boca a la altura de las ruedas.\n«Nadie dispara hasta que yo lo diga», susurra el teniente. Marian cuenta los motores. Cuatro. Cinco. Seis.",
+      "en": "Five in the afternoon. Ochota smells of petrol and of fresh bread from a bakery nobody has closed. Marian Lewandowski and his comrades of the 40th have spent the day tipping over trams. He knows how: he was driving one a week ago. The windows shatter, the car groans and falls on its side with a crash that shakes the street.\nThe neighbours bring whatever they have. Furniture, cobblestones, sandbags, mattresses. A woman fills bottles with petrol in her doorway.\nFrom an open window a radio repeats the voice of Mayor Starzyński. He asks for calm. He asks for resistance. He says Warsaw will not surrender.\nThen comes the noise of tracks on cobbles, bouncing off the façades. The German tanks come on confidently, in column, along Grójecka Street. Behind an overturned tram a seventy-five millimetre gun waits with its muzzle level with the road wheels.\n“Nobody fires until I say so,” the lieutenant whispers. Marian counts the engines. Four. Five. Six."
+     },
+     "narracion_fin": {
+      "es": "El primer carro arde atravesado en la calle y cierra el paso a los demás. Los que intentan dar la vuelta se encuentran con botellas de gasolina que caen desde los balcones. Al anochecer, la columna se retira y deja sus carros quemados entre los adoquines.\nEsa noche, Marian duerme sentado contra el tranvía. Varsovia aguantará casi tres semanas más, bajo las bombas, sin agua y sin luz. El veinticinco de septiembre, el lunes negro, la ciudad entera arderá. Pero hoy, en Ochota, los carros no han pasado.",
+      "en": "The first tank burns sideways across the street and blocks the rest. Those that try to turn round meet petrol bottles falling from the balconies. By nightfall the column pulls back, leaving its burnt-out tanks among the cobbles.\nThat night Marian sleeps sitting against the tram. Warsaw will hold out almost three more weeks, under the bombs, without water or light. On the twenty-fifth of September, Black Monday, the whole city will burn. But today, in Ochota, the tanks did not get through."
+     }
+    },
+    {
+     "mapa": "h_bzura",
+     "equipo": "A",
+     "plantilla": "asalto",
+     "dificultad": "normal",
+     "semilla": 41005,
+     "bots": 18,
+     "hora": "noche",
+     "clima": "despejado",
+     "nombre": {
+      "es": "Al otro lado del Bzura",
+      "en": "Across the Bzura"
+     },
+     "capitulo": {
+      "es": "Capítulo 5",
+      "en": "Chapter 5"
+     },
+     "briefing": {
+      "es": "Río Bzura, noche del 9 de septiembre de 1939. Los ejércitos Poznań y Pomorze lanzan la única gran contraofensiva polaca contra el flanco de la 30.ª División alemana. Cruza el río, toma Łęczyca, Piątek y Góra Świętej Małgorzaty, y aguanta allí el contraataque. Por fin os toca atacar.",
+      "en": "The Bzura river, night of 9 September 1939. The Poznań and Pomorze armies launch the only great Polish counter-offensive, against the flank of the German 30th Division. Cross the river, take Łęczyca, Piątek and Góra Świętej Małgorzaty, and hold there against the counter-attack. At last it is your turn to attack."
+     },
+     "narracion_inicio": {
+      "es": "Noche del nueve de septiembre. El Bzura corre lento y oscuro, con olor a barro y a juncos. Witold Sikora lleva ocho días retrocediendo. Ocho días oyendo que el enemigo está a la izquierda, a la derecha, detrás. Esta noche, por primera vez, la orden es avanzar.\nLos ulanos del diecisiete han desmontado junto al vado. Los caballos resoplan inquietos, y los caballistas les tapan los ollares con la mano. Por delante cruza la infantería, con el agua por la cintura, levantando los fusiles por encima de la cabeza. Nadie habla. Solo se oye el chapoteo de miles de pasos en el agua.\nAl otro lado, los alemanes duermen. No esperan a un ejército que creían derrotado.\nDe pronto empieza la artillería. Los cañones de setenta y cinco disparan todos a la vez y el horizonte se enciende de naranja. Luego llega el grito, que corre por la orilla como una ola: «¡Hurra!».\nWitold desenfunda la pistola. «Naprzód!», grita. ¡Adelante! Y sus hombres lo siguen hacia Łęczyca.",
+      "en": "The night of the ninth of September. The Bzura runs slow and dark, smelling of mud and reeds. Witold Sikora has been falling back for eight days. Eight days of hearing that the enemy is on the left, on the right, behind. Tonight, for the first time, the order is to advance.\nThe uhlans of the 17th have dismounted by the ford. The horses snort nervously and the horse-holders cover their nostrils with their hands. Ahead, the infantry wade across waist-deep, holding their rifles above their heads. No one speaks. There is only the splashing of thousands of feet in the water.\nOn the far bank the Germans are asleep. They do not expect an army they thought was beaten.\nSuddenly the artillery opens up. The seventy-fives fire all at once and the horizon glows orange. Then comes the cry, running along the bank like a wave: “Hurra!”\nWitold draws his pistol. “Naprzód!” he shouts. Forward! And his men follow him towards Łęczyca."
+     },
+     "narracion_fin": {
+      "es": "En tres días, los polacos hacen retroceder unos veinte kilómetros a la división alemana y cogen miles de prisioneros. Witold ve pasar columnas de soldados enemigos con las manos en la nuca, tan cansados como los suyos.\nPero la alegría dura poco. Los alemanes traen divisiones blindadas desde Varsovia y cientos de aviones. A mediados de septiembre, el cerco empieza a cerrarse. Los ejércitos polacos quedan atrapados entre el Bzura y el Vístula. La única salida es el bosque de Kampinos.",
+      "en": "In three days the Poles push the German division back some twenty kilometres and take thousands of prisoners. Witold watches columns of enemy soldiers go by with their hands on their heads, as tired as his own men.\nBut the joy does not last. The Germans bring armoured divisions back from Warsaw, and hundreds of aircraft. By the middle of September the ring begins to close. The Polish armies are trapped between the Bzura and the Vistula. The only way out is the Kampinos forest."
+     }
+    },
+    {
+     "mapa": "h_kampinos",
+     "equipo": "A",
+     "plantilla": "infiltracion",
+     "dificultad": "dificil",
+     "semilla": 41006,
+     "bots": 18,
+     "hora": "noche",
+     "clima": "niebla",
+     "nombre": {
+      "es": "El bosque de Kampinos",
+      "en": "The Kampinos Forest"
+     },
+     "capitulo": {
+      "es": "Capítulo 6",
+      "en": "Chapter 6"
+     },
+     "briefing": {
+      "es": "Bosque de Kampinos, del 17 al 19 de septiembre de 1939. Lo que queda de los ejércitos del Bzura cruza el río de noche y se abre paso por el bosque hacia Varsovia. Avanza entre los pinos sin perder a los tuyos, destruye el puesto alemán que cierra la entrada a la ciudad y aguanta hasta que pase la columna.",
+      "en": "The Kampinos forest, 17 to 19 September 1939. What is left of the Bzura armies crosses the river by night and fights its way through the forest towards Warsaw. Move through the pines without losing your men, destroy the German post blocking the way into the city and hold until the column is through."
+     },
+     "nombres_objetivos": [
+      null,
+      {
+       "es": "El puesto alemán que cierra el camino de Varsovia",
+       "en": "The German post blocking the road to Warsaw"
+      },
+      null
+     ],
+     "narracion_inicio": {
+      "es": "El cruce del Bzura ha sido un infierno. Los aviones han atacado los vados durante todo el día, y en la orilla se han quedado los cañones, los camiones y los carros que el agua no deja pasar. Witold ha cruzado con el agua al pecho, sujetando a su yegua por la brida.\nAhora el bosque los envuelve. Pinos altos, arena blanda que apaga los pasos y una niebla que huele a resina y a humo. Los ulanos marchan en silencio, en fila. De vez en cuando sube una bengala al cielo y la niebla se vuelve blanca como la leche.\nPor los claros se oyen motores alemanes. Patrullas, carros, camiones que buscan a los que huyen. Witold se agacha y aguanta la respiración hasta que el sonido se aleja.\nHace días que nadie duerme. Algunos soldados se quedan dormidos de pie, apoyados en un árbol, y hay que sacudirlos para que sigan.\nAl final del bosque está Varsovia, que todavía resiste. «Un último esfuerzo», murmura el capitán del escuadrón. «Solo uno.»",
+      "en": "The Bzura crossing has been hell. Aircraft have attacked the fords all day, and on the bank lie the guns, lorries and tanks the water would not let through. Witold crossed with the water up to his chest, holding his mare by the bridle.\nNow the forest closes around them. Tall pines, soft sand that muffles footsteps and a mist smelling of resin and smoke. The uhlans march in silence, in file. Now and then a flare climbs into the sky and the mist turns milk-white.\nFrom the clearings come German engines. Patrols, tanks, lorries hunting for the ones who got away. Witold crouches and holds his breath until the sound fades.\nNo one has slept for days. Some soldiers fall asleep standing up, leaning against a tree, and have to be shaken to keep going.\nAt the end of the forest lies Warsaw, still holding out. “One last effort,” the squadron captain murmurs. “Just one.”"
+     },
+     "narracion_fin": {
+      "es": "El diecinueve de septiembre, en Wólka Węglowa, Witold ve algo que no olvidará nunca. Los ulanos de Jazłowiec montan, desenvainan los sables y cargan al galope contra la infantería alemana que cierra el camino. El estruendo de los cascos tapa por un momento el de las ametralladoras. Muchos caen. Los demás pasan.\nEsa noche, Witold entra en Varsovia con un puñado de hombres. La ciudad arde, pero todavía es polaca. Ha llegado. Ha cumplido. Y aún no sabe que esto es solo el principio.",
+      "en": "On the nineteenth of September, at Wólka Węglowa, Witold sees something he will never forget. The Jazłowiec uhlans mount, draw their sabres and charge at the gallop into the German infantry blocking the road. For a moment the thunder of hooves drowns out the machine guns. Many fall. The rest get through.\nThat night Witold rides into Warsaw with a handful of men. The city is burning, but it is still Polish. He has made it. He has done his duty. And he does not yet know this is only the beginning."
+     }
+    }
+   ]
+  },
+  {
+   "id": "pl_303",
+   "orden": 23,
+   "guerra": "segunda_guerra",
+   "nacion": "polonia_oeste",
+   "nombre": {
+    "es": "Los del 303",
+    "en": "The 303"
+   },
+   "descripcion": {
+    "es": "Agosto a octubre de 1940. Un piloto polaco que ya combatió sobre Varsovia, su mecánico y una operadora de radio de la RAF en Northolt, durante la batalla de Inglaterra con el escuadrón 303 «Kościuszko». Cinco misiones de caza en Hawker Hurricane: la alarma, la carrera al avión, el despegue y la intercepción.",
+    "en": "August to October 1940. A Polish pilot who has already fought over Warsaw, his mechanic and an RAF radio operator at Northolt, through the Battle of Britain with No. 303 “Kościuszko” Squadron. Five fighter missions in the Hawker Hurricane: the alarm, the run to the aircraft, the take-off and the interception."
+   },
+   "personajes": [
+    {
+     "id": "malinowski",
+     "nombre": "Sargento Henryk Malinowski",
+     "descripcion": {
+      "es": "Piloto de caza. En septiembre de 1939 voló sobre Varsovia en un PZL P.11, un avión más lento que los bombarderos que perseguía. Llegó a Inglaterra por Rumanía y Francia. Habla un inglés de veinte palabras, y una de ellas es «repeat».",
+      "en": "A fighter pilot. In September 1939 he flew over Warsaw in a PZL P.11, slower than the bombers he was chasing. He reached England through Romania and France. He speaks twenty words of English, and one of them is “repeat”."
+     }
+    },
+    {
+     "id": "pawlak",
+     "nombre": "Cabo Feliks Pawlak",
+     "descripcion": {
+      "es": "Mecánico del escuadrón, de Poznań. Conoce el motor Merlin por el sonido y tiene el avión caliente antes de que suene el teléfono. Nunca ha volado.",
+      "en": "The squadron mechanic, from Poznań. He knows the Merlin engine by its sound and has the aircraft warmed up before the telephone rings. He has never flown."
+     }
+    },
+    {
+     "id": "hale",
+     "nombre": "Margaret Hale",
+     "descripcion": {
+      "es": "Operadora de radio de la Fuerza Aérea Auxiliar Femenina en la sala de control del sector de Northolt. Aprende a distinguir las voces polacas que gritan por la radio y les contesta siempre con calma.",
+      "en": "A radio operator of the Women's Auxiliary Air Force in the Northolt sector operations room. She learns to tell apart the Polish voices shouting over the radio, and always answers them calmly."
+     }
+    }
+   ],
+   "prologo": {
+    "es": "Verano de mil novecientos cuarenta. Francia ha caído en seis semanas. Gran Bretaña está sola, y al otro lado del Canal la Luftwaffe reúne miles de aviones para conquistar su cielo antes de la invasión.\nEntre los que han llegado a la isla hay miles de aviadores polacos. Escaparon de Polonia por Rumanía y Hungría, combatieron en Francia y volvieron a escapar en barcos atestados. Los británicos no saben muy bien qué hacer con ellos. Muchos no hablan inglés. Algunos dicen que son demasiado temerarios.\nEl dos de agosto se forma en la base de Northolt, al oeste de Londres, el escuadrón 303. Lleva el nombre de Tadeusz Kościuszko. Tiene dos jefes, un británico, Ronald Kellett, y un polaco, Zdzisław Krasnodębski. Y tiene aviones: Hawker Hurricane, con ocho ametralladoras en las alas.\nEl sargento Henryk Malinowski ya ha perdido una guerra. En septiembre voló sobre Varsovia en un caza más lento que los bombarderos que perseguía. Ahora, al subir a la cabina del Hurricane, cierra los ojos y escucha el motor Merlin. Suena distinto. Suena a segunda oportunidad.\nPero el Mando de Caza todavía no los deja combatir. Primero, dicen, tienen que aprender: inglés, radio, procedimientos. Y paciencia.",
+    "en": "Summer, nineteen forty. France has fallen in six weeks. Britain stands alone, and across the Channel the Luftwaffe is gathering thousands of aircraft to win the sky before the invasion.\nAmong those who have reached the island are thousands of Polish airmen. They escaped Poland through Romania and Hungary, fought in France and escaped again in crowded ships. The British are not quite sure what to do with them. Many speak no English. Some say they are too reckless.\nOn the second of August, No. 303 Squadron is formed at Northolt, west of London. It bears the name of Tadeusz Kościuszko. It has two commanders, a Briton, Ronald Kellett, and a Pole, Zdzisław Krasnodębski. And it has aircraft: Hawker Hurricanes, with eight machine guns in their wings.\nSergeant Henryk Malinowski has already lost one war. In September he flew over Warsaw in a fighter slower than the bombers he was chasing. Now, climbing into the Hurricane's cockpit, he closes his eyes and listens to the Merlin engine. It sounds different. It sounds like a second chance.\nBut Fighter Command will not let them fight yet. First, they say, they must learn: English, radio, procedures. And patience."
+   },
+   "epilogo": {
+    "es": "El once de octubre, el escuadrón 303 deja Northolt para descansar en Leconfield, en el norte. En seis semanas de combate ha reclamado ciento veintiséis aviones enemigos derribados, la cifra más alta de un escuadrón de caza en la batalla. Después de la guerra, los historiadores revisaron los archivos y rebajaron mucho esa cifra, como la de casi todos los escuadrones: en el caos del combate, varios pilotos disparaban al mismo avión y todos creían haberlo derribado. Pero nadie discute que el 303 estuvo entre los mejores.\nLo pagó caro. Siete de sus pilotos murieron. Ludwik Paszkiewicz, el del primer derribo, cayó en Kent el veintisiete de septiembre. Tadeusz Andruszków, el más joven, tenía diecinueve años. Josef František, el checo que volaba a su aire, murió el ocho de octubre.\nEl sargento Henryk Malinowski aterriza su último Hurricane de la batalla con el depósito casi vacío. Feliks Pawlak le ayuda a salir de la cabina, como siempre, y le da una palmada en el casco. Margaret Hale, en la sala de control, se quita por fin los auriculares.\nInglaterra no fue invadida. La invasión se aplazó, y la Luftwaffe pasó a bombardear las ciudades de noche.\nCuando acabó la guerra, muchos pilotos polacos no pudieron volver a casa: su país ya no era libre. Algunos se quedaron en Inglaterra, bajo el mismo cielo que habían defendido.",
+    "en": "On the eleventh of October No. 303 Squadron leaves Northolt to rest at Leconfield, in the north. In six weeks of combat it has claimed one hundred and twenty-six enemy aircraft shot down, the highest figure of any fighter squadron in the battle. After the war historians went through the records and cut that figure sharply, as they did for almost every squadron: in the chaos of combat several pilots fired at the same aircraft, and each believed he had downed it. But nobody disputes that 303 was among the very best.\nIt paid dearly. Seven of its pilots died. Ludwik Paszkiewicz, who scored the first kill, fell in Kent on the twenty-seventh of September. Tadeusz Andruszków, the youngest, was nineteen. Josef František, the Czech who flew his own way, died on the eighth of October.\nSergeant Henryk Malinowski lands his last Hurricane of the battle with the tank nearly empty. Feliks Pawlak helps him out of the cockpit, as always, and pats him on the helmet. In the operations room, Margaret Hale finally takes off her headphones.\nEngland was not invaded. The invasion was postponed, and the Luftwaffe turned to bombing cities by night.\nWhen the war ended, many Polish pilots could not go home: their country was no longer free. Some stayed in England, under the same sky they had defended."
+   },
+   "misiones": [
+    {
+     "mapa": "h_inglaterra_1940",
+     "equipo": "B",
+     "plantilla": "intercepcion",
+     "dificultad": "facil",
+     "semilla": 42001,
+     "bots": 8,
+     "hora": "dia",
+     "clima": "despejado",
+     "escuadrillas": {
+      "B": {
+       "caza": 2
+      },
+      "A": {
+       "caza": 1,
+       "bombardero": 2
+      }
+     },
+     "nombre": {
+      "es": "Repeat, please",
+      "en": "Repeat, Please"
+     },
+     "capitulo": {
+      "es": "Capítulo 1",
+      "en": "Chapter 1"
+     },
+     "briefing": {
+      "es": "Northolt, 30 de agosto de 1940. Un vuelo de entrenamiento del escuadrón se cruza con una formación alemana de verdad. Cuando suene la alarma, pulsa la B y elige tu caza, que en la lista se llama «Hawker Hurricane Mk I (escuadrón 303)»; ve hasta él, sube con la E y despega. Derriba a los aviones enemigos y aguanta su ataque.",
+      "en": "Northolt, 30 August 1940. A squadron training flight runs into a real German formation. When the alarm sounds, press B and pick your fighter, which in the list is called “Hawker Hurricane Mk I”; go to it, get in with E and take off. Shoot down the enemy aircraft and hold out against their attack."
+     },
+     "narracion_inicio": {
+      "es": "Treinta de agosto, por la tarde. Henryk Malinowski está tumbado en la hierba de Northolt, junto a su Hurricane, con el casco sobre la tripa. Hoy no le toca volar. Sus compañeros están arriba, en un ejercicio: unos bombarderos Blenheim británicos hacen de enemigo, y ellos tienen que fingir que los atacan.\nEl cabo Feliks Pawlak limpia el parabrisas por tercera vez. Se oye el zumbido de una abeja, el viento en la manga del aeródromo y, a lo lejos, una radio en la caseta de los pilotos.\nDe pronto, la radio cambia de tono. Una voz polaca avisa de algo en un inglés torpe. Otra le contesta en un inglés tranquilo y lento. La voz polaca insiste, ahora en polaco, y luego se oye un ruido que Henryk conoce bien: el tableteo de ocho ametralladoras.\nEn la sala de control, la operadora Margaret Hale aprieta el auricular contra la oreja. «¿Puede repetir, por favor?» Nadie repite. El teniente Paszkiewicz ha visto aviones alemanes de verdad y se ha lanzado a por ellos.\nSuena el teléfono. Alguien grita «¡Scramble!». Pawlak ya está arrancando el motor. «¡Corre, Henryk!»",
+      "en": "The thirtieth of August, afternoon. Henryk Malinowski lies on the grass at Northolt beside his Hurricane, helmet resting on his stomach. He is not flying today. His comrades are up on an exercise: some British Blenheim bombers are playing the enemy, and they must pretend to attack them.\nCorporal Feliks Pawlak wipes the windscreen for the third time. There is the buzz of a bee, the wind in the airfield windsock and, far off, a radio in the pilots' hut.\nSuddenly the radio changes tone. A Polish voice reports something in clumsy English. Another answers in calm, slow English. The Polish voice insists, in Polish now, and then comes a sound Henryk knows well: the hammering of eight machine guns.\nIn the operations room, operator Margaret Hale presses the earphone to her ear. “Could you repeat, please?” No one repeats. Flying Officer Paszkiewicz has seen real German aircraft and gone straight for them.\nThe telephone rings. Someone yells “Scramble!” Pawlak is already starting the engine. “Run, Henryk!”"
+     },
+     "narracion_fin": {
+      "es": "Paszkiewicz aterriza con un bimotor alemán derribado y una bronca segura. El jefe Kellett lo amonesta por desobedecer, en voz alta, delante de todos. Y después, en voz más baja, lo felicita. Al día siguiente, el treinta y uno de agosto, el escuadrón 303 entra en combate de verdad.\nHenryk se quita el casco. Tiene el pelo empapado. En la caseta, alguien ha escrito en una pizarra, con letras grandes, las dos palabras en inglés que todos deben saber de memoria: «Repeat, please».",
+      "en": "Paszkiewicz lands with a German twin-engined aircraft shot down and a certain dressing-down. Kellett reprimands him for disobeying, loudly, in front of everyone. And then, more quietly, congratulates him. The next day, the thirty-first of August, No. 303 Squadron goes into action for real.\nHenryk takes off his helmet. His hair is soaked. In the hut, someone has chalked on a board, in big letters, the two English words everyone must know by heart: “Repeat, please”."
+     }
+    },
+    {
+     "mapa": "h_inglaterra_1940",
+     "equipo": "B",
+     "plantilla": "intercepcion",
+     "dificultad": "normal",
+     "semilla": 42002,
+     "bots": 10,
+     "hora": "dia",
+     "clima": "despejado",
+     "escuadrillas": {
+      "B": {
+       "caza": 3
+      },
+      "A": {
+       "caza": 3,
+       "bombardero": 4
+      }
+     },
+     "nombre": {
+      "es": "Los muelles arden",
+      "en": "The Docks Are Burning"
+     },
+     "capitulo": {
+      "es": "Capítulo 2",
+      "en": "Chapter 2"
+     },
+     "briefing": {
+      "es": "7 de septiembre de 1940. La Luftwaffe cambia de objetivo y lanza cientos de bombarderos contra los muelles del East End de Londres. Cuando suene la alarma, busca con la B tu «Hawker Hurricane Mk I (escuadrón 303)», sube con la E y despega hacia el estuario del Támesis. Derriba a los bombarderos antes de que lleguen a los muelles, y cuidado con los cazas de la escolta.",
+      "en": "7 September 1940. The Luftwaffe switches targets and sends hundreds of bombers against the East End docks in London. When the alarm sounds, find your “Hawker Hurricane Mk I” with B, get in with E and take off towards the Thames estuary. Shoot down the bombers before they reach the docks, and watch out for the escorting fighters."
+     },
+     "narracion_inicio": {
+      "es": "Siete de septiembre, a media tarde. Hace un día de verano tardío, caliente y sin viento. En la caseta de los pilotos de Northolt, unos juegan a las cartas y otro duerme con la boca abierta. Henryk escribe una carta que no sabe a quién mandar.\nAyer fue un mal día. Los cazas alemanes los sorprendieron subiendo, y el mayor Krasnodębski volvió con quemaduras graves. Hoy manda el polaco Witold Urbanowicz.\nSuena el teléfono. Todos se quedan quietos, mirándolo, como si fuera a morder. El oficial de guardia escucha un segundo y cuelga. «¡Scramble! ¡Todos!»\nLas sillas caen. Henryk corre por la hierba con el paracaídas golpeándole las corvas. Pawlak ya tiene el motor en marcha, y el Merlin ruge, impaciente. Le ayuda a abrocharse las correas, le da una palmada en el casco y salta del ala.\nPor la radio, la voz de Margaret Hale da el rumbo hacia el este. «Bandidos, muchos bandidos, ángeles quince, sobre el estuario.»\nHenryk empuja el acelerador. A lo lejos ya se ve una columna de humo negro que sube del río. Londres arde.",
+      "en": "The seventh of September, late afternoon. A late-summer day, hot and still. In the Northolt pilots' hut some are playing cards and one is asleep with his mouth open. Henryk is writing a letter he does not know who to send to.\nYesterday was a bad day. German fighters caught them climbing, and Major Krasnodębski came back badly burned. Today the Pole Witold Urbanowicz is in command.\nThe telephone rings. Everyone freezes, staring at it as if it might bite. The duty officer listens for a second and hangs up. “Scramble! Everybody!”\nChairs go over. Henryk runs across the grass with his parachute banging against the backs of his knees. Pawlak already has the engine running, and the Merlin roars impatiently. He helps him with the straps, pats his helmet and jumps off the wing.\nOver the radio, Margaret Hale's voice gives the heading east. “Bandits, many bandits, angels fifteen, over the estuary.”\nHenryk pushes the throttle forward. In the distance a column of black smoke is already rising from the river. London is burning."
+     },
+     "narracion_fin": {
+      "es": "Cuando el escuadrón vuelve a Northolt, el cielo del este está rojo, y no es el atardecer. Los muelles del East End arderán toda la noche. Ese día, el 303 reclama doce bombarderos Dornier y dos cazas.\nHenryk aterriza con agujeros en el ala izquierda. Pawlak los cuenta con el dedo, uno a uno, y silba. Después saca un trapo y empieza a taparlos con tela y pegamento. «Mañana», dice, «estará como nuevo.» Henryk no contesta. Se ha quedado dormido sentado en el ala.",
+      "en": "When the squadron returns to Northolt the eastern sky is red, and it is not the sunset. The East End docks will burn all night. That day No. 303 claims twelve Dornier bombers and two fighters.\nHenryk lands with holes in his left wing. Pawlak counts them with his finger, one by one, and whistles. Then he takes out a rag and starts patching them with fabric and dope. “Tomorrow,” he says, “she'll be good as new.” Henryk does not answer. He has fallen asleep sitting on the wing."
+     }
+    },
+    {
+     "mapa": "h_inglaterra_1940",
+     "equipo": "B",
+     "plantilla": "intercepcion",
+     "dificultad": "normal",
+     "semilla": 42003,
+     "bots": 12,
+     "hora": "dia",
+     "clima": "despejado",
+     "escuadrillas": {
+      "B": {
+       "caza": 4
+      },
+      "A": {
+       "caza": 4,
+       "bombardero": 5
+      }
+     },
+     "nombre": {
+      "es": "El día de la batalla de Inglaterra: la mañana",
+      "en": "Battle of Britain Day: Morning"
+     },
+     "capitulo": {
+      "es": "Capítulo 3",
+      "en": "Chapter 3"
+     },
+     "briefing": {
+      "es": "15 de septiembre de 1940, domingo. La Luftwaffe lanza dos grandes ataques contra Londres para acabar con la RAF. La escuadrilla B despega a las 11:20. Busca con la B tu «Hawker Hurricane Mk I (escuadrón 303)», sube con la E, despega y derriba a todos los aviones enemigos que puedas. Hoy el Mando de Caza lo pone todo en el aire.",
+      "en": "Sunday, 15 September 1940. The Luftwaffe launches two great raids on London to finish off the RAF. B Flight takes off at 11:20. Find your “Hawker Hurricane Mk I” with B, get in with E, take off and shoot down as many enemy aircraft as you can. Today Fighter Command puts everything in the air."
+     },
+     "narracion_inicio": {
+      "es": "Quince de septiembre, domingo. Ha amanecido despejado, con algunas nubes altas. En la sala de control de Northolt, Margaret Hale ve cómo los marcadores de madera se amontonan sobre el mapa del Canal. Las operadoras los empujan con largos rastrillos, como fichas de un juego. Hay tantos que no caben.\nEn la caseta de los pilotos nadie juega hoy a las cartas. Henryk ha desayunado de pie. Pawlak lleva desde el amanecer junto al Hurricane, escuchando el motor como un médico escucha un pecho.\nA las once y veinte suena el teléfono. La escuadrilla B despega en pocos minutos, una pareja tras otra, haciendo temblar los cristales de la caseta.\nPor la radio llegan las órdenes en inglés y, por encima, los gritos en polaco que los británicos ya no intentan prohibir. «Uwaga, Messerschmitty z tyłu!» Atención, Messerschmitt por detrás.\nSobre Kent, Henryk ve llegar la formación. Bombarderos en filas ordenadas y, por encima, brillando al sol, los cazas de la escolta. Detrás de él, otros escuadrones suben desde todos los aeródromos de Londres.\nHoy no hay reserva. Hoy vuela todo el mundo.",
+      "en": "Sunday, the fifteenth of September. The day has dawned clear, with a few high clouds. In the Northolt operations room Margaret Hale watches the wooden markers pile up on the map of the Channel. The plotters push them along with long rakes, like pieces in a game. There are so many they barely fit.\nIn the pilots' hut nobody plays cards today. Henryk has eaten breakfast standing up. Pawlak has been beside the Hurricane since dawn, listening to the engine the way a doctor listens to a chest.\nAt eleven twenty the telephone rings. B Flight is airborne within minutes, pair after pair, rattling the windows of the hut.\nOver the radio come the orders in English and, on top of them, the Polish shouts the British no longer try to forbid. “Uwaga, Messerschmitty z tyłu!” Look out, Messerschmitts behind.\nOver Kent, Henryk sees the formation coming. Bombers in neat rows and, above them, glinting in the sun, the escort fighters. Behind him other squadrons are climbing from every airfield around London.\nToday there is no reserve. Today everybody flies."
+     },
+     "narracion_fin": {
+      "es": "La escuadrilla vuelve pareja a pareja, con los depósitos casi vacíos. Esa mañana, nueve Hurricane del 303 guiados por el teniente John Kent, un canadiense, reclaman nueve aviones enemigos.\nPawlak ya espera con el camión cisterna y las cintas de munición. No pregunta cuántos. Pregunta si el motor ha hecho algún ruido raro.\nEn la sala de control, los marcadores de madera no paran de moverse. Margaret Hale mira el reloj. Saben que los alemanes van a volver por la tarde.",
+      "en": "The flight comes back one pair at a time, tanks almost empty. That morning nine of 303's Hurricanes, led by Flight Lieutenant John Kent, a Canadian, claim nine enemy aircraft.\nPawlak is already waiting with the fuel bowser and the ammunition belts. He does not ask how many. He asks whether the engine made any strange noises.\nIn the operations room the wooden markers keep moving. Margaret Hale looks at the clock. They know the Germans will be back in the afternoon."
+     }
+    },
+    {
+     "mapa": "h_inglaterra_1940",
+     "equipo": "B",
+     "plantilla": "intercepcion",
+     "dificultad": "normal",
+     "semilla": 42005,
+     "bots": 12,
+     "hora": "dia",
+     "clima": "despejado",
+     "escuadrillas": {
+      "B": {
+       "caza": 4
+      },
+      "A": {
+       "caza": 4,
+       "bombardero": 6
+      }
+     },
+     "nombre": {
+      "es": "El día de la batalla de Inglaterra: la tarde",
+      "en": "Battle of Britain Day: Afternoon"
+     },
+     "capitulo": {
+      "es": "Capítulo 4",
+      "en": "Chapter 4"
+     },
+     "briefing": {
+      "es": "15 de septiembre de 1940, por la tarde. La Luftwaffe lanza su segundo gran ataque del día contra Londres. Vuelve a despegar con tu «Hawker Hurricane Mk I (escuadrón 303)»: búscalo con la B y sube con la E. Derriba a los bombarderos y a los cazas que puedas y aguanta su ataque.",
+      "en": "15 September 1940, afternoon. The Luftwaffe launches its second great raid of the day on London. Take off again in your “Hawker Hurricane Mk I”: find it with B and get in with E. Shoot down all the bombers and fighters you can and hold out against their attack."
+     },
+     "narracion_inicio": {
+      "es": "Primera hora de la tarde. Henryk ha comido un bocadillo sentado en la rueda de su Hurricane, sin quitarse el chaleco salvavidas. Le arde la garganta de tanto gritar por la radio.\nPawlak ha llenado el depósito, ha cambiado las cintas de las ocho ametralladoras y ha tapado con tela un agujero de bala en el timón. Ahora escucha el motor al ralentí con la cabeza ladeada.\nEn la sala de control, Margaret Hale oye por el auricular cómo las estaciones de la costa cantan los números. Más de cien. Más de doscientos. Las operadoras ya no hablan entre ellas. Solo empujan los marcadores hacia Londres.\nEl teléfono suena en la caseta. Esta vez nadie se sobresalta. Los pilotos se levantan a la vez, como si lo hubieran ensayado, y salen corriendo.\nEl Merlin ruge. Henryk rueda por la hierba, se coloca junto a su compañero de pareja y empuja el acelerador. Por la radio, la voz de Margaret: «Bandidos, muchos, rumbo a Londres. Dense prisa.»\nNo hace falta que lo repita.",
+      "en": "Early afternoon. Henryk has eaten a sandwich sitting on his Hurricane's wheel, still wearing his life jacket. His throat burns from shouting over the radio.\nPawlak has filled the tank, changed the belts in all eight guns and patched a bullet hole in the rudder with fabric. Now he listens to the engine idling, head tilted.\nIn the operations room Margaret Hale hears the coastal stations calling out numbers in her earphones. More than a hundred. More than two hundred. The plotters no longer talk to each other. They just push the markers towards London.\nThe telephone rings in the hut. This time nobody jumps. The pilots stand up together, as if they had rehearsed it, and run.\nThe Merlin roars. Henryk taxis across the grass, pulls up beside his wingman and opens the throttle. Over the radio, Margaret's voice: “Bandits, many, heading for London. Hurry.”\nShe does not need to repeat it."
+     },
+     "narracion_fin": {
+      "es": "Al acabar el día, el 303 reclama unos quince aviones enemigos. Sobre Londres, la Luftwaffe ha comprobado que la RAF no está vencida.\nEn Northolt, de noche, se oyen risas y una botella que pasa de mano en mano. Henryk sale a la pista a fumar. Hace frío. El cielo está tranquilo por primera vez en semanas. Margaret Hale sale de la sala de control y se queda a su lado, sin decir nada. No hace falta.",
+      "en": "By the end of the day No. 303 claims some fifteen enemy aircraft. Over London the Luftwaffe has learned that the RAF is not beaten.\nAt Northolt that night there is laughter and a bottle passed from hand to hand. Henryk goes out onto the airfield to smoke. It is cold. For the first time in weeks the sky is quiet. Margaret Hale comes out of the operations room and stands beside him, saying nothing. There is no need."
+     }
+    },
+    {
+     "mapa": "h_inglaterra_1940",
+     "equipo": "B",
+     "plantilla": "intercepcion",
+     "dificultad": "dificil",
+     "semilla": 42004,
+     "bots": 14,
+     "hora": "dia",
+     "clima": "despejado",
+     "escuadrillas": {
+      "B": {
+       "caza": 4
+      },
+      "A": {
+       "caza": 5,
+       "bombardero": 6
+      }
+     },
+     "nombre": {
+      "es": "Scramble en Northolt",
+      "en": "Scramble at Northolt"
+     },
+     "capitulo": {
+      "es": "Capítulo 5",
+      "en": "Chapter 5"
+     },
+     "briefing": {
+      "es": "27 de septiembre de 1940. Grandes formaciones alemanas cruzan otra vez Kent hacia Londres. Busca con la B tu «Hawker Hurricane Mk I (escuadrón 303)», sube con la E, despega, derriba a los bombarderos y a los cazas que puedas y vuelve vivo. Es la misión más dura de la campaña: no persigas solo a un enemigo hasta el Canal.",
+      "en": "27 September 1940. Large German formations cross Kent towards London once again. Find your “Hawker Hurricane Mk I” with B, get in with E, take off, shoot down all the bombers and fighters you can and come back alive. This is the hardest mission of the campaign: don't chase an enemy alone all the way to the Channel."
+     },
+     "narracion_inicio": {
+      "es": "Finales de septiembre. Las hojas de los árboles de Northolt empiezan a amarillear, y los pilotos del 303 ya no son los novatos que no sabían inglés. Ahora los periódicos hablan de ellos.\nPero cada día hay sillas vacías en la caseta. Henryk ha aprendido a no mirarlas.\nEl checo Josef František vuela como quiere, solo, persiguiendo alemanes hasta el Canal, y vuelve con más derribos que nadie y con una bronca de los jefes. Henryk lo admira y lo teme a la vez.\nEsta mañana Pawlak está serio. Ha oído que los alemanes atacan también los aeródromos. Ha cavado una zanja junto al Hurricane y ha dejado un casco de acero en el borde, para él.\nEl teléfono suena a media mañana. «¡Scramble!» Henryk corre. A su lado corre Paszkiewicz, el del primer derribo, riéndose de algo. Más atrás va el sargento Andruszków, que tiene diecinueve años y todavía no se afeita todos los días.\nLos Hurricane despegan en parejas. Por la radio, Margaret da el rumbo con su voz de siempre. Pero hoy le tiembla un poco.",
+      "en": "Late September. The leaves on the Northolt trees are starting to turn yellow, and the pilots of 303 are no longer the novices who spoke no English. Now the newspapers write about them.\nBut every day there are empty chairs in the hut. Henryk has learned not to look at them.\nThe Czech Josef František flies his own way, alone, chasing Germans all the way to the Channel, and comes back with more kills than anyone and a telling-off from his commanders. Henryk admires him and fears for him at the same time.\nThis morning Pawlak is serious. He has heard the Germans are attacking airfields too. He has dug a trench beside the Hurricane and left a steel helmet on its edge, for himself.\nThe telephone rings mid-morning. “Scramble!” Henryk runs. Beside him runs Paszkiewicz, who scored the first kill, laughing at something. Further back comes Sergeant Andruszków, who is nineteen and still does not shave every day.\nThe Hurricanes take off in pairs. On the radio, Margaret gives the heading in her usual voice. But today it shakes a little."
+     },
+     "narracion_fin": {
+      "es": "Paszkiewicz no vuelve. Su Hurricane cae en Kent, cerca de Borough Green. El sargento Andruszków tampoco vuelve. Esa noche nadie habla en la caseta. Alguien deja dos tazas llenas sobre la mesa.\nEn los días siguientes caerán más. Josef František morirá el ocho de octubre.\nHenryk aterriza. Pawlak lo espera junto a la zanja. Le ayuda a bajar, le quita el paracaídas y, por primera vez, no dice nada. Solo le pone una mano en el hombro y la deja allí un buen rato.",
+      "en": "Paszkiewicz does not come back. His Hurricane comes down in Kent, near Borough Green. Sergeant Andruszków does not come back either. That night nobody speaks in the hut. Someone leaves two full mugs on the table.\nIn the days that follow, more will fall. Josef František will die on the eighth of October.\nHenryk lands. Pawlak is waiting by the trench. He helps him down, takes off his parachute and, for the first time, says nothing. He just puts a hand on his shoulder and leaves it there for a long while."
+     }
+    }
+   ]
+  },
+  {
+   "id": "pl_anders",
+   "orden": 24,
+   "guerra": "segunda_guerra",
+   "nacion": "polonia_oeste",
+   "nombre": {
+    "es": "El camino de Anders",
+    "en": "Anders' Road"
+   },
+   "descripcion": {
+    "es": "De los campos soviéticos a Bolonia, de 1941 a 1945. Un fusilero de los Cárpatos que llegó al desierto por Rumanía y Siria, un ulano que salió de la nieve por el mar Caspio y un conductor de camión cuyo mejor amigo es un oso. Tobruk, Gazala, Monte Cassino, Piedimonte, Ancona y Bolonia con los polacos del general Anders.",
+    "en": "From the Soviet camps to Bologna, 1941 to 1945. A Carpathian rifleman who reached the desert through Romania and Syria, an uhlan who came out of the snow across the Caspian Sea, and a lorry driver whose best friend is a bear. Tobruk, Gazala, Monte Cassino, Piedimonte, Ancona and Bologna with General Anders' Poles."
+   },
+   "personajes": [
+    {
+     "id": "krol",
+     "nombre": "Sargento Zbigniew Król",
+     "descripcion": {
+      "es": "Fusilero de la Brigada de los Cárpatos. En septiembre de 1939 cruzó a Rumanía con su compañía, y por Siria y Palestina llegó al desierto. Seco, desconfiado y el mejor patrullero de su batallón.",
+      "en": "A rifleman of the Carpathian Brigade. In September 1939 he crossed into Romania with his company, and by way of Syria and Palestine reached the desert. Curt, wary, and the best patrol leader in his battalion."
+     }
+    },
+    {
+     "id": "kwiatkowski",
+     "nombre": "Ulano Antoni Kwiatkowski",
+     "descripcion": {
+      "es": "El ulano de Mokra. Prisionero de los soviéticos en 1939, pasó dos inviernos talando árboles en el norte. Salió con la amnistía de 1941, se alistó con Anders y ahora sirve en el 12.º Regimiento de Ulanos de Podolia.",
+      "en": "The uhlan from Mokra. Taken prisoner by the Soviets in 1939, he spent two winters felling trees in the north. Released under the 1941 amnesty, he joined Anders and now serves in the 12th Podolian Uhlan Regiment."
+     }
+    },
+    {
+     "id": "dudek",
+     "nombre": "Cabo Ryszard Dudek",
+     "descripcion": {
+      "es": "Conductor de la 22.ª Compañía de Suministro de Artillería. Comparte tienda, cigarrillos y cerveza con Wojtek, el oso de la compañía, y jura que el oso entiende el polaco mejor que algunos oficiales.",
+      "en": "A driver in the 22nd Artillery Supply Company. He shares his tent, cigarettes and beer with Wojtek, the company bear, and swears the bear understands Polish better than some officers."
+     }
+    }
+   ],
+   "prologo": {
+    "es": "Diecisiete de septiembre de mil novecientos treinta y nueve. Mientras Polonia combate contra Alemania en el oeste, el Ejército Rojo cruza la frontera del este. Cientos de miles de polacos, soldados y civiles, acaban en campos de trabajo de Siberia y Kazajistán o en las cárceles soviéticas.\nAntoni Kwiatkowski, el ulano de Mokra, pasa dos inviernos talando árboles en el norte. Aprende que el hambre tiene sonido: el de las cucharas raspando el fondo de una lata vacía.\nEn junio de mil novecientos cuarenta y uno, Alemania invade la Unión Soviética, y de repente Moscú necesita aliados. Se firma un acuerdo con el gobierno polaco de Londres. Los presos polacos son «amnistiados», aunque nunca cometieron ningún delito. Y un general recién salido de la cárcel de la Lubianka, Władysław Anders, recibe el mando de un ejército que hay que crear de la nada.\nLos voluntarios llegan a Buzułuk famélicos, con harapos, algunos descalzos. Duermen en tiendas de lona con un frío terrible. Pasan lista cada mañana entre toses de tifus. Anders busca a miles de oficiales que nunca aparecen. Nadie sabe todavía dónde están.\nEn la primavera de mil novecientos cuarenta y dos llegan por fin los barcos. Cruzan el mar Caspio desde Krasnowodsk hasta Pahlevi, en Irán. Antoni pisa la playa entre gaviotas y voces en polaco. Hay pan blanco, y muchos comen tanto que enferman.\nMientras tanto, otros polacos ya combaten. Los que escaparon por Rumanía en mil novecientos treinta y nueve forman la Brigada de Fusileros de los Cárpatos. En agosto de mil novecientos cuarenta y uno desembarcan de noche en un puerto sitiado de Libia. Se llama Tobruk.",
+    "en": "The seventeenth of September, nineteen thirty-nine. While Poland fights Germany in the west, the Red Army crosses the eastern border. Hundreds of thousands of Poles, soldiers and civilians, end up in labour camps in Siberia and Kazakhstan or in Soviet prisons.\nAntoni Kwiatkowski, the uhlan from Mokra, spends two winters felling trees in the north. He learns that hunger has a sound: spoons scraping the bottom of an empty tin.\nIn June nineteen forty-one Germany invades the Soviet Union, and suddenly Moscow needs allies. An agreement is signed with the Polish government in London. The Polish prisoners are “amnestied”, although they never committed any crime. And a general just out of the Lubyanka prison, Władysław Anders, is given command of an army that has to be built from nothing.\nThe volunteers reach Buzuluk starving, in rags, some barefoot. They sleep in canvas tents in terrible cold. Every morning there is a roll call among the coughing of typhus. Anders searches for thousands of officers who never turn up. Nobody knows yet where they are.\nIn the spring of nineteen forty-two the ships come at last. They cross the Caspian Sea from Krasnovodsk to Pahlevi, in Iran. Antoni steps onto the beach among gulls and Polish voices. There is white bread, and many eat so much that they fall ill.\nMeanwhile, other Poles are already fighting. Those who escaped through Romania in nineteen thirty-nine have formed the Carpathian Rifle Brigade. In August nineteen forty-one they land by night in a besieged Libyan port. Its name is Tobruk."
+   },
+   "epilogo": {
+    "es": "Bolonia, veintiuno de abril de mil novecientos cuarenta y cinco. Suenan las campanas de todas las iglesias. Los vecinos tiran flores a los soldados polacos, y una anciana besa la mano de Zbigniew Król, que no sabe qué hacer con ella.\nDos semanas más tarde, la guerra termina en Europa. Pero para los soldados del II Cuerpo no hay regreso. Los aliados han aceptado que la mitad oriental de Polonia quede para la Unión Soviética. Las casas de Antoni Kwiatkowski y de miles de sus compañeros están ahora al otro lado de una frontera nueva. Y el país que les espera tiene un gobierno impuesto desde Moscú.\nLa mayoría decide no volver. Se quedan en Gran Bretaña, en Canadá, en Argentina, en Australia. Trabajan en minas, en fábricas, en granjas. Algunos no vuelven a ver nunca a sus familias.\nWojtek también se queda. Tras la desmovilización, en noviembre de mil novecientos cuarenta y siete, lo llevan al zoo de Edimburgo. Durante años, antiguos soldados polacos van a verlo y le hablan en polaco por encima de la verja. Muere allí en mil novecientos sesenta y tres.\nEl general Anders muere en Londres en mil novecientos setenta. Pidió descansar con sus soldados, y está enterrado con ellos en el cementerio polaco de Monte Cassino, en el valle que los polacos llaman de la Muerte.\nRyszard Dudek, Zbigniew Król y Antoni Kwiatkowski envejecen en Escocia. Cada dieciocho de mayo, a mediodía, uno de ellos pone en la radio el toque de trompeta de Cracovia. Y el toque se interrumpe, como siempre, en mitad de una nota.",
+    "en": "Bologna, the twenty-first of April, nineteen forty-five. The bells of every church are ringing. People throw flowers at the Polish soldiers, and an old woman kisses the hand of Zbigniew Król, who does not know what to do about it.\nTwo weeks later the war in Europe is over. But for the soldiers of II Corps there is no going home. The Allies have accepted that the eastern half of Poland will go to the Soviet Union. The homes of Antoni Kwiatkowski and thousands of his comrades now lie on the far side of a new border. And the country waiting for them has a government imposed from Moscow.\nMost decide not to go back. They stay in Britain, in Canada, in Argentina, in Australia. They work in mines, in factories, on farms. Some never see their families again.\nWojtek stays too. After demobilisation, in November nineteen forty-seven, he is taken to Edinburgh Zoo. For years former Polish soldiers come to see him and talk to him in Polish over the railings. He dies there in nineteen sixty-three.\nGeneral Anders dies in London in nineteen seventy. He asked to rest with his soldiers, and is buried among them in the Polish cemetery at Monte Cassino, in the valley the Poles call the Valley of Death.\nRyszard Dudek, Zbigniew Król and Antoni Kwiatkowski grow old in Scotland. Every eighteenth of May, at noon, one of them puts the Kraków trumpet call on the radio. And the call breaks off, as it always does, in the middle of a note."
+   },
+   "misiones": [
+    {
+     "mapa": "h_tobruk",
+     "equipo": "B",
+     "naciones": {
+      "B": "polonia_oeste"
+     },
+     "aliados": {
+      "B": [
+       {
+        "nacion": "reino_unido",
+        "proporcion": 0.3
+       }
+      ]
+     },
+     "plantilla": "emboscada",
+     "dificultad": "facil",
+     "semilla": 43001,
+     "bots": 10,
+     "hora": "noche",
+     "clima": "despejado",
+     "nombre": {
+      "es": "Las ratas del Medauar",
+      "en": "The Rats of Medauar"
+     },
+     "capitulo": {
+      "es": "Capítulo 1",
+      "en": "Chapter 1"
+     },
+     "briefing": {
+      "es": "Tobruk, octubre de 1941. La Brigada de Fusileros de los Cárpatos defiende el saliente de Medauar, en el lado oeste del perímetro, el más expuesto. Sal de noche a la tierra de nadie, llega sin ser visto a la cota de Ras el Madauar, espera a la patrulla enemiga, ábrele fuego por sorpresa y aguanta su reacción. No dispares hasta tenerlos cerca.",
+      "en": "Tobruk, October 1941. The Carpathian Rifle Brigade holds the Medauar salient on the western side of the perimeter, the most exposed. Go out into no man's land at night, reach Ras el Madauar hill unseen, wait for the enemy patrol, open fire by surprise and hold out against their response. Don't fire until they are close."
+     },
+     "narracion_inicio": {
+      "es": "Noche de octubre en Tobruk. El desierto se enfría deprisa, y el viento trae una arena fina que se mete entre los dientes. En el puesto avanzado del saliente de Medauar, Zbigniew Król se rasca una picadura de pulga y escucha.\nLlevan semanas sin relevo. Lo normal eran cuatro; ellos ya han perdido la cuenta. Las moscas de día, las pulgas de noche, el agua racionada. Y casi cada día, la artillería.\nLos australianos se han ido. Les dejaron los puestos de hormigón, las alambradas y un apodo que les puso la radio alemana con desprecio: las ratas de Tobruk. Los polacos lo llevan con orgullo.\nEsta noche toca patrulla. Król se ennegrece la cara con hollín, se cuelga el subfusil Thompson y comprueba que nada tintinee. Seis hombres en fila, agachados, entre minas y alambre de espino.\nAl frente, en la oscuridad, la cota de Ras el Madauar. Por allí vendrá esta noche una patrulla enemiga. Siempre los oyen antes de verlos: una lata que rueda, una palabra en italiano, una bota sobre la grava.\nKról se tumba detrás de una piedra. Respira despacio. Espera.",
+      "en": "An October night at Tobruk. The desert cools quickly, and the wind carries a fine sand that gets between your teeth. In the forward post of the Medauar salient, Zbigniew Król scratches a flea bite and listens.\nThey have gone weeks without relief. Four was normal; they have lost count. Flies by day, fleas by night, rationed water. And almost every day, the shelling.\nThe Australians have gone. They left behind the concrete posts, the wire and a nickname German radio gave them with contempt: the Rats of Tobruk. The Poles wear it with pride.\nTonight is patrol night. Król blackens his face with soot, slings his Thompson gun and checks that nothing rattles. Six men in file, crouching, between the mines and the barbed wire.\nAhead in the darkness is Ras el Madauar hill. An enemy patrol will come that way tonight. They always hear them before they see them: a rolling tin, a word in Italian, a boot on gravel.\nKról lies down behind a rock. He breathes slowly. He waits."
+     },
+     "narracion_fin": {
+      "es": "La patrulla enemiga se deshace bajo el fuego cruzado. Al amanecer, Król y sus hombres vuelven a la línea con un prisionero que no para de rezar. El oficial de información se frota las manos.\nPasarán semanas así. Hasta que, en la noche del nueve al diez de diciembre, el cerco se rompe por fin. A las cinco y media de la mañana, un capitán polaco clava la bandera blanca y roja en lo alto de Ras el Madauar. Król la ve ondear desde abajo, con el fusil en la mano, y por primera vez en meses se ríe.",
+      "en": "The enemy patrol falls apart under the crossfire. At dawn Król and his men come back to the line with a prisoner who will not stop praying. The intelligence officer rubs his hands.\nWeeks will pass like this. Until, on the night of the ninth to the tenth of December, the siege is finally broken. At half past five in the morning a Polish captain plants the white and red flag on top of Ras el Madauar. Król watches it fly from below, rifle in hand, and for the first time in months he laughs."
+     }
+    },
+    {
+     "mapa": "h_gazala",
+     "equipo": "B",
+     "plantilla": "asalto",
+     "dificultad": "normal",
+     "semilla": 43002,
+     "bots": 14,
+     "hora": "dia",
+     "clima": "viento",
+     "nombre": {
+      "es": "La carga de los carriers",
+      "en": "The Carrier Charge"
+     },
+     "capitulo": {
+      "es": "Capítulo 2",
+      "en": "Chapter 2"
+     },
+     "briefing": {
+      "es": "Gazala, 16 de diciembre de 1941. Tras levantar el cerco de Tobruk, la Brigada de los Cárpatos ataca la línea italo-alemana de Gazala. Toma la carretera de la costa y la cota 187, rechaza el contraataque de los bersaglieri de la división Trento y, con el apoyo de los Universal Carrier, asalta la cota 183 y aguanta en ella.",
+      "en": "Gazala, 16 December 1941. With the siege of Tobruk lifted, the Carpathian Brigade attacks the Italian and German line at Gazala. Take the coast road and Hill 187, beat off the counter-attack by the Bersaglieri of the Trento Division and, with the Universal Carriers in support, storm Hill 183 and hold it."
+     },
+     "narracion_inicio": {
+      "es": "Dieciséis de diciembre. Sopla un viento frío del norte, y el polvo se levanta en remolinos sobre la llanura de piedra. Delante, a lo lejos, dos lomas casi iguales: la cota 187 y la cota 183. Los italianos las han llenado de búnkeres, nidos de ametralladora y cañones antitanque.\nZbigniew Król está tumbado con su sección detrás de un montón de piedras. Han llegado a la 187, y ahora llega el contraataque. Se oyen cornetas y un grito de muchas gargantas. Son los bersaglieri del séptimo regimiento, los de las plumas en el casco. Vienen corriendo, como siempre.\n«¡Ognia!» Fuego. Las Bren tabletean, los fusiles Lee-Enfield restallan. Los bersaglieri caen, se levantan, vuelven a caer, y por fin se retiran.\nEntonces llega un rugido de motores por detrás. Los Universal Carrier, pequeños, abiertos, con una ametralladora en la proa, avanzan en línea como un escuadrón de caballería. Dentro, el ruido es tan fuerte que no se oye ni una palabra. El jefe da las órdenes con la mano y con golpes en el hombro del conductor.\nKról sube al último carrier de la fila. Alguien le golpea el casco. Adelante.",
+      "en": "The sixteenth of December. A cold wind blows from the north, and dust spins in eddies over the stony plain. Ahead in the distance are two almost identical rises: Hill 187 and Hill 183. The Italians have filled them with bunkers, machine-gun nests and anti-tank guns.\nZbigniew Król lies with his section behind a pile of stones. They have reached 187, and now the counter-attack is coming. Bugles sound, and a shout from many throats. It is the Bersaglieri of the 7th Regiment, the ones with feathers on their helmets. They come at the run, as they always do.\n“Ognia!” Fire. The Brens chatter, the Lee-Enfields crack. The Bersaglieri fall, get up, fall again, and at last pull back.\nThen engines roar behind them. The Universal Carriers, small and open, a machine gun in the bow, advance in line like a cavalry squadron. Inside, the noise is so loud no one can hear a word. The commander gives orders with his hand and with taps on the driver's shoulder.\nKról climbs into the last carrier in the line. Someone thumps his helmet. Forward."
+     },
+     "narracion_fin": {
+      "es": "La cota 183 cae. De los búnkeres salen italianos con las manos en alto, cientos de ellos, y algunas decenas de alemanes. Los cuentan tres veces y siempre sale un número distinto.\nEsa noche, Król comparte su agua con un prisionero de su edad, un muchacho que le enseña la foto de su novia. No hablan el mismo idioma, pero los dos saben lo que significa una foto doblada mil veces.\nMeses después, en Palestina, la brigada recibe a miles de recién llegados de Rusia. Flacos, enfermos, con la mirada perdida. Entre ellos, un ulano que se llama Antoni.",
+      "en": "Hill 183 falls. Out of the bunkers come Italians with their hands up, hundreds of them, and a few dozen Germans. They are counted three times and the number comes out different every time.\nThat night Król shares his water with a prisoner his own age, a lad who shows him a photo of his girl. They do not speak the same language, but both know what a photo folded a thousand times means.\nMonths later, in Palestine, the brigade takes in thousands of new arrivals from Russia. Thin, sick, staring into nowhere. Among them is an uhlan called Antoni."
+     }
+    },
+    {
+     "mapa": "h_cassino",
+     "equipo": "A",
+     "naciones": {
+      "A": "polonia_oeste"
+     },
+     "plantilla": "supervivencia",
+     "dificultad": "normal",
+     "semilla": 43003,
+     "bots": 18,
+     "hora": "noche",
+     "clima": "despejado",
+     "nombre": {
+      "es": "Góra Ofiarna",
+      "en": "Góra Ofiarna"
+     },
+     "capitulo": {
+      "es": "Capítulo 3",
+      "en": "Chapter 3"
+     },
+     "briefing": {
+      "es": "Monte Cassino, 12 de mayo de 1944, a la una de la madrugada. El II Cuerpo polaco ataca el macizo por el norte. El 2.º batallón de los Cárpatos toma la cota 593, a la que los polacos llamarán Góra Ofiarna, el monte del Sacrificio. Aguanta en la cota bajo el fuego de los paracaidistas alemanes, rechaza sus contraataques y abate a todos los que puedas.",
+      "en": "Monte Cassino, 12 May 1944, one in the morning. Polish II Corps attacks the massif from the north. The 2nd Carpathian Battalion takes Hill 593, which the Poles will call Góra Ofiarna, the Hill of Sacrifice. Hold the hill under fire from the German paratroopers, beat back their counter-attacks and cut down as many as you can."
+     },
+     "narracion_inicio": {
+      "es": "Once de mayo, once de la noche. Cientos de cañones aliados disparan a la vez a lo largo de todo el frente. El estruendo no se oye: se siente en el estómago, en los dientes, en las rodillas. El cielo sobre el valle del Liri se vuelve blanco.\nEn la retaguardia, Ryszard Dudek descarga cajas de proyectiles de su camión. A su lado, Wojtek resopla y se balancea sobre las patas traseras. Según contarán después sus compañeros, el oso ayudará a cargar cajas esa noche como uno más.\nMás arriba, en el monte, Zbigniew Król y su sección esperan entre las rocas. No han podido patrullar antes del ataque: el mando británico lo prohibió, para que los alemanes no supieran que había polacos enfrente. Van a atacar a ciegas.\nA la una, la orden. Suben por una ladera de piedra suelta, entre matorrales quemados y restos de batallas anteriores. Los paracaidistas alemanes los esperan en búnkeres excavados en la roca. Las ametralladoras rasgan el aire con un sonido de tela rota. Los morteros silban, y los lanzacohetes mugen como vacas.\nKról llega a la cima con la mitad de sus hombres. La cota 593 es suya. Ahora hay que conservarla.",
+      "en": "The eleventh of May, eleven at night. Hundreds of Allied guns fire at once along the whole front. You do not hear the roar: you feel it in your stomach, your teeth, your knees. The sky over the Liri valley turns white.\nIn the rear, Ryszard Dudek unloads crates of shells from his lorry. Beside him Wojtek huffs and sways on his hind legs. According to what his comrades will later tell, the bear will help carry crates that night like one of them.\nHigher up the mountain, Zbigniew Król and his section wait among the rocks. They were not allowed to patrol before the attack: the British command forbade it, so the Germans would not know there were Poles opposite. They are going in blind.\nAt one o'clock, the order. They climb a slope of loose stone, through burnt scrub and the debris of earlier battles. The German paratroopers wait in bunkers cut into the rock. The machine guns rip the air with a sound like tearing cloth. Mortars whistle, and the rocket launchers moo like cattle.\nKról reaches the top with half his men. Hill 593 is theirs. Now they have to keep it."
+     },
+     "narracion_fin": {
+      "es": "Cinco contraataques. Cinco veces suben los paracaidistas por la ladera, y cinco veces los rechazan con granadas, con bayonetas, con piedras. Pero la cota de al lado, la 569, no cae, y desde allí los ametrallan de flanco.\nAl final del día llega la orden de volver a las bases de partida. Bajan cargando a los heridos. Solo la división de Król ha perdido unos setecientos hombres en un día.\nAbajo, en el campamento, Dudek le da un cigarrillo. Wojtek se acerca, lo olfatea y se lo quita de la mano. Król se ríe sin ganas. Dentro de cinco días tendrán que volver a subir.",
+      "en": "Five counter-attacks. Five times the paratroopers come up the slope, and five times they are thrown back with grenades, with bayonets, with stones. But the next hill, 569, does not fall, and from there they are raked with flanking fire.\nAt the end of the day the order comes to return to the start line. They come down carrying the wounded. Król's division alone has lost some seven hundred men in a single day.\nDown in the camp, Dudek gives him a cigarette. Wojtek comes over, sniffs it and takes it out of his hand. Król laughs without meaning it. In five days they will have to climb again."
+     }
+    },
+    {
+     "mapa": "h_cassino",
+     "equipo": "A",
+     "naciones": {
+      "A": "polonia_oeste"
+     },
+     "plantilla": "rescate",
+     "dificultad": "dificil",
+     "semilla": 43004,
+     "bots": 12,
+     "hora": "dia",
+     "clima": "despejado",
+     "nombre": {
+      "es": "El hejnał",
+      "en": "The Hejnał"
+     },
+     "capitulo": {
+      "es": "Capítulo 4",
+      "en": "Chapter 4"
+     },
+     "briefing": {
+      "es": "Monte Cassino, 18 de mayo de 1944, por la mañana. Tras el segundo asalto a la cota 593 y al Colle Sant'Angelo, los paracaidistas alemanes han abandonado el monasterio durante la noche. Con la patrulla del 12.º de Ulanos de Podolia, cruza sin ser visto hasta la Colina del Calvario, entra en las ruinas de la abadía, toma prisioneros a los heridos alemanes que se han quedado dentro y tráelos a nuestras líneas. Puede quedar algún enemigo: muévete despacio y en silencio.",
+      "en": "Monte Cassino, the morning of 18 May 1944. After the second assault on Hill 593 and Colle Sant'Angelo, the German paratroopers have abandoned the monastery during the night. With the patrol of the 12th Podolian Uhlans, cross unseen to Calvary Hill, enter the ruins of the abbey, take the German wounded left inside as prisoners and bring them back to our lines. Some enemies may remain: move slowly and quietly."
+     },
+     "nombres_objetivos": [
+      null,
+      {
+       "es": "los heridos alemanes de la abadía",
+       "en": "the German wounded in the abbey"
+      }
+     ],
+     "narracion_inicio": {
+      "es": "Diecisiete de mayo. El segundo asalto dura todo el día. Los polacos recuperan la cota 593 y suben al Colle Sant'Angelo, pero los paracaidistas contraatacan una y otra vez, y por un momento parece que todo se hunde. Entonces, entre el humo, un sargento empieza a cantar el himno nacional. Otro se le une, y otro. Los hombres que retrocedían se dan la vuelta. La línea aguanta.\nEsa noche llegan noticias del valle: los británicos y los franceses han rodeado el monte por abajo. Al amanecer del dieciocho, el monasterio está en silencio.\nAntoni Kwiatkowski forma parte de una pequeña patrulla del 12.º de Ulanos de Podolia, al mando de un subteniente. Tienen que entrar en las ruinas y ver qué queda. Delante hay un campo de minas de unos trescientos metros. Nadie sabe si los alemanes se han ido de verdad.\nAntoni mira dónde pisa el hombre de delante y pone la bota exactamente en el mismo sitio. El sol calienta la piedra. Huele a muerte, a tomillo y a polvo de cal. No se oye un solo disparo.\nArriba, los muros de la abadía, rotos, enormes, parecen esperar.",
+      "en": "The seventeenth of May. The second assault lasts all day. The Poles retake Hill 593 and climb onto Colle Sant'Angelo, but the paratroopers counter-attack again and again, and for a moment everything seems to be collapsing. Then, through the smoke, a sergeant starts singing the national anthem. Another joins him, and another. Men who were falling back turn round. The line holds.\nThat night news comes up from the valley: the British and the French have outflanked the mountain below. At dawn on the eighteenth the monastery is silent.\nAntoni Kwiatkowski is part of a small patrol of the 12th Podolian Uhlans, led by a second lieutenant. They must enter the ruins and see what is left. Ahead lies a minefield some three hundred metres long. Nobody knows whether the Germans have really gone.\nAntoni watches where the man in front treads and puts his boot in exactly the same place. The sun warms the stone. It smells of death, thyme and lime dust. Not a single shot is heard.\nAbove them the abbey walls, broken and enormous, seem to be waiting."
+     },
+     "narracion_fin": {
+      "es": "Dentro de las ruinas no hay combate. Hay dieciséis alemanes heridos y tres sanitarios que los cuidan, y que levantan las manos sin decir nada. Un cabo de la patrulla cose allí mismo un banderín con trozos de tela, y lo cuelgan de los escombros. Después sube la bandera polaca, que un sargento llevaba en el macuto.\nA mediodía, un trompeta sube a lo más alto de las ruinas y toca el hejnał, el toque de la torre de Santa María de Cracovia. Las notas bajan por el monte, sobre las tumbas recientes. Y se cortan de golpe en mitad de una nota, como se cortan desde hace siglos en recuerdo del trompetero que, según la leyenda, murió tocando.\nAntoni llora sin vergüenza. A su lado, nadie le mira.",
+      "en": "Inside the ruins there is no fighting. There are sixteen wounded Germans and three medics caring for them, who raise their hands without a word. A corporal of the patrol sews a pennant from scraps of cloth on the spot, and they hang it from the rubble. Then the Polish flag goes up, which a sergeant had been carrying in his pack.\nAt noon a trumpeter climbs to the highest point of the ruins and plays the hejnał, the call from St Mary's tower in Kraków. The notes roll down the mountain, over the fresh graves. And they break off suddenly in the middle of a note, as they have for centuries, in memory of the trumpeter who, the legend says, died playing.\nAntoni weeps without shame. Beside him, nobody looks."
+     }
+    },
+    {
+     "mapa": "h_piedimonte",
+     "equipo": "A",
+     "plantilla": "cazacarros",
+     "dificultad": "normal",
+     "semilla": 43005,
+     "bots": 16,
+     "hora": "dia",
+     "clima": "despejado",
+     "nombre": {
+      "es": "La línea Senger",
+      "en": "The Senger Line"
+     },
+     "capitulo": {
+      "es": "Capítulo 5",
+      "en": "Chapter 5"
+     },
+     "briefing": {
+      "es": "Piedimonte San Germano, del 20 al 25 de mayo de 1944. Detrás de Monte Cassino, los alemanes se han hecho fuertes en la línea Senger, con búnkeres, nidos de ametralladora y torretas de carro enterradas. Con los carros del 6.º Regimiento Acorazado «Niños de Lwów», destruye los blindados enemigos y toma Villa Santa Lucia, a las puertas del pueblo.",
+      "en": "Piedimonte San Germano, 20 to 25 May 1944. Behind Monte Cassino the Germans have dug in on the Senger Line, with bunkers, machine-gun nests and buried tank turrets. With the tanks of the 6th Armoured Regiment, the “Children of Lwów”, destroy the enemy armour and take Villa Santa Lucia, at the gates of the town."
+     },
+     "narracion_inicio": {
+      "es": "Veinte de mayo. Desde la Via Casilina, en el valle, Piedimonte San Germano parece un belén: casas de piedra amontonadas en la ladera, una iglesia arriba y el Monte Cairo detrás. Pero en cada casa hay un nido de ametralladora, y entre las casas, torretas de carro enterradas en hormigón que apuntan al valle.\nLos Sherman del sexto regimiento, el de los Niños de Lwów, arrancan uno tras otro. El ruido de los motores llena el valle y hace volar a las golondrinas.\nZbigniew Król va a pie junto a ellos con su sección. No le gusta. Sabe que los carros sin infantería son ataúdes, y que la infantería sin carros es carne. Juntos, quizá, tengan una oportunidad.\nMás arriba, los ulanos de Poznań suben hacia el Monte Cairo y el Passo Corno por sendas de cabras, con mulas cargadas de munición.\nUn proyectil antitanque pasa silbando y rebota en una piedra con un sonido de campana. El primer Sherman se detiene, humeando. La escotilla se abre. «¡Sanitario!»\nKról se agacha detrás de un muro. «Que alguien encuentre de dónde dispara ese cañón.»",
+      "en": "The twentieth of May. From the Via Casilina in the valley, Piedimonte San Germano looks like a nativity scene: stone houses piled on the hillside, a church at the top and Monte Cairo behind. But in every house there is a machine-gun nest, and between the houses, tank turrets set in concrete pointing at the valley.\nThe Shermans of the 6th Regiment, the Children of Lwów, start up one after another. The roar of their engines fills the valley and sends the swallows flying.\nZbigniew Król goes on foot beside them with his section. He does not like it. He knows tanks without infantry are coffins, and infantry without tanks is meat. Together, perhaps, they stand a chance.\nHigher up, the Poznań uhlans climb towards Monte Cairo and Passo Corno along goat tracks, with mules loaded with ammunition.\nAn anti-tank round whistles past and glances off a rock with a sound like a bell. The first Sherman stops, smoking. The hatch opens. “Medic!”\nKról crouches behind a wall. “Somebody find where that gun is firing from.”"
+     },
+     "narracion_fin": {
+      "es": "Piedimonte cae a finales de mayo, después de días de combate casa por casa. De los dieciséis carros que subieron el primer día sin apoyo, solo uno seguía en servicio cuando cayó el pueblo.\nEn Monte Cassino y Piedimonte, el II Cuerpo ha perdido más de novecientos muertos y casi tres mil heridos. Los entierran en el valle, en un cementerio que irá creciendo ladera arriba.\nKról escribe sus nombres en un cuaderno. Cuando acaba la página, pasa a la siguiente.",
+      "en": "Piedimonte falls at the end of May, after days of house-to-house fighting. Of the sixteen tanks that went up unsupported on the first day, only one was still running when the town fell.\nAt Monte Cassino and Piedimonte, II Corps has lost more than nine hundred dead and nearly three thousand wounded. They are buried in the valley, in a cemetery that will grow up the hillside.\nKról writes their names in a notebook. When he reaches the end of the page, he turns to the next."
+     }
+    },
+    {
+     "mapa": "h_ancona",
+     "equipo": "A",
+     "plantilla": "infiltracion",
+     "dificultad": "normal",
+     "semilla": 43006,
+     "bots": 18,
+     "hora": "dia",
+     "clima": "despejado",
+     "nombre": {
+      "es": "El puerto de Ancona",
+      "en": "The Port of Ancona"
+     },
+     "capitulo": {
+      "es": "Capítulo 6",
+      "en": "Chapter 6"
+     },
+     "briefing": {
+      "es": "Ancona, 17 y 18 de julio de 1944. En su única operación independiente, el II Cuerpo polaco flanquea la defensa alemana por las colinas del interior. Avanza tras las líneas enemigas, llega al puerto antes de que zarpen los barcos que evacúan a la guarnición, destrúyelos y aguanta hasta que lleguen los tuyos.",
+      "en": "Ancona, 17 and 18 July 1944. In its only independent operation, Polish II Corps outflanks the German defence through the inland hills. Push on behind the enemy lines, reach the port before the ships evacuating the garrison can sail, destroy them and hold until your comrades arrive."
+     },
+     "nombres_objetivos": [
+      null,
+      {
+       "es": "Los barcos alemanes del puerto",
+       "en": "The German ships in the harbour"
+      },
+      null
+     ],
+     "narracion_inicio": {
+      "es": "Diecisiete de julio. Calor de verano en el Adriático, chicharras en los olivos y polvo blanco en todos los caminos. Las colinas son de viñas y trigo, y en lo alto de cada una hay un pueblo de ladrillo con su campanario.\nEsta vez los polacos no atacan de frente. Los carros y los ulanos de Poznań suben por el interior, hacia Monte della Crescia, para caer sobre la costa por detrás de los alemanes. Si llegan a Chiaravalle, cortarán la carretera y la guarnición de Ancona quedará encerrada.\nZbigniew Król y su sección van subidos en la parte trasera de los carros, agarrados a lo que pueden. Por la radio de la torreta, una voz repite: «Rápido. No os paréis en los pueblos.»\nLos vecinos salen a las puertas al oír los motores, con miedo, hasta que oyen hablar en polaco. Entonces una mujer corre con una cesta de melocotones y la lanza hacia los soldados.\nDesde la última colina se ve por fin el mar. Y en el puerto, humo de chimeneas. Los alemanes están cargando barcos.",
+      "en": "The seventeenth of July. Adriatic summer heat, cicadas in the olive trees and white dust on every road. The hills are vines and wheat, and on top of each one sits a brick town with its bell tower.\nThis time the Poles are not attacking head-on. The tanks and the Poznań uhlans swing inland, towards Monte della Crescia, to fall on the coast behind the Germans. If they reach Chiaravalle they will cut the road and the Ancona garrison will be trapped.\nZbigniew Król and his section ride on the back decks of the tanks, hanging on to whatever they can. Over the turret radio a voice keeps repeating: “Fast. Don't stop in the villages.”\nPeople come to their doors at the sound of the engines, frightened, until they hear Polish being spoken. Then a woman runs out with a basket of peaches and throws it to the soldiers.\nFrom the last hill they can see the sea at last. And in the port, smoke from funnels. The Germans are loading ships."
+     },
+     "narracion_fin": {
+      "es": "El dieciocho de julio, a las dos y media de la tarde, los ulanos de los Cárpatos y el 2.º batallón de fusileros entran en Ancona. La brigada acorazada polaca ha hundido tres barcos alemanes que intentaban escapar.\nEl puerto está destrozado, pero funcionará pronto, y por él llegarán los suministros de todo el ejército.\nUnos días antes, en Loreto, soldados polacos habían apagado el incendio de la basílica después de un bombardeo. Król estuvo allí. Todavía tiene las uñas negras de hollín.",
+      "en": "On the eighteenth of July, at half past two in the afternoon, the Carpathian Uhlans and the 2nd Rifle Battalion enter Ancona. The Polish armoured brigade has sunk three German ships trying to escape.\nThe port is wrecked, but it will soon be working, and supplies for the whole army will come through it.\nA few days earlier, at Loreto, Polish soldiers had put out the fire in the basilica after a bombing raid. Król was there. His fingernails are still black with soot."
+     }
+    },
+    {
+     "mapa": "h_bolonia",
+     "equipo": "A",
+     "plantilla": "asalto",
+     "dificultad": "dificil",
+     "semilla": 43007,
+     "bots": 22,
+     "hora": "atardecer",
+     "clima": "despejado",
+     "nombre": {
+      "es": "Los primeros en Bolonia",
+      "en": "First into Bologna"
+     },
+     "capitulo": {
+      "es": "Capítulo 7",
+      "en": "Chapter 7"
+     },
+     "briefing": {
+      "es": "Río Senio, 9 de abril de 1945. Última ofensiva en Italia. Tras los diques del Senio esperan los paracaidistas alemanes, al mando del mismo general que los mandaba en Monte Cassino. Cruza los diques, toma Castel Bolognese, pasa el Santerno y llega a Imola; aguanta allí el contraataque. Delante queda Bolonia.",
+      "en": "The Senio river, 9 April 1945. The last offensive in Italy. Behind the Senio dykes wait German paratroopers, under the same general who commanded them at Monte Cassino. Cross the dykes, take Castel Bolognese, get over the Santerno and reach Imola; hold there against the counter-attack. Bologna lies ahead."
+     },
+     "narracion_inicio": {
+      "es": "Nueve de abril de mil novecientos cuarenta y cinco. La primavera ha llegado a la llanura del Po. Los almendros están en flor y las ranas cantan en los canales. Delante, los diques del Senio, altos como casas, excavados por los alemanes como un hormiguero.\nPor la tarde empiezan los bombarderos aliados. Pasan por encima en oleadas, y el suelo tiembla. Pero algunas bombas caen demasiado cerca: sobre las trincheras polacas. Gritos, humo, nombres que se llaman y no contestan.\nZbigniew Król se levanta del barro, aturdido. A su lado, un muchacho de su sección no se levanta.\nDespués, la artillería. Y después, los lanzallamas, que escupen fuego contra el dique con un rugido de horno. El aire huele a gasolina quemada.\n«Naprzód!» Król sube por el dique con los demás, cruza el agua helada del Senio y vuelve a subir. Al otro lado están los paracaidistas alemanes. Los mismos de Cassino, dicen. El mismo general.\nEs la última batalla. Todos lo saben. Nadie quiere ser el último en morir.",
+      "en": "The ninth of April, nineteen forty-five. Spring has come to the Po plain. The almond trees are in blossom and frogs sing in the canals. Ahead are the Senio dykes, high as houses, burrowed through by the Germans like an anthill.\nIn the afternoon the Allied bombers begin. They pass overhead in waves and the ground shakes. But some bombs fall too close: onto the Polish trenches. Screams, smoke, names called out that do not answer.\nZbigniew Król gets up out of the mud, dazed. Beside him a lad from his section does not get up.\nThen the artillery. And then the flamethrowers, spitting fire at the dyke with the roar of a furnace. The air smells of burnt petrol.\n“Naprzód!” Król climbs the dyke with the others, crosses the icy water of the Senio and climbs again. On the other side are the German paratroopers. The same ones as at Cassino, they say. The same general.\nIt is the last battle. Everyone knows it. Nobody wants to be the last to die."
+     },
+     "narracion_fin": {
+      "es": "Imola cae el catorce. Castel San Pietro, el diecisiete. El veinte cruzan el Idice. Y el veintiuno de abril, hacia las seis de la mañana, el 9.º Batallón de Fusileros de los Cárpatos entra el primero en Bolonia y cuelga la bandera polaca.\nKról llega poco después, a pie, con las botas rotas. La plaza está llena de gente que grita, que llora, que aplaude. Alguien toca una campana. Alguien le pone una flor en el cañón del fusil.\nSe sienta en las escaleras de una iglesia y cierra los ojos. Ha caminado desde los Cárpatos hasta aquí. Y todavía no sabe que no podrá volver a casa.",
+      "en": "Imola falls on the fourteenth. Castel San Pietro on the seventeenth. On the twentieth they cross the Idice. And on the twenty-first of April, at around six in the morning, the 9th Carpathian Rifle Battalion is the first into Bologna and raises the Polish flag.\nKról arrives soon after, on foot, his boots in pieces. The square is full of people shouting, crying, applauding. Someone rings a bell. Someone puts a flower in the muzzle of his rifle.\nHe sits on the steps of a church and closes his eyes. He has walked all the way here from the Carpathians. And he does not yet know he will never be able to go home."
+     }
+    }
+   ]
+  },
+  {
+   "id": "pl_maczek",
+   "orden": 25,
+   "guerra": "segunda_guerra",
+   "nacion": "polonia_oeste",
+   "nombre": {
+    "es": "La Maza",
+    "en": "The Mace"
+   },
+   "descripcion": {
+    "es": "Agosto a octubre de 1944. La 1.ª División Acorazada polaca del general Maczek, de los trigales de Normandía a la cota 262 y a Breda, y en el mismo otoño los paracaidistas de Sosabowski a orillas del Rin. Cinco misiones con los tanquistas de la hombrera negra y la brigada que saltó demasiado tarde.",
+    "en": "August to October 1944. General Maczek's Polish 1st Armoured Division, from the wheatfields of Normandy to Hill 262 and Breda, and in the same autumn Sosabowski's paratroopers on the banks of the Rhine. Five missions with the black-epauletted tank crews and the brigade that jumped too late."
+   },
+   "personajes": [
+    {
+     "id": "sikora",
+     "nombre": "Teniente Witold Sikora",
+     "descripcion": {
+      "es": "El alférez del Bzura. Tras la caída de Varsovia cruzó a Hungría, llegó a Francia y después a Escocia. Ahora manda un Sherman del 1.er Regimiento Acorazado. No ha vuelto a montar a caballo.",
+      "en": "The second lieutenant from the Bzura. After Warsaw fell he crossed into Hungary, reached France and then Scotland. Now he commands a Sherman in the 1st Armoured Regiment. He has not ridden a horse since."
+     }
+    },
+    {
+     "id": "jaworski",
+     "nombre": "Cabo Edward Jaworski",
+     "descripcion": {
+      "es": "Conductor de un Cromwell del 10.º Regimiento de Cazadores a Caballo, el reconocimiento de la división. El más joven de su tripulación y el que más canta.",
+      "en": "A Cromwell driver in the 10th Mounted Rifles, the division's reconnaissance regiment. The youngest of his crew and the one who sings the most."
+     }
+    },
+    {
+     "id": "olszewski",
+     "nombre": "Sargento Jerzy Olszewski",
+     "descripcion": {
+      "es": "Paracaidista de la 1.ª Brigada Independiente del general Sosabowski. Lleva años entrenando en Escocia para saltar sobre Polonia. Saltará en Holanda.",
+      "en": "A paratrooper of General Sosabowski's 1st Independent Brigade. He has spent years training in Scotland to jump into Poland. He will jump into Holland."
+     }
+    }
+   ],
+   "prologo": {
+    "es": "Primavera de mil novecientos cuarenta y cuatro. En Escocia, entre colinas verdes y lluvia, una división acorazada polaca termina de prepararse. Se formó en mil novecientos cuarenta y dos en Duns. Sus soldados vienen de todas partes: veteranos de septiembre huidos por Hungría y Rumanía, combatientes de Francia y muchachos que han llegado más tarde desde los campos soviéticos.\nSu general es Stanisław Maczek. Sus hombres lo llaman Baca, el pastor de la montaña. En mil novecientos treinta y nueve mandó una brigada motorizada, y sus tanquistas todavía llevan la hombrera negra de aquella unidad. En los cascos y en los vehículos, el ala de los antiguos húsares alados. Tienen Sherman, Cromwell, camiones canadienses y unos dieciséis mil hombres.\nWitold Sikora, el alférez del Bzura, es ahora teniente y manda un Sherman. Por las noches, en el barracón, oye a su tripulación hablar de lo que harán al volver a Polonia. Él no habla de eso.\nEn otro rincón de Escocia, otra unidad polaca salta una y otra vez desde aviones: la 1.ª Brigada Paracaidista del general Stanisław Sosabowski. La crearon para saltar sobre Polonia. Pero los británicos tienen otros planes para ella.\nEn agosto, la división de Maczek cruza el Canal y desembarca en Normandía. La batalla de Francia ya dura dos meses. Los polacos llegan tarde, y tienen prisa.",
+    "en": "Spring, nineteen forty-four. In Scotland, among green hills and rain, a Polish armoured division is finishing its training. It was formed in nineteen forty-two at Duns. Its soldiers come from everywhere: September veterans who escaped through Hungary and Romania, men who fought in France, and lads who arrived later from the Soviet camps.\nIts general is Stanisław Maczek. His men call him Baca, the mountain shepherd. In nineteen thirty-nine he commanded a motorised brigade, and his tank crews still wear that unit's black epaulette. On their helmets and vehicles, the wing of the old winged hussars. They have Shermans, Cromwells, Canadian lorries and some sixteen thousand men.\nWitold Sikora, the second lieutenant from the Bzura, is now a lieutenant commanding a Sherman. At night in the hut he hears his crew talk about what they will do when they get back to Poland. He does not talk about that.\nIn another corner of Scotland another Polish unit jumps again and again from aircraft: General Stanisław Sosabowski's 1st Parachute Brigade. It was created to jump into Poland. But the British have other plans for it.\nIn August, Maczek's division crosses the Channel and lands in Normandy. The battle for France has already lasted two months. The Poles are late, and in a hurry."
+   },
+   "epilogo": {
+    "es": "Después de Breda, la división pasa el invierno junto a los ríos helados de Holanda. En la primavera de mil novecientos cuarenta y cinco entra en Alemania por el Emsland y Frisia Oriental.\nLos días cinco y seis de mayo, la fortaleza y la base naval de Wilhelmshaven capitulan ante los polacos. Un coronel polaco recibe la rendición. Hombres que vieron caer su país en septiembre de mil novecientos treinta y nueve ven ahora rendirse una base de la flota alemana. Nadie celebra mucho. Están demasiado cansados.\nLos paracaidistas de Sosabowski también llegan al final de la guerra, pero sin su general. En diciembre de mil novecientos cuarenta y cuatro, los británicos lo apartan del mando y le cargan parte de la culpa de Arnhem. Los Países Bajos lo honrarán muchos años después.\nPara casi todos ellos, como para los soldados de Anders, no hay regreso. Polonia tiene un gobierno impuesto, y muchos serían detenidos si volvieran. Witold Sikora se queda en Escocia. Trabaja en una fábrica de Edimburgo y nunca vuelve a subir a un carro.\nEl general Maczek tampoco puede volver. Durante años trabaja de camarero en un hotel de Edimburgo. Muere en mil novecientos noventa y cuatro, con más de cien años, y pide descansar con sus soldados. Lo entierran en Breda, la ciudad que liberaron sin destruirla.",
+    "en": "After Breda the division spends the winter by the frozen rivers of Holland. In the spring of nineteen forty-five it enters Germany through the Emsland and East Frisia.\nOn the fifth and sixth of May the fortress and naval base of Wilhelmshaven capitulate to the Poles. A Polish colonel receives the surrender. Men who saw their country fall in September nineteen thirty-nine now watch a German naval base give up. Nobody celebrates much. They are too tired.\nSosabowski's paratroopers also reach the end of the war, but without their general. In December nineteen forty-four the British remove him from command and lay part of the blame for Arnhem on him. The Netherlands will honour him many years later.\nFor almost all of them, as for Anders' soldiers, there is no going home. Poland has an imposed government, and many would be arrested if they returned. Witold Sikora stays in Scotland. He works in a factory in Edinburgh and never climbs into a tank again.\nGeneral Maczek cannot go back either. For years he works as a waiter in an Edinburgh hotel. He dies in nineteen ninety-four, past the age of a hundred, and asks to rest with his soldiers. He is buried in Breda, the city they freed without destroying it."
+   },
+   "misiones": [
+    {
+     "mapa": "h_falaise",
+     "equipo": "A",
+     "plantilla": "cazacarros",
+     "dificultad": "normal",
+     "semilla": 44001,
+     "bots": 16,
+     "hora": "dia",
+     "clima": "despejado",
+     "nombre": {
+      "es": "Los trigales de Cramesnil",
+      "en": "The Wheatfields of Cramesnil"
+     },
+     "capitulo": {
+      "es": "Capítulo 1",
+      "en": "Chapter 1"
+     },
+     "briefing": {
+      "es": "Al sur de Caen, 8 de agosto de 1944. Operación Totalize. Tras el bombardeo, la 1.ª División Acorazada polaca avanza por el pasillo de Cramesnil contra los Tiger y los Panzer IV de una división Panzer de las SS. Destruye los blindados enemigos emboscados en los setos y toma Saint-Aignan-de-Cramesnil. No cargues de frente en campo abierto: busca los flancos.",
+      "en": "South of Caen, 8 August 1944. Operation Totalize. After the bombing, the Polish 1st Armoured Division advances through the Cramesnil corridor against the Tigers and Panzer IVs of an SS panzer division. Destroy the enemy armour lying in ambush in the hedges and take Saint-Aignan-de-Cramesnil. Don't charge head-on across open ground: look for the flanks."
+     },
+     "narracion_inicio": {
+      "es": "Ocho de agosto, mediodía. El trigo está maduro, alto hasta la cintura. Huele a paja caliente y a gasóleo. Witold Sikora va de pie en la torreta de su Sherman, con los auriculares puestos, y escucha cómo los motores de su regimiento llenan el aire.\nPoco antes han pasado los bombarderos pesados estadounidenses, cientos, con un zumbido que no se acababa nunca. Algunas bombas cayeron donde no debían, sobre tropas canadienses y polacas. Witold oyó las explosiones a su espalda y no quiso mirar.\nAhora les toca a ellos. El pasillo es estrecho: a izquierda y derecha, setos y bosquecillos. Delante, campo abierto hasta Saint-Aignan-de-Cramesnil.\nLa radio crepita. «Atención. Carros pesados en el bosque, a la derecha.»\nWitold baja a la torreta y cierra la escotilla. Dentro hace calor y huele a cordita. El cargador le pasa un proyectil perforante. El conductor espera la orden con las manos en las palancas.\nUn estampido seco. Un Sherman de la sección de al lado se detiene y empieza a humear.\n«Conductor, a la izquierda, a por el seto», dice Witold. «No por el trigo. Por el seto.»",
+      "en": "The eighth of August, noon. The wheat is ripe, waist-high. It smells of hot straw and diesel. Witold Sikora stands in his Sherman's turret, headphones on, listening to his regiment's engines fill the air.\nA little earlier the American heavy bombers went over, hundreds of them, with a drone that never seemed to end. Some bombs fell where they should not have, on Canadian and Polish troops. Witold heard the explosions behind him and did not want to look.\nNow it is their turn. The corridor is narrow: hedges and copses left and right. Ahead, open fields all the way to Saint-Aignan-de-Cramesnil.\nThe radio crackles. “Attention. Heavy tanks in the wood, to the right.”\nWitold drops into the turret and closes the hatch. Inside it is hot and smells of cordite. The loader hands him an armour-piercing round. The driver waits for the order, hands on the levers.\nA sharp crack. A Sherman in the next troop stops and starts to smoke.\n“Driver, left, make for the hedge,” Witold says. “Not through the wheat. Along the hedge.”"
+     },
+     "narracion_fin": {
+      "es": "Al anochecer, el 2.º Regimiento Acorazado ha perdido más de veinte de sus treinta y seis carros. En toda la operación, la división pierde sesenta y seis. El trigo arde en muchos sitios, y el humo no deja ver la puesta de sol.\nWitold se sienta en la oruga de su Sherman y fuma sin ganas. Ha aprendido la lección más cara de su vida: en campo abierto, contra los cañones alemanes, el que carga de frente no vuelve.\nEl general Maczek recorre las unidades en su vehículo de mando. No grita. Escucha.",
+      "en": "By nightfall the 2nd Armoured Regiment has lost more than twenty of its thirty-six tanks. Over the whole operation the division loses sixty-six. The wheat is burning in many places, and the smoke hides the sunset.\nWitold sits on his Sherman's track and smokes without wanting to. He has learned the most expensive lesson of his life: in open country, against German guns, whoever charges head-on does not come back.\nGeneral Maczek tours the units in his command vehicle. He does not shout. He listens."
+     }
+    },
+    {
+     "mapa": "h_falaise",
+     "equipo": "B",
+     "naciones": {
+      "A": "alemania",
+      "B": "polonia_oeste"
+     },
+     "aliados": {
+      "B": [
+       {
+        "nacion": "eeuu",
+        "proporcion": 0.25
+       }
+      ]
+     },
+     "plantilla": "vigia",
+     "dificultad": "normal",
+     "semilla": 44002,
+     "bots": 16,
+     "hora": "dia",
+     "clima": "despejado",
+     "nombre": {
+      "es": "Enlace en Chambois",
+      "en": "Link-up at Chambois"
+     },
+     "capitulo": {
+      "es": "Capítulo 2",
+      "en": "Chapter 2"
+     },
+     "briefing": {
+      "es": "Chambois, 19 de agosto de 1944. Hay que cerrar la bolsa de Falaise, por donde intentan escapar dos ejércitos alemanes. Con el reconocimiento del 10.º de Cazadores a Caballo, sube a lo alto del campanario de Chambois para dominar el pueblo, tómalo y aguanta hasta enlazar con los estadounidenses de la 90.ª División, que llegan por el sur.",
+      "en": "Chambois, 19 August 1944. The Falaise pocket must be closed: two German armies are trying to escape through it. With the reconnaissance troops of the 10th Mounted Rifles, climb to the top of the Chambois church tower to command the village, take it and hold until you link up with the Americans of the 90th Division coming in from the south."
+     },
+     "nombres_objetivos": [
+      {
+       "es": "el campanario de Chambois",
+       "en": "the Chambois church tower"
+      },
+      null,
+      null
+     ],
+     "narracion_inicio": {
+      "es": "Diecinueve de agosto. Edward Jaworski conduce su Cromwell por caminos de tierra entre setos altísimos, tan estrechos que las ramas arañan la torreta como uñas. El motor ruge, y Edward canta por lo bajo una canción de su pueblo que nadie más de la tripulación conoce.\nEl Cromwell es rápido, y por eso el décimo de Cazadores a Caballo va siempre delante, buscando el camino para los demás.\nHoy el camino lleva a Chambois, en el fondo del valle del Dives. Por allí, por un pasillo de pocos kilómetros, intentan escapar decenas de miles de alemanes: columnas de camiones, de caballos, de carros, de hombres a pie. Si los polacos y los estadounidenses se dan la mano en Chambois, la bolsa se cierra.\nPor la radio llegan voces nerviosas. Otro grupo de carros polacos se ha perdido y ha aparecido donde no debía, frente al cuartel general de una división de las SS.\nAl salir de un bosque, Edward ve el pueblo abajo: tejados de pizarra, un campanario y humo. Mucho humo. Y un ruido como de río: el de un ejército entero que huye.",
+      "en": "The nineteenth of August. Edward Jaworski drives his Cromwell along dirt lanes between towering hedges, so narrow that the branches scratch the turret like fingernails. The engine roars, and Edward hums a song from his village that nobody else in the crew knows.\nThe Cromwell is fast, which is why the 10th Mounted Rifles always go first, finding the way for the others.\nToday the way leads to Chambois, at the bottom of the Dives valley. Through there, through a gap a few kilometres wide, tens of thousands of Germans are trying to escape: columns of lorries, of horses, of tanks, of men on foot. If the Poles and the Americans shake hands at Chambois, the pocket is closed.\nNervous voices come over the radio. Another group of Polish tanks has got lost and turned up where it should not, right in front of an SS division headquarters.\nComing out of a wood, Edward sees the village below: slate roofs, a church tower and smoke. A lot of smoke. And a sound like a river: a whole army in flight."
+     },
+     "narracion_fin": {
+      "es": "Por la tarde, entre las ruinas de Chambois, un teniente polaco estrecha la mano de un mayor estadounidense. Alguien hace una foto. Los soldados de los dos ejércitos se miran, se ofrecen cigarrillos, intentan hablar por señas.\nEdward sale del Cromwell, se quita el casco y se da cuenta de que le tiemblan las piernas. Alrededor, el valle está lleno de vehículos quemados, de caballos muertos, de restos. El olor es tan fuerte que algunos vomitan.\nAl norte, en una colina boscosa, se oye un fuego continuo. Allí, en la cota 262, el resto de la división intenta tapar la última salida.",
+      "en": "In the afternoon, among the ruins of Chambois, a Polish lieutenant shakes hands with an American major. Someone takes a photograph. Soldiers of the two armies look at each other, offer cigarettes, try to talk in gestures.\nEdward climbs out of the Cromwell, takes off his helmet and realises his legs are shaking. All around, the valley is full of burnt-out vehicles, dead horses, wreckage. The smell is so strong some men are sick.\nTo the north, on a wooded hill, there is constant firing. There, on Hill 262, the rest of the division is trying to plug the last way out."
+     }
+    },
+    {
+     "mapa": "h_falaise",
+     "equipo": "B",
+     "naciones": {
+      "A": "alemania",
+      "B": "polonia_oeste"
+     },
+     "plantilla": "defensa",
+     "dificultad": "dificil",
+     "semilla": 44003,
+     "bots": 20,
+     "hora": "dia",
+     "clima": "despejado",
+     "nombre": {
+      "es": "La Maczuga",
+      "en": "The Maczuga"
+     },
+     "capitulo": {
+      "es": "Capítulo 3",
+      "en": "Chapter 3"
+     },
+     "briefing": {
+      "es": "Cota 262 Norte, junto a Mont-Ormel, 20 de agosto de 1944. Los polacos tienen la colina que el general Maczek llamó la Maczuga, la maza, sobre la única carretera de salida de la bolsa. Los alemanes atacan desde dentro y desde fuera. Defiende la cota, protege la poca munición que queda y abate a los atacantes. Los canadienses no llegarán hasta mañana.",
+      "en": "Hill 262 North, by Mont-Ormel, 20 August 1944. The Poles hold the hill General Maczek called the Maczuga, the mace, above the only road out of the pocket. The Germans attack from inside and from outside. Defend the hill, protect what little ammunition is left and cut down the attackers. The Canadians will not arrive until tomorrow."
+     },
+     "nombres_objetivos": [
+      null,
+      {
+       "es": "La última munición",
+       "en": "Our last ammunition"
+      },
+      null
+     ],
+     "narracion_inicio": {
+      "es": "Veinte de agosto. Desde lo alto de la cota 262, Witold Sikora ve la carretera de Chambois a Vimoutiers. Los polacos ya la llaman el Campo de los Perros. Está cubierta de camiones volcados, cañones abandonados, caballos muertos y hombres que no se mueven.\nEstán rodeados. Por un lado, desde dentro de la bolsa, suben los restos de varias divisiones alemanas que quieren escapar. Por el otro, desde fuera, ataca una división de las SS para abrirles paso. Los polacos están en medio, en una colina con forma de maza.\nDesde las nueve de la mañana no han parado los ataques. Un solo cañón enemigo ha destruido, uno tras otro, cinco Sherman de un escuadrón. Los heridos se amontonan en el puesto de socorro. Hay prisioneros alemanes en el pabellón de caza que llaman el castillito, y nadie sabe qué hacer con ellos.\nY la munición se acaba. Witold cuenta los proyectiles de su carro. Once. A su ametralladora le quedan dos cintas.\nPor la radio llega la voz del jefe de su regimiento: «Disparad solo cuando estéis seguros. No hay más.»\nSe oyen motores al otro lado del bosque. Witold carga un proyectil y espera.",
+      "en": "The twentieth of August. From the top of Hill 262, Witold Sikora can see the road from Chambois to Vimoutiers. The Poles already call it the Dog Field. It is covered in overturned lorries, abandoned guns, dead horses and men who do not move.\nThey are surrounded. On one side, from inside the pocket, come the remains of several German divisions trying to escape. On the other, from outside, an SS division attacks to open a way for them. The Poles are in the middle, on a hill shaped like a mace.\nThe attacks have not stopped since nine in the morning. A single enemy gun has knocked out five Shermans of one squadron, one after another. The wounded are piling up at the aid post. There are German prisoners in the hunting lodge they call the little castle, and nobody knows what to do with them.\nAnd the ammunition is running out. Witold counts the rounds in his tank. Eleven. His machine gun has two belts left.\nOver the radio comes his regimental commander's voice: “Fire only when you are sure. There is no more.”\nEngines can be heard beyond the wood. Witold loads a round and waits."
+     },
+     "narracion_fin": {
+      "es": "Por la noche, el jefe del regimiento reúne a los oficiales que quedan. Les dice, sin levantar la voz, que esa noche quizá mueran por Polonia y por la civilización. Nadie contesta.\nNo mueren todos. A la mañana siguiente rechazan el último ataque a pocos metros del puesto de socorro. Poco después del mediodía del veintiuno se oyen motores, y esta vez son amigos: los granaderos de la guardia canadiense. A las dos de la tarde llegan camiones con munición, agua y comida.\nLos zapadores canadienses ponen un cartel junto a la carretera. Dice, en inglés: «Un campo de batalla polaco». Witold lo lee dos veces. Luego se tumba en la hierba y duerme diez horas.",
+      "en": "That night the regimental commander gathers the officers who are left. He tells them, without raising his voice, that tonight they may die for Poland and for civilisation. Nobody answers.\nThey do not all die. Next morning they throw back the last attack a few metres from the aid post. Shortly after noon on the twenty-first engines are heard, and this time they are friends: the Canadian Grenadier Guards. At two in the afternoon lorries arrive with ammunition, water and food.\nThe Canadian engineers put up a sign by the road. It reads: “A Polish Battlefield”. Witold reads it twice. Then he lies down in the grass and sleeps for ten hours."
+     }
+    },
+    {
+     "mapa": "h_driel",
+     "equipo": "A",
+     "plantilla": "asalto",
+     "dificultad": "dificil",
+     "semilla": 44004,
+     "bots": 16,
+     "hora": "atardecer",
+     "clima": "niebla",
+     "nombre": {
+      "es": "Driel",
+      "en": "Driel"
+     },
+     "capitulo": {
+      "es": "Capítulo 4",
+      "en": "Chapter 4"
+     },
+     "briefing": {
+      "es": "Driel, 21 de septiembre de 1944. Con dos días de retraso por la niebla, la brigada de Sosabowski salta al sur del Rin para ayudar a los británicos cercados en Oosterbeek. Reúnete en la zona de salto, toma Driel y la rampa del transbordador de Heveadorp, llega al dique del Rin y aguanta en él. Desde las alturas de Westerbouwing os disparan.",
+      "en": "Driel, 21 September 1944. Two days late because of fog, Sosabowski's brigade jumps south of the Rhine to help the British surrounded at Oosterbeek. Rally at the drop zone, take Driel and the Heveadorp ferry ramp, reach the Rhine dyke and hold it. You are under fire from the Westerbouwing heights."
+     },
+     "narracion_inicio": {
+      "es": "Veintiuno de septiembre, cinco de la tarde. Dentro del avión, Jerzy Olszewski no oye más que los motores y el viento que entra por la puerta abierta. Lleva días esperando en el aeródromo por culpa de la niebla. Lleva años esperando en Escocia.\nIban a saltar sobre Polonia. Ahora, abajo, está Holanda: pólderes verdes, huertos de manzanos, diques rectos como reglas y, al norte, la cinta gris del Rin.\nLa luz roja. La luz verde. Jerzy salta.\nEl tirón del paracaídas le corta la respiración. Entonces oye los disparos: cañones antiaéreos, ametralladoras desde el otro lado del río. Las balas trazadoras suben despacio, como chispas de una hoguera. Un avión pasa ardiendo por encima de él.\nAterriza en un huerto, rueda entre manzanas caídas y se suelta el arnés. Alrededor, cientos de paracaidistas polacos se buscan en la penumbra, llamándose por el nombre de su compañía.\nAl otro lado del río, en Oosterbeek, los británicos llevan días cercados. Sosabowski tenía que cruzar por un transbordador. Nadie sabe todavía si el transbordador sigue allí.",
+      "en": "The twenty-first of September, five in the afternoon. Inside the aircraft Jerzy Olszewski can hear nothing but the engines and the wind through the open door. He has spent days waiting at the airfield because of the fog. He has spent years waiting in Scotland.\nThey were meant to jump into Poland. Now, below, is Holland: green polders, apple orchards, dykes as straight as rulers and, to the north, the grey ribbon of the Rhine.\nRed light. Green light. Jerzy jumps.\nThe jolt of the parachute knocks the breath out of him. Then he hears the firing: anti-aircraft guns, machine guns from across the river. The tracer climbs slowly, like sparks from a bonfire. An aircraft passes over him in flames.\nHe lands in an orchard, rolls among fallen apples and unclips his harness. All around, hundreds of Polish paratroopers search for each other in the dusk, calling out the names of their companies.\nAcross the river, at Oosterbeek, the British have been surrounded for days. Sosabowski was supposed to cross by a ferry. Nobody knows yet whether the ferry is still there."
+     },
+     "narracion_fin": {
+      "es": "El transbordador ya no está. La brigada se hace fuerte en Driel, entre los huertos, y los vecinos holandeses ayudan a curar a los heridos en sus casas.\nLas noches siguientes, los polacos intentan cruzar el Rin en botes, bajo las bengalas y el fuego de Westerbouwing. Unos doscientos llegan a la otra orilla y combaten junto a los británicos.\nEn la noche del veinticinco al veintiséis, los británicos se retiran de Oosterbeek, y los polacos cubren parte de la retirada. Jerzy ayuda a sacar del agua a soldados agotados que no saben nadar. No sabe cuántos. Muchos.",
+      "en": "The ferry is gone. The brigade digs in at Driel, among the orchards, and Dutch villagers help tend the wounded in their homes.\nOn the following nights the Poles try to cross the Rhine in boats, under the flares and the fire from Westerbouwing. Some two hundred reach the far bank and fight alongside the British.\nOn the night of the twenty-fifth to the twenty-sixth the British withdraw from Oosterbeek, and the Poles cover part of the withdrawal. Jerzy helps pull exhausted soldiers who cannot swim out of the water. He does not know how many. Many."
+     }
+    },
+    {
+     "mapa": "h_breda",
+     "equipo": "A",
+     "plantilla": "contrafrancotirador",
+     "dificultad": "normal",
+     "semilla": 44005,
+     "bots": 16,
+     "hora": "dia",
+     "clima": "despejado",
+     "nombre": {
+      "es": "Breda sin artillería",
+      "en": "Breda Without Artillery"
+     },
+     "capitulo": {
+      "es": "Capítulo 5",
+      "en": "Chapter 5"
+     },
+     "briefing": {
+      "es": "Breda, 29 de octubre de 1944. El general Maczek ha decidido atacar sin preparación artillera, para no matar a los vecinos ni destruir el casco antiguo. Tiradores alemanes esperan en los tejados y los campanarios: encuéntralos por el sonido de sus disparos, neutralízalos y toma Molenschot. No dispares contra las casas sin motivo.",
+      "en": "Breda, 29 October 1944. General Maczek has decided to attack without an artillery bombardment, so as not to kill the townspeople or destroy the old town. German marksmen are waiting on the rooftops and in the church towers: find them by the sound of their shots, take them out and capture Molenschot. Don't fire into the houses without reason."
+     },
+     "narracion_inicio": {
+      "es": "Veintinueve de octubre. Una mañana gris de otoño. Witold Sikora camina delante de su Sherman, por una calle de casas de ladrillo con ventanas grandes y cortinas de encaje.\nLa orden ha sorprendido a todos. Esta vez no habrá bombardeo previo: ni artillería ni aviones. El general no quiere que Breda acabe convertida en escombros, como tantas ciudades de Normandía. Los polacos entrarán despacio, casa por casa.\nEso tiene un precio. Los alemanes que se han quedado disparan desde los tejados, los campanarios, las buhardillas. Un disparo seco, y un soldado polaco cae en mitad de la calle. Luego, silencio. ¿De dónde ha venido?\nWitold levanta la mano y la sección se detiene. Escucha. El eco rebota en las fachadas, pero el segundo disparo le da la dirección: arriba, a la izquierda, una ventana de un tercer piso.\nDetrás de una cortina de la casa de enfrente, una niña lo mira con los ojos muy abiertos. Witold se lleva un dedo a los labios. Ella asiente y desaparece.",
+      "en": "The twenty-ninth of October. A grey autumn morning. Witold Sikora walks ahead of his Sherman along a street of brick houses with big windows and lace curtains.\nThe order surprised everyone. This time there will be no preliminary bombardment: no artillery, no aircraft. The general does not want Breda turned into rubble like so many towns in Normandy. The Poles will go in slowly, house by house.\nThat has a price. The Germans who have stayed behind fire from rooftops, church towers, attics. A sharp shot, and a Polish soldier falls in the middle of the street. Then silence. Where did it come from?\nWitold raises his hand and the section stops. He listens. The echo bounces off the façades, but the second shot gives him the direction: up and to the left, a third-floor window.\nBehind a curtain in the house opposite, a little girl stares at him with wide eyes. Witold puts a finger to his lips. She nods and disappears."
+     },
+     "narracion_fin": {
+      "es": "Ese día, los alemanes se retiran para no quedar cercados. Breda está libre, casi intacta. Las campanas empiezan a sonar una tras otra, y la gente sale a la calle con banderas naranjas escondidas desde hacía más de cuatro años.\nAl día siguiente, la división desfila por la ciudad. Las mujeres besan a los tanquistas, y los niños se suben a los Sherman. Alguien escribe en una pared, en un polaco aprendido deprisa: «Dziękujemy». Gracias.\nBreda dará a los soldados de la división la ciudadanía de honor. Witold no lo sabe aún. Solo sabe que, por una vez, han ganado sin destruir.",
+      "en": "That day the Germans pull out to avoid being surrounded. Breda is free, almost untouched. The bells start ringing one after another, and people pour into the streets with orange flags they have kept hidden for more than four years.\nThe next day the division parades through the town. Women kiss the tank crews and children climb onto the Shermans. Someone writes on a wall, in hastily learned Polish: “Dziękujemy”. Thank you.\nBreda will make the division's soldiers honorary citizens. Witold does not know that yet. He only knows that, for once, they have won without destroying."
+     }
+    }
+   ]
+  },
+  {
+   "id": "pl_lenino_berlin",
+   "orden": 26,
+   "guerra": "segunda_guerra",
+   "nacion": "polonia_este",
+   "nombre": {
+    "es": "De Lenino a Berlín",
+    "en": "From Lenino to Berlin"
+   },
+   "descripcion": {
+    "es": "De 1943 a 1945 con el 1.er Ejército polaco, formado en la Unión Soviética con armas soviéticas y con soldados polacos deportados al este. Lenino, Kołobrzeg, el Oder y Berlín, contados desde los hombres y las mujeres que combatieron, sin ocultar quién mandaba.",
+    "en": "From 1943 to 1945 with the Polish 1st Army, formed in the Soviet Union with Soviet weapons and Polish soldiers who had been deported to the east. Lenino, Kołobrzeg, the Oder and Berlin, told through the men and women who fought, without hiding who was in charge."
+   },
+   "personajes": [
+    {
+     "id": "pawlowski",
+     "nombre": "Soldado Bronisław Pawłowski",
+     "descripcion": {
+      "es": "Campesino de cerca de Grodno, deportado con su familia a Kazajistán en 1940. Llegó tarde al ejército de Anders, cuando ya se había ido a Irán. En 1943 se alistó en la 1.ª División Kościuszko, en Sielce, junto al río Oka.",
+      "en": "A farmer from near Grodno, deported with his family to Kazakhstan in 1940. He reached Anders' army too late, after it had left for Iran. In 1943 he enlisted in the 1st Kościuszko Division at Sielce, on the river Oka."
+     }
+    },
+    {
+     "id": "stepien",
+     "nombre": "Cabo Helena Stępień",
+     "descripcion": {
+      "es": "Soldado del batallón femenino Emilia Plater y sanitaria. Antes de la guerra era maestra de escuela en Volinia. Lleva siempre un libro en el macuto, aunque hace meses que no tiene tiempo de abrirlo.",
+      "en": "A soldier of the Emilia Plater women's battalion, serving as a medic. Before the war she was a schoolteacher in Volhynia. She always carries a book in her pack, though she has had no time to open it for months."
+     }
+    },
+    {
+     "id": "bielecki",
+     "nombre": "Teniente Konstanty Bielecki",
+     "descripcion": {
+      "es": "Oficial del Ejército Rojo de origen polaco, destinado a la división como tantos otros. Habla polaco con acento ruso, y algunos soldados desconfían de él. Él lo sabe, y procura no pedirles nada que no haga primero.",
+      "en": "A Red Army officer of Polish descent, posted to the division like so many others. He speaks Polish with a Russian accent, and some soldiers distrust him. He knows it, and makes a point of never asking them to do anything he will not do first."
+     }
+    }
+   ],
+   "prologo": {
+    "es": "Primavera de mil novecientos cuarenta y tres. En los pueblos de Kazajistán y de Siberia quedan todavía muchísimos polacos deportados. El ejército de Anders se marchó a Irán el año anterior, y la mayoría no llegó a tiempo de irse con él.\nEn abril se descubren en el bosque de Katyn las fosas de miles de oficiales polacos. El gobierno polaco de Londres pide una investigación, y Stalin rompe relaciones con él. Poco después anuncia la creación de una nueva división polaca en la Unión Soviética: la 1.ª División de Infantería Tadeusz Kościuszko.\nSu campamento está en Sielce, junto al río Oka. Su general es Zygmunt Berling, un oficial polaco que se quedó en la Unión Soviética cuando se fue Anders. Muchos de los mandos son oficiales soviéticos. Detrás de la división hay comisarios políticos y un proyecto: una Polonia de posguerra a la medida de Moscú.\nPero los soldados son polacos. Campesinos de las tierras del este, deportados, presos, hijos de familias que lo perdieron todo. Para Bronisław Pawłowski, el uniforme significa comida, botas y, sobre todo, el camino de vuelta a casa.\nEn Sielce se forma también un batallón de mujeres, el Emilia Plater. Helena Stępień jura bandera allí, con la gorra polaca de cuatro picos y un águila sin corona.\nEn verano, la división marcha hacia el frente, hacia Bielorrusia. La primera batalla está cerca.",
+    "en": "Spring, nineteen forty-three. In the villages of Kazakhstan and Siberia there are still a great many deported Poles. Anders' army left for Iran the year before, and most of them did not get there in time to go with it.\nIn April the graves of thousands of Polish officers are found in the Katyn forest. The Polish government in London asks for an investigation, and Stalin breaks off relations with it. Shortly afterwards he announces a new Polish division in the Soviet Union: the 1st Tadeusz Kościuszko Infantry Division.\nIts camp is at Sielce, on the river Oka. Its general is Zygmunt Berling, a Polish officer who stayed in the Soviet Union when Anders left. Many of its commanders are Soviet officers. Behind the division stand political commissars and a plan: a post-war Poland made to Moscow's measure.\nBut the soldiers are Polish. Farmers from the eastern lands, deportees, prisoners, sons of families that lost everything. For Bronisław Pawłowski the uniform means food, boots and, above all, the road home.\nAt Sielce a women's battalion is also formed, the Emilia Plater. Helena Stępień takes her oath there, in the four-cornered Polish cap with an eagle without a crown.\nIn summer the division marches towards the front, towards Belarus. The first battle is close."
+   },
+   "epilogo": {
+    "es": "El dos de mayo de mil novecientos cuarenta y cinco, Berlín capitula. Esa mañana, unos artilleros de la 1.ª División polaca han subido a lo alto de la Columna de la Victoria, en el Tiergarten, y han atado una bandera blanca y roja junto a la estatua. Durante años, en la Polonia de posguerra, se hablará mucho más de las banderas soviéticas que de esta. Hoy, el dos de mayo es en Polonia el Día de la Bandera.\nMenos de trece mil soldados polacos han combatido en las calles de Berlín. Casi dos mil, caídos en el Oder y en Berlín, descansan en el cementerio de Stare Łysogórki.\nBronisław Pawłowski vuelve a casa, pero su aldea ya no está en Polonia: la frontera se ha movido hacia el oeste. Lo instalan con su familia en una ciudad de la costa del Báltico que hasta hace poco era alemana.\nHelena Stępień vuelve a ser maestra. Sus alumnos vienen de todas partes, como ella.\nEl teniente Konstanty Bielecki regresa al Ejército Rojo. Antes de irse le regala a Bronisław su reloj. No se volverán a ver.\nEn la Polonia comunista, las batallas de este ejército se convierten en leyenda oficial, y el día de Lenino, en la fiesta del ejército. Después de mil novecientos ochenta y nueve casi se olvidan. Ni una cosa ni la otra hace justicia a quienes las lucharon: soldados polacos que, con armas soviéticas y bajo un mando ajeno, hicieron el camino más largo para volver a casa.",
+    "en": "On the second of May, nineteen forty-five, Berlin capitulates. That morning some gunners of the Polish 1st Division have climbed to the top of the Victory Column in the Tiergarten and tied a white and red flag beside the statue. For years, in post-war Poland, much more will be said about the Soviet flags than about this one. Today the second of May is Flag Day in Poland.\nFewer than thirteen thousand Polish soldiers fought in the streets of Berlin. Nearly two thousand, fallen on the Oder and in Berlin, lie in the cemetery at Stare Łysogórki.\nBronisław Pawłowski goes home, but his village is no longer in Poland: the border has moved west. He and his family are settled in a Baltic coastal town that was German until recently.\nHelena Stępień becomes a teacher again. Her pupils come from everywhere, as she does.\nLieutenant Konstanty Bielecki returns to the Red Army. Before he leaves he gives Bronisław his watch. They will never meet again.\nIn communist Poland the battles of this army become official legend, and Lenino day becomes Army Day. After nineteen eighty-nine they are almost forgotten. Neither does justice to the people who fought them: Polish soldiers who, with Soviet weapons and under someone else's command, took the longest road home."
+   },
+   "misiones": [
+    {
+     "mapa": "h_lenino",
+     "equipo": "A",
+     "plantilla": "asalto",
+     "dificultad": "normal",
+     "semilla": 45001,
+     "bots": 18,
+     "hora": "dia",
+     "clima": "niebla",
+     "nombre": {
+      "es": "El Miereja",
+      "en": "The Miereja"
+     },
+     "capitulo": {
+      "es": "Capítulo 1",
+      "en": "Chapter 1"
+     },
+     "briefing": {
+      "es": "Lenino, Bielorrusia, 12 de octubre de 1943. Primer combate de la 1.ª División Kościuszko, contra la 337.ª División de Infantería alemana. Cruza con la niebla el valle pantanoso del Miereja, toma Trygubowa y Połzuchy y aguanta allí el contraataque alemán, que llegará con apoyo aéreo hacia las dos de la tarde.",
+      "en": "Lenino, Belarus, 12 October 1943. The first battle of the 1st Kościuszko Division, against the German 337th Infantry Division. Cross the marshy Miereja valley under cover of the fog, take Trygubowa and Połzuchy and hold there against the German counter-attack, which will come with air support at around two in the afternoon."
+     },
+     "narracion_inicio": {
+      "es": "Doce de octubre de mil novecientos cuarenta y tres. La niebla es tan espesa que Bronisław Pawłowski no ve al hombre que tiene a tres pasos. Solo lo oye: el tintineo de una cantimplora, una tos, alguien que reza en voz baja.\nAl amanecer, un batallón ha salido a tantear las líneas alemanas. Ha vuelto la mitad. El mayor que lo mandaba lo ha dicho sin rodeos: la mitad de su batallón ya no existe.\nAhora la artillería tiene que abrir paso. Pero la niebla la ha retrasado una hora, y cuando por fin empieza, con el aullido de los lanzacohetes, dura menos de lo previsto. Los alemanes, refugiados en sus búnkeres, vuelven a sus ametralladoras antes de que lleguen los polacos.\nDelante está el Miereja, un río pequeño en un valle de barro y juncos. Detrás, las aldeas de Trygubowa y Połzuchy, y la colina fortificada.\nEl teniente Bielecki se pone delante de la sección. «Detrás de mí. Y no os paréis en el barro.»\nA las diez, la orden. Bronisław se levanta con el fusil en las manos y corre hacia la niebla. Desde la otra orilla, las ametralladoras empiezan a cantar.",
+      "en": "The twelfth of October, nineteen forty-three. The fog is so thick that Bronisław Pawłowski cannot see the man three paces away. He can only hear him: the clink of a canteen, a cough, someone praying under his breath.\nAt dawn a battalion went out to probe the German lines. Half of it came back. The major in command put it bluntly: half his battalion no longer exists.\nNow the artillery has to clear the way. But the fog has delayed it by an hour, and when it finally starts, with the howl of the rocket launchers, it is shorter than planned. The Germans, sheltering in their bunkers, are back at their machine guns before the Poles arrive.\nAhead is the Miereja, a small river in a valley of mud and reeds. Beyond it, the villages of Trygubowa and Połzuchy, and the fortified hill.\nLieutenant Bielecki steps in front of the section. “Behind me. And don't stop in the mud.”\nAt ten, the order. Bronisław gets up with his rifle in his hands and runs into the fog. From the far bank the machine guns begin to sing."
+     },
+     "narracion_fin": {
+      "es": "Trygubowa cae hacia mediodía. Połzuchy se toma, se pierde y se vuelve a tomar. Los carros se atascan en el barro del Miereja. A las dos llegan los aviones alemanes, y la línea polaca retrocede.\nAl día siguiente vuelven a atacar. Por la tarde llega por fin la orden de retirada. La división ha perdido casi tres mil hombres en dos días, una cuarta parte de su fuerza.\nEn la retaguardia, Helena Stępień cuenta los heridos que llegan en carros de caballos. Le dicen que una compañera del batallón, Aniela Krzywoń, ha muerto al intentar sacar a heridos y papeles de un camión en llamas. Helena no la conocía bien. Esa noche escribe su nombre en la primera página de su libro.",
+      "en": "Trygubowa falls around midday. Połzuchy is taken, lost and taken again. The tanks bog down in the Miereja mud. At two the German aircraft arrive, and the Polish line falls back.\nThe next day they attack again. In the afternoon the order to withdraw finally comes. The division has lost nearly three thousand men in two days, a quarter of its strength.\nIn the rear, Helena Stępień counts the wounded arriving in horse carts. She is told that a woman from the battalion, Aniela Krzywoń, has died trying to pull wounded men and papers out of a burning lorry. Helena did not know her well. That night she writes her name on the first page of her book."
+     }
+    },
+    {
+     "mapa": "h_kolobrzeg",
+     "equipo": "A",
+     "plantilla": "cazacarros",
+     "dificultad": "normal",
+     "semilla": 45002,
+     "bots": 18,
+     "hora": "dia",
+     "clima": "despejado",
+     "nombre": {
+      "es": "Los cuarteles y la estación",
+      "en": "The Barracks and the Station"
+     },
+     "capitulo": {
+      "es": "Capítulo 2",
+      "en": "Chapter 2"
+     },
+     "briefing": {
+      "es": "Kołobrzeg, marzo de 1945. El 1.er Ejército polaco asedia la fortaleza de Kolberg, defendida por miles de hombres con cañones de asalto, artillería costera y un tren blindado. Con el apoyo de los carros pesados, destruye los blindados enemigos y toma la estación, donde se esconde el tren blindado.",
+      "en": "Kołobrzeg, March 1945. The Polish 1st Army is besieging the fortress of Kolberg, held by thousands of men with assault guns, coastal artillery and an armoured train. With the heavy tanks in support, destroy the enemy armour and take the station, where the armoured train is hiding."
+     },
+     "narracion_inicio": {
+      "es": "Marzo de mil novecientos cuarenta y cinco. Un viento helado llega del Báltico con olor a sal y a humo. Bronisław Pawłowski no había visto el mar en su vida. Ahora lo oye detrás de los tejados: un rumor grave y constante que no se parece a nada.\nKołobrzeg, Kolberg para los alemanes, es una ciudad de ladrillo rojo con una gran iglesia gótica, un puerto y una playa de balneario. Está llena de refugiados que esperan barcos. Y la han declarado fortaleza: hay que tomarla casa por casa.\nHan caído los cuarteles del anillo exterior. Ahora el camino sigue hacia la estación. Allí, dicen, hay un tren blindado alemán que dispara desde la vía y se esconde entre los vagones.\nDetrás de Bronisław, un carro pesado IS-2 hace temblar los adoquines. Cuando dispara, se rompen los cristales de toda la calle.\nEl teniente Bielecki señala una esquina con el subfusil. «Primero los cañones de asalto. Después el tren. Los carros solos no pueden: en los sótanos los esperan con lanzagranadas. Vosotros sois sus ojos.»",
+      "en": "March, nineteen forty-five. An icy wind blows in from the Baltic, smelling of salt and smoke. Bronisław Pawłowski had never seen the sea in his life. Now he hears it behind the rooftops: a deep, constant murmur like nothing else.\nKołobrzeg, Kolberg to the Germans, is a red-brick town with a great Gothic church, a harbour and a seaside beach. It is full of refugees waiting for ships. And it has been declared a fortress: it must be taken house by house.\nThe barracks of the outer ring have fallen. Now the way leads on to the station. There, they say, is a German armoured train that fires from the tracks and hides among the wagons.\nBehind Bronisław an IS-2 heavy tank makes the cobbles shake. When it fires, every window in the street shatters.\nLieutenant Bielecki points at a corner with his submachine gun. “The assault guns first. Then the train. The tanks can't do it alone: there are men with rocket launchers waiting in the cellars. You are their eyes.”"
+     },
+     "narracion_fin": {
+      "es": "La estación cae entre nubes de vapor y de humo. El tren blindado queda destrozado junto a la vía, con las placas de acero abiertas como una lata.\nPero la ciudad no se rinde. Los polacos piden la rendición, y el comandante alemán la rechaza. Por mar siguen saliendo barcos que se llevan a civiles y soldados.\nEsa noche, Bronisław duerme en un sótano junto a una familia alemana que no se ha ido. Una anciana le ofrece pan. Él le da azúcar. Ninguno de los dos dice nada.",
+      "en": "The station falls amid clouds of steam and smoke. The armoured train lies wrecked beside the tracks, its steel plates split open like a tin.\nBut the town does not surrender. The Poles call for its surrender, and the German commander refuses. Ships keep leaving by sea, carrying civilians and soldiers.\nThat night Bronisław sleeps in a cellar with a German family who have not left. An old woman offers him bread. He gives her sugar. Neither of them says a word."
+     }
+    },
+    {
+     "mapa": "h_kolobrzeg",
+     "equipo": "A",
+     "plantilla": "sabotaje",
+     "dificultad": "dificil",
+     "semilla": 45003,
+     "bots": 20,
+     "hora": "noche",
+     "clima": "despejado",
+     "nombre": {
+      "es": "Las bodas con el mar",
+      "en": "The Wedding to the Sea"
+     },
+     "capitulo": {
+      "es": "Capítulo 3",
+      "en": "Chapter 3"
+     },
+     "briefing": {
+      "es": "Kołobrzeg, noche del 17 al 18 de marzo de 1945. Asalto final. Los últimos defensores se han encerrado en el puerto y en el fuerte junto al faro mientras zarpan los últimos barcos. Avanza por la calle Trzebiatowska, destruye los cañones del fuerte del faro y vuelve a tus líneas.",
+      "en": "Kołobrzeg, the night of 17 to 18 March 1945. The final assault. The last defenders have shut themselves into the harbour and the fort by the lighthouse while the last ships sail. Push along Trzebiatowska Street, destroy the guns of the lighthouse fort and get back to your lines."
+     },
+     "nombres_objetivos": [
+      null,
+      {
+       "es": "Los cañones del fuerte del faro",
+       "en": "The guns of the lighthouse fort"
+      },
+      null
+     ],
+     "narracion_inicio": {
+      "es": "Noche del diecisiete de marzo. La ciudad casi no existe. La gran iglesia ha perdido el tejado, y del casco viejo solo quedan fachadas con las ventanas vacías, como caras sin ojos.\nBronisław avanza pegado a la pared con su pelotón. Cada pocos minutos sube una bengala y todo se vuelve blanco: los escombros, los cables caídos, la nieve sucia. Luego, otra vez la oscuridad.\nPor delante, en el puerto, se oyen motores de barco y sirenas. Los alemanes se marchan por mar, y unos pocos miles se han quedado para cubrirlos. Desde el fuerte junto al faro, sus cañones barren las calles que bajan al agua.\nHelena Stępień va con ellos esta noche, con la bolsa de sanitaria al hombro. Bronisław la oye respirar a su espalda, rápida, entrecortada.\n«Cuando caiga el fuerte, se acabó», dice en voz baja el teniente Bielecki. «Después, el mar.»\nBronisław piensa en esa palabra. El mar. Su padre nunca lo vio. Su abuelo tampoco. Polonia tuvo un trocito de costa durante unos veinte años y lo perdió en septiembre de mil novecientos treinta y nueve.",
+      "en": "The night of the seventeenth of March. The town barely exists. The great church has lost its roof, and of the old town only façades remain, their windows empty like faces without eyes.\nBronisław moves along a wall with his platoon. Every few minutes a flare goes up and everything turns white: the rubble, the fallen cables, the dirty snow. Then darkness again.\nAhead, in the harbour, ship engines and sirens can be heard. The Germans are leaving by sea, and a few thousand have stayed behind to cover them. From the fort by the lighthouse their guns sweep the streets that run down to the water.\nHelena Stępień is with them tonight, her medic's bag on her shoulder. Bronisław hears her breathing behind him, quick and ragged.\n“When the fort falls, it's over,” Lieutenant Bielecki says quietly. “After that, the sea.”\nBronisław thinks about that word. The sea. His father never saw it. Nor did his grandfather. Poland had a little strip of coast for some twenty years and lost it in September nineteen thirty-nine."
+     },
+     "narracion_fin": {
+      "es": "El dieciocho de marzo, la ciudad cae. Por la tarde, en la playa, los soldados forman frente a las olas grises. Un cabo del 7.º Regimiento, un campesino de cuarenta y tres años llamado Franciszek Niewidziajło, da un paso al frente. Lee un juramento que ha escrito él mismo: que nunca abandonarán el mar. Después arroja un anillo al agua.\nLo llaman las bodas de Polonia con el mar, como la que celebró el general Haller en Puck en mil novecientos veinte.\nBronisław se moja las botas en la orilla. El agua está helada. Helena, a su lado, se ríe por primera vez en meses.",
+      "en": "On the eighteenth of March the town falls. In the afternoon, on the beach, the soldiers form up facing the grey waves. A corporal of the 7th Regiment, a forty-three-year-old farmer named Franciszek Niewidziajło, steps forward. He reads an oath he has written himself: that they will never abandon the sea. Then he throws a ring into the water.\nThey call it Poland's wedding to the sea, like the one General Haller held at Puck in nineteen twenty.\nBronisław wets his boots at the water's edge. The sea is freezing. Helena, beside him, laughs for the first time in months."
+     }
+    },
+    {
+     "mapa": "h_siekierki",
+     "equipo": "A",
+     "plantilla": "desembarco",
+     "dificultad": "dificil",
+     "semilla": 45004,
+     "bots": 20,
+     "hora": "noche",
+     "clima": "niebla",
+     "nombre": {
+      "es": "Siekierki",
+      "en": "Siekierki"
+     },
+     "capitulo": {
+      "es": "Capítulo 4",
+      "en": "Chapter 4"
+     },
+     "briefing": {
+      "es": "El Oder, 16 de abril de 1945. Empieza la operación de Berlín. Más al sur, el Ejército Rojo asalta las colinas de Seelow; aquí, en el norte de la misma ofensiva, la 1.ª División polaca es la primera en cruzar el río desde Siekierki. Toma la orilla oeste, destruye la batería alemana del dique y llega a las praderas inundadas que llevan al Alte Oder.",
+      "en": "The Oder, 16 April 1945. The Berlin operation begins. Further south the Red Army is storming the Seelow Heights; here, on the northern flank of the same offensive, the Polish 1st Division is the first to cross the river from Siekierki. Take the west bank, destroy the German battery on the dyke and reach the flooded meadows leading to the Alte Oder."
+     },
+     "narracion_inicio": {
+      "es": "Dieciséis de abril, hacia las cuatro de la mañana. La orilla del Oder está a oscuras, y el río suena ancho y lento, lleno de remolinos. Entonces empieza la artillería. Miles de cañones, de norte a sur, todos a la vez. El cielo se vuelve rojo, y el agua refleja el fuego como si el río ardiera.\nBronisław Pawłowski está agachado en una barca de madera con otros diez hombres. Le tiemblan las manos, y no es de frío. Los zapadores empujan la barca al agua y empiezan a remar.\nA mitad del río, las ametralladoras alemanas abren fuego desde el dique de la otra orilla. Las balas levantan columnas de agua alrededor. Una barca de al lado se da la vuelta. Se oyen gritos, y luego ya no se oyen.\nMuy al sur, a lo lejos, retumba el ataque contra las colinas de Seelow. Aquí, en Siekierki, los polacos tienen su propia guerra.\nLa barca toca fondo. Bronisław salta al agua helada, hasta las rodillas, y corre hacia el dique. El teniente Bielecki ya está arriba, gritando. «Naprzód! ¡Adelante!»",
+      "en": "The sixteenth of April, around four in the morning. The bank of the Oder is dark, and the river sounds wide and slow, full of eddies. Then the artillery begins. Thousands of guns, from north to south, all at once. The sky turns red, and the water reflects the fire as if the river were burning.\nBronisław Pawłowski crouches in a wooden boat with ten other men. His hands are shaking, and not from the cold. The sappers push the boat into the water and start rowing.\nHalfway across, German machine guns open up from the dyke on the far bank. Bullets throw up columns of water all around. A boat alongside capsizes. There are screams, and then there are not.\nFar to the south the attack on the Seelow Heights rumbles in the distance. Here at Siekierki the Poles have their own war.\nThe boat grounds. Bronisław jumps into icy water up to his knees and runs for the dyke. Lieutenant Bielecki is already up there, shouting. “Naprzód! Forward!”"
+     },
+     "narracion_fin": {
+      "es": "Los combates junto al Oder duran hasta el veinte de abril. Los zapadores tienden un puente de pontones en Gozdowice, y por él cruzan los carros y los cañones. La división avanza entre las praderas inundadas y el viejo brazo del río, el Alte Oder.\nEn esos días mueren casi dos mil soldados polacos. Los enterrarán en Stare Łysogórki, en la orilla que dejaron atrás.\nEntonces llega una orden nueva. El resto del ejército seguirá hacia el oeste, hacia el Elba. La 1.ª División no. La 1.ª División va a Berlín.",
+      "en": "The fighting along the Oder lasts until the twentieth of April. The sappers lay a pontoon bridge at Gozdowice, and the tanks and guns cross over it. The division pushes on between the flooded meadows and the old arm of the river, the Alte Oder.\nIn those days nearly two thousand Polish soldiers die. They will be buried at Stare Łysogórki, on the bank they left behind.\nThen a new order arrives. The rest of the army will carry on west, towards the Elbe. Not the 1st Division. The 1st Division is going to Berlin."
+     },
+     "nombres_objetivos": [
+      null,
+      {
+       "es": "La batería alemana del dique",
+       "en": "The German battery on the dyke"
+      },
+      null
+     ]
+    },
+    {
+     "mapa": "h_berlin_charlottenburg",
+     "equipo": "A",
+     "aliados": {
+      "A": [
+       {
+        "nacion": "urss",
+        "proporcion": 0.3
+       }
+      ]
+     },
+     "plantilla": "asalto",
+     "dificultad": "dificil",
+     "semilla": 45005,
+     "bots": 24,
+     "hora": "dia",
+     "clima": "despejado",
+     "nombre": {
+      "es": "La bandera del ángel",
+      "en": "The Angel's Flag"
+     },
+     "capitulo": {
+      "es": "Capítulo 5",
+      "en": "Chapter 5"
+     },
+     "briefing": {
+      "es": "Berlín, del 30 de abril al 2 de mayo de 1945. La 1.ª División polaca combate en Charlottenburg junto a los carros soviéticos, que sin infantería caen ante los lanzagranadas. Toma la Ópera Alemana y la Bismarckstraße, asalta la Escuela Politécnica, uno de los reductos más fuertes del camino al centro, y aguanta en ella.",
+      "en": "Berlin, 30 April to 2 May 1945. The Polish 1st Division fights in Charlottenburg alongside the Soviet tanks, which without infantry fall prey to the rocket launchers. Take the German Opera and the Bismarckstraße, storm the Technical University, one of the strongest positions on the road to the centre, and hold it."
+     },
+     "narracion_inicio": {
+      "es": "Treinta de abril, por la tarde. Berlín suena como una fábrica que se derrumba. Explosiones lejanas, motores, el crujido de los cristales bajo las botas y, por encima de todo, un humo espeso que tapa el sol de primavera.\nLos grupos de asalto del 3.er Regimiento polaco han entrado en Charlottenburg. Bronisław Pawłowski avanza pegado a un carro soviético por la Bismarckstraße, una avenida ancha de árboles quemados y barricadas de adoquines. Su trabajo es sencillo y terrible: encontrar en los sótanos y en las ventanas a los que esperan con lanzagranadas antes de que disparen contra el carro.\nBronisław tiene veintidós años. Algunos de los que disparan desde los sótanos no tienen ni quince.\nDelante está la Escuela Politécnica, un edificio enorme de ladrillo y piedra convertido en fortaleza. Desde sus ventanas disparan ametralladoras, y desde un parque cercano, cañones antiaéreos en tiro directo.\nHelena Stępień ha montado un puesto de socorro en el portal de una casa. Cuando Bronisław pasa a su lado, ella le pone algo en la mano: un trozo de tela blanca y roja.\n«Para cuando lleguéis», le dice. Bronisław la guarda en el bolsillo del pecho, junto a la foto de su madre.",
+      "en": "The thirtieth of April, afternoon. Berlin sounds like a factory collapsing. Distant explosions, engines, the crunch of glass under boots and, over everything, thick smoke blotting out the spring sun.\nThe assault groups of the Polish 3rd Regiment have entered Charlottenburg. Bronisław Pawłowski moves up the Bismarckstraße hugging a Soviet tank, along a wide avenue of burnt trees and cobblestone barricades. His job is simple and terrible: to find the men waiting in the cellars and windows with rocket launchers before they can fire at the tank.\nBronisław is twenty-two. Some of those firing from the cellars are not even fifteen.\nAhead is the Technical University, a huge building of brick and stone turned into a fortress. Machine guns fire from its windows, and from a nearby park anti-aircraft guns fire over open sights.\nHelena Stępień has set up an aid post in a doorway. As Bronisław passes, she presses something into his hand: a scrap of white and red cloth.\n“For when you get there,” she says. Bronisław puts it in his breast pocket, next to the photo of his mother."
+     },
+     "narracion_fin": {
+      "es": "La Escuela Politécnica cae el dos de mayo. Bronisław sube al último piso por una escalera llena de casquillos y ata el trozo de tela de Helena a la barandilla de una ventana rota.\nDesde allí lo ve. A lo lejos, en el centro del Tiergarten, en lo alto de la Columna de la Victoria, unas figuras diminutas trepan hasta la estatua. Son artilleros de su división. Cuelgan una bandera blanca y roja, y el viento la despliega despacio.\nEse día, Berlín se rinde. El silencio es tan raro que a Bronisław le duelen los oídos. Se sienta en el suelo, saca la foto de su madre y la mira mucho rato. Ha llegado a Berlín. Ahora, por fin, puede empezar a volver a casa.",
+      "en": "The Technical University falls on the second of May. Bronisław climbs to the top floor up a staircase littered with cartridge cases and ties Helena's scrap of cloth to the railing of a broken window.\nFrom there he sees it. Far off, in the middle of the Tiergarten, on top of the Victory Column, tiny figures are climbing up to the statue. They are gunners from his division. They hang a white and red flag, and the wind slowly unfurls it.\nThat day Berlin surrenders. The silence is so strange that it hurts Bronisław's ears. He sits on the floor, takes out the photo of his mother and looks at it for a long time. He has reached Berlin. Now, at last, he can start the journey home."
+     }
+    }
+   ]
+  }
+ ]
+}

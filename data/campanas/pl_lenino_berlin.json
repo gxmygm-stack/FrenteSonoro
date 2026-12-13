@@ -1,0 +1,682 @@
+{
+ "formato": 1,
+ "id": "pl_lenino_berlin",
+ "orden": 26,
+ "guerra": "segunda_guerra",
+ "nacion": "polonia_este",
+ "nombre": {
+  "es": "De Lenino a Berlín",
+  "en": "From Lenino to Berlin",
+  "zh": "从列尼诺到柏林"
+ },
+ "descripcion": {
+  "es": "De 1943 a 1945 con el 1.er Ejército polaco, formado en la Unión Soviética con armas soviéticas y con soldados polacos deportados al este. Lenino, Kołobrzeg, el Oder y Berlín, contados desde los hombres y las mujeres que combatieron, sin ocultar quién mandaba.",
+  "en": "From 1943 to 1945 with the Polish 1st Army, formed in the Soviet Union with Soviet weapons and Polish soldiers who had been deported to the east. Lenino, Kołobrzeg, the Oder and Berlin, told through the men and women who fought, without hiding who was in charge.",
+  "zh": "1943年至1945年，跟随波兰第一集团军作战。这支军队在苏联组建，用的是苏联武器，士兵是被流放到东方的波兰人。列尼诺、科沃布热格、奥得河和柏林，从参战的男男女女的角度讲述，也不回避是谁在指挥。"
+ },
+ "personajes": [
+  {
+   "id": "pawlowski",
+   "nombre": "Soldado Bronisław Pawłowski",
+   "descripcion": {
+    "es": "Campesino de cerca de Grodno, deportado con su familia a Kazajistán en 1940. Llegó tarde al ejército de Anders, cuando ya se había ido a Irán. En 1943 se alistó en la 1.ª División Kościuszko, en Sielce, junto al río Oka.",
+    "en": "A farmer from near Grodno, deported with his family to Kazakhstan in 1940. He reached Anders' army too late, after it had left for Iran. In 1943 he enlisted in the 1st Kościuszko Division at Sielce, on the river Oka.",
+    "zh": "格罗德诺附近的农民，1940年和家人一起被流放到哈萨克斯坦。他赶到安德斯的军队时已经晚了，那支军队已经去了伊朗。1943年，他在奥卡河畔的谢尔采加入了柯斯丘什科第1步兵师。"
+   }
+  },
+  {
+   "id": "stepien",
+   "nombre": "Cabo Helena Stępień",
+   "descripcion": {
+    "es": "Soldado del batallón femenino Emilia Plater y sanitaria. Antes de la guerra era maestra de escuela en Volinia. Lleva siempre un libro en el macuto, aunque hace meses que no tiene tiempo de abrirlo.",
+    "en": "A soldier of the Emilia Plater women's battalion, serving as a medic. Before the war she was a schoolteacher in Volhynia. She always carries a book in her pack, though she has had no time to open it for months.",
+    "zh": "艾米利娅·普拉特女子营的士兵，担任卫生员。战前她是沃伦的一名小学教师。她的背包里总装着一本书，虽然已经好几个月没时间翻开了。"
+   }
+  },
+  {
+   "id": "bielecki",
+   "nombre": "Teniente Konstanty Bielecki",
+   "descripcion": {
+    "es": "Oficial del Ejército Rojo de origen polaco, destinado a la división como tantos otros. Habla polaco con acento ruso, y algunos soldados desconfían de él. Él lo sabe, y procura no pedirles nada que no haga primero.",
+    "en": "A Red Army officer of Polish descent, posted to the division like so many others. He speaks Polish with a Russian accent, and some soldiers distrust him. He knows it, and makes a point of never asking them to do anything he will not do first.",
+    "zh": "波兰裔的红军军官，和许多人一样被派到这个师。他说波兰语带着俄语口音，有些士兵不信任他。他心里清楚，所以总是注意，凡是要求士兵做的事，他自己先做。"
+   }
+  }
+ ],
+ "prologo": {
+  "es": "Primavera de mil novecientos cuarenta y tres. En los pueblos de Kazajistán y de Siberia quedan todavía muchísimos polacos deportados. El ejército de Anders se marchó a Irán el año anterior, y la mayoría no llegó a tiempo de irse con él.\nEn abril se descubren en el bosque de Katyn las fosas de miles de oficiales polacos. El gobierno polaco de Londres pide una investigación, y Stalin rompe relaciones con él. Poco después anuncia la creación de una nueva división polaca en la Unión Soviética: la 1.ª División de Infantería Tadeusz Kościuszko.\nSu campamento está en Sielce, junto al río Oka. Su general es Zygmunt Berling, un oficial polaco que se quedó en la Unión Soviética cuando se fue Anders. Muchos de los mandos son oficiales soviéticos. Detrás de la división hay comisarios políticos y un proyecto: una Polonia de posguerra a la medida de Moscú.\nPero los soldados son polacos. Campesinos de las tierras del este, deportados, presos, hijos de familias que lo perdieron todo. Para Bronisław Pawłowski, el uniforme significa comida, botas y, sobre todo, el camino de vuelta a casa.\nEn Sielce se forma también un batallón de mujeres, el Emilia Plater. Helena Stępień jura bandera allí, con la gorra polaca de cuatro picos y un águila sin corona.\nEn verano, la división marcha hacia el frente, hacia Bielorrusia. La primera batalla está cerca.",
+  "en": "Spring, nineteen forty-three. In the villages of Kazakhstan and Siberia there are still a great many deported Poles. Anders' army left for Iran the year before, and most of them did not get there in time to go with it.\nIn April the graves of thousands of Polish officers are found in the Katyn forest. The Polish government in London asks for an investigation, and Stalin breaks off relations with it. Shortly afterwards he announces a new Polish division in the Soviet Union: the 1st Tadeusz Kościuszko Infantry Division.\nIts camp is at Sielce, on the river Oka. Its general is Zygmunt Berling, a Polish officer who stayed in the Soviet Union when Anders left. Many of its commanders are Soviet officers. Behind the division stand political commissars and a plan: a post-war Poland made to Moscow's measure.\nBut the soldiers are Polish. Farmers from the eastern lands, deportees, prisoners, sons of families that lost everything. For Bronisław Pawłowski the uniform means food, boots and, above all, the road home.\nAt Sielce a women's battalion is also formed, the Emilia Plater. Helena Stępień takes her oath there, in the four-cornered Polish cap with an eagle without a crown.\nIn summer the division marches towards the front, towards Belarus. The first battle is close.",
+  "zh": "一九四三年春天。哈萨克斯坦和西伯利亚的村子里，仍有大批被流放的波兰人。安德斯的军队前一年去了伊朗，大多数人没能及时赶上跟他们一起走。\n四月，在卡廷森林里发现了埋着几千名波兰军官的墓坑。伦敦的波兰政府要求调查，斯大林随即与它断绝关系。不久，他宣布在苏联组建一个新的波兰师：塔德乌什·柯斯丘什科第1步兵师。\n营地设在奥卡河畔的谢尔采。师长是齐格蒙特·贝林格，一名在安德斯离开时留在苏联的波兰军官。许多指挥官是苏联军官。这个师背后有政治委员，还有一个计划：一个按照莫斯科的意思打造的战后波兰。\n但士兵们是波兰人。东部土地上的农民、流放者、囚犯、失去一切的家庭的儿子。对布罗尼斯瓦夫·帕夫沃夫斯基来说，这身军装意味着饭、靴子，更意味着回家的路。\n在谢尔采，还组建了一个女子营，就是艾米利娅·普拉特营。海伦娜·斯腾皮恩在那里宣誓入伍，戴着波兰的四角帽，帽上的鹰没有王冠。\n夏天，这个师向前线进发，开往白俄罗斯。第一场战斗近了。"
+ },
+ "epilogo": {
+  "es": "El dos de mayo de mil novecientos cuarenta y cinco, Berlín capitula. Esa mañana, unos artilleros de la 1.ª División polaca han subido a lo alto de la Columna de la Victoria, en el Tiergarten, y han atado una bandera blanca y roja junto a la estatua. Durante años, en la Polonia de posguerra, se hablará mucho más de las banderas soviéticas que de esta. Hoy, el dos de mayo es en Polonia el Día de la Bandera.\nMenos de trece mil soldados polacos han combatido en las calles de Berlín. Casi dos mil, caídos en el Oder y en Berlín, descansan en el cementerio de Stare Łysogórki.\nBronisław Pawłowski vuelve a casa, pero su aldea ya no está en Polonia: la frontera se ha movido hacia el oeste. Lo instalan con su familia en una ciudad de la costa del Báltico que hasta hace poco era alemana.\nHelena Stępień vuelve a ser maestra. Sus alumnos vienen de todas partes, como ella.\nEl teniente Konstanty Bielecki regresa al Ejército Rojo. Antes de irse le regala a Bronisław su reloj. No se volverán a ver.\nEn la Polonia comunista, las batallas de este ejército se convierten en leyenda oficial, y el día de Lenino, en la fiesta del ejército. Después de mil novecientos ochenta y nueve casi se olvidan. Ni una cosa ni la otra hace justicia a quienes las lucharon: soldados polacos que, con armas soviéticas y bajo un mando ajeno, hicieron el camino más largo para volver a casa.",
+  "en": "On the second of May, nineteen forty-five, Berlin capitulates. That morning some gunners of the Polish 1st Division have climbed to the top of the Victory Column in the Tiergarten and tied a white and red flag beside the statue. For years, in post-war Poland, much more will be said about the Soviet flags than about this one. Today the second of May is Flag Day in Poland.\nFewer than thirteen thousand Polish soldiers fought in the streets of Berlin. Nearly two thousand, fallen on the Oder and in Berlin, lie in the cemetery at Stare Łysogórki.\nBronisław Pawłowski goes home, but his village is no longer in Poland: the border has moved west. He and his family are settled in a Baltic coastal town that was German until recently.\nHelena Stępień becomes a teacher again. Her pupils come from everywhere, as she does.\nLieutenant Konstanty Bielecki returns to the Red Army. Before he leaves he gives Bronisław his watch. They will never meet again.\nIn communist Poland the battles of this army become official legend, and Lenino day becomes Army Day. After nineteen eighty-nine they are almost forgotten. Neither does justice to the people who fought them: Polish soldiers who, with Soviet weapons and under someone else's command, took the longest road home.",
+  "zh": "一九四五年五月二日，柏林投降。那天上午，波兰第1步兵师的几名炮兵爬上了蒂尔加滕的胜利纪念柱顶端，把一面白红两色的旗帜绑在雕像旁边。此后许多年，在战后的波兰，人们谈论苏联的旗帜，远远多过谈论这一面。今天，五月二日是波兰的国旗日。\n在柏林街头作战的波兰士兵不到一万三千人。将近两千人倒在奥得河边和柏林，长眠在斯塔雷·维索古尔基的公墓里。\n布罗尼斯瓦夫·帕夫沃夫斯基回家了，但他的村子已经不在波兰：边界向西移动了。他和家人被安置在波罗的海沿岸的一座城市，那里不久前还属于德国。\n海伦娜·斯腾皮恩重新当上了老师。她的学生来自四面八方，和她一样。\n康斯坦蒂·别莱茨基中尉回到了红军。临走前，他把自己的手表送给了布罗尼斯瓦夫。他们再也没有见面。\n在共产党执政的波兰，这支军队的战斗成了官方传奇，列尼诺战役那一天成了建军节。一九八九年以后，这些战斗几乎被人遗忘。两者都没有公正地对待那些亲身作战的人：一群波兰士兵，拿着苏联的武器，听从别人的指挥，走了最远的一条路回家。"
+ },
+ "misiones": [
+  {
+   "formato": 1,
+   "id": "pl_lenino_berlin_1",
+   "nombre": {
+    "es": "El Miereja",
+    "en": "The Miereja",
+    "zh": "米耶列亚河"
+   },
+   "plantilla": "asalto",
+   "mapa": "h_lenino",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_lenino",
+    "orden": 157,
+    "nombre": "Lenino",
+    "descripcion": "12 y 13 de octubre de 1943. La 1.ª División polaca Kościuszko entra en combate en Bielorrusia: niebla, el valle pantanoso del Miereja y las aldeas de Trygubowa y Połzuchy.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "",
+    "tamano": 1300,
+    "semilla": 5804,
+    "relieve": 0.3,
+    "num_banderas": 6,
+    "num_pueblos": 3,
+    "vegetacion": 0.4,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Lenino",
+     "La orilla del Miereja",
+     "Trygubowa",
+     "Połzuchy",
+     "La cota 215,5",
+     "Bajewo"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Polonia",
+      "nacion": "polonia_este"
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania"
+     }
+    },
+    "nombres_pueblos": [
+     "Lenino",
+     "Trygubowa",
+     "Połzuchy"
+    ],
+    "aniversario": "1943-10-12",
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "La orilla del Miereja",
+      "nombre": "El vado de los carros",
+      "texto": "El 12 de octubre de 1943, los carros polacos se atascaron al cruzar el valle pantanoso del Miereja. El paso estaba mal preparado."
+     },
+     {
+      "tipo": "lugar",
+      "cerca": "Lenino",
+      "nombre": "El camión incendiado",
+      "texto": "Aniela Krzywoń, soldado del batallón femenino Emilia Plater, murió en Lenino durante un ataque aéreo, según los relatos de la época al intentar sacar a heridos y documentos de un camión en llamas."
+     }
+    ],
+    "clima": {
+     "dinamico": true,
+     "inicial": "niebla",
+     "estados": {
+      "niebla": 3,
+      "despejado": 2
+     }
+    }
+   },
+   "equipo_jugador": "A",
+   "dificultad": "normal",
+   "bots": {
+    "A": 16,
+    "B": 18
+   },
+   "tickets": {
+    "A": 150,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "capturar",
+     "bandera": 1
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 2
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 3
+    },
+    {
+     "tipo": "defender",
+     "bandera": 3,
+     "segundos": 90
+    }
+   ],
+   "semilla": 45001,
+   "briefing": {
+    "es": "Lenino, Bielorrusia, 12 de octubre de 1943. Primer combate de la 1.ª División Kościuszko, contra la 337.ª División de Infantería alemana. Cruza con la niebla el valle pantanoso del Miereja, toma Trygubowa y Połzuchy y aguanta allí el contraataque alemán, que llegará con apoyo aéreo hacia las dos de la tarde.",
+    "en": "Lenino, Belarus, 12 October 1943. The first battle of the 1st Kościuszko Division, against the German 337th Infantry Division. Cross the marshy Miereja valley under cover of the fog, take Trygubowa and Połzuchy and hold there against the German counter-attack, which will come with air support at around two in the afternoon.",
+    "zh": "1943年10月12日，白俄罗斯，列尼诺。柯斯丘什科第1步兵师的第一战，对手是德军第337步兵师。借着大雾穿过米耶列亚河的沼泽河谷，夺取特雷古博瓦和波武胡希，并在那里顶住德军的反击。反击将在下午两点左右到来，并有空中支援。"
+   },
+   "hora": "dia",
+   "clima": "niebla",
+   "capitulo": {
+    "es": "Capítulo 1",
+    "en": "Chapter 1",
+    "zh": "第1章"
+   },
+   "narracion_inicio": {
+    "es": "Doce de octubre de mil novecientos cuarenta y tres. La niebla es tan espesa que Bronisław Pawłowski no ve al hombre que tiene a tres pasos. Solo lo oye: el tintineo de una cantimplora, una tos, alguien que reza en voz baja.\nAl amanecer, un batallón ha salido a tantear las líneas alemanas. Ha vuelto la mitad. El mayor que lo mandaba lo ha dicho sin rodeos: la mitad de su batallón ya no existe.\nAhora la artillería tiene que abrir paso. Pero la niebla la ha retrasado una hora, y cuando por fin empieza, con el aullido de los lanzacohetes, dura menos de lo previsto. Los alemanes, refugiados en sus búnkeres, vuelven a sus ametralladoras antes de que lleguen los polacos.\nDelante está el Miereja, un río pequeño en un valle de barro y juncos. Detrás, las aldeas de Trygubowa y Połzuchy, y la colina fortificada.\nEl teniente Bielecki se pone delante de la sección. «Detrás de mí. Y no os paréis en el barro.»\nA las diez, la orden. Bronisław se levanta con el fusil en las manos y corre hacia la niebla. Desde la otra orilla, las ametralladoras empiezan a cantar.",
+    "en": "The twelfth of October, nineteen forty-three. The fog is so thick that Bronisław Pawłowski cannot see the man three paces away. He can only hear him: the clink of a canteen, a cough, someone praying under his breath.\nAt dawn a battalion went out to probe the German lines. Half of it came back. The major in command put it bluntly: half his battalion no longer exists.\nNow the artillery has to clear the way. But the fog has delayed it by an hour, and when it finally starts, with the howl of the rocket launchers, it is shorter than planned. The Germans, sheltering in their bunkers, are back at their machine guns before the Poles arrive.\nAhead is the Miereja, a small river in a valley of mud and reeds. Beyond it, the villages of Trygubowa and Połzuchy, and the fortified hill.\nLieutenant Bielecki steps in front of the section. “Behind me. And don't stop in the mud.”\nAt ten, the order. Bronisław gets up with his rifle in his hands and runs into the fog. From the far bank the machine guns begin to sing.",
+    "zh": "一九四三年十月十二日。雾浓得布罗尼斯瓦夫·帕夫沃夫斯基看不见三步外的人。只能听见他：水壶的叮当声，一声咳嗽，有人在低声祈祷。\n天亮时，一个营出去试探德军防线。回来了一半。指挥那个营的少校说得毫不含糊：他的营有一半已经不存在了。\n现在得靠炮兵开路。但大雾让炮击推迟了一个小时。等炮声终于响起，伴着火箭炮的尖啸，持续的时间却比计划的短。躲在地堡里的德国人，在波兰人冲到之前就回到了机枪旁。\n前面是米耶列亚河，一条小河，流过满是泥浆和芦苇的河谷。河后面是特雷古博瓦和波武胡希两个村子，还有那座设了工事的山丘。\n别莱茨基中尉站到排的最前面。“跟在我后面。别在泥里停下。”\n十点，命令下达。布罗尼斯瓦夫握着步枪站起来，冲进雾里。对岸，机枪开始歌唱。"
+   },
+   "narracion_fin": {
+    "es": "Trygubowa cae hacia mediodía. Połzuchy se toma, se pierde y se vuelve a tomar. Los carros se atascan en el barro del Miereja. A las dos llegan los aviones alemanes, y la línea polaca retrocede.\nAl día siguiente vuelven a atacar. Por la tarde llega por fin la orden de retirada. La división ha perdido casi tres mil hombres en dos días, una cuarta parte de su fuerza.\nEn la retaguardia, Helena Stępień cuenta los heridos que llegan en carros de caballos. Le dicen que una compañera del batallón, Aniela Krzywoń, ha muerto al intentar sacar a heridos y papeles de un camión en llamas. Helena no la conocía bien. Esa noche escribe su nombre en la primera página de su libro.",
+    "en": "Trygubowa falls around midday. Połzuchy is taken, lost and taken again. The tanks bog down in the Miereja mud. At two the German aircraft arrive, and the Polish line falls back.\nThe next day they attack again. In the afternoon the order to withdraw finally comes. The division has lost nearly three thousand men in two days, a quarter of its strength.\nIn the rear, Helena Stępień counts the wounded arriving in horse carts. She is told that a woman from the battalion, Aniela Krzywoń, has died trying to pull wounded men and papers out of a burning lorry. Helena did not know her well. That night she writes her name on the first page of her book.",
+    "zh": "特雷古博瓦在中午前后被攻下。波武胡希拿下了，丢了，又拿了回来。坦克陷在米耶列亚河的泥里。两点，德国飞机来了，波兰人的战线向后退去。\n第二天，他们再次进攻。到了下午，撤退的命令终于来了。两天里，这个师损失了将近三千人，占全师兵力的四分之一。\n在后方，海伦娜·斯腾皮恩清点着用马车运来的伤员。有人告诉她，营里的一位女战友，阿妮埃拉·克日翁，在试图从一辆燃烧的卡车里救出伤员和文件时牺牲了。海伦娜跟她并不熟。那天夜里，她把她的名字写在了自己那本书的第一页上。"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "pl_lenino_berlin_2",
+   "nombre": {
+    "es": "Los cuarteles y la estación",
+    "en": "The Barracks and the Station",
+    "zh": "兵营与车站"
+   },
+   "plantilla": "cazacarros",
+   "mapa": "h_kolobrzeg",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_kolobrzeg",
+    "orden": 158,
+    "nombre": "Kołobrzeg",
+    "descripcion": "Del 4 al 18 de marzo de 1945. El 1.er Ejército polaco asedia la fortaleza de Kolberg, una ciudad portuaria del Báltico llena de refugiados, calle a calle hasta el faro y la playa.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "puerto",
+    "paisaje": "ruinas",
+    "tamano": 1300,
+    "semilla": 9048,
+    "relieve": 0.15,
+    "num_banderas": 7,
+    "num_pueblos": 4,
+    "vegetacion": 0.25,
+    "aviacion": true,
+    "armada": true,
+    "blindados": true,
+    "nombres_banderas": [
+     "Los Cuarteles Blancos y Rojos",
+     "La estación",
+     "La calle Trzebiatowska",
+     "La fábrica de gas",
+     "La colegiata",
+     "La Wyspa Solna",
+     "El puerto y el faro"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Polonia",
+      "nacion": "polonia_este"
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania"
+     }
+    },
+    "nombres_pueblos": [
+     "Kołobrzeg",
+     "Stare Miasto",
+     "Wyspa Solna",
+     "El barrio del balneario"
+    ],
+    "aniversario": "1945-03-04",
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "La estación",
+      "nombre": "Los restos del tren blindado",
+      "texto": "El tren blindado alemán Panzerzug 72A combatió en la defensa de la fortaleza y quedó destruido junto a la estación."
+     },
+     {
+      "tipo": "lugar",
+      "cerca": "El puerto y el faro",
+      "nombre": "La playa de las bodas con el mar",
+      "texto": "El 18 de marzo de 1945, en esta playa, el cabo Franciszek Niewidziajło, del 7.º Regimiento de Infantería, arrojó un anillo al mar en nombre de sus compañeros: las bodas de Polonia con el mar."
+     }
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "normal",
+   "bots": {
+    "A": 16,
+    "B": 18
+   },
+   "tickets": {
+    "A": 150,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "destruir_vehiculos",
+     "cantidad": 3
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 1
+    }
+   ],
+   "semilla": 45002,
+   "briefing": {
+    "es": "Kołobrzeg, marzo de 1945. El 1.er Ejército polaco asedia la fortaleza de Kolberg, defendida por miles de hombres con cañones de asalto, artillería costera y un tren blindado. Con el apoyo de los carros pesados, destruye los blindados enemigos y toma la estación, donde se esconde el tren blindado.",
+    "en": "Kołobrzeg, March 1945. The Polish 1st Army is besieging the fortress of Kolberg, held by thousands of men with assault guns, coastal artillery and an armoured train. With the heavy tanks in support, destroy the enemy armour and take the station, where the armoured train is hiding.",
+    "zh": "1945年3月，科沃布热格。波兰第一集团军正在围攻科尔贝格要塞。守军有几千人，配有突击炮、海岸炮和一列装甲列车。在重型坦克的支援下，摧毁敌方装甲车辆，夺取装甲列车藏身的火车站。"
+   },
+   "hora": "dia",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 2",
+    "en": "Chapter 2",
+    "zh": "第2章"
+   },
+   "narracion_inicio": {
+    "es": "Marzo de mil novecientos cuarenta y cinco. Un viento helado llega del Báltico con olor a sal y a humo. Bronisław Pawłowski no había visto el mar en su vida. Ahora lo oye detrás de los tejados: un rumor grave y constante que no se parece a nada.\nKołobrzeg, Kolberg para los alemanes, es una ciudad de ladrillo rojo con una gran iglesia gótica, un puerto y una playa de balneario. Está llena de refugiados que esperan barcos. Y la han declarado fortaleza: hay que tomarla casa por casa.\nHan caído los cuarteles del anillo exterior. Ahora el camino sigue hacia la estación. Allí, dicen, hay un tren blindado alemán que dispara desde la vía y se esconde entre los vagones.\nDetrás de Bronisław, un carro pesado IS-2 hace temblar los adoquines. Cuando dispara, se rompen los cristales de toda la calle.\nEl teniente Bielecki señala una esquina con el subfusil. «Primero los cañones de asalto. Después el tren. Los carros solos no pueden: en los sótanos los esperan con lanzagranadas. Vosotros sois sus ojos.»",
+    "en": "March, nineteen forty-five. An icy wind blows in from the Baltic, smelling of salt and smoke. Bronisław Pawłowski had never seen the sea in his life. Now he hears it behind the rooftops: a deep, constant murmur like nothing else.\nKołobrzeg, Kolberg to the Germans, is a red-brick town with a great Gothic church, a harbour and a seaside beach. It is full of refugees waiting for ships. And it has been declared a fortress: it must be taken house by house.\nThe barracks of the outer ring have fallen. Now the way leads on to the station. There, they say, is a German armoured train that fires from the tracks and hides among the wagons.\nBehind Bronisław an IS-2 heavy tank makes the cobbles shake. When it fires, every window in the street shatters.\nLieutenant Bielecki points at a corner with his submachine gun. “The assault guns first. Then the train. The tanks can't do it alone: there are men with rocket launchers waiting in the cellars. You are their eyes.”",
+    "zh": "一九四五年三月。一阵冰冷的风从波罗的海吹来，带着盐和烟的气味。布罗尼斯瓦夫·帕夫沃夫斯基这辈子从没见过大海。现在，他听见大海就在屋顶后面：一种低沉、不停的轰响，跟什么都不像。\n科沃布热格，德国人叫它科尔贝格，是一座红砖城市，有一座哥特式大教堂，一个港口，还有一片疗养海滩。城里挤满了等船的难民。而它已经被宣布为要塞：必须一栋房子一栋房子地拿下来。\n外环的兵营已经攻下。现在，路一直通向火车站。据说，那里有一列德国装甲列车，从铁轨上开炮，然后躲进车厢中间。\n布罗尼斯瓦夫身后，一辆IS-2重型坦克震得石板路直颤。它一开炮，整条街的玻璃都碎了。\n别莱茨基中尉用冲锋枪指着一个街角。“先打突击炮。再打火车。光靠坦克不行：地下室里有人拿着火箭筒等着它们。你们就是它们的眼睛。”"
+   },
+   "narracion_fin": {
+    "es": "La estación cae entre nubes de vapor y de humo. El tren blindado queda destrozado junto a la vía, con las placas de acero abiertas como una lata.\nPero la ciudad no se rinde. Los polacos piden la rendición, y el comandante alemán la rechaza. Por mar siguen saliendo barcos que se llevan a civiles y soldados.\nEsa noche, Bronisław duerme en un sótano junto a una familia alemana que no se ha ido. Una anciana le ofrece pan. Él le da azúcar. Ninguno de los dos dice nada.",
+    "en": "The station falls amid clouds of steam and smoke. The armoured train lies wrecked beside the tracks, its steel plates split open like a tin.\nBut the town does not surrender. The Poles call for its surrender, and the German commander refuses. Ships keep leaving by sea, carrying civilians and soldiers.\nThat night Bronisław sleeps in a cellar with a German family who have not left. An old woman offers him bread. He gives her sugar. Neither of them says a word.",
+    "zh": "火车站在一团团蒸汽和浓烟中陷落。装甲列车被炸毁在铁轨旁，钢板像罐头一样裂开。\n但这座城市没有投降。波兰人要求守军投降，德军指挥官拒绝了。海上仍有船只不断驶离，载走平民和士兵。\n那天夜里，布罗尼斯瓦夫睡在一个地下室里，旁边是一户没有离开的德国人家。一位老太太递给他面包。他给了她糖。两个人谁也没说话。"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "pl_lenino_berlin_3",
+   "nombre": {
+    "es": "Las bodas con el mar",
+    "en": "The Wedding to the Sea",
+    "zh": "与大海的婚礼"
+   },
+   "plantilla": "sabotaje",
+   "mapa": "h_kolobrzeg",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_kolobrzeg",
+    "orden": 158,
+    "nombre": "Kołobrzeg",
+    "descripcion": "Del 4 al 18 de marzo de 1945. El 1.er Ejército polaco asedia la fortaleza de Kolberg, una ciudad portuaria del Báltico llena de refugiados, calle a calle hasta el faro y la playa.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "puerto",
+    "paisaje": "ruinas",
+    "tamano": 1300,
+    "semilla": 9048,
+    "relieve": 0.15,
+    "num_banderas": 7,
+    "num_pueblos": 4,
+    "vegetacion": 0.25,
+    "aviacion": true,
+    "armada": true,
+    "blindados": true,
+    "nombres_banderas": [
+     "Los Cuarteles Blancos y Rojos",
+     "La estación",
+     "La calle Trzebiatowska",
+     "La fábrica de gas",
+     "La colegiata",
+     "La Wyspa Solna",
+     "El puerto y el faro"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Polonia",
+      "nacion": "polonia_este"
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania"
+     }
+    },
+    "nombres_pueblos": [
+     "Kołobrzeg",
+     "Stare Miasto",
+     "Wyspa Solna",
+     "El barrio del balneario"
+    ],
+    "aniversario": "1945-03-04",
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "La estación",
+      "nombre": "Los restos del tren blindado",
+      "texto": "El tren blindado alemán Panzerzug 72A combatió en la defensa de la fortaleza y quedó destruido junto a la estación."
+     },
+     {
+      "tipo": "lugar",
+      "cerca": "El puerto y el faro",
+      "nombre": "La playa de las bodas con el mar",
+      "texto": "El 18 de marzo de 1945, en esta playa, el cabo Franciszek Niewidziajło, del 7.º Regimiento de Infantería, arrojó un anillo al mar en nombre de sus compañeros: las bodas de Polonia con el mar."
+     }
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "dificil",
+   "bots": {
+    "A": 18,
+    "B": 26
+   },
+   "tickets": {
+    "A": 112,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "llegar",
+     "bandera": 2,
+     "radio": 25
+    },
+    {
+     "tipo": "destruir",
+     "bandera": 6,
+     "vida": 500,
+     "clase_objetivo": "deposito",
+     "nombre_objetivo": {
+      "es": "Los cañones del fuerte del faro",
+      "en": "The guns of the lighthouse fort",
+      "zh": "灯塔要塞的火炮"
+     }
+    },
+    {
+     "tipo": "llegar",
+     "zona": "Base de Polonia",
+     "radio": 40
+    }
+   ],
+   "semilla": 45003,
+   "briefing": {
+    "es": "Kołobrzeg, noche del 17 al 18 de marzo de 1945. Asalto final. Los últimos defensores se han encerrado en el puerto y en el fuerte junto al faro mientras zarpan los últimos barcos. Avanza por la calle Trzebiatowska, destruye los cañones del fuerte del faro y vuelve a tus líneas.",
+    "en": "Kołobrzeg, the night of 17 to 18 March 1945. The final assault. The last defenders have shut themselves into the harbour and the fort by the lighthouse while the last ships sail. Push along Trzebiatowska Street, destroy the guns of the lighthouse fort and get back to your lines.",
+    "zh": "1945年3月17日夜至18日，科沃布热格。最后的突击。船只正在最后一批起航，最后的守军把自己关在港口和灯塔旁的要塞里。沿特热比亚托夫斯卡街推进，摧毁灯塔要塞的火炮，然后返回己方阵地。"
+   },
+   "hora": "noche",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 3",
+    "en": "Chapter 3",
+    "zh": "第3章"
+   },
+   "narracion_inicio": {
+    "es": "Noche del diecisiete de marzo. La ciudad casi no existe. La gran iglesia ha perdido el tejado, y del casco viejo solo quedan fachadas con las ventanas vacías, como caras sin ojos.\nBronisław avanza pegado a la pared con su pelotón. Cada pocos minutos sube una bengala y todo se vuelve blanco: los escombros, los cables caídos, la nieve sucia. Luego, otra vez la oscuridad.\nPor delante, en el puerto, se oyen motores de barco y sirenas. Los alemanes se marchan por mar, y unos pocos miles se han quedado para cubrirlos. Desde el fuerte junto al faro, sus cañones barren las calles que bajan al agua.\nHelena Stępień va con ellos esta noche, con la bolsa de sanitaria al hombro. Bronisław la oye respirar a su espalda, rápida, entrecortada.\n«Cuando caiga el fuerte, se acabó», dice en voz baja el teniente Bielecki. «Después, el mar.»\nBronisław piensa en esa palabra. El mar. Su padre nunca lo vio. Su abuelo tampoco. Polonia tuvo un trocito de costa durante unos veinte años y lo perdió en septiembre de mil novecientos treinta y nueve.",
+    "en": "The night of the seventeenth of March. The town barely exists. The great church has lost its roof, and of the old town only façades remain, their windows empty like faces without eyes.\nBronisław moves along a wall with his platoon. Every few minutes a flare goes up and everything turns white: the rubble, the fallen cables, the dirty snow. Then darkness again.\nAhead, in the harbour, ship engines and sirens can be heard. The Germans are leaving by sea, and a few thousand have stayed behind to cover them. From the fort by the lighthouse their guns sweep the streets that run down to the water.\nHelena Stępień is with them tonight, her medic's bag on her shoulder. Bronisław hears her breathing behind him, quick and ragged.\n“When the fort falls, it's over,” Lieutenant Bielecki says quietly. “After that, the sea.”\nBronisław thinks about that word. The sea. His father never saw it. Nor did his grandfather. Poland had a little strip of coast for some twenty years and lost it in September nineteen thirty-nine.",
+    "zh": "三月十七日夜。这座城市几乎已经不存在了。大教堂没了屋顶，老城只剩下一面面墙，窗户空着，像没有眼睛的脸。\n布罗尼斯瓦夫和他的排贴着墙前进。每隔几分钟，就有一颗照明弹升起，一切都变成白色：瓦砾、垂落的电线、脏雪。然后，又是黑暗。\n前方的港口里，传来船的马达声和汽笛声。德国人正从海上撤走，留下几千人掩护他们。灯塔旁的要塞里，他们的火炮扫射着通往水边的街道。\n今晚，海伦娜·斯腾皮恩跟他们一起走，肩上挎着卫生员的包。布罗尼斯瓦夫听见她在身后喘气，又快又急，断断续续。\n“要塞一倒，就结束了，”别莱茨基中尉低声说，“然后，就是大海。”\n布罗尼斯瓦夫想着这个词。大海。他父亲从没见过。他祖父也没见过。波兰拥有过一小段海岸，大约二十年，在一九三九年九月又失去了它。"
+   },
+   "narracion_fin": {
+    "es": "El dieciocho de marzo, la ciudad cae. Por la tarde, en la playa, los soldados forman frente a las olas grises. Un cabo del 7.º Regimiento, un campesino de cuarenta y tres años llamado Franciszek Niewidziajło, da un paso al frente. Lee un juramento que ha escrito él mismo: que nunca abandonarán el mar. Después arroja un anillo al agua.\nLo llaman las bodas de Polonia con el mar, como la que celebró el general Haller en Puck en mil novecientos veinte.\nBronisław se moja las botas en la orilla. El agua está helada. Helena, a su lado, se ríe por primera vez en meses.",
+    "en": "On the eighteenth of March the town falls. In the afternoon, on the beach, the soldiers form up facing the grey waves. A corporal of the 7th Regiment, a forty-three-year-old farmer named Franciszek Niewidziajło, steps forward. He reads an oath he has written himself: that they will never abandon the sea. Then he throws a ring into the water.\nThey call it Poland's wedding to the sea, like the one General Haller held at Puck in nineteen twenty.\nBronisław wets his boots at the water's edge. The sea is freezing. Helena, beside him, laughs for the first time in months.",
+    "zh": "三月十八日，城市陷落。下午，士兵们在海滩上列队，面对灰色的海浪。第7团的一名下士走出队列，他是个四十三岁的农民，名叫弗朗齐歇克·涅维贾沃。他宣读了一份自己写的誓言：他们永远不会放弃大海。然后，他把一枚戒指扔进了水里。\n人们把这叫作波兰与大海的婚礼，就像一九二〇年哈勒尔将军在普茨克举行的那一场。\n布罗尼斯瓦夫在岸边打湿了靴子。海水冰冷。身旁的海伦娜笑了，这是她几个月来第一次笑。"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "pl_lenino_berlin_4",
+   "nombre": {
+    "es": "Siekierki",
+    "en": "Siekierki",
+    "zh": "谢基尔基"
+   },
+   "plantilla": "desembarco",
+   "mapa": "h_siekierki",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_siekierki",
+    "orden": 159,
+    "nombre": "Siekierki",
+    "descripcion": "16 de abril de 1945. Al norte de las colinas de Seelow, la 1.ª División polaca cruza la primera el Oder desde Siekierki, entre diques y praderas inundadas, al comienzo de la operación de Berlín.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "",
+    "tamano": 1300,
+    "semilla": 8944,
+    "relieve": 0.15,
+    "num_banderas": 5,
+    "num_pueblos": 3,
+    "vegetacion": 0.35,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Siekierki",
+     "La orilla del Oder",
+     "El dique de la orilla oeste",
+     "Las praderas inundadas",
+     "El Alte Oder"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Polonia",
+      "nacion": "polonia_este"
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania"
+     }
+    },
+    "nombres_pueblos": [
+     "Siekierki",
+     "Gozdowice",
+     "Stare Łysogórki"
+    ],
+    "aniversario": "1945-04-16",
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "Siekierki",
+      "nombre": "El cementerio de Stare Łysogórki",
+      "texto": "Cerca de aquí, en Stare Łysogórki, descansan 1.987 soldados del 1.er Ejército polaco caídos en el cruce del Oder y en Berlín."
+     }
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "dificil",
+   "bots": {
+    "A": 18,
+    "B": 26
+   },
+   "tickets": {
+    "A": 112,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "capturar",
+     "bandera": 1
+    },
+    {
+     "tipo": "destruir",
+     "bandera": 2,
+     "vida": 700,
+     "clase_objetivo": "bateria",
+     "nombre_objetivo": {
+      "es": "La batería alemana del dique",
+      "en": "The German battery on the dyke",
+      "zh": "堤坝上的德军炮兵连"
+     }
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 3
+    }
+   ],
+   "semilla": 45004,
+   "briefing": {
+    "es": "El Oder, 16 de abril de 1945. Empieza la operación de Berlín. Más al sur, el Ejército Rojo asalta las colinas de Seelow; aquí, en el norte de la misma ofensiva, la 1.ª División polaca es la primera en cruzar el río desde Siekierki. Toma la orilla oeste, destruye la batería alemana del dique y llega a las praderas inundadas que llevan al Alte Oder.",
+    "en": "The Oder, 16 April 1945. The Berlin operation begins. Further south the Red Army is storming the Seelow Heights; here, on the northern flank of the same offensive, the Polish 1st Division is the first to cross the river from Siekierki. Take the west bank, destroy the German battery on the dyke and reach the flooded meadows leading to the Alte Oder.",
+    "zh": "1945年4月16日，奥得河。柏林战役开始。更南边，红军正在强攻泽洛高地；在这里，同一场攻势的北翼，波兰第1步兵师第一个从谢基尔基渡河。夺取西岸，摧毁堤坝上的德军炮兵连，抵达通往老奥得河的被淹草地。"
+   },
+   "hora": "noche",
+   "clima": "niebla",
+   "capitulo": {
+    "es": "Capítulo 4",
+    "en": "Chapter 4",
+    "zh": "第4章"
+   },
+   "narracion_inicio": {
+    "es": "Dieciséis de abril, hacia las cuatro de la mañana. La orilla del Oder está a oscuras, y el río suena ancho y lento, lleno de remolinos. Entonces empieza la artillería. Miles de cañones, de norte a sur, todos a la vez. El cielo se vuelve rojo, y el agua refleja el fuego como si el río ardiera.\nBronisław Pawłowski está agachado en una barca de madera con otros diez hombres. Le tiemblan las manos, y no es de frío. Los zapadores empujan la barca al agua y empiezan a remar.\nA mitad del río, las ametralladoras alemanas abren fuego desde el dique de la otra orilla. Las balas levantan columnas de agua alrededor. Una barca de al lado se da la vuelta. Se oyen gritos, y luego ya no se oyen.\nMuy al sur, a lo lejos, retumba el ataque contra las colinas de Seelow. Aquí, en Siekierki, los polacos tienen su propia guerra.\nLa barca toca fondo. Bronisław salta al agua helada, hasta las rodillas, y corre hacia el dique. El teniente Bielecki ya está arriba, gritando. «Naprzód! ¡Adelante!»",
+    "en": "The sixteenth of April, around four in the morning. The bank of the Oder is dark, and the river sounds wide and slow, full of eddies. Then the artillery begins. Thousands of guns, from north to south, all at once. The sky turns red, and the water reflects the fire as if the river were burning.\nBronisław Pawłowski crouches in a wooden boat with ten other men. His hands are shaking, and not from the cold. The sappers push the boat into the water and start rowing.\nHalfway across, German machine guns open up from the dyke on the far bank. Bullets throw up columns of water all around. A boat alongside capsizes. There are screams, and then there are not.\nFar to the south the attack on the Seelow Heights rumbles in the distance. Here at Siekierki the Poles have their own war.\nThe boat grounds. Bronisław jumps into icy water up to his knees and runs for the dyke. Lieutenant Bielecki is already up there, shouting. “Naprzód! Forward!”",
+    "zh": "四月十六日，凌晨四点左右。奥得河岸一片漆黑，河水听起来又宽又慢，满是漩涡。接着，炮击开始了。几千门炮，从北到南，同时开火。天空变成红色，河水映着火光，好像整条河都在燃烧。\n布罗尼斯瓦夫·帕夫沃夫斯基和另外十个人蹲在一条木船里。他的手在抖，不是因为冷。工兵把船推进水里，开始划桨。\n划到河中央，德军的机枪从对岸的堤坝上开火。子弹在四周激起一根根水柱。旁边一条船翻了。传来喊叫声，然后就再也听不见了。\n很远的南边，进攻泽洛高地的炮声隆隆作响。在这里，在谢基尔基，波兰人有他们自己的战争。\n船底碰到了河床。布罗尼斯瓦夫跳进冰冷的水里，水没到膝盖，他朝堤坝冲去。别莱茨基中尉已经在上面了，大声喊着：“Naprzód！前进！”"
+   },
+   "narracion_fin": {
+    "es": "Los combates junto al Oder duran hasta el veinte de abril. Los zapadores tienden un puente de pontones en Gozdowice, y por él cruzan los carros y los cañones. La división avanza entre las praderas inundadas y el viejo brazo del río, el Alte Oder.\nEn esos días mueren casi dos mil soldados polacos. Los enterrarán en Stare Łysogórki, en la orilla que dejaron atrás.\nEntonces llega una orden nueva. El resto del ejército seguirá hacia el oeste, hacia el Elba. La 1.ª División no. La 1.ª División va a Berlín.",
+    "en": "The fighting along the Oder lasts until the twentieth of April. The sappers lay a pontoon bridge at Gozdowice, and the tanks and guns cross over it. The division pushes on between the flooded meadows and the old arm of the river, the Alte Oder.\nIn those days nearly two thousand Polish soldiers die. They will be buried at Stare Łysogórki, on the bank they left behind.\nThen a new order arrives. The rest of the army will carry on west, towards the Elbe. Not the 1st Division. The 1st Division is going to Berlin.",
+    "zh": "奥得河边的战斗一直持续到四月二十日。工兵在戈兹多维采架起了一座浮桥，坦克和火炮从桥上开过去。这个师在被淹的草地和河流的旧河道老奥得河之间推进。\n那几天里，将近两千名波兰士兵牺牲了。他们将被安葬在斯塔雷·维索古尔基，在他们身后那一侧的河岸上。\n这时，新的命令来了。集团军的其余部队继续向西，开往易北河。第1师不去。第1师要去柏林。"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "pl_lenino_berlin_5",
+   "nombre": {
+    "es": "La bandera del ángel",
+    "en": "The Angel's Flag",
+    "zh": "天使的旗帜"
+   },
+   "plantilla": "asalto",
+   "mapa": "h_berlin_charlottenburg",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_berlin_charlottenburg",
+    "orden": 160,
+    "nombre": "Berlín: Charlottenburg y el Tiergarten",
+    "descripcion": "Del 30 de abril al 2 de mayo de 1945. La 1.ª División polaca Kościuszko protege a los carros soviéticos por la Bismarckstraße, toma la Escuela Politécnica y llega a la Columna de la Victoria.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "ruinas",
+    "tamano": 1200,
+    "semilla": 31611,
+    "relieve": 0.15,
+    "num_banderas": 7,
+    "num_pueblos": 4,
+    "vegetacion": 0.25,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Karl-August-Platz",
+     "La Ópera Alemana",
+     "La Bismarckstraße",
+     "La Escuela Politécnica",
+     "La Puerta de Charlottenburg",
+     "La estación de Tiergarten",
+     "La Columna de la Victoria"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Polonia",
+      "nacion": "polonia_este",
+      "aliados": [
+       {
+        "nacion": "urss",
+        "proporcion": 0.3
+       }
+      ]
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania"
+     }
+    },
+    "nombres_pueblos": [
+     "Charlottenburg",
+     "Tiergarten",
+     "Moabit",
+     "Großer Stern"
+    ],
+    "aniversario": "1945-04-30",
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "La Columna de la Victoria",
+      "nombre": "La bandera del ángel",
+      "texto": "La mañana del 2 de mayo de 1945, cinco artilleros polacos subieron a lo alto de la columna y ataron una bandera blanca y roja junto a la estatua. Por eso el 2 de mayo es hoy en Polonia el Día de la Bandera."
+     }
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "dificil",
+   "bots": {
+    "A": 21,
+    "B": 31
+   },
+   "tickets": {
+    "A": 112,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "capturar",
+     "bandera": 1
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 2
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 3
+    },
+    {
+     "tipo": "defender",
+     "bandera": 3,
+     "segundos": 90
+    }
+   ],
+   "semilla": 45005,
+   "briefing": {
+    "es": "Berlín, del 30 de abril al 2 de mayo de 1945. La 1.ª División polaca combate en Charlottenburg junto a los carros soviéticos, que sin infantería caen ante los lanzagranadas. Toma la Ópera Alemana y la Bismarckstraße, asalta la Escuela Politécnica, uno de los reductos más fuertes del camino al centro, y aguanta en ella.",
+    "en": "Berlin, 30 April to 2 May 1945. The Polish 1st Division fights in Charlottenburg alongside the Soviet tanks, which without infantry fall prey to the rocket launchers. Take the German Opera and the Bismarckstraße, storm the Technical University, one of the strongest positions on the road to the centre, and hold it.",
+    "zh": "1945年4月30日至5月2日，柏林。波兰第1步兵师在夏洛滕堡与苏联坦克并肩作战，没有步兵掩护的坦克会被火箭筒击毁。夺取德意志歌剧院和俾斯麦大街，强攻柏林工业大学——通往市中心路上最坚固的据点之一，并坚守在那里。"
+   },
+   "hora": "dia",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 5",
+    "en": "Chapter 5",
+    "zh": "第5章"
+   },
+   "narracion_inicio": {
+    "es": "Treinta de abril, por la tarde. Berlín suena como una fábrica que se derrumba. Explosiones lejanas, motores, el crujido de los cristales bajo las botas y, por encima de todo, un humo espeso que tapa el sol de primavera.\nLos grupos de asalto del 3.er Regimiento polaco han entrado en Charlottenburg. Bronisław Pawłowski avanza pegado a un carro soviético por la Bismarckstraße, una avenida ancha de árboles quemados y barricadas de adoquines. Su trabajo es sencillo y terrible: encontrar en los sótanos y en las ventanas a los que esperan con lanzagranadas antes de que disparen contra el carro.\nBronisław tiene veintidós años. Algunos de los que disparan desde los sótanos no tienen ni quince.\nDelante está la Escuela Politécnica, un edificio enorme de ladrillo y piedra convertido en fortaleza. Desde sus ventanas disparan ametralladoras, y desde un parque cercano, cañones antiaéreos en tiro directo.\nHelena Stępień ha montado un puesto de socorro en el portal de una casa. Cuando Bronisław pasa a su lado, ella le pone algo en la mano: un trozo de tela blanca y roja.\n«Para cuando lleguéis», le dice. Bronisław la guarda en el bolsillo del pecho, junto a la foto de su madre.",
+    "en": "The thirtieth of April, afternoon. Berlin sounds like a factory collapsing. Distant explosions, engines, the crunch of glass under boots and, over everything, thick smoke blotting out the spring sun.\nThe assault groups of the Polish 3rd Regiment have entered Charlottenburg. Bronisław Pawłowski moves up the Bismarckstraße hugging a Soviet tank, along a wide avenue of burnt trees and cobblestone barricades. His job is simple and terrible: to find the men waiting in the cellars and windows with rocket launchers before they can fire at the tank.\nBronisław is twenty-two. Some of those firing from the cellars are not even fifteen.\nAhead is the Technical University, a huge building of brick and stone turned into a fortress. Machine guns fire from its windows, and from a nearby park anti-aircraft guns fire over open sights.\nHelena Stępień has set up an aid post in a doorway. As Bronisław passes, she presses something into his hand: a scrap of white and red cloth.\n“For when you get there,” she says. Bronisław puts it in his breast pocket, next to the photo of his mother.",
+    "zh": "四月三十日，下午。柏林听起来像一座正在倒塌的工厂。远处的爆炸声，马达声，靴子下玻璃碎裂的嘎吱声，而盖过这一切的，是遮住春日阳光的浓烟。\n波兰第3团的突击组已经进入夏洛滕堡。布罗尼斯瓦夫·帕夫沃夫斯基紧贴着一辆苏联坦克，沿俾斯麦大街前进。那是一条宽阔的大道，两旁是烧焦的树，路上是用石板堆成的街垒。他的任务简单又可怕：在地下室和窗口里那些拿着火箭筒的人向坦克开火之前，把他们找出来。\n布罗尼斯瓦夫二十二岁。从地下室里开枪的人，有些还不到十五岁。\n前面是工业大学，一座用砖和石头建成的巨大建筑，已经变成了一座要塞。机枪从它的窗口射击，附近一个公园里的高射炮也在平射。\n海伦娜·斯腾皮恩在一栋房子的门洞里设了一个救护站。布罗尼斯瓦夫从她身边经过时，她往他手里塞了一样东西：一块白红两色的布。\n“等你们到了的时候用，”她说。布罗尼斯瓦夫把它放进胸前的口袋，挨着他母亲的照片。"
+   },
+   "narracion_fin": {
+    "es": "La Escuela Politécnica cae el dos de mayo. Bronisław sube al último piso por una escalera llena de casquillos y ata el trozo de tela de Helena a la barandilla de una ventana rota.\nDesde allí lo ve. A lo lejos, en el centro del Tiergarten, en lo alto de la Columna de la Victoria, unas figuras diminutas trepan hasta la estatua. Son artilleros de su división. Cuelgan una bandera blanca y roja, y el viento la despliega despacio.\nEse día, Berlín se rinde. El silencio es tan raro que a Bronisław le duelen los oídos. Se sienta en el suelo, saca la foto de su madre y la mira mucho rato. Ha llegado a Berlín. Ahora, por fin, puede empezar a volver a casa.",
+    "en": "The Technical University falls on the second of May. Bronisław climbs to the top floor up a staircase littered with cartridge cases and ties Helena's scrap of cloth to the railing of a broken window.\nFrom there he sees it. Far off, in the middle of the Tiergarten, on top of the Victory Column, tiny figures are climbing up to the statue. They are gunners from his division. They hang a white and red flag, and the wind slowly unfurls it.\nThat day Berlin surrenders. The silence is so strange that it hurts Bronisław's ears. He sits on the floor, takes out the photo of his mother and looks at it for a long time. He has reached Berlin. Now, at last, he can start the journey home.",
+    "zh": "五月二日，工业大学陷落。布罗尼斯瓦夫沿着满是弹壳的楼梯爬上顶层，把海伦娜给的那块布绑在一扇破窗户的栏杆上。\n他从那里看见了。远处，在蒂尔加滕中央，胜利纪念柱的顶上，几个小小的人影正爬向雕像。那是他们师的炮兵。他们挂起一面白红两色的旗帜，风慢慢把它展开。\n那天，柏林投降了。寂静来得太陌生，震得布罗尼斯瓦夫耳朵发疼。他坐在地上，拿出母亲的照片，看了很久。他到了柏林。现在，他终于可以开始回家了。"
+   }
+  }
+ ]
+}

@@ -13,21 +13,21 @@ import math
 import random
 
 from ..nucleo import registro
-from ..nucleo.i18n import actual
+from ..nucleo.i18n import de_dict
 
 log = registro.log("retos")
 ORDEN_MEDALLAS = ("", "bronce", "plata", "oro")
 
 
 def texto(d, campo: str | None = None) -> str:
-	"""El texto de un dato por idioma ({"es": ..., "en": ...}); lo que falte, en español."""
+	"""El texto de un dato por idioma ({"es": ..., "en": ...}); lo que falte, en inglés y luego en español."""
 	if campo is not None:
 		d = (d or {}).get(campo, "")
 	if isinstance(d, str):
 		return d
 	if not isinstance(d, dict):
 		return str(d or "")
-	return str(d.get(actual()) or d.get("es") or next(iter(d.values()), ""))
+	return de_dict(d)
 
 
 def datos() -> dict:

@@ -1,0 +1,60 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_inglaterra_1940",
+ "orden": 149,
+ "nombre": "El cielo de Inglaterra",
+ "descripcion": "Agosto a octubre de 1940. La batalla de Inglaterra: desde Northolt despegan los Hurricane del escuadrón 303 contra los bombarderos que cruzan el Canal hacia los muelles de Londres.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "bocage",
+ "tamano": 1800,
+ "semilla": 14654,
+ "relieve": 0.2,
+ "num_banderas": 6,
+ "num_pueblos": 3,
+ "vegetacion": 0.4,
+ "aviacion": true,
+ "armada": false,
+ "blindados": false,
+ "nombres_banderas": [
+  "Dover",
+  "Borough Green",
+  "Biggin Hill",
+  "El estuario del Támesis",
+  "Los muelles del East End",
+  "RAF Northolt"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Alemania",
+   "nacion": "alemania_1939"
+  },
+  "B": {
+   "nombre": "Polonia",
+   "nacion": "polonia_oeste"
+  }
+ },
+ "nombres_pueblos": [
+  "Dover",
+  "Londres",
+  "Northolt"
+ ],
+ "aniversario": "1940-08-30",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "RAF Northolt",
+   "nombre": "La caseta de los pilotos",
+   "texto": "Aquí esperaban los pilotos del escuadrón 303 junto al teléfono. Cuando sonaba, corrían a los Hurricane, que los mecánicos ya tenían calientes, y despegaban en dos o tres minutos."
+  },
+  {
+   "tipo": "lugar",
+   "cerca": "Borough Green",
+   "nombre": "El campo de Borough Green",
+   "texto": "El 27 de septiembre de 1940 cayó aquí, en Kent, el teniente Ludwik Paszkiewicz, el piloto del primer derribo del escuadrón 303."
+  }
+ ]
+}

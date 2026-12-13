@@ -5,7 +5,7 @@ Uso: .venv\Scripts\python.exe herramientas\crear_mapas_historicos.py
 Cada mapa es una ficha corta del generador: forma del terreno (bioma), paisaje, tamaño, relieve, los lugares reales
 de la batalla como banderas (de la base del primer bando a la del segundo) y los dos ejércitos con sus vehículos.
 El primer bando (A) es siempre el que ataca o desembarca; las campañas de los dos lados usan el mismo mapa.
-Fuentes: adjuntos/investigacion_segunda_guerra.md y adjuntos/investigacion_vietnam.md.
+Fuentes: adjuntos/investigacion_segunda_guerra.md, adjuntos/investigacion_vietnam.md y adjuntos/investigacion_polonia.
 """
 from __future__ import annotations
 
@@ -18,7 +18,8 @@ DESTINO = RAIZ / "data" / "mapas"
 
 NOMBRES = {"eeuu": "Estados Unidos", "usmc": "Cuerpo de Marines", "reino_unido": "Reino Unido", "urss": "Unión Soviética", "alemania": "Alemania",
 		   "japon": "Japón", "italia": "Italia", "eeuu_vietnam": "Estados Unidos", "vietnam_sur": "Vietnam del Sur",
-		   "vietnam_norte": "Vietnam del Norte", "viet_cong": "Viet Cong", "francia_indochina": "Unión Francesa", "australia_vietnam": "Australia y Nueva Zelanda"}
+		   "vietnam_norte": "Vietnam del Norte", "viet_cong": "Viet Cong", "francia_indochina": "Unión Francesa", "australia_vietnam": "Australia y Nueva Zelanda",
+		   "polonia_1939": "Polonia", "polonia_oeste": "Polonia", "polonia_este": "Polonia", "alemania_1939": "Alemania"}
 
 # (id, nombre, descripción, guerra, bioma, paisaje, tamaño, relieve, vegetación, pueblos, [banderas A->B], A, B, {extra})
 M = [
@@ -161,6 +162,67 @@ M = [
 	("v_dien_bien_phu", "Dien Bien Phu", "Marzo a mayo de 1954. El Viet Minh sube artillería a las montañas y cerca la guarnición francesa del valle.",
 	 "vietnam", "campo", "montana", 1400, 0.7, 0.6, 2, ["Las montañas del Viet Minh", "Béatrice", "Gabrielle", "Eliane", "Dominique", "La pista de aterrizaje", "El cuartel de De Castries"],
 	 "vietnam_norte", "francia_indochina", {"nombres_pueblos": ["Muong Thanh"], "helicopteros": False, "aviacion": True}),
+	# ---------------------------------------------------------------- Polonia, septiembre de 1939 (1.4.8)
+	# Fuentes: adjuntos/investigacion_polonia/1939.md. Los nombres de lugar llevan sus diacríticos polacos.
+	("h_westerplatte", "Westerplatte", "Del 1 al 7 de septiembre de 1939. Una península de arena y bosque a la entrada del puerto de Danzig: unos doscientos soldados polacos aguantan siete días al acorazado Schleswig-Holstein, a los Stukas y a los asaltos.",
+	 "segunda_guerra", "puerto", "", 900, 0.1, 0.8, 1, ["Placówka Prom", "Placówka Wał", "Placówka Fort", "Wartownia nr 5", "Elektrownia", "Wartownia nr 1", "Koszary"],
+	 "alemania_1939", "polonia_1939", {"nombres_pueblos": ["Nowy Port"], "armada": True, "aviacion": False, "blindados": False,
+									   "extra_B": {"vehiculos": {"destructor": "", "lancha": ""}}}),
+	("h_mokra", "Mokra", "1 de septiembre de 1939. La Brigada de Caballería de Volinia, pie a tierra, con cañones antitanque y fusiles Ur, frena a la 4.ª División Panzer entre trigales, bosques y la vía del tren blindado Śmiały.",
+	 "segunda_guerra", "campo", "", 1300, 0.2, 0.5, 3, ["Rębielice Szlacheckie", "Wilkowiecko", "Izbiska", "Łobodno", "Mokra", "La vía del ferrocarril"],
+	 "alemania_1939", "polonia_1939", {"nombres_pueblos": ["Mokra", "Wilkowiecko", "Kłobuck"]}),
+	("h_wizna", "Wizna", "Del 7 al 10 de septiembre de 1939. Unos setecientos hombres del capitán Raginis en una línea de búnkeres sobre el Narew y los pantanos del Biebrza, contra el cuerpo blindado de Guderian.",
+	 "segunda_guerra", "campo", "", 1300, 0.2, 0.4, 2, ["Búnker de Giełczyn", "El puente del Narew", "Wizna", "Búnker de Kurpiki", "Búnker de Maliszewo", "Grądy-Woniecko", "Góra Strękowa"],
+	 "alemania_1939", "polonia_1939", {"nombres_pueblos": ["Wizna", "Grądy-Woniecko"]}),
+	("h_varsovia_1939", "Varsovia, septiembre de 1939", "Del 8 al 28 de septiembre de 1939. Barricadas de tranvías volcados en Ochota y Wola frenan a la 4.ª División Panzer a las puertas de la capital; después, tres semanas de asedio.",
+	 "segunda_guerra", "campo", "ruinas", 1200, 0.15, 0.2, 4, ["El aeródromo de Okęcie", "El fuerte Bema", "El reducto de Wola", "La barricada de la calle Grójecka", "La calle Wolska", "El mercado Zieleniak", "La plaza Narutowicza"],
+	 "alemania_1939", "polonia_1939", {"nombres_pueblos": ["Ochota", "Wola", "Okęcie", "Śródmieście"]}),
+	("h_bzura", "El Bzura", "Del 9 al 22 de septiembre de 1939. La mayor batalla de la campaña: los ejércitos Poznań y Pomorze cruzan el Bzura de noche y hacen retroceder a una división alemana entre trigales, estanques y aldeas.",
+	 "segunda_guerra", "campo", "", 1600, 0.2, 0.5, 4, ["El vado de Sobota", "Łęczyca", "Piątek", "Góra Świętej Małgorzaty", "El palacio de Walewice", "Głowno", "Stryków"],
+	 "polonia_1939", "alemania_1939", {"nombres_pueblos": ["Łęczyca", "Piątek", "Głowno", "Stryków"]}),
+	("h_kampinos", "El bosque de Kampinos", "Del 17 al 20 de septiembre de 1939. Tras el Bzura, lo que queda de los ejércitos polacos cruza el río de noche y se abre paso por el bosque de Kampinos hacia Varsovia.",
+	 "segunda_guerra", "campo", "", 1500, 0.2, 0.95, 3, ["Brochów", "El vado de Witkowice", "La linde de la Puszcza Kampinoska", "Sieraków", "Wólka Węglowa", "Młociny"],
+	 "polonia_1939", "alemania_1939", {"nombres_pueblos": ["Brochów", "Sieraków", "Wólka Węglowa"]}),
+	# ---------------------------------------------------------------- Polacos en el Oeste, 1940-1945 (1.4.8)
+	# Fuentes: adjuntos/investigacion_polonia/oeste.md.
+	("h_inglaterra_1940", "El cielo de Inglaterra", "Agosto a octubre de 1940. La batalla de Inglaterra: desde Northolt despegan los Hurricane del escuadrón 303 contra los bombarderos que cruzan el Canal hacia los muelles de Londres.",
+	 "segunda_guerra", "campo", "bocage", 1800, 0.2, 0.4, 3, ["Dover", "Borough Green", "Biggin Hill", "El estuario del Támesis", "Los muelles del East End", "RAF Northolt"],
+	 "alemania_1939", "polonia_oeste", {"nombres_pueblos": ["Dover", "Londres", "Northolt"], "aviacion": True, "blindados": False, "armada": False}),
+	("h_gazala", "Gazala", "Del 15 al 17 de diciembre de 1941. La Brigada de los Cárpatos ataca las cotas fortificadas de la línea de Gazala; en la cota 183, los Universal Carrier cargan como caballería sobre orugas.",
+	 "segunda_guerra", "desierto", "", 1400, 0.3, 0.05, 1, ["Ain el-Gazala", "La cota 183", "La cota 187", "La Via Balbia", "El wadi de aproximación"],
+	 "italia", "polonia_oeste", {"nombres_pueblos": ["Ain el-Gazala"]}),
+	("h_piedimonte", "Piedimonte San Germano", "Del 20 al 25 de mayo de 1944. En la línea Senger, detrás de Monte Cassino, un pueblo de piedra en la ladera con búnkeres y torretas de carro enterradas domina la Via Casilina.",
+	 "segunda_guerra", "campo", "montana", 1300, 0.85, 0.4, 2, ["La Via Casilina", "Villa Santa Lucia", "Piedimonte San Germano", "La iglesia del pueblo alto", "Passo Corno", "Monte Cairo"],
+	 "polonia_oeste", "alemania", {"nombres_pueblos": ["Piedimonte San Germano", "Villa Santa Lucia"], "nombre_volcan": "Monte Cairo"}),
+	("h_ancona", "Ancona", "17 y 18 de julio de 1944. La única operación independiente del II Cuerpo polaco: los blindados flanquean por Monte della Crescia, cortan la costa en Chiaravalle y entran en el puerto.",
+	 "segunda_guerra", "costa", "", 1500, 0.5, 0.4, 5, ["Castelfidardo", "Osimo", "Monte della Crescia", "Offagna", "Chiaravalle", "Torrette", "El puerto de Ancona"],
+	 "polonia_oeste", "alemania", {"nombres_pueblos": ["Castelfidardo", "Osimo", "Offagna", "Chiaravalle", "Ancona"]}),
+	("h_bolonia", "Bolonia", "Del 9 al 21 de abril de 1945. Operación Buckland: los polacos cruzan los diques del Senio y del Santerno, persiguen a los paracaidistas por la llanura del Po y entran los primeros en Bolonia.",
+	 "segunda_guerra", "campo", "", 1700, 0.15, 0.5, 4, ["Los diques del Senio", "Castel Bolognese", "El río Santerno", "Imola", "Castel San Pietro Terme", "El río Idice", "Piazza Maggiore"],
+	 "polonia_oeste", "alemania", {"nombres_pueblos": ["Castel Bolognese", "Imola", "Castel San Pietro Terme", "Bolonia"]}),
+	("h_falaise", "Falaise y la Maczuga", "Agosto de 1944. Los carros de la 1.ª División Acorazada polaca cruzan los trigales al sur de Caen y cierran la bolsa de Falaise en la cota 262, la «Maczuga».",
+	 "segunda_guerra", "campo", "", 1700, 0.35, 0.35, 3, ["Cramesnil", "Saint-Aignan-de-Cramesnil", "Cintheaux", "Trun", "Coudehard", "Chambois", "Cota 262 Norte"],
+	 "polonia_oeste", "alemania", {"nombres_pueblos": ["Saint-Aignan-de-Cramesnil", "Trun", "Mont-Ormel"]}),
+	("h_driel", "Driel", "Del 21 al 26 de septiembre de 1944. Los paracaidistas de Sosabowski saltan al sur del Rin, entre huertos y diques, e intentan cruzar el río hacia los británicos cercados en Oosterbeek.",
+	 "segunda_guerra", "campo", "", 1200, 0.25, 0.6, 3, ["La zona de salto al este de Driel", "Driel", "El dique del Rin", "La rampa del transbordador de Heveadorp", "La Oude Kerk de Oosterbeek", "Westerbouwing"],
+	 "polonia_oeste", "alemania", {"nombres_pueblos": ["Driel", "Heteren", "Oosterbeek"]}),
+	("h_breda", "Breda", "Del 28 al 30 de octubre de 1944. La división de Maczek rodea Breda y la libera sin preparación artillera, para no dañar a sus vecinos ni su casco antiguo.",
+	 "segunda_guerra", "campo", "", 1300, 0.1, 0.45, 4, ["Gilze", "Molenschot", "El canal del Mark", "Ginneken", "El Grote Markt", "El castillo de Breda"],
+	 "polonia_oeste", "alemania", {"nombres_pueblos": ["Gilze", "Molenschot", "Ginneken", "Breda"]}),
+	# ---------------------------------------------------------------- El Ejército Polaco del Este, 1943-1945 (1.4.8)
+	# Fuentes: adjuntos/investigacion_polonia/este_y_varsovia.md (parte A).
+	("h_lenino", "Lenino", "12 y 13 de octubre de 1943. La 1.ª División polaca Kościuszko entra en combate en Bielorrusia: niebla, el valle pantanoso del Miereja y las aldeas de Trygubowa y Połzuchy.",
+	 "segunda_guerra", "campo", "", 1300, 0.3, 0.4, 3, ["Lenino", "La orilla del Miereja", "Trygubowa", "Połzuchy", "La cota 215,5", "Bajewo"],
+	 "polonia_este", "alemania", {"nombres_pueblos": ["Lenino", "Trygubowa", "Połzuchy"]}),
+	("h_kolobrzeg", "Kołobrzeg", "Del 4 al 18 de marzo de 1945. El 1.er Ejército polaco asedia la fortaleza de Kolberg, una ciudad portuaria del Báltico llena de refugiados, calle a calle hasta el faro y la playa.",
+	 "segunda_guerra", "puerto", "ruinas", 1300, 0.15, 0.25, 4, ["Los Cuarteles Blancos y Rojos", "La estación", "La calle Trzebiatowska", "La fábrica de gas", "La colegiata", "La Wyspa Solna", "El puerto y el faro"],
+	 "polonia_este", "alemania", {"nombres_pueblos": ["Kołobrzeg", "Stare Miasto", "Wyspa Solna", "El barrio del balneario"]}),
+	("h_siekierki", "Siekierki", "16 de abril de 1945. Al norte de las colinas de Seelow, la 1.ª División polaca cruza la primera el Oder desde Siekierki, entre diques y praderas inundadas, al comienzo de la operación de Berlín.",
+	 "segunda_guerra", "campo", "", 1300, 0.15, 0.35, 3, ["Siekierki", "La orilla del Oder", "El dique de la orilla oeste", "Las praderas inundadas", "El Alte Oder"],
+	 "polonia_este", "alemania", {"nombres_pueblos": ["Siekierki", "Gozdowice", "Stare Łysogórki"]}),
+	("h_berlin_charlottenburg", "Berlín: Charlottenburg y el Tiergarten", "Del 30 de abril al 2 de mayo de 1945. La 1.ª División polaca Kościuszko protege a los carros soviéticos por la Bismarckstraße, toma la Escuela Politécnica y llega a la Columna de la Victoria.",
+	 "segunda_guerra", "campo", "ruinas", 1200, 0.15, 0.25, 4, ["Karl-August-Platz", "La Ópera Alemana", "La Bismarckstraße", "La Escuela Politécnica", "La Puerta de Charlottenburg", "La estación de Tiergarten", "La Columna de la Victoria"],
+	 "polonia_este", "alemania", {"nombres_pueblos": ["Charlottenburg", "Tiergarten", "Moabit", "Großer Stern"]}),
 ]
 
 
@@ -176,6 +238,10 @@ ANIVERSARIOS = {
 	"v_ia_drang": "1965-11-14", "v_hue": "1968-01-31", "v_saigon_tet": "1968-01-31", "v_khe_sanh": "1968-01-21", "v_hamburger_hill": "1969-05-10",
 	"v_cu_chi": "1966-01-08", "v_long_tan": "1966-08-18", "v_mekong": "1967-06-01", "v_dak_to": "1967-11-03", "v_ho_chi_minh": "1968-11-15",
 	"v_an_loc": "1972-04-13", "v_saigon_1975": "1975-04-30", "v_dien_bien_phu": "1954-03-13",
+	"h_westerplatte": "1939-09-01", "h_mokra": "1939-09-01", "h_wizna": "1939-09-07", "h_varsovia_1939": "1939-09-08", "h_bzura": "1939-09-09",
+	"h_kampinos": "1939-09-17", "h_inglaterra_1940": "1940-08-30", "h_gazala": "1941-12-15", "h_piedimonte": "1944-05-20", "h_ancona": "1944-07-17",
+	"h_bolonia": "1945-04-09", "h_falaise": "1944-08-08", "h_driel": "1944-09-21", "h_breda": "1944-10-28", "h_lenino": "1943-10-12",
+	"h_kolobrzeg": "1945-03-04", "h_siekierki": "1945-04-16", "h_berlin_charlottenburg": "1945-04-30",
 }
 
 # 1.4.0: un lugar histórico escondido junto a una bandera de cada batalla: se anuncia al encontrarlo y se guarda en el perfil.
@@ -223,6 +289,50 @@ LUGARES = {
 	"v_an_loc": ("Las ruinas de An Loc", "El cuartel de la guarnición", "La guarnición survietnamita resistió aquí un asedio de más de dos meses."),
 	"v_saigon_1975": ("El palacio de la Independencia", "La verja del palacio", "Un carro norvietnamita derribó esta verja el 30 de abril de 1975."),
 	"v_dien_bien_phu": ("Béatrice", "El reducto Béatrice", "Primer punto fuerte francés en caer, la primera noche del ataque."),
+	"h_westerplatte": ("Placówka Prom", "La orilla del canal del puerto", "Desde el canal, el acorazado Schleswig-Holstein abrió fuego contra Westerplatte hacia las cuatro y cuarenta y cinco de la mañana del 1 de septiembre de 1939. Se recuerda como el primer disparo de la guerra, aunque la aviación alemana ya había bombardeado Wieluń minutos antes."),
+	"h_mokra": ("La vía del ferrocarril", "La vía del tren blindado Śmiały", "Por esta vía maniobraba el tren blindado número 53, Śmiały. Disparó contra los carros alemanes a quemarropa y también desde unos dos kilómetros y medio, fuera del alcance de la mayoría de sus cañones."),
+	"h_wizna": ("Góra Strękowa", "El búnker de mando de Raginis", "Desde aquí dirigió la defensa el capitán Władysław Raginis. El 10 de septiembre de 1939 ordenó salir a sus últimos hombres y se quitó la vida con una granada. Sus restos y los del teniente Brykalski descansan hoy en Góra Strękowa."),
+	"h_varsovia_1939": ("La barricada de la calle Grójecka", "Los tranvías volcados", "Soldados y vecinos volcaron tranvías en la calle Grójecka para cerrar el paso a los carros. Un solo cañón de 75 milímetros destruyó aquí varios carros alemanes."),
+	"h_bzura": ("El palacio de Walewice", "Los estanques de Walewice", "En la noche del 9 al 10 de septiembre de 1939, los ulanos del 17.º Regimiento de Wielkopolska combatieron aquí, entre un palacio clasicista y unos estanques de peces de cuatro kilómetros."),
+	"h_kampinos": ("Wólka Węglowa", "El camino de Wólka Węglowa", "El 19 de septiembre de 1939, los ulanos de Jazłowiec y del 9.º Regimiento cargaron a caballo contra la infantería alemana para romper el cerco. Muchos murieron; los demás llegaron a Varsovia."),
+	"h_inglaterra_1940": ("RAF Northolt", "La caseta de los pilotos", "Aquí esperaban los pilotos del escuadrón 303 junto al teléfono. Cuando sonaba, corrían a los Hurricane, que los mecánicos ya tenían calientes, y despegaban en dos o tres minutos."),
+	"h_gazala": ("La cota 183", "La cota 183", "El 16 de diciembre de 1941, los polacos tomaron esta cota con apoyo de los Universal Carrier. Dentro, el motor no dejaba oír nada, y las órdenes se daban con gestos y golpes en el hombro."),
+	"h_piedimonte": ("Villa Santa Lucia", "El camino de los dieciséis carros", "El 20 de mayo de 1944, un grupo de dieciséis carros polacos subió por aquí hacia Piedimonte sin infantería ni reconocimiento. Cuando Piedimonte cayó, solo uno seguía en servicio."),
+	"h_ancona": ("Castelfidardo", "El camino de Loreto", "Cerca de aquí, en Loreto, soldados de la 3.ª División de los Cárpatos apagaron el incendio de la basílica tras un bombardeo alemán. En Loreto está el cementerio militar polaco de la campaña del Adriático."),
+	"h_bolonia": ("Piazza Maggiore", "La plaza de los liberadores", "El 21 de abril de 1945, hacia las seis de la mañana, el 9.º Batallón de Fusileros de los Cárpatos entró el primero en Bolonia. La ciudad acuñó después medallas para los liberadores que entraron primero."),
+	"h_falaise": ("Cota 262 Norte", "El Zameczek", "Un pabellón de caza que los polacos llamaban «el castillito». Aquí se custodiaba a los prisioneros, y contra él cayeron los ataques del 20 de agosto de 1944."),
+	"h_driel": ("La rampa del transbordador de Heveadorp", "El transbordador hundido", "Los paracaidistas polacos contaban con cruzar el Rin en este transbordador, pero estaba fuera de servicio. Cruzaron de noche en botes, bajo el fuego de las alturas de Westerbouwing."),
+	"h_breda": ("El Grote Markt", "La plaza mayor de Breda", "Los polacos atacaron sin preparación artillera para no dañar la ciudad. Todos los soldados que la liberaron recibieron la ciudadanía honoraria de Breda, y el general Maczek está enterrado aquí desde 1994."),
+	"h_lenino": ("La orilla del Miereja", "El vado de los carros", "El 12 de octubre de 1943, los carros polacos se atascaron al cruzar el valle pantanoso del Miereja. El paso estaba mal preparado."),
+	"h_kolobrzeg": ("La estación", "Los restos del tren blindado", "El tren blindado alemán Panzerzug 72A combatió en la defensa de la fortaleza y quedó destruido junto a la estación."),
+	"h_siekierki": ("Siekierki", "El cementerio de Stare Łysogórki", "Cerca de aquí, en Stare Łysogórki, descansan 1.987 soldados del 1.er Ejército polaco caídos en el cruce del Oder y en Berlín."),
+	"h_berlin_charlottenburg": ("La Columna de la Victoria", "La bandera del ángel", "La mañana del 2 de mayo de 1945, cinco artilleros polacos subieron a lo alto de la columna y ataron una bandera blanca y roja junto a la estatua. Por eso el 2 de mayo es hoy en Polonia el Día de la Bandera."),
+}
+
+# 1.4.8: más lugares escondidos en algunas batallas: (bandera cercana, nombre, texto, sonido que se oye de cerca o None).
+SECRETOS_EXTRA = {
+	"h_cassino": [
+		("La cota 593", "Góra Ofiarna", "Los polacos llaman a la cota 593 «Góra Ofiarna», el monte del Sacrificio. La 3.ª División de Fusileros de los Cárpatos luchó por ella del 12 al 17 de mayo de 1944; allí está su monumento.", None),
+		("La cota 593", "Wojtek, el oso de la 22.ª Compañía", "Un oso pardo encontrado de cachorro en Irán y alistado como soldado en la 22.ª Compañía de Suministro de Artillería del II Cuerpo polaco. Según contaban sus compañeros, en Monte Cassino ayudaba a cargar cajas de proyectiles.", "oso_wojtek"),
+	],
+	"h_westerplatte": [
+		("Wartownia nr 5", "Las ruinas del puesto de guardia número cinco", "El 2 de septiembre de 1939, unos sesenta Stukas bombardearon Westerplatte durante unos cuarenta minutos. Este puesto quedó destruido y murieron al menos cinco de sus defensores.", None),
+	],
+	"h_varsovia_1939": [
+		("La calle Wolska", "La trementina ardiendo", "El teniente Pacak-Kuźmirski hizo verter e incendiar unos cien barriles de trementina de una fábrica ante su barricada de la calle Wolska, y los vehículos alemanes quedaron atrapados entre las llamas.", None),
+	],
+	"h_inglaterra_1940": [
+		("Borough Green", "El campo de Borough Green", "El 27 de septiembre de 1940 cayó aquí, en Kent, el teniente Ludwik Paszkiewicz, el piloto del primer derribo del escuadrón 303.", None),
+	],
+	"h_falaise": [
+		("Cota 262 Norte", "El cartel canadiense", "Al llegar a la cota, los zapadores canadienses pusieron un cartel que decía en inglés «A Polish Battlefield»: un campo de batalla polaco.", None),
+	],
+	"h_kolobrzeg": [
+		("El puerto y el faro", "La playa de las bodas con el mar", "El 18 de marzo de 1945, en esta playa, el cabo Franciszek Niewidziajło, del 7.º Regimiento de Infantería, arrojó un anillo al mar en nombre de sus compañeros: las bodas de Polonia con el mar.", None),
+	],
+	"h_lenino": [
+		("Lenino", "El camión incendiado", "Aniela Krzywoń, soldado del batallón femenino Emilia Plater, murió en Lenino durante un ataque aéreo, según los relatos de la época al intentar sacar a heridos y documentos de un camión en llamas.", None),
+	],
 }
 
 # 1.4.0: batallas con clima cambiante (el generador lo activa con la opción «Clima cambiante: cuando el mapa lo pida»).
@@ -239,6 +349,8 @@ CLIMAS = {
 	"v_long_tan": {"dinamico": True, "inicial": "lluvia", "estados": {"lluvia": 3, "tormenta": 3, "despejado": 1}},
 	"v_mekong": {"dinamico": True, "estados": {"lluvia": 3, "tormenta": 2, "despejado": 2}},
 	"v_hue": {"dinamico": True, "inicial": "lluvia", "estados": {"lluvia": 3, "niebla": 2, "despejado": 1}},
+	"h_lenino": {"dinamico": True, "inicial": "niebla", "estados": {"niebla": 3, "despejado": 2}},
+	"h_driel": {"dinamico": True, "inicial": "niebla", "estados": {"niebla": 2, "lluvia": 2, "despejado": 2}},
 }
 
 
@@ -258,6 +370,11 @@ def ficha(m) -> dict:
 	if ident in LUGARES:
 		cerca, nombre_l, texto = LUGARES[ident]
 		f["secretos"] = [{"tipo": "lugar", "cerca": cerca, "nombre": nombre_l, "texto": texto}]
+	for cerca, nombre_l, texto, sonido in SECRETOS_EXTRA.get(ident, []):
+		s = {"tipo": "lugar", "cerca": cerca, "nombre": nombre_l, "texto": texto}
+		if sonido:
+			s["sonido"] = sonido
+		f.setdefault("secretos", []).append(s)
 	if ident in CLIMAS:
 		f["clima"] = CLIMAS[ident]
 	return f

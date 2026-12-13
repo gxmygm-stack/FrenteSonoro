@@ -212,7 +212,13 @@
       "nacion": "reino_unido",
       "vehiculos": {
        "tanque": "matilda_ii"
-      }
+      },
+      "aliados": [
+       {
+        "nacion": "polonia_oeste",
+        "proporcion": 0.35
+       }
+      ]
      }
     },
     "nombres_pueblos": [

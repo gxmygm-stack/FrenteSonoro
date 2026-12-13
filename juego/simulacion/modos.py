@@ -637,7 +637,7 @@ def describir_objetivo(sim, o: dict) -> str:
 		o = dict(o, nombre_objetivo=tr(o["nombre_objetivo"]))     # 1.4.7: las misiones sueltas también se traducen
 	if isinstance(o.get("nombre_objetivo"), dict):
 		from ..nucleo import i18n
-		o = dict(o, nombre_objetivo=o["nombre_objetivo"].get(i18n.actual()) or o["nombre_objetivo"].get("es", ""))
+		o = dict(o, nombre_objetivo=i18n.de_dict(o["nombre_objetivo"]))
 	tipo = o.get("tipo")
 	nb = ""
 	if "bandera" in o and sim.banderas:

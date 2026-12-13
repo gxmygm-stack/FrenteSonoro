@@ -2,6 +2,49 @@
 
 Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue la idea de «Keep a Changelog» y las versiones siguen el versionado semántico. Las novedades para jugadores, en lenguaje sencillo, están en data/docs/novedades.html.
 
+## 1.4.8, en preparación
+
+### Polonia en la guerra (incidencia 4)
+
+- Cuatro ejércitos nuevos, con armas, vehículos, rangos y nombres de su época (herramientas/datos_polonia.py, que solo añade lo suyo y se puede ejecutar las veces que haga falta):
+  - Polonia (1939): fusil Karabinek wz. 29, carabina wz. 98, el Mors wz. 39 como rareza, el fusil ametrallador rkm wz. 28, el fusil antitanque wz. 35 «Ur», la pistola Vis, la ametralladora ckm wz. 30, el lanzagranadas wz. 36; el carro 7TP, la tanqueta TKS, el Łazik, el caza PZL P.11c, el bombardero PZL.37 Łoś, el Bofors de 40 mm, el cañón de 75 wz. 97 y el destructor ORP Błyskawica. No tenía subfusiles de serie ni fusil de tirador: el juego no se los inventa.
+  - Polonia en Occidente (Fuerzas Armadas Polacas, con equipo británico): Sherman V, Sherman Firefly, el Hurricane Mk I del escuadrón 303 y el fusil antitanque Boys de Tobruk. Sin Churchill, que el II Cuerpo no usó.
+  - Polonia, 1.er Ejército Polaco del Este (con equipo soviético): Mosin y su carabina M44, PPSh, DP-28, T-34-85, IS-2, Yak-9 e Il-2.
+  - Alemania (1939-1940): MP 38, MG 34, fusil antitanque PzB 39, lanzallamas 35, Panzer II, Panzer 38(t), Sd.Kfz. 231, Stoewer Kfz. 1, Bf 109 E, He 111, Do 17, Flak 30 y el acorazado escuela Schleswig-Holstein. Sin Panzerfaust, MP 40, Panther ni nada posterior.
+- Dieciocho mapas históricos nuevos: Westerplatte, Mokra, Wizna, Varsovia 1939, el Bzura, Kampinos, la batalla de Inglaterra, Gazala, Piedimonte San Germano, Ancona, Bolonia, Falaise y la cota 262, Driel, Breda, Lenino, Kołobrzeg, Siekierki y Charlottenburg en Berlín.
+- Cinco campañas nuevas, escritas con la investigación de adjuntos/investigacion_polonia (fuentes polacas e inglesas: IPN, Wikipedia, museos): «Septiembre» (1939), «Los del 303» (la batalla de Inglaterra en Hurricane), «El camino de Anders» (de Tobruk a Bolonia, con Monte Cassino), «La Maza» (Maczek en Falaise, Driel con los paracaidistas de Sosabowski y Breda) y «De Lenino a Berlín» (el 1.er Ejército polaco). Cada una en español, inglés y chino.
+- El mod «La resistencia», versión 1.2: campaña «Sesenta y tres días» sobre el levantamiento de Varsovia (de la hora W al paso por las alcantarillas de Mokotów) y cinco mapas nuevos de Varsovia: Wola, el centro, Krakowskie Przedmieście, Czerniaków y Mokotów.
+- Escuadras polacas donde estuvieron de verdad: con los británicos en Tobruk en octubre de 1941 (la Brigada de los Cárpatos) y con los soviéticos en el Tiergarten de Berlín el 30 de abril de 1945 (la 1.ª División «Kościuszko»).
+- Seis operaciones nuevas (septiembre de 1939, el Bzura, los polacos en 1940 y 1941, el II Cuerpo en Italia, Maczek en 1944 y de Lenino a Berlín): ya son veintiuna.
+- El oso Wojtek, de la 22.ª Compañía de Suministro de Artillería, es un secreto de Monte Cassino que se encuentra de oído: gruñe y resopla cuando estás cerca.
+- Sonidos nuevos, grabaciones reales CC0 de Freesound: el oso, la campana de alarma de un aeródromo y el clamor de los soldados polacos. Créditos en data/sonidos/packs/real_cc0/CREDITOS.md.
+
+### Motor
+
+- Escuadras de otro ejército dentro de un equipo: en la ficha del mapa o en el guion de la misión, equipos.X.aliados = [{"nacion": ..., "proporcion": 0.3}]. Esas escuadras llevan sus armas, sus nombres y rangos, su grito y, si las hay, sus voces. La escuadra del jugador es siempre de su ejército. El soldado guarda su nación (Soldado.nacion, «nac» en la instantánea) y Simulacion.nacion_de la da.
+- Plantilla de misión nueva «Intercepción aérea»: derribar aviones y aguantar el ataque. Las fichas aceptan «escuadrillas» (aviones de más junto a la pista de cada equipo).
+- Los secretos de un mapa pueden tener «sonido»: suena desde su sitio cuando estás a menos de 60 metros, y al encontrarlo.
+- Voces de un ejército en su idioma, sea cual sea el del juego, en data/voces/nacionales/<nación>_<n>/ (para las voces en polaco que prepara la comunidad). Los mensajes de radio de un soldado usan su voz nacional si tiene esa frase.
+- Un vehículo con valor vacío en la ficha («tanque": "") ya no se pone, aunque el ejército lo tenga. El guion de una campaña puede cambiar los vehículos y los aliados de una sola misión («vehiculos» y «aliados»).
+- herramientas/crear_campanas.py conserva las traducciones de otros idiomas que ya estén en data/campanas (el chino) mientras el texto español no cambie.
+
+### Idiomas
+
+- Chino simplificado, aportado por la comunidad (peticiones de cambio 2 y 3 de gxmygm-stack): catálogo completo, las campañas, los mods, los siete manuales, los LEEME y README_zh.md. Un Windows en chino arranca el juego en chino.
+- Lo que falte en un idioma sale en inglés, no en español; el español es el origen y siempre está completo (i18n.cadena y i18n.de_dict). Vale para los textos, las campañas, las frases de voz, los retos, el glosario, los manuales y los LEEME de los mods.
+- Documentación en inglés: los siete manuales (manual_en.html, teclas_en.html...), CHANGELOG_en.md, CONTRIBUTING_en.md, los LEEME_en.txt de cada carpeta y docs/mods_en.md, packs_en.md, traducir_en.md y HELP_en.md. Y en chino, CONTRIBUTING_zh.md.
+- Traducidos al inglés los nombres que entraron con la petición 3: rangos, personajes de campaña, zonas de los objetivos y «Bot {n}».
+- Inglés: «Cambiar de arma solo al quedarte sin munición» decía «only when out of ammunition»; ahora «automatically when you run out of ammunition».
+- herramientas/verificar_docs.py no mira los nombres de teclas de los manuales traducidos (que los escriben en su idioma), pero sí sus enlaces.
+
+### GitHub
+
+- Plantillas de incidencias (fallo, mejora, sonidos o voces, traducción) y de petición de cambio, con el enlace de donación, como en Puerto Bravo. CONTRIBUTING explica en los tres idiomas que las colaboraciones con código se agradecen y que las peticiones hechas con IA que no traen código se cerrarán.
+
+### Pruebas
+
+- test_148_idiomas.py (el respaldo en inglés, los catálogos completos y que cada manual y LEEME tenga su traducción) y test_148_polonia.py (los ejércitos, las escuadras aliadas, la intercepción y los secretos que suenan).
+
 ## 1.4.7, 2026-12-12
 
 ### Los bots ya no estrellan los vehículos (foro)

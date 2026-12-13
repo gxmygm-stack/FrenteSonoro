@@ -1,0 +1,59 @@
+SOUND FRONT VOICES
+
+What is in this folder
+
+Here are the game's spoken lines: team radio messages, squad orders, combat shouts and command announcements. Each line is in a separate sound file.
+
+The files are organized like this: first one folder per language (es for Spanish, en for English), inside it one folder per voice set, and inside that one file per line. For example, the line "Grenade!" spoken by the first Allied soldier in Spanish is in:
+es\aliado_1\grito_granada.ogg
+
+There are seven voice sets:
+aliado_1, aliado_2 and aliado_3: soldiers of the Allied side.
+eje_1, eje_2 and eje_3: soldiers of the Axis side.
+mando: the headquarters narrator.
+
+Each language also has a narrador folder, with the campaign narration: the prologue, the epilogue and what is told at the start and end of each mission. Its files are named with the campaign identifier followed by prologo or epilogo, or with the mission number followed by inicio or fin. For example: es\narrador\marea_de_acero_prologo.ogg or es\narrador\marea_de_acero_2_inicio.ogg. These clips are long: they can last over a minute.
+
+The list of lines, with each key, its text in each language and its group, is in the frases.json file. The key is the file name without the extension.
+
+The files have no radio effect. The game adds that effect when it plays them.
+
+Where they come from
+
+The voices were generated with the Phonon voice engine, by Gradium, under the Creative Commons Attribution-NonCommercial 4.0 licence: they can be used for non-commercial purposes, crediting Gradium. The details are in CREDITOS.md.
+
+If a line is missing
+
+If a file is missing, or cannot be read, the game does not go silent: it says that line with the screen reader or with the synthetic voice you have set up. So you can delete the voices you do not like without breaking anything.
+
+How to use your own recordings
+
+1. Record the line. Preferably in mono, with no long silences at the start or end, and without a radio effect. Keep it under 4 seconds.
+2. Save it in OGG or WAV format.
+3. Give it exactly the same name as the file you want to replace, and leave it in the same folder. For example, to change "Grenade!" for the first Allied soldier: es\aliado_1\grito_granada.ogg or es\aliado_1\grito_granada.wav.
+4. If you use WAV, delete the OGG that had that name, so the two are not both there.
+
+The tool that generates the voices never overwrites a WAV file with the same name as a line, so your WAV recordings are safe if the voices are generated again. If you save them as OGG, do not use the --forzar option when regenerating.
+
+How to add another language
+
+1. Create a folder with the two-letter language code, for example fr for French or pt for Portuguese.
+2. Inside it, create the seven voice set folders, with the same names: aliado_1, aliado_2, aliado_3, eje_1, eje_2, eje_3 and mando.
+3. Put the line files in each one, with the same names as in the es folder.
+
+If you would rather generate them with the voice engine: add the text in that language to each line in frases.json (next to es and en, with the language code), add the voice for that language to each voice set in the "voces" section, and run the tool with --idioma and the code. The Phonon model then needs a folder named voces_ followed by the code, for example voces_fr, with the voices for that language.
+
+How to generate the voices again
+
+You need a Python with the ptts, numpy and soundfile packages, and the Phonon model folder. From the game folder:
+
+python herramientas\generar_voces.py --motor carpeta_del_modelo --idioma es,en
+
+The model folder can also be given with the FRENTE_MOTOR_VOZ environment variable. Other options:
+--solo followed by keys separated by commas: generates only those lines.
+--forzar: also regenerates what was already there.
+--sapi: uses the Windows SAPI voices instead of Phonon.
+--comprobar: generates nothing, only checks that all the lines are there and can be read.
+--narrador: generates the campaign narration (or, with --comprobar, checks it) instead of the lines. It reads the texts from data\campanas; with --campanas you can give another folder.
+
+If Phonon cannot run on the computer, the tool says so and uses the Windows SAPI voices.

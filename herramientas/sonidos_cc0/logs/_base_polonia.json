@@ -1,0 +1,67 @@
+[
+ {
+  "name": "clamor_polonia",
+  "sid": "438414",
+  "start": 25.8,
+  "dur": 4.5,
+  "ch": 1,
+  "loop": false,
+  "lufs_in": -30.979276792112532,
+  "gain": 12.979276792112532,
+  "peak": -8.158965110778809,
+  "srcch": 1,
+  "trimmed": true
+ },
+ {
+  "name": "clamor_polonia__2",
+  "sid": "438414",
+  "start": 15.6,
+  "dur": 4.4,
+  "ch": 1,
+  "loop": false,
+  "lufs_in": -28.0907496876758,
+  "gain": 10.0907496876758,
+  "peak": -7.744017124176025,
+  "srcch": 1,
+  "trimmed": true
+ },
+ {
+  "name": "oso_wojtek",
+  "sid": "763026",
+  "start": 1.15,
+  "dur": 1.6000226757369616,
+  "ch": 1,
+  "loop": false,
+  "lufs_in": -39.4188115880398,
+  "gain": 19.4188115880398,
+  "peak": -2.252164125442505,
+  "srcch": 2,
+  "trimmed": true
+ },
+ {
+  "name": "oso_wojtek__2",
+  "sid": "763026",
+  "start": 3.9,
+  "dur": 1.9282086167800454,
+  "ch": 1,
+  "loop": false,
+  "lufs_in": -39.057585925765956,
+  "gain": 16.958343821012146,
+  "peak": -1.5,
+  "srcch": 2,
+  "trimmed": true
+ },
+ {
+  "name": "campana_alarma",
+  "sid": "678345",
+  "start": 0.0,
+  "dur": 4.5,
+  "ch": 1,
+  "loop": false,
+  "lufs_in": -19.129343271973962,
+  "gain": 1.1293432719739616,
+  "peak": -8.289371490478516,
+  "srcch": 2,
+  "trimmed": true
+ }
+]

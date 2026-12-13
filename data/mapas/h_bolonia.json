@@ -1,0 +1,56 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_bolonia",
+ "orden": 153,
+ "nombre": "Bolonia",
+ "descripcion": "Del 9 al 21 de abril de 1945. Operación Buckland: los polacos cruzan los diques del Senio y del Santerno, persiguen a los paracaidistas por la llanura del Po y entran los primeros en Bolonia.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "",
+ "tamano": 1700,
+ "semilla": 6665,
+ "relieve": 0.15,
+ "num_banderas": 7,
+ "num_pueblos": 4,
+ "vegetacion": 0.5,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Los diques del Senio",
+  "Castel Bolognese",
+  "El río Santerno",
+  "Imola",
+  "Castel San Pietro Terme",
+  "El río Idice",
+  "Piazza Maggiore"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Polonia",
+   "nacion": "polonia_oeste"
+  },
+  "B": {
+   "nombre": "Alemania",
+   "nacion": "alemania"
+  }
+ },
+ "nombres_pueblos": [
+  "Castel Bolognese",
+  "Imola",
+  "Castel San Pietro Terme",
+  "Bolonia"
+ ],
+ "aniversario": "1945-04-09",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Piazza Maggiore",
+   "nombre": "La plaza de los liberadores",
+   "texto": "El 21 de abril de 1945, hacia las seis de la mañana, el 9.º Batallón de Fusileros de los Cárpatos entró el primero en Bolonia. La ciudad acuñó después medallas para los liberadores que entraron primero."
+  }
+ ]
+}

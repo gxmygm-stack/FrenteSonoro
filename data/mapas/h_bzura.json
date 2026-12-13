@@ -1,0 +1,56 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_bzura",
+ "orden": 147,
+ "nombre": "El Bzura",
+ "descripcion": "Del 9 al 22 de septiembre de 1939. La mayor batalla de la campaña: los ejércitos Poznań y Pomorze cruzan el Bzura de noche y hacen retroceder a una división alemana entre trigales, estanques y aldeas.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "",
+ "tamano": 1600,
+ "semilla": 4968,
+ "relieve": 0.2,
+ "num_banderas": 7,
+ "num_pueblos": 4,
+ "vegetacion": 0.5,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "El vado de Sobota",
+  "Łęczyca",
+  "Piątek",
+  "Góra Świętej Małgorzaty",
+  "El palacio de Walewice",
+  "Głowno",
+  "Stryków"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Polonia",
+   "nacion": "polonia_1939"
+  },
+  "B": {
+   "nombre": "Alemania",
+   "nacion": "alemania_1939"
+  }
+ },
+ "nombres_pueblos": [
+  "Łęczyca",
+  "Piątek",
+  "Głowno",
+  "Stryków"
+ ],
+ "aniversario": "1939-09-09",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "El palacio de Walewice",
+   "nombre": "Los estanques de Walewice",
+   "texto": "En la noche del 9 al 10 de septiembre de 1939, los ulanos del 17.º Regimiento de Wielkopolska combatieron aquí, entre un palacio clasicista y unos estanques de peces de cuatro kilómetros."
+  }
+ ]
+}

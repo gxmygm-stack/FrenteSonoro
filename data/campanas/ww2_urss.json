@@ -1284,7 +1284,13 @@
       "nacion": "urss",
       "vehiculos": {
        "tanque_pesado": "is2"
-      }
+      },
+      "aliados": [
+       {
+        "nacion": "polonia_este",
+        "proporcion": 0.3
+       }
+      ]
      },
      "B": {
       "nombre": "Alemania",

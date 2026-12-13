@@ -1,0 +1,55 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_breda",
+ "orden": 156,
+ "nombre": "Breda",
+ "descripcion": "Del 28 al 30 de octubre de 1944. La división de Maczek rodea Breda y la libera sin preparación artillera, para no dañar a sus vecinos ni su casco antiguo.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "",
+ "tamano": 1300,
+ "semilla": 4772,
+ "relieve": 0.1,
+ "num_banderas": 6,
+ "num_pueblos": 4,
+ "vegetacion": 0.45,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Gilze",
+  "Molenschot",
+  "El canal del Mark",
+  "Ginneken",
+  "El Grote Markt",
+  "El castillo de Breda"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Polonia",
+   "nacion": "polonia_oeste"
+  },
+  "B": {
+   "nombre": "Alemania",
+   "nacion": "alemania"
+  }
+ },
+ "nombres_pueblos": [
+  "Gilze",
+  "Molenschot",
+  "Ginneken",
+  "Breda"
+ ],
+ "aniversario": "1944-10-28",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "El Grote Markt",
+   "nombre": "La plaza mayor de Breda",
+   "texto": "Los polacos atacaron sin preparación artillera para no dañar la ciudad. Todos los soldados que la liberaron recibieron la ciudadanía honoraria de Breda, y el general Maczek está enterrado aquí desde 1994."
+  }
+ ]
+}

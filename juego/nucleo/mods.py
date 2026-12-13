@@ -113,11 +113,14 @@ def activar(ident: str, si: bool) -> None:
 
 
 def leeme(m: dict) -> str:
-	from .i18n import actual
-	codigo = actual()
-	preferidos = (f"LEEME_{codigo}.txt", f"README_{codigo}.txt")
-	if codigo == "en":
-		preferidos += ("LEEME_en.txt", "README_en.txt", "README.txt")
+	from .i18n import ORIGEN, cadena
+	preferidos: tuple = ()
+	for codigo in cadena():           # el del idioma del juego, luego el inglés y al final el español
+		if codigo == ORIGEN:
+			break
+		preferidos += (f"LEEME_{codigo}.txt", f"README_{codigo}.txt")
+		if codigo == "en":
+			preferidos += ("README.txt",)
 	for nombre in preferidos + ("LEEME.txt", "LEEME.md", "README.txt"):
 		p = m["ruta"] / nombre
 		if p.exists():

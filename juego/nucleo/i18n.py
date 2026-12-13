@@ -3,7 +3,9 @@
 - ``tr("texto")`` traduce al idioma del juego un texto escrito en español (el idioma de origen).
 - ``es("texto")`` solo marca un texto para que la herramienta de extracción lo recoja; se traduce después con ``tr``.
 - Los catálogos son JSON planos en ``data/idiomas/<código>/textos.json``: {"texto de origen": "traducción"}.
-  Lo que falta sale en español: una traducción a medias nunca rompe el juego.
+  Lo que falta en un idioma sale en inglés y, si tampoco está en inglés, en español (el origen, que siempre está
+  completo): una traducción a medias nunca rompe el juego ni mezcla tres idiomas sin necesidad. ``cadena()`` da ese
+  orden y ``de_dict()`` lo aplica a los textos de datos que vienen como {"es": ..., "en": ..., "zh": ...}.
 - Los huecos ``{nombre}`` se rellenan con ``.format`` después de traducir; la traducción debe conservarlos.
 - Nunca se traduce lo que el programa compara: identificadores, claves de datos, nombres de archivo o del protocolo.
 
@@ -19,7 +21,6 @@ Opciones, ese manda. ``FRENTE_IDIOMA`` (variable de entorno) manda sobre «auto�
 """
 from __future__ import annotations
 
-import json
 import os
 import re
 
@@ -133,26 +134,60 @@ def elegido_solo() -> bool:
 	return bool(_estado.get("elegido_solo"))
 
 
+def cadena(idioma: str | None = None) -> list[str]:
+	"""En qué orden se buscan los textos: el idioma del juego, luego el inglés y al final el español (el origen)."""
+	idioma = idioma or actual()
+	out = []
+	for c in (idioma, RESERVA, ORIGEN):
+		if c and c not in out:
+			out.append(c)
+	return out
+
+
+def de_dict(d, defecto: str = "") -> str:
+	"""El texto de un dato por idiomas ({"es": ..., "en": ...}) en el idioma del juego; lo que falte, en inglés y
+	después en español. Un texto suelto se traduce con ``tr``."""
+	if isinstance(d, str):
+		return tr(d)
+	if not isinstance(d, dict):
+		return defecto if d is None else str(d)
+	for c in cadena():
+		v = d.get(c)
+		if isinstance(v, str) and v:
+			return v
+	return next((v for v in d.values() if isinstance(v, str) and v), defecto)
+
+
+def _catalogo_de(idioma: str) -> dict:
+	"""El catálogo de un idioma, con lo que traen los mods. Vacío para el español o si no hay."""
+	if idioma == ORIGEN:
+		return {}
+	catalogo: dict = {}
+	try:
+		datos = leer_json(rutas.idiomas() / idioma / "textos.json")
+		catalogo = datos.get("textos", datos) if isinstance(datos, dict) else {}
+		catalogo = {k: v for k, v in catalogo.items() if isinstance(v, str) and v}
+	except (OSError, ValueError):
+		catalogo = {}
+	from . import mods
+	for c in mods.carpetas("idiomas", idioma):         # los mods traen sus propias traducciones
+		try:
+			extra = leer_json(c / "textos.json")
+			extra = extra.get("textos", extra) if isinstance(extra, dict) else {}
+			catalogo.update({k: v for k, v in extra.items() if isinstance(v, str) and v})
+		except (OSError, ValueError):
+			pass
+	return catalogo
+
+
 def cargar(idioma: str | None = None) -> str:
 	auto = not idioma or _normal(idioma) == AUTO
 	idioma = elegir(idioma)
 	catalogo: dict = {}
-	if idioma != ORIGEN:
-		ruta = rutas.idiomas() / idioma / "textos.json"
-		try:
-			datos = leer_json(ruta)
-			catalogo = datos.get("textos", datos) if isinstance(datos, dict) else {}
-			catalogo = {k: v for k, v in catalogo.items() if isinstance(v, str) and v}
-		except (OSError, ValueError):
-			catalogo = {}
-		from . import mods
-		for c in mods.carpetas("idiomas", idioma):         # los mods traen sus propias traducciones
-			try:
-				extra = leer_json(c / "textos.json")
-				extra = extra.get("textos", extra) if isinstance(extra, dict) else {}
-				catalogo.update({k: v for k, v in extra.items() if isinstance(v, str) and v})
-			except (OSError, ValueError):
-				pass
+	# 1.4.8: lo que falte en el idioma elegido sale en inglés, no en español. Se carga primero el inglés y encima el
+	# idioma elegido; el español no necesita catálogo porque es el texto de origen.
+	for cod in reversed(cadena(idioma)[:-1]):
+		catalogo.update(_catalogo_de(cod))
 	_estado.update(idioma=idioma, catalogo=catalogo, elegido_solo=auto)
 
 	return idioma

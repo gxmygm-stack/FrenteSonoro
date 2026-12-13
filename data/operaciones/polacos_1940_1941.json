@@ -1,0 +1,44 @@
+{
+ "id": "polacos_1940_1941",
+ "orden": 18,
+ "nombre": "Del cielo de Londres al desierto",
+ "guerra": "segunda_guerra",
+ "descripcion": "1940 y 1941: el escuadrón 303 en la batalla de Inglaterra y la Brigada de los Cárpatos en Gazala.",
+ "narracion": "Polonia ha caído, pero sus soldados siguen luchando: primero en el cielo de Inglaterra, después en el desierto de Libia.",
+ "tickets": 150,
+ "batallones": 3,
+ "fases": [
+  {
+   "mapa": "h_inglaterra_1940",
+   "nombre": "El cielo de Inglaterra",
+   "narracion": "Los Hurricane polacos despegan de Northolt contra los bombarderos que cruzan el Canal.",
+   "hora": "dia",
+   "clima": "despejado",
+   "invertir": true
+  },
+  {
+   "mapa": "h_gazala",
+   "nombre": "Gazala",
+   "narracion": "Diciembre de 1941. Los fusileros de los Cárpatos asaltan las cotas de la línea de Gazala.",
+   "hora": "dia",
+   "clima": "viento",
+   "invertir": true
+  }
+ ],
+ "refuerzos": {
+  "A": {
+   "tipo": "artilleria_pesada",
+   "nombre": "Los cañones de veinticinco libras"
+  },
+  "B": {
+   "tipo": "bombarderos",
+   "nombre": "Los bombarderos del Eje"
+  }
+ },
+ "final_A": "Los polacos cumplen su misión.",
+ "final_B": "El Eje mantiene la línea.",
+ "bandos": {
+  "A": "Polonia",
+  "B": "Eje"
+ }
+}

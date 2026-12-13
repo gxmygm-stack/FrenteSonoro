@@ -1,0 +1,51 @@
+Sound Front HRTFs
+=================
+
+An HRTF is the "head profile" that OpenAL Soft uses to compute surround sound: how a sound changes depending on
+whether it comes from the front, from behind, from above or from one side. Every head and every ear is different,
+and an HRTF that does not fit you mixes up front and back. That is why the game lets you choose: 3D sound lab,
+"Choose the HRTF", or Options, Sound and music, Mix, ears and propagation, "Head type (HRTF)".
+
+What is in this folder
+----------------------
+
+- "Frente Sonoro cabeza pequena", "mediana" and "grande" (.mhr): small, medium and large head profiles,
+  computed with a model of a spherical head and the outer ear (Brown and Duda, 1998). They do not copy any
+  database: they are created by herramientas\crear_hrtf.py and belong to this project, under its same licence.
+  They mainly change the time difference between the two ears, which depends on the size of the head.
+- "SADIE II cabeza artificial KU100", "SADIE II cabeza artificial KEMAR", "SADIE II persona H3" and "SADIE II persona H4"
+  (.mhr): HRTFs really measured on two artificial measurement heads and on two people, from the SADIE II database of
+  the University of York (Apache 2.0 licence; notice, changes and licence text in LICENCIA_SADIE_II.txt).
+  Converted with herramientas\convertir_sofa.py. If the computed profiles mix up front and back for you, try
+  these: each one matches a different real head.
+- The "default" profile is not here: it is built into OpenAL Soft (soft_oal.dll). It was measured on a real
+  person (SADIE II database, subject D1, from the University of York, Apache 2.0 licence) and is usually the best
+  starting point.
+
+How to add your own
+-------------------
+
+1. Get an .mhr file (the OpenAL Soft format). If you have an HRTF in SOFA format, convert it with the makemhr
+   tool that comes with the OpenAL Soft source code. You give it a definition file (.def) that says which SOFA
+   file each measurement comes from (the utils folder of the OpenAL Soft source has examples, such as
+   MIT_KEMAR_sofa.def), for example:
+       makemhr -i=mi_hrtf.def -o="Mi HRTF.mhr"
+2. Copy it into this folder (data\hrtf) and open the game again. It will appear in the list with the file name.
+
+Databases of measured HRTFs with a free licence that can be converted (check the licence of each one before
+sharing the result):
+
+- SADIE II (University of York): 20 people, Apache 2.0 licence. https://zenodo.org/records/12092466
+- HUTUBS (TU Berlin): 96 people, CC BY 4.0 licence.
+- MIT KEMAR: a mannequin, free to use if you credit its authors (Gardner and Martin).
+
+The game does not download anything on its own.
+
+Technical details
+-----------------
+
+At startup, the game writes data\config\alsoft_frente.ini with "hrtf-paths" pointing to this folder and
+"default-hrtf = Built-In HRTF", and points to it with the ALSOFT_CONF variable (if you already have your own
+ALSOFT_CONF, it is respected, and then this folder is only used if your file includes it). OpenAL Soft also looks in
+%AppData%\openal\hrtf. The chosen HRTF is saved in the audio.hrtf_nombre option and is applied at startup with
+alcResetDeviceSOFT.

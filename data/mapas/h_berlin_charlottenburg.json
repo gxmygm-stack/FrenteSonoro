@@ -1,0 +1,56 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_berlin_charlottenburg",
+ "orden": 160,
+ "nombre": "Berlín: Charlottenburg y el Tiergarten",
+ "descripcion": "Del 30 de abril al 2 de mayo de 1945. La 1.ª División polaca Kościuszko protege a los carros soviéticos por la Bismarckstraße, toma la Escuela Politécnica y llega a la Columna de la Victoria.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "ruinas",
+ "tamano": 1200,
+ "semilla": 31611,
+ "relieve": 0.15,
+ "num_banderas": 7,
+ "num_pueblos": 4,
+ "vegetacion": 0.25,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Karl-August-Platz",
+  "La Ópera Alemana",
+  "La Bismarckstraße",
+  "La Escuela Politécnica",
+  "La Puerta de Charlottenburg",
+  "La estación de Tiergarten",
+  "La Columna de la Victoria"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Polonia",
+   "nacion": "polonia_este"
+  },
+  "B": {
+   "nombre": "Alemania",
+   "nacion": "alemania"
+  }
+ },
+ "nombres_pueblos": [
+  "Charlottenburg",
+  "Tiergarten",
+  "Moabit",
+  "Großer Stern"
+ ],
+ "aniversario": "1945-04-30",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "La Columna de la Victoria",
+   "nombre": "La bandera del ángel",
+   "texto": "La mañana del 2 de mayo de 1945, cinco artilleros polacos subieron a lo alto de la columna y ataron una bandera blanca y roja junto a la estatua. Por eso el 2 de mayo es hoy en Polonia el Día de la Bandera."
+  }
+ ]
+}

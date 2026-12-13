@@ -260,12 +260,19 @@ class PantallaJuego(Pantalla):
 		«<nación>_2»... en data/voces/<idioma> o en un mod), se usa una de ellas; si no, las del bando."""
 		voces = self.app.voces
 		if self._avisos_peloton().get("voces_nacionales", True):
-			nac = str(getattr(self.mapa, "equipos", {}).get(equipo, {}).get("nacion", "") or "")
+			# 1.4.8: un soldado de una escuadra aliada de otro ejército habla con las voces de su nación
+			suyo = next((x.get("nac") for x in (self.estado or {}).get("soldados", []) if x.get("id") == sid), "")
+			nac = str(suyo or getattr(self.mapa, "equipos", {}).get(equipo, {}).get("nacion", "") or "")
 			if nac:
 				propias = sorted({v for v, _ in voces.disponibles if v.startswith(nac + "_")})
 				if propias:
 					return propias[int(sid) % len(propias)]
 		return voces.voz_de(sid, equipo)
+
+	def _voz_radio(self, sid, equipo: str, clave: str) -> str:
+		"""La voz de un mensaje de radio: la nacional del soldado si tiene esa frase grabada; si no, la del bando."""
+		voz = self._voz_soldado(sid, equipo)
+		return voz if self.app.voces.tiene(voz, clave) else self.app.voces.voz_de(sid, equipo)
 
 	def _vibrar_por(self, e: dict) -> None:
 		"""Vibración como aviso (Opciones, Mando): granada cerca, te dan, balas que pasan, banderas. Con la direccional,
@@ -1100,7 +1107,7 @@ class PantallaJuego(Pantalla):
 			clave = e.get("mensaje", "")
 			grabada = 0.0
 			if self._voces_activas():
-				grabada = self.app.voces.decir(self.app.voces.voz_de(e.get("quien", 0), e.get("quien_equipo") or mi_eq), clave, radio=True)
+				grabada = self.app.voces.decir(self._voz_radio(e.get("quien", 0), e.get("quien_equipo") or mi_eq, clave), clave, radio=True)
 			if grabada and not self.cfg.obtener("audio.leer_radio", False):
 				voz.historial.append(texto)
 			else:
@@ -1984,7 +1991,7 @@ class PantallaJuego(Pantalla):
 			que = datos.vehiculos().get(veh["tipo"], {}).get("nombre", tr("vehículo")) if veh else tr("vehículo")
 		else:
 			que = tr("enemigo") + " " + datos.clases().get(s.get("clase"), {}).get("nombre", "").lower()
-		pos = f", {i + 1} {tr('de')} {len(cands)}" if self.cfg.obtener("general.posicion_menus", True) else ""
+		pos = tr(", {i} de {n}").format(i=i + 1, n=len(cands)) if self.cfg.obtener("general.posicion_menus", True) else ""
 		tiro = ""
 		alcance = self._alcance_granada() if self.contexto() == "pie" else None
 		if alcance is not None and self._granada_mia()[1] > 0 and math.dist(self.oyente()[:2], c[2][:2]) <= alcance + 1.0:

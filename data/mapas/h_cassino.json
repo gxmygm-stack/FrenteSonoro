@@ -49,6 +49,19 @@
    "cerca": "La abadía",
    "nombre": "Las ruinas de la abadía",
    "texto": "El monasterio fue bombardeado y sus ruinas se convirtieron en una fortaleza."
+  },
+  {
+   "tipo": "lugar",
+   "cerca": "La cota 593",
+   "nombre": "Góra Ofiarna",
+   "texto": "Los polacos llaman a la cota 593 «Góra Ofiarna», el monte del Sacrificio. La 3.ª División de Fusileros de los Cárpatos luchó por ella del 12 al 17 de mayo de 1944; allí está su monumento."
+  },
+  {
+   "tipo": "lugar",
+   "cerca": "La cota 593",
+   "nombre": "Wojtek, el oso de la 22.ª Compañía",
+   "texto": "Un oso pardo encontrado de cachorro en Irán y alistado como soldado en la 22.ª Compañía de Suministro de Artillería del II Cuerpo polaco. Según contaban sus compañeros, en Monte Cassino ayudaba a cargar cajas de proyectiles.",
+   "sonido": "oso_wojtek"
   }
  ]
 }

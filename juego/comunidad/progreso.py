@@ -42,7 +42,7 @@ def config_progresion() -> dict:
 
 def texto(v) -> str:
 	if isinstance(v, dict):
-		return v.get(i18n.actual()) or v.get("es") or next(iter(v.values()), "")
+		return i18n.de_dict(v)
 	return str(v or "")
 
 

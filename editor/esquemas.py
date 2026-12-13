@@ -248,7 +248,7 @@ def validar_naciones(datos, ruta: Path | None, data: Path | None) -> list[str]:
 				for tipo, veh in n["vehiculos"].items():
 					if vehiculos is not None and tipo not in vehiculos:
 						errores.append(f"El ejército «{ident}»: el tipo de vehículo «{tipo}» no existe.")
-					if veh is None:
+					if veh is None or veh == "":          # vacío: ese ejército no lo tiene
 						continue
 					if not isinstance(veh, str):
 						errores.append(f"El ejército «{ident}»: el vehículo de «{tipo}» debe ser un identificador o vacío (null).")
@@ -666,7 +666,7 @@ def validar_mapa(ficha: dict, ruta: Path | None, data: Path | None) -> list[str]
 					for tipo, veh in eq["vehiculos"].items():
 						if vehiculos is not None and tipo not in vehiculos:
 							errores.append(f"El equipo {e} cambia el tipo de vehículo «{tipo}», que no existe.")
-						if veh is not None and (not isinstance(veh, str) or (vehiculos is not None and veh not in vehiculos)):
+						if veh is not None and veh != "" and (not isinstance(veh, str) or (vehiculos is not None and veh not in vehiculos)):
 							errores.append(f"El equipo {e} usa como «{tipo}» el vehículo «{veh}», que no existe.")
 	return errores
 

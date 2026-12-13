@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sound Front mods guide</title>
+<style>body{font-family:Segoe UI,Arial,sans-serif;font-size:1.1em;line-height:1.5;max-width:50em;margin:1em auto;padding:0 1em}kbd{font-family:inherit;font-weight:bold}</style>
+</head>
+<body>
+<h1>Sound Front mods guide</h1>
+<p>This guide explains what a mod is, how to install, enable and disable one, and what each example mod that comes with the game includes. Navigate it by headings. Back to the <a href="manual_en.html">manual</a>.</p>
+
+<h2 id="indice">Contents</h2>
+<ul>
+<li><a href="#que-es">What a mod is</a></li>
+<li><a href="#activar">Enabling and disabling a mod</a></li>
+<li><a href="#instalar">Installing and removing a mod</a></li>
+<li><a href="#donde">Where a mod's content appears</a></li>
+<li><a href="#ejemplos">The example mods</a></li>
+<li><a href="#problemas">If something doesn't work</a></li>
+<li><a href="#hacer">Making your own mod</a></li>
+</ul>
+
+<h2 id="que-es">What a mod is</h2>
+<p>A mod is a folder that extends the game without touching anything standard. It can include:</p>
+<ul>
+<li>New armies, with their weapons and vehicles, and even a new era.</li>
+<li>Maps, including historical battles.</li>
+<li>Single missions and narrated campaigns.</li>
+<li>Sounds, complete sound packs, music and voices.</li>
+<li>Changes to the enemy's intelligence.</li>
+<li>Translations of its texts.</li>
+</ul>
+<p>Whatever a mod does not include stays as standard. If you disable the mod, the game goes back to how it was.</p>
+
+<h2 id="activar">Enabling and disabling a mod</h2>
+<ol>
+<li>In the main menu, choose "Mods".</li>
+<li>You hear that changes apply when you reopen the game, followed by the list of installed mods. Each one says its name and whether it is "active" or "off". <kbd>F1</kbd> reads its description.</li>
+<li>Press <kbd>Enter</kbd> on the mod you want.</li>
+<li>Its menu has three options:
+<ul>
+<li>"Enable" or "Disable", depending on its current state.</li>
+<li>"Read what it includes and how it's made": its LEEME file, which you read line by line with the arrows. With the game in English, the English LEEME is read.</li>
+<li>"Information": its version, author and license.</li>
+</ul></li>
+<li>Choose "Enable" or "Disable". The game says the mod will be enabled or disabled when the game restarts.</li>
+<li>Exit the game and open it again. Until then, the change has no effect.</li>
+</ol>
+<p>Each mod says in its info file whether it comes enabled or not. The example mods come enabled, except "The Last Trench", which changes things in every match.</p>
+
+<h2 id="instalar">Installing and removing a mod</h2>
+<ol>
+<li>Download or copy the mod's folder. Inside it there must be a file called mod.json.</li>
+<li>Copy it into the data\mods folder, in the game folder. For example, FrenteSonoro\data\mods\mi_mod.</li>
+<li>Open the game. The mod appears in the Mods menu.</li>
+</ol>
+<p>To remove a mod completely, close the game and delete its folder from data\mods. If you only want to stop using it for a while, disable it in the Mods menu: that way you don't lose it.</p>
+<p>Which mods you have enabled or disabled is saved in data\config\mods.json. It is not lost when you update the game.</p>
+
+<h2 id="donde">Where a mod's content appears</h2>
+<ul>
+<li>Its armies: in Play, Quick match, under "War" and in each side's armies, and in Learn and help, Arsenal. If it includes a new era, it appears as one more war.</li>
+<li>Its historical maps: in Play, Historical battles, and in quick match.</li>
+<li>Its campaigns: in Play, Campaigns, under its war.</li>
+<li>Its single missions: in Play, Missions.</li>
+<li>Its sound packs: in Options, Sound and music, Sound pack.</li>
+<li>Its music: plays by itself in its situation. Some mods add it to the standard music and others replace it.</li>
+<li>Its sounds and voices: play by themselves in matches. You can hear the sounds in Learn and help, Learn the sounds.</li>
+</ul>
+
+<h2 id="ejemplos">The example mods</h2>
+<p>The game comes with ten finished mods in data\mods. They are for playing and also serve as examples for making your own: each one explains in its LEEME, in Spanish (LEEME.txt) and in English (LEEME_en.txt), what it includes and, file by file, how it is made. All of them come enabled except "The Last Trench".</p>
+
+<h3 id="corea">Korean War (1950-1953)</h3>
+<p>A new era, "Korean War", which appears under its name in quick match, in historical battles and in campaigns.</p>
+<ul>
+<li>Four armies: the United States and the UN, South Korea, North Korea and the Chinese People's Volunteers, with their weapons and vehicles of the period: the super bazooka, the M46 Patton tank, the F-86 Sabre and MiG-15 jets, the Corsair with napalm, the H-13 Sioux medevac helicopter, the T-34/85 and the Goryunov machine gun, among others.</li>
+<li>Six historical maps: The Pusan Perimeter, Inchon, Seoul, The Chosin Reservoir, Heartbreak Ridge and Pork Chop Hill.</li>
+<li>The campaign "Land of the Morning Calm", with seven missions, alternating sides.</li>
+<li>Two single missions: The barricades of Seoul and Night Patrol at Pork Chop.</li>
+<li>Sounds and music of its own period.</li>
+</ul>
+
+
+
+<h3 id="archipielago">The Archipelago of Ash</h3>
+<p>An invented war between volcanic islands, with its own era, "The Archipelago of Ash", which appears in quick match alongside the Second World War and Vietnam. Nothing is real: both armies, their weapons and their names are original, with technology similar to that of the 1940s.</p>
+<ul>
+<li>Two armies: the League of the Free Islands, fishermen and dockworkers, and the Protectorate of Korvan, the mainland power.</li>
+<li>Thirteen new weapons and eight new vehicles, with their sounds.</li>
+<li>Five maps: The Grisal Heights, The Sarga Reefs, The Brasa Caldera, Tizón Island and Puerto Salmuera.</li>
+<li>The campaign "The Last Bell", with seven missions, with the League.</li>
+<li>Two single missions: The Fire Regatta and The Wind of the Leviathans.</li>
+<li>Music of its own era.</li>
+</ul>
+
+<h3 id="comandos">Special Operations (1940-1945)</h3>
+<p>Stealth, sabotage and infiltration with the British Commandos, the SAS and the Norwegian resistance.</p>
+<ul>
+<li>Three armies: British Commandos, Norwegian resistance and a German garrison of sentries and patrols.</li>
+<li>Commando weapons: the silenced De Lisle carbine, the Welrod pistol, the Fairbairn-Sykes knife, Lewes bombs and limpet mines, among others. Vehicles such as the SAS jeep, the Cockle canoe and the Fairmile launch.</li>
+<li>Five historical maps: Vemork in Telemark, Saint-Nazaire, Sidi Haneish, Måløy and Bordeaux.</li>
+<li>The campaign "Special Operations", with seven missions.</li>
+<li>Three single missions: The Gironde Patrol, The Fuka Pilot and Snow at the Gate.</li>
+<li>Stealth, tension and briefing music.</li>
+</ul>
+
+<h3 id="filipinas">The Islands of the Promise (Philippines, 1941-1945)</h3>
+<p>The war in the Philippines, from Bataan to Manila, told by the Philippine Scouts and the guerrillas.</p>
+<ul>
+<li>Two new armies: the USAFFE with the Philippine Scouts, and the Filipino guerrillas, who ambush and vanish and can spawn in a carabao cart. Japan and the United States are the standard ones.</li>
+<li>Five historical maps: Bataan and the Abucay line, Corregidor and the Malinta tunnel, Red Beach in Leyte Gulf, the Cabanatuan camp and Manila in 1945.</li>
+<li>The campaign "The Islands of the Promise", with seven missions, with Corporal Andrés Macaraeg, a Philippine Scout.</li>
+<li>Two single missions: the return to Corregidor and Red Beach at Leyte.</li>
+<li>Its own sounds, ambiences and music.</li>
+</ul>
+
+<h3 id="gran-guerra">The Great War (1914-1918)</h3>
+<p>The First World War, as a new era: trenches, mud, slow biplanes and the first tanks. There are no helicopters, jets, ships or jeeps.</p>
+<ul>
+<li>Four armies: France, the German Empire, the British Empire and the United States in 1918, with their weapons of the period, such as the Lebel rifle, the Chauchat, the MG 08, the Lewis gun and the trench shotgun.</li>
+<li>Five maps: Verdun and Fort Douaumont, the Somme at Beaumont-Hamel, Cambrai and the tanks of Flesquières, Passchendaele and Belleau Wood.</li>
+<li>The campaign "Letters from the Mud", with six missions, with characters from both sides of no man's land, from the Christmas truce of 1914 to the armistice.</li>
+<li>Two single missions: Cambrai: Flesquières ridge, and Verdun: they shall not pass.</li>
+<li>Sounds, voices and four music tracks that only play in First World War matches. English translation.</li>
+</ul>
+
+<h3 id="invierno">Winter War (Finland, 1939-1940)</h3>
+<p>The war between Finland and the Soviet Union in the snow.</p>
+<ul>
+<li>Two armies: Finland, few in number and on skis, and the Soviet Union of 1939.</li>
+<li>Finnish weapons such as the Suomi submachine gun, the Lahti-Saloranta machine gun and the Molotov cocktail, which leaves the ground burning for a few seconds.</li>
+<li>Five snow maps: Kollaa, the Raate road, Summa on the Mannerheim line, Suomussalmi and Taipale.</li>
+<li>The Finnish campaign "Forty Below", with seven missions.</li>
+<li>Two single missions: The ice at Taipale and Lookout at Kollaa.</li>
+<li>Its own sounds and music.</li>
+</ul>
+
+<h3 id="paracaidistas">Wings and Silk: airborne operations (1941-1945)</h3>
+<p>Paratroopers and gliders: Crete, Pegasus Bridge, Eben-Emael, Nijmegen and the Rhine.</p>
+<ul>
+<li>Transport planes you jump from by parachute: spawn in your side's plane or board it on the airstrip, and press <kbd>E</kbd> to jump out of the door in the air. In free fall, <kbd>P</kbd> or <kbd>J</kbd> opens the parachute. Gliders that fly like slow planes with no engine.</li>
+<li>Three airborne armies (German, British and American) and Belgium in 1940.</li>
+<li>Five maps: Crete, Eben-Emael, Nijmegen and its bridge, Pegasus Bridge and Operation Varsity on the Rhine.</li>
+<li>The campaign "Wings and Silk", with seven missions.</li>
+<li>Two single missions: the dawn gliders at Eben-Emael and the Waal crossing at Nijmegen.</li>
+<li>Its own music.</li>
+</ul>
+
+<h3 id="resistencia">Resistance and Partisans (1941-1945)</h3>
+<p>The fight against occupation: the French Resistance, the Yugoslav Partisans, the Armia Krajowa of the Warsaw Uprising and the Norwegian resistance.</p>
+<ul>
+<li>Five armies: the four resistance movements, with weapons dropped by parachute, captured or made in secret, and almost no vehicles, and the German occupation forces.</li>
+<li>Five maps: the Vercors plateau, Brittany on the eve of D-Day, the Sutjeska, Warsaw's Old Town and the port of Bergen.</li>
+<li>The campaign "Voices in the Night", with seven sabotage, stealth and defense missions, linked by the radio from London.</li>
+<li>Two single missions: Sutjeska: the gorge, and Bergen: the quayside depot.</li>
+<li>Sounds, such as the clandestine transmitter and Radio London, voices, and four music tracks that add to the Second World War music. English translation.</li>
+</ul>
+
+<h3 id="sonido-epoca">Period Sound</h3>
+<p>An audio-only mod, with no weapons or armies.</p>
+<ul>
+<li>The sound pack "Archive recordings": the game's real recordings as if they were played through the speaker of a 1940s cinema, in a newsreel. Choose it in Options, Sound and music, Sound pack. Whatever it does not include plays with the standard sounds, and the orientation cues do not change.</li>
+<li>Five new music pieces, which add to the game's own.</li>
+<li>Period war-report and radio lines, and radio, teletype and gramophone sounds.</li>
+<li>Two example missions: Newsreel: The Beachhead, and The Eighteen Hundred Hours Bulletin.</li>
+</ul>
+
+<h3 id="ultima-trinchera">The Last Trench: wave survival</h3>
+<p>An arcade mode: hold out against waves of enemies that get harder and harder. It comes disabled: enable it in the Mods menu and reopen the game.</p>
+<ul>
+<li>Why it comes disabled: while it is active, it doubles the reserve ammunition of hand weapons for all armies, its combat music replaces the standard music, and its wave sounds replace some mission alerts, in every match. To go back to the normal game, disable it.</li>
+<li>Four small, enclosed maps: The hill fort, The silo farm, The crossroads church and Lighthouse island.</li>
+<li>Eight single missions of rising difficulty, in Missions, from "First Watch" to "The Last Trench".</li>
+<li>The campaign "Five Nights".</li>
+<li>Its own enemy intelligence level and more rhythmic music.</li>
+</ul>
+
+<h2 id="problemas">If something doesn't work</h2>
+<ul>
+<li><strong>The mod does not appear in the Mods menu</strong>: check that its folder is directly inside data\mods and not inside another folder, and that it has its mod.json file.</li>
+<li><strong>I enabled the mod and nothing changes</strong>: close the game and open it again. Mods are only loaded when the game opens.</li>
+<li><strong>An error appears or something from the mod is missing</strong>: if one of its files has an error, the game ignores it and writes it to the log, data\logs\sesion.log. You can open it from Learn and help, Manual and help, "Open the error log folder".</li>
+<li><strong>A mod asks for a newer version of the game</strong>: all the example mods need version 1.3.0 or later. Update the game.</li>
+<li><strong>I want to go back to the standard game</strong>: disable all mods in the Mods menu and reopen the game.</li>
+</ul>
+
+<h2 id="hacer">Making your own mod</h2>
+<p>A mod is made with JSON data files and sound files; no programming is needed. The easiest way is to copy an example mod and change it: read its LEEME from the Mods menu, with "Read what it includes and how it's made". The content editor (in Create, "Open the content editor") also opens mod files and creates a new mod from a template.</p>
+<p>The complete technical guide, with every field, is in the file docs\mods.md in the project's source code, on the GitHub page: <a href="https://github.com/hxebolax/FrenteSonoro">https://github.com/hxebolax/FrenteSonoro</a>.</p>
+<p>If you make a mod, put the license of your work in its info file and in its LEEME, together with the license of every sound, piece of music or voice that is not yours.</p>
+
+<p>Back to the <a href="manual_en.html">manual</a>.</p>
+</body>
+</html>

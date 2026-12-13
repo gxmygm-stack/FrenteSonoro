@@ -1,0 +1,109 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "resistencia_varsovia_krakowskie",
+ "orden": 347,
+ "nombre": "Varsovia: Krakowskie Przedmieście",
+ "descripcion": "Agosto de 1944. Entre Powiśle, junto al Vístula, y la avenida real de Krakowskie Przedmieście, los alemanes defienden la iglesia de la Santa Cruz, el cuartel de policía y la Universidad, convertida en fortaleza.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "ruinas",
+ "tamano": 900,
+ "semilla": 2308,
+ "relieve": 0.18,
+ "num_banderas": 5,
+ "num_pueblos": 2,
+ "vegetacion": 0.1,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Calle Tamka",
+  "Nowy Świat",
+  "Iglesia de la Santa Cruz",
+  "Cuartel de policía",
+  "Universidad de Varsovia"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Armia Krajowa",
+   "nacion": "res_armia_krajowa",
+   "vehiculos": {
+    "tanque": "sdkfz_251"
+   }
+  },
+  "B": {
+   "nombre": "Fuerzas de ocupación",
+   "nacion": "res_ocupacion",
+   "vehiculos": {
+    "tanque": "stug_iii",
+    "artilleria": "nebelwerfer"
+   }
+  }
+ },
+ "nombres_pueblos": [
+  "Powiśle",
+  "Krakowskie Przedmieście"
+ ],
+ "aniversario": "1944-08-23",
+ "tipos_obra": [
+  "barricada_res",
+  "sacos",
+  "nido"
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "humo_incendios",
+  "estados": {
+   "despejado": 3,
+   "humo_incendios": 3,
+   "lluvia": 1
+  }
+ },
+ "zonas": [
+  {
+   "nombre": "Calle Tamka",
+   "descripcion": "La calle que baja en cuesta hacia Powiśle y el Vístula. En un taller de la esquina con la calle Topiel se construye en secreto el autoblindado «Kubuś»."
+  },
+  {
+   "nombre": "Nowy Świat",
+   "descripcion": "La calle del Mundo Nuevo, de casas bajas con tiendas y cafés, ahora con los escaparates rotos y las persianas metálicas agujereadas."
+  },
+  {
+   "nombre": "Iglesia de la Santa Cruz",
+   "descripcion": "La iglesia barroca de la Santa Cruz, en Krakowskie Przedmieście. Sus campanas callan; en su nave hay soldados alemanes y ametralladoras."
+  },
+  {
+   "nombre": "Cuartel de policía",
+   "descripcion": "El cuartel de la policía en Krakowskie Przedmieście número 1, junto a la iglesia: muros de piedra y ventanas con sacos terreros."
+  },
+  {
+   "nombre": "Universidad de Varsovia",
+   "descripcion": "Los edificios de la Universidad, tras su verja: una fortaleza alemana que los insurgentes atacaron dos veces sin conseguir tomarla."
+  },
+  {
+   "nombre": "El taller de Kubuś",
+   "x": 380,
+   "y": 300,
+   "radio": 35,
+   "ambiente": "ruinas",
+   "descripcion": "El taller de Stanisław Kwiatkowski, en la esquina de las calles Tamka y Topiel. Huele a aceite y a metal caliente, y el martilleo sobre la chapa no para ni de noche."
+  }
+ ],
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Iglesia de la Santa Cruz",
+   "nombre": "La herida de los Goliath",
+   "texto": "Después de que los insurgentes tomaran la iglesia de la Santa Cruz el 23 de agosto de 1944, los alemanes destruyeron casi la mitad del templo con minas Goliath: pequeños vehículos de cadenas, dirigidos por cable y cargados de explosivo."
+  },
+  {
+   "tipo": "lugar",
+   "cerca": "Calle Tamka",
+   "nombre": "El autoblindado que se conserva",
+   "texto": "El «Kubuś» se construyó entre el 10 y el 23 de agosto de 1944 sobre un camión Chevrolet fabricado en Polonia, con una ametralladora y un lanzallamas. Lo diseñó el ingeniero Walerian Bielecki para la agrupación «Krybar». Atacó dos veces la Universidad y todavía se conserva."
+  }
+ ]
+}

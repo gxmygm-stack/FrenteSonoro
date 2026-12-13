@@ -1,0 +1,108 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "resistencia_varsovia_wola",
+ "orden": 345,
+ "nombre": "Varsovia: Wola",
+ "descripcion": "Agosto de 1944. Wola, el barrio obrero del oeste, es la puerta por la que llegan los refuerzos alemanes. Aquí combate la agrupación «Radosław», con los batallones de scouts «Zośka» y «Parasol», entre fábricas, cementerios y las ruinas del antiguo gueto.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "ruinas",
+ "tamano": 1000,
+ "semilla": 1944,
+ "relieve": 0.15,
+ "num_banderas": 6,
+ "num_pueblos": 2,
+ "vegetacion": 0.15,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Pałacyk Michlera",
+  "Calle Młynarska",
+  "Cementerio Evangélico",
+  "Calle Okopowa",
+  "Calle Gęsia",
+  "Gęsiówka"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Armia Krajowa",
+   "nacion": "res_armia_krajowa",
+   "vehiculos": {
+    "blindado": "res_barricada"
+   }
+  },
+  "B": {
+   "nombre": "Fuerzas de ocupación",
+   "nacion": "res_ocupacion",
+   "vehiculos": {
+    "tanque": "stug_iii",
+    "artilleria": "nebelwerfer"
+   }
+  }
+ },
+ "nombres_pueblos": [
+  "Wola",
+  "Muranów"
+ ],
+ "aniversario": "1944-08-05",
+ "tipos_obra": [
+  "barricada_res",
+  "sacos",
+  "nido"
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "despejado",
+  "estados": {
+   "despejado": 3,
+   "humo_incendios": 3,
+   "lluvia": 1
+  }
+ },
+ "zonas": [
+  {
+   "nombre": "Pałacyk Michlera",
+   "descripcion": "El palacete de Michler, en la calle Wolska: una casa señorial con jardín que defendió la primera compañía del batallón «Parasol»."
+  },
+  {
+   "nombre": "Calle Młynarska",
+   "descripcion": "La calle de los cementerios y de la cochera de tranvías, entre muros largos de ladrillo."
+  },
+  {
+   "nombre": "Cementerio Evangélico",
+   "descripcion": "Lápidas, panteones y árboles viejos junto a la calle Młynarska. Entre las tumbas se oye cada paso sobre la grava."
+  },
+  {
+   "nombre": "Calle Okopowa",
+   "descripcion": "La calle larga que separa los cementerios de las ruinas del gueto. Aquí la agrupación «Radosław» capturó dos carros Panther el 2 de agosto."
+  },
+  {
+   "nombre": "Calle Gęsia",
+   "descripcion": "La calle de la Oca, que da nombre al campo: a un lado, el muro y las torres de vigilancia; al otro, montañas de cascotes."
+  },
+  {
+   "nombre": "Gęsiówka",
+   "descripcion": "El campo de concentración de la calle Gęsia, entre muros y alambradas, guardado por unos noventa SS. Dentro trabajan presos judíos traídos de media Europa."
+  },
+  {
+   "nombre": "El antiguo gueto",
+   "x": 640,
+   "y": 640,
+   "radio": 60,
+   "ambiente": "ruinas",
+   "descripcion": "Un desierto de escombros: el gueto que los alemanes arrasaron después del levantamiento judío de 1943. No queda en pie casi ninguna casa y el viento levanta polvo de ladrillo."
+  }
+ ],
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Calle Okopowa",
+   "nombre": "Donde se capturaron los Panther",
+   "texto": "En esta zona de la calle Okopowa, el 2 de agosto de 1944, la agrupación «Radosław» capturó dos carros Panther. Con ellos se formó el pelotón acorazado de Wacław Micuta «Wacek». Uno, de nombre oficial «Pudel», era para todos «Magda»."
+  }
+ ]
+}

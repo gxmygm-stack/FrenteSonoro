@@ -5164,3 +5164,53 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
 - Cambios: recortado desde el segundo 0,00, 1,57 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-7,94 dB, pico a -8,19 dBFS).
 - Nota: Las campanillas reales de megafonía de una tienda, las que suenan antes de un aviso.
+
+## clamor_polonia.ogg
+
+- Clave: clamor_polonia (Gritos de soldados polacos al atacar: «¡Hurra!» y «¡Naprzód!».)
+- Original: G29-54-Men Yell  Riot.wav
+- Autor: craigsmith
+- Página: https://freesound.org/people/craigsmith/sounds/438414/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 25,80, 4,50 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+12,98 dB, pico a -8,16 dBFS).
+- Nota: No existe en CC0 ninguna grabación de soldados polacos gritando «¡Hurra!» o «¡Naprzód!». Es un grupo grande de hombres gritando enfurecidos (biblioteca antigua de cine), sin palabras reconocibles; no es polaco. Son tramos de la grabación distintos de los que usan los gritos italianos y survietnamitas.
+
+## clamor_polonia__2.ogg
+
+- Clave: clamor_polonia (Gritos de soldados polacos al atacar: «¡Hurra!» y «¡Naprzód!».)
+- Original: G29-54-Men Yell  Riot.wav
+- Autor: craigsmith
+- Página: https://freesound.org/people/craigsmith/sounds/438414/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 15,60, 4,40 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+10,09 dB, pico a -7,74 dBFS).
+- Nota: No existe en CC0 ninguna grabación de soldados polacos gritando «¡Hurra!» o «¡Naprzód!». Es un grupo grande de hombres gritando enfurecidos (biblioteca antigua de cine), sin palabras reconocibles; no es polaco. Son tramos de la grabación distintos de los que usan los gritos italianos y survietnamitas.
+
+## oso_wojtek.ogg
+
+- Clave: oso_wojtek (El oso Wojtek, el soldado oso del II Cuerpo Polaco, gruñe y resopla.)
+- Original: Bear Angry Growl
+- Autor: celldroid
+- Página: https://freesound.org/people/celldroid/sounds/763026/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 1,15, 1,60 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+19,42 dB, pico a -2,25 dBFS).
+- Nota: Grabación de campo real de un oso negro enfadado en una montaña de Canadá (el autor la hizo con la grabadora en el bolsillo); Wojtek era un oso pardo sirio. Se han cogido los gruñidos y resoplidos, no el rugido más fuerte: los osos no rugen como en el cine.
+
+## oso_wojtek__2.ogg
+
+- Clave: oso_wojtek (El oso Wojtek, el soldado oso del II Cuerpo Polaco, gruñe y resopla.)
+- Original: Bear Angry Growl
+- Autor: celldroid
+- Página: https://freesound.org/people/celldroid/sounds/763026/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 3,90, 1,93 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+16,96 dB, pico a -1,50 dBFS).
+- Nota: Grabación de campo real de un oso negro enfadado en una montaña de Canadá (el autor la hizo con la grabadora en el bolsillo); Wojtek era un oso pardo sirio. Se han cogido los gruñidos y resoplidos, no el rugido más fuerte: los osos no rugen como en el cine.
+
+## campana_alarma.ogg
+
+- Clave: campana_alarma (Campana de alarma de un aeródromo de la RAF: ¡todos a los aviones!)
+- Original: fire alarm bell
+- Autor: msx2plus
+- Página: https://freesound.org/people/msx2plus/sounds/678345/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,00, 4,50 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+1,13 dB, pico a -8,29 dBFS).
+- Nota: Una campana eléctrica real de alarma de incendios que suena sin parar y se apaga; en los aeródromos de la RAF de 1940 una campana parecida llamaba a los pilotos a despegar.

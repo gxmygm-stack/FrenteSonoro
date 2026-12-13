@@ -67,7 +67,8 @@ def main() -> int:
 	ids = {d.name: set(re.findall(r'id="([^"]+)"', d.read_text(encoding="utf-8"))) for d in docs}
 	for d in docs:
 		texto = d.read_text(encoding="utf-8")
-		if d.name not in SIN_TECLAS:
+		# Las traducciones (manual_en.html, manual_zh.html...) escriben las teclas en su idioma: solo se miran sus enlaces.
+		if d.name not in SIN_TECLAS and not re.search(r"_[a-z]{2}(_[a-z]{2})?\.html$", d.name):
 			for k in re.findall(r"<kbd>(.*?)</kbd>", texto):
 				if html.unescape(k) not in validas:
 					errores.append(f"{d.name}: tecla desconocida «{html.unescape(k)}»")

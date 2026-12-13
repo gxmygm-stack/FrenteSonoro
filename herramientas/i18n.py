@@ -219,6 +219,11 @@ def de_los_datos() -> dict[str, str]:
 		for eq in (fm.get("equipos") or {}).values():
 			if isinstance(eq, dict) and isinstance(eq.get("nombre"), str) and eq["nombre"].strip():
 				textos.setdefault(eq["nombre"], f"misiones/{r.name}")
+	for r in sorted((data / "sonidos" / "packs").glob("*/pack.json")):      # 1.4.8: los packs se listan traducidos en Opciones
+		f = leer_json(r)
+		for c in ("nombre", "autor", "descripcion", "licencia"):
+			if isinstance(f.get(c), str) and f[c].strip():
+				textos.setdefault(f[c], f"sonidos/packs/{r.parent.name}")
 	cat = leer_json(data / "sonidos" / "catalogo.json")
 	for e in cat.get("sonidos", []):
 		textos.setdefault(e.get("descripcion", ""), "sonidos/catalogo")

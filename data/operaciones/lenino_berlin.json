@@ -1,0 +1,56 @@
+{
+ "id": "lenino_berlin",
+ "orden": 21,
+ "nombre": "De Lenino a Berlín",
+ "guerra": "segunda_guerra",
+ "descripcion": "1943 a 1945: el 1.er Ejército polaco en Lenino, Kołobrzeg, el Oder y Berlín.",
+ "narracion": "Octubre de 1943. Una división polaca formada en la Unión Soviética entra en combate en Bielorrusia.",
+ "tickets": 150,
+ "batallones": 3,
+ "fases": [
+  {
+   "mapa": "h_lenino",
+   "nombre": "Lenino",
+   "narracion": "Cruzar el valle del Miereja entre la niebla.",
+   "hora": "dia",
+   "clima": "niebla"
+  },
+  {
+   "mapa": "h_kolobrzeg",
+   "nombre": "Kołobrzeg",
+   "narracion": "Marzo de 1945. La fortaleza del Báltico, calle a calle hasta el faro.",
+   "hora": "dia",
+   "clima": "despejado"
+  },
+  {
+   "mapa": "h_siekierki",
+   "nombre": "Siekierki",
+   "narracion": "Abril de 1945. Cruzar el Oder de noche.",
+   "hora": "noche",
+   "clima": "niebla"
+  },
+  {
+   "mapa": "h_berlin_charlottenburg",
+   "nombre": "Berlín",
+   "narracion": "Mayo de 1945. Charlottenburg, la Politécnica y la Columna de la Victoria.",
+   "hora": "dia",
+   "clima": "despejado"
+  }
+ ],
+ "refuerzos": {
+  "A": {
+   "tipo": "artilleria_pesada",
+   "nombre": "Las Katiusha"
+  },
+  "B": {
+   "tipo": "tren_blindado",
+   "nombre": "El tren blindado de Kolberg"
+  }
+ },
+ "final_A": "La bandera polaca ondea en Berlín.",
+ "final_B": "Los alemanes aguantan.",
+ "bandos": {
+  "A": "Polonia",
+  "B": "Alemania"
+ }
+}

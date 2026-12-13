@@ -1,0 +1,33 @@
+Sound Front "Grabaciones reales (CC0)" (real recordings) sound pack
+
+What this pack is
+
+This pack replaces almost every changeable sound in the game with real recordings taken from the Internet. There are shots from period weapons, such as the M1 Garand rifle, the Mauser 98k, the Lee-Enfield, the M1 carbine, the Thompson submachine gun and the Colt 1911 pistol. There are also the bazooka, machine guns, tank and artillery guns, grenade and demolition explosions, passing bullets, ricochets, shell casings and impacts. Beyond that there are footsteps on each type of ground, swimming, groans, jeep, armoured vehicle and tank engines, the Second World War T-26 tank, a Spitfire, a Lancaster and a radial-engine light aircraft passing by, boats and ships, the air raid siren and the ambience of each map. There are also a knife, a silenced pistol, a carbine, explosive charges with their timer, a hand-cranked siren and an alarm bell, papers, rain, night with crickets, and thunder. The alerts use equivalent real sounds: bugle, ship's bells, an old field telephone, whistles, a submarine siren, a foghorn and Morse signals. The menus sound with typewriter keys, switches and an old telephone.
+
+In addition, almost every weapon has its own shot. From the Second World War there are the M1 Garand with the "ping" of its clip and its reload, the Springfield 1903, the Lee-Enfield, the Mauser 98k, the Colt pistol, revolvers, 9 millimetre pistols, shotguns, the Thompson submachine gun, the BAR automatic rifle, the Bren machine gun, the .50 calibre machine gun, early 20th century machine guns such as the Maxim, the Finnish Lahti anti-tank rifle, the bazooka and other anti-tank weapons, mortars with their whistle and explosion, 37 millimetre anti-tank guns, heavy artillery, rockets, flamethrowers, fire and blazes, and reloads with a Mosin-Nagant clip, with a belt, of a shotgun and of a revolver. From the Vietnam War there are the M16, the AK-47, a rifle firing the SKS cartridge, a rifle firing the M14 cartridge, the RPD machine gun, the RPG, 40 millimetre grenade launchers, a fighter's rotary cannon, helicopter rockets, napalm, demolitions, the UH-1 "Huey" helicopter, a jet, a long-tail boat and a Mekong river boat. There are also tank engines, among them an M4 Sherman, armoured personnel carrier, military truck, a Volkswagen Beetle with an engine like the Kübelwagen's, and a Second World War fighter; footsteps on snow, mud, rubble and paddy water; traps, an earth collapse, soldiers shouting in English and an order in German; and ambiences of jungle, snowy forest, ruins, mountain, volcanic beach, rice paddy and monsoon rain.
+
+When there is no free recording of the exact weapon or vehicle, the closest one is used, for example another weapon of the same calibre. In those cases, the CREDITOS.md file explains it in a note.
+
+The most frequent sounds have several takes, from 3 to 5, so they do not always sound the same. The takes are the files with __2, __3, __4 and __5 at the end of the name, and the game picks one at random each time.
+
+All the recordings have a CC0 licence or are in the public domain, so they can be used and distributed with the game without asking permission. The CREDITOS.md file in this folder lists, for each file, the original recording, its author, the address of its page, the licence and what was changed.
+
+How to choose it
+
+In the game, go to Options, then Sound and music, and in the Sound pack option choose "Grabaciones reales (CC0)". To go back to the original sounds, choose the default sounds in that same option.
+
+What happens with missing sounds
+
+This pack includes almost every sound that can be changed. It does not yet include the PPSh-41, the Japanese Type 100 submachine gun or the Stuka siren, because there are no free recordings of them. For those sounds, the game uses the closest sound in this same pack: the submachine gun for the PPSh and the Type 100, and the passing aircraft for the Stuka siren.
+
+It also does not include the shouts of Soviet, Japanese, Italian, French and Vietnamese soldiers, because there are no free and respectful recordings in their languages. Those shouts are optional and the game simply leaves them out.
+
+If a future version of the game adds a new sound that the pack does not include, that sound plays with the game's default sound.
+
+Navigation and orientation signals never change
+
+The signals that help you find your way are not changed by any pack: the beacon, arrival at the destination, the wall, water, dangerous edge, door and stairs warnings, the radar, the aiming aid, the aircraft variometer and horizon, the proximity sensor, the probe, the grenade warning, the danger signal and the north mark. The game always generates them the same way so they can be recognized, whatever pack you use.
+
+Format
+
+Each file is named after the key of the sound it replaces, in OGG Vorbis format at 44.1 kHz. The sounds are mono, except most of the ambiences, which are stereo. Looping sounds, such as engines, the siren and the ambiences, are prepared to repeat without gaps.

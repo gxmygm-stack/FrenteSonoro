@@ -1,0 +1,57 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_ancona",
+ "orden": 152,
+ "nombre": "Ancona",
+ "descripcion": "17 y 18 de julio de 1944. La única operación independiente del II Cuerpo polaco: los blindados flanquean por Monte della Crescia, cortan la costa en Chiaravalle y entran en el puerto.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "costa",
+ "paisaje": "",
+ "tamano": 1500,
+ "semilla": 5676,
+ "relieve": 0.5,
+ "num_banderas": 7,
+ "num_pueblos": 5,
+ "vegetacion": 0.4,
+ "aviacion": true,
+ "armada": true,
+ "blindados": true,
+ "nombres_banderas": [
+  "Castelfidardo",
+  "Osimo",
+  "Monte della Crescia",
+  "Offagna",
+  "Chiaravalle",
+  "Torrette",
+  "El puerto de Ancona"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Polonia",
+   "nacion": "polonia_oeste"
+  },
+  "B": {
+   "nombre": "Alemania",
+   "nacion": "alemania"
+  }
+ },
+ "nombres_pueblos": [
+  "Castelfidardo",
+  "Osimo",
+  "Offagna",
+  "Chiaravalle",
+  "Ancona"
+ ],
+ "aniversario": "1944-07-17",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Castelfidardo",
+   "nombre": "El camino de Loreto",
+   "texto": "Cerca de aquí, en Loreto, soldados de la 3.ª División de los Cárpatos apagaron el incendio de la basílica tras un bombardeo alemán. En Loreto está el cementerio militar polaco de la campaña del Adriático."
+  }
+ ]
+}

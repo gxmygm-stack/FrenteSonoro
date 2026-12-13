@@ -1,0 +1,68 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_lenino",
+ "orden": 157,
+ "nombre": "Lenino",
+ "descripcion": "12 y 13 de octubre de 1943. La 1.ª División polaca Kościuszko entra en combate en Bielorrusia: niebla, el valle pantanoso del Miereja y las aldeas de Trygubowa y Połzuchy.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "",
+ "tamano": 1300,
+ "semilla": 5804,
+ "relieve": 0.3,
+ "num_banderas": 6,
+ "num_pueblos": 3,
+ "vegetacion": 0.4,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Lenino",
+  "La orilla del Miereja",
+  "Trygubowa",
+  "Połzuchy",
+  "La cota 215,5",
+  "Bajewo"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Polonia",
+   "nacion": "polonia_este"
+  },
+  "B": {
+   "nombre": "Alemania",
+   "nacion": "alemania"
+  }
+ },
+ "nombres_pueblos": [
+  "Lenino",
+  "Trygubowa",
+  "Połzuchy"
+ ],
+ "aniversario": "1943-10-12",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "La orilla del Miereja",
+   "nombre": "El vado de los carros",
+   "texto": "El 12 de octubre de 1943, los carros polacos se atascaron al cruzar el valle pantanoso del Miereja. El paso estaba mal preparado."
+  },
+  {
+   "tipo": "lugar",
+   "cerca": "Lenino",
+   "nombre": "El camión incendiado",
+   "texto": "Aniela Krzywoń, soldado del batallón femenino Emilia Plater, murió en Lenino durante un ataque aéreo, según los relatos de la época al intentar sacar a heridos y documentos de un camión en llamas."
+  }
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "niebla",
+  "estados": {
+   "niebla": 3,
+   "despejado": 2
+  }
+ }
+}

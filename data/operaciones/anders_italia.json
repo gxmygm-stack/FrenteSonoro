@@ -1,0 +1,49 @@
+{
+ "id": "anders_italia",
+ "orden": 19,
+ "nombre": "El II Cuerpo polaco en Italia",
+ "guerra": "segunda_guerra",
+ "descripcion": "1944 y 1945: la línea Senger en Piedimonte, el puerto de Ancona y la entrada en Bolonia.",
+ "narracion": "Mayo de 1944. Tras Monte Cassino, los polacos del general Anders siguen hacia el norte por Italia.",
+ "tickets": 150,
+ "batallones": 3,
+ "fases": [
+  {
+   "mapa": "h_piedimonte",
+   "nombre": "Piedimonte San Germano",
+   "narracion": "Un pueblo de piedra en la ladera cierra la línea Senger.",
+   "hora": "dia",
+   "clima": "despejado"
+  },
+  {
+   "mapa": "h_ancona",
+   "nombre": "Ancona",
+   "narracion": "Julio de 1944. Flanquear por las colinas y llegar al puerto.",
+   "hora": "dia",
+   "clima": "despejado"
+  },
+  {
+   "mapa": "h_bolonia",
+   "nombre": "Bolonia",
+   "narracion": "Abril de 1945. Los diques del Senio y la carrera hasta Bolonia.",
+   "hora": "atardecer",
+   "clima": "despejado"
+  }
+ ],
+ "refuerzos": {
+  "A": {
+   "tipo": "artilleria_pesada",
+   "nombre": "La artillería del II Cuerpo"
+  },
+  "B": {
+   "tipo": "artilleria_pesada",
+   "nombre": "Los lanzacohetes alemanes"
+  }
+ },
+ "final_A": "Los polacos entran los primeros en Bolonia.",
+ "final_B": "Los alemanes contienen el avance.",
+ "bandos": {
+  "A": "Polonia",
+  "B": "Alemania"
+ }
+}

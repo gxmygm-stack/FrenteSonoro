@@ -1,0 +1,785 @@
+{
+ "formato": 1,
+ "id": "pl_septiembre",
+ "orden": 22,
+ "guerra": "segunda_guerra",
+ "nacion": "polonia_1939",
+ "nombre": {
+  "es": "Septiembre",
+  "en": "September",
+  "zh": "九月"
+ },
+ "descripcion": {
+  "es": "Septiembre de 1939. Cinco soldados polacos en la primera campaña de la guerra: un cabo en Westerplatte, un ulano en Mokra, un guardia de fronteras en los búnkeres de Wizna, un tranviario en las barricadas de Varsovia y un alférez de caballería en el Bzura. No pueden ganar. Su misión es aguantar.",
+  "en": "September 1939. Five Polish soldiers in the first campaign of the war: a corporal at Westerplatte, an uhlan at Mokra, a border guard in the Wizna bunkers, a tram driver on the Warsaw barricades and a cavalry second lieutenant on the Bzura. They cannot win. Their mission is to hold out.",
+  "zh": "1939年9月。五名波兰士兵，经历这场战争的第一场战役：韦斯特普拉特的一名下士，莫克拉的一名枪骑兵，维兹纳地堡里的一名边防战士，华沙街垒上的一名电车司机，还有布祖拉河畔的一名骑兵少尉。他们赢不了。他们的任务是坚守。"
+ },
+ "personajes": [
+  {
+   "id": "wrobel",
+   "nombre": "Cabo Jan Wróbel",
+   "descripcion": {
+    "es": "Cabo de la guarnición de Westerplatte, hijo de un carpintero de Cracovia. Tiene veintitrés años y conoce cada sendero del bosque de la península. Silba cuando está nervioso.",
+    "en": "A corporal in the Westerplatte garrison, the son of a Kraków carpenter. He is twenty-three and knows every path in the peninsula's woods. He whistles when he is nervous.",
+    "zh": "韦斯特普拉特守备队的下士，克拉科夫一位木匠的儿子。他二十三岁，熟悉半岛树林里的每一条小路。紧张的时候，他会吹口哨。"
+   }
+  },
+  {
+   "id": "kwiatkowski",
+   "nombre": "Ulano Antoni Kwiatkowski",
+   "descripcion": {
+    "es": "Ulano de la Brigada de Caballería de Volinia, de una aldea cerca de Łuck. Cuida de su yegua mejor que de sí mismo y lleva un fusil antitanque que vio por primera vez el día que abrieron unas cajas selladas.",
+    "en": "An uhlan of the Volhynian Cavalry Brigade, from a village near Łuck. He looks after his mare better than himself and carries an anti-tank rifle he first saw the day some sealed crates were opened.",
+    "zh": "沃里尼亚骑兵旅的枪骑兵，来自卢茨克附近的一个村子。他照顾自己的母马胜过照顾自己。他背着一支反坦克枪，第一次见到它，是在打开几只密封木箱的那一天。"
+   }
+  },
+  {
+   "id": "nowicki",
+   "nombre": "Fusilero Czesław Nowicki",
+   "descripcion": {
+    "es": "Soldado del Cuerpo de Protección de Fronteras en la línea de Wizna. Hijo de pescadores del Narew, oye un motor sobre el agua antes que nadie.",
+    "en": "A soldier of the Border Protection Corps on the Wizna line. The son of Narew fishermen, he hears an engine over the water before anyone else.",
+    "zh": "边防军的士兵，驻守维兹纳防线。他是纳雷夫河渔民的儿子，水面上的发动机声，他总是比谁都先听到。"
+   }
+  },
+  {
+   "id": "lewandowski",
+   "nombre": "Cabo Marian Lewandowski",
+   "descripcion": {
+    "es": "Cabo del 40.º Regimiento de Infantería «Niños de Lwów», de guarnición en Varsovia. Conducía tranvías antes de la guerra y sabe exactamente cuánto pesa uno y cómo se vuelca.",
+    "en": "A corporal of the 40th Infantry Regiment, the “Children of Lwów”, stationed in Warsaw. He drove trams before the war and knows exactly how much one weighs and how to tip it over.",
+    "zh": "第四十步兵团“利沃夫之子”的下士，驻防华沙。战前他开电车，清楚地知道一节电车有多重，也知道怎样把它掀翻。"
+   }
+  },
+  {
+   "id": "sikora",
+   "nombre": "Alférez Witold Sikora",
+   "descripcion": {
+    "es": "Alférez del 17.º Regimiento de Ulanos de Wielkopolska, recién salido de la escuela de caballería. Escribe a su madre cartas que no llega a enviar.",
+    "en": "A second lieutenant of the 17th Greater Poland Uhlan Regiment, fresh out of cavalry school. He writes letters to his mother that he never manages to send.",
+    "zh": "大波兰第十七枪骑兵团的少尉，刚从骑兵学校毕业。他给母亲写信，却总也没能寄出去。"
+   }
+  }
+ ],
+ "prologo": {
+  "es": "Treinta y uno de agosto de mil novecientos treinta y nueve. Es una noche templada de final de verano. En los cuarteles de toda Polonia suenan las radios: la movilización ha llegado tarde, y muchos reservistas todavía viajan en trenes atestados, con la maleta de cartón entre las rodillas.\nEn Westerplatte, una península de arena y pinos a la entrada del puerto de Danzig, el cabo Jan Wróbel hace la ronda junto al muro de ladrillo. Al otro lado del canal está amarrado un viejo acorazado alemán, el Schleswig-Holstein, que llegó hace unos días de visita de cortesía.\nCerca de Częstochowa, el ulano Antoni Kwiatkowski cepilla a su yegua a la luz de un farol. Junto al Narew, el fusilero Czesław Nowicki escucha el agua contra los pilotes del puente de Wizna. En Varsovia, el cabo Marian Lewandowski oye pasar el último tranvía de la noche. Y en un pueblo de Wielkopolska, el alférez Witold Sikora escribe a su madre que no se preocupe.\nNinguno lo sabe todavía, pero Polonia va a ser atacada por dos lados. Alemania tiene más carros, más aviones y más cañones. Polonia tiene hombres que saben que les toca aguantar.\nEsta campaña no se gana. Se resiste. Cada hora que aguantes es una hora que el país gana para los que vienen detrás.",
+  "en": "The thirty-first of August, nineteen thirty-nine. A mild late-summer night. Radios are playing in barracks all over Poland: mobilisation has come late, and many reservists are still travelling in crowded trains, cardboard suitcases between their knees.\nAt Westerplatte, a peninsula of sand and pines at the mouth of the port of Danzig, Corporal Jan Wróbel walks his round along the brick wall. Across the canal lies an old German battleship, the Schleswig-Holstein, which arrived a few days ago on a courtesy visit.\nNear Częstochowa, Uhlan Antoni Kwiatkowski brushes his mare by lantern light. By the Narew, Rifleman Czesław Nowicki listens to the water against the piles of the Wizna bridge. In Warsaw, Corporal Marian Lewandowski hears the last tram of the night go by. And in a Greater Poland village, Second Lieutenant Witold Sikora writes to his mother not to worry.\nNone of them knows it yet, but Poland is about to be attacked from two sides. Germany has more tanks, more aircraft and more guns. Poland has men who know their job is to hold on.\nThis campaign cannot be won. It is resisted. Every hour you hold is an hour the country gains for those who come after.",
+  "zh": "一九三九年八月三十一日。这是夏末一个温和的夜晚。波兰各地的营房里，收音机响个不停：动员来得太晚了，许多预备役军人还挤在拥挤的火车上，膝盖间夹着纸板手提箱。\n在韦斯特普拉特，一个由沙地和松林组成的半岛，位于但泽港的入口，扬·弗鲁贝尔下士正沿着砖墙巡逻。运河对岸停泊着一艘德国老战列舰，施莱斯维希-荷尔斯泰因号，几天前以礼节性访问为名开到这里。\n在琴斯托霍瓦附近，枪骑兵安东尼·克维亚特科夫斯基借着马灯的光刷洗他的母马。在纳雷夫河边，步枪兵切斯瓦夫·诺维茨基听着河水拍打维兹纳大桥的桥桩。在华沙，马里安·莱万多夫斯基下士听着夜里最后一班电车驶过。而在大波兰的一个村子里，维托尔德·西科拉少尉正给母亲写信，叫她不要担心。\n他们谁都还不知道，波兰将从两个方向遭到进攻。德国有更多的坦克，更多的飞机，更多的火炮。波兰有的是一群明白自己必须坚守的人。\n这场战役赢不了，只能抵抗。你多坚守一个小时，国家就为后来的人多争取一个小时。"
+ },
+ "epilogo": {
+  "es": "El veintiocho de septiembre capitula Varsovia, sin agua, sin luz y con miles de civiles muertos bajo las ruinas. El diecisiete, el Ejército Rojo había cruzado la frontera del este. Entre dos ejércitos, Polonia ya no puede sostener el frente.\nPero aún queda un último combate. Cerca de Kock, en las tierras de Lublin, el general Franciszek Kleeberg reúne a unos dieciocho mil hombres de muchas unidades deshechas. Del dos al cinco de octubre ganan sus combates contra dos divisiones motorizadas alemanas. Sin munición ni comida, capitulan el seis. Es el final de la campaña de septiembre.\nEl cabo Jan Wróbel salió de Westerplatte el siete de septiembre con las manos en alto, vivo, como la mayoría de sus compañeros. No murieron todos, como diría la leyenda: se rindieron después de siete días, cuando les habían pedido doce horas.\nCzesław Nowicki es uno de los pocos que salieron de los búnkeres de Wizna. Marian Lewandowski va a un campo de prisioneros. Antoni Kwiatkowski cae en manos soviéticas y acaba en un tren hacia el este, hacia la nieve.\nTras la caída de Varsovia, Witold Sikora se quita el uniforme y cruza a pie las montañas hacia Hungría. Como él, decenas de miles de soldados polacos salen del país por Rumanía y Hungría para seguir luchando en Francia y en Gran Bretaña: pilotos, marinos, carristas. Otros, desde los campos soviéticos, formarán años después dos ejércitos más, uno en el Oeste y otro en el Este.\nPolonia ha perdido la campaña. No ha firmado la rendición. La guerra de esos hombres no ha hecho más que empezar.",
+  "en": "On the twenty-eighth of September Warsaw capitulates, without water, without light, with thousands of civilians dead under the ruins. On the seventeenth the Red Army had crossed the eastern border. Caught between two armies, Poland can no longer hold a front.\nBut one last fight remains. Near Kock, in the Lublin country, General Franciszek Kleeberg gathers some eighteen thousand men from many shattered units. From the second to the fifth of October they win their engagements against two German motorised divisions. Out of ammunition and food, they capitulate on the sixth. It is the end of the September campaign.\nCorporal Jan Wróbel walked out of Westerplatte on the seventh of September with his hands up, alive, like most of his comrades. They did not all die, as legend would claim: they surrendered after seven days, when they had been asked for twelve hours.\nCzesław Nowicki is one of the few who came out of the Wizna bunkers. Marian Lewandowski goes to a prison camp. Antoni Kwiatkowski falls into Soviet hands and ends up on a train heading east, towards the snow.\nAfter Warsaw falls, Witold Sikora takes off his uniform and crosses the mountains into Hungary on foot. Like him, tens of thousands of Polish soldiers leave the country through Romania and Hungary to keep fighting in France and Britain: pilots, sailors, tank crews. Others, from the Soviet camps, will years later form two more armies, one in the West and one in the East.\nPoland has lost the campaign. It has not signed a surrender. For these men the war has only just begun.",
+  "zh": "九月二十八日，华沙投降。城里没有水，没有电，成千上万的平民死在废墟之下。十七日，红军已经越过了东部边界。夹在两支军队之间，波兰再也守不住战线了。\n但还剩最后一战。在科茨克附近，卢布林地区，弗朗齐歇克·克莱贝格将军从许多被打散的部队中集结起大约一万八千人。从十月二日到五日，他们在对两个德国摩托化师的战斗中取得了胜利。弹药和粮食耗尽之后，他们在六日投降。九月战役就此结束。\n九月七日，扬·弗鲁贝尔下士举着双手走出韦斯特普拉特，他活了下来，和大多数战友一样。他们并没有像传说中讲的那样全部战死：他们在七天后投降，而当初只要求他们坚守十二个小时。\n切斯瓦夫·诺维茨基是从维兹纳地堡里走出来的少数人之一。马里安·莱万多夫斯基被送进了战俘营。安东尼·克维亚特科夫斯基落入苏联人手中，最后被押上一列向东开的火车，开向冰天雪地。\n华沙陷落后，维托尔德·西科拉脱下军装，徒步翻过群山，进入匈牙利。和他一样，数万名波兰士兵经由罗马尼亚和匈牙利离开祖国，到法国和英国继续战斗：飞行员，水兵，坦克兵。另一些人，从苏联的战俘营里出来，多年以后又组建了另外两支军队，一支在西线，一支在东线。\n波兰输掉了这场战役，但没有签署投降书。这些人的战争，才刚刚开始。"
+ },
+ "misiones": [
+  {
+   "formato": 1,
+   "id": "pl_septiembre_1",
+   "nombre": {
+    "es": "Doce horas",
+    "en": "Twelve Hours",
+    "zh": "十二个小时"
+   },
+   "plantilla": "supervivencia",
+   "mapa": "h_westerplatte",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_westerplatte",
+    "orden": 143,
+    "nombre": "Westerplatte",
+    "descripcion": "Del 1 al 7 de septiembre de 1939. Una península de arena y bosque a la entrada del puerto de Danzig: unos doscientos soldados polacos aguantan siete días al acorazado Schleswig-Holstein, a los Stukas y a los asaltos.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "puerto",
+    "paisaje": "",
+    "tamano": 900,
+    "semilla": 13358,
+    "relieve": 0.1,
+    "num_banderas": 7,
+    "num_pueblos": 1,
+    "vegetacion": 0.8,
+    "aviacion": false,
+    "armada": true,
+    "blindados": false,
+    "nombres_banderas": [
+     "Placówka Prom",
+     "Placówka Wał",
+     "Placówka Fort",
+     "Wartownia nr 5",
+     "Elektrownia",
+     "Wartownia nr 1",
+     "Koszary"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Alemania",
+      "nacion": "alemania_1939"
+     },
+     "B": {
+      "nombre": "Polonia",
+      "nacion": "polonia_1939",
+      "vehiculos": {
+       "destructor": "",
+       "lancha": ""
+      }
+     }
+    },
+    "nombres_pueblos": [
+     "Nowy Port"
+    ],
+    "aniversario": "1939-09-01",
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "Placówka Prom",
+      "nombre": "La orilla del canal del puerto",
+      "texto": "Desde el canal, el acorazado Schleswig-Holstein abrió fuego contra Westerplatte hacia las cuatro y cuarenta y cinco de la mañana del 1 de septiembre de 1939. Se recuerda como el primer disparo de la guerra, aunque la aviación alemana ya había bombardeado Wieluń minutos antes."
+     },
+     {
+      "tipo": "lugar",
+      "cerca": "Wartownia nr 5",
+      "nombre": "Las ruinas del puesto de guardia número cinco",
+      "texto": "El 2 de septiembre de 1939, unos sesenta Stukas bombardearon Westerplatte durante unos cuarenta minutos. Este puesto quedó destruido y murieron al menos cinco de sus defensores."
+     }
+    ]
+   },
+   "equipo_jugador": "B",
+   "dificultad": "facil",
+   "bots": {
+    "B": 9,
+    "A": 7
+   },
+   "tickets": {
+    "B": 210,
+    "A": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "sobrevivir",
+     "segundos": 240
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 20
+    }
+   ],
+   "semilla": 41001,
+   "briefing": {
+    "es": "Westerplatte, 1 de septiembre de 1939. Unos doscientos soldados polacos defienden el depósito militar de la península contra la infantería de marina alemana, la policía de Danzig y los cañones del acorazado Schleswig-Holstein. Aguanta en tus posiciones y abate a los asaltantes que entran por el muro y por el bosque. Os pidieron doce horas: cada minuto cuenta.",
+    "en": "Westerplatte, 1 September 1939. Some two hundred Polish soldiers defend the military depot on the peninsula against German naval infantry, the Danzig police and the guns of the battleship Schleswig-Holstein. Hold your positions and cut down the attackers coming through the wall and the woods. You were asked for twelve hours: every minute counts.",
+    "zh": "韦斯特普拉特，1939年9月1日。大约两百名波兰士兵守卫着半岛上的军用仓库，对抗德国海军步兵、但泽警察，以及施莱斯维希-荷尔斯泰因号战列舰的舰炮。坚守你的阵地，击倒从围墙和树林里冲进来的进攻者。当初要求你们坚守十二个小时：每一分钟都很重要。"
+   },
+   "hora": "dia",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 1",
+    "en": "Chapter 1",
+    "zh": "第一章"
+   },
+   "narracion_inicio": {
+    "es": "Cuatro y cuarenta y cinco de la mañana. Jan Wróbel no oye el primer cañonazo: lo siente. El suelo de la garita salta bajo sus botas y le cae encima una lluvia de ladrillo y arena. Luego llega el sonido, un trueno que rueda sobre el agua del canal. Es el Schleswig-Holstein, el acorazado que llevaba días amarrado enfrente como un invitado.\nLos proyectiles abren un boquete en el muro del sur. Entre el humo se oyen silbatos, órdenes en alemán y el traqueteo de las ametralladoras. La infantería de marina avanza por la vía del tren hacia los puestos avanzados.\nEl sargento de la garita reparte cargadores sin levantar la voz. «Wróbel, al puesto del transbordador. Que no pasen por el bosque.»\nJan corre agachado entre los pinos. Huele a resina y a pólvora. Desde el cuartel, alguien grita que han avisado a Varsovia. Les pidieron aguantar doce horas.\nJan carga el fusil, apoya la mejilla en la culata y escucha. Pasos en la arena. Ramas que se rompen. Ya vienen.",
+    "en": "Four forty-five in the morning. Jan Wróbel does not hear the first shot: he feels it. The guardhouse floor jumps under his boots and a rain of brick and sand falls on him. Then the sound arrives, thunder rolling across the water of the canal. It is the Schleswig-Holstein, the battleship that had been moored opposite for days like a guest.\nThe shells blow a hole in the southern wall. Through the smoke come whistles, orders in German and the rattle of machine guns. The naval infantry advance along the railway towards the outposts.\nThe guardhouse sergeant hands out clips without raising his voice. “Wróbel, the ferry post. Don't let them through the woods.”\nJan runs, crouching, between the pines. It smells of resin and gunpowder. From the barracks someone shouts that Warsaw has been told. They were asked to hold for twelve hours.\nJan loads his rifle, rests his cheek on the stock and listens. Footsteps in the sand. Branches snapping. They are coming.",
+    "zh": "凌晨四点四十五分。扬·弗鲁贝尔没有听到第一声炮响：他是感觉到的。岗亭的地面在他靴子下面猛地一跳，砖块和沙子像雨一样落在他身上。接着声音才传来，那是一阵滚过运河水面的雷鸣。是施莱斯维希-荷尔斯泰因号，那艘像客人一样在对面停了好几天的战列舰。\n炮弹在南墙上炸开一个大缺口。浓烟里传来哨声，德语的命令声，还有机枪的哒哒声。海军步兵沿着铁路向前哨阵地推进。\n岗亭的中士分发弹夹，声音一点也不高。“弗鲁贝尔，去渡口哨位。别让他们从树林里过来。”\n扬弯着腰在松树间奔跑。空气里是松脂和火药的味道。营房那边有人喊，已经通知华沙了。上面要求他们坚守十二个小时。\n扬给步枪装上子弹，把脸颊贴在枪托上，侧耳倾听。沙地上的脚步声。树枝折断的声音。他们来了。"
+   },
+   "narracion_fin": {
+    "es": "Hacia el mediodía, el segundo asalto se deshace entre los árboles. El bosque se queda en silencio, salvo los gemidos de los heridos de los dos lados. Jan bebe agua tibia de la cantimplora y se da cuenta de que no ha comido desde ayer.\nPasarán siete días. Mañana llegarán los Stukas, con una sirena que parece un grito. Después, un tren de cisternas ardiendo, los lanzallamas y el hambre. Y por la radio, en toda Polonia, una frase que se repetirá cada día: «Westerplatte sigue defendiéndose».",
+    "en": "Towards midday the second assault falls apart among the trees. The woods go quiet except for the moans of the wounded on both sides. Jan drinks warm water from his canteen and realises he has not eaten since yesterday.\nSeven days will pass. Tomorrow the Stukas will come, with a siren like a scream. Then a train of burning tank wagons, the flamethrowers and the hunger. And on the radio, all over Poland, a phrase repeated every day: “Westerplatte is still defending itself.”",
+    "zh": "将近中午，第二次进攻在树林里瓦解了。树林安静下来，只剩下双方伤员的呻吟。扬从水壶里喝了一口温水，这才发现自己从昨天起就没吃过东西。\n还要过七天。明天斯图卡就会来，带着一声像尖叫一样的警报。然后是一列燃烧的油罐车，是喷火器，是饥饿。而收音机里，整个波兰每天都会重复同一句话：“韦斯特普拉特仍在坚守。”"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "pl_septiembre_2",
+   "nombre": {
+    "es": "Los trigales de Mokra",
+    "en": "The Fields of Mokra",
+    "zh": "莫克拉的麦田"
+   },
+   "plantilla": "cazacarros",
+   "mapa": "h_mokra",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_mokra",
+    "orden": 144,
+    "nombre": "Mokra",
+    "descripcion": "1 de septiembre de 1939. La Brigada de Caballería de Volinia, pie a tierra, con cañones antitanque y fusiles Ur, frena a la 4.ª División Panzer entre trigales, bosques y la vía del tren blindado Śmiały.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "",
+    "tamano": 1300,
+    "semilla": 4907,
+    "relieve": 0.2,
+    "num_banderas": 6,
+    "num_pueblos": 3,
+    "vegetacion": 0.5,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Rębielice Szlacheckie",
+     "Wilkowiecko",
+     "Izbiska",
+     "Łobodno",
+     "Mokra",
+     "La vía del ferrocarril"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Alemania",
+      "nacion": "alemania_1939"
+     },
+     "B": {
+      "nombre": "Polonia",
+      "nacion": "polonia_1939"
+     }
+    },
+    "nombres_pueblos": [
+     "Mokra",
+     "Wilkowiecko",
+     "Kłobuck"
+    ],
+    "aniversario": "1939-09-01",
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "La vía del ferrocarril",
+      "nombre": "La vía del tren blindado Śmiały",
+      "texto": "Por esta vía maniobraba el tren blindado número 53, Śmiały. Disparó contra los carros alemanes a quemarropa y también desde unos dos kilómetros y medio, fuera del alcance de la mayoría de sus cañones."
+     }
+    ]
+   },
+   "equipo_jugador": "B",
+   "dificultad": "facil",
+   "bots": {
+    "B": 10,
+    "A": 8
+   },
+   "tickets": {
+    "B": 210,
+    "A": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "destruir_vehiculos",
+     "cantidad": 2
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 4
+    }
+   ],
+   "semilla": 41002,
+   "briefing": {
+    "es": "Mokra, 1 de septiembre de 1939. La Brigada de Caballería de Volinia combate pie a tierra contra la 4.ª División Panzer. Con los cañones antitanque y los fusiles Ur, destruye los carros alemanes que cruzan los campos y recupera el pueblo de Mokra. El tren blindado Śmiały te apoya desde la vía.",
+    "en": "Mokra, 1 September 1939. The Volhynian Cavalry Brigade fights dismounted against the 4th Panzer Division. With the anti-tank guns and the Ur rifles, destroy the German tanks crossing the fields and retake the village of Mokra. The armoured train Śmiały supports you from the railway.",
+    "zh": "莫克拉，1939年9月1日。沃里尼亚骑兵旅下马步战，对抗德国第四装甲师。用反坦克炮和“乌尔”反坦克枪，摧毁穿过田野的德国坦克，夺回莫克拉村。斯米亚维号装甲列车在铁路上支援你。"
+   },
+   "hora": "dia",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 2",
+    "en": "Chapter 2",
+    "zh": "第二章"
+   },
+   "narracion_inicio": {
+    "es": "Al amanecer, el humo llega antes que los carros. Arden los tejados de madera de las aldeas del oeste, y el viento lo arrastra todo sobre los campos segados. Antoni Kwiatkowski ha dejado su yegua con los caballistas, detrás del bosque, y ahora está tumbado en una zanja con el fusil antitanque.\nHace pocos días abrieron unas cajas selladas. Ponía «equipo óptico». Dentro había un fusil largo y pesado, con un freno de boca como una campana. El sargento les enseñó a usarlo en una tarde: apuntar bajo, a la oruga o al costado, y taparse los oídos.\nAhora se oye el rumor. Motores de gasolina, muchos, y el chirrido de las cadenas. Carros ligeros, rápidos, con ametralladoras y cañones pequeños.\nDetrás, por la vía del tren, llega otro sonido: un resoplido de vapor y el golpe metálico de los vagones blindados. Es el Śmiały. Sus cañones disparan primero, y el aire tiembla.\n«¡Czołgi!», grita alguien. ¡Carros! Antoni quita el seguro. Tiene cuatro balas en el cargador.",
+    "en": "At dawn the smoke arrives before the tanks. The wooden roofs of the villages to the west are burning, and the wind drags everything over the harvested fields. Antoni Kwiatkowski has left his mare with the horse-holders behind the wood, and now he lies in a ditch with the anti-tank rifle.\nA few days ago they opened some sealed crates. The label said “optical equipment”. Inside was a long, heavy rifle with a muzzle brake like a bell. The sergeant taught them to use it in one afternoon: aim low, at the track or the side, and cover your ears.\nNow the rumble comes. Petrol engines, many of them, and the squeal of tracks. Light, fast tanks with machine guns and small cannon.\nBehind, along the railway, comes another sound: a hiss of steam and the metallic clank of armoured wagons. It is the Śmiały. Its guns fire first, and the air shakes.\n“Czołgi!” someone yells. Tanks! Antoni takes off the safety. He has four rounds in the magazine.",
+    "zh": "黎明时分，烟比坦克先到。西边村子的木头屋顶正在燃烧，风把一切都吹过收割过的田野。安东尼·克维亚特科夫斯基已经把母马交给了树林后面的马夫，现在他拿着反坦克枪，趴在一条壕沟里。\n几天前，他们打开了几只密封的木箱。箱子上写着“光学器材”。里面是一支又长又重的步枪，枪口制退器像一口钟。中士用一个下午教会他们怎么用：瞄低一点，打履带或者侧面，再捂住耳朵。\n现在，轰鸣声传来了。汽油发动机，很多台，还有履带的尖啸声。轻型坦克，速度很快，带着机枪和小口径火炮。\n后面，沿着铁路，传来另一种声音：蒸汽的喷吐声，还有装甲车厢金属的撞击声。是斯米亚维号。它的火炮先开了火，空气都在颤抖。\n“Czołgi！”有人大喊。坦克！安东尼打开保险。弹匣里有四发子弹。"
+   },
+   "narracion_fin": {
+    "es": "Al caer la tarde, los carros alemanes vuelven a sus posiciones de partida. En los campos quedan cascos de acero humeando y caballos muertos que Antoni no quiere mirar. La brigada ha ganado su primer día.\nPor la noche llega la orden de retirarse hacia el este: Kłobuck ha caído y el frente se mueve más deprisa que los caballos. Antoni monta en su yegua con el fusil antitanque cruzado a la espalda. Le zumban los oídos. Ha disparado muchas veces. No sabe a cuántos ha acertado.",
+    "en": "As evening falls the German tanks pull back to their start lines. In the fields lie smoking steel hulls and dead horses Antoni does not want to look at. The brigade has won its first day.\nAt night the order comes to withdraw eastwards: Kłobuck has fallen and the front is moving faster than the horses. Antoni mounts his mare with the anti-tank rifle slung across his back. His ears are ringing. He has fired many times. He does not know how many he hit.",
+    "zh": "傍晚时分，德国坦克退回了出发阵地。田野里留下冒着烟的钢铁车壳，还有安东尼不愿去看的死马。骑兵旅赢下了第一天。\n夜里传来命令，向东撤退：克沃布茨克已经失守，战线移动得比马还快。安东尼骑上母马，反坦克枪斜挎在背上。他的耳朵嗡嗡作响。他开了很多枪。他不知道打中了多少。"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "pl_septiembre_3",
+   "nombre": {
+    "es": "Los búnkeres del Narew",
+    "en": "The Narew Bunkers",
+    "zh": "纳雷夫河的地堡"
+   },
+   "plantilla": "defensa",
+   "mapa": "h_wizna",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_wizna",
+    "orden": 145,
+    "nombre": "Wizna",
+    "descripcion": "Del 7 al 10 de septiembre de 1939. Unos setecientos hombres del capitán Raginis en una línea de búnkeres sobre el Narew y los pantanos del Biebrza, contra el cuerpo blindado de Guderian.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "",
+    "tamano": 1300,
+    "semilla": 4964,
+    "relieve": 0.2,
+    "num_banderas": 7,
+    "num_pueblos": 2,
+    "vegetacion": 0.4,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Búnker de Giełczyn",
+     "El puente del Narew",
+     "Wizna",
+     "Búnker de Kurpiki",
+     "Búnker de Maliszewo",
+     "Grądy-Woniecko",
+     "Góra Strękowa"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Alemania",
+      "nacion": "alemania_1939"
+     },
+     "B": {
+      "nombre": "Polonia",
+      "nacion": "polonia_1939"
+     }
+    },
+    "nombres_pueblos": [
+     "Wizna",
+     "Grądy-Woniecko"
+    ],
+    "aniversario": "1939-09-07",
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "Góra Strękowa",
+      "nombre": "El búnker de mando de Raginis",
+      "texto": "Desde aquí dirigió la defensa el capitán Władysław Raginis. El 10 de septiembre de 1939 ordenó salir a sus últimos hombres y se quitó la vida con una granada. Sus restos y los del teniente Brykalski descansan hoy en Góra Strękowa."
+     }
+    ]
+   },
+   "equipo_jugador": "B",
+   "dificultad": "normal",
+   "bots": {
+    "B": 12,
+    "A": 14
+   },
+   "tickets": {
+    "B": 150,
+    "A": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "defender",
+     "bandera": 6,
+     "segundos": 120
+    },
+    {
+     "tipo": "proteger",
+     "bandera": 6,
+     "segundos": 150,
+     "vida": 900,
+     "clase_objetivo": "deposito",
+     "nombre_objetivo": "Nuestro depósito de munición"
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 12
+    }
+   ],
+   "semilla": 41003,
+   "briefing": {
+    "es": "Wizna, 9 de septiembre de 1939. Unos setecientos hombres del capitán Władysław Raginis defienden una línea de búnkeres a medio terminar contra el cuerpo blindado del general Guderian. Defiende el búnker de mando de Góra Strękowa, protege el depósito de munición y abate a los zapadores que se acercan a las troneras. No hay refuerzos: cada hora que aguantes retrasa a los blindados.",
+    "en": "Wizna, 9 September 1939. Some seven hundred men under Captain Władysław Raginis hold a half-finished line of bunkers against General Guderian's armoured corps. Defend the Góra Strękowa command bunker, protect the ammunition store and cut down the sappers creeping up to the loopholes. There are no reinforcements: every hour you hold delays the panzers.",
+    "zh": "维兹纳，1939年9月9日。瓦迪斯瓦夫·拉吉尼斯上尉手下大约七百人，守卫一条尚未完工的地堡防线，对抗古德里安将军的装甲军。守住古拉斯特伦科瓦的指挥地堡，保护弹药库，击倒摸向射击孔的工兵。没有援军：你坚守的每一个小时，都在拖延装甲部队。"
+   },
+   "hora": "dia",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 3",
+    "en": "Chapter 3",
+    "zh": "第三章"
+   },
+   "narracion_inicio": {
+    "es": "Dentro del búnker, todo suena dos veces. El disparo y su eco contra el hormigón. Las botas en la escalera de hierro. La respiración de los compañeros, que se acelera cuando se apaga el ventilador.\nCzesław Nowicki pega el ojo a la tronera. Fuera, los pantanos del Biebrza humean con la niebla de la mañana. El puente del Narew ya no existe: los zapadores polacos lo volaron hace dos días, y desde entonces los alemanes buscan un paso. Hoy lo han encontrado, junto a Kurpiki.\nLlegan por la carretera porque el pantano se traga las orugas. Carros, camiones, infantería en fila. Detrás, el silbido de la artillería.\nPor el teléfono de campaña llega la voz tranquila del capitán Raginis. Ha jurado con el teniente Brykalski no abandonar vivo la posición. A sus hombres no les pide lo mismo. Solo les pide tiempo.\n«Nowicki, la ametralladora. Que no se acerquen a las troneras.»\nCzesław tira de la palanca de carga. El cerrojo suena como una puerta que se cierra.",
+    "en": "Inside the bunker everything sounds twice. The shot and its echo off the concrete. Boots on the iron ladder. The breathing of comrades, quickening whenever the fan stops.\nCzesław Nowicki presses his eye to the loophole. Outside, the Biebrza marshes steam in the morning mist. The Narew bridge is gone: Polish sappers blew it two days ago, and since then the Germans have been looking for a way across. Today they have found one, by Kurpiki.\nThey come along the road because the marsh swallows tracks. Tanks, lorries, infantry in file. Behind them, the whistle of artillery.\nOver the field telephone comes Captain Raginis's calm voice. He and Lieutenant Brykalski have sworn not to leave the position alive. He does not ask the same of his men. He only asks them for time.\n“Nowicki, the machine gun. Keep them away from the loopholes.”\nCzesław pulls the cocking handle. The bolt sounds like a door closing.",
+    "zh": "在地堡里，一切声音都会响两遍。枪声，和它撞在混凝土上的回声。铁梯上的靴子声。战友们的呼吸声，每当通风机停下，就变得急促起来。\n切斯瓦夫·诺维茨基把眼睛贴在射击孔上。外面，别布扎河的沼泽在晨雾中冒着白气。纳雷夫河上的大桥已经没了：波兰工兵两天前把它炸了，从那以后，德国人一直在找地方过河。今天，他们在库尔皮基附近找到了。\n他们沿着公路过来，因为沼泽会吞掉履带。坦克，卡车，排成纵队的步兵。后面是炮弹的呼啸声。\n野战电话里传来拉吉尼斯上尉平静的声音。他和布雷卡尔斯基中尉发过誓，绝不活着离开阵地。他没有要求手下也这样做。他只向他们要时间。\n“诺维茨基，机枪。别让他们靠近射击孔。”\n切斯瓦夫拉动装填拉柄。枪机的声音就像一扇门关上了。"
+   },
+   "narracion_fin": {
+    "es": "Al anochecer, los carros ya han pasado por el norte. Uno a uno, los búnkeres se quedan ciegos: les tapan las troneras, les cortan los cables, les ponen cargas junto a los respiraderos. El de Góra Strękowa aguanta hasta la mañana del diez.\nEntonces el capitán Raginis ordena salir a sus hombres. Él se queda dentro. Se oye una sola explosión.\nCzesław sale a la luz con las manos en alto, entre los pocos que quedan. Han hecho perder días a un cuerpo de ejército entero. Él no lo sabe. Solo sabe que fuera huele a hierba mojada y que está vivo.",
+    "en": "By nightfall the tanks have already got through in the north. One by one the bunkers go blind: their loopholes are blocked, their cables cut, charges laid against their air vents. Góra Strękowa holds until the morning of the tenth.\nThen Captain Raginis orders his men out. He stays inside. A single explosion is heard.\nCzesław steps into the light with his hands up, among the few who are left. They have cost an entire army corps days. He does not know that. He only knows that outside it smells of wet grass, and that he is alive.",
+    "zh": "天黑时，坦克已经从北边过去了。地堡一个接一个变成了瞎子：射击孔被堵上，电缆被切断，通风口旁边被放上了炸药。古拉斯特伦科瓦的地堡一直坚持到十日早上。\n这时，拉吉尼斯上尉命令手下出去。他自己留在里面。只听到一声爆炸。\n切斯瓦夫举着双手走到阳光下，身边是剩下的寥寥几人。他们让整整一个军耽误了好几天。他并不知道这些。他只知道，外面有湿草的气味，而他还活着。"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "pl_septiembre_4",
+   "nombre": {
+    "es": "Tranvías volcados",
+    "en": "Overturned Trams",
+    "zh": "掀翻的电车"
+   },
+   "plantilla": "emboscada",
+   "mapa": "h_varsovia_1939",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_varsovia_1939",
+    "orden": 146,
+    "nombre": "Varsovia, septiembre de 1939",
+    "descripcion": "Del 8 al 28 de septiembre de 1939. Barricadas de tranvías volcados en Ochota y Wola frenan a la 4.ª División Panzer a las puertas de la capital; después, tres semanas de asedio.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "ruinas",
+    "tamano": 1200,
+    "semilla": 11819,
+    "relieve": 0.15,
+    "num_banderas": 7,
+    "num_pueblos": 4,
+    "vegetacion": 0.2,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "El aeródromo de Okęcie",
+     "El fuerte Bema",
+     "El reducto de Wola",
+     "La barricada de la calle Grójecka",
+     "La calle Wolska",
+     "El mercado Zieleniak",
+     "La plaza Narutowicza"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Alemania",
+      "nacion": "alemania_1939"
+     },
+     "B": {
+      "nombre": "Polonia",
+      "nacion": "polonia_1939"
+     }
+    },
+    "nombres_pueblos": [
+     "Ochota",
+     "Wola",
+     "Okęcie",
+     "Śródmieście"
+    ],
+    "aniversario": "1939-09-08",
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "La barricada de la calle Grójecka",
+      "nombre": "Los tranvías volcados",
+      "texto": "Soldados y vecinos volcaron tranvías en la calle Grójecka para cerrar el paso a los carros. Un solo cañón de 75 milímetros destruyó aquí varios carros alemanes."
+     },
+     {
+      "tipo": "lugar",
+      "cerca": "La calle Wolska",
+      "nombre": "La trementina ardiendo",
+      "texto": "El teniente Pacak-Kuźmirski hizo verter e incendiar unos cien barriles de trementina de una fábrica ante su barricada de la calle Wolska, y los vehículos alemanes quedaron atrapados entre las llamas."
+     }
+    ]
+   },
+   "equipo_jugador": "B",
+   "dificultad": "normal",
+   "bots": {
+    "B": 14,
+    "A": 16
+   },
+   "tickets": {
+    "B": 150,
+    "A": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "llegar",
+     "bandera": 3,
+     "radio": 30
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 10
+    },
+    {
+     "tipo": "sobrevivir",
+     "segundos": 90
+    }
+   ],
+   "semilla": 41004,
+   "hora": "atardecer",
+   "clima": "despejado",
+   "clase_recomendada": "apoyo",
+   "briefing": {
+    "es": "Varsovia, 8 de septiembre de 1939. Los carros de la 4.ª División Panzer entran por Ochota creyendo que la capital no se defenderá. Llega a la barricada de la calle Grójecka, espera a que los carros entren en la calle, ábreles fuego por sorpresa y aguanta su reacción. Los vecinos luchan contigo.",
+    "en": "Warsaw, 8 September 1939. The tanks of the 4th Panzer Division drive into Ochota believing the capital will not be defended. Get to the barricade on Grójecka Street, wait for the tanks to enter the street, open fire by surprise and hold out against their response. The townspeople are fighting with you.",
+    "zh": "华沙，1939年9月8日。德国第四装甲师的坦克开进奥霍塔区，以为首都不会抵抗。赶到格鲁耶茨卡街的街垒，等坦克开进街道，出其不意地向它们开火，并顶住它们的反击。街坊们和你一起战斗。"
+   },
+   "capitulo": {
+    "es": "Capítulo 4",
+    "en": "Chapter 4",
+    "zh": "第四章"
+   },
+   "narracion_inicio": {
+    "es": "Las cinco de la tarde. Ochota huele a gasolina y a pan recién hecho de una panadería que nadie ha cerrado. Marian Lewandowski y sus compañeros del cuarenta regimiento han pasado el día volcando tranvías. Él sabe cómo: conducía uno hasta hace una semana. Se rompen los cristales, el vagón gime y cae de costado con un golpe que hace temblar la calle.\nLos vecinos traen lo que tienen. Muebles, adoquines, sacos de arena, colchones. Una mujer llena botellas de gasolina en el portal de su casa.\nDesde una ventana abierta, una radio repite la voz del alcalde Starzyński. Pide calma. Pide resistencia. Dice que Varsovia no se rendirá.\nEntonces se oye el ruido de cadenas sobre los adoquines, rebotando en las fachadas. Los carros alemanes vienen confiados, en columna, por la calle Grójecka. Detrás de un tranvía volcado, un cañón de setenta y cinco milímetros espera con la boca a la altura de las ruedas.\n«Nadie dispara hasta que yo lo diga», susurra el teniente. Marian cuenta los motores. Cuatro. Cinco. Seis.",
+    "en": "Five in the afternoon. Ochota smells of petrol and of fresh bread from a bakery nobody has closed. Marian Lewandowski and his comrades of the 40th have spent the day tipping over trams. He knows how: he was driving one a week ago. The windows shatter, the car groans and falls on its side with a crash that shakes the street.\nThe neighbours bring whatever they have. Furniture, cobblestones, sandbags, mattresses. A woman fills bottles with petrol in her doorway.\nFrom an open window a radio repeats the voice of Mayor Starzyński. He asks for calm. He asks for resistance. He says Warsaw will not surrender.\nThen comes the noise of tracks on cobbles, bouncing off the façades. The German tanks come on confidently, in column, along Grójecka Street. Behind an overturned tram a seventy-five millimetre gun waits with its muzzle level with the road wheels.\n“Nobody fires until I say so,” the lieutenant whispers. Marian counts the engines. Four. Five. Six.",
+    "zh": "下午五点。奥霍塔弥漫着汽油的味道，还有一家没人关门的面包店里飘出的新鲜面包香。马里安·莱万多夫斯基和第四十团的战友们，这一整天都在掀翻电车。他知道该怎么做：一个星期前他还在开电车。玻璃碎了，车厢呻吟着侧倒下去，砸得整条街都在发抖。\n街坊们拿来了手边的一切。家具，铺路石，沙袋，床垫。一个女人在自家门口往瓶子里灌汽油。\n一扇开着的窗户里，收音机反复播放着斯塔辛斯基市长的声音。他请大家保持冷静。他号召大家抵抗。他说，华沙绝不投降。\n这时，传来了履带碾过铺路石的声音，在楼房的墙面之间回荡。德国坦克排成纵队，大摇大摆地开进格鲁耶茨卡街。一节掀翻的电车后面，一门七十五毫米火炮在等着，炮口正对着负重轮的高度。\n“我不说开火，谁也不许开枪。”中尉低声说。马里安数着发动机的声音。四辆。五辆。六辆。"
+   },
+   "narracion_fin": {
+    "es": "El primer carro arde atravesado en la calle y cierra el paso a los demás. Los que intentan dar la vuelta se encuentran con botellas de gasolina que caen desde los balcones. Al anochecer, la columna se retira y deja sus carros quemados entre los adoquines.\nEsa noche, Marian duerme sentado contra el tranvía. Varsovia aguantará casi tres semanas más, bajo las bombas, sin agua y sin luz. El veinticinco de septiembre, el lunes negro, la ciudad entera arderá. Pero hoy, en Ochota, los carros no han pasado.",
+    "en": "The first tank burns sideways across the street and blocks the rest. Those that try to turn round meet petrol bottles falling from the balconies. By nightfall the column pulls back, leaving its burnt-out tanks among the cobbles.\nThat night Marian sleeps sitting against the tram. Warsaw will hold out almost three more weeks, under the bombs, without water or light. On the twenty-fifth of September, Black Monday, the whole city will burn. But today, in Ochota, the tanks did not get through.",
+    "zh": "第一辆坦克横在街上燃烧起来，挡住了后面的坦克。想要掉头的，迎来了从阳台上砸下来的汽油瓶。天黑时，纵队撤退了，把烧毁的坦克留在铺路石之间。\n那天夜里，马里安靠着电车坐着睡着了。华沙还会再坚守将近三个星期，顶着炸弹，没有水，也没有电。九月二十五日，黑色星期一，整座城市都会燃烧起来。但今天，在奥霍塔，坦克没能过去。"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "pl_septiembre_5",
+   "nombre": {
+    "es": "Al otro lado del Bzura",
+    "en": "Across the Bzura",
+    "zh": "布祖拉河对岸"
+   },
+   "plantilla": "asalto",
+   "mapa": "h_bzura",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_bzura",
+    "orden": 147,
+    "nombre": "El Bzura",
+    "descripcion": "Del 9 al 22 de septiembre de 1939. La mayor batalla de la campaña: los ejércitos Poznań y Pomorze cruzan el Bzura de noche y hacen retroceder a una división alemana entre trigales, estanques y aldeas.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "",
+    "tamano": 1600,
+    "semilla": 4968,
+    "relieve": 0.2,
+    "num_banderas": 7,
+    "num_pueblos": 4,
+    "vegetacion": 0.5,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "El vado de Sobota",
+     "Łęczyca",
+     "Piątek",
+     "Góra Świętej Małgorzaty",
+     "El palacio de Walewice",
+     "Głowno",
+     "Stryków"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Polonia",
+      "nacion": "polonia_1939"
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania_1939"
+     }
+    },
+    "nombres_pueblos": [
+     "Łęczyca",
+     "Piątek",
+     "Głowno",
+     "Stryków"
+    ],
+    "aniversario": "1939-09-09",
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "El palacio de Walewice",
+      "nombre": "Los estanques de Walewice",
+      "texto": "En la noche del 9 al 10 de septiembre de 1939, los ulanos del 17.º Regimiento de Wielkopolska combatieron aquí, entre un palacio clasicista y unos estanques de peces de cuatro kilómetros."
+     }
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "normal",
+   "bots": {
+    "A": 16,
+    "B": 18
+   },
+   "tickets": {
+    "A": 150,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "capturar",
+     "bandera": 1
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 2
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 3
+    },
+    {
+     "tipo": "defender",
+     "bandera": 3,
+     "segundos": 90
+    }
+   ],
+   "semilla": 41005,
+   "briefing": {
+    "es": "Río Bzura, noche del 9 de septiembre de 1939. Los ejércitos Poznań y Pomorze lanzan la única gran contraofensiva polaca contra el flanco de la 30.ª División alemana. Cruza el río, toma Łęczyca, Piątek y Góra Świętej Małgorzaty, y aguanta allí el contraataque. Por fin os toca atacar.",
+    "en": "The Bzura river, night of 9 September 1939. The Poznań and Pomorze armies launch the only great Polish counter-offensive, against the flank of the German 30th Division. Cross the river, take Łęczyca, Piątek and Góra Świętej Małgorzaty, and hold there against the counter-attack. At last it is your turn to attack.",
+    "zh": "布祖拉河，1939年9月9日夜。波兹南集团军和波美拉尼亚集团军发动了波兰唯一一次大规模反攻，打击德国第三十师的侧翼。渡过河去，攻占文奇察、皮翁泰克和圣玛格丽特山，并在那里顶住敌人的反击。终于轮到你们进攻了。"
+   },
+   "hora": "noche",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 5",
+    "en": "Chapter 5",
+    "zh": "第五章"
+   },
+   "narracion_inicio": {
+    "es": "Noche del nueve de septiembre. El Bzura corre lento y oscuro, con olor a barro y a juncos. Witold Sikora lleva ocho días retrocediendo. Ocho días oyendo que el enemigo está a la izquierda, a la derecha, detrás. Esta noche, por primera vez, la orden es avanzar.\nLos ulanos del diecisiete han desmontado junto al vado. Los caballos resoplan inquietos, y los caballistas les tapan los ollares con la mano. Por delante cruza la infantería, con el agua por la cintura, levantando los fusiles por encima de la cabeza. Nadie habla. Solo se oye el chapoteo de miles de pasos en el agua.\nAl otro lado, los alemanes duermen. No esperan a un ejército que creían derrotado.\nDe pronto empieza la artillería. Los cañones de setenta y cinco disparan todos a la vez y el horizonte se enciende de naranja. Luego llega el grito, que corre por la orilla como una ola: «¡Hurra!».\nWitold desenfunda la pistola. «Naprzód!», grita. ¡Adelante! Y sus hombres lo siguen hacia Łęczyca.",
+    "en": "The night of the ninth of September. The Bzura runs slow and dark, smelling of mud and reeds. Witold Sikora has been falling back for eight days. Eight days of hearing that the enemy is on the left, on the right, behind. Tonight, for the first time, the order is to advance.\nThe uhlans of the 17th have dismounted by the ford. The horses snort nervously and the horse-holders cover their nostrils with their hands. Ahead, the infantry wade across waist-deep, holding their rifles above their heads. No one speaks. There is only the splashing of thousands of feet in the water.\nOn the far bank the Germans are asleep. They do not expect an army they thought was beaten.\nSuddenly the artillery opens up. The seventy-fives fire all at once and the horizon glows orange. Then comes the cry, running along the bank like a wave: “Hurra!”\nWitold draws his pistol. “Naprzód!” he shouts. Forward! And his men follow him towards Łęczyca.",
+    "zh": "九月九日夜。布祖拉河缓慢而幽暗地流着，带着泥土和芦苇的气味。维托尔德·西科拉已经后撤了八天。八天里，听到的都是敌人在左边，在右边，在后面。今晚，第一次，命令是前进。\n第十七团的枪骑兵在浅滩旁下了马。战马不安地打着响鼻，马夫们用手捂住它们的鼻孔。前面，步兵正在涉水过河，水没到腰，步枪举过头顶。没有人说话。只听见成千上万的脚步在水里哗哗作响。\n对岸，德国人正在睡觉。他们没想到，一支他们以为已经被打败的军队会来。\n突然，炮兵开火了。七十五毫米火炮同时射击，地平线被映成了橙色。接着，呐喊声像浪潮一样沿着河岸传开：“乌拉！”\n维托尔德拔出手枪。“Naprzód！”他大喊。前进！他的士兵们跟着他冲向文奇察。"
+   },
+   "narracion_fin": {
+    "es": "En tres días, los polacos hacen retroceder unos veinte kilómetros a la división alemana y cogen miles de prisioneros. Witold ve pasar columnas de soldados enemigos con las manos en la nuca, tan cansados como los suyos.\nPero la alegría dura poco. Los alemanes traen divisiones blindadas desde Varsovia y cientos de aviones. A mediados de septiembre, el cerco empieza a cerrarse. Los ejércitos polacos quedan atrapados entre el Bzura y el Vístula. La única salida es el bosque de Kampinos.",
+    "en": "In three days the Poles push the German division back some twenty kilometres and take thousands of prisoners. Witold watches columns of enemy soldiers go by with their hands on their heads, as tired as his own men.\nBut the joy does not last. The Germans bring armoured divisions back from Warsaw, and hundreds of aircraft. By the middle of September the ring begins to close. The Polish armies are trapped between the Bzura and the Vistula. The only way out is the Kampinos forest.",
+    "zh": "三天里，波兰人把德国师打退了大约二十公里，俘虏了数千人。维托尔德看着一队队敌军士兵双手抱头走过，他们和他的部下一样疲惫。\n可是喜悦没有持续多久。德国人从华沙调来了装甲师，还有数百架飞机。到九月中旬，包围圈开始收紧。波兰军队被困在布祖拉河和维斯瓦河之间。唯一的出路，是坎皮诺斯森林。"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "pl_septiembre_6",
+   "nombre": {
+    "es": "El bosque de Kampinos",
+    "en": "The Kampinos Forest",
+    "zh": "坎皮诺斯森林"
+   },
+   "plantilla": "infiltracion",
+   "mapa": "h_kampinos",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_kampinos",
+    "orden": 148,
+    "nombre": "El bosque de Kampinos",
+    "descripcion": "Del 17 al 20 de septiembre de 1939. Tras el Bzura, lo que queda de los ejércitos polacos cruza el río de noche y se abre paso por el bosque de Kampinos hacia Varsovia.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "",
+    "tamano": 1500,
+    "semilla": 7928,
+    "relieve": 0.2,
+    "num_banderas": 6,
+    "num_pueblos": 3,
+    "vegetacion": 0.95,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Brochów",
+     "El vado de Witkowice",
+     "La linde de la Puszcza Kampinoska",
+     "Sieraków",
+     "Wólka Węglowa",
+     "Młociny"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Polonia",
+      "nacion": "polonia_1939"
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania_1939"
+     }
+    },
+    "nombres_pueblos": [
+     "Brochów",
+     "Sieraków",
+     "Wólka Węglowa"
+    ],
+    "aniversario": "1939-09-17",
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "Wólka Węglowa",
+      "nombre": "El camino de Wólka Węglowa",
+      "texto": "El 19 de septiembre de 1939, los ulanos de Jazłowiec y del 9.º Regimiento cargaron a caballo contra la infantería alemana para romper el cerco. Muchos murieron; los demás llegaron a Varsovia."
+     }
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "dificil",
+   "bots": {
+    "A": 16,
+    "B": 23
+   },
+   "tickets": {
+    "A": 112,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "llegar",
+     "zona": "Wólka Węglowa",
+     "radio": 30
+    },
+    {
+     "tipo": "destruir",
+     "bandera": 5,
+     "vida": 400,
+     "clase_objetivo": "radar",
+     "nombre_objetivo": {
+      "es": "El puesto alemán que cierra el camino de Varsovia",
+      "en": "The German post blocking the road to Warsaw",
+      "zh": "封锁华沙道路的德军哨所"
+     }
+    },
+    {
+     "tipo": "sobrevivir",
+     "segundos": 90
+    }
+   ],
+   "semilla": 41006,
+   "briefing": {
+    "es": "Bosque de Kampinos, del 17 al 19 de septiembre de 1939. Lo que queda de los ejércitos del Bzura cruza el río de noche y se abre paso por el bosque hacia Varsovia. Avanza entre los pinos sin perder a los tuyos, destruye el puesto alemán que cierra la entrada a la ciudad y aguanta hasta que pase la columna.",
+    "en": "The Kampinos forest, 17 to 19 September 1939. What is left of the Bzura armies crosses the river by night and fights its way through the forest towards Warsaw. Move through the pines without losing your men, destroy the German post blocking the way into the city and hold until the column is through.",
+    "zh": "坎皮诺斯森林，1939年9月17日至19日。布祖拉河诸集团军的残部趁夜渡河，穿过森林向华沙杀出一条路。在松林间前进，别丢下自己人，摧毁封锁城市入口的德军哨所，并坚守到纵队通过。"
+   },
+   "hora": "noche",
+   "clima": "niebla",
+   "capitulo": {
+    "es": "Capítulo 6",
+    "en": "Chapter 6",
+    "zh": "第六章"
+   },
+   "narracion_inicio": {
+    "es": "El cruce del Bzura ha sido un infierno. Los aviones han atacado los vados durante todo el día, y en la orilla se han quedado los cañones, los camiones y los carros que el agua no deja pasar. Witold ha cruzado con el agua al pecho, sujetando a su yegua por la brida.\nAhora el bosque los envuelve. Pinos altos, arena blanda que apaga los pasos y una niebla que huele a resina y a humo. Los ulanos marchan en silencio, en fila. De vez en cuando sube una bengala al cielo y la niebla se vuelve blanca como la leche.\nPor los claros se oyen motores alemanes. Patrullas, carros, camiones que buscan a los que huyen. Witold se agacha y aguanta la respiración hasta que el sonido se aleja.\nHace días que nadie duerme. Algunos soldados se quedan dormidos de pie, apoyados en un árbol, y hay que sacudirlos para que sigan.\nAl final del bosque está Varsovia, que todavía resiste. «Un último esfuerzo», murmura el capitán del escuadrón. «Solo uno.»",
+    "en": "The Bzura crossing has been hell. Aircraft have attacked the fords all day, and on the bank lie the guns, lorries and tanks the water would not let through. Witold crossed with the water up to his chest, holding his mare by the bridle.\nNow the forest closes around them. Tall pines, soft sand that muffles footsteps and a mist smelling of resin and smoke. The uhlans march in silence, in file. Now and then a flare climbs into the sky and the mist turns milk-white.\nFrom the clearings come German engines. Patrols, tanks, lorries hunting for the ones who got away. Witold crouches and holds his breath until the sound fades.\nNo one has slept for days. Some soldiers fall asleep standing up, leaning against a tree, and have to be shaken to keep going.\nAt the end of the forest lies Warsaw, still holding out. “One last effort,” the squadron captain murmurs. “Just one.”",
+    "zh": "渡过布祖拉河就像穿过地狱。飞机整天都在轰炸渡口，河岸上丢下了火炮、卡车和坦克，河水不让它们过去。维托尔德渡河时，水一直没到胸口，他紧紧拉着母马的缰绳。\n现在，森林包围了他们。高大的松树，柔软的沙地吞没了脚步声，雾气里有松脂和烟的味道。枪骑兵们排成一列，默默行进。时不时有一颗照明弹升上天空，雾气就变得像牛奶一样白。\n林间空地上传来德国人的发动机声。巡逻队，坦克，卡车，在搜寻逃走的人。维托尔德蹲下身，屏住呼吸，直到声音远去。\n已经好几天没人睡过觉了。有些士兵站着就睡着了，靠在树上，得摇醒他们才能继续走。\n森林的尽头就是华沙，那里还在抵抗。“最后再加把劲，”骑兵连连长低声说，“就这一次。”"
+   },
+   "narracion_fin": {
+    "es": "El diecinueve de septiembre, en Wólka Węglowa, Witold ve algo que no olvidará nunca. Los ulanos de Jazłowiec montan, desenvainan los sables y cargan al galope contra la infantería alemana que cierra el camino. El estruendo de los cascos tapa por un momento el de las ametralladoras. Muchos caen. Los demás pasan.\nEsa noche, Witold entra en Varsovia con un puñado de hombres. La ciudad arde, pero todavía es polaca. Ha llegado. Ha cumplido. Y aún no sabe que esto es solo el principio.",
+    "en": "On the nineteenth of September, at Wólka Węglowa, Witold sees something he will never forget. The Jazłowiec uhlans mount, draw their sabres and charge at the gallop into the German infantry blocking the road. For a moment the thunder of hooves drowns out the machine guns. Many fall. The rest get through.\nThat night Witold rides into Warsaw with a handful of men. The city is burning, but it is still Polish. He has made it. He has done his duty. And he does not yet know this is only the beginning.",
+    "zh": "九月十九日，在武尔卡文格洛瓦，维托尔德看到了一幕他永远不会忘记的景象。亚兹沃维茨枪骑兵上马，拔出马刀，策马冲向封锁道路的德国步兵。有那么一会儿，马蹄的轰鸣盖过了机枪声。很多人倒下了。其余的人冲了过去。\n那天夜里，维托尔德带着一小队人进入华沙。城市在燃烧，但它仍然属于波兰。他到了。他尽到了自己的职责。而他还不知道，这仅仅是个开始。"
+   }
+  }
+ ]
+}

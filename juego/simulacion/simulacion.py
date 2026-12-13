@@ -115,10 +115,24 @@ class Simulacion:
 		"""La nación de un equipo («alemania», «eeuu»...) o "" si el mapa no dice ninguna (armas genéricas)."""
 		return str(self.mapa.equipos.get(eq, {}).get("nacion", "") or "")
 
+	def nacion_de(self, s) -> str:
+		"""La nación de un soldado: la suya si la tiene (escuadras aliadas de otro ejército) o la de su equipo."""
+		return str(getattr(s, "nacion", "") or "") or self.nacion(s.equipo)
+
+	def aliados_de(self, eq: str) -> list[dict]:
+		"""Las escuadras de otros ejércitos que luchan en un equipo (ficha del mapa: equipos.X.aliados), como
+		[{"nacion": "polonia_oeste", "proporcion": 0.35}]. Solo las naciones que existen."""
+		out = []
+		for a in self.mapa.equipos.get(eq, {}).get("aliados") or []:
+			if isinstance(a, dict) and datos.nacion(str(a.get("nacion", ""))):
+				out.append(a)
+		return out
+
 	# ------------------------------------------------------------------ altas
-	def añadir_soldado(self, nombre: str, equipo: str, es_bot: bool = True, clase: str = "asalto") -> Soldado:
+	def añadir_soldado(self, nombre: str, equipo: str, es_bot: bool = True, clase: str = "asalto", nacion: str = "") -> Soldado:
 		s = Soldado(self.nuevo_id(), nombre, equipo, clase, es_bot)
-		s.ranuras = ranuras_de_clase(clase, "", self.nacion(equipo))
+		s.nacion = nacion if nacion and nacion != self.nacion(equipo) else ""
+		s.ranuras = ranuras_de_clase(clase, "", self.nacion_de(s))
 		s.t_muerte = self.t - 999.0                       # puede aparecer ya
 		self.soldados[s.id] = s
 		return s
@@ -281,9 +295,9 @@ class Simulacion:
 				return False                                 # espera la oleada del punto de reunión
 		if principal:
 			s.principal = principal
-		if s.principal not in datos.principales(s.clase, self.nacion(s.equipo)):
+		if s.principal not in datos.principales(s.clase, self.nacion_de(s)):
 			s.principal = ""
-		s.ranuras = ranuras_de_clase(s.clase, s.principal, self.nacion(s.equipo))
+		s.ranuras = ranuras_de_clase(s.clase, s.principal, self.nacion_de(s))
 		s.arma_actual = 0
 		s.vida = float(datos.clases().get(s.clase, {}).get("vida", 100))
 		s.vivo = True
@@ -798,7 +812,7 @@ class Simulacion:
 			if distancia(k.pos, s.pos) < 2.5:
 				vieja = s.clase
 				s.clase = k.clase
-				s.ranuras = ranuras_de_clase(k.clase, "", self.nacion(s.equipo))
+				s.ranuras = ranuras_de_clase(k.clase, "", self.nacion_de(s))
 				s.arma_actual = 0
 				k.clase = vieja
 				k.t = self.t

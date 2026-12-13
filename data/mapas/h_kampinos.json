@@ -1,0 +1,54 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_kampinos",
+ "orden": 148,
+ "nombre": "El bosque de Kampinos",
+ "descripcion": "Del 17 al 20 de septiembre de 1939. Tras el Bzura, lo que queda de los ejércitos polacos cruza el río de noche y se abre paso por el bosque de Kampinos hacia Varsovia.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "",
+ "tamano": 1500,
+ "semilla": 7928,
+ "relieve": 0.2,
+ "num_banderas": 6,
+ "num_pueblos": 3,
+ "vegetacion": 0.95,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Brochów",
+  "El vado de Witkowice",
+  "La linde de la Puszcza Kampinoska",
+  "Sieraków",
+  "Wólka Węglowa",
+  "Młociny"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Polonia",
+   "nacion": "polonia_1939"
+  },
+  "B": {
+   "nombre": "Alemania",
+   "nacion": "alemania_1939"
+  }
+ },
+ "nombres_pueblos": [
+  "Brochów",
+  "Sieraków",
+  "Wólka Węglowa"
+ ],
+ "aniversario": "1939-09-17",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Wólka Węglowa",
+   "nombre": "El camino de Wólka Węglowa",
+   "texto": "El 19 de septiembre de 1939, los ulanos de Jazłowiec y del 9.º Regimiento cargaron a caballo contra la infantería alemana para romper el cerco. Muchos murieron; los demás llegaron a Varsovia."
+  }
+ ]
+}

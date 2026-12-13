@@ -1,0 +1,103 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "resistencia_varsovia_mokotow",
+ "orden": 349,
+ "nombre": "Varsovia: Mokotów",
+ "descripcion": "Septiembre de 1944. Mokotów, el barrio del sur, de villas y edificios modernos, aguanta casi dos meses con el regimiento «Baszta». Al final, la única salida hacia el centro es por las alcantarillas.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "ruinas",
+ "tamano": 900,
+ "semilla": 2709,
+ "relieve": 0.2,
+ "num_banderas": 5,
+ "num_pueblos": 2,
+ "vegetacion": 0.25,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Calle Puławska",
+  "La boca de alcantarilla",
+  "Calle Dworkowa",
+  "La escarpa",
+  "Królikarnia"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Armia Krajowa",
+   "nacion": "res_armia_krajowa",
+   "vehiculos": {
+    "tanque": "res_barricada",
+    "blindado": "res_barricada"
+   }
+  },
+  "B": {
+   "nombre": "Fuerzas de ocupación",
+   "nacion": "res_ocupacion",
+   "vehiculos": {
+    "tanque": "stug_iii",
+    "artilleria": "nebelwerfer"
+   }
+  }
+ },
+ "nombres_pueblos": [
+  "Mokotów"
+ ],
+ "aniversario": "1944-09-27",
+ "tipos_obra": [
+  "barricada_res",
+  "sacos",
+  "nido"
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "despejado",
+  "estados": {
+   "despejado": 3,
+   "humo_incendios": 2,
+   "lluvia": 1
+  }
+ },
+ "zonas": [
+  {
+   "nombre": "Calle Puławska",
+   "descripcion": "La avenida que cruza Mokotów de norte a sur, con barricadas cada pocas casas y las villas de los lados con los jardines arrasados."
+  },
+  {
+   "nombre": "La boca de alcantarilla",
+   "descripcion": "Una tapa de hierro en medio de la calle. Debajo, una escalera de pates y el ruido del agua: el camino hacia el centro de la ciudad."
+  },
+  {
+   "nombre": "Calle Dworkowa",
+   "descripcion": "Una calle en lo alto de la escarpa, en manos alemanas. Por una boca de alcantarilla de esta calle salieron insurgentes perdidos el 27 de septiembre."
+  },
+  {
+   "nombre": "La escarpa",
+   "descripcion": "El talud que separa el Mokotów alto del bajo, con escaleras, árboles y casas colgadas sobre el desnivel."
+  },
+  {
+   "nombre": "Królikarnia",
+   "descripcion": "El palacete blanco de Królikarnia, sobre la escarpa, con su parque: el extremo sur del barrio."
+  },
+  {
+   "nombre": "El colector",
+   "x": 300,
+   "y": 250,
+   "radio": 35,
+   "ambiente": "ruinas",
+   "descripcion": "Un túnel de ladrillo de poco más de un metro de alto, con agua sucia hasta la cintura. Se avanza encorvado, agarrado a una cuerda y sin hablar: arriba, en la calle, los alemanes escuchan."
+  }
+ ],
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Calle Dworkowa",
+   "nombre": "La boca de la calle Dworkowa",
+   "texto": "El 27 de septiembre de 1944, un grupo de insurgentes se perdió en las alcantarillas y salió por la boca de Dworkowa 3 y 5, donde esperaban los alemanes. Unos ciento cincuenta fueron fusilados en la escarpa."
+  }
+ ]
+}

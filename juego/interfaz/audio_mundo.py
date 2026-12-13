@@ -100,6 +100,7 @@ class AudioMundo:
 		self._pasadas_y_sirena(estado, yo)
 		self._respiracion(yo, dt)
 		self._gritos_nacionales(estado, yo)
+		self._secretos_que_suenan(yo)
 		fuegos = self.__dict__.get("_fuegos")
 		if fuegos:
 			for item in [f for f in fuegos if f[0] <= self.t]:
@@ -424,6 +425,19 @@ class AudioMundo:
 			self.sirena = None
 			self.t_sirena = self.t
 
+	def _secretos_que_suenan(self, yo: dict) -> None:
+		"""1.4.8: un secreto con sonido (el oso Wojtek gruñendo entre las cajas de munición) suena de vez en cuando desde
+		su sitio cuando estás a menos de 60 metros: se encuentra de oído, siguiendo el sonido."""
+		if not yo or not yo.get("vivo") or self.t < getattr(self, "_t_secreto_sono", 0.0):
+			return
+		cerca = [s for s in getattr(self.mapa, "secretos", []) or [] if s.get("sonido") and math.dist(s["pos"][:2], self.oyente[:2]) < 60]
+		if not cerca:
+			return
+		self._t_secreto_sono = self.t + 9 + (hash(round(self.t, 1)) % 7)
+		s = cerca[0]
+		if self.banco.variantes.get(s["sonido"]):
+			self.sonar(s["sonido"], tuple(s["pos"]), "efectos", 0.8, ref=5.0, maximo=80.0)
+
 	def _gritos_nacionales(self, estado: dict, yo: dict) -> None:
 		"""De vez en cuando, en pleno combate, un grupo cercano grita en su idioma: el «¡Urá!» soviético al cargar, el
 		«¡Banzai!» japonés, órdenes en alemán... Solo si hay grabación (son sonidos opcionales del pack)."""
@@ -435,7 +449,7 @@ class AudioMundo:
 		if not cerca:
 			return
 		s = cerca[hash(round(self.t, 2)) % len(cerca)]
-		nac = self.mapa.equipos.get(s.get("equipo"), {}).get("nacion", "")
+		nac = s.get("nac") or self.mapa.equipos.get(s.get("equipo"), {}).get("nacion", "")   # 1.4.8: escuadras aliadas
 		clave = datos.nacion(nac).get("grito", "")
 		if clave and self.banco.variantes.get(clave):
 			self.sonar(clave, tuple(s["pos"]), "efectos", 0.7, ref=6.0, maximo=200.0)

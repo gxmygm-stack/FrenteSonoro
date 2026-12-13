@@ -17,7 +17,11 @@
   "vietnam_norte": ["Binh nhì", "Binh nhất", "Hạ sĩ", "Trung sĩ", "Thượng sĩ", "Thiếu úy", "Trung úy", "Đại úy", "Thiếu tá"],
   "viet_cong": ["Binh nhì", "Binh nhất", "Hạ sĩ", "Trung sĩ", "Thượng sĩ", "Thiếu úy", "Trung úy", "Đại úy", "Thiếu tá"],
   "vietnam_sur": ["Binh nhì", "Binh nhất", "Hạ sĩ", "Trung sĩ", "Thượng sĩ", "Thiếu úy", "Trung úy", "Đại úy", "Thiếu tá"],
-  "francia_indochina": ["Soldat", "Caporal", "Caporal-chef", "Sergent", "Sergent-chef", "Sous-lieutenant", "Lieutenant", "Capitaine", "Commandant"]
+  "francia_indochina": ["Soldat", "Caporal", "Caporal-chef", "Sergent", "Sergent-chef", "Sous-lieutenant", "Lieutenant", "Capitaine", "Commandant"],
+  "polonia_1939": ["Szeregowiec", "Starszy szeregowiec", "Kapral", "Sierżant", "Starszy sierżant", "Podporucznik", "Porucznik", "Kapitan", "Major"],
+  "polonia_oeste": ["Szeregowiec", "Starszy szeregowiec", "Kapral", "Sierżant", "Starszy sierżant", "Podporucznik", "Porucznik", "Kapitan", "Major"],
+  "polonia_este": ["Szeregowy", "Starszy szeregowy", "Kapral", "Sierżant", "Starszy sierżant", "Podporucznik", "Porucznik", "Kapitan", "Major"],
+  "alemania_1939": ["Schütze", "Gefreiter", "Obergefreiter", "Unteroffizier", "Feldwebel", "Leutnant", "Oberleutnant", "Hauptmann", "Major"]
  },
  "insignias": [
   {"id": "bautismo", "nombre": {"es": "Bautismo de fuego", "en": "Baptism of fire", "zh": "战火洗礼"}, "contador": "partidas", "minimo": 1},

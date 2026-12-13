@@ -1,0 +1,63 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_driel",
+ "orden": 155,
+ "nombre": "Driel",
+ "descripcion": "Del 21 al 26 de septiembre de 1944. Los paracaidistas de Sosabowski saltan al sur del Rin, entre huertos y diques, e intentan cruzar el río hacia los británicos cercados en Oosterbeek.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "",
+ "tamano": 1200,
+ "semilla": 4881,
+ "relieve": 0.25,
+ "num_banderas": 6,
+ "num_pueblos": 3,
+ "vegetacion": 0.6,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "La zona de salto al este de Driel",
+  "Driel",
+  "El dique del Rin",
+  "La rampa del transbordador de Heveadorp",
+  "La Oude Kerk de Oosterbeek",
+  "Westerbouwing"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Polonia",
+   "nacion": "polonia_oeste"
+  },
+  "B": {
+   "nombre": "Alemania",
+   "nacion": "alemania"
+  }
+ },
+ "nombres_pueblos": [
+  "Driel",
+  "Heteren",
+  "Oosterbeek"
+ ],
+ "aniversario": "1944-09-21",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "La rampa del transbordador de Heveadorp",
+   "nombre": "El transbordador hundido",
+   "texto": "Los paracaidistas polacos contaban con cruzar el Rin en este transbordador, pero estaba fuera de servicio. Cruzaron de noche en botes, bajo el fuego de las alturas de Westerbouwing."
+  }
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "niebla",
+  "estados": {
+   "niebla": 2,
+   "lluvia": 2,
+   "despejado": 2
+  }
+ }
+}

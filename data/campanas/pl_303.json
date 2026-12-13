@@ -1,0 +1,678 @@
+{
+ "formato": 1,
+ "id": "pl_303",
+ "orden": 23,
+ "guerra": "segunda_guerra",
+ "nacion": "polonia_oeste",
+ "nombre": {
+  "es": "Los del 303",
+  "en": "The 303",
+  "zh": "303中队的人"
+ },
+ "descripcion": {
+  "es": "Agosto a octubre de 1940. Un piloto polaco que ya combatió sobre Varsovia, su mecánico y una operadora de radio de la RAF en Northolt, durante la batalla de Inglaterra con el escuadrón 303 «Kościuszko». Cinco misiones de caza en Hawker Hurricane: la alarma, la carrera al avión, el despegue y la intercepción.",
+  "en": "August to October 1940. A Polish pilot who has already fought over Warsaw, his mechanic and an RAF radio operator at Northolt, through the Battle of Britain with No. 303 “Kościuszko” Squadron. Five fighter missions in the Hawker Hurricane: the alarm, the run to the aircraft, the take-off and the interception.",
+  "zh": "1940年8月至10月。一名曾在华沙上空作战的波兰飞行员、他的机械师，以及诺索尔特的一名英国皇家空军无线电员，随第303“科希丘什科”中队经历不列颠之战。驾驶霍克“飓风”执行五次战斗机任务：警报、奔向飞机、起飞、拦截。"
+ },
+ "personajes": [
+  {
+   "id": "malinowski",
+   "nombre": "Sargento Henryk Malinowski",
+   "descripcion": {
+    "es": "Piloto de caza. En septiembre de 1939 voló sobre Varsovia en un PZL P.11, un avión más lento que los bombarderos que perseguía. Llegó a Inglaterra por Rumanía y Francia. Habla un inglés de veinte palabras, y una de ellas es «repeat».",
+    "en": "A fighter pilot. In September 1939 he flew over Warsaw in a PZL P.11, slower than the bombers he was chasing. He reached England through Romania and France. He speaks twenty words of English, and one of them is “repeat”.",
+    "zh": "战斗机飞行员。1939年9月，他驾驶PZL P.11在华沙上空作战，那架飞机比他追击的轰炸机还慢。他经罗马尼亚和法国来到英国。他只会说二十个英语单词，其中一个是“repeat”，意思是“重复”。"
+   }
+  },
+  {
+   "id": "pawlak",
+   "nombre": "Cabo Feliks Pawlak",
+   "descripcion": {
+    "es": "Mecánico del escuadrón, de Poznań. Conoce el motor Merlin por el sonido y tiene el avión caliente antes de que suene el teléfono. Nunca ha volado.",
+    "en": "The squadron mechanic, from Poznań. He knows the Merlin engine by its sound and has the aircraft warmed up before the telephone rings. He has never flown.",
+    "zh": "中队的机械师，来自波兹南。他听声音就能认出梅林发动机，电话还没响，飞机就已经暖好了。他从没飞过。"
+   }
+  },
+  {
+   "id": "hale",
+   "nombre": "Margaret Hale",
+   "descripcion": {
+    "es": "Operadora de radio de la Fuerza Aérea Auxiliar Femenina en la sala de control del sector de Northolt. Aprende a distinguir las voces polacas que gritan por la radio y les contesta siempre con calma.",
+    "en": "A radio operator of the Women's Auxiliary Air Force in the Northolt sector operations room. She learns to tell apart the Polish voices shouting over the radio, and always answers them calmly.",
+    "zh": "妇女辅助空军的无线电员，在诺索尔特扇区作战指挥室工作。她渐渐学会分辨无线电里那些大喊大叫的波兰声音，回答他们时总是很平静。"
+   }
+  }
+ ],
+ "prologo": {
+  "es": "Verano de mil novecientos cuarenta. Francia ha caído en seis semanas. Gran Bretaña está sola, y al otro lado del Canal la Luftwaffe reúne miles de aviones para conquistar su cielo antes de la invasión.\nEntre los que han llegado a la isla hay miles de aviadores polacos. Escaparon de Polonia por Rumanía y Hungría, combatieron en Francia y volvieron a escapar en barcos atestados. Los británicos no saben muy bien qué hacer con ellos. Muchos no hablan inglés. Algunos dicen que son demasiado temerarios.\nEl dos de agosto se forma en la base de Northolt, al oeste de Londres, el escuadrón 303. Lleva el nombre de Tadeusz Kościuszko. Tiene dos jefes, un británico, Ronald Kellett, y un polaco, Zdzisław Krasnodębski. Y tiene aviones: Hawker Hurricane, con ocho ametralladoras en las alas.\nEl sargento Henryk Malinowski ya ha perdido una guerra. En septiembre voló sobre Varsovia en un caza más lento que los bombarderos que perseguía. Ahora, al subir a la cabina del Hurricane, cierra los ojos y escucha el motor Merlin. Suena distinto. Suena a segunda oportunidad.\nPero el Mando de Caza todavía no los deja combatir. Primero, dicen, tienen que aprender: inglés, radio, procedimientos. Y paciencia.",
+  "en": "Summer, nineteen forty. France has fallen in six weeks. Britain stands alone, and across the Channel the Luftwaffe is gathering thousands of aircraft to win the sky before the invasion.\nAmong those who have reached the island are thousands of Polish airmen. They escaped Poland through Romania and Hungary, fought in France and escaped again in crowded ships. The British are not quite sure what to do with them. Many speak no English. Some say they are too reckless.\nOn the second of August, No. 303 Squadron is formed at Northolt, west of London. It bears the name of Tadeusz Kościuszko. It has two commanders, a Briton, Ronald Kellett, and a Pole, Zdzisław Krasnodębski. And it has aircraft: Hawker Hurricanes, with eight machine guns in their wings.\nSergeant Henryk Malinowski has already lost one war. In September he flew over Warsaw in a fighter slower than the bombers he was chasing. Now, climbing into the Hurricane's cockpit, he closes his eyes and listens to the Merlin engine. It sounds different. It sounds like a second chance.\nBut Fighter Command will not let them fight yet. First, they say, they must learn: English, radio, procedures. And patience.",
+  "zh": "一九四零年夏天。法国在六个星期内沦陷。英国孤军奋战，英吉利海峡对岸，德国空军集结了成千上万架飞机，要在入侵之前夺取英国的天空。\n来到这座岛上的人当中，有成千上万名波兰飞行员。他们经罗马尼亚和匈牙利逃出波兰，在法国作战，又挤在满满的船上再次逃出来。英国人不太清楚该拿他们怎么办。很多人不会说英语。有人说他们太鲁莽了。\n八月二日，第303中队在伦敦以西的诺索尔特基地成立。它以塔德乌什·科希丘什科命名。它有两位指挥官，一位英国人，罗纳德·凯利特；一位波兰人，兹季斯瓦夫·克拉斯诺登布斯基。它还有飞机：霍克“飓风”，机翼里装着八挺机枪。\n亨里克·马利诺夫斯基军士已经输过一场战争。九月，他驾驶一架比他追击的轰炸机还慢的战斗机，在华沙上空作战。现在，他爬进“飓风”的座舱，闭上眼睛，听着梅林发动机。声音不一样了。听起来像第二次机会。\n可是战斗机司令部还不让他们参战。他们说，先得学习：英语、无线电、各种程序。还有耐心。"
+ },
+ "epilogo": {
+  "es": "El once de octubre, el escuadrón 303 deja Northolt para descansar en Leconfield, en el norte. En seis semanas de combate ha reclamado ciento veintiséis aviones enemigos derribados, la cifra más alta de un escuadrón de caza en la batalla. Después de la guerra, los historiadores revisaron los archivos y rebajaron mucho esa cifra, como la de casi todos los escuadrones: en el caos del combate, varios pilotos disparaban al mismo avión y todos creían haberlo derribado. Pero nadie discute que el 303 estuvo entre los mejores.\nLo pagó caro. Siete de sus pilotos murieron. Ludwik Paszkiewicz, el del primer derribo, cayó en Kent el veintisiete de septiembre. Tadeusz Andruszków, el más joven, tenía diecinueve años. Josef František, el checo que volaba a su aire, murió el ocho de octubre.\nEl sargento Henryk Malinowski aterriza su último Hurricane de la batalla con el depósito casi vacío. Feliks Pawlak le ayuda a salir de la cabina, como siempre, y le da una palmada en el casco. Margaret Hale, en la sala de control, se quita por fin los auriculares.\nInglaterra no fue invadida. La invasión se aplazó, y la Luftwaffe pasó a bombardear las ciudades de noche.\nCuando acabó la guerra, muchos pilotos polacos no pudieron volver a casa: su país ya no era libre. Algunos se quedaron en Inglaterra, bajo el mismo cielo que habían defendido.",
+  "en": "On the eleventh of October No. 303 Squadron leaves Northolt to rest at Leconfield, in the north. In six weeks of combat it has claimed one hundred and twenty-six enemy aircraft shot down, the highest figure of any fighter squadron in the battle. After the war historians went through the records and cut that figure sharply, as they did for almost every squadron: in the chaos of combat several pilots fired at the same aircraft, and each believed he had downed it. But nobody disputes that 303 was among the very best.\nIt paid dearly. Seven of its pilots died. Ludwik Paszkiewicz, who scored the first kill, fell in Kent on the twenty-seventh of September. Tadeusz Andruszków, the youngest, was nineteen. Josef František, the Czech who flew his own way, died on the eighth of October.\nSergeant Henryk Malinowski lands his last Hurricane of the battle with the tank nearly empty. Feliks Pawlak helps him out of the cockpit, as always, and pats him on the helmet. In the operations room, Margaret Hale finally takes off her headphones.\nEngland was not invaded. The invasion was postponed, and the Luftwaffe turned to bombing cities by night.\nWhen the war ended, many Polish pilots could not go home: their country was no longer free. Some stayed in England, under the same sky they had defended.",
+  "zh": "十月十一日，第303中队离开诺索尔特，到北方的莱肯菲尔德休整。在六个星期的战斗中，它宣称击落了一百二十六架敌机，是这场战役中战绩最高的战斗机中队。战后，历史学家查阅档案，把这个数字大大调低了，几乎每个中队都是这样：战斗一片混乱，几名飞行员向同一架飞机开火，每个人都以为是自己打下来的。但没有人否认，303中队是最优秀的中队之一。\n它付出了沉重的代价。七名飞行员牺牲。第一个击落敌机的卢德维克·帕什凯维奇，九月二十七日坠落在肯特。年纪最小的塔德乌什·安德鲁什科夫只有十九岁。那个独来独往的捷克人约瑟夫·弗朗蒂舍克，十月八日牺牲。\n亨里克·马利诺夫斯基军士驾驶这场战役中的最后一架“飓风”着陆，油箱几乎空了。费利克斯·帕夫拉克像往常一样扶他出座舱，在他的飞行帽上拍了一下。作战指挥室里，玛格丽特·黑尔终于摘下了耳机。\n英国没有被入侵。入侵推迟了，德国空军转而在夜间轰炸城市。\n战争结束后，许多波兰飞行员回不了家：他们的祖国已经不再自由。有些人留在了英国，留在他们保卫过的同一片天空下。"
+ },
+ "misiones": [
+  {
+   "formato": 1,
+   "id": "pl_303_1",
+   "nombre": {
+    "es": "Repeat, please",
+    "en": "Repeat, Please",
+    "zh": "Repeat, please"
+   },
+   "plantilla": "intercepcion",
+   "mapa": "h_inglaterra_1940",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_inglaterra_1940",
+    "orden": 149,
+    "nombre": "El cielo de Inglaterra",
+    "descripcion": "Agosto a octubre de 1940. La batalla de Inglaterra: desde Northolt despegan los Hurricane del escuadrón 303 contra los bombarderos que cruzan el Canal hacia los muelles de Londres.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "bocage",
+    "tamano": 1800,
+    "semilla": 14654,
+    "relieve": 0.2,
+    "num_banderas": 6,
+    "num_pueblos": 3,
+    "vegetacion": 0.4,
+    "aviacion": true,
+    "armada": false,
+    "blindados": false,
+    "nombres_banderas": [
+     "Dover",
+     "Borough Green",
+     "Biggin Hill",
+     "El estuario del Támesis",
+     "Los muelles del East End",
+     "RAF Northolt"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Alemania",
+      "nacion": "alemania_1939"
+     },
+     "B": {
+      "nombre": "Polonia",
+      "nacion": "polonia_oeste"
+     }
+    },
+    "nombres_pueblos": [
+     "Dover",
+     "Londres",
+     "Northolt"
+    ],
+    "aniversario": "1940-08-30",
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "RAF Northolt",
+      "nombre": "La caseta de los pilotos",
+      "texto": "Aquí esperaban los pilotos del escuadrón 303 junto al teléfono. Cuando sonaba, corrían a los Hurricane, que los mecánicos ya tenían calientes, y despegaban en dos o tres minutos."
+     },
+     {
+      "tipo": "lugar",
+      "cerca": "Borough Green",
+      "nombre": "El campo de Borough Green",
+      "texto": "El 27 de septiembre de 1940 cayó aquí, en Kent, el teniente Ludwik Paszkiewicz, el piloto del primer derribo del escuadrón 303."
+     }
+    ],
+    "escuadrillas": {
+     "B": {
+      "caza": 2
+     },
+     "A": {
+      "caza": 1,
+      "bombardero": 2
+     }
+    }
+   },
+   "equipo_jugador": "B",
+   "dificultad": "facil",
+   "bots": {
+    "B": 7,
+    "A": 5
+   },
+   "tickets": {
+    "B": 210,
+    "A": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "destruir_vehiculos",
+     "cantidad": 3
+    },
+    {
+     "tipo": "sobrevivir",
+     "segundos": 150
+    }
+   ],
+   "semilla": 42001,
+   "hora": "dia",
+   "briefing": {
+    "es": "Northolt, 30 de agosto de 1940. Un vuelo de entrenamiento del escuadrón se cruza con una formación alemana de verdad. Cuando suene la alarma, pulsa la B y elige tu caza, que en la lista se llama «Hawker Hurricane Mk I (escuadrón 303)»; ve hasta él, sube con la E y despega. Derriba a los aviones enemigos y aguanta su ataque.",
+    "en": "Northolt, 30 August 1940. A squadron training flight runs into a real German formation. When the alarm sounds, press B and pick your fighter, which in the list is called “Hawker Hurricane Mk I”; go to it, get in with E and take off. Shoot down the enemy aircraft and hold out against their attack.",
+    "zh": "诺索尔特，1940年8月30日。中队的一次训练飞行遇上了一支真正的德军编队。警报响起时，按B选择你的战斗机，列表中名为“霍克‘飓风’Mk I（第303中队）”；走到它旁边，按E上机，然后起飞。击落敌机，顶住它们的进攻。"
+   },
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 1",
+    "en": "Chapter 1",
+    "zh": "第一章"
+   },
+   "narracion_inicio": {
+    "es": "Treinta de agosto, por la tarde. Henryk Malinowski está tumbado en la hierba de Northolt, junto a su Hurricane, con el casco sobre la tripa. Hoy no le toca volar. Sus compañeros están arriba, en un ejercicio: unos bombarderos Blenheim británicos hacen de enemigo, y ellos tienen que fingir que los atacan.\nEl cabo Feliks Pawlak limpia el parabrisas por tercera vez. Se oye el zumbido de una abeja, el viento en la manga del aeródromo y, a lo lejos, una radio en la caseta de los pilotos.\nDe pronto, la radio cambia de tono. Una voz polaca avisa de algo en un inglés torpe. Otra le contesta en un inglés tranquilo y lento. La voz polaca insiste, ahora en polaco, y luego se oye un ruido que Henryk conoce bien: el tableteo de ocho ametralladoras.\nEn la sala de control, la operadora Margaret Hale aprieta el auricular contra la oreja. «¿Puede repetir, por favor?» Nadie repite. El teniente Paszkiewicz ha visto aviones alemanes de verdad y se ha lanzado a por ellos.\nSuena el teléfono. Alguien grita «¡Scramble!». Pawlak ya está arrancando el motor. «¡Corre, Henryk!»",
+    "en": "The thirtieth of August, afternoon. Henryk Malinowski lies on the grass at Northolt beside his Hurricane, helmet resting on his stomach. He is not flying today. His comrades are up on an exercise: some British Blenheim bombers are playing the enemy, and they must pretend to attack them.\nCorporal Feliks Pawlak wipes the windscreen for the third time. There is the buzz of a bee, the wind in the airfield windsock and, far off, a radio in the pilots' hut.\nSuddenly the radio changes tone. A Polish voice reports something in clumsy English. Another answers in calm, slow English. The Polish voice insists, in Polish now, and then comes a sound Henryk knows well: the hammering of eight machine guns.\nIn the operations room, operator Margaret Hale presses the earphone to her ear. “Could you repeat, please?” No one repeats. Flying Officer Paszkiewicz has seen real German aircraft and gone straight for them.\nThe telephone rings. Someone yells “Scramble!” Pawlak is already starting the engine. “Run, Henryk!”",
+    "zh": "八月三十日，下午。亨里克·马利诺夫斯基躺在诺索尔特的草地上，就在他的“飓风”旁边，飞行帽放在肚子上。今天不轮到他飞。他的战友们在天上演习：几架英国“布伦海姆”轰炸机扮演敌人，他们要假装向它们进攻。\n费利克斯·帕夫拉克下士第三次擦拭风挡。能听到一只蜜蜂嗡嗡叫，风吹着机场的风向袋，远处飞行员值班室里有一台收音机在响。\n突然，无线电里的语气变了。一个波兰声音用笨拙的英语报告着什么。另一个声音用平静、缓慢的英语回答。那个波兰声音坚持着，这回说的是波兰语，接着传来一个亨里克很熟悉的声音：八挺机枪哒哒哒的扫射声。\n作战指挥室里，无线电员玛格丽特·黑尔把耳机紧紧贴在耳朵上。“请您再说一遍好吗？”没有人再说一遍。帕什凯维奇中尉看见了真正的德国飞机，直接扑了上去。\n电话响了。有人大喊：“Scramble！”紧急起飞！帕夫拉克已经在发动引擎了。“快跑，亨里克！”"
+   },
+   "narracion_fin": {
+    "es": "Paszkiewicz aterriza con un bimotor alemán derribado y una bronca segura. El jefe Kellett lo amonesta por desobedecer, en voz alta, delante de todos. Y después, en voz más baja, lo felicita. Al día siguiente, el treinta y uno de agosto, el escuadrón 303 entra en combate de verdad.\nHenryk se quita el casco. Tiene el pelo empapado. En la caseta, alguien ha escrito en una pizarra, con letras grandes, las dos palabras en inglés que todos deben saber de memoria: «Repeat, please».",
+    "en": "Paszkiewicz lands with a German twin-engined aircraft shot down and a certain dressing-down. Kellett reprimands him for disobeying, loudly, in front of everyone. And then, more quietly, congratulates him. The next day, the thirty-first of August, No. 303 Squadron goes into action for real.\nHenryk takes off his helmet. His hair is soaked. In the hut, someone has chalked on a board, in big letters, the two English words everyone must know by heart: “Repeat, please”.",
+    "zh": "帕什凯维奇着陆了，打下一架德国双发飞机，也免不了挨一顿训。凯利特指挥官当着所有人的面，大声训斥他违抗命令。然后又压低声音向他道贺。第二天，八月三十一日，第303中队真正投入了战斗。\n亨里克摘下飞行帽。他的头发湿透了。值班室里，有人在一块黑板上用大字写下两个英语单词，人人都得背熟：“Repeat, please”，请再说一遍。"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "pl_303_2",
+   "nombre": {
+    "es": "Los muelles arden",
+    "en": "The Docks Are Burning",
+    "zh": "码头在燃烧"
+   },
+   "plantilla": "intercepcion",
+   "mapa": "h_inglaterra_1940",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_inglaterra_1940",
+    "orden": 149,
+    "nombre": "El cielo de Inglaterra",
+    "descripcion": "Agosto a octubre de 1940. La batalla de Inglaterra: desde Northolt despegan los Hurricane del escuadrón 303 contra los bombarderos que cruzan el Canal hacia los muelles de Londres.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "bocage",
+    "tamano": 1800,
+    "semilla": 14654,
+    "relieve": 0.2,
+    "num_banderas": 6,
+    "num_pueblos": 3,
+    "vegetacion": 0.4,
+    "aviacion": true,
+    "armada": false,
+    "blindados": false,
+    "nombres_banderas": [
+     "Dover",
+     "Borough Green",
+     "Biggin Hill",
+     "El estuario del Támesis",
+     "Los muelles del East End",
+     "RAF Northolt"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Alemania",
+      "nacion": "alemania_1939"
+     },
+     "B": {
+      "nombre": "Polonia",
+      "nacion": "polonia_oeste"
+     }
+    },
+    "nombres_pueblos": [
+     "Dover",
+     "Londres",
+     "Northolt"
+    ],
+    "aniversario": "1940-08-30",
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "RAF Northolt",
+      "nombre": "La caseta de los pilotos",
+      "texto": "Aquí esperaban los pilotos del escuadrón 303 junto al teléfono. Cuando sonaba, corrían a los Hurricane, que los mecánicos ya tenían calientes, y despegaban en dos o tres minutos."
+     },
+     {
+      "tipo": "lugar",
+      "cerca": "Borough Green",
+      "nombre": "El campo de Borough Green",
+      "texto": "El 27 de septiembre de 1940 cayó aquí, en Kent, el teniente Ludwik Paszkiewicz, el piloto del primer derribo del escuadrón 303."
+     }
+    ],
+    "escuadrillas": {
+     "B": {
+      "caza": 3
+     },
+     "A": {
+      "caza": 3,
+      "bombardero": 4
+     }
+    }
+   },
+   "equipo_jugador": "B",
+   "dificultad": "normal",
+   "bots": {
+    "B": 9,
+    "A": 10
+   },
+   "tickets": {
+    "B": 150,
+    "A": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "destruir_vehiculos",
+     "cantidad": 5
+    },
+    {
+     "tipo": "sobrevivir",
+     "segundos": 150
+    }
+   ],
+   "semilla": 42002,
+   "hora": "dia",
+   "briefing": {
+    "es": "7 de septiembre de 1940. La Luftwaffe cambia de objetivo y lanza cientos de bombarderos contra los muelles del East End de Londres. Cuando suene la alarma, busca con la B tu «Hawker Hurricane Mk I (escuadrón 303)», sube con la E y despega hacia el estuario del Támesis. Derriba a los bombarderos antes de que lleguen a los muelles, y cuidado con los cazas de la escolta.",
+    "en": "7 September 1940. The Luftwaffe switches targets and sends hundreds of bombers against the East End docks in London. When the alarm sounds, find your “Hawker Hurricane Mk I” with B, get in with E and take off towards the Thames estuary. Shoot down the bombers before they reach the docks, and watch out for the escorting fighters.",
+    "zh": "1940年9月7日。德国空军改变目标，派出数百架轰炸机攻击伦敦东区码头。警报响起时，按B找到你的“霍克‘飓风’Mk I（第303中队）”，按E上机，起飞飞向泰晤士河口。在轰炸机飞到码头之前击落它们，小心护航的战斗机。"
+   },
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 2",
+    "en": "Chapter 2",
+    "zh": "第二章"
+   },
+   "narracion_inicio": {
+    "es": "Siete de septiembre, a media tarde. Hace un día de verano tardío, caliente y sin viento. En la caseta de los pilotos de Northolt, unos juegan a las cartas y otro duerme con la boca abierta. Henryk escribe una carta que no sabe a quién mandar.\nAyer fue un mal día. Los cazas alemanes los sorprendieron subiendo, y el mayor Krasnodębski volvió con quemaduras graves. Hoy manda el polaco Witold Urbanowicz.\nSuena el teléfono. Todos se quedan quietos, mirándolo, como si fuera a morder. El oficial de guardia escucha un segundo y cuelga. «¡Scramble! ¡Todos!»\nLas sillas caen. Henryk corre por la hierba con el paracaídas golpeándole las corvas. Pawlak ya tiene el motor en marcha, y el Merlin ruge, impaciente. Le ayuda a abrocharse las correas, le da una palmada en el casco y salta del ala.\nPor la radio, la voz de Margaret Hale da el rumbo hacia el este. «Bandidos, muchos bandidos, ángeles quince, sobre el estuario.»\nHenryk empuja el acelerador. A lo lejos ya se ve una columna de humo negro que sube del río. Londres arde.",
+    "en": "The seventh of September, late afternoon. A late-summer day, hot and still. In the Northolt pilots' hut some are playing cards and one is asleep with his mouth open. Henryk is writing a letter he does not know who to send to.\nYesterday was a bad day. German fighters caught them climbing, and Major Krasnodębski came back badly burned. Today the Pole Witold Urbanowicz is in command.\nThe telephone rings. Everyone freezes, staring at it as if it might bite. The duty officer listens for a second and hangs up. “Scramble! Everybody!”\nChairs go over. Henryk runs across the grass with his parachute banging against the backs of his knees. Pawlak already has the engine running, and the Merlin roars impatiently. He helps him with the straps, pats his helmet and jumps off the wing.\nOver the radio, Margaret Hale's voice gives the heading east. “Bandits, many bandits, angels fifteen, over the estuary.”\nHenryk pushes the throttle forward. In the distance a column of black smoke is already rising from the river. London is burning.",
+    "zh": "九月七日，傍晚前。这是夏末的一天，炎热，没有风。诺索尔特的飞行员值班室里，有人在打牌，有人张着嘴睡觉。亨里克在写一封信，却不知道该寄给谁。\n昨天很糟糕。德国战斗机趁他们爬升时偷袭，克拉斯诺登布斯基少校严重烧伤回来了。今天由波兰人维托尔德·乌尔巴诺维奇指挥。\n电话响了。所有人都一动不动，盯着它，好像它会咬人。值班军官听了一秒钟，挂上电话。“Scramble！全体起飞！”\n椅子翻倒在地。亨里克跑过草地，降落伞一下下撞着他的腿弯。帕夫拉克已经发动了引擎，梅林发动机不耐烦地轰鸣着。他帮亨里克扣好安全带，在他的飞行帽上拍一下，从机翼上跳下去。\n无线电里，玛格丽特·黑尔的声音给出向东的航向。“敌机，大批敌机，高度天使十五，在河口上空。”\n亨里克推动油门。远处，一股黑烟已经从河上升起。伦敦在燃烧。"
+   },
+   "narracion_fin": {
+    "es": "Cuando el escuadrón vuelve a Northolt, el cielo del este está rojo, y no es el atardecer. Los muelles del East End arderán toda la noche. Ese día, el 303 reclama doce bombarderos Dornier y dos cazas.\nHenryk aterriza con agujeros en el ala izquierda. Pawlak los cuenta con el dedo, uno a uno, y silba. Después saca un trapo y empieza a taparlos con tela y pegamento. «Mañana», dice, «estará como nuevo.» Henryk no contesta. Se ha quedado dormido sentado en el ala.",
+    "en": "When the squadron returns to Northolt the eastern sky is red, and it is not the sunset. The East End docks will burn all night. That day No. 303 claims twelve Dornier bombers and two fighters.\nHenryk lands with holes in his left wing. Pawlak counts them with his finger, one by one, and whistles. Then he takes out a rag and starts patching them with fabric and dope. “Tomorrow,” he says, “she'll be good as new.” Henryk does not answer. He has fallen asleep sitting on the wing.",
+    "zh": "中队飞回诺索尔特时，东边的天空是红的，那不是晚霞。东区码头将燃烧整整一夜。这一天，303中队宣称击落十二架道尼尔轰炸机和两架战斗机。\n亨里克着陆时，左翼上满是弹孔。帕夫拉克用手指一个一个地数，吹了声口哨。然后他拿出一块抹布，开始用布和胶把弹孔补上。“明天，”他说，“它就跟新的一样。”亨里克没有回答。他坐在机翼上睡着了。"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "pl_303_3",
+   "nombre": {
+    "es": "El día de la batalla de Inglaterra: la mañana",
+    "en": "Battle of Britain Day: Morning",
+    "zh": "不列颠之战日：上午"
+   },
+   "plantilla": "intercepcion",
+   "mapa": "h_inglaterra_1940",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_inglaterra_1940",
+    "orden": 149,
+    "nombre": "El cielo de Inglaterra",
+    "descripcion": "Agosto a octubre de 1940. La batalla de Inglaterra: desde Northolt despegan los Hurricane del escuadrón 303 contra los bombarderos que cruzan el Canal hacia los muelles de Londres.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "bocage",
+    "tamano": 1800,
+    "semilla": 14654,
+    "relieve": 0.2,
+    "num_banderas": 6,
+    "num_pueblos": 3,
+    "vegetacion": 0.4,
+    "aviacion": true,
+    "armada": false,
+    "blindados": false,
+    "nombres_banderas": [
+     "Dover",
+     "Borough Green",
+     "Biggin Hill",
+     "El estuario del Támesis",
+     "Los muelles del East End",
+     "RAF Northolt"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Alemania",
+      "nacion": "alemania_1939"
+     },
+     "B": {
+      "nombre": "Polonia",
+      "nacion": "polonia_oeste"
+     }
+    },
+    "nombres_pueblos": [
+     "Dover",
+     "Londres",
+     "Northolt"
+    ],
+    "aniversario": "1940-08-30",
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "RAF Northolt",
+      "nombre": "La caseta de los pilotos",
+      "texto": "Aquí esperaban los pilotos del escuadrón 303 junto al teléfono. Cuando sonaba, corrían a los Hurricane, que los mecánicos ya tenían calientes, y despegaban en dos o tres minutos."
+     },
+     {
+      "tipo": "lugar",
+      "cerca": "Borough Green",
+      "nombre": "El campo de Borough Green",
+      "texto": "El 27 de septiembre de 1940 cayó aquí, en Kent, el teniente Ludwik Paszkiewicz, el piloto del primer derribo del escuadrón 303."
+     }
+    ],
+    "escuadrillas": {
+     "B": {
+      "caza": 4
+     },
+     "A": {
+      "caza": 4,
+      "bombardero": 5
+     }
+    }
+   },
+   "equipo_jugador": "B",
+   "dificultad": "normal",
+   "bots": {
+    "B": 10,
+    "A": 12
+   },
+   "tickets": {
+    "B": 150,
+    "A": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "destruir_vehiculos",
+     "cantidad": 5
+    },
+    {
+     "tipo": "sobrevivir",
+     "segundos": 150
+    }
+   ],
+   "semilla": 42003,
+   "hora": "dia",
+   "briefing": {
+    "es": "15 de septiembre de 1940, domingo. La Luftwaffe lanza dos grandes ataques contra Londres para acabar con la RAF. La escuadrilla B despega a las 11:20. Busca con la B tu «Hawker Hurricane Mk I (escuadrón 303)», sube con la E, despega y derriba a todos los aviones enemigos que puedas. Hoy el Mando de Caza lo pone todo en el aire.",
+    "en": "Sunday, 15 September 1940. The Luftwaffe launches two great raids on London to finish off the RAF. B Flight takes off at 11:20. Find your “Hawker Hurricane Mk I” with B, get in with E, take off and shoot down as many enemy aircraft as you can. Today Fighter Command puts everything in the air.",
+    "zh": "1940年9月15日，星期日。德国空军对伦敦发动两次大规模空袭，想要彻底打垮英国皇家空军。B小队11点20分起飞。按B找到你的“霍克‘飓风’Mk I（第303中队）”，按E上机，起飞，尽可能多地击落敌机。今天，战斗机司令部把所有飞机都派上了天。"
+   },
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 3",
+    "en": "Chapter 3",
+    "zh": "第三章"
+   },
+   "narracion_inicio": {
+    "es": "Quince de septiembre, domingo. Ha amanecido despejado, con algunas nubes altas. En la sala de control de Northolt, Margaret Hale ve cómo los marcadores de madera se amontonan sobre el mapa del Canal. Las operadoras los empujan con largos rastrillos, como fichas de un juego. Hay tantos que no caben.\nEn la caseta de los pilotos nadie juega hoy a las cartas. Henryk ha desayunado de pie. Pawlak lleva desde el amanecer junto al Hurricane, escuchando el motor como un médico escucha un pecho.\nA las once y veinte suena el teléfono. La escuadrilla B despega en pocos minutos, una pareja tras otra, haciendo temblar los cristales de la caseta.\nPor la radio llegan las órdenes en inglés y, por encima, los gritos en polaco que los británicos ya no intentan prohibir. «Uwaga, Messerschmitty z tyłu!» Atención, Messerschmitt por detrás.\nSobre Kent, Henryk ve llegar la formación. Bombarderos en filas ordenadas y, por encima, brillando al sol, los cazas de la escolta. Detrás de él, otros escuadrones suben desde todos los aeródromos de Londres.\nHoy no hay reserva. Hoy vuela todo el mundo.",
+    "en": "Sunday, the fifteenth of September. The day has dawned clear, with a few high clouds. In the Northolt operations room Margaret Hale watches the wooden markers pile up on the map of the Channel. The plotters push them along with long rakes, like pieces in a game. There are so many they barely fit.\nIn the pilots' hut nobody plays cards today. Henryk has eaten breakfast standing up. Pawlak has been beside the Hurricane since dawn, listening to the engine the way a doctor listens to a chest.\nAt eleven twenty the telephone rings. B Flight is airborne within minutes, pair after pair, rattling the windows of the hut.\nOver the radio come the orders in English and, on top of them, the Polish shouts the British no longer try to forbid. “Uwaga, Messerschmitty z tyłu!” Look out, Messerschmitts behind.\nOver Kent, Henryk sees the formation coming. Bombers in neat rows and, above them, glinting in the sun, the escort fighters. Behind him other squadrons are climbing from every airfield around London.\nToday there is no reserve. Today everybody flies.",
+    "zh": "九月十五日，星期日。天亮时晴朗，高空有几朵云。诺索尔特的作战指挥室里，玛格丽特·黑尔看着木制标记在英吉利海峡的地图上越堆越多。标图员们用长长的耙子推动它们，像在下棋一样。标记多得几乎放不下。\n飞行员值班室里，今天没人打牌。亨里克站着吃完了早饭。帕夫拉克从天亮起就守在“飓风”旁边，听着发动机，就像医生听病人的胸口。\n十一点二十分，电话响了。几分钟之内，B小队就升空了，一对接着一对，震得值班室的玻璃嗡嗡作响。\n无线电里传来英语命令，压在上面的是波兰语的叫喊，英国人已经不再试图禁止了。“Uwaga, Messerschmitty z tyłu!”注意，梅塞施密特在后面！\n在肯特上空，亨里克看见编队飞来。轰炸机排成整齐的队列，上方是在阳光下闪闪发亮的护航战斗机。在他身后，其他中队正从伦敦周围的每一个机场爬升。\n今天没有预备队。今天所有人都上天。"
+   },
+   "narracion_fin": {
+    "es": "La escuadrilla vuelve pareja a pareja, con los depósitos casi vacíos. Esa mañana, nueve Hurricane del 303 guiados por el teniente John Kent, un canadiense, reclaman nueve aviones enemigos.\nPawlak ya espera con el camión cisterna y las cintas de munición. No pregunta cuántos. Pregunta si el motor ha hecho algún ruido raro.\nEn la sala de control, los marcadores de madera no paran de moverse. Margaret Hale mira el reloj. Saben que los alemanes van a volver por la tarde.",
+    "en": "The flight comes back one pair at a time, tanks almost empty. That morning nine of 303's Hurricanes, led by Flight Lieutenant John Kent, a Canadian, claim nine enemy aircraft.\nPawlak is already waiting with the fuel bowser and the ammunition belts. He does not ask how many. He asks whether the engine made any strange noises.\nIn the operations room the wooden markers keep moving. Margaret Hale looks at the clock. They know the Germans will be back in the afternoon.",
+    "zh": "小队一对一对地飞回来，油箱几乎见底。那天上午，由加拿大人约翰·肯特上尉带领的九架303中队“飓风”，宣称击落了九架敌机。\n帕夫拉克已经带着加油车和弹链等在那里。他不问打下了几架。他只问发动机有没有发出什么怪声。\n作战指挥室里，木制标记一刻不停地移动。玛格丽特·黑尔看了看钟。大家都知道，德国人下午还会再来。"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "pl_303_4",
+   "nombre": {
+    "es": "El día de la batalla de Inglaterra: la tarde",
+    "en": "Battle of Britain Day: Afternoon",
+    "zh": "不列颠之战日：下午"
+   },
+   "plantilla": "intercepcion",
+   "mapa": "h_inglaterra_1940",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_inglaterra_1940",
+    "orden": 149,
+    "nombre": "El cielo de Inglaterra",
+    "descripcion": "Agosto a octubre de 1940. La batalla de Inglaterra: desde Northolt despegan los Hurricane del escuadrón 303 contra los bombarderos que cruzan el Canal hacia los muelles de Londres.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "bocage",
+    "tamano": 1800,
+    "semilla": 14654,
+    "relieve": 0.2,
+    "num_banderas": 6,
+    "num_pueblos": 3,
+    "vegetacion": 0.4,
+    "aviacion": true,
+    "armada": false,
+    "blindados": false,
+    "nombres_banderas": [
+     "Dover",
+     "Borough Green",
+     "Biggin Hill",
+     "El estuario del Támesis",
+     "Los muelles del East End",
+     "RAF Northolt"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Alemania",
+      "nacion": "alemania_1939"
+     },
+     "B": {
+      "nombre": "Polonia",
+      "nacion": "polonia_oeste"
+     }
+    },
+    "nombres_pueblos": [
+     "Dover",
+     "Londres",
+     "Northolt"
+    ],
+    "aniversario": "1940-08-30",
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "RAF Northolt",
+      "nombre": "La caseta de los pilotos",
+      "texto": "Aquí esperaban los pilotos del escuadrón 303 junto al teléfono. Cuando sonaba, corrían a los Hurricane, que los mecánicos ya tenían calientes, y despegaban en dos o tres minutos."
+     },
+     {
+      "tipo": "lugar",
+      "cerca": "Borough Green",
+      "nombre": "El campo de Borough Green",
+      "texto": "El 27 de septiembre de 1940 cayó aquí, en Kent, el teniente Ludwik Paszkiewicz, el piloto del primer derribo del escuadrón 303."
+     }
+    ],
+    "escuadrillas": {
+     "B": {
+      "caza": 4
+     },
+     "A": {
+      "caza": 4,
+      "bombardero": 6
+     }
+    }
+   },
+   "equipo_jugador": "B",
+   "dificultad": "normal",
+   "bots": {
+    "B": 10,
+    "A": 12
+   },
+   "tickets": {
+    "B": 150,
+    "A": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "destruir_vehiculos",
+     "cantidad": 5
+    },
+    {
+     "tipo": "sobrevivir",
+     "segundos": 150
+    }
+   ],
+   "semilla": 42005,
+   "hora": "dia",
+   "briefing": {
+    "es": "15 de septiembre de 1940, por la tarde. La Luftwaffe lanza su segundo gran ataque del día contra Londres. Vuelve a despegar con tu «Hawker Hurricane Mk I (escuadrón 303)»: búscalo con la B y sube con la E. Derriba a los bombarderos y a los cazas que puedas y aguanta su ataque.",
+    "en": "15 September 1940, afternoon. The Luftwaffe launches its second great raid of the day on London. Take off again in your “Hawker Hurricane Mk I”: find it with B and get in with E. Shoot down all the bombers and fighters you can and hold out against their attack.",
+    "zh": "1940年9月15日，下午。德国空军发动当天第二次对伦敦的大规模空袭。驾驶你的“霍克‘飓风’Mk I（第303中队）”再次起飞：按B找到它，按E上机。尽可能多地击落轰炸机和战斗机，并顶住他们的进攻。"
+   },
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 4",
+    "en": "Chapter 4",
+    "zh": "第四章"
+   },
+   "narracion_inicio": {
+    "es": "Primera hora de la tarde. Henryk ha comido un bocadillo sentado en la rueda de su Hurricane, sin quitarse el chaleco salvavidas. Le arde la garganta de tanto gritar por la radio.\nPawlak ha llenado el depósito, ha cambiado las cintas de las ocho ametralladoras y ha tapado con tela un agujero de bala en el timón. Ahora escucha el motor al ralentí con la cabeza ladeada.\nEn la sala de control, Margaret Hale oye por el auricular cómo las estaciones de la costa cantan los números. Más de cien. Más de doscientos. Las operadoras ya no hablan entre ellas. Solo empujan los marcadores hacia Londres.\nEl teléfono suena en la caseta. Esta vez nadie se sobresalta. Los pilotos se levantan a la vez, como si lo hubieran ensayado, y salen corriendo.\nEl Merlin ruge. Henryk rueda por la hierba, se coloca junto a su compañero de pareja y empuja el acelerador. Por la radio, la voz de Margaret: «Bandidos, muchos, rumbo a Londres. Dense prisa.»\nNo hace falta que lo repita.",
+    "en": "Early afternoon. Henryk has eaten a sandwich sitting on his Hurricane's wheel, still wearing his life jacket. His throat burns from shouting over the radio.\nPawlak has filled the tank, changed the belts in all eight guns and patched a bullet hole in the rudder with fabric. Now he listens to the engine idling, head tilted.\nIn the operations room Margaret Hale hears the coastal stations calling out numbers in her earphones. More than a hundred. More than two hundred. The plotters no longer talk to each other. They just push the markers towards London.\nThe telephone rings in the hut. This time nobody jumps. The pilots stand up together, as if they had rehearsed it, and run.\nThe Merlin roars. Henryk taxis across the grass, pulls up beside his wingman and opens the throttle. Over the radio, Margaret's voice: “Bandits, many, heading for London. Hurry.”\nShe does not need to repeat it.",
+    "zh": "午后不久。亨里克坐在他那架“飓风”的机轮上吃了一个三明治，救生背心都没脱。他在无线电里喊得太多，喉咙火辣辣的。\n帕夫拉克加满了油，换好了八挺机枪的弹链，又用一块布补上了方向舵上的一个弹孔。现在他歪着头，听着发动机怠速运转。\n作战指挥室里，玛格丽特·黑尔在耳机里听着沿海各站报出的数字。一百多架。两百多架。标图员们彼此不再说话，只是把标记一个个推向伦敦。\n值班室的电话响了。这一次，谁也没有被吓一跳。飞行员们同时站起来，像排练过一样，冲了出去。\n梅林发动机轰鸣起来。亨里克滑过草地，停在僚机旁边，推开油门。无线电里传来玛格丽特的声音：“敌机，很多，正飞向伦敦。快。”\n她不必再说一遍。"
+   },
+   "narracion_fin": {
+    "es": "Al acabar el día, el 303 reclama unos quince aviones enemigos. Sobre Londres, la Luftwaffe ha comprobado que la RAF no está vencida.\nEn Northolt, de noche, se oyen risas y una botella que pasa de mano en mano. Henryk sale a la pista a fumar. Hace frío. El cielo está tranquilo por primera vez en semanas. Margaret Hale sale de la sala de control y se queda a su lado, sin decir nada. No hace falta.",
+    "en": "By the end of the day No. 303 claims some fifteen enemy aircraft. Over London the Luftwaffe has learned that the RAF is not beaten.\nAt Northolt that night there is laughter and a bottle passed from hand to hand. Henryk goes out onto the airfield to smoke. It is cold. For the first time in weeks the sky is quiet. Margaret Hale comes out of the operations room and stands beside him, saying nothing. There is no need.",
+    "zh": "这一天结束时，303中队宣称击落了大约十五架敌机。在伦敦上空，德国空军明白了：英国皇家空军并没有被打垮。\n那天夜里，诺索尔特传来笑声，一瓶酒在人们手里传来传去。亨里克走到跑道上抽烟。天很冷。几个星期以来，天空第一次这样安静。玛格丽特·黑尔从作战指挥室出来，站在他身边，什么也没说。也不必说。"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "pl_303_5",
+   "nombre": {
+    "es": "Scramble en Northolt",
+    "en": "Scramble at Northolt",
+    "zh": "诺索尔特紧急起飞"
+   },
+   "plantilla": "intercepcion",
+   "mapa": "h_inglaterra_1940",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_inglaterra_1940",
+    "orden": 149,
+    "nombre": "El cielo de Inglaterra",
+    "descripcion": "Agosto a octubre de 1940. La batalla de Inglaterra: desde Northolt despegan los Hurricane del escuadrón 303 contra los bombarderos que cruzan el Canal hacia los muelles de Londres.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "bocage",
+    "tamano": 1800,
+    "semilla": 14654,
+    "relieve": 0.2,
+    "num_banderas": 6,
+    "num_pueblos": 3,
+    "vegetacion": 0.4,
+    "aviacion": true,
+    "armada": false,
+    "blindados": false,
+    "nombres_banderas": [
+     "Dover",
+     "Borough Green",
+     "Biggin Hill",
+     "El estuario del Támesis",
+     "Los muelles del East End",
+     "RAF Northolt"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Alemania",
+      "nacion": "alemania_1939"
+     },
+     "B": {
+      "nombre": "Polonia",
+      "nacion": "polonia_oeste"
+     }
+    },
+    "nombres_pueblos": [
+     "Dover",
+     "Londres",
+     "Northolt"
+    ],
+    "aniversario": "1940-08-30",
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "RAF Northolt",
+      "nombre": "La caseta de los pilotos",
+      "texto": "Aquí esperaban los pilotos del escuadrón 303 junto al teléfono. Cuando sonaba, corrían a los Hurricane, que los mecánicos ya tenían calientes, y despegaban en dos o tres minutos."
+     },
+     {
+      "tipo": "lugar",
+      "cerca": "Borough Green",
+      "nombre": "El campo de Borough Green",
+      "texto": "El 27 de septiembre de 1940 cayó aquí, en Kent, el teniente Ludwik Paszkiewicz, el piloto del primer derribo del escuadrón 303."
+     }
+    ],
+    "escuadrillas": {
+     "B": {
+      "caza": 4
+     },
+     "A": {
+      "caza": 5,
+      "bombardero": 6
+     }
+    }
+   },
+   "equipo_jugador": "B",
+   "dificultad": "dificil",
+   "bots": {
+    "B": 12,
+    "A": 18
+   },
+   "tickets": {
+    "B": 112,
+    "A": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "destruir_vehiculos",
+     "cantidad": 7
+    },
+    {
+     "tipo": "sobrevivir",
+     "segundos": 150
+    }
+   ],
+   "semilla": 42004,
+   "hora": "dia",
+   "briefing": {
+    "es": "27 de septiembre de 1940. Grandes formaciones alemanas cruzan otra vez Kent hacia Londres. Busca con la B tu «Hawker Hurricane Mk I (escuadrón 303)», sube con la E, despega, derriba a los bombarderos y a los cazas que puedas y vuelve vivo. Es la misión más dura de la campaña: no persigas solo a un enemigo hasta el Canal.",
+    "en": "27 September 1940. Large German formations cross Kent towards London once again. Find your “Hawker Hurricane Mk I” with B, get in with E, take off, shoot down all the bombers and fighters you can and come back alive. This is the hardest mission of the campaign: don't chase an enemy alone all the way to the Channel.",
+    "zh": "1940年9月27日。德军大编队再次穿过肯特飞向伦敦。按B找到你的“霍克‘飓风’Mk I（第303中队）”，按E上机，起飞，尽可能多地击落轰炸机和战斗机，然后活着回来。这是本战役最艰难的任务：不要单独追着一个敌人一直追到英吉利海峡。"
+   },
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 5",
+    "en": "Chapter 5",
+    "zh": "第五章"
+   },
+   "narracion_inicio": {
+    "es": "Finales de septiembre. Las hojas de los árboles de Northolt empiezan a amarillear, y los pilotos del 303 ya no son los novatos que no sabían inglés. Ahora los periódicos hablan de ellos.\nPero cada día hay sillas vacías en la caseta. Henryk ha aprendido a no mirarlas.\nEl checo Josef František vuela como quiere, solo, persiguiendo alemanes hasta el Canal, y vuelve con más derribos que nadie y con una bronca de los jefes. Henryk lo admira y lo teme a la vez.\nEsta mañana Pawlak está serio. Ha oído que los alemanes atacan también los aeródromos. Ha cavado una zanja junto al Hurricane y ha dejado un casco de acero en el borde, para él.\nEl teléfono suena a media mañana. «¡Scramble!» Henryk corre. A su lado corre Paszkiewicz, el del primer derribo, riéndose de algo. Más atrás va el sargento Andruszków, que tiene diecinueve años y todavía no se afeita todos los días.\nLos Hurricane despegan en parejas. Por la radio, Margaret da el rumbo con su voz de siempre. Pero hoy le tiembla un poco.",
+    "en": "Late September. The leaves on the Northolt trees are starting to turn yellow, and the pilots of 303 are no longer the novices who spoke no English. Now the newspapers write about them.\nBut every day there are empty chairs in the hut. Henryk has learned not to look at them.\nThe Czech Josef František flies his own way, alone, chasing Germans all the way to the Channel, and comes back with more kills than anyone and a telling-off from his commanders. Henryk admires him and fears for him at the same time.\nThis morning Pawlak is serious. He has heard the Germans are attacking airfields too. He has dug a trench beside the Hurricane and left a steel helmet on its edge, for himself.\nThe telephone rings mid-morning. “Scramble!” Henryk runs. Beside him runs Paszkiewicz, who scored the first kill, laughing at something. Further back comes Sergeant Andruszków, who is nineteen and still does not shave every day.\nThe Hurricanes take off in pairs. On the radio, Margaret gives the heading in her usual voice. But today it shakes a little.",
+    "zh": "九月底。诺索尔特的树叶开始变黄，303中队的飞行员已经不再是不会说英语的新手了。现在报纸上都在报道他们。\n可是值班室里每天都有空椅子。亨里克已经学会不去看它们。\n捷克人约瑟夫·弗朗蒂舍克想怎么飞就怎么飞，独来独往，追着德国人一直追到英吉利海峡，回来时击落的飞机比谁都多，也总少不了挨长官一顿训。亨里克既佩服他，又为他担心。\n今天早上帕夫拉克很严肃。他听说德国人也在攻击机场。他在“飓风”旁边挖了一条壕沟，在沟边放了一顶钢盔，是给他自己的。\n上午过半，电话响了。“Scramble！”亨里克奔跑起来。跑在他身边的是第一个击落敌机的帕什凯维奇，不知在笑什么。更后面是安德鲁什科夫军士，他十九岁，还不用每天刮胡子。\n“飓风”一对一对地起飞。无线电里，玛格丽特用一如既往的声音报出航向。可今天，她的声音有一点发抖。"
+   },
+   "narracion_fin": {
+    "es": "Paszkiewicz no vuelve. Su Hurricane cae en Kent, cerca de Borough Green. El sargento Andruszków tampoco vuelve. Esa noche nadie habla en la caseta. Alguien deja dos tazas llenas sobre la mesa.\nEn los días siguientes caerán más. Josef František morirá el ocho de octubre.\nHenryk aterriza. Pawlak lo espera junto a la zanja. Le ayuda a bajar, le quita el paracaídas y, por primera vez, no dice nada. Solo le pone una mano en el hombro y la deja allí un buen rato.",
+    "en": "Paszkiewicz does not come back. His Hurricane comes down in Kent, near Borough Green. Sergeant Andruszków does not come back either. That night nobody speaks in the hut. Someone leaves two full mugs on the table.\nIn the days that follow, more will fall. Josef František will die on the eighth of October.\nHenryk lands. Pawlak is waiting by the trench. He helps him down, takes off his parachute and, for the first time, says nothing. He just puts a hand on his shoulder and leaves it there for a long while.",
+    "zh": "帕什凯维奇没有回来。他的“飓风”坠落在肯特，伯勒格林附近。安德鲁什科夫军士也没有回来。那天夜里，值班室里没有人说话。有人在桌上放了两只斟满的杯子。\n接下来的几天里，还会有更多人倒下。约瑟夫·弗朗蒂舍克将在十月八日牺牲。\n亨里克着陆了。帕夫拉克在壕沟旁等着他。他扶亨里克下来，帮他卸下降落伞，第一次什么也没说。他只是把一只手放在亨里克肩上，放了很久。"
+   }
+  }
+ ]
+}

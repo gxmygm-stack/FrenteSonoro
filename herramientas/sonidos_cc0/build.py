@@ -1,12 +1,15 @@
 """Construye las grabaciones reales (CC0) de un mod a partir de su receta recetas/<mod>.py.
-uso: build.py MOD [clave ...] [--plan] [--peaks ID...]
-Descargas en DLROOT/<id>/<id>.mp3 (fs.py get). Salida: data/mods/<mod>/packs/real_cc0/."""
+uso: build.py MOD [clave ...] [--plan] [--peaks ID...] [--dl=DLROOT]
+Descargas en DLROOT/<id>/<id>.mp3 (fs.py get); sin --dl, DLROOT es descargas/. Salida: data/mods/<mod>/packs/real_cc0/."""
 import os, sys, json, importlib.util, numpy as np, soundfile as sf
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 GAME = r"D:\Antigravity\Juego_Battlefield1942"
 MOD = sys.argv[1]
 DL = os.path.join(BASE, "descargas")          # vistas previas de Freesound: se vuelven a bajar con fs.py get
+for _x in sys.argv[2:]:
+    if _x.startswith("--dl="):                 # --dl=CARPETA: las descargas están en otra carpeta (la que se dio a fs.py)
+        DL = _x[5:]
 BASE_PACK = MOD.startswith("_base")      # _base_<grupo>: revisión del pack real del juego (data/sonidos/packs/real_cc0)
 OUT = os.path.join(GAME, "data", "sonidos", "packs", "real_cc0") if BASE_PACK else os.path.join(GAME, "data", "mods", MOD, "packs", "real_cc0")
 os.makedirs(OUT, exist_ok=True)

@@ -1,0 +1,53 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_siekierki",
+ "orden": 159,
+ "nombre": "Siekierki",
+ "descripcion": "16 de abril de 1945. Al norte de las colinas de Seelow, la 1.ª División polaca cruza la primera el Oder desde Siekierki, entre diques y praderas inundadas, al comienzo de la operación de Berlín.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "",
+ "tamano": 1300,
+ "semilla": 8944,
+ "relieve": 0.15,
+ "num_banderas": 5,
+ "num_pueblos": 3,
+ "vegetacion": 0.35,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Siekierki",
+  "La orilla del Oder",
+  "El dique de la orilla oeste",
+  "Las praderas inundadas",
+  "El Alte Oder"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Polonia",
+   "nacion": "polonia_este"
+  },
+  "B": {
+   "nombre": "Alemania",
+   "nacion": "alemania"
+  }
+ },
+ "nombres_pueblos": [
+  "Siekierki",
+  "Gozdowice",
+  "Stare Łysogórki"
+ ],
+ "aniversario": "1945-04-16",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Siekierki",
+   "nombre": "El cementerio de Stare Łysogórki",
+   "texto": "Cerca de aquí, en Stare Łysogórki, descansan 1.987 soldados del 1.er Ejército polaco caídos en el cruce del Oder y en Berlín."
+  }
+ ]
+}

@@ -85,11 +85,15 @@ if BASE_PACK:
         nom = s.split("\n", 1)[0][3:].strip()[:-4]
         if nom.split("__")[0] in hechas:
             if not puesto and nuevas:
+                if out and not out[-1].endswith("\n\n"):
+                    out[-1] = out[-1].rstrip("\n") + "\n\n"      # cada sección termina con una línea en blanco
                 out.append(nuevas.rstrip("\n") + "\n\n")
                 puesto = True
             continue
         out.append(s)
     if not puesto and nuevas:
+        if out and not out[-1].endswith("\n\n"):
+            out[-1] = out[-1].rstrip("\n") + "\n\n"      # cada sección termina con una línea en blanco
         out.append(nuevas.rstrip("\n") + "\n\n")
     open(p, "w", encoding="utf-8").write(cabeza + "".join(out).rstrip("\n") + "\n")
     print("CREDITOS.md del juego: sustituidas", len(hechas), "claves")

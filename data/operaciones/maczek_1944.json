@@ -1,0 +1,49 @@
+{
+ "id": "maczek_1944",
+ "orden": 20,
+ "nombre": "La división de Maczek",
+ "guerra": "segunda_guerra",
+ "descripcion": "1944: la 1.ª División Acorazada polaca en Falaise y Breda, y los paracaidistas de Sosabowski en Driel.",
+ "narracion": "Agosto de 1944. La 1.ª División Acorazada polaca entra en combate al sur de Caen.",
+ "tickets": 150,
+ "batallones": 3,
+ "fases": [
+  {
+   "mapa": "h_falaise",
+   "nombre": "Falaise y la Maczuga",
+   "narracion": "Los trigales de Cramesnil y la colina que cierra la bolsa.",
+   "hora": "dia",
+   "clima": "despejado"
+  },
+  {
+   "mapa": "h_driel",
+   "nombre": "Driel",
+   "narracion": "Septiembre de 1944. Los paracaidistas polacos saltan al sur del Rin.",
+   "hora": "atardecer",
+   "clima": "niebla"
+  },
+  {
+   "mapa": "h_breda",
+   "nombre": "Breda",
+   "narracion": "Octubre de 1944. Liberar la ciudad sin artillería.",
+   "hora": "dia",
+   "clima": "despejado"
+  }
+ ],
+ "refuerzos": {
+  "A": {
+   "tipo": "bombarderos",
+   "nombre": "Los bombarderos aliados"
+  },
+  "B": {
+   "tipo": "artilleria_pesada",
+   "nombre": "Los cañones alemanes"
+  }
+ },
+ "final_A": "Breda es libre.",
+ "final_B": "Los alemanes resisten en los Países Bajos.",
+ "bandos": {
+  "A": "Polonia",
+  "B": "Alemania"
+ }
+}

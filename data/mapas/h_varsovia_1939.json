@@ -1,0 +1,62 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_varsovia_1939",
+ "orden": 146,
+ "nombre": "Varsovia, septiembre de 1939",
+ "descripcion": "Del 8 al 28 de septiembre de 1939. Barricadas de tranvías volcados en Ochota y Wola frenan a la 4.ª División Panzer a las puertas de la capital; después, tres semanas de asedio.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "ruinas",
+ "tamano": 1200,
+ "semilla": 11819,
+ "relieve": 0.15,
+ "num_banderas": 7,
+ "num_pueblos": 4,
+ "vegetacion": 0.2,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "El aeródromo de Okęcie",
+  "El fuerte Bema",
+  "El reducto de Wola",
+  "La barricada de la calle Grójecka",
+  "La calle Wolska",
+  "El mercado Zieleniak",
+  "La plaza Narutowicza"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Alemania",
+   "nacion": "alemania_1939"
+  },
+  "B": {
+   "nombre": "Polonia",
+   "nacion": "polonia_1939"
+  }
+ },
+ "nombres_pueblos": [
+  "Ochota",
+  "Wola",
+  "Okęcie",
+  "Śródmieście"
+ ],
+ "aniversario": "1939-09-08",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "La barricada de la calle Grójecka",
+   "nombre": "Los tranvías volcados",
+   "texto": "Soldados y vecinos volcaron tranvías en la calle Grójecka para cerrar el paso a los carros. Un solo cañón de 75 milímetros destruyó aquí varios carros alemanes."
+  },
+  {
+   "tipo": "lugar",
+   "cerca": "La calle Wolska",
+   "nombre": "La trementina ardiendo",
+   "texto": "El teniente Pacak-Kuźmirski hizo verter e incendiar unos cien barriles de trementina de una fábrica ante su barricada de la calle Wolska, y los vehículos alemanes quedaron atrapados entre las llamas."
+  }
+ ]
+}

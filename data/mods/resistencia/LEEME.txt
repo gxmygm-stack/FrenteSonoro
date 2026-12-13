@@ -1,7 +1,7 @@
 RESISTENCIA Y PARTISANOS (1941-1945)
-Mod de ejemplo de Frente Sonoro. Versión 1.1. Autor: Frente Sonoro (mod de ejemplo). Necesita la versión 1.4.0 del juego o posterior. Licencia: CC BY 4.0 para los textos, los datos, los sonidos y la música, que ha generado el propio proyecto; las voces que se generen con el modelo Phonon tendrán licencia CC BY-NC 4.0 (uso no comercial). Los sonidos de la radio clandestina y de la BBC son síntesis originales: no hay grabaciones reales.
+Mod de ejemplo de Frente Sonoro. Versión 1.2. Autor: Frente Sonoro (mod de ejemplo). Necesita la versión 1.4.0 del juego o posterior. Licencia: CC BY 4.0 para los textos, los datos, los sonidos y la música, que ha generado el propio proyecto; las voces que se generen con el modelo Phonon tendrán licencia CC BY-NC 4.0 (uso no comercial). Los sonidos de la radio clandestina y de la BBC son síntesis originales: no hay grabaciones reales.
 
-Este mod lleva al juego la guerra de los movimientos de resistencia contra la ocupación alemana en Europa: la resistencia francesa, los partisanos yugoslavos, el Ejército Nacional polaco del levantamiento de Varsovia y la resistencia noruega. Trae cinco ejércitos, cinco mapas, una campaña, dos misiones sueltas, sonidos, música, frases de voz y la traducción al inglés, y es también un ejemplo completo para aprender a hacer un mod: la segunda parte de este texto explica, archivo por archivo y orden por orden, cómo está hecho.
+Este mod lleva al juego la guerra de los movimientos de resistencia contra la ocupación alemana en Europa: la resistencia francesa, los partisanos yugoslavos, el Ejército Nacional polaco del levantamiento de Varsovia y la resistencia noruega. Trae cinco ejércitos, diez mapas, dos campañas, dos misiones sueltas, sonidos, música, frases de voz y la traducción al inglés y al chino, y es también un ejemplo completo para aprender a hacer un mod: la segunda parte de este texto explica, archivo por archivo y orden por orden, cómo está hecho.
 
 
 PRIMERA PARTE: QUÉ TRAE
@@ -133,3 +133,40 @@ Los textos nuevos en español (zonas, secretos, habilidades, estados del tiempo,
 MÚSICA DESDE LA 1.4.2
 
 Las pistas de música que suenan ahora en este mod (archivos terminados en _flow) están generadas con Google Flow Music a partir de los prompts del proyecto (adjuntos\musica\PROMPTS_MUSICA.md) y preparadas con herramientas\importar_musica.py. Se distribuyen con la licencia de los contenidos del proyecto, CC BY-NC-SA 4.0 (sin uso comercial). Las partituras de musica\partituras siguen aquí como ejemplo de cómo se escribe la música de un mod y para recrear las versiones sintéticas con herramientas\generar_musica.py.
+
+QUINTA PARTE: LA CAMPAÑA «SESENTA Y TRES DÍAS» (VERSIÓN 1.2)
+
+La versión 1.2 del mod añade una segunda campaña, cinco mapas nuevos de Varsovia y un secreto más en la Ciudad Vieja. Todo se basa en la investigación del proyecto sobre el levantamiento de Varsovia (del 1 de agosto al 2 de octubre de 1944). Los personajes son ficticios; las unidades, los lugares, las fechas y las cifras son reales. Donde las fuentes no coinciden, se dan las dos cifras o una horquilla. La campaña no usa la letra ni la música de «Warszawskie dzieci», que todavía tiene derechos de autor; la emisora de los insurgentes se recuerda con la Warszawianka de 1831, de dominio público, sin citar su letra.
+
+«Sesenta y tres días»: siete misiones con la Armia Krajowa, con prólogo, epílogo y cuatro personajes: el scout Piotr «Grom» Malinowski, del batallón «Zośka»; la sanitaria Irena «Kropka» Szymańska, del batallón «Parasol»; el técnico de teléfonos Stanisław «Stary» Wróbel; y Mikołaj Dudek, soldado del Primer Ejército polaco.
+1. Hora W (1 de agosto de 1944, a las cinco de la tarde), en Wola. Asalto: tomar la calle Młynarska, el Cementerio Evangélico y la calle Okopowa con muy pocas armas.
+2. Gęsiówka (5 de agosto), en Wola. Infiltración: con el Panther capturado de nombre oficial «Pudel», al que todos llamaban «Magda», llegar a la calle Okopowa, volar la puerta del campo y aguantar mientras salen los 348 presos.
+3. El palacete de Michler (desde el 5 de agosto, el «sábado negro»), en Wola. Defensa con el batallón «Parasol» para que los civiles huyan hacia la Ciudad Vieja. La matanza de Wola solo se narra, con sobriedad.
+4. La PAST (noche del 19 al 20 de agosto), en el centro. Asalto nocturno con el batallón «Kiliński» y sus lanzallamas hechos con bombas de bomberos.
+5. La Santa Cruz (23 de agosto), en Krakowskie Przedmieście. Asalto a la iglesia y al cuartel de policía; a la vez, el autoblindado «Kubuś» ataca la Universidad, sin éxito.
+6. Czerniaków (19 de septiembre). Defensa de la casa de Wilanowska 1, junto al Vístula. Parte de las escuadras de tu equipo son soldados del Primer Ejército polaco que cruzaron el río.
+7. Kanały (noche del 26 al 27 de septiembre), en Mokotów. Rescate en sigilo de un mensajero herido antes de bajar a las alcantarillas. El epílogo cuenta la capitulación de Żoliborz y la del 2 de octubre.
+
+Cinco mapas nuevos (Batallas históricas y Partida rápida, órdenes 345 a 349), todos de ruinas, con zonas descritas, secretos, aniversario y clima cambiante con humo de incendios:
+- Varsovia: Wola. Pałacyk Michlera, calle Młynarska, Cementerio Evangélico, calle Okopowa, calle Gęsia y Gęsiówka. Secreto: donde se capturaron los Panther.
+- Varsovia: el centro y la PAST. Calle Marszałkowska, calle Zielna, edificio de la PAST, torre de la PAST y Krakowskie Przedmieście. Secreto: las bombas de bomberos.
+- Varsovia: Krakowskie Przedmieście. Calle Tamka, Nowy Świat, iglesia de la Santa Cruz, cuartel de policía y Universidad de Varsovia. Secretos: las minas Goliath y el «Kubuś», que todavía se conserva.
+- Varsovia: Czerniaków. Con el Vístula al oeste: calle Ludna, calle Okrętowa, puerto de Czerniaków, Solec 53 y Wilanowska 1. Secretos: Helena Junkiewicz y el periódico «Czerniaków w Walce».
+- Varsovia: Mokotów. Calle Puławska, la boca de alcantarilla, calle Dworkowa, la escarpa y Królikarnia. Secreto: la boca de la calle Dworkowa.
+Y un secreto nuevo en la Ciudad Vieja: la explosión de la calle Kilińskiego del 13 de agosto, que no fue un carro trampa sino un portacargas teledirigido Borgward B IV.
+
+En estos cinco mapas, las fuerzas de ocupación cambian dos vehículos: el cañón de asalto StuG III en lugar del Hotchkiss, y el lanzacohetes Nebelwerfer, las «vacas» de los varsovianos, en lugar del tren blindado. Las minas Goliath, el Sturmtiger y el mortero gigante «Ziu» solo aparecen en las narraciones y en los secretos: el juego no tiene un tipo de vehículo que los represente bien. La Armia Krajowa solo tiene sus vehículos donde los tuvo: los Panther capturados en Wola, y el «Kubuś» con el semioruga capturado «Jaś» en Krakowskie Przedmieście; en los demás mapas sus huecos de carro llevan barricadas con ametralladora. En «Hora W» no hay Panther: se capturaron al día siguiente, y la misión los quita con «vehiculos»: {"A": {"tanque": ""}} en su guion.
+
+Cómo está hecho:
+
+20. mapas\resistencia_varsovia_*.json. Fichas cortas como las demás. Wola, el centro, Krakowskie Przedmieście y Mokotów usan el bioma campo con «relieve» de 0,2 o menos (con más relieve, el generador pone un río en medio); Czerniaków usa el bioma puerto, y su agua es el Vístula. En la ficha del equipo de la ocupación, «vehiculos»: {"tanque": "stug_iii", "artilleria": "nebelwerfer"} cambia esos dos vehículos solo en ese mapa, y en la de la Armia Krajowa, por ejemplo, «vehiculos»: {"tanque": "res_barricada", "blindado": "res_barricada"} quita el Panther y el «Kubuś» donde no estuvieron. Para quitar un vehículo se pone una cadena vacía («tanque": ""); un null no sirve, porque el juego vuelve entonces al del ejército.
+
+21. fuentes\campanas_resistencia_63_dias.json. El guion, en español y en inglés. La plantilla de cada misión se eligió por los objetivos que genera: «asalto» toma las tres banderas más cercanas a tu base, y por eso las banderas de cada mapa van en el orden real del ataque; «defensa» defiende la bandera de tu base; «infiltracion» destruye algo en la bandera más lejana; «rescate» libera a alguien en la bandera más lejana. Dos campos nuevos para este mod:
+- «nombres_objetivos» cambia el nombre de los objetivos de la plantilla, en orden (null deja el de serie): la estación de radar de «infiltracion» es aquí la puerta de Gęsiówka, y el piloto derribado de «rescate» es el mensajero Jurek.
+- «aliados» mete escuadras de otro ejército en un equipo solo en esa misión: {"B": [{"nacion": "polonia_este", "proporcion": 0.5}]}. polonia_este es el Primer Ejército polaco del juego de serie. Si ese ejército no existe, el juego lo ignora y la misión se juega igual.
+Se construye con:
+.venv\Scripts\python.exe herramientas\crear_campanas.py --mod data\mods\resistencia res_63_dias
+
+22. campanas\res_63_dias.json. El resultado, con el chino añadido después en cada texto. Al volver a construir la campaña, crear_campanas.py conserva el chino de los textos cuyo español no ha cambiado.
+
+23. Los textos nuevos de los mapas (nombres, banderas, barrios, zonas y secretos) están traducidos en idiomas\en\textos.json e idiomas\zh\textos.json.

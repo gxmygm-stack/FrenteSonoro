@@ -229,7 +229,8 @@ class Frente:
 					hallados.add(sec["id"])
 					s.puntos += int(cfg.get("puntos", 3))
 					sim.evento("secreto", para=s.id, id=sec["id"], mapa=sim.mapa.id, clase=sec.get("tipo", "lugar"), nombre=sec.get("nombre", ""),
-							   texto=sec.get("texto", ""), pos=list(sec["pos"]), total=len(secretos), hallados=len(hallados))
+							   texto=sec.get("texto", ""), pos=list(sec["pos"]), total=len(secretos), hallados=len(hallados),
+							   sonido=sec.get("sonido", ""))
 
 	# ------------------------------------------------------------------ resumen para las operaciones
 	def resumen(self) -> dict:

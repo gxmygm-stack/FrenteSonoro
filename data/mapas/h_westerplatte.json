@@ -1,0 +1,63 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_westerplatte",
+ "orden": 143,
+ "nombre": "Westerplatte",
+ "descripcion": "Del 1 al 7 de septiembre de 1939. Una península de arena y bosque a la entrada del puerto de Danzig: unos doscientos soldados polacos aguantan siete días al acorazado Schleswig-Holstein, a los Stukas y a los asaltos.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "puerto",
+ "paisaje": "",
+ "tamano": 900,
+ "semilla": 13358,
+ "relieve": 0.1,
+ "num_banderas": 7,
+ "num_pueblos": 1,
+ "vegetacion": 0.8,
+ "aviacion": false,
+ "armada": true,
+ "blindados": false,
+ "nombres_banderas": [
+  "Placówka Prom",
+  "Placówka Wał",
+  "Placówka Fort",
+  "Wartownia nr 5",
+  "Elektrownia",
+  "Wartownia nr 1",
+  "Koszary"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Alemania",
+   "nacion": "alemania_1939"
+  },
+  "B": {
+   "nombre": "Polonia",
+   "nacion": "polonia_1939",
+   "vehiculos": {
+    "destructor": "",
+    "lancha": ""
+   }
+  }
+ },
+ "nombres_pueblos": [
+  "Nowy Port"
+ ],
+ "aniversario": "1939-09-01",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Placówka Prom",
+   "nombre": "La orilla del canal del puerto",
+   "texto": "Desde el canal, el acorazado Schleswig-Holstein abrió fuego contra Westerplatte hacia las cuatro y cuarenta y cinco de la mañana del 1 de septiembre de 1939. Se recuerda como el primer disparo de la guerra, aunque la aviación alemana ya había bombardeado Wieluń minutos antes."
+  },
+  {
+   "tipo": "lugar",
+   "cerca": "Wartownia nr 5",
+   "nombre": "Las ruinas del puesto de guardia número cinco",
+   "texto": "El 2 de septiembre de 1939, unos sesenta Stukas bombardearon Westerplatte durante unos cuarenta minutos. Este puesto quedó destruido y murieron al menos cinco de sus defensores."
+  }
+ ]
+}

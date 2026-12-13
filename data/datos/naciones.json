@@ -925,5 +925,444 @@
    "portaaviones": null
   },
   "grito": "clamor_viet_cong"
+ },
+ "polonia_1939": {
+  "nombre": "Polonia (1939)",
+  "ejercito": "Ejército Polaco (Wojsko Polskie)",
+  "gentilicio": "polacos",
+  "bando": "aliados",
+  "descripcion": "El ejército de septiembre de 1939: fusil wz. 29, el fusil ametrallador rkm wz. 28, el fusil antitanque «Ur», carros 7TP, tanquetas TKS y los cazas PZL P.11c.",
+  "grito": "clamor_polonia",
+  "idioma_gritos": "pl",
+  "era": "segunda_guerra",
+  "armas": {
+   "fusil": [
+    "kb_wz29"
+   ],
+   "carabina": [
+    "kbk_wz98"
+   ],
+   "subfusil": [
+    "kbk_wz98",
+    "mors_wz39"
+   ],
+   "ametralladora": [
+    "rkm_wz28"
+   ],
+   "precision": [
+    "kb_wz29_tirador"
+   ],
+   "pistola": [
+    "vis_wz35"
+   ],
+   "pistola_silenciada": [
+    "vis_wz35"
+   ],
+   "antitanque": [
+    "ur_wz35"
+   ],
+   "granada": [
+    "granat_wz33"
+   ],
+   "ametralladora_apoyo": [
+    "ckm_wz30"
+   ],
+   "mortero": [
+    "granatnik_wz36"
+   ],
+   "ametralladora_vehiculo": [
+    "ckm_wz30_montada",
+    "hotchkiss_wz25"
+   ],
+   "lanzallamas": [],
+   "escopeta": [],
+   "lanzagranadas": [],
+   "claymore": [],
+   "trampa": []
+  },
+  "vehiculos": {
+   "jeep": "polski_fiat_508",
+   "blindado": "tks",
+   "tanque": "7tp",
+   "tanque_pesado": null,
+   "lanzacohetes_movil": null,
+   "caza": "pzl_p11c",
+   "bombardero": "pzl_37_los",
+   "lancha": null,
+   "destructor": "orp_blyskawica",
+   "antiaereo": "bofors_40_wz36",
+   "artilleria": "armata_75_wz97",
+   "ametralladora_fija": "nido_ckm_wz30",
+   "helicoptero": null,
+   "helicoptero_ataque": null,
+   "reactor": null
+  },
+  "rangos_bot": [
+   "Strzelec",
+   "Szeregowiec",
+   "Starszy szeregowiec",
+   "Kapral",
+   "Plutonowy",
+   "Sierżant",
+   "Strzelec",
+   "Szeregowiec"
+  ],
+  "nombres_bot": [
+   "Nowak",
+   "Kowalski",
+   "Wiśniewski",
+   "Wójcik",
+   "Kowalczyk",
+   "Kamiński",
+   "Lewandowski",
+   "Zieliński",
+   "Szymański",
+   "Woźniak",
+   "Dąbrowski",
+   "Kozłowski",
+   "Jankowski",
+   "Mazur",
+   "Wojciechowski",
+   "Kwiatkowski",
+   "Krawczyk",
+   "Kaczmarek",
+   "Piotrowski",
+   "Grabowski",
+   "Zając",
+   "Pawłowski",
+   "Michalski",
+   "Król",
+   "Wieczorek",
+   "Jabłoński",
+   "Wróbel",
+   "Nowakowski",
+   "Majewski",
+   "Olszewski",
+   "Stępień",
+   "Malinowski",
+   "Jaworski",
+   "Adamczyk",
+   "Dudek",
+   "Nowicki",
+   "Pawlak",
+   "Górski",
+   "Witkowski",
+   "Sikora"
+  ]
+ },
+ "polonia_oeste": {
+  "nombre": "Polonia (Fuerzas Armadas en Occidente)",
+  "ejercito": "Fuerzas Armadas Polacas en Occidente (Polskie Siły Zbrojne)",
+  "gentilicio": "polacos",
+  "bando": "aliados",
+  "descripcion": "Los polacos que siguieron luchando con equipo británico: Lee-Enfield, Bren, Sten, PIAT, los Sherman de la 1.ª División Acorazada y los Hurricane del escuadrón 303.",
+  "grito": "clamor_polonia",
+  "idioma_gritos": "pl",
+  "era": "segunda_guerra",
+  "armas": {
+   "fusil": [
+    "lee_enfield_no4"
+   ],
+   "carabina": [],
+   "subfusil": [
+    "sten_mk2",
+    "thompson_uk"
+   ],
+   "ametralladora": [
+    "bren"
+   ],
+   "precision": [
+    "lee_enfield_t"
+   ],
+   "pistola": [
+    "webley_mk4",
+    "colt_m1911"
+   ],
+   "pistola_silenciada": [
+    "webley_mk4"
+   ],
+   "antitanque": [
+    "piat",
+    "fusil_boys"
+   ],
+   "granada": [
+    "mills_36"
+   ],
+   "ametralladora_apoyo": [
+    "vickers"
+   ],
+   "mortero": [
+    "mortero_2_pulgadas"
+   ],
+   "ametralladora_vehiculo": [
+    "vickers_montada",
+    "bren_montada"
+   ],
+   "lanzallamas": [],
+   "escopeta": [],
+   "lanzagranadas": [],
+   "claymore": [],
+   "trampa": []
+  },
+  "vehiculos": {
+   "jeep": "willys_mb",
+   "blindado": "universal_carrier",
+   "tanque": "sherman_v_pl",
+   "tanque_pesado": "sherman_firefly",
+   "lanzacohetes_movil": null,
+   "caza": "hurricane_303",
+   "bombardero": null,
+   "lancha": "lca",
+   "destructor": "orp_blyskawica",
+   "antiaereo": "bofors_40_uk",
+   "artilleria": "qf_25_libras",
+   "ametralladora_fija": "nido_vickers",
+   "helicoptero": null,
+   "helicoptero_ataque": null,
+   "reactor": null
+  },
+  "rangos_bot": [
+   "Strzelec",
+   "Szeregowiec",
+   "Starszy szeregowiec",
+   "Kapral",
+   "Plutonowy",
+   "Sierżant",
+   "Strzelec",
+   "Szeregowiec"
+  ],
+  "nombres_bot": [
+   "Nowak",
+   "Kowalski",
+   "Wiśniewski",
+   "Wójcik",
+   "Kowalczyk",
+   "Kamiński",
+   "Lewandowski",
+   "Zieliński",
+   "Szymański",
+   "Woźniak",
+   "Dąbrowski",
+   "Kozłowski",
+   "Jankowski",
+   "Mazur",
+   "Wojciechowski",
+   "Kwiatkowski",
+   "Krawczyk",
+   "Kaczmarek",
+   "Piotrowski",
+   "Grabowski",
+   "Zając",
+   "Pawłowski",
+   "Michalski",
+   "Król",
+   "Wieczorek",
+   "Jabłoński",
+   "Wróbel",
+   "Nowakowski",
+   "Majewski",
+   "Olszewski",
+   "Stępień",
+   "Malinowski",
+   "Jaworski",
+   "Adamczyk",
+   "Dudek",
+   "Nowicki",
+   "Pawlak",
+   "Górski",
+   "Witkowski",
+   "Sikora"
+  ]
+ },
+ "polonia_este": {
+  "nombre": "Polonia (1.er Ejército Polaco)",
+  "ejercito": "Ejército Polaco del Este (Ludowe Wojsko Polskie)",
+  "gentilicio": "polacos",
+  "bando": "aliados",
+  "descripcion": "El ejército polaco formado en la Unión Soviética en 1943, con armamento soviético: Mosin, PPSh-41, DP-28, carros T-34-85 e IS-2 y aviones Yak-9 e Il-2.",
+  "grito": "clamor_polonia",
+  "idioma_gritos": "pl",
+  "era": "segunda_guerra",
+  "armas": {
+   "fusil": [
+    "mosin_nagant"
+   ],
+   "carabina": [
+    "mosin_m44_pl"
+   ],
+   "subfusil": [
+    "ppsh_41",
+    "pps_43"
+   ],
+   "ametralladora": [
+    "dp_28"
+   ],
+   "precision": [
+    "mosin_pu"
+   ],
+   "pistola": [
+    "tokarev_tt33"
+   ],
+   "pistola_silenciada": [
+    "tokarev_tt33"
+   ],
+   "antitanque": [
+    "ptrd_41"
+   ],
+   "granada": [
+    "f1_limonka"
+   ],
+   "ametralladora_apoyo": [
+    "maxim_1910"
+   ],
+   "mortero": [
+    "mortero_rm38"
+   ],
+   "ametralladora_vehiculo": [
+    "dt_montada"
+   ],
+   "lanzallamas": [],
+   "escopeta": [],
+   "lanzagranadas": [],
+   "claymore": [],
+   "trampa": []
+  },
+  "vehiculos": {
+   "jeep": "gaz_67",
+   "blindado": "zis_5",
+   "tanque": "t34_85",
+   "tanque_pesado": "is2",
+   "lanzacohetes_movil": "katiusha",
+   "caza": "yak_9",
+   "bombardero": "il2",
+   "destructor": null,
+   "antiaereo": "antiaereo_61k",
+   "artilleria": "zis3",
+   "ametralladora_fija": "nido_maxim",
+   "helicoptero": null,
+   "helicoptero_ataque": null,
+   "reactor": null
+  },
+  "rangos_bot": [
+   "Szeregowy",
+   "Starszy szeregowy",
+   "Kapral",
+   "Plutonowy",
+   "Sierżant",
+   "Szeregowy"
+  ],
+  "nombres_bot": [
+   "Nowak",
+   "Kowalski",
+   "Wiśniewski",
+   "Wójcik",
+   "Kowalczyk",
+   "Kamiński",
+   "Lewandowski",
+   "Zieliński",
+   "Szymański",
+   "Woźniak",
+   "Dąbrowski",
+   "Kozłowski",
+   "Jankowski",
+   "Mazur",
+   "Wojciechowski",
+   "Kwiatkowski",
+   "Krawczyk",
+   "Kaczmarek",
+   "Piotrowski",
+   "Grabowski",
+   "Zając",
+   "Pawłowski",
+   "Michalski",
+   "Król",
+   "Wieczorek",
+   "Jabłoński",
+   "Wróbel",
+   "Nowakowski",
+   "Majewski",
+   "Olszewski",
+   "Stępień",
+   "Malinowski",
+   "Jaworski",
+   "Adamczyk",
+   "Dudek",
+   "Nowicki",
+   "Pawlak",
+   "Górski",
+   "Witkowski",
+   "Sikora"
+  ]
+ },
+ "alemania_1939": {
+  "nombre": "Alemania (1939-1940)",
+  "ejercito": "Wehrmacht",
+  "gentilicio": "alemanes",
+  "bando": "eje",
+  "descripcion": "La Wehrmacht de la invasión de Polonia y de 1940: Kar98k, el subfusil MP 38, la ametralladora MG 34, carros Panzer II y 38(t), el Stuka y el He 111.",
+  "grito": "clamor_alemania",
+  "idioma_gritos": "de",
+  "era": "segunda_guerra",
+  "armas": {
+   "fusil": [
+    "kar98k"
+   ],
+   "carabina": [],
+   "subfusil": [
+    "mp38"
+   ],
+   "ametralladora": [
+    "mg34_ligera"
+   ],
+   "precision": [
+    "kar98k_zf"
+   ],
+   "pistola": [
+    "luger_p08",
+    "walther_p38"
+   ],
+   "pistola_silenciada": [
+    "luger_p08"
+   ],
+   "antitanque": [
+    "pzb39"
+   ],
+   "granada": [
+    "stielhandgranate"
+   ],
+   "ametralladora_apoyo": [
+    "mg34_apoyo"
+   ],
+   "mortero": [
+    "granatwerfer_34"
+   ],
+   "ametralladora_vehiculo": [
+    "mg34_montada"
+   ],
+   "lanzallamas": [
+    "flammenwerfer_35"
+   ],
+   "escopeta": [],
+   "lanzagranadas": [],
+   "claymore": [],
+   "trampa": []
+  },
+  "vehiculos": {
+   "jeep": "kfz1_stoewer",
+   "blindado": "sdkfz_231",
+   "tanque": "panzer_ii",
+   "tanque_pesado": "panzer_38t",
+   "lanzacohetes_movil": null,
+   "caza": "bf109e",
+   "bombardero": "he111",
+   "lancha": "lancha_alemana",
+   "destructor": "schleswig_holstein",
+   "antiaereo": "flak_30",
+   "artilleria": "lefh_18",
+   "ametralladora_fija": "nido_mg34",
+   "helicoptero": null,
+   "helicoptero_ataque": null,
+   "reactor": null
+  }
  }
 }

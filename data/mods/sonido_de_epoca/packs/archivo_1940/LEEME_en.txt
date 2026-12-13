@@ -1,0 +1,5 @@
+"Archive recordings" pack (archivo_1940), from the "Period Sound" mod.
+
+The same real recordings as the "Grabaciones reales (CC0)" (real recordings) pack, passed through a 1940s newsreel
+filter: narrow band, a little saturation, and very light hiss and crackle. Choose it in Options, Sound and music, Sound
+pack. Anything this pack does not include plays with the default sounds. Credits and licence in CREDITOS.md.

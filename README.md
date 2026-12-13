@@ -4,7 +4,7 @@
 
 Infantería, blindados, aviones, helicópteros y barcos comparten el mismo campo de batalla en la Segunda Guerra Mundial y en la guerra de Vietnam. Todo se juega de oído: sonido binaural, voz por el lector de pantalla, línea braille y ayudas de orientación en cada mecánica.
 
-- **Versión:** 1.4.7
+- **Versión:** 1.4.8
 - **Plataforma:** Windows 10 y 11 de 64 bits, portable (no se instala)
 - **Idiomas:** español, inglés y chino simplificado (interfaz y documentación principal; las voces grabadas siguen en español e inglés)
 - **Autor:** Héctor J. Benítez Corredera
@@ -80,7 +80,7 @@ No hay instalación: tus opciones, perfiles y partidas se guardan en la carpeta 
 ### Accesibilidad de serie
 
 - Todo se maneja con el teclado o con un mando. Todas las teclas y todos los botones se pueden cambiar. Con mando, los tutoriales dicen los botones de tu mando en vez de las teclas.
-- Arranca en el idioma de Windows: español, inglés o cualquier traducción que se añada en data\idiomas.
+- Arranca en el idioma de Windows: español, inglés, chino simplificado o cualquier traducción que se añada en data\idiomas. Lo que falte en un idioma se dice en inglés.
 - El juego habla por tu lector de pantalla y su línea braille. Los mensajes tienen prioridades: lo urgente interrumpe, los avisos viejos caducan, Control calla la voz y hay historial para repasar lo dicho.
 - Verbosidad breve, normal o detallada por canal (radio, objetivos, combate y orientación), con ejemplo al cambiarla.
 - Ayuda F1 en todas las opciones de todos los menús. Si te quedas quieto en un menú, el juego puede repetirte la opción.
@@ -123,19 +123,19 @@ No hay instalación: tus opciones, perfiles y partidas se guardan en la carpeta 
 
 ### Ejércitos, armas y vehículos
 
-- Catorce ejércitos reales:
-  - Segunda Guerra Mundial: Estados Unidos, Cuerpo de Marines, Reino Unido y Commonwealth, Unión Soviética, Alemania, Japón e Italia.
+- Dieciocho ejércitos reales:
+  - Segunda Guerra Mundial: Estados Unidos, Cuerpo de Marines, Reino Unido y Commonwealth, Unión Soviética, Alemania (y la de 1939-1940), Japón, Italia y Polonia en sus tres ejércitos: el de 1939, las Fuerzas Armadas en Occidente y el 1.er Ejército del Este.
   - Guerra de Vietnam: Estados Unidos, Vietnam del Sur, Australia y Nueva Zelanda, Vietnam del Norte, Viet Cong y la Unión Francesa de 1954.
-- 215 armas y 157 vehículos, cada uno con su sonido: del M1 Garand, el Kar98k o el PPSh-41 al M16 y el AK-47; del Sherman, el Tiger y el T-34 al Spitfire, el Stuka, el Huey, el Cobra y el Phantom.
+- 234 armas y 178 vehículos, cada uno con su sonido: del M1 Garand, el Kar98k o el PPSh-41 al M16 y el AK-47; del Sherman, el Tiger y el T-34 al Spitfire, el Stuka, el Huey, el Cobra y el Phantom.
 - Jeeps, transportes blindados, tanques, cazas, bombarderos, lanchas de desembarco, destructores, portaaviones, helicópteros de transporte y de ataque, reactores con napalm, patrulleras fluviales y emplazamientos fijos.
 - Los túneles del Viet Cong, las trampas y los helicópteros que aterrizan en cualquier claro hacen de Vietnam una guerra distinta.
 
 ### Formas de jugar
 
-- **Campañas:** trece campañas narradas, con personajes, medallas y progreso. Diez son de los dos bandos de la Segunda Guerra Mundial y de Vietnam, con 103 misiones, y tres son historias originales.
-- **Batallas históricas:** 43 batallas en lugares reales, de la Playa de Omaha, Stalingrado o Iwo Jima a Ia Drang, Khe Sanh o Dien Bien Phu. Eliges bando y juegas.
-- **Operaciones:** quince operaciones que encadenan batallas históricas, con continuidad entre una y otra y refuerzos.
-- **Conquista y combate por equipos**, en seis mapas de serie y en los 43 históricos.
+- **Campañas:** dieciocho campañas narradas, con personajes, medallas y progreso. Quince son de los dos bandos de la Segunda Guerra Mundial y de Vietnam, con 131 misiones (cinco de ellas, de los soldados polacos: de Westerplatte y el escuadrón 303 a Monte Cassino, Falaise y Berlín), y tres son historias originales.
+- **Batallas históricas:** 61 batallas en lugares reales, de la Playa de Omaha, Westerplatte, Stalingrado o Iwo Jima a Ia Drang, Khe Sanh o Dien Bien Phu. Eliges bando y juegas.
+- **Operaciones:** veintiuna operaciones que encadenan batallas históricas, con continuidad entre una y otra y refuerzos.
+- **Conquista y combate por equipos**, en seis mapas de serie y en los 61 históricos.
 - **Partida rápida a medida:** mapa de hasta 4.000 metros, ejército de cada bando, hasta 64 soldados por equipo, hora, tiempo y vehículos.
 - **Misiones sueltas** con objetivos encadenados (capturar, defender, sabotear, rescatar, infiltrarse, cazar francotiradores...) y las que crees tú.
 - **Cooperativo contra bots** en red: oleadas, misiones, campañas y operaciones.
@@ -337,7 +337,8 @@ La compilación vuelve a pasar las pruebas y además arranca el juego compilado 
 ## Herramientas de contenido
 
 - `herramientas\datos_segunda_guerra.py` y `datos_vietnam.py`: ejércitos, armas, vehículos y claves de sonido.
-- `herramientas\crear_mapas_historicos.py`: los mapas de las 43 batallas históricas.
+- `herramientas\datos_polonia.py`: los tres ejércitos polacos y la Alemania de 1939-1940. Solo añade lo suyo; si se vuelve a ejecutar `datos_segunda_guerra.py`, hay que ejecutarlo después.
+- `herramientas\crear_mapas_historicos.py`: los mapas de las 61 batallas históricas.
 - `herramientas\crear_campanas.py [id] [--mod carpeta]`: campañas a partir de los guiones de `herramientas\historia` (ver [docs/guia_guion_campanas.md](docs/guia_guion_campanas.md)).
 - `herramientas\crear_perfiles.py`: los perfiles de jugador.
 - `herramientas\generar_voces.py --motor <modelo> --idioma es,en [--solo claves] [--narrador] [--mod carpeta]`: voces grabadas y narración.
@@ -354,7 +355,7 @@ El editor de contenidos abre, valida y guarda unos y otros. Trae plantillas, des
 
 ## Traducir
 
-Los textos están en español en el código, dentro de `tr()`, y se traducen con catálogos en `data/idiomas/<código>/textos.json`. Lo que falta sale en español, así que una traducción a medias no rompe nada.
+Los textos están en español en el código, dentro de `tr()`, y se traducen con catálogos en `data/idiomas/<código>/textos.json`. Lo que falta en un idioma sale en inglés (y, si tampoco está en inglés, en español), así que una traducción a medias no rompe nada.
 
 - `herramientas\i18n.py extraer --idioma xx` añade los textos nuevos al catálogo.
 - `herramientas\i18n.py comprobar --idioma xx` revisa lo que falta.
@@ -383,7 +384,7 @@ La rueda para procesadores antiguos está en `terceros/numpy_antiguo`, lista par
 
 ## Contribuir
 
-Lee [CONTRIBUTING.md](CONTRIBUTING.md). Hay tres normas básicas:
+Lee [CONTRIBUTING.md](CONTRIBUTING.md). Las colaboraciones con código se agradecen de verdad; las peticiones hechas con IA que no traen código se cierran (lo explica CONTRIBUTING). Hay tres normas básicas:
 
 - todo lo nuevo debe poder usarse sin ver la pantalla, con ayuda F1 y traducido;
 - las pruebas deben pasar;
@@ -407,6 +408,7 @@ Lee [CONTRIBUTING.md](CONTRIBUTING.md). Hay tres normas básicas:
 - Sonidos sintéticos de respaldo: modelado físico con el Generador de Sonidos Extendidos, del mismo autor (MIT).
 - Música de serie: generada con Google Flow Music (modelos Lyria) a partir de los prompts del proyecto (`adjuntos/musica/PROMPTS_MUSICA.md`) y preparada con `herramientas/importar_musica.py`. Las versiones anteriores, compuestas por procedimiento, se pueden recrear con `herramientas/generar_musica.py`.
 - Voces: modelo Phonon 40m multilingual de Gradium (CC BY-NC 4.0, uso no comercial).
+- Traducción al chino simplificado: gxmygm-stack (comunidad). Ayuda con la traducción al inglés: sandon (foro de audiogames.net). Ideas e historia de los soldados polacos: MichalBrajer123.
 - HRTF medidos: base SADIE II, Universidad de York (Apache 2.0).
 - Audio 3D: OpenAL Soft. Ventana y entrada: pygame-ce y SDL. Editor: wxPython.
 

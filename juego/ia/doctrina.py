@@ -640,7 +640,7 @@ class Doctrina:
 		return True
 
 	def _arma_trampa(self, s) -> str | None:
-		v = datos.variantes_arma("trampa", self.sim.nacion(s.equipo))
+		v = datos.variantes_arma("trampa", self.sim.nacion_de(s))
 		v = [a for a in v if datos.arma(a).get("sin_explosion")]       # solo las que hieren sin estallar
 		return v[0] if v else None
 

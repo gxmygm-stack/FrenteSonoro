@@ -1,0 +1,675 @@
+{
+ "formato": 1,
+ "id": "pl_maczek",
+ "orden": 25,
+ "guerra": "segunda_guerra",
+ "nacion": "polonia_oeste",
+ "nombre": {
+  "es": "La Maza",
+  "en": "The Mace",
+  "zh": "狼牙棒"
+ },
+ "descripcion": {
+  "es": "Agosto a octubre de 1944. La 1.ª División Acorazada polaca del general Maczek, de los trigales de Normandía a la cota 262 y a Breda, y en el mismo otoño los paracaidistas de Sosabowski a orillas del Rin. Cinco misiones con los tanquistas de la hombrera negra y la brigada que saltó demasiado tarde.",
+  "en": "August to October 1944. General Maczek's Polish 1st Armoured Division, from the wheatfields of Normandy to Hill 262 and Breda, and in the same autumn Sosabowski's paratroopers on the banks of the Rhine. Five missions with the black-epauletted tank crews and the brigade that jumped too late.",
+  "zh": "1944年8月至10月。马切克将军的波兰第1装甲师，从诺曼底的麦田打到262高地和布雷达；同一个秋天，索萨博夫斯基的伞兵来到莱茵河畔。五个任务，跟随佩戴黑色肩章的坦克兵，还有那支跳伞太迟的旅。"
+ },
+ "personajes": [
+  {
+   "id": "sikora",
+   "nombre": "Teniente Witold Sikora",
+   "descripcion": {
+    "es": "El alférez del Bzura. Tras la caída de Varsovia cruzó a Hungría, llegó a Francia y después a Escocia. Ahora manda un Sherman del 1.er Regimiento Acorazado. No ha vuelto a montar a caballo.",
+    "en": "The second lieutenant from the Bzura. After Warsaw fell he crossed into Hungary, reached France and then Scotland. Now he commands a Sherman in the 1st Armoured Regiment. He has not ridden a horse since.",
+    "zh": "布祖拉河之战的少尉。华沙陷落后，他越境到匈牙利，辗转法国，又到了苏格兰。如今他在第1装甲团指挥一辆谢尔曼。从那以后，他再也没骑过马。"
+   }
+  },
+  {
+   "id": "jaworski",
+   "nombre": "Cabo Edward Jaworski",
+   "descripcion": {
+    "es": "Conductor de un Cromwell del 10.º Regimiento de Cazadores a Caballo, el reconocimiento de la división. El más joven de su tripulación y el que más canta.",
+    "en": "A Cromwell driver in the 10th Mounted Rifles, the division's reconnaissance regiment. The youngest of his crew and the one who sings the most.",
+    "zh": "第10骑马猎兵团的克伦威尔坦克驾驶员，这个团是全师的侦察部队。他是车组里最年轻的，也是最爱唱歌的。"
+   }
+  },
+  {
+   "id": "olszewski",
+   "nombre": "Sargento Jerzy Olszewski",
+   "descripcion": {
+    "es": "Paracaidista de la 1.ª Brigada Independiente del general Sosabowski. Lleva años entrenando en Escocia para saltar sobre Polonia. Saltará en Holanda.",
+    "en": "A paratrooper of General Sosabowski's 1st Independent Brigade. He has spent years training in Scotland to jump into Poland. He will jump into Holland.",
+    "zh": "索萨博夫斯基将军麾下第1独立伞兵旅的伞兵。他在苏格兰训练了好几年，准备空降波兰。可他将跳在荷兰。"
+   }
+  }
+ ],
+ "prologo": {
+  "es": "Primavera de mil novecientos cuarenta y cuatro. En Escocia, entre colinas verdes y lluvia, una división acorazada polaca termina de prepararse. Se formó en mil novecientos cuarenta y dos en Duns. Sus soldados vienen de todas partes: veteranos de septiembre huidos por Hungría y Rumanía, combatientes de Francia y muchachos que han llegado más tarde desde los campos soviéticos.\nSu general es Stanisław Maczek. Sus hombres lo llaman Baca, el pastor de la montaña. En mil novecientos treinta y nueve mandó una brigada motorizada, y sus tanquistas todavía llevan la hombrera negra de aquella unidad. En los cascos y en los vehículos, el ala de los antiguos húsares alados. Tienen Sherman, Cromwell, camiones canadienses y unos dieciséis mil hombres.\nWitold Sikora, el alférez del Bzura, es ahora teniente y manda un Sherman. Por las noches, en el barracón, oye a su tripulación hablar de lo que harán al volver a Polonia. Él no habla de eso.\nEn otro rincón de Escocia, otra unidad polaca salta una y otra vez desde aviones: la 1.ª Brigada Paracaidista del general Stanisław Sosabowski. La crearon para saltar sobre Polonia. Pero los británicos tienen otros planes para ella.\nEn agosto, la división de Maczek cruza el Canal y desembarca en Normandía. La batalla de Francia ya dura dos meses. Los polacos llegan tarde, y tienen prisa.",
+  "en": "Spring, nineteen forty-four. In Scotland, among green hills and rain, a Polish armoured division is finishing its training. It was formed in nineteen forty-two at Duns. Its soldiers come from everywhere: September veterans who escaped through Hungary and Romania, men who fought in France, and lads who arrived later from the Soviet camps.\nIts general is Stanisław Maczek. His men call him Baca, the mountain shepherd. In nineteen thirty-nine he commanded a motorised brigade, and his tank crews still wear that unit's black epaulette. On their helmets and vehicles, the wing of the old winged hussars. They have Shermans, Cromwells, Canadian lorries and some sixteen thousand men.\nWitold Sikora, the second lieutenant from the Bzura, is now a lieutenant commanding a Sherman. At night in the hut he hears his crew talk about what they will do when they get back to Poland. He does not talk about that.\nIn another corner of Scotland another Polish unit jumps again and again from aircraft: General Stanisław Sosabowski's 1st Parachute Brigade. It was created to jump into Poland. But the British have other plans for it.\nIn August, Maczek's division crosses the Channel and lands in Normandy. The battle for France has already lasted two months. The Poles are late, and in a hurry.",
+  "zh": "一九四四年春。苏格兰，绿色的山丘之间下着雨，一支波兰装甲师正在完成最后的训练。这个师一九四二年在邓斯组建。士兵来自四面八方：有九月战役的老兵，经匈牙利和罗马尼亚逃出来；有在法国打过仗的人；还有后来才从苏联营地里出来的年轻小伙子。\n他们的将军是斯坦尼斯瓦夫·马切克。部下叫他“巴察”，意思是山里的牧羊人。一九三九年，他指挥一个摩托化旅，他的坦克兵至今还佩戴着那支部队的黑色肩章。头盔上、车身上，画着昔日翼骑兵的翅膀。他们有谢尔曼，有克伦威尔，有加拿大卡车，大约一万六千人。\n维托尔德·西科拉，布祖拉河之战的那个少尉，现在是中尉，指挥一辆谢尔曼。夜里在营房里，他听车组的人聊回到波兰以后要做什么。他自己从不谈这个。\n在苏格兰的另一个角落，另一支波兰部队一次又一次从飞机上跳下：斯坦尼斯瓦夫·索萨博夫斯基将军的第1伞兵旅。组建它，是为了空降波兰。可英国人对它另有安排。\n八月，马切克的师渡过英吉利海峡，在诺曼底登陆。法国之战已经打了两个月。波兰人来晚了，所以他们很急。"
+ },
+ "epilogo": {
+  "es": "Después de Breda, la división pasa el invierno junto a los ríos helados de Holanda. En la primavera de mil novecientos cuarenta y cinco entra en Alemania por el Emsland y Frisia Oriental.\nLos días cinco y seis de mayo, la fortaleza y la base naval de Wilhelmshaven capitulan ante los polacos. Un coronel polaco recibe la rendición. Hombres que vieron caer su país en septiembre de mil novecientos treinta y nueve ven ahora rendirse una base de la flota alemana. Nadie celebra mucho. Están demasiado cansados.\nLos paracaidistas de Sosabowski también llegan al final de la guerra, pero sin su general. En diciembre de mil novecientos cuarenta y cuatro, los británicos lo apartan del mando y le cargan parte de la culpa de Arnhem. Los Países Bajos lo honrarán muchos años después.\nPara casi todos ellos, como para los soldados de Anders, no hay regreso. Polonia tiene un gobierno impuesto, y muchos serían detenidos si volvieran. Witold Sikora se queda en Escocia. Trabaja en una fábrica de Edimburgo y nunca vuelve a subir a un carro.\nEl general Maczek tampoco puede volver. Durante años trabaja de camarero en un hotel de Edimburgo. Muere en mil novecientos noventa y cuatro, con más de cien años, y pide descansar con sus soldados. Lo entierran en Breda, la ciudad que liberaron sin destruirla.",
+  "en": "After Breda the division spends the winter by the frozen rivers of Holland. In the spring of nineteen forty-five it enters Germany through the Emsland and East Frisia.\nOn the fifth and sixth of May the fortress and naval base of Wilhelmshaven capitulate to the Poles. A Polish colonel receives the surrender. Men who saw their country fall in September nineteen thirty-nine now watch a German naval base give up. Nobody celebrates much. They are too tired.\nSosabowski's paratroopers also reach the end of the war, but without their general. In December nineteen forty-four the British remove him from command and lay part of the blame for Arnhem on him. The Netherlands will honour him many years later.\nFor almost all of them, as for Anders' soldiers, there is no going home. Poland has an imposed government, and many would be arrested if they returned. Witold Sikora stays in Scotland. He works in a factory in Edinburgh and never climbs into a tank again.\nGeneral Maczek cannot go back either. For years he works as a waiter in an Edinburgh hotel. He dies in nineteen ninety-four, past the age of a hundred, and asks to rest with his soldiers. He is buried in Breda, the city they freed without destroying it.",
+  "zh": "布雷达之后，全师在荷兰结冰的河流旁过冬。一九四五年春，他们经埃姆斯兰和东弗里斯兰进入德国。\n五月五日和六日，威廉港要塞和海军基地向波兰人投降。一名波兰上校接受了投降。这些人曾在一九三九年九月看着自己的国家沦陷，如今看着一座德国舰队基地投降。没有人怎么庆祝。他们太累了。\n索萨博夫斯基的伞兵也打到了战争结束，但他们的将军已经不在了。一九四四年十二月，英国人解除了他的指挥权，把阿纳姆失利的一部分责任推到他身上。很多年以后，荷兰才为他授予荣誉。\n对他们几乎所有人来说，就像安德斯的士兵一样，回不了家了。波兰有了一个强加的政府，许多人一回去就会被捕。维托尔德·西科拉留在了苏格兰。他在爱丁堡一家工厂做工，再也没有登上过坦克。\n马切克将军也回不去。好多年里，他在爱丁堡一家旅馆当侍者。他死于一九九四年，享年一百多岁，遗愿是和他的士兵们安息在一起。他被安葬在布雷达，那座他们解放了却没有摧毁的城市。"
+ },
+ "misiones": [
+  {
+   "formato": 1,
+   "id": "pl_maczek_1",
+   "nombre": {
+    "es": "Los trigales de Cramesnil",
+    "en": "The Wheatfields of Cramesnil",
+    "zh": "克拉姆斯尼尔的麦田"
+   },
+   "plantilla": "cazacarros",
+   "mapa": "h_falaise",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_falaise",
+    "orden": 154,
+    "nombre": "Falaise y la Maczuga",
+    "descripcion": "Agosto de 1944. Los carros de la 1.ª División Acorazada polaca cruzan los trigales al sur de Caen y cierran la bolsa de Falaise en la cota 262, la «Maczuga».",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "",
+    "tamano": 1700,
+    "semilla": 6618,
+    "relieve": 0.35,
+    "num_banderas": 7,
+    "num_pueblos": 3,
+    "vegetacion": 0.35,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Cramesnil",
+     "Saint-Aignan-de-Cramesnil",
+     "Cintheaux",
+     "Trun",
+     "Coudehard",
+     "Chambois",
+     "Cota 262 Norte"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Polonia",
+      "nacion": "polonia_oeste"
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania"
+     }
+    },
+    "nombres_pueblos": [
+     "Saint-Aignan-de-Cramesnil",
+     "Trun",
+     "Mont-Ormel"
+    ],
+    "aniversario": "1944-08-08",
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "Cota 262 Norte",
+      "nombre": "El Zameczek",
+      "texto": "Un pabellón de caza que los polacos llamaban «el castillito». Aquí se custodiaba a los prisioneros, y contra él cayeron los ataques del 20 de agosto de 1944."
+     },
+     {
+      "tipo": "lugar",
+      "cerca": "Cota 262 Norte",
+      "nombre": "El cartel canadiense",
+      "texto": "Al llegar a la cota, los zapadores canadienses pusieron un cartel que decía en inglés «A Polish Battlefield»: un campo de batalla polaco."
+     }
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "normal",
+   "bots": {
+    "A": 14,
+    "B": 16
+   },
+   "tickets": {
+    "A": 150,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "destruir_vehiculos",
+     "cantidad": 3
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 1
+    }
+   ],
+   "semilla": 44001,
+   "briefing": {
+    "es": "Al sur de Caen, 8 de agosto de 1944. Operación Totalize. Tras el bombardeo, la 1.ª División Acorazada polaca avanza por el pasillo de Cramesnil contra los Tiger y los Panzer IV de una división Panzer de las SS. Destruye los blindados enemigos emboscados en los setos y toma Saint-Aignan-de-Cramesnil. No cargues de frente en campo abierto: busca los flancos.",
+    "en": "South of Caen, 8 August 1944. Operation Totalize. After the bombing, the Polish 1st Armoured Division advances through the Cramesnil corridor against the Tigers and Panzer IVs of an SS panzer division. Destroy the enemy armour lying in ambush in the hedges and take Saint-Aignan-de-Cramesnil. Don't charge head-on across open ground: look for the flanks.",
+    "zh": "卡昂以南，1944年8月8日。总计行动。轰炸过后，波兰第1装甲师沿克拉姆斯尼尔走廊推进，迎击一个党卫军装甲师的虎式和四号坦克。摧毁埋伏在树篱里的敌方装甲车，夺取圣艾尼昂-德克拉姆斯尼尔。不要在开阔地正面冲锋：寻找侧翼。"
+   },
+   "hora": "dia",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 1",
+    "en": "Chapter 1",
+    "zh": "第一章"
+   },
+   "narracion_inicio": {
+    "es": "Ocho de agosto, mediodía. El trigo está maduro, alto hasta la cintura. Huele a paja caliente y a gasóleo. Witold Sikora va de pie en la torreta de su Sherman, con los auriculares puestos, y escucha cómo los motores de su regimiento llenan el aire.\nPoco antes han pasado los bombarderos pesados estadounidenses, cientos, con un zumbido que no se acababa nunca. Algunas bombas cayeron donde no debían, sobre tropas canadienses y polacas. Witold oyó las explosiones a su espalda y no quiso mirar.\nAhora les toca a ellos. El pasillo es estrecho: a izquierda y derecha, setos y bosquecillos. Delante, campo abierto hasta Saint-Aignan-de-Cramesnil.\nLa radio crepita. «Atención. Carros pesados en el bosque, a la derecha.»\nWitold baja a la torreta y cierra la escotilla. Dentro hace calor y huele a cordita. El cargador le pasa un proyectil perforante. El conductor espera la orden con las manos en las palancas.\nUn estampido seco. Un Sherman de la sección de al lado se detiene y empieza a humear.\n«Conductor, a la izquierda, a por el seto», dice Witold. «No por el trigo. Por el seto.»",
+    "en": "The eighth of August, noon. The wheat is ripe, waist-high. It smells of hot straw and diesel. Witold Sikora stands in his Sherman's turret, headphones on, listening to his regiment's engines fill the air.\nA little earlier the American heavy bombers went over, hundreds of them, with a drone that never seemed to end. Some bombs fell where they should not have, on Canadian and Polish troops. Witold heard the explosions behind him and did not want to look.\nNow it is their turn. The corridor is narrow: hedges and copses left and right. Ahead, open fields all the way to Saint-Aignan-de-Cramesnil.\nThe radio crackles. “Attention. Heavy tanks in the wood, to the right.”\nWitold drops into the turret and closes the hatch. Inside it is hot and smells of cordite. The loader hands him an armour-piercing round. The driver waits for the order, hands on the levers.\nA sharp crack. A Sherman in the next troop stops and starts to smoke.\n“Driver, left, make for the hedge,” Witold says. “Not through the wheat. Along the hedge.”",
+    "zh": "八月八日，正午。麦子熟了，齐腰高。空气里是晒热的麦秆味和柴油味。维托尔德·西科拉站在他那辆谢尔曼的炮塔上，戴着耳机，听着全团的发动机声充满天空。\n不久前，美军重型轰炸机飞过，成百上千架，嗡嗡声好像永远不会停。有些炸弹落错了地方，落在加拿大和波兰部队头上。维托尔德听见身后的爆炸，不愿回头去看。\n现在轮到他们了。走廊很窄：左右两边是树篱和小树林。前面是开阔地，一直延伸到圣艾尼昂-德克拉姆斯尼尔。\n无线电噼啪作响。“注意。右边树林里有重型坦克。”\n维托尔德钻进炮塔，关上舱盖。里面很热，满是无烟火药的味道。装填手递给他一发穿甲弹。驾驶员双手握着操纵杆，等待命令。\n一声干脆的炮响。旁边排的一辆谢尔曼停了下来，开始冒烟。\n“驾驶员，向左，开到树篱那边，”维托尔德说，“别走麦地。沿着树篱走。”"
+   },
+   "narracion_fin": {
+    "es": "Al anochecer, el 2.º Regimiento Acorazado ha perdido más de veinte de sus treinta y seis carros. En toda la operación, la división pierde sesenta y seis. El trigo arde en muchos sitios, y el humo no deja ver la puesta de sol.\nWitold se sienta en la oruga de su Sherman y fuma sin ganas. Ha aprendido la lección más cara de su vida: en campo abierto, contra los cañones alemanes, el que carga de frente no vuelve.\nEl general Maczek recorre las unidades en su vehículo de mando. No grita. Escucha.",
+    "en": "By nightfall the 2nd Armoured Regiment has lost more than twenty of its thirty-six tanks. Over the whole operation the division loses sixty-six. The wheat is burning in many places, and the smoke hides the sunset.\nWitold sits on his Sherman's track and smokes without wanting to. He has learned the most expensive lesson of his life: in open country, against German guns, whoever charges head-on does not come back.\nGeneral Maczek tours the units in his command vehicle. He does not shout. He listens.",
+    "zh": "天黑时，第2装甲团三十六辆坦克已经损失了二十多辆。整个行动中，全师损失了六十六辆。麦田到处在燃烧，浓烟遮住了落日。\n维托尔德坐在谢尔曼的履带上，有一口没一口地抽着烟。他学到了一生中代价最昂贵的一课：在开阔地上，面对德国人的炮，正面冲锋的人回不来。\n马切克将军坐着指挥车，一个个部队走过去。他不喊叫。他在听。"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "pl_maczek_2",
+   "nombre": {
+    "es": "Enlace en Chambois",
+    "en": "Link-up at Chambois",
+    "zh": "尚布瓦会师"
+   },
+   "plantilla": "vigia",
+   "mapa": "h_falaise",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_falaise",
+    "orden": 154,
+    "nombre": "Falaise y la Maczuga",
+    "descripcion": "Agosto de 1944. Los carros de la 1.ª División Acorazada polaca cruzan los trigales al sur de Caen y cierran la bolsa de Falaise en la cota 262, la «Maczuga».",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "",
+    "tamano": 1700,
+    "semilla": 6618,
+    "relieve": 0.35,
+    "num_banderas": 7,
+    "num_pueblos": 3,
+    "vegetacion": 0.35,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Cramesnil",
+     "Saint-Aignan-de-Cramesnil",
+     "Cintheaux",
+     "Trun",
+     "Coudehard",
+     "Chambois",
+     "Cota 262 Norte"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Alemania",
+      "nacion": "alemania"
+     },
+     "B": {
+      "nombre": "Polonia",
+      "nacion": "polonia_oeste",
+      "aliados": [
+       {
+        "nacion": "eeuu",
+        "proporcion": 0.25
+       }
+      ]
+     }
+    },
+    "nombres_pueblos": [
+     "Saint-Aignan-de-Cramesnil",
+     "Trun",
+     "Mont-Ormel"
+    ],
+    "aniversario": "1944-08-08",
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "Cota 262 Norte",
+      "nombre": "El Zameczek",
+      "texto": "Un pabellón de caza que los polacos llamaban «el castillito». Aquí se custodiaba a los prisioneros, y contra él cayeron los ataques del 20 de agosto de 1944."
+     },
+     {
+      "tipo": "lugar",
+      "cerca": "Cota 262 Norte",
+      "nombre": "El cartel canadiense",
+      "texto": "Al llegar a la cota, los zapadores canadienses pusieron un cartel que decía en inglés «A Polish Battlefield»: un campo de batalla polaco."
+     }
+    ]
+   },
+   "equipo_jugador": "B",
+   "dificultad": "normal",
+   "bots": {
+    "B": 14,
+    "A": 16
+   },
+   "tickets": {
+    "B": 150,
+    "A": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "puesto_tirador",
+     "bandera": 5,
+     "nombre_objetivo": {
+      "es": "el campanario de Chambois",
+      "en": "the Chambois church tower",
+      "zh": "尚布瓦教堂钟楼"
+     }
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 5
+    },
+    {
+     "tipo": "defender",
+     "bandera": 5,
+     "segundos": 120
+    }
+   ],
+   "semilla": 44002,
+   "clase_recomendada": "reconocimiento",
+   "hora": "dia",
+   "clima": "despejado",
+   "briefing": {
+    "es": "Chambois, 19 de agosto de 1944. Hay que cerrar la bolsa de Falaise, por donde intentan escapar dos ejércitos alemanes. Con el reconocimiento del 10.º de Cazadores a Caballo, sube a lo alto del campanario de Chambois para dominar el pueblo, tómalo y aguanta hasta enlazar con los estadounidenses de la 90.ª División, que llegan por el sur.",
+    "en": "Chambois, 19 August 1944. The Falaise pocket must be closed: two German armies are trying to escape through it. With the reconnaissance troops of the 10th Mounted Rifles, climb to the top of the Chambois church tower to command the village, take it and hold until you link up with the Americans of the 90th Division coming in from the south.",
+    "zh": "尚布瓦，1944年8月19日。必须封闭法莱斯包围圈，两个德国集团军正试图从那里逃出去。跟随第10骑马猎兵团的侦察部队，登上尚布瓦教堂钟楼顶层控制全村，拿下村子并坚守，直到与从南面赶来的美军第90师会师。"
+   },
+   "capitulo": {
+    "es": "Capítulo 2",
+    "en": "Chapter 2",
+    "zh": "第二章"
+   },
+   "narracion_inicio": {
+    "es": "Diecinueve de agosto. Edward Jaworski conduce su Cromwell por caminos de tierra entre setos altísimos, tan estrechos que las ramas arañan la torreta como uñas. El motor ruge, y Edward canta por lo bajo una canción de su pueblo que nadie más de la tripulación conoce.\nEl Cromwell es rápido, y por eso el décimo de Cazadores a Caballo va siempre delante, buscando el camino para los demás.\nHoy el camino lleva a Chambois, en el fondo del valle del Dives. Por allí, por un pasillo de pocos kilómetros, intentan escapar decenas de miles de alemanes: columnas de camiones, de caballos, de carros, de hombres a pie. Si los polacos y los estadounidenses se dan la mano en Chambois, la bolsa se cierra.\nPor la radio llegan voces nerviosas. Otro grupo de carros polacos se ha perdido y ha aparecido donde no debía, frente al cuartel general de una división de las SS.\nAl salir de un bosque, Edward ve el pueblo abajo: tejados de pizarra, un campanario y humo. Mucho humo. Y un ruido como de río: el de un ejército entero que huye.",
+    "en": "The nineteenth of August. Edward Jaworski drives his Cromwell along dirt lanes between towering hedges, so narrow that the branches scratch the turret like fingernails. The engine roars, and Edward hums a song from his village that nobody else in the crew knows.\nThe Cromwell is fast, which is why the 10th Mounted Rifles always go first, finding the way for the others.\nToday the way leads to Chambois, at the bottom of the Dives valley. Through there, through a gap a few kilometres wide, tens of thousands of Germans are trying to escape: columns of lorries, of horses, of tanks, of men on foot. If the Poles and the Americans shake hands at Chambois, the pocket is closed.\nNervous voices come over the radio. Another group of Polish tanks has got lost and turned up where it should not, right in front of an SS division headquarters.\nComing out of a wood, Edward sees the village below: slate roofs, a church tower and smoke. A lot of smoke. And a sound like a river: a whole army in flight.",
+    "zh": "八月十九日。爱德华·亚沃尔斯基驾驶他的克伦威尔，行驶在高得出奇的树篱之间的土路上，路窄得树枝像指甲一样刮着炮塔。发动机轰鸣，爱德华低声哼着一首家乡的歌，车组里没有别人会唱。\n克伦威尔跑得快，所以第10骑马猎兵团总是走在最前面，为其他人探路。\n今天这条路通向尚布瓦，在迪沃河谷的谷底。就在那里，一条只有几公里宽的通道上，成千上万的德国人正想逃出去：一列列卡车、马匹、坦克，还有徒步的人。只要波兰人和美国人在尚布瓦握上手，包围圈就合上了。\n无线电里传来紧张的声音。另一群波兰坦克迷了路，出现在不该出现的地方，正好在一个党卫军师的司令部门前。\n冲出一片树林，爱德华看见了山下的村子：石板屋顶，一座钟楼，还有烟。很多烟。还有一种像河水一样的声音：那是一整支军队在逃命。"
+   },
+   "narracion_fin": {
+    "es": "Por la tarde, entre las ruinas de Chambois, un teniente polaco estrecha la mano de un mayor estadounidense. Alguien hace una foto. Los soldados de los dos ejércitos se miran, se ofrecen cigarrillos, intentan hablar por señas.\nEdward sale del Cromwell, se quita el casco y se da cuenta de que le tiemblan las piernas. Alrededor, el valle está lleno de vehículos quemados, de caballos muertos, de restos. El olor es tan fuerte que algunos vomitan.\nAl norte, en una colina boscosa, se oye un fuego continuo. Allí, en la cota 262, el resto de la división intenta tapar la última salida.",
+    "en": "In the afternoon, among the ruins of Chambois, a Polish lieutenant shakes hands with an American major. Someone takes a photograph. Soldiers of the two armies look at each other, offer cigarettes, try to talk in gestures.\nEdward climbs out of the Cromwell, takes off his helmet and realises his legs are shaking. All around, the valley is full of burnt-out vehicles, dead horses, wreckage. The smell is so strong some men are sick.\nTo the north, on a wooded hill, there is constant firing. There, on Hill 262, the rest of the division is trying to plug the last way out.",
+    "zh": "下午，在尚布瓦的废墟中，一名波兰中尉和一名美军少校握手。有人拍了一张照片。两支军队的士兵互相打量，递烟，试着用手势交谈。\n爱德华爬出克伦威尔，摘下头盔，这才发现自己的腿在发抖。四周的河谷里满是烧毁的车辆、死马和残骸。气味太重，有些人吐了。\n北边一座长满树林的山上，枪炮声没有停过。在那里，在262高地上，全师其余的人正努力堵住最后一个出口。"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "pl_maczek_3",
+   "nombre": {
+    "es": "La Maczuga",
+    "en": "The Maczuga",
+    "zh": "马楚加"
+   },
+   "plantilla": "defensa",
+   "mapa": "h_falaise",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_falaise",
+    "orden": 154,
+    "nombre": "Falaise y la Maczuga",
+    "descripcion": "Agosto de 1944. Los carros de la 1.ª División Acorazada polaca cruzan los trigales al sur de Caen y cierran la bolsa de Falaise en la cota 262, la «Maczuga».",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "",
+    "tamano": 1700,
+    "semilla": 6618,
+    "relieve": 0.35,
+    "num_banderas": 7,
+    "num_pueblos": 3,
+    "vegetacion": 0.35,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Cramesnil",
+     "Saint-Aignan-de-Cramesnil",
+     "Cintheaux",
+     "Trun",
+     "Coudehard",
+     "Chambois",
+     "Cota 262 Norte"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Alemania",
+      "nacion": "alemania"
+     },
+     "B": {
+      "nombre": "Polonia",
+      "nacion": "polonia_oeste"
+     }
+    },
+    "nombres_pueblos": [
+     "Saint-Aignan-de-Cramesnil",
+     "Trun",
+     "Mont-Ormel"
+    ],
+    "aniversario": "1944-08-08",
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "Cota 262 Norte",
+      "nombre": "El Zameczek",
+      "texto": "Un pabellón de caza que los polacos llamaban «el castillito». Aquí se custodiaba a los prisioneros, y contra él cayeron los ataques del 20 de agosto de 1944."
+     },
+     {
+      "tipo": "lugar",
+      "cerca": "Cota 262 Norte",
+      "nombre": "El cartel canadiense",
+      "texto": "Al llegar a la cota, los zapadores canadienses pusieron un cartel que decía en inglés «A Polish Battlefield»: un campo de batalla polaco."
+     }
+    ]
+   },
+   "equipo_jugador": "B",
+   "dificultad": "dificil",
+   "bots": {
+    "B": 18,
+    "A": 26
+   },
+   "tickets": {
+    "B": 112,
+    "A": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "defender",
+     "bandera": 6,
+     "segundos": 120
+    },
+    {
+     "tipo": "proteger",
+     "bandera": 6,
+     "segundos": 150,
+     "vida": 900,
+     "clase_objetivo": "deposito",
+     "nombre_objetivo": {
+      "es": "La última munición",
+      "en": "Our last ammunition",
+      "zh": "最后的弹药"
+     }
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 12
+    }
+   ],
+   "semilla": 44003,
+   "briefing": {
+    "es": "Cota 262 Norte, junto a Mont-Ormel, 20 de agosto de 1944. Los polacos tienen la colina que el general Maczek llamó la Maczuga, la maza, sobre la única carretera de salida de la bolsa. Los alemanes atacan desde dentro y desde fuera. Defiende la cota, protege la poca munición que queda y abate a los atacantes. Los canadienses no llegarán hasta mañana.",
+    "en": "Hill 262 North, by Mont-Ormel, 20 August 1944. The Poles hold the hill General Maczek called the Maczuga, the mace, above the only road out of the pocket. The Germans attack from inside and from outside. Defend the hill, protect what little ammunition is left and cut down the attackers. The Canadians will not arrive until tomorrow.",
+    "zh": "262高地北峰，蒙托尔梅勒旁，1944年8月20日。波兰人守着马切克将军称为“马楚加”，也就是“狼牙棒”的那座山，山下是包围圈唯一的出路。德军从里面和外面同时进攻。守住高地，保护所剩无几的弹药，击倒进攻者。加拿大人要到明天才能赶到。"
+   },
+   "hora": "dia",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 3",
+    "en": "Chapter 3",
+    "zh": "第三章"
+   },
+   "narracion_inicio": {
+    "es": "Veinte de agosto. Desde lo alto de la cota 262, Witold Sikora ve la carretera de Chambois a Vimoutiers. Los polacos ya la llaman el Campo de los Perros. Está cubierta de camiones volcados, cañones abandonados, caballos muertos y hombres que no se mueven.\nEstán rodeados. Por un lado, desde dentro de la bolsa, suben los restos de varias divisiones alemanas que quieren escapar. Por el otro, desde fuera, ataca una división de las SS para abrirles paso. Los polacos están en medio, en una colina con forma de maza.\nDesde las nueve de la mañana no han parado los ataques. Un solo cañón enemigo ha destruido, uno tras otro, cinco Sherman de un escuadrón. Los heridos se amontonan en el puesto de socorro. Hay prisioneros alemanes en el pabellón de caza que llaman el castillito, y nadie sabe qué hacer con ellos.\nY la munición se acaba. Witold cuenta los proyectiles de su carro. Once. A su ametralladora le quedan dos cintas.\nPor la radio llega la voz del jefe de su regimiento: «Disparad solo cuando estéis seguros. No hay más.»\nSe oyen motores al otro lado del bosque. Witold carga un proyectil y espera.",
+    "en": "The twentieth of August. From the top of Hill 262, Witold Sikora can see the road from Chambois to Vimoutiers. The Poles already call it the Dog Field. It is covered in overturned lorries, abandoned guns, dead horses and men who do not move.\nThey are surrounded. On one side, from inside the pocket, come the remains of several German divisions trying to escape. On the other, from outside, an SS division attacks to open a way for them. The Poles are in the middle, on a hill shaped like a mace.\nThe attacks have not stopped since nine in the morning. A single enemy gun has knocked out five Shermans of one squadron, one after another. The wounded are piling up at the aid post. There are German prisoners in the hunting lodge they call the little castle, and nobody knows what to do with them.\nAnd the ammunition is running out. Witold counts the rounds in his tank. Eleven. His machine gun has two belts left.\nOver the radio comes his regimental commander's voice: “Fire only when you are sure. There is no more.”\nEngines can be heard beyond the wood. Witold loads a round and waits.",
+    "zh": "八月二十日。从262高地顶上，维托尔德·西科拉能看见从尚布瓦通往维穆蒂耶的公路。波兰人已经管它叫“狗场”。路上满是翻倒的卡车、丢弃的火炮、死马，还有一动不动的人。\n他们被包围了。一边，包围圈里面，好几个德国师的残部正往上冲，想要逃出去。另一边，外面，一个党卫军师在进攻，要替他们打开通道。波兰人夹在中间，守着一座形状像狼牙棒的山。\n从早上九点起，进攻就没停过。敌人只用一门炮，就接连击毁了一个中队的五辆谢尔曼。伤员挤满了救护所。还有一些德国俘虏关在那座被叫作“小城堡”的狩猎小屋里，谁也不知道该拿他们怎么办。\n弹药也快打光了。维托尔德数了数车里的炮弹。十一发。机枪只剩两条弹带。\n无线电里传来团长的声音：“有把握再开火。没有更多了。”\n树林那边传来发动机的声音。维托尔德装上一发炮弹，等着。"
+   },
+   "narracion_fin": {
+    "es": "Por la noche, el jefe del regimiento reúne a los oficiales que quedan. Les dice, sin levantar la voz, que esa noche quizá mueran por Polonia y por la civilización. Nadie contesta.\nNo mueren todos. A la mañana siguiente rechazan el último ataque a pocos metros del puesto de socorro. Poco después del mediodía del veintiuno se oyen motores, y esta vez son amigos: los granaderos de la guardia canadiense. A las dos de la tarde llegan camiones con munición, agua y comida.\nLos zapadores canadienses ponen un cartel junto a la carretera. Dice, en inglés: «Un campo de batalla polaco». Witold lo lee dos veces. Luego se tumba en la hierba y duerme diez horas.",
+    "en": "That night the regimental commander gathers the officers who are left. He tells them, without raising his voice, that tonight they may die for Poland and for civilisation. Nobody answers.\nThey do not all die. Next morning they throw back the last attack a few metres from the aid post. Shortly after noon on the twenty-first engines are heard, and this time they are friends: the Canadian Grenadier Guards. At two in the afternoon lorries arrive with ammunition, water and food.\nThe Canadian engineers put up a sign by the road. It reads: “A Polish Battlefield”. Witold reads it twice. Then he lies down in the grass and sleeps for ten hours.",
+    "zh": "夜里，团长把剩下的军官召集起来。他没有提高嗓门，对他们说，今晚他们也许会为波兰、为文明而死。没有人回答。\n他们没有全都死去。第二天早上，他们在离救护所只有几米的地方打退了最后一次进攻。二十一日中午刚过，传来了发动机声，这一次是自己人：加拿大掷弹兵近卫团。下午两点，卡车运来了弹药、水和食物。\n加拿大工兵在公路边立起一块牌子。上面用英语写着：“一片波兰战场”。维托尔德读了两遍。然后他躺倒在草地上，睡了十个小时。"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "pl_maczek_4",
+   "nombre": {
+    "es": "Driel",
+    "en": "Driel",
+    "zh": "德里尔"
+   },
+   "plantilla": "asalto",
+   "mapa": "h_driel",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_driel",
+    "orden": 155,
+    "nombre": "Driel",
+    "descripcion": "Del 21 al 26 de septiembre de 1944. Los paracaidistas de Sosabowski saltan al sur del Rin, entre huertos y diques, e intentan cruzar el río hacia los británicos cercados en Oosterbeek.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "",
+    "tamano": 1200,
+    "semilla": 4881,
+    "relieve": 0.25,
+    "num_banderas": 6,
+    "num_pueblos": 3,
+    "vegetacion": 0.6,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "La zona de salto al este de Driel",
+     "Driel",
+     "El dique del Rin",
+     "La rampa del transbordador de Heveadorp",
+     "La Oude Kerk de Oosterbeek",
+     "Westerbouwing"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Polonia",
+      "nacion": "polonia_oeste"
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania"
+     }
+    },
+    "nombres_pueblos": [
+     "Driel",
+     "Heteren",
+     "Oosterbeek"
+    ],
+    "aniversario": "1944-09-21",
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "La rampa del transbordador de Heveadorp",
+      "nombre": "El transbordador hundido",
+      "texto": "Los paracaidistas polacos contaban con cruzar el Rin en este transbordador, pero estaba fuera de servicio. Cruzaron de noche en botes, bajo el fuego de las alturas de Westerbouwing."
+     }
+    ],
+    "clima": {
+     "dinamico": true,
+     "inicial": "niebla",
+     "estados": {
+      "niebla": 2,
+      "lluvia": 2,
+      "despejado": 2
+     }
+    }
+   },
+   "equipo_jugador": "A",
+   "dificultad": "dificil",
+   "bots": {
+    "A": 14,
+    "B": 20
+   },
+   "tickets": {
+    "A": 112,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "capturar",
+     "bandera": 1
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 3
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 2
+    },
+    {
+     "tipo": "defender",
+     "bandera": 2,
+     "segundos": 90
+    }
+   ],
+   "semilla": 44004,
+   "briefing": {
+    "es": "Driel, 21 de septiembre de 1944. Con dos días de retraso por la niebla, la brigada de Sosabowski salta al sur del Rin para ayudar a los británicos cercados en Oosterbeek. Reúnete en la zona de salto, toma Driel y la rampa del transbordador de Heveadorp, llega al dique del Rin y aguanta en él. Desde las alturas de Westerbouwing os disparan.",
+    "en": "Driel, 21 September 1944. Two days late because of fog, Sosabowski's brigade jumps south of the Rhine to help the British surrounded at Oosterbeek. Rally at the drop zone, take Driel and the Heveadorp ferry ramp, reach the Rhine dyke and hold it. You are under fire from the Westerbouwing heights.",
+    "zh": "德里尔，1944年9月21日。因为大雾推迟了两天，索萨博夫斯基的旅在莱茵河以南空降，去援救被围困在奥斯特贝克的英军。在空降场集合，夺取德里尔和赫弗阿多普渡口的坡道，抵达莱茵河大堤并坚守。韦斯特鲍温高地上的敌人正向你们开火。"
+   },
+   "hora": "atardecer",
+   "clima": "niebla",
+   "capitulo": {
+    "es": "Capítulo 4",
+    "en": "Chapter 4",
+    "zh": "第四章"
+   },
+   "narracion_inicio": {
+    "es": "Veintiuno de septiembre, cinco de la tarde. Dentro del avión, Jerzy Olszewski no oye más que los motores y el viento que entra por la puerta abierta. Lleva días esperando en el aeródromo por culpa de la niebla. Lleva años esperando en Escocia.\nIban a saltar sobre Polonia. Ahora, abajo, está Holanda: pólderes verdes, huertos de manzanos, diques rectos como reglas y, al norte, la cinta gris del Rin.\nLa luz roja. La luz verde. Jerzy salta.\nEl tirón del paracaídas le corta la respiración. Entonces oye los disparos: cañones antiaéreos, ametralladoras desde el otro lado del río. Las balas trazadoras suben despacio, como chispas de una hoguera. Un avión pasa ardiendo por encima de él.\nAterriza en un huerto, rueda entre manzanas caídas y se suelta el arnés. Alrededor, cientos de paracaidistas polacos se buscan en la penumbra, llamándose por el nombre de su compañía.\nAl otro lado del río, en Oosterbeek, los británicos llevan días cercados. Sosabowski tenía que cruzar por un transbordador. Nadie sabe todavía si el transbordador sigue allí.",
+    "en": "The twenty-first of September, five in the afternoon. Inside the aircraft Jerzy Olszewski can hear nothing but the engines and the wind through the open door. He has spent days waiting at the airfield because of the fog. He has spent years waiting in Scotland.\nThey were meant to jump into Poland. Now, below, is Holland: green polders, apple orchards, dykes as straight as rulers and, to the north, the grey ribbon of the Rhine.\nRed light. Green light. Jerzy jumps.\nThe jolt of the parachute knocks the breath out of him. Then he hears the firing: anti-aircraft guns, machine guns from across the river. The tracer climbs slowly, like sparks from a bonfire. An aircraft passes over him in flames.\nHe lands in an orchard, rolls among fallen apples and unclips his harness. All around, hundreds of Polish paratroopers search for each other in the dusk, calling out the names of their companies.\nAcross the river, at Oosterbeek, the British have been surrounded for days. Sosabowski was supposed to cross by a ferry. Nobody knows yet whether the ferry is still there.",
+    "zh": "九月二十一日，下午五点。飞机里，耶日·奥尔谢夫斯基只听得见发动机声，还有从敞开的舱门灌进来的风声。因为大雾，他在机场等了好几天。在苏格兰，他已经等了好几年。\n他们本该跳在波兰。现在，下面是荷兰：绿色的围垦地，苹果园，像尺子一样笔直的堤坝，北边是莱茵河灰色的带子。\n红灯。绿灯。耶日跳了出去。\n降落伞猛地一拽，让他喘不上气。接着他听见了枪声：高射炮，还有河对岸的机枪。曳光弹慢慢升起，像篝火里飞出的火星。一架飞机燃烧着从他头顶飞过。\n他落在一片果园里，在掉落的苹果之间翻滚，解开背带。四周，几百名波兰伞兵在暮色中互相寻找，喊着各自连队的名字。\n河对岸的奥斯特贝克，英国人已经被围了好几天。索萨博夫斯基本该乘渡船过河。还没有人知道，那条渡船还在不在。"
+   },
+   "narracion_fin": {
+    "es": "El transbordador ya no está. La brigada se hace fuerte en Driel, entre los huertos, y los vecinos holandeses ayudan a curar a los heridos en sus casas.\nLas noches siguientes, los polacos intentan cruzar el Rin en botes, bajo las bengalas y el fuego de Westerbouwing. Unos doscientos llegan a la otra orilla y combaten junto a los británicos.\nEn la noche del veinticinco al veintiséis, los británicos se retiran de Oosterbeek, y los polacos cubren parte de la retirada. Jerzy ayuda a sacar del agua a soldados agotados que no saben nadar. No sabe cuántos. Muchos.",
+    "en": "The ferry is gone. The brigade digs in at Driel, among the orchards, and Dutch villagers help tend the wounded in their homes.\nOn the following nights the Poles try to cross the Rhine in boats, under the flares and the fire from Westerbouwing. Some two hundred reach the far bank and fight alongside the British.\nOn the night of the twenty-fifth to the twenty-sixth the British withdraw from Oosterbeek, and the Poles cover part of the withdrawal. Jerzy helps pull exhausted soldiers who cannot swim out of the water. He does not know how many. Many.",
+    "zh": "渡船已经不在了。全旅在德里尔的果园之间固守，荷兰村民在自己家里帮忙救治伤员。\n接下来的几个夜晚，波兰人冒着照明弹和韦斯特鲍温射来的火力，试图乘小艇渡过莱茵河。大约两百人到了对岸，和英国人并肩作战。\n二十五日到二十六日的夜里，英国人撤出奥斯特贝克，波兰人掩护了一部分撤退。耶日帮着把筋疲力尽、不会游泳的士兵从水里拉上来。他不知道拉了多少个。很多。"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "pl_maczek_5",
+   "nombre": {
+    "es": "Breda sin artillería",
+    "en": "Breda Without Artillery",
+    "zh": "没有炮火的布雷达"
+   },
+   "plantilla": "contrafrancotirador",
+   "mapa": "h_breda",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_breda",
+    "orden": 156,
+    "nombre": "Breda",
+    "descripcion": "Del 28 al 30 de octubre de 1944. La división de Maczek rodea Breda y la libera sin preparación artillera, para no dañar a sus vecinos ni su casco antiguo.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "",
+    "tamano": 1300,
+    "semilla": 4772,
+    "relieve": 0.1,
+    "num_banderas": 6,
+    "num_pueblos": 4,
+    "vegetacion": 0.45,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Gilze",
+     "Molenschot",
+     "El canal del Mark",
+     "Ginneken",
+     "El Grote Markt",
+     "El castillo de Breda"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Polonia",
+      "nacion": "polonia_oeste"
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania"
+     }
+    },
+    "nombres_pueblos": [
+     "Gilze",
+     "Molenschot",
+     "Ginneken",
+     "Breda"
+    ],
+    "aniversario": "1944-10-28",
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "El Grote Markt",
+      "nombre": "La plaza mayor de Breda",
+      "texto": "Los polacos atacaron sin preparación artillera para no dañar la ciudad. Todos los soldados que la liberaron recibieron la ciudadanía honoraria de Breda, y el general Maczek está enterrado aquí desde 1994."
+     }
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "normal",
+   "bots": {
+    "A": 14,
+    "B": 16
+   },
+   "tickets": {
+    "A": 150,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "contrafrancotirador",
+     "bandera": 1,
+     "cantidad": 3
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 1
+    }
+   ],
+   "semilla": 44005,
+   "clase_recomendada": "reconocimiento",
+   "hora": "dia",
+   "clima": "despejado",
+   "briefing": {
+    "es": "Breda, 29 de octubre de 1944. El general Maczek ha decidido atacar sin preparación artillera, para no matar a los vecinos ni destruir el casco antiguo. Tiradores alemanes esperan en los tejados y los campanarios: encuéntralos por el sonido de sus disparos, neutralízalos y toma Molenschot. No dispares contra las casas sin motivo.",
+    "en": "Breda, 29 October 1944. General Maczek has decided to attack without an artillery bombardment, so as not to kill the townspeople or destroy the old town. German marksmen are waiting on the rooftops and in the church towers: find them by the sound of their shots, take them out and capture Molenschot. Don't fire into the houses without reason.",
+    "zh": "布雷达，1944年10月29日。马切克将军决定不进行炮火准备就发起进攻，以免杀死居民、毁掉老城。德军射手埋伏在屋顶和钟楼上：凭枪声找到他们，消灭他们，夺取莫伦斯霍特。没有理由不要向房屋开火。"
+   },
+   "capitulo": {
+    "es": "Capítulo 5",
+    "en": "Chapter 5",
+    "zh": "第五章"
+   },
+   "narracion_inicio": {
+    "es": "Veintinueve de octubre. Una mañana gris de otoño. Witold Sikora camina delante de su Sherman, por una calle de casas de ladrillo con ventanas grandes y cortinas de encaje.\nLa orden ha sorprendido a todos. Esta vez no habrá bombardeo previo: ni artillería ni aviones. El general no quiere que Breda acabe convertida en escombros, como tantas ciudades de Normandía. Los polacos entrarán despacio, casa por casa.\nEso tiene un precio. Los alemanes que se han quedado disparan desde los tejados, los campanarios, las buhardillas. Un disparo seco, y un soldado polaco cae en mitad de la calle. Luego, silencio. ¿De dónde ha venido?\nWitold levanta la mano y la sección se detiene. Escucha. El eco rebota en las fachadas, pero el segundo disparo le da la dirección: arriba, a la izquierda, una ventana de un tercer piso.\nDetrás de una cortina de la casa de enfrente, una niña lo mira con los ojos muy abiertos. Witold se lleva un dedo a los labios. Ella asiente y desaparece.",
+    "en": "The twenty-ninth of October. A grey autumn morning. Witold Sikora walks ahead of his Sherman along a street of brick houses with big windows and lace curtains.\nThe order surprised everyone. This time there will be no preliminary bombardment: no artillery, no aircraft. The general does not want Breda turned into rubble like so many towns in Normandy. The Poles will go in slowly, house by house.\nThat has a price. The Germans who have stayed behind fire from rooftops, church towers, attics. A sharp shot, and a Polish soldier falls in the middle of the street. Then silence. Where did it come from?\nWitold raises his hand and the section stops. He listens. The echo bounces off the façades, but the second shot gives him the direction: up and to the left, a third-floor window.\nBehind a curtain in the house opposite, a little girl stares at him with wide eyes. Witold puts a finger to his lips. She nods and disappears.",
+    "zh": "十月二十九日。一个灰蒙蒙的秋日早晨。维托尔德·西科拉走在他的谢尔曼前面，沿着一条街前进，街两旁是砖房，窗户很大，挂着蕾丝窗帘。\n这道命令让所有人都很意外。这一次没有预先轰炸：没有炮兵，也没有飞机。将军不想让布雷达像诺曼底的许多城镇那样变成一片瓦砾。波兰人要慢慢进城，一栋房子一栋房子地拿下。\n这是有代价的。留下来的德国人从屋顶、钟楼、阁楼上开枪。一声干脆的枪响，一名波兰士兵倒在街道中央。然后，一片寂静。子弹是从哪里来的？\n维托尔德举起手，全排停了下来。他在听。回声在墙面之间来回反弹，但第二声枪响给了他方向：上面，左边，一扇四楼的窗户。\n对面房子的窗帘后面，一个小女孩睁大眼睛看着他。维托尔德把一根手指放在嘴唇上。她点点头，不见了。"
+   },
+   "narracion_fin": {
+    "es": "Ese día, los alemanes se retiran para no quedar cercados. Breda está libre, casi intacta. Las campanas empiezan a sonar una tras otra, y la gente sale a la calle con banderas naranjas escondidas desde hacía más de cuatro años.\nAl día siguiente, la división desfila por la ciudad. Las mujeres besan a los tanquistas, y los niños se suben a los Sherman. Alguien escribe en una pared, en un polaco aprendido deprisa: «Dziękujemy». Gracias.\nBreda dará a los soldados de la división la ciudadanía de honor. Witold no lo sabe aún. Solo sabe que, por una vez, han ganado sin destruir.",
+    "en": "That day the Germans pull out to avoid being surrounded. Breda is free, almost untouched. The bells start ringing one after another, and people pour into the streets with orange flags they have kept hidden for more than four years.\nThe next day the division parades through the town. Women kiss the tank crews and children climb onto the Shermans. Someone writes on a wall, in hastily learned Polish: “Dziękujemy”. Thank you.\nBreda will make the division's soldiers honorary citizens. Witold does not know that yet. He only knows that, for once, they have won without destroying.",
+    "zh": "当天，德国人为了不被包围而撤走了。布雷达自由了，几乎完好无损。教堂的钟一座接一座地响起来，人们拿着藏了四年多的橙色旗帜涌上街头。\n第二天，全师在城里列队游行。妇女们亲吻坦克兵，孩子们爬上谢尔曼。有人用匆忙学来的波兰语在墙上写下：“Dziękujemy”。谢谢。\n布雷达将授予全师士兵荣誉市民称号。维托尔德还不知道。他只知道，这一次，他们打了胜仗，却没有毁掉什么。"
+   }
+  }
+ ]
+}

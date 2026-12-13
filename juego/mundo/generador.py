@@ -665,6 +665,15 @@ class _Generador:
 						ix, iy, iz = r["inicio"]
 						poner("caza", eq, ix, iy, r["rumbo"], iz)
 						poner("bombardero", eq, ix - 14, iy + (12 if eq == "A" else -12), r["rumbo"], iz)
+						# 1.4.8: escuadrillas: aviones de más en la calle derecha de la pista (la explanada allanada mide 44 m),
+						# uno detrás de otro: cada uno despega por su calle sin cruzarse con el de la calle central.
+						extra = (f.get("escuadrillas") or {}).get(eq) or {}
+						avance = 1 if eq == "A" else -1
+						k = 0
+						for tipo in ("caza", "bombardero"):
+							for _ in range(min(6, int(extra.get(tipo, 0) or 0))):
+								k += 1
+								poner(tipo, eq, ix + 16, iy + avance * 30 * (k - 1), r["rumbo"], iz)
 			if armada or self.bioma in ("puerto", "islas"):
 				agua = self._agua_cerca(mapa, bx, by)
 				if agua:
@@ -854,8 +863,11 @@ class _Generador:
 								pos = [round(x, 1), round(y, 1), round(mapa.altura(x, y), 2)]
 								break
 			if pos:
-				mapa.secretos.append({"id": sec.get("id", f"s{i}"), "tipo": sec.get("tipo", "lugar"), "nombre": tr(sec.get("nombre", "")),
-									  "texto": tr(sec.get("texto", "")), "pos": list(pos)})
+				nuevo = {"id": sec.get("id", f"s{i}"), "tipo": sec.get("tipo", "lugar"), "nombre": tr(sec.get("nombre", "")),
+						 "texto": tr(sec.get("texto", "")), "pos": list(pos)}
+				if sec.get("sonido"):            # 1.4.8: un secreto que se oye de cerca (el oso Wojtek en Monte Cassino)
+					nuevo["sonido"] = str(sec["sonido"])
+				mapa.secretos.append(nuevo)
 
 
 def _zonas_de_ficha(self, mapa) -> None:
