@@ -19,6 +19,44 @@ Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue
 - El oso Wojtek, de la 22.ª Compañía de Suministro de Artillería, es un secreto de Monte Cassino que se encuentra de oído: gruñe y resopla cuando estás cerca.
 - Sonidos nuevos, grabaciones reales CC0 de Freesound: el oso, la campana de alarma de un aeródromo y el clamor de los soldados polacos. Créditos en data/sonidos/packs/real_cc0/CREDITOS.md.
 
+### El ejército chino (incidencia 5, idea de piano777wzy)
+
+- Tres ejércitos nuevos (herramientas/datos_china.py, con las mismas reglas que datos_polonia.py: solo añade lo suyo y se puede ejecutar las veces que haga falta). Las notas de investigación están en adjuntos/investigacion_china/china.md.
+  - China (1937-1942), el Ejército Nacional Revolucionario: fusiles Tipo 24 «Zhongzheng» y Hanyang 88, la ametralladora ligera ZB-26, la ametralladora Tipo 24, el Mauser C96 (pistola y, a ráfagas con culatín, el «subfusil»), la Thompson de Shanxi, el manojo de granadas contra los carros y el mortero de 82; la tanqueta CV-35, el Vickers de seis toneladas, el T-26, el caza Curtiss Hawk III, el bombardero Martin 139, el crucero Ning Hai, el Flak 18 de 37 mm y el cañón de montaña Bofors de 75. Sin carabina de dotación ni fusil con visor (el tirador lleva un Tipo 24 escogido) y sin vehículo ligero.
+  - China (Fuerza X, Birmania), entrenada y armada por Estados Unidos en Ramgarh: M1917 Enfield, carabina M1, Thompson, Bren, bazuca, M3A3 Stuart, M4A4 Sherman y P-40.
+  - Japón (1937-1938), porque el «japon» de serie es el de 1941-1945: Arisaka Tipo 38, ametralladoras Tipo 11 y Tipo 96, el subfusil Bergmann de la infantería de marina, la tanqueta Tipo 94, el carro Tipo 89, el A5M, el G3M y el crucero Izumo.
+- El sable dadao es el arma cuerpo a cuerpo de China. Cada ejército puede tener ahora la suya (el hueco «cuchillo» de su lista de armas en naciones.json); los que no la traen usan el cuchillo de siempre.
+- Seis mapas históricos: h_shanghai_sihang (el almacén Sihang, 1937), h_taierzhuang (1938), h_changsha (1941-1942, con nieve), h_yenangyaung (1942), h_hukawng (el valle de Hukawng, 1944) y h_myitkyina (1944). Ya son 54 batallas de la Segunda Guerra Mundial y 67 en total.
+- Dos operaciones: «Ocho años de resistencia» (Sihang, Taierzhuang y Changsha) y «La carretera de Birmania» (Yenangyaung, Hukawng y Myitkyina). Ya son veintitrés.
+- La campaña «Ocho años» (data/campanas/cn_resistencia.json, guion en herramientas/historia/campanas_china.json): seis misiones de 1937 a 1944 con cinco personajes chinos, en español, inglés y chino. Ya son doce campañas de la Segunda Guerra Mundial.
+- Sonidos de la nación, entre los 46 nuevos: el clamor de los soldados chinos y la corneta de carga, grabaciones reales CC0.
+
+### Física realista
+
+- Física propia, sin motor externo, determinista y la misma en el juego sin conexión y en el servidor dedicado. Datos en data/datos/armas.json y vehiculos.json, puestos por herramientas/datos_fisica.py (idempotente; hay que pasarla de nuevo después de las herramientas datos_*.py de los ejércitos).
+- Balas de verdad (juego/simulacion/balistica.py y armas_sim.py): ya no son rayos instantáneos. Vuelan con la velocidad de salida real de su arma, caen, frenan con el aire según el modelo G1 y se las lleva el viento. El daño baja con la energía que les queda.
+- El chasquido de la bala que pasa suena en su punto real: el de máximo acercamiento a tu cabeza. Chasquido si la bala es supersónica; silbido si es subsónica.
+- Penetración de materiales: los setos, la vegetación, la madera, las alambradas y la chapa se atraviesan perdiendo velocidad y daño; la piedra, el ladrillo, el hormigón, los sacos terreros, el terreno y el agua paran la bala.
+- Blindaje por caras (juego/simulacion/blindaje.py): frontal, lateral, trasero y techo, con su grosor y la inclinación de la plancha frontal. Un impacto muy inclinado o que no llega al grosor rebota sin daño, así que compensa flanquear. La penetración baja con la distancia (salvo las cargas huecas).
+- Subsistemas: un impacto que entra puede romper las orugas o las ruedas (inmovilizado), el motor (menos velocidad) o la torreta (gira más despacio). Lo repara el ingeniero; si nadie lo hace, la tripulación lo apaña sola en 35 a 60 segundos.
+- Las granadas rebotan según el suelo (más en piedra o metal, menos en barro o nieve) y después ruedan.
+- La onda expansiva de las explosiones grandes tumba y empuja hasta 2 metros; las granadas no tumban a nadie fuera de su radio.
+- Viento (juego/simulacion/clima.py): un viento por partida que depende del tiempo, cambia poco a poco y tiene rachas en tormenta. Mueve los paracaídas, el humo, las balas, los proyectiles de mortero, artillería y bombas, y los aviones y helicópteros.
+- Vehículos de tierra (juego/simulacion/vehiculos_fisica.py) con masa real y pendiente: cuesta arriba aceleran menos y cuesta abajo se embalan. El agarre depende del suelo y del barro; deprisa y girando derrapan un poco y se corrigen solos, sin vuelcos ni trompos. Los choques se reparten según la masa (el pesado empuja al ligero) y los baches y cráteres sacuden la suspensión.
+- Las bombas y los obuses hunden cráteres en tierra blanda, que sirven de cobertura.
+- La ayuda de puntería y los bots corrigen la caída y el adelanto (balistica.punto_de_mira): apuntan más alto de lejos, por delante del que corre y contra el viento.
+
+### Sonido 3D realista
+
+- Submenú nuevo en Opciones, Sonido y música, «Realismo del sonido 3D», con cada parte por separado: perfil de mezcla (táctico, realista o cintas de guerra), efecto Doppler, agudos que se pierden con la distancia, el oído que sigue la mira y el alabeo del avión, eco realista según el sitio (reverberación por recintos con fundido al cruzar una puerta), ecos de las paredes cercanas, eco grabado en lugares reales (convolución), cabina y blindaje, fuentes grandes y bocas de fuego que apuntan, oclusión según el material, ambientes en su sitio del mundo, fauna que se calla con los disparos, balas que pasan, explosiones por capas, detalles de las armas (cadencia exacta, últimas balas, cañón caliente, casquillos según el suelo) y de los vehículos, pasos en barro, roce de la ropa y cuerpo a tierra, conmoción y pitido en los oídos. Todo activado de fábrica salvo el pitido.
+- Ecos de las paredes cercanas (juego/audio/reflexiones.py): tus pasos, tus disparos, el chasquido del bastón (Alt+Q) y las voces de al lado vuelven desde las paredes a menos de 15 metros, según su material. Una puerta abierta es un hueco del que no vuelve nada.
+- Ambientes anclados (juego/audio/ambiente_mundo.py): el oleaje en la orilla de verdad, las hojas en las copas, el frente desde donde se combate y la lluvia según dónde estés.
+- La convolución está lista, pero el juego todavía no trae grabaciones de eco (respuestas al impulso, en data/sonidos/ir): hasta que lleguen se usa el eco calculado.
+- Seguimiento de cabeza con OpenTrack (juego/audio/seguimiento_cabeza.py), submenú «Seguimiento de cabeza (OpenTrack)»: salida «UDP over network», dirección 127.0.0.1 y puerto 4242, con una webcam o con auriculares con giróscopo. Gira solo el oído, nunca el arma. Desactivado de fábrica.
+- Modo escucha: mantener la tecla 6 quieto y agachado o tumbado baja el ambiente y el combate lejano y sube los pasos, las recargas y los roces cercanos. En el mando no tiene botón de fábrica: se pone en Opciones, Mando, Botones a pie.
+- Opciones, Mando, «Vibración del entorno»: el mando vibra con las balas que te rozan (más por su lado), los rebotes en tu blindaje, la onda expansiva, los baches y choques de tu vehículo, el traqueteo del avión antes de la pérdida y un temblor grave cuando un tanque enemigo está a menos de 50 metros. Activada de fábrica.
+- 46 sonidos nuevos con grabaciones reales CC0 de Freesound. Los de realismo los añade herramientas/sonidos_realismo.py, con un sonido de respaldo para cada uno: restallido y silbido de las balas, rebotes y penetraciones en el blindaje, casquillos y granadas según el suelo, cascotes, metralla, onda expansiva, suspensión, derrapes, motor que tose, munición que estalla, viento en el fuselaje, fauna, lluvia en el tejado, las hojas y el metal, olas, ropa, cuerpo a tierra, bípode, últimas balas del cargador y cañón caliente. Los otros tres son el clamor y la corneta chinos y una multitud en la orilla. El catálogo de serie tiene ya 382 sonidos. Créditos en data/sonidos/packs/real_cc0/CREDITOS.md.
+
 ### Motor
 
 - Escuadras de otro ejército dentro de un equipo: en la ficha del mapa o en el guion de la misión, equipos.X.aliados = [{"nacion": ..., "proporcion": 0.3}]. Esas escuadras llevan sus armas, sus nombres y rangos, su grito y, si las hay, sus voces. La escuadra del jugador es siempre de su ejército. El soldado guarda su nación (Soldado.nacion, «nac» en la instantánea) y Simulacion.nacion_de la da.
@@ -27,6 +65,8 @@ Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue
 - Voces de un ejército en su idioma, sea cual sea el del juego, en data/voces/nacionales/<nación>_<n>/ (para las voces en polaco que prepara la comunidad). Los mensajes de radio de un soldado usan su voz nacional si tiene esa frase.
 - Un vehículo con valor vacío en la ficha («tanque": "") ya no se pone, aunque el ejército lo tenga. El guion de una campaña puede cambiar los vehículos y los aliados de una sola misión («vehiculos» y «aliados»).
 - herramientas/crear_campanas.py conserva las traducciones de otros idiomas que ya estén en data/campanas (el chino) mientras el texto español no cambie.
+- La nieve se puede elegir como clima de una misión en el editor (editor/modelo.py, CLIMAS).
+- Los nidos de ametralladora, los jeeps y los antiaéreos de los bots ya no disparan a los carros: sus balas rebotarían (juego/ia/bots.py).
 
 ### Idiomas
 
@@ -36,6 +76,9 @@ Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue
 - Traducidos al inglés los nombres que entraron con la petición 3: rangos, personajes de campaña, zonas de los objetivos y «Bot {n}».
 - Inglés: «Cambiar de arma solo al quedarte sin munición» decía «only when out of ammunition»; ahora «automatically when you run out of ammunition».
 - herramientas/verificar_docs.py no mira los nombres de teclas de los manuales traducidos (que los escriben en su idioma), pero sí sus enlaces.
+- Correcciones del chino (petición de cambio 6 de gxmygm-stack): puntuación de la información de los mods y finales de las licencias.
+- Separadores traducibles (petición de cambio 7 de gxmygm-stack): los estados de los mods, los sufijos de época de las guerras y los separadores de los menús pasan por el catálogo.
+- herramientas/i18n.py recoge ahora las tablas GRUPOS y ERAS (las épocas) y las tarjetas de los mods (nombre, descripción, autor y licencia de cada mod.json, aunque el mod esté desactivado), que antes salían en español también en inglés.
 
 ### GitHub
 
@@ -44,6 +87,7 @@ Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue
 ### Pruebas
 
 - test_148_idiomas.py (el respaldo en inglés, los catálogos completos y que cada manual y LEEME tenga su traducción) y test_148_polonia.py (los ejércitos, las escuadras aliadas, la intercepción y los secretos que suenan).
+- test_149_fisica.py (balística, penetración, blindaje, subsistemas, granadas, onda expansiva, viento y vehículos), test_149_audio.py (el realismo del sonido 3D, los ecos, OpenTrack y el modo escucha) y test_149_china.py (los tres ejércitos, los mapas, las operaciones y la campaña).
 
 ## 1.4.7, 2026-12-12
 

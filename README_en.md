@@ -24,6 +24,7 @@ Frente Sonoro is an original game inspired by the scale of large combined-arms b
 - [What you will find](#what-you-will-find)
   - [Accessibility out of the box](#accessibility-out-of-the-box)
   - [Sound](#sound)
+  - [Realistic physics](#realistic-physics)
   - [Orientation without sight](#orientation-without-sight)
   - [Combat, wounds and platoon](#combat-wounds-and-platoon)
   - [Armies, weapons and vehicles](#armies-weapons-and-vehicles)
@@ -95,11 +96,18 @@ The interface is in Spanish by default; choose English in Options, General, Lang
 - Loudness measured like an action game (about -18 LUFS in combat), with master volume up to 400% and adjustable sound range.
 - Adjustable direction cues: sounds behind you are duller and sounds above a little higher, so front is not confused with back nor up with down.
 - Eight HRTF profiles (head types) to pick the one that best fits your ears: the default one, three computed by the project and four measured from the University of York's SADIE II database.
-- A real CC0 recordings pack by default, with the author and source of every file credited. There are 467 sounds in the catalogue and none is missing.
+- A real CC0 recordings pack by default, with the author and source of every file credited. The built-in catalogue has 382 sounds (46 new in 1.4.8) and none is missing.
 - Each weapon always sounds the same, so you can recognise it by ear, with an almost imperceptible change of pitch. If you prefer variety, turn on "Different takes on each shot".
 - Sound physics: sound travels at 343 m/s (a passing bullet is heard before the distant shot), occlusion, propagation through doors, breaches and corners, reverb by landscape, and distant gunfire and explosions.
 - A priority mix: critical sounds (grenades, passing bullets, damage) push the rest aside. A peak limiter and a voice cap keep it from turning into chaos.
 - Suppression you can feel: under heavy fire the sound dulls and you hear your breathing and heartbeat. It can be adjusted or turned off.
+- Realistic 3D sound (1.4.8), each part with its own checkbox in Options, Sound and music, "Realistic 3D sound": Doppler effect, high frequencies that fade with distance, the echo of each place, cockpit and armour, occlusion by material, ambient sounds anchored in the world, wildlife that falls silent with gunfire, layered explosions, exact rate of fire and three mix profiles. A passing bullet cracks right where it passes.
+- Echoes from nearby walls, like echolocation: your footsteps, your shots and the cane come back from the walls. Listening mode (the 6 key, still and crouched or prone) to hear nearby footsteps.
+- Head tracking with OpenTrack (output "UDP over network", 127.0.0.1, port 4242): with a webcam or headphones with a gyroscope, you turn your head and the sound turns with it.
+
+### Realistic physics
+
+Since 1.4.8 the game has its own physics, identical in the offline game and on the server. Bullets fly at their real speed, drop, slow down in the air and drift with the wind; they go through hedges and wood, but not stone. Tanks have armour by faces, with ricochets depending on the angle and damage to tracks, wheels, engine and turret. Grenades bounce according to the ground, the blast wave knocks you down and pushes you, and bombs open craters that serve as cover. The wind moves parachutes, smoke, bullets, shells and planes, and vehicles have mass, feel the slope and the mud and skid without ever rolling over. The aim assist and the bots correct for drop and lead.
 - Original orchestral music for each situation and era, mods included: 83 pieces generated with Google Flow Music from the project's own prompts, and more than 570 recorded voice lines in each language: radio, orders, battle cries, headquarters and campaign narration.
 
 ### Orientation without sight
@@ -124,19 +132,19 @@ The interface is in Spanish by default; choose English in Options, General, Lang
 
 ### Armies, weapons and vehicles
 
-- Eighteen real armies:
-  - Second World War: United States, Marine Corps, United Kingdom and Commonwealth, Soviet Union, Germany (and the 1939-1940 one), Japan, Italy and Poland in its three armies: the 1939 army, the Armed Forces in the West and the 1st Army in the East.
+- Twenty-one real armies:
+  - Second World War: United States, Marine Corps, United Kingdom and Commonwealth, Soviet Union, Germany (and the 1939-1940 one), Japan (and the 1937-1938 one), Italy, Poland in its three armies (the 1939 army, the Armed Forces in the West and the 1st Army in the East) and China in two: the 1937-1942 army and X Force in Burma.
   - Vietnam War: United States, South Vietnam, Australia and New Zealand, North Vietnam, the Viet Cong and the 1954 French Union.
-- 234 weapons and 178 vehicles, each with its own sound: from the M1 Garand, the Kar98k or the PPSh-41 to the M16 and the AK-47; from the Sherman, the Tiger and the T-34 to the Spitfire, the Stuka, the Huey, the Cobra and the Phantom.
+- 256 weapons and 197 vehicles, each with its own sound: from the M1 Garand, the Kar98k or the PPSh-41 to the M16 and the AK-47; from the Sherman, the Tiger and the T-34 to the Spitfire, the Stuka, the Huey, the Cobra and the Phantom.
 - Jeeps, armoured transports, tanks, fighters, bombers, landing craft, destroyers, aircraft carriers, transport and attack helicopters, jets with napalm, river patrol boats and fixed emplacements.
 - Viet Cong tunnels, traps and helicopters that land in any clearing make Vietnam a different war.
 
 ### Ways to play
 
-- **Campaigns:** eighteen narrated campaigns, with characters, medals and progress. Fifteen are from both sides of the Second World War and Vietnam, with 131 missions (five of them about Polish soldiers: from Westerplatte and No. 303 Squadron to Monte Cassino, Falaise and Berlin), and three are original stories.
-- **Historical battles:** 61 battles in real places, from Omaha Beach, Westerplatte, Stalingrad or Iwo Jima to Ia Drang, Khe Sanh or Dien Bien Phu. Choose a side and play.
-- **Operations:** twenty-one operations that chain historical battles, with continuity from one to the next and reinforcements.
-- **Conquest and team deathmatch**, on six standard maps and the 61 historical ones.
+- **Campaigns:** nineteen narrated campaigns, with characters, medals and progress. Sixteen are from both sides of the Second World War and Vietnam, with 137 missions (five of them about Polish soldiers: from Westerplatte and No. 303 Squadron to Monte Cassino, Falaise and Berlin; and "Eight Years", about Chinese soldiers, from Shanghai to Burma), and three are original stories.
+- **Historical battles:** 67 battles in real places, from Omaha Beach, Westerplatte, the Sihang Warehouse in Shanghai, Stalingrad or Iwo Jima to Ia Drang, Khe Sanh or Dien Bien Phu. Choose a side and play.
+- **Operations:** twenty-three operations that chain historical battles, with continuity from one to the next and reinforcements.
+- **Conquest and team deathmatch**, on six standard maps and the 67 historical ones.
 - **Custom quick match:** maps up to 4,000 metres, the army of each side, up to 64 soldiers per team, time of day, weather and vehicles.
 - **Single missions** with chained objectives (capture, defend, sabotage, rescue, infiltrate, hunt snipers...) and the ones you create.
 - **Co-op against bots** online: waves, missions, campaigns and operations.
@@ -208,6 +216,7 @@ These are the defaults; all of them can be changed in Options, Keys. The full li
 | Where am I | L; Shift + L describes the area |
 | Compass and cardinal turn | C; Control + C |
 | Scanner, directional scanner and cane | Q; Control + Q; Alt + Q |
+| Listening mode (still and crouched or prone) | 6, held down |
 | General, enemy and object radar | N; Control + N; Alt + N |
 | Route beacon and map explorer | B; F3 |
 | Health, flags, scoreboard and objective | H, O, M, K |
@@ -341,12 +350,15 @@ The build runs the tests again and also starts the compiled game in self-test mo
 
 - `herramientas\datos_segunda_guerra.py` and `datos_vietnam.py`: armies, weapons, vehicles and sound keys.
 - `herramientas\datos_polonia.py`: the three Polish armies and the Germany of 1939-1940. It only adds its own data; if `datos_segunda_guerra.py` is run again, run it afterwards.
-- `herramientas\crear_mapas_historicos.py`: the maps of the 61 historical battles.
+- `herramientas\datos_china.py`: the two Chinese armies and the Japan of 1937-1938, with the same rules as `datos_polonia.py`.
+- `herramientas\datos_fisica.py`: the realistic physics data (muzzle velocity, ballistic coefficient and penetration of the weapons; mass and armour by faces of the vehicles). It can be run as many times as needed; run it again after any of the armies' `datos_*.py`. With `--comprobar` it only says whether anything is missing.
+- `herramientas\crear_mapas_historicos.py`: the maps of the 67 historical battles.
 - `herramientas\crear_campanas.py [id] [--mod folder]`: campaigns from the scripts in `herramientas\historia` (see [docs/guia_guion_campanas.md](docs/guia_guion_campanas.md)).
 - `herramientas\crear_perfiles.py`: the player profiles.
 - `herramientas\generar_voces.py --motor <model> --idioma es,en [--solo keys] [--narrador] [--mod folder]`: recorded voices and narration.
 - `herramientas\generar_musica.py`, `generar_sonidos.py`, `coser_bucle.py`: music, synthetic sounds and loops.
 - `herramientas\crear_hrtf.py` and `convertir_sofa.py`: the project's own HRTF profiles and SOFA database conversion.
+- `herramientas\sonidos_realismo.py`: the keys of the realism sounds in the catalogue (bullets, ricochets, casings, debris, wildlife, rain...), each with a fallback sound. It only adds its own.
 - `herramientas\sonidos_cc0\`: the real-recordings pipeline. It searches Freesound for CC0 only and checks the licence. Then it cuts and normalises following recipes, writes the credits and verifies. The last step, `una_toma_por_arma.py`, keeps only takes from a single recording for each weapon. See its `LEEME_PROYECTO.txt`.
 - `herramientas\generar_teclas.py`: regenerates `data\docs\teclas.html` from the key registry.
 
@@ -413,7 +425,7 @@ These documents are written in Spanish.
 - Synthetic fallback sounds: physical modelling with the Extended Sound Generator, by the same author (MIT).
 - Default music: generated with Google Flow Music (Lyria models) from the project's own prompts and prepared with `herramientas/importar_musica.py`. The earlier procedurally composed versions can be recreated with `herramientas/generar_musica.py`.
 - Voices: Gradium's Phonon 40m multilingual model (CC BY-NC 4.0, non-commercial use).
-- Simplified Chinese translation: gxmygm-stack (community). Help with the English translation: sandon (audiogames.net forum). Ideas and history of the Polish soldiers: MichalBrajer123.
+- Simplified Chinese translation: gxmygm-stack (community). Help with the English translation: sandon (audiogames.net forum). Ideas and history of the Polish soldiers: MichalBrajer123. The idea of the Chinese army: piano777wzy.
 - Measured HRTFs: SADIE II database, University of York (Apache 2.0).
 - 3D audio: OpenAL Soft. Window and input: pygame-ce and SDL. Editor: wxPython.
 

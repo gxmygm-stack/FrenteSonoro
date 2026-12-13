@@ -19,6 +19,44 @@ All important changes to Sound Front are recorded here. The format follows the i
 - Wojtek the bear, of the 22nd Artillery Supply Company, is a Monte Cassino secret that you find by ear: he growls and snorts when you are near.
 - New sounds, real CC0 recordings from Freesound: the bear, an airfield alarm bell and the roar of Polish soldiers. Credits in data/sonidos/packs/real_cc0/CREDITOS.md.
 
+### The Chinese army (issue 5, idea by piano777wzy)
+
+- Three new armies (herramientas/datos_china.py, with the same rules as datos_polonia.py: it only adds its own data and can be run as many times as needed). The research notes are in adjuntos/investigacion_china/china.md.
+  - China (1937-1942), the National Revolutionary Army: Type 24 "Zhongzheng" and Hanyang 88 rifles, the ZB-26 light machine gun, the Type 24 machine gun, the Mauser C96 (pistol and, firing bursts with its stock, the "submachine gun"), the Shanxi Thompson, the bundle of grenades against tanks and the 82 mm mortar; the CV-35 tankette, the Vickers six-ton tank, the T-26, the Curtiss Hawk III fighter, the Martin 139 bomber, the cruiser Ning Hai, the 37 mm Flak 18 and the 75 mm Bofors mountain gun. No standard-issue carbine or scoped rifle (the marksman carries a hand-picked Type 24) and no light vehicle.
+  - China (X Force, Burma), trained and armed by the United States at Ramgarh: M1917 Enfield, M1 carbine, Thompson, Bren, bazooka, M3A3 Stuart, M4A4 Sherman and P-40.
+  - Japan (1937-1938), because the built-in "japon" is the one of 1941-1945: Arisaka Type 38, Type 11 and Type 96 machine guns, the naval infantry's Bergmann submachine gun, the Type 94 tankette, the Type 89 tank, the A5M, the G3M and the cruiser Izumo.
+- The dadao sword is China's melee weapon. Each army can now have its own (the "cuchillo" slot in its weapon list in naciones.json); those that do not bring one use the usual knife.
+- Six historical maps: h_shanghai_sihang (the Sihang Warehouse, 1937), h_taierzhuang (1938), h_changsha (1941-1942, with snow), h_yenangyaung (1942), h_hukawng (the Hukawng Valley, 1944) and h_myitkyina (1944). There are now 54 Second World War battles and 67 in total.
+- Two operations: "Eight Years of Resistance" (Sihang, Taierzhuang and Changsha) and "The Burma Road" (Yenangyaung, Hukawng and Myitkyina). There are now twenty-three.
+- The campaign "Eight Years" (data/campanas/cn_resistencia.json, script in herramientas/historia/campanas_china.json): six missions from 1937 to 1944 with five Chinese characters, in Spanish, English and Chinese. There are now twelve Second World War campaigns.
+- The nation's sounds, among the 46 new ones: the roar of Chinese soldiers and the charge bugle, real CC0 recordings.
+
+### Realistic physics
+
+- Our own physics, with no external engine, deterministic and identical in the offline game and on the dedicated server. Data in data/datos/armas.json and vehiculos.json, written by herramientas/datos_fisica.py (idempotent; it has to be run again after the armies' datos_*.py tools).
+- Real bullets (juego/simulacion/balistica.py and armas_sim.py): they are no longer instant rays. They fly at their weapon's real muzzle velocity, drop, slow down in the air following the G1 model and drift with the wind. Damage goes down with the energy they have left.
+- The crack of a passing bullet sounds at its real point: its closest approach to your head. A crack if the bullet is supersonic; a whistle if it is subsonic.
+- Material penetration: hedges, vegetation, wood, barbed wire and sheet metal are pierced with a loss of speed and damage; stone, brick, concrete, sandbags, the ground and water stop the bullet.
+- Armour by faces (juego/simulacion/blindaje.py): front, side, rear and roof, with their thickness and the slope of the front plate. A very oblique hit, or one that does not reach the thickness, ricochets without damage, so flanking pays off. Penetration goes down with distance (except for shaped charges).
+- Subsystems: a hit that gets through can break the tracks or the wheels (immobilised), the engine (less speed) or the turret (it turns more slowly). The engineer repairs it; if nobody does, the crew patches it up on their own in 35 to 60 seconds.
+- Grenades bounce according to the ground (more on stone or metal, less on mud or snow) and then roll.
+- The blast wave of large explosions knocks you down and pushes you up to 2 metres; grenades do not knock anyone down outside their radius.
+- Wind (juego/simulacion/clima.py): one wind per match that depends on the weather, changes slowly and gusts in storms. It moves parachutes, smoke, bullets, mortar, artillery and bomb shells, and planes and helicopters.
+- Ground vehicles (juego/simulacion/vehiculos_fisica.py) with real mass and slope: uphill they accelerate less and downhill they speed up. Grip depends on the ground and the mud; fast and turning they skid a little and correct themselves, without rolling over or spinning out. Collisions are shared out by mass (the heavy one pushes the light one) and bumps and craters jolt the suspension.
+- Bombs and shells dig craters in soft ground, which serve as cover.
+- The aim assist and the bots correct for drop and lead (balistica.punto_de_mira): they aim higher at long range, ahead of a running target and into the wind.
+
+### Realistic 3D sound
+
+- New submenu in Options, Sound and music, "Realistic 3D sound", with each part separately: mix profile (tactical, realistic or war tapes), Doppler effect, high frequencies that fade with distance, hearing that follows the sight and the plane's roll, realistic echo by location (reverb by room, with a crossfade when you go through a door), echoes from nearby walls, echo recorded in real places (convolution), cockpit and armour, large sources and muzzles that point, occlusion by material, ambient sounds anchored in the world, wildlife that falls silent with gunfire, passing bullets, layered explosions, weapon details (exact rate of fire, last rounds, hot barrel, casings by surface) and vehicle details, footsteps in mud, clothing rustle and going prone, concussion and ringing in the ears. Everything is on by default except the ringing.
+- Echoes from nearby walls (juego/audio/reflexiones.py): your footsteps, your shots, the click of the cane (Alt+Q) and the voices next to you come back from walls less than 15 metres away, according to their material. An open door is a gap from which nothing comes back.
+- Anchored ambiences (juego/audio/ambiente_mundo.py): the surf on the real shore, the leaves in the treetops, the front from where the fighting is and the rain depending on where you are.
+- Convolution is ready, but the game does not ship echo recordings yet (impulse responses, in data/sonidos/ir): until they arrive, the calculated echo is used.
+- Head tracking with OpenTrack (juego/audio/seguimiento_cabeza.py), submenu "Head tracking (OpenTrack)": output "UDP over network", address 127.0.0.1 and port 4242, with a webcam or headphones with a gyroscope. Only the hearing turns, never the weapon. Off by default.
+- Listening mode: holding the 6 key while still and crouched or prone lowers the ambience and distant combat and raises nearby footsteps, reloads and rustles. On the controller it has no default button: assign it in Options, Controller, Buttons on foot.
+- Options, Controller, "Environmental vibration": the controller vibrates with bullets that graze you (more on their side), ricochets off your armour, the blast wave, your vehicle's bumps and crashes, the plane's buffeting before a stall and a deep rumble when an enemy tank is less than 50 metres away. On by default.
+- 46 new sounds with real CC0 recordings from Freesound. The realism ones are added by herramientas/sonidos_realismo.py, each with a fallback sound: bullet crack and whistle, ricochets and penetrations on armour, casings and grenades by surface, falling debris, shrapnel, blast wave, suspension, skids, a coughing engine, ammunition cooking off, wind on the fuselage, wildlife, rain on the roof, the leaves and metal, waves, clothing, going prone, bipod, last rounds in the magazine and a hot barrel. The other three are the Chinese roar and bugle and a crowd on the shore. The built-in catalogue now has 382 sounds. Credits in data/sonidos/packs/real_cc0/CREDITOS.md.
+
 ### Engine
 
 - Squads from another army inside a team: in the map file or in the mission script, equipos.X.aliados = [{"nacion": ..., "proporcion": 0.3}]. Those squads carry their own weapons, names and ranks, battle cry and, if there are any, voices. The player's squad is always from their own army. The soldier keeps their nation (Soldado.nacion, "nac" in the snapshot) and Simulacion.nacion_de returns it.
@@ -27,6 +65,8 @@ All important changes to Sound Front are recorded here. The format follows the i
 - An army's voices in its own language, whatever the game's language, in data/voces/nacionales/<nation>_<n>/ (for the Polish voices the community is preparing). A soldier's radio messages use their national voice if it has that phrase.
 - A vehicle with an empty value in the map file ("tanque": "") is no longer placed, even if the army has one. A campaign script can change the vehicles and the allies of a single mission ("vehiculos" and "aliados").
 - herramientas/crear_campanas.py keeps the translations into other languages already in data/campanas (Chinese) as long as the Spanish text does not change.
+- Snow can be chosen as a mission's weather in the editor (editor/modelo.py, CLIMAS).
+- The bots' machine-gun nests, jeeps and anti-aircraft guns no longer fire at tanks: their bullets would ricochet (juego/ia/bots.py).
 
 ### Languages
 
@@ -36,6 +76,9 @@ All important changes to Sound Front are recorded here. The format follows the i
 - Translated into English the names that came in with pull request 3: ranks, campaign characters, objective zones and "Bot {n}".
 - English: "Switch weapon only when out of ammunition" said "only when out of ammunition"; it now says "automatically when you run out of ammunition".
 - herramientas/verificar_docs.py does not check the key names in the translated manuals (which write them in their own language), but it does check their links.
+- Chinese corrections (pull request 6 by gxmygm-stack): punctuation of the mod information and licence endings.
+- Translatable separators (pull request 7 by gxmygm-stack): the mod states, the war-era suffixes and the menu separators go through the catalogue.
+- herramientas/i18n.py now collects the GRUPOS and ERAS tables (the eras) and the mod cards (name, description, author and licence of each mod.json, even if the mod is disabled), which used to come out in Spanish in English too.
 
 ### GitHub
 
@@ -44,6 +87,7 @@ All important changes to Sound Front are recorded here. The format follows the i
 ### Tests
 
 - test_148_idiomas.py (the English fallback, the complete catalogues and that every manual and LEEME has its translation) and test_148_polonia.py (the armies, the allied squads, the interception and the secrets that make sound).
+- test_149_fisica.py (ballistics, penetration, armour, subsystems, grenades, blast wave, wind and vehicles), test_149_audio.py (3D sound realism, the echoes, OpenTrack and listening mode) and test_149_china.py (the three armies, the maps, the operations and the campaign).
 
 ## 1.4.7, 2026-12-12
 

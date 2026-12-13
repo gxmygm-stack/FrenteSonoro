@@ -34,7 +34,7 @@ NO_COPIAR = {"config", "logs", "temp", "partidas", "informes_fallo", "servidor",
 VACIAS = {"mapas_usuario", "misiones_usuario", "config", "logs"}
 LEGIBLES: set = set()        # todo va protegido, también los mods de ejemplo (el editor los abre y los muestra)
 
-SUELTOS = ["README.md", "LEEME.txt", "LICENSE", "LICENCIA_CONTENIDOS.txt", "LICENCIAS.md", "LICENSES_en.md", "CHANGELOG.md"]
+SUELTOS = ["README.md", "LEEME.txt", "LICENSE", "LICENCIA_CONTENIDOS.txt", "LICENCIAS.md", "LICENSES_en.md", "LICENSES_zh.md", "CHANGELOG.md"]
 
 
 def paso(texto):

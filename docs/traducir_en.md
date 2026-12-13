@@ -1,6 +1,6 @@
 # Translating Sound Front
 
-Sound Front is written in Spanish: the Spanish text is both the source text and the translation key. Each language has a JSON catalogue with the translation of each text. Anything not translated appears in Spanish, so a partial translation never breaks the game.
+Sound Front is written in Spanish: the Spanish text is both the source text and the translation key. Each language has a JSON catalogue with the translation of each text. Anything not translated appears in English (and, if it is not in English either, in Spanish), so a partial translation never breaks the game.
 
 ## How it works in the code
 
@@ -47,8 +47,8 @@ From the source code you work with the `.json` files. In the compiled game they 
 
 ## What the tool collects
 
-- In the code of `juego/` and `editor/`: the text arguments of `tr(...)`, `trf(...)`, `es(...)` and `_(...)`, and the texts of each module's fixed tables (`AVISOS`, `RADIO`, `ORDENES`, `DIRECCIONES`, `ELEVACIONES`, `BIOMAS`, `PUNTOS`, `NOMBRE_OBSTACULO`, `NOMBRES_BANDERAS`, `NOMBRES_PUEBLOS`, `TIPOS_EDIFICIO`, `ADJETIVOS`, `NOMBRES`, `CLASES_OBJETIVO`, `NOMBRE_EQUIPO`, `CONTEXTOS`, `PLANTILLAS` and `SI_NO`). Strings that look like internal keys (only lower case letters, numbers and underscores) are not collected.
-- In the data: `data/datos/armas.json`, `clases.json` and `vehiculos.json` (name, description and seats), `naciones.json` (name, army, demonym and description), `perfiles.json` (name and description of profiles and add-ons), `data/mapas/*.json` (name, description and teams; the place names of flags and towns are toponyms and are not translated), `data/misiones/*.json` (name and briefing) and `data/sonidos/catalogo.json` (description and group).
+- In the code of `juego/` and `editor/`: the text arguments of `tr(...)`, `trf(...)`, `es(...)` and `_(...)`, and the texts of each module's fixed tables (`AVISOS`, `RADIO`, `ORDENES`, `DIRECCIONES`, `ELEVACIONES`, `BIOMAS`, `PUNTOS`, `NOMBRE_OBSTACULO`, `NOMBRES_BANDERAS`, `NOMBRES_PUEBLOS`, `TIPOS_EDIFICIO`, `ADJETIVOS`, `NOMBRES`, `CLASES_OBJETIVO`, `NOMBRE_EQUIPO`, `CONTEXTOS`, `PLANTILLAS`, `SI_NO`, `PAISAJES` and, since 1.4.8, `GRUPOS` and `ERAS`, with the eras of the wars). Strings that look like internal keys (only lower case letters, numbers and underscores) are not collected.
+- In the data: `data/datos/armas.json`, `clases.json` and `vehiculos.json` (name, description and seats), `naciones.json` (name, army, demonym and description), `perfiles.json` (name and description of profiles and add-ons), `data/mapas/*.json` (name, description and teams, and since 1.4.7 the names of flags, towns, secrets and zones), `data/misiones/*.json` (name, briefing and objectives), `data/operaciones/*.json`, the characters, flags and objectives of `data/campanas`, `comandante.json`, `progresion.json`, `guerra.json` and `glosario.json`, each mod's card (`data/mods/*/mod.json`: name, description, author and licence, even if the mod is disabled; since 1.4.8, before that they came out in Spanish in English too), each sound pack's card (`pack.json`) and `data/sonidos/catalogo.json` (description and group).
 
 If you add a new table with visible texts, add its name to `TABLAS` in `herramientas/i18n.py`, or mark each text with `es(...)`.
 
@@ -63,4 +63,4 @@ If you add a new table with visible texts, add its name to `TABLAS` in `herramie
 ## Current status
 
 - Spanish: source language, complete.
-- English (`en`): interface fully translated (catalogue, data, voice lines in `frases.json`). `herramientas/recorrer_pantallas.py --idioma en` goes through every screen in English without errors. The user documentation is still only in Spanish. Every time texts are added to the code, you have to extract again, translate what is new and check.
+- English (`en`): interface fully translated (catalogue, data, voice lines in `frases.json`). `herramientas/recorrer_pantallas.py --idioma en` goes through every screen in English without errors. The user documentation is fully translated. Every time texts are added to the code, you have to extract again, translate what is new and check.

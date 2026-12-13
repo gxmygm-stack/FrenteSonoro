@@ -37,7 +37,7 @@ GRUPOS = {
 			("Equipo de clase, cuchillo y granadas", ["granada", "herramienta", "cuchillo"]),
 			("Baliza de ruta a pie", ["encarar_tramo"]),
 			("Heridas", ["vendar"]),
-			("Orientación a pie", ["baston"]),
+			("Orientación a pie", ["baston", "escuchar"]),
 			("Logística y equipo sonoro", ["punto_reunion", "construir", "bengala", "detector_minas"])],
 	"general": [("Girar y apuntar", ["girar_izq", "girar_der", "mira_arriba", "mira_abajo"]),
 				("Combate", ["disparar", "recargar", "arma_1", "arma_2", "arma_3", "arma_4", "arma_5", "arma_sig"]),

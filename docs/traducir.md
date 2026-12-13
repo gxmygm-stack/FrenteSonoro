@@ -1,6 +1,6 @@
 # Traducir Frente Sonoro
 
-Frente Sonoro está escrito en español: el texto en español es a la vez el texto de origen y la clave de traducción. Cada idioma tiene un catálogo JSON con la traducción de cada texto. Lo que no está traducido sale en español, así que una traducción a medias nunca rompe el juego.
+Frente Sonoro está escrito en español: el texto en español es a la vez el texto de origen y la clave de traducción. Cada idioma tiene un catálogo JSON con la traducción de cada texto. Lo que no está traducido sale en inglés (y, si tampoco está en inglés, en español), así que una traducción a medias nunca rompe el juego.
 
 ## Cómo funciona en el código
 
@@ -47,8 +47,8 @@ Desde el código fuente se trabaja con los `.json`. En el juego compilado están
 
 ## Qué recoge la herramienta
 
-- En el código de `juego/` y `editor/`: los argumentos de texto de `tr(...)`, `trf(...)`, `es(...)` y `_(...)`, y los textos de las tablas fijas de cada módulo (`AVISOS`, `RADIO`, `ORDENES`, `DIRECCIONES`, `ELEVACIONES`, `BIOMAS`, `PUNTOS`, `NOMBRE_OBSTACULO`, `NOMBRES_BANDERAS`, `NOMBRES_PUEBLOS`, `TIPOS_EDIFICIO`, `ADJETIVOS`, `NOMBRES`, `CLASES_OBJETIVO`, `NOMBRE_EQUIPO`, `CONTEXTOS`, `PLANTILLAS` y `SI_NO`). Las cadenas que parecen claves internas (solo minúsculas, números y guiones bajos) no se recogen.
-- En los datos: `data/datos/armas.json`, `clases.json` y `vehiculos.json` (nombre, descripción y asientos), `naciones.json` (nombre, ejército, gentilicio y descripción), `perfiles.json` (nombre y descripción de los perfiles y de los complementos), `data/mapas/*.json` (nombre, descripción y equipos; los nombres de lugar de las banderas y los pueblos son topónimos y no se traducen), `data/misiones/*.json` (nombre y briefing) y `data/sonidos/catalogo.json` (descripción y grupo).
+- En el código de `juego/` y `editor/`: los argumentos de texto de `tr(...)`, `trf(...)`, `es(...)` y `_(...)`, y los textos de las tablas fijas de cada módulo (`AVISOS`, `RADIO`, `ORDENES`, `DIRECCIONES`, `ELEVACIONES`, `BIOMAS`, `PUNTOS`, `NOMBRE_OBSTACULO`, `NOMBRES_BANDERAS`, `NOMBRES_PUEBLOS`, `TIPOS_EDIFICIO`, `ADJETIVOS`, `NOMBRES`, `CLASES_OBJETIVO`, `NOMBRE_EQUIPO`, `CONTEXTOS`, `PLANTILLAS`, `SI_NO`, `PAISAJES` y, desde la 1.4.8, `GRUPOS` y `ERAS`, con las épocas de las guerras). Las cadenas que parecen claves internas (solo minúsculas, números y guiones bajos) no se recogen.
+- En los datos: `data/datos/armas.json`, `clases.json` y `vehiculos.json` (nombre, descripción y asientos), `naciones.json` (nombre, ejército, gentilicio y descripción), `perfiles.json` (nombre y descripción de los perfiles y de los complementos), `data/mapas/*.json` (nombre, descripción y equipos, y desde la 1.4.7 los nombres de las banderas, los pueblos, los secretos y las zonas), `data/misiones/*.json` (nombre, briefing y objetivos), `data/operaciones/*.json`, los personajes, banderas y objetivos de `data/campanas`, `comandante.json`, `progresion.json`, `guerra.json` y `glosario.json`, la tarjeta de cada mod (`data/mods/*/mod.json`: nombre, descripción, autor y licencia, aunque el mod esté desactivado; desde la 1.4.8, antes salían en español también en inglés), la de cada pack de sonidos (`pack.json`) y `data/sonidos/catalogo.json` (descripción y grupo).
 
 Si añades una tabla nueva con textos visibles, añade su nombre a `TABLAS` en `herramientas/i18n.py`, o marca cada texto con `es(...)`.
 
@@ -63,4 +63,4 @@ Si añades una tabla nueva con textos visibles, añade su nombre a `TABLAS` en `
 ## Estado actual
 
 - Español: idioma de origen, completo.
-- Inglés (`en`): interfaz traducida por completo (catálogo, datos, frases de las voces en `frases.json`). `herramientas/recorrer_pantallas.py --idioma en` recorre todas las pantallas en inglés sin errores. La documentación de usuario sigue solo en español. Cada vez que se añaden textos al código hay que volver a extraer, traducir lo nuevo y comprobar.
+- Inglés (`en`): interfaz traducida por completo (catálogo, datos, frases de las voces en `frases.json`). `herramientas/recorrer_pantallas.py --idioma en` recorre todas las pantallas en inglés sin errores. La documentación de usuario está traducida entera. Cada vez que se añaden textos al código hay que volver a extraer, traducir lo nuevo y comprobar.

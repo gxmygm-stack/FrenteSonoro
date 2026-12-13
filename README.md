@@ -25,6 +25,7 @@ Frente Sonoro es un juego original inspirado en la amplitud de las grandes batal
 - [Lo que vas a encontrar](#lo-que-vas-a-encontrar)
   - [Accesibilidad de serie](#accesibilidad-de-serie)
   - [Sonido](#sonido)
+  - [Física realista](#física-realista)
   - [Orientación sin vista](#orientación-sin-vista)
   - [Combate, heridas y pelotón](#combate-heridas-y-pelotón)
   - [Ejércitos, armas y vehículos](#ejércitos-armas-y-vehículos)
@@ -94,11 +95,18 @@ No hay instalación: tus opciones, perfiles y partidas se guardan en la carpeta 
 - Volumen medido como el de un juego de acción (unos -18 LUFS en combate), con volumen general hasta el 400 % y alcance del sonido ajustable.
 - Realces de dirección ajustables: lo de detrás suena más apagado y lo de arriba algo más agudo, para no confundir delante con detrás ni arriba con abajo.
 - Ocho perfiles HRTF (tipos de cabeza) para elegir el que mejor encaje con tus oídos: el de serie, tres calculados por el proyecto y cuatro medidos de la base SADIE II de la Universidad de York.
-- Pack de grabaciones reales CC0 de serie, con el autor y el origen de cada archivo acreditados. Son 467 sonidos en el catálogo y no falta ninguno.
+- Pack de grabaciones reales CC0 de serie, con el autor y el origen de cada archivo acreditados. El catálogo de serie tiene 382 sonidos (46 nuevos en la 1.4.8) y no falta ninguno.
 - Cada arma suena siempre igual, para que la reconozcas por el oído, con una variación de tono casi imperceptible. Quien prefiera variedad puede activar «Tomas distintas en cada disparo».
 - Física del sonido: el sonido viaja a 343 m/s (la bala que pasa se oye antes que el disparo lejano), oclusión, propagación por puertas, brechas y esquinas, reverberación por paisaje, y disparos y explosiones lejanos.
 - Mezcla con prioridades: lo crítico (granadas, balas que pasan, daño) aparta lo demás. Hay limitador de picos y un tope de voces para que nunca sea un caos.
 - Supresión que se siente: bajo fuego intenso el sonido se apaga, se oyen la respiración y el latido. Se puede ajustar o quitar.
+- Sonido 3D realista (1.4.8), cada parte con su casilla en Opciones, Sonido y música, «Realismo del sonido 3D»: efecto Doppler, agudos que se pierden con la distancia, eco de cada sitio, cabina y blindaje, oclusión según el material, ambientes en su sitio del mundo, fauna que se calla con los disparos, explosiones por capas, cadencia exacta de las armas y tres perfiles de mezcla. La bala que pasa da su chasquido justo por donde pasa.
+- Ecos de las paredes cercanas, como la ecolocalización: tus pasos, tus disparos y el bastón vuelven desde las paredes. Modo escucha (tecla 6, quieto y agachado o tumbado) para oír los pasos cercanos.
+- Seguimiento de cabeza con OpenTrack (salida «UDP over network», 127.0.0.1, puerto 4242): con una webcam o unos auriculares con giróscopo, giras la cabeza y el sonido gira con ella.
+
+### Física realista
+
+Desde la 1.4.8 el juego tiene su propia física, la misma en el juego sin conexión y en el servidor. Las balas vuelan con su velocidad real, caen, frenan con el aire y se las lleva el viento; atraviesan setos y madera, pero no la piedra. Los carros tienen blindaje por caras, con rebotes según el ángulo y averías de orugas, ruedas, motor y torreta. Las granadas rebotan según el suelo, la onda expansiva tumba y empuja, y las bombas abren cráteres que sirven de cobertura. El viento mueve paracaídas, humo, balas, obuses y aviones, y los vehículos tienen masa, sienten la pendiente y el barro y derrapan sin volcar nunca. La ayuda de puntería y los bots corrigen la caída y el adelanto.
 - Música orquestal propia para cada situación y cada época, también en los mods: 83 piezas generadas con Google Flow Music a partir de los prompts del proyecto, y más de 570 frases de voz grabadas en cada idioma: radio, órdenes, gritos de combate, cuartel general y narración de campañas.
 
 ### Orientación sin vista
@@ -123,19 +131,19 @@ No hay instalación: tus opciones, perfiles y partidas se guardan en la carpeta 
 
 ### Ejércitos, armas y vehículos
 
-- Dieciocho ejércitos reales:
-  - Segunda Guerra Mundial: Estados Unidos, Cuerpo de Marines, Reino Unido y Commonwealth, Unión Soviética, Alemania (y la de 1939-1940), Japón, Italia y Polonia en sus tres ejércitos: el de 1939, las Fuerzas Armadas en Occidente y el 1.er Ejército del Este.
+- Veintiún ejércitos reales:
+  - Segunda Guerra Mundial: Estados Unidos, Cuerpo de Marines, Reino Unido y Commonwealth, Unión Soviética, Alemania (y la de 1939-1940), Japón (y el de 1937-1938), Italia, Polonia en sus tres ejércitos (el de 1939, las Fuerzas Armadas en Occidente y el 1.er Ejército del Este) y China en dos: la de 1937-1942 y la Fuerza X de Birmania.
   - Guerra de Vietnam: Estados Unidos, Vietnam del Sur, Australia y Nueva Zelanda, Vietnam del Norte, Viet Cong y la Unión Francesa de 1954.
-- 234 armas y 178 vehículos, cada uno con su sonido: del M1 Garand, el Kar98k o el PPSh-41 al M16 y el AK-47; del Sherman, el Tiger y el T-34 al Spitfire, el Stuka, el Huey, el Cobra y el Phantom.
+- 256 armas y 197 vehículos, cada uno con su sonido: del M1 Garand, el Kar98k o el PPSh-41 al M16 y el AK-47; del Sherman, el Tiger y el T-34 al Spitfire, el Stuka, el Huey, el Cobra y el Phantom.
 - Jeeps, transportes blindados, tanques, cazas, bombarderos, lanchas de desembarco, destructores, portaaviones, helicópteros de transporte y de ataque, reactores con napalm, patrulleras fluviales y emplazamientos fijos.
 - Los túneles del Viet Cong, las trampas y los helicópteros que aterrizan en cualquier claro hacen de Vietnam una guerra distinta.
 
 ### Formas de jugar
 
-- **Campañas:** dieciocho campañas narradas, con personajes, medallas y progreso. Quince son de los dos bandos de la Segunda Guerra Mundial y de Vietnam, con 131 misiones (cinco de ellas, de los soldados polacos: de Westerplatte y el escuadrón 303 a Monte Cassino, Falaise y Berlín), y tres son historias originales.
-- **Batallas históricas:** 61 batallas en lugares reales, de la Playa de Omaha, Westerplatte, Stalingrado o Iwo Jima a Ia Drang, Khe Sanh o Dien Bien Phu. Eliges bando y juegas.
-- **Operaciones:** veintiuna operaciones que encadenan batallas históricas, con continuidad entre una y otra y refuerzos.
-- **Conquista y combate por equipos**, en seis mapas de serie y en los 61 históricos.
+- **Campañas:** diecinueve campañas narradas, con personajes, medallas y progreso. Dieciséis son de los dos bandos de la Segunda Guerra Mundial y de Vietnam, con 137 misiones (cinco de ellas, de los soldados polacos: de Westerplatte y el escuadrón 303 a Monte Cassino, Falaise y Berlín; y «Ocho años», de los soldados chinos, de Shanghái a Birmania), y tres son historias originales.
+- **Batallas históricas:** 67 batallas en lugares reales, de la Playa de Omaha, Westerplatte, el almacén Sihang de Shanghái, Stalingrado o Iwo Jima a Ia Drang, Khe Sanh o Dien Bien Phu. Eliges bando y juegas.
+- **Operaciones:** veintitrés operaciones que encadenan batallas históricas, con continuidad entre una y otra y refuerzos.
+- **Conquista y combate por equipos**, en seis mapas de serie y en los 67 históricos.
 - **Partida rápida a medida:** mapa de hasta 4.000 metros, ejército de cada bando, hasta 64 soldados por equipo, hora, tiempo y vehículos.
 - **Misiones sueltas** con objetivos encadenados (capturar, defender, sabotear, rescatar, infiltrarse, cazar francotiradores...) y las que crees tú.
 - **Cooperativo contra bots** en red: oleadas, misiones, campañas y operaciones.
@@ -207,6 +215,7 @@ Estas son las de fábrica; todas se cambian en Opciones, Teclas. La lista comple
 | Dónde estoy | L; Mayúsculas + L describe la zona |
 | Brújula y giro cardinal | C; Control + C |
 | Escáner, escáner direccional y bastón | Q; Control + Q; Alt + Q |
+| Modo escucha (quieto y agachado o tumbado) | 6, mantenida |
 | Radar general, de enemigos y de objetos | N; Control + N; Alt + N |
 | Baliza de ruta y explorador del mapa | B; F3 |
 | Vida, banderas, marcador y objetivo | H, O, M, K |
@@ -338,12 +347,15 @@ La compilación vuelve a pasar las pruebas y además arranca el juego compilado 
 
 - `herramientas\datos_segunda_guerra.py` y `datos_vietnam.py`: ejércitos, armas, vehículos y claves de sonido.
 - `herramientas\datos_polonia.py`: los tres ejércitos polacos y la Alemania de 1939-1940. Solo añade lo suyo; si se vuelve a ejecutar `datos_segunda_guerra.py`, hay que ejecutarlo después.
-- `herramientas\crear_mapas_historicos.py`: los mapas de las 61 batallas históricas.
+- `herramientas\datos_china.py`: los dos ejércitos chinos y el Japón de 1937-1938, con las mismas reglas que `datos_polonia.py`.
+- `herramientas\datos_fisica.py`: los datos de la física realista (velocidad de salida, coeficiente balístico y penetración de las armas; masa y blindaje por caras de los vehículos). Se puede pasar las veces que haga falta; hay que pasarla de nuevo después de cualquier `datos_*.py` de ejércitos. Con `--comprobar` solo dice si falta algo.
+- `herramientas\crear_mapas_historicos.py`: los mapas de las 67 batallas históricas.
 - `herramientas\crear_campanas.py [id] [--mod carpeta]`: campañas a partir de los guiones de `herramientas\historia` (ver [docs/guia_guion_campanas.md](docs/guia_guion_campanas.md)).
 - `herramientas\crear_perfiles.py`: los perfiles de jugador.
 - `herramientas\generar_voces.py --motor <modelo> --idioma es,en [--solo claves] [--narrador] [--mod carpeta]`: voces grabadas y narración.
 - `herramientas\generar_musica.py`, `generar_sonidos.py`, `coser_bucle.py`: música, sonidos sintéticos y bucles.
 - `herramientas\crear_hrtf.py` y `convertir_sofa.py`: perfiles HRTF propios y conversión de bases SOFA.
+- `herramientas\sonidos_realismo.py`: las claves de los sonidos de realismo en el catálogo (balas, rebotes, casquillos, cascotes, fauna, lluvia...), cada una con un sonido de respaldo. Solo añade lo suyo.
 - `herramientas\sonidos_cc0\`: cadena de las grabaciones reales. Busca en Freesound solo CC0 y comprueba la licencia. Después recorta y normaliza según recetas, escribe los créditos y verifica. El último paso, `una_toma_por_arma.py`, deja en cada arma solo las tomas de una misma grabación. Ver su `LEEME_PROYECTO.txt`.
 - `herramientas\generar_teclas.py`: regenera `data\docs\teclas.html` desde el registro de teclas.
 
@@ -408,7 +420,7 @@ Lee [CONTRIBUTING.md](CONTRIBUTING.md). Las colaboraciones con código se agrade
 - Sonidos sintéticos de respaldo: modelado físico con el Generador de Sonidos Extendidos, del mismo autor (MIT).
 - Música de serie: generada con Google Flow Music (modelos Lyria) a partir de los prompts del proyecto (`adjuntos/musica/PROMPTS_MUSICA.md`) y preparada con `herramientas/importar_musica.py`. Las versiones anteriores, compuestas por procedimiento, se pueden recrear con `herramientas/generar_musica.py`.
 - Voces: modelo Phonon 40m multilingual de Gradium (CC BY-NC 4.0, uso no comercial).
-- Traducción al chino simplificado: gxmygm-stack (comunidad). Ayuda con la traducción al inglés: sandon (foro de audiogames.net). Ideas e historia de los soldados polacos: MichalBrajer123.
+- Traducción al chino simplificado: gxmygm-stack (comunidad). Ayuda con la traducción al inglés: sandon (foro de audiogames.net). Ideas e historia de los soldados polacos: MichalBrajer123. La idea del ejército chino: piano777wzy.
 - HRTF medidos: base SADIE II, Universidad de York (Apache 2.0).
 - Audio 3D: OpenAL Soft. Ventana y entrada: pygame-ce y SDL. Editor: wxPython.
 

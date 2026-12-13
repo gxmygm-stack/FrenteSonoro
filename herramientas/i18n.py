@@ -219,6 +219,11 @@ def de_los_datos() -> dict[str, str]:
 		for eq in (fm.get("equipos") or {}).values():
 			if isinstance(eq, dict) and isinstance(eq.get("nombre"), str) and eq["nombre"].strip():
 				textos.setdefault(eq["nombre"], f"misiones/{r.name}")
+	for r in sorted((data / "mods").glob("*/mod.json")) if (data / "mods").is_dir() else []:   # 1.4.8: la tarjeta del mod se
+		f = leer_json(r)                                                                       # lee aunque esté desactivado
+		for c in ("nombre", "descripcion", "autor", "licencia"):
+			if isinstance(f.get(c), str) and f[c].strip():
+				textos.setdefault(f[c], f"mods/{r.parent.name}")
 	for r in sorted((data / "sonidos" / "packs").glob("*/pack.json")):      # 1.4.8: los packs se listan traducidos en Opciones
 		f = leer_json(r)
 		for c in ("nombre", "autor", "descripcion", "licencia"):
