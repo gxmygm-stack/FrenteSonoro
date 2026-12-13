@@ -4973,6 +4973,9 @@
     "CC BY 4.0 (textos, datos, sonidos y música generados para este mod)": "CC BY 4.0（为本模组生成的文本、数据、音效和音乐）",
     "CC BY 4.0 (datos, textos, sonidos y música generados para este mod). Las voces que se generen con el modelo Phonon: CC BY-NC 4.0.": "CC BY 4.0（为本模组生成的数据、文本、音效和音乐）。用Phonon模型生成的语音：CC BY-NC 4.0。",
     "CC BY 4.0. Sonidos y música generados con las herramientas del proyecto (Generador de Sonidos Extendidos y generar_musica.py), con la misma licencia.": "CC BY 4.0。音效和音乐用项目工具（扩展声音生成器和 generar_musica.py）生成，采用同一许可证。",
-    "Pack: obra derivada de grabaciones CC0, publicada como CC0. Música, sonidos generados, textos y misiones: CC BY 4.0.": "音效包：基于CC0录音的衍生作品，以CC0发布。音乐、生成音效、文本和任务：CC BY 4.0。"
+    "Pack: obra derivada de grabaciones CC0, publicada como CC0. Música, sonidos generados, textos y misiones: CC BY 4.0.": "音效包：基于CC0录音的衍生作品，以CC0发布。音乐、生成音效、文本和任务：CC BY 4.0。",
+    "Grabaciones de archivo": "档案录音",
+    "Las grabaciones reales del juego como si salieran de un noticiario de los años cuarenta: banda estrecha, un poco de saturación de válvula y el siseo y el crujido de la película. Lo que falta suena con los sonidos de serie.": "把游戏中的真实录音做成四十年代新闻片的效果：频带狭窄、少量电子管过载，以及胶片的嘶嘶声和爆裂声。缺少的部分用内置音效播放。",
+    "CC0 1.0 (obra derivada de grabaciones CC0; ver CREDITOS.md)": "CC0 1.0（基于CC0录音的衍生作品；见 CREDITOS.md）"
   }
 }
