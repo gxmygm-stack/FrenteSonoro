@@ -129,6 +129,7 @@ Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue
 - test_148_idiomas.py (el respaldo en inglés, los catálogos completos y que cada manual y LEEME tenga su traducción) y test_148_polonia.py (los ejércitos, las escuadras aliadas, la intercepción y los secretos que suenan).
 - test_149_fisica.py (balística, penetración, blindaje, subsistemas, granadas, onda expansiva, viento y vehículos), test_149_audio.py (el realismo del sonido 3D, los ecos, OpenTrack y el modo escucha) y test_149_china.py (los tres ejércitos, los mapas, las operaciones y la campaña).
 - test_149_ajustes_rapidos.py (la ecualización rápida e igual que antes, la carga en segundo plano con sus avisos y que ningún sonido se quede sin búfer) y test_149_foro.py (las minas antipersona del ingeniero, la opción del tabulador y las estadísticas).
+- compilar.py borra después de las autopruebas todo lo que la compilación nunca copia (las autopruebas dejaban tres repeticiones de partida en data/repeticiones) y se para si queda algún archivo personal o de las pruebas antes de crear el ZIP (comprobar_limpio).
 
 ## 1.4.7, 2026-12-12
 

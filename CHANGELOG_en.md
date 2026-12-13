@@ -129,6 +129,7 @@ All important changes to Sound Front are recorded here. The format follows the i
 - test_148_idiomas.py (the English fallback, the complete catalogues and that every manual and LEEME has its translation) and test_148_polonia.py (the armies, the allied squads, the interception and the secrets that make sound).
 - test_149_fisica.py (ballistics, penetration, armour, subsystems, grenades, blast wave, wind and vehicles), test_149_audio.py (3D sound realism, the echoes, OpenTrack and listening mode) and test_149_china.py (the three armies, the maps, the operations and the campaign).
 - test_149_ajustes_rapidos.py (the fast equalization, the same as before, the background loading with its messages and that no sound is left without a buffer) and test_149_foro.py (the engineer's anti-personnel mines, the Tab option and the statistics).
+- compilar.py deletes after the self-tests everything the build never copies (the self-tests left three match replays in data/repeticiones) and stops if any personal or test file is left before creating the ZIP (comprobar_limpio).
 
 ## 1.4.7, 2026-12-12
 

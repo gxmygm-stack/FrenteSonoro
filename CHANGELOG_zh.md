@@ -129,6 +129,7 @@
 - `test_148_idiomas.py`（英语回退、完整目录，以及每份手册和 LEEME 都有译本）和 `test_148_polonia.py`（军队、盟军小队、空中拦截和会发声的秘密）。
 - `test_149_fisica.py`（弹道、穿透、装甲、子系统、手榴弹、冲击波、风和载具）、`test_149_audio.py`（3D声音真实感、回声、OpenTrack 和聆听模式）和 `test_149_china.py`（三支军队、地图、行动和战役）。
 - `test_149_ajustes_rapidos.py`（快速且与之前相同的均衡、带提示的后台加载，以及没有任何声音缺少缓冲区）和 `test_149_foro.py`（工兵的防步兵地雷、Tab 选项和统计）。
+- `compilar.py` 在自检之后删除所有编译时本不复制的内容（自检曾在 `data/repeticiones` 中留下三段对局回放），并且在生成 ZIP 前如果还有任何个人文件或测试文件就会停止（`comprobar_limpio`）。
 
 ## 1.4.7，2026-12-12
 
