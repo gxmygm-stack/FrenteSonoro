@@ -1,341 +1,341 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>声音前线 1.4.7 按键表</title>
+<title>Teclas de Frente Sonoro 1.4.7</title>
 <style>body{font-family:Segoe UI,Arial,sans-serif;font-size:1.1em;line-height:1.5;max-width:50em;margin:1em auto;padding:0 1em}kbd{font-family:inherit;font-weight:bold}</style>
 </head>
 <body>
-<h1>声音前线 1.4.7 按键表</h1>
-<p>本表取自游戏自身的动作登记（<kbd>juego/interfaz/teclado.py</kbd>）和手柄出厂映射（<kbd>juego/interfaz/mando.py</kbd>），由 <kbd>herramientas/generar_teclas.py</kbd> 生成。对局中的所有按键和按钮都可以在“选项 → 按键”和“选项 → 手柄”里修改；如果你改过，准确的列表是对局中按 <kbd>F1</kbd> 听到的那份，或在“手册与帮助 → 按键列表”里。菜单按键是固定的。</p>
-<p>按键名称沿用游戏里的说法：Shift 是上档键，Page Up 和 Page Down 是向上、向下翻页，退格是删除前一个字符的键。</p>
-<p>返回<a href="manual.html">手册</a>。手柄部分在<a href="#mando">最后</a>。</p>
-<h2 id="menus">在菜单中</h2>
+<h1>Teclas de Frente Sonoro 1.4.5</h1>
+<p>Esta lista está sacada del registro de acciones del propio juego (juego/interfaz/teclado.py) y de la asignación de fábrica del mando (juego/interfaz/mando.py) con la herramienta herramientas/generar_teclas.py. Todas las teclas y botones de la partida se pueden cambiar en Opciones, Teclas y Opciones, Mando; si los has cambiado, la lista buena es la que dice el juego con <kbd>F1</kbd> durante la partida o en Manual y ayuda, Lista de teclas. Las teclas de los menús son fijas.</p>
+<p>Los nombres de las teclas son los que dice el juego: «Mayúsculas» es la tecla de mayúsculas (Shift), «Re Pág» y «Av Pág» son retroceder y avanzar página, «Retroceso» es la tecla de borrar hacia atrás.</p>
+<p>Volver al <a href="manual.html">manual</a>. La sección del mando está <a href="#mando">al final</a>.</p>
+<h2 id="menus">En los menús</h2>
 <ul>
-<li><kbd>上箭头</kbd>和<kbd>下箭头</kbd>：在选项间移动。移动时有一声轻响，到边界时是另一种声音。</li>
-<li><kbd>Home</kbd>和<kbd>End</kbd>：第一项和最后一项。</li>
-<li><kbd>Page Up</kbd>和<kbd>Page Down</kbd>：向上或向下移动十项。</li>
-<li><kbd>回车</kbd>或<kbd>空格</kbd>：选定选项，勾选或取消勾选。</li>
-<li><kbd>左箭头</kbd>和<kbd>右箭头</kbd>：改变某项设置的取值。</li>
-<li>按一个字母：跳到下一个以该字母开头的选项。</li>
-<li><kbd>F1</kbd>：当前选项的帮助。</li>
-<li><kbd>F2</kbd>：重读上一条消息。</li>
-<li><kbd>Esc</kbd>：返回。在主菜单会询问是否退出。几乎所有菜单末尾还有“返回”选项，作用相同；主菜单、是/否提问、暂停、出生、结算和更新提示没有这一项，它们有自己的退出方式。</li>
-<li>开启“循环菜单”（选项 → 通用）后，从最后一项回到第一项或反过来时，菜单会循环，并播放边界提示。</li>
+<li><kbd>Flecha arriba</kbd> y <kbd>Flecha abajo</kbd>: moverse por las opciones. Suena un clic al moverte y otro sonido al llegar al borde.</li>
+<li><kbd>Inicio</kbd> y <kbd>Fin</kbd>: primera y última opción.</li>
+<li><kbd>Re Pág</kbd> y <kbd>Av Pág</kbd>: diez opciones hacia arriba o hacia abajo.</li>
+<li><kbd>Intro</kbd> o <kbd>Espacio</kbd>: elegir la opción, marcar o desmarcar una casilla.</li>
+<li><kbd>Flecha izquierda</kbd> y <kbd>Flecha derecha</kbd>: cambiar el valor de un ajuste.</li>
+<li>Una letra: salta a la siguiente opción que empieza por esa letra.</li>
+<li><kbd>F1</kbd>: ayuda de la opción en la que estás.</li>
+<li><kbd>F2</kbd>: repetir el último mensaje.</li>
+<li><kbd>Escape</kbd>: volver atrás. En el menú principal, pregunta si quieres salir. Casi todos los menús terminan además con la opción «Volver», que hace lo mismo; no la tienen el principal, las preguntas de sí o no, la pausa, la aparición, los resultados y el aviso de actualización, que tienen su propia salida.</li>
+<li>Con «Menús cíclicos» activado (Opciones, General), al pasar de la última opción a la primera, o al revés, el menú da la vuelta con el aviso de borde.</li>
 </ul>
-<h3>逐行朗读的文本</h3>
-<p>较长的文本（记分板、任务简报、按键帮助、生成地图的说明）会在逐行阅读器中打开。</p>
+<h3>Textos que se leen línea a línea</h3>
+<p>Los textos largos (el marcador, el briefing, la ayuda de teclas, la descripción de un mapa generado) se abren en un lector de líneas.</p>
 <ul>
-<li><kbd>上箭头</kbd>和<kbd>下箭头</kbd>：上一行和下一行。</li>
-<li><kbd>Home</kbd>和<kbd>End</kbd>：第一行和最后一行。</li>
-<li><kbd>Page Up</kbd>和<kbd>Page Down</kbd>：向上或向下八行。</li>
-<li><kbd>F2</kbd>：重读当前行。</li>
-<li><kbd>回车</kbd>或<kbd>Esc</kbd>：关闭。</li>
+<li><kbd>Flecha arriba</kbd> y <kbd>Flecha abajo</kbd>: línea anterior y siguiente.</li>
+<li><kbd>Inicio</kbd> y <kbd>Fin</kbd>: primera y última línea.</li>
+<li><kbd>Re Pág</kbd> y <kbd>Av Pág</kbd>: ocho líneas hacia arriba o hacia abajo.</li>
+<li><kbd>F2</kbd>: repetir la línea actual.</li>
+<li><kbd>Intro</kbd> o <kbd>Escape</kbd>: cerrar.</li>
 </ul>
-<h3>输入文本</h3>
-<p>输入名字、地址或聊天消息时，游戏会读出你输入的每个字母。</p>
+<h3>Escribir un texto</h3>
+<p>Al escribir un nombre, una dirección o un mensaje de chat, el juego dice cada letra que escribes.</p>
 <ul>
-<li><kbd>退格</kbd>：删除最后一个字母并读出来。</li>
-<li><kbd>上箭头</kbd>、<kbd>下箭头</kbd>或<kbd>F2</kbd>：朗读已输入的全部内容。</li>
-<li><kbd>回车</kbd>：确认。<kbd>Esc</kbd>：取消。</li>
+<li><kbd>Retroceso</kbd>: borra la última letra y la dice.</li>
+<li><kbd>Flecha arriba</kbd>, <kbd>Flecha abajo</kbd> o <kbd>F2</kbd>: lee todo lo escrito.</li>
+<li><kbd>Intro</kbd>: aceptar. <kbd>Escape</kbd>: cancelar.</li>
 </ul>
-<h3>修改按键</h3>
-<p>在“选项 → 按键”中，把光标移到某个动作上按<kbd>回车</kbd>，然后按新键，可以单按，也可以配合<kbd>Shift</kbd>、<kbd>Ctrl</kbd>或<kbd>Alt</kbd>。<kbd>Esc</kbd>取消。如果该键已被另一个可能冲突的动作占用，游戏会告诉你，并问是否把它从那个动作上移除。</p>
-<h2 id="general">对局中的任何时候</h2>
-<h3>转向与瞄准</h3>
+<h3>Cambiar una tecla</h3>
+<p>En Opciones, Teclas, pulsa <kbd>Intro</kbd> sobre una acción y luego la tecla nueva, sola o con <kbd>Mayúsculas</kbd>, <kbd>Control</kbd> o <kbd>Alt</kbd>. <kbd>Escape</kbd> cancela. Si la tecla ya la usa otra acción que puede chocar con esta, el juego te lo dice y te pregunta si se la quitas.</p>
+<h2 id="general">En cualquier momento de la partida</h2>
+<h3>Girar y apuntar</h3>
 <ul>
-<li><kbd>左箭头</kbd>：按住时向左转。</li>
-<li><kbd>右箭头</kbd>：按住时向右转。</li>
-<li><kbd>上箭头</kbd>：按住时抬高瞄准线或机头。</li>
-<li><kbd>下箭头</kbd>：按住时压低瞄准线或机头。</li>
+<li><kbd>Flecha izquierda</kbd>: Girar a la izquierda mientras la mantienes (mantenla pulsada).</li>
+<li><kbd>Flecha derecha</kbd>: Girar a la derecha mientras la mantienes (mantenla pulsada).</li>
+<li><kbd>Flecha arriba</kbd>: Subir la mira o el morro (mantenla pulsada).</li>
+<li><kbd>Flecha abajo</kbd>: Bajar la mira o el morro (mantenla pulsada).</li>
 </ul>
-<h3>战斗</h3>
+<h3>Combate</h3>
 <ul>
-<li><kbd>空格</kbd>：按住时射击或使用装备。</li>
-<li><kbd>R</kbd>：装弹。</li>
-<li><kbd>1</kbd>：武器或槽位 1。</li>
-<li><kbd>2</kbd>：武器或槽位 2。</li>
-<li><kbd>3</kbd>：武器或槽位 3。</li>
-<li><kbd>4</kbd>：武器或槽位 4。</li>
-<li><kbd>5</kbd>：武器或槽位 5。</li>
-<li><kbd>Shift</kbd> + <kbd>Q</kbd>：下一件武器或槽位。</li>
+<li><kbd>Espacio</kbd>: Disparar o usar el equipo mientras la mantienes (mantenla pulsada).</li>
+<li><kbd>R</kbd>: Recargar.</li>
+<li><kbd>1</kbd>: Arma o ranura 1.</li>
+<li><kbd>2</kbd>: Arma o ranura 2.</li>
+<li><kbd>3</kbd>: Arma o ranura 3.</li>
+<li><kbd>4</kbd>: Arma o ranura 4.</li>
+<li><kbd>5</kbd>: Arma o ranura 5.</li>
+<li><kbd>Mayúsculas</kbd> + <kbd>Q</kbd>: Siguiente arma o ranura.</li>
 </ul>
-<h3>瞄准辅助</h3>
+<h3>Ayuda de puntería</h3>
 <ul>
-<li><kbd>Tab</kbd>：瞄准辅助：视野中的下一个敌人。</li>
-<li><kbd>Shift</kbd> + <kbd>Tab</kbd>：瞄准辅助：上一个敌人。</li>
-<li><kbd>T</kbd>：瞄准辅助：转向选定的目标。</li>
-<li><kbd>Shift</kbd> + <kbd>T</kbd>：转向最后向你射击的人。</li>
+<li><kbd>Tabulador</kbd>: Ayuda de puntería: siguiente enemigo a la vista.</li>
+<li><kbd>Mayúsculas</kbd> + <kbd>Tabulador</kbd>: Ayuda de puntería: enemigo anterior.</li>
+<li><kbd>T</kbd>: Ayuda de puntería: girar hacia el blanco elegido.</li>
+<li><kbd>Mayúsculas</kbd> + <kbd>T</kbd>: Girar hacia quien te disparó por última vez.</li>
 </ul>
-<h3>使用与车辆</h3>
+<h3>Usar y vehículos</h3>
 <ul>
-<li><kbd>E</kbd>或<kbd>回车</kbd>：使用：上下车辆，拾取阵亡者的装备。</li>
-<li><kbd>I</kbd>：车辆状态：速度、航向、高度、损伤、座位和武器。</li>
+<li><kbd>E</kbd> o <kbd>Intro</kbd>: Usar: subir o bajar de un vehículo, recoger el equipo de un caído.</li>
+<li><kbd>I</kbd>: Estado del vehículo: velocidad, rumbo, altura, daños, asiento y arma.</li>
 </ul>
-<h3>方位</h3>
+<h3>Orientación</h3>
 <ul>
-<li><kbd>L</kbd>：我在哪里：区域、楼层、地面、高度、网格、最近的旗帜和战线。</li>
-<li><kbd>Shift</kbd> + <kbd>L</kbd>：描述你所在的区域。</li>
-<li><kbd>C</kbd>：罗盘航向。</li>
-<li><kbd>Ctrl</kbd> + <kbd>C</kbd>：转向下一个方位：北、东、南或西。</li>
-<li><kbd>Shift</kbd> + <kbd>C</kbd>：瞄准线的俯仰。</li>
-<li><kbd>Q</kbd>：扫描：周围的墙壁、障碍、水、落差、门和楼梯。</li>
-<li><kbd>Ctrl</kbd> + <kbd>Q</kbd>：定向扫描：用箭头指出一束方向，而不用转身。</li>
-<li><kbd>F3</kbd>：原地查看地图。</li>
+<li><kbd>L</kbd>: Dónde estoy: zona, planta, suelo, altura, cuadrícula, bandera más cercana y frente.</li>
+<li><kbd>Mayúsculas</kbd> + <kbd>L</kbd>: Describir la zona en la que estás.</li>
+<li><kbd>C</kbd>: Rumbo de brújula.</li>
+<li><kbd>Control</kbd> + <kbd>C</kbd>: Girar al siguiente punto cardinal: norte, este, sur u oeste.</li>
+<li><kbd>Mayúsculas</kbd> + <kbd>C</kbd>: Inclinación de la mira.</li>
+<li><kbd>Q</kbd>: Escáner: paredes, obstáculos, agua, desniveles, puertas y escaleras alrededor.</li>
+<li><kbd>Control</kbd> + <kbd>Q</kbd>: Escáner direccional: apuntar un haz con las flechas sin girarte.</li>
+<li><kbd>F3</kbd>: Explorar el mapa sin moverte.</li>
 </ul>
-<h3>路线信标</h3>
+<h3>Baliza de ruta</h3>
 <ul>
-<li><kbd>B</kbd>：选择路线信标的目的地。</li>
-<li><kbd>Shift</kbd> + <kbd>B</kbd>：关闭信标。</li>
-<li><kbd>V</kbd>：路线的下一段：往哪走、还有多远。</li>
-<li><kbd>Shift</kbd> + <kbd>V</kbd>：到目的地的直线方向和距离。</li>
+<li><kbd>B</kbd>: Elegir destino de la baliza de ruta.</li>
+<li><kbd>Mayúsculas</kbd> + <kbd>B</kbd>: Apagar la baliza.</li>
+<li><kbd>V</kbd>: Siguiente tramo de la ruta: hacia dónde y a cuánto.</li>
+<li><kbd>Mayúsculas</kbd> + <kbd>V</kbd>: Dirección y distancia en línea recta al destino.</li>
 </ul>
-<h3>雷达与附近车辆</h3>
+<h3>Radar y vehículos cercanos</h3>
 <ul>
-<li><kbd>N</kbd>：雷达：视野中的敌人和附近的同伴。</li>
-<li><kbd>Ctrl</kbd> + <kbd>N</kbd>：只显示敌人的雷达。</li>
-<li><kbd>Alt</kbd> + <kbd>N</kbd>：空闲车辆、旗帜和目标的雷达。</li>
-<li><kbd>Shift</kbd> + <kbd>N</kbd>：附近的车辆以及是否有空位。</li>
+<li><kbd>N</kbd>: Radar: enemigos a la vista y compañeros cercanos.</li>
+<li><kbd>Control</kbd> + <kbd>N</kbd>: Radar solo de enemigos.</li>
+<li><kbd>Alt</kbd> + <kbd>N</kbd>: Radar de vehículos libres, banderas y objetivos.</li>
+<li><kbd>Mayúsculas</kbd> + <kbd>N</kbd>: Vehículos cercanos y si tienen sitio.</li>
 </ul>
-<h3>对局状态</h3>
+<h3>Estado de la partida</h3>
 <ul>
-<li><kbd>H</kbd>：生命、武器和弹药。</li>
-<li><kbd>O</kbd>：各旗帜的状态。</li>
-<li><kbd>M</kbd>：票数和得分。</li>
-<li><kbd>Shift</kbd> + <kbd>M</kbd>：双方完整记分板。</li>
-<li><kbd>K</kbd>：当前任务或模式的目标。</li>
-<li><kbd>Shift</kbd> + <kbd>K</kbd>：重读最后一道命令或指示：教学步骤、任务目标或无线电命令。</li>
-<li><kbd>Shift</kbd> + <kbd>O</kbd>：请求提示，告诉你现在该做什么。</li>
-<li><kbd>Ctrl</kbd> + <kbd>M</kbd>：重读你上次是怎么阵亡的。</li>
-<li><kbd>Ctrl</kbd> + <kbd>H</kbd>：战报：天气、补给、前哨、附近工事和集结点。</li>
+<li><kbd>H</kbd>: Vida, arma y munición.</li>
+<li><kbd>O</kbd>: Estado de las banderas.</li>
+<li><kbd>M</kbd>: Tickets y puntuación.</li>
+<li><kbd>Mayúsculas</kbd> + <kbd>M</kbd>: Marcador completo de los dos equipos.</li>
+<li><kbd>K</kbd>: Objetivo actual de la misión o del modo.</li>
+<li><kbd>Mayúsculas</kbd> + <kbd>K</kbd>: Repetir la última orden o instrucción: paso del tutorial, objetivo de la misión u orden de radio.</li>
+<li><kbd>Mayúsculas</kbd> + <kbd>O</kbd>: Pedir una pista sobre qué hacer ahora.</li>
+<li><kbd>Control</kbd> + <kbd>M</kbd>: Repetir cómo caíste la última vez.</li>
+<li><kbd>Control</kbd> + <kbd>H</kbd>: Parte: tiempo, suministro, puestos avanzados, obras cercanas y punto de reunión.</li>
 </ul>
-<h3>指挥官</h3>
+<h3>Comandante</h3>
 <ul>
-<li><kbd>Ctrl</kbd> + <kbd>R</kbd>：指挥官电台：炮兵、烟幕、侦察、补给和增援。</li>
-<li><kbd>Ctrl</kbd> + <kbd>G</kbd>：重读上一张侦察机照片，并说明它有多旧。</li>
+<li><kbd>Control</kbd> + <kbd>R</kbd>: Radio del comandante: artillería, humo, reconocimiento, suministros y refuerzos.</li>
+<li><kbd>Control</kbd> + <kbd>G</kbd>: Repetir la última foto del avión de reconocimiento, con su antigüedad.</li>
 </ul>
-<h3>无线电、命令与聊天</h3>
+<h3>Radio, órdenes y chat</h3>
 <ul>
-<li><kbd>Y</kbd>：无线电菜单。</li>
-<li><kbd>U</kbd>：给你的小队下命令。</li>
-<li><kbd>F9</kbd>：向所有人发送聊天消息。</li>
-<li><kbd>F10</kbd>：向本队发送聊天消息。</li>
-<li><kbd>Shift</kbd> + <kbd>F9</kbd>：向你的小队发送聊天消息。</li>
+<li><kbd>Y</kbd>: Menú de radio.</li>
+<li><kbd>U</kbd>: Órdenes a tu escuadra.</li>
+<li><kbd>F9</kbd>: Escribir en el chat a todos.</li>
+<li><kbd>F10</kbd>: Escribir en el chat de tu equipo.</li>
+<li><kbd>Mayúsculas</kbd> + <kbd>F9</kbd>: Escribir en el chat de tu escuadra.</li>
 </ul>
-<h3>语音聊天与网络</h3>
+<h3>Chat de voz y red</h3>
 <ul>
-<li><kbd>Alt</kbd> + <kbd>V</kbd>：语音聊天：对附近的人说话（按住说，或按一下开始、再按一下结束）。</li>
-<li><kbd>Alt</kbd> + <kbd>R</kbd>：语音聊天：通过小队无线电说话（按住说，或按一下开始、再按一下结束）。</li>
-<li><kbd>Alt</kbd> + <kbd>M</kbd>：网络与社区菜单：玩家、静音、小队、投票、规则、统计和管理。</li>
+<li><kbd>Alt</kbd> + <kbd>V</kbd>: Chat de voz: hablar a los que están cerca (mantén pulsado, o pulsa para empezar y otra vez para acabar).</li>
+<li><kbd>Alt</kbd> + <kbd>R</kbd>: Chat de voz: hablar por la radio de tu escuadra (mantén pulsado, o pulsa para empezar y otra vez para acabar).</li>
+<li><kbd>Alt</kbd> + <kbd>M</kbd>: Menú de red y comunidad: jugadores, silenciar, escuadra, votación, reglas, estadísticas y administración.</li>
 </ul>
-<h3>你的小队</h3>
+<h3>Tu pelotón</h3>
 <ul>
-<li><kbd>Shift</kbd> + <kbd>U</kbd>：接管小队中的下一名士兵（阵亡后也可以）。</li>
+<li><kbd>Mayúsculas</kbd> + <kbd>U</kbd>: Tomar el control del siguiente soldado de tu pelotón (también cuando has caído).</li>
 </ul>
-<h3>消息与帮助</h3>
+<h3>Mensajes y ayuda</h3>
 <ul>
-<li><kbd>F1</kbd>：当前时刻的按键帮助。</li>
-<li><kbd>Shift</kbd> + <kbd>F1</kbd>：全部动作列表：选一个就执行（为手柄设计）。</li>
-<li><kbd>F2</kbd>：重读上一条消息。</li>
-<li><kbd>左 Ctrl</kbd>或<kbd>右 Ctrl</kbd>：立即让语音停止。</li>
-<li><kbd>Shift</kbd> + <kbd>H</kbd>：回放最近的重要声音，每个都从它响起的方位播放。</li>
-<li><kbd>Page Up</kbd>：历史记录中的上一条消息。</li>
-<li><kbd>Page Down</kbd>：历史记录中的下一条消息。</li>
-<li><kbd>Ctrl</kbd> + <kbd>Page Up</kbd>：历史记录中的第一条消息。</li>
-<li><kbd>Ctrl</kbd> + <kbd>Page Down</kbd>：历史记录中的最后一条消息。</li>
-<li><kbd>F12</kbd>：切换游戏说话的多少：多、正常或少。</li>
+<li><kbd>F1</kbd>: Ayuda de las teclas de este momento.</li>
+<li><kbd>Mayúsculas</kbd> + <kbd>F1</kbd>: Lista de todas las acciones: elige una y se hace (pensada para el mando).</li>
+<li><kbd>F2</kbd>: Repetir el último mensaje.</li>
+<li><kbd>Control izquierdo</kbd> o <kbd>Control derecho</kbd>: Callar la voz al momento.</li>
+<li><kbd>Mayúsculas</kbd> + <kbd>H</kbd>: Repasar los sonidos importantes recientes, cada uno desde donde sonó.</li>
+<li><kbd>Re Pág</kbd>: Mensaje anterior del historial.</li>
+<li><kbd>Av Pág</kbd>: Mensaje siguiente del historial.</li>
+<li><kbd>Control</kbd> + <kbd>Re Pág</kbd>: Primer mensaje del historial.</li>
+<li><kbd>Control</kbd> + <kbd>Av Pág</kbd>: Último mensaje del historial.</li>
+<li><kbd>F12</kbd>: Cambiar cuánto habla el juego: mucho, normal o poco.</li>
 </ul>
-<h3>音乐与音量</h3>
+<h3>Música y volumen</h3>
 <ul>
-<li><kbd>F4</kbd>：打开或关闭音乐。</li>
-<li><kbd>F5</kbd>：降低音乐音量。</li>
-<li><kbd>F6</kbd>：提高音乐音量。</li>
-<li><kbd>F7</kbd>：降低总音量。</li>
-<li><kbd>F8</kbd>：提高总音量。</li>
+<li><kbd>F4</kbd>: Activar o quitar la música.</li>
+<li><kbd>F5</kbd>: Bajar la música.</li>
+<li><kbd>F6</kbd>: Subir la música.</li>
+<li><kbd>F7</kbd>: Bajar el volumen general.</li>
+<li><kbd>F8</kbd>: Subir el volumen general.</li>
 </ul>
-<h3>对局</h3>
+<h3>Partida</h3>
 <ul>
-<li><kbd>F11</kbd>：离开当前身体并重新选择出生点（按两下）。</li>
-<li><kbd>Esc</kbd>：暂停并打开对局菜单。</li>
+<li><kbd>F11</kbd>: Abandonar el cuerpo y volver a elegir aparición (pulsa dos veces).</li>
+<li><kbd>Escape</kbd>: Pausa y menú de la partida.</li>
 </ul>
-<h2 id="pie">步行</h2>
-<h3>步行移动</h3>
+<h2 id="pie">A pie</h2>
+<h3>Moverse a pie</h3>
 <ul>
-<li><kbd>W</kbd>：前进（按住）。</li>
-<li><kbd>S</kbd>：后退（按住）。</li>
-<li><kbd>A</kbd>：向左横移（按住）。</li>
-<li><kbd>D</kbd>：向右横移（按住）。</li>
-<li><kbd>左 Shift</kbd>：按住时奔跑（如果默认是奔跑，则改为步行）（按住）。</li>
-<li><kbd>逗号</kbd>：向左转 45 度。</li>
-<li><kbd>句号</kbd>：向右转 45 度。</li>
-<li><kbd>连字符</kbd>：向后转。</li>
-<li><kbd>0</kbd>：把瞄准线放平。</li>
+<li><kbd>W</kbd>: Avanzar (mantenla pulsada).</li>
+<li><kbd>S</kbd>: Retroceder (mantenla pulsada).</li>
+<li><kbd>A</kbd>: Paso lateral a la izquierda (mantenla pulsada).</li>
+<li><kbd>D</kbd>: Paso lateral a la derecha (mantenla pulsada).</li>
+<li><kbd>Mayúsculas izquierda</kbd>: Correr mientras la mantienes (o andar, si corres por defecto) (mantenla pulsada).</li>
+<li><kbd>Coma</kbd>: Girar 45 grados a la izquierda.</li>
+<li><kbd>Punto</kbd>: Girar 45 grados a la derecha.</li>
+<li><kbd>Guion</kbd>: Media vuelta.</li>
+<li><kbd>0</kbd>: Poner la mira horizontal.</li>
 </ul>
-<h3>姿势、跳跃、楼梯与降落伞</h3>
+<h3>Posturas, saltos, escaleras y paracaídas</h3>
 <ul>
-<li><kbd>J</kbd>：跳跃或站起；自由下落时打开降落伞。</li>
-<li><kbd>X</kbd>：蹲下或站起。</li>
-<li><kbd>Z</kbd>：卧倒或站起。</li>
-<li><kbd>Home</kbd>：沿楼梯上一层。</li>
-<li><kbd>End</kbd>：沿楼梯下一层。</li>
-<li><kbd>P</kbd>：打开降落伞。</li>
+<li><kbd>J</kbd>: Saltar, o levantarse; en caída libre abre el paracaídas.</li>
+<li><kbd>X</kbd>: Agacharse o levantarse.</li>
+<li><kbd>Z</kbd>: Cuerpo a tierra o levantarse.</li>
+<li><kbd>Inicio</kbd>: Subir una planta por la escalera.</li>
+<li><kbd>Fin</kbd>: Bajar una planta por la escalera.</li>
+<li><kbd>P</kbd>: Abrir el paracaídas.</li>
 </ul>
-<h3>兵种装备、刀与手榴弹</h3>
+<h3>Equipo de clase, cuchillo y granadas</h3>
 <ul>
-<li><kbd>G</kbd>：投出手榴弹，不切换武器。</li>
-<li><kbd>F</kbd>：取出本兵种的装备：急救包、扳手、望远镜或地雷。</li>
-<li><kbd>Shift</kbd> + <kbd>F</kbd>：快速刺杀：从背后或不被发现时，无声解决。</li>
+<li><kbd>G</kbd>: Lanzar una granada sin cambiar de arma.</li>
+<li><kbd>F</kbd>: Sacar el equipo de tu clase: botiquín, llave, prismáticos o minas.</li>
+<li><kbd>Mayúsculas</kbd> + <kbd>F</kbd>: Cuchillada rápida: por la espalda o sin que te vean, elimina en silencio.</li>
 </ul>
-<h3>步行时的路线信标</h3>
+<h3>Baliza de ruta a pie</h3>
 <ul>
-<li><kbd>Ctrl</kbd> + <kbd>V</kbd>：转向信标路线的下一段。</li>
+<li><kbd>Control</kbd> + <kbd>V</kbd>: Girar hacia el siguiente tramo de la ruta de la baliza.</li>
 </ul>
-<h3>受伤</h3>
+<h3>Heridas</h3>
 <ul>
-<li><kbd>Ctrl</kbd> + <kbd>F</kbd>：流血时包扎：保持不动三秒。</li>
+<li><kbd>Control</kbd> + <kbd>F</kbd>: Vendarte si sangras: quédate quieto tres segundos.</li>
 </ul>
-<h3>步行时的方位判断</h3>
+<h3>Orientación a pie</h3>
 <ul>
-<li><kbd>Alt</kbd> + <kbd>Q</kbd>：手杖：从左到右快速扫一遍，每种障碍有一种声音。</li>
+<li><kbd>Alt</kbd> + <kbd>Q</kbd>: Bastón: barrido rápido de izquierda a derecha con un sonido por tipo de obstáculo.</li>
 </ul>
-<h3>后勤与音响装备</h3>
+<h3>Logística y equipo sonoro</h3>
 <ul>
-<li><kbd>Ctrl</kbd> + <kbd>P</kbd>：放置小队的集结点。</li>
-<li><kbd>Ctrl</kbd> + <kbd>K</kbd>：在最近的固定点修建工事（工兵，需站在旁边不动）。</li>
-<li><kbd>Ctrl</kbd> + <kbd>T</kbd>：向前方发射照明弹：暴露该区域的敌人，也会暴露你。</li>
-<li><kbd>Ctrl</kbd> + <kbd>Z</kbd>：打开或关闭探雷器（工兵）。</li>
+<li><kbd>Control</kbd> + <kbd>P</kbd>: Colocar el punto de reunión de tu escuadra.</li>
+<li><kbd>Control</kbd> + <kbd>K</kbd>: Construir la obra del punto fijo más cercano (ingeniero, quieto junto a ella).</li>
+<li><kbd>Control</kbd> + <kbd>T</kbd>: Lanzar una bengala hacia delante: revela a los enemigos de la zona, pero te delata.</li>
+<li><kbd>Control</kbd> + <kbd>Z</kbd>: Encender o apagar el detector de minas (ingeniero).</li>
 </ul>
-<h2 id="vehiculo">在车辆中</h2>
-<p>在车辆中，“任何时候”的所有按键都有效。此外，“步行”一节的前进、后退和横移键（<kbd>W</kbd>、<kbd>S</kbd>、<kbd>A</kbd>、<kbd>D</kbd>）用来驾驶：<kbd>W</kbd>加速，<kbd>S</kbd>刹车并倒车，<kbd>A</kbd>和<kbd>D</kbd>转向。如果你的座位有炮塔，箭头单独转动炮塔，不转车体；如果没有，左右箭头也会转动车辆。在固定阵位（火炮、高射炮、机枪巢）上，箭头用于瞄准。</p>
-<h3>座位</h3>
+<h2 id="vehiculo">En un vehículo</h2>
+<p>En un vehículo valen todas las teclas de «En cualquier momento». Además, las teclas de avanzar, retroceder y paso lateral de la sección «A pie» (<kbd>W</kbd>, <kbd>S</kbd>, <kbd>A</kbd> y <kbd>D</kbd>) conducen: <kbd>W</kbd> acelera, <kbd>S</kbd> frena y da marcha atrás, <kbd>A</kbd> y <kbd>D</kbd> giran. Si tu asiento tiene torreta, las flechas mueven la torreta aparte del casco; si no, las flechas izquierda y derecha también giran el vehículo. En los emplazamientos fijos (artillería, antiaéreo, nido de ametralladora) las flechas apuntan.</p>
+<h3>Asientos</h3>
 <ul>
-<li><kbd>X</kbd>：切换到车辆中的下一个空座位。</li>
+<li><kbd>X</kbd>: Cambiar al siguiente asiento libre del vehículo.</li>
 </ul>
-<h2 id="avion">驾驶飞机</h2>
-<p>驾驶飞机时，“任何时候”的按键和切换座位的按键都有效。飞行操纵沿用同一批按键，但含义不同：<kbd>W</kbd>和<kbd>S</kbd>缓慢加大和减小油门（在地面上，油门归零时<kbd>S</kbd>刹车）；上下箭头抬起和压低机头；左右箭头滚转（倾斜机翼，飞机因此转向）；<kbd>A</kbd>和<kbd>D</kbd>踩方向舵。“反转飞机俯仰”选项会改变上下箭头的方向。开启飞行辅助后，每按一次左右箭头，目标航向改变 15 度；每按一次上下箭头，目标高度改变 25 米；如果信标指向跑道，辅助会自动完成进近、着陆和刹停。</p>
-<h3>飞行辅助</h3>
+<h2 id="avion">Pilotando un avión</h2>
+<p>Pilotando un avión valen las teclas de «En cualquier momento» y la de cambiar de asiento. Los mandos de vuelo usan las mismas teclas de antes con otro significado: <kbd>W</kbd> y <kbd>S</kbd> suben y bajan el acelerador poco a poco (en tierra, <kbd>S</kbd> con el acelerador a cero frena); las flechas arriba y abajo levantan y bajan el morro; las flechas izquierda y derecha alabean (inclinan las alas, y así el avión gira); <kbd>A</kbd> y <kbd>D</kbd> mueven el timón. La opción «Invertir el cabeceo del avión» cambia el sentido de las flechas arriba y abajo. Con el asistente de vuelo activo, cada pulsación de flecha izquierda o derecha cambia el rumbo deseado 15 grados, y cada pulsación de flecha arriba o abajo cambia la altura deseada 25 metros; si la baliza apunta a una pista, el asistente hace solo la aproximación, el aterrizaje y la frenada.</p>
+<h3>Asistente de vuelo</h3>
 <ul>
-<li><kbd>退格</kbd>：飞行辅助：保持高度和航向；用箭头改变目标航向和高度。</li>
+<li><kbd>Retroceso</kbd>: Asistente de vuelo: mantiene altura y rumbo; las flechas cambian el rumbo y la altura deseados.</li>
 </ul>
-<h2 id="muerto">阵亡时</h2>
+<h2 id="muerto">Al caer</h2>
 <ul>
-<li><kbd>回车</kbd>、<kbd>空格</kbd>或<kbd>E</kbd>：如果没有自动打开，打开出生菜单。</li>
-<li>在出生菜单中，把光标移到“出生在”和“兵种”上，用<kbd>左箭头</kbd>和<kbd>右箭头</kbd>选择地点和兵种；<kbd>Esc</kbd>打开对局菜单。</li>
+<li><kbd>Intro</kbd>, <kbd>Espacio</kbd> o <kbd>E</kbd>: abrir el menú de aparición si no se ha abierto solo.</li>
+<li>En el menú de aparición, <kbd>Flecha izquierda</kbd> y <kbd>Flecha derecha</kbd> sobre «Aparecer en» y «Clase» eligen el punto y la clase; <kbd>Escape</kbd> abre el menú de la partida.</li>
 </ul>
-<h2 id="explorador">在地图浏览器中</h2>
-<p>可在对局中按<kbd>F3</kbd>打开，也可从暂停菜单、出生菜单和地图生成器打开。</p>
+<h2 id="explorador">En el explorador del mapa</h2>
+<p>Se abre con <kbd>F3</kbd> en la partida, desde el menú de pausa o de aparición, y desde el generador de mapas.</p>
 <ul>
-<li>箭头：把光标向北（<kbd>上箭头</kbd>）、向南（<kbd>下箭头</kbd>）、向东（<kbd>右箭头</kbd>）或向西（<kbd>左箭头</kbd>）移动 25 米。</li>
-<li><kbd>Shift</kbd> + 箭头：100 米。<kbd>Ctrl</kbd> + 箭头：5 米。</li>
-<li><kbd>Home</kbd>：回到你的位置。</li>
-<li><kbd>D</kbd>：光标相对你在哪里（方位、距离和基本方向）。</li>
-<li><kbd>P</kbd>：地图地点列表，可跳转到其中一处。</li>
-<li><kbd>回车</kbd>：把路线信标放在光标处（仅限对局中）。</li>
-<li><kbd>F1</kbd>：浏览器帮助。</li>
-<li><kbd>Esc</kbd>：退出。</li>
+<li>Flechas: mover el cursor 25 metros al norte (<kbd>Flecha arriba</kbd>), al sur (<kbd>Flecha abajo</kbd>), al este (<kbd>Flecha derecha</kbd>) o al oeste (<kbd>Flecha izquierda</kbd>).</li>
+<li><kbd>Mayúsculas</kbd> + flechas: 100 metros. <kbd>Control</kbd> + flechas: 5 metros.</li>
+<li><kbd>Inicio</kbd>: volver a tu posición.</li>
+<li><kbd>D</kbd>: dónde está el cursor respecto a ti (hora del reloj, distancia y punto cardinal).</li>
+<li><kbd>P</kbd>: lista de lugares del mapa para saltar a uno.</li>
+<li><kbd>Intro</kbd>: poner la baliza de ruta en el cursor (solo en partida).</li>
+<li><kbd>F1</kbd>: ayuda del explorador.</li>
+<li><kbd>Escape</kbd>: salir.</li>
 </ul>
-<h2 id="mando">使用手柄</h2>
-<p>可以使用 Xbox、PlayStation、Nintendo 或兼容手柄，并与键盘同时使用。按钮按 Xbox 手柄命名；括号内是 PlayStation 和 Nintendo 手柄在名称不同时的叫法。在“选项 → 手柄”中，可以让游戏按 Xbox、PlayStation、Nintendo 的方式命名，或按位置命名（下、右、左、上按钮）。以下是出厂映射；所有按钮都可以在“选项 → 手柄”中按情境修改。</p>
-<h3 id="mando-menus">在菜单中</h3>
+<h2 id="mando">Con mando</h2>
+<p>Se puede jugar con un mando de Xbox, PlayStation, Nintendo o compatible, a la vez que con el teclado. Los botones se nombran como en el mando de Xbox; entre paréntesis, cómo se llaman en los de PlayStation y Nintendo cuando cambia. En Opciones, Mando, puedes elegir que el juego los nombre a la manera de Xbox, PlayStation, Nintendo o por su posición (botón inferior, derecho, izquierdo y superior). Esta es la asignación de fábrica; todos los botones se pueden cambiar por contexto en Opciones, Mando.</p>
+<h3 id="mando-menus">En los menús</h3>
 <ul>
-<li>十字键或左摇杆：在选项间移动（上下）和改变设置（左右）。按住摇杆会连续移动。</li>
-<li>A（PlayStation 为叉，Nintendo 为 B）：确认。</li>
-<li>B（PlayStation 为圆，Nintendo 为 A）或菜单键：返回。</li>
-<li>Y（PlayStation 为三角，Nintendo 为 X）：当前选项的帮助，相当于<kbd>F1</kbd>。</li>
-<li>X（PlayStation 为方，Nintendo 为 Y）：重读上一条消息，相当于<kbd>F2</kbd>。</li>
-<li>LB（PlayStation 为 L1，Nintendo 为 L）和 RB（PlayStation 为 R1，Nintendo 为 R）：向上或向下十项。</li>
-<li>视图键（PlayStation 为 Share 或创建键，Nintendo 为减号键）：第一项，相当于<kbd>Home</kbd>。</li>
+<li>Cruceta o palanca izquierda: moverse por las opciones (arriba y abajo) y cambiar ajustes (izquierda y derecha). La palanca repite si la mantienes.</li>
+<li>A (Equis en PlayStation, B en Nintendo): aceptar.</li>
+<li>B (Círculo en PlayStation, A en Nintendo) o botón Menú: volver.</li>
+<li>Y (Triángulo en PlayStation, X en Nintendo): ayuda de la opción, como <kbd>F1</kbd>.</li>
+<li>X (Cuadrado en PlayStation, Y en Nintendo): repetir el último mensaje, como <kbd>F2</kbd>.</li>
+<li>LB (L1 en PlayStation, L en Nintendo) y RB (R1 en PlayStation, R en Nintendo): diez opciones hacia arriba o hacia abajo.</li>
+<li>Botón Vista (botón Share o Crear en PlayStation, botón menos en Nintendo): primera opción, como <kbd>Inicio</kbd>.</li>
 </ul>
-<h3 id="mando-palancas">对局中的摇杆与扳机</h3>
+<h3 id="mando-palancas">Palancas y gatillos en la partida</h3>
 <ul>
-<li>步行：左摇杆行走（前进、后退和横移）；右摇杆转向并抬高或压低瞄准线。</li>
-<li>在车辆中：左摇杆加速、刹车和转向；右摇杆转动炮塔或武器（如果座位没有炮塔，则转动车辆）。</li>
-<li>驾驶时：左摇杆滚转并抬起或压低机头；右摇杆加减油门（上下）和踩方向舵（左右）。开启飞行辅助后，摇杆不再直接操纵飞行面。</li>
-<li>右扳机（PlayStation 为 R2，Nintendo 为 ZR）：射击。</li>
-<li>左扳机（PlayStation 为 L2，Nintendo 为 ZL）：奔跑。</li>
+<li>A pie: la palanca izquierda anda (adelante, atrás y pasos laterales); la derecha gira y sube o baja la mira.</li>
+<li>En vehículos: la palanca izquierda acelera, frena y gira; la derecha mueve la torreta o el arma (o gira el vehículo si tu asiento no tiene torreta).</li>
+<li>Pilotando: la palanca izquierda alabea y levanta o baja el morro; la derecha sube y baja el acelerador (arriba y abajo) y mueve el timón (izquierda y derecha). Con el asistente de vuelo activo, las palancas no mueven los mandos de vuelo.</li>
+<li>Gatillo derecho (R2 en PlayStation, ZR en Nintendo): disparar.</li>
+<li>Gatillo izquierdo (L2 en PlayStation, ZL en Nintendo): correr.</li>
 </ul>
-<h3 id="mando-pie">步行时的按钮</h3>
+<h3 id="mando-pie">Botones a pie</h3>
 <ul>
-<li>A（PlayStation 为叉，Nintendo 为 B）：跳跃或站起；自由下落时打开降落伞。</li>
-<li>B（PlayStation 为圆，Nintendo 为 A）：蹲下或站起。</li>
-<li>X（PlayStation 为方，Nintendo 为 Y）：装弹。</li>
-<li>Y（PlayStation 为三角，Nintendo 为 X）：使用：上下车辆，拾取阵亡者的装备。</li>
-<li>LB（PlayStation 为 L1，Nintendo 为 L）：投出手榴弹，不切换武器。</li>
-<li>RB（PlayStation 为 R1，Nintendo 为 R）：下一件武器。</li>
-<li>按下左摇杆（PlayStation 为 L3）：卧倒或站起。</li>
-<li>按下右摇杆（PlayStation 为 R3）：快速刺杀：从背后或不被发现时，无声解决。</li>
-<li>十字键上：瞄准辅助：视野中的下一个敌人。</li>
-<li>十字键下：扫描：周围的墙壁、障碍、水、落差、门和楼梯。</li>
-<li>十字键左：选择路线信标的目的地。</li>
-<li>十字键右：雷达：视野中的敌人和附近的同伴。</li>
-<li>菜单键（PlayStation 为 Options 键，Nintendo 为加号键）：暂停并打开对局菜单。</li>
+<li>A (Equis en PlayStation, B en Nintendo): Saltar, o levantarse; en caída libre abre el paracaídas.</li>
+<li>B (Círculo en PlayStation, A en Nintendo): Agacharse o levantarse.</li>
+<li>X (Cuadrado en PlayStation, Y en Nintendo): Recargar.</li>
+<li>Y (Triángulo en PlayStation, X en Nintendo): Usar: subir o bajar de un vehículo, recoger el equipo de un caído.</li>
+<li>LB (L1 en PlayStation, L en Nintendo): Lanzar una granada sin cambiar de arma.</li>
+<li>RB (R1 en PlayStation, R en Nintendo): Siguiente arma.</li>
+<li>Pulsar la palanca izquierda (L3 en PlayStation): Cuerpo a tierra o levantarse.</li>
+<li>Pulsar la palanca derecha (R3 en PlayStation): Cuchillada rápida: por la espalda o sin que te vean, elimina en silencio.</li>
+<li>Cruceta arriba: Ayuda de puntería: siguiente enemigo a la vista.</li>
+<li>Cruceta abajo: Escáner: paredes, obstáculos, agua, desniveles, puertas y escaleras alrededor.</li>
+<li>Cruceta izquierda: Elegir destino de la baliza de ruta.</li>
+<li>Cruceta derecha: Radar: enemigos a la vista y compañeros cercanos.</li>
+<li>Botón Menú (botón Options en PlayStation, botón más en Nintendo): Pausa y menú de la partida.</li>
 </ul>
-<h3 id="mando-vehiculo">车辆中的按钮</h3>
+<h3 id="mando-vehiculo">Botones en vehículos</h3>
 <ul>
-<li>A（PlayStation 为叉，Nintendo 为 B）：切换到车辆中的下一个空座位。</li>
-<li>B（PlayStation 为圆，Nintendo 为 A）：重读上一条消息。</li>
-<li>X（PlayStation 为方，Nintendo 为 Y）：装弹。</li>
-<li>Y（PlayStation 为三角，Nintendo 为 X）：使用：上下车辆，拾取阵亡者的装备。</li>
-<li>LB（PlayStation 为 L1，Nintendo 为 L）：车辆状态：速度、航向、高度、损伤、座位和武器。</li>
-<li>RB（PlayStation 为 R1，Nintendo 为 R）：下一件武器。</li>
-<li>按下左摇杆（PlayStation 为 L3）：全部动作列表：选一个就执行（为手柄设计）。</li>
-<li>按下右摇杆（PlayStation 为 R3）：瞄准辅助：转向选定的目标。</li>
-<li>十字键上：瞄准辅助：视野中的下一个敌人。</li>
-<li>十字键下：扫描：周围的墙壁、障碍、水、落差、门和楼梯。</li>
-<li>十字键左：选择路线信标的目的地。</li>
-<li>十字键右：雷达：视野中的敌人和附近的同伴。</li>
-<li>菜单键（PlayStation 为 Options 键，Nintendo 为加号键）：暂停并打开对局菜单。</li>
+<li>A (Equis en PlayStation, B en Nintendo): Cambiar al siguiente asiento libre del vehículo.</li>
+<li>B (Círculo en PlayStation, A en Nintendo): Repetir el último mensaje.</li>
+<li>X (Cuadrado en PlayStation, Y en Nintendo): Recargar.</li>
+<li>Y (Triángulo en PlayStation, X en Nintendo): Usar: subir o bajar de un vehículo, recoger el equipo de un caído.</li>
+<li>LB (L1 en PlayStation, L en Nintendo): Estado del vehículo: velocidad, rumbo, altura, daños, asiento y arma.</li>
+<li>RB (R1 en PlayStation, R en Nintendo): Siguiente arma.</li>
+<li>Pulsar la palanca izquierda (L3 en PlayStation): Lista de todas las acciones: elige una y se hace (pensada para el mando).</li>
+<li>Pulsar la palanca derecha (R3 en PlayStation): Ayuda de puntería: girar hacia el blanco elegido.</li>
+<li>Cruceta arriba: Ayuda de puntería: siguiente enemigo a la vista.</li>
+<li>Cruceta abajo: Escáner: paredes, obstáculos, agua, desniveles, puertas y escaleras alrededor.</li>
+<li>Cruceta izquierda: Elegir destino de la baliza de ruta.</li>
+<li>Cruceta derecha: Radar: enemigos a la vista y compañeros cercanos.</li>
+<li>Botón Menú (botón Options en PlayStation, botón más en Nintendo): Pausa y menú de la partida.</li>
 </ul>
-<h3 id="mando-avion">驾驶时的按钮</h3>
+<h3 id="mando-avion">Botones pilotando</h3>
 <ul>
-<li>A（PlayStation 为叉，Nintendo 为 B）：飞行辅助：保持高度和航向；用箭头改变目标航向和高度。</li>
-<li>B（PlayStation 为圆，Nintendo 为 A）：打开降落伞。</li>
-<li>X（PlayStation 为方，Nintendo 为 Y）：装弹。</li>
-<li>Y（PlayStation 为三角，Nintendo 为 X）：使用：上下车辆，拾取阵亡者的装备。</li>
-<li>LB（PlayStation 为 L1，Nintendo 为 L）：车辆状态：速度、航向、高度、损伤、座位和武器。</li>
-<li>RB（PlayStation 为 R1，Nintendo 为 R）：下一件武器。</li>
-<li>按下左摇杆（PlayStation 为 L3）：全部动作列表：选一个就执行（为手柄设计）。</li>
-<li>按下右摇杆（PlayStation 为 R3）：瞄准辅助：转向选定的目标。</li>
-<li>十字键上：瞄准辅助：视野中的下一个敌人。</li>
-<li>十字键下：路线的下一段：往哪走、还有多远。</li>
-<li>十字键左：选择路线信标的目的地。</li>
-<li>十字键右：雷达：视野中的敌人和附近的同伴。</li>
-<li>菜单键（PlayStation 为 Options 键，Nintendo 为加号键）：暂停并打开对局菜单。</li>
+<li>A (Equis en PlayStation, B en Nintendo): Asistente de vuelo: mantiene altura y rumbo; las flechas cambian el rumbo y la altura deseados.</li>
+<li>B (Círculo en PlayStation, A en Nintendo): Abrir el paracaídas.</li>
+<li>X (Cuadrado en PlayStation, Y en Nintendo): Recargar.</li>
+<li>Y (Triángulo en PlayStation, X en Nintendo): Usar: subir o bajar de un vehículo, recoger el equipo de un caído.</li>
+<li>LB (L1 en PlayStation, L en Nintendo): Estado del vehículo: velocidad, rumbo, altura, daños, asiento y arma.</li>
+<li>RB (R1 en PlayStation, R en Nintendo): Siguiente arma.</li>
+<li>Pulsar la palanca izquierda (L3 en PlayStation): Lista de todas las acciones: elige una y se hace (pensada para el mando).</li>
+<li>Pulsar la palanca derecha (R3 en PlayStation): Ayuda de puntería: girar hacia el blanco elegido.</li>
+<li>Cruceta arriba: Ayuda de puntería: siguiente enemigo a la vista.</li>
+<li>Cruceta abajo: Siguiente tramo de la ruta: hacia dónde y a cuánto.</li>
+<li>Cruceta izquierda: Elegir destino de la baliza de ruta.</li>
+<li>Cruceta derecha: Radar: enemigos a la vista y compañeros cercanos.</li>
+<li>Botón Menú (botón Options en PlayStation, botón más en Nintendo): Pausa y menú de la partida.</li>
 </ul>
-<h3 id="mando-segunda">第二层：按住视图键</h3>
-<p>按住视图键（PlayStation 为 Share 或创建键，Nintendo 为减号键）时，各按钮执行另一种动作，步行、乘车和驾驶时相同。单独按下、不配合其他按钮时，视图键会读出你的状态：生命、武器和弹药。</p>
+<h3 id="mando-segunda">Segunda capa: manteniendo Vista</h3>
+<p>Mientras mantienes el Botón Vista (botón Share o Crear en PlayStation, botón menos en Nintendo), los botones hacen otra acción, igual a pie, en vehículo y pilotando. Pulsado solo, sin otro botón, el botón Vista dice tu estado: vida, arma y munición.</p>
 <ul>
-<li>视图 + A（PlayStation 为叉，Nintendo 为 B）：我在哪里：区域、楼层、地面、高度、网格、最近的旗帜和战线。</li>
-<li>视图 + B（PlayStation 为圆，Nintendo 为 A）：罗盘航向。</li>
-<li>视图 + X（PlayStation 为方，Nintendo 为 Y）：各旗帜的状态。</li>
-<li>视图 + Y（PlayStation 为三角，Nintendo 为 X）：接管小队中的下一名士兵（阵亡后也可以）。</li>
-<li>视图 + LB（PlayStation 为 L1，Nintendo 为 L）：无线电菜单。</li>
-<li>视图 + RB（PlayStation 为 R1，Nintendo 为 R）：给你的小队下命令。</li>
-<li>视图 + 按下左摇杆（PlayStation 为 L3）：全部动作列表：选一个就执行（为手柄设计）。</li>
-<li>视图 + 按下右摇杆（PlayStation 为 R3）：转向最后向你射击的人。</li>
-<li>视图 + 十字键上：路线的下一段：往哪走、还有多远。</li>
-<li>视图 + 十字键下：到目的地的直线方向和距离。</li>
-<li>视图 + 十字键左：当前任务或模式的目标。</li>
-<li>视图 + 十字键右：附近的车辆以及是否有空位。</li>
-<li>视图 + 菜单键（PlayStation 为 Options 键，Nintendo 为加号键）：当前时刻的按键帮助。</li>
+<li>Vista y A (Equis en PlayStation, B en Nintendo): Dónde estoy: zona, planta, suelo, altura, cuadrícula, bandera más cercana y frente.</li>
+<li>Vista y B (Círculo en PlayStation, A en Nintendo): Rumbo de brújula.</li>
+<li>Vista y X (Cuadrado en PlayStation, Y en Nintendo): Estado de las banderas.</li>
+<li>Vista y Y (Triángulo en PlayStation, X en Nintendo): Tomar el control del siguiente soldado de tu pelotón (también cuando has caído).</li>
+<li>Vista y LB (L1 en PlayStation, L en Nintendo): Menú de radio.</li>
+<li>Vista y RB (R1 en PlayStation, R en Nintendo): Órdenes a tu escuadra.</li>
+<li>Vista y Pulsar la palanca izquierda (L3 en PlayStation): Lista de todas las acciones: elige una y se hace (pensada para el mando).</li>
+<li>Vista y Pulsar la palanca derecha (R3 en PlayStation): Girar hacia quien te disparó por última vez.</li>
+<li>Vista y Cruceta arriba: Siguiente tramo de la ruta: hacia dónde y a cuánto.</li>
+<li>Vista y Cruceta abajo: Dirección y distancia en línea recta al destino.</li>
+<li>Vista y Cruceta izquierda: Objetivo actual de la misión o del modo.</li>
+<li>Vista y Cruceta derecha: Vehículos cercanos y si tienen sitio.</li>
+<li>Vista y Botón Menú (botón Options en PlayStation, botón más en Nintendo): Ayuda de las teclas de este momento.</li>
 </ul>
-<p>阵亡时，A 或 Y 打开出生菜单，菜单键打开暂停。在“选项 → 手柄”中，“测试手柄”会读出你按下的每个按钮的名称以及它在步行时的作用。</p>
-<h3 id="mando-todo">手柄的全部动作</h3>
-<p>用手柄可以做键盘能做的一切。没有专属按钮的动作都在全部动作列表里：视图 + 按下左摇杆打开（在车辆和驾驶时，单独按下左摇杆也可以）；键盘上是<kbd>Shift</kbd> + <kbd>F1</kbd>。用十字键选择一个动作，按 A 立即执行。连接手柄时，按键帮助（<kbd>F1</kbd>）也会读出每个动作对应的按钮。</p>
-<h3 id="mando-texto">用手柄输入</h3>
+<p>Al caer, A o Y abren el menú de aparición y el botón Menú abre la pausa. En Opciones, Mando, «Probar el mando» dice el nombre de cada botón que pulses y lo que hace a pie.</p>
+<h3 id="mando-todo">Todas las acciones con el mando</h3>
+<p>Con el mando se puede hacer todo lo que se hace con el teclado. Lo que no tiene botón propio está en la lista de todas las acciones: Vista y pulsar la palanca izquierda (en vehículo y pilotando, también pulsar la palanca izquierda sola) la abre; con el teclado es <kbd>Mayúsculas</kbd> + <kbd>F1</kbd>. Se elige una acción con la cruceta y A, y se hace en el momento. La ayuda de teclas (<kbd>F1</kbd>) dice también el botón de cada acción cuando hay un mando conectado.</p>
+<h3 id="mando-texto">Escribir con el mando</h3>
 <ul>
-<li>十字键上下：选择字母（每个都会读出）。LB 和 RB：一次跳十个。</li>
-<li>十字键右：输入选中的字母。十字键左：删除最后一个。</li>
-<li>X：朗读已输入的内容。视图：帮助。A：确认。B：取消。</li>
+<li>Cruceta arriba y abajo: elegir letra (se dice cada una). LB y RB: saltar de diez en diez.</li>
+<li>Cruceta derecha: escribir la letra elegida. Cruceta izquierda: borrar la última.</li>
+<li>X: leer lo escrito. Vista: ayuda. A: aceptar. B: cancelar.</li>
 </ul>
-<h3 id="mando-explorador">用手柄使用地图浏览器</h3>
+<h3 id="mando-explorador">El explorador del mapa con el mando</h3>
 <ul>
-<li>十字键：把光标向北、南、东或西移动。</li>
-<li>LB 和 RB：在 5 米、25 米和 100 米之间切换步长。</li>
-<li>X：光标相对你在哪里。Y：帮助；连按两下 Y：地点列表。</li>
-<li>视图：回到你的位置。A：把信标放在光标处。B：退出。</li>
+<li>Cruceta: mover el cursor al norte, sur, este u oeste.</li>
+<li>LB y RB: cambiar el paso entre 5, 25 y 100 metros.</li>
+<li>X: dónde está el cursor respecto a ti. Y: ayuda; Y dos veces seguidas: lista de lugares.</li>
+<li>Vista: volver a tu posición. A: poner la baliza en el cursor. B: salir.</li>
 </ul>
-<p>返回<a href="manual.html">手册</a>。</p>
+<p>Volver al <a href="manual.html">manual</a>.</p>
 </body>
 </html>

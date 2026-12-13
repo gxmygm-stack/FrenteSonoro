@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>声音前线内容编辑器手册</title>
+<style>
+body { font-family: Segoe UI, Arial, sans-serif; line-height: 1.5; max-width: 50em; margin: 1em auto; padding: 0 1em; }
+kbd { font-family: inherit; font-weight: bold; }
+</style>
+</head>
+<body>
+<main>
+<h1>声音前线内容编辑器手册</h1>
+<p>用编辑器可以修改游戏的全部内容，也可以创建新内容：武器、兵种、车辆、军队（国家）、电脑士兵智能、玩家配置方案、地图、任务、战役、声音、声音包、语音语句、语言，以及完整的模组（含模组信息、地图、音乐谱和翻译）。</p>
+<p>编辑器完全可以用键盘和读屏软件（NVDA、JAWS 或讲述人）操作。每条命令都会用语音和状态栏说明结果。</p>
+
+<h2>如何打开</h2>
+<ul>
+<li>运行游戏目录里的 <strong>editor.bat</strong>。</li>
+<li>或者在命令行中运行：<code>.venv\Scripts\pythonw.exe editor.py</code>。</li>
+<li>如果出错，编辑器会用消息提示，并记录在 <strong>data\logs\editor.log</strong>。</li>
+</ul>
+
+<h2>受保护文件与可读文件</h2>
+<p>每个数据文件只以两种形式之一存在，不会同时有两种：</p>
+<ul>
+<li><strong>受保护</strong>，扩展名 <strong>.fsd</strong>（Frente Sonoro 数据）。它经过加密和签名：不能用文本编辑器打开或修改，被篡改或损坏的文件会被游戏拒绝。在编译版游戏中，所有数据都是 .fsd。</li>
+<li><strong>可读</strong>，扩展名 <strong>.json</strong>。可以用任何文本编辑器阅读和修改。源代码和手写模组使用这种形式。</li>
+</ul>
+<p>编辑器以同样方式打开两种形式。文件列表会说明每个文件是受保护还是可读。</p>
+
+<h2>窗口</h2>
+<p>窗口有三个区域，按 <kbd>Tab</kbd> 依次是：</p>
+<ol>
+<li><strong>文件列表</strong>（<kbd>Alt+L</kbd>）：一棵树，每个类别一个分支：武器、兵种、车辆、军队（国家）、电脑士兵智能、玩家配置方案、自带地图、你的地图、自带任务、你的任务、战役、声音、声音包、语音、语言和模组。按<kbd>回车</kbd>打开选中的文件。</li>
+<li><strong>结构</strong>（<kbd>Alt+T</kbd>）：以树形显示打开文件的内容。每个元素这样读出：“键：概要值，类型”。例如“伤害：55，整数”或“步枪：栓动步枪，含 16 个字段的对象”。左右箭头展开和折叠。</li>
+<li><strong>值</strong>（<kbd>Alt+V</kbd>）：编辑结构中选中元素的编辑器。<ul> <li>文本和数字：一个文本框。按<kbd>回车</kbd>或离开字段会应用更改；<kbd>Esc</kbd>撤销并回到结构。长文本有多行字段：用<strong>应用更改</strong>按钮（<kbd>Alt+C</kbd>）或离开字段来应用。</li>
+<li>是/否：一个复选框。空格键切换，立即生效。</li>
+<li>封闭列表的值：一个下拉列表，立即生效。地图的生物群系、任务目标的类型和类别、任务的时刻、天气、警报和推荐兵种、兵种的武器（包括主武器）和座位的武器、人物的语音、武器的模式、车辆的类别和运动方式、声音的类别、语句的组、阵营（A 或 B）和归属（中立、A 或 B）、难度，都是这样。新字段也一样：地图的地貌和战争（时代）；某一方的军队及其替换车辆；手动放置车辆的阵营（中立、A、B 或旗帜）；武器或车辆的家族（“base”）、型号和国家；军队的武器和车辆、时代和阵营；电脑士兵智能的等级；模组的音乐；乐谱的调式。空文本读作“（空）”，而在军队的车辆中，“（空：null，没有）”表示该军队没有这种车辆。</li>
+<li>对象和列表：只读字段及其摘要。里面的内容要在结构中编辑。</li>
+</ul>
+</li>
+</ol>
+<p>下面是<strong>信息</strong>（<kbd>Alt+I</kbd>），包含路径、类型、<strong>该字段的用途</strong>（例如武器里的“napalm”或电脑士兵智能里的“reaccion_s”是什么，及其范围）、可选值和文件文档，以及<strong>保存</strong>（<kbd>Alt+G</kbd>）和<strong>测试地图</strong>（<kbd>Alt+P</kbd>）按钮。</p>
+
+<h2>编辑</h2>
+<p>这些命令在“编辑”菜单和结构的右键菜单中（应用程序键或<kbd>Shift+F10</kbd>）：</p>
+<ul>
+<li><strong>撤销</strong>（<kbd>Ctrl+Z</kbd>）和<strong>重做</strong>（<kbd>Ctrl+Y</kbd>）。可撤销任何更改：一个值、添加或删除的元素、模板、导入。保留最近 50 次更改。如果焦点在已输入内容的文本框中，会先撤销该框中输入的内容。</li>
+<li><strong>添加</strong>（<kbd>Ctrl+N</kbd>）：询问加在哪里（选中元素内部或旁边）、如果是对象则询问键名，以及值的类型。“复制最后一个同级元素”选项会把所有字段都填好。</li>
+<li><strong>从模板添加</strong>（<kbd>Ctrl+T</kbd>）：用表单创建完整元素。提供的模板取决于打开的文件和选中的元素：下文有说明。</li>
+<li><strong>复制</strong>（<kbd>Ctrl+D</kbd>）：在下面复制该元素。对象的副本名为原名加“_copia”。</li>
+<li><strong>删除</strong>（结构中按<kbd>Delete</kbd>）：要求确认。如果删除的武器被某个兵种或车辆使用，提示会说明。</li>
+<li><strong>上移</strong>和<strong>下移</strong>（<kbd>Alt+上箭头</kbd>和<kbd>Alt+下箭头</kbd>）：改变顺序，例如任务目标的顺序。</li>
+<li><strong>重命名键</strong>（<kbd>F2</kbd>）：更改对象中元素的标识符。如果元素有“id”字段，也会一并更改。如果其他文件使用了旧名称，编辑器会提示你也去那里修改。</li>
+<li><strong>编辑值</strong>（<kbd>F6</kbd>，或在值上按<kbd>回车</kbd>）：把焦点移到值编辑器。</li>
+<li><strong>查找</strong>（<kbd>Ctrl+F</kbd>）、<strong>查找下一个</strong>（<kbd>F3</kbd>）和<strong>查找上一个</strong>（<kbd>Shift+F3</kbd>）：在键和值中查找。</li>
+<li><strong>查看下一个未翻译文本</strong>（<kbd>F4</kbd>）：在翻译目录中，跳到下一个空文本，并把焦点放在其值上以便输入译文。</li>
+</ul>
+<p>以下划线开头的键，如“_info”，是文档说明：游戏不使用。</p>
+
+<h2>模板</h2>
+<p>模板是每个字段带标签的表单。确认后，元素会添加到相应位置并在结构中选中。如果某项数据无效，例如标识符含空格或已存在，编辑器会说明，表单保持打开以便修正。一切都可以用<kbd>Ctrl+Z</kbd>撤销。</p>
+<p>标识符（武器、兵种、车辆、声音、语句、声音包）只能使用不带重音的小写字母、数字和下划线，例如“fusil_largo”。</p>
+<h3>武器</h3>
+<ul>
+<li><strong>新武器</strong>：标识符、名称、家族（base）、军队（国家）和射击模式。<ul> <li><strong>家族</strong>是它所源自的通用武器：步枪、卡宾枪、冲锋枪、机枪、迫击炮、火焰喷射器、霰弹枪……会复制它的全部数值，并把“base”设为它。每支军队用自己的武器替代通用武器。选择“无”可创建新的通用武器。</li>
+<li><strong>国家</strong>是它所属的军队（仅供参考）。</li>
+<li>有十种模式：子弹、投射物、投掷、放置、工具、观察、近身（刀和打击）、炸药（放置后引爆）、火焰（火焰喷射器）和迫击炮（抛物线射击）。选择家族后，“家族的那件”使用家族的武器；没有家族时，复制同模式的一件武器。</li>
+</ul></li>
+</ul>
+<h3>兵种</h3>
+<ul>
+<li><strong>新兵种</strong>：标识符、名称、描述、1 到 5 号槽位各用什么武器（从现有武器中选择）、允许的其他主武器、手榴弹、生命和速度。</li>
+<li><strong>允许的主武器</strong>：选中兵种后，往它的“principales”列表里加一件武器：对局前可在 1 号槽位选择的武器。验证会检查它们存在。</li>
+<li><strong>给兵种的武器</strong>：选中兵种后，把另一件现有武器加到它的槽位里。</li>
+</ul>
+<h3>车辆</h3>
+<ul>
+<li><strong>新车辆</strong>：标识符、名称、家族（base）、军队（国家）、类别（地面、空中、水面或固定）和第一个座位的武器。选择家族（jeep、tanque、caza、helicoptero……）会复制该通用车辆及其座位和武器，并把“base”和“modelo”设为它；每支军队把它放在地图放置该通用车辆的位置。没有家族时，复制同类别的一辆车。直升机是空中类别，运动方式为“helicoptero”。</li>
+<li><strong>座位</strong>：选中车辆后，添加一个座位，含名称、武器以及武器是否随箭头转动（炮塔）。列表中的第一个座位是驾驶者。</li>
+<li><strong>座位的武器</strong>：选中座位后，把另一件武器加到该座位。</li>
+</ul>
+<h3>地图（以及任务中的地图）</h3>
+<ul>
+<li><strong>手动放置的旗帜</strong>：名称、位置、初始归属和占领半径。一旦手动放置旗帜，地图就不再生成自己的旗帜，只使用列表中的（1 到 10 面）。</li>
+<li><strong>手动放置的车辆</strong>：类型、阵营、位置、高度和航向。和旗帜一样：放置第一辆后，地图不再自行放置车辆。</li>
+<li><strong>基地固定位置</strong>：A 方或 B 方基地所在位置。</li>
+<li><strong>旗帜的自定义名称</strong>和<strong>村镇的自定义名称</strong>：地图用来替代自带名称的名称列表。</li>
+<li><strong>A 方（或 B 方）的军队</strong>：如果该方尚未指定国家，从自带和模组的军队中选择。</li>
+<li><strong>A 方（或 B 方）的专属车辆</strong>：只对该方，把地图上的某种通用车辆换成另一种（例如把 tanque 换成 panzer_iii）。</li>
+<li><strong>地图缺失字段</strong>：重新加入信息表中某个字段及其默认值，也包括新字段：paisaje、guerra、historico、orden_banderas、nombres_banderas、nombre_volcan 和 helicopteros。</li>
+</ul>
+<p>位置以米为单位：先东西坐标（x），再南北坐标（y），从地图角落算起，取值 0 到地图尺寸。航向以度为单位，0 朝北。</p>
+<h3>任务</h3>
+<p>每种目标类型都有一个模板，带相应数据。旗帜按任务地图中的编号和名称选择。需要地点的地方，可以是旗帜、坐标（两个以空格分隔的米数，如“550 300”，优先于旗帜），或者在“到达”和“潜行”中，可以是地图上的一个区域。</p>
+<ul>
+<li><strong>占领</strong>一面旗帜。</li>
+<li><strong>防守</strong>一面旗帜若干秒。</li>
+<li><strong>摧毁</strong>旗帜旁的一个目标：生命、类别（仓库、雷达、炮台、桥梁或指挥所）和播报的名称。</li>
+<li><strong>保护</strong>己方目标若干秒。</li>
+<li><strong>消灭</strong>：击毙一定数量的敌人。</li>
+<li><strong>到达</strong>一个区域、旗帜或坐标，带半径。</li>
+<li><strong>生存</strong>：坚持若干秒。</li>
+<li><strong>摧毁车辆</strong>：敌方车辆。</li>
+<li><strong>潜行</strong>：在不被发现的情况下到达某处，带半径。</li>
+<li><strong>消灭军官</strong>：在某地点，带姓名。</li>
+<li><strong>营救</strong>俘虏：地点、姓名、到达半径，以及可选的撤离区域（不填则为你方基地）。</li>
+<li><strong>拾取</strong>文件或物品：地点和所拾物品的名称。</li>
+<li><strong>狙击位</strong>：爬上某座建筑的最高处。游戏会选地点附近最高的建筑；名称可选。</li>
+<li><strong>顶住</strong>：在你的阵位上，击毙成波次进攻的一定数量敌人：每波敌人数、波次间隔秒数、需要坚持的秒数（0 表示不计时），以及失败前可以离开阵位的秒数。</li>
+<li><strong>猎杀狙击手</strong>：地点附近藏有多少敌方射手。</li>
+<li><strong>任务缺失字段</strong>：添加某项设置及其默认值（见“任务设置”）。</li>
+</ul>
+<p>目标按顺序完成：用上移和下移调整顺序。之后用“重建任务简报”，让开场文本叙述新的目标。</p>
+<h3>任务设置</h3>
+<p>除了阵营、难度、票数和士兵数，任务还可以带这些字段，在结构中编辑（缺失时用“任务缺失字段”模板添加）：</p>
+<ul>
+<li><strong>hora</strong>：day（白天）、atardecer（黄昏）或 noche（夜晚）。</li>
+<li><strong>clima</strong>：despejado（晴）、niebla（雾）、lluvia（雨）、tormenta（暴风雨）或 viento（大风）。</li>
+<li><strong>sigilo</strong>：是或否。这是不应被发现的任务。</li>
+<li><strong>guardias</strong>：是或否。有可以发出警报的守卫。</li>
+<li><strong>alarma</strong>：警报触发后的结果：refuerzos（增援，敌人赶来）或 falla（失败，任务告吹）。</li>
+<li><strong>refuerzos</strong>：警报后赶来多少敌人。</li>
+<li><strong>clase_recomendada</strong>：玩家初始兵种，从现有兵种中选择。</li>
+<li><strong>tiempo_limite</strong>：完成任务限时秒数；0 表示不限时。</li>
+</ul>
+<p>“新建 → 任务”菜单提供游戏生成器的全部模板：突击、防守、破坏、渗透、反坦克、登陆、生存、无声渗透、营救、突袭、狙击手、猎杀狙击手、守护天使、射手对决和混合。潜行类模板自带时刻、守卫、警报和推荐兵种。</p>
+<h3>战役</h3>
+<ul>
+<li><strong>从文件复制任务</strong>：把自带或你自己的任务（连同地图和目标）复制进战役，并给它设置章节标题和开始、结束旁白，西班牙语和英语各一份。</li>
+<li><strong>生成任务</strong>：用游戏生成器生成任务（地图、模板、阵营、难度、名称和种子），并设置章节和旁白。</li>
+<li><strong>人物</strong>：标识符、姓名、语音（游戏语音之一）以及西班牙语和英语描述。</li>
+<li><strong>其他语言的文本</strong>：选中某种语言的文本（例如战役名称），为它添加另一种语言，如“fr”。</li>
+<li>选中战役中的某个任务（或其中的元素）时，还会提供其目标和地图的模板。</li>
+</ul>
+<h3>在声音目录、语音和语言中</h3>
+<ul>
+<li><strong>目录中的新声音</strong>：键、类别、组、是否循环、描述、生成器配方和变体数量。</li>
+<li><strong>新语音语句</strong>：键、西班牙语文本、英语文本和组（无线电、命令、喊声或指挥）。</li>
+<li><strong>新语音</strong>：键、阵营、性别、描述和生成器语音。</li>
+<li><strong>翻译文本</strong>：西班牙语原文及其译文。保留花括号中的占位符，如 {n}。</li>
+</ul>
+<h3>在军队（国家）中</h3>
+<ul>
+<li><strong>新军队</strong>：标识符、名称、军队名称、复数族称、阵营、时代（segunda_guerra、vietnam 或你写的新时代，如“corea”）、新时代的名称、描述，以及可选的、用来复制武器和车辆表的来源军队。</li>
+<li><strong>某家族的武器</strong>：选中军队后，指定它用什么武器替代通用武器。没有武器时列表为空：该军队没有这种武器。</li>
+<li><strong>给家族的武器</strong>：选中某家族的列表（例如 eeuu、armas、subfusil）后，添加另一件武器；第一件是自带的，其余在出生时选择。</li>
+<li><strong>军队的车辆</strong>：指定在地图放置通用车辆的位置使用什么车辆。“无”保存为 null：该军队没有这种车，也不会放置。</li>
+</ul>
+<h3>在电脑士兵智能中</h3>
+<ul>
+<li><strong>某军队的 doctrine（战术条令）</strong>：选择一个尚无条令的军队，设置攻击性和谨慎度（与难度等级相加）以及偏好的交战距离。其余字段用“添加”加入，或从其他条令复制。</li>
+<li><strong>难度等级</strong>：复制一个等级（recluta、regular、veterano、elite）并改名，以修改其参数。</li>
+<li><strong>菜单或任务的难度</strong>：指定某个难度使用哪个等级。任务可以在其“dificultad”字段中使用新等级。</li>
+</ul>
+<h3>在玩家配置方案中</h3>
+<ul>
+<li><strong>玩家配置方案</strong>和<strong>配置方案附加组件</strong>：标识符、名称、描述（游戏中按 F1 读出的内容），以及可选的、作为起点的另一方案选项。配置方案会自动获得下一个顺序号。</li>
+<li><strong>给配置方案的选项</strong>：选中方案或附加组件后，添加一项游戏选项（“seccion.clave”，如 juego.dificultad 或 audio.hrtf）及其出厂值，之后再修改。列表只提供存在且配置方案可以更改的选项（绝不包含语言、名称、按键和统计）。</li>
+</ul>
+<h3>在模组中</h3>
+<ul>
+<li><strong>更改自带元素</strong>：把自带武器、兵种、车辆或军队复制进模组，可以整份复制，也可以只复制你写出的字段（以逗号分隔，例如“daño, alcance”）。然后修改其数值。</li>
+</ul>
+
+<h2>武器、车辆和地图的新字段</h2>
+<p>在结构中选择这些字段时，“信息”和<kbd>Ctrl+H</kbd>会说明用途。</p>
+<ul>
+<li>武器：<strong>base</strong>（通用家族）、<strong>nacion</strong>、<strong>perdigones</strong>（霰弹枪弹丸数）、<strong>emplazada</strong>（只有蹲下或卧倒才准的机枪）、<strong>ruido</strong>（枪声可闻距离，米）、<strong>napalm</strong>（含 radius、duracion 和 daño 的对象）、<strong>antipersona</strong>、<strong>direccional</strong>、<strong>activacion</strong> 和 <strong>sin_explosion</strong>（地雷与陷阱）、<strong>sonido_vacio</strong>、<strong>alcance_min</strong>（迫击炮）和 <strong>cono</strong>（火焰喷射器）。</li>
+<li>车辆：<strong>base</strong>、<strong>modelo</strong>、<strong>nacion</strong>、<strong>sirena</strong>（俯冲时的声音）、<strong>subida</strong>（直升机）以及运动方式 <strong>helicoptero</strong>。</li>
+<li>地图：<strong>paisaje</strong>（nieve 雪、ruinas 废墟、selva 丛林、volcan 火山、bocage 树篱田、estepa 草原、montana 山地、tropical 热带或空）、<strong>guerra</strong>、<strong>historico</strong>（会出现在历史战役中）、<strong>nombres_banderas</strong> 与 <strong>orden_banderas</strong>、<strong>nombre_volcan</strong>、<strong>helicopteros</strong>，以及每一方的 <strong>nacion</strong>、<strong>vehiculos</strong>（通用类型：车辆）和 <strong>tuneles</strong>。</li>
+</ul>
+
+<h2>“新建”菜单</h2>
+<p>无需先找文件即可创建内容：</p>
+<ul>
+<li><strong>武器</strong>、<strong>兵种</strong>、<strong>车辆</strong>和<strong>军队（国家）</strong>：打开自带文件及相应模板。如果你已打开同类型的模组文件，则在模组中创建元素。</li>
+<li><strong>电脑士兵智能</strong>和<strong>玩家配置方案</strong>：打开其文件（或已打开模组的文件）并提供模板。</li>
+<li><strong>地图</strong>（<kbd>Ctrl+Shift+M</kbd>）：询问名称、生物群系和种子，创建含全部生成器字段的信息表。按“保存”后存入“你的地图”。</li>
+<li><strong>任务</strong>（<kbd>Ctrl+Shift+I</kbd>）：询问地图、模板（突击、防守、破坏、渗透、反坦克、登陆、生存或混合）、阵营、难度、名称和种子。生成任务及其目标和简报。存入“你的任务”。</li>
+<li><strong>目录中的声音</strong>、<strong>语音语句</strong>和<strong>翻译文本</strong>：打开相应文件及模板。翻译文本如果有多种语言，会询问写入哪一种。</li>
+<li><strong>语言</strong>：询问代码（如 fr 或 pt_br）以及该语言中语言的名称。创建 data\idiomas\代码 文件夹，内含游戏全部未翻译文本的目录并打开它。用<kbd>F4</kbd>从一个未译文本跳到下一个。仍未翻译的内容显示为西班牙语。</li>
+<li><strong>声音包</strong>：询问标识符、名称、作者、版本、描述和许可。创建 data\sonidos\packs\标识符 及其信息表，并打开该包的声音列表。</li>
+<li><strong>战役</strong>（字母 Ñ）：询问标识符、西班牙语和英语名称、阵营和描述。创建不含任务的 data\campanas\标识符 并打开；之后用<kbd>Ctrl+T</kbd>添加任务和人物。</li>
+<li><strong>模组</strong>：询问模组信息（标识符、名称、作者、版本、描述、许可、所需游戏版本、其音乐是叠加还是替换自带音乐、安装时是否启用）以及初始包含哪些文件（武器、兵种、车辆、军队、电脑士兵智能、声音目录和语音语句）。创建 data\mods\标识符 及其 mod.json、LEEME.txt 和全部文件夹，并打开信息表。见“模组”。</li>
+</ul>
+<p>在编译版游戏中，新地图、任务、战役、声音包、模组和语言以受保护形式创建；在源代码中则可读。</p>
+
+<h2>战役</h2>
+<p>战役把有剧情的任务串联起来。其文件在 data\campanas，包含：</p>
+<ul>
+<li><strong>id</strong>（标识符）、<strong>orden</strong>（在战役列表中的位置）和<strong>equipo</strong>（A 或 B）。</li>
+<li><strong>nombre</strong>、<strong>descripcion</strong>、<strong>prologo</strong> 和 <strong>epilogo</strong>：按语言分的文本，每种语言一个键（“es”“en”……）。名称中的西班牙语必填；某种语言缺失时用西班牙语读出。</li>
+<li><strong>personajes</strong>：人物列表，每人有 id、姓名、语音和按语言的描述。</li>
+<li><strong>misiones</strong>：按顺序排列的任务列表。每个都是完整任务（含地图、目标和设置），外加按语言的<strong>capitulo</strong>、<strong>narracion_inicio</strong> 和 <strong>narracion_fin</strong>。</li>
+</ul>
+<p>任务可用上移、下移调整顺序（<kbd>Alt+上箭头</kbd>和<kbd>Alt+下箭头</kbd>），用<kbd>Delete</kbd>删除，一切可用<kbd>Ctrl+Z</kbd>撤销。选中任务后，<strong>测试任务</strong>（<kbd>Shift+F5</kbd>）会连同章节和旁白描述它，<strong>测试地图</strong>（<kbd>F5</kbd>）描述其地图，<strong>重建简报</strong>为它写出简报。验证使用游戏的验证，并另外把每个任务当作独立文件检查、检查按语言的文本以及人物是否重名。没有任务的战役不会出现在游戏中。</p>
+
+<h2>声音包</h2>
+<p>声音包替换它自带的声音；其余声音照常播放。包内文件以目录中的键命名（例如 disparo_fusil.ogg），变体带编号（disparo_fusil__2.ogg）。支持 ogg、wav、flac 和 mp3。</p>
+<p><strong>包内声音</strong>（<kbd>F9</kbd>，“声音”菜单）打开一个窗口，含：</p>
+<ul>
+<li><strong>显示</strong>（<kbd>Alt+M</kbd>）：全部声音、包内已有的或包内没有的。</li>
+<li><strong>声音</strong>（<kbd>Alt+S</kbd>）：列表。每个声音会说明其键、是否在包内（及变体数）、是否有自带版本、是否缺失或由游戏生成，以及描述。</li>
+<li><strong>试听</strong>（<kbd>Alt+E</kbd>，或在列表中按<kbd>回车</kbd>）：播放包内的版本，包内没有则播放自带版本。<strong>试听自带版本</strong>（<kbd>Alt+R</kbd>）和<strong>停止</strong>（<kbd>Alt+D</kbd>）。</li>
+<li><strong>添加或替换</strong>（<kbd>Alt+A</kbd>）：选择声音文件，按该键的名称复制进包，替换原有文件。</li>
+<li><strong>添加变体</strong>（<kbd>Alt+V</kbd>）：作为该键的又一个版本复制进去。</li>
+<li><strong>从包中移除</strong>（<kbd>Alt+Q</kbd>）：从磁盘删除包内该键的文件。会要求确认。</li>
+<li><strong>摘要</strong>（<kbd>Alt+N</kbd>）：报告包内有哪些、缺哪些，以及不对应任何键的文件。</li>
+</ul>
+<p>标记为“合成”的声音由游戏自己生成，不能用声音包替换。</p>
+
+<h2>试听声音</h2>
+<ul>
+<li><strong>试听选中的声音</strong>（<kbd>F8</kbd>）：在目录中选中声音时，播放其自带版本；在语音中选中语句时，播放其第一段西班牙语录音；在带声音键的字段上（例如武器的“sonido”或车辆的“motor”），播放该声音。</li>
+<li><strong>停止声音</strong>（<kbd>Shift+F8</kbd>）。</li>
+</ul>
+
+<h2>保存</h2>
+<ul>
+<li><strong>保存</strong>（<kbd>Ctrl+S</kbd>）：保持文件形式。受保护的仍受保护，可读的仍可读。</li>
+<li><strong>保存为受保护（.fsd）</strong>（<kbd>Ctrl+Shift+P</kbd>）：把文件保存为 .fsd 并删除 .json。</li>
+<li><strong>保存为可读（.json）</strong>（<kbd>Ctrl+Shift+L</kbd>）：把文件保存为 .json 并删除 .fsd。</li>
+<li>写入之前，编辑器会检查文件（见“验证”）。如有错误，会在可逐行浏览的字段中显示，你可以取消或仍然保存。</li>
+<li>上一版本会保留为扩展名 <strong>.bak</strong> 的副本（例如 armas.json.bak 或 armas.fsd.bak）。写入是原子的：断电不会留下半个文件。</li>
+<li><strong>导出副本</strong>（<kbd>Ctrl+E</kbd>）：把副本保存到另一个文件，不改变当前打开的文件。在保存对话框中，类型选择“可读 JSON (*.json)”或“受保护的 Frente Sonoro 数据 (*.fsd)”。</li>
+<li><strong>导入</strong>（<kbd>Ctrl+I</kbd>）：用另一个 .json 或 .fsd 文件的内容替换当前打开文件的内容。保存前不会写入，且可以撤销。</li>
+<li>关闭编辑器或打开另一个有未保存更改的文件时，编辑器会问：保存、不保存或取消。</li>
+</ul>
+<p>打开和导入对话框同时显示 .fsd 和 .json；在类型列表中可以选择只看其中一种。</p>
+
+<h2>测试</h2>
+<ul>
+<li><strong>测试地图</strong>（<kbd>F5</kbd>）：生成当前打开的地图，或当前任务的地图，并描述其内容：旗帜及编号、名称、归属和位置；基地；村镇；按类型分的建筑；区域；跑道；按阵营和类型分的车辆；水域和高度。</li>
+<li><strong>测试任务</strong>（<kbd>Shift+F5</kbd>）：描述当前任务：地图、阵营、难度、票数、士兵、按游戏将播报的方式列出的目标、简报及其错误。如果已保存的简报与目标不再一致，会提示。</li>
+<li><strong>重建任务简报</strong>：按当前目标重新写简报。</li>
+</ul>
+<p>摘要会在可逐行浏览的只读字段中打开；“全部复制”按钮会把它们复制到剪贴板。</p>
+
+<h2>验证</h2>
+<p><strong>验证当前文件</strong>（<kbd>F7</kbd>）和<strong>验证全部</strong>（<kbd>Ctrl+F7</kbd>）会检查以下内容等：</p>
+<ul>
+<li>每个兵种（包括主武器）和每个车辆座位的武器是否存在，兵种是否不超过 5 件。</li>
+<li>武器和车辆的声音（sonido、recarga、explosión、vacío、motor、sirena）是否在声音目录中；在模组中，也在其自己的目录或声音文件夹中。</li>
+<li>武器和车辆的新字段：家族（“base”）、型号和国家是否存在；napalm 是否带 radius、duracion 和 daño；perdigones 是否从 1 起；cono 是否在 0 到 180 度之间；alcance_min 是否小于射程；emplazada、antipersona、direccional 和 sin_explosion 是否为是/否；运动方式是否有效，直升机是否为空中类别。</li>
+<li>军队：武器表中的每个家族和每件武器是否存在，车辆表中的每个类型和每辆车是否存在（或为 null），era 是否为文本，tuneles 是否为整数，以及新军队是否有名称、军队名、族称和时代。</li>
+<li>电脑士兵智能：每个等级的各参数是否在范围内（例如 reaccion_s 为 0 到 10，vista 为 0 到 3，概率为 0 到 1），连发和间隔是否为 [最小值, 最大值]，自定义等级是否基于存在的等级并修改存在的参数，条令是否属于存在的军队且其加值合理，公平性、动态调整、小队，以及每个菜单难度是否使用存在的等级。</li>
+<li>玩家配置方案：标识符不重复、有名称，每个“seccion.clave”选项是否存在于游戏选项中、类型是否相同（是/否、数字、文本或列表），且不是配置方案永远不能更改的项。</li>
+<li>模组信息表：id 是否等于文件夹名，名称、所需游戏版本和音乐（叠加或替换）是否有效。乐谱：情境、速度、主音、调式、拍号和步进。</li>
+<li>武器的模式、车辆的类别，以及数字（伤害、射程、生命……）是否为非负。</li>
+<li>地图：生物群系、地貌、尺寸（500 到 4000 米）、旗帜数（1 到 10）和村镇数（0 到 6）、地形起伏和植被是否在 0 到 1 之间、双方名称、手动放置的旗帜和车辆是否在地图内且类型存在，以及新字段：guerra、historico、orden_banderas、nombres_banderas（不得为空，最多 10 个）、helicopteros，以及每一方的 nacion 和 vehiculos 是否存在、tuneles 是否为整数。</li>
+<li>任务：其地图同样检查，每个目标的类型、目标引用的旗帜是否在地图中、坐标是否在地图内、区域是否存在、需要地点的目标是否有地点、秒数、数量、波次、生命和半径是否大于零，以及设置：hora、clima、alarma、sigilo、guardias、refuerzos、tiempo_limite、推荐兵种是否存在、难度是否为菜单中的或电脑士兵智能的等级（也包括其模组带来的）。</li>
+<li>战役：游戏自身的验证、每个任务、按语言的文本和重名人物。</li>
+<li>声音目录：重复的键和类别。语音：每条语句是否有西班牙语文本。语言：每份译文是否保留花括号占位符。</li>
+</ul>
+<p>模组不要求所有字段，因为模组只带它更改的内容。</p>
+
+<h2>工具</h2>
+<ul>
+<li><strong>保护文件</strong>：把 .json 转换为 .fsd。</li>
+<li><strong>取消保护文件</strong>：把 .fsd 转换为 .json。</li>
+<li><strong>保护 data 中的全部文件</strong>：保护所有仍可读的内容文件。会要求确认。不触碰配置、存档和日志。</li>
+<li><strong>管理模组</strong>（<kbd>Ctrl+Shift+O</kbd>）：已安装模组列表。见“模组”。</li>
+<li><strong>刷新文件列表</strong>（<kbd>Ctrl+R</kbd>，“文件”菜单）：重新读取文件夹。</li>
+</ul>
+
+<h2>帮助</h2>
+<ul>
+<li><kbd>F1</kbd>：本手册。</li>
+<li><kbd>Ctrl+H</kbd>：说明当前焦点控件是什么、有什么用。在对话框和模板表单中也有效。</li>
+</ul>
+
+<h2>按键列表</h2>
+<h3>文件</h3>
+<ul>
+<li><kbd>Ctrl+O</kbd>：打开 .fsd 或 .json 文件。</li>
+<li><kbd>Ctrl+S</kbd>：保存。</li>
+<li><kbd>Ctrl+Shift+P</kbd>：保存为受保护（.fsd）。</li>
+<li><kbd>Ctrl+Shift+L</kbd>：保存为可读（.json）。</li>
+<li><kbd>Ctrl+E</kbd>：导出副本。</li>
+<li><kbd>Ctrl+I</kbd>：导入。</li>
+<li><kbd>Ctrl+R</kbd>：刷新文件列表。</li>
+</ul>
+<h3>编辑</h3>
+<ul>
+<li><kbd>Ctrl+Z</kbd>和<kbd>Ctrl+Y</kbd>：撤销和重做。</li>
+<li><kbd>Ctrl+N</kbd>：添加。</li>
+<li><kbd>Ctrl+T</kbd>：从模板添加。</li>
+<li><kbd>Ctrl+D</kbd>：复制。</li>
+<li><kbd>Delete</kbd>（在结构中）：删除。</li>
+<li><kbd>Alt+上箭头</kbd>和<kbd>Alt+下箭头</kbd>：上移和下移。</li>
+<li><kbd>F2</kbd>：重命名键。</li>
+<li><kbd>F6</kbd>：转到值编辑器。</li>
+<li><kbd>Ctrl+F</kbd>、<kbd>F3</kbd>、<kbd>Shift+F3</kbd>：查找、下一个和上一个。</li>
+<li><kbd>F4</kbd>：下一个未翻译文本。</li>
+</ul>
+<h3>新建</h3>
+<ul>
+<li><kbd>Ctrl+Shift+M</kbd>：新地图。</li>
+<li><kbd>Ctrl+Shift+I</kbd>：新任务。</li>
+<li>其余用<kbd>Alt+N</kbd>加各元素的字母：A 武器、C 兵种、V 车辆、E 军队、B 电脑士兵智能、J 玩家配置方案、S 声音、F 语句、T 文本、D 语言、P 声音包、O 模组、Ñ 战役。</li>
+</ul>
+<h3>工具、声音与帮助</h3>
+<ul>
+<li><kbd>F5</kbd>：测试地图。</li>
+<li><kbd>Shift+F5</kbd>：测试任务（也包括战役中选中的任务）。</li>
+<li><kbd>F7</kbd>：验证当前文件。</li>
+<li><kbd>Ctrl+F7</kbd>：验证全部。</li>
+<li><kbd>F8</kbd>和<kbd>Shift+F8</kbd>：试听和停止选中的声音。</li>
+<li><kbd>F9</kbd>：包内声音。</li>
+<li><kbd>Ctrl+Shift+O</kbd>：管理模组。</li>
+<li><kbd>F1</kbd>：手册。</li>
+<li><kbd>Ctrl+H</kbd>：焦点控件的帮助。</li>
+</ul>
+<h3>转到各区域</h3>
+<ul>
+<li><kbd>Alt+L</kbd>：文件列表。</li>
+<li><kbd>Alt+T</kbd>：结构。</li>
+<li><kbd>Alt+V</kbd>：值。</li>
+<li><kbd>Alt+C</kbd>：应用更改。</li>
+<li><kbd>Alt+I</kbd>：信息。</li>
+<li><kbd>Alt+G</kbd>：“保存”按钮。</li>
+<li><kbd>Alt+P</kbd>：“测试地图”按钮。</li>
+</ul>
+<p>菜单用<kbd>Alt</kbd>加字母打开：A 文件、E 编辑、N 新建、H 工具、S 声音、Y 帮助。</p>
+
+<h2>模组</h2>
+<p>模组在不改动自带内容的情况下扩展游戏。它位于 <strong>data\mods\标识符</strong>，包含：</p>
+<ul>
+<li><strong>mod.json</strong>，信息表：id（文件夹名）、nombre、autor、version、descripcion、licencia、activo_por_defecto（是/否）、requiere_version（如 1.3.0）和 musica（sumar 叠加或 sustituir 替换）。</li>
+<li><strong>LEEME.txt</strong>：在游戏“模组”菜单中阅读的内容。</li>
+<li><strong>datos</strong>：武器、兵种、车辆、国家（军队）和 ia（电脑士兵智能）。只需写更改的部分：例如一个只含“daño”字段的“fusil”对象。新的标识符会添加完整元素。在 naciones 中，自带军队的武器表和车辆表也会合并。</li>
+<li><strong>mapas</strong>、<strong>misiones</strong> 和 <strong>campanas</strong>：与自带内容相同的信息表。<strong>fuentes</strong>：战役脚本。</li>
+<li><strong>sonidos</strong>：含新键的 catalogo.json 和声音文件。<strong>packs</strong>：完整的声音包。</li>
+<li><strong>musica\partituras</strong>：JSON 格式的音乐谱。</li>
+<li><strong>voces</strong>：frases.json 和录音。<strong>idiomas</strong>：翻译（idiomas\代码\textos.json）。</li>
+</ul>
+<p>其所有 JSON 文件都会出现在文件列表的“模组”分支中，显示其在模组内的路径（例如“comandos/datos/naciones.json”），可像自带文件一样编辑、验证和保存。模组文件的验证会考虑模组自身带来的内容：它的武器、车辆、军队、声音和难度等级。</p>
+<p><strong>管理模组</strong>（“工具”菜单，<kbd>Ctrl+Shift+O</kbd>）打开一个窗口，含：</p>
+<ul>
+<li><strong>模组</strong>（<kbd>Alt+M</kbd>）：已安装模组列表。每个显示名称、是否启用、版本和作者。<kbd>空格</kbd>启用或停用，<kbd>回车</kbd>打开其信息表。</li>
+<li><strong>所选模组的详情</strong>（<kbd>Alt+D</kbd>）：其信息表以及各文件夹中的文件数，只读。</li>
+<li><strong>启用或停用</strong>（<kbd>Alt+A</kbd>）：保存到 data\config\mods.json，与游戏的“模组”菜单相同。重新打开游戏后生效。</li>
+<li><strong>打开信息表（mod.json）</strong>（<kbd>Alt+F</kbd>）和<strong>打开模组的其他文件</strong>（<kbd>Alt+O</kbd>）：关闭窗口并在编辑器中打开文件。</li>
+<li><strong>新建模组</strong>（<kbd>Alt+N</kbd>）和<strong>关闭</strong>（<kbd>Alt+E</kbd>或<kbd>Esc</kbd>）。</li>
+</ul>
+<p>在新建模组表单中，每个字段都有字母：I 标识符、N 名称、U 作者、V 版本、D 描述、L 许可、J 游戏版本、M 音乐、F 默认启用，以及文件：R 武器、S 兵种、H 车辆、E 军队、G 电脑士兵智能、O 声音目录和 Z 语音语句。完整的模组制作指南在 docs\mods.md。</p>
+</main>
+</body>
+</html>

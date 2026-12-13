@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>声音前线的声音包、音乐与语音</title>
+<style>body{font-family:Segoe UI,Arial,sans-serif;font-size:1.1em;line-height:1.5;max-width:50em;margin:1em auto;padding:0 1em}kbd{font-family:inherit;font-weight:bold}code{font-family:Consolas,monospace}</style>
+</head>
+<body>
+<h1>声音前线的声音包、音乐与语音</h1>
+<p>声音前线无需编程即可自定义：用声音包替换音效，为每种游戏情境放入你自己的音乐，并替换录音语音。一切都只需把文件复制到游戏的 data 文件夹中。返回<a href="manual_zh.html">手册</a>。</p>
+
+<h2 id="packs">声音包</h2>
+<h3>什么是声音包</h3>
+<p>声音包是 <code>data\sonidos\packs</code> 中的一个文件夹，用其他声音替换游戏的部分声音。不必全部替换：包中没有的声音仍使用自带音效。游戏在 <code>data\sonidos\packs\ejemplo</code> 中附带一个示例包，可复制作为模板。</p>
+<p>从 1.3.0 版起，出厂播放的是“真实录音（CC0）”，位于 <code>data\sonidos\packs\real_cc0</code>：公有领域或 CC0 许可的真实录音，常见音效有多个版本，武器、车辆和飞机在其有 CC0 录音时也使用录音。每个文件的署名信息（原题、作者、页面、许可及所做修改）在其文件夹的 CREDITOS.md 文件中。如果你原先选择的是自带音效，打开 1.3.0 时会一次性切换到该包；之后你若再选回自带音效，则予以尊重。合成生成的声音仍以“生成音效”列在列表中。</p>
+<p>模组也可以带来完整的声音包；例如“时代之声”模组带来“档案录音”包。模组启用期间，它们与其他包出现在同一列表中。</p>
+<p>模组还可以为自己的声音提供某个包的版本：模组内的 <code>packs\real_cc0</code> 文件夹及其录音。使用自带包“真实录音”时播放这些录音；使用“生成音效”时播放模组的合成音。十个示例模组都这样做，使用 Freesound 的 CC0 录音，署名在 <code>packs\real_cc0\CREDITOS.md</code>。</p>
+
+<h3>声音包包含什么</h3>
+<ol>
+<li>一个 <code>pack.json</code> 文件（或 <code>pack.fsd</code>，编译版游戏使用的受保护版本；游戏两种都读），含以下数据：nombre（游戏中显示的名称）、autor、version、descripcion 和 licencia。复制示例包的该文件并修改。</li>
+<li>声音文件。每个文件与它所替换的声音键完全同名，再加上扩展名。例如 <code>disparo_fusil.ogg</code> 替换栓动步枪的枪声。支持 OGG、WAV 和 FLAC。</li>
+<li>如果想让同一声音有多个版本以免每次都一样，加两个下划线和数字：<code>disparo_fusil__2.ogg</code>、<code>disparo_fusil__3.ogg</code>。游戏每次随机选一个。</li>
+</ol>
+<h3>后备音效：每件武器的声音</h3>
+<p>许多声音有后备：另一个更通用的声音，在缺少自身声音时使用。例如某件特定历史武器的枪声，后备是其家族的通用枪声。游戏查找声音时，先在声音包和已启用模组中找精确的键；如果没有，再在包中找其后备，最后才使用自带音效。这样，一个只提供机枪通用枪声的真实录音包会把它用于所有机枪，而不会在真实录音中混入合成音。不必为每件历史武器都录制声音：通用音效就够了，再按需添加特定音效。</p>
+<p>有些声音是可选的，例如某些语音：如果没有文件，就什么都不响，而不会用替代音。</p>
+<h3>给某件特定武器的声音</h3>
+<p>拉栓、装填、弹夹打空时的“叮”声和枪声可以只给一件武器，而不影响其他武器。文件名为声音名、一个下划线和武器标识符（内容编辑器中“武器”里显示的那个）：</p>
+<ul>
+<li><code>cerrojo_mosin_nagant.ogg</code>：每次射击后的拉栓声，仅用于莫辛-纳甘。其他栓动步枪仍用 <code>cerrojo.ogg</code>。</li>
+<li><code>recarga_kar98k.ogg</code>：装填声，仅用于 Kar98k。</li>
+<li><code>vacio_m1_garand.ogg</code>：弹夹打空时的声音，仅用于加兰德（替换其“叮”声）。任何武器都可以有自己的。</li>
+<li><code>disparo_m1_garand.ogg</code>：枪声，仅用于该武器。</li>
+</ul>
+<p>多个版本同样有效：<code>cerrojo_mosin_nagant__2.ogg</code>。如果该武器有基础武器（例如由普通步枪衍生的精确步枪），在没有自身声音时，基础武器的声音对它有效。只需把文件放进包中：游戏加载时会自动找到。</p>
+<h3>在哪里查看键</h3>
+<p>完整键列表及各声音的含义在 <code>data\sonidos\catalogo.json</code> 中，<code>data\sonidos\serie</code> 中的文件与其键同名。请按原样书写键：小写、下划线。编译版游戏中目录是受保护的（catalogo.fsd）：用编辑器（FrenteSonoroEditor.exe）打开，或查阅 GitHub 项目仓库中的可读副本。编辑器也能新建声音包（“新建”→“声音包”），并有窗口查看包内有哪些声音、试听，以及添加、替换或移除文件。游戏内“认识声音”会播放每个声音及其描述，有助于了解你在替换什么。自带目录有 282 个声音；除 20 个定向提示音外，全部都可以用声音包替换。模组可以向目录中添加新声音。</p>
+<h3>声音制作建议</h3>
+<ul>
+<li>以 3D 方式播放的音效（枪声、脚步、发动机、命中）应为单声道：游戏会把它们定位在空间中。环境声可以是立体声。</li>
+<li>循环声音（发动机、环境）的首尾应衔接得听不出跳变。</li>
+<li>开头不要有长段静音：动作一发生声音就应响起。</li>
+<li>不要把音量推到最大：留出余量以便混音。</li>
+</ul>
+<h3>不能替换的声音</h3>
+<p>定向提示音由游戏自身生成，不随声音包或版本变化，以便学一次就永久有效。共二十个：信标及其到达、墙壁、水域、坠落、门和楼梯的提示，四个雷达信号（友军、敌军、车辆和旗帜），瞄准音与锁定目标音，飞机升降速率表和地平线，近距传感器，测深，手榴弹警告、危险警告和北向标记。它们位于“认识声音”的“定向（固定提示音）”组中。如果声音包带来这些键的文件，不会被使用。</p>
+<h3>在游戏中选择声音包</h3>
+<ol>
+<li>把声音包文件夹复制到 <code>data\sonidos\packs</code> 中。</li>
+<li>在游戏中：“选项”→“声音与音乐”→“声音包”。用左右箭头选择包。立即加载。</li>
+<li>要回到合成生成的音效，选择“生成音效”；要回到真实录音，选择“真实录音（CC0）”。</li>
+</ol>
+<h3>分享声音包</h3>
+<p>只使用你自己制作的声音，或许可证允许分享的声音，如 CC0 或 CC BY，并在 <code>pack.json</code> 中写明许可和作者。如果许可要求署名，请在描述或文件夹中的文本文件里注明。示例包为 CC0：其声音由扩展声音生成器通过物理建模合成，不含录音。</p>
+
+<h2 id="musica">你自己的音乐</h2>
+<p>音乐在 <code>data\musica</code> 中，每种游戏情境一个文件夹。进入该情境时，游戏从其文件夹中随机选一首曲子循环播放，切换时有淡入淡出。</p>
+<h3>文件夹</h3>
+<ul>
+<li><code>menu</code>：主菜单。</li>
+<li><code>carga</code>：准备对局期间。</li>
+<li><code>briefing</code>：快速对局和任务菜单。</li>
+<li><code>entrenamiento</code>：教程和自由训练。</li>
+<li><code>combate_calma</code>：对局中，附近无战斗。最好非常轻、低沉，以免盖住用于定位的音效。</li>
+<li><code>combate_tension</code>：附近有敌人或刚发生战斗。</li>
+<li><code>combate_intenso</code>：战斗正酣。</li>
+<li><code>aire</code>：驾驶飞机时。</li>
+<li><code>mar</code>：在舰船或艇上时。</li>
+<li><code>victoria</code> 和 <code>derrota</code>：对局结束时；只播放一次。</li>
+<li><code>creditos</code>：制作人员名单。</li>
+<li><code>generador</code>：地图和任务生成器。</li>
+<li><code>sigilo</code>：潜行任务。</li>
+</ul>
+<h3>各时代的音乐</h3>
+<p>在越南战争的对局中，如果存在以情境名加 <code>_vietnam</code> 命名的文件夹，就播放它而不是普通版本。游戏附带 <code>aire_vietnam</code>、<code>briefing_vietnam</code>、<code>combate_calma_vietnam</code>、<code>combate_tension_vietnam</code>、<code>combate_intenso_vietnam</code>、<code>sigilo_vietnam</code>、<code>victoria_vietnam</code> 和 <code>derrota_vietnam</code>。没有对应时代文件夹的情境使用普通版本。模组可以用同样方式带来其时代的音乐，在其时代名后加后缀。模组为第二次世界大战提供的音乐（以 _segunda_guerra 结尾的文件夹）会叠加到自带音乐上；其他时代的音乐则在该时代的对局中替换自带音乐。</p>
+<h3>如何放入</h3>
+<ul>
+<li>把你的文件复制到想要的文件夹。支持 OGG、MP3、WAV 和 FLAC；推荐 OGG 或 MP3，立体声，44,100 Hz。</li>
+<li>文件名无所谓；文件夹名不行：不要更改。</li>
+<li>如果留下多个文件，每次随机选一个。若只想播放你的，请删除原有的。</li>
+<li>如果某个文件夹为空，该情境就不播放音乐。</li>
+<li>战斗中，音乐在平静、紧张和激烈之间切换，最多每 8 秒一次。</li>
+<li>音量在“选项”→“声音与音乐”中调整，或在对局中用<kbd>F5</kbd>和<kbd>F6</kbd>；<kbd>F4</kbd>关闭或开启音乐。</li>
+</ul>
+<p>如果你想用外部音乐生成器创作音乐，源代码中的 <code>adjuntos\musica\PROMPTS_MUSICA.html</code> 文件有每首曲子的提示词（英文和西班牙文），每条都有“复制”按钮，可复制到剪贴板并向读屏软件播报。</p>
+<p>自带音乐是临时性的，由计算机谱曲和合成，不含录音，使用项目工具 <code>herramientas\generar_musica.py</code> 根据 JSON 文件中的乐谱生成。可以放心删除。在源代码中可用 <code>.venv\Scripts\python.exe herramientas\generar_musica.py</code> 重新生成（只生成缺少的；<code>--forzar</code> 全部重做，<code>--solo menu,aire</code> 只重做这些文件夹）。</p>
+
+<h2 id="voces">录音语音</h2>
+<p>无线电消息、命令、战斗喊声和司令部提示都是 <code>data\voces</code> 中的录音。结构如下：每种语言一个文件夹（<code>es</code>、<code>en</code>……），里面每个语音组一个文件夹，再里面每句一个文件。例如，第一名盟军士兵的西班牙语“手榴弹！”是 <code>data\voces\es\aliado_1\grito_granada.ogg</code>。</p>
+<ul>
+<li>语音组：<code>aliado_1</code>、<code>aliado_2</code> 和 <code>aliado_3</code>（盟军阵营），<code>eje_1</code>、<code>eje_2</code> 和 <code>eje_3</code>（轴心国阵营）以及 <code>mando</code>（司令部）。每个士兵始终使用同一嗓音。</li>
+<li>语句列表及其键、各语言文本和组，在 <code>data\voces\frases.json</code> 中（编译版游戏中为受保护的 frases.fsd：用编辑器打开）。键就是不带扩展名的文件名。</li>
+<li>文件本身不带无线电效果：游戏播放时会加上。</li>
+<li>如果缺少录音或无法读取，游戏会用读屏软件朗读该语句。可以删除不喜欢的录音，不会破坏任何东西。</li>
+</ul>
+<h3>放入你的录音</h3>
+<ol>
+<li>以单声道录制语句，开头和结尾不要有长段静音，不要加无线电效果，时长少于 4 秒。</li>
+<li>以 OGG 或 WAV 保存，文件名与被替换文件相同，放在同一文件夹中。</li>
+<li>如果使用 WAV，请删除同名的原有 OGG。</li>
+</ol>
+<p>生成语音的工具绝不会用语句名覆盖你自己的 WAV。</p>
+<h3>其他语言</h3>
+<p>创建以该语言两位代码命名的文件夹（例如 <code>fr</code>），里面放七个同名语音文件夹，每个文件夹中的文件与 <code>es</code> 中同名。如果游戏语言没有语音，则使用西班牙语的。</p>
+<h3>自带语音的来源</h3>
+<p>它们是用 Gradium 的 Phonon 40m multilingual 语音模型逐句生成的，该模型采用 Creative Commons 署名-非商业性使用 4.0 许可：只能用于非商业目的并须署名 Gradium。详情见 <code>data\voces\CREDITOS.md</code> 和游戏的 LICENCIAS.md 文件。如果生成时所用电脑无法使用 Phonon，工具会使用 Windows 的 SAPI 语音；每种语言的 <code>generado.json</code> 文件说明使用了哪种引擎和哪种语音。</p>
+<p>在“选项”→“声音与音乐”中，“无线电、喊声和指挥的录音语音”会全部关闭，而“同时用读屏软件朗读录制的无线电消息”会让读屏软件在播放录音之外再朗读它们。</p>
+
+<h2 id="editor">如果我还想改更多</h2>
+<p>游戏数据（武器、兵种、车辆、地图、任务、声音目录和语音语句）在源代码中为 .json 文件，在编译版游戏中为受保护的 .fsd。用内容编辑器 FrenteSonoroEditor.exe（也可从“创建”→“打开内容编辑器”启动）修改，它还能创建数据模组：见<a href="editor_zh.html">编辑器手册</a>。</p>
+<p>返回<a href="manual_zh.html">手册</a>。</p>
+</body>
+</html>

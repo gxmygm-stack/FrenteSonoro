@@ -1,124 +1,126 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>声音前线地图与任务生成器</title>
+<title>Generadores de mapas y misiones de Frente Sonoro</title>
 <style>body{font-family:Segoe UI,Arial,sans-serif;font-size:1.1em;line-height:1.5;max-width:50em;margin:1em auto;padding:0 1em}kbd{font-family:inherit;font-weight:bold}code{font-family:Consolas,monospace}</style>
 </head>
 <body>
-<h1>声音前线地图与任务生成器</h1>
-<p>用生成器无需绘制任何东西就能创建新地图和新任务：只需选择少量设置，其余由游戏构建，相同设置总是得到相同结果。全部通过语音菜单完成，保存前可以试听和浏览。返回<a href="manual.html">手册</a>。</p>
+<h1>Generadores de mapas y misiones de Frente Sonoro</h1>
+<p>Con los generadores creas mapas y misiones nuevos sin dibujar nada: eliges unos pocos ajustes y el juego construye el resto, siempre igual para los mismos ajustes. Todo se hace con menús hablados y se puede oír y recorrer antes de guardarlo. Volver al <a href="manual.html">manual</a>.</p>
 
-<h2 id="mapas">地图生成器</h2>
-<p>主菜单 → 创建 →“地图生成器”。每项设置用<kbd>左箭头</kbd>和<kbd>右箭头</kbd>更改；文本按<kbd>回车</kbd>输入。<kbd>F1</kbd>解释每个选项。</p>
-<h3>设置</h3>
+<h2 id="mapas">Generador de mapas</h2>
+<p>Menú principal, Crear, «Generador de mapas». Cada ajuste se cambia con <kbd>Flecha izquierda</kbd> y <kbd>Flecha derecha</kbd>; los textos se escriben con <kbd>Intro</kbd>. <kbd>F1</kbd> explica cada opción.</p>
+<h3>Ajustes</h3>
 <ul>
-<li><strong>名称</strong>和<strong>描述</strong>：手动输入。名称必填。</li>
-<li><strong>生物群系</strong>：田野与村镇（山谷，一条有浅滩和桥梁的河流）、沙漠（沙丘和一处绿洲）、登陆海岸（盟军从航空母舰发起进攻）、群岛（只能经海路和空路抵达）或港口城市（码头和海湾）。选择海岸、群岛或港口会启用海军。</li>
-<li><strong>地貌</strong>：随生物群系，或雪原、废墟城市、丛林、火山岛、树篱田（高树篱环绕的田地）、平坦草原、山地或热带。它会改变植被、地面、通行、环境和回声。</li>
-<li><strong>第一方军队</strong>和<strong>第二方军队</strong>：通用武器和车辆，或任何战争中某支真实军队的，也包括模组中的。<kbd>F1</kbd>会描述该军队。第一方是进攻方。</li>
-<li><strong>直升机坪</strong>：是或否。在拥有直升机的军队（越南，以及装了相应模组的朝鲜）的基地放置直升机。</li>
-<li><strong>尺寸</strong>：边长 600 到 4,000 米。在快速对局中，任何地图都可以放大到两倍或三倍，最大 4,000。海岸和群岛地图最小 1,000 米，即使你选得更小：航空母舰和登陆艇需要开阔海面。</li>
-<li><strong>起伏</strong>：0 到 100%，山丘起伏的幅度。</li>
-<li><strong>旗帜</strong>：1 到 10 面。三面及以上时，离各基地最近的旗帜初始属于该方（登陆地图中，轴心国一开始拥有半数）。</li>
-<li><strong>村镇</strong>：0 到 6 个，含房屋、谷仓、教堂、仓库和其他多层建筑。</li>
-<li><strong>植被</strong>：树木和灌木的覆盖比例，0 到 100%。</li>
-<li><strong>航空</strong>：跑道、战斗机和轰炸机。</li>
-<li><strong>装甲</strong>：吉普车、运输车和坦克。</li>
-<li><strong>海军</strong>：有水域处的登陆艇和驱逐舰。</li>
-<li><strong>种子</strong>：一个数字。相同种子和相同设置总是得到同一张地图。“换一个随机种子”会更换数字。</li>
+<li><strong>Nombre</strong> y <strong>Descripción</strong>: se escriben. El nombre es obligatorio.</li>
+<li><strong>Bioma</strong>: campo y pueblos (valles y un río con vado y puente), desierto (dunas y un oasis), costa con desembarco (los Aliados atacan desde un portaaviones), islas (solo se llega por mar y aire) o ciudad portuaria (muelles y bahía). Al elegir costa, islas o puerto se activa la armada.</li>
+<li><strong>Paisaje</strong>: el del bioma, nieve, ciudad en ruinas, selva, isla volcánica, bocage (campos con setos altos), estepa llana, montaña o trópico. Cambia la vegetación, el suelo, los pasos, el ambiente y el eco.</li>
+<li><strong>Ejército del primer bando</strong> y <strong>Ejército del segundo bando</strong>: armas y vehículos genéricos, o los de un ejército real de cualquier guerra, también los de los mods. <kbd>F1</kbd> describe el ejército. El primer bando es el que ataca.</li>
+<li><strong>Helipuertos</strong>: sí o no. Pone helicópteros en las bases, para los ejércitos que los tienen (Vietnam y, con su mod, Corea).</li>
+<li><strong>Tamaño</strong>: de 600 a 4.000 metros de lado. En Partida rápida cualquier mapa se puede agrandar al doble o al triple, hasta 4.000. Los mapas de costa e islas miden como mínimo 1.000 metros, aunque elijas menos: el portaaviones y las lanchas necesitan mar abierto.</li>
+<li><strong>Relieve</strong>: de 0 a 100 por ciento, cuánto suben y bajan las colinas.</li>
+<li><strong>Banderas</strong>: de 1 a 10. Con tres o más, la más cercana a cada base empieza siendo de ese equipo (en los mapas de desembarco, el Eje empieza con la mitad).</li>
+<li><strong>Pueblos</strong>: de 0 a 6, con casas, graneros, iglesia, almacenes y otros edificios de varias plantas.</li>
+<li><strong>Vegetación</strong>: de 0 a 100 por ciento de árboles y matorral.</li>
+<li><strong>Aviación</strong>: pistas, cazas y bombarderos.</li>
+<li><strong>Blindados</strong>: jeeps, transportes y tanques.</li>
+<li><strong>Armada</strong>: lanchas y destructores donde haya agua.</li>
+<li><strong>Semilla</strong>: un número. Con la misma semilla y los mismos ajustes sale siempre el mismo mapa. «Otra semilla al azar» cambia el número.</li>
 </ul>
-<h3>测试与保存</h3>
+<h3>Probar y guardar</h3>
 <ul>
-<li><strong>生成并描述</strong>：构建地图并逐行描述：尺寸、生物群系、基地位置、每面旗帜（归属、位置、网格和高度）、村镇及其建筑数量、跑道、水域占比、车辆以及障碍物数量。如果某项设置无效，会说明要改什么。</li>
-<li><strong>浏览地图</strong>：从地图中心打开浏览器。用箭头以 25 米步长浏览（按住<kbd>Shift</kbd>为 100 米，按住<kbd>Ctrl</kbd>为 5 米），<kbd>P</kbd>列出地点，<kbd>Esc</kbd>返回。见<a href="teclas.html#explorador">浏览器按键</a>。</li>
-<li><strong>保存地图</strong>：保存到 <code>data\mapas_usuario</code>。此后它会带“（你的）”出现在快速对局和任务生成器中。</li>
-<li><strong>保存并打一场快速对局</strong>：保存后立即在其中开始一场征服战。</li>
-<li><strong>打开你的地图进行修改</strong>：列出你的地图，可打开或删除（会要求确认）。</li>
+<li><strong>Generar y describir</strong>: construye el mapa y lo describe línea a línea: tamaño, bioma, dónde están las bases, cada bandera (de quién es, dónde está, su cuadrícula y su altura), los pueblos y cuántos edificios tienen, las pistas, cuánto del mapa es agua, los vehículos y cuántos obstáculos hay. Si algún ajuste no vale, dice qué corregir.</li>
+<li><strong>Explorar el mapa</strong>: abre el explorador desde el centro del mapa. Con las flechas recorres el mapa de 25 en 25 metros (con <kbd>Mayúsculas</kbd>, de 100 en 100; con <kbd>Control</kbd>, de 5 en 5), <kbd>P</kbd> lista los lugares y <kbd>Escape</kbd> vuelve. Ver <a href="teclas.html#explorador">las teclas del explorador</a>.</li>
+<li><strong>Guardar el mapa</strong>: lo guarda en <code>data\mapas_usuario</code>. Desde ese momento aparece, con «(tuyo)», en Partida rápida y en el generador de misiones.</li>
+<li><strong>Guardar y jugar una partida rápida</strong>: lo guarda y empieza una conquista en él.</li>
+<li><strong>Abrir uno de tus mapas para cambiarlo</strong>: lista tus mapas para abrir uno o borrarlo (pide confirmación).</li>
 </ul>
-<p>生成大地图需要几秒钟；期间游戏会播报“正在生成……”。</p>
+<p>Generar un mapa grande tarda unos segundos; el juego dice «Generando...» mientras tanto.</p>
 
-<h2 id="misiones">任务生成器</h2>
-<p>主菜单 → 创建 →“任务生成器”。按模板创建带顺序目标的任务，可用于任何地图，自带的或你的。</p>
-<h3>设置</h3>
+<h2 id="misiones">Generador de misiones</h2>
+<p>Menú principal, Crear, «Generador de misiones». Crea una misión con objetivos en orden a partir de una plantilla, en cualquier mapa, de serie o tuyo.</p>
+<h3>Ajustes</h3>
 <ul>
-<li><strong>地图</strong>。</li>
-<li><strong>模板</strong>（<kbd>F1</kbd>描述）：<ul> <li>突击：逐一夺取敌方旗帜，并守住最后一面。</li>
-<li>防守：守住阵地，保护一座仓库并击毙敌人。</li>
-<li>破坏：潜入，炸毁敌方仓库并返回基地。</li>
-<li>渗透：深入敌后，摧毁一座雷达，并活着坚持住。</li>
-<li>反坦克：摧毁敌方装甲车辆并夺取其旗帜。</li>
-<li>登陆：从海上抵达海滩，夺取海岸并压制一处炮台。</li>
-<li>生存：顶住波次，击毙大量敌人。</li>
-<li>无声渗透：夜间不被发现地潜入敌后，用刀消灭一名军官并带走他的文件。</li>
-<li>营救：潜入敌方领土，解救一名俘虏并把他活着带回来。</li>
-<li>突袭：一支突击队用炸药炸毁目标并消灭指挥官。</li>
-<li>狙击手：爬上钟楼或塔楼，从高处阻滞推进的敌人。</li>
-<li>猎杀狙击手：凭声音找出藏在高处的敌方射手并予以清除。</li>
-<li>守护天使：从高处阵位掩护战友夺取并守住一面旗帜。</li>
-<li>射手对决：你独自一人，在夜间或雾中，对抗一名敌方王牌及其观察员。</li>
-<li>伏击：在夜间或雨中，于小径上等待敌人，突然开火并顶住他们的反击。目标：到达小径上的一点，击毙敌人（按难度为 6、10 或 14 名），坚持 90 秒。</li>
-<li>直升机突击：乘直升机抵达敌方旗帜旁的着陆区，夺取并防守两分钟。地图在基地设有直升机坪。</li>
-<li>撤离：防守己方被包围的着陆区三分钟，并击毙八名敌人，直到撤离抵达。地图设有直升机坪。</li>
-<li>清剿隧道：炸毁敌方领土上一处隧道主入口和一座地下仓库，并坚持一分钟活着撤出。</li>
-<li>随机混合：随机模板外加一个额外目标。</li>
-<li>无声渗透、营救、突袭和对决是潜行任务：夜间或黄昏，有守卫和警报（触发后会有增援），并推荐突击兵兵种。射手类（狙击手、猎杀狙击手、守护天使和对决）推荐侦察兵，并按种子选择时刻和天气。伏击在夜间或黄昏，推荐支援兵；清剿隧道推荐工兵。其余为白天晴天。</li>
+<li><strong>Mapa</strong>.</li>
+<li><strong>Plantilla</strong> (<kbd>F1</kbd> la describe):
+<ul>
+<li>Asalto: tomar una a una las banderas enemigas y aguantar la última.</li>
+<li>Defensa: resistir en tus posiciones, proteger un depósito y abatir enemigos.</li>
+<li>Sabotaje: infiltrarse, volar un depósito enemigo y volver a la base.</li>
+<li>Infiltración: llegar lejos tras las líneas enemigas, destruir un radar y aguantar con vida.</li>
+<li>Cazacarros: destruir blindados enemigos y tomar su bandera.</li>
+<li>Desembarco: llegar a la playa desde el mar, tomar la costa y silenciar una batería.</li>
+<li>Supervivencia: aguantar oleadas y abatir a muchos enemigos.</li>
+<li>Infiltración silenciosa: de noche y sin ser visto, entrar tras las líneas, eliminar a un oficial con el cuchillo y llevarse sus documentos.</li>
+<li>Rescate: colarse en territorio enemigo, liberar a un prisionero y traerlo de vuelta con vida.</li>
+<li>Golpe de mano: un comando que vuela un objetivo con cargas explosivas y elimina al oficial al mando.</li>
+<li>Francotirador: subir a un campanario o una torre y, desde lo alto, frenar al enemigo que avanza.</li>
+<li>Caza de francotiradores: encontrar por el sonido a los tiradores enemigos escondidos en lo alto y neutralizarlos.</li>
+<li>Ángel guardián: desde una posición alta, cubrir a tus compañeros mientras toman y aguantan una bandera.</li>
+<li>Duelo de tiradores: tú solo, de noche o con niebla, contra un as enemigo y sus observadores.</li>
+<li>Emboscada: de noche o bajo la lluvia, esperar al enemigo en un sendero, abrir fuego por sorpresa y aguantar su reacción. Objetivos: llegar a un punto del camino, abatir enemigos (6, 10 o 14 según la dificultad) y aguantar 90 segundos.</li>
+<li>Asalto en helicóptero: llegar en helicóptero a una zona de aterrizaje junto a una bandera enemiga, tomarla y defenderla dos minutos. El mapa lleva helipuertos en las bases.</li>
+<li>Evacuación: defender tres minutos una zona de aterrizaje propia rodeada y abatir a ocho enemigos hasta que llegue la evacuación. El mapa lleva helipuertos.</li>
+<li>Limpieza de túneles: volar la entrada principal de un túnel y un depósito subterráneo en territorio enemigo, y aguantar un minuto para salir con vida.</li>
+<li>Mixta al azar: una plantilla al azar con un objetivo extra.</li>
+<li>Infiltración silenciosa, rescate, golpe de mano y duelo son misiones de sigilo: de noche o al atardecer, con guardias y alarma (si salta, llegan refuerzos), y recomiendan la clase comando. Las de tirador (francotirador, caza de francotiradores, ángel guardián y duelo) recomiendan reconocimiento y eligen la hora y el tiempo con la semilla. La emboscada es de noche o al atardecer y recomienda la clase apoyo; la limpieza de túneles recomienda el ingeniero. Las demás son de día y con cielo despejado.</li>
 </ul></li>
-<li><strong>你的阵营</strong>：盟军或轴心国。</li>
-<li><strong>难度</strong>：简单（recluta）、普通（regular）、困难（veterano）、精英或自定义。选择敌方等级。此外，简单难度下你方票数更多、敌方士兵更少；困难难度相反。</li>
-<li><strong>每方士兵数</strong>：4 到 20。</li>
-<li><strong>票数</strong>：50 到 300。</li>
-<li><strong>名称</strong>：留空则自动生成，如“钢锤行动”。</li>
-<li><strong>种子</strong>：按<kbd>回车</kbd>随机更换，得到同一模板的另一种变体。</li>
+<li><strong>Tu equipo</strong>: Aliados o Eje.</li>
+<li><strong>Dificultad</strong>: fácil (recluta), normal (regular), difícil (veterano), élite o personalizado. Elige el nivel del enemigo. Además, en fácil tu equipo tiene más tickets y el enemigo menos soldados; en difícil, al revés.</li>
+<li><strong>Soldados por equipo</strong>: de 4 a 20.</li>
+<li><strong>Tickets</strong>: de 50 a 300.</li>
+<li><strong>Nombre</strong>: vacío para uno automático, como «Operación Martillo de Acero».</li>
+<li><strong>Semilla</strong>: <kbd>Intro</kbd> la cambia al azar para otra variante de la misma plantilla.</li>
 </ul>
-<h3>生成、修改、游玩与保存</h3>
+<h3>Generar, cambiar, jugar y guardar</h3>
 <ul>
-<li><strong>生成并试听简报</strong>：创建任务并打开简报，可逐行阅读。之后出现其余选项。</li>
-<li><strong>编辑目标</strong>：按顺序列出目标。在某个目标上按<kbd>回车</kbd>，可按类型更改其旗帜、秒数、数量或地点，上移、下移或移除（至少保留一个）。“添加目标”会把它加到最后。简报会自动重写。</li>
-<li><strong>游玩</strong>：直接游玩而不保存。</li>
-<li><strong>保存</strong>：保存到 <code>data\misiones_usuario</code>。它会以前缀“你的：”出现在任务菜单中，也可在那里删除。</li>
+<li><strong>Generar y oír el briefing</strong>: crea la misión y abre el briefing para leerlo línea a línea. Después aparecen las demás opciones.</li>
+<li><strong>Editar los objetivos</strong>: lista los objetivos en orden. <kbd>Intro</kbd> sobre uno permite cambiar su bandera, sus segundos, su cantidad o su lugar según el tipo, subirlo, bajarlo o quitarlo (siempre queda al menos uno). «Añadir un objetivo» lo pone al final. El briefing se rehace solo.</li>
+<li><strong>Jugar</strong>: la juegas sin guardarla.</li>
+<li><strong>Guardar</strong>: la guarda en <code>data\misiones_usuario</code>. Aparece en el menú Misiones con «Tuya:» delante, y desde allí también se puede borrar.</li>
 </ul>
-<h3>目标类型</h3>
+<h3>Tipos de objetivo</h3>
 <ul>
-<li><strong>夺取一面旗帜</strong>：旗帜归你方时完成。</li>
-<li><strong>防守一面旗帜</strong>若干秒：失去后计时重新开始。</li>
-<li><strong>摧毁一座仓库</strong>（或雷达、海岸炮台、桥梁、指挥所），位于某面旗帜旁。</li>
-<li><strong>击毙敌人</strong>：你方须击毙一定数量。</li>
-<li><strong>到达某地</strong>：地图上的一个区域或一面旗帜。</li>
-<li><strong>坚持一段时间</strong>。</li>
-<li><strong>保护己方仓库</strong>若干秒：若被摧毁，任务失败。</li>
-<li><strong>摧毁敌方车辆</strong>：一定数量。</li>
-<li><strong>不被发现地到达</strong>（潜行）：在警报未触发的情况下抵达某地。</li>
-<li><strong>消灭军官</strong>：一名特定敌人，最好从背后用刀。</li>
-<li><strong>营救俘虏</strong>：靠近以解救（之后他会跟随你），并把他带到撤离点；他若死亡，任务失败。</li>
-<li><strong>拾取文件</strong>：在文件旁按<kbd>E</kbd>。</li>
-<li><strong>狙击位</strong>：爬上钟楼或高楼的最顶端；信标会引向它的门口。</li>
-<li><strong>顶住</strong>：从阵位上击毙成波次赶来的敌人；离开阵位超过 45 秒即失败。</li>
-<li><strong>猎杀狙击手</strong>：清除藏在高层的射手。</li>
+<li><strong>Capturar una bandera</strong>: se cumple cuando la bandera es de tu equipo.</li>
+<li><strong>Defender una bandera</strong> durante unos segundos: el tiempo vuelve a empezar si la pierdes.</li>
+<li><strong>Destruir un depósito</strong> (o un radar, una batería costera, un puente, un puesto de mando) junto a una bandera.</li>
+<li><strong>Abatir enemigos</strong>: tu equipo debe abatir una cantidad.</li>
+<li><strong>Llegar a un lugar</strong>: una zona del mapa o una bandera.</li>
+<li><strong>Aguantar un tiempo</strong>.</li>
+<li><strong>Proteger un depósito propio</strong> durante unos segundos: si lo destruyen, la misión fracasa.</li>
+<li><strong>Destruir vehículos enemigos</strong>: una cantidad.</li>
+<li><strong>Llegar sin ser visto</strong> (sigilo): llegar a un lugar sin que salte la alarma.</li>
+<li><strong>Eliminar a un oficial</strong>: un enemigo concreto, mejor con el cuchillo por la espalda.</li>
+<li><strong>Rescatar a un prisionero</strong>: acercarse para liberarlo (entonces te sigue) y llevarlo al punto de extracción; si muere, la misión fracasa.</li>
+<li><strong>Recoger documentos</strong>: con <kbd>E</kbd> junto a ellos.</li>
+<li><strong>Puesto de tirador</strong>: subir a lo más alto de un campanario o edificio alto; la baliza lleva a su puerta.</li>
+<li><strong>Contener</strong>: desde el puesto, abatir a los enemigos que llegan en oleadas; si lo abandonas más de 45 segundos, fracasa.</li>
+<li><strong>Caza de francotiradores</strong>: neutralizar a los tiradores escondidos en plantas altas.</li>
 </ul>
-<p>对局中按<kbd>K</kbd>播报当前目标及其位置，信标（<kbd>B</kbd>）的首个目的地是“任务目标”。需要摧毁的目标可用瞄准辅助（<kbd>Tab</kbd>）选择。</p>
+<p>En partida, la <kbd>K</kbd> dice el objetivo actual y dónde está, y la baliza (<kbd>B</kbd>) tiene como primer destino «Objetivo de la misión». Los objetivos que hay que destruir se pueden elegir con la ayuda de puntería (<kbd>Tabulador</kbd>).</p>
 
-<h2 id="editor">编辑器中的生成器</h2>
-<p>内容编辑器 FrenteSonoroEditor.exe（也可从“创建”→“打开内容编辑器”启动）使用相同的生成器。其菜单和快捷键见<a href="editor.html">编辑器手册</a>；简而言之：</p>
+<h2 id="editor">Los generadores en el editor</h2>
+<p>El editor de contenidos, FrenteSonoroEditor.exe (se abre también desde Crear, «Abrir el editor de contenidos»), usa los mismos generadores. Sus menús y atajos están en el <a href="editor.html">manual del editor</a>; en resumen:</p>
 <ul>
-<li>新建 →“地图”（<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd>）：询问名称、生物群系和种子，创建含生成器全部字段的信息表，可逐项调整。保存在“你的地图”中。</li>
-<li>新建 →“任务”（<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>I</kbd>）：询问地图、模板、阵营、难度、名称和种子，生成任务及其目标和简报。保存在“你的任务”中。</li>
-<li>工具 →“测试地图”（<kbd>F5</kbd>）：生成当前打开的地图（或当前任务的地图）并描述其内容：旗帜、基地、村镇、建筑、区域、跑道、车辆、水域和高度。</li>
-<li>工具 →“测试任务”（<kbd>Shift</kbd>+<kbd>F5</kbd>）：按游戏的播报方式描述任务，并在简报与目标不再一致时提示。</li>
-<li>工具 →“重建任务简报”：按当前目标重新写简报。</li>
-<li>工具 →“验证当前文件”（<kbd>F7</kbd>）：按游戏规则检查信息表或任务。</li>
-<li>旗帜、目标和车辆用模板添加，任何更改都可以用<kbd>Ctrl</kbd>+<kbd>Z</kbd>撤销。</li>
+<li>Nuevo, «Mapa» (<kbd>Control</kbd> + <kbd>Mayúsculas</kbd> + <kbd>M</kbd>): pide nombre, bioma y semilla y crea una ficha con todos los campos del generador, para ajustar cada uno. Se guarda en «Tus mapas».</li>
+<li>Nuevo, «Misión» (<kbd>Control</kbd> + <kbd>Mayúsculas</kbd> + <kbd>I</kbd>): pide mapa, plantilla, equipo, dificultad, nombre y semilla, y genera la misión con sus objetivos y su briefing. Se guarda en «Tus misiones».</li>
+<li>Herramientas, «Probar mapa» (<kbd>F5</kbd>): genera el mapa abierto (o el de la misión abierta) y describe lo que contiene: banderas, bases, pueblos, edificios, zonas, pistas, vehículos, agua y alturas.</li>
+<li>Herramientas, «Probar misión» (<kbd>Mayúsculas</kbd> + <kbd>F5</kbd>): describe la misión como la dirá el juego y avisa si el briefing ya no coincide con los objetivos.</li>
+<li>Herramientas, «Rehacer el briefing de la misión»: vuelve a escribir el briefing con los objetivos actuales.</li>
+<li>Herramientas, «Validar el archivo abierto» (<kbd>F7</kbd>): comprueba la ficha o la misión con las reglas del juego.</li>
+<li>Las banderas, los objetivos y los vehículos se añaden con plantillas, y todo cambio se puede deshacer con <kbd>Control</kbd> + <kbd>Z</kbd>.</li>
 </ul>
-<p>在编辑器中可以修改游戏菜单不提供的字段，例如每面旗帜的位置和名称、旗帜和村镇的名称、基地位置或精确的车辆列表。全部细节见<a href="editor.html">编辑器手册</a>。</p>
+<p>En el editor se pueden cambiar campos que los menús del juego no ofrecen, como la posición y el nombre de cada bandera, los nombres de las banderas y de los pueblos, la posición de las bases o la lista exacta de vehículos. Todo el detalle está en el <a href="editor.html">manual del editor</a>.</p>
 
-<h2 id="archivos">文件</h2>
+<h2 id="archivos">Los archivos</h2>
 <ul>
-<li>自带地图：<code>data\mapas</code>。你的地图：<code>data\mapas_usuario</code>。</li>
-<li>自带任务：<code>data\misiones</code>。你的任务：<code>data\misiones_usuario</code>。</li>
-<li>在源代码中为 .json 文件，在编译版游戏中为受保护的 .fsd（游戏两种都读）。地图是一份简短的信息表（生物群系、尺寸、种子、起伏等），游戏据此构建 3D 地图，在你的电脑、服务器和其他玩家那里都一致。任务内部保存其地图的信息表，因此可以单独分享。</li>
-<li>要分享地图或任务，把它的文件复制到对方玩家的同一文件夹即可。</li>
+<li>Mapas de serie: <code>data\mapas</code>. Tus mapas: <code>data\mapas_usuario</code>.</li>
+<li>Misiones de serie: <code>data\misiones</code>. Tus misiones: <code>data\misiones_usuario</code>.</li>
+<li>Son archivos .json en el código fuente y .fsd protegidos en el juego compilado (el juego lee los dos). Un mapa es una ficha corta (bioma, tamaño, semilla, relieve y poco más) y el juego construye el mapa 3D a partir de ella, igual en tu equipo, en el servidor y en el de los demás jugadores. Una misión guarda dentro la ficha de su mapa, así que se puede compartir sola.</li>
+<li>Para compartir un mapa o una misión, copia su archivo en la misma carpeta del otro jugador.</li>
 </ul>
-<p>返回<a href="manual.html">手册</a>。</p>
+<p>Volver al <a href="manual.html">manual</a>.</p>
 </body>
 </html>
