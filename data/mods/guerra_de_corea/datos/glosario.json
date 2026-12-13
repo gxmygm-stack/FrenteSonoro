@@ -1,83 +1,113 @@
 {
- "_info": "Términos de la Guerra de Corea (1.4.0): se añaden al glosario militar del juego.",
- "terminos": [
-  {
-   "id": "corea_perimetro",
-   "es": {
-    "termino": "Perímetro de Pusan",
-    "definicion": "La línea de unos 200 kilómetros, sobre todo a lo largo del río Naktong, donde las fuerzas de la ONU aguantaron en el verano de 1950 sin sitio al que retirarse.",
-    "ejemplo": "En el mapa del perímetro de Pusan, si cae Taegu, la línea se rompe."
-   },
-   "en": {
-    "term": "Pusan Perimeter",
-    "definition": "The line of about 200 kilometres, mostly along the Naktong river, where UN forces held out in the summer of 1950 with nowhere left to retreat.",
-    "example": "On the Pusan Perimeter map, if Taegu falls, the line breaks."
-   }
-  },
-  {
-   "id": "corea_corneta",
-   "es": {
-    "termino": "Corneta de asalto",
-    "definicion": "Los voluntarios chinos tenían pocas radios: daban las órdenes con cornetas, silbatos y gongs. De noche, el toque anunciaba el ataque y asustaba al enemigo.",
-    "ejemplo": "Si oyes la corneta en el embalse de Chosin, prepárate: la oleada llega en segundos."
-   },
-   "en": {
-    "term": "Assault bugle",
-    "definition": "The Chinese volunteers had few radios: they gave orders with bugles, whistles and gongs. At night the call announced the attack and frightened the enemy.",
-    "example": "If you hear the bugle at the Chosin Reservoir, get ready: the wave arrives in seconds."
-   }
-  },
-  {
-   "id": "corea_mlr",
-   "es": {
-    "termino": "Línea principal de resistencia",
-    "definicion": "La línea de trincheras y búnkeres que cada bando mantenía de 1951 a 1953, cuando el frente dejó de moverse y se luchaba por colinas sueltas.",
-    "ejemplo": "Pork Chop estaba delante de la línea principal de resistencia, en tierra de nadie."
-   },
-   "en": {
-    "term": "Main line of resistance",
-    "definition": "The line of trenches and bunkers each side held from 1951 to 1953, when the front stopped moving and the fighting was for individual hills.",
-    "example": "Pork Chop stood in front of the main line of resistance, in no man's land."
-   }
-  },
-  {
-   "id": "corea_puesto_avanzado",
-   "es": {
-    "termino": "Puesto avanzado",
-    "definicion": "Una colina fortificada delante de la línea principal, que avisa de los ataques y los frena. En 1953 se peleó por ellos mientras se negociaba la paz.",
-    "ejemplo": "Las colinas Erie y Arsenal eran puestos avanzados junto a Pork Chop."
-   },
-   "en": {
-    "term": "Outpost",
-    "definition": "A fortified hill in front of the main line that warns of attacks and slows them. In 1953 they were fought over while peace was being negotiated.",
-    "example": "Hills Erie and Arsenal were outposts next to Pork Chop."
-   }
-  },
-  {
-   "id": "corea_marea",
-   "es": {
-    "termino": "Ventana de marea",
-    "definicion": "Las pocas horas en que el agua sube lo bastante para que las lanchas lleguen a la orilla. En Inchon la marea sube y baja unos diez metros.",
-    "ejemplo": "En Inchon, la segunda oleada tuvo que esperar a la marea de la tarde para llegar a la playa Roja."
-   },
-   "en": {
-    "term": "Tide window",
-    "definition": "The few hours when the water rises high enough for landing craft to reach the shore. At Inchon the tide rises and falls about ten metres.",
-    "example": "At Inchon, the second wave had to wait for the evening tide to reach Red Beach."
-   }
-  },
-  {
-   "id": "corea_ola_humana",
-   "es": {
-    "termino": "Táctica de infiltración nocturna",
-    "definicion": "Los chinos atacaban de noche en grupos pequeños que se colaban entre las posiciones y se acercaban mucho, para que el enemigo no pudiera usar su artillería ni su aviación. La prensa lo llamó «oleadas humanas», pero era más infiltración que masa.",
-    "ejemplo": "En el juego, los bots chinos se pegan a cuarenta metros de ti para que no puedas pedir artillería."
-   },
-   "en": {
-    "term": "Night infiltration tactics",
-    "definition": "The Chinese attacked at night in small groups that slipped between positions and got very close, so the enemy could not use artillery or aircraft. The press called them «human waves», but it was more infiltration than mass.",
-    "example": "In the game, the Chinese bots close to forty metres so you cannot call in artillery."
-   }
-  }
- ]
+  "_info": "Términos de la Guerra de Corea (1.4.0): se añaden al glosario militar del juego.",
+  "terminos": [
+    {
+      "id": "corea_perimetro",
+      "es": {
+        "termino": "Perímetro de Pusan",
+        "definicion": "La línea de unos 200 kilómetros, sobre todo a lo largo del río Naktong, donde las fuerzas de la ONU aguantaron en el verano de 1950 sin sitio al que retirarse.",
+        "ejemplo": "En el mapa del perímetro de Pusan, si cae Taegu, la línea se rompe."
+      },
+      "en": {
+        "term": "Pusan Perimeter",
+        "definition": "The line of about 200 kilometres, mostly along the Naktong river, where UN forces held out in the summer of 1950 with nowhere left to retreat.",
+        "example": "On the Pusan Perimeter map, if Taegu falls, the line breaks."
+      },
+      "zh": {
+        "termino": "釜山防御圈",
+        "definicion": "1950年夏，联合国军在无路可退的情况下坚守的约200公里防线，主要沿洛东江展开。",
+        "ejemplo": "在釜山防御圈地图上，如果大邱失守，防线就会崩溃。"
+      }
+    },
+    {
+      "id": "corea_corneta",
+      "es": {
+        "termino": "Corneta de asalto",
+        "definicion": "Los voluntarios chinos tenían pocas radios: daban las órdenes con cornetas, silbatos y gongs. De noche, el toque anunciaba el ataque y asustaba al enemigo.",
+        "ejemplo": "Si oyes la corneta en el embalse de Chosin, prepárate: la oleada llega en segundos."
+      },
+      "en": {
+        "term": "Assault bugle",
+        "definition": "The Chinese volunteers had few radios: they gave orders with bugles, whistles and gongs. At night the call announced the attack and frightened the enemy.",
+        "example": "If you hear the bugle at the Chosin Reservoir, get ready: the wave arrives in seconds."
+      },
+      "zh": {
+        "termino": "冲锋号",
+        "definicion": "中国志愿军无线电很少：他们用军号、哨子和锣传达命令。夜间，号声宣告进攻，也震慑敌人。",
+        "ejemplo": "如果在长津湖听见军号，做好准备：冲锋几秒钟后就到。"
+      }
+    },
+    {
+      "id": "corea_mlr",
+      "es": {
+        "termino": "Línea principal de resistencia",
+        "definicion": "La línea de trincheras y búnkeres que cada bando mantenía de 1951 a 1953, cuando el frente dejó de moverse y se luchaba por colinas sueltas.",
+        "ejemplo": "Pork Chop estaba delante de la línea principal de resistencia, en tierra de nadie."
+      },
+      "en": {
+        "term": "Main line of resistance",
+        "definition": "The line of trenches and bunkers each side held from 1951 to 1953, when the front stopped moving and the fighting was for individual hills.",
+        "example": "Pork Chop stood in front of the main line of resistance, in no man's land."
+      },
+      "zh": {
+        "termino": "主抵抗线",
+        "definicion": "1951年至1953年双方各自维持的战壕和掩体防线。当时战线不再移动，争夺集中在个别山头上。",
+        "ejemplo": "猪排山位于主抵抗线前方，在无人区里。"
+      }
+    },
+    {
+      "id": "corea_puesto_avanzado",
+      "es": {
+        "termino": "Puesto avanzado",
+        "definicion": "Una colina fortificada delante de la línea principal, que avisa de los ataques y los frena. En 1953 se peleó por ellos mientras se negociaba la paz.",
+        "ejemplo": "Las colinas Erie y Arsenal eran puestos avanzados junto a Pork Chop."
+      },
+      "en": {
+        "term": "Outpost",
+        "definition": "A fortified hill in front of the main line that warns of attacks and slows them. In 1953 they were fought over while peace was being negotiated.",
+        "example": "Hills Erie and Arsenal were outposts next to Pork Chop."
+      },
+      "zh": {
+        "termino": "前哨阵地",
+        "definicion": "主抵抗线前方设防的山头，用于预警和迟滞进攻。1953年谈判和平期间，双方仍在争夺这些前哨。",
+        "ejemplo": "伊利山和阿森纳尔山是猪排山旁的前哨阵地。"
+      }
+    },
+    {
+      "id": "corea_marea",
+      "es": {
+        "termino": "Ventana de marea",
+        "definicion": "Las pocas horas en que el agua sube lo bastante para que las lanchas lleguen a la orilla. En Inchon la marea sube y baja unos diez metros.",
+        "ejemplo": "En Inchon, la segunda oleada tuvo que esperar a la marea de la tarde para llegar a la playa Roja."
+      },
+      "en": {
+        "term": "Tide window",
+        "definition": "The few hours when the water rises high enough for landing craft to reach the shore. At Inchon the tide rises and falls about ten metres.",
+        "example": "At Inchon, the second wave had to wait for the evening tide to reach Red Beach."
+      },
+      "zh": {
+        "termino": "潮汐窗口",
+        "definicion": "水位涨到足以让登陆艇靠岸的那几个小时。仁川的潮差约十米。",
+        "ejemplo": "在仁川，第二波次不得不等到晚潮才能登上红滩。"
+      }
+    },
+    {
+      "id": "corea_ola_humana",
+      "es": {
+        "termino": "Táctica de infiltración nocturna",
+        "definicion": "Los chinos atacaban de noche en grupos pequeños que se colaban entre las posiciones y se acercaban mucho, para que el enemigo no pudiera usar su artillería ni su aviación. La prensa lo llamó «oleadas humanas», pero era más infiltración que masa.",
+        "ejemplo": "En el juego, los bots chinos se pegan a cuarenta metros de ti para que no puedas pedir artillería."
+      },
+      "en": {
+        "term": "Night infiltration tactics",
+        "definition": "The Chinese attacked at night in small groups that slipped between positions and got very close, so the enemy could not use artillery or aircraft. The press called them «human waves», but it was more infiltration than mass.",
+        "example": "In the game, the Chinese bots close to forty metres so you cannot call in artillery."
+      },
+      "zh": {
+        "termino": "夜间渗透战术",
+        "definicion": "中国军队夜间以小组穿插于阵地之间，逼近到很近的距离，使敌方无法使用炮兵和航空兵。媒体称之为“人海战术”，但实际更接近渗透而非人海。",
+        "ejemplo": "在游戏里，中国 bot 会逼近到四十米内，让你无法呼叫炮兵。"
+      }
+    }
+  ]
 }
