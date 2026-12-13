@@ -4,77 +4,92 @@
   "se_parte_1800": {
    "grupo": "mando",
    "es": "Aquí la emisora de campaña. Parte de las dieciocho horas: en el sector del puerto, nuestras unidades mantienen sus posiciones.",
-   "en": "This is the field station. Eighteen hundred hours bulletin: in the harbour sector, our units are holding their positions."
+   "en": "This is the field station. Eighteen hundred hours bulletin: in the harbour sector, our units are holding their positions.",
+   "zh": "这里是战地广播站。十八时简报：在港口地段，我军部队坚守阵地。"
   },
   "se_parte_amanecer": {
    "grupo": "mando",
    "es": "Parte del amanecer. Durante la noche, actividad de patrullas en todo el frente. Sin novedad en la retaguardia.",
-   "en": "Dawn bulletin. During the night, patrol activity along the whole front. All quiet in the rear."
+   "en": "Dawn bulletin. During the night, patrol activity along the whole front. All quiet in the rear.",
+   "zh": "黎明简报。夜间全线有巡逻活动。后方无异常。"
   },
   "se_parte_avance": {
    "grupo": "mando",
    "es": "Último parte: la cabeza de puente se amplía. Las tropas avanzan hacia el interior con apoyo de la artillería.",
-   "en": "Latest bulletin: the bridgehead is widening. Our troops are advancing inland with artillery support."
+   "en": "Latest bulletin: the bridgehead is widening. Our troops are advancing inland with artillery support.",
+   "zh": "最后简报：桥头堡正在扩大。部队在炮兵支援下向内陆推进。"
   },
   "se_parte_bajas": {
    "grupo": "mando",
    "es": "El mando lamenta comunicar pérdidas sensibles. Las familias serán informadas por los cauces oficiales.",
-   "en": "Command regrets to report heavy losses. Families will be informed through the official channels."
+   "en": "Command regrets to report heavy losses. Families will be informed through the official channels.",
+   "zh": "指挥部沉痛通报重大损失。家属将由官方渠道通知。"
   },
   "se_noticiario_intro": {
    "grupo": "mando",
    "es": "Noticiario del frente. Imágenes y sonido tomados por nuestros corresponsales en primera línea.",
-   "en": "Newsreel from the front. Pictures and sound taken by our correspondents in the front line."
+   "en": "Newsreel from the front. Pictures and sound taken by our correspondents in the front line.",
+   "zh": "前线新闻。画面和声音由我们的随军记者在一线拍摄。"
   },
   "se_radio_alfabeto": {
    "grupo": "radio",
    "es": "Deletreo: Able, Baker, Charlie. Repito: Able, Baker, Charlie.",
-   "en": "Spelling: Able, Baker, Charlie. I say again: Able, Baker, Charlie."
+   "en": "Spelling: Able, Baker, Charlie. I say again: Able, Baker, Charlie.",
+   "zh": "拼读：Able，Baker，Charlie。重复：Able，Baker，Charlie。"
   },
   "se_radio_dog_easy": {
    "grupo": "radio",
    "es": "Objetivo en la cuadrícula Dog Easy cuatro. Corrijan cien metros a la izquierda.",
-   "en": "Target in grid Dog Easy four. Adjust one hundred yards left."
+   "en": "Target in grid Dog Easy four. Adjust one hundred yards left.",
+   "zh": "目标在Dog Easy四号网格。向左修正一百米。"
   },
   "se_radio_como_me_recibe": {
    "grupo": "radio",
    "es": "Fox Tango a Peter Roger: ¿cómo me recibe? Cambio.",
-   "en": "Fox Tango to Peter Roger: how do you read me? Over."
+   "en": "Fox Tango to Peter Roger: how do you read me? Over.",
+   "zh": "Fox Tango呼叫Peter Roger：我的信号怎么样？完毕。"
   },
   "se_radio_alto_y_claro": {
    "grupo": "radio",
    "es": "Le recibo alto y claro. Cambio.",
-   "en": "Reading you loud and clear. Over."
+   "en": "Reading you loud and clear. Over.",
+   "zh": "收听清楚响亮。完毕。"
   },
   "se_radio_debil": {
    "grupo": "radio",
    "es": "Señal débil y con estática. Repita su último mensaje. Cambio.",
-   "en": "Signal weak and full of static. Say again your last message. Over."
+   "en": "Signal weak and full of static. Say again your last message. Over.",
+   "zh": "信号微弱且有静电。请重复上一条。完毕。"
   },
   "se_radio_artilleria": {
    "grupo": "radio",
    "es": "Misión de fuego: tres salvas, cuadrícula George How nueve. Cambio.",
-   "en": "Fire mission: three rounds, grid George How nine. Over."
+   "en": "Fire mission: three rounds, grid George How nine. Over.",
+   "zh": "火力任务：三发齐射，George How九号网格。完毕。"
   },
   "se_radio_relevo": {
    "grupo": "radio",
    "es": "Relevo en la posición a las veintidós horas. Contraseña: Sugar. Respuesta: William.",
-   "en": "Relief at the position at twenty-two hundred hours. Password: Sugar. Countersign: William."
+   "en": "Relief at the position at twenty-two hundred hours. Password: Sugar. Countersign: William.",
+   "zh": "二十二时阵地换防。口令：Sugar。回答：William。"
   },
   "se_radio_cambio_y_corto": {
    "grupo": "radio",
    "es": "Mensaje recibido. Cambio y corto.",
-   "en": "Message received. Over and out."
+   "en": "Message received. Over and out.",
+   "zh": "消息收到。完毕并结束。"
   },
   "se_radio_silencio": {
    "grupo": "radio",
    "es": "Silencio de radio hasta nueva orden. Repito: silencio de radio.",
-   "en": "Radio silence until further orders. I say again: radio silence."
+   "en": "Radio silence until further orders. I say again: radio silence.",
+   "zh": "无线电静默，等待新命令。重复：无线电静默。"
   },
   "se_parte_fin": {
    "grupo": "mando",
    "es": "Aquí termina el parte de hoy. Buenas noches, y que mañana sea un día tranquilo.",
-   "en": "That is the end of today's bulletin. Good night, and may tomorrow be a quiet day."
+   "en": "That is the end of today's bulletin. Good night, and may tomorrow be a quiet day.",
+   "zh": "今天的简报到此结束。晚安，愿明天是平静的一天。"
   }
  }
 }

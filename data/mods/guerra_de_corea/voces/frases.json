@@ -4,57 +4,68 @@
   "corea_cornetas": {
    "grupo": "radio",
    "es": "¡Cornetas en la colina! ¡Que vienen!",
-   "en": "Bugles on the hill! Here they come!"
+   "en": "Bugles on the hill! Here they come!",
+   "zh": "山上有军号！他们上来了！"
   },
   "corea_bengala": {
    "grupo": "orden",
    "es": "¡Bengala! ¡Todos abajo hasta que se apague!",
-   "en": "Flare! Everyone down until it burns out!"
+   "en": "Flare! Everyone down until it burns out!",
+   "zh": "照明弹！所有人趴下，等它熄灭！"
   },
   "corea_evacuacion": {
    "grupo": "radio",
    "es": "Herido grave. Pedid el helicóptero de evacuación.",
-   "en": "Badly wounded. Call in the medevac chopper."
+   "en": "Badly wounded. Call in the medevac chopper.",
+   "zh": "重伤员。呼叫医疗直升机。"
   },
   "corea_superbazuca": {
    "grupo": "orden",
    "es": "¡Superbazuca al frente! ¡Apuntad al costado del T-34!",
-   "en": "Super bazooka up front! Aim for the T-34's flank!"
+   "en": "Super bazooka up front! Aim for the T-34's flank!",
+   "zh": "超级巴祖卡上前！瞄准T-34侧面！"
   },
   "corea_congelado": {
    "grupo": "radio",
    "es": "El fusil se ha congelado. No dispara.",
-   "en": "My rifle's frozen. It won't fire."
+   "en": "My rifle's frozen. It won't fire.",
+   "zh": "步枪冻住了。打不响。"
   },
   "corea_napalm": {
    "grupo": "radio",
    "es": "Corsair sobre la cresta. Napalm a cien metros, cubríos.",
-   "en": "Corsair over the ridge. Napalm a hundred yards out, take cover."
+   "en": "Corsair over the ridge. Napalm a hundred yards out, take cover.",
+   "zh": "海盗式飞到山脊上空。凝固汽油弹距离一百米，隐蔽。"
   },
   "corea_marea": {
    "grupo": "radio",
    "es": "La marea baja dentro de dos horas. Hay que estar en el dique antes.",
-   "en": "The tide goes out in two hours. We have to be on the sea wall before then."
+   "en": "The tide goes out in two hours. We have to be on the sea wall before then.",
+   "zh": "两小时后退潮。必须在那之前赶到堤坝。"
   },
   "corea_trinchera": {
    "grupo": "orden",
    "es": "¡A la trinchera! ¡Granadas y aguantad!",
-   "en": "Into the trench! Grenades and hold on!"
+   "en": "Into the trench! Grenades and hold on!",
+   "zh": "进战壕！手榴弹，守住！"
   },
   "corea_silbatos": {
    "grupo": "grito",
    "es": "¡Silbatos! ¡Fuego a discreción!",
-   "en": "Whistles! Fire at will!"
+   "en": "Whistles! Fire at will!",
+   "zh": "哨声！自由射击！"
   },
   "corea_adelante": {
    "grupo": "grito",
    "es": "¡Adelante, a la cima!",
-   "en": "Forward, to the top!"
+   "en": "Forward, to the top!",
+   "zh": "前进，冲上山顶！"
   },
   "corea_relevo": {
    "grupo": "radio",
    "es": "El relevo llega al amanecer. Solo hay que aguantar esta noche.",
-   "en": "Relief arrives at dawn. We just have to hold tonight."
+   "en": "Relief arrives at dawn. We just have to hold tonight.",
+   "zh": "换防部队黎明到达。只要撑过今晚。"
   }
  }
 }
