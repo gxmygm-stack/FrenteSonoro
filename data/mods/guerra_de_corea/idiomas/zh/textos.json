@@ -1,6 +1,7 @@
 {
-  "_info": "Traducción al chino simplificado del mod Guerra de Corea.",
+  "_info": "《朝鲜战争》模组简体中文翻译目录。",
   "textos": {
+    "Frente Sonoro (mod de ejemplo)": "声临前线（示例模组）",
     "15 de septiembre de 1950. Mareas de diez metros, la isla de Wolmido y los diques del puerto: el desembarco anfibio que cambió la guerra en un día.": "1950年9月15日。十米高的潮差、月尾岛和港口的防波堤：一场在一日之内改变战争走向的两栖登陆。",
     "Abril y julio de 1953. Una colina pelada con forma de chuleta, trincheras, alambradas y bengalas: se luchaba por ella mientras en Panmunjom se negociaba la paz.": "1953年4月和7月。一座光秃秃的、形似猪排的山丘，战壕、铁丝网和照明弹：板门店谈判和平之时，双方仍在为它厮杀。",
     "Agosto de 1950. Un rectángulo de 230 kilómetros en el sureste de Corea, con el río Naktong como foso: la última línea de la ONU y de Corea del Sur.": "1950年8月。朝鲜东南部一块230公里的矩形地带，以洛东江为壕沟：联合国军和韩国的最后防线。",
@@ -39,7 +40,7 @@
     "Inchon": "仁川",
     "Infantería ligera que cruzó el Yalu en octubre de 1950: se movía de noche por los montes, atacaba al son de cornetas y silbatos con subfusiles Tipo 50 y PPSh, fusiles de mil procedencias y granadas de mango. Casi sin carros ni aviación sobre el frente, sin ropa de abrigo suficiente.": "1950年10月跨过鸭绿江的轻步兵：夜间在群山中机动，伴着军号和哨声，手持50式冲锋枪、PPSh、来自各国各型的步枪和木柄手榴弹发起攻击。前线几乎无坦克和飞机，冬衣也不足。",
     "La Cresta del Corazón Roto": "伤心岭",
-    "La Guerra de Corea: una época nueva con cuatro ejércitos, 6 mapas históricos, una campaña de 7 misiones que alterna los bandos, 2 misiones sueltas, sonidos y música propios.": "朝鲜战争：一个全新的时代，四支军队、6张历史地图、一场交替阵营的7任务战役、2个独立任务，以及专属音效和音乐。",
+    "La Guerra de Corea: una época nueva con cuatro ejércitos, 6 mapas históricos, una campaña de 7 misiones que alterna los bandos, 2 misiones sueltas, sonidos y música propios.": "朝鲜战争：一个全新的时代，四支军队、六张历史地图、一场交替阵营的七关战役、两个独立任务，以及专属音效和音乐。",
     "La burbuja de cristal con dos camillas por fuera, sobre los patines: llevaba a los heridos del frente a los hospitales MASH en minutos. Sin armas.": "带两个外挂担架的玻璃气泡机身，靠滑橇起降：几分钟内就能把前线伤员送到MASH医院。没有武器。",
     "La colina Pork Chop": "猪排山",
     "La copia china del PPSh-41, hecha desde 1951, casi siempre con cargador curvo de treinta y cinco balas. Fue el arma de las cargas nocturnas.": "中国仿制的PPSh-41，1951年起生产，几乎总是配35发弧形弹匣。它是夜间突击的武器。",

@@ -1,6 +1,7 @@
 {
- "_info": "简体中文 / Paquete de idioma chino simplificado para el mod «Sonido de época».",
+ "_info": "《时代之声》模组简体中文语言包。",
  "textos": {
+    "Frente Sonoro (mod de ejemplo)": "声临前线（示例模组）",
   "Sonido de época": "时代之声",
   "Un mod de audio: el pack «Grabaciones de archivo» con todo el sonido real filtrado como un noticiario de los años cuarenta, cinco piezas de música nueva, frases de parte de guerra y de radio de época, once sonidos de radio, teletipo y gramófono y dos misiones de ejemplo.": "一款音频模组：“档案录音”声音包把全部真实录音做出 1940 年代新闻纪录片般的听感，另有五首新音乐、时代战报与无线电员台词、十一种无线电/电传打字机/留声机声音，以及两个示例任务。",
   "Noticiario: la cabeza de playa": "新闻纪录片：滩头",
@@ -28,7 +29,7 @@
   "El proyector de la sala de cine: el traqueteo de la película en la cruz de Malta.": "电影院放映机：胶片经过马耳他十字机构时的咔嗒声。",
   "Grabaciones de archivo": "档案录音",
   "Las grabaciones reales del juego como si salieran de un noticiario de los años cuarenta: banda estrecha, un poco de saturación de válvula y el siseo y el crujido de la película. Lo que falta suena con los sonidos de serie.": "把游戏的真实录音做出 1940 年代新闻纪录片的效果：窄频带、少许电子管饱和，以及胶片的嘶声和爆裂声。缺少的声音使用内置音效。",
-  "Frente Sonoro (mod de ejemplo), a partir del pack «Grabaciones reales (CC0)»": "Frente Sonoro（示例模组），基于“真实录音（CC0）”素材包",
+  "Frente Sonoro (mod de ejemplo), a partir del pack «Grabaciones reales (CC0)»": "声临前线（示例模组），基于“真实录音（CC0）”素材包",
   "Himno lento en mi bemol mayor: coral de metales y cuerdas, sin redobles, como al final de un noticiario de la liberación.": "降E大调缓慢赞歌：铜管与弦乐众赞歌，无滚奏，如解放新闻片结尾。",
   "Intermedio de emisora en fa menor: un acorde de órgano de cuerdas que respira y una caja lejana, mientras se prepara la batalla.": "F小调电台间奏：弦乐风琴式和弦呼吸、远处军鼓，战斗将启。",
   "Marcha de noticiario en si bemol mayor: metales brillantes, caja viva y un tema de cabecera de cine de los cuarenta.": "降B大调新闻片进行曲：明亮铜管、活泼军鼓、四十年代电影片头主题。",
