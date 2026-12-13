@@ -1,836 +1,884 @@
 {
- "formato": 1,
- "id": "comandos_operaciones",
- "orden": 300,
- "guerra": "segunda_guerra",
- "nacion": "comandos_britanicos",
- "nombre": {
-  "es": "Operaciones especiales",
-  "en": "Special Operations"
- },
- "descripcion": {
-  "es": "Junto a la chimenea de Achnacarry, el mayor Alasdair Grant, instructor de comandos, recuerda a los hombres que entrenó y las siete operaciones a las que los mandó: de la nieve de Noruega al desierto de Egipto, de los canales de Burdeos a los muelles de Saint-Nazaire.",
-  "en": "By the fireside at Achnacarry, Major Alasdair Grant, a commando instructor, remembers the men he trained and the seven operations he sent them on: from the snows of Norway to the Egyptian desert, from the waterways of Bordeaux to the docks of Saint-Nazaire."
- },
- "personajes": [
-  {
-   "id": "grant",
-   "nombre": "Mayor Alasdair Grant",
-   "descripcion": {
-    "es": "Narrador. Instructor en Lochailort y en Achnacarry, y después en las escuelas del SOE junto a Aviemore, donde se entrenaba la Kompani Linge. Escocés de pocas palabras que recuerda a cada alumno por su nombre.",
-    "en": "Narrator. Instructor at Lochailort and Achnacarry, and later at the SOE schools near Aviemore where the Kompani Linge trained. A Scot of few words who remembers every pupil by name."
-   }
+  "formato": 1,
+  "id": "comandos_operaciones",
+  "orden": 300,
+  "guerra": "segunda_guerra",
+  "nacion": "comandos_britanicos",
+  "nombre": {
+    "es": "Operaciones especiales",
+    "en": "Special Operations",
+    "zh": "特种作战"
   },
-  {
-   "id": "ashby",
-   "nombre": "Cabo Tom Ashby",
-   "descripcion": {
-    "es": "Del Comando número 3. Muchacho de Liverpool que se marea en cualquier barco y aun así salta siempre el primero al agua. Protagonista en Vågsøy y, ya sargento, en Saint-Nazaire en 1945.",
-    "en": "Of Number 3 Commando. A Liverpool lad who gets seasick on any boat yet is always first into the water. Protagonist at Vågsøy and, as a sergeant, at Saint-Nazaire in 1945."
-   }
+  "descripcion": {
+    "es": "Junto a la chimenea de Achnacarry, el mayor Alasdair Grant, instructor de comandos, recuerda a los hombres que entrenó y las siete operaciones a las que los mandó: de la nieve de Noruega al desierto de Egipto, de los canales de Burdeos a los muelles de Saint-Nazaire.",
+    "en": "By the fireside at Achnacarry, Major Alasdair Grant, a commando instructor, remembers the men he trained and the seven operations he sent them on: from the snows of Norway to the Egyptian desert, from the waterways of Bordeaux to the docks of Saint-Nazaire.",
+    "zh": "在阿赫纳卡里的炉火旁，突击队教官阿拉斯代尔·格兰特少校回忆起他训练过的人，以及他派他们执行的七次行动：从挪威的雪原到埃及沙漠，从波尔多的水道到圣纳泽尔的码头。"
   },
-  {
-   "id": "rourke",
-   "nombre": "Sargento Davy Rourke",
-   "descripcion": {
-    "es": "Zapador del Comando número 2, antiguo minero galés. Cuenta las cargas cantando himnos en voz baja. Protagonista en Saint-Nazaire en 1942.",
-    "en": "Sapper of Number 2 Commando and a former Welsh miner. He counts his charges while humming hymns under his breath. Protagonist at Saint-Nazaire in 1942."
-   }
-  },
-  {
-   "id": "kemble",
-   "nombre": "Soldado Harry Kemble",
-   "descripcion": {
-    "es": "Comando de Layforce que se quedó en Egipto y se unió al Destacamento L del SAS. Ametrallador de jeep, odia la arena y adora las noches del desierto.",
-    "en": "A Layforce commando who stayed on in Egypt and joined L Detachment SAS. A jeep gunner who hates the sand and loves the desert nights."
-   }
-  },
-  {
-   "id": "lowe",
-   "nombre": "Margaret Lowe",
-   "descripcion": {
-    "es": "Operadora de radio del FANY en una estación secreta del SOE en Inglaterra. Copia en silencio los mensajes que llegan de Noruega y de Francia.",
-    "en": "A FANY wireless operator at a secret SOE station in England. She silently copies the messages that come in from Norway and France."
-   }
-  },
-  {
-   "id": "vik",
-   "nombre": "Sargento Sverre Vik",
-   "descripcion": {
-    "es": "Nacido en Vågsøy, se marchó a Escocia en los barcos de la incursión de 1941 y se entrenó con la Kompani Linge. Protagonista del rescate de 1943.",
-    "en": "Born on Vågsøy, he left for Scotland aboard the ships of the 1941 raid and trained with the Kompani Linge. Protagonist of the 1943 rescue."
-   }
-  },
-  {
-   "id": "solheim",
-   "nombre": "Marit Solheim",
-   "descripcion": {
-    "es": "Pescadora de Sør-Vågsøy y enlace de la resistencia. Conoce cada roca del estrecho de Ulvesund y cada costumbre de la guarnición.",
-    "en": "A fisherwoman from Sør-Vågsøy and a resistance contact. She knows every rock in the Ulvesund strait and every habit of the garrison."
-   }
-  },
-  {
-   "id": "aasen",
-   "nombre": "Leif Aasen",
-   "descripcion": {
-    "es": "Radiotelegrafista de los barcos del Shetland Bus, capturado por los alemanes en la costa de Vågsøy en el otoño de 1943.",
-    "en": "A wireless operator with the Shetland Bus boats, captured by the Germans on the Vågsøy coast in the autumn of 1943."
-   }
-  },
-  {
-   "id": "le_goff",
-   "nombre": "Yvonne Le Goff",
-   "descripcion": {
-    "es": "Bretona de las Fuerzas Francesas del Interior que cercan la bolsa de Saint-Nazaire. Trabajó en los diques del puerto antes de la guerra.",
-    "en": "A Breton of the French Forces of the Interior besieging the Saint-Nazaire pocket. She worked in the harbour docks before the war."
-   }
-  }
- ],
- "prologo": {
-  "es": "Escucha. La lluvia golpea el tejado de pizarra del castillo de Achnacarry y, al pie del bosque, el río Arkaig baja crecido. En la chimenea crepita la leña. Un reloj marca las horas en el pasillo vacío.\nMe llamo Alasdair Grant. Fui mayor del ejército británico y, durante la guerra, instructor. Primero en Lochailort y después aquí, en estas montañas de las Highlands, enseñé a cientos de hombres a cruzar ríos helados colgados de una cuerda, a moverse de noche sin hacer ruido y a disparar con los dos ojos abiertos. Más tarde me mandaron a las escuelas del SOE junto a Aviemore, donde los noruegos de la Kompani Linge aprendían a esquiar con explosivos a la espalda.\nLes enseñé lo que sabía. Luego los vi subir a los camiones, a los barcos y a los aviones. Algunos volvieron y me escribieron. De otros supe por un telegrama, por un nombre en una lista o por nada en absoluto.\nEsta noche quiero recordarlos. No eran héroes de cartel. Eran un cabo de Liverpool que se mareaba en las lanchas, un zapador galés que cantaba himnos mientras contaba cargas, un muchacho de Vågsøy que conocía cada roca de su isla. Eran también hombres cuyos nombres ya guarda la historia, y a quienes solo puedo nombrar con el respeto que merecen.\nSiete operaciones. Siete noches y madrugadas que no he olvidado. Algunas ocurrieron tal como las cuento; otras, en los márgenes de lo que ocurrió, me las contaron en voz baja quienes estuvieron allí.\nSirvo un whisky que no voy a beber. Es para ellos. Empecemos por la nieve de Noruega.",
-  "en": "Listen. Rain drums on the slate roof of Achnacarry Castle and, below the woods, the River Arkaig runs high. Logs crackle in the fireplace. A clock marks the hours in the empty corridor.\nMy name is Alasdair Grant. I was a major in the British Army and, during the war, an instructor. First at Lochailort and then here, in these Highland hills, I taught hundreds of men to cross freezing rivers hanging from a rope, to move by night without a sound and to shoot with both eyes open. Later I was sent to the SOE schools near Aviemore, where the Norwegians of the Kompani Linge learned to ski with explosives on their backs.\nI taught them what I knew. Then I watched them climb into the lorries, the boats and the aircraft. Some came back and wrote to me. Of others I learned through a telegram, through a name on a list, or through nothing at all.\nTonight I want to remember them. They were not poster heroes. They were a Liverpool corporal who got seasick in the landing craft, a Welsh sapper who hummed hymns while he counted charges, a boy from Vågsøy who knew every rock on his island. They were also men whose names history already keeps, and whom I can only name with the respect they deserve.\nSeven operations. Seven nights and dawns I have not forgotten. Some happened just as I tell them; others, at the edges of what happened, were told to me quietly by those who were there.\nI pour a whisky I will not drink. It is for them. Let us begin with the snows of Norway."
- },
- "epilogo": {
-  "es": "La lluvia ha parado. Por la ventana entra el olor de la turba mojada y, muy lejos, canta un mirlo. El fuego se ha quedado en brasas.\nEn mayo de 1945 terminó la guerra en Europa y, poco a poco, llegaron las cartas. Tom Ashby volvió a Liverpool y se hizo maestro de escuela; decía que los niños eran más difíciles que cualquier guarnición. Davy Rourke volvió a los valles de Gales y siguió cantando en el coro de su pueblo. Harry Kemble no volvió: cayó en Italia con el SAS, y está enterrado lejos del desierto que tanto decía odiar. Sverre Vik desembarcó en Vågsøy en la primavera de 1945, a pie por el muelle, como se había prometido. Marit Solheim lo estaba esperando. Leif Aasen volvió a la mar.\nMargaret Lowe me escribió desde Londres. Nunca pudo contar a nadie qué mensajes había copiado durante la guerra. «Pero me acuerdo de todos», decía.\nDe los hombres cuyos nombres guarda la historia, solo diré lo que es justo. Herbert Hasler y Bill Sparks volvieron de Burdeos y nunca olvidaron a los ocho compañeros que se quedaron. Joachim Rønneberg vivió muchos años en su tierra y siempre repitió que el mérito era de todos.\nEn 1952 levantaron un monumento cerca de aquí, en Spean Bridge: tres comandos de bronce que miran hacia las montañas donde aprendieron. Voy a verlo a veces. No digo nada. Solo escucho el viento.\nLes enseñé a moverse sin ruido. Ellos me enseñaron lo que cuesta. Esta noche he vuelto a oír sus voces. Ya puedo apagar la luz.",
-  "en": "The rain has stopped. The smell of wet peat drifts in through the window and, far away, a blackbird sings. The fire has burned down to embers.\nIn May 1945 the war in Europe ended and, little by little, the letters came. Tom Ashby went back to Liverpool and became a schoolteacher; he said children were harder work than any garrison. Davy Rourke went home to the Welsh valleys and kept singing in his village choir. Harry Kemble did not come back: he fell in Italy with the SAS, and he lies far from the desert he always claimed to hate. Sverre Vik landed on Vågsøy in the spring of 1945, walking up the quay, just as he had promised himself. Marit Solheim was waiting for him. Leif Aasen went back to sea.\nMargaret Lowe wrote to me from London. She could never tell anyone which messages she had copied during the war. “But I remember every one,” she said.\nOf the men whose names history keeps, I will only say what is fair. Herbert Hasler and Bill Sparks came back from Bordeaux and never forgot the eight comrades who stayed behind. Joachim Rønneberg lived many years in his own country and always insisted that the credit belonged to everyone.\nIn 1952 they raised a memorial near here, at Spean Bridge: three bronze commandos looking out towards the mountains where they learned their trade. I go to see it now and then. I say nothing. I just listen to the wind.\nI taught them to move without a sound. They taught me what it costs. Tonight I have heard their voices again. Now I can put out the light."
- },
- "misiones": [
-  {
-   "formato": 1,
-   "id": "comandos_operaciones_1",
-   "nombre": {
-    "es": "El amanecer de Måløy",
-    "en": "Dawn at Måløy"
-   },
-   "plantilla": "golpe_de_mano",
-   "mapa": "comandos_maloy",
-   "ficha_mapa": {
-    "formato": 1,
-    "generador": 1,
-    "id": "comandos_maloy",
-    "orden": 303,
-    "nombre": "Måløy",
-    "descripcion": "Diciembre de 1941. El islote fortificado de Måløy y el pueblo de Sør-Vågsøy, a los dos lados del estrecho de Ulvesund, entre fiordos nevados: la batería costera y la guarnición. Operación Archery.",
-    "guerra": "segunda_guerra",
-    "historico": true,
-    "bioma": "puerto",
-    "paisaje": "nieve",
-    "tamano": 1000,
-    "semilla": 194112,
-    "relieve": 0.7,
-    "num_banderas": 6,
-    "num_pueblos": 2,
-    "vegetacion": 0.3,
-    "aviacion": false,
-    "armada": false,
-    "blindados": false,
-    "nombres_banderas": [
-     "La playa de desembarco",
-     "La batería de Måløy",
-     "Las fábricas de aceite de pescado",
-     "El hotel Ulvesund",
-     "El muelle de Sør-Vågsøy",
-     "Sør-Vågsøy"
-    ],
-    "orden_banderas": true,
-    "equipos": {
-     "A": {
-      "nombre": "Comandos británicos",
-      "nacion": "comandos_britanicos",
-      "vehiculos": {
-       "lancha": "lca"
+  "personajes": [
+    {
+      "id": "grant",
+      "nombre": "Mayor Alasdair Grant",
+      "descripcion": {
+        "es": "Narrador. Instructor en Lochailort y en Achnacarry, y después en las escuelas del SOE junto a Aviemore, donde se entrenaba la Kompani Linge. Escocés de pocas palabras que recuerda a cada alumno por su nombre.",
+        "en": "Narrator. Instructor at Lochailort and Achnacarry, and later at the SOE schools near Aviemore where the Kompani Linge trained. A Scot of few words who remembers every pupil by name.",
+        "zh": "叙述者。曾在洛海洛特和阿赫纳卡里任教官，后来在阿维莫尔附近的SOE学校训练林格连。寡言苏格兰人，记得每个学员的名字。"
       }
-     },
-     "B": {
-      "nombre": "Guarnición alemana",
-      "nacion": "guarnicion_alemana"
-     }
-    },
-    "nombres_pueblos": [
-     "Måløy",
-     "Sør-Vågsøy"
-    ]
-   },
-   "equipo_jugador": "A",
-   "dificultad": "facil",
-   "bots": {
-    "A": 5,
-    "B": 6
-   },
-   "tickets": {
-    "A": 210,
-    "B": 150
-   },
-   "tiempo_limite": 0,
-   "objetivos": [
-    {
-     "tipo": "destruir",
-     "bandera": 1,
-     "vida": 700,
-     "clase_objetivo": "puesto",
-     "nombre_objetivo": "Los cañones de la batería de Måløy"
     },
     {
-     "tipo": "eliminar_oficial",
-     "bandera": 2,
-     "nombre_objetivo": "el jefe de la guarnición de Måløy"
-    },
-    {
-     "tipo": "sobrevivir",
-     "segundos": 90
-    }
-   ],
-   "semilla": 4101,
-   "sigilo": true,
-   "guardias": true,
-   "alarma": "refuerzos",
-   "refuerzos": 4,
-   "hora": "dia",
-   "clase_recomendada": "comando",
-   "briefing": {
-    "es": "Operación Archery, veintisiete de diciembre de 1941: el Comando número 3, con parte del número 2 y el apoyo del crucero Kenya, desembarca en Vågsøy para destruir las instalaciones alemanas de la costa noruega. Destruye los cañones de la batería de Måløy y elimina al jefe de la guarnición, que dirige la defensa junto a las fábricas de aceite de pescado. Después aguanta noventa segundos hasta el reembarque.",
-    "en": "Operation Archery, the twenty-seventh of December 1941: Number 3 Commando, with part of Number 2 and the support of the cruiser Kenya, lands on Vågsøy to destroy German installations on the Norwegian coast. Destroy the guns of the Måløy battery and eliminate the garrison commander, who is directing the defence by the fish oil factories. Then hold out for ninety seconds until re-embarkation."
-   },
-   "clima": "viento",
-   "capitulo": {
-    "es": "Capítulo 1",
-    "en": "Chapter 1"
-   },
-   "narracion_inicio": {
-    "es": "Grant recuerda: «Ashby se mareaba en cualquier barco. En Lochailort vomitaba en las lanchas y luego saltaba el primero al agua.»\nAmanecer del veintisiete de diciembre de 1941. El viento del norte silba en el estrecho de Ulvesund y arrastra copos de nieve que pican en la cara. Desde el mar retumban los cañones del crucero Kenya: cada salva hace vibrar el casco de la lancha de desembarco. Por encima pasan los bombarderos Hampden y dejan caer humo sobre la costa.\nEl cabo Tom Ashby, del Comando número 3, aprieta el subfusil Thompson contra el pecho. A su alrededor, los hombres respiran vapor. Alguien murmura una oración; otro se ríe de puro nervio.\n«Rampa abajo en treinta segundos», grita el sargento. «Primero, la batería de Måløy. Después, el jefe de la guarnición. Y luego a casa, que sobró pudin de Navidad.»\nLa rampa cae sobre las rocas nevadas y el agua helada llega a las rodillas. En el islote, los cañones alemanes todavía callan, aturdidos por el bombardeo. Al otro lado del estrecho, en Sør-Vågsøy, ya suenan los primeros disparos entre las casas de madera.\nAshby corre. La nieve cruje bajo las botas. Hay que llegar antes de que los artilleros vuelvan a sus piezas.",
-    "en": "Grant remembers: “Ashby got seasick on any boat. At Lochailort he was sick in the landing craft, and then he was first into the water.”\nDawn, the twenty-seventh of December 1941. The north wind whistles down the Ulvesund strait and drives flakes of snow that sting the face. From the sea come the guns of the cruiser Kenya: every salvo shakes the hull of the landing craft. Hampden bombers pass overhead, laying smoke along the coast.\nCorporal Tom Ashby, of Number 3 Commando, clutches his Thompson submachine gun to his chest. Around him, the men breathe out steam. Someone mutters a prayer; someone else laughs from sheer nerves.\n“Ramp down in thirty seconds,” the sergeant shouts. “First, the Måløy battery. Then the garrison commander. And then home, there's Christmas pudding left over.”\nThe ramp drops onto snowy rocks and the freezing water comes up to the knees. On the islet, the German guns are still silent, stunned by the bombardment. Across the strait, in Sør-Vågsøy, the first shots are already ringing out between the wooden houses.\nAshby runs. Snow crunches under his boots. They must get there before the gunners return to their pieces."
-   },
-   "narracion_fin": {
-    "es": "A primera hora de la tarde, las lanchas se llenan otra vez de hombres empapados y en silencio. Detrás, las fábricas de aceite de pescado arden y el humo negro se mezcla con la nieve. Ashby se sienta en cubierta y deja por fin que le tiemblen las manos. Le cuentan que el capitán noruego Martin Linge ha caído en Måløy, y que varios compañeros no vuelven. En la popa, algunos vecinos de Vågsøy que han decidido marcharse a Inglaterra miran su isla alejarse. Uno de ellos es un muchacho llamado Sverre Vik. Grant lo conocería un año después.",
-    "en": "By early afternoon the landing craft fill up again with soaked, silent men. Behind them the fish oil factories are burning, and the black smoke mixes with the snow. Ashby sits on the deck and at last lets his hands shake. He is told that the Norwegian captain Martin Linge has fallen at Måløy, and that several comrades are not coming back. At the stern, a few people from Vågsøy who have chosen to leave for Britain watch their island slip away. One of them is a young man named Sverre Vik. Grant would meet him a year later."
-   }
-  },
-  {
-   "formato": 1,
-   "id": "comandos_operaciones_2",
-   "nombre": {
-    "es": "La puerta del Normandie",
-    "en": "The Normandie Gate"
-   },
-   "plantilla": "sabotaje",
-   "mapa": "comandos_saint_nazaire",
-   "ficha_mapa": {
-    "formato": 1,
-    "generador": 1,
-    "id": "comandos_saint_nazaire",
-    "orden": 301,
-    "nombre": "Saint-Nazaire",
-    "descripcion": "Marzo de 1942. De noche, en el estuario del Loira: el viejo destructor Campbeltown contra la puerta del dique Normandie y los comandos en tierra. Operación Chariot.",
-    "guerra": "segunda_guerra",
-    "historico": true,
-    "bioma": "puerto",
-    "paisaje": "",
-    "tamano": 1300,
-    "semilla": 194203,
-    "relieve": 0.2,
-    "num_banderas": 7,
-    "num_pueblos": 2,
-    "vegetacion": 0.15,
-    "aviacion": false,
-    "armada": false,
-    "blindados": false,
-    "nombres_banderas": [
-     "El estuario del Loira",
-     "El Vieux Môle",
-     "La vieja entrada",
-     "La base de submarinos",
-     "La caseta de maniobra",
-     "El dique Normandie",
-     "La caseta de bombeo"
-    ],
-    "orden_banderas": true,
-    "equipos": {
-     "A": {
-      "nombre": "Comandos británicos",
-      "nacion": "comandos_britanicos",
-      "vehiculos": {
-       "lancha": "ml_fairmile"
+      "id": "ashby",
+      "nombre": "Cabo Tom Ashby",
+      "descripcion": {
+        "es": "Del Comando número 3. Muchacho de Liverpool que se marea en cualquier barco y aun así salta siempre el primero al agua. Protagonista en Vågsøy y, ya sargento, en Saint-Nazaire en 1945.",
+        "en": "Of Number 3 Commando. A Liverpool lad who gets seasick on any boat yet is always first into the water. Protagonist at Vågsøy and, as a sergeant, at Saint-Nazaire in 1945.",
+        "zh": "第3突击队队员。利物浦小伙子，坐什么船都晕，却总是第一个跳进水里。沃格岛行动的主角，1945年圣纳泽尔时已是中士。"
       }
-     },
-     "B": {
-      "nombre": "Guarnición alemana",
-      "nacion": "guarnicion_alemana"
-     }
-    },
-    "nombres_pueblos": [
-     "Saint-Nazaire",
-     "Penhoët"
-    ]
-   },
-   "equipo_jugador": "A",
-   "dificultad": "facil",
-   "bots": {
-    "A": 12,
-    "B": 9
-   },
-   "tickets": {
-    "A": 210,
-    "B": 150
-   },
-   "tiempo_limite": 0,
-   "objetivos": [
-    {
-     "tipo": "llegar",
-     "bandera": 4,
-     "radio": 25
     },
     {
-     "tipo": "destruir",
-     "bandera": 6,
-     "vida": 500,
-     "clase_objetivo": "deposito",
-     "nombre_objetivo": "Las bombas del dique Normandie"
-    },
-    {
-     "tipo": "llegar",
-     "zona": "Base de Comandos británicos",
-     "radio": 40
-    }
-   ],
-   "semilla": 4102,
-   "briefing": {
-    "es": "Operación Chariot, noche del veintisiete al veintiocho de marzo de 1942: el destructor Campbeltown, cargado de explosivos, ha embestido la puerta del dique Normandie, el único de la costa atlántica capaz de acoger al acorazado Tirpitz. Llega a la caseta de maniobra de la puerta, vuela las bombas del dique en la caseta de bombeo y vuelve a la base de los comandos británicos.",
-    "en": "Operation Chariot, the night of the twenty-seventh to the twenty-eighth of March 1942: the destroyer Campbeltown, packed with explosives, has rammed the gate of the Normandie dock, the only dock on the Atlantic coast able to take the battleship Tirpitz. Reach the gate's winding house, blow up the dock pumps in the pumping house and return to the British commando base."
-   },
-   "hora": "noche",
-   "clima": "despejado",
-   "capitulo": {
-    "es": "Capítulo 2",
-    "en": "Chapter 2"
-   },
-   "narracion_inicio": {
-    "es": "Grant recuerda: «Rourke contaba las cargas cantando himnos galeses. Decía que así no se equivocaba nunca.»\nUna y media de la madrugada del veintiocho de marzo de 1942. El estuario del Loira está en calma y la noche es clara. Solo se oye el motor del viejo destructor Campbeltown y el agua que corta la proa. De pronto se enciende un reflector en la orilla. Luego otro. Luego todos.\n«¡Nos han visto!», grita alguien. Las baterías de la costa abren fuego y las balas trazadoras cruzan el cielo como enjambres. El casco resuena con cada impacto. En el puente, el capitán de corbeta Beattie ordena toda máquina avante.\nEl sargento Davy Rourke, zapador del Comando número 2, está tumbado en cubierta con su grupo de demolición. Lleva a la espalda una mochila con explosivo plástico, mechas y lápices detonadores. A su lado, un cabo murmura: «Que no nos den antes de llegar. Solo eso.»\nUn golpe enorme, metal contra metal. El Campbeltown se empotra en la puerta del dique Normandie y se queda allí, clavado, con la proa aplastada. Por las escalas, los comandos bajan al muelle.\n«¡Fuera, fuera!», grita Rourke. «A la caseta de maniobra y luego a las bombas. No os paréis por nada.»",
-    "en": "Grant remembers: “Rourke counted his charges singing Welsh hymns. He said that way he never got it wrong.”\nHalf past one in the morning, the twenty-eighth of March 1942. The Loire estuary is calm and the night is clear. All you can hear is the engine of the old destroyer Campbeltown and the water slicing past her bow. Suddenly a searchlight snaps on along the shore. Then another. Then all of them.\n“They've seen us!” someone shouts. The shore batteries open fire and tracer crosses the sky in swarms. The hull rings with every hit. On the bridge, Lieutenant Commander Beattie orders full speed ahead.\nSergeant Davy Rourke, a sapper of Number 2 Commando, lies flat on the deck with his demolition party. On his back he carries a pack of plastic explosive, fuse and time pencils. Beside him a corporal mutters, “Just don't let them hit us before we get there. That's all.”\nAn enormous blow, metal on metal. The Campbeltown rams the gate of the Normandie dock and stays there, wedged fast, her bow crushed. Down the ladders, the commandos drop onto the quay.\n“Out, out!” Rourke shouts. “The winding house, then the pumps. Don't stop for anything.”"
-   },
-   "narracion_fin": {
-    "es": "La caseta de bombeo salta con un estruendo que se oye en todo el puerto. Pero en el Vieux Môle casi todas las lanchas Fairmile arden en el río. Rourke sube a una de las pocas que siguen a flote, cargando con un herido, y sale al mar bajo el fuego. Muchos se quedan en tierra. Al día siguiente, antes del mediodía, el Campbeltown estalla y deja el dique inutilizado hasta el final de la guerra. De los seiscientos once hombres de la incursión, ciento sesenta y nueve murieron y más de doscientos cayeron prisioneros. Se concedieron cinco Cruces Victoria.",
-    "en": "The pumping house goes up with a roar heard across the whole harbour. But at the Old Mole almost every Fairmile launch is burning in the river. Rourke scrambles aboard one of the few still afloat, carrying a wounded man, and makes for the open sea under fire. Many are left ashore. The next morning, before noon, the Campbeltown explodes and puts the dock out of action until the end of the war. Of the six hundred and eleven men on the raid, one hundred and sixty-nine were killed and more than two hundred taken prisoner. Five Victoria Crosses were awarded."
-   }
-  },
-  {
-   "formato": 1,
-   "id": "comandos_operaciones_3",
-   "nombre": {
-    "es": "Luna sobre Sidi Haneish",
-    "en": "Moon over Sidi Haneish"
-   },
-   "plantilla": "cazacarros",
-   "mapa": "comandos_sidi_haneish",
-   "ficha_mapa": {
-    "formato": 1,
-    "generador": 1,
-    "id": "comandos_sidi_haneish",
-    "orden": 302,
-    "nombre": "Sidi Haneish",
-    "descripcion": "Julio de 1942. Luna llena sobre el desierto egipcio: dieciocho jeeps del SAS en formación de flecha contra un aeródromo de la Luftwaffe.",
-    "guerra": "segunda_guerra",
-    "historico": true,
-    "bioma": "desierto",
-    "paisaje": "",
-    "tamano": 1600,
-    "semilla": 194207,
-    "relieve": 0.3,
-    "num_banderas": 7,
-    "num_pueblos": 2,
-    "vegetacion": 0.05,
-    "aviacion": true,
-    "armada": false,
-    "blindados": true,
-    "nombres_banderas": [
-     "Bir el Quseir",
-     "La escarpa",
-     "El borde del aeródromo",
-     "La pista de Sidi Haneish",
-     "Los aparcamientos de aviones",
-     "Las tiendas de la guarnición",
-     "La carretera de la costa"
-    ],
-    "orden_banderas": true,
-    "equipos": {
-     "A": {
-      "nombre": "Special Air Service",
-      "nacion": "comandos_britanicos"
-     },
-     "B": {
-      "nombre": "Guarnición del aeródromo",
-      "nacion": "guarnicion_alemana"
-     }
-    },
-    "nombres_pueblos": [
-     "Sidi Haneish",
-     "Fuka"
-    ]
-   },
-   "equipo_jugador": "A",
-   "dificultad": "normal",
-   "bots": {
-    "A": 12,
-    "B": 14
-   },
-   "tickets": {
-    "A": 150,
-    "B": 150
-   },
-   "tiempo_limite": 0,
-   "objetivos": [
-    {
-     "tipo": "destruir_vehiculos",
-     "cantidad": 3
-    },
-    {
-     "tipo": "capturar",
-     "bandera": 1
-    }
-   ],
-   "semilla": 4103,
-   "briefing": {
-    "es": "Noche del veintiséis al veintisiete de julio de 1942: el Destacamento L del SAS ataca el aeródromo alemán de Sidi Haneish, en Egipto, con dieciocho jeeps armados con ametralladoras Vickers K dobles. Con tu jeep, destruye al menos tres vehículos enemigos entre los aviones aparcados y los camiones. Después toma la escarpa para cubrir la retirada de la columna.",
-    "en": "The night of the twenty-sixth to the twenty-seventh of July 1942: L Detachment SAS attacks the German airfield at Sidi Haneish, in Egypt, with eighteen jeeps armed with twin Vickers K machine guns. In your jeep, destroy at least three enemy vehicles among the parked aircraft and lorries. Then take the escarpment to cover the column's withdrawal."
-   },
-   "hora": "noche",
-   "clima": "despejado",
-   "capitulo": {
-    "es": "Capítulo 3",
-    "en": "Chapter 3"
-   },
-   "narracion_inicio": {
-    "es": "Grant recuerda: «Kemble se fue a Egipto con los comandos de Layforce. Cuando la disolvieron, se quedó con un escocés alto que hablaba de atacar aeródromos tras las líneas. Aquel escocés era David Stirling.»\nNoche del veintiséis de julio de 1942. El desierto todavía desprende el calor del día. La luna alumbra la arena como una lámpara fría. Dieciocho jeeps avanzan en formación con los motores al ralentí, y el ronroneo de todos juntos suena como un enjambre lejano. Huele a gasolina y a polvo.\nEl soldado Harry Kemble va de pie en la parte trasera de su jeep, con las manos sobre las empuñaduras de dos ametralladoras Vickers K. Delante, en la oscuridad, el aeródromo de Sidi Haneish se ilumina de repente: los alemanes encienden las luces de la pista para un avión que aterriza.\nDesde el jeep de Stirling sube al cielo una bengala verde. Es la señal.\n«¡Adelante! ¡Todos a la vez!», grita el conductor.\nLos jeeps se despliegan en dos columnas y entran en la pista. Las Vickers rugen. Las trazadoras barren los aparcamientos donde esperan los trimotores Junkers y los cazas. Desde las tiendas de la guarnición responden los fusiles y un cañón antiaéreo.\n«¡El de la izquierda!», grita Kemble, y aprieta los gatillos.",
-    "en": "Grant remembers: “Kemble went out to Egypt with the Layforce commandos. When it was disbanded he stayed on with a tall Scot who talked about raiding airfields behind the lines. That Scot was David Stirling.”\nThe night of the twenty-sixth of July 1942. The desert is still giving off the heat of the day. The moon lights the sand like a cold lamp. Eighteen jeeps roll forward in formation, engines idling, and the purr of them all together sounds like a distant swarm. The air smells of petrol and dust.\nTrooper Harry Kemble stands in the back of his jeep, hands on the grips of twin Vickers K machine guns. Ahead, in the darkness, Sidi Haneish airfield suddenly lights up: the Germans have switched on the runway lights for a landing aircraft.\nFrom Stirling's jeep a green flare climbs into the sky. That is the signal.\n“Go! All together!” the driver shouts.\nThe jeeps fan out into two columns and roar onto the airfield. The Vickers hammer. Tracer sweeps the dispersal areas where the three-engined Junkers and the fighters are parked. From the garrison tents come rifle shots and the bark of an anti-aircraft gun.\n“The one on the left!” Kemble yells, and squeezes the triggers."
-   },
-   "narracion_fin": {
-    "es": "Al amanecer, los jeeps se dispersan en grupos pequeños y se esconden entre las rocas, bajo redes de camuflaje. Detrás, sobre Sidi Haneish, todavía sube el humo. Unos treinta y siete aviones han quedado destruidos o dañados. Lo pagan con un compañero muerto, alcanzado durante el ataque, al que entierran en la arena antes de seguir. Por la mañana, los Stukas buscan a los jeeps durante horas. Kemble oye sus sirenas sin moverse, con la cara pegada al suelo. Cuando cae la noche, la columna emprende el regreso a Bir el Quseir.",
-    "en": "At dawn the jeeps scatter into small groups and hide among the rocks under camouflage nets. Behind them, smoke is still rising over Sidi Haneish. Some thirty-seven aircraft have been destroyed or damaged. The price is one comrade killed during the attack, whom they bury in the sand before moving on. All morning the Stukas hunt for the jeeps. Kemble hears their sirens without moving, his face pressed to the ground. When night falls, the column sets off back to Bir el Quseir."
-   }
-  },
-  {
-   "formato": 1,
-   "id": "comandos_operaciones_4",
-   "nombre": {
-    "es": "Remontando el Gironda",
-    "en": "Up the Gironde"
-   },
-   "plantilla": "sabotaje",
-   "mapa": "comandos_burdeos",
-   "ficha_mapa": {
-    "formato": 1,
-    "generador": 1,
-    "id": "comandos_burdeos",
-    "orden": 304,
-    "nombre": "Burdeos",
-    "descripcion": "Diciembre de 1942. Cien kilómetros remando de noche por el Gironda: las canoas de los Royal Marines contra los mercantes del puerto de Burdeos. Operación Frankton.",
-    "guerra": "segunda_guerra",
-    "historico": true,
-    "bioma": "puerto",
-    "paisaje": "",
-    "tamano": 1500,
-    "semilla": 194212,
-    "relieve": 0.15,
-    "num_banderas": 6,
-    "num_pueblos": 2,
-    "vegetacion": 0.35,
-    "aviacion": false,
-    "armada": true,
-    "blindados": false,
-    "nombres_banderas": [
-     "Le Verdon",
-     "La isla de Cazeau",
-     "Los juncales de Bassens",
-     "Los muelles de Bassens",
-     "Los mercantes del Garona",
-     "Los muelles de Burdeos"
-    ],
-    "orden_banderas": true,
-    "equipos": {
-     "A": {
-      "nombre": "Royal Marines",
-      "nacion": "comandos_britanicos"
-     },
-     "B": {
-      "nombre": "Guarnición alemana",
-      "nacion": "guarnicion_alemana"
-     }
-    },
-    "nombres_pueblos": [
-     "Burdeos",
-     "Bassens"
-    ]
-   },
-   "equipo_jugador": "A",
-   "dificultad": "normal",
-   "bots": {
-    "A": 10,
-    "B": 12
-   },
-   "tickets": {
-    "A": 150,
-    "B": 150
-   },
-   "tiempo_limite": 0,
-   "objetivos": [
-    {
-     "tipo": "llegar",
-     "bandera": 3,
-     "radio": 25
-    },
-    {
-     "tipo": "destruir",
-     "bandera": 5,
-     "vida": 500,
-     "clase_objetivo": "deposito",
-     "nombre_objetivo": "Los mercantes amarrados"
-    },
-    {
-     "tipo": "llegar",
-     "zona": "Base de Royal Marines",
-     "radio": 40
-    }
-   ],
-   "semilla": 4104,
-   "briefing": {
-    "es": "Operación Frankton, noche del once al doce de diciembre de 1942: los Royal Marines han remontado el Gironda en canoas plegables durante varias noches para atacar los mercantes que burlan el bloqueo en el puerto de Burdeos. Llega a los muelles de Bassens, hunde con minas lapa los mercantes amarrados en los muelles de Burdeos y vuelve a la base de los Royal Marines.",
-    "en": "Operation Frankton, the night of the eleventh to the twelfth of December 1942: the Royal Marines have paddled up the Gironde in folding canoes over several nights to attack the blockade runners in the port of Bordeaux. Reach the Bassens docks, sink the merchant ships moored at the Bordeaux docks with limpet mines and return to the Royal Marines base."
-   },
-   "hora": "noche",
-   "clima": "despejado",
-   "capitulo": {
-    "es": "Capítulo 4",
-    "en": "Chapter 4"
-   },
-   "narracion_inicio": {
-    "es": "Grant recuerda: «A esos hombres no los entrené yo. Se entrenaron en Southsea, a las órdenes del mayor Hasler. Solo supe de ellos mucho después, y no he dejado de pensar en ellos.»\nEscucha. El agua del Gironda lame el costado de la canoa con un chapoteo suave. Los remos entran y salen sin ruido, tal como os enseñaron. Es diciembre de 1942 y el frío entumece los dedos.\nEres uno de los Royal Marines del Destacamento de Patrulla de Barreras. El siete de diciembre, el submarino Tuna os dejó frente a la desembocadura: cinco canoas Cockle, de lona y madera, cargadas con minas lapa. Esa primera noche, las corrientes de la desembocadura volcaron o dispersaron tres de ellas. Desde entonces, las dos que quedan reman de noche y se esconden de día entre los juncos, oyendo pasar a los pescadores y a las patrullas.\nEsta es la noche del once al doce de diciembre. A un lado se oyen las grúas de Bassens; río arriba, el rumor de los muelles de Burdeos. Un perro ladra en la orilla. Un centinela silba una canción.\nTu compañero de canoa susurra detrás de ti: «Despacio. Pegados a la sombra de los cascos.»\nLas minas pesan en el fondo de la canoa. Cuando estén colocadas, empezará lo más difícil: volver.",
-    "en": "Grant remembers: “I did not train those men. They trained at Southsea under Major Hasler. I only learned about them much later, and I have never stopped thinking of them.”\nListen. The water of the Gironde laps softly against the side of the canoe. The paddles dip in and out without a sound, just as you were taught. It is December 1942 and the cold numbs your fingers.\nYou are one of the Royal Marines of the Boom Patrol Detachment. On the seventh of December the submarine Tuna put you over the side off the estuary mouth: five Cockle canoes of canvas and wood, loaded with limpet mines. That first night the currents at the mouth capsized or scattered three of them. Since then the two that remain have paddled by night and hidden by day among the reeds, listening to fishermen and patrols go by.\nThis is the night of the eleventh to the twelfth of December. To one side you hear the cranes at Bassens; upriver, the murmur of the Bordeaux docks. A dog barks on the bank. A sentry whistles a tune.\nBehind you, your canoe partner whispers, “Slowly. Keep in the shadow of the hulls.”\nThe mines lie heavy in the bottom of the canoe. Once they are in place, the hardest part begins: getting back."
-   },
-   "narracion_fin": {
-    "es": "Al amanecer, las minas estallan una tras otra y los mercantes se escoran contra los muelles. En Inglaterra no se sabe nada durante semanas. Solo dos hombres vuelven: el mayor Herbert Hasler y el marine Bill Sparks, que cruzan Francia con ayuda de la Resistencia y llegan a Gibraltar a través de España en la primavera de 1943. De sus ocho compañeros, dos se ahogaron en el mar y seis fueron capturados y ejecutados por orden alemana. Después de la guerra, Grant guardó un recorte de periódico con sus nombres.",
-    "en": "At dawn the mines go off one after another and the merchant ships list against the quays. In Britain nothing is known for weeks. Only two men come home: Major Herbert Hasler and Marine Bill Sparks, who cross France with the help of the Resistance and reach Gibraltar through Spain in the spring of 1943. Of their eight comrades, two drowned at sea and six were captured and executed on German orders. After the war, Grant kept a newspaper cutting with their names."
-   }
-  },
-  {
-   "formato": 1,
-   "id": "comandos_operaciones_5",
-   "nombre": {
-    "es": "Agua pesada",
-    "en": "Heavy Water"
-   },
-   "plantilla": "sabotaje",
-   "mapa": "comandos_vemork",
-   "ficha_mapa": {
-    "formato": 1,
-    "generador": 1,
-    "id": "comandos_vemork",
-    "orden": 300,
-    "nombre": "Vemork, Telemark",
-    "descripcion": "Febrero de 1943. Nieve helada, un barranco de cien metros y la fábrica de agua pesada colgada sobre el abismo: operación Gunnerside.",
-    "guerra": "segunda_guerra",
-    "historico": true,
-    "bioma": "campo",
-    "paisaje": "nieve",
-    "tamano": 1200,
-    "semilla": 194302,
-    "relieve": 0.95,
-    "num_banderas": 7,
-    "num_pueblos": 2,
-    "vegetacion": 0.55,
-    "aviacion": false,
-    "armada": false,
-    "blindados": true,
-    "nombres_banderas": [
-     "Fjøsbudalen",
-     "Vestfjorddalen",
-     "El barranco del Måna",
-     "La vía del ferrocarril",
-     "La verja de la fábrica",
-     "La central de Vemork",
-     "Las celdas de agua pesada"
-    ],
-    "orden_banderas": true,
-    "equipos": {
-     "A": {
-      "nombre": "Resistencia noruega",
-      "nacion": "resistencia_noruega"
-     },
-     "B": {
-      "nombre": "Guarnición alemana",
-      "nacion": "guarnicion_alemana"
-     }
-    },
-    "nombres_pueblos": [
-     "Rjukan",
-     "Vemork"
-    ],
-    "nombre_volcan": "Gaustatoppen"
-   },
-   "equipo_jugador": "A",
-   "dificultad": "normal",
-   "bots": {
-    "A": 10,
-    "B": 12
-   },
-   "tickets": {
-    "A": 150,
-    "B": 150
-   },
-   "tiempo_limite": 0,
-   "objetivos": [
-    {
-     "tipo": "llegar",
-     "bandera": 4,
-     "radio": 25
-    },
-    {
-     "tipo": "destruir",
-     "bandera": 6,
-     "vida": 500,
-     "clase_objetivo": "deposito",
-     "nombre_objetivo": "Las celdas de agua pesada"
-    },
-    {
-     "tipo": "llegar",
-     "zona": "Base de Resistencia noruega",
-     "radio": 40
-    }
-   ],
-   "semilla": 4105,
-   "briefing": {
-    "es": "Operación Gunnerside, noche del veintisiete al veintiocho de febrero de 1943: la planta de Vemork produce el agua pesada que necesita el programa nuclear alemán, y el ataque con planeadores de noviembre fracasó. Cruza el barranco del Måna, llega a la verja de la fábrica, vuela las celdas de agua pesada del sótano y vuelve a la base de la Kompani Linge, en Fjøsbudalen.",
-    "en": "Operation Gunnerside, the night of the twenty-seventh to the twenty-eighth of February 1943: the Vemork plant produces the heavy water needed by the German nuclear programme, and the glider attack in November failed. Cross the Måna gorge, reach the factory gate, blow up the heavy water cells in the basement and return to the Kompani Linge base at Fjøsbudalen."
-   },
-   "hora": "noche",
-   "clima": "viento",
-   "capitulo": {
-    "es": "Capítulo 5",
-    "en": "Chapter 5"
-   },
-   "narracion_inicio": {
-    "es": "Grant recuerda: «En Aviemore les hice subir el Cairngorm con mochilas de treinta kilos. No se quejaron ni una vez. Uno me dijo que en su tierra eso era un paseo.»\nNoche del veintisiete de febrero de 1943. El viento baja de la meseta de Hardangervidda y silba entre los abetos. Los esquís rascan la nieve helada. Al fondo del valle se oye la central de Vemork, que zumba día y noche como un animal dormido.\nEres uno de los nueve hombres de la Kompani Linge que han salido esta noche de la cabaña de Fjøsbudalen: los seis de Gunnerside, a las órdenes del teniente Joachim Rønneberg, y los del grupo avanzado, que los esperaban en la montaña desde octubre. Lleváis subfusiles Thompson, pistolas, cuchillos Fairbairn-Sykes y, sobre todo, las cargas de explosivo plástico cortadas a la medida de las celdas.\nTodos pensáis en los hombres de Freshman. En noviembre, dos planeadores británicos se estrellaron en estas montañas, y los alemanes mataron a los supervivientes.\nBajáis al barranco del río Måna. El hielo cruje y el agua corre por debajo. Hay que cruzar, trepar por la pared hasta la vía del tren y seguirla hasta la verja.\nRønneberg susurra: «Nadie dispara si no hace falta.»",
-    "en": "Grant remembers: “At Aviemore I made them climb Cairngorm with thirty-kilo packs. They never complained once. One told me that back home that was a stroll.”\nThe night of the twenty-seventh of February 1943. The wind comes down off the Hardangervidda plateau and whistles through the firs. Skis scrape on frozen snow. Deep in the valley you can hear the Vemork plant, humming day and night like a sleeping animal.\nYou are one of nine men of the Kompani Linge who set out tonight from the hut at Fjøsbudalen: the six of Gunnerside, led by Lieutenant Joachim Rønneberg, and the men of the advance party, who had been waiting for them in the mountains since October. You carry Thompson submachine guns, pistols, Fairbairn-Sykes knives and, above all, plastic explosive charges cut to fit the cells.\nEvery one of you is thinking of the men of Freshman. In November two British gliders crashed in these mountains, and the Germans killed the survivors.\nYou climb down into the Måna gorge. The ice creaks and water runs beneath it. You must cross, scale the far side up to the railway line and follow it to the gate.\nRønneberg whispers, “Nobody fires unless they have to.”"
-   },
-   "narracion_fin": {
-    "es": "Una explosión corta, casi tímida, que fuera apenas se oye por encima del zumbido de las turbinas. Las mechas, cortadas a treinta segundos, han cumplido. En el sótano, el agua pesada corre por el suelo. Nadie ha disparado un tiro y nadie ha muerto. Mientras las sirenas suenan tarde en el valle, subís por la ladera hacia la montaña. Cinco de vosotros cruzarán a esquí hasta Suecia. Días después, en una estación de radio de Inglaterra, Margaret Lowe copia un mensaje cifrado y lo lee dos veces antes de levantarse a entregarlo: la operación ha sido un éxito.",
-    "en": "A short, almost shy explosion, barely heard outside above the hum of the turbines. The fuses, cut to thirty seconds, have done their work. In the basement, heavy water runs across the floor. Not a shot has been fired and no one has died. As the sirens wail too late in the valley, you climb the slope towards the mountains. Five of you will ski all the way to Sweden. Days later, at a radio station in England, Margaret Lowe copies a coded message and reads it twice before getting up to deliver it: the operation has succeeded."
-   }
-  },
-  {
-   "formato": 1,
-   "id": "comandos_operaciones_6",
-   "nombre": {
-    "es": "El hombre del Shetland Bus",
-    "en": "The Shetland Bus Man"
-   },
-   "plantilla": "rescate",
-   "mapa": "comandos_maloy",
-   "ficha_mapa": {
-    "formato": 1,
-    "generador": 1,
-    "id": "comandos_maloy",
-    "orden": 303,
-    "nombre": "Måløy",
-    "descripcion": "Diciembre de 1941. El islote fortificado de Måløy y el pueblo de Sør-Vågsøy, a los dos lados del estrecho de Ulvesund, entre fiordos nevados: la batería costera y la guarnición. Operación Archery.",
-    "guerra": "segunda_guerra",
-    "historico": true,
-    "bioma": "puerto",
-    "paisaje": "nieve",
-    "tamano": 1000,
-    "semilla": 194112,
-    "relieve": 0.7,
-    "num_banderas": 6,
-    "num_pueblos": 2,
-    "vegetacion": 0.3,
-    "aviacion": false,
-    "armada": false,
-    "blindados": false,
-    "nombres_banderas": [
-     "La playa de desembarco",
-     "La batería de Måløy",
-     "Las fábricas de aceite de pescado",
-     "El hotel Ulvesund",
-     "El muelle de Sør-Vågsøy",
-     "Sør-Vågsøy"
-    ],
-    "orden_banderas": true,
-    "equipos": {
-     "A": {
-      "nombre": "Resistencia noruega",
-      "nacion": "resistencia_noruega"
-     },
-     "B": {
-      "nombre": "Guarnición alemana",
-      "nacion": "guarnicion_alemana"
-     }
-    },
-    "nombres_pueblos": [
-     "Måløy",
-     "Sør-Vågsøy"
-    ]
-   },
-   "equipo_jugador": "A",
-   "dificultad": "dificil",
-   "bots": {
-    "A": 3,
-    "B": 14
-   },
-   "tickets": {
-    "A": 112,
-    "B": 150
-   },
-   "tiempo_limite": 0,
-   "objetivos": [
-    {
-     "tipo": "sigilo",
-     "bandera": 3,
-     "radio": 30
-    },
-    {
-     "tipo": "rescatar",
-     "bandera": 5,
-     "nombre_objetivo": "el radiotelegrafista del Shetland Bus",
-     "radio": 35
-    }
-   ],
-   "semilla": 4106,
-   "sigilo": true,
-   "guardias": true,
-   "alarma": "refuerzos",
-   "refuerzos": 6,
-   "hora": "noche",
-   "clase_recomendada": "comando",
-   "briefing": {
-    "es": "Otoño de 1943: los alemanes han capturado a un radiotelegrafista del Shetland Bus, la línea secreta de barcos entre las Shetland y Noruega, y van a trasladarlo para interrogarlo. Llega al hotel Ulvesund sin que te descubran: si salta la alarma, la misión fracasa. Después libera al radiotelegrafista en Sør-Vågsøy y tráelo de vuelta con vida.",
-    "en": "Autumn 1943: the Germans have captured a wireless operator from the Shetland Bus, the secret line of boats between Shetland and Norway, and are about to move him for interrogation. Reach the Ulvesund hotel without being detected: if the alarm is raised, the mission fails. Then free the wireless operator in Sør-Vågsøy and bring him back alive."
-   },
-   "clima": "niebla",
-   "capitulo": {
-    "es": "Capítulo 6",
-    "en": "Chapter 6"
-   },
-   "narracion_inicio": {
-    "es": "Grant recuerda: «Sverre Vik llegó a Escocia con una maleta de cartón y ni una palabra de inglés. En Aviemore era el que mejor se movía en la niebla.»\nOtoño de 1943. La niebla cubre el estrecho de Ulvesund y lo apaga todo: el faro, las ventanas, hasta el rumor del mar. Solo se oye el goteo de los aleros y, de vez en cuando, las botas de una patrulla sobre las tablas mojadas del muelle.\nEl sargento Sverre Vik, de la Kompani Linge, ha vuelto a su isla en un barco del Shetland Bus, la línea secreta que une las islas Shetland con la costa noruega. Esta vez no viene a por una carga. Viene a por un hombre.\nHace tres días, los alemanes detuvieron en la costa de Vågsøy a Leif Aasen, radiotelegrafista de la línea. Lo tienen en Sør-Vågsøy, y mañana lo trasladarán a Bergen para interrogarlo.\nMarit Solheim espera a Vik junto a las rocas, con una lámpara apagada en la mano. «La guardia está junto a lo que queda del hotel Ulvesund, el que ardió en la incursión», susurra. «Si alguien da la alarma, se acabó para Leif y para todo el pueblo.»\nVik comprueba su pistola Welrod, la que no hace más ruido que una tos. Delante, en la niebla, una puerta cruje.",
-    "en": "Grant remembers: “Sverre Vik arrived in Scotland with a cardboard suitcase and not a word of English. At Aviemore he was the best of them at moving in fog.”\nAutumn 1943. Fog lies over the Ulvesund strait and smothers everything: the lighthouse, the windows, even the murmur of the sea. All you hear is water dripping from the eaves and, now and then, a patrol's boots on the wet planks of the quay.\nSergeant Sverre Vik, of the Kompani Linge, has come back to his island aboard a Shetland Bus boat, the secret line linking the Shetland Islands with the Norwegian coast. This time he has not come for cargo. He has come for a man.\nThree days ago the Germans arrested Leif Aasen, one of the line's wireless operators, on the Vågsøy coast. They are holding him in Sør-Vågsøy, and tomorrow they will move him to Bergen for interrogation.\nMarit Solheim waits for Vik among the rocks, an unlit lamp in her hand. “The guard is by what's left of the Ulvesund hotel, the one that burned in the raid,” she whispers. “If anyone raises the alarm, it's over for Leif and for the whole village.”\nVik checks his Welrod pistol, the one that makes no more noise than a cough. Ahead, in the fog, a door creaks."
-   },
-   "narracion_fin": {
-    "es": "Leif Aasen camina apoyado en el hombro de Vik, cojeando, con las muñecas en carne viva. No dice nada hasta que llegan a la barca de Marit. Entonces solo susurra: «Takk.» Gracias. La barca se aleja por el estrecho sin luces, con el motor al mínimo. Mar adentro, un barco del Shetland Bus los recoge antes del amanecer. Marit se queda en el pueblo: alguien tiene que seguir allí. Vik mira cómo la niebla se traga su isla por segunda vez en su vida. Esta vez, se promete, volverá caminando por el muelle.",
-    "en": "Leif Aasen walks leaning on Vik's shoulder, limping, his wrists rubbed raw. He says nothing until they reach Marit's boat. Then he only whispers, “Takk.” Thank you. The boat slips away down the strait without lights, its engine barely turning. Out at sea, a Shetland Bus boat picks them up before dawn. Marit stays in the village: someone has to remain. Vik watches the fog swallow his island for the second time in his life. This time, he promises himself, he will come back walking up the quay."
-   }
-  },
-  {
-   "formato": 1,
-   "id": "comandos_operaciones_7",
-   "nombre": {
-    "es": "La bolsa de Saint-Nazaire",
-    "en": "The Saint-Nazaire Pocket"
-   },
-   "plantilla": "sigilo",
-   "mapa": "comandos_saint_nazaire",
-   "ficha_mapa": {
-    "formato": 1,
-    "generador": 1,
-    "id": "comandos_saint_nazaire",
-    "orden": 301,
-    "nombre": "Saint-Nazaire",
-    "descripcion": "Marzo de 1942. De noche, en el estuario del Loira: el viejo destructor Campbeltown contra la puerta del dique Normandie y los comandos en tierra. Operación Chariot.",
-    "guerra": "segunda_guerra",
-    "historico": true,
-    "bioma": "puerto",
-    "paisaje": "",
-    "tamano": 1300,
-    "semilla": 194203,
-    "relieve": 0.2,
-    "num_banderas": 7,
-    "num_pueblos": 2,
-    "vegetacion": 0.15,
-    "aviacion": false,
-    "armada": false,
-    "blindados": false,
-    "nombres_banderas": [
-     "El estuario del Loira",
-     "El Vieux Môle",
-     "La vieja entrada",
-     "La base de submarinos",
-     "La caseta de maniobra",
-     "El dique Normandie",
-     "La caseta de bombeo"
-    ],
-    "orden_banderas": true,
-    "equipos": {
-     "A": {
-      "nombre": "Comandos británicos",
-      "nacion": "comandos_britanicos",
-      "vehiculos": {
-       "lancha": "ml_fairmile"
+      "id": "rourke",
+      "nombre": "Sargento Davy Rourke",
+      "descripcion": {
+        "es": "Zapador del Comando número 2, antiguo minero galés. Cuenta las cargas cantando himnos en voz baja. Protagonista en Saint-Nazaire en 1942.",
+        "en": "Sapper of Number 2 Commando and a former Welsh miner. He counts his charges while humming hymns under his breath. Protagonist at Saint-Nazaire in 1942.",
+        "zh": "第2突击队工兵，前威尔士矿工。一边低声唱赞美诗一边数装药。1942年圣纳泽尔行动的主角。"
       }
-     },
-     "B": {
-      "nombre": "Guarnición alemana",
-      "nacion": "guarnicion_alemana"
-     }
-    },
-    "nombres_pueblos": [
-     "Saint-Nazaire",
-     "Penhoët"
-    ]
-   },
-   "equipo_jugador": "A",
-   "dificultad": "dificil",
-   "bots": {
-    "A": 3,
-    "B": 16
-   },
-   "tickets": {
-    "A": 112,
-    "B": 150
-   },
-   "tiempo_limite": 0,
-   "objetivos": [
-    {
-     "tipo": "sigilo",
-     "bandera": 4,
-     "radio": 30
     },
     {
-     "tipo": "eliminar_oficial",
-     "bandera": 6,
-     "nombre_objetivo": "el oficial de ingenieros del puerto"
+      "id": "kemble",
+      "nombre": "Soldado Harry Kemble",
+      "descripcion": {
+        "es": "Comando de Layforce que se quedó en Egipto y se unió al Destacamento L del SAS. Ametrallador de jeep, odia la arena y adora las noches del desierto.",
+        "en": "A Layforce commando who stayed on in Egypt and joined L Detachment SAS. A jeep gunner who hates the sand and loves the desert nights.",
+        "zh": "莱军突击队员，留在埃及并加入SAS L支队。吉普机枪手，讨厌沙子，热爱沙漠之夜。"
+      }
     },
     {
-     "tipo": "recoger",
-     "bandera": 6,
-     "nombre_objetivo": "los planos de los campos de minas"
+      "id": "lowe",
+      "nombre": "Margaret Lowe",
+      "descripcion": {
+        "es": "Operadora de radio del FANY en una estación secreta del SOE en Inglaterra. Copia en silencio los mensajes que llegan de Noruega y de Francia.",
+        "en": "A FANY wireless operator at a secret SOE station in England. She silently copies the messages that come in from Norway and France.",
+        "zh": "FANY通信队报务员，在英格兰一处SOE秘密电台工作。默默抄收来自挪威和法国的电报。"
+      }
     },
     {
-     "tipo": "llegar",
-     "zona": "Base de Comandos británicos",
-     "radio": 40
+      "id": "vik",
+      "nombre": "Sargento Sverre Vik",
+      "descripcion": {
+        "es": "Nacido en Vågsøy, se marchó a Escocia en los barcos de la incursión de 1941 y se entrenó con la Kompani Linge. Protagonista del rescate de 1943.",
+        "en": "Born on Vågsøy, he left for Scotland aboard the ships of the 1941 raid and trained with the Kompani Linge. Protagonist of the 1943 rescue.",
+        "zh": "生于沃格岛，1941年随突袭船只前往苏格兰，接受林格连训练。1943年营救行动的主角。"
+      }
+    },
+    {
+      "id": "solheim",
+      "nombre": "Marit Solheim",
+      "descripcion": {
+        "es": "Pescadora de Sør-Vågsøy y enlace de la resistencia. Conoce cada roca del estrecho de Ulvesund y cada costumbre de la guarnición.",
+        "en": "A fisherwoman from Sør-Vågsøy and a resistance contact. She knows every rock in the Ulvesund strait and every habit of the garrison.",
+        "zh": "南沃格岛渔妇，抵抗组织联络员。熟悉乌尔沃松德海峡的每一块岩石和守备队的每一样习惯。"
+      }
+    },
+    {
+      "id": "aasen",
+      "nombre": "Leif Aasen",
+      "descripcion": {
+        "es": "Radiotelegrafista de los barcos del Shetland Bus, capturado por los alemanes en la costa de Vågsøy en el otoño de 1943.",
+        "en": "A wireless operator with the Shetland Bus boats, captured by the Germans on the Vågsøy coast in the autumn of 1943.",
+        "zh": "设得兰班船报务员，1943年秋在沃格岛海岸被德军俘虏。"
+      }
+    },
+    {
+      "id": "le_goff",
+      "nombre": "Yvonne Le Goff",
+      "descripcion": {
+        "es": "Bretona de las Fuerzas Francesas del Interior que cercan la bolsa de Saint-Nazaire. Trabajó en los diques del puerto antes de la guerra.",
+        "en": "A Breton of the French Forces of the Interior besieging the Saint-Nazaire pocket. She worked in the harbour docks before the war.",
+        "zh": "法国国内军布列塔尼成员，围困圣纳泽尔包围圈。战前曾在港口船坞工作。"
+      }
     }
-   ],
-   "semilla": 4107,
-   "sigilo": true,
-   "guardias": true,
-   "alarma": "refuerzos",
-   "refuerzos": 6,
-   "hora": "noche",
-   "clase_recomendada": "comando",
-   "briefing": {
-    "es": "Enero de 1945: la bolsa de Saint-Nazaire sigue en manos alemanas, cercada por tropas francesas y aliadas, y su puerto está sembrado de minas. Llega a la caseta de maniobra sin que te descubran, elimina al oficial de ingenieros del puerto en la caseta de bombeo, recoge los planos de los campos de minas y vuelve a la base.",
-    "en": "January 1945: the Saint-Nazaire pocket is still in German hands, besieged by French and Allied troops, and its harbour is sown with mines. Reach the winding house without being detected, eliminate the harbour's engineer officer in the pumping house, collect the minefield plans and return to base."
-   },
-   "clima": "lluvia",
-   "capitulo": {
-    "es": "Capítulo 7",
-    "en": "Chapter 7"
-   },
-   "narracion_inicio": {
-    "es": "Grant recuerda: «Ashby volvió de Noruega, de Sicilia y de Normandía. Le pedí que no se presentara voluntario para nada más. Se rió de mí.»\nEnero de 1945. Llueve sobre el estuario del Loira, una lluvia fina e incansable que tamborilea en los cascos y en los tejados hundidos. Casi toda Francia es libre desde el verano, pero aquí, en la bolsa de Saint-Nazaire, la guarnición alemana resiste cercada, y en la ciudad en ruinas apenas queda nadie.\nEl sargento Tom Ashby avanza agachado por la vieja entrada del puerto. Lleva una carabina De Lisle, tan silenciosa que solo se oye el cerrojo. Delante va Yvonne Le Goff, de las Fuerzas Francesas del Interior. Trabajó en estos diques antes de la guerra y conoce cada escalera.\n«Los planos de los campos de minas los guarda el oficial de ingenieros del puerto, en la caseta de bombeo», susurra. «Sin esos planos, el día que se vayan los alemanes, la ciudad saltará por los aires.»\nA la izquierda se alza la base de submarinos, una mole de hormigón donde resuenan las gotas. Ashby piensa en Davy Rourke, que estuvo aquí hace casi tres años, y en todos los que no salieron.\nNi una alarma. Ni un disparo que no haga falta.",
-    "en": "Grant remembers: “Ashby came back from Norway, from Sicily and from Normandy. I asked him not to volunteer for anything else. He laughed at me.”\nJanuary 1945. Rain falls on the Loire estuary, a fine, tireless rain drumming on helmets and caved-in roofs. Almost all of France has been free since the summer, but here, in the Saint-Nazaire pocket, the German garrison holds out under siege, and hardly anyone is left in the ruined town.\nSergeant Tom Ashby moves crouching through the old entrance to the harbour. He carries a De Lisle carbine, so quiet that all you hear is the bolt. Ahead of him goes Yvonne Le Goff, of the French Forces of the Interior. She worked in these docks before the war and knows every stairway.\n“The harbour's engineer officer keeps the minefield plans in the pumping house,” she whispers. “Without those plans, the day the Germans leave, the town will be blown sky-high.”\nTo the left looms the submarine base, a mass of concrete echoing with dripping water. Ashby thinks of Davy Rourke, who was here almost three years ago, and of all those who never got out.\nNo alarm. Not one shot more than needed."
-   },
-   "narracion_fin": {
-    "es": "Ashby sale de las ruinas con una cartera de lona empapada pegada al pecho. Yvonne la abre bajo un portal, a la luz de una linterna tapada con los dedos, y suelta el aire despacio. «Están todos. Cada campo, cada mina.» Cuatro meses después, el once de mayo de 1945, la guarnición de la bolsa se rinde, y los zapadores franceses limpian el puerto con aquellos planos sobre la mesa. Ashby ya no está allí: lo han mandado a casa. En Achnacarry, Grant recibe una carta suya con una sola línea: «No me presenté voluntario. Me eligieron. Lo siento.»",
-    "en": "Ashby comes out of the ruins with a soaked canvas satchel pressed to his chest. Yvonne opens it in a doorway, by the light of a torch shaded with her fingers, and slowly lets out her breath. “They're all here. Every field, every mine.” Four months later, on the eleventh of May 1945, the garrison of the pocket surrenders, and French sappers clear the harbour with those plans on the table. Ashby is no longer there: they have sent him home. At Achnacarry, Grant receives a letter from him with a single line: “I didn't volunteer. They chose me. Sorry.”"
-   }
-  }
- ]
+  ],
+  "prologo": {
+    "es": "Escucha. La lluvia golpea el tejado de pizarra del castillo de Achnacarry y, al pie del bosque, el río Arkaig baja crecido. En la chimenea crepita la leña. Un reloj marca las horas en el pasillo vacío.\nMe llamo Alasdair Grant. Fui mayor del ejército británico y, durante la guerra, instructor. Primero en Lochailort y después aquí, en estas montañas de las Highlands, enseñé a cientos de hombres a cruzar ríos helados colgados de una cuerda, a moverse de noche sin hacer ruido y a disparar con los dos ojos abiertos. Más tarde me mandaron a las escuelas del SOE junto a Aviemore, donde los noruegos de la Kompani Linge aprendían a esquiar con explosivos a la espalda.\nLes enseñé lo que sabía. Luego los vi subir a los camiones, a los barcos y a los aviones. Algunos volvieron y me escribieron. De otros supe por un telegrama, por un nombre en una lista o por nada en absoluto.\nEsta noche quiero recordarlos. No eran héroes de cartel. Eran un cabo de Liverpool que se mareaba en las lanchas, un zapador galés que cantaba himnos mientras contaba cargas, un muchacho de Vågsøy que conocía cada roca de su isla. Eran también hombres cuyos nombres ya guarda la historia, y a quienes solo puedo nombrar con el respeto que merecen.\nSiete operaciones. Siete noches y madrugadas que no he olvidado. Algunas ocurrieron tal como las cuento; otras, en los márgenes de lo que ocurrió, me las contaron en voz baja quienes estuvieron allí.\nSirvo un whisky que no voy a beber. Es para ellos. Empecemos por la nieve de Noruega.",
+    "en": "Listen. Rain drums on the slate roof of Achnacarry Castle and, below the woods, the River Arkaig runs high. Logs crackle in the fireplace. A clock marks the hours in the empty corridor.\nMy name is Alasdair Grant. I was a major in the British Army and, during the war, an instructor. First at Lochailort and then here, in these Highland hills, I taught hundreds of men to cross freezing rivers hanging from a rope, to move by night without a sound and to shoot with both eyes open. Later I was sent to the SOE schools near Aviemore, where the Norwegians of the Kompani Linge learned to ski with explosives on their backs.\nI taught them what I knew. Then I watched them climb into the lorries, the boats and the aircraft. Some came back and wrote to me. Of others I learned through a telegram, through a name on a list, or through nothing at all.\nTonight I want to remember them. They were not poster heroes. They were a Liverpool corporal who got seasick in the landing craft, a Welsh sapper who hummed hymns while he counted charges, a boy from Vågsøy who knew every rock on his island. They were also men whose names history already keeps, and whom I can only name with the respect they deserve.\nSeven operations. Seven nights and dawns I have not forgotten. Some happened just as I tell them; others, at the edges of what happened, were told to me quietly by those who were there.\nI pour a whisky I will not drink. It is for them. Let us begin with the snows of Norway.",
+    "zh": "听。雨敲着阿赫纳卡里城堡的石板屋顶，山毛榉林脚下，阿凯格河涨了水。壁炉里木柴噼啪。空荡的走廊里，一座钟在报时。\n我叫阿拉斯代尔·格兰特。我曾是英国陆军少校，战争期间当教官。先在洛海洛特，后来在这里，高地群山中，我教过几百个人：抓着绳子渡过冰河、夜间无声移动、睁着双眼射击。再后来，我被派到阿维莫尔附近的SOE学校，林格连的挪威人在那里背着炸药学滑雪。\n我教了他们我会的东西。然后看着他们登上卡车、船只和飞机。有些人回来了，给我写信。另一些人的消息，来自一封电报、名单上的一个名字，或者什么都没有。\n今晚我想起他们。他们不是海报上的英雄。他们是利物浦一个坐船就晕的下士，一个一边数装药一边唱赞美诗的威尔士工兵，一个熟悉自己岛上每一块岩石的沃格岛小伙子。他们也是历史已经记住名字的人，我只能以他们应得的敬意说出他们。\n七次行动。七个我无法忘记的夜晚和黎明。有些正如我讲述的那样发生；另一些发生在事实的边缘，是当时在场的人低声告诉我的。\n我倒了一杯不打算喝的威士忌。敬他们。从挪威的雪开始吧。"
+  },
+  "epilogo": {
+    "es": "La lluvia ha parado. Por la ventana entra el olor de la turba mojada y, muy lejos, canta un mirlo. El fuego se ha quedado en brasas.\nEn mayo de 1945 terminó la guerra en Europa y, poco a poco, llegaron las cartas. Tom Ashby volvió a Liverpool y se hizo maestro de escuela; decía que los niños eran más difíciles que cualquier guarnición. Davy Rourke volvió a los valles de Gales y siguió cantando en el coro de su pueblo. Harry Kemble no volvió: cayó en Italia con el SAS, y está enterrado lejos del desierto que tanto decía odiar. Sverre Vik desembarcó en Vågsøy en la primavera de 1945, a pie por el muelle, como se había prometido. Marit Solheim lo estaba esperando. Leif Aasen volvió a la mar.\nMargaret Lowe me escribió desde Londres. Nunca pudo contar a nadie qué mensajes había copiado durante la guerra. «Pero me acuerdo de todos», decía.\nDe los hombres cuyos nombres guarda la historia, solo diré lo que es justo. Herbert Hasler y Bill Sparks volvieron de Burdeos y nunca olvidaron a los ocho compañeros que se quedaron. Joachim Rønneberg vivió muchos años en su tierra y siempre repitió que el mérito era de todos.\nEn 1952 levantaron un monumento cerca de aquí, en Spean Bridge: tres comandos de bronce que miran hacia las montañas donde aprendieron. Voy a verlo a veces. No digo nada. Solo escucho el viento.\nLes enseñé a moverse sin ruido. Ellos me enseñaron lo que cuesta. Esta noche he vuelto a oír sus voces. Ya puedo apagar la luz.",
+    "en": "The rain has stopped. The smell of wet peat drifts in through the window and, far away, a blackbird sings. The fire has burned down to embers.\nIn May 1945 the war in Europe ended and, little by little, the letters came. Tom Ashby went back to Liverpool and became a schoolteacher; he said children were harder work than any garrison. Davy Rourke went home to the Welsh valleys and kept singing in his village choir. Harry Kemble did not come back: he fell in Italy with the SAS, and he lies far from the desert he always claimed to hate. Sverre Vik landed on Vågsøy in the spring of 1945, walking up the quay, just as he had promised himself. Marit Solheim was waiting for him. Leif Aasen went back to sea.\nMargaret Lowe wrote to me from London. She could never tell anyone which messages she had copied during the war. “But I remember every one,” she said.\nOf the men whose names history keeps, I will only say what is fair. Herbert Hasler and Bill Sparks came back from Bordeaux and never forgot the eight comrades who stayed behind. Joachim Rønneberg lived many years in his own country and always insisted that the credit belonged to everyone.\nIn 1952 they raised a memorial near here, at Spean Bridge: three bronze commandos looking out towards the mountains where they learned their trade. I go to see it now and then. I say nothing. I just listen to the wind.\nI taught them to move without a sound. They taught me what it costs. Tonight I have heard their voices again. Now I can put out the light.",
+    "zh": "雨停了。窗外飘进湿泥炭的气味，很远的地方，一只乌鸫在唱。炉火只剩炭。\n1945年5月，欧洲战争结束，信一封封慢慢到来。汤姆·阿什比回到利物浦当小学教师；他说孩子比任何守备队都难对付。戴维·鲁克回到威尔士山谷，继续在村里合唱团唱歌。哈里·肯布尔没有回来：他随SAS阵亡于意大利，葬在远离他总说讨厌的沙漠的地方。斯韦雷·维克在1945年春登上沃格岛，沿着码头步行上岸，正如他答应过的。玛丽特·索尔海姆在等他。莱夫·奥森重新出海。\n玛格丽特·洛从伦敦写信来。她始终不能告诉任何人，战争期间她抄过什么电报。“但我记得每一封，”她说。\n对那些历史记住名字的人，我只说公道话。赫伯特·哈斯勒和比尔·斯帕克斯从波尔多回来，从未忘记留在那里的八位同伴。约阿希姆·伦内贝格在家乡活了很多年，总说功劳属于所有人。\n1952年，有人在附近斯皮恩桥立了一座纪念碑：三个青铜突击队员望着他们受训的群山。我有时去看。什么也不说。只听风。\n我教他们无声移动。他们教会我代价。今晚我又听见了他们的声音。可以关灯了。"
+  },
+  "misiones": [
+    {
+      "formato": 1,
+      "id": "comandos_operaciones_1",
+      "nombre": {
+        "es": "El amanecer de Måløy",
+        "en": "Dawn at Måløy",
+        "zh": "莫略的黎明"
+      },
+      "plantilla": "golpe_de_mano",
+      "mapa": "comandos_maloy",
+      "ficha_mapa": {
+        "formato": 1,
+        "generador": 1,
+        "id": "comandos_maloy",
+        "orden": 303,
+        "nombre": "Måløy",
+        "descripcion": "Diciembre de 1941. El islote fortificado de Måløy y el pueblo de Sør-Vågsøy, a los dos lados del estrecho de Ulvesund, entre fiordos nevados: la batería costera y la guarnición. Operación Archery.",
+        "guerra": "segunda_guerra",
+        "historico": true,
+        "bioma": "puerto",
+        "paisaje": "nieve",
+        "tamano": 1000,
+        "semilla": 194112,
+        "relieve": 0.7,
+        "num_banderas": 6,
+        "num_pueblos": 2,
+        "vegetacion": 0.3,
+        "aviacion": false,
+        "armada": false,
+        "blindados": false,
+        "nombres_banderas": [
+          "La playa de desembarco",
+          "La batería de Måløy",
+          "Las fábricas de aceite de pescado",
+          "El hotel Ulvesund",
+          "El muelle de Sør-Vågsøy",
+          "Sør-Vågsøy"
+        ],
+        "orden_banderas": true,
+        "equipos": {
+          "A": {
+            "nombre": "Comandos británicos",
+            "nacion": "comandos_britanicos",
+            "vehiculos": {
+              "lancha": "lca"
+            }
+          },
+          "B": {
+            "nombre": "Guarnición alemana",
+            "nacion": "guarnicion_alemana"
+          }
+        },
+        "nombres_pueblos": [
+          "Måløy",
+          "Sør-Vågsøy"
+        ]
+      },
+      "equipo_jugador": "A",
+      "dificultad": "facil",
+      "bots": {
+        "A": 5,
+        "B": 6
+      },
+      "tickets": {
+        "A": 210,
+        "B": 150
+      },
+      "tiempo_limite": 0,
+      "objetivos": [
+        {
+          "tipo": "destruir",
+          "bandera": 1,
+          "vida": 700,
+          "clase_objetivo": "puesto",
+          "nombre_objetivo": "Los cañones de la batería de Måløy"
+        },
+        {
+          "tipo": "eliminar_oficial",
+          "bandera": 2,
+          "nombre_objetivo": "el jefe de la guarnición de Måløy"
+        },
+        {
+          "tipo": "sobrevivir",
+          "segundos": 90
+        }
+      ],
+      "semilla": 4101,
+      "sigilo": true,
+      "guardias": true,
+      "alarma": "refuerzos",
+      "refuerzos": 4,
+      "hora": "dia",
+      "clase_recomendada": "comando",
+      "briefing": {
+        "es": "Operación Archery, veintisiete de diciembre de 1941: el Comando número 3, con parte del número 2 y el apoyo del crucero Kenya, desembarca en Vågsøy para destruir las instalaciones alemanas de la costa noruega. Destruye los cañones de la batería de Måløy y elimina al jefe de la guarnición, que dirige la defensa junto a las fábricas de aceite de pescado. Después aguanta noventa segundos hasta el reembarque.",
+        "en": "Operation Archery, the twenty-seventh of December 1941: Number 3 Commando, with part of Number 2 and the support of the cruiser Kenya, lands on Vågsøy to destroy German installations on the Norwegian coast. Destroy the guns of the Måløy battery and eliminate the garrison commander, who is directing the defence by the fish oil factories. Then hold out for ninety seconds until re-embarkation.",
+        "zh": "射箭行动，1941年12月27日：第3突击队与第2突击队一部，在肯尼亚号巡洋舰支援下登陆沃格岛，摧毁挪威海岸的德军设施。摧毁莫略炮台的火炮，干掉在鱼油工厂旁指挥防御的守备队指挥官。然后坚守九十秒，等待重新登船。"
+      },
+      "clima": "viento",
+      "capitulo": {
+        "es": "Capítulo 1",
+        "en": "Chapter 1",
+        "zh": "第一章"
+      },
+      "narracion_inicio": {
+        "es": "Grant recuerda: «Ashby se mareaba en cualquier barco. En Lochailort vomitaba en las lanchas y luego saltaba el primero al agua.»\nAmanecer del veintisiete de diciembre de 1941. El viento del norte silba en el estrecho de Ulvesund y arrastra copos de nieve que pican en la cara. Desde el mar retumban los cañones del crucero Kenya: cada salva hace vibrar el casco de la lancha de desembarco. Por encima pasan los bombarderos Hampden y dejan caer humo sobre la costa.\nEl cabo Tom Ashby, del Comando número 3, aprieta el subfusil Thompson contra el pecho. A su alrededor, los hombres respiran vapor. Alguien murmura una oración; otro se ríe de puro nervio.\n«Rampa abajo en treinta segundos», grita el sargento. «Primero, la batería de Måløy. Después, el jefe de la guarnición. Y luego a casa, que sobró pudin de Navidad.»\nLa rampa cae sobre las rocas nevadas y el agua helada llega a las rodillas. En el islote, los cañones alemanes todavía callan, aturdidos por el bombardeo. Al otro lado del estrecho, en Sør-Vågsøy, ya suenan los primeros disparos entre las casas de madera.\nAshby corre. La nieve cruje bajo las botas. Hay que llegar antes de que los artilleros vuelvan a sus piezas.",
+        "en": "Grant remembers: “Ashby got seasick on any boat. At Lochailort he was sick in the landing craft, and then he was first into the water.”\nDawn, the twenty-seventh of December 1941. The north wind whistles down the Ulvesund strait and drives flakes of snow that sting the face. From the sea come the guns of the cruiser Kenya: every salvo shakes the hull of the landing craft. Hampden bombers pass overhead, laying smoke along the coast.\nCorporal Tom Ashby, of Number 3 Commando, clutches his Thompson submachine gun to his chest. Around him, the men breathe out steam. Someone mutters a prayer; someone else laughs from sheer nerves.\n“Ramp down in thirty seconds,” the sergeant shouts. “First, the Måløy battery. Then the garrison commander. And then home, there's Christmas pudding left over.”\nThe ramp drops onto snowy rocks and the freezing water comes up to the knees. On the islet, the German guns are still silent, stunned by the bombardment. Across the strait, in Sør-Vågsøy, the first shots are already ringing out between the wooden houses.\nAshby runs. Snow crunches under his boots. They must get there before the gunners return to their pieces.",
+        "zh": "格兰特回忆：“阿什比坐什么船都晕。在洛海洛特，他在登陆艇上吐完，然后第一个跳进水里。”\n1941年12月27日黎明。北风在乌尔沃松德海峡呼啸，卷着雪花抽在脸上。海上传来肯尼亚号巡洋舰的炮声：每一轮齐射都震得登陆艇船壳发抖。头顶，汉普登轰炸机掠过，向海岸投下烟幕。\n第3突击队的汤姆·阿什比下士把汤普森冲锋枪紧抱在胸前。周围士兵呼吸成雾。有人低声祈祷；另一个紧张得笑起来。\n“三十秒后放跳板，”中士喊道，“先打莫略炮台，再打守备队指挥官。然后回家，圣诞布丁还剩着呢。”\n跳板落在雪岩上，冰水没过膝盖。小岛上的德军火炮还沉默着，被炮击震懵了。海峡对岸的南沃格岛，木屋之间已经响起第一批枪声。\n阿什比奔跑。雪在靴下嘎吱作响。必须在炮兵回到炮位前赶到。"
+      },
+      "narracion_fin": {
+        "es": "A primera hora de la tarde, las lanchas se llenan otra vez de hombres empapados y en silencio. Detrás, las fábricas de aceite de pescado arden y el humo negro se mezcla con la nieve. Ashby se sienta en cubierta y deja por fin que le tiemblen las manos. Le cuentan que el capitán noruego Martin Linge ha caído en Måløy, y que varios compañeros no vuelven. En la popa, algunos vecinos de Vågsøy que han decidido marcharse a Inglaterra miran su isla alejarse. Uno de ellos es un muchacho llamado Sverre Vik. Grant lo conocería un año después.",
+        "en": "By early afternoon the landing craft fill up again with soaked, silent men. Behind them the fish oil factories are burning, and the black smoke mixes with the snow. Ashby sits on the deck and at last lets his hands shake. He is told that the Norwegian captain Martin Linge has fallen at Måløy, and that several comrades are not coming back. At the stern, a few people from Vågsøy who have chosen to leave for Britain watch their island slip away. One of them is a young man named Sverre Vik. Grant would meet him a year later.",
+        "zh": "下午早些时候，登陆艇又装满湿透而沉默的人。身后，鱼油工厂燃烧，黑烟混进雪里。阿什比坐在甲板上，终于让双手抖起来。有人告诉他，挪威上尉马丁·林格在莫略阵亡，还有几名同伴没有回来。船尾，一些决定随船去英国的沃格岛居民望着自己的岛远去。其中一个男孩叫斯韦雷·维克。格兰特一年后会认识他。"
+      }
+    },
+    {
+      "formato": 1,
+      "id": "comandos_operaciones_2",
+      "nombre": {
+        "es": "La puerta del Normandie",
+        "en": "The Normandie Gate",
+        "zh": "诺曼底之门"
+      },
+      "plantilla": "sabotaje",
+      "mapa": "comandos_saint_nazaire",
+      "ficha_mapa": {
+        "formato": 1,
+        "generador": 1,
+        "id": "comandos_saint_nazaire",
+        "orden": 301,
+        "nombre": "Saint-Nazaire",
+        "descripcion": "Marzo de 1942. De noche, en el estuario del Loira: el viejo destructor Campbeltown contra la puerta del dique Normandie y los comandos en tierra. Operación Chariot.",
+        "guerra": "segunda_guerra",
+        "historico": true,
+        "bioma": "puerto",
+        "paisaje": "",
+        "tamano": 1300,
+        "semilla": 194203,
+        "relieve": 0.2,
+        "num_banderas": 7,
+        "num_pueblos": 2,
+        "vegetacion": 0.15,
+        "aviacion": false,
+        "armada": false,
+        "blindados": false,
+        "nombres_banderas": [
+          "El estuario del Loira",
+          "El Vieux Môle",
+          "La vieja entrada",
+          "La base de submarinos",
+          "La caseta de maniobra",
+          "El dique Normandie",
+          "La caseta de bombeo"
+        ],
+        "orden_banderas": true,
+        "equipos": {
+          "A": {
+            "nombre": "Comandos británicos",
+            "nacion": "comandos_britanicos",
+            "vehiculos": {
+              "lancha": "ml_fairmile"
+            }
+          },
+          "B": {
+            "nombre": "Guarnición alemana",
+            "nacion": "guarnicion_alemana"
+          }
+        },
+        "nombres_pueblos": [
+          "Saint-Nazaire",
+          "Penhoët"
+        ]
+      },
+      "equipo_jugador": "A",
+      "dificultad": "facil",
+      "bots": {
+        "A": 12,
+        "B": 9
+      },
+      "tickets": {
+        "A": 210,
+        "B": 150
+      },
+      "tiempo_limite": 0,
+      "objetivos": [
+        {
+          "tipo": "llegar",
+          "bandera": 4,
+          "radio": 25
+        },
+        {
+          "tipo": "destruir",
+          "bandera": 6,
+          "vida": 500,
+          "clase_objetivo": "deposito",
+          "nombre_objetivo": "Las bombas del dique Normandie"
+        },
+        {
+          "tipo": "llegar",
+          "zona": "Base de Comandos británicos",
+          "radio": 40
+        }
+      ],
+      "semilla": 4102,
+      "briefing": {
+        "es": "Operación Chariot, noche del veintisiete al veintiocho de marzo de 1942: el destructor Campbeltown, cargado de explosivos, ha embestido la puerta del dique Normandie, el único de la costa atlántica capaz de acoger al acorazado Tirpitz. Llega a la caseta de maniobra de la puerta, vuela las bombas del dique en la caseta de bombeo y vuelve a la base de los comandos británicos.",
+        "en": "Operation Chariot, the night of the twenty-seventh to the twenty-eighth of March 1942: the destroyer Campbeltown, packed with explosives, has rammed the gate of the Normandie dock, the only dock on the Atlantic coast able to take the battleship Tirpitz. Reach the gate's winding house, blow up the dock pumps in the pumping house and return to the British commando base.",
+        "zh": "战车行动，1942年3月27日至28日夜：装满炸药的驱逐舰坎贝尔敦号撞上诺曼底船坞闸门——大西洋沿岸唯一能容纳提尔皮茨号战列舰的船坞。到达闸门绞盘房，在泵房炸毁船坞水泵，然后返回英国突击队基地。"
+      },
+      "hora": "noche",
+      "clima": "despejado",
+      "capitulo": {
+        "es": "Capítulo 2",
+        "en": "Chapter 2",
+        "zh": "第二章"
+      },
+      "narracion_inicio": {
+        "es": "Grant recuerda: «Rourke contaba las cargas cantando himnos galeses. Decía que así no se equivocaba nunca.»\nUna y media de la madrugada del veintiocho de marzo de 1942. El estuario del Loira está en calma y la noche es clara. Solo se oye el motor del viejo destructor Campbeltown y el agua que corta la proa. De pronto se enciende un reflector en la orilla. Luego otro. Luego todos.\n«¡Nos han visto!», grita alguien. Las baterías de la costa abren fuego y las balas trazadoras cruzan el cielo como enjambres. El casco resuena con cada impacto. En el puente, el capitán de corbeta Beattie ordena toda máquina avante.\nEl sargento Davy Rourke, zapador del Comando número 2, está tumbado en cubierta con su grupo de demolición. Lleva a la espalda una mochila con explosivo plástico, mechas y lápices detonadores. A su lado, un cabo murmura: «Que no nos den antes de llegar. Solo eso.»\nUn golpe enorme, metal contra metal. El Campbeltown se empotra en la puerta del dique Normandie y se queda allí, clavado, con la proa aplastada. Por las escalas, los comandos bajan al muelle.\n«¡Fuera, fuera!», grita Rourke. «A la caseta de maniobra y luego a las bombas. No os paréis por nada.»",
+        "en": "Grant remembers: “Rourke counted his charges singing Welsh hymns. He said that way he never got it wrong.”\nHalf past one in the morning, the twenty-eighth of March 1942. The Loire estuary is calm and the night is clear. All you can hear is the engine of the old destroyer Campbeltown and the water slicing past her bow. Suddenly a searchlight snaps on along the shore. Then another. Then all of them.\n“They've seen us!” someone shouts. The shore batteries open fire and tracer crosses the sky in swarms. The hull rings with every hit. On the bridge, Lieutenant Commander Beattie orders full speed ahead.\nSergeant Davy Rourke, a sapper of Number 2 Commando, lies flat on the deck with his demolition party. On his back he carries a pack of plastic explosive, fuse and time pencils. Beside him a corporal mutters, “Just don't let them hit us before we get there. That's all.”\nAn enormous blow, metal on metal. The Campbeltown rams the gate of the Normandie dock and stays there, wedged fast, her bow crushed. Down the ladders, the commandos drop onto the quay.\n“Out, out!” Rourke shouts. “The winding house, then the pumps. Don't stop for anything.”",
+        "zh": "格兰特回忆：“鲁克一边唱威尔士赞美诗一边数装药。他说这样永远不会数错。”\n1942年3月28日凌晨一点半。卢瓦尔河口平静，夜色清朗。只听见老驱逐舰坎贝尔敦号的发动机和船首切开的水声。突然，岸上一盏探照灯亮了。然后又一盏。然后全部。\n“他们发现我们了！”有人喊。海岸炮台开火，曳光弹像蜂群一样划过天空。每一下命中都让船壳轰鸣。舰桥上，比蒂中校下令全速前进。\n第2突击队工兵戴维·鲁克中士带着爆破组趴在甲板上。他背着一包塑性炸药、导火索和定时引信。旁边一名下士喃喃道：“别在半路被打中。就这一件事。”\n一声巨响，金属撞金属。坎贝尔敦号嵌进诺曼底船坞闸门，船首压扁，卡在那里。突击队员们顺着梯子下到码头。\n“出去，快出去！”鲁克喊，“先去绞盘房，再去水泵。什么都别管。”"
+      },
+      "narracion_fin": {
+        "es": "La caseta de bombeo salta con un estruendo que se oye en todo el puerto. Pero en el Vieux Môle casi todas las lanchas Fairmile arden en el río. Rourke sube a una de las pocas que siguen a flote, cargando con un herido, y sale al mar bajo el fuego. Muchos se quedan en tierra. Al día siguiente, antes del mediodía, el Campbeltown estalla y deja el dique inutilizado hasta el final de la guerra. De los seiscientos once hombres de la incursión, ciento sesenta y nueve murieron y más de doscientos cayeron prisioneros. Se concedieron cinco Cruces Victoria.",
+        "en": "The pumping house goes up with a roar heard across the whole harbour. But at the Old Mole almost every Fairmile launch is burning in the river. Rourke scrambles aboard one of the few still afloat, carrying a wounded man, and makes for the open sea under fire. Many are left ashore. The next morning, before noon, the Campbeltown explodes and puts the dock out of action until the end of the war. Of the six hundred and eleven men on the raid, one hundred and sixty-nine were killed and more than two hundred taken prisoner. Five Victoria Crosses were awarded.",
+        "zh": "泵房随着一声整个港口都听得见的巨响爆炸。但在老防波堤，几乎所有的费尔迈尔艇都在河里燃烧。鲁克背着一名伤员，登上少数还浮着的艇，在炮火中出海。许多人留在岸上。第二天中午前，坎贝尔敦号爆炸，使船坞直到战争结束都无法使用。突袭的六百一十一人中，一百六十九人阵亡，两百多人被俘。五枚维多利亚十字勋章。"
+      }
+    },
+    {
+      "formato": 1,
+      "id": "comandos_operaciones_3",
+      "nombre": {
+        "es": "Luna sobre Sidi Haneish",
+        "en": "Moon over Sidi Haneish",
+        "zh": "西迪哈尼什的月光"
+      },
+      "plantilla": "cazacarros",
+      "mapa": "comandos_sidi_haneish",
+      "ficha_mapa": {
+        "formato": 1,
+        "generador": 1,
+        "id": "comandos_sidi_haneish",
+        "orden": 302,
+        "nombre": "Sidi Haneish",
+        "descripcion": "Julio de 1942. Luna llena sobre el desierto egipcio: dieciocho jeeps del SAS en formación de flecha contra un aeródromo de la Luftwaffe.",
+        "guerra": "segunda_guerra",
+        "historico": true,
+        "bioma": "desierto",
+        "paisaje": "",
+        "tamano": 1600,
+        "semilla": 194207,
+        "relieve": 0.3,
+        "num_banderas": 7,
+        "num_pueblos": 2,
+        "vegetacion": 0.05,
+        "aviacion": true,
+        "armada": false,
+        "blindados": true,
+        "nombres_banderas": [
+          "Bir el Quseir",
+          "La escarpa",
+          "El borde del aeródromo",
+          "La pista de Sidi Haneish",
+          "Los aparcamientos de aviones",
+          "Las tiendas de la guarnición",
+          "La carretera de la costa"
+        ],
+        "orden_banderas": true,
+        "equipos": {
+          "A": {
+            "nombre": "Special Air Service",
+            "nacion": "comandos_britanicos"
+          },
+          "B": {
+            "nombre": "Guarnición del aeródromo",
+            "nacion": "guarnicion_alemana"
+          }
+        },
+        "nombres_pueblos": [
+          "Sidi Haneish",
+          "Fuka"
+        ]
+      },
+      "equipo_jugador": "A",
+      "dificultad": "normal",
+      "bots": {
+        "A": 12,
+        "B": 14
+      },
+      "tickets": {
+        "A": 150,
+        "B": 150
+      },
+      "tiempo_limite": 0,
+      "objetivos": [
+        {
+          "tipo": "destruir_vehiculos",
+          "cantidad": 3
+        },
+        {
+          "tipo": "capturar",
+          "bandera": 1
+        }
+      ],
+      "semilla": 4103,
+      "briefing": {
+        "es": "Noche del veintiséis al veintisiete de julio de 1942: el Destacamento L del SAS ataca el aeródromo alemán de Sidi Haneish, en Egipto, con dieciocho jeeps armados con ametralladoras Vickers K dobles. Con tu jeep, destruye al menos tres vehículos enemigos entre los aviones aparcados y los camiones. Después toma la escarpa para cubrir la retirada de la columna.",
+        "en": "The night of the twenty-sixth to the twenty-seventh of July 1942: L Detachment SAS attacks the German airfield at Sidi Haneish, in Egypt, with eighteen jeeps armed with twin Vickers K machine guns. In your jeep, destroy at least three enemy vehicles among the parked aircraft and lorries. Then take the escarpment to cover the column's withdrawal.",
+        "zh": "1942年7月26日至27日夜：SAS L支队用十八辆装双联维克斯K机枪的吉普袭击埃及西迪哈尼什德军机场。驾驶吉普，在停放的飞机和卡车之间摧毁至少三辆敌方载具。然后夺取陡崖，掩护纵队撤退。"
+      },
+      "hora": "noche",
+      "clima": "despejado",
+      "capitulo": {
+        "es": "Capítulo 3",
+        "en": "Chapter 3",
+        "zh": "第三章"
+      },
+      "narracion_inicio": {
+        "es": "Grant recuerda: «Kemble se fue a Egipto con los comandos de Layforce. Cuando la disolvieron, se quedó con un escocés alto que hablaba de atacar aeródromos tras las líneas. Aquel escocés era David Stirling.»\nNoche del veintiséis de julio de 1942. El desierto todavía desprende el calor del día. La luna alumbra la arena como una lámpara fría. Dieciocho jeeps avanzan en formación con los motores al ralentí, y el ronroneo de todos juntos suena como un enjambre lejano. Huele a gasolina y a polvo.\nEl soldado Harry Kemble va de pie en la parte trasera de su jeep, con las manos sobre las empuñaduras de dos ametralladoras Vickers K. Delante, en la oscuridad, el aeródromo de Sidi Haneish se ilumina de repente: los alemanes encienden las luces de la pista para un avión que aterriza.\nDesde el jeep de Stirling sube al cielo una bengala verde. Es la señal.\n«¡Adelante! ¡Todos a la vez!», grita el conductor.\nLos jeeps se despliegan en dos columnas y entran en la pista. Las Vickers rugen. Las trazadoras barren los aparcamientos donde esperan los trimotores Junkers y los cazas. Desde las tiendas de la guarnición responden los fusiles y un cañón antiaéreo.\n«¡El de la izquierda!», grita Kemble, y aprieta los gatillos.",
+        "en": "Grant remembers: “Kemble went out to Egypt with the Layforce commandos. When it was disbanded he stayed on with a tall Scot who talked about raiding airfields behind the lines. That Scot was David Stirling.”\nThe night of the twenty-sixth of July 1942. The desert is still giving off the heat of the day. The moon lights the sand like a cold lamp. Eighteen jeeps roll forward in formation, engines idling, and the purr of them all together sounds like a distant swarm. The air smells of petrol and dust.\nTrooper Harry Kemble stands in the back of his jeep, hands on the grips of twin Vickers K machine guns. Ahead, in the darkness, Sidi Haneish airfield suddenly lights up: the Germans have switched on the runway lights for a landing aircraft.\nFrom Stirling's jeep a green flare climbs into the sky. That is the signal.\n“Go! All together!” the driver shouts.\nThe jeeps fan out into two columns and roar onto the airfield. The Vickers hammer. Tracer sweeps the dispersal areas where the three-engined Junkers and the fighters are parked. From the garrison tents come rifle shots and the bark of an anti-aircraft gun.\n“The one on the left!” Kemble yells, and squeezes the triggers.",
+        "zh": "格兰特回忆：“肯布尔随莱军去了埃及。莱军解散后，他跟着一个高个子苏格兰人，那人总说要袭击敌后机场。那个苏格兰人就是大卫·斯特林。”\n1942年7月26日夜。沙漠还散着白天的热气。月亮像一盏冷灯照着沙地。十八辆吉普怠速成队前进，合在一起的嗡鸣像远处的蜂群。空气里是汽油和尘土。\n哈里·肯布尔列兵站在吉普后部，双手握着两挺维克斯K的握把。前方黑暗中，西迪哈尼什机场突然亮起：德军为降落飞机打开了跑道灯。\n斯特林的吉普上，一颗绿色信号弹升空。信号。\n“前进！一起上！”司机大喊。\n吉普展开成两列冲进跑道。维克斯机枪怒吼。曳光弹扫过停着三发容克和战斗机的停机坪。守备队帐篷里，步枪和一门高射炮还击。\n“左边那架！”肯布尔喊着，扣下扳机。"
+      },
+      "narracion_fin": {
+        "es": "Al amanecer, los jeeps se dispersan en grupos pequeños y se esconden entre las rocas, bajo redes de camuflaje. Detrás, sobre Sidi Haneish, todavía sube el humo. Unos treinta y siete aviones han quedado destruidos o dañados. Lo pagan con un compañero muerto, alcanzado durante el ataque, al que entierran en la arena antes de seguir. Por la mañana, los Stukas buscan a los jeeps durante horas. Kemble oye sus sirenas sin moverse, con la cara pegada al suelo. Cuando cae la noche, la columna emprende el regreso a Bir el Quseir.",
+        "en": "At dawn the jeeps scatter into small groups and hide among the rocks under camouflage nets. Behind them, smoke is still rising over Sidi Haneish. Some thirty-seven aircraft have been destroyed or damaged. The price is one comrade killed during the attack, whom they bury in the sand before moving on. All morning the Stukas hunt for the jeeps. Kemble hears their sirens without moving, his face pressed to the ground. When night falls, the column sets off back to Bir el Quseir.",
+        "zh": "黎明时，吉普分散成小组，藏在岩石间和伪装网下。身后，西迪哈尼什上空仍在冒烟。约三十七架飞机被摧毁或击伤。代价是一名同伴阵亡，他在攻击中中弹，被埋在沙里，队伍才继续前进。整个上午，斯图卡都在搜寻吉普。肯布尔脸贴着地，听着警笛一动不动。夜幕降临，纵队踏上返回比尔库塞尔的路。"
+      }
+    },
+    {
+      "formato": 1,
+      "id": "comandos_operaciones_4",
+      "nombre": {
+        "es": "Remontando el Gironda",
+        "en": "Up the Gironde",
+        "zh": "溯吉伦特河而上"
+      },
+      "plantilla": "sabotaje",
+      "mapa": "comandos_burdeos",
+      "ficha_mapa": {
+        "formato": 1,
+        "generador": 1,
+        "id": "comandos_burdeos",
+        "orden": 304,
+        "nombre": "Burdeos",
+        "descripcion": "Diciembre de 1942. Cien kilómetros remando de noche por el Gironda: las canoas de los Royal Marines contra los mercantes del puerto de Burdeos. Operación Frankton.",
+        "guerra": "segunda_guerra",
+        "historico": true,
+        "bioma": "puerto",
+        "paisaje": "",
+        "tamano": 1500,
+        "semilla": 194212,
+        "relieve": 0.15,
+        "num_banderas": 6,
+        "num_pueblos": 2,
+        "vegetacion": 0.35,
+        "aviacion": false,
+        "armada": true,
+        "blindados": false,
+        "nombres_banderas": [
+          "Le Verdon",
+          "La isla de Cazeau",
+          "Los juncales de Bassens",
+          "Los muelles de Bassens",
+          "Los mercantes del Garona",
+          "Los muelles de Burdeos"
+        ],
+        "orden_banderas": true,
+        "equipos": {
+          "A": {
+            "nombre": "Royal Marines",
+            "nacion": "comandos_britanicos"
+          },
+          "B": {
+            "nombre": "Guarnición alemana",
+            "nacion": "guarnicion_alemana"
+          }
+        },
+        "nombres_pueblos": [
+          "Burdeos",
+          "Bassens"
+        ]
+      },
+      "equipo_jugador": "A",
+      "dificultad": "normal",
+      "bots": {
+        "A": 10,
+        "B": 12
+      },
+      "tickets": {
+        "A": 150,
+        "B": 150
+      },
+      "tiempo_limite": 0,
+      "objetivos": [
+        {
+          "tipo": "llegar",
+          "bandera": 3,
+          "radio": 25
+        },
+        {
+          "tipo": "destruir",
+          "bandera": 5,
+          "vida": 500,
+          "clase_objetivo": "deposito",
+          "nombre_objetivo": "Los mercantes amarrados"
+        },
+        {
+          "tipo": "llegar",
+          "zona": "Base de Royal Marines",
+          "radio": 40
+        }
+      ],
+      "semilla": 4104,
+      "briefing": {
+        "es": "Operación Frankton, noche del once al doce de diciembre de 1942: los Royal Marines han remontado el Gironda en canoas plegables durante varias noches para atacar los mercantes que burlan el bloqueo en el puerto de Burdeos. Llega a los muelles de Bassens, hunde con minas lapa los mercantes amarrados en los muelles de Burdeos y vuelve a la base de los Royal Marines.",
+        "en": "Operation Frankton, the night of the eleventh to the twelfth of December 1942: the Royal Marines have paddled up the Gironde in folding canoes over several nights to attack the blockade runners in the port of Bordeaux. Reach the Bassens docks, sink the merchant ships moored at the Bordeaux docks with limpet mines and return to the Royal Marines base.",
+        "zh": "弗兰克顿行动，1942年12月11日至12日夜：皇家海军陆战队员已乘折叠舟在吉伦特河上划了数夜，准备袭击突破封锁进入波尔多港的商船。到达巴桑码头，用吸附雷击沉系泊在波尔多码头的商船，然后返回皇家海军陆战队基地。"
+      },
+      "hora": "noche",
+      "clima": "despejado",
+      "capitulo": {
+        "es": "Capítulo 4",
+        "en": "Chapter 4",
+        "zh": "第四章"
+      },
+      "narracion_inicio": {
+        "es": "Grant recuerda: «A esos hombres no los entrené yo. Se entrenaron en Southsea, a las órdenes del mayor Hasler. Solo supe de ellos mucho después, y no he dejado de pensar en ellos.»\nEscucha. El agua del Gironda lame el costado de la canoa con un chapoteo suave. Los remos entran y salen sin ruido, tal como os enseñaron. Es diciembre de 1942 y el frío entumece los dedos.\nEres uno de los Royal Marines del Destacamento de Patrulla de Barreras. El siete de diciembre, el submarino Tuna os dejó frente a la desembocadura: cinco canoas Cockle, de lona y madera, cargadas con minas lapa. Esa primera noche, las corrientes de la desembocadura volcaron o dispersaron tres de ellas. Desde entonces, las dos que quedan reman de noche y se esconden de día entre los juncos, oyendo pasar a los pescadores y a las patrullas.\nEsta es la noche del once al doce de diciembre. A un lado se oyen las grúas de Bassens; río arriba, el rumor de los muelles de Burdeos. Un perro ladra en la orilla. Un centinela silba una canción.\nTu compañero de canoa susurra detrás de ti: «Despacio. Pegados a la sombra de los cascos.»\nLas minas pesan en el fondo de la canoa. Cuando estén colocadas, empezará lo más difícil: volver.",
+        "en": "Grant remembers: “I did not train those men. They trained at Southsea under Major Hasler. I only learned about them much later, and I have never stopped thinking of them.”\nListen. The water of the Gironde laps softly against the side of the canoe. The paddles dip in and out without a sound, just as you were taught. It is December 1942 and the cold numbs your fingers.\nYou are one of the Royal Marines of the Boom Patrol Detachment. On the seventh of December the submarine Tuna put you over the side off the estuary mouth: five Cockle canoes of canvas and wood, loaded with limpet mines. That first night the currents at the mouth capsized or scattered three of them. Since then the two that remain have paddled by night and hidden by day among the reeds, listening to fishermen and patrols go by.\nThis is the night of the eleventh to the twelfth of December. To one side you hear the cranes at Bassens; upriver, the murmur of the Bordeaux docks. A dog barks on the bank. A sentry whistles a tune.\nBehind you, your canoe partner whispers, “Slowly. Keep in the shadow of the hulls.”\nThe mines lie heavy in the bottom of the canoe. Once they are in place, the hardest part begins: getting back.",
+        "zh": "格兰特回忆：“那些人不是我训练的。他们在绍斯西受训，由哈斯勒少校指挥。我很久以后才知道他们，此后一直想着他们。”\n听。吉伦特河水轻轻拍着折叠舟的船壳。桨叶悄无声息地入水出水，正如教过你的那样。1942年12月，寒冷冻僵手指。\n你是皇家海军陆战队屏障巡逻支队的一员。12月7日，金枪鱼号潜艇把你们送到河口外：五艘帆布木架科克尔折叠舟，装着吸附雷。第一夜，河口潮流掀翻或冲散了三艘。从那以后，剩下的两艘昼伏芦苇，夜行划桨，听着渔民和巡逻队经过。\n现在是12月11日至12日夜。一边传来巴桑的起重机声；上游是波尔多码头的低响。岸上一条狗在叫。一名哨兵吹着口哨。\n身后，同舟的伙伴低声说：“慢点。贴着船壳的阴影。”\n吸附雷在船底沉重地压着。安放之后，最难的才开始：回去。"
+      },
+      "narracion_fin": {
+        "es": "Al amanecer, las minas estallan una tras otra y los mercantes se escoran contra los muelles. En Inglaterra no se sabe nada durante semanas. Solo dos hombres vuelven: el mayor Herbert Hasler y el marine Bill Sparks, que cruzan Francia con ayuda de la Resistencia y llegan a Gibraltar a través de España en la primavera de 1943. De sus ocho compañeros, dos se ahogaron en el mar y seis fueron capturados y ejecutados por orden alemana. Después de la guerra, Grant guardó un recorte de periódico con sus nombres.",
+        "en": "At dawn the mines go off one after another and the merchant ships list against the quays. In Britain nothing is known for weeks. Only two men come home: Major Herbert Hasler and Marine Bill Sparks, who cross France with the help of the Resistance and reach Gibraltar through Spain in the spring of 1943. Of their eight comrades, two drowned at sea and six were captured and executed on German orders. After the war, Grant kept a newspaper cutting with their names.",
+        "zh": "黎明时，吸附雷一枚接一枚爆炸，商船倾斜靠在码头边。英国几周内一无所知。只有两个人回来：赫伯特·哈斯勒少校和陆战队员比尔·斯帕克斯，他们在抵抗组织帮助下穿越法国，1943年春经西班牙到达直布罗陀。另外八名同伴中，两人溺死海中，六人被俘后按德国命令处决。战后，格兰特留着一张剪报，上面是他们的名字。"
+      }
+    },
+    {
+      "formato": 1,
+      "id": "comandos_operaciones_5",
+      "nombre": {
+        "es": "Agua pesada",
+        "en": "Heavy Water",
+        "zh": "重水"
+      },
+      "plantilla": "sabotaje",
+      "mapa": "comandos_vemork",
+      "ficha_mapa": {
+        "formato": 1,
+        "generador": 1,
+        "id": "comandos_vemork",
+        "orden": 300,
+        "nombre": "Vemork, Telemark",
+        "descripcion": "Febrero de 1943. Nieve helada, un barranco de cien metros y la fábrica de agua pesada colgada sobre el abismo: operación Gunnerside.",
+        "guerra": "segunda_guerra",
+        "historico": true,
+        "bioma": "campo",
+        "paisaje": "nieve",
+        "tamano": 1200,
+        "semilla": 194302,
+        "relieve": 0.95,
+        "num_banderas": 7,
+        "num_pueblos": 2,
+        "vegetacion": 0.55,
+        "aviacion": false,
+        "armada": false,
+        "blindados": true,
+        "nombres_banderas": [
+          "Fjøsbudalen",
+          "Vestfjorddalen",
+          "El barranco del Måna",
+          "La vía del ferrocarril",
+          "La verja de la fábrica",
+          "La central de Vemork",
+          "Las celdas de agua pesada"
+        ],
+        "orden_banderas": true,
+        "equipos": {
+          "A": {
+            "nombre": "Resistencia noruega",
+            "nacion": "resistencia_noruega"
+          },
+          "B": {
+            "nombre": "Guarnición alemana",
+            "nacion": "guarnicion_alemana"
+          }
+        },
+        "nombres_pueblos": [
+          "Rjukan",
+          "Vemork"
+        ],
+        "nombre_volcan": "Gaustatoppen"
+      },
+      "equipo_jugador": "A",
+      "dificultad": "normal",
+      "bots": {
+        "A": 10,
+        "B": 12
+      },
+      "tickets": {
+        "A": 150,
+        "B": 150
+      },
+      "tiempo_limite": 0,
+      "objetivos": [
+        {
+          "tipo": "llegar",
+          "bandera": 4,
+          "radio": 25
+        },
+        {
+          "tipo": "destruir",
+          "bandera": 6,
+          "vida": 500,
+          "clase_objetivo": "deposito",
+          "nombre_objetivo": "Las celdas de agua pesada"
+        },
+        {
+          "tipo": "llegar",
+          "zona": "Base de Resistencia noruega",
+          "radio": 40
+        }
+      ],
+      "semilla": 4105,
+      "briefing": {
+        "es": "Operación Gunnerside, noche del veintisiete al veintiocho de febrero de 1943: la planta de Vemork produce el agua pesada que necesita el programa nuclear alemán, y el ataque con planeadores de noviembre fracasó. Cruza el barranco del Måna, llega a la verja de la fábrica, vuela las celdas de agua pesada del sótano y vuelve a la base de la Kompani Linge, en Fjøsbudalen.",
+        "en": "Operation Gunnerside, the night of the twenty-seventh to the twenty-eighth of February 1943: the Vemork plant produces the heavy water needed by the German nuclear programme, and the glider attack in November failed. Cross the Måna gorge, reach the factory gate, blow up the heavy water cells in the basement and return to the Kompani Linge base at Fjøsbudalen.",
+        "zh": "枪手行动，1943年2月27日至28日夜：韦莫克工厂生产德国核计划所需的重水，而11月的滑翔机攻击已经失败。穿过莫纳峡谷，到达工厂大门，炸毁地下室的重水电解池，返回菲奥斯布达伦的林格连基地。"
+      },
+      "hora": "noche",
+      "clima": "viento",
+      "capitulo": {
+        "es": "Capítulo 5",
+        "en": "Chapter 5",
+        "zh": "第五章"
+      },
+      "narracion_inicio": {
+        "es": "Grant recuerda: «En Aviemore les hice subir el Cairngorm con mochilas de treinta kilos. No se quejaron ni una vez. Uno me dijo que en su tierra eso era un paseo.»\nNoche del veintisiete de febrero de 1943. El viento baja de la meseta de Hardangervidda y silba entre los abetos. Los esquís rascan la nieve helada. Al fondo del valle se oye la central de Vemork, que zumba día y noche como un animal dormido.\nEres uno de los nueve hombres de la Kompani Linge que han salido esta noche de la cabaña de Fjøsbudalen: los seis de Gunnerside, a las órdenes del teniente Joachim Rønneberg, y los del grupo avanzado, que los esperaban en la montaña desde octubre. Lleváis subfusiles Thompson, pistolas, cuchillos Fairbairn-Sykes y, sobre todo, las cargas de explosivo plástico cortadas a la medida de las celdas.\nTodos pensáis en los hombres de Freshman. En noviembre, dos planeadores británicos se estrellaron en estas montañas, y los alemanes mataron a los supervivientes.\nBajáis al barranco del río Måna. El hielo cruje y el agua corre por debajo. Hay que cruzar, trepar por la pared hasta la vía del tren y seguirla hasta la verja.\nRønneberg susurra: «Nadie dispara si no hace falta.»",
+        "en": "Grant remembers: “At Aviemore I made them climb Cairngorm with thirty-kilo packs. They never complained once. One told me that back home that was a stroll.”\nThe night of the twenty-seventh of February 1943. The wind comes down off the Hardangervidda plateau and whistles through the firs. Skis scrape on frozen snow. Deep in the valley you can hear the Vemork plant, humming day and night like a sleeping animal.\nYou are one of nine men of the Kompani Linge who set out tonight from the hut at Fjøsbudalen: the six of Gunnerside, led by Lieutenant Joachim Rønneberg, and the men of the advance party, who had been waiting for them in the mountains since October. You carry Thompson submachine guns, pistols, Fairbairn-Sykes knives and, above all, plastic explosive charges cut to fit the cells.\nEvery one of you is thinking of the men of Freshman. In November two British gliders crashed in these mountains, and the Germans killed the survivors.\nYou climb down into the Måna gorge. The ice creaks and water runs beneath it. You must cross, scale the far side up to the railway line and follow it to the gate.\nRønneberg whispers, “Nobody fires unless they have to.”",
+        "zh": "格兰特回忆：“在阿维莫尔，我让他们背着三十公斤背包爬凯恩戈姆山。他们一次也没抱怨。一个人说，在他家乡那算散步。”\n1943年2月27日夜。风从哈当厄高原吹下，在冷杉间呼啸。滑雪板刮着硬雪。山谷底部，韦莫克水电站日夜嗡鸣，像一头睡着的动物。\n你是今夜从菲奥斯布达伦小屋出发的九名林格连士兵之一：六人属枪手组，由约阿希姆·伦内贝格中尉指挥；还有从十月起就在山上等待的先遣组。你们带着汤普森冲锋枪、手枪、费尔贝恩-赛克斯刀，最重要的是按电解池尺寸裁好的塑性炸药包。\n所有人都在想新生行动的人。11月，两架英国滑翔机在这些山上坠毁，德军杀死了幸存者。\n你们下到莫纳河峡谷。冰在嘎吱响，水在下面流。必须过河，爬上岩壁到铁路，再沿铁路到大门。\n伦内贝格低声说：“没必要，谁也不许开枪。”"
+      },
+      "narracion_fin": {
+        "es": "Una explosión corta, casi tímida, que fuera apenas se oye por encima del zumbido de las turbinas. Las mechas, cortadas a treinta segundos, han cumplido. En el sótano, el agua pesada corre por el suelo. Nadie ha disparado un tiro y nadie ha muerto. Mientras las sirenas suenan tarde en el valle, subís por la ladera hacia la montaña. Cinco de vosotros cruzarán a esquí hasta Suecia. Días después, en una estación de radio de Inglaterra, Margaret Lowe copia un mensaje cifrado y lo lee dos veces antes de levantarse a entregarlo: la operación ha sido un éxito.",
+        "en": "A short, almost shy explosion, barely heard outside above the hum of the turbines. The fuses, cut to thirty seconds, have done their work. In the basement, heavy water runs across the floor. Not a shot has been fired and no one has died. As the sirens wail too late in the valley, you climb the slope towards the mountains. Five of you will ski all the way to Sweden. Days later, at a radio station in England, Margaret Lowe copies a coded message and reads it twice before getting up to deliver it: the operation has succeeded.",
+        "zh": "一声短促、几乎羞怯的爆炸，在外面只能勉强盖过涡轮的嗡鸣。剪到三十秒的引信完成了任务。地下室里，重水流了一地。没人开一枪，没人死亡。山谷里警报迟响时，你们已爬上山坡。五个人将滑雪穿越到瑞典。几天后，英格兰一座电台里，玛格丽特·洛抄下一封密电，读了两遍才起身送去：行动成功。"
+      }
+    },
+    {
+      "formato": 1,
+      "id": "comandos_operaciones_6",
+      "nombre": {
+        "es": "El hombre del Shetland Bus",
+        "en": "The Shetland Bus Man",
+        "zh": "设得兰班船的人"
+      },
+      "plantilla": "rescate",
+      "mapa": "comandos_maloy",
+      "ficha_mapa": {
+        "formato": 1,
+        "generador": 1,
+        "id": "comandos_maloy",
+        "orden": 303,
+        "nombre": "Måløy",
+        "descripcion": "Diciembre de 1941. El islote fortificado de Måløy y el pueblo de Sør-Vågsøy, a los dos lados del estrecho de Ulvesund, entre fiordos nevados: la batería costera y la guarnición. Operación Archery.",
+        "guerra": "segunda_guerra",
+        "historico": true,
+        "bioma": "puerto",
+        "paisaje": "nieve",
+        "tamano": 1000,
+        "semilla": 194112,
+        "relieve": 0.7,
+        "num_banderas": 6,
+        "num_pueblos": 2,
+        "vegetacion": 0.3,
+        "aviacion": false,
+        "armada": false,
+        "blindados": false,
+        "nombres_banderas": [
+          "La playa de desembarco",
+          "La batería de Måløy",
+          "Las fábricas de aceite de pescado",
+          "El hotel Ulvesund",
+          "El muelle de Sør-Vågsøy",
+          "Sør-Vågsøy"
+        ],
+        "orden_banderas": true,
+        "equipos": {
+          "A": {
+            "nombre": "Resistencia noruega",
+            "nacion": "resistencia_noruega"
+          },
+          "B": {
+            "nombre": "Guarnición alemana",
+            "nacion": "guarnicion_alemana"
+          }
+        },
+        "nombres_pueblos": [
+          "Måløy",
+          "Sør-Vågsøy"
+        ]
+      },
+      "equipo_jugador": "A",
+      "dificultad": "dificil",
+      "bots": {
+        "A": 3,
+        "B": 14
+      },
+      "tickets": {
+        "A": 112,
+        "B": 150
+      },
+      "tiempo_limite": 0,
+      "objetivos": [
+        {
+          "tipo": "sigilo",
+          "bandera": 3,
+          "radio": 30
+        },
+        {
+          "tipo": "rescatar",
+          "bandera": 5,
+          "nombre_objetivo": "el radiotelegrafista del Shetland Bus",
+          "radio": 35
+        }
+      ],
+      "semilla": 4106,
+      "sigilo": true,
+      "guardias": true,
+      "alarma": "refuerzos",
+      "refuerzos": 6,
+      "hora": "noche",
+      "clase_recomendada": "comando",
+      "briefing": {
+        "es": "Otoño de 1943: los alemanes han capturado a un radiotelegrafista del Shetland Bus, la línea secreta de barcos entre las Shetland y Noruega, y van a trasladarlo para interrogarlo. Llega al hotel Ulvesund sin que te descubran: si salta la alarma, la misión fracasa. Después libera al radiotelegrafista en Sør-Vågsøy y tráelo de vuelta con vida.",
+        "en": "Autumn 1943: the Germans have captured a wireless operator from the Shetland Bus, the secret line of boats between Shetland and Norway, and are about to move him for interrogation. Reach the Ulvesund hotel without being detected: if the alarm is raised, the mission fails. Then free the wireless operator in Sør-Vågsøy and bring him back alive.",
+        "zh": "1943年秋：德军俘虏了设得兰班船——设得兰群岛与挪威之间的秘密航线——的一名报务员，准备把他转移去审讯。不被发现地到达乌尔沃松德旅馆：警报一响，任务即告失败。然后到南沃格岛救出报务员，活着带回来。"
+      },
+      "clima": "niebla",
+      "capitulo": {
+        "es": "Capítulo 6",
+        "en": "Chapter 6",
+        "zh": "第六章"
+      },
+      "narracion_inicio": {
+        "es": "Grant recuerda: «Sverre Vik llegó a Escocia con una maleta de cartón y ni una palabra de inglés. En Aviemore era el que mejor se movía en la niebla.»\nOtoño de 1943. La niebla cubre el estrecho de Ulvesund y lo apaga todo: el faro, las ventanas, hasta el rumor del mar. Solo se oye el goteo de los aleros y, de vez en cuando, las botas de una patrulla sobre las tablas mojadas del muelle.\nEl sargento Sverre Vik, de la Kompani Linge, ha vuelto a su isla en un barco del Shetland Bus, la línea secreta que une las islas Shetland con la costa noruega. Esta vez no viene a por una carga. Viene a por un hombre.\nHace tres días, los alemanes detuvieron en la costa de Vågsøy a Leif Aasen, radiotelegrafista de la línea. Lo tienen en Sør-Vågsøy, y mañana lo trasladarán a Bergen para interrogarlo.\nMarit Solheim espera a Vik junto a las rocas, con una lámpara apagada en la mano. «La guardia está junto a lo que queda del hotel Ulvesund, el que ardió en la incursión», susurra. «Si alguien da la alarma, se acabó para Leif y para todo el pueblo.»\nVik comprueba su pistola Welrod, la que no hace más ruido que una tos. Delante, en la niebla, una puerta cruje.",
+        "en": "Grant remembers: “Sverre Vik arrived in Scotland with a cardboard suitcase and not a word of English. At Aviemore he was the best of them at moving in fog.”\nAutumn 1943. Fog lies over the Ulvesund strait and smothers everything: the lighthouse, the windows, even the murmur of the sea. All you hear is water dripping from the eaves and, now and then, a patrol's boots on the wet planks of the quay.\nSergeant Sverre Vik, of the Kompani Linge, has come back to his island aboard a Shetland Bus boat, the secret line linking the Shetland Islands with the Norwegian coast. This time he has not come for cargo. He has come for a man.\nThree days ago the Germans arrested Leif Aasen, one of the line's wireless operators, on the Vågsøy coast. They are holding him in Sør-Vågsøy, and tomorrow they will move him to Bergen for interrogation.\nMarit Solheim waits for Vik among the rocks, an unlit lamp in her hand. “The guard is by what's left of the Ulvesund hotel, the one that burned in the raid,” she whispers. “If anyone raises the alarm, it's over for Leif and for the whole village.”\nVik checks his Welrod pistol, the one that makes no more noise than a cough. Ahead, in the fog, a door creaks.",
+        "zh": "格兰特回忆：“斯韦雷·维克提着一个纸板箱到苏格兰，一句英语也不会。在阿维莫尔，他是雾里行动最自如的人。”\n1943年秋。雾笼罩乌尔沃松德海峡，把一切都熄灭：灯塔、窗户，连海声都听不见。只有屋檐滴水，偶尔有巡逻队的靴子踩过码头湿木板。\n林格连的斯韦雷·维克中士乘设得兰班船回到自己的岛。这条秘密航线连接设得兰群岛和挪威海岸。这次他不是来运货。他来带一个人走。\n三天前，德军在沃格岛海岸逮捕了航线报务员莱夫·奥森。他们把他关在南沃格岛，明天要转往卑尔根审讯。\n玛丽特·索尔海姆握着熄灭的提灯，在岩石旁等维克。“守卫在乌尔沃松德旅馆残骸旁，就是突袭时烧掉的那座，”她低声说，“如果有人报警，莱夫和整个村子都完了。”\n维克检查他的维尔罗德手枪，那枪响起来只像一声咳嗽。前方雾里，一扇门吱嘎作响。"
+      },
+      "narracion_fin": {
+        "es": "Leif Aasen camina apoyado en el hombro de Vik, cojeando, con las muñecas en carne viva. No dice nada hasta que llegan a la barca de Marit. Entonces solo susurra: «Takk.» Gracias. La barca se aleja por el estrecho sin luces, con el motor al mínimo. Mar adentro, un barco del Shetland Bus los recoge antes del amanecer. Marit se queda en el pueblo: alguien tiene que seguir allí. Vik mira cómo la niebla se traga su isla por segunda vez en su vida. Esta vez, se promete, volverá caminando por el muelle.",
+        "en": "Leif Aasen walks leaning on Vik's shoulder, limping, his wrists rubbed raw. He says nothing until they reach Marit's boat. Then he only whispers, “Takk.” Thank you. The boat slips away down the strait without lights, its engine barely turning. Out at sea, a Shetland Bus boat picks them up before dawn. Marit stays in the village: someone has to remain. Vik watches the fog swallow his island for the second time in his life. This time, he promises himself, he will come back walking up the quay.",
+        "zh": "莱夫·奥森靠在维克肩上，一瘸一拐，手腕血肉模糊。直到上了玛丽特的船，他才开口。只低声说：“Takk。”谢谢。船不开灯，发动机降到最低，沿海峡驶去。海上，一艘设得兰班船在天亮前接上他们。玛丽特留在村里：总得有人留下。维克望着雾第二次吞掉他的岛。这一次，他发誓，要沿着码头走回来。"
+      }
+    },
+    {
+      "formato": 1,
+      "id": "comandos_operaciones_7",
+      "nombre": {
+        "es": "La bolsa de Saint-Nazaire",
+        "en": "The Saint-Nazaire Pocket",
+        "zh": "圣纳泽尔包围圈"
+      },
+      "plantilla": "sigilo",
+      "mapa": "comandos_saint_nazaire",
+      "ficha_mapa": {
+        "formato": 1,
+        "generador": 1,
+        "id": "comandos_saint_nazaire",
+        "orden": 301,
+        "nombre": "Saint-Nazaire",
+        "descripcion": "Marzo de 1942. De noche, en el estuario del Loira: el viejo destructor Campbeltown contra la puerta del dique Normandie y los comandos en tierra. Operación Chariot.",
+        "guerra": "segunda_guerra",
+        "historico": true,
+        "bioma": "puerto",
+        "paisaje": "",
+        "tamano": 1300,
+        "semilla": 194203,
+        "relieve": 0.2,
+        "num_banderas": 7,
+        "num_pueblos": 2,
+        "vegetacion": 0.15,
+        "aviacion": false,
+        "armada": false,
+        "blindados": false,
+        "nombres_banderas": [
+          "El estuario del Loira",
+          "El Vieux Môle",
+          "La vieja entrada",
+          "La base de submarinos",
+          "La caseta de maniobra",
+          "El dique Normandie",
+          "La caseta de bombeo"
+        ],
+        "orden_banderas": true,
+        "equipos": {
+          "A": {
+            "nombre": "Comandos británicos",
+            "nacion": "comandos_britanicos",
+            "vehiculos": {
+              "lancha": "ml_fairmile"
+            }
+          },
+          "B": {
+            "nombre": "Guarnición alemana",
+            "nacion": "guarnicion_alemana"
+          }
+        },
+        "nombres_pueblos": [
+          "Saint-Nazaire",
+          "Penhoët"
+        ]
+      },
+      "equipo_jugador": "A",
+      "dificultad": "dificil",
+      "bots": {
+        "A": 3,
+        "B": 16
+      },
+      "tickets": {
+        "A": 112,
+        "B": 150
+      },
+      "tiempo_limite": 0,
+      "objetivos": [
+        {
+          "tipo": "sigilo",
+          "bandera": 4,
+          "radio": 30
+        },
+        {
+          "tipo": "eliminar_oficial",
+          "bandera": 6,
+          "nombre_objetivo": "el oficial de ingenieros del puerto"
+        },
+        {
+          "tipo": "recoger",
+          "bandera": 6,
+          "nombre_objetivo": "los planos de los campos de minas"
+        },
+        {
+          "tipo": "llegar",
+          "zona": "Base de Comandos británicos",
+          "radio": 40
+        }
+      ],
+      "semilla": 4107,
+      "sigilo": true,
+      "guardias": true,
+      "alarma": "refuerzos",
+      "refuerzos": 6,
+      "hora": "noche",
+      "clase_recomendada": "comando",
+      "briefing": {
+        "es": "Enero de 1945: la bolsa de Saint-Nazaire sigue en manos alemanas, cercada por tropas francesas y aliadas, y su puerto está sembrado de minas. Llega a la caseta de maniobra sin que te descubran, elimina al oficial de ingenieros del puerto en la caseta de bombeo, recoge los planos de los campos de minas y vuelve a la base.",
+        "en": "January 1945: the Saint-Nazaire pocket is still in German hands, besieged by French and Allied troops, and its harbour is sown with mines. Reach the winding house without being detected, eliminate the harbour's engineer officer in the pumping house, collect the minefield plans and return to base.",
+        "zh": "1945年1月：圣纳泽尔包围圈仍在德军手中，被法国和盟军部队围困，港口遍布地雷。不被发现地到达绞盘房，在泵房干掉港口工兵军官，取走雷区图，返回基地。"
+      },
+      "clima": "lluvia",
+      "capitulo": {
+        "es": "Capítulo 7",
+        "en": "Chapter 7",
+        "zh": "第七章"
+      },
+      "narracion_inicio": {
+        "es": "Grant recuerda: «Ashby volvió de Noruega, de Sicilia y de Normandía. Le pedí que no se presentara voluntario para nada más. Se rió de mí.»\nEnero de 1945. Llueve sobre el estuario del Loira, una lluvia fina e incansable que tamborilea en los cascos y en los tejados hundidos. Casi toda Francia es libre desde el verano, pero aquí, en la bolsa de Saint-Nazaire, la guarnición alemana resiste cercada, y en la ciudad en ruinas apenas queda nadie.\nEl sargento Tom Ashby avanza agachado por la vieja entrada del puerto. Lleva una carabina De Lisle, tan silenciosa que solo se oye el cerrojo. Delante va Yvonne Le Goff, de las Fuerzas Francesas del Interior. Trabajó en estos diques antes de la guerra y conoce cada escalera.\n«Los planos de los campos de minas los guarda el oficial de ingenieros del puerto, en la caseta de bombeo», susurra. «Sin esos planos, el día que se vayan los alemanes, la ciudad saltará por los aires.»\nA la izquierda se alza la base de submarinos, una mole de hormigón donde resuenan las gotas. Ashby piensa en Davy Rourke, que estuvo aquí hace casi tres años, y en todos los que no salieron.\nNi una alarma. Ni un disparo que no haga falta.",
+        "en": "Grant remembers: “Ashby came back from Norway, from Sicily and from Normandy. I asked him not to volunteer for anything else. He laughed at me.”\nJanuary 1945. Rain falls on the Loire estuary, a fine, tireless rain drumming on helmets and caved-in roofs. Almost all of France has been free since the summer, but here, in the Saint-Nazaire pocket, the German garrison holds out under siege, and hardly anyone is left in the ruined town.\nSergeant Tom Ashby moves crouching through the old entrance to the harbour. He carries a De Lisle carbine, so quiet that all you hear is the bolt. Ahead of him goes Yvonne Le Goff, of the French Forces of the Interior. She worked in these docks before the war and knows every stairway.\n“The harbour's engineer officer keeps the minefield plans in the pumping house,” she whispers. “Without those plans, the day the Germans leave, the town will be blown sky-high.”\nTo the left looms the submarine base, a mass of concrete echoing with dripping water. Ashby thinks of Davy Rourke, who was here almost three years ago, and of all those who never got out.\nNo alarm. Not one shot more than needed.",
+        "zh": "格兰特回忆：“阿什比从挪威、西西里和诺曼底回来。我求他不要再志愿参加任何行动。他笑我。”\n1945年1月。卢瓦尔河口下雨，细雨不停，敲在船壳和塌陷的屋顶上。自夏天起，几乎整个法国都解放了，但在这里，圣纳泽尔包围圈，德军守备队仍被围困抵抗，废墟城里几乎没有人。\n汤姆·阿什比中士低姿穿过港口旧入口。他带着德利斯尔卡宾枪，声音轻得只听见枪栓。前面是法国国内军的伊冯娜·勒戈夫。战前她在这个船坞工作，熟悉每一道楼梯。\n“雷区图由港口工兵军官保存在泵房，”她低声说，“没有那些图，德国人撤走那天，全城都会被炸上天。”\n左边是潜艇洞库，一座混凝土巨物，里面回荡着滴水声。阿什比想起戴维·鲁克，将近三年前来过这里，还有所有没能出去的人。\n不许有警报。不许有不必开的枪。"
+      },
+      "narracion_fin": {
+        "es": "Ashby sale de las ruinas con una cartera de lona empapada pegada al pecho. Yvonne la abre bajo un portal, a la luz de una linterna tapada con los dedos, y suelta el aire despacio. «Están todos. Cada campo, cada mina.» Cuatro meses después, el once de mayo de 1945, la guarnición de la bolsa se rinde, y los zapadores franceses limpian el puerto con aquellos planos sobre la mesa. Ashby ya no está allí: lo han mandado a casa. En Achnacarry, Grant recibe una carta suya con una sola línea: «No me presenté voluntario. Me eligieron. Lo siento.»",
+        "en": "Ashby comes out of the ruins with a soaked canvas satchel pressed to his chest. Yvonne opens it in a doorway, by the light of a torch shaded with her fingers, and slowly lets out her breath. “They're all here. Every field, every mine.” Four months later, on the eleventh of May 1945, the garrison of the pocket surrenders, and French sappers clear the harbour with those plans on the table. Ashby is no longer there: they have sent him home. At Achnacarry, Grant receives a letter from him with a single line: “I didn't volunteer. They chose me. Sorry.”",
+        "zh": "阿什比从废墟里出来，胸前贴着一个湿透的帆布公文包。伊冯娜在门廊下用手指遮着手电打开，慢慢吐气。“全在这里。每一片雷区，每一颗雷。”四个月后，1945年5月11日，包围圈守军投降，法国工兵把那些图摊在桌上清理港口。阿什比已不在那里：他被送回家了。在阿赫纳卡里，格兰特收到他一封信，只有一行：“我没有志愿。他们选了我。对不起。”"
+      }
+    }
+  ]
 }

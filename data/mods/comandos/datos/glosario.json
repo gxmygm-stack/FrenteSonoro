@@ -1,70 +1,95 @@
 {
- "_info": "Términos de las operaciones especiales (1.4.0): se añaden al glosario militar del juego.",
- "terminos": [
-  {
-   "id": "com_operaciones_combinadas",
-   "es": {
-    "termino": "Operaciones Combinadas",
-    "definicion": "El mando británico que preparaba las incursiones en la costa ocupada con el ejército, la marina y la aviación a la vez.",
-    "ejemplo": "Måløy y Saint-Nazaire fueron incursiones de Operaciones Combinadas."
-   },
-   "en": {
-    "term": "Combined Operations",
-    "definition": "The British command that planned raids on the occupied coast with the army, navy and air force together.",
-    "example": "Måløy and Saint-Nazaire were Combined Operations raids."
-   }
-  },
-  {
-   "id": "com_sas",
-   "es": {
-    "termino": "SAS",
-    "definicion": "El Servicio Aéreo Especial británico, nacido en el desierto en 1941 para atacar aeródromos y depósitos muy detrás de las líneas.",
-    "ejemplo": "En Sidi Haneish, el SAS atacó en jeeps armados con ametralladoras Vickers K."
-   },
-   "en": {
-    "term": "SAS",
-    "definition": "The British Special Air Service, born in the desert in 1941 to attack airfields and depots far behind the lines.",
-    "example": "At Sidi Haneish, the SAS attacked in jeeps armed with Vickers K machine guns."
-   }
-  },
-  {
-   "id": "com_mina_lapa",
-   "es": {
-    "termino": "Mina lapa",
-    "definicion": "Una carga con imanes que se pega al casco de un barco por debajo de la línea de flotación y estalla al cabo de unas horas.",
-    "ejemplo": "Los Royal Marines de Frankton pegaron minas lapa a los mercantes de Burdeos desde sus canoas."
-   },
-   "en": {
-    "term": "Limpet mine",
-    "definition": "A charge with magnets that sticks to a ship's hull below the waterline and goes off a few hours later.",
-    "example": "The Frankton Royal Marines stuck limpet mines to the Bordeaux merchant ships from their canoes."
-   }
-  },
-  {
-   "id": "com_lapiz_detonador",
-   "es": {
-    "termino": "Lápiz detonador",
-    "definicion": "Un detonador de retardo del tamaño de un lápiz: al romper su ampolla, un ácido corroe un hilo y, pasado el tiempo, salta el percutor.",
-    "ejemplo": "En Vemork, las cargas llevaban lápices detonadores para que los saboteadores tuvieran tiempo de salir."
-   },
-   "en": {
-    "term": "Time pencil",
-    "definition": "A pencil-sized delay detonator: when its ampoule is crushed, an acid eats through a wire and, after a while, the striker is released.",
-    "example": "At Vemork, the charges had time pencils so the saboteurs had time to get out."
-   }
-  },
-  {
-   "id": "com_agua_pesada",
-   "es": {
-    "termino": "Agua pesada",
-    "definicion": "Agua con un hidrógeno más pesado de lo normal. Los alemanes la necesitaban para su programa nuclear y solo se fabricaba en cantidad en Vemork.",
-    "ejemplo": "La operación Gunnerside voló las celdas donde se concentraba el agua pesada."
-   },
-   "en": {
-    "term": "Heavy water",
-    "definition": "Water with a heavier form of hydrogen than normal. The Germans needed it for their nuclear programme and it was only made in quantity at Vemork.",
-    "example": "Operation Gunnerside blew up the cells where the heavy water was concentrated."
-   }
-  }
- ]
+  "_info": "Términos de las operaciones especiales (1.4.0): se añaden al glosario militar del juego.",
+  "terminos": [
+    {
+      "id": "com_operaciones_combinadas",
+      "es": {
+        "termino": "Operaciones Combinadas",
+        "definicion": "El mando británico que preparaba las incursiones en la costa ocupada con el ejército, la marina y la aviación a la vez.",
+        "ejemplo": "Måløy y Saint-Nazaire fueron incursiones de Operaciones Combinadas."
+      },
+      "en": {
+        "term": "Combined Operations",
+        "definition": "The British command that planned raids on the occupied coast with the army, navy and air force together.",
+        "example": "Måløy and Saint-Nazaire were Combined Operations raids."
+      },
+      "zh": {
+        "termino": "联合作战",
+        "definicion": "同时协调陆军、海军和航空兵袭击被占领海岸的英国指挥部。",
+        "ejemplo": "莫勒伊和圣纳泽尔都是联合作战部的突袭。"
+      }
+    },
+    {
+      "id": "com_sas",
+      "es": {
+        "termino": "SAS",
+        "definicion": "El Servicio Aéreo Especial británico, nacido en el desierto en 1941 para atacar aeródromos y depósitos muy detrás de las líneas.",
+        "ejemplo": "En Sidi Haneish, el SAS atacó en jeeps armados con ametralladoras Vickers K."
+      },
+      "en": {
+        "term": "SAS",
+        "definition": "The British Special Air Service, born in the desert in 1941 to attack airfields and depots far behind the lines.",
+        "example": "At Sidi Haneish, the SAS attacked in jeeps armed with Vickers K machine guns."
+      },
+      "zh": {
+        "termino": "特别空勤团（SAS）",
+        "definicion": "在北非沙漠成军的英国特种部队，专门袭击机场、仓库和后方交通线，常乘吉普作战。",
+        "ejemplo": "SAS的吉普在夜间冲进西迪哈尼什机场，扫射停放的飞机。"
+      }
+    },
+    {
+      "id": "com_mina_lapa",
+      "es": {
+        "termino": "Mina lapa",
+        "definicion": "Una carga con imanes que se pega al casco de un barco por debajo de la línea de flotación y estalla al cabo de unas horas.",
+        "ejemplo": "Los Royal Marines de Frankton pegaron minas lapa a los mercantes de Burdeos desde sus canoas."
+      },
+      "en": {
+        "term": "Limpet mine",
+        "definition": "A charge with magnets that sticks to a ship's hull below the waterline and goes off a few hours later.",
+        "example": "The Frankton Royal Marines stuck limpet mines to the Bordeaux merchant ships from their canoes."
+      },
+      "zh": {
+        "termino": "吸盘地雷",
+        "definicion": "带磁铁或吸盘的小型爆破装药，潜水员或突击队员把它贴在船底。",
+        "ejemplo": "在波尔多，突击队员把吸盘地雷贴在停泊的商船船底。"
+      }
+    },
+    {
+      "id": "com_lapiz_detonador",
+      "es": {
+        "termino": "Lápiz detonador",
+        "definicion": "Un detonador de retardo del tamaño de un lápiz: al romper su ampolla, un ácido corroe un hilo y, pasado el tiempo, salta el percutor.",
+        "ejemplo": "En Vemork, las cargas llevaban lápices detonadores para que los saboteadores tuvieran tiempo de salir."
+      },
+      "en": {
+        "term": "Time pencil",
+        "definition": "A pencil-sized delay detonator: when its ampoule is crushed, an acid eats through a wire and, after a while, the striker is released.",
+        "example": "At Vemork, the charges had time pencils so the saboteurs had time to get out."
+      },
+      "zh": {
+        "termino": "起爆铅笔",
+        "definicion": "一种延时起爆器：压下铅笔状外壳里的化学剂，经过设定时间后引爆炸药。",
+        "ejemplo": "放置诺贝尔808装药时，起爆铅笔发出轻微的咔嗒声。"
+      }
+    },
+    {
+      "id": "com_agua_pesada",
+      "es": {
+        "termino": "Agua pesada",
+        "definicion": "Agua con un hidrógeno más pesado de lo normal. Los alemanes la necesitaban para su programa nuclear y solo se fabricaba en cantidad en Vemork.",
+        "ejemplo": "La operación Gunnerside voló las celdas donde se concentraba el agua pesada."
+      },
+      "en": {
+        "term": "Heavy water",
+        "definition": "Water with a heavier form of hydrogen than normal. The Germans needed it for their nuclear programme and it was only made in quantity at Vemork.",
+        "example": "Operation Gunnerside blew up the cells where the heavy water was concentrated."
+      },
+      "zh": {
+        "termino": "重水",
+        "definicion": "核反应堆用的慢化剂。挪威韦莫克工厂是当时欧洲唯一的重水生产地，盟军多次派人破坏。",
+        "ejemplo": "枪手行动炸毁了韦莫克工厂的重水池和高浓缩设备。"
+      }
+    }
+  ]
 }

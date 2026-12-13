@@ -1,25 +1,27 @@
 {
- "_info": "Eventos del mod (1.4.0), con fechas del calendario inventado del archipiélago.",
- "eventos": [
-  {
-   "id": "ac_madre_ceniza",
-   "nombre": {
-    "es": "Día de la Madre Ceniza",
-    "en": "Day of the Mother of Ash"
-   },
-   "fecha": "03-14",
-   "mapa": "ac_isla_tizon",
-   "multiplicador": 1.5
-  },
-  {
-   "id": "ac_noche_campana",
-   "nombre": {
-    "es": "La noche de la campana",
-    "en": "The night of the bell"
-   },
-   "fecha": "04-02",
-   "mapa": "ac_puerto_salmuera",
-   "multiplicador": 1.5
-  }
- ]
+  "_info": "Eventos del mod (1.4.0), con fechas del calendario inventado del archipiélago.",
+  "eventos": [
+    {
+      "id": "ac_madre_ceniza",
+      "nombre": {
+        "es": "Día de la Madre Ceniza",
+        "en": "Day of the Mother of Ash",
+        "zh": "灰烬圣母日"
+      },
+      "fecha": "03-14",
+      "mapa": "ac_isla_tizon",
+      "multiplicador": 1.5
+    },
+    {
+      "id": "ac_noche_campana",
+      "nombre": {
+        "es": "La noche de la campana",
+        "en": "The night of the bell",
+        "zh": "钟声之夜"
+      },
+      "fecha": "04-02",
+      "mapa": "ac_puerto_salmuera",
+      "multiplicador": 1.5
+    }
+  ]
 }

@@ -1,0 +1,259 @@
+翅膀与丝绸：空降作战（1941—1945）
+《声音前线》示例模组。版本 1.1。需要《声音前线》1.4.0 或更高版本。
+作者：Frente Sonoro（示例模组）。许可：CC BY 4.0（为模组生成的文本、数据、音效和音乐）。
+
+本模组有两个目的：让你玩第二次世界大战的大规模伞兵与滑翔机作战，并让你逐文件看到完整模组是怎么做的，以便做自己的模组。第一部分讲带来什么；第二部分讲怎么做的、按什么顺序。
+
+
+==================================================================================================================
+第一部分：带来什么
+==================================================================================================================
+
+怎么跳伞
+- 在己方运输机上出生（出现在出生列表中的“盟军道格拉斯C-47空中列车”“盟军容克Ju 52/3m”……），或在基地跑道上按使用键登机。
+- 得有人驾驶：你（驾驶位）或同伴。机器人每三架飞机驾驶一架。
+- 如果你是乘客且飞机在空中，按使用（E）从舱门跳下。
+- 自由落体中，P或J打开降落伞。不打开的话，接近地面时会自动打开。
+- 滑翔机（霍萨、DFS 230和瓦科）像极慢的无动力飞机：只听见风。也可以在空中从里面跳下。
+
+军队（四支新军）
+1. 德国伞兵（空军伞兵）。武器：毛瑟Kar98k、MP 40冲锋枪、带两脚架的MG 34机枪和FG 42自动步枪（1943年才到），带瞄准镜的Kar98k、瓦尔特P38和鲁格手枪、PzB 39反坦克步枪和铁拳、木柄手榴弹、三脚架MG 34、81毫米迫击炮和喷火器。载具：Kettenkrad履带摩托、容克Ju 52/3m（运十二名伞兵，背部机枪手用MG 15）、Bf 109战斗机、LG 40无后坐力炮、MG 34机枪巢和Flak 38高炮。没有坦克。
+2. 英国伞兵（英国空降师）。武器：李-恩菲尔德4号、斯登Mk V（和Mk II）、布伦、德利斯尔、韦罗德、PIAT、米尔斯手榴弹和82号加蒙手榴弹、维克斯、2英寸迫击炮和吉普上的维克斯K机枪。载具：道格拉斯达科他（运输机）、阿弗罗霍萨滑翔机、吉普、小领主轻型坦克、75毫米山炮、博福斯和维克斯机枪巢。
+3. 美国伞兵（第82和第101空降师）。武器：M1加兰德、M1A1折叠枪托卡宾枪、汤普森和M3、BAR、狙击型斯普林菲尔德、柯尔特、巴祖卡、Mk 2和加蒙手榴弹、勃朗宁M1919和60毫米迫击炮。载具：道格拉斯C-47空中列车、瓦科CG-4A滑翔机、吉普、可折叠突击艇（划桨）、75毫米山炮、博福斯和勃朗宁机枪巢。没有坦克。
+4. 比利时，1940（列日要塞的比利时军队）。武器：FN毛瑟1935步枪、1934型冲锋枪、FN D型轻机枪、勃朗宁GP 35手枪、马克沁机枪和集束手榴弹。载具：75毫米炮塔和马克沁炮塔。只出现在埃本-埃马尔地图。
+每支军队都有机器人战术：德军重机枪和反击；英军主动和夜战；美军有攻击性和主动性；比利时军依托阵地防御。
+
+地图（五张，在历史战役和快速对局中，第二次世界大战时代）
+1. 克里特：马莱迈和107高地（1941年5月20日）。德国伞兵对英联邦（新西兰）军。旗帜：塔夫罗尼蒂斯河床、塔夫罗尼蒂斯桥、马莱迈机场、107高地、皮尔戈斯、普拉塔尼亚斯、加拉塔斯。德军有Ju 52和DFS 230滑翔机；新西兰军有玛蒂尔达坦克和飓风战斗机。
+2. 飞马桥（1944年6月5日至6日夜）。英国伞兵对德国。旗帜：朗维尔、奥恩河桥、X空降场、贝努维尔桥、贡德雷咖啡馆、勒波尔、贝努维尔。
+3. 埃本-埃马尔（1940年5月10日）。德国伞兵对比利时，无坦克。旗帜：阿尔贝运河、米诺德、马斯特里赫特1、马斯特里赫特2、24号穹堡、维塞1、入口堡。
+4. 奈梅亨及其大桥（1944年9月20日）。美国伞兵对德国，有瓦尔河、折叠艇和近卫装甲师的谢尔曼。旗帜：发电站、瓦尔河北岸、霍夫范荷兰堡、铁路桥、瓦尔克霍夫、洪纳公园、公路桥。
+5. 校队行动：莱茵河（1945年3月24日）。英国伞兵，带M22蝗虫坦克，对德国，有88毫米高炮。旗帜：莱茵河岸、迪尔斯福特树林、施纳彭贝格、P空降场、哈明克尔恩、哈明克尔恩车站、伊瑟尔桥。
+
+战役“翅膀与丝绸”（七关，在战役菜单）
+交替视角：克里特的一名德国伞兵和一名新西兰士兵，以及一名在诺曼底和莱茵河乘滑翔机降落的英国士兵。人物虚构；部队、地点和日期真实。
+  1. 马莱迈的橄榄树（克里特，德军，突击）。
+  2. 107高地（克里特，新西兰军，防御）。
+  3. 机场（克里特，德军，从山上做守护天使）。
+  4. 第28营的冲锋（克里特，新西兰军和毛利营，夜间突击）。
+  5. 火腿与果酱（飞马桥，英军，夜间奇袭）。
+  6. 莱茵河上的烟（校队行动，德国伞兵，防御）。
+  7. 伊瑟尔桥（校队行动，英军，突击）。
+有序幕、尾声和每关开始与结束的叙述，西班牙语和英语。
+
+独立任务（两个，在任务菜单）
+- 埃本-埃马尔：黎明的滑翔机（夜间破坏：炸毁马斯特里赫特2号炮塔）。
+- 奈梅亨：横渡瓦尔河（夺取大桥的困难突击）。
+
+音效（十三个新键和一个替换默认键）
+- motor_c47：C-47和达科他的两台星形发动机。
+- motor_ju52：Ju 52的三台不同步发动机和波纹铝皮。
+- planeador_viento：飞行中的滑翔机，只有风、帆布和吱嘎的木头（滑翔机的“发动机”）。
+- planeador_picado：滑翔机俯冲的哨声（滑翔机的“警笛”）。
+- puerta_viento：运输机打开舱门时的风（运输机俯冲时响）。
+- remos_bote：折叠艇划桨过河（艇的“发动机”）。
+- disparo_fg42 和 disparo_mg34：FG 42和MG 34的枪声（Ju 52的MG 15也用）。
+- explosion_gammon：加蒙手榴弹爆炸。
+- clamor_paras_uk 和 clamor_paras_eeuu：英国和美国伞兵的战斗喊声。
+- luz_verde_salto：绿灯铃和跳伞长的“跳！”
+- grillo_101：第101师的黄铜蟋蟀：一声“咔嗒”提问，两声回答。
+- planeador_aterrizaje：滑翔机粗暴着陆并碎裂。
+- paracaidas_abrir（替换默认）：降落伞绸猛然张开。
+
+音乐（四首原创曲目，加入默认音乐）
+- aire：“红灯”（飞往空降场，D多利亚调式）。
+- briefing：“跳伞之前”（G小调，轻鼓和圆号）。
+- combate_tension：“橄榄树上的丝”（升F弗里吉亚调式）。
+- sigilo：“蟋蟀之夜”（A小调，拨弦和单簧管）。
+
+语音：十一句新语音，西班牙语和英语（红灯、绿灯、检查装备、容器、集合、蟋蟀、口令、滑翔机脱钩、“火腿与果酱”、分散跳伞和“坚持住”）。录音和战役旁白由项目用语音工具生成。
+
+翻译：整个模组都有西班牙语和英语。
+
+
+==================================================================================================================
+第二部分：怎么做的（供你做自己的模组）
+==================================================================================================================
+
+文件夹
+    data/mods/paracaidistas/
+        mod.json                            模组名片
+        LEEME.txt 和 LEEME_en.txt            本文，西班牙语和英语
+        datos/armas.json                     16种新武器
+        datos/vehiculos.json                 15种新载具
+        datos/naciones.json                  4支新军队
+        datos/ia.json                        4支军队的战术
+        mapas/paracaidistas_*.json           5张地图名片
+        fuentes/campanas_paracaidistas.json 战役剧本（手写部分）
+        campanas/alas_y_seda.json           构建好的战役（工具创建）
+        misiones/paracaidistas_*.json        2个独立任务
+        sonidos/catalogo.json               模组音效目录
+        sonidos/*.ogg                       生成的音效（有些键有 __2、__3 条）
+        musica/partituras/*.json             4份乐谱
+        musica/aire, briefing, combate_tension, sigilo/*.ogg   生成的曲目
+        voces/frases.json                   新句子
+        idiomas/en/textos.json              英文翻译
+
+按这个顺序做：名片、数据、地图、音效、音乐、语音、战役、独立任务、翻译和检查。
+顺序有两个关键处：武器和载具使用音效键（先写目录再生成音效），战役和任务使用地图和军队（构建前必须已存在）。
+
+第1步：名片 mod.json
+    {"id": "paracaidistas", "nombre": "Alas y seda: ...", "autor": "Frente Sonoro (mod de ejemplo)", "version": "1.0",
+     "descripcion": "...", "licencia": "CC BY 4.0 ...", "activo_por_defecto": true, "requiere_version": "1.3.0",
+     "musica": "sumar"}
+- “id”是文件夹名，也是模组一切内容的前缀（地图 paracaidistas_creta、句子 paracaidistas_luz_roja……），避免与其他模组冲突。
+- “musica”: “sumar”把曲目加入默认音乐；“sustituir”会让只有模组曲目播放。
+
+第2步：武器 datos/armas.json
+游戏按标识符把这个文件与 data/datos/armas.json 合并。新标识符就是新武器，必须带全部字段，所以每种武器都复制一把相似的默认武器再改不同之处：
+- fg42 基于 stg44：“base”为机枪，伤害30，射速每秒12.5发，20发弹匣，新音效 disparo_fg42。
+- mg34_bipode 基于 mg42_ligera：射速14而不是18，“emplazada”: true（只有蹲下或卧倒才精准），音效 disparo_mg34。
+- gammon_82 基于 mills_36（手榴弹类，“modo”投掷）：伤害220，半径9，引信只有1.1秒，几乎一落地就爆，像真实加蒙的撞击引信；“sonido_explosion”: explosion_gammon。
+- carga_concentrada（比利时）基于木柄手榴弹，但“base”为反坦克：这样比利时反坦克兵在反坦克槽位携带它。
+- pzb39 基于苏联反坦克步枪 ptrd_41（“modo”子弹，对轻型载具伤害高）。
+值得看的字段：base（类别：fusil、subfusil、ametralladora、granada、antitanque……）、modo、daño、alcance、cadencia、cargador、reserva、recarga、dispersion、daño_vehiculo、blindaje_1、blindaje_2 和音效（sonido、sonido_recarga、sonido_explosion）。描述用西班牙语写，第10步翻译。
+
+第3步：载具 datos/vehiculos.json
+相同：每种载具是默认载具的副本加修改。
+- c47_skytrain 和 c47_dakota 基于 B-25（轰炸机类）。改速度（72，最小34）、转弯、发动机（motor_c47）、“警笛”（puerta_viento：飞机俯冲时响），最重要的是座位：驾驶员、副驾驶、跳伞长和十二个“伞兵1”到“伞兵12”座位，无武器且受保护。带“punto_aparicion”: true 时飞机出现在本队出生列表。乘客在空中下车时跳伞由游戏对任何飞行载具处理：不需要额外字段。
+- ju52 基于 Ju 88：三台发动机（motor_ju52）、一名带MG 15的“背部机枪手”和十二名伞兵。
+- horsa、dfs230 和 waco_cg4a 基于通用轰炸机：最大速度46—48，最小25，起飞29，“motor”为 planeador_viento（不是发动机，是风），“sirena”为 planeador_picado。
+- kettenkrad 基于吉普，带“locomocion”履带；tetrarch 基于克伦威尔，装2磅炮；m22_locust 基于谢尔曼，装37炮；bote_plegable 基于舢板（帆布，速度4，“motor”为 remos_bote，六名乘客带“propias”: true，可在艇上用自己的武器射击）；lg40 和 obus_75_pack 基于火炮；比利时炮塔基于通用火炮和机枪巢，装甲2。
+- 脚本里的“armas_asiento”只是改座位武器的简写；JSON 中看到的是完整座位。
+
+第4步：军队 datos/naciones.json
+每支军队说明它的哪种武器替代每个通用类别，哪种载具替代地图上每种通用载具：
+    "paracaidistas_alemanes": {"nombre": "Paracaidistas alemanes", "ejercito": "...", "gentilicio": "...",
+      "bando": "eje", "era": "segunda_guerra", "grito": "clamor_alemania", "descripcion": "...",
+      "armas": {"fusil": ["kar98k"], "ametralladora": ["mg34_bipode", "fg42"], "antitanque": ["pzb39", "panzerfaust"], ...},
+      "vehiculos": {"jeep": "kettenkrad", "tanque": null, "caza": "bf109", "bombardero": "ju52", ...}}
+- “armas”中每类第一项是默认，其余出生时选择。空列表会从菜单移除该武器。注意：如果某军队没有固定槽位（反坦克、手榴弹……）的类别，士兵会带通用武器；所以比利时人有自己的集束手榴弹。
+- “vehiculos”中 null 表示该军队没有这种载具，地图不放。这里就是运输机的窍门：地图在每个基地跑道放一架“caza”和一架“bombardero”；英国伞兵写“caza”: horsa 和“bombardero”: c47_dakota，于是跑道上出现一架滑翔机和一架达科他。
+- 也要写没有的载具（helicoptero、helicoptero_ataque 和 reactor 设为 null）和越南武器（lanzagranadas、claymore、trampa）为空列表；否则会用通用武器。
+- 默认工具 herramientas/datos_segunda_guerra.py 使用的“copia”键游戏不认：在模组中，新军队要写全。改默认军队只需标识符和变化字段（“armas”和“vehiculos”表会合并）。
+- “grito”：战斗喊声的音效键（clamor_paras_uk、clamor_paras_eeuu）。
+
+第5步：战术 datos/ia.json
+    {"doctrina": {"paracaidistas_britanicos": {"agresividad": 0.1, "iniciativa": 0.9, "ataque_nocturno": 0.8, ...}}}
+难度中也有的数字与其相加；其余原样采用。字段名复制自 data/datos/ia.json 的默认战术。
+
+第6步：地图 mapas/*.json
+每张名片很短：游戏生成器用种子构建地形。每张写了：
+- “id”带模组前缀，“orden”从300起，“guerra”: segunda_guerra，“historico”: true（出现在历史战役）。
+- “bioma”和“paisaje”：克里特是田野+山地景观；飞马桥是田野+树篱田；奈梅亨是港口+废墟（为了有河和码头）。注意：bioma 为海岸或岛屿时，A方基地是航母；所以克里特不是海岸。
+- “nombres_banderas”配“orden_banderas”: true，从A方基地到B方；“nombres_pueblos”和“num_pueblos”。
+- “equipos”：A进攻，B防守。各有“nombre”“nacion”，必要时“vehiculos”只在该地图改：克里特的德军把“caza”换成滑翔机 dfs230，新西兰军有玛蒂尔达和飓风；校队行动的德军有 flak_88 高炮；奈梅亨的美军有 sherman_firefly。
+- “aviacion”: true 放跑道和飞机；“blindados”: false（埃本-埃马尔）移除坦克和吉普。
+
+第7步：音效 sonidos/catalogo.json 和 .ogg
+每条有键、类别、组、是否循环、描述、扩展音效生成器配方及参数、条数和“respaldo”（文件缺失时播放什么）。例子：
+- motor_c47：配方“ambiente”，两层1900和1936转的轻型飞机发动机（微小差异产生两台发动机的拍频）、一个螺旋桨和一些风；“bucle”: true。
+- grillo_101：配方“secuencia”，六下极轻的黄铜敲击：咔嗒-咔嗒……咔嗒-咔嗒，咔嗒-咔嗒。
+- disparo_fg42：配方“arma_fuego”，口径7.92毫米，枪管50厘米。
+- paracaidas_abrir：与默认音效同键，所以不是新键：模组启用时，它的文件覆盖默认文件。这就是替换音效的方法。
+用以下命令生成：
+    D:\Antigravity\GeneradorSonidosExtendidos\.venv\Scripts\python.exe herramientas\generar_sonidos.py
+        --generador D:\Antigravity\GeneradorSonidosExtendidos --catalogo data\mods\paracaidistas\sonidos\catalogo.json
+        --salida data\mods\paracaidistas\sonidos
+并用同一命令加 --comprobar 检查。要让它们在游戏中响，武器和载具使用这些键（sonido、sonido_explosion、motor、sirena），军队用“grito”。三个键（luz_verde_salto、grillo_101 和 planeador_aterrizaje）还没有任何数据使用：它们在目录中作为独立音效，供内容编辑器和其他模组使用。如果在条目中写“opcional”: true，工具不会生成它。
+
+第8步：音乐 musica/partituras/*.json
+每份乐谱是用 herramientas/generar_musica.py 的 Python 乐曲相同步骤写的：
+    {"circunstancia": "aire", "nombre": "paracaidistas_aire_luz_roja", "tempo": 84, "tonica": 38, "modo": "DORICO",
+     "pasos": [["prog", [[[0, "d"], [0, "d"], [6, "d"], ...]]],
+               ["capa_ostinato", [0, 24, "cortas"], {"lo": 38, "figura": [0, 0, 1, 0, 0, 2, 0, 1], "paso": 0.5, ...}],
+               ["capa_bajo", [0, 24], {"patron": "pulso8"}], ...],
+     "ajustes": {"sonoridad": -20}}
+- “prog”逐小节放和弦：[级数, 性质]（“d”是音阶和弦；“M”“m”“sus4”“dim”“7”“m7”……）。列表内的列表把一小节分给两个和弦。
+- 各层（capa_pad、capa_bajo、capa_ostinato、capa_melodia、capa_tema、capa_timbal、capa_caja、capa_golpes、capa_bombo）从一小节到另一小节，带乐器（cuerdas、violines、chelos、cortas、pizz、trompa、metales、metales_graves、maderas、arpa……）。“vel”两个数字做渐强。
+- “红灯”用八分音符固定音型模仿发动机，结尾落在大三和弦，即绿灯。
+- 不使用 combate_tension_segunda_guerra 情形：以时代命名的文件夹会替换该时代该情形的所有曲目，而示例模组不应移除默认音乐。
+用以下命令生成：
+    .venv\Scripts\python.exe herramientas\generar_musica.py --mod data\mods\paracaidistas
+
+第9步：语音 voces/frases.json
+    {"frases": {"paracaidistas_luz_verde": {"grupo": "grito", "es": "¡Luz verde! ¡Fuera, fuera, fuera!",
+     "en": "Green light! Go, go, go!"}, ...}}
+组：radio、orden、grito 和 mando。录音放在 voces/es/<声音>/<键>.ogg 和 voces/en/<声音>/<键>.ogg，战役旁白在 voces/<语言>/narrador/；由项目用 herramientas\generar_voces.py 生成（加 --mod data\mods\paracaidistas，战役加 --narrador）。
+
+第10步：战役 fuentes/campanas_paracaidistas.json
+这是剧本，按 docs/guia_guion_campanas.md 手写：id、orden 300、guerra、nación、名称、描述、人物、序幕和尾声，以及七关。每关写地图、阵营（“equipo”A或B）、模板（asalto、defensa、vigia、golpe_de_mano……）、难度、不同种子、机器人、时间、天气、名称、章节、开始和结束叙述及简报，全部西英双语。
+- 交替视角只需改“equipo”：第1、3关玩克里特的A方（德军），第2、4关玩B方（新西兰军）。
+- 第6关用“naciones”: {"B": "paracaidistas_alemanes"}，让校队行动的守军是德国伞兵，而不是地图默认的国防军。
+用以下命令构建：
+    .venv\Scripts\python.exe herramientas\crear_campanas.py --mod data\mods\paracaidistas
+它用各种子生成目标并写出 campanas/alas_y_seda.json。如果地图不存在，会说明。
+
+第11步：独立任务 misiones/*.json
+用脚本调用游戏任务生成器生成：
+    ficha = generador_misiones.generar(ficha_mapa, "sabotaje", "A", "normal", 1940, 10, 150, "Eben-Emael: ...")
+之后设置“id”、时间和天气，改目标名（“马斯特里赫特2号炮塔”），并在生成的简报前加历史介绍。用 json.dumps 写出。也可以在游戏中（创建、任务生成器）制作，从 data/misiones_usuario 复制到模组的 misiones 文件夹。
+
+第12步：翻译 idiomas/en/textos.json
+    {"textos": {"Fusil automático FG 42": "FG 42 automatic rifle", ...}}
+模组中每个非双语的西班牙语文本（武器、载具、座位和军队的名称与描述，地图和队伍的名称与描述，独立任务的名称和简报，音效和乐谱描述）在这里有翻译。键必须是精确的西班牙语文本。战役和句子不需要：它们已带“es”和“en”。
+
+第13步：检查
+- 一个脚本用 juego.simulacion.datos 加载数据，并用 juego.mundo.catalogo.construir 构建每张地图，检查模组引用的所有武器、载具和音效都存在。
+- .venv\Scripts\python.exe -m pytest pruebas -q 仍然通过。
+- 在游戏中：模组菜单（应显示启用）、历史战役、战役和日志 data\logs\sesion.log。
+
+
+==================================================================================================================
+历史说明与游戏许可
+==================================================================================================================
+- 战役人物虚构；部队、地点、日期和武器真实。武器数值是游戏数值：尊重真实比例，不是精确值。
+- 埃本-埃马尔是1940年5月，比其他早一年：作为独立任务，因为它是后来一切的前例。
+- FG 42于1943年到达部队：克里特（1941）的德军带MG 34；FG 42可以选择。
+- 滑翔机在游戏中像无动力慢飞机飞行；真实的滑翔机被拖曳，不能再次爬升。达科他和C-47是同一架飞机的两个名字。
+- 克里特的新西兰军使用默认英国军队及其名称；飓风是一种特许：皇家空军已于5月19日撤走岛上最后一批飞机。
+- 不美化任何阵营。没有任何政权的标志或口号。
+- 模组许可：CC BY 4.0。音效和音乐为本模组合成生成。项目用 Phonon 模型生成的语音为 CC BY-NC 4.0（非商业）。
+
+
+==================================================================================================================
+1.4.0 新内容
+==================================================================================================================
+模组1.1版使用《声音前线》1.4.0的新系统。全部是 JSON：不需要编程。
+
+带来什么
+- 每支模组军队一名指挥官。伞兵几乎没有炮兵：他们的炮（德国迫击炮、英美军75毫米山炮）只打六七发，重新就绪很慢。作为交换，一切从空中来：补给由Ju 52（德军）或达科他、C-47（盟军）投下，能听到发动机；增援是载着山地部队降落的Ju 52，如马莱迈；第二波霍萨滑翔机（听到着陆声）；或一个跳伞营（听到降落伞）。1940年的比利时请求邻堡蓬蒂斯和巴尔雄的火力，哪怕落在自己屋顶上，如埃本-埃马尔；没有侦察机也没有补给（要塞被围），增援是阿尔贝运河的步兵。默认德国和英国保留默认无线电。
+- 两种新天气：跳伞风（听起来像风，掩盖远处脚步）和莱茵河渡口的烟霾（像雾：看得很少，但什么都听得见）。五张地图天气多变：飞马桥的D日夜间风、校队行动的烟霾、克里特的五月阳光。
+- 五张地图都有带名称和描述的区域（进入时和按 Shift+L 听到）：克里特橄榄林、埃本-埃马尔堡顶、瓦尔河渡口、奥恩河畔隆美尔的木桩、哈明克尔恩的破滑翔机和每场战斗的主要旗帜。
+- 每张地图一个秘密地点（107高地墓地、埃本-埃马尔的假穹堡、瓦尔河渡口纪念碑、贡德雷咖啡馆藏起来的香槟和哈明克尔恩车站），以及每场战斗的纪念日：那天它会在历史战役中排第一。
+- 两个连锁行动：“施图登特的翅膀”（埃本-埃马尔和克里特，德国伞兵进攻；增援：带警笛的斯图卡俯冲轰炸机，打击守军炮兵）和“从欧洲天空”（飞马桥、奈梅亨和校队行动，盟军伞兵进攻；增援：带火箭的台风，打击88炮）。
+- 四支军队的军衔：空军伞兵用空军军衔（从Jäger到Hauptmann）、英国、美国和比利时（法语，从Soldat到Capitaine-commandant）。
+- 两个事件：飞马桥纪念日（6月6日）和市场花园行动纪念日（9月17日）。
+- 军事术语表五个词：空降场、着陆场、滑翔机、武器容器和绿灯。
+
+怎么做的
+
+第14步：指挥官 datos/comandante.json
+不重复默认技能：只写变化。因为模组军队属于 segunda_guerra 时代，改动放在“por_nacion”而非“por_era”（改 segunda_guerra 时代会连默认战斗一起改）。每项技能（artilleria、humo、reconocimiento、suministros、refuerzos）写变化：“nombre”、“descripcion”、数字如“coste”“recarga”“proyectiles”“dispersion”“daño”或“tickets”、“arma”（爆炸声用哪把武器：德国迫击炮用 granatwerfer_34）和“sonido”（motor_ju52、motor_c47、planeador_aterrizaje、paracaidas_abrir）。比利时用“reconocimiento”: null 和“suministros”: null 移除这两项技能。新技能会带“como”（作用）。
+
+第15步：跳伞风和烟霾 datos/clima.json
+“estados”中两个新状态：“viento_de_salto”，带“como”: “viento”，和“calima_de_humo”，带“como”: “niebla”（这样听起来和掩盖脚步都像那些默认状态），再加“vista”和“oido”（视听觉倍率）、“barro”、“nombre”和“aviso”（到来时说的话）。
+
+第16步：区域、秘密、纪念日和天气 mapas/*.json
+每张名片有新字段：
+- “zonas”：列表。没有“x”“y”的区域只给生成器已经这样称呼的区域（旗帜和村庄）加描述，例如 {"nombre": "Cota 107", "descripcion": "..."}。带“x”“y”（距地图角的米数）、“radio”和“ambiente”的区域是新地点，如克里特橄榄林。想知道旗帜落在哪，在内容编辑器或游戏中打开地图，选两面旗之间的一个点。
+- “secretos”：[{"tipo": "lugar", "cerca": "<旗帜名>", "nombre": "...", "texto": "..."}]。生成器把它放在那面旗几米外。
+- “aniversario”：战斗日期，YYYY-MM-DD。
+- “clima”：{"dinamico": true, "inicial": "...", "estados": {"estado": 权重, ...}}。权重表示各状态概率；可以是默认或模组的。
+
+第17步：行动 operaciones/*.json
+一个行动有“id”、“orden”、“nombre”、“guerra”、“descripcion”、“narracion”、“tickets”、“batallones”（进攻方尝试次数）、“fases”（每项含“mapa”、“nombre”、“narracion”、“hora”和“clima”；如果行动A方是地图B方，则“invertir”: true）、“refuerzos”给A和B、“final_A”、“final_B”和“bandos”。每项增援可带“sonido”（到达时听到的键）、“arma”（爆炸）、“alfombra”（true：一线炸弹；false：目标周围落弹）、“impactos”和“duracion_s”。带“clima_dinamico”: true 时，每个阶段天气变化。在行动菜单中玩。
+
+第18步：军衔、事件和术语表 datos/progresion.json、datos/eventos.json 和 datos/glosario.json
+- progresion.json：“rangos”：每支模组军队九个军衔，从低到高（经验阈值同默认）。
+- eventos.json：“eventos”：列表，含“id”、双语“nombre”、“fecha”（MM-DD）、“mapa”和“multiplicador”经验。按 id 加入默认事件。
+- glosario.json：“terminos”：每个术语含“id”和西班牙语（“termino”、“definicion”、“ejemplo”）及英语（“term”、“definition”、“example”）文本。加入“学习与帮助”的术语表。
+
+第19步：新内容的翻译
+新的西班牙语文本（区域、秘密、技能、天气状态和行动）在 idiomas/en/textos.json 有翻译；术语表和事件本来就用两种语言。英语中拼写相同的专名（例如 Galatas、Ranville 或 Hamminkeln）不需要条目。
+
+本模组在1.4.0中不添加新音效或语音：使用已有的键，自己的（motor_ju52、motor_c47、planeador_aterrizaje）和默认的（paracaidas_abrir、sirena_stuka、motor_caza、artilleria_salida）。
+
+1.4.2 起的音乐
+
+本模组现在播放的音乐曲目（以 _flow 结尾的文件）是用 Google Flow Music 根据项目提示词（adjuntos\musica\PROMPTS_MUSICA.md）生成，并用 herramientas\importar_musica.py 处理。按项目内容许可 CC BY-NC-SA 4.0（非商业使用）分发。musica\partituras 的乐谱仍留在这里，作为模组音乐写法的示例，并可用 herramientas\generar_musica.py 重建合成版本。
