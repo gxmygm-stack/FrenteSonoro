@@ -4962,6 +4962,13 @@
     "Base de Japón": "日本基地",
     "Frente Sonoro (mod de ejemplo)": "Frente Sonoro（示例模组）",
     "Paracaidistas": "伞兵",
-    "Bot {n}": "机器人 {n}"
+    "Bot {n}": "机器人 {n}",
+    "Pack de ejemplo": "示例音效包",
+    "Grabaciones reales (CC0)": "真实录音（CC0）",
+    "Equipo de Frente Sonoro": "《声音前线》团队",
+    "Varios (ver CREDITOS.md)": "多位作者（见 CREDITOS.md）",
+    "Pack de muestra para probar el sistema de packs: cambia el disparo del fusil, el sonido de moverse por los menús y la explosión de granada por otras versiones hechas con el Generador de Sonidos Extendidos.": "用于测试音效包系统的示例包：把步枪射击、菜单移动音效和手榴弹爆炸替换为用扩展声音生成器制作的其他版本。",
+    "Grabaciones reales de dominio público o CC0 recogidas de Internet; lo que falta suena con los sonidos de serie.": "从互联网收集的公有领域或 CC0 真实录音；缺少的部分用内置音效播放。",
+    "CC0 / dominio público": "CC0 / 公有领域"
   }
 }
