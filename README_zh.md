@@ -194,7 +194,7 @@
 
 ## 主要按键
 
-以下为默认按键；全部可在“选项 → 按键”中更改。完整列表见 [data/docs/teclas.html](data/docs/teclas.html)，游戏内按 F1 可播报当前可用按键。
+以下为默认按键；全部可在“选项 → 按键”中更改。完整列表见 [data/docs/teclas_zh.html](data/docs/teclas_zh.html)，游戏内按 F1 可播报当前可用按键。
 
 | 操作 | 按键 |
 |---|---|
@@ -238,13 +238,13 @@
 
 以下内容也可在游戏内“学习与帮助”中打开：
 
-- [手册](data/docs/manual.html)
-- [按键列表](data/docs/teclas.html)
-- [各版本更新内容](data/docs/novedades.html)
-- [声音包、音乐包与语音包](data/docs/packs.html)
-- [地图与任务生成器](data/docs/generadores.html)
-- [模组](data/docs/mods.html)
-- [内容编辑器](data/docs/editor.html)
+- [手册](data/docs/manual_zh.html)
+- [按键列表](data/docs/teclas_zh.html)
+- [各版本更新内容](data/docs/novedades_zh.html)
+- [声音包、音乐包与语音包](data/docs/packs_zh.html)
+- [地图与任务生成器](data/docs/generadores_zh.html)
+- [模组](data/docs/mods_zh.html)
+- [内容编辑器](data/docs/editor_zh.html)
 
 发现错误或有想法？请在 <https://github.com/hxebolax/FrenteSonoro/issues> 提交问题。若出现故障，原因会记录在 `data\logs\sesion.log`：请把它附在问题报告中。
 
