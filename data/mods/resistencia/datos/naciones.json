@@ -90,7 +90,7 @@
  "res_partisanos": {
   "nombre": "Partisanos yugoslavos",
   "ejercito": "Ejército Popular de Liberación de Yugoslavia",
-  "gentilicio": "res_partisanos",
+  "gentilicio": "partisanos",
   "bando": "aliados",
   "era": "segunda_guerra",
   "descripcion": "Brigadas de montaña armadas con lo que quitaban al enemigo: fusiles Mauser, subfusiles MP 40, ametralladoras MG 34 y ZB, y más tarde armas británicas y soviéticas. Cargaban con sus heridos de monte en monte.",
