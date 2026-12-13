@@ -35,6 +35,7 @@ Frente Sonoro is an original game inspired by the scale of large combined-arms b
   - [Multiplayer and community](#multiplayer-and-community)
   - [Customisation](#customisation)
   - [Creating content and mods](#creating-content-and-mods)
+- [Head tracking (OpenTrack)](#head-tracking-opentrack)
 - [Main keys](#main-keys)
 - [Updates](#updates)
 - [Help and documentation for players](#help-and-documentation-for-players)
@@ -215,6 +216,57 @@ Frente Sonoro is designed for very different audiences, so almost everything can
 
   Each mod brings its own real sounds, voices, operations and period commander.
 - **Packs** for sounds, music and voices: replace any sound or recording by copying files with the same name.
+
+## Head tracking (OpenTrack)
+
+With head tracking, when you really turn your head the game's sound turns with it: if a shot is in front of you and you turn your head to the right, it moves to your left. It is the best fix for front-back confusion on headphones. Only your hearing turns: the weapon, the aim and the soldier's heading do not move. It follows the turn to the sides (up to 180 degrees), pitch (up to 90) and tilt (up to 90). If OpenTrack stops, the game does not wait: your hearing returns to the centre by itself.
+
+### What you need
+
+- Sound Front 1.4.8 or later, headphones and HRTF surround sound (the default).
+- The **OpenTrack for Sound Front** package, downloaded from our server: **[OpenTrack-para-FrenteSonoro.zip](https://xebolax.synology.me/FrenteSonoro/OpenTrack-para-FrenteSonoro.zip)** (about 69 MB). It contains OpenTrack 2026.1.0, free software ([github.com/opentrack/opentrack](https://github.com/opentrack/opentrack)), already set up for the game, with launchers, the Android app and instructions in Spanish, English and Chinese.
+- Something that tracks your head, one of these:
+  - an ordinary webcam (a laptop one or a USB one), with nothing to wear;
+  - an Android phone strapped to your headphones, with the free FreePIE IMU app, included in the package;
+  - an iPhone with an app that sends head rotation to OpenTrack (for example Smart Head Track for OpenTrack or Head Tracker).
+
+### What the package has already set up
+
+- The "neuralnet tracker" webcam tracker (recognises your face, no markers or lights) and the Accela filter against jitter.
+- "UDP over network" output to 127.0.0.1, port 4242: exactly what the game listens to.
+- Centring at start and the **Pause** key to re-centre at any time.
+- Automatic start: with OpenTrack open, it starts tracking when `FrenteSonoro.exe` opens and stops when it closes.
+- Profiles for phones on ports that do not clash with the game: Android on 5555 and iPhone on 5550.
+- Portable mode: it keeps its settings in its own folder. Modules that are not needed (Wii, Kinect, Tobii, Eyeware, Hydra, Rift) have been removed.
+
+### Getting it running
+
+1. Download [the package](https://xebolax.synology.me/FrenteSonoro/OpenTrack-para-FrenteSonoro.zip) and unzip it into a folder of your own, for example Documents or the Desktop (not "Program Files").
+2. In the game, go to Options, Sound and music, "Head tracking (OpenTrack)", tick the box and leave the port at 4242. It applies at once.
+3. Open `1 Abrir OpenTrack con la webcam.bat` (open OpenTrack with the webcam). The first time, if Windows warns you, choose "More info" and "Run anyway", and allow network access on private networks.
+4. Face forward and open the game: OpenTrack starts by itself. You can also press Space in its window, where the focus starts on the Start button.
+5. Check the "Status" line in those options: it should say "receiving" with the angles of your head.
+
+With an Android phone: install `FreePIE_IMU_Android9.apk`, enter the computer's IP and port 5555 in the app and open `1b Abrir OpenTrack con el movil Android.bat`. With an iPhone app: the computer's IP and port 5550, then open `1c Abrir OpenTrack con una app de iPhone.bat`.
+
+### Game options
+
+| Option | What it does | Default |
+|---|---|---|
+| Head tracking (OpenTrack) | Turns it on or off | Off |
+| OpenTrack port | 4242, 4243, 4244, 5005 or 6000; must match OpenTrack | 4242 |
+| Invert head rotation | If turning right moves the sounds right as well | Off |
+| Status | Says whether data arrives and with which angles, or the error | — |
+
+### If something does not work
+
+- "Status: waiting for OpenTrack data": OpenTrack is not running; press Start or open the game with OpenTrack open.
+- "Cannot listen on port 4242": another program uses that port; close it or change the port in the game and in OpenTrack.
+- "Forward" is not where you face: face forward and press Pause.
+- The sound shakes: more light on your face (the webcam does not work in the dark).
+- Nothing arrives from the phone: same Wi-Fi, correct IP and port, and Windows Firewall letting `opentrack.exe` in on private networks.
+
+More detail in the [manual](data/docs/manual_en.html#opentrack).
 
 ## Main keys
 

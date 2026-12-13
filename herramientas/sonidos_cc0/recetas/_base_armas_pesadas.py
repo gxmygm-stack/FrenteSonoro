@@ -95,3 +95,10 @@ NOTE["disparo_m60"] = ("No hay grabación CC0 de la M60 con disparos sueltos (la
 multi("disparo_maxim", 802672, [(13.938, 0.80), (32.948, 0.80), (21.484, 0.80)])
 NOTE["disparo_maxim"] = ("Son ametralladoras de principios del siglo XX, como la Maxim, disparando cartuchos de fogueo en una "
                          "recreación histórica; su autor no dice el modelo exacto. Cada toma es un disparo con su cola.")
+
+# Fusiles antitanque (1.4.8, foro): las dos tomas de disparo_ptrd salían de Freesound 843412 («Lahti L-39 ...»), que no
+# es un disparo: es su autor diciendo en finlandés el nombre del arma. Ahora, un disparo real del calibre .50 (Barrett
+# M82A1), lo más parecido en grabación libre al 14,5 mm del PTRD. Lo usan el PTRD, el «Ur», el PzB 39 y el Boys.
+a("disparo_ptrd", 855597, 0.0, 1.8)
+NOTE["disparo_ptrd"] = ("Disparo real de un fusil Barrett M82A1 del calibre .50 en una competición de tiradores de la Guardia "
+                        "Nacional de Estados Unidos; no hay grabación libre de un fusil antitanque PTRD.")

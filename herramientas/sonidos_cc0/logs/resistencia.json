@@ -196,19 +196,6 @@
  },
  {
   "name": "molotov_estallido_res",
-  "sid": "622890",
-  "start": 0.0,
-  "dur": 1.7892290249433107,
-  "ch": 1,
-  "loop": false,
-  "lufs_in": -24.243810721704207,
-  "gain": 6.068259502536341,
-  "peak": -1.5,
-  "srcch": 2,
-  "trimmed": false
- },
- {
-  "name": "molotov_estallido_res__2",
   "sid": "483288",
   "start": 3.8,
   "dur": 3.0,

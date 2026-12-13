@@ -518,5 +518,18 @@
   "peak": -1.5,
   "srcch": 2,
   "trimmed": true
+ },
+ {
+  "name": "disparo_ptrd",
+  "sid": "855597",
+  "start": 0.0,
+  "dur": 1.8,
+  "ch": 1,
+  "loop": false,
+  "lufs_in": -18.178104469823065,
+  "gain": 0.8685219947076703,
+  "peak": -1.5,
+  "srcch": 1,
+  "trimmed": true
  }
 ]

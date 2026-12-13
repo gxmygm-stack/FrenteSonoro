@@ -63,7 +63,6 @@ Todas proceden de Freesound (freesound.org) y su página indica la licencia Crea
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
 - Cambios: recortado desde el segundo 20,00, 6,00 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+6,92 dB, pico a -4,49 dBFS).
 - Nota: Sin las cuatro notas de timbal: no hay grabación CC0 de esa señal ni de un timbal tocando ese ritmo. Es una estación de números captada en onda corta: estática y una voz lejana leyendo mensajes (en ruso, ininteligible).
-- Composición: sobre esta estática se ponen cuatro golpes de timbal real (corta, corta, corta, larga: la V de la señal de la BBC), filtrados como si sonaran por la radio. Timbal: «Timpani - E3», de sgossner (Versilian Studios Chamber Orchestra 2, dominio público), https://freesound.org/people/sgossner/sounds/373935/, licencia Creative Commons 0.
 
 ## motor_bicicleta_res.ogg
 
@@ -128,22 +127,12 @@ Todas proceden de Freesound (freesound.org) y su página indica la licencia Crea
 ## molotov_estallido_res.ogg
 
 - Clave: molotov_estallido_res (Un cóctel molotov que se rompe: cristal que estalla y la gasolina que prende de golpe.)
-- Original: Molotovin_koktaili.mp3
-- Autor: ertzsi
-- Página: https://freesound.org/people/ertzsi/sounds/622890/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: se usa entero (1,79 segundos); pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+6,07 dB, pico a -1,50 dBFS).
-- Nota: Toma 1: cóctel molotov (botella que se rompe y fuego). Toma 2: fragmento de molotovs lanzados contra ventanas, de un archivo de época.
-
-## molotov_estallido_res__2.ogg
-
-- Clave: molotov_estallido_res (Un cóctel molotov que se rompe: cristal que estalla y la gasolina que prende de golpe.)
 - Original: R29-26-Molotov Cocktails through Windows and Explode.wav
 - Autor: craigsmith
 - Página: https://freesound.org/people/craigsmith/sounds/483288/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
 - Cambios: recortado desde el segundo 3,80, 3,00 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+11,03 dB, pico a -8,27 dBFS).
-- Nota: Toma 1: cóctel molotov (botella que se rompe y fuego). Toma 2: fragmento de molotovs lanzados contra ventanas, de un archivo de época.
+- Nota: Fragmento de molotovs lanzados contra ventanas que estallan, de un archivo de época.
 
 ## campanas_rebato_res.ogg
 

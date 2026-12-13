@@ -35,6 +35,7 @@ Frente Sonoro es un juego original inspirado en la amplitud de las grandes batal
   - [Multijugador y comunidad](#multijugador-y-comunidad)
   - [Personalización](#personalización)
   - [Crear contenido y mods](#crear-contenido-y-mods)
+- [Seguimiento de cabeza (OpenTrack)](#seguimiento-de-cabeza-opentrack)
 - [Teclas principales](#teclas-principales)
 - [Actualizaciones](#actualizaciones)
 - [Ayuda y documentación para jugadores](#ayuda-y-documentación-para-jugadores)
@@ -213,6 +214,57 @@ Frente Sonoro está pensado para públicos muy distintos, así que casi todo se 
 
   Cada mod trae sus sonidos reales, sus voces, sus operaciones y su comandante de época.
 - **Packs** de sonidos, música y voces: se sustituye cualquier sonido o grabación copiando archivos con el mismo nombre.
+
+## Seguimiento de cabeza (OpenTrack)
+
+Con el seguimiento de cabeza, al girar la cabeza de verdad el sonido del juego gira con ella: si un disparo suena delante y giras la cabeza a la derecha, pasa a sonar a tu izquierda. Es lo que mejor resuelve la confusión entre delante y detrás con auriculares. Solo gira el oído: el arma, la puntería y el rumbo del soldado no se mueven. Sigue el giro a los lados (hasta 180 grados), el cabeceo (hasta 90) y la inclinación (hasta 90). Si OpenTrack se para, el juego no espera: el oído vuelve solo al centro.
+
+### Qué necesitas
+
+- Frente Sonoro 1.4.8 o posterior, con auriculares y el sonido envolvente HRTF (el de fábrica).
+- El paquete **OpenTrack para Frente Sonoro**, que se descarga de nuestro servidor: **[OpenTrack-para-FrenteSonoro.zip](https://xebolax.synology.me/FrenteSonoro/OpenTrack-para-FrenteSonoro.zip)** (unos 69 MB). Trae OpenTrack 2026.1.0, programa libre ([github.com/opentrack/opentrack](https://github.com/opentrack/opentrack)), ya configurado para el juego, con lanzadores, la app de Android e instrucciones en español, inglés y chino.
+- Algo que siga tu cabeza, una de estas opciones:
+  - una webcam corriente (la del portátil o una USB), sin ponerte nada;
+  - un móvil Android sujeto a los auriculares, con la app gratuita FreePIE IMU, incluida en el paquete;
+  - un iPhone con una app que mande el giro a OpenTrack (por ejemplo, Smart Head Track for OpenTrack o Head Tracker).
+
+### Qué trae configurado el paquete
+
+- Rastreador de webcam «neuralnet tracker» (reconoce la cara, sin marcas ni luces) y filtro Accela contra los temblores.
+- Salida «UDP over network» a 127.0.0.1, puerto 4242: justo lo que escucha el juego.
+- Centrado al empezar y tecla **Pausa** para volver a centrar en cualquier momento.
+- Arranque automático: con OpenTrack abierto, empieza a seguir la cabeza al abrir `FrenteSonoro.exe` y se para al cerrarlo.
+- Perfiles para el móvil en puertos que no chocan con el juego: Android en el 5555 e iPhone en el 5550.
+- Modo portable: guarda su configuración en su propia carpeta. Se han quitado los módulos que no hacen falta (Wii, Kinect, Tobii, Eyeware, Hydra, Rift).
+
+### Cómo se pone en marcha
+
+1. Descarga [el paquete](https://xebolax.synology.me/FrenteSonoro/OpenTrack-para-FrenteSonoro.zip) y descomprímelo en una carpeta tuya, por ejemplo Documentos o el Escritorio (no en «Archivos de programa»).
+2. En el juego, entra en Opciones, Sonido y música, «Seguimiento de cabeza (OpenTrack)», marca la casilla y deja el puerto en 4242. Se aplica al momento.
+3. Abre `1 Abrir OpenTrack con la webcam.bat`. La primera vez, si Windows avisa, elige «Más información» y «Ejecutar de todas formas», y permite la red en redes privadas.
+4. Mira al frente y abre el juego: OpenTrack empieza solo. También puedes pulsar Espacio en su ventana, donde el foco empieza en el botón Start.
+5. Comprueba la línea «Estado» de esas opciones: debe decir «recibiendo» con los grados de tu cabeza.
+
+Con un móvil Android: instala `FreePIE_IMU_Android9.apk`, pon en la app la IP del ordenador y el puerto 5555 y abre `1b Abrir OpenTrack con el movil Android.bat`. Con una app de iPhone: IP del ordenador y puerto 5550, y abre `1c Abrir OpenTrack con una app de iPhone.bat`.
+
+### Opciones del juego
+
+| Opción | Para qué sirve | De fábrica |
+|---|---|---|
+| Seguimiento de cabeza (OpenTrack) | Lo activa o lo quita | Desactivado |
+| Puerto de OpenTrack | 4242, 4243, 4244, 5005 o 6000; tiene que coincidir con OpenTrack | 4242 |
+| Invertir el giro de la cabeza | Si al girar a la derecha los sonidos se van también a la derecha | Desactivado |
+| Estado | Informa de si llegan datos y con qué grados, o del error | — |
+
+### Si algo no va
+
+- «Estado: esperando datos»: OpenTrack no está en marcha; pulsa Start o abre el juego con OpenTrack abierto.
+- «No se puede escuchar en el puerto 4242»: otro programa usa ese puerto; ciérralo o cambia el puerto en el juego y en OpenTrack.
+- «Delante» no está donde miras: mira al frente y pulsa Pausa.
+- El sonido tiembla: más luz en la cara (la webcam no funciona a oscuras).
+- Con el móvil no llega nada: misma wifi, IP y puerto correctos, y el Firewall de Windows dejando entrar a `opentrack.exe` en redes privadas.
+
+Más detalle en el [manual](data/docs/manual.html#opentrack).
 
 ## Teclas principales
 

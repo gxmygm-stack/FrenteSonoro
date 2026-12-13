@@ -42,45 +42,6 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
 - Cambios: recortado desde el segundo 1,33, 0,27 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (-0,20 dB, pico a -1,50 dBFS).
 
-## disparo_ametralladora_pesada.ogg
-
-- Clave: disparo_ametralladora_pesada (Ametralladora pesada de vehículo o nido: disparo grave; en ráfaga se repite despacio.)
-- Original: Air Defense Artillery Avenger Training .50cal (tH4YBTw8vk8).flac
-- Autor: qubodup
-- Página: https://freesound.org/people/qubodup/sounds/160355/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 2,27, 0,28 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+3,36 dB, pico a -1,50 dBFS).
-- Nota: Ametralladora del calibre 50 de un vehículo antiaéreo Avenger en unas prácticas: disparos sueltos, cortados antes del siguiente.
-
-## disparo_ametralladora_pesada__2.ogg
-
-- Clave: disparo_ametralladora_pesada (Ametralladora pesada de vehículo o nido: disparo grave; en ráfaga se repite despacio.)
-- Original: Air Defense Artillery Avenger Training .50cal (tH4YBTw8vk8).flac
-- Autor: qubodup
-- Página: https://freesound.org/people/qubodup/sounds/160355/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 3,84, 0,28 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+8,41 dB, pico a -2,41 dBFS).
-- Nota: Ametralladora del calibre 50 de un vehículo antiaéreo Avenger en unas prácticas: disparos sueltos, cortados antes del siguiente.
-
-## disparo_avion.ogg
-
-- Clave: disparo_avion (Ametralladoras de ala de un avión: disparo agudo que en ráfaga suena como un tableteo rápido.)
-- Original: 50 Cal MG
-- Autor: qubodup
-- Página: https://freesound.org/people/qubodup/sounds/239138/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 3,23, 0,48 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-1,66 dB, pico a -1,72 dBFS).
-- Nota: Es una ametralladora del calibre 50, el de las Browning M2 de las alas de muchos cazas de la época: el último disparo de una ráfaga, con su cola.
-
-## disparo_pistola.ogg
-
-- Clave: disparo_pistola (Disparo de pistola: seco y agudo.)
-- Original: Pistol Shot
-- Autor: LeMudCrab
-- Página: https://freesound.org/people/LeMudCrab/sounds/163456/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: se usa entero (0,46 segundos); silencio inicial quitado y fundido de salida; volumen ajustado (+2,70 dB, pico a -1,50 dBFS).
-
 ## disparo_minigun.ogg
 
 - Clave: disparo_minigun (La ametralladora rotativa: un zumbido continuo como una sierra.)
@@ -307,6 +268,145 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
 - Cambios: recortado desde el segundo 18,35, 0,80 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+14,48 dB, pico a -1,50 dBFS).
 - Nota: No hay grabación CC0 de la Breda; se usa una ametralladora antigua de cadencia lenta, parecida a la suya, de una colección antigua de efectos de sonido (el último disparo de dos ráfagas, con su cola, distintos de los de la Tipo 92).
+
+## disparo_ametralladora_pesada.ogg
+
+- Clave: disparo_ametralladora_pesada (Ametralladora pesada de vehículo o nido: disparo grave; en ráfaga se repite despacio.)
+- Original: Air Defense Artillery Avenger Training .50cal (tH4YBTw8vk8).flac
+- Autor: qubodup
+- Página: https://freesound.org/people/qubodup/sounds/160355/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 2,27, 0,28 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+3,36 dB, pico a -1,50 dBFS).
+- Nota: Ametralladora del calibre 50 de un vehículo antiaéreo Avenger en unas prácticas: disparos sueltos, cortados antes del siguiente.
+
+## disparo_ametralladora_pesada__2.ogg
+
+- Clave: disparo_ametralladora_pesada (Ametralladora pesada de vehículo o nido: disparo grave; en ráfaga se repite despacio.)
+- Original: Air Defense Artillery Avenger Training .50cal (tH4YBTw8vk8).flac
+- Autor: qubodup
+- Página: https://freesound.org/people/qubodup/sounds/160355/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 3,84, 0,28 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+8,41 dB, pico a -2,41 dBFS).
+- Nota: Ametralladora del calibre 50 de un vehículo antiaéreo Avenger en unas prácticas: disparos sueltos, cortados antes del siguiente.
+
+## disparo_avion.ogg
+
+- Clave: disparo_avion (Ametralladoras de ala de un avión: disparo agudo que en ráfaga suena como un tableteo rápido.)
+- Original: 50 Cal MG
+- Autor: qubodup
+- Página: https://freesound.org/people/qubodup/sounds/239138/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 3,23, 0,48 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-1,66 dB, pico a -1,72 dBFS).
+- Nota: Es una ametralladora del calibre 50, el de las Browning M2 de las alas de muchos cazas de la época: el último disparo de una ráfaga, con su cola.
+
+## disparo_browning_50.ogg
+
+- Clave: disparo_browning_50 (La ametralladora pesada del calibre 50: golpes graves y lentos.)
+- Original: 50 Caliber MG.flac
+- Autor: qubodup
+- Página: https://freesound.org/people/qubodup/sounds/183656/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 28,07, 0,90 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-0,78 dB, pico a -1,50 dBFS).
+- Nota: Es una ametralladora del calibre 50 montada en un vehículo (vídeo del Gobierno de Estados Unidos): disparos sueltos o el último de una ráfaga, con su cola.
+
+## disparo_browning_50__2.ogg
+
+- Clave: disparo_browning_50 (La ametralladora pesada del calibre 50: golpes graves y lentos.)
+- Original: 50 Caliber MG.flac
+- Autor: qubodup
+- Página: https://freesound.org/people/qubodup/sounds/183656/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 32,67, 0,90 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-0,07 dB, pico a -1,50 dBFS).
+- Nota: Es una ametralladora del calibre 50 montada en un vehículo (vídeo del Gobierno de Estados Unidos): disparos sueltos o el último de una ráfaga, con su cola.
+
+## disparo_browning_50__3.ogg
+
+- Clave: disparo_browning_50 (La ametralladora pesada del calibre 50: golpes graves y lentos.)
+- Original: 50 Caliber MG.flac
+- Autor: qubodup
+- Página: https://freesound.org/people/qubodup/sounds/183656/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 30,42, 0,90 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-2,78 dB, pico a -2,42 dBFS).
+- Nota: Es una ametralladora del calibre 50 montada en un vehículo (vídeo del Gobierno de Estados Unidos): disparos sueltos o el último de una ráfaga, con su cola.
+
+## disparo_m60.ogg
+
+- Clave: disparo_m60 (Ráfaga de la M60: golpes graves y pausados.)
+- Original: Machine gun firing (blanks. In studio shoot).wav
+- Autor: Cymeon
+- Página: https://freesound.org/people/Cymeon/sounds/205901/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 28,53, 0,80 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+4,00 dB, pico a -1,50 dBFS).
+- Nota: No hay grabación CC0 de la M60 con disparos sueltos (la de una GPMG británica con alondras, que se usaba antes, solo trae ráfagas cuyos tiros se funden); se usa una ametralladora real disparando cartuchos de fogueo en un rodaje (el último disparo de tres ráfagas, con su cola); su autor no dice el modelo.
+
+## disparo_m60__2.ogg
+
+- Clave: disparo_m60 (Ráfaga de la M60: golpes graves y pausados.)
+- Original: Machine gun firing (blanks. In studio shoot).wav
+- Autor: Cymeon
+- Página: https://freesound.org/people/Cymeon/sounds/205901/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 9,31, 0,80 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+3,04 dB, pico a -1,50 dBFS).
+- Nota: No hay grabación CC0 de la M60 con disparos sueltos (la de una GPMG británica con alondras, que se usaba antes, solo trae ráfagas cuyos tiros se funden); se usa una ametralladora real disparando cartuchos de fogueo en un rodaje (el último disparo de tres ráfagas, con su cola); su autor no dice el modelo.
+
+## disparo_m60__3.ogg
+
+- Clave: disparo_m60 (Ráfaga de la M60: golpes graves y pausados.)
+- Original: Machine gun firing (blanks. In studio shoot).wav
+- Autor: Cymeon
+- Página: https://freesound.org/people/Cymeon/sounds/205901/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 5,14, 0,80 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+2,02 dB, pico a -1,50 dBFS).
+- Nota: No hay grabación CC0 de la M60 con disparos sueltos (la de una GPMG británica con alondras, que se usaba antes, solo trae ráfagas cuyos tiros se funden); se usa una ametralladora real disparando cartuchos de fogueo en un rodaje (el último disparo de tres ráfagas, con su cola); su autor no dice el modelo.
+
+## disparo_maxim.ogg
+
+- Clave: disparo_maxim (Ráfaga constante de la ametralladora Maxim.)
+- Original: A gun salute with blank cartridges from rifles, revolvers and machine guns from the early 20th century during a historical reenactment.
+- Autor: Walking.With.Microphones
+- Página: https://freesound.org/people/Walking.With.Microphones/sounds/802672/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 13,94, 0,80 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-0,82 dB, pico a -1,50 dBFS).
+- Nota: Son ametralladoras de principios del siglo XX, como la Maxim, disparando cartuchos de fogueo en una recreación histórica; su autor no dice el modelo exacto. Cada toma es un disparo con su cola.
+
+## disparo_maxim__2.ogg
+
+- Clave: disparo_maxim (Ráfaga constante de la ametralladora Maxim.)
+- Original: A gun salute with blank cartridges from rifles, revolvers and machine guns from the early 20th century during a historical reenactment.
+- Autor: Walking.With.Microphones
+- Página: https://freesound.org/people/Walking.With.Microphones/sounds/802672/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 32,95, 0,80 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-1,06 dB, pico a -1,50 dBFS).
+- Nota: Son ametralladoras de principios del siglo XX, como la Maxim, disparando cartuchos de fogueo en una recreación histórica; su autor no dice el modelo exacto. Cada toma es un disparo con su cola.
+
+## disparo_maxim__3.ogg
+
+- Clave: disparo_maxim (Ráfaga constante de la ametralladora Maxim.)
+- Original: A gun salute with blank cartridges from rifles, revolvers and machine guns from the early 20th century during a historical reenactment.
+- Autor: Walking.With.Microphones
+- Página: https://freesound.org/people/Walking.With.Microphones/sounds/802672/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 21,48, 0,80 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-0,90 dB, pico a -1,50 dBFS).
+- Nota: Son ametralladoras de principios del siglo XX, como la Maxim, disparando cartuchos de fogueo en una recreación histórica; su autor no dice el modelo exacto. Cada toma es un disparo con su cola.
+
+## disparo_ptrd.ogg
+
+- Clave: disparo_ptrd (El enorme estampido de un fusil antitanque de 14,5 o 20 milímetros.)
+- Original: Barrett M82A1 Sniper Shot from Wooden Platform Hanging from Metal Chains 6
+- Autor: qubodup
+- Página: https://freesound.org/people/qubodup/sounds/855597/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,00, 1,80 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+0,87 dB, pico a -1,50 dBFS).
+- Nota: Disparo real de un fusil Barrett M82A1 del calibre .50 en una competición de tiradores de la Guardia Nacional de Estados Unidos; no hay grabación libre de un fusil antitanque PTRD.
+
+## disparo_pistola.ogg
+
+- Clave: disparo_pistola (Disparo de pistola: seco y agudo.)
+- Original: Pistol Shot
+- Autor: LeMudCrab
+- Página: https://freesound.org/people/LeMudCrab/sounds/163456/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: se usa entero (0,46 segundos); silencio inicial quitado y fundido de salida; volumen ajustado (+2,70 dB, pico a -1,50 dBFS).
 
 ## canon_tanque.ogg
 
@@ -3479,36 +3579,6 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
 - Cambios: recortado desde el segundo 0,03, 2,40 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+1,22 dB, pico a -1,50 dBFS).
 
-## disparo_browning_50.ogg
-
-- Clave: disparo_browning_50 (La ametralladora pesada del calibre 50: golpes graves y lentos.)
-- Original: 50 Caliber MG.flac
-- Autor: qubodup
-- Página: https://freesound.org/people/qubodup/sounds/183656/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 28,07, 0,90 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-0,78 dB, pico a -1,50 dBFS).
-- Nota: Es una ametralladora del calibre 50 montada en un vehículo (vídeo del Gobierno de Estados Unidos): disparos sueltos o el último de una ráfaga, con su cola.
-
-## disparo_browning_50__2.ogg
-
-- Clave: disparo_browning_50 (La ametralladora pesada del calibre 50: golpes graves y lentos.)
-- Original: 50 Caliber MG.flac
-- Autor: qubodup
-- Página: https://freesound.org/people/qubodup/sounds/183656/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 32,67, 0,90 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-0,07 dB, pico a -1,50 dBFS).
-- Nota: Es una ametralladora del calibre 50 montada en un vehículo (vídeo del Gobierno de Estados Unidos): disparos sueltos o el último de una ráfaga, con su cola.
-
-## disparo_browning_50__3.ogg
-
-- Clave: disparo_browning_50 (La ametralladora pesada del calibre 50: golpes graves y lentos.)
-- Original: 50 Caliber MG.flac
-- Autor: qubodup
-- Página: https://freesound.org/people/qubodup/sounds/183656/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 30,42, 0,90 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-2,78 dB, pico a -2,42 dBFS).
-- Nota: Es una ametralladora del calibre 50 montada en un vehículo (vídeo del Gobierno de Estados Unidos): disparos sueltos o el último de una ráfaga, con su cola.
-
 ## recarga_revolver.ogg
 
 - Clave: recarga_revolver (Recarga del revólver: abrir, vaciar los casquillos y meter las balas una a una.)
@@ -3569,36 +3639,6 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Cambios: recortado desde el segundo 21,54, 0,51 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+7,65 dB, pico a -1,50 dBFS).
 - Nota: No hay grabación CC0 de la Vickers; se usa la más parecida: ametralladoras de principios del siglo XX disparando cartuchos de fogueo en una recreación histórica. La Vickers es una versión británica de la Maxim.
 
-## disparo_maxim.ogg
-
-- Clave: disparo_maxim (Ráfaga constante de la ametralladora Maxim.)
-- Original: A gun salute with blank cartridges from rifles, revolvers and machine guns from the early 20th century during a historical reenactment.
-- Autor: Walking.With.Microphones
-- Página: https://freesound.org/people/Walking.With.Microphones/sounds/802672/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 13,94, 0,80 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-0,82 dB, pico a -1,50 dBFS).
-- Nota: Son ametralladoras de principios del siglo XX, como la Maxim, disparando cartuchos de fogueo en una recreación histórica; su autor no dice el modelo exacto. Cada toma es un disparo con su cola.
-
-## disparo_maxim__2.ogg
-
-- Clave: disparo_maxim (Ráfaga constante de la ametralladora Maxim.)
-- Original: A gun salute with blank cartridges from rifles, revolvers and machine guns from the early 20th century during a historical reenactment.
-- Autor: Walking.With.Microphones
-- Página: https://freesound.org/people/Walking.With.Microphones/sounds/802672/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 32,95, 0,80 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-1,06 dB, pico a -1,50 dBFS).
-- Nota: Son ametralladoras de principios del siglo XX, como la Maxim, disparando cartuchos de fogueo en una recreación histórica; su autor no dice el modelo exacto. Cada toma es un disparo con su cola.
-
-## disparo_maxim__3.ogg
-
-- Clave: disparo_maxim (Ráfaga constante de la ametralladora Maxim.)
-- Original: A gun salute with blank cartridges from rifles, revolvers and machine guns from the early 20th century during a historical reenactment.
-- Autor: Walking.With.Microphones
-- Página: https://freesound.org/people/Walking.With.Microphones/sounds/802672/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 21,48, 0,80 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-0,90 dB, pico a -1,50 dBFS).
-- Nota: Son ametralladoras de principios del siglo XX, como la Maxim, disparando cartuchos de fogueo en una recreación histórica; su autor no dice el modelo exacto. Cada toma es un disparo con su cola.
-
 ## disparo_mosin.ogg
 
 - Clave: disparo_mosin (Estampido largo y duro del Mosin-Nagant.)
@@ -3658,26 +3698,6 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
 - Cambios: recortado desde el segundo 13,87, 0,58 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+10,03 dB, pico a -2,23 dBFS).
 - Nota: No hay grabación CC0 del SVT-40 ni del Gewehr 43; se usan chasquidos de fusil de una colección antigua de efectos de sonido.
-
-## disparo_ptrd.ogg
-
-- Clave: disparo_ptrd (El enorme estampido de un fusil antitanque de 14,5 o 20 milímetros.)
-- Original: Lahti L-39 panssarintorjuntakivaari Norsupyssy
-- Autor: ertzsi
-- Página: https://freesound.org/people/ertzsi/sounds/843412/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 3,72, 1,20 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+1,02 dB, pico a -1,50 dBFS).
-- Nota: Es el fusil antitanque finlandés Lahti L-39, de 20 milímetros, de la misma época y la misma clase que el PTRD soviético.
-
-## disparo_ptrd__2.ogg
-
-- Clave: disparo_ptrd (El enorme estampido de un fusil antitanque de 14,5 o 20 milímetros.)
-- Original: Lahti L-39 panssarintorjuntakivaari Norsupyssy
-- Autor: ertzsi
-- Página: https://freesound.org/people/ertzsi/sounds/843412/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 6,27, 1,45 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+2,31 dB, pico a -1,50 dBFS).
-- Nota: Es el fusil antitanque finlandés Lahti L-39, de 20 milímetros, de la misma época y la misma clase que el PTRD soviético.
 
 ## disparo_mg42.ogg
 
@@ -3767,16 +3787,6 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Página: https://freesound.org/people/craigsmith/sounds/486043/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
 - Cambios: recortado desde el segundo 1,20, 0,28 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+15,33 dB, pico a -1,50 dBFS).
-- Nota: No hay grabación CC0 de la Browning M1919; se usa la más parecida: una ametralladora de una colección antigua de efectos de sonido, oída como la oye el soldado al que disparan.
-
-## disparo_browning__3.ogg
-
-- Clave: disparo_browning (Ráfaga de la Browning M1919, de ritmo medio.)
-- Original: R12-05-Machine Guns.wav
-- Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/486043/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 3,86, 0,24 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+15,38 dB, pico a -3,31 dBFS).
 - Nota: No hay grabación CC0 de la Browning M1919; se usa la más parecida: una ametralladora de una colección antigua de efectos de sonido, oída como la oye el soldado al que disparan.
 
 ## recarga_cerrojo.ogg
@@ -3877,36 +3887,6 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
 - Cambios: recortado desde el segundo 12,18, 0,72 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (-4,07 dB, pico a -2,42 dBFS).
 - Nota: Es un fusil del calibre .308 (7,62 milímetros OTAN), el mismo cartucho del M14.
-
-## disparo_m60.ogg
-
-- Clave: disparo_m60 (Ráfaga de la M60: golpes graves y pausados.)
-- Original: Machine gun firing (blanks. In studio shoot).wav
-- Autor: Cymeon
-- Página: https://freesound.org/people/Cymeon/sounds/205901/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 28,53, 0,80 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+4,00 dB, pico a -1,50 dBFS).
-- Nota: No hay grabación CC0 de la M60 con disparos sueltos (la de una GPMG británica con alondras, que se usaba antes, solo trae ráfagas cuyos tiros se funden); se usa una ametralladora real disparando cartuchos de fogueo en un rodaje (el último disparo de tres ráfagas, con su cola); su autor no dice el modelo.
-
-## disparo_m60__2.ogg
-
-- Clave: disparo_m60 (Ráfaga de la M60: golpes graves y pausados.)
-- Original: Machine gun firing (blanks. In studio shoot).wav
-- Autor: Cymeon
-- Página: https://freesound.org/people/Cymeon/sounds/205901/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 9,31, 0,80 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+3,04 dB, pico a -1,50 dBFS).
-- Nota: No hay grabación CC0 de la M60 con disparos sueltos (la de una GPMG británica con alondras, que se usaba antes, solo trae ráfagas cuyos tiros se funden); se usa una ametralladora real disparando cartuchos de fogueo en un rodaje (el último disparo de tres ráfagas, con su cola); su autor no dice el modelo.
-
-## disparo_m60__3.ogg
-
-- Clave: disparo_m60 (Ráfaga de la M60: golpes graves y pausados.)
-- Original: Machine gun firing (blanks. In studio shoot).wav
-- Autor: Cymeon
-- Página: https://freesound.org/people/Cymeon/sounds/205901/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 5,14, 0,80 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+2,02 dB, pico a -1,50 dBFS).
-- Nota: No hay grabación CC0 de la M60 con disparos sueltos (la de una GPMG británica con alondras, que se usaba antes, solo trae ráfagas cuyos tiros se funden); se usa una ametralladora real disparando cartuchos de fogueo en un rodaje (el último disparo de tres ráfagas, con su cola); su autor no dice el modelo.
 
 ## disparo_ak47.ogg
 

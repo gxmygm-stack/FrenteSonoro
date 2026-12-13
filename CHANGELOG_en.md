@@ -73,6 +73,7 @@ All important changes to Sound Front are recorded here. The format follows the i
 - 124 recordings of the real pack (data/sonidos/packs/real_cc0) and of the mods' real packs have been trimmed to a single shot, with their echo tail (recipes in herramientas/sonidos_cc0; credits updated in each CREDITOS.md).
 - New recordings, also CC0 from Freesound, for the Bren, the M60 and the Type 99.
 - 13 machine guns of the "Generated sounds" pack (the default one, data/sonidos/serie) sounded like a retro 8-bit machine gun: fixed.
+- Recordings that were voices instead of sounds (forum, tyrion-lannister), found by searching every real recording for stretches of speech: the PTRD shot (also used by the "Ur", the PzB 39 and the Boys) was its author saying the name of the Lahti L-39 in Finnish, and is now a real .50 calibre shot; one of the three takes of the Browning M1919 was an announcer's "eh", and has been removed; in the "La resistencia" mod, one take of the Molotov cocktail was someone saying the word; and in the Korea mod, the MiG-15 cannons were a burst with a man talking underneath, and are now a single shot from a 30 mm automatic cannon. The removed takes are in herramientas/sonidos_cc0/descartados/voces_148.
 
 ### Anti-personnel mines (forum)
 

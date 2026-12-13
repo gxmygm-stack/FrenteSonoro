@@ -147,12 +147,12 @@ Todas proceden de Freesound (freesound.org) y su página indica la licencia Crea
 ## canones_mig15.ogg
 
 - Clave: canones_mig15 (Los cañones del MiG-15: golpes graves y lentos del 37 mezclados con el tableteo del 23.)
-- Original: G33-02_37mm Anti-Tank Gun.wav
-- Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/438508/
+- Original: Mk 46 30mm gun - automatic fire
+- Autor: qubodup
+- Página: https://freesound.org/people/qubodup/sounds/162259/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 3,55, 2,40 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+10,52 dB, pico a -1,64 dBFS).
-- Nota: Cañón de 37 mm (anticarro, desde tierra) y ráfaga de un cañón automático de 25 mm Bushmaster; no son los cañones N-37 y NR-23 del MiG-15 en vuelo.
+- Cambios: recortado desde el segundo 23,52, 1,00 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+4,06 dB, pico a -1,50 dBFS).
+- Nota: Disparo suelto de un cañón automático Mk 46 de 30 milímetros (vídeo del Gobierno de Estados Unidos); no son los cañones N-37 y NR-23 del MiG-15 en vuelo.
 
 ## motor_f86.ogg
 

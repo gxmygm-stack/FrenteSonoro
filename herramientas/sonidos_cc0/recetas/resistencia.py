@@ -33,9 +33,10 @@ NOTE["tren_mercancias_res"] = "Tren de vapor de época en marcha rápida y const
 a("explosion_via_ferrea_res", 438522, 3.0, 4.0)
 a("explosion_via_ferrea_res__2", 674910, 12.4, 3.6)
 NOTE["explosion_via_ferrea_res"] = "Explosiones reales de archivo con cascotes metálicos y escombros; no es la voladura de una vía."
-a("molotov_estallido_res", 622890, 0.0, None)
-a("molotov_estallido_res__2", 483288, 3.8, 3.0)
-NOTE["molotov_estallido_res"] = "Toma 1: cóctel molotov (botella que se rompe y fuego). Toma 2: fragmento de molotovs lanzados contra ventanas, de un archivo de época."
+# 1.4.8 (foro): la antigua toma 1 (Freesound 622890, «Molotovin_koktaili») era una persona diciendo «cóctel molotov»
+# en finlandés, no un estallido. Queda solo la grabación de archivo de los molotovs contra las ventanas.
+a("molotov_estallido_res", 483288, 3.8, 3.0)
+NOTE["molotov_estallido_res"] = "Fragmento de molotovs lanzados contra ventanas que estallan, de un archivo de época."
 
 # Gente y animales
 a("campanas_rebato_res", 554653, 2.0, 6.0)

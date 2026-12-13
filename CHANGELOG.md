@@ -73,6 +73,7 @@ Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue
 - 124 grabaciones del pack real (data/sonidos/packs/real_cc0) y de los packs reales de los mods se han recortado a un solo disparo, con su cola de eco (recetas de herramientas/sonidos_cc0; créditos al día en cada CREDITOS.md).
 - Grabaciones nuevas, también CC0 de Freesound, para la Bren, la M60 y la Tipo 99.
 - 13 ametralladoras del pack «Sonidos generados» (el de serie, data/sonidos/serie) sonaban como una ametralladora retro de 8 bits: arregladas.
+- Grabaciones que eran voces en vez de sonidos (foro, tyrion-lannister), encontradas buscando tramos de habla en todas las grabaciones reales: el disparo del PTRD (que usan también el «Ur», el PzB 39 y el Boys) era su autor diciendo en finlandés el nombre del Lahti L-39, y ahora es un disparo real del calibre .50; una de las tres tomas de la Browning M1919 era el «eh» de un locutor, y se ha quitado; en el mod «La resistencia», una toma del cóctel molotov era alguien diciendo la palabra; y en el mod de Corea, los cañones del MiG-15 eran una ráfaga con un hombre hablando debajo, y ahora son un disparo suelto de un cañón automático de 30 mm. Las tomas quitadas están en herramientas/sonidos_cc0/descartados/voces_148.
 
 ### Minas antipersona (foro)
 

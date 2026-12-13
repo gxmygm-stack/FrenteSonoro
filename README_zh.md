@@ -37,6 +37,7 @@
   - [多人游戏与社区](#多人游戏与社区)
   - [自定义](#自定义)
   - [创作内容与模组](#创作内容与模组)
+- [头部追踪（OpenTrack）](#头部追踪opentrack)
 - [主要按键](#主要按键)
 - [更新](#更新)
 - [玩家帮助与文档](#玩家帮助与文档)
@@ -215,6 +216,57 @@
 
   每个模组都有自己的真实声音、语音、行动和同时代指挥官。
 - **声音包、音乐包和语音包**：用同名文件覆盖，即可替换任意声音或录音。
+
+## 头部追踪（OpenTrack）
+
+开启头部追踪后，你真的转动头部，游戏里的声音也会跟着转：如果枪声在正前方，你把头转向右边，它就会移到你的左边。这是解决耳机上前后混淆的最好办法。只转动听觉：武器、瞄准和士兵的朝向都不会动。可追踪左右转动（最多 180 度）、俯仰（最多 90 度）和侧倾（最多 90 度）。如果 OpenTrack 停止，游戏不会等待：听觉会自动回到正中。
+
+### 需要什么
+
+- 声临前线 1.4.8 或更新版本，耳机，以及 HRTF 环绕声（默认开启）。
+- **声临前线的 OpenTrack** 包，从我们的服务器下载：**[OpenTrack-para-FrenteSonoro.zip](https://xebolax.synology.me/FrenteSonoro/OpenTrack-para-FrenteSonoro.zip)**（约 69 MB）。里面是 OpenTrack 2026.1.0 自由软件（[github.com/opentrack/opentrack](https://github.com/opentrack/opentrack)），已经为游戏配置好，附启动器、安卓应用以及西班牙语、英语和中文说明。
+- 能追踪头部的设备，以下任选其一：
+  - 普通摄像头（笔记本自带或 USB 的），身上什么都不用戴；
+  - 绑在耳机上的安卓手机，配合包里附带的免费应用 FreePIE IMU；
+  - 装有能把头部转动发送给 OpenTrack 的应用的 iPhone（例如 Smart Head Track for OpenTrack 或 Head Tracker）。
+
+### 包里已经配置好的内容
+
+- 摄像头追踪器“neuralnet tracker”（识别人脸，无需标记或灯光）和防抖的 Accela 滤波器。
+- “UDP over network”输出到 127.0.0.1 端口 4242：正是游戏监听的地址。
+- 开始时自动居中，随时按 **Pause** 键重新居中。
+- 自动启动：OpenTrack 打开时，检测到 `FrenteSonoro.exe` 启动就开始追踪，游戏关闭时停止。
+- 手机用的配置使用不与游戏冲突的端口：安卓 5555，iPhone 5550。
+- 便携模式：设置保存在它自己的文件夹里。已删除不需要的模块（Wii、Kinect、Tobii、Eyeware、Hydra、Rift）。
+
+### 如何开始使用
+
+1. 下载[这个包](https://xebolax.synology.me/FrenteSonoro/OpenTrack-para-FrenteSonoro.zip)，解压到你自己的文件夹，例如“文档”或桌面（不要放进“Program Files”）。
+2. 在游戏中进入 选项 → 声音与音乐 → “头部追踪（OpenTrack）”，勾选复选框，端口保持 4242。立即生效。
+3. 打开 `1 Abrir OpenTrack con la webcam.bat`（用摄像头打开 OpenTrack）。第一次运行时如果 Windows 提示，选择“更多信息”和“仍要运行”，并在专用网络上允许网络访问。
+4. 面向前方，打开游戏：OpenTrack 会自动开始。也可以在它的窗口中按空格键，焦点一开始就在 Start 按钮上。
+5. 查看这些选项中的“状态”一行：应显示“正在接收”和你头部的角度。
+
+使用安卓手机：安装 `FreePIE_IMU_Android9.apk`，在应用里填写电脑的 IP 和端口 5555，然后打开 `1b Abrir OpenTrack con el movil Android.bat`。使用 iPhone 应用：填写电脑的 IP 和端口 5550，然后打开 `1c Abrir OpenTrack con una app de iPhone.bat`。
+
+### 游戏选项
+
+| 选项 | 作用 | 默认 |
+|---|---|---|
+| 头部追踪（OpenTrack） | 开启或关闭 | 关闭 |
+| OpenTrack端口 | 4242、4243、4244、5005 或 6000；必须与 OpenTrack 一致 | 4242 |
+| 反转头部转动方向 | 向右转头时声音也往右移时勾选 | 关闭 |
+| 状态 | 显示是否收到数据及角度，或错误信息 | — |
+
+### 遇到问题
+
+- “正在端口4242等待OpenTrack数据”：OpenTrack 没有运行；按 Start，或在 OpenTrack 打开的情况下启动游戏。
+- “无法监听端口4242”：其他程序占用了该端口；关闭它，或在游戏和 OpenTrack 中更换端口。
+- “正前方”不在你面对的方向：面向前方，按 Pause。
+- 声音发抖：让脸上更亮一些（摄像头在黑暗中无法工作）。
+- 手机没有数据：确认同一 Wi-Fi、IP 和端口正确，并且 Windows 防火墙允许 `opentrack.exe` 在专用网络上接收数据。
+
+更多细节见[手册](data/docs/manual_zh.html#opentrack)。
 
 ## 主要按键
 
