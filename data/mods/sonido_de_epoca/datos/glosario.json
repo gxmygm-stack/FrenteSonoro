@@ -12,6 +12,11 @@
     "term": "War communiqué",
     "definition": "The official statement the high command issued each day about what had happened at the front. It was read on the radio and printed in the newspapers.",
     "example": "The mission «The Eighteen Hundred Hours Bulletin» is played while a radio reads the day's communiqué."
+   },
+   "zh": {
+    "termino": "战报",
+    "definicion": "司令部每天发布的关于前线战况的官方公告，通过广播宣读并刊登在报纸上。",
+    "ejemplo": "任务“十八点战报”进行时，一台收音机正在播报当天的战报。"
    }
   },
   {
@@ -25,6 +30,11 @@
     "term": "Newsreel",
     "definition": "A short news film shown in cinemas before the main feature, with music, a narrator and pictures from the front.",
     "example": "The mod includes a newsreel march and the rattle of the cinema projector."
+   },
+   "zh": {
+    "termino": "新闻纪录片",
+    "definicion": "正片前在电影院放映的短新闻片，配有音乐、解说员和前线画面。",
+    "ejemplo": "本模组包含一首新闻纪录片进行曲和放映机的咔嗒声。"
    }
   },
   {
@@ -38,6 +48,11 @@
     "term": "Shortwave",
     "definition": "A radio band that bounces off the sky and travels thousands of kilometres, especially at night. It was used to listen to stations from other countries.",
     "example": "At night, shortwave whistles and fades as you search for a distant station."
+   },
+   "zh": {
+    "termino": "短波",
+    "definicion": "经天空反射、可传播数千公里的无线电波段，夜间尤甚。人们用它收听其他国家的电台。",
+    "ejemplo": "夜里，短波在你寻找远处电台时发出啸叫并逐渐消失。"
    }
   },
   {
@@ -51,6 +66,11 @@
     "term": "Morse code",
     "definition": "An alphabet of dots and dashes sent as beeps or clicks. Ships, armies and resistance groups used it to send messages by radio and telegraph.",
     "example": "The V for victory is dot, dot, dot, dash."
+   },
+   "zh": {
+    "termino": "摩尔斯电码",
+    "definicion": "用点划组成的字母表，以哔声或敲击发送。舰船、军队和抵抗组织用它通过无线电和电报传递消息。",
+    "ejemplo": "胜利的 V 是点、点、点、划。"
    }
   },
   {
@@ -64,6 +84,11 @@
     "term": "Personal messages",
     "definition": "Apparently meaningless sentences the BBC read in its broadcasts to occupied France. Each one was a coded signal for a Resistance group.",
     "example": "A sentence about a dog or a sick aunt could mean: «the parachute drop arrives tonight»."
+   },
+   "zh": {
+    "termino": "个人讯息",
+    "definicion": "BBC 对被占领法国广播中那些看似无意义的句子。每一句都是给某个抵抗组织的暗号。",
+    "ejemplo": "一句关于狗或生病姑妈的话，可能意味着“今晚空投到达”。"
    }
   },
   {
@@ -77,6 +102,11 @@
     "term": "Teleprinter",
     "definition": "A typewriter connected to a telegraph line: it printed by itself the messages arriving from far away. News agencies and headquarters lived glued to it.",
     "example": "The teleprinter's bell warns that an urgent report is coming in."
+   },
+   "zh": {
+    "termino": "电传打字机",
+    "definicion": "连接电报线路的打字机，能自动打印远方传来的消息。通讯社和司令部都离不开它。",
+    "ejemplo": "电传打字机的铃响提示有紧急战报到达。"
    }
   }
  ]

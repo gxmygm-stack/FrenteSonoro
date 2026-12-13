@@ -1,0 +1,171 @@
+灰烬群岛
+《声临前线》示例模组。版本 1.1。作者：Frente Sonoro（示例模组）。需要游戏 1.4.0 或更高版本。许可：CC BY 4.0。
+
+本模组从头到尾是一场虚构的战争。没有任何真实的国家、人物、武器或地点：岛屿、两支军队及其武器、载具和名字都是原创的。技术类似四十年代（栓动步枪、水上飞机、飞艇、坦克），但历史是另一段。它想说明：模组不必讲述一场真实战争，可以创造自己的战争和属于自己的时代。
+
+第一部分讲它带来什么。第二部分讲它是怎么做的，逐个文件、逐条命令，方便你照抄有用的部分来做自己的模组。
+
+
+第一部分：带来什么
+
+一个新时代：“灰烬群岛”（标识符 ceniza）。它出现在快速对局中，与第二次世界大战和越南并列，并有自己的音乐。
+
+世界。一片位于大陆以南的火山群岛。一年前，蒂松岛的火山“灰烬之母”苏醒，把一切盖满火山灰。大陆强国科尔万保护国决定“保护”这些岛屿、它的硫磺矿和港口。岛屿联盟的渔民说了不。
+
+两支新军队：
+
+自由群岛联盟（联盟海上民兵）。渔民、码头工人和灯塔看守。没有坦克和驱逐舰；靠快艇、水上飞机和大量计谋作战。其武器：
+- M.31潮汐步枪：港口工坊制造的八发栓动步枪。
+- 海鸥冲锋枪：钢板冲压，三十发侧弹匣，声音尖而急促。
+- 䲟鱼轻机枪：二十发短点射；突击武器。
+- 雷德拉舷炮猎枪：截短双管，用于甲板近战。
+- 鲨鱼爆破鱼叉：截短的捕鲸炮，发射带炸药的鱼叉，对付坦克和飞艇。
+- 灰烬罐头手榴弹：装火药和钉子的罐头盒。
+其余（手枪、刀、望远镜、地雷、狙击步枪、支援机枪、迫击炮）是游戏通用武器。没有喷火器和卡宾枪。
+其载具：埃斯帕达特快艇、萨利特雷武装卡车、信天翁水上飞机（机翼上绑着一只青铜哨，俯冲时会嚎叫）和鹈鹕巡逻水上飞机。
+联盟小组发起突击时不只喊叫：还敲响船上的雾钟。
+
+科尔万保护国（科尔万大陆军团）。一支庞大、有序、缓慢的军队，炮兵很多。没有战斗机：空中只有飞艇。其武器：
+- 科尔万9型步枪：长、重、粗弹，枪机声像两下长响。
+- K-12军团冲锋枪：折叠枪托，四十发弹鼓；也是突击武器。
+- 铁砧重机枪：三脚架，水冷。
+- 雷管：肩扛火箭筒。
+- 巅峰狙击步枪：带黄铜瞄准镜的9型。
+其载具：马斯丁半履带车（兼作吉普和运兵车）、带120炮的堡垒重型坦克、利维坦飞艇（极慢、极耐打的轰炸机）和锤子岸防榴弹炮。
+
+机器人战术：联盟一方伏击、渗透、夜战、打了就跑；科尔万一方便守纪律，依靠机枪，经常呼叫炮兵。
+
+五张地图，在快速对局中（时代：灰烬群岛）：
+- 盐水港：联盟首都，半成废墟。港口、街道和码头。
+- 蒂松岛：火山岛，有间歇泉、硫磺矿和飞艇系留塔。
+- 马尾藻礁：热带小岛，科尔万在那里储存飞艇用的氢气。
+- 格里萨尔高地：山地、狭窄山口、吊桥和缆车。
+- 火炭火山口：火盆火山下的黑沙滩，有科尔万炮兵阵地。
+在岛屿和海岸地图上，联盟从旧航母鸬鹚号出击。
+
+一个七关战役“最后的钟声”，人物有守护圣女伊尔达·马尔哈尔、灯塔看守托比亚斯·金塔尔、鱼叉手努诺·埃斯卡尔查、医生维利娅·奥姆斯、飞行员鲁伊·卡拉法特、只闻其声的科尔万上校奥雷克·沃斯克，以及年轻军团兵伦恩·哈斯卡尔。有序幕、尾声，以及每关开始和结束的叙述。结尾是一个问题，不是号角。
+
+两个独立任务，在“任务”中：
+- 火之赛艇：随联盟乘快艇突袭马尾藻礁。
+- 利维坦之风：扮演科尔万防守缆车站。
+
+二十七个新音效，用扩展音效生成器制作：每种武器的枪声、科尔万的枪机、罐头手榴弹爆炸、快艇、卡车、两架水上飞机、半履带车、坦克和飞艇的发动机、信天翁的哨声、雾钟、火山海鸥、间歇泉和两支军队的喊声。
+
+四首原创音乐，只在这个时代的战斗中播放：简报（三拍劳动歌）、平静战斗（群岛间的雾）、激烈战斗和胜利（缓慢的赞歌，没有号角）。
+
+十四句新语音（指挥和无线电），有西班牙语和英语，以及整个模组的英文翻译。
+
+
+第二部分：怎么做的
+
+本部分路径从游戏文件夹开始。命令在該文件夹打开的终端中输入。
+
+1. 名片：mod.json
+这是唯一必需的文件。它写明标识符（archipielago_de_ceniza，与文件夹同名）、名称、作者、版本、模组菜单中听到的描述、许可、默认启用、需要1.3.0版本，以及其音乐加入原声（“musica”: “sumar”）。
+
+2. 军队：datos/naciones.json
+两个新条目，liga_islas 和 korvan。要点：
+- “era”: “ceniza” 和 “era_nombre”: “灰烬群岛”。由此诞生一个新时代：游戏自行发现并放入快速对局，音乐查找以 _ceniza 结尾的文件夹。
+- “armas”：对每个通用类别（步枪、冲锋枪、机枪、反坦克……），列出该军队的武器。第一项是默认武器。空列表表示“没有这种武器”（联盟没有喷火器和卡宾枪）。如果某个类别不出现，军队使用游戏通用武器（所以联盟有通用狙击步枪）。
+- “vehiculos”：地图用什么替代每种通用载具。null 表示该军队没有、地图也不放：联盟没有坦克（tanque: null），科尔万没有战斗机（caza: null）。科尔万把马斯丁半履带车同时当吉普和运兵车。
+- “grito”：小组进攻喊叫时播放的音效键（clamor_liga 和 clamor_korvan）。
+一个细节：海岸和岛屿地图的航母不能换成其他载具，因为游戏靠标识符识别它。所以在故事里它是联盟的旧航母鸬鹚号。
+
+3. 武器：datos/armas.json
+十三种新武器，全部带 ac_ 前缀，避免与其他模组冲突。每种武器都是 data/datos/armas.json 中某种通用武器的完整副本（例如潮汐步枪是“fusil”的副本），再改：名称、描述、“base”（通用类别，让游戏、机器人和音效知道它是什么）、“nacion”（信息性）、伤害、射速、弹匣……以及音效（“sonido”、“sonido_recarga”、“sonido_explosion”）。要复制整个通用条目：新武器不继承任何东西，所以所有字段都要给全。
+最后两种，堡垒的炮和锤子榴弹炮，是载具武器：没人徒步携带，只在坦克和火炮的座位上。
+
+4. 载具：datos/vehiculos.json
+八种新载具，同样是某种通用载具的完整副本（lancha、jeep、caza、bombardero、blindado、tanque_pesado、artilleria），再作修改。注意：
+- “motor”：发动机音效键（ac_motor_dirigible……）。
+- 信天翁的“sirena”：俯冲时播放的声音，像默认斯图卡的警笛。这里是哨声。
+- 飞艇是“bombardero”，最大速度42，最小速度12，起飞速度16，转弯12，生命1500，碰撞半径很大（14米）：所以它慢、容易命中、非常耐打。
+- “asientos”：每个座位及其武器。堡垒的第一个座位带 ac_canon_bastion；榴弹炮带 ac_obus_martillo。
+
+5. 智能：datos/ia.json
+只有“doctrina”部分，每支军队一个条目。与难度等级中也存在的数字（agresividad、prudencia、flanqueo、moral_base、umbral_retirada……）相加；其余原样采用（emboscada、infiltracion、ataque_nocturno、golpe_y_retirada_s、llamar_artilleria、eje_ametralladora、distancia_preferida_m……）。
+
+6. 地图：mapas/*.json
+五张短名片；地形由游戏生成器构建。每张写明：带 ac_ 前缀的 id、“orden”从300起（排在默认地图之后）、“guerra”: “ceniza”、“historico”: false、“bioma”（港口、岛屿、田野或海岸）、“paisaje”（废墟、火山、热带、山地）、大小、种子、地势、植被、旗帜和村庄数量，以及虚构名称：“nombres_banderas”配“orden_banderas”: true（从联盟基地到科尔万基地）、“nombres_pueblos”和“nombre_volcan”。在“equipos”中，A方是联盟，B方是科尔万。
+不打开游戏测试地图，可用这段 Python：
+  from juego.mundo import catalogo
+  catalogo.construir(catalogo.ficha("ac_isla_tizon"))
+
+7. 战役：fuentes/campanas_archipielago.json 和 campanas/ac_la_ultima_campana.json
+剧本手写在 fuentes/campanas_archipielago.json，遵循 docs/guia_guion_campanas.md：文本始终有西班牙语和英语，含人物、序幕、尾声，以及每关的地图、模板（防御、破坏、反坦克、伏击、营救、登陆、突击）、阵营、难度、种子、机器人、时间、天气、叙述和简报。战役写明“guerra”: “ceniza”和“nacion”: “liga_islas”。
+已构建好的战役（含目标）用这条命令生成：
+  .venv\Scripts\python.exe herramientas\crear_campanas.py --mod data\mods\archipielago_de_ceniza
+目标由模板和种子决定，所以每次相同。技巧：看每个目标对应哪面旗，把旗名改成与故事相符（火炭火山口要炸的旗叫“火盆炮台”；盐水港要守的是“旧鱼市”）。
+
+8. 独立任务：misiones/*.json
+用游戏任务生成器（juego.simulacion.generador_misiones.generar）通过一个小程序制作：地图、模板、阵营、难度、种子和机器人；然后改名称、简报、时间和天气。在游戏里用“创建任务”也能做到，把 data\misiones_usuario 的文件复制到模组的 misiones 文件夹。科尔万的任务用“equipo_jugador”: “B”。
+
+9. 音效：sonidos/catalogo.json 和 sonidos/*.ogg
+目录有27个新键，格式同 data/sonidos/catalogo.json：键、类别、组、是否循环、描述、生成器配方及参数、变体数量。配方有三类：生成器目录中的音效（“ucs_geogeyser”、“canon_tanque_disparo”）、带参数的物理族（每种步枪的 arma_fuego 配口径和枪管长度，发动机用 motor_cilindros，雾钟用 campana），或多种混合（序列与环境，如飞艇发动机：两台发动机、远处螺旋桨、风和随机木裂声）。文件用以下命令生成：
+  D:\Antigravity\GeneradorSonidosExtendidos\.venv\Scripts\python.exe herramientas\generar_sonidos.py --generador D:\Antigravity\GeneradorSonidosExtendidos --catalogo data\mods\archipielago_de_ceniza\sonidos\catalogo.json --salida data\mods\archipielago_de_ceniza\sonidos
+并用同一命令加 --comprobar 检查（时长、声道、峰值和循环）。
+注意这些键没有“respaldo”。这是故意的：游戏先在选定音效包中查找键及其备用键。如果科尔万的枪声备用键是 disparo_fusil，真实录音包（带 disparo_fusil）就会顶替它，你永远听不到模组的声音。
+还有一点：新音效只有被某个数据引用（武器、发动机、警笛、喊声）才会播放。游戏还不能选择地图背景环境，所以火山海鸥、间歇泉和单独的雾钟放在目录里（可在“学习音效”的环境组听到），雾钟则在联盟喊声中响。
+
+10. 音乐：musica/partituras/*.json 和 musica/<情形>/*.ogg
+四份 JSON 乐谱，格式同 herramientas/generar_musica.py 的 pieza_json 函数：“circunstancia”、“nombre”、速度、主音（MIDI音）、调式（DORICO、FRIGIO、MIXOLIDIO、JONICO……）、拍号和“pasos”列表：和弦进行（“prog”）与各层（capa_pad、capa_bajo、capa_ostinato、capa_melodia、capa_golpes、capa_timbal、capa_caja、capa_bombo、platillo、redoble）。钟的主题在简报和胜利中，用“nota”步逐音写成（乐器、拍长、时值、MIDI音、力度）。
+情形以 _ceniza 结尾（briefing_ceniza、combate_calma_ceniza、combate_intenso_ceniza、victoria_ceniza）：只有战斗中一方属于灰烬时代时才播放，游戏其余部分不受影响。菜单不改，因为属于游戏。用以下命令生成：
+  .venv\Scripts\python.exe herramientas\generar_musica.py --mod data\mods\archipielago_de_ceniza
+
+11. 语音：voces/frases.json
+十四句，带组（指挥或无线电）和西班牙语、英语文本，前缀 ac_。录音放在 voces/es/<voz>/ 和 voces/en/<voz>/；由项目用 herramientas\generar_voces.py --mod data\mods\archipielago_de_ceniza 生成（同命令加 --narrador 生成战役旁白）。
+
+12. 翻译：idiomas/en/textos.json
+模组中只用西班牙语写的所有文本（武器、载具、军队和地图的名称与描述、旗帜和村庄名、座位名、独立任务和音效描述）及其英文翻译：{"textos": {"texto en español": "text in English"}}。战役和句子不需要，因为它们本来就用两种语言写。
+
+13. 本 LEEME.txt 和 LEEME_en.txt
+模组菜单中读到的内容。
+
+如何全面检查：打开游戏，进入模组（应显示为启用），查看 data\logs\sesion.log 是否有 JSON 错误，在快速对局选择“灰烬群岛”时代玩地图，在战役中玩战役，在任务中玩任务。
+
+许可：本模组的文本、数据、生成的音效和音乐，CC BY 4.0。语音用 Phonon 模型生成时，为 CC BY-NC 4.0（非商业使用）。
+
+
+第三部分：1.4.0 新内容
+
+模组1.1版使用《声临前线》1.4.0的新系统。全部是 JSON：不需要编程。世界是虚构的，日期、军衔和秘密地点也是。
+
+带来什么：
+- 每支军队不同的指挥官。联盟呼叫鸬鹚号旧舷炮齐射（弹少而散布大）、鹈鹕水上飞机侦察、一艘运弹药的渔船，以及作为增援的其他岛屿兄弟会——雾钟一响就来。科尔万呼叫锤子岸防榴弹炮（带自己炮声的重炮）、一艘来得慢但看得远的观察飞艇、从飞艇投下的弹药捆，以及一支大陆预备军团。双方都使用沥青烟罐。
+- 两种新天气：火山灰雨（听起来像雾，视野很差，但什么都听得见）和南方风暴（听起来像雷暴，掩盖脚步和远处枪声）。五张地图天气多变：蒂松岛灰雨、火炭火山口风暴、盐水港雾、格里萨尔高地雨。
+- 一种新工事：渔网和木桶街垒，工兵在沙袋、铁丝网和默认机枪巢旁建造。
+- 五张地图都有带名称和描述的区域（进入时和按 Shift+L 听到）：旧鱼市、钟广场、马尾藻潟湖、氢气库、间歇泉原野、吊桥、火盆炮台，以及每张地图一个新地点（绳索巷、海龟滩、飞行员小屋、风之崖和炮台火药库）。
+- 每张地图一个秘密地点（雾钟、石龟、母亲间歇泉、老格里萨尔之结和沉钟），以及每场战斗的周年纪念日，用岛屿虚构历法：灰烬之母于1946年3月14日苏醒，战役战争在次年（盐水港，1947年4月2日；马尾藻，5月19日；蒂松岛，6月8日；火炭火山口，7月30日；格里萨尔高地，9月23日）。
+- 一个连锁行动“自由群岛”：联盟在四天内从盐水港转攻马尾藻礁、蒂松岛和火炭火山口。联盟增援是俯冲的信天翁水上飞机，带着哨声；科尔万增援是一艘装满炸弹的利维坦飞艇。
+- 虚构军衔：联盟从见习水兵到群岛准将；科尔万从军团兵到总督。
+- 两个社区事件：灰烬之母日（3月14日）和钟之夜（4月2日）。
+- 军事术语表五个新词：兄弟会、系留塔、氢气、打了就跑、喷气孔。
+
+怎么做的（沿用第二部分编号）：
+
+1. datos\comandante.json。不重复默认技能：只写变化。“por_era”、“ceniza”，改变该时代两支军队的烟。“por_nacion”只改一支军队的技能：“liga_islas”和“korvan”，各有“artilleria”、“reconocimiento”、“suministros”和“refuerzos”。每项可改“nombre”、“descripcion”、数字（“coste”、“recarga”、“retraso”、“proyectiles”、“dispersion”、“radio”、“daño”）、“arma”（爆炸声用哪把武器：科尔万用 ac_obus_martillo）和“sonido”（播放的键：榴弹炮发射 ac_canon_martillo，飞机 ac_motor_pelicano 和 ac_motor_dirigible，渔船 ac_motor_espadarte，增援 ac_campana_niebla 和 clamor_korvan）。用 null 移除技能，新技能带“como”（artilleria、humo、reconocimiento、suministros 或 refuerzos）。因为改动按时代和军队，模组不会改变默认战斗的无线电。
+
+2. datos\clima.json。“estados”中两个新状态：“lluvia_de_ceniza”，带“como”: "niebla"，和“temporal”，带“como”: "tormenta"。“como”说明它听起来像哪种默认天气、遮蔽什么；“vista”和“oido”乘以机器人和玩家的视听觉；“barro”是每分钟留下的泥，“frena”是减缓地面载具的程度，“nombre”是叫法，“aviso”是到来时听到的提示。
+
+3. datos\logistica.json。“obras”的“tipos”中一种新工事 ac_barricada_redes，含名称、成本、秒数、大小（“radio”和“alto”）和音效。它加入默认工事。每张地图用“tipos_obra”说明工兵建造什么：["sacos", "ac_barricada_redes", "alambrada", "nido"]。
+
+4. mapas\*.json 名片有新字段：
+- “zonas”：列表。没有“x”“y”的区域只给生成器已经这样称呼的区域（旗帜和村庄）加描述，例如 {"nombre": "La Lonja Vieja", "descripcion": "..."}。带“x”“y”（距地图角的米数）、“radio”和“ambiente”的区域是新地点，如绳索巷。
+- “secretos”：[{"tipo": "lugar", "cerca": "La Torre del Faro", "nombre": "...", "texto": "..."}]。生成器把它放在“cerca”所指旗帜几米外。
+- “aniversario”：战斗日期，"1947-04-02"。
+- “clima”：{"dinamico": true, "inicial": "lluvia_de_ceniza", "estados": {"lluvia_de_ceniza": 4, "viento": 2, "despejado": 1}}；数字是各状态的概率。
+- “tipos_obra”，上面已解释。
+
+5. operaciones\ac_las_islas_libres.json。一个行动：“id”、“orden”、“nombre”、“guerra” ("ceniza")、“descripcion”、“narracion”、“tickets”、“batallones”（进攻方尝试次数）、“clima_dinamico”、“fases”（每项含“mapa”、“nombre”、“narracion”、“hora”和“clima”；这里联盟在五张地图都是A方，所以不需要“invertir”）、“refuerzos”给A和B、“final_A”、“final_B”和“bandos”。每项增援带“sonido”（ac_silbato_albatros、ac_motor_dirigible）、“alfombra”（true：一线炸弹）、“arma”（ac_granada_lata：信天翁投下爆炸罐头）和“impactos”。在“行动”菜单中玩。
+
+6. datos\progresion.json。“rangos”：每支军队九个军衔，从低到高。
+
+7. datos\eventos.json。“eventos”：列表，含“id”、双语“nombre”、“fecha”（月和日）、“mapa”和“multiplicador”经验。按 id 加入默认事件。
+
+8. datos\glosario.json。“terminos”：每个术语含“id”和西班牙语（“termino”、“definicion”、“ejemplo”）及英语（“term”、“definition”、“example”）文本。加入“学习与帮助”的术语表。
+
+新的西班牙语文本（区域、秘密、技能、两种天气、工事和行动）在 idiomas\en\textos.json 有翻译；术语表和事件本来就用两种语言。本模组不添加新音效或语音：使用自己的和默认的。
+
+1.4.2 起的音乐
+
+本模组现在播放的音乐曲目（以 _flow 结尾的文件）是用 Google Flow Music 根据项目提示词（adjuntos\musica\PROMPTS_MUSICA.md）生成，并用 herramientas\importar_musica.py 处理。按项目内容许可 CC BY-NC-SA 4.0（非商业使用）分发。musica\partituras 的乐谱仍留在这里，作为模组音乐写法的示例，并可用 herramientas\generar_musica.py 重建合成版本。

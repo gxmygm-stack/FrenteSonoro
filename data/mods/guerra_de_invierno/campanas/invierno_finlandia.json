@@ -1,786 +1,830 @@
 {
- "formato": 1,
- "id": "invierno_finlandia",
- "orden": 310,
- "guerra": "segunda_guerra",
- "nacion": "finlandia",
- "nombre": {
-  "es": "Cuarenta bajo cero",
-  "en": "Forty Below"
- },
- "descripcion": {
-  "es": "Invierno de 1939 a 1940. Una patrulla de esquiadores finlandeses en los bosques de Suomussalmi, la carretera de Raate, Kollaa y la línea Mannerheim y Taipale: pocos contra muchos, el frío como enemigo de todos y una paz amarga en marzo.",
-  "en": "Winter 1939 to 1940. A patrol of Finnish ski troops in the forests of Suomussalmi, on the Raate road, at Kollaa and on the Mannerheim Line and at Taipale: few against many, the cold an enemy to everyone, and a bitter peace in March."
- },
- "personajes": [
-  {
-   "id": "kivela",
-   "nombre": "Cabo Aarne Kivelä",
-   "descripcion": {
-    "es": "Protagonista. Guarda forestal de Kainuu, jefe de una patrulla de esquiadores. Conoce el bosque por el sonido: sabe distinguir un abeto que cruje de frío de una rama pisada.",
-    "en": "Protagonist. A forest ranger from Kainuu who leads a ski patrol. He knows the forest by sound: he can tell a spruce cracking in the frost from a branch under a boot."
-   }
-  },
-  {
-   "id": "rautio",
-   "nombre": "Sargento Matti Rautio",
-   "descripcion": {
-    "es": "Veterano de la guerra de 1918, callado y paciente. Lleva la ametralladora Lahti-Saloranta como si fuera parte del cuerpo.",
-    "en": "A veteran of the 1918 war, quiet and patient. He carries the Lahti-Saloranta light machine gun as if it were part of his body."
-   }
-  },
-  {
-   "id": "halme",
-   "nombre": "Soldado Eino Halme",
-   "descripcion": {
-    "es": "Estudiante de Helsinki de diecinueve años, el más joven de la patrulla. Lleva la radio y un cuaderno donde apunta todo.",
-    "en": "A nineteen-year-old student from Helsinki, the youngest in the patrol. He carries the radio and a notebook where he writes everything down."
-   }
-  },
-  {
-   "id": "nieminen",
-   "nombre": "Saara Nieminen",
-   "descripcion": {
-    "es": "Voluntaria de la Lotta Svärd. Atiende la centralita telefónica del batallón y la cocina de campaña; su voz al teléfono es la que les dice adónde ir.",
-    "en": "A Lotta Svärd volunteer. She runs the battalion switchboard and the field kitchen; her voice on the telephone tells them where to go."
-   }
-  },
-  {
-   "id": "volkov",
-   "nombre": "Grigori Vólkov",
-   "descripcion": {
-    "es": "Soldado de la 44.ª División soviética, un campesino ucraniano movilizado con ropa de verano para una guerra de invierno. Su camino se cruza con el de la patrulla.",
-    "en": "A soldier of the Soviet 44th Division, a Ukrainian farmer called up in summer clothing for a winter war. His path crosses the patrol's."
-   }
-  }
- ],
- "prologo": {
-  "es": "Escucha. El bosque de Kainuu no está en silencio: la nieve cae de una rama con un golpe blando, un abeto restalla de frío como un disparo, y a lo lejos ladra un perro en una granja vacía. Es el treinta de noviembre de mil novecientos treinta y nueve. Esta mañana, los aviones soviéticos han bombardeado Helsinki y el Ejército Rojo ha cruzado la frontera por todas partes.\nAarne Kivelä engrasa los esquís junto a la estufa del cuartel. El sebo chisporrotea. En la radio, una voz serena pide a la población de la frontera que deje sus casas.\nEl sargento Matti Rautio entra sacudiéndose la nieve del gorro. «Nos mandan al este. A Suomussalmi. Dicen que viene una división entera por la carretera de Juntusranta.»\n«¿Una división?», pregunta Eino Halme, el estudiante, con el cuaderno abierto. «¿Y cuántos somos nosotros?»\nRautio se encoge de hombros. «Los que somos. Ellos traen carros y cañones. Nosotros traemos el bosque.»\nPor el teléfono de campaña llega la voz de Saara Nieminen, la lotta de la centralita, entre chasquidos. «Cabo Kivelä, el camión sale a las cuatro. Llevad ropa blanca. Y volved todos, que la sopa no se hace sola.»\nKivelä cuelga y mira por la ventana helada. Al otro lado de la frontera, otros muchachos, igual de jóvenes, también hacen el petate sin saber adónde van. El termómetro marca veinte bajo cero. Lo peor del invierno todavía no ha llegado.",
-  "en": "Listen. The Kainuu forest is not silent: snow drops from a branch with a soft thud, a spruce cracks in the frost like a gunshot, and far away a dog barks at an empty farm. It is the thirtieth of November, nineteen thirty-nine. This morning Soviet aircraft bombed Helsinki and the Red Army crossed the border everywhere.\nAarne Kivelä waxes his skis beside the barracks stove. The tallow sizzles. On the radio a calm voice asks the people of the border to leave their homes.\nSergeant Matti Rautio comes in, shaking snow from his cap. “They're sending us east. To Suomussalmi. They say a whole division is coming down the Juntusranta road.”\n“A division?” asks Eino Halme, the student, his notebook open. “And how many are we?”\nRautio shrugs. “As many as we are. They bring tanks and guns. We bring the forest.”\nOver the field telephone, through the clicks, comes the voice of Saara Nieminen, the lotta on the switchboard. “Corporal Kivelä, the lorry leaves at four. Take your white smocks. And all of you come back, the soup doesn't make itself.”\nKivelä hangs up and looks through the frosted window. On the other side of the border, other boys just as young are packing their kit without knowing where they are going. The thermometer reads twenty below. The worst of the winter has not come yet."
- },
- "epilogo": {
-  "es": "El trece de marzo de mil novecientos cuarenta, a las once de la mañana, el frente se queda callado. Primero nadie se lo cree. Luego alguien dispara una última ráfaga al aire, y después solo se oye el viento en los abetos y el goteo de la nieve que empieza a ablandarse.\nEn el refugio, Saara Nieminen lee el comunicado en voz baja. Finlandia sigue siendo libre, pero entrega Carelia, Viipuri, las orillas del Ladoga. Más de cuatrocientas mil personas tendrán que dejar sus casas antes de que acabe el mes.\nEino Halme cierra el cuaderno. «He apuntado los nombres de todos los que hemos perdido. No me caben en una página.»\nMatti Rautio se quita el gorro. «Pues usa dos. Y que alguien los lea algún día.»\nAarne Kivelä sale a la nieve. Al otro lado de la línea, unos soldados soviéticos también han salido de sus trincheras y miran hacia aquí, quietos. Nadie levanta el arma. Uno de ellos se parece a Grigori Vólkov, aquel prisionero de Raate que lloraba de frío y de alivio delante de una sopa caliente. Kivelä no sabe si está vivo.\nMurieron unos veinticinco mil finlandeses y más de cien mil soldados soviéticos en tres meses y medio de invierno. Las cifras no hacen ruido. Lo que hace ruido es el silencio de esta mañana.\nKivelä se ajusta los esquís y empieza el camino de vuelta. Detrás de él, el bosque sigue crujiendo de frío, como si recordara.",
-  "en": "On the thirteenth of March, nineteen forty, at eleven in the morning, the front falls silent. At first nobody believes it. Then someone fires one last burst into the air, and after that there is only the wind in the spruces and the drip of snow beginning to soften.\nIn the dugout, Saara Nieminen reads the communiqué quietly. Finland remains free, but it gives up Karelia, Viipuri, the shores of Ladoga. More than four hundred thousand people will have to leave their homes before the month is out.\nEino Halme closes his notebook. “I've written down the names of everyone we lost. They don't fit on one page.”\nMatti Rautio takes off his cap. “Then use two. And let someone read them one day.”\nAarne Kivelä steps out into the snow. Across the line, some Soviet soldiers have also climbed out of their trenches and stand looking this way, motionless. Nobody raises a weapon. One of them looks like Grigori Volkov, the prisoner from Raate who wept with cold and relief over a bowl of hot soup. Kivelä does not know whether he is alive.\nAbout twenty-five thousand Finns and more than a hundred thousand Soviet soldiers died in three and a half months of winter. Numbers make no sound. What makes a sound is this morning's silence.\nKivelä fastens his skis and starts the journey back. Behind him the forest keeps cracking in the cold, as if it remembered."
- },
- "misiones": [
-  {
-   "formato": 1,
-   "id": "invierno_finlandia_1",
-   "nombre": {
-    "es": "Sombras blancas",
-    "en": "White Shadows"
-   },
-   "plantilla": "emboscada",
-   "mapa": "guerra_de_invierno_suomussalmi",
-   "ficha_mapa": {
-    "formato": 1,
-    "generador": 1,
-    "id": "guerra_de_invierno_suomussalmi",
-    "orden": 320,
-    "nombre": "Suomussalmi",
-    "descripcion": "Diciembre de 1939. Bosque cerrado, lagos helados y cuarenta grados bajo cero: la 163.ª División soviética, cercada por esquiadores finlandeses.",
-    "guerra": "segunda_guerra",
-    "historico": true,
-    "bioma": "campo",
-    "paisaje": "nieve",
-    "tamano": 1300,
-    "semilla": 3911,
-    "relieve": 0.35,
-    "num_banderas": 6,
-    "num_pueblos": 2,
-    "vegetacion": 0.9,
-    "aviacion": true,
-    "armada": false,
-    "blindados": true,
-    "nombres_banderas": [
-     "Juntusranta",
-     "El lago Kiantajärvi",
-     "Hulkonniemi",
-     "El estrecho de Haukila",
-     "Suomussalmi",
-     "Hyrynsalmi"
-    ],
-    "orden_banderas": true,
-    "equipos": {
-     "A": {
-      "nombre": "Unión Soviética (1939)",
-      "nacion": "urss_1939"
-     },
-     "B": {
-      "nombre": "Finlandia",
-      "nacion": "finlandia"
-     }
-    },
-    "nombres_pueblos": [
-     "Suomussalmi",
-     "Hulkonniemi"
-    ]
-   },
-   "equipo_jugador": "B",
-   "dificultad": "facil",
-   "bots": {
-    "B": 7,
-    "A": 5
-   },
-   "tickets": {
-    "B": 210,
-    "A": 150
-   },
-   "tiempo_limite": 0,
-   "objetivos": [
-    {
-     "tipo": "llegar",
-     "bandera": 2,
-     "radio": 30
-    },
-    {
-     "tipo": "eliminar",
-     "cantidad": 6
-    },
-    {
-     "tipo": "sobrevivir",
-     "segundos": 90
-    }
-   ],
-   "semilla": 3101,
-   "hora": "noche",
-   "clima": "despejado",
-   "clase_recomendada": "apoyo",
-   "briefing": {
-    "es": "Mediados de diciembre de 1939, junto al lago Kiantajärvi. Espera de noche junto al camino a que pase la columna soviética de abastecimiento, abre fuego por sorpresa sobre la cola y aguanta su reacción. Escucha los motores y los caballos para saber por dónde llegan.",
-    "en": "Mid-December 1939, beside Lake Kiantajärvi. Wait by the road at night for the Soviet supply column to pass, open fire by surprise on its tail and hold off its reaction. Listen to the engines and the horses to know where they are coming from."
-   },
-   "capitulo": {
-    "es": "Capítulo 1",
-    "en": "Chapter 1"
-   },
-   "narracion_inicio": {
-    "es": "El hielo del lago Kiantajärvi canta bajo la luna: un silbido largo que corre de orilla a orilla cuando el frío lo tensa. Los esquís susurran sobre la nieve polvo. Nadie habla.\nEs mediados de diciembre de mil novecientos treinta y nueve. La 163.ª División soviética ha llegado a Suomussalmi y se ha encontrado el pueblo en cenizas: los propios vecinos lo quemaron antes de irse, para que el enemigo no tuviera dónde refugiarse.\nKivelä levanta el bastón y la patrulla se detiene. Desde el camino llega el ruido de una columna: motores que tosen, caballos que resoplan, ruedas que chirrían en la nieve helada, y voces que piden fuego para un cigarrillo.\nRautio se tumba detrás de un tronco y despliega el bípode de la Lahti-Saloranta sin hacer ruido. Eino Halme susurra en la radio. «Aquí Sombra. Columna a la vista. Esperamos su orden.»\nLa voz de Saara Nieminen suena muy cerca en el auricular, como si estuviera allí. «Sombra, el batallón dice que los dejéis pasar hasta la curva. Golpead a la cola, aguantad lo justo y volved al bosque.»\nKivelä comprueba el tambor del Suomi con los dedos entumecidos. «Esperad a mi disparo. Ni uno antes.»",
-    "en": "The ice on Lake Kiantajärvi sings under the moon: a long whistle that runs from shore to shore as the cold pulls it tight. Skis whisper over the powder snow. Nobody speaks.\nIt is the middle of December, nineteen thirty-nine. The Soviet 163rd Division has reached Suomussalmi and found the village in ashes: its own people burned it before leaving, so the enemy would have nowhere to shelter.\nKivelä raises his pole and the patrol halts. From the road comes the noise of a column: coughing engines, snorting horses, wheels squealing on the frozen snow, and voices asking for a light.\nRautio drops behind a log and unfolds the bipod of the Lahti-Saloranta without a sound. Eino Halme whispers into the radio. “This is Shadow. Column in sight. Awaiting your order.”\nSaara Nieminen's voice sounds very close in the earpiece, as if she were there. “Shadow, battalion says let them pass as far as the bend. Hit the tail, hold just long enough and get back into the forest.”\nKivelä checks the Suomi's drum with numb fingers. “Wait for my shot. Not one before.”"
-   },
-   "narracion_fin": {
-    "es": "El bosque se traga los últimos disparos. En el camino quedan carros volcados, caballos sueltos y hombres que llaman a gritos a sus compañeros en una lengua que Kivelä no entiende, pero cuyo miedo sí.\nLa patrulla se desliza entre los árboles hacia el campamento. Halme tiembla, y no es solo de frío. «Eran como nosotros, cabo. Algunos ni llevaban guantes.»\nKivelä no contesta enseguida. «Lo sé. Por eso mañana tenemos que acabar con esto cuanto antes.»",
-    "en": "The forest swallows the last shots. On the road lie overturned carts, loose horses and men calling for their comrades in a language Kivelä does not understand, though he understands their fear.\nThe patrol slides between the trees back towards camp. Halme is shaking, and not only from the cold. “They were like us, Corporal. Some of them didn't even have gloves.”\nKivelä does not answer at once. “I know. That's why tomorrow we have to end this as quickly as we can.”"
-   }
-  },
-  {
-   "formato": 1,
-   "id": "invierno_finlandia_2",
-   "nombre": {
-    "es": "El motti",
-    "en": "The Motti"
-   },
-   "plantilla": "asalto",
-   "mapa": "guerra_de_invierno_suomussalmi",
-   "ficha_mapa": {
-    "formato": 1,
-    "generador": 1,
-    "id": "guerra_de_invierno_suomussalmi",
-    "orden": 320,
-    "nombre": "Suomussalmi",
-    "descripcion": "Diciembre de 1939. Bosque cerrado, lagos helados y cuarenta grados bajo cero: la 163.ª División soviética, cercada por esquiadores finlandeses.",
-    "guerra": "segunda_guerra",
-    "historico": true,
-    "bioma": "campo",
-    "paisaje": "nieve",
-    "tamano": 1300,
-    "semilla": 3911,
-    "relieve": 0.35,
-    "num_banderas": 6,
-    "num_pueblos": 2,
-    "vegetacion": 0.9,
-    "aviacion": true,
-    "armada": false,
-    "blindados": true,
-    "nombres_banderas": [
-     "Juntusranta",
-     "El lago Kiantajärvi",
-     "Hulkonniemi",
-     "El estrecho de Haukila",
-     "Suomussalmi",
-     "Hyrynsalmi"
-    ],
-    "orden_banderas": true,
-    "equipos": {
-     "A": {
-      "nombre": "Unión Soviética (1939)",
-      "nacion": "urss_1939"
-     },
-     "B": {
-      "nombre": "Finlandia",
-      "nacion": "finlandia"
-     }
-    },
-    "nombres_pueblos": [
-     "Suomussalmi",
-     "Hulkonniemi"
-    ]
-   },
-   "equipo_jugador": "B",
-   "dificultad": "normal",
-   "bots": {
-    "B": 9,
-    "A": 10
-   },
-   "tickets": {
-    "B": 150,
-    "A": 150
-   },
-   "tiempo_limite": 0,
-   "objetivos": [
-    {
-     "tipo": "capturar",
-     "bandera": 4
-    },
-    {
-     "tipo": "capturar",
-     "bandera": 3
-    },
-    {
-     "tipo": "capturar",
-     "bandera": 2
-    },
-    {
-     "tipo": "defender",
-     "bandera": 2,
-     "segundos": 90
-    }
-   ],
-   "semilla": 3102,
-   "briefing": {
-    "es": "Finales de diciembre de 1939. La 163.ª División soviética está cercada en varios «motti» en torno a Suomussalmi. Toma una a una las posiciones del cerco, desde el estrecho de Haukila hasta el pueblo, y aguanta la última contra su intento de romper el cerco.",
-    "en": "Late December 1939. The Soviet 163rd Division is trapped in several «motti» around Suomussalmi. Take the positions of the pocket one by one, from the Haukila narrows to the village, and hold the last one against their attempt to break out."
-   },
-   "hora": "dia",
-   "clima": "niebla",
-   "capitulo": {
-    "es": "Capítulo 2",
-    "en": "Chapter 2"
-   },
-   "narracion_inicio": {
-    "es": "Una niebla helada cuelga sobre Hulkonniemi. Huele a leña verde y a gasolina quemada. Desde dentro del cerco llega el golpe sordo de las hachas: los soldados soviéticos cortan árboles para calentarse y hacer refugios.\nEs el veintisiete de diciembre de mil novecientos treinta y nueve. Los finlandeses del coronel Siilasvuo han partido la 163.ª División en pedazos aislados en el bosque. Los soldados los llaman «motti», como las pilas de leña que se dejan en el monte para recogerlas después.\nRautio escupe en la nieve y la saliva cruje antes de tocar el suelo. «Llevan días sin comer caliente. Pero un hombre acorralado pelea el doble.»\nEn el teléfono, Saara Nieminen habla deprisa. «Kivelä, el ataque general empieza ahora. Vuestra compañía va por el estrecho de Haukila hasta el pueblo. Hay nidos de ametralladora en las casas quemadas.»\nEino Halme se ajusta la capucha blanca. «¿Y si se rinden?»\n«Entonces se les da de comer», responde Kivelä. «Como manda la ley y como mandaría tu madre. Vamos.»",
-    "en": "A freezing fog hangs over Hulkonniemi. It smells of green firewood and burnt petrol. From inside the encirclement comes the dull knock of axes: the Soviet soldiers are cutting trees to keep warm and build shelters.\nIt is the twenty-seventh of December, nineteen thirty-nine. Colonel Siilasvuo's Finns have cut the 163rd Division into isolated pieces in the forest. The soldiers call them «motti», like the stacks of firewood left in the woods to be collected later.\nRautio spits into the snow and the spittle crackles before it lands. “They haven't eaten hot food in days. But a cornered man fights twice as hard.”\nOn the telephone, Saara Nieminen speaks fast. “Kivelä, the general attack starts now. Your company goes through the Haukila narrows to the village. There are machine-gun nests in the burnt houses.”\nEino Halme pulls up his white hood. “And if they surrender?”\n“Then we feed them,” says Kivelä. “As the law says, and as your mother would. Let's go.”"
-   },
-   "narracion_fin": {
-    "es": "Al caer la tarde del veintiocho, la carretera de Juntusranta es un río de chatarra, caballos muertos y fuegos que se apagan. Los restos de la 163.ª División huyen por el hielo del lago hacia la frontera.\nLos prisioneros salen de los refugios con las manos en alto y los pies envueltos en trapos. Saara llega en un trineo con un caldero de sopa. Nadie dice nada mientras comen, ni los unos ni los otros.\nPor la radio llega otra noticia: una segunda división, la 44.ª, avanza ya por la carretera de Raate.",
-    "en": "By the evening of the twenty-eighth, the Juntusranta road is a river of scrap, dead horses and dying fires. What is left of the 163rd Division flees across the lake ice towards the border.\nThe prisoners come out of their shelters with their hands up and their feet wrapped in rags. Saara arrives on a sledge with a cauldron of soup. Nobody says anything while they eat, on either side.\nThe radio brings other news: a second division, the 44th, is already advancing along the Raate road."
-   }
-  },
-  {
-   "formato": 1,
-   "id": "invierno_finlandia_3",
-   "nombre": {
+  "formato": 1,
+  "id": "invierno_finlandia",
+  "orden": 310,
+  "guerra": "segunda_guerra",
+  "nacion": "finlandia",
+  "nombre": {
     "es": "Cuarenta bajo cero",
-    "en": "Forty Below"
-   },
-   "plantilla": "sigilo",
-   "mapa": "guerra_de_invierno_raate",
-   "ficha_mapa": {
-    "formato": 1,
-    "generador": 1,
-    "id": "guerra_de_invierno_raate",
-    "orden": 321,
-    "nombre": "La carretera de Raate",
-    "descripcion": "Enero de 1940. Una carretera estrecha entre bosques y la 44.ª División soviética partida en trozos, los «motti», a lo largo de kilómetros.",
-    "guerra": "segunda_guerra",
-    "historico": true,
-    "bioma": "campo",
-    "paisaje": "nieve",
-    "tamano": 1600,
-    "semilla": 4407,
-    "relieve": 0.25,
-    "num_banderas": 7,
-    "num_pueblos": 1,
-    "vegetacion": 0.95,
-    "aviacion": true,
-    "armada": false,
-    "blindados": true,
-    "nombres_banderas": [
-     "Haukila",
-     "Kokkojärvi",
-     "Kuivasjärvi",
-     "El puente de Purasjoki",
-     "Haukiperä",
-     "Likoharju",
-     "La frontera de Raate"
-    ],
-    "orden_banderas": true,
-    "equipos": {
-     "A": {
-      "nombre": "Finlandia",
-      "nacion": "finlandia"
-     },
-     "B": {
-      "nombre": "Unión Soviética (1939)",
-      "nacion": "urss_1939",
-      "vehiculos": {
-       "tanque": "t26"
-      }
-     }
-    },
-    "nombres_pueblos": [
-     "Raate"
-    ]
-   },
-   "equipo_jugador": "A",
-   "dificultad": "normal",
-   "bots": {
-    "A": 3,
-    "B": 6
-   },
-   "tickets": {
-    "A": 150,
-    "B": 150
-   },
-   "tiempo_limite": 0,
-   "objetivos": [
-    {
-     "tipo": "sigilo",
-     "bandera": 3,
-     "radio": 30
-    },
-    {
-     "tipo": "eliminar_oficial",
-     "bandera": 5,
-     "nombre_objetivo": "el coronel enemigo"
-    },
-    {
-     "tipo": "recoger",
-     "bandera": 5,
-     "nombre_objetivo": "los planos del ataque"
-    },
-    {
-     "tipo": "llegar",
-     "zona": "Base de Finlandia",
-     "radio": 40
-    }
-   ],
-   "semilla": 3103,
-   "sigilo": true,
-   "guardias": true,
-   "alarma": "refuerzos",
-   "refuerzos": 4,
-   "hora": "noche",
-   "clase_recomendada": "comando",
-   "briefing": {
-    "es": "Noche del 4 de enero de 1940, cuarenta grados bajo cero. Entra sin que salte la alarma hasta el puesto de mando soviético de la carretera de Raate, neutraliza al oficial y llévate sus documentos. No dispares si no es imprescindible.",
-    "en": "Night of 4 January 1940, forty degrees below zero. Get into the Soviet command post on the Raate road without raising the alarm, neutralise the officer and take his documents. Do not fire unless you absolutely must."
-   },
-   "clima": "despejado",
-   "capitulo": {
-    "es": "Capítulo 3",
-    "en": "Chapter 3"
-   },
-   "narracion_inicio": {
-    "es": "No hay viento. Esa es la peor señal. El aire está tan quieto que se oye respirar a los compañeros y el chasquido de la escarcha en las pestañas. El termómetro de la tienda marca cuarenta grados bajo cero.\nEs el cuatro de enero de mil novecientos cuarenta. En la carretera de Raate, la 44.ª División soviética está detenida a lo largo de kilómetros: camiones, cañones, caballos y miles de hombres que no pueden avanzar ni volver, porque los finlandeses han cortado la carretera en Kuivasjärvi.\nDesde la carretera llega un sonido que no se olvida: hombres que golpean el suelo con los pies para no congelarse, y el chisporroteo de hogueras pequeñas que no calientan a nadie.\nKivelä se agacha junto a Halme. «Esta noche no se dispara. Entramos hasta el puesto de mando de Haukiperä, nos llevamos los mapas y salimos. Si hay que hacerlo, con el cuchillo.»\nHalme asiente sin poder hablar; tiene la boca entumecida.\nRautio les reparte azúcar y un trago de café de un termo envuelto en lana. «Moved los dedos de los pies cada minuto. El que deje de sentirlos, que lo diga.»",
-    "en": "There is no wind. That is the worst sign. The air is so still you can hear your comrades breathing and the crackle of frost on your eyelashes. The thermometer in the tent reads forty degrees below zero.\nIt is the fourth of January, nineteen forty. On the Raate road the Soviet 44th Division stands stalled for miles: lorries, guns, horses and thousands of men who can go neither forward nor back, because the Finns have cut the road at Kuivasjärvi.\nFrom the road comes a sound you never forget: men stamping their feet so as not to freeze, and the crackle of small fires that warm nobody.\nKivelä crouches beside Halme. “No shooting tonight. We go in as far as the command post at Haukiperä, take the maps and get out. If we must, with the knife.”\nHalme nods without being able to speak; his mouth is numb.\nRautio hands out sugar and a sip of coffee from a flask wrapped in wool. “Move your toes every minute. Anyone who stops feeling them, say so.”"
-   },
-   "narracion_fin": {
-    "es": "Vuelven al amanecer con los mapas bajo el abrigo y un prisionero que se ha entregado solo. Se llama Grigori Vólkov, es de un pueblo de Ucrania y lleva botas de lona. No pide nada: solo mira la estufa.\nSaara le pone un tazón de sopa en las manos. Vólkov llora sin hacer ruido.\nLos mapas muestran dónde están los carros de la división. Kivelä los extiende sobre la mesa. «Mañana vamos a por ellos.»",
-    "en": "They return at dawn with the maps under their coats and a prisoner who gave himself up. His name is Grigori Volkov, he comes from a village in Ukraine and he is wearing canvas boots. He asks for nothing: he just stares at the stove.\nSaara puts a bowl of soup in his hands. Volkov weeps without a sound.\nThe maps show where the division's tanks are. Kivelä spreads them on the table. “Tomorrow we go after them.”"
-   }
+    "en": "Forty Below",
+    "zh": "零下四十度"
   },
-  {
-   "formato": 1,
-   "id": "invierno_finlandia_4",
-   "nombre": {
-    "es": "Botellas contra acero",
-    "en": "Bottles Against Steel"
-   },
-   "plantilla": "cazacarros",
-   "mapa": "guerra_de_invierno_raate",
-   "ficha_mapa": {
-    "formato": 1,
-    "generador": 1,
-    "id": "guerra_de_invierno_raate",
-    "orden": 321,
-    "nombre": "La carretera de Raate",
-    "descripcion": "Enero de 1940. Una carretera estrecha entre bosques y la 44.ª División soviética partida en trozos, los «motti», a lo largo de kilómetros.",
-    "guerra": "segunda_guerra",
-    "historico": true,
-    "bioma": "campo",
-    "paisaje": "nieve",
-    "tamano": 1600,
-    "semilla": 4407,
-    "relieve": 0.25,
-    "num_banderas": 7,
-    "num_pueblos": 1,
-    "vegetacion": 0.95,
-    "aviacion": true,
-    "armada": false,
-    "blindados": true,
-    "nombres_banderas": [
-     "Haukila",
-     "Kokkojärvi",
-     "Kuivasjärvi",
-     "El puente de Purasjoki",
-     "Haukiperä",
-     "Likoharju",
-     "La frontera de Raate"
-    ],
-    "orden_banderas": true,
-    "equipos": {
-     "A": {
-      "nombre": "Finlandia",
-      "nacion": "finlandia"
-     },
-     "B": {
-      "nombre": "Unión Soviética (1939)",
-      "nacion": "urss_1939",
-      "vehiculos": {
-       "tanque": "t26"
-      }
-     }
-    },
-    "nombres_pueblos": [
-     "Raate"
-    ]
-   },
-   "equipo_jugador": "A",
-   "dificultad": "normal",
-   "bots": {
-    "A": 10,
-    "B": 12
-   },
-   "tickets": {
-    "A": 150,
-    "B": 150
-   },
-   "tiempo_limite": 0,
-   "objetivos": [
-    {
-     "tipo": "destruir_vehiculos",
-     "cantidad": 3
-    },
-    {
-     "tipo": "capturar",
-     "bandera": 1
-    }
-   ],
-   "semilla": 3104,
-   "briefing": {
-    "es": "6 de enero de 1940, carretera de Raate. Destruye los carros T-26 de la columna soviética con cócteles molotov y cargas, acercándote por detrás donde no te ven, y toma después su posición junto al puente. Escucha los motores: los dejan en marcha para que no se congelen.",
-    "en": "6 January 1940, the Raate road. Destroy the Soviet column's T-26 tanks with Molotov cocktails and charges, approaching from behind where they cannot see you, then take their position by the bridge. Listen to the engines: they leave them running so they won't freeze."
-   },
-   "hora": "atardecer",
-   "clima": "viento",
-   "capitulo": {
-    "es": "Capítulo 4",
-    "en": "Chapter 4"
-   },
-   "narracion_inicio": {
-    "es": "El viento barre la carretera y levanta remolinos de nieve que pican en la cara. Entre los árboles se oye el ronroneo irregular de los motores de gasolina de los T-26: los tanquistas soviéticos los dejan en marcha para que no se congelen, y eso los delata a un kilómetro.\nEs el seis de enero de mil novecientos cuarenta. Los finlandeses atacan a la vez todos los trozos de la columna de Raate.\nRautio abre una caja de madera llena de paja. Dentro tintinean botellas con un líquido oscuro y dos cerillas de tormenta atadas al cuello. «Alcohol, alquitrán y gasolina. Las hacen en la fábrica de licores del Estado. Los de Helsinki dicen que son un cóctel para el señor Mólotov.»\nNadie se ríe. Todos saben lo que hay que hacer: acercarse por detrás, donde el carro no ve, y romper la botella sobre la rejilla del motor.\nEn la radio, Saara habla despacio. «Kivelä, tres carros junto al puente de Purasjoki. Detrás de ellos hay infantería. Cuidado con los cañones de los costados.»\nKivelä mete dos botellas en el morral. «Halme, tú conmigo. Rautio, que no asome ni una cabeza mientras corremos.»",
-    "en": "The wind sweeps the road and whips up eddies of snow that sting the face. Between the trees comes the uneven purr of the T-26s' petrol engines: the Soviet crews leave them running so they won't freeze, and that gives them away a kilometre off.\nIt is the sixth of January, nineteen forty. The Finns attack every piece of the Raate column at once.\nRautio opens a wooden crate full of straw. Inside, bottles of a dark liquid clink, two storm matches tied to each neck. “Alcohol, tar and petrol. The State liquor factory makes them. The Helsinki lot say they're a cocktail for Mister Molotov.”\nNobody laughs. They all know what has to be done: get in from behind, where the tank is blind, and smash the bottle on the engine grille.\nOn the radio Saara speaks slowly. “Kivelä, three tanks by the Purasjoki bridge. Infantry behind them. Watch out for the guns on the flanks.”\nKivelä puts two bottles in his pack. “Halme, with me. Rautio, don't let a single head show while we run.”"
-   },
-   "narracion_fin": {
-    "es": "Los carros arden en la carretera como faroles. Las tripulaciones salen por las escotillas y se rinden con los brazos en alto, ennegrecidos de humo. Rautio les tira un capote para que no se hielen.\nEn los días siguientes, la 44.ª División deja en el bosque casi todo lo que traía: cañones, camiones, caballos, carros. Muchos de sus hombres no volverán nunca a casa.\nHalme escribe en su cuaderno y luego tacha lo escrito. «No sé cómo contar esto, cabo.»",
-    "en": "The tanks burn on the road like lanterns. Their crews climb out of the hatches and surrender with their hands up, blackened with smoke. Rautio throws them a greatcoat so they won't freeze.\nIn the days that follow, the 44th Division leaves almost everything it brought in the forest: guns, lorries, horses, tanks. Many of its men will never go home.\nHalme writes in his notebook and then crosses it out. “I don't know how to tell this, Corporal.”"
-   }
+  "descripcion": {
+    "es": "Invierno de 1939 a 1940. Una patrulla de esquiadores finlandeses en los bosques de Suomussalmi, la carretera de Raate, Kollaa y la línea Mannerheim y Taipale: pocos contra muchos, el frío como enemigo de todos y una paz amarga en marzo.",
+    "en": "Winter 1939 to 1940. A patrol of Finnish ski troops in the forests of Suomussalmi, on the Raate road, at Kollaa and on the Mannerheim Line and at Taipale: few against many, the cold an enemy to everyone, and a bitter peace in March.",
+    "zh": "1939年冬到1940年。一支芬兰滑雪巡逻队在苏奥穆萨尔米森林、拉特公路、科拉、曼纳海姆防线和泰帕莱：以少敌多，严寒是所有人的敌人，三月迎来苦涩的和平。"
   },
-  {
-   "formato": 1,
-   "id": "invierno_finlandia_5",
-   "nombre": {
-    "es": "Kollaa aguanta",
-    "en": "Kollaa Holds"
-   },
-   "plantilla": "defensa",
-   "mapa": "guerra_de_invierno_kollaa",
-   "ficha_mapa": {
-    "formato": 1,
-    "generador": 1,
-    "id": "guerra_de_invierno_kollaa",
-    "orden": 323,
-    "nombre": "Kollaa",
-    "descripcion": "Diciembre de 1939 a marzo de 1940. Un río helado, una línea de trincheras en el bosque y una consigna: Kollaa aguanta.",
-    "guerra": "segunda_guerra",
-    "historico": true,
-    "bioma": "campo",
-    "paisaje": "nieve",
-    "tamano": 1200,
-    "semilla": 2512,
-    "relieve": 0.3,
-    "num_banderas": 5,
-    "num_pueblos": 2,
-    "vegetacion": 0.85,
-    "aviacion": true,
-    "armada": false,
-    "blindados": true,
-    "nombres_banderas": [
-     "Loimola",
-     "La vía del tren",
-     "La colina del Molino",
-     "El río Kollaa",
-     "Kollaa"
-    ],
-    "orden_banderas": true,
-    "equipos": {
-     "A": {
-      "nombre": "Unión Soviética (1939)",
-      "nacion": "urss_1939"
-     },
-     "B": {
-      "nombre": "Finlandia",
-      "nacion": "finlandia"
-     }
-    },
-    "nombres_pueblos": [
-     "Kollaa",
-     "Loimola"
-    ]
-   },
-   "equipo_jugador": "B",
-   "dificultad": "dificil",
-   "bots": {
-    "B": 12,
-    "A": 18
-   },
-   "tickets": {
-    "B": 112,
-    "A": 150
-   },
-   "tiempo_limite": 0,
-   "objetivos": [
+  "personajes": [
     {
-     "tipo": "defender",
-     "bandera": 4,
-     "segundos": 120
-    },
-    {
-     "tipo": "proteger",
-     "bandera": 4,
-     "segundos": 150,
-     "vida": 900,
-     "clase_objetivo": "deposito",
-     "nombre_objetivo": "Nuestro depósito de munición"
-    },
-    {
-     "tipo": "eliminar",
-     "cantidad": 12
-    }
-   ],
-   "semilla": 3105,
-   "briefing": {
-    "es": "Febrero de 1940, río Kollaa. Aguanta la posición junto a la vía del tren bajo la ventisca, protege el depósito de munición del batallón y abate a los atacantes. La munición escasea: dispara solo cuando estés seguro.",
-    "en": "February 1940, the Kollaa river. Hold the position by the railway in the blizzard, protect the battalion's ammunition dump and cut down the attackers. Ammunition is short: fire only when you are sure."
-   },
-   "hora": "dia",
-   "clima": "tormenta",
-   "capitulo": {
-    "es": "Capítulo 5",
-    "en": "Chapter 5"
-   },
-   "narracion_inicio": {
-    "es": "La ventisca golpea las paredes de troncos del refugio como un puño. Entre ráfaga y ráfaga se oye el silbido de los obuses soviéticos y el golpe sordo de la nieve que salta por los aires.\nEs febrero de mil novecientos cuarenta. La patrulla ha sido enviada al sur, al río Kollaa, al norte del lago Ladoga, donde la 12.ª División finlandesa lleva dos meses sin ceder ni un metro. En todo el país circula ya una frase: «Kollaa aguanta».\nRautio pasa el dedo por el borde de una caja de munición casi vacía. «Tenemos más frase que balas.»\nSaara Nieminen ha llegado con el último trineo de suministros. Ahora atiende la centralita del batallón en un refugio a cien metros, con el auricular pegado a la oreja. «Kivelä, vienen otra vez por la vía del tren. Con carros detrás. Proteged el depósito de munición: si cae, la línea se queda sin nada.»\nHalme carga el tambor del Suomi bala a bala con los guantes quitados. «¿Cuántas veces han atacado ya aquí?»\n«Las suficientes para saber que volverán mañana», dice Kivelä. «Por eso hoy hay que aguantar.»",
-    "en": "The blizzard pounds the log walls of the dugout like a fist. Between gusts comes the whistle of Soviet shells and the dull thump of snow flung into the air.\nIt is February, nineteen forty. The patrol has been sent south, to the Kollaa river, north of Lake Ladoga, where the Finnish 12th Division has not given up a single metre in two months. A phrase is already spreading through the whole country: «Kollaa holds».\nRautio runs a finger along the edge of an almost empty ammunition box. “We've more slogan than bullets.”\nSaara Nieminen arrived with the last supply sledge. Now she works the battalion switchboard in a dugout a hundred metres away, the earpiece pressed to her ear. “Kivelä, they're coming again along the railway. With tanks behind. Protect the ammunition dump: if it goes, the line has nothing left.”\nHalme loads the Suomi's drum round by round with his gloves off. “How many times have they attacked here already?”\n“Enough to know they'll be back tomorrow,” says Kivelä. “That's why today we have to hold.”"
-   },
-   "narracion_fin": {
-    "es": "El ataque se deshace en la nieve delante de las trincheras. La ventisca tapa enseguida las huellas y los cuerpos, como si quisiera esconder lo que ha pasado.\nEn la centralita, Saara transmite el parte con la voz cansada: posiciones mantenidas, munición escasa, muchos heridos por congelación. Al otro lado del hilo, alguien le contesta que en el istmo las cosas van mucho peor.\nKivelä se frota las manos sobre la estufa. «Nos mandan a Summa.»",
-    "en": "The attack breaks up in the snow in front of the trenches. The blizzard soon covers the tracks and the bodies, as if it wanted to hide what happened.\nAt the switchboard, Saara sends the report in a tired voice: positions held, ammunition short, many frostbite casualties. At the other end of the line someone tells her that on the Isthmus things are far worse.\nKivelä rubs his hands over the stove. “They're sending us to Summa.”"
-   }
-  },
-  {
-   "formato": 1,
-   "id": "invierno_finlandia_6",
-   "nombre": {
-    "es": "La línea se dobla",
-    "en": "The Line Bends"
-   },
-   "plantilla": "supervivencia",
-   "mapa": "guerra_de_invierno_summa",
-   "ficha_mapa": {
-    "formato": 1,
-    "generador": 1,
-    "id": "guerra_de_invierno_summa",
-    "orden": 322,
-    "nombre": "Summa, la línea Mannerheim",
-    "descripcion": "Febrero de 1940. Fortines de hormigón, alambradas y piedras contracarro en el istmo de Carelia: la gran ofensiva soviética con carros T-28 y artillería sin descanso.",
-    "guerra": "segunda_guerra",
-    "historico": true,
-    "bioma": "campo",
-    "paisaje": "nieve",
-    "tamano": 1400,
-    "semilla": 1202,
-    "relieve": 0.2,
-    "num_banderas": 6,
-    "num_pueblos": 2,
-    "vegetacion": 0.6,
-    "aviacion": true,
-    "armada": false,
-    "blindados": true,
-    "nombres_banderas": [
-     "Bobochino",
-     "El pantano de Munasuo",
-     "El fortín Poppius",
-     "El fortín Millionaire",
-     "Lähde",
-     "Summa"
-    ],
-    "orden_banderas": true,
-    "equipos": {
-     "A": {
-      "nombre": "Unión Soviética (1939)",
-      "nacion": "urss_1939",
-      "vehiculos": {
-       "tanque": "t28"
+      "id": "kivela",
+      "nombre": "Cabo Aarne Kivelä",
+      "descripcion": {
+        "es": "Protagonista. Guarda forestal de Kainuu, jefe de una patrulla de esquiadores. Conoce el bosque por el sonido: sabe distinguir un abeto que cruje de frío de una rama pisada.",
+        "en": "Protagonist. A forest ranger from Kainuu who leads a ski patrol. He knows the forest by sound: he can tell a spruce cracking in the frost from a branch under a boot.",
+        "zh": "主角。凯努地区的护林员，滑雪巡逻队队长。他靠声音认识森林：能分辨冻得作响的云杉和被踩断的树枝。"
       }
-     },
-     "B": {
-      "nombre": "Finlandia",
-      "nacion": "finlandia",
-      "vehiculos": {
-       "tanque": "vickers_6t"
+    },
+    {
+      "id": "rautio",
+      "nombre": "Sargento Matti Rautio",
+      "descripcion": {
+        "es": "Veterano de la guerra de 1918, callado y paciente. Lleva la ametralladora Lahti-Saloranta como si fuera parte del cuerpo.",
+        "en": "A veteran of the 1918 war, quiet and patient. He carries the Lahti-Saloranta light machine gun as if it were part of his body.",
+        "zh": "1918年战争的老兵，沉默而有耐心。他端着拉赫蒂-萨洛兰塔轻机枪，仿佛那是身体的一部分。"
       }
-     }
-    },
-    "nombres_pueblos": [
-     "Summa",
-     "Lähde"
-    ]
-   },
-   "equipo_jugador": "B",
-   "dificultad": "dificil",
-   "bots": {
-    "B": 14,
-    "A": 20
-   },
-   "tickets": {
-    "B": 112,
-    "A": 150
-   },
-   "tiempo_limite": 0,
-   "objetivos": [
-    {
-     "tipo": "sobrevivir",
-     "segundos": 240
     },
     {
-     "tipo": "eliminar",
-     "cantidad": 20
+      "id": "halme",
+      "nombre": "Soldado Eino Halme",
+      "descripcion": {
+        "es": "Estudiante de Helsinki de diecinueve años, el más joven de la patrulla. Lleva la radio y un cuaderno donde apunta todo.",
+        "en": "A nineteen-year-old student from Helsinki, the youngest in the patrol. He carries the radio and a notebook where he writes everything down.",
+        "zh": "赫尔辛基十九岁的学生，队里最年轻。他背着电台和一本什么都记的笔记本。"
+      }
+    },
+    {
+      "id": "nieminen",
+      "nombre": "Saara Nieminen",
+      "descripcion": {
+        "es": "Voluntaria de la Lotta Svärd. Atiende la centralita telefónica del batallón y la cocina de campaña; su voz al teléfono es la que les dice adónde ir.",
+        "en": "A Lotta Svärd volunteer. She runs the battalion switchboard and the field kitchen; her voice on the telephone tells them where to go.",
+        "zh": "洛塔·斯韦德组织的志愿者。她守着营部电话总机和野战厨房；电话里她的声音告诉他们该往哪里去。"
+      }
+    },
+    {
+      "id": "volkov",
+      "nombre": "Grigori Vólkov",
+      "descripcion": {
+        "es": "Soldado de la 44.ª División soviética, un campesino ucraniano movilizado con ropa de verano para una guerra de invierno. Su camino se cruza con el de la patrulla.",
+        "en": "A soldier of the Soviet 44th Division, a Ukrainian farmer called up in summer clothing for a winter war. His path crosses the patrol's.",
+        "zh": "苏联第44师士兵，乌克兰农民，穿着夏装被征召来打冬季战争。他的路和巡逻队交叉。"
+      }
     }
-   ],
-   "semilla": 3106,
-   "briefing": {
-    "es": "11 de febrero de 1940, Summa, en la línea Mannerheim. Bajo un bombardeo continuo, aguanta las oleadas de infantería y carros soviéticos el tiempo necesario para evacuar a los heridos. Abate a muchos atacantes y no abandones la posición antes de tiempo.",
-    "en": "11 February 1940, Summa, on the Mannerheim Line. Under constant bombardment, hold off the waves of Soviet infantry and tanks long enough to evacuate the wounded. Cut down many attackers and do not abandon the position too soon."
-   },
-   "hora": "dia",
-   "clima": "niebla",
-   "capitulo": {
-    "es": "Capítulo 6",
-    "en": "Chapter 6"
-   },
-   "narracion_inicio": {
-    "es": "La artillería no para. Lleva días sin parar. El suelo tiembla bajo los pies, la tierra helada cae del techo del fortín a cada golpe y el aire huele a pólvora y a hormigón molido. Entre el humo y la niebla, el bosque de Summa ya no es un bosque: es un campo de tocones astillados.\nEs el once de febrero de mil novecientos cuarenta. El Ejército Rojo ha aprendido de sus errores. Ya no avanza en columnas por las carreteras: ataca con artillería masiva, con carros T-28 cargados de blindaje extra y con infantería que sigue de cerca a los carros. Esta mañana, los fortines de Lähde, el Poppius y el Millionaire, están a punto de caer.\nRautio tiene una venda en la cabeza y sigue detrás de la ametralladora. «Esta vez no son los mismos. Saben lo que hacen.»\nLa línea de teléfono con Saara se corta y vuelve, se corta y vuelve. «Kivelä... la orden es aguantar hasta que salgan los heridos... luego, repliegue a la línea intermedia...»\nKivelä mira a sus hombres, grises de polvo y de cansancio. «Ya lo habéis oído. Aguantamos, y después salimos todos juntos. Nadie se queda atrás.»",
-    "en": "The artillery does not stop. It has not stopped for days. The ground shakes underfoot, frozen earth falls from the pillbox roof with every blow, and the air smells of gunpowder and crushed concrete. Through the smoke and fog, the forest at Summa is no longer a forest: it is a field of splintered stumps.\nIt is the eleventh of February, nineteen forty. The Red Army has learned from its mistakes. It no longer advances in columns along the roads: it attacks with massed artillery, with T-28 tanks loaded with extra armour and with infantry following close behind the tanks. This morning, the Lähde pillboxes, Poppius and Millionaire, are about to fall.\nRautio has a bandage round his head and is still behind the machine gun. “They're not the same this time. They know what they're doing.”\nThe telephone line to Saara cuts out and returns, cuts out and returns. “Kivelä... the order is to hold until the wounded are out... then fall back to the intermediate line...”\nKivelä looks at his men, grey with dust and exhaustion. “You heard. We hold, and then we all leave together. Nobody stays behind.”"
-   },
-   "narracion_fin": {
-    "es": "Al anochecer salen del fortín cargando con los heridos en trineos. Rautio cojea, pero no suelta la Lahti-Saloranta. Detrás de ellos, la línea Mannerheim se ha roto en Lähde, y los soviéticos, agotados también, tardan en avanzar.\nEn el refugio de retaguardia los espera Saara, con la cara negra de humo y la centralita a cuestas. Los cuenta uno a uno en voz baja. No están todos.\nFaltan cuatro semanas para la paz. Ninguno de ellos lo sabe todavía.",
-    "en": "At nightfall they leave the pillbox, hauling the wounded on sledges. Rautio is limping, but he will not let go of the Lahti-Saloranta. Behind them, the Mannerheim Line has broken at Lähde, and the Soviets, exhausted too, are slow to advance.\nIn the rear dugout Saara is waiting for them, her face black with smoke and the switchboard on her back. She counts them one by one under her breath. Not all of them are there.\nIt is four weeks until peace. None of them knows it yet."
-   }
+  ],
+  "prologo": {
+    "es": "Escucha. El bosque de Kainuu no está en silencio: la nieve cae de una rama con un golpe blando, un abeto restalla de frío como un disparo, y a lo lejos ladra un perro en una granja vacía. Es el treinta de noviembre de mil novecientos treinta y nueve. Esta mañana, los aviones soviéticos han bombardeado Helsinki y el Ejército Rojo ha cruzado la frontera por todas partes.\nAarne Kivelä engrasa los esquís junto a la estufa del cuartel. El sebo chisporrotea. En la radio, una voz serena pide a la población de la frontera que deje sus casas.\nEl sargento Matti Rautio entra sacudiéndose la nieve del gorro. «Nos mandan al este. A Suomussalmi. Dicen que viene una división entera por la carretera de Juntusranta.»\n«¿Una división?», pregunta Eino Halme, el estudiante, con el cuaderno abierto. «¿Y cuántos somos nosotros?»\nRautio se encoge de hombros. «Los que somos. Ellos traen carros y cañones. Nosotros traemos el bosque.»\nPor el teléfono de campaña llega la voz de Saara Nieminen, la lotta de la centralita, entre chasquidos. «Cabo Kivelä, el camión sale a las cuatro. Llevad ropa blanca. Y volved todos, que la sopa no se hace sola.»\nKivelä cuelga y mira por la ventana helada. Al otro lado de la frontera, otros muchachos, igual de jóvenes, también hacen el petate sin saber adónde van. El termómetro marca veinte bajo cero. Lo peor del invierno todavía no ha llegado.",
+    "en": "Listen. The Kainuu forest is not silent: snow drops from a branch with a soft thud, a spruce cracks in the frost like a gunshot, and far away a dog barks at an empty farm. It is the thirtieth of November, nineteen thirty-nine. This morning Soviet aircraft bombed Helsinki and the Red Army crossed the border everywhere.\nAarne Kivelä waxes his skis beside the barracks stove. The tallow sizzles. On the radio a calm voice asks the people of the border to leave their homes.\nSergeant Matti Rautio comes in, shaking snow from his cap. “They're sending us east. To Suomussalmi. They say a whole division is coming down the Juntusranta road.”\n“A division?” asks Eino Halme, the student, his notebook open. “And how many are we?”\nRautio shrugs. “As many as we are. They bring tanks and guns. We bring the forest.”\nOver the field telephone, through the clicks, comes the voice of Saara Nieminen, the lotta on the switchboard. “Corporal Kivelä, the lorry leaves at four. Take your white smocks. And all of you come back, the soup doesn't make itself.”\nKivelä hangs up and looks through the frosted window. On the other side of the border, other boys just as young are packing their kit without knowing where they are going. The thermometer reads twenty below. The worst of the winter has not come yet.",
+    "zh": "听。凯努的森林并非寂静：雪从树枝上落下，发出柔软的闷响；云杉冻得噼啪开裂，像一声枪响；远处，一只狗在空农舍前吠叫。这是1939年11月30日。今天早晨，苏联飞机轰炸了赫尔辛基，红军从各处越过了边境。\n阿尔内·基韦莱在营房炉子旁给滑雪板上油。油脂吱吱作响。收音机里，一个平静的声音请边境居民离开家园。\n马蒂·劳蒂奥中士走进来，抖掉帽子上的雪。“他们把我们派往东边。苏奥穆萨尔米。说有一个整师正沿容图斯兰塔公路开来。”\n“一个师？”学生埃伊诺·哈尔梅翻开笔记本问，“那我们有多少人？”\n劳蒂奥耸耸肩。“有多少算多少。他们带来坦克和大炮。我们带来森林。”\n野战电话里，伴着咔哒声传来总机洛塔萨拉·涅米宁的声音。“基韦莱下士，卡车四点出发。带上白衣。还有，全都回来，汤可不会自己煮好。”\n基韦莱挂上电话，望着结冰的窗户。边境另一边，其他同样年轻的伙子也在打背包，不知道要去哪里。温度计指着零下二十度。冬天最糟的时候还没到。"
   },
-  {
-   "formato": 1,
-   "id": "invierno_finlandia_7",
-   "nombre": {
-    "es": "Hasta las once",
-    "en": "Until Eleven"
-   },
-   "plantilla": "francotirador",
-   "mapa": "guerra_de_invierno_taipale",
-   "ficha_mapa": {
-    "formato": 1,
-    "generador": 1,
-    "id": "guerra_de_invierno_taipale",
-    "orden": 324,
-    "nombre": "Taipale",
-    "descripcion": "Diciembre de 1939 a marzo de 1940. La orilla del lago Ladoga y el río Taipale: los soviéticos cruzan el hielo bajo el fuego de las baterías costeras finlandesas.",
-    "guerra": "segunda_guerra",
-    "historico": true,
-    "bioma": "campo",
-    "paisaje": "nieve",
-    "tamano": 1300,
-    "semilla": 1940,
-    "relieve": 0.45,
-    "num_banderas": 6,
-    "num_pueblos": 2,
-    "vegetacion": 0.55,
-    "aviacion": true,
-    "armada": false,
-    "blindados": true,
-    "nombres_banderas": [
-     "Volossula",
-     "El hielo del río",
-     "Koukkuniemi",
-     "Terenttilä",
-     "Kirvesmäki",
-     "Taipale"
-    ],
-    "orden_banderas": true,
-    "equipos": {
-     "A": {
-      "nombre": "Unión Soviética (1939)",
-      "nacion": "urss_1939"
-     },
-     "B": {
-      "nombre": "Finlandia",
-      "nacion": "finlandia"
-     }
-    },
-    "nombres_pueblos": [
-     "Taipale",
-     "Terenttilä"
-    ]
-   },
-   "equipo_jugador": "B",
-   "dificultad": "dificil",
-   "bots": {
-    "B": 12,
-    "A": 18
-   },
-   "tickets": {
-    "B": 112,
-    "A": 150
-   },
-   "tiempo_limite": 0,
-   "objetivos": [
+  "epilogo": {
+    "es": "El trece de marzo de mil novecientos cuarenta, a las once de la mañana, el frente se queda callado. Primero nadie se lo cree. Luego alguien dispara una última ráfaga al aire, y después solo se oye el viento en los abetos y el goteo de la nieve que empieza a ablandarse.\nEn el refugio, Saara Nieminen lee el comunicado en voz baja. Finlandia sigue siendo libre, pero entrega Carelia, Viipuri, las orillas del Ladoga. Más de cuatrocientas mil personas tendrán que dejar sus casas antes de que acabe el mes.\nEino Halme cierra el cuaderno. «He apuntado los nombres de todos los que hemos perdido. No me caben en una página.»\nMatti Rautio se quita el gorro. «Pues usa dos. Y que alguien los lea algún día.»\nAarne Kivelä sale a la nieve. Al otro lado de la línea, unos soldados soviéticos también han salido de sus trincheras y miran hacia aquí, quietos. Nadie levanta el arma. Uno de ellos se parece a Grigori Vólkov, aquel prisionero de Raate que lloraba de frío y de alivio delante de una sopa caliente. Kivelä no sabe si está vivo.\nMurieron unos veinticinco mil finlandeses y más de cien mil soldados soviéticos en tres meses y medio de invierno. Las cifras no hacen ruido. Lo que hace ruido es el silencio de esta mañana.\nKivelä se ajusta los esquís y empieza el camino de vuelta. Detrás de él, el bosque sigue crujiendo de frío, como si recordara.",
+    "en": "On the thirteenth of March, nineteen forty, at eleven in the morning, the front falls silent. At first nobody believes it. Then someone fires one last burst into the air, and after that there is only the wind in the spruces and the drip of snow beginning to soften.\nIn the dugout, Saara Nieminen reads the communiqué quietly. Finland remains free, but it gives up Karelia, Viipuri, the shores of Ladoga. More than four hundred thousand people will have to leave their homes before the month is out.\nEino Halme closes his notebook. “I've written down the names of everyone we lost. They don't fit on one page.”\nMatti Rautio takes off his cap. “Then use two. And let someone read them one day.”\nAarne Kivelä steps out into the snow. Across the line, some Soviet soldiers have also climbed out of their trenches and stand looking this way, motionless. Nobody raises a weapon. One of them looks like Grigori Volkov, the prisoner from Raate who wept with cold and relief over a bowl of hot soup. Kivelä does not know whether he is alive.\nAbout twenty-five thousand Finns and more than a hundred thousand Soviet soldiers died in three and a half months of winter. Numbers make no sound. What makes a sound is this morning's silence.\nKivelä fastens his skis and starts the journey back. Behind him the forest keeps cracking in the cold, as if it remembered.",
+    "zh": "1940年3月13日上午十一点，前线安静下来。起初没人相信。后来有人朝空中打了最后一梭子，再往后，只听见风穿过云杉和雪开始融化的滴水声。\n掩体里，萨拉·涅米宁低声读着公报。芬兰仍是自由国家，但割让了卡累利阿、维普里和拉多加湖岸。四十多万人在月底前不得不离开家园。\n埃伊诺·哈尔梅合上笔记本。“我把我们失去的每个人的名字都记下了。一页写不下。”\n马蒂·劳蒂奥摘下帽子。“那就用两页。总得有一天，有人读到他们。”\n阿尔内·基韦莱走到雪地里。防线另一边，一些苏军士兵也走出战壕，静静地望过来。没有人举枪。其中一个人有点像格里戈里·沃尔科夫——那个在拉特公路投降、捧着一碗热汤又冷又庆幸地哭出来的俘虏。基韦莱不知道他是否还活着。\n三个半月的冬季里，约两万五千名芬兰人和十万余名苏军士兵死去。数字不会发出声音。发出声音的，是今天早晨的寂静。\n基韦莱调好滑雪板，踏上归途。身后，森林仍在严寒中咯吱作响，仿佛在回忆。"
+  },
+  "misiones": [
     {
-     "tipo": "puesto_tirador",
-     "bandera": 2
+      "formato": 1,
+      "id": "invierno_finlandia_1",
+      "nombre": {
+        "es": "Sombras blancas",
+        "en": "White Shadows",
+        "zh": "白色的影子"
+      },
+      "plantilla": "emboscada",
+      "mapa": "guerra_de_invierno_suomussalmi",
+      "ficha_mapa": {
+        "formato": 1,
+        "generador": 1,
+        "id": "guerra_de_invierno_suomussalmi",
+        "orden": 320,
+        "nombre": "Suomussalmi",
+        "descripcion": "Diciembre de 1939. Bosque cerrado, lagos helados y cuarenta grados bajo cero: la 163.ª División soviética, cercada por esquiadores finlandeses.",
+        "guerra": "segunda_guerra",
+        "historico": true,
+        "bioma": "campo",
+        "paisaje": "nieve",
+        "tamano": 1300,
+        "semilla": 3911,
+        "relieve": 0.35,
+        "num_banderas": 6,
+        "num_pueblos": 2,
+        "vegetacion": 0.9,
+        "aviacion": true,
+        "armada": false,
+        "blindados": true,
+        "nombres_banderas": [
+          "Juntusranta",
+          "El lago Kiantajärvi",
+          "Hulkonniemi",
+          "El estrecho de Haukila",
+          "Suomussalmi",
+          "Hyrynsalmi"
+        ],
+        "orden_banderas": true,
+        "equipos": {
+          "A": {
+            "nombre": "Unión Soviética (1939)",
+            "nacion": "urss_1939"
+          },
+          "B": {
+            "nombre": "Finlandia",
+            "nacion": "finlandia"
+          }
+        },
+        "nombres_pueblos": [
+          "Suomussalmi",
+          "Hulkonniemi"
+        ]
+      },
+      "equipo_jugador": "B",
+      "dificultad": "facil",
+      "bots": {
+        "B": 7,
+        "A": 5
+      },
+      "tickets": {
+        "B": 210,
+        "A": 150
+      },
+      "tiempo_limite": 0,
+      "objetivos": [
+        {
+          "tipo": "llegar",
+          "bandera": 2,
+          "radio": 30
+        },
+        {
+          "tipo": "eliminar",
+          "cantidad": 6
+        },
+        {
+          "tipo": "sobrevivir",
+          "segundos": 90
+        }
+      ],
+      "semilla": 3101,
+      "hora": "noche",
+      "clima": "despejado",
+      "clase_recomendada": "apoyo",
+      "briefing": {
+        "es": "Mediados de diciembre de 1939, junto al lago Kiantajärvi. Espera de noche junto al camino a que pase la columna soviética de abastecimiento, abre fuego por sorpresa sobre la cola y aguanta su reacción. Escucha los motores y los caballos para saber por dónde llegan.",
+        "en": "Mid-December 1939, beside Lake Kiantajärvi. Wait by the road at night for the Soviet supply column to pass, open fire by surprise on its tail and hold off its reaction. Listen to the engines and the horses to know where they are coming from.",
+        "zh": "1939年12月中旬，基安塔耶尔维湖旁。夜间在路旁等待苏军补给纵队通过，突然向队尾开火，并顶住其反应。听发动机和马匹的声音判断他们从哪来。"
+      },
+      "capitulo": {
+        "es": "Capítulo 1",
+        "en": "Chapter 1",
+        "zh": "第1章"
+      },
+      "narracion_inicio": {
+        "es": "El hielo del lago Kiantajärvi canta bajo la luna: un silbido largo que corre de orilla a orilla cuando el frío lo tensa. Los esquís susurran sobre la nieve polvo. Nadie habla.\nEs mediados de diciembre de mil novecientos treinta y nueve. La 163.ª División soviética ha llegado a Suomussalmi y se ha encontrado el pueblo en cenizas: los propios vecinos lo quemaron antes de irse, para que el enemigo no tuviera dónde refugiarse.\nKivelä levanta el bastón y la patrulla se detiene. Desde el camino llega el ruido de una columna: motores que tosen, caballos que resoplan, ruedas que chirrían en la nieve helada, y voces que piden fuego para un cigarrillo.\nRautio se tumba detrás de un tronco y despliega el bípode de la Lahti-Saloranta sin hacer ruido. Eino Halme susurra en la radio. «Aquí Sombra. Columna a la vista. Esperamos su orden.»\nLa voz de Saara Nieminen suena muy cerca en el auricular, como si estuviera allí. «Sombra, el batallón dice que los dejéis pasar hasta la curva. Golpead a la cola, aguantad lo justo y volved al bosque.»\nKivelä comprueba el tambor del Suomi con los dedos entumecidos. «Esperad a mi disparo. Ni uno antes.»",
+        "en": "The ice on Lake Kiantajärvi sings under the moon: a long whistle that runs from shore to shore as the cold pulls it tight. Skis whisper over the powder snow. Nobody speaks.\nIt is the middle of December, nineteen thirty-nine. The Soviet 163rd Division has reached Suomussalmi and found the village in ashes: its own people burned it before leaving, so the enemy would have nowhere to shelter.\nKivelä raises his pole and the patrol halts. From the road comes the noise of a column: coughing engines, snorting horses, wheels squealing on the frozen snow, and voices asking for a light.\nRautio drops behind a log and unfolds the bipod of the Lahti-Saloranta without a sound. Eino Halme whispers into the radio. “This is Shadow. Column in sight. Awaiting your order.”\nSaara Nieminen's voice sounds very close in the earpiece, as if she were there. “Shadow, battalion says let them pass as far as the bend. Hit the tail, hold just long enough and get back into the forest.”\nKivelä checks the Suomi's drum with numb fingers. “Wait for my shot. Not one before.”",
+        "zh": "基安塔耶尔维湖的冰在月光下歌唱：一声长长的呼啸，随严寒收紧冰面，从一岸传到另一岸。滑雪板在粉雪上沙沙作响。没有人说话。\n这是1939年12月中旬。苏联第163师已抵达苏奥穆萨尔米，却发现村庄只剩灰烬：居民在撤离前自己烧了村子，不让敌人有藏身之处。\n基韦莱抬起手杖，巡逻队停下。公路方向传来纵队的声音：咳嗽般的发动机、喷着鼻息的马、在冻雪上吱嘎作响的车轮，还有借火点烟的说话声。\n劳蒂奥趴在一根树干后，无声地展开拉赫蒂-萨洛兰塔的两脚架。埃伊诺·哈尔梅对着电台低语：“这里是‘影子’。发现纵队。等候命令。”\n耳机里，萨拉·涅米宁的声音近得像就在身边：“影子，营部说放他们过去，到弯道再打。打队尾，撑到合适就回森林。”\n基韦莱用冻僵的手指检查索米的弹鼓。“等我开枪。之前一枪也不许放。”"
+      },
+      "narracion_fin": {
+        "es": "El bosque se traga los últimos disparos. En el camino quedan carros volcados, caballos sueltos y hombres que llaman a gritos a sus compañeros en una lengua que Kivelä no entiende, pero cuyo miedo sí.\nLa patrulla se desliza entre los árboles hacia el campamento. Halme tiembla, y no es solo de frío. «Eran como nosotros, cabo. Algunos ni llevaban guantes.»\nKivelä no contesta enseguida. «Lo sé. Por eso mañana tenemos que acabar con esto cuanto antes.»",
+        "en": "The forest swallows the last shots. On the road lie overturned carts, loose horses and men calling for their comrades in a language Kivelä does not understand, though he understands their fear.\nThe patrol slides between the trees back towards camp. Halme is shaking, and not only from the cold. “They were like us, Corporal. Some of them didn't even have gloves.”\nKivelä does not answer at once. “I know. That's why tomorrow we have to end this as quickly as we can.”",
+        "zh": "森林吞掉最后几枪。公路上留下翻倒的车、跑散的马，还有人用基韦莱听不懂的语言大声呼喊同伴——但他听得懂那种恐惧。\n巡逻队穿过树林回营地。哈尔梅在发抖，不只是因为冷。“他们和我们一样，下士。有些人连手套都没有。”\n基韦莱没有立刻回答。“我知道。所以明天我们得尽快结束这一切。”"
+      }
     },
     {
-     "tipo": "contener",
-     "bandera": 2,
-     "cantidad": 12,
-     "oleada": 3,
-     "cada": 25,
-     "segundos": 420
+      "formato": 1,
+      "id": "invierno_finlandia_2",
+      "nombre": {
+        "es": "El motti",
+        "en": "The Motti",
+        "zh": "莫蒂"
+      },
+      "plantilla": "asalto",
+      "mapa": "guerra_de_invierno_suomussalmi",
+      "ficha_mapa": {
+        "formato": 1,
+        "generador": 1,
+        "id": "guerra_de_invierno_suomussalmi",
+        "orden": 320,
+        "nombre": "Suomussalmi",
+        "descripcion": "Diciembre de 1939. Bosque cerrado, lagos helados y cuarenta grados bajo cero: la 163.ª División soviética, cercada por esquiadores finlandeses.",
+        "guerra": "segunda_guerra",
+        "historico": true,
+        "bioma": "campo",
+        "paisaje": "nieve",
+        "tamano": 1300,
+        "semilla": 3911,
+        "relieve": 0.35,
+        "num_banderas": 6,
+        "num_pueblos": 2,
+        "vegetacion": 0.9,
+        "aviacion": true,
+        "armada": false,
+        "blindados": true,
+        "nombres_banderas": [
+          "Juntusranta",
+          "El lago Kiantajärvi",
+          "Hulkonniemi",
+          "El estrecho de Haukila",
+          "Suomussalmi",
+          "Hyrynsalmi"
+        ],
+        "orden_banderas": true,
+        "equipos": {
+          "A": {
+            "nombre": "Unión Soviética (1939)",
+            "nacion": "urss_1939"
+          },
+          "B": {
+            "nombre": "Finlandia",
+            "nacion": "finlandia"
+          }
+        },
+        "nombres_pueblos": [
+          "Suomussalmi",
+          "Hulkonniemi"
+        ]
+      },
+      "equipo_jugador": "B",
+      "dificultad": "normal",
+      "bots": {
+        "B": 9,
+        "A": 10
+      },
+      "tickets": {
+        "B": 150,
+        "A": 150
+      },
+      "tiempo_limite": 0,
+      "objetivos": [
+        {
+          "tipo": "capturar",
+          "bandera": 4
+        },
+        {
+          "tipo": "capturar",
+          "bandera": 3
+        },
+        {
+          "tipo": "capturar",
+          "bandera": 2
+        },
+        {
+          "tipo": "defender",
+          "bandera": 2,
+          "segundos": 90
+        }
+      ],
+      "semilla": 3102,
+      "briefing": {
+        "es": "Finales de diciembre de 1939. La 163.ª División soviética está cercada en varios «motti» en torno a Suomussalmi. Toma una a una las posiciones del cerco, desde el estrecho de Haukila hasta el pueblo, y aguanta la última contra su intento de romper el cerco.",
+        "en": "Late December 1939. The Soviet 163rd Division is trapped in several «motti» around Suomussalmi. Take the positions of the pocket one by one, from the Haukila narrows to the village, and hold the last one against their attempt to break out.",
+        "zh": "1939年12月底。苏联第163师在苏奥穆萨尔米周围被分割成一个个“莫蒂”。逐一夺取包围圈阵地，从豪基拉窄道打到村庄，并守住最后阵地，顶住他们突围的企图。"
+      },
+      "hora": "dia",
+      "clima": "niebla",
+      "capitulo": {
+        "es": "Capítulo 2",
+        "en": "Chapter 2",
+        "zh": "第2章"
+      },
+      "narracion_inicio": {
+        "es": "Una niebla helada cuelga sobre Hulkonniemi. Huele a leña verde y a gasolina quemada. Desde dentro del cerco llega el golpe sordo de las hachas: los soldados soviéticos cortan árboles para calentarse y hacer refugios.\nEs el veintisiete de diciembre de mil novecientos treinta y nueve. Los finlandeses del coronel Siilasvuo han partido la 163.ª División en pedazos aislados en el bosque. Los soldados los llaman «motti», como las pilas de leña que se dejan en el monte para recogerlas después.\nRautio escupe en la nieve y la saliva cruje antes de tocar el suelo. «Llevan días sin comer caliente. Pero un hombre acorralado pelea el doble.»\nEn el teléfono, Saara Nieminen habla deprisa. «Kivelä, el ataque general empieza ahora. Vuestra compañía va por el estrecho de Haukila hasta el pueblo. Hay nidos de ametralladora en las casas quemadas.»\nEino Halme se ajusta la capucha blanca. «¿Y si se rinden?»\n«Entonces se les da de comer», responde Kivelä. «Como manda la ley y como mandaría tu madre. Vamos.»",
+        "en": "A freezing fog hangs over Hulkonniemi. It smells of green firewood and burnt petrol. From inside the encirclement comes the dull knock of axes: the Soviet soldiers are cutting trees to keep warm and build shelters.\nIt is the twenty-seventh of December, nineteen thirty-nine. Colonel Siilasvuo's Finns have cut the 163rd Division into isolated pieces in the forest. The soldiers call them «motti», like the stacks of firewood left in the woods to be collected later.\nRautio spits into the snow and the spittle crackles before it lands. “They haven't eaten hot food in days. But a cornered man fights twice as hard.”\nOn the telephone, Saara Nieminen speaks fast. “Kivelä, the general attack starts now. Your company goes through the Haukila narrows to the village. There are machine-gun nests in the burnt houses.”\nEino Halme pulls up his white hood. “And if they surrender?”\n“Then we feed them,” says Kivelä. “As the law says, and as your mother would. Let's go.”",
+        "zh": "冰雾笼罩着胡尔孔涅米。空气里有新砍木材和烧过的汽油味。包围圈里传来斧头砍树的闷响：苏军士兵在砍树取暖、搭掩体。\n这是1939年12月27日。西拉斯武奥上校的芬兰部队已把第163师切成森林中一个个孤立的包围圈。士兵们称之为“莫蒂”，就像林子里堆好、日后再来取的劈柴堆。\n劳蒂奥往雪里吐了口唾沫，唾沫落地前就冻得发脆。“他们好几天没吃热食了。可一个人被逼到死角，会打出两倍的狠劲。”\n电话里，萨拉说得很快：“基韦莱，总攻现在开始。你们连经豪基拉窄道打到村子。烧毁的房屋里有机枪巢。”\n埃伊诺·哈尔梅拉紧白色风帽。“要是他们投降呢？”\n“那就给他们饭吃，”基韦莱回答，“法律这么规定，你母亲也会这么做。走。”"
+      },
+      "narracion_fin": {
+        "es": "Al caer la tarde del veintiocho, la carretera de Juntusranta es un río de chatarra, caballos muertos y fuegos que se apagan. Los restos de la 163.ª División huyen por el hielo del lago hacia la frontera.\nLos prisioneros salen de los refugios con las manos en alto y los pies envueltos en trapos. Saara llega en un trineo con un caldero de sopa. Nadie dice nada mientras comen, ni los unos ni los otros.\nPor la radio llega otra noticia: una segunda división, la 44.ª, avanza ya por la carretera de Raate.",
+        "en": "By the evening of the twenty-eighth, the Juntusranta road is a river of scrap, dead horses and dying fires. What is left of the 163rd Division flees across the lake ice towards the border.\nThe prisoners come out of their shelters with their hands up and their feet wrapped in rags. Saara arrives on a sledge with a cauldron of soup. Nobody says anything while they eat, on either side.\nThe radio brings other news: a second division, the 44th, is already advancing along the Raate road.",
+        "zh": "12月28日傍晚，容图斯兰塔公路成了一条废铁、死马和将熄火堆的河。第163师残部越过湖冰逃向边境。\n俘虏从掩体里出来，双手高举，脚上裹着破布。萨拉坐雪橇赶来，带来一锅汤。吃饭时谁都不说话，双方都一样。\n电台又传来消息：第二个师——第44师——已沿拉特公路推进。"
+      }
     },
     {
-     "tipo": "sobrevivir",
-     "segundos": 90
+      "formato": 1,
+      "id": "invierno_finlandia_3",
+      "nombre": {
+        "es": "Cuarenta bajo cero",
+        "en": "Forty Below",
+        "zh": "零下四十度"
+      },
+      "plantilla": "sigilo",
+      "mapa": "guerra_de_invierno_raate",
+      "ficha_mapa": {
+        "formato": 1,
+        "generador": 1,
+        "id": "guerra_de_invierno_raate",
+        "orden": 321,
+        "nombre": "La carretera de Raate",
+        "descripcion": "Enero de 1940. Una carretera estrecha entre bosques y la 44.ª División soviética partida en trozos, los «motti», a lo largo de kilómetros.",
+        "guerra": "segunda_guerra",
+        "historico": true,
+        "bioma": "campo",
+        "paisaje": "nieve",
+        "tamano": 1600,
+        "semilla": 4407,
+        "relieve": 0.25,
+        "num_banderas": 7,
+        "num_pueblos": 1,
+        "vegetacion": 0.95,
+        "aviacion": true,
+        "armada": false,
+        "blindados": true,
+        "nombres_banderas": [
+          "Haukila",
+          "Kokkojärvi",
+          "Kuivasjärvi",
+          "El puente de Purasjoki",
+          "Haukiperä",
+          "Likoharju",
+          "La frontera de Raate"
+        ],
+        "orden_banderas": true,
+        "equipos": {
+          "A": {
+            "nombre": "Finlandia",
+            "nacion": "finlandia"
+          },
+          "B": {
+            "nombre": "Unión Soviética (1939)",
+            "nacion": "urss_1939",
+            "vehiculos": {
+              "tanque": "t26"
+            }
+          }
+        },
+        "nombres_pueblos": [
+          "Raate"
+        ]
+      },
+      "equipo_jugador": "A",
+      "dificultad": "normal",
+      "bots": {
+        "A": 3,
+        "B": 6
+      },
+      "tickets": {
+        "A": 150,
+        "B": 150
+      },
+      "tiempo_limite": 0,
+      "objetivos": [
+        {
+          "tipo": "sigilo",
+          "bandera": 3,
+          "radio": 30
+        },
+        {
+          "tipo": "eliminar_oficial",
+          "bandera": 5,
+          "nombre_objetivo": "el coronel enemigo"
+        },
+        {
+          "tipo": "recoger",
+          "bandera": 5,
+          "nombre_objetivo": "los planos del ataque"
+        },
+        {
+          "tipo": "llegar",
+          "zona": "Base de Finlandia",
+          "radio": 40
+        }
+      ],
+      "semilla": 3103,
+      "sigilo": true,
+      "guardias": true,
+      "alarma": "refuerzos",
+      "refuerzos": 4,
+      "hora": "noche",
+      "clase_recomendada": "comando",
+      "briefing": {
+        "es": "Noche del 4 de enero de 1940, cuarenta grados bajo cero. Entra sin que salte la alarma hasta el puesto de mando soviético de la carretera de Raate, neutraliza al oficial y llévate sus documentos. No dispares si no es imprescindible.",
+        "en": "Night of 4 January 1940, forty degrees below zero. Get into the Soviet command post on the Raate road without raising the alarm, neutralise the officer and take his documents. Do not fire unless you absolutely must.",
+        "zh": "1940年1月4日夜，零下四十度。不触发警报，摸进拉特公路上的苏军指挥所，制服军官并拿走文件。非必要不开枪。"
+      },
+      "clima": "despejado",
+      "capitulo": {
+        "es": "Capítulo 3",
+        "en": "Chapter 3",
+        "zh": "第3章"
+      },
+      "narracion_inicio": {
+        "es": "No hay viento. Esa es la peor señal. El aire está tan quieto que se oye respirar a los compañeros y el chasquido de la escarcha en las pestañas. El termómetro de la tienda marca cuarenta grados bajo cero.\nEs el cuatro de enero de mil novecientos cuarenta. En la carretera de Raate, la 44.ª División soviética está detenida a lo largo de kilómetros: camiones, cañones, caballos y miles de hombres que no pueden avanzar ni volver, porque los finlandeses han cortado la carretera en Kuivasjärvi.\nDesde la carretera llega un sonido que no se olvida: hombres que golpean el suelo con los pies para no congelarse, y el chisporroteo de hogueras pequeñas que no calientan a nadie.\nKivelä se agacha junto a Halme. «Esta noche no se dispara. Entramos hasta el puesto de mando de Haukiperä, nos llevamos los mapas y salimos. Si hay que hacerlo, con el cuchillo.»\nHalme asiente sin poder hablar; tiene la boca entumecida.\nRautio les reparte azúcar y un trago de café de un termo envuelto en lana. «Moved los dedos de los pies cada minuto. El que deje de sentirlos, que lo diga.»",
+        "en": "There is no wind. That is the worst sign. The air is so still you can hear your comrades breathing and the crackle of frost on your eyelashes. The thermometer in the tent reads forty degrees below zero.\nIt is the fourth of January, nineteen forty. On the Raate road the Soviet 44th Division stands stalled for miles: lorries, guns, horses and thousands of men who can go neither forward nor back, because the Finns have cut the road at Kuivasjärvi.\nFrom the road comes a sound you never forget: men stamping their feet so as not to freeze, and the crackle of small fires that warm nobody.\nKivelä crouches beside Halme. “No shooting tonight. We go in as far as the command post at Haukiperä, take the maps and get out. If we must, with the knife.”\nHalme nods without being able to speak; his mouth is numb.\nRautio hands out sugar and a sip of coffee from a flask wrapped in wool. “Move your toes every minute. Anyone who stops feeling them, say so.”",
+        "zh": "没有风。这是最坏的信号。空气静得能听见同伴的呼吸和睫毛上冰霜的咔嚓声。帐篷里的温度计指着零下四十度。\n这是1940年1月4日。拉特公路上，苏联第44师绵延数公里动弹不得：卡车、火炮、马匹和数千人既不能前进也不能后退，因为芬兰人已在库伊瓦斯耶尔维切断了公路。\n公路方向传来一种忘不掉的声音：人们跺脚取暖，以及一堆堆根本暖不了人的小火噼啪作响。\n基韦莱蹲到哈尔梅身边。“今晚不开枪。我们摸到豪基佩雷指挥所，拿走地图就撤。万不得已，用刀。”\n哈尔梅点头，却说不出话；他的嘴已经冻麻了。\n劳蒂奥分给他们糖，又从裹着毛毡的保温瓶里倒了一口咖啡。“每分钟动动脚趾。谁感觉不到了，就说。”"
+      },
+      "narracion_fin": {
+        "es": "Vuelven al amanecer con los mapas bajo el abrigo y un prisionero que se ha entregado solo. Se llama Grigori Vólkov, es de un pueblo de Ucrania y lleva botas de lona. No pide nada: solo mira la estufa.\nSaara le pone un tazón de sopa en las manos. Vólkov llora sin hacer ruido.\nLos mapas muestran dónde están los carros de la división. Kivelä los extiende sobre la mesa. «Mañana vamos a por ellos.»",
+        "en": "They return at dawn with the maps under their coats and a prisoner who gave himself up. His name is Grigori Volkov, he comes from a village in Ukraine and he is wearing canvas boots. He asks for nothing: he just stares at the stove.\nSaara puts a bowl of soup in his hands. Volkov weeps without a sound.\nThe maps show where the division's tanks are. Kivelä spreads them on the table. “Tomorrow we go after them.”",
+        "zh": "黎明时他们回来，地图藏在军大衣里，还带回来一个自己投降的俘虏。他叫格里戈里·沃尔科夫，来自乌克兰一个村子，穿着帆布靴。他什么也不要，只盯着炉子。\n萨拉把一碗汤放到他手里。沃尔科夫无声地哭了。\n地图标出了该师坦克的位置。基韦莱把它们摊在桌上。“明天，我们去收拾它们。”"
+      }
+    },
+    {
+      "formato": 1,
+      "id": "invierno_finlandia_4",
+      "nombre": {
+        "es": "Botellas contra acero",
+        "en": "Bottles Against Steel",
+        "zh": "瓶子对钢铁"
+      },
+      "plantilla": "cazacarros",
+      "mapa": "guerra_de_invierno_raate",
+      "ficha_mapa": {
+        "formato": 1,
+        "generador": 1,
+        "id": "guerra_de_invierno_raate",
+        "orden": 321,
+        "nombre": "La carretera de Raate",
+        "descripcion": "Enero de 1940. Una carretera estrecha entre bosques y la 44.ª División soviética partida en trozos, los «motti», a lo largo de kilómetros.",
+        "guerra": "segunda_guerra",
+        "historico": true,
+        "bioma": "campo",
+        "paisaje": "nieve",
+        "tamano": 1600,
+        "semilla": 4407,
+        "relieve": 0.25,
+        "num_banderas": 7,
+        "num_pueblos": 1,
+        "vegetacion": 0.95,
+        "aviacion": true,
+        "armada": false,
+        "blindados": true,
+        "nombres_banderas": [
+          "Haukila",
+          "Kokkojärvi",
+          "Kuivasjärvi",
+          "El puente de Purasjoki",
+          "Haukiperä",
+          "Likoharju",
+          "La frontera de Raate"
+        ],
+        "orden_banderas": true,
+        "equipos": {
+          "A": {
+            "nombre": "Finlandia",
+            "nacion": "finlandia"
+          },
+          "B": {
+            "nombre": "Unión Soviética (1939)",
+            "nacion": "urss_1939",
+            "vehiculos": {
+              "tanque": "t26"
+            }
+          }
+        },
+        "nombres_pueblos": [
+          "Raate"
+        ]
+      },
+      "equipo_jugador": "A",
+      "dificultad": "normal",
+      "bots": {
+        "A": 10,
+        "B": 12
+      },
+      "tickets": {
+        "A": 150,
+        "B": 150
+      },
+      "tiempo_limite": 0,
+      "objetivos": [
+        {
+          "tipo": "destruir_vehiculos",
+          "cantidad": 3
+        },
+        {
+          "tipo": "capturar",
+          "bandera": 1
+        }
+      ],
+      "semilla": 3104,
+      "briefing": {
+        "es": "6 de enero de 1940, carretera de Raate. Destruye los carros T-26 de la columna soviética con cócteles molotov y cargas, acercándote por detrás donde no te ven, y toma después su posición junto al puente. Escucha los motores: los dejan en marcha para que no se congelen.",
+        "en": "6 January 1940, the Raate road. Destroy the Soviet column's T-26 tanks with Molotov cocktails and charges, approaching from behind where they cannot see you, then take their position by the bridge. Listen to the engines: they leave them running so they won't freeze.",
+        "zh": "1940年1月6日，拉特公路。用莫洛托夫鸡尾酒和炸药包摧毁苏军纵队的T-26坦克，从他们看不见的后方接近，然后夺取桥旁阵地。听发动机声：他们让发动机一直转着，免得冻住。"
+      },
+      "hora": "atardecer",
+      "clima": "viento",
+      "capitulo": {
+        "es": "Capítulo 4",
+        "en": "Chapter 4",
+        "zh": "第4章"
+      },
+      "narracion_inicio": {
+        "es": "El viento barre la carretera y levanta remolinos de nieve que pican en la cara. Entre los árboles se oye el ronroneo irregular de los motores de gasolina de los T-26: los tanquistas soviéticos los dejan en marcha para que no se congelen, y eso los delata a un kilómetro.\nEs el seis de enero de mil novecientos cuarenta. Los finlandeses atacan a la vez todos los trozos de la columna de Raate.\nRautio abre una caja de madera llena de paja. Dentro tintinean botellas con un líquido oscuro y dos cerillas de tormenta atadas al cuello. «Alcohol, alquitrán y gasolina. Las hacen en la fábrica de licores del Estado. Los de Helsinki dicen que son un cóctel para el señor Mólotov.»\nNadie se ríe. Todos saben lo que hay que hacer: acercarse por detrás, donde el carro no ve, y romper la botella sobre la rejilla del motor.\nEn la radio, Saara habla despacio. «Kivelä, tres carros junto al puente de Purasjoki. Detrás de ellos hay infantería. Cuidado con los cañones de los costados.»\nKivelä mete dos botellas en el morral. «Halme, tú conmigo. Rautio, que no asome ni una cabeza mientras corremos.»",
+        "en": "The wind sweeps the road and whips up eddies of snow that sting the face. Between the trees comes the uneven purr of the T-26s' petrol engines: the Soviet crews leave them running so they won't freeze, and that gives them away a kilometre off.\nIt is the sixth of January, nineteen forty. The Finns attack every piece of the Raate column at once.\nRautio opens a wooden crate full of straw. Inside, bottles of a dark liquid clink, two storm matches tied to each neck. “Alcohol, tar and petrol. The State liquor factory makes them. The Helsinki lot say they're a cocktail for Mister Molotov.”\nNobody laughs. They all know what has to be done: get in from behind, where the tank is blind, and smash the bottle on the engine grille.\nOn the radio Saara speaks slowly. “Kivelä, three tanks by the Purasjoki bridge. Infantry behind them. Watch out for the guns on the flanks.”\nKivelä puts two bottles in his pack. “Halme, with me. Rautio, don't let a single head show while we run.”",
+        "zh": "风扫过公路，卷起雪粒打在脸上。树林间能听见T-26汽油发动机不均匀的怠速声：苏军坦克手让它一直转着，免得冻住，这在一公里外就暴露了他们。\n这是1940年1月6日。芬兰人同时对拉特公路纵队的各段发起进攻。\n劳蒂奥打开一个装满干草的木板箱。里面是装着深色液体的瓶子，瓶口绑着两根风暴火柴，叮当作响。“酒精、焦油和汽油。国家酒厂造的。赫尔辛基的人说，这是给莫洛托夫先生的鸡尾酒。”\n没人笑。所有人都知道该怎么做：从后面靠近，那里是坦克的盲区，把瓶子砸在发动机格栅上。\n电台里，萨拉说得很慢：“基韦莱，普拉斯约基桥旁有三辆坦克。后面有步兵。当心侧面的炮。”\n基韦莱往挎包里塞了两瓶。“哈尔梅，你跟我。劳蒂奥，我们跑的时候，一顶帽子也不许露出来。”"
+      },
+      "narracion_fin": {
+        "es": "Los carros arden en la carretera como faroles. Las tripulaciones salen por las escotillas y se rinden con los brazos en alto, ennegrecidos de humo. Rautio les tira un capote para que no se hielen.\nEn los días siguientes, la 44.ª División deja en el bosque casi todo lo que traía: cañones, camiones, caballos, carros. Muchos de sus hombres no volverán nunca a casa.\nHalme escribe en su cuaderno y luego tacha lo escrito. «No sé cómo contar esto, cabo.»",
+        "en": "The tanks burn on the road like lanterns. Their crews climb out of the hatches and surrender with their hands up, blackened with smoke. Rautio throws them a greatcoat so they won't freeze.\nIn the days that follow, the 44th Division leaves almost everything it brought in the forest: guns, lorries, horses, tanks. Many of its men will never go home.\nHalme writes in his notebook and then crosses it out. “I don't know how to tell this, Corporal.”",
+        "zh": "坦克在公路上像灯笼一样燃烧。车组从舱口爬出来，高举双手投降，脸被烟熏黑。劳蒂奥扔给他们一件军大衣，免得冻死。\n接下来几天，第44师几乎把带来的东西全丢在森林里：火炮、卡车、马匹、坦克。许多士兵再也回不了家。\n哈尔梅在笔记本上写，又把写下的划掉。“下士，我不知道该怎么讲这件事。”"
+      }
+    },
+    {
+      "formato": 1,
+      "id": "invierno_finlandia_5",
+      "nombre": {
+        "es": "Kollaa aguanta",
+        "en": "Kollaa Holds",
+        "zh": "科拉坚守"
+      },
+      "plantilla": "defensa",
+      "mapa": "guerra_de_invierno_kollaa",
+      "ficha_mapa": {
+        "formato": 1,
+        "generador": 1,
+        "id": "guerra_de_invierno_kollaa",
+        "orden": 323,
+        "nombre": "Kollaa",
+        "descripcion": "Diciembre de 1939 a marzo de 1940. Un río helado, una línea de trincheras en el bosque y una consigna: Kollaa aguanta.",
+        "guerra": "segunda_guerra",
+        "historico": true,
+        "bioma": "campo",
+        "paisaje": "nieve",
+        "tamano": 1200,
+        "semilla": 2512,
+        "relieve": 0.3,
+        "num_banderas": 5,
+        "num_pueblos": 2,
+        "vegetacion": 0.85,
+        "aviacion": true,
+        "armada": false,
+        "blindados": true,
+        "nombres_banderas": [
+          "Loimola",
+          "La vía del tren",
+          "La colina del Molino",
+          "El río Kollaa",
+          "Kollaa"
+        ],
+        "orden_banderas": true,
+        "equipos": {
+          "A": {
+            "nombre": "Unión Soviética (1939)",
+            "nacion": "urss_1939"
+          },
+          "B": {
+            "nombre": "Finlandia",
+            "nacion": "finlandia"
+          }
+        },
+        "nombres_pueblos": [
+          "Kollaa",
+          "Loimola"
+        ]
+      },
+      "equipo_jugador": "B",
+      "dificultad": "dificil",
+      "bots": {
+        "B": 12,
+        "A": 18
+      },
+      "tickets": {
+        "B": 112,
+        "A": 150
+      },
+      "tiempo_limite": 0,
+      "objetivos": [
+        {
+          "tipo": "defender",
+          "bandera": 4,
+          "segundos": 120
+        },
+        {
+          "tipo": "proteger",
+          "bandera": 4,
+          "segundos": 150,
+          "vida": 900,
+          "clase_objetivo": "deposito",
+          "nombre_objetivo": "Nuestro depósito de munición"
+        },
+        {
+          "tipo": "eliminar",
+          "cantidad": 12
+        }
+      ],
+      "semilla": 3105,
+      "briefing": {
+        "es": "Febrero de 1940, río Kollaa. Aguanta la posición junto a la vía del tren bajo la ventisca, protege el depósito de munición del batallón y abate a los atacantes. La munición escasea: dispara solo cuando estés seguro.",
+        "en": "February 1940, the Kollaa river. Hold the position by the railway in the blizzard, protect the battalion's ammunition dump and cut down the attackers. Ammunition is short: fire only when you are sure.",
+        "zh": "1940年2月，科拉河。在暴风雪中守住铁路旁阵地，保护营弹药库，击退进攻者。弹药短缺：只有确定能命中时才开枪。"
+      },
+      "hora": "dia",
+      "clima": "tormenta",
+      "capitulo": {
+        "es": "Capítulo 5",
+        "en": "Chapter 5",
+        "zh": "第5章"
+      },
+      "narracion_inicio": {
+        "es": "La ventisca golpea las paredes de troncos del refugio como un puño. Entre ráfaga y ráfaga se oye el silbido de los obuses soviéticos y el golpe sordo de la nieve que salta por los aires.\nEs febrero de mil novecientos cuarenta. La patrulla ha sido enviada al sur, al río Kollaa, al norte del lago Ladoga, donde la 12.ª División finlandesa lleva dos meses sin ceder ni un metro. En todo el país circula ya una frase: «Kollaa aguanta».\nRautio pasa el dedo por el borde de una caja de munición casi vacía. «Tenemos más frase que balas.»\nSaara Nieminen ha llegado con el último trineo de suministros. Ahora atiende la centralita del batallón en un refugio a cien metros, con el auricular pegado a la oreja. «Kivelä, vienen otra vez por la vía del tren. Con carros detrás. Proteged el depósito de munición: si cae, la línea se queda sin nada.»\nHalme carga el tambor del Suomi bala a bala con los guantes quitados. «¿Cuántas veces han atacado ya aquí?»\n«Las suficientes para saber que volverán mañana», dice Kivelä. «Por eso hoy hay que aguantar.»",
+        "en": "The blizzard pounds the log walls of the dugout like a fist. Between gusts comes the whistle of Soviet shells and the dull thump of snow flung into the air.\nIt is February, nineteen forty. The patrol has been sent south, to the Kollaa river, north of Lake Ladoga, where the Finnish 12th Division has not given up a single metre in two months. A phrase is already spreading through the whole country: «Kollaa holds».\nRautio runs a finger along the edge of an almost empty ammunition box. “We've more slogan than bullets.”\nSaara Nieminen arrived with the last supply sledge. Now she works the battalion switchboard in a dugout a hundred metres away, the earpiece pressed to her ear. “Kivelä, they're coming again along the railway. With tanks behind. Protect the ammunition dump: if it goes, the line has nothing left.”\nHalme loads the Suomi's drum round by round with his gloves off. “How many times have they attacked here already?”\n“Enough to know they'll be back tomorrow,” says Kivelä. “That's why today we have to hold.”",
+        "zh": "暴风雪像拳头一样砸在掩体的原木墙上。风隙之间，能听见苏军炮弹的呼啸和雪被炸上天的闷响。\n这是1940年2月。巡逻队被派往南面、拉多加湖以北的科拉河，芬兰第12师已在那里两个月寸土未退。全国都在传一句话：“科拉坚守。”\n劳蒂奥用手指划过一只几乎空了的弹药箱边缘。“我们的口号比子弹多。”\n萨拉·涅米宁带着最后一雪橇补给赶到。现在她在百米外的掩体里守营部总机，耳机紧贴耳朵。“基韦莱，他们又沿铁路来了。后面有坦克。守住弹药库：它一丢，整条防线就什么都没有了。”\n哈尔梅脱下手套，一发一发往索米弹鼓里压弹。“他们在这里进攻多少次了？”\n“多到我们知道他们明天还会来，”基韦莱说，“所以今天必须守住。”"
+      },
+      "narracion_fin": {
+        "es": "El ataque se deshace en la nieve delante de las trincheras. La ventisca tapa enseguida las huellas y los cuerpos, como si quisiera esconder lo que ha pasado.\nEn la centralita, Saara transmite el parte con la voz cansada: posiciones mantenidas, munición escasa, muchos heridos por congelación. Al otro lado del hilo, alguien le contesta que en el istmo las cosas van mucho peor.\nKivelä se frota las manos sobre la estufa. «Nos mandan a Summa.»",
+        "en": "The attack breaks up in the snow in front of the trenches. The blizzard soon covers the tracks and the bodies, as if it wanted to hide what happened.\nAt the switchboard, Saara sends the report in a tired voice: positions held, ammunition short, many frostbite casualties. At the other end of the line someone tells her that on the Isthmus things are far worse.\nKivelä rubs his hands over the stove. “They're sending us to Summa.”",
+        "zh": "进攻在战壕前的雪地里瓦解。暴风雪很快盖住足迹和尸体，仿佛想把发生的一切藏起来。\n总机旁，萨拉用疲惫的声音传达战报：阵地守住，弹药短缺，许多人冻伤。电话那头有人告诉她，地峡那边情况糟得多。\n基韦莱在炉子上搓手。“他们要把我们派去苏马。”"
+      }
+    },
+    {
+      "formato": 1,
+      "id": "invierno_finlandia_6",
+      "nombre": {
+        "es": "La línea se dobla",
+        "en": "The Line Bends",
+        "zh": "防线弯曲"
+      },
+      "plantilla": "supervivencia",
+      "mapa": "guerra_de_invierno_summa",
+      "ficha_mapa": {
+        "formato": 1,
+        "generador": 1,
+        "id": "guerra_de_invierno_summa",
+        "orden": 322,
+        "nombre": "Summa, la línea Mannerheim",
+        "descripcion": "Febrero de 1940. Fortines de hormigón, alambradas y piedras contracarro en el istmo de Carelia: la gran ofensiva soviética con carros T-28 y artillería sin descanso.",
+        "guerra": "segunda_guerra",
+        "historico": true,
+        "bioma": "campo",
+        "paisaje": "nieve",
+        "tamano": 1400,
+        "semilla": 1202,
+        "relieve": 0.2,
+        "num_banderas": 6,
+        "num_pueblos": 2,
+        "vegetacion": 0.6,
+        "aviacion": true,
+        "armada": false,
+        "blindados": true,
+        "nombres_banderas": [
+          "Bobochino",
+          "El pantano de Munasuo",
+          "El fortín Poppius",
+          "El fortín Millionaire",
+          "Lähde",
+          "Summa"
+        ],
+        "orden_banderas": true,
+        "equipos": {
+          "A": {
+            "nombre": "Unión Soviética (1939)",
+            "nacion": "urss_1939",
+            "vehiculos": {
+              "tanque": "t28"
+            }
+          },
+          "B": {
+            "nombre": "Finlandia",
+            "nacion": "finlandia",
+            "vehiculos": {
+              "tanque": "vickers_6t"
+            }
+          }
+        },
+        "nombres_pueblos": [
+          "Summa",
+          "Lähde"
+        ]
+      },
+      "equipo_jugador": "B",
+      "dificultad": "dificil",
+      "bots": {
+        "B": 14,
+        "A": 20
+      },
+      "tickets": {
+        "B": 112,
+        "A": 150
+      },
+      "tiempo_limite": 0,
+      "objetivos": [
+        {
+          "tipo": "sobrevivir",
+          "segundos": 240
+        },
+        {
+          "tipo": "eliminar",
+          "cantidad": 20
+        }
+      ],
+      "semilla": 3106,
+      "briefing": {
+        "es": "11 de febrero de 1940, Summa, en la línea Mannerheim. Bajo un bombardeo continuo, aguanta las oleadas de infantería y carros soviéticos el tiempo necesario para evacuar a los heridos. Abate a muchos atacantes y no abandones la posición antes de tiempo.",
+        "en": "11 February 1940, Summa, on the Mannerheim Line. Under constant bombardment, hold off the waves of Soviet infantry and tanks long enough to evacuate the wounded. Cut down many attackers and do not abandon the position too soon.",
+        "zh": "1940年2月11日，曼纳海姆防线的苏马。在持续炮击下，顶住苏军步兵和坦克的波次，坚持到伤员撤离。大量杀伤进攻者，不要提前放弃阵地。"
+      },
+      "hora": "dia",
+      "clima": "niebla",
+      "capitulo": {
+        "es": "Capítulo 6",
+        "en": "Chapter 6",
+        "zh": "第6章"
+      },
+      "narracion_inicio": {
+        "es": "La artillería no para. Lleva días sin parar. El suelo tiembla bajo los pies, la tierra helada cae del techo del fortín a cada golpe y el aire huele a pólvora y a hormigón molido. Entre el humo y la niebla, el bosque de Summa ya no es un bosque: es un campo de tocones astillados.\nEs el once de febrero de mil novecientos cuarenta. El Ejército Rojo ha aprendido de sus errores. Ya no avanza en columnas por las carreteras: ataca con artillería masiva, con carros T-28 cargados de blindaje extra y con infantería que sigue de cerca a los carros. Esta mañana, los fortines de Lähde, el Poppius y el Millionaire, están a punto de caer.\nRautio tiene una venda en la cabeza y sigue detrás de la ametralladora. «Esta vez no son los mismos. Saben lo que hacen.»\nLa línea de teléfono con Saara se corta y vuelve, se corta y vuelve. «Kivelä... la orden es aguantar hasta que salgan los heridos... luego, repliegue a la línea intermedia...»\nKivelä mira a sus hombres, grises de polvo y de cansancio. «Ya lo habéis oído. Aguantamos, y después salimos todos juntos. Nadie se queda atrás.»",
+        "en": "The artillery does not stop. It has not stopped for days. The ground shakes underfoot, frozen earth falls from the pillbox roof with every blow, and the air smells of gunpowder and crushed concrete. Through the smoke and fog, the forest at Summa is no longer a forest: it is a field of splintered stumps.\nIt is the eleventh of February, nineteen forty. The Red Army has learned from its mistakes. It no longer advances in columns along the roads: it attacks with massed artillery, with T-28 tanks loaded with extra armour and with infantry following close behind the tanks. This morning, the Lähde pillboxes, Poppius and Millionaire, are about to fall.\nRautio has a bandage round his head and is still behind the machine gun. “They're not the same this time. They know what they're doing.”\nThe telephone line to Saara cuts out and returns, cuts out and returns. “Kivelä... the order is to hold until the wounded are out... then fall back to the intermediate line...”\nKivelä looks at his men, grey with dust and exhaustion. “You heard. We hold, and then we all leave together. Nobody stays behind.”",
+        "zh": "炮击不停。已经持续好几天。脚下的大地在抖，冻土随着每一声爆炸从碉堡顶上落下，空气里是火药和磨碎混凝土的味道。烟雾和雾之间，苏马的森林已不再是森林：只剩一片被削断的树桩。\n这是1940年2月11日。红军已经从错误中学会。它不再沿公路以纵队推进：而是用大规模炮火、加装附加装甲的T-28坦克，以及紧跟在坦克后面的步兵进攻。今天早上，莱赫德、波皮乌斯和“百万富翁”三座碉堡都濒临失守。\n劳蒂奥头上缠着绷带，仍守在机枪后。“这次不一样。他们知道自己在干什么。”\n与萨拉的电话断了又通，通了又断。“基韦莱……命令是守到伤员撤出……然后退到中间防线……”\n基韦莱看着部下，他们满脸灰尘和疲惫。“都听见了。我们守住，然后一起撤。谁也不留下。”"
+      },
+      "narracion_fin": {
+        "es": "Al anochecer salen del fortín cargando con los heridos en trineos. Rautio cojea, pero no suelta la Lahti-Saloranta. Detrás de ellos, la línea Mannerheim se ha roto en Lähde, y los soviéticos, agotados también, tardan en avanzar.\nEn el refugio de retaguardia los espera Saara, con la cara negra de humo y la centralita a cuestas. Los cuenta uno a uno en voz baja. No están todos.\nFaltan cuatro semanas para la paz. Ninguno de ellos lo sabe todavía.",
+        "en": "At nightfall they leave the pillbox, hauling the wounded on sledges. Rautio is limping, but he will not let go of the Lahti-Saloranta. Behind them, the Mannerheim Line has broken at Lähde, and the Soviets, exhausted too, are slow to advance.\nIn the rear dugout Saara is waiting for them, her face black with smoke and the switchboard on her back. She counts them one by one under her breath. Not all of them are there.\nIt is four weeks until peace. None of them knows it yet.",
+        "zh": "黄昏时，他们抬着伤员坐雪橇离开碉堡。劳蒂奥一瘸一拐，却没有放下拉赫蒂-萨洛兰塔。身后，曼纳海姆防线在莱赫德被突破，同样精疲力竭的苏军也迟迟没能推进。\n后方掩体里，萨拉等着他们，脸被烟熏黑，背着总机。她低声数人数。人不够。\n离和平还有四周。他们谁也不知道。"
+      }
+    },
+    {
+      "formato": 1,
+      "id": "invierno_finlandia_7",
+      "nombre": {
+        "es": "Hasta las once",
+        "en": "Until Eleven",
+        "zh": "直到十一点"
+      },
+      "plantilla": "francotirador",
+      "mapa": "guerra_de_invierno_taipale",
+      "ficha_mapa": {
+        "formato": 1,
+        "generador": 1,
+        "id": "guerra_de_invierno_taipale",
+        "orden": 324,
+        "nombre": "Taipale",
+        "descripcion": "Diciembre de 1939 a marzo de 1940. La orilla del lago Ladoga y el río Taipale: los soviéticos cruzan el hielo bajo el fuego de las baterías costeras finlandesas.",
+        "guerra": "segunda_guerra",
+        "historico": true,
+        "bioma": "campo",
+        "paisaje": "nieve",
+        "tamano": 1300,
+        "semilla": 1940,
+        "relieve": 0.45,
+        "num_banderas": 6,
+        "num_pueblos": 2,
+        "vegetacion": 0.55,
+        "aviacion": true,
+        "armada": false,
+        "blindados": true,
+        "nombres_banderas": [
+          "Volossula",
+          "El hielo del río",
+          "Koukkuniemi",
+          "Terenttilä",
+          "Kirvesmäki",
+          "Taipale"
+        ],
+        "orden_banderas": true,
+        "equipos": {
+          "A": {
+            "nombre": "Unión Soviética (1939)",
+            "nacion": "urss_1939"
+          },
+          "B": {
+            "nombre": "Finlandia",
+            "nacion": "finlandia"
+          }
+        },
+        "nombres_pueblos": [
+          "Taipale",
+          "Terenttilä"
+        ]
+      },
+      "equipo_jugador": "B",
+      "dificultad": "dificil",
+      "bots": {
+        "B": 12,
+        "A": 18
+      },
+      "tickets": {
+        "B": 112,
+        "A": 150
+      },
+      "tiempo_limite": 0,
+      "objetivos": [
+        {
+          "tipo": "puesto_tirador",
+          "bandera": 2
+        },
+        {
+          "tipo": "contener",
+          "bandera": 2,
+          "cantidad": 12,
+          "oleada": 3,
+          "cada": 25,
+          "segundos": 420
+        },
+        {
+          "tipo": "sobrevivir",
+          "segundos": 90
+        }
+      ],
+      "semilla": 3107,
+      "clase_recomendada": "reconocimiento",
+      "hora": "dia",
+      "clima": "despejado",
+      "briefing": {
+        "es": "Mañana del 13 de marzo de 1940, Taipale. La paz entra en vigor a las once. Desde lo alto de una casa de Terenttilä, con tu fusil de mira abierta, frena el último ataque soviético hacia el pueblo y protege a tu sección hasta la hora.",
+        "en": "Morning of 13 March 1940, Taipale. The peace comes into force at eleven. From the top of a house in Terenttilä, with your iron-sighted rifle, slow the last Soviet attack on the village and protect your section until the hour.",
+        "zh": "1940年3月13日上午，泰帕莱。和平将在十一点生效。从泰伦蒂莱一座房子的高处，用机械瞄具步枪阻止苏军对村庄的最后一次进攻，保护你的班直到时限。"
+      },
+      "capitulo": {
+        "es": "Capítulo 7",
+        "en": "Chapter 7",
+        "zh": "第7章"
+      },
+      "narracion_inicio": {
+        "es": "El sol de marzo calienta por primera vez en meses, y la nieve de los tejados de Terenttilä gotea sobre los aleros. Pero en el río Taipale los obuses siguen cayendo como si nada fuera a terminar nunca.\nEs la madrugada del trece de marzo de mil novecientos cuarenta. Por la noche, Saara Nieminen recibió por teléfono una noticia que todavía nadie se atreve a repetir en voz alta: en Moscú se ha firmado la paz. El alto el fuego empezará a las once de la mañana, hora de Helsinki.\n«Hasta las once», dice Rautio, que ya no puede caminar y vigila la ametralladora sentado en una caja. «Cinco horas. Es mucho tiempo para morirse.»\nKivelä sube con su Mosin de mira abierta al desván de una casa sin tejado, desde donde se ve todo el hielo del río. Halme le pasa los peines de uno en uno.\nAl otro lado, los soviéticos también lo saben, y aun así se preparan para un último ataque hacia el pueblo. Nadie quiere ser el último en caer.\nLa voz de Saara llega por el hilo, muy tranquila. «Kivelä, aguantadlos lejos del pueblo. Solo hasta las once.»",
+        "en": "The March sun is warm for the first time in months, and snow drips from the roofs of Terenttilä onto the eaves. But on the Taipale river the shells keep falling as if nothing would ever end.\nIt is the early morning of the thirteenth of March, nineteen forty. During the night Saara Nieminen took a telephone call with news that nobody yet dares repeat aloud: peace has been signed in Moscow. The ceasefire will begin at eleven in the morning, Helsinki time.\n“Until eleven,” says Rautio, who can no longer walk and watches over the machine gun sitting on a crate. “Five hours. That's a long time to die in.”\nKivelä climbs with his iron-sighted Mosin into the loft of a roofless house, from which he can see the whole frozen river. Halme passes him the clips one by one.\nOn the other side the Soviets know it too, and still they are getting ready for one last attack on the village. Nobody wants to be the last to fall.\nSaara's voice comes down the wire, very calm. “Kivelä, keep them away from the village. Just until eleven.”",
+        "zh": "三月的太阳几个月来第一次有了暖意，泰伦蒂莱屋顶的雪滴在屋檐上。但泰帕莱河里，炮弹仍像永远不会结束一样落下。\n这是1940年3月13日凌晨。夜里，萨拉·涅米宁接到电话，得到一个还没人敢大声重复的消息：莫斯科已签署和约。停火将于赫尔辛基时间上午十一点开始。\n“撑到十一点，”劳蒂奥说。他已经走不动了，坐在箱子上守着机枪。“五个小时。要死的话，时间够长。”\n基韦莱带着机械瞄具的莫辛步枪爬上无顶房屋的阁楼，从那里能看见整条河的冰面。哈尔梅把桥夹一发一发递给他。\n对面，苏军也知道这件事，却仍在准备向村庄发起最后一次进攻。谁也不想成为最后一个倒下的人。\n萨拉的声音从电话线里传来，非常平静：“基韦莱，把他们挡在村外。只要撑到十一点。”"
+      },
+      "narracion_fin": {
+        "es": "A las once en punto, el ruido se para de golpe. Un obús lejano, el último, cae en el hielo y lo resquebraja con un canto largo. Después, nada.\nKivelä baja del desván con las piernas entumecidas. Rautio llora sin taparse la cara. Halme mira el reloj una y otra vez, como si no se fiara.\nEn la orilla de enfrente, un soldado soviético se quita el gorro y se sienta en la nieve. Kivelä hace lo mismo.",
+        "en": "At eleven o'clock sharp, the noise stops all at once. A distant shell, the last one, lands on the ice and splits it with a long song. Then nothing.\nKivelä climbs down from the loft on numb legs. Rautio weeps without covering his face. Halme looks at his watch again and again, as if he did not trust it.\nOn the far bank, a Soviet soldier takes off his cap and sits down in the snow. Kivelä does the same.",
+        "zh": "十一点整，声音戛然而止。一发远处的炮弹——最后一发——落在冰上，发出一声长长的裂响。然后，什么都没有了。\n基韦莱腿脚发麻地从阁楼下来。劳蒂奥没有捂脸，任眼泪流。哈尔梅一遍遍看表，仿佛不敢相信。\n对岸，一名苏军士兵摘下帽子，坐在雪里。基韦莱也做了同样的动作。"
+      }
     }
-   ],
-   "semilla": 3107,
-   "clase_recomendada": "reconocimiento",
-   "hora": "dia",
-   "clima": "despejado",
-   "briefing": {
-    "es": "Mañana del 13 de marzo de 1940, Taipale. La paz entra en vigor a las once. Desde lo alto de una casa de Terenttilä, con tu fusil de mira abierta, frena el último ataque soviético hacia el pueblo y protege a tu sección hasta la hora.",
-    "en": "Morning of 13 March 1940, Taipale. The peace comes into force at eleven. From the top of a house in Terenttilä, with your iron-sighted rifle, slow the last Soviet attack on the village and protect your section until the hour."
-   },
-   "capitulo": {
-    "es": "Capítulo 7",
-    "en": "Chapter 7"
-   },
-   "narracion_inicio": {
-    "es": "El sol de marzo calienta por primera vez en meses, y la nieve de los tejados de Terenttilä gotea sobre los aleros. Pero en el río Taipale los obuses siguen cayendo como si nada fuera a terminar nunca.\nEs la madrugada del trece de marzo de mil novecientos cuarenta. Por la noche, Saara Nieminen recibió por teléfono una noticia que todavía nadie se atreve a repetir en voz alta: en Moscú se ha firmado la paz. El alto el fuego empezará a las once de la mañana, hora de Helsinki.\n«Hasta las once», dice Rautio, que ya no puede caminar y vigila la ametralladora sentado en una caja. «Cinco horas. Es mucho tiempo para morirse.»\nKivelä sube con su Mosin de mira abierta al desván de una casa sin tejado, desde donde se ve todo el hielo del río. Halme le pasa los peines de uno en uno.\nAl otro lado, los soviéticos también lo saben, y aun así se preparan para un último ataque hacia el pueblo. Nadie quiere ser el último en caer.\nLa voz de Saara llega por el hilo, muy tranquila. «Kivelä, aguantadlos lejos del pueblo. Solo hasta las once.»",
-    "en": "The March sun is warm for the first time in months, and snow drips from the roofs of Terenttilä onto the eaves. But on the Taipale river the shells keep falling as if nothing would ever end.\nIt is the early morning of the thirteenth of March, nineteen forty. During the night Saara Nieminen took a telephone call with news that nobody yet dares repeat aloud: peace has been signed in Moscow. The ceasefire will begin at eleven in the morning, Helsinki time.\n“Until eleven,” says Rautio, who can no longer walk and watches over the machine gun sitting on a crate. “Five hours. That's a long time to die in.”\nKivelä climbs with his iron-sighted Mosin into the loft of a roofless house, from which he can see the whole frozen river. Halme passes him the clips one by one.\nOn the other side the Soviets know it too, and still they are getting ready for one last attack on the village. Nobody wants to be the last to fall.\nSaara's voice comes down the wire, very calm. “Kivelä, keep them away from the village. Just until eleven.”"
-   },
-   "narracion_fin": {
-    "es": "A las once en punto, el ruido se para de golpe. Un obús lejano, el último, cae en el hielo y lo resquebraja con un canto largo. Después, nada.\nKivelä baja del desván con las piernas entumecidas. Rautio llora sin taparse la cara. Halme mira el reloj una y otra vez, como si no se fiara.\nEn la orilla de enfrente, un soldado soviético se quita el gorro y se sienta en la nieve. Kivelä hace lo mismo.",
-    "en": "At eleven o'clock sharp, the noise stops all at once. A distant shell, the last one, lands on the ice and splits it with a long song. Then nothing.\nKivelä climbs down from the loft on numb legs. Rautio weeps without covering his face. Halme looks at his watch again and again, as if he did not trust it.\nOn the far bank, a Soviet soldier takes off his cap and sits down in the snow. Kivelä does the same."
-   }
-  }
- ]
+  ]
 }

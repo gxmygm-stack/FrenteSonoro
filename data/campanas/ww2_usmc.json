@@ -7,11 +7,11 @@
  "nombre": {
   "es": "Mar de fuego",
   "en": "Sea of Fire"
- },
+ , "zh": "火海"},
  "descripcion": {
   "es": "Unos marines y un sanitario que se conocieron un domingo en Pearl Harbor, y la larga guerra que los separa y los vuelve a juntar de isla en isla: Guadalcanal, Tarawa, Saipán, Peleliu, Iwo Jima y Okinawa. Con ellos, un joven navajo cuya lengua se convierte en el código que nadie logra descifrar.",
   "en": "A few Marines and a Navy corpsman who met one Sunday at Pearl Harbor, and the long war that scatters them and brings them back together island by island: Guadalcanal, Tarawa, Saipan, Peleliu, Iwo Jima and Okinawa. With them, a young Navajo whose language becomes the code nobody can break."
- },
+ , "zh": "几个在珍珠港一个星期天相识的海军陆战队员和一名卫生员，以及把他们分开又一个个岛屿重新聚拢的漫长战争：瓜达尔卡纳尔、塔拉瓦、塞班、佩莱利乌、硫磺岛和冲绳。还有一个年轻的纳瓦霍人，他的语言变成了谁也破译不了的密码。"},
  "personajes": [
   {
    "id": "callahan",
@@ -19,7 +19,7 @@
    "descripcion": {
     "es": "Protagonista. Llega a Pearl Harbor con dieciocho años, de Boston, y termina la guerra como sargento del 5.º Regimiento de la 1.ª División de Marines. Escribe a su madre que nunca pasa nada.",
     "en": "Protagonist. He arrives at Pearl Harbor aged eighteen, from Boston, and ends the war as a sergeant in the 5th Marine Regiment, 1st Marine Division. He writes to his mother that nothing ever happens."
-   }
+   , "zh": "主角。十八岁从波士顿来到珍珠港，战争结束时是海军陆战队第1师第5团军士。写信告诉母亲这里从来没事。"}
   },
   {
    "id": "ortega",
@@ -27,7 +27,7 @@
    "descripcion": {
     "es": "Veterano de San Antonio, Texas, con una cicatriz de Nicaragua de la que nunca habla. Mentor de Danny en Pearl Harbor; después, sargento del 2.º Regimiento de la 2.ª División en Tarawa y Saipán. Cree que unas botas limpias te recuerdan quién eres.",
     "en": "A veteran from San Antonio, Texas, with a scar from Nicaragua he never talks about. Danny's mentor at Pearl Harbor; later a sergeant in the 2nd Marine Regiment, 2nd Division, at Tarawa and Saipan. He believes clean boots remind you who you are."
-   }
+   , "zh": "得克萨斯州圣安东尼奥的老兵，有一道尼加拉瓜留下的疤，从不提起。丹尼在珍珠港的引路人；后来在第2师第2团，参加塔拉瓦和塞班。他相信干净的靴子能让你记得自己是谁。"}
   },
   {
    "id": "ames",
@@ -35,7 +35,7 @@
    "descripcion": {
     "es": "Sanitario de la Marina, de un pueblo de granjeros de Minnesota. Hace la guardia en el hospital naval de Pearl Harbor y después acompaña a los marines de la 5.ª División a Iwo Jima. Lee la Biblia de su abuelo y nunca levanta la voz.",
     "en": "A Navy hospital corpsman from a farming town in Minnesota. He is on night duty at the Pearl Harbor naval hospital and later goes ashore on Iwo Jima with the Marines of the 5th Division. He reads his grandfather's Bible and never raises his voice."
-   }
+   , "zh": "海军卫生员，明尼苏达一个农家小镇的人。在珍珠港海军医院值岗，后来随第5师陆战队去硫磺岛。读祖父的《圣经》，从不提高嗓门。"}
   },
   {
    "id": "begay",
@@ -43,7 +43,7 @@
    "descripcion": {
     "es": "Joven navajo de Arizona, hablante del código. En el internado le castigaban por hablar su lengua; en la guerra, esa lengua es el arma más secreta de los marines. Escucha el silencio como quien lee el viento.",
     "en": "A young Navajo from Arizona, a code talker. At boarding school he was punished for speaking his language; in the war, that language is the Marines' most secret weapon. He listens to silence the way others read the wind."
-   }
+   , "zh": "亚利桑那的年轻纳瓦霍人，密码员。在寄宿学校因说母语被罚；在战争里，那种语言是陆战队最秘密的武器。他听寂静，像别人读风。"}
   },
   {
    "id": "bianchi",
@@ -51,17 +51,17 @@
    "descripcion": {
     "es": "Amigo de Danny en el 5.º de Marines desde Guadalcanal, de Nueva Jersey. Toca la armónica melodías que se inventa para no pensar.",
     "en": "Danny's friend in the 5th Marines since Guadalcanal, from New Jersey. He plays harmonica tunes he makes up so he doesn't have to think."
-   }
+   , "zh": "丹尼从瓜达尔卡纳尔起在第5团的战友，新泽西人。用口琴吹自己编的调子，好不去想事。"}
   }
  ],
  "prologo": {
   "es": "Escucha. Es la noche del sábado seis de diciembre de 1941 en Pearl Harbor, y la radio del cuartel de marines del astillero toca música hawaiana sin parar: la emisora no cierra esta noche porque llegan bombarderos desde California y la música les sirve de guía. Ukeleles, una guitarra hawaiana, voces suaves. Fuera, el agua del puerto golpea despacio contra los muelles y las luces de los acorazados se reflejan en ella como farolillos.\nEl soldado Danny Callahan, de Boston, dieciocho años, escribe a su madre en la litera. «Aquí siempre es verano. Los barcos son tan grandes que parecen ciudades. No te preocupes por mí: aquí nunca pasa nada.»\nEl sargento Gus Ortega, de San Antonio, le enseña por enésima vez a sacar brillo a las botas. Tiene canas en las sienes y una cicatriz de Nicaragua de la que nunca habla. «El brillo no es para el capitán, chaval. Es para que sepas quién eres cuando todo se tuerce.»\nEn el hospital naval, a pocos minutos, el sanitario Philip Ames, de Minnesota, hace la guardia de noche. Lee la Biblia de su abuelo y escucha respirar a un marinero recién operado.\nY a miles de kilómetros, en la Nación Navajo, un muchacho llamado Raymond Begay duerme en un hogan de troncos y barro, cerca de los corrales de su familia. Todavía no sabe que su lengua, la que le prohibían hablar en el internado, se convertirá en un arma.\nEn el puerto, la banda de un acorazado ha ensayado el himno para el izado de bandera de mañana a las ocho.\nMañana es domingo. Mañana empieza el mar de fuego.",
   "en": "Listen. It is Saturday night, the sixth of December, 1941, at Pearl Harbor, and the radio in the Navy Yard Marine barracks is playing Hawaiian music non-stop: the station is staying on the air tonight because bombers are flying in from California and the music guides them. Ukuleles, a steel guitar, soft voices. Outside, harbour water laps gently against the piers and the lights of the battleships shine on it like lanterns.\nPrivate Danny Callahan of Boston, eighteen years old, writes to his mother from his bunk. “It's always summer here. The ships are so big they look like cities. Don't worry about me: nothing ever happens here.”\nSergeant Gus Ortega of San Antonio shows him, for the hundredth time, how to shine his boots. He has grey at his temples and a scar from Nicaragua he never talks about. “The shine isn't for the captain, kid. It's so you know who you are when everything goes wrong.”\nAt the naval hospital, a few minutes away, Hospital Corpsman Philip Ames of Minnesota is on night duty. He reads his grandfather's Bible and listens to a sailor breathing after surgery.\nAnd thousands of miles away, in the Navajo Nation, a boy named Raymond Begay sleeps in a hogan of logs and mud near his family's sheep pens. He doesn't know yet that his language, the one he was forbidden to speak at boarding school, will become a weapon.\nIn the harbour, a battleship's band has rehearsed the anthem for tomorrow's eight o'clock colours.\nTomorrow is Sunday. Tomorrow the sea of fire begins."
- },
+ , "zh": "听。这是1941年12月6日星期六夜，珍珠港，海军船厂的陆战队营房收音机不停放着夏威夷音乐：电台今晚不关，因为从加利福尼亚飞来轰炸机，音乐是给他们的导航。尤克里里、夏威夷吉他、轻柔的歌声。外面，港口的水慢慢拍着码头，战列舰的灯光倒映其中，像灯笼。\n波士顿来的丹尼·卡拉汉列兵，十八岁，躺在铺上给母亲写信。“这里永远是夏天。船大得像城市。别担心我：这里从来没事。”\n圣安东尼奥来的格斯·奥尔特加军士第无数次教他擦亮靴子。他鬓角有白发，有一道尼加拉瓜的疤，从不提起。“发亮不是给上尉看的，小子。是为了让你在一切乱套的时候，还记得自己是谁。”\n几分钟外的海军医院里，明尼苏达来的卫生员菲利普·艾姆斯值夜班。他读着祖父的《圣经》，听着刚做完手术的水兵呼吸。\n几千公里外的纳瓦霍保留地，一个叫雷蒙德·贝盖的年轻人睡在圆木和泥砌的霍根屋里，靠近他家的牲口栏。他还不知道，那种在寄宿学校被禁止说的语言，会变成一件武器。\n港口里，一艘战列舰的军乐队已经为明天八点的升旗仪式练过了国歌。\n明天是星期天。明天，火海开始。"},
  "epilogo": {
   "es": "Septiembre de 1945. Un transporte navega hacia el norte por un mar tranquilo, rumbo a China, donde la 1.ª División de Marines va a recibir la rendición de las tropas japonesas. En la cubierta, el sargento Danny Callahan, con veintidós años que parecen muchos más, escucha el agua contra el casco. Es el mismo sonido de aquel sábado en Pearl Harbor, cuando escribía a su madre que nunca pasaba nada.\nLleva tres cartas en el bolsillo.\nUna es de Leo Bianchi, desde un hospital de Guam. Camina con muleta y dice que, cuando vuelva a Nueva Jersey, tocará la armónica en la boda de su hermana aunque le tiemble la pierna. «Así que devuélvemela pronto.»\nOtra es de Raymond Begay, desde Arizona. Ha vuelto con su familia y con las ovejas. Le cuenta que le han ordenado no hablar del código con nadie, ni siquiera con su madre, y que cuando en casa le preguntan qué hizo en la guerra, dice que fue radiotelegrafista y nada más. «Algún día podremos contarlo. Ese día me acordaré de Gus y de Doc.»\nLa tercera la escribió el propio Danny y nunca la ha enviado. Es para la madre de Doc Ames. Todavía no ha encontrado las palabras.\nPiensa en Gus, enterrado en Saipán, y en Doc, en el cementerio al pie del Suribachi. Piensa en los soldados japoneses que salieron de las cuevas con las manos en alto y en los que no salieron. Piensa en los civiles de Okinawa, en las familias escondidas en las tumbas de piedra.\nUn marinero le pregunta si está bien. Danny dice que sí.\nEl mar está en calma. Por primera vez en cuatro años, el mar solo suena a mar.",
   "en": "September 1945. A transport sails north across a calm sea, bound for China, where the 1st Marine Division will accept the surrender of Japanese troops. On deck, Sergeant Danny Callahan, twenty-two years old and looking far older, listens to the water against the hull. It's the same sound as that Saturday at Pearl Harbor, when he wrote to his mother that nothing ever happened.\nHe has three letters in his pocket.\nOne is from Leo Bianchi, in a hospital on Guam. He walks with a crutch and says that when he gets back to New Jersey he'll play harmonica at his sister's wedding even if his leg shakes. “So give it back soon.”\nAnother is from Raymond Begay, in Arizona. He's home with his family and the sheep. He writes that he's been ordered not to talk about the code to anyone, not even his mother, and that when people at home ask what he did in the war he says he was a radioman, nothing more. “Someday we'll be able to tell it. That day I'll remember Gus and Doc.”\nThe third Danny wrote himself and has never sent. It's to Doc Ames's mother. He still hasn't found the words.\nHe thinks of Gus, buried on Saipan, and of Doc, in the cemetery at the foot of Suribachi. He thinks of the Japanese soldiers who came out of the caves with their hands up, and of those who didn't. He thinks of the civilians of Okinawa, of the families hiding in the stone tombs.\nA sailor asks if he's all right. Danny says he is.\nThe sea is calm. For the first time in four years, the sea sounds only like the sea."
- },
+ , "zh": "1945年9月。一艘运输船在平静的海上向北航行，前往中国，海军陆战队第1师将在那里接受日军投降。甲板上，二十二岁却显得老得多的丹尼·卡拉汉军士听着水拍船壳。和珍珠港那个星期六一样的声音，那时他写信告诉母亲这里从来没事。\n他口袋里装着三封信。\n一封是利奥·比安奇从关岛一家医院寄来的。他拄着拐杖走路，说回新泽西后要在妹妹的婚礼上吹口琴，哪怕腿在抖。“所以快点还给我。”\n另一封是雷蒙德·贝盖从亚利桑那寄来的。他回到家，回到羊群身边。他写道，上级命令他不许跟任何人谈密码，连母亲也不行；家里问他战争里做了什么，他只说自己是报务员。 “总有一天我们可以讲出来。那天我会想起格斯和医生。”\n第三封是丹尼自己写的，从没寄出。是给艾姆斯医生的母亲的。他还没找到该说的话。\n他想起葬在塞班的格斯，想起葬在折钵山脚下公墓的医生。想起举着手从洞窟里出来的日本兵，和那些没有出来的。想起冲绳的平民，那些藏在石墓里的家庭。\n一个水兵问他是否还好。丹尼说是。\n海很平静。四年来第一次，海只像海。"},
  "misiones": [
   {
    "formato": 1,
@@ -69,7 +69,7 @@
    "nombre": {
     "es": "Domingo por la mañana",
     "en": "Sunday Morning"
-   },
+   , "zh": "星期天早晨"},
    "plantilla": "defensa",
    "mapa": "h_pearl_harbor",
    "ficha_mapa": {
@@ -149,21 +149,21 @@
    "briefing": {
     "es": "7 de diciembre de 1941, Pearl Harbor. Los aviones de los portaaviones japoneses atacan la Flota del Pacífico y los aeródromos de Oahu. Con los marines del cuartel del astillero, defiende tus posiciones con fusiles y ametralladoras, protege el depósito de munición y resiste hasta que termine el ataque. Escucha el picado de los motores para saber por dónde vienen.",
     "en": "7 December 1941, Pearl Harbor. Aircraft from the Japanese carriers strike the Pacific Fleet and the airfields of Oahu. With the Marines of the Navy Yard barracks, defend your positions with rifles and machine guns, protect the ammunition dump and hold out until the attack is over. Listen for diving engines to know where they are coming from."
-   },
+   , "zh": "1941年12月7日，珍珠港。日军航母的飞机袭击太平洋舰队和瓦胡岛各机场。和船厂营房的陆战队员一起，用步枪和机枪守住阵地，保护弹药库，坚持到袭击结束。听发动机俯冲的声音判断他们从哪边来。"},
    "hora": "dia",
    "clima": "despejado",
    "capitulo": {
     "es": "Capítulo 1",
     "en": "Chapter 1"
-   },
+   , "zh": "第一章"},
    "narracion_inicio": {
     "es": "Domingo, siete de diciembre, las ocho menos diez de la mañana. Danny Callahan sale del comedor con una taza de café cuando oye un zumbido grave, como un enjambre, que llega desde el norte. Alguien señala el cielo. Aviones, muchos, con círculos rojos en las alas.\nLuego, el primer estampido. Una columna de humo sobre la isla Ford. Una sirena que empieza a ulular, otra, otra más. Desde el agua llega el golpe sordo de los torpedos contra los cascos de acero y, por encima de todo, el aullido de los motores que bajan en picado.\nEl sargento Ortega ya está en la puerta del armero repartiendo fusiles Springfield y ametralladoras. No grita. Habla alto y claro, como en un ejercicio. «¡Callahan! ¡Munición! ¡Al tejado del cuartel con la ametralladora!»\nDanny corre. Le tiemblan las manos al meter las cintas. Hacia las ocho y diez, una explosión enorme sacude el aire, tan fuerte que la nota en el pecho antes de oírla. Es el Arizona.\nOrtega le pone una mano en el hombro. «Respira. Apunta delante del avión, no al avión. Y no pares.»",
     "en": "Sunday, the seventh of December, ten to eight in the morning. Danny Callahan is leaving the mess hall with a cup of coffee when he hears a deep drone, like a swarm, coming from the north. Someone points at the sky. Planes, lots of them, with red circles on their wings.\nThen the first blast. A column of smoke over Ford Island. A siren starts to wail, then another, then another. From the water comes the dull thud of torpedoes against steel hulls and, above everything, the howl of engines diving.\nSergeant Ortega is already at the armoury door handing out Springfield rifles and machine guns. He doesn't shout. He speaks loud and clear, as if it were a drill. “Callahan! Ammo! Up on the barracks roof with the machine gun!”\nDanny runs. His hands shake as he feeds the belts. At around ten past eight an enormous explosion shakes the air, so strong he feels it in his chest before he hears it. It's the Arizona.\nOrtega puts a hand on his shoulder. “Breathe. Aim ahead of the plane, not at it. And don't stop.”"
-   },
+   , "zh": "星期天，12月7日，早上七点五十。丹尼·卡拉汉端着一杯咖啡走出食堂，听见一种低沉的嗡鸣，像蜂群，从北边来。有人指着天空。飞机，很多，机翼上画着红圆。\n然后是第一声爆响。福特岛上空一根烟柱。警报开始嚎叫，一声，又一声。水面传来鱼雷撞钢壳的闷响，而压过一切的，是俯冲发动机的尖啸。\n奥尔特加军士已经在军械库门口分发斯普林菲尔德步枪和机枪。他没有喊。他大声而清楚地说，像在操练。“卡拉汉！弹药！带机枪上营房顶！”\n丹尼跑起来。装弹链时手在抖。八点十分左右，一声巨大的爆炸震动空气，大得先在胸口感觉到，然后才听见。是“亚利桑那”号。\n奥尔特加把手放在他肩上。“呼吸。瞄飞机前面，不是瞄飞机。别停。”"},
    "narracion_fin": {
     "es": "Hacia las diez, el último avión se aleja hacia el norte. El silencio es peor que el ruido. Sobre el puerto flota un humo negro que huele a gasóleo quemado, y en el agua arde una capa de aceite. Doc Ames llega corriendo desde el hospital naval con los brazos manchados hasta los codos. «Necesitamos manos. Las que sean.» Danny lo sigue sin preguntar. Esa noche nadie duerme. Ortega se sienta en la escalera del cuartel y saca brillo a sus botas, despacio, una y otra vez, sin decir nada.",
     "en": "By ten o'clock the last plane is heading away north. The silence is worse than the noise. Black smoke smelling of burnt fuel oil hangs over the harbour, and a slick of oil is burning on the water. Doc Ames comes running from the naval hospital, his arms stained to the elbows. “We need hands. Any hands.” Danny follows him without a word. Nobody sleeps that night. Ortega sits on the barracks steps and shines his boots, slowly, over and over, saying nothing."
-   }
+   , "zh": "十点左右，最后一架飞机向北远去。寂静比响声更糟。港口上空飘着黑烟，满是烧柴油味，水面上燃烧着一层油。艾姆斯医生从海军医院跑来，双臂沾满血直到肘部。“我们需要人手。什么样的都行。”丹尼没问就跟着走了。那晚没人睡。奥尔特加坐在营房台阶上擦靴子，慢慢地，一遍又一遍，什么也没说。"}
   },
   {
    "formato": 1,
@@ -171,7 +171,7 @@
    "nombre": {
     "es": "Playa Roja",
     "en": "Red Beach"
-   },
+   , "zh": "红滩"},
    "plantilla": "desembarco",
    "mapa": "h_guadalcanal",
    "ficha_mapa": {
@@ -254,21 +254,21 @@
    "briefing": {
     "es": "7 y 8 de agosto de 1942, Guadalcanal. La 1.ª División de Marines desembarca en Playa Roja en la primera ofensiva terrestre aliada del Pacífico. Llega a la playa, toma la costa, avanza hacia el aeródromo que construyen los japoneses y silencia la batería que lo defiende. La hierba alta oculta al enemigo: escucha antes de avanzar.",
     "en": "7 and 8 August 1942, Guadalcanal. The 1st Marine Division lands on Red Beach in the first Allied ground offensive in the Pacific. Reach the beach, take the shoreline, push on towards the airfield the Japanese are building and silence the battery defending it. The tall grass hides the enemy: listen before you move."
-   },
+   , "zh": "1942年8月7日至8日，瓜达尔卡纳尔。海军陆战队第1师在红滩登陆，这是盟军在太平洋的第一次地面攻势。登上滩头，夺取海岸，向日本人修建的机场推进，打哑防守机场的炮台。高草会藏住敌人：前进之前先听。"},
    "hora": "dia",
    "clima": "despejado",
    "capitulo": {
     "es": "Capítulo 2",
     "en": "Chapter 2"
-   },
+   , "zh": "第二章"},
    "narracion_inicio": {
     "es": "Siete de agosto de 1942, poco después de las nueve de la mañana. Los cruceros llevan desde el alba disparando contra la costa, y cada salva retumba en el agua como un portazo. La lancha Higgins salta sobre un mar liso y caliente. Huele a gasóleo y a algo nuevo: tierra húmeda, flores podridas, selva.\nDanny Callahan es ahora cabo del 5.º Regimiento de la 1.ª División de Marines. Pearl Harbor queda lejos: ocho meses y medio mundo. A su lado, Leo Bianchi, de Nueva Jersey, toca con la armónica algo que nadie reconoce para no pensar.\n«¿Qué es eso, Leo?»\n«Ni idea. Lo voy inventando.»\nDelante, la playa es una franja gris bajo los cocoteros. Más allá, colinas de hierba alta y, tras ellas, la selva, oscura como una pared. En algún sitio hay un aeródromo a medio construir. Los japoneses lo quieren para cortar el camino hacia Australia. Ese aeródromo es el motivo de todo.\nEl motor baja de vueltas. Entre cañonazo y cañonazo, increíblemente, se oyen loros.\n«¡Rampa abajo! ¡Fuera, fuera, fuera!»",
     "en": "The seventh of August, 1942, just after nine in the morning. The cruisers have been shelling the coast since dawn, and every salvo booms across the water like a slammed door. The Higgins boat bounces over a flat, warm sea. It smells of diesel and of something new: damp earth, rotting flowers, jungle.\nDanny Callahan is a corporal now, in the 5th Marine Regiment, 1st Marine Division. Pearl Harbor is far behind: eight months and half a world away. Beside him, Leo Bianchi of New Jersey plays something nobody recognises on his harmonica so he doesn't have to think.\n“What's that, Leo?”\n“No idea. I'm making it up.”\nAhead, the beach is a grey strip under coconut palms. Beyond it, hills of tall grass and, behind them, the jungle, dark as a wall. Somewhere there's a half-built airfield. The Japanese want it to cut the route to Australia. That airfield is what all this is about.\nThe engine throttles down. Between the gunfire, unbelievably, you can hear parrots.\n“Ramp down! Out, out, out!”"
-   },
+   , "zh": "1942年8月7日，上午九点过一点。巡洋舰从天亮起就在轰击海岸，每一轮齐射都在水面上回荡，像一扇大门被摔上。希金斯艇在平坦温热的海上颠簸。空气里是柴油味，还有一种新的味道：湿土、腐花、丛林。\n丹尼·卡拉汉现在是第1陆战师第5团的下士。珍珠港已经很远：八个月，半个世界。他身边，新泽西来的利奥·比安奇用口琴吹着没人认得的调子，好不去想。\n“那是什么，利奥？”\n“不知道。我瞎编的。”\n前面，海滩是椰子树下一条灰色带子。再过去是高草丘陵，丘陵之后是丛林，黑得像一堵墙。某处有一座修了一半的机场。日本人要它来切断通往澳大利亚的路。那座机场就是一切的原因。\n发动机降速。在炮声之间，竟然能听见鹦鹉叫。\n“跳板放下！下船，下船，下船！”"},
    "narracion_fin": {
     "es": "La playa estaba casi vacía: la guarnición se había retirado hacia la selva. Lo difícil empezó después, entre cocoteros y hierba kunai que corta como cuchillas. Al día siguiente, el ocho, los marines toman el aeródromo. Lo llamarán Henderson Field, por un piloto de marines caído en Midway. Esa noche, mar adentro, se oyen cañonazos lejanos y resplandores en el horizonte: la flota japonesa ha sorprendido a los cruceros aliados. Al amanecer, los transportes se marchan con media carga sin descargar. Leo deja de tocar. «Nos han dejado solos, ¿verdad?»",
     "en": "The beach was almost empty: the garrison had pulled back into the jungle. The hard part came afterwards, among the palms and the kunai grass that cuts like razors. The next day, the eighth, the Marines take the airfield. They'll name it Henderson Field, after a Marine pilot killed at Midway. That night, out at sea, distant gunfire and flashes light the horizon: the Japanese fleet has caught the Allied cruisers by surprise. At dawn the transports sail away with half their cargo still aboard. Leo stops playing. “They've left us on our own, haven't they?”"
-   }
+   , "zh": "海滩几乎是空的：守军已经退进丛林。难的是之后，在椰子树和割人的库奈草之间。第二天，8日，陆战队拿下了机场。他们把它叫作亨德森机场，纪念一位在中途岛阵亡的陆战队飞行员。那晚，海上传来遥远的炮声和地平线上的闪光：日本舰队突袭了盟军巡洋舰。天亮时，运输船卸了一半就撤走了。利奥不吹了。“他们把咱们扔下了，是吧？”"}
   },
   {
    "formato": 1,
@@ -276,7 +276,7 @@
    "nombre": {
     "es": "La cresta",
     "en": "The Ridge"
-   },
+   , "zh": "山脊"},
    "plantilla": "supervivencia",
    "mapa": "h_guadalcanal",
    "ficha_mapa": {
@@ -347,21 +347,21 @@
    "briefing": {
     "es": "Noche del 13 al 14 de septiembre de 1942. La brigada del general Kawaguchi ataca en oleadas la cresta al sur de Henderson Field. Aguanta en la loma junto a los raiders de Edson, rechaza cada asalto y abate a todos los enemigos que puedas hasta el amanecer. Atento a las bengalas y a la selva: cuando los insectos se callan, vienen.",
     "en": "Night of 13 to 14 September 1942. General Kawaguchi's brigade attacks the ridge south of Henderson Field in waves. Hold the high ground alongside Edson's Raiders, throw back every assault and bring down as many enemies as you can until dawn. Watch the flares and listen to the jungle: when the insects fall silent, they're coming."
-   },
+   , "zh": "1942年9月13日至14日夜。川口将军的旅以波次进攻亨德森机场以南的山脊。和埃德森突击营一起守住坡地，击退每一次突击，尽量多消灭敌人直到天亮。注意照明弹和丛林：昆虫一安静，人就来了。"},
    "hora": "noche",
    "clima": "despejado",
    "capitulo": {
     "es": "Capítulo 3",
     "en": "Chapter 3"
-   },
+   , "zh": "第三章"},
    "narracion_inicio": {
     "es": "Noche del trece de septiembre. Desde el sur, más allá de la selva, llega el ruido de miles de hombres moviéndose entre la maleza: ramas que se quiebran, voces que se llaman en japonés, un silbato. Luego, nada. Los grillos y las ranas se callan de golpe, y ese silencio da más miedo que cualquier disparo.\nLa cresta es una loma de hierba kunai, larga y pelada, al sur de Henderson Field. Si cae, cae el aeródromo, y con él toda la isla. La defienden los raiders del coronel Edson y los paracaidistas de marines, agotados tras dos noches de combate. En plena noche, el 5.º Regimiento manda refuerzos. La escuadra de Danny sube a oscuras, a tientas, agarrada al cinturón del de delante.\nComo cada noche, pasa Charlie el de la lavadora, el avión japonés de motores desacompasados, y deja caer una bomba por si acaso. Leo ya ni lo mira.\nUna bengala sube con un silbido y se abre en lo alto. La ladera se vuelve blanca. Y desde abajo, cientos de voces gritan a la vez.\n«¡Marine, you die!»\nDanny quita el seguro. A su lado, Leo susurra un avemaría.",
     "en": "The night of the thirteenth of September. From the south, beyond the jungle, comes the sound of thousands of men moving through the undergrowth: snapping branches, voices calling in Japanese, a whistle. Then nothing. The crickets and frogs go quiet all at once, and that silence is more frightening than any gunshot.\nThe ridge is a long, bare hump of kunai grass south of Henderson Field. If it falls, the airfield falls, and the whole island with it. It's held by Colonel Edson's Raiders and the Marine paratroopers, worn out after two nights of fighting. In the dead of night, the 5th Marines send reinforcements. Danny's squad climbs in the dark, feeling its way, each man gripping the belt of the man in front.\nAs on every night, Washing Machine Charlie passes over, the Japanese plane with its out-of-sync engines, and drops a bomb just in case. Leo doesn't even look up anymore.\nA flare whistles up and bursts overhead. The slope turns white. And from below, hundreds of voices shout at once.\n“Marine, you die!”\nDanny flicks off the safety. Beside him, Leo whispers a Hail Mary."
-   },
+   , "zh": "9月13日夜。南边，丛林之外，传来几千人在灌木里移动的声音：折断的树枝、用日语互相呼唤的声音、一声哨。然后，什么也没有了。蟋蟀和青蛙突然闭嘴，那种寂静比任何枪声都可怕。\n山脊是亨德森机场以南一道长而光秃的库奈草坡。它一丢，机场就丢，整座岛也就丢了。守在那儿的是埃德森上校的突击营和陆战队伞兵，两夜战斗后已经精疲力竭。半夜，第5团派出增援。丹尼的班摸黑上去，抓着前面人的腰带。\n像每夜一样，“洗衣机查理”——那架发动机不同步的日本飞机——飞过，顺手扔了一颗炸弹。利奥连看都不看了。\n一颗照明弹呼啸着升起，在高处张开。山坡变成白色。下面，几百个声音同时喊起来。\n“陆战队员，你死定了！”\n丹尼打开保险。身边，利奥低声念了一句万福玛利亚。"},
    "narracion_fin": {
     "es": "Al amanecer del catorce, la cresta sigue siendo de los marines. En la ladera, entre la hierba aplastada, quedan las huellas de la noche: cascos, cartucheras, un sable. Los cazas despegan por fin de Henderson Field, rugiendo justo por encima de las cabezas. Edson camina entre los pozos con la voz ronca, dando las gracias uno por uno. Danny se sienta en la tierra y descubre que no puede abrir la mano derecha: lleva horas apretando el fusil. Leo se la abre dedo a dedo, sin decir nada.",
     "en": "At dawn on the fourteenth the ridge still belongs to the Marines. On the slope, among the flattened grass, lie the traces of the night: helmets, ammunition pouches, a sword. Fighters finally take off from Henderson Field, roaring just over their heads. Edson walks among the foxholes, his voice hoarse, thanking the men one by one. Danny sits down on the ground and finds he can't open his right hand: he's been gripping his rifle for hours. Leo prises it open finger by finger, without a word."
-   }
+   , "zh": "14日天亮时，山脊还是陆战队的。山坡上，被压平的草间留着那一夜的痕迹：头盔、弹药袋、一把军刀。战斗机终于从亨德森机场起飞，吼声就在头顶掠过。埃德森声音沙哑地在散兵坑间走动，一个一个地道谢。丹尼坐在地上，发现自己张不开右手：他握枪握了几个小时。利奥一根手指一根手指地掰开，什么也没说。"}
   },
   {
    "formato": 1,
@@ -369,7 +369,7 @@
    "nombre": {
     "es": "La marea",
     "en": "The Tide"
-   },
+   , "zh": "潮水"},
    "plantilla": "desembarco",
    "mapa": "h_tarawa",
    "ficha_mapa": {
@@ -449,21 +449,21 @@
    "briefing": {
     "es": "20 de noviembre de 1943, Betio, atolón de Tarawa. La marea baja ha dejado varadas las lanchas en el arrecife y los marines tienen que vadear cientos de metros bajo el fuego. Llega a la playa, aguanta junto al muro de troncos, avanza desde el muelle largo hacia la pista y silencia la batería que barre la laguna.",
     "en": "20 November 1943, Betio, Tarawa Atoll. The low tide has stranded the landing craft on the reef and the Marines must wade hundreds of yards under fire. Reach the beach, hold on at the log wall, push from the long pier towards the airstrip and silence the battery sweeping the lagoon."
-   },
+   , "zh": "1943年11月20日，塔拉瓦环礁贝蒂奥。退潮把登陆艇搁在礁盘上，陆战队员必须在火力下涉水几百米。到达海滩，在圆木墙边坚持，从长栈桥向跑道推进，打哑扫射潟湖的炮台。"},
    "hora": "dia",
    "clima": "despejado",
    "capitulo": {
     "es": "Capítulo 4",
     "en": "Chapter 4"
-   },
+   , "zh": "第四章"},
    "narracion_inicio": {
     "es": "Veinte de noviembre de 1943, atolón de Tarawa. Hace un calor de horno y el sol rebota en el agua de la laguna. El sargento Gus Ortega, ahora en el 2.º Regimiento de la 2.ª División de Marines, va sentado en un tractor anfibio que gruñe y se balancea hacia Betio, una isla plana de arena y cocoteros de tres kilómetros de largo.\nLa flota lleva horas bombardeándola. Desde aquí parece imposible que quede nadie vivo. Y sin embargo, cuando el tractor se acerca al arrecife, empiezan los golpes contra el blindaje, como piedras contra una lata.\nDetrás vienen las lanchas Higgins. Gus las oye frenar en seco, una tras otra, con un chirrido de coral. La marea está demasiado baja. Las lanchas no pueden pasar del arrecife.\nPor la radio, una voz incrédula: «Varadas. Están varadas. Van a tener que vadear.»\nGus se gira hacia los chicos del tractor. La mayoría no ha cumplido los veinte. Les habla como le hablaba a Danny en Pearl Harbor, tranquilo, como si les explicara cómo sacar brillo a unas botas. «Cuando bajemos, agachados, separados, y hacia el muelle largo. Pase lo que pase, seguid andando.»",
     "en": "The twentieth of November, 1943, Tarawa Atoll. It's as hot as an oven and the sun glares off the lagoon. Sergeant Gus Ortega, now with the 2nd Marine Regiment, 2nd Marine Division, sits in an amphibian tractor that growls and lurches towards Betio, a flat island of sand and palms two miles long.\nThe fleet has been shelling it for hours. From here it seems impossible that anyone is still alive. And yet, as the tractor nears the reef, the blows start hammering the armour, like stones against a tin can.\nBehind them come the Higgins boats. Gus hears them stop dead, one after another, with a screech of coral. The tide is too low. The boats can't get over the reef.\nOn the radio, a voice in disbelief. “Grounded. They're grounded. They'll have to wade.”\nGus turns to the boys in the tractor. Most of them aren't twenty yet. He speaks to them the way he spoke to Danny at Pearl Harbor, calmly, as if explaining how to shine a pair of boots. “When we get out, stay low, spread out, head for the long pier. Whatever happens, keep walking.”"
-   },
+   , "zh": "1943年11月20日，塔拉瓦环礁。热得像烤炉，太阳在潟湖水面反光。格斯·奥尔特加军士现在在第2陆战师第2团，坐在一辆吼叫着、摇晃着驶向贝蒂奥的两栖牵引车里。那是一座三公里长的平坦小岛，沙子和椰子树。\n舰队已经轰击了几个小时。从这里看，不可能还有人活着。然而，当牵引车接近礁盘，装甲上开始响起撞击，像石头砸铁皮罐。\n后面跟着希金斯艇。格斯听见它们一艘接一艘急刹，珊瑚刮得刺耳。潮水太低了。登陆艇过不了礁盘。\n电台里，一个不敢相信的声音：“搁浅了。他们搁浅了。只能涉水。”\n格斯转向牵引车里的年轻人。大多数不到二十岁。他像在珍珠港对丹尼那样对他们说话，平静，像在教他们擦靴子。“下车以后，弯腰，散开，往长栈桥去。不管发生什么，一直往前走。”"},
    "narracion_fin": {
     "es": "Al anochecer del primer día, los marines se agarran a una franja de playa tan estrecha que se cruza en cuatro zancadas, con el muro de troncos de cocotero a la espalda. Por la radio sale hacia los barcos el mensaje del coronel Shoup: siguen allí, siguen luchando. Hacen falta tres días más. Cuando todo termina, cerca de mil marines han muerto en setenta y seis horas, y de unos cuatro mil quinientos defensores solo se rinden diecisiete soldados japoneses. Gus escribe a Danny una postal que nunca llegará a enviar. «Sigo de pie. Saca brillo a las botas, cabo.»",
     "en": "At dusk on the first day, the Marines cling to a strip of beach so narrow you can cross it in four strides, with the coconut-log wall at their backs. Colonel Shoup's message goes out to the ships: they're still there, still fighting. It takes three more days. When it's over, nearly a thousand Marines have died in seventy-six hours, and of some four and a half thousand defenders only seventeen Japanese soldiers surrender. Gus writes Danny a postcard he will never get to send. “Still standing. Shine your boots, Corporal.”"
-   }
+   , "zh": "第一天傍晚，陆战队员抓着一条窄得四步就能跨过的海滩，背靠椰子树圆木墙。肖普上校的电报发往舰船：他们还在，还在打。还需要三天。一切结束时，近一千名陆战队员在七十六小时内阵亡，约四千五百名守军中只有十七名日本兵投降。格斯给丹尼写了一张明信片，始终没寄出。“我还站着。把靴子擦亮，下士。”"}
   },
   {
    "formato": 1,
@@ -471,7 +471,7 @@
    "nombre": {
     "es": "Las ruinas de Garapan",
     "en": "The Ruins of Garapan"
-   },
+   , "zh": "加拉潘废墟"},
    "plantilla": "contrafrancotirador",
    "mapa": "h_saipan",
    "ficha_mapa": {
@@ -548,19 +548,19 @@
    "briefing": {
     "es": "Principios de julio de 1944, Garapan, Saipán. La 2.ª División de Marines limpia las ruinas de la ciudad, pero tiradores japoneses escondidos en los tejados y bajo los escombros frenan el avance. Localízalos por el sonido de sus disparos, acércate a cubierto y neutralízalos uno a uno. Disparan y cambian de sitio: no te fíes del primer eco.",
     "en": "Early July 1944, Garapan, Saipan. The 2nd Marine Division is clearing the ruins of the town, but Japanese riflemen hidden on the rooftops and under the rubble are holding up the advance. Locate them by the sound of their shots, close in under cover and take them out one by one. They fire and relocate: don't trust the first echo."
-   },
+   , "zh": "1944年7月初，塞班加拉潘。第2陆战师清理城市废墟，但藏在屋顶和瓦砾下的日军射手拖住了推进。靠枪声找到他们，隐蔽接近，逐个消灭。他们开枪后就换位置：别信第一声回声。"},
    "capitulo": {
     "es": "Capítulo 5",
     "en": "Chapter 5"
-   },
+   , "zh": "第五章"},
    "narracion_inicio": {
     "es": "Principios de julio de 1944, Saipán. Garapan era la capital de la isla, una ciudad de casas de madera, tiendas y tejados de chapa. Ahora es un campo de escombros que crujen bajo las botas y de chapas que golpean con el viento. Huele a azúcar quemado: la refinería ardió hace días y el olor a melaza se pega a todo.\nLa escuadra del sargento Ortega avanza calle a calle. Con ellos va un radiotelegrafista nuevo, el soldado Raymond Begay, navajo de Arizona. Habla poco, y por la radio dice cosas que nadie más del pelotón entiende. Los japoneses tampoco: es un código hecho con su lengua, y es secreto.\nGus le ha cogido cariño. Le llama Ray y le guarda siempre la mejor ración.\nUn disparo seco, desde ningún sitio. Un marine cae en mitad de la calle. Otro disparo, desde otro lado.\nBegay se pega a la pared y escucha con la cabeza ladeada, como quien escucha el viento en el desierto. «Sargento, son dos. Uno arriba, en el depósito de agua. Otro bajo las chapas, a la izquierda. Disparan y se mueven.»\nGus asiente despacio. «Pues vamos a tener más paciencia que ellos.»",
     "en": "Early July 1944, Saipan. Garapan was the island's main town, a place of wooden houses, shops and tin roofs. Now it's a field of rubble that crunches underfoot and sheets of tin banging in the wind. It smells of burnt sugar: the refinery went up in flames days ago, and the smell of molasses clings to everything.\nSergeant Ortega's squad moves forward street by street. With them is a new radioman, Private Raymond Begay, a Navajo from Arizona. He says little, and over the radio he says things nobody else in the platoon understands. Neither do the Japanese: it's a code built from his language, and it's secret.\nGus has grown fond of him. He calls him Ray and always saves him the best ration.\nA dry shot, from nowhere. A Marine drops in the middle of the street. Another shot, from somewhere else.\nBegay presses himself against a wall and listens with his head tilted, like someone listening to the wind in the desert. “Sergeant, there are two. One up high, in the water tank. One under the tin, to the left. They fire and move.”\nGus nods slowly. “Then we'll be more patient than they are.”"
-   },
+   , "zh": "1944年7月初，塞班。加拉潘曾是岛上首府，一座木屋、店铺和铁皮屋顶的城市。现在是瓦砾场，靴子下咯吱作响，铁皮在风里拍打。空气里是烧糖味：炼糖厂几天前烧了，糖蜜的味道黏在一切上。\n奥尔特加军士的班一条街一条街推进。随行的是新来的报务员雷蒙德·贝盖列兵，亚利桑那的纳瓦霍人。他话少，电台里说的东西排里别人都听不懂。日本人也听不懂：那是用他的语言编成的密码，是机密。\n格斯很喜欢他。叫他雷，总给他留最好的口粮。\n一声干枪响，不知从哪儿来。一名陆战队员倒在街心。又一枪，从另一个方向。\n贝盖贴住墙，歪着头听，像在沙漠里听风。“军士，两个。一个在上面，水塔。一个在铁皮下，左边。他们打完就动。”\n格斯慢慢点头。“那我们就比他们更有耐心。”"},
    "narracion_fin": {
     "es": "Los tiradores de Garapan ya no disparan. Pero el último, escondido bajo un tejado hundido, alcanzó al sargento Gus Ortega mientras sacaba a un herido de la calle. Begay se queda con él hasta el final. Gus le pide que escriba a Danny y le diga que las botas, siempre limpias. Días después, en el norte de la isla, miles de soldados japoneses lanzan la mayor carga de la guerra, y en los acantilados de Marpi muchos civiles se arrojan al mar. Begay transmite el parte en navajo, con la voz firme. Luego se sienta solo, de espaldas a todos.",
     "en": "The riflemen of Garapan have stopped firing. But the last one, hidden under a collapsed roof, hit Sergeant Gus Ortega as he was dragging a wounded man out of the street. Begay stays with him to the end. Gus asks him to write to Danny and tell him: keep those boots clean. Days later, in the north of the island, thousands of Japanese soldiers launch the largest charge of the war, and at the cliffs of Marpi many civilians throw themselves into the sea. Begay sends the report in Navajo, his voice steady. Then he sits alone, his back to everyone."
-   }
+   , "zh": "加拉潘的射手不再开枪。但最后一个藏在一座塌屋顶下，在格斯·奥尔特加军士把一名伤员拖出街道时打中了他。贝盖陪他到最后。格斯让他给丹尼写信，告诉他靴子要一直干净。几天后，岛北部几千名日军发动战争中最大的一次冲锋，在马皮悬崖许多平民跳海。贝盖用纳瓦霍语发报，声音坚定。然后他独自坐下，背对所有人。"}
   },
   {
    "formato": 1,
@@ -568,7 +568,7 @@
    "nombre": {
     "es": "Tanques en la pista",
     "en": "Tanks on the Airfield"
-   },
+   , "zh": "跑道上的坦克"},
    "plantilla": "cazacarros",
    "mapa": "h_peleliu",
    "ficha_mapa": {
@@ -635,21 +635,21 @@
    "briefing": {
     "es": "15 de septiembre de 1944, Peleliu. En la tarde del desembarco, tanques ligeros japoneses con infantería encima cruzan el aeródromo hacia la playa. Con bazucas, granadas y el apoyo de los Sherman, destruye los blindados enemigos y toma la posición desde la que atacan. El calor es extremo y el coral no ofrece cobertura: muévete rápido.",
     "en": "15 September 1944, Peleliu. On the afternoon of the landing, Japanese light tanks carrying infantry charge across the airfield towards the beach. With bazookas, grenades and Sherman support, destroy the enemy armour and take the position they are attacking from. The heat is extreme and the coral offers no cover: move fast."
-   },
+   , "zh": "1944年9月15日，佩莱利乌。登陆当天下午，日军轻型坦克载着步兵穿过机场冲向海滩。用火箭筒、手榴弹和谢尔曼坦克支援，摧毁敌方装甲车，夺取他们进攻的出发阵地。酷热极端，珊瑚地没有掩护：快速移动。"},
    "hora": "dia",
    "clima": "despejado",
    "capitulo": {
     "es": "Capítulo 6",
     "en": "Chapter 6"
-   },
+   , "zh": "第六章"},
    "narracion_inicio": {
     "es": "Quince de septiembre de 1944, Peleliu. El calor es una mano sobre la boca. Los marines dicen que hay más de cuarenta grados a la sombra, y en el coral blanco no hay sombra. El agua de las cantimploras se acabó a media mañana; la que llega de los barcos viene en bidones de gasolina mal lavados y sabe a combustible.\nDanny Callahan es sargento ahora. La carta de Begay le llegó en el barco, antes del desembarco. La lleva doblada dentro del casco. No la ha vuelto a leer; no hace falta.\nSu pelotón del 5.º está tendido en el borde del aeródromo, una gran explanada de coral machacado donde todo lo que se mueve se ve desde las crestas del Umurbrogol. Leo Bianchi carga una bazuca y no ha tocado la armónica en todo el día.\nA media tarde, desde el otro lado de la pista, llega un ruido de motores ligeros y un traqueteo de cadenas. Tanques japoneses, pequeños y rápidos, con soldados agarrados encima, cruzan el aeródromo a toda velocidad hacia la playa.\n«¡Tanques! ¡Tanques en la pista!»\nLeo se arrodilla. «Sargento, dígame cuándo.»\n«Ahora, Leo. Ahora.»",
     "en": "The fifteenth of September, 1944, Peleliu. The heat is like a hand over your mouth. The Marines say it's over a hundred degrees in the shade, and there's no shade on white coral. The canteens ran dry by mid-morning; the water coming in from the ships arrives in badly rinsed fuel drums and tastes of gasoline.\nDanny Callahan is a sergeant now. Begay's letter reached him aboard ship before the landing. He keeps it folded inside his helmet. He hasn't read it again; he doesn't need to.\nHis platoon of the 5th lies along the edge of the airfield, a great expanse of crushed coral where anything that moves can be seen from the ridges of the Umurbrogol. Leo Bianchi is carrying a bazooka and hasn't touched his harmonica all day.\nIn mid-afternoon, from the far side of the strip, comes the sound of light engines and the clatter of tracks. Japanese tanks, small and fast, with soldiers clinging on top, racing across the airfield towards the beach.\n“Tanks! Tanks on the strip!”\nLeo drops to one knee. “Sarge, tell me when.”\n“Now, Leo. Now.”"
-   },
+   , "zh": "1944年9月15日，佩莱利乌。热得像一只手捂住嘴。陆战队员说阴处都四十多度，而白珊瑚地上没有阴处。水壶里的水上午过半就没了；从船上运来的水装在没洗干净的汽油桶里，一股燃料味。\n丹尼·卡拉汉现在是军士。贝盖的信在登陆前随船到了。他折好放在头盔里。没有再读；不需要。\n他那个第5团的排趴在机场边缘，一片压碎的珊瑚大平地，任何移动的东西都会从乌穆尔布罗戈尔山脊上被看见。利奥·比安奇扛着火箭筒，一整天没碰口琴。\n下午过半，跑道另一边传来轻型发动机和履带的声音。日军坦克，小而快，上面扒着士兵，全速穿过机场冲向海滩。\n“坦克！跑道上有坦克！”\n利奥跪下。“军士，什么时候？”\n“现在，利奥。现在。”"},
    "narracion_fin": {
     "es": "En pocos minutos, los tanques japoneses son chatarra humeante sobre el coral. Los Sherman, las bazucas y los cañones antitanque los han parado antes de llegar a la playa. Al día siguiente, los marines cruzan el aeródromo bajo el fuego de las crestas. Lo que nadie sabe aún es que la batalla no ha hecho más que empezar: el coronel Nakagawa ha convertido el Umurbrogol en un panal de cuevas, y la lucha durará más de dos meses. Esa noche, Leo toca la armónica muy bajito. Danny reconoce la melodía. Es la que inventó en Guadalcanal.",
     "en": "Within minutes the Japanese tanks are smoking scrap on the coral. Shermans, bazookas and antitank guns have stopped them short of the beach. The next day the Marines cross the airfield under fire from the ridges. What nobody knows yet is that the battle has only just begun: Colonel Nakagawa has turned the Umurbrogol into a honeycomb of caves, and the fighting will last more than two months. That night Leo plays his harmonica very softly. Danny recognises the tune. It's the one he made up on Guadalcanal."
-   }
+   , "zh": "几分钟内，日军坦克就成了珊瑚上冒烟的废铁。谢尔曼、火箭筒和反坦克炮在它们到海滩前拦住了。第二天，陆战队员在岭上火力下穿过机场。还没人知道的是，战斗才刚刚开始：中川上校把乌穆尔布罗戈尔变成了一片洞窟蜂窝，战斗要打两个多月。那晚，利奥很轻地吹口琴。丹尼听出那支曲子。是他在瓜达尔卡纳尔编的。"}
   },
   {
    "formato": 1,
@@ -657,7 +657,7 @@
    "nombre": {
     "es": "Arena negra",
     "en": "Black Sand"
-   },
+   , "zh": "黑沙"},
    "plantilla": "asalto",
    "mapa": "h_iwo_jima",
    "ficha_mapa": {
@@ -736,21 +736,21 @@
    "briefing": {
     "es": "19 de febrero de 1945, Iwo Jima. El 28.º Regimiento de Marines desembarca en la Playa Verde, junto al Suribachi, sobre arena volcánica en la que cada paso cuesta. Avanza desde la playa, cruza la isla hacia el aeródromo número 1 y toma las posiciones japonesas una a una. Los defensores esperan en búnkeres y túneles: escucha de dónde salen los disparos.",
     "en": "19 February 1945, Iwo Jima. The 28th Marines land on Green Beach, beside Suribachi, on volcanic sand where every step is a struggle. Advance from the beach, cross the island towards Airfield Number 1 and take the Japanese positions one by one. The defenders are waiting in bunkers and tunnels: listen for where the shots are coming from."
-   },
+   , "zh": "1945年2月19日，硫磺岛。第28陆战团在折钵山旁的绿滩登陆，火山沙上每一步都费力。从海滩推进，横穿岛屿向1号机场，逐一夺取日军阵地。守军藏在碉堡和坑道里：听枪声从哪儿来。"},
    "hora": "dia",
    "clima": "viento",
    "capitulo": {
     "es": "Capítulo 7",
     "en": "Chapter 7"
-   },
+   , "zh": "第七章"},
    "narracion_inicio": {
     "es": "Diecinueve de febrero de 1945, nueve de la mañana, Iwo Jima. La isla es un trozo de tierra negra con forma de chuleta y, en su punta sur, el volcán Suribachi, apagado y gris. Humo, vapor y olor a huevos podridos: el azufre sale del suelo.\nEl sanitario Philip Ames, al que todos llaman Doc desde Pearl Harbor, va en una lancha del 28.º Regimiento de la 5.ª División de Marines. A su lado, con la radio a la espalda, viaja Raymond Begay, destinado a la nueva división con otros hablantes del código. Se reconocieron en el barco por las cartas de Danny, y desde entonces comparten el café.\nLa lancha toca fondo. La rampa cae. La arena no es arena: es ceniza volcánica, suelta como pólvora, y los pies se hunden hasta el tobillo. Subir la primera terraza es como trepar por una montaña de azúcar.\nDurante unos minutos no dispara nadie. Silencio. Solo el oleaje y los motores.\nBegay se inclina hacia Doc. «Esto no me gusta. Es como cuando el coyote se calla.»\nY entonces la isla entera abre fuego.",
     "en": "The nineteenth of February, 1945, nine in the morning, Iwo Jima. The island is a pork-chop-shaped scrap of black earth, and at its southern tip stands Mount Suribachi, dead and grey. Smoke, steam and the smell of rotten eggs: sulphur seeps out of the ground.\nHospital Corpsman Philip Ames, whom everyone has called Doc since Pearl Harbor, rides in a landing craft of the 28th Marines, 5th Marine Division. Beside him, radio on his back, is Raymond Begay, posted to the new division with other code talkers. They recognised each other aboard ship through Danny's letters, and they've shared their coffee ever since.\nThe boat grounds. The ramp drops. The sand isn't sand: it's volcanic ash, loose as gunpowder, and your feet sink to the ankle. Climbing the first terrace is like scrambling up a mountain of sugar.\nFor a few minutes nobody fires. Silence. Only the surf and the engines.\nBegay leans towards Doc. “I don't like this. It's like when the coyote goes quiet.”\nAnd then the whole island opens fire."
-   },
+   , "zh": "1945年2月19日，上午九点，硫磺岛。这座岛是一块猪排形状的黑土地，南端是折钵山，灰暗，死火山。烟、蒸汽、臭鸡蛋味：硫磺从地里冒出来。\n从珍珠港起大家都叫“医生”的卫生员菲利普·艾姆斯在第5陆战师第28团的登陆艇上。他身边，背着电台的是雷蒙德·贝盖，和新调来的其他密码员一起分到这个新师。他们在船上凭丹尼的信认出了彼此，从那以后一起喝咖啡。\n登陆艇触底。跳板落下。沙子不是沙子：是火山灰，松得像火药，脚陷到脚踝。爬第一道台地像爬一座糖山。\n有几分钟没人开枪。寂静。只有浪和发动机。\n贝盖凑近医生。“我不喜欢这个。像郊狼不叫的时候。”\n然后整座岛开火了。"},
    "narracion_fin": {
     "es": "Antes de las once, el 28.º ha cruzado la isla de lado a lado y ha aislado el Suribachi del resto de Iwo Jima. Doc no ha parado ni un minuto: plasma, vendas, morfina, una mano en el hombro de alguien. Cuatro días después, el veintitrés, desde la playa oyen las sirenas de todos los barcos a la vez. Begay señala la cima del volcán: en el Suribachi ondea una bandera. Los hombres gritan y se abrazan. Doc no grita. Mira hacia el norte, donde la isla sigue humeando, y dice en voz baja: «Todavía queda casi todo.»",
     "en": "Before eleven, the 28th has crossed the island from shore to shore and cut Suribachi off from the rest of Iwo Jima. Doc hasn't stopped for a minute: plasma, bandages, morphine, a hand on someone's shoulder. Four days later, on the twenty-third, they hear the whistles and horns of every ship at once from the beach. Begay points to the top of the volcano: a flag is flying on Suribachi. The men cheer and hug each other. Doc doesn't cheer. He looks north, where the island is still smoking, and says quietly, “Almost all of it is still to come.”"
-   }
+   , "zh": "十一点前，第28团已经横穿全岛，把折钵山与硫磺岛其余部分隔开。医生一分钟也没停：血浆、绷带、吗啡，一只手搭在某人肩上。四天后，23日，他们从海滩听见所有舰船同时鸣笛。贝盖指着火山顶：折钵山上飘着一面旗。士兵们喊叫、拥抱。医生没有喊。他望着北边，岛上还在冒烟，低声说：“还剩几乎全部。”"}
   },
   {
    "formato": 1,
@@ -758,7 +758,7 @@
    "nombre": {
     "es": "Bajo la isla",
     "en": "Beneath the Island"
-   },
+   , "zh": "岛下"},
    "plantilla": "tuneles",
    "mapa": "h_iwo_jima",
    "ficha_mapa": {
@@ -839,21 +839,21 @@
    "briefing": {
     "es": "Marzo de 1945, norte de Iwo Jima. Los defensores japoneses combaten desde una red de túneles y cuevas y aparecen a la espalda de los marines. Encuentra las entradas de los túneles cerca de la punta Kitano, vuélalas con cargas explosivas y sal con vida. Escucha el aire que silba en las grietas y desconfía de las voces que piden ayuda.",
     "en": "March 1945, northern Iwo Jima. The Japanese defenders fight from a network of tunnels and caves and pop up behind the Marines. Find the tunnel entrances near Kitano Point, blow them with demolition charges and get out alive. Listen for air whistling from the cracks, and don't trust voices calling for help."
-   },
+   , "zh": "1945年3月，硫磺岛北部。日军守军从坑道和洞窟网中作战，出现在陆战队员背后。在北野岬附近找到坑道口，用炸药炸毁，活着出来。听裂缝里呼啸的气流，不要相信用英语求救的声音。"},
    "hora": "dia",
    "clima": "lluvia",
    "capitulo": {
     "es": "Capítulo 8",
     "en": "Chapter 8"
-   },
+   , "zh": "第八章"},
    "narracion_inicio": {
     "es": "Mediados de marzo de 1945. El norte de Iwo Jima es un laberinto de roca, grietas y barrancos que echan vapor. Cae una lluvia fría. Los marines de la 5.ª División llevan casi un mes en la isla y avanzan metro a metro, cueva a cueva, hacia la punta Kitano, el último rincón de los defensores.\nBajo sus pies hay kilómetros de túneles. El general Kuribayashi ha prohibido las cargas suicidas: sus hombres esperan bajo tierra, salen por detrás, disparan y vuelven a desaparecer. A veces suben voces japonesas por las grietas, amortiguadas, como desde el fondo de un pozo.\nDoc Ames tiene la cara gris de cansancio. Ha perdido la cuenta de los heridos. Begay no se separa de la radio y transmite en navajo la posición de cada boca de túnel para la artillería y los lanzallamas.\nUn ingeniero reparte cargas explosivas. «Buscad las bocas. Escuchad el aire que sale de las grietas: donde silba, hay túnel.»\nDoc se ajusta el brazalete. «Si alguien cae, gritad mi nombre. No sanitario: mi nombre. Los de ahí abajo también saben gritar sanitario.»",
     "en": "Mid-March 1945. The north of Iwo Jima is a maze of rock, cracks and steaming ravines. A cold rain is falling. The Marines of the 5th Division have been on the island for almost a month, advancing yard by yard, cave by cave, towards Kitano Point, the defenders' last corner.\nBeneath their feet run miles of tunnels. General Kuribayashi has forbidden suicide charges: his men wait underground, come out behind the Marines, fire and vanish again. Sometimes Japanese voices drift up through the cracks, muffled, as if from the bottom of a well.\nDoc Ames's face is grey with exhaustion. He's lost count of the wounded. Begay never leaves his radio, sending in Navajo the location of every tunnel mouth for the artillery and the flamethrowers.\nAn engineer hands out demolition charges. “Find the openings. Listen for air coming out of the cracks: where it whistles, there's a tunnel.”\nDoc straightens his armband. “If anyone goes down, shout my name. Not corpsman: my name. The men down there know how to shout corpsman too.”"
-   },
+   , "zh": "1945年3月中旬。硫磺岛北部是岩石、裂缝和冒热气的沟壑组成的迷宫。下着冷雨。第5师的陆战队员在岛上快一个月了，一米一米、一个洞窟一个洞窟地向北野岬推进，那是守军最后的角落。\n他们脚下有数公里长的坑道。栗林将军禁止自杀式冲锋：他的士兵在地下等待，从背后出来，开枪，又消失。有时日语声音从裂缝里传上来，闷闷的，像从井底。\n艾姆斯医生脸累得发灰。他已经数不清伤员。贝盖不离电台，用纳瓦霍语把每个坑道口的位置传给炮兵和喷火兵。\n一名工兵分发炸药。“找洞口。听裂缝里出来的风：有呼啸声的地方就有坑道。”\n医生扶正袖标。“有人倒下就喊我的名字。别喊卫生员：喊我的名字。下面那些人也会喊卫生员。”"},
    "narracion_fin": {
     "es": "Las bocas de los túneles están selladas y el barranco, en silencio. Pero Doc Ames no vuelve. Corrió hacia una voz que pedía ayuda en inglés, y no era un marine. Begay lo trae a hombros hasta el puesto de socorro, aunque ya no hace falta. Esa noche transmite el parte de bajas en su lengua, palabra por palabra, y al llegar a un nombre se detiene un momento antes de seguir. El veintiséis de marzo, la isla queda en silencio. Doc descansa en el cementerio de la división, al pie del Suribachi.",
     "en": "The tunnel mouths are sealed and the ravine is silent. But Doc Ames doesn't come back. He ran towards a voice calling for help in English, and it wasn't a Marine. Begay carries him on his shoulders to the aid station, though there's no longer any need. That night he sends the casualty report in his own language, word by word, and when he reaches one name he pauses a moment before going on. On the twenty-sixth of March the island falls silent. Doc rests in the division cemetery at the foot of Suribachi."
-   }
+   , "zh": "坑道口被封死，沟壑安静下来。但艾姆斯医生没有回来。他跑向一个用英语求救的声音，那不是一个陆战队员。贝盖把他背到救护站，虽然已经不需要了。那晚，他用母语报告伤亡，一个词一个词，念到一个名字时停了一下才继续。3月26日，岛上陷入寂静。医生安葬在师公墓，折钵山脚下。"}
   },
   {
    "formato": 1,
@@ -861,7 +861,7 @@
    "nombre": {
     "es": "Barro",
     "en": "Mud"
-   },
+   , "zh": "泥"},
    "plantilla": "rescate",
    "mapa": "h_okinawa",
    "ficha_mapa": {
@@ -943,20 +943,20 @@
    "briefing": {
     "es": "Mayo de 1945, frente a Shuri, Okinawa. Un marine herido ha quedado atrapado al otro lado de un barranco, escondido en una tumba de piedra en terreno japonés. Cruza las líneas enemigas bajo la lluvia, encuéntralo y tráelo de vuelta con vida. El barro frena cada paso y el ruido de la lluvia tapa los pasos del enemigo.",
     "en": "May 1945, in front of Shuri, Okinawa. A wounded Marine is trapped on the far side of a ravine, hiding in a stone tomb in Japanese territory. Cross the enemy lines in the rain, find him and bring him back alive. The mud slows every step and the noise of the rain hides the enemy's footsteps."
-   },
+   , "zh": "1945年5月，冲绳首里前线。一名受伤的陆战队员被困在沟壑另一边，藏在敌方地界的一座石墓里。冒雨穿过敌军战线，找到他，活着带回来。泥拖住每一步，雨声盖住敌人的脚步。"},
    "clima": "lluvia",
    "capitulo": {
     "es": "Capítulo 9",
     "en": "Chapter 9"
-   },
+   , "zh": "第九章"},
    "narracion_inicio": {
     "es": "Mediados de mayo de 1945, Okinawa. Lleva días lloviendo sin parar. El barro llega a las rodillas y se traga las botas, los tanques, todo. Por las laderas bajan arroyos de agua turbia. Por la noche, desde el mar, llega el estruendo de los antiaéreos de la flota: los kamikazes atacan casi a diario.\nLa 1.ª División de Marines se desangra frente a las colinas de Wana, a las puertas de Shuri. Un poco más al oeste, la 6.ª División lucha por una colina pequeña y pelada que llaman el Pan de Azúcar, que ha cambiado de manos tantas veces que nadie lleva la cuenta.\nEsta mañana, la escuadra de Leo Bianchi se adelantó demasiado por un barranco. Ha vuelto la mitad. Leo no. Un marine cubierto de barro jura que lo vio vivo, herido en una pierna, metido en una de esas tumbas familiares de piedra con forma de caparazón de tortuga, al otro lado del barranco, en terreno japonés.\nDanny ya está revisando su fusil. El teniente le dice que es una locura.\n«Sí, señor. Me llevo a tres voluntarios. Y la camilla.»",
     "en": "Mid-May 1945, Okinawa. It has been raining for days without a break. The mud is knee-deep and swallows boots, tanks, everything. Streams of murky water pour down the slopes. At night, from the sea, comes the thunder of the fleet's anti-aircraft guns: the kamikazes attack almost every day.\nThe 1st Marine Division is bleeding in front of the Wana hills, at the gates of Shuri. A little further west, the 6th Division is fighting for a small bare hill they call Sugar Loaf, which has changed hands so many times nobody is counting anymore.\nThis morning Leo Bianchi's squad pushed too far up a ravine. Half of them came back. Leo didn't. A mud-caked Marine swears he saw him alive, wounded in the leg, crawling into one of those turtle-shell family tombs of stone, on the far side of the ravine, in Japanese territory.\nDanny is already checking his rifle. The lieutenant tells him it's madness.\n“Yes, sir. I'm taking three volunteers. And the stretcher.”"
-   },
+   , "zh": "1945年5月中旬，冲绳。雨不停下了几天。泥到膝盖，吞掉靴子、坦克、一切。山坡上流下浑浊的水。夜里，海上传来舰队高射炮的轰鸣：神风飞机几乎每天都来。\n第1陆战师在首里门户的和名丘陵前流血。再往西一点，第6师在争夺一座叫“糖块”的小秃山，它易手太多次，已经没人计数。\n今天早上，利奥·比安奇的班沿一道沟壑突得太远。回来一半。利奥没有。一个满身泥的陆战队员发誓看见他活着，腿受伤，钻进沟壑另一边敌方地界那种龟壳形状的石墓里。\n丹尼已经在检查步枪。中尉说他疯了。\n“是，长官。我带三个志愿者。还有担架。”"},
    "narracion_fin": {
     "es": "Leo está pálido y helado, pero vivo, y sonríe al oír la voz de Danny en la entrada de la tumba. «Sabía que vendrías. Eres demasiado testarudo.» Lo bajan por el barranco en una camilla resbaladiza, bajo la lluvia, turnándose cada cien metros. En el puesto de socorro, un sanitario le dice a Danny que su amigo tardará meses en recuperarse, pero que no perderá la pierna. Leo le pone la armónica en la mano. «Guárdamela. Me la devuelves en casa.» Danny la guarda junto a la carta de Begay.",
     "en": "Leo is pale and frozen, but alive, and he smiles when he hears Danny's voice at the mouth of the tomb. “Knew you'd come. You're too stubborn not to.” They carry him down the ravine on a slippery stretcher in the rain, swapping bearers every hundred yards. At the aid station a corpsman tells Danny his friend will need months to recover, but he won't lose the leg. Leo presses the harmonica into his hand. “Keep it for me. Give it back to me at home.” Danny puts it away next to Begay's letter."
-   }
+   , "zh": "利奥脸色苍白冰冷，但活着，听见丹尼在墓口的声音时笑了。“我就知道你会来。你太犟了。”他们在雨里用滑溜溜的担架把他抬下沟壑，每一百米换人。救护站里，一个卫生员告诉丹尼，他的朋友要几个月才能恢复，但不会失去那条腿。利奥把口琴放到他手里。“替我收着。回家还我。”丹尼把它和贝盖的信放在一起。"}
   },
   {
    "formato": 1,
@@ -964,7 +964,7 @@
    "nombre": {
     "es": "El castillo de Shuri",
     "en": "Shuri Castle"
-   },
+   , "zh": "首里城"},
    "plantilla": "asalto",
    "mapa": "h_okinawa",
    "ficha_mapa": {
@@ -1046,21 +1046,21 @@
    "briefing": {
     "es": "29 de mayo de 1945, Okinawa. El 32.º Ejército japonés se retira de la línea de Shuri bajo el temporal y deja una retaguardia en las ruinas del castillo, su antiguo puesto de mando. Sube la colina desde el barro, toma las posiciones japonesas bandera a bandera hasta el castillo de Shuri y aguanta la última. La lluvia lo tapa todo: escucha antes de asomarte.",
     "en": "29 May 1945, Okinawa. The Japanese 32nd Army is withdrawing from the Shuri line under cover of the storm, leaving a rearguard in the ruins of the castle, its former headquarters. Climb the hill out of the mud, take the Japanese positions flag by flag up to Shuri Castle and hold the last one. The rain covers everything: listen before you show yourself."
-   },
+   , "zh": "1945年5月29日，冲绳。日军第32军在暴雨中撤出首里防线，在首里城废墟留下后卫，那是他们原来的指挥部。从泥里爬上山，一栋房一栋房地夺取日军阵地直到首里城，守住最后一处。雨会掩盖一切：探头之前先听。"},
    "hora": "dia",
    "clima": "lluvia",
    "capitulo": {
     "es": "Capítulo 10",
     "en": "Chapter 10"
-   },
+   , "zh": "第十章"},
    "narracion_inicio": {
     "es": "Veintinueve de mayo de 1945. Llueve como si el cielo se hubiera roto. Desde el amanecer corre la noticia entre los pozos: los japoneses han empezado a retirarse de la línea de Shuri hacia el sur, aprovechando el temporal, y han dejado atrás una retaguardia para cubrir la marcha.\nEn lo alto de la colina está el castillo de Shuri, el antiguo palacio de los reyes de Okinawa y ahora puesto de mando del 32.º Ejército japonés. Los acorazados lo han bombardeado durante semanas. De sus murallas solo quedan bloques de piedra caliza y árboles partidos.\nA la compañía del 5.º de Marines de Danny le llega la orden: tomarlo. Hoy.\nDanny mira a sus hombres. Casi todos son reemplazos que no estuvieron en Peleliu. Uno le pregunta si es verdad que estuvo en Pearl Harbor. Danny asiente, y el chico se le queda mirando como si viera un fantasma.\nEn el bolsillo lleva la armónica de Leo, la carta de Begay y la postal que Gus Ortega le escribió en Tarawa, la que Begay le mandó después. Tres años y medio de guerra caben en un bolsillo.\n«Vamos», dice. Y suben por el barro hacia las murallas.",
     "en": "The twenty-ninth of May, 1945. It's raining as if the sky has broken. Since dawn the news has been running from foxhole to foxhole: the Japanese have begun pulling back from the Shuri line to the south under cover of the storm, leaving a rearguard behind to cover the withdrawal.\nAt the top of the hill stands Shuri Castle, the ancient palace of the kings of Okinawa and now the headquarters of the Japanese 32nd Army. The battleships have shelled it for weeks. All that's left of its walls is blocks of limestone and shattered trees.\nDanny's company of the 5th Marines gets the order: take it. Today.\nDanny looks at his men. Nearly all of them are replacements who weren't on Peleliu. One asks if it's true he was at Pearl Harbor. Danny nods, and the kid stares at him as if he's seeing a ghost.\nIn his pocket are Leo's harmonica, Begay's letter and the postcard Gus Ortega wrote him on Tarawa, the one Begay sent on afterwards. Three and a half years of war fit in one pocket.\n“Let's go,” he says. And they climb through the mud towards the walls."
-   },
+   , "zh": "1945年5月29日。雨像天裂了一样。从天亮起，消息在散兵坑之间传开：日本人趁暴雨开始从首里防线向南撤退，留下后卫掩护。\n山顶是首里城，冲绳诸王的旧宫殿，现在是日军第32军指挥部。战列舰轰了它几个星期。城墙只剩石灰岩块和断树。\n丹尼所在的第5陆战团某连接到命令：拿下它。今天。\n丹尼看着自己的兵。几乎都是没去过佩莱利乌的补充兵。一个问他是不是真的在珍珠港待过。丹尼点头，那小伙子看着他，像看见鬼。\n他口袋里装着利奥的口琴、贝盖的信，还有格斯·奥尔特加在塔拉瓦写、后来由贝盖转寄的明信片。三年半的战争装在一个口袋里。\n“走。”他说。他们顺着泥往城墙上去。"},
    "narracion_fin": {
     "es": "A media mañana, los marines están dentro de las murallas de Shuri. Al final no hay grandes combates: solo tiradores entre las piedras y silencio. El castillo de los reyes de Okinawa es un montón de escombros bajo la lluvia. Danny se sienta en un bloque de piedra tallado hace siglos y mira hacia el sur, donde el humo marca la retirada japonesa. La batalla durará todavía tres semanas, hasta el veintidós de junio, y costará la vida a decenas de miles de civiles. Danny saca la armónica de Leo. No sabe tocarla. La sostiene igual.",
     "en": "By mid-morning the Marines are inside the walls of Shuri. In the end there is no great battle: only riflemen among the stones, and silence. The castle of the kings of Okinawa is a heap of rubble in the rain. Danny sits on a block of stone carved centuries ago and looks south, where smoke marks the Japanese retreat. The battle will go on for three more weeks, until the twenty-second of June, and will cost tens of thousands of civilian lives. Danny takes out Leo's harmonica. He doesn't know how to play it. He holds it anyway."
-   }
+   , "zh": "上午过半，陆战队员进了首里城墙。最后没有大战斗：只有石头间的射手和寂静。冲绳诸王的城堡是雨中一堆瓦砾。丹尼坐在一块几百年前雕凿的石头上，望向南方，烟标出日军的撤退。战斗还要打三个星期，到6月22日，夺走数万平民的生命。丹尼掏出利奥的口琴。他不会吹。就这么握着。"}
   }
  ]
 }

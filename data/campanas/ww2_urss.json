@@ -7,11 +7,11 @@
  "nombre": {
   "es": "La Gran Guerra Patria",
   "en": "The Great Patriotic War"
- },
+ , "zh": "伟大卫国战争"},
  "descripcion": {
   "es": "De la nieve de Moscú en 1941 a las ruinas del Reichstag en 1945. El sargento Mijaíl Sokolov y su sección de fusileros, con una tiradora de Stalingrado, un ametrallador kazajo, un estudiante con una radio y un viejo brigada, cruzan cuatro años de guerra en el frente del Este.",
   "en": "From the snows of Moscow in 1941 to the ruins of the Reichstag in 1945. Sergeant Mikhail Sokolov and his rifle section, with a sniper from Stalingrad, a Kazakh machine gunner, a student with a radio and an old sergeant major, live through four years of war on the Eastern Front."
- },
+ , "zh": "从1941年莫斯科的雪，到1945年国会大厦的废墟。米哈伊尔·索科洛夫军士和他那个步兵班——一名斯大林格勒女狙击手、一名哈萨克机枪手、一个背着电台的学生、一位老司务长——在东线走过四年战争。"},
  "personajes": [
   {
    "id": "sokolov",
@@ -19,7 +19,7 @@
    "descripcion": {
     "es": "Protagonista. Jefe de la sección. Maestro de escuela en Tula antes de la guerra; corrige la ortografía de los partes y aprende a mandar a fuerza de perder hombres.",
     "en": "Protagonist. Section leader. A schoolteacher in Tula before the war; he corrects the spelling in the reports and learns to command by losing men."
-   }
+   , "zh": "主角。班长。战前是图拉的小学教师；批改战报里的错别字，靠不断失去士兵学会指挥。"}
   },
   {
    "id": "orlova",
@@ -27,7 +27,7 @@
    "descripcion": {
     "es": "Tiradora. Obrera de la fábrica de tractores de Stalingrado, se presenta voluntaria cuando su ciudad arde. Paciente y callada, lleva la cuenta de sus disparos en un cuaderno y nunca presume.",
     "en": "Sniper. A worker at the Stalingrad tractor factory who volunteers when her city burns. Patient and quiet, she keeps a tally of her shots in a notebook and never boasts."
-   }
+   , "zh": "狙击手。斯大林格勒拖拉机厂的女工，城市燃烧时自愿参军。有耐心，话少，在小本子上记下每一次射击，从不炫耀。"}
   },
   {
    "id": "ajmetov",
@@ -35,7 +35,7 @@
    "descripcion": {
     "es": "Ametrallador kazajo de Almá-Atá, llegado al frente con la 316.ª División del general Panfílov. Echa de menos los caballos y la estepa, y canta en voz baja antes de cada combate.",
     "en": "A Kazakh machine gunner from Alma-Ata who came to the front with General Panfilov's 316th Division. He misses the horses and the steppe, and sings softly before every fight."
-   }
+   , "zh": "来自阿拉木图的哈萨克机枪手，随潘菲洛夫将军的第316师来到前线。想念马和草原，每次战斗前都低声唱歌。"}
   },
   {
    "id": "ginzburg",
@@ -43,7 +43,7 @@
    "descripcion": {
     "es": "Radiotelegrafista. Estudiante de Física de Moscú, diecinueve años y gafas siempre empañadas. Escribe en un cuaderno todo lo que ve, porque cree que alguien tendrá que contarlo.",
     "en": "Radio operator. A nineteen-year-old physics student from Moscow whose glasses are always fogged. He writes down everything he sees, because he believes someone will have to tell it."
-   }
+   , "zh": "报务员。莫斯科物理系学生，十九岁，眼镜总是起雾。把看到的一切都写进本子，因为他相信总得有人讲出来。"}
   },
   {
    "id": "belov",
@@ -51,17 +51,17 @@
    "descripcion": {
     "es": "El starshiná de la sección, veterano de la guerra de 1914 y el mayor de todos. Cocina, reparte tabaco y té, y cuida de los jóvenes como un padre gruñón.",
     "en": "The section's starshina, a veteran of the 1914 war and the oldest of them all. He cooks, hands out tobacco and tea, and looks after the young ones like a grumbling father."
-   }
+   , "zh": "班里的司务长，1914年战争的老兵，全队最年长。做饭、分烟分茶，像严厉的父亲一样照顾年轻人。"}
   }
  ],
  "prologo": {
   "es": "Escucha. El viento de octubre silba sobre los campos al oeste de Moscú y golpea la lona de la tienda como un puño. Dentro, una estufa de hierro crepita y huele a tabaco barato y a fieltro mojado. A lo lejos, hacia Volokolamsk, la artillería retumba sin descanso.\nEl sargento Mijaíl Sokolov, maestro de escuela en Tula hasta el verano, limpia el cerrojo de su fusil con un trapo. Cuenta a sus hombres sin levantar la vista: once. Ayer eran catorce.\nTimur Ajmétov, el ametrallador, engrasa su fusil ametrallador en silencio. Vino al frente con la 316.ª División del general Panfílov, desde las estepas de Kazajistán donde se crio entre caballos. Habla poco ruso y canta mucho en kazajo, siempre en voz baja.\nEn un rincón, Yasha Ginzburg, estudiante de Física de diecinueve años, se sube las gafas con los dedos entumecidos y escribe en un cuaderno. «Sargento, ¿cómo se llama este pueblo? Quiero acordarme.»\n«No hace falta acordarse de los pueblos, Yasha. Hace falta acordarse de la gente.»\nEl brigada Kuzmá Belov, que ya hizo la otra guerra, la de mil novecientos catorce, sirve té de una tetera abollada. «Bebed caliente. Mañana vienen los tanques, y el té no espera a nadie.»\nAlguien ríe. Fuera empieza a caer aguanieve sobre las trincheras. Moscú está a poco más de cien kilómetros, y detrás ya no queda sitio adonde retroceder.\nAsí empieza el camino de la sección de Sokolov. Será largo: cuatro inviernos, miles de kilómetros, una ciudad en llamas a orillas del Volga y otra en ruinas al final. Por el camino se les unirá una tiradora que no olvida nada. No todos llegarán.",
   "en": "Listen. The October wind whistles over the fields west of Moscow and beats against the tent canvas like a fist. Inside, an iron stove crackles, and the air smells of cheap tobacco and wet felt. Far off, towards Volokolamsk, the artillery rumbles without pause.\nSergeant Mikhail Sokolov, a schoolteacher in Tula until the summer, wipes his rifle bolt with a rag. He counts his men without looking up: eleven. Yesterday there were fourteen.\nTimur Akhmetov, the machine gunner, oils his light machine gun in silence. He came to the front with General Panfilov's 316th Division, from the Kazakh steppes where he grew up among horses. He speaks little Russian and sings a lot in Kazakh, always softly.\nIn a corner, Yasha Ginzburg, a nineteen-year-old physics student, pushes up his glasses with numb fingers and writes in a notebook. “Sergeant, what's this village called? I want to remember it.”\n“There's no need to remember villages, Yasha. Remember the people.”\nSergeant Major Kuzma Belov, who fought in the other war, the one in nineteen fourteen, pours tea from a dented kettle. “Drink it hot. The tanks come tomorrow, and tea waits for no one.”\nSomeone laughs. Outside, sleet begins to fall on the trenches. Moscow is little more than a hundred kilometres away, and behind them there is nowhere left to retreat.\nSo begins the road of Sokolov's section. It will be long: four winters, thousands of kilometres, a city in flames on the banks of the Volga and another in ruins at the end. Along the way they will be joined by a sniper who forgets nothing. Not all of them will make it."
- },
+ , "zh": "听。十月的风在莫斯科以西的田野上呼啸，拍打帐篷帆布，像一只拳头。里面，铁炉噼啪作响，空气里是廉价烟草和湿毡子的味道。远处，沃洛科拉姆斯克方向，炮声不停。\n米哈伊尔·索科洛夫军士，夏天前还是图拉的教师，正用布擦枪机。他低着头点人：十一个。昨天是十四个。\n机枪手铁木尔·阿赫梅托夫默默地给机枪上油。他随潘菲洛夫将军的第316师从哈萨克草原而来，在那里和马一起长大。俄语说得少，哈萨克语唱得多，总是低声。\n角落里，十九岁的物理系学生亚沙·金兹堡用冻僵的手指推了推眼镜，在本子上写。“军士，这个村子叫什么？我想记住。”\n“不用记村子，亚沙。要记人。”\n司务长库兹马·别洛夫已经打过上一场战争，1914年那场，正从一把瘪茶壶里倒茶。“喝热的。明天坦克就来，茶可不等人。”\n有人笑了。外面，雨夹雪落在战壕上。莫斯科就在一百公里出头，身后已经没有地方可退。\n索科洛夫这个班的路就这样开始。它会很长：四个冬天，几千公里，一座在伏尔加河畔燃烧的城市，和一座最后成了废墟的城市。路上会有一个什么都不忘的狙击手加入他们。不是所有人都能走到头。"},
  "epilogo": {
   "es": "Dos de mayo de mil novecientos cuarenta y cinco. Berlín ha capitulado. Por primera vez en cuatro años no se oye ningún disparo, y el silencio pesa más que el ruido. Vuelven las cosas pequeñas: un pájaro en un árbol partido, el agua que corre por una calle, unos pasos que no tienen prisa.\nLas paredes del Reichstag están llenas de nombres escritos con carbón, con tiza, con la punta de una bayoneta. Soldados de toda la Unión firman donde pueden: de Kiev, de Taskent, de Arjánguelsk, de Almá-Atá.\nSokolov busca un trozo de pared libre. Escribe despacio, con su letra de maestro, los nombres de la sección: los de los vivos y los de los que se quedaron en el camino. Al final escribe uno más: «Kuzmá Petróvich Belov. De Volokolamsk a aquí.»\nTimur escribe su nombre en kazajo y, debajo, dibuja un caballo pequeño. Yasha copia en su cuaderno todo lo que lee en la pared. «Alguien tendrá que contarlo», dice. «Y quiero que lo cuenten bien.»\nAnna llega la última. Tiene veintidós años y el pelo cortado por ella misma. Escribe solo: «Stalingrado, fábrica de tractores.» Luego se queda mirando esas palabras mucho rato.\n«¿Y ahora qué, sargento?», pregunta Yasha.\nSokolov se guarda el lápiz en el bolsillo. Piensa en su escuela, en las pizarras, en los niños que habrán crecido sin él. Piensa en los millones de personas que ya no volverán a ninguna parte.\n«Ahora volvemos a casa, Yasha. Y aprendemos a vivir con lo que hemos visto.»\nEn algún lugar de la ciudad, alguien toca un acordeón. Es una canción lenta y triste. Nadie la interrumpe.",
   "en": "The second of May, nineteen forty-five. Berlin has surrendered. For the first time in four years there is not a single shot, and the silence weighs more than the noise. Small things come back: a bird in a shattered tree, water running down a street, footsteps in no hurry.\nThe walls of the Reichstag are covered in names, written in charcoal, in chalk, with the tip of a bayonet. Soldiers from every corner of the Union sign wherever they can: from Kiev, from Tashkent, from Arkhangelsk, from Alma-Ata.\nSokolov looks for a free patch of wall. He writes slowly, in his teacher's hand, the names of the section: the living and those left behind along the way. At the end he adds one more. “Kuzma Petrovich Belov. From Volokolamsk to here.”\nTimur writes his name in Kazakh and draws a small horse underneath. Yasha copies everything he reads on the wall into his notebook. “Someone will have to tell it,” he says. “And I want it told properly.”\nAnna arrives last. She is twenty-two, her hair cut short by her own hand. She writes only: “Stalingrad, tractor factory.” Then she stands looking at those words for a long time.\n“What now, Sergeant?” Yasha asks.\nSokolov puts the pencil in his pocket. He thinks of his school, of the blackboards, of the children who will have grown up without him. He thinks of the millions of people who will never go home anywhere.\n“Now we go home, Yasha. And we learn to live with what we've seen.”\nSomewhere in the city, someone is playing an accordion. It is a slow, sad song. Nobody interrupts it."
- },
+ , "zh": "1945年5月2日。柏林投降了。四年来第一次听不见枪声，寂静比响声更沉。小事回来了：断树上一只鸟，街上流淌的水，不慌不忙的脚步。\n国会大厦的墙上写满名字，用炭、用粉笔、用刺刀尖。来自全联盟的士兵在能找到的地方签名：基辅、塔什干、阿尔汉格尔斯克、阿拉木图。\n索科洛夫找了一块空墙。他用教师的字迹慢慢写下全班的名字：活着的，和留在路上的。最后多写了一个：“库兹马·彼得罗维奇·别洛夫。从沃洛科拉姆斯克到这里。”\n铁木尔用哈萨克文写下自己的名字，下面画了一匹小马。亚沙把墙上读到的一切抄进本子。“总得有人讲出来，”他说，“而且我要他们讲得对。”\n安娜最后一个到。她二十二岁，头发自己剪的。只写了一句：“斯大林格勒，拖拉机厂。”然后盯着那些字看了很久。\n“现在呢，军士？”亚沙问。\n索科洛夫把铅笔收进口袋。他想起自己的学校、黑板、那些在他离开后长大的孩子。想起千百万再也回不到任何地方的人。\n“现在回家，亚沙。然后学着带着我们看见的一切活下去。”\n城里某处，有人拉起了手风琴。一首缓慢、悲伤的歌。没人打断。"},
  "misiones": [
   {
    "formato": 1,
@@ -69,7 +69,7 @@
    "nombre": {
     "es": "El barro de Volokolamsk",
     "en": "The Mud of Volokolamsk"
-   },
+   , "zh": "沃洛科拉姆斯克的泥"},
    "plantilla": "defensa",
    "mapa": "h_moscu",
    "ficha_mapa": {
@@ -157,21 +157,21 @@
    "briefing": {
     "es": "Finales de octubre de 1941. La 316.ª División de Fusileros defiende Volokolamsk, en la carretera de Moscú. Aguanta la posición del pueblo, protege el depósito de munición del ataque alemán y abate a los atacantes mientras se evacúa a los heridos. El barro frena a los tanques, pero no a la infantería: escucha los motores para saber por dónde llegan.",
     "en": "Late October 1941. The 316th Rifle Division is defending Volokolamsk on the Moscow road. Hold the village position, protect the ammunition dump from the German attack and cut down the attackers while the wounded are evacuated. The mud slows the tanks but not the infantry: listen to the engines to know where they are coming from."
-   },
+   , "zh": "1941年10月底。第316步兵师在莫斯科公路上的沃洛科拉姆斯克防守。守住村子的阵地，保护弹药库不被德军夺取，在伤员撤离时击退进攻者。泥会拖住坦克，却拖不住步兵：听发动机判断他们从哪边来。"},
    "hora": "dia",
    "clima": "lluvia",
    "capitulo": {
     "es": "Capítulo 1",
     "en": "Chapter 1"
-   },
+   , "zh": "第一章"},
    "narracion_inicio": {
     "es": "Llueve aguanieve sobre Volokolamsk. Los caminos son un barro espeso que se traga las botas hasta el tobillo, y cada paso suena a chapoteo cansado. Desde el oeste llega el rugido sordo de los motores alemanes y, a ratos, el silbido de un proyectil que revienta en los huertos.\nEs finales de octubre de mil novecientos cuarenta y uno. La 316.ª División del general Panfílov, llegada de Kazajistán hace pocas semanas, sostiene la carretera que lleva a Moscú.\nEl brigada Belov reparte cartuchos de una caja de madera. «Cinco peines por cabeza. Contadlos, que no hay más.»\nTimur Ajmétov apoya el fusil ametrallador en el alféizar de una casa quemada. «Sargento, en mi tierra no hay este barro. Aquí parece que el suelo quiere comernos.»\n«Pues que se coma también sus tanques», gruñe Belov.\nYasha Ginzburg, con los auriculares torcidos, levanta la mano. «El batallón ordena aguantar la entrada del pueblo y el depósito de munición hasta que salga el último carro de heridos.»\nSokolov asiente. Huele a humo mojado. «Ya lo habéis oído. Nadie se mueve hasta que pase el último carro.»",
     "en": "Sleet is falling on Volokolamsk. The roads are thick mud that swallows boots to the ankle, and every step is a weary squelch. From the west comes the dull roar of German engines and, now and then, the whistle of a shell bursting in the vegetable gardens.\nIt is late October, nineteen forty-one. General Panfilov's 316th Division, which arrived from Kazakhstan only weeks ago, is holding the road to Moscow.\nSergeant Major Belov hands out cartridges from a wooden crate. “Five clips each. Count them, there aren't any more.”\nTimur Akhmetov rests his machine gun on the sill of a burnt-out house. “Sergeant, we don't have mud like this back home. Here the ground wants to eat us.”\n“Then let it eat their tanks as well,” Belov growls.\nYasha Ginzburg, his headphones askew, raises a hand. “Battalion orders: hold the edge of the village and the ammunition dump until the last cart of wounded is out.”\nSokolov nods. The air smells of wet smoke. “You heard him. Nobody moves until the last cart is through.”"
-   },
+   , "zh": "雨夹雪落在沃洛科拉姆斯克。道路是厚厚的泥，把靴子吞到脚踝，每一步都是疲惫的啪嗒声。西边传来德军发动机的闷响，偶尔还有一发炮弹在菜园里炸开的呼啸。\n这是1941年10月底。潘菲洛夫将军的第316师几个星期前从哈萨克斯坦赶来，守着通往莫斯科的公路。\n别洛夫司务长从木箱里分子弹。“每人五个弹夹。数清楚，没有了。”\n铁木尔·阿赫梅托夫把机枪架在一座烧毁房屋的窗台上。“军士，我们那儿没有这种泥。这里的土地像是要把我们吃掉。”\n“那就把他们的坦克也吃了。”别洛夫嘟囔。\n亚沙·金兹伯格歪戴着耳机，举手。“营里命令守住村口和弹药库，直到最后一辆伤员车出去。”\n索科洛夫点头。空气里是湿烟味。“都听见了。最后一辆车过去之前，谁都不许动。”"},
    "narracion_fin": {
     "es": "El último carro de heridos se pierde por la carretera del este, con las ruedas chirriando en el barro. La sección se retira la última, de casa en casa, mientras el pueblo arde a su espalda. Volokolamsk caerá en pocos días, pero estas horas han servido: detrás de ellos ya está cavada otra línea. Yasha escribe en su cuaderno con letra temblorosa. Belov le pone una mano en el hombro. «Hoy no hemos perdido, chico. Hoy hemos ganado tiempo.»",
     "en": "The last cart of wounded disappears down the eastern road, its wheels squealing in the mud. The section pulls out last, house by house, while the village burns behind them. Volokolamsk will fall within days, but these hours have counted: another line has already been dug behind them. Yasha writes in his notebook with a shaking hand. Belov rests a hand on his shoulder. “We didn't lose today, lad. Today we bought time.”"
-   }
+   , "zh": "最后一辆伤员车消失在向东的公路上，车轮在泥里吱嘎作响。全班最后撤，一屋一屋地退，身后村子在燃烧。沃洛科拉姆斯克几天后就会陷落，但这几个小时没有白费：他们身后已经挖好了另一道防线。亚沙用发抖的字在本子上写。别洛夫把手放在他肩上。“今天我们没有输，孩子。今天我们赢得了时间。”"}
   },
   {
    "formato": 1,
@@ -179,7 +179,7 @@
    "nombre": {
     "es": "Esquís en la noche",
     "en": "Skis in the Night"
-   },
+   , "zh": "夜里的滑雪板"},
    "plantilla": "emboscada",
    "mapa": "h_moscu",
    "ficha_mapa": {
@@ -266,19 +266,19 @@
    "briefing": {
     "es": "Diciembre de 1941, contraofensiva soviética delante de Moscú. De noche y con esquís, llega sin ser visto al cruce de Dubosekovo, tiende la emboscada a la columna alemana en retirada y aguanta su reacción. Espera a que se acerquen antes de abrir fuego: la sorpresa es tu mejor arma.",
     "en": "December 1941, the Soviet counter-offensive before Moscow. At night and on skis, reach the Dubosekovo crossing unseen, ambush the retreating German column and hold out against their response. Let them come close before you open fire: surprise is your best weapon."
-   },
+   , "zh": "1941年12月，莫斯科城下的苏军反攻。夜里踩滑雪板，不被发现地到达杜博谢科沃十字路口，伏击撤退中的德军纵队，顶住他们的反应。等他们靠近再开火：突然性是你最好的武器。"},
    "capitulo": {
     "es": "Capítulo 2",
     "en": "Chapter 2"
-   },
+   , "zh": "第二章"},
    "narracion_inicio": {
     "es": "Treinta grados bajo cero. La nieve cruje como cristal bajo los esquís y el aliento se congela en la bufanda. No hay luna, pero las estrellas bastan para ver la línea negra del bosque. Muy lejos ladra un perro en una aldea vacía.\nEs diciembre de mil novecientos cuarenta y uno. El Ejército Rojo ha pasado al contraataque delante de Moscú, y los alemanes, sin ropa de invierno, retroceden por las carreteras heladas. La división del general Panfílov, que murió en noviembre, se llama ahora 8.ª de la Guardia, y persigue a las columnas enemigas hacia el oeste.\nLa sección lleva batas blancas sobre el capote. Timur desliza los esquís sin ruido. «Esto sí lo entiendo. Es como cazar zorros en la estepa.»\nYasha tirita junto a la radio. «Los exploradores dicen que una columna en retirada pasará por el cruce de Dubosekovo antes del alba.»\nSokolov conoce el cruce: allí, en noviembre, cayeron muchos compañeros frente a los tanques. «Esperaremos en la linde del bosque. Nadie dispara hasta que yo lo diga.»\nBelov se frota los guantes. «Y luego, rápido. Con este frío, hasta las balas tienen prisa.»",
     "en": "Thirty below zero. The snow crunches like glass under the skis, and breath freezes in the scarves. There is no moon, but the stars are enough to make out the black edge of the forest. Far away, a dog barks in an empty village.\nIt is December, nineteen forty-one. The Red Army has gone over to the counter-attack before Moscow, and the Germans, without winter clothing, are falling back along the frozen roads. The division of General Panfilov, who was killed in November, is now called the 8th Guards, and it is chasing the enemy columns westwards.\nThe section wears white smocks over their greatcoats. Timur glides on his skis without a sound. “This I understand. It's like hunting foxes on the steppe.”\nYasha shivers beside the radio. “The scouts say a retreating column will pass the Dubosekovo crossing before dawn.”\nSokolov knows that crossing: in November, many comrades fell there in front of the tanks. “We wait at the edge of the forest. Nobody fires until I say so.”\nBelov rubs his gloves together. “And then, fast. In this cold even the bullets are in a hurry.”"
-   },
+   , "zh": "零下三十度。雪在滑雪板下像玻璃一样吱嘎，呼出的气在围巾上结冰。没有月亮，但星星足够看清树林的黑线。很远的地方，一个空村口有狗在叫。\n这是1941年12月。红军在莫斯科城下转入反攻，没有冬装的德军沿结冰的公路后退。潘菲洛夫将军十一月阵亡，他的师现在叫近卫第8师，正向西追击敌军纵队。\n全班在白大衣外面套着军大衣。铁木尔无声地滑行。“这个我懂。就像在草原上猎狐狸。”\n亚沙在电台旁发抖。“侦察兵说，一支撤退的纵队天亮前会经过杜博谢科沃十字路口。”\n索科洛夫知道那个路口：十一月，许多同伴在那里倒在坦克前。“我们在树林边缘等。我不说，谁也不许开枪。”\n别洛夫搓着手套。“然后要快。这种冷，连子弹都急着飞。”"},
    "narracion_fin": {
     "es": "Cuando el sol rojo asoma sobre la nieve, el cruce está en silencio. Hay camiones parados con el motor helado y caballos que relinchan sin dueño. Timur se acerca a uno y le habla en kazajo hasta que el animal se calma. Yasha informa por radio con voz ronca: «Cruce despejado. Seguimos hacia el oeste.» Es la primera vez desde junio que esas palabras salen de su radio. Nadie lo celebra; hace demasiado frío. Pero todos lo han oído.",
     "en": "When the red sun rises over the snow, the crossing is silent. Lorries stand with frozen engines, and riderless horses whinny. Timur goes up to one and speaks to it in Kazakh until it calms down. Yasha reports over the radio in a hoarse voice: “Crossing clear. Moving on westwards.” It is the first time since June that those words have come out of his radio. Nobody celebrates; it is too cold. But everyone heard it."
-   }
+   , "zh": "红日从雪上升起时，十字路口一片寂静。停着的卡车发动机冻住了，无主的马在嘶鸣。铁木尔走近一匹，用哈萨克语跟它说话，直到它安静下来。亚沙用沙哑的声音报告：“路口清空。继续向西。”这是六月以来他的电台第一次发出这句话。没人欢呼；太冷了。但所有人都听见了。"}
   },
   {
    "formato": 1,
@@ -286,7 +286,7 @@
    "nombre": {
     "es": "La cota ciento dos",
     "en": "Height One Hundred and Two"
-   },
+   , "zh": "102高地"},
    "plantilla": "supervivencia",
    "mapa": "h_stalingrado",
    "ficha_mapa": {
@@ -368,21 +368,21 @@
    "briefing": {
     "es": "Stalingrado, septiembre de 1942. La 13.ª División de la Guardia acaba de cruzar el Volga y un regimiento ha recuperado la cima de Mamáyev Kurgán. Resiste en la colina las oleadas de contraataques alemanes y abate a todos los enemigos que puedas. El viento arrastra humo y polvo: fíate del oído.",
     "en": "Stalingrad, September 1942. The 13th Guards Division has just crossed the Volga, and one regiment has retaken the summit of Mamayev Kurgan. Hold the hill against waves of German counter-attacks and bring down as many enemies as you can. The wind carries smoke and dust: trust your ears."
-   },
+   , "zh": "斯大林格勒，1942年9月。近卫第13师刚渡过伏尔加河，一个团夺回了马马耶夫岗顶。在山上顶住德军反扑的波次，尽量多消灭敌人。风卷着烟和尘：靠耳朵判断。"},
    "hora": "dia",
    "clima": "viento",
    "capitulo": {
     "es": "Capítulo 3",
     "en": "Chapter 3"
-   },
+   , "zh": "第三章"},
    "narracion_inicio": {
     "es": "De noche, el Volga suena como un animal enorme y negro. Las barcas cruzan bajo las bengalas, y cada vez que una se enciende, el río entero se vuelve blanco y empiezan los disparos. El agua salta alrededor. Alguien rema con la culata del fusil.\nSeptiembre de mil novecientos cuarenta y dos. Sokolov, Timur, Yasha y Belov salieron en verano del hospital y del depósito de reemplazos, y ahora pertenecen a la 13.ª División de Fusileros de la Guardia del general Rodímtsev, que cruza el río para salvar Stalingrado. La ciudad arde de punta a punta. Huele a petróleo quemado y a polvo de ladrillo.\nNada más pisar la orilla llega la orden: subir a Mamáyev Kurgán, la cota ciento dos, la colina que domina el río y que los alemanes acaban de tomar. Un regimiento de la división debe recuperar la cima y sostenerla.\nBelov escupe ceniza. «Una colina. Siempre es una colina.»\nYasha grita por encima del estruendo. «¡Los nuestros están arriba! ¡Hay que aguantar hasta que se atrinchere el resto!»\nTimur encaja el primer disco en el fusil ametrallador. «Pues aguantemos.»",
     "en": "At night the Volga sounds like a huge black animal. The boats cross under the flares, and every time one bursts into light the whole river turns white and the shooting starts. Water leaps all around. Someone is paddling with his rifle butt.\nSeptember, nineteen forty-two. Sokolov, Timur, Yasha and Belov came out of hospital and the replacement depot over the summer, and they now belong to General Rodimtsev's 13th Guards Rifle Division, which is crossing the river to save Stalingrad. The city is burning from end to end. It smells of burning oil and brick dust.\nThe moment they step ashore the order comes: climb Mamayev Kurgan, Height one hundred and two, the hill that commands the river and that the Germans have just taken. One of the division's regiments must retake the summit and hold it.\nBelov spits out ash. “A hill. It's always a hill.”\nYasha shouts over the din. “Our lot are up top! We have to hold until the rest dig in!”\nTimur slots the first drum into the machine gun. “Then let's hold.”"
-   },
+   , "zh": "夜里，伏尔加河的声音像一头巨大漆黑的野兽。小船在照明弹下渡河，每次照明弹亮起，整条河变成白色，枪声就开始了。水在四周溅起。有人用枪托划船。\n1942年9月。索科洛夫、铁木尔、亚沙和别洛夫夏天出了医院和补充站，现在属于罗季姆采夫将军的近卫第13步兵师，正在渡河去救斯大林格勒。城市从头烧到尾。空气里是烧石油和砖灰的味道。\n刚踏上岸，命令就来了：上马马耶夫岗，102高地，俯瞰河流的那座山，德国人刚把它拿下。师里一个团必须夺回山顶并守住。\n别洛夫啐了口灰。“一座山。总是一座山。”\n亚沙在轰鸣中喊：“我们的人在上面！得坚持到其余部队筑好工事！”\n铁木尔把第一个弹盘卡进机枪。“那就坚持。”"},
    "narracion_fin": {
     "es": "Al caer la tarde, la cima sigue en manos soviéticas, si se puede llamar cima a ese campo de cráteres donde no queda ni una brizna de hierba. La tierra está tan removida que parece arada. Timur tiene las manos quemadas por el cañón del arma. Belov cuenta a la sección dos veces, en voz baja, y la segunda vez no dice el número. Sokolov mira abajo, hacia el Volga. «Mientras sigamos aquí arriba, el río es nuestro.»",
     "en": "By evening the summit is still in Soviet hands, if a field of craters without a single blade of grass can be called a summit. The earth is so churned it looks ploughed. Timur's hands are burnt from the gun barrel. Belov counts the section twice, under his breath, and the second time he doesn't say the number. Sokolov looks down towards the Volga. “As long as we're up here, the river is ours.”"
-   }
+   , "zh": "傍晚，山顶还在苏军手里——如果那片连一根草都不剩的弹坑地还能叫山顶的话。土翻得像耕过一样。铁木尔的手被枪管烫伤。别洛夫低声点了两遍名，第二遍没有说出数字。索科洛夫望向下面，望着伏尔加河。“只要我们还在上面，河就是我们的。”"}
   },
   {
    "formato": 1,
@@ -390,7 +390,7 @@
    "nombre": {
     "es": "El silo",
     "en": "The Silo"
-   },
+   , "zh": "筒仓"},
    "plantilla": "francotirador",
    "mapa": "h_stalingrado",
    "ficha_mapa": {
@@ -479,19 +479,19 @@
    "briefing": {
     "es": "Stalingrado, septiembre de 1942. Guardias e infantes de marina defienden el elevador de grano, en el sur de la ciudad. Sube a lo más alto del silo y, con el fusil de precisión, frena las oleadas alemanas que avanzan hacia la torre. Si alguna llega a la entrada, la posición caerá.",
     "en": "Stalingrad, September 1942. Guardsmen and naval infantry are defending the grain elevator in the south of the city. Climb to the top of the silo and use your sniper rifle to stop the German waves advancing on the tower. If any of them reach the entrance, the position will fall."
-   },
+   , "zh": "斯大林格勒，1942年9月。近卫军和海军陆战队员防守城南的谷物提升机。登上筒仓最高处，用狙击步枪遏制向塔楼推进的德军波次。只要有一波冲到入口，阵地就完了。"},
    "capitulo": {
     "es": "Capítulo 4",
     "en": "Chapter 4"
-   },
+   , "zh": "第四章"},
    "narracion_inicio": {
     "es": "El elevador de grano es una torre de hormigón gris que se ve desde todo el sur de la ciudad. Dentro, el trigo arde despacio y el humo es tan espeso que casi se mastica. Se oye toser en todos los pisos. Fuera, los motores de los tanques alemanes rodean la torre como lobos.\nLa sección ha cruzado media ciudad cargada de cajas de munición para los guardias de la 35.ª División y los infantes de marina que defienden el silo. Con ellos llega alguien nuevo: una muchacha delgada con un fusil Mosin con mira telescópica, la soldado Anna Orlova. Trabajaba en la fábrica de tractores. Se presentó voluntaria cuando bombardearon su barrio.\nBelov la mira de arriba abajo. «¿Cuántos años tienes, hija?»\n«Los suficientes para ver de lejos, camarada brigada.»\nUn infante de marina con camiseta a rayas señala la escalera. «Desde arriba del todo se ve hasta la estación. Si los frenas allí, no llegan a la puerta.»\nAnna sube los escalones de dos en dos. Sokolov la sigue con la mirada. «Yasha, sube con ella y con la radio. Los demás cubrimos la entrada.»",
     "en": "The grain elevator is a grey concrete tower visible from the whole south of the city. Inside, the wheat smoulders and the smoke is so thick you can almost chew it. Coughing echoes on every floor. Outside, the engines of German tanks circle the tower like wolves.\nThe section has crossed half the city carrying crates of ammunition for the Guardsmen of the 35th Division and the naval infantry defending the silo. With them comes someone new: a slight young woman carrying a Mosin rifle with a telescopic sight, Private Anna Orlova. She worked at the tractor factory. She volunteered when her neighbourhood was bombed.\nBelov looks her up and down. “How old are you, girl?”\n“Old enough to see a long way, Comrade Sergeant Major.”\nA marine in a striped vest points to the stairs. “From the very top you can see as far as the station. Stop them there and they never reach the door.”\nAnna takes the steps two at a time. Sokolov watches her go. “Yasha, go up with her and the radio. The rest of us cover the entrance.”"
-   },
+   , "zh": "谷物提升机是一座灰色混凝土高塔，城南到处都能看见。里面，小麦在慢慢燃烧，烟浓得几乎能嚼。每一层都有人在咳嗽。外面，德军坦克的发动机像狼群一样围着塔转。\n全班背着弹药箱穿过半个城市，送给防守筒仓的近卫第35师和海军陆战队员。跟他们一起来的还有一个新人：一个瘦瘦的姑娘，拿着一支带瞄准镜的莫辛纳甘，安娜·奥尔洛娃列兵。她在拖拉机厂工作。街区被炸时她自愿参了军。\n别洛夫上下打量她。“你多大了，姑娘？”\n“够从远处看清东西了，司务长同志。”\n一个穿条纹衫的海军陆战队员指着楼梯。“从最上面能看到车站。你要是在那儿挡住他们，他们就到不了门口。”\n安娜两级两级地往上跑。索科洛夫目送她。“亚沙，你带电台跟她上去。其余人守入口。”"},
    "narracion_fin": {
     "es": "Al anochecer, los atacantes se retiran entre el humo. En lo alto del silo, Anna baja la mira y respira por primera vez en horas. Ha llevado la cuenta en un cuaderno pequeño, con rayitas. Yasha la mira escribir y no pregunta nada. Belov sube con una lata de agua tibia. «Toma. Hoy te la has ganado.» En pocos días, los defensores tendrán que abrirse paso fuera de la torre en ruinas. Pero hoy, el silo ha aguantado.",
     "en": "At nightfall the attackers fall back through the smoke. At the top of the silo, Anna lowers her sight and breathes for the first time in hours. She has kept count in a small notebook, with little strokes. Yasha watches her write and asks nothing. Belov climbs up with a tin of lukewarm water. “Here. You've earned it today.” Within days the defenders will have to fight their way out of the ruined tower. But today, the silo held."
-   }
+   , "zh": "黄昏时，进攻者在烟里退去。筒仓顶上，安娜放下瞄准镜，几个钟头来第一次呼吸。她把数字记在一个小本子上，一道道短线。亚沙看着她写，什么也没问。别洛夫端着一罐温水上来。“拿着。今天这是你挣的。”几天后，守军不得不从这座废墟塔楼里突围。但今天，筒仓守住了。"}
   },
   {
    "formato": 1,
@@ -499,7 +499,7 @@
    "nombre": {
     "es": "La casa del sargento Pávlov",
     "en": "Sergeant Pavlov's House"
-   },
+   , "zh": "巴甫洛夫军士的房子"},
    "plantilla": "asalto",
    "mapa": "h_stalingrado",
    "ficha_mapa": {
@@ -590,21 +590,21 @@
    "briefing": {
     "es": "Stalingrado, finales de septiembre de 1942. Con la noche, toma la casa de Pávlov, el molino de Gerhardt y la plaza del Primero de Mayo, y aguanta en la plaza el contraataque. Es la guerra de las ruinas: habitación por habitación, con granadas y subfusiles, y con el enemigo siempre a pocos metros.",
     "en": "Stalingrad, late September 1942. Under cover of darkness, take Pavlov's House, Gerhardt's Mill and the First of May Square, then hold the square against the counter-attack. This is war in the ruins: room by room, with grenades and submachine guns, the enemy always a few metres away."
-   },
+   , "zh": "斯大林格勒，1942年9月底。趁夜夺取巴甫洛夫大楼、格拉德米林和五一广场，在广场顶住反扑。这是废墟里的战争：一间屋一间屋，用手榴弹和冲锋枪，敌人永远在几米外。"},
    "hora": "noche",
    "clima": "despejado",
    "capitulo": {
     "es": "Capítulo 5",
     "en": "Chapter 5"
-   },
+   , "zh": "第五章"},
    "narracion_inicio": {
     "es": "En el centro de Stalingrado ya no hay calles, solo montañas de ladrillo y esqueletos de edificios. Se oye el goteo de las tuberías rotas, el chasquido de los cristales bajo las botas y, de vez en cuando, una voz en alemán a pocos metros, al otro lado de una pared.\nEs finales de septiembre. Junto a la plaza del 9 de Enero, una casa de cuatro pisos sigue en pie y domina todo el barrio. El 42.º Regimiento de la Guardia ha mandado a un grupo pequeño, al mando del sargento Yákov Pávlov, a tomarla. La sección de Sokolov debe limpiar los alrededores para que puedan quedarse: la casa, el molino y la plaza que hay más allá.\nEl general Chuikov lo ha dicho claro: hay que pegarse al enemigo, tan cerca que sus aviones no puedan bombardear sin alcanzar a los suyos.\nAnna se ajusta el gorro. «Conozco este barrio. Había una fuente donde jugaban los niños.»\nTimur la mira. «Volverán a jugar.»\nBelov reparte granadas. «Primero la granada, luego tú. Siempre en ese orden.»",
     "en": "In the centre of Stalingrad there are no streets any more, only mountains of brick and the skeletons of buildings. You can hear broken pipes dripping, glass crunching under boots and, now and then, a German voice a few metres away on the other side of a wall.\nIt is late September. Beside the Ninth of January Square, a four-storey house is still standing and dominates the whole district. The 42nd Guards Regiment has sent a small group under Sergeant Yakov Pavlov to take it. Sokolov's section must clear the surroundings so they can stay: the house, the mill and the square beyond.\nGeneral Chuikov has made it clear: stay close to the enemy, so close that his planes cannot bomb without hitting their own.\nAnna straightens her cap. “I know this neighbourhood. There was a fountain where the children played.”\nTimur looks at her. “They'll play there again.”\nBelov hands out grenades. “Grenade first, then you. Always in that order.”"
-   },
+   , "zh": "斯大林格勒市中心已经没有街道，只有砖山和建筑的骨架。能听见破水管在滴，玻璃在靴子下咯吱响，偶尔墙那边几米处传来一句德语。\n这是九月底。一月九日广场旁，一座四层楼还立着，控制着整个街区。近卫第42团派了一个小组，由雅科夫·巴甫洛夫军士带领，去拿下它。索科洛夫这个班要清理周围，好让他们守住：那座楼、磨坊，还有更远处的广场。\n崔可夫将军说得很清楚：必须贴住敌人，近得让他们的飞机不敢轰炸，免得炸到自己人。\n安娜扶正帽子。“我熟悉这个街区。有个喷泉，孩子们常在那儿玩。”\n铁木尔看着她。“他们还会回来玩的。”\n别洛夫分榴弹。“先扔手榴弹，再你自己上。永远是这个顺序。”"},
    "narracion_fin": {
     "es": "Al amanecer, desde la casa de cuatro pisos llegan golpes de pico y pala: los hombres de Pávlov abren troneras y minan los accesos. Pronto llegarán más soldados, con ametralladoras y fusiles antitanque, de muchos pueblos distintos de la Unión. Aguantarán allí casi dos meses. Anna mira el barrio vacío, donde estaba la fuente. Sokolov le da un trozo de pan duro. «Come. Esta casa ya no se la llevan.»",
     "en": "At dawn, the sound of picks and shovels comes from the four-storey house: Pavlov's men are knocking out firing slits and mining the approaches. Soon more soldiers will arrive, with machine guns and anti-tank rifles, from many different peoples of the Union. They will hold out there for almost two months. Anna looks out over the empty district where the fountain used to be. Sokolov hands her a piece of stale bread. “Eat. They won't take this house now.”"
-   }
+   , "zh": "天亮时，四层楼里传来镐和铲子的声音：巴甫洛夫的人在开射击孔，在入口布雷。很快会有更多士兵带着机枪和反坦克枪赶来，来自联盟各地。他们会在那里守近两个月。安娜望着空荡的街区，望着喷泉原来的地方。索科洛夫递给她一块硬面包。“吃。这座楼他们再也拿不走了。”"}
   },
   {
    "formato": 1,
@@ -612,7 +612,7 @@
    "nombre": {
     "es": "La nave número siete",
     "en": "Workshop Number Seven"
-   },
+   , "zh": "七号车间"},
    "plantilla": "duelo",
    "mapa": "h_stalingrado",
    "ficha_mapa": {
@@ -708,19 +708,19 @@
    "briefing": {
     "es": "Stalingrado, noviembre de 1942. Sola, de noche y con niebla, pasa sin ser vista junto al viejo elevador de grano, localiza al tirador alemán que domina la fábrica de tractores y neutralízalo, y después acaba con su observador de artillería. Un solo error y te descubrirán: muévete agachada y escucha antes de disparar.",
     "en": "Stalingrad, November 1942. Alone, at night and in fog, slip unseen past the old grain elevator, find and neutralise the German sniper who dominates the tractor factory, and then deal with his artillery observer. One mistake and you will be found: stay low and listen before you shoot."
-   },
+   , "zh": "斯大林格勒，1942年11月。独自一人，趁夜雾，不被发现地经过旧谷物提升机，找到控制拖拉机厂的德军射手，干掉他，再解决他的炮兵观察员。一个错误就会被发现：弯腰移动，开枪前先听。"},
    "capitulo": {
     "es": "Capítulo 6",
     "en": "Chapter 6"
-   },
+   , "zh": "第六章"},
    "narracion_inicio": {
     "es": "Noviembre. La primera nieve cae sobre las ruinas y amortigua todos los sonidos. Por eso se oye tan bien el disparo único que llega cada mañana desde la fábrica de tractores, y el silencio que viene después.\nUn tirador alemán caza a los soldados que cruzan los patios. Lleva ya demasiados. En las trincheras se cuentan historias de un gran duelo entre Vasili Záitsev y un as enemigo; nadie sabe cuánto hay de verdad en ellas. Esto no es una historia: es la fábrica donde Anna Orlova trabajaba antes de la guerra.\n«Conozco cada nave», le dice a Sokolov en voz baja. «Sé dónde da el sol por la mañana y dónde queda la sombra.»\n«Él también lo sabe.»\n«Por eso iré de noche, con la niebla. Tiene un observador que guía a su artillería. Si cae uno, el otro se queda ciego.»\nYasha le ofrece una linterna por costumbre, se da cuenta de lo absurdo y se ríe nervioso. Belov le cose un desgarrón de la bata blanca. Timur no dice nada; le pone en la mano un terrón de azúcar.\nAnna se cuelga el fusil y desaparece entre los escombros.",
     "en": "November. The first snow falls on the ruins and muffles every sound. That is why the single shot that comes each morning from the tractor factory is so easy to hear, and the silence afterwards.\nA German sniper is hunting the soldiers who cross the yards. He has already taken too many. In the trenches there are stories of a great duel between Vasily Zaitsev and an enemy ace; nobody knows how much of them is true. This is not a story: this is the factory where Anna Orlova worked before the war.\n“I know every workshop,” she tells Sokolov quietly. “I know where the morning sun falls and where the shadow stays.”\n“So does he.”\n“That's why I'll go at night, in the fog. He has an observer directing his artillery. If one goes down, the other is blind.”\nYasha offers her a torch out of habit, realises how absurd that is and laughs nervously. Belov stitches a tear in her white smock. Timur says nothing; he presses a lump of sugar into her hand.\nAnna slings her rifle and vanishes into the rubble."
-   },
+   , "zh": "十一月。第一场雪落在废墟上，吸掉了所有声音。所以每天早晨从拖拉机厂传来的那一声单响，以及随后的寂静，才听得那么清楚。\n一名德军射手在猎杀穿过院子的士兵。已经太多了。战壕里流传着瓦西里·扎伊采夫和敌方王牌决斗的各种说法；没人知道有几分真。这不是传说：这是安娜·奥尔洛娃战前工作的工厂。\n“每个车间我都熟，”她低声对索科洛夫说，“我知道早晨太阳照在哪里，阴影落在哪里。”\n“他也知道。”\n“所以我才要夜里去，趁有雾。他有一个观察员在引导炮兵。倒下一个，另一个就瞎了。”\n亚沙习惯性地递给她手电，随即意识到荒唐，紧张地笑了。别洛夫给她缝好白大衣上的口子。铁木尔什么也没说，把一块方糖放到她手里。\n安娜背起步枪，消失在瓦砾间。"},
    "narracion_fin": {
     "es": "Antes del alba, Anna vuelve arrastrándose por la misma zanja, con la bata gris de hollín. No cuenta nada. Escribe dos rayitas en el cuaderno y, al lado, por primera vez, unas palabras: «Nave siete.» Pocos días después, el diecinueve de noviembre, el suelo tiembla al norte y al sur de la ciudad: empieza la Operación Urano. Yasha lo oye por la radio antes que nadie. «Los están rodeando. A todos.»",
     "en": "Before dawn Anna crawls back along the same trench, her smock grey with soot. She says nothing. She makes two strokes in her notebook and, next to them, for the first time, a few words: “Workshop seven.” A few days later, on the nineteenth of November, the ground shakes north and south of the city: Operation Uranus has begun. Yasha hears it on the radio before anyone else. “They're being surrounded. All of them.”"
-   }
+   , "zh": "天亮前，安娜沿着同一条沟爬回来，白大衣被烟灰染成灰色。她什么也没说。在小本子上画了两道短线，旁边第一次写了几个字：“七号车间。”几天后，11月19日，城市南北的大地颤抖起来：“天王星行动”开始了。亚沙第一个从电台听到。“他们被包围了。全部。”"}
   },
   {
    "formato": 1,
@@ -728,7 +728,7 @@
    "nombre": {
     "es": "Trigo y acero",
     "en": "Wheat and Steel"
-   },
+   , "zh": "麦与钢"},
    "plantilla": "cazacarros",
    "mapa": "h_prokhorovka",
    "ficha_mapa": {
@@ -804,21 +804,21 @@
    "briefing": {
     "es": "Prójorovka, 12 de julio de 1943, en plena batalla de Kursk. La infantería del 5.º Ejército de la Guardia defiende los accesos a la estación. Destruye los blindados alemanes que lleguen a la línea, mejor por el costado o por detrás, y asegura Prójorovka. La tormenta de la tarde convertirá el suelo en barro.",
     "en": "Prokhorovka, 12 July 1943, at the height of the Battle of Kursk. The infantry of the 5th Guards Army is defending the approaches to the station. Destroy the German armour that reaches the line, preferably from the side or rear, and secure Prokhorovka. The afternoon storm will turn the ground to mud."
-   },
+   , "zh": "普罗霍罗夫卡，1943年7月12日，库尔斯克会战正酣。近卫第5集团军的步兵防守车站前的通道。摧毁逼近防线的德军装甲车，最好打侧面或后方，确保普罗霍罗夫卡。下午的雷雨会把地面变成泥。"},
    "hora": "dia",
    "clima": "tormenta",
    "capitulo": {
     "es": "Capítulo 7",
     "en": "Chapter 7"
-   },
+   , "zh": "第七章"},
    "narracion_inicio": {
     "es": "Doce de julio de mil novecientos cuarenta y tres. Amanece caliente sobre la estepa de Kursk. El trigo llega a la cintura y huele a polvo y a gasóleo. Y luego empieza el ruido: cientos de motores a la vez, un rugido que no viene de ningún sitio y de todos, que hace vibrar el casco y los dientes.\nLa división de la sección forma ahora parte del 5.º Ejército de la Guardia, cavado en los campos junto a Prójorovka. Delante, el II Cuerpo Panzer de las SS intenta abrirse paso hacia la estación. Detrás, los T-34 del 5.º Ejército de Tanques de la Guardia salen a su encuentro a toda velocidad, para acortar la distancia con los Tiger.\nTimur ha cambiado la ametralladora por un fusil antitanque, largo como un remo. Belov le carga los cartuchos. «Al costado, Timur. Nunca de frente.»\nAnna vigila el trigo por la mira. «Viene infantería detrás de los blindados.»\nYasha grita, y por primera vez su voz no tiembla. «¡Orden: destruir los blindados que lleguen a la línea y asegurar Prójorovka!»\nPor el oeste el cielo se oscurece. Va a haber tormenta. Sokolov se ajusta el casco. «Que llueva. El barro también lucha.»",
     "en": "The twelfth of July, nineteen forty-three. Dawn comes hot over the Kursk steppe. The wheat is waist-high and smells of dust and diesel. And then the noise begins: hundreds of engines at once, a roar that comes from nowhere and everywhere, rattling helmets and teeth.\nThe section's division is now part of the 5th Guards Army, dug into the fields beside Prokhorovka. Ahead, the II SS Panzer Corps is trying to force its way to the station. Behind, the T-34s of the 5th Guards Tank Army race out to meet them at full speed, to close the distance with the Tigers.\nTimur has swapped his machine gun for an anti-tank rifle as long as an oar. Belov loads the cartridges for him. “The side, Timur. Never head-on.”\nAnna watches the wheat through her scope. “There's infantry behind the armour.”\nYasha shouts, and for the first time his voice does not shake. “Orders: destroy any armour that reaches the line and secure Prokhorovka!”\nTo the west the sky is darkening. A storm is coming. Sokolov tightens his helmet. “Let it rain. The mud fights too.”"
-   },
+   , "zh": "1943年7月12日。库尔斯克草原上的黎明很热。麦子齐腰，散发着尘土和柴油味。然后声音开始了：几百台发动机同时轰鸣，一片不知从何处来又无处不在的咆哮，震得头盔和牙齿发颤。\n全班所在的师现在属于近卫第5集团军，挖在普罗霍罗夫卡旁的田野里。前面，党卫军第2装甲军试图向车站突破。后面，近卫第5坦克集团军的T-34全速迎上去，为了缩短与“虎”式坦克的距离。\n铁木尔把机枪换成了反坦克枪，长得像一支桨。别洛夫给他装弹。“打侧面，铁木尔。永远别正面。”\n安娜透过瞄准镜盯着麦田。“装甲车后面跟着步兵。”\n亚沙喊起来，声音第一次没有发抖。“命令：摧毁逼近防线的装甲车，确保普罗霍罗夫卡！”\n西边天色暗下来。要下暴雨了。索科洛夫扶正头盔。“下吧。泥也在打仗。”"},
    "narracion_fin": {
     "es": "Al anochecer, la estepa está sembrada de hierros que arden. Los dos bandos han perdido muchísimo y ninguno ha pasado. La lluvia cae sobre los carros quemados con un siseo que no se olvida. Belov se sienta junto a Timur, que tiene la cara negra de pólvora. «¿Cuántos, hijo?» «No lo sé, brigada. No quiero saberlo.» Yasha escribe a la luz de los relámpagos. Al día siguiente, el mando alemán suspende su ofensiva. Ya no volverá a atacar así en el Este.",
     "en": "By nightfall the steppe is strewn with burning iron. Both sides have lost a great deal, and neither has broken through. Rain falls on the burnt-out tanks with a hiss no one forgets. Belov sits down beside Timur, whose face is black with powder. “How many, son?” “I don't know, Sergeant Major. I don't want to know.” Yasha writes by the light of the lightning. The next day the German command calls off its offensive. It will never attack like this in the East again."
-   }
+   , "zh": "傍晚，草原上散满燃烧的钢铁。双方都损失惨重，谁也没能通过。雨落在烧毁的战车上，发出一种忘不掉的嘶嘶声。别洛夫坐到铁木尔身边，铁木尔满脸火药黑。“多少，孩子？”“不知道，司务长。我不想知道。”亚沙借着闪电的光写。第二天，德军指挥部中止了攻势。东线再也不会这样进攻了。"}
   },
   {
    "formato": 1,
@@ -826,7 +826,7 @@
    "nombre": {
     "es": "Los tejados de Bobruisk",
     "en": "The Rooftops of Bobruisk"
-   },
+   , "zh": "博布鲁伊斯克的屋顶"},
    "plantilla": "contrafrancotirador",
    "mapa": "h_bagration",
    "ficha_mapa": {
@@ -902,19 +902,19 @@
    "briefing": {
     "es": "Bobruisk, finales de junio de 1944, durante la Operación Bagration. Varios tiradores alemanes escondidos en lo alto frenan el avance de tu compañía. Localízalos por el sonido de sus disparos, neutralízalos uno a uno y toma Bobruisk. No te quedes quieto en campo abierto.",
     "en": "Bobruisk, late June 1944, during Operation Bagration. Several German snipers hidden up high are holding up your company. Locate them by the sound of their shots, neutralise them one by one and take Bobruisk. Don't stand still in the open."
-   },
+   , "zh": "博布鲁伊斯克，1944年6月底，“巴格拉季昂行动”期间。几名藏在高处的德军射手拖住了你连的推进。靠枪声找到他们，逐个消灭，拿下博布鲁伊斯克。不要在开阔地停留。"},
    "capitulo": {
     "es": "Capítulo 8",
     "en": "Chapter 8"
-   },
+   , "zh": "第八章"},
    "narracion_inicio": {
     "es": "Bielorrusia, finales de junio de mil novecientos cuarenta y cuatro. Hace calor y zumban los mosquitos de los pantanos. Hace una semana, la sección cruzó ciénagas que el enemigo creía intransitables, por caminos de troncos que los zapadores tendían de noche. Se oía crujir la madera bajo las ruedas de los cañones y chapotear a los caballos.\nLa Operación Bagration avanza más deprisa que ninguna ofensiva anterior. El 1.º Frente Bielorruso ha cercado Bobruisk, y dentro de la ciudad hay miles de soldados alemanes atrapados junto al río Berézina.\nPero la sección no puede avanzar por la calle principal: alguien dispara desde los tejados. Un tiro, una baja, silencio.\nAnna, que ahora lleva galones de sargento menor, se tumba detrás de un carro volcado. «Son varios. Uno en el campanario, otro en el depósito de agua. Los demás cambian de sitio.»\nBelov se seca el sudor de la frente. «Tú que tienes buen oído, cuéntalos.»\nSokolov le pasa los prismáticos a Yasha. «Marca cada disparo en el plano. Cuando sepamos dónde están todos, entramos.»",
     "en": "Belorussia, late June, nineteen forty-four. It is hot and the swamp mosquitoes are whining. A week ago the section crossed marshes the enemy thought impassable, along log roads the sappers laid at night. You could hear the timber creak under the gun wheels and the horses splashing.\nOperation Bagration is advancing faster than any offensive before it. The 1st Belorussian Front has encircled Bobruisk, and inside the town thousands of German soldiers are trapped beside the Berezina river.\nBut the section cannot advance up the main street: someone is firing from the rooftops. One shot, one casualty, silence.\nAnna, now wearing the stripes of a junior sergeant, drops down behind an overturned cart. “There are several. One in the bell tower, another in the water tower. The rest keep moving.”\nBelov wipes the sweat from his brow. “You've got the good ears. Count them.”\nSokolov passes the binoculars to Yasha. “Mark every shot on the map. Once we know where they all are, we go in.”"
-   },
+   , "zh": "白俄罗斯，1944年6月底。天热，沼泽的蚊子嗡嗡。一个星期前，全班穿过敌人认为无法通行的沼泽，走工兵夜里铺的圆木路。木头在炮车轮下吱嘎，马匹在泥水里啪嗒。\n“巴格拉季昂行动”比以往任何攻势推进得都快。白俄罗斯第1方面军包围了博布鲁伊斯克，城里有几千名德军士兵被围在别列津纳河边。\n但全班没法沿主街推进：有人从屋顶开枪。一枪，一个伤亡，沉默。\n安娜现在挂着下士肩章，趴在一辆翻倒的卡车后。“好几个。一个在钟楼，一个在水塔。其余的换位置。”\n别洛夫擦着额头的汗。“你耳朵好，数数。”\n索科洛夫把望远镜递给亚沙。“把每一枪都标在地图上。等我们知道所有人都在哪儿，就进去。”"},
    "narracion_fin": {
     "es": "Al caer el último tirador, las calles de Bobruisk se llenan de soldados soviéticos y de vecinos que salen de los sótanos con los ojos entornados por la luz. Una anciana le da a Belov un huevo cocido envuelto en un pañuelo, y él se lo pasa a Yasha sin decir nada. Esa noche, el cerco se cierra del todo. Belov se sienta a fumar junto a Sokolov. «Tres años para volver aquí, Misha. Ahora iremos rápido.»",
     "en": "When the last sniper falls, the streets of Bobruisk fill with Soviet soldiers and with townspeople coming up from the cellars, squinting at the light. An old woman gives Belov a boiled egg wrapped in a handkerchief, and he passes it to Yasha without a word. That night the encirclement closes completely. Belov sits down to smoke beside Sokolov. “Three years to get back here, Misha. Now we'll move fast.”"
-   }
+   , "zh": "最后一个射手倒下时，博布鲁伊斯克的街上满是苏军士兵和从地下室出来的居民，被光刺得眯着眼。一位老妇人把用手帕包着的煮鸡蛋塞给别洛夫，别洛夫什么也没说，转手给了亚沙。那晚，包围圈彻底合拢。别洛夫坐到索科洛夫旁边抽烟。“三年才回到这里，米沙。现在我们要快了。”"}
   },
   {
    "formato": 1,
@@ -922,7 +922,7 @@
    "nombre": {
     "es": "El piloto del Ilyushin",
     "en": "The Ilyushin Pilot"
-   },
+   , "zh": "伊尔-2的飞行员"},
    "plantilla": "rescate",
    "mapa": "h_bagration",
    "ficha_mapa": {
@@ -1003,20 +1003,20 @@
    "briefing": {
     "es": "Afueras de Minsk, noche del 2 de julio de 1944. Un piloto soviético derribado se esconde cerca de la estación, en territorio todavía enemigo. Llega sin ser visto al puente de la carretera, encuentra al piloto y tráelo de vuelta con vida. Es una misión de sigilo: si salta la alarma, llegarán refuerzos alemanes.",
     "en": "Outskirts of Minsk, night of 2 July 1944. A downed Soviet pilot is hiding near the station, in territory still held by the enemy. Reach the road bridge unseen, find the pilot and bring him back alive. This is a stealth mission: if the alarm goes up, German reinforcements will arrive."
-   },
+   , "zh": "明斯克郊外，1944年7月2日夜。一名被击落的苏军飞行员藏在车站附近，仍在敌占区。不被发现地到达公路桥，找到飞行员，活着带回来。这是一次潜行任务：警报一响，德军增援就会赶到。"},
    "clima": "niebla",
    "capitulo": {
     "es": "Capítulo 9",
     "en": "Chapter 9"
-   },
+   , "zh": "第九章"},
    "narracion_inicio": {
     "es": "Noche del dos de julio. Las noches de verano en Bielorrusia son cortas y claras, pero esta vez la niebla sube del río y lo cubre todo de algodón. Se oyen camiones alemanes en retirada, motores que tosen, órdenes en voz baja y, muy lejos, el retumbo de los cañones que se acercan a Minsk.\nPor la tarde, un avión de ataque Ilyushin Il-2 cayó envuelto en humo junto a las vías, cerca de la estación. Los partisanos dicen que el piloto está vivo, herido, escondido en una caseta del ferrocarril, y que una patrulla alemana lo busca casa por casa.\n«Mañana entraremos en Minsk», dice Sokolov. «Pero mañana puede ser tarde para él.»\nVa con un grupo pequeño: Anna, Timur y Yasha. Belov se queda con el resto de la sección, refunfuñando. «Volved todos, ¿me oís? No pienso escribir más cartas a ninguna madre.»\nTimur se ata trapos en las botas para no hacer ruido. Anna deja el fusil de mira y coge un subfusil. Yasha se cuelga la radio a la espalda.\n«Primero, el puente de la carretera, sin que nadie nos vea», susurra Sokolov. «Luego, la estación.»",
     "en": "The night of the second of July. Summer nights in Belorussia are short and light, but this time fog rises from the river and covers everything like cotton wool. You can hear German lorries retreating, coughing engines, orders given quietly and, far away, the rumble of guns closing in on Minsk.\nThat afternoon an Ilyushin Il-2 attack plane went down trailing smoke beside the railway, near the station. The partisans say the pilot is alive but wounded, hiding in a railway hut, and that a German patrol is searching for him house by house.\n“Tomorrow we'll be in Minsk,” Sokolov says. “But tomorrow may be too late for him.”\nHe takes a small group: Anna, Timur and Yasha. Belov stays behind with the rest of the section, grumbling. “Come back, all of you, do you hear? I'm not writing any more letters to anyone's mother.”\nTimur ties rags around his boots to muffle his steps. Anna leaves her scoped rifle and takes a submachine gun. Yasha slings the radio on his back.\n“First the road bridge, without anyone seeing us,” Sokolov whispers. “Then the station.”"
-   },
+   , "zh": "7月2日夜。白俄罗斯的夏夜很短、很亮，但这次雾从河上升起，把所有东西裹进棉花里。能听见撤退的德军卡车、咳嗽般的发动机、低低的命令，很远的地方还有逼近明斯克的炮声。\n下午，一架伊尔-2强击机冒着烟坠落在车站附近的铁路旁。游击队说飞行员活着，受了伤，藏在铁路小屋里，一队德军正挨家挨户搜。\n“明天我们进明斯克，”索科洛夫说，“但对他，明天可能太晚。”\n他带一个小队：安娜、铁木尔和亚沙。别洛夫和班里其余人留下，嘟嘟囔囔。“都给我回来，听见没有？我不想再给哪个母亲写信了。”\n铁木尔在靴子上缠布，免得出声。安娜放下狙击步枪，拿起冲锋枪。亚沙把电台背在背上。\n“先过公路桥，不被发现，”索科洛夫低声说，“然后去车站。”"},
    "narracion_fin": {
     "es": "El piloto es un muchacho de Sarátov con la pierna rota y la cara negra de aceite. No deja de dar las gracias en voz baja mientras Timur lo carga a la espalda. Al amanecer, los primeros tanques soviéticos entran en Minsk. La ciudad está casi toda en ruinas; tres años de ocupación han dejado heridas que no se ven desde un tanque. Yasha lo apunta todo. Dos semanas después verá en un periódico a decenas de miles de prisioneros alemanes desfilando por las calles de Moscú.",
     "en": "The pilot is a lad from Saratov with a broken leg and a face black with oil. He keeps whispering his thanks while Timur carries him on his back. At dawn the first Soviet tanks roll into Minsk. The city is almost entirely in ruins; three years of occupation have left wounds you cannot see from a tank. Yasha writes it all down. Two weeks later he will see a newspaper photograph of tens of thousands of German prisoners marching through the streets of Moscow."
-   }
+   , "zh": "飞行员是个萨拉托夫的小伙子，腿断了，满脸油黑。铁木尔背着他，他不停低声道谢。天亮时，第一批苏军坦克进入明斯克。城市几乎全是废墟；三年占领留下的伤，从坦克上是看不见的。亚沙把一切都记下来。两个星期后，他会在报纸上看见几万名德军俘虏走过莫斯科街头。"}
   },
   {
    "formato": 1,
@@ -1024,7 +1024,7 @@
    "nombre": {
     "es": "Los reflectores",
     "en": "The Searchlights"
-   },
+   , "zh": "探照灯"},
    "plantilla": "golpe_de_mano",
    "mapa": "h_seelow",
    "ficha_mapa": {
@@ -1113,20 +1113,20 @@
    "briefing": {
     "es": "Colinas de Seelow, madrugada del 16 de abril de 1945. Un grupo pequeño debe cegar la defensa alemana antes del gran asalto. Vuela la central de comunicaciones junto a los diques del Oderbruch, elimina al comandante de la guarnición en la estación de Seelow y aguanta hasta que llegue el resto de la compañía. Muévete agachado y en silencio mientras puedas.",
     "en": "Seelow Heights, before dawn on 16 April 1945. A small group must blind the German defence before the great assault. Blow up the communications centre by the Oderbruch dykes, eliminate the garrison commander at Seelow station and hold on until the rest of the company arrives. Stay low and silent for as long as you can."
-   },
+   , "zh": "泽洛高地，1945年4月16日凌晨。一个小队必须在大总攻前弄瞎德军防御。炸毁奥得河沼泽堤坝旁的通信中心，干掉泽洛车站的守备司令，坚持到连队主力到达。能不动声色就弯腰潜行。"},
    "clima": "niebla",
    "capitulo": {
     "es": "Capítulo 10",
     "en": "Chapter 10"
-   },
+   , "zh": "第十章"},
    "narracion_inicio": {
     "es": "Tres de la madrugada del dieciséis de abril de mil novecientos cuarenta y cinco. Miles de cañones disparan a la vez a orillas del Oder y la tierra entera tiembla. Luego, de golpe, se encienden ciento cuarenta y tres reflectores apuntando al frente. Querían cegar al enemigo, pero la luz rebota en la niebla y en el humo, y deslumbra también a los propios atacantes.\nLa sección avanza por el Oderbruch, un valle llano y encharcado, cortado por diques y canales. Delante se levanta la escarpa de las colinas de Seelow. Arriba esperan los cañones del 9.º Ejército alemán.\nLa orden es para un grupo pequeño: colarse entre los diques, volar la central de comunicaciones que dirige el fuego enemigo y alcanzar al comandante de la guarnición en la estación de Seelow. Sin él y sin teléfonos, la defensa quedará sorda.\nBelov se ajusta el casco con manos que ya tiemblan un poco. «Cuatro años, Misha. Desde Volokolamsk.»\n«Y setenta kilómetros hasta Berlín, Kuzmá Petróvich.»\nAnna tapa la mira con un trapo para que no brille. Timur reza en kazajo. Yasha baja el volumen de la radio. «Silencio total a partir de aquí.»",
     "en": "Three in the morning, the sixteenth of April, nineteen forty-five. Thousands of guns fire at once along the Oder, and the whole earth shakes. Then, suddenly, a hundred and forty-three searchlights blaze towards the front. They were meant to blind the enemy, but the light bounces off the fog and smoke and dazzles the attackers too.\nThe section moves through the Oderbruch, a flat, waterlogged valley cut by dykes and canals. Ahead rises the escarpment of the Seelow Heights. At the top wait the guns of the German Ninth Army.\nThe order is for a small group: slip between the dykes, blow up the communications centre directing the enemy fire and reach the garrison commander at Seelow station. Without him and without telephones, the defence will be deaf.\nBelov straps on his helmet with hands that have begun to shake a little. “Four years, Misha. Since Volokolamsk.”\n“And seventy kilometres to Berlin, Kuzma Petrovich.”\nAnna covers her scope with a rag so it won't glint. Timur prays in Kazakh. Yasha turns the radio down. “Total silence from here on.”"
-   },
+   , "zh": "1945年4月16日凌晨三点。奥得河边几千门炮同时开火，整个大地在颤抖。然后，一百四十三部探照灯突然亮起，直射前线。他们想晃瞎敌人，但光在雾和烟里反射，也晃花了进攻者自己。\n全班穿过奥得河沼泽——一片平坦积水的谷地，被堤坝和运河切开。前面立着泽洛高地的陡坡。上面等着德军第9集团军的炮。\n命令是给一个小队的：从堤坝之间摸过去，炸毁指挥敌方火力的通信中心，拿下泽洛车站的守备司令。没有他，没有电话，防御就会变聋。\n别洛夫扶正头盔，手已经有点抖。“四年了，米沙。从沃洛科拉姆斯克起。”\n“离柏林还有七十公里，库兹马·彼得罗维奇。”\n安娜用布遮住瞄准镜，免得反光。铁木尔用哈萨克语祈祷。亚沙调低电台音量。“从这里开始，完全静默。”"},
    "narracion_fin": {
     "es": "Cuando amanece, la estación de Seelow está en silencio y los cables del puesto alemán cuelgan arrancados. Pero en el último dique, una ráfaga ha alcanzado a Kuzmá Belov. Muere en brazos de Sokolov, con la radio de Yasha zumbando al lado. Sus últimas palabras son para el té: «Que no se enfríe.» Lo entierran junto a un canal, bajo un abedul, y Anna deja encima su gorro. Las colinas no caerán hasta tres días después. Berlín ya está cerca.",
     "en": "When dawn comes, Seelow station is silent and the cables of the German post hang torn out. But on the last dyke a burst of fire has caught Kuzma Belov. He dies in Sokolov's arms, with Yasha's radio humming beside them. His last words are about the tea: “Don't let it go cold.” They bury him by a canal, under a birch tree, and Anna leaves her cap on the grave. The Heights will not fall for another three days. Berlin is close now."
-   }
+   , "zh": "天亮时，泽洛车站一片寂静，德军哨所的电线被扯断垂着。但在最后一道堤上，一梭子弹打中了库兹马·别洛夫。他死在索科洛夫怀里，亚沙的电台在旁边嗡嗡作响。他最后的话是关于茶的：“别让它凉了。”他们把他埋在一道运河边、一棵白桦下，安娜把自己的帽子放在上面。高地三天后才陷落。柏林已经很近了。"}
   },
   {
    "formato": 1,
@@ -1134,7 +1134,7 @@
    "nombre": {
     "es": "El puente Moltke",
     "en": "The Moltke Bridge"
-   },
+   , "zh": "毛奇桥"},
    "plantilla": "vigia",
    "mapa": "h_berlin",
    "ficha_mapa": {
@@ -1225,19 +1225,19 @@
    "briefing": {
     "es": "Berlín, 28 de abril de 1945. Para llegar al Reichstag hay que cruzar el río Spree por el puente Moltke. Sube a una posición alta, cubre con el fusil de precisión a tus compañeros mientras toman el puente y ayúdalos a aguantar el contraataque. Los tiradores enemigos también buscan posiciones altas: no te expongas.",
     "en": "Berlin, 28 April 1945. To reach the Reichstag the river Spree must be crossed by the Moltke Bridge. Climb to a high position, cover your comrades with your sniper rifle while they take the bridge, and help them hold it against the counter-attack. Enemy snipers are looking for high ground too: don't expose yourself."
-   },
+   , "zh": "柏林，1945年4月28日。要到达国会大厦，必须从毛奇桥渡过施普雷河。登上高处阵地，用狙击步枪掩护同伴夺桥，并帮他们顶住反扑。敌方射手也在找高处：不要暴露自己。"},
    "capitulo": {
     "es": "Capítulo 11",
     "en": "Chapter 11"
-   },
+   , "zh": "第十一章"},
    "narracion_inicio": {
     "es": "Berlín, veintiocho de abril. La ciudad entera arde. El humo tapa el sol a mediodía y al atardecer el cielo es de un color cobre sucio. Se oyen los cohetes de los Katiusha, derrumbes lejanos, el agua que gotea de las tuberías reventadas y, en los sótanos, voces de civiles que no se atreven a salir.\nLo que queda de la sección forma parte ahora de la 150.ª División de Fusileros, en el 3.er Ejército de Choque. Delante está el río Spree y, sobre él, el puente Moltke, dañado por una voladura y lleno de barricadas. Al otro lado se alza el enorme Ministerio del Interior, al que los soldados llaman la casa de Himmler, y más allá, el Reichstag.\nAnna sube a la última planta de un edificio sin tejado, con el fusil de mira. Ha pedido ir sola. «Desde aquí veo el puente entero. Os cubro hasta que lleguéis a la otra orilla y os hagáis fuertes.»\nTimur le deja un saco con munición. «No te asomes dos veces por el mismo hueco.»\nSokolov mira el agua oscura del Spree. Piensa en Belov. «Vamos a cruzar. Y vamos a quedarnos.»",
     "en": "Berlin, the twenty-eighth of April. The whole city is burning. Smoke hides the sun at midday, and by evening the sky is a dirty copper colour. You can hear Katyusha rockets, distant collapses, water dripping from burst pipes and, in the cellars, the voices of civilians who dare not come out.\nWhat is left of the section now belongs to the 150th Rifle Division of the 3rd Shock Army. Ahead lies the river Spree and, across it, the Moltke Bridge, damaged by demolition charges and choked with barricades. On the far side stands the huge Ministry of the Interior, which the soldiers call Himmler's house, and beyond it, the Reichstag.\nAnna climbs to the top floor of a roofless building with her scoped rifle. She asked to go alone. “From here I can see the whole bridge. I'll cover you until you reach the other bank and dig in.”\nTimur leaves her a bag of ammunition. “Never look out of the same hole twice.”\nSokolov gazes at the dark water of the Spree. He thinks of Belov. “We're going to cross. And we're going to stay.”"
-   },
+   , "zh": "柏林，4月28日。整座城市在燃烧。烟在正午遮住太阳，傍晚天空是一种脏铜色。能听见喀秋莎的呼啸、远处的坍塌、破水管滴下的水，还有地下室里不敢出来的平民的声音。\n班里剩下的人现在属于突击第3集团军第150步兵师。前面是施普雷河，河上是毛奇桥，被炸坏，堆满街垒。对岸立着庞大的内政部大楼，士兵们叫它“希姆莱之家”，再过去就是国会大厦。\n安娜带着狙击步枪上了一个没有屋顶的楼顶。她要求独自去。“从这儿能看见整座桥。你们到对岸站稳之前，我掩护。”\n铁木尔给她留下一袋弹药。“别在同一个洞探两次头。”\n索科洛夫望着施普雷河暗色的水。想起别洛夫。“我们过去。然后守住。”"},
    "narracion_fin": {
     "es": "Al caer la noche, los primeros soldados soviéticos se aferran a la otra orilla del Spree. La casa de Himmler escupe fuego desde todas las ventanas, pero la cabeza de puente aguanta. Anna baja de su edificio con los dedos agarrotados. En la escalera se cruza con una niña alemana que la mira asustada desde la puerta de un sótano. Anna se quita el gorro y le da su terrón de azúcar, como hizo Timur con ella en Stalingrado. Luego sigue bajando sin decir nada.",
     "en": "As night falls, the first Soviet soldiers cling to the far bank of the Spree. Himmler's house spits fire from every window, but the bridgehead holds. Anna comes down from her building with cramped fingers. On the stairs she passes a German girl who stares at her, frightened, from a cellar doorway. Anna takes off her cap and gives the girl her lump of sugar, the way Timur once did for her in Stalingrad. Then she carries on down without a word."
-   }
+   , "zh": "入夜，第一批苏军士兵抓住施普雷河对岸。“希姆莱之家”从每一扇窗户喷火，但桥头堡守住了。安娜从楼上下来，手指僵直。楼梯上，她碰见一个德国小女孩，正从地下室门口害怕地看着她。安娜摘下帽子，把自己的方糖给她，像当年在斯大林格勒铁木尔对她那样。然后她继续下楼，什么也没说。"}
   },
   {
    "formato": 1,
@@ -1245,7 +1245,7 @@
    "nombre": {
     "es": "El Reichstag",
     "en": "The Reichstag"
-   },
+   , "zh": "国会大厦"},
    "plantilla": "asalto",
    "mapa": "h_berlin",
    "ficha_mapa": {
@@ -1337,21 +1337,21 @@
    "briefing": {
     "es": "Berlín, 30 de abril de 1945. Último asalto hacia el Reichstag. Cruza de nuevo el puente Moltke, toma la casa de Himmler y llega al Tiergarten, y aguanta allí para cubrir el flanco de las compañías que asaltan el Reichstag. Es la misión más dura de la campaña: avanza de cobertura en cobertura y no te separes de tu sección.",
     "en": "Berlin, 30 April 1945. The final assault towards the Reichstag. Cross the Moltke Bridge again, take Himmler's house and reach the Tiergarten, then hold there to cover the flank of the companies storming the Reichstag. This is the hardest mission of the campaign: move from cover to cover and stay with your section."
-   },
+   , "zh": "柏林，1945年4月30日。向国会大厦的最后突击。再次越过毛奇桥，拿下“希姆莱之家”，抵达蒂尔加滕，并在那里守住，掩护突击国会大厦各连的侧翼。这是战役中最艰难的任务：从一个掩体推进到另一个，不要离开你的班。"},
    "hora": "dia",
    "clima": "despejado",
    "capitulo": {
     "es": "Capítulo 12",
     "en": "Chapter 12"
-   },
+   , "zh": "第十二章"},
    "narracion_inicio": {
     "es": "Treinta de abril de mil novecientos cuarenta y cinco. En la plaza frente al Reichstag hay trincheras inundadas, alambradas, cañones antiaéreos y un foso lleno de agua. El edificio, con la cúpula de hierro reventada, se recorta contra el humo. Desde el Tiergarten, el gran parque convertido en un bosque de tocones, disparan los cañones de la torre antiaérea del zoo.\nLa sección vuelve a cruzar el puente Moltke con los refuerzos, atraviesa las ruinas del ministerio pasillo a pasillo, y debe tomar la linde del Tiergarten para que las compañías de asalto lleguen al Reichstag sin que les disparen por el flanco.\nYasha, delgado como un palo, aprieta la radio contra el pecho. «Sargento, si salimos de esta, ¿qué será lo primero que haga?»\n«Volver a mi escuela de Tula y enseñar a los niños a escribir bien su nombre.»\nTimur sonríe por primera vez en días. «Yo, montar a caballo hasta que se me olvide todo esto.»\nAnna no dice nada. Mira el edificio y luego mira a sus compañeros, los que quedan.\nSokolov se pone en pie. «Por Kuzmá Petróvich. Adelante.»",
     "en": "The thirtieth of April, nineteen forty-five. In the square in front of the Reichstag there are flooded trenches, barbed wire, anti-aircraft guns and a moat full of water. The building, its iron dome burst open, stands out against the smoke. From the Tiergarten, the great park turned into a forest of stumps, the guns of the Zoo flak tower are firing.\nThe section crosses the Moltke Bridge again with the reinforcements, fights through the ruins of the ministry corridor by corridor, and must take the edge of the Tiergarten so the assault companies can reach the Reichstag without being shot at from the flank.\nYasha, thin as a rake, clutches the radio to his chest. “Sergeant, if we get out of this, what's the first thing you'll do?”\n“Go back to my school in Tula and teach the children to write their names properly.”\nTimur smiles for the first time in days. “Me, I'll ride a horse until I forget all this.”\nAnna says nothing. She looks at the building, then at her comrades, the ones who are left.\nSokolov gets to his feet. “For Kuzma Petrovich. Forward.”"
-   },
+   , "zh": "1945年4月30日。国会大厦前的广场上有积水的战壕、铁丝网、高射炮和一条灌满水的壕沟。大厦的鐵穹顶被炸开，映在烟里。蒂尔加滕——那座变成树桩森林的大公园——那边，动物园高射炮塔的火炮在射击。\n全班随增援再次越过毛奇桥，穿过内政部废墟，一条走廊一条走廊地打，必须拿下蒂尔加滕边缘，让突击连到达国会大厦时不被侧射。\n瘦得像根棍子的亚沙把电台抱在胸前。“军士，要是我们能活着出去，你第一件事做什么？”\n“回图拉的学校，教孩子们把自己的名字写对。”\n铁木尔几天来第一次笑了。“我嘛，骑马，一直骑到把这些都忘掉。”\n安娜没说话。她看着那座建筑，然后看着剩下的同伴。\n索科洛夫站起来。“为了库兹马·彼得罗维奇。前进。”"},
    "narracion_fin": {
     "es": "Esa noche, pasadas las diez, una bandera roja ondea en lo alto del Reichstag, entre el humo. Dentro, los combates seguirán piso a piso hasta el dos de mayo. La sección de Sokolov aguanta en la linde del Tiergarten hasta que, por fin, los cañones callan. El silencio es tan extraño que Yasha se tapa los oídos. Timur se sienta en un cráter y llora sin ruido. Anna descarga el fusil despacio, cartucho a cartucho, como quien termina un trabajo muy largo.",
     "en": "That night, some time after ten, a red flag flies from the top of the Reichstag amid the smoke. Inside, the fighting will go on floor by floor until the second of May. Sokolov's section holds the edge of the Tiergarten until, at last, the guns fall silent. The silence is so strange that Yasha covers his ears. Timur sits down in a crater and weeps without a sound. Anna unloads her rifle slowly, round by round, like someone finishing a very long job."
-   }
+   , "zh": "那晚十点过后，一面红旗在国会大厦顶上、在烟中飘扬。里面，战斗还要一层一层打到5月2日。索科洛夫这个班守在蒂尔加滕边缘，直到炮声终于停下。寂静太奇怪，亚沙捂住了耳朵。铁木尔坐在弹坑里，无声地哭。安娜慢慢卸下步枪，一发一发，像一个人结束一件很长很长的工作。"}
   }
  ]
 }

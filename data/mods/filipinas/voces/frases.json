@@ -4,57 +4,68 @@
   "filipinas_tagalo_adelante": {
    "grupo": "grito",
    "es": "¡Sulong! ¡Adelante!",
-   "en": "Sulong! Forward!"
+   "en": "Sulong! Forward!",
+   "zh": "Sulong！前进！"
   },
   "filipinas_aguantad_la_linea": {
    "grupo": "orden",
    "es": "¡Aguantad la línea! Nadie se mueve de su pozo.",
-   "en": "Hold the line! Nobody leaves his foxhole."
+   "en": "Hold the line! Nobody leaves his foxhole.",
+   "zh": "守住防线！谁都不许离开自己的掩体。"
   },
   "filipinas_sin_municion_stokes": {
    "grupo": "grito",
    "es": "¡Otra que no estalla! Pasadme la siguiente.",
-   "en": "Another dud! Pass me the next one."
+   "en": "Another dud! Pass me the next one.",
+   "zh": "又一颗没炸！把下一颗递给我。"
   },
   "filipinas_al_tunel": {
    "grupo": "grito",
    "es": "¡Bombarderos! ¡Todos al túnel!",
-   "en": "Bombers! Everyone into the tunnel!"
+   "en": "Bombers! Everyone into the tunnel!",
+   "zh": "轰炸机！所有人进隧道！"
   },
   "filipinas_bancas": {
    "grupo": "radio",
    "es": "Las bancas esperan en la orilla. Cruzamos al anochecer.",
-   "en": "The bancas are waiting on the shore. We cross at nightfall."
+   "en": "The bancas are waiting on the shore. We cross at nightfall.",
+   "zh": "独木舟在岸边等着。黄昏渡河。"
   },
   "filipinas_emboscada_quietos": {
    "grupo": "orden",
    "es": "Quietos. Nadie dispara hasta que pase el oficial.",
-   "en": "Stay still. Nobody fires until the officer has passed."
+   "en": "Stay still. Nobody fires until the officer has passed.",
+   "zh": "别动。军官过去之前谁也不许开枪。"
   },
   "filipinas_radio_submarino": {
    "grupo": "radio",
    "es": "Mensaje del submarino: llegan armas y medicinas en la próxima luna nueva.",
-   "en": "Message from the submarine: weapons and medicine arrive at the next new moon."
+   "en": "Message from the submarine: weapons and medicine arrive at the next new moon.",
+   "zh": "潜艇来电：下个新月送来武器和药品。"
   },
   "filipinas_carretas": {
    "grupo": "orden",
    "es": "¡Subid a los que no puedan andar a las carretas! ¡Despacio, con cuidado!",
-   "en": "Put the ones who can't walk on the carts! Slowly, carefully!"
+   "en": "Put the ones who can't walk on the carts! Slowly, carefully!",
+   "zh": "把走不动的人扶上车！慢点，小心！"
   },
   "filipinas_puente_cabu": {
    "grupo": "radio",
    "es": "Aquí la guerrilla en el puente del Cabu. No pasará nadie.",
-   "en": "Guerrillas at the Cabu bridge. Nobody gets across."
+   "en": "Guerrillas at the Cabu bridge. Nobody gets across.",
+   "zh": "这里是卡布桥游击队。谁也不许通过。"
   },
   "filipinas_civiles": {
    "grupo": "orden",
    "es": "¡Hay civiles en el edificio! Nada de granadas, entramos a mano.",
-   "en": "There are civilians in the building! No grenades, we go in by hand."
+   "en": "There are civilians in the building! No grenades, we go in by hand.",
+   "zh": "楼里有平民！别扔手榴弹，徒手进去。"
   },
   "filipinas_he_vuelto": {
    "grupo": "mando",
    "es": "Pueblo de Filipinas: hemos vuelto. Uníos a nosotros.",
-   "en": "People of the Philippines: we have returned. Rally to us."
+   "en": "People of the Philippines: we have returned. Rally to us.",
+   "zh": "菲律宾的父老乡亲：我们回来了。加入我们。"
   }
  }
 }

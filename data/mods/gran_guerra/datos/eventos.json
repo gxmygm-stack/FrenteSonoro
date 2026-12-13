@@ -1,25 +1,27 @@
 {
- "_info": "Eventos del mod (1.4.0): se añaden a los de serie por «id». En su fecha dan más experiencia y destacan la batalla.",
- "eventos": [
-  {
-   "id": "gg_somme",
-   "nombre": {
-    "es": "Aniversario del primer día del Somme",
-    "en": "First day of the Somme anniversary"
-   },
-   "fecha": "07-01",
-   "mapa": "gran_guerra_somme",
-   "multiplicador": 1.5
-  },
-  {
-   "id": "gg_armisticio",
-   "nombre": {
-    "es": "Día del Armisticio de 1918",
-    "en": "Armistice Day 1918"
-   },
-   "fecha": "11-11",
-   "mapa": "gran_guerra_belleau",
-   "multiplicador": 1.5
-  }
- ]
+  "_info": "Eventos del mod (1.4.0): se añaden a los de serie por «id». En su fecha dan más experiencia y destacan la batalla.",
+  "eventos": [
+    {
+      "id": "gg_somme",
+      "nombre": {
+        "es": "Aniversario del primer día del Somme",
+        "en": "First day of the Somme anniversary",
+        "zh": "索姆河首日纪念日"
+      },
+      "fecha": "07-01",
+      "mapa": "gran_guerra_somme",
+      "multiplicador": 1.5
+    },
+    {
+      "id": "gg_armisticio",
+      "nombre": {
+        "es": "Día del Armisticio de 1918",
+        "en": "Armistice Day 1918",
+        "zh": "1918年停战纪念日"
+      },
+      "fecha": "11-11",
+      "mapa": "gran_guerra_belleau",
+      "multiplicador": 1.5
+    }
+  ]
 }

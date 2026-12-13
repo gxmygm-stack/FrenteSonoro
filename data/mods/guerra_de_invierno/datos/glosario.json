@@ -1,83 +1,113 @@
 {
- "_info": "Términos de la Guerra de Invierno (1.4.0): se añaden al glosario militar del juego.",
- "terminos": [
-  {
-   "id": "inv_motti",
-   "es": {
-    "termino": "Motti",
-    "definicion": "Un cerco pequeño en el que los finlandeses partían una columna enemiga atrapada en una carretera del bosque. La palabra es la medida de un montón de leña cortada, que se deja ahí hasta que se recoge.",
-    "ejemplo": "En Suomussalmi, la 163.ª División soviética quedó partida en varios mottis."
-   },
-   "en": {
-    "term": "Motti",
-    "definition": "A small encirclement in which the Finns cut up an enemy column trapped on a forest road. The word is a measure of cut firewood, left in place until it is collected.",
-    "example": "At Suomussalmi, the Soviet 163rd Division was cut into several mottis."
-   }
-  },
-  {
-   "id": "inv_sisu",
-   "es": {
-    "termino": "Sisu",
-    "definicion": "Una palabra finlandesa para la tenacidad que sigue cuando ya no quedan fuerzas. La prensa extranjera la usó para explicar la resistencia de 1939.",
-    "ejemplo": "Kollaa aguanta: eso es sisu."
-   },
-   "en": {
-    "term": "Sisu",
-    "definition": "A Finnish word for the grit that keeps going when there is no strength left. The foreign press used it to explain the resistance of 1939.",
-    "example": "Kollaa holds: that is sisu."
-   }
-  },
-  {
-   "id": "inv_molotov",
-   "es": {
-    "termino": "Cóctel molotov",
-    "definicion": "Una botella con gasolina y una mecha que se lanza contra un carro. El nombre se lo pusieron los finlandeses, burlándose del ministro soviético Mólotov.",
-    "ejemplo": "Los cazacarros se escondían en la nieve junto a la carretera y lanzaban el cóctel a las rejillas del motor."
-   },
-   "en": {
-    "term": "Molotov cocktail",
-    "definition": "A bottle of petrol with a wick thrown at a tank. The Finns gave it its name, mocking the Soviet minister Molotov.",
-    "example": "The tank hunters hid in the snow beside the road and threw the cocktail at the engine grilles."
-   }
-  },
-  {
-   "id": "inv_pulka",
-   "es": {
-    "termino": "Pulka",
-    "definicion": "Un trineo bajo, en forma de barca, del que tira un esquiador o un reno. Lleva munición, una ametralladora o un herido.",
-    "ejemplo": "En el juego, los suministros finlandeses del comandante llegan en pulkas."
-   },
-   "en": {
-    "term": "Pulk",
-    "definition": "A low, boat-shaped sledge pulled by a skier or a reindeer. It carries ammunition, a machine gun or a wounded man.",
-    "example": "In the game, the Finnish commander's supplies arrive in pulks."
-   }
-  },
-  {
-   "id": "inv_korsu",
-   "es": {
-    "termino": "Korsu",
-    "definicion": "Un refugio enterrado y cubierto de troncos, con una estufa dentro: el único sitio donde el soldado se calienta y duerme a cuarenta bajo cero.",
-    "ejemplo": "Los ingenieros finlandeses del juego pueden levantar un refugio de troncos en los puntos de obra."
-   },
-   "en": {
-    "term": "Korsu",
-    "definition": "A dugout covered with logs, with a stove inside: the only place where a soldier gets warm and sleeps at forty below.",
-    "example": "The game's Finnish engineers can build a log dugout at the construction points."
-   }
-  },
-  {
-   "id": "inv_linea_mannerheim",
-   "es": {
-    "termino": "Línea Mannerheim",
-    "definicion": "La línea de defensa finlandesa del istmo de Carelia: unos pocos búnkeres de hormigón, trincheras, piedras anticarro y, sobre todo, bosque y pantano.",
-    "ejemplo": "Summa era el punto más fuerte de la línea Mannerheim y por eso recibió el ataque principal de febrero de 1940."
-   },
-   "en": {
-    "term": "Mannerheim Line",
-    "definition": "The Finnish defence line on the Karelian Isthmus: a few concrete bunkers, trenches, anti-tank rocks and, above all, forest and swamp.",
-    "example": "Summa was the strongest point of the Mannerheim Line, which is why it took the main attack of February 1940."
-   }
-  }
- ]
+  "_info": "Términos de la Guerra de Invierno (1.4.0): se añaden al glosario militar del juego.",
+  "terminos": [
+    {
+      "id": "inv_motti",
+      "es": {
+        "termino": "Motti",
+        "definicion": "Un cerco pequeño en el que los finlandeses partían una columna enemiga atrapada en una carretera del bosque. La palabra es la medida de un montón de leña cortada, que se deja ahí hasta que se recoge.",
+        "ejemplo": "En Suomussalmi, la 163.ª División soviética quedó partida en varios mottis."
+      },
+      "en": {
+        "term": "Motti",
+        "definition": "A small encirclement in which the Finns cut up an enemy column trapped on a forest road. The word is a measure of cut firewood, left in place until it is collected.",
+        "example": "At Suomussalmi, the Soviet 163rd Division was cut into several mottis."
+      },
+      "zh": {
+        "termino": "莫蒂",
+        "definicion": "芬兰人把困在森林公路上的敌军纵队切成的一个个小包围圈。这个词原意是一堆劈好的柴，堆在林子里等人来取。",
+        "ejemplo": "在苏奥穆萨尔米，苏联第163师被切成好几个莫蒂。"
+      }
+    },
+    {
+      "id": "inv_sisu",
+      "es": {
+        "termino": "Sisu",
+        "definicion": "Una palabra finlandesa para la tenacidad que sigue cuando ya no quedan fuerzas. La prensa extranjera la usó para explicar la resistencia de 1939.",
+        "ejemplo": "Kollaa aguanta: eso es sisu."
+      },
+      "en": {
+        "term": "Sisu",
+        "definition": "A Finnish word for the grit that keeps going when there is no strength left. The foreign press used it to explain the resistance of 1939.",
+        "example": "Kollaa holds: that is sisu."
+      },
+      "zh": {
+        "termino": "西苏",
+        "definicion": "芬兰语，指力量耗尽后仍坚持下去的韧性。外国媒体用它解释1939年的抵抗。",
+        "ejemplo": "科拉坚守：那就是西苏。"
+      }
+    },
+    {
+      "id": "inv_molotov",
+      "es": {
+        "termino": "Cóctel molotov",
+        "definicion": "Una botella con gasolina y una mecha que se lanza contra un carro. El nombre se lo pusieron los finlandeses, burlándose del ministro soviético Mólotov.",
+        "ejemplo": "Los cazacarros se escondían en la nieve junto a la carretera y lanzaban el cóctel a las rejillas del motor."
+      },
+      "en": {
+        "term": "Molotov cocktail",
+        "definition": "A bottle of petrol with a wick thrown at a tank. The Finns gave it its name, mocking the Soviet minister Molotov.",
+        "example": "The tank hunters hid in the snow beside the road and threw the cocktail at the engine grilles."
+      },
+      "zh": {
+        "termino": "莫洛托夫鸡尾酒",
+        "definicion": "装有汽油和引火的瓶子，投向坦克。芬兰人以此嘲讽苏联部长莫洛托夫。",
+        "ejemplo": "反坦克手藏在公路旁的雪里，把鸡尾酒砸向发动机格栅。"
+      }
+    },
+    {
+      "id": "inv_pulka",
+      "es": {
+        "termino": "Pulka",
+        "definicion": "Un trineo bajo, en forma de barca, del que tira un esquiador o un reno. Lleva munición, una ametralladora o un herido.",
+        "ejemplo": "En el juego, los suministros finlandeses del comandante llegan en pulkas."
+      },
+      "en": {
+        "term": "Pulk",
+        "definition": "A low, boat-shaped sledge pulled by a skier or a reindeer. It carries ammunition, a machine gun or a wounded man.",
+        "example": "In the game, the Finnish commander's supplies arrive in pulks."
+      },
+      "zh": {
+        "termino": "普尔卡雪橇",
+        "definicion": "一种低矮的船形雪橇，由滑雪者或驯鹿拉动。运送弹药、机枪或伤员。",
+        "ejemplo": "游戏里，指挥官的芬兰补给用普尔卡雪橇送达。"
+      }
+    },
+    {
+      "id": "inv_korsu",
+      "es": {
+        "termino": "Korsu",
+        "definicion": "Un refugio enterrado y cubierto de troncos, con una estufa dentro: el único sitio donde el soldado se calienta y duerme a cuarenta bajo cero.",
+        "ejemplo": "Los ingenieros finlandeses del juego pueden levantar un refugio de troncos en los puntos de obra."
+      },
+      "en": {
+        "term": "Korsu",
+        "definition": "A dugout covered with logs, with a stove inside: the only place where a soldier gets warm and sleeps at forty below.",
+        "example": "The game's Finnish engineers can build a log dugout at the construction points."
+      },
+      "zh": {
+        "termino": "科苏掩体",
+        "definicion": "一种覆土并加盖原木的掩蔽部，里面有炉子：士兵在零下四十度唯一能取暖睡觉的地方。",
+        "ejemplo": "游戏里的芬兰工兵可以在工事点搭建原木掩体。"
+      }
+    },
+    {
+      "id": "inv_linea_mannerheim",
+      "es": {
+        "termino": "Línea Mannerheim",
+        "definicion": "La línea de defensa finlandesa del istmo de Carelia: unos pocos búnkeres de hormigón, trincheras, piedras anticarro y, sobre todo, bosque y pantano.",
+        "ejemplo": "Summa era el punto más fuerte de la línea Mannerheim y por eso recibió el ataque principal de febrero de 1940."
+      },
+      "en": {
+        "term": "Mannerheim Line",
+        "definition": "The Finnish defence line on the Karelian Isthmus: a few concrete bunkers, trenches, anti-tank rocks and, above all, forest and swamp.",
+        "example": "Summa was the strongest point of the Mannerheim Line, which is why it took the main attack of February 1940."
+      },
+      "zh": {
+        "termino": "曼纳海姆防线",
+        "definicion": "芬兰在卡累利阿地峡的防线：少量混凝土碉堡、战壕、反坦克石，以及最重要的森林和沼泽。",
+        "ejemplo": "苏马是曼纳海姆防线最坚固的地点，因此1940年2月的主攻落在那里。"
+      }
+    }
+  ]
 }

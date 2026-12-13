@@ -1,25 +1,27 @@
 {
- "_info": "Eventos del mod (1.4.0): se añaden a los de serie por «id».",
- "eventos": [
-  {
-   "id": "res_mensajes",
-   "nombre": {
-    "es": "Los mensajes personales de la BBC",
-    "en": "The BBC personal messages"
-   },
-   "fecha": "06-05",
-   "mapa": "resistencia_bretana",
-   "multiplicador": 1.5
-  },
-  {
-   "id": "res_varsovia",
-   "nombre": {
-    "es": "Aniversario del Levantamiento de Varsovia",
-    "en": "Warsaw Uprising anniversary"
-   },
-   "fecha": "08-01",
-   "mapa": "resistencia_varsovia",
-   "multiplicador": 1.5
-  }
- ]
+  "_info": "Eventos del mod (1.4.0): se añaden a los de serie por «id».",
+  "eventos": [
+    {
+      "id": "res_mensajes",
+      "nombre": {
+        "es": "Los mensajes personales de la BBC",
+        "en": "The BBC personal messages",
+        "zh": "BBC个人讯息纪念日"
+      },
+      "fecha": "06-05",
+      "mapa": "resistencia_bretana",
+      "multiplicador": 1.5
+    },
+    {
+      "id": "res_varsovia",
+      "nombre": {
+        "es": "Aniversario del Levantamiento de Varsovia",
+        "en": "Warsaw Uprising anniversary",
+        "zh": "华沙起义纪念日"
+      },
+      "fecha": "08-01",
+      "mapa": "resistencia_varsovia",
+      "multiplicador": 1.5
+    }
+  ]
 }

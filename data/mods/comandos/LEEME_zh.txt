@@ -1,0 +1,235 @@
+特种作战（1940—1945）
+《声临前线》示例模组。版本 1.1。作者：Frente Sonoro（示例模组）。
+许可：数据、文本、音效和音乐均为本模组生成，CC BY 4.0。
+用 Phonon 模型生成的语音为 CC BY-NC 4.0，即仅限非商业使用。
+需要《声临前线》1.4.0 或更高版本。默认启用。
+
+
+带来什么
+
+第二次世界大战中的潜行、破坏与渗透，三支新军队：
+
+- 英国突击队：陆军突击队、皇家海军陆战队突击队和SAS。
+  装备德利斯尔消音卡宾枪、汤普森冲锋枪和消音斯登。
+  还有费尔贝恩-赛克斯匕首、韦罗德手枪、刘易斯炸弹、吸盘地雷和加蒙手榴弹。
+  载具是装双联维克斯K机枪的SAS吉普、可折叠科克尔皮划艇，
+  以及圣纳泽尔的费尔迈尔摩托艇。
+- 挪威抵抗组织：林格连，装备索米冲锋枪、克拉格-约根森步枪、
+  诺贝尔808塑性炸药和滑雪板。
+- 德国守备队：哨兵和带犬巡逻队。使用国防军同款武器，
+  载具很少，奉行岗哨守则。
+
+五张历史地图（在历史战役和快速对局中）：
+- 韦莫克，泰勒马克（1943年2月）：重水工厂，有雪和曼纳河峡谷。
+- 圣纳泽尔（1942年3月）：诺曼底船坞，夜间。
+- 西迪哈尼什（1942年7月）：埃及沙漠机场。
+- 莫勒伊（1941年12月）：峡湾间乌尔沃松的设防小岛。
+- 波尔多（1942年12月）：吉伦特河和“贝壳英雄”的码头，他们乘皮划艇逆流而上。
+
+一个战役“特种作战”，七关，由一名突击队教官叙述。
+包括奇袭、破坏、袭击机场、营救和潜行任务。
+
+三个独立潜行任务（在任务中）：“吉伦特巡逻”“富卡飞行员”和“铁门上的雪”。
+
+十三个新音效、四首音乐（两首潜行、一首简报、一首紧张）、
+十一句新语音和英文翻译。
+
+人物：战役人物是虚构的，生活在真实事件中。
+真实人物（哈斯勒、斯帕克斯、伦内伯格、斯特林）只以克制的笔触提名，讲他们做过的事。
+讲述战争时尊重所有阵营。
+
+
+怎么做的，逐个文件
+
+全部是 JSON 和 OGG 文件，位于 data\mods\comandos。
+没有改动任何默认内容：游戏启动时把模组内容叠加在自己的内容上。
+要重做或照抄每一步，顺序如下。
+
+1. 名片：mod.json
+
+含标识符（“comandos”，也是文件夹名）、名称、作者、
+版本、模组菜单中听到的描述和许可。
+"activo_por_defecto": true 表示模组自动启用。
+"requiere_version": "1.4.0" 是游戏最低版本。
+"musica": "sumar" 表示模组曲目加入默认音乐，而不是替换。
+
+2. 武器：datos\armas.json
+
+每种新武器都是完整条目：复制一把相似的默认武器，再改不同之处。
+- “base”说明武器类别：cuchillo、subfusil、fusil、carabina、precision、pistola、explosivo、granada
+  或 ametralladora_vehiculo。游戏、机器人和音效靠它识别武器。
+- “nacion”说明所属军队。
+- “sonido”、“sonido_recarga”和“sonido_explosion”是音效目录键。
+各武器的特别之处：
+- sten_mk2s：“silenciada”: true 和“ruido”: 25，即枪声能传多少米。
+- bomba_lewes、mina_lapa 和 carga_808：基础类别为“explosivo”，有以秒计的“mecha”。
+  放置时响起起爆铅笔声；诺贝尔808装药有三十秒引信，与韦莫克一样。
+- gammon_82：一秒引信的榴弹，对载具“daño_vehiculo”很高。
+- vickers_k_doble：SAS吉普上的车载武器。
+文件末尾 "de_lisle": {"sonido": "disparo_de_lisle"} 展示了这个文件的另一种用法。
+德利斯尔已在游戏中：只写要改的字段，就能换掉它的声音，其余不变。
+
+3. 载具：datos\vehiculos.json
+
+- jeep_sas：吉普副本，两个机枪手座位装 vickers_k_doble，发动机 motor_jeep_sas。
+- canoa_cockle：小船副本（lancha 类），慢、低矮，发动机 canoa_remos。
+- ml_fairmile：LCA登陆艇副本，无装甲，装厄利孔炮（canon_20mm）和维克斯K。
+- esquis_linge：一个当示例的技巧。滑雪板是由吉普改成的单座“载具”，
+  有滑雪者速度、低生命和 esquis_deslizar 音效。
+  这样游戏会把它们放在原本放吉普的地图上，无需改代码。
+
+4. 军队：datos\naciones.json
+
+三个新军队：comandos_britanicos、resistencia_noruega 和 guarnicion_alemana，都有 "era": "segunda_guerra"。
+- “armas”对每种通用武器说明该军队的武器列表。每类第一项是默认携带。
+  例如 "explosivo": ["bomba_lewes", "mina_lapa"] 和 "cuchillo": ["cuchillo_fairbairn"]。
+  空列表（[]）表示该军队没有这种武器。
+- “vehiculos”对地图上每种通用载具说明本军队用什么。
+  null 表示没有，地图不放。所以突击队没有坦克和飞机。
+  突击队的 "jeep" 是 "jeep_sas"，"lancha" 是 "canoa_cockle"；挪威人的 "jeep" 是 "esquis_linge"。
+- 德国守备队直接复用“alemania”的武器。
+  其“grito”是 perro_guardian：守备队小组进入战斗时，狗会叫。
+
+5. 兵种：datos\clases.json
+
+只改突击队可选的“主武器”：现在也能带步枪。
+按标识符合并，所以突击队兵种其余部分不变。
+
+6. 智能：datos\ia.json
+
+增加三套战术，每支军队一套。与难度等级中也有的数字相加。
+guarnicion_alemana 是岗哨守则：
+- 听得更远、看得更清（oido +0.15，vista +0.05，视野多二十度）；
+- 对听到的东西记得更久（memoria_s +8）；
+- 更早发现（tiempo_deteccion_s −0.15）；
+- 谨慎、不具攻击性，不包抄，几乎不夜袭；
+- 用机枪纵深防御。
+突击队有攻击性并包抄。挪威人非常守纪律，不呼叫炮兵。
+
+7. 地图：mapas\*.json
+
+五张短名片；游戏生成器据此构建地形。
+- “id”以 comandos_ 开头，“orden”从300到304。
+- "historico": true 使它们出现在历史战役中。
+- “bioma”和“paisaje”决定地形：
+  韦莫克是雪地田野、地势起伏大，横穿地图的河形成峡谷；
+  圣纳泽尔、莫勒伊和波尔多是港口（莫勒伊还有雪）；西迪哈尼什是沙漠。
+- “nombres_banderas”配 "orden_banderas": true，是按顺序排列的真实地点，从A方基地
+  （进攻方，突击队）到B方基地（守备队）。
+- “equipos”说明各方军队，必要时只在该地图换一种载具。
+  圣纳泽尔的 "lancha" 是 "ml_fairmile"；莫勒伊是 "lca"，即登陆艇。
+- 港口地图 "blindados": false：没有吉普；旗帜处有机枪巢。
+  西迪哈尼什有 "aviacion": true：守备队的飞机停在跑道上。
+
+8. 战役：fuentes\campanas_comandos.json 和 campanas\comandos_operaciones.json
+
+剧本在 fuentes\campanas_comandos.json，遵循 docs\guia_guion_campanas.md。
+有西班牙语和英语文本，以及每关的地图、模板、阵营、难度、种子、机器人、时间和天气。
+第5、6关用 "naciones": {"A": "resistencia_noruega"} 只在该关改变玩家军队。
+用这条命令构建：
+    .venv\Scripts\python.exe herramientas\crear_campanas.py --mod data\mods\comandos
+命令写出 campanas\comandos_operaciones.json，目标由任务生成器
+根据各种子生成。
+之后手动修改了其中一些目标的“nombre_objetivo”，让它们说出真正炸掉的东西：
+“诺曼底船坞的炸弹”“重水池”“系泊的商船”……
+如果重新构建战役，需要重复这次手动修改。
+
+9. 独立任务：misiones\*.json
+
+用调用游戏生成器的脚本生成：
+    juego.simulacion.generador_misiones.generar(ficha_del_mapa, plantilla, equipo, dificultad, semilla, bots, 150, nombre)
+使用 sigilo 和 rescate 模板。之后手动给每个任务设置“id”、自己的“briefing”
+和目标“nombre_objetivo”（军官、文件、飞行员）。
+你也可以用游戏内任务生成器（创建），把 data\misiones_usuario 的文件复制到这个文件夹。
+
+10. 音效：sonidos\catalogo.json 和 sonidos\*.ogg
+
+目录有十三个新键，格式同 data\sonidos\catalogo.json：
+- 用于模组武器和载具：disparo_de_lisle、disparo_vickers_k、disparo_suomi、disparo_krag、
+  motor_jeep_sas、canoa_remos、esquis_deslizar、lapiz_detonador 和 explosion_lewes；
+- perro_guardian 是守备队的喊声；
+- cortar_alambrada、nieve_helada_crujido 和 generador_fabrica 留在目录中供你的地图和音效包使用。
+  目前还没有数据让它们自动播放。
+每条都有扩展音效生成器的“receta”和“respaldo”，即文件缺失时播放的默认音效。
+文件用以下命令生成：
+    D:\Antigravity\GeneradorSonidosExtendidos\.venv\Scripts\python.exe herramientas\generar_sonidos.py --generador D:\Antigravity\GeneradorSonidosExtendidos --catalogo data\mods\comandos\sonidos\catalogo.json --salida data\mods\comandos\sonidos
+并用同一命令加 --comprobar 检查。
+
+11. 音乐：musica\partituras\*.json 和 musica\<情形>\*.ogg
+
+四份用 pieza_json 步骤写的乐谱（herramientas\generar_musica.py）：
+- sigilo_comandos_01：E弗里吉亚调式，拨弦和单簧管；
+- sigilo_comandos_02：D多利亚调式，竖琴和远处圆号；
+- briefing_comandos_01；
+- combate_tension_comandos_01。
+每一步是 [方法, 参数, 命名参数]。
+例如 ["capa_ostinato", [0, 32, "pizz"], {"lo": 40, "paso": 0.5}] 是从第0小节到第32小节的拨弦固定音型。
+用以下命令生成：
+    .venv\Scripts\python.exe herramientas\generar_musica.py --mod data\mods\comandos
+曲目进入 musica\sigilo、musica\briefing 和 musica\combate_tension，并加入默认音乐。
+
+12. 语音：voces\frases.json
+
+十一句新语音，有西班牙语和英语，每句带组：命令、无线电、喊声或操控。
+录音还没有：将用 herramientas\generar_voces.py --mod data\mods\comandos 生成，
+每个声音的文件进入 voces\<语言>\<声音>\<键>.ogg；战役旁白进入 voces\<语言>\narrador。
+这些是模组语音库的新句子：默认游戏还不会自己说。
+
+13. 翻译：idiomas\en\textos.json
+
+把模组中非双语的文本译成英语：武器、载具、座位、军队、地图、地点、
+独立任务、修改过的目标和音效描述。
+战役不需要在这里翻译：剧本本来就是双语的。
+
+
+怎么检查
+
+在模组菜单中，“特种作战”应显示为启用。
+如果某个 JSON 有错，日志 data\logs\sesion.log 会说明。
+在历史战役中用挪威抵抗组织玩韦莫克，并在战役中玩战役。
+
+
+历史严谨性
+
+日期、部队、地点和武器都是真实的：
+- 射箭行动：1941年12月27日。
+- 战车行动：1942年3月28日。
+- 西迪哈尼什：1942年7月26日至27日。
+- 弗兰克顿行动：1942年12月。
+- 枪手行动：1943年2月27日至28日。
+战役第6、7关和三个独立任务是虚构的，但置于真实地点和时刻：
+设得兰班船和圣纳泽尔包围圈，后者直到1945年5月仍在德军手中。
+武器数值是游戏数值：尊重真实比例，但为可玩性做了调整。
+
+
+1.4.0 新内容
+
+模组1.1版使用《声临前线》1.4.0的新系统。全部是 JSON：不需要编程。
+
+带来什么：
+- 为一次突袭量身定制的指挥官无线电。英国突击队没有野战炮兵：重火力是护航舰的舰炮，烟是77号白磷手榴弹，侦察是皇家空军喷火式拍摄的照片，补给是艇上能装的那点弹药（60秒），增援是等在船上的浮动预备队（最多15票）。韦莫克的挪威抵抗组织用塑性装药炸目标点，通过无线电接收燕子组的报告，有埋在雪里的补给库和米尔组织滑雪者，没有烟。德国守备队用岸炮射击，用卡车运弹药，拉响警报召集警戒部队。
+- 一种新天气，峡湾和泰勒马克的密雪，听起来像雪，降低视听觉并减缓载具。五张地图天气多变：吉伦特和卢瓦尔有雾，莫勒伊和韦莫克有雪，沙漠有风。
+- 五张地图都有带名称和描述的区域，每张一个新地点：吉伦特水流、乌尔沃松海峡、卢瓦尔航道、吉普集结点和结冰的峡谷爬坡。
+- 每张地图一个秘密地点（芦苇丛藏身处、乌尔沃松旅馆废墟、诺曼底船坞大门、一架容克残骸和韦莫克电缆隧道），以及每次突袭的纪念日。
+- 一个连锁行动“海岸突袭”：莫勒伊、圣纳泽尔和波尔多。能听到到来的增援是突击队方面的肯尼亚号巡洋舰炮声和守备队方面的斯图卡。
+- 三支军队的军衔：英国（含突击队的部队军士长）、挪威和德国。
+- 两个社区事件：战车行动（3月28日）和枪手行动（2月27日）纪念日。
+- 术语表五个新词：联合作战、SAS、吸盘地雷、起爆铅笔和重水。
+
+怎么做的：
+
+14. 指挥官数据：datos\comandante.json。只用“por_nacion”，从不用“por_era”：模组军队属于 segunda_guerra 时代，按时代改会连默认战斗的无线电一起改。每支军队说明每项技能改什么：“nombre”、“descripcion”、数字如“coste”“recarga”“retraso”“proyectiles”或“tickets”、“arma”（canon_naval 或 carga_808：爆炸声用哪把武器）和“sonido”（canon_naval、avion_pasada、motor_barca、clamor_uk、esquis_deslizar、radio_estatica、sirena_antiaerea……）。“como”说明改名技能做什么，null 移除技能（挪威人没有烟）。
+
+15. 天气：datos\clima.json。“estados”中的 nevada_cerrada，带“como”: "nieve"、“vista”、“oido”、“barro”、“frena”、“nombre”和“aviso”。地图在“clima”字段使用它。
+
+16. 地图：每张名片现在有“zonas”（没有“x”“y”时是旗帜或村庄的描述；有“x”“y”“radio”和“ambiente”时是新地点）、“secretos”（旗帜附近的一个地点）、“aniversario”和“clima”。
+
+17. 行动：operaciones\com_operaciones_combinadas.json，含三个阶段、叙述、“refuerzos”及其“sonido”“arma”和“alfombra”、“final_A”、“final_B”和“bandos”。在行动菜单中玩。
+
+18. 军衔、事件和术语表：datos\progresion.json、datos\eventos.json 和 datos\glosario.json。加入默认内容。
+
+新的西班牙语文本在 idiomas\en\textos.json 有翻译；术语表和事件本来就用两种语言。本模组不添加新音效或语音：使用自己的和默认的。
+
+1.4.2 起的音乐
+
+本模组现在播放的音乐曲目（以 _flow 结尾的文件）是用 Google Flow Music 根据项目提示词（adjuntos\musica\PROMPTS_MUSICA.md）生成，并用 herramientas\importar_musica.py 处理。按项目内容许可 CC BY-NC-SA 4.0（非商业使用）分发。musica\partituras 的乐谱仍留在这里，作为模组音乐写法的示例，并可用 herramientas\generar_musica.py 重建合成版本。

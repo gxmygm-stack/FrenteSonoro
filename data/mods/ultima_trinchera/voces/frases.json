@@ -4,47 +4,56 @@
   "trinchera_oleada": {
    "grupo": "grito",
    "es": "¡Ahí vienen otra vez! ¡A vuestros puestos!",
-   "en": "Here they come again! To your posts!"
+   "en": "Here they come again! To your posts!",
+   "zh": "他们又上来了！各就各位！"
   },
   "trinchera_aguantad": {
    "grupo": "orden",
    "es": "Aguantad. Que nadie retroceda.",
-   "en": "Hold on. Nobody falls back."
+   "en": "Hold on. Nobody falls back.",
+   "zh": "顶住。谁也不许后退。"
   },
   "trinchera_municion": {
    "grupo": "radio",
    "es": "Me quedan dos cargadores. ¿Alguien tiene munición?",
-   "en": "I'm down to two magazines. Anyone got ammo?"
+   "en": "I'm down to two magazines. Anyone got ammo?",
+   "zh": "我只剩两个弹匣。谁有弹药？"
   },
   "trinchera_caja": {
    "grupo": "radio",
    "es": "¡Caja en el patio! ¡Munición para todos!",
-   "en": "Crate in the yard! Ammo for everyone!"
+   "en": "Crate in the yard! Ammo for everyone!",
+   "zh": "院子里有箱子！弹药充足！"
   },
   "trinchera_flanco": {
    "grupo": "radio",
    "es": "¡Nos entran por el flanco! ¡Cubridlo!",
-   "en": "They're coming round the flank! Cover it!"
+   "en": "They're coming round the flank! Cover it!",
+   "zh": "他们从侧翼进来了！封住缺口！"
   },
   "trinchera_recargando": {
    "grupo": "grito",
    "es": "¡Recargando! ¡Cubridme!",
-   "en": "Reloading! Cover me!"
+   "en": "Reloading! Cover me!",
+   "zh": "装填！掩护我！"
   },
   "trinchera_fin_oleada": {
    "grupo": "radio",
    "es": "Se retiran. Respirad, que vuelven.",
-   "en": "They're pulling back. Catch your breath, they'll be back."
+   "en": "They're pulling back. Catch your breath, they'll be back.",
+   "zh": "他们退了。喘口气，还会再来。"
   },
   "trinchera_ultima": {
    "grupo": "mando",
    "es": "Última oleada. Si aguantáis esta, llega el amanecer.",
-   "en": "Last wave. Hold this one and dawn comes."
+   "en": "Last wave. Hold this one and dawn comes.",
+   "zh": "最后一波。撑过去，天就亮了。"
   },
   "trinchera_bengala": {
    "grupo": "radio",
    "es": "¡Bengala! Ahora se les ve. ¡Fuego!",
-   "en": "Flare! Now we can see them. Fire!"
+   "en": "Flare! Now we can see them. Fire!",
+   "zh": "照明弹！现在能看见他们了。开火！"
   }
  }
 }

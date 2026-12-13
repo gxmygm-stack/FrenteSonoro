@@ -7,11 +7,11 @@
  "nombre": {
   "es": "El largo invierno",
   "en": "The Long Winter"
- },
+ , "zh": "漫长的冬天"},
  "descripcion": {
   "es": "Cuatro años de guerra contados desde abajo. Hannes Keller, hijo de campesinos de un pueblo de Suabia, y los hombres de su pelotón pasan del desierto de Libia a la nieve de Moscú, de la estepa rusa a las playas de Normandía, y acaban entre las ruinas de Berlín. Una historia de miedo, frío, amistad y regreso, sin ninguna gloria.",
   "en": "Four years of war told from the bottom up. Hannes Keller, a farmer's son from a Swabian village, and the men of his platoon go from the Libyan desert to the snow outside Moscow, from the Russian steppe to the beaches of Normandy, and end up among the ruins of Berlin. A story of fear, cold, friendship and the way home, with no glory in it."
- },
+ , "zh": "从最底层看这四年战争。汉内斯·凯勒，施瓦本一个农家的儿子，和他那个排的弟兄们，从利比亚沙漠走到莫斯科的雪原，从俄国草原走到诺曼底海滩，最后止于柏林的废墟。这是一个关于恐惧、寒冷、友情与归来的故事，没有半点荣光。"},
  "personajes": [
   {
    "id": "keller",
@@ -19,7 +19,7 @@
    "descripcion": {
     "es": "Protagonista. Hijo de campesinos de un pueblo del Jura de Suabia, llamado a filas con diecinueve años. Talla animalitos de madera con una navaja y escribe a su madre cada domingo.",
     "en": "Protagonist. A farmer's son from a village in the Swabian Jura, called up at nineteen. He carves little wooden animals with a pocket knife and writes to his mother every Sunday."
-   }
+   , "zh": "主角。施瓦本汝拉山一个农家的儿子，十九岁被征入伍。用小刀刻木头小动物，每个星期天给母亲写信。"}
   },
   {
    "id": "wagner",
@@ -27,7 +27,7 @@
    "descripcion": {
     "es": "El amigo de Hannes desde la escuela. Toca la armónica, se ríe de todo y le da miedo la oscuridad, aunque nunca lo confiesa.",
     "en": "Hannes's friend since school. He plays the harmonica, laughs at everything and is afraid of the dark, though he never admits it."
-   }
+   , "zh": "汉内斯从小学起的伙伴。吹口琴，什么都笑得出来，怕黑，却从不承认。"}
   },
   {
    "id": "brenner",
@@ -35,7 +35,7 @@
    "descripcion": {
     "es": "Jefe del pelotón. Carpintero de Hamburgo, mayor que todos y de pocas palabras. Su única meta es devolver a sus muchachos a casa.",
     "en": "Platoon sergeant. A carpenter from Hamburg, older than everyone and a man of few words. His only goal is to bring his boys home."
-   }
+   , "zh": "排长。汉堡的木匠，比所有人都年长，话不多。他唯一的目标是把这些小伙子带回家。"}
   },
   {
    "id": "hartmann",
@@ -43,7 +43,7 @@
    "descripcion": {
     "es": "El sanitario del pelotón. Estudiaba Medicina en Friburgo. Tranquilo y creyente, cura igual a los amigos que a los enemigos.",
     "en": "The platoon medic. He was studying medicine in Freiburg. Calm and devout, he treats friend and enemy alike."
-   }
+   , "zh": "排里的卫生员。在弗赖堡学过医。沉稳、信教，对朋友和敌人一样包扎。"}
   },
   {
    "id": "lenz",
@@ -51,7 +51,7 @@
    "descripcion": {
     "es": "Un chico de dieciséis años llamado a defender Berlín en la primavera de 1945, con un abrigo que le queda grande y un arma que no sabe usar.",
     "en": "A sixteen-year-old boy called up to defend Berlin in the spring of 1945, in a coat too big for him and carrying a weapon he doesn't know how to use."
-   }
+   , "zh": "1945年春天被拉去保卫柏林的十六岁少年，穿着一件太大的大衣，拿着一支不会用的枪。"}
   },
   {
    "id": "martha",
@@ -59,17 +59,17 @@
    "descripcion": {
     "es": "La madre de Hannes. Solo se la conoce por sus cartas, que llegan tarde, arrugadas y llenas de noticias pequeñas del pueblo.",
     "en": "Hannes's mother. We know her only through her letters, which arrive late, crumpled and full of small news from the village."
-   }
+   , "zh": "汉内斯的母亲。读者只通过她的信认识她：信来得迟，皱巴巴，满是村里的小事。"}
   }
  ],
  "prologo": {
   "es": "Escucha. Una locomotora resopla en la pequeña estación y el vapor se mezcla con la llovizna de marzo. Hay madres con pañuelos, un perro que ladra a las ruedas y un revisor que grita nombres de pueblos. Es la primavera de 1941.\nHannes Keller tiene diecinueve años y las manos todavía le huelen a heno. Su madre, Martha, le mete en el macuto un paquete de galletas de anís y un par de calcetines de lana. «Por si hace frío», dice. Hannes se ríe. «Madre, nos mandan a África.» Ella no se ríe. «Por si acaso.»\nA su lado, Emil Wagner, su amigo desde la escuela, sopla la armónica para que nadie le vea los ojos. Toca una canción de la siega, mal y demasiado deprisa.\nEn el vagón huele a tabaco, a lana mojada y a un miedo que nadie nombra. Un hombre mayor, con las manos anchas de carpintero, se sienta frente a ellos. Es el sargento August Brenner. Los mira un rato largo, como quien cuenta.\n«¿Cuántos años tenéis?»\n«Diecinueve, mi sargento.»\nBrenner suspira. «Pues escuchadme bien. Aquí nadie es un héroe. Aquí se trata de volver. Agachad la cabeza, bebed agua cuando se pueda y no os separéis nunca del que tenéis al lado.»\nAl fondo del vagón, un estudiante de Medicina con gafas, Lukas Hartmann, cuenta vendas en una caja de cartón.\nEl tren arranca. Por la ventanilla, el pueblo se hace pequeño: el campanario, el tejado de la granja, la madre que no deja de mover el pañuelo. Hannes todavía no lo sabe, pero no volverá a ver ese andén hasta muchos inviernos después.",
   "en": "Listen. A locomotive puffs in the little station and the steam mixes with the March drizzle. There are mothers with handkerchiefs, a dog barking at the wheels and a conductor calling out the names of villages. It is the spring of 1941.\nHannes Keller is nineteen and his hands still smell of hay. His mother, Martha, slips a packet of aniseed biscuits and a pair of woollen socks into his pack. “In case it gets cold,” she says. Hannes laughs. “Mother, they're sending us to Africa.” She doesn't laugh. “Just in case.”\nBeside him, Emil Wagner, his friend since school, blows on his harmonica so nobody can see his eyes. He plays a harvest song, badly and far too fast.\nThe carriage smells of tobacco, wet wool and a fear nobody names. An older man with a carpenter's broad hands sits down opposite them. This is Sergeant August Brenner. He looks at them for a long while, like a man counting.\n“How old are you?”\n“Nineteen, Sergeant.”\nBrenner sighs. “Then listen carefully. Nobody here is a hero. This is about getting home. Keep your heads down, drink water whenever you can, and never lose the man next to you.”\nAt the far end of the carriage, a medical student in glasses, Lukas Hartmann, counts bandages in a cardboard box.\nThe train pulls out. Through the window the village grows small: the church tower, the farmhouse roof, the mother who won't stop waving her handkerchief. Hannes doesn't know it yet, but he will not see that platform again for many winters."
- },
+ , "zh": "听。小火车站的机车在喘气，蒸汽混进三月的细雨。拿手帕的母亲们、对着车轮狂叫的狗、一个喊着村名的检票员。这是1941年春天。\n汉内斯·凯勒十九岁，手上还有干草味。母亲玛尔塔往他的背包里塞了一包茴香饼干和一双羊毛袜。“万一冷呢。”她说。汉内斯笑了。“妈，我们是去非洲。”她没笑。“万一呢。”\n他身边是从小学起的伙伴埃米尔·瓦格纳，吹着口琴，好让别人看不见他的眼睛。他吹着一首收割的歌，吹得不好，而且太快。\n车厢里是烟草味、湿羊毛味，还有一种谁都不说出口的恐惧。一个年长的男人，一双木匠的大手，在他们对面坐下。他是奥古斯特·布伦纳军士。他看了他们很久，像在点数。\n“你们多大了？”\n“十九，军士。”\n布伦纳叹了口气。“那就听好。在这里谁都不是英雄。这里只讲一件事：回去。低着头，有水就喝，永远别离开你身边那个人。”\n车厢尽头，一个戴眼镜的医学系学生卢卡斯·哈特曼在一个纸箱里数绷带。\n火车开了。窗外，村子越来越小：钟楼、农舍屋顶、一直挥着手帕的母亲。汉内斯还不知道，他要过很多个冬天才能再见到这个月台。"},
  "epilogo": {
   "es": "Escucha. Una locomotora resopla en la pequeña estación y el vapor se mezcla con la nieve. Es octubre de 1949. Del tren baja un hombre flaco, con un abrigo acolchado de prisionero y una caja de madera bajo el brazo.\nHannes Keller ha pasado más de cuatro años en campos de trabajo en Rusia, talando árboles y levantando de nuevo ciudades que su ejército había destruido. Ha visto muchos inviernos rusos más. Tiene veintiocho años y ya le salen canas.\nEn el andén hay una mujer pequeña con un pañuelo en la mano. Su madre, Martha, esta vez no lo mueve. Solo lo aprieta.\nEsa semana, Hannes visita a la madre de Emil y le da la armónica. Ella la sostiene mucho rato sin decir nada, y luego le pide que se quede a cenar.\nLlegan cartas. Lukas Hartmann es médico en un hospital de Friburgo; escribe que todavía sueña con aquel sótano de Caen. Peter Lenz es aprendiz de carpintero en Berlín. De August Brenner nadie sabe dónde está la tumba.\nCon los años, Hannes supo lo que se había hecho en nombre de aquella guerra, detrás de las líneas y en los campos, y entendió que de ella no había nada que salvar, salvo a las personas que tuvo al lado. No habló mucho de todo aquello. Talló animalitos de madera para los niños del pueblo, y nunca uno solo de soldados.\nEn primavera, la nieve se derritió por fin. El largo invierno había terminado.",
   "en": "Listen. A locomotive puffs in the little station and the steam mixes with the snow. It is October 1949. A thin man steps down from the train, in a prisoner's quilted coat, with a wooden box under his arm.\nHannes Keller has spent more than four years in labour camps in Russia, felling trees and rebuilding cities his own army had destroyed. He has seen many more Russian winters. He is twenty-eight and already going grey.\nOn the platform stands a small woman with a handkerchief in her hand. This time his mother, Martha, doesn't wave it. She just holds it tight.\nThat week, Hannes visits Emil's mother and gives her the harmonica. She holds it for a long time without a word, and then asks him to stay for supper.\nLetters arrive. Lukas Hartmann is a doctor at a hospital in Freiburg; he writes that he still dreams of that cellar in Caen. Peter Lenz is a carpenter's apprentice in Berlin. Nobody knows where August Brenner's grave is.\nOver the years, Hannes learned what had been done in the name of that war, behind the lines and in the camps, and understood there was nothing in it worth saving, except the people who had stood beside him. He didn't talk about it much. He carved little wooden animals for the village children, and never a single soldier.\nIn spring the snow finally melted. The long winter was over."
- },
+ , "zh": "听。小火车站的机车在喘气，蒸汽混进雪里。这是1949年10月。火车上走下一个瘦削的男人，穿着囚犯的棉大衣，腋下夹着一只木箱。\n汉内斯·凯勒在俄国的劳动营里待了四年多，伐木，重建被他的军队毁掉的城市。他又见过了许多个俄国冬天。他二十八岁，已经生出白发。\n月台上有个矮小的女人，手里拿着一块手帕。母亲玛尔塔这一次没有挥。她只是攥着它。\n那个星期，汉内斯去看埃米尔的母亲，把口琴交给她。她握了很久，什么也没说，然后让他留下吃晚饭。\n信来了。卢卡斯·哈特曼在弗赖堡一家医院当医生；他写道，自己还会梦见卡昂的那个地下室。彼得·伦茨在柏林当木匠学徒。奥古斯特·布伦纳的坟在哪里，没人知道。\n多年以后，汉内斯知道了那场战争以它的名义、在战线后方和营地里做过什么，也明白了那场战争里没有什么可拯救的，除了他身边那些人。他很少谈这些。他给村里的孩子刻木头小动物，从来没有刻过一个士兵。\n春天，雪终于化了。漫长的冬天结束了。"},
  "misiones": [
   {
    "formato": 1,
@@ -77,7 +77,7 @@
    "nombre": {
     "es": "Polvo rojo",
     "en": "Red Dust"
-   },
+   , "zh": "红沙"},
    "plantilla": "asalto",
    "mapa": "h_tobruk",
    "ficha_mapa": {
@@ -163,21 +163,21 @@
    "briefing": {
     "es": "Abril de 1941. El Afrika Korps ataca el perímetro de Tobruk, defendido por la 9.ª División australiana. Avanza con tu pelotón, toma una tras otra el perímetro R33, la cota de Ras el Madauar y El Adem, y aguanta en la última posición. Cuidado con las trincheras: los defensores dejan pasar a los blindados y se levantan detrás de ellos.",
     "en": "April 1941. The Afrika Korps attacks the Tobruk perimeter, held by the Australian 9th Division. Advance with your platoon, take the R33 perimeter post, the Ras el Madauar hill and El Adem one after another, and hold the last position. Watch the trenches: the defenders let the armour roll past and rise up behind it."
-   },
+   , "zh": "1941年4月。非洲军进攻由澳大利亚第九师防守的托布鲁克环形防线。率你的排推进，依次夺取R33阵地、拉斯马道尔高地和埃尔阿德姆，守住最后一处。小心战壕：守军会放坦克过去，然后从后面站起来。"},
    "hora": "atardecer",
    "clima": "viento",
    "capitulo": {
     "es": "Capítulo 1",
     "en": "Chapter 1"
-   },
+   , "zh": "第一章"},
    "narracion_inicio": {
     "es": "Escucha. El viento del desierto silba entre las piedras y arrastra una arena que pica en la cara. Las moscas zumban sin descanso. Detrás, los motores de los camiones se apagan uno a uno. Es la tarde del treinta de abril de 1941, ante el perímetro de Tobruk, en Libia.\nLlevan tres semanas en África y todavía no se han acostumbrado a nada: ni al calor del mediodía, ni al frío de la noche, ni al agua que sabe a gasolina.\nLos aviones pasan bajos y, al otro lado de la alambrada, la tierra salta en columnas de polvo. Emil se aprieta el casco con las dos manos. «Hannes, ¿tú crees que ellos también tienen miedo?»\n«Seguro que sí», contesta Hannes, y le sorprende lo tranquila que le sale la voz.\nEl sargento Brenner pasa agachado por la zanja, mirando a cada uno a la cara. «Escuchad. Los australianos dejan pasar a los tanques y luego se levantan detrás. No os quedéis mirando los tanques. Mirad las trincheras. Y seguidme.»\nLukas Hartmann reparte vendas de dos en dos. «Guardadlas en el bolsillo del pecho. Por favor.»\nSuena un silbato. El polvo se traga el sol.",
     "en": "Listen. The desert wind whistles between the stones and drives sand that stings your face. The flies buzz without rest. Behind you, the lorry engines cut out one by one. It is the evening of the thirtieth of April 1941, in front of the Tobruk perimeter, in Libya.\nThey have been in Africa three weeks and still haven't got used to anything: not the midday heat, not the cold at night, not the water that tastes of petrol.\nThe planes pass low and, beyond the wire, the ground leaps up in columns of dust. Emil presses his helmet down with both hands. “Hannes, do you think they're scared too?”\n“I'm sure they are,” Hannes answers, surprised at how calm his voice sounds.\nSergeant Brenner moves crouched along the ditch, looking each of them in the face. “Listen. The Australians let the tanks go past and then stand up behind them. Don't stare at the tanks. Watch the trenches. And follow me.”\nLukas Hartmann hands out bandages, two each. “Keep them in your breast pocket. Please.”\nA whistle blows. The dust swallows the sun."
-   },
+   , "zh": "听。沙漠的风在石间呼啸，卷起的沙子打在脸上生疼。苍蝇不停地嗡嗡。身后，卡车的发动机一台台熄火。这是1941年4月30日下午，利比亚，托布鲁克环形防线前。\n他们在非洲待了三个星期，还什么都没习惯：不习惯正午的酷热，不习惯夜里的寒冷，也不习惯那股汽油味的水。\n飞机低低掠过，铁丝网另一边，泥土夹着尘柱腾起。埃米尔双手按住头盔。“汉内斯，你说他们也会害怕吗？”\n“肯定也怕。”汉内斯回答，自己也惊讶声音怎么这么稳。\n布伦纳军士弯着腰沿战壕过来，挨个看每个人的脸。“听好。澳大利亚人放坦克过去，然后从后面站起来。别盯着坦克看。看战壕。跟着我。”\n卢卡斯·哈特曼两卷两卷地发绷带。“放在胸前口袋里。拜托了。”\n哨声响了。尘土吞没了太阳。"},
    "narracion_fin": {
     "es": "Cae la noche y con ella el frío. En la posición tomada, entre sacos de arena y latas vacías, los cuatro se cuentan una y otra vez, como si los números pudieran cambiar. Están todos. Otros no. Al amanecer se levanta una tormenta de arena que lo tapa todo, también a los muertos. Emil intenta tocar la armónica, pero tiene la boca llena de polvo. Brenner escupe y mira hacia el puerto, que sigue lejos. «Esto no ha hecho más que empezar.» Tobruk aguantará el asedio siete meses más.",
     "en": "Night falls and the cold comes with it. In the captured position, among sandbags and empty tins, the four of them count each other again and again, as if the numbers might change. They are all there. Others are not. At dawn a sandstorm rises and covers everything, the dead included. Emil tries to play his harmonica, but his mouth is full of dust. Brenner spits and looks towards the harbour, still far away. “This has only just started.” Tobruk will hold out under siege for seven more months."
-   }
+   , "zh": "夜幕落下，寒冷也随之而来。在夺下的阵地上，沙袋和空罐头之间，四个人一遍遍数着彼此，仿佛数字能改变什么。他们都在。别人不在了。天亮时刮起沙暴，把一切都盖住，连死者也盖住了。埃米尔想吹口琴，嘴里却满是沙子。布伦纳啐了一口，望向仍然遥远的港口。“这才刚刚开始。”托布鲁克还要再守七个月。"}
   },
   {
    "formato": 1,
@@ -185,7 +185,7 @@
    "nombre": {
     "es": "Las torres a lo lejos",
     "en": "Towers in the Distance"
-   },
+   , "zh": "远方的塔楼"},
    "plantilla": "vigia",
    "mapa": "h_moscu",
    "ficha_mapa": {
@@ -272,19 +272,19 @@
    "briefing": {
     "es": "Diciembre de 1941. El frío ha frenado la ofensiva sobre Moscú y tu compañía intenta tomar Krasnaya Polyana, uno de los puntos más cercanos a la capital que llegó a alcanzar el ejército alemán. Sube a lo alto del campanario y, con el fusil de mira, cubre a tus compañeros mientras toman la bandera y ayúdales a aguantarla. Con este frío las armas fallan: no malgastes munición.",
     "en": "December 1941. The cold has stalled the offensive on Moscow and your company is trying to take Krasnaya Polyana, one of the closest points to the capital the German army ever reached. Climb the bell tower and use your scoped rifle to cover your comrades while they take the flag, then help them hold it. In this cold, weapons jam: don't waste ammunition."
-   },
+   , "zh": "1941年12月。严寒拖住了对莫斯科的攻势，你的连试图攻占红波利亚纳——德军曾抵近首都的最前沿之一。登上钟楼顶层，用带瞄准镜的步枪掩护同伴夺旗，并帮他们守住。这种严寒里武器会失灵：别浪费子弹。"},
    "capitulo": {
     "es": "Capítulo 2",
     "en": "Chapter 2"
-   },
+   , "zh": "第二章"},
    "narracion_inicio": {
     "es": "Escucha. El viento sopla del este y trae una nieve fina que cruje bajo las botas como la sal. Los pocos tanques que quedan arrancan a duras penas: los conductores han encendido fuego debajo del motor para calentarlo. Es el dos de diciembre de 1941, a las puertas de Moscú. Hace treinta grados bajo cero.\nEl verano de Libia parece un sueño de otra persona. Una herida de metralla mandó a Hannes a un hospital; la disentería, a Emil. En otoño, el batallón de reemplazo los envió juntos al este, otra vez con Brenner y con Lukas.\nTodavía llevan los abrigos de entretiempo. Emil se ha metido periódicos debajo de la guerrera. «Si me disparan, que lean las noticias primero», murmura.\nBrenner le pone a Hannes en las manos un fusil con mira telescópica. «Tú tienes buena vista. Sube al campanario de la iglesia y cúbrenos mientras tomamos las últimas casas del pueblo. Y no toques el metal con la mano desnuda: se te queda la piel pegada.»\nAlguien jura que desde lo alto se ven las torres de Moscú. Hannes sube, mira y no ve nada. Solo blanco.",
     "en": "Listen. The wind blows from the east and brings a fine snow that crunches under your boots like salt. The few tanks left start with difficulty: the drivers have lit fires under the engines to warm them. It is the second of December 1941, at the gates of Moscow. It is thirty degrees below zero.\nThe Libyan summer feels like someone else's dream. A shrapnel wound sent Hannes to hospital; dysentery sent Emil. In autumn the replacement battalion shipped them east together, once again with Brenner and Lukas.\nThey are still wearing their light coats. Emil has stuffed newspapers under his tunic. “If they shoot me, let them read the news first,” he mutters.\nBrenner puts a rifle with a telescopic sight into Hannes's hands. “You've got good eyes. Get up the church tower and cover us while we take the last houses in the village. And don't touch the metal with a bare hand: your skin will stick to it.”\nSomeone swears you can see the towers of Moscow from up there. Hannes climbs, looks and sees nothing. Only white."
-   },
+   , "zh": "听。东风带来细雪，在靴子下像盐一样吱吱作响。剩下的几辆坦克艰难启动：驾驶员在发动机下面生了火烤。这是1941年12月2日，莫斯科城下。零下三十度。\n利比亚的夏天像是别人的梦。一块弹片把汉内斯送进医院；痢疾送走了埃米尔。秋天，补充营把他们一起派往东线，还是和布伦纳、卢卡斯一起。\n他们还穿着夹大衣。埃米尔在军装里塞了报纸。“要是他们开枪打我，先读读新闻。”他嘟囔着。\n布伦纳把一支带瞄准镜的步枪放到汉内斯手里。“你眼好。上教堂钟楼，掩护我们拿下村里最后几座房子。别用光手碰金属：皮会粘住。”\n有人发誓说从高处能看见莫斯科的塔楼。汉内斯爬上去，看了，什么也没看见。只有一片白。"},
    "narracion_fin": {
     "es": "El pueblo es suyo. Se meten todos juntos en una casa de madera, alrededor de una estufa que apenas calienta. Una anciana rusa los mira desde un rincón sin decir nada; Lukas le da la mitad de su pan y ella, al cabo de un rato, le devuelve una taza de agua caliente. Nadie habla de Moscú. Emil se frota los dedos de los pies, que ya no siente. Fuera, el termómetro sigue bajando. Esa noche, a lo lejos, se oyen motores que no son alemanes.",
     "en": "The village is theirs. They all crowd into a wooden house around a stove that barely gives any heat. An old Russian woman watches them from a corner without a word; Lukas gives her half his bread and, after a while, she hands him back a cup of hot water. Nobody mentions Moscow. Emil rubs his toes, which he can no longer feel. Outside, the thermometer keeps falling. That night, far away, they hear engines that are not German."
-   }
+   , "zh": "村子拿下了。所有人挤进一座木屋，围着一个几乎不发热的炉子。一位俄国老妇在角落里看着他们，一言不发；卢卡斯把一半面包给她，过了一会儿，她回赠他一杯热水。没人提莫斯科。埃米尔搓着已经失去知觉的脚趾。外面，温度还在降。那晚，远处传来不是德国人的发动机声。"}
   },
   {
    "formato": 1,
@@ -292,7 +292,7 @@
    "nombre": {
     "es": "Estrellas heladas",
     "en": "Frozen Stars"
-   },
+   , "zh": "冰冷的星辰"},
    "plantilla": "rescate",
    "mapa": "h_moscu",
    "ficha_mapa": {
@@ -380,20 +380,20 @@
    "briefing": {
     "es": "Diciembre de 1941. El Ejército Rojo ha lanzado su contraofensiva ante Moscú y los alemanes se retiran con un frío terrible. Una avioneta de enlace ha caído tras las líneas soviéticas, cerca de Kryukovo, y su piloto sigue vivo. Cruza de noche hasta el pueblo sin que te descubran, rescata al piloto y tráelo de vuelta. Si salta la alarma, llegarán refuerzos.",
     "en": "December 1941. The Red Army has launched its counter-offensive before Moscow and the Germans are retreating in terrible cold. A liaison plane has come down behind Soviet lines near Kryukovo, and its pilot is still alive. Cross to the village by night without being spotted, rescue the pilot and bring him back. If the alarm goes off, reinforcements will come."
-   },
+   , "zh": "1941年12月。红军在莫斯科城下发起反攻，德军在极寒中撤退。一架联络机坠落在克留科沃附近的苏军战线后方，飞行员还活着。夜里穿过防线到村子里，不被发现，救出飞行员并带回来。警报一响，增援就会赶到。"},
    "clima": "despejado",
    "capitulo": {
     "es": "Capítulo 3",
     "en": "Chapter 3"
-   },
+   , "zh": "第三章"},
    "narracion_inicio": {
     "es": "Escucha. Por primera vez en semanas el cielo está despejado, y el frío es todavía peor. Las estrellas parecen clavos. A lo lejos retumban los cañones, y los motores que llegan del este ya no son los nuestros. Hace tres días que los soviéticos contraatacan: tropas siberianas con esquís y ropa blanca, que aparecen y desaparecen en el bosque. Es diciembre de 1941.\nEl pelotón se retira por una carretera llena de camiones abandonados. Al atardecer han visto caer una avioneta de enlace al otro lado de Kryukovo. El piloto ha salido vivo: lo han visto arrastrarse hasta un granero antes de que llegaran los rusos.\nBrenner habla bajo, con la cara envuelta en una bufanda. «Necesito a tres. Nada de disparos. Entráis, lo sacáis y volvéis antes del alba.»\nEmil levanta la mano antes que nadie, y Hannes no entiende por qué. Luego lo entiende: Emil no quiere quedarse quieto. Quieto es como uno se congela.\nLukas cierra su bolsa de vendas. «Voy con vosotros. Si está herido, me necesitará.»\nLa nieve cruje. Hay que pisar despacio.",
     "en": "Listen. For the first time in weeks the sky is clear, and the cold is even worse. The stars look like nails. Guns rumble in the distance, and the engines coming from the east are no longer ours. For three days the Soviets have been counter-attacking: Siberian troops on skis, dressed in white, who appear and vanish in the forest. It is December 1941.\nThe platoon is falling back along a road full of abandoned lorries. At dusk they saw a liaison plane come down on the far side of Kryukovo. The pilot got out alive: they saw him crawl into a barn before the Russians arrived.\nBrenner speaks low, his face wrapped in a scarf. “I need three men. No shooting. You go in, you get him out, you're back before dawn.”\nEmil raises his hand before anyone else, and Hannes doesn't understand why. Then he does: Emil doesn't want to keep still. Keeping still is how you freeze.\nLukas closes his bag of bandages. “I'm coming with you. If he's hurt, he'll need me.”\nThe snow crunches. Tread slowly."
-   },
+   , "zh": "听。几个星期来天空第一次放晴，冷得更厉害。星星像钉子。远处炮声隆隆，从东边来的发动机声已经不再是我们的。苏军反攻三天了：穿白衣、踩滑雪板的西伯利亚部队，在树林里出现又消失。这是1941年12月。\n排沿一条满是废弃卡车的公路撤退。黄昏时，他们看见一架联络机坠落在克留科沃另一边。飞行员活着爬了出来：有人看见他在俄国人赶到前爬进一座谷仓。\n布伦纳把脸裹在围巾里，低声说：“我要三个人。不许开枪。进去，把他带出来，天亮前回来。”\n埃米尔第一个举手，汉内斯不明白为什么。然后明白了：埃米尔不想停下来不动。不动就会冻僵。\n卢卡斯合上绷带包。“我跟你们去。他要是受伤了，会需要我。”\n雪在脚下吱嘎。每一步都得踩轻。"},
    "narracion_fin": {
     "es": "Vuelven con el piloto a cuestas, un muchacho de Dresde con las piernas heladas que no deja de dar las gracias. Lukas le envuelve los pies en trapos secos y le pone su propio abrigo. Al amanecer, Emil no puede quitarse las botas: los dedos se le han puesto blancos y duros. Lukas lo mira en silencio y le dice que tendrá suerte si solo pierde dos. Esa misma mañana llega la orden de seguir retirándose hacia el oeste. Detrás quedan unas torres que nunca llegaron a ver.",
     "en": "They come back carrying the pilot, a lad from Dresden with frozen legs who won't stop saying thank you. Lukas wraps his feet in dry rags and puts his own coat on him. At dawn Emil can't get his boots off: his toes have gone white and hard. Lukas looks at him in silence and tells him he'll be lucky if he only loses two. That same morning the order comes to keep falling back west. Behind them stand towers they never got to see."
-   }
+   , "zh": "他们背着飞行员回来，一个德累斯顿的小伙子，双腿冻伤，不停地道谢。卢卡斯用干布裹住他的脚，把自己的大衣给他披上。天亮时，埃米尔脱不下靴子：脚趾已经发白、发硬。卢卡斯默默看了看，说他要是只失去两个脚趾就算走运。当天早上，继续西撤的命令到了。身后留下一些他们始终没能看见的塔楼。"}
   },
   {
    "formato": 1,
@@ -401,7 +401,7 @@
    "nombre": {
     "es": "Lluvia en el paso",
     "en": "Rain in the Pass"
-   },
+   , "zh": "山口之雨"},
    "plantilla": "cazacarros",
    "mapa": "h_kasserine",
    "ficha_mapa": {
@@ -471,21 +471,21 @@
    "briefing": {
     "es": "Febrero de 1943, Túnez. Las divisiones blindadas alemanas atacan al II Cuerpo estadounidense en el paso de Kasserine. Acércate a los blindados enemigos por su lado ciego y destruye tres de ellos; después toma la bandera del paso. La lluvia y la niebla te ocultan, pero también a ellos.",
     "en": "February 1943, Tunisia. German armoured divisions attack the US II Corps at the Kasserine Pass. Close in on the enemy armour from its blind side and destroy three vehicles, then take the flag at the pass. Rain and fog hide you, but they hide the enemy too."
-   },
+   , "zh": "1943年2月，突尼斯。德军装甲师在卡塞林隘口进攻美军第二军。从盲侧接近敌方装甲车，击毁三辆；然后夺取隘口的旗帜。雨和雾会遮住你，也会遮住他们。"},
    "hora": "dia",
    "clima": "lluvia",
    "capitulo": {
     "es": "Capítulo 4",
     "en": "Chapter 4"
-   },
+   , "zh": "第四章"},
    "narracion_inicio": {
     "es": "Escucha. La lluvia de invierno golpea las rocas de las montañas de Túnez y baja en regueros por el camino. Los semiorugas rugen en la niebla y las cadenas resbalan en el barro. Es el veinte de febrero de 1943, en el paso de Kasserine.\nDespués de Rusia, la división se rehízo en Francia. Emil perdió dos dedos de un pie y volvió cojeando, pero volvió. Brenner dice que es el hombre más terco de Europa. En noviembre los mandaron otra vez a África, como si el mundo fuera un pasillo con solo dos puertas: el frío y el calor.\nAl otro lado del paso esperan los americanos. Son nuevos en esta guerra, dicen los oficiales. Hannes piensa que ellos también lo eran en Tobruk.\nBrenner reparte granadas y minas magnéticas. «Un tanque no ve lo que lleva pegado al costado. Os acercáis por el lado ciego, colocáis la carga y corréis. Pero corréis de verdad.»\nLukas se coloca el brazalete de la cruz roja, empapado. Emil sopla una sola nota con la armónica, para la suerte.\nArriba, en la ladera, una ametralladora empieza a toser.",
     "en": "Listen. Winter rain lashes the rocks of the Tunisian mountains and runs down the track in streams. Half-tracks roar in the fog and their tracks slither in the mud. It is the twentieth of February 1943, in the Kasserine Pass.\nAfter Russia the division was rebuilt in France. Emil lost two toes and came back limping, but he came back. Brenner says he's the most stubborn man in Europe. In November they were sent to Africa again, as if the world were a corridor with only two doors: the cold and the heat.\nOn the other side of the pass the Americans are waiting. They're new to this war, the officers say. Hannes thinks they were new too, at Tobruk.\nBrenner hands out grenades and magnetic mines. “A tank can't see what's stuck to its side. You come in from the blind side, place the charge and run. And I mean really run.”\nLukas pulls on his sodden Red Cross armband. Emil blows a single note on his harmonica, for luck.\nUp on the slope, a machine gun starts to cough."
-   },
+   , "zh": "听。冬雨打在突尼斯山地的岩石上，顺着道路流成一道道小溪。半履带车在雾里咆哮，履带在泥里打滑。这是1943年2月20日，卡塞林隘口。\n俄国之后，师在法国重建。埃米尔失去了一只脚的两个脚趾，走路一瘸一拐地回来了，但毕竟回来了。布伦纳说他是欧洲最犟的人。十一月，他们又被派往非洲，仿佛世界是一条只有两扇门的走廊：冷和热。\n隘口另一边等着美国人。军官们说，他们在这场战争里还是新手。汉内斯想，他们在托布鲁克时也是。\n布伦纳分发手榴弹和磁性雷。“坦克看不见贴在它侧面的东西。从盲侧靠近，放好炸药就跑。真的要跑。”\n卢卡斯戴上湿透的红十字袖标。埃米尔用口琴吹了一个音，求个好运。\n山坡上，一挺机枪开始咳嗽。"},
    "narracion_fin": {
     "es": "El paso es suyo, y el valle de abajo está lleno de vehículos que arden bajo la lluvia. Por la tarde pasan prisioneros americanos, chicos empapados que piden cigarrillos por señas. Emil les da los suyos. Uno le enseña la foto de su novia; Emil le enseña la armónica. Brenner los mira y no dice nada. Dos días después llega la orden de retirarse. Los americanos aprenderán rápido, piensa Hannes. ¿Y ellos? ¿Qué han aprendido ellos?",
     "en": "The pass is theirs, and the valley below is full of vehicles burning in the rain. In the afternoon American prisoners file past, soaked boys asking for cigarettes with gestures. Emil gives them his. One shows him a photo of his girl; Emil shows him the harmonica. Brenner watches and says nothing. Two days later the order comes to withdraw. The Americans will learn fast, Hannes thinks. And what about them? What have they learned?"
-   }
+   , "zh": "隘口拿下了，下面的谷地里满是雨季中燃烧的车辆。下午，美军俘虏走过，一个个湿透的小伙子打手势要烟。埃米尔把自己的给了他们。一个人给他看女友的照片；埃米尔给他看口琴。布伦纳看着，没说话。两天后，撤退命令到了。美国人会学得很快，汉内斯想。那我们呢？我们又学到了什么？"}
   },
   {
    "formato": 1,
@@ -493,7 +493,7 @@
    "nombre": {
     "es": "Campos de trigo",
     "en": "Fields of Wheat"
-   },
+   , "zh": "麦田"},
    "plantilla": "contrafrancotirador",
    "mapa": "h_prokhorovka",
    "ficha_mapa": {
@@ -573,19 +573,19 @@
    "briefing": {
     "es": "Julio de 1943, batalla de Kursk. En el flanco de los grandes combates de tanques de Prójorovka, tu compañía debe tomar el koljós Oktyabrsky, una granja colectiva. Francotiradores soviéticos escondidos en lo alto tienen clavada a la compañía: escucha de dónde vienen sus disparos, encuéntralos y neutralízalos, y después toma la bandera de la granja.",
     "en": "July 1943, the Battle of Kursk. On the flank of the great tank battles at Prokhorovka, your company must take the Oktyabrsky collective farm. Soviet marksmen hidden up high have the company pinned down: listen for where their shots come from, find them and take them out, then capture the farm's flag."
-   },
+   , "zh": "1943年7月，库尔斯克战役。在普罗霍罗夫卡坦克大战的侧翼，你的连要拿下“十月”集体农庄。藏在高处的苏军狙击手压制着连队：听枪声从哪儿来，找到他们，逐个消灭，然后夺取农庄的旗帜。"},
    "capitulo": {
     "es": "Capítulo 5",
     "en": "Chapter 5"
-   },
+   , "zh": "第五章"},
    "narracion_inicio": {
     "es": "Escucha. Los grillos cantan en el trigo y, por encima, el aire tiembla con el ruido de cientos de motores. Es el doce de julio de 1943, cerca de Prójorovka, en el sur de Rusia. Hace un calor pegajoso y en el horizonte se amontonan nubes de tormenta.\nEn abril, un avión de heridos los sacó de Túnez cuando todo se derrumbaba. Los que se quedaron cayeron prisioneros en mayo: más de doscientos mil hombres, alemanes e italianos. Ellos cuatro tuvieron suerte, y ninguno sabe muy bien por qué.\nAhora están en una división de infantería, en el flanco de la mayor batalla de tanques que nadie ha visto. A la derecha, el humo sube en columnas negras. Delante hay una granja colectiva entre campos de trigo.\n«Hay tiradores en los silos y en los tejados», avisa Brenner. «Ya han caído dos de la otra sección. Hannes, tú escuchas mejor que nadie: de donde viene el disparo, de ahí sale el humo. Emil, ve con él. Despacio.»\nEmil se ríe bajito. «Despacio es mi especialidad, mi sargento. Me faltan dos dedos.»\nUn trueno rueda por la estepa, y no se sabe si es el cielo o son los cañones.",
     "en": "Listen. Crickets sing in the wheat and, above them, the air shakes with the noise of hundreds of engines. It is the twelfth of July 1943, near Prokhorovka, in southern Russia. The heat is sticky and storm clouds are piling up on the horizon.\nIn April a medical flight got them out of Tunisia as everything was collapsing. Those who stayed were taken prisoner in May: more than two hundred thousand men, German and Italian. The four of them were lucky, and none of them really knows why.\nNow they are in an infantry division, on the flank of the biggest tank battle anyone has ever seen. To the right, smoke rises in black columns. Ahead lies a collective farm among the wheat fields.\n“There are marksmen in the silos and on the roofs,” Brenner warns. “Two from the other section are down already. Hannes, you've got the best ears: where the shot comes from, that's where the smoke is. Emil, go with him. Slowly.”\nEmil laughs quietly. “Slowly's my speciality, Sergeant. I'm two toes short.”\nThunder rolls across the steppe, and nobody can tell whether it's the sky or the guns."
-   },
+   , "zh": "听。蟋蟀在麦田里叫，头顶的空气被几百台发动机震得发抖。这是1943年7月12日，俄国南部的普罗霍罗夫卡附近。闷热黏人，天边堆着雷雨云。\n四月，一架运送伤员的飞机在所有防线崩溃前把他们带出了突尼斯。留下的人在五月当了俘虏：二十多万德国人和意大利人。他们四个运气好，谁也说不太清为什么。\n现在他们在一个步兵师里，位于这场前所未有的大规模坦克战的侧翼。右边，黑烟成柱升起。前面是麦田之间的一座集体农庄。\n“筒仓和屋顶上有射手，”布伦纳提醒，“二排已经倒下两个了。汉内斯，你耳朵最好：枪声从哪儿来，烟就从哪儿冒。埃米尔，跟他去。慢一点。”\n埃米尔低声笑了。“慢是我的专长，军士。我少了两个脚趾。”\n一声雷滚过草原，分不清是天上的还是炮。"},
    "narracion_fin": {
     "es": "Empieza a llover a cántaros y el trigo se aplasta contra el barro. La granja es suya. Hannes busca a Emil para contárselo y lo encuentra sentado contra un muro, muy quieto, con la armónica en la mano. El último tirador disparó una sola vez. Lukas se arrodilla, le toca el cuello y cierra los ojos. No dice nada; no hay nada que decir. Esa noche, Hannes guarda la armónica en el bolsillo del pecho, junto a las vendas. La ofensiva se detendrá en pocos días. Emil tenía veintiún años.",
     "en": "The rain comes down in sheets and the wheat is beaten flat into the mud. The farm is theirs. Hannes goes looking for Emil to tell him and finds him sitting against a wall, very still, the harmonica in his hand. The last marksman fired only once. Lukas kneels, touches his neck and closes his eyes. He says nothing; there is nothing to say. That night Hannes puts the harmonica in his breast pocket, next to the bandages. The offensive will be called off within days. Emil was twenty-one."
-   }
+   , "zh": "大雨倾盆而下，麦子被压进泥里。农庄拿下了。汉内斯去找埃米尔，想告诉他，却发现他靠着一堵墙坐着，一动不动，手里握着口琴。最后那个射手只开了一枪。卢卡斯跪下，摸了摸他的脖子，合上他的眼睛。他什么也没说；也没什么可说。那晚，汉内斯把口琴放进胸前口袋，和绷带放在一起。攻势几天后就会停下。埃米尔二十一岁。"}
   },
   {
    "formato": 1,
@@ -593,7 +593,7 @@
    "nombre": {
     "es": "La marea gris",
     "en": "The Grey Tide"
-   },
+   , "zh": "灰色潮水"},
    "plantilla": "defensa",
    "mapa": "h_omaha",
    "ficha_mapa": {
@@ -675,21 +675,21 @@
    "briefing": {
     "es": "Seis de junio de 1944, el Día D. Tu pelotón ocupa un búnker sobre la playa de Omaha, cerca de la quebrada E-1 y de Saint-Laurent-sur-Mer. Aguanta en la posición, protege el depósito de munición del búnker y frena al enemigo que sube desde la playa. El bombardeo naval es terrible: ponte a cubierto mientras dure.",
     "en": "The sixth of June 1944, D-Day. Your platoon holds a bunker above Omaha Beach, near the E-1 draw and Saint-Laurent-sur-Mer. Hold the position, protect the bunker's ammunition store and stop the enemy coming up from the beach. The naval bombardment is terrible: stay under cover while it lasts."
-   },
+   , "zh": "1944年6月6日，D日。你的排驻守在奥马哈海滩上方的一座碉堡里，靠近E-1冲沟和圣洛朗滨海。守住阵地，保护碉堡的弹药库，遏制从海滩上来的敌人。舰炮轰击非常可怕：轰击期间注意隐蔽。"},
    "hora": "dia",
    "clima": "viento",
    "capitulo": {
     "es": "Capítulo 6",
     "en": "Chapter 6"
-   },
+   , "zh": "第六章"},
    "narracion_inicio": {
     "es": "Escucha. Antes del amanecer, el mar entero empieza a zumbar. Primero son los aviones; luego, un trueno largo que viene del agua: los cañones de los barcos. El búnker tiembla, cae polvo del techo y alguien reza en voz alta. Es el seis de junio de 1944, en la costa de Normandía, sobre la playa que los aliados llaman Omaha.\nDespués de Rusia, a Hannes y a Brenner los mandaron aquí a instruir reclutas. Son chicos de dieciocho años, alguno de diecisiete, que nunca han oído un disparo de verdad. Hannes tiene veintidós y se siente viejo.\nBrenner pasa de tronera en tronera. «Agachad la cabeza mientras caigan los proyectiles. Cuando paren, a vuestro puesto. Y si os digo que os retiréis, os retiráis. Aquí no se queda nadie.»\nLukas ha montado su puesto de curas al fondo del refugio, entre cajas de munición.\nPor la tronera, Hannes ve la playa a través del humo: cientos de lanchas grises que se acercan entre las olas. Es lo más grande que ha visto nunca. Piensa en Emil. Piensa que, en cada una de esas lanchas, alguien está pensando en su casa.",
     "en": "Listen. Before dawn the whole sea begins to hum. First the planes; then a long roll of thunder from the water: the ships' guns. The bunker shakes, dust falls from the ceiling and someone prays out loud. It is the sixth of June 1944, on the Normandy coast, above the beach the Allies call Omaha.\nAfter Russia, Hannes and Brenner were sent here to train recruits. They are boys of eighteen, a few of seventeen, who have never heard a real shot. Hannes is twenty-two and feels old.\nBrenner moves from loophole to loophole. “Keep your heads down while the shells are falling. When they stop, to your posts. And if I tell you to pull back, you pull back. Nobody stays behind here.”\nLukas has set up his dressing station at the back of the shelter, among the ammunition crates.\nThrough the loophole Hannes sees the beach through the smoke: hundreds of grey landing craft coming in through the waves. It's the biggest thing he has ever seen. He thinks of Emil. He thinks that in every one of those boats someone is thinking about home."
-   },
+   , "zh": "听。天亮前，整片海开始嗡鸣。先是飞机；然后是一声从水面来的长雷：舰炮。碉堡在抖，顶上的土落下，有人大声祈祷。这是1944年6月6日，诺曼底海岸，盟军称为奥马哈的那片海滩上方。\n俄国之后，汉内斯和布伦纳被派到这里训练新兵。都是十八岁的小伙子，有的才十七，从没听过真正的枪声。汉内斯二十二岁，觉得自己老了。\n布伦纳从一个射击孔走到另一个。“炮弹落的时候低头。停了就回自己的位置。我说撤就撤。这里谁也不许留下。”\n卢卡斯在掩体深处、弹药箱之间搭起了救护点。\n透过射击孔，汉内斯在烟里看见海滩：几百艘灰色登陆艇在浪里靠近。这是他见过的最大的场面。他想起埃米尔。他想，在每一艘艇上，都有一个人在想着家。"},
    "narracion_fin": {
     "es": "Al caer la tarde, la playa está llena de hombres y de máquinas, y ya no se puede contener. Por la quebrada suben los americanos. Brenner da la orden y el pelotón se retira tierra adentro, entre los setos, cargando con los heridos. De los veinte muchachos de la sección vuelven nueve. Uno llora sin ruido mientras camina. Hannes no le dice nada; solo le coge el fusil para que pese menos. Esa noche, en una granja, nadie habla de la playa. Hannes no hablará de ella nunca.",
     "en": "By evening the beach is full of men and machines and can no longer be held. The Americans are coming up the draw. Brenner gives the order and the platoon falls back inland through the hedgerows, carrying the wounded. Of the twenty boys in the section, nine come back. One cries without a sound as he walks. Hannes says nothing; he just takes the boy's rifle so it weighs less. That night, in a farmhouse, nobody talks about the beach. Hannes never will."
-   }
+   , "zh": "傍晚，海滩上满是人和机器，已经挡不住了。美国人从冲沟上来了。布伦纳下令，排带着伤员向内陆撤退，穿过树篱。全排二十个小伙子回来九个。有一个一边走一边无声地哭。汉内斯什么也没说，只是接过他的步枪，让他轻一点。那晚，在一座农舍里，没人提海滩。汉内斯后来也再没提过。"}
   },
   {
    "formato": 1,
@@ -697,7 +697,7 @@
    "nombre": {
     "es": "La torre sobre el Orne",
     "en": "The Tower above the Orne"
-   },
+   , "zh": "奥恩河上的塔楼"},
    "plantilla": "francotirador",
    "mapa": "h_caen",
    "ficha_mapa": {
@@ -778,19 +778,19 @@
    "briefing": {
     "es": "Julio de 1944. Tras un bombardeo que ha arrasado el norte de Caen, británicos y canadienses entran en la ciudad, y tu grupo de combate se retira al otro lado del Orne. Sube a lo alto de la torre de la iglesia y, desde allí, frena a los enemigos que bajan hacia el río mientras tus compañeros cruzan los puentes. No bajes hasta cumplir la misión.",
     "en": "July 1944. After a bombing raid that has flattened northern Caen, British and Canadian troops are entering the city, and your battle group is falling back across the Orne. Climb to the top of the church tower and, from there, hold back the enemy heading down to the river while your comrades cross the bridges. Don't come down until the job is done."
-   },
+   , "zh": "1944年7月。一场炸平卡昂北部的轰炸之后，英军和加军进城，你的战斗群撤到奥恩河对岸。登上教堂塔楼顶层，从那里遏制向河边推进的敌人，让同伴过桥。任务完成前不要下来。"},
    "capitulo": {
     "es": "Capítulo 7",
     "en": "Chapter 7"
-   },
+   , "zh": "第七章"},
    "narracion_inicio": {
     "es": "Escucha. En Caen ya no se oyen pájaros. Solo el crujido de los cascotes, un incendio que chisporrotea en alguna parte y, muy alto, el rumor de los bombarderos que vuelven a casa. Anoche cayeron miles de bombas sobre la ciudad. Hoy, ocho de julio de 1944, británicos y canadienses avanzan entre las ruinas.\nHace un mes que Hannes y Brenner no duermen más de tres horas seguidas. Los restos de su sección han ido a parar a un grupo de combate que defiende la ciudad. De los muchachos de Omaha quedan cinco.\nAl atardecer llega la orden: todos al otro lado del río Orne. Alguien tiene que entretener al enemigo mientras los demás cruzan los puentes.\nBrenner señala una torre de iglesia medio derruida. «Desde ahí arriba se ven las calles que bajan al río. Tú, Hannes. Aguantas hasta que crucemos y luego bajas. Ni un minuto más.»\nEn un sótano cercano se esconden familias de la ciudad con sus niños. Se oye llorar a un bebé.\nLukas mira hacia el sótano, y luego hacia los heridos que no pueden andar. Todavía no dice nada.",
     "en": "Listen. There are no birds left in Caen. Only the crunch of rubble, a fire crackling somewhere and, very high up, the drone of bombers heading home. Last night thousands of bombs fell on the city. Today, the eighth of July 1944, the British and Canadians are advancing through the ruins.\nHannes and Brenner haven't slept more than three hours at a stretch for a month. What's left of their section has ended up in a battle group defending the city. Of the boys from Omaha, five remain.\nAt dusk the order comes: everyone across the River Orne. Someone has to keep the enemy busy while the rest cross the bridges.\nBrenner points at a half-ruined church tower. “From up there you can see the streets running down to the river. You, Hannes. Hold until we're across, then come down. Not a minute longer.”\nIn a cellar nearby, families from the city are hiding with their children. A baby is crying.\nLukas looks towards the cellar, then at the wounded who can't walk. He doesn't say anything yet."
-   },
+   , "zh": "听。卡昂已经听不见鸟叫。只有碎砖的咯吱声、某处火光中的噼啪声，还有很高处返航轰炸机的嗡鸣。昨夜，成千上万枚炸弹落在城里。今天，1944年7月8日，英军和加军在废墟间推进。\n一个月来，汉内斯和布伦纳连续睡眠没超过三小时。他们排的残部被编进一个守城的战斗群。奥马哈那些小伙子还剩五个。\n黄昏时命令到了：所有人撤到奥恩河对岸。得有人拖住敌人，让其他人过桥。\n布伦纳指着一座半塌的教堂塔楼。“从上面能看见通往河边的街。你，汉内斯。坚持到我们过河，然后下来。一分钟也不许多留。”\n附近一个地下室里藏着城里的家庭和孩子。能听见婴儿在哭。\n卢卡斯看了看地下室，又看了看走不动的伤员。他还没说话。"},
    "narracion_fin": {
     "es": "El último puente salta por los aires al anochecer, con un estampido que hace temblar la torre. Hannes baja a tiempo y cruza el último, con el fusil todavía caliente. Lukas no cruza. Se ha quedado en el sótano con doce heridos que no se pueden mover, alemanes e ingleses, y con las familias. «Alguien tiene que estar con ellos», le dijo a Brenner. Los británicos lo encontrarán al amanecer, cambiando una venda. Pasará el resto de la guerra en un campo de prisioneros, curando a otros.",
     "en": "The last bridge goes up at nightfall with a blast that shakes the tower. Hannes gets down in time and is the last across, his rifle still warm. Lukas doesn't cross. He has stayed in the cellar with twelve wounded men who can't be moved, German and British, and with the families. “Someone has to stay with them,” he told Brenner. The British will find him at dawn, changing a dressing. He will spend the rest of the war in a prison camp, looking after others."
-   }
+   , "zh": "最后一座桥在傍晚被炸上天，爆炸震得塔楼直抖。汉内斯及时下来，最后一个过河，步枪还是热的。卢卡斯没有过河。他留在地下室，和十二个动不了的伤员——德国人和英国人——以及那些家庭在一起。“总得有人陪着他们。”他对布伦纳说。天亮时英国人会发现他，正在换一条绷带。他将在战俘营里度过战争余下的日子，为别人治伤。"}
   },
   {
    "formato": 1,
@@ -798,7 +798,7 @@
    "nombre": {
     "es": "Niebla en las Ardenas",
     "en": "Fog in the Ardennes"
-   },
+   , "zh": "阿登的雾"},
    "plantilla": "emboscada",
    "mapa": "h_bastogne",
    "ficha_mapa": {
@@ -884,19 +884,19 @@
    "briefing": {
     "es": "Diciembre de 1944, ofensiva de las Ardenas. Las divisiones alemanas rodean Bastogne. De noche y con niebla, llega con tu sección a la carretera de Recogne, tiende una emboscada a la columna que lleva suministros a la ciudad y aguanta la reacción de los defensores. Abre fuego por sorpresa y no te quedes al descubierto.",
     "en": "December 1944, the Ardennes offensive. German divisions are closing round Bastogne. At night and in fog, take your section to the Recogne road, ambush the column bringing supplies into town and hold out against the defenders' response. Open fire by surprise and don't stay in the open."
-   },
+   , "zh": "1944年12月，阿登攻势。德军各师包围巴斯托涅。夜里起雾时，带你的班到勒科涅公路，伏击给城里运送补给的车队，顶住守军的反应。突然开火，不要暴露在开阔地。"},
    "capitulo": {
     "es": "Capítulo 8",
     "en": "Chapter 8"
-   },
+   , "zh": "第八章"},
    "narracion_inicio": {
     "es": "Escucha. En el bosque de abetos no se oye nada, salvo la nieve que cae de las ramas, de vez en cuando, con un golpe blando. La niebla es tan espesa que no se ve la mano con el brazo estirado. Es la noche del veinte de diciembre de 1944, en las Ardenas belgas, cerca de Bastogne.\nEn agosto, Hannes y Brenner escaparon a pie de la bolsa de Falaise, entre caballos muertos y camiones quemados. En otoño los metieron en una división nueva, hecha deprisa: chicos muy jóvenes, marineros sin barco, hombres de cuarenta años con gafas.\nDicen que esta ofensiva es la última oportunidad. Brenner, al oírlo, solo se ha encogido de hombros. «La última oportunidad de qué», ha murmurado, y nadie le ha contestado.\nAhora esperan junto a una carretera. Por ella pasarán camiones enemigos hacia Bastogne, con munición y gasolina.\n«Nadie dispara hasta que dispare yo», susurra Brenner. «Luego, ráfagas cortas, y a cubierto. Reaccionarán rápido. Son buenos.»\nHannes se calienta las manos en las axilas. En el bolsillo, la armónica de Emil está helada. Entre la niebla se oye un motor que se acerca.",
     "en": "Listen. In the fir forest there is no sound except snow sliding off the branches now and then with a soft thud. The fog is so thick you can't see your hand at arm's length. It is the night of the twentieth of December 1944, in the Belgian Ardennes, near Bastogne.\nIn August, Hannes and Brenner escaped on foot from the Falaise pocket, among dead horses and burnt-out lorries. In autumn they were put into a new division, thrown together in a hurry: very young boys, sailors without ships, forty-year-old men in glasses.\nThey say this offensive is the last chance. Brenner, hearing that, only shrugged. “The last chance for what?” he muttered, and nobody answered.\nNow they wait beside a road. Enemy lorries will come along it towards Bastogne, carrying ammunition and fuel.\n“Nobody fires until I fire,” Brenner whispers. “Then short bursts, and get under cover. They'll react fast. They're good.”\nHannes warms his hands in his armpits. In his pocket, Emil's harmonica is ice cold. Through the fog comes the sound of an approaching engine."
-   },
+   , "zh": "听。云杉林里什么也听不见，只有雪偶尔从枝头落下，发出闷闷的一声。雾浓得伸出手也看不见自己的手。这是1944年12月20日夜，比利时阿登，巴斯托涅附近。\n八月，汉内斯和布伦纳从法莱斯包围圈里徒步逃出，穿过死马和烧毁的卡车。秋天，他们被编进一个新组建的师：非常年轻的小伙子、没有船的水兵、戴眼镜的四十岁男人。\n据说这次攻势是最后的机会。布伦纳听了只是耸肩。“最后的机会干什么？”他嘟囔了一句，没人回答。\n现在他们等在一条公路旁。敌方的卡车会从这里开往巴斯托涅，运弹药和汽油。\n“我不开枪，谁都不许开枪。”布伦纳低声说，“然后短点射，进掩体。他们会反应很快。他们是好兵。”\n汉内斯把双手夹在腋下取暖。口袋里，埃米尔的口琴冰凉。雾里传来一台发动机靠近的声音。"},
    "narracion_fin": {
     "es": "La carretera arde. Han cortado el paso esta noche, pero Bastogne no caerá: la ciudad resistirá rodeada hasta que llegue la ayuda, y el cielo se abrirá para los aviones enemigos. Al amanecer, la artillería americana busca el bosque. Los proyectiles estallan en las copas de los abetos y llueven astillas. Brenner empuja a Hannes dentro de un agujero y a él no le da tiempo a meterse. Muere sin decir nada, con la mano en el hombro de Hannes. Tenía cuarenta y cuatro años y una carpintería en Hamburgo que ya no existía.",
     "en": "The road is burning. They have cut it for tonight, but Bastogne will not fall: the town will hold out surrounded until help arrives, and the sky will clear for the enemy's planes. At dawn the American artillery searches the forest. Shells burst in the treetops and splinters rain down. Brenner shoves Hannes into a foxhole and has no time to get in himself. He dies without a word, his hand on Hannes's shoulder. He was forty-four, with a carpenter's shop in Hamburg that no longer existed."
-   }
+   , "zh": "公路在燃烧。今晚他们切断了这条路，但巴斯托涅不会陷落：那座城会在包围中坚持到援军到来，天空会为敌方飞机打开。天亮时，美军炮兵开始搜索树林。炮弹在云杉树冠上爆炸，木屑如雨。布伦纳把汉内斯推进一个坑里，自己来不及进去。他什么也没说就死了，手还搭在汉内斯肩上。他四十四岁，在汉堡有一间已经不存在的木工作坊。"}
   },
   {
    "formato": 1,
@@ -904,7 +904,7 @@
    "nombre": {
     "es": "Luz en la niebla",
     "en": "Light in the Fog"
-   },
+   , "zh": "雾中之光"},
    "plantilla": "evacuacion",
    "mapa": "h_seelow",
    "ficha_mapa": {
@@ -981,21 +981,21 @@
    "briefing": {
     "es": "Abril de 1945. El Ejército Rojo ha lanzado su último gran ataque desde el Oder y las líneas alemanas de las colinas de Seelow se rompen. Defiende el pueblo de Diedersdorf el tiempo suficiente para que los heridos y los civiles se retiren hacia Berlín, y frena a los primeros atacantes. Es de noche y la niebla se mezcla con el humo.",
     "en": "April 1945. The Red Army has launched its last great attack from the Oder, and the German lines on the Seelow Heights are breaking. Hold the village of Diedersdorf long enough for the wounded and the civilians to withdraw towards Berlin, and stop the first attackers. It is night, and the fog is mixed with smoke."
-   },
+   , "zh": "1945年4月。红军从奥得河发起最后一次大规模进攻，德军泽洛高地的防线被突破。守住迪德斯多夫村，坚持到伤员和平民撤往柏林，遏制第一批进攻者。夜色中，雾与烟混在一起。"},
    "hora": "noche",
    "clima": "niebla",
    "capitulo": {
     "es": "Capítulo 9",
     "en": "Chapter 9"
-   },
+   , "zh": "第九章"},
    "narracion_inicio": {
     "es": "Escucha. Los cañones no han parado en tres días. Por la carretera de Berlín pasan carros con heridos, mujeres que empujan cochecitos llenos de mantas, caballos que tiran de lo que pueden. Es la noche del dieciocho de abril de 1945, en las colinas de Seelow, a setenta kilómetros de Berlín.\nHace dos noches, a las tres de la madrugada, miles de cañones dispararon a la vez desde el otro lado del Oder, y después se encendieron decenas de reflectores apuntando a las colinas. La niebla y el humo devolvieron la luz y todo se volvió blanco y ciego.\nHannes es ahora cabo. Tiene a su cargo a seis hombres: dos ferroviarios de cincuenta años y cuatro chicos. El más pequeño, Peter Lenz, tiene dieciséis años y un abrigo que le arrastra por el suelo.\n«¿Es verdad que usted estuvo en Moscú, cabo?», pregunta Peter, temblando.\n«Es verdad. Y en África. Y aquí sigo. Quédate a mi lado y haz lo que yo haga.»\nEl frente se rompe. Alguien tiene que defender el pueblo de Diedersdorf mientras pasan los últimos carros.\nHannes mira a Peter y piensa en Brenner.",
     "en": "Listen. The guns haven't stopped for three days. Along the Berlin road go carts full of wounded, women pushing prams piled with blankets, horses pulling whatever they can. It is the night of the eighteenth of April 1945, on the Seelow Heights, seventy kilometres from Berlin.\nTwo nights ago, at three in the morning, thousands of guns fired at once from across the Oder, and then dozens of searchlights came on, aimed at the heights. The fog and smoke threw the light back and everything turned white and blind.\nHannes is a corporal now. He has six men: two railwaymen of fifty and four boys. The youngest, Peter Lenz, is sixteen and his coat drags along the ground.\n“Is it true you were at Moscow, Corporal?” Peter asks, shaking.\n“It's true. And in Africa. And I'm still here. Stay by me and do what I do.”\nThe front is breaking. Someone has to hold the village of Diedersdorf while the last carts get through.\nHannes looks at Peter and thinks of Brenner."
-   },
+   , "zh": "听。炮声三天没停。通往柏林的公路上，一辆辆卡车载着伤员，女人推着装满毯子的婴儿车，马拉着能拉的一切。这是1945年4月18日夜，泽洛高地，距柏林七十公里。\n两天前的凌晨三点，奥得河对岸几千门炮同时开火，随后几十部探照灯亮起，直射高地。雾和烟把光反射回来，一切变得惨白刺眼。\n汉内斯现在是下士。他带着六个人：两个五十岁的铁路工人和四个小伙子。最小的彼得·伦茨十六岁，穿着一件拖到地上的大衣。\n“下士，您真的去过莫斯科吗？”彼得哆嗦着问。\n“真的。还去过非洲。我还在这儿。待在我身边，我做什么你就做什么。”\n战线崩溃了。得有人守住迪德斯多夫村，让最后一批车辆通过。\n汉内斯看着彼得，想起布伦纳。"},
    "narracion_fin": {
     "es": "Los últimos carros pasan por Diedersdorf y se pierden en la noche, hacia Berlín. Hannes da la orden y la sección se retira por los campos, agachada, a la luz de los incendios. Cuentan: falta uno de los ferroviarios. Peter camina pegado a Hannes, con su arma sin disparar. «Cabo, ¿adónde vamos?» Hannes mira la carretera llena de gente. «A Berlín», dice, y no sabe qué más decir. Detrás, el frente del Oder se ha hundido. Es el principio del final.",
     "en": "The last carts pass through Diedersdorf and vanish into the night towards Berlin. Hannes gives the order and the section pulls back across the fields, crouching, by the light of the fires. They count: one of the railwaymen is missing. Peter walks pressed close to Hannes, his weapon still unfired. “Corporal, where are we going?” Hannes looks at the road full of people. “To Berlin,” he says, and doesn't know what else to say. Behind them, the Oder front has collapsed. It is the beginning of the end."
-   }
+   , "zh": "最后几辆车驶过迪德斯多夫，消失在夜色中，朝柏林去。汉内斯下令，全班弯腰穿过田野撤退，火光映着他们。点数：少了一个铁路工人。彼得紧贴着汉内斯走，枪一直没响过。“下士，我们去哪儿？”汉内斯看着满是人的公路。“去柏林。”他说，不知道还能说什么。身后，奥得河防线已经崩塌。这是结局的开始。"}
   },
   {
    "formato": 1,
@@ -1003,7 +1003,7 @@
    "nombre": {
     "es": "El último sótano",
     "en": "The Last Cellar"
-   },
+   , "zh": "最后一个地下室"},
    "plantilla": "supervivencia",
    "mapa": "h_berlin",
    "ficha_mapa": {
@@ -1086,21 +1086,21 @@
    "briefing": {
     "es": "Abril de 1945, batalla de Berlín. El Ejército Rojo avanza calle a calle hacia el Reichstag. Tu sección defiende un edificio junto al río Spree en cuyo sótano se refugian civiles y heridos. Aguanta los asaltos el tiempo necesario y frena a los atacantes hasta que terminen los combates.",
     "en": "April 1945, the Battle of Berlin. The Red Army is advancing street by street towards the Reichstag. Your section holds a building by the River Spree with civilians and wounded sheltering in its cellar. Hold out against the assaults for as long as it takes and keep the attackers back until the fighting ends."
-   },
+   , "zh": "1945年4月，柏林战役。红军一条街一条街地向国会大厦推进。你的班防守施普雷河边一座建筑，地下室里藏着平民和伤员。坚持住进攻，遏制攻击者，直到战斗结束。"},
    "hora": "dia",
    "clima": "despejado",
    "capitulo": {
     "es": "Capítulo 10",
     "en": "Chapter 10"
-   },
+   , "zh": "第十章"},
    "narracion_inicio": {
     "es": "Escucha. En Berlín no hay silencio ni de día ni de noche. Los cañones disparan sin parar, los edificios se derrumban con un rugido largo y el humo de los incendios tapa el sol. Por las calles corre el agua de las cañerías rotas. Es el treinta de abril de 1945, junto al río Spree, en el centro de la ciudad.\nHannes y lo que queda de su sección defienden un edificio de oficinas cerca del puente Moltke. En el sótano se refugian cuarenta personas: mujeres, ancianos, niños y heridos de los dos ejércitos. Huele a humedad, a velas y a sangre.\nYa nadie habla de victoria. Por la radio de un vecino llegan voces que dicen cosas sin sentido. Peter se ha dormido de pie, apoyado en la pared.\nHannes saca la armónica de Emil y la mira. No sabe tocarla. Nunca aprendió.\nUna mujer con un niño en brazos le agarra de la manga. «¿Cuándo se acaba esto?»\n«Pronto», dice Hannes. «Muy pronto. Solo hay que aguantar un poco más.»\nPor la calle se acerca el chirrido de las cadenas de un tanque. Hannes despierta a Peter. Hay que aguantar hasta el final.",
     "en": "Listen. In Berlin there is no silence, day or night. The guns fire without pause, buildings come down with a long roar and the smoke of the fires blots out the sun. Water from broken mains runs down the streets. It is the thirtieth of April 1945, beside the River Spree, in the centre of the city.\nHannes and what's left of his section are holding an office building near the Moltke Bridge. Forty people are sheltering in the cellar: women, old people, children and wounded men from both armies. It smells of damp, candles and blood.\nNobody talks about victory any more. From a neighbour's radio come voices saying things that make no sense. Peter has fallen asleep standing up, leaning against the wall.\nHannes takes out Emil's harmonica and looks at it. He can't play it. He never learned.\nA woman with a child in her arms grabs his sleeve. “When will this end?”\n“Soon,” Hannes says. “Very soon. We just have to hold on a little longer.”\nThe squeal of tank tracks comes closer along the street. Hannes wakes Peter. They have to hold on until the end."
-   },
+   , "zh": "听。柏林白天黑夜都没有安静。炮不停地打，建筑轰然倒塌，响声拖得很长，火灾的烟遮住太阳。破水管的水在街上流。这是1945年4月30日，市中心，施普雷河边。\n汉内斯和他剩下的班防守毛奇桥附近一座办公楼。地下室里躲着四十个人：妇女、老人、孩子，还有两支军队的伤员。空气里是潮湿、蜡烛和血的味道。\n已经没人再提胜利。邻居的收音机里传来一些毫无意义的声音。彼得靠着墙站着睡着了。\n汉内斯掏出埃米尔的口琴，看着它。他不会吹。从来没学过。\n一个抱着孩子的女人抓住他的袖子。“这什么时候能结束？”\n“快了，”汉内斯说，“很快。只要再坚持一会儿。”\n街上传来坦克履带的刺耳声。汉内斯叫醒彼得。必须坚持到最后。"},
    "narracion_fin": {
     "es": "El dos de mayo por la mañana, los cañones se callan. Por las calles pasan altavoces: la guarnición de Berlín se ha rendido. Hannes deja el fusil en el suelo del sótano, despacio, como quien deja una herramienta al final de una jornada larga. Sube las escaleras con las manos en alto, y Peter detrás. Un soldado soviético, tan cansado como él, mira al chico un buen rato. Luego le quita el casco, le da un empujón suave hacia la calle y le dice algo en ruso. Peter no entiende las palabras, pero entiende el gesto: a casa. Hannes echa a andar hacia el este, con los demás prisioneros.",
     "en": "On the morning of the second of May the guns fall silent. Loudspeakers pass along the streets: the Berlin garrison has surrendered. Hannes lays his rifle on the cellar floor, slowly, like a man putting down a tool at the end of a long day. He climbs the stairs with his hands up, Peter behind him. A Soviet soldier, as tired as he is, looks at the boy for a long moment. Then he takes off the boy's helmet, gives him a gentle push towards the street and says something in Russian. Peter doesn't understand the words, but he understands the gesture: go home. Hannes starts walking east with the other prisoners."
-   }
+   , "zh": "5月2日早晨，炮声停了。街上的喇叭在广播：柏林守军投降了。汉内斯把步枪慢慢放在地下室的地上，像一个人干完长活后放下工具。他举着手走上楼梯，彼得跟在后面。一名苏军士兵，和他一样疲惫，看了那孩子很久。然后他摘下他的头盔，轻轻把他往街上一推，用俄语说了句什么。彼得听不懂那些词，却懂那个手势：回家。汉内斯和其他俘虏一起，朝东走去。"}
   }
  ]
 }

@@ -4,57 +4,68 @@
   "paracaidistas_luz_roja": {
    "grupo": "orden",
    "es": "¡Luz roja! ¡En pie y enganchad!",
-   "en": "Red light! Stand up and hook up!"
+   "en": "Red light! Stand up and hook up!",
+   "zh": "红灯！起立，挂上挂钩！"
   },
   "paracaidistas_revisad_equipo": {
    "grupo": "orden",
    "es": "¡Revisad el equipo! ¡Comprobad al de delante!",
-   "en": "Check equipment! Check the man in front!"
+   "en": "Check equipment! Check the man in front!",
+   "zh": "检查装备！确认前面的人！"
   },
   "paracaidistas_luz_verde": {
    "grupo": "grito",
    "es": "¡Luz verde! ¡Fuera, fuera, fuera!",
-   "en": "Green light! Go, go, go!"
+   "en": "Green light! Go, go, go!",
+   "zh": "绿灯！跳，跳，跳！"
   },
   "paracaidistas_contenedor": {
    "grupo": "radio",
    "es": "¡Contenedor a la vista! Tiene las armas pesadas.",
-   "en": "Container spotted! It's got the heavy weapons."
+   "en": "Container spotted! It's got the heavy weapons.",
+   "zh": "看见集装箱了！里面有重武器。"
   },
   "paracaidistas_reunion": {
    "grupo": "orden",
    "es": "¡A mí, por aquí! Reuníos conmigo en el seto.",
-   "en": "On me, over here! Rally on me at the hedge."
+   "en": "On me, over here! Rally on me at the hedge.",
+   "zh": "到我这儿来！在树篱边集合。"
   },
   "paracaidistas_grillo_pregunta": {
    "grupo": "radio",
    "es": "Un clic. Si eres de los nuestros, contesta con dos.",
-   "en": "One click. If you're one of ours, answer with two."
+   "en": "One click. If you're one of ours, answer with two.",
+   "zh": "一声咔嗒。是自己人就回两声。"
   },
   "paracaidistas_santo_y_sena": {
    "grupo": "radio",
    "es": "Santo y seña: «relámpago». Respuesta: «trueno».",
-   "en": "Challenge: “Flash.” Reply: “Thunder.”"
+   "en": "Challenge: “Flash.” Reply: “Thunder.”",
+   "zh": "口令：“闪电”。回答：“雷声”。"
   },
   "paracaidistas_planeador_suelto": {
    "grupo": "radio",
    "es": "¡Planeador suelto! Agarraos fuerte, vamos a tomar tierra.",
-   "en": "Glider released! Hold on tight, we're going in."
+   "en": "Glider released! Hold on tight, we're going in.",
+   "zh": "滑翔机脱钩了！抓稳，我们要着陆了。"
   },
   "paracaidistas_ham_jam": {
    "grupo": "radio",
    "es": "Ham y Jam. Repito: Ham y Jam. Los dos puentes son nuestros.",
-   "en": "Ham and Jam. I say again: Ham and Jam. Both bridges are ours."
+   "en": "Ham and Jam. I say again: Ham and Jam. Both bridges are ours.",
+   "zh": "火腿和果酱。重复：火腿和果酱。两座桥都是我们的。"
   },
   "paracaidistas_dispersos": {
    "grupo": "mando",
    "es": "Atención: el salto ha salido disperso. Reuníos en grupos y avanzad hacia el objetivo.",
-   "en": "Attention: the drop is scattered. Form up in groups and push on to the objective."
+   "en": "Attention: the drop is scattered. Form up in groups and push on to the objective.",
+   "zh": "注意：空降散得太开。分组集合，向目标推进。"
   },
   "paracaidistas_aguantad": {
    "grupo": "mando",
    "es": "Aguantad hasta que llegue la columna de tierra. No se cede un metro.",
-   "en": "Hold until the ground column arrives. Not one yard back."
+   "en": "Hold until the ground column arrives. Not one yard back.",
+   "zh": "坚持到地面纵队到达。一寸也不许退。"
   }
  }
 }

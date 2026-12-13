@@ -4,52 +4,62 @@
   "invierno_motti": {
    "grupo": "orden",
    "es": "¡Cortad la columna! ¡Que no se junten!",
-   "en": "Cut the column! Don't let them link up!"
+   "en": "Cut the column! Don't let them link up!",
+   "zh": "切断纵队！别让他们会合！"
   },
   "invierno_esquis": {
    "grupo": "orden",
    "es": "¡Esquís puestos, en fila y sin hablar!",
-   "en": "Skis on, single file, no talking!"
+   "en": "Skis on, single file, no talking!",
+   "zh": "穿上滑雪板，排成一列，不许说话！"
   },
   "invierno_molotov": {
    "grupo": "grito",
    "es": "¡Botella a la rejilla del motor!",
-   "en": "Bottle on the engine grille!"
+   "en": "Bottle on the engine grille!",
+   "zh": "瓶子砸发动机格栅！"
   },
   "invierno_carro": {
    "grupo": "radio",
    "es": "¡Carro en la carretera, viene hacia el puente!",
-   "en": "Tank on the road, heading for the bridge!"
+   "en": "Tank on the road, heading for the bridge!",
+   "zh": "公路上有坦克，正朝桥开来！"
   },
   "invierno_frio": {
    "grupo": "radio",
    "es": "Se me congelan los dedos, no siento el gatillo.",
-   "en": "My fingers are freezing, I can't feel the trigger."
+   "en": "My fingers are freezing, I can't feel the trigger.",
+   "zh": "手指冻僵了，感觉不到扳机。"
   },
   "invierno_cocina": {
    "grupo": "radio",
    "es": "Cocina de campaña a la vista. Están parados calentándose.",
-   "en": "Field kitchen in sight. They've stopped to warm up."
+   "en": "Field kitchen in sight. They've stopped to warm up.",
+   "zh": "发现野战厨房。他们正停下来取暖。"
   },
   "invierno_hielo": {
    "grupo": "radio",
    "es": "Cuidado, el hielo cruje. Separaos.",
-   "en": "Careful, the ice is cracking. Spread out."
+   "en": "Careful, the ice is cracking. Spread out.",
+   "zh": "小心，冰面在响。散开。"
   },
   "invierno_retirada_bosque": {
    "grupo": "orden",
    "es": "¡Al bosque! ¡Golpead y desapareced!",
-   "en": "Into the woods! Hit them and vanish!"
+   "en": "Into the woods! Hit them and vanish!",
+   "zh": "进森林！打了就消失！"
   },
   "invierno_artilleria": {
    "grupo": "radio",
    "es": "Fuego de artillería sobre los fortines. Todos abajo.",
-   "en": "Artillery on the pillboxes. Everyone down."
+   "en": "Artillery on the pillboxes. Everyone down.",
+   "zh": "炮火覆盖碉堡。全体趴下。"
   },
   "invierno_hurra": {
    "grupo": "grito",
    "es": "¡Adelante, hurra!",
-   "en": "Forward, hurrah!"
+   "en": "Forward, hurrah!",
+   "zh": "前进，乌拉！"
   }
  }
 }

@@ -1,0 +1,95 @@
+《声临前线》的音乐
+
+本文件夹存放游戏音乐。乐曲（文件名以 _flow_NN 结尾）根据项目提示词用 Google Flow Music 生成；早期按程序作曲的版本可用 herramientas\generar_musica.py 重现。要替换某首乐曲，可使用 herramientas\importar_musica.py，或直接把文件复制到对应文件夹。游戏中的每种情境都有一个子文件夹；进入该情境时，游戏会从对应文件夹中选一首播放。
+
+文件夹与播放时机
+
+menu：主菜单。庄严、英雄气概的管弦进行曲。
+
+carga：加载界面，准备对局或地图时。短而平静的紧张背景。
+
+briefing：任务前的简报，说明目标时。军鼓与低音弦乐。
+
+entrenamiento：训练场。轻快活泼的进行曲。
+
+combate_calma：对局中，附近已有一段时间没有战斗。非常克制、低沉的音乐，以免盖住游戏声音，因为声音才是方位信息的来源。
+
+combate_tension：对局中，敌人靠近或正在争夺旗帜时。不断重复的节奏，预告即将发生事情。
+
+combate_intenso：对局中，激战正酣。有推进感的打击乐与铜管，同时给枪声留出空间。
+
+aire：驾驶飞机时。
+
+mar：海上行动与登陆，在舰船或小艇上时。
+
+victoria：赢得对局或任务时。短促的号角，不循环。
+
+derrota：输掉对局或任务时。短促而悲伤的乐曲，不循环。
+
+creditos：制作人员界面。
+
+generador：地图与任务生成器界面。便于思考的平静背景。
+
+sigilo：未被发现时的潜行任务（夜间渗透、救援、突袭）。非常克制。若该文件夹为空，则播放 combate_calma。
+
+各时代的文件夹
+
+有些文件夹末尾带时代名，例如 combate_intenso_vietnam。这些文件夹只在该时代的战斗中播放，并取代普通文件夹。若时代文件夹不存在或为空，则播放普通文件夹。二战战斗中从不播放这些时代文件夹。一场战斗的时代由地图上作战的军队决定。
+
+随游戏附带的越南战争音乐，其文件夹就在本目录：
+
+briefing_vietnam：简报。干涩的弦乐固定音型、克制的军鼓和潮湿的音垫。
+
+combate_calma_vietnam：对局中的平静，在丛林中巡逻。非常克制、低沉而潮湿。
+
+combate_tension_vietnam：敌人靠近。干涩而执着的弦乐与定音鼓脉冲。
+
+combate_intenso_vietnam：激战。干涩、有推动力的打击乐与切分铜管。
+
+sigilo_vietnam：丛林夜间潜行任务。非常克制。若为空，则播放 sigilo。
+
+aire_vietnam：驾驶直升机或飞机时。固定音型让人想起旋翼的拍击。
+
+victoria_vietnam：胜利时。短促、克制、不循环。
+
+derrota_vietnam：失败时。短促的挽歌，不循环。
+
+示例模组的时代：朝鲜战争（以 _corea 结尾的文件夹）、第一次世界大战（以 _primera_guerra 结尾）以及虚构的灰烬群岛世界（以 _ceniza 结尾）。每个时代可使用 briefing、combate_calma、combate_intenso 和 victoria，例如 briefing_corea、combate_calma_primera_guerra 或 victoria_ceniza。通常这些文件夹应放在模组内部，即 data\mods\<模组文件夹>\musica\，让音乐随模组一起分发；放在这里的 data\musica 中也有效。这些时代的其他情境使用普通文件夹。
+
+放入自己的音乐
+
+你可以把自己的音乐文件复制到上述任一文件夹。游戏支持 OGG、MP3、WAV 和 FLAC。
+
+若一个文件夹中有多个文件，游戏会在每次进入该情境时随机选一个。这样就能在现有乐曲之外添加新曲。
+
+若只想播放自己的音乐，删除文件夹中原有文件，只留下你的文件。
+
+不要更改文件夹名称：游戏按精确名称查找。文件名则可以随意。
+
+若某个文件夹为空，该情境就没有音乐。
+
+格式建议 44,100 Hz 立体声的 OGG 或 MP3。音乐音量不要太大：游戏会把它混在音效之下，因为音效才提供方位信息。
+
+项目中的 adjuntos\musica 文件夹里有 PROMPTS_MUSICA.md，包含每个文件夹（含各时代）的完整提示词，可直接粘贴到人工智能音乐生成器。旁边的 PROMPTS_MUSICA.html 是同样的内容，以网页形式提供，每个提示词都有复制按钮，分英语和西班牙语。
+
+内置音乐
+
+这些文件夹中的文件（如 menu_01.ogg 或 combate_intenso_02.ogg）是临时音乐，由 herramientas\generar_musica.py 用程序生成，不含录音。有了自己的音乐后可以放心删除。
+
+若删除后想恢复，请在游戏文件夹中运行：
+
+.venv\Scripts\python.exe herramientas\generar_musica.py
+
+该命令只重建缺少的文件。要全部重做，在末尾加 --forzar。要只重做部分文件夹，加 --solo 并在后面用逗号分隔名称，例如 --solo menu,aire。越南战争的曲目以乐谱形式写在 herramientas\musica\partituras\vietnam.json 中，可以编辑；例如用 --solo combate_intenso_vietnam --forzar 重做。
+
+游戏如何播放音乐
+
+切换情境时（例如从平静进入战斗），正在播放的乐曲会淡出，新曲以一秒半的淡入进入，不会突然切断。战斗中，平静、紧张与激烈之间的切换会合并处理，避免音乐频繁跳曲：最多每 8 秒切换一次。
+
+音乐会随情境循环播放。内置乐曲已处理好首尾衔接，听不出从结尾跳回开头的接缝。若使用自己的音乐，最好也让首尾能够平滑循环。
+
+胜利与失败乐曲只播放一次，不循环。
+
+音量与关闭音乐
+
+音乐音量及开关位于“选项 → 声音与音乐”。

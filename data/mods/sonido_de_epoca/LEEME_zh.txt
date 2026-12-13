@@ -1,0 +1,91 @@
+时代之声
+《声临前线》示例模组。版本 1.1。作者：Frente Sonoro（示例模组）。需要游戏 1.4.0 或更高版本。
+许可：“档案录音”声音包为 CC0 1.0（基于 CC0 录音的衍生作品）；音乐、生成的音效、文本和任务为 CC BY 4.0。
+
+这是一个音频模组。它不包含武器或军队：它演示如何制作一个完整的声音包、如何编写新音乐、如何向目录添加语音台词和新音效，以及如何制作使用内置地图的任务。第一部分介绍内容，第二部分逐文件、逐条命令说明制作方法。
+
+
+第一部分：内容
+
+一个新声音包“档案录音”。它使用游戏“真实录音（CC0）”声音包中的同一批真实录音，但处理成从 1940 年代电影院新闻纪录片扬声器里传出的效果：窄频带，没有深沉的低频和明亮的高频，少许电子管饱和，以及非常轻微的胶片嘶声和爆裂声。共 360 个文件：枪声、爆炸、发动机、脚步、环境声、菜单。可在“选项 → 声音与音乐 → 声音包”中选择。声音包未包含的声音使用内置音效；方位提示（雷达、信标、警告）永不改变，以便你已熟悉的声音继续有效。
+
+五首新音乐，加入游戏原有音乐（有时播放内置曲目，有时播放模组曲目）：
+- 简报：降 B 大调的新闻纪录片进行曲，明亮的铜管和活泼的军鼓。
+- 失败：D 小调的悲伤圆舞曲，像空荡的舞厅。
+- 胜利：降 E 大调的缓慢赞歌，没有滚奏，像新闻纪录片的结尾。
+- 菜单：G 多利亚调的替代曲目，竖琴与单簧管，像 1943 年客厅里的收音机。
+- 加载：F 小调的电台间奏，远处有军鼓。
+
+十五句时代语音，分西班牙语和英语：战报（“这里是野战电台。十八点战报……”）以及使用当时拼读字母表的无线电员（Able、Baker、Charlie、Dog、Easy、Fox、George、How、Peter、Roger、Sugar、William）。录音由项目生成。
+
+十一种新的广播与档案声音，位于“学习声音 → 广播与档案”组：电子管收音机静电、夜间短波、搜索电台的旋钮、电传打字机、打字机、留声机摇柄与唱片、呼叫 CQ 的电报机、摩尔斯电码 V、船用电报 SOS，以及电影放映机。
+
+两个使用内置地图的示例任务，位于“任务”：
+- 十八点战报：在黄昏和雨中，与英国一起防守希望港的海关大楼。
+- 新闻纪录片：滩头：在雾中与美军一起在风暴角登陆。请使用“档案录音”声音包游玩。
+
+
+第二部分：制作方法
+
+路径从游戏文件夹开始。命令在该文件夹中打开的终端里执行。
+
+1. 清单：mod.json
+标识符 sonido_de_epoca（与文件夹相同）、名称、作者、版本、描述、许可、默认启用、最低版本 1.3.0，以及“musica”: “sumar”，让其曲目加入内置音乐。若设为“sustituir”，则模组提供曲目的情境只会播放它的音乐。
+
+2. 声音包：packs/archivo_1940/
+声音包是一个文件夹，内含 pack.json 和以声音目录键名命名的文件（disparo_fusil.ogg，以及其他录音版本的 disparo_fusil__2.ogg、disparo_fusil__3.ogg）。游戏只会找到 data/sonidos/packs 和每个启用模组的 packs 文件夹中的声音包，并把它们列在“选项 → 声音与音乐 → 声音包”中。
+- pack.json：{"nombre", "autor", "version", "descripcion", "licencia"}。名称和描述就是在选项里听到的内容。
+- CREDITOS.md：每段录音的来源和许可。这里说明它们是 data/sonidos/packs/real_cc0 中 CC0 录音的衍生作品（其 credits 文件 data/sonidos/packs/real_cc0/CREDITOS.md 列出了每段录音的作者和页面），成果同样以 CC0 发布。
+- 360 个文件由一个小型 Python 程序（使用游戏环境中的 numpy 和 soundfile）生成，对 real_cc0 的每个 OGG：
+  a. 以 -1 到 1 之间的数字读取。
+  b. 施加约 200 至 5000 Hz 的带通滤波，并在 1600 Hz 附近轻微提升（扬声器喇叭）。滤波在频域完成：傅里叶变换、乘以滤波曲线、再变换回来。对循环声音（发动机和环境声）使用循环变换，使结尾与开头无缝衔接、不产生爆音；其他声音在末尾补零，避免尾音串到开头。
+  c. 轻微饱和：类似电子管的平滑双曲正切。
+  d. 加入比信号低约 40 dB 的嘶声，以及每秒约五次爆裂声，均在相同频带内滤波；每个文件使用固定随机种子，保证每次结果一致。
+  e. 恢复原始响度，并把峰值保持在 -1 dBFS 以下。
+  f. 以 44.1 kHz 的 OGG Vorbis 保存，声道数和文件名不变。保存后重新读取；若压缩使峰值超过 -1 dBFS，则略微降低电平并再次保存。
+  制作自己的声音包无需编程：只要有自己录制或采用自由许可的录音，保存为 OGG，并按目录键名命名即可。键名在 data/sonidos/catalogo.json 中。声音包不必包含全部声音。
+
+3. 音乐：musica/partituras/*.json 和 musica/<情境>/*.ogg
+五份 JSON 乐谱，格式与 herramientas/generar_musica.py 的 pieza_json 函数相同：情境（briefing、derrota、victoria、menu、carga）、文件名、速度、主音（MIDI 音高）、调式、拍号和步骤列表：“prog”（和弦，用音阶级数表示：[0, "d"] 是第一级和弦）、“capa_pad”“capa_bajo”（带“marcha”或“vals3”型）、“capa_ostinato”“capa_melodia”“capa_golpes”“capa_caja”“capa_bombo”“capa_timbal”“platillo”“redoble”和“nota”。失败的圆舞曲为 3 拍（“compas”: 3），低音用“vals3”，旋律用“lento3”风格。新闻纪录片进行曲的开头和赞歌的结尾和弦是逐音符写出的。胜利与失败在设置中带“bucle”: false，因为只播放一次。用以下命令生成：
+  .venv\Scripts\python.exe herramientas\generar_musica.py --mod data\mods\sonido_de_epoca
+每首曲目写入 musica/<情境>/<名称>.ogg。也可以直接把你自己制作的 OGG、MP3、WAV 或 FLAC 放在那里。
+
+4. 语音：voces/frases.json
+{"frases": {"键名": {"grupo": "mando" 或 "radio", "es": "...", "en": "..."}}}。键名带 se_ 前缀。录音放在 voces/es/<语音>/<键名>.ogg 和 voces/en/<语音>/<键名>.ogg；由项目用 herramientas\generar_voces.py --mod data\mods\sonido_de_epoca 生成，也可以自己录制。注意风格：句子短，时间用文字读出（“十八点”），时代拼读字母表按实际读法书写。
+
+5. 新音效：sonidos/catalogo.json 和 sonidos/*.ogg
+十一个带 se_ 前缀的键名，位于“广播与档案”组。配方来自扩展声音生成器目录中的声音（“radio_estatica_grave”“radio_onda_corta_ambiente”“morse_telegrafo_cq”“gramofono”“proyector”……）、一个带参数的物理族（电传打字机是 maquina_escribir 族，电动，每分钟 66 词，带铃），以及一个序列（摩尔斯 V，重复三次）。用以下命令生成：
+  D:\Antigravity\GeneradorSonidosExtendidos\.venv\Scripts\python.exe herramientas\generar_sonidos.py --generador D:\Antigravity\GeneradorSonidosExtendidos --catalogo data\mods\sonido_de_epoca\sonidos\catalogo.json --salida data\mods\sonido_de_epoca\sonidos
+并用同一命令加 --comprobar 检查。
+本模组不修改任何游戏数据，因此这些声音不会被任何武器或载具引用：它们存在于目录中，可在“学习声音”里试听，并可供其他模组使用（例如作为载具的“motor”或武器的“sonido”）。使用时请注意：不要给它们设置指向所选声音包键名的“respaldo”，因为游戏会先在声音包中查找该键及其回退项，结果会播放声音包里的声音。
+
+6. 任务：misiones/*.json
+两个使用内置地图（puerto_esperanza 和 cabo_tormenta）的任务，由游戏的任务生成器（juego.simulacion.generador_misiones.generar：地图、defensa 或 desembarco 模板、A 方、普通难度、种子和机器人数量）生成。之后设置名称、自写简报（讲述故事并复述目标、时刻和天气）。也可以在游戏内“创建 → 任务”中完成，然后把 data\misiones_usuario 中的文件复制到模组的 misiones 文件夹。
+
+7. 翻译：idiomas/en/textos.json
+模组中只有西班牙语的文本（模组与声音包的名称和描述、声音描述、组名、任务名称和简报）及其英语翻译。语音本身已包含两种语言。
+
+8. 本 LEEME.txt 和 LEEME_en.txt
+在“模组”菜单中阅读的内容。
+
+如何检查：打开游戏进入“模组”（应显示为已启用）；在“选项 → 声音与音乐 → 声音包”中选择“档案录音”（立即加载）；在“学习声音”中试听新音效；在“任务”中游玩两个示例任务。若出现问题，查看 data\logs\sesion.log。
+
+
+第三部分：1.4.0 新内容
+
+模组 1.1 版使用《声临前线》1.4.0 的三个新系统。由于它不含地图或军队，所以没有区域、行动、指挥官或军衔：只为音频模组添加有意义的内容。
+
+包含：
+- 一个新的听觉挑战“通信办公室里响的是什么？”（学习与帮助 → 靶场与听觉挑战）：播放一件时代设备的声音，从四个选项中选出正确的一个：电传打字机、打字机、呼叫任意电台的电报机、摩尔斯电码的胜利 V、船只 SOS、收音机旋钮、留声机发条或电影放映机。八轮，和内置挑战一样有铜、银、金奖章。
+- 军事术语表中的六个新词条：战报、新闻纪录片、短波、摩尔斯电码、个人讯息和电传打字机。
+- 一个社区事件：世界无线电日（2 月 13 日），提供少量额外经验，不突出任何战斗。
+
+制作方法：
+- datos\retos.json：“retos”，按“id”加入内置列表。挑战 se_oficina_transmisiones 为“arma”类型（播放一个声音，从“por_ronda”个选项中选出）；其“nombre”和“descripcion”为双语，每个“opciones”包含“id”“sonido”（本模组目录中的键名：se_teletipo、se_maquina_escribir、se_morse_cq、se_morse_v、se_sos_telegrafo、se_sintonizar、se_gramofono_cuerda 和 se_proyector）以及西班牙语（“es”）和英语（“en”）文本。“rondas”表示轮数，“distancia_m”表示声音播放的距离（米）。
+- datos\glosario.json：“terminos”，每个包含“id”以及西班牙语（“termino”“definicion”“ejemplo”）和英语（“term”“definition”“example”）文本。
+- datos\eventos.json：“eventos”，包含“id”、双语的“nombre”、“fecha”（月和日）和“multiplicador”；没有“mapa”，因为没有需要突出的战斗。
+所有内容都已双语书写，因此无需向 idiomas\en\textos.json 添加内容。没有新音效或语音：挑战使用模组已有的声音。
+
+1.4.2 起的音乐
+
+本模组当前播放的音乐曲目（文件名以 _flow 结尾）根据项目提示词（adjuntos\musica\PROMPTS_MUSICA.md）用 Google Flow Music 生成，并用 herramientas\importar_musica.py 处理。按项目内容许可 CC BY-NC-SA 4.0（非商业使用）分发。musica\partituras 中的乐谱仍保留，作为编写模组音乐的示例，并可用 herramientas\generar_musica.py 重现合成版本。

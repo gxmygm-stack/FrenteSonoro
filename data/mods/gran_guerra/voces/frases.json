@@ -4,57 +4,68 @@
   "gg_orden_salir": {
    "grupo": "orden",
    "es": "¡Arriba! ¡Fuera de la trinchera!",
-   "en": "Over the top! Out of the trench!"
+   "en": "Over the top! Out of the trench!",
+   "zh": "起来！出壕沟！"
   },
   "gg_orden_bayonetas": {
    "grupo": "orden",
    "es": "¡Calad bayonetas!",
-   "en": "Fix bayonets!"
+   "en": "Fix bayonets!",
+   "zh": "上刺刀！"
   },
   "gg_orden_silencio": {
    "grupo": "orden",
    "es": "Silencio en la tierra de nadie. Ni una cerilla.",
-   "en": "Silence in no man's land. Not a single match."
+   "en": "Silence in no man's land. Not a single match.",
+   "zh": "无人区保持安静。连一根火柴都不许划。"
   },
   "gg_grito_gas": {
    "grupo": "grito",
    "es": "¡Gas! ¡Gas! ¡Poneos las caretas!",
-   "en": "Gas! Gas! Masks on!"
+   "en": "Gas! Gas! Masks on!",
+   "zh": "毒气！毒气！戴面具！"
   },
   "gg_grito_barro": {
    "grupo": "grito",
    "es": "¡Me hundo en el barro! ¡Echadme una mano!",
-   "en": "I'm sinking in the mud! Give me a hand!"
+   "en": "I'm sinking in the mud! Give me a hand!",
+   "zh": "我陷进泥里了！拉我一把！"
   },
   "gg_grito_carro": {
    "grupo": "grito",
    "es": "¡Carro de combate! ¡Apuntad a las mirillas!",
-   "en": "Tank! Aim for the vision slits!"
+   "en": "Tank! Aim for the vision slits!",
+   "zh": "坦克！瞄准观察缝！"
   },
   "gg_grito_avion": {
    "grupo": "grito",
    "es": "¡Avión encima de la trinchera!",
-   "en": "Aircraft over the trench!"
+   "en": "Aircraft over the trench!",
+   "zh": "飞机飞到壕沟上方了！"
   },
   "gg_radio_corredor": {
    "grupo": "radio",
    "es": "Corredor del puesto de mando: mantened la línea a toda costa.",
-   "en": "Runner from headquarters: hold the line at all costs."
+   "en": "Runner from headquarters: hold the line at all costs.",
+   "zh": "指挥部传令：不惜一切代价守住防线。"
   },
   "gg_radio_telefono": {
    "grupo": "radio",
    "es": "La línea de teléfono está cortada. Mandad un corredor.",
-   "en": "The telephone line is cut. Send a runner."
+   "en": "The telephone line is cut. Send a runner.",
+   "zh": "电话线断了。派传令兵。"
   },
   "gg_radio_bengala": {
    "grupo": "radio",
    "es": "¡Bengala verde! La artillería alarga el tiro.",
-   "en": "Green flare! The artillery is lifting its fire."
+   "en": "Green flare! The artillery is lifting its fire.",
+   "zh": "绿色信号弹！炮兵延长射程。"
   },
   "gg_mando_armisticio": {
    "grupo": "mando",
    "es": "Alto el fuego a las once en punto. Ni un disparo más.",
-   "en": "Ceasefire at eleven o'clock. Not one more shot."
+   "en": "Ceasefire at eleven o'clock. Not one more shot.",
+   "zh": "十一点整停火。一枪都不许再放。"
   }
  }
 }

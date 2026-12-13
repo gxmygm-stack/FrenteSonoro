@@ -8,7 +8,8 @@
    "phonon": {
     "es": "prota_dani_h",
     "en": "prota_sam_h"
-   }
+   },
+   "zh": "盟军士兵，中等男声。"
   },
   "aliado_2": {
    "equipo": "aliados",
@@ -17,7 +18,8 @@
    "phonon": {
     "es": "prota_alex_m",
     "en": "prota_alex_m"
-   }
+   },
+   "zh": "盟军女兵，女声。"
   },
   "aliado_3": {
    "equipo": "aliados",
@@ -26,7 +28,8 @@
    "phonon": {
     "es": "voz_04",
     "en": "voz_22"
-   }
+   },
+   "zh": "盟军士兵，更清亮年轻的男声。"
   },
   "eje_1": {
    "equipo": "eje",
@@ -35,7 +38,8 @@
    "phonon": {
     "es": "voz_02",
     "en": "voz_07"
-   }
+   },
+   "zh": "轴心国士兵，非常低沉的男声。"
   },
   "eje_2": {
    "equipo": "eje",
@@ -44,7 +48,8 @@
    "phonon": {
     "es": "voz_18",
     "en": "voz_09"
-   }
+   },
+   "zh": "轴心国士兵，低沉粗硬的男声。"
   },
   "eje_3": {
    "equipo": "eje",
@@ -53,7 +58,8 @@
    "phonon": {
     "es": "voz_08",
     "en": "voz_01"
-   }
+   },
+   "zh": "轴心国女兵，低沉女声。"
   },
   "mando": {
    "equipo": "ambos",
@@ -62,7 +68,8 @@
    "phonon": {
     "es": "voz_19",
     "en": "voz_11"
-   }
+   },
+   "zh": "指挥部旁白，低沉、平静而有权威的男声。"
   }
  },
  "narrador": {
@@ -71,418 +78,501 @@
   "phonon": {
    "es": "voz_13",
    "en": "voz_17"
-  }
+  },
+  "zh": "战役旁白（序章、尾声和任务叙述）：低沉、沉稳、温暖的男声，纪录片风格。不同于士兵和指挥部的声音。"
  },
  "frases": {
   "recibido": {
    "es": "Recibido.",
    "en": "Roger that.",
-   "grupo": "radio"
+   "grupo": "radio",
+   "zh": "收到。"
   },
   "negativo": {
    "es": "Negativo.",
    "en": "Negative.",
-   "grupo": "radio"
+   "grupo": "radio",
+   "zh": "否。"
   },
   "gracias": {
    "es": "Gracias.",
    "en": "Thanks.",
-   "grupo": "radio"
+   "grupo": "radio",
+   "zh": "谢谢。"
   },
   "medico": {
    "es": "¡Necesito un médico!",
    "en": "I need a medic!",
-   "grupo": "radio"
+   "grupo": "radio",
+   "zh": "我需要医护兵！"
   },
   "municion": {
    "es": "¡Necesito munición!",
    "en": "I need ammo!",
-   "grupo": "radio"
+   "grupo": "radio",
+   "zh": "我需要弹药！"
   },
   "reparacion": {
    "es": "¡Necesito reparación!",
    "en": "I need repairs!",
-   "grupo": "radio"
+   "grupo": "radio",
+   "zh": "我需要维修！"
   },
   "enemigo_localizado": {
    "es": "¡Enemigo localizado!",
    "en": "Enemy spotted!",
-   "grupo": "radio"
+   "grupo": "radio",
+   "zh": "发现敌人！"
   },
   "cubridme": {
    "es": "¡Cubridme!",
    "en": "Cover me!",
-   "grupo": "radio"
+   "grupo": "radio",
+   "zh": "掩护我！"
   },
   "ataque": {
    "es": "¡Al ataque!",
    "en": "Attack!",
-   "grupo": "radio"
+   "grupo": "radio",
+   "zh": "进攻！"
   },
   "defended": {
    "es": "¡Defended la posición!",
    "en": "Defend the position!",
-   "grupo": "radio"
+   "grupo": "radio",
+   "zh": "守住阵地！"
   },
   "retirada": {
    "es": "¡Retirada!",
    "en": "Fall back!",
-   "grupo": "radio"
+   "grupo": "radio",
+   "zh": "撤退！"
   },
   "transporte": {
    "es": "¡Necesito transporte!",
    "en": "I need a ride!",
-   "grupo": "radio"
+   "grupo": "radio",
+   "zh": "我需要运输！"
   },
   "subid": {
    "es": "¡Subid, nos vamos!",
    "en": "Get in, we're moving out!",
-   "grupo": "radio"
+   "grupo": "radio",
+   "zh": "上车，我们走！"
   },
   "apoyo_aereo": {
    "es": "¡Pedimos apoyo aéreo!",
    "en": "Requesting air support!",
-   "grupo": "radio"
+   "grupo": "radio",
+   "zh": "请求空中支援！"
   },
   "artilleria": {
    "es": "¡Pedimos fuego de artillería!",
    "en": "Requesting artillery fire!",
-   "grupo": "radio"
+   "grupo": "radio",
+   "zh": "请求炮火支援！"
   },
   "bandera_peligro": {
    "es": "¡La bandera está en peligro!",
    "en": "The flag is under threat!",
-   "grupo": "radio"
+   "grupo": "radio",
+   "zh": "旗帜告急！"
   },
   "orden_seguidme": {
    "es": "¡Seguidme!",
    "en": "Follow me!",
-   "grupo": "orden"
+   "grupo": "orden",
+   "zh": "跟我来！"
   },
   "orden_cubridme": {
    "es": "¡Cubridme!",
    "en": "Cover me!",
-   "grupo": "orden"
+   "grupo": "orden",
+   "zh": "掩护我！"
   },
   "orden_defender": {
    "es": "¡Defended aquí!",
    "en": "Hold this position!",
-   "grupo": "orden"
+   "grupo": "orden",
+   "zh": "守住这里！"
   },
   "orden_atacar": {
    "es": "¡Atacad esa bandera!",
    "en": "Attack that flag!",
-   "grupo": "orden"
+   "grupo": "orden",
+   "zh": "夺取那面旗！"
   },
   "orden_subid": {
    "es": "¡Subid a mi vehículo!",
    "en": "Get in my vehicle!",
-   "grupo": "orden"
+   "grupo": "orden",
+   "zh": "上我的车！"
   },
   "orden_libre": {
    "es": "¡Libres, actuad por vuestra cuenta!",
    "en": "At ease, act on your own!",
-   "grupo": "orden"
+   "grupo": "orden",
+   "zh": "自由行动！"
   },
   "recibido_orden": {
    "es": "¡Entendido!",
    "en": "Understood!",
-   "grupo": "orden"
+   "grupo": "orden",
+   "zh": "明白！"
   },
   "grito_granada": {
    "es": "¡Granada!",
    "en": "Grenade!",
-   "grupo": "grito"
+   "grupo": "grito",
+   "zh": "手榴弹！"
   },
   "grito_recargando": {
    "es": "¡Recargando!",
    "en": "Reloading!",
-   "grupo": "grito"
+   "grupo": "grito",
+   "zh": "装填！"
   },
   "grito_herido": {
    "es": "¡Me han dado!",
    "en": "I'm hit!",
-   "grupo": "grito"
+   "grupo": "grito",
+   "zh": "我中弹了！"
   },
   "grito_hombre_caido": {
    "es": "¡Hombre caído!",
    "en": "Man down!",
-   "grupo": "grito"
+   "grupo": "grito",
+   "zh": "有人倒下！"
   },
   "grito_cubrios": {
    "es": "¡A cubierto!",
    "en": "Take cover!",
-   "grupo": "grito"
+   "grupo": "grito",
+   "zh": "隐蔽！"
   },
   "grito_tanque": {
    "es": "¡Tanque enemigo!",
    "en": "Enemy tank!",
-   "grupo": "grito"
+   "grupo": "grito",
+   "zh": "敌方坦克！"
   },
   "grito_avion": {
    "es": "¡Avión enemigo!",
    "en": "Enemy plane!",
-   "grupo": "grito"
+   "grupo": "grito",
+   "zh": "敌机！"
   },
   "grito_fuego": {
    "es": "¡Fuego!",
    "en": "Fire!",
-   "grupo": "grito"
+   "grupo": "grito",
+   "zh": "开火！"
   },
   "grito_capturando": {
    "es": "¡Tomando la bandera!",
    "en": "Taking the flag!",
-   "grupo": "grito"
+   "grupo": "grito",
+   "zh": "正在夺旗！"
   },
   "grito_vamos": {
    "es": "¡Vamos, vamos!",
    "en": "Go, go, go!",
-   "grupo": "grito"
+   "grupo": "grito",
+   "zh": "快，快！"
   },
   "grito_artilleria": {
    "es": "¡Pido fuego de artillería!",
    "en": "Requesting artillery!",
-   "grupo": "grito"
+   "grupo": "grito",
+   "zh": "请求炮火！"
   },
   "grito_francotirador": {
    "es": "¡Francotirador!",
    "en": "Sniper!",
-   "grupo": "grito"
+   "grupo": "grito",
+   "zh": "狙击手！"
   },
   "grito_baja": {
    "es": "¡Uno menos!",
    "en": "Got one!",
-   "grupo": "grito"
+   "grupo": "grito",
+   "zh": "干掉一个！"
   },
   "mando_inicio": {
    "es": "Atención, soldados: comienza la batalla.",
    "en": "Attention, soldiers: the battle has begun.",
-   "grupo": "mando"
+   "grupo": "mando",
+   "zh": "注意，士兵们：战斗开始。"
   },
   "mando_bandera_capturada": {
    "es": "Hemos capturado una bandera.",
    "en": "We have captured a flag.",
-   "grupo": "mando"
+   "grupo": "mando",
+   "zh": "我们夺取了一面旗。"
   },
   "mando_bandera_perdida": {
    "es": "Hemos perdido una bandera.",
    "en": "We have lost a flag.",
-   "grupo": "mando"
+   "grupo": "mando",
+   "zh": "我们失去了一面旗。"
   },
   "mando_bandera_disputa": {
    "es": "El enemigo ataca una de nuestras banderas.",
    "en": "The enemy is attacking one of our flags.",
-   "grupo": "mando"
+   "grupo": "mando",
+   "zh": "敌人正在进攻我们的一面旗。"
   },
   "mando_tickets_bajos": {
    "es": "Nos quedan pocos refuerzos.",
    "en": "We are running low on reinforcements.",
-   "grupo": "mando"
+   "grupo": "mando",
+   "zh": "我们的增援不多了。"
   },
   "mando_victoria": {
    "es": "Victoria. Buen trabajo, soldados.",
    "en": "Victory. Good work, soldiers.",
-   "grupo": "mando"
+   "grupo": "mando",
+   "zh": "胜利。干得好，士兵们。"
   },
   "mando_derrota": {
    "es": "Derrota. Nos retiramos.",
    "en": "Defeat. We are withdrawing.",
-   "grupo": "mando"
+   "grupo": "mando",
+   "zh": "失败。我们撤退。"
   },
   "mando_objetivo_nuevo": {
    "es": "Nuevo objetivo.",
    "en": "New objective.",
-   "grupo": "mando"
+   "grupo": "mando",
+   "zh": "新目标。"
   },
   "mando_objetivo_cumplido": {
    "es": "Objetivo cumplido.",
    "en": "Objective complete.",
-   "grupo": "mando"
+   "grupo": "mando",
+   "zh": "目标完成。"
   },
   "mando_mision_fallida": {
    "es": "La misión ha fracasado.",
    "en": "The mission has failed.",
-   "grupo": "mando"
+   "grupo": "mando",
+   "zh": "任务失败。"
   },
   "mando_alarma": {
    "es": "Te han descubierto. Sal de ahí o prepárate para luchar.",
    "en": "You've been spotted. Get out of there or get ready to fight.",
-   "grupo": "mando"
+   "grupo": "mando",
+   "zh": "你被发现了。离开那里，或者准备战斗。"
   },
   "mando_sigilo": {
    "es": "Silencio absoluto. Que no te vean.",
    "en": "Total silence. Don't let them see you.",
-   "grupo": "mando"
+   "grupo": "mando",
+   "zh": "绝对安静。别让他们看见你。"
   },
   "prisionero_gracias": {
    "es": "¡Gracias! Creía que no saldría de aquí. Te sigo.",
    "en": "Thank you! I thought I'd never get out of here. I'm right behind you.",
-   "grupo": "grito"
+   "grupo": "grito",
+   "zh": "谢谢！我以为出不来了。我跟着你。"
   },
   "grito_alarma": {
    "es": "¡Alarma! ¡Intrusos!",
    "en": "Alarm! Intruders!",
-   "grupo": "grito"
+   "grupo": "grito",
+   "zh": "警报！有入侵者！"
   },
   "grito_quien_va": {
    "es": "¿Quién anda ahí?",
    "en": "Who goes there?",
-   "grupo": "grito"
+   "grupo": "grito",
+   "zh": "谁在那儿？"
   },
   "orden_flanquear": {
    "es": "¡Flanquead por un costado!",
    "en": "Flank them from the side!",
-   "grupo": "orden"
+   "grupo": "orden",
+   "zh": "从侧翼包抄！"
   },
   "orden_reagrupar": {
    "es": "¡Reagrupaos conmigo!",
    "en": "Regroup on me!",
-   "grupo": "orden"
+   "grupo": "orden",
+   "zh": "向我靠拢！"
   },
   "orden_alto_el_fuego": {
    "es": "¡Alto el fuego! No disparéis si no os disparan.",
    "en": "Hold your fire! Don't shoot unless fired upon.",
-   "grupo": "orden"
+   "grupo": "orden",
+   "zh": "停火！对方不开火就别开枪。"
   },
   "grito_contacto": {
    "es": "¡Contacto!",
    "en": "Contact!",
-   "grupo": "grito"
+   "grupo": "grito",
+   "zh": "接敌！"
   },
   "te_cubro": {
    "es": "¡Te cubro desde aquí!",
    "en": "I've got you covered from here!",
-   "grupo": "radio"
+   "grupo": "radio",
+   "zh": "我在这里掩护你！"
   },
   "grito_retirada": {
    "es": "¡Atrás, atrás! ¡Replegaos!",
    "en": "Fall back, fall back!",
-   "grupo": "grito"
+   "grupo": "grito",
+   "zh": "撤，撤！收拢！"
   },
   "grito_carga": {
    "es": "¡Adelante! ¡A por ellos!",
    "en": "Forward! Go, go, go!",
-   "grupo": "grito"
+   "grupo": "grito",
+   "zh": "冲啊！上！"
   },
   "grito_mortero": {
    "es": "¡Fuego de mortero!",
    "en": "Incoming mortar!",
-   "grupo": "grito"
+   "grupo": "grito",
+   "zh": "迫击炮！"
   },
   "grito_lanzallamas": {
    "es": "¡Lanzallamas! ¡Fuera de ahí!",
    "en": "Flamethrower! Get out of there!",
-   "grupo": "grito"
+   "grupo": "grito",
+   "zh": "喷火器！离开那儿！"
   },
   "grito_trampa": {
    "es": "¡Cuidado, una trampa!",
    "en": "Watch out, a booby trap!",
-   "grupo": "grito"
+   "grupo": "grito",
+   "zh": "小心，有陷阱！"
   },
   "grito_napalm": {
    "es": "¡Napalm! ¡Corred!",
    "en": "Napalm! Run!",
-   "grupo": "grito"
+   "grupo": "grito",
+   "zh": "凝固汽油弹！快跑！"
   },
   "radio_helicoptero": {
    "es": "Helicóptero en camino a la zona de aterrizaje.",
    "en": "Chopper inbound to the landing zone.",
-   "grupo": "radio"
+   "grupo": "radio",
+   "zh": "直升机正飞往着陆区。"
   },
   "radio_tunel": {
    "es": "¡Hemos encontrado un túnel!",
    "en": "We found a tunnel!",
-   "grupo": "radio"
+   "grupo": "radio",
+   "zh": "我们发现了一条隧道！"
   },
   "radio_contacto_selva": {
    "es": "Contacto en la línea de árboles.",
    "en": "Contact in the tree line.",
-   "grupo": "radio"
+   "grupo": "radio",
+   "zh": "树林线发现敌人。"
   },
   "grito_sanitario": {
    "es": "¡Sanitario! ¡Estoy herido!",
    "en": "Medic! I'm hit!",
-   "grupo": "grito"
+   "grupo": "grito",
+   "zh": "卫生员！我受伤了！"
   },
   "grito_cuerpo_a_tierra": {
    "es": "¡Cuerpo a tierra!",
    "en": "Get down!",
-   "grupo": "grito"
+   "grupo": "grito",
+   "zh": "卧倒！"
   },
   "grito_te_tengo": {
    "es": "¡Te tengo, aguanta!",
    "en": "I've got you, hang on!",
-   "grupo": "grito"
+   "grupo": "grito",
+   "zh": "我抓住你了，撑住！"
   },
   "grito_vendando": {
    "es": "¡Me estoy vendando!",
    "en": "Patching up!",
-   "grupo": "grito"
+   "grupo": "grito",
+   "zh": "我正在给自己包扎！"
   },
   "mando_repita": {
    "es": "Repita, cambio.",
    "en": "Say again, over.",
-   "grupo": "mando"
+   "grupo": "mando",
+   "zh": "请重复，完毕。"
   },
   "mando_recibido": {
    "es": "Recibido, cambio.",
    "en": "Roger, over.",
-   "grupo": "mando"
+   "grupo": "mando",
+   "zh": "收到，完毕。"
   },
   "mando_artilleria_lista": {
    "es": "Artillería lista para disparar.",
    "en": "Artillery ready to fire.",
-   "grupo": "mando"
+   "grupo": "mando",
+   "zh": "炮兵准备完毕。"
   },
   "mando_humo": {
    "es": "Humo en camino.",
    "en": "Smoke on the way.",
-   "grupo": "mando"
+   "grupo": "mando",
+   "zh": "烟幕已发出。"
   },
   "mando_reconocimiento": {
    "es": "Avión de reconocimiento en camino.",
    "en": "Recon plane inbound.",
-   "grupo": "mando"
+   "grupo": "mando",
+   "zh": "侦察机正在途中。"
   },
   "mando_suministros": {
    "es": "Suministros en camino.",
    "en": "Supplies inbound.",
-   "grupo": "mando"
+   "grupo": "mando",
+   "zh": "补给正在途中。"
   },
   "mando_refuerzos": {
    "es": "Llegan refuerzos.",
    "en": "Reinforcements arriving.",
-   "grupo": "mando"
+   "grupo": "mando",
+   "zh": "增援到达。"
   },
   "mando_refuerzos_enemigo": {
    "es": "El enemigo recibe refuerzos.",
    "en": "Enemy reinforcements arriving.",
-   "grupo": "mando"
+   "grupo": "mando",
+   "zh": "敌人获得增援。"
   },
   "mando_reunion_perdida": {
    "es": "¡Punto de reunión perdido!",
    "en": "Rally point lost!",
-   "grupo": "mando"
+   "grupo": "mando",
+   "zh": "集结点失守！"
   },
   "mando_parte_meteo": {
    "es": "Parte meteorológico.",
    "en": "Weather report.",
-   "grupo": "mando"
+   "grupo": "mando",
+   "zh": "气象简报。"
   },
   "mando_campeon_enemigo": {
    "es": "Atención: un enemigo no deja de abatir a los nuestros.",
    "en": "Heads up: an enemy is racking up kills.",
-   "grupo": "mando"
+   "grupo": "mando",
+   "zh": "注意：一名敌人正在不断杀伤我方人员。"
   },
   "mando_campeon_abatido": {
    "es": "El campeón enemigo ha caído.",
    "en": "The enemy champion is down.",
-   "grupo": "mando"
+   "grupo": "mando",
+   "zh": "敌方王牌已被击毙。"
   },
   "mando_secreto": {
    "es": "Información de inteligencia recuperada.",
    "en": "Intelligence recovered.",
-   "grupo": "mando"
+   "grupo": "mando",
+   "zh": "已回收情报。"
   }
  }
 }

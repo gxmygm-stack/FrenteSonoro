@@ -4,57 +4,68 @@
   "comandos_silencio": {
    "grupo": "orden",
    "es": "Silencio. Nadie dispara sin mi orden.",
-   "en": "Quiet. Nobody fires without my order."
+   "en": "Quiet. Nobody fires without my order.",
+   "zh": "安静。没有我的命令谁也不许开枪。"
   },
   "comandos_alambrada": {
    "grupo": "radio",
    "es": "Alambrada cortada. Pasad de uno en uno.",
-   "en": "Wire's cut. Through one at a time."
+   "en": "Wire's cut. Through one at a time.",
+   "zh": "铁丝网剪开了。一个一个过。"
   },
   "comandos_carga_puesta": {
    "grupo": "radio",
    "es": "Carga colocada. El lápiz está roto: tenemos treinta segundos.",
-   "en": "Charge set. Pencil's crushed: we've got thirty seconds."
+   "en": "Charge set. Pencil's crushed: we've got thirty seconds.",
+   "zh": "炸药已放好。起爆铅笔断了：我们只有三十秒。"
   },
   "comandos_centinela": {
    "grupo": "radio",
    "es": "Centinela a la izquierda. Esperad a que pase.",
-   "en": "Sentry on the left. Wait for him to pass."
+   "en": "Sentry on the left. Wait for him to pass.",
+   "zh": "左边有哨兵。等他过去。"
   },
   "comandos_perro": {
    "grupo": "radio",
    "es": "Un perro. Quietos, contra el viento.",
-   "en": "A dog. Stay still, keep downwind."
+   "en": "A dog. Stay still, keep downwind.",
+   "zh": "有条狗。别动，逆着风。"
   },
   "comandos_a_las_canoas": {
    "grupo": "orden",
    "es": "A las canoas. Remad despacio, sin salpicar.",
-   "en": "To the canoes. Paddle slowly, no splashing."
+   "en": "To the canoes. Paddle slowly, no splashing.",
+   "zh": "上独木舟。慢慢划，别溅水。"
   },
   "comandos_jeeps_formacion": {
    "grupo": "orden",
    "es": "Jeeps en formación. Fuego a los aviones, no paréis.",
-   "en": "Jeeps in formation. Fire at the aircraft, don't stop."
+   "en": "Jeeps in formation. Fire at the aircraft, don't stop.",
+   "zh": "吉普车列队。向飞机开火，别停。"
   },
   "comandos_esquis": {
    "grupo": "orden",
    "es": "Esquís puestos. Bajamos al barranco.",
-   "en": "Skis on. We're going down into the gorge."
+   "en": "Skis on. We're going down into the gorge.",
+   "zh": "滑雪板穿好。我们下沟。"
   },
   "comandos_alarma": {
    "grupo": "grito",
    "es": "¡Nos han descubierto! ¡Fuego y retirada!",
-   "en": "We've been spotted! Fire and fall back!"
+   "en": "We've been spotted! Fire and fall back!",
+   "zh": "我们被发现了！开火，撤退！"
   },
   "comandos_mando_exito": {
    "grupo": "mando",
    "es": "Objetivo destruido. Buen trabajo. Volved a casa.",
-   "en": "Target destroyed. Good work. Come home."
+   "en": "Target destroyed. Good work. Come home.",
+   "zh": "目标已摧毁。干得好。回家吧。"
   },
   "comandos_mando_extraccion": {
    "grupo": "mando",
    "es": "La lancha os espera en el punto de recogida. No tardéis.",
-   "en": "The boat is waiting at the pick-up point. Don't be late."
+   "en": "The boat is waiting at the pick-up point. Don't be late.",
+   "zh": "小艇在接应点等你们。别耽搁。"
   }
  }
 }

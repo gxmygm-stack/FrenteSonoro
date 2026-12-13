@@ -7,11 +7,11 @@
  "nombre": {
   "es": "Flores de ceniza",
   "en": "Flowers of Ash"
- },
+ , "zh": "灰烬之花"},
  "descripcion": {
   "es": "Cinco muchachos de un pueblo de pescadores de Kochi, en la isla de Shikoku, se van a la guerra en 1941. Kenji Hayama y su sección atraviesan la selva de Nueva Guinea y el hambre de Guadalcanal; después la guerra los dispersa por la India y por las islas del Pacífico, y solo las cartas los mantienen unidos. Una historia de hambre, lealtad, pérdida y regreso, contada sin gloria.",
   "en": "Five lads from a fishing town in Kochi, on the island of Shikoku, go to war in 1941. Kenji Hayama and his section cross the jungle of New Guinea and the hunger of Guadalcanal; then the war scatters them across India and the islands of the Pacific, and only their letters hold them together. A story of hunger, loyalty, loss and the way home, told without glory."
- },
+ , "zh": "四国高知县渔村的五个年轻人，1941年上了战场。早山健二和他那个班穿过新几内亚的丛林、熬过瓜达尔卡纳尔的饥饿；此后战争把他们分散到印度和太平洋各岛，只有信件把他们连在一起。一个关于饥饿、忠诚、失去与归来的故事，没有半点荣光。"},
  "personajes": [
   {
    "id": "hayama",
@@ -19,7 +19,7 @@
    "descripcion": {
     "es": "Protagonista. Hijo de pescadores de Kochi, en la isla de Shikoku. Tiene veinte años en 1941. Silba imitando a los pájaros y escribe cartas a su hermana pequeña.",
     "en": "Protagonist. The son of fishermen from Kochi, on the island of Shikoku. He is twenty in 1941. He whistles bird calls and writes letters to his little sister."
-   }
+   , "zh": "主角。四国高知县渔夫的儿子。1941年二十岁。会学鸟叫吹口哨，给妹妹写信。"}
   },
   {
    "id": "okabe",
@@ -27,7 +27,7 @@
    "descripcion": {
     "es": "El mejor amigo de Kenji desde niños. Se alistó en la Marina para ver mundo. Mecánico de aviones en el portaaviones Kaga, sueña con abrir un taller de bicicletas.",
     "en": "Kenji's best friend since childhood. He joined the navy to see the world. An aircraft mechanic on the carrier Kaga, he dreams of opening a bicycle shop."
-   }
+   , "zh": "健二从小的好朋友。为了见世面参加了海军。在“加贺”号航母上当飞机机械员，梦想开一家自行车铺。"}
   },
   {
    "id": "ishida",
@@ -35,7 +35,7 @@
    "descripcion": {
     "es": "Jefe de la sección. Carpintero y veterano de China, serio y justo. Nunca habla de lo que vio allí.",
     "en": "Section leader. A carpenter and a veteran of China, serious and fair. He never talks about what he saw there."
-   }
+   , "zh": "班长。木匠，中国战场的老兵，严肃而公正。从不谈他在那里看见的事。"}
   },
   {
    "id": "nakane",
@@ -43,7 +43,7 @@
    "descripcion": {
     "es": "Maestro de escuela, con las gafas remendadas con hilo. Escribe haikus en un cuaderno y enseña a leer a quien se lo pide.",
     "en": "A schoolteacher whose glasses are mended with thread. He writes haiku in a notebook and teaches anyone who asks how to read."
-   }
+   , "zh": "小学教师，眼镜用线缠着。在笔记本上写俳句，谁请他教，他就教谁识字。"}
   },
   {
    "id": "fujita",
@@ -51,7 +51,7 @@
    "descripcion": {
     "es": "Hijo del panadero del pueblo. Siempre tiene hambre y siempre hace reír. Comparte lo poco que tiene.",
     "en": "The town baker's son. Always hungry and always making people laugh. He shares the little he has."
-   }
+   , "zh": "村里面包师的儿子。永远饿，永远逗人笑。有一点东西也分给别人。"}
   },
   {
    "id": "haruko",
@@ -59,17 +59,17 @@
    "descripcion": {
     "es": "La hermana pequeña de Kenji. Se queda en Kochi con su madre y escribe cartas que tardan meses en llegar.",
     "en": "Kenji's little sister. She stays in Kochi with their mother and writes letters that take months to arrive."
-   }
+   , "zh": "健二的妹妹。和母亲留在高知，写的信要走几个月才到。"}
   }
  ],
  "prologo": {
   "es": "Escucha. En el puerto de Kochi, las gaviotas se pelean por las tripas de pescado y los motores de las barcas tosen al amanecer. Huele a sal, a gasoil y a caquis maduros. Es el otoño de 1941.\nKenji Hayama tiene veinte años y no ha salido nunca de la isla de Shikoku. Mañana se presenta en el cuartel del regimiento de Kochi. Su hermana pequeña, Haruko, le ha hecho una grulla de papel y se la mete en el bolsillo de la camisa. «Para que vuelvas volando», le dice.\nA su lado, en el muelle, está Shinji Okabe, su amigo desde que aprendieron a nadar. Shinji lleva el uniforme de marinero y ha venido de permiso desde la base de Kure. Habla de portaaviones tan grandes como un pueblo.\n«Cuando acabe todo esto», dice Shinji, «abriré un taller de bicicletas. Tú me traerás pescado y yo te arreglaré la bici gratis.»\n«Yo no tengo bici.»\n«Pues te la regalo.»\nEn el cuartel esperan otros chicos del pueblo: Isamu Fujita, el hijo del panadero, que ya ha preguntado a qué hora se come, y Toru Nakane, el maestro de la escuela, con sus gafas remendadas con hilo. Los recibe el cabo Masao Ishida, un carpintero que volvió de China con las manos llenas de callos y los ojos llenos de cosas que no cuenta.\n«Aquí aprenderéis a ser soldados», les dice. «Yo solo os pido una cosa más: que aprendáis también a volver.»\nEsa noche, Kenji escucha el mar desde la litera. No sabe que la guerra está a punto de crecer hasta tragarse medio mundo.",
   "en": "Listen. In Kochi harbour the gulls squabble over fish guts and the boat engines cough at dawn. It smells of salt, diesel and ripe persimmons. It is the autumn of 1941.\nKenji Hayama is twenty and has never left the island of Shikoku. Tomorrow he reports to the barracks of the Kochi regiment. His little sister, Haruko, has folded him a paper crane and tucks it into his shirt pocket. “So you can fly back home,” she says.\nBeside him on the quay stands Shinji Okabe, his friend since they learned to swim. Shinji wears his sailor's uniform and is home on leave from the base at Kure. He talks about aircraft carriers as big as a town.\n“When all this is over,” Shinji says, “I'll open a bicycle shop. You'll bring me fish and I'll fix your bike for free.”\n“I haven't got a bike.”\n“Then I'll give you one.”\nAt the barracks other lads from the town are waiting: Isamu Fujita, the baker's son, who has already asked what time dinner is, and Toru Nakane, the schoolteacher, with his glasses mended with thread. They are met by Corporal Masao Ishida, a carpenter who came back from China with calloused hands and eyes full of things he doesn't talk about.\n“Here you'll learn to be soldiers,” he tells them. “I ask only one more thing of you: learn how to come back as well.”\nThat night Kenji listens to the sea from his bunk. He doesn't know the war is about to grow until it swallows half the world."
- },
+ , "zh": "听。高知港里，海鸥为一堆鱼内脏打架，渔船的发动机在天亮时咳嗽着启动。空气里是盐、柴油和熟透的柿子味。这是1941年秋天。\n早山健二二十岁，从没离开过四国岛。明天他要去高知联队报到。妹妹春子给他折了一只纸鹤，塞进他衬衫口袋。“让你飞回来。”她说。\n码头上，他身边是冈部真司，从一起学游泳起就是朋友。真司穿着水兵服，从吴港基地请假回来。他讲着像村子一样大的航空母舰。\n“等这一切结束，”真司说，“我就开一家自行车铺。你给我送鱼，我免费给你修车。”\n“我没有自行车。”\n“那我送你一辆。”\n兵营里等着村里别的年轻人：面包师的儿子藤田勇，已经在问几点开饭；还有小学教师中根透，眼镜用线缠着。接待他们的是石田正雄伍长，一个从中国回来的木匠，满手老茧，眼里满是些他不愿说的事。\n“在这里，你们要学会当兵，”他对他们说，“我只多要求一件事：也要学会回来。”\n那晚，健二躺在铺上听海。他不知道，战争马上就要膨胀到吞掉半个世界。"},
  "epilogo": {
   "es": "Escucha. Las olas rompen contra los acantilados del sur de Okinawa y, entre ola y ola, un altavoz repite unas palabras en japonés: salid, no os harán daño, hay agua y comida. Es finales de junio de 1945. La batalla ha terminado.\nEn el fondo de una cueva junto al mar, Kenji escucha. Con él están el chico de la isla, una anciana y dos niños pequeños. Llevan días sin agua.\nLa anciana le mira y no pide nada. Kenji ata un trozo de camisa blanca a un palo y sale el primero, despacio, con las manos en alto. Detrás salen los demás. Un soldado americano, tan joven como él, le da una cantimplora. Kenji se la pasa a los niños.\nEn Okinawa murieron decenas de miles de civiles, quizá uno de cada cuatro habitantes de la isla. Kenji no lo olvidará nunca.\nEn agosto, en el campo de prisioneros, oye hablar de dos ciudades borradas en un instante, y después la radio anuncia el final. Kochi ardió en julio; su madre y Haruko viven en una barraca junto al puerto.\nKenji vuelve a casa en 1946. Nakane regresa de Birmania al año siguiente y abre otra vez su escuela. Ishida sale de las cuevas de Peleliu en 1947 y una noche, por fin, le cuenta a Kenji lo que vio en China. Kenji le escucha sin decir nada. Shinji y Fujita no vuelven. Kenji visita a la madre de Fujita en la panadería, y se sientan juntos sin hablar.\nEn primavera, entre los solares quemados del puerto, brotan flores amarillas. Haruko las señala. «Mira. Flores de ceniza.» Kenji silba como un pájaro, muy bajito, y por primera vez en años nadie le contesta con un disparo.",
   "en": "Listen. Waves break against the cliffs of southern Okinawa and, between the waves, a loudspeaker repeats a few words in Japanese: come out, you won't be harmed, there is water and food. It is the end of June 1945. The battle is over.\nDeep in a cave by the sea, Kenji listens. With him are the island boy, an old woman and two small children. They have had no water for days.\nThe old woman looks at him and asks for nothing. Kenji ties a piece of white shirt to a stick and goes out first, slowly, with his hands up. The others follow. An American soldier, as young as he is, hands him a canteen. Kenji passes it to the children.\nTens of thousands of civilians died on Okinawa, perhaps one in four of the island's people. Kenji will never forget it.\nIn August, in the prison camp, he hears talk of two cities wiped out in an instant, and then the radio announces the end. Kochi burned in July; his mother and Haruko are living in a shack by the harbour.\nKenji comes home in 1946. Nakane returns from Burma the following year and opens his school again. Ishida comes out of the caves of Peleliu in 1947 and one night, at last, tells Kenji what he saw in China. Kenji listens without a word. Shinji and Fujita do not come back. Kenji visits Fujita's mother at the bakery, and they sit together without speaking.\nIn spring, among the burnt-out plots by the harbour, yellow flowers come up. Haruko points at them. “Look. Flowers of ash.” Kenji whistles like a bird, very softly, and for the first time in years nobody answers with a shot."
- },
+ , "zh": "听。浪打在冲绳南部的悬崖上，浪与浪之间，一只喇叭用日语重复着几句话：出来吧，不会伤害你们，有水有食物。这是1945年6月底。战斗已经结束。\n海边一个洞窟深处，健二在听。身边是岛上那个少年、一位老妇和两个小孩子。他们已经好几天没水了。\n老妇看着他，什么也不求。健二把一块白衬衫布绑在棍子上，第一个走出去，慢慢地，举着手。其他人跟在后面。一个和他一样年轻的美国兵递给他一只水壶。健二把它递给孩子们。\n冲绳死了数万平民，也许是岛上每四个人里就有一个。健二永远不会忘记。\n八月，在战俘营里，他听人说起两座一瞬间被抹掉的城市，随后收音机宣布了结局。高知在七月烧毁；母亲和春子住在港口边的一间棚屋里。\n1946年，健二回到家。中根第二年从缅甸回来，重新开起了学校。石田1947年才从佩莱利乌的洞窟里出来，有一天夜里，他终于对健二讲了他在中国看见的事。健二听着，什么也没说。真司和藤田没有回来。健二去面包店看望藤田的母亲，两个人坐在一起，谁也没说话。\n春天，港口烧焦的空地上开出黄色的花。春子指着它们。“看。灰烬之花。”健二轻轻地学鸟叫，很轻，多年来第一次没有人用枪声回答他。"},
  "misiones": [
   {
    "formato": 1,
@@ -77,7 +77,7 @@
    "nombre": {
     "es": "Domingo por la mañana",
     "en": "Sunday Morning"
-   },
+   , "zh": "星期天早晨"},
    "plantilla": "sabotaje",
    "mapa": "h_pearl_harbor",
    "ficha_mapa": {
@@ -157,21 +157,21 @@
    "briefing": {
     "es": "Siete de diciembre de 1941. La flota de portaaviones del almirante Nagumo ataca la base estadounidense de Pearl Harbor, en Hawái. Sal del portaaviones, llega hasta la fila de acorazados, destruye los depósitos de Wheeler Field y vuelve a tu base. Los defensores reaccionan rápido con sus antiaéreos: no te entretengas.",
     "en": "The seventh of December 1941. Admiral Nagumo's carrier fleet attacks the American base at Pearl Harbor, in Hawaii. Leave the carrier, reach Battleship Row, destroy the stores at Wheeler Field and return to base. The defenders react quickly with their anti-aircraft guns: don't linger."
-   },
+   , "zh": "1941年12月7日。南云海军中将的航母编队袭击夏威夷珍珠港的美国基地。驾机离开航母，飞抵战列舰队列，摧毁惠勒机场的油库，然后返回母舰。守军的高射炮反应很快：不要恋战。"},
    "hora": "dia",
    "clima": "despejado",
    "capitulo": {
     "es": "Capítulo 1",
     "en": "Chapter 1"
-   },
+   , "zh": "第一章"},
    "narracion_inicio": {
     "es": "Escucha. El viento barre la cubierta del portaaviones Kaga y hace vibrar los cables. Los motores de los aviones se calientan uno tras otro, con un rugido que crece hasta llenarlo todo. Es el amanecer del siete de diciembre de 1941, al norte de Hawái.\nEsta es la historia de Shinji Okabe, el amigo de Kenji. Lleva dos años en la Marina. Es mecánico, y esta mañana le han dicho que volará en el asiento de atrás de un bombardero, con la radio y la ametralladora. Le tiemblan las manos al abrocharse el arnés.\nHasta hace unos días nadie a bordo sabía nada. Navegaron en silencio, con la radio apagada, por un mar gris y frío.\nEl piloto, un suboficial de Nagasaki, se vuelve hacia él. «¿Es tu primera vez?» Shinji asiente. «La mía también, de verdad. Agárrate fuerte.»\nAbajo, en la cubierta, los marineros agitan las gorras. Shinji piensa en Kenji, que estará en algún cuartel de tierra, y en el puerto de Kochi, donde a esta hora las barcas ya salen a pescar.\nEn el horizonte empieza a clarear. Más allá está Pearl Harbor, y es domingo.",
     "en": "Listen. The wind sweeps the deck of the carrier Kaga and sets the cables humming. The aircraft engines warm up one after another, with a roar that grows until it fills everything. It is dawn on the seventh of December 1941, north of Hawaii.\nThis is the story of Shinji Okabe, Kenji's friend. He has been in the navy two years. He is a mechanic, and this morning he has been told he will fly in the back seat of a bomber, on the radio and the machine gun. His hands shake as he buckles the harness.\nUntil a few days ago nobody on board knew anything. They sailed in silence, radios off, across a grey, cold sea.\nThe pilot, a petty officer from Nagasaki, turns to him. “First time?” Shinji nods. “Mine too, honestly. Hold on tight.”\nDown on the deck the sailors wave their caps. Shinji thinks of Kenji, who must be in some army barracks, and of Kochi harbour, where at this hour the boats are already heading out to fish.\nThe horizon begins to lighten. Beyond it lies Pearl Harbor, and it is Sunday."
-   },
+   , "zh": "听。风扫过“加贺”号航母的甲板，吹得拦阻索嗡嗡作响。飞机的发动机一台接一台预热，轰鸣越来越响，最后充满一切。这是1941年12月7日黎明，夏威夷以北。\n这是健二的朋友冈部真司的故事。他在海军两年了。他是机械员，今天早上有人通知他，要坐在一架轰炸机的后座，负责电台和机枪。系安全带时，他的手在抖。\n直到几天前，舰上没人知道任何事。他们关着电台，在灰冷的海上无声航行。\n飞行员是个长崎的军士，回头看他。“第一次？”真司点头。“我也是，真的。抓稳了。”\n下面甲板上，水兵们挥着帽子。真司想着健二，他应该在某座陆上兵营里；想着高知港，这个时辰渔船已经出海了。\n天边开始发白。那边就是珍珠港，而今天是星期天。"},
    "narracion_fin": {
     "es": "Vuelven al portaaviones con el depósito agujereado y el piloto cantando una canción de su pueblo para no dormirse. En la cubierta, los marineros gritan de alegría. Shinji no grita. Desde el aire ha visto arder los barcos y ha visto hombres en el agua, entre el aceite en llamas. Esa noche oye que el aviso de guerra llegó a Washington tarde, después de las bombas. Más de dos mil cuatrocientos americanos han muerto en una mañana de domingo. Shinji escribe a Kenji una carta larga. Luego la rompe y escribe solo: «Estoy bien».",
     "en": "They return to the carrier with a holed fuel tank and the pilot singing a song from his village to stay awake. On deck the sailors cheer. Shinji doesn't. From the air he saw the ships burn and men in the water, among the burning oil. That night he hears that the notice of war reached Washington late, after the bombs. More than two thousand four hundred Americans have died on a Sunday morning. Shinji writes Kenji a long letter. Then he tears it up and writes only: “I'm fine.”"
-   }
+   , "zh": "他们带着被打穿的油箱返回航母，飞行员一路唱着家乡的歌，免得睡着。甲板上，水兵们欢呼。真司没有喊。他从空中看见船只燃烧，看见人在燃烧的油污里挣扎。那晚他听说，战争警告送到华盛顿太晚了，在炸弹落下之后。两千四百多名美国人在一个星期天的早晨死去。真司给健二写了一封长信。然后撕掉，只写：“我很好。”"}
   },
   {
    "formato": 1,
@@ -179,7 +179,7 @@
    "nombre": {
     "es": "El sendero",
     "en": "The Track"
-   },
+   , "zh": "小道"},
    "plantilla": "asalto",
    "mapa": "h_kokoda",
    "ficha_mapa": {
@@ -259,21 +259,21 @@
    "briefing": {
     "es": "Agosto y septiembre de 1942, Nueva Guinea. El destacamento de los Mares del Sur avanza por el sendero de Kokoda hacia Port Moresby, frente a batallones australianos que se retiran luchando. Toma Isurava, la cresta de Brigade Hill e Ioribaiwa, una tras otra, y aguanta en la última posición. La selva y la lluvia lo tapan todo: escucha antes de avanzar.",
     "en": "August and September 1942, New Guinea. The South Seas Detachment advances along the Kokoda Track towards Port Moresby, against Australian battalions fighting a withdrawal. Take Isurava, Brigade Hill and Ioribaiwa one after another, and hold the last position. The jungle and the rain hide everything: listen before you move."
-   },
+   , "zh": "1942年8月和9月，新几内亚。南海支队沿科科达小道向莫尔兹比港推进，对面是边打边退的澳大利亚营。依次拿下伊苏拉瓦、旅山脊和约里巴伊瓦，守住最后一处。丛林和雨会掩盖一切：前进之前先听。"},
    "hora": "dia",
    "clima": "lluvia",
    "capitulo": {
     "es": "Capítulo 2",
     "en": "Chapter 2"
-   },
+   , "zh": "第二章"},
    "narracion_inicio": {
     "es": "Escucha. La lluvia cae sobre la selva con un rugido que no para nunca. El agua corre por el sendero como un río pequeño y las botas se hunden en el barro hasta el tobillo. Entre las ramas chillan pájaros que nadie sabe nombrar. Es finales de agosto de 1942, en las montañas de Nueva Guinea, en el sendero de Kokoda.\nEl regimiento de Kochi lleva semanas subiendo la cordillera de Owen Stanley. Cada hombre carga casi cuarenta kilos: arroz, munición, el fusil. Ya hay quien tiene fiebre.\nFujita se ha comido la ración de dos días en uno. «Si me muero, que sea con la tripa llena», dice, y Nakane se ríe por primera vez en una semana.\nEl cabo Ishida se agacha junto a Kenji. «Delante, en la aldea de Isurava, están los australianos. Son pocos, pero conocen la montaña. No te separes de mí. Y mira dónde pisas: la tierra está llena de raíces.»\nNakane se limpia las gafas, en vano. Saca el cuaderno y escribe algo muy corto.\n«¿Un haiku?», pregunta Kenji.\n«Lluvia en el monte. Ya nadie sabe qué día es.»\nSuena un silbato entre los árboles.",
     "en": "Listen. Rain falls on the jungle with a roar that never stops. Water runs down the track like a little river and boots sink ankle-deep in mud. Birds nobody can name shriek in the branches. It is late August 1942, in the mountains of New Guinea, on the Kokoda Track.\nThe Kochi regiment has been climbing the Owen Stanley Range for weeks. Each man carries nearly forty kilos: rice, ammunition, his rifle. Some already have fever.\nFujita has eaten two days' rations in one. “If I'm going to die, let it be on a full stomach,” he says, and Nakane laughs for the first time in a week.\nCorporal Ishida crouches beside Kenji. “Up ahead, in the village of Isurava, are the Australians. There aren't many, but they know the mountain. Stay close to me. And watch your feet: the ground is full of roots.”\nNakane wipes his glasses, to no avail. He takes out his notebook and writes something very short.\n“A haiku?” Kenji asks.\n“Rain on the mountain. Nobody knows what day it is.”\nA whistle sounds among the trees."
-   },
+   , "zh": "听。雨落在丛林上，轰鸣声从不停歇。水像一条小河顺着小道流，靴子陷进泥里直到脚踝。树枝间有鸟在叫，没人知道叫什么名字。这是1942年8月底，新几内亚的群山，科科达小道。\n高知联队已经在欧文斯坦利山脉爬了几个星期。每个人背着近四十公斤：米、弹药、步枪。已经有人发烧了。\n藤田把两天的口粮一顿吃完了。“要死也得吃饱了死。”他说，中根一个星期来第一次笑了。\n石田伍长蹲到健二身边。“前面伊苏拉瓦村里是澳大利亚人。人不多，但他们熟悉这座山。别离开我。看着脚下：地里全是树根。”\n中根擦着眼镜，擦也擦不干净。他掏出笔记本，写了很短的几句。\n“俳句？”健二问。\n“山中雨。已无人知今日何日。”\n树间响起一声哨。"},
    "narracion_fin": {
     "es": "A mediados de septiembre llegan a la cresta de Ioribaiwa. De noche, desde lo alto, se ven a lo lejos los reflectores de Port Moresby. Algunos lloran de alegría. Kenji solo tiene hambre: el arroz se acabó hace días. Entonces llega una orden que nadie entiende: retirarse. Atrás, por el mismo sendero, sin comida y con los heridos a cuestas. Muchos no llegarán a la costa. El general Horii se ahogará cruzando un río. Kenji, con la fiebre de la malaria, camina agarrado al cinturón de Ishida.",
     "en": "In mid-September they reach the ridge at Ioribaiwa. At night, from the heights, they can see the searchlights of Port Moresby in the distance. Some men weep for joy. Kenji is only hungry: the rice ran out days ago. Then comes an order nobody understands: withdraw. Back down the same track, with no food, carrying the wounded. Many will never reach the coast. General Horii will drown crossing a river. Kenji, shaking with malaria, walks holding on to Ishida's belt."
-   }
+   , "zh": "九月中旬，他们到达约里巴伊瓦山脊。夜里从高处能看见远处莫尔兹比港的探照灯。有人高兴得哭了。健二只是饿：米几天前就没了。然后来了一道谁都不明白的命令：撤退。沿原路回去，没有粮食，抬着伤员。很多人到不了海岸。堀井将军在渡河时淹死了。健二发着疟疾，抓着石田的腰带走。"}
   },
   {
    "formato": 1,
@@ -281,7 +281,7 @@
    "nombre": {
     "es": "La isla del hambre",
     "en": "The Island of Hunger"
-   },
+   , "zh": "饥饿之岛"},
    "plantilla": "defensa",
    "mapa": "h_guadalcanal",
    "ficha_mapa": {
@@ -361,21 +361,21 @@
    "briefing": {
     "es": "Enero de 1943, Guadalcanal. Los restos del ejército japonés, hambrientos y enfermos, defienden el monte Austen frente a la ofensiva estadounidense. Defiende la posición de Monte Austen, protege el pequeño depósito de munición y frena los asaltos enemigos. No te alejes de los refugios: la artillería enemiga no da tregua.",
     "en": "January 1943, Guadalcanal. The remnants of the Japanese army, starving and sick, are defending Mount Austen against the American offensive. Hold the Mount Austen position, protect the small ammunition store and beat back the enemy assaults. Stay near the dugouts: the enemy artillery never lets up."
-   },
+   , "zh": "1943年1月，瓜达尔卡纳尔。日军残部饥饿、患病，在奥斯汀山防守美军的进攻。守住奥斯汀山阵地，保护小小的弹药库，遏制敌军突击。不要离开掩体：敌军炮火从不间断。"},
    "hora": "dia",
    "clima": "lluvia",
    "capitulo": {
     "es": "Capítulo 3",
     "en": "Chapter 3"
-   },
+   , "zh": "第三章"},
    "narracion_inicio": {
     "es": "Escucha. La selva de Guadalcanal no calla nunca: ranas, insectos, el goteo de la lluvia sobre las hojas grandes. Y por encima, a ratos, el silbido de los proyectiles americanos que buscan las trincheras. Es enero de 1943, en el monte Austen.\nLos soldados ya no llaman a esta isla por su nombre. La llaman la isla del hambre. Kenji y su sección salieron de Nueva Guinea con malaria, pasaron un mes en un hospital de Rabaul y llegaron aquí en un destructor, de noche. Desde entonces comen un puñado de arroz al día, y a veces ni eso.\nFujita, que antes hacía chistes con la comida, ya no hace chistes. Nakane le pasa la mitad de su ración sin que lo vea nadie.\nEl cabo Ishida ha hecho cavar los refugios entre las raíces de los árboles grandes, unidos por zanjas. «Ellos tienen más de todo», dice en voz baja. «Pero nosotros conocemos este barro. Quedaos en vuestros agujeros. Nada de salir a cargar, ¿me oís? Aguantar es lo único que nos piden.»\nKenji asiente. Pesa lo mismo que a los catorce años.\nPor la ladera de abajo se oyen voces en inglés.",
     "en": "Listen. The Guadalcanal jungle is never silent: frogs, insects, rain dripping on the broad leaves. And above it, now and then, the whistle of American shells searching for the trenches. It is January 1943, on Mount Austen.\nThe soldiers no longer call this island by its name. They call it the island of hunger. Kenji and his section left New Guinea with malaria, spent a month in a hospital at Rabaul and arrived here on a destroyer, at night. Since then they have eaten a handful of rice a day, sometimes not even that.\nFujita, who used to joke about food, doesn't joke any more. Nakane slips him half his ration when nobody's looking.\nCorporal Ishida has had the dugouts made among the roots of the great trees, linked by trenches. “They've got more of everything,” he says quietly. “But we know this mud. Stay in your holes. No charging out, do you hear me? Holding on is all they ask of us.”\nKenji nods. He weighs what he did at fourteen.\nFrom further down the slope come voices in English."
-   },
+   , "zh": "听。瓜达尔卡纳尔的丛林从不安静：青蛙、昆虫、雨点打在大叶子上的滴答声。头顶偶尔还有美军炮弹寻找战壕的呼啸。这是1943年1月，奥斯汀山。\n士兵们已经不再叫这座岛的名字。他们叫它饥饿之岛。健二和班里的弟兄们带着疟疾离开新几内亚，在拉包尔医院待了一个月，然后乘驱逐舰夜里来到这里。从那以后，每天一把米，有时连这个也没有。\n从前拿食物开玩笑的藤田，现在不开玩笑了。中根趁没人看见，把自己一半的口粮给他。\n石田伍长让人把掩体挖在大树根之间，用壕沟连起来。“他们什么都有，”他低声说，“但我们熟悉这片泥。待在自己的坑里。谁也不许出去冲锋，听见没有？只要求我们守住。”\n健二点头。他的体重和十四岁时一样。\n下面山坡上，传来英语说话声。"},
    "narracion_fin": {
     "es": "Aguantan. A principios de febrero llega por fin la orden que nadie se atrevía a esperar: todos a la costa, al cabo Esperanza. Los destructores los sacan de la isla en tres noches, en silencio. Ishida no viaja con ellos: una bala le ha roto la pierna y va en otra lancha, con los heridos graves. Kenji lo ve alejarse en la oscuridad. Detrás, en la isla, quedan cerca de veinte mil japoneses muertos, muchos de ellos de hambre y de enfermedad.",
     "en": "They hold. In early February the order nobody dared hope for finally comes: everyone to the coast, to Cape Esperance. Destroyers take them off the island over three nights, in silence. Ishida isn't with them: a bullet has broken his leg and he goes in another boat, with the badly wounded. Kenji watches him disappear into the dark. Behind them, on the island, lie nearly twenty thousand Japanese dead, many of them from hunger and disease."
-   }
+   , "zh": "他们守住了。二月初，那道谁都不敢盼的命令终于来了：全体去海岸，去埃斯佩兰斯角。驱逐舰用三个夜晚把他们悄悄撤出岛。石田没有和他们一起走：一颗子弹打断了他的腿，他在另一条艇上，和重伤员一起。健二在黑暗里看着他远去。身后岛上，留下近两万名日军死者，许多人死于饥饿和疾病。"}
   },
   {
    "formato": 1,
@@ -383,7 +383,7 @@
    "nombre": {
     "es": "El color del mar",
     "en": "The Colour of the Sea"
-   },
+   , "zh": "海的颜色"},
    "plantilla": "supervivencia",
    "mapa": "h_tarawa",
    "ficha_mapa": {
@@ -451,21 +451,21 @@
    "briefing": {
     "es": "Noviembre de 1943, atolón de Tarawa. La 2.ª División de Marines desembarca en la isla de Betio, defendida por las fuerzas especiales de desembarco de la Marina japonesa. Aguanta en tu posición durante el primer día de combates y frena a los atacantes que cruzan el arrecife y la playa. El bombardeo naval es muy intenso: ponte a cubierto entre las salvas.",
     "en": "November 1943, Tarawa Atoll. The 2nd Marine Division lands on the island of Betio, held by the Japanese navy's special landing forces. Hold your position through the first day of fighting and stop the attackers crossing the reef and the beach. The naval bombardment is very heavy: take cover between salvoes."
-   },
+   , "zh": "1943年11月，塔拉瓦环礁。美国海军陆战队第2师在贝蒂奥岛登陆，守军是日本海军特别陆战队。在战斗第一天守住阵地，遏制越过礁盘和海滩的进攻者。舰炮轰击非常猛烈：两轮齐射之间注意隐蔽。"},
    "hora": "dia",
    "clima": "despejado",
    "capitulo": {
     "es": "Capítulo 4",
     "en": "Chapter 4"
-   },
+   , "zh": "第四章"},
    "narracion_inicio": {
     "es": "Escucha. Antes del amanecer, el mar alrededor de Betio se enciende. Los cañones de los barcos americanos disparan sin descanso, y cada impacto levanta arena y trozos de coral que golpean el techo de troncos del refugio. Es el veinte de noviembre de 1943, en el atolón de Tarawa.\nShinji Okabe ya no es mecánico de aviones. En junio del año pasado, su portaaviones, el Kaga, se hundió en Midway. Shinji nadó durante horas entre el aceite. A los supervivientes los separaron y los mandaron lejos, a islas pequeñas, para que no contaran nada. A él le tocó esta: tres kilómetros de arena y palmeras en medio del océano.\nHace un mes escribió a Kenji: «Aquí el mar es del mismo color que en casa. Me paso las horas mirándolo».\nUn suboficial grita por encima del estruendo. «¡La marea está baja! ¡Se están quedando atascados en el arrecife! ¡A vuestros puestos!»\nShinji se pone el casco y respira el polvo del coral. Por la tronera ve lanchas varadas lejos de la playa y hombres que vadean con el agua por la cintura. Piensa que son tan jóvenes como él.",
     "en": "Listen. Before dawn the sea around Betio catches fire. The guns of the American ships fire without rest, and every hit throws up sand and lumps of coral that drum on the log roof of the shelter. It is the twentieth of November 1943, on Tarawa Atoll.\nShinji Okabe is no longer an aircraft mechanic. In June last year his carrier, the Kaga, went down at Midway. Shinji swam for hours through the oil. The survivors were split up and sent far away, to small islands, so they wouldn't talk. He was given this one: three kilometres of sand and palm trees in the middle of the ocean.\nA month ago he wrote to Kenji: “Here the sea is the same colour as at home. I spend hours looking at it.”\nA petty officer shouts above the din. “The tide's low! They're getting stuck on the reef! To your posts!”\nShinji puts on his helmet and breathes in the coral dust. Through the loophole he sees landing craft stranded far from the beach and men wading in water up to their waists. He thinks they are as young as he is."
-   },
+   , "zh": "听。天亮前，贝蒂奥周围的海燃烧起来。美国军舰的炮不停地打，每一次爆炸都掀起沙子和珊瑚碎块，砸在掩体的圆木顶上。这是1943年11月20日，塔拉瓦环礁。\n冈部真司不再是飞机机械员了。去年六月，他所在的“加贺”号在中途岛沉没。真司在油污里游了几个小时。幸存者被分开，送往远处的小岛，好让他们什么也说不出去。他分到了这一座：大洋中间三公里的沙子和椰子树。\n一个月前他给健二写信：“这里的海和家里是一样的颜色。我一看就是几个钟头。”\n一名军士在轰鸣中喊：“退潮了！他们搁在礁盘上了！各就各位！”\n真司戴上头盔，吸着珊瑚粉尘。透过射击孔，他看见登陆艇远远搁浅，士兵涉水，水到腰。他想，他们和他一样年轻。"},
    "narracion_fin": {
     "es": "Al final del primer día, los americanos tienen un trozo de playa y Shinji sigue vivo, con una herida en el brazo que se ha vendado él mismo. Esa noche, en el refugio, alguien reparte la última agua. Shinji piensa en el taller de bicicletas. La batalla dura tres días. De unos cuatro mil quinientos defensores, solo diecisiete soldados japoneses caen prisioneros. Shinji no está entre ellos. Su última carta llega a Kochi en diciembre, y Haruko se la lee a Kenji en un hospital: «Aquí el mar es del mismo color que en casa».",
     "en": "At the end of the first day the Americans hold a strip of beach and Shinji is still alive, with a wound in his arm he has bandaged himself. That night, in the shelter, someone shares out the last of the water. Shinji thinks about the bicycle shop. The battle lasts three days. Of some four thousand five hundred defenders, only seventeen Japanese soldiers are taken prisoner. Shinji is not among them. His last letter reaches Kochi in December, and Haruko reads it to Kenji in a hospital: “Here the sea is the same colour as at home.”"
-   }
+   , "zh": "第一天结束时，美国人占了一小段海滩，真司还活着，胳膊上有一处伤，自己包扎了。那晚，掩体里有人分最后一点水。真司想着那家自行车铺。战斗打了三天。约四千五百名守军中，只有十七名日军士兵被俘。真司不在其中。他最后一封信十二月寄到高知，春子在医院念给健二听：“这里的海和家里是一样的颜色。”"}
   },
   {
    "formato": 1,
@@ -473,7 +473,7 @@
    "nombre": {
     "es": "La pista de tenis",
     "en": "The Tennis Court"
-   },
+   , "zh": "网球场"},
    "plantilla": "vigia",
    "mapa": "h_kohima",
    "ficha_mapa": {
@@ -553,19 +553,19 @@
    "briefing": {
     "es": "Abril de 1944, Kohima, en la India. La 31.ª División japonesa ataca a la guarnición británica e india de la cresta de Kohima, y los dos bandos luchan a pocos metros, a ambos lados de la pista de tenis del comisario. Sube a lo alto, cubre con el fusil de mira a tus compañeros mientras toman la pista de tenis y ayúdales a aguantarla.",
     "en": "April 1944, Kohima, India. The Japanese 31st Division attacks the British and Indian garrison on Kohima Ridge, and the two sides fight a few metres apart, either side of the commissioner's tennis court. Get up high, cover your comrades with the scoped rifle while they take the tennis court, and help them hold it."
-   },
+   , "zh": "1944年4月，印度科希马。日军第31师进攻科希马山脊上的英印守军，双方在专员网球场两侧几米内厮杀。登上高处，用带瞄准镜的步枪掩护同伴夺取网球场，并帮他们守住。"},
    "capitulo": {
     "es": "Capítulo 5",
     "en": "Chapter 5"
-   },
+   , "zh": "第五章"},
    "narracion_inicio": {
     "es": "Escucha. En la cresta de Kohima, las granadas pasan de un lado a otro por encima de una pista de tenis. Se oye el golpe sordo al caer, un segundo de silencio, la explosión. Entre una y otra, los pájaros de la montaña siguen cantando. Es abril de 1944, en las colinas de Nagaland, en la India.\nEsta es la historia de Toru Nakane. Después de Guadalcanal le destinaron a otra división y le mandaron a Birmania. Durante semanas, su regimiento cruzó ríos y montañas con arroz para veinte días. Les dijeron que la comida se la quitarían al enemigo. Los veinte días ya han pasado.\nNakane nunca fue buen tirador, pero ve bien con sus gafas remendadas. Por eso le han dado el fusil de mira. El sargento señala una casa alta, junto al jardín del comisario. «Sube ahí. Cúbrenos mientras tomamos la pista. Y luego, que no nos la quiten.»\nNakane mira las trincheras inglesas, tan cerca que se oye toser a alguien. Piensa en Kenji, de quien no sabe nada desde hace un año. Piensa que al otro lado también habrá maestros de escuela.\nEscribe en el cuaderno, deprisa: «Niebla en la colina. Su tos tan cerca como la mía».",
     "en": "Listen. On Kohima Ridge, grenades fly back and forth over a tennis court. You hear the dull thud as one lands, a second of silence, the explosion. In between, the mountain birds keep singing. It is April 1944, in the Naga Hills, in India.\nThis is the story of Toru Nakane. After Guadalcanal he was posted to another division and sent to Burma. For weeks his regiment crossed rivers and mountains carrying rice for twenty days. They were told they would take their food from the enemy. The twenty days are long gone.\nNakane was never a good shot, but he sees well through his mended glasses. That's why they've given him the scoped rifle. The sergeant points to a tall house beside the commissioner's garden. “Get up there. Cover us while we take the court. And then don't let them take it back.”\nNakane looks at the British trenches, so close he can hear someone cough. He thinks of Kenji, whom he hasn't heard from in a year. He thinks there must be schoolteachers on the other side too.\nHe scribbles in his notebook: “Mist on the hill. Their cough as close as mine.”"
-   },
+   , "zh": "听。科希马山脊上，手榴弹越过一座网球场飞来飞去。能听见落地的闷响，一秒钟的安静，然后爆炸。在两次爆炸之间，山里的鸟还在叫。这是1944年4月，印度那加兰的群山。\n这是中根透的故事。瓜达尔卡纳尔之后，他被调到另一个师，派往缅甸。几个星期里，他的团带着二十天的米翻山渡河。上面说，粮食可以从敌人手里夺。二十天早就过去了。\n中根从来不是好射手，但戴着缠线的眼镜看得清。所以给了他一支带瞄准镜的步枪。军士指着专员花园旁一座高房子。“上那儿去。我们夺网球场的时候掩护我们。然后，别让他们夺回去。”\n中根望着英军战壕，近得能听见有人咳嗽。他想着健二，已经一年没有他的消息。他想，对面大概也有小学教师。\n他飞快地在笔记本上写：“山脊雾。他的咳嗽和我的一样近。”"},
    "narracion_fin": {
     "es": "Toman la pista, la pierden y la vuelven a tomar. En mayo llegan el monzón y el hambre. A finales de mayo, el general Sato ordena la retirada sin permiso de sus superiores, para no dejar morir de hambre a sus hombres. Nakane camina semanas por senderos de barro llenos de soldados que ya no pueden levantarse. En su cuaderno escribe nombres, para que alguien los recuerde. Pesa cuarenta kilos cuando lo hacen prisionero, meses después, en Birmania. Sobrevive.",
     "en": "They take the court, lose it and take it again. In May the monsoon arrives, and the hunger. At the end of May General Sato orders a retreat without his superiors' permission, so as not to let his men starve. For weeks Nakane walks muddy trails lined with soldiers who can no longer get up. In his notebook he writes down names, so that someone will remember them. He weighs forty kilos when he is taken prisoner, months later, in Burma. He survives."
-   }
+   , "zh": "他们拿下网球场，又丢掉，又夺回来。五月，季风和饥饿一起到来。五月底，佐藤将军未经上级许可下令撤退，免得士兵饿死。中根在泥泞的小道上走了几个星期，路上满是再也站不起来的士兵。他在笔记本上记名字，好让有人记得他们。几个月后在缅甸被俘时，他只有四十公斤。他活了下来。"}
   },
   {
    "formato": 1,
@@ -573,7 +573,7 @@
    "nombre": {
     "es": "La noche de la Punta",
     "en": "Night at the Point"
-   },
+   , "zh": "海角之夜"},
    "plantilla": "emboscada",
    "mapa": "h_peleliu",
    "ficha_mapa": {
@@ -648,19 +648,19 @@
    "briefing": {
     "es": "Septiembre de 1944, isla de Peleliu. La 1.ª División de Marines ha desembarcado y ha tomado la Punta, un saliente de coral al norte de las playas. De noche, llega con tu sección hasta la Punta, abre fuego por sorpresa sobre sus defensores y aguanta su reacción antes de volver a las cuevas.",
     "en": "September 1944, the island of Peleliu. The 1st Marine Division has landed and taken the Point, a coral spur north of the beaches. At night, take your section up to the Point, open fire by surprise on its defenders and hold out against their response before returning to the caves."
-   },
+   , "zh": "1944年9月，佩莱利乌岛。美国海军陆战队第1师已经登陆，拿下了海角——海滩以北一块珊瑚岬角。夜里带你的班摸到海角，突然向守军开火，顶住他们的反应，然后撤回洞窟。"},
    "capitulo": {
     "es": "Capítulo 6",
     "en": "Chapter 6"
-   },
+   , "zh": "第六章"},
    "narracion_inicio": {
     "es": "Escucha. El coral cruje bajo las botas. Hace un calor que no afloja ni de noche, y el aire huele a pólvora, a gasolina quemada y a mar. Las bengalas americanas suben, flotan y caen despacio, y todo se vuelve blanco y luego negro. Es la noche del quince de septiembre de 1944, en la isla de Peleliu.\nEsta es la historia del cabo Masao Ishida. Su pierna se curó mal, pero se curó. Lo mandaron a una división que venía de Manchuria, y la división lo trajo a esta isla de coral, en las Palaos. Lleva meses cavando cuevas en la roca.\nEl coronel que manda la isla ha prohibido las cargas suicidas. «Que vengan ellos a buscarnos», ha dicho. «Que cada cueva les cueste un día.» Ishida está de acuerdo. Es la primera orden en años que le parece sensata.\nEsta mañana, los americanos han tomado un saliente de roca al norte de la playa: la Punta. Esta noche, la sección de Ishida tiene que golpearles allí.\nIshida mira a sus hombres, muchachos a los que apenas conoce. Les habla como le hablaba a Kenji. «Moveos despacio. Esperad a que estén cerca. Y después, volved a la cueva. Volved todos.»",
     "en": "Listen. Coral crunches under your boots. The heat doesn't ease even at night, and the air smells of powder, burnt petrol and the sea. American flares rise, hang and drift slowly down, and everything turns white and then black. It is the night of the fifteenth of September 1944, on the island of Peleliu.\nThis is the story of Corporal Masao Ishida. His leg healed badly, but it healed. He was sent to a division that came from Manchuria, and the division brought him to this coral island in the Palaus. He has spent months digging caves in the rock.\nThe colonel commanding the island has forbidden suicide charges. “Let them come and find us,” he said. “Let every cave cost them a day.” Ishida agrees. It's the first order in years that has made sense to him.\nThis morning the Americans took a rocky spur north of the beach: the Point. Tonight Ishida's section has to strike them there.\nIshida looks at his men, lads he barely knows. He speaks to them the way he used to speak to Kenji. “Move slowly. Wait until they're close. And afterwards, get back to the cave. All of you.”"
-   },
+   , "zh": "听。珊瑚在靴子下咯吱作响。热得夜里也不退，空气里是火药、烧汽油和海的味道。美军照明弹升起、悬停、慢慢落下，一切变白，然后又变黑。这是1944年9月15日夜，佩莱利乌岛。\n这是石田正雄伍长的故事。他的腿没接好，但毕竟好了。他被派到一个从满洲调来的师，师又把他带到这座帕劳的珊瑚岛。几个月来，他一直在岩石里挖洞窟。\n守岛的联队长禁止自杀式冲锋。“让他们来找我们，”他说，“让每一座洞窟都花掉他们一天。”石田同意。这是多年来第一道他觉得明智的命令。\n今天早上，美国人拿下了海滩以北一块岩石岬角：海角。今晚，石田的班要去那里打他们。\n石田看着自己的兵，几乎都不认识的小伙子。他像对健二说话那样对他们说：“慢慢动。等他们靠近。然后回洞窟。所有人都回来。”"},
    "narracion_fin": {
     "es": "La Punta no se recupera. Al amanecer, Ishida trae de vuelta a la cueva a cinco de sus ocho hombres. Los combates en Peleliu duran más de dos meses, de cueva en cueva, por las crestas de coral, y casi todos los defensores mueren. Ishida no. Con un puñado de soldados se esconde en las cuevas del norte, comiendo lo que encuentra de noche, sin saber que la guerra ha terminado. Saldrán en abril de 1947, casi dos años después de la rendición, cuando un antiguo almirante japonés vaya a convencerles.",
     "en": "The Point is not retaken. At dawn Ishida brings five of his eight men back to the cave. The fighting on Peleliu lasts more than two months, cave by cave, along the coral ridges, and almost all the defenders die. Ishida doesn't. With a handful of soldiers he hides in the caves of the north, living on whatever he finds at night, not knowing the war is over. They will come out in April 1947, almost two years after the surrender, when a former Japanese admiral goes to persuade them."
-   }
+   , "zh": "海角没有夺回来。天亮时，石田把八个人里的五个带回洞窟。佩莱利乌的战斗打了两个多月，一个洞窟一个洞窟，一道珊瑚山脊一道珊瑚山脊，守军几乎全部战死。石田没有。他和一小撮士兵藏在北边的洞窟里，夜里出来找什么吃什么，不知道战争已经结束。他们要到1947年4月才出来，投降近两年之后，一位旧日本海军中将前去说服他们。"}
   },
   {
    "formato": 1,
@@ -668,7 +668,7 @@
    "nombre": {
     "es": "Arena negra",
     "en": "Black Sand"
-   },
+   , "zh": "黑沙"},
    "plantilla": "duelo",
    "mapa": "h_iwo_jima",
    "ficha_mapa": {
@@ -752,19 +752,19 @@
    "briefing": {
     "es": "Marzo de 1945, Iwo Jima. Los marines avanzan por el norte de la isla, y un observador de artillería protegido por un tirador guía los cañones hasta las bocas de los túneles. Sal solo, de noche, llega sin que te descubran hasta la cota 382, neutraliza al tirador y después al observador. Si te descubren, llegarán refuerzos.",
     "en": "March 1945, Iwo Jima. The Marines are pushing through the north of the island, and an artillery observer, covered by a marksman, is guiding the guns onto the tunnel mouths. Go out alone at night, reach Hill 382 unseen, take out the marksman and then the observer. If you are spotted, reinforcements will come."
-   },
+   , "zh": "1945年3月，硫磺岛。海军陆战队沿岛北部推进，一名由射手掩护的炮兵观察员在引导火炮打向洞窟口。夜里独自出发，不被发现地摸到382高地，干掉射手，再干掉观察员。被发现就会有增援赶到。"},
    "capitulo": {
     "es": "Capítulo 7",
     "en": "Chapter 7"
-   },
+   , "zh": "第七章"},
    "narracion_inicio": {
     "es": "Escucha. El suelo de Iwo Jima respira. Por las grietas sale un vapor caliente que huele a azufre, y dentro de los túneles hace tanto calor que el agua de las cantimploras está tibia. Fuera, una lluvia fría golpea la arena negra. Es principios de marzo de 1945.\nEsta es la historia de Isamu Fujita, el hijo del panadero. Después de Guadalcanal volvió a casa, a una panadería sin harina. En verano lo llamaron otra vez y lo mandaron aquí, a esta isla de ceniza volcánica a más de mil kilómetros de Tokio. Durante meses cavaron túneles. Ahora viven dentro, como topos.\nHace dos semanas que desembarcaron los americanos. Desde lo alto de una cota, un observador de artillería guía los cañones hasta las bocas de los túneles. Cada vez que alguien asoma la cabeza, llega un proyectil. Un tirador le protege.\nEl teniente mira a Fujita. «Tú eres pequeño y silencioso. Sal esta noche. Solo.»\nFujita piensa que nadie le había llamado nunca silencioso. Antes de salir, escribe una carta corta para su madre y se la da a un compañero. «Si vuelvo, me la devuelves», dice, y sonríe sin ganas.\nFuera, la noche es negra. La arena se traga los pasos.",
     "en": "Listen. The ground of Iwo Jima breathes. Hot steam smelling of sulphur rises from the cracks, and inside the tunnels it's so hot the water in the canteens is lukewarm. Outside, a cold rain beats on the black sand. It is early March 1945.\nThis is the story of Isamu Fujita, the baker's son. After Guadalcanal he went home, to a bakery with no flour. In the summer he was called up again and sent here, to this island of volcanic ash more than a thousand kilometres from Tokyo. For months they dug tunnels. Now they live inside them, like moles.\nThe Americans landed two weeks ago. From the top of a hill, an artillery observer guides the guns onto the tunnel mouths. Every time someone sticks his head out, a shell arrives. A marksman protects him.\nThe lieutenant looks at Fujita. “You're small and quiet. Go out tonight. Alone.”\nFujita thinks nobody has ever called him quiet before. Before leaving he writes a short letter to his mother and gives it to a comrade. “If I come back, you give it back to me,” he says, and smiles without meaning it.\nOutside, the night is black. The sand swallows every step."
-   },
+   , "zh": "听。硫磺岛的地面在呼吸。裂缝里冒出热汽，带着硫磺味，洞窟里热得水壶里的水都是温的。外面，冷雨打在黑沙上。这是1945年3月初。\n这是面包师的儿子藤田勇的故事。瓜达尔卡纳尔之后他回了家，回到一家没有面粉的面包店。夏天他又被征召，派到这里，这座距东京一千多公里的火山灰岛。几个月来他们挖洞窟。现在他们住在里面，像鼹鼠。\n美国人登陆两个星期了。一处高地顶上，一名炮兵观察员在引导火炮打向洞窟口。每次有人探头，就有一发炮弹飞来。一名射手掩护他。\n中尉看着藤田。“你个子小，动静小。今晚出去。一个人。”\n藤田想，从来没人说过他动静小。出发前，他给母亲写了一封短信，交给一个同伴。“我要是回来，你还给我。”他说，笑得很勉强。\n外面，夜色漆黑。沙子吞掉脚步。"},
    "narracion_fin": {
     "es": "Fujita vuelve al túnel antes del alba, cubierto de arena negra y temblando. El observador ya no guía los cañones, y esa mañana, por primera vez en días, los heridos pueden asomarse a respirar un rato. Su compañero le devuelve la carta. Ya no sale ningún correo de la isla, así que Fujita la guarda con las otras, en una bolsa al fondo del túnel. La batalla termina a finales de marzo: de unos veintiún mil defensores mueren casi dieciocho mil. Fujita no vuelve. Muchos años después, alguien encontrará la bolsa.",
     "en": "Fujita gets back to the tunnel before dawn, covered in black sand and shaking. The observer no longer guides the guns, and that morning, for the first time in days, the wounded can come up for a breath of air. His comrade hands back the letter. No more mail leaves the island, so Fujita keeps it with the others, in a bag at the back of the tunnel. The battle ends in late March: of some twenty-one thousand defenders, nearly eighteen thousand die. Fujita doesn't come home. Many years later, someone will find the bag."
-   }
+   , "zh": "天亮前，藤田回到洞窟，满身黑沙，浑身发抖。观察员不再引导火炮了，那天早上，几天来第一次，伤员能探头出来呼吸一会儿。同伴把信还给他。岛上已经不通邮，藤田把它和其他信一起收进洞窟深处的一个袋子里。战斗三月底结束：约两万一千名守军中，死了近一万八千人。藤田没有回来。很多年后，有人会找到那个袋子。"}
   },
   {
    "formato": 1,
@@ -772,7 +772,7 @@
    "nombre": {
     "es": "La cresta de Kakazu",
     "en": "Kakazu Ridge"
-   },
+   , "zh": "嘉数高地"},
    "plantilla": "francotirador",
    "mapa": "h_okinawa",
    "ficha_mapa": {
@@ -856,19 +856,19 @@
    "briefing": {
     "es": "Abril de 1945, Okinawa. El 32.º Ejército japonés ha preparado sus defensas en las crestas del sur de la isla, y la cresta de Kakazu es la primera gran línea. Sube a lo más alto de tu posición y, desde allí, frena a los soldados estadounidenses que suben por la ladera. Aprovecha la niebla y no abandones el puesto.",
     "en": "April 1945, Okinawa. The Japanese 32nd Army has built its defences on the ridges in the south of the island, and Kakazu Ridge is the first great line. Climb to the highest point of your position and, from there, hold back the American soldiers coming up the slope. Use the mist and don't leave your post."
-   },
+   , "zh": "1945年4月，冲绳。日军第32军已在岛南部的山脊上构筑防御，嘉数高地是第一道大防线。登上阵地最高处，从那里遏制沿山坡上来的美军士兵。利用雾气，不要放弃阵地。"},
    "capitulo": {
     "es": "Capítulo 8",
     "en": "Chapter 8"
-   },
+   , "zh": "第八章"},
    "narracion_inicio": {
     "es": "Escucha. La llovizna de abril tamborilea sobre las tumbas de piedra de las colinas de Okinawa, grandes como casas pequeñas. Dentro de una de ellas, Kenji espera con el fusil entre las rodillas. Afuera, los americanos se mueven en la niebla del amanecer: se oyen sus pasos, sus voces bajas, el golpe de una cantimplora. Es el nueve de abril de 1945, en la cresta de Kakazu.\nKenji pasó casi un año en hospitales por la malaria. Después lo mandaron aquí, a esta isla del sur, con una división que venía de China. Tiene veinticuatro años y ya es el veterano: a su alrededor hay muchachos de la isla, llamados a filas hace unas semanas, y estudiantes.\nHace meses que no sabe nada de nadie. Solo de Haruko, que le escribe que en Kochi han cerrado la escuela y que su madre teje redes para el ejército.\nEl teniente le entrega un fusil con mira, como el de Nakane. «Sube a lo más alto de la cresta. Cuando suban por la ladera, frénalos. Desde arriba se ve todo.»\nUn chico de la isla, de quince años, le pregunta si tiene miedo. Kenji le dice la verdad. «Siempre. Agacha la cabeza.»",
     "en": "Listen. April drizzle patters on the stone tombs in the hills of Okinawa, each as big as a small house. Inside one of them, Kenji waits with his rifle between his knees. Outside, the Americans are moving in the dawn mist: you can hear their footsteps, their low voices, the knock of a canteen. It is the ninth of April 1945, on Kakazu Ridge.\nKenji spent nearly a year in hospitals with malaria. Then he was sent here, to this southern island, with a division that came from China. He is twenty-four and already the veteran: around him are island lads called up a few weeks ago, and students.\nHe has heard nothing from anyone in months. Only from Haruko, who writes that the school in Kochi has closed and their mother is weaving nets for the army.\nThe lieutenant hands him a rifle with a scope, like Nakane's. “Get to the highest point of the ridge. When they come up the slope, slow them down. You can see everything from up there.”\nAn island boy of fifteen asks him if he's afraid. Kenji tells him the truth. “Always. Keep your head down.”"
-   },
+   , "zh": "听。四月的细雨敲打着冲绳丘陵上的石墓，那些墓大得像小房子。其中一座里面，健二抱着步枪等待。外面，美国人在黎明的雾里移动：能听见脚步、低语、水壶碰撞。这是1945年4月9日，嘉数高地。\n健二因疟疾在医院待了将近一年。后来被派到这里，这座南方的岛，随一个从中国调来的师。他二十四岁，已经算老兵：身边是几个星期前才征召的岛上青年和学生。\n他已经几个月没有别人的消息。只有春子写信说，高知的学校关了，母亲在给军队织渔网。\n中尉交给他一支带瞄准镜的步枪，和中根那支一样。“上高地最高处。他们沿山坡上来，就遏制他们。从上面什么都看得见。”\n一个十五岁的岛上少年问他怕不怕。健二说了实话。“一直怕。低着头。”"},
    "narracion_fin": {
     "es": "La cresta aguanta ese día y el siguiente, y muchos más. Los americanos la recordarán con dolor, y los japoneses también. Al caer la tarde, Kenji baja de su puesto y encuentra al chico de quince años sentado junto a la entrada de una tumba, abrazado a las rodillas. Está vivo. Kenji le da la mitad de su bola de arroz. En el mar, al oeste, arde un barco: otro avión se ha estrellado contra la flota. Kenji no mira. Ya ha visto fuego suficiente para toda una vida.",
     "en": "The ridge holds that day and the next, and many more. The Americans will remember it with pain, and so will the Japanese. At dusk Kenji comes down from his post and finds the fifteen-year-old sitting by the entrance to a tomb, hugging his knees. He's alive. Kenji gives him half his rice ball. Out at sea, to the west, a ship is burning: another plane has crashed into the fleet. Kenji doesn't look. He has seen enough fire for a lifetime."
-   }
+   , "zh": "高地守住了那一天，第二天，还有很多天。美国人会痛切地记住它，日本人也是。傍晚，健二从阵地上下来，看见那个十五岁少年抱着膝盖坐在一座墓入口旁。他活着。健二分给他半个饭团。西边海上，一艘船在燃烧：又一架飞机撞上了舰队。健二没有看。他这一辈子已经看够了火。"}
   },
   {
    "formato": 1,
@@ -876,7 +876,7 @@
    "nombre": {
     "es": "Lluvia sobre Shuri",
     "en": "Rain over Shuri"
-   },
+   , "zh": "首里之雨"},
    "plantilla": "evacuacion",
    "mapa": "h_okinawa",
    "ficha_mapa": {
@@ -951,21 +951,21 @@
    "briefing": {
     "es": "Finales de mayo de 1945, Okinawa. Bajo las lluvias, el 32.º Ejército abandona la línea de Shuri y se retira hacia el sur. Tu sección forma parte de la retaguardia: defiende las ruinas del castillo de Shuri el tiempo suficiente para que los heridos y los civiles se alejen, y frena a los primeros atacantes.",
     "en": "Late May 1945, Okinawa. In the pouring rain, the 32nd Army abandons the Shuri line and withdraws south. Your section is part of the rearguard: hold the ruins of Shuri Castle long enough for the wounded and the civilians to get away, and stop the first attackers."
-   },
+   , "zh": "1945年5月底，冲绳。暴雨中，第32军放弃首里防线，向南撤退。你的班属于后卫：守住首里城废墟，坚持到伤员和平民撤远，遏制第一批进攻者。"},
    "hora": "noche",
    "clima": "lluvia",
    "capitulo": {
     "es": "Capítulo 9",
     "en": "Chapter 9"
-   },
+   , "zh": "第九章"},
    "narracion_inicio": {
     "es": "Escucha. Llueve desde hace días, una lluvia espesa que convierte las colinas en barro y los caminos en ríos. Los proyectiles caen en el agua con un chapoteo sordo antes de estallar. Es la noche del veintiocho de mayo de 1945, en las ruinas del castillo de Shuri.\nEl 32.º Ejército se retira hacia el sur de la isla, de noche y bajo la lluvia. Por los caminos bajan soldados heridos, mujeres con niños a la espalda, ancianos que ayudan a otros ancianos. Alguien tiene que quedarse en Shuri un día más para que los americanos no se den cuenta.\nA la sección de Kenji le ha tocado quedarse.\nEl chico de la isla sigue con él. Ha aprendido a pisar sin hacer ruido. Kenji le ha enseñado a silbar como los pájaros de Kochi, para avisarse en la oscuridad.\n«Aguantamos hasta mañana por la noche», dice Kenji a sus hombres. «Luego nos vamos. Y no quiero que nadie se quede atrás por nada. ¿Entendido?»\nBajo el castillo hay cuevas donde esperan heridos que ya no pueden caminar. Kenji los oye gemir, y bajar la voz cuando caen los proyectiles.\nPor la ladera de abajo suben pasos en el barro.",
     "en": "Listen. It has been raining for days, a heavy rain that turns the hills to mud and the paths to rivers. Shells drop into the water with a dull splash before they burst. It is the night of the twenty-eighth of May 1945, in the ruins of Shuri Castle.\nThe 32nd Army is withdrawing to the south of the island, by night and in the rain. Down the roads go wounded soldiers, women with children on their backs, old people helping other old people. Someone has to stay in Shuri one more day so the Americans don't notice.\nKenji's section has drawn the job.\nThe island boy is still with him. He has learned to walk without a sound. Kenji has taught him to whistle like the birds of Kochi, so they can signal each other in the dark.\n“We hold until tomorrow night,” Kenji tells his men. “Then we go. And I don't want anyone left behind for any reason. Understood?”\nUnder the castle there are caves where wounded men wait who can no longer walk. Kenji hears them groan, and fall quiet when the shells land.\nFootsteps are coming up the slope through the mud."
-   },
+   , "zh": "听。雨已经下了几天，浓密的雨把丘陵变成泥，把道路变成河。炮弹落进水里，先是一声闷响，然后才爆炸。这是1945年5月28日夜，首里城废墟。\n第32军趁夜冒雨向岛南撤退。路上走下来伤员、背着孩子的女人、互相搀扶的老人。得有人在首里多留一天，让美国人察觉不到。\n这个任务落到了健二的班。\n岛上那个少年还跟着他。他学会了走路不出声。健二教他学高知的鸟叫，好在黑暗里互相联络。\n“守到明天晚上，”健二对士兵们说，“然后我们走。我不许任何人因为任何事落在后面。明白吗？”\n城堡下面有洞窟，里面躺着走不动的伤员。健二听见他们呻吟，听见炮弹落下时他们压低声音。\n下面山坡上，泥里传来脚步声。"},
    "narracion_fin": {
     "es": "La noche siguiente, Kenji da la orden y la sección baja hacia el sur por el barro, sin luz, silbando como pájaros para no perderse. Llevan a dos heridos en camillas hechas con puertas. Detrás, el castillo de Shuri cae al día siguiente. Delante quedan semanas de hambre en las cuevas del sur, junto a miles de civiles atrapados entre los dos ejércitos. Kenji ya no piensa en ganar. Piensa en el chico de la isla, que camina delante de él. Piensa que tienen que llegar a casa. Los dos.",
     "en": "The next night Kenji gives the order and the section heads south through the mud, without lights, whistling like birds so as not to get lost. They carry two wounded men on stretchers made from doors. Behind them, Shuri Castle falls the following day. Ahead lie weeks of hunger in the caves of the south, alongside thousands of civilians trapped between the two armies. Kenji no longer thinks about winning. He thinks about the island boy walking ahead of him. He thinks they both have to get home."
-   }
+   , "zh": "第二天夜里，健二下令，全班摸黑沿泥路向南，学鸟叫免得走散。他们用门板抬着两名伤员。身后，首里城第二天陷落。前面是南部洞窟里几个星期的饥饿，和成千上万夹在两支军队之间的平民。健二已经不再想胜利。他想着走在前面的岛上少年。他想着他们必须回家。两个人。"}
   }
  ]
 }

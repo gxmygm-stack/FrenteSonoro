@@ -1,25 +1,27 @@
 {
- "_info": "Eventos del mod (1.4.0): se añaden a los de serie por «id».",
- "eventos": [
-  {
-   "id": "corea_inchon",
-   "nombre": {
-    "es": "Aniversario del desembarco de Inchon",
-    "en": "Inchon landing anniversary"
-   },
-   "fecha": "09-15",
-   "mapa": "guerra_de_corea_inchon",
-   "multiplicador": 1.5
-  },
-  {
-   "id": "corea_armisticio",
-   "nombre": {
-    "es": "Aniversario del armisticio de Corea",
-    "en": "Korean Armistice anniversary"
-   },
-   "fecha": "07-27",
-   "mapa": "guerra_de_corea_pork_chop",
-   "multiplicador": 1.5
-  }
- ]
+  "_info": "Eventos del mod (1.4.0): se añaden a los de serie por «id».",
+  "eventos": [
+    {
+      "id": "corea_inchon",
+      "nombre": {
+        "es": "Aniversario del desembarco de Inchon",
+        "en": "Inchon landing anniversary",
+        "zh": "仁川登陆纪念日"
+      },
+      "fecha": "09-15",
+      "mapa": "guerra_de_corea_inchon",
+      "multiplicador": 1.5
+    },
+    {
+      "id": "corea_armisticio",
+      "nombre": {
+        "es": "Aniversario del armisticio de Corea",
+        "en": "Korean Armistice anniversary",
+        "zh": "朝鲜停战纪念日"
+      },
+      "fecha": "07-27",
+      "mapa": "guerra_de_corea_pork_chop",
+      "multiplicador": 1.5
+    }
+  ]
 }

@@ -1,0 +1,135 @@
+抵抗与游击（1941—1945）
+《声临前线》示例模组。版本 1.1。作者：Frente Sonoro（示例模组）。需要游戏 1.4.0 或更高版本。文本、数据、音效和音乐由项目自行生成，许可 CC BY 4.0；用 Phonon 模型生成的语音为 CC BY-NC 4.0（非商业使用）。秘密电台和BBC的声音是原创合成：没有真实录音。
+
+本模组把欧洲反抗德国占领的抵抗运动战争带入游戏：法国抵抗组织、南斯拉夫游击队员、华沙起义的波兰家乡军和挪威抵抗组织。它带来五支军队、五张地图、一个战役、两个独立任务、音效、音乐、语音句子和英文翻译，也是一个完整的模组制作示例：本文第二部分逐文件、按顺序说明它是怎么做的。
+
+
+第一部分：带来什么
+
+五支第二次世界大战时代的军队。抵抗组织几乎没有载具：许多载具槽位为 null，地图上不会出现那些载具。
+
+法国抵抗组织，法国内地军（马基）。武器：空投的斯登Mk II冲锋枪；MAS-36步枪（默认）和1940年起藏起来的旧勒贝尔；M1卡宾枪（默认）；布伦（默认）和FM 24/29（默认）轻机枪；缴获的MG 34；狙击型MAS-36（默认）；1892型转轮手枪和柯尔特M1911；消音韦罗德手枪（默认）；82号加蒙手榴弹和米尔斯手榴弹（默认）；PIAT（默认）；2英寸迫击炮（默认）；诺贝尔808塑性炸药；代替地雷的压发铁轨装药；双管猎枪；以及代替望远镜的伦敦电台秘密接收机。载具：车窗架布伦的雪铁龙前驱轿车、自行车（布列塔尼地图）和马基布伦机枪阵地。
+
+南斯拉夫游击队员，南斯拉夫人民解放军。武器：南斯拉夫M24毛瑟步枪和缴获的Kar98k；MP 40、PPSh-41和斯登冲锋枪（默认）；ZB vz. 26轻机枪和缴获的布雷达30；缴获的MG 34；带瞄准镜的Kar98k；缴获的瓦尔特P38和伯莱塔手枪；德国木柄和意大利SRCM手榴弹；PIAT和铁拳；意大利布里克西亚迫击炮；塑性炸药；B2手提箱电台。载具：缴获的意大利L3/35小坦克、意大利75/18山炮（默认）和游击队MG 34机枪巢。
+
+家乡军，华沙起义的波兰家乡军。武器：华沙秘密制造的闪电冲锋枪；斯登和MP 40；毛瑟wz. 29和Kar98k；wz. 28轻机枪和缴获的MG 42；缴获的MG 34；Vis wz. 35手枪；秘密制造的菲利宾卡和西多尔手榴弹；莫洛托夫鸡尾酒（也放在反坦克槽位，与PIAT一起）；wz. 36榴弹发射器；手提箱电台。载具：起义期间在工坊制造的“库布斯”装甲车、缴获的“普德尔”豹式和带机枪的街垒。
+
+挪威抵抗组织，米洛组织和林格连。武器：克拉格-约根森步枪、孔斯贝格柯尔特M1914手枪、斯登、布伦、狙击型李-恩菲尔德、韦罗德、米尔斯手榴弹、PIAT、2英寸迫击炮、塑性炸药和手提箱电台。载具：“设得兰班船”的渔船。
+
+德国（占领军）。使用所有默认德国武器，载具包括带边斗的BMW R 75摩托、Sd.Kfz. 251半履带车、缴获的法国Hotchkiss H39坦克、四号坦克、Bf 109、斯图卡、突击艇、Flak 38高炮、装甲列车（在炮兵槽位）和MG 42机枪巢。
+
+机器人智能中的游击战术：法国抵抗组织伏击、打了就跑，偏好夜间，没有炮兵；游击队员夜袭、渗透、伏击，不抛弃伤员；家乡军纵深防守街垒，节省弹药；挪威人潜行移动，不必要时不开枪；占领军依靠机枪。
+
+五张历史地图（历史战役和快速对局，第二次世界大战时代）：
+- 韦科尔高原（1944年7月）。山地和森林；德军进攻，马基防守。
+- 布列塔尼，前夜（1944年6月5日至6日夜）。树篱、铁路、马莱特鲁瓦车站和乌斯特河；圣马塞尔马基骑自行车进攻。
+- 苏捷斯卡（1943年6月）。波斯尼亚群山；游击队员突破包围。
+- 华沙：老城（1944年8月）。维斯瓦河畔的废墟；德军进攻，家乡军防守。
+- 卑尔根：港口（1943和1944）。码头和群山；挪威抵抗组织对抗守备队。
+
+一个战役“夜之声”，七关，有序幕、尾声和由伦敦电台联系起来的虚构人物：
+1. 巴利诺瓦茨（1943年6月）：随游击队员玛拉·彼得罗维奇突击，突破苏捷斯卡包围。
+2. 拉克瑟沃格的飞行员（1943年11月）：夜间潜行，营救卑尔根港被击落的英国飞行员。
+3. 秋天的提琴（1944年6月5日至6日夜）：BBC朗读魏尔伦诗句后，破坏马莱特鲁瓦车站。
+4. 圣马塞尔（1944年6月18日）：守住马基基地直到夜间。
+5. 瓦尔谢维耶尔山口（1944年7月）：韦科尔伏击。
+6. 老城（1944年8月）：防守华沙街垒。
+7. 下水道（1944年9月1日）：在废墟中坚持，让别人从下水道撤离。
+
+两个独立任务（任务菜单）：
+- 苏捷斯卡：峡谷。山路上的游击队伏击。
+- 卑尔根：码头仓库。港口夜间破坏。
+
+十五个新音效：闪电冲锋枪、猎枪、克拉格-约根森和ZB 26的枪声；秘密发报机及其摩尔斯电码；带四声定音鼓和远处人声的伦敦电台；自行车；雪铁龙和带边斗摩托的发动机；货运列车（装甲列车的发动机）；炸铁路；碎裂燃烧的莫洛托夫鸡尾酒；警钟（法国抵抗组织的喊声）；带犬巡逻队（占领军的喊声）；游击队员的喊声。
+
+四首原创音乐：潜行（“空投之夜”）、简报（慢华尔兹“个人讯息”）、平静战斗（“马基的森林”）和紧张战斗（“打了就跑”）。其情形以 _segunda_guerra 结尾，所以加入该时代所有对局的默认音乐。
+
+十一句新语音，西班牙语和英语（无线电、命令、喊声和一句指挥），以及模组全部文本的英文翻译。
+
+
+第二部分：怎么做的，逐个文件
+
+全部在 data\mods\resistencia。文件夹名就是模组标识符。要做自己的模组，复制这个文件夹并改名，改 mod.json 中的标识符，再逐步替换内容。
+
+本模组始终遵守一条规则：新标识符前面加“res_”（武器、载具和军队）或后面加“_res”（音效键）。多个模组可同时启用，数据按标识符合并：如果另一个模组也定义“resistencia_noruega”军队或“krag_jorgensen”武器，后加载的会覆盖前一个。用自己的前缀就不会冲突。
+
+1. mod.json，名片：标识符（“resistencia”）、名称、作者、版本、模组菜单中听到的描述、许可、“activo_por_defecto”: true、“requiere_version”: “1.4.0”和“musica”: “sumar”。
+
+2. datos\armas.json。只写默认不存在的武器：每种都是完整条目，复制 data\datos\armas.json 的通用武器（subfusil、fusil、pistola、escopeta、granada、explosivo、mina、prismaticos……），再改不同之处：名称、描述、弹匣、射速、伤害、音效、“base”和“nacion”。有启发性的例子：
+- res_coctel_molotov 是手榴弹（“modo”: “lanzar”），短引信、爆炸小、对载具伤害较高，有一个小“napalm”字段（{"radio": 6, "duracion": 8, "daño": 10}）：让地面燃烧。其“sonido_explosion”是 molotov_estallido_res。
+- res_plastico_808 复制通用“carga explosiva”，但爆炸音效为 explosion_via_ferrea_res。
+- res_carga_via 复制通用“mina”：有载具经过时爆炸。
+- res_receptor_bbc 和 res_radio_maleta 属 prismaticos 类（“modo”: “observar”）：像望远镜一样标记敌人，但声音是无线电。
+- res_escopeta_caza 复制通用“escopeta”，只有两发。
+- 其余直接使用默认，不复制：军队可以直接用 mas36、bren、piat、welrod、sten_mk2、mp40、kar98k、panzerfaust……（见第4点）。
+
+3. datos\vehiculos.json。每种载具复制 data\datos\vehiculos.json 的通用条目并改必要处。自行车（res_bicicleta）是单座“jeep”，无武器，很慢、很小，发动机 motor_bicicleta_res；雪铁龙是另一个“jeep”，车窗座位装布伦；装甲列车是“artilleria”，装甲2，直瞄，发动机音效用货运列车；豹式“普德尔”复制“tanque”，带默认75长炮。新名称座位（ciclista、tirador de la ventanilla、ametrallador del sidecar、patrón……）要写全。
+
+4. datos\naciones.json。五支军队：res_francia、res_partisanos、res_armia_krajowa、res_noruega 和 res_ocupacion，都有“era”: “segunda_guerra”。“armas”中混用模组和默认武器；每类第一项是该军队默认。占领军不需要新武器：其“armas”表复制默认德军（data\datos\naciones.json，“alemania”）。在“vehiculos”中，抵抗组织几乎全为 null（没有坦克飞机），地图不放那些载具。重要细节：兵种固定槽位（手枪、手榴弹、望远镜、反坦克、迫击炮……）必须始终有东西，因为空列表会让游戏使用默认通用武器。每支军队的“grito”是音效键：campanas_rebato_res、perros_patrulla_res 或 clamor_guerrilla_res。
+
+5. datos\ia.json。只有“doctrina”部分，每支军队一个条目。游击战术提高“emboscada”“infiltracion”“ataque_nocturno”和“prudencia”，降低“agresividad”，设置“golpe_y_retirada_s”（打击后撤退前秒数），并把“llamar_artilleria”设为零，因为抵抗组织没有炮兵。可与 data\datos\ia.json 中默认越共对比，风格相同。
+
+6. mapas\*.json。每张地图一张短名片，复制自 data\mapas\h_bastogne.json。改动：“id”（以 resistencia_ 开头）、“orden”（340到344）、“guerra”: “segunda_guerra”、“historico”: true、“bioma”（田野；华沙和卑尔根因维斯瓦河和港口为港口）、“paisaje”（韦科尔、苏捷斯卡和卑尔根为山地；布列塔尼为树篱田；华沙为废墟）、“relieve”、“vegetacion”、“blindados”和“armada”、按顺序的真实“nombres_banderas”，从A方基地到B方，带“orden_banderas”: true、“nombres_pueblos”和“equipos”。布列塔尼的A队只在该地图把“jeep”换成自行车：“vehiculos”: {"jeep": "res_bicicleta"}。注意：吉普和坦克只出现在“blindados”: true 的地图。
+
+7. fuentes\campanas_resistencia.json。按 docs\guia_guion_campanas.md 写的战役剧本，全部文本西英双语：序幕、尾声、人物和七关，每关有地图、队伍（按抵抗组织所在地图的阵营为A或B：韦科尔和华沙为B）、模板（asalto、rescate、sabotaje、defensa、emboscada、supervivencia）、难度、种子、机器人、时间、天气、名称、章节、叙述和简报。用以下命令构建：
+.venv\Scripts\python.exe herramientas\crear_campanas.py --mod data\mods\resistencia
+结果写入 campanas\resistencia_voces.json。选模板时，看它会生成什么目标（juego\simulacion\generador_misiones.py 中的 PLANTILLAS）：例如“rescate”寻找“被击落的飞行员”，所以第二关营救一名飞行员。
+
+8. misiones\*.json。两个独立任务用一个小 Python 程序生成，调用 juego.simulacion.generador_misiones.generar(地图名片, 模板, 队伍, 难度, 种子, 机器人, 150, 名称)，设置“id”“hora”“clima”和手写简报，保存为 JSON。不编程也可以在游戏里（创建）制作，从 data\misiones_usuario 复制。
+
+9. sonidos\catalogo.json 和 .ogg 文件。十五个键，格式同 data\sonidos\catalogo.json：键、类别、组、循环、描述、“receta”（扩展音效生成器的族：枪声 arma_fuego，序列 secuencia，环境 ambiente，发动机 motor_cilindros、motor，列车 tren，自行车的 dientes 和 rodadura，钟 campana，狗 animal，人群 multitud，莫洛托夫的 fractura 和 fuego，BBC定音鼓 tambor_bessel，摩尔斯 tono……）、“params”、“variantes”和“respaldo”。用以下命令生成：
+D:\Antigravity\GeneradorSonidosExtendidos\.venv\Scripts\python.exe herramientas\generar_sonidos.py --generador D:\Antigravity\GeneradorSonidosExtendidos --catalogo data\mods\resistencia\sonidos\catalogo.json --salida data\mods\resistencia\sonidos
+带“opcional”: true 的条目不生成，所以本模组的喊声没有这个标记。武器、载具和军队在“sonido”“sonido_recarga”“sonido_explosion”“motor”和“grito”中使用这些键。
+
+10. musica\partituras\*.json。四份乐谱，用 herramientas\generar_musica.py 的 pieza_json 函数步骤写。注意简报：带“compas”: 3（华尔兹），低音用“vals3”型，旋律用“medio3”风格。用以下命令生成：
+.venv\Scripts\python.exe herramientas\generar_musica.py --mod data\mods\resistencia
+进入 musica\<情形>\。如果某份乐谱出错，工具会说明，改正出错的步骤即可。
+
+11. voces\frases.json。十一句新语音，带组和西英文本。录音另行用 herramientas\generar_voces.py --mod data\mods\resistencia 生成（加 --narrador 生成战役旁白）。
+
+12. idiomas\en\textos.json。所有非双语西班牙语文本的英文翻译（武器、载具、座位、军队、地图、地点、独立任务、音效和乐谱），是一个字典 {"texto en español": "texto en inglés"}。
+
+13. LEEME.txt 和 LEEME_en.txt：本文，在模组菜单中阅读，以及英文版。
+
+如何检查：打开游戏进入模组（应显示启用），查看 data\logs\sesion.log 是否有文件错误，玩地图、战役和任务。
+
+
+第三部分：严谨与尊重
+
+人物虚构；组织、地点、日期和武器真实。战役讲述决定抵抗的普通人的生活，尊重所有人，不美化暴力或任何意识形态。对平民的报复从不出现在玩法中；叙述提及时保持克制，因为它们是所发生之事和记忆的一部分。玩家从不攻击平民或俘虏。
+
+
+第四部分：1.4.0 新内容
+
+模组1.1版使用《声临前线》1.4.0的新系统。全部是 JSON：不需要编程。
+
+带来什么：
+- 每支军队自己的指挥官无线电。抵抗组织没有炮兵和飞机：作为替代，法国方面请求塑性炸药破坏（爆炸少、精准、来得慢）、秘密电台的情报网警报、SOE武器空投，以及钟声一响马基下山。挪威方面使用林格连装药、港口观察员（带BBC讯息）、设得兰班船和米尔组织人员。家乡军有街垒的wz. 36榴弹发射器、燃烧房屋的烟、联络员、盟军对华沙的空投和经下水道到达的一个连。游击队员有缴获的山炮、侦察兵、骡队和一个无产阶级旅，但没有烟。占领军把装甲列车当炮兵，还有菲斯勒“鹳”轻型飞机、卡车车队和带狗到达的安全纵队。
+- 三种新天气：卑尔根细雨、韦科尔高原雾和华沙火灾的烟。五张地图天气多变。
+- 两种新工事：鹅卵石街垒（华沙）和伐木路障（布列塔尼、苏捷斯卡和韦科尔）。
+- 五张地图都有带名称和描述的区域，每张一个新地点：卑尔根港口仓库、圣马塞尔空投场、苏捷斯卡峡谷、老城地下室和瓦尔谢维耶尔山口。
+- 每张地图一个秘密地点（阁楼发报机、拉努埃特农庄、伤员渡口、克拉辛斯基广场下水道口和瓦西厄的滑翔机残骸），以及每个地点的纪念日。
+- 一个连锁行动“起义之夏”：布列塔尼、韦科尔和华沙，三个阶段中抵抗组织都是A方。韦科尔和华沙的抵抗组织是地图B方，所以那些阶段带“invertir”: true。能听到的增援：抵抗组织的一连串破坏，占领军的装甲列车。
+- 五支军队用各自语言的军衔。游击队员直到1943年底使用指挥职务（borac、desetar、vodnik、komandir）而非军衔，也照此呈现。
+- 两个社区事件：BBC个人讯息（6月5日）和华沙起义纪念日（8月1日）。
+- 术语表五个新词：马基、个人讯息、SOE、设得兰班船和联络员。
+
+怎么做的：
+
+14. datos\comandante.json。只用“por_nacion”，从不用“por_era”：模组军队属于 segunda_guerra 时代，按时代改会连默认战斗的无线电一起改。每支军队说明每项技能（artilleria、humo、reconocimiento、suministros、refuerzos）改什么：“nombre”、“descripcion”、数字、“arma”（爆炸声用哪把武器：res_plastico_808、res_granatnik_wz36 或 res_canon_tren_blindado）和“sonido”（radio_clandestina_res、mensaje_bbc_res、campanas_rebato_res、clamor_guerrilla_res、perros_patrulla_res、motor_barca……）。“como”说明当技能不再是其默认名称所指时的作用（破坏“作为”炮兵运作）。null 移除技能：游击队员没有烟。
+
+15. datos\clima.json。“estados”中三个新状态（lluvia_bergen、niebla_vercors 和 humo_incendios），各有“como”（听起来像哪种默认状态）、“vista”、“oido”、“barro”、“nombre”和“aviso”。地图在“clima”字段使用。
+
+16. datos\logistica.json。“obras”的“tipos”中两种工事：barricada_res 和 abatida_res。每张地图用“tipos_obra”说明工兵建造哪些。
+
+17. mapas\*.json 名片有“zonas”（没有“x”“y”时是旗帜或村庄的描述；有“x”“y”“radio”和“ambiente”时是新地点）、“secretos”、“aniversario”、“clima”，以及四张地图的“tipos_obra”。
+
+18. operaciones\res_verano_1944.json。行动，含阶段、叙述、抵抗组织为地图B方阶段的“invertir”、“refuerzos”及其“sonido”“arma”和“alfombra”、“final_A”、“final_B”和“bandos”。
+
+19. datos\progresion.json、datos\eventos.json 和 datos\glosario.json。每支军队的军衔、事件（含“id”、双语“nombre”、“fecha”、“mapa”和“multiplicador”）和术语表条目（西英文本）。加入默认内容。
+
+新的西班牙语文本（区域、秘密、技能、天气状态、工事和行动）在 idiomas\en\textos.json 有翻译；术语表和事件本来就用两种语言。本模组不添加新音效或语音：使用自己的和默认的。
+
+1.4.2 起的音乐
+
+本模组现在播放的音乐曲目（以 _flow 结尾的文件）是用 Google Flow Music 根据项目提示词（adjuntos\musica\PROMPTS_MUSICA.md）生成，并用 herramientas\importar_musica.py 处理。按项目内容许可 CC BY-NC-SA 4.0（非商业使用）分发。musica\partituras 的乐谱仍留在这里，作为模组音乐写法的示例，并可用 herramientas\generar_musica.py 重建合成版本。

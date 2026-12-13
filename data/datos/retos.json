@@ -2,9 +2,9 @@
  "_info": "Campo de tiro y retos de oído (Aprender y ayuda, Campo de tiro y retos de oído). Los sonidos son claves de data/sonidos/catalogo.json (se oye el pack elegido). Los textos van por idioma: lo que falte sale en español. «medallas»: la fracción de la puntuación máxima que hace falta para cada medalla. Cada ronda acertada vale «puntos_acierto» más una bonificación de hasta «bonificacion_rapidez» si se contesta en menos de «segundos_rapido».",
  "medallas": {"bronce": 0.5, "plata": 0.75, "oro": 0.92},
  "nombres_medalla": {
-  "bronce": {"es": "bronce", "en": "bronze"},
-  "plata": {"es": "plata", "en": "silver"},
-  "oro": {"es": "oro", "en": "gold"}
+  "bronce": {"es": "bronce", "en": "bronze", "zh": "铜"},
+  "plata": {"es": "plata", "en": "silver", "zh": "银"},
+  "oro": {"es": "oro", "en": "gold", "zh": "金"}
  },
  "puntos_acierto": 100,
  "bonificacion_rapidez": 50,
@@ -12,57 +12,57 @@
  "segundos_lento": 8.0,
  "retos": [
   {"id": "direccion", "tipo": "direccion", "rondas": 10, "distancia_m": 30,
-   "nombre": {"es": "¿De dónde viene el disparo?", "en": "Where is the shot coming from?"},
-   "descripcion": {"es": "Suena un disparo desde una de ocho direcciones. Elige de dónde viene. Con auriculares se distingue delante de detrás.", "en": "A shot rings out from one of eight directions. Choose where it came from. With headphones you can tell front from back."},
+   "nombre": {"es": "¿De dónde viene el disparo?", "en": "Where is the shot coming from?", "zh": "枪声从哪个方向来？"},
+   "descripcion": {"es": "Suena un disparo desde una de ocho direcciones. Elige de dónde viene. Con auriculares se distingue delante de detrás.", "en": "A shot rings out from one of eight directions. Choose where it came from. With headphones you can tell front from back.", "zh": "枪声从八个方向之一响起。选出它来自哪个方向。戴耳机可以分清前后。"},
    "sonidos": ["disparo_fusil", "disparo_subfusil", "disparo_pistola", "disparo_ametralladora", "disparo_carabina"],
    "opciones": [
-    {"id": 0, "es": "delante, a las 12", "en": "ahead, at 12 o'clock"},
-    {"id": 45, "es": "delante a la derecha, a la 1 y media", "en": "ahead and right, at half past 1"},
-    {"id": 90, "es": "a la derecha, a las 3", "en": "right, at 3 o'clock"},
-    {"id": 135, "es": "detrás a la derecha, a las 4 y media", "en": "behind and right, at half past 4"},
-    {"id": 180, "es": "detrás, a las 6", "en": "behind, at 6 o'clock"},
-    {"id": 225, "es": "detrás a la izquierda, a las 7 y media", "en": "behind and left, at half past 7"},
-    {"id": 270, "es": "a la izquierda, a las 9", "en": "left, at 9 o'clock"},
-    {"id": 315, "es": "delante a la izquierda, a las 10 y media", "en": "ahead and left, at half past 10"}
+    {"id": 0, "es": "delante, a las 12", "en": "ahead, at 12 o'clock", "zh": "前方，12 点"},
+    {"id": 45, "es": "delante a la derecha, a la 1 y media", "en": "ahead and right, at half past 1", "zh": "右前方，1 点半"},
+    {"id": 90, "es": "a la derecha, a las 3", "en": "right, at 3 o'clock", "zh": "右方，3 点"},
+    {"id": 135, "es": "detrás a la derecha, a las 4 y media", "en": "behind and right, at half past 4", "zh": "右后方，4 点半"},
+    {"id": 180, "es": "detrás, a las 6", "en": "behind, at 6 o'clock", "zh": "后方，6 点"},
+    {"id": 225, "es": "detrás a la izquierda, a las 7 y media", "en": "behind and left, at half past 7", "zh": "左后方，7 点半"},
+    {"id": 270, "es": "a la izquierda, a las 9", "en": "left, at 9 o'clock", "zh": "左方，9 点"},
+    {"id": 315, "es": "delante a la izquierda, a las 10 y media", "en": "ahead and left, at half past 10", "zh": "左前方，10 点半"}
    ]},
   {"id": "arma", "tipo": "arma", "rondas": 10, "por_ronda": 4, "distancia_m": 12,
-   "nombre": {"es": "¿Qué arma es?", "en": "Which weapon is it?"},
-   "descripcion": {"es": "Suena un arma. Elige cuál es entre cuatro. Aprenderás a saber qué te dispara sin verlo.", "en": "A weapon fires. Pick which one it is out of four. You will learn to tell what is shooting at you without seeing it."},
+   "nombre": {"es": "¿Qué arma es?", "en": "Which weapon is it?", "zh": "这是什么武器？"},
+   "descripcion": {"es": "Suena un arma. Elige cuál es entre cuatro. Aprenderás a saber qué te dispara sin verlo.", "en": "A weapon fires. Pick which one it is out of four. You will learn to tell what is shooting at you without seeing it.", "zh": "一支武器开火。从四个选项中选出它是哪一种。你将学会在看不见的情况下判断是什么在向你射击。"},
    "opciones": [
-    {"id": "fusil", "sonido": "disparo_fusil", "es": "fusil de cerrojo", "en": "bolt-action rifle"},
-    {"id": "semiauto", "sonido": "disparo_garand", "es": "fusil semiautomático", "en": "semi-automatic rifle"},
-    {"id": "subfusil", "sonido": "disparo_subfusil", "es": "subfusil", "en": "submachine gun"},
-    {"id": "ametralladora", "sonido": "disparo_ametralladora", "es": "ametralladora ligera", "en": "light machine gun"},
-    {"id": "pesada", "sonido": "disparo_ametralladora_pesada", "es": "ametralladora pesada", "en": "heavy machine gun"},
-    {"id": "pistola", "sonido": "disparo_pistola", "es": "pistola", "en": "pistol"},
-    {"id": "escopeta", "sonido": "disparo_escopeta", "es": "escopeta", "en": "shotgun"},
-    {"id": "precision", "sonido": "disparo_precision", "es": "fusil de francotirador", "en": "sniper rifle"},
-    {"id": "lanzacohetes", "sonido": "disparo_lanzacohetes", "es": "lanzacohetes o bazuca", "en": "rocket launcher or bazooka"},
-    {"id": "mortero", "sonido": "disparo_mortero", "es": "mortero", "en": "mortar"},
-    {"id": "silenciado", "sonido": "disparo_silenciado", "es": "arma con silenciador", "en": "silenced weapon"}
+    {"id": "fusil", "sonido": "disparo_fusil", "es": "fusil de cerrojo", "en": "bolt-action rifle", "zh": "栓动步枪"},
+    {"id": "semiauto", "sonido": "disparo_garand", "es": "fusil semiautomático", "en": "semi-automatic rifle", "zh": "半自动步枪"},
+    {"id": "subfusil", "sonido": "disparo_subfusil", "es": "subfusil", "en": "submachine gun", "zh": "冲锋枪"},
+    {"id": "ametralladora", "sonido": "disparo_ametralladora", "es": "ametralladora ligera", "en": "light machine gun", "zh": "轻机枪"},
+    {"id": "pesada", "sonido": "disparo_ametralladora_pesada", "es": "ametralladora pesada", "en": "heavy machine gun", "zh": "重机枪"},
+    {"id": "pistola", "sonido": "disparo_pistola", "es": "pistola", "en": "pistol", "zh": "手枪"},
+    {"id": "escopeta", "sonido": "disparo_escopeta", "es": "escopeta", "en": "shotgun", "zh": "霰弹枪"},
+    {"id": "precision", "sonido": "disparo_precision", "es": "fusil de francotirador", "en": "sniper rifle", "zh": "狙击步枪"},
+    {"id": "lanzacohetes", "sonido": "disparo_lanzacohetes", "es": "lanzacohetes o bazuca", "en": "rocket launcher or bazooka", "zh": "火箭筒或巴祖卡"},
+    {"id": "mortero", "sonido": "disparo_mortero", "es": "mortero", "en": "mortar", "zh": "迫击炮"},
+    {"id": "silenciado", "sonido": "disparo_silenciado", "es": "arma con silenciador", "en": "silenced weapon", "zh": "带消音器的武器"}
    ]},
   {"id": "distancia", "tipo": "distancia", "rondas": 10,
-   "nombre": {"es": "¿A qué distancia?", "en": "How far away?"},
-   "descripcion": {"es": "Suena un disparo delante de ti. Di si está cerca, a media distancia, lejos o muy lejos. Lo lejano suena más flojo, más apagado y con más eco.", "en": "A shot rings out ahead of you. Say whether it is close, medium range, far or very far. Distant sounds are quieter, duller and more echoing."},
+   "nombre": {"es": "¿A qué distancia?", "en": "How far away?", "zh": "距离有多远？"},
+   "descripcion": {"es": "Suena un disparo delante de ti. Di si está cerca, a media distancia, lejos o muy lejos. Lo lejano suena más flojo, más apagado y con más eco.", "en": "A shot rings out ahead of you. Say whether it is close, medium range, far or very far. Distant sounds are quieter, duller and more echoing.", "zh": "你前方传来一声枪响。判断它是近、中距离、远还是非常远。越远的声音越轻、越闷，回声也越多。"},
    "sonidos": ["disparo_fusil", "disparo_subfusil", "disparo_ametralladora"],
    "opciones": [
-    {"id": "cerca", "metros": [5, 15], "es": "cerca, menos de 20 metros", "en": "close, under 20 metres"},
-    {"id": "media", "metros": [40, 70], "es": "a media distancia, unos 50 metros", "en": "medium range, about 50 metres"},
-    {"id": "lejos", "metros": [130, 200], "es": "lejos, más de 100 metros", "en": "far, over 100 metres"},
-    {"id": "muy_lejos", "metros": [350, 600], "sonido": "disparo_lejano", "es": "muy lejos, varios cientos de metros", "en": "very far, several hundred metres"}
+    {"id": "cerca", "metros": [5, 15], "es": "cerca, menos de 20 metros", "en": "close, under 20 metres", "zh": "近，不到 20 米"},
+    {"id": "media", "metros": [40, 70], "es": "a media distancia, unos 50 metros", "en": "medium range, about 50 metres", "zh": "中距离，约 50 米"},
+    {"id": "lejos", "metros": [130, 200], "es": "lejos, más de 100 metros", "en": "far, over 100 metres", "zh": "远，超过 100 米"},
+    {"id": "muy_lejos", "metros": [350, 600], "sonido": "disparo_lejano", "es": "muy lejos, varios cientos de metros", "en": "very far, several hundred metres", "zh": "非常远，数百米"}
    ]},
   {"id": "vehiculo", "tipo": "vehiculo", "rondas": 8, "por_ronda": 4, "desde_m": 140, "hasta_m": 20, "segundos": 4.5,
-   "nombre": {"es": "¿Qué vehículo se acerca?", "en": "Which vehicle is approaching?"},
-   "descripcion": {"es": "Un vehículo se acerca desde algún lado. Elige cuál es entre cuatro.", "en": "A vehicle approaches from somewhere. Pick which one it is out of four."},
+   "nombre": {"es": "¿Qué vehículo se acerca?", "en": "Which vehicle is approaching?", "zh": "什么载具正在靠近？"},
+   "descripcion": {"es": "Un vehículo se acerca desde algún lado. Elige cuál es entre cuatro.", "en": "A vehicle approaches from somewhere. Pick which one it is out of four.", "zh": "一辆载具从某个方向驶来。从四个选项中选出它是哪一种。"},
    "opciones": [
-    {"id": "jeep", "sonido": "motor_jeep", "es": "jeep o coche ligero", "en": "jeep or light car"},
-    {"id": "camion", "sonido": "motor_camion", "es": "camión", "en": "truck"},
-    {"id": "blindado", "sonido": "motor_blindado", "es": "transporte blindado", "en": "armoured carrier"},
-    {"id": "tanque", "sonido": "motor_tanque", "es": "tanque", "en": "tank"},
-    {"id": "caza", "sonido": "motor_caza", "es": "avión de caza", "en": "fighter plane"},
-    {"id": "bombardero", "sonido": "motor_bombardero", "es": "bombardero", "en": "bomber"},
-    {"id": "helicoptero", "sonido": "motor_helicoptero", "es": "helicóptero", "en": "helicopter"},
-    {"id": "lancha", "sonido": "motor_lancha", "es": "lancha", "en": "boat"}
+    {"id": "jeep", "sonido": "motor_jeep", "es": "jeep o coche ligero", "en": "jeep or light car", "zh": "吉普或轻型汽车"},
+    {"id": "camion", "sonido": "motor_camion", "es": "camión", "en": "truck", "zh": "卡车"},
+    {"id": "blindado", "sonido": "motor_blindado", "es": "transporte blindado", "en": "armoured carrier", "zh": "装甲运输车"},
+    {"id": "tanque", "sonido": "motor_tanque", "es": "tanque", "en": "tank", "zh": "坦克"},
+    {"id": "caza", "sonido": "motor_caza", "es": "avión de caza", "en": "fighter plane", "zh": "战斗机"},
+    {"id": "bombardero", "sonido": "motor_bombardero", "es": "bombardero", "en": "bomber", "zh": "轰炸机"},
+    {"id": "helicoptero", "sonido": "motor_helicoptero", "es": "helicóptero", "en": "helicopter", "zh": "直升机"},
+    {"id": "lancha", "sonido": "motor_lancha", "es": "lancha", "en": "boat", "zh": "艇"}
    ]}
  ],
  "campo_tiro": {
@@ -74,14 +74,14 @@
   "puntos_blanco": 100,
   "niveles": [
    {"id": "recluta", "blancos": 10, "margen_grados": 12, "distancia_m": [12, 30], "tiempo_max_s": 0, "movil": false,
-    "nombre": {"es": "Campo de tiro: recluta", "en": "Shooting range: recruit"},
-    "descripcion": {"es": "Diez blancos quietos que suenan desde su sitio. Gira con las flechas izquierda y derecha hasta tenerlo delante y dispara con Espacio o Intro. Sin límite de tiempo y con un margen amplio.", "en": "Ten still targets that sound from where they are. Turn with the left and right arrows until it is in front of you and fire with Space or Enter. No time limit and a wide margin."}},
+    "nombre": {"es": "Campo de tiro: recluta", "en": "Shooting range: recruit", "zh": "靶场：新兵"},
+    "descripcion": {"es": "Diez blancos quietos que suenan desde su sitio. Gira con las flechas izquierda y derecha hasta tenerlo delante y dispara con Espacio o Intro. Sin límite de tiempo y con un margen amplio.", "en": "Ten still targets that sound from where they are. Turn with the left and right arrows until it is in front of you and fire with Space or Enter. No time limit and a wide margin.", "zh": "十个静止靶，从各自的位置发出声音。用左右方向键转身，直到靶子正对前方，按空格或回车射击。没有时间限制，判定范围也很宽。"}},
    {"id": "veterano", "blancos": 10, "margen_grados": 6, "distancia_m": [20, 50], "tiempo_max_s": 10, "movil": false,
-    "nombre": {"es": "Campo de tiro: veterano", "en": "Shooting range: veteran"},
-    "descripcion": {"es": "Diez blancos más lejanos, con menos margen. Cada blanco se va a los diez segundos.", "en": "Ten more distant targets with a narrower margin. Each target leaves after ten seconds."}},
+    "nombre": {"es": "Campo de tiro: veterano", "en": "Shooting range: veteran", "zh": "靶场：老兵"},
+    "descripcion": {"es": "Diez blancos más lejanos, con menos margen. Cada blanco se va a los diez segundos.", "en": "Ten more distant targets with a narrower margin. Each target leaves after ten seconds.", "zh": "十个更远的靶子，判定范围更小。每个靶子只停留十秒。"}},
    {"id": "elite", "blancos": 12, "margen_grados": 4, "distancia_m": [25, 60], "tiempo_max_s": 8, "movil": true, "velocidad_grados_s": 9,
-    "nombre": {"es": "Campo de tiro: élite", "en": "Shooting range: elite"},
-    "descripcion": {"es": "Doce blancos que se mueven de lado, con poco margen y ocho segundos para cada uno.", "en": "Twelve targets that move sideways, with little margin and eight seconds each."}}
+    "nombre": {"es": "Campo de tiro: élite", "en": "Shooting range: elite", "zh": "靶场：精英"},
+    "descripcion": {"es": "Doce blancos que se mueven de lado, con poco margen y ocho segundos para cada uno.", "en": "Twelve targets that move sideways, with little margin and eight seconds each.", "zh": "十二个横向移动的靶子，判定范围很小，每个只有八秒。"}}
   ]
  }
 }

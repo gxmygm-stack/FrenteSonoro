@@ -1,25 +1,27 @@
 {
- "_info": "Eventos del mod (1.4.0): se añaden a los de serie por «id».",
- "eventos": [
-  {
-   "id": "inv_talvisota",
-   "nombre": {
-    "es": "Aniversario del comienzo de la Guerra de Invierno",
-    "en": "Start of the Winter War anniversary"
-   },
-   "fecha": "11-30",
-   "mapa": "guerra_de_invierno_kollaa",
-   "multiplicador": 1.5
-  },
-  {
-   "id": "inv_paz",
-   "nombre": {
-    "es": "Aniversario de la paz de Moscú",
-    "en": "Moscow Peace anniversary"
-   },
-   "fecha": "03-13",
-   "mapa": "guerra_de_invierno_summa",
-   "multiplicador": 1.5
-  }
- ]
+  "_info": "Eventos del mod (1.4.0): se añaden a los de serie por «id».",
+  "eventos": [
+    {
+      "id": "inv_talvisota",
+      "nombre": {
+        "es": "Aniversario del comienzo de la Guerra de Invierno",
+        "en": "Start of the Winter War anniversary",
+        "zh": "冬季战争爆发纪念日"
+      },
+      "fecha": "11-30",
+      "mapa": "guerra_de_invierno_kollaa",
+      "multiplicador": 1.5
+    },
+    {
+      "id": "inv_paz",
+      "nombre": {
+        "es": "Aniversario de la paz de Moscú",
+        "en": "Moscow Peace anniversary",
+        "zh": "莫斯科和约纪念日"
+      },
+      "fecha": "03-13",
+      "mapa": "guerra_de_invierno_summa",
+      "multiplicador": 1.5
+    }
+  ]
 }

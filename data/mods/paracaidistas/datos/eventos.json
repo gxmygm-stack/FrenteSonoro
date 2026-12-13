@@ -1,25 +1,27 @@
 {
- "_info": "Eventos del mod Paracaidistas (1.4.0): se añaden a los de serie por «id».",
- "eventos": [
-  {
-   "id": "par_pegaso",
-   "nombre": {
-    "es": "Aniversario del puente Pegasus",
-    "en": "Pegasus Bridge anniversary"
-   },
-   "fecha": "06-06",
-   "mapa": "paracaidistas_pegaso",
-   "multiplicador": 1.5
-  },
-  {
-   "id": "par_market_garden",
-   "nombre": {
-    "es": "Aniversario de Market Garden",
-    "en": "Market Garden anniversary"
-   },
-   "fecha": "09-17",
-   "mapa": "paracaidistas_nimega",
-   "multiplicador": 1.5
-  }
- ]
+  "_info": "Eventos del mod Paracaidistas (1.4.0): se añaden a los de serie por «id».",
+  "eventos": [
+    {
+      "id": "par_pegaso",
+      "nombre": {
+        "es": "Aniversario del puente Pegasus",
+        "en": "Pegasus Bridge anniversary",
+        "zh": "飞马桥纪念日"
+      },
+      "fecha": "06-06",
+      "mapa": "paracaidistas_pegaso",
+      "multiplicador": 1.5
+    },
+    {
+      "id": "par_market_garden",
+      "nombre": {
+        "es": "Aniversario de Market Garden",
+        "en": "Market Garden anniversary",
+        "zh": "市场花园行动纪念日"
+      },
+      "fecha": "09-17",
+      "mapa": "paracaidistas_nimega",
+      "multiplicador": 1.5
+    }
+  ]
 }

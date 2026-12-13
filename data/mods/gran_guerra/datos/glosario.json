@@ -1,83 +1,113 @@
 {
- "_info": "Términos de la Gran Guerra (1.4.0): se añaden al glosario militar del juego (Aprender y ayuda).",
- "terminos": [
-  {
-   "id": "gg_tierra_de_nadie",
-   "es": {
-    "termino": "Tierra de nadie",
-    "definicion": "El terreno entre las trincheras de los dos bandos, lleno de cráteres, alambradas y muertos. Cruzarlo de día era casi imposible.",
-    "ejemplo": "En Verdún, la tierra de nadie entre Fleury y Thiaumont medía a veces menos de cien metros."
-   },
-   "en": {
-    "term": "No man's land",
-    "definition": "The ground between the two sides' trenches, full of craters, barbed wire and the dead. Crossing it by day was almost impossible.",
-    "example": "At Verdun, no man's land between Fleury and Thiaumont was sometimes less than a hundred metres wide."
-   }
-  },
-  {
-   "id": "gg_barrera_movil",
-   "es": {
-    "termino": "Barrera móvil",
-    "definicion": "Una cortina de obuses que avanza a paso de hombre delante de la infantería, para que el enemigo no salga de sus refugios hasta que los atacantes están encima.",
-    "ejemplo": "Los canadienses avanzaron en Passchendaele pegados a la barrera móvil, a unos cincuenta metros de las explosiones."
-   },
-   "en": {
-    "term": "Creeping barrage",
-    "definition": "A curtain of shellfire that moves forward at walking pace in front of the infantry, so the enemy stays in their dugouts until the attackers are on top of them.",
-    "example": "At Passchendaele the Canadians advanced close behind the creeping barrage, about fifty metres from the explosions."
-   }
-  },
-  {
-   "id": "gg_trinchera_comunicacion",
-   "es": {
-    "termino": "Trinchera de comunicación",
-    "definicion": "Una trinchera que va de atrás hacia la primera línea: por ella suben los relevos, la munición y la comida, y bajan los heridos.",
-    "ejemplo": "En el juego, la columna de porteadores del comandante llega por la trinchera de comunicación."
-   },
-   "en": {
-    "term": "Communication trench",
-    "definition": "A trench running from the rear to the front line: reliefs, ammunition and food come up it, and the wounded go down it.",
-    "example": "In the game, the commander's carrying party arrives through the communication trench."
-   }
-  },
-  {
-   "id": "gg_incursion",
-   "es": {
-    "termino": "Incursión de trinchera",
-    "definicion": "Un ataque nocturno de pocos hombres a la trinchera enemiga para coger prisioneros, documentos o destruir una ametralladora, y volver antes del alba.",
-    "ejemplo": "Los británicos hacían incursiones casi todas las noches con porras, cuchillos y granadas Mills."
-   },
-   "en": {
-    "term": "Trench raid",
-    "definition": "A night attack by a few men on the enemy trench to take prisoners, papers or destroy a machine gun, and get back before dawn.",
-    "example": "The British raided almost every night with clubs, knives and Mills bombs."
-   }
-  },
-  {
-   "id": "gg_tropas_asalto",
-   "es": {
-    "termino": "Tropas de asalto",
-    "definicion": "Los Stoßtruppen alemanes: pequeños grupos que se infiltran por los huecos de la línea enemiga con granadas, subfusiles y lanzallamas, sin esperar al resto.",
-    "ejemplo": "En la primavera de 1918, las tropas de asalto rompieron frentes que llevaban años quietos."
-   },
-   "en": {
-    "term": "Stormtroopers",
-    "definition": "The German Stoßtruppen: small groups that infiltrate through gaps in the enemy line with grenades, submachine guns and flamethrowers, without waiting for the rest.",
-    "example": "In the spring of 1918 the stormtroopers broke fronts that had not moved for years."
-   }
-  },
-  {
-   "id": "gg_pasarela",
-   "es": {
-    "termino": "Pasarela de tablas",
-    "definicion": "Tablas clavadas en escalera que se ponían sobre el barro del fondo de la trinchera o en la tierra de nadie para no hundirse.",
-    "ejemplo": "En Passchendaele, salirse de la pasarela de noche podía significar ahogarse en un cráter."
-   },
-   "en": {
-    "term": "Duckboard",
-    "definition": "Slatted boards laid over the mud at the bottom of a trench or across no man's land so as not to sink.",
-    "example": "At Passchendaele, stepping off the duckboards at night could mean drowning in a shell hole."
-   }
-  }
- ]
+  "_info": "Términos de la Gran Guerra (1.4.0): se añaden al glosario militar del juego (Aprender y ayuda).",
+  "terminos": [
+    {
+      "id": "gg_tierra_de_nadie",
+      "es": {
+        "termino": "Tierra de nadie",
+        "definicion": "El terreno entre las trincheras de los dos bandos, lleno de cráteres, alambradas y muertos. Cruzarlo de día era casi imposible.",
+        "ejemplo": "En Verdún, la tierra de nadie entre Fleury y Thiaumont medía a veces menos de cien metros."
+      },
+      "en": {
+        "term": "No man's land",
+        "definition": "The ground between the two sides' trenches, full of craters, barbed wire and the dead. Crossing it by day was almost impossible.",
+        "example": "At Verdun, no man's land between Fleury and Thiaumont was sometimes less than a hundred metres wide."
+      },
+      "zh": {
+        "termino": "无人区",
+        "definicion": "双方战壕之间的地带，布满弹坑、铁丝网和尸体。白天几乎无法穿越。",
+        "ejemplo": "在凡尔登，弗勒里和蒂奥蒙之间的无人区有时不到一百米宽。"
+      }
+    },
+    {
+      "id": "gg_barrera_movil",
+      "es": {
+        "termino": "Barrera móvil",
+        "definicion": "Una cortina de obuses que avanza a paso de hombre delante de la infantería, para que el enemigo no salga de sus refugios hasta que los atacantes están encima.",
+        "ejemplo": "Los canadienses avanzaron en Passchendaele pegados a la barrera móvil, a unos cincuenta metros de las explosiones."
+      },
+      "en": {
+        "term": "Creeping barrage",
+        "definition": "A curtain of shellfire that moves forward at walking pace in front of the infantry, so the enemy stays in their dugouts until the attackers are on top of them.",
+        "example": "At Passchendaele the Canadians advanced close behind the creeping barrage, about fifty metres from the explosions."
+      },
+      "zh": {
+        "termino": "移动弹幕",
+        "definicion": "在步兵前方以步行速度推进的炮弹幕，使敌人在攻击者逼近前不敢离开掩体。",
+        "ejemplo": "在帕斯尚尔，加拿大人紧跟在移动弹幕后方约五十米处推进。"
+      }
+    },
+    {
+      "id": "gg_trinchera_comunicacion",
+      "es": {
+        "termino": "Trinchera de comunicación",
+        "definicion": "Una trinchera que va de atrás hacia la primera línea: por ella suben los relevos, la munición y la comida, y bajan los heridos.",
+        "ejemplo": "En el juego, la columna de porteadores del comandante llega por la trinchera de comunicación."
+      },
+      "en": {
+        "term": "Communication trench",
+        "definition": "A trench running from the rear to the front line: reliefs, ammunition and food come up it, and the wounded go down it.",
+        "example": "In the game, the commander's carrying party arrives through the communication trench."
+      },
+      "zh": {
+        "termino": "交通壕",
+        "definicion": "从后方通往前线的战壕：轮换部队、弹药和食物由此上行，伤员由此下行。",
+        "ejemplo": "游戏里，指挥官的搬运队经交通壕到达。"
+      }
+    },
+    {
+      "id": "gg_incursion",
+      "es": {
+        "termino": "Incursión de trinchera",
+        "definicion": "Un ataque nocturno de pocos hombres a la trinchera enemiga para coger prisioneros, documentos o destruir una ametralladora, y volver antes del alba.",
+        "ejemplo": "Los británicos hacían incursiones casi todas las noches con porras, cuchillos y granadas Mills."
+      },
+      "en": {
+        "term": "Trench raid",
+        "definition": "A night attack by a few men on the enemy trench to take prisoners, papers or destroy a machine gun, and get back before dawn.",
+        "example": "The British raided almost every night with clubs, knives and Mills bombs."
+      },
+      "zh": {
+        "termino": "战壕突袭",
+        "definicion": "少数人夜间袭击敌方战壕，抓俘虏、取文件或摧毁机枪，并在天亮前返回。",
+        "ejemplo": "英国人几乎每晚都用木棍、刀和米尔斯炸弹发动突袭。"
+      }
+    },
+    {
+      "id": "gg_tropas_asalto",
+      "es": {
+        "termino": "Tropas de asalto",
+        "definicion": "Los Stoßtruppen alemanes: pequeños grupos que se infiltran por los huecos de la línea enemiga con granadas, subfusiles y lanzallamas, sin esperar al resto.",
+        "ejemplo": "En la primavera de 1918, las tropas de asalto rompieron frentes que llevaban años quietos."
+      },
+      "en": {
+        "term": "Stormtroopers",
+        "definition": "The German Stoßtruppen: small groups that infiltrate through gaps in the enemy line with grenades, submachine guns and flamethrowers, without waiting for the rest.",
+        "example": "In the spring of 1918 the stormtroopers broke fronts that had not moved for years."
+      },
+      "zh": {
+        "termino": "突击部队",
+        "definicion": "德国Stoßtruppen：小组携带手榴弹、冲锋枪和火焰喷射器，从敌军防线缺口渗透，不等主力。",
+        "ejemplo": "1918年春，突击部队突破了多年不动的战线。"
+      }
+    },
+    {
+      "id": "gg_pasarela",
+      "es": {
+        "termino": "Pasarela de tablas",
+        "definicion": "Tablas clavadas en escalera que se ponían sobre el barro del fondo de la trinchera o en la tierra de nadie para no hundirse.",
+        "ejemplo": "En Passchendaele, salirse de la pasarela de noche podía significar ahogarse en un cráter."
+      },
+      "en": {
+        "term": "Duckboard",
+        "definition": "Slatted boards laid over the mud at the bottom of a trench or across no man's land so as not to sink.",
+        "example": "At Passchendaele, stepping off the duckboards at night could mean drowning in a shell hole."
+      },
+      "zh": {
+        "termino": "木板道",
+        "definicion": "钉成梯状的木板铺在战壕底部或无人区的泥上，以免人陷下去。",
+        "ejemplo": "在帕斯尚尔，夜里走出木板道可能意味着淹死在弹坑里。"
+      }
+    }
+  ]
 }

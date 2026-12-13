@@ -4,72 +4,86 @@
   "ac_mando_inicio_liga": {
    "grupo": "mando",
    "es": "Aquí la Capitanía de Puerto Salmuera. Todas las lanchas al agua: defendemos nuestras islas.",
-   "en": "This is the Harbour Office of Puerto Salmuera. All boats in the water: we are defending our islands."
+   "en": "This is the Harbour Office of Puerto Salmuera. All boats in the water: we are defending our islands.",
+   "zh": "这里是萨尔穆埃拉港警备队。所有小艇下水：保卫我们的岛屿。"
   },
   "ac_mando_inicio_korvan": {
    "grupo": "mando",
    "es": "Legionarios: el Protectorado ha hablado. Avanzad en orden y sin prisa.",
-   "en": "Legionaries: the Protectorate has spoken. Advance in good order and without haste."
+   "en": "Legionaries: the Protectorate has spoken. Advance in good order and without haste.",
+   "zh": "军团士兵们：摄政议会已经发话。按队形前进，不慌不忙。"
   },
   "ac_mando_dirigible": {
    "grupo": "mando",
    "es": "Atención: dirigible enemigo sobre el puerto. Todos a cubierto.",
-   "en": "Attention: enemy airship over the harbour. Everyone take cover."
+   "en": "Attention: enemy airship over the harbour. Everyone take cover.",
+   "zh": "注意：敌方飞艇出现在港口上空。全体隐蔽。"
   },
   "ac_mando_victoria_liga": {
    "grupo": "mando",
    "es": "Las campanas de Salmuera vuelven a sonar. Buen trabajo, marineros.",
-   "en": "The bells of Salmuera ring again. Good work, sailors."
+   "en": "The bells of Salmuera ring again. Good work, sailors.",
+   "zh": "萨尔穆埃拉的钟声再次响起。干得好，水兵们。"
   },
   "ac_mando_derrota_liga": {
    "grupo": "mando",
    "es": "Retirada a las lanchas. Las islas no se pierden mientras quede un barco.",
-   "en": "Fall back to the boats. The islands are not lost while one ship remains."
+   "en": "Fall back to the boats. The islands are not lost while one ship remains.",
+   "zh": "撤回小艇。只要还有一艘船，岛屿就不会丢。"
   },
   "ac_radio_campana": {
    "grupo": "radio",
    "es": "Tres toques de campana: nos lanzamos al asalto.",
-   "en": "Three strokes of the bell: we are going in."
+   "en": "Three strokes of the bell: we are going in.",
+   "zh": "三声钟响：我们发起突击。"
   },
   "ac_radio_niebla": {
    "grupo": "radio",
    "es": "Sube la niebla. Que nadie dispare sin ver a quién.",
-   "en": "The fog is rising. Nobody fires without seeing who at."
+   "en": "The fog is rising. Nobody fires without seeing who at.",
+   "zh": "雾越来越浓。看不见目标谁都不许开枪。"
   },
   "ac_radio_hidrogeno": {
    "grupo": "radio",
    "es": "¡Le hemos dado al hidrógeno! ¡El dirigible arde!",
-   "en": "We've hit the hydrogen! The airship is burning!"
+   "en": "We've hit the hydrogen! The airship is burning!",
+   "zh": "我们打中氢气舱了！飞艇起火了！"
   },
   "ac_radio_lanchas": {
    "grupo": "radio",
    "es": "Espadartes a la boca del puerto, a toda máquina.",
-   "en": "Swordfish boats to the harbour mouth, full speed."
+   "en": "Swordfish boats to the harbour mouth, full speed.",
+   "zh": "鱼叉艇到港口入口，全速前进。"
   },
   "ac_radio_albatros": {
    "grupo": "radio",
    "es": "Albatros en el aire. Silbato preparado para picar.",
-   "en": "Albatross airborne. Whistle ready for the dive."
+   "en": "Albatross airborne. Whistle ready for the dive.",
+   "zh": "信天翁升空。俯冲哨已备好。"
   },
   "ac_radio_bastion": {
    "grupo": "radio",
    "es": "¡Un Bastión en el muelle! ¡Traed el lanzaarpones!",
-   "en": "A Bastion on the quay! Bring up the harpoon gun!"
+   "en": "A Bastion on the quay! Bring up the harpoon gun!",
+   "zh": "码头上来了一台“堡垒”！把鱼叉发射器拿来！"
   },
   "ac_radio_geiser": {
    "grupo": "radio",
    "es": "Cuidado con los géiseres: el suelo quema.",
-   "en": "Watch the geysers: the ground is scalding."
+   "en": "Watch the geysers: the ground is scalding.",
+   "zh": "小心间歇泉：地面烫人。"
   },
   "ac_radio_prisionero": {
    "grupo": "radio",
    "es": "Tenemos un prisionero korvano. Que nadie le ponga la mano encima.",
-   "en": "We have a Korvan prisoner. Nobody lays a hand on him."
+   "en": "We have a Korvan prisoner. Nobody lays a hand on him.",
+   "zh": "我们抓到一个科尔万俘虏。谁都不许动他。"
   },
   "ac_radio_korvan_artilleria": {
    "grupo": "radio",
    "es": "Martillo, aquí Legión Tres: fuego sobre la playa, cuadrícula siete.",
-   "en": "Hammer, this is Legion Three: fire on the beach, grid seven."
+   "en": "Hammer, this is Legion Three: fire on the beach, grid seven.",
+   "zh": "“铁锤”，这里是第三军团：向海滩开火，七号网格。"
   }
  }
 }

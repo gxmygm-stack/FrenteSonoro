@@ -20,17 +20,17 @@
   "francia_indochina": ["Soldat", "Caporal", "Caporal-chef", "Sergent", "Sergent-chef", "Sous-lieutenant", "Lieutenant", "Capitaine", "Commandant"]
  },
  "insignias": [
-  {"id": "bautismo", "nombre": {"es": "Bautismo de fuego", "en": "Baptism of fire"}, "contador": "partidas", "minimo": 1},
-  {"id": "veterano", "nombre": {"es": "Veterano", "en": "Veteran"}, "contador": "partidas", "minimo": 50},
-  {"id": "sanitario", "nombre": {"es": "Cruz del sanitario", "en": "Medic's cross"}, "contador": "curas", "minimo": 50},
-  {"id": "angel", "nombre": {"es": "Ángel del frente", "en": "Angel of the front"}, "contador": "arrastres", "minimo": 20},
-  {"id": "mecanico", "nombre": {"es": "Llave de oro", "en": "Golden wrench"}, "contador": "reparaciones", "minimo": 50},
-  {"id": "intendente", "nombre": {"es": "Intendente", "en": "Quartermaster"}, "contador": "abastecimientos", "minimo": 50},
-  {"id": "banderas", "nombre": {"es": "Portaestandarte", "en": "Standard bearer"}, "contador": "capturas", "minimo": 25},
-  {"id": "tirador", "nombre": {"es": "Tirador de élite", "en": "Marksman"}, "contador": "bajas", "minimo": 100},
-  {"id": "campeon", "nombre": {"es": "Campeón de la ronda", "en": "Round champion"}, "contador": "campeonatos", "minimo": 1},
-  {"id": "cazador", "nombre": {"es": "Cazacampeones", "en": "Champion hunter"}, "contador": "campeones_abatidos", "minimo": 5},
-  {"id": "racha", "nombre": {"es": "Imparable", "en": "Unstoppable"}, "contador": "mejor_racha", "minimo": 10}
+  {"id": "bautismo", "nombre": {"es": "Bautismo de fuego", "en": "Baptism of fire", "zh": "战火洗礼"}, "contador": "partidas", "minimo": 1},
+  {"id": "veterano", "nombre": {"es": "Veterano", "en": "Veteran", "zh": "老兵"}, "contador": "partidas", "minimo": 50},
+  {"id": "sanitario", "nombre": {"es": "Cruz del sanitario", "en": "Medic's cross", "zh": "军医十字勋章"}, "contador": "curas", "minimo": 50},
+  {"id": "angel", "nombre": {"es": "Ángel del frente", "en": "Angel of the front", "zh": "前线天使"}, "contador": "arrastres", "minimo": 20},
+  {"id": "mecanico", "nombre": {"es": "Llave de oro", "en": "Golden wrench", "zh": "金扳手"}, "contador": "reparaciones", "minimo": 50},
+  {"id": "intendente", "nombre": {"es": "Intendente", "en": "Quartermaster", "zh": "军需官"}, "contador": "abastecimientos", "minimo": 50},
+  {"id": "banderas", "nombre": {"es": "Portaestandarte", "en": "Standard bearer", "zh": "掌旗手"}, "contador": "capturas", "minimo": 25},
+  {"id": "tirador", "nombre": {"es": "Tirador de élite", "en": "Marksman", "zh": "精英射手"}, "contador": "bajas", "minimo": 100},
+  {"id": "campeon", "nombre": {"es": "Campeón de la ronda", "en": "Round champion", "zh": "本轮冠军"}, "contador": "campeonatos", "minimo": 1},
+  {"id": "cazador", "nombre": {"es": "Cazacampeones", "en": "Champion hunter", "zh": "冠军猎手"}, "contador": "campeones_abatidos", "minimo": 5},
+  {"id": "racha", "nombre": {"es": "Imparable", "en": "Unstoppable", "zh": "势不可挡"}, "contador": "mejor_racha", "minimo": 10}
  ],
  "variantes": {
   "m1_garand": [{"id": "garand_springfield", "nombre": "M1 Garand Springfield de 1942", "rango": 2}, {"id": "garand_winchester", "nombre": "M1 Garand Winchester", "rango": 4}],

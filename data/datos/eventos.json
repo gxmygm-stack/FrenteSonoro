@@ -22,7 +22,7 @@
    "nombre": {
     "es": "Fin de semana de puntos dobles",
     "en": "Double points weekend"
-   },
+   , "zh": "双倍积分周末"},
    "dias_semana": [
     5,
     6
@@ -34,7 +34,7 @@
    "nombre": {
     "es": "Aniversario del Día D: Omaha",
     "en": "D-Day anniversary: Omaha"
-   },
+   , "zh": "D 日纪念日：奥马哈"},
    "fecha": "06-06",
    "mapa": "h_omaha",
    "multiplicador": 1.5
@@ -44,7 +44,7 @@
    "nombre": {
     "es": "Aniversario de Stalingrado",
     "en": "Stalingrad anniversary"
-   },
+   , "zh": "斯大林格勒纪念日"},
    "fecha": "02-02",
    "mapa": "h_stalingrado",
    "multiplicador": 1.5
@@ -54,7 +54,7 @@
    "nombre": {
     "es": "Aniversario de Iwo Jima",
     "en": "Iwo Jima anniversary"
-   },
+   , "zh": "硫磺岛纪念日"},
    "fecha": "02-19",
    "mapa": "h_iwo_jima",
    "multiplicador": 1.5
@@ -64,7 +64,7 @@
    "nombre": {
     "es": "Aniversario de la ofensiva del Tet",
     "en": "Tet Offensive anniversary"
-   },
+   , "zh": "新春攻势纪念日"},
    "fecha": "01-30",
    "mapa": "v_saigon_tet",
    "multiplicador": 1.5
@@ -74,7 +74,7 @@
    "nombre": {
     "es": "Aniversario de Bastogne",
     "en": "Bastogne anniversary"
-   },
+   , "zh": "巴斯托涅纪念日"},
    "fecha": "12-16",
    "mapa": "h_bastogne",
    "multiplicador": 1.5
@@ -84,7 +84,7 @@
    "nombre": {
     "es": "Aniversario de Pearl Harbor",
     "en": "Pearl Harbor anniversary"
-   },
+   , "zh": "珍珠港纪念日"},
    "fecha": "12-07",
    "mapa": "h_pearl_harbor",
    "multiplicador": 1.5
@@ -94,7 +94,7 @@
    "nombre": {
     "es": "Aniversario de Khe Sanh",
     "en": "Khe Sanh anniversary"
-   },
+   , "zh": "溪山纪念日"},
    "fecha": "01-21",
    "mapa": "v_khe_sanh",
    "multiplicador": 1.5

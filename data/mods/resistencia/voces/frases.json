@@ -4,57 +4,68 @@
   "res_radio_mensaje": {
    "grupo": "radio",
    "es": "Mensaje personal: los dados están sobre la mesa. Repito: los dados están sobre la mesa.",
-   "en": "Personal message: the dice are on the table. I repeat: the dice are on the table."
+   "en": "Personal message: the dice are on the table. I repeat: the dice are on the table.",
+   "zh": "个人讯息：骰子已经放在桌上。重复：骰子已经放在桌上。"
   },
   "res_radio_lanzamiento": {
    "grupo": "radio",
    "es": "Esta noche hay lanzamiento. Encended las luces del campo.",
-   "en": "There's a drop tonight. Light the field."
+   "en": "There's a drop tonight. Light the field.",
+   "zh": "今晚有空投。把场地的灯点亮。"
   },
   "res_radio_alcantarillas": {
    "grupo": "radio",
    "es": "Las alcantarillas están abiertas. Los heridos, primero.",
-   "en": "The sewers are open. Wounded first."
+   "en": "The sewers are open. Wounded first.",
+   "zh": "下水道已经打开。伤员先走。"
   },
   "res_orden_dispersarse": {
    "grupo": "orden",
    "es": "¡Dispersaos! Nos vemos en el punto de reunión.",
-   "en": "Scatter! Meet at the rally point."
+   "en": "Scatter! Meet at the rally point.",
+   "zh": "散开！集结点见。"
   },
   "res_orden_silencio": {
    "grupo": "orden",
    "es": "Despacio y sin luz. Las patrullas llevan perros.",
-   "en": "Slowly, no lights. The patrols have dogs."
+   "en": "Slowly, no lights. The patrols have dogs.",
+   "zh": "慢一点，别开灯。巡逻队带着狗。"
   },
   "res_orden_emboscada": {
    "grupo": "orden",
    "es": "Dejad pasar el primer vehículo. Fuego a mi señal.",
-   "en": "Let the first vehicle pass. Fire on my signal."
+   "en": "Let the first vehicle pass. Fire on my signal.",
+   "zh": "放第一辆车过去。听我信号开火。"
   },
   "res_grito_carga_puesta": {
    "grupo": "grito",
    "es": "¡Carga puesta! ¡Apartaos de la vía!",
-   "en": "Charge set! Get clear of the track!"
+   "en": "Charge set! Get clear of the track!",
+   "zh": "炸药放好了！离开铁轨！"
   },
   "res_grito_patrulla": {
    "grupo": "grito",
    "es": "¡Patrulla en la calle! ¡Al sótano!",
-   "en": "Patrol in the street! Into the cellar!"
+   "en": "Patrol in the street! Into the cellar!",
+   "zh": "街上有巡逻队！进地下室！"
   },
   "res_grito_retirada": {
    "grupo": "grito",
    "es": "¡Hecho! ¡Al bosque, ya!",
-   "en": "Done! Into the woods, now!"
+   "en": "Done! Into the woods, now!",
+   "zh": "完成了！进森林，快！"
   },
   "res_grito_molotov": {
    "grupo": "grito",
    "es": "¡Botellas! ¡A la rejilla del motor!",
-   "en": "Bottles! At the engine grille!"
+   "en": "Bottles! At the engine grille!",
+   "zh": "瓶子！砸发动机格栅！"
   },
   "res_mando_liberacion": {
    "grupo": "mando",
    "es": "Las campanas tocan en todo el valle. Se han ido.",
-   "en": "The bells are ringing across the valley. They've gone."
+   "en": "The bells are ringing across the valley. They've gone.",
+   "zh": "整个山谷的钟都响了。他们走了。"
   }
  }
 }

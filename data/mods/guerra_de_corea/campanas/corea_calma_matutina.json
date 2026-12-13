@@ -1,778 +1,823 @@
 {
- "formato": 1,
- "id": "corea_calma_matutina",
- "orden": 300,
- "guerra": "corea",
- "nombre": {
-  "es": "La tierra de la calma matutina",
-  "en": "Land of the Morning Calm"
- },
- "descripcion": {
-  "es": "La Guerra de Corea contada por varias voces de los dos lados: un cabo surcoreano, un sargento de marines, un voluntario chino, un recluta norcoreano y un soldado estadounidense en la última colina. De la lluvia de Seúl en 1950 al silencio del armisticio en 1953.",
-  "en": "The Korean War told by several voices from both sides: a South Korean corporal, a Marine sergeant, a Chinese volunteer, a North Korean conscript and an American soldier on the last hill. From the rain of Seoul in 1950 to the silence of the armistice in 1953."
- },
- "personajes": [
-  {
-   "id": "han",
-   "nombre": "Han Min-su",
-   "descripcion": {
-    "es": "Cabo y después sargento de la 1.ª División del Ejército de la República de Corea. Nació cerca de Kaesong, junto a la línea que partió su país. Busca a su hermana desde el primer día de la guerra.",
-    "en": "Corporal, later sergeant, of the 1st Division of the Republic of Korea Army. Born near Kaesong, beside the line that split his country. He has been looking for his sister since the first day of the war."
-   }
+  "formato": 1,
+  "id": "corea_calma_matutina",
+  "orden": 300,
+  "guerra": "corea",
+  "nombre": {
+    "es": "La tierra de la calma matutina",
+    "en": "Land of the Morning Calm",
+    "zh": "晨静之国"
   },
-  {
-   "id": "sunhee",
-   "nombre": "Han Sun-hee",
-   "descripcion": {
-    "es": "Hermana menor de Min-su. Aprendiz en un hospital de Seúl en junio de 1950; acaba la guerra como enfermera en un hospital de campaña adonde llegan los helicópteros con heridos.",
-    "en": "Min-su's younger sister. An apprentice at a Seoul hospital in June 1950; she ends the war as a nurse in a field hospital where the helicopters bring in the wounded."
-   }
+  "descripcion": {
+    "es": "La Guerra de Corea contada por varias voces de los dos lados: un cabo surcoreano, un sargento de marines, un voluntario chino, un recluta norcoreano y un soldado estadounidense en la última colina. De la lluvia de Seúl en 1950 al silencio del armisticio en 1953.",
+    "en": "The Korean War told by several voices from both sides: a South Korean corporal, a Marine sergeant, a Chinese volunteer, a North Korean conscript and an American soldier on the last hill. From the rain of Seoul in 1950 to the silence of the armistice in 1953.",
+    "zh": "朝鲜战争，由双方多个声音讲述：一名韩国下士、一名海军陆战队中士、一名中国志愿军战士、一名朝鲜新兵，以及最后一座山头上的美军士兵。从1950年首尔的雨，到1953年停战协定的沉默。"
   },
-  {
-   "id": "delgado",
-   "nombre": "Sargento Ray Delgado",
-   "descripcion": {
-    "es": "Marine de la 1.ª División, de un pueblo de la frontera de Texas. Veterano de Okinawa que creía que no volvería a ver otra guerra.",
-    "en": "A Marine of the 1st Division from a border town in Texas. An Okinawa veteran who thought he would never see another war."
-   }
-  },
-  {
-   "id": "liu",
-   "nombre": "Liu Wenbin",
-   "descripcion": {
-    "es": "Campesino de Shandong y soldado del Ejército Popular de Voluntarios. Cruzó el río Yalu de noche en noviembre de 1950 con un uniforme de algodón y zapatillas de tela.",
-    "en": "A farmer from Shandong and a soldier of the People's Volunteer Army. He crossed the Yalu river by night in November 1950 in a cotton uniform and cloth shoes."
-   }
-  },
-  {
-   "id": "ri",
-   "nombre": "Ri Chol-jin",
-   "descripcion": {
-    "es": "Recluta del Ejército Popular de Corea, de diecisiete años, hijo de pescadores de la costa este. Escribe cartas a su madre que nunca puede enviar.",
-    "en": "A seventeen-year-old conscript of the Korean People's Army, the son of fishermen from the east coast. He writes letters to his mother that he can never send."
-   }
-  },
-  {
-   "id": "brooks",
-   "nombre": "Soldado Eddie Brooks",
-   "descripcion": {
-    "es": "Soldado de la 7.ª División de Infantería, de Detroit. Llega a Corea en 1953, a un ejército que acaba de dejar de separar a sus hombres por el color de la piel.",
-    "en": "A soldier of the 7th Infantry Division from Detroit. He reaches Korea in 1953, in an army that has only just stopped separating its men by the colour of their skin."
-   }
-  }
- ],
- "prologo": {
-  "es": "Escucha. Es la madrugada del domingo veinticinco de junio de mil novecientos cincuenta y llueve sobre el paralelo treinta y ocho. En un puesto de una colina cerca de Kaesong, el cabo Han Min-su oye primero un trueno que no es un trueno: cientos de cañones disparan a la vez desde el norte. Luego, entre la lluvia, llega un ruido nuevo, de hierro que muele piedra. Son carros.\nCorea lleva cinco años partida en dos por una línea trazada en un mapa al final de la otra guerra. Al norte, un gobierno armado por la Unión Soviética; al sur, otro sostenido por Estados Unidos. Hay familias con un hermano a cada lado de la raya.\nEsta campaña no es la historia de un solo ejército. La cuentan varias voces. Han, un cabo surcoreano que solo quiere volver a ver a su hermana Sun-hee. Ray Delgado, sargento de marines de un pueblo de Texas. Liu Wenbin, un campesino de Shandong que cruzará el río Yalu con zapatillas de tela. Ri Chol-jin, un recluta norcoreano de diecisiete años. Y Eddie Brooks, soldado de un ejército estadounidense que acaba de dejar de separar a sus hombres por el color de la piel.\nNinguno de ellos eligió esta guerra. Todos la van a sufrir en las mismas colinas, con el mismo frío y el mismo miedo. Escucha sus pasos: empiezan en la lluvia de Seúl.",
-  "en": "Listen. It is the early hours of Sunday the twenty-fifth of June, nineteen fifty, and rain is falling on the thirty-eighth parallel. At an outpost on a hill near Kaesong, Corporal Han Min-su first hears thunder that is not thunder: hundreds of guns firing at once from the north. Then, through the rain, comes a new sound, of iron grinding stone. Tanks.\nKorea has been split in two for five years by a line drawn on a map at the end of the last war. In the north, a government armed by the Soviet Union; in the south, another backed by the United States. There are families with a brother on each side of the line.\nThis campaign is not the story of a single army. Several voices tell it. Han, a South Korean corporal who only wants to see his sister Sun-hee again. Ray Delgado, a Marine sergeant from a small town in Texas. Liu Wenbin, a farmer from Shandong who will cross the Yalu river in cloth shoes. Ri Chol-jin, a seventeen-year-old North Korean conscript. And Eddie Brooks, a soldier in an American army that has only just stopped separating its men by the colour of their skin.\nNone of them chose this war. All of them will suffer it on the same hills, with the same cold and the same fear. Listen to their footsteps: they begin in the rain of Seoul."
- },
- "epilogo": {
-  "es": "A las diez de la noche del veintisiete de julio de mil novecientos cincuenta y tres, el frente se queda callado. Durante todo el día los dos bandos han disparado lo que les quedaba, como si nadie quisiera devolver la munición. Después, nada. Solo grillos. En una trinchera alguien enciende un cigarrillo sin esconder la llama, por primera vez en tres años.\nEl armisticio firmado en Panmunjom no es una paz: es una línea, casi la misma del principio, con una franja de cuatro kilómetros donde no puede entrar nadie. En los mapas no hay vencedores. Hay millones de muertos, la mayoría civiles, y un país en ruinas a los dos lados.\nEddie Brooks baja de la última colina sin mirar atrás. Ray Delgado vuelve a Texas con dos dedos de un pie menos y tarda treinta años en hablar de Chosin. Liu Wenbin pasa dos años en un campo de prisioneros y vuelve a su aldea en un tren lleno de silencio. De Ri Chol-jin nadie sabe nada: su nombre está en una lista que no llegó a ninguna parte, y su carta sigue sin enviar.\nEn un hospital de campaña cerca de Seúl, la enfermera Han Sun-hee oye el rotor de un helicóptero que ya no trae heridos. Su hermano, el sargento Han Min-su, se sienta a su lado con el casco en las rodillas.\n«Se ha acabado», dice él.\nElla niega con la cabeza. «Se ha parado.»\nY se quedan escuchando cómo, al otro lado de las colinas, alguien enciende también una luz.",
-  "en": "At ten o'clock on the night of the twenty-seventh of July, nineteen fifty-three, the front falls silent. All day long both sides have fired whatever they had left, as if nobody wanted to hand back their ammunition. Then nothing. Only crickets. In a trench someone lights a cigarette without hiding the flame, for the first time in three years.\nThe armistice signed at Panmunjom is not a peace: it is a line, almost the same as at the start, with a strip two and a half miles wide that no one may enter. On the maps there are no victors. There are millions of dead, most of them civilians, and a country in ruins on both sides.\nEddie Brooks comes down from the last hill without looking back. Ray Delgado returns to Texas missing two toes and takes thirty years to talk about Chosin. Liu Wenbin spends two years in a prisoner-of-war camp and goes home to his village on a train full of silence. Of Ri Chol-jin nobody knows anything: his name is on a list that never reached anyone, and his letter is still unsent.\nIn a field hospital near Seoul, the nurse Han Sun-hee hears the rotor of a helicopter that no longer brings in the wounded. Her brother, Sergeant Han Min-su, sits down beside her with his helmet on his knees.\n“It's over,” he says.\nShe shakes her head. “It's stopped.”\nAnd they sit listening as, on the other side of the hills, someone else lights a lamp too."
- },
- "misiones": [
-  {
-   "formato": 1,
-   "id": "corea_calma_matutina_1",
-   "nombre": {
-    "es": "Domingo de lluvia",
-    "en": "Rainy Sunday"
-   },
-   "plantilla": "defensa",
-   "mapa": "guerra_de_corea_seul",
-   "ficha_mapa": {
-    "formato": 1,
-    "generador": 1,
-    "id": "guerra_de_corea_seul",
-    "orden": 301,
-    "nombre": "Seúl",
-    "descripcion": "Septiembre de 1950. Barricadas de sacos de arroz en cada cruce, el río Han y la colina del palacio: tres semanas de lucha casa por casa para recuperar la capital.",
-    "guerra": "corea",
-    "historico": true,
-    "bioma": "campo",
-    "paisaje": "ruinas",
-    "tamano": 1200,
-    "semilla": 2809,
-    "relieve": 0.3,
-    "num_banderas": 6,
-    "num_pueblos": 3,
-    "vegetacion": 0.25,
-    "aviacion": true,
-    "armada": false,
-    "blindados": true,
-    "nombres_banderas": [
-     "Yongdungpo",
-     "El río Han",
-     "La estación de Seúl",
-     "La colina 296",
-     "El palacio Gyeongbokgung",
-     "Uijongbu"
-    ],
-    "orden_banderas": true,
-    "equipos": {
-     "A": {
-      "nombre": "Corea del Sur",
-      "nacion": "corea_sur"
-     },
-     "B": {
-      "nombre": "Corea del Norte",
-      "nacion": "corea_norte"
-     }
-    },
-    "nombres_pueblos": [
-     "Seúl",
-     "Mapo",
-     "Yongsan"
-    ]
-   },
-   "equipo_jugador": "A",
-   "dificultad": "facil",
-   "bots": {
-    "A": 9,
-    "B": 7
-   },
-   "tickets": {
-    "A": 210,
-    "B": 150
-   },
-   "tiempo_limite": 0,
-   "objetivos": [
+  "personajes": [
     {
-     "tipo": "defender",
-     "bandera": 0,
-     "segundos": 120
+      "id": "han",
+      "nombre": "Han Min-su",
+      "descripcion": {
+        "es": "Cabo y después sargento de la 1.ª División del Ejército de la República de Corea. Nació cerca de Kaesong, junto a la línea que partió su país. Busca a su hermana desde el primer día de la guerra.",
+        "en": "Corporal, later sergeant, of the 1st Division of the Republic of Korea Army. Born near Kaesong, beside the line that split his country. He has been looking for his sister since the first day of the war.",
+        "zh": "韩国陆军第1师下士，后升中士。出生在开城附近，紧挨着那条把祖国一分为二的界线。战争第一天起，他就在寻找妹妹。"
+      }
     },
     {
-     "tipo": "proteger",
-     "bandera": 0,
-     "segundos": 150,
-     "vida": 900,
-     "clase_objetivo": "deposito",
-     "nombre_objetivo": "Nuestro depósito de munición"
+      "id": "sunhee",
+      "nombre": "Han Sun-hee",
+      "descripcion": {
+        "es": "Hermana menor de Min-su. Aprendiz en un hospital de Seúl en junio de 1950; acaba la guerra como enfermera en un hospital de campaña adonde llegan los helicópteros con heridos.",
+        "en": "Min-su's younger sister. An apprentice at a Seoul hospital in June 1950; she ends the war as a nurse in a field hospital where the helicopters bring in the wounded.",
+        "zh": "敏洙的妹妹。1950年6月在首尔一家医院当学徒；战争结束时，她已是野战医院的护士，直升机把伤员送到那里。"
+      }
     },
     {
-     "tipo": "eliminar",
-     "cantidad": 12
+      "id": "delgado",
+      "nombre": "Sargento Ray Delgado",
+      "descripcion": {
+        "es": "Marine de la 1.ª División, de un pueblo de la frontera de Texas. Veterano de Okinawa que creía que no volvería a ver otra guerra.",
+        "en": "A Marine of the 1st Division from a border town in Texas. An Okinawa veteran who thought he would never see another war.",
+        "zh": "第1海军陆战师中士，来自得克萨斯边境小镇。冲绳战役老兵，原以为自己再也不会见到另一场战争。"
+      }
+    },
+    {
+      "id": "liu",
+      "nombre": "Liu Wenbin",
+      "descripcion": {
+        "es": "Campesino de Shandong y soldado del Ejército Popular de Voluntarios. Cruzó el río Yalu de noche en noviembre de 1950 con un uniforme de algodón y zapatillas de tela.",
+        "en": "A farmer from Shandong and a soldier of the People's Volunteer Army. He crossed the Yalu river by night in November 1950 in a cotton uniform and cloth shoes.",
+        "zh": "山东农民，中国人民志愿军战士。1950年11月，穿着棉军装和布鞋，趁夜跨过鸭绿江。"
+      }
+    },
+    {
+      "id": "ri",
+      "nombre": "Ri Chol-jin",
+      "descripcion": {
+        "es": "Recluta del Ejército Popular de Corea, de diecisiete años, hijo de pescadores de la costa este. Escribe cartas a su madre que nunca puede enviar.",
+        "en": "A seventeen-year-old conscript of the Korean People's Army, the son of fishermen from the east coast. He writes letters to his mother that he can never send.",
+        "zh": "朝鲜人民军新兵，十七岁，东海岸渔民的儿子。他给母亲写信，却永远寄不出去。"
+      }
+    },
+    {
+      "id": "brooks",
+      "nombre": "Soldado Eddie Brooks",
+      "descripcion": {
+        "es": "Soldado de la 7.ª División de Infantería, de Detroit. Llega a Corea en 1953, a un ejército que acaba de dejar de separar a sus hombres por el color de la piel.",
+        "en": "A soldier of the 7th Infantry Division from Detroit. He reaches Korea in 1953, in an army that has only just stopped separating its men by the colour of their skin.",
+        "zh": "美国第7步兵师士兵，来自底特律。1953年抵达朝鲜，加入一支刚刚停止按肤色分隔士兵的军队。"
+      }
     }
-   ],
-   "semilla": 5101,
-   "briefing": {
-    "es": "Junio de 1950: los carros norcoreanos entran en Seúl. Con los restos de las divisiones surcoreanas, defiende las posiciones del sur de la ciudad y protege el depósito de munición mientras los civiles cruzan el río Han. La bazuca de 2,36 no perfora al T-34/85: escóndete de los carros y dispara a su infantería.",
-    "en": "June 1950: North Korean tanks are entering Seoul. With what is left of the South Korean divisions, defend the positions in the south of the city and protect the ammunition dump while civilians cross the Han river. The 2.36-inch bazooka cannot pierce the T-34/85: hide from the tanks and fire at their infantry."
-   },
-   "hora": "atardecer",
-   "clima": "lluvia",
-   "capitulo": {
-    "es": "Capítulo 1",
-    "en": "Chapter 1"
-   },
-   "narracion_inicio": {
-    "es": "Llueve sobre los tejados de Seúl y el agua corre por las cunetas arrastrando papeles, sandalias y algún fardo perdido. Por las calles bajan carros de bueyes, bicicletas, madres con niños a la espalda. Todos van hacia el sur, hacia el puente del río Han.\nEs el veintisiete de junio de mil novecientos cincuenta. Hace dos días que los carros T-34 cruzaron el paralelo. Las bazucas del ejército surcoreano rebotan en su blindaje como piedras en una olla.\nEl cabo Han Min-su ha llegado a la ciudad con lo que queda de su compañía. Le zumban los oídos y tiene los dedos negros de pólvora. El teniente Choi señala la estación con el fusil. «Aguantamos aquí. Cada hora que aguantemos son miles de personas al otro lado del río.»\nHan piensa en su hermana Sun-hee, que trabaja de aprendiz en un hospital del centro. No sabe si ya ha cruzado.\nDesde el norte llega el chirrido de las orugas. Alguien reza. Han carga el Garand: ocho balas y un «ping» cuando se vacía. «Ocho balas», se dice. «Y luego otras ocho.»",
-    "en": "Rain is falling on the roofs of Seoul and the water runs down the gutters carrying papers, sandals and the odd lost bundle. Down the streets come ox carts, bicycles, mothers with children on their backs. All of them are heading south, towards the bridge over the Han river.\nIt is the twenty-seventh of June, nineteen fifty. Two days ago the T-34 tanks crossed the parallel. The South Korean army's bazookas bounce off their armour like stones off a pot.\nCorporal Han Min-su has reached the city with what is left of his company. His ears are ringing and his fingers are black with powder. Lieutenant Choi points his rifle at the station. “We hold here. Every hour we hold is thousands of people across the river.”\nHan thinks of his sister Sun-hee, an apprentice at a hospital in the centre. He does not know whether she has crossed yet.\nFrom the north comes the squeal of tracks. Someone is praying. Han loads his Garand: eight rounds and a “ping” when it runs dry. “Eight rounds,” he tells himself. “And then eight more.”"
-   },
-   "narracion_fin": {
-    "es": "La noche cae sobre Seúl con un estampido que hace temblar los cristales: los ingenieros han volado el puente del Han, y había gente encima. Han Min-su lo oye desde la orilla, empapado, con los restos de su sección. Han cruzado en una barca de pescador, remando con las culatas. No sabe nada de Sun-hee. Detrás, la ciudad arde bajo la lluvia. El teniente Choi cuenta a sus hombres dos veces y se calla. «Al sur», dice al fin. «Hasta donde haga falta.»",
-    "en": "Night falls on Seoul with a blast that rattles the windows: the engineers have blown the Han bridge, and there were people on it. Han Min-su hears it from the riverbank, soaked, with the remains of his section. They crossed in a fishing boat, paddling with their rifle butts. He knows nothing of Sun-hee. Behind them the city burns in the rain. Lieutenant Choi counts his men twice and says nothing. “South,” he says at last. “As far as it takes.”"
-   }
+  ],
+  "prologo": {
+    "es": "Escucha. Es la madrugada del domingo veinticinco de junio de mil novecientos cincuenta y llueve sobre el paralelo treinta y ocho. En un puesto de una colina cerca de Kaesong, el cabo Han Min-su oye primero un trueno que no es un trueno: cientos de cañones disparan a la vez desde el norte. Luego, entre la lluvia, llega un ruido nuevo, de hierro que muele piedra. Son carros.\nCorea lleva cinco años partida en dos por una línea trazada en un mapa al final de la otra guerra. Al norte, un gobierno armado por la Unión Soviética; al sur, otro sostenido por Estados Unidos. Hay familias con un hermano a cada lado de la raya.\nEsta campaña no es la historia de un solo ejército. La cuentan varias voces. Han, un cabo surcoreano que solo quiere volver a ver a su hermana Sun-hee. Ray Delgado, sargento de marines de un pueblo de Texas. Liu Wenbin, un campesino de Shandong que cruzará el río Yalu con zapatillas de tela. Ri Chol-jin, un recluta norcoreano de diecisiete años. Y Eddie Brooks, soldado de un ejército estadounidense que acaba de dejar de separar a sus hombres por el color de la piel.\nNinguno de ellos eligió esta guerra. Todos la van a sufrir en las mismas colinas, con el mismo frío y el mismo miedo. Escucha sus pasos: empiezan en la lluvia de Seúl.",
+    "en": "Listen. It is the early hours of Sunday the twenty-fifth of June, nineteen fifty, and rain is falling on the thirty-eighth parallel. At an outpost on a hill near Kaesong, Corporal Han Min-su first hears thunder that is not thunder: hundreds of guns firing at once from the north. Then, through the rain, comes a new sound, of iron grinding stone. Tanks.\nKorea has been split in two for five years by a line drawn on a map at the end of the last war. In the north, a government armed by the Soviet Union; in the south, another backed by the United States. There are families with a brother on each side of the line.\nThis campaign is not the story of a single army. Several voices tell it. Han, a South Korean corporal who only wants to see his sister Sun-hee again. Ray Delgado, a Marine sergeant from a small town in Texas. Liu Wenbin, a farmer from Shandong who will cross the Yalu river in cloth shoes. Ri Chol-jin, a seventeen-year-old North Korean conscript. And Eddie Brooks, a soldier in an American army that has only just stopped separating its men by the colour of their skin.\nNone of them chose this war. All of them will suffer it on the same hills, with the same cold and the same fear. Listen to their footsteps: they begin in the rain of Seoul.",
+    "zh": "听。那是1950年6月25日星期日凌晨，北纬38度线上正下着雨。开城附近一座山丘的前哨里，韩敏洙下士最先听到一阵不是雷的雷声：北面数百门火炮同时开火。随后，雨幕中传来一种新的声响，像钢铁碾磨石头。是坦克。\n朝鲜已被一条在上次战争结束时画在地图上的线一分为二，整整五年。北方是一个由苏联武装的政府；南方是另一个由美国支持的政府。有的家庭，兄弟俩各在界线一边。\n这场战役不是一个军队的故事。它由几个声音讲述。韩敏洙，一个只想再见到妹妹善熙的韩国下士。雷·德尔加多，来自得克萨斯小镇的海军陆战队中士。刘文彬，一个将穿着布鞋跨过鸭绿江的山东农民。李哲镇，十七岁的朝鲜新兵。还有埃迪·布鲁克斯，一名美军士兵——这支军队刚刚才停止按肤色分隔士兵。\n他们谁都没有选择这场战争。他们都将在同样的山头上、同样的严寒和同样的恐惧中承受它。听他们的脚步：从首尔的雨中开始。"
   },
-  {
-   "formato": 1,
-   "id": "corea_calma_matutina_2",
-   "nombre": {
-    "es": "El callejón de los bolos",
-    "en": "The Bowling Alley"
-   },
-   "plantilla": "cazacarros",
-   "mapa": "guerra_de_corea_pusan",
-   "ficha_mapa": {
-    "formato": 1,
-    "generador": 1,
-    "id": "guerra_de_corea_pusan",
-    "orden": 302,
-    "nombre": "El perímetro de Pusan",
-    "descripcion": "Agosto de 1950. Un rectángulo de 230 kilómetros en el sureste de Corea, con el río Naktong como foso: la última línea de la ONU y de Corea del Sur.",
-    "guerra": "corea",
-    "historico": true,
-    "bioma": "campo",
-    "paisaje": "",
-    "tamano": 1500,
-    "semilla": 1950,
-    "relieve": 0.45,
-    "num_banderas": 6,
-    "num_pueblos": 3,
-    "vegetacion": 0.45,
-    "aviacion": true,
-    "armada": false,
-    "blindados": true,
-    "nombres_banderas": [
-     "Waegwan",
-     "El vado del Naktong",
-     "La colina Obong-ni",
-     "El «callejón de los bolos» de Tabu-dong",
-     "Taegu",
-     "Pusan"
-    ],
-    "orden_banderas": true,
-    "equipos": {
-     "A": {
-      "nombre": "Corea del Norte",
-      "nacion": "corea_norte"
-     },
-     "B": {
-      "nombre": "Corea del Sur",
-      "nacion": "corea_sur"
-     }
-    },
-    "nombres_pueblos": [
-     "Taegu",
-     "Waegwan",
-     "Yongsan"
-    ]
-   },
-   "equipo_jugador": "B",
-   "dificultad": "facil",
-   "bots": {
-    "B": 10,
-    "A": 8
-   },
-   "tickets": {
-    "B": 210,
-    "A": 150
-   },
-   "tiempo_limite": 0,
-   "objetivos": [
-    {
-     "tipo": "destruir_vehiculos",
-     "cantidad": 2
-    },
-    {
-     "tipo": "capturar",
-     "bandera": 4
-    }
-   ],
-   "semilla": 5102,
-   "briefing": {
-    "es": "Agosto de 1950, perímetro de Pusan. Con la 1.ª División surcoreana, destruye los carros norcoreanos que bajan de noche por la carretera de Tabu-dong y toma su posición. Elige la nueva superbazuca de 3,5 pulgadas y dispara al costado o a la trasera de los T-34/85.",
-    "en": "August 1950, the Pusan Perimeter. With the South Korean 1st Division, destroy the North Korean tanks coming down the Tabu-dong road at night and take their position. Choose the new 3.5-inch super bazooka and fire at the side or rear of the T-34/85s."
-   },
-   "hora": "noche",
-   "clima": "despejado",
-   "capitulo": {
-    "es": "Capítulo 2",
-    "en": "Chapter 2"
-   },
-   "narracion_inicio": {
-    "es": "De noche, el valle de Tabu-dong suena como una bolera. Los proyectiles de los carros norcoreanos ruedan por la carretera, rebotan en las piedras y estallan contra las laderas, y el eco los multiplica de una colina a otra. Los soldados estadounidenses del 27.º de Infantería le han puesto nombre: el callejón de los bolos.\nEs agosto de mil novecientos cincuenta. Al sur queda Taegu y, más allá, el mar. Ya no hay adónde retroceder.\nHan Min-su es ahora sargento. Su sección de la 1.ª División surcoreana defiende las crestas sobre la carretera. Hace calor incluso de noche; huele a arrozales y a gasolina.\nEl soldado Yoon llega corriendo con un tubo nuevo al hombro, más grueso que la vieja bazuca. «¡Mi sargento! ¡Los americanos nos han dado de las grandes!» Es la superbazuca de tres pulgadas y media. Por fin algo que perfora al T-34.\nAbajo, en la oscuridad, alguien arranca un motor diésel. Luego otro. Han levanta la mano. «Nadie dispara hasta que estén en la curva. Al costado, no al frente.»",
-    "en": "At night the valley of Tabu-dong sounds like a bowling alley. The North Korean tank shells roll down the road, bounce off the stones and burst against the slopes, and the echo multiplies them from hill to hill. The American soldiers of the 27th Infantry have given it a name: the Bowling Alley.\nIt is August, nineteen fifty. To the south lies Taegu and, beyond it, the sea. There is nowhere left to fall back to.\nHan Min-su is a sergeant now. His section of the South Korean 1st Division holds the ridges above the road. It is hot even at night; it smells of rice paddies and petrol.\nPrivate Yoon comes running with a new tube on his shoulder, fatter than the old bazooka. “Sergeant! The Americans have given us the big ones!” It is the three-point-five-inch super bazooka. At last something that goes through a T-34.\nDown in the dark, someone starts a diesel engine. Then another. Han raises his hand. “Nobody fires until they reach the bend. The side, not the front.”"
-   },
-   "narracion_fin": {
-    "es": "Al amanecer, tres carros arden en la carretera y el humo se queda pegado al fondo del valle. Los norcoreanos se retiran hacia el norte llevándose a sus heridos. Han Min-su se sienta en la cresta con la superbazuca sobre las piernas, demasiado cansado para soltarla. Un oficial estadounidense sube la ladera, le ofrece la cantimplora y le dice algo que no entiende. Han bebe y asiente. No hace falta entenderlo. El perímetro aguanta. Por ahora.",
-    "en": "At dawn three tanks are burning on the road and the smoke clings to the floor of the valley. The North Koreans pull back north, carrying their wounded. Han Min-su sits on the ridge with the super bazooka across his legs, too tired to put it down. An American officer climbs the slope, offers him his canteen and says something he does not understand. Han drinks and nods. There is no need to understand. The perimeter holds. For now."
-   }
+  "epilogo": {
+    "es": "A las diez de la noche del veintisiete de julio de mil novecientos cincuenta y tres, el frente se queda callado. Durante todo el día los dos bandos han disparado lo que les quedaba, como si nadie quisiera devolver la munición. Después, nada. Solo grillos. En una trinchera alguien enciende un cigarrillo sin esconder la llama, por primera vez en tres años.\nEl armisticio firmado en Panmunjom no es una paz: es una línea, casi la misma del principio, con una franja de cuatro kilómetros donde no puede entrar nadie. En los mapas no hay vencedores. Hay millones de muertos, la mayoría civiles, y un país en ruinas a los dos lados.\nEddie Brooks baja de la última colina sin mirar atrás. Ray Delgado vuelve a Texas con dos dedos de un pie menos y tarda treinta años en hablar de Chosin. Liu Wenbin pasa dos años en un campo de prisioneros y vuelve a su aldea en un tren lleno de silencio. De Ri Chol-jin nadie sabe nada: su nombre está en una lista que no llegó a ninguna parte, y su carta sigue sin enviar.\nEn un hospital de campaña cerca de Seúl, la enfermera Han Sun-hee oye el rotor de un helicóptero que ya no trae heridos. Su hermano, el sargento Han Min-su, se sienta a su lado con el casco en las rodillas.\n«Se ha acabado», dice él.\nElla niega con la cabeza. «Se ha parado.»\nY se quedan escuchando cómo, al otro lado de las colinas, alguien enciende también una luz.",
+    "en": "At ten o'clock on the night of the twenty-seventh of July, nineteen fifty-three, the front falls silent. All day long both sides have fired whatever they had left, as if nobody wanted to hand back their ammunition. Then nothing. Only crickets. In a trench someone lights a cigarette without hiding the flame, for the first time in three years.\nThe armistice signed at Panmunjom is not a peace: it is a line, almost the same as at the start, with a strip two and a half miles wide that no one may enter. On the maps there are no victors. There are millions of dead, most of them civilians, and a country in ruins on both sides.\nEddie Brooks comes down from the last hill without looking back. Ray Delgado returns to Texas missing two toes and takes thirty years to talk about Chosin. Liu Wenbin spends two years in a prisoner-of-war camp and goes home to his village on a train full of silence. Of Ri Chol-jin nobody knows anything: his name is on a list that never reached anyone, and his letter is still unsent.\nIn a field hospital near Seoul, the nurse Han Sun-hee hears the rotor of a helicopter that no longer brings in the wounded. Her brother, Sergeant Han Min-su, sits down beside her with his helmet on his knees.\n“It's over,” he says.\nShe shakes her head. “It's stopped.”\nAnd they sit listening as, on the other side of the hills, someone else lights a lamp too.",
+    "zh": "1953年7月27日晚上十点，前线安静下来。整整一天，双方把剩下的弹药都打光了，仿佛谁也不愿把弹药交还。然后，什么都没有了。只有蟋蟀。一条战壕里，有人点起香烟，第一次不再遮住火光，三年来头一回。\n板门店签署的停战协定不是和平：它是一条线，几乎和开战时一样，中间是一条四公里宽、任何人不得进入的非军事区。地图上没有胜利者。只有数百万死者，大多数是平民，以及一个两边都成了废墟的国家。\n埃迪·布鲁克斯从最后一座山头下来，没有回头。雷·德尔加多回到得克萨斯，少了两根脚趾，花了三十年才肯谈起长津湖。刘文彬在战俘营待了两年，坐着一列满是沉默的火车回到村子。李哲镇没有人知道下落：他的名字在一份哪儿也没送到的名单上，他那封信始终没有寄出。\n首尔附近的一所野战医院里，护士韩善熙听见一架直升机的旋翼声，可它这次没有送来伤员。她的哥哥，韩敏洙中士，头盔放在膝上，在她身边坐下。\n“结束了。”他说。\n她摇摇头。“是停下来了。”\n他们就这样坐着，听着山的那一边，也有人点起了一盏灯。"
   },
-  {
-   "formato": 1,
-   "id": "corea_calma_matutina_3",
-   "nombre": {
-    "es": "Marea de septiembre",
-    "en": "September Tide"
-   },
-   "plantilla": "desembarco",
-   "mapa": "guerra_de_corea_inchon",
-   "ficha_mapa": {
-    "formato": 1,
-    "generador": 1,
-    "id": "guerra_de_corea_inchon",
-    "orden": 300,
-    "nombre": "Inchon",
-    "descripcion": "15 de septiembre de 1950. Mareas de diez metros, la isla de Wolmido y los diques del puerto: el desembarco anfibio que cambió la guerra en un día.",
-    "guerra": "corea",
-    "historico": true,
-    "bioma": "costa",
-    "paisaje": "",
-    "tamano": 1300,
-    "semilla": 1509,
-    "relieve": 0.35,
-    "num_banderas": 6,
-    "num_pueblos": 2,
-    "vegetacion": 0.2,
-    "aviacion": true,
-    "armada": true,
-    "blindados": true,
-    "nombres_banderas": [
-     "La playa Verde de Wolmido",
-     "La calzada de Wolmido",
-     "La playa Roja",
-     "El cementerio de la colina",
-     "La playa Azul",
-     "La colina del Observatorio"
-    ],
-    "orden_banderas": true,
-    "equipos": {
-     "A": {
-      "nombre": "Estados Unidos y la ONU",
-      "nacion": "eeuu_corea"
-     },
-     "B": {
-      "nombre": "Corea del Norte",
-      "nacion": "corea_norte"
-     }
-    },
-    "nombres_pueblos": [
-     "Inchon",
-     "Wolmido"
-    ],
-    "helicopteros": true
-   },
-   "equipo_jugador": "A",
-   "dificultad": "normal",
-   "bots": {
-    "A": 12,
-    "B": 14
-   },
-   "tickets": {
-    "A": 150,
-    "B": 150
-   },
-   "tiempo_limite": 0,
-   "objetivos": [
+  "misiones": [
     {
-     "tipo": "llegar",
-     "zona": "La playa",
-     "radio": 50
+      "formato": 1,
+      "id": "corea_calma_matutina_1",
+      "nombre": {
+        "es": "Domingo de lluvia",
+        "en": "Rainy Sunday",
+        "zh": "雨中的星期日"
+      },
+      "plantilla": "defensa",
+      "mapa": "guerra_de_corea_seul",
+      "ficha_mapa": {
+        "formato": 1,
+        "generador": 1,
+        "id": "guerra_de_corea_seul",
+        "orden": 301,
+        "nombre": "Seúl",
+        "descripcion": "Septiembre de 1950. Barricadas de sacos de arroz en cada cruce, el río Han y la colina del palacio: tres semanas de lucha casa por casa para recuperar la capital.",
+        "guerra": "corea",
+        "historico": true,
+        "bioma": "campo",
+        "paisaje": "ruinas",
+        "tamano": 1200,
+        "semilla": 2809,
+        "relieve": 0.3,
+        "num_banderas": 6,
+        "num_pueblos": 3,
+        "vegetacion": 0.25,
+        "aviacion": true,
+        "armada": false,
+        "blindados": true,
+        "nombres_banderas": [
+          "Yongdungpo",
+          "El río Han",
+          "La estación de Seúl",
+          "La colina 296",
+          "El palacio Gyeongbokgung",
+          "Uijongbu"
+        ],
+        "orden_banderas": true,
+        "equipos": {
+          "A": {
+            "nombre": "Corea del Sur",
+            "nacion": "corea_sur"
+          },
+          "B": {
+            "nombre": "Corea del Norte",
+            "nacion": "corea_norte"
+          }
+        },
+        "nombres_pueblos": [
+          "Seúl",
+          "Mapo",
+          "Yongsan"
+        ]
+      },
+      "equipo_jugador": "A",
+      "dificultad": "facil",
+      "bots": {
+        "A": 9,
+        "B": 7
+      },
+      "tickets": {
+        "A": 210,
+        "B": 150
+      },
+      "tiempo_limite": 0,
+      "objetivos": [
+        {
+          "tipo": "defender",
+          "bandera": 0,
+          "segundos": 120
+        },
+        {
+          "tipo": "proteger",
+          "bandera": 0,
+          "segundos": 150,
+          "vida": 900,
+          "clase_objetivo": "deposito",
+          "nombre_objetivo": "Nuestro depósito de munición"
+        },
+        {
+          "tipo": "eliminar",
+          "cantidad": 12
+        }
+      ],
+      "semilla": 5101,
+      "briefing": {
+        "es": "Junio de 1950: los carros norcoreanos entran en Seúl. Con los restos de las divisiones surcoreanas, defiende las posiciones del sur de la ciudad y protege el depósito de munición mientras los civiles cruzan el río Han. La bazuca de 2,36 no perfora al T-34/85: escóndete de los carros y dispara a su infantería.",
+        "en": "June 1950: North Korean tanks are entering Seoul. With what is left of the South Korean divisions, defend the positions in the south of the city and protect the ammunition dump while civilians cross the Han river. The 2.36-inch bazooka cannot pierce the T-34/85: hide from the tanks and fire at their infantry.",
+        "zh": "1950年6月：朝鲜坦克进入首尔。率韩国师残部，守住城市南部阵地，保护弹药库，直到平民渡过汉江。2.36英寸巴祖卡打不穿T-34/85：避开坦克，射击其步兵。"
+      },
+      "hora": "atardecer",
+      "clima": "lluvia",
+      "capitulo": {
+        "es": "Capítulo 1",
+        "en": "Chapter 1",
+        "zh": "第1章"
+      },
+      "narracion_inicio": {
+        "es": "Llueve sobre los tejados de Seúl y el agua corre por las cunetas arrastrando papeles, sandalias y algún fardo perdido. Por las calles bajan carros de bueyes, bicicletas, madres con niños a la espalda. Todos van hacia el sur, hacia el puente del río Han.\nEs el veintisiete de junio de mil novecientos cincuenta. Hace dos días que los carros T-34 cruzaron el paralelo. Las bazucas del ejército surcoreano rebotan en su blindaje como piedras en una olla.\nEl cabo Han Min-su ha llegado a la ciudad con lo que queda de su compañía. Le zumban los oídos y tiene los dedos negros de pólvora. El teniente Choi señala la estación con el fusil. «Aguantamos aquí. Cada hora que aguantemos son miles de personas al otro lado del río.»\nHan piensa en su hermana Sun-hee, que trabaja de aprendiz en un hospital del centro. No sabe si ya ha cruzado.\nDesde el norte llega el chirrido de las orugas. Alguien reza. Han carga el Garand: ocho balas y un «ping» cuando se vacía. «Ocho balas», se dice. «Y luego otras ocho.»",
+        "en": "Rain is falling on the roofs of Seoul and the water runs down the gutters carrying papers, sandals and the odd lost bundle. Down the streets come ox carts, bicycles, mothers with children on their backs. All of them are heading south, towards the bridge over the Han river.\nIt is the twenty-seventh of June, nineteen fifty. Two days ago the T-34 tanks crossed the parallel. The South Korean army's bazookas bounce off their armour like stones off a pot.\nCorporal Han Min-su has reached the city with what is left of his company. His ears are ringing and his fingers are black with powder. Lieutenant Choi points his rifle at the station. “We hold here. Every hour we hold is thousands of people across the river.”\nHan thinks of his sister Sun-hee, an apprentice at a hospital in the centre. He does not know whether she has crossed yet.\nFrom the north comes the squeal of tracks. Someone is praying. Han loads his Garand: eight rounds and a “ping” when it runs dry. “Eight rounds,” he tells himself. “And then eight more.”",
+        "zh": "雨落在首尔的屋顶上，水顺着排水沟流，卷走纸张、拖鞋和不知谁丢下的包裹。街上走下来牛车、自行车、背着孩子的母亲。所有人都往南，往汉江大桥去。\n这是1950年6月27日。两天前，T-34坦克越过了三八线。韩国军队的巴祖卡打在他们的装甲上，像石子砸锅。\n韩敏洙下士带着全连剩下的弟兄进了城。他耳鸣不止，手指被火药熏得发黑。崔中尉用步枪指了指车站。“我们守这儿。每守一小时，河对岸就有几千人过江。”\n韩敏洙想到妹妹善熙，她在市中心一家医院当学徒。他不知道她过江了没有。\n北面传来履带的尖啸。有人祈祷。韩敏洙给加兰德上膛：八发子弹，打空时“叮”一声。“八发，”他对自己说，“然后又是八发。”"
+      },
+      "narracion_fin": {
+        "es": "La noche cae sobre Seúl con un estampido que hace temblar los cristales: los ingenieros han volado el puente del Han, y había gente encima. Han Min-su lo oye desde la orilla, empapado, con los restos de su sección. Han cruzado en una barca de pescador, remando con las culatas. No sabe nada de Sun-hee. Detrás, la ciudad arde bajo la lluvia. El teniente Choi cuenta a sus hombres dos veces y se calla. «Al sur», dice al fin. «Hasta donde haga falta.»",
+        "en": "Night falls on Seoul with a blast that rattles the windows: the engineers have blown the Han bridge, and there were people on it. Han Min-su hears it from the riverbank, soaked, with the remains of his section. They crossed in a fishing boat, paddling with their rifle butts. He knows nothing of Sun-hee. Behind them the city burns in the rain. Lieutenant Choi counts his men twice and says nothing. “South,” he says at last. “As far as it takes.”",
+        "zh": "夜幕降临首尔，一声巨响震得玻璃发抖：工兵炸掉了汉江大桥，桥上还有人。韩敏洙浑身湿透，带着残存的排，在岸边听见了爆炸。他们是划着一条渔船、用枪托当桨过来的。善熙毫无消息。身后，城市在雨中燃烧。崔中尉把弟兄们点了两遍，沉默不语。“往南，”他终于说，“能走多远走多远。”"
+      }
     },
     {
-     "tipo": "capturar",
-     "bandera": 1
+      "formato": 1,
+      "id": "corea_calma_matutina_2",
+      "nombre": {
+        "es": "El callejón de los bolos",
+        "en": "The Bowling Alley",
+        "zh": "保龄球道"
+      },
+      "plantilla": "cazacarros",
+      "mapa": "guerra_de_corea_pusan",
+      "ficha_mapa": {
+        "formato": 1,
+        "generador": 1,
+        "id": "guerra_de_corea_pusan",
+        "orden": 302,
+        "nombre": "El perímetro de Pusan",
+        "descripcion": "Agosto de 1950. Un rectángulo de 230 kilómetros en el sureste de Corea, con el río Naktong como foso: la última línea de la ONU y de Corea del Sur.",
+        "guerra": "corea",
+        "historico": true,
+        "bioma": "campo",
+        "paisaje": "",
+        "tamano": 1500,
+        "semilla": 1950,
+        "relieve": 0.45,
+        "num_banderas": 6,
+        "num_pueblos": 3,
+        "vegetacion": 0.45,
+        "aviacion": true,
+        "armada": false,
+        "blindados": true,
+        "nombres_banderas": [
+          "Waegwan",
+          "El vado del Naktong",
+          "La colina Obong-ni",
+          "El «callejón de los bolos» de Tabu-dong",
+          "Taegu",
+          "Pusan"
+        ],
+        "orden_banderas": true,
+        "equipos": {
+          "A": {
+            "nombre": "Corea del Norte",
+            "nacion": "corea_norte"
+          },
+          "B": {
+            "nombre": "Corea del Sur",
+            "nacion": "corea_sur"
+          }
+        },
+        "nombres_pueblos": [
+          "Taegu",
+          "Waegwan",
+          "Yongsan"
+        ]
+      },
+      "equipo_jugador": "B",
+      "dificultad": "facil",
+      "bots": {
+        "B": 10,
+        "A": 8
+      },
+      "tickets": {
+        "B": 210,
+        "A": 150
+      },
+      "tiempo_limite": 0,
+      "objetivos": [
+        {
+          "tipo": "destruir_vehiculos",
+          "cantidad": 2
+        },
+        {
+          "tipo": "capturar",
+          "bandera": 4
+        }
+      ],
+      "semilla": 5102,
+      "briefing": {
+        "es": "Agosto de 1950, perímetro de Pusan. Con la 1.ª División surcoreana, destruye los carros norcoreanos que bajan de noche por la carretera de Tabu-dong y toma su posición. Elige la nueva superbazuca de 3,5 pulgadas y dispara al costado o a la trasera de los T-34/85.",
+        "en": "August 1950, the Pusan Perimeter. With the South Korean 1st Division, destroy the North Korean tanks coming down the Tabu-dong road at night and take their position. Choose the new 3.5-inch super bazooka and fire at the side or rear of the T-34/85s.",
+        "zh": "1950年8月，釜山防御圈。随韩国第1师，摧毁夜间沿塔普洞公路南下的朝鲜坦克，并夺取其阵地。选用新的3.5英寸超级巴祖卡，瞄准T-34/85的侧面或后部。"
+      },
+      "hora": "noche",
+      "clima": "despejado",
+      "capitulo": {
+        "es": "Capítulo 2",
+        "en": "Chapter 2",
+        "zh": "第2章"
+      },
+      "narracion_inicio": {
+        "es": "De noche, el valle de Tabu-dong suena como una bolera. Los proyectiles de los carros norcoreanos ruedan por la carretera, rebotan en las piedras y estallan contra las laderas, y el eco los multiplica de una colina a otra. Los soldados estadounidenses del 27.º de Infantería le han puesto nombre: el callejón de los bolos.\nEs agosto de mil novecientos cincuenta. Al sur queda Taegu y, más allá, el mar. Ya no hay adónde retroceder.\nHan Min-su es ahora sargento. Su sección de la 1.ª División surcoreana defiende las crestas sobre la carretera. Hace calor incluso de noche; huele a arrozales y a gasolina.\nEl soldado Yoon llega corriendo con un tubo nuevo al hombro, más grueso que la vieja bazuca. «¡Mi sargento! ¡Los americanos nos han dado de las grandes!» Es la superbazuca de tres pulgadas y media. Por fin algo que perfora al T-34.\nAbajo, en la oscuridad, alguien arranca un motor diésel. Luego otro. Han levanta la mano. «Nadie dispara hasta que estén en la curva. Al costado, no al frente.»",
+        "en": "At night the valley of Tabu-dong sounds like a bowling alley. The North Korean tank shells roll down the road, bounce off the stones and burst against the slopes, and the echo multiplies them from hill to hill. The American soldiers of the 27th Infantry have given it a name: the Bowling Alley.\nIt is August, nineteen fifty. To the south lies Taegu and, beyond it, the sea. There is nowhere left to fall back to.\nHan Min-su is a sergeant now. His section of the South Korean 1st Division holds the ridges above the road. It is hot even at night; it smells of rice paddies and petrol.\nPrivate Yoon comes running with a new tube on his shoulder, fatter than the old bazooka. “Sergeant! The Americans have given us the big ones!” It is the three-point-five-inch super bazooka. At last something that goes through a T-34.\nDown in the dark, someone starts a diesel engine. Then another. Han raises his hand. “Nobody fires until they reach the bend. The side, not the front.”",
+        "zh": "夜里，塔普洞山谷听起来像一座保龄球馆。朝鲜坦克的炮弹沿公路滚下，撞上石头，在坡上炸开，回声从一座山传到另一座山。美国第27步兵团的士兵给它起了名字：保龄球道。\n这是1950年8月。南面是大邱，再过去就是海。已经没有退路。\n韩敏洙现在是中士。他所在的韩国第1师排守着公路两侧的山脊。夜里也热，空气里是稻田和汽油味。\n尹士兵扛着一根新管子跑来，比旧巴祖卡粗。“中士！美国人给了我们大家伙！”是3.5英寸超级巴祖卡。终于有东西能打穿T-34了。\n山下黑暗中，一台柴油机发动了。接着又一台。韩敏洙抬起手。“不到弯道谁也不许开火。打侧面，不打正面。”"
+      },
+      "narracion_fin": {
+        "es": "Al amanecer, tres carros arden en la carretera y el humo se queda pegado al fondo del valle. Los norcoreanos se retiran hacia el norte llevándose a sus heridos. Han Min-su se sienta en la cresta con la superbazuca sobre las piernas, demasiado cansado para soltarla. Un oficial estadounidense sube la ladera, le ofrece la cantimplora y le dice algo que no entiende. Han bebe y asiente. No hace falta entenderlo. El perímetro aguanta. Por ahora.",
+        "en": "At dawn three tanks are burning on the road and the smoke clings to the floor of the valley. The North Koreans pull back north, carrying their wounded. Han Min-su sits on the ridge with the super bazooka across his legs, too tired to put it down. An American officer climbs the slope, offers him his canteen and says something he does not understand. Han drinks and nods. There is no need to understand. The perimeter holds. For now.",
+        "zh": "天亮时，三辆坦克在公路上燃烧，烟贴着谷底不散。朝鲜人带着伤员往北撤。韩敏洙坐在山脊上，超级巴祖卡搁在腿上，累得抬不起手。一名美军军官爬上山坡，递来水壶，说了句他听不懂的话。韩敏洙喝了水，点点头。听不懂也没关系。防御圈守住了。至少眼下。"
+      }
     },
     {
-     "tipo": "destruir",
-     "bandera": 0,
-     "vida": 700,
-     "clase_objetivo": "bateria",
-     "nombre_objetivo": "La batería costera"
+      "formato": 1,
+      "id": "corea_calma_matutina_3",
+      "nombre": {
+        "es": "Marea de septiembre",
+        "en": "September Tide",
+        "zh": "九月的潮水"
+      },
+      "plantilla": "desembarco",
+      "mapa": "guerra_de_corea_inchon",
+      "ficha_mapa": {
+        "formato": 1,
+        "generador": 1,
+        "id": "guerra_de_corea_inchon",
+        "orden": 300,
+        "nombre": "Inchon",
+        "descripcion": "15 de septiembre de 1950. Mareas de diez metros, la isla de Wolmido y los diques del puerto: el desembarco anfibio que cambió la guerra en un día.",
+        "guerra": "corea",
+        "historico": true,
+        "bioma": "costa",
+        "paisaje": "",
+        "tamano": 1300,
+        "semilla": 1509,
+        "relieve": 0.35,
+        "num_banderas": 6,
+        "num_pueblos": 2,
+        "vegetacion": 0.2,
+        "aviacion": true,
+        "armada": true,
+        "blindados": true,
+        "nombres_banderas": [
+          "La playa Verde de Wolmido",
+          "La calzada de Wolmido",
+          "La playa Roja",
+          "El cementerio de la colina",
+          "La playa Azul",
+          "La colina del Observatorio"
+        ],
+        "orden_banderas": true,
+        "equipos": {
+          "A": {
+            "nombre": "Estados Unidos y la ONU",
+            "nacion": "eeuu_corea"
+          },
+          "B": {
+            "nombre": "Corea del Norte",
+            "nacion": "corea_norte"
+          }
+        },
+        "nombres_pueblos": [
+          "Inchon",
+          "Wolmido"
+        ],
+        "helicopteros": true
+      },
+      "equipo_jugador": "A",
+      "dificultad": "normal",
+      "bots": {
+        "A": 12,
+        "B": 14
+      },
+      "tickets": {
+        "A": 150,
+        "B": 150
+      },
+      "tiempo_limite": 0,
+      "objetivos": [
+        {
+          "tipo": "llegar",
+          "zona": "La playa",
+          "radio": 50
+        },
+        {
+          "tipo": "capturar",
+          "bandera": 1
+        },
+        {
+          "tipo": "destruir",
+          "bandera": 0,
+          "vida": 700,
+          "clase_objetivo": "bateria",
+          "nombre_objetivo": "La batería costera"
+        },
+        {
+          "tipo": "capturar",
+          "bandera": 2
+        }
+      ],
+      "semilla": 5103,
+      "briefing": {
+        "es": "15 de septiembre de 1950. Desembarca con la 1.ª División de Marines en Inchon, toma la costa desde Wolmido hasta las playas Roja y Azul y silencia la batería que dispara sobre las lanchas. La marea manda: muévete deprisa antes de que el agua se retire.",
+        "en": "15 September 1950. Land with the 1st Marine Division at Inchon, take the shore from Wolmido to Red and Blue Beaches and silence the battery firing on the landing craft. The tide is in charge: move fast before the water goes out.",
+        "zh": "1950年9月15日。随第1海军陆战师在仁川登陆，从月尾岛夺取海岸，直至红滩和蓝滩，并压制向登陆艇射击的炮台。潮水不等人：在水退之前快速行动。"
+      },
+      "hora": "atardecer",
+      "clima": "niebla",
+      "capitulo": {
+        "es": "Capítulo 3",
+        "en": "Chapter 3",
+        "zh": "第3章"
+      },
+      "narracion_inicio": {
+        "es": "El mar de Inchon respira como un animal enorme: dos veces al día se retira kilómetros y deja al aire un barro negro donde una lancha se quedaría clavada como una mosca en la miel. Solo hay unas horas de agua alta. Si llegan tarde, se quedan en el fango.\nEs el quince de septiembre de mil novecientos cincuenta. Desde el amanecer, los destructores y los Corsair martillean la isla de Wolmido, y por la tarde el humo cubre el puerto como una niebla sucia.\nEl sargento Ray Delgado, de la 1.ª División de Marines, se agarra al borde del tractor anfibio. El motor ruge; huele a gasóleo y a mareo. A su lado, el soldado Kenny Ahn, un coreano americano de Los Ángeles, revisa las escalas de madera que llevan para trepar al dique.\n«Sargento, ¿cuánto mide ese muro?»\n«Lo bastante para que no te dé tiempo a pensar», dice Delgado. «Subes, saltas y corres. Lo demás, luego.»\nLa radio crepita: la marea está en lo más alto. Delante, entre el humo, aparece la playa Roja. No es una playa: es un muro de piedra.",
+        "en": "The sea at Inchon breathes like an enormous animal: twice a day it pulls back for miles and leaves bare a black mud in which a landing craft would stick like a fly in honey. There are only a few hours of high water. Arrive late and you are stuck in the mud.\nIt is the fifteenth of September, nineteen fifty. Since dawn the destroyers and the Corsairs have been hammering Wolmido island, and by afternoon the smoke covers the harbour like a dirty fog.\nSergeant Ray Delgado of the 1st Marine Division grips the side of the amphibious tractor. The engine roars; it smells of diesel and seasickness. Beside him, Private Kenny Ahn, a Korean American from Los Angeles, checks the wooden ladders they are carrying to climb the sea wall.\n“Sergeant, how high is that wall?”\n“High enough that you won't have time to think,” says Delgado. “You climb, you jump and you run. Everything else, later.”\nThe radio crackles: the tide is at its highest. Ahead, through the smoke, Red Beach appears. It is not a beach: it is a wall of stone.",
+        "zh": "仁川的海像一头巨兽在呼吸：一天两次退去数公里，露出黑色的泥滩，登陆艇会像苍蝇陷进蜂蜜一样搁浅。只有几个小时的高潮位。如果来晚了，就只能留在泥里。\n这是1950年9月15日。从黎明起，驱逐舰和海盗式飞机就在轰击月尾岛；到了下午，烟像脏雾一样罩住港口。\n第1海军陆战师的雷·德尔加多中士抓着两栖登陆车的边缘。发动机轰鸣，空气里是柴油味和晕船味。他身旁，来自洛杉矶的韩裔美军士兵肯尼·安正在检查他们用来爬防波堤的木梯。\n“中士，那堵墙有多高？”\n“高到不给你时间多想，”德尔加多说，“爬上去，跳下去，跑。别的以后再说。”\n无线电沙沙作响：潮水已到最高。前方烟雾中，红滩出现了。那不是海滩：那是一堵石墙。"
+      },
+      "narracion_fin": {
+        "es": "Cae la noche sobre Inchon y la marea se retira, dejando las lanchas varadas en el fango como ballenas cansadas. Pero los marines ya están arriba: en el cementerio, en la colina del Observatorio, en las calles. Delgado se sienta en el dique con las manos temblando. Kenny Ahn habla en coreano con un anciano que ha salido de un sótano; el hombre llora y señala hacia Seúl. «Dice que su hija está allí», traduce Kenny. Delgado mira al este. «Pues allí vamos.»",
+        "en": "Night falls on Inchon and the tide goes out, leaving the landing craft stranded in the mud like tired whales. But the marines are already up: in the cemetery, on Observatory Hill, in the streets. Delgado sits on the sea wall with his hands shaking. Kenny Ahn is speaking Korean with an old man who has come out of a cellar; the man is weeping and pointing towards Seoul. “He says his daughter is there,” Kenny translates. Delgado looks east. “Then that's where we're going.”",
+        "zh": "夜幕降临仁川，潮水退去，把登陆艇搁浅在泥里，像一头头疲惫的鲸。但海军陆战队员已经上去了：在墓地，在观测山，在街道上。德尔加多坐在防波堤上，双手发抖。肯尼·安用韩语和一个从地下室出来的老人说话；老人哭着指向首尔。“他说他女儿在那儿，”肯尼翻译。德尔加多望向东方。“那就去那儿。”"
+      }
     },
     {
-     "tipo": "capturar",
-     "bandera": 2
+      "formato": 1,
+      "id": "corea_calma_matutina_4",
+      "nombre": {
+        "es": "Cornetas en Yudam-ni",
+        "en": "Bugles at Yudam-ni",
+        "zh": "柳潭里的军号"
+      },
+      "plantilla": "asalto",
+      "mapa": "guerra_de_corea_chosin",
+      "ficha_mapa": {
+        "formato": 1,
+        "generador": 1,
+        "id": "guerra_de_corea_chosin",
+        "orden": 303,
+        "nombre": "El embalse de Chosin",
+        "descripcion": "Noviembre y diciembre de 1950. Montañas a cuarenta grados bajo cero, el embalse helado y una sola carretera hacia el mar: la retirada de los marines entre ocho divisiones chinas.",
+        "guerra": "corea",
+        "historico": true,
+        "bioma": "campo",
+        "paisaje": "nieve",
+        "tamano": 1600,
+        "semilla": 1127,
+        "relieve": 0.85,
+        "num_banderas": 7,
+        "num_pueblos": 3,
+        "vegetacion": 0.35,
+        "aviacion": true,
+        "armada": false,
+        "blindados": true,
+        "nombres_banderas": [
+          "Yudam-ni",
+          "La colina 1282",
+          "El paso de Toktong",
+          "Hagaru-ri",
+          "La pista de Hagaru",
+          "El paso de Funchilin",
+          "Koto-ri"
+        ],
+        "orden_banderas": true,
+        "equipos": {
+          "A": {
+            "nombre": "Voluntarios del Pueblo Chino",
+            "nacion": "china_corea"
+          },
+          "B": {
+            "nombre": "Estados Unidos y la ONU",
+            "nacion": "eeuu_corea"
+          }
+        },
+        "nombres_pueblos": [
+          "Yudam-ni",
+          "Hagaru-ri",
+          "Koto-ri"
+        ],
+        "helicopteros": true
+      },
+      "equipo_jugador": "A",
+      "dificultad": "normal",
+      "bots": {
+        "A": 14,
+        "B": 16
+      },
+      "tickets": {
+        "A": 150,
+        "B": 150
+      },
+      "tiempo_limite": 0,
+      "objetivos": [
+        {
+          "tipo": "capturar",
+          "bandera": 1
+        },
+        {
+          "tipo": "capturar",
+          "bandera": 2
+        },
+        {
+          "tipo": "capturar",
+          "bandera": 3
+        },
+        {
+          "tipo": "defender",
+          "bandera": 3,
+          "segundos": 90
+        }
+      ],
+      "semilla": 5104,
+      "briefing": {
+        "es": "Noche del 27 de noviembre de 1950, embalse de Chosin. Con el Ejército Popular de Voluntarios, asalta una a una las colinas que rodean Yudam-ni y aguanta la última. Hace treinta grados bajo cero: muévete, porque quedarse quieto también mata.",
+        "en": "Night of 27 November 1950, the Chosin Reservoir. With the People's Volunteer Army, assault the hills around Yudam-ni one by one and hold the last. It is thirty below zero: keep moving, because standing still kills too.",
+        "zh": "1950年11月27日夜，长津湖。随中国人民志愿军，逐一攻占柳潭里周围的山头，并守住最后一座。零下三十度：必须动起来，站着不动也会死。"
+      },
+      "hora": "noche",
+      "clima": "viento",
+      "capitulo": {
+        "es": "Capítulo 4",
+        "en": "Chapter 4",
+        "zh": "第4章"
+      },
+      "narracion_inicio": {
+        "es": "El frío no se siente: se oye. Cruje en la nieve, chasquea en los árboles, hace castañetear los dientes de cien hombres tumbados en la ladera. Es la noche del veintisiete de noviembre de mil novecientos cincuenta, en las montañas del norte de Corea, y el termómetro ha bajado de treinta grados bajo cero.\nLiu Wenbin, de una aldea de Shandong, lleva un uniforme de algodón acolchado y zapatillas de tela con suela de goma. Hace tres semanas cruzó el río Yalu de noche, sin luces, como todos. Su compañía camina de noche y se esconde de día para que los aviones no la vean.\nEl jefe de pelotón, Zhao, reparte lo último que queda: unas patatas heladas, duras como piedras. Liu se mete una bajo el brazo para ablandarla. Ha visto a compañeros dormirse en la nieve y no despertar.\nAbajo, en el valle, están los marines de Yudam-ni. Se oyen sus generadores y alguna voz. Zhao comprueba su subfusil y la corneta que lleva colgada al cuello.\n«Cuando suene», susurra, «no te pares. Si te paras, te congelas.»",
+        "en": "You do not feel the cold: you hear it. It creaks in the snow, cracks in the trees, sets the teeth of a hundred men lying on the slope chattering. It is the night of the twenty-seventh of November, nineteen fifty, in the mountains of northern Korea, and the thermometer has fallen below thirty degrees of frost.\nLiu Wenbin, from a village in Shandong, wears a padded cotton uniform and cloth shoes with rubber soles. Three weeks ago he crossed the Yalu river at night, without lights, like everyone else. His company marches by night and hides by day so the aircraft will not see it.\nThe platoon leader, Zhao, hands out the last of the food: a few frozen potatoes, hard as stones. Liu tucks one under his arm to soften it. He has seen comrades fall asleep in the snow and never wake.\nDown in the valley are the marines at Yudam-ni. Their generators can be heard, and the odd voice. Zhao checks his submachine gun and the bugle hanging round his neck.\n“When it sounds,” he whispers, “don't stop. If you stop, you freeze.”",
+        "zh": "冷不是感觉到的：是听见的。它在雪里咯吱作响，在树上噼啪开裂，让山坡上躺着的上百人牙齿打颤。这是1950年11月27日夜，朝鲜北部的群山，温度计已降到零下三十度。\n刘文彬来自山东的一个村子，穿着棉军装和胶底布鞋。三周前，他趁着夜色、不点灯火，和所有人一样跨过鸭绿江。他的连队夜行昼伏，躲着飞机。\n排长赵把最后一点东西分给大家：几个冻得像石头的土豆。刘文彬把一个夹在腋下，想把它焐软。他见过战友在雪里睡着，再没醒来。\n山下谷地里是柳潭里的海军陆战队。能听见他们的发电机声和说话声。赵检查了自己的冲锋枪和挂在脖子上的军号。\n“号一响，”他低声说，“就别停。停下来，就冻住了。”"
+      },
+      "narracion_fin": {
+        "es": "Al amanecer, las cornetas callan. La compañía de Liu ha tomado una loma y ha perdido a la mitad de sus hombres; muchos no por las balas, sino por el frío. Liu tiene los pies dentro de las zapatillas como dos piedras. Zhao está sentado contra una roca, cubierto de escarcha, con la corneta en la mano. No se mueve. Liu le cierra el abrigo y le quita la corneta con cuidado. Arriba, los aviones enemigos empiezan a zumbar. Hay que esconderse otra vez hasta la noche.",
+        "en": "At dawn the bugles fall silent. Liu's company has taken a knoll and lost half its men, many of them not to bullets but to the cold. Liu's feet are like two stones inside his cloth shoes. Zhao is sitting against a rock, covered in frost, the bugle in his hand. He does not move. Liu closes his coat for him and carefully takes the bugle. Overhead, the enemy aircraft begin to drone. They must hide again until nightfall.",
+        "zh": "天亮时，军号停了。刘文彬的连队拿下一座山头，也折了一半人；许多人不是死于子弹，而是死于严寒。刘文彬的脚在布鞋里像两块石头。赵靠着一块岩石坐着，浑身白霜，手里还握着军号。他不动了。刘文彬替他拉好衣襟，轻轻取下军号。山上，敌人的飞机开始嗡嗡作响。又得躲到天黑。"
+      }
+    },
+    {
+      "formato": 1,
+      "id": "corea_calma_matutina_5",
+      "nombre": {
+        "es": "Hacia el mar",
+        "en": "To the Sea",
+        "zh": "向海"
+      },
+      "plantilla": "evacuacion",
+      "mapa": "guerra_de_corea_chosin",
+      "ficha_mapa": {
+        "formato": 1,
+        "generador": 1,
+        "id": "guerra_de_corea_chosin",
+        "orden": 303,
+        "nombre": "El embalse de Chosin",
+        "descripcion": "Noviembre y diciembre de 1950. Montañas a cuarenta grados bajo cero, el embalse helado y una sola carretera hacia el mar: la retirada de los marines entre ocho divisiones chinas.",
+        "guerra": "corea",
+        "historico": true,
+        "bioma": "campo",
+        "paisaje": "nieve",
+        "tamano": 1600,
+        "semilla": 1127,
+        "relieve": 0.85,
+        "num_banderas": 7,
+        "num_pueblos": 3,
+        "vegetacion": 0.35,
+        "aviacion": true,
+        "armada": false,
+        "blindados": true,
+        "nombres_banderas": [
+          "Yudam-ni",
+          "La colina 1282",
+          "El paso de Toktong",
+          "Hagaru-ri",
+          "La pista de Hagaru",
+          "El paso de Funchilin",
+          "Koto-ri"
+        ],
+        "orden_banderas": true,
+        "equipos": {
+          "A": {
+            "nombre": "Voluntarios del Pueblo Chino",
+            "nacion": "china_corea"
+          },
+          "B": {
+            "nombre": "Estados Unidos y la ONU",
+            "nacion": "eeuu_corea"
+          }
+        },
+        "nombres_pueblos": [
+          "Yudam-ni",
+          "Hagaru-ri",
+          "Koto-ri"
+        ],
+        "helicopteros": true
+      },
+      "equipo_jugador": "B",
+      "dificultad": "normal",
+      "bots": {
+        "B": 16,
+        "A": 18
+      },
+      "tickets": {
+        "B": 150,
+        "A": 150
+      },
+      "tiempo_limite": 0,
+      "objetivos": [
+        {
+          "tipo": "defender",
+          "bandera": 6,
+          "segundos": 180
+        },
+        {
+          "tipo": "eliminar",
+          "cantidad": 8
+        }
+      ],
+      "semilla": 5105,
+      "briefing": {
+        "es": "Diciembre de 1950, Hagaru-ri. Con la 1.ª División de Marines, defiende la zona de aterrizaje junto a la pista hasta que llegue la evacuación de los heridos. Los voluntarios chinos atacan desde las colinas; los Corsair pueden soltar napalm muy cerca de ti.",
+        "en": "December 1950, Hagaru-ri. With the 1st Marine Division, defend the landing zone by the airstrip until the evacuation of the wounded arrives. The Chinese volunteers attack from the hills; the Corsairs may drop napalm very close to you.",
+        "zh": "1950年12月，下碣隅里。随第1海军陆战师，守住机场旁的着陆区，直到伤员撤离完毕。中国志愿军从山上进攻；海盗式飞机可能把凝固汽油弹投到离你很近的地方。"
+      },
+      "hora": "dia",
+      "clima": "viento",
+      "capitulo": {
+        "es": "Capítulo 5",
+        "en": "Chapter 5",
+        "zh": "第5章"
+      },
+      "narracion_inicio": {
+        "es": "En Hagaru-ri los motores de los aviones de transporte no se apagan nunca: si se paran, el frío no los deja arrancar. Despegan cargados de heridos desde una pista excavada a mano en la tierra helada, entre montones de nieve sucia y cajas de munición.\nEs principios de diciembre de mil novecientos cincuenta. La 1.ª División de Marines ha salido de Yudam-ni rodeada por varias divisiones chinas y baja por la única carretera hacia el puerto de Hungnam. Su general lo ha dicho a los periodistas: no es una retirada, es un ataque en otra dirección.\nRay Delgado lleva la cara envuelta en una bufanda tiesa de escarcha. Las raciones de lata están congeladas; los fusiles, a veces, también. Kenny Ahn lleva tres días sin dormir.\nUn helicóptero H-13 se posa junto a la pista con su burbuja de cristal y dos camillas atadas a los patines. El piloto grita algo y señala la colina: los chinos bajan otra vez.\n«Hay que aguantar la pista hasta que salga el último herido», dice Delgado. «Nadie se queda aquí.»",
+        "en": "At Hagaru-ri the transport planes' engines are never switched off: if they stop, the cold will not let them start again. They take off loaded with wounded from a strip dug by hand out of the frozen ground, between heaps of dirty snow and ammunition boxes.\nIt is early December, nineteen fifty. The 1st Marine Division has broken out of Yudam-ni, surrounded by several Chinese divisions, and is coming down the only road towards the port of Hungnam. Its general has told the reporters: this is not a retreat, it is an attack in another direction.\nRay Delgado's face is wrapped in a scarf stiff with frost. The canned rations are frozen; sometimes so are the rifles. Kenny Ahn has not slept for three days.\nAn H-13 helicopter settles beside the strip with its glass bubble and two litters strapped to its skids. The pilot shouts something and points at the hill: the Chinese are coming down again.\n“We hold the strip until the last wounded man is out,” says Delgado. “Nobody stays here.”",
+        "zh": "在下碣隅里，运输机的发动机从不熄火：一停，严寒就再也打不着。它们从冻土上硬挖出来的简易机场起飞，装满伤员，周围是脏雪堆和弹药箱。\n这是1950年12月初。第1海军陆战师已从柳潭里突围，被几个中国师包围，正沿着唯一一条公路向兴南港撤退。他们的将军对记者说：这不是撤退，是向另一个方向进攻。\n雷·德尔加多脸上裹着一条冻硬的围巾。罐头口粮冻住了；步枪有时也冻住。肯尼·安已经三天没睡。\n一架H-13直升机在跑道旁降落，玻璃气泡机身，滑橇上绑着两副担架。飞行员喊着什么，指向山头：中国人又下来了。\n“得守住跑道，直到最后一个伤员起飞，”德尔加多说，“谁也不许留在这儿。”"
+      },
+      "narracion_fin": {
+        "es": "El último avión de heridos despega rozando la nieve y se pierde entre las nubes. En la pista quedan cajas vacías, huellas y un silencio que zumba. La columna se pone en marcha hacia el sur, hacia Koto-ri, hacia el mar. Delgado camina detrás de un camión que lleva a los muertos; la división se ha negado a dejarlos. En una cuneta encuentra a un soldado chino casi congelado, con una corneta en la mano. Lo sube al camión de los prisioneros y le echa su manta por encima. No sabe su nombre. Se llama Liu Wenbin.",
+        "en": "The last plane of wounded takes off skimming the snow and disappears into the clouds. On the strip there are empty boxes, footprints and a humming silence. The column sets off south, towards Koto-ri, towards the sea. Delgado walks behind a truck carrying the dead; the division has refused to leave them. In a ditch he finds a Chinese soldier, nearly frozen, with a bugle in his hand. He lifts him onto the prisoners' truck and throws his blanket over him. He does not know his name. It is Liu Wenbin.",
+        "zh": "最后一架伤员运输机擦着雪面起飞，消失在云里。跑道上只剩空箱子、脚印和一片嗡嗡作响的寂静。纵队出发向南，向古土里，向大海。德尔加多走在一辆运死者的卡车后面；师里拒绝把他们留下。在一条沟里，他发现一个几乎冻僵的中国士兵，手里还握着军号。他把他扶上战俘卡车，给他盖上自己的毯子。他不知道他的名字。他叫刘文彬。"
+      }
+    },
+    {
+      "formato": 1,
+      "id": "corea_calma_matutina_6",
+      "nombre": {
+        "es": "La colina 931",
+        "en": "Hill 931",
+        "zh": "931高地"
+      },
+      "plantilla": "defensa",
+      "mapa": "guerra_de_corea_corazon_roto",
+      "ficha_mapa": {
+        "formato": 1,
+        "generador": 1,
+        "id": "guerra_de_corea_corazon_roto",
+        "orden": 304,
+        "nombre": "La Cresta del Corazón Roto",
+        "descripcion": "Septiembre y octubre de 1951. Una cresta de picos de granito con búnkeres excavados en la roca: un mes de asaltos de la 2.ª División de Infantería y del batallón francés contra los norcoreanos.",
+        "guerra": "corea",
+        "historico": true,
+        "bioma": "campo",
+        "paisaje": "montana",
+        "tamano": 1100,
+        "semilla": 1951,
+        "relieve": 0.9,
+        "num_banderas": 5,
+        "num_pueblos": 1,
+        "vegetacion": 0.3,
+        "aviacion": true,
+        "armada": false,
+        "blindados": true,
+        "nombres_banderas": [
+          "El valle de Mundung-ni",
+          "La colina 894",
+          "La colina 931",
+          "La colina 851",
+          "La colina 520"
+        ],
+        "orden_banderas": true,
+        "equipos": {
+          "A": {
+            "nombre": "Estados Unidos y la ONU",
+            "nacion": "eeuu_corea"
+          },
+          "B": {
+            "nombre": "Corea del Norte",
+            "nacion": "corea_norte"
+          }
+        },
+        "nombres_pueblos": [
+          "Mundung-ni"
+        ]
+      },
+      "equipo_jugador": "B",
+      "dificultad": "dificil",
+      "bots": {
+        "B": 16,
+        "A": 23
+      },
+      "tickets": {
+        "B": 112,
+        "A": 150
+      },
+      "tiempo_limite": 0,
+      "objetivos": [
+        {
+          "tipo": "defender",
+          "bandera": 4,
+          "segundos": 120
+        },
+        {
+          "tipo": "proteger",
+          "bandera": 4,
+          "segundos": 150,
+          "vida": 900,
+          "clase_objetivo": "deposito",
+          "nombre_objetivo": "Nuestro depósito de munición"
+        },
+        {
+          "tipo": "eliminar",
+          "cantidad": 12
+        }
+      ],
+      "semilla": 5106,
+      "briefing": {
+        "es": "Septiembre de 1951, Cresta del Corazón Roto. Con el Ejército Popular de Corea, defiende las posiciones de la colina 931, protege el depósito de munición del búnker y rechaza el asalto de la 2.ª División de Infantería estadounidense y del batallón francés. Sal a las trincheras cuando pare la artillería.",
+        "en": "September 1951, Heartbreak Ridge. With the Korean People's Army, defend the positions on Hill 931, protect the bunker's ammunition dump and drive back the assault of the US 2nd Infantry Division and the French battalion. Go out to the trenches when the artillery stops.",
+        "zh": "1951年9月，伤心岭。随朝鲜人民军，守住931高地阵地，保护掩体中的弹药库，击退美国第2步兵师和法国营的进攻。炮击一停就进入战壕。"
+      },
+      "hora": "dia",
+      "clima": "niebla",
+      "capitulo": {
+        "es": "Capítulo 6",
+        "en": "Chapter 6",
+        "zh": "第6章"
+      },
+      "narracion_inicio": {
+        "es": "La montaña tiembla. Desde hace días la artillería de la ONU dispara sobre la cresta sin parar, y dentro del búnker de troncos y roca la tierra cae del techo como una lluvia fina. Cuando un proyectil revienta cerca, a Ri Chol-jin se le tapan los oídos y durante unos segundos el mundo es solo un pitido.\nEs septiembre de mil novecientos cincuenta y uno. En Kaesong se habla de paz, pero en estas montañas del este cada colina se paga con cientos de vidas. Los americanos la llaman la Cresta del Corazón Roto.\nRi tiene diecisiete años y es de un pueblo de pescadores de la costa. Lo reclutaron hace seis meses. El cabo Pak, que está en la guerra desde el primer día, le ha enseñado a limpiar la ametralladora y a dormir sentado.\n«Cuando pare la artillería, vendrán», le dice Pak. «Entonces salimos a las trincheras. Ni antes ni después.»\nFuera, la niebla se pega a las laderas peladas. Ri escribe una carta a su madre que no sabe cómo enviar. Luego, de golpe, los cañones se callan.",
+        "en": "The mountain shakes. For days the UN artillery has been firing on the ridge without a pause, and inside the bunker of logs and rock the earth falls from the roof like fine rain. When a shell bursts nearby, Ri Chol-jin's ears close up and for a few seconds the world is only a whistle.\nIt is September, nineteen fifty-one. At Kaesong there is talk of peace, but in these eastern mountains every hill is paid for with hundreds of lives. The Americans call it Heartbreak Ridge.\nRi is seventeen and comes from a fishing village on the coast. He was conscripted six months ago. Corporal Pak, who has been in the war since the first day, has taught him to clean the machine gun and to sleep sitting up.\n“When the artillery stops, they'll come,” Pak tells him. “Then we go out to the trenches. Not before, not after.”\nOutside, the fog clings to the bare slopes. Ri writes a letter to his mother that he does not know how to send. Then, all at once, the guns fall silent.",
+        "zh": "山在颤抖。连日来，联合国军的炮兵不停轰击山脊，原木和岩石掩体里，泥土像细雨一样从顶上落下。炮弹在近处炸开时，李哲镇耳朵堵住，有几秒钟，世界只剩一阵耳鸣。\n这是1951年9月。开城在谈和平，但在这片东部群山，每一座山头都要用几百条命去换。美国人叫它伤心岭。\n李哲镇十七岁，来自东海岸一个渔村。六个月前被征入伍。从开战第一天就在军中的朴下士教他擦机枪，教他坐着睡觉。\n“炮一停，他们就上来，”朴说，“那时我们就出掩体进战壕。不能早，也不能晚。”\n外面，雾贴着光秃的山坡。李哲镇给母亲写信，却不知道该怎么寄。然后，炮声突然停了。"
+      },
+      "narracion_fin": {
+        "es": "La colina aguanta ese día y otro más. Después, una mañana de octubre, llega la orden de replegarse a la cresta siguiente. Ri Chol-jin baja por la ladera ayudando a Pak, que cojea con la pierna vendada. Detrás, los soldados del otro bando suben a la cumbre, y a nadie le quedan fuerzas para mirarlos. En el bolsillo de Ri sigue la carta a su madre. Pak le da una palmada en la espalda. «Mándala cuando lleguemos», le dice. Ri asiente, aunque los dos saben que no hay adónde llegar.",
+        "en": "The hill holds that day and the next. Then, one October morning, the order comes to fall back to the next ridge. Ri Chol-jin goes down the slope helping Pak, who limps on a bandaged leg. Behind them the soldiers of the other side climb to the summit, and nobody has the strength left to watch them. The letter to his mother is still in Ri's pocket. Pak pats him on the back. “Send it when we get there,” he says. Ri nods, though they both know there is nowhere to get to.",
+        "zh": "这座山守住了那天，又守住了第二天。后来，十月的一个早晨，命令下来了：撤到下一道山脊。李哲镇扶着腿缠绷带的朴下士下山。身后，另一方的士兵登上山顶，谁也没有力气再看他们一眼。李哲镇口袋里还装着给母亲的信。朴拍拍他的背。“等我们到了再寄，”他说。李哲镇点点头，尽管两个人都知道，没有哪里可到了。"
+      }
+    },
+    {
+      "formato": 1,
+      "id": "corea_calma_matutina_7",
+      "nombre": {
+        "es": "La última colina",
+        "en": "The Last Hill",
+        "zh": "最后一座山头"
+      },
+      "plantilla": "supervivencia",
+      "mapa": "guerra_de_corea_pork_chop",
+      "ficha_mapa": {
+        "formato": 1,
+        "generador": 1,
+        "id": "guerra_de_corea_pork_chop",
+        "orden": 305,
+        "nombre": "La colina Pork Chop",
+        "descripcion": "Abril y julio de 1953. Una colina pelada con forma de chuleta, trincheras, alambradas y bengalas: se luchaba por ella mientras en Panmunjom se negociaba la paz.",
+        "guerra": "corea",
+        "historico": true,
+        "bioma": "campo",
+        "paisaje": "montana",
+        "tamano": 900,
+        "semilla": 1953,
+        "relieve": 0.7,
+        "num_banderas": 5,
+        "num_pueblos": 1,
+        "vegetacion": 0.1,
+        "aviacion": true,
+        "armada": false,
+        "blindados": true,
+        "nombres_banderas": [
+          "La colina Hasakkol",
+          "El valle de Pokkae",
+          "La cima de Pork Chop",
+          "La colina Erie",
+          "La colina Arsenal"
+        ],
+        "orden_banderas": true,
+        "equipos": {
+          "A": {
+            "nombre": "Voluntarios del Pueblo Chino",
+            "nacion": "china_corea",
+            "tuneles": 2
+          },
+          "B": {
+            "nombre": "Estados Unidos y la ONU",
+            "nacion": "eeuu_corea"
+          }
+        },
+        "nombres_pueblos": [
+          "Chorwon"
+        ]
+      },
+      "equipo_jugador": "B",
+      "dificultad": "dificil",
+      "bots": {
+        "B": 18,
+        "A": 26
+      },
+      "tickets": {
+        "B": 112,
+        "A": 150
+      },
+      "tiempo_limite": 0,
+      "objetivos": [
+        {
+          "tipo": "sobrevivir",
+          "segundos": 240
+        },
+        {
+          "tipo": "eliminar",
+          "cantidad": 20
+        }
+      ],
+      "semilla": 5107,
+      "briefing": {
+        "es": "Abril de 1953, colina Pork Chop. Con la 7.ª División de Infantería, aguanta en las trincheras las oleadas chinas de la noche y abate a muchos de ellos hasta que llegue el relevo. Los chinos salen de túneles excavados bajo las colinas: escucha las cornetas para saber por dónde vienen.",
+        "en": "April 1953, Pork Chop Hill. With the 7th Infantry Division, hold the trenches against the Chinese night assaults and cut many of them down until relief arrives. The Chinese come out of tunnels dug under the hills: listen for the bugles to know where they are coming from.",
+        "zh": "1953年4月，猪排山。随第7步兵师，在战壕中顶住中国军队的夜间波次进攻，大量杀伤敌人，直到换防部队抵达。中国士兵从山下挖的坑道里出来：听军号判断他们从哪个方向来。"
+      },
+      "hora": "noche",
+      "clima": "despejado",
+      "capitulo": {
+        "es": "Capítulo 7",
+        "en": "Chapter 7",
+        "zh": "第7章"
+      },
+      "narracion_inicio": {
+        "es": "Las bengalas bajan despacio, colgadas de sus paracaídas, y lo pintan todo de un blanco tembloroso: los sacos terreros, la alambrada, los cráteres llenos de agua. Cuando se apagan, la oscuridad parece más negra. Y en la oscuridad, al otro lado del valle, alguien sopla una corneta.\nEs la noche del dieciséis de abril de mil novecientos cincuenta y tres. En Panmunjom se negocia la paz desde hace casi dos años. Aquí, en una colina pelada que los soldados llaman Pork Chop por su forma de chuleta, unos pocos hombres de la 7.ª División de Infantería esperan el ataque chino.\nEddie Brooks, de Detroit, tiene veinte años y lleva tres meses en Corea. En su sección hay blancos, negros, un puertorriqueño y dos soldados surcoreanos agregados; hace solo dos años el ejército no los habría dejado compartir trinchera.\nEl sargento Morales reparte granadas como quien reparte cartas. «Que nadie diga que esta colina no importa», dice. «Para nosotros es la única que hay.»\nLa corneta suena otra vez, más cerca. Brooks quita el seguro de la carabina.",
+        "en": "The flares come down slowly, hanging from their parachutes, and paint everything a trembling white: the sandbags, the wire, the craters full of water. When they go out the darkness seems blacker. And in the darkness, across the valley, someone blows a bugle.\nIt is the night of the sixteenth of April, nineteen fifty-three. At Panmunjom they have been negotiating peace for almost two years. Here, on a bare hill the soldiers call Pork Chop for its shape, a handful of men of the 7th Infantry Division wait for the Chinese attack.\nEddie Brooks, from Detroit, is twenty and has been in Korea for three months. In his section there are white men, black men, a Puerto Rican and two attached South Korean soldiers; only two years ago the army would not have let them share a trench.\nSergeant Morales hands out grenades like playing cards. “Don't let anyone tell you this hill doesn't matter,” he says. “For us it's the only one there is.”\nThe bugle sounds again, closer. Brooks takes the safety off his carbine.",
+        "zh": "照明弹挂在降落伞下慢慢落下，把一切照成颤抖的白色：沙袋、铁丝网、积水的弹坑。它们一灭，黑暗显得更黑。而在山谷对面的黑暗里，有人吹响了军号。\n这是1953年4月16日夜。板门店的和谈已经谈了将近两年。这里，一座士兵们因其形状像猪排而叫作“猪排山”的光秃山头上，第7步兵师的少数人正等着中国军队的进攻。\n来自底特律的埃迪·布鲁克斯二十岁，到朝鲜三个月。他们排里有白人、黑人、一个波多黎各人和两名配属的韩国士兵；仅仅两年前，军队还不会让他们同处一条战壕。\n莫拉莱斯中士像发牌一样分发手榴弹。“谁也别说不重要，”他说，“对我们来说，这是唯一的一座。”\n军号又响了，更近了。布鲁克斯打开卡宾枪的保险。"
+      },
+      "narracion_fin": {
+        "es": "Al amanecer llegan los refuerzos por la ladera de atrás, agachados, con cajas de munición y café frío. Pork Chop sigue siendo de la 7.ª División, aunque de la trinchera de Brooks solo quedan él, Morales y uno de los soldados surcoreanos, Lee, que no ha soltado la radio en toda la noche. En julio, tras otra batalla, el mando decidirá abandonar la colina: no vale tantas vidas. Brooks todavía no lo sabe. Ahora solo mira salir el sol sobre un valle lleno de humo y piensa que, por una mañana más, ha visto amanecer.",
+        "en": "At dawn the reinforcements arrive up the back slope, bent double, with ammunition boxes and cold coffee. Pork Chop still belongs to the 7th Division, though all that is left of Brooks's trench is him, Morales and one of the South Korean soldiers, Lee, who has not let go of the radio all night. In July, after another battle, the command will decide to give up the hill: it is not worth so many lives. Brooks does not know that yet. For now he just watches the sun rise over a valley full of smoke and thinks that, for one more morning, he has seen the dawn.",
+        "zh": "天亮时，增援从后山坡上来，弯着腰，带着弹药箱和冷咖啡。猪排山仍属于第7步兵师，尽管布鲁克斯的战壕里只剩他、莫拉莱斯和一名韩国士兵李，李整夜都没放下无线电。到了七月，又一场战斗之后，指挥部决定放弃这座山：它不值得这么多条命。布鲁克斯还不知道。此刻他只看太阳从满是烟雾的山谷上升起，想着自己又多看见了一个早晨。"
+      }
     }
-   ],
-   "semilla": 5103,
-   "briefing": {
-    "es": "15 de septiembre de 1950. Desembarca con la 1.ª División de Marines en Inchon, toma la costa desde Wolmido hasta las playas Roja y Azul y silencia la batería que dispara sobre las lanchas. La marea manda: muévete deprisa antes de que el agua se retire.",
-    "en": "15 September 1950. Land with the 1st Marine Division at Inchon, take the shore from Wolmido to Red and Blue Beaches and silence the battery firing on the landing craft. The tide is in charge: move fast before the water goes out."
-   },
-   "hora": "atardecer",
-   "clima": "niebla",
-   "capitulo": {
-    "es": "Capítulo 3",
-    "en": "Chapter 3"
-   },
-   "narracion_inicio": {
-    "es": "El mar de Inchon respira como un animal enorme: dos veces al día se retira kilómetros y deja al aire un barro negro donde una lancha se quedaría clavada como una mosca en la miel. Solo hay unas horas de agua alta. Si llegan tarde, se quedan en el fango.\nEs el quince de septiembre de mil novecientos cincuenta. Desde el amanecer, los destructores y los Corsair martillean la isla de Wolmido, y por la tarde el humo cubre el puerto como una niebla sucia.\nEl sargento Ray Delgado, de la 1.ª División de Marines, se agarra al borde del tractor anfibio. El motor ruge; huele a gasóleo y a mareo. A su lado, el soldado Kenny Ahn, un coreano americano de Los Ángeles, revisa las escalas de madera que llevan para trepar al dique.\n«Sargento, ¿cuánto mide ese muro?»\n«Lo bastante para que no te dé tiempo a pensar», dice Delgado. «Subes, saltas y corres. Lo demás, luego.»\nLa radio crepita: la marea está en lo más alto. Delante, entre el humo, aparece la playa Roja. No es una playa: es un muro de piedra.",
-    "en": "The sea at Inchon breathes like an enormous animal: twice a day it pulls back for miles and leaves bare a black mud in which a landing craft would stick like a fly in honey. There are only a few hours of high water. Arrive late and you are stuck in the mud.\nIt is the fifteenth of September, nineteen fifty. Since dawn the destroyers and the Corsairs have been hammering Wolmido island, and by afternoon the smoke covers the harbour like a dirty fog.\nSergeant Ray Delgado of the 1st Marine Division grips the side of the amphibious tractor. The engine roars; it smells of diesel and seasickness. Beside him, Private Kenny Ahn, a Korean American from Los Angeles, checks the wooden ladders they are carrying to climb the sea wall.\n“Sergeant, how high is that wall?”\n“High enough that you won't have time to think,” says Delgado. “You climb, you jump and you run. Everything else, later.”\nThe radio crackles: the tide is at its highest. Ahead, through the smoke, Red Beach appears. It is not a beach: it is a wall of stone."
-   },
-   "narracion_fin": {
-    "es": "Cae la noche sobre Inchon y la marea se retira, dejando las lanchas varadas en el fango como ballenas cansadas. Pero los marines ya están arriba: en el cementerio, en la colina del Observatorio, en las calles. Delgado se sienta en el dique con las manos temblando. Kenny Ahn habla en coreano con un anciano que ha salido de un sótano; el hombre llora y señala hacia Seúl. «Dice que su hija está allí», traduce Kenny. Delgado mira al este. «Pues allí vamos.»",
-    "en": "Night falls on Inchon and the tide goes out, leaving the landing craft stranded in the mud like tired whales. But the marines are already up: in the cemetery, on Observatory Hill, in the streets. Delgado sits on the sea wall with his hands shaking. Kenny Ahn is speaking Korean with an old man who has come out of a cellar; the man is weeping and pointing towards Seoul. “He says his daughter is there,” Kenny translates. Delgado looks east. “Then that's where we're going.”"
-   }
-  },
-  {
-   "formato": 1,
-   "id": "corea_calma_matutina_4",
-   "nombre": {
-    "es": "Cornetas en Yudam-ni",
-    "en": "Bugles at Yudam-ni"
-   },
-   "plantilla": "asalto",
-   "mapa": "guerra_de_corea_chosin",
-   "ficha_mapa": {
-    "formato": 1,
-    "generador": 1,
-    "id": "guerra_de_corea_chosin",
-    "orden": 303,
-    "nombre": "El embalse de Chosin",
-    "descripcion": "Noviembre y diciembre de 1950. Montañas a cuarenta grados bajo cero, el embalse helado y una sola carretera hacia el mar: la retirada de los marines entre ocho divisiones chinas.",
-    "guerra": "corea",
-    "historico": true,
-    "bioma": "campo",
-    "paisaje": "nieve",
-    "tamano": 1600,
-    "semilla": 1127,
-    "relieve": 0.85,
-    "num_banderas": 7,
-    "num_pueblos": 3,
-    "vegetacion": 0.35,
-    "aviacion": true,
-    "armada": false,
-    "blindados": true,
-    "nombres_banderas": [
-     "Yudam-ni",
-     "La colina 1282",
-     "El paso de Toktong",
-     "Hagaru-ri",
-     "La pista de Hagaru",
-     "El paso de Funchilin",
-     "Koto-ri"
-    ],
-    "orden_banderas": true,
-    "equipos": {
-     "A": {
-      "nombre": "Voluntarios del Pueblo Chino",
-      "nacion": "china_corea"
-     },
-     "B": {
-      "nombre": "Estados Unidos y la ONU",
-      "nacion": "eeuu_corea"
-     }
-    },
-    "nombres_pueblos": [
-     "Yudam-ni",
-     "Hagaru-ri",
-     "Koto-ri"
-    ],
-    "helicopteros": true
-   },
-   "equipo_jugador": "A",
-   "dificultad": "normal",
-   "bots": {
-    "A": 14,
-    "B": 16
-   },
-   "tickets": {
-    "A": 150,
-    "B": 150
-   },
-   "tiempo_limite": 0,
-   "objetivos": [
-    {
-     "tipo": "capturar",
-     "bandera": 1
-    },
-    {
-     "tipo": "capturar",
-     "bandera": 2
-    },
-    {
-     "tipo": "capturar",
-     "bandera": 3
-    },
-    {
-     "tipo": "defender",
-     "bandera": 3,
-     "segundos": 90
-    }
-   ],
-   "semilla": 5104,
-   "briefing": {
-    "es": "Noche del 27 de noviembre de 1950, embalse de Chosin. Con el Ejército Popular de Voluntarios, asalta una a una las colinas que rodean Yudam-ni y aguanta la última. Hace treinta grados bajo cero: muévete, porque quedarse quieto también mata.",
-    "en": "Night of 27 November 1950, the Chosin Reservoir. With the People's Volunteer Army, assault the hills around Yudam-ni one by one and hold the last. It is thirty below zero: keep moving, because standing still kills too."
-   },
-   "hora": "noche",
-   "clima": "viento",
-   "capitulo": {
-    "es": "Capítulo 4",
-    "en": "Chapter 4"
-   },
-   "narracion_inicio": {
-    "es": "El frío no se siente: se oye. Cruje en la nieve, chasquea en los árboles, hace castañetear los dientes de cien hombres tumbados en la ladera. Es la noche del veintisiete de noviembre de mil novecientos cincuenta, en las montañas del norte de Corea, y el termómetro ha bajado de treinta grados bajo cero.\nLiu Wenbin, de una aldea de Shandong, lleva un uniforme de algodón acolchado y zapatillas de tela con suela de goma. Hace tres semanas cruzó el río Yalu de noche, sin luces, como todos. Su compañía camina de noche y se esconde de día para que los aviones no la vean.\nEl jefe de pelotón, Zhao, reparte lo último que queda: unas patatas heladas, duras como piedras. Liu se mete una bajo el brazo para ablandarla. Ha visto a compañeros dormirse en la nieve y no despertar.\nAbajo, en el valle, están los marines de Yudam-ni. Se oyen sus generadores y alguna voz. Zhao comprueba su subfusil y la corneta que lleva colgada al cuello.\n«Cuando suene», susurra, «no te pares. Si te paras, te congelas.»",
-    "en": "You do not feel the cold: you hear it. It creaks in the snow, cracks in the trees, sets the teeth of a hundred men lying on the slope chattering. It is the night of the twenty-seventh of November, nineteen fifty, in the mountains of northern Korea, and the thermometer has fallen below thirty degrees of frost.\nLiu Wenbin, from a village in Shandong, wears a padded cotton uniform and cloth shoes with rubber soles. Three weeks ago he crossed the Yalu river at night, without lights, like everyone else. His company marches by night and hides by day so the aircraft will not see it.\nThe platoon leader, Zhao, hands out the last of the food: a few frozen potatoes, hard as stones. Liu tucks one under his arm to soften it. He has seen comrades fall asleep in the snow and never wake.\nDown in the valley are the marines at Yudam-ni. Their generators can be heard, and the odd voice. Zhao checks his submachine gun and the bugle hanging round his neck.\n“When it sounds,” he whispers, “don't stop. If you stop, you freeze.”"
-   },
-   "narracion_fin": {
-    "es": "Al amanecer, las cornetas callan. La compañía de Liu ha tomado una loma y ha perdido a la mitad de sus hombres; muchos no por las balas, sino por el frío. Liu tiene los pies dentro de las zapatillas como dos piedras. Zhao está sentado contra una roca, cubierto de escarcha, con la corneta en la mano. No se mueve. Liu le cierra el abrigo y le quita la corneta con cuidado. Arriba, los aviones enemigos empiezan a zumbar. Hay que esconderse otra vez hasta la noche.",
-    "en": "At dawn the bugles fall silent. Liu's company has taken a knoll and lost half its men, many of them not to bullets but to the cold. Liu's feet are like two stones inside his cloth shoes. Zhao is sitting against a rock, covered in frost, the bugle in his hand. He does not move. Liu closes his coat for him and carefully takes the bugle. Overhead, the enemy aircraft begin to drone. They must hide again until nightfall."
-   }
-  },
-  {
-   "formato": 1,
-   "id": "corea_calma_matutina_5",
-   "nombre": {
-    "es": "Hacia el mar",
-    "en": "To the Sea"
-   },
-   "plantilla": "evacuacion",
-   "mapa": "guerra_de_corea_chosin",
-   "ficha_mapa": {
-    "formato": 1,
-    "generador": 1,
-    "id": "guerra_de_corea_chosin",
-    "orden": 303,
-    "nombre": "El embalse de Chosin",
-    "descripcion": "Noviembre y diciembre de 1950. Montañas a cuarenta grados bajo cero, el embalse helado y una sola carretera hacia el mar: la retirada de los marines entre ocho divisiones chinas.",
-    "guerra": "corea",
-    "historico": true,
-    "bioma": "campo",
-    "paisaje": "nieve",
-    "tamano": 1600,
-    "semilla": 1127,
-    "relieve": 0.85,
-    "num_banderas": 7,
-    "num_pueblos": 3,
-    "vegetacion": 0.35,
-    "aviacion": true,
-    "armada": false,
-    "blindados": true,
-    "nombres_banderas": [
-     "Yudam-ni",
-     "La colina 1282",
-     "El paso de Toktong",
-     "Hagaru-ri",
-     "La pista de Hagaru",
-     "El paso de Funchilin",
-     "Koto-ri"
-    ],
-    "orden_banderas": true,
-    "equipos": {
-     "A": {
-      "nombre": "Voluntarios del Pueblo Chino",
-      "nacion": "china_corea"
-     },
-     "B": {
-      "nombre": "Estados Unidos y la ONU",
-      "nacion": "eeuu_corea"
-     }
-    },
-    "nombres_pueblos": [
-     "Yudam-ni",
-     "Hagaru-ri",
-     "Koto-ri"
-    ],
-    "helicopteros": true
-   },
-   "equipo_jugador": "B",
-   "dificultad": "normal",
-   "bots": {
-    "B": 16,
-    "A": 18
-   },
-   "tickets": {
-    "B": 150,
-    "A": 150
-   },
-   "tiempo_limite": 0,
-   "objetivos": [
-    {
-     "tipo": "defender",
-     "bandera": 6,
-     "segundos": 180
-    },
-    {
-     "tipo": "eliminar",
-     "cantidad": 8
-    }
-   ],
-   "semilla": 5105,
-   "briefing": {
-    "es": "Diciembre de 1950, Hagaru-ri. Con la 1.ª División de Marines, defiende la zona de aterrizaje junto a la pista hasta que llegue la evacuación de los heridos. Los voluntarios chinos atacan desde las colinas; los Corsair pueden soltar napalm muy cerca de ti.",
-    "en": "December 1950, Hagaru-ri. With the 1st Marine Division, defend the landing zone by the airstrip until the evacuation of the wounded arrives. The Chinese volunteers attack from the hills; the Corsairs may drop napalm very close to you."
-   },
-   "hora": "dia",
-   "clima": "viento",
-   "capitulo": {
-    "es": "Capítulo 5",
-    "en": "Chapter 5"
-   },
-   "narracion_inicio": {
-    "es": "En Hagaru-ri los motores de los aviones de transporte no se apagan nunca: si se paran, el frío no los deja arrancar. Despegan cargados de heridos desde una pista excavada a mano en la tierra helada, entre montones de nieve sucia y cajas de munición.\nEs principios de diciembre de mil novecientos cincuenta. La 1.ª División de Marines ha salido de Yudam-ni rodeada por varias divisiones chinas y baja por la única carretera hacia el puerto de Hungnam. Su general lo ha dicho a los periodistas: no es una retirada, es un ataque en otra dirección.\nRay Delgado lleva la cara envuelta en una bufanda tiesa de escarcha. Las raciones de lata están congeladas; los fusiles, a veces, también. Kenny Ahn lleva tres días sin dormir.\nUn helicóptero H-13 se posa junto a la pista con su burbuja de cristal y dos camillas atadas a los patines. El piloto grita algo y señala la colina: los chinos bajan otra vez.\n«Hay que aguantar la pista hasta que salga el último herido», dice Delgado. «Nadie se queda aquí.»",
-    "en": "At Hagaru-ri the transport planes' engines are never switched off: if they stop, the cold will not let them start again. They take off loaded with wounded from a strip dug by hand out of the frozen ground, between heaps of dirty snow and ammunition boxes.\nIt is early December, nineteen fifty. The 1st Marine Division has broken out of Yudam-ni, surrounded by several Chinese divisions, and is coming down the only road towards the port of Hungnam. Its general has told the reporters: this is not a retreat, it is an attack in another direction.\nRay Delgado's face is wrapped in a scarf stiff with frost. The canned rations are frozen; sometimes so are the rifles. Kenny Ahn has not slept for three days.\nAn H-13 helicopter settles beside the strip with its glass bubble and two litters strapped to its skids. The pilot shouts something and points at the hill: the Chinese are coming down again.\n“We hold the strip until the last wounded man is out,” says Delgado. “Nobody stays here.”"
-   },
-   "narracion_fin": {
-    "es": "El último avión de heridos despega rozando la nieve y se pierde entre las nubes. En la pista quedan cajas vacías, huellas y un silencio que zumba. La columna se pone en marcha hacia el sur, hacia Koto-ri, hacia el mar. Delgado camina detrás de un camión que lleva a los muertos; la división se ha negado a dejarlos. En una cuneta encuentra a un soldado chino casi congelado, con una corneta en la mano. Lo sube al camión de los prisioneros y le echa su manta por encima. No sabe su nombre. Se llama Liu Wenbin.",
-    "en": "The last plane of wounded takes off skimming the snow and disappears into the clouds. On the strip there are empty boxes, footprints and a humming silence. The column sets off south, towards Koto-ri, towards the sea. Delgado walks behind a truck carrying the dead; the division has refused to leave them. In a ditch he finds a Chinese soldier, nearly frozen, with a bugle in his hand. He lifts him onto the prisoners' truck and throws his blanket over him. He does not know his name. It is Liu Wenbin."
-   }
-  },
-  {
-   "formato": 1,
-   "id": "corea_calma_matutina_6",
-   "nombre": {
-    "es": "La colina 931",
-    "en": "Hill 931"
-   },
-   "plantilla": "defensa",
-   "mapa": "guerra_de_corea_corazon_roto",
-   "ficha_mapa": {
-    "formato": 1,
-    "generador": 1,
-    "id": "guerra_de_corea_corazon_roto",
-    "orden": 304,
-    "nombre": "La Cresta del Corazón Roto",
-    "descripcion": "Septiembre y octubre de 1951. Una cresta de picos de granito con búnkeres excavados en la roca: un mes de asaltos de la 2.ª División de Infantería y del batallón francés contra los norcoreanos.",
-    "guerra": "corea",
-    "historico": true,
-    "bioma": "campo",
-    "paisaje": "montana",
-    "tamano": 1100,
-    "semilla": 1951,
-    "relieve": 0.9,
-    "num_banderas": 5,
-    "num_pueblos": 1,
-    "vegetacion": 0.3,
-    "aviacion": true,
-    "armada": false,
-    "blindados": true,
-    "nombres_banderas": [
-     "El valle de Mundung-ni",
-     "La colina 894",
-     "La colina 931",
-     "La colina 851",
-     "La colina 520"
-    ],
-    "orden_banderas": true,
-    "equipos": {
-     "A": {
-      "nombre": "Estados Unidos y la ONU",
-      "nacion": "eeuu_corea"
-     },
-     "B": {
-      "nombre": "Corea del Norte",
-      "nacion": "corea_norte"
-     }
-    },
-    "nombres_pueblos": [
-     "Mundung-ni"
-    ]
-   },
-   "equipo_jugador": "B",
-   "dificultad": "dificil",
-   "bots": {
-    "B": 16,
-    "A": 23
-   },
-   "tickets": {
-    "B": 112,
-    "A": 150
-   },
-   "tiempo_limite": 0,
-   "objetivos": [
-    {
-     "tipo": "defender",
-     "bandera": 4,
-     "segundos": 120
-    },
-    {
-     "tipo": "proteger",
-     "bandera": 4,
-     "segundos": 150,
-     "vida": 900,
-     "clase_objetivo": "deposito",
-     "nombre_objetivo": "Nuestro depósito de munición"
-    },
-    {
-     "tipo": "eliminar",
-     "cantidad": 12
-    }
-   ],
-   "semilla": 5106,
-   "briefing": {
-    "es": "Septiembre de 1951, Cresta del Corazón Roto. Con el Ejército Popular de Corea, defiende las posiciones de la colina 931, protege el depósito de munición del búnker y rechaza el asalto de la 2.ª División de Infantería estadounidense y del batallón francés. Sal a las trincheras cuando pare la artillería.",
-    "en": "September 1951, Heartbreak Ridge. With the Korean People's Army, defend the positions on Hill 931, protect the bunker's ammunition dump and drive back the assault of the US 2nd Infantry Division and the French battalion. Go out to the trenches when the artillery stops."
-   },
-   "hora": "dia",
-   "clima": "niebla",
-   "capitulo": {
-    "es": "Capítulo 6",
-    "en": "Chapter 6"
-   },
-   "narracion_inicio": {
-    "es": "La montaña tiembla. Desde hace días la artillería de la ONU dispara sobre la cresta sin parar, y dentro del búnker de troncos y roca la tierra cae del techo como una lluvia fina. Cuando un proyectil revienta cerca, a Ri Chol-jin se le tapan los oídos y durante unos segundos el mundo es solo un pitido.\nEs septiembre de mil novecientos cincuenta y uno. En Kaesong se habla de paz, pero en estas montañas del este cada colina se paga con cientos de vidas. Los americanos la llaman la Cresta del Corazón Roto.\nRi tiene diecisiete años y es de un pueblo de pescadores de la costa. Lo reclutaron hace seis meses. El cabo Pak, que está en la guerra desde el primer día, le ha enseñado a limpiar la ametralladora y a dormir sentado.\n«Cuando pare la artillería, vendrán», le dice Pak. «Entonces salimos a las trincheras. Ni antes ni después.»\nFuera, la niebla se pega a las laderas peladas. Ri escribe una carta a su madre que no sabe cómo enviar. Luego, de golpe, los cañones se callan.",
-    "en": "The mountain shakes. For days the UN artillery has been firing on the ridge without a pause, and inside the bunker of logs and rock the earth falls from the roof like fine rain. When a shell bursts nearby, Ri Chol-jin's ears close up and for a few seconds the world is only a whistle.\nIt is September, nineteen fifty-one. At Kaesong there is talk of peace, but in these eastern mountains every hill is paid for with hundreds of lives. The Americans call it Heartbreak Ridge.\nRi is seventeen and comes from a fishing village on the coast. He was conscripted six months ago. Corporal Pak, who has been in the war since the first day, has taught him to clean the machine gun and to sleep sitting up.\n“When the artillery stops, they'll come,” Pak tells him. “Then we go out to the trenches. Not before, not after.”\nOutside, the fog clings to the bare slopes. Ri writes a letter to his mother that he does not know how to send. Then, all at once, the guns fall silent."
-   },
-   "narracion_fin": {
-    "es": "La colina aguanta ese día y otro más. Después, una mañana de octubre, llega la orden de replegarse a la cresta siguiente. Ri Chol-jin baja por la ladera ayudando a Pak, que cojea con la pierna vendada. Detrás, los soldados del otro bando suben a la cumbre, y a nadie le quedan fuerzas para mirarlos. En el bolsillo de Ri sigue la carta a su madre. Pak le da una palmada en la espalda. «Mándala cuando lleguemos», le dice. Ri asiente, aunque los dos saben que no hay adónde llegar.",
-    "en": "The hill holds that day and the next. Then, one October morning, the order comes to fall back to the next ridge. Ri Chol-jin goes down the slope helping Pak, who limps on a bandaged leg. Behind them the soldiers of the other side climb to the summit, and nobody has the strength left to watch them. The letter to his mother is still in Ri's pocket. Pak pats him on the back. “Send it when we get there,” he says. Ri nods, though they both know there is nowhere to get to."
-   }
-  },
-  {
-   "formato": 1,
-   "id": "corea_calma_matutina_7",
-   "nombre": {
-    "es": "La última colina",
-    "en": "The Last Hill"
-   },
-   "plantilla": "supervivencia",
-   "mapa": "guerra_de_corea_pork_chop",
-   "ficha_mapa": {
-    "formato": 1,
-    "generador": 1,
-    "id": "guerra_de_corea_pork_chop",
-    "orden": 305,
-    "nombre": "La colina Pork Chop",
-    "descripcion": "Abril y julio de 1953. Una colina pelada con forma de chuleta, trincheras, alambradas y bengalas: se luchaba por ella mientras en Panmunjom se negociaba la paz.",
-    "guerra": "corea",
-    "historico": true,
-    "bioma": "campo",
-    "paisaje": "montana",
-    "tamano": 900,
-    "semilla": 1953,
-    "relieve": 0.7,
-    "num_banderas": 5,
-    "num_pueblos": 1,
-    "vegetacion": 0.1,
-    "aviacion": true,
-    "armada": false,
-    "blindados": true,
-    "nombres_banderas": [
-     "La colina Hasakkol",
-     "El valle de Pokkae",
-     "La cima de Pork Chop",
-     "La colina Erie",
-     "La colina Arsenal"
-    ],
-    "orden_banderas": true,
-    "equipos": {
-     "A": {
-      "nombre": "Voluntarios del Pueblo Chino",
-      "nacion": "china_corea",
-      "tuneles": 2
-     },
-     "B": {
-      "nombre": "Estados Unidos y la ONU",
-      "nacion": "eeuu_corea"
-     }
-    },
-    "nombres_pueblos": [
-     "Chorwon"
-    ]
-   },
-   "equipo_jugador": "B",
-   "dificultad": "dificil",
-   "bots": {
-    "B": 18,
-    "A": 26
-   },
-   "tickets": {
-    "B": 112,
-    "A": 150
-   },
-   "tiempo_limite": 0,
-   "objetivos": [
-    {
-     "tipo": "sobrevivir",
-     "segundos": 240
-    },
-    {
-     "tipo": "eliminar",
-     "cantidad": 20
-    }
-   ],
-   "semilla": 5107,
-   "briefing": {
-    "es": "Abril de 1953, colina Pork Chop. Con la 7.ª División de Infantería, aguanta en las trincheras las oleadas chinas de la noche y abate a muchos de ellos hasta que llegue el relevo. Los chinos salen de túneles excavados bajo las colinas: escucha las cornetas para saber por dónde vienen.",
-    "en": "April 1953, Pork Chop Hill. With the 7th Infantry Division, hold the trenches against the Chinese night assaults and cut many of them down until relief arrives. The Chinese come out of tunnels dug under the hills: listen for the bugles to know where they are coming from."
-   },
-   "hora": "noche",
-   "clima": "despejado",
-   "capitulo": {
-    "es": "Capítulo 7",
-    "en": "Chapter 7"
-   },
-   "narracion_inicio": {
-    "es": "Las bengalas bajan despacio, colgadas de sus paracaídas, y lo pintan todo de un blanco tembloroso: los sacos terreros, la alambrada, los cráteres llenos de agua. Cuando se apagan, la oscuridad parece más negra. Y en la oscuridad, al otro lado del valle, alguien sopla una corneta.\nEs la noche del dieciséis de abril de mil novecientos cincuenta y tres. En Panmunjom se negocia la paz desde hace casi dos años. Aquí, en una colina pelada que los soldados llaman Pork Chop por su forma de chuleta, unos pocos hombres de la 7.ª División de Infantería esperan el ataque chino.\nEddie Brooks, de Detroit, tiene veinte años y lleva tres meses en Corea. En su sección hay blancos, negros, un puertorriqueño y dos soldados surcoreanos agregados; hace solo dos años el ejército no los habría dejado compartir trinchera.\nEl sargento Morales reparte granadas como quien reparte cartas. «Que nadie diga que esta colina no importa», dice. «Para nosotros es la única que hay.»\nLa corneta suena otra vez, más cerca. Brooks quita el seguro de la carabina.",
-    "en": "The flares come down slowly, hanging from their parachutes, and paint everything a trembling white: the sandbags, the wire, the craters full of water. When they go out the darkness seems blacker. And in the darkness, across the valley, someone blows a bugle.\nIt is the night of the sixteenth of April, nineteen fifty-three. At Panmunjom they have been negotiating peace for almost two years. Here, on a bare hill the soldiers call Pork Chop for its shape, a handful of men of the 7th Infantry Division wait for the Chinese attack.\nEddie Brooks, from Detroit, is twenty and has been in Korea for three months. In his section there are white men, black men, a Puerto Rican and two attached South Korean soldiers; only two years ago the army would not have let them share a trench.\nSergeant Morales hands out grenades like playing cards. “Don't let anyone tell you this hill doesn't matter,” he says. “For us it's the only one there is.”\nThe bugle sounds again, closer. Brooks takes the safety off his carbine."
-   },
-   "narracion_fin": {
-    "es": "Al amanecer llegan los refuerzos por la ladera de atrás, agachados, con cajas de munición y café frío. Pork Chop sigue siendo de la 7.ª División, aunque de la trinchera de Brooks solo quedan él, Morales y uno de los soldados surcoreanos, Lee, que no ha soltado la radio en toda la noche. En julio, tras otra batalla, el mando decidirá abandonar la colina: no vale tantas vidas. Brooks todavía no lo sabe. Ahora solo mira salir el sol sobre un valle lleno de humo y piensa que, por una mañana más, ha visto amanecer.",
-    "en": "At dawn the reinforcements arrive up the back slope, bent double, with ammunition boxes and cold coffee. Pork Chop still belongs to the 7th Division, though all that is left of Brooks's trench is him, Morales and one of the South Korean soldiers, Lee, who has not let go of the radio all night. In July, after another battle, the command will decide to give up the hill: it is not worth so many lives. Brooks does not know that yet. For now he just watches the sun rise over a valley full of smoke and thinks that, for one more morning, he has seen the dawn."
-   }
-  }
- ]
+  ]
 }
