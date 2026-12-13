@@ -268,8 +268,8 @@ TUTORIALES = [
 		 (es("Navega: mantén la W hasta pasar de 20 kilómetros por hora y gira con la A y la D. Un barco tan grande tarda en arrancar y en girar."),
 		  es("Navega: empuja {palanca_andar} hacia delante hasta pasar de 20 kilómetros por hora y gírala a los lados. Un barco tan grande tarda en arrancar y en girar."),
 		  lambda j, t: _veh(j) == "destructor" and (j.mi_vehiculo() or {}).get("vel", 0) * 3.6 > 20),
-		 (es("El destructor necesita 4 metros de agua. Cuando haya poco fondo delante sonará la sonda, más aguda y seguida cuanto menos quede: entonces frena con la S y vira. Gira ahora hasta dar media vuelta."),
-		  es("El destructor necesita 4 metros de agua. Cuando haya poco fondo delante sonará la sonda, más aguda y seguida cuanto menos quede: entonces frena tirando de {palanca_andar} y vira. Gira ahora hasta dar media vuelta."),
+		 (es("El destructor necesita 4 metros de agua. Cuando haya poco fondo delante sonará la sonda, más aguda y seguida cuanto menos quede: entonces frena con la S y vira. Ahora da media vuelta sin pararte: mantén la W y gira con la A o la D. Parado, un barco apenas gira. Oirás cuántos grados llevas."),
+		  es("El destructor necesita 4 metros de agua. Cuando haya poco fondo delante sonará la sonda, más aguda y seguida cuanto menos quede: entonces frena tirando de {palanca_andar} y vira. Ahora da media vuelta sin pararte: empuja {palanca_andar} hacia delante y gírala a los lados. Parado, un barco apenas gira. Oirás cuántos grados llevas."),
 		  lambda j, t: _veh(j) == "destructor" and t.cambio_rumbo(j) > 150),
 		 (es("Dispara el cañón naval con Espacio. Llega a 1.500 metros: las flechas arriba y abajo cambian la elevación, y con ella el alcance, como en la artillería."),
 		  es("Dispara el cañón naval con {gatillo_disparo}. Llega a 1.500 metros: {palanca_girar} hacia delante y hacia atrás cambia la elevación, y con ella el alcance, como en la artillería."),
@@ -401,6 +401,7 @@ class Tutorial:
 				  and v.equipo in (s.equipo, "") and v.asientos and v.asientos[0].ocupante is None), None)
 		if v is not None and s.vehiculo is None:
 			sim._subir(s, v, 0)
+			_proa_a_mar_abierto(sim, v)
 
 	def _reponer_granadas(self, j) -> None:
 		"""En el tutorial de armas no se acaban las granadas (partida local: se repone en la simulación)."""
@@ -427,6 +428,30 @@ class Tutorial:
 			return
 		self._reintentos += 1
 		voz.decir(texto, False, 2, 30)
+
+	def _avisar_giro(self, j) -> None:
+		"""En los pasos de girar (los que miden el cambio de rumbo) se oye cuánto se lleva, cada 45 grados, y un barco
+		parado avisa de que así apenas gira (foro, 1.4.9: en el destructor se frenaba y giraba sin oír avance nunca;
+		parado gira a menos de 2 grados por segundo y la media vuelta tardaba minuto y medio)."""
+		if self.rumbo0 is None:
+			return
+		v = j.mi_vehiculo()
+		if v is None:
+			return
+		g = int(self.cambio_rumbo(j) // 45) * 45
+		if g > getattr(self, "_giro_dicho", 0):
+			self._giro_dicho = g
+			j.app.voz.decir(tr("Llevas {g} grados de giro.").format(g=g), False, 1)
+		if (not getattr(self, "_aviso_parado", False) and self.tiempo_paso > 6 and abs(v.get("vel", 0)) < 1.0
+				and datos.vehiculos().get(datos.tipo_base(v.get("tipo", "")), {}).get("categoria") == "agua" and {"izquierda", "derecha"} & self.ejes):
+			self._aviso_parado = True
+			txt = None
+			if hasattr(j.app, "con_mando") and j.app.con_mando():
+				try:
+					txt = texto_mando(j, tr("Estás parado y así el barco apenas gira: empuja {palanca_andar} hacia delante mientras giras."))
+				except Exception:
+					txt = None
+			j.app.voz.decir(txt or tr("Estás parado y así el barco apenas gira: mantén la W mientras giras."), False, 2)
 
 	def actualizar(self, j, dt: float) -> None:
 		self.j = j
@@ -461,6 +486,8 @@ class Tutorial:
 			hecho = self.d["pasos"][self.i][-1](j, self)
 		except Exception:
 			hecho = False
+		if not hecho:
+			self._avisar_giro(j)
 		if hecho:
 			# Ya cumplido: su instrucción no se dice si aún esperaba, ni se repite si un aviso la corta, ni vuelve en una
 			# pista (antes, en el helicóptero, «¡Suelo! ¡Sube!» cortaba el paso 4 y sonaba después del 5).
@@ -471,6 +498,8 @@ class Tutorial:
 			self.tiempo_paso = 0.0
 			self.inicio = None
 			self.rumbo0 = None
+			self._giro_dicho = 0
+			self._aviso_parado = False
 			j.audio.sonar("mision_hecho", None, "interfaz", 0.8)
 			if self.i >= len(self.d["pasos"]):
 				self.terminado = True
@@ -483,6 +512,27 @@ class Tutorial:
 			else:
 				self._dicho = False
 				self.ejes.clear()
+
+
+def _proa_a_mar_abierto(sim, v) -> None:
+	"""Un barco parado al empezar un tutorial mira hacia donde tiene más agua de su calado por delante (foro, 1.4.9: en
+	el cabo de la tormenta el destructor miraba a la costa, a 140 metros, y al acelerar como pide el tutorial se varaba)."""
+	if abs(getattr(v, "velocidad", 0.0)) > 0.5 or v.datos.get("categoria") != "agua":
+		return
+	m = sim.mapa
+	calado = float(v.datos.get("calado", 1))
+	mejor, mejor_d = v.rumbo, -1.0
+	for rb in range(0, 360, 15):
+		dx, dy, _ = geo.direccion(rb)
+		dist = 0.0
+		while dist < 2000.0:
+			x, y = v.pos[0] + dx * (dist + 10.0), v.pos[1] + dy * (dist + 10.0)
+			if not m.dentro_mapa(x, y, 10) or m.profundidad(x, y) < calado:
+				break
+			dist += 10.0
+		if dist > mejor_d:
+			mejor, mejor_d = float(rb), dist
+	v.rumbo = mejor
 
 
 def menu_final(j, d: dict, hechos: set) -> None:

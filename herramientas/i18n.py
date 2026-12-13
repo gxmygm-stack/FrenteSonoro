@@ -224,6 +224,10 @@ def de_los_datos() -> dict[str, str]:
 		for c in ("nombre", "descripcion", "autor", "licencia"):
 			if isinstance(f.get(c), str) and f[c].strip():
 				textos.setdefault(f[c], f"mods/{r.parent.name}")
+	for r in sorted((data / "mods").glob("*/datos/naciones.json")) if (data / "mods").is_dir() else []:   # 1.4.9: el nombre
+		for n in (leer_json(r) or {}).values():                                                        # de la época
+			if isinstance(n, dict) and isinstance(n.get("era_nombre"), str) and n["era_nombre"].strip():
+				textos.setdefault(n["era_nombre"], f"mods/{r.parent.parent.name}")
 	for r in sorted((data / "sonidos" / "packs").glob("*/pack.json")):      # 1.4.8: los packs se listan traducidos en Opciones
 		f = leer_json(r)
 		for c in ("nombre", "autor", "descripcion", "licencia"):
@@ -248,9 +252,23 @@ def extraer(idioma: str, nombre: str | None) -> None:
 		previo = d.get("textos", d)
 		previo.update(d.get("_obsoletos", {}))
 	todos = {**de_los_datos(), **del_codigo()}
+	# 1.4.9 (PR 8 del chino): los textos de los mods que el juego enseña con el mod activo (nombres de guerras y
+	# ejércitos que llegan por una variable, «Guerra de Corea», «Paracaidistas»...) siguen activos si ya estaban
+	# traducidos aquí; antes cada «extraer» los apartaba a «_obsoletos».
+	de_mods = set()
+	for r in sorted((RAIZ / "data" / "mods").glob(f"*/idiomas/{idioma}/textos.json")):
+		try:
+			dm = leer_json(r)
+		except Exception:
+			continue
+		de_mods.update((dm.get("textos", dm) or {}).keys())
+	for k, v in previo.items():
+		if k not in todos and v and k in de_mods:
+			todos[k] = "mods"
 	textos = {k: previo.get(k, "") for k in sorted(todos)}
 	obsoletos = {k: v for k, v in previo.items() if k not in todos and v}
-	salida = {"_info": "Catálogo de traducción. Clave: texto en español; valor: la traducción (vacío = sin traducir, sale en español). Conserva los huecos {..}.",
+	info_txt = d.get("_info") if ruta.exists() and isinstance(d.get("_info"), str) else None    # cada idioma conserva el suyo
+	salida = {"_info": info_txt or "Catálogo de traducción. Clave: texto en español; valor: la traducción (vacío = sin traducir, sale en español). Conserva los huecos {..}.",
 			  "textos": textos}
 	if obsoletos:
 		salida["_obsoletos"] = obsoletos

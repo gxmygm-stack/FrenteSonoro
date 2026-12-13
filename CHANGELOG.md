@@ -2,6 +2,23 @@
 
 Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue la idea de «Keep a Changelog» y las versiones siguen el versionado semántico. Las novedades para jugadores, en lenguaje sencillo, están en data/docs/novedades.html.
 
+## 1.4.9, en preparación
+
+### Correcciones
+
+- Tutorial del destructor (lo avisó tyrion-lannister en el foro): el barco empezaba mirando a la costa, a 140 metros, y al acelerar como pide el paso 2 se varaba. Ahora un barco que empieza parado en un tutorial mira hacia donde tiene más agua de su calado por delante (en el cabo de la tormenta, unos 670 metros hacia el oeste).
+- El paso 3 del mismo tutorial («da media vuelta») decía «frena y vira», y parado un barco gira a menos de 2 grados por segundo: la media vuelta tardaba minuto y medio sin que se oyera nada. Ahora pide virar sin pararse, avisa cada 45 grados de cuánto se lleva girado y, si estás parado con el timón metido, te dice que des máquina.
+
+### Traducción al chino (PR 8, de gxmygm-stack)
+
+- Repaso del chino de la 1.4.8: los títulos y descripciones de los mods con números escritos a la manera china, «Repeat, please» traducido, los bersaglieri como infantería ligera (no tiradores) y «la Maczuga» como «狼牙棒», la maza.
+- herramientas/i18n.py: al extraer, cada idioma conserva su propio «_info», los nombres de época de los mods se recogen como textos traducibles y los textos que traduce algún mod ya no se apartan a «_obsoletos».
+
+### Pruebas
+
+- pruebas/test_149_tutorial_destructor.py.
+- Cada prueba usa sus propias opciones de fábrica en una carpeta temporal (variable FRENTE_CONFIG): una prueba de red guardaba el último puerto en data/config/opciones.json de quien juega, y unas pruebas heredaban opciones cambiadas por otras.
+
 ## 1.4.8, 2026-12-13
 
 ### Polonia en la guerra (incidencia 4)

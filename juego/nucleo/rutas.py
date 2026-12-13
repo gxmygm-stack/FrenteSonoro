@@ -50,6 +50,13 @@ def misiones_usuario() -> Path:
 
 
 def config() -> Path:
+	"""Las opciones. FRENTE_CONFIG la cambia por otra carpeta: las pruebas la usan para no escribir nunca en las
+	opciones de quien juega (1.4.9: una prueba de red guardaba ahí el último puerto)."""
+	otra = os.environ.get("FRENTE_CONFIG")
+	if otra:
+		p = Path(otra)
+		p.mkdir(parents=True, exist_ok=True)
+		return p
 	return _sub("config")
 
 

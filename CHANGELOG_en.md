@@ -2,6 +2,23 @@
 
 All important changes to Sound Front are recorded here. The format follows the idea of "Keep a Changelog" and versions follow semantic versioning. The news for players, in plain language, is in data/docs/novedades_en.html.
 
+## 1.4.9, in preparation
+
+### Fixes
+
+- Destroyer tutorial (reported by tyrion-lannister on the forum): the ship started facing the coast, 140 metres away, and ran aground when you accelerated as step 2 asks. Now a ship that starts a tutorial stopped faces the direction with the most water of its draught ahead (on Storm Cape, about 670 metres to the west).
+- Step 3 of the same tutorial ("turn right round") said "brake and turn", and a stopped ship turns at less than 2 degrees per second: the turn took a minute and a half with nothing to hear. Now it asks you to turn without stopping, tells you every 45 degrees how far you have turned and, if you are stopped with the helm over, tells you to give it some engine.
+
+### Chinese translation (PR 8, by gxmygm-stack)
+
+- Review of the 1.4.8 Chinese: mod titles and descriptions with numbers written the Chinese way, "Repeat, please" translated, the Bersaglieri as light infantry (not snipers) and "the Maczuga" as "狼牙棒", the mace.
+- herramientas/i18n.py: when extracting, each language keeps its own "_info", the era names of mods are collected as translatable texts, and texts that a mod translates are no longer moved to "_obsoletos".
+
+### Tests
+
+- pruebas/test_149_tutorial_destructor.py.
+- Each test uses its own factory options in a temporary folder (FRENTE_CONFIG variable): a network test saved the last port in the player's data/config/opciones.json, and some tests inherited options changed by others.
+
 ## 1.4.8, 2026-12-13
 
 ### Poland at war (issue 4)
