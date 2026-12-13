@@ -5219,7 +5219,7 @@
   "{n} variantes por desbloquear.": "还有{n}个变体待解锁。",
   "{n} vuelve al combate.": "{n}重返战斗。",
   "{n}, de {l} de largo.": "{n}，长{l}。",
-  "{n}, versión {v}, de {a}. Licencia: {l}.": "{n}，版本{v}，作者{a}。许可证：{l}。",
+  "{n}, versión {v}, de {a}. Licencia: {l}.": "{n}，版本 {v}，作者：{a}。许可证：{l}。",
   "{n}, {f} días": "{n}，{f}天",
   "{n}, {f} días, ganada": "{n}，{f}天，已胜利",
   "{n}, {f} días, jugada": "{n}，{f}天，已游玩",
@@ -5384,7 +5384,7 @@
   "CC BY 4.0 (textos, datos, sonidos y música generados para el mod)": "CC BY 4.0（为本模组生成的文本、数据、音效和音乐）",
   "La Gran Guerra (1914-1918)": "大战（1914—1918）",
   "Mod de ejemplo completo: la Primera Guerra Mundial con cuatro ejércitos, cinco mapas de trincheras y barro, una campaña de seis misiones, dos misiones sueltas, sonidos, música, voces y traducción al inglés.": "完整示例模组：第一次世界大战，四支军队、五张战壕与泥泞地图、一个六关战役、两个独立任务、音效、音乐、语音和英文翻译。",
-  "CC BY 4.0 (textos, datos, sonidos y música generados por el proyecto). Las voces que se generen con Phonon: CC BY-NC 4.0.": "CC BY 4.0（项目生成的文本、数据、音效和音乐）。用Phonon生成的语音：CC BY-NC 4.0。",
+  "CC BY 4.0 (textos, datos, sonidos y música generados por el proyecto). Las voces que se generen con Phonon: CC BY-NC 4.0.": "CC BY 4.0（项目生成的文本、数据、音效和音乐）。用Phonon生成的语音：CC BY-NC 4.0",
   "Guerra de Corea (1950-1953)": "朝鲜战争（1950—1953）",
   "La Guerra de Corea: una época nueva con cuatro ejércitos, 6 mapas históricos, una campaña de 7 misiones que alterna los bandos, 2 misiones sueltas, sonidos y música propios.": "朝鲜战争：一个全新的时代，四支军队、6张历史地图、一场交替阵营的7任务战役、2个独立任务，以及专属音效和音乐。",
   "Guerra de Invierno (Finlandia, 1939-1940)": "冬季战争（芬兰，1939—1940）",
@@ -5398,9 +5398,9 @@
   "La última trinchera: supervivencia por oleadas": "最后战壕：波次生存",
   "Un modo arcade hecho solo con datos: aguanta oleadas cada vez más duras en cuatro mapas pequeños y cerrados, con un nivel de IA nuevo, más munición y música más rítmica. Viene desactivado: actívalo en este menú.": "一款只用数据做成的街机模式：在四张封闭的小地图上顶住一波比一波凶狠的进攻；新增一种 AI 等级，弹药更多，音乐节奏更强。默认关闭：请在本菜单中启用。",
   "CC BY 4.0 (textos, datos, sonidos y música generados para este mod)": "CC BY 4.0（为本模组生成的文本、数据、音效和音乐）",
-  "CC BY 4.0 (datos, textos, sonidos y música generados para este mod). Las voces que se generen con el modelo Phonon: CC BY-NC 4.0.": "CC BY 4.0（为本模组生成的数据、文本、音效和音乐）。用 Phonon 模型生成的语音：CC BY-NC 4.0。",
-  "CC BY 4.0. Sonidos y música generados con las herramientas del proyecto (Generador de Sonidos Extendidos y generar_musica.py), con la misma licencia.": "CC BY 4.0。音效和音乐用项目工具（扩展声音生成器与 generar_musica.py）生成，采用同一许可。",
-  "Pack: obra derivada de grabaciones CC0, publicada como CC0. Música, sonidos generados, textos y misiones: CC BY 4.0.": "音效包：基于CC0录音的衍生作品，以CC0发布。音乐、生成音效、文本和任务：CC BY 4.0。"
+  "CC BY 4.0 (datos, textos, sonidos y música generados para este mod). Las voces que se generen con el modelo Phonon: CC BY-NC 4.0.": "CC BY 4.0（为本模组生成的数据、文本、音效和音乐）。用 Phonon 模型生成的语音：CC BY-NC 4.0",
+  "CC BY 4.0. Sonidos y música generados con las herramientas del proyecto (Generador de Sonidos Extendidos y generar_musica.py), con la misma licencia.": "CC BY 4.0。音效和音乐用项目工具（扩展声音生成器与 generar_musica.py）生成，采用同一许可",
+  "Pack: obra derivada de grabaciones CC0, publicada como CC0. Música, sonidos generados, textos y misiones: CC BY 4.0.": "音效包：基于CC0录音的衍生作品，以CC0发布。音乐、生成音效、文本和任务：CC BY 4.0"
  },
  "_obsoletos": {
   "de": "的",
