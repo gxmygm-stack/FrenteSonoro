@@ -664,7 +664,7 @@ def describir_objetivo(sim, o: dict) -> str:
 		return tr("Elimina a {n}. Mejor en silencio, con el cuchillo por la espalda.").format(n=o.get("nombre_objetivo") or tr("el oficial enemigo"))
 	if tipo == "rescatar":
 		return tr("Rescata a {n}: acércate para liberarlo y llévalo a {z}.").format(n=o.get("nombre_objetivo") or tr("el prisionero"),
-																						 z=o.get("extraccion") or tr("tu base"))
+																						 z=tr(o["extraccion"]) if o.get("extraccion") else tr("tu base"))
 	if tipo == "recoger":
 		return tr("Recoge {n} con la tecla E.").format(n=o.get("nombre_objetivo") or tr("los documentos secretos"))
 	if tipo == "puesto_tirador":

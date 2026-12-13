@@ -150,11 +150,29 @@ def de_los_datos() -> dict[str, str]:
 				for c in ("nombre", "texto"):
 					if isinstance(sec, dict) and isinstance(sec.get(c), str) and sec[c].strip():
 						textos.setdefault(sec[c], f"campanas/{r.name}")
+			for o in mi.get("objetivos") or []:
+				if isinstance(o, dict):
+					for c in ("zona", "extraccion"):
+						if isinstance(o.get(c), str) and o[c].strip():
+							textos.setdefault(o[c], f"campanas/{r.name}")
+		for per in c_.get("personajes") or []:
+			if isinstance(per, dict) and isinstance(per.get("nombre"), str) and per["nombre"].strip():
+				textos.setdefault(per["nombre"], f"campanas/{r.name}")
 	for nombre in ("comandante", "progresion", "guerra", "glosario"):
 		ruta = data / "datos" / f"{nombre}.json"
 		if ruta.exists():
-			for t in _textos_en(leer_json(ruta), ("nombre", "descripcion")):
+			d = leer_json(ruta)
+			for t in _textos_en(d, ("nombre", "descripcion")):
 				textos.setdefault(t, f"datos/{nombre}")
+			if nombre == "progresion":
+				for lista in (d.get("rangos") or {}).values():
+					for rango in lista if isinstance(lista, list) else []:
+						if isinstance(rango, str) and rango.strip():
+							textos.setdefault(rango, "datos/progresion")
+				for lista in (d.get("variantes") or {}).values():
+					for v in lista if isinstance(lista, list) else []:
+						if isinstance(v, dict) and isinstance(v.get("nombre"), str) and v["nombre"].strip():
+							textos.setdefault(v["nombre"], "datos/progresion")
 	for r in sorted((data / "operaciones").glob("*.json")) if (data / "operaciones").is_dir() else []:
 		f = leer_json(r)                                    # 1.4.7: las operaciones no se recogían y salían en español
 		fuente = f"operaciones/{r.name}"
