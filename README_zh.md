@@ -358,7 +358,7 @@ terceros/               OpenAL Soft 及其许可
 - `herramientas\i18n.py extraer --idioma xx` 把新文本加入目录。
 - `herramientas\i18n.py comprobar --idioma xx` 检查缺失内容。
 
-语音按语言生成。完整指南：[docs/traducir.md](docs/traducir.md)。
+语音按语言生成。完整指南：[docs/traducir_zh.md](docs/traducir_zh.md)。
 
 ## 编译与发布版本
 
@@ -393,7 +393,7 @@ terceros/               OpenAL Soft 及其许可
 - [架构](docs/arquitectura.md) · [决策记录](docs/decisiones.md) · [需求矩阵](docs/requisitos.md) · [连续性：状态与后续任务](docs/continuidad.md)
 - [网络与协议](docs/red.md) · [网络与社区](docs/red_y_comunidad.md)
 - [地图与任务格式](docs/mapas_y_misiones.md) · [战役剧本](docs/guia_guion_campanas.md)
-- [声音包、音乐与语音](docs/packs.md) · [如何制作模组](docs/mods.md) · [翻译](docs/traducir.md)
+- [声音包、音乐与语音](docs/packs_zh.md) · [如何制作模组](docs/mods_zh.md) · [翻译](docs/traducir_zh.md)
 - [玩家测试指南](docs/guia_pruebas_con_jugadores.md)
 - [CHANGELOG.md](CHANGELOG.md) · [LICENCIAS.md](LICENCIAS.md)
 

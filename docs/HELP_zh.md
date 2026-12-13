@@ -1,78 +1,62 @@
 # Simplified Chinese language pack (`zh`) — help and release notes
 
-Drop-in Simplified Chinese localisation for **Frente Sonoro 1.4.7**. Everything is data-only: the pack ships a
-readable `textos.json` catalogue, which the released game loads exactly like the protected `.fsd` files.
+Drop-in Simplified Chinese localisation for **Frente Sonoro 1.4.7**. Everything is data: the pack ships readable
+`textos.json` catalogues and translated campaign/data JSON, which the released game loads exactly like the
+protected `.fsd` files.
 
-## What this pack covers
+## Coverage
 
-- **`data/idiomas/zh/textos.json` — 4,874 entries, 100 % of the Spanish source catalogue.** Menus, options,
-  screen-reader prompts, tutorial steps, key and gamepad descriptions, weapon/vehicle/aircraft/ship names and
-  descriptions, maps and place names, sound catalogue, network and server messages, statistics, ranks, medals,
-  campaign-selection strings and accessibility options.
-- **Campaign character sheets:** all 67 character names (rank + given name + surname, including nicknames) are in
-  the catalogue, and the character list now passes each name through `tr()`. The four remaining mountain names
-  (Suribachi, Tapotchau, Ap Bia, Chu Pong) were added to the place-name catalogue as well.
-- **`data/idiomas/zh/idioma.json`** — language code and display name (`简体中文`).
-- **`data/datos/*.json`** — Chinese added next to `es`/`en` for: the 50-term military glossary
-  (term, definition, example), learning hints and aid-retirement notices, rule presets, shooting-range and
-  listening challenges, medal names, community events, and persistent-war fronts and sides.
-- **Small i18n fix:** war-front region names now go through `tr()`, so they follow the catalogue instead of
-  always showing the Spanish name.
-- **All 13 built-in campaign narratives** (`data/campanas/*.json`, 740 long texts, about 275,000 characters):
-  titles, descriptions, character sheets, prologues, epilogues, per-mission briefings, chapter headings and the
-  opening/closing narration of every mission. These are read aloud by the screen reader, so they are written as
-  spoken prose: short clauses, full stops instead of piled-up commas, and no stage directions.
-- **All seven HTML manuals** (`data/docs/*.html`), translated block by block with every tag, attribute, anchor and
-  internal link preserved and `<html lang="es">` switched to `lang="zh-CN"`:
+| Area | Chinese |
+| --- | --- |
+| Base UI catalogue (`data/idiomas/zh/textos.json`) | 4,874 of 4,874 entries |
+| Ten bundled mods' UI catalogues | 1,964 entries, 100 % of each mod's English catalogue |
+| Base campaigns (`data/campanas/*.json`) | 13 of 13, 740 nodes |
+| Mod campaigns | 9 of 9, 387 nodes (22 campaigns in total, 1,127 nodes) |
+| HTML manuals (`data/docs/*.html`) | 7 of 7, 2,093 blocks |
+| Bundled mods | 10 of 10: UI, campaigns, events, glossary, rules/challenges, full `LEEME_zh.txt` |
+| Developer guides | `docs/mods_zh.md`, `docs/packs_zh.md`, `docs/traducir_zh.md` |
+| Player/developer docs | `README_zh.md`, `LEEME_zh.txt`, folder guides, `docs/HELP_zh.md` |
 
-  | File | Blocks translated | Content |
-  | --- | --- | --- |
-  | `manual.html` | 1,036 | Full player manual: modes, classes, weapons, vehicles, AI, orientation, options, multiplayer, mods |
-  | `teclas.html` | 257 | Complete key and gamepad reference |
-  | `novedades.html` | 240 | Release notes |
-  | `editor.html` | 251 | Content editor manual |
-  | `generadores.html` | 95 | Map and mission generators |
-  | `mods.html` | 130 | Mod guide and the ten bundled example mods |
-  | `packs.html` | 84 | Sound packs, music and recorded voices |
+The ten mods and their key counts:
 
-  Tag counts for `strong`, `kbd`, `a`, `ul`, `li`, `code`, `p`, `h1`–`h3`, `table`, `tr` and `td` are unchanged
-  from the Spanish source in every file, and no block was left untranslated.
+| Folder | Chinese name | UI strings | Campaign |
+| --- | --- | ---: | --- |
+| `sonido_de_epoca` | 时代之声 | 27 | — |
+| `ultima_trinchera` | 最后一道战壕：波次生存 | 101 | `cinco_noches` (5 missions) |
+| `guerra_de_corea` | 朝鲜战争（1950—1953） | 161 | `corea_calma_matutina` (7) |
+| `guerra_de_invierno` | 冬季战争（芬兰，1939—1940） | 177 | `invierno_finlandia` (7) |
+| `filipinas` | 应许之岛（菲律宾，1941—1945） | 219 | `islas_de_la_promesa` (7) |
+| `archipielago_de_ceniza` | 灰烬群岛（1943—1947） | 228 | `ac_la_ultima_campana` (7) |
+| `comandos` | 特种作战（1940—1945） | 226 | `comandos_operaciones` (7) |
+| `gran_guerra` | 大战（1914—1918） | 304 | `gran_guerra_cartas` (6) |
+| `paracaidistas` | 翅膀与丝绸：空降作战（1941—1945） | 262 | `alas_y_seda` (7) |
+| `resistencia` | 抵抗与游击（1941—1945） | 259 | `resistencia_voces` (7) |
 
-Campaign titles in Chinese:
+Each mod also has translated event names, glossary terms, standalone mission names/briefings/objectives, zone and
+secret names/descriptions (through the catalogue), commander abilities, weather, operations and a Chinese
+`LEEME.txt`; `gran_guerra` also has its network rule set, and `sonido_de_epoca` its listening challenges.
 
-| File | Spanish title | Chinese title |
-| --- | --- | --- |
-| `arena_y_sed` | Arenas de Kasbah | 沙与渴 |
-| `islas_del_humo` | Archipiélago del Humo | 硝烟群岛 |
-| `marea_de_acero` | Marea de Acero | 钢铁潮汐 |
-| `vn_sur` | El olvidado | 被遗忘的人 |
-| `vn_eeuu` | Cielos de cobre | 铜色天空 |
-| `vn_norte` | El largo camino al sur | 南行长路 |
-| `vn_vietcong` | Bajo la tierra | 地下 |
-| `ww2_alemania` | El largo invierno | 漫长的冬天 |
-| `ww2_eeuu` | De Normandía al Rin | 从诺曼底到莱茵河 |
-| `ww2_japon` | Flores de ceniza | 灰烬之花 |
-| `ww2_uk` | Ratas del desierto, tigres de la selva | 沙漠之鼠，丛林之虎 |
-| `ww2_urss` | La Gran Guerra Patria | 伟大卫国战争 |
-| `ww2_usmc` | Mar de fuego | 火海 |
+## What is not translated
 
-## What is not translated yet
 - **Recorded voice lines** are Spanish audio; their transcript strings stay Spanish so text and audio match.
 - **Rank names** keep the national originals (`Private`, `Schütze`, `Serzhant`…), the same as the English pack.
-- **Bundled mods** (`data/mods/*`) bring their own Spanish texts; they are independent content packs and are not
-  translated here. The manuals that describe them are translated, and Spanish mod/campaign titles are given in
-  Chinese with the original in brackets so players can match them in the list.
+- **Legal and attribution files** (`LICENSE`, `LICENCIAS.md`, `LICENSES_en.md`, `data/**/CREDITOS.md`) stay in
+  their original language; they are licences and credits, not UI.
+- **Internal engineering notes** (`docs/arquitectura.md`, `decisiones.md`, `continuidad.md`,
+  `investigacion_mejoras.md`, `red*.md`, `requisitos.md`, `mapas_y_misiones.md`, `CHANGELOG.md`,
+  `CONTRIBUTING.md`) remain in Spanish. Player-facing and localisation-facing documentation is translated.
 
 ## Installation
 
-1. Copy the `zh` folder into `<game>\data\idiomas\zh`, so that
-   `<game>\data\idiomas\zh\textos.json` and `idioma.json` exist.
-2. Start the game and choose **Options → General → Language → 简体中文**. The choice is stored in the player
-   profile (`general.idioma`).
-3. On Chinese Windows the language is detected automatically when the option is left on `auto`.
+1. Copy the package over the game root, next to `FrenteSonoro.exe`.
+2. Run `quitar_fsd_para_chino.ps1` from the package root. It moves every `.fsd` that has a Chinese `.json`
+   counterpart into `data\_fsd_backup_zh\`; no file is deleted.
+3. Start the game and choose **Options → General → Language → 简体中文**. On Chinese Windows the language is
+   detected automatically when the option is left on `auto`.
+4. To restore the original files, run `quitar_fsd_para_chino.ps1 -Restaurar`.
 
-No `.fsd` conversion is needed: `cifrado.ruta()` falls back to the readable `.json` when no protected file is
-present, and the language is discovered simply because the folder contains `textos.json`.
+No `.fsd` conversion is needed: `cifrado.ruta()` falls back to readable `.json` when no protected file is present,
+and the language is discovered because the folder contains `textos.json`.
 
 ## Translation policy
 
@@ -84,22 +68,24 @@ present, and the language is discovered simply because the folder contains `text
   data keys are never translated.
 - **Key names follow Chinese Windows conventions:** `Shift`, `Ctrl`, `Alt`, 回车 (Enter), `Esc`, `Tab`,
   `Page Up`/`Page Down`, `Home`/`End`, 退格 (Backspace).
-- **Terminology** is uniform across the catalogue, for example: `clase` 兵种, `perfil` 配置方案,
+- **Terminology** is uniform across the catalogue and all mods: `clase` 兵种, `perfil` 配置方案,
   `complemento` 附加组件, `mando` 手柄, `escuadra` 小队, `pelotón` 排, `compañía` 连, `batallón` 营,
   `regimiento` 团, `división` 师, `bandera` 旗帜, `ticket` 票, `carro` 坦克, `blindado` 装甲车,
   `caza` 战斗机, `bombardero` 轰炸机, `avión de ataque` 攻击机, `destructor` 驱逐舰,
   `acorazado` 战列舰, `portaaviones` 航空母舰, `lancha de desembarco` 登陆艇, `mortero` 迫击炮,
   `obús` 榴弹炮, `nido de ametralladora` 机枪巢, `mina direccional` 定向地雷.
-- **46 source pairs differ only in capitalisation** (`El Mercado`/`El mercado`, `A`/`a`, `Control`/`control`).
+- **46 base source pairs differ only in capitalisation** (`El Mercado`/`El mercado`, `A`/`a`, `Control`/`control`).
   They are distinct keys and were translated separately according to context; they must not be merged.
+- Mod prose follows the same voice as the base campaigns; real people and units keep their historical names, with
+  a Chinese gloss where a reader needs it.
 
 ## Source-text issues found (corrected in Chinese, worth fixing upstream)
 
-1. Several entries end with a stray English sentence glued to the Spanish text, e.g. *“Choose your language:
+1. Several base entries end with a stray English sentence glued to the Spanish text, e.g. *“Choose your language:
    press Enter here.”*, *“To change the language, go down to the second option and press Enter.”* and
    *“Choose the game language with the arrow keys and press Enter.”* The Chinese covers the Spanish part only.
-2. Three entries are truncated (`… con pulsar la palanca`, `… pulsando la palanca`); the Chinese completes the
-   meaning as “by pressing the stick”.
+2. Three base entries are truncated (`… con pulsar la palanca`, `… pulsando la palanca`); the Chinese completes
+   the meaning as “by pressing the stick”.
 3. `cada hora y media` (every hour and a half) and `cada media hora` (every half hour) are kept distinct.
 4. Campaign narrative: `Nuts` (McAuliffe's reply) is kept as the historical word with a one-word gloss;
    the Assam Regiment appears only as “Assam” and is rendered 阿萨姆团; `Dong Ap Bia` is kept as the local
@@ -109,31 +95,32 @@ present, and the language is discovered simply because the folder contains `text
 6. `manual.html` was stale in two places: the document title said 1.3.0 and the install step told players to
    download `FrenteSonoro-1.3.0.zip`, while the body already documents the 1.4.0 orientation aids. The Chinese
    reads 1.4.7 in both places. The reference to the aids “de la 1.4.0” is historical and is kept.
-
-## HTML manual conventions
-
-- `<kbd>` content is translated to the key names Chinese Windows and screen readers use (`Shift`, `Ctrl`, `Alt`,
-  回车, `Esc`, `Tab`, `Home`, `End`, `Page Up`, `Page Down`, `退格`, 上箭头…), so the manuals match the in-game
-  key list.
-- Data keys, file names, folder names, command-line flags and HTML anchors stay verbatim (`base`, `nacion`,
-  `reaccion_s`, `data\mods`, `--cooperativo`, `#orientacion`), because renaming them would break the game or the
-  links.
-- Where the Spanish text lists an enum value, the Chinese gives the meaning and keeps the literal value, e.g.
-  `clima`: despejado（晴）, niebla（雾）, lluvia（雨）.
-- The `#explorador` and `#mando` anchors in `teclas.html` are preserved, so the cross-links from `manual.html`,
-  `generadores.html` and `packs.html` still land on the right section.
+7. `data/mods/filipinas/campanas/islas_de_la_promesa.json`, mission 5, names the rescue objective
+   `el piloto derribado` (“the downed pilot”), but the mission rescues the prisoner Harlan, not a pilot. The
+   Chinese uses 战俘 and registers the key `el prisionero`; the source objective name should be corrected.
+8. `data/mods/filipinas` mission 5 briefing and narration already speak of a prisoner, confirming the objective
+   name is a copy-paste slip from mission 2.
+9. `data/mods/resistencia` had a mixed English/Chinese label in the source narration (“Filas Grises”, the Grey
+   Ranks); the Chinese uses 灰色军团 consistently.
 
 ## Verification performed
 
-- `herramientas/i18n.py comprobar --idioma zh` → `4874 textos, 0 sin traducir, 0 con huecos mal.`
-- Extra QC: 4,874/4,874 keys present, no empty values, no duplicate ids, and the `{…}` plus `%s`/`%(…)s` token
-  sets identical to the Spanish source for every entry.
-- Campaign check: 13/13 files, 740/740 nodes carry a non-empty `"zh"`; every file still parses as JSON and the
-  insertion only adds `"zh"` keys inside the existing objects.
+- `python herramientas/i18n.py comprobar --idioma zh` → `4874 textos, 0 sin traducir, 0 con huecos mal.`
+- Extra QC: 4,874/4,874 base keys present, no empty values, no duplicate ids, and the `{…}` plus `%s`/`%(…)s`
+  token sets identical to the Spanish source for every entry.
+- Base campaigns: 13/13 files, 740/740 nodes carry a non-empty `"zh"`.
+- Mod catalogues: 1,964/1,964 English keys covered; the extra keys are intentional additions for names that only
+  exist as Spanish strings (`el prisionero`, extra character names, and so on).
+- Mod campaigns: 9/9 files, 387/387 nodes carry a non-empty `"zh"`; every file still parses as JSON.
+- Mod data: every event and glossary term has a `"zh"` object; `gran_guerra` rules and `sonido_de_epoca`
+  challenges too.
 - Manual check: 7/7 HTML files have `lang="zh-CN"`, every extracted block contains Chinese, `strong`, `kbd`, `a`,
   `ul`, `li`, `code`, `p`, `h1`–`h3`, `table`, `tr` and `td` open/close counts match the source, and all internal
   anchors (`#menus`, `#orientacion`, `#explorador`, `#mando`, `#mezcla`…) still resolve.
-- All edited JSON files parse; `data/datos` diffs only append `"zh"` values on the existing lines.
+- Release check with `FRENTE_DATA` pointed at the installed game: all ten mods appear with Chinese names, all 22
+  campaigns return a Chinese title through `campanas.texto()`, and `tr()` returns Chinese for mod weapons, maps
+  and zones.
+- All edited JSON files parse; the source diffs only add `"zh"` values inside existing objects.
 
 ## Contributing
 
@@ -143,7 +130,9 @@ Edit `data/idiomas/zh/textos.json` in UTF-8, keep the Spanish key untouched, the
 python herramientas/i18n.py comprobar --idioma zh
 ```
 
-Glossary and data texts accept a `"zh"` object next to `"es"` and `"en"`.
+Glossary and data texts accept a `"zh"` object next to `"es"` and `"en"`. Mod catalogues follow the same shape in
+`data/mods/<mod>/idiomas/zh/textos.json`; mod campaigns take a `"zh"` string next to `"es"` and `"en"` in every
+translatable node.
 
 ## License
 
