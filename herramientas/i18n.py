@@ -25,7 +25,7 @@ sys.path.insert(0, str(RAIZ))
 from juego.nucleo.cifrado import leer_json  # noqa: E402
 
 TABLAS = {"AVISOS", "RADIO", "ORDENES", "DIRECCIONES", "ELEVACIONES", "BIOMAS", "PUNTOS", "NOMBRE_OBSTACULO", "NOMBRES_BANDERAS", "NOMBRES_PUEBLOS",
-		  "TIPOS_EDIFICIO", "ADJETIVOS", "NOMBRES", "CLASES_OBJETIVO", "NOMBRE_EQUIPO", "CONTEXTOS", "PLANTILLAS", "SI_NO", "PAISAJES"}
+		  "TIPOS_EDIFICIO", "ADJETIVOS", "NOMBRES", "CLASES_OBJETIVO", "NOMBRE_EQUIPO", "CONTEXTOS", "PLANTILLAS", "SI_NO", "PAISAJES", "GRUPOS", "ERAS"}
 FUNCIONES = {"tr", "trf", "es", "_"}
 METODOS = {"fallo"}       # métodos cuyo primer texto se traduce dentro: «Ha ocurrido un error al {que}»
 PALABRAS = {"PUNTOS", "TIPOS_EDIFICIO", "DIRECCIONES", "ELEVACIONES", "BIOMAS", "PAISAJES"}    # tablas de palabras sueltas que sí se dicen

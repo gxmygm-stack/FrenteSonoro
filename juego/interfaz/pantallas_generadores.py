@@ -111,7 +111,7 @@ class GeneradorMapas(Menu):
 		out = [("", tr("genérico"))]
 		for era, nombre in datos.eras().items():
 			for n in datos.naciones_de_era(era):
-				out.append((n, f"{datos.nacion(n).get('nombre', n)} ({tr(nombre)})"))
+				out.append((n, tr("{n} ({e})").format(n=datos.nacion(n).get('nombre', n), e=tr(nombre))))
 		return out
 
 	def _nacion(self, eq):
