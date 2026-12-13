@@ -1,0 +1,62 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_taierzhuang",
+ "orden": 162,
+ "nombre": "Taierzhuang",
+ "descripcion": "Del 23 de marzo al 7 de abril de 1938. Una ciudad amurallada a la orilla del Gran Canal: los chinos defienden calle a calle y de noche salen con granadas y sables. La primera gran victoria china de la guerra.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "ruinas",
+ "tamano": 1200,
+ "semilla": 11711,
+ "relieve": 0.05,
+ "num_banderas": 7,
+ "num_pueblos": 3,
+ "vegetacion": 0.3,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Liujiahu",
+  "La estación del Norte",
+  "La puerta del Norte",
+  "El templo del Dios de la Ciudad",
+  "La mezquita",
+  "El pabellón Wenchang",
+  "La puerta del Sur"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Japón",
+   "nacion": "japon_1937"
+  },
+  "B": {
+   "nombre": "China",
+   "nacion": "china"
+  }
+ },
+ "nombres_pueblos": [
+  "Taierzhuang",
+  "Liujiahu",
+  "La orilla del Gran Canal"
+ ],
+ "aniversario": "1938-03-23",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "La mezquita",
+   "nombre": "Los muros acribillados",
+   "texto": "Los muros de la mezquita de Taierzhuang conservan todavía las marcas de las balas de la primavera de mil novecientos treinta y ocho. Aquí se luchó de pared a pared."
+  },
+  {
+   "tipo": "lugar",
+   "cerca": "La puerta del Norte",
+   "nombre": "El sable de la escuadra nocturna",
+   "texto": "Muchos voluntarios de las escuadras de «atreverse a morir» salían de noche con granadas y con el dadao, un sable ancho de mango largo. Una marcha compuesta en mil novecientos treinta y siete, la Marcha de los sables, se cantaba en toda China.",
+   "sonido": "corneta_carga_china"
+  }
+ ]
+}

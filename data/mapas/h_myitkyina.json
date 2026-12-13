@@ -1,0 +1,73 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_myitkyina",
+ "orden": 166,
+ "nombre": "Myitkyina",
+ "descripcion": "Del 17 de mayo al 3 de agosto de 1944. Un golpe por sorpresa sobre el aeródromo y once semanas de asedio bajo el monzón, entre trincheras inundadas, hasta la orilla del Irawadi.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "selva",
+ "tamano": 1400,
+ "semilla": 9099,
+ "relieve": 0.25,
+ "num_banderas": 5,
+ "num_pueblos": 3,
+ "vegetacion": 0.75,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "El aeródromo del oeste",
+  "La pista principal",
+  "El aeródromo del norte",
+  "La estación del ferrocarril",
+  "La orilla del Irawadi"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "China",
+   "nacion": "china_x"
+  },
+  "B": {
+   "nombre": "Japón",
+   "nacion": "japon",
+   "vehiculos": {
+    "tanque": "",
+    "tanque_pesado": "",
+    "caza": "ki43"
+   }
+  }
+ },
+ "nombres_pueblos": [
+  "Myitkyina",
+  "Sitapur",
+  "Waingmaw"
+ ],
+ "aniversario": "1944-05-17",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "El aeródromo del oeste",
+   "nombre": "La pista tomada",
+   "texto": "El diecisiete de mayo de mil novecientos cuarenta y cuatro, los chinos y los Merodeadores cayeron por sorpresa sobre esta pista. La contraseña para avisar de que la tenían era «Merchant of Venice», el mercader de Venecia."
+  },
+  {
+   "tipo": "lugar",
+   "cerca": "La orilla del Irawadi",
+   "nombre": "El último general",
+   "texto": "El general japonés Mizukami Genzo tenía orden de defender Myitkyina hasta la muerte. Sacó a sus últimos soldados al otro lado del río y se quitó la vida el uno de agosto de mil novecientos cuarenta y cuatro."
+  }
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "lluvia",
+  "estados": {
+   "lluvia": 4,
+   "tormenta": 2,
+   "despejado": 1
+  }
+ }
+}

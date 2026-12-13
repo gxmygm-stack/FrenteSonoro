@@ -295,8 +295,8 @@ class Mando:
 			aid = "estado"
 		else:
 			aid = self.accion_de(boton, ctx if ctx in CONTEXTOS else "pie")
-		if not aid:
-			return
+		if not aid or aid == "escuchar":
+			return                                       # el modo escucha se mira mientras el botón está pulsado (audio_mundo)
 		try:
 			if aid == "arma_sig":
 				juego.acciones.append("arma_sig")

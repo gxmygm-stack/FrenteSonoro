@@ -6,7 +6,10 @@
   que el cliente convierte en sonido y voz, y que el servidor reparte a cada jugador según lo que puede saber.
 - Los clientes mandan intenciones (``Entrada``); la simulación valida movimiento, daño, munición, cadencia, captura,
   tickets y ocupación de asientos.
-- Azar con semilla propia: misma semilla y mismas entradas, misma partida.
+- Azar con semilla propia: misma semilla y mismas entradas, misma partida. La física realista (1.4.8: balística,
+  subsistemas, cráteres, viento) tira de otro generador con semilla, ``rng_fisica``, para no cambiar el azar del resto.
+- Las balas son proyectiles de verdad (``balas``, ver armas_sim.paso_balas y balistica.py): vuelan con su velocidad,
+  caen, frenan con el aire y se las lleva el viento (``viento``: [rumbo de donde viene, m/s], ver clima.py).
 """
 from __future__ import annotations
 
@@ -18,7 +21,7 @@ from ..mundo.mapa import NIVEL_MAR, Mapa
 from ..mundo.navegacion import Navegacion
 from ..nucleo import registro
 from ..nucleo.i18n import tr
-from . import armas_sim, datos, heridas, vehiculos_fisica
+from . import armas_sim, clima, datos, heridas, vehiculos_fisica
 from .entidades import (ALTURA_PECHO, EstadoAsiento, Entrada, Kit, Ranura, Soldado, Vehiculo, distancia, ranuras_de_clase)
 
 log = registro.log("simulacion")
@@ -56,6 +59,9 @@ class Simulacion:
 		self.soldados: dict[int, Soldado] = {}
 		self.vehiculos: dict[int, Vehiculo] = {}
 		self.proyectiles: dict = {}
+		self.balas: list = []                            # 1.4.8: balas en vuelo (armas_sim.Bala)
+		self.rng_fisica = random.Random((int(semilla) * 2654435761 + 977) & 0xFFFFFFFF)
+		self.viento = clima.viento_inicial(self)         # [rumbo de donde viene, m/s]
 		self.minas: dict = {}
 		self.incendios: list[dict] = []                 # napalm y fuegos: {"pos", "radio", "hasta", "dueño", "arma", "daño"}
 		self.tuneles: list[dict] = []                   # entradas de túnel: puntos de aparición ocultos de algunos ejércitos
@@ -388,6 +394,7 @@ class Simulacion:
 				vehiculos_fisica.paso(self, v, dt)
 			except Exception:
 				log.exception("Fallo en el paso de un vehículo")
+		armas_sim.paso_balas(self, dt)
 		armas_sim.paso_proyectiles(self, dt)
 		armas_sim.paso_minas(self)
 		if self.incendios and self.ticks % 15 == 0:
@@ -474,8 +481,9 @@ class Simulacion:
 				s.vz = -5.0
 				dx, dy, _ = geo.direccion(s.rumbo)
 				av = e.adelante * 4.0
-				s.pos[0] += dx * av * dt
-				s.pos[1] += dy * av * dt
+				wx, wy = clima.vector_viento(self)              # 1.4.8: el viento se lleva el paracaídas
+				s.pos[0] += (dx * av + wx * 0.9) * dt
+				s.pos[1] += (dy * av + wy * 0.9) * dt
 			s.pos[2] += s.vz * dt
 			s.pos[0] = geo.limitar(s.pos[0], 5, m.tamano - 5)
 			s.pos[1] = geo.limitar(s.pos[1], 5, m.tamano - 5)
@@ -555,6 +563,7 @@ class Simulacion:
 				if mag > 0.1 and s.velocidad > 0.2:
 					self.evento("bloqueado", para=s.id, quien=s.id, motivo=bloqueado, pos=list(s.pos))
 		s.velocidad = math.hypot(nx - x0, ny - y0) / dt
+		s.vel_xy = ((nx - x0) / dt, (ny - y0) / dt)            # 1.4.8: para adelantar el tiro (bots y ayuda de puntería)
 		s.moviendose = s.velocidad > 0.2
 		s.pos[0], s.pos[1] = nx, ny
 		# Gravedad y suelo.

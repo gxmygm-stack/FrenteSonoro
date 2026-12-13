@@ -21,7 +21,8 @@ COPIAR = ("nombre", "capitulo", "narracion_inicio", "narracion_fin", "briefing")
 NOMBRES_NACION = {"eeuu": "Estados Unidos", "usmc": "Cuerpo de Marines", "reino_unido": "Reino Unido", "urss": "Unión Soviética", "alemania": "Alemania",
 				  "japon": "Japón", "italia": "Italia", "eeuu_vietnam": "Estados Unidos", "vietnam_sur": "Vietnam del Sur", "vietnam_norte": "Vietnam del Norte",
 				  "viet_cong": "Viet Cong", "francia_indochina": "Unión Francesa", "australia_vietnam": "Australia y Nueva Zelanda",
-				  "polonia_1939": "Polonia", "polonia_oeste": "Polonia", "polonia_este": "Polonia", "alemania_1939": "Alemania"}
+				  "polonia_1939": "Polonia", "polonia_oeste": "Polonia", "polonia_este": "Polonia", "alemania_1939": "Alemania",
+				  "china": "China", "china_x": "China", "japon_1937": "Japón"}
 
 
 

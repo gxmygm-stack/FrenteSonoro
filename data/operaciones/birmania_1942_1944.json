@@ -1,0 +1,49 @@
+{
+ "id": "birmania_1942_1944",
+ "orden": 23,
+ "nombre": "La carretera de Birmania",
+ "guerra": "segunda_guerra",
+ "descripcion": "1942 y 1944: Yenangyaung, el valle de Hukawng y Myitkyina. Los chinos de Sun Li-jen y la Fuerza X en Birmania.",
+ "narracion": "Por Birmania llegan a China las armas de los aliados. En 1942 Japón corta la carretera; en 1944 los chinos entrenados en la India vuelven para abrirla.",
+ "tickets": 150,
+ "batallones": 3,
+ "fases": [
+  {
+   "mapa": "h_yenangyaung",
+   "nombre": "Yenangyaung",
+   "narracion": "Abril de 1942. Los pozos de petróleo arden y una división británica está cercada sin agua al otro lado del Pin Chaung.",
+   "hora": "dia",
+   "clima": "despejado"
+  },
+  {
+   "mapa": "h_hukawng",
+   "nombre": "El valle de Hukawng",
+   "narracion": "Marzo de 1944. Hierba más alta que un hombre: los carros Stuart chinos y los Merodeadores cortan la carretera de Kamaing.",
+   "hora": "atardecer",
+   "clima": "lluvia"
+  },
+  {
+   "mapa": "h_myitkyina",
+   "nombre": "Myitkyina",
+   "narracion": "Mayo de 1944. Tras cruzar las montañas Kumon, un golpe por sorpresa sobre el aeródromo y un asedio bajo el monzón.",
+   "hora": "dia",
+   "clima": "lluvia"
+  }
+ ],
+ "refuerzos": {
+  "A": {
+   "tipo": "bombarderos",
+   "nombre": "Los cazabombarderos aliados"
+  },
+  "B": {
+   "tipo": "artilleria_pesada",
+   "nombre": "Artillería de montaña"
+  }
+ },
+ "final_A": "La carretera a China vuelve a estar abierta.",
+ "final_B": "Birmania sigue cerrada.",
+ "bandos": {
+  "A": "China",
+  "B": "Japón"
+ }
+}

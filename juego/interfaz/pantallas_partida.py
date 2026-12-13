@@ -185,7 +185,8 @@ CONTEXTO_ACCIONES = {"pie": ("general", "pie"), "vehiculo": ("general", "vehicul
 					 "muerto": ("general",)}
 MOVIMIENTO_MANDO = {"adelante": "palanca izquierda", "atras": "palanca izquierda", "izquierda": "palanca izquierda", "derecha": "palanca izquierda",
 					"girar_izq": "palanca derecha", "girar_der": "palanca derecha", "mira_arriba": "palanca derecha", "mira_abajo": "palanca derecha",
-					"disparar": "gatillo derecho", "correr": "gatillo izquierdo"}
+					"disparar": "gatillo derecho", "correr": "gatillo izquierdo",
+					"escuchar": "el botón que le pongas en Opciones, Mando, Botones a pie (se mantiene pulsado)"}
 
 
 def menu_acciones(app, juego, ctx: str) -> None:

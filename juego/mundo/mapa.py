@@ -3,6 +3,13 @@
 Todo es geometría real en metros (ver geometria.py). Lo construye generador.py a partir de una ficha JSON; las
 consultas de este módulo (altura, suelo, choque, línea de visión) las usan la simulación, los bots y las ayudas de
 orientación por igual, de modo que lo que se oye y lo que pasa coinciden.
+
+Cráteres (1.4.8): las bombas y los obuses pesados que caen en tierra blanda hunden el suelo. La rejilla del relieve es de
+8 m, demasiado gruesa para un hoyo de 3 a 5 m, así que cada cráter es una capa encima del relieve (``crateres``) que
+altura() suma: un cuenco de perfil coseno con un reborde bajo alrededor. Todo lo que pregunta la altura (suelo, rayos,
+visión, oclusión del sonido) lo ve igual, y tumbado dentro de un cráter se está a cubierto. El cliente en red recibe el
+evento «crater» (o la lista en la bienvenida) y llama a añadir_crater() con los mismos números: el mismo hoyo. Cada cráter
+lleva un identificador y añadirlo dos veces no hace nada (servidor y cliente pueden compartir el mapa en caché).
 """
 from __future__ import annotations
 
@@ -14,6 +21,9 @@ from ..nucleo.i18n import tr
 ALTURA_PLANTA = 3.2
 ANCHO_PUERTA = 1.0          # medio ancho: se cruza a menos de 1 m del centro de la puerta
 NIVEL_MAR = 0.0
+CELDA_CRATER = 8.0          # rejilla del índice de cráteres
+MAX_CRATERES = 400          # los más antiguos se rellenan (para que altura() siga siendo barata)
+SUELO_BLANDO = (0, 1, 2, 4, 10, 11, 13)   # hierba, tierra, arena, camino, nieve, barro, arena volcánica
 
 # Superficies del suelo: código -> (clave de sonido de pasos, nombre)
 SUPERFICIES = {
@@ -142,6 +152,8 @@ class Mapa:
 		self.humos: list[tuple] = []            # cortinas de humo: (x, y, radio, hasta) en segundos de la partida
 		self.t_humo = 0.0                       # la hora de la partida para saber qué humo sigue en pie
 		self._original = None                   # copia de lo que cambia la partida, para dejar el mapa como estaba
+		self.crateres: list[tuple] = []         # 1.4.8: (id, x, y, radio, profundidad) hundidos por bombas y obuses
+		self._rejilla_cr: dict = {}
 		self.ambiente_general = {"campo": "campo", "desierto": "desierto", "costa": "costa", "puerto": "puerto", "islas": "costa"}.get(self.bioma, "campo")
 		self.paisaje = str(ficha.get("paisaje", "") or "")
 		if self.paisaje in ("nieve", "selva", "ruinas", "montana", "volcan"):
@@ -183,7 +195,57 @@ class Mapa:
 		a = self.alturas
 		i = iy * n + ix
 		h00, h10, h01, h11 = a[i], a[i + 1], a[i + n], a[i + n + 1]
-		return (h00 * (1 - tx) + h10 * tx) * (1 - ty) + (h01 * (1 - tx) + h11 * tx) * ty
+		h = (h00 * (1 - tx) + h10 * tx) * (1 - ty) + (h01 * (1 - tx) + h11 * tx) * ty
+		if self._rejilla_cr:
+			cr = self._rejilla_cr.get((int(x // CELDA_CRATER), int(y // CELDA_CRATER)))
+			if cr:
+				h += _hoyo(cr, x, y)
+		return h
+
+	# ------------------------------------------------------------------ cráteres (1.4.8)
+	def añadir_crater(self, x: float, y: float, radio: float, profundidad: float, ident: str | None = None) -> str | None:
+		"""Hunde un cráter. Devuelve su identificador (None si ya estaba)."""
+		ident = ident or f"c{round(x, 1)}_{round(y, 1)}_{len(self.crateres)}"
+		if any(c[0] == ident for c in self.crateres):
+			return None
+		radio = max(1.0, min(8.0, float(radio)))
+		profundidad = max(0.1, min(radio * 0.3, float(profundidad)))
+		self.crateres.append((ident, float(x), float(y), radio, profundidad))
+		if len(self.crateres) > MAX_CRATERES:
+			self.crateres = self.crateres[-MAX_CRATERES:]
+		self._indexar_crateres()
+		return ident
+
+	def quitar_crateres(self) -> None:
+		self.crateres = []
+		self._rejilla_cr = {}
+
+	def _indexar_crateres(self) -> None:
+		rej: dict = {}
+		for c in self.crateres:
+			_, x, y, r, _p = c
+			alcance = r * 1.45
+			for cx in range(int((x - alcance) // CELDA_CRATER), int((x + alcance) // CELDA_CRATER) + 1):
+				for cy in range(int((y - alcance) // CELDA_CRATER), int((y + alcance) // CELDA_CRATER) + 1):
+					rej.setdefault((cx, cy), []).append(c)
+		self._rejilla_cr = rej                   # se cambia de una vez: otro hilo puede estar leyendo
+
+	def sincronizar_crateres(self, lista) -> None:
+		"""Deja exactamente los cráteres de «lista» (la de lista_crateres() del servidor): un cliente que entra a mitad de
+		partida ve los hoyos que ya hay, y uno que venía de otra partida en el mismo mapa no se queda con los suyos."""
+		buenos = []
+		for c in lista or []:
+			try:
+				buenos.append((str(c[0]), float(c[1]), float(c[2]), float(c[3]), float(c[4])))
+			except (TypeError, ValueError, IndexError):
+				continue
+		if [c[0] for c in buenos] != [c[0] for c in self.crateres]:
+			self.crateres = buenos[-MAX_CRATERES:]
+			self._indexar_crateres()
+
+	def lista_crateres(self) -> list:
+		"""Para mandar a un cliente que entra a mitad de partida: [[id, x, y, radio, profundidad], ...]."""
+		return [[c[0], round(c[1], 2), round(c[2], 2), round(c[3], 2), round(c[4], 2)] for c in self.crateres]
 
 	def superficie_terreno(self, x: float, y: float) -> int:
 		n = self.n
@@ -360,7 +422,9 @@ class Mapa:
 		if self._original is None:
 			self._original = {"obstaculos": list(self.obstaculos), "puertas": {id(e): list(e.puertas) for e in self.edificios},
 							  "destructibles": [dict(d) for d in self.destructibles]}
+			self.quitar_crateres()
 			return
+		self.quitar_crateres()
 		self.obstaculos = list(self._original["obstaculos"])
 		for e in self.edificios:
 			e.puertas = list(self._original["puertas"].get(id(e), e.puertas))
@@ -430,6 +494,19 @@ class Mapa:
 	def resumen(self) -> str:
 		return tr("{nombre}. {desc} Mide {lado} de lado, con {b} banderas y {e} edificios.").format(
 			nombre=self.nombre, desc=self.descripcion, lado=f"{self.tamano:.0f} " + tr("metros"), b=len(self.banderas), e=len(self.edificios))
+
+
+def _hoyo(crateres, x: float, y: float) -> float:
+	"""Lo que suman los cráteres a la altura en (x, y): cuenco de coseno (sin paredes que paren un vehículo: la pendiente
+	no pasa de unos 24 grados) y un reborde de tierra levantada alrededor."""
+	dh = 0.0
+	for (_, cx, cy, r, p) in crateres:
+		d = math.hypot(x - cx, y - cy)
+		if d < r:
+			dh -= p * 0.5 * (1.0 + math.cos(math.pi * d / r))
+		elif d < r * 1.4:
+			dh += 0.12 * p * math.sin(math.pi * (d - r) / (0.4 * r))
+	return dh
 
 
 def _segmento_corta_caja(x0, y0, x1, y1, e: Edificio) -> bool:

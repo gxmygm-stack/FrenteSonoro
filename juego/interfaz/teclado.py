@@ -33,6 +33,8 @@ _ACCIONES = [
 	("subir", es("Subir una planta por la escalera"), "pie", [(K.K_HOME, "")], False),
 	("bajar", es("Bajar una planta por la escalera"), "pie", [(K.K_END, "")], False),
 	("paracaidas", es("Abrir el paracaídas"), "pie", [(K.K_p, "")], False),
+	# 1.4.9: aguzar el oído (juego/interfaz/audio_mundo.py, _escuchar)
+	("escuchar", es("Modo escucha mientras la mantienes, quieto y agachado o cuerpo a tierra: baja el ambiente y suben los pasos y las recargas cercanos"), "pie", [(K.K_6, "")], True),
 	# Combate
 	("disparar", es("Disparar o usar el equipo mientras la mantienes"), "general", [(K.K_SPACE, "")], True),
 	("recargar", es("Recargar"), "general", [(K.K_r, "")], False),

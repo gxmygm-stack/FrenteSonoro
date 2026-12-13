@@ -1,0 +1,49 @@
+{
+ "id": "china_1937_1942",
+ "orden": 22,
+ "nombre": "Ocho años de resistencia",
+ "guerra": "segunda_guerra",
+ "descripcion": "1937 a 1942: el almacén Sihang de Shanghái, las noches de Taierzhuang y la nieve de Changsha. Japón invade China.",
+ "narracion": "Siete de julio de mil novecientos treinta y siete. Tras el puente de Marco Polo, Japón invade China. Los chinos tienen menos armas, menos carros y casi ningún avión; ceden terreno para ganar tiempo.",
+ "tickets": 150,
+ "batallones": 3,
+ "fases": [
+  {
+   "mapa": "h_shanghai_sihang",
+   "nombre": "Shanghái",
+   "narracion": "Zhabei arde. Un batallón se encierra en el almacén de los Cuatro Bancos mientras la Concesión mira desde la otra orilla.",
+   "hora": "atardecer",
+   "clima": "despejado"
+  },
+  {
+   "mapa": "h_taierzhuang",
+   "nombre": "Taierzhuang",
+   "narracion": "Primavera de 1938. La ciudad amurallada junto al Gran Canal se disputa casa por casa, de noche.",
+   "hora": "noche",
+   "clima": "despejado"
+  },
+  {
+   "mapa": "h_changsha",
+   "nombre": "Changsha",
+   "narracion": "Enero de 1942. Nieva en Hunan. Los japoneses llegan a las puertas de la ciudad, y la artillería del monte Yuelu dispara desde la otra orilla.",
+   "hora": "dia",
+   "clima": "nieve"
+  }
+ ],
+ "refuerzos": {
+  "A": {
+   "tipo": "bombarderos",
+   "nombre": "Los bombarderos G3M"
+  },
+  "B": {
+   "tipo": "artilleria_pesada",
+   "nombre": "Los cañones del monte Yuelu"
+  }
+ },
+ "final_A": "Japón ocupa las ciudades de la costa, pero China no se rinde.",
+ "final_B": "Japón no logra doblegar a China.",
+ "bandos": {
+  "A": "Japón",
+  "B": "China"
+ }
+}

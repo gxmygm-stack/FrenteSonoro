@@ -1,0 +1,67 @@
+[
+ {
+  "name": "clamor_china",
+  "sid": "479580",
+  "start": 12.3,
+  "dur": 4.5,
+  "ch": 1,
+  "loop": false,
+  "lufs_in": -27.355563479861107,
+  "gain": 9.355563479861107,
+  "peak": -7.668772220611572,
+  "srcch": 1,
+  "trimmed": true
+ },
+ {
+  "name": "clamor_china__2",
+  "sid": "479580",
+  "start": 17.0,
+  "dur": 4.5,
+  "ch": 1,
+  "loop": false,
+  "lufs_in": -23.749893879248912,
+  "gain": 5.749893879248912,
+  "peak": -10.376150131225586,
+  "srcch": 1,
+  "trimmed": true
+ },
+ {
+  "name": "corneta_carga_china",
+  "sid": "438633",
+  "start": 9.0,
+  "dur": 5.547777777777778,
+  "ch": 1,
+  "loop": false,
+  "lufs_in": -26.9577736385279,
+  "gain": 6.9577736385279,
+  "peak": -6.06191349029541,
+  "srcch": 1,
+  "trimmed": true
+ },
+ {
+  "name": "corneta_carga_china__2",
+  "sid": "410877",
+  "start": 1.0,
+  "dur": 4.5,
+  "ch": 1,
+  "loop": false,
+  "lufs_in": -14.917190974443336,
+  "gain": -5.082809025556664,
+  "peak": -5.90924072265625,
+  "srcch": 2,
+  "trimmed": true
+ },
+ {
+  "name": "multitud_orilla",
+  "sid": "102108",
+  "start": 8.0,
+  "dur": 6.5,
+  "ch": 1,
+  "loop": false,
+  "lufs_in": -38.66073142831667,
+  "gain": 16.660731428316673,
+  "peak": -7.585865020751953,
+  "srcch": 2,
+  "trimmed": true
+ }
+]

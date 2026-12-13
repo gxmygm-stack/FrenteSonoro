@@ -125,8 +125,26 @@ class FuenteRemota:
 		self.info = bienvenida
 		from ..mundo import catalogo
 		self.mapa = catalogo.construir(self.ficha_mapa)
+		self._crateres(bienvenida.get("crateres"))
 		self._hilo = threading.Thread(target=self._leer, name="cliente-red", daemon=True)
 		self._hilo.start()
+
+	# 1.4.8: los cráteres de las bombas y los obuses cambian el relieve; el mapa del cliente se hunde igual que el del
+	# servidor (mismos números, mismo identificador: si el servidor está en este mismo programa y comparte el mapa, no se
+	# hunde dos veces).
+	def _crateres(self, lista) -> None:
+		if isinstance(lista, list):
+			try:
+				self.mapa.sincronizar_crateres(lista)
+			except Exception:
+				log.exception("No se pudieron poner los cráteres")
+
+	def _crater(self, e: dict) -> None:
+		try:
+			p = e.get("pos") or []
+			self.mapa.añadir_crater(float(p[0]), float(p[1]), float(e["radio"]), float(e["profundidad"]), str(e.get("id") or ""))
+		except (TypeError, ValueError, KeyError, IndexError):
+			log.warning("Evento de cráter mal formado")
 
 	def _conectar(self, equipo: str, tiempo: float) -> dict:
 		s = socket.create_connection((self.host, self.puerto), timeout=tiempo)
@@ -162,6 +180,9 @@ class FuenteRemota:
 				if t == "estado" and isinstance(m.get("e"), dict):
 					self.estado = m["e"]
 				elif t == "eventos" and isinstance(m.get("l"), list):
+					for x in m["l"]:
+						if isinstance(x, dict) and x.get("tipo") == "crater":
+							self._crater(x)
 					with self._candado:
 						self._eventos.extend(x for x in m["l"] if isinstance(x, dict) and isinstance(x.get("tipo"), str))
 				elif t == "marcador" and isinstance(m.get("m"), dict):
@@ -184,6 +205,12 @@ class FuenteRemota:
 					self.jugador_id = m["id"]
 					self.info = m
 					self.ficha_mapa = m.get("ficha_mapa", self.ficha_mapa)
+					try:
+						from ..mundo import catalogo
+						self.mapa = catalogo.construir(self.ficha_mapa)     # el mismo que reconstruye la partida (en caché)
+						self._crateres(m.get("crateres"))
+					except Exception:
+						log.exception("No se pudo preparar el mapa nuevo")
 					with self._candado:
 						self._eventos.append({"tipo": "com_partida_nueva", "mapa": self.ficha_mapa.get("nombre", "")})
 				elif t == "rechazo":

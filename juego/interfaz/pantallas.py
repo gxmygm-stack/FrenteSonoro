@@ -441,6 +441,10 @@ def menu_opciones(app) -> None:
 			sub(tr("Volúmenes"), volumenes, tr("El volumen de cada tipo de sonido por separado: general, efectos, vehículos, ambiente, señales, menús y música.")),
 			sub(tr("Mezcla, oídos y propagación"), lambda: _opciones_mezcla(app),
 				tr("Qué se aparta cuando suena lo importante, el limitador de picos, el ajuste de cada oído, el sonido que rodea las paredes y la supresión.")),
+			sub(tr("Realismo del sonido 3D"), lambda: _opciones_realismo(app),
+				tr("Doppler, agudos que se pierden con la distancia, eco según el sitio, cabina y blindaje, ambientes en su sitio, fauna, balas que pasan, explosiones por capas, detalles de armas y vehículos, perfil de mezcla y modo escucha. Cada cosa se puede quitar por separado.")),
+			sub(tr("Seguimiento de cabeza (OpenTrack)"), lambda: _opciones_cabeza(app),
+				tr("Girar la cabeza de verdad para que el sonido gire con ella, con una webcam y el programa libre OpenTrack o con auriculares con giróscopo. Desactivado de fábrica.")),
 			casilla(tr("Música"), "audio.musica_activa", tr("Activa o quita la música de los menús y de la partida. La música cambia según lo que pasa: calma, tensión o combate.")),
 			ajuste(tr("Pack de sonidos"), packs, cfg.obtener("audio.pack_sonidos"), _cambiar_pack(app),
 				   tr("Los packs están en data, sonidos, packs. Lo que un pack no trae suena con los de serie.")),
@@ -814,6 +818,107 @@ def _opciones_mezcla(app) -> list:
 	]
 
 
+def _opciones_realismo(app) -> list:
+	"""1.4.9: el realismo del sonido 3D, cada parte con su casilla y su ayuda."""
+	cfg = app.cfg
+
+	def poner(clave):
+		return lambda v: cfg.poner(clave, v)
+
+	def casilla(texto, clave, ayuda):
+		return Opcion(texto, lambda: cfg.poner(clave, not cfg.obtener(clave)), ayuda, casilla=lambda: bool(cfg.obtener(clave)))
+	tecla = app.teclado.texto_teclas("escuchar") if "escuchar" in app.teclado.acciones else ""
+	return [
+		ajuste(tr("Perfil de mezcla"), [("tactico", tr("táctico: máxima claridad")), ("realista", tr("realista: contraste dinámico")),
+										("cintas", tr("cintas de guerra: compresión y saturación"))],
+			   cfg.obtener("audio.perfil_mezcla", "tactico"), poner("audio.perfil_mezcla"),
+			   tr("Táctico, el de fábrica: todo se oye claro, pensado para jugar. Realista: una explosión grande cercana o un cañonazo empujan un instante todo lo demás hacia abajo, como el oído de verdad, con mucho contraste entre el silencio y el estruendo. Cintas de guerra: como una grabación de época, con compresión que acerca lo flojo y una saturación suave en los picos. La voz, los avisos y las señales de orientación no cambian con ningún perfil.")),
+		casilla(tr("Efecto Doppler"), "audio.doppler",
+				tr("El tono de lo que se mueve deprisa sube mientras se acerca y baja al alejarse, como en la realidad: un caza que pasa rozando, un obús que cae, un jeep que te adelanta o una bala que rebota. Te dice de oído si algo viene hacia ti o se va.")),
+		casilla(tr("Los agudos se pierden con la distancia"), "audio.absorcion_aire",
+				tr("El aire se come los agudos poco a poco: un fusil a 20 metros suena seco y cortante, a 200 pierde el brillo y a un kilómetro es un golpe grave. Con lluvia, niebla o nieve se pierden antes. El disparo cercano se funde con el lejano sin el salto brusco que había a los 350 metros.")),
+		casilla(tr("El oído sigue la mira y el avión (cabeceo y alabeo)"), "audio.orientacion_3d",
+				tr("Al mirar arriba, lo que tienes encima pasa a sonar delante; al alabear un caza, el horizonte se inclina en tus oídos. Quítalo si prefieres que el sonido gire solo con el rumbo.")),
+		casilla(tr("Eco realista según el sitio"), "audio.reverb_realista",
+				tr("Cada sonido tiene el eco del lugar donde suena: un disparo dentro de una iglesia retumba como en la iglesia aunque tú estés fuera, y al cruzar una puerta el eco cambia con un fundido suave en vez de un corte. Dentro de un tanque o de un avión, el eco corto y metálico de la cabina. Las primeras reflexiones llegan del lado de la pared cercana.")),
+		casilla(tr("Ecos de las paredes cercanas"), "audio.ecos_paredes",
+				tr("Tus pasos, tus disparos, el chasquido del bastón (Alt+Q) y las voces de al lado vuelven desde las paredes que tienes a menos de 15 metros, con un retraso de milésimas y más o menos apagados según el material: notas una pared al pasar junto a ella, un callejón estrecho, el techo de una sala o el tablero de un puente, y una puerta abierta es un hueco del que no vuelve nada. Es la ecolocalización que usan muchas personas ciegas.")),
+		Opcion(lambda: tr("Eco grabado en lugares reales (convolución): {e}").format(e=_estado_convolucion(app)),
+			   lambda: app.cfg.poner("audio.convolucion", not app.cfg.obtener("audio.convolucion", True)),
+			   tr("En vez del eco calculado, el eco grabado de verdad en una iglesia, un búnker, un túnel, un bosque o un interior metálico, si el juego trae esas grabaciones (respuestas al impulso) en la carpeta data, sonidos, ir. Donde no hay grabación, o si tu equipo no lo permite, se usa el eco calculado de siempre."),
+			   casilla=lambda: bool(app.cfg.obtener("audio.convolucion", True))),
+		casilla(tr("Cabina y blindaje"), "audio.cabina",
+				tr("Dentro de un tanque, de un blindado o de la cabina cerrada de un avión, lo de fuera llega más bajo y apagado a través del metal, como en la realidad. Si vas en un puesto expuesto, como la ametralladora del techo, se oye todo. La voz, los avisos y las señales de orientación nunca se apagan.")),
+		casilla(tr("Fuentes grandes y bocas de fuego que apuntan"), "audio.fuentes_grandes",
+				tr("Un incendio, el motor de un tanque, un portaaviones o la orilla del mar ocupan espacio en vez de ser un punto. Un disparo suena más fuerte y agresivo si el arma te apunta que si dispara hacia otro lado, y un grito de espaldas suena más apagado.")),
+		casilla(tr("Lo que tapa depende del material"), "audio.oclusion_materiales",
+				tr("Un seto o un árbol casi no tapan; una pared de madera deja pasar los graves y algo de los medios; el ladrillo y la piedra, solo los graves; el hormigón y una colina, casi nada. Necesita «Sonidos tapados por paredes y relieve».")),
+		casilla(tr("Ambientes en su sitio del mundo"), "audio.ambientes_anclados",
+				tr("El oleaje suena en la orilla de verdad, las hojas arriba en las copas, la batalla lejana desde donde se combate y la lluvia según dónde estés: al raso, bajo los árboles, en el tejado si estás dentro o en el metal si vas en un vehículo. Las camas de ambiente estéreo se quedan quietas al girarte, sin girar contigo.")),
+		casilla(tr("Fauna que se calla con los disparos"), "audio.fauna",
+				tr("Pájaros de día, grillos de noche y cigarras en Vietnam, a tu alrededor. Cuando hay disparos o explosiones cerca se callan de golpe durante 20 o 30 segundos y vuelven poco a poco: ese silencio te avisa.")),
+		casilla(tr("Balas que pasan: chasquido o silbido"), "audio.balistica",
+				tr("Una bala supersónica de fusil o ametralladora que pasa cerca da un chasquido seco justo por donde pasa, a tu izquierda, a tu derecha o por encima, y el estampido del arma llega después desde donde disparan: por la diferencia sabes de dónde y a qué distancia te tiran. Las subsónicas, de pistola o subfusil, silban al cruzar.")),
+		casilla(tr("Explosiones por capas"), "audio.explosiones_capas",
+				tr("Una explosión cercana ya no es un solo sonido: el golpe grave de la onda, la detonación, la metralla silbando alrededor y la tierra y los cascotes que caen después, también sobre el tejado si estás dentro. Los vehículos que arden hacen estallar su munición a ratos durante 10 a 20 segundos.")),
+		casilla(tr("Detalles de las armas"), "audio.detalles_armas",
+				tr("Las ametralladoras suenan a su cadencia exacta, sin el ritmo irregular de antes; las últimas balas del cargador tienen un timbre metálico para que notes que se acaba; el cañón de una ametralladora de nido sisea cuando se calienta, y más si llueve; y los casquillos suenan distinto en piedra, metal, madera, tierra, nieve o barro.")),
+		casilla(tr("Detalles de los vehículos"), "audio.detalles_vehiculos",
+				tr("El giro de la torreta suena según lo deprisa que gira; un motor muy dañado tose y petardea; pilotando, el aire sobre el fuselaje sube con la velocidad y el avión traquetea al acercarse a la pérdida, antes de que suene la alarma.")),
+		casilla(tr("Pasos en barro, ropa y cuerpo a tierra"), "audio.foley",
+				tr("Con barro o con lluvia, los pasos en tierra y hierba chapotean; la ropa y el equipo rozan al echar a correr, al girar deprisa y al cambiar de arma; y tirarse cuerpo a tierra suena distinto en hierba, nieve, barro o piedra.")),
+		casilla(tr("Conmoción tras una explosión muy cercana"), "audio.conmocion",
+				tr("Si estalla algo grande a pocos metros, el oído se apaga unos segundos, como un zumbido sordo, y vuelve poco a poco. La voz, los avisos y las señales de orientación no se apagan nunca. Quítalo si te molesta perder información.")),
+		casilla(tr("Pitido en los oídos tras la explosión"), "audio.acufeno",
+				tr("Además de la conmoción, un pitido agudo y muy suave que se apaga en dos o tres segundos. Desactivado de fábrica: a algunas personas los tonos agudos les molestan o les hacen daño.")),
+		Opcion(tr("Modo escucha: tecla {t}").format(t=tecla or tr("sin tecla")), None,
+			   tr("En la partida, mantén esta tecla quieto y agachado o cuerpo a tierra: contienes la respiración, el ambiente y el combate lejano bajan y los pasos, recargas y roces cercanos suben y se oyen más nítidos. Con el mando, ponlo en un botón en Opciones, Mando, Botones a pie; se mantiene igual que la tecla.")),
+	]
+
+
+def _estado_convolucion(app) -> str:
+	"""Qué eco grabado hay disponible (para decirlo en la opción)."""
+	from ..audio import motor as motor_audio
+	m = app.motor
+	if not getattr(m, "ext", {}).get("convolucion"):
+		return tr("no disponible con este motor de sonido")
+	irs = motor_audio.buscar_irs()
+	if not irs:
+		return tr("sin grabaciones instaladas, se usa el eco calculado")
+	nombres = {"iglesia": tr("iglesia"), "hormigon": tr("búnker"), "tunel": tr("túnel"), "bosque": tr("bosque"), "metal": tr("interior metálico")}
+	return ", ".join(nombres.get(t, t) for t in irs)
+
+
+def _opciones_cabeza(app) -> list:
+	"""1.4.9: seguimiento de cabeza con OpenTrack (UDP)."""
+	cfg = app.cfg
+	from ..audio import seguimiento_cabeza
+
+	def estado():
+		seg = seguimiento_cabeza.seguidor()
+		if not cfg.obtener("audio.seguimiento_cabeza", False) or seg is None:
+			return tr("Estado: desactivado.")
+		if seg.error:
+			return tr("Estado: no se puede escuchar en el puerto {p}: {e}").format(p=seg.puerto, e=seg.error)
+		if seg.activo():
+			y, p, r = seg.angulos()
+			return tr("Estado: recibiendo. Giro {y} grados, cabeceo {p}, inclinación {r}.").format(y=round(y), p=round(p), r=round(r))
+		return tr("Estado: esperando datos de OpenTrack en el puerto {p}.").format(p=seg.puerto)
+
+	return [
+		Opcion(tr("Seguimiento de cabeza (OpenTrack)"), lambda: cfg.poner("audio.seguimiento_cabeza", not cfg.obtener("audio.seguimiento_cabeza", False)),
+			   tr("Con OpenTrack, un programa libre y gratuito, giras la cabeza de verdad y el sonido del juego gira con ella: solo el oído, sin mover el arma ni el soldado. Es lo que mejor resuelve la confusión entre delante y detrás: al girar un poco la cabeza sabes al momento si un sonido está delante o detrás. Sirve una webcam corriente (en OpenTrack, el rastreador «neuralnet tracker») o unos auriculares con giróscopo y su programa puente. En OpenTrack, elige la salida «UDP over network», pon la dirección 127.0.0.1 y el puerto de aquí abajo, pulsa Start y mira al frente para centrar. Si no llega nada el juego no espera ni se para: el oído se queda recto. Desactivado de fábrica."),
+			   casilla=lambda: bool(cfg.obtener("audio.seguimiento_cabeza", False))),
+		ajuste(tr("Puerto de OpenTrack"), [(v, str(v)) for v in (4242, 4243, 4244, 5005, 6000)], int(cfg.obtener("audio.cabeza_puerto", 4242)),
+			   lambda v: cfg.poner("audio.cabeza_puerto", v),
+			   tr("El puerto en el que el juego escucha a OpenTrack, en este mismo ordenador. Tiene que ser el mismo que pongas en OpenTrack, en la salida «UDP over network». El de fábrica, 4242, es el de OpenTrack. Se aplica al momento.")),
+		Opcion(tr("Invertir el giro de la cabeza"), lambda: cfg.poner("audio.cabeza_invertir", not cfg.obtener("audio.cabeza_invertir", False)),
+			   tr("Si al girar la cabeza a la derecha los sonidos se mueven hacia el lado equivocado, márcalo."),
+			   casilla=lambda: bool(cfg.obtener("audio.cabeza_invertir", False))),
+		Opcion(lambda: estado(), None, tr("Solo informa: si llegan datos de OpenTrack y los ángulos que recibe el juego. Pulsa Intro o muévete por el menú para volver a leerlo.")),
+	]
+
+
 def nombre_hrtf(nombre: str) -> str:
 	"""Nombre para decir de un HRTF de OpenAL Soft."""
 	conocidos = {"Built-In HRTF": tr("predeterminado, medido en una persona (SADIE II)"),
@@ -933,6 +1038,8 @@ class MenuMando(Menu):
 			casilla(tr("Vibración"), "mando.vibracion", tr("El mando vibra al recibir daño o con explosiones cercanas.")),
 			casilla(tr("Vibración como aviso: granada, disparos, daño, vida baja y banderas"), "mando.vibracion_avisos", tr("Patrones de vibración distintos para una granada cerca, disparos, daño, vida baja y banderas.")),
 			casilla(tr("Vibración direccional: vibra más el lado de la amenaza"), "mando.vibracion_direccional", tr("El motor del lado de donde viene la amenaza vibra más fuerte.")),
+			casilla(tr("Vibración del entorno: balas que rozan, rebotes, onda expansiva y tanques cerca"), "mando.vibracion_entorno",
+					tr("Además de la vibración de siempre, el mando vibra cuando una bala te roza (más por el lado por el que pasa), cuando un proyectil rebota en tu blindaje, con la onda expansiva de una explosión, en los baches y choques de tu vehículo, cuando tu avión traquetea antes de entrar en pérdida y con un temblor grave cuando un tanque enemigo se acerca a menos de 50 metros.")),
 			ajuste(tr("Fuerza de la vibración"), [(v / 100, f"{v} %") for v in (25, 50, 75, 100)], cfg.obtener("mando.vibracion_intensidad", 1.0),
 				   lambda v: cfg.poner("mando.vibracion_intensidad", v), tr("Lo fuerte que vibra el mando.")),
 			casilla(tr("Andar y girar con la cruceta, sin palancas"), "mando.movimiento_digital",
@@ -999,7 +1106,7 @@ class MenuBotones(Menu):
 	def _elegir(self, b):
 		def f():
 			acciones = [("", tr("nada")), ("arma_sig", tr("Siguiente arma"))] + [(aid, desc) for aid, desc, _ in self.app.teclado.lista(None)
-																					if not self.app.teclado.acciones[aid].mantener]
+																					if not self.app.teclado.acciones[aid].mantener or aid == "escuchar"]
 
 			def poner(aid):
 				def g():

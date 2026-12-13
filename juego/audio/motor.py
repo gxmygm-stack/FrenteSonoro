@@ -38,10 +38,10 @@ import time
 
 import numpy as np
 
-from ..mundo import geometria as geo
 from ..nucleo import registro, rutas
 from ..nucleo.i18n import tr
-from .mezcla import Mezcla
+from . import seguimiento_cabeza
+from .mezcla import ESCUCHA, PERFILES, Mezcla
 
 log = registro.log("audio")
 ALCANCES = {"realista": (1.0, 1.0), "normal": (2.0, 0.7), "lejos": (3.0, 0.5)}   # alcance: (multiplica la distancia de referencia, caída)
@@ -51,12 +51,44 @@ CATEGORIAS = ("efectos", "vehiculos", "ambiente", "navegacion", "interfaz")
 PRIORIDAD = {"navegacion": 4, "interfaz": 3, "efectos": 2, "vehiculos": 1, "ambiente": 0}
 MAX_FUENTES = 56
 RESERVADAS_NAV = 8
+# 1.4.9: absorción del aire. Unos 28 dB por kilómetro en los agudos (zona de 4 a 5 kHz, ISO 9613-1 a 20 °C y 70 % de
+# humedad): un fusil a 20 metros suena seco y cortante; a 200, sin brillo; a un kilómetro, un golpe grave.
+ABSORCION_DB_M = 0.028
+# Absorción según el tiempo (multiplica la de arriba): la niebla y la nieve se comen más agudos.
+AIRE_CLIMA = {"despejado": 1.0, "viento": 1.0, "lluvia": 1.25, "tormenta": 1.35, "niebla": 1.5, "nieve": 1.7}
+
+
+def factor_cono(direccion, pos, oyente, cono) -> tuple[float, float]:
+	"""(volumen, agudos) de una fuente que apunta hacia ``direccion`` (vector del mundo) oída desde ``oyente``: dentro
+	del cono interior suena entera; fuera del exterior, con la ganancia y los agudos de fuera; entre medias, una mezcla.
+	Es la cuenta de AL_CONE_* de OpenAL, hecha aquí para que valga igual con fuentes relativas y con el motor estéreo."""
+	dx, dy, dz = oyente[0] - pos[0], oyente[1] - pos[1], oyente[2] - pos[2]
+	n1 = math.sqrt(dx * dx + dy * dy + dz * dz)
+	n2 = math.sqrt(direccion[0] ** 2 + direccion[1] ** 2 + direccion[2] ** 2)
+	if n1 < 1e-6 or n2 < 1e-6:
+		return 1.0, 1.0
+	c = (dx * direccion[0] + dy * direccion[1] + dz * direccion[2]) / (n1 * n2)
+	ang = math.degrees(math.acos(max(-1.0, min(1.0, c)))) * 2.0       # ángulo completo, como AL_CONE_*_ANGLE
+	interior, exterior, g_fuera, hf_fuera = cono
+	if ang <= interior:
+		return 1.0, 1.0
+	if ang >= exterior:
+		return g_fuera, hf_fuera
+	k = (ang - interior) / max(1e-6, exterior - interior)
+	return 1.0 + (g_fuera - 1.0) * k, 1.0 + (hf_fuera - 1.0) * k
+
+
+CONO_ARMA = (70.0, 260.0, 0.55, 0.35)      # boca de un arma: de frente, agresivo; por detrás, más apagado
+CONO_VOZ = (100.0, 300.0, 0.7, 0.45)       # quien grita o habla: de espaldas suena más apagado
 
 
 class Sonido:
 	"""Un sonido en marcha."""
 	__slots__ = ("id", "clave", "pos", "categoria", "volumen", "tono", "bucle", "relativo", "ref", "maximo", "fuente", "t0", "duracion",
-				 "oclusion", "vivo", "prioridad", "_g", "_rel", "seguir", "bus", "_g0", "_fin", "robado", "_hf", "_lf", "_ge", "_te")
+				 "oclusion", "vivo", "prioridad", "_g", "_rel", "seguir", "bus", "_g0", "_fin", "robado", "_hf", "_lf", "_ge", "_te",
+				 # 1.4.9: Doppler, absorción del aire, fuentes grandes, directividad, recintos, cabina, perfiles y escucha
+				 "vel", "_vel_fija", "_tpv", "_vrel", "radio", "direccion", "cono", "recinto", "exento", "sin_aislar", "realzable",
+				 "estereo", "_anclas", "retardo", "_aire", "_hf_ocl", "_g_ocl", "_envio", "_puesto", "_propagado", "_aislado", "hf_fijo")
 
 	def __init__(self, sid, clave, pos, categoria, volumen, tono, bucle, relativo, ref, maximo, duracion, bus=None, prioridad=None):
 		self.id = sid
@@ -86,6 +118,29 @@ class Sonido:
 		self._hf = 1.0            # agudos (filtro): supresión y ajuste por oído
 		self._lf = 1.0            # graves (filtro): realce de agudos por oído
 		self._ge = 1.0            # parte de la ganancia que viene del ajuste por oído
+		# 1.4.9
+		self.vel = None           # velocidad en el mundo (m/s, X este, Y norte, Z arriba): Doppler
+		self._vel_fija = False    # la dio quien lo reproduce (si no, se estima con los cambios de posición)
+		self._tpv = 0.0           # cuándo cambió la posición por última vez (estimación de la velocidad)
+		self._vrel = (0.0, 0.0, 0.0)   # velocidad respecto al oyente, en sus ejes (derecha, delante, arriba)
+		self.radio = 0.0          # radio de la fuente en metros (fuentes grandes: incendios, motores, costa)
+		self.direccion = None     # hacia dónde apunta la fuente en el mundo (boca del arma, quien habla): conos
+		self.cono = None          # (ángulo interior, ángulo exterior, ganancia fuera, agudos fuera)
+		self.recinto = None       # «interior» o «exterior» a la fuerza; None: lo dice el mundo por su posición
+		self.exento = False       # no lo aparta el HDR del perfil realista (la explosión que lo provoca)
+		self.sin_aislar = False   # dentro de la cabina (lluvia en el blindaje): el aislamiento no le afecta
+		self.realzable = False    # en modo escucha sube si está cerca (pasos, recargas, roces)
+		self.estereo = False      # cama estéreo de ambiente: sus canales se anclan a puntos cardinales
+		self._anclas = None       # rumbos del mundo de los canales izquierdo y derecho
+		self.retardo = 0.0        # empieza este tiempo después (disparos automáticos a su cadencia exacta)
+		self._aire = 1.0          # agudos que deja el aire por la distancia
+		self._hf_ocl = 1.0        # agudos que deja lo que tapa
+		self._g_ocl = 1.0         # volumen que deja lo que tapa
+		self._envio = None        # ranura de eco a la que va
+		self._puesto = {}         # lo último que se mandó a OpenAL (para no repetir llamadas)
+		self._propagado = False   # llega por una ruta (puerta, esquina): sin Doppler
+		self._aislado = False     # lo apaga el blindaje de la cabina
+		self.hf_fijo = 1.0        # agudos propios del sonido (el eco de una pared de madera llega apagado)
 
 
 def cargar_archivo(ruta: str) -> tuple[np.ndarray, int] | None:
@@ -162,6 +217,26 @@ class MotorAudio:
 		self._sup_sid: dict = {}
 		self._musica_puesta = -1.0
 		self._t_musica = 0.0
+		# 1.4.9: realismo 3D (opciones de Opciones, Sonido y música, Realismo del sonido 3D; las pone configurar()).
+		self.oyente_cabeceo = 0.0           # mirando arriba (+) o abajo (-), grados
+		self.oyente_alabeo = 0.0            # inclinado a la derecha (+), grados (aviones)
+		self.cabeza = (0.0, 0.0, 0.0)       # seguimiento de cabeza (OpenTrack): guiñada, cabeceo y alabeo que se suman al oído
+		self.oyente_vel = (0.0, 0.0, 0.0)   # velocidad del oyente en el mundo (Doppler)
+		self._ov = None                     # (posición, momento) del último cambio de posición del oyente
+		self._rot = (1.0, 0.0, 1.0, 0.0, 1.0, 0.0)   # senos y cosenos de guiñada, cabeceo y alabeo
+		self.orientacion_3d = True          # audio.orientacion_3d: el oído sigue el cabeceo y el alabeo
+		self.doppler = True                 # audio.doppler
+		self.absorcion = True               # audio.absorcion_aire
+		self.clima_aire = 1.0               # la lluvia, la niebla y la nieve se comen más agudos con la distancia
+		self.fuentes_grandes = True         # audio.fuentes_grandes: radio de las fuentes y conos de las bocas de fuego
+		self.cabina = None                  # (volumen, agudos) que dejan pasar el blindaje o la cabina cerrada; None: fuera
+		self.recinto_de = None              # función(pos) -> «interior» o «exterior»; la pone el sonido del mundo
+		self.recinto_oyente = "exterior"    # dónde está quien escucha: exterior, interior o cabina
+		self.reverb_realista = True         # audio.reverb_realista: varias ranuras de eco con fundido
+		self.convolucion = True             # audio.convolucion: eco grabado en sitios reales si hay respuestas al impulso
+		self.conv_actual = (None, None)     # (ranura que sustituye, tipo de respuesta al impulso) en uso
+		self._diferidos: list = []          # sonidos que empiezan un poco después (sin el retardo nativo de OpenAL)
+		self._retardo_nativo = False
 
 	# ------------------------------------------------------------------ registro de sonidos
 	def registrar(self, clave: str, muestras: np.ndarray, sr: int = SR) -> None:
@@ -186,9 +261,22 @@ class MotorAudio:
 		return clave in self.buffers
 
 	# ------------------------------------------------------------------ reproducir
+	EXTRAS = ("vel", "radio", "direccion", "cono", "recinto", "exento", "sin_aislar", "realzable", "estereo", "retardo", "hf_fijo")
+
 	def reproducir(self, clave: str, pos=None, categoria: str = "efectos", volumen: float = 1.0, tono: float = 1.0, bucle: bool = False,
-				   relativo: bool = False, ref: float = 6.0, maximo: float = 600.0, bus: str | None = None) -> int | None:
+				   relativo: bool = False, ref: float = 6.0, maximo: float = 600.0, bus: str | None = None, **extra) -> int | None:
+		"""Extras de la 1.4.9 (todos opcionales): vel (m/s en el mundo, Doppler), radio (m), direccion (vector del mundo
+		hacia donde apunta la fuente) y cono (interior, exterior, ganancia fuera, agudos fuera), recinto («interior» o
+		«exterior»), exento (del HDR), sin_aislar (de la cabina), realzable (modo escucha), estereo (cama de ambiente
+		anclada) y retardo (segundos: empieza después, con precisión de muestra si OpenAL lo permite)."""
 		if clave not in self.buffers:
+			return None
+		retardo = float(extra.get("retardo", 0.0) or 0.0)
+		if retardo > 0.004 and not self._retardo_nativo and not bucle:
+			# Sin el retardo nativo: se guarda y sale en el fotograma que toca (precisión de un fotograma).
+			if len(self._diferidos) < 64:
+				extra = dict(extra, retardo=0.0)
+				self._diferidos.append((time.monotonic() + retardo, (clave, pos, categoria, volumen, tono, bucle, relativo, ref, maximo, bus), extra))
 			return None
 		if categoria == "navegacion":
 			tono *= getattr(self, "tono_senales", 1.0)     # señales más graves para quien pierde los agudos
@@ -199,6 +287,15 @@ class MotorAudio:
 				   bus, mz.nivel.get(bus, 1))
 		if pos is None:
 			s.pos = (0.0, 1.0, 0.0)
+		for k in self.EXTRAS:
+			if k in extra and extra[k] is not None:
+				setattr(s, k, extra[k])
+		if s.vel is not None:
+			s.vel = (float(s.vel[0]), float(s.vel[1]), float(s.vel[2]))
+			s._vel_fija = True
+		s._tpv = s.t0
+		if retardo > 0:
+			s.t0 += retardo                         # su duración empieza a contar cuando suene
 		self.sonidos[s.id] = s
 		self._calcular(s)
 		if not self._hacer_sitio(s):
@@ -255,10 +352,27 @@ class MotorAudio:
 				self.parar(sid)
 				self._sup_sid[nombre] = None
 
-	def mover(self, sid: int | None, pos) -> None:
+	def mover(self, sid: int | None, pos, vel=None) -> None:
+		"""Mueve un sonido. Con vel (m/s en el mundo) el Doppler usa esa velocidad; si no, se estima con los cambios de
+		posición (la instantánea llega a 30 por segundo y los fotogramas pueden repetirla: solo cuentan los cambios)."""
 		s = self.sonidos.get(sid) if sid is not None else None
-		if s is not None:
-			s.pos = pos
+		if s is None:
+			return
+		if vel is not None:
+			s.vel = (float(vel[0]), float(vel[1]), float(vel[2]))
+			s._vel_fija = True
+		elif not s.relativo and pos is not None and s.pos is not None and len(pos) == 3 and tuple(pos) != tuple(s.pos):
+			ahora = time.monotonic()
+			dt = ahora - s._tpv
+			if 0.004 < dt < 0.35:
+				v = ((pos[0] - s.pos[0]) / dt, (pos[1] - s.pos[1]) / dt, (pos[2] - s.pos[2]) / dt)
+				if v[0] * v[0] + v[1] * v[1] + v[2] * v[2] < 400.0 ** 2:     # más rápido: un salto, no un movimiento
+					o = s.vel if s.vel is not None and not s._vel_fija else v
+					s.vel = ((o[0] + v[0]) * 0.5, (o[1] + v[1]) * 0.5, (o[2] + v[2]) * 0.5)
+				else:
+					s.vel = None
+			s._tpv = ahora
+		s.pos = pos
 
 	def ajustar(self, sid: int | None, volumen: float | None = None, tono: float | None = None) -> None:
 		s = self.sonidos.get(sid) if sid is not None else None
@@ -283,34 +397,105 @@ class MotorAudio:
 	def sonando(self, sid: int | None) -> bool:
 		return sid is not None and sid in self.sonidos
 
-	def oyente(self, pos, rumbo: float) -> None:
-		self.oyente_pos = tuple(pos)
+	def oyente(self, pos, rumbo: float, cabeceo: float = 0.0, alabeo: float = 0.0, vel=None) -> None:
+		"""Dónde está y hacia dónde mira quien escucha. cabeceo y alabeo (1.4.9) giran el oído en 3D (mirar arriba a un
+		avión, alabear un caza); el seguimiento de cabeza se suma aquí. vel: m/s en el mundo (si no, se estima)."""
+		pos = tuple(pos)
+		ahora = time.monotonic()
+		if vel is not None:
+			self.oyente_vel = (float(vel[0]), float(vel[1]), float(vel[2]))
+		elif self._ov is None:
+			self._ov = (pos, ahora)
+		elif pos != self._ov[0]:
+			p0, t0 = self._ov
+			dt = ahora - t0
+			if 0.004 < dt < 0.35:
+				v = ((pos[0] - p0[0]) / dt, (pos[1] - p0[1]) / dt, (pos[2] - p0[2]) / dt)
+				if v[0] * v[0] + v[1] * v[1] + v[2] * v[2] < 300.0 ** 2:
+					o = self.oyente_vel
+					self.oyente_vel = ((o[0] + v[0]) * 0.5, (o[1] + v[1]) * 0.5, (o[2] + v[2]) * 0.5)
+				else:
+					self.oyente_vel = (0.0, 0.0, 0.0)          # teletransporte o aparición
+			else:
+				self.oyente_vel = (0.0, 0.0, 0.0)
+			self._ov = (pos, ahora)
+		elif ahora - self._ov[1] > 0.4:
+			self.oyente_vel = (0.0, 0.0, 0.0)                  # quieto
+		self.oyente_pos = pos
 		self.oyente_rumbo = rumbo
+		try:
+			seg = seguimiento_cabeza.seguidor()
+			self.cabeza = seg.angulos() if seg is not None else (0.0, 0.0, 0.0)
+		except Exception:
+			self.cabeza = (0.0, 0.0, 0.0)
+		cab = alabeo_ = 0.0
+		if self.orientacion_3d:
+			cab, alabeo_ = float(cabeceo or 0.0), float(alabeo or 0.0)
+		self.oyente_cabeceo, self.oyente_alabeo = cab, alabeo_
+		yaw = math.radians(rumbo + self.cabeza[0])
+		pit = math.radians(max(-89.0, min(89.0, cab + self.cabeza[1])))
+		rol = math.radians(max(-180.0, min(180.0, alabeo_ + self.cabeza[2])))
+		self._rot = (math.cos(yaw), math.sin(yaw), math.cos(pit), math.sin(pit), math.cos(rol), math.sin(rol))
+
+	def _girar(self, dx: float, dy: float, dz: float, plano: bool = False) -> tuple[float, float, float]:
+		"""Un vector del mundo (X este, Y norte, Z arriba) a los ejes del oído (derecha, delante, arriba): guiñada (rumbo
+		y cabeza), luego cabeceo y luego alabeo. ``plano``: solo la guiñada (las señales de orientación)."""
+		cy, sy, cp, sp, cr, sr = self._rot
+		x = dx * cy - dy * sy
+		y = dx * sy + dy * cy
+		if (sp or sr) and not plano:
+			y, z = y * cp + dz * sp, -y * sp + dz * cp
+			x, z = x * cr - z * sr, x * sr + z * cr
+			return (x, y, z)
+		return (x, y, dz)
+
+	def a_oyente(self, p, plano: bool = False) -> tuple[float, float, float]:
+		"""Coordenadas de un punto del mundo respecto al oído (derecha, delante, arriba), con la orientación 3D.
+		``plano``: sin cabeceo ni alabeo (la baliza y el radar guían en horizontal aunque apuntes arriba)."""
+		o = self.oyente_pos
+		return self._girar(p[0] - o[0], p[1] - o[1], p[2] - o[2], plano)
 
 	def al_hablar(self, segundos: float) -> None:
 		self._t_voz = time.monotonic() + min(segundos, 30.0)   # todo lo que dura el mensaje (antes, solo 4 s)
 
 	# ------------------------------------------------------------------ cálculo común
+	def _tapa(self, pos) -> tuple[float, float, float]:
+		"""(oclusión 0..1, volumen que deja, agudos que deja). La función del mundo puede dar solo la oclusión (lo de
+		siempre: una pared quita el 55 % del volumen y el 85 % de los agudos) o, desde la 1.4.9, los tres valores según
+		el material (un seto deja pasar casi todo; el hormigón, solo los graves)."""
+		try:
+			r = self.ocluir(pos)
+		except Exception:
+			log.debug("Fallo al calcular la oclusión", exc_info=True)
+			return 0.0, 1.0, 1.0
+		if isinstance(r, tuple):
+			return float(r[0]), float(r[1]), float(r[2])
+		r = float(r or 0.0)
+		return r, 1.0 - 0.55 * r, 1.0 - 0.85 * r
+
 	def _calcular(self, s: Sonido) -> None:
+		s._propagado = False
 		if s.relativo:
 			rel = s.pos
 			d = math.sqrt(rel[0] ** 2 + rel[1] ** 2 + rel[2] ** 2)
 		else:
-			rel = geo.a_relativo(self.oyente_pos, self.oyente_rumbo, s.pos)
+			rel = self.a_oyente(s.pos, s.categoria in ("navegacion", "interfaz"))
 			d = math.sqrt(rel[0] ** 2 + rel[1] ** 2 + rel[2] ** 2)
-		ocl = 0.0
+		ocl, g_ocl, hf_ocl = 0.0, 1.0, 1.0
 		if not s.relativo and self.ocluir is not None and s.categoria in ("efectos", "vehiculos") and d > 2:
-			ocl = self.ocluir(s.pos)
+			ocl, g_ocl, hf_ocl = self._tapa(s.pos)
 			prop = self.propagador
 			if ocl >= 0.5 and prop is not None and self.propagacion and d < prop.alcance:
 				r = prop.calcular(s.pos, self.oyente_pos)
 				if r is not None:
 					# Llega por la puerta o la esquina: la dirección es la de ese punto y la distancia, la del camino.
 					pv, largo, ocl = r
-					rv = geo.a_relativo(self.oyente_pos, self.oyente_rumbo, pv)
+					g_ocl, hf_ocl = 1.0 - 0.55 * ocl, 1.0 - 0.85 * ocl
+					rv = self.a_oyente(pv)
 					dv = math.sqrt(rv[0] ** 2 + rv[1] ** 2 + rv[2] ** 2) or 1.0
 					rel = (rv[0] * largo / dv, rv[1] * largo / dv, rv[2] * largo / dv)
 					d = largo
+					s._propagado = True
 		balance = getattr(self, "balance", 0.0)
 		if balance and not s.relativo:
 			# Equilibrio: la mezcla se desplaza hacia un oído (para quien oye peor por uno de los dos).
@@ -331,26 +516,67 @@ class MotorAudio:
 		if rango in ("reducido", "nocturno"):
 			aten = aten ** (0.7 if rango == "reducido" else 0.55)      # lo lejano y lo flojo se oye más
 		s.oclusion = ocl
+		s._g_ocl, s._hf_ocl = g_ocl, hf_ocl
 		duck = 1.0                                     # (bajar al hablar la voz: ahora lo hace el bus de la mezcla)
 		if s.clave.split("#")[0] in ALERTAS:
 			duck *= getattr(self, "volumen_alertas", 1.0)
 		if getattr(self, "simplificar", False) and getattr(self, "en_combate", False) and s.categoria == "ambiente":
 			duck *= 0.35                                # simplificar la mezcla: en combate, el ambiente se aparta
-		g = s.volumen * self.volumenes.get(s.categoria, 1.0) * self._general_por_fuente() * aten * (1 - 0.55 * ocl) * duck
+		g = s.volumen * self.volumenes.get(s.categoria, 1.0) * self._general_por_fuente() * aten * g_ocl * duck
 		if rango == "reducido":
 			g = min(0.85, g ** 0.8)                    # compresión suave: menos diferencia entre lo fuerte y lo flojo
 		elif rango == "nocturno":
 			g = min(0.65, g ** 0.65)                   # para jugar de noche: nada muy fuerte
 		elif rango == "completo":
 			g = g * 1.1
-		g = max(0.0, min(GANANCIA_MAX, g))           # el volumen general puede pasar del 100 %: el limitador evita saturar
-		s._rel = rel
-		# Bus de prioridades: ducking, limitador, supresión, ajuste por oído y tope de voces.
 		mz = self.mezcla
 		if s.bus is None:
 			s.bus = mz.bus_de(s.clave, s.categoria)
+		g = mz.curva_perfil(g, s.bus)                  # 1.4.9: cintas de guerra sin EFX
+		# 1.4.9: absorción del aire (los agudos se pierden con los metros, más con lluvia, niebla o nieve), conos de las
+		# bocas de fuego y aislamiento de la cabina o el blindaje.
+		aire = 1.0
+		if self.absorcion and not s.relativo and s.categoria in ("efectos", "vehiculos") and d > 15.0:
+			aire = max(0.05, 10 ** (-ABSORCION_DB_M * self.clima_aire * (d - 15.0) / 20.0))
+		s._aire = aire
+		hf_extra = aire
+		if s.cono is not None and s.direccion is not None and self.fuentes_grandes and not s.relativo:
+			cg, ch = factor_cono(s.direccion, s.pos, self.oyente_pos, s.cono)
+			g *= cg
+			hf_extra *= ch
+		s._aislado = False
+		cab = self.cabina
+		if cab is not None and not s.sin_aislar and (s.categoria == "ambiente" or (not s.relativo and s.categoria in ("efectos", "vehiculos"))):
+			g *= cab[0]
+			hf_extra *= cab[1]
+			s._aislado = True
+		esc = mz.escucha
+		lf_extra = 1.0
+		if esc > 0:
+			if s.categoria == "ambiente":
+				g *= 1.0 - ESCUCHA["ambiente"] * esc
+			elif s.realzable and d < ESCUCHA["distancia_cerca"]:
+				g *= 1.0 + (ESCUCHA["realce_cerca"] - 1.0) * esc
+				lf_extra = 1.0 - ESCUCHA["graves_cerca"] * esc         # menos graves: más presencia entre 1 y 5 kHz
+			elif s.categoria == "efectos" and d > ESCUCHA["distancia_cerca"]:
+				g *= 1.0 - (1.0 - ESCUCHA["combate_lejano"]) * esc
+		g = max(0.0, min(GANANCIA_MAX, g))           # el volumen general puede pasar del 100 %: el limitador evita saturar
+		s._rel = rel
+		# Velocidad respecto al oído, para el Doppler (sin él si llega rodeando por una puerta: la dirección es otra).
+		if self.doppler and not s.relativo and not s._propagado and s.vel is not None:
+			if not s._vel_fija and s.seguir is None and time.monotonic() - s._tpv > 0.35:
+				s.vel = None                            # lleva rato sin moverse
+				s._vrel = (0.0, 0.0, 0.0)
+			else:
+				ov = self.oyente_vel
+				s._vrel = self._girar(s.vel[0] - ov[0], s.vel[1] - ov[1], s.vel[2] - ov[2])
+		else:
+			s._vrel = (0.0, 0.0, 0.0)
+		# Bus de prioridades: ducking, limitador, supresión, ajuste por oído y tope de voces.
 		s._g0 = g
 		f = mz.factor(s.bus)
+		if not s.exento:
+			f *= mz.factor_hdr(s.bus)
 		ge, db = mz.por_oido(rel[0], rel[1], rel[2]) if not self.eq_en_carga else (1.0, 0.0)
 		hf = mz.agudos_supresion(s.bus)
 		lf = mk = 1.0
@@ -359,6 +585,8 @@ class MotorAudio:
 			mk = 1.0 / lf
 		elif db < 0:
 			hf *= 10 ** (db / 20.0)
+		lf *= lf_extra
+		hf *= hf_extra * s.hf_fijo
 		# Realces de dirección: con un HRTF genérico delante y detrás se confunden y arriba y abajo apenas se notan.
 		dd = math.sqrt(rel[0] ** 2 + rel[1] ** 2 + rel[2] ** 2)
 		s._te = 1.0
@@ -378,9 +606,22 @@ class MotorAudio:
 		s._g = max(0.0, min(GANANCIA_MAX, g * f * ge * mk))
 		mz.anotar(s.bus, g, s._g)
 
+	def _sacar_diferidos(self, ahora: float) -> None:
+		"""Los sonidos con retardo que ya tocan (sin el retardo nativo de OpenAL)."""
+		if not self._diferidos:
+			return
+		listos = [d for d in self._diferidos if d[0] <= ahora]
+		if not listos:
+			return
+		self._diferidos = [d for d in self._diferidos if d[0] > ahora]
+		for _t, args, extra in sorted(listos, key=lambda d: d[0]):
+			clave, pos, categoria, volumen, tono, bucle, relativo, ref, maximo, bus = args
+			self.reproducir(clave, pos, categoria, volumen, tono, bucle, relativo, ref, maximo, bus, **extra)
+
 	def _antes_de_actualizar(self, ahora: float) -> None:
 		"""Una vez por fotograma: cierra la mezcla del fotograma anterior, devuelve su plaza a los bucles callados por el
 		tope de voces si ya cabe, ajusta la música y los sonidos de la supresión."""
+		self._sacar_diferidos(ahora)
 		mz = self.mezcla
 		mz.atenuacion_habla = self.atenuacion_voz
 		mz.fotograma(ahora < self._t_voz, ahora)
@@ -477,6 +718,37 @@ class MotorAudio:
 	def poner_entorno(self, entorno: str) -> None:
 		self.entorno = entorno
 
+	def poner_recintos(self, oyente: str, interior: str = "piedra", cabina: str = "blindado") -> None:
+		"""1.4.9: dónde está quien escucha (exterior, interior o cabina), qué interior suena (material o tipo del
+		edificio) y qué cabina (blindado o avión). Las ranuras de eco se funden solas hacia lo nuevo."""
+		self.recinto_oyente = oyente if oyente in ("exterior", "interior", "cabina") else "exterior"
+		self.tipo_interior = interior
+		self.tipo_cabina = cabina
+
+	def poner_reflejos(self, pan) -> None:
+		"""1.4.9: hacia dónde llegan las primeras reflexiones (vector en los ejes del oído, largo hasta 1): la pared
+		cercana. Solo con EAX."""
+		self.reflejos = pan
+
+	def ranura_de(self, s: Sonido) -> str | None:
+		"""A qué ranura de eco va un sonido: la del sitio donde está la fuente (un disparo dentro de una iglesia excita
+		el eco de dentro aunque tú estés fuera). Lo tuyo y lo pegado a ti, la del sitio donde estás tú."""
+		if s.categoria not in ("efectos", "vehiculos") or s.recinto == "ninguno":
+			return None                                  # «ninguno»: los ecos de las paredes no llevan eco encima
+		if not self.reverb_realista:
+			return None if s.relativo else "exterior"
+		if s.relativo:
+			return self.recinto_oyente
+		if s.recinto in ("interior", "exterior"):
+			return s.recinto
+		f = self.recinto_de
+		if f is not None:
+			try:
+				return "interior" if f(s.pos) == "interior" else "exterior"
+			except Exception:
+				log.debug("Fallo al saber el recinto de un sonido", exc_info=True)
+		return "exterior"
+
 	def cerrar(self) -> None:
 		self.parar_todo()
 
@@ -521,13 +793,10 @@ class MotorAudio:
 		s = Sonido(0, "flujo", f["pos"] if f["pos"] is not None else (0.0, 1.0, 0.0), "voz", f["volumen"], 1.0, True, f["pos"] is None, f["ref"],
 				   f["maximo"], 1.0)
 		self._calcular(s)
-		ocl = 0.0
+		ocl, g_ocl = 0.0, 1.0
 		if f["pos"] is not None and self.ocluir is not None:
-			try:
-				ocl = float(self.ocluir(f["pos"]))
-			except Exception:
-				ocl = 0.0
-		return s._g * (1 - 0.55 * ocl), s._rel, ocl
+			ocl, g_ocl, _hf = self._tapa(f["pos"])
+		return s._g * g_ocl, s._rel, ocl
 
 	def actualizar_flujos(self) -> None:
 		"""Sin tarjeta de sonido: el audio «suena» al ritmo del reloj."""
@@ -557,6 +826,7 @@ class MotorNulo(MotorAudio):
 
 	def actualizar(self) -> None:
 		ahora = time.monotonic()
+		self._sacar_diferidos(ahora)
 		for sid in [k for k, s in self.sonidos.items() if not s.bucle and ahora - s.t0 > s.duracion + 0.25]:
 			self.parar(sid)
 
@@ -598,6 +868,126 @@ ENTORNOS = {
 	"montana": (0.20, 2.6, 0.5, 0.08, 1.3), "volcan": (0.06, 1.0, 0.5, 0.03, 0.7),
 }
 
+
+# 1.4.9: constantes de extensiones (valores de AL/efx.h y AL/alext.h de OpenAL Soft; se comprueban con alGetEnumValue).
+AL_VELOCITY, AL_DIRECTION, AL_SOURCE_RADIUS, AL_STEREO_ANGLES = 0x1006, 0x1005, 0x1031, 0x1030
+AL_DIRECT_CHANNELS_SOFT, AL_EFFECT_EAXREVERB, AL_EFFECT_COMPRESSOR, AL_EFFECT_DISTORTION = 0x1033, 0x8000, 0x000B, 0x0003
+ALC_MAX_AUXILIARY_SENDS, ALC_DEVICE_CLOCK_SOFT, AL_EFFECTSLOT_NULL = 0x20003, 0x1600, 0
+AL_DISTORTION_EDGE, AL_DISTORTION_GAIN, AL_DISTORTION_LOWPASS_CUTOFF, AL_DISTORTION_EQCENTER, AL_DISTORTION_EQBANDWIDTH = 1, 2, 3, 4, 5
+AL_COMPRESSOR_ONOFF = 1
+# Parámetros de AL_EFFECT_EAXREVERB en el orden de EFXEAXREVERBPROPERTIES (AL/efx-presets.h): (enum, valores).
+EAX_PARAMETROS = ((0x01, 1), (0x02, 1), (0x03, 1), (0x04, 1), (0x05, 1), (0x06, 1), (0x07, 1), (0x08, 1), (0x09, 1), (0x0A, 1), (0x0B, 3),
+				  (0x0C, 1), (0x0D, 1), (0x0E, 3), (0x0F, 1), (0x10, 1), (0x11, 1), (0x12, 1), (0x13, 1), (0x14, 1), (0x15, 1), (0x16, 1),
+				  (0x17, 0))
+# Preajustes de OpenAL Soft (AL/efx-presets.h), los 25 valores de cada uno.
+EAX_PRESETS = {
+	"plain": (1.0, 0.21, 0.3162, 0.1, 1.0, 1.49, 0.5, 1.0, 0.0585, 0.179, 0, 0, 0, 0.1089, 0.1, 0, 0, 0, 0.25, 1.0, 0.25, 0.0, 0.9943, 5000.0, 250.0, 0.0, 1),
+	"llanura": (1.0, 0.0, 0.3162, 0.0112, 0.631, 2.13, 0.21, 0.46, 0.1778, 0.3, 0, 0, 0, 0.4467, 0.019, 0, 0, 0, 0.25, 1.0, 0.25, 0.0, 0.9943, 4399.1, 242.9, 0.0, 0),
+	"bosque": (1.0, 0.3, 0.3162, 0.0224, 1.0, 1.49, 0.54, 1.0, 0.0525, 0.162, 0, 0, 0, 0.7682, 0.088, 0, 0, 0, 0.125, 1.0, 0.25, 0.0, 0.9943, 5000.0, 250.0, 0.0, 1),
+	"ciudad": (1.0, 0.5, 0.3162, 0.3981, 1.0, 1.49, 0.67, 1.0, 0.073, 0.007, 0, 0, 0, 0.1427, 0.011, 0, 0, 0, 0.25, 0.0, 0.25, 0.0, 0.9943, 5000.0, 250.0, 0.0, 1),
+	"callejon": (1.0, 0.3, 0.3162, 0.7328, 1.0, 1.49, 0.86, 1.0, 0.25, 0.007, 0, 0, 0, 0.9954, 0.011, 0, 0, 0, 0.125, 0.95, 0.25, 0.0, 0.9943, 5000.0, 250.0, 0.0, 1),
+	"montanas": (1.0, 0.27, 0.3162, 0.0562, 1.0, 1.49, 0.21, 1.0, 0.0407, 0.3, 0, 0, 0, 0.1919, 0.1, 0, 0, 0, 0.25, 1.0, 0.25, 0.0, 0.9943, 5000.0, 250.0, 0.0, 0),
+	"canon": (1.0, 0.74, 0.3162, 0.1778, 0.631, 3.89, 0.21, 0.46, 0.3162, 0.223, 0, 0, 0, 0.3548, 0.019, 0, 0, 0, 0.25, 1.0, 0.25, 0.0, 0.9943, 4399.1, 242.9, 0.0, 0),
+	"piedra": (1.0, 1.0, 0.3162, 0.7079, 1.0, 2.31, 0.64, 1.0, 0.4411, 0.012, 0, 0, 0, 1.1003, 0.017, 0, 0, 0, 0.25, 0.0, 0.25, 0.0, 0.9943, 5000.0, 250.0, 0.0, 1),
+	"madera": (1.0, 1.0, 0.3162, 0.1122, 0.3162, 0.79, 0.32, 0.87, 1.0, 0.032, 0, 0, 0, 0.8913, 0.029, 0, 0, 0, 0.25, 0.0, 0.25, 0.0, 0.9943, 4705.0, 99.6, 0.0, 1),
+	"hormigon": (0.3645, 0.82, 0.3162, 0.7943, 0.5012, 1.72, 0.65, 1.31, 0.7079, 0.01, 0, 0, 0, 1.7783, 0.024, 0, 0, 0, 0.119, 0.07, 0.25, 0.0, 0.9943, 3762.6, 362.5, 0.0, 1),
+	"capilla": (1.0, 0.84, 0.3162, 0.5623, 1.0, 4.62, 0.64, 1.23, 0.4467, 0.032, 0, 0, 0, 0.7943, 0.049, 0, 0, 0, 0.25, 0.0, 0.25, 0.11, 0.9943, 5000.0, 250.0, 0.0, 1),
+	"tunel": (0.3071, 0.8, 0.3162, 0.3162, 1.0, 2.81, 0.14, 1.0, 1.6387, 0.014, 0, 0, 0, 3.2471, 0.021, 0, 0, 0, 0.25, 0.0, 0.25, 0.0, 0.9943, 5000.0, 250.0, 0.0, 1),
+	"metal": (0.2109, 0.7, 0.3162, 0.7079, 0.8913, 1.72, 0.82, 0.55, 0.7943, 0.007, 0, 0, 0, 1.4125, 0.013, 0, 0, 0, 0.188, 0.26, 0.25, 0.0, 0.9943, 3316.1, 458.2, 0.0, 1),
+	"cabina_avion": (0.0832, 0.8, 0.3162, 1.0, 0.7943, 0.17, 2.0, 0.41, 1.7783, 0.007, 0, 0, 0, 0.7079, 0.015, 0, 0, 0, 0.25, 0.0, 0.25, 0.0, 0.9943, 10268.2, 251.0, 0.0, 1),
+}
+# Cada ambiente del exterior: (preajuste, ganancia del eco, tiempo de cola o None). La ganancia sigue la de ENTORNOS
+# (el juego siempre ha tenido un eco discreto: los sonidos de serie ya traen algo de sala).
+EAX_EXTERIOR = {
+	"campo": ("llanura", 0.06, None), "desierto": ("plain", 0.04, 1.0), "costa": ("plain", 0.05, None), "mar": ("plain", 0.04, None),
+	"playa": ("plain", 0.05, None), "bosque": ("bosque", 0.16, None), "selva": ("bosque", 0.18, 1.7), "pueblo": ("ciudad", 0.24, 1.3),
+	"puerto": ("ciudad", 0.28, 1.8), "base": ("ciudad", 0.16, 1.2), "aerodromo": ("plain", 0.08, 1.0), "nieve": ("llanura", 0.05, 0.9),
+	"ruinas": ("callejon", 0.3, 1.9), "montana": ("montanas", 0.22, 2.6), "volcan": ("canon", 0.08, None),
+}
+# Interiores según el material o el tipo del edificio, y cabinas: (preajuste, ganancia, cola).
+EAX_INTERIOR = {"piedra": ("piedra", 0.42, 1.5), "ladrillo": ("piedra", 0.42, 1.3), "adobe": ("piedra", 0.38, 1.0), "madera": ("madera", 0.4, 0.8),
+				"hormigon": ("hormigon", 0.45, 1.4), "metal": ("metal", 0.4, 1.1), "iglesia": ("capilla", 0.45, 3.6), "tunel": ("tunel", 0.4, 2.0)}
+EAX_CABINA = {"blindado": ("metal", 0.28, 0.45), "avion": ("cabina_avion", 0.2, 0.17)}
+FUNDIDO_RANURAS_S = 0.15        # constante de tiempo del fundido entre ranuras de eco (llega al 95 % en unos 0,45 s)
+
+
+def ganancias_ranuras(recinto_oyente: str) -> dict:
+	"""Cuánto suena cada ranura de eco según dónde está quien escucha. Dentro, el eco de fuera llega apagado por la
+	puerta; fuera, el de una casa donde disparan se oye salir; en la cabina manda la cabina."""
+	return {"exterior": {"exterior": 1.0, "interior": 0.4, "cabina": 0.3}.get(recinto_oyente, 1.0),
+			"interior": {"exterior": 0.55, "interior": 1.0, "cabina": 0.2}.get(recinto_oyente, 0.55),
+			"cabina": 1.0 if recinto_oyente == "cabina" else 0.0}
+
+
+# 1.4.9: reverberación por convolución (AL_SOFTX_convolution_effect) con respuestas al impulso grabadas en sitios reales.
+# Van en data/sonidos/ir/ir_<tipo>.wav (o .flac u .ogg), mono o estéreo, con su CREDITOS.md. Si falta el archivo o la
+# extensión, ese sitio sigue con el eco EAX.
+AL_EFFECT_CONVOLUTION_SOFT = 0xA000
+AL_FORMAT_MONO_FLOAT32, AL_FORMAT_STEREO_FLOAT32 = 0x10010, 0x10011
+TIPOS_IR = ("iglesia", "hormigon", "tunel", "bosque", "metal")
+GANANCIA_IR = 0.3                 # nivel del eco grabado (la respuesta se normaliza a energía 1)
+MAX_IR_S = 3.0
+
+
+def carpeta_ir():
+	return rutas.sonidos() / "ir"
+
+
+def buscar_irs(carpeta=None) -> dict:
+	"""{tipo: ruta} de las respuestas al impulso que hay en data/sonidos/ir."""
+	carpeta = carpeta_ir() if carpeta is None else carpeta
+	out = {}
+	try:
+		for tipo in TIPOS_IR:
+			for ext in (".wav", ".flac", ".ogg"):
+				r = carpeta / f"ir_{tipo}{ext}"
+				if r.exists():
+					out[tipo] = r
+					break
+	except OSError:
+		pass
+	return out
+
+
+def preparar_ir(muestras: np.ndarray) -> np.ndarray:
+	"""Respuesta al impulso en float32, como mucho MAX_IR_S segundos (a 48 kHz) y con energía 1 por canal."""
+	x = np.asarray(muestras, dtype=np.float32)
+	if x.ndim == 1:
+		x = x[:, None]
+	x = x[: int(MAX_IR_S * 48000), :2]
+	e = np.sqrt((x.astype(np.float64) ** 2).sum(axis=0))
+	e[e < 1e-9] = 1.0
+	return np.ascontiguousarray((x / e).astype(np.float32))
+
+
+def elegir_ir(recinto_oyente: str, tipo_interior: str, tipo_cabina: str, entorno: str, disponibles) -> tuple[str | None, str | None]:
+	"""(ranura que sustituye, tipo de respuesta al impulso) para donde estás, o (None, None) si sigue el EAX. Solo cabe
+	una a la vez: la del sitio donde estás (dentro, en la cabina o en el bosque)."""
+	if recinto_oyente == "cabina":
+		tipo, ranura = ("metal" if tipo_cabina == "blindado" else None), "cabina"
+	elif recinto_oyente == "interior":
+		tipo, ranura = (tipo_interior if tipo_interior in ("iglesia", "hormigon", "tunel", "metal") else None), "interior"
+	else:
+		tipo, ranura = ("bosque" if entorno in ("bosque", "selva") else None), "exterior"
+	if tipo is None or tipo not in disponibles:
+		return None, None
+	return ranura, tipo
+
+
+def valores_eax(preset: str, ganancia: float | None = None, cola: float | None = None, pan=None, brillo: float | None = None) -> list:
+	"""Los 27 valores de un preajuste EAX con la ganancia, la cola, el reparto de las primeras reflexiones y el brillo
+	cambiados (floats, salvo el último, que es un sí o no)."""
+	v = [float(x) for x in EAX_PRESETS.get(preset, EAX_PRESETS["plain"])]
+	v[-1] = int(v[-1])
+	if ganancia is not None:
+		v[2] = float(ganancia)
+	if cola is not None:
+		v[5] = max(0.1, float(cola))
+	if brillo is not None:
+		v[3] = float(brillo)
+	if pan is not None:
+		v[10:13] = [float(pan[0]), float(pan[1]), float(pan[2])]
+	return v
 
 
 def ruta_dll() -> str:
@@ -683,6 +1073,18 @@ def _cargar_al(ruta: str, estereo: bool = False):
 			f.restype, f.argtypes = res, args
 		except AttributeError:
 			al.con_loopback = False
+	# 1.4.9: comprobar extensiones, Doppler, vectores y el reloj del dispositivo (retardo exacto de los disparos).
+	al.con_149 = True
+	for n, (res, args) in {"alIsExtensionPresent": (ctypes.c_char, [ctypes.c_char_p]), "alGetEnumValue": (ci, [ctypes.c_char_p]),
+						   "alcIsExtensionPresent": (ctypes.c_char, [vp, ctypes.c_char_p]), "alDopplerFactor": (None, [cf]),
+						   "alSpeedOfSound": (None, [cf]), "alSourcefv": (None, [cu, ci, ctypes.POINTER(cf)]),
+						   "alEffectfv": (None, [cu, ci, ctypes.POINTER(cf)]), "alGetProcAddress": (vp, [ctypes.c_char_p]),
+						   "alcGetInteger64vSOFT": (None, [vp, ci, ci, ctypes.POINTER(ctypes.c_int64)])}.items():
+		try:
+			f = getattr(al, n)
+			f.restype, f.argtypes = res, args
+		except AttributeError:
+			al.con_149 = False
 	al.con_hrtf = True
 	for n, (res, args) in {"alcGetString": (ctypes.c_char_p, [vp, ci]), "alcGetStringiSOFT": (ctypes.c_char_p, [vp, ci, ci]),
 						   "alcResetDeviceSOFT": (ctypes.c_char, [vp, ctypes.POINTER(ci)])}.items():
@@ -706,7 +1108,8 @@ class MotorOpenAL(MotorAudio):
 		lista += [ALC_HRTF_SOFT, 1 if self._hrtf_pedido else 0]
 		if self._hrtf_pedido and self._hrtf_id >= 0:
 			lista += [ALC_HRTF_ID_SOFT, self._hrtf_id]
-		lista += [ALC_OUTPUT_LIMITER_SOFT, 1 if self._limitador else 0, 0]
+		lista += [ALC_OUTPUT_LIMITER_SOFT, 1 if self._limitador else 0]
+		lista += [ALC_MAX_AUXILIARY_SENDS, 4, 0]          # 1.4.9: eco del recinto, y saturación y compresión de las cintas
 		return (ctypes.c_int * len(lista))(*lista)
 
 	def _leer_estado(self) -> None:
@@ -939,32 +1342,270 @@ class MotorOpenAL(MotorAudio):
 				al.alGetError()
 		self.total_fuentes = len(self.libres)
 		self._slot = self._efecto = 0
+		self._extensiones()
+		self._ranuras: dict = {}          # nombre -> (ranura, efecto, tipo de efecto)
+		self._g_ranuras: dict = {}
+		self._eax_actual: dict = {}       # nombre -> lista de valores del efecto EAX puesto (para los fundidos)
+		self._eax_objetivo: dict = {}
+		self._t_ranuras = time.monotonic()
 		if al.con_efx:
 			try:
-				e, sl = ctypes.c_uint(), ctypes.c_uint()
-				al.alGenEffects(1, ctypes.byref(e))
-				al.alGenAuxiliaryEffectSlots(1, ctypes.byref(sl))
-				if e.value and sl.value and al.alGetError() == 0:
-					al.alEffecti(e.value, AL_EFFECT_TYPE, AL_EFFECT_REVERB)
-					self._efecto, self._slot = e.value, sl.value
-					self.poner_entorno("campo")
+				for nombre in ("exterior", "interior", "cabina"):
+					self._crear_ranura(nombre, AL_EFFECT_EAXREVERB if self.ext.get("eax") else AL_EFFECT_REVERB)
+				if self.ext.get("distorsion"):
+					self._crear_ranura("saturacion", AL_EFFECT_DISTORTION)
+				if self.ext.get("compresor"):
+					self._crear_ranura("compresor", AL_EFFECT_COMPRESSOR)
+				self._irs = buscar_irs() if self.ext.get("convolucion") else {}
+				self._buf_ir: dict = {}
+				if self._irs:
+					self._crear_ranura("convolucion", AL_EFFECT_CONVOLUTION_SOFT, adjuntar=False)
+				if "exterior" in self._ranuras:
+					self._slot, self._efecto = self._ranuras["exterior"][0], self._ranuras["exterior"][1]
+				self._preparar_cintas()
+				self.poner_entorno("campo")
+				self.poner_recintos("exterior", "piedra", "blindado")
 			except Exception:
 				log.debug("Sin eco EFX", exc_info=True)
-		log.info("OpenAL listo: binaural=%s fuentes=%d eco=%s salida=%s", self.binaural, self.total_fuentes, bool(self._slot),
-				 f"por el juego ({self.motivo_salida})" if self.por_el_juego else "directa")
+		if self.ext.get("doppler"):
+			al.alDopplerFactor(1.0)
+			al.alSpeedOfSound(343.3)
+			al.alGetError()
+		log.info("OpenAL listo: binaural=%s fuentes=%d eco=%s (%s, ranuras %s) salida=%s extensiones=%s", self.binaural, self.total_fuentes, bool(self._slot),
+				 "EAX" if self.ext.get("eax") else "básico", ",".join(self._ranuras), f"por el juego ({self.motivo_salida})" if self.por_el_juego else "directa",
+				 ",".join(k for k, v in self.ext.items() if v))
+
+	# ------------------------------------------------------------------ 1.4.9: extensiones, ranuras de eco y cintas
+	def _extensiones(self) -> None:
+		"""Qué ofrece de verdad esta OpenAL Soft (se pregunta a la DLL; si algo falta, se hace sin ello)."""
+		al = self.al
+		ext = {"eax": False, "radio": False, "angulos": False, "canales_directos": False, "retardo": False, "doppler": False,
+			   "distorsion": False, "compresor": False, "convolucion": False}
+		self.ext = ext
+		self._jugar_en = None
+		if not getattr(al, "con_149", False):
+			return
+		try:
+			hay = lambda n: bool(ord(al.alIsExtensionPresent(n)))
+			ext["doppler"] = True
+			ext["radio"] = hay(b"AL_EXT_SOURCE_RADIUS") or hay(b"AL_SOFT_source_radius")
+			ext["angulos"] = hay(b"AL_EXT_STEREO_ANGLES")
+			ext["canales_directos"] = hay(b"AL_SOFT_direct_channels")
+			if al.con_efx:
+				ext["eax"] = al.alGetEnumValue(b"AL_EFFECT_EAXREVERB") == AL_EFFECT_EAXREVERB and self._probar_efecto(AL_EFFECT_EAXREVERB)
+				ext["distorsion"] = self._probar_efecto(AL_EFFECT_DISTORTION)
+				ext["compresor"] = self._probar_efecto(AL_EFFECT_COMPRESSOR)
+			ext["convolucion"] = al.con_efx and (hay(b"AL_SOFTX_convolution_effect") or hay(b"AL_SOFT_convolution_effect")) \
+				and self._probar_efecto(AL_EFFECT_CONVOLUTION_SOFT)
+			if hay(b"AL_SOFT_source_start_delay") and bool(ord(al.alcIsExtensionPresent(self.dev, b"ALC_SOFT_device_clock"))):
+				fp = al.alGetProcAddress(b"alSourcePlayAtTimeSOFT")
+				if fp:
+					self._jugar_en = ctypes.CFUNCTYPE(None, ctypes.c_uint, ctypes.c_int64)(fp)
+					ext["retardo"] = True
+		except Exception:
+			log.debug("No se pudieron comprobar las extensiones de OpenAL", exc_info=True)
+		al.alGetError()
+		self._retardo_nativo = ext["retardo"]
+
+	def _probar_efecto(self, tipo: int) -> bool:
+		al = self.al
+		e = ctypes.c_uint()
+		al.alGetError()
+		al.alGenEffects(1, ctypes.byref(e))
+		if not e.value or al.alGetError() != 0:
+			return False
+		al.alEffecti(e.value, AL_EFFECT_TYPE, tipo)
+		ok = al.alGetError() == 0
+		al.alDeleteEffects(1, ctypes.byref(e))
+		al.alGetError()
+		return ok
+
+	def _crear_ranura(self, nombre: str, tipo: int, adjuntar: bool = True) -> None:
+		al = self.al
+		e, sl = ctypes.c_uint(), ctypes.c_uint()
+		al.alGenEffects(1, ctypes.byref(e))
+		al.alGenAuxiliaryEffectSlots(1, ctypes.byref(sl))
+		if not (e.value and sl.value) or al.alGetError() != 0:
+			return
+		al.alEffecti(e.value, AL_EFFECT_TYPE, tipo)
+		if al.alGetError() != 0 and tipo == AL_EFFECT_EAXREVERB:
+			tipo = AL_EFFECT_REVERB
+			al.alEffecti(e.value, AL_EFFECT_TYPE, tipo)
+		if adjuntar:                                     # la convolución se adjunta cuando tiene su respuesta al impulso
+			al.alAuxiliaryEffectSloti(sl.value, AL_EFFECTSLOT_EFFECT, e.value)
+		al.alAuxiliaryEffectSlotf(sl.value, AL_EFFECTSLOT_GAIN, 0.0 if nombre != "exterior" else 1.0)
+		al.alGetError()
+		self._ranuras[nombre] = (sl.value, e.value, tipo)
+		self._g_ranuras[nombre] = 0.0 if nombre != "exterior" else 1.0
+
+	def _preparar_cintas(self) -> None:
+		"""Cintas de guerra: saturación suave (distorsión) y compresión en paralelo, por envíos auxiliares."""
+		al = self.al
+		if "saturacion" in self._ranuras:
+			_sl, e, _t = self._ranuras["saturacion"]
+			for k, v in ((AL_DISTORTION_EDGE, 0.35), (AL_DISTORTION_GAIN, 0.3), (AL_DISTORTION_LOWPASS_CUTOFF, 6500.0),
+						 (AL_DISTORTION_EQCENTER, 1800.0), (AL_DISTORTION_EQBANDWIDTH, 2600.0)):
+				al.alEffectf(e, k, v)
+			al.alAuxiliaryEffectSloti(_sl, AL_EFFECTSLOT_EFFECT, e)
+		if "compresor" in self._ranuras:
+			_sl, e, _t = self._ranuras["compresor"]
+			al.alEffecti(e, AL_COMPRESSOR_ONOFF, 1)
+			al.alAuxiliaryEffectSloti(_sl, AL_EFFECTSLOT_EFFECT, e)
+		al.alGetError()
+
+	def _poner_eax(self, nombre: str, valores) -> None:
+		"""Pone los 27 valores de un EAX en el efecto de la ranura y lo vuelve a cargar en ella."""
+		r = self._ranuras.get(nombre)
+		if r is None:
+			return
+		sl, e, tipo = r
+		al = self.al
+		if tipo == AL_EFFECT_EAXREVERB:
+			i = 0
+			for enum, n in EAX_PARAMETROS:
+				if n == 0:
+					al.alEffecti(e, enum, int(valores[i]))
+					i += 1
+				elif n == 1:
+					al.alEffectf(e, enum, float(valores[i]))
+					i += 1
+				else:
+					al.alEffectfv(e, enum, (ctypes.c_float * 3)(*valores[i:i + 3]))
+					i += 3
+		else:
+			# Sin EAX: la reverberación básica con los cinco parámetros de siempre.
+			al.alEffectf(e, AL_REVERB_GAIN, float(valores[2]))
+			al.alEffectf(e, AL_REVERB_DECAY_TIME, max(0.1, float(valores[5])))
+			al.alEffectf(e, AL_REVERB_GAINHF, float(valores[3]))
+			al.alEffectf(e, AL_REVERB_REFLECTIONS_GAIN, min(3.16, float(valores[8])))
+			al.alEffectf(e, AL_REVERB_LATE_REVERB_GAIN, min(10.0, float(valores[13])))
+		al.alAuxiliaryEffectSloti(sl, AL_EFFECTSLOT_EFFECT, e)
+		al.alGetError()
+
+	def _fijar_eax(self, nombre: str, valores, fundido: bool = True) -> None:
+		valores = list(valores)
+		self._eax_objetivo[nombre] = valores
+		if not fundido or nombre not in self._eax_actual:
+			self._eax_actual[nombre] = list(valores)
+			self._poner_eax(nombre, valores)
+
+	def _poner_ir(self, tipo: str | None) -> bool:
+		"""Carga (la primera vez) y pone en la ranura de convolución la respuesta al impulso de ese tipo."""
+		r = self._ranuras.get("convolucion")
+		if r is None:
+			return False
+		sl, e, _t = r
+		al = self.al
+		al.alAuxiliaryEffectSloti(sl, AL_EFFECTSLOT_EFFECT, 0)
+		if tipo is None:
+			al.alAuxiliaryEffectSloti(sl, AL_BUFFER, 0)
+			al.alGetError()
+			return True
+		b = self._buf_ir.get(tipo)
+		if b is None:
+			try:
+				import soundfile as sf
+				datos, sr = sf.read(str(self._irs[tipo]), dtype="float32", always_2d=True)
+				x = preparar_ir(datos)
+				bb = ctypes.c_uint()
+				al.alGetError()
+				al.alGenBuffers(1, ctypes.byref(bb))
+				al.alBufferData(bb.value, AL_FORMAT_STEREO_FLOAT32 if x.shape[1] == 2 else AL_FORMAT_MONO_FLOAT32, x.ctypes.data, x.nbytes, int(sr))
+				if al.alGetError() != 0:
+					raise OSError("OpenAL no acepta la respuesta al impulso")
+				b = (bb.value, x)
+				self._buf_ir[tipo] = b
+			except Exception:
+				log.warning("No se pudo cargar la respuesta al impulso %s; sigue el eco EAX", tipo, exc_info=True)
+				self._irs.pop(tipo, None)
+				return False
+		al.alAuxiliaryEffectSloti(sl, AL_BUFFER, b[0])
+		al.alAuxiliaryEffectSloti(sl, AL_EFFECTSLOT_EFFECT, e)
+		ok = al.alGetError() == 0
+		if not ok:
+			log.warning("La convolución no ha aceptado la respuesta al impulso %s; sigue el eco EAX", tipo)
+			self._irs.pop(tipo, None)
+		return ok
+
+	def _paso_convolucion(self) -> None:
+		if "convolucion" not in self._ranuras:
+			return
+		quiero = (None, None)
+		if self.convolucion and self.reverb_realista:
+			quiero = elegir_ir(self.recinto_oyente, getattr(self, "tipo_interior", "piedra"), getattr(self, "tipo_cabina", "blindado"),
+							   self.entorno, self._irs)
+		if quiero != self.conv_actual:
+			if quiero[1] is not None and not self._poner_ir(quiero[1]):
+				quiero = (None, None)
+			elif quiero[1] is None:
+				self._poner_ir(None)
+			self.conv_actual = quiero
+			self._g_ranuras["convolucion"] = 0.0
+
+	def _paso_ranuras(self) -> None:
+		"""Una vez por fotograma: fundido de las ganancias de las ranuras y de los parámetros del eco de fuera."""
+		if not self._ranuras:
+			return
+		self._paso_convolucion()
+		ahora = time.monotonic()
+		dt = max(0.0, min(0.25, ahora - self._t_ranuras))
+		self._t_ranuras = ahora
+		k = 1.0 - math.exp(-dt / FUNDIDO_RANURAS_S)
+		al = self.al
+		if self.reverb_realista:
+			objetivo = ganancias_ranuras(self.recinto_oyente)
+		else:
+			objetivo = {"exterior": 1.0, "interior": 0.0, "cabina": 0.0}
+		perfil = self.mezcla.perfil
+		objetivo["saturacion"] = PERFILES["cintas"]["envio_saturacion"] if perfil == "cintas" else 0.0
+		objetivo["compresor"] = PERFILES["cintas"]["envio_compresor"] if perfil == "cintas" else 0.0
+		ranura_conv = self.conv_actual[0]
+		objetivo["convolucion"] = 0.0
+		if ranura_conv is not None:
+			objetivo["convolucion"] = objetivo.get(ranura_conv, 0.0) * GANANCIA_IR / 0.3
+			objetivo[ranura_conv] = 0.0                  # esa ranura la sustituye el eco grabado
+		for nombre, (sl, _e, _t) in self._ranuras.items():
+			g = self._g_ranuras.get(nombre, 0.0)
+			o = objetivo.get(nombre, 0.0)
+			if abs(o - g) > 0.002:
+				g = g + (o - g) * k
+				if abs(o - g) < 0.004:
+					g = o
+				self._g_ranuras[nombre] = g
+				al.alAuxiliaryEffectSlotf(sl, AL_EFFECTSLOT_GAIN, g)
+		for nombre, obj in self._eax_objetivo.items():
+			act = self._eax_actual.get(nombre)
+			if act is None or act == obj:
+				continue
+			nuevo = [a + (b - a) * k if isinstance(b, float) else b for a, b in zip(act, obj)]
+			if max(abs(a - b) for a, b in zip(nuevo, obj)) < 1e-3:
+				nuevo = list(obj)
+			self._eax_actual[nombre] = nuevo
+			self._poner_eax(nombre, nuevo)
+		al.alGetError()
 
 	def _registrar(self, clave, muestras, sr) -> None:
 		al = self.al
-		if muestras.shape[1] > 1:
-			muestras = (muestras.astype(np.int32).mean(axis=1)).astype(np.int16)[:, None]   # mono: se puede situar en 3D
-		datos = np.ascontiguousarray(muestras[:, 0])
+		# 1.4.9: las camas de ambiente estéreo se quedan en estéreo (sus canales se anclan a puntos del mundo con
+		# AL_EXT_STEREO_ANGLES); todo lo demás se pasa a mono para poder situarlo en 3D.
+		estereo = (muestras.shape[1] > 1 and clave.split("#")[0] in getattr(self, "claves_estereo", ()) and self.ext.get("angulos"))
+		if estereo:
+			datos = np.ascontiguousarray(muestras[:, :2])
+			formato = AL_FORMAT_STEREO16
+		else:
+			if muestras.shape[1] > 1:
+				muestras = (muestras.astype(np.int32).mean(axis=1)).astype(np.int16)[:, None]   # mono: se puede situar en 3D
+			datos = np.ascontiguousarray(muestras[:, 0])
+			formato = AL_FORMAT_MONO16
 		b = ctypes.c_uint()
+		al.alGetError()                                  # que un error viejo no se tome por uno de este sonido
 		al.alGenBuffers(1, ctypes.byref(b))
-		al.alBufferData(b.value, AL_FORMAT_MONO16, datos.ctypes.data, datos.nbytes, int(sr))
+		al.alBufferData(b.value, formato, datos.ctypes.data, datos.nbytes, int(sr))
 		if al.alGetError() != 0:
 			log.warning("OpenAL no ha aceptado el sonido %s", clave)
 			return
 		viejo = self.buffers.get(clave)
+		self.__dict__.setdefault("canales", {})[clave] = 2 if estereo else 1
 		self.buffers[clave] = (b.value, datos)          # los datos se guardan: OpenAL Soft copia, pero así no hay dudas
 		if viejo:
 			al.alDeleteBuffers(1, ctypes.byref(ctypes.c_uint(viejo[0])))
@@ -987,8 +1628,19 @@ class MotorOpenAL(MotorAudio):
 
 	def _soltar(self, s: Sonido) -> None:
 		if s.fuente is not None:
-			self.al.alSourceStop(s.fuente)
-			self.al.alSourcei(s.fuente, AL_BUFFER, 0)
+			al = self.al
+			al.alSourceStop(s.fuente)
+			al.alSourcei(s.fuente, AL_BUFFER, 0)
+			# 1.4.9: la fuente vuelve limpia (la puede coger el chat de voz): sin envíos de las cintas, radio ni velocidad.
+			p = s._puesto
+			for i, nombre_c in ((1, "saturacion"), (2, "compresor")):
+				if p.get(nombre_c):
+					al.alSource3i(s.fuente, AL_AUXILIARY_SEND_FILTER, AL_EFFECTSLOT_NULL, i, 0)
+			if p.get("radio"):
+				al.alSourcef(s.fuente, AL_SOURCE_RADIUS, 0.0)
+			if p.get("vel") and any(p["vel"]):
+				al.alSource3f(s.fuente, AL_VELOCITY, 0.0, 0.0, 0.0)
+			s._puesto = {}
 			self.libres.append(s.fuente)
 			s.fuente = None
 
@@ -1000,12 +1652,71 @@ class MotorOpenAL(MotorAudio):
 			return
 		al = self.al
 		s.fuente = f
+		s._puesto = {}
 		al.alSourcei(f, AL_BUFFER, self.buffers[s.clave][0])
 		al.alSourcei(f, AL_LOOPING, 1 if s.bucle else 0)
-		if self._slot:
+		# 1.4.9: la fuente puede venir de otro sonido: radio, velocidad y ángulos de vuelta a lo normal.
+		if self.ext.get("radio"):
+			al.alSourcef(f, AL_SOURCE_RADIUS, float(s.radio) if self.fuentes_grandes else 0.0)
+			s._puesto["radio"] = float(s.radio) if self.fuentes_grandes else 0.0
+		al.alSource3f(f, AL_VELOCITY, 0.0, 0.0, 0.0)
+		s._puesto["vel"] = (0.0, 0.0, 0.0)
+		if self.__dict__.get("canales", {}).get(s.clave, 1) == 2 and self.ext.get("angulos"):
+			self._angulos_estereo(s, f, inicio=True)
+		if self._ranuras:
+			self._envios(s, f)
+		elif self._slot:
 			al.alSource3i(f, AL_AUXILIARY_SEND_FILTER, self._slot if s.categoria in ("efectos", "vehiculos") and not s.relativo else 0, 0, 0)
 		self._aplicar(s)
-		al.alSourcePlay(f)
+		if s.retardo > 0 and self._jugar_en is not None:
+			# Empieza en el instante exacto, con precisión de muestra (disparos automáticos a su cadencia real).
+			reloj = ctypes.c_int64(0)
+			al.alcGetInteger64vSOFT(self.dev, ALC_DEVICE_CLOCK_SOFT, 1, ctypes.byref(reloj))
+			self._jugar_en(f, int(reloj.value + s.retardo * 1e9))
+			if al.alGetError() != 0:
+				al.alSourcePlay(f)
+		else:
+			al.alSourcePlay(f)
+
+	def _envios(self, s: Sonido, f: int) -> None:
+		"""Envíos auxiliares: 0, el eco del recinto donde está la fuente; 1 y 2, la saturación y la compresión de las
+		cintas de guerra. El filtro de la fuente (oclusión, aire, cabina) se aplica también al envío del eco: lo que
+		suena tapado no tiene un eco brillante."""
+		al = self.al
+		nombre = self.ranura_de(s)
+		r = self._ranuras.get(nombre) if nombre else None
+		if nombre is not None and nombre == self.conv_actual[0]:
+			r = self._ranuras.get("convolucion") or r        # el eco grabado del sitio en vez del EAX
+		fl = self.filtros.get(f, 0)
+		quiero = (r[0] if r else AL_EFFECTSLOT_NULL, fl if r else 0)
+		if s._puesto.get("envio") != quiero or (r and fl):
+			al.alSource3i(f, AL_AUXILIARY_SEND_FILTER, quiero[0], 0, quiero[1])
+			s._puesto["envio"] = quiero
+		s._envio = nombre
+		cintas = self.mezcla.perfil == "cintas" and s.categoria in ("efectos", "vehiculos") and s.bus not in ("voz", "critico", "orientacion", "interfaz")
+		for i, nombre_c in ((1, "saturacion"), (2, "compresor")):
+			rc = self._ranuras.get(nombre_c) if cintas else None
+			q = rc[0] if rc else AL_EFFECTSLOT_NULL
+			if s._puesto.get(nombre_c) != q:
+				al.alSource3i(f, AL_AUXILIARY_SEND_FILTER, q, i, 0)
+				s._puesto[nombre_c] = q
+
+	def _angulos_estereo(self, s: Sonido, f: int, inicio: bool = False) -> None:
+		"""Cama estéreo de ambiente: con ``s.estereo`` sus canales se quedan anclados a dos rumbos del mundo (los que
+		tenían a tu izquierda y a tu derecha al empezar), así que al girarte el bosque o la playa no giran contigo. Sin
+		anclar, se abren a los lados (90 grados) en vez de los 30 de serie."""
+		yaw = self.oyente_rumbo + self.cabeza[0]
+		if inicio:
+			s._anclas = (yaw - 90.0, yaw + 90.0)
+		if s.estereo and s._anclas is not None:
+			izq = -((s._anclas[0] - yaw + 180.0) % 360.0 - 180.0)
+			der = -((s._anclas[1] - yaw + 180.0) % 360.0 - 180.0)
+		else:
+			izq, der = 90.0, -90.0
+		quiero = (round(izq), round(der))
+		if s._puesto.get("angulos") != quiero:
+			self.al.alSourcefv(f, AL_STEREO_ANGLES, (ctypes.c_float * 2)(math.radians(izq), math.radians(der)))
+			s._puesto["angulos"] = quiero
 
 	def _aplicar(self, s: Sonido) -> None:
 		f = s.fuente
@@ -1022,7 +1733,7 @@ class MotorOpenAL(MotorAudio):
 		al.alSourcef(f, AL_PITCH, max(0.25, min(4.0, s.tono * s._te)))
 		fl = self.filtros.get(f)
 		if fl:
-			hf = max(0.02, min(1.0, (1.0 - 0.85 * s.oclusion) * s._hf))
+			hf = max(0.02, min(1.0, s._hf_ocl * s._hf))
 			if self._filtro_lowpass:
 				al.alFilterf(fl, AL_LOWPASS_GAIN, 1.0)
 				al.alFilterf(fl, AL_LOWPASS_GAINHF, hf)
@@ -1031,6 +1742,21 @@ class MotorOpenAL(MotorAudio):
 				al.alFilterf(fl, AL_BANDPASS_GAINLF, max(0.02, min(1.0, s._lf)))
 				al.alFilterf(fl, AL_BANDPASS_GAINHF, hf)
 			al.alSourcei(f, AL_DIRECT_FILTER, fl)
+		# 1.4.9: Doppler (velocidad en los ejes de OpenAL), radio de la fuente, envíos y ángulos de la cama estéreo.
+		v = s._vrel
+		pv = s._puesto.get("vel")
+		if pv is None or abs(v[0] - pv[0]) + abs(v[1] - pv[1]) + abs(v[2] - pv[2]) > 0.3:
+			al.alSource3f(f, AL_VELOCITY, v[0], v[2], -v[1])
+			s._puesto["vel"] = v
+		if self.ext.get("radio"):
+			r = float(s.radio) if self.fuentes_grandes else 0.0
+			if s._puesto.get("radio") != r:
+				al.alSourcef(f, AL_SOURCE_RADIUS, r)
+				s._puesto["radio"] = r
+		if self._ranuras:
+			self._envios(s, f)
+		if s._anclas is not None and self.ext.get("angulos"):
+			self._angulos_estereo(s, f)
 		if s.bucle and s._g < 0.002:
 			self._soltar(s)                              # bucle inaudible: libera la fuente hasta que vuelva a oírse
 
@@ -1052,7 +1778,9 @@ class MotorOpenAL(MotorAudio):
 		if abs(g - getattr(self, "_g_oyente", -1.0)) > 1e-4:
 			self.al.alListenerf(AL_GAIN, g)
 			self._g_oyente = g
+		self._paso_ranuras()
 		super().actualizar()
+		self.al.alGetError()                             # 1.4.9: los errores sueltos del fotograma, fuera
 		# Los sonidos de una vez que ya han acabado devuelven su fuente antes de tiempo.
 		estado = ctypes.c_int()
 		for s in list(self.sonidos.values()):
@@ -1062,20 +1790,53 @@ class MotorOpenAL(MotorAudio):
 					self.parar(s.id)
 
 	def poner_entorno(self, entorno: str) -> None:
-		if entorno == self.entorno and self._slot:
+		"""El eco del exterior (o, sin el eco realista, el único eco, que sigue al ambiente donde estás, como antes)."""
+		if entorno == self.entorno and self._eax_objetivo.get("exterior") is not None and getattr(self, "_realista_puesto", None) == self.reverb_realista:
 			return
 		self.entorno = entorno
+		self._realista_puesto = self.reverb_realista
 		if not self._efecto:
 			return
-		al = self.al
+		if self.reverb_realista and entorno in ("interior", "cabina"):
+			return                                       # dentro manda la ranura de interior; la de fuera se queda como estaba
+		self._fijar_eax("exterior", self._valores_entorno(entorno))
+
+	def _valores_entorno(self, entorno: str) -> list:
+		if self.ext.get("eax") and self.reverb_realista and entorno in EAX_EXTERIOR:
+			preset, g, cola = EAX_EXTERIOR[entorno]
+			return valores_eax(preset, g, cola, getattr(self, "reflejos", None), 0.006 if entorno == "nieve" else None)
+		# Sin EAX o sin el eco realista: los valores de siempre (ENTORNOS) en el orden de EAX.
 		g, cola, brillo, refl, tarde = ENTORNOS.get(entorno, ENTORNOS["campo"])
-		al.alEffectf(self._efecto, AL_REVERB_GAIN, g)
-		al.alEffectf(self._efecto, AL_REVERB_DECAY_TIME, cola)
-		al.alEffectf(self._efecto, AL_REVERB_GAINHF, brillo)
-		al.alEffectf(self._efecto, AL_REVERB_REFLECTIONS_GAIN, refl)
-		al.alEffectf(self._efecto, AL_REVERB_LATE_REVERB_GAIN, tarde)
-		al.alAuxiliaryEffectSloti(self._slot, AL_EFFECTSLOT_EFFECT, self._efecto)
-		al.alGetError()
+		v = valores_eax("plain", g, cola, None, brillo)
+		v[8], v[13] = refl, tarde
+		return v
+
+	def poner_recintos(self, oyente: str, interior: str = "piedra", cabina: str = "blindado") -> None:
+		super().poner_recintos(oyente, interior, cabina)
+		if not self._ranuras:
+			return
+		clave = (interior, cabina, self.ext.get("eax"))
+		if getattr(self, "_recintos_puestos", None) == clave:
+			return
+		self._recintos_puestos = clave
+		if self.ext.get("eax"):
+			p, g, cola = EAX_INTERIOR.get(interior, EAX_INTERIOR["piedra"])
+			self._fijar_eax("interior", valores_eax(p, g, cola), fundido=False)
+			p, g, cola = EAX_CABINA.get(cabina, EAX_CABINA["blindado"])
+			self._fijar_eax("cabina", valores_eax(p, g, cola), fundido=False)
+		else:
+			self._fijar_eax("interior", self._valores_entorno("interior"), fundido=False)
+			self._fijar_eax("cabina", self._valores_entorno("cabina"), fundido=False)
+
+	def poner_reflejos(self, pan) -> None:
+		"""Las primeras reflexiones del exterior llegan del lado de la pared cercana (AL_EAXREVERB_REFLECTIONS_PAN)."""
+		super().poner_reflejos(pan)
+		if not self.ext.get("eax") or not self.reverb_realista or "exterior" not in self._eax_objetivo:
+			return
+		x, y, z = pan if pan is not None else (0.0, 0.0, 0.0)
+		v = list(self._eax_objetivo["exterior"])
+		v[10:13] = [float(x), float(z), float(-y)]          # ejes de OpenAL
+		self._eax_objetivo["exterior"] = v
 
 	def cerrar(self) -> None:
 		try:
@@ -1087,9 +1848,11 @@ class MotorOpenAL(MotorAudio):
 				al.alDeleteFilters(1, ctypes.byref(ctypes.c_uint(fl)))
 			for b in self.buffers.values():
 				al.alDeleteBuffers(1, ctypes.byref(ctypes.c_uint(b[0])))
-			if self._slot:
-				al.alDeleteAuxiliaryEffectSlots(1, ctypes.byref(ctypes.c_uint(self._slot)))
-				al.alDeleteEffects(1, ctypes.byref(ctypes.c_uint(self._efecto)))
+			for sl, e, _t in getattr(self, "_ranuras", {}).values():
+				al.alDeleteAuxiliaryEffectSlots(1, ctypes.byref(ctypes.c_uint(sl)))
+				al.alDeleteEffects(1, ctypes.byref(ctypes.c_uint(e)))
+			for b, _x in getattr(self, "_buf_ir", {}).values():
+				al.alDeleteBuffers(1, ctypes.byref(ctypes.c_uint(b)))
 			self._cerrar_dispositivo()
 		except Exception:
 			log.exception("Fallo al cerrar OpenAL")
@@ -1298,7 +2061,31 @@ def crear(preferencia: str = "auto", hrtf: bool = True, nulo: bool = False, hrtf
 
 # ====================================================================== opciones (1.4.0)
 CLAVES_MEZCLA = ("audio.mezcla_ducking", "audio.mezcla_limitador", "audio.supresion_intensidad", "audio.eq_izquierdo_db", "audio.eq_derecho_db",
-				 "audio.ganancia_izquierda_db", "audio.ganancia_derecha_db", "audio.propagacion", "audio.hrtf_nombre")
+				 "audio.ganancia_izquierda_db", "audio.ganancia_derecha_db", "audio.propagacion", "audio.hrtf_nombre",
+				 # 1.4.9: realismo del sonido 3D y seguimiento de cabeza
+				 "audio.doppler", "audio.absorcion_aire", "audio.orientacion_3d", "audio.reverb_realista", "audio.fuentes_grandes",
+				 "audio.perfil_mezcla", "audio.seguimiento_cabeza", "audio.cabeza_puerto", "audio.cabeza_invertir", "audio.convolucion")
+
+
+def configurar_149(m, c) -> None:
+	"""Las opciones del realismo 3D de la 1.4.9 en el motor (las demás, como la cabina o la fauna, las mira el sonido
+	del mundo en cada momento)."""
+	m.doppler = bool(c.obtener("audio.doppler", True))
+	m.absorcion = bool(c.obtener("audio.absorcion_aire", True))
+	m.orientacion_3d = bool(c.obtener("audio.orientacion_3d", True))
+	m.fuentes_grandes = bool(c.obtener("audio.fuentes_grandes", True))
+	realista = bool(c.obtener("audio.reverb_realista", True))
+	if realista != m.reverb_realista:
+		m.reverb_realista = realista
+		entorno, m.entorno = m.entorno, ""
+		m.poner_entorno(entorno or "campo")
+	m.mezcla.poner_perfil(str(c.obtener("audio.perfil_mezcla", "tactico")))
+	m.convolucion = bool(c.obtener("audio.convolucion", True))
+	try:
+		seguimiento_cabeza.configurar(bool(c.obtener("audio.seguimiento_cabeza", False)), int(c.obtener("audio.cabeza_puerto", 4242)),
+									  bool(c.obtener("audio.cabeza_invertir", False)))
+	except Exception:
+		log.warning("No se pudo poner en marcha el seguimiento de cabeza", exc_info=True)
 
 
 def configurar(app) -> None:
@@ -1315,6 +2102,7 @@ def configurar(app) -> None:
 	mz.eq_oido = eq
 	mz.ganancia_oido = (10 ** (float(c.obtener("audio.ganancia_izquierda_db", 0.0)) / 20.0), 10 ** (float(c.obtener("audio.ganancia_derecha_db", 0.0)) / 20.0))
 	m.propagacion = bool(c.obtener("audio.propagacion", True))
+	configurar_149(m, c)
 	try:
 		m.poner_limitador(limitador)
 		nombre = str(c.obtener("audio.hrtf_nombre", "") or "")

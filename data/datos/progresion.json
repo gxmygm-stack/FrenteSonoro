@@ -21,7 +21,10 @@
   "polonia_1939": ["Szeregowiec", "Starszy szeregowiec", "Kapral", "Sierżant", "Starszy sierżant", "Podporucznik", "Porucznik", "Kapitan", "Major"],
   "polonia_oeste": ["Szeregowiec", "Starszy szeregowiec", "Kapral", "Sierżant", "Starszy sierżant", "Podporucznik", "Porucznik", "Kapitan", "Major"],
   "polonia_este": ["Szeregowy", "Starszy szeregowy", "Kapral", "Sierżant", "Starszy sierżant", "Podporucznik", "Porucznik", "Kapitan", "Major"],
-  "alemania_1939": ["Schütze", "Gefreiter", "Obergefreiter", "Unteroffizier", "Feldwebel", "Leutnant", "Oberleutnant", "Hauptmann", "Major"]
+  "alemania_1939": ["Schütze", "Gefreiter", "Obergefreiter", "Unteroffizier", "Feldwebel", "Leutnant", "Oberleutnant", "Hauptmann", "Major"],
+  "china": ["Erdengbing", "Shangdengbing", "Xiashi", "Zhongshi", "Shangshi", "Shaowei", "Zhongwei", "Shangwei", "Shaoxiao"],
+  "china_x": ["Erdengbing", "Shangdengbing", "Xiashi", "Zhongshi", "Shangshi", "Shaowei", "Zhongwei", "Shangwei", "Shaoxiao"],
+  "japon_1937": ["Nitōhei", "Ittōhei", "Jōtōhei", "Gochō", "Gunsō", "Shōi", "Chūi", "Taii", "Shōsa"]
  },
  "insignias": [
   {"id": "bautismo", "nombre": {"es": "Bautismo de fuego", "en": "Baptism of fire", "zh": "战火洗礼"}, "contador": "partidas", "minimo": 1},

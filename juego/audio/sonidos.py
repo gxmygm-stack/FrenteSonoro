@@ -341,9 +341,15 @@ class Banco:
 				return a
 		return []
 
+	# 1.4.9: ambientes que se colocan en puntos del mundo (tienen que ser mono); las demás camas «amb_» siguen en estéreo.
+	AMBIENTES_SITUADOS = {"amb_batalla_lejana", "amb_noche", "amb_fauna_dia", "amb_fauna_noche", "amb_cigarras"}
+
 	def cargar(self) -> None:
 		serie = rutas.sonidos() / "serie"
 		pack = ruta_pack(self.pack)
+		# Las camas de ambiente se quedan en estéreo en el motor OpenAL (se anclan al mundo con sus dos canales).
+		self.motor.claves_estereo = {k for k, e in self.entradas.items() if k.startswith("amb_") and e.get("bucle")
+									 and k not in self.AMBIENTES_SITUADOS}
 
 		self.faltan = []
 		self.prestados = []

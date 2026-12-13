@@ -1,0 +1,64 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_shanghai_sihang",
+ "orden": 161,
+ "nombre": "Shanghái: el almacén Sihang",
+ "descripcion": "Del 26 de octubre al 1 de noviembre de 1937. Zhabei arde. Un batallón chino de unos cuatrocientos hombres se encierra en el almacén de los Cuatro Bancos, a la orilla del arroyo Suzhou, mientras la Concesión Internacional mira desde la otra orilla.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "puerto",
+ "paisaje": "ruinas",
+ "tamano": 1200,
+ "semilla": 17832,
+ "relieve": 0.1,
+ "num_banderas": 6,
+ "num_pueblos": 3,
+ "vegetacion": 0.2,
+ "aviacion": true,
+ "armada": true,
+ "blindados": true,
+ "nombres_banderas": [
+  "El puente de Bazi",
+  "La estación del Norte",
+  "La calle Baoshan",
+  "El Banco de Comunicaciones",
+  "El almacén Sihang",
+  "El puente Xinlaji"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Japón",
+   "nacion": "japon_1937"
+  },
+  "B": {
+   "nombre": "China",
+   "nacion": "china",
+   "vehiculos": {
+    "destructor": ""
+   }
+  }
+ },
+ "nombres_pueblos": [
+  "Zhabei",
+  "Hongkou",
+  "La orilla del Suzhou"
+ ],
+ "aniversario": "1937-10-27",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "El muro oeste",
+   "nombre": "Las cicatrices del muro oeste",
+   "texto": "El muro oeste del almacén no tenía ventanas: los defensores le abrieron troneras a golpe de cincel. Cuando se restauró el edificio, en dos mil quince, se dejaron a la vista los agujeros de los proyectiles."
+  },
+  {
+   "tipo": "lugar",
+   "cerca": "El almacén Sihang",
+   "nombre": "La bandera de bambú",
+   "texto": "Al anochecer del veintiocho de octubre de mil novecientos treinta y siete, la exploradora Yang Huimin, de veintidós años, cruzó el puente con una bandera enrollada al cuerpo. A la mañana siguiente la izaron en el tejado, en un mástil de dos cañas de bambú, y la multitud de la otra orilla la vio al amanecer.",
+   "sonido": "multitud_orilla"
+  }
+ ]
+}

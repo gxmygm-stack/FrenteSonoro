@@ -19,7 +19,13 @@ ALCANCE_EVENTO = {"disparo": 1500.0, "impacto": 160.0, "explosion": 4000.0, "gra
 				  "mina_colocada": 15.0, "aturdido": 0.0, "vehiculo_destruido": 4000.0, "objetivo_destruido": 4000.0, "objetivo_daño": 300.0,
 				  "diana_vuelve": 300.0, "vehiculo_reaparece": 200.0, "vehiculo_recogido": 200.0, "escalera": 20.0, "cuchillo": 12.0,
 				  "alarma": 5000.0, "recoger": 30.0, "prisionero": 60.0,
-				  "herido_grave": 80.0, "pide_sanitario": 120.0, "reanimado": 40.0, "arrastre": 30.0}   # 1.4.0, heridas
+				  "herido_grave": 80.0, "pide_sanitario": 120.0, "reanimado": 40.0, "arrastre": 30.0,   # 1.4.0, heridas
+				  # 1.4.8, física realista (ver el contrato de eventos en simulacion/armas_sim.py)
+				  "rebote_blindaje": 300.0, "penetracion_blindaje": 300.0, "granada_rebota": 60.0, "onda_expansiva": 600.0,
+				  "vehiculo_bache": 120.0, "vehiculo_derrape": 120.0, "subsistema_dañado": 300.0, "subsistema_reparado": 120.0}
+# Eventos de la física que llegan siempre a quien disparó («quien») y a la tripulación o a los afectados, aunque estén
+# más lejos que su alcance: el que dispara oye su rebote o su penetración, la tripulación oye el golpe en su blindado.
+SIEMPRE_A_LOS_SUYOS = {"rebote_blindaje", "penetracion_blindaje", "subsistema_dañado", "subsistema_reparado", "onda_expansiva"}
 
 PRIVADOS = {"daño", "acierto", "bala_pasa", "granada_cerca", "sin_municion", "aviso", "kit", "bloqueado", "perdida", "asiento", "vehiculo_daño",
 			"carga_colocada", "eliminacion_silenciosa"}
@@ -87,6 +93,8 @@ def construir(sim, jugador_id: int) -> dict:
 		"terminada": sim.terminada, "ganador": sim.ganador, "motivo": sim.motivo_fin,
 		"modo": getattr(sim.modo, "id", ""),
 		"hora": sim.opciones.get("hora", "dia"), "clima": sim.opciones.get("clima", "despejado"),
+		# 1.4.8: viento [rumbo de donde viene en grados (0 = del norte), m/s], para sonarlo y anunciarlo.
+		"viento": [round(float((getattr(sim, "viento", None) or [0, 0])[0])), round(float((getattr(sim, "viento", None) or [0, 0])[1]), 1)],
 		"alarma": bool(getattr(sim.modo, "alarma", False)), "sospecha": round(float(getattr(sim.modo, "sospecha", 0.0)), 2), "sigilo": bool(getattr(sim.modo, "sigilo", False)),
 		"personajes": [{"id": o.id, "papel": o.papel, "nombre": o.nombre, "vivo": o.vivo, "pos": [round(v, 1) for v in o.pos], "equipo": o.equipo}
 					   for o in sim.soldados.values() if o.papel and (o.equipo == yo.equipo or o.papel == "oficial")],
@@ -113,6 +121,9 @@ def filtrar_eventos(sim, eventos: list[dict], jugador_id: int) -> list[dict]:
 				continue
 		elif t in DE_EQUIPO and e.get("equipo") != yo.equipo:
 			continue
+		elif t in SIEMPRE_A_LOS_SUYOS and (e.get("quien") == jugador_id or jugador_id in (e.get("tripulacion") or ())
+										   or jugador_id in (e.get("afectados") or ())):
+			pass
 		elif "pos" in e and e.get("pos") is not None and t in ALCANCE_EVENTO:
 			alcance = ALCANCE_EVENTO[t]
 			if t == "disparo" and e.get("arma", "").startswith(("canon", "obus")):

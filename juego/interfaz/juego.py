@@ -1863,19 +1863,59 @@ class PantallaJuego(Pantalla):
 			d = math.dist(p, pos)
 			if d > 450:
 				continue
-			rel = geo.dif_angulo(r0, geo.rumbo_hacia(p[0], p[1], pos[0], pos[1]))
+			# 1.4.8: las balas caen, tardan en llegar y se las lleva el viento: la ayuda apunta donde hay que apuntar.
+			mira = self._mira_balistica(p, pos, s)
+			rel = geo.dif_angulo(r0, geo.rumbo_hacia(p[0], p[1], mira[0], mira[1]))
 			if abs(rel) > 80:
 				continue
-			out.append((abs(rel), s, pos, rel, geo.cabeceo_hacia(p, pos) - c0, d))
+			out.append((abs(rel), s, pos, rel, geo.cabeceo_hacia(p, mira) - c0, d))
 		for o in self.estado.get("objetivos", []):
 			if o.get("destruido") or o["equipo"] == mi:
 				continue
 			d = math.dist(p, o["pos"])
 			rel = geo.dif_angulo(r0, geo.rumbo_hacia(p[0], p[1], o["pos"][0], o["pos"][1]))
 			if d < 200 and abs(rel) < 80 and self.mapa.vision(p, o["pos"]):
-				out.append((abs(rel), {"id": f"o{o['id']}", "nombre": o["nombre"], "objetivo": True}, tuple(o["pos"]), rel, geo.cabeceo_hacia(p, o["pos"]) - c0, d))
+				mira = self._mira_balistica(p, tuple(o["pos"]))
+				out.append((abs(rel), {"id": f"o{o['id']}", "nombre": o["nombre"], "objetivo": True}, tuple(o["pos"]), rel, geo.cabeceo_hacia(p, mira) - c0, d))
 		out.sort(key=lambda x: x[0])
 		return out
+
+	def _mira_balistica(self, p, pos, s: dict | None = None) -> tuple:
+		"""1.4.8: con la ayuda de puntería, el punto al que hay que apuntar con el arma de bala que llevas para dar en
+		«pos»: sube lo que cae la bala a esa distancia, adelanta lo que se mueve el blanco mientras vuela la bala (su
+		velocidad sale de las dos últimas instantáneas) y corrige el viento. Sin ayuda (nivel 0) o con otra arma, «pos»."""
+		if int(self.cfg.obtener("juego.asistencia_punteria", 2)) < 1:
+			return pos
+		ranuras, actual = self._ranuras_actuales()
+		if not ranuras or not (0 <= actual < len(ranuras)):
+			return pos
+		d = datos.arma(ranuras[actual][0])
+		if d.get("modo") != "bala":
+			return pos
+		vb = (0.0, 0.0, 0.0)
+		if s is not None and s.get("id") is not None:
+			huellas = self.__dict__.setdefault("_huellas_blancos", {})
+			t = float(self.estado.get("t", 0.0) or 0.0)
+			h = huellas.get(s["id"])
+			if h is None or t - h[0] > 1.0:
+				huellas[s["id"]] = (t, tuple(s["pos"]), (0.0, 0.0, 0.0))
+			elif t > h[0] + 1e-3:
+				dt = t - h[0]
+				v = ((s["pos"][0] - h[1][0]) / dt, (s["pos"][1] - h[1][1]) / dt, 0.0)
+				if math.hypot(v[0], v[1]) > 12.0:
+					v = (0.0, 0.0, 0.0)          # un salto (reaparición, subir a un vehículo): no es velocidad
+				huellas[s["id"]] = (t, tuple(s["pos"]), v)
+			vb = huellas[s["id"]][2]
+			if len(huellas) > 200:
+				huellas.clear()
+		w = self.estado.get("viento") or [0, 0]
+		try:
+			dx, dy, _ = geo.direccion(float(w[0]) + 180.0)
+			viento = (dx * float(w[1]), dy * float(w[1]))
+			from ..simulacion import balistica
+			return balistica.punto_de_mira(d, p, pos, vb, viento)[0]
+		except (TypeError, ValueError, IndexError, ZeroDivisionError, OverflowError):
+			return pos
 
 	def _mira(self) -> tuple[float, float]:
 		v = self.mi_vehiculo()

@@ -17,7 +17,7 @@ import random
 from ..mundo import geometria as geo  # noqa: F401
 from ..nucleo import registro
 from ..nucleo.i18n import tr
-from ..simulacion import datos
+from ..simulacion import balistica, clima, datos
 from ..simulacion.entidades import Entrada, Soldado, distancia
 from ..simulacion.vehiculos_fisica import APLASTA_ORUGA, LIMITES_ELEVACION
 from . import tactica
@@ -635,6 +635,9 @@ class Comandante:
 			en_el_aire = ov is not None and ov.categoria == "aire" and not ov.en_suelo
 			if d > alcance + (300.0 * aa if en_el_aire and v is None else 0.0):
 				continue
+			if ov is not None and v is not None and ov.datos.get("blindaje", 0) >= 1 and \
+					(v.datos.get("base") or v.tipo) in ("ametralladora_fija", "jeep", "antiaereo"):
+				continue                                 # 1.4.8: un nido o un jeep no gasta balas contra un carro: rebotan
 			if ov is not None and v is None:
 				if ov.datos.get("blindaje", 0) >= 1 and not any(datos.generico(r.arma) == "antitanque" and r.cargador + r.reserva > 0 for r in s.ranuras):
 					continue
@@ -987,6 +990,34 @@ class Comandante:
 		if quiero is not None and quiero != s.arma_actual:
 			e.acciones.append(f"arma:{quiero + 1}")
 
+	def _mira_balistica(self, s: Soldado, c: Cerebro, o, objetivo, veh) -> list:
+		"""1.4.8: las balas vuelan con su velocidad, caen y se las lleva el viento. Con un arma de bala, el bot apunta
+		donde hay que apuntar (balistica.punto_de_mira): más alto de lejos, por delante del que corre y contra el viento.
+		Su error de puntería se suma después, como siempre."""
+		sim = self.sim
+		d = None
+		vt = (0.0, 0.0, 0.0)
+		if s.vehiculo is None:
+			d = s.ranura.datos if s.ranura is not None else None
+		else:
+			v = sim.vehiculos.get(s.vehiculo)
+			if v is not None and s.asiento < len(v.asientos) and v.asientos[s.asiento].ranura is not None:
+				d = v.asientos[s.asiento].ranura.datos
+				dx, dy, dz = geo.direccion(v.rumbo, v.cabeceo)
+				vt = (dx * v.velocidad, dy * v.velocidad, dz * v.velocidad + v.vz)
+		if not d or d.get("modo") != "bala":
+			return objetivo
+		if veh is not None:
+			dx, dy, dz = geo.direccion(veh.rumbo, veh.cabeceo)
+			vb = (dx * veh.velocidad, dy * veh.velocidad, dz * veh.velocidad + veh.vz)
+		else:
+			blanco = sim.soldados.get(c.enemigo) if isinstance(c.enemigo, int) else None
+			vb = (blanco.vel_xy[0], blanco.vel_xy[1], 0.0) if blanco is not None and blanco.vehiculo is None and blanco.moviendose else (0.0, 0.0, 0.0)
+		try:
+			return list(balistica.punto_de_mira(d, o, objetivo, vb, clima.vector_viento(sim), vt)[0])
+		except (ValueError, ZeroDivisionError, OverflowError):
+			return objetivo
+
 	def _apuntar(self, s: Soldado, c: Cerebro, e: Entrada, pos, veh, dt: float, origen=None, rumbo_actual=None, cabeceo_actual=None,
 				 velocidad_bala: float = 0.0, gravedad: float = 0.0) -> None:
 		sim = self.sim
@@ -996,6 +1027,8 @@ class Comandante:
 			t = distancia(o, objetivo) / velocidad_bala
 			dx, dy, dz = geo.direccion(veh.rumbo, veh.cabeceo)
 			objetivo = [objetivo[0] + dx * veh.velocidad * t, objetivo[1] + dy * veh.velocidad * t, objetivo[2] + dz * veh.velocidad * t]
+		elif velocidad_bala <= 0:
+			objetivo = self._mira_balistica(s, c, o, objetivo, veh)
 		p = self.perfil(s.equipo)
 		blanco = sim.soldados.get(c.enemigo) if isinstance(c.enemigo, int) else None
 		foco = tactica.afinar_foco(c, p, dt, s.moviendose, bool(blanco and blanco.moviendose) or veh is not None, s.supresion)

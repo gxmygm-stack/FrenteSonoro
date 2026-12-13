@@ -1364,5 +1364,330 @@
    "helicoptero_ataque": null,
    "reactor": null
   }
+ },
+ "china": {
+  "nombre": "China (1937-1942)",
+  "ejercito": "Ejército Nacional Revolucionario",
+  "gentilicio": "chinos",
+  "bando": "aliados",
+  "descripcion": "El ejército chino de Shanghái, Taierzhuang y Changsha: fusiles Tipo 24 y Hanyang 88, la ametralladora ligera ZB-26, el Mauser C96 «cañón de caja», manojos de granadas contra los carros y unos pocos carros Vickers y T-26.",
+  "grito": "clamor_china",
+  "idioma_gritos": "zh",
+  "era": "segunda_guerra",
+  "armas": {
+   "fusil": [
+    "tipo24_zhongzheng",
+    "hanyang_88"
+   ],
+   "carabina": [],
+   "subfusil": [
+    "c96_rafaga",
+    "thompson_shanxi"
+   ],
+   "ametralladora": [
+    "zb26"
+   ],
+   "precision": [
+    "tipo24_tirador"
+   ],
+   "pistola": [
+    "c96_pistola"
+   ],
+   "pistola_silenciada": [
+    "c96_pistola"
+   ],
+   "antitanque": [
+    "manojo_granadas"
+   ],
+   "granada": [
+    "shouliudan"
+   ],
+   "ametralladora_apoyo": [
+    "maxim_tipo24"
+   ],
+   "mortero": [
+    "mortero_82_cn"
+   ],
+   "ametralladora_vehiculo": [
+    "vickers_montada",
+    "dt_montada"
+   ],
+   "cuchillo": [
+    "dadao"
+   ],
+   "lanzallamas": [],
+   "escopeta": [],
+   "lanzagranadas": [],
+   "claymore": [],
+   "trampa": []
+  },
+  "vehiculos": {
+   "jeep": null,
+   "blindado": "cv35_cn",
+   "tanque": "vickers_6t",
+   "tanque_pesado": "t26_cn",
+   "lanzacohetes_movil": null,
+   "caza": "hawk_iii",
+   "bombardero": "martin_139",
+   "lancha": null,
+   "destructor": "ning_hai",
+   "antiaereo": "flak18_37_cn",
+   "artilleria": "bofors_75_montana",
+   "ametralladora_fija": "nido_tipo24",
+   "helicoptero": null,
+   "helicoptero_ataque": null,
+   "reactor": null
+  },
+  "rangos_bot": [
+   "Erdengbing",
+   "Yidengbing",
+   "Shangdengbing",
+   "Xiashi",
+   "Zhongshi",
+   "Erdengbing",
+   "Yidengbing",
+   "Shangdengbing"
+  ],
+  "nombres_bot": [
+   "Wang",
+   "Li",
+   "Zhang",
+   "Liu",
+   "Chen",
+   "Yang",
+   "Huang",
+   "Zhao",
+   "Wu",
+   "Zhou",
+   "Xu",
+   "Sun",
+   "Ma",
+   "Zhu",
+   "Hu",
+   "Guo",
+   "He",
+   "Gao",
+   "Lin",
+   "Luo",
+   "Zheng",
+   "Liang",
+   "Xie",
+   "Song",
+   "Tang",
+   "Han",
+   "Feng",
+   "Deng",
+   "Cao",
+   "Peng",
+   "Zeng",
+   "Xiao",
+   "Tian",
+   "Dong",
+   "Yuan",
+   "Pan",
+   "Jiang",
+   "Cai",
+   "Lu",
+   "Wei"
+  ]
+ },
+ "china_x": {
+  "nombre": "China (Fuerza X, Birmania)",
+  "ejercito": "Ejército Chino en la India (Fuerza X)",
+  "gentilicio": "chinos",
+  "bando": "aliados",
+  "descripcion": "Las divisiones chinas entrenadas y armadas por Estados Unidos en Ramgarh, en la India, que reconquistaron el norte de Birmania en 1944: M1917 Enfield, Thompson, Bren, bazucas y carros Stuart y Sherman.",
+  "grito": "clamor_china",
+  "idioma_gritos": "zh",
+  "era": "segunda_guerra",
+  "armas": {
+   "fusil": [
+    "m1917_enfield_cn"
+   ],
+   "carabina": [
+    "m1_carbine"
+   ],
+   "subfusil": [
+    "thompson"
+   ],
+   "ametralladora": [
+    "bren",
+    "zb26"
+   ],
+   "precision": [
+    "m1917_tirador_cn"
+   ],
+   "pistola": [
+    "colt_m1911"
+   ],
+   "pistola_silenciada": [
+    "colt_m1911"
+   ],
+   "antitanque": [
+    "bazooka"
+   ],
+   "granada": [
+    "mk2"
+   ],
+   "ametralladora_apoyo": [
+    "browning_m1919"
+   ],
+   "mortero": [
+    "mortero_m2"
+   ],
+   "ametralladora_vehiculo": [
+    "m2_browning_50"
+   ],
+   "lanzallamas": [
+    "lanzallamas_m2"
+   ],
+   "escopeta": [],
+   "lanzagranadas": [],
+   "claymore": [],
+   "trampa": []
+  },
+  "vehiculos": {
+   "jeep": "willys_mb",
+   "blindado": "universal_carrier",
+   "tanque": "m3a3_stuart_cn",
+   "tanque_pesado": "m4a4_sherman_cn",
+   "lanzacohetes_movil": null,
+   "caza": "p40_cacw",
+   "bombardero": "b25_mitchell",
+   "lancha": null,
+   "destructor": null,
+   "antiaereo": "bofors_40",
+   "artilleria": "m1a1_75_pack",
+   "ametralladora_fija": "nido_m1919",
+   "helicoptero": null,
+   "helicoptero_ataque": null,
+   "reactor": null
+  },
+  "rangos_bot": [
+   "Erdengbing",
+   "Yidengbing",
+   "Shangdengbing",
+   "Xiashi",
+   "Zhongshi",
+   "Erdengbing",
+   "Yidengbing",
+   "Shangdengbing"
+  ],
+  "nombres_bot": [
+   "Wang",
+   "Li",
+   "Zhang",
+   "Liu",
+   "Chen",
+   "Yang",
+   "Huang",
+   "Zhao",
+   "Wu",
+   "Zhou",
+   "Xu",
+   "Sun",
+   "Ma",
+   "Zhu",
+   "Hu",
+   "Guo",
+   "He",
+   "Gao",
+   "Lin",
+   "Luo",
+   "Zheng",
+   "Liang",
+   "Xie",
+   "Song",
+   "Tang",
+   "Han",
+   "Feng",
+   "Deng",
+   "Cao",
+   "Peng",
+   "Zeng",
+   "Xiao",
+   "Tian",
+   "Dong",
+   "Yuan",
+   "Pan",
+   "Jiang",
+   "Cai",
+   "Lu",
+   "Wei"
+  ]
+ },
+ "japon_1937": {
+  "nombre": "Japón (1937-1938)",
+  "ejercito": "Ejército y Armada Imperiales Japoneses",
+  "gentilicio": "japoneses",
+  "bando": "eje",
+  "descripcion": "El Japón de la invasión de China en 1937 y 1938: Arisaka Tipo 38, ametralladoras Tipo 11 y Tipo 96, la infantería de marina de Shanghái, tanquetas Tipo 94, carros Tipo 89, cazas A5M y bombarderos G3M.",
+  "grito": "clamor_japon",
+  "idioma_gritos": "ja",
+  "era": "segunda_guerra",
+  "armas": {
+   "fusil": [
+    "arisaka_38"
+   ],
+   "carabina": [
+    "arisaka_44"
+   ],
+   "subfusil": [
+    "arisaka_44",
+    "bergmann_snlf"
+   ],
+   "ametralladora": [
+    "type_11_lmg",
+    "type_96_lmg"
+   ],
+   "precision": [
+    "arisaka_97"
+   ],
+   "pistola": [
+    "nambu_14"
+   ],
+   "pistola_silenciada": [
+    "nambu_14"
+   ],
+   "antitanque": [
+    "manojo_type91"
+   ],
+   "granada": [
+    "type_91_granada"
+   ],
+   "ametralladora_apoyo": [
+    "type_92_hmg"
+   ],
+   "mortero": [
+    "type_89_mortero"
+   ],
+   "ametralladora_vehiculo": [
+    "type_91_montada"
+   ],
+   "lanzallamas": [
+    "type_93_lanzallamas"
+   ],
+   "escopeta": [],
+   "lanzagranadas": [],
+   "claymore": [],
+   "trampa": []
+  },
+  "vehiculos": {
+   "jeep": "kurogane",
+   "blindado": "type94_tankette",
+   "tanque": "type89_igo",
+   "tanque_pesado": null,
+   "lanzacohetes_movil": null,
+   "caza": "a5m",
+   "bombardero": "g3m",
+   "lancha": "daihatsu",
+   "destructor": "izumo",
+   "antiaereo": "type96_25",
+   "artilleria": "type41_75",
+   "ametralladora_fija": "nido_type92",
+   "helicoptero": null,
+   "helicoptero_ataque": null,
+   "reactor": null
+  }
  }
 }

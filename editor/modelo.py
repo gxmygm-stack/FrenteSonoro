@@ -81,7 +81,7 @@ DIFICULTADES = ("facil", "normal", "dificil")
 CATEGORIAS_SONIDO = ("efectos", "interfaz", "navegacion", "vehiculos", "ambiente")
 GRUPOS_FRASE = ("radio", "orden", "grito", "mando")
 HORAS = ("dia", "atardecer", "noche")
-CLIMAS = ("despejado", "niebla", "lluvia", "tormenta", "viento")
+CLIMAS = ("despejado", "niebla", "lluvia", "tormenta", "viento", "nieve")
 
 
 def climas_de_mods(data: Path) -> tuple:
