@@ -53,6 +53,8 @@ class App:
 		self.aplicar_volumenes()
 		self.banco = Banco(self.motor, self.cfg.obtener("audio.pack_sonidos", "serie"))
 		self.banco.armas_variadas = bool(self.cfg.obtener("audio.tomas_variadas_armas", False))
+		self.banco.al_avisar = self._aviso_sonidos
+		self._avisos_sonidos: list = []
 		self.voces = Voces(self.motor)
 		self.musica = Musica(self.cfg.obtener("audio.musica_activa", True), self.cfg.obtener("audio.volumen_musica", 0.45), nula=pruebas)
 		self.voz.al_hablar = self.motor.al_hablar
@@ -90,6 +92,7 @@ class App:
 		m.eq_modo = c.obtener("audio.ecualizacion", "plana")
 		m.eq_db = float(c.obtener("audio.realce_db", 6.0))
 		motor_audio.configurar(self)              # 1.4.0: ducking, limitador, HRTF, ajuste por oído, propagación y supresión
+		self._revisar_sonidos()
 		self.voz.sencillo = bool(c.obtener("avisos.lenguaje_sencillo", False))
 		self.voz.modo_braille = c.obtener("avisos.braille", "todo")
 		from ..mundo import geometria as _geo
@@ -100,6 +103,31 @@ class App:
 			self._repetir(self.pila[-1])
 
 
+	def _revisar_sonidos(self) -> None:
+		"""1.4.9: si el pack o la ecualización ya no son los de los sonidos cargados, se vuelven a preparar en segundo
+		plano, sin congelar el juego (vale también para los perfiles y las opciones de fábrica)."""
+		banco = self.__dict__.get("banco")
+		if banco is None or not hasattr(banco, "recargar"):
+			return
+		pack = self.cfg.obtener("audio.pack_sonidos", banco.pack)
+		try:
+			banco.recargar(pack, motivo="pack" if pack != banco.pack else "ecualizacion")
+		except Exception:
+			log.exception("No se pudieron recargar los sonidos")
+
+	def _aviso_sonidos(self, evento: str, motivo: str, por_ciento: int) -> None:
+		"""La carga de sonidos en segundo plano avisa al empezar, cada 25 % y al acabar. Se dice al final del fotograma,
+		detrás de lo que diga el menú (el valor que acabas de elegir)."""
+		if evento == "inicio":
+			texto = {"pack": tr("Cargando el pack..."), "oido": tr("Aplicando el ajuste de agudos de cada oído...")}.get(motivo, tr("Aplicando la ecualización..."))
+		elif evento == "progreso":
+			texto = tr("{p} % cargado.").format(p=por_ciento)
+		else:
+			texto = {"pack": tr("Pack cargado."), "oido": tr("Ajuste de agudos de cada oído aplicado.")}.get(motivo, tr("Ecualización aplicada."))
+			if motivo == "pack":
+				self.sonar("ui_aceptar")
+		self.__dict__.setdefault("_avisos_sonidos", []).append(texto)
+
 	def _opcion_cambiada(self, clave: str, valor) -> None:
 		from ..nucleo import perfiles as _perfiles
 		if not _perfiles.APLICANDO and clave != "general.perfil_activo" and not clave.startswith(("perfil.", "teclas", "general.primera_vez")) \
@@ -109,11 +137,9 @@ class App:
 		if clave.startswith("pantalla."):
 			self.aplicar_pantalla()
 		if clave in ("audio.ecualizacion", "audio.realce_db"):
-			self.aplicar_volumenes()
-			try:
-				self.banco.cargar()                   # la ecualización se aplica al cargar los sonidos
-			except Exception:
-				log.exception("No se pudieron recargar los sonidos")
+			self.aplicar_volumenes()                  # la ecualización va en los sonidos: se preparan en segundo plano
+		if clave == "audio.pack_sonidos":
+			self._revisar_sonidos()
 		if clave.startswith(("avisos.", "controles.repeticion")) or clave == "juego.distancias_exactas":
 			self.aplicar_volumenes()
 		if clave == "controles.esquema_teclado":
@@ -511,6 +537,18 @@ class App:
 					p.actualizar(dt)
 				except Exception:
 					self.fallo("actualizar la pantalla")
+		banco = self.__dict__.get("banco")
+		if banco is not None and getattr(banco, "cargando", None) is not None and banco.cargando():
+			try:
+				banco.actualizar()                    # 1.4.9: los sonidos que se cargan en segundo plano, poco a poco
+			except Exception:
+				self.fallo("cargar los sonidos")
+				banco.cancelar()
+		avisos = self.__dict__.get("_avisos_sonidos")
+		if avisos:
+			for texto in avisos:
+				self.voz.decir(texto, False, 2)
+			avisos.clear()
 		self.voz.actualizar()
 		self.motor.actualizar()
 		self.musica.actualizar()
@@ -530,6 +568,11 @@ class App:
 
 	def cerrar(self) -> None:
 		log.info("Cerrando el juego")
+		try:
+			if hasattr(self.__dict__.get("banco"), "cancelar"):
+				self.banco.cancelar()                 # una carga de sonidos a medias se para
+		except Exception:
+			log.exception("Fallo al parar la carga de sonidos")
 		try:
 			if self.__dict__.get("gancho_flechas") is not None:
 				self.gancho_flechas.parar()

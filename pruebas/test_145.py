@@ -161,8 +161,11 @@ def test_el_disparo_de_la_bar_es_la_grabacion_nueva():
 	import soundfile as sf
 	from pathlib import Path
 	raiz = Path(__file__).resolve().parent.parent / "data" / "sonidos" / "packs" / "real_cc0"
-	for n in ("disparo_bar", "disparo_bar__2", "disparo_bar__3"):
-		assert abs(sf.info(str(raiz / f"{n}.ogg")).duration - 0.9) < 0.02
+	# 1.4.8: un solo disparo por toma (antes eran trozos de ráfaga de 0,9 s); quedan las tomas que da la grabación.
+	tomas = sorted(raiz.glob("disparo_bar*.ogg"))
+	assert tomas
+	for t in tomas:
+		assert 0.3 < sf.info(str(t)).duration < 1.2, t.name
 	creditos = (raiz / "CREDITOS.md").read_text(encoding="utf-8")
 	bloque = creditos.split("## disparo_bar.ogg")[1].split("## ")[0]
 	assert "Christian.Combrinck" in bloque and "craigsmith" not in bloque.split("- Nota")[0]

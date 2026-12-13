@@ -11,18 +11,8 @@ Todas proceden de Freesound (freesound.org) y su página indica la licencia Crea
 - Autor: Franki-01234
 - Página: https://freesound.org/people/Franki-01234/sounds/201671/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 0,00, 1,07 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-2,52 dB, pico a -2,65 dBFS).
-- Nota: Ráfagas reales de un subfusil MP5 de 9 mm con salvas en la calle (mismo calibre y cadencia parecida), no del Suomi KP/-31.
-
-## disparo_suomi__2.ogg
-
-- Clave: disparo_suomi (Disparo del Suomi KP/-31: chasquido rápido y limpio de 9 milímetros, entre los pinos.)
-- Original: MP5 submachine gun down the street.aif
-- Autor: Franki-01234
-- Página: https://freesound.org/people/Franki-01234/sounds/201671/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 1,00, 1,40 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-1,33 dB, pico a -1,50 dBFS).
-- Nota: Ráfagas reales de un subfusil MP5 de 9 mm con salvas en la calle (mismo calibre y cadencia parecida), no del Suomi KP/-31.
+- Cambios: recortado desde el segundo 1,70, 0,72 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-0,52 dB, pico a -1,50 dBFS).
+- Nota: Último disparo de una ráfaga real de un subfusil MP5 de 9 mm con salvas en la calle (mismo calibre y cadencia parecida), no del Suomi KP/-31.
 
 ## recarga_suomi.ogg
 
@@ -41,8 +31,8 @@ Todas proceden de Freesound (freesound.org) y su página indica la licencia Crea
 - Autor: craigsmith
 - Página: https://freesound.org/people/craigsmith/sounds/675603/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 0,00, 1,15 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+0,80 dB, pico a -3,72 dBFS).
-- Nota: Ráfagas de un subfusil Thompson (biblioteca antigua), de cadencia más lenta, no del PPD soviético.
+- Cambios: recortado desde el segundo 3,08, 0,53 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+3,63 dB, pico a -1,50 dBFS).
+- Nota: Último disparo de dos ráfagas de un subfusil Thompson (biblioteca antigua), de cadencia más lenta, no del PPD soviético.
 
 ## disparo_ppd__2.ogg
 
@@ -51,18 +41,8 @@ Todas proceden de Freesound (freesound.org) y su página indica la licencia Crea
 - Autor: craigsmith
 - Página: https://freesound.org/people/craigsmith/sounds/675603/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 1,38, 1,00 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+1,24 dB, pico a -2,44 dBFS).
-- Nota: Ráfagas de un subfusil Thompson (biblioteca antigua), de cadencia más lenta, no del PPD soviético.
-
-## disparo_ppd__3.ogg
-
-- Clave: disparo_ppd (Ráfaga del subfusil soviético PPD, más lenta que la del Suomi.)
-- Original: S31-16 Tommy gun busts; machine gun.wav
-- Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/675603/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 3,58, 0,99 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+2,31 dB, pico a -1,50 dBFS).
-- Nota: Ráfagas de un subfusil Thompson (biblioteca antigua), de cadencia más lenta, no del PPD soviético.
+- Cambios: recortado desde el segundo 5,63, 0,34 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+9,56 dB, pico a -1,50 dBFS).
+- Nota: Último disparo de dos ráfagas de un subfusil Thompson (biblioteca antigua), de cadencia más lenta, no del PPD soviético.
 
 ## disparo_lahti_saloranta.ogg
 
@@ -71,8 +51,8 @@ Todas proceden de Freesound (freesound.org) y su página indica la licencia Crea
 - Autor: craigsmith
 - Página: https://freesound.org/people/craigsmith/sounds/486042/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 0,15, 1,40 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+13,62 dB, pico a -2,75 dBFS).
-- Nota: Ráfagas de un fusil ametrallador Browning BAR (biblioteca antigua), arma de la misma clase; no es el Lahti-Saloranta M/26.
+- Cambios: recortado desde el segundo 8,05, 1,00 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+15,53 dB, pico a -1,50 dBFS).
+- Nota: Último disparo de dos ráfagas de un fusil ametrallador Browning BAR (biblioteca antigua), arma de la misma clase; no es el Lahti-Saloranta M/26.
 
 ## disparo_lahti_saloranta__2.ogg
 
@@ -81,18 +61,8 @@ Todas proceden de Freesound (freesound.org) y su página indica la licencia Crea
 - Autor: craigsmith
 - Página: https://freesound.org/people/craigsmith/sounds/486042/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 4,60, 1,30 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+12,32 dB, pico a -3,39 dBFS).
-- Nota: Ráfagas de un fusil ametrallador Browning BAR (biblioteca antigua), arma de la misma clase; no es el Lahti-Saloranta M/26.
-
-## disparo_lahti_saloranta__3.ogg
-
-- Clave: disparo_lahti_saloranta (Disparo del Lahti-Saloranta: ritmo medio y seco del 7,62.)
-- Original: R12-04-Browning Machine Gun.wav
-- Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/486042/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 7,45, 1,30 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+14,20 dB, pico a -2,84 dBFS).
-- Nota: Ráfagas de un fusil ametrallador Browning BAR (biblioteca antigua), arma de la misma clase; no es el Lahti-Saloranta M/26.
+- Cambios: recortado desde el segundo 1,08, 0,74 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+15,15 dB, pico a -1,50 dBFS).
+- Nota: Último disparo de dos ráfagas de un fusil ametrallador Browning BAR (biblioteca antigua), arma de la misma clase; no es el Lahti-Saloranta M/26.
 
 ## disparo_lahti_l39.ogg
 

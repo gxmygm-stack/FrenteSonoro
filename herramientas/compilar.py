@@ -34,7 +34,7 @@ NO_COPIAR = {"config", "logs", "temp", "partidas", "informes_fallo", "servidor",
 VACIAS = {"mapas_usuario", "misiones_usuario", "config", "logs"}
 LEGIBLES: set = set()        # todo va protegido, también los mods de ejemplo (el editor los abre y los muestra)
 
-SUELTOS = ["README.md", "LEEME.txt", "LICENSE", "LICENCIA_CONTENIDOS.txt", "LICENCIAS.md", "LICENSES_en.md", "CHANGELOG.md"]
+SUELTOS = ["README.md", "LEEME.txt", "LICENSE", "LICENCIA_CONTENIDOS.txt", "LICENCIAS.md", "LICENSES_en.md", "LICENSES_zh.md", "CHANGELOG.md"]
 
 
 def paso(texto):
@@ -117,11 +117,20 @@ def probar_juego():
 			bien = bien and "salida=juego" in texto and "binaural=True" in texto
 		if not bien:
 			raise SystemExit(f"El juego compilado no pasa la autoprueba (numpy {esperada}{', salida ' + salida if salida else ''})")
-	shutil.rmtree(SALIDA / "data" / "logs", ignore_errors=True)
-	shutil.rmtree(SALIDA / "data" / "config", ignore_errors=True)
-	shutil.rmtree(SALIDA / "data" / "temp", ignore_errors=True)
-	for v in ("logs", "config"):
+	# Lo que dejan las autopruebas (registro, opciones, y desde la 1.4.8 también las repeticiones de sus partidas) no va
+	# en el ZIP: se borra todo lo que la compilación nunca copia y las carpetas del jugador quedan vacías.
+	for v in NO_COPIAR | VACIAS:
+		shutil.rmtree(SALIDA / "data" / v, ignore_errors=True)
+	for v in VACIAS:
 		(SALIDA / "data" / v).mkdir(parents=True, exist_ok=True)
+
+
+def comprobar_limpio():
+	"""Ningún archivo personal ni de las pruebas puede ir en el ZIP: si queda alguno, la compilación se para."""
+	sucios = [p for v in NO_COPIAR | VACIAS if (SALIDA / "data" / v).is_dir()
+			  for p in (SALIDA / "data" / v).rglob("*") if p.is_file()]
+	if sucios:
+		raise SystemExit("Hay datos personales o de las pruebas en la compilación: " + ", ".join(str(p.relative_to(SALIDA)) for p in sucios[:10]))
 
 
 def empaquetar():
@@ -185,6 +194,7 @@ def main():
 	paso("Autoprueba del juego compilado")
 	probar_juego()
 	paso("ZIP y version.json")
+	comprobar_limpio()
 	empaquetar()
 	print(f"\nListo: {SALIDA}")
 

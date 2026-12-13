@@ -241,7 +241,7 @@ def describir(est: dict, nacion: str = "") -> list[str]:
 	if est.get("clan"):
 		lineas.append(tr("Clan: {c}.").format(c=est["clan"]))
 	lineas.append(tr("{p} partidas, {v} victorias, {d} derrotas.").format(p=est.get("partidas", 0), v=est.get("victorias", 0), d=est.get("derrotas", 0)))
-	lineas.append(tr("{b} bajas, {m} muertes, {c} banderas capturadas, mejor racha {r}.").format(
+	lineas.append(tr("{b} enemigos abatidos, caído {m} veces, {c} banderas capturadas, mejor racha {r}.").format(
 		b=est.get("bajas", 0), m=est.get("muertes", 0), c=est.get("capturas", 0), r=est.get("mejor_racha", 0)))
 	lineas.append(tr("Apoyo: {c} curas, {r} reparaciones, {a} abastecimientos, {h} heridos arrastrados, {re} reanimaciones.").format(
 		c=est.get("curas", 0), r=est.get("reparaciones", 0), a=est.get("abastecimientos", 0), h=est.get("arrastres", 0), re=est.get("reanimaciones", 0)))

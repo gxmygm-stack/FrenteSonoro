@@ -1,6 +1,9 @@
 {
  "_info": "Armas y equipos. modo: bala (impacto inmediato con dispersión), proyectil (vuela con su velocidad y cae), lanzar (granada con mecha), colocar (mina), herramienta (reparar o curar), observar (prismáticos). daño_vehiculo es el daño contra vehículos con blindaje 0; contra blindaje 1 y 2 se multiplica por blindaje_1 y blindaje_2. Los sonidos son claves del catálogo de sonidos.",
  "fusil": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.42,
+  "velocidad_salida": 800,
   "nombre": "Fusil de cerrojo",
   "arquetipo": "fusil",
   "modo": "bala",
@@ -19,6 +22,9 @@
   "caida": 0.6
  },
  "subfusil": {
+  "penetracion_mm": 3,
+  "coef_balistico": 0.14,
+  "velocidad_salida": 380,
   "nombre": "Subfusil",
   "arquetipo": "subfusil",
   "modo": "bala",
@@ -38,6 +44,9 @@
   "caida": 0.5
  },
  "ametralladora": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.42,
+  "velocidad_salida": 760,
   "nombre": "Fusil ametrallador",
   "arquetipo": "ametralladora",
   "modo": "bala",
@@ -57,6 +66,9 @@
   "caida": 0.5
  },
  "precision": {
+  "penetracion_mm": 11,
+  "coef_balistico": 0.5,
+  "velocidad_salida": 820,
   "nombre": "Fusil de precisión",
   "arquetipo": "precision",
   "modo": "bala",
@@ -76,6 +88,9 @@
   "zoom": true
  },
  "pistola": {
+  "penetracion_mm": 2,
+  "coef_balistico": 0.13,
+  "velocidad_salida": 330,
   "nombre": "Pistola",
   "arquetipo": "pistola",
   "modo": "bala",
@@ -114,6 +129,7 @@
   "alcance_lanzamiento": 30
  },
  "antitanque": {
+  "penetracion_mm": 100,
   "nombre": "Lanzacohetes antitanque",
   "arquetipo": "antitanque",
   "modo": "proyectil",
@@ -194,6 +210,7 @@
   "sonido": "municion"
  },
  "canon_tanque": {
+  "penetracion_mm": 100,
   "nombre": "Cañón del tanque",
   "arquetipo": "canon",
   "modo": "proyectil",
@@ -215,6 +232,9 @@
   "sonido_explosion": "explosion_obus"
  },
  "ametralladora_vehiculo": {
+  "penetracion_mm": 22,
+  "coef_balistico": 0.62,
+  "velocidad_salida": 880,
   "nombre": "Ametralladora pesada",
   "arquetipo": "ametralladora",
   "modo": "bala",
@@ -234,6 +254,9 @@
   "caida": 0.6
  },
  "canon_caza": {
+  "penetracion_mm": 20,
+  "coef_balistico": 0.62,
+  "velocidad_salida": 870,
   "nombre": "Ametralladoras de ala",
   "arquetipo": "ametralladora",
   "modo": "bala",
@@ -253,6 +276,7 @@
   "caida": 0.4
  },
  "bomba_caza": {
+  "penetracion_mm": 150,
   "nombre": "Bomba ligera",
   "arquetipo": "bomba",
   "modo": "proyectil",
@@ -274,6 +298,7 @@
   "sonido_explosion": "explosion_bomba"
  },
  "bombas": {
+  "penetracion_mm": 200,
   "nombre": "Bombas",
   "arquetipo": "bomba",
   "modo": "proyectil",
@@ -295,6 +320,7 @@
   "sonido_explosion": "explosion_bomba"
  },
  "canon_naval": {
+  "penetracion_mm": 150,
   "nombre": "Cañón naval",
   "arquetipo": "canon",
   "modo": "proyectil",
@@ -316,6 +342,7 @@
   "sonido_explosion": "explosion_obus"
  },
  "canon_antiaereo": {
+  "penetracion_mm": 55,
   "nombre": "Cañón antiaéreo",
   "arquetipo": "antiaereo",
   "modo": "proyectil",
@@ -338,6 +365,7 @@
   "sonido_explosion": "explosion_antiaerea"
  },
  "canon_antiaereo_doble": {
+  "penetracion_mm": 55,
   "nombre": "Dos cañones antiaéreos de 40 milímetros",
   "base": "canon_antiaereo",
   "arquetipo": "antiaereo",
@@ -361,6 +389,7 @@
   "sonido_explosion": "explosion_antiaerea"
  },
  "obus_artilleria": {
+  "penetracion_mm": 60,
   "nombre": "Obús de artillería",
   "arquetipo": "artilleria",
   "modo": "proyectil",
@@ -400,6 +429,9 @@
   "silencioso": true
  },
  "pistola_silenciada": {
+  "penetracion_mm": 1,
+  "coef_balistico": 0.11,
+  "velocidad_salida": 290,
   "nombre": "Pistola con silenciador",
   "arquetipo": "pistola",
   "modo": "bala",
@@ -419,6 +451,9 @@
   "silenciada": true
  },
  "carabina": {
+  "penetracion_mm": 4,
+  "coef_balistico": 0.17,
+  "velocidad_salida": 600,
   "nombre": "Carabina ligera",
   "arquetipo": "fusil",
   "modo": "bala",
@@ -454,6 +489,9 @@
   "sonido_explosion": "explosion_carga"
  },
  "escopeta": {
+  "penetracion_mm": 1,
+  "coef_balistico": 0.04,
+  "velocidad_salida": 400,
   "nombre": "Escopeta de corredera",
   "descripcion": "Escopeta de combate: nueve perdigones por disparo, devastadora a pocos metros e inútil de lejos.",
   "arquetipo": "escopeta",
@@ -517,6 +555,9 @@
   "sonido_explosion": "explosion_mortero"
  },
  "ametralladora_apoyo": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.45,
+  "velocidad_salida": 770,
   "nombre": "Ametralladora de apoyo",
   "descripcion": "Ametralladora de cinta: mucho fuego y mucha munición, pero solo es precisa agachado o tumbado.",
   "arquetipo": "ametralladora",
@@ -538,6 +579,9 @@
   "emplazada": true
  },
  "m1_garand": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.41,
+  "velocidad_salida": 853,
   "nombre": "M1 Garand",
   "arquetipo": "fusil",
   "modo": "bala",
@@ -560,6 +604,9 @@
   "nacion": "eeuu"
  },
  "m1_carbine": {
+  "penetracion_mm": 4,
+  "coef_balistico": 0.17,
+  "velocidad_salida": 600,
   "nombre": "Carabina M1",
   "arquetipo": "fusil",
   "modo": "bala",
@@ -581,6 +628,9 @@
   "nacion": "eeuu"
  },
  "thompson": {
+  "penetracion_mm": 3,
+  "coef_balistico": 0.16,
+  "velocidad_salida": 285,
   "nombre": "Subfusil Thompson M1A1",
   "arquetipo": "subfusil",
   "modo": "bala",
@@ -603,6 +653,9 @@
   "nacion": "eeuu"
  },
  "m3_grease_gun": {
+  "penetracion_mm": 3,
+  "coef_balistico": 0.16,
+  "velocidad_salida": 280,
   "nombre": "Subfusil M3 «Grease Gun»",
   "arquetipo": "subfusil",
   "modo": "bala",
@@ -625,6 +678,9 @@
   "nacion": "eeuu"
  },
  "bar_m1918": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.41,
+  "velocidad_salida": 860,
   "nombre": "Fusil automático Browning BAR",
   "arquetipo": "ametralladora",
   "modo": "bala",
@@ -647,6 +703,9 @@
   "nacion": "eeuu"
  },
  "springfield_m1903a4": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.41,
+  "velocidad_salida": 853,
   "nombre": "Springfield M1903A4",
   "arquetipo": "precision",
   "modo": "bala",
@@ -669,6 +728,9 @@
   "nacion": "eeuu"
  },
  "colt_m1911": {
+  "penetracion_mm": 2,
+  "coef_balistico": 0.16,
+  "velocidad_salida": 253,
   "nombre": "Pistola Colt M1911",
   "arquetipo": "pistola",
   "modo": "bala",
@@ -690,6 +752,9 @@
   "nacion": "eeuu"
  },
  "winchester_m1897": {
+  "penetracion_mm": 1,
+  "coef_balistico": 0.04,
+  "velocidad_salida": 400,
   "nombre": "Escopeta Winchester M1897",
   "descripcion": "La «escopeta de trinchera» de corredera, con sus cinco cartuchos de perdigones.",
   "arquetipo": "escopeta",
@@ -712,6 +777,9 @@
   "nacion": "eeuu"
  },
  "hdm_silenciada": {
+  "penetracion_mm": 1,
+  "coef_balistico": 0.08,
+  "velocidad_salida": 280,
   "nombre": "Pistola High Standard HDM",
   "arquetipo": "pistola",
   "modo": "bala",
@@ -734,6 +802,7 @@
   "nacion": "eeuu"
  },
  "bazooka": {
+  "penetracion_mm": 90,
   "nombre": "Bazuca M1A1",
   "arquetipo": "antitanque",
   "modo": "proyectil",
@@ -781,6 +850,9 @@
   "alcance_lanzamiento": 30
  },
  "browning_m1919": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.41,
+  "velocidad_salida": 853,
   "nombre": "Ametralladora Browning M1919A4",
   "descripcion": "Ametralladora de cinta del calibre 30, de unas 500 balas por minuto.",
   "arquetipo": "ametralladora",
@@ -851,6 +923,9 @@
   "nacion": "eeuu"
  },
  "m2_browning_50": {
+  "penetracion_mm": 25,
+  "coef_balistico": 0.67,
+  "velocidad_salida": 887,
   "nombre": "Ametralladora Browning M2 del calibre 50",
   "arquetipo": "ametralladora",
   "modo": "bala",
@@ -873,6 +948,9 @@
   "nacion": "eeuu"
  },
  "lee_enfield_no4": {
+  "penetracion_mm": 9,
+  "coef_balistico": 0.47,
+  "velocidad_salida": 744,
   "nombre": "Lee-Enfield n.º 4",
   "arquetipo": "fusil",
   "modo": "bala",
@@ -894,6 +972,9 @@
   "nacion": "reino_unido"
  },
  "sten_mk2": {
+  "penetracion_mm": 3,
+  "coef_balistico": 0.15,
+  "velocidad_salida": 365,
   "nombre": "Subfusil Sten Mk II",
   "arquetipo": "subfusil",
   "modo": "bala",
@@ -916,6 +997,9 @@
   "nacion": "reino_unido"
  },
  "thompson_uk": {
+  "penetracion_mm": 3,
+  "coef_balistico": 0.16,
+  "velocidad_salida": 285,
   "nombre": "Subfusil Thompson M1928",
   "arquetipo": "subfusil",
   "modo": "bala",
@@ -938,6 +1022,9 @@
   "nacion": "reino_unido"
  },
  "bren": {
+  "penetracion_mm": 9,
+  "coef_balistico": 0.47,
+  "velocidad_salida": 744,
   "nombre": "Fusil ametrallador Bren",
   "arquetipo": "ametralladora",
   "modo": "bala",
@@ -960,6 +1047,9 @@
   "nacion": "reino_unido"
  },
  "lee_enfield_t": {
+  "penetracion_mm": 9,
+  "coef_balistico": 0.47,
+  "velocidad_salida": 744,
   "nombre": "Lee-Enfield n.º 4 Mk I (T)",
   "arquetipo": "precision",
   "modo": "bala",
@@ -982,6 +1072,9 @@
   "nacion": "reino_unido"
  },
  "webley_mk4": {
+  "penetracion_mm": 1,
+  "coef_balistico": 0.12,
+  "velocidad_salida": 190,
   "nombre": "Revólver Webley Mk IV",
   "arquetipo": "pistola",
   "modo": "bala",
@@ -1003,6 +1096,9 @@
   "nacion": "reino_unido"
  },
  "de_lisle": {
+  "penetracion_mm": 2,
+  "coef_balistico": 0.16,
+  "velocidad_salida": 260,
   "nombre": "Carabina silenciosa De Lisle",
   "arquetipo": "fusil",
   "modo": "bala",
@@ -1025,6 +1121,9 @@
   "nacion": "reino_unido"
  },
  "welrod": {
+  "penetracion_mm": 1,
+  "coef_balistico": 0.1,
+  "velocidad_salida": 210,
   "nombre": "Pistola Welrod",
   "arquetipo": "pistola",
   "modo": "bala",
@@ -1047,6 +1146,7 @@
   "nacion": "reino_unido"
  },
  "piat": {
+  "penetracion_mm": 100,
   "nombre": "PIAT",
   "arquetipo": "antitanque",
   "modo": "proyectil",
@@ -1094,6 +1194,9 @@
   "alcance_lanzamiento": 27
  },
  "vickers": {
+  "penetracion_mm": 9,
+  "coef_balistico": 0.47,
+  "velocidad_salida": 744,
   "nombre": "Ametralladora Vickers",
   "refrigeracion": "agua",
   "descripcion": "Ametralladora pesada refrigerada por agua: puede disparar horas sin parar con un ritmo pausado.",
@@ -1165,6 +1268,9 @@
   "nacion": "reino_unido"
  },
  "vickers_montada": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.55,
+  "velocidad_salida": 820,
   "nombre": "Ametralladora Besa",
   "arquetipo": "ametralladora",
   "modo": "bala",
@@ -1187,6 +1293,9 @@
   "nacion": "reino_unido"
  },
  "mosin_nagant": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.37,
+  "velocidad_salida": 865,
   "nombre": "Mosin-Nagant 91/30",
   "arquetipo": "fusil",
   "modo": "bala",
@@ -1208,6 +1317,9 @@
   "nacion": "urss"
  },
  "svt_40": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.37,
+  "velocidad_salida": 830,
   "nombre": "Fusil semiautomático SVT-40",
   "arquetipo": "fusil",
   "modo": "bala",
@@ -1229,6 +1341,9 @@
   "nacion": "urss"
  },
  "ppsh_41": {
+  "penetracion_mm": 4,
+  "coef_balistico": 0.13,
+  "velocidad_salida": 488,
   "nombre": "Subfusil PPSh-41",
   "arquetipo": "subfusil",
   "modo": "bala",
@@ -1251,6 +1366,9 @@
   "nacion": "urss"
  },
  "pps_43": {
+  "penetracion_mm": 4,
+  "coef_balistico": 0.13,
+  "velocidad_salida": 500,
   "nombre": "Subfusil PPS-43",
   "arquetipo": "subfusil",
   "modo": "bala",
@@ -1273,6 +1391,9 @@
   "nacion": "urss"
  },
  "dp_28": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.37,
+  "velocidad_salida": 840,
   "nombre": "Ametralladora ligera DP-28",
   "arquetipo": "ametralladora",
   "modo": "bala",
@@ -1295,6 +1416,9 @@
   "nacion": "urss"
  },
  "mosin_pu": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.37,
+  "velocidad_salida": 865,
   "nombre": "Mosin-Nagant con visor PU",
   "arquetipo": "precision",
   "modo": "bala",
@@ -1317,6 +1441,9 @@
   "nacion": "urss"
  },
  "tokarev_tt33": {
+  "penetracion_mm": 3,
+  "coef_balistico": 0.13,
+  "velocidad_salida": 420,
   "nombre": "Pistola Tokarev TT-33",
   "arquetipo": "pistola",
   "modo": "bala",
@@ -1338,6 +1465,9 @@
   "nacion": "urss"
  },
  "nagant_bramit": {
+  "penetracion_mm": 1,
+  "coef_balistico": 0.12,
+  "velocidad_salida": 272,
   "nombre": "Revólver Nagant con silenciador Bramit",
   "arquetipo": "pistola",
   "modo": "bala",
@@ -1360,6 +1490,9 @@
   "nacion": "urss"
  },
  "ptrd_41": {
+  "penetracion_mm": 40,
+  "coef_balistico": 0.8,
+  "velocidad_salida": 1012,
   "nombre": "Fusil antitanque PTRD-41",
   "arquetipo": "antitanque",
   "modo": "bala",
@@ -1408,6 +1541,9 @@
   "alcance_lanzamiento": 35
  },
  "maxim_1910": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.37,
+  "velocidad_salida": 865,
   "nombre": "Ametralladora Maxim 1910",
   "refrigeracion": "agua",
   "descripcion": "Ametralladora pesada de ruedas y escudo, refrigerada por agua, de ritmo constante.",
@@ -1479,6 +1615,9 @@
   "nacion": "urss"
  },
  "dt_montada": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.37,
+  "velocidad_salida": 840,
   "nombre": "Ametralladora DT",
   "arquetipo": "ametralladora",
   "modo": "bala",
@@ -1501,6 +1640,9 @@
   "nacion": "urss"
  },
  "kar98k": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.55,
+  "velocidad_salida": 760,
   "nombre": "Mauser Kar98k",
   "arquetipo": "fusil",
   "modo": "bala",
@@ -1522,6 +1664,9 @@
   "nacion": "alemania"
  },
  "gewehr_43": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.55,
+  "velocidad_salida": 745,
   "nombre": "Fusil semiautomático Gewehr 43",
   "arquetipo": "fusil",
   "modo": "bala",
@@ -1543,6 +1688,9 @@
   "nacion": "alemania"
  },
  "mp40": {
+  "penetracion_mm": 3,
+  "coef_balistico": 0.15,
+  "velocidad_salida": 400,
   "nombre": "Subfusil MP 40",
   "arquetipo": "subfusil",
   "modo": "bala",
@@ -1565,6 +1713,9 @@
   "nacion": "alemania"
  },
  "stg44": {
+  "penetracion_mm": 6,
+  "coef_balistico": 0.3,
+  "velocidad_salida": 685,
   "nombre": "Fusil de asalto StG 44",
   "arquetipo": "ametralladora",
   "modo": "bala",
@@ -1587,6 +1738,9 @@
   "nacion": "alemania"
  },
  "mg42_ligera": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.55,
+  "velocidad_salida": 755,
   "nombre": "Ametralladora MG 42 con bípode",
   "arquetipo": "ametralladora",
   "modo": "bala",
@@ -1610,6 +1764,9 @@
   "nacion": "alemania"
  },
  "kar98k_zf": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.55,
+  "velocidad_salida": 760,
   "nombre": "Kar98k con visor ZF 39",
   "arquetipo": "precision",
   "modo": "bala",
@@ -1632,6 +1789,9 @@
   "nacion": "alemania"
  },
  "walther_p38": {
+  "penetracion_mm": 3,
+  "coef_balistico": 0.15,
+  "velocidad_salida": 365,
   "nombre": "Pistola Walther P38",
   "arquetipo": "pistola",
   "modo": "bala",
@@ -1653,6 +1813,9 @@
   "nacion": "alemania"
  },
  "luger_p08": {
+  "penetracion_mm": 3,
+  "coef_balistico": 0.15,
+  "velocidad_salida": 350,
   "nombre": "Pistola Luger P08",
   "arquetipo": "pistola",
   "modo": "bala",
@@ -1674,6 +1837,9 @@
   "nacion": "alemania"
  },
  "walther_ppk_s": {
+  "penetracion_mm": 1,
+  "coef_balistico": 0.1,
+  "velocidad_salida": 270,
   "nombre": "Walther PPK con silenciador",
   "arquetipo": "pistola",
   "modo": "bala",
@@ -1696,6 +1862,7 @@
   "nacion": "alemania"
  },
  "panzerschreck": {
+  "penetracion_mm": 200,
   "nombre": "Panzerschreck",
   "arquetipo": "antitanque",
   "modo": "proyectil",
@@ -1720,6 +1887,7 @@
   "nacion": "alemania"
  },
  "panzerfaust": {
+  "penetracion_mm": 200,
   "nombre": "Panzerfaust",
   "arquetipo": "antitanque",
   "modo": "proyectil",
@@ -1767,6 +1935,9 @@
   "alcance_lanzamiento": 40
  },
  "mg42_apoyo": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.55,
+  "velocidad_salida": 755,
   "nombre": "Ametralladora MG 42 sobre trípode",
   "descripcion": "La MG 42 en su trípode con alza: fuego preciso y continuo a mucha distancia.",
   "arquetipo": "ametralladora",
@@ -1837,6 +2008,9 @@
   "nacion": "alemania"
  },
  "mg34_montada": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.55,
+  "velocidad_salida": 755,
   "nombre": "Ametralladora MG 34",
   "arquetipo": "ametralladora",
   "modo": "bala",
@@ -1859,6 +2033,9 @@
   "nacion": "alemania"
  },
  "arisaka_99": {
+  "penetracion_mm": 9,
+  "coef_balistico": 0.48,
+  "velocidad_salida": 730,
   "nombre": "Arisaka Tipo 99",
   "arquetipo": "fusil",
   "modo": "bala",
@@ -1880,6 +2057,9 @@
   "nacion": "japon"
  },
  "arisaka_44": {
+  "penetracion_mm": 8,
+  "coef_balistico": 0.4,
+  "velocidad_salida": 710,
   "nombre": "Carabina Arisaka Tipo 44",
   "arquetipo": "fusil",
   "modo": "bala",
@@ -1901,6 +2081,9 @@
   "nacion": "japon"
  },
  "type_100": {
+  "penetracion_mm": 2,
+  "coef_balistico": 0.12,
+  "velocidad_salida": 335,
   "nombre": "Subfusil Tipo 100",
   "arquetipo": "subfusil",
   "modo": "bala",
@@ -1923,6 +2106,9 @@
   "nacion": "japon"
  },
  "type_99_lmg": {
+  "penetracion_mm": 9,
+  "coef_balistico": 0.48,
+  "velocidad_salida": 715,
   "nombre": "Ametralladora ligera Tipo 99",
   "arquetipo": "ametralladora",
   "modo": "bala",
@@ -1945,6 +2131,9 @@
   "nacion": "japon"
  },
  "arisaka_97": {
+  "penetracion_mm": 8,
+  "coef_balistico": 0.4,
+  "velocidad_salida": 760,
   "nombre": "Arisaka Tipo 97 de tirador",
   "arquetipo": "precision",
   "modo": "bala",
@@ -1968,6 +2157,9 @@
   "nacion": "japon"
  },
  "nambu_14": {
+  "penetracion_mm": 2,
+  "coef_balistico": 0.12,
+  "velocidad_salida": 290,
   "nombre": "Pistola Nambu Tipo 14",
   "arquetipo": "pistola",
   "modo": "bala",
@@ -1989,6 +2181,9 @@
   "nacion": "japon"
  },
  "nambu_silenciada": {
+  "penetracion_mm": 1,
+  "coef_balistico": 0.11,
+  "velocidad_salida": 270,
   "nombre": "Pistola Tipo 94 con silenciador",
   "arquetipo": "pistola",
   "modo": "bala",
@@ -2011,6 +2206,9 @@
   "nacion": "japon"
  },
  "type_97_at": {
+  "penetracion_mm": 30,
+  "coef_balistico": 1.0,
+  "velocidad_salida": 790,
   "nombre": "Fusil antitanque Tipo 97",
   "arquetipo": "antitanque",
   "modo": "bala",
@@ -2059,6 +2257,9 @@
   "alcance_lanzamiento": 30
  },
  "type_92_hmg": {
+  "penetracion_mm": 9,
+  "coef_balistico": 0.48,
+  "velocidad_salida": 730,
   "nombre": "Ametralladora pesada Tipo 92",
   "descripcion": "El «pájaro carpintero»: ametralladora de peines con un ritmo lento y entrecortado.",
   "arquetipo": "ametralladora",
@@ -2129,6 +2330,9 @@
   "nacion": "japon"
  },
  "type_97_montada": {
+  "penetracion_mm": 9,
+  "coef_balistico": 0.48,
+  "velocidad_salida": 760,
   "nombre": "Ametralladora Tipo 97",
   "arquetipo": "ametralladora",
   "modo": "bala",
@@ -2151,6 +2355,9 @@
   "nacion": "japon"
  },
  "carcano_91_38": {
+  "penetracion_mm": 8,
+  "coef_balistico": 0.37,
+  "velocidad_salida": 755,
   "nombre": "Carcano M91/38",
   "arquetipo": "fusil",
   "modo": "bala",
@@ -2172,6 +2379,9 @@
   "nacion": "italia"
  },
  "beretta_mab38": {
+  "penetracion_mm": 3,
+  "coef_balistico": 0.15,
+  "velocidad_salida": 420,
   "nombre": "Subfusil Beretta MAB 38",
   "arquetipo": "subfusil",
   "modo": "bala",
@@ -2194,6 +2404,9 @@
   "nacion": "italia"
  },
  "breda_30": {
+  "penetracion_mm": 7,
+  "coef_balistico": 0.35,
+  "velocidad_salida": 620,
   "nombre": "Ametralladora ligera Breda 30",
   "arquetipo": "ametralladora",
   "modo": "bala",
@@ -2216,6 +2429,9 @@
   "nacion": "italia"
  },
  "carcano_tirador": {
+  "penetracion_mm": 8,
+  "coef_balistico": 0.37,
+  "velocidad_salida": 715,
   "nombre": "Carcano con visor",
   "arquetipo": "precision",
   "modo": "bala",
@@ -2238,6 +2454,9 @@
   "nacion": "italia"
  },
  "beretta_m1934": {
+  "penetracion_mm": 1,
+  "coef_balistico": 0.1,
+  "velocidad_salida": 270,
   "nombre": "Pistola Beretta M1934",
   "arquetipo": "pistola",
   "modo": "bala",
@@ -2259,6 +2478,9 @@
   "nacion": "italia"
  },
  "solothurn_s18": {
+  "penetracion_mm": 35,
+  "coef_balistico": 1.0,
+  "velocidad_salida": 900,
   "nombre": "Fusil antitanque Solothurn S-18/1000",
   "arquetipo": "antitanque",
   "modo": "bala",
@@ -2308,6 +2530,9 @@
   "impacto": true
  },
  "breda_37": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.5,
+  "velocidad_salida": 790,
   "nombre": "Ametralladora pesada Breda 37",
   "descripcion": "Ametralladora pesada de peines rígidos de veinte balas.",
   "arquetipo": "ametralladora",
@@ -2356,6 +2581,9 @@
   "nacion": "italia"
  },
  "breda_38_montada": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.5,
+  "velocidad_salida": 790,
   "nombre": "Ametralladora Breda 38",
   "arquetipo": "ametralladora",
   "modo": "bala",
@@ -2378,6 +2606,7 @@
   "nacion": "italia"
  },
  "canon_37": {
+  "penetracion_mm": 65,
   "nombre": "Cañón de 37 milímetros",
   "arquetipo": "canon",
   "modo": "proyectil",
@@ -2401,6 +2630,7 @@
   "base": "canon_tanque"
  },
  "canon_47": {
+  "penetracion_mm": 70,
   "nombre": "Cañón de 47 milímetros",
   "arquetipo": "canon",
   "modo": "proyectil",
@@ -2424,6 +2654,7 @@
   "base": "canon_tanque"
  },
  "canon_57": {
+  "penetracion_mm": 35,
   "nombre": "Cañón de 57 milímetros de baja velocidad",
   "arquetipo": "canon",
   "modo": "proyectil",
@@ -2447,6 +2678,7 @@
   "base": "canon_tanque"
  },
  "canon_6_libras": {
+  "penetracion_mm": 110,
   "nombre": "Cañón de 6 libras",
   "arquetipo": "canon",
   "modo": "proyectil",
@@ -2470,6 +2702,7 @@
   "base": "canon_tanque"
  },
  "canon_75": {
+  "penetracion_mm": 100,
   "nombre": "Cañón de 75 milímetros",
   "arquetipo": "canon",
   "modo": "proyectil",
@@ -2493,6 +2726,7 @@
   "base": "canon_tanque"
  },
  "canon_76": {
+  "penetracion_mm": 125,
   "nombre": "Cañón de 76 milímetros",
   "arquetipo": "canon",
   "modo": "proyectil",
@@ -2516,6 +2750,7 @@
   "base": "canon_tanque"
  },
  "canon_75_largo": {
+  "penetracion_mm": 135,
   "nombre": "Cañón largo de 75 milímetros",
   "arquetipo": "canon",
   "modo": "proyectil",
@@ -2539,6 +2774,7 @@
   "base": "canon_tanque"
  },
  "canon_85": {
+  "penetracion_mm": 130,
   "nombre": "Cañón de 85 milímetros",
   "arquetipo": "canon",
   "modo": "proyectil",
@@ -2562,6 +2798,7 @@
   "base": "canon_tanque"
  },
  "canon_88": {
+  "penetracion_mm": 160,
   "nombre": "Cañón de 88 milímetros",
   "arquetipo": "canon",
   "modo": "proyectil",
@@ -2585,6 +2822,7 @@
   "base": "canon_tanque"
  },
  "canon_90": {
+  "penetracion_mm": 160,
   "nombre": "Cañón de 90 milímetros",
   "arquetipo": "canon",
   "modo": "proyectil",
@@ -2608,6 +2846,7 @@
   "base": "canon_tanque"
  },
  "canon_122": {
+  "penetracion_mm": 175,
   "nombre": "Cañón de 122 milímetros",
   "arquetipo": "canon",
   "modo": "proyectil",
@@ -2631,6 +2870,7 @@
   "base": "canon_tanque"
  },
  "canon_20mm": {
+  "penetracion_mm": 25,
   "nombre": "Cañón automático de 20 milímetros",
   "arquetipo": "antiaereo",
   "modo": "proyectil",
@@ -2655,6 +2895,7 @@
   "base": "canon_antiaereo"
  },
  "canon_flak_88": {
+  "penetracion_mm": 160,
   "nombre": "Cañón Flak 36 de 88 milímetros",
   "arquetipo": "antiaereo",
   "modo": "proyectil",
@@ -2679,6 +2920,7 @@
   "base": "canon_antiaereo"
  },
  "cohetes_salva": {
+  "penetracion_mm": 60,
   "nombre": "Salva de cohetes",
   "arquetipo": "artilleria",
   "modo": "proyectil",
@@ -2704,6 +2946,7 @@
   "base": "obus_artilleria"
  },
  "bombas_picado": {
+  "penetracion_mm": 200,
   "nombre": "Bomba de picado",
   "arquetipo": "bomba",
   "modo": "proyectil",
@@ -2727,6 +2970,9 @@
   "base": "bombas"
  },
  "bren_montada": {
+  "penetracion_mm": 9,
+  "coef_balistico": 0.47,
+  "velocidad_salida": 744,
   "nombre": "Bren montado",
   "arquetipo": "ametralladora",
   "modo": "bala",
@@ -2749,6 +2995,7 @@
   "nacion": "reino_unido"
  },
  "lanzagranadas": {
+  "penetracion_mm": 50,
   "nombre": "Lanzagranadas",
   "descripcion": "Lanza una granada de 40 milímetros en curva a unos 150 metros: estalla al tocar algo.",
   "arquetipo": "lanzagranadas",
@@ -2810,6 +3057,9 @@
   "sonido": "trampa_colocar"
  },
  "minigun": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.4,
+  "velocidad_salida": 853,
   "nombre": "Ametralladora rotativa",
   "descripcion": "Seis cañones que giran: miles de balas por minuto con un zumbido continuo.",
   "arquetipo": "ametralladora",
@@ -2830,6 +3080,7 @@
   "caida": 0.4
  },
  "cohetes_aire": {
+  "penetracion_mm": 80,
   "nombre": "Cohetes de 70 milímetros",
   "descripcion": "Cohetes de aviación que salen en ráfaga hacia delante.",
   "arquetipo": "cohete",
@@ -2853,6 +3104,7 @@
   "sonido_explosion": "explosion_cohete"
  },
  "napalm": {
+  "penetracion_mm": 10,
   "nombre": "Bomba de napalm",
   "descripcion": "Un depósito de gasolina gelatinosa que incendia una franja de selva durante casi veinte segundos.",
   "arquetipo": "bomba",
@@ -2880,6 +3132,9 @@
   "sonido_explosion": "explosion_napalm"
  },
  "ametralladora_puerta": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.4,
+  "velocidad_salida": 853,
   "nombre": "Ametralladora de puerta",
   "arquetipo": "ametralladora",
   "modo": "bala",
@@ -2900,6 +3155,7 @@
   "descripcion": "Ametralladora colgada en la puerta de un helicóptero."
  },
  "lanzagranadas_torreta": {
+  "penetracion_mm": 15,
   "nombre": "Lanzagranadas automático",
   "descripcion": "Lanzagranadas de 40 milímetros en torreta.",
   "arquetipo": "lanzagranadas",
@@ -2923,6 +3179,7 @@
   "automatica": true
  },
  "canon_100": {
+  "penetracion_mm": 185,
   "nombre": "Cañón de 100 milímetros",
   "arquetipo": "canon",
   "modo": "proyectil",
@@ -2946,6 +3203,9 @@
   "base": "canon_tanque"
  },
  "m16a1": {
+  "penetracion_mm": 7,
+  "coef_balistico": 0.24,
+  "velocidad_salida": 990,
   "nombre": "Fusil M16A1",
   "arquetipo": "ametralladora",
   "modo": "bala",
@@ -2968,6 +3228,9 @@
   "nacion": "eeuu_vietnam"
  },
  "xm177": {
+  "penetracion_mm": 6,
+  "coef_balistico": 0.24,
+  "velocidad_salida": 900,
   "nombre": "Carabina XM177",
   "arquetipo": "subfusil",
   "modo": "bala",
@@ -2990,6 +3253,9 @@
   "nacion": "eeuu_vietnam"
  },
  "m14": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.4,
+  "velocidad_salida": 853,
   "nombre": "Fusil M14",
   "arquetipo": "fusil",
   "modo": "bala",
@@ -3011,6 +3277,9 @@
   "nacion": "eeuu_vietnam"
  },
  "m60": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.4,
+  "velocidad_salida": 853,
   "nombre": "Ametralladora M60",
   "descripcion": "«El cerdo»: ametralladora de cinta del calibre 7,62, de ritmo pausado y golpe grave.",
   "arquetipo": "ametralladora",
@@ -3034,6 +3303,9 @@
   "nacion": "eeuu_vietnam"
  },
  "m21": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.45,
+  "velocidad_salida": 853,
   "nombre": "Fusil de tirador M21",
   "arquetipo": "precision",
   "modo": "bala",
@@ -3056,6 +3328,9 @@
   "nacion": "eeuu_vietnam"
  },
  "m40": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.5,
+  "velocidad_salida": 777,
   "nombre": "Fusil de tirador M40",
   "arquetipo": "precision",
   "modo": "bala",
@@ -3078,6 +3353,9 @@
   "nacion": "eeuu_vietnam"
  },
  "m1911a1": {
+  "penetracion_mm": 2,
+  "coef_balistico": 0.16,
+  "velocidad_salida": 253,
   "nombre": "Pistola M1911A1",
   "arquetipo": "pistola",
   "modo": "bala",
@@ -3099,6 +3377,9 @@
   "nacion": "eeuu_vietnam"
  },
  "ithaca_37": {
+  "penetracion_mm": 1,
+  "coef_balistico": 0.04,
+  "velocidad_salida": 400,
   "nombre": "Escopeta Ithaca 37",
   "descripcion": "Escopeta de corredera de los exploradores en la selva.",
   "arquetipo": "escopeta",
@@ -3121,6 +3402,7 @@
   "nacion": "eeuu_vietnam"
  },
  "m79": {
+  "penetracion_mm": 15,
   "nombre": "Lanzagranadas M79",
   "descripcion": "El «Thumper»: un «bloop» hueco al disparar y la granada cae en curva.",
   "arquetipo": "lanzagranadas",
@@ -3146,6 +3428,7 @@
   "armado_min": 14
  },
  "m72_law": {
+  "penetracion_mm": 280,
   "nombre": "Lanzacohetes M72 LAW",
   "arquetipo": "antitanque",
   "modo": "proyectil",
@@ -3262,6 +3545,9 @@
   "nacion": "eeuu_vietnam"
  },
  "m1911_silenciada": {
+  "penetracion_mm": 1,
+  "coef_balistico": 0.12,
+  "velocidad_salida": 270,
   "nombre": "Pistola Hush Puppy",
   "arquetipo": "pistola",
   "modo": "bala",
@@ -3284,6 +3570,9 @@
   "nacion": "eeuu_vietnam"
  },
  "m60_puerta": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.4,
+  "velocidad_salida": 853,
   "nombre": "Ametralladora M60 de puerta",
   "arquetipo": "ametralladora",
   "modo": "bala",
@@ -3306,6 +3595,9 @@
   "nacion": "eeuu_vietnam"
  },
  "m2_50_vietnam": {
+  "penetracion_mm": 25,
+  "coef_balistico": 0.67,
+  "velocidad_salida": 887,
   "nombre": "Ametralladora M2 del calibre 50",
   "arquetipo": "ametralladora",
   "modo": "bala",
@@ -3328,6 +3620,7 @@
   "nacion": "eeuu_vietnam"
  },
  "m75_torreta": {
+  "penetracion_mm": 15,
   "nombre": "Lanzagranadas automático M129",
   "descripcion": "Lanzagranadas de 40 milímetros en la torreta del helicóptero de ataque.",
   "arquetipo": "lanzagranadas",
@@ -3353,6 +3646,9 @@
   "nacion": "eeuu_vietnam"
  },
  "m16a1_arvn": {
+  "penetracion_mm": 7,
+  "coef_balistico": 0.24,
+  "velocidad_salida": 990,
   "nombre": "Fusil M16A1",
   "arquetipo": "ametralladora",
   "modo": "bala",
@@ -3375,6 +3671,9 @@
   "nacion": "vietnam_sur"
  },
  "m2_carbine": {
+  "penetracion_mm": 4,
+  "coef_balistico": 0.17,
+  "velocidad_salida": 600,
   "nombre": "Carabina M2",
   "arquetipo": "fusil",
   "modo": "bala",
@@ -3397,6 +3696,9 @@
   "nacion": "vietnam_sur"
  },
  "garand_arvn": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.41,
+  "velocidad_salida": 853,
   "nombre": "M1 Garand",
   "arquetipo": "fusil",
   "modo": "bala",
@@ -3419,6 +3721,9 @@
   "nacion": "vietnam_sur"
  },
  "bar_arvn": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.41,
+  "velocidad_salida": 860,
   "nombre": "Fusil automático BAR",
   "descripcion": "El BAR de los pelotones survietnamitas.",
   "arquetipo": "ametralladora",
@@ -3442,6 +3747,9 @@
   "nacion": "vietnam_sur"
  },
  "thompson_arvn": {
+  "penetracion_mm": 3,
+  "coef_balistico": 0.16,
+  "velocidad_salida": 285,
   "nombre": "Subfusil Thompson",
   "arquetipo": "subfusil",
   "modo": "bala",
@@ -3464,6 +3772,9 @@
   "nacion": "vietnam_sur"
  },
  "m1911_arvn": {
+  "penetracion_mm": 2,
+  "coef_balistico": 0.16,
+  "velocidad_salida": 253,
   "nombre": "Pistola M1911A1",
   "arquetipo": "pistola",
   "modo": "bala",
@@ -3485,6 +3796,9 @@
   "nacion": "vietnam_sur"
  },
  "springfield_arvn": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.41,
+  "velocidad_salida": 853,
   "nombre": "Springfield M1903A4",
   "arquetipo": "precision",
   "modo": "bala",
@@ -3507,6 +3821,7 @@
   "nacion": "vietnam_sur"
  },
  "m79_arvn": {
+  "penetracion_mm": 15,
   "nombre": "Lanzagranadas M79",
   "descripcion": "El «Thumper» de los survietnamitas.",
   "arquetipo": "lanzagranadas",
@@ -3532,6 +3847,7 @@
   "armado_min": 14
  },
  "m72_arvn": {
+  "penetracion_mm": 280,
   "nombre": "Lanzacohetes M72 LAW",
   "arquetipo": "antitanque",
   "modo": "proyectil",
@@ -3601,6 +3917,9 @@
   "nacion": "vietnam_sur"
  },
  "m60_arvn_puerta": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.4,
+  "velocidad_salida": 853,
   "nombre": "Ametralladora M60 de puerta",
   "arquetipo": "ametralladora",
   "modo": "bala",
@@ -3623,6 +3942,9 @@
   "nacion": "vietnam_sur"
  },
  "ak47": {
+  "penetracion_mm": 7,
+  "coef_balistico": 0.3,
+  "velocidad_salida": 715,
   "nombre": "Fusil de asalto AK-47",
   "arquetipo": "ametralladora",
   "modo": "bala",
@@ -3645,6 +3967,9 @@
   "nacion": "vietnam_norte"
  },
  "sks": {
+  "penetracion_mm": 7,
+  "coef_balistico": 0.3,
+  "velocidad_salida": 735,
   "nombre": "Carabina SKS",
   "arquetipo": "fusil",
   "modo": "bala",
@@ -3666,6 +3991,9 @@
   "nacion": "vietnam_norte"
  },
  "k50m": {
+  "penetracion_mm": 4,
+  "coef_balistico": 0.13,
+  "velocidad_salida": 500,
   "nombre": "Subfusil K-50M",
   "arquetipo": "subfusil",
   "modo": "bala",
@@ -3688,6 +4016,9 @@
   "nacion": "vietnam_norte"
  },
  "rpd": {
+  "penetracion_mm": 7,
+  "coef_balistico": 0.3,
+  "velocidad_salida": 735,
   "nombre": "Ametralladora ligera RPD",
   "descripcion": "Ametralladora de tambor de cien balas, ligera y temible en las emboscadas.",
   "arquetipo": "ametralladora",
@@ -3711,6 +4042,9 @@
   "nacion": "vietnam_norte"
  },
  "mosin_pu_vn": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.37,
+  "velocidad_salida": 865,
   "nombre": "Mosin-Nagant con visor PU",
   "arquetipo": "precision",
   "modo": "bala",
@@ -3733,6 +4067,9 @@
   "nacion": "vietnam_norte"
  },
  "tt33_vn": {
+  "penetracion_mm": 3,
+  "coef_balistico": 0.13,
+  "velocidad_salida": 420,
   "nombre": "Pistola Tipo 54",
   "arquetipo": "pistola",
   "modo": "bala",
@@ -3754,6 +4091,7 @@
   "nacion": "vietnam_norte"
  },
  "rpg7": {
+  "penetracion_mm": 260,
   "nombre": "Lanzagranadas RPG-7",
   "arquetipo": "antitanque",
   "modo": "proyectil",
@@ -3778,6 +4116,7 @@
   "nacion": "vietnam_norte"
  },
  "rpg2": {
+  "penetracion_mm": 150,
   "nombre": "Lanzagranadas B40 (RPG-2)",
   "arquetipo": "antitanque",
   "modo": "proyectil",
@@ -3872,6 +4211,9 @@
   "nacion": "vietnam_norte"
  },
  "dshk": {
+  "penetracion_mm": 22,
+  "coef_balistico": 0.7,
+  "velocidad_salida": 850,
   "nombre": "Ametralladora DShK de 12,7 milímetros",
   "arquetipo": "ametralladora",
   "modo": "bala",
@@ -3894,6 +4236,9 @@
   "nacion": "vietnam_norte"
  },
  "makarov_silenciada": {
+  "penetracion_mm": 1,
+  "coef_balistico": 0.11,
+  "velocidad_salida": 290,
   "nombre": "Pistola Makarov con silenciador",
   "arquetipo": "pistola",
   "modo": "bala",
@@ -3916,6 +4261,9 @@
   "nacion": "vietnam_norte"
  },
  "tipo56": {
+  "penetracion_mm": 7,
+  "coef_balistico": 0.3,
+  "velocidad_salida": 715,
   "nombre": "Fusil de asalto Tipo 56",
   "arquetipo": "ametralladora",
   "modo": "bala",
@@ -3938,6 +4286,9 @@
   "nacion": "viet_cong"
  },
  "sks_vc": {
+  "penetracion_mm": 7,
+  "coef_balistico": 0.3,
+  "velocidad_salida": 735,
   "nombre": "Carabina SKS",
   "arquetipo": "fusil",
   "modo": "bala",
@@ -3959,6 +4310,9 @@
   "nacion": "viet_cong"
  },
  "mosin_m44": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.37,
+  "velocidad_salida": 820,
   "nombre": "Carabina Mosin-Nagant M44",
   "arquetipo": "fusil",
   "modo": "bala",
@@ -3980,6 +4334,9 @@
   "nacion": "viet_cong"
  },
  "mat49": {
+  "penetracion_mm": 3,
+  "coef_balistico": 0.15,
+  "velocidad_salida": 390,
   "nombre": "Subfusil MAT-49",
   "arquetipo": "subfusil",
   "modo": "bala",
@@ -4002,6 +4359,9 @@
   "nacion": "viet_cong"
  },
  "rpd_vc": {
+  "penetracion_mm": 7,
+  "coef_balistico": 0.3,
+  "velocidad_salida": 735,
   "nombre": "Ametralladora ligera RPD",
   "descripcion": "La ametralladora de tambor de las emboscadas.",
   "arquetipo": "ametralladora",
@@ -4025,6 +4385,9 @@
   "nacion": "viet_cong"
  },
  "mosin_pu_vc": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.37,
+  "velocidad_salida": 865,
   "nombre": "Mosin-Nagant con visor",
   "arquetipo": "precision",
   "modo": "bala",
@@ -4047,6 +4410,9 @@
   "nacion": "viet_cong"
  },
  "tt33_vc": {
+  "penetracion_mm": 3,
+  "coef_balistico": 0.13,
+  "velocidad_salida": 420,
   "nombre": "Pistola Tipo 54",
   "arquetipo": "pistola",
   "modo": "bala",
@@ -4068,6 +4434,7 @@
   "nacion": "viet_cong"
  },
  "rpg2_vc": {
+  "penetracion_mm": 150,
   "nombre": "Lanzagranadas B40 (RPG-2)",
   "arquetipo": "antitanque",
   "modo": "proyectil",
@@ -4183,6 +4550,9 @@
   "nacion": "viet_cong"
  },
  "dshk_vc": {
+  "penetracion_mm": 22,
+  "coef_balistico": 0.7,
+  "velocidad_salida": 850,
   "nombre": "Ametralladora DShK",
   "arquetipo": "ametralladora",
   "modo": "bala",
@@ -4205,6 +4575,9 @@
   "nacion": "viet_cong"
  },
  "mas36": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.46,
+  "velocidad_salida": 823,
   "nombre": "Fusil MAS-36",
   "arquetipo": "fusil",
   "modo": "bala",
@@ -4226,6 +4599,9 @@
   "nacion": "francia_indochina"
  },
  "mat49_fr": {
+  "penetracion_mm": 3,
+  "coef_balistico": 0.15,
+  "velocidad_salida": 390,
   "nombre": "Subfusil MAT-49",
   "arquetipo": "subfusil",
   "modo": "bala",
@@ -4248,6 +4624,9 @@
   "nacion": "francia_indochina"
  },
  "fm_24_29": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.46,
+  "velocidad_salida": 820,
   "nombre": "Fusil ametrallador FM 24/29",
   "arquetipo": "ametralladora",
   "modo": "bala",
@@ -4270,6 +4649,9 @@
   "nacion": "francia_indochina"
  },
  "mas36_lg": {
+  "penetracion_mm": 4,
+  "coef_balistico": 0.17,
+  "velocidad_salida": 600,
   "nombre": "Carabina M1 (ayuda estadounidense)",
   "arquetipo": "fusil",
   "modo": "bala",
@@ -4291,6 +4673,9 @@
   "nacion": "francia_indochina"
  },
  "mas36_tirador": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.46,
+  "velocidad_salida": 823,
   "nombre": "MAS-36 con visor",
   "arquetipo": "precision",
   "modo": "bala",
@@ -4313,6 +4698,9 @@
   "nacion": "francia_indochina"
  },
  "mac50": {
+  "penetracion_mm": 3,
+  "coef_balistico": 0.15,
+  "velocidad_salida": 350,
   "nombre": "Pistola MAC 50",
   "arquetipo": "pistola",
   "modo": "bala",
@@ -4334,6 +4722,7 @@
   "nacion": "francia_indochina"
  },
  "bazooka_fr": {
+  "penetracion_mm": 270,
   "nombre": "Bazuca M20",
   "arquetipo": "antitanque",
   "modo": "proyectil",
@@ -4381,6 +4770,9 @@
   "alcance_lanzamiento": 30
  },
  "browning_fr": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.41,
+  "velocidad_salida": 853,
   "nombre": "Ametralladora Browning M1919",
   "descripcion": "Ametralladora de cinta de la ayuda estadounidense.",
   "arquetipo": "ametralladora",
@@ -4429,6 +4821,9 @@
   "nacion": "francia_indochina"
  },
  "browning_50_fr": {
+  "penetracion_mm": 25,
+  "coef_balistico": 0.67,
+  "velocidad_salida": 887,
   "nombre": "Ametralladora Browning del calibre 50",
   "arquetipo": "ametralladora",
   "modo": "bala",
@@ -4451,6 +4846,9 @@
   "nacion": "francia_indochina"
  },
  "l1a1_slr": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.4,
+  "velocidad_salida": 823,
   "nombre": "Fusil L1A1 SLR",
   "arquetipo": "fusil",
   "modo": "bala",
@@ -4472,6 +4870,9 @@
   "nacion": "australia_vietnam"
  },
  "owen": {
+  "penetracion_mm": 3,
+  "coef_balistico": 0.15,
+  "velocidad_salida": 380,
   "nombre": "Subfusil Owen",
   "arquetipo": "subfusil",
   "modo": "bala",
@@ -4494,6 +4895,9 @@
   "nacion": "australia_vietnam"
  },
  "m16_aus": {
+  "penetracion_mm": 7,
+  "coef_balistico": 0.24,
+  "velocidad_salida": 990,
   "nombre": "Fusil M16A1",
   "arquetipo": "ametralladora",
   "modo": "bala",
@@ -4516,6 +4920,9 @@
   "nacion": "australia_vietnam"
  },
  "m60_aus": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.4,
+  "velocidad_salida": 853,
   "nombre": "Ametralladora M60",
   "descripcion": "La M60 de la sección australiana.",
   "arquetipo": "ametralladora",
@@ -4539,6 +4946,9 @@
   "nacion": "australia_vietnam"
  },
  "l42_aus": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.45,
+  "velocidad_salida": 838,
   "nombre": "Fusil de tirador L42A1",
   "arquetipo": "precision",
   "modo": "bala",
@@ -4561,6 +4971,9 @@
   "nacion": "australia_vietnam"
  },
  "browning_hp": {
+  "penetracion_mm": 3,
+  "coef_balistico": 0.15,
+  "velocidad_salida": 350,
   "nombre": "Pistola Browning Hi-Power",
   "arquetipo": "pistola",
   "modo": "bala",
@@ -4582,6 +4995,7 @@
   "nacion": "australia_vietnam"
  },
  "m79_aus": {
+  "penetracion_mm": 15,
   "nombre": "Lanzagranadas M79",
   "descripcion": "El M79 de la sección.",
   "arquetipo": "lanzagranadas",
@@ -4607,6 +5021,7 @@
   "armado_min": 14
  },
  "m72_aus": {
+  "penetracion_mm": 280,
   "nombre": "Lanzacohetes M72 LAW",
   "arquetipo": "antitanque",
   "modo": "proyectil",
@@ -4701,6 +5116,9 @@
   "nacion": "australia_vietnam"
  },
  "m60_aus_puerta": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.4,
+  "velocidad_salida": 853,
   "nombre": "Ametralladora M60 de puerta",
   "arquetipo": "ametralladora",
   "modo": "bala",
@@ -4723,6 +5141,9 @@
   "nacion": "australia_vietnam"
  },
  "kb_wz29": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.55,
+  "velocidad_salida": 845,
   "nombre": "Karabinek wz. 29",
   "arquetipo": "fusil",
   "modo": "bala",
@@ -4744,6 +5165,9 @@
   "nacion": "polonia_1939"
  },
  "kbk_wz98": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.55,
+  "velocidad_salida": 820,
   "nombre": "Karabinek wz. 98",
   "arquetipo": "fusil",
   "modo": "bala",
@@ -4765,6 +5189,9 @@
   "nacion": "polonia_1939"
  },
  "mors_wz39": {
+  "penetracion_mm": 3,
+  "coef_balistico": 0.15,
+  "velocidad_salida": 400,
   "nombre": "Subfusil Mors wz. 39",
   "arquetipo": "subfusil",
   "modo": "bala",
@@ -4787,6 +5214,9 @@
   "nacion": "polonia_1939"
  },
  "rkm_wz28": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.55,
+  "velocidad_salida": 853,
   "nombre": "Fusil ametrallador rkm wz. 28",
   "arquetipo": "ametralladora",
   "modo": "bala",
@@ -4809,6 +5239,9 @@
   "nacion": "polonia_1939"
  },
  "kb_wz29_tirador": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.55,
+  "velocidad_salida": 845,
   "nombre": "Karabinek wz. 29 de tirador selecto",
   "arquetipo": "precision",
   "modo": "bala",
@@ -4830,6 +5263,9 @@
   "nacion": "polonia_1939"
  },
  "vis_wz35": {
+  "penetracion_mm": 3,
+  "coef_balistico": 0.15,
+  "velocidad_salida": 350,
   "nombre": "Pistola Vis wz. 35",
   "arquetipo": "pistola",
   "modo": "bala",
@@ -4851,6 +5287,9 @@
   "nacion": "polonia_1939"
  },
  "ur_wz35": {
+  "penetracion_mm": 33,
+  "coef_balistico": 0.55,
+  "velocidad_salida": 1275,
   "nombre": "Fusil antitanque wz. 35 «Ur»",
   "arquetipo": "antitanque",
   "modo": "bala",
@@ -4899,6 +5338,9 @@
   "alcance_lanzamiento": 35
  },
  "ckm_wz30": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.55,
+  "velocidad_salida": 845,
   "nombre": "Ametralladora ckm wz. 30",
   "descripcion": "La Browning polaca: ametralladora pesada refrigerada por agua, de cinta larga y unas 600 balas por minuto, con un traqueteo grave y regular.",
   "arquetipo": "ametralladora",
@@ -4947,6 +5389,9 @@
   "nacion": "polonia_1939"
  },
  "ckm_wz30_montada": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.55,
+  "velocidad_salida": 845,
   "nombre": "Ametralladora ckm wz. 30 de carro",
   "arquetipo": "ametralladora",
   "modo": "bala",
@@ -4969,6 +5414,9 @@
   "nacion": "polonia_1939"
  },
  "hotchkiss_wz25": {
+  "penetracion_mm": 9,
+  "coef_balistico": 0.5,
+  "velocidad_salida": 750,
   "nombre": "Ametralladora Hotchkiss wz. 25",
   "arquetipo": "ametralladora",
   "modo": "bala",
@@ -4991,6 +5439,9 @@
   "nacion": "polonia_1939"
  },
  "fusil_boys": {
+  "penetracion_mm": 23,
+  "coef_balistico": 0.55,
+  "velocidad_salida": 990,
   "nombre": "Fusil antitanque Boys",
   "arquetipo": "antitanque",
   "modo": "bala",
@@ -5016,6 +5467,9 @@
   "nacion": "polonia_oeste"
  },
  "mosin_m44_pl": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.37,
+  "velocidad_salida": 820,
   "nombre": "Carabina Mosin-Nagant M44",
   "arquetipo": "fusil",
   "modo": "bala",
@@ -5037,6 +5491,9 @@
   "nacion": "polonia_este"
  },
  "mp38": {
+  "penetracion_mm": 3,
+  "coef_balistico": 0.15,
+  "velocidad_salida": 400,
   "nombre": "Subfusil MP 38",
   "arquetipo": "subfusil",
   "modo": "bala",
@@ -5059,6 +5516,9 @@
   "nacion": "alemania_1939"
  },
  "mg34_ligera": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.55,
+  "velocidad_salida": 755,
   "nombre": "Ametralladora MG 34 con bípode",
   "arquetipo": "ametralladora",
   "modo": "bala",
@@ -5082,6 +5542,9 @@
   "nacion": "alemania_1939"
  },
  "mg34_apoyo": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.55,
+  "velocidad_salida": 755,
   "nombre": "Ametralladora MG 34 sobre trípode",
   "descripcion": "La MG 34 en su trípode con alza óptica: fuego preciso y continuo a mucha distancia.",
   "arquetipo": "ametralladora",
@@ -5105,6 +5568,9 @@
   "nacion": "alemania_1939"
  },
  "pzb39": {
+  "penetracion_mm": 30,
+  "coef_balistico": 0.65,
+  "velocidad_salida": 1210,
   "nombre": "Fusil antitanque Panzerbüchse 39",
   "arquetipo": "antitanque",
   "modo": "bala",
@@ -5150,5 +5616,662 @@
   "sonido_recarga": "recarga_lanzallamas",
   "base": "lanzallamas",
   "nacion": "alemania_1939"
+ },
+ "tipo24_zhongzheng": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.55,
+  "velocidad_salida": 760,
+  "nombre": "Fusil Tipo 24 «Zhongzheng»",
+  "arquetipo": "fusil",
+  "modo": "bala",
+  "daño": 55,
+  "alcance": 260,
+  "cadencia": 0.9,
+  "cargador": 5,
+  "reserva": 40,
+  "recarga": 3.2,
+  "dispersion": 0.6,
+  "daño_vehiculo": 8,
+  "blindaje_1": 0.1,
+  "blindaje_2": 0.0,
+  "sonido": "disparo_kar98k",
+  "sonido_recarga": "recarga_cerrojo",
+  "caida": 0.6,
+  "descripcion": "El Mauser chino de cinco balas y 7,92 milímetros, copia del modelo estándar alemán, fabricado desde 1935 en Gongxian y Hanyang. Lo llamaban «Zhongzheng», por Chiang Kai-shek. Estampido seco y cerrojo suave, como el Mauser alemán.",
+  "base": "fusil",
+  "nacion": "china"
+ },
+ "hanyang_88": {
+  "penetracion_mm": 8,
+  "coef_balistico": 0.35,
+  "velocidad_salida": 620,
+  "nombre": "Fusil Hanyang 88",
+  "arquetipo": "fusil",
+  "modo": "bala",
+  "daño": 52,
+  "alcance": 260,
+  "cadencia": 0.9,
+  "cargador": 5,
+  "reserva": 40,
+  "recarga": 3.6,
+  "dispersion": 0.75,
+  "daño_vehiculo": 8,
+  "blindaje_1": 0.1,
+  "blindaje_2": 0.0,
+  "sonido": "disparo_kar98k",
+  "sonido_recarga": "recarga_cerrojo",
+  "caida": 0.6,
+  "descripcion": "El «Hanyang zao», copia china del fusil alemán de 1888: largo, viejo y con el mismo cartucho de 7,92. Fue el fusil más común del ejército chino en toda la guerra, cerca de un millón.",
+  "base": "fusil",
+  "nacion": "china"
+ },
+ "c96_rafaga": {
+  "penetracion_mm": 3,
+  "coef_balistico": 0.14,
+  "velocidad_salida": 425,
+  "nombre": "Mauser C96 a ráfagas con culatín",
+  "arquetipo": "subfusil",
+  "modo": "bala",
+  "daño": 15,
+  "alcance": 70,
+  "cadencia": 14,
+  "cargador": 20,
+  "reserva": 120,
+  "recarga": 2.4,
+  "dispersion": 3.2,
+  "daño_vehiculo": 3,
+  "blindaje_1": 0.1,
+  "blindaje_2": 0.0,
+  "sonido": "disparo_ppsh",
+  "sonido_recarga": "recarga_pistola",
+  "automatica": true,
+  "caida": 0.5,
+  "descripcion": "El «cañón de caja»: una pistola Mauser de 7,63 milímetros cuya funda de madera se encaja como culata. Las versiones de tiro a ráfagas, compradas a Alemania y España, vacían el cargador de veinte en un suspiro, a unas novecientas balas por minuto: un chasquido agudo y rapidísimo.",
+  "base": "subfusil",
+  "nacion": "china"
+ },
+ "thompson_shanxi": {
+  "penetracion_mm": 3,
+  "coef_balistico": 0.16,
+  "velocidad_salida": 285,
+  "nombre": "Subfusil Thompson de Shanxi",
+  "arquetipo": "subfusil",
+  "modo": "bala",
+  "daño": 21,
+  "alcance": 85,
+  "cadencia": 11,
+  "cargador": 30,
+  "reserva": 180,
+  "recarga": 2.6,
+  "dispersion": 2.8,
+  "daño_vehiculo": 3,
+  "blindaje_1": 0.1,
+  "blindaje_2": 0.0,
+  "sonido": "disparo_thompson",
+  "sonido_recarga": "recarga_subfusil",
+  "automatica": true,
+  "caida": 0.5,
+  "descripcion": "La Thompson del calibre 45 que copiaba el arsenal de Taiyuan, en Shanxi, además de las importadas: el mismo ritmo grave.",
+  "base": "subfusil",
+  "nacion": "china"
+ },
+ "zb26": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.55,
+  "velocidad_salida": 762,
+  "nombre": "Ametralladora ligera ZB-26",
+  "arquetipo": "ametralladora",
+  "modo": "bala",
+  "daño": 28,
+  "alcance": 220,
+  "cadencia": 8.3,
+  "cargador": 20,
+  "reserva": 200,
+  "recarga": 3.0,
+  "dispersion": 1.5,
+  "daño_vehiculo": 4,
+  "blindaje_1": 0.1,
+  "blindaje_2": 0.0,
+  "sonido": "disparo_bren",
+  "sonido_recarga": "recarga_ametralladora",
+  "automatica": true,
+  "caida": 0.5,
+  "descripcion": "La «checa»: ametralladora ligera de 7,92 milímetros con cargador de veinte por arriba y unas 500 balas por minuto. China compró más de treinta mil y la copió en sus arsenales. El Bren británico deriva de ella, y suena igual.",
+  "base": "ametralladora",
+  "nacion": "china"
+ },
+ "tipo24_tirador": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.55,
+  "velocidad_salida": 760,
+  "nombre": "Fusil Tipo 24 de tirador escogido",
+  "arquetipo": "precision",
+  "modo": "bala",
+  "daño": 80,
+  "alcance": 380,
+  "cadencia": 0.7,
+  "cargador": 5,
+  "reserva": 30,
+  "recarga": 3.6,
+  "dispersion": 0.25,
+  "daño_vehiculo": 10,
+  "blindaje_1": 0.1,
+  "blindaje_2": 0.0,
+  "sonido": "disparo_kar98k",
+  "sonido_recarga": "recarga_cerrojo",
+  "caida": 0.7,
+  "descripcion": "El ejército chino no tenía fusiles de tirador con visor de dotación: el mejor tirador de la compañía llevaba un Tipo 24 escogido por lo bien que agrupaba, sin mira.",
+  "base": "precision",
+  "nacion": "china"
+ },
+ "c96_pistola": {
+  "penetracion_mm": 3,
+  "coef_balistico": 0.14,
+  "velocidad_salida": 425,
+  "nombre": "Pistola Mauser C96",
+  "arquetipo": "pistola",
+  "modo": "bala",
+  "daño": 26,
+  "alcance": 60,
+  "cadencia": 3.5,
+  "cargador": 10,
+  "reserva": 40,
+  "recarga": 1.8,
+  "dispersion": 1.6,
+  "daño_vehiculo": 2,
+  "blindaje_1": 0.0,
+  "blindaje_2": 0.0,
+  "sonido": "disparo_luger",
+  "sonido_recarga": "recarga_pistola",
+  "caida": 0.4,
+  "descripcion": "El «cañón de caja» como pistola: diez balas de 7,63 milímetros cargadas con peine. Fue la pistola más común de China, la de oficiales, escoltas y mensajeros.",
+  "base": "pistola",
+  "nacion": "china"
+ },
+ "manojo_granadas": {
+  "penetracion_mm": 200,
+  "nombre": "Manojo de granadas",
+  "arquetipo": "antitanque",
+  "modo": "proyectil",
+  "daño": 110,
+  "radio": 5,
+  "alcance": 22,
+  "cadencia": 0.4,
+  "cargador": 1,
+  "reserva": 2,
+  "recarga": 2.8,
+  "dispersion": 1.4,
+  "velocidad": 13,
+  "gravedad": 1.0,
+  "daño_vehiculo": 330,
+  "blindaje_1": 1.0,
+  "blindaje_2": 0.6,
+  "sonido": "granada_lanzar",
+  "sonido_recarga": "recarga_lanzacohetes",
+  "sonido_explosion": "explosion_carga",
+  "descripcion": "Cinco o seis cabezas de granada atadas alrededor de una con mango. Era casi la única arma antitanque de la infantería china: hay que acercarse a muy pocos metros del carro, lanzarlo a las orugas y echarse al suelo.",
+  "base": "antitanque",
+  "nacion": "china"
+ },
+ "shouliudan": {
+  "nombre": "Granada de mango china",
+  "arquetipo": "granada",
+  "modo": "lanzar",
+  "daño": 120,
+  "radio": 7,
+  "alcance": 35,
+  "cadencia": 0.8,
+  "cargador": 1,
+  "reserva": 3,
+  "recarga": 0.6,
+  "mecha": 4.5,
+  "velocidad": 20,
+  "daño_vehiculo": 90,
+  "blindaje_1": 0.6,
+  "blindaje_2": 0.25,
+  "sonido": "granada_lanzar",
+  "sonido_explosion": "explosion_granada",
+  "descripcion": "La granada de mango de madera, copia local de la alemana: los arsenales y talleres chinos hacían cientos de miles al mes. Se tira el cordón del mango y se lanza lejos.",
+  "base": "granada",
+  "nacion": "china",
+  "alcance_lanzamiento": 40
+ },
+ "maxim_tipo24": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.55,
+  "velocidad_salida": 760,
+  "nombre": "Ametralladora Tipo 24",
+  "refrigeracion": "agua",
+  "descripcion": "La Maxim china, copia de la alemana de 1908: refrigerada por agua, de cinta y con un traqueteo grave y regular. Cuatro de ellas defendían el almacén Sihang.",
+  "arquetipo": "ametralladora",
+  "modo": "bala",
+  "daño": 26,
+  "alcance": 260,
+  "cadencia": 9.5,
+  "cargador": 100,
+  "reserva": 300,
+  "recarga": 6.0,
+  "dispersion": 3.2,
+  "daño_vehiculo": 6,
+  "blindaje_1": 0.15,
+  "blindaje_2": 0.0,
+  "automatica": true,
+  "sonido": "disparo_maxim",
+  "sonido_recarga": "recarga_cinta",
+  "caida": 0.5,
+  "emplazada": true,
+  "base": "ametralladora_apoyo",
+  "nacion": "china"
+ },
+ "mortero_82_cn": {
+  "nombre": "Mortero chino de 82 milímetros",
+  "descripcion": "El mortero de batallón de fabricación china, de tipo Brandt: el proyectil sale con un golpe hueco y cae en parábola.",
+  "arquetipo": "mortero",
+  "modo": "mortero",
+  "daño": 170,
+  "radio": 9,
+  "alcance": 360,
+  "alcance_min": 40,
+  "cadencia": 0.4,
+  "cargador": 1,
+  "reserva": 12,
+  "recarga": 2.0,
+  "dispersion": 6,
+  "velocidad": 0,
+  "gravedad": 1.0,
+  "daño_vehiculo": 220,
+  "blindaje_1": 0.7,
+  "blindaje_2": 0.25,
+  "sonido": "disparo_mortero",
+  "sonido_recarga": "recarga_mortero",
+  "sonido_explosion": "explosion_mortero",
+  "base": "mortero",
+  "nacion": "china"
+ },
+ "m1917_enfield_cn": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.41,
+  "velocidad_salida": 853,
+  "nombre": "Fusil M1917 Enfield",
+  "arquetipo": "fusil",
+  "modo": "bala",
+  "daño": 57,
+  "alcance": 260,
+  "cadencia": 0.9,
+  "cargador": 5,
+  "reserva": 40,
+  "recarga": 3.2,
+  "dispersion": 0.6,
+  "daño_vehiculo": 8,
+  "blindaje_1": 0.1,
+  "blindaje_2": 0.0,
+  "sonido": "disparo_springfield",
+  "sonido_recarga": "recarga_cerrojo",
+  "caida": 0.6,
+  "descripcion": "El fusil de cerrojo estadounidense del calibre 30-06, de cinco balas, el más común en la Fuerza X; a algunos les recortaban la culata porque era largo para soldados de poca estatura.",
+  "base": "fusil",
+  "nacion": "china_x"
+ },
+ "m1917_tirador_cn": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.41,
+  "velocidad_salida": 853,
+  "nombre": "Fusil M1917 Enfield de tirador escogido",
+  "arquetipo": "precision",
+  "modo": "bala",
+  "daño": 85,
+  "alcance": 400,
+  "cadencia": 0.7,
+  "cargador": 5,
+  "reserva": 30,
+  "recarga": 3.6,
+  "dispersion": 0.22,
+  "daño_vehiculo": 10,
+  "blindaje_1": 0.1,
+  "blindaje_2": 0.0,
+  "sonido": "disparo_springfield",
+  "sonido_recarga": "recarga_cerrojo",
+  "caida": 0.7,
+  "descripcion": "Un M1917 escogido, sin visor: los tiradores de la Fuerza X cazaban a los tiradores japoneses escondidos en los árboles.",
+  "base": "precision",
+  "nacion": "china_x"
+ },
+ "arisaka_38": {
+  "penetracion_mm": 9,
+  "coef_balistico": 0.48,
+  "velocidad_salida": 730,
+  "nombre": "Arisaka Tipo 38",
+  "arquetipo": "fusil",
+  "modo": "bala",
+  "daño": 50,
+  "alcance": 260,
+  "cadencia": 0.9,
+  "cargador": 5,
+  "reserva": 40,
+  "recarga": 3.2,
+  "dispersion": 0.55,
+  "daño_vehiculo": 8,
+  "blindaje_1": 0.1,
+  "blindaje_2": 0.0,
+  "sonido": "disparo_arisaka",
+  "sonido_recarga": "recarga_cerrojo",
+  "caida": 0.6,
+  "descripcion": "El fusil japonés de 1905, largo y de calibre 6,5: retroceso suave, poco fogonazo y una bala menos potente que la del Tipo 99, que lo sustituiría después.",
+  "base": "fusil",
+  "nacion": "japon_1937"
+ },
+ "bergmann_snlf": {
+  "penetracion_mm": 3,
+  "coef_balistico": 0.15,
+  "velocidad_salida": 400,
+  "nombre": "Subfusil Bergmann de la infantería de marina",
+  "arquetipo": "subfusil",
+  "modo": "bala",
+  "daño": 18,
+  "alcance": 90,
+  "cadencia": 9,
+  "cargador": 30,
+  "reserva": 192,
+  "recarga": 2.6,
+  "dispersion": 2.2,
+  "daño_vehiculo": 3,
+  "blindaje_1": 0.1,
+  "blindaje_2": 0.0,
+  "sonido": "disparo_mp40",
+  "sonido_recarga": "recarga_subfusil",
+  "automatica": true,
+  "caida": 0.5,
+  "descripcion": "Subfusiles Bergmann comprados en Suiza: los llevaba la infantería de marina de desembarco en las calles de Shanghái. En el ejército de tierra casi no había subfusiles.",
+  "base": "subfusil",
+  "nacion": "japon_1937"
+ },
+ "type_11_lmg": {
+  "penetracion_mm": 9,
+  "coef_balistico": 0.48,
+  "velocidad_salida": 715,
+  "nombre": "Ametralladora ligera Tipo 11",
+  "arquetipo": "ametralladora",
+  "modo": "bala",
+  "daño": 25,
+  "alcance": 220,
+  "cadencia": 8.3,
+  "cargador": 30,
+  "reserva": 180,
+  "recarga": 3.0,
+  "dispersion": 1.6,
+  "daño_vehiculo": 4,
+  "blindaje_1": 0.1,
+  "blindaje_2": 0.0,
+  "sonido": "disparo_type99",
+  "sonido_recarga": "recarga_ametralladora",
+  "automatica": true,
+  "caida": 0.5,
+  "descripcion": "La ametralladora ligera japonesa de 1922, de 6,5 milímetros: se carga por una tolva con peines de fusil, seis de cinco balas. Ritmo de unas 500 por minuto; se encasquillaba con el polvo.",
+  "base": "ametralladora",
+  "nacion": "japon_1937"
+ },
+ "type_96_lmg": {
+  "penetracion_mm": 9,
+  "coef_balistico": 0.48,
+  "velocidad_salida": 715,
+  "nombre": "Ametralladora ligera Tipo 96",
+  "arquetipo": "ametralladora",
+  "modo": "bala",
+  "daño": 25,
+  "alcance": 220,
+  "cadencia": 9,
+  "cargador": 30,
+  "reserva": 180,
+  "recarga": 3.0,
+  "dispersion": 1.4,
+  "daño_vehiculo": 4,
+  "blindaje_1": 0.1,
+  "blindaje_2": 0.0,
+  "sonido": "disparo_type99",
+  "sonido_recarga": "recarga_ametralladora",
+  "automatica": true,
+  "caida": 0.5,
+  "descripcion": "La sucesora de la Tipo 11, de 1936, con cargador curvo de treinta por arriba, como la ZB-26 china. Suena como la Tipo 99, de la misma familia.",
+  "base": "ametralladora",
+  "nacion": "japon_1937"
+ },
+ "manojo_type91": {
+  "penetracion_mm": 200,
+  "nombre": "Manojo de granadas Tipo 91",
+  "arquetipo": "antitanque",
+  "modo": "proyectil",
+  "daño": 110,
+  "radio": 5,
+  "alcance": 22,
+  "cadencia": 0.4,
+  "cargador": 1,
+  "reserva": 2,
+  "recarga": 2.8,
+  "dispersion": 1.4,
+  "velocidad": 13,
+  "gravedad": 1.0,
+  "daño_vehiculo": 330,
+  "blindaje_1": 1.0,
+  "blindaje_2": 0.6,
+  "sonido": "granada_lanzar",
+  "sonido_recarga": "recarga_lanzacohetes",
+  "sonido_explosion": "explosion_carga",
+  "descripcion": "En 1937 la infantería japonesa no tenía arma antitanque propia: el fusil Tipo 97 no llegó a China hasta 1940. Contra los carros chinos se improvisaba atando granadas Tipo 91 para lanzarlas a las orugas.",
+  "base": "antitanque",
+  "nacion": "japon_1937"
+ },
+ "type_91_granada": {
+  "nombre": "Granada Tipo 91",
+  "arquetipo": "granada",
+  "modo": "lanzar",
+  "daño": 120,
+  "radio": 7,
+  "alcance": 35,
+  "cadencia": 0.8,
+  "cargador": 1,
+  "reserva": 3,
+  "recarga": 0.6,
+  "mecha": 6.0,
+  "velocidad": 17,
+  "daño_vehiculo": 90,
+  "blindaje_1": 0.6,
+  "blindaje_2": 0.25,
+  "sonido": "granada_lanzar",
+  "sonido_explosion": "explosion_granada",
+  "descripcion": "La granada japonesa de 1931: se golpea el percutor contra el casco y tarda en estallar, de siete a ocho segundos, así que a veces el enemigo puede devolverla. También se disparaba con el lanzagranadas Tipo 89.",
+  "base": "granada",
+  "nacion": "japon_1937",
+  "alcance_lanzamiento": 30
+ },
+ "type_93_lanzallamas": {
+  "nombre": "Lanzallamas Tipo 93",
+  "descripcion": "El lanzallamas de mochila japonés de 1933, de tres depósitos, que se usó contra los búnkeres y las casas de piedra en China.",
+  "arquetipo": "lanzallamas",
+  "modo": "llama",
+  "daño": 9,
+  "alcance": 25,
+  "cono": 9,
+  "cadencia": 10,
+  "cargador": 80,
+  "reserva": 80,
+  "recarga": 5.0,
+  "dispersion": 0,
+  "daño_vehiculo": 3,
+  "blindaje_1": 0.3,
+  "blindaje_2": 0.05,
+  "automatica": true,
+  "sonido": "lanzallamas",
+  "sonido_recarga": "recarga_lanzallamas",
+  "base": "lanzallamas",
+  "nacion": "japon_1937"
+ },
+ "type_91_montada": {
+  "penetracion_mm": 9,
+  "coef_balistico": 0.48,
+  "velocidad_salida": 760,
+  "nombre": "Ametralladora de carro Tipo 91",
+  "arquetipo": "ametralladora",
+  "modo": "bala",
+  "daño": 22,
+  "alcance": 220,
+  "cadencia": 8,
+  "cargador": 100,
+  "reserva": 600,
+  "recarga": 4.0,
+  "dispersion": 1.6,
+  "daño_vehiculo": 9,
+  "blindaje_1": 0.15,
+  "blindaje_2": 0.02,
+  "sonido": "disparo_type92",
+  "sonido_recarga": "recarga_cinta",
+  "automatica": true,
+  "caida": 0.6,
+  "descripcion": "La ametralladora de 6,5 milímetros de las tanquetas y carros japoneses de 1937, hija de la Tipo 11: ritmo lento y entrecortado.",
+  "base": "ametralladora_vehiculo",
+  "nacion": "japon_1937"
+ },
+ "dadao": {
+  "nombre": "Sable dadao",
+  "arquetipo": "cuchillo",
+  "modo": "cuerpo",
+  "daño": 75,
+  "daño_sigilo": 200,
+  "alcance": 2.6,
+  "cadencia": 1.0,
+  "cargador": 0,
+  "reserva": 0,
+  "daño_vehiculo": 0,
+  "blindaje_1": 0.0,
+  "blindaje_2": 0.0,
+  "sonido": "cuchillo_tajo",
+  "sonido_acierto": "cuchillo_golpe",
+  "silencioso": true,
+  "descripcion": "El sable pesado de hoja ancha de las tropas chinas, sobre todo del 29.º Ejército en la Gran Muralla en 1937 y de las escuadras nocturnas de Taierzhuang: un tajo más lento que el cuchillo pero más fuerte, y el mismo golpe silencioso por la espalda.",
+  "base": "cuchillo",
+  "nacion": "china"
+ },
+ "mina_ap": {
+  "nombre": "Mina antipersona",
+  "arquetipo": "mina",
+  "modo": "colocar",
+  "daño": 120,
+  "radio": 7,
+  "cadencia": 1,
+  "cargador": 1,
+  "reserva": 2,
+  "recarga": 1.2,
+  "daño_vehiculo": 0,
+  "blindaje_1": 0.0,
+  "blindaje_2": 0.0,
+  "antipersona": true,
+  "activacion": 1.3,
+  "sonido": "mina_colocar",
+  "sonido_explosion": "explosion_mina",
+  "descripcion": "Mina enterrada que salta cuando un enemigo a pie la pisa o tropieza con su cable: la metralla alcanza unos siete metros. No la activan los vehículos."
+ },
+ "mina_s_35": {
+  "nombre": "Mina S 35 («Bouncing Betty»)",
+  "arquetipo": "mina",
+  "modo": "colocar",
+  "daño": 140,
+  "radio": 9,
+  "cadencia": 1,
+  "cargador": 1,
+  "reserva": 2,
+  "recarga": 1.2,
+  "daño_vehiculo": 0,
+  "blindaje_1": 0.0,
+  "blindaje_2": 0.0,
+  "antipersona": true,
+  "activacion": 1.3,
+  "sonido": "mina_colocar",
+  "sonido_explosion": "explosion_mina",
+  "descripcion": "La mina saltadora alemana: al pisarla suena un chasquido, salta a la altura de la cintura y estalla con trescientas cincuenta bolas de acero. Los aliados la llamaban «Bouncing Betty».",
+  "base": "mina_ap",
+  "nacion": "alemania"
+ },
+ "mina_s_35_39": {
+  "nombre": "Mina S 35",
+  "arquetipo": "mina",
+  "modo": "colocar",
+  "daño": 140,
+  "radio": 9,
+  "cadencia": 1,
+  "cargador": 1,
+  "reserva": 2,
+  "recarga": 1.2,
+  "daño_vehiculo": 0,
+  "blindaje_1": 0.0,
+  "blindaje_2": 0.0,
+  "antipersona": true,
+  "activacion": 1.3,
+  "sonido": "mina_colocar",
+  "sonido_explosion": "explosion_mina",
+  "descripcion": "La mina saltadora alemana, en servicio desde 1935: salta a la altura de la cintura antes de estallar.",
+  "base": "mina_ap",
+  "nacion": "alemania_1939"
+ },
+ "mina_m2_ap": {
+  "nombre": "Mina saltadora M2",
+  "arquetipo": "mina",
+  "modo": "colocar",
+  "daño": 130,
+  "radio": 8,
+  "cadencia": 1,
+  "cargador": 1,
+  "reserva": 2,
+  "recarga": 1.2,
+  "daño_vehiculo": 0,
+  "blindaje_1": 0.0,
+  "blindaje_2": 0.0,
+  "antipersona": true,
+  "activacion": 1.3,
+  "sonido": "mina_colocar",
+  "sonido_explosion": "explosion_mina",
+  "descripcion": "La mina antipersona saltadora estadounidense, copia de la mina S alemana: lanza al aire una granada de mortero de 60 milímetros que estalla a poca altura.",
+  "base": "mina_ap",
+  "nacion": "eeuu"
+ },
+ "mina_pomz_2": {
+  "nombre": "Mina de estaca POMZ-2",
+  "arquetipo": "mina",
+  "modo": "colocar",
+  "daño": 110,
+  "radio": 6,
+  "cadencia": 1,
+  "cargador": 1,
+  "reserva": 2,
+  "recarga": 1.2,
+  "daño_vehiculo": 0,
+  "blindaje_1": 0.0,
+  "blindaje_2": 0.0,
+  "antipersona": true,
+  "activacion": 1.6,
+  "sonido": "mina_colocar",
+  "sonido_explosion": "explosion_mina",
+  "descripcion": "La mina soviética de fragmentación: un cuerpo de hierro fundido sobre una estaca, con un cable trampa a ras de suelo. Barata y abundante.",
+  "base": "mina_ap",
+  "nacion": "urss"
+ },
+ "mina_pomz_2_pl": {
+  "nombre": "Mina de estaca POMZ-2",
+  "arquetipo": "mina",
+  "modo": "colocar",
+  "daño": 110,
+  "radio": 6,
+  "cadencia": 1,
+  "cargador": 1,
+  "reserva": 2,
+  "recarga": 1.2,
+  "daño_vehiculo": 0,
+  "blindaje_1": 0.0,
+  "blindaje_2": 0.0,
+  "antipersona": true,
+  "activacion": 1.6,
+  "sonido": "mina_colocar",
+  "sonido_explosion": "explosion_mina",
+  "descripcion": "La mina soviética de fragmentación del 1.er Ejército Polaco: hierro fundido sobre una estaca y un cable trampa.",
+  "base": "mina_ap",
+  "nacion": "polonia_este"
  }
 }

@@ -1,6 +1,6 @@
 # 翻译《声临前线》
 
-《声临前线》以西班牙语写成：西班牙语文本既是源文本，也是翻译键。每种语言有一个 JSON 目录，保存每条文本的译文。没有翻译的内容会显示西班牙语，所以半成品翻译永远不会弄坏游戏。
+《声临前线》以西班牙语写成：西班牙语文本既是源文本，也是翻译键。每种语言有一个 JSON 目录，保存每条文本的译文。没有翻译的内容会显示英语（英语也没有时显示西班牙语），所以半成品翻译永远不会弄坏游戏。
 
 ## 代码中如何工作
 
@@ -47,8 +47,8 @@
 
 ## 工具收集什么
 
-- `juego/` 和 `editor/` 代码中：`tr(...)`、`trf(...)`、`es(...)` 和 `_(...)` 的文本参数，以及各模块固定表的文本（`AVISOS`、`RADIO`、`ORDENES`、`DIRECCIONES`、`ELEVACIONES`、`BIOMAS`、`PUNTOS`、`NOMBRE_OBSTACULO`、`NOMBRES_BANDERAS`、`NOMBRES_PUEBLOS`、`TIPOS_EDIFICIO`、`ADJETIVOS`、`NOMBRES`、`CLASES_OBJETIVO`、`NOMBRE_EQUIPO`、`CONTEXTOS`、`PLANTILLAS` 和 `SI_NO`）。看起来像内部键的字符串（只有小写字母、数字和下划线）不收集。
-- 数据中：`data/datos/armas.json`、`clases.json` 和 `vehiculos.json`（名称、描述和座位），`naciones.json`（名称、军队、民族称谓和描述），`perfiles.json`（档案和附加组件的名称与描述），`data/mapas/*.json`（名称、描述和队伍；旗帜和村庄的地名是专名，不翻译），`data/misiones/*.json`（名称和简报）以及 `data/sonidos/catalogo.json`（描述和组）。
+- `juego/` 和 `editor/` 代码中：`tr(...)`、`trf(...)`、`es(...)` 和 `_(...)` 的文本参数，以及各模块固定表的文本（`AVISOS`、`RADIO`、`ORDENES`、`DIRECCIONES`、`ELEVACIONES`、`BIOMAS`、`PUNTOS`、`NOMBRE_OBSTACULO`、`NOMBRES_BANDERAS`、`NOMBRES_PUEBLOS`、`TIPOS_EDIFICIO`、`ADJETIVOS`、`NOMBRES`、`CLASES_OBJETIVO`、`NOMBRE_EQUIPO`、`CONTEXTOS`、`PLANTILLAS`、`SI_NO`、`PAISAJES`，以及从 1.4.8 起的 `GRUPOS` 和 `ERAS`，即战争的时代）。看起来像内部键的字符串（只有小写字母、数字和下划线）不收集。
+- 数据中：`data/datos/armas.json`、`clases.json` 和 `vehiculos.json`（名称、描述和座位），`naciones.json`（名称、军队、民族称谓和描述），`perfiles.json`（档案和附加组件的名称与描述），`data/mapas/*.json`（名称、描述和队伍，从 1.4.7 起还有旗帜、村庄、秘密和区域的名称），`data/misiones/*.json`（名称、简报和目标），`data/operaciones/*.json`，`data/campanas` 中的人物、旗帜和目标，`comandante.json`、`progresion.json`、`guerra.json` 和 `glosario.json`，每个模组的卡片（`data/mods/*/mod.json`：名称、描述、作者和许可证，即使模组已停用；从 1.4.8 起，之前在英语中也显示为西班牙语），每个声音包的卡片（`pack.json`）以及 `data/sonidos/catalogo.json`（描述和组）。
 
 如果新增带可见文本的表，把表名加入 `herramientas/i18n.py` 的 `TABLAS`，或用 `es(...)` 标记每条文本。
 
@@ -63,5 +63,5 @@
 ## 当前状态
 
 - 西班牙语：源语言，完整。
-- 英语（`en`）：界面完整翻译（目录、数据、`frases.json` 中的语音句子）。`herramientas/recorrer_pantallas.py --idioma en` 可无错误遍历所有英文界面。用户文档仍只有西班牙语。每次代码新增文本，都要重新提取、翻译新内容并检查。
+- 英语（`en`）：界面完整翻译（目录、数据、`frases.json` 中的语音句子）。`herramientas/recorrer_pantallas.py --idioma en` 可无错误遍历所有英文界面。用户文档已全部翻译。每次代码新增文本，都要重新提取、翻译新内容并检查。
 - 简体中文（`zh`）：目录、十三个基础战役、七份手册、数据表和十个内置模组均已翻译；详见项目根目录 `docs/HELP_zh.md`。

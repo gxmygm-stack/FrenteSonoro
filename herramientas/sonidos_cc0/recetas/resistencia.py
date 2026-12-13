@@ -1,18 +1,17 @@
 from _comun import *
 
 # Armas
-a("disparo_blyskawica_res", 201672, 0.15, 1.4)
-a("disparo_blyskawica_res__2", 201671, 0.0, 1.4)
-a("disparo_blyskawica_res__3", 675603, 1.42, 1.0)
-NOTE["disparo_blyskawica_res"] = "No hay grabación CC0 del Błyskawica. Tomas 1 y 2: ráfagas reales de MP5 (9 mm, con fogueo, en la calle); toma 3: ráfaga de Thompson (.45) de un archivo de época."
+# 1.4.8 (foro): un solo disparo por toma, con su cola; el juego pone la cadencia del arma (antes, tramos de ráfaga).
+a("disparo_blyskawica_res", 201672, 1.652, 0.64)
+NOTE["disparo_blyskawica_res"] = "No hay grabación CC0 del Błyskawica; se usa el último disparo de una ráfaga real de MP5 (9 mm, con fogueo, en la calle)."
 a("disparo_escopeta_caza_res", 410551, 0.5, 2.4)
 a("disparo_escopeta_caza_res__2", 427595, 0.0, 1.7)
 NOTE["disparo_escopeta_caza_res"] = "Escopetas reales del calibre 20 (en el bosque y al aire libre); no se sabe si son de dos cañones."
 a("disparo_krag_res", 410552, 0.45, 2.5)
 multi("disparo_krag_res", 675672, [(0.0, 2.0), (2.03, 2.0)], first=2)
 NOTE["disparo_krag_res"] = "Toma 1: fusil real del 6,5 × 55 en el bosque (el cartucho del Krag noruego). Tomas 2 y 3: disparos de fusil ligero de un archivo de época, arma no identificada."
-multi("disparo_zb26_res", 675591, [(0.05, 1.5), (5.85, 1.5), (11.7, 1.5)])
-NOTE["disparo_zb26_res"] = "Ráfagas de un Bren lejano (el Bren es el descendiente directo del ZB 26), de un archivo de época."
+a("disparo_zb26_res", 834247, 1.056, 1.0)
+NOTE["disparo_zb26_res"] = "La única grabación CC0 de una Bren está tomada tan lejos que sus tiros se funden; se usa una ametralladora ligera real grabada de cerca (su autor no dice el modelo): el último disparo de una ráfaga corta; no es el ZB 26."
 
 # Radio
 a("radio_clandestina_res", 343740, 0.8, 4.5)
@@ -34,9 +33,10 @@ NOTE["tren_mercancias_res"] = "Tren de vapor de época en marcha rápida y const
 a("explosion_via_ferrea_res", 438522, 3.0, 4.0)
 a("explosion_via_ferrea_res__2", 674910, 12.4, 3.6)
 NOTE["explosion_via_ferrea_res"] = "Explosiones reales de archivo con cascotes metálicos y escombros; no es la voladura de una vía."
-a("molotov_estallido_res", 622890, 0.0, None)
-a("molotov_estallido_res__2", 483288, 3.8, 3.0)
-NOTE["molotov_estallido_res"] = "Toma 1: cóctel molotov (botella que se rompe y fuego). Toma 2: fragmento de molotovs lanzados contra ventanas, de un archivo de época."
+# 1.4.8 (foro): la antigua toma 1 (Freesound 622890, «Molotovin_koktaili») era una persona diciendo «cóctel molotov»
+# en finlandés, no un estallido. Queda solo la grabación de archivo de los molotovs contra las ventanas.
+a("molotov_estallido_res", 483288, 3.8, 3.0)
+NOTE["molotov_estallido_res"] = "Fragmento de molotovs lanzados contra ventanas que estallan, de un archivo de época."
 
 # Gente y animales
 a("campanas_rebato_res", 554653, 2.0, 6.0)

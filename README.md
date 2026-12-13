@@ -1,5 +1,7 @@
 # Frente Sonoro
 
+**Español** · [English](README_en.md) · [简体中文](README_zh.md)
+
 **Audiojuego bélico en 3D de armas combinadas, pensado para jugarse entero sin ver la pantalla.**
 
 Infantería, blindados, aviones, helicópteros y barcos comparten el mismo campo de batalla en la Segunda Guerra Mundial y en la guerra de Vietnam. Todo se juega de oído: sonido binaural, voz por el lector de pantalla, línea braille y ayudas de orientación en cada mecánica.
@@ -11,20 +13,19 @@ Infantería, blindados, aviones, helicópteros y barcos comparten el mismo campo
 - **Licencia:** uso no comercial nombrando al proyecto (código PolyForm Noncommercial 1.0.0; contenidos CC BY-NC-SA 4.0)
 - **Descarga:** [página de versiones](https://github.com/hxebolax/FrenteSonoro/releases/latest)
 
-English version: [README_en.md](README_en.md).
-Versión en chino simplificado: [README_zh.md](README_zh.md).
-
 Frente Sonoro es un juego original inspirado en la amplitud de las grandes batallas de armas combinadas. No usa mapas, sonidos, logotipos, personajes ni código de ningún juego comercial.
 
 ## Índice
 
 **Para jugadores**
 
+- [Novedades de la 1.4.8](#novedades-de-la-148)
 - [Empezar en cinco minutos](#empezar-en-cinco-minutos)
 - [Requisitos](#requisitos)
 - [Lo que vas a encontrar](#lo-que-vas-a-encontrar)
   - [Accesibilidad de serie](#accesibilidad-de-serie)
   - [Sonido](#sonido)
+  - [Física realista](#física-realista)
   - [Orientación sin vista](#orientación-sin-vista)
   - [Combate, heridas y pelotón](#combate-heridas-y-pelotón)
   - [Ejércitos, armas y vehículos](#ejércitos-armas-y-vehículos)
@@ -34,6 +35,7 @@ Frente Sonoro es un juego original inspirado en la amplitud de las grandes batal
   - [Multijugador y comunidad](#multijugador-y-comunidad)
   - [Personalización](#personalización)
   - [Crear contenido y mods](#crear-contenido-y-mods)
+- [Seguimiento de cabeza (OpenTrack)](#seguimiento-de-cabeza-opentrack)
 - [Teclas principales](#teclas-principales)
 - [Actualizaciones](#actualizaciones)
 - [Ayuda y documentación para jugadores](#ayuda-y-documentación-para-jugadores)
@@ -51,11 +53,23 @@ Frente Sonoro es un juego original inspirado en la amplitud de las grandes batal
 - [Contribuir](#contribuir)
 - [Documentación técnica](#documentación-técnica)
 
-**Además:** [Créditos](#créditos) · [Apoyar el proyecto](#apoyar-el-proyecto) · [Licencia](#licencia)
+**Además:** [Créditos](#créditos) · [Apoyar el proyecto](#apoyar-el-proyecto) · [Licencia](#licencia) · [Colaboradores](#colaboradores)
 
 ---
 
 # Para jugadores
+
+## Novedades de la 1.4.8
+
+La versión más grande hasta ahora ([notas completas](https://github.com/hxebolax/FrenteSonoro/releases/tag/v1.4.8), [novedades para jugadores](data/docs/novedades.html), [registro de cambios](CHANGELOG.md)):
+
+- **Polonia en la guerra:** cuatro ejércitos nuevos (Polonia en 1939, en Occidente y en el Este, y la Alemania de 1939-1940), dieciocho mapas históricos, cinco campañas polacas, la campaña «Sesenta y tres días» del levantamiento de Varsovia en el mod «La resistencia» y seis operaciones.
+- **El ejército chino:** China de 1937-1942, la Fuerza X de Birmania y el Japón de 1937-1938; el sable dadao, seis mapas históricos, dos operaciones y la campaña «Ocho años».
+- **Física realista propia:** balas con caída, frenado y viento, penetración según el material, blindaje por caras con rebotes y averías, granadas que rebotan, onda expansiva, vehículos con masa y pendiente, y cráteres.
+- **Sonido 3D realista:** un submenú de veinte ajustes con efecto Doppler, agudos que se pierden con la distancia, ecos de las paredes cercanas, eco grabado en lugares reales (convolución), cabina y blindaje, oclusión por material, ambientes anclados, fauna, balas que chasquean y explosiones por capas. Modo escucha (tecla 7) y vibración del entorno en el mando.
+- **Seguimiento de cabeza con OpenTrack:** giras la cabeza y el sonido gira contigo, con una webcam o un móvil. Hay un [paquete ya configurado](https://xebolax.synology.me/FrenteSonoro/OpenTrack-para-FrenteSonoro.zip) para descargar aparte.
+- **Lo pedido en los foros:** cambiar el pack o la ecualización ya no congela el juego, cada grabación de arma es un solo disparo, minas antipersona para el ingeniero, el tabulador solo a tiro y estadísticas más claras.
+- **Idiomas:** el juego completo en chino simplificado, y lo que falte en un idioma sale en inglés.
 
 ## Empezar en cinco minutos
 
@@ -94,12 +108,20 @@ No hay instalación: tus opciones, perfiles y partidas se guardan en la carpeta 
 - Volumen medido como el de un juego de acción (unos -18 LUFS en combate), con volumen general hasta el 400 % y alcance del sonido ajustable.
 - Realces de dirección ajustables: lo de detrás suena más apagado y lo de arriba algo más agudo, para no confundir delante con detrás ni arriba con abajo.
 - Ocho perfiles HRTF (tipos de cabeza) para elegir el que mejor encaje con tus oídos: el de serie, tres calculados por el proyecto y cuatro medidos de la base SADIE II de la Universidad de York.
-- Pack de grabaciones reales CC0 de serie, con el autor y el origen de cada archivo acreditados. Son 467 sonidos en el catálogo y no falta ninguno.
+- Pack de grabaciones reales CC0 de serie, con el autor y el origen de cada archivo acreditados. El catálogo de serie tiene 382 sonidos (46 nuevos en la 1.4.8) y no falta ninguno. Cada grabación de un arma es un solo disparo: en automático, el juego los encadena a la cadencia real del arma.
 - Cada arma suena siempre igual, para que la reconozcas por el oído, con una variación de tono casi imperceptible. Quien prefiera variedad puede activar «Tomas distintas en cada disparo».
 - Física del sonido: el sonido viaja a 343 m/s (la bala que pasa se oye antes que el disparo lejano), oclusión, propagación por puertas, brechas y esquinas, reverberación por paisaje, y disparos y explosiones lejanos.
 - Mezcla con prioridades: lo crítico (granadas, balas que pasan, daño) aparta lo demás. Hay limitador de picos y un tope de voces para que nunca sea un caos.
 - Supresión que se siente: bajo fuego intenso el sonido se apaga, se oyen la respiración y el latido. Se puede ajustar o quitar.
+- Sonido 3D realista (1.4.8), cada parte con su casilla en Opciones, Sonido y música, «Realismo del sonido 3D»: efecto Doppler, agudos que se pierden con la distancia, eco de cada sitio, cabina y blindaje, oclusión según el material, ambientes en su sitio del mundo, fauna que se calla con los disparos, explosiones por capas, cadencia exacta de las armas y tres perfiles de mezcla. La bala que pasa da su chasquido justo por donde pasa.
+- Ecos de las paredes cercanas, como la ecolocalización: tus pasos, tus disparos y el bastón vuelven desde las paredes. Modo escucha (tecla 7, mantenida, quieto y agachado o tumbado) para oír los pasos cercanos.
+- Eco grabado en lugares reales (convolución): una iglesia, un búnker, un túnel, un bosque y una cabina metálica, con respuestas al impulso de OpenAIR (Universidad de York) y Freesound.
+- Seguimiento de cabeza con OpenTrack (salida «UDP over network», 127.0.0.1, puerto 4242): con una webcam o un móvil, giras la cabeza y el sonido gira con ella. El [paquete «OpenTrack para Frente Sonoro»](https://xebolax.synology.me/FrenteSonoro/OpenTrack-para-FrenteSonoro.zip) lo trae todo ya configurado, con instrucciones en español, inglés y chino.
 - Música orquestal propia para cada situación y cada época, también en los mods: 83 piezas generadas con Google Flow Music a partir de los prompts del proyecto, y más de 570 frases de voz grabadas en cada idioma: radio, órdenes, gritos de combate, cuartel general y narración de campañas.
+
+### Física realista
+
+Desde la 1.4.8 el juego tiene su propia física, la misma en el juego sin conexión y en el servidor. Las balas vuelan con su velocidad real, caen, frenan con el aire y se las lleva el viento; atraviesan setos y madera, pero no la piedra. Los carros tienen blindaje por caras, con rebotes según el ángulo y averías de orugas, ruedas, motor y torreta. Las granadas rebotan según el suelo, la onda expansiva tumba y empuja, y las bombas abren cráteres que sirven de cobertura. El viento mueve paracaídas, humo, balas, obuses y aviones, y los vehículos tienen masa, sienten la pendiente y el barro y derrapan sin volcar nunca. La ayuda de puntería y los bots corrigen la caída y el adelanto.
 
 ### Orientación sin vista
 
@@ -110,11 +132,11 @@ No hay instalación: tus opciones, perfiles y partidas se guardan en la carpeta 
 - Baliza de ruta que rodea obstáculos, explorador del mapa con cuadrícula y aviso cuando intentas avanzar y no te mueves.
 - Avisos de «te han visto» y «te apuntan», «¡cuerpo a tierra!» si va a caer artillería cerca, y sonido al perder el blanco fijado.
 - Ayudas de vuelo (variómetro, horizonte, aviso de suelo y de pérdida, asistente de altura y rumbo, aterrizaje automático), sensor de proximidad para conducir y sonda para navegar.
-- La ayuda de puntería es graduable y nunca revela a un enemigo que tu equipo no ve de verdad.
+- La ayuda de puntería es graduable y nunca revela a un enemigo que tu equipo no ve de verdad. Si quieres, el tabulador solo elige los enemigos a tiro de tu arma.
 
 ### Combate, heridas y pelotón
 
-- Siete clases: asalto, reconocimiento, médico, ingeniero, antitanque, apoyo y comando. El arma principal se elige al aparecer.
+- Siete clases: asalto, reconocimiento, médico, ingeniero, antitanque, apoyo y comando. El arma principal se elige al aparecer. El ingeniero lleva seis armas, entre ellas minas antitanque y antipersona (en la Segunda Guerra Mundial, la de su ejército: la S 35 alemana, la M2 estadounidense o la POMZ-2 soviética).
 - Heridas: hemorragia, vendaje, herido grave que pide sanitario, arrastre a cubierto y médicos que te levantan.
 - Narración de cada muerte: quién te abatió, con qué, a qué distancia y desde dónde (Control + M la repite).
 - Pelotón: órdenes a tu escuadra, formación en cuña y control de otro soldado del pelotón cuando caes.
@@ -123,19 +145,19 @@ No hay instalación: tus opciones, perfiles y partidas se guardan en la carpeta 
 
 ### Ejércitos, armas y vehículos
 
-- Dieciocho ejércitos reales:
-  - Segunda Guerra Mundial: Estados Unidos, Cuerpo de Marines, Reino Unido y Commonwealth, Unión Soviética, Alemania (y la de 1939-1940), Japón, Italia y Polonia en sus tres ejércitos: el de 1939, las Fuerzas Armadas en Occidente y el 1.er Ejército del Este.
+- Veintiún ejércitos reales:
+  - Segunda Guerra Mundial: Estados Unidos, Cuerpo de Marines, Reino Unido y Commonwealth, Unión Soviética, Alemania (y la de 1939-1940), Japón (y el de 1937-1938), Italia, Polonia en sus tres ejércitos (el de 1939, las Fuerzas Armadas en Occidente y el 1.er Ejército del Este) y China en dos: la de 1937-1942 y la Fuerza X de Birmania.
   - Guerra de Vietnam: Estados Unidos, Vietnam del Sur, Australia y Nueva Zelanda, Vietnam del Norte, Viet Cong y la Unión Francesa de 1954.
-- 234 armas y 178 vehículos, cada uno con su sonido: del M1 Garand, el Kar98k o el PPSh-41 al M16 y el AK-47; del Sherman, el Tiger y el T-34 al Spitfire, el Stuka, el Huey, el Cobra y el Phantom.
+- 256 armas y 197 vehículos, cada uno con su sonido: del M1 Garand, el Kar98k o el PPSh-41 al M16 y el AK-47; del Sherman, el Tiger y el T-34 al Spitfire, el Stuka, el Huey, el Cobra y el Phantom.
 - Jeeps, transportes blindados, tanques, cazas, bombarderos, lanchas de desembarco, destructores, portaaviones, helicópteros de transporte y de ataque, reactores con napalm, patrulleras fluviales y emplazamientos fijos.
 - Los túneles del Viet Cong, las trampas y los helicópteros que aterrizan en cualquier claro hacen de Vietnam una guerra distinta.
 
 ### Formas de jugar
 
-- **Campañas:** dieciocho campañas narradas, con personajes, medallas y progreso. Quince son de los dos bandos de la Segunda Guerra Mundial y de Vietnam, con 131 misiones (cinco de ellas, de los soldados polacos: de Westerplatte y el escuadrón 303 a Monte Cassino, Falaise y Berlín), y tres son historias originales.
-- **Batallas históricas:** 61 batallas en lugares reales, de la Playa de Omaha, Westerplatte, Stalingrado o Iwo Jima a Ia Drang, Khe Sanh o Dien Bien Phu. Eliges bando y juegas.
-- **Operaciones:** veintiuna operaciones que encadenan batallas históricas, con continuidad entre una y otra y refuerzos.
-- **Conquista y combate por equipos**, en seis mapas de serie y en los 61 históricos.
+- **Campañas:** diecinueve campañas narradas, con personajes, medallas y progreso. Dieciséis son de los dos bandos de la Segunda Guerra Mundial y de Vietnam, con 137 misiones (cinco de ellas, de los soldados polacos: de Westerplatte y el escuadrón 303 a Monte Cassino, Falaise y Berlín; y «Ocho años», de los soldados chinos, de Shanghái a Birmania), y tres son historias originales.
+- **Batallas históricas:** 67 batallas en lugares reales, de la Playa de Omaha, Westerplatte, el almacén Sihang de Shanghái, Stalingrado o Iwo Jima a Ia Drang, Khe Sanh o Dien Bien Phu. Eliges bando y juegas.
+- **Operaciones:** veintitrés operaciones que encadenan batallas históricas, con continuidad entre una y otra y refuerzos.
+- **Conquista y combate por equipos**, en seis mapas de serie y en los 67 históricos.
 - **Partida rápida a medida:** mapa de hasta 4.000 metros, ejército de cada bando, hasta 64 soldados por equipo, hora, tiempo y vehículos.
 - **Misiones sueltas** con objetivos encadenados (capturar, defender, sabotear, rescatar, infiltrarse, cazar francotiradores...) y las que crees tú.
 - **Cooperativo contra bots** en red: oleadas, misiones, campañas y operaciones.
@@ -148,7 +170,7 @@ No hay instalación: tus opciones, perfiles y partidas se guardan en la carpeta 
 
 ### Aprender a jugar
 
-- Siete tutoriales guiados: moverse y orientarse, combate, clases, vehículos terrestres, aviación, desembarco y tu primera conquista. Mayúsculas + K repite la instrucción y Mayúsculas + O da una pista.
+- Doce tutoriales guiados y en orden: moverse y orientarse; combate a pie; tus armas y las granadas; clases, equipo y escuadra; vehículos de tierra; armas fijas; aviación; bombardear desde el avión; helicópteros; desembarco y barcos; el destructor; y tu primera conquista. Mayúsculas + K repite la instrucción y Mayúsculas + O da una pista.
 - Laboratorio de sonido 3D y biblioteca para escuchar cada sonido del juego.
 - Campo de tiro y retos de oído con medallas: de dónde viene el disparo, qué arma es, a qué distancia y qué vehículo se acerca.
 - Glosario militar, Arsenal con las armas y vehículos de cada ejército, dificultad adaptativa opcional y ayudas que se retiran solas a medida que aprendes.
@@ -193,6 +215,57 @@ Frente Sonoro está pensado para públicos muy distintos, así que casi todo se 
   Cada mod trae sus sonidos reales, sus voces, sus operaciones y su comandante de época.
 - **Packs** de sonidos, música y voces: se sustituye cualquier sonido o grabación copiando archivos con el mismo nombre.
 
+## Seguimiento de cabeza (OpenTrack)
+
+Con el seguimiento de cabeza, al girar la cabeza de verdad el sonido del juego gira con ella: si un disparo suena delante y giras la cabeza a la derecha, pasa a sonar a tu izquierda. Es lo que mejor resuelve la confusión entre delante y detrás con auriculares. Solo gira el oído: el arma, la puntería y el rumbo del soldado no se mueven. Sigue el giro a los lados (hasta 180 grados), el cabeceo (hasta 90) y la inclinación (hasta 90). Si OpenTrack se para, el juego no espera: el oído vuelve solo al centro.
+
+### Qué necesitas
+
+- Frente Sonoro 1.4.8 o posterior, con auriculares y el sonido envolvente HRTF (el de fábrica).
+- El paquete **OpenTrack para Frente Sonoro**, que se descarga de nuestro servidor: **[OpenTrack-para-FrenteSonoro.zip](https://xebolax.synology.me/FrenteSonoro/OpenTrack-para-FrenteSonoro.zip)** (unos 69 MB). Trae OpenTrack 2026.1.0, programa libre ([github.com/opentrack/opentrack](https://github.com/opentrack/opentrack)), ya configurado para el juego, con lanzadores, la app de Android e instrucciones en español, inglés y chino.
+- Algo que siga tu cabeza, una de estas opciones:
+  - una webcam corriente (la del portátil o una USB), sin ponerte nada;
+  - un móvil Android sujeto a los auriculares, con la app gratuita FreePIE IMU, incluida en el paquete;
+  - un iPhone con una app que mande el giro a OpenTrack (por ejemplo, Smart Head Track for OpenTrack o Head Tracker).
+
+### Qué trae configurado el paquete
+
+- Rastreador de webcam «neuralnet tracker» (reconoce la cara, sin marcas ni luces) y filtro Accela contra los temblores.
+- Salida «UDP over network» a 127.0.0.1, puerto 4242: justo lo que escucha el juego.
+- Centrado al empezar y tecla **Pausa** para volver a centrar en cualquier momento.
+- Arranque automático: con OpenTrack abierto, empieza a seguir la cabeza al abrir `FrenteSonoro.exe` y se para al cerrarlo.
+- Perfiles para el móvil en puertos que no chocan con el juego: Android en el 5555 e iPhone en el 5550.
+- Modo portable: guarda su configuración en su propia carpeta. Se han quitado los módulos que no hacen falta (Wii, Kinect, Tobii, Eyeware, Hydra, Rift).
+
+### Cómo se pone en marcha
+
+1. Descarga [el paquete](https://xebolax.synology.me/FrenteSonoro/OpenTrack-para-FrenteSonoro.zip) y descomprímelo en una carpeta tuya, por ejemplo Documentos o el Escritorio (no en «Archivos de programa»).
+2. En el juego, entra en Opciones, Sonido y música, «Seguimiento de cabeza (OpenTrack)», marca la casilla y deja el puerto en 4242. Se aplica al momento.
+3. Abre `1 Abrir OpenTrack con la webcam.bat`. La primera vez, si Windows avisa, elige «Más información» y «Ejecutar de todas formas», y permite la red en redes privadas.
+4. Mira al frente y abre el juego: OpenTrack empieza solo. También puedes pulsar Espacio en su ventana, donde el foco empieza en el botón Start.
+5. Comprueba la línea «Estado» de esas opciones: debe decir «recibiendo» con los grados de tu cabeza.
+
+Con un móvil Android: instala `FreePIE_IMU_Android9.apk`, pon en la app la IP del ordenador y el puerto 5555 y abre `1b Abrir OpenTrack con el movil Android.bat`. Con una app de iPhone: IP del ordenador y puerto 5550, y abre `1c Abrir OpenTrack con una app de iPhone.bat`.
+
+### Opciones del juego
+
+| Opción | Para qué sirve | De fábrica |
+|---|---|---|
+| Seguimiento de cabeza (OpenTrack) | Lo activa o lo quita | Desactivado |
+| Puerto de OpenTrack | 4242, 4243, 4244, 5005 o 6000; tiene que coincidir con OpenTrack | 4242 |
+| Invertir el giro de la cabeza | Si al girar a la derecha los sonidos se van también a la derecha | Desactivado |
+| Estado | Informa de si llegan datos y con qué grados, o del error | — |
+
+### Si algo no va
+
+- «Estado: esperando datos»: OpenTrack no está en marcha; pulsa Start o abre el juego con OpenTrack abierto.
+- «No se puede escuchar en el puerto 4242»: otro programa usa ese puerto; ciérralo o cambia el puerto en el juego y en OpenTrack.
+- «Delante» no está donde miras: mira al frente y pulsa Pausa.
+- El sonido tiembla: más luz en la cara (la webcam no funciona a oscuras).
+- Con el móvil no llega nada: misma wifi, IP y puerto correctos, y el Firewall de Windows dejando entrar a `opentrack.exe` en redes privadas.
+
+Más detalle en el [manual](data/docs/manual.html#opentrack).
+
 ## Teclas principales
 
 Estas son las de fábrica; todas se cambian en Opciones, Teclas. La lista completa está en [data/docs/teclas.html](data/docs/teclas.html), y dentro de la partida F1 dice las teclas del momento.
@@ -202,11 +275,12 @@ Estas son las de fábrica; todas se cambian en Opciones, Teclas. La lista comple
 | Moverse | W, S, A y D; Mayúsculas izquierda corre |
 | Girar y apuntar | Flechas; Coma y Punto giran 45 grados; Guion da media vuelta |
 | Postura | X agacharse, Z cuerpo a tierra, J saltar |
-| Disparar y recargar | Espacio, R; 1 a 5 cambian de arma; G granada; Mayúsculas + F cuchillo |
+| Disparar y recargar | Espacio, R; 1 a 6 cambian de arma; G granada; Mayúsculas + F cuchillo |
 | Vehículos | E o Intro subir y bajar; X cambiar de asiento; I estado del vehículo |
 | Dónde estoy | L; Mayúsculas + L describe la zona |
 | Brújula y giro cardinal | C; Control + C |
 | Escáner, escáner direccional y bastón | Q; Control + Q; Alt + Q |
+| Modo escucha (quieto y agachado o tumbado) | 7, mantenida |
 | Radar general, de enemigos y de objetos | N; Control + N; Alt + N |
 | Baliza de ruta y explorador del mapa | B; F3 |
 | Vida, banderas, marcador y objetivo | H, O, M, K |
@@ -320,10 +394,10 @@ Todas las herramientas funcionan sin ventana ni sonido. Se ejecutan desde la car
 
 | Herramienta | Qué comprueba |
 |---|---|
-| `pytest pruebas` | Más de 340 pruebas: núcleo, mundo, simulación, IA, red, audio, interfaz, mods, sonidos y aprendizaje |
+| `pytest pruebas` | Casi 600 pruebas: núcleo, mundo, simulación, IA, red, audio, interfaz, mods, sonidos y aprendizaje |
 | `herramientas\jugar_automatico.py --todo` | Juega acelerado todas las campañas, misiones, mapas y batallas (con `FRENTE_TODOS_LOS_MODS=1`, también los mods) y anota excepciones y errores |
 | `herramientas\recorrer_pantallas.py [--idioma en]` | Un robot entra en todas las pantallas y cambia todas las opciones |
-| `herramientas\resolver_tutoriales.py` | Un robot completa los siete tutoriales con sus condiciones reales |
+| `herramientas\resolver_tutoriales.py` | Un robot completa los doce tutoriales con sus condiciones reales |
 | `herramientas\probar_generadores.py` | Genera 30 mapas y 15 misiones y comprueba que se pueden jugar |
 | `herramientas\probar_red.py [--voz --exe ...]` | Servidor dedicado con cuatro clientes, reconexión, mensajes basura y chat de voz |
 | `herramientas\vigilar_voz.py` | Juega tutoriales, campañas, misiones, batallas y mods probando la baliza y avisa si el lector repite frases sin parar |
@@ -338,12 +412,15 @@ La compilación vuelve a pasar las pruebas y además arranca el juego compilado 
 
 - `herramientas\datos_segunda_guerra.py` y `datos_vietnam.py`: ejércitos, armas, vehículos y claves de sonido.
 - `herramientas\datos_polonia.py`: los tres ejércitos polacos y la Alemania de 1939-1940. Solo añade lo suyo; si se vuelve a ejecutar `datos_segunda_guerra.py`, hay que ejecutarlo después.
-- `herramientas\crear_mapas_historicos.py`: los mapas de las 61 batallas históricas.
+- `herramientas\datos_china.py`: los dos ejércitos chinos y el Japón de 1937-1938, con las mismas reglas que `datos_polonia.py`.
+- `herramientas\datos_fisica.py`: los datos de la física realista (velocidad de salida, coeficiente balístico y penetración de las armas; masa y blindaje por caras de los vehículos). Se puede pasar las veces que haga falta; hay que pasarla de nuevo después de cualquier `datos_*.py` de ejércitos. Con `--comprobar` solo dice si falta algo.
+- `herramientas\crear_mapas_historicos.py`: los mapas de las 67 batallas históricas.
 - `herramientas\crear_campanas.py [id] [--mod carpeta]`: campañas a partir de los guiones de `herramientas\historia` (ver [docs/guia_guion_campanas.md](docs/guia_guion_campanas.md)).
 - `herramientas\crear_perfiles.py`: los perfiles de jugador.
 - `herramientas\generar_voces.py --motor <modelo> --idioma es,en [--solo claves] [--narrador] [--mod carpeta]`: voces grabadas y narración.
 - `herramientas\generar_musica.py`, `generar_sonidos.py`, `coser_bucle.py`: música, sonidos sintéticos y bucles.
 - `herramientas\crear_hrtf.py` y `convertir_sofa.py`: perfiles HRTF propios y conversión de bases SOFA.
+- `herramientas\sonidos_realismo.py`: las claves de los sonidos de realismo en el catálogo (balas, rebotes, casquillos, cascotes, fauna, lluvia...), cada una con un sonido de respaldo. Solo añade lo suyo.
 - `herramientas\sonidos_cc0\`: cadena de las grabaciones reales. Busca en Freesound solo CC0 y comprueba la licencia. Después recorta y normaliza según recetas, escribe los créditos y verifica. El último paso, `una_toma_por_arma.py`, deja en cada arma solo las tomas de una misma grabación. Ver su `LEEME_PROYECTO.txt`.
 - `herramientas\generar_teclas.py`: regenera `data\docs\teclas.html` desde el registro de teclas.
 
@@ -408,8 +485,9 @@ Lee [CONTRIBUTING.md](CONTRIBUTING.md). Las colaboraciones con código se agrade
 - Sonidos sintéticos de respaldo: modelado físico con el Generador de Sonidos Extendidos, del mismo autor (MIT).
 - Música de serie: generada con Google Flow Music (modelos Lyria) a partir de los prompts del proyecto (`adjuntos/musica/PROMPTS_MUSICA.md`) y preparada con `herramientas/importar_musica.py`. Las versiones anteriores, compuestas por procedimiento, se pueden recrear con `herramientas/generar_musica.py`.
 - Voces: modelo Phonon 40m multilingual de Gradium (CC BY-NC 4.0, uso no comercial).
-- Traducción al chino simplificado: gxmygm-stack (comunidad). Ayuda con la traducción al inglés: sandon (foro de audiogames.net). Ideas e historia de los soldados polacos: MichalBrajer123.
+- Traducción al chino simplificado: gxmygm-stack (comunidad). Ayuda con la traducción al inglés: sandon (foro de audiogames.net). Ideas e historia de los soldados polacos: MichalBrajer123. La idea del ejército chino: piano777wzy.
 - HRTF medidos: base SADIE II, Universidad de York (Apache 2.0).
+- Eco grabado en lugares reales (respuestas al impulso): cuatro de OpenAIR, Audiolab de la Universidad de York (CC BY 4.0, www.openairlib.net), y una de Freesound (CC0). Autores y cambios en `data/sonidos/ir/CREDITOS.md`.
 - Audio 3D: OpenAL Soft. Ventana y entrada: pygame-ce y SDL. Editor: wxPython.
 
 La lista completa de componentes y licencias está en [LICENCIAS.md](LICENCIAS.md).
@@ -431,3 +509,18 @@ Puedes usar, copiar, modificar y repartir Frente Sonoro y sus versiones modifica
 - Hasta la versión 1.3.1, el código se publicó con la licencia GPL-3.0.
 
 Se distribuye sin ninguna garantía. Los componentes de terceros, los sonidos, la música y las voces tienen sus propias licencias, recogidas en [LICENCIAS.md](LICENCIAS.md).
+
+## Colaboradores
+
+Frente Sonoro crece gracias a quienes lo juegan, lo prueban y aportan. Gracias de corazón a quienes han colaborado en GitHub:
+
+| Colaborador | Aportación |
+|---|---|
+| [gxmygm-stack](https://github.com/gxmygm-stack) | La traducción completa al chino simplificado: la interfaz, las 22 campañas, los 10 mods y los 7 manuales, y sus correcciones posteriores (peticiones de cambio 2, 3, 6 y 7). |
+| [MichalBrajer123](https://github.com/MichalBrajer123) | La propuesta de los soldados polacos y de una campaña polaca, con su historia (incidencia 4). Prepara las voces en polaco. |
+| [piano777wzy](https://github.com/piano777wzy) | La propuesta del ejército chino y de una física realista, que dieron lugar a los dos en la 1.4.8 (incidencia 5). |
+| [jcandler1991](https://github.com/jcandler1991) | Pidió el juego en inglés (incidencia 1), el origen de la traducción completa. |
+
+Y en los foros: sandon, de audiogames.net, que completó el catálogo en inglés; Def-Leppard, por sus ideas y avisos; y todas las personas de los foros en español y en inglés que cuentan lo que falla y lo que echan de menos.
+
+¿Quieres colaborar? Lee [CONTRIBUTING.md](CONTRIBUTING.md).

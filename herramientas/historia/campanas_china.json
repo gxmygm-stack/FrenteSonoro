@@ -1,0 +1,279 @@
+{
+ "campanas": [
+  {
+   "id": "cn_resistencia",
+   "orden": 27,
+   "guerra": "segunda_guerra",
+   "nacion": "china",
+   "nombre": {
+    "es": "Ocho años",
+    "en": "Eight Years"
+   },
+   "descripcion": {
+    "es": "De 1937 a 1944. Cinco chinos en una guerra que empezó antes que la mundial y duró ocho años: un barquero de Hubei en el almacén Sihang de Shanghái, un campesino de Henan en Taierzhuang, un soldado de Hunan y una enfermera en Changsha, y un estudiante que cruza Birmania y vuelve con la Fuerza X. Perderán mucho antes de ganar.",
+    "en": "From 1937 to 1944. Five Chinese people in a war that began before the world war and lasted eight years: a Hubei boatman in the Sihang Warehouse in Shanghai, a Henan farmer at Taierzhuang, a Hunan soldier and a nurse in Changsha, and a student who crosses Burma and comes back with X Force. They will lose a great deal before they win."
+   },
+   "personajes": [
+    {
+     "id": "liu",
+     "nombre": "Soldado Liu Changgeng",
+     "descripcion": {
+      "es": "Barquero del río Han, en Hubei, de veinte años. Llegó a Shanghái como reemplazo hace tres días y todavía no sabe el nombre de la mitad de su pelotón. Distingue por el sonido si un motor va por el agua o por la calle.",
+      "en": "A twenty-year-old boatman from the Han River in Hubei. He reached Shanghai as a replacement three days ago and still does not know the names of half his platoon. He can tell by the sound whether an engine is on the water or in the street."
+     }
+    },
+    {
+     "id": "ma",
+     "nombre": "Cabo Ma Shouyi",
+     "descripcion": {
+      "es": "Cabo de la 31.ª División, hijo de campesinos de Henan. Lleva desde los dieciséis años en el ejército y a la espalda un dadao, el sable de hoja ancha de las escuadras de asalto. Habla poco y reza en silencio antes de cada salida.",
+      "en": "A corporal of the 31st Division, the son of Henan farmers. He has been in the army since he was sixteen and carries on his back a dadao, the broad-bladed sabre of the assault squads. He says little and prays silently before every sortie."
+     }
+    },
+    {
+     "id": "tan",
+     "nombre": "Soldado Tan Fuqing",
+     "descripcion": {
+      "es": "Soldado de la 10.ª División de Reserva, de un pueblo de arrozales junto al río Xiang. Vio arder Changsha en mil novecientos treinta y ocho. Canta canciones de barqueros cuando cava trincheras.",
+      "en": "A soldier of the 10th Reserve Division, from a rice-paddy village by the Xiang River. He saw Changsha burn in nineteen thirty-eight. He sings boatmen's songs while he digs trenches."
+     }
+    },
+    {
+     "id": "su",
+     "nombre": "Enfermera Su Wenying",
+     "descripcion": {
+      "es": "Estudiante de enfermería del hospital Xiangya de Changsha. Se quedó en la ciudad cuando casi todos se fueron. Reconoce a los heridos por la voz antes de verles la cara.",
+      "en": "A nursing student at the Xiangya Hospital in Changsha. She stayed in the city when almost everyone left. She recognises the wounded by their voices before she sees their faces."
+     }
+    },
+    {
+     "id": "gu",
+     "nombre": "Alférez Gu Haoran",
+     "descripcion": {
+      "es": "Estudiante universitario que se alistó en la Nueva 38.ª División del general Sun Li-jen, la que buscaba jóvenes que supieran leer. Habla un inglés de libro y lleva un cuaderno donde apunta los nombres de los que caen.",
+      "en": "A university student who enlisted in General Sun Li-jen's New 38th Division, which sought out young men who could read. He speaks textbook English and keeps a notebook in which he writes down the names of those who fall."
+     }
+    }
+   ],
+   "prologo": {
+    "es": "Siete de julio de mil novecientos treinta y siete. De noche, junto al puente de Marco Polo, cerca de Pekín, suenan unos disparos entre soldados chinos y japoneses. Japón ya ocupa Manchuria desde hace seis años. Esta vez no habrá tregua: empieza una guerra que durará ocho años.\nEn agosto, la guerra llega a Shanghái, la ciudad más grande de Asia. Los aviones zumban sobre los tejados, los cañones de los barcos retumban en el río Huangpu y millones de personas huyen con lo que pueden cargar a la espalda.\nLiu Changgeng es barquero en el río Han y nunca ha visto una ciudad tan grande. Ma Shouyi siega trigo en Henan cuando llega la orden de su división. Tan Fuqing ayuda a su padre en los arrozales del Xiang. Su Wenying estudia enfermería en Changsha. Y Gu Haoran, en Pekín, mete sus libros en una caja y se pregunta si volverá a abrirla.\nChina tiene muchos más soldados que Japón, pero pocos fusiles modernos, casi ningún carro y una aviación diminuta. Japón tiene fábricas, artillería, buques y aviones.\nEsta guerra no se gana en una batalla. Se aguanta, año tras año, cediendo terreno para ganar tiempo. Escucha bien: en las calles, en la noche y en la selva, el oído te dirá dónde está el enemigo antes que los ojos.",
+    "en": "The seventh of July, nineteen thirty-seven. At night, by the Marco Polo Bridge near Beijing, shots ring out between Chinese and Japanese soldiers. Japan has already occupied Manchuria for six years. This time there will be no truce: a war begins that will last eight years.\nIn August the war reaches Shanghai, the largest city in Asia. Aircraft drone over the rooftops, the guns of the ships boom on the Huangpu River and millions of people flee with whatever they can carry on their backs.\nLiu Changgeng is a boatman on the Han River and has never seen such a big city. Ma Shouyi is reaping wheat in Henan when his division's orders arrive. Tan Fuqing helps his father in the paddies by the Xiang. Su Wenying is studying nursing in Changsha. And Gu Haoran, in Beijing, packs his books into a box and wonders whether he will ever open it again.\nChina has far more soldiers than Japan, but few modern rifles, almost no tanks and a tiny air force. Japan has factories, artillery, ships and aircraft.\nThis war is not won in one battle. It is endured, year after year, giving up ground to gain time. Listen carefully: in the streets, in the night and in the jungle, your ears will tell you where the enemy is before your eyes do."
+   },
+   "epilogo": {
+    "es": "Quince de agosto de mil novecientos cuarenta y cinco. Por la radio, el emperador de Japón anuncia la rendición. El nueve de septiembre, en Nankín, el ejército japonés en China entrega su rendición. Han pasado ocho años desde el puente de Marco Polo.\nEl precio ha sido inmenso. Murieron entre catorce y veinte millones de chinos, según las estimaciones, la mayoría civiles, y decenas de millones tuvieron que huir de sus casas. Hubo otros muchos frentes además de los de esta campaña: las guerrillas del norte, las ciudades bombardeadas como Chongqing, los ríos y las montañas de todo el país.\nLiu Changgeng pasó cuatro años internado con su batallón en Shanghái y, después, trabajos forzados en campos japoneses. Volvió al río Han en mil novecientos cuarenta y seis. Nunca le gustó que le llamaran héroe: decía que solo había aguantado.\nMa Shouyi sobrevivió a Taierzhuang y a la retirada de Xuzhou. Su aldea de Henan quedó bajo el agua del río Amarillo en el verano de mil novecientos treinta y ocho, y tardó años en encontrar a su madre.\nTan Fuqing volvió a Hunan con la carretera de Ledo ya abierta. Su Wenying siguió curando heridos hasta el final. Gu Haoran llenó tres cuadernos de nombres.\nLa paz duró poco. En mil novecientos cuarenta y seis volvió la guerra civil, y muchos de los que habían luchado juntos contra Japón acabaron en bandos distintos, a un lado y a otro del estrecho de Taiwán.\nEn la orilla del arroyo Suzhou, el almacén Sihang sigue en pie. En su muro oeste todavía se ven los agujeros de los proyectiles.",
+    "en": "The fifteenth of August, nineteen forty-five. Over the radio, the Emperor of Japan announces the surrender. On the ninth of September, in Nanjing, the Japanese army in China hands over its surrender. Eight years have passed since the Marco Polo Bridge.\nThe price has been immense. Between fourteen and twenty million Chinese people died, depending on the estimate, most of them civilians, and tens of millions had to flee their homes. There were many other fronts besides those of this campaign: the guerrillas of the north, bombed cities like Chongqing, rivers and mountains across the whole country.\nLiu Changgeng spent four years interned with his battalion in Shanghai, and then forced labour in Japanese camps. He went back to the Han River in nineteen forty-six. He never liked being called a hero: he said he had only held on.\nMa Shouyi survived Taierzhuang and the retreat from Xuzhou. His Henan village went under the waters of the Yellow River in the summer of nineteen thirty-eight, and it took him years to find his mother.\nTan Fuqing went home to Hunan with the Ledo Road already open. Su Wenying went on nursing the wounded until the end. Gu Haoran filled three notebooks with names.\nThe peace was short. In nineteen forty-six the civil war returned, and many who had fought side by side against Japan ended up on different sides, on either shore of the Taiwan Strait.\nOn the bank of Suzhou Creek, the Sihang Warehouse still stands. Shell holes can still be seen in its west wall."
+   },
+   "misiones": [
+    {
+     "mapa": "h_shanghai_sihang",
+     "equipo": "B",
+     "vehiculos": {
+      "A": {"tanque": ""},
+      "B": {"tanque": "", "tanque_pesado": "", "blindado": "", "caza": "", "bombardero": ""}
+     },
+     "plantilla": "supervivencia",
+     "dificultad": "facil",
+     "semilla": 47001,
+     "bots": 10,
+     "hora": "atardecer",
+     "clima": "despejado",
+     "nombre": {
+      "es": "Los cuatrocientos",
+      "en": "The Four Hundred"
+     },
+     "capitulo": {
+      "es": "Capítulo 1",
+      "en": "Chapter 1"
+     },
+     "briefing": {
+      "es": "Shanghái, 27 de octubre de 1937. El ejército chino se retira de Zhabei y un batallón del 524.º Regimiento, unos cuatrocientos hombres del teniente coronel Xie Jinyuan, queda atrás en el almacén Sihang para cubrirlo. La infantería de marina japonesa ataca desde las calles en llamas. Aguanta en el edificio y abate a los asaltantes. Al otro lado del arroyo, la ciudad entera te está mirando.",
+      "en": "Shanghai, 27 October 1937. The Chinese army is pulling out of Zhabei, and a battalion of the 524th Regiment, some four hundred men under Lieutenant Colonel Xie Jinyuan, stays behind in the Sihang Warehouse to cover it. Japanese naval infantry attack from the burning streets. Hold the building and cut down the attackers. Across the creek, the whole city is watching you."
+     },
+     "narracion_inicio": {
+      "es": "Zhabei arde. El humo entra por las troneras y huele a madera mojada, a goma quemada y a pólvora. Liu Changgeng está en la tercera planta, detrás de un muro de sacos de harina y de arroz, con un fusil Hanyang más viejo que su padre.\nEl sargento ha repetido una orden muy extraña: si alguien pregunta, somos ochocientos. Liu ha contado las literas. No llegan a la mitad.\nAbajo, en la calle, se oyen botas con clavos, órdenes cortas en japonés y el traqueteo de una ametralladora que dispara a ráfagas lentas, como un pájaro carpintero. En el tejado, alguien carga un mortero.\nY detrás, al otro lado del arroyo Suzhou, se oye algo que Liu no esperaba: voces. Miles de voces. En la Concesión Internacional, la gente se asoma a las azoteas y a la orilla para mirar. Algunos gritan ánimos. Otros lloran.\nLiu apoya el fusil en el saco. Le tiemblan las manos, como la primera vez que bajó los rápidos del Han. Entonces aprendió que el miedo se quita remando. Ahora toca disparar.",
+      "en": "Zhabei is burning. Smoke drifts in through the loopholes, smelling of wet wood, scorched rubber and gunpowder. Liu Changgeng is on the third floor, behind a wall of sacks of flour and rice, with a Hanyang rifle older than his father.\nThe sergeant has repeated a very strange order: if anyone asks, there are eight hundred of us. Liu has counted the bunks. There are not even half that many.\nDown in the street come hobnailed boots, short orders in Japanese and the clatter of a machine gun firing slow bursts, like a woodpecker. On the roof, someone is loading a mortar.\nAnd behind, across Suzhou Creek, comes something Liu did not expect: voices. Thousands of voices. In the International Settlement, people crowd onto rooftops and the riverbank to watch. Some shout encouragement. Others weep.\nLiu rests his rifle on a sack. His hands are shaking, as they did the first time he went down the rapids of the Han. Back then he learned that fear goes away when you row. Now it is time to shoot."
+     },
+     "narracion_fin": {
+      "es": "Al amanecer del veintinueve, Liu oye un rumor que crece en la otra orilla hasta convertirse en un clamor. Sube al tejado. Allí, en un mástil hecho con dos cañas de bambú, ondea una bandera. Se la trajo de noche una muchacha exploradora, Yang Huimin, envuelta bajo la ropa.\nAguantarán cuatro días. La noche del treinta y uno, por orden de arriba, cruzarán el puente Xinlaji en grupos pequeños, bajo las balas, hacia la Concesión. Allí les quitarán los fusiles y los encerrarán. No lo saben todavía, pero su guerra se ha acabado y su encierro durará años.\nShanghái caerá en noviembre. Después vendrá Nankín, la capital, donde en diciembre el ejército japonés matará a una multitud de prisioneros y civiles. Pero el mundo entero ha visto que China no se rinde.",
+      "en": "At dawn on the twenty-ninth, Liu hears a murmur on the far bank swell into a roar. He climbs to the roof. There, on a pole made from two bamboo canes, a flag is flying. A Girl Guide, Yang Huimin, brought it at night, wrapped beneath her clothes.\nThey will hold for four days. On the night of the thirty-first, on orders from above, they will cross the Xinlaji Bridge in small groups, under fire, into the Settlement. There they will be disarmed and locked up. They do not know it yet, but their war is over and their confinement will last for years.\nShanghai will fall in November. Then comes Nanjing, the capital, where in December the Japanese army will kill a multitude of prisoners and civilians. But the whole world has seen that China does not surrender."
+     }
+    },
+    {
+     "mapa": "h_taierzhuang",
+     "equipo": "B",
+     "vehiculos": {
+      "B": {"tanque": "", "tanque_pesado": "", "blindado": "", "bombardero": ""}
+     },
+     "plantilla": "asalto",
+     "dificultad": "normal",
+     "semilla": 47002,
+     "bots": 12,
+     "hora": "noche",
+     "clima": "despejado",
+     "nombre": {
+      "es": "Las noches de Taierzhuang",
+      "en": "The Nights of Taierzhuang"
+     },
+     "capitulo": {
+      "es": "Capítulo 2",
+      "en": "Chapter 2"
+     },
+     "briefing": {
+      "es": "Taierzhuang, abril de 1938. Los japoneses han entrado por el norte de la ciudad amurallada y ocupan media ciudad: el templo del Dios de la Ciudad, la mezquita, el pabellón Wenchang. La 31.ª División de Chi Fengcheng, a la que le quedan pocos hombres, aguanta junto a la puerta sur. De noche, la artillería y los aviones japoneses no se atreven a disparar tan cerca de los suyos. Sal con tu escuadra y recupera la ciudad calle a calle.",
+      "en": "Taierzhuang, April 1938. The Japanese have broken into the north of the walled town and hold half of it: the City God Temple, the mosque, the Wenchang Pavilion. Chi Fengcheng's 31st Division, with few men left, is holding on by the south gate. At night the Japanese artillery and aircraft dare not fire so close to their own men. Go out with your squad and take back the town street by street."
+     },
+     "narracion_inicio": {
+      "es": "Medianoche. El Gran Canal huele a barro y a ceniza. Detrás de la puerta sur, la escuadra de Ma Shouyi se prepara en silencio. Han pedido voluntarios para salir esta noche, y se han presentado cincuenta y siete.\nCada uno lleva un fusil, un saco de granadas de mango y, muchos, un dadao a la espalda. El capitán apunta sus nombres en una lista. Nadie pregunta para qué.\nMa Shouyi se ata bien las sandalias de paja: no hacen ruido sobre los escombros. Reza en voz baja lo que le enseñó su madre.\nAl norte se oye la ciudad ocupada: un perro que ladra, una puerta que golpea con el viento, una conversación en japonés junto a una hoguera. Y, a lo lejos, el motor de un carro que se calienta.\nEl capitán levanta la mano. Ma Shouyi se agacha y cruza la calle pegado a la pared. Esta noche hay que recuperar las casas una a una, y cada pared tiene un oído al otro lado.",
+      "en": "Midnight. The Grand Canal smells of mud and ash. Behind the south gate, Ma Shouyi's squad gets ready in silence. Volunteers were asked for tonight's sortie, and fifty-seven came forward.\nEach of them carries a rifle, a bag of stick grenades and, many of them, a dadao on their back. The captain writes their names on a list. Nobody asks what for.\nMa Shouyi ties his straw sandals tight: they make no sound on the rubble. Under his breath he says the prayer his mother taught him.\nFrom the north comes the sound of the occupied town: a dog barking, a door banging in the wind, a conversation in Japanese beside a fire. And far off, the engine of a tank warming up.\nThe captain raises his hand. Ma Shouyi crouches and crosses the street pressed against the wall. Tonight the houses must be taken back one by one, and every wall has an ear on the other side."
+     },
+     "narracion_fin": {
+      "es": "Al amanecer, Ma Shouyi está sentado en el patio del pabellón Wenchang, con la espalda contra una columna. De la escuadra de cincuenta y siete quedan pocos. No pregunta cuántos.\nEl siete de abril, el cuerpo de Tang Enbo cae por el norte sobre los japoneses y la ciudad queda libre. Es la primera gran victoria china de la guerra, y la noticia corre por todo el país.\nPero la alegría dura poco. En mayo cae Xuzhou. En junio, para frenar el avance japonés, el mando chino rompe los diques del río Amarillo en Huayuankou. El agua cubre miles de aldeas de Henan. Mueren centenares de miles de campesinos, y millones se quedan sin casa. Una de esas aldeas es la de Ma Shouyi.",
+      "en": "At dawn Ma Shouyi is sitting in the courtyard of the Wenchang Pavilion, his back against a column. Of the squad of fifty-seven, few are left. He does not ask how many.\nOn the seventh of April, Tang Enbo's corps falls on the Japanese from the north and the town is free. It is China's first great victory of the war, and the news runs through the whole country.\nBut the joy is short-lived. In May Xuzhou falls. In June, to stop the Japanese advance, the Chinese command breaks the dikes of the Yellow River at Huayuankou. The water covers thousands of villages in Henan. Hundreds of thousands of farmers die, and millions are left homeless. One of those villages is Ma Shouyi's."
+     }
+    },
+    {
+     "mapa": "h_changsha",
+     "equipo": "B",
+     "vehiculos": {
+      "B": {"tanque": "", "tanque_pesado": "", "blindado": "", "caza": "", "bombardero": ""}
+     },
+     "plantilla": "defensa",
+     "dificultad": "normal",
+     "semilla": 47003,
+     "bots": 12,
+     "hora": "dia",
+     "clima": "lluvia",
+     "nombre": {
+      "es": "El horno celestial",
+      "en": "The Heavenly Furnace"
+     },
+     "capitulo": {
+      "es": "Capítulo 3",
+      "en": "Chapter 3"
+     },
+     "briefing": {
+      "es": "Changsha, 1 de enero de 1942. Tres divisiones japonesas han cruzado tres ríos y llegan a las puertas de la ciudad. El 10.º Cuerpo tiene orden de no retroceder: mientras aguante, el general Xue Yue cierra a los japoneses por los flancos. Defiende tus posiciones y el depósito de munición del barrio sur. La artillería del monte Yuelu te apoya desde la otra orilla del río Xiang.",
+      "en": "Changsha, 1 January 1942. Three Japanese divisions have crossed three rivers and reached the gates of the city. The 10th Corps is ordered not to give ground: as long as it holds, General Xue Yue closes in on the Japanese from the flanks. Defend your positions and the ammunition dump in the southern district. The artillery on Mount Yuelu supports you from across the Xiang River."
+     },
+     "narracion_inicio": {
+      "es": "Cae aguanieve sobre Changsha. Es raro: en Hunan casi nunca hace un frío así, y hace unos días hasta nevó. Las gotas heladas se derriten sobre los cañones calientes y sisean.\nTan Fuqing cava una trinchera entre las ruinas de una tienda de sedas. Esta ciudad ya ardió una vez, en noviembre de mil novecientos treinta y ocho, cuando las propias autoridades la incendiaron por error, con miedo a un ataque que no llegó. Tan vio aquel fuego desde la otra orilla. Muchos vecinos no salieron.\nEn el hospital Xiangya, Su Wenying hierve vendas en un caldero. Por la ventana rota entra el sonido de la batalla: cañonazos al este, ametralladoras al sur y, de vez en cuando, el silbido de un proyectil que cruza el río desde el monte Yuelu.\nLos japoneses dicen que pasarán el Año Nuevo en Changsha. Hoy es primero de enero.\nTan oye gritos en japonés detrás del humo y el chasquido de las cadenas de un carro sobre los adoquines helados. Se sopla los dedos y carga el fusil. Detrás de él está el hospital.",
+      "en": "Sleet is falling on Changsha. That is rare: it is almost never this cold in Hunan, and a few days ago it even snowed. The icy drops melt on the hot gun barrels and hiss.\nTan Fuqing is digging a trench in the ruins of a silk shop. This city has burned once already, in November nineteen thirty-eight, when its own authorities set it alight by mistake, afraid of an attack that never came. Tan watched that fire from the far bank. Many people never got out.\nIn the Xiangya Hospital, Su Wenying is boiling bandages in a cauldron. Through the broken window comes the sound of the battle: gunfire to the east, machine guns to the south and, now and then, the whistle of a shell crossing the river from Mount Yuelu.\nThe Japanese say they will spend New Year in Changsha. Today is the first of January.\nTan hears shouts in Japanese behind the smoke and the clatter of tank tracks on the frozen cobbles. He blows on his fingers and loads his rifle. Behind him is the hospital."
+     },
+     "narracion_fin": {
+      "es": "El cinco de enero, los japoneses se quedan sin munición y sin comida, y el general Anami ordena la retirada. Por todos los caminos del norte, en la nieve fundida y el barro, les esperan emboscadas. Es el «horno celestial» de Xue Yue.\nEn las calles de Changsha, Su Wenying y otras enfermeras recorren las ruinas buscando heridos de los dos bandos. Tan Fuqing la ayuda a llevar una camilla. No dicen nada. Tienen frío.\nEn el resto de Asia, todo son derrotas aliadas: Hong Kong, Malasia, Filipinas. Por eso los periódicos del mundo hablan de Changsha. Los partes de los dos ejércitos dan cifras de muertos imposibles de creer; nadie sabe las verdaderas.\nUnos meses después, a Tan Fuqing le dicen que hacen falta soldados en la India. Nunca ha montado en un avión.",
+      "en": "On the fifth of January the Japanese run out of ammunition and food, and General Anami orders the retreat. On every road to the north, in the slush and the mud, ambushes are waiting. It is Xue Yue's “heavenly furnace”.\nIn the streets of Changsha, Su Wenying and other nurses comb the ruins for the wounded of both sides. Tan Fuqing helps her carry a stretcher. They say nothing. They are cold.\nEverywhere else in Asia the Allies are losing: Hong Kong, Malaya, the Philippines. That is why the world's newspapers talk about Changsha. Both armies' reports give death tolls impossible to believe; nobody knows the real ones.\nA few months later, Tan Fuqing is told that soldiers are needed in India. He has never been in an aeroplane."
+     }
+    },
+    {
+     "mapa": "h_yenangyaung",
+     "equipo": "A",
+     "aliados": {
+      "A": [{"nacion": "reino_unido", "proporcion": 0.25}]
+     },
+     "plantilla": "rescate",
+     "nombres_objetivos": [
+      null,
+      {
+       "es": "los prisioneros británicos e indios",
+       "en": "the British and Indian prisoners"
+      }
+     ],
+     "dificultad": "normal",
+     "semilla": 47004,
+     "bots": 12,
+     "hora": "dia",
+     "clima": "despejado",
+     "nombre": {
+      "es": "Los pozos de petróleo",
+      "en": "The Oil Wells"
+     },
+     "capitulo": {
+      "es": "Capítulo 4",
+      "en": "Chapter 4"
+     },
+     "briefing": {
+      "es": "Yenangyaung, Birmania, 18 de abril de 1942. Una división británica, unos siete mil hombres, está cercada entre los pozos de petróleo en llamas y sin agua. El 113.º Regimiento de la Nueva 38.ª División china ataca desde el norte, con el apoyo de carros británicos. Cruza el cauce del Pin Chaung, entra en las líneas japonesas, libera a los prisioneros y tráelos con vida.",
+      "en": "Yenangyaung, Burma, 18 April 1942. A British division, some seven thousand men, is surrounded among the burning oil wells, without water. The 113th Regiment of the Chinese New 38th Division attacks from the north, supported by British tanks. Cross the bed of the Pin Chaung, get into the Japanese lines, free the prisoners and bring them back alive."
+     },
+     "narracion_inicio": {
+      "es": "Hace cuarenta y seis grados a la sombra, y no hay sombra. El cielo está negro: los británicos han volado los pozos de petróleo para que no los aprovechen los japoneses, y el humo tapa el sol a mediodía.\nGu Haoran se seca el sudor con la manga. China ha mandado sus mejores divisiones a Birmania para defender la carretera por la que llegan las armas de los aliados. Pero el frente se hunde por todas partes.\nUn oficial británico ha llegado al puesto de mando con la cara gris de polvo. Gu traduce: al otro lado del río hay siete mil hombres cercados, sin agua, con heridos y prisioneros en manos japonesas. Piden ayuda.\nDetrás de Gu, los carros Stuart británicos calientan los motores con un rugido grave. Delante, en el cauce casi seco del Pin Chaung, se oyen las ametralladoras japonesas, pacientes, esperando.\nEl coronel Liu Fang-wu se ajusta el casco y sonríe, como si fuera un día de maniobras. «Vamos», dice. Gu cierra el cuaderno y lo guarda en el bolsillo del pecho.",
+      "en": "It is forty-six degrees in the shade, and there is no shade. The sky is black: the British have blown up the oil wells so the Japanese cannot use them, and at noon the smoke hides the sun.\nGu Haoran wipes the sweat away with his sleeve. China has sent its best divisions to Burma to defend the road along which the Allies' weapons arrive. But the front is collapsing everywhere.\nA British officer has reached the command post, his face grey with dust. Gu translates: across the river seven thousand men are surrounded, without water, with wounded men and prisoners in Japanese hands. They are asking for help.\nBehind Gu, the British Stuart tanks warm their engines with a deep roar. Ahead, in the almost dry bed of the Pin Chaung, the Japanese machine guns wait patiently.\nColonel Liu Fang-wu adjusts his helmet and smiles, as if it were a day of manoeuvres. “Let's go,” he says. Gu closes his notebook and tucks it into his breast pocket."
+     },
+     "narracion_fin": {
+      "es": "El diecinueve de abril, los soldados británicos e indios cruzan el Pin Chaung con sus heridos y sus mulas. Muchos lloran de sed. Los soldados chinos les pasan sus cantimploras.\nGu Haoran apunta doscientos nombres más en el cuaderno: los muertos del regimiento.\nLa victoria no salva Birmania. En mayo, los japoneses cortan la carretera y el ejército aliado se retira hacia la India por montañas y selvas, con el monzón encima. La Nueva 38.ª División de Sun Li-jen llega entera a la India. Otras divisiones chinas se pierden en la selva, y miles de hombres mueren de hambre y de enfermedad.\nEn la India, en un campo llamado Ramgarh, los americanos esperan con fusiles nuevos.",
+      "en": "On the nineteenth of April, the British and Indian soldiers cross the Pin Chaung with their wounded and their mules. Many are crying from thirst. The Chinese soldiers pass them their canteens.\nGu Haoran writes two hundred more names in the notebook: the regiment's dead.\nThe victory does not save Burma. In May the Japanese cut the road and the Allied army retreats towards India over mountains and through jungle, with the monsoon coming down. Sun Li-jen's New 38th Division reaches India intact. Other Chinese divisions are lost in the jungle, and thousands of men die of hunger and disease.\nIn India, at a camp called Ramgarh, the Americans are waiting with new rifles."
+     }
+    },
+    {
+     "mapa": "h_hukawng",
+     "equipo": "A",
+     "aliados": {
+      "A": [{"nacion": "eeuu", "proporcion": 0.25}]
+     },
+     "plantilla": "emboscada",
+     "dificultad": "normal",
+     "semilla": 47005,
+     "bots": 12,
+     "hora": "atardecer",
+     "clima": "lluvia",
+     "nombre": {
+      "es": "La hierba alta de Walawbum",
+      "en": "The Tall Grass of Walawbum"
+     },
+     "capitulo": {
+      "es": "Capítulo 5",
+      "en": "Chapter 5"
+     },
+     "briefing": {
+      "es": "Valle de Hukawng, norte de Birmania, marzo de 1944. Los Merodeadores de Merrill han cortado la carretera de Kamaing en Walawbum, detrás de la 18.ª División japonesa. El 113.º Regimiento chino llega a relevarlos, con los carros Stuart del 1.er Grupo Provisional. Espera a los japoneses junto al camino, abre fuego por sorpresa y aguanta su contraataque.",
+      "en": "Hukawng Valley, northern Burma, March 1944. Merrill's Marauders have cut the Kamaing Road at Walawbum, behind the Japanese 18th Division. The Chinese 113th Regiment arrives to relieve them, with the Stuart tanks of the 1st Provisional Tank Group. Wait for the Japanese by the road, open fire by surprise and hold against their counterattack."
+     },
+     "narracion_inicio": {
+      "es": "La hierba del valle es más alta que un hombre a caballo. Cuando sopla el viento, suena como el mar. Y cuando no sopla, no se oye nada, y eso es peor.\nGu Haoran es ahora teniente. En Ramgarh aprendió a usar la bazuca y a pedir fuego de artillería por radio. Sus hombres llevan fusiles americanos y botas nuevas que todavía hacen daño.\nDetrás de su compañía avanzan tres carros Stuart con tripulaciones chinas; en algunos va también un americano. Los carristas apenas ven nada en esta hierba: a veces no distinguen a amigos de enemigos. Por eso Gu camina delante, por radio, guiándolos.\nLlueve aunque no es todavía el monzón. Las hojas gotean. Unos soldados americanos, flacos y barbudos, salen de la selva y les dan la mano: son los Merodeadores, que llevan días aguantando en el camino.\nA lo lejos, hacia el norte, se oye el rumor de una columna que se acerca: motores, ruedas de carros de mulas y voces en japonés. Gu se tumba en el barro y levanta el puño.",
+      "en": "The grass in the valley is taller than a man on horseback. When the wind blows it sounds like the sea. And when it does not blow you hear nothing, which is worse.\nGu Haoran is a lieutenant now. At Ramgarh he learned to use a bazooka and to call for artillery fire by radio. His men carry American rifles and new boots that still hurt.\nBehind his company come three Stuart tanks with Chinese crews; some carry an American too. The tank crews can barely see anything in this grass: sometimes they cannot tell friend from foe. So Gu walks ahead, guiding them by radio.\nIt is raining even though the monsoon has not come yet. The leaves drip. Some American soldiers, thin and bearded, come out of the jungle and shake their hands: they are the Marauders, who have been holding the road for days.\nFar off to the north comes the rumble of an approaching column: engines, the wheels of mule carts and voices in Japanese. Gu lies down in the mud and raises his fist."
+     },
+     "narracion_fin": {
+      "es": "Por la noche, los japoneses se retiran abriendo un camino por la selva. Se llevan a sus heridos y se pierden entre los árboles.\nPor primera vez desde mil novecientos treinta y siete, Gu Haoran ve a un ejército japonés retirarse delante de soldados chinos que tienen tantas balas como ellos. Los hombres de su compañía se ríen, nerviosos, y se pasan cigarrillos americanos.\nGu escribe en el cuaderno pocos nombres esta vez. Luego, al margen, escribe otra cosa: la fecha, y la palabra «adelante».\nLa carretera de Ledo avanza detrás de ellos, kilómetro a kilómetro, abierta por ingenieros con excavadoras. Su destino es Myitkyina, la ciudad del aeródromo.",
+      "en": "At night the Japanese withdraw, cutting a path through the jungle. They take their wounded and vanish among the trees.\nFor the first time since nineteen thirty-seven, Gu Haoran watches a Japanese army retreat before Chinese soldiers who have as many bullets as they do. The men of his company laugh nervously and pass round American cigarettes.\nThis time Gu writes few names in the notebook. Then, in the margin, he writes something else: the date, and the word “forward”.\nThe Ledo Road pushes on behind them, kilometre by kilometre, opened by engineers with bulldozers. Its goal is Myitkyina, the town with the airfield."
+     }
+    },
+    {
+     "mapa": "h_myitkyina",
+     "equipo": "A",
+     "aliados": {
+      "A": [{"nacion": "eeuu", "proporcion": 0.2}]
+     },
+     "vehiculos": {
+      "A": {"tanque": "", "tanque_pesado": "", "blindado": ""}
+     },
+     "plantilla": "asalto",
+     "dificultad": "dificil",
+     "semilla": 47006,
+     "bots": 14,
+     "hora": "dia",
+     "clima": "lluvia",
+     "nombre": {
+      "es": "El mercader de Venecia",
+      "en": "The Merchant of Venice"
+     },
+     "capitulo": {
+      "es": "Capítulo 6",
+      "en": "Chapter 6"
+     },
+     "briefing": {
+      "es": "Myitkyina, Birmania, 17 de mayo de 1944. Después de cruzar a pie las montañas Kumon, los regimientos chinos y los Merodeadores caen por sorpresa sobre el aeródromo. Toma la pista, sigue hacia el aeródromo del norte y la estación del ferrocarril, y aguanta allí: los japoneses defenderán la ciudad hasta el final.",
+      "en": "Myitkyina, Burma, 17 May 1944. After crossing the Kumon Mountains on foot, the Chinese regiments and the Marauders fall on the airfield by surprise. Take the runway, push on to the north airfield and the railway station, and hold there: the Japanese will defend the town to the end."
+     },
+     "narracion_inicio": {
+      "es": "Tan Fuqing cruzó el Himalaya en un avión de carga, sentado sobre cajas de munición, vomitando en su casco. Luego vinieron Ramgarh, el fusil americano y tres semanas de marcha por las montañas Kumon, con mulas que se despeñaban y lluvia que no paraba nunca.\nAhora está tumbado en la linde de la selva, frente a una pista de tierra roja. Al fondo se ven las casas de Myitkyina y, detrás, el ancho río Irawadi.\nLos japoneses no los esperan: nadie creía que se pudiera llegar por las montañas. Junto a la pista solo se ven unos pocos centinelas bajo la lluvia.\nUn radiotelegrafista americano tiene preparada una contraseña para cuando la pista sea suya: «Merchant of Venice», el mercader de Venecia. A Tan le hace gracia. No sabe quién es ese mercader.\nSuena un silbato. Tan se levanta y corre por la hierba mojada hacia la pista, con el agua hasta los tobillos y el corazón en la garganta.",
+      "en": "Tan Fuqing crossed the Himalayas in a cargo plane, sitting on ammunition boxes and being sick into his helmet. Then came Ramgarh, the American rifle and three weeks of marching over the Kumon Mountains, with mules falling off the paths and rain that never stopped.\nNow he lies at the edge of the jungle, facing a runway of red earth. Beyond it are the houses of Myitkyina and, behind them, the broad Irrawaddy River.\nThe Japanese are not expecting them: nobody believed the mountains could be crossed. Beside the runway only a few sentries can be seen in the rain.\nAn American radio operator has a codeword ready for when the runway is theirs: “Merchant of Venice”. Tan finds it funny. He does not know who that merchant is.\nA whistle blows. Tan gets up and runs through the wet grass towards the runway, water up to his ankles and his heart in his throat."
+     },
+     "narracion_fin": {
+      "es": "La pista cae en pocas horas. Esa misma tarde aterrizan los primeros planeadores con refuerzos, y la radio manda la contraseña.\nPero la ciudad no cae. Dos ataques chinos se estrellan contra las trincheras japonesas y muchos compañeros de Tan no vuelven. Empieza un asedio de once semanas bajo el monzón, con las trincheras inundadas, fiebres, disentería y barro hasta las rodillas.\nEl uno de agosto, el general japonés Mizukami, que tenía orden de defender la ciudad hasta la muerte, saca a sus últimos hombres al otro lado del río y se quita la vida. El tres de agosto, Myitkyina es libre.\nEn enero de mil novecientos cuarenta y cinco, la carretera de Ledo se une con la vieja carretera de Birmania. Los primeros camiones llegan a China en febrero. Tan Fuqing va sentado en uno de ellos, de vuelta a casa.",
+      "en": "The runway falls within hours. That same afternoon the first gliders land with reinforcements, and the radio sends the codeword.\nBut the town does not fall. Two Chinese attacks are smashed against the Japanese trenches, and many of Tan's comrades do not come back. A siege of eleven weeks begins under the monsoon, with flooded trenches, fever, dysentery and mud up to the knees.\nOn the first of August, the Japanese general Mizukami, who had been ordered to defend the town to the death, takes his last men across the river and takes his own life. On the third of August, Myitkyina is free.\nIn January nineteen forty-five, the Ledo Road joins the old Burma Road. The first lorries reach China in February. Tan Fuqing is sitting in one of them, on his way home."
+     }
+    }
+   ]
+  }
+ ]
+}

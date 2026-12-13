@@ -1,7 +1,58 @@
 """Armas en la simulación: disparos de bala, proyectiles, granadas, explosiones, minas y herramientas de clase.
 
-La dispersión depende de la postura y del movimiento; el daño baja con la distancia; los blindajes reducen lo que no
-penetra. Cada disparo emite un evento para el sonido, y las balas que pasan cerca de alguien le avisan («bala_pasa»).
+La dispersión depende de la postura y del movimiento; los blindajes reducen lo que no penetra. Cada disparo emite un
+evento para el sonido, y las balas que pasan cerca de alguien le avisan («bala_pasa»).
+
+Física realista (1.4.8), sin motor externo, determinista y la misma en el juego sin conexión y en el servidor:
+- Las balas ya no son rayos instantáneos: vuelan (Bala, paso_balas) con la velocidad de salida de su arma, caen, frenan
+  con el aire (modelo G1) y se las lleva el viento (balistica.py). Atraviesan setos, madera, alambradas y chapa perdiendo
+  velocidad y daño; la piedra, el ladrillo, el hormigón, los sacos terreros, el terreno y el agua las paran. El daño
+  baja con la energía que le queda a la bala ((v/v0)², mínimo 0,2). Viven como mucho su alcance o 3 segundos.
+- Los blindados se resuelven por caras y ángulo (blindaje.py): rebotes, penetraciones y subsistemas rotos.
+- Las granadas rebotan en 3D según la superficie y después ruedan; las explosiones grandes empujan (onda expansiva) y
+  las bombas y obuses hunden cráteres en tierra blanda (mapa.añadir_crater).
+
+CONTRATO DE EVENTOS DE LA FÍSICA (1.4.8) para el sonido y la voz. Posiciones [x, y, z] en metros del mapa; «quien» es el
+id del soldado que dispara o lanza; «tripulacion», los ids de los ocupantes del vehículo. instantanea.py los filtra:
+los que llevan «para» solo llegan a ese jugador; los demás, a quien esté dentro de su alcance (ALCANCE_EVENTO), y los de
+SIEMPRE_A_LOS_SUYOS además siempre a «quien», a la «tripulacion» y a los «afectados».
+
+bala_pasa (privado, para = el que la oye; solo balas enemigas y solo a jugadores humanos). Ya existía; ahora:
+	pos: punto de máximo acercamiento (CPA) de la trayectoria a la CABEZA del que la oye, en 3D (antes era su pecho).
+	supersonica: bool, la bala va a más de 343 m/s en ese punto (chasquido de onda de choque) o no (silbido).
+	distancia: metros entre la trayectoria y su cabeza (0 a 5).   velocidad: m/s de la bala en el CPA.
+	dir: [dx, dy, dz] unitaria, hacia donde va la bala (para el Doppler).   desde: [x, y, z] boca del arma.
+	arma, quien.
+impacto (ya existía): añade «atraviesa»: True y «material_bala» ("vegetacion", "vegetacion_ligera", "madera", "chapa",
+	"alambre") cuando la bala entra en algo blando y sigue; «rebote»: bool cuando pega en blindaje sin entrar.
+rebote_blindaje (alcance 300 m; siempre a quien y a la tripulación): algo pega en un blindado y no entra.
+	pos, vehiculo, tipo_vehiculo, zona ("frontal", "lateral", "trasero", "techo"), angulo (grados con la normal),
+	grosor y efectivo (mm), penetracion (mm del arma en ese momento), arma, quien, tripulacion,
+	rebota: True si sale desviada de verdad (rasante: una bala o un proyectil nuevo sale rebotado); False si se ha
+	deshecho o ha estallado contra el acero.
+penetracion_blindaje (alcance 300 m; siempre a quien y a la tripulación): entra. Mismos campos menos «rebota».
+subsistema_dañado (alcance 300 m; siempre a la tripulación): vehiculo, tipo_vehiculo, parte ("orugas", "ruedas",
+	"motor", "torreta"), pos, motivo ("impacto", "mina"), tripulacion, segundos (lo que tarda la tripulación en
+	arreglarlo sola; un ingeniero lo arregla antes). Orugas o ruedas: inmovilizado; motor: la mitad de velocidad
+	máxima; torreta: gira al 40 %.
+subsistema_reparado (alcance 120 m; siempre a la tripulación): vehiculo, tipo_vehiculo, parte, pos, quien (el
+	ingeniero, o None si lo ha arreglado la tripulación), tripulacion.
+granada_rebota (alcance 60 m): pos, superficie ("piedra", "hormigon", "metal", "roca", "escombros", "madera",
+	"camino", "hierba", "tierra", "arena", "barro", "nieve", "vegetacion"), fuerza 0..1 (velocidad normal / 12 m/s),
+	bote (1, 2, 3...), quien. «granada_cae» sigue saliendo una vez, en el primer contacto.
+onda_expansiva (alcance 600 m; siempre a los afectados): pos, potencia 0..1, radio (m que alcanza el empujón),
+	afectados (ids empujados), derribados (ids tirados cuerpo a tierra), vehiculos (ids de los ligeros sacudidos), arma.
+crater (sin filtro de distancia: el relieve cambia para todos; el cliente en red lo hunde igual con
+	mapa.añadir_crater): pos [x, y, z del fondo], radio (3-5 m), profundidad (0,6-1,4 m), id, superficie (código), arma.
+vehiculo_choque (alcance 400 m; ya existía): vehiculo, pos, fuerza (m/s de choque), contra ("vehiculo", "edificio",
+	el tipo de obstáculo, "limite", "suelo", "agua"...), masa (kg); entre vehículos además otro, masa_otro (kg, None si
+	es inamovible) e impulso (kg·m/s que ha cambiado el vehículo). vehiculo_roce: lo mismo, más flojo.
+vehiculo_bache (alcance 120 m): vehiculo, pos, fuerza 0..1, superficie (código): suspensión al pasar deprisa por un
+	cráter, una zanja o un cambio brusco de pendiente.
+vehiculo_derrape (alcance 120 m): vehiculo, pos, fuerza 0..1, superficie (código): derrape suave en barro, nieve o arena.
+turbulencia (privado, para cada ocupante de un avión o helicóptero): vehiculo, pos, fuerza 0..1 (tormenta).
+viento (sin posición: a todos): rumbo (de donde viene, grados, 0 = del norte), mps, antes [rumbo, mps], clima,
+	cambiando: True (rola poco a poco hacia ese valor). La instantánea trae siempre «viento»: [rumbo, m/s].
 """
 from __future__ import annotations
 
@@ -9,13 +60,14 @@ import math
 from typing import TYPE_CHECKING
 
 from ..mundo import geometria as geo
-from . import datos
+from . import balistica, blindaje, clima, datos, vehiculos_fisica
 from .entidades import Mina, Proyectil, Soldado, distancia
 
 if TYPE_CHECKING:
 	from .simulacion import Simulacion
 
 GRAVEDAD = 9.81
+VIENTO_PROYECTIL = 0.0045    # 1/s: cuánto acelera el viento a un proyectil lento (mortero, obús, bomba) por m/s de viento
 DISP_POSTURA = {"pie": 1.0, "agachado": 0.65, "tumbado": 0.4}
 
 
@@ -210,7 +262,7 @@ def paso_armas_soldado(sim: "Simulacion", s: Soldado, dt: float) -> None:
 			   silenciada=bool(d.get("silenciada")), ultimo=r.cargador <= 0)
 	if modo == "bala":
 		for _ in range(max(1, int(d.get("perdigones", 1)))):
-			bala(sim, s, origen, rumbo, cabeceo, d, r.arma, disp, excluir)
+			bala(sim, s, origen, rumbo, cabeceo, d, r.arma, disp, excluir, vel_base)
 	elif modo == "llama":
 		llamarada(sim, s, origen, rumbo, d, r.arma)
 	elif modo == "mortero":
@@ -283,74 +335,280 @@ def objetivos_soldado(sim: "Simulacion", s: Soldado):
 	return (s.pecho, r)
 
 
-def bala(sim: "Simulacion", tirador: Soldado, origen, rumbo, cabeceo, d: dict, arma: str, disp: float, excluir_vehiculo=None) -> None:
+class Bala:
+	"""Una bala en vuelo (1.4.8). No es una entidad: no va en la instantánea; lo que se oye son sus eventos."""
+	__slots__ = ("pos", "vel", "origen", "tirador", "equipo", "arma", "d", "v0", "cb", "pen0", "frag", "alcance", "recorrido", "t",
+				 "excluir", "rebotada", "avisados", "daño_mult")
+
+	def velocidad(self) -> float:
+		v = self.vel
+		return math.sqrt(v[0] * v[0] + v[1] * v[1] + v[2] * v[2])
+
+
+def bala(sim: "Simulacion", tirador: Soldado, origen, rumbo, cabeceo, d: dict, arma: str, disp: float, excluir_vehiculo=None,
+		 vel_base=(0.0, 0.0, 0.0)) -> Bala:
+	"""Dispara una bala: sale con la velocidad de su arma (más la del vehículo desde el que se dispara) y vuela en
+	paso_balas(). La dispersión es la de siempre (postura, movimiento, supresión)."""
 	rumbo += sim.rng.gauss(0, disp * 0.5)
 	cabeceo += sim.rng.gauss(0, disp * 0.5)
-	alcance = float(d.get("alcance", 100))
+	v0, cb, pen = balistica.parametros(d)
 	dx, dy, dz = geo.direccion(rumbo, cabeceo)
-	vec = (dx * alcance, dy * alcance, dz * alcance)
-	fin = (origen[0] + vec[0], origen[1] + vec[1], origen[2] + vec[2])
-	golpe = sim.mapa.rayo(origen, fin, paso=2.5)
-	mejor_t = golpe[0] if golpe else 1.0
-	mejor = ("mapa", golpe) if golpe else None
-	cerca = []
+	b = Bala()
+	b.pos = [float(origen[0]), float(origen[1]), float(origen[2])]
+	b.vel = [dx * v0 + vel_base[0], dy * v0 + vel_base[1], dz * v0 + vel_base[2]]
+	b.origen = [round(float(c), 1) for c in origen]
+	b.tirador = tirador.id
+	b.equipo = tirador.equipo
+	b.arma = arma
+	b.d = d
+	b.v0, b.cb, b.pen0 = v0, cb, pen
+	b.frag = balistica.fragilidad(d)
+	b.alcance = float(d.get("alcance", 100))
+	b.recorrido = 0.0
+	b.t = 0.0
+	b.excluir = excluir_vehiculo
+	b.rebotada = False
+	b.avisados = None
+	b.daño_mult = 1.0
+	sim.balas.append(b)
+	return b
+
+
+def _material_impacto(sim, g, punto) -> str:
+	"""El material que suena donde pega una bala que se para (o que entra en algo)."""
+	if g[1] == "edificio":
+		return {"madera": "madera", "ladrillo": "piedra", "piedra": "piedra", "hormigon": "hormigon", "adobe": "tierra"}.get(g[2].material, "piedra")
+	if g[1] == "obstaculo":
+		return g[2].material
+	if g[1] == "agua":
+		return "agua"
+	sup = sim.mapa.superficie_terreno(punto[0], punto[1])
+	return {2: "arena", 3: "piedra", 5: "piedra", 9: "hormigon", 7: "madera"}.get(sup, "tierra")
+
+
+def _salida_cilindro(a, u, o) -> float:
+	"""Metros desde a (dentro o en el borde de un cilindro) hasta salir de él siguiendo u (unitaria, horizontal)."""
+	fx, fy = a[0] - o.x, a[1] - o.y
+	aa = u[0] * u[0] + u[1] * u[1]
+	if aa < 1e-9:
+		return 0.3
+	b = 2 * (fx * u[0] + fy * u[1])
+	c = fx * fx + fy * fy - o.radio * o.radio
+	disc = b * b - 4 * aa * c
+	if disc <= 0:
+		return 0.3
+	return max(0.3, (-b + math.sqrt(disc)) / (2 * aa))
+
+
+def paso_balas(sim: "Simulacion", dt: float) -> None:
+	"""Mueve todas las balas en vuelo: integra su trayectoria (balistica.integrar) y resuelve lo que encuentran en el
+	tramo recorrido en este paso (soldados, vehículos, objetivos, edificios, obstáculos, terreno y agua), con las que
+	atraviesan materiales blandos y las que pasan cerca de alguien («bala_pasa» en el punto de máximo acercamiento)."""
+	balas = sim.balas
+	if not balas:
+		return
+	viento = clima.vector_viento(sim)
+	blancos = []
 	for o in sim.soldados.values():
-		if o.id == tirador.id or not o.vivo:
+		if not o.vivo:
 			continue
 		obj = objetivos_soldado(sim, o)
-		if obj is None:
-			continue
-		t, dmin, tmin = _rayo_esfera(origen, vec, obj[0], obj[1])
-		if t is not None and t < mejor_t:
-			mejor_t, mejor = t, ("soldado", o)
-		elif t is None and dmin < 3.0 and tmin < mejor_t and o.equipo != tirador.equipo:
-			cerca.append(o)
-	for v in sim.vehiculos.values():
-		if v.destruido or v.id == excluir_vehiculo:
-			continue
-		c = (v.pos[0], v.pos[1], v.pos[2] + float(v.datos.get("alto", 2)) * 0.5)
-		t, dmin, _ = _rayo_esfera(origen, vec, c, float(v.datos.get("radio", 2)) * 0.85)
-		if t is not None and t < mejor_t:
-			mejor_t, mejor = t, ("vehiculo", v)
-	for ob in sim.objetivos.values():
-		if ob.destruido:
-			continue
-		t, _, _ = _rayo_esfera(origen, vec, ob.pos, ob.radio)
-		if t is not None and t < mejor_t:
-			mejor_t, mejor = t, ("objetivo", ob)
-	distancia_impacto = mejor_t * alcance
-	caida = float(d.get("caida", 0.5))
-	factor = 1.0 if distancia_impacto < alcance * 0.4 else 1.0 - caida * (distancia_impacto - alcance * 0.4) / (alcance * 0.6)
-	punto = [origen[0] + vec[0] * mejor_t, origen[1] + vec[1] * mejor_t, origen[2] + vec[2] * mejor_t]
-	for o in cerca[:2]:
-		o.supresion = min(1.0, o.supresion + 0.25)
-		sim.evento("bala_pasa", para=o.id, pos=[round(v, 1) for v in o.pecho], desde=[round(v, 1) for v in origen])
-	if mejor is None:
+		if obj is not None:
+			blancos.append((o, obj[0], obj[1]))
+	vivas = []
+	nuevas: list = []
+	for b in balas:
+		try:
+			if _avanzar_bala(sim, b, dt, viento, blancos, nuevas):
+				vivas.append(b)
+		except Exception:
+			import logging
+			logging.getLogger("simulacion").exception("Fallo al mover una bala")
+	sim.balas = vivas + nuevas
+
+
+def _avanzar_bala(sim, b: Bala, dt: float, viento, blancos, nuevas) -> bool:
+	"""Un paso de una bala. Devuelve si sigue volando."""
+	p0 = (b.pos[0], b.pos[1], b.pos[2])
+	v_ini = b.velocidad()
+	balistica.integrar(b.pos, b.vel, b.cb, viento, dt)
+	b.t += dt
+	v_fin = b.velocidad()
+	p1 = [b.pos[0], b.pos[1], b.pos[2]]
+	sx, sy, sz = p1[0] - p0[0], p1[1] - p0[1], p1[2] - p0[2]
+	largo = math.sqrt(sx * sx + sy * sy + sz * sz)
+	if largo < 1e-6:
+		return False
+	acaba = False
+	resto = b.alcance - b.recorrido
+	if largo > resto:
+		f = max(0.0, resto) / largo
+		p1 = [p0[0] + sx * f, p0[1] + sy * f, p0[2] + sz * f]
+		acaba = True
+	u = (sx / largo, sy / largo, sz / largo)
+	a = p0
+	parada = None                                  # punto donde se para la bala (o None)
+	golpeado = None
+	for _ in range(4):                             # cada vuelta, un material blando atravesado
+		seg = (p1[0] - a[0], p1[1] - a[1], p1[2] - a[2])
+		g = sim.mapa.rayo(a, p1, paso=2.5)
+		t_mapa = g[0] if g else 1.0
+		mejor = None
+		minx, maxx = min(a[0], p1[0]) - 1.0, max(a[0], p1[0]) + 1.0
+		miny, maxy = min(a[1], p1[1]) - 1.0, max(a[1], p1[1]) + 1.0
+		for (o, c, r) in blancos:
+			if o.id == b.tirador or not o.vivo or not (minx <= c[0] <= maxx and miny <= c[1] <= maxy):
+				continue
+			t, _, _ = _rayo_esfera(a, seg, c, r)
+			if t is not None and t <= t_mapa and (mejor is None or t < mejor[0]):
+				mejor = (t, "soldado", o)
+		for v in sim.vehiculos.values():
+			if v.destruido or v.id == b.excluir:
+				continue
+			rv = float(v.datos.get("radio", 2)) * 0.85
+			if not (minx - rv <= v.pos[0] <= maxx + rv and miny - rv <= v.pos[1] <= maxy + rv):
+				continue
+			c = (v.pos[0], v.pos[1], v.pos[2] + float(v.datos.get("alto", 2)) * 0.5)
+			t, _, _ = _rayo_esfera(a, seg, c, rv)
+			if t is not None and t <= t_mapa and (mejor is None or t < mejor[0]):
+				mejor = (t, "vehiculo", v)
+		for ob in sim.objetivos.values():
+			if ob.destruido:
+				continue
+			t, _, _ = _rayo_esfera(a, seg, ob.pos, ob.radio)
+			if t is not None and t <= t_mapa and (mejor is None or t < mejor[0]):
+				mejor = (t, "objetivo", ob)
+		if mejor is not None:
+			t = mejor[0]
+			punto = [a[0] + seg[0] * t, a[1] + seg[1] * t, a[2] + seg[2] * t]
+			fr = math.dist(p0, punto) / largo
+			vel = (v_ini + (v_fin - v_ini) * fr) * b.daño_mult
+			golpeado = mejor[2]
+			_bala_pega(sim, b, mejor[1], mejor[2], punto, vel, u, nuevas)
+			parada = punto
+			break
+		if g is None:
+			break
+		punto = [a[0] + seg[0] * t_mapa, a[1] + seg[1] * t_mapa, a[2] + seg[2] * t_mapa]
+		material = _material_impacto(sim, g, punto)
+		blando = ""
+		if g[1] == "obstaculo":
+			blando = balistica.material_bala_obstaculo(g[2])
+		elif g[1] == "edificio":
+			blando = balistica.material_bala_edificio(g[2])
+		fr = math.dist(p0, punto) / largo
+		vel = v_ini + (v_fin - v_ini) * fr
+		sale = balistica.atravesar(vel, blando, b.frag) if blando else 0.0
+		sim.evento("impacto", pos=[round(c, 1) for c in punto], material=material, arma=b.arma, quien=b.tirador,
+				   **({"atraviesa": True, "material_bala": blando} if sale > 0 else {}))
+		if sale <= 0:
+			parada = punto
+			break
+		# Atraviesa: sigue con menos velocidad desde el otro lado (una pared, o el grosor del seto o la cerca).
+		k = sale / max(vel, 1.0)
+		b.vel = [b.vel[0] * k, b.vel[1] * k, b.vel[2] * k]
+		v_fin *= k
+		v_ini *= k
+		grosor = _salida_cilindro(punto, u, g[2]) if g[1] == "obstaculo" else 0.35
+		a = (punto[0] + u[0] * grosor, punto[1] + u[1] * grosor, punto[2] + u[2] * grosor)
+		if math.dist(p0, a) >= math.dist(p0, p1):
+			p1 = list(a)
+			b.pos = list(a)
+			break
+	fin = parada if parada is not None else p1
+	_balas_cerca(sim, b, p0, fin, blancos, golpeado, parada is not None or acaba, v_ini, v_fin, largo)
+	b.recorrido += math.dist(p0, fin)
+	if parada is not None or acaba:
+		return False
+	if b.t >= balistica.VIDA_MAXIMA_S or v_fin < balistica.VELOCIDAD_MINIMA or b.pos[2] < -40:
+		return False
+	return sim.mapa.dentro_mapa(b.pos[0], b.pos[1], -300)
+
+
+def _balas_cerca(sim, b: Bala, p0, p1, blancos, golpeado, termina: bool, v_ini: float, v_fin: float, largo: float) -> None:
+	"""«bala_pasa»: para cada soldado cerca de la trayectoria, el punto de máximo acercamiento (CPA) a su cabeza. Se
+	avisa en el tramo en que la bala pasa de verdad por ese punto (o donde se para, si se para antes)."""
+	seg = (p1[0] - p0[0], p1[1] - p0[1], p1[2] - p0[2])
+	l2 = seg[0] * seg[0] + seg[1] * seg[1] + seg[2] * seg[2]
+	if l2 < 1e-9:
 		return
-	tipo, cosa = mejor
+	minx, maxx = min(p0[0], p1[0]) - 5.0, max(p0[0], p1[0]) + 5.0
+	miny, maxy = min(p0[1], p1[1]) - 5.0, max(p0[1], p1[1]) + 5.0
+	for (o, c, r) in blancos:
+		if o.id == b.tirador or o is golpeado or not o.vivo or not (minx <= c[0] <= maxx and miny <= c[1] <= maxy):
+			continue
+		if b.avisados is not None and o.id in b.avisados:
+			continue
+		cab = o.ojos if o.vehiculo is None else c
+		t = ((cab[0] - p0[0]) * seg[0] + (cab[1] - p0[1]) * seg[1] + (cab[2] - p0[2]) * seg[2]) / l2
+		if t < 0.0:
+			continue                                     # ya pasó por ahí en un tramo anterior (o está detrás del tirador)
+		if t >= 1.0 and not termina:
+			continue                                     # el punto más cercano llega en el tramo siguiente
+		t = max(0.0, min(1.0, t))
+		q = (p0[0] + seg[0] * t, p0[1] + seg[1] * t, p0[2] + seg[2] * t)
+		dist = math.dist(q, cab)
+		if dist > 5.0 or dist <= r * 0.6:
+			continue
+		if o.equipo == b.equipo:
+			continue                                     # como antes: solo avisan (y suprimen) las balas enemigas
+		if b.avisados is None:
+			b.avisados = set()
+		b.avisados.add(o.id)
+		if dist < 3.0:
+			o.supresion = min(1.0, o.supresion + 0.25)
+		if o.es_bot:
+			continue                                     # los bots no necesitan el evento (solo la supresión)
+		vel = v_ini + (v_fin - v_ini) * (t * math.sqrt(l2) / max(largo, 1e-6))
+		n = math.sqrt(l2)
+		sim.evento("bala_pasa", para=o.id, pos=[round(q[0], 2), round(q[1], 2), round(q[2], 2)], desde=list(b.origen),
+				   supersonica=vel > balistica.VELOCIDAD_SONIDO, distancia=round(dist, 2), velocidad=round(vel),
+				   dir=[round(seg[0] / n, 3), round(seg[1] / n, 3), round(seg[2] / n, 3)], arma=b.arma, quien=b.tirador)
+
+
+def _bala_pega(sim, b: Bala, tipo: str, cosa, punto, vel: float, u, nuevas) -> None:
+	d = b.d
+	tirador = sim.soldados.get(b.tirador)
+	energia = max(0.2, min(1.0, (vel / max(b.v0, 1.0)) ** 2))       # el daño baja con la energía que le queda
 	if tipo == "soldado":
-		sim.dañar_soldado(cosa, float(d.get("daño", 20)) * factor, tirador, arma, origen)
-		sim.evento("impacto", pos=punto, material="carne", arma=arma, quien=tirador.id)
+		sim.dañar_soldado(cosa, float(d.get("daño", 20)) * energia, tirador, b.arma, b.origen)
+		sim.evento("impacto", pos=[round(c, 2) for c in punto], material="carne", arma=b.arma, quien=b.tirador)
 	elif tipo == "vehiculo":
-		daño = float(d.get("daño_vehiculo", 5)) * factor_blindaje(d, int(cosa.datos.get("blindaje", 0)))
-		sim.dañar_vehiculo(cosa, daño, tirador, arma, origen)
-		sim.evento("impacto", pos=punto, material="metal" if cosa.datos.get("blindaje", 0) else "chapa", arma=arma, quien=tirador.id)
+		_bala_vehiculo(sim, b, cosa, punto, vel, u, energia, tirador, nuevas)
 	elif tipo == "objetivo":
-		_dañar_objetivo(sim, cosa, float(d.get("daño", 5)) * (0.1 if cosa.tipo == "diana" else 0.1), tirador)
-		sim.evento("impacto", pos=punto, material="metal", arma=arma, quien=tirador.id)
-	else:
-		g = cosa
-		material = "tierra"
-		if g[1] == "edificio":
-			material = {"madera": "madera", "ladrillo": "piedra", "piedra": "piedra", "hormigon": "hormigon", "adobe": "tierra"}.get(g[2].material, "piedra")
-		elif g[1] == "obstaculo":
-			material = g[2].material
-		elif g[1] == "agua":
-			material = "agua"
-		else:
-			sup = sim.mapa.superficie_terreno(punto[0], punto[1])
-			material = {2: "arena", 3: "piedra", 5: "piedra", 9: "hormigon", 7: "madera"}.get(sup, "tierra")
-		sim.evento("impacto", pos=[round(v, 1) for v in punto], material=material, arma=arma, quien=tirador.id)
+		_dañar_objetivo(sim, cosa, float(d.get("daño", 5)) * 0.1, tirador)
+		sim.evento("impacto", pos=[round(c, 2) for c in punto], material="metal", arma=b.arma, quien=b.tirador)
+
+
+def _bala_vehiculo(sim, b: Bala, v, punto, vel: float, u, energia: float, tirador, nuevas) -> None:
+	d = b.d
+	nivel = int(v.datos.get("blindaje", 0) or 0)
+	zona_f = 1.0
+	if blindaje.tiene_zonas(v):
+		pen = blindaje.penetracion_bala(b.pen0, vel, b.v0)
+		r = blindaje.resolver(v, u, pen)
+		blindaje.evento_impacto(sim, v, r, punto, b.tirador, b.arma, pen)
+		if not r["penetra"]:
+			sim.evento("impacto", pos=[round(c, 2) for c in punto], material="metal", arma=b.arma, quien=b.tirador, rebote=r["rebota"])
+			if r["rebota"] and not b.rebotada and vel > 200:
+				nd = blindaje.reflejar(u, r["normal"])
+				nb = Bala()
+				for k in Bala.__slots__:
+					setattr(nb, k, getattr(b, k))
+				nv = vel * 0.45
+				nb.pos = [punto[0] + nd[0] * 0.3, punto[1] + nd[1] * 0.3, punto[2] + nd[2] * 0.3]
+				nb.vel = [nd[0] * nv, nd[1] * nv, nd[2] * nv]
+				nb.origen = [round(c, 1) for c in punto]
+				nb.alcance, nb.recorrido, nb.t = 150.0, 0.0, 0.0
+				nb.excluir, nb.rebotada, nb.avisados = v.id, True, None
+				nuevas.append(nb)
+			return
+		zona_f = blindaje.DAÑO_ZONA.get(r["zona"], 1.0)
+		if b.pen0 >= 20:
+			blindaje.tirar_subsistema(sim, v, r["zona"])     # los fusiles antitanque y las de 12,7 rompen cosas
+	daño = float(d.get("daño_vehiculo", 5)) * factor_blindaje(d, nivel) * energia * zona_f
+	sim.dañar_vehiculo(v, daño, tirador, b.arma, b.origen)
+	sim.evento("impacto", pos=[round(c, 2) for c in punto], material="metal" if nivel else "chapa", arma=b.arma, quien=b.tirador)
 
 
 # ------------------------------------------------------------------ lanzallamas y mortero
@@ -516,7 +774,9 @@ def cuchillada(sim, s, desde_ranura: bool = False) -> None:
 		if sim.t < s.prox_disparo:
 			return
 		s.prox_disparo = sim.t + 0.7
-	d = datos.arma("cuchillo")
+	# 1.4.8: el arma blanca de cada ejército (el dadao chino); si no tiene, el cuchillo de combate.
+	propias = datos.variantes_arma("cuchillo", sim.nacion_de(s) if hasattr(sim, "nacion_de") else "")
+	d = datos.arma(propias[0] if propias else "cuchillo")
 	alcance = float(d.get("alcance", 2.2))
 	mejor, md = None, 1e9
 	for o in sim.soldados.values():
@@ -573,6 +833,126 @@ def _rodar_granada(sim, p, dt: float) -> None:
 	p.pos = [nx, ny, z1 + 0.1]
 
 
+# ------------------------------------------------------------------ granadas que rebotan (1.4.8)
+# Coeficiente de restitución por superficie (lo que conserva la velocidad normal en cada bote) y lo que se frena a lo
+# largo del suelo. Piedra, hormigón y metal devuelven mucho; la madera, la cuarta parte; el barro, la nieve y la arena se
+# la tragan.
+RESTITUCION = {"piedra": 0.45, "hormigon": 0.45, "metal": 0.45, "roca": 0.45, "escombros": 0.35, "madera": 0.25, "camino": 0.2,
+			   "hierba": 0.18, "tierra": 0.15, "arena": 0.08, "barro": 0.08, "nieve": 0.08, "vegetacion": 0.05, "agua": 0.0}
+SUPERFICIE_SUELO = {0: "hierba", 1: "tierra", 2: "arena", 3: "roca", 4: "camino", 5: "piedra", 6: "agua", 7: "madera", 8: "metal",
+					9: "hormigon", 10: "nieve", 11: "barro", 12: "escombros", 13: "arena"}
+BOTES_MAXIMOS = 6
+BOTE_MINIMO = 1.2            # m/s de rebote por debajo de los cuales la granada ya no bota: rueda
+
+
+def _superficie_granada(sim, tipo: str, obj, punto, prev) -> tuple[tuple, str]:
+	"""(normal hacia fuera, superficie) del sitio donde toca la granada."""
+	m = sim.mapa
+	if tipo == "edificio":
+		e = obj
+		dentro = e.dentro(prev[0], prev[1]) and e.z - 0.5 <= prev[2] <= e.techo
+		caras = ((abs(punto[0] - e.x0), (-1.0, 0.0, 0.0)), (abs(punto[0] - e.x1), (1.0, 0.0, 0.0)),
+				 (abs(punto[1] - e.y0), (0.0, -1.0, 0.0)), (abs(punto[1] - e.y1), (0.0, 1.0, 0.0)), (abs(punto[2] - e.techo), (0.0, 0.0, 1.0)))
+		n = min(caras, key=lambda c: c[0])[1]
+		if dentro:
+			n = (-n[0], -n[1], -n[2])
+		sup = {"madera": "madera", "ladrillo": "piedra", "piedra": "piedra", "hormigon": "hormigon", "adobe": "tierra"}.get(e.material, "piedra")
+		return n, sup
+	if tipo == "obstaculo":
+		o = obj
+		if punto[2] >= o.z + o.alto - 0.15:
+			n = (0.0, 0.0, 1.0)
+		else:
+			dx, dy = punto[0] - o.x, punto[1] - o.y
+			k = math.hypot(dx, dy) or 1.0
+			n = (dx / k, dy / k, 0.0)
+		if o.tipo in ("seto", "bambu", "selva"):
+			sup = "vegetacion"
+		elif o.tipo in ("arbol", "abeto", "palmera"):
+			sup = "madera"
+		else:
+			sup = {"piedra": "piedra", "tierra": "tierra", "metal": "metal", "madera": "madera"}.get(o.material, "tierra")
+		return n, sup
+	# Suelo: terreno, plataforma o planta de un edificio. Normal por la pendiente del terreno.
+	z, codigo = m.suelo(punto[0], punto[1], prev[2] + 0.3)
+	n = (0.0, 0.0, 1.0)
+	if m.plataforma_en(punto[0], punto[1], prev[2]) is None and m.edificio_en(punto[0], punto[1]) is None:
+		h = 0.5
+		gx = (m.altura(punto[0] + h, punto[1]) - m.altura(punto[0] - h, punto[1])) / (2 * h)
+		gy = (m.altura(punto[0], punto[1] + h) - m.altura(punto[0], punto[1] - h)) / (2 * h)
+		k = math.sqrt(gx * gx + gy * gy + 1.0)
+		n = (-gx / k, -gy / k, 1.0 / k)
+	sup = SUPERFICIE_SUELO.get(codigo, "tierra")
+	fr = getattr(sim, "frente", None)
+	if sup in ("hierba", "tierra", "camino") and fr is not None and getattr(getattr(fr, "clima", None), "barro", 0.0) > 0.5:
+		sup = "barro"                               # con la lluvia, el campo es un barrizal
+	return n, sup
+
+
+def _vuelo_granada(sim, p, d: dict, dt: float) -> None:
+	"""Vuelo de una granada con botes 3D: contra el suelo, las paredes y los obstáculos refleja su velocidad
+	(v' = v − (1 + e)(v·n)n, con e de RESTITUCION) y pierde algo a lo largo; cada bote emite «granada_rebota». Cuando ya
+	no bota, se queda en el suelo y rueda (_rodar_granada) hasta pararse, con su espoleta de siempre."""
+	m = sim.mapa
+	h = dt / 2
+	for _ in range(2):
+		prev = list(p.pos)
+		p.vel[2] -= GRAVEDAD * h
+		nuevo = [prev[0] + p.vel[0] * h, prev[1] + p.vel[1] * h, prev[2] + p.vel[2] * h]
+		g = m.rayo(prev, nuevo, paso=0.5)
+		suelo, _ = m.suelo(nuevo[0], nuevo[1], prev[2])
+		if g is None and nuevo[2] > suelo:
+			p.pos = nuevo
+			continue
+		if g is not None:
+			t = g[0]
+			punto = [prev[0] + (nuevo[0] - prev[0]) * t, prev[1] + (nuevo[1] - prev[1]) * t, prev[2] + (nuevo[2] - prev[2]) * t]
+			tipo, obj = g[1], g[2]
+		else:
+			punto = [nuevo[0], nuevo[1], suelo]
+			tipo, obj = "suelo", None
+		agua = tipo == "agua" or (tipo in ("suelo", "terreno") and m.es_agua(punto[0], punto[1]))
+		if tipo not in ("edificio", "obstaculo"):
+			punto[2] = max(punto[2], m.suelo(punto[0], punto[1], prev[2] + 0.3)[0])   # el muestreo del rayo puede quedar bajo tierra
+		n, sup = _superficie_granada(sim, tipo if tipo in ("edificio", "obstaculo") else "suelo", obj, punto, prev)
+		if agua:
+			sup = "agua"
+		primera = not p.__dict__.get("tocado")
+		if primera:
+			p.__dict__["tocado"] = True
+			cae = list(punto)
+			cae[2] = m.suelo(punto[0], punto[1], prev[2])[0] + 0.1 if tipo not in ("edificio", "obstaculo") else punto[2]
+			sim.evento("granada_cae", pos=[round(c, 2) for c in cae], agua=agua, quien=p.dueño)
+			for o in sim.soldados.values():
+				if o.vivo and distancia(o.pos, cae) < 11:
+					sim.evento("granada_cerca", para=o.id, pos=[round(c, 2) for c in cae], quien=p.dueño, radio=float(d.get("radio", 8)))
+		vn = p.vel[0] * n[0] + p.vel[1] * n[1] + p.vel[2] * n[2]
+		e = 0.0 if agua else RESTITUCION.get(sup, 0.2)
+		botes = int(p.__dict__.get("botes", 0))
+		if d.get("impacto") and primera:
+			p.mecha = 0.0                              # espoleta de percusión (SRCM 35): estalla al tocar
+		if vn < 0:
+			vt = (p.vel[0] - vn * n[0], p.vel[1] - vn * n[1], p.vel[2] - vn * n[2])
+			roce = 0.75 if e >= 0.3 else 0.55 if e >= 0.15 else 0.35       # lo que conserva a lo largo
+			nueva = [vt[0] * roce - e * vn * n[0], vt[1] * roce - e * vn * n[1], vt[2] * roce - e * vn * n[2]]
+			fuerza = min(1.0, -vn / 12.0)
+			if fuerza > 0.03 and not agua:
+				sim.evento("granada_rebota", pos=[round(c, 2) for c in punto], superficie=sup, fuerza=round(fuerza, 2), quien=p.dueño,
+						   bote=botes + 1)
+			p.__dict__["botes"] = botes + 1
+			p.vel = nueva
+		p.pos = [punto[0] + n[0] * 0.05, punto[1] + n[1] * 0.05, punto[2] + n[2] * 0.05]
+		if vn >= 0 and not agua and p.mecha > 0.0:
+			return                                     # ya se alejaba de la superficie: solo se despega
+		rebote = -vn * e
+		if agua or p.mecha <= 0.0 or (rebote < BOTE_MINIMO and n[2] > 0.6) or botes + 1 >= BOTES_MAXIMOS:
+			p.parado = True
+			p.pos[2] = m.suelo(p.pos[0], p.pos[1], p.pos[2] + 0.3)[0] + 0.1
+			p.__dict__["rodar"] = [0.0, 0.0] if agua else [p.vel[0] * 0.6, p.vel[1] * 0.6]
+			p.vel = [0.0, 0.0, 0.0]
+		return
+
+
 def paso_proyectiles(sim: "Simulacion", dt: float) -> None:
 	for pid in list(sim.proyectiles):
 		p = sim.proyectiles.get(pid)
@@ -583,26 +963,7 @@ def paso_proyectiles(sim: "Simulacion", dt: float) -> None:
 		if d.get("modo") in ("lanzar", "carga"):
 			p.mecha -= dt
 			if not p.parado:
-				prev = list(p.pos)
-				p.vel[2] -= GRAVEDAD * dt
-				p.pos = [p.pos[0] + p.vel[0] * dt, p.pos[1] + p.vel[1] * dt, p.pos[2] + p.vel[2] * dt]
-				g = sim.mapa.rayo(prev, p.pos, paso=0.5)
-				suelo, _ = sim.mapa.suelo(p.pos[0], p.pos[1], prev[2])
-				if g is not None or p.pos[2] <= suelo:
-					t = g[0] if g else 1.0
-					choca = g is not None and p.pos[2] > suelo + 0.3          # contra una pared, no contra el suelo
-					p.pos = [prev[0] + (p.pos[0] - prev[0]) * t * 0.9, prev[1] + (p.pos[1] - prev[1]) * t * 0.9, 0]
-					p.pos[2] = sim.mapa.suelo(p.pos[0], p.pos[1], prev[2])[0] + 0.1
-					p.parado = True
-					# Al caer rueda un poco (FM: rueda en pendiente); contra una pared se queda al pie.
-					p.__dict__["rodar"] = [0.0, 0.0] if choca or sim.mapa.es_agua(p.pos[0], p.pos[1]) else [p.vel[0] * 0.2, p.vel[1] * 0.2]
-					p.vel = [0.0, 0.0, 0.0]
-					sim.evento("granada_cae", pos=list(p.pos), agua=sim.mapa.es_agua(p.pos[0], p.pos[1]), quien=p.dueño)
-					for o in sim.soldados.values():
-						if o.vivo and distancia(o.pos, p.pos) < 11:
-							sim.evento("granada_cerca", para=o.id, pos=list(p.pos), quien=p.dueño, radio=float(d.get("radio", 8)))
-					if d.get("impacto"):
-						p.mecha = 0.0                    # espoleta de percusión (SRCM 35): estalla al tocar el suelo
+				_vuelo_granada(sim, p, d, dt)
 			elif p.__dict__.get("rodar") and (abs(p.rodar[0]) + abs(p.rodar[1])) > 0.05:
 				_rodar_granada(sim, p, dt)
 			if p.mecha <= 0:
@@ -612,7 +973,12 @@ def paso_proyectiles(sim: "Simulacion", dt: float) -> None:
 			continue
 		prev = list(p.pos)
 		p.vel[2] -= GRAVEDAD * float(d.get("gravedad", 1.0)) * dt
+		wx, wy = clima.vector_viento(sim)                     # 1.4.8: el viento desvía morteros, obuses y bombas
+		if wx or wy:
+			p.vel[0] += wx * VIENTO_PROYECTIL * dt
+			p.vel[1] += wy * VIENTO_PROYECTIL * dt
 		p.pos = [p.pos[0] + p.vel[0] * dt, p.pos[1] + p.vel[1] * dt, p.pos[2] + p.vel[2] * dt]
+		p.__dict__["recorrido"] = p.__dict__.get("recorrido", 0.0) + math.dist(prev, p.pos)
 		punto = None
 		directo = None
 		g = sim.mapa.rayo(prev, p.pos, paso=2.0)
@@ -663,10 +1029,43 @@ def paso_proyectiles(sim: "Simulacion", dt: float) -> None:
 		if punto is not None:
 			del sim.proyectiles[pid]
 			atacante = sim.soldados.get(p.dueño)
+			if directo is not None and blindaje.tiene_zonas(directo):
+				_proyectil_contra_blindaje(sim, p, d, directo, punto, prev, atacante)
+				continue
 			if directo is not None:
 				sim.dañar_vehiculo(directo, float(d.get("daño_vehiculo", 100)) * factor_blindaje(d, int(directo.datos.get("blindaje", 0))), atacante, p.arma, prev)
 			explosion(sim, punto, float(d.get("radio", 5)), float(d.get("daño", 100)), float(d.get("daño_vehiculo", 100)) * (0.35 if directo else 1.0),
 					  atacante, p.arma, arma_d=d, excluir_vehiculo=directo.id if directo else None)
+
+
+def _proyectil_contra_blindaje(sim, p, d: dict, v, punto, prev, atacante) -> None:
+	"""Un proyectil que da de lleno en un blindado: cara, ángulo y penetración (blindaje.py). Si entra, daño completo
+	(según la cara) y quizá un subsistema roto; si rebota, sale desviado como proyectil nuevo y estalla donde caiga; si
+	se deshace contra el acero, estalla fuera y solo sacude."""
+	n = math.sqrt(p.vel[0] ** 2 + p.vel[1] ** 2 + p.vel[2] ** 2) or 1.0
+	u = (p.vel[0] / n, p.vel[1] / n, p.vel[2] / n)
+	hueca = d.get("arquetipo") in blindaje.CARGA_HUECA
+	pen = blindaje.penetracion_proyectil(d, p.__dict__.get("recorrido", 0.0))
+	r = blindaje.resolver(v, u, pen, hueca)
+	blindaje.evento_impacto(sim, v, r, punto, p.dueño, p.arma, pen)
+	base = float(d.get("daño_vehiculo", 100)) * factor_blindaje(d, int(v.datos.get("blindaje", 0)))
+	radio, daño, daño_veh = float(d.get("radio", 5)), float(d.get("daño", 100)), float(d.get("daño_vehiculo", 100))
+	if r["penetra"]:
+		sim.dañar_vehiculo(v, base * blindaje.DAÑO_ZONA.get(r["zona"], 1.0), atacante, p.arma, prev)
+		if not v.destruido:
+			blindaje.tirar_subsistema(sim, v, r["zona"])
+		explosion(sim, punto, radio, daño, daño_veh * 0.35, atacante, p.arma, arma_d=d, excluir_vehiculo=v.id)
+	elif r["rebota"] and not p.__dict__.get("rebotado"):
+		nd = blindaje.reflejar(u, r["normal"])
+		nv = n * 0.55
+		q = Proyectil(sim.nuevo_id(), p.arma, [punto[0] + nd[0] * 0.6, punto[1] + nd[1] * 0.6, punto[2] + nd[2] * 0.6],
+					  [nd[0] * nv, nd[1] * nv, nd[2] * nv], p.dueño, p.equipo, vehiculo=v.id)
+		q.__dict__["rebotado"] = True
+		q.__dict__["recorrido"] = p.__dict__.get("recorrido", 0.0)
+		sim.proyectiles[q.id] = q
+	else:
+		sim.dañar_vehiculo(v, base * 0.1, atacante, p.arma, prev)
+		explosion(sim, punto, radio, daño, daño_veh * 0.35, atacante, p.arma, arma_d=d, excluir_vehiculo=v.id)
 
 
 def explosion(sim: "Simulacion", pos, radio: float, daño: float, daño_veh: float, atacante, arma: str, arma_d: dict | None = None,
@@ -714,6 +1113,144 @@ def explosion(sim: "Simulacion", pos, radio: float, daño: float, daño_veh: flo
 	for ob in sim.objetivos.values():
 		if not ob.destruido and distancia(ob.pos, pos) < radio + ob.radio:
 			_dañar_objetivo(sim, ob, daño_veh * (1 - distancia(ob.pos, pos) / (radio + ob.radio)), atacante)
+	# 1.4.8: la onda de presión de las explosiones grandes empuja a los que quedan en pie, y bombas y obuses hacen cráter.
+	potencia = potencia_onda(arma, d)
+	if potencia >= ONDA_MINIMA and not agua:
+		onda_expansiva(sim, pos, radio, potencia, arma)
+		if _hace_crater(arma, d):
+			crater(sim, pos, potencia, arma)
+
+
+# ------------------------------------------------------------------ onda expansiva y cráteres (1.4.8)
+ONDA_ARQUETIPO = {"bomba": 1.0, "artilleria": 0.85, "explosivo": 0.8, "mortero": 0.5, "cohete": 0.4, "canon": 0.35}
+ONDA_ARMA = {"explosion_artilleria": 0.85, "explosion_objetivo": 0.7, "explosion_vehiculo": 0.4}
+CRATER_ARQUETIPO = ("bomba", "artilleria")
+ONDA_MINIMA = 0.3            # por debajo (granadas, cohetes pequeños) no hay empujón
+
+
+def potencia_onda(arma: str, d: dict) -> float:
+	"""0..1: lo fuerte que es la onda de presión de una explosión (las granadas no tumban a nadie fuera de su radio)."""
+	if "onda" in d:
+		try:
+			return max(0.0, min(1.0, float(d["onda"])))
+		except (TypeError, ValueError):
+			return 0.0
+	if d.get("napalm"):
+		return 0.3
+	arq = d.get("arquetipo")
+	if arq in ONDA_ARQUETIPO:
+		return ONDA_ARQUETIPO[arq]
+	if arma in ONDA_ARMA:
+		return ONDA_ARMA[arma]
+	if "artiller" in arma or "obus" in arma:
+		return 0.85
+	if "bomba" in arma:
+		return 1.0
+	return 0.0
+
+
+def _hace_crater(arma: str, d: dict) -> bool:
+	if d.get("napalm"):
+		return False
+	if "crater" in d:
+		return bool(d["crater"])
+	return d.get("arquetipo") in CRATER_ARQUETIPO or arma == "explosion_artilleria" or "obus" in arma
+
+
+def _empujar(sim, o, dx: float, dy: float, metros: float) -> float:
+	"""Empuja a un soldado «metros» en la dirección (dx, dy) sin meterlo en una pared, un obstáculo o un vehículo, sin
+	sacarlo del mapa y sin tirarlo por un barranco. Devuelve lo que se ha movido de verdad."""
+	m = sim.mapa
+	x0, y0, z0 = o.pos
+	x, y = x0, y0
+	movido = 0.0
+	pasos = max(1, int(metros / 0.25))
+	for i in range(1, pasos + 1):
+		nx, ny = x0 + dx * metros * i / pasos, y0 + dy * metros * i / pasos
+		if not m.dentro_mapa(nx, ny, 5.0) or m.cruza_pared(x, y, nx, ny, z0 + 0.5) is not None or m.choque_obstaculo(nx, ny, z0) is not None \
+				or sim._choque_vehiculo(nx, ny, z0) is not None:
+			break
+		zn = m.suelo(nx, ny, z0 + 0.6)[0]
+		if abs(zn - z0) > 0.9 or m.profundidad(nx, ny) > 1.0:
+			break
+		x, y = nx, ny
+		movido = math.hypot(x - x0, y - y0)
+	if movido > 0.0:
+		o.pos = [x, y, m.suelo(x, y, z0 + 0.6)[0]]
+	return movido
+
+
+def onda_expansiva(sim, pos, radio: float, potencia: float, arma: str) -> None:
+	"""Las explosiones grandes empujan: a los supervivientes del radio exterior los tira cuerpo a tierra o los mueve
+	1-2 metros (nunca fuera del mapa ni dentro de una pared), y sacuden los vehículos ligeros cercanos. Un muro entre la
+	explosión y el soldado le protege. Evento «onda_expansiva»."""
+	if potencia < ONDA_MINIMA:
+		return
+	alcance = radio * (1.6 + potencia)
+	afectados, derribados, vehiculos = [], [], []
+	origen = (pos[0], pos[1], pos[2] + 0.5)
+	for o in list(sim.soldados.values()):
+		if not o.vivo or o.vehiculo is not None or o.cayendo or o.nadando or o.incapacitado:
+			continue
+		dist = math.hypot(o.pos[0] - pos[0], o.pos[1] - pos[1])
+		if dist > alcance or dist < 0.3 or abs(o.pos[2] - pos[2]) > alcance * 0.5:
+			continue
+		if not sim.mapa.vision(origen, o.pecho, humo=False):
+			continue
+		f = potencia * (1.0 - dist / alcance)
+		if f < 0.05:
+			continue
+		afectados.append(o.id)
+		if f > 0.25 and o.postura != "tumbado":
+			o.postura = "tumbado"
+			derribados.append(o.id)
+		metros = min(2.0, 2.6 * f)
+		if metros >= 0.25:
+			_empujar(sim, o, (o.pos[0] - pos[0]) / dist, (o.pos[1] - pos[1]) / dist, metros)
+		o.supresion = min(1.0, o.supresion + 0.5 * f)
+	for v in sim.vehiculos.values():
+		if v.destruido or v.categoria != "tierra" or int(v.datos.get("blindaje", 0) or 0) > 0:
+			continue
+		dist = max(0.0, math.hypot(v.pos[0] - pos[0], v.pos[1] - pos[1]) - float(v.datos.get("radio", 2)))
+		if dist > alcance:
+			continue
+		f = potencia * (1.0 - dist / alcance)
+		if f < 0.1:
+			continue
+		k = math.hypot(v.pos[0] - pos[0], v.pos[1] - pos[1]) or 1.0
+		masa = vehiculos_fisica.masa(v)
+		empuje = min(3.0, 3.0 * f * 1500.0 / max(masa, 500.0))
+		v.__dict__["empuje"] = [(v.pos[0] - pos[0]) / k * empuje, (v.pos[1] - pos[1]) / k * empuje]
+		v.velocidad *= 0.6
+		vehiculos.append(v.id)
+	if afectados or vehiculos or potencia >= 0.5:
+		sim.evento("onda_expansiva", pos=[round(c, 1) for c in pos], potencia=round(potencia, 2), radio=round(alcance, 1), afectados=afectados,
+				   derribados=derribados, vehiculos=vehiculos, arma=arma)
+
+
+def crater(sim, pos, potencia: float, arma: str) -> None:
+	"""Un obús o una bomba que cae en tierra blanda (no en edificios, plataformas, roca, calles ni agua) hunde un cráter de
+	3 a 5 m de radio y 0,6 a 1,4 m de hondo (mapa.añadir_crater). Evento «crater» para que los clientes en red lo hundan
+	igual y el sonido lo cuente."""
+	m = sim.mapa
+	x, y = float(pos[0]), float(pos[1])
+	if not m.dentro_mapa(x, y, 6.0) or m.es_agua(x, y) or m.edificio_en(x, y) is not None or m.plataforma_en(x, y) is not None:
+		return
+	h = m.altura(x, y)
+	if pos[2] - h > 2.5:
+		return                                       # estalla en el aire o sobre algo: no hunde el suelo
+	sup = m.superficie_terreno(x, y)
+	from ..mundo.mapa import SUELO_BLANDO
+	if sup not in SUELO_BLANDO:
+		return
+	rng = sim.rng_fisica
+	radio = round(3.0 + 2.0 * min(1.0, potencia) * rng.random(), 2)
+	prof = round(min(radio * 0.28, 0.6 + 0.8 * min(1.0, potencia) * rng.random()), 2)
+	ident = m.añadir_crater(x, y, radio, prof, f"c{sim.ticks}_{len(m.crateres)}_{int(x)}_{int(y)}")
+	if ident is None:
+		return
+	sim.evento("crater", pos=[round(x, 2), round(y, 2), round(m.altura(x, y), 2)], radio=round(radio, 2), profundidad=round(prof, 2), id=ident,
+			   superficie=sup, arma=arma)
 
 
 def paso_incendios(sim: "Simulacion", dt: float) -> None:
@@ -775,6 +1312,8 @@ def paso_minas(sim: "Simulacion") -> None:
 				del sim.minas[mid]
 				d = d or datos.arma("mina")
 				sim.dañar_vehiculo(v, float(d.get("daño_vehiculo", 500)) * factor_blindaje(d, int(v.datos.get("blindaje", 0))), sim.soldados.get(m.dueño), m.arma, m.pos)
+				if not v.destruido:
+					blindaje.romper(sim, v, "orugas", "mina")       # 1.4.8: la mina se lleva la oruga o la rueda
 				explosion(sim, m.pos, float(d.get("radio", 5)), float(d.get("daño", 150)), 0, sim.soldados.get(m.dueño), m.arma, excluir_vehiculo=v.id)
 				break
 
@@ -854,7 +1393,7 @@ def _herramienta(sim: "Simulacion", s: Soldado, arma: str, d: dict) -> None:
 	elif arma == "reparacion":
 		mejor, md = None, 1e9
 		for v in sim.vehiculos.values():
-			if v.destruido or v.vida >= v.vida_max:
+			if v.destruido or (v.vida >= v.vida_max and not v.__dict__.get("subsistemas")):
 				continue
 			dd = distancia(v.pos, s.pos) - float(v.datos.get("radio", 2))
 			if dd < alcance and dd < md:
@@ -863,6 +1402,7 @@ def _herramienta(sim: "Simulacion", s: Soldado, arma: str, d: dict) -> None:
 			sim.evento("aviso", para=s.id, texto="nada_que_reparar")
 			return
 		mejor.vida = min(mejor.vida_max, mejor.vida + pot)
+		blindaje.reparar(sim, mejor, s.id)                     # 1.4.8: orugas, motor o torreta, lo más grave primero
 		if mejor.vida > mejor.vida_max * 0.3:
 			mejor.en_llamas = False
 		if mejor.equipo == s.equipo or not mejor.equipo:

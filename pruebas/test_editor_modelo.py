@@ -639,7 +639,7 @@ def test_ajustes_de_mision(data):
 		doc.datos[k] = v
 	assert doc.validar() == []
 	doc.fijar(("hora",), "mediodia")
-	doc.fijar(("clima",), "nieve")
+	doc.fijar(("clima",), "granizo_de_ranas")
 	doc.fijar(("sigilo",), "sí")
 	doc.fijar(("refuerzos",), -1)
 	doc.fijar(("clase_recomendada",), "astronauta")

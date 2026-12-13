@@ -5,7 +5,8 @@ Uso: .venv\Scripts\python.exe herramientas\crear_mapas_historicos.py
 Cada mapa es una ficha corta del generador: forma del terreno (bioma), paisaje, tamaño, relieve, los lugares reales
 de la batalla como banderas (de la base del primer bando a la del segundo) y los dos ejércitos con sus vehículos.
 El primer bando (A) es siempre el que ataca o desembarca; las campañas de los dos lados usan el mismo mapa.
-Fuentes: adjuntos/investigacion_segunda_guerra.md, adjuntos/investigacion_vietnam.md y adjuntos/investigacion_polonia.
+Fuentes: adjuntos/investigacion_segunda_guerra.md, adjuntos/investigacion_vietnam.md, adjuntos/investigacion_polonia y
+adjuntos/investigacion_china/china.md.
 """
 from __future__ import annotations
 
@@ -19,7 +20,8 @@ DESTINO = RAIZ / "data" / "mapas"
 NOMBRES = {"eeuu": "Estados Unidos", "usmc": "Cuerpo de Marines", "reino_unido": "Reino Unido", "urss": "Unión Soviética", "alemania": "Alemania",
 		   "japon": "Japón", "italia": "Italia", "eeuu_vietnam": "Estados Unidos", "vietnam_sur": "Vietnam del Sur",
 		   "vietnam_norte": "Vietnam del Norte", "viet_cong": "Viet Cong", "francia_indochina": "Unión Francesa", "australia_vietnam": "Australia y Nueva Zelanda",
-		   "polonia_1939": "Polonia", "polonia_oeste": "Polonia", "polonia_este": "Polonia", "alemania_1939": "Alemania"}
+		   "polonia_1939": "Polonia", "polonia_oeste": "Polonia", "polonia_este": "Polonia", "alemania_1939": "Alemania",
+		   "china": "China", "china_x": "China", "japon_1937": "Japón"}
 
 # (id, nombre, descripción, guerra, bioma, paisaje, tamaño, relieve, vegetación, pueblos, [banderas A->B], A, B, {extra})
 M = [
@@ -223,6 +225,29 @@ M = [
 	("h_berlin_charlottenburg", "Berlín: Charlottenburg y el Tiergarten", "Del 30 de abril al 2 de mayo de 1945. La 1.ª División polaca Kościuszko protege a los carros soviéticos por la Bismarckstraße, toma la Escuela Politécnica y llega a la Columna de la Victoria.",
 	 "segunda_guerra", "campo", "ruinas", 1200, 0.15, 0.25, 4, ["Karl-August-Platz", "La Ópera Alemana", "La Bismarckstraße", "La Escuela Politécnica", "La Puerta de Charlottenburg", "La estación de Tiergarten", "La Columna de la Victoria"],
 	 "polonia_este", "alemania", {"nombres_pueblos": ["Charlottenburg", "Tiergarten", "Moabit", "Großer Stern"]}),
+	# ---------------------------------------------------------------- China y Birmania, 1937-1944 (1.4.9)
+	# Fuentes: adjuntos/investigacion_china/china.md. Lugares en pinyin sin tonos.
+	("h_shanghai_sihang", "Shanghái: el almacén Sihang", "Del 26 de octubre al 1 de noviembre de 1937. Zhabei arde. Un batallón chino de unos cuatrocientos hombres se encierra en el almacén de los Cuatro Bancos, a la orilla del arroyo Suzhou, mientras la Concesión Internacional mira desde la otra orilla.",
+	 "segunda_guerra", "puerto", "ruinas", 1200, 0.1, 0.2, 3, ["El puente de Bazi", "La estación del Norte", "La calle Baoshan", "El Banco de Comunicaciones", "El almacén Sihang", "El puente Xinlaji"],
+	 "japon_1937", "china", {"nombres_pueblos": ["Zhabei", "Hongkou", "La orilla del Suzhou"], "extra_B": {"vehiculos": {"destructor": ""}}}),
+	("h_taierzhuang", "Taierzhuang", "Del 23 de marzo al 7 de abril de 1938. Una ciudad amurallada a la orilla del Gran Canal: los chinos defienden calle a calle y de noche salen con granadas y sables. La primera gran victoria china de la guerra.",
+	 "segunda_guerra", "campo", "ruinas", 1200, 0.05, 0.3, 3, ["Liujiahu", "La estación del Norte", "La puerta del Norte", "El templo del Dios de la Ciudad", "La mezquita", "El pabellón Wenchang", "La puerta del Sur"],
+	 "japon_1937", "china", {"nombres_pueblos": ["Taierzhuang", "Liujiahu", "La orilla del Gran Canal"], "armada": False}),
+	("h_changsha", "Changsha", "Del 24 de diciembre de 1941 al 16 de enero de 1942. Nieva en Hunan. Los japoneses llegan a las puertas de Changsha y la artillería china les dispara desde el monte Yuelu, al otro lado del río Xiang: el «horno celestial» de Xue Yue.",
+	 "segunda_guerra", "puerto", "ruinas", 1300, 0.3, 0.4, 2, ["El río Liuyang", "Jinpenling", "Houzishi", "La puerta Liuyang", "La calle Huangxing", "El hospital Xiangya", "El monte Yuelu"],
+	 "japon", "china", {"nombres_pueblos": ["Changsha", "Yuelu"], "armada": False, "extra_A": {"vehiculos": {"caza": "ki43", "tanque_pesado": "", "destructor": "", "lancha": ""}},
+						  "extra_B": {"vehiculos": {"destructor": ""}}}),
+	("h_yenangyaung", "Yenangyaung", "Del 17 al 19 de abril de 1942. Los pozos de petróleo arden en el calor de Birmania. Un regimiento chino ataca para abrir el cerco japonés sobre una división británica, al otro lado del cauce del Pin Chaung.",
+	 "segunda_guerra", "desierto", "", 1400, 0.5, 0.15, 2, ["El vado del Pin Chaung", "La carretera de Kyaukpadaung", "Twingon", "La cota 501", "Los pozos de petróleo", "Yenangyaung"],
+	 "china", "japon", {"nombres_pueblos": ["Twingon", "Yenangyaung"], "armada": False,
+						"extra_A": {"vehiculos": {"tanque": "m3_stuart_honey", "tanque_pesado": "", "blindado": "universal_carrier", "artilleria": "qf_25_libras", "destructor": ""}},
+						"extra_B": {"vehiculos": {"tanque": "", "tanque_pesado": "", "caza": "ki43"}}}),
+	("h_hukawng", "El valle de Hukawng", "Marzo de 1944. Hierba más alta que un hombre, selva y ríos: la Fuerza X china, con sus carros Stuart, y los Merodeadores de Merrill cortan la carretera de Kamaing en Walawbum a la 18.ª División japonesa.",
+	 "segunda_guerra", "campo", "selva", 1500, 0.4, 1.0, 2, ["Maingkwan", "La hierba alta", "El río Nambyu", "Walawbum", "La carretera de Kamaing", "La cresta de Jambu Bum"],
+	 "china_x", "japon", {"nombres_pueblos": ["Maingkwan", "Walawbum"], "extra_B": {"vehiculos": {"tanque": "type95_hago", "tanque_pesado": "", "caza": "ki43"}}}),
+	("h_myitkyina", "Myitkyina", "Del 17 de mayo al 3 de agosto de 1944. Un golpe por sorpresa sobre el aeródromo y once semanas de asedio bajo el monzón, entre trincheras inundadas, hasta la orilla del Irawadi.",
+	 "segunda_guerra", "campo", "selva", 1400, 0.25, 0.75, 3, ["El aeródromo del oeste", "La pista principal", "El aeródromo del norte", "La estación del ferrocarril", "La orilla del Irawadi"],
+	 "china_x", "japon", {"nombres_pueblos": ["Myitkyina", "Sitapur", "Waingmaw"], "extra_B": {"vehiculos": {"tanque": "", "tanque_pesado": "", "caza": "ki43"}}}),
 ]
 
 
@@ -242,6 +267,8 @@ ANIVERSARIOS = {
 	"h_kampinos": "1939-09-17", "h_inglaterra_1940": "1940-08-30", "h_gazala": "1941-12-15", "h_piedimonte": "1944-05-20", "h_ancona": "1944-07-17",
 	"h_bolonia": "1945-04-09", "h_falaise": "1944-08-08", "h_driel": "1944-09-21", "h_breda": "1944-10-28", "h_lenino": "1943-10-12",
 	"h_kolobrzeg": "1945-03-04", "h_siekierki": "1945-04-16", "h_berlin_charlottenburg": "1945-04-30",
+	"h_shanghai_sihang": "1937-10-27", "h_taierzhuang": "1938-03-23", "h_changsha": "1941-12-24", "h_yenangyaung": "1942-04-17",
+	"h_hukawng": "1944-03-04", "h_myitkyina": "1944-05-17",
 }
 
 # 1.4.0: un lugar histórico escondido junto a una bandera de cada batalla: se anuncia al encontrarlo y se guarda en el perfil.
@@ -307,6 +334,12 @@ LUGARES = {
 	"h_kolobrzeg": ("La estación", "Los restos del tren blindado", "El tren blindado alemán Panzerzug 72A combatió en la defensa de la fortaleza y quedó destruido junto a la estación."),
 	"h_siekierki": ("Siekierki", "El cementerio de Stare Łysogórki", "Cerca de aquí, en Stare Łysogórki, descansan 1.987 soldados del 1.er Ejército polaco caídos en el cruce del Oder y en Berlín."),
 	"h_berlin_charlottenburg": ("La Columna de la Victoria", "La bandera del ángel", "La mañana del 2 de mayo de 1945, cinco artilleros polacos subieron a lo alto de la columna y ataron una bandera blanca y roja junto a la estatua. Por eso el 2 de mayo es hoy en Polonia el Día de la Bandera."),
+	"h_shanghai_sihang": ("El muro oeste", "Las cicatrices del muro oeste", "El muro oeste del almacén no tenía ventanas: los defensores le abrieron troneras a golpe de cincel. Cuando se restauró el edificio, en dos mil quince, se dejaron a la vista los agujeros de los proyectiles."),
+	"h_taierzhuang": ("La mezquita", "Los muros acribillados", "Los muros de la mezquita de Taierzhuang conservan todavía las marcas de las balas de la primavera de mil novecientos treinta y ocho. Aquí se luchó de pared a pared."),
+	"h_changsha": ("El monte Yuelu", "Los cañones del monte Yuelu", "Desde esta colina, al otro lado del río Xiang, la artillería china batía a los japoneses que entraban en Changsha. En mil novecientos cuarenta y cuatro, los japoneses tomarían primero esta colina."),
+	"h_yenangyaung": ("El vado del Pin Chaung", "El cauce casi seco", "El diecinueve de abril de mil novecientos cuarenta y dos, los soldados británicos e indios cercados cruzaron este cauce hacia las líneas chinas, con sus heridos, sus mulas y sus últimos carros."),
+	"h_hukawng": ("Walawbum", "El bloqueo de la carretera", "Del tres al siete de marzo de mil novecientos cuarenta y cuatro, los Merodeadores de Merrill cortaron aquí la carretera de Kamaing, y el 113.º Regimiento chino llegó a relevarlos. Los japoneses escaparon abriendo un camino por la selva."),
+	"h_myitkyina": ("El aeródromo del oeste", "La pista tomada", "El diecisiete de mayo de mil novecientos cuarenta y cuatro, los chinos y los Merodeadores cayeron por sorpresa sobre esta pista. La contraseña para avisar de que la tenían era «Merchant of Venice», el mercader de Venecia."),
 }
 
 # 1.4.8: más lugares escondidos en algunas batallas: (bandera cercana, nombre, texto, sonido que se oye de cerca o None).
@@ -333,6 +366,18 @@ SECRETOS_EXTRA = {
 	"h_lenino": [
 		("Lenino", "El camión incendiado", "Aniela Krzywoń, soldado del batallón femenino Emilia Plater, murió en Lenino durante un ataque aéreo, según los relatos de la época al intentar sacar a heridos y documentos de un camión en llamas.", None),
 	],
+	"h_shanghai_sihang": [
+		("El almacén Sihang", "La bandera de bambú", "Al anochecer del veintiocho de octubre de mil novecientos treinta y siete, la exploradora Yang Huimin, de veintidós años, cruzó el puente con una bandera enrollada al cuerpo. A la mañana siguiente la izaron en el tejado, en un mástil de dos cañas de bambú, y la multitud de la otra orilla la vio al amanecer.", "multitud_orilla"),
+	],
+	"h_taierzhuang": [
+		("La puerta del Norte", "El sable de la escuadra nocturna", "Muchos voluntarios de las escuadras de «atreverse a morir» salían de noche con granadas y con el dadao, un sable ancho de mango largo. Una marcha compuesta en mil novecientos treinta y siete, la Marcha de los sables, se cantaba en toda China.", "corneta_carga_china"),
+	],
+	"h_changsha": [
+		("La calle Huangxing", "La carta del general", "Antes de la batalla, el general Fang Xianjue escribió a su mujer una carta de despedida y juró defender Changsha hasta el final. El diario de la ciudad la publicó, y sus soldados la conocían.", None),
+	],
+	"h_myitkyina": [
+		("La orilla del Irawadi", "El último general", "El general japonés Mizukami Genzo tenía orden de defender Myitkyina hasta la muerte. Sacó a sus últimos soldados al otro lado del río y se quitó la vida el uno de agosto de mil novecientos cuarenta y cuatro.", None),
+	],
 }
 
 # 1.4.0: batallas con clima cambiante (el generador lo activa con la opción «Clima cambiante: cuando el mapa lo pida»).
@@ -351,6 +396,9 @@ CLIMAS = {
 	"v_hue": {"dinamico": True, "inicial": "lluvia", "estados": {"lluvia": 3, "niebla": 2, "despejado": 1}},
 	"h_lenino": {"dinamico": True, "inicial": "niebla", "estados": {"niebla": 3, "despejado": 2}},
 	"h_driel": {"dinamico": True, "inicial": "niebla", "estados": {"niebla": 2, "lluvia": 2, "despejado": 2}},
+	"h_changsha": {"dinamico": True, "inicial": "nieve", "estados": {"nieve": 3, "lluvia": 2, "niebla": 2}},
+	"h_hukawng": {"dinamico": True, "inicial": "lluvia", "estados": {"lluvia": 3, "niebla": 2, "despejado": 2}},
+	"h_myitkyina": {"dinamico": True, "inicial": "lluvia", "estados": {"lluvia": 4, "tormenta": 2, "despejado": 1}},
 }
 
 

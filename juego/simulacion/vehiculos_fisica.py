@@ -3,6 +3,20 @@
 Física de juego, coherente y aprendible de oído, no un simulador: los aviones vuelan de verdad (sustentación por
 velocidad, pérdida, alabeo que hace girar, despegue y aterrizaje con condiciones), los barcos solo van por agua con
 su calado y la lancha puede varar en la playa, y los terrestres respetan pendientes, agua, edificios y obstáculos.
+
+Física realista de los vehículos de tierra (1.4.8), siempre «segura para el oído» (nunca vuelcan ni trompean):
+- Masa real («masa» en kg en vehiculos.json; si falta, una según el blindaje, MASA_POR_BLINDAJE).
+- La pendiente pesa: cuesta arriba se acelera menos y cuesta abajo se embala (G·sen(pendiente), atenuado), pero con el
+  acelerador pisado nunca se cala del todo: avanza al paso con la reductora (ARRASTRE_MINIMO).
+- Agarre por superficie y por el barro del tiempo (AGARRE): en barro, nieve o arena se acelera y se frena peor (más
+  distancia de frenado) y, deprisa y girando, se derrapa un poco (unos grados, se corrige solo: «vehiculo_derrape»).
+  Las cadenas agarran mucho más que las ruedas fuera del camino.
+- Choques entre vehículos con conservación del momento (restitución 0,2): el pesado empuja al ligero en vez de pararse
+  los dos en seco; daño repartido según las masas. «vehiculo_choque» lleva masa, masa_otro, fuerza e impulso.
+- Empujones (de un choque o de una onda expansiva) que se frenan por rozamiento y nunca meten al vehículo en una pared.
+- Baches y cráteres a velocidad: «vehiculo_bache» (fuerza 0..1) para el sonido de la suspensión.
+- Averías de blindaje.py: orugas o ruedas rotas (inmovilizado), motor tocado (menos velocidad), torreta tocada (gira
+  más despacio).
 """
 from __future__ import annotations
 
@@ -11,7 +25,7 @@ from typing import TYPE_CHECKING
 
 from ..mundo import geometria as geo
 from ..mundo.mapa import NIVEL_MAR
-from . import datos
+from . import blindaje, clima, datos
 from .entidades import Entrada, Vehiculo, distancia
 
 if TYPE_CHECKING:
@@ -23,6 +37,38 @@ VEL_TORRETA = {"tanque": 40, "jeep": 140, "blindado": 120, "destructor": 30, "la
 LIMITES_ELEVACION = {"canon": (-8, 22), "ametralladora": (-15, 50), "antiaereo": (-5, 85), "artilleria": (3, 65), "bomba": (-90, 0)}
 # Lo que un vehículo de cadenas tumba al pasar por encima (1.4.7: también abetos y bambú, que antes lo paraban en seco).
 APLASTA_ORUGA = ("arbol", "abeto", "bambu", "palmera", "sacos", "alambrada")
+# 1.4.8: física realista de los vehículos de tierra.
+MASA_POR_BLINDAJE = {0: 2000.0, 1: 9000.0, 2: 30000.0, 3: 50000.0}
+INFINITA = 1e9
+# Agarre (0..1) por superficie del suelo (códigos de mapa.SUPERFICIES): lo que se puede acelerar, frenar y girar.
+AGARRE = {0: 0.75, 1: 0.7, 2: 0.45, 3: 0.8, 4: 0.85, 5: 1.0, 6: 0.3, 7: 0.85, 8: 0.85, 9: 1.0, 10: 0.4, 11: 0.35, 12: 0.6, 13: 0.5}
+BLANDO = (0, 1, 2, 4, 10, 11, 13)
+PENDIENTE_REAL = 0.55        # fracción de G·sen(pendiente) que se aplica (aprendible de oído, sin calarse)
+RESTITUCION_CHOQUE = 0.2
+FRENO_EMPUJE = 5.0           # m/s² con los que se frena un vehículo empujado (rozamiento de las ruedas o cadenas)
+DERRAPE_MAX = 8.0            # grados como mucho entre hacia dónde mira y hacia dónde va
+
+
+def masa(v) -> float:
+	"""Masa en kg. Los barcos, aviones y emplazamientos fijos cuentan como inamovibles en los choques de tierra."""
+	if v.categoria != "tierra" or v.tipo == "portaaviones":
+		return INFINITA
+	m = v.datos.get("masa")
+	if isinstance(m, (int, float)) and m > 0:
+		return float(m)
+	return MASA_POR_BLINDAJE.get(int(v.datos.get("blindaje", 0) or 0), 9000.0)
+
+
+def agarre(sim, v, sup: int) -> float:
+	"""Agarre del vehículo en esa superficie con el barro del tiempo; las cadenas pierden mucho menos fuera del camino."""
+	a = AGARRE.get(sup, 0.75)
+	fr = getattr(sim, "frente", None)
+	barro = float(getattr(getattr(fr, "clima", None), "barro", 0.0) or 0.0) if fr is not None else 0.0
+	if sup in BLANDO and barro > 0:
+		a *= 1.0 - 0.4 * barro
+	if v.datos.get("locomocion") == "oruga":
+		a = a + (1.0 - a) * 0.6
+	return max(0.3, min(1.0, a))
 
 
 def apuntar(sim: "Simulacion", v: Vehiculo, s, e: Entrada, dt: float) -> None:
@@ -35,7 +81,7 @@ def apuntar(sim: "Simulacion", v: Vehiculo, s, e: Entrada, dt: float) -> None:
 	if not ad.get("torreta"):
 		a.rumbo, a.cabeceo = v.rumbo, v.cabeceo
 		return
-	limite = VEL_TORRETA.get(v.tipo, VEL_TORRETA.get(datos.tipo_base(v.tipo), 60)) * max(dt, 1 / 30) * 1.5
+	limite = VEL_TORRETA.get(v.tipo, VEL_TORRETA.get(datos.tipo_base(v.tipo), 60)) * max(dt, 1 / 30) * 1.5 * blindaje.factor_torreta(v)
 	a.rumbo = geo.norm_rumbo(a.rumbo + geo.limitar(e.giro_delta, -limite, limite))
 	r = a.ranura
 	arq = r.datos.get("arquetipo", "ametralladora") if r else "ametralladora"
@@ -78,6 +124,7 @@ def paso(sim: "Simulacion", v: Vehiculo, dt: float) -> None:
 			sim.destruir_vehiculo(v, sim.soldados.get(v.ultimo_atacante) if v.ultimo_atacante else None)
 			return
 	if cat == "tierra":
+		blindaje.paso(sim, v)
 		_paso_tierra(sim, v, e, dt)
 	elif cat == "agua":
 		_paso_agua(sim, v, e, dt)
@@ -103,7 +150,7 @@ def _acelerar(v: Vehiculo, objetivo: float, acel: float, dt: float) -> None:
 
 def _choque(sim, v: Vehiculo, fuerza: float, contra: str) -> None:
 	if fuerza > 6:
-		sim.evento("vehiculo_choque", vehiculo=v.id, pos=list(v.pos), fuerza=round(fuerza, 1), contra=contra)
+		sim.evento("vehiculo_choque", vehiculo=v.id, pos=list(v.pos), fuerza=round(fuerza, 1), contra=contra, masa=round(masa(v)) if v.categoria == "tierra" else None)
 		sim.dañar_vehiculo(v, (fuerza - 5) * 9, None, "choque")
 	elif fuerza > 1.5:
 		sim.evento("vehiculo_roce", vehiculo=v.id, pos=list(v.pos), contra=contra)
@@ -138,25 +185,151 @@ def _atropellos(sim, v: Vehiculo) -> None:
 			sim.dañar_soldado(s, 110 * min(1.0, abs(v.velocidad) / 8), c, "atropello", v.pos)
 
 
+def _libre_para(sim, v: Vehiculo, nx: float, ny: float) -> bool:
+	"""¿Puede estar el vehículo en (nx, ny)? Sin paredes, obstáculos, otros vehículos, agua honda ni salirse del mapa."""
+	m = sim.mapa
+	if not m.dentro_mapa(nx, ny, 6):
+		return False
+	if m.profundidad(nx, ny) > 1.0 and m.plataforma_en(nx, ny, v.pos[2]) is None:
+		return False
+	if m.cruza_pared(v.pos[0], v.pos[1], nx, ny, v.pos[2] + 1) or m.edificio_en(nx, ny):
+		return False
+	if m.choque_obstaculo(nx, ny, v.pos[2], float(v.datos.get("radio", 2)) * 0.6) is not None:
+		return False
+	suelo = m.suelo(nx, ny, v.pos[2] + 1.5)[0]
+	if suelo - v.pos[2] > 0.8:
+		return False
+	o = _otro_vehiculo(sim, v, nx, ny)
+	# Contra otro vehículo solo se para si se le acerca (si el empujón lo aleja del que empuja, puede seguir).
+	return o is None or math.hypot(o.pos[0] - nx, o.pos[1] - ny) > math.hypot(o.pos[0] - v.pos[0], o.pos[1] - v.pos[1])
+
+
+def _empuje(sim, v: Vehiculo, dt: float) -> None:
+	"""Un vehículo empujado (por un choque o una onda expansiva) se desliza y se frena; lo que no le deja pasar lo para."""
+	emp = v.__dict__.get("empuje")
+	if not emp:
+		return
+	vel = math.hypot(emp[0], emp[1])
+	if vel < 0.1:
+		v.__dict__.pop("empuje", None)
+		return
+	nx, ny = v.pos[0] + emp[0] * dt, v.pos[1] + emp[1] * dt
+	if _libre_para(sim, v, nx, ny):
+		v.pos = [nx, ny, sim.mapa.suelo(nx, ny, v.pos[2] + 1.5)[0]]
+		nueva = max(0.0, vel - FRENO_EMPUJE * dt)
+		f = nueva / vel
+		v.__dict__["empuje"] = [emp[0] * f, emp[1] * f]
+	else:
+		v.__dict__.pop("empuje", None)
+		v.__dict__["t_bloqueado"] = sim.t                  # contra algo: en un choque, cuenta como inamovible
+
+
+def _choque_vehiculos(sim, v: Vehiculo, o: Vehiculo) -> None:
+	"""Choque con conservación del momento a lo largo de la marcha de v (restitución 0,2): el pesado empuja al ligero y
+	el ligero rebota. El daño se reparte según las masas (el ligero se lleva casi todo)."""
+	m1 = masa(v)
+	m2 = masa(o)
+	if sim.t - o.__dict__.get("t_bloqueado", -9.0) < 0.5:
+		m2 = INFINITA                                      # atrapado contra una pared: no se puede mover
+	dx, dy, _ = geo.direccion(v.rumbo)
+	v1 = v.velocidad
+	ox, oy, _ = geo.direccion(o.rumbo)
+	emp = o.__dict__.get("empuje") or (0.0, 0.0)
+	ovx, ovy = ox * o.velocidad + emp[0], oy * o.velocidad + emp[1]
+	u2 = ovx * dx + ovy * dy if o.categoria == "tierra" else 0.0
+	rel = (v1 - u2) if v1 >= 0 else (u2 - v1)
+	if rel <= 0.05:
+		v.velocidad = u2 if abs(u2) < abs(v1) else v1 * 0.5   # no se acercan: va detrás, a su paso
+		return
+	e = RESTITUCION_CHOQUE
+	if m2 >= INFINITA:
+		v1n = u2 - e * (v1 - u2)
+		u2n = u2
+	else:
+		v1n = (m1 * v1 + m2 * u2 + m2 * e * (u2 - v1)) / (m1 + m2)
+		u2n = (m1 * v1 + m2 * u2 + m1 * e * (v1 - u2)) / (m1 + m2)
+	atras = float(v.datos.get("marcha_atras", 4))
+	v.velocidad = max(-atras, min(float(v.datos.get("velocidad_max", 10)), v1n))
+	if m2 < INFINITA and abs(u2n - u2) > 0.01:
+		du = u2n - u2
+		# Lo que cae a lo largo de su marcha cambia su velocidad; lo de través, como empujón que se frena solo.
+		a_lo_largo = du * (ox * dx + oy * dy)
+		o.velocidad += a_lo_largo
+		px, py = dx * du - ox * a_lo_largo, dy * du - oy * a_lo_largo
+		e0 = o.__dict__.get("empuje") or [0.0, 0.0]
+		o.__dict__["empuje"] = [e0[0] + px, e0[1] + py]
+	# Eventos y daño, una vez por pareja cada medio segundo (empujar despacio no repite el golpe en cada paso).
+	ultimo = v.__dict__.setdefault("t_choques", {})
+	if sim.t - ultimo.get(o.id, -9.0) < 0.5:
+		return
+	ultimo[o.id] = sim.t
+	fuerza = rel
+	m2r = None if m2 >= INFINITA else round(m2)
+	if fuerza > 6:
+		sim.evento("vehiculo_choque", vehiculo=v.id, otro=o.id, pos=[round(c, 2) for c in v.pos], fuerza=round(fuerza, 1), contra="vehiculo",
+				   masa=round(m1), masa_otro=m2r, impulso=round(m1 * abs(v.velocidad - v1)))
+		base = (fuerza - 5) * 9
+		if m2 >= INFINITA:
+			sim.dañar_vehiculo(v, base, None, "choque")
+			sim.dañar_vehiculo(o, base, None, "choque")
+		else:
+			sim.dañar_vehiculo(v, base * 2 * m2 / (m1 + m2), None, "choque")
+			sim.dañar_vehiculo(o, base * 2 * m1 / (m1 + m2), None, "choque")
+	elif fuerza > 1.5:
+		sim.evento("vehiculo_roce", vehiculo=v.id, otro=o.id, pos=[round(c, 2) for c in v.pos], contra="vehiculo", masa=round(m1), masa_otro=m2r)
+
+
 def _paso_tierra(sim, v: Vehiculo, e: Entrada, dt: float) -> None:
 	d = v.datos
 	m = sim.mapa
-	vmax = float(d.get("velocidad_max", 10))
-	atras = float(d.get("marcha_atras", 4))
+	_empuje(sim, v, dt)
+	vmax = float(d.get("velocidad_max", 10)) * blindaje.factor_velocidad(v)
+	atras = float(d.get("marcha_atras", 4)) * min(1.0, blindaje.factor_velocidad(v) * 2)
 	acel = float(d.get("aceleracion", 3))
+	sup = m.superficie_terreno(v.pos[0], v.pos[1])
+	agarre_ = agarre(sim, v, sup)
 	objetivo = e.adelante * (vmax if e.adelante >= 0 else atras)
-	if e.correr and e.adelante > 0:
-		objetivo *= 1.0
-	_acelerar(v, objetivo, acel, dt)
+	_acelerar(v, objetivo, acel * agarre_, dt)               # en barro, nieve o arena se acelera y se frena peor
+	# Pendiente a lo largo de la marcha: cuesta arriba frena, cuesta abajo embala (G·sen, atenuado).
+	dx, dy, _ = geo.direccion(v.rumbo)
+	pend = (m.altura(v.pos[0] + dx * 2, v.pos[1] + dy * 2) - m.altura(v.pos[0] - dx * 2, v.pos[1] - dy * 2)) / 4.0
+	seno = pend / math.sqrt(1.0 + pend * pend)
+	if abs(v.velocidad) > 0.05 or objetivo != 0.0:
+		antes = v.velocidad
+		v.velocidad -= G * seno * PENDIENTE_REAL * dt
+		# Con el acelerador pisado la cuesta no lo cala: como mucho lo deja al paso con la reductora.
+		arrastre = min(abs(objetivo), 0.8 + 0.35 * acel)
+		if objetivo > 0 and v.velocidad < antes:
+			v.velocidad = max(v.velocidad, min(antes, arrastre))
+		elif objetivo < 0 and v.velocidad > antes:
+			v.velocidad = min(v.velocidad, max(antes, -arrastre))
+		v.velocidad = max(-atras * 1.2, min(v.velocidad, max(vmax, 0.0) * 1.15))
+		if vmax <= 0.0 and atras <= 0.0:
+			v.velocidad = 0.0
 	oruga = d.get("locomocion") == "oruga"
 	giro = float(d.get("giro", 40))
 	factor = min(1.0, abs(v.velocidad) / 4.0) + (0.5 if oruga else 0.0)
 	sentido = -1 if v.velocidad < -0.2 else 1
-	v.rumbo = geo.norm_rumbo(v.rumbo + _volante(v, e) * giro * min(1.0, factor) * sentido * dt)
+	if blindaje.factor_velocidad(v) <= 0.0:
+		factor = 0.0                                         # orugas o ruedas rotas: tampoco gira
+	giro_paso = _volante(v, e) * giro * min(1.0, factor) * sentido * dt
+	v.rumbo = geo.norm_rumbo(v.rumbo + giro_paso)
+	# Derrape suave: con poco agarre, deprisa y girando, la marcha se queda unos grados detrás del morro y se corrige sola.
+	deriva = float(v.__dict__.get("deriva", 0.0))
+	quiere = 0.0
+	if abs(v.velocidad) > 6 and agarre_ < 0.8 and dt > 0:
+		quiere = max(-DERRAPE_MAX, min(DERRAPE_MAX, (giro_paso / dt) * abs(v.velocidad) * (1.0 - agarre_) * 0.02))
+	deriva += (quiere - deriva) * min(1.0, 4.0 * agarre_ * dt)
+	v.__dict__["deriva"] = deriva
+	if abs(deriva) > 4 and sim.t - v.__dict__.get("t_derrape", -9.0) > 1.5:
+		v.__dict__["t_derrape"] = sim.t
+		sim.evento("vehiculo_derrape", vehiculo=v.id, pos=[round(c, 2) for c in v.pos], fuerza=round(min(1.0, abs(deriva) / DERRAPE_MAX), 2),
+				   superficie=sup)
 	if abs(v.velocidad) < 0.01:
 		v.pos[2] = m.suelo(v.pos[0], v.pos[1], v.pos[2] + 1)[0]
+		v.__dict__.pop("pend_antes", None)
 		return
-	dx, dy, _ = geo.direccion(v.rumbo)
+	dx, dy, _ = geo.direccion(v.rumbo - deriva)
 	nx, ny = v.pos[0] + dx * v.velocidad * dt, v.pos[1] + dy * v.velocidad * dt
 	if not m.dentro_mapa(nx, ny, 6):
 		_choque(sim, v, abs(v.velocidad), "limite")
@@ -192,12 +365,20 @@ def _paso_tierra(sim, v: Vehiculo, e: Entrada, dt: float) -> None:
 			return
 	otro = _otro_vehiculo(sim, v, nx, ny)
 	if otro is not None:
-		f = abs(v.velocidad)
-		_choque(sim, v, f, "vehiculo")
-		if f > 6:
-			sim.dañar_vehiculo(otro, (f - 5) * 9, None, "choque")
+		_choque_vehiculos(sim, v, otro)
 		return
+	pend_ahora = (suelo - v.pos[2]) / max(avance, 1e-3)
 	v.cabeceo = math.degrees(math.atan2(suelo - v.pos[2], max(avance, 1e-3))) if avance > 0.05 else v.cabeceo
+	# Baches: un cambio brusco de pendiente a velocidad (cráteres, zanjas, el borde de un camino) hace trabajar la
+	# suspensión. Se avisa como mucho cada medio segundo.
+	antes = v.__dict__.get("pend_antes")
+	v.__dict__["pend_antes"] = pend_ahora
+	if antes is not None and abs(v.velocidad) > 5 and avance > 0.05:
+		golpe = abs(pend_ahora - antes)
+		if golpe > 0.12 and sim.t - v.__dict__.get("t_bache", -9.0) > 0.5:
+			v.__dict__["t_bache"] = sim.t
+			sim.evento("vehiculo_bache", vehiculo=v.id, pos=[round(nx, 2), round(ny, 2), round(suelo, 2)],
+					   fuerza=round(min(1.0, golpe * abs(v.velocidad) / 6.0), 2), superficie=sup)
 	v.pos = [nx, ny, suelo]
 	_atropellos(sim, v)
 
@@ -333,6 +514,7 @@ def _paso_aire(sim, v: Vehiculo, e: Entrada, dt: float) -> None:
 	hund = (vmin - v.velocidad) * 0.9 if en_perdida else 0.0
 	v.pos = [v.pos[0] + dx * v.velocidad * dt, v.pos[1] + dy * v.velocidad * dt, v.pos[2] + (dz * v.velocidad - hund) * dt]
 	v.vz = dz * v.velocidad - hund
+	_aire_y_viento(sim, v, dt, 0.3)
 	# Límites del mapa: avisar y llevar de vuelta.
 	T = m.tamano
 	fuera = not (0 <= v.pos[0] <= T and 0 <= v.pos[1] <= T)
@@ -368,6 +550,24 @@ def _paso_aire(sim, v: Vehiculo, e: Entrada, dt: float) -> None:
 		else:
 			sim.evento("vehiculo_choque", vehiculo=v.id, pos=list(v.pos), fuerza=v.velocidad, contra="agua" if agua else "suelo")
 			sim.destruir_vehiculo(v, sim.soldados.get(v.ultimo_atacante) if v.ultimo_atacante else None)
+
+
+def _aire_y_viento(sim, v: Vehiculo, dt: float, deriva: float) -> None:
+	"""1.4.8: el viento arrastra un poco al avión o al helicóptero (la masa de aire se mueve) y la tormenta lo zarandea
+	con una turbulencia suave (determinista: depende de la hora y del vehículo), nunca tanto como para tirarlo."""
+	wx, wy = clima.vector_viento(sim)
+	if wx or wy:
+		v.pos[0] += wx * deriva * dt
+		v.pos[1] += wy * deriva * dt
+	tb = clima.turbulencia(sim)
+	if tb > 0.0:
+		f = math.sin(sim.t * 1.9 + v.id * 1.7) * math.sin(sim.t * 0.53 + v.id)
+		v.pos[2] += f * 1.2 * tb * dt
+		v.rumbo = geo.norm_rumbo(v.rumbo + math.sin(sim.t * 1.1 + v.id * 0.7) * 1.5 * tb * dt)
+		if abs(f) > 0.85 and sim.t - v.__dict__.get("t_turbulencia", -9.0) > 3.0:
+			v.__dict__["t_turbulencia"] = sim.t
+			for o in v.ocupantes():
+				sim.evento("turbulencia", para=o, vehiculo=v.id, pos=[round(c, 1) for c in v.pos], fuerza=round(tb * abs(f), 2))
 
 
 def _paso_helicoptero(sim, v: Vehiculo, e: Entrada, dt: float) -> None:
@@ -413,6 +613,7 @@ def _paso_helicoptero(sim, v: Vehiculo, e: Entrada, dt: float) -> None:
 	dx, dy, _ = geo.direccion(v.rumbo)
 	prev = list(v.pos)
 	v.pos = [v.pos[0] + dx * v.velocidad * dt, v.pos[1] + dy * v.velocidad * dt, v.pos[2] + v.vz * dt]
+	_aire_y_viento(sim, v, dt, 0.2)
 	techo = float(d.get("techo", 500))
 	if v.pos[2] > techo:
 		v.pos[2] = techo
@@ -481,6 +682,9 @@ def _reiniciar(sim, v: Vehiculo) -> None:
 	v.en_llamas = False
 	v.t_abandonado = 0.0
 	v.fuera_zona = 0.0
+	blindaje.limpiar(v)
+	for k in ("empuje", "deriva", "pend_antes", "t_choques"):
+		v.__dict__.pop(k, None)
 	for a in v.asientos:
 		a.ocupante = None
 		a.rumbo = v.rumbo

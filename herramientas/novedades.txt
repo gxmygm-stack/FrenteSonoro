@@ -1,8 +1,8 @@
 Frente Sonoro 1.4.8.
-Polonia en la guerra: tres ejércitos polacos y la Alemania de 1939, con sus armas y vehículos de verdad.
-Cinco campañas nuevas: Septiembre, Los del 303, El camino de Anders, La Maza y De Lenino a Berlín, y dieciocho batallas históricas nuevas.
-El mod La resistencia trae la campaña Sesenta y tres días, del levantamiento de Varsovia.
-Misiones de cazas: suena la alarma, corres a tu Hurricane y derribas a los bombarderos.
-El juego ya está en chino simplificado, y lo que falte en un idioma se dice en inglés.
-Todos los manuales, en inglés y en chino.
-Todo está en Novedades, dentro de Manual y ayuda.
+Polonia y China en la guerra: siete ejércitos nuevos, cinco campañas polacas y la china «Ocho años», veinticuatro batallas, misiones de cazas y el levantamiento de Varsovia.
+Física realista: las balas caen y se las lleva el viento; blindaje por caras, rebotes y averías; granadas que rebotan, cráteres y vehículos con peso.
+Sonido 3D realista: Doppler, eco de cada sitio y de las paredes, modo escucha con la tecla 7, OpenTrack, 46 sonidos reales nuevos y vibración del entorno en el mando.
+El pack de sonidos y la ecualización se aplican sin congelar el juego, y cada grabación de un arma es un solo disparo.
+El ingeniero lleva minas antipersona en la ranura 4; la tecla 6 es ahora el arma o ranura 6.
+Opción para que el tabulador solo elija enemigos a tiro, y estadísticas más claras: enemigos abatidos y veces caído.
+El juego ya está en chino, lo que falte en un idioma se dice en inglés y los manuales están en inglés y en chino. Todo, en Novedades, dentro de Manual y ayuda.

@@ -25,7 +25,7 @@ sys.path.insert(0, str(RAIZ))
 from juego.nucleo.cifrado import leer_json  # noqa: E402
 
 TABLAS = {"AVISOS", "RADIO", "ORDENES", "DIRECCIONES", "ELEVACIONES", "BIOMAS", "PUNTOS", "NOMBRE_OBSTACULO", "NOMBRES_BANDERAS", "NOMBRES_PUEBLOS",
-		  "TIPOS_EDIFICIO", "ADJETIVOS", "NOMBRES", "CLASES_OBJETIVO", "NOMBRE_EQUIPO", "CONTEXTOS", "PLANTILLAS", "SI_NO", "PAISAJES"}
+		  "TIPOS_EDIFICIO", "ADJETIVOS", "NOMBRES", "CLASES_OBJETIVO", "NOMBRE_EQUIPO", "CONTEXTOS", "PLANTILLAS", "SI_NO", "PAISAJES", "GRUPOS", "ERAS"}
 FUNCIONES = {"tr", "trf", "es", "_"}
 METODOS = {"fallo"}       # métodos cuyo primer texto se traduce dentro: «Ha ocurrido un error al {que}»
 PALABRAS = {"PUNTOS", "TIPOS_EDIFICIO", "DIRECCIONES", "ELEVACIONES", "BIOMAS", "PAISAJES"}    # tablas de palabras sueltas que sí se dicen
@@ -219,6 +219,11 @@ def de_los_datos() -> dict[str, str]:
 		for eq in (fm.get("equipos") or {}).values():
 			if isinstance(eq, dict) and isinstance(eq.get("nombre"), str) and eq["nombre"].strip():
 				textos.setdefault(eq["nombre"], f"misiones/{r.name}")
+	for r in sorted((data / "mods").glob("*/mod.json")) if (data / "mods").is_dir() else []:   # 1.4.8: la tarjeta del mod se
+		f = leer_json(r)                                                                       # lee aunque esté desactivado
+		for c in ("nombre", "descripcion", "autor", "licencia"):
+			if isinstance(f.get(c), str) and f[c].strip():
+				textos.setdefault(f[c], f"mods/{r.parent.name}")
 	for r in sorted((data / "sonidos" / "packs").glob("*/pack.json")):      # 1.4.8: los packs se listan traducidos en Opciones
 		f = leer_json(r)
 		for c in ("nombre", "autor", "descripcion", "licencia"):

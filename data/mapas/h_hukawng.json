@@ -1,0 +1,67 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_hukawng",
+ "orden": 165,
+ "nombre": "El valle de Hukawng",
+ "descripcion": "Marzo de 1944. Hierba más alta que un hombre, selva y ríos: la Fuerza X china, con sus carros Stuart, y los Merodeadores de Merrill cortan la carretera de Kamaing en Walawbum a la 18.ª División japonesa.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "selva",
+ "tamano": 1500,
+ "semilla": 6775,
+ "relieve": 0.4,
+ "num_banderas": 6,
+ "num_pueblos": 2,
+ "vegetacion": 1.0,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Maingkwan",
+  "La hierba alta",
+  "El río Nambyu",
+  "Walawbum",
+  "La carretera de Kamaing",
+  "La cresta de Jambu Bum"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "China",
+   "nacion": "china_x"
+  },
+  "B": {
+   "nombre": "Japón",
+   "nacion": "japon",
+   "vehiculos": {
+    "tanque": "type95_hago",
+    "tanque_pesado": "",
+    "caza": "ki43"
+   }
+  }
+ },
+ "nombres_pueblos": [
+  "Maingkwan",
+  "Walawbum"
+ ],
+ "aniversario": "1944-03-04",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Walawbum",
+   "nombre": "El bloqueo de la carretera",
+   "texto": "Del tres al siete de marzo de mil novecientos cuarenta y cuatro, los Merodeadores de Merrill cortaron aquí la carretera de Kamaing, y el 113.º Regimiento chino llegó a relevarlos. Los japoneses escaparon abriendo un camino por la selva."
+  }
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "lluvia",
+  "estados": {
+   "lluvia": 3,
+   "niebla": 2,
+   "despejado": 2
+  }
+ }
+}

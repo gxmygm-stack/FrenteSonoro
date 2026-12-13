@@ -21,48 +21,18 @@ Todas proceden de Freesound (freesound.org) y su página indica la licencia Crea
 - Autor: Franki-01234
 - Página: https://freesound.org/people/Franki-01234/sounds/201672/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 0,20, 0,52 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+0,96 dB, pico a -3,40 dBFS).
-- Nota: El subfusil Gaviota es inventado; se usa un subfusil MP5 de 9 milímetros real, de cadencia alta, disparando cartuchos de fogueo en una calle durante un rodaje (tramos cortos de ráfaga).
-
-## ac_disparo_gaviota__2.ogg
-
-- Clave: ac_disparo_gaviota (Subfusil Gaviota: disparo agudo y nervioso de pistola automática.)
-- Original: MP5 submachine gun down the block.aif
-- Autor: Franki-01234
-- Página: https://freesound.org/people/Franki-01234/sounds/201672/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 0,95, 0,55 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+1,28 dB, pico a -3,63 dBFS).
-- Nota: El subfusil Gaviota es inventado; se usa un subfusil MP5 de 9 milímetros real, de cadencia alta, disparando cartuchos de fogueo en una calle durante un rodaje (tramos cortos de ráfaga).
+- Cambios: recortado desde el segundo 1,65, 0,64 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+3,34 dB, pico a -1,50 dBFS).
+- Nota: El subfusil Gaviota es inventado; se usa un subfusil MP5 de 9 milímetros real, de cadencia alta, disparando cartuchos de fogueo en una calle durante un rodaje (el último disparo de la ráfaga, con su cola).
 
 ## ac_disparo_remora.ogg
 
 - Clave: ac_disparo_remora (Fusil ametrallador Rémora: golpes medios y rápidos, como remos contra la borda.)
-- Original: S20-23 distant sound of a Bren machine gun.wav
-- Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/675591/
+- Original: short burst from a light machine gun
+- Autor: barryshamir
+- Página: https://freesound.org/people/barryshamir/sounds/834247/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 5,90, 0,75 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+10,08 dB, pico a -1,50 dBFS).
-- Nota: El fusil ametrallador Rémora es inventado; se usa un fusil ametrallador real de la época, la Bren, oída a cierta distancia, de una colección antigua de efectos de sonido (ráfagas cortas).
-
-## ac_disparo_remora__2.ogg
-
-- Clave: ac_disparo_remora (Fusil ametrallador Rémora: golpes medios y rápidos, como remos contra la borda.)
-- Original: S20-23 distant sound of a Bren machine gun.wav
-- Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/675591/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 11,75, 0,73 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+6,78 dB, pico a -1,60 dBFS).
-- Nota: El fusil ametrallador Rémora es inventado; se usa un fusil ametrallador real de la época, la Bren, oída a cierta distancia, de una colección antigua de efectos de sonido (ráfagas cortas).
-
-## ac_disparo_remora__3.ogg
-
-- Clave: ac_disparo_remora (Fusil ametrallador Rémora: golpes medios y rápidos, como remos contra la borda.)
-- Original: S20-23 distant sound of a Bren machine gun.wav
-- Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/675591/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 18,33, 0,75 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+10,82 dB, pico a -1,50 dBFS).
-- Nota: El fusil ametrallador Rémora es inventado; se usa un fusil ametrallador real de la época, la Bren, oída a cierta distancia, de una colección antigua de efectos de sonido (ráfagas cortas).
+- Cambios: recortado desde el segundo 1,06, 0,80 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+25,91 dB, pico a -1,50 dBFS).
+- Nota: El fusil ametrallador Rémora es inventado; se usa una ametralladora ligera real grabada de cerca (el último disparo de una ráfaga corta, con su cola; la Bren lejana que se usaba antes no deja separar los tiros).
 
 ## ac_disparo_redera.ogg
 
@@ -131,8 +101,8 @@ Todas proceden de Freesound (freesound.org) y su página indica la licencia Crea
 - Autor: craigsmith
 - Página: https://freesound.org/people/craigsmith/sounds/675603/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 1,40, 0,60 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+2,36 dB, pico a -1,64 dBFS).
-- Nota: El subfusil K-12 es inventado; se usa un subfusil Thompson del calibre 45, de cadencia más lenta y golpe más grave, de una colección antigua de efectos de sonido (tramos cortos de ráfaga).
+- Cambios: recortado desde el segundo 3,08, 0,53 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+3,63 dB, pico a -1,50 dBFS).
+- Nota: El subfusil K-12 es inventado; se usa un subfusil Thompson del calibre 45, de cadencia más lenta y golpe más grave, de una colección antigua de efectos de sonido (el último disparo de dos ráfagas, con su cola).
 
 ## ac_disparo_legion__2.ogg
 
@@ -141,18 +111,8 @@ Todas proceden de Freesound (freesound.org) y su página indica la licencia Crea
 - Autor: craigsmith
 - Página: https://freesound.org/people/craigsmith/sounds/675603/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 3,55, 0,60 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+2,32 dB, pico a -1,50 dBFS).
-- Nota: El subfusil K-12 es inventado; se usa un subfusil Thompson del calibre 45, de cadencia más lenta y golpe más grave, de una colección antigua de efectos de sonido (tramos cortos de ráfaga).
-
-## ac_disparo_legion__3.ogg
-
-- Clave: ac_disparo_legion (Subfusil Legionario K-12: traqueteo grave y regular.)
-- Original: S31-16 Tommy gun busts; machine gun.wav
-- Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/675603/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 4,55, 0,60 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+1,95 dB, pico a -1,50 dBFS).
-- Nota: El subfusil K-12 es inventado; se usa un subfusil Thompson del calibre 45, de cadencia más lenta y golpe más grave, de una colección antigua de efectos de sonido (tramos cortos de ráfaga).
+- Cambios: recortado desde el segundo 5,63, 0,34 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+9,56 dB, pico a -1,50 dBFS).
+- Nota: El subfusil K-12 es inventado; se usa un subfusil Thompson del calibre 45, de cadencia más lenta y golpe más grave, de una colección antigua de efectos de sonido (el último disparo de dos ráfagas, con su cola).
 
 ## ac_disparo_yunque.ogg
 
@@ -161,28 +121,8 @@ Todas proceden de Freesound (freesound.org) y su página indica la licencia Crea
 - Autor: qubodup
 - Página: https://freesound.org/people/qubodup/sounds/239138/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 0,00, 0,85 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-3,01 dB, pico a -3,05 dBFS).
-- Nota: La ametralladora Yunque es inventada; se usa una ametralladora pesada real del calibre 50, de golpe grave y cadencia lenta (ráfagas cortas en unas prácticas, vídeo del Gobierno de Estados Unidos).
-
-## ac_disparo_yunque__2.ogg
-
-- Clave: ac_disparo_yunque (Ametralladora Yunque: golpes muy graves y pausados.)
-- Original: 50 Cal MG
-- Autor: qubodup
-- Página: https://freesound.org/people/qubodup/sounds/239138/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 1,10, 0,86 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-3,49 dB, pico a -3,55 dBFS).
-- Nota: La ametralladora Yunque es inventada; se usa una ametralladora pesada real del calibre 50, de golpe grave y cadencia lenta (ráfagas cortas en unas prácticas, vídeo del Gobierno de Estados Unidos).
-
-## ac_disparo_yunque__3.ogg
-
-- Clave: ac_disparo_yunque (Ametralladora Yunque: golpes muy graves y pausados.)
-- Original: 50 Cal MG
-- Autor: qubodup
-- Página: https://freesound.org/people/qubodup/sounds/239138/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 2,66, 0,84 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-3,92 dB, pico a -3,95 dBFS).
-- Nota: La ametralladora Yunque es inventada; se usa una ametralladora pesada real del calibre 50, de golpe grave y cadencia lenta (ráfagas cortas en unas prácticas, vídeo del Gobierno de Estados Unidos).
+- Cambios: recortado desde el segundo 3,23, 0,48 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-1,44 dB, pico a -1,50 dBFS).
+- Nota: La ametralladora Yunque es inventada; se usa una ametralladora pesada real del calibre 50, de golpe grave y cadencia lenta (el último disparo de una ráfaga en unas prácticas, vídeo del Gobierno de Estados Unidos).
 
 ## ac_disparo_trueno.ogg
 

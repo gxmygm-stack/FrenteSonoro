@@ -304,6 +304,10 @@ class Servidor:
 			 "comunidad": 2, "reglas": mod_reglas.para_cliente(self.reglas), "resumen_reglas": mod_reglas.resumen(self.reglas, self.tickets),
 			 "escuadra": s.escuadra if s is not None else 0, "eventos": progreso.texto_eventos(), "espectador": c.espectador,
 			 "cooperativo": self.cooperativo}
+		try:
+			d["crateres"] = self.sim.mapa.lista_crateres() if getattr(self, "sim", None) is not None else []   # 1.4.8: los hoyos que ya hay
+		except Exception:
+			log.exception("No se pudieron mandar los cráteres")
 		if self.guerra is not None:
 			d["parte_guerra"] = self.guerra.parte()
 		m = self._mision_actual()

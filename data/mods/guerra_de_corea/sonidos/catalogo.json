@@ -236,7 +236,7 @@
    "grupo": "Armas",
    "bucle": false,
    "descripcion": "Ráfaga de la ametralladora Goriunov SG-43, de ritmo más vivo que la Maxim.",
-   "receta": "disparo_ametralladora",
+   "receta": "disparo_fusil",
    "params": {
     "duracion": 0.7,
     "lufs": -14.0,

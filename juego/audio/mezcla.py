@@ -18,6 +18,17 @@ rápido y suelta lenta para que no «bombee». El motor multiplica la ganancia d
   ajuste del oído derecho; uno de frente, la media). En el motor estéreo es exacto.
 
 Nada de esto depende de OpenAL: se prueba con el motor base.
+
+Desde la 1.4.9, además:
+
+- **Perfil de mezcla** (``perfil``): «tactico» (el de siempre, máxima inteligibilidad), «realista» (HDR dinámico: una
+  explosión grande cercana empuja un instante todo lo demás hacia abajo, ``empujar``) y «cintas» (cintas de guerra:
+  compresión paralela y saturación suave; el motor OpenAL las hace con los efectos EFX de compresor y distorsión y, sin
+  ellos, con una curva de ganancia).
+- **Modo escucha** (``escucha``, 0 a 1): quieto y agachado o tumbado, el ambiente y el combate lejano bajan y los
+  sonidos de cerca (pasos, recargas, roces) suben y ganan presencia.
+- **Conmoción** (``conmocion``): tras una explosión grande muy cerca, paso bajo profundo de 2 a 4 segundos en lo que no
+  está protegido. La voz, los avisos y las señales de orientación nunca se tocan.
 """
 from __future__ import annotations
 
@@ -56,6 +67,18 @@ POR_DEFECTO = {
 							 "audio.volumen_navegacion": 1.0, "audio.volumen_interfaz": 0.8, "audio.volumen_musica": 0.25, "audio.volumen_alertas": 1.0,
 							 "audio.mezcla_ducking": 0.75, "audio.mezcla_limitador": True},
 }
+
+
+# 1.4.9: perfiles de mezcla (opción audio.perfil_mezcla).
+PERFILES = {
+	"tactico": {},
+	"realista": {"hdr_baja": 0.6},                              # cuánto baja lo demás en el pico de una explosión cercana
+	"cintas": {"exponente": 0.78, "realce": 1.12, "envio_saturacion": 0.22, "envio_compresor": 0.45, "cola_reverb": 1.3},
+}
+# Modo escucha: cuánto baja el ambiente y el combate lejano, y cuánto suben los sonidos de cerca.
+ESCUCHA = {"ambiente": 0.4, "combate_lejano": 0.65, "realce_cerca": 1.8, "graves_cerca": 0.5, "musica": 0.5, "distancia_cerca": 35.0}
+# Conmoción: cuánto se cierran los agudos y cuánto baja el volumen en el pico.
+CONMOCION = {"paso_bajo": 0.93, "baja_volumen": 0.35}
 
 
 def cargar_datos() -> dict:
@@ -120,6 +143,61 @@ class Mezcla:
 		self.factor_musica = 1.0
 		self._t = time.monotonic()
 		self.hablando = False
+		# 1.4.9: perfil de mezcla, HDR, modo escucha y conmoción.
+		self.perfil = "tactico"
+		self.hdr = 0.0                     # cuánto empuja ahora una explosión grande (perfil realista)
+		self._hdr_hasta = 0.0
+		self._hdr_pico = 0.0
+		self._hdr_suelta = 1.2
+		self.escucha_objetivo = 0.0
+		self.escucha = 0.0                 # 0 normal, 1 escuchando del todo (suavizado)
+		self.conmocion = 0.0
+		self._conm_hasta = 0.0
+		self._conm_dur = 1.0
+
+	# ------------------------------------------------------------------ 1.4.9: perfiles, HDR, escucha y conmoción
+	def poner_perfil(self, perfil: str) -> None:
+		self.perfil = perfil if perfil in PERFILES else "tactico"
+
+	def empujar(self, fuerza: float, segundos: float = 1.2) -> None:
+		"""Perfil realista: una explosión grande o un cañonazo cercano sube el «techo» y baja lo demás un momento."""
+		if self.perfil != "realista":
+			return
+		fuerza = max(0.0, min(1.0, float(fuerza)))
+		if fuerza >= self.hdr:
+			self._hdr_pico = fuerza
+			self._hdr_hasta = time.monotonic()
+			self._hdr_suelta = max(0.3, float(segundos))
+			self.hdr = fuerza
+
+	def factor_hdr(self, bus: str) -> float:
+		"""Lo que baja un bus no protegido por el HDR (1 si no hay nada)."""
+		if self.hdr <= 0 or self.protegido(bus):
+			return 1.0
+		return 1.0 - PERFILES["realista"]["hdr_baja"] * self.hdr
+
+	def poner_conmocion(self, segundos: float) -> None:
+		segundos = max(0.0, min(4.0, float(segundos)))
+		ahora = time.monotonic()
+		if ahora + segundos > self._conm_hasta:
+			self._conm_hasta = ahora + segundos
+			self._conm_dur = max(0.5, segundos)
+
+	def curva_perfil(self, g: float, bus: str) -> float:
+		"""Cintas de guerra sin EFX: compresión suave (lo flojo sube, lo fuerte casi igual)."""
+		if self.perfil != "cintas" or self.protegido(bus) or g <= 0:
+			return g
+		return min(g * 1.6, g ** PERFILES["cintas"]["exponente"] * PERFILES["cintas"]["realce"])
+
+	def _paso_149(self, dt: float, ahora: float) -> None:
+		if self.hdr > 0:
+			pasado = ahora - self._hdr_hasta
+			self.hdr = max(0.0, self._hdr_pico * (1.0 - pasado / self._hdr_suelta)) if pasado > 0 else self._hdr_pico
+		self.escucha = _hacia(self.escucha, self.escucha_objetivo, dt, 0.15, 0.35)   # entra despacio (contener la respiración), sale rápido
+		if self.escucha < 0.003:
+			self.escucha = 0.0
+		resto = self._conm_hasta - ahora
+		self.conmocion = max(0.0, min(1.0, resto / self._conm_dur)) if resto > 0 else 0.0
 
 	# ------------------------------------------------------------------ clasificar
 	def bus_de(self, clave: str, categoria: str) -> str:
@@ -174,6 +252,7 @@ class Mezcla:
 					f *= self.atenuacion_habla     # la voz del juego (lector o SAPI): la atenuación de siempre
 			self.objetivos[b] = f
 			self.factores[b] = _hacia(self.factores[b], f, dt, float(self.datos.get("ataque_s", 0.06)), float(self.datos.get("suelta_s", 0.45)))
+		musica *= 1.0 - ESCUCHA["musica"] * self.escucha        # modo escucha: la música se aparta
 		self.factor_musica = _hacia(self.factor_musica, musica, dt, 0.15, float(self.datos.get("suelta_s", 0.45)) * 2)
 		# Limitador de la mezcla (por control): lo que pase del umbral se baja en los buses no protegidos.
 		lim = self.datos["limitador"]
@@ -188,6 +267,7 @@ class Mezcla:
 		self.supresion = _hacia(self.supresion, destino, dt, float(sup["suavizado_s"]), float(sup["subida_s"]))   # sube rápido, baja despacio
 		if self.supresion < 0.003:
 			self.supresion = 0.0
+		self._paso_149(dt, ahora)
 
 	def factor(self, bus: str) -> float:
 		"""Ganancia de un bus: ducking, limitador y la parte de volumen de la supresión."""
@@ -196,13 +276,18 @@ class Mezcla:
 			f *= self.limite
 			if self.supresion > 0:
 				f *= 1.0 - float(self.datos["supresion"]["baja_volumen"]) * self.supresion
+			if self.conmocion > 0:
+				f *= 1.0 - CONMOCION["baja_volumen"] * self.conmocion
 		return f
 
 	def agudos_supresion(self, bus: str) -> float:
 		"""Ganancia de agudos (0 a 1) que deja la supresión en este bus."""
-		if self.supresion <= 0 or self.protegido(bus):
+		if (self.supresion <= 0 and self.conmocion <= 0) or self.protegido(bus):
 			return 1.0
-		return max(0.05, 1.0 - float(self.datos["supresion"]["paso_bajo"]) * self.supresion)
+		hf = 1.0 - float(self.datos["supresion"]["paso_bajo"]) * self.supresion
+		if self.conmocion > 0:
+			hf *= 1.0 - CONMOCION["paso_bajo"] * self.conmocion
+		return max(0.03, hf)
 
 	def poner_supresion(self, nivel: float) -> None:
 		self.supresion_objetivo = max(0.0, min(1.0, float(nivel)))
@@ -222,4 +307,5 @@ class Mezcla:
 	def estado(self) -> dict:
 		"""Resumen para el registro y las pruebas."""
 		return {"factores": {b: round(f, 3) for b, f in self.factores.items()}, "limite": round(self.limite, 3), "carga": round(self.carga, 3),
-				"supresion": round(self.supresion, 3), "musica": round(self.factor_musica, 3)}
+				"supresion": round(self.supresion, 3), "musica": round(self.factor_musica, 3), "perfil": self.perfil, "hdr": round(self.hdr, 3),
+				"escucha": round(self.escucha, 3), "conmocion": round(self.conmocion, 3)}

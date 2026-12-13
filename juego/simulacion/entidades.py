@@ -146,6 +146,7 @@ class Soldado:
 	escuadra: int = 0
 	orden: dict | None = None          # orden de radio para bots de la escuadra
 	velocidad: float = 0.0             # m/s horizontal en el último paso
+	vel_xy: tuple = (0.0, 0.0)         # 1.4.8: (vx, vy) a pie en el último paso, para adelantar el tiro
 	moviendose: bool = False
 	planta: int = 0
 	escopetado_hasta: float = 0.0      # aturdido / desorientado tras explosión cercana

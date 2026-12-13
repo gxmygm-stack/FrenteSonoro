@@ -88,10 +88,34 @@ POR_DEFECTO: dict = {
 		"ganancia_derecha_db": 0.0,
 		"propagacion": True,              # el sonido rodea las paredes y llega por puertas y esquinas
 		"supresion_intensidad": 0.6,      # cuánto se cierra el sonido cuando te pasan balas cerca (0 desactivada)
+		# 1.4.9, realismo del sonido 3D (juego/audio/motor.py, ambiente_mundo.py e interfaz/audio_mundo.py)
+		"doppler": True,                  # el tono sube al acercarse y baja al alejarse (aviones, obuses, vehículos, rebotes)
+		"absorcion_aire": True,           # lo lejano pierde agudos poco a poco (más con lluvia, niebla o nieve)
+		"orientacion_3d": True,           # el oído sigue el cabeceo de la mira y el alabeo del avión
+		"reverb_realista": True,          # eco del sitio donde está la fuente (fuera, dentro, cabina) con fundido
+		"cabina": True,                   # dentro de un tanque o de un avión cerrado, lo de fuera llega apagado
+		"fuentes_grandes": True,          # fuentes con tamaño (incendios, motores, costa) y bocas de fuego que apuntan
+		"oclusion_materiales": True,      # lo que tapa depende del material: seto, madera, ladrillo, piedra, hormigón
+		"ambientes_anclados": True,       # costa, copas, frente y lluvia en su sitio del mundo
+		"fauna": True,                    # pájaros, grillos y cigarras que se callan con los disparos
+		"balistica": True,                # chasquido supersónico o silbido subsónico donde pasa la bala
+		"explosiones_capas": True,        # onda, metralla, cascotes y munición que estalla en los vehículos
+		"detalles_armas": True,           # cadencia exacta, últimas balas, cañón caliente y casquillos según el suelo
+		"detalles_vehiculos": True,       # torreta, motor que tose, sacudidas antes de la pérdida y viento del fuselaje
+		"foley": True,                    # pasos en barro, roce de la ropa y cuerpo a tierra según el suelo
+		"conmocion": True,                # tras una explosión grande muy cerca, el oído se apaga unos segundos
+		"acufeno": False,                 # pitido suave tras la explosión (desactivado: hay quien no soporta los agudos)
+		"ecos_paredes": True,             # reflexiones tempranas de las paredes cercanas (ecolocalización pasiva)
+		"convolucion": True,              # eco grabado en sitios reales si hay respuestas al impulso en data/sonidos/ir
+		"perfil_mezcla": "tactico",       # tactico, realista (HDR) o cintas (cintas de guerra)
+		"seguimiento_cabeza": False,      # OpenTrack por UDP (127.0.0.1): girar la cabeza mueve el oído
+		"cabeza_puerto": 4242,
+		"cabeza_invertir": False,         # si OpenTrack manda el giro al revés
 	},
 	"juego": {
 		"dificultad": "normal",          # facil, normal, dificil
 		"asistencia_punteria": 2,         # 0 nada, 1 tono guía, 2 tono y fijar objetivo, 3 giro automático
+		"tab_solo_a_tiro": False,         # 1.4.8 (foro): el tabulador solo da los enemigos a tiro de tu arma
 		"retirar_ayudas": False,          # las ayudas se quitan solas, con aviso, cuando mejoras (data/datos/aprendizaje.json)
 		"correr_por_defecto": False,
 		"velocidad_juego": 1.0,           # partidas sin conexión: 0.5, 0.75 o 1
@@ -156,6 +180,7 @@ POR_DEFECTO: dict = {
 		"modificador_pegajoso": False,    # pulsar y soltar Vista activa la segunda capa para el siguiente botón
 		"vibracion_avisos": False,        # vibración como aviso: granada, daño, vida baja, bandera
 		"vibracion_direccional": False,   # el motor del lado de la amenaza vibra más
+		"vibracion_entorno": True,        # 1.4.9: balas que rozan, rebotes en tu blindaje, onda expansiva y tanques cerca
 		"vibracion_intensidad": 1.0,
 		"varios_mandos": True,            # aceptar varios mandos a la vez (copiloto)
 		"curva": "cuadratica",            # respuesta de la palanca de giro: lineal, cuadratica o suave

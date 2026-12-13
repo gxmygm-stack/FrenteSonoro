@@ -2,7 +2,7 @@
 
 Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue la idea de «Keep a Changelog» y las versiones siguen el versionado semántico. Las novedades para jugadores, en lenguaje sencillo, están en data/docs/novedades.html.
 
-## 1.4.8, en preparación
+## 1.4.8, 2026-12-13
 
 ### Polonia en la guerra (incidencia 4)
 
@@ -19,6 +19,84 @@ Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue
 - El oso Wojtek, de la 22.ª Compañía de Suministro de Artillería, es un secreto de Monte Cassino que se encuentra de oído: gruñe y resopla cuando estás cerca.
 - Sonidos nuevos, grabaciones reales CC0 de Freesound: el oso, la campana de alarma de un aeródromo y el clamor de los soldados polacos. Créditos en data/sonidos/packs/real_cc0/CREDITOS.md.
 
+### El ejército chino (incidencia 5, idea de piano777wzy)
+
+- Tres ejércitos nuevos (herramientas/datos_china.py, con las mismas reglas que datos_polonia.py: solo añade lo suyo y se puede ejecutar las veces que haga falta). Las notas de investigación están en adjuntos/investigacion_china/china.md.
+  - China (1937-1942), el Ejército Nacional Revolucionario: fusiles Tipo 24 «Zhongzheng» y Hanyang 88, la ametralladora ligera ZB-26, la ametralladora Tipo 24, el Mauser C96 (pistola y, a ráfagas con culatín, el «subfusil»), la Thompson de Shanxi, el manojo de granadas contra los carros y el mortero de 82; la tanqueta CV-35, el Vickers de seis toneladas, el T-26, el caza Curtiss Hawk III, el bombardero Martin 139, el crucero Ning Hai, el Flak 18 de 37 mm y el cañón de montaña Bofors de 75. Sin carabina de dotación ni fusil con visor (el tirador lleva un Tipo 24 escogido) y sin vehículo ligero.
+  - China (Fuerza X, Birmania), entrenada y armada por Estados Unidos en Ramgarh: M1917 Enfield, carabina M1, Thompson, Bren, bazuca, M3A3 Stuart, M4A4 Sherman y P-40.
+  - Japón (1937-1938), porque el «japon» de serie es el de 1941-1945: Arisaka Tipo 38, ametralladoras Tipo 11 y Tipo 96, el subfusil Bergmann de la infantería de marina, la tanqueta Tipo 94, el carro Tipo 89, el A5M, el G3M y el crucero Izumo.
+- El sable dadao es el arma cuerpo a cuerpo de China. Cada ejército puede tener ahora la suya (el hueco «cuchillo» de su lista de armas en naciones.json); los que no la traen usan el cuchillo de siempre.
+- Seis mapas históricos: h_shanghai_sihang (el almacén Sihang, 1937), h_taierzhuang (1938), h_changsha (1941-1942, con nieve), h_yenangyaung (1942), h_hukawng (el valle de Hukawng, 1944) y h_myitkyina (1944). Ya son 54 batallas de la Segunda Guerra Mundial y 67 en total.
+- Dos operaciones: «Ocho años de resistencia» (Sihang, Taierzhuang y Changsha) y «La carretera de Birmania» (Yenangyaung, Hukawng y Myitkyina). Ya son veintitrés.
+- La campaña «Ocho años» (data/campanas/cn_resistencia.json, guion en herramientas/historia/campanas_china.json): seis misiones de 1937 a 1944 con cinco personajes chinos, en español, inglés y chino. Ya son doce campañas de la Segunda Guerra Mundial.
+- Sonidos de la nación, entre los 46 nuevos: el clamor de los soldados chinos y la corneta de carga, grabaciones reales CC0.
+
+### Física realista
+
+- Física propia, sin motor externo, determinista y la misma en el juego sin conexión y en el servidor dedicado. Datos en data/datos/armas.json y vehiculos.json, puestos por herramientas/datos_fisica.py (idempotente; hay que pasarla de nuevo después de las herramientas datos_*.py de los ejércitos).
+- Balas de verdad (juego/simulacion/balistica.py y armas_sim.py): ya no son rayos instantáneos. Vuelan con la velocidad de salida real de su arma, caen, frenan con el aire según el modelo G1 y se las lleva el viento. El daño baja con la energía que les queda.
+- El chasquido de la bala que pasa suena en su punto real: el de máximo acercamiento a tu cabeza. Chasquido si la bala es supersónica; silbido si es subsónica.
+- Penetración de materiales: los setos, la vegetación, la madera, las alambradas y la chapa se atraviesan perdiendo velocidad y daño; la piedra, el ladrillo, el hormigón, los sacos terreros, el terreno y el agua paran la bala.
+- Blindaje por caras (juego/simulacion/blindaje.py): frontal, lateral, trasero y techo, con su grosor y la inclinación de la plancha frontal. Un impacto muy inclinado o que no llega al grosor rebota sin daño, así que compensa flanquear. La penetración baja con la distancia (salvo las cargas huecas).
+- Subsistemas: un impacto que entra puede romper las orugas o las ruedas (inmovilizado), el motor (menos velocidad) o la torreta (gira más despacio). Lo repara el ingeniero; si nadie lo hace, la tripulación lo apaña sola en 35 a 60 segundos.
+- Las granadas rebotan según el suelo (más en piedra o metal, menos en barro o nieve) y después ruedan.
+- La onda expansiva de las explosiones grandes tumba y empuja hasta 2 metros; las granadas no tumban a nadie fuera de su radio.
+- Viento (juego/simulacion/clima.py): un viento por partida que depende del tiempo, cambia poco a poco y tiene rachas en tormenta. Mueve los paracaídas, el humo, las balas, los proyectiles de mortero, artillería y bombas, y los aviones y helicópteros.
+- Vehículos de tierra (juego/simulacion/vehiculos_fisica.py) con masa real y pendiente: cuesta arriba aceleran menos y cuesta abajo se embalan. El agarre depende del suelo y del barro; deprisa y girando derrapan un poco y se corrigen solos, sin vuelcos ni trompos. Los choques se reparten según la masa (el pesado empuja al ligero) y los baches y cráteres sacuden la suspensión.
+- Las bombas y los obuses hunden cráteres en tierra blanda, que sirven de cobertura.
+- La ayuda de puntería y los bots corrigen la caída y el adelanto (balistica.punto_de_mira): apuntan más alto de lejos, por delante del que corre y contra el viento.
+
+### Sonido 3D realista
+
+- Submenú nuevo en Opciones, Sonido y música, «Realismo del sonido 3D», con cada parte por separado: perfil de mezcla (táctico, realista o cintas de guerra), efecto Doppler, agudos que se pierden con la distancia, el oído que sigue la mira y el alabeo del avión, eco realista según el sitio (reverberación por recintos con fundido al cruzar una puerta), ecos de las paredes cercanas, eco grabado en lugares reales (convolución), cabina y blindaje, fuentes grandes y bocas de fuego que apuntan, oclusión según el material, ambientes en su sitio del mundo, fauna que se calla con los disparos, balas que pasan, explosiones por capas, detalles de las armas (cadencia exacta, últimas balas, cañón caliente, casquillos según el suelo) y de los vehículos, pasos en barro, roce de la ropa y cuerpo a tierra, conmoción y pitido en los oídos. Todo activado de fábrica salvo el pitido.
+- Ecos de las paredes cercanas (juego/audio/reflexiones.py): tus pasos, tus disparos, el chasquido del bastón (Alt+Q) y las voces de al lado vuelven desde las paredes a menos de 15 metros, según su material. Una puerta abierta es un hueco del que no vuelve nada.
+- Ambientes anclados (juego/audio/ambiente_mundo.py): el oleaje en la orilla de verdad, las hojas en las copas, el frente desde donde se combate y la lluvia según dónde estés.
+- Eco grabado en lugares reales (convolución): el juego trae cinco respuestas al impulso en data/sonidos/ir. Iglesia: St Andrew's Church; búnker: sala del reactor nuclear R1 de Estocolmo; túnel: Innocent Railway Tunnel de Edimburgo; bosque: Wheldrake Wood de York (las cuatro de OpenAIR, Universidad de York, CC BY 4.0); cabina de los blindados: interior de un ascensor (Freesound, CC0). Autores, cambios y licencias en data/sonidos/ir/CREDITOS.md y en LICENCIAS.md. Donde no hay grabación sigue el eco calculado.
+- Seguimiento de cabeza con OpenTrack (juego/audio/seguimiento_cabeza.py), submenú «Seguimiento de cabeza (OpenTrack)»: salida «UDP over network», dirección 127.0.0.1 y puerto 4242, con una webcam o con auriculares con giróscopo. Gira solo el oído, nunca el arma. Desactivado de fábrica. Paquete ya configurado para descargar aparte (OpenTrack 2026.1.0 portable, webcam, móvil Android o app de iPhone, tecla Pausa para centrar y arranque automático con el juego): https://xebolax.synology.me/FrenteSonoro/OpenTrack-para-FrenteSonoro.zip
+- Modo escucha: mantener la tecla 7 quieto y agachado o tumbado baja el ambiente y el combate lejano y sube los pasos, las recargas y los roces cercanos. En el mando no tiene botón de fábrica: se pone en Opciones, Mando, Botones a pie.
+- Opciones, Mando, «Vibración del entorno»: el mando vibra con las balas que te rozan (más por su lado), los rebotes en tu blindaje, la onda expansiva, los baches y choques de tu vehículo, el traqueteo del avión antes de la pérdida y un temblor grave cuando un tanque enemigo está a menos de 50 metros. Activada de fábrica.
+- 46 sonidos nuevos con grabaciones reales CC0 de Freesound. Los de realismo los añade herramientas/sonidos_realismo.py, con un sonido de respaldo para cada uno: restallido y silbido de las balas, rebotes y penetraciones en el blindaje, casquillos y granadas según el suelo, cascotes, metralla, onda expansiva, suspensión, derrapes, motor que tose, munición que estalla, viento en el fuselaje, fauna, lluvia en el tejado, las hojas y el metal, olas, ropa, cuerpo a tierra, bípode, últimas balas del cargador y cañón caliente. Los otros tres son el clamor y la corneta chinos y una multitud en la orilla. El catálogo de serie tiene ya 382 sonidos. Créditos en data/sonidos/packs/real_cc0/CREDITOS.md.
+
+### Ajustes de sonido instantáneos (foro)
+
+- En el foro avisaron de que el juego se congelaba hasta 50 segundos al cambiar el pack o la ecualización, a veces con un bucle de sonido horrible. Ahora «Pack de sonidos», «Ecualización», su fuerza y los agudos de cada oído del motor estéreo se aplican en segundo plano (Banco.recargar en juego/audio/sonidos.py): unos hilos de trabajo leen, decodifican y ecualizan, y el hilo principal pone las claves poco a poco, cada una con todas sus tomas de golpe. El menú sigue respondiendo y ninguna clave se queda sin sonido.
+- La voz avisa al empezar («Cargando el pack...», «Aplicando la ecualización...» o «Aplicando el ajuste de agudos de cada oído...»), cada 25 % si la carga dura más de un segundo («50 % cargado.») y al acabar («Pack cargado.», «Ecualización aplicada.»). Al acabar un pack suena el sonido de aceptar. Vale también al cambiar de perfil y al volver a las opciones de fábrica (App._revisar_sonidos).
+- Lo que sonaba en bucle (motores, ambientes) sigue con el sonido anterior hasta que vuelve a empezar: OpenAL no deja borrar un búfer que suena, así que se borra cuando su fuente lo suelta.
+- La ecualización es mucho más rápida: usa una FFT de longitud rápida (factores 2, 3 y 5) y el cálculo tarda de 2 a 7 veces menos con la misma curva (menos de 0,5 dB de diferencia). Con el motor OpenAL, el banco guarda las muestras sin ecualizar, así que cambiarla ya no vuelve a leer el disco; el motor estéreo sí las relee, pero en segundo plano.
+- El arranque es más rápido: cada carpeta de sonidos se lee una sola vez (os.scandir) y OpenAL ya no guarda una segunda copia de cada sonido (unos 270 MB menos).
+- «HRTF binaural», «Motor de sonido» y «Salida del sonido 3D» siguen aplicándose al volver a abrir el juego.
+- Herramienta nueva para desarrolladores: herramientas/medir_opciones_sonido.py cronometra cada opción de Opciones, Sonido y música (y de sus submenús) con el motor de verdad y sin sonar: lo que tarda en el hilo principal, lo que deja en segundo plano y el fotograma más largo. Usa unas opciones temporales y no toca las tuyas.
+
+### Un solo disparo por toma (foro)
+
+- En el foro avisaron de que el MP 40 y el StG 44 sonaban a ráfaga con un solo tiro y de que en automático las ráfagas se superponían. Desde la 1.4.8 el juego hace sonar una toma por disparo, a la cadencia del arma, así que cada toma tiene que ser un solo disparo.
+- 124 grabaciones del pack real (data/sonidos/packs/real_cc0) y de los packs reales de los mods se han recortado a un solo disparo, con su cola de eco (recetas de herramientas/sonidos_cc0; créditos al día en cada CREDITOS.md).
+- Grabaciones nuevas, también CC0 de Freesound, para la Bren, la M60 y la Tipo 99.
+- 13 ametralladoras del pack «Sonidos generados» (el de serie, data/sonidos/serie) sonaban como una ametralladora retro de 8 bits: arregladas.
+- Grabaciones que eran voces en vez de sonidos (foro, tyrion-lannister), encontradas buscando tramos de habla en todas las grabaciones reales: el disparo del PTRD (que usan también el «Ur», el PzB 39 y el Boys) era su autor diciendo en finlandés el nombre del Lahti L-39, y ahora es un disparo real del calibre .50; una de las tres tomas de la Browning M1919 era el «eh» de un locutor, y se ha quitado; en el mod «La resistencia», una toma del cóctel molotov era alguien diciendo la palabra; y en el mod de Corea, los cañones del MiG-15 eran una ráfaga con un hombre hablando debajo, y ahora son un disparo suelto de un cañón automático de 30 mm. Las tomas quitadas están en herramientas/sonidos_cc0/descartados/voces_148.
+
+### Minas antipersona (foro)
+
+- El ingeniero lleva minas antipersona en la ranura 4, detrás de la antitanque (data/datos/clases.json). En la Segunda Guerra Mundial, cada ejército la suya: la mina S 35 alemana (la «Bouncing Betty» de los aliados), la M2 saltadora estadounidense (también los marines y la Fuerza X china), la POMZ-2 soviética (también el 1.er Ejército Polaco del Este) y una genérica para el resto de ejércitos. En Vietnam, el ingeniero también lleva la genérica en esa ranura.
+- Saltan cuando un enemigo a pie la pisa o tropieza con el cable; los vehículos no las activan, ni los compañeros. Usan la lógica de minas antipersona que ya había (armas_sim._mina_antipersona). Cuentan para el límite de seis minas puestas y el detector de minas las encuentra.
+- Las pone herramientas/datos_minas.py (idempotente; va después de datos_segunda_guerra.py, datos_polonia.py y datos_china.py, que reescriben naciones.json).
+
+### Teclas
+
+- La tecla 6 es ahora «Arma o ranura 6» (arma_6), porque las clases pueden tener 6 armas y el ingeniero las tiene.
+- El modo escucha pasa a la tecla 7, mantenida.
+- En el editor, las clases admiten 6 ranuras (editor/modelo.py y editor/plantillas.py).
+- teclas.html, teclas_en.html y teclas_zh.html, al día.
+
+### El tabulador, solo a tiro (foro)
+
+- Opción nueva en Opciones, Juego y ayudas, junto a «Ayuda de puntería»: «El tabulador solo elige enemigos a tiro de tu arma» (juego.tab_solo_a_tiro, desactivada). Con ella, Tab solo pasa por los enemigos a los que llega el arma que llevas en la mano.
+- Si no hay ninguno a tiro, lo dice: «Hay 3 enemigos a la vista, pero ninguno a tiro: tu arma llega a 50 metros».
+
+### Estadísticas más claras (foro)
+
+- Donde decía «bajas» y «caídas» ahora dice «enemigos abatidos» y «caído N veces»: en el marcador (M y Mayúsculas + M), en el resumen al acabar la partida y en el perfil.
+
 ### Motor
 
 - Escuadras de otro ejército dentro de un equipo: en la ficha del mapa o en el guion de la misión, equipos.X.aliados = [{"nacion": ..., "proporcion": 0.3}]. Esas escuadras llevan sus armas, sus nombres y rangos, su grito y, si las hay, sus voces. La escuadra del jugador es siempre de su ejército. El soldado guarda su nación (Soldado.nacion, «nac» en la instantánea) y Simulacion.nacion_de la da.
@@ -27,6 +105,8 @@ Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue
 - Voces de un ejército en su idioma, sea cual sea el del juego, en data/voces/nacionales/<nación>_<n>/ (para las voces en polaco que prepara la comunidad). Los mensajes de radio de un soldado usan su voz nacional si tiene esa frase.
 - Un vehículo con valor vacío en la ficha («tanque": "") ya no se pone, aunque el ejército lo tenga. El guion de una campaña puede cambiar los vehículos y los aliados de una sola misión («vehiculos» y «aliados»).
 - herramientas/crear_campanas.py conserva las traducciones de otros idiomas que ya estén en data/campanas (el chino) mientras el texto español no cambie.
+- La nieve se puede elegir como clima de una misión en el editor (editor/modelo.py, CLIMAS).
+- Los nidos de ametralladora, los jeeps y los antiaéreos de los bots ya no disparan a los carros: sus balas rebotarían (juego/ia/bots.py).
 
 ### Idiomas
 
@@ -36,6 +116,9 @@ Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue
 - Traducidos al inglés los nombres que entraron con la petición 3: rangos, personajes de campaña, zonas de los objetivos y «Bot {n}».
 - Inglés: «Cambiar de arma solo al quedarte sin munición» decía «only when out of ammunition»; ahora «automatically when you run out of ammunition».
 - herramientas/verificar_docs.py no mira los nombres de teclas de los manuales traducidos (que los escriben en su idioma), pero sí sus enlaces.
+- Correcciones del chino (petición de cambio 6 de gxmygm-stack): puntuación de la información de los mods y finales de las licencias.
+- Separadores traducibles (petición de cambio 7 de gxmygm-stack): los estados de los mods, los sufijos de época de las guerras y los separadores de los menús pasan por el catálogo.
+- herramientas/i18n.py recoge ahora las tablas GRUPOS y ERAS (las épocas) y las tarjetas de los mods (nombre, descripción, autor y licencia de cada mod.json, aunque el mod esté desactivado), que antes salían en español también en inglés.
 
 ### GitHub
 
@@ -44,6 +127,9 @@ Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue
 ### Pruebas
 
 - test_148_idiomas.py (el respaldo en inglés, los catálogos completos y que cada manual y LEEME tenga su traducción) y test_148_polonia.py (los ejércitos, las escuadras aliadas, la intercepción y los secretos que suenan).
+- test_149_fisica.py (balística, penetración, blindaje, subsistemas, granadas, onda expansiva, viento y vehículos), test_149_audio.py (el realismo del sonido 3D, los ecos, OpenTrack y el modo escucha) y test_149_china.py (los tres ejércitos, los mapas, las operaciones y la campaña).
+- test_149_ajustes_rapidos.py (la ecualización rápida e igual que antes, la carga en segundo plano con sus avisos y que ningún sonido se quede sin búfer) y test_149_foro.py (las minas antipersona del ingeniero, la opción del tabulador y las estadísticas).
+- compilar.py borra después de las autopruebas todo lo que la compilación nunca copia (las autopruebas dejaban tres repeticiones de partida en data/repeticiones) y se para si queda algún archivo personal o de las pruebas antes de crear el ZIP (comprobar_limpio).
 
 ## 1.4.7, 2026-12-12
 

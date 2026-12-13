@@ -81,7 +81,7 @@ DIFICULTADES = ("facil", "normal", "dificil")
 CATEGORIAS_SONIDO = ("efectos", "interfaz", "navegacion", "vehiculos", "ambiente")
 GRUPOS_FRASE = ("radio", "orden", "grito", "mando")
 HORAS = ("dia", "atardecer", "noche")
-CLIMAS = ("despejado", "niebla", "lluvia", "tormenta", "viento")
+CLIMAS = ("despejado", "niebla", "lluvia", "tormenta", "viento", "nieve")
 
 
 def climas_de_mods(data: Path) -> tuple:
@@ -491,8 +491,8 @@ def _validar_datos(tipo: str, datos, ruta: Path | None) -> list[str]:
 				if not isinstance(usadas, list):
 					errores.append(f"«{ident}»: «armas» debe ser una lista.")
 					usadas = []
-				if len(usadas) > 5:
-					errores.append(f"La clase «{ident}» tiene {len(usadas)} armas; caben 5 ranuras.")
+				if len(usadas) > 6:
+					errores.append(f"La clase «{ident}» tiene {len(usadas)} armas; caben 6 ranuras (teclas 1 a 6).")
 			else:
 				usadas = [a for asiento in v.get("asientos", []) if isinstance(asiento, dict) for a in asiento.get("armas", [])]
 			for a in usadas:

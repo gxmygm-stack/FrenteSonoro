@@ -75,6 +75,14 @@ Entre paréntesis, el valor por defecto que pone `ficha_por_defecto` cuando falt
 
 Superficies nuevas del suelo (`mapa.SUPERFICIES`): 10 nieve, 11 barro, 12 escombros y 13 arena volcánica, cada una con su sonido de pasos.
 
+Física realista (1.4.8), lo que cuenta al hacer un mapa:
+
+- La superficie importa más: las granadas rebotan mucho en piedra, hormigón y metal y casi nada en barro y nieve; el agarre de los vehículos de tierra baja en barro, nieve y arena.
+- Las balas atraviesan setos, vegetación, madera, alambradas y chapa, y las paran la piedra, el ladrillo, el hormigón, los sacos terreros, los troncos, las rocas, el terreno y el agua. Un seto ya no es una cobertura.
+- Las bombas y los obuses hunden cráteres en tierra blanda durante la partida (`mapa.añadir_crater`), que sirven de cobertura.
+- El viento sale del tiempo de la partida (`VIENTO_ESTADO` en `juego/simulacion/clima.py`; un estado de `data/datos/clima.json` puede traer `"viento": [mínimo, máximo]` en m/s). Una partida puede fijarlo con la opción `viento`: `[rumbo de donde viene, m/s]`.
+- Los datos de física de las armas y los vehículos no van en el mapa sino en `data/datos/armas.json` (`velocidad_salida`, `coef_balistico`, `penetracion_mm` y, en los explosivos, `onda`) y `data/datos/vehiculos.json` (`masa`, `blindaje_zonas` e `inclinacion_frontal`). Los de serie los pone `herramientas/datos_fisica.py`; un arma o un vehículo de un mod que no los traiga toma los de su arquetipo o su nivel de blindaje.
+
 ### Campos opcionales para fijar el mapa a mano
 
 Si están, el generador los usa en lugar de decidirlos con la semilla:
@@ -128,7 +136,7 @@ Una misión lleva dentro la ficha completa de su mapa, así que se puede compart
 - `semilla`: la semilla con la que se generó.
 - `briefing`: el texto que se lee al empezar. El generador y el editor lo rehacen a partir de los objetivos.
 - `hora` (opcional): `dia`, `atardecer` o `noche`. Cambia el alcance de la vista: noche ×0,4, atardecer ×0,75.
-- `clima` (opcional): `despejado`, `niebla`, `lluvia`, `tormenta` o `viento`. Vista: niebla ×0,45, lluvia ×0,8, tormenta ×0,65, viento ×0,95. Oído: lluvia y viento ×0,8, tormenta ×0,6.
+- `clima` (opcional): `despejado`, `niebla`, `lluvia`, `tormenta`, `viento` o `nieve` (la nieve, también en el editor desde la 1.4.8). Vista: niebla ×0,45, lluvia ×0,8, tormenta ×0,65, viento ×0,95. Oído: lluvia y viento ×0,8, tormenta ×0,6.
 - `sigilo` (opcional, true o false): misión de sigilo. Si el enemigo detecta al jugador (lo ve o lo oye), salta la alarma una sola vez.
 - `guardias` (opcional): los bots enemigos vigilan, repartidos entre 8 y 45 metros alrededor de los puntos de los objetivos, en lugar de ir a por las banderas.
 - `alarma` (opcional): qué pasa al saltar la alarma: `refuerzos` (por defecto: los guardias van a por el jugador y llegan `refuerzos` bots más, 4 si no se dice) o `falla` (la misión fracasa, salvo durante un objetivo `sigilo`, que ya fracasa por sí mismo).
@@ -204,7 +212,7 @@ La lista completa de plantillas es: `asalto`, `defensa`, `sabotaje`, `infiltraci
 
 ## Mapas históricos (1.3.0)
 
-`herramientas/crear_mapas_historicos.py` escribe 61 fichas con lugares reales: 48 de la Segunda Guerra Mundial (`data/mapas/h_*.json`, de ellas 18 de la 1.4.8 sobre los soldados polacos) y 13 de Vietnam (`v_*.json`). Cada una tiene su bioma, su paisaje, sus banderas en orden (`orden_banderas`), sus pueblos y los dos ejércitos; el bando `A` es siempre el que ataca. Las campañas de los dos lados usan el mismo mapa. Fuentes: `adjuntos/investigacion_segunda_guerra.md` y `adjuntos/investigacion_vietnam.md`. La prueba `test_mapas_historicos_generan_y_banderas_en_orden` comprueba que se generan y que las banderas salen en orden.
+`herramientas/crear_mapas_historicos.py` escribe 67 fichas con lugares reales: 54 de la Segunda Guerra Mundial (`data/mapas/h_*.json`, de ellas 18 de la 1.4.8 sobre los soldados polacos y 6 sobre China y Birmania: `h_shanghai_sihang`, `h_taierzhuang`, `h_changsha`, `h_yenangyaung`, `h_hukawng` y `h_myitkyina`) y 13 de Vietnam (`v_*.json`). Cada una tiene su bioma, su paisaje, sus banderas en orden (`orden_banderas`), sus pueblos y los dos ejércitos; el bando `A` es siempre el que ataca. Las campañas de los dos lados usan el mismo mapa. Fuentes: `adjuntos/investigacion_segunda_guerra.md`, `adjuntos/investigacion_vietnam.md`, `adjuntos/investigacion_polonia` y `adjuntos/investigacion_china/china.md`. La prueba `test_mapas_historicos_generan_y_banderas_en_orden` comprueba que se generan y que las banderas salen en orden.
 
 - Segunda Guerra Mundial: Playa de Omaha, Pointe du Hoc, Sainte-Mère-Église, Carentan, Caen, Puente de Arnhem, Bastogne, Bosque de Hürtgen, Puente de Remagen, Las puertas de Moscú, Stalingrado, Prójorovka, Operación Bagration, Colinas de Seelow, Berlín, Tobruk, El Alamein, Paso de Kasserine, Sicilia, Monte Cassino, Anzio, Pearl Harbor, Guadalcanal, Tarawa, Saipán, Peleliu, Iwo Jima, Okinawa, Kohima y Sendero de Kokoda.
 - Vietnam: Valle de Ia Drang, Saigón (Tet de 1968), Hue, Colina Hamburguesa, Túneles de Cu Chi, Long Tan, Delta del Mekong, Dak To, El sendero Ho Chi Minh, Khe Sanh, An Loc, Saigón (abril de 1975) y Dien Bien Phu.
@@ -221,7 +229,7 @@ La lista completa de plantillas es: `asalto`, `defensa`, `sabotaje`, `infiltraci
 
 ## Campañas
 
-Las campañas con historia están en `data/campanas` (`.json` en el código fuente, `.fsd` en el juego compilado) y las carga `juego/simulacion/campanas.py`. Se crean con `herramientas/crear_campanas.py` a partir de los guiones `herramientas/historia/campanas*.json` (`campanas.json` tiene las tres originales; `campanas_aliados_occidentales_pacifico.json`, `campanas_eje.json`, `campanas_urss_commonwealth.json`, `campanas_vietnam_norte.json` y `campanas_vietnam_sur_eeuu.json`, las de la 1.3.0), que tiene por campaña sus textos y, por misión, el mapa, la plantilla, el equipo, la dificultad, la semilla, los bots, la hora, el clima, el nombre, el capítulo, las narraciones y el briefing. Los objetivos los genera el generador de misiones con esa semilla, así que siempre salen iguales. Si cambias el generador, vuelve a crear las campañas.
+Las campañas con historia están en `data/campanas` (`.json` en el código fuente, `.fsd` en el juego compilado) y las carga `juego/simulacion/campanas.py`. Se crean con `herramientas/crear_campanas.py` a partir de los guiones `herramientas/historia/campanas*.json` (`campanas.json` tiene las tres originales; `campanas_aliados_occidentales_pacifico.json`, `campanas_eje.json`, `campanas_urss_commonwealth.json`, `campanas_vietnam_norte.json` y `campanas_vietnam_sur_eeuu.json`, las de la 1.3.0; `campanas_polonia.json` y `campanas_china.json`, las de la 1.4.8), que tiene por campaña sus textos y, por misión, el mapa, la plantilla, el equipo, la dificultad, la semilla, los bots, la hora, el clima, el nombre, el capítulo, las narraciones y el briefing. Los objetivos los genera el generador de misiones con esa semilla, así que siempre salen iguales. Si cambias el generador, vuelve a crear las campañas.
 
 ### Formato de una campaña
 
@@ -251,6 +259,10 @@ Diez campañas, 103 misiones:
 
 - Segunda Guerra Mundial: «De Normandía al Rin» (Estados Unidos, 12 misiones), «La Gran Guerra Patria» (Unión Soviética, 12), «Ratas del desierto, tigres de la selva» (Reino Unido y Commonwealth, 10), «Mar de fuego» (Cuerpo de Marines, 10), «El largo invierno» (Alemania, 10) y «Flores de ceniza» (Japón, 9).
 - Vietnam: «Cielos de cobre» (Estados Unidos, 12), «El largo camino al sur» (Vietnam del Norte, 11), «Bajo la tierra» (Viet Cong, 9) y «Los olvidados» (Vietnam del Sur, 8).
+
+### Las campañas de la 1.4.8
+
+Seis campañas, 34 misiones, de la Segunda Guerra Mundial: «Septiembre» (Polonia, 1939, 6 misiones), «Los del 303» (5), «El camino de Anders» (7), «La Maza» (5) y «De Lenino a Berlín» (5), en `campanas_polonia.json`; y «Ocho años» (China, 6 misiones, de Shanghái en 1937 a Myitkyina en 1944), en `campanas_china.json`, con el chino escrito dentro del archivo generado (`data/campanas/cn_resistencia.json`).
 
 ### Las tres campañas originales
 

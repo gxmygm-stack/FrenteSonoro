@@ -1,6 +1,7 @@
 {
  "_info": "Vehículos y emplazamientos. categoria: tierra, aire, agua o fijo. blindaje: 0 ligero, 1 medio, 2 pesado. asientos: el primero conduce. armas del asiento: ranuras que cambia con los números. torreta: el asiento gira su arma con las flechas, aparte del casco. protegido: no se le puede disparar desde fuera. velocidades en metros por segundo y giro en grados por segundo.",
  "camion_suministro": {
+  "masa": 5000,
   "nombre": "Camión de suministros",
   "descripcion": "Lleva suministro para los puestos avanzados: párate junto a uno y se descarga solo. Vuelve a la base a cargar.",
   "categoria": "tierra",
@@ -21,6 +22,7 @@
   "asientos": [{"nombre": "conductor", "armas": []}, {"nombre": "acompañante", "armas": [], "propias": true}, {"nombre": "caja", "armas": [], "propias": true}]
  },
  "jeep": {
+  "masa": 1100,
   "nombre": "Jeep",
   "categoria": "tierra",
   "locomocion": "rueda",
@@ -60,6 +62,9 @@
   ]
  },
  "blindado": {
+  "inclinacion_frontal": 25,
+  "blindaje_zonas": {"frontal": 13, "lateral": 8, "trasero": 8, "techo": 0},
+  "masa": 9000,
   "nombre": "Transporte blindado",
   "categoria": "tierra",
   "locomocion": "oruga",
@@ -106,6 +111,9 @@
   ]
  },
  "tanque": {
+  "inclinacion_frontal": 45,
+  "blindaje_zonas": {"frontal": 76, "lateral": 45, "trasero": 40, "techo": 20},
+  "masa": 30000,
   "nombre": "Tanque",
   "categoria": "tierra",
   "locomocion": "oruga",
@@ -380,6 +388,9 @@
   ]
  },
  "tanque_pesado": {
+  "inclinacion_frontal": 30,
+  "blindaje_zonas": {"frontal": 110, "lateral": 80, "trasero": 60, "techo": 25},
+  "masa": 55000,
   "nombre": "Tanque pesado",
   "categoria": "tierra",
   "locomocion": "oruga",
@@ -416,6 +427,7 @@
   "base": "tanque"
  },
  "lanzacohetes_movil": {
+  "masa": 6000,
   "nombre": "Lanzacohetes múltiple",
   "categoria": "tierra",
   "locomocion": "rueda",
@@ -450,6 +462,7 @@
   "base": "artilleria"
  },
  "willys_mb": {
+  "masa": 1100,
   "nombre": "Jeep Willys MB",
   "categoria": "tierra",
   "locomocion": "rueda",
@@ -493,6 +506,9 @@
   "nacion": "eeuu"
  },
  "m3_semioruga": {
+  "inclinacion_frontal": 20,
+  "blindaje_zonas": {"frontal": 13, "lateral": 6, "trasero": 6, "techo": 0},
+  "masa": 9100,
   "nombre": "Semioruga M3",
   "categoria": "tierra",
   "locomocion": "oruga",
@@ -543,6 +559,9 @@
   "nacion": "eeuu"
  },
  "m4_sherman": {
+  "inclinacion_frontal": 56,
+  "blindaje_zonas": {"frontal": 51, "lateral": 38, "trasero": 38, "techo": 19},
+  "masa": 30300,
   "nombre": "M4 Sherman",
   "categoria": "tierra",
   "locomocion": "oruga",
@@ -581,6 +600,9 @@
   "nacion": "eeuu"
  },
  "m4_sherman_76": {
+  "inclinacion_frontal": 47,
+  "blindaje_zonas": {"frontal": 64, "lateral": 38, "trasero": 38, "techo": 19},
+  "masa": 33600,
   "nombre": "M4A3E8 Sherman «Easy Eight»",
   "categoria": "tierra",
   "locomocion": "oruga",
@@ -619,6 +641,9 @@
   "nacion": "eeuu"
  },
  "m26_pershing": {
+  "inclinacion_frontal": 46,
+  "blindaje_zonas": {"frontal": 102, "lateral": 76, "trasero": 51, "techo": 22},
+  "masa": 41900,
   "nombre": "M26 Pershing",
   "categoria": "tierra",
   "locomocion": "oruga",
@@ -657,6 +682,9 @@
   "nacion": "eeuu"
  },
  "m10_wolverine": {
+  "inclinacion_frontal": 55,
+  "blindaje_zonas": {"frontal": 38, "lateral": 19, "trasero": 19, "techo": 0},
+  "masa": 29600,
   "nombre": "Cazacarros M10 Wolverine",
   "categoria": "tierra",
   "locomocion": "oruga",
@@ -1138,6 +1166,9 @@
   "nacion": "usmc"
  },
  "universal_carrier": {
+  "inclinacion_frontal": 10,
+  "blindaje_zonas": {"frontal": 10, "lateral": 7, "trasero": 7, "techo": 0},
+  "masa": 3800,
   "nombre": "Universal Carrier",
   "categoria": "tierra",
   "locomocion": "oruga",
@@ -1183,6 +1214,9 @@
   "nacion": "reino_unido"
  },
  "cromwell": {
+  "inclinacion_frontal": 0,
+  "blindaje_zonas": {"frontal": 64, "lateral": 32, "trasero": 32, "techo": 14},
+  "masa": 27900,
   "nombre": "Cromwell",
   "categoria": "tierra",
   "locomocion": "oruga",
@@ -1221,6 +1255,9 @@
   "nacion": "reino_unido"
  },
  "sherman_firefly": {
+  "inclinacion_frontal": 56,
+  "blindaje_zonas": {"frontal": 51, "lateral": 38, "trasero": 38, "techo": 19},
+  "masa": 34750,
   "nombre": "Sherman Firefly",
   "categoria": "tierra",
   "locomocion": "oruga",
@@ -1259,6 +1296,9 @@
   "nacion": "reino_unido"
  },
  "crusader": {
+  "inclinacion_frontal": 30,
+  "blindaje_zonas": {"frontal": 40, "lateral": 28, "trasero": 28, "techo": 10},
+  "masa": 19700,
   "nombre": "Crusader",
   "categoria": "tierra",
   "locomocion": "oruga",
@@ -1297,6 +1337,9 @@
   "nacion": "reino_unido"
  },
  "matilda_ii": {
+  "inclinacion_frontal": 25,
+  "blindaje_zonas": {"frontal": 78, "lateral": 65, "trasero": 55, "techo": 20},
+  "masa": 26900,
   "nombre": "Matilda II",
   "categoria": "tierra",
   "locomocion": "oruga",
@@ -1335,6 +1378,9 @@
   "nacion": "reino_unido"
  },
  "churchill": {
+  "inclinacion_frontal": 0,
+  "blindaje_zonas": {"frontal": 102, "lateral": 76, "trasero": 50, "techo": 16},
+  "masa": 39600,
   "nombre": "Churchill",
   "categoria": "tierra",
   "locomocion": "oruga",
@@ -1647,6 +1693,7 @@
   "nacion": "reino_unido"
  },
  "gaz_67": {
+  "masa": 1320,
   "nombre": "GAZ-67",
   "categoria": "tierra",
   "locomocion": "rueda",
@@ -1690,6 +1737,7 @@
   "nacion": "urss"
  },
  "zis_5": {
+  "masa": 4500,
   "nombre": "Camión ZiS-5",
   "categoria": "tierra",
   "locomocion": "rueda",
@@ -1743,6 +1791,9 @@
   "nacion": "urss"
  },
  "t34_76": {
+  "inclinacion_frontal": 60,
+  "blindaje_zonas": {"frontal": 45, "lateral": 45, "trasero": 40, "techo": 20},
+  "masa": 26500,
   "nombre": "T-34/76",
   "categoria": "tierra",
   "locomocion": "oruga",
@@ -1781,6 +1832,9 @@
   "nacion": "urss"
  },
  "t34_85": {
+  "inclinacion_frontal": 60,
+  "blindaje_zonas": {"frontal": 45, "lateral": 45, "trasero": 45, "techo": 20},
+  "masa": 32000,
   "nombre": "T-34/85",
   "categoria": "tierra",
   "locomocion": "oruga",
@@ -1819,6 +1873,9 @@
   "nacion": "urss"
  },
  "kv1": {
+  "inclinacion_frontal": 25,
+  "blindaje_zonas": {"frontal": 75, "lateral": 75, "trasero": 60, "techo": 30},
+  "masa": 45000,
   "nombre": "KV-1",
   "categoria": "tierra",
   "locomocion": "oruga",
@@ -1857,6 +1914,9 @@
   "nacion": "urss"
  },
  "is2": {
+  "inclinacion_frontal": 60,
+  "blindaje_zonas": {"frontal": 120, "lateral": 90, "trasero": 60, "techo": 30},
+  "masa": 46000,
   "nombre": "IS-2",
   "categoria": "tierra",
   "locomocion": "oruga",
@@ -1895,6 +1955,9 @@
   "nacion": "urss"
  },
  "su76": {
+  "inclinacion_frontal": 30,
+  "blindaje_zonas": {"frontal": 30, "lateral": 15, "trasero": 15, "techo": 0},
+  "masa": 10600,
   "nombre": "SU-76",
   "categoria": "tierra",
   "locomocion": "oruga",
@@ -1932,6 +1995,7 @@
   "nacion": "urss"
  },
  "katiusha": {
+  "masa": 7000,
   "nombre": "Katiusha BM-13",
   "categoria": "tierra",
   "locomocion": "rueda",
@@ -2115,6 +2179,7 @@
   "nacion": "urss"
  },
  "kubelwagen": {
+  "masa": 725,
   "nombre": "Kübelwagen",
   "categoria": "tierra",
   "locomocion": "rueda",
@@ -2158,6 +2223,9 @@
   "nacion": "alemania"
  },
  "sdkfz_251": {
+  "inclinacion_frontal": 30,
+  "blindaje_zonas": {"frontal": 14, "lateral": 8, "trasero": 8, "techo": 0},
+  "masa": 7800,
   "nombre": "Semioruga Sd.Kfz. 251",
   "categoria": "tierra",
   "locomocion": "oruga",
@@ -2208,6 +2276,9 @@
   "nacion": "alemania"
  },
  "panzer_iii": {
+  "inclinacion_frontal": 10,
+  "blindaje_zonas": {"frontal": 50, "lateral": 30, "trasero": 50, "techo": 12},
+  "masa": 23000,
   "nombre": "Panzer III",
   "categoria": "tierra",
   "locomocion": "oruga",
@@ -2246,6 +2317,9 @@
   "nacion": "alemania"
  },
  "panzer_iv": {
+  "inclinacion_frontal": 10,
+  "blindaje_zonas": {"frontal": 80, "lateral": 30, "trasero": 20, "techo": 10},
+  "masa": 25000,
   "nombre": "Panzer IV",
   "categoria": "tierra",
   "locomocion": "oruga",
@@ -2284,6 +2358,9 @@
   "nacion": "alemania"
  },
  "panther": {
+  "inclinacion_frontal": 55,
+  "blindaje_zonas": {"frontal": 80, "lateral": 40, "trasero": 40, "techo": 16},
+  "masa": 44800,
   "nombre": "Panther",
   "categoria": "tierra",
   "locomocion": "oruga",
@@ -2322,6 +2399,9 @@
   "nacion": "alemania"
  },
  "stug_iii": {
+  "inclinacion_frontal": 10,
+  "blindaje_zonas": {"frontal": 80, "lateral": 30, "trasero": 30, "techo": 10},
+  "masa": 23900,
   "nombre": "StuG III",
   "categoria": "tierra",
   "locomocion": "oruga",
@@ -2359,6 +2439,9 @@
   "nacion": "alemania"
  },
  "tiger_i": {
+  "inclinacion_frontal": 10,
+  "blindaje_zonas": {"frontal": 100, "lateral": 80, "trasero": 80, "techo": 25},
+  "masa": 57000,
   "nombre": "Tiger I",
   "categoria": "tierra",
   "locomocion": "oruga",
@@ -2397,6 +2480,9 @@
   "nacion": "alemania"
  },
  "king_tiger": {
+  "inclinacion_frontal": 50,
+  "blindaje_zonas": {"frontal": 150, "lateral": 80, "trasero": 80, "techo": 40},
+  "masa": 69800,
   "nombre": "Tiger II",
   "categoria": "tierra",
   "locomocion": "oruga",
@@ -2812,6 +2898,7 @@
   "nacion": "alemania"
  },
  "kurogane": {
+  "masa": 1100,
   "nombre": "Kurogane Tipo 95",
   "categoria": "tierra",
   "locomocion": "rueda",
@@ -2855,6 +2942,9 @@
   "nacion": "japon"
  },
  "type1_hoha": {
+  "inclinacion_frontal": 20,
+  "blindaje_zonas": {"frontal": 8, "lateral": 6, "trasero": 6, "techo": 0},
+  "masa": 7000,
   "nombre": "Semioruga Tipo 1 Ho-Ha",
   "categoria": "tierra",
   "locomocion": "oruga",
@@ -2905,6 +2995,9 @@
   "nacion": "japon"
  },
  "type97_chiha": {
+  "inclinacion_frontal": 10,
+  "blindaje_zonas": {"frontal": 25, "lateral": 25, "trasero": 20, "techo": 10},
+  "masa": 15000,
   "nombre": "Tipo 97 Chi-Ha",
   "categoria": "tierra",
   "locomocion": "oruga",
@@ -2943,6 +3036,9 @@
   "nacion": "japon"
  },
  "type97_shinhoto": {
+  "inclinacion_frontal": 10,
+  "blindaje_zonas": {"frontal": 25, "lateral": 25, "trasero": 20, "techo": 10},
+  "masa": 15800,
   "nombre": "Tipo 97 Shinhoto Chi-Ha",
   "categoria": "tierra",
   "locomocion": "oruga",
@@ -2981,6 +3077,9 @@
   "nacion": "japon"
  },
  "type95_hago": {
+  "inclinacion_frontal": 10,
+  "blindaje_zonas": {"frontal": 12, "lateral": 12, "trasero": 10, "techo": 9},
+  "masa": 7400,
   "nombre": "Tipo 95 Ha-Go",
   "categoria": "tierra",
   "locomocion": "oruga",
@@ -3344,6 +3443,7 @@
   "nacion": "japon"
  },
  "fiat_508": {
+  "masa": 1000,
   "nombre": "Fiat 508 CM Coloniale",
   "categoria": "tierra",
   "locomocion": "rueda",
@@ -3387,6 +3487,9 @@
   "nacion": "italia"
  },
  "ab41": {
+  "inclinacion_frontal": 20,
+  "blindaje_zonas": {"frontal": 9, "lateral": 9, "trasero": 9, "techo": 6},
+  "masa": 7400,
   "nombre": "Autoametralladora AB 41",
   "categoria": "tierra",
   "locomocion": "rueda",
@@ -3424,6 +3527,9 @@
   "nacion": "italia"
  },
  "m13_40": {
+  "inclinacion_frontal": 10,
+  "blindaje_zonas": {"frontal": 30, "lateral": 25, "trasero": 25, "techo": 15},
+  "masa": 14000,
   "nombre": "Carro M13/40",
   "categoria": "tierra",
   "locomocion": "oruga",
@@ -3772,6 +3878,7 @@
   "base": "lancha"
  },
  "m151": {
+  "masa": 1100,
   "nombre": "Todoterreno M151 MUTT",
   "categoria": "tierra",
   "locomocion": "rueda",
@@ -3815,6 +3922,9 @@
   "nacion": "eeuu_vietnam"
  },
  "m113": {
+  "inclinacion_frontal": 45,
+  "blindaje_zonas": {"frontal": 14, "lateral": 12, "trasero": 10, "techo": 10},
+  "masa": 12300,
   "nombre": "Transporte blindado M113",
   "categoria": "tierra",
   "locomocion": "oruga",
@@ -3865,6 +3975,9 @@
   "nacion": "eeuu_vietnam"
  },
  "m48_patton": {
+  "inclinacion_frontal": 60,
+  "blindaje_zonas": {"frontal": 110, "lateral": 76, "trasero": 25, "techo": 25},
+  "masa": 47200,
   "nombre": "Carro M48A3 Patton",
   "categoria": "tierra",
   "locomocion": "oruga",
@@ -3903,6 +4016,9 @@
   "nacion": "eeuu_vietnam"
  },
  "m551_sheridan": {
+  "inclinacion_frontal": 50,
+  "blindaje_zonas": {"frontal": 25, "lateral": 16, "trasero": 16, "techo": 10},
+  "masa": 15800,
   "nombre": "Carro M551 Sheridan",
   "categoria": "tierra",
   "locomocion": "oruga",
@@ -4274,6 +4390,7 @@
   "nacion": "eeuu_vietnam"
  },
  "m151_arvn": {
+  "masa": 1100,
   "nombre": "Todoterreno M151",
   "categoria": "tierra",
   "locomocion": "rueda",
@@ -4317,6 +4434,9 @@
   "nacion": "vietnam_sur"
  },
  "m113_arvn": {
+  "inclinacion_frontal": 45,
+  "blindaje_zonas": {"frontal": 14, "lateral": 12, "trasero": 10, "techo": 10},
+  "masa": 12300,
   "nombre": "Transporte blindado M113",
   "categoria": "tierra",
   "locomocion": "oruga",
@@ -4367,6 +4487,9 @@
   "nacion": "vietnam_sur"
  },
  "m41_walker": {
+  "inclinacion_frontal": 60,
+  "blindaje_zonas": {"frontal": 32, "lateral": 25, "trasero": 19, "techo": 13},
+  "masa": 23500,
   "nombre": "Carro ligero M41 Walker Bulldog",
   "categoria": "tierra",
   "locomocion": "oruga",
@@ -4405,6 +4528,9 @@
   "nacion": "vietnam_sur"
  },
  "m48_arvn": {
+  "inclinacion_frontal": 60,
+  "blindaje_zonas": {"frontal": 110, "lateral": 76, "trasero": 25, "techo": 25},
+  "masa": 47200,
   "nombre": "Carro M48A3 Patton",
   "categoria": "tierra",
   "locomocion": "oruga",
@@ -4692,6 +4818,7 @@
   "nacion": "vietnam_sur"
  },
  "gaz69": {
+  "masa": 1525,
   "nombre": "Todoterreno GAZ-69",
   "categoria": "tierra",
   "locomocion": "rueda",
@@ -4735,6 +4862,9 @@
   "nacion": "vietnam_norte"
  },
  "btr152": {
+  "inclinacion_frontal": 35,
+  "blindaje_zonas": {"frontal": 13, "lateral": 9, "trasero": 9, "techo": 0},
+  "masa": 8950,
   "nombre": "Transporte blindado BTR-152",
   "categoria": "tierra",
   "locomocion": "rueda",
@@ -4785,6 +4915,9 @@
   "nacion": "vietnam_norte"
  },
  "t55": {
+  "inclinacion_frontal": 60,
+  "blindaje_zonas": {"frontal": 100, "lateral": 80, "trasero": 45, "techo": 30},
+  "masa": 36000,
   "nombre": "Carro T-54/T-55",
   "categoria": "tierra",
   "locomocion": "oruga",
@@ -4823,6 +4956,9 @@
   "nacion": "vietnam_norte"
  },
  "pt76": {
+  "inclinacion_frontal": 55,
+  "blindaje_zonas": {"frontal": 14, "lateral": 13, "trasero": 7, "techo": 7},
+  "masa": 14600,
   "nombre": "Carro anfibio PT-76",
   "categoria": "tierra",
   "locomocion": "oruga",
@@ -5161,6 +5297,7 @@
   "nacion": "viet_cong"
  },
  "jeep_fr": {
+  "masa": 1100,
   "nombre": "Jeep Willys",
   "categoria": "tierra",
   "locomocion": "rueda",
@@ -5204,6 +5341,9 @@
   "nacion": "francia_indochina"
  },
  "m3_fr": {
+  "inclinacion_frontal": 20,
+  "blindaje_zonas": {"frontal": 13, "lateral": 6, "trasero": 6, "techo": 0},
+  "masa": 9100,
   "nombre": "Semioruga M3",
   "categoria": "tierra",
   "locomocion": "oruga",
@@ -5254,6 +5394,9 @@
   "nacion": "francia_indochina"
  },
  "m24_chaffee": {
+  "inclinacion_frontal": 60,
+  "blindaje_zonas": {"frontal": 25, "lateral": 19, "trasero": 19, "techo": 13},
+  "masa": 18400,
   "nombre": "Carro ligero M24 Chaffee",
   "categoria": "tierra",
   "locomocion": "oruga",
@@ -5446,6 +5589,7 @@
   "nacion": "francia_indochina"
  },
  "land_rover": {
+  "masa": 1300,
   "nombre": "Land Rover",
   "categoria": "tierra",
   "locomocion": "rueda",
@@ -5489,6 +5633,9 @@
   "nacion": "australia_vietnam"
  },
  "m113_aus": {
+  "inclinacion_frontal": 45,
+  "blindaje_zonas": {"frontal": 14, "lateral": 12, "trasero": 10, "techo": 10},
+  "masa": 12300,
   "nombre": "Transporte blindado M113",
   "categoria": "tierra",
   "locomocion": "oruga",
@@ -5539,6 +5686,9 @@
   "nacion": "australia_vietnam"
  },
  "centurion": {
+  "inclinacion_frontal": 57,
+  "blindaje_zonas": {"frontal": 76, "lateral": 51, "trasero": 38, "techo": 30},
+  "masa": 51800,
   "nombre": "Carro Centurion",
   "categoria": "tierra",
   "locomocion": "oruga",
@@ -5686,6 +5836,9 @@
   "nacion": "australia_vietnam"
  },
  "7tp": {
+  "inclinacion_frontal": 20,
+  "blindaje_zonas": {"frontal": 17, "lateral": 13, "trasero": 10, "techo": 8},
+  "masa": 9900,
   "nombre": "Carro ligero 7TP",
   "categoria": "tierra",
   "locomocion": "oruga",
@@ -5722,6 +5875,9 @@
   "nacion": "polonia_1939"
  },
  "tks": {
+  "inclinacion_frontal": 20,
+  "blindaje_zonas": {"frontal": 10, "lateral": 8, "trasero": 8, "techo": 3},
+  "masa": 2600,
   "nombre": "Tanqueta TKS",
   "categoria": "tierra",
   "locomocion": "oruga",
@@ -5758,6 +5914,7 @@
   "nacion": "polonia_1939"
  },
  "polski_fiat_508": {
+  "masa": 1000,
   "nombre": "Polski Fiat 508 «Łazik»",
   "categoria": "tierra",
   "locomocion": "rueda",
@@ -6008,6 +6165,9 @@
   "nacion": "polonia_1939"
  },
  "sherman_v_pl": {
+  "inclinacion_frontal": 56,
+  "blindaje_zonas": {"frontal": 51, "lateral": 38, "trasero": 38, "techo": 19},
+  "masa": 30300,
   "nombre": "Sherman V",
   "categoria": "tierra",
   "locomocion": "oruga",
@@ -6077,6 +6237,9 @@
   "nacion": "polonia_oeste"
  },
  "panzer_ii": {
+  "inclinacion_frontal": 20,
+  "blindaje_zonas": {"frontal": 15, "lateral": 15, "trasero": 15, "techo": 10},
+  "masa": 8900,
   "nombre": "Panzer II",
   "categoria": "tierra",
   "locomocion": "oruga",
@@ -6115,6 +6278,9 @@
   "nacion": "alemania_1939"
  },
  "panzer_38t": {
+  "inclinacion_frontal": 15,
+  "blindaje_zonas": {"frontal": 25, "lateral": 15, "trasero": 15, "techo": 10},
+  "masa": 9700,
   "nombre": "Panzer 38(t)",
   "categoria": "tierra",
   "locomocion": "oruga",
@@ -6153,6 +6319,9 @@
   "nacion": "alemania_1939"
  },
  "sdkfz_231": {
+  "inclinacion_frontal": 35,
+  "blindaje_zonas": {"frontal": 15, "lateral": 8, "trasero": 8, "techo": 5},
+  "masa": 8300,
   "nombre": "Autoblindado pesado Sd.Kfz. 231 de ocho ruedas",
   "categoria": "tierra",
   "locomocion": "rueda",
@@ -6427,6 +6596,7 @@
   "nacion": "alemania_1939"
  },
  "kfz1_stoewer": {
+  "masa": 1800,
   "nombre": "Coche ligero Stoewer Kfz. 1",
   "categoria": "tierra",
   "locomocion": "rueda",
@@ -6468,5 +6638,769 @@
   "base": "jeep",
   "modelo": "jeep",
   "nacion": "alemania_1939"
+ },
+ "cv35_cn": {
+  "inclinacion_frontal": 20,
+  "blindaje_zonas": {"frontal": 14, "lateral": 9, "trasero": 9, "techo": 6},
+  "masa": 3200,
+  "nombre": "Tanqueta CV-35",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 300,
+  "blindaje": 1,
+  "velocidad_max": 16,
+  "marcha_atras": 6,
+  "aceleracion": 3.5,
+  "giro": 45,
+  "radio": 2.2,
+  "alto": 1.3,
+  "reaparicion": 45,
+  "motor": "motor_blindado",
+  "pendiente_max": 34,
+  "punto_aparicion": false,
+  "asientos": [
+   {
+    "nombre": "conductor",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "jefe y ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   }
+  ],
+  "descripcion": "Tanqueta italiana de dos tripulantes, baja, rápida y con ametralladoras: China compró un centenar en 1937 y 1938. Su blindaje no para más que balas de fusil.",
+  "base": "blindado",
+  "modelo": "blindado",
+  "nacion": "china"
+ },
+ "vickers_6t": {
+  "inclinacion_frontal": 10,
+  "blindaje_zonas": {"frontal": 13, "lateral": 13, "trasero": 13, "techo": 5},
+  "masa": 7300,
+  "nombre": "Carro Vickers de seis toneladas",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 540,
+  "blindaje": 1,
+  "velocidad_max": 11,
+  "marcha_atras": 5,
+  "aceleracion": 2.5,
+  "giro": 36,
+  "radio": 3.5,
+  "alto": 2.7,
+  "reaparicion": 60,
+  "motor": "motor_tanque",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_47",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Carro ligero británico de tres tripulantes con un cañón de 47 milímetros. China tenía veinte; en agosto de 1937 llegaron por las calles de Hongkou hasta el río Huangpu, pero sin infantería que los acompañase acabaron destrozados.",
+  "base": "tanque",
+  "modelo": "tanque",
+  "nacion": "china"
+ },
+ "t26_cn": {
+  "inclinacion_frontal": 10,
+  "blindaje_zonas": {"frontal": 15, "lateral": 15, "trasero": 15, "techo": 6},
+  "masa": 9400,
+  "nombre": "Carro T-26",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 620,
+  "blindaje": 1,
+  "velocidad_max": 11,
+  "marcha_atras": 5,
+  "aceleracion": 2.5,
+  "giro": 36,
+  "radio": 3.5,
+  "alto": 2.7,
+  "reaparicion": 60,
+  "motor": "motor_tanque",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_47",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Carro ligero soviético con cañón de 45 milímetros: llegaron 82 en 1938 para la 200.ª División, la primera división mecanizada china, que los llevó al paso de Kunlun.",
+  "base": "tanque",
+  "modelo": "tanque_pesado",
+  "nacion": "china"
+ },
+ "hawk_iii": {
+  "nombre": "Curtiss Hawk III",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 210,
+  "blindaje": 0,
+  "velocidad_max": 92,
+  "velocidad_min": 38,
+  "despegue": 42,
+  "aceleracion": 14,
+  "giro": 78,
+  "radio": 5,
+  "alto": 3,
+  "reaparicion": 60,
+  "motor": "motor_caza_radial",
+  "techo": 900,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza",
+     "bomba_caza"
+    ],
+    "protegido": true
+   }
+  ],
+  "descripcion": "Biplano de caza estadounidense con motor radial, el de los pilotos de Gao Zhihang que el 14 de agosto de 1937 derribaron bombarderos japoneses sobre Hangzhou: ese día es en China el Día de la Fuerza Aérea.",
+  "base": "caza",
+  "modelo": "caza",
+  "nacion": "china"
+ },
+ "martin_139": {
+  "nombre": "Bombardero Martin 139",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 440,
+  "blindaje": 0,
+  "velocidad_max": 90,
+  "velocidad_min": 40,
+  "despegue": 46,
+  "aceleracion": 9,
+  "giro": 38,
+  "radio": 9,
+  "alto": 4,
+  "reaparicion": 90,
+  "motor": "motor_bombardero",
+  "techo": 900,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "bombardero",
+    "armas": [
+     "bombas"
+    ],
+    "protegido": true,
+    "mira_bombas": true
+   },
+   {
+    "nombre": "ametrallador dorsal",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true,
+    "mira_atras": true
+   },
+   {
+    "nombre": "ametrallador ventral",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true,
+    "mira_atras": true
+   }
+  ],
+  "descripcion": "Bombardero bimotor estadounidense de morro acristalado. En mayo de 1938, dos de ellos volaron de noche hasta Japón y lanzaron octavillas en lugar de bombas: la «expedición de papel».",
+  "base": "bombardero",
+  "modelo": "bombardero",
+  "nacion": "china"
+ },
+ "ning_hai": {
+  "nombre": "Crucero ligero Ning Hai",
+  "categoria": "agua",
+  "locomocion": "agua_profunda",
+  "vida": 2400,
+  "blindaje": 2,
+  "velocidad_max": 9,
+  "marcha_atras": 3,
+  "aceleracion": 1.2,
+  "giro": 10,
+  "radio": 12,
+  "alto": 10,
+  "reaparicion": 120,
+  "motor": "motor_buque",
+  "calado": 4,
+  "asientos": [
+   {
+    "nombre": "capitán",
+    "armas": [
+     "canon_naval"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "antiaéreo",
+    "armas": [
+     "canon_antiaereo"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Crucero ligero chino construido en Japón en 1932: en septiembre de 1937 defendió la barrera del Yangtsé en Jiangyin hasta que la aviación japonesa lo hundió.",
+  "base": "destructor",
+  "modelo": "destructor",
+  "nacion": "china"
+ },
+ "flak18_37_cn": {
+  "nombre": "Cañón antiaéreo Flak 18 de 37 milímetros",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 420,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.6,
+  "alto": 2.2,
+  "reaparicion": 45,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "artillero",
+    "armas": [
+     "canon_20mm"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Antiaéreo alemán de tiro rápido: China recibió sesenta en 1937 para defender sus ciudades de los bombarderos.",
+  "base": "antiaereo",
+  "modelo": "antiaereo",
+  "nacion": "china"
+ },
+ "bofors_75_montana": {
+  "nombre": "Cañón de montaña Bofors de 75 milímetros",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 420,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.8,
+  "alto": 2.0,
+  "reaparicion": 45,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "artillero",
+    "armas": [
+     "obus_artilleria"
+    ],
+    "torreta": true,
+    "indirecto": true
+   }
+  ],
+  "descripcion": "El cañón sueco que China compró en gran cantidad: se desmonta en piezas para llevarlo a lomo de mula.",
+  "base": "artilleria",
+  "modelo": "artilleria",
+  "nacion": "china"
+ },
+ "nido_tipo24": {
+  "nombre": "Nido de ametralladora Tipo 24",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 250,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.2,
+  "alto": 1.4,
+  "reaparicion": 40,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "maxim_tipo24"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Una Maxim Tipo 24 tras sacos terreros o en la tronera de un edificio.",
+  "base": "ametralladora_fija",
+  "modelo": "ametralladora_fija",
+  "nacion": "china"
+ },
+ "m3a3_stuart_cn": {
+  "inclinacion_frontal": 48,
+  "blindaje_zonas": {"frontal": 38, "lateral": 25, "trasero": 25, "techo": 13},
+  "masa": 14700,
+  "nombre": "Carro M3A3 Stuart",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 600,
+  "blindaje": 1,
+  "velocidad_max": 15,
+  "marcha_atras": 5,
+  "aceleracion": 2.5,
+  "giro": 40,
+  "radio": 3.5,
+  "alto": 2.7,
+  "reaparicion": 60,
+  "motor": "motor_tanque",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_37",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Carro ligero estadounidense con cañón de 37 milímetros del 1.er Grupo Provisional de Carros chino-estadounidense, formado en Ramgarh en 1943. En la hierba alta de Birmania a los carristas les costaba distinguir a amigos de enemigos.",
+  "base": "tanque",
+  "modelo": "tanque",
+  "nacion": "china_x"
+ },
+ "m4a4_sherman_cn": {
+  "inclinacion_frontal": 56,
+  "blindaje_zonas": {
+   "frontal": 51,
+   "lateral": 38,
+   "trasero": 38,
+   "techo": 19
+  },
+  "masa": 31600,
+  "nombre": "Carro M4A4 Sherman",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 900,
+  "blindaje": 2,
+  "velocidad_max": 13,
+  "marcha_atras": 5,
+  "aceleracion": 2.5,
+  "giro": 36,
+  "radio": 3.5,
+  "alto": 2.7,
+  "reaparicion": 60,
+  "motor": "motor_tanque",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_75",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "El Sherman de motor múltiple que llegó a los carristas chinos en la primavera de 1944: cañón de 75 milímetros.",
+  "base": "tanque",
+  "modelo": "tanque_pesado",
+  "nacion": "china_x"
+ },
+ "p40_cacw": {
+  "nombre": "Curtiss P-40 Warhawk",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 250,
+  "blindaje": 0,
+  "velocidad_max": 118,
+  "velocidad_min": 38,
+  "despegue": 42,
+  "aceleracion": 14,
+  "giro": 56,
+  "radio": 5,
+  "alto": 3,
+  "reaparicion": 60,
+  "motor": "motor_caza",
+  "techo": 900,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza",
+     "bomba_caza"
+    ],
+    "protegido": true
+   }
+  ],
+  "descripcion": "El caza de los Tigres Voladores y, desde 1943, del Ala Mixta Chino-Estadounidense: robusto, de morro largo y con la boca de tiburón pintada.",
+  "base": "caza",
+  "modelo": "caza",
+  "nacion": "china_x"
+ },
+ "m1a1_75_pack": {
+  "nombre": "Obús de montaña M1A1 de 75 milímetros",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 420,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.8,
+  "alto": 2.0,
+  "reaparicion": 45,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "artillero",
+    "armas": [
+     "obus_artilleria"
+    ],
+    "torreta": true,
+    "indirecto": true
+   }
+  ],
+  "descripcion": "El obús que se desmonta en piezas para llevarlo por la selva a lomo de mula: la artillería de la Fuerza X en Birmania.",
+  "base": "artilleria",
+  "modelo": "artilleria",
+  "nacion": "china_x"
+ },
+ "type94_tankette": {
+  "inclinacion_frontal": 20,
+  "blindaje_zonas": {
+   "frontal": 10,
+   "lateral": 8,
+   "trasero": 8,
+   "techo": 3
+  },
+  "masa": 2600,
+  "nombre": "Tanqueta Tipo 94",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 300,
+  "blindaje": 1,
+  "velocidad_max": 14,
+  "marcha_atras": 6,
+  "aceleracion": 3.5,
+  "giro": 45,
+  "radio": 2.2,
+  "alto": 1.3,
+  "reaparicion": 45,
+  "motor": "motor_blindado",
+  "pendiente_max": 34,
+  "punto_aparicion": false,
+  "asientos": [
+   {
+    "nombre": "conductor",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "jefe y ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   }
+  ],
+  "descripcion": "Tanqueta de dos tripulantes con una ametralladora, baja y rápida: arrastraba remolques de munición y exploraba por delante de la infantería. Se fabricaron más de ochocientas.",
+  "base": "blindado",
+  "modelo": "blindado",
+  "nacion": "japon_1937"
+ },
+ "type89_igo": {
+  "inclinacion_frontal": 10,
+  "blindaje_zonas": {
+   "frontal": 12,
+   "lateral": 12,
+   "trasero": 10,
+   "techo": 9
+  },
+  "masa": 7400,
+  "nombre": "Carro Tipo 89 I-Go",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 600,
+  "blindaje": 1,
+  "velocidad_max": 8,
+  "marcha_atras": 5,
+  "aceleracion": 2.5,
+  "giro": 30,
+  "radio": 3.5,
+  "alto": 2.7,
+  "reaparicion": 60,
+  "motor": "motor_tanque_diesel",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_57",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "El carro medio japonés de los años treinta: cuatro tripulantes, lento, con un cañón corto de 57 milímetros para apoyar a la infantería contra nidos de ametralladora.",
+  "base": "tanque",
+  "modelo": "tanque",
+  "nacion": "japon_1937"
+ },
+ "a5m": {
+  "nombre": "Mitsubishi A5M",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 180,
+  "blindaje": 0,
+  "velocidad_max": 104,
+  "velocidad_min": 38,
+  "despegue": 42,
+  "aceleracion": 14,
+  "giro": 76,
+  "radio": 5,
+  "alto": 3,
+  "reaparicion": 60,
+  "motor": "motor_caza_radial",
+  "techo": 900,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza"
+    ],
+    "protegido": true
+   }
+  ],
+  "descripcion": "El primer caza monoplano de la marina japonesa, con tren fijo y dos ametralladoras: dominó el cielo de China en 1937 y 1938.",
+  "base": "caza",
+  "modelo": "caza",
+  "nacion": "japon_1937"
+ },
+ "g3m": {
+  "nombre": "Mitsubishi G3M",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 500,
+  "blindaje": 0,
+  "velocidad_max": 96,
+  "velocidad_min": 40,
+  "despegue": 46,
+  "aceleracion": 9,
+  "giro": 36,
+  "radio": 9,
+  "alto": 4,
+  "reaparicion": 90,
+  "motor": "motor_bombardero",
+  "techo": 900,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "bombardero",
+    "armas": [
+     "bombas"
+    ],
+    "protegido": true,
+    "mira_bombas": true
+   },
+   {
+    "nombre": "ametrallador dorsal",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true,
+    "mira_atras": true
+   },
+   {
+    "nombre": "ametrallador ventral",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true,
+    "mira_atras": true
+   }
+  ],
+  "descripcion": "Bombardero bimotor de la marina japonesa: desde agosto de 1937 cruzó el mar desde Taiwán y Kyushu para bombardear Shanghái, Hangzhou y Nankín.",
+  "base": "bombardero",
+  "modelo": "bombardero",
+  "nacion": "japon_1937"
+ },
+ "izumo": {
+  "nombre": "Crucero acorazado Izumo",
+  "categoria": "agua",
+  "locomocion": "agua_profunda",
+  "vida": 3000,
+  "blindaje": 2,
+  "velocidad_max": 7,
+  "marcha_atras": 3,
+  "aceleracion": 1.2,
+  "giro": 9,
+  "radio": 12,
+  "alto": 10,
+  "reaparicion": 120,
+  "motor": "motor_buque",
+  "calado": 4,
+  "asientos": [
+   {
+    "nombre": "capitán",
+    "armas": [
+     "canon_naval"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "antiaéreo",
+    "armas": [
+     "canon_antiaereo"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Viejo crucero acorazado de 1900, buque insignia de la flota japonesa en China, amarrado en el río Huangpu en el corazón de Shanghái: sus cañones apoyaban a la infantería de marina.",
+  "base": "destructor",
+  "modelo": "destructor",
+  "nacion": "japon_1937"
+ },
+ "type41_75": {
+  "nombre": "Cañón de montaña Tipo 41 de 75 milímetros",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 420,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.8,
+  "alto": 2.0,
+  "reaparicion": 45,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "artillero",
+    "armas": [
+     "obus_artilleria"
+    ],
+    "torreta": true,
+    "indirecto": true
+   }
+  ],
+  "descripcion": "El cañón de los regimientos de infantería japoneses: ligero, se desmonta para llevarlo a lomo de caballo.",
+  "base": "artilleria",
+  "modelo": "artilleria",
+  "nacion": "japon_1937"
+ },
+ "m3_stuart_honey": {
+  "inclinacion_frontal": 10,
+  "blindaje_zonas": {
+   "frontal": 12,
+   "lateral": 12,
+   "trasero": 10,
+   "techo": 9
+  },
+  "masa": 7400,
+  "nombre": "Carro M3 Stuart «Honey» británico",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 580,
+  "blindaje": 1,
+  "velocidad_max": 15,
+  "marcha_atras": 5,
+  "aceleracion": 2.5,
+  "giro": 40,
+  "radio": 3.5,
+  "alto": 2.7,
+  "reaparicion": 60,
+  "motor": "motor_tanque",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_37",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "El Stuart de la 7.ª Brigada Acorazada británica, veterana del desierto, que se retiró por toda Birmania en 1942. En Yenangyaung sus carros apoyaron al regimiento chino que rompió el cerco.",
+  "base": "tanque",
+  "modelo": "tanque",
+  "nacion": "reino_unido"
  }
 }

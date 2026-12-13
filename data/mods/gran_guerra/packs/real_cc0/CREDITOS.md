@@ -31,8 +31,8 @@ Todas proceden de Freesound (freesound.org) y su página indica la licencia Crea
 - Autor: craigsmith
 - Página: https://freesound.org/people/craigsmith/sounds/486042/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 8,13, 0,61 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+16,84 dB, pico a -1,50 dBFS).
-- Nota: No hay grabación CC0 del Chauchat; se usa el fusil automático Browning (BAR), el otro fusil ametrallador de 1918, de una colección antigua de efectos de sonido.
+- Cambios: recortado desde el segundo 1,08, 0,74 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+15,15 dB, pico a -1,50 dBFS).
+- Nota: No hay grabación CC0 del Chauchat; se usa el fusil automático Browning (BAR), el otro fusil ametrallador de 1918, de una colección antigua de efectos de sonido (el último disparo de dos ráfagas).
 
 ## disparo_chauchat_gg__2.ogg
 
@@ -41,18 +41,8 @@ Todas proceden de Freesound (freesound.org) y su página indica la licencia Crea
 - Autor: craigsmith
 - Página: https://freesound.org/people/craigsmith/sounds/486042/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 9,33, 0,61 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+21,24 dB, pico a -1,50 dBFS).
-- Nota: No hay grabación CC0 del Chauchat; se usa el fusil automático Browning (BAR), el otro fusil ametrallador de 1918, de una colección antigua de efectos de sonido.
-
-## disparo_chauchat_gg__3.ogg
-
-- Clave: disparo_chauchat_gg (Disparo del Chauchat: lento y traqueteante, con el golpe metálico del cañón que retrocede entero.)
-- Original: R12-04-Browning Machine Gun.wav
-- Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/486042/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 6,94, 0,55 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+20,63 dB, pico a -1,50 dBFS).
-- Nota: No hay grabación CC0 del Chauchat; se usa el fusil automático Browning (BAR), el otro fusil ametrallador de 1918, de una colección antigua de efectos de sonido.
+- Cambios: recortado desde el segundo 8,05, 0,80 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+15,54 dB, pico a -1,50 dBFS).
+- Nota: No hay grabación CC0 del Chauchat; se usa el fusil automático Browning (BAR), el otro fusil ametrallador de 1918, de una colección antigua de efectos de sonido (el último disparo de dos ráfagas).
 
 ## disparo_mg08_gg.ogg
 
@@ -91,8 +81,8 @@ Todas proceden de Freesound (freesound.org) y su página indica la licencia Crea
 - Autor: craigsmith
 - Página: https://freesound.org/people/craigsmith/sounds/675604/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 6,32, 0,51 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+10,08 dB, pico a -1,50 dBFS).
-- Nota: No hay grabación CC0 de la Lewis; se usan ametralladoras oídas a media distancia de una colección antigua de efectos de sonido; su autor no dice el modelo.
+- Cambios: recortado desde el segundo 3,37, 0,52 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+9,29 dB, pico a -1,50 dBFS).
+- Nota: No hay grabación CC0 de la Lewis; se usan ametralladoras oídas a media distancia de una colección antigua de efectos de sonido (el último disparo de dos ráfagas); su autor no dice el modelo.
 
 ## disparo_lewis_gg__2.ogg
 
@@ -101,18 +91,8 @@ Todas proceden de Freesound (freesound.org) y su página indica la licencia Crea
 - Autor: craigsmith
 - Página: https://freesound.org/people/craigsmith/sounds/675604/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 12,42, 0,51 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+12,32 dB, pico a -1,50 dBFS).
-- Nota: No hay grabación CC0 de la Lewis; se usan ametralladoras oídas a media distancia de una colección antigua de efectos de sonido; su autor no dice el modelo.
-
-## disparo_lewis_gg__3.ogg
-
-- Clave: disparo_lewis_gg (Disparo de la Lewis: seco y algo apagado por el radiador del cañón.)
-- Original: S20-26 Various groups of machine guns medium distance.wav
-- Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/675604/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 5,61, 0,51 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+7,95 dB, pico a -1,50 dBFS).
-- Nota: No hay grabación CC0 de la Lewis; se usan ametralladoras oídas a media distancia de una colección antigua de efectos de sonido; su autor no dice el modelo.
+- Cambios: recortado desde el segundo 23,62, 0,38 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+10,00 dB, pico a -1,50 dBFS).
+- Nota: No hay grabación CC0 de la Lewis; se usan ametralladoras oídas a media distancia de una colección antigua de efectos de sonido (el último disparo de dos ráfagas); su autor no dice el modelo.
 
 ## disparo_avion_sincronizado_gg.ogg
 
@@ -121,28 +101,8 @@ Todas proceden de Freesound (freesound.org) y su página indica la licencia Crea
 - Autor: craigsmith
 - Página: https://freesound.org/people/craigsmith/sounds/437792/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 8,66, 0,45 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+6,62 dB, pico a -6,76 dBFS).
-- Nota: No hay grabación CC0 de un biplano disparando; se usan tramos cortos de ráfaga de las ametralladoras de un caza de la Segunda Guerra Mundial oídas desde la cabina, con el motor de fondo, de una colección antigua de efectos de sonido.
-
-## disparo_avion_sincronizado_gg__2.ogg
-
-- Clave: disparo_avion_sincronizado_gg (Disparo de las ametralladoras de un biplano a través de la hélice.)
-- Original: G04-25-WWII Fighter Revs Engine.wav
-- Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/437792/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 9,84, 0,45 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+7,06 dB, pico a -5,97 dBFS).
-- Nota: No hay grabación CC0 de un biplano disparando; se usan tramos cortos de ráfaga de las ametralladoras de un caza de la Segunda Guerra Mundial oídas desde la cabina, con el motor de fondo, de una colección antigua de efectos de sonido.
-
-## disparo_avion_sincronizado_gg__3.ogg
-
-- Clave: disparo_avion_sincronizado_gg (Disparo de las ametralladoras de un biplano a través de la hélice.)
-- Original: G04-25-WWII Fighter Revs Engine.wav
-- Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/437792/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 10,44, 0,50 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+7,49 dB, pico a -4,79 dBFS).
-- Nota: No hay grabación CC0 de un biplano disparando; se usan tramos cortos de ráfaga de las ametralladoras de un caza de la Segunda Guerra Mundial oídas desde la cabina, con el motor de fondo, de una colección antigua de efectos de sonido.
+- Cambios: recortado desde el segundo 1,10, 0,40 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+6,45 dB, pico a -1,50 dBFS).
+- Nota: No hay grabación CC0 de un biplano disparando; se usa el último disparo de una ráfaga de las ametralladoras de un caza de la Segunda Guerra Mundial oídas desde la cabina, con el motor de fondo, de una colección antigua de efectos de sonido.
 
 ## disparo_granada_fusil_gg.ogg
 

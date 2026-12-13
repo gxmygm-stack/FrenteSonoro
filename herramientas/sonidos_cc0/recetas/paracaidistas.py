@@ -27,8 +27,9 @@ a("disparo_fg42", 802675, 0.0, 2.0)
 a("disparo_fg42__2", 385785, 0.0, 2.4)
 a("disparo_fg42__3", 450854, 0.0, 2.0)
 NOTE["disparo_fg42"] = "No hay grabación CC0 del FG 42. Toma 1: Mauser 98k (mismo cartucho 7,92 × 57); toma 2: M1 Garand (.30-06); toma 3: Lee-Enfield (.303). Fusiles reales de potencia completa."
-multi("disparo_mg34", 675593, [(0.2, 1.5), (3.45, 1.5), (6.1, 1.4)])
-NOTE["disparo_mg34"] = "Ráfagas de una ametralladora ligera de época grabada en sonido óptico (modelo no identificado); no es una MG 34 confirmada."
+# 1.4.8 (foro): un solo disparo por toma, con su cola; el juego pone la cadencia del arma (antes, tramos de ráfaga).
+a("disparo_mg34", 675593, 4.216, 1.2)
+NOTE["disparo_mg34"] = "Último disparo de una ráfaga (en las demás los tiros se funden) de una ametralladora ligera de época grabada en sonido óptico (modelo no identificado); no es una MG 34 confirmada."
 multi("explosion_gammon", 483294, [(3.0, 3.8), (9.6, 3.8)])
 NOTE["explosion_gammon"] = "Explosiones grandes y secas de un archivo de efectos antiguo; no es una granada Gammon concreta."
 

@@ -1,0 +1,78 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_changsha",
+ "orden": 163,
+ "nombre": "Changsha",
+ "descripcion": "Del 24 de diciembre de 1941 al 16 de enero de 1942. Nieva en Hunan. Los japoneses llegan a las puertas de Changsha y la artillería china les dispara desde el monte Yuelu, al otro lado del río Xiang: el «horno celestial» de Xue Yue.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "puerto",
+ "paisaje": "ruinas",
+ "tamano": 1300,
+ "semilla": 7643,
+ "relieve": 0.3,
+ "num_banderas": 7,
+ "num_pueblos": 2,
+ "vegetacion": 0.4,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "El río Liuyang",
+  "Jinpenling",
+  "Houzishi",
+  "La puerta Liuyang",
+  "La calle Huangxing",
+  "El hospital Xiangya",
+  "El monte Yuelu"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Japón",
+   "nacion": "japon",
+   "vehiculos": {
+    "caza": "ki43",
+    "tanque_pesado": "",
+    "destructor": "",
+    "lancha": ""
+   }
+  },
+  "B": {
+   "nombre": "China",
+   "nacion": "china",
+   "vehiculos": {
+    "destructor": ""
+   }
+  }
+ },
+ "nombres_pueblos": [
+  "Changsha",
+  "Yuelu"
+ ],
+ "aniversario": "1941-12-24",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "El monte Yuelu",
+   "nombre": "Los cañones del monte Yuelu",
+   "texto": "Desde esta colina, al otro lado del río Xiang, la artillería china batía a los japoneses que entraban en Changsha. En mil novecientos cuarenta y cuatro, los japoneses tomarían primero esta colina."
+  },
+  {
+   "tipo": "lugar",
+   "cerca": "La calle Huangxing",
+   "nombre": "La carta del general",
+   "texto": "Antes de la batalla, el general Fang Xianjue escribió a su mujer una carta de despedida y juró defender Changsha hasta el final. El diario de la ciudad la publicó, y sus soldados la conocían."
+  }
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "nieve",
+  "estados": {
+   "nieve": 3,
+   "lluvia": 2,
+   "niebla": 2
+  }
+ }
+}

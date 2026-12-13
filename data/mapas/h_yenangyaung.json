@@ -1,0 +1,65 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_yenangyaung",
+ "orden": 164,
+ "nombre": "Yenangyaung",
+ "descripcion": "Del 17 al 19 de abril de 1942. Los pozos de petróleo arden en el calor de Birmania. Un regimiento chino ataca para abrir el cerco japonés sobre una división británica, al otro lado del cauce del Pin Chaung.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "desierto",
+ "paisaje": "",
+ "tamano": 1400,
+ "semilla": 11736,
+ "relieve": 0.5,
+ "num_banderas": 6,
+ "num_pueblos": 2,
+ "vegetacion": 0.15,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "El vado del Pin Chaung",
+  "La carretera de Kyaukpadaung",
+  "Twingon",
+  "La cota 501",
+  "Los pozos de petróleo",
+  "Yenangyaung"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "China",
+   "nacion": "china",
+   "vehiculos": {
+    "tanque": "m3_stuart_honey",
+    "tanque_pesado": "",
+    "blindado": "universal_carrier",
+    "artilleria": "qf_25_libras",
+    "destructor": ""
+   }
+  },
+  "B": {
+   "nombre": "Japón",
+   "nacion": "japon",
+   "vehiculos": {
+    "tanque": "",
+    "tanque_pesado": "",
+    "caza": "ki43"
+   }
+  }
+ },
+ "nombres_pueblos": [
+  "Twingon",
+  "Yenangyaung"
+ ],
+ "aniversario": "1942-04-17",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "El vado del Pin Chaung",
+   "nombre": "El cauce casi seco",
+   "texto": "El diecinueve de abril de mil novecientos cuarenta y dos, los soldados británicos e indios cercados cruzaron este cauce hacia las líneas chinas, con sus heridos, sus mulas y sus últimos carros."
+  }
+ ]
+}

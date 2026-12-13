@@ -4185,7 +4185,7 @@
    "grupo": "Armas",
    "bucle": false,
    "descripcion": "Ráfaga de la Browning M1919, de ritmo medio.",
-   "receta": "disparo_ametralladora",
+   "receta": "disparo_fusil",
    "params": {
     "duracion": 0.6,
     "lufs": -14.0,
@@ -4200,7 +4200,7 @@
    "grupo": "Armas",
    "bucle": false,
    "descripcion": "La ametralladora pesada del calibre 50: golpes graves y lentos.",
-   "receta": "disparo_ametralladora",
+   "receta": "disparo_rifle",
    "params": {
     "duracion": 0.8,
     "lufs": -13.0,
@@ -4245,7 +4245,7 @@
    "grupo": "Armas",
    "bucle": false,
    "descripcion": "Disparo regular y preciso del Bren.",
-   "receta": "disparo_ametralladora",
+   "receta": "disparo_fusil",
    "params": {
     "duracion": 0.6,
     "lufs": -14.0,
@@ -4317,7 +4317,7 @@
    "grupo": "Armas",
    "bucle": false,
    "descripcion": "Ráfaga pausada de la Vickers refrigerada por agua.",
-   "receta": "disparo_ametralladora",
+   "receta": "disparo_fusil",
    "params": {
     "duracion": 0.7,
     "lufs": -14.0,
@@ -4391,7 +4391,7 @@
    "grupo": "Armas",
    "bucle": false,
    "descripcion": "Ráfaga de la ametralladora ligera DP-28.",
-   "receta": "disparo_ametralladora",
+   "receta": "disparo_fusil",
    "params": {
     "duracion": 0.6,
     "lufs": -14.0,
@@ -4420,7 +4420,7 @@
    "grupo": "Armas",
    "bucle": false,
    "descripcion": "Ráfaga constante de la ametralladora Maxim.",
-   "receta": "disparo_ametralladora",
+   "receta": "disparo_fusil",
    "params": {
     "duracion": 0.7,
     "lufs": -14.0,
@@ -4465,7 +4465,7 @@
    "grupo": "Armas",
    "bucle": false,
    "descripcion": "Ráfaga del fusil de asalto StG 44.",
-   "receta": "disparo_ametralladora",
+   "receta": "disparo_fusil",
    "params": {
     "duracion": 0.55,
     "lufs": -14.5,
@@ -4480,10 +4480,11 @@
    "grupo": "Armas",
    "bucle": false,
    "descripcion": "El desgarro de la MG 42: tan rápida que suena como una tela que se rasga.",
-   "receta": "ráfaga de ametralladora muy rápida, como tela que se rasga",
+   "receta": "disparo_fusil",
    "params": {
     "duracion": 0.35,
-    "lufs": -13.0
+    "lufs": -13.0,
+    "tono": 0.25
    },
    "variantes": 3,
    "respaldo": "disparo_ametralladora_pesada"
@@ -4569,7 +4570,7 @@
    "grupo": "Armas",
    "bucle": false,
    "descripcion": "Ráfaga lenta de la ametralladora ligera Tipo 99.",
-   "receta": "disparo_ametralladora",
+   "receta": "disparo_fusil",
    "params": {
     "duracion": 0.6,
     "lufs": -14.5,
@@ -4584,7 +4585,7 @@
    "grupo": "Armas",
    "bucle": false,
    "descripcion": "El «pájaro carpintero» Tipo 92: golpes lentos y entrecortados.",
-   "receta": "disparo_ametralladora",
+   "receta": "disparo_fusil",
    "params": {
     "duracion": 0.8,
     "lufs": -14.0,
@@ -4629,7 +4630,7 @@
    "grupo": "Armas",
    "bucle": false,
    "descripcion": "Ráfaga de la Breda.",
-   "receta": "disparo_ametralladora",
+   "receta": "disparo_fusil",
    "params": {
     "duracion": 0.6,
     "lufs": -14.5,
@@ -4785,7 +4786,7 @@
    "grupo": "Vehículos",
    "bucle": false,
    "descripcion": "Cañón ligero de carro: un estampido corto y seco.",
-   "receta": "canon_tanque",
+   "receta": "canon_tanque_disparo",
    "params": {
     "duracion": 1.8,
     "lufs": -13.0,
@@ -4800,7 +4801,7 @@
    "grupo": "Vehículos",
    "bucle": false,
    "descripcion": "El estampido enorme de un cañón de 88 o más: hace temblar el aire.",
-   "receta": "canon_tanque",
+   "receta": "canon_tanque_disparo",
    "params": {
     "duracion": 3.0,
     "lufs": -11.0,
@@ -5109,10 +5110,11 @@
    "grupo": "Armas",
    "bucle": false,
    "descripcion": "Disparo del M16: chasquido agudo y seco del 5,56.",
-   "receta": "disparo de fusil de asalto M16, chasquido agudo",
+   "receta": "disparo_fusil",
    "params": {
     "duracion": 0.6,
-    "lufs": -14.5
+    "lufs": -14.5,
+    "tono": 0.3
    },
    "variantes": 3,
    "respaldo": "disparo_ametralladora"
@@ -5151,7 +5153,7 @@
    "grupo": "Armas",
    "bucle": false,
    "descripcion": "Ráfaga de la M60: golpes graves y pausados.",
-   "receta": "disparo_ametralladora",
+   "receta": "disparo_fusil",
    "params": {
     "duracion": 0.7,
     "lufs": -13.5,
@@ -5194,10 +5196,11 @@
    "grupo": "Armas",
    "bucle": false,
    "descripcion": "Disparo del AK-47: estampido grave, áspero y con eco.",
-   "receta": "disparo de fusil de asalto AK-47, grave y áspero",
+   "receta": "disparo_fusil",
    "params": {
     "duracion": 0.6,
-    "lufs": -14.0
+    "lufs": -14.0,
+    "tono": -0.2
    },
    "variantes": 3,
    "respaldo": "disparo_ametralladora"
@@ -5237,7 +5240,7 @@
    "grupo": "Armas",
    "bucle": false,
    "descripcion": "Ráfaga de la RPD.",
-   "receta": "disparo_ametralladora",
+   "receta": "disparo_fusil",
    "params": {
     "duracion": 0.55,
     "lufs": -14.0,
@@ -5266,7 +5269,7 @@
    "grupo": "Armas",
    "bucle": false,
    "descripcion": "La DShK: golpes muy graves y lentos de 12,7 milímetros.",
-   "receta": "disparo_ametralladora",
+   "receta": "disparo_rifle",
    "params": {
     "duracion": 0.8,
     "lufs": -13.0,
@@ -6295,6 +6298,998 @@
     "lufs": -18.0
    },
    "variantes": 1,
+   "opcional": true
+  },
+  {
+   "clave": "clamor_china",
+   "categoria": "efectos",
+   "grupo": "Voces",
+   "bucle": false,
+   "descripcion": "Gritos de soldados chinos al atacar: «¡Sha!» y «¡Chong a!» (¡a la carga!).",
+   "receta": "grupo de soldados gritando al cargar en chino mandarín",
+   "params": {
+    "duracion": 2.5,
+    "lufs": -18.0
+   },
+   "variantes": 2,
+   "opcional": true
+  },
+  {
+   "clave": "corneta_carga_china",
+   "categoria": "efectos",
+   "grupo": "Ambiente",
+   "bucle": false,
+   "descripcion": "Corneta militar china tocando a la carga, lejana entre el humo.",
+   "receta": "corneta militar tocando a la carga a lo lejos, notas cortas y agudas",
+   "params": {
+    "duracion": 4.0,
+    "lufs": -20.0
+   },
+   "variantes": 2,
+   "opcional": true
+  },
+  {
+   "clave": "multitud_orilla",
+   "categoria": "efectos",
+   "grupo": "Ambiente",
+   "bucle": false,
+   "descripcion": "Una multitud lejana al otro lado de un río aplaude y grita de ánimo.",
+   "receta": "multitud lejana que aplaude y vitorea al otro lado de un río",
+   "params": {
+    "duracion": 4.0,
+    "lufs": -22.0
+   },
+   "variantes": 1,
+   "opcional": true
+  },
+  {
+   "clave": "bala_crack",
+   "categoria": "efectos",
+   "grupo": "Impactos",
+   "bucle": false,
+   "descripcion": "Chasquido seco de una bala de fusil que pasa a menos de un metro, más rápida que el sonido: un latigazo agudo, sin silbido. Te están apuntando bien.",
+   "receta": "chasquido_bala_fusil_762_lejos",
+   "params": {
+    "duracion": 0.5,
+    "lufs": -16.0
+   },
+   "variantes": 3,
+   "respaldo": "bala_pasa"
+  },
+  {
+   "clave": "bala_silbido",
+   "categoria": "efectos",
+   "grupo": "Impactos",
+   "bucle": false,
+   "descripcion": "Zumbido de una bala lenta, de pistola o de subfusil, que pasa cerca: un silbido corto que baja de tono.",
+   "receta": "bala_pasa_9mm",
+   "params": {
+    "duracion": 0.6,
+    "lufs": -17.0
+   },
+   "variantes": 3,
+   "respaldo": "bala_pasa"
+  },
+  {
+   "clave": "rebote_blindaje",
+   "categoria": "efectos",
+   "grupo": "Impactos",
+   "bucle": false,
+   "descripcion": "Un proyectil rebota en el blindaje de un carro sin perforarlo: un golpe metálico fuerte que resuena como una campana.",
+   "receta": "rebote_bala_metal",
+   "params": {
+    "duracion": 1.2,
+    "lufs": -15.0
+   },
+   "variantes": 2,
+   "respaldo": "impacto_metal"
+  },
+  {
+   "clave": "penetracion_blindaje",
+   "categoria": "efectos",
+   "grupo": "Impactos",
+   "bucle": false,
+   "descripcion": "Un proyectil perfora el blindaje: un crujido metálico violento, con trozos de acero que saltan por dentro.",
+   "receta": "impacto violento de un proyectil que perfora una plancha gruesa de acero, crujido metálico y esquirlas",
+   "params": {
+    "duracion": 1.3,
+    "lufs": -14.0
+   },
+   "variantes": 3,
+   "respaldo": "impacto_metal"
+  },
+  {
+   "clave": "granada_rebota_piedra",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Una granada cae y rebota sobre piedra o asfalto: golpes metálicos duros y secos.",
+   "receta": {
+    "familia": "caida",
+    "params": {
+     "material": "hierro",
+     "forma": "cilindro",
+     "tamano": 0.1,
+     "masa": 0.6,
+     "superficie": "piedra",
+     "altura": 1.0
+    }
+   },
+   "params": {
+    "duracion": 1.0,
+    "lufs": -20.0
+   },
+   "variantes": 3,
+   "respaldo": "granada_cae"
+  },
+  {
+   "clave": "granada_rebota_madera",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Una granada cae y rebota sobre un suelo de madera: golpes huecos que retumban en las tablas.",
+   "receta": {
+    "familia": "caida",
+    "params": {
+     "material": "hierro",
+     "forma": "cilindro",
+     "tamano": 0.1,
+     "masa": 0.6,
+     "superficie": "madera",
+     "altura": 1.0
+    }
+   },
+   "params": {
+    "duracion": 1.0,
+    "lufs": -20.0
+   },
+   "variantes": 2,
+   "respaldo": "granada_cae"
+  },
+  {
+   "clave": "granada_rebota_metal",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Una granada cae sobre chapa o sobre un vehículo: un repique metálico agudo que vibra.",
+   "receta": {
+    "familia": "caida",
+    "params": {
+     "material": "hierro",
+     "forma": "cilindro",
+     "tamano": 0.1,
+     "masa": 0.6,
+     "superficie": "metal",
+     "altura": 1.0
+    }
+   },
+   "params": {
+    "duracion": 1.0,
+    "lufs": -20.0
+   },
+   "variantes": 1,
+   "respaldo": "granada_cae"
+  },
+  {
+   "clave": "granada_rebota_tierra",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Una granada cae en tierra o hierba: un golpe sordo y apagado, casi sin rebote.",
+   "receta": {
+    "familia": "caida",
+    "params": {
+     "material": "hierro",
+     "forma": "cilindro",
+     "tamano": 0.1,
+     "masa": 0.6,
+     "superficie": "tierra",
+     "altura": 1.0
+    }
+   },
+   "params": {
+    "duracion": 0.8,
+    "lufs": -21.0
+   },
+   "variantes": 2,
+   "respaldo": "granada_cae"
+  },
+  {
+   "clave": "casquillo_piedra",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Casquillos de latón que caen sobre piedra u hormigón: tintineos agudos y claros.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "caida",
+       "params": {
+        "material": "laton",
+        "forma": "cilindro",
+        "tamano": 0.06,
+        "masa": 0.012,
+        "superficie": "piedra",
+        "altura": 1.2
+       },
+       "dur": 0.5,
+       "g": 1.0
+      },
+      {
+       "t": 0.09,
+       "familia": "caida",
+       "params": {
+        "material": "laton",
+        "forma": "cilindro",
+        "tamano": 0.06,
+        "masa": 0.012,
+        "superficie": "piedra",
+        "altura": 0.3
+       },
+       "dur": 0.4,
+       "g": 0.5
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 0.6,
+    "lufs": -24.0
+   },
+   "variantes": 3,
+   "respaldo": "casquillo"
+  },
+  {
+   "clave": "casquillo_metal",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Casquillos que caen sobre metal, como el suelo de un carro o la cubierta de un barco: un repiqueteo metálico brillante.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "caida",
+       "params": {
+        "material": "laton",
+        "forma": "cilindro",
+        "tamano": 0.06,
+        "masa": 0.012,
+        "superficie": "metal",
+        "altura": 1.2
+       },
+       "dur": 0.5,
+       "g": 1.0
+      },
+      {
+       "t": 0.09,
+       "familia": "caida",
+       "params": {
+        "material": "laton",
+        "forma": "cilindro",
+        "tamano": 0.06,
+        "masa": 0.012,
+        "superficie": "metal",
+        "altura": 0.3
+       },
+       "dur": 0.4,
+       "g": 0.5
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 0.6,
+    "lufs": -24.0
+   },
+   "variantes": 3,
+   "respaldo": "casquillo"
+  },
+  {
+   "clave": "casquillo_madera",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Casquillos que caen sobre tablas de madera: golpecitos más apagados y huecos.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "caida",
+       "params": {
+        "material": "laton",
+        "forma": "cilindro",
+        "tamano": 0.06,
+        "masa": 0.012,
+        "superficie": "madera",
+        "altura": 1.2
+       },
+       "dur": 0.5,
+       "g": 1.0
+      },
+      {
+       "t": 0.09,
+       "familia": "caida",
+       "params": {
+        "material": "laton",
+        "forma": "cilindro",
+        "tamano": 0.06,
+        "masa": 0.012,
+        "superficie": "madera",
+        "altura": 0.3
+       },
+       "dur": 0.4,
+       "g": 0.5
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 0.6,
+    "lufs": -25.0
+   },
+   "variantes": 3,
+   "respaldo": "casquillo"
+  },
+  {
+   "clave": "casquillo_tierra",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Casquillos que caen en tierra o hierba: un toque blando, casi sin tintineo.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "caida",
+       "params": {
+        "material": "laton",
+        "forma": "cilindro",
+        "tamano": 0.06,
+        "masa": 0.012,
+        "superficie": "tierra",
+        "altura": 1.2
+       },
+       "dur": 0.5,
+       "g": 1.0
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 0.4,
+    "lufs": -28.0
+   },
+   "variantes": 1,
+   "respaldo": "casquillo"
+  },
+  {
+   "clave": "casquillo_nieve",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Casquillos que se hunden en la nieve: apenas un roce, casi no se oyen.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "caida",
+       "params": {
+        "material": "laton",
+        "forma": "cilindro",
+        "tamano": 0.06,
+        "masa": 0.012,
+        "superficie": "arena",
+        "altura": 1.2
+       },
+       "dur": 0.5,
+       "g": 1.0
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 0.4,
+    "lufs": -32.0
+   },
+   "variantes": 2,
+   "respaldo": "casquillo",
+   "opcional": true
+  },
+  {
+   "clave": "casquillo_barro",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Casquillos que caen en el barro: un pequeño chapoteo apagado, casi no se oyen.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "caida",
+       "params": {
+        "material": "laton",
+        "forma": "cilindro",
+        "tamano": 0.06,
+        "masa": 0.012,
+        "superficie": "tierra",
+        "altura": 1.2
+       },
+       "dur": 0.5,
+       "g": 1.0
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 0.4,
+    "lufs": -32.0
+   },
+   "variantes": 2,
+   "respaldo": "casquillo",
+   "opcional": true
+  },
+  {
+   "clave": "cascotes_caen",
+   "categoria": "efectos",
+   "grupo": "Explosiones",
+   "bucle": false,
+   "descripcion": "Tierra y piedras que llueven alrededor después de una explosión cercana.",
+   "receta": "polvo_y_cascotes",
+   "params": {
+    "duracion": 2.5,
+    "lufs": -19.0
+   },
+   "variantes": 2,
+   "respaldo": "metralla"
+  },
+  {
+   "clave": "cascotes_tejado",
+   "categoria": "efectos",
+   "grupo": "Explosiones",
+   "bucle": false,
+   "descripcion": "Cascotes y tierra que golpean el tejado mientras estás dentro de una casa: tamborileo sobre tejas y vigas.",
+   "receta": "cascotes, piedras y tierra que caen sobre un tejado de tejas oídos desde dentro de la casa",
+   "params": {
+    "duracion": 2.5,
+    "lufs": -21.0
+   },
+   "variantes": 2,
+   "respaldo": "metralla"
+  },
+  {
+   "clave": "metralla_pasa",
+   "categoria": "efectos",
+   "grupo": "Explosiones",
+   "bucle": false,
+   "descripcion": "Un trozo de metralla pasa zumbando cerca de ti, girando en el aire.",
+   "receta": "fragmento de metralla que pasa zumbando y girando muy cerca",
+   "params": {
+    "duracion": 0.8,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "bala_pasa"
+  },
+  {
+   "clave": "onda_expansiva",
+   "categoria": "efectos",
+   "grupo": "Explosiones",
+   "bucle": false,
+   "descripcion": "La onda expansiva de una gran explosión: un golpe de presión muy grave que se nota en el pecho más que se oye.",
+   "receta": {
+    "familia": "explosion_tnt",
+    "params": {
+     "kg_tnt": 50.0,
+     "distancia": 600.0,
+     "suelo": "tierra",
+     "escombros": 0.0,
+     "entorno": "valle",
+     "mezcla_entorno": 0.3
+    }
+   },
+   "params": {
+    "duracion": 1.8,
+    "lufs": -16.0
+   },
+   "variantes": 2,
+   "respaldo": "explosion_lejana"
+  },
+  {
+   "clave": "suspension_golpe",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": false,
+   "descripcion": "La suspensión y el chasis del vehículo golpean al pasar un bache: un golpe metálico sordo y un traqueteo.",
+   "receta": "ucs_vehsusp",
+   "params": {
+    "duracion": 0.8,
+    "lufs": -18.0
+   },
+   "variantes": 2,
+   "respaldo": "vehiculo_roce"
+  },
+  {
+   "clave": "derrape_grava",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": false,
+   "descripcion": "Las ruedas o las cadenas patinan sobre grava: un arrastre crujiente de piedrecitas.",
+   "receta": "ruedas de un coche que derrapan sobre grava al frenar",
+   "params": {
+    "duracion": 1.3,
+    "lufs": -18.0
+   },
+   "variantes": 2,
+   "respaldo": "vehiculo_roce"
+  },
+  {
+   "clave": "derrape_barro",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": false,
+   "descripcion": "Las ruedas o las cadenas patinan en el barro: chapoteo pegajoso y barro que salpica.",
+   "receta": "ruedas de un camión que patinan en el barro y salpican",
+   "params": {
+    "duracion": 1.5,
+    "lufs": -18.0
+   },
+   "variantes": 2,
+   "respaldo": "vehiculo_roce"
+  },
+  {
+   "clave": "motor_tos",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "Motor dañado que tose y falla: explosiones irregulares y tirones, como si fuera a calarse.",
+   "receta": "motor_i4_fallo_encendido",
+   "params": {
+    "duracion": 6.0,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "motor_jeep"
+  },
+  {
+   "clave": "cook_off",
+   "categoria": "efectos",
+   "grupo": "Explosiones",
+   "bucle": false,
+   "descripcion": "La munición de un vehículo en llamas estalla sola: chasquidos y estallidos irregulares dentro del casco. Aléjate.",
+   "receta": "munición que estalla dentro de un vehículo en llamas, chasquidos y estallidos irregulares",
+   "params": {
+    "duracion": 3.0,
+    "lufs": -17.0
+   },
+   "variantes": 3,
+   "respaldo": "fuego"
+  },
+  {
+   "clave": "avion_buffeting",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "El avión tiembla y se sacude a punto de entrar en pérdida: el aire golpea el fuselaje a tirones. Baja el morro o gana velocidad.",
+   "receta": {
+    "familia": "viento",
+    "params": {
+     "velocidad": 30.0,
+     "rafagas": 0.9,
+     "silbido": 0.1
+    }
+   },
+   "params": {
+    "duracion": 5.0,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "viento_altura"
+  },
+  {
+   "clave": "viento_fuselaje",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "El aire que corre sobre el fuselaje y la cabina de un caza en vuelo: un soplido continuo que crece con la velocidad.",
+   "receta": {
+    "familia": "viento",
+    "params": {
+     "velocidad": 40.0,
+     "rafagas": 0.1,
+     "silbido": 0.6
+    }
+   },
+   "params": {
+    "duracion": 5.0,
+    "lufs": -19.0
+   },
+   "variantes": 1,
+   "respaldo": "viento_altura"
+  },
+  {
+   "clave": "viento_rafaga",
+   "categoria": "ambiente",
+   "grupo": "Ambientes",
+   "bucle": false,
+   "descripcion": "Una ráfaga de viento que llega, sopla con fuerza unos segundos y se va.",
+   "receta": "ucs_windgust",
+   "params": {
+    "duracion": 5.0,
+    "lufs": -20.0,
+    "estereo": true
+   },
+   "variantes": 1,
+   "respaldo": "viento_altura"
+  },
+  {
+   "clave": "cristal_roto",
+   "categoria": "efectos",
+   "grupo": "Impactos",
+   "bucle": false,
+   "descripcion": "El cristal de una ventana se rompe: un estallido agudo y trozos de vidrio que caen tintineando.",
+   "receta": "romper_ventana_pequena",
+   "params": {
+    "duracion": 1.6,
+    "lufs": -17.0
+   },
+   "variantes": 2,
+   "respaldo": "impacto_chapa"
+  },
+  {
+   "clave": "amb_fauna_dia",
+   "categoria": "ambiente",
+   "grupo": "Ambientes",
+   "bucle": true,
+   "descripcion": "Pájaros de día: cantos y reclamos alrededor, en el campo o en el bosque.",
+   "receta": "pajaros_bosque",
+   "params": {
+    "duracion": 30.0,
+    "lufs": -24.0,
+    "estereo": true
+   },
+   "variantes": 1,
+   "respaldo": "amb_campo"
+  },
+  {
+   "clave": "amb_fauna_noche",
+   "categoria": "ambiente",
+   "grupo": "Ambientes",
+   "bucle": true,
+   "descripcion": "Noche: grillos que cantan sin parar en la hierba.",
+   "receta": "noche_grillos",
+   "params": {
+    "duracion": 30.0,
+    "lufs": -24.0,
+    "estereo": true
+   },
+   "variantes": 1,
+   "respaldo": "amb_noche"
+  },
+  {
+   "clave": "amb_cigarras",
+   "categoria": "ambiente",
+   "grupo": "Ambientes",
+   "bucle": true,
+   "descripcion": "Cigarras: un zumbido intenso y vibrante de insectos en el calor, como en la selva de Vietnam.",
+   "receta": "cigarras_coro",
+   "params": {
+    "duracion": 30.0,
+    "lufs": -25.0,
+    "estereo": true
+   },
+   "variantes": 1,
+   "respaldo": "amb_selva"
+  },
+  {
+   "clave": "lluvia_tejado",
+   "categoria": "ambiente",
+   "grupo": "Ambientes",
+   "bucle": true,
+   "descripcion": "Lluvia sobre el tejado, oída desde dentro de una casa: un repiqueteo apagado encima de ti.",
+   "receta": "amb_lluvia_tejado_noche",
+   "params": {
+    "duracion": 30.0,
+    "lufs": -23.0,
+    "estereo": true
+   },
+   "variantes": 1,
+   "respaldo": "amb_lluvia"
+  },
+  {
+   "clave": "lluvia_follaje",
+   "categoria": "ambiente",
+   "grupo": "Ambientes",
+   "bucle": true,
+   "descripcion": "Lluvia sobre las hojas de los árboles y los arbustos: un chisporroteo suave y goteo.",
+   "receta": "lluvia_moderada_hojas",
+   "params": {
+    "duracion": 30.0,
+    "lufs": -23.0,
+    "estereo": true
+   },
+   "variantes": 1,
+   "respaldo": "amb_lluvia"
+  },
+  {
+   "clave": "lluvia_metal",
+   "categoria": "ambiente",
+   "grupo": "Ambientes",
+   "bucle": true,
+   "descripcion": "Lluvia sobre chapa: el techo de un vehículo, un hangar o un carro, con golpecitos metálicos.",
+   "receta": "lluvia_moderada_chapa",
+   "params": {
+    "duracion": 30.0,
+    "lufs": -23.0,
+    "estereo": true
+   },
+   "variantes": 1,
+   "respaldo": "amb_lluvia"
+  },
+  {
+   "clave": "olas_orilla",
+   "categoria": "ambiente",
+   "grupo": "Ambientes",
+   "bucle": true,
+   "descripcion": "Olas que rompen en la orilla y se retiran arrastrando la arena.",
+   "receta": "olas_medias",
+   "params": {
+    "duracion": 30.0,
+    "lufs": -22.0,
+    "estereo": true
+   },
+   "variantes": 1,
+   "respaldo": "amb_playa"
+  },
+  {
+   "clave": "hojas_copas",
+   "categoria": "ambiente",
+   "grupo": "Ambientes",
+   "bucle": true,
+   "descripcion": "El viento mueve las copas de los árboles: un susurro de hojas por encima de ti.",
+   "receta": "hojas_viento",
+   "params": {
+    "duracion": 30.0,
+    "lufs": -24.0,
+    "estereo": true
+   },
+   "variantes": 1,
+   "respaldo": "amb_bosque"
+  },
+  {
+   "clave": "ropa_roce",
+   "categoria": "efectos",
+   "grupo": "Cuerpo y movimiento",
+   "bucle": false,
+   "descripcion": "Roce de la ropa y del correaje al moverte: tela, cinchas y hebillas.",
+   "receta": {
+    "familia": "tela",
+    "params": {
+     "tipo": "frufru",
+     "fibra": "lona",
+     "velocidad": 1.2
+    }
+   },
+   "params": {
+    "duracion": 0.8,
+    "lufs": -22.0
+   },
+   "variantes": 3,
+   "respaldo": "agacharse"
+  },
+  {
+   "clave": "cuerpo_tierra_hierba",
+   "categoria": "efectos",
+   "grupo": "Cuerpo y movimiento",
+   "bucle": false,
+   "descripcion": "Un soldado se tira cuerpo a tierra sobre hierba: un golpe blando y el roce de la hierba.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "tela",
+       "params": {
+        "tipo": "frufru",
+        "fibra": "lona",
+        "velocidad": 2.0
+       },
+       "dur": 0.35,
+       "g": 0.6
+      },
+      {
+       "t": 0.12,
+       "familia": "caida",
+       "params": {
+        "material": "carne",
+        "forma": "hueco",
+        "tamano": 0.5,
+        "masa": 70.0,
+        "superficie": "hierba",
+        "altura": 0.5
+       },
+       "dur": 0.6,
+       "g": 1.0
+      },
+      {
+       "t": 0.2,
+       "familia": "golpe",
+       "params": {
+        "material": "acero",
+        "forma": "placa",
+        "tamano": 0.05,
+        "impactor": "acero",
+        "fuerza": 0.3
+       },
+       "g": 0.3
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 0.9,
+    "lufs": -19.0
+   },
+   "variantes": 2,
+   "respaldo": "aterrizaje"
+  },
+  {
+   "clave": "cuerpo_tierra_nieve",
+   "categoria": "efectos",
+   "grupo": "Cuerpo y movimiento",
+   "bucle": false,
+   "descripcion": "Un soldado se tira cuerpo a tierra en la nieve: un golpe mullido que cruje.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "tela",
+       "params": {
+        "tipo": "frufru",
+        "fibra": "lona",
+        "velocidad": 2.0
+       },
+       "dur": 0.35,
+       "g": 0.6
+      },
+      {
+       "t": 0.12,
+       "familia": "caida",
+       "params": {
+        "material": "carne",
+        "forma": "hueco",
+        "tamano": 0.5,
+        "masa": 70.0,
+        "superficie": "arena",
+        "altura": 0.5
+       },
+       "dur": 0.6,
+       "g": 1.0
+      },
+      {
+       "t": 0.2,
+       "familia": "golpe",
+       "params": {
+        "material": "acero",
+        "forma": "placa",
+        "tamano": 0.05,
+        "impactor": "acero",
+        "fuerza": 0.3
+       },
+       "g": 0.3
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 0.9,
+    "lufs": -20.0
+   },
+   "variantes": 2,
+   "respaldo": "aterrizaje"
+  },
+  {
+   "clave": "cuerpo_tierra_barro",
+   "categoria": "efectos",
+   "grupo": "Cuerpo y movimiento",
+   "bucle": false,
+   "descripcion": "Un soldado se tira cuerpo a tierra en el barro: un chapoteo pesado y pegajoso.",
+   "receta": "cuerpo_cae_barro",
+   "params": {
+    "duracion": 0.9,
+    "lufs": -19.0
+   },
+   "variantes": 2,
+   "respaldo": "aterrizaje"
+  },
+  {
+   "clave": "cuerpo_tierra_piedra",
+   "categoria": "efectos",
+   "grupo": "Cuerpo y movimiento",
+   "bucle": false,
+   "descripcion": "Un soldado se tira cuerpo a tierra sobre piedra o grava: un golpe duro y el crujido de las piedrecitas.",
+   "receta": "cuerpo_cae_piedra",
+   "params": {
+    "duracion": 0.9,
+    "lufs": -19.0
+   },
+   "variantes": 2,
+   "respaldo": "aterrizaje"
+  },
+  {
+   "clave": "bipode",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Se despliega el bípode de la ametralladora: un chasquido metálico de las patas al abrirse y apoyarse.",
+   "receta": "bipode_desplegar",
+   "params": {
+    "duracion": 0.6,
+    "lufs": -20.0
+   },
+   "variantes": 2,
+   "respaldo": "cambio_arma"
+  },
+  {
+   "clave": "cargador_ultimas",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Un tintineo metálico agudo y suave del muelle del cargador: te quedan las últimas balas.",
+   "receta": "ping metálico agudo y suave del muelle de un cargador casi vacío",
+   "params": {
+    "duracion": 0.3,
+    "lufs": -26.0
+   },
+   "variantes": 2,
+   "respaldo": "garand_ping",
+   "opcional": true
+  },
+  {
+   "clave": "arma_caliente_siseo",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "El cañón de la ametralladora, al rojo de tanto disparar, sisea y chisporrotea: deja que se enfríe.",
+   "receta": "siseo de un cañón de ametralladora al rojo vivo, chisporroteo",
+   "params": {
+    "duracion": 2.0,
+    "lufs": -24.0
+   },
+   "variantes": 2,
+   "respaldo": "fuego",
    "opcional": true
   }
  ]

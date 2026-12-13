@@ -8,7 +8,7 @@ from juego.simulacion import datos, generador_misiones, modos
 from juego.simulacion.simulacion import Simulacion
 
 NACIONES = ("polonia_1939", "polonia_oeste", "polonia_este", "alemania_1939")
-GENERICAS_A_PROPOSITO = {"botiquin", "reparacion", "prismaticos", "cuchillo", "mina", "explosivo", "abastecimiento"}
+GENERICAS_A_PROPOSITO = {"botiquin", "reparacion", "prismaticos", "cuchillo", "mina", "mina_ap", "explosivo", "abastecimiento"}
 
 
 def test_las_naciones_polacas_existen_y_tienen_su_equipo():

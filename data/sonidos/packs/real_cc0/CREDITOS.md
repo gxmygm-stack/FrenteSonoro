@@ -42,69 +42,6 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
 - Cambios: recortado desde el segundo 1,33, 0,27 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (-0,20 dB, pico a -1,50 dBFS).
 
-## disparo_ametralladora_pesada.ogg
-
-- Clave: disparo_ametralladora_pesada (Ametralladora pesada de vehículo o nido: disparo grave; en ráfaga se repite despacio.)
-- Original: Air Defense Artillery Avenger Training .50cal (tH4YBTw8vk8).flac
-- Autor: qubodup
-- Página: https://freesound.org/people/qubodup/sounds/160355/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 2,27, 0,75 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+3,35 dB, pico a -1,50 dBFS).
-
-## disparo_ametralladora_pesada__2.ogg
-
-- Clave: disparo_ametralladora_pesada (Ametralladora pesada de vehículo o nido: disparo grave; en ráfaga se repite despacio.)
-- Original: Air Defense Artillery Avenger Training .50cal (tH4YBTw8vk8).flac
-- Autor: qubodup
-- Página: https://freesound.org/people/qubodup/sounds/160355/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 3,38, 0,75 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+3,67 dB, pico a -2,98 dBFS).
-
-## disparo_ametralladora_pesada__3.ogg
-
-- Clave: disparo_ametralladora_pesada (Ametralladora pesada de vehículo o nido: disparo grave; en ráfaga se repite despacio.)
-- Original: Air Defense Artillery Avenger Training .50cal (tH4YBTw8vk8).flac
-- Autor: qubodup
-- Página: https://freesound.org/people/qubodup/sounds/160355/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 4,45, 0,75 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+6,95 dB, pico a -1,50 dBFS).
-
-## disparo_avion.ogg
-
-- Clave: disparo_avion (Ametralladoras de ala de un avión: disparo agudo que en ráfaga suena como un tableteo rápido.)
-- Original: 50 Cal MG
-- Autor: qubodup
-- Página: https://freesound.org/people/qubodup/sounds/239138/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 1,73, 0,55 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-2,21 dB, pico a -2,42 dBFS).
-
-## disparo_avion__2.ogg
-
-- Clave: disparo_avion (Ametralladoras de ala de un avión: disparo agudo que en ráfaga suena como un tableteo rápido.)
-- Original: 50 Cal MG
-- Autor: qubodup
-- Página: https://freesound.org/people/qubodup/sounds/239138/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 0,45, 0,60 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-1,34 dB, pico a -1,50 dBFS).
-
-## disparo_avion__3.ogg
-
-- Clave: disparo_avion (Ametralladoras de ala de un avión: disparo agudo que en ráfaga suena como un tableteo rápido.)
-- Original: 50 Cal MG
-- Autor: qubodup
-- Página: https://freesound.org/people/qubodup/sounds/239138/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 3,22, 0,45 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-1,61 dB, pico a -1,67 dBFS).
-
-## disparo_pistola.ogg
-
-- Clave: disparo_pistola (Disparo de pistola: seco y agudo.)
-- Original: Pistol Shot
-- Autor: LeMudCrab
-- Página: https://freesound.org/people/LeMudCrab/sounds/163456/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: se usa entero (0,46 segundos); silencio inicial quitado y fundido de salida; volumen ajustado (+2,70 dB, pico a -1,50 dBFS).
-
 ## disparo_minigun.ogg
 
 - Clave: disparo_minigun (La ametralladora rotativa: un zumbido continuo como una sierra.)
@@ -229,48 +166,18 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: klangfabrik
 - Página: https://freesound.org/people/klangfabrik/sounds/249146/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 17,95, 0,51 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+12,01 dB, pico a -1,50 dBFS).
-- Nota: No hay grabación CC0 de la DShK; se usan ametralladoras pesadas del calibre 50 (12,7 milímetros, el mismo de la DShK); la tercera toma es una Browning M2 disparando en combate real.
-
-## disparo_dshk__2.ogg
-
-- Clave: disparo_dshk (La DShK: golpes muy graves y lentos de 12,7 milímetros.)
-- Original: 50 CAL Machine Gun.wav
-- Autor: klangfabrik
-- Página: https://freesound.org/people/klangfabrik/sounds/249146/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 8,72, 0,51 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+14,76 dB, pico a -1,50 dBFS).
-- Nota: No hay grabación CC0 de la DShK; se usan ametralladoras pesadas del calibre 50 (12,7 milímetros, el mismo de la DShK); la tercera toma es una Browning M2 disparando en combate real.
+- Cambios: recortado desde el segundo 17,91, 0,80 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+3,18 dB, pico a -1,50 dBFS).
+- Nota: No hay grabación CC0 de la DShK; se usa una ametralladora pesada del calibre 50 (12,7 milímetros, el mismo de la DShK): el último disparo de una ráfaga, con su cola.
 
 ## disparo_bren.ogg
 
 - Clave: disparo_bren (Disparo regular y preciso del Bren.)
-- Original: S20-23 distant sound of a Bren machine gun.wav
-- Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/675591/
+- Original: short burst from a light machine gun
+- Autor: barryshamir
+- Página: https://freesound.org/people/barryshamir/sounds/834247/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 0,15, 0,99 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+10,24 dB, pico a -2,33 dBFS).
-- Nota: Es una ametralladora Bren oída a cierta distancia, de una colección antigua de efectos de sonido.
-
-## disparo_bren__2.ogg
-
-- Clave: disparo_bren (Disparo regular y preciso del Bren.)
-- Original: S20-23 distant sound of a Bren machine gun.wav
-- Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/675591/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 5,93, 1,00 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+9,36 dB, pico a -2,23 dBFS).
-- Nota: Es una ametralladora Bren oída a cierta distancia, de una colección antigua de efectos de sonido.
-
-## disparo_bren__3.ogg
-
-- Clave: disparo_bren (Disparo regular y preciso del Bren.)
-- Original: S20-23 distant sound of a Bren machine gun.wav
-- Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/675591/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 18,36, 1,00 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+10,58 dB, pico a -1,74 dBFS).
-- Nota: Es una ametralladora Bren oída a cierta distancia, de una colección antigua de efectos de sonido.
+- Cambios: recortado desde el segundo 1,06, 1,00 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+25,90 dB, pico a -1,50 dBFS).
+- Nota: La única grabación CC0 de una Bren está tomada tan lejos que sus tiros se funden y no se puede sacar uno suelto; se usa una ametralladora ligera real grabada de cerca (con una Zoom H5; su autor no dice el modelo): el último disparo de una ráfaga corta, con su cola.
 
 ## disparo_dp28.ogg
 
@@ -279,58 +186,38 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: craigsmith
 - Página: https://freesound.org/people/craigsmith/sounds/675593/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 10,45, 0,92 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+4,16 dB, pico a -5,00 dBFS).
-- Nota: No hay grabación CC0 de la DP-28; se usan ráfagas de una ametralladora ligera de época, de cadencia parecida, de una colección antigua de efectos de sonido; su autor no dice el modelo.
-
-## disparo_dp28__2.ogg
-
-- Clave: disparo_dp28 (Ráfaga de la ametralladora ligera DP-28.)
-- Original: S19-02 Light machine gun from optical.wav
-- Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/675593/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 13,72, 0,89 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+3,95 dB, pico a -5,42 dBFS).
-- Nota: No hay grabación CC0 de la DP-28; se usan ráfagas de una ametralladora ligera de época, de cadencia parecida, de una colección antigua de efectos de sonido; su autor no dice el modelo.
-
-## disparo_dp28__3.ogg
-
-- Clave: disparo_dp28 (Ráfaga de la ametralladora ligera DP-28.)
-- Original: S19-02 Light machine gun from optical.wav
-- Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/675593/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 18,36, 0,86 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+6,90 dB, pico a -5,24 dBFS).
-- Nota: No hay grabación CC0 de la DP-28; se usan ráfagas de una ametralladora ligera de época, de cadencia parecida, de una colección antigua de efectos de sonido; su autor no dice el modelo.
+- Cambios: recortado desde el segundo 4,22, 0,92 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+9,78 dB, pico a -1,50 dBFS).
+- Nota: No hay grabación CC0 de la DP-28; se usa una ametralladora ligera de época, de cadencia parecida, de una colección antigua de efectos de sonido (el último disparo de una ráfaga, con su cola: en las demás los tiros se funden); su autor no dice el modelo.
 
 ## disparo_type99.ogg
 
 - Clave: disparo_type99 (Ráfaga lenta de la ametralladora ligera Tipo 99.)
-- Original: S19-02 Light machine gun from optical.wav
+- Original: R30-31-Old Machine Gun Without Ambience.wav
 - Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/675593/
+- Página: https://freesound.org/people/craigsmith/sounds/486052/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 21,62, 0,89 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+4,63 dB, pico a -4,68 dBFS).
-- Nota: No hay grabación CC0 de la Tipo 99; se usan ráfagas limpias de una ametralladora ligera de época, de una colección antigua de efectos de sonido; su autor no dice el modelo.
+- Cambios: recortado desde el segundo 2,58, 0,80 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+14,66 dB, pico a -1,50 dBFS).
+- Nota: No hay grabación CC0 de la Tipo 99; se usa una ametralladora de época sin ambiente, de una colección antigua de efectos de sonido (el último disparo de tres ráfagas, con su cola, distintos de los de la Tipo 92 y la Breda); su autor no dice el modelo. Antes era otra grabación en la que los tiros de cada ráfaga se funden y no se puede sacar uno suelto.
 
 ## disparo_type99__2.ogg
 
 - Clave: disparo_type99 (Ráfaga lenta de la ametralladora ligera Tipo 99.)
-- Original: S19-02 Light machine gun from optical.wav
+- Original: R30-31-Old Machine Gun Without Ambience.wav
 - Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/675593/
+- Página: https://freesound.org/people/craigsmith/sounds/486052/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 25,98, 0,89 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+4,60 dB, pico a -5,82 dBFS).
-- Nota: No hay grabación CC0 de la Tipo 99; se usan ráfagas limpias de una ametralladora ligera de época, de una colección antigua de efectos de sonido; su autor no dice el modelo.
+- Cambios: recortado desde el segundo 15,44, 0,80 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+15,22 dB, pico a -1,50 dBFS).
+- Nota: No hay grabación CC0 de la Tipo 99; se usa una ametralladora de época sin ambiente, de una colección antigua de efectos de sonido (el último disparo de tres ráfagas, con su cola, distintos de los de la Tipo 92 y la Breda); su autor no dice el modelo. Antes era otra grabación en la que los tiros de cada ráfaga se funden y no se puede sacar uno suelto.
 
 ## disparo_type99__3.ogg
 
 - Clave: disparo_type99 (Ráfaga lenta de la ametralladora ligera Tipo 99.)
-- Original: S19-02 Light machine gun from optical.wav
+- Original: R30-31-Old Machine Gun Without Ambience.wav
 - Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/675593/
+- Página: https://freesound.org/people/craigsmith/sounds/486052/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 30,70, 0,80 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+4,70 dB, pico a -5,46 dBFS).
-- Nota: No hay grabación CC0 de la Tipo 99; se usan ráfagas limpias de una ametralladora ligera de época, de una colección antigua de efectos de sonido; su autor no dice el modelo.
+- Cambios: recortado desde el segundo 11,05, 0,80 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+14,01 dB, pico a -1,50 dBFS).
+- Nota: No hay grabación CC0 de la Tipo 99; se usa una ametralladora de época sin ambiente, de una colección antigua de efectos de sonido (el último disparo de tres ráfagas, con su cola, distintos de los de la Tipo 92 y la Breda); su autor no dice el modelo. Antes era otra grabación en la que los tiros de cada ráfaga se funden y no se puede sacar uno suelto.
 
 ## disparo_type92.ogg
 
@@ -339,8 +226,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: craigsmith
 - Página: https://freesound.org/people/craigsmith/sounds/486052/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 1,45, 0,55 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+13,16 dB, pico a -2,96 dBFS).
-- Nota: No hay grabación CC0 de la Tipo 92; se usan ráfagas cortas de una ametralladora antigua de cadencia lenta, parecida a la suya, de una colección antigua de efectos de sonido.
+- Cambios: recortado desde el segundo 7,11, 0,80 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+14,09 dB, pico a -1,50 dBFS).
+- Nota: No hay grabación CC0 de la Tipo 92; se usa una ametralladora antigua de cadencia lenta, parecida a la suya, de una colección antigua de efectos de sonido (el último disparo de tres ráfagas, con su cola).
 
 ## disparo_type92__2.ogg
 
@@ -349,8 +236,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: craigsmith
 - Página: https://freesound.org/people/craigsmith/sounds/486052/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 12,25, 0,53 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+12,89 dB, pico a -2,64 dBFS).
-- Nota: No hay grabación CC0 de la Tipo 92; se usan ráfagas cortas de una ametralladora antigua de cadencia lenta, parecida a la suya, de una colección antigua de efectos de sonido.
+- Cambios: recortado desde el segundo 22,22, 0,62 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+14,16 dB, pico a -1,50 dBFS).
+- Nota: No hay grabación CC0 de la Tipo 92; se usa una ametralladora antigua de cadencia lenta, parecida a la suya, de una colección antigua de efectos de sonido (el último disparo de tres ráfagas, con su cola).
 
 ## disparo_type92__3.ogg
 
@@ -359,8 +246,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: craigsmith
 - Página: https://freesound.org/people/craigsmith/sounds/486052/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 16,95, 0,35 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+12,45 dB, pico a -4,01 dBFS).
-- Nota: No hay grabación CC0 de la Tipo 92; se usan ráfagas cortas de una ametralladora antigua de cadencia lenta, parecida a la suya, de una colección antigua de efectos de sonido.
+- Cambios: recortado desde el segundo 13,34, 0,80 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+14,87 dB, pico a -1,50 dBFS).
+- Nota: No hay grabación CC0 de la Tipo 92; se usa una ametralladora antigua de cadencia lenta, parecida a la suya, de una colección antigua de efectos de sonido (el último disparo de tres ráfagas, con su cola).
 
 ## disparo_breda.ogg
 
@@ -369,8 +256,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: craigsmith
 - Página: https://freesound.org/people/craigsmith/sounds/486052/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 3,78, 0,80 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+12,14 dB, pico a -3,48 dBFS).
-- Nota: No hay grabación CC0 de la Breda; se usan ráfagas de una ametralladora antigua de cadencia lenta, parecida a la suya, de una colección antigua de efectos de sonido.
+- Cambios: recortado desde el segundo 5,12, 0,80 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+13,99 dB, pico a -1,50 dBFS).
+- Nota: No hay grabación CC0 de la Breda; se usa una ametralladora antigua de cadencia lenta, parecida a la suya, de una colección antigua de efectos de sonido (el último disparo de dos ráfagas, con su cola, distintos de los de la Tipo 92).
 
 ## disparo_breda__2.ogg
 
@@ -379,8 +266,147 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: craigsmith
 - Página: https://freesound.org/people/craigsmith/sounds/486052/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 19,78, 0,64 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+12,13 dB, pico a -3,68 dBFS).
-- Nota: No hay grabación CC0 de la Breda; se usan ráfagas de una ametralladora antigua de cadencia lenta, parecida a la suya, de una colección antigua de efectos de sonido.
+- Cambios: recortado desde el segundo 18,35, 0,80 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+14,48 dB, pico a -1,50 dBFS).
+- Nota: No hay grabación CC0 de la Breda; se usa una ametralladora antigua de cadencia lenta, parecida a la suya, de una colección antigua de efectos de sonido (el último disparo de dos ráfagas, con su cola, distintos de los de la Tipo 92).
+
+## disparo_ametralladora_pesada.ogg
+
+- Clave: disparo_ametralladora_pesada (Ametralladora pesada de vehículo o nido: disparo grave; en ráfaga se repite despacio.)
+- Original: Air Defense Artillery Avenger Training .50cal (tH4YBTw8vk8).flac
+- Autor: qubodup
+- Página: https://freesound.org/people/qubodup/sounds/160355/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 2,27, 0,28 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+3,36 dB, pico a -1,50 dBFS).
+- Nota: Ametralladora del calibre 50 de un vehículo antiaéreo Avenger en unas prácticas: disparos sueltos, cortados antes del siguiente.
+
+## disparo_ametralladora_pesada__2.ogg
+
+- Clave: disparo_ametralladora_pesada (Ametralladora pesada de vehículo o nido: disparo grave; en ráfaga se repite despacio.)
+- Original: Air Defense Artillery Avenger Training .50cal (tH4YBTw8vk8).flac
+- Autor: qubodup
+- Página: https://freesound.org/people/qubodup/sounds/160355/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 3,84, 0,28 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+8,41 dB, pico a -2,41 dBFS).
+- Nota: Ametralladora del calibre 50 de un vehículo antiaéreo Avenger en unas prácticas: disparos sueltos, cortados antes del siguiente.
+
+## disparo_avion.ogg
+
+- Clave: disparo_avion (Ametralladoras de ala de un avión: disparo agudo que en ráfaga suena como un tableteo rápido.)
+- Original: 50 Cal MG
+- Autor: qubodup
+- Página: https://freesound.org/people/qubodup/sounds/239138/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 3,23, 0,48 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-1,66 dB, pico a -1,72 dBFS).
+- Nota: Es una ametralladora del calibre 50, el de las Browning M2 de las alas de muchos cazas de la época: el último disparo de una ráfaga, con su cola.
+
+## disparo_browning_50.ogg
+
+- Clave: disparo_browning_50 (La ametralladora pesada del calibre 50: golpes graves y lentos.)
+- Original: 50 Caliber MG.flac
+- Autor: qubodup
+- Página: https://freesound.org/people/qubodup/sounds/183656/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 28,07, 0,90 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-0,78 dB, pico a -1,50 dBFS).
+- Nota: Es una ametralladora del calibre 50 montada en un vehículo (vídeo del Gobierno de Estados Unidos): disparos sueltos o el último de una ráfaga, con su cola.
+
+## disparo_browning_50__2.ogg
+
+- Clave: disparo_browning_50 (La ametralladora pesada del calibre 50: golpes graves y lentos.)
+- Original: 50 Caliber MG.flac
+- Autor: qubodup
+- Página: https://freesound.org/people/qubodup/sounds/183656/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 32,67, 0,90 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-0,07 dB, pico a -1,50 dBFS).
+- Nota: Es una ametralladora del calibre 50 montada en un vehículo (vídeo del Gobierno de Estados Unidos): disparos sueltos o el último de una ráfaga, con su cola.
+
+## disparo_browning_50__3.ogg
+
+- Clave: disparo_browning_50 (La ametralladora pesada del calibre 50: golpes graves y lentos.)
+- Original: 50 Caliber MG.flac
+- Autor: qubodup
+- Página: https://freesound.org/people/qubodup/sounds/183656/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 30,42, 0,90 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-2,78 dB, pico a -2,42 dBFS).
+- Nota: Es una ametralladora del calibre 50 montada en un vehículo (vídeo del Gobierno de Estados Unidos): disparos sueltos o el último de una ráfaga, con su cola.
+
+## disparo_m60.ogg
+
+- Clave: disparo_m60 (Ráfaga de la M60: golpes graves y pausados.)
+- Original: Machine gun firing (blanks. In studio shoot).wav
+- Autor: Cymeon
+- Página: https://freesound.org/people/Cymeon/sounds/205901/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 28,53, 0,80 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+4,00 dB, pico a -1,50 dBFS).
+- Nota: No hay grabación CC0 de la M60 con disparos sueltos (la de una GPMG británica con alondras, que se usaba antes, solo trae ráfagas cuyos tiros se funden); se usa una ametralladora real disparando cartuchos de fogueo en un rodaje (el último disparo de tres ráfagas, con su cola); su autor no dice el modelo.
+
+## disparo_m60__2.ogg
+
+- Clave: disparo_m60 (Ráfaga de la M60: golpes graves y pausados.)
+- Original: Machine gun firing (blanks. In studio shoot).wav
+- Autor: Cymeon
+- Página: https://freesound.org/people/Cymeon/sounds/205901/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 9,31, 0,80 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+3,04 dB, pico a -1,50 dBFS).
+- Nota: No hay grabación CC0 de la M60 con disparos sueltos (la de una GPMG británica con alondras, que se usaba antes, solo trae ráfagas cuyos tiros se funden); se usa una ametralladora real disparando cartuchos de fogueo en un rodaje (el último disparo de tres ráfagas, con su cola); su autor no dice el modelo.
+
+## disparo_m60__3.ogg
+
+- Clave: disparo_m60 (Ráfaga de la M60: golpes graves y pausados.)
+- Original: Machine gun firing (blanks. In studio shoot).wav
+- Autor: Cymeon
+- Página: https://freesound.org/people/Cymeon/sounds/205901/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 5,14, 0,80 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+2,02 dB, pico a -1,50 dBFS).
+- Nota: No hay grabación CC0 de la M60 con disparos sueltos (la de una GPMG británica con alondras, que se usaba antes, solo trae ráfagas cuyos tiros se funden); se usa una ametralladora real disparando cartuchos de fogueo en un rodaje (el último disparo de tres ráfagas, con su cola); su autor no dice el modelo.
+
+## disparo_maxim.ogg
+
+- Clave: disparo_maxim (Ráfaga constante de la ametralladora Maxim.)
+- Original: A gun salute with blank cartridges from rifles, revolvers and machine guns from the early 20th century during a historical reenactment.
+- Autor: Walking.With.Microphones
+- Página: https://freesound.org/people/Walking.With.Microphones/sounds/802672/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 13,94, 0,80 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-0,82 dB, pico a -1,50 dBFS).
+- Nota: Son ametralladoras de principios del siglo XX, como la Maxim, disparando cartuchos de fogueo en una recreación histórica; su autor no dice el modelo exacto. Cada toma es un disparo con su cola.
+
+## disparo_maxim__2.ogg
+
+- Clave: disparo_maxim (Ráfaga constante de la ametralladora Maxim.)
+- Original: A gun salute with blank cartridges from rifles, revolvers and machine guns from the early 20th century during a historical reenactment.
+- Autor: Walking.With.Microphones
+- Página: https://freesound.org/people/Walking.With.Microphones/sounds/802672/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 32,95, 0,80 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-1,06 dB, pico a -1,50 dBFS).
+- Nota: Son ametralladoras de principios del siglo XX, como la Maxim, disparando cartuchos de fogueo en una recreación histórica; su autor no dice el modelo exacto. Cada toma es un disparo con su cola.
+
+## disparo_maxim__3.ogg
+
+- Clave: disparo_maxim (Ráfaga constante de la ametralladora Maxim.)
+- Original: A gun salute with blank cartridges from rifles, revolvers and machine guns from the early 20th century during a historical reenactment.
+- Autor: Walking.With.Microphones
+- Página: https://freesound.org/people/Walking.With.Microphones/sounds/802672/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 21,48, 0,80 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-0,90 dB, pico a -1,50 dBFS).
+- Nota: Son ametralladoras de principios del siglo XX, como la Maxim, disparando cartuchos de fogueo en una recreación histórica; su autor no dice el modelo exacto. Cada toma es un disparo con su cola.
+
+## disparo_ptrd.ogg
+
+- Clave: disparo_ptrd (El enorme estampido de un fusil antitanque de 14,5 o 20 milímetros.)
+- Original: Barrett M82A1 Sniper Shot from Wooden Platform Hanging from Metal Chains 6
+- Autor: qubodup
+- Página: https://freesound.org/people/qubodup/sounds/855597/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,00, 1,80 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+0,87 dB, pico a -1,50 dBFS).
+- Nota: Disparo real de un fusil Barrett M82A1 del calibre .50 en una competición de tiradores de la Guardia Nacional de Estados Unidos; no hay grabación libre de un fusil antitanque PTRD.
+
+## disparo_pistola.ogg
+
+- Clave: disparo_pistola (Disparo de pistola: seco y agudo.)
+- Original: Pistol Shot
+- Autor: LeMudCrab
+- Página: https://freesound.org/people/LeMudCrab/sounds/163456/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: se usa entero (0,46 segundos); silencio inicial quitado y fundido de salida; volumen ajustado (+2,70 dB, pico a -1,50 dBFS).
 
 ## canon_tanque.ogg
 
@@ -3267,28 +3293,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: areniporgen
 - Página: https://freesound.org/people/areniporgen/sounds/740896/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 0,00, 0,87 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+0,11 dB, pico a -1,97 dBFS).
-- Nota: No hay grabación CC0 real del PPSh-41 (la única que se llama así está hecha golpeando un recipiente); se usan ráfagas reales de un subfusil FN P90 grabado en exterior, de cadencia muy rápida como el PPSh (unos 900 disparos por minuto), que da el mismo zumbido continuo.
-
-## disparo_ppsh__2.ogg
-
-- Clave: disparo_ppsh (El zumbido continuo del PPSh-41.)
-- Original: FN P90 (Full Auto)
-- Autor: areniporgen
-- Página: https://freesound.org/people/areniporgen/sounds/740896/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 1,40, 0,90 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-0,21 dB, pico a -2,40 dBFS).
-- Nota: No hay grabación CC0 real del PPSh-41 (la única que se llama así está hecha golpeando un recipiente); se usan ráfagas reales de un subfusil FN P90 grabado en exterior, de cadencia muy rápida como el PPSh (unos 900 disparos por minuto), que da el mismo zumbido continuo.
-
-## disparo_ppsh__3.ogg
-
-- Clave: disparo_ppsh (El zumbido continuo del PPSh-41.)
-- Original: FN P90 (Full Auto)
-- Autor: areniporgen
-- Página: https://freesound.org/people/areniporgen/sounds/740896/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 2,15, 1,00 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-0,30 dB, pico a -2,24 dBFS).
-- Nota: No hay grabación CC0 real del PPSh-41 (la única que se llama así está hecha golpeando un recipiente); se usan ráfagas reales de un subfusil FN P90 grabado en exterior, de cadencia muy rápida como el PPSh (unos 900 disparos por minuto), que da el mismo zumbido continuo.
+- Cambios: recortado desde el segundo 2,97, 0,70 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+3,26 dB, pico a -1,50 dBFS).
+- Nota: No hay grabación CC0 real del PPSh-41 (la única que se llama así está hecha golpeando un recipiente); se usa un subfusil FN P90 grabado en exterior, de cadencia muy rápida como el PPSh (unos 900 disparos por minuto): el último disparo de su ráfaga, con su cola. El juego lo repite a la cadencia del arma.
 
 ## disparo_type100.ogg
 
@@ -3297,18 +3303,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: Franki-01234
 - Página: https://freesound.org/people/Franki-01234/sounds/201671/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 0,83, 0,60 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-2,17 dB, pico a -2,31 dBFS).
-- Nota: No hay grabación CC0 del subfusil japonés Tipo 100; se usa el más parecido: un subfusil MP5 de 9 milímetros, cartucho de pistola débil como el del Tipo 100, disparando cartuchos de fogueo en una calle durante un rodaje (tramos cortos de ráfaga, uno de ellos oído más lejos).
-
-## disparo_type100__2.ogg
-
-- Clave: disparo_type100 (Ráfaga del subfusil japonés Tipo 100, de cartucho débil.)
-- Original: MP5 submachine gun down the street.aif
-- Autor: Franki-01234
-- Página: https://freesound.org/people/Franki-01234/sounds/201671/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 1,25, 0,60 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-2,76 dB, pico a -2,95 dBFS).
-- Nota: No hay grabación CC0 del subfusil japonés Tipo 100; se usa el más parecido: un subfusil MP5 de 9 milímetros, cartucho de pistola débil como el del Tipo 100, disparando cartuchos de fogueo en una calle durante un rodaje (tramos cortos de ráfaga, uno de ellos oído más lejos).
+- Cambios: recortado desde el segundo 1,70, 0,72 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-0,52 dB, pico a -1,50 dBFS).
+- Nota: No hay grabación CC0 del subfusil japonés Tipo 100; se usa el más parecido: un subfusil MP5 de 9 milímetros, cartucho de pistola débil como el del Tipo 100, disparando cartuchos de fogueo en una calle durante un rodaje (el último disparo de la ráfaga, con su cola).
 
 ## disparo_mp40.ogg
 
@@ -3317,8 +3313,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: rakurka
 - Página: https://freesound.org/people/rakurka/sounds/187534/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 0,04, 0,95 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-0,91 dB, pico a -1,95 dBFS).
-- Nota: Tomas 1 y 2: un MP 40 alemán de verdad, grabado de cerca y de lejos. Toma 3: no hay más grabaciones CC0 del MP 40; es un subfusil MP5 del mismo calibre (9 milímetros) disparando fogueo en una calle.
+- Cambios: recortado desde el segundo 0,65, 0,40 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+0,32 dB, pico a -1,50 dBFS).
+- Nota: Un MP 40 alemán de verdad, grabado de cerca y de lejos: el último disparo de cada una de sus dos ráfagas, con su cola.
 
 ## disparo_mp40__2.ogg
 
@@ -3327,8 +3323,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: rakurka
 - Página: https://freesound.org/people/rakurka/sounds/187534/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 1,02, 0,95 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-0,21 dB, pico a -1,50 dBFS).
-- Nota: Tomas 1 y 2: un MP 40 alemán de verdad, grabado de cerca y de lejos. Toma 3: no hay más grabaciones CC0 del MP 40; es un subfusil MP5 del mismo calibre (9 milímetros) disparando fogueo en una calle.
+- Cambios: recortado desde el segundo 1,71, 0,31 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+0,11 dB, pico a -1,50 dBFS).
+- Nota: Un MP 40 alemán de verdad, grabado de cerca y de lejos: el último disparo de cada una de sus dos ráfagas, con su cola.
 
 ## disparo_arisaka.ogg
 
@@ -3337,8 +3333,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: craigsmith
 - Página: https://freesound.org/people/craigsmith/sounds/675660/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 0,03, 2,00 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+5,69 dB, pico a -1,50 dBFS).
-- Nota: Disparos de un fusil japonés de una colección antigua de efectos de sonido grabada en película (seguramente un Arisaka, aunque el título no dice el modelo), con el eco del campo y pájaros al fondo.
+- Cambios: recortado desde el segundo 0,03, 1,30 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+5,69 dB, pico a -1,50 dBFS).
+- Nota: Disparos de un fusil japonés de una colección antigua de efectos de sonido grabada en película (seguramente un Arisaka, aunque el título no dice el modelo), con el eco del campo y pájaros al fondo; un disparo por toma.
 
 ## disparo_arisaka__2.ogg
 
@@ -3347,8 +3343,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: craigsmith
 - Página: https://freesound.org/people/craigsmith/sounds/675660/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 5,35, 2,00 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+6,18 dB, pico a -1,50 dBFS).
-- Nota: Disparos de un fusil japonés de una colección antigua de efectos de sonido grabada en película (seguramente un Arisaka, aunque el título no dice el modelo), con el eco del campo y pájaros al fondo.
+- Cambios: recortado desde el segundo 1,46, 2,00 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+10,34 dB, pico a -1,50 dBFS).
+- Nota: Disparos de un fusil japonés de una colección antigua de efectos de sonido grabada en película (seguramente un Arisaka, aunque el título no dice el modelo), con el eco del campo y pájaros al fondo; un disparo por toma.
 
 ## disparo_arisaka__3.ogg
 
@@ -3357,8 +3353,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: craigsmith
 - Página: https://freesound.org/people/craigsmith/sounds/675660/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 10,45, 2,10 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+5,30 dB, pico a -1,50 dBFS).
-- Nota: Disparos de un fusil japonés de una colección antigua de efectos de sonido grabada en película (seguramente un Arisaka, aunque el título no dice el modelo), con el eco del campo y pájaros al fondo.
+- Cambios: recortado desde el segundo 6,27, 0,95 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+11,97 dB, pico a -1,50 dBFS).
+- Nota: Disparos de un fusil japonés de una colección antigua de efectos de sonido grabada en película (seguramente un Arisaka, aunque el título no dice el modelo), con el eco del campo y pájaros al fondo; un disparo por toma.
 
 ## disparo_carcano.ogg
 
@@ -3396,18 +3392,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: Franki-01234
 - Página: https://freesound.org/people/Franki-01234/sounds/201672/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 1,66, 0,61 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+3,34 dB, pico a -1,50 dBFS).
-- Nota: No hay grabación CC0 del Sten; se usa el más parecido: un subfusil MP5, también del calibre 9 milímetros, disparando cartuchos de fogueo en una calle durante un rodaje (dos grabaciones, una más cerca y otra más lejos).
-
-## disparo_sten__2.ogg
-
-- Clave: disparo_sten (Traqueteo seco y metálico del Sten.)
-- Original: MP5 submachine gun down the block.aif
-- Autor: Franki-01234
-- Página: https://freesound.org/people/Franki-01234/sounds/201672/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 0,22, 0,59 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+0,31 dB, pico a -4,04 dBFS).
-- Nota: No hay grabación CC0 del Sten; se usa el más parecido: un subfusil MP5, también del calibre 9 milímetros, disparando cartuchos de fogueo en una calle durante un rodaje (dos grabaciones, una más cerca y otra más lejos).
+- Cambios: recortado desde el segundo 1,65, 0,64 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+3,34 dB, pico a -1,50 dBFS).
+- Nota: No hay grabación CC0 del Sten; se usa el más parecido: un subfusil MP5, también del calibre 9 milímetros, disparando cartuchos de fogueo en una calle durante un rodaje (el último disparo de la ráfaga, con su cola).
 
 ## disparo_lee_enfield.ogg
 
@@ -3426,28 +3412,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: Franki-01234
 - Página: https://freesound.org/people/Franki-01234/sounds/201669/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 0,32, 0,72 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+2,00 dB, pico a -3,01 dBFS).
-- Nota: No hay grabación CC0 del StG 44; se usa la más parecida: un fusil de asalto AK-47, de cadencia parecida (unos 600 disparos por minuto), disparando cartuchos de fogueo en una calle durante un rodaje (tres tramos de la ráfaga).
-
-## disparo_stg44__2.ogg
-
-- Clave: disparo_stg44 (Ráfaga del fusil de asalto StG 44.)
-- Original: AK47 down the block.aif
-- Autor: Franki-01234
-- Página: https://freesound.org/people/Franki-01234/sounds/201669/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 1,05, 0,75 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+2,19 dB, pico a -2,85 dBFS).
-- Nota: No hay grabación CC0 del StG 44; se usa la más parecida: un fusil de asalto AK-47, de cadencia parecida (unos 600 disparos por minuto), disparando cartuchos de fogueo en una calle durante un rodaje (tres tramos de la ráfaga).
-
-## disparo_stg44__3.ogg
-
-- Clave: disparo_stg44 (Ráfaga del fusil de asalto StG 44.)
-- Original: AK47 down the block.aif
-- Autor: Franki-01234
-- Página: https://freesound.org/people/Franki-01234/sounds/201669/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 2,15, 0,90 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+3,83 dB, pico a -1,50 dBFS).
-- Nota: No hay grabación CC0 del StG 44; se usa la más parecida: un fusil de asalto AK-47, de cadencia parecida (unos 600 disparos por minuto), disparando cartuchos de fogueo en una calle durante un rodaje (tres tramos de la ráfaga).
+- Cambios: recortado desde el segundo 2,15, 1,00 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+3,83 dB, pico a -1,50 dBFS).
+- Nota: No hay grabación CC0 del StG 44; se usa la más parecida: un fusil de asalto AK-47, de cadencia parecida (unos 600 disparos por minuto), disparando cartuchos de fogueo en una calle durante un rodaje (el último disparo de la ráfaga, con su eco en la calle).
 
 ## disparo_rpd.ogg
 
@@ -3456,28 +3422,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: MultiMax2121
 - Página: https://freesound.org/people/MultiMax2121/sounds/156897/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 1,35, 0,51 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+8,15 dB, pico a -1,50 dBFS).
-- Nota: Es una ametralladora ligera RPD de verdad.
-
-## disparo_rpd__2.ogg
-
-- Clave: disparo_rpd (Ráfaga de la RPD.)
-- Original: RPD gun shots.mp3
-- Autor: MultiMax2121
-- Página: https://freesound.org/people/MultiMax2121/sounds/156897/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 14,56, 0,51 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+8,23 dB, pico a -1,50 dBFS).
-- Nota: Es una ametralladora ligera RPD de verdad.
-
-## disparo_rpd__3.ogg
-
-- Clave: disparo_rpd (Ráfaga de la RPD.)
-- Original: RPD gun shots.mp3
-- Autor: MultiMax2121
-- Página: https://freesound.org/people/MultiMax2121/sounds/156897/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 6,70, 0,60 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+6,80 dB, pico a -3,33 dBFS).
-- Nota: Es una ametralladora ligera RPD de verdad.
+- Cambios: recortado desde el segundo 18,94, 0,80 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+20,36 dB, pico a -1,50 dBFS).
+- Nota: Es una ametralladora ligera RPD de verdad (el último disparo de una de sus ráfagas, con su cola; en las demás el disparo siguiente llega antes de que se apague).
 
 ## disparo_revolver.ogg
 
@@ -3535,7 +3481,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: craigsmith
 - Página: https://freesound.org/people/craigsmith/sounds/675603/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 5,44, 0,51 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+3,72 dB, pico a -1,50 dBFS).
+- Cambios: recortado desde el segundo 3,08, 0,53 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+3,63 dB, pico a -1,50 dBFS).
+- Nota: Un subfusil Thompson de una colección antigua de efectos de sonido grabada en película: el último disparo de dos de sus ráfagas, con su cola.
 
 ## disparo_thompson__2.ogg
 
@@ -3544,16 +3491,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: craigsmith
 - Página: https://freesound.org/people/craigsmith/sounds/675603/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 3,09, 0,51 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+3,62 dB, pico a -1,50 dBFS).
-
-## disparo_thompson__3.ogg
-
-- Clave: disparo_thompson (Ráfaga grave y contundente del Thompson del calibre 45.)
-- Original: S31-16 Tommy gun busts; machine gun.wav
-- Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/675603/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 1,09, 0,36 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+1,89 dB, pico a -1,50 dBFS).
+- Cambios: recortado desde el segundo 5,63, 0,34 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+9,56 dB, pico a -1,50 dBFS).
+- Nota: Un subfusil Thompson de una colección antigua de efectos de sonido grabada en película: el último disparo de dos de sus ráfagas, con su cola.
 
 ## disparo_m3.ogg
 
@@ -3562,7 +3501,7 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: BlacklightKabuki
 - Página: https://freesound.org/people/BlacklightKabuki/sounds/368805/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 0,06, 0,84 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-3,47 dB, pico a -1,50 dBFS).
+- Cambios: recortado desde el segundo 0,99, 1,00 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-1,84 dB, pico a -1,50 dBFS).
 - Nota: No hay grabación CC0 del subfusil M3; se usa la más parecida: disparos reales de munición del calibre 45, el mismo grosor de bala, con un arma corta.
 
 ## disparo_m3__2.ogg
@@ -3572,7 +3511,7 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: BlacklightKabuki
 - Página: https://freesound.org/people/BlacklightKabuki/sounds/368805/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 0,93, 1,00 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-5,43 dB, pico a -2,42 dBFS).
+- Cambios: recortado desde el segundo 0,05, 0,85 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-3,47 dB, pico a -1,50 dBFS).
 - Nota: No hay grabación CC0 del subfusil M3; se usa la más parecida: disparos reales de munición del calibre 45, el mismo grosor de bala, con un arma corta.
 
 ## disparo_bar.ogg
@@ -3582,8 +3521,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: Christian.Combrinck
 - Página: https://freesound.org/people/Christian.Combrinck/sounds/764954/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: las mismas tomas que disparo_m14, un 5 % más graves, 0,90 segundos con fundido de salida.
-- Nota: 1.4.5: sustituye a la grabación antigua de película (craigsmith, «R12-04-Browning Machine Gun»), que en el juego sonaba como una voz que dice «five». Es un fusil del calibre .308, muy cercano al .30-06 del BAR.
+- Cambios: recortado desde el segundo 8,69, 0,66 segundos de duración; silencio inicial quitado y fundido de salida; un 5 % más lento y más grave; volumen ajustado (-1,29 dB, pico a -1,50 dBFS).
+- Nota: 1.4.5: sustituye a la grabación antigua de película (craigsmith, «R12-04-Browning Machine Gun»), que en el juego sonaba como una voz que dice «five». Es un fusil del calibre .308, muy cercano al .30-06 del BAR (las mismas tomas que el M14, un 5 % más graves). 1.4.8: un solo disparo por toma; antes alguna traía dos.
 
 ## disparo_bar__2.ogg
 
@@ -3592,18 +3531,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: Christian.Combrinck
 - Página: https://freesound.org/people/Christian.Combrinck/sounds/764954/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: las mismas tomas que disparo_m14__2, un 5 % más graves, 0,90 segundos con fundido de salida.
-- Nota: 1.4.5: sustituye a la grabación antigua de película (craigsmith, «R12-04-Browning Machine Gun»), que en el juego sonaba como una voz que dice «five». Es un fusil del calibre .308, muy cercano al .30-06 del BAR.
-
-## disparo_bar__3.ogg
-
-- Clave: disparo_bar (Disparo pesado del fusil automático BAR.)
-- Original: 308. calliber gun shots
-- Autor: Christian.Combrinck
-- Página: https://freesound.org/people/Christian.Combrinck/sounds/764954/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: las mismas tomas que disparo_m14__3, un 5 % más graves, 0,90 segundos con fundido de salida.
-- Nota: 1.4.5: sustituye a la grabación antigua de película (craigsmith, «R12-04-Browning Machine Gun»), que en el juego sonaba como una voz que dice «five». Es un fusil del calibre .308, muy cercano al .30-06 del BAR.
+- Cambios: recortado desde el segundo 12,18, 0,76 segundos de duración; silencio inicial quitado y fundido de salida; un 5 % más lento y más grave; volumen ajustado (-3,90 dB, pico a -2,42 dBFS).
+- Nota: 1.4.5: sustituye a la grabación antigua de película (craigsmith, «R12-04-Browning Machine Gun»), que en el juego sonaba como una voz que dice «five». Es un fusil del calibre .308, muy cercano al .30-06 del BAR (las mismas tomas que el M14, un 5 % más graves). 1.4.8: un solo disparo por toma; antes alguna traía dos.
 
 ## disparo_colt.ogg
 
@@ -3649,36 +3578,6 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Página: https://freesound.org/people/craigsmith/sounds/675581/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
 - Cambios: recortado desde el segundo 0,03, 2,40 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+1,22 dB, pico a -1,50 dBFS).
-
-## disparo_browning_50.ogg
-
-- Clave: disparo_browning_50 (La ametralladora pesada del calibre 50: golpes graves y lentos.)
-- Original: 50 Caliber MG.flac
-- Autor: qubodup
-- Página: https://freesound.org/people/qubodup/sounds/183656/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 3,08, 0,80 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-0,90 dB, pico a -1,50 dBFS).
-- Nota: Es una ametralladora del calibre 50 montada en un vehículo (vídeo del Gobierno de Estados Unidos).
-
-## disparo_browning_50__2.ogg
-
-- Clave: disparo_browning_50 (La ametralladora pesada del calibre 50: golpes graves y lentos.)
-- Original: 50 Caliber MG.flac
-- Autor: qubodup
-- Página: https://freesound.org/people/qubodup/sounds/183656/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 8,29, 0,90 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-0,85 dB, pico a -1,50 dBFS).
-- Nota: Es una ametralladora del calibre 50 montada en un vehículo (vídeo del Gobierno de Estados Unidos).
-
-## disparo_browning_50__3.ogg
-
-- Clave: disparo_browning_50 (La ametralladora pesada del calibre 50: golpes graves y lentos.)
-- Original: 50 Caliber MG.flac
-- Autor: qubodup
-- Página: https://freesound.org/people/qubodup/sounds/183656/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 11,50, 0,90 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-0,94 dB, pico a -1,50 dBFS).
-- Nota: Es una ametralladora del calibre 50 montada en un vehículo (vídeo del Gobierno de Estados Unidos).
 
 ## recarga_revolver.ogg
 
@@ -3740,36 +3639,6 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Cambios: recortado desde el segundo 21,54, 0,51 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+7,65 dB, pico a -1,50 dBFS).
 - Nota: No hay grabación CC0 de la Vickers; se usa la más parecida: ametralladoras de principios del siglo XX disparando cartuchos de fogueo en una recreación histórica. La Vickers es una versión británica de la Maxim.
 
-## disparo_maxim.ogg
-
-- Clave: disparo_maxim (Ráfaga constante de la ametralladora Maxim.)
-- Original: A gun salute with blank cartridges from rifles, revolvers and machine guns from the early 20th century during a historical reenactment.
-- Autor: Walking.With.Microphones
-- Página: https://freesound.org/people/Walking.With.Microphones/sounds/802672/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 8,45, 0,51 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-0,62 dB, pico a -1,50 dBFS).
-- Nota: Son ametralladoras de principios del siglo XX, como la Maxim, disparando cartuchos de fogueo en una recreación histórica; su autor no dice el modelo exacto.
-
-## disparo_maxim__2.ogg
-
-- Clave: disparo_maxim (Ráfaga constante de la ametralladora Maxim.)
-- Original: A gun salute with blank cartridges from rifles, revolvers and machine guns from the early 20th century during a historical reenactment.
-- Autor: Walking.With.Microphones
-- Página: https://freesound.org/people/Walking.With.Microphones/sounds/802672/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 33,03, 0,51 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+7,94 dB, pico a -1,50 dBFS).
-- Nota: Son ametralladoras de principios del siglo XX, como la Maxim, disparando cartuchos de fogueo en una recreación histórica; su autor no dice el modelo exacto.
-
-## disparo_maxim__3.ogg
-
-- Clave: disparo_maxim (Ráfaga constante de la ametralladora Maxim.)
-- Original: A gun salute with blank cartridges from rifles, revolvers and machine guns from the early 20th century during a historical reenactment.
-- Autor: Walking.With.Microphones
-- Página: https://freesound.org/people/Walking.With.Microphones/sounds/802672/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 31,59, 0,24 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+9,98 dB, pico a -1,50 dBFS).
-- Nota: Son ametralladoras de principios del siglo XX, como la Maxim, disparando cartuchos de fogueo en una recreación histórica; su autor no dice el modelo exacto.
-
 ## disparo_mosin.ogg
 
 - Clave: disparo_mosin (Estampido largo y duro del Mosin-Nagant.)
@@ -3829,26 +3698,6 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
 - Cambios: recortado desde el segundo 13,87, 0,58 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+10,03 dB, pico a -2,23 dBFS).
 - Nota: No hay grabación CC0 del SVT-40 ni del Gewehr 43; se usan chasquidos de fusil de una colección antigua de efectos de sonido.
-
-## disparo_ptrd.ogg
-
-- Clave: disparo_ptrd (El enorme estampido de un fusil antitanque de 14,5 o 20 milímetros.)
-- Original: Lahti L-39 panssarintorjuntakivaari Norsupyssy
-- Autor: ertzsi
-- Página: https://freesound.org/people/ertzsi/sounds/843412/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 3,72, 1,20 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+1,02 dB, pico a -1,50 dBFS).
-- Nota: Es el fusil antitanque finlandés Lahti L-39, de 20 milímetros, de la misma época y la misma clase que el PTRD soviético.
-
-## disparo_ptrd__2.ogg
-
-- Clave: disparo_ptrd (El enorme estampido de un fusil antitanque de 14,5 o 20 milímetros.)
-- Original: Lahti L-39 panssarintorjuntakivaari Norsupyssy
-- Autor: ertzsi
-- Página: https://freesound.org/people/ertzsi/sounds/843412/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 6,27, 1,45 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+2,31 dB, pico a -1,50 dBFS).
-- Nota: Es el fusil antitanque finlandés Lahti L-39, de 20 milímetros, de la misma época y la misma clase que el PTRD soviético.
 
 ## disparo_mg42.ogg
 
@@ -3940,16 +3789,6 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Cambios: recortado desde el segundo 1,20, 0,28 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+15,33 dB, pico a -1,50 dBFS).
 - Nota: No hay grabación CC0 de la Browning M1919; se usa la más parecida: una ametralladora de una colección antigua de efectos de sonido, oída como la oye el soldado al que disparan.
 
-## disparo_browning__3.ogg
-
-- Clave: disparo_browning (Ráfaga de la Browning M1919, de ritmo medio.)
-- Original: R12-05-Machine Guns.wav
-- Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/486043/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 3,86, 0,24 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+15,38 dB, pico a -3,31 dBFS).
-- Nota: No hay grabación CC0 de la Browning M1919; se usa la más parecida: una ametralladora de una colección antigua de efectos de sonido, oída como la oye el soldado al que disparan.
-
 ## recarga_cerrojo.ogg
 
 - Clave: recarga_cerrojo (Recarga con peine: el cerrojo se abre, las balas bajan del peine y el cerrojo se cierra.)
@@ -3996,8 +3835,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: qubodup
 - Página: https://freesound.org/people/qubodup/sounds/187677/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 1,74, 1,20 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-1,33 dB, pico a -1,50 dBFS).
-- Nota: Soldados estadounidenses disparando el fusil M16 en unas prácticas (vídeo del Gobierno de Estados Unidos).
+- Cambios: recortado desde el segundo 3,21, 1,18 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-2,43 dB, pico a -1,50 dBFS).
+- Nota: Soldados estadounidenses disparando el fusil M16 en unas prácticas (vídeo del Gobierno de Estados Unidos): disparos sueltos o el último de una ráfaga, con su cola.
 
 ## disparo_m16__2.ogg
 
@@ -4006,8 +3845,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: qubodup
 - Página: https://freesound.org/people/qubodup/sounds/187677/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 3,22, 1,19 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-2,43 dB, pico a -1,50 dBFS).
-- Nota: Soldados estadounidenses disparando el fusil M16 en unas prácticas (vídeo del Gobierno de Estados Unidos).
+- Cambios: recortado desde el segundo 6,64, 1,20 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-1,30 dB, pico a -1,50 dBFS).
+- Nota: Soldados estadounidenses disparando el fusil M16 en unas prácticas (vídeo del Gobierno de Estados Unidos): disparos sueltos o el último de una ráfaga, con su cola.
 
 ## disparo_m16__3.ogg
 
@@ -4016,8 +3855,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: qubodup
 - Página: https://freesound.org/people/qubodup/sounds/187677/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 6,50, 1,19 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-2,88 dB, pico a -2,42 dBFS).
-- Nota: Soldados estadounidenses disparando el fusil M16 en unas prácticas (vídeo del Gobierno de Estados Unidos).
+- Cambios: recortado desde el segundo 1,79, 1,20 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-1,00 dB, pico a -1,50 dBFS).
+- Nota: Soldados estadounidenses disparando el fusil M16 en unas prácticas (vídeo del Gobierno de Estados Unidos): disparos sueltos o el último de una ráfaga, con su cola.
 
 ## recarga_m16.ogg
 
@@ -4036,7 +3875,7 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: Christian.Combrinck
 - Página: https://freesound.org/people/Christian.Combrinck/sounds/764954/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 2,33, 1,51 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (-5,51 dB, pico a -3,33 dBFS).
+- Cambios: recortado desde el segundo 8,69, 0,63 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (-1,29 dB, pico a -1,50 dBFS).
 - Nota: Es un fusil del calibre .308 (7,62 milímetros OTAN), el mismo cartucho del M14.
 
 ## disparo_m14__2.ogg
@@ -4046,48 +3885,8 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Autor: Christian.Combrinck
 - Página: https://freesound.org/people/Christian.Combrinck/sounds/764954/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 8,69, 1,51 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (-0,15 dB, pico a -1,50 dBFS).
+- Cambios: recortado desde el segundo 12,18, 0,72 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (-4,07 dB, pico a -2,42 dBFS).
 - Nota: Es un fusil del calibre .308 (7,62 milímetros OTAN), el mismo cartucho del M14.
-
-## disparo_m14__3.ogg
-
-- Clave: disparo_m14 (Disparo del M14: estampido potente del 7,62.)
-- Original: 308. calliber gun shots
-- Autor: Christian.Combrinck
-- Página: https://freesound.org/people/Christian.Combrinck/sounds/764954/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 14,33, 1,06 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+1,39 dB, pico a -1,50 dBFS).
-- Nota: Es un fusil del calibre .308 (7,62 milímetros OTAN), el mismo cartucho del M14.
-
-## disparo_m60.ogg
-
-- Clave: disparo_m60 (Ráfaga de la M60: golpes graves y pausados.)
-- Original: Lark with MG.aif
-- Autor: surrey_film
-- Página: https://freesound.org/people/surrey_film/sounds/86346/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 4,97, 0,46 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+1,93 dB, pico a -1,50 dBFS).
-- Nota: No hay grabación CC0 de la M60; se usa la más parecida: una ametralladora GPMG británica del mismo calibre (7,62 milímetros OTAN) disparando cartuchos de fogueo en unas maniobras; al fondo cantan alondras.
-
-## disparo_m60__2.ogg
-
-- Clave: disparo_m60 (Ráfaga de la M60: golpes graves y pausados.)
-- Original: Lark with MG.aif
-- Autor: surrey_film
-- Página: https://freesound.org/people/surrey_film/sounds/86346/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 13,95, 0,44 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+7,79 dB, pico a -1,50 dBFS).
-- Nota: No hay grabación CC0 de la M60; se usa la más parecida: una ametralladora GPMG británica del mismo calibre (7,62 milímetros OTAN) disparando cartuchos de fogueo en unas maniobras; al fondo cantan alondras.
-
-## disparo_m60__3.ogg
-
-- Clave: disparo_m60 (Ráfaga de la M60: golpes graves y pausados.)
-- Original: Lark with MG.aif
-- Autor: surrey_film
-- Página: https://freesound.org/people/surrey_film/sounds/86346/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 8,40, 0,46 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+11,99 dB, pico a -1,50 dBFS).
-- Nota: No hay grabación CC0 de la M60; se usa la más parecida: una ametralladora GPMG británica del mismo calibre (7,62 milímetros OTAN) disparando cartuchos de fogueo en unas maniobras; al fondo cantan alondras.
 
 ## disparo_ak47.ogg
 
@@ -5214,3 +5013,849 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
 - Cambios: recortado desde el segundo 0,00, 4,50 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+1,13 dB, pico a -8,29 dBFS).
 - Nota: Una campana eléctrica real de alarma de incendios que suena sin parar y se apaga; en los aeródromos de la RAF de 1940 una campana parecida llamaba a los pilotos a despegar.
+
+## bala_crack.ogg
+
+- Clave: bala_crack (Chasquido seco de una bala de fusil que pasa a menos de un metro, más rápida que el sonido: un latigazo agudo, sin silbido. Te están apuntando bien.)
+- Original: Whipcrack In Forest Near Construction Site
+- Autor: modusmogulus
+- Página: https://freesound.org/people/modusmogulus/sounds/794514/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,00, 0,70 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-2,29 dB, pico a -2,42 dBFS).
+- Nota: No hay en CC0 grabaciones limpias del chasquido de una bala supersónica oída desde cerca. El chasquido de un látigo es físicamente lo mismo (la punta rompe la barrera del sonido): la primera y la tercera toma son latigazos reales (uno en un bosque, con su eco; otro de un látigo de cadena, cortado antes del tintineo de los eslabones). La segunda es una bala real que pasa, sacada de un vídeo de un campo de tiro.
+
+## bala_crack__2.ogg
+
+- Clave: bala_crack (Chasquido seco de una bala de fusil que pasa a menos de un metro, más rápida que el sonido: un latigazo agudo, sin silbido. Te están apuntando bien.)
+- Original: Real Bullet Flyby Sound
+- Autor: qubodup
+- Página: https://freesound.org/people/qubodup/sounds/855248/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: se usa entero (0,08 segundos); silencio inicial quitado y fundido de salida; volumen ajustado (-0,37 dB, pico a -1,50 dBFS).
+- Nota: No hay en CC0 grabaciones limpias del chasquido de una bala supersónica oída desde cerca. El chasquido de un látigo es físicamente lo mismo (la punta rompe la barrera del sonido): la primera y la tercera toma son latigazos reales (uno en un bosque, con su eco; otro de un látigo de cadena, cortado antes del tintineo de los eslabones). La segunda es una bala real que pasa, sacada de un vídeo de un campo de tiro.
+
+## bala_crack__3.ogg
+
+- Clave: bala_crack (Chasquido seco de una bala de fusil que pasa a menos de un metro, más rápida que el sonido: un latigazo agudo, sin silbido. Te están apuntando bien.)
+- Original: Real Steel Chain-whip  (Multiple cracks)
+- Autor: modusmogulus
+- Página: https://freesound.org/people/modusmogulus/sounds/791469/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,90, 0,09 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-7,26 dB, pico a -5,26 dBFS).
+- Nota: No hay en CC0 grabaciones limpias del chasquido de una bala supersónica oída desde cerca. El chasquido de un látigo es físicamente lo mismo (la punta rompe la barrera del sonido): la primera y la tercera toma son latigazos reales (uno en un bosque, con su eco; otro de un látigo de cadena, cortado antes del tintineo de los eslabones). La segunda es una bala real que pasa, sacada de un vídeo de un campo de tiro.
+
+## bala_silbido.ogg
+
+- Clave: bala_silbido (Zumbido de una bala lenta, de pistola o de subfusil, que pasa cerca: un silbido corto que baja de tono.)
+- Original: Fly-by whiz SFX (subsonic)
+- Autor: modusmogulus
+- Página: https://freesound.org/people/modusmogulus/sounds/789222/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,00, 0,59 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-0,25 dB, pico a -1,50 dBFS).
+- Nota: La primera toma es el zumbido real de un látigo que pasa junto al micrófono sin restallar, como una bala lenta; las otras dos son pasadas de bala ya editadas por su autor (efecto de bala que vuela).
+
+## bala_silbido__2.ogg
+
+- Clave: bala_silbido (Zumbido de una bala lenta, de pistola o de subfusil, que pasa cerca: un silbido corto que baja de tono.)
+- Original: Bullet Fly By
+- Autor: GO_s0unds123
+- Página: https://freesound.org/people/GO_s0unds123/sounds/730351/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 1,30, 0,67 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+9,88 dB, pico a -1,50 dBFS).
+- Nota: La primera toma es el zumbido real de un látigo que pasa junto al micrófono sin restallar, como una bala lenta; las otras dos son pasadas de bala ya editadas por su autor (efecto de bala que vuela).
+
+## bala_silbido__3.ogg
+
+- Clave: bala_silbido (Zumbido de una bala lenta, de pistola o de subfusil, que pasa cerca: un silbido corto que baja de tono.)
+- Original: Bullet Fly By
+- Autor: GO_s0unds123
+- Página: https://freesound.org/people/GO_s0unds123/sounds/730351/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 5,10, 0,38 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-2,39 dB, pico a -1,50 dBFS).
+- Nota: La primera toma es el zumbido real de un látigo que pasa junto al micrófono sin restallar, como una bala lenta; las otras dos son pasadas de bala ya editadas por su autor (efecto de bala que vuela).
+
+## rebote_blindaje.ogg
+
+- Clave: rebote_blindaje (Un proyectil rebota en el blindaje de un carro sin perforarlo: un golpe metálico fuerte que resuena como una campana.)
+- Original: Anvil - Lokomo 125 kg - Hammer on 6mm steel 1 time short
+- Autor: ldezem
+- Página: https://freesound.org/people/ldezem/sounds/386130/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: se usa entero (0,75 segundos); pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-0,17 dB, pico a -1,50 dBFS).
+- Nota: No existe en CC0 el rebote de un proyectil en un carro. Son golpes reales sobre acero grueso: un martillo sobre una chapa de 6 mm encima de un yunque de 125 kilos, y dos golpes en la puerta metálica de un ascensor, que resuena como un casco de acero.
+
+## rebote_blindaje__2.ogg
+
+- Clave: rebote_blindaje (Un proyectil rebota en el blindaje de un carro sin perforarlo: un golpe metálico fuerte que resuena como una campana.)
+- Original: Big stereo metal hit
+- Autor: LPA134
+- Página: https://freesound.org/people/LPA134/sounds/329515/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,30, 2,00 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+7,49 dB, pico a -1,50 dBFS).
+- Nota: No existe en CC0 el rebote de un proyectil en un carro. Son golpes reales sobre acero grueso: un martillo sobre una chapa de 6 mm encima de un yunque de 125 kilos, y dos golpes en la puerta metálica de un ascensor, que resuena como un casco de acero.
+
+## penetracion_blindaje.ogg
+
+- Clave: penetracion_blindaje (Un proyectil perfora el blindaje: un crujido metálico violento, con trozos de acero que saltan por dentro.)
+- Original: Debris Falling on Tank 1.wav
+- Autor: Richard27
+- Página: https://freesound.org/people/Richard27/sounds/530209/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,00, 0,40 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (-10,87 dB, pico a -9,52 dBFS).
+- Nota: Las dos primeras tomas son piedras y ladrillos de verdad lanzados contra una plancha de acero de 6 mm, grabados precisamente para imitar el impacto en un carro con esquirlas; la tercera, un coche teledirigido que choca contra una barandilla metálica (crujido metálico).
+
+## penetracion_blindaje__2.ogg
+
+- Clave: penetracion_blindaje (Un proyectil perfora el blindaje: un crujido metálico violento, con trozos de acero que saltan por dentro.)
+- Original: Debris Falling on Tank 1.wav
+- Autor: Richard27
+- Página: https://freesound.org/people/Richard27/sounds/530209/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,92, 0,70 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (-8,14 dB, pico a -7,13 dBFS).
+- Nota: Las dos primeras tomas son piedras y ladrillos de verdad lanzados contra una plancha de acero de 6 mm, grabados precisamente para imitar el impacto en un carro con esquirlas; la tercera, un coche teledirigido que choca contra una barandilla metálica (crujido metálico).
+
+## penetracion_blindaje__3.ogg
+
+- Clave: penetracion_blindaje (Un proyectil perfora el blindaje: un crujido metálico violento, con trozos de acero que saltan por dentro.)
+- Original: Impact on metal
+- Autor: JoMungus
+- Página: https://freesound.org/people/JoMungus/sounds/726486/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,00, 1,00 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-7,12 dB, pico a -6,74 dBFS).
+- Nota: Las dos primeras tomas son piedras y ladrillos de verdad lanzados contra una plancha de acero de 6 mm, grabados precisamente para imitar el impacto en un carro con esquirlas; la tercera, un coche teledirigido que choca contra una barandilla metálica (crujido metálico).
+
+## granada_rebota_piedra.ogg
+
+- Clave: granada_rebota_piedra (Una granada cae y rebota sobre piedra o asfalto: golpes metálicos duros y secos.)
+- Original: Metal Objects Hit Floor
+- Autor: CHallSmith
+- Página: https://freesound.org/people/CHallSmith/sounds/870787/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 2,93, 1,01 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (-8,91 dB, pico a -9,41 dBFS).
+- Nota: No hay en CC0 una granada que cae. Son herramientas de acero (una llave inglesa grande y otras piezas macizas de un peso parecido) que caen sobre un suelo de hormigón.
+
+## granada_rebota_piedra__2.ogg
+
+- Clave: granada_rebota_piedra (Una granada cae y rebota sobre piedra o asfalto: golpes metálicos duros y secos.)
+- Original: Metal Objects Hit Floor
+- Autor: CHallSmith
+- Página: https://freesound.org/people/CHallSmith/sounds/870787/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 8,26, 0,92 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (-7,55 dB, pico a -10,29 dBFS).
+- Nota: No hay en CC0 una granada que cae. Son herramientas de acero (una llave inglesa grande y otras piezas macizas de un peso parecido) que caen sobre un suelo de hormigón.
+
+## granada_rebota_piedra__3.ogg
+
+- Clave: granada_rebota_piedra (Una granada cae y rebota sobre piedra o asfalto: golpes metálicos duros y secos.)
+- Original: 34 Wrench on concrete floor, indoor, 5 impacts.wav
+- Autor: Bibow
+- Página: https://freesound.org/people/Bibow/sounds/426848/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 3,72, 1,05 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+5,56 dB, pico a -4,04 dBFS).
+- Nota: No hay en CC0 una granada que cae. Son herramientas de acero (una llave inglesa grande y otras piezas macizas de un peso parecido) que caen sobre un suelo de hormigón.
+
+## granada_rebota_madera.ogg
+
+- Clave: granada_rebota_madera (Una granada cae y rebota sobre un suelo de madera: golpes huecos que retumban en las tablas.)
+- Original: Hammer falls to wood floor
+- Autor: odditonic
+- Página: https://freesound.org/people/odditonic/sounds/388833/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,00, 0,89 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-2,05 dB, pico a -2,31 dBFS).
+- Nota: Un martillo con cabeza de acero que cae sobre un suelo de madera, y una barra de hierro que cae sobre un suelo de tablas con serrín y paja.
+
+## granada_rebota_madera__2.ogg
+
+- Clave: granada_rebota_madera (Una granada cae y rebota sobre un suelo de madera: golpes huecos que retumban en las tablas.)
+- Original: Iron Bar Drop onto Wood & Straw Floor
+- Autor: dkudos
+- Página: https://freesound.org/people/dkudos/sounds/213124/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,45, 0,31 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+1,72 dB, pico a -1,50 dBFS).
+- Nota: Un martillo con cabeza de acero que cae sobre un suelo de madera, y una barra de hierro que cae sobre un suelo de tablas con serrín y paja.
+
+## granada_rebota_metal.ogg
+
+- Clave: granada_rebota_metal (Una granada cae sobre chapa o sobre un vehículo: un repique metálico agudo que vibra.)
+- Original: Loud Bang Crashing Metal Chunk Dropped in Metal Dumpster
+- Autor: qubodup
+- Página: https://freesound.org/people/qubodup/sounds/859154/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,00, 1,80 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (-3,93 dB, pico a -4,13 dBFS).
+- Nota: Trozos macizos de hierro que caen dentro de un contenedor metálico, grabados en una calle de Colonia: metal macizo contra chapa, más pesado que una granada.
+
+## granada_rebota_tierra.ogg
+
+- Clave: granada_rebota_tierra (Una granada cae en tierra o hierba: un golpe sordo y apagado, casi sin rebote.)
+- Original: Heavy Metal Thud on Ground
+- Autor: 7of9Designs
+- Página: https://freesound.org/people/7of9Designs/sounds/640204/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,10, 0,59 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-10,30 dB, pico a -10,84 dBFS).
+- Nota: Un objeto de metal pesado que cae en tierra, y una llave y una corona de sierra que caen en una caja de tierra.
+
+## granada_rebota_tierra__2.ogg
+
+- Clave: granada_rebota_tierra (Una granada cae en tierra o hierba: un golpe sordo y apagado, casi sin rebote.)
+- Original: AAD SWORD FALL ON DIRT
+- Autor: AwenAudio
+- Página: https://freesound.org/people/AwenAudio/sounds/815415/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,30, 1,01 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+3,03 dB, pico a -1,50 dBFS).
+- Nota: Un objeto de metal pesado que cae en tierra, y una llave y una corona de sierra que caen en una caja de tierra.
+
+## casquillo_piedra.ogg
+
+- Clave: casquillo_piedra (Casquillos de latón que caen sobre piedra u hormigón: tintineos agudos y claros.)
+- Original: Brass bullet shell casing drop onto concrete, multiple takes
+- Autor: GrayJoy
+- Página: https://freesound.org/people/GrayJoy/sounds/210102/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,00, 1,15 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+3,90 dB, pico a -1,50 dBFS).
+- Nota: Casquillos de latón reales que caen sobre hormigón (uno de ellos, del calibre 30, en un campo de tiro).
+
+## casquillo_piedra__2.ogg
+
+- Clave: casquillo_piedra (Casquillos de latón que caen sobre piedra u hormigón: tintineos agudos y claros.)
+- Original: Brass bullet shell casing drop onto concrete, multiple takes
+- Autor: GrayJoy
+- Página: https://freesound.org/people/GrayJoy/sounds/210102/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 2,28, 1,15 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+3,68 dB, pico a -1,50 dBFS).
+- Nota: Casquillos de latón reales que caen sobre hormigón (uno de ellos, del calibre 30, en un campo de tiro).
+
+## casquillo_piedra__3.ogg
+
+- Clave: casquillo_piedra (Casquillos de latón que caen sobre piedra u hormigón: tintineos agudos y claros.)
+- Original: BLLTShel_30CAL BULLET DROP_MP.wav
+- Autor: MPierluissi
+- Página: https://freesound.org/people/MPierluissi/sounds/460859/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,20, 0,93 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-0,67 dB, pico a -1,50 dBFS).
+- Nota: Casquillos de latón reales que caen sobre hormigón (uno de ellos, del calibre 30, en un campo de tiro).
+
+## casquillo_madera.ogg
+
+- Clave: casquillo_madera (Casquillos que caen sobre tablas de madera: golpecitos más apagados y huecos.)
+- Original: .30 Shell Bouncing
+- Autor: Danwardvs
+- Página: https://freesound.org/people/Danwardvs/sounds/205126/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,42, 1,26 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (-1,30 dB, pico a -1,50 dBFS).
+- Nota: Un casquillo real del calibre 30 (carabina M1) que cae sobre una mesa de madera.
+
+## casquillo_madera__2.ogg
+
+- Clave: casquillo_madera (Casquillos que caen sobre tablas de madera: golpecitos más apagados y huecos.)
+- Original: .30 Shell Bouncing
+- Autor: Danwardvs
+- Página: https://freesound.org/people/Danwardvs/sounds/205126/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 2,86, 1,17 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (-1,24 dB, pico a -1,50 dBFS).
+- Nota: Un casquillo real del calibre 30 (carabina M1) que cae sobre una mesa de madera.
+
+## casquillo_madera__3.ogg
+
+- Clave: casquillo_madera (Casquillos que caen sobre tablas de madera: golpecitos más apagados y huecos.)
+- Original: .30 Shell Bouncing
+- Autor: Danwardvs
+- Página: https://freesound.org/people/Danwardvs/sounds/205126/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 7,05, 1,17 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (-1,28 dB, pico a -1,50 dBFS).
+- Nota: Un casquillo real del calibre 30 (carabina M1) que cae sobre una mesa de madera.
+
+## casquillo_metal.ogg
+
+- Clave: casquillo_metal (Casquillos que caen sobre metal, como el suelo de un carro o la cubierta de un barco: un repiqueteo metálico brillante.)
+- Original: Bullet Casings.wav
+- Autor: swidmark
+- Página: https://freesound.org/people/swidmark/sounds/171322/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,85, 0,45 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-10,18 dB, pico a -9,82 dBFS).
+- Nota: Casquillos vacíos de verdad que caen unos sobre otros: el tintineo de latón contra latón se parece mucho al de un casquillo sobre chapa.
+
+## casquillo_metal__2.ogg
+
+- Clave: casquillo_metal (Casquillos que caen sobre metal, como el suelo de un carro o la cubierta de un barco: un repiqueteo metálico brillante.)
+- Original: Bullet Casings.wav
+- Autor: swidmark
+- Página: https://freesound.org/people/swidmark/sounds/171322/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 7,00, 0,42 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-10,09 dB, pico a -9,93 dBFS).
+- Nota: Casquillos vacíos de verdad que caen unos sobre otros: el tintineo de latón contra latón se parece mucho al de un casquillo sobre chapa.
+
+## casquillo_metal__3.ogg
+
+- Clave: casquillo_metal (Casquillos que caen sobre metal, como el suelo de un carro o la cubierta de un barco: un repiqueteo metálico brillante.)
+- Original: Bullet Casings.wav
+- Autor: swidmark
+- Página: https://freesound.org/people/swidmark/sounds/171322/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 15,73, 0,57 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+2,79 dB, pico a -7,21 dBFS).
+- Nota: Casquillos vacíos de verdad que caen unos sobre otros: el tintineo de latón contra latón se parece mucho al de un casquillo sobre chapa.
+
+## casquillo_tierra.ogg
+
+- Clave: casquillo_tierra (Casquillos que caen en tierra o hierba: un toque blando, casi sin tintineo.)
+- Original: object falling on grass
+- Autor: F3ather
+- Página: https://freesound.org/people/F3ather/sounds/711443/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: se usa entero (0,53 segundos); pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+2,32 dB, pico a -3,89 dBFS).
+- Nota: No hay en CC0 un casquillo cayendo en tierra. Es un objeto pequeño que cae sobre hierba: un golpe sordo con el roce de la hierba.
+
+## casquillo_nieve.ogg
+
+- Clave: casquillo_nieve (Casquillos que se hunden en la nieve: apenas un roce, casi no se oyen.)
+- Original: Foley bullet drop snow 04.wav
+- Autor: martian
+- Página: https://freesound.org/people/martian/sounds/182259/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,55, 0,70 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+7,00 dB, pico a -5,87 dBFS).
+
+## casquillo_nieve__2.ogg
+
+- Clave: casquillo_nieve (Casquillos que se hunden en la nieve: apenas un roce, casi no se oyen.)
+- Original: Foley bullet drop snow 04.wav
+- Autor: martian
+- Página: https://freesound.org/people/martian/sounds/182259/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,20, 0,34 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+1,86 dB, pico a -1,95 dBFS).
+
+## casquillo_barro.ogg
+
+- Clave: casquillo_barro (Casquillos que caen en el barro: un pequeño chapoteo apagado, casi no se oyen.)
+- Original: LIQImpt_clay subtle movements and plops_Funky Audio_FASS.wav
+- Autor: Funky_Audio
+- Página: https://freesound.org/people/Funky_Audio/sounds/696021/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 16,80, 0,38 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (-2,31 dB, pico a -4,09 dBFS).
+- Nota: No hay en CC0 un casquillo cayendo en el barro. Son pequeños golpes en arcilla húmeda: el mismo «plop» apagado.
+
+## casquillo_barro__2.ogg
+
+- Clave: casquillo_barro (Casquillos que caen en el barro: un pequeño chapoteo apagado, casi no se oyen.)
+- Original: LIQImpt_clay subtle movements and plops_Funky Audio_FASS.wav
+- Autor: Funky_Audio
+- Página: https://freesound.org/people/Funky_Audio/sounds/696021/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 8,46, 0,39 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+1,85 dB, pico a -2,07 dBFS).
+- Nota: No hay en CC0 un casquillo cayendo en el barro. Son pequeños golpes en arcilla húmeda: el mismo «plop» apagado.
+
+## cascotes_caen.ogg
+
+- Clave: cascotes_caen (Tierra y piedras que llueven alrededor después de una explosión cercana.)
+- Original: Stones Falling
+- Autor: iwanPlays
+- Página: https://freesound.org/people/iwanPlays/sounds/567251/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,00, 3,60 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-1,13 dB, pico a -2,95 dBFS).
+- Nota: La primera es una mezcla, hecha por su autor, de tres grabaciones CC0 de rocas, ladrillos y piedras que caen y ruedan; la segunda, piedras que caen al suelo.
+
+## cascotes_caen__2.ogg
+
+- Clave: cascotes_caen (Tierra y piedras que llueven alrededor después de una explosión cercana.)
+- Original: Foley_Stones_Falls_Debris_Stereo_DR05.wav
+- Autor: Nox_Sound
+- Página: https://freesound.org/people/Nox_Sound/sounds/550342/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 15,19, 3,80 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+0,67 dB, pico a -1,50 dBFS).
+- Nota: La primera es una mezcla, hecha por su autor, de tres grabaciones CC0 de rocas, ladrillos y piedras que caen y ruedan; la segunda, piedras que caen al suelo.
+
+## cascotes_tejado.ogg
+
+- Clave: cascotes_tejado (Cascotes y tierra que golpean el tejado mientras estás dentro de una casa: tamborileo sobre tejas y vigas.)
+- Original: Debris - Jar & clay tiles
+- Autor: Vrymaa
+- Página: https://freesound.org/people/Vrymaa/sounds/734610/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,90, 2,59 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (-1,25 dB, pico a -1,50 dBFS).
+- Nota: No hay en CC0 cascotes cayendo sobre un tejado oídos desde dentro. Son trozos de teja de barro que caen sobre otras tejas y vasijas rotas, grabados de cerca.
+
+## cascotes_tejado__2.ogg
+
+- Clave: cascotes_tejado (Cascotes y tierra que golpean el tejado mientras estás dentro de una casa: tamborileo sobre tejas y vigas.)
+- Original: Debris - Jar & clay tiles
+- Autor: Vrymaa
+- Página: https://freesound.org/people/Vrymaa/sounds/734610/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 3,80, 2,49 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (-1,24 dB, pico a -1,50 dBFS).
+- Nota: No hay en CC0 cascotes cayendo sobre un tejado oídos desde dentro. Son trozos de teja de barro que caen sobre otras tejas y vasijas rotas, grabados de cerca.
+
+## metralla_pasa.ogg
+
+- Clave: metralla_pasa (Un trozo de metralla pasa zumbando cerca de ti, girando en el aire.)
+- Original: Bullet Fly By
+- Autor: GO_s0unds123
+- Página: https://freesound.org/people/GO_s0unds123/sounds/730351/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 6,68, 0,40 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-2,29 dB, pico a -1,50 dBFS).
+- Nota: No hay en CC0 metralla real pasando. Es una pasada rápida de proyectil, editada por su autor, del mismo archivo que bala_silbido pero otra pasada distinta.
+
+## onda_expansiva.ogg
+
+- Clave: onda_expansiva (La onda expansiva de una gran explosión: un golpe de presión muy grave que se nota en el pecho más que se oye.)
+- Original: Muffled Distant Explosion
+- Autor: NenadSimic
+- Página: https://freesound.org/people/NenadSimic/sounds/149966/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,00, 1,59 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-1,00 dB, pico a -1,50 dBFS).
+- Nota: Explosiones reales oídas desde lejos y amortiguadas: casi toda su energía está por debajo de 200 Hz, el golpe de presión que se siente en el pecho.
+
+## onda_expansiva__2.ogg
+
+- Clave: onda_expansiva (La onda expansiva de una gran explosión: un golpe de presión muy grave que se nota en el pecho más que se oye.)
+- Original: Distant Explosion.wav
+- Autor: ecfike
+- Página: https://freesound.org/people/ecfike/sounds/132861/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,10, 2,17 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-1,18 dB, pico a -1,50 dBFS).
+- Nota: Explosiones reales oídas desde lejos y amortiguadas: casi toda su energía está por debajo de 200 Hz, el golpe de presión que se siente en el pecho.
+
+## cook_off.ogg
+
+- Clave: cook_off (La munición de un vehículo en llamas estalla sola: chasquidos y estallidos irregulares dentro del casco. Aléjate.)
+- Original: fireworks firecrackers close nice fizzle and pops various facing them.flac
+- Autor: kyles
+- Página: https://freesound.org/people/kyles/sounds/404998/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 3,65, 1,60 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+0,94 dB, pico a -1,50 dBFS).
+- Nota: No hay en CC0 munición estallando dentro de un vehículo. Son petardos reales grabados de cerca: el mismo rosario irregular de estallidos y chasquidos.
+
+## cook_off__2.ogg
+
+- Clave: cook_off (La munición de un vehículo en llamas estalla sola: chasquidos y estallidos irregulares dentro del casco. Aléjate.)
+- Original: fireworks firecrackers close nice fizzle and pops various facing them.flac
+- Autor: kyles
+- Página: https://freesound.org/people/kyles/sounds/404998/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 14,02, 1,60 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+0,95 dB, pico a -1,50 dBFS).
+- Nota: No hay en CC0 munición estallando dentro de un vehículo. Son petardos reales grabados de cerca: el mismo rosario irregular de estallidos y chasquidos.
+
+## cook_off__3.ogg
+
+- Clave: cook_off (La munición de un vehículo en llamas estalla sola: chasquidos y estallidos irregulares dentro del casco. Aléjate.)
+- Original: Firecracker
+- Autor: j1987
+- Página: https://freesound.org/people/j1987/sounds/140711/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: se usa entero (1,01 segundos); pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-2,26 dB, pico a -2,25 dBFS).
+- Nota: No hay en CC0 munición estallando dentro de un vehículo. Son petardos reales grabados de cerca: el mismo rosario irregular de estallidos y chasquidos.
+
+## suspension_golpe.ogg
+
+- Clave: suspension_golpe (La suspensión y el chasis del vehículo golpean al pasar un bache: un golpe metálico sordo y un traqueteo.)
+- Original: Metallic clunk.wav
+- Autor: michael_grinnell
+- Página: https://freesound.org/people/michael_grinnell/sounds/512475/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,00, 0,86 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+4,95 dB, pico a -1,95 dBFS).
+- Nota: Un golpe metálico grave y sordo, y la carrocería de un camión viejo abandonado que cruje y golpea al forzarla.
+
+## suspension_golpe__2.ogg
+
+- Clave: suspension_golpe (La suspensión y el chasis del vehículo golpean al pasar un bache: un golpe metálico sordo y un traqueteo.)
+- Original: Old_Truck_Metal_Squeaks-Creaks-Rattle-Impact_Open_Door.wav
+- Autor: dilsun
+- Página: https://freesound.org/people/dilsun/sounds/508279/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,85, 0,90 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+14,72 dB, pico a -1,50 dBFS).
+- Nota: Un golpe metálico grave y sordo, y la carrocería de un camión viejo abandonado que cruje y golpea al forzarla.
+
+## derrape_grava.ogg
+
+- Clave: derrape_grava (Las ruedas o las cadenas patinan sobre grava: un arrastre crujiente de piedrecitas.)
+- Original: auto car or van stop brake skid gravel short.flac
+- Autor: kyles
+- Página: https://freesound.org/people/kyles/sounds/637161/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,10, 1,03 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (-0,53 dB, pico a -5,32 dBFS).
+- Nota: Un coche o una furgoneta que frena derrapando sobre grava, y una bicicleta que frena sobre grava.
+
+## derrape_grava__2.ogg
+
+- Clave: derrape_grava (Las ruedas o las cadenas patinan sobre grava: un arrastre crujiente de piedrecitas.)
+- Original: Braking on gravel (bike)
+- Autor: prsvl
+- Página: https://freesound.org/people/prsvl/sounds/437537/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,40, 1,60 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+5,62 dB, pico a -1,50 dBFS).
+- Nota: Un coche o una furgoneta que frena derrapando sobre grava, y una bicicleta que frena sobre grava.
+
+## derrape_barro.ogg
+
+- Clave: derrape_barro (Las ruedas o las cadenas patinan en el barro: chapoteo pegajoso y barro que salpica.)
+- Original: auto truck real start and drive pull away through mud.flac
+- Autor: kyles
+- Página: https://freesound.org/people/kyles/sounds/637197/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,80, 1,60 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+0,51 dB, pico a -3,98 dBFS).
+- Nota: Un camión real que arranca y sale tirando por el barro: ruedas que patinan y barro que salpica.
+
+## derrape_barro__2.ogg
+
+- Clave: derrape_barro (Las ruedas o las cadenas patinan en el barro: chapoteo pegajoso y barro que salpica.)
+- Original: auto truck real start and drive pull away through mud.flac
+- Autor: kyles
+- Página: https://freesound.org/people/kyles/sounds/637197/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 7,30, 1,60 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+5,36 dB, pico a -1,50 dBFS).
+- Nota: Un camión real que arranca y sale tirando por el barro: ruedas que patinan y barro que salpica.
+
+## motor_tos.ogg
+
+- Clave: motor_tos (Motor dañado que tose y falla: explosiones irregulares y tirones, como si fuera a calarse.)
+- Original: R04-13-Noisy Engine Sputtering.wav
+- Autor: craigsmith
+- Página: https://freesound.org/people/craigsmith/sounds/481707/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,30, 4,80 segundos de duración; convertido en bucle sin cortes con un fundido cruzado de 0,60 segundos; volumen ajustado (+8,66 dB, pico a -6,30 dBFS).
+- Nota: Motor de un coche viejo que petardea y falla sin parar (biblioteca antigua de cine).
+
+## avion_buffeting.ogg
+
+- Clave: avion_buffeting (El avión tiembla y se sacude a punto de entrar en pérdida: el aire golpea el fuselaje a tirones. Baja el morro o gana velocidad.)
+- Original: G07-09_B-29 4 Engine Prop Int Ambience.wav
+- Autor: craigsmith
+- Página: https://freesound.org/people/craigsmith/sounds/437853/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 37,50, 10,00 segundos de duración; convertido en bucle sin cortes con un fundido cruzado de 1,50 segundos; volumen ajustado (+8,81 dB, pico a -4,96 dBFS).
+- Nota: No hay en CC0 la entrada en pérdida de un caza. Es el interior de un bombardero B-29 de cuatro hélices cuando entra en aire turbulento: el fuselaje retumba y vibra (biblioteca antigua de cine; tramo sin voces).
+
+## viento_fuselaje.ogg
+
+- Clave: viento_fuselaje (El aire que corre sobre el fuselaje y la cabina de un caza en vuelo: un soplido continuo que crece con la velocidad.)
+- Original: Wind Whipping By.wav
+- Autor: FunWithSound
+- Página: https://freesound.org/people/FunWithSound/sounds/361487/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 2,00, 10,00 segundos de duración; pasado a mono; convertido en bucle sin cortes con un fundido cruzado de 1,50 segundos; volumen ajustado (-5,08 dB, pico a -4,61 dBFS).
+- Nota: El viento grabado con el micrófono pegado a la ventanilla de un coche en marcha: el mismo soplido aerodinámico del aire que corre sobre una cabina.
+
+## viento_rafaga.ogg
+
+- Clave: viento_rafaga (Una ráfaga de viento que llega, sopla con fuerza unos segundos y se va.)
+- Original: gust of wind.wav
+- Autor: Tony B kksm
+- Página: https://freesound.org/people/Tony%20B%20kksm/sounds/80937/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 2,00, 8,50 segundos de duración; se mantiene en estéreo; silencio inicial quitado y fundido de salida; volumen ajustado (-7,61 dB, pico a -8,14 dBFS).
+
+## cristal_roto.ogg
+
+- Clave: cristal_roto (El cristal de una ventana se rompe: un estallido agudo y trozos de vidrio que caen tintineando.)
+- Original: Glass Break
+- Autor: avrahamy
+- Página: https://freesound.org/people/avrahamy/sounds/141563/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,15, 1,67 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+8,39 dB, pico a -1,73 dBFS).
+- Nota: La primera es una ventana real que se rompe; la segunda, una lámina de cristal rota de una pedrada.
+
+## cristal_roto__2.ogg
+
+- Clave: cristal_roto (El cristal de una ventana se rompe: un estallido agudo y trozos de vidrio que caen tintineando.)
+- Original: Glass Break
+- Autor: unfa
+- Página: https://freesound.org/people/unfa/sounds/221528/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,30, 1,17 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-1,51 dB, pico a -1,50 dBFS).
+- Nota: La primera es una ventana real que se rompe; la segunda, una lámina de cristal rota de una pedrada.
+
+## amb_fauna_dia.ogg
+
+- Clave: amb_fauna_dia (Pájaros de día: cantos y reclamos alrededor, en el campo o en el bosque.)
+- Original: birdsong, spring,English countryside
+- Autor: PHILBRICE
+- Página: https://freesound.org/people/PHILBRICE/sounds/191830/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,50, 30,00 segundos de duración; se mantiene en estéreo; convertido en bucle sin cortes con un fundido cruzado de 2,50 segundos; volumen ajustado (+4,11 dB, pico a -10,80 dBFS).
+- Nota: Pájaros en primavera en una reserva natural de Inglaterra.
+
+## amb_fauna_noche.ogg
+
+- Clave: amb_fauna_noche (Noche: grillos que cantan sin parar en la hierba.)
+- Original: Crickets At Night - Raw sound
+- Autor: Defelozedd94
+- Página: https://freesound.org/people/Defelozedd94/sounds/522299/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 60,00, 30,00 segundos de duración; se mantiene en estéreo; convertido en bucle sin cortes con un fundido cruzado de 2,50 segundos; volumen ajustado (+12,74 dB, pico a -12,47 dBFS).
+- Nota: Grillos de noche en un jardín en verano, con una tormenta lejana de fondo.
+
+## amb_cigarras.ogg
+
+- Clave: amb_cigarras (Cigarras: un zumbido intenso y vibrante de insectos en el calor, como en la selva de Vietnam.)
+- Original: Cicadas 
+- Autor: dethrok
+- Página: https://freesound.org/people/dethrok/sounds/272169/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 8,00, 30,00 segundos de duración; se mantiene en estéreo; convertido en bucle sin cortes con un fundido cruzado de 2,50 segundos; volumen ajustado (-3,65 dB, pico a -6,76 dBFS).
+- Nota: Cigarras grabadas en Italia (una muy cerca y un coro detrás); no hay en CC0 una grabación limpia de las cigarras de Vietnam, pero el zumbido es el mismo.
+
+## lluvia_tejado.ogg
+
+- Clave: lluvia_tejado (Lluvia sobre el tejado, oída desde dentro de una casa: un repiqueteo apagado encima de ti.)
+- Original: January rain on a roof.aif
+- Autor: mmorgaine
+- Página: https://freesound.org/people/mmorgaine/sounds/333509/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,30, 22,00 segundos de duración; convertido en bucle sin cortes con un fundido cruzado de 2,00 segundos; volumen ajustado (+8,68 dB, pico a -3,00 dBFS).
+- Nota: Lluvia de enero sobre el tejado, grabada desde dentro de la buhardilla.
+
+## lluvia_follaje.ogg
+
+- Clave: lluvia_follaje (Lluvia sobre las hojas de los árboles y los arbustos: un chisporroteo suave y goteo.)
+- Original: Soft Rain in Forest Raindrops fall on leaves
+- Autor: Borgory
+- Página: https://freesound.org/people/Borgory/sounds/678435/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 13,00, 30,00 segundos de duración; se mantiene en estéreo; convertido en bucle sin cortes con un fundido cruzado de 2,50 segundos; volumen ajustado (+2,35 dB, pico a -3,00 dBFS).
+- Nota: Lluvia suave en un bosque: gotas que caen sobre las hojas.
+
+## lluvia_metal.ogg
+
+- Clave: lluvia_metal (Lluvia sobre chapa: el techo de un vehículo, un hangar o un carro, con golpecitos metálicos.)
+- Original: Rain falling on a metal roof - 96 kHz / 24 Bit
+- Autor: GregorQuendel
+- Página: https://freesound.org/people/GregorQuendel/sounds/239939/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 13,00, 30,00 segundos de duración; se mantiene en estéreo; convertido en bucle sin cortes con un fundido cruzado de 2,50 segundos; volumen ajustado (+4,28 dB, pico a -3,00 dBFS).
+- Nota: Lluvia que cae sobre un tejado de chapa.
+
+## olas_orilla.ogg
+
+- Clave: olas_orilla (Olas que rompen en la orilla y se retiran arrastrando la arena.)
+- Original: Ocean Waves.wav
+- Autor: Noted451
+- Página: https://freesound.org/people/Noted451/sounds/531015/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 3,00, 32,00 segundos de duración; se mantiene en estéreo; convertido en bucle sin cortes con un fundido cruzado de 3,00 segundos; volumen ajustado (+17,67 dB, pico a -3,00 dBFS).
+
+## hojas_copas.ogg
+
+- Clave: hojas_copas (El viento mueve las copas de los árboles: un susurro de hojas por encima de ti.)
+- Original: Forest, close up of trees rustling in the wind.wav
+- Autor: Anya_Media
+- Página: https://freesound.org/people/Anya_Media/sounds/523389/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 1,00, 27,00 segundos de duración; se mantiene en estéreo; convertido en bucle sin cortes con un fundido cruzado de 2,00 segundos; volumen ajustado (+34,71 dB, pico a -6,94 dBFS).
+- Nota: Ramas y hojas de un árbol que se agitan con las rachas, con el rumor de las copas lejanas detrás.
+
+## ropa_roce.ogg
+
+- Clave: ropa_roce (Roce de la ropa y del correaje al moverte: tela, cinchas y hebillas.)
+- Original: foley cloth rustle.wav
+- Autor: martian
+- Página: https://freesound.org/people/martian/sounds/19291/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,45, 1,50 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+11,96 dB, pico a -1,50 dBFS).
+- Nota: Roce de una manga y de ropa al andar (jersey, chaqueta vaquera y pantalones): no hay en CC0 el correaje de lona de un soldado.
+
+## ropa_roce__2.ogg
+
+- Clave: ropa_roce (Roce de la ropa y del correaje al moverte: tela, cinchas y hebillas.)
+- Original: Clothes movements (walking foley)
+- Autor: xkeril
+- Página: https://freesound.org/people/xkeril/sounds/788342/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 7,10, 0,80 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+14,98 dB, pico a -4,65 dBFS).
+- Nota: Roce de una manga y de ropa al andar (jersey, chaqueta vaquera y pantalones): no hay en CC0 el correaje de lona de un soldado.
+
+## ropa_roce__3.ogg
+
+- Clave: ropa_roce (Roce de la ropa y del correaje al moverte: tela, cinchas y hebillas.)
+- Original: Clothes movements (walking foley)
+- Autor: xkeril
+- Página: https://freesound.org/people/xkeril/sounds/788342/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 13,00, 0,90 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+15,18 dB, pico a -4,24 dBFS).
+- Nota: Roce de una manga y de ropa al andar (jersey, chaqueta vaquera y pantalones): no hay en CC0 el correaje de lona de un soldado.
+
+## cuerpo_tierra_hierba.ogg
+
+- Clave: cuerpo_tierra_hierba (Un soldado se tira cuerpo a tierra sobre hierba: un golpe blando y el roce de la hierba.)
+- Original: BODY FALL - V HVY - DIRT
+- Autor: leonelmail
+- Página: https://freesound.org/people/leonelmail/sounds/504626/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,30, 1,20 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (-0,77 dB, pico a -1,50 dBFS).
+- Nota: Caídas reales de un cuerpo sobre tierra (una de ellas con un pequeño resbalón); no hay en CC0 una caída sobre hierba sin voces.
+
+## cuerpo_tierra_hierba__2.ogg
+
+- Clave: cuerpo_tierra_hierba (Un soldado se tira cuerpo a tierra sobre hierba: un golpe blando y el roce de la hierba.)
+- Original: Falling In Dirt.wav
+- Autor: FocusBay
+- Página: https://freesound.org/people/FocusBay/sounds/210867/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,60, 1,50 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-0,28 dB, pico a -1,50 dBFS).
+- Nota: Caídas reales de un cuerpo sobre tierra (una de ellas con un pequeño resbalón); no hay en CC0 una caída sobre hierba sin voces.
+
+## cuerpo_tierra_nieve.ogg
+
+- Clave: cuerpo_tierra_nieve (Un soldado se tira cuerpo a tierra en la nieve: un golpe mullido que cruje.)
+- Original: Hard Impact on Snow
+- Autor: Elements-Library
+- Página: https://freesound.org/people/Elements-Library/sounds/683789/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 10,30, 0,55 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+34,32 dB, pico a -1,50 dBFS).
+- Nota: Golpes fuertes y secos sobre nieve.
+
+## cuerpo_tierra_nieve__2.ogg
+
+- Clave: cuerpo_tierra_nieve (Un soldado se tira cuerpo a tierra en la nieve: un golpe mullido que cruje.)
+- Original: Hard Impact on Snow
+- Autor: Elements-Library
+- Página: https://freesound.org/people/Elements-Library/sounds/683789/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 3,40, 0,55 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+34,35 dB, pico a -1,50 dBFS).
+- Nota: Golpes fuertes y secos sobre nieve.
+
+## cuerpo_tierra_barro.ogg
+
+- Clave: cuerpo_tierra_barro (Un soldado se tira cuerpo a tierra en el barro: un chapoteo pesado y pegajoso.)
+- Original: fall in mud
+- Autor: Luisa_Sanchez
+- Página: https://freesound.org/people/Luisa_Sanchez/sounds/816992/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,00, 1,54 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (-1,24 dB, pico a -1,50 dBFS).
+- Nota: Caídas en el barro grabadas con un micrófono de contacto.
+
+## cuerpo_tierra_barro__2.ogg
+
+- Clave: cuerpo_tierra_barro (Un soldado se tira cuerpo a tierra en el barro: un chapoteo pesado y pegajoso.)
+- Original: FALL IN MUD
+- Autor: Luisa_Sanchez
+- Página: https://freesound.org/people/Luisa_Sanchez/sounds/813365/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,45, 1,45 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+30,86 dB, pico a -1,50 dBFS).
+- Nota: Caídas en el barro grabadas con un micrófono de contacto.
+
+## cuerpo_tierra_piedra.ogg
+
+- Clave: cuerpo_tierra_piedra (Un soldado se tira cuerpo a tierra sobre piedra o grava: un golpe duro y el crujido de las piedrecitas.)
+- Original: R09-79-Fall on Gravel.wav
+- Autor: craigsmith
+- Página: https://freesound.org/people/craigsmith/sounds/483236/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 1,35, 1,60 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+7,09 dB, pico a -4,07 dBFS).
+- Nota: Un cuerpo que cae sobre grava o arena (biblioteca antigua de cine) y un cuerpo que cae sobre escombros que crujen.
+
+## cuerpo_tierra_piedra__2.ogg
+
+- Clave: cuerpo_tierra_piedra (Un soldado se tira cuerpo a tierra sobre piedra o grava: un golpe duro y el crujido de las piedrecitas.)
+- Original: Body falls into debris
+- Autor: leonelmail
+- Página: https://freesound.org/people/leonelmail/sounds/461697/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,10, 1,55 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+4,96 dB, pico a -1,50 dBFS).
+- Nota: Un cuerpo que cae sobre grava o arena (biblioteca antigua de cine) y un cuerpo que cae sobre escombros que crujen.
+
+## bipode.ogg
+
+- Clave: bipode (Se despliega el bípode de la ametralladora: un chasquido metálico de las patas al abrirse y apoyarse.)
+- Original: sound tripod opening and situating on tile floor homemade.wav
+- Autor: buzzatsea
+- Página: https://freesound.org/people/buzzatsea/sounds/465358/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 36,00, 1,21 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+1,04 dB, pico a -1,50 dBFS).
+- Nota: No hay en CC0 el bípode de una ametralladora. Son las patas metálicas de un trípode que se abren, encajan y se apoyan en el suelo.
+
+## bipode__2.ogg
+
+- Clave: bipode (Se despliega el bípode de la ametralladora: un chasquido metálico de las patas al abrirse y apoyarse.)
+- Original: Tripod sounds .wav
+- Autor: _lourii
+- Página: https://freesound.org/people/_lourii/sounds/491728/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 2,68, 0,33 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+3,01 dB, pico a -1,50 dBFS).
+- Nota: No hay en CC0 el bípode de una ametralladora. Son las patas metálicas de un trípode que se abren, encajan y se apoyan en el suelo.
+
+## cargador_ultimas.ogg
+
+- Clave: cargador_ultimas (Un tintineo metálico agudo y suave del muelle del cargador: te quedan las últimas balas.)
+- Original: 9mm Snap Caps Last Bullet In and Out of Magazine
+- Autor: loganzsound
+- Página: https://freesound.org/people/loganzsound/sounds/873154/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 2,18, 0,42 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+14,29 dB, pico a -1,50 dBFS).
+- Nota: Un cartucho de prácticas que entra y sale de un cargador de pistola de 9 mm como última bala: el tintineo del muelle y del elevador.
+
+## cargador_ultimas__2.ogg
+
+- Clave: cargador_ultimas (Un tintineo metálico agudo y suave del muelle del cargador: te quedan las últimas balas.)
+- Original: 9mm Snap Caps Last Bullet In and Out of Magazine
+- Autor: loganzsound
+- Página: https://freesound.org/people/loganzsound/sounds/873154/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 5,00, 0,29 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+12,93 dB, pico a -5,00 dBFS).
+- Nota: Un cartucho de prácticas que entra y sale de un cargador de pistola de 9 mm como última bala: el tintineo del muelle y del elevador.
+
+## arma_caliente_siseo.ogg
+
+- Clave: arma_caliente_siseo (El cañón de la ametralladora, al rojo de tanto disparar, sisea y chisporrotea: deja que se enfríe.)
+- Original: metal_hissing.wav
+- Autor: vibe_crc
+- Página: https://freesound.org/people/vibe_crc/sounds/50620/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,00, 4,47 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+7,71 dB, pico a -6,68 dBFS).
+- Nota: Metal al rojo vivo metido en agua y una pala caliente enfriada en agua: el siseo y chisporroteo del acero muy caliente.
+
+## arma_caliente_siseo__2.ogg
+
+- Clave: arma_caliente_siseo (El cañón de la ametralladora, al rojo de tanto disparar, sisea y chisporrotea: deja que se enfríe.)
+- Original: ShovelSizzle8_mod.MP3
+- Autor: rabban625
+- Página: https://freesound.org/people/rabban625/sounds/436470/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,05, 3,50 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (-1,21 dB, pico a -9,15 dBFS).
+- Nota: Metal al rojo vivo metido en agua y una pala caliente enfriada en agua: el siseo y chisporroteo del acero muy caliente.
+
+## clamor_china.ogg
+
+- Clave: clamor_china (Gritos de soldados chinos al atacar: «¡Sha!» y «¡Chong a!» (¡a la carga!).)
+- Original: R29-37-Chinese Soldiers Shout and Run To Mic.wav
+- Autor: craigsmith
+- Página: https://freesound.org/people/craigsmith/sounds/479580/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 12,30, 4,50 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+9,36 dB, pico a -7,67 dBFS).
+- Nota: Soldados chinos que gritan en combate en mandarín mientras corren hacia el micrófono, en campo abierto (biblioteca antigua de cine). No son exactamente «¡Sha!» ni «¡Chong a!»: entre los gritos se oye «¡más deprisa!».
+
+## clamor_china__2.ogg
+
+- Clave: clamor_china (Gritos de soldados chinos al atacar: «¡Sha!» y «¡Chong a!» (¡a la carga!).)
+- Original: R29-37-Chinese Soldiers Shout and Run To Mic.wav
+- Autor: craigsmith
+- Página: https://freesound.org/people/craigsmith/sounds/479580/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 17,00, 4,50 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+5,75 dB, pico a -10,38 dBFS).
+- Nota: Soldados chinos que gritan en combate en mandarín mientras corren hacia el micrófono, en campo abierto (biblioteca antigua de cine). No son exactamente «¡Sha!» ni «¡Chong a!»: entre los gritos se oye «¡más deprisa!».
+
+## corneta_carga_china.ogg
+
+- Clave: corneta_carga_china (Corneta militar china tocando a la carga, lejana entre el humo.)
+- Original: G39-16-Bugle Call.wav
+- Autor: craigsmith
+- Página: https://freesound.org/people/craigsmith/sounds/438633/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 9,00, 5,55 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+6,96 dB, pico a -6,06 dBFS).
+- Nota: No hay en CC0 una corneta del ejército chino. La primera toma es el toque de carga de caballería de una corneta militar (la segunda vez que suena en la grabación; el mod de la guerra de Corea usa la primera); la segunda, un corneta de una banda militar de Veracruz (México) ensayando. Están grabadas de cerca: la lejanía la pone el juego al situarlas.
+
+## corneta_carga_china__2.ogg
+
+- Clave: corneta_carga_china (Corneta militar china tocando a la carga, lejana entre el humo.)
+- Original: Bugle playing, part of a military band in Veracruz
+- Autor: felix.blume
+- Página: https://freesound.org/people/felix.blume/sounds/410877/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 1,00, 4,50 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-5,08 dB, pico a -5,91 dBFS).
+- Nota: No hay en CC0 una corneta del ejército chino. La primera toma es el toque de carga de caballería de una corneta militar (la segunda vez que suena en la grabación; el mod de la guerra de Corea usa la primera); la segunda, un corneta de una banda militar de Veracruz (México) ensayando. Están grabadas de cerca: la lejanía la pone el juego al situarlas.
+
+## multitud_orilla.ogg
+
+- Clave: multitud_orilla (Una multitud lejana al otro lado de un río aplaude y grita de ánimo.)
+- Original: 072510_distant_cheer.wav
+- Autor: moxobna
+- Página: https://freesound.org/people/moxobna/sounds/102108/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 8,00, 6,50 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+16,66 dB, pico a -7,59 dBFS).
+- Nota: Grabación de campo de una multitud que aplaude y vitorea a lo lejos; no está junto a un río, pero se oye igual de distante.

@@ -19,17 +19,18 @@ NOTE["clamor_corea_sur"] = "Grupo de hombres gritando en un idioma que no es ing
 a("disparo_bazuca_35", 675581, 0.0, 2.4)               # craigsmith: disparo de bazuca
 a("disparo_bazuca_35__2", 249298, 0.05, 2.4)           # klangfabrik: lanzacohetes RPG en exterior
 NOTE["disparo_bazuca_35"] = "Disparo de bazuca de biblioteca antigua (modelo sin precisar) y, en la segunda toma, un lanzacohetes RPG real; no es la superbazuca M20 de 89 mm."
-multi("disparo_tipo50", 740896, [(0.0, 1.2), (1.2, 1.0), (2.15, 1.1)])
-NOTE["disparo_tipo50"] = "Ráfagas reales de un FN P90 (subfusil de cadencia rápida, unos 900 disparos por minuto), no del Tipo 50 / PPSh."
-multi("disparo_zb26", 675591, [(0.1, 1.6), (11.75, 1.6)])
-NOTE["disparo_zb26"] = "Ametralladora ligera Bren a cierta distancia (biblioteca antigua): la Bren deriva directamente del ZB vz. 26."
-a("disparo_sg43", 205901, 4.85, 1.0)
-a("disparo_sg43__2", 205901, 6.05, 1.2)
-a("disparo_sg43__3", 205901, 27.4, 1.5)
-NOTE["disparo_sg43"] = "Ametralladora real disparando salvas en un rodaje (modelo sin precisar), no la Goriunov SG-43."
-a("canones_mig15", 438508, 3.55, 2.4)                  # cañón anticarro de 37 mm
-a("canones_mig15__2", 854186, 0.0, 1.94)               # cañón automático de 25 mm, ráfaga de tres
-NOTE["canones_mig15"] = "Cañón de 37 mm (anticarro, desde tierra) y ráfaga de un cañón automático de 25 mm Bushmaster; no son los cañones N-37 y NR-23 del MiG-15 en vuelo."
+# 1.4.8 (foro): un solo disparo por toma, con su cola; el juego pone la cadencia del arma (antes, tramos de ráfaga).
+a("disparo_tipo50", 740896, 2.968, 0.70)
+NOTE["disparo_tipo50"] = "Último disparo de una ráfaga real de un FN P90 (subfusil de cadencia rápida, unos 900 disparos por minuto), no del Tipo 50 / PPSh."
+a("disparo_zb26", 834247, 1.056, 1.0)
+NOTE["disparo_zb26"] = "La única grabación CC0 de una Bren está tomada tan lejos que sus tiros se funden; se usa una ametralladora ligera real grabada de cerca (su autor no dice el modelo): el último disparo de una ráfaga corta; no es el ZB vz. 26."
+multi("disparo_sg43", 205901, [(28.534, 1.2), (9.314, 1.2), (6.498, 1.2)])
+NOTE["disparo_sg43"] = "Ametralladora real disparando salvas en un rodaje (modelo sin precisar; el último disparo de tres ráfagas), no la Goriunov SG-43."
+# 1.4.8 (foro): antes era una ráfaga de 2,4 s de una grabación (Freesound 438508) en la que un hombre habla todo el rato;
+# además, el juego hace sonar una toma por disparo, así que la ráfaga se repetía en cada tiro. Ahora, un disparo suelto
+# real de un cañón automático de 30 mm, la misma toma que el antiaéreo del juego base.
+a("canones_mig15", 162259, 23.52, 1.0)
+NOTE["canones_mig15"] = "Disparo suelto de un cañón automático Mk 46 de 30 milímetros (vídeo del Gobierno de Estados Unidos); no son los cañones N-37 y NR-23 del MiG-15 en vuelo."
 
 # Motores
 a("motor_f86", 205581, 20.0, 10.0, loop=1.5)

@@ -14,7 +14,8 @@ mientras el texto español no cambie; si cambia, ese texto se dice en inglés ha
 - `id`: identificador sin espacios (por ejemplo `ww2_urss`).
 - `orden`: número para ordenar el menú (las de serie de la Segunda Guerra Mundial del 10 al 29, las de Vietnam del 30 al 49).
 - `guerra`: `segunda_guerra` o `vietnam`.
-- `nacion`: el ejército del jugador (id de `data/datos/naciones.json`).
+- `nacion`: el ejército del jugador (id de `data/datos/naciones.json`; los de la 1.4.8 son `polonia_1939`, `polonia_oeste`,
+  `polonia_este`, `alemania_1939`, `china`, `china_x` y `japon_1937`).
 - `nombre`, `descripcion`: textos.
 - `personajes`: lista de {"id", "nombre", "descripcion": {es, en}}. Personajes ficticios dentro de unidades y hechos reales.
 - `prologo`, `epilogo`: textos largos narrados (de 200 a 320 palabras cada uno, separados en párrafos con \n).
@@ -38,7 +39,8 @@ Campos de cada misión:
 - `dificultad`: facil, normal o dificil (que suba a lo largo de la campaña).
 - `semilla`: número entero distinto en cada misión (genera los objetivos).
 - `bots`: soldados por equipo (de 8 a 24).
-- `hora` (dia, atardecer, noche) y `clima` (despejado, niebla, lluvia, tormenta, viento): fieles a lo que ocurrió.
+- `hora` (dia, atardecer, noche) y `clima` (despejado, niebla, lluvia, tormenta, viento o nieve): fieles a lo que ocurrió.
+  Desde la 1.4.8 el clima también decide el viento, que desvía las balas, el humo, los paracaídas y los obuses.
 - `nombre`, `capitulo`: textos («Capítulo 3: ...» no hace falta; basta «Capítulo 3»).
 - `narracion_inicio` (de 150 a 230 palabras) y `narracion_fin` (de 70 a 120 palabras): se narran con voz grabada.
 - `briefing`: qué hay que hacer, en 2 a 4 frases claras, con el contexto histórico.
@@ -53,8 +55,8 @@ Campos de cada misión:
 - Narración pensada para oírse: empieza por lo que se oye (motores, lluvia, radio, órdenes), frases cortas, diálogos con
   comillas angulares «» en español y “” en inglés, sin símbolos raros ni abreviaturas que una voz sintética lea mal
   (escribe «cuarenta y cinco» si hace falta que suene bien; los números de unidades se pueden dejar en cifras).
-- Rigor histórico: fechas, unidades, lugares y armas reales (consulta adjuntos/investigacion_segunda_guerra.md y
-  adjuntos/investigacion_vietnam.md). Los personajes son ficticios.
+- Rigor histórico: fechas, unidades, lugares y armas reales (consulta adjuntos/investigacion_segunda_guerra.md,
+  adjuntos/investigacion_vietnam.md, adjuntos/investigacion_polonia y adjuntos/investigacion_china/china.md). Los personajes son ficticios.
 - Con respeto a todos los bandos: se cuenta la experiencia humana de los soldados, el miedo, el compañerismo y el coste de
   la guerra. Nunca se glorifica una ideología ni crímenes de guerra; en las campañas del Eje no hay símbolos, consignas ni
   propaganda del régimen, y el jugador nunca comete crímenes. Las atrocidades reales, si se mencionan, se cuentan con sobriedad.

@@ -11,8 +11,8 @@ Todas proceden de Freesound (freesound.org) y su página indica la licencia Crea
 - Autor: Franki-01234
 - Página: https://freesound.org/people/Franki-01234/sounds/201672/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 0,15, 1,32 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+0,43 dB, pico a -3,92 dBFS).
-- Nota: No hay grabación CC0 del Błyskawica. Tomas 1 y 2: ráfagas reales de MP5 (9 mm, con fogueo, en la calle); toma 3: ráfaga de Thompson (.45) de un archivo de época.
+- Cambios: recortado desde el segundo 1,65, 0,64 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+3,34 dB, pico a -1,50 dBFS).
+- Nota: No hay grabación CC0 del Błyskawica; se usa el último disparo de una ráfaga real de MP5 (9 mm, con fogueo, en la calle).
 
 ## disparo_escopeta_caza_res.ogg
 
@@ -37,32 +37,12 @@ Todas proceden de Freesound (freesound.org) y su página indica la licencia Crea
 ## disparo_zb26_res.ogg
 
 - Clave: disparo_zb26_res (Disparo del ZB 26: ritmo regular y preciso, como el del Bren.)
-- Original: S20-23 distant sound of a Bren machine gun.wav
-- Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/675591/
+- Original: short burst from a light machine gun
+- Autor: barryshamir
+- Página: https://freesound.org/people/barryshamir/sounds/834247/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 0,05, 1,50 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+9,62 dB, pico a -1,50 dBFS).
-- Nota: Ráfagas de un Bren lejano (el Bren es el descendiente directo del ZB 26), de un archivo de época.
-
-## disparo_zb26_res__2.ogg
-
-- Clave: disparo_zb26_res (Disparo del ZB 26: ritmo regular y preciso, como el del Bren.)
-- Original: S20-23 distant sound of a Bren machine gun.wav
-- Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/675591/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 5,85, 1,45 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+9,21 dB, pico a -2,37 dBFS).
-- Nota: Ráfagas de un Bren lejano (el Bren es el descendiente directo del ZB 26), de un archivo de época.
-
-## disparo_zb26_res__3.ogg
-
-- Clave: disparo_zb26_res (Disparo del ZB 26: ritmo regular y preciso, como el del Bren.)
-- Original: S20-23 distant sound of a Bren machine gun.wav
-- Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/675591/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 11,70, 1,43 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+5,40 dB, pico a -2,93 dBFS).
-- Nota: Ráfagas de un Bren lejano (el Bren es el descendiente directo del ZB 26), de un archivo de época.
+- Cambios: recortado desde el segundo 1,06, 1,00 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+25,90 dB, pico a -1,50 dBFS).
+- Nota: La única grabación CC0 de una Bren está tomada tan lejos que sus tiros se funden; se usa una ametralladora ligera real grabada de cerca (su autor no dice el modelo): el último disparo de una ráfaga corta; no es el ZB 26.
 
 ## radio_clandestina_res.ogg
 
@@ -83,7 +63,6 @@ Todas proceden de Freesound (freesound.org) y su página indica la licencia Crea
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
 - Cambios: recortado desde el segundo 20,00, 6,00 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+6,92 dB, pico a -4,49 dBFS).
 - Nota: Sin las cuatro notas de timbal: no hay grabación CC0 de esa señal ni de un timbal tocando ese ritmo. Es una estación de números captada en onda corta: estática y una voz lejana leyendo mensajes (en ruso, ininteligible).
-- Composición: sobre esta estática se ponen cuatro golpes de timbal real (corta, corta, corta, larga: la V de la señal de la BBC), filtrados como si sonaran por la radio. Timbal: «Timpani - E3», de sgossner (Versilian Studios Chamber Orchestra 2, dominio público), https://freesound.org/people/sgossner/sounds/373935/, licencia Creative Commons 0.
 
 ## motor_bicicleta_res.ogg
 
@@ -148,22 +127,12 @@ Todas proceden de Freesound (freesound.org) y su página indica la licencia Crea
 ## molotov_estallido_res.ogg
 
 - Clave: molotov_estallido_res (Un cóctel molotov que se rompe: cristal que estalla y la gasolina que prende de golpe.)
-- Original: Molotovin_koktaili.mp3
-- Autor: ertzsi
-- Página: https://freesound.org/people/ertzsi/sounds/622890/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: se usa entero (1,79 segundos); pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+6,07 dB, pico a -1,50 dBFS).
-- Nota: Toma 1: cóctel molotov (botella que se rompe y fuego). Toma 2: fragmento de molotovs lanzados contra ventanas, de un archivo de época.
-
-## molotov_estallido_res__2.ogg
-
-- Clave: molotov_estallido_res (Un cóctel molotov que se rompe: cristal que estalla y la gasolina que prende de golpe.)
 - Original: R29-26-Molotov Cocktails through Windows and Explode.wav
 - Autor: craigsmith
 - Página: https://freesound.org/people/craigsmith/sounds/483288/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
 - Cambios: recortado desde el segundo 3,80, 3,00 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+11,03 dB, pico a -8,27 dBFS).
-- Nota: Toma 1: cóctel molotov (botella que se rompe y fuego). Toma 2: fragmento de molotovs lanzados contra ventanas, de un archivo de época.
+- Nota: Fragmento de molotovs lanzados contra ventanas que estallan, de un archivo de época.
 
 ## campanas_rebato_res.ogg
 

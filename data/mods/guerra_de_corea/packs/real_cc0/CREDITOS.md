@@ -101,48 +101,18 @@ Todas proceden de Freesound (freesound.org) y su página indica la licencia Crea
 - Autor: areniporgen
 - Página: https://freesound.org/people/areniporgen/sounds/740896/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 0,00, 1,17 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-0,10 dB, pico a -2,17 dBFS).
-- Nota: Ráfagas reales de un FN P90 (subfusil de cadencia rápida, unos 900 disparos por minuto), no del Tipo 50 / PPSh.
-
-## disparo_tipo50__2.ogg
-
-- Clave: disparo_tipo50 (Ráfaga del subfusil chino Tipo 50: el zumbido rápido del PPSh, algo más seco.)
-- Original: FN P90 (Full Auto)
-- Autor: areniporgen
-- Página: https://freesound.org/people/areniporgen/sounds/740896/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 1,20, 1,00 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-0,46 dB, pico a -2,64 dBFS).
-- Nota: Ráfagas reales de un FN P90 (subfusil de cadencia rápida, unos 900 disparos por minuto), no del Tipo 50 / PPSh.
-
-## disparo_tipo50__3.ogg
-
-- Clave: disparo_tipo50 (Ráfaga del subfusil chino Tipo 50: el zumbido rápido del PPSh, algo más seco.)
-- Original: FN P90 (Full Auto)
-- Autor: areniporgen
-- Página: https://freesound.org/people/areniporgen/sounds/740896/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 2,15, 1,10 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-0,14 dB, pico a -2,08 dBFS).
-- Nota: Ráfagas reales de un FN P90 (subfusil de cadencia rápida, unos 900 disparos por minuto), no del Tipo 50 / PPSh.
+- Cambios: recortado desde el segundo 2,97, 0,70 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+3,26 dB, pico a -1,50 dBFS).
+- Nota: Último disparo de una ráfaga real de un FN P90 (subfusil de cadencia rápida, unos 900 disparos por minuto), no del Tipo 50 / PPSh.
 
 ## disparo_zb26.ogg
 
 - Clave: disparo_zb26 (Disparo del fusil ametrallador ZB vz. 26 del calibre 7,92: ritmo regular y seco.)
-- Original: S20-23 distant sound of a Bren machine gun.wav
-- Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/675591/
+- Original: short burst from a light machine gun
+- Autor: barryshamir
+- Página: https://freesound.org/people/barryshamir/sounds/834247/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 0,10, 1,59 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+9,06 dB, pico a -2,06 dBFS).
-- Nota: Ametralladora ligera Bren a cierta distancia (biblioteca antigua): la Bren deriva directamente del ZB vz. 26.
-
-## disparo_zb26__2.ogg
-
-- Clave: disparo_zb26 (Disparo del fusil ametrallador ZB vz. 26 del calibre 7,92: ritmo regular y seco.)
-- Original: S20-23 distant sound of a Bren machine gun.wav
-- Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/675591/
-- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 11,75, 1,58 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+5,31 dB, pico a -3,02 dBFS).
-- Nota: Ametralladora ligera Bren a cierta distancia (biblioteca antigua): la Bren deriva directamente del ZB vz. 26.
+- Cambios: recortado desde el segundo 1,06, 1,00 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+25,90 dB, pico a -1,50 dBFS).
+- Nota: La única grabación CC0 de una Bren está tomada tan lejos que sus tiros se funden; se usa una ametralladora ligera real grabada de cerca (su autor no dice el modelo): el último disparo de una ráfaga corta; no es el ZB vz. 26.
 
 ## disparo_sg43.ogg
 
@@ -151,8 +121,8 @@ Todas proceden de Freesound (freesound.org) y su página indica la licencia Crea
 - Autor: Cymeon
 - Página: https://freesound.org/people/Cymeon/sounds/205901/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 4,85, 0,93 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-0,08 dB, pico a -1,50 dBFS).
-- Nota: Ametralladora real disparando salvas en un rodaje (modelo sin precisar), no la Goriunov SG-43.
+- Cambios: recortado desde el segundo 28,53, 1,20 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+4,01 dB, pico a -1,50 dBFS).
+- Nota: Ametralladora real disparando salvas en un rodaje (modelo sin precisar; el último disparo de tres ráfagas), no la Goriunov SG-43.
 
 ## disparo_sg43__2.ogg
 
@@ -161,8 +131,8 @@ Todas proceden de Freesound (freesound.org) y su página indica la licencia Crea
 - Autor: Cymeon
 - Página: https://freesound.org/people/Cymeon/sounds/205901/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 6,05, 1,12 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-0,03 dB, pico a -1,50 dBFS).
-- Nota: Ametralladora real disparando salvas en un rodaje (modelo sin precisar), no la Goriunov SG-43.
+- Cambios: recortado desde el segundo 9,31, 1,20 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+3,04 dB, pico a -1,50 dBFS).
+- Nota: Ametralladora real disparando salvas en un rodaje (modelo sin precisar; el último disparo de tres ráfagas), no la Goriunov SG-43.
 
 ## disparo_sg43__3.ogg
 
@@ -171,18 +141,18 @@ Todas proceden de Freesound (freesound.org) y su página indica la licencia Crea
 - Autor: Cymeon
 - Página: https://freesound.org/people/Cymeon/sounds/205901/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 27,40, 1,49 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-3,66 dB, pico a -5,74 dBFS).
-- Nota: Ametralladora real disparando salvas en un rodaje (modelo sin precisar), no la Goriunov SG-43.
+- Cambios: recortado desde el segundo 6,50, 1,20 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+1,83 dB, pico a -1,50 dBFS).
+- Nota: Ametralladora real disparando salvas en un rodaje (modelo sin precisar; el último disparo de tres ráfagas), no la Goriunov SG-43.
 
 ## canones_mig15.ogg
 
 - Clave: canones_mig15 (Los cañones del MiG-15: golpes graves y lentos del 37 mezclados con el tableteo del 23.)
-- Original: G33-02_37mm Anti-Tank Gun.wav
-- Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/438508/
+- Original: Mk 46 30mm gun - automatic fire
+- Autor: qubodup
+- Página: https://freesound.org/people/qubodup/sounds/162259/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 3,55, 2,40 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+10,52 dB, pico a -1,64 dBFS).
-- Nota: Cañón de 37 mm (anticarro, desde tierra) y ráfaga de un cañón automático de 25 mm Bushmaster; no son los cañones N-37 y NR-23 del MiG-15 en vuelo.
+- Cambios: recortado desde el segundo 23,52, 1,00 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+4,06 dB, pico a -1,50 dBFS).
+- Nota: Disparo suelto de un cañón automático Mk 46 de 30 milímetros (vídeo del Gobierno de Estados Unidos); no son los cañones N-37 y NR-23 del MiG-15 en vuelo.
 
 ## motor_f86.ogg
 

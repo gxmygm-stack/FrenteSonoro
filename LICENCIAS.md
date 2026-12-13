@@ -78,6 +78,13 @@ El pack de ejemplo (data/sonidos/packs/ejemplo) se hizo con la misma herramienta
 
 El pack data/sonidos/packs/real_cc0 contiene 360 grabaciones reales sacadas de Freesound (freesound.org). Cada una tiene en su página la licencia Creative Commons 0 (CC0 1.0, dedicación al dominio público), y algunas proceden de vídeos del Gobierno de Estados Unidos, que son de dominio público. Se pueden usar, cambiar y repartir sin pedir permiso. Aun así, el archivo CREDITOS.md de esa carpeta da, para cada archivo, el título original, el autor o quien lo subió, la dirección de su página, la licencia y los cambios hechos (recorte, paso a mono, normalización y conversión a OGG).
 
+## Respuestas al impulso (eco grabado en lugares reales)
+
+La carpeta data/sonidos/ir contiene cinco respuestas al impulso que el juego usa para la reverberación por convolución. El archivo CREDITOS.md de esa carpeta da, para cada una, el lugar, los autores, la ficha, la licencia y los cambios hechos (paso a 48 kHz, silencio inicial quitado, cola recortada a 3 segundos como mucho y normalización).
+
+- ir_iglesia.wav, ir_hormigon.wav, ir_tunel.wav e ir_bosque.wav proceden de OpenAIR, la biblioteca abierta de respuestas al impulso (Open Acoustic Impulse Response Library) del Audiolab de la Universidad de York, y tienen la licencia Creative Commons Reconocimiento 4.0 Internacional (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/. Atribución, como piden sus fichas: www.openairlib.net; Audiolab, University of York. Iglesia: St Andrew's Church, por Damian T. Murphy. Hormigón: R1 Nuclear Reactor Hall (KTH, Estocolmo), por Dr. Damian T. Murphy. Túnel: Innocent Railway Tunnel (Edimburgo), por Andrew Chadwick y Simon Shelley. Bosque: Abies Grandis Forest, Wheldrake Wood (York), por Sinuo Feng, Frank Stevens, Andrew Chadwick y Richie Cully. Se han modificado como se indica arriba.
+- ir_metal.wav es «Elevator Interior IR», de djericmark en Freesound (https://freesound.org/people/djericmark/sounds/724550/), con licencia Creative Commons 0 (CC0 1.0).
+
 ## Música
 
 La música de serie (data/musica y la de los mods):

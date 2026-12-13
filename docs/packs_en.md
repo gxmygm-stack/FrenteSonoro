@@ -43,7 +43,7 @@ Version 1.2.0: 174 entries; 20 synthetic and 154 replaceable with packs. The 1.1
 
 Mods can also bring complete packs in `data/mods/<id>/packs/<pack>/`: they appear in the pack list in Options next to those in `data/sonidos/packs`. The example mod "Period Sound" brings the `archivo_1940` pack (the real recordings filtered like a 1940s newsreel).
 
-When you change the pack in Options, the bank reloads immediately.
+When you change the pack, the equalization or its strength in Options (and, with the stereo engine, the per-ear treble), the bank reloads in the background since 1.4.8 (`Banco.recargar`): worker threads read, decode and equalize, and the main thread installs the keys little by little, each with all its takes at once. The voice tells you when it starts, every 25% if it takes more than a second and when it finishes. Loops already playing keep their previous buffer until they start again. Each take of a shot must be a single shot: the game plays one take per shot, at the weapon's rate of fire.
 
 ### Pack format
 
