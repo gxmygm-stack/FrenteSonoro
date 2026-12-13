@@ -1,5 +1,5 @@
 {
-  "_info": "Traducción al chino simplificado del mod Las islas de la promesa.",
+  "_info": "《应许之岛》模组简体中文翻译目录。",
   "textos": {
     "16 de febrero de 1945. Casi tres años después de la rendición, el 503.º Regimiento Paracaidista salta sobre la meseta de Topside, en Corregidor, con un viento que arrastra a muchos contra los acantilados, mientras la infantería desembarca en Bottomside. Toma la isla posición a posición y aguanta. Corregidor 1945: la vuelta a la Roca. Mapa: Corregidor y el túnel Malinta. Combates con los Estados Unidos (503.º Paracaidista). Tus objetivos, en orden: 1. Captura la bandera de Punta Norte. 2. Captura la bandera de Batería Denver. 3. Captura la bandera de Colina del Depósito de Agua. 4. Defiende Colina del Depósito de Agua durante 90 segundos. Dificultad dificil. Tu equipo tiene 112 tickets.": "1945年2月16日。投降近三年后，第503伞兵团在科雷希多托普赛德高地伞降，大风把许多人刮向悬崖，同时步兵在巴顿赛德登陆。逐一夺取该岛阵地并守住。科雷希多1945：重返岩石要塞。地图：科雷希多与马林塔隧道。你为美国（第503伞兵团）作战。目标依次为：1. 夺取北角旗帜。2. 夺取丹佛炮台旗帜。3. 夺取水塔山旗帜。4. 防守水塔山90秒。难度：困难。你的队伍有112票。",
     "20 de octubre de 1944, diez de la mañana. La 24.ª División de Infantería desembarca en la playa Roja, junto a Palo, en el golfo de Leyte. Llega a la playa, toma la costa y silencia la batería que dispara sobre las lanchas. Esta tarde, el general MacArthur vadeará esta misma orilla. Leyte: la playa Roja. Mapa: Golfo de Leyte: la playa Roja. Combates con los Estados Unidos. Tus objetivos, en orden: 1. Llega a La playa. 2. Captura la bandera de Playa Roja. 3. Destruye La batería japonesa de la colina. 4. Captura la bandera de Palo. Dificultad normal. Tu equipo tiene 150 tickets.": "1944年10月20日上午十点。第24步兵师在莱特湾帕洛附近的红滩登陆。抵达海滩，夺取海岸，压制向登陆艇射击的炮台。今天下午，麦克阿瑟将军将在这片海岸涉水上岸。莱特：红滩。地图：莱特湾：红滩。你为美国作战。目标依次为：1. 抵达海滩。2. 夺取红滩旗帜。3. 摧毁山上的日军炮台。4. 夺取帕洛旗帜。难度：普通。你的队伍有150票。",
@@ -60,7 +60,7 @@
     "Estadounidenses, Scouts filipinos y el joven Ejército filipino en 1941 y 1942: fusiles Springfield y Enfield, el Thompson de tambor, el BAR, los carros M3 Stuart, los últimos cazas P-40 y autobuses requisados.": "1941年和1942年的美国人、菲律宾侦察兵和年轻的菲律宾军队：斯普林菲尔德和恩菲尔德步枪、弹鼓汤普森、BAR、M3斯图亚特坦克、最后的P-40战斗机和征用的巴士。",
     "Febrero de 1945. Un mes de combates casa por casa destruye la «perla de Oriente». Los infantes de marina japoneses se atrincheran tras las murallas españolas de Intramuros, y la ciudad paga el precio más alto.": "1945年2月。一个月的逐屋战斗摧毁了“东方之珠”。日本海军陆战队在因特拉穆罗斯的西班牙城墙后掘壕固守，城市付出了最高代价。",
     "Frases nuevas del mod «Las islas de la promesa». Las grabaciones irán en voces/<idioma>/<voz>/<clave>.ogg; la narración de la campaña, en voces/<idioma>/narrador/.": "“应许之岛”模组的新语音。录音放在 `voces/<语言>/<声音>/<键>.ogg`；战役旁白放在 `voces/<语言>/narrador/`。",
-    "Frente Sonoro (mod de ejemplo)": "Frente Sonoro（示例模组）",
+    "Frente Sonoro (mod de ejemplo)": "声临前线（示例模组）",
     "Fuerte Santiago": "圣地亚哥堡",
     "Fuerzas del Ejército de EE. UU. en el Lejano Oriente": "美国远东陆军部队",
     "Golfo de Leyte: la playa Roja": "莱特湾：红滩",

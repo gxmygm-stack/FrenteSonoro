@@ -1,5 +1,5 @@
 {
-  "_info": "Traducción al chino simplificado del mod Alas y seda.",
+  "_info": "《翅膀与丝绸》模组简体中文翻译目录。",
   "textos": {
     "10 de mayo de 1940, antes del amanecer. Once planeadores DFS 230 se posan sobre el techo del fuerte belga más moderno de Europa, con cargas huecas para sus cúpulas y casamatas.": "1940年5月10日黎明前。十一架DFS 230滑翔机降落在欧洲最现代化的比利时堡垒顶部，带着用于炸毁炮塔和暗堡的空心装药。",
     "10 de mayo de 1940, cuatro y veinticinco de la mañana. Tu planeador DFS 230 se ha posado sobre el techo del fuerte de Eben-Emael. Llega hasta el centro del fuerte, vuela con una carga hueca la casamata que apunta a los puentes del canal Alberto y vuelve a tu planeador. Eben-Emael: los planeadores del amanecer. Mapa: Eben-Emael. Combates con los Paracaidistas alemanes. Tus objetivos, en orden: 1. Llega a Cúpula 24. 2. Destruye La casamata Maastricht 2. 3. Llega a Base de Paracaidistas alemanes. Dificultad normal. Tu equipo tiene 150 tickets. Es de noche: se ve muy poco, para ti y para ellos.": "1940年5月10日凌晨四点二十五分。你的DFS 230滑翔机已降落在埃本-埃马尔堡垒顶部。到达堡垒中央，用空心装药炸毁控制阿尔贝运河桥梁的暗堡，然后回到滑翔机。埃本-埃马尔：黎明的滑翔机。地图：埃本-埃马尔。你为德国伞兵作战。目标依次为：1. 到达24号炮塔。2. 摧毁马斯特里赫特2号暗堡。3. 返回德国伞兵基地。普通难度。你方有150票。夜间：双方视野都很差。",
@@ -69,7 +69,7 @@
     "Explosión de una granada Gammon: casi un kilo de explosivo plástico, un golpe seco y enorme.": "加蒙手榴弹爆炸：近一公斤塑性炸药，干脆巨大的爆响。",
     "Fallschirmjäger de la Luftwaffe": "德国空军伞兵",
     "Frases nuevas del mod «Alas y seda». Las grabaciones irán en voces/<idioma>/<voz>/<clave>.ogg; la narración de la campaña, en voces/<idioma>/narrador/.": "“翅膀与丝绸”模组的新语音。录音放在voces/<语言>/<声音>/<键>.ogg；战役旁白在voces/<语言>/narrador/。",
-    "Frente Sonoro (mod de ejemplo)": "Frente Sonoro（示例模组）",
+    "Frente Sonoro (mod de ejemplo)": "声临前线（示例模组）",
     "Fuerte Hof van Holland": "荷兰霍夫堡",
     "Fusil FN Mauser modelo 1935": "FN毛瑟1935型步枪",
     "Fusil ametrallador FN modelo D": "FN D型自动步枪",

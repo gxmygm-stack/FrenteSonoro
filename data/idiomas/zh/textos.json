@@ -1,5 +1,5 @@
 {
- "_info": "Catálogo de traducción. Clave: texto en español; valor: la traducción (vacío = sin traducir, sale en español). Conserva los huecos {..}.",
+ "_info": "中文翻译目录。键：西班牙语原文；值：简体中文译文（空值表示未翻译，将显示原文）。请保留 {..} 占位符。",
  "textos": {
   " (bot)": "（机器人）",
   " (tuyo)": "（你的）",
