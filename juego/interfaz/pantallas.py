@@ -137,8 +137,8 @@ class MenuMods(Menu):
 		lista = self.mods.listar()
 		if not lista:
 			return [Opcion(tr("No hay mods instalados. Se ponen en la carpeta data/mods."), None, tr("Un mod es una carpeta con mapas, misiones, sonidos o armas nuevos. La guía de mods, en Manual y ayuda, explica cómo instalarlos."))]
-		return [Opcion(lambda m=m: f"{tr(m['nombre'])}, {tr('activo') if m['activo'] else tr('desactivado')}", lambda m=m: self._abrir(m),
-					   lambda m=m: tr(str(m.get("descripcion", "")))) for m in lista]
+		return [Opcion(lambda m=m: f"{tr(m['nombre'])}{tr(', {e}').format(e=tr('Activado') if m['activo'] else tr('Desactivado'))}",
+					   lambda m=m: self._abrir(m), lambda m=m: tr(str(m.get("descripcion", "")))) for m in lista]
 
 	def _abrir(self, m):
 		mods = self.mods
@@ -228,7 +228,7 @@ class MenuPartidaRapida(Menu):
 		out = [("", tr("el del mapa: {n}").format(n=self._ficha().get("equipos", {}).get(eq, {}).get("nombre", eq)))]
 		for n in (datos.naciones_de_era(self.era) if self.era else [k for k in datos.naciones() if not k.startswith("_")]):
 			d = datos.nacion(n)
-			out.append((n, f"{d.get('nombre', n)} ({tr(datos.eras().get(d.get('era', 'segunda_guerra'), ''))})" if not self.era else d.get("nombre", n)))
+			out.append((n, tr("{n} ({e})").format(n=d.get('nombre', n), e=tr(datos.eras().get(d.get('era', 'segunda_guerra'), ''))) if not self.era else d.get("nombre", n)))
 		return out
 
 	def _poner_era(self, v):
@@ -251,7 +251,7 @@ class MenuPartidaRapida(Menu):
 		ops = [
 			ajuste(tr("Batalla") if self.historicas else tr("Mapa"),
 				   [(f["id"], f["nombre"] + (tr(" (tuyo)") if f.get("_usuario") else "") +
-					 (f", {tr(datos.eras().get(f.get('guerra', ''), ''))}" if f.get("historico") else "") + _texto_aniversario(self.app, f)) for f in fichas],
+					 (tr(", {e}").format(e=tr(datos.eras().get(f.get('guerra', ''), ''))) if f.get("historico") else "") + _texto_aniversario(self.app, f)) for f in fichas],
 				   self.mapa, lambda v: setattr(self, "mapa", v), lambda: (catalogo.ficha(self.mapa) or {}).get("descripcion", "")),
 
 			ajuste(tr("Modo"), [("conquista", tr("Conquista")), ("equipos", tr("Combate por equipos"))], self.modo, lambda v: setattr(self, "modo", v),

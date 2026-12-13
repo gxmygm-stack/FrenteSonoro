@@ -80,9 +80,9 @@ class Opcion:
 	def texto_completo(self) -> str:
 		t = _txt(self.texto)
 		if self.valores is not None and self.valores:
-			t += ": " + _txt(self.valores[self.indice][1])
+			t += tr(": ") + _txt(self.valores[self.indice][1])
 		if self.casilla is not None:
-			t += ": " + (tr("activado") if self.casilla() else tr("desactivado"))
+			t += tr(": ") + (tr("activado") if self.casilla() else tr("desactivado"))
 		return t
 
 
