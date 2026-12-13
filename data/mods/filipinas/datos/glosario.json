@@ -1,70 +1,95 @@
 {
- "_info": "Términos del mod Filipinas (1.4.0): se añaden al glosario militar del juego.",
- "terminos": [
-  {
-   "id": "fil_scouts",
-   "es": {
-    "termino": "Scouts filipinos",
-    "definicion": "Soldados filipinos del ejército regular de Estados Unidos, veteranos y muy bien entrenados. Fueron la mejor tropa de la defensa de Bataán.",
-    "ejemplo": "El 57.º de Infantería, de Scouts filipinos, aguantó la primera embestida en los cañaverales de Mabatang."
-   },
-   "en": {
-    "term": "Philippine Scouts",
-    "definition": "Filipino soldiers of the regular United States Army, veteran and very well trained. They were the best troops in the defence of Bataan.",
-    "example": "The 57th Infantry, Philippine Scouts, held the first onslaught in the cane fields of Mabatang."
-   }
-  },
-  {
-   "id": "fil_usaffe",
-   "es": {
-    "termino": "USAFFE",
-    "definicion": "Fuerzas del Ejército de Estados Unidos en el Lejano Oriente: el mando que unió en 1941 al ejército estadounidense de Filipinas y al nuevo Ejército filipino.",
-    "ejemplo": "Los guerrilleros que se negaron a rendirse en 1942 siguieron diciendo que eran de la USAFFE."
-   },
-   "en": {
-    "term": "USAFFE",
-    "definition": "United States Army Forces in the Far East: the command that joined the US Army in the Philippines and the new Philippine Army in 1941.",
-    "example": "The guerrillas who refused to surrender in 1942 went on calling themselves USAFFE."
-   }
-  },
-  {
-   "id": "fil_marcha_muerte",
-   "es": {
-    "termino": "Marcha de la muerte de Bataán",
-    "definicion": "El traslado a pie de unos 70.000 prisioneros filipinos y estadounidenses tras la rendición de abril de 1942, bajo el sol, sin agua ni comida. Miles murieron por el camino.",
-    "ejemplo": "Muchos de los prisioneros que liberaron los rangers en Cabanatuan habían sobrevivido a la marcha de la muerte."
-   },
-   "en": {
-    "term": "Bataan Death March",
-    "definition": "The forced march of some 70,000 Filipino and American prisoners after the surrender of April 1942, under the sun, without water or food. Thousands died along the way.",
-    "example": "Many of the prisoners the Rangers freed at Cabanatuan had survived the Death March."
-   }
-  },
-  {
-   "id": "fil_bolo",
-   "es": {
-    "termino": "Bolo",
-    "definicion": "El machete filipino del campo, que la guerrilla usaba como arma cuando no había fusiles para todos.",
-    "ejemplo": "En el juego, el bolo es el arma cuerpo a cuerpo de la guerrilla filipina."
-   },
-   "en": {
-    "term": "Bolo",
-    "definition": "The Filipino farm machete, which the guerrillas used as a weapon when there were not enough rifles to go round.",
-    "example": "In the game, the bolo is the Filipino guerrillas' melee weapon."
-   }
-  },
-  {
-   "id": "fil_monzon",
-   "es": {
-    "termino": "Monzón",
-    "definicion": "La estación de lluvias torrenciales del sudeste de Asia. En Leyte, en otoño de 1944, convirtió los caminos en barro y retrasó la campaña.",
-    "ejemplo": "Con el monzón no se oyen los pasos ni se ve a veinte metros: los vehículos se atascan."
-   },
-   "en": {
-    "term": "Monsoon",
-    "definition": "The season of torrential rain in Southeast Asia. On Leyte in the autumn of 1944 it turned the roads into mud and slowed the campaign.",
-    "example": "In the monsoon you cannot hear footsteps or see twenty metres: vehicles bog down."
-   }
-  }
- ]
+  "_info": "Términos del mod Filipinas (1.4.0): se añaden al glosario militar del juego.",
+  "terminos": [
+    {
+      "id": "fil_scouts",
+      "es": {
+        "termino": "Scouts filipinos",
+        "definicion": "Soldados filipinos del ejército regular de Estados Unidos, veteranos y muy bien entrenados. Fueron la mejor tropa de la defensa de Bataán.",
+        "ejemplo": "El 57.º de Infantería, de Scouts filipinos, aguantó la primera embestida en los cañaverales de Mabatang."
+      },
+      "en": {
+        "term": "Philippine Scouts",
+        "definition": "Filipino soldiers of the regular United States Army, veteran and very well trained. They were the best troops in the defence of Bataan.",
+        "example": "The 57th Infantry, Philippine Scouts, held the first onslaught in the cane fields of Mabatang."
+      },
+      "zh": {
+        "termino": "菲律宾侦察兵",
+        "definicion": "美国正规军中的菲律宾士兵，老兵，训练有素。他们是巴丹防御中最好的部队。",
+        "ejemplo": "第57步兵团（菲律宾侦察兵）在马巴唐甘蔗林中顶住了第一次猛攻。"
+      }
+    },
+    {
+      "id": "fil_usaffe",
+      "es": {
+        "termino": "USAFFE",
+        "definicion": "Fuerzas del Ejército de Estados Unidos en el Lejano Oriente: el mando que unió en 1941 al ejército estadounidense de Filipinas y al nuevo Ejército filipino.",
+        "ejemplo": "Los guerrilleros que se negaron a rendirse en 1942 siguieron diciendo que eran de la USAFFE."
+      },
+      "en": {
+        "term": "USAFFE",
+        "definition": "United States Army Forces in the Far East: the command that joined the US Army in the Philippines and the new Philippine Army in 1941.",
+        "example": "The guerrillas who refused to surrender in 1942 went on calling themselves USAFFE."
+      },
+      "zh": {
+        "termino": "USAFFE",
+        "definicion": "美国远东陆军部队：1941年把驻菲律宾美军和新成立的菲律宾军队合并的指挥部。",
+        "ejemplo": "1942年拒绝投降的游击队员仍自称属于USAFFE。"
+      }
+    },
+    {
+      "id": "fil_marcha_muerte",
+      "es": {
+        "termino": "Marcha de la muerte de Bataán",
+        "definicion": "El traslado a pie de unos 70.000 prisioneros filipinos y estadounidenses tras la rendición de abril de 1942, bajo el sol, sin agua ni comida. Miles murieron por el camino.",
+        "ejemplo": "Muchos de los prisioneros que liberaron los rangers en Cabanatuan habían sobrevivido a la marcha de la muerte."
+      },
+      "en": {
+        "term": "Bataan Death March",
+        "definition": "The forced march of some 70,000 Filipino and American prisoners after the surrender of April 1942, under the sun, without water or food. Thousands died along the way.",
+        "example": "Many of the prisoners the Rangers freed at Cabanatuan had survived the Death March."
+      },
+      "zh": {
+        "termino": "巴丹死亡行军",
+        "definicion": "1942年4月投降后，约七万名菲律宾和美国战俘在烈日下徒步转移，没有水和食物。数千人死在途中。",
+        "ejemplo": "游骑兵在卡巴纳图安救出的许多战俘都熬过了死亡行军。"
+      }
+    },
+    {
+      "id": "fil_bolo",
+      "es": {
+        "termino": "Bolo",
+        "definicion": "El machete filipino del campo, que la guerrilla usaba como arma cuando no había fusiles para todos.",
+        "ejemplo": "En el juego, el bolo es el arma cuerpo a cuerpo de la guerrilla filipina."
+      },
+      "en": {
+        "term": "Bolo",
+        "definition": "The Filipino farm machete, which the guerrillas used as a weapon when there were not enough rifles to go round.",
+        "example": "In the game, the bolo is the Filipino guerrillas' melee weapon."
+      },
+      "zh": {
+        "termino": "波洛刀",
+        "definicion": "菲律宾农用砍刀，游击队在步枪不够时把它当武器。",
+        "ejemplo": "游戏里，波洛刀是菲律宾游击队的近战武器。"
+      }
+    },
+    {
+      "id": "fil_monzon",
+      "es": {
+        "termino": "Monzón",
+        "definicion": "La estación de lluvias torrenciales del sudeste de Asia. En Leyte, en otoño de 1944, convirtió los caminos en barro y retrasó la campaña.",
+        "ejemplo": "Con el monzón no se oyen los pasos ni se ve a veinte metros: los vehículos se atascan."
+      },
+      "en": {
+        "term": "Monsoon",
+        "definition": "The season of torrential rain in Southeast Asia. On Leyte in the autumn of 1944 it turned the roads into mud and slowed the campaign.",
+        "example": "In the monsoon you cannot hear footsteps or see twenty metres: vehicles bog down."
+      },
+      "zh": {
+        "termino": "季风",
+        "definicion": "东南亚的暴雨季节。1944年秋在莱特，它把道路变成泥浆，拖慢了战役。",
+        "ejemplo": "季风来临时，听不见脚步，也看不见二十米外：车辆会陷住。"
+      }
+    }
+  ]
 }

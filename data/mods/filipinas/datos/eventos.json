@@ -1,25 +1,27 @@
 {
- "_info": "Eventos del mod Filipinas (1.4.0): se añaden a los de serie por «id».",
- "eventos": [
-  {
-   "id": "fil_dia_del_valor",
-   "nombre": {
-    "es": "Día del Valor: la caída de Bataán",
-    "en": "Day of Valor: the fall of Bataan"
-   },
-   "fecha": "04-09",
-   "mapa": "filipinas_bataan",
-   "multiplicador": 1.5
-  },
-  {
-   "id": "fil_leyte",
-   "nombre": {
-    "es": "Aniversario del desembarco de Leyte",
-    "en": "Leyte landing anniversary"
-   },
-   "fecha": "10-20",
-   "mapa": "filipinas_leyte",
-   "multiplicador": 1.5
-  }
- ]
+  "_info": "Eventos del mod Filipinas (1.4.0): se añaden a los de serie por «id».",
+  "eventos": [
+    {
+      "id": "fil_dia_del_valor",
+      "nombre": {
+        "es": "Día del Valor: la caída de Bataán",
+        "en": "Day of Valor: the fall of Bataan",
+        "zh": "英勇日：巴丹陷落"
+      },
+      "fecha": "04-09",
+      "mapa": "filipinas_bataan",
+      "multiplicador": 1.5
+    },
+    {
+      "id": "fil_leyte",
+      "nombre": {
+        "es": "Aniversario del desembarco de Leyte",
+        "en": "Leyte landing anniversary",
+        "zh": "莱特登陆纪念日"
+      },
+      "fecha": "10-20",
+      "mapa": "filipinas_leyte",
+      "multiplicador": 1.5
+    }
+  ]
 }
