@@ -84,9 +84,9 @@ class Guerra:
 		antes = d[r["id"]]
 		if antes != ganador:
 			d[r["id"]] = ganador
-			frase = tr("Victoria de {b} en {r}: la región cambia de manos.").format(b=self.bando(ganador), r=tr(r["nombre"]))
+			frase = tr("Victoria de {b} en {r}: la región cambia de manos.").format(b=self.bando(ganador), r=r["nombre"])
 		else:
-			frase = tr("Victoria de {b} en {r}: la región sigue en sus manos.").format(b=self.bando(ganador), r=tr(r["nombre"]))
+			frase = tr("Victoria de {b} en {r}: la región sigue en sus manos.").format(b=self.bando(ganador), r=r["nombre"])
 		self.estado["historial"].append({"dia": self.estado["dia"], "region": r["id"], "ganador": ganador, "fecha": datetime.date.today().isoformat()})
 		self.estado["historial"] = self.estado["historial"][-200:]
 		self.estado["dia"] += 1
@@ -108,7 +108,7 @@ class Guerra:
 		frase = tr("Parte de guerra, {f}. Día {d}. {a}: {na} de {t} regiones. {b}: {nb}.").format(
 			f=texto(self.def_.get("nombre", self.id)), d=self.estado["dia"], a=self.bando("A"), na=cuenta["A"], b=self.bando("B"), nb=cuenta["B"], t=total)
 		if r:
-			frase += " " + tr("Hoy se combate por {r}.").format(r=tr(r["nombre"]))
+			frase += " " + tr("Hoy se combate por {r}.").format(r=r["nombre"])
 		return frase
 
 	def guardar(self) -> None:

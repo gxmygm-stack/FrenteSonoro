@@ -291,7 +291,7 @@ class _Generador:
 				cx, cy = rng.uniform(0.2, 0.8) * T, rng.uniform(0.3, 0.7) * T
 			if h[int(cy / CELDA), int(cx / CELDA)] < 1.5:
 				continue
-			self.towns.append({"nombre": tr(nombres[i % len(nombres)]), "pos": [cx, cy], "radio": 70})
+			self.towns.append({"nombre": nombres[i % len(nombres)], "pos": [cx, cy], "radio": 70})
 
 	def edificios(self, mapa: Mapa) -> None:
 		rng = self.rng
@@ -498,7 +498,7 @@ class _Generador:
 				mapa.zonas.append(Zona(nombre.capitalize(), x, y, 60, amb))
 		if getattr(self, "volcan", None):
 			vx, vy = self.volcan
-			mapa.zonas.append(Zona(tr(self.f.get("nombre_volcan")) if self.f.get("nombre_volcan") else tr("El volcán"), vx, vy, 0.12 * T, "montana"))
+			mapa.zonas.append(Zona(str(self.f.get("nombre_volcan") or tr("El volcán")), vx, vy, 0.12 * T, "montana"))
 
 	def _setos(self, mapa: Mapa) -> None:
 		"""El bocage normando: campos pequeños cercados por setos altos y espesos sobre taludes, con portillos."""

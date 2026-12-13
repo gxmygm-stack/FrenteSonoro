@@ -114,10 +114,7 @@ def activar(ident: str, si: bool) -> None:
 
 def leeme(m: dict) -> str:
 	from .i18n import actual
-	codigo = actual()
-	preferidos = (f"LEEME_{codigo}.txt", f"README_{codigo}.txt")
-	if codigo == "en":
-		preferidos += ("LEEME_en.txt", "README_en.txt", "README.txt")
+	preferidos = ("LEEME_en.txt", "README_en.txt", "README.txt") if actual() == "en" else ()
 	for nombre in preferidos + ("LEEME.txt", "LEEME.md", "README.txt"):
 		p = m["ruta"] / nombre
 		if p.exists():

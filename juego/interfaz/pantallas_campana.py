@@ -119,7 +119,7 @@ class MenuCampana(Menu):
 		self.app.poner(PantallaNarracion(self.app, titulo, campanas.texto(texto), clave))
 
 	def _personajes(self):
-		lineas = [f"{tr(p.get('nombre', ''))}: {campanas.texto(p.get('descripcion', ''))}" for p in self.c.get("personajes", [])]
+		lineas = [f"{p.get('nombre', '')}: {campanas.texto(p.get('descripcion', ''))}" for p in self.c.get("personajes", [])]
 		self.app.poner(Dialogo(self.app, tr("Personajes"), lineas))
 
 	def _mision(self, m):
