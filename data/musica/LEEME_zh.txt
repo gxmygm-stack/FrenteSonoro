@@ -1,4 +1,4 @@
-《声音前线》的音乐
+《声临前线》的音乐
 
 本文件夹存放游戏音乐。乐曲（文件名以 _flow_NN 结尾）根据项目提示词用 Google Flow Music 生成；早期按程序作曲的版本可用 herramientas\generar_musica.py 重现。要替换某首乐曲，可使用 herramientas\importar_musica.py，或直接把文件复制到对应文件夹。游戏中的每种情境都有一个子文件夹；进入该情境时，游戏会从对应文件夹中选一首播放。
 

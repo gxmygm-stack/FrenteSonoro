@@ -1,6 +1,6 @@
 FRENTE SONORO 1.4.7 —— 简体中文
 
-《声音前线》是一款以第二次世界大战和越南战争为背景的 3D 合成兵种战争音频游戏，面向盲人玩家。
+《声临前线》是一款以第二次世界大战和越南战争为背景的 3D 合成兵种战争音频游戏，面向盲人玩家。
 作者：Héctor J. Benítez Corredera。
 许可：非商业使用，须注明项目名称（代码：PolyForm Noncommercial 1.0.0，见 LICENSE；内容：CC BY-NC-SA 4.0，见 LICENCIA_CONTENIDOS.txt）。其他许可：LICENCIAS.md。
 
