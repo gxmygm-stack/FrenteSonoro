@@ -6,7 +6,7 @@
 
 - **版本：** 1.4.7
 - **平台：** 64 位 Windows 10 与 11，便携版（无需安装）
-- **语言：** 西班牙语、英语与简体中文（界面与主要文档）；录制语音为西班牙语和英语
+- **语言：** 西班牙语、英语与简体中文（界面与主要文档）；录制语音为西班牙语和英语，语音台词文本已提供中文
 - **作者：** Héctor J. Benítez Corredera
 - **许可：** 非商业使用并注明项目名称（代码 PolyForm Noncommercial 1.0.0；内容 CC BY-NC-SA 4.0）
 - **下载：** [版本发布页](https://github.com/hxebolax/FrenteSonoro/releases/latest)
