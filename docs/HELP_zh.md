@@ -13,13 +13,13 @@ protected `.fsd` files. Seven small `.py` modules fix names that the original co
 | Ten bundled mods' UI catalogues | 2,108 entries, 100 % of each mod's English catalogue |
 | Base campaigns (`data/campanas/*.json`) | 13 of 13, 740 nodes |
 | Mod campaigns | 9 of 9, 387 nodes (22 campaigns in total, 1,127 nodes) |
-| HTML manuals (`data/docs/*.html`) | 7 of 7, 2,093 blocks |
+| HTML manuals (`data/docs/*_zh.html`) | 7 of 7, 2,093 blocks; Spanish originals kept as fallback |
 | Base map / mission / operation metadata | 49 maps, 9 missions, 15 operations: names, descriptions, teams, flags, towns, zones, secrets |
 | Mod map / mission / operation metadata | 45 maps, 27 missions, 12 operations: same fields, 100 % covered by the mod catalogues |
 | Voice-line text (`data/voces/frases.json` and each mod) | 82 base lines + 114 mod lines, all with Chinese text |
 | Bundled mods | 10 of 10: UI, campaigns, events, glossary, rules/challenges, full `LEEME_zh.txt` |
 | Developer guides | `docs/mods_zh.md`, `docs/packs_zh.md`, `docs/traducir_zh.md` |
-| Player/developer docs | `README_zh.md`, `LEEME_zh.txt`, folder guides, `docs/HELP_zh.md` |
+| Player/developer docs | `README_zh.md`, `LEEME_zh.txt`, `CHANGELOG_zh.md`, folder guides, `docs/HELP_zh.md` |
 
 Totals: **6,984 UI/data catalogue entries** (4,876 base + 2,108 mod), **196 voice-line strings**, **22 campaigns /
 1,127 nodes**, **7 manuals**, **94 maps**, **36 standalone missions**, **27 operations**.
@@ -136,9 +136,10 @@ and the language is discovered because the folder contains `textos.json`.
 - Voice text: 82/82 base lines and 114/114 mod lines carry `"zh"`; no line is left without Chinese text.
 - Mod data: every event and glossary term has a `"zh"` object; `gran_guerra` rules and `sonido_de_epoca`
   challenges too.
-- Manual check: 7/7 HTML files have `lang="zh-CN"`, every extracted block contains Chinese, `strong`, `kbd`, `a`,
-  `ul`, `li`, `code`, `p`, `h1`–`h3`, `table`, `tr` and `td` open/close counts match the source, and all internal
-  anchors (`#menus`, `#orientacion`, `#explorador`, `#mando`, `#mezcla`…) still resolve.
+- Manual check: 7/7 `*_zh.html` files have `lang="zh-CN"`, every extracted block contains Chinese, `strong`, `kbd`,
+  `a`, `ul`, `li`, `code`, `p`, `h1`–`h3`, `table`, `tr` and `td` open/close counts match the source, all internal
+  anchors (`#menus`, `#orientacion`, `#explorador`, `#mando`, `#mezcla`…) still resolve, and internal links point
+  to the `_zh.html` siblings. The Spanish originals are unchanged.
 - Release check with `FRENTE_DATA` pointed at the installed game: all ten mods appear with Chinese names, all 22
   campaigns return a Chinese title through `campanas.texto()`, and `tr()` returns Chinese for mod weapons, maps
   and zones.
