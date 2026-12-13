@@ -72,8 +72,8 @@ def packs() -> list[dict]:
 			if existe(f):
 				try:
 					info = leer_json(f)
-					out.append({"id": d.name, "nombre": info.get("nombre", d.name), "autor": info.get("autor", ""), "descripcion": info.get("descripcion", ""),
-								"licencia": info.get("licencia", "")})
+					out.append({"id": d.name, "nombre": tr(info.get("nombre", d.name)), "autor": tr(info.get("autor", "")), "descripcion": tr(info.get("descripcion", "")),
+								"licencia": tr(info.get("licencia", ""))})
 				except (OSError, ValueError):
 					log.warning("Pack ilegible: %s", d, exc_info=True)
 	return out
