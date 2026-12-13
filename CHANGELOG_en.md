@@ -2,7 +2,7 @@
 
 All important changes to Sound Front are recorded here. The format follows the idea of "Keep a Changelog" and versions follow semantic versioning. The news for players, in plain language, is in data/docs/novedades_en.html.
 
-## 1.4.8, in preparation
+## 1.4.8, 2026-12-13
 
 ### Poland at war (issue 4)
 
@@ -52,7 +52,7 @@ All important changes to Sound Front are recorded here. The format follows the i
 - Echoes from nearby walls (juego/audio/reflexiones.py): your footsteps, your shots, the click of the cane (Alt+Q) and the voices next to you come back from walls less than 15 metres away, according to their material. An open door is a gap from which nothing comes back.
 - Anchored ambiences (juego/audio/ambiente_mundo.py): the surf on the real shore, the leaves in the treetops, the front from where the fighting is and the rain depending on where you are.
 - Echo recorded in real places (convolution): the game ships five impulse responses in data/sonidos/ir. Church: St Andrew's Church; bunker: the R1 nuclear reactor hall in Stockholm; tunnel: Innocent Railway Tunnel in Edinburgh; forest: Wheldrake Wood in York (these four from OpenAIR, University of York, CC BY 4.0); armoured vehicle cockpit: the inside of a lift (Freesound, CC0). Authors, changes and licences in data/sonidos/ir/CREDITOS.md and in LICENSES_en.md. Where there is no recording, the calculated echo is still used.
-- Head tracking with OpenTrack (juego/audio/seguimiento_cabeza.py), submenu "Head tracking (OpenTrack)": output "UDP over network", address 127.0.0.1 and port 4242, with a webcam or headphones with a gyroscope. Only the hearing turns, never the weapon. Off by default.
+- Head tracking with OpenTrack (juego/audio/seguimiento_cabeza.py), submenu "Head tracking (OpenTrack)": output "UDP over network", address 127.0.0.1 and port 4242, with a webcam or headphones with a gyroscope. Only the hearing turns, never the weapon. Off by default. A ready-made package is a separate download (OpenTrack 2026.1.0 portable, webcam, Android phone or iPhone app, Pause key to center and automatic start with the game): https://xebolax.synology.me/FrenteSonoro/OpenTrack-para-FrenteSonoro.zip
 - Listening mode: holding the 7 key while still and crouched or prone lowers the ambience and distant combat and raises nearby footsteps, reloads and rustles. On the controller it has no default button: assign it in Options, Controller, Buttons on foot.
 - Options, Controller, "Environmental vibration": the controller vibrates with bullets that graze you (more on their side), ricochets off your armour, the blast wave, your vehicle's bumps and crashes, the plane's buffeting before a stall and a deep rumble when an enemy tank is less than 50 metres away. On by default.
 - 46 new sounds with real CC0 recordings from Freesound. The realism ones are added by herramientas/sonidos_realismo.py, each with a fallback sound: bullet crack and whistle, ricochets and penetrations on armour, casings and grenades by surface, falling debris, shrapnel, blast wave, suspension, skids, a coughing engine, ammunition cooking off, wind on the fuselage, wildlife, rain on the roof, the leaves and metal, waves, clothing, going prone, bipod, last rounds in the magazine and a hot barrel. The other three are the Chinese roar and bugle and a crowd on the shore. The built-in catalogue now has 382 sounds. Credits in data/sonidos/packs/real_cc0/CREDITOS.md.

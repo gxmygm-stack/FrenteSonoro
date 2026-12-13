@@ -121,6 +121,8 @@ def jugar(escenario: dict) -> dict:
 			probados += 1
 			s = j.f.sim.soldados.get(j.jid)
 			if s is None or s.vehiculo is not None:
+				frames(90)                                 # en un vehículo (barco, destructor) no se teletransporta, pero el
+				j.baliza = None                            # tiempo pasa: nadie elige 12 destinos en el mismo instante
 				continue
 			d = b.destino
 			destino = [d[0] + 2.5, d[1], j.mapa.suelo(d[0] + 2.5, d[1], (d[2] if len(d) > 2 else 0) + 1)[0]]

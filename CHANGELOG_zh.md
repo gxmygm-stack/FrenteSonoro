@@ -2,7 +2,7 @@
 
 《声临前线》的所有重要变更都记录在这里。格式沿用“Keep a Changelog”的思路，版本号遵循语义化版本。面向玩家、用通俗语言写的更新内容在 `data/docs/novedades.html`。
 
-## 1.4.8，准备中
+## 1.4.8，2026-12-13
 
 ### 战争中的波兰（问题 4）
 
@@ -52,7 +52,7 @@
 - 附近墙壁的回声（`juego/audio/reflexiones.py`）：你的脚步、你的射击、手杖的敲击声（Alt+Q）和身边的人声，会从 15 米以内的墙壁按其材料反射回来。敞开的门是一个缺口，那边没有任何回声。
 - 固定位置的环境声（`juego/audio/ambiente_mundo.py`）：海浪在真实的岸边，树叶在树冠上，前线声来自真正交战的地方，雨声取决于你所在的位置。
 - 在真实地点录制的回声（卷积）：游戏在 `data/sonidos/ir` 中附带五个脉冲响应。教堂：St Andrew's Church；地堡：斯德哥尔摩 R1 核反应堆大厅；隧道：爱丁堡的 Innocent Railway Tunnel；森林：约克的 Wheldrake Wood（以上四个来自约克大学的 OpenAIR，CC BY 4.0）；装甲车辆驾驶舱：一部电梯的内部（Freesound，CC0）。作者、修改和许可证见 `data/sonidos/ir/CREDITOS.md` 和 LICENSES_zh.md。没有录音的地方仍使用计算出的回声。
-- 使用 OpenTrack 的头部追踪（`juego/audio/seguimiento_cabeza.py`），子菜单“头部追踪（OpenTrack）”：输出选“UDP over network”，地址 127.0.0.1，端口 4242，可用网络摄像头或带陀螺仪的耳机。只转动听觉，绝不转动武器。默认关闭。
+- 使用 OpenTrack 的头部追踪（`juego/audio/seguimiento_cabeza.py`），子菜单“头部追踪（OpenTrack）”：输出选“UDP over network”，地址 127.0.0.1，端口 4242，可用网络摄像头或带陀螺仪的耳机。只转动听觉，绝不转动武器。默认关闭。 另有已配置好的下载包（OpenTrack 2026.1.0 便携版，摄像头、安卓手机或 iPhone 应用，Pause 键居中，随游戏自动启动）：https://xebolax.synology.me/FrenteSonoro/OpenTrack-para-FrenteSonoro.zip
 - 聆听模式：静止并蹲下或卧倒时按住 7 键，环境声和远处的战斗声降低，附近的脚步、换弹和摩擦声升高。手柄上默认没有按键：在“选项”→“手柄”→“步行按键”中分配。
 - “选项”→“手柄”→“环境振动”：子弹擦过你时手柄振动（擦过的那一侧更强），还有装甲上的跳弹、冲击波、载具的颠簸和碰撞、飞机失速前的抖动，以及敌方坦克在 50 米以内时的低沉震动。默认开启。
 - 46 个新声音，来自 Freesound 的 CC0 真实录音。真实感声音由 `herramientas/sonidos_realismo.py` 添加，每个都有一个后备声音：子弹的爆裂声和呼啸声、装甲上的跳弹和穿透、按地面区分的弹壳和手榴弹、落下的碎石、弹片、冲击波、悬挂、侧滑、咳嗽般的发动机、弹药殉爆、机身上的风声、动物、落在屋顶、树叶和金属上的雨、海浪、衣物、卧倒、两脚架、弹匣最后几发和过热的枪管。另外三个是中国士兵的呐喊、冲锋号和岸边的人群。自带目录现在有 382 个声音。致谢见 `data/sonidos/packs/real_cc0/CREDITOS.md`。

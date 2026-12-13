@@ -2,7 +2,7 @@
 
 Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue la idea de «Keep a Changelog» y las versiones siguen el versionado semántico. Las novedades para jugadores, en lenguaje sencillo, están en data/docs/novedades.html.
 
-## 1.4.8, en preparación
+## 1.4.8, 2026-12-13
 
 ### Polonia en la guerra (incidencia 4)
 
@@ -52,7 +52,7 @@ Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue
 - Ecos de las paredes cercanas (juego/audio/reflexiones.py): tus pasos, tus disparos, el chasquido del bastón (Alt+Q) y las voces de al lado vuelven desde las paredes a menos de 15 metros, según su material. Una puerta abierta es un hueco del que no vuelve nada.
 - Ambientes anclados (juego/audio/ambiente_mundo.py): el oleaje en la orilla de verdad, las hojas en las copas, el frente desde donde se combate y la lluvia según dónde estés.
 - Eco grabado en lugares reales (convolución): el juego trae cinco respuestas al impulso en data/sonidos/ir. Iglesia: St Andrew's Church; búnker: sala del reactor nuclear R1 de Estocolmo; túnel: Innocent Railway Tunnel de Edimburgo; bosque: Wheldrake Wood de York (las cuatro de OpenAIR, Universidad de York, CC BY 4.0); cabina de los blindados: interior de un ascensor (Freesound, CC0). Autores, cambios y licencias en data/sonidos/ir/CREDITOS.md y en LICENCIAS.md. Donde no hay grabación sigue el eco calculado.
-- Seguimiento de cabeza con OpenTrack (juego/audio/seguimiento_cabeza.py), submenú «Seguimiento de cabeza (OpenTrack)»: salida «UDP over network», dirección 127.0.0.1 y puerto 4242, con una webcam o con auriculares con giróscopo. Gira solo el oído, nunca el arma. Desactivado de fábrica.
+- Seguimiento de cabeza con OpenTrack (juego/audio/seguimiento_cabeza.py), submenú «Seguimiento de cabeza (OpenTrack)»: salida «UDP over network», dirección 127.0.0.1 y puerto 4242, con una webcam o con auriculares con giróscopo. Gira solo el oído, nunca el arma. Desactivado de fábrica. Paquete ya configurado para descargar aparte (OpenTrack 2026.1.0 portable, webcam, móvil Android o app de iPhone, tecla Pausa para centrar y arranque automático con el juego): https://xebolax.synology.me/FrenteSonoro/OpenTrack-para-FrenteSonoro.zip
 - Modo escucha: mantener la tecla 7 quieto y agachado o tumbado baja el ambiente y el combate lejano y sube los pasos, las recargas y los roces cercanos. En el mando no tiene botón de fábrica: se pone en Opciones, Mando, Botones a pie.
 - Opciones, Mando, «Vibración del entorno»: el mando vibra con las balas que te rozan (más por su lado), los rebotes en tu blindaje, la onda expansiva, los baches y choques de tu vehículo, el traqueteo del avión antes de la pérdida y un temblor grave cuando un tanque enemigo está a menos de 50 metros. Activada de fábrica.
 - 46 sonidos nuevos con grabaciones reales CC0 de Freesound. Los de realismo los añade herramientas/sonidos_realismo.py, con un sonido de respaldo para cada uno: restallido y silbido de las balas, rebotes y penetraciones en el blindaje, casquillos y granadas según el suelo, cascotes, metralla, onda expansiva, suspensión, derrapes, motor que tose, munición que estalla, viento en el fuselaje, fauna, lluvia en el tejado, las hojas y el metal, olas, ropa, cuerpo a tierra, bípode, últimas balas del cargador y cañón caliente. Los otros tres son el clamor y la corneta chinos y una multitud en la orilla. El catálogo de serie tiene ya 382 sonidos. Créditos en data/sonidos/packs/real_cc0/CREDITOS.md.

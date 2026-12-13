@@ -1,5 +1,7 @@
 # Frente Sonoro
 
+**Español** · [English](README_en.md) · [简体中文](README_zh.md)
+
 **Audiojuego bélico en 3D de armas combinadas, pensado para jugarse entero sin ver la pantalla.**
 
 Infantería, blindados, aviones, helicópteros y barcos comparten el mismo campo de batalla en la Segunda Guerra Mundial y en la guerra de Vietnam. Todo se juega de oído: sonido binaural, voz por el lector de pantalla, línea braille y ayudas de orientación en cada mecánica.
@@ -11,15 +13,13 @@ Infantería, blindados, aviones, helicópteros y barcos comparten el mismo campo
 - **Licencia:** uso no comercial nombrando al proyecto (código PolyForm Noncommercial 1.0.0; contenidos CC BY-NC-SA 4.0)
 - **Descarga:** [página de versiones](https://github.com/hxebolax/FrenteSonoro/releases/latest)
 
-English version: [README_en.md](README_en.md).
-Versión en chino simplificado: [README_zh.md](README_zh.md).
-
 Frente Sonoro es un juego original inspirado en la amplitud de las grandes batallas de armas combinadas. No usa mapas, sonidos, logotipos, personajes ni código de ningún juego comercial.
 
 ## Índice
 
 **Para jugadores**
 
+- [Novedades de la 1.4.8](#novedades-de-la-148)
 - [Empezar en cinco minutos](#empezar-en-cinco-minutos)
 - [Requisitos](#requisitos)
 - [Lo que vas a encontrar](#lo-que-vas-a-encontrar)
@@ -52,11 +52,23 @@ Frente Sonoro es un juego original inspirado en la amplitud de las grandes batal
 - [Contribuir](#contribuir)
 - [Documentación técnica](#documentación-técnica)
 
-**Además:** [Créditos](#créditos) · [Apoyar el proyecto](#apoyar-el-proyecto) · [Licencia](#licencia)
+**Además:** [Créditos](#créditos) · [Apoyar el proyecto](#apoyar-el-proyecto) · [Licencia](#licencia) · [Colaboradores](#colaboradores)
 
 ---
 
 # Para jugadores
+
+## Novedades de la 1.4.8
+
+La versión más grande hasta ahora ([notas completas](https://github.com/hxebolax/FrenteSonoro/releases/tag/v1.4.8), [novedades para jugadores](data/docs/novedades.html), [registro de cambios](CHANGELOG.md)):
+
+- **Polonia en la guerra:** cuatro ejércitos nuevos (Polonia en 1939, en Occidente y en el Este, y la Alemania de 1939-1940), dieciocho mapas históricos, cinco campañas polacas, la campaña «Sesenta y tres días» del levantamiento de Varsovia en el mod «La resistencia» y seis operaciones.
+- **El ejército chino:** China de 1937-1942, la Fuerza X de Birmania y el Japón de 1937-1938; el sable dadao, seis mapas históricos, dos operaciones y la campaña «Ocho años».
+- **Física realista propia:** balas con caída, frenado y viento, penetración según el material, blindaje por caras con rebotes y averías, granadas que rebotan, onda expansiva, vehículos con masa y pendiente, y cráteres.
+- **Sonido 3D realista:** un submenú de veinte ajustes con efecto Doppler, agudos que se pierden con la distancia, ecos de las paredes cercanas, eco grabado en lugares reales (convolución), cabina y blindaje, oclusión por material, ambientes anclados, fauna, balas que chasquean y explosiones por capas. Modo escucha (tecla 7) y vibración del entorno en el mando.
+- **Seguimiento de cabeza con OpenTrack:** giras la cabeza y el sonido gira contigo, con una webcam o un móvil. Hay un [paquete ya configurado](https://xebolax.synology.me/FrenteSonoro/OpenTrack-para-FrenteSonoro.zip) para descargar aparte.
+- **Lo pedido en los foros:** cambiar el pack o la ecualización ya no congela el juego, cada grabación de arma es un solo disparo, minas antipersona para el ingeniero, el tabulador solo a tiro y estadísticas más claras.
+- **Idiomas:** el juego completo en chino simplificado, y lo que falte en un idioma sale en inglés.
 
 ## Empezar en cinco minutos
 
@@ -102,12 +114,13 @@ No hay instalación: tus opciones, perfiles y partidas se guardan en la carpeta 
 - Supresión que se siente: bajo fuego intenso el sonido se apaga, se oyen la respiración y el latido. Se puede ajustar o quitar.
 - Sonido 3D realista (1.4.8), cada parte con su casilla en Opciones, Sonido y música, «Realismo del sonido 3D»: efecto Doppler, agudos que se pierden con la distancia, eco de cada sitio, cabina y blindaje, oclusión según el material, ambientes en su sitio del mundo, fauna que se calla con los disparos, explosiones por capas, cadencia exacta de las armas y tres perfiles de mezcla. La bala que pasa da su chasquido justo por donde pasa.
 - Ecos de las paredes cercanas, como la ecolocalización: tus pasos, tus disparos y el bastón vuelven desde las paredes. Modo escucha (tecla 7, mantenida, quieto y agachado o tumbado) para oír los pasos cercanos.
-- Seguimiento de cabeza con OpenTrack (salida «UDP over network», 127.0.0.1, puerto 4242): con una webcam o unos auriculares con giróscopo, giras la cabeza y el sonido gira con ella.
+- Eco grabado en lugares reales (convolución): una iglesia, un búnker, un túnel, un bosque y una cabina metálica, con respuestas al impulso de OpenAIR (Universidad de York) y Freesound.
+- Seguimiento de cabeza con OpenTrack (salida «UDP over network», 127.0.0.1, puerto 4242): con una webcam o un móvil, giras la cabeza y el sonido gira con ella. El [paquete «OpenTrack para Frente Sonoro»](https://xebolax.synology.me/FrenteSonoro/OpenTrack-para-FrenteSonoro.zip) lo trae todo ya configurado, con instrucciones en español, inglés y chino.
+- Música orquestal propia para cada situación y cada época, también en los mods: 83 piezas generadas con Google Flow Music a partir de los prompts del proyecto, y más de 570 frases de voz grabadas en cada idioma: radio, órdenes, gritos de combate, cuartel general y narración de campañas.
 
 ### Física realista
 
 Desde la 1.4.8 el juego tiene su propia física, la misma en el juego sin conexión y en el servidor. Las balas vuelan con su velocidad real, caen, frenan con el aire y se las lleva el viento; atraviesan setos y madera, pero no la piedra. Los carros tienen blindaje por caras, con rebotes según el ángulo y averías de orugas, ruedas, motor y torreta. Las granadas rebotan según el suelo, la onda expansiva tumba y empuja, y las bombas abren cráteres que sirven de cobertura. El viento mueve paracaídas, humo, balas, obuses y aviones, y los vehículos tienen masa, sienten la pendiente y el barro y derrapan sin volcar nunca. La ayuda de puntería y los bots corrigen la caída y el adelanto.
-- Música orquestal propia para cada situación y cada época, también en los mods: 83 piezas generadas con Google Flow Music a partir de los prompts del proyecto, y más de 570 frases de voz grabadas en cada idioma: radio, órdenes, gritos de combate, cuartel general y narración de campañas.
 
 ### Orientación sin vista
 
@@ -156,7 +169,7 @@ Desde la 1.4.8 el juego tiene su propia física, la misma en el juego sin conexi
 
 ### Aprender a jugar
 
-- Siete tutoriales guiados: moverse y orientarse, combate, clases, vehículos terrestres, aviación, desembarco y tu primera conquista. Mayúsculas + K repite la instrucción y Mayúsculas + O da una pista.
+- Doce tutoriales guiados y en orden: moverse y orientarse; combate a pie; tus armas y las granadas; clases, equipo y escuadra; vehículos de tierra; armas fijas; aviación; bombardear desde el avión; helicópteros; desembarco y barcos; el destructor; y tu primera conquista. Mayúsculas + K repite la instrucción y Mayúsculas + O da una pista.
 - Laboratorio de sonido 3D y biblioteca para escuchar cada sonido del juego.
 - Campo de tiro y retos de oído con medallas: de dónde viene el disparo, qué arma es, a qué distancia y qué vehículo se acerca.
 - Glosario militar, Arsenal con las armas y vehículos de cada ejército, dificultad adaptativa opcional y ayudas que se retiran solas a medida que aprendes.
@@ -329,10 +342,10 @@ Todas las herramientas funcionan sin ventana ni sonido. Se ejecutan desde la car
 
 | Herramienta | Qué comprueba |
 |---|---|
-| `pytest pruebas` | Más de 340 pruebas: núcleo, mundo, simulación, IA, red, audio, interfaz, mods, sonidos y aprendizaje |
+| `pytest pruebas` | Casi 600 pruebas: núcleo, mundo, simulación, IA, red, audio, interfaz, mods, sonidos y aprendizaje |
 | `herramientas\jugar_automatico.py --todo` | Juega acelerado todas las campañas, misiones, mapas y batallas (con `FRENTE_TODOS_LOS_MODS=1`, también los mods) y anota excepciones y errores |
 | `herramientas\recorrer_pantallas.py [--idioma en]` | Un robot entra en todas las pantallas y cambia todas las opciones |
-| `herramientas\resolver_tutoriales.py` | Un robot completa los siete tutoriales con sus condiciones reales |
+| `herramientas\resolver_tutoriales.py` | Un robot completa los doce tutoriales con sus condiciones reales |
 | `herramientas\probar_generadores.py` | Genera 30 mapas y 15 misiones y comprueba que se pueden jugar |
 | `herramientas\probar_red.py [--voz --exe ...]` | Servidor dedicado con cuatro clientes, reconexión, mensajes basura y chat de voz |
 | `herramientas\vigilar_voz.py` | Juega tutoriales, campañas, misiones, batallas y mods probando la baliza y avisa si el lector repite frases sin parar |
@@ -444,3 +457,18 @@ Puedes usar, copiar, modificar y repartir Frente Sonoro y sus versiones modifica
 - Hasta la versión 1.3.1, el código se publicó con la licencia GPL-3.0.
 
 Se distribuye sin ninguna garantía. Los componentes de terceros, los sonidos, la música y las voces tienen sus propias licencias, recogidas en [LICENCIAS.md](LICENCIAS.md).
+
+## Colaboradores
+
+Frente Sonoro crece gracias a quienes lo juegan, lo prueban y aportan. Gracias de corazón a quienes han colaborado en GitHub:
+
+| Colaborador | Aportación |
+|---|---|
+| [gxmygm-stack](https://github.com/gxmygm-stack) | La traducción completa al chino simplificado: la interfaz, las 22 campañas, los 10 mods y los 7 manuales, y sus correcciones posteriores (peticiones de cambio 2, 3, 6 y 7). |
+| [MichalBrajer123](https://github.com/MichalBrajer123) | La propuesta de los soldados polacos y de una campaña polaca, con su historia (incidencia 4). Prepara las voces en polaco. |
+| [piano777wzy](https://github.com/piano777wzy) | La propuesta del ejército chino y de una física realista, que dieron lugar a los dos en la 1.4.8 (incidencia 5). |
+| [jcandler1991](https://github.com/jcandler1991) | Pidió el juego en inglés (incidencia 1), el origen de la traducción completa. |
+
+Y en los foros: sandon, de audiogames.net, que completó el catálogo en inglés; Def-Leppard, por sus ideas y avisos; y todas las personas de los foros en español y en inglés que cuentan lo que falla y lo que echan de menos.
+
+¿Quieres colaborar? Lee [CONTRIBUTING.md](CONTRIBUTING.md).

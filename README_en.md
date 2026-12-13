@@ -1,5 +1,7 @@
 # Frente Sonoro
 
+[Español](README.md) · **English** · [简体中文](README_zh.md)
+
 **A 3D combined-arms war audio game, designed to be played entirely without looking at the screen.**
 
 Infantry, armour, aircraft, helicopters and ships share the same battlefield in the Second World War and the Vietnam War. Everything is played by ear: binaural sound, speech through your screen reader, braille display support and orientation aids for every mechanic.
@@ -11,14 +13,13 @@ Infantry, armour, aircraft, helicopters and ships share the same battlefield in 
 - **Licence:** non-commercial use crediting the project (code PolyForm Noncommercial 1.0.0; content CC BY-NC-SA 4.0)
 - **Download:** [releases page](https://github.com/hxebolax/FrenteSonoro/releases/latest)
 
-Versión en español: [README.md](README.md).
-
 Frente Sonoro is an original game inspired by the scale of large combined-arms battles. It uses no maps, sounds, logos, characters or code from any commercial game.
 
 ## Contents
 
 **For players**
 
+- [What's new in 1.4.8](#whats-new-in-148)
 - [Get started in five minutes](#get-started-in-five-minutes)
 - [Requirements](#requirements)
 - [What you will find](#what-you-will-find)
@@ -51,11 +52,23 @@ Frente Sonoro is an original game inspired by the scale of large combined-arms b
 - [Contributing](#contributing)
 - [Technical documentation](#technical-documentation)
 
-**Also:** [Credits](#credits) · [Supporting the project](#supporting-the-project) · [Licence](#licence)
+**Also:** [Credits](#credits) · [Supporting the project](#supporting-the-project) · [Licence](#licence) · [Contributors](#contributors)
 
 ---
 
 # For players
+
+## What's new in 1.4.8
+
+The biggest release so far ([full notes](https://github.com/hxebolax/FrenteSonoro/releases/tag/v1.4.8), [what's new for players](data/docs/novedades_en.html), [changelog](CHANGELOG_en.md)):
+
+- **Poland at war:** four new armies (Poland in 1939, in the West and in the East, and Germany 1939-1940), eighteen historical maps, five Polish campaigns, the campaign "Sixty-three days" about the Warsaw Uprising in the "Resistance" mod, and six operations.
+- **The Chinese army:** China 1937-1942, X Force in Burma and Japan 1937-1938; the dadao sword, six historical maps, two operations and the campaign "Eight years".
+- **Realistic physics of its own:** bullets with drop, drag and wind, penetration by material, armour by face with ricochets and damaged subsystems, bouncing grenades, blast waves, vehicles with mass and slope, and craters.
+- **Realistic 3D sound:** a submenu of twenty settings with the Doppler effect, treble lost with distance, echoes from nearby walls, echo recorded in real places (convolution), cabin and armour, occlusion by material, anchored ambiences, wildlife, cracking bullets and layered explosions. Listening mode (key 7) and environment rumble on the controller.
+- **Head tracking with OpenTrack:** turn your head and the sound turns with you, with a webcam or a phone. A [ready-made package](https://xebolax.synology.me/FrenteSonoro/OpenTrack-para-FrenteSonoro.zip) is a separate download.
+- **What you asked for in the forums:** changing the pack or the equalization no longer freezes the game, every weapon recording is a single shot, anti-personnel mines for the engineer, Tab only within range, and clearer statistics.
+- **Languages:** the whole game in Simplified Chinese, and anything missing in a language falls back to English.
 
 ## Get started in five minutes
 
@@ -103,12 +116,13 @@ The interface is in Spanish by default; choose English in Options, General, Lang
 - Suppression you can feel: under heavy fire the sound dulls and you hear your breathing and heartbeat. It can be adjusted or turned off.
 - Realistic 3D sound (1.4.8), each part with its own checkbox in Options, Sound and music, "Realistic 3D sound": Doppler effect, high frequencies that fade with distance, the echo of each place, cockpit and armour, occlusion by material, ambient sounds anchored in the world, wildlife that falls silent with gunfire, layered explosions, exact rate of fire and three mix profiles. A passing bullet cracks right where it passes.
 - Echoes from nearby walls, like echolocation: your footsteps, your shots and the cane come back from the walls. Listening mode (the 7 key, held down, still and crouched or prone) to hear nearby footsteps.
-- Head tracking with OpenTrack (output "UDP over network", 127.0.0.1, port 4242): with a webcam or headphones with a gyroscope, you turn your head and the sound turns with it.
+- Echo recorded in real places (convolution): a church, a bunker, a tunnel, a forest and a metal cabin, with impulse responses from OpenAIR (University of York) and Freesound.
+- Head tracking with OpenTrack (output "UDP over network", 127.0.0.1, port 4242): with a webcam or a phone, you turn your head and the sound turns with it. The ["OpenTrack for Sound Front" package](https://xebolax.synology.me/FrenteSonoro/OpenTrack-para-FrenteSonoro.zip) has everything already set up, with instructions in Spanish, English and Chinese.
+- Original orchestral music for each situation and era, mods included: 83 pieces generated with Google Flow Music from the project's own prompts, and more than 570 recorded voice lines in each language: radio, orders, battle cries, headquarters and campaign narration.
 
 ### Realistic physics
 
 Since 1.4.8 the game has its own physics, identical in the offline game and on the server. Bullets fly at their real speed, drop, slow down in the air and drift with the wind; they go through hedges and wood, but not stone. Tanks have armour by faces, with ricochets depending on the angle and damage to tracks, wheels, engine and turret. Grenades bounce according to the ground, the blast wave knocks you down and pushes you, and bombs open craters that serve as cover. The wind moves parachutes, smoke, bullets, shells and planes, and vehicles have mass, feel the slope and the mud and skid without ever rolling over. The aim assist and the bots correct for drop and lead.
-- Original orchestral music for each situation and era, mods included: 83 pieces generated with Google Flow Music from the project's own prompts, and more than 570 recorded voice lines in each language: radio, orders, battle cries, headquarters and campaign narration.
 
 ### Orientation without sight
 
@@ -157,7 +171,7 @@ Since 1.4.8 the game has its own physics, identical in the offline game and on t
 
 ### Learning to play
 
-- Seven guided tutorials: moving and orientation, combat, classes, ground vehicles, aviation, amphibious landing and your first conquest. Shift + K repeats the instruction and Shift + O gives a hint.
+- Twelve guided tutorials, in order: movement and orientation; infantry combat; your weapons and grenades; classes, gear and squad; land vehicles; fixed weapons; aviation; bombing from the plane; helicopters; landings and ships; the destroyer; and your first conquest. Shift + K repeats the instruction and Shift + O gives a hint.
 - A 3D sound lab and a library to listen to every sound in the game.
 - A shooting range and listening challenges with medals: where the shot came from, which weapon it is, how far away, and which vehicle is approaching.
 - A military glossary, an Arsenal with each army's weapons and vehicles, optional adaptive difficulty and aids that fade out as you learn.
@@ -332,10 +346,10 @@ All tools run without a window or sound. Run them from the project folder with `
 
 | Tool | What it checks |
 |---|---|
-| `pytest pruebas` | More than 340 tests: core, world, simulation, AI, network, audio, interface, mods, sounds and learning |
+| `pytest pruebas` | Almost 600 tests: core, world, simulation, AI, network, audio, interface, mods, sounds and learning |
 | `herramientas\jugar_automatico.py --todo` | Plays every campaign, mission, map and battle at high speed (with `FRENTE_TODOS_LOS_MODS=1`, the mods too) and records exceptions and errors |
 | `herramientas\recorrer_pantallas.py [--idioma en]` | A robot visits every screen and changes every option |
-| `herramientas\resolver_tutoriales.py` | A robot completes the seven tutorials with their real conditions |
+| `herramientas\resolver_tutoriales.py` | A robot completes the twelve tutorials with their real conditions |
 | `herramientas\probar_generadores.py` | Generates 30 maps and 15 missions and checks they are playable |
 | `herramientas\probar_red.py [--voz --exe ...]` | Dedicated server with four clients, reconnection, garbage messages and voice chat |
 | `herramientas\vigilar_voz.py` | Plays tutorials, campaigns, missions, battles and mods testing the route beacon and warns if the screen reader repeats phrases non-stop |
@@ -449,3 +463,18 @@ You may use, copy, modify and share Frente Sonoro and modified versions for non-
 - Up to version 1.3.1, the code was released under the GPL-3.0.
 
 It is provided without any warranty. Third-party components, sounds, music and voices have their own licences, listed in [LICENCIAS.md](LICENCIAS.md).
+
+## Contributors
+
+Frente Sonoro grows thanks to the people who play it, test it and contribute. Heartfelt thanks to everyone who has contributed on GitHub:
+
+| Contributor | Contribution |
+|---|---|
+| [gxmygm-stack](https://github.com/gxmygm-stack) | The complete Simplified Chinese translation: the interface, the 22 campaigns, the 10 mods and the 7 manuals, and later fixes (pull requests 2, 3, 6 and 7). |
+| [MichalBrajer123](https://github.com/MichalBrajer123) | The proposal for Polish soldiers and a Polish campaign, with their history (issue 4). Preparing the Polish voices. |
+| [piano777wzy](https://github.com/piano777wzy) | The proposal for the Chinese army and realistic physics, which led to both in 1.4.8 (issue 5). |
+| [jcandler1991](https://github.com/jcandler1991) | Asked for the game in English (issue 1), the start of the complete translation. |
+
+And in the forums: sandon, from audiogames.net, who completed the English catalogue; Def-Leppard, for ideas and reports; and everyone in the Spanish and English forums who tells us what fails and what they miss.
+
+Want to contribute? Read [CONTRIBUTING_en.md](CONTRIBUTING_en.md).
