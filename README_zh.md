@@ -395,7 +395,7 @@ terceros/               OpenAL Soft 及其许可
 - [地图与任务格式](docs/mapas_y_misiones.md) · [战役剧本](docs/guia_guion_campanas.md)
 - [声音包、音乐与语音](docs/packs_zh.md) · [如何制作模组](docs/mods_zh.md) · [翻译](docs/traducir_zh.md)
 - [玩家测试指南](docs/guia_pruebas_con_jugadores.md)
-- [CHANGELOG.md](CHANGELOG.md) · [LICENCIAS.md](LICENCIAS.md)
+- [CHANGELOG_zh.md](CHANGELOG_zh.md)（中文变更日志） · [CHANGELOG.md](CHANGELOG.md)（西班牙语原文） · [LICENCIAS.md](LICENCIAS.md)
 
 ---
 
