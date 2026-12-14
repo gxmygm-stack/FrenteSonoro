@@ -17,7 +17,7 @@
    },
    "suministros": {
     "nombre": "Contenedores de armas",
-    "descripcion": "Los Ju 52 dejan caer contenedores con paracaídas de colores: munición para quien esté cerca durante 90 segundos. Algunos caen donde no deben.",
+    "descripcion": "Los Ju 52 dejan caer contenedores con paracaídas de colores: munición para quien esté cerca hasta el final de la partida. Algunos caen donde no deben.",
     "sonido": "motor_ju52"
    },
    "refuerzos": {
@@ -41,7 +41,7 @@
    },
    "suministros": {
     "nombre": "Reabastecimiento desde los Dakota",
-    "descripcion": "Los Dakota pasan bajos entre el fuego antiaéreo y sueltan cestos y contenedores: munición para quien esté cerca durante 90 segundos.",
+    "descripcion": "Los Dakota pasan bajos entre el fuego antiaéreo y sueltan cestos y contenedores: munición para quien esté cerca hasta el final de la partida.",
     "sonido": "motor_c47"
    },
    "refuerzos": {
@@ -65,7 +65,7 @@
    },
    "suministros": {
     "nombre": "Lanzamiento de los C-47",
-    "descripcion": "Los C-47 sueltan paquetes con paracaídas sobre la zona: munición para quien esté cerca durante 90 segundos.",
+    "descripcion": "Los C-47 sueltan paquetes con paracaídas sobre la zona: munición para quien esté cerca hasta el final de la partida.",
     "sonido": "motor_c47"
    },
    "refuerzos": {

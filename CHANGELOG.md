@@ -8,6 +8,7 @@ Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue
 
 - Tutorial del destructor (lo avisó tyrion-lannister en el foro): el barco empezaba mirando a la costa, a 140 metros, y al acelerar como pide el paso 2 se varaba. Ahora un barco que empieza parado en un tutorial mira hacia donde tiene más agua de su calado por delante (en el cabo de la tormenta, unos 670 metros hacia el oeste).
 - El paso 3 del mismo tutorial («da media vuelta») decía «frena y vira», y parado un barco gira a menos de 2 grados por segundo: la media vuelta tardaba minuto y medio sin que se oyera nada. Ahora pide virar sin pararse, avisa cada 45 grados de cuánto se lleva girado y, si estás parado con el timón metido, te dice que des máquina.
+- La caja de suministros del comandante (lo preguntó alexelobo en el foro): solo se anunciaba una vez al caer y luego no sonaba ni salía en ningún sitio, así que costaba llegar a ella. Ahora se queda en tierra toda la partida («duracion» 0 en data/datos/comandante.json y en los mods, cuyas descripciones cambian en los tres idiomas), con un máximo de 4 por bando (la más vieja se retira). Sale en la lista de la baliza (B) y suena cada 3 segundos durante su primer minuto y medio y, después, mientras la baliza te lleva a ella; al caer, el aviso dice cómo marcarla. Funciona igual en red: el cliente la apunta con el aviso de la caída.
 
 ### Traducción al chino (PR 8, de gxmygm-stack)
 
@@ -16,7 +17,7 @@ Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue
 
 ### Pruebas
 
-- pruebas/test_149_tutorial_destructor.py.
+- pruebas/test_149_tutorial_destructor.py y pruebas/test_149_caja_suministros.py.
 - Cada prueba usa sus propias opciones de fábrica en una carpeta temporal (variable FRENTE_CONFIG): una prueba de red guardaba el último puerto en data/config/opciones.json de quien juega, y unas pruebas heredaban opciones cambiadas por otras.
 
 ## 1.4.8, 2026-12-13

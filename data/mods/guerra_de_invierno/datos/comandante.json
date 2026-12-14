@@ -23,7 +23,7 @@
    },
    "suministros": {
     "nombre": "Pulkas de suministros",
-    "descripcion": "Esquiadores tiran de trineos bajos, las pulkas, cargados de munición: reponen munición a quien esté cerca durante 90 segundos.",
+    "descripcion": "Esquiadores tiran de trineos bajos, las pulkas, cargados de munición: reponen munición a quien esté cerca hasta el final de la partida.",
     "retraso": 16,
     "suministro": 250,
     "sonido": "esquis_nieve"

@@ -8,6 +8,7 @@ All important changes to Sound Front are recorded here. The format follows the i
 
 - Destroyer tutorial (reported by tyrion-lannister on the forum): the ship started facing the coast, 140 metres away, and ran aground when you accelerated as step 2 asks. Now a ship that starts a tutorial stopped faces the direction with the most water of its draught ahead (on Storm Cape, about 670 metres to the west).
 - Step 3 of the same tutorial ("turn right round") said "brake and turn", and a stopped ship turns at less than 2 degrees per second: the turn took a minute and a half with nothing to hear. Now it asks you to turn without stopping, tells you every 45 degrees how far you have turned and, if you are stopped with the helm over, tells you to give it some engine.
+- The commander's supply crate (asked about by alexelobo on the forum): it was only announced once when it landed and then made no sound and appeared nowhere, so it was hard to reach. Now it stays on the ground for the rest of the round ("duracion" 0 in data/datos/comandante.json and in the mods, whose descriptions change in all three languages), with at most 4 per side (the oldest is removed). It appears in the beacon list (B) and sounds every 3 seconds during its first minute and a half and, later, while the beacon is taking you to it; when it lands, the announcement says how to mark it. It works the same online: the client records it from the landing event.
 
 ### Chinese translation (PR 8, by gxmygm-stack)
 
@@ -16,7 +17,7 @@ All important changes to Sound Front are recorded here. The format follows the i
 
 ### Tests
 
-- pruebas/test_149_tutorial_destructor.py.
+- pruebas/test_149_tutorial_destructor.py and pruebas/test_149_caja_suministros.py.
 - Each test uses its own factory options in a temporary folder (FRENTE_CONFIG variable): a network test saved the last port in the player's data/config/opciones.json, and some tests inherited options changed by others.
 
 ## 1.4.8, 2026-12-13

@@ -26,7 +26,7 @@
    },
    "suministros": {
     "nombre": "Barca de munición",
-    "descripcion": "Una lancha de pescadores trae cajas de munición y latas de granadas a la costa más cercana al punto: repone munición durante 90 segundos.",
+    "descripcion": "Una lancha de pescadores trae cajas de munición y latas de granadas a la costa más cercana al punto: repone munición hasta el final de la partida.",
     "retraso": 16,
     "sonido": "ac_motor_espadarte"
    },
@@ -57,7 +57,7 @@
    },
    "suministros": {
     "nombre": "Fardos desde el dirigible",
-    "descripcion": "Un dirigible suelta fardos de munición con paracaídas sobre el punto: repone munición a quien esté cerca durante 90 segundos.",
+    "descripcion": "Un dirigible suelta fardos de munición con paracaídas sobre el punto: repone munición a quien esté cerca hasta el final de la partida.",
     "sonido": "ac_motor_dirigible"
    },
    "refuerzos": {

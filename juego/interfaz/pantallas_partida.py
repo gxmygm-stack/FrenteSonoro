@@ -378,6 +378,17 @@ class MenuBaliza(Menu):
 		m = j.estado.get("mision")
 		if m and m.get("pos"):
 			ops.append(Opcion(tr("Objetivo de la misión"), poner(tr("el objetivo"), m["pos"])))
+		frente = getattr(j, "frente", None)
+		for c in (frente.cajas_vigentes() if frente is not None else []):
+			# 1.4.9 (foro): la caja de suministros en tierra; la baliza lleva hasta ella y, mientras, la caja suena.
+			rel = ayudas.relativa(p, j.rumbo_oyente(), c["pos"], False)
+			texto = (tr("{n}, quedan {s} segundos, {r}").format(n=c["nombre"], s=max(1, int(c["hasta"] - j.t)), r=rel) if math.isfinite(c["hasta"])
+					 else tr("{n}, {r}").format(n=c["nombre"], r=rel))
+
+			def a_caja(c=c):
+				poner(c["nombre"], c["pos"])()
+				c["baliza"] = j.baliza
+			ops.append(Opcion(texto, a_caja))
 		for b in j.estado.get("banderas", []):
 			dueño = tr("nuestra") if b["dueño"] == mi else tr("neutral") if b["dueño"] == "neutral" else tr("enemiga")
 			pos = (b["pos"][0], b["pos"][1], j.mapa.altura(*b["pos"]))

@@ -22,6 +22,7 @@ from .frente import ajustes
 
 EQUIPOS = ("A", "B")
 TIPOS = ("artilleria", "humo", "reconocimiento", "suministros", "refuerzos")
+MAX_CAJAS = 4             # 1.4.9: cajas de suministros que un bando puede tener a la vez en tierra (la más vieja se va)
 
 
 def habilidades_de(nacion: str = "") -> dict:
@@ -291,9 +292,14 @@ class Mando:
 		elif tipo == "reconocimiento":
 			self._foto(e, h)
 		elif tipo == "suministros":
-			dur = float(h.get("duracion", 90))
-			caja = {"pos": e["pos"], "equipo": e["equipo"], "hasta": sim.t + dur, "radio": float(h.get("radio", 12))}
+			# 1.4.9 (foro): «duracion» 0 o menos es una caja que se queda en tierra toda la partida (la de serie y las
+			# de los mods); cada bando tiene como mucho MAX_CAJAS a la vez y la más vieja se retira.
+			dur = float(h.get("duracion", 0) or 0)
+			caja = {"pos": e["pos"], "equipo": e["equipo"], "hasta": sim.t + dur if dur > 0 else math.inf, "radio": float(h.get("radio", 12))}
 			self.cajas.append(caja)
+			propias = [c for c in self.cajas if c["equipo"] == e["equipo"]]
+			for vieja in propias[:-MAX_CAJAS]:
+				self.cajas.remove(vieja)
 			self.f.logistica.añadir_suministro(e["equipo"], e["pos"], float(h.get("suministro", 300)))
 			sim.evento("cmd_suministros", pos=e["pos"], equipo=e["equipo"], duracion=dur, habilidad=e["hab"], **self._sonido(h))
 

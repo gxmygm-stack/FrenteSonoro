@@ -243,7 +243,7 @@
   "Avión de observación": "Observation aircraft",
   "Un biplano de observación sobrevuela la zona y su observador anota lo que ve; a la vuelta deja caer un mensaje lastrado. Marca a los enemigos de ese momento para todo tu bando; la información envejece.": "An observation biplane flies over the area and its observer notes what he sees; on the way back he drops a weighted message. It marks the enemies there at that moment for your whole side; the information gets old.",
   "Columna de porteadores": "Carrying party",
-  "Una columna de porteadores sube por la trinchera de comunicación con cajas de munición y de granadas: repone munición a quien esté cerca durante 90 segundos. Nadie lanza cajas en paracaídas en 1916.": "A carrying party comes up the communication trench with boxes of ammunition and grenades: it resupplies anyone nearby for 90 seconds. Nobody drops crates by parachute in 1916.",
+  "Una columna de porteadores sube por la trinchera de comunicación con cajas de munición y de granadas: repone munición a quien esté cerca hasta el final de la partida. Nadie lanza cajas en paracaídas en 1916.": "A carrying party comes up the communication trench with boxes of ammunition and grenades: it resupplies anyone nearby until the end of the round. Nobody drops crates by parachute in 1916.",
   "Batallón de reserva": "Reserve battalion",
   "Un batallón de reserva sube a primera línea por las trincheras de comunicación: tu bando gana tickets (hasta 20). Se oyen los silbatos de los oficiales.": "A reserve battalion comes up to the front line through the communication trenches: your side gains tickets (up to 20). You hear the officers' whistles.",
   "aguacero": "downpour",

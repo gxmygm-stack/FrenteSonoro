@@ -47,11 +47,11 @@
   },
   "suministros": {
    "nombre": "Lanzamiento de suministros",
-   "descripcion": "Cae una caja con paracaídas: repone munición a quien esté cerca durante 90 segundos y suma suministro al puesto avanzado más cercano.",
+   "descripcion": "Cae una caja con paracaídas: repone munición a quien esté cerca hasta el final de la partida y suma suministro al puesto avanzado más cercano.",
    "coste": 50,
    "recarga": 90,
    "retraso": 10,
-   "duracion": 90,
+   "duracion": 0,
    "radio": 12,
    "suministro": 300,
    "objetivo": true

@@ -20,8 +20,8 @@
    },
    "suministros": {
     "nombre": "Camión de intendencia",
-    "descripcion": "Un camión trae de la retaguardia munición y media ración: repone munición a quien esté cerca durante 60 segundos. En Bataán no hay paracaídas, solo lo poco que cruza desde Corregidor.",
-    "duracion": 60,
+    "descripcion": "Un camión trae de la retaguardia munición y media ración: repone munición a quien esté cerca hasta el final de la partida. En Bataán no hay paracaídas, solo lo poco que cruza desde Corregidor.",
+    "duracion": 0,
     "suministro": 150,
     "recarga": 150,
     "sonido": "motor_camion"
@@ -61,7 +61,7 @@
    },
    "suministros": {
     "nombre": "Lanzamiento aliado",
-    "descripcion": "Un avión aliado deja caer en paracaídas armas y munición para la guerrilla, como en 1944 y 1945: repone munición a quien esté cerca durante 90 segundos."
+    "descripcion": "Un avión aliado deja caer en paracaídas armas y munición para la guerrilla, como en 1944 y 1945: repone munición a quien esté cerca hasta el final de la partida."
    },
    "refuerzos": {
     "nombre": "Guerrilleros de los barrios",

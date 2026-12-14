@@ -32,11 +32,11 @@
    },
    "suministros": {
     "nombre": "Munición de reserva de las lanchas",
-    "descripcion": "Lo poco que cabía en las lanchas: munición para 60 segundos a quien esté cerca. En una incursión no hay más.",
+    "descripcion": "Lo poco que cabía en las lanchas: munición a quien esté cerca hasta el final de la partida. En una incursión no hay más.",
     "coste": 60,
     "recarga": 150,
     "retraso": 15,
-    "duracion": 60,
+    "duracion": 0,
     "suministro": 100,
     "sonido": "motor_barca"
    },
@@ -76,9 +76,9 @@
    },
    "suministros": {
     "nombre": "Depósito en la nieve",
-    "descripcion": "Un depósito de munición enterrado en la nieve tras el lanzamiento: repone munición durante 60 segundos.",
+    "descripcion": "Un depósito de munición enterrado en la nieve tras el lanzamiento: repone munición hasta el final de la partida.",
     "retraso": 15,
-    "duracion": 60,
+    "duracion": 0,
     "suministro": 100,
     "sonido": "esquis_deslizar"
    },
@@ -97,7 +97,7 @@
    },
    "suministros": {
     "nombre": "Camión de munición",
-    "descripcion": "Un camión del cuartel trae cajas de munición al punto: repone munición durante 90 segundos.",
+    "descripcion": "Un camión del cuartel trae cajas de munición al punto: repone munición hasta el final de la partida.",
     "retraso": 12,
     "sonido": "motor_camion"
    },

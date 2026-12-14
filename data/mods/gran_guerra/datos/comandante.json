@@ -31,7 +31,7 @@
    },
    "suministros": {
     "nombre": "Columna de porteadores",
-    "descripcion": "Una columna de porteadores sube por la trinchera de comunicación con cajas de munición y de granadas: repone munición a quien esté cerca durante 90 segundos. Nadie lanza cajas en paracaídas en 1916.",
+    "descripcion": "Una columna de porteadores sube por la trinchera de comunicación con cajas de munición y de granadas: repone munición a quien esté cerca hasta el final de la partida. Nadie lanza cajas en paracaídas en 1916.",
     "retraso": 20,
     "suministro": 200,
     "sonido": "paso_barro"

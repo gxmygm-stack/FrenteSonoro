@@ -17,7 +17,7 @@
    },
    "suministros": {
     "nombre": "Lanzamiento desde un C-119",
-    "descripcion": "Un avión de carga C-119, el «vagón volante», deja caer cajas de munición en paracaídas: repone munición a quien esté cerca durante 90 segundos."
+    "descripcion": "Un avión de carga C-119, el «vagón volante», deja caer cajas de munición en paracaídas: repone munición a quien esté cerca hasta el final de la partida."
    },
    "refuerzos": {
     "nombre": "Batallón de reemplazo",
@@ -65,7 +65,7 @@
    },
    "suministros": {
     "nombre": "Porteadores",
-    "descripcion": "Una fila de porteadores llega a pie con cajas de munición y granadas a la espalda: repone munición a quien esté cerca durante 90 segundos.",
+    "descripcion": "Una fila de porteadores llega a pie con cajas de munición y granadas a la espalda: repone munición a quien esté cerca hasta el final de la partida.",
     "retraso": 25,
     "suministro": 200,
     "sonido": "paso_hielo"
@@ -89,7 +89,7 @@
    },
    "suministros": {
     "nombre": "Carros de bueyes con munición",
-    "descripcion": "De noche, para escapar de los aviones, llegan carros de bueyes cargados de munición: reponen munición a quien esté cerca durante 90 segundos.",
+    "descripcion": "De noche, para escapar de los aviones, llegan carros de bueyes cargados de munición: reponen munición a quien esté cerca hasta el final de la partida.",
     "retraso": 22,
     "suministro": 220,
     "sonido": "paso_tierra"

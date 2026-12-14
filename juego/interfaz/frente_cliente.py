@@ -56,6 +56,7 @@ class ClienteFrente:
 		self.detector = False
 		self._t_mina = -9.0
 		self._ultimo_progreso = -1
+		self.cajas: list[dict] = []          # 1.4.9: cajas de suministros de mi bando que aún reponen (para oírlas y la baliza)
 		sim = getattr(juego.f, "sim", None)
 		if sim is not None and getattr(sim, "frente", None) is not None:
 			try:
@@ -106,6 +107,25 @@ class ClienteFrente:
 			self._asumir = False
 			self._asumir_solo = True              # lo pide el juego, no la persona: si no hay comandante en este modo, en silencio
 			self.j.acciones.append("cmd_asumir")
+		self._sonar_cajas()
+
+	PERIODO_CAJA = 3.0                       # cada cuántos segundos suena una caja de suministros
+	CAJA_SUENA_SOLA = 90.0                   # los primeros segundos en tierra suena siempre; luego, si la baliza va a ella
+
+	def _sonar_cajas(self) -> None:
+		"""1.4.9 (foro): la caja de suministros suena para encontrarla de oído: siempre en su primer minuto y medio en
+		tierra y, después, mientras la baliza te lleva a ella (dura toda la partida y no debe sonar sin parar)."""
+		t = self.j.t
+		self.cajas = [c for c in self.cajas if c["hasta"] > t]
+		for c in self.cajas:
+			if t < c["proximo"]:
+				continue
+			if t - c["t0"] < self.CAJA_SUENA_SOLA or (c.get("baliza") is not None and getattr(self.j, "baliza", None) is c["baliza"]):
+				c["proximo"] = t + self.PERIODO_CAJA
+				self._sonar("municion", c["pos"], 0.9, ref=10.0, maximo=250.0)
+
+	def cajas_vigentes(self) -> list[dict]:
+		return [c for c in self.cajas if c["hasta"] > self.j.t]
 
 	# ------------------------------------------------------------------ teclas
 	def accion(self, aid: str) -> bool:
@@ -253,10 +273,24 @@ class ClienteFrente:
 		self._sonar(e.get("sonido") or "suministros_caida", e.get("pos"), 1.0, ref=20.0, maximo=800.0)
 		if e.get("equipo") == self.mi_equipo():
 			propio = self._nombre_propio(e)
-			if propio:
-				self.voz.aviso(tr("{h} {d}: munición durante {s} segundos.").format(h=propio, d=self._rel(e.get("pos")), s=int(e.get("duracion", 0))), 2, 8)
+			pos = e.get("pos")
+			if pos:
+				x, y = float(pos[0]), float(pos[1])
+				z = float(pos[2]) if len(pos) > 2 else 0.0
+				dur = float(e.get("duracion", 0) or 0)
+				self.cajas.append({"pos": (x, y, z), "hasta": self.j.t + dur if dur > 0 else math.inf, "t0": self.j.t, "proximo": self.j.t + 2.0,
+								   "nombre": propio or tr("Caja de suministros")})
+				from ..simulacion.comandante import MAX_CAJAS
+				del self.cajas[:-MAX_CAJAS]
+			dur = int(e.get("duracion", 0) or 0)
+			if dur > 0:
+				texto = (tr("{h} {d}: munición durante {s} segundos.").format(h=propio, d=self._rel(e.get("pos")), s=dur) if propio else
+						 tr("Suministros lanzados {d}: munición durante {s} segundos.").format(d=self._rel(e.get("pos")), s=dur))
 			else:
-				self.voz.aviso(tr("Suministros lanzados {d}: munición durante {s} segundos.").format(d=self._rel(e.get("pos")), s=int(e.get("duracion", 0))), 2, 8)
+				texto = (tr("{h} {d}: la caja se queda en tierra toda la partida.").format(h=propio, d=self._rel(e.get("pos"))) if propio else
+						 tr("Suministros lanzados {d}: la caja se queda en tierra toda la partida.").format(d=self._rel(e.get("pos"))))
+			pista = tr("Suena al caer; para ir a ella, márcala con la baliza, {t}.").format(t=self.app.teclado.texto_teclas("baliza"))
+			self.voz.aviso(texto + " " + pista, 2, 8)
 
 	def _nombre_propio(self, e) -> str:
 		"""El nombre de la habilidad de mi bando si un mod la ha cambiado (columna de porteadores, autobús de Shetland...);

@@ -35,7 +35,7 @@
    },
    "suministros": {
     "nombre": "Lanzamiento del SOE",
-    "descripcion": "Un bombardero de Londres deja caer contenedores en paracaídas sobre el claro señalado con hogueras: Sten, munición y explosivo para 90 segundos.",
+    "descripcion": "Un bombardero de Londres deja caer contenedores en paracaídas sobre el claro señalado con hogueras: Sten, munición y explosivo hasta el final de la partida.",
     "retraso": 25,
     "suministro": 200
    },
@@ -79,7 +79,7 @@
    },
    "suministros": {
     "nombre": "El autobús de Shetland",
-    "descripcion": "Un pesquero noruego llega de las Shetland con armas y munición escondidas bajo la pesca: repone munición durante 90 segundos.",
+    "descripcion": "Un pesquero noruego llega de las Shetland con armas y munición escondidas bajo la pesca: repone munición hasta el final de la partida.",
     "retraso": 25,
     "suministro": 200,
     "sonido": "motor_barca"
@@ -124,7 +124,7 @@
    },
    "suministros": {
     "nombre": "Lanzamiento aliado sobre Varsovia",
-    "descripcion": "Halifax y Liberator con tripulaciones polacas, llegados desde Italia, dejan caer contenedores sobre la Ciudad Vieja: munición durante 90 segundos. Muchos caen del lado alemán.",
+    "descripcion": "Halifax y Liberator con tripulaciones polacas, llegados desde Italia, dejan caer contenedores sobre la Ciudad Vieja: munición hasta el final de la partida. Muchos caen del lado alemán.",
     "retraso": 30,
     "suministro": 200
    },
@@ -158,7 +158,7 @@
    },
    "suministros": {
     "nombre": "Columna de mulas",
-    "descripcion": "Una columna de mulas sube con cajas de munición capturada al enemigo: repone munición durante 90 segundos.",
+    "descripcion": "Una columna de mulas sube con cajas de munición capturada al enemigo: repone munición hasta el final de la partida.",
     "retraso": 25,
     "suministro": 200,
     "sonido": "paso_tierra"
@@ -183,7 +183,7 @@
    },
    "suministros": {
     "nombre": "Convoy de abastecimiento",
-    "descripcion": "Un convoy de camiones escoltado trae munición hasta el punto: repone munición a quien esté cerca durante 90 segundos.",
+    "descripcion": "Un convoy de camiones escoltado trae munición hasta el punto: repone munición a quien esté cerca hasta el final de la partida.",
     "retraso": 15,
     "sonido": "motor_camion"
    },
