@@ -171,7 +171,7 @@ Desde la 1.4.8 el juego tiene su propia física, la misma en el juego sin conexi
 ### Ejércitos, armas y vehículos
 
 - Veintiún ejércitos reales:
-  - Segunda Guerra Mundial: Estados Unidos, Cuerpo de Marines, Reino Unido y Commonwealth, Unión Soviética, Alemania (y la de 1939-1940), Japón (y el de 1937-1938), Italia, Polonia en sus tres ejércitos (el de 1939, las Fuerzas Armadas en Occidente y el 1.er Ejército del Este) y China en dos: la de 1937-1942 y la Fuerza X de Birmania.
+  - Segunda Guerra Mundial: Estados Unidos, Cuerpo de Marines, Reino Unido y Commonwealth, Unión Soviética, Alemania (y la de 1939-1940), Japón (y el de 1937-1938), Italia, Polonia en sus tres ejércitos (el de 1939, las Fuerzas Armadas en Occidente y el 1.er Ejército del Este) y China en dos: la de 1937-1945 y la Fuerza X de Birmania.
   - Guerra de Vietnam: Estados Unidos, Vietnam del Sur, Australia y Nueva Zelanda, Vietnam del Norte, Viet Cong y la Unión Francesa de 1954.
 - 256 armas y 197 vehículos, cada uno con su sonido: del M1 Garand, el Kar98k o el PPSh-41 al M16 y el AK-47; del Sherman, el Tiger y el T-34 al Spitfire, el Stuka, el Huey, el Cobra y el Phantom.
 - Jeeps, transportes blindados, tanques, cazas, bombarderos, lanchas de desembarco, destructores, portaaviones, helicópteros de transporte y de ataque, reactores con napalm, patrulleras fluviales y emplazamientos fijos.
