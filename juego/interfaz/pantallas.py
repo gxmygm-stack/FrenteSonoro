@@ -219,7 +219,9 @@ class MenuPartidaRapida(Menu):
 		super().__init__(app, tr("Batallas históricas") if historicas else tr("Partida rápida"), self._ops)
 
 	def _ficha(self) -> dict:
-		return catalogo.ficha(self.mapa) or {}
+		# 1.4.9 (foro): las fichas ya están en self.fichas desde que se abrió el menú; buscarlas en el disco doce veces por
+		# tecla hacía que cada flecha tardara casi 50 ms aquí y mucho más en un ordenador lento.
+		return next((f for f in self.fichas if f.get("id") == self.mapa), None) or catalogo.ficha(self.mapa) or {}
 
 	def _nombre_equipo(self, eq: str) -> str:
 		n = self.nacion.get(eq)

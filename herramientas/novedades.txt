@@ -1,4 +1,5 @@
 Frente Sonoro 1.4.9.
+Los menús de Campañas y Batallas históricas ya no se mueven solos ni cuelgan el juego en los ordenadores lentos.
 La guerra en China, completa: «Ocho años» llega a 1945 con dos capítulos nuevos, y hay seis batallas históricas nuevas, de Wanjialing en 1938 a Hunan occidental en 1945.
 La actualización automática ya trae las campañas, los mods, la música y las voces nuevas, que antes se saltaba, y borra las grabaciones viejas: se acabó el «eh» en vez del disparo de la ametralladora.
 Si vienes de la 1.4.8 y falta algo, el menú principal ofrece «Completar la actualización».

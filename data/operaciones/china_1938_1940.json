@@ -1,0 +1,42 @@
+{
+ "id": "china_1938_1940",
+ "orden": 24,
+ "nombre": "Los contraataques chinos",
+ "guerra": "segunda_guerra",
+ "descripcion": "1938 a 1940: Wanjialing y el paso de Kunlun. Por primera vez, el ejército chino cerca y ataca.",
+ "narracion": "Otoño de mil novecientos treinta y ocho. Japón avanza hacia Wuhan y, más tarde, hacia el sur. El ejército chino ha aprendido a ceder terreno; ahora aprende a cercar y a atacar.",
+ "tickets": 150,
+ "batallones": 3,
+ "fases": [
+  {
+   "mapa": "h_wanjialing",
+   "nombre": "Wanjialing",
+   "narracion": "Octubre de 1938. Una división japonesa se ha metido en un valle de los montes de De'an, y los chinos de Xue Yue cierran el cerco cima a cima.",
+   "hora": "dia",
+   "clima": "despejado"
+  },
+  {
+   "mapa": "h_kunlun",
+   "nombre": "El paso de Kunlun",
+   "narracion": "Diciembre de 1939. En la niebla del paso, al norte de Nanning, el 5.º Ejército ataca con sus carros soviéticos las cotas de la brigada de Nakamura.",
+   "hora": "dia",
+   "clima": "niebla"
+  }
+ ],
+ "refuerzos": {
+  "A": {
+   "tipo": "artilleria_pesada",
+   "nombre": "La artillería de montaña"
+  },
+  "B": {
+   "tipo": "artilleria_pesada",
+   "nombre": "La artillería de campaña japonesa"
+  }
+ },
+ "final_A": "Los chinos demuestran que también saben vencer.",
+ "final_B": "Japón aguanta los contraataques chinos.",
+ "bandos": {
+  "A": "China",
+  "B": "Japón"
+ }
+}

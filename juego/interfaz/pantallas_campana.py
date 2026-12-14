@@ -52,9 +52,17 @@ class MenuCampanas(Menu):
 		titulo = tr("Campañas") if guerra is None else tr({**dict(self.GRUPOS), **datos.eras()}.get(guerra, "Campañas"))
 		super().__init__(app, titulo, self._ops, ayuda=tr("Cada campaña cuenta una historia en varias misiones. Se juegan en orden: al cumplir una, se abre la siguiente."))
 
+	def _todas(self) -> list[dict]:
+		"""Las campañas, leídas una sola vez al abrir el menú (1.4.9, foro): el menú pide sus opciones varias veces por
+		cada tecla, y leer y descifrar todas las campañas cada vez costaba de 150 ms a varios segundos por pulsación en
+		un ordenador lento; con una flecha mantenida el menú se movía solo y el juego acababa colgándose."""
+		if self.__dict__.get("_cache_todas") is None:
+			self._cache_todas = campanas.listar()
+		return self._cache_todas
+
 	def _ops(self):
 		ops = []
-		todas = campanas.listar()
+		todas = self._todas()
 		grupos = list(self.GRUPOS[:2]) + [(k, v) for k, v in datos.eras().items() if k not in dict(self.GRUPOS)] + [self.GRUPOS[2]]
 		if self.guerra is None:
 			# Primero, las guerras: dentro se elige el bando.

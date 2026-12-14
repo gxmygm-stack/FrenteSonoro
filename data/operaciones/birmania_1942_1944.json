@@ -3,7 +3,7 @@
  "orden": 23,
  "nombre": "La carretera de Birmania",
  "guerra": "segunda_guerra",
- "descripcion": "1942 y 1944: Yenangyaung, el valle de Hukawng y Myitkyina. Los chinos de Sun Li-jen y la Fuerza X en Birmania.",
+ "descripcion": "1942 y 1944: Yenangyaung, el valle de Hukawng, Myitkyina y Songshan. Los chinos de Sun Li-jen y la Fuerza X en Birmania, y la Fuerza Y en el Salween.",
  "narracion": "Por Birmania llegan a China las armas de los aliados. En 1942 Japón corta la carretera; en 1944 los chinos entrenados en la India vuelven para abrirla.",
  "tickets": 150,
  "batallones": 3,
@@ -26,6 +26,13 @@
    "mapa": "h_myitkyina",
    "nombre": "Myitkyina",
    "narracion": "Mayo de 1944. Tras cruzar las montañas Kumon, un golpe por sorpresa sobre el aeródromo y un asedio bajo el monzón.",
+   "hora": "dia",
+   "clima": "lluvia"
+  },
+  {
+   "mapa": "h_songshan",
+   "nombre": "Songshan",
+   "narracion": "Septiembre de 1944. Al otro lado del Salween, la Fuerza Y sube por la montaña que cierra la carretera de Birmania. Los zapadores cavan bajo la cumbre.",
    "hora": "dia",
    "clima": "lluvia"
   }

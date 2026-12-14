@@ -468,8 +468,29 @@ class App:
 		fisicas = gancho.estado if gancho is not None and gancho.activo and pygame.key.get_focused() else None
 		return EstadoTeclas(pygame.key.get_pressed(), ret if jaws else None, time.monotonic(), fisicas)
 
+	# 1.4.9 (foro: draco_malfoy, elgamer26, phenrir): si el juego se atasca un momento (un menú que tardaba en cada
+	# tecla, cargar un pack, un antivirus lento), las repeticiones de una tecla mantenida se amontonan y, al soltarla, el
+	# menú seguía moviéndose solo, sin dejar hablar al lector ni atender Escape, hasta que el juego se colgaba. En una
+	# misma tanda de eventos solo cuentan las primeras pulsaciones de cada tecla; las sueltas pasan todas.
+	MAX_PULSACIONES_POR_TANDA = 2
+
+	@classmethod
+	def _limitar_repeticiones(cls, lista: list) -> list:
+		vistas: dict[int, int] = {}
+		out = []
+		for ev in lista:
+			if ev.type == pygame.KEYDOWN and not getattr(ev, "mando", False):
+				n = vistas.get(ev.key, 0) + 1
+				vistas[ev.key] = n
+				if n > cls.MAX_PULSACIONES_POR_TANDA:
+					continue
+			out.append(ev)
+		if len(out) < len(lista):
+			log.info("Descartadas %d pulsaciones repetidas acumuladas", len(lista) - len(out))
+		return out
+
 	def paso(self, dt: float, eventos=None) -> None:
-		lista = self._filtrar_teclas(list(eventos if eventos is not None else pygame.event.get()))
+		lista = self._limitar_repeticiones(self._filtrar_teclas(list(eventos if eventos is not None else pygame.event.get())))
 		if self.lector_reenvia_teclas():
 			from .teclado import RetencionLector
 			ret = self.__dict__.get("retencion")

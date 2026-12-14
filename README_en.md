@@ -64,6 +64,7 @@ Frente Sonoro is an original game inspired by the scale of large combined-arms b
 
 The war in China complete, up to 1945, and many fixes, almost all of it asked for on the forum and on GitHub ([full notes](https://github.com/hxebolax/FrenteSonoro/releases/tag/v1.4.9), [what's new for players](data/docs/novedades_en.html), [changelog](CHANGELOG_en.md)):
 
+- **Menus that no longer hang:** on some computers, Campaigns and Historical battles were slow on every key and, with an arrow held down, the menu moved by itself and the game hung. Now they respond instantly on every computer.
 - **A complete automatic update:** it now also brings the new campaigns, operations, mods, music and voices, which it used to skip, and deletes the recordings a version retires (the "eh" that played instead of the machine-gun shot). If you come from 1.4.8 and something is missing, the main menu offers "Complete the update".
 - **The war in China, complete:** "Eight Years" now reaches 1945 with two new chapters (Hengyang and the Xuefeng Mountains), and there are six new historical battles: Wanjialing, Kunlun Pass, Changde, Hengyang, Songshan and Western Hunan.
 - **The commander's supply crate** stays on the ground for the rest of the round and can be marked with the beacon to go to it.
@@ -170,7 +171,7 @@ Since 1.4.8 the game has its own physics, identical in the offline game and on t
 
 - **Campaigns:** nineteen narrated campaigns, with characters, medals and progress. Sixteen are from both sides of the Second World War and Vietnam, with 139 missions (five of them about Polish soldiers: from Westerplatte and No. 303 Squadron to Monte Cassino, Falaise and Berlin; and "Eight Years", about Chinese soldiers, from Shanghai to Burma), and three are original stories.
 - **Historical battles:** 73 battles in real places, from Omaha Beach, Westerplatte, the Sihang Warehouse in Shanghai, Hengyang, Stalingrad or Iwo Jima to Ia Drang, Khe Sanh or Dien Bien Phu. Choose a side and play.
-- **Operations:** twenty-three operations that chain historical battles, with continuity from one to the next and reinforcements.
+- **Operations:** twenty-five operations that chain historical battles, with continuity from one to the next and reinforcements.
 - **Conquest and team deathmatch**, on six standard maps and the 73 historical ones.
 - **Custom quick match:** maps up to 4,000 metres, the army of each side, up to 64 soldiers per team, time of day, weather and vehicles.
 - **Single missions** with chained objectives (capture, defend, sabotage, rescue, infiltrate, hunt snipers...) and the ones you create.

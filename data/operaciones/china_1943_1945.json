@@ -1,0 +1,49 @@
+{
+ "id": "china_1943_1945",
+ "orden": 25,
+ "nombre": "La defensa de Hunan",
+ "guerra": "segunda_guerra",
+ "descripcion": "1943 a 1945: Changde, Hengyang y los montes Xuefeng. Japón lanza sus últimas grandes ofensivas sobre Hunan.",
+ "narracion": "Noviembre de mil novecientos cuarenta y tres. Hunan es el granero de China y el camino hacia los aeródromos americanos. Japón ataca una y otra vez; China defiende cada ciudad hasta el final.",
+ "tickets": 150,
+ "batallones": 3,
+ "fases": [
+  {
+   "mapa": "h_changde",
+   "nombre": "Changde",
+   "narracion": "Diciembre de 1943. La 57.ª División defiende la ciudad amurallada puerta a puerta, sin esperanza de relevo.",
+   "hora": "dia",
+   "clima": "lluvia"
+  },
+  {
+   "mapa": "h_hengyang",
+   "nombre": "Hengyang",
+   "narracion": "Verano de 1944. El 10.º Ejército se encierra en Hengyang y aguanta cuarenta y siete días.",
+   "hora": "dia",
+   "clima": "despejado"
+  },
+  {
+   "mapa": "h_hunan_occidental",
+   "nombre": "Hunan occidental",
+   "narracion": "Mayo de 1945. En los montes Xuefeng, el ejército chino frena la última ofensiva japonesa camino de Zhijiang.",
+   "hora": "dia",
+   "clima": "lluvia"
+  }
+ ],
+ "refuerzos": {
+  "A": {
+   "tipo": "artilleria_pesada",
+   "nombre": "La artillería del 11.º Ejército"
+  },
+  "B": {
+   "tipo": "bombarderos",
+   "nombre": "Los cazabombarderos chinos y americanos"
+  }
+ },
+ "final_A": "Japón se abre paso por Hunan.",
+ "final_B": "Hunan resiste, y la última ofensiva japonesa se rompe en las montañas.",
+ "bandos": {
+  "A": "Japón",
+  "B": "China"
+ }
+}

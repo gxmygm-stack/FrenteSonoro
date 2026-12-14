@@ -64,6 +64,7 @@ Frente Sonoro es un juego original inspirado en la amplitud de las grandes batal
 
 La guerra en China completa, hasta 1945, y muchos arreglos, casi todo pedido en el foro y en GitHub ([notas completas](https://github.com/hxebolax/FrenteSonoro/releases/tag/v1.4.9), [novedades para jugadores](data/docs/novedades.html), [registro de cambios](CHANGELOG.md)):
 
+- **Menús que ya no se cuelgan:** en algunos ordenadores, Campañas y Batallas históricas tardaban en cada tecla y, con una flecha mantenida, el menú se movía solo y el juego se colgaba. Ahora responden al momento en todos.
 - **La actualización automática, completa:** ahora trae también las campañas, las operaciones, los mods, la música y las voces nuevas, que antes se saltaba, y borra las grabaciones que una versión retira (el «eh» que sonaba en vez del disparo de la ametralladora). Si vienes de la 1.4.8 y falta algo, el menú principal ofrece «Completar la actualización».
 - **La guerra en China, completa:** «Ocho años» llega a 1945 con dos capítulos nuevos (Hengyang y los montes Xuefeng), y hay seis batallas históricas nuevas: Wanjialing, el paso de Kunlun, Changde, Hengyang, Songshan y Hunan occidental.
 - **La caja de suministros del comandante** se queda en tierra toda la partida y se marca con la baliza para ir a ella.
@@ -168,7 +169,7 @@ Desde la 1.4.8 el juego tiene su propia física, la misma en el juego sin conexi
 
 - **Campañas:** diecinueve campañas narradas, con personajes, medallas y progreso. Dieciséis son de los dos bandos de la Segunda Guerra Mundial y de Vietnam, con 139 misiones (cinco de ellas, de los soldados polacos: de Westerplatte y el escuadrón 303 a Monte Cassino, Falaise y Berlín; y «Ocho años», de los soldados chinos, de Shanghái a Birmania y a las montañas de Hunan en 1945), y tres son historias originales.
 - **Batallas históricas:** 73 batallas en lugares reales, de la Playa de Omaha, Westerplatte, el almacén Sihang de Shanghái, Hengyang, Stalingrado o Iwo Jima a Ia Drang, Khe Sanh o Dien Bien Phu. Eliges bando y juegas.
-- **Operaciones:** veintitrés operaciones que encadenan batallas históricas, con continuidad entre una y otra y refuerzos.
+- **Operaciones:** veinticinco operaciones que encadenan batallas históricas, con continuidad entre una y otra y refuerzos.
 - **Conquista y combate por equipos**, en seis mapas de serie y en los 73 históricos.
 - **Partida rápida a medida:** mapa de hasta 4.000 metros, ejército de cada bando, hasta 64 soldados por equipo, hora, tiempo y vehículos.
 - **Misiones sueltas** con objetivos encadenados (capturar, defender, sabotear, rescatar, infiltrarse, cazar francotiradores...) y las que crees tú.

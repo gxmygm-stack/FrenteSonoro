@@ -383,7 +383,7 @@ class MotorAudio:
 		tope = self.mezcla.tope(s.bus)
 		if tope <= 0:
 			return True
-		mismos = [o for o in self.sonidos.values() if o.bus == s.bus and o is not s and o._fin is None and not o.robado]
+		mismos = [o for o in list(self.sonidos.values()) if o.bus == s.bus and o is not s and o._fin is None and not o.robado]
 		if len(mismos) < tope:
 			return True
 		victima = min(mismos + [s], key=lambda o: (o.prioridad, o._g0, o.t0))
@@ -464,7 +464,8 @@ class MotorAudio:
 
 	def parar_todo(self, salvo: tuple = ()) -> None:
 		for sid in list(self.sonidos):
-			if self.sonidos[sid].categoria not in salvo:
+			s = self.sonidos.get(sid)                # otro hilo puede haberlo quitado entre medias
+			if s is not None and s.categoria not in salvo:
 				self.parar(sid)
 
 	def sonando(self, sid: int | None) -> bool:
@@ -702,7 +703,7 @@ class MotorAudio:
 			self.propagador.nuevo_fotograma()
 		por_bus: dict = {}
 		robados: dict = {}
-		for s in self.sonidos.values():
+		for s in list(self.sonidos.values()):
 			if s.robado:
 				robados.setdefault(s.bus, []).append(s)
 			elif s._fin is None:
@@ -900,7 +901,9 @@ class MotorNulo(MotorAudio):
 	def actualizar(self) -> None:
 		ahora = time.monotonic()
 		self._sacar_diferidos(ahora)
-		for sid in [k for k, s in self.sonidos.items() if not s.bucle and ahora - s.t0 > s.duracion + 0.25]:
+		# 1.4.9: sobre una copia: hay sonidos que empiezan desde otro hilo (la carga de un pack, la voz) y recorrer el
+		# diccionario mientras cambia tumbaba el juego («dictionary changed size during iteration»).
+		for sid in [k for k, s in list(self.sonidos.items()) if not s.bucle and ahora - s.t0 > s.duracion + 0.25]:
 			self.parar(sid)
 
 
@@ -1758,7 +1761,7 @@ class MotorOpenAL(MotorAudio):
 			return self.libres.pop()
 		# Sin fuentes: quitar el sonido menos importante y más bajo que tenga una (nunca uno de navegación).
 		peor = None
-		for o in self.sonidos.values():
+		for o in list(self.sonidos.values()):
 			if o.fuente is None or o is s or o.categoria == "navegacion":
 				continue
 			if o.prioridad <= s.prioridad and (peor is None or (o.prioridad, o._g) < (peor.prioridad, peor._g)):

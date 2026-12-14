@@ -26,11 +26,9 @@ def _leer(ruta) -> dict | None:
 _CACHE: dict = {"clave": None, "fichas": []}
 
 
-def fichas() -> list[dict]:
-	"""Todas las fichas: primero las de serie, luego las del jugador. Cada una lleva «_usuario» y «_archivo».
-	Se leen (y descifran) una sola vez: solo se vuelven a leer si cambia algún archivo, el idioma o los mods. Los menús
-	piden las fichas muchas veces por cada tecla; sin la caché, en el juego compilado cada tecla tardaba casi un segundo."""
-	import copy
+def _al_dia() -> list[dict]:
+	"""La caché de fichas puesta al día, sin copiar (1.4.9, foro: copiar todas las fichas para dar una costaba 64 ms
+	por tecla en los menús de batallas)."""
 	from ..nucleo import i18n, mods
 	carpetas = [(rutas.mapas(), False)] + [(c, False) for c in mods.carpetas("mapas")] + [(rutas.mapas_usuario(), True)]
 	archivos = [(c, u, list(cifrado.buscar(c)) if c.is_dir() else []) for c, u in carpetas]
@@ -38,7 +36,15 @@ def fichas() -> list[dict]:
 	if _CACHE["clave"] != clave:
 		_CACHE["fichas"] = _leer_fichas(archivos)
 		_CACHE["clave"] = clave
-	return copy.deepcopy(_CACHE["fichas"])
+	return _CACHE["fichas"]
+
+
+def fichas() -> list[dict]:
+	"""Todas las fichas: primero las de serie, luego las del jugador. Cada una lleva «_usuario» y «_archivo».
+	Se leen (y descifran) una sola vez: solo se vuelven a leer si cambia algún archivo, el idioma o los mods. Los menús
+	piden las fichas muchas veces por cada tecla; sin la caché, en el juego compilado cada tecla tardaba casi un segundo."""
+	import copy
+	return copy.deepcopy(_al_dia())
 
 
 def _leer_fichas(archivos) -> list[dict]:
@@ -63,8 +69,7 @@ def _leer_fichas(archivos) -> list[dict]:
 
 def ficha(id_mapa: str) -> dict | None:
 	import copy
-	fichas()                                       # pone al día la caché
-	for f in _CACHE["fichas"]:
+	for f in _al_dia():                            # sin copiar todas para dar una (1.4.9: 64 ms por tecla en los menús)
 		if f.get("id") == id_mapa:
 			return copy.deepcopy(f)
 	return None
