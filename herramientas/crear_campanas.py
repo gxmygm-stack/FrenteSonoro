@@ -2,7 +2,7 @@ r"""Crea las campañas con historia (data/campanas) a partir del guion de herram
 
 Uso: .venv\Scripts\python.exe herramientas\crear_campanas.py
 
-El guion tiene los textos (nombre, capítulo, narraciones, briefing, personajes) en español e inglés y, por misión, el mapa,
+El guion tiene los textos (nombre, etiqueta, capítulo, narraciones, briefing, personajes) en español e inglés y, por misión, el mapa,
 la plantilla, la semilla y la dificultad. Los objetivos los genera el generador de misiones con esa semilla, así que
 siempre salen iguales. Las campañas salen en JSON legible; la compilación las protege (.fsd).
 """

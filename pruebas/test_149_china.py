@@ -80,14 +80,27 @@ def test_campana_valida_y_traducida():
 	# Los textos en los tres idiomas se miran en el archivo: campanas.listar() ya los da en el idioma del juego.
 	c = json.loads((Path(__file__).resolve().parent.parent / "data" / "campanas" / "cn_resistencia.json").read_text(encoding="utf-8"))
 	assert len(c["misiones"]) == 6
-	for clave in ("nombre", "descripcion", "prologo", "epilogo"):
+	for clave in ("nombre", "etiqueta", "descripcion", "prologo", "epilogo"):
 		assert set(c[clave]) >= {"es", "en", "zh"}, clave
+	assert c["etiqueta"]["es"] == "China (1937-1945)" and "1945" in c["descripcion"]["es"], "la campaña va de 1937 a 1945"
 	for m in c["misiones"]:
 		for clave in ("nombre", "capitulo", "briefing", "narracion_inicio", "narracion_fin"):
 			assert set(m[clave]) >= {"es", "en", "zh"}, (m["id"], clave)
 			assert "，" in m[clave]["zh"] or "。" in m[clave]["zh"] or len(m[clave]["zh"]) < 12   # puntuación china de ancho completo
 	naciones = {(m["ficha_mapa"]["equipos"]["A"]["nacion"], m["ficha_mapa"]["equipos"]["B"]["nacion"]) for m in c["misiones"]}
 	assert ("japon_1937", "china") in naciones and ("china_x", "japon") in naciones
+
+
+def test_la_lista_anuncia_la_campana_china_de_1937_a_1945(app_robot):
+	"""La lista ponía «China (1937-1942)», que es el periodo del equipo, no el de la campaña, que llega a 1945."""
+	from juego.interfaz.pantallas_campana import MenuCampanas
+
+	lineas = [o.texto for o in MenuCampanas(app_robot, "segunda_guerra")._ops()]
+	china = [t for t in lineas if "Ocho años" in t]
+	assert china, lineas
+	assert "China (1937-1945)" in china[0] and "1942" not in china[0], china[0]
+	# Las demás campañas siguen anunciándose con el nombre de su ejército.
+	assert any("Estados Unidos" in t for t in lineas), lineas
 
 
 @pytest.mark.parametrize("indice", range(6))

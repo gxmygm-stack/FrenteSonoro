@@ -5,13 +5,17 @@
    "orden": 27,
    "guerra": "segunda_guerra",
    "nacion": "china",
+   "etiqueta": {
+    "es": "China (1937-1945)",
+    "en": "China (1937-1945)"
+   },
    "nombre": {
     "es": "Ocho años",
     "en": "Eight Years"
    },
    "descripcion": {
-    "es": "De 1937 a 1944. Cinco chinos en una guerra que empezó antes que la mundial y duró ocho años: un barquero de Hubei en el almacén Sihang de Shanghái, un campesino de Henan en Taierzhuang, un soldado de Hunan y una enfermera en Changsha, y un estudiante que cruza Birmania y vuelve con la Fuerza X. Perderán mucho antes de ganar.",
-    "en": "From 1937 to 1944. Five Chinese people in a war that began before the world war and lasted eight years: a Hubei boatman in the Sihang Warehouse in Shanghai, a Henan farmer at Taierzhuang, a Hunan soldier and a nurse in Changsha, and a student who crosses Burma and comes back with X Force. They will lose a great deal before they win."
+    "es": "De 1937 a 1945. Cinco chinos en una guerra que empezó antes que la mundial y duró ocho años: un barquero de Hubei en el almacén Sihang de Shanghái, un campesino de Henan en Taierzhuang, un soldado de Hunan y una enfermera en Changsha, y un estudiante que cruza Birmania y vuelve con la Fuerza X. Perderán mucho antes de ganar.",
+    "en": "From 1937 to 1945. Five Chinese people in a war that began before the world war and lasted eight years: a Hubei boatman in the Sihang Warehouse in Shanghai, a Henan farmer at Taierzhuang, a Hunan soldier and a nurse in Changsha, and a student who crosses Burma and comes back with X Force. They will lose a great deal before they win."
    },
    "personajes": [
     {

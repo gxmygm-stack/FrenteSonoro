@@ -2,14 +2,18 @@
 
 Cada campaña es un archivo de data/campanas (``.json`` en el código fuente, ``.fsd`` protegido en el juego compilado):
 
-	{"formato": 1, "id": "...", "orden": 1, "nombre": {"es": "...", "en": "..."}, "descripcion": {...}, "equipo": "A",
+	{"formato": 1, "id": "...", "orden": 1, "nombre": {"es": "...", "en": "..."}, "descripcion": {...},
+	 "etiqueta": {"es": "China (1937-1945)", "en": "China (1937-1945)"}, "equipo": "A",
 	 "personajes": [{"id": "ramos", "nombre": "Sargento Ramos", "voz": "aliado_1", "descripcion": {...}}],
 	 "prologo": {...}, "epilogo": {...},
 	 "misiones": [ {ficha de misión completa + "capitulo": {...}, "narracion_inicio": {...}, "narracion_fin": {...}} ]}
 
 Los textos pueden ser un diccionario por idioma ({"es": ..., "en": ...}) o un texto en español, que se traduce con el
-catálogo. La narración grabada, si existe, está en data/voces/<idioma>/narrador/<campaña>_<n>_inicio.ogg (y _fin,
-y <campaña>_prologo, <campaña>_epilogo); si no, la lee la voz del juego.
+catálogo. ``etiqueta`` es opcional: es lo que la lista de campañas pone detrás del nombre, donde si falta va el nombre
+del ejército. Se usa cuando el periodo del ejército no es el de la historia (el equipo chino es de 1937-1942, pero la
+campaña «Ocho años» llega hasta 1945). La narración grabada, si existe, está en
+data/voces/<idioma>/narrador/<campaña>_<n>_inicio.ogg (y _fin, y <campaña>_prologo, <campaña>_epilogo); si no, la lee
+la voz del juego.
 """
 from __future__ import annotations
 

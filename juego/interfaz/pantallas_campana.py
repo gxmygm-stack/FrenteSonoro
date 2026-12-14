@@ -70,7 +70,9 @@ class MenuCampanas(Menu):
 			hechas = campanas.progreso(self.app.cfg, c["id"])
 			total = len(c["misiones"])
 			estado = tr("terminada") if hechas >= total else tr("{h} de {t} misiones").format(h=hechas, t=total)
-			bando = datos.nacion(c.get("nacion", "")).get("nombre", "")
+			# El nombre del ejército no siempre vale de subtítulo: «China (1937-1942)» es el periodo de su equipo, no el
+			# de la campaña, que llega hasta 1945. La campaña puede traer el suyo en «etiqueta», por idiomas.
+			bando = campanas.texto(c.get("etiqueta")) or datos.nacion(c.get("nacion", "")).get("nombre", "")
 			ops.append(Opcion(f"{campanas.texto(c.get('nombre'))}" + (f", {bando}" if bando else "") + f", {estado}", self._abrir(c),
 							  campanas.texto(c.get("descripcion", ""))))
 
