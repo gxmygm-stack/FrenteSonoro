@@ -4,15 +4,20 @@
  "orden": 27,
  "guerra": "segunda_guerra",
  "nacion": "china",
+ "etiqueta": {
+  "es": "China (1937-1945)",
+  "en": "China (1937-1945)",
+  "zh": "中国（1937—1945）"
+ },
  "nombre": {
   "es": "Ocho años",
   "en": "Eight Years",
   "zh": "八年"
  },
  "descripcion": {
-  "es": "De 1937 a 1944. Cinco chinos en una guerra que empezó antes que la mundial y duró ocho años: un barquero de Hubei en el almacén Sihang de Shanghái, un campesino de Henan en Taierzhuang, un soldado de Hunan y una enfermera en Changsha, y un estudiante que cruza Birmania y vuelve con la Fuerza X. Perderán mucho antes de ganar.",
-  "en": "From 1937 to 1944. Five Chinese people in a war that began before the world war and lasted eight years: a Hubei boatman in the Sihang Warehouse in Shanghai, a Henan farmer at Taierzhuang, a Hunan soldier and a nurse in Changsha, and a student who crosses Burma and comes back with X Force. They will lose a great deal before they win.",
-  "zh": "1937年至1944年。五个中国人，经历一场比世界大战开始得更早、持续了八年的战争：上海四行仓库里一个湖北的船夫，台儿庄一个河南的农民，长沙的一名湖南士兵和一名护士，还有一个穿过缅甸、又随驻印军打回来的大学生。在赢得胜利之前，他们会失去很多。"
+  "es": "De 1937 a 1945. Cinco chinos en una guerra que empezó antes que la mundial y duró ocho años: un barquero de Hubei en el almacén Sihang de Shanghái, un campesino de Henan en Taierzhuang, un soldado de Hunan y una enfermera en Changsha, y un estudiante que cruza Birmania y vuelve con la Fuerza X. Perderán mucho antes de ganar, en las montañas de Hunan, la última gran batalla de la guerra.",
+  "en": "From 1937 to 1945. Five Chinese people in a war that began before the world war and lasted eight years: a Hubei boatman in the Sihang Warehouse in Shanghai, a Henan farmer at Taierzhuang, a Hunan soldier and a nurse in Changsha, and a student who crosses Burma and comes back with X Force. They will lose a great deal before they win the last great battle of the war, in the mountains of Hunan.",
+  "zh": "1937年至1945年。五个中国人，经历一场比世界大战开始得更早、持续了八年的战争：上海四行仓库里一个湖北的船夫，台儿庄一个河南的农民，长沙的一名湖南士兵和一名护士，还有一个穿过缅甸、又随驻印军打回来的大学生。在湖南的群山中赢得这场战争的最后一次大战之前，他们会失去很多。"
  },
  "personajes": [
   {
@@ -67,9 +72,9 @@
   "zh": "一九三七年七月七日。夜里，在北平附近的卢沟桥边，中日两国士兵之间响起了枪声。日本占领东北已经六年了。这一次不会再有停战：一场持续八年的战争开始了。\n八月，战火烧到了上海，亚洲最大的城市。飞机在屋顶上空轰鸣，军舰的炮声在黄浦江上回荡，几百万人背着能背走的东西逃难。\n刘长庚是汉江上的船夫，从没见过这么大的城市。马守义正在河南割麦子，师里的命令就到了。谭福庆在湘江边帮父亲种稻子。苏文英在长沙学护理。而在北平，顾浩然把他的书装进一个箱子，心里想，不知道还有没有机会再打开它。\n中国的士兵比日本多得多，但新式步枪很少，坦克几乎没有，空军也小得可怜。日本有工厂、火炮、军舰和飞机。\n这场战争不是一场战斗就能打赢的。只能熬下去，一年又一年，以空间换时间。仔细听：在街巷里，在黑夜中，在丛林里，耳朵会比眼睛更早告诉你敌人在哪里。"
  },
  "epilogo": {
-  "es": "Quince de agosto de mil novecientos cuarenta y cinco. Por la radio, el emperador de Japón anuncia la rendición. El nueve de septiembre, en Nankín, el ejército japonés en China entrega su rendición. Han pasado ocho años desde el puente de Marco Polo.\nEl precio ha sido inmenso. Murieron entre catorce y veinte millones de chinos, según las estimaciones, la mayoría civiles, y decenas de millones tuvieron que huir de sus casas. Hubo otros muchos frentes además de los de esta campaña: las guerrillas del norte, las ciudades bombardeadas como Chongqing, los ríos y las montañas de todo el país.\nLiu Changgeng pasó cuatro años internado con su batallón en Shanghái y, después, trabajos forzados en campos japoneses. Volvió al río Han en mil novecientos cuarenta y seis. Nunca le gustó que le llamaran héroe: decía que solo había aguantado.\nMa Shouyi sobrevivió a Taierzhuang y a la retirada de Xuzhou. Su aldea de Henan quedó bajo el agua del río Amarillo en el verano de mil novecientos treinta y ocho, y tardó años en encontrar a su madre.\nTan Fuqing volvió a Hunan con la carretera de Ledo ya abierta. Su Wenying siguió curando heridos hasta el final. Gu Haoran llenó tres cuadernos de nombres.\nLa paz duró poco. En mil novecientos cuarenta y seis volvió la guerra civil, y muchos de los que habían luchado juntos contra Japón acabaron en bandos distintos, a un lado y a otro del estrecho de Taiwán.\nEn la orilla del arroyo Suzhou, el almacén Sihang sigue en pie. En su muro oeste todavía se ven los agujeros de los proyectiles.",
-  "en": "The fifteenth of August, nineteen forty-five. Over the radio, the Emperor of Japan announces the surrender. On the ninth of September, in Nanjing, the Japanese army in China hands over its surrender. Eight years have passed since the Marco Polo Bridge.\nThe price has been immense. Between fourteen and twenty million Chinese people died, depending on the estimate, most of them civilians, and tens of millions had to flee their homes. There were many other fronts besides those of this campaign: the guerrillas of the north, bombed cities like Chongqing, rivers and mountains across the whole country.\nLiu Changgeng spent four years interned with his battalion in Shanghai, and then forced labour in Japanese camps. He went back to the Han River in nineteen forty-six. He never liked being called a hero: he said he had only held on.\nMa Shouyi survived Taierzhuang and the retreat from Xuzhou. His Henan village went under the waters of the Yellow River in the summer of nineteen thirty-eight, and it took him years to find his mother.\nTan Fuqing went home to Hunan with the Ledo Road already open. Su Wenying went on nursing the wounded until the end. Gu Haoran filled three notebooks with names.\nThe peace was short. In nineteen forty-six the civil war returned, and many who had fought side by side against Japan ended up on different sides, on either shore of the Taiwan Strait.\nOn the bank of Suzhou Creek, the Sihang Warehouse still stands. Shell holes can still be seen in its west wall.",
-  "zh": "一九四五年八月十五日。日本天皇通过广播宣布投降。九月九日，在南京，侵华日军递交了投降书。从卢沟桥算起，已经过去了八年。\n代价是巨大的。根据不同的估计，死去的中国人在一千四百万到两千万之间，大多数是平民，还有几千万人被迫背井离乡。除了这次战役里的这些战场，还有许多别的战线：北方的游击队，像重庆那样遭受轰炸的城市，全国各地的江河与群山。\n刘长庚和他的营在上海被关押了四年，后来又在日本人的营地里做苦工。一九四六年，他回到了汉江。他从来不喜欢别人叫他英雄：他说自己只是撑了下来。\n马守义活着走出了台儿庄，也走出了徐州的撤退。一九三八年夏天，他在河南的村子被黄河水淹没了，他花了好几年才找到母亲。\n谭福庆回到湖南的时候，雷多公路已经打通。苏文英一直救护伤员，直到战争结束。顾浩然记满了三个本子的名字。\n和平没有持续多久。一九四六年，内战再起，许多曾经并肩抗日的人，最后站到了不同的阵营，分处台湾海峡的两岸。\n在苏州河畔，四行仓库依然矗立。它的西墙上，至今还能看到炮弹留下的弹孔。"
+  "es": "Quince de agosto de mil novecientos cuarenta y cinco. Por la radio, el emperador de Japón anuncia la rendición. El nueve de septiembre, en Nankín, el ejército japonés en China entrega su rendición. Han pasado ocho años desde el puente de Marco Polo.\nEl precio ha sido inmenso. Murieron entre catorce y veinte millones de chinos, según las estimaciones, la mayoría civiles, y decenas de millones tuvieron que huir de sus casas. Hubo otros muchos frentes además de los de esta campaña: las guerrillas del norte, las ciudades bombardeadas como Chongqing, los ríos y las montañas de todo el país.\nLiu Changgeng pasó cuatro años internado con su batallón en Shanghái y, después, trabajos forzados en campos japoneses. Volvió al río Han en mil novecientos cuarenta y seis. Nunca le gustó que le llamaran héroe: decía que solo había aguantado.\nMa Shouyi sobrevivió a Taierzhuang, a la retirada de Xuzhou y al cerco de Hengyang. Su aldea de Henan quedó bajo el agua del río Amarillo en el verano de mil novecientos treinta y ocho, y tardó años en encontrar a su madre.\nTan Fuqing defendió su propia provincia en los montes Xuefeng y, esta vez, ganó. Su Wenying se quedó con los heridos de Hengyang y siguió curando hasta el final. Gu Haoran llenó tres cuadernos de nombres.\nLa paz duró poco. En mil novecientos cuarenta y seis volvió la guerra civil, y muchos de los que habían luchado juntos contra Japón acabaron en bandos distintos, a un lado y a otro del estrecho de Taiwán.\nEn la orilla del arroyo Suzhou, el almacén Sihang sigue en pie. En su muro oeste todavía se ven los agujeros de los proyectiles.",
+  "en": "The fifteenth of August, nineteen forty-five. Over the radio, the Emperor of Japan announces the surrender. On the ninth of September, in Nanjing, the Japanese army in China hands over its surrender. Eight years have passed since the Marco Polo Bridge.\nThe price has been immense. Between fourteen and twenty million Chinese people died, depending on the estimate, most of them civilians, and tens of millions had to flee their homes. There were many other fronts besides those of this campaign: the guerrillas of the north, bombed cities like Chongqing, rivers and mountains across the whole country.\nLiu Changgeng spent four years interned with his battalion in Shanghai, and then forced labour in Japanese camps. He went back to the Han River in nineteen forty-six. He never liked being called a hero: he said he had only held on.\nMa Shouyi survived Taierzhuang, the retreat from Xuzhou and the siege of Hengyang. His Henan village went under the waters of the Yellow River in the summer of nineteen thirty-eight, and it took him years to find his mother.\nTan Fuqing defended his own province in the Xuefeng Mountains and, this time, he won. Su Wenying stayed with the wounded of Hengyang and went on nursing them until the end. Gu Haoran filled three notebooks with names.\nThe peace was short. In nineteen forty-six the civil war returned, and many who had fought side by side against Japan ended up on different sides, on either shore of the Taiwan Strait.\nOn the bank of Suzhou Creek, the Sihang Warehouse still stands. Shell holes can still be seen in its west wall.",
+  "zh": "一九四五年八月十五日。日本天皇通过广播宣布投降。九月九日，在南京，侵华日军递交了投降书。从卢沟桥算起，已经过去了八年。\n代价是巨大的。根据不同的估计，死去的中国人在一千四百万到两千万之间，大多数是平民，还有几千万人被迫背井离乡。除了这次战役里的这些战场，还有许多别的战线：北方的游击队，像重庆那样遭受轰炸的城市，全国各地的江河与群山。\n刘长庚和他的营在上海被关押了四年，后来又在日本人的营地里做苦工。一九四六年，他回到了汉江。他从来不喜欢别人叫他英雄：他说自己只是撑了下来。\n马守义活着走出了台儿庄、徐州的撤退和衡阳的围城。一九三八年夏天，他在河南的村子被黄河水淹没了，他花了好几年才找到母亲。\n谭福庆在雪峰山保卫了自己的家乡，这一次，他赢了。苏文英留在衡阳照顾伤员，一直救护到战争结束。顾浩然记满了三个本子的名字。\n和平没有持续多久。一九四六年，内战再起，许多曾经并肩抗日的人，最后站到了不同的阵营，分处台湾海峡的两岸。\n在苏州河畔，四行仓库依然矗立。它的西墙上，至今还能看到炮弹留下的弹孔。"
  },
  "misiones": [
   {
@@ -141,7 +146,7 @@
     "secretos": [
      {
       "tipo": "lugar",
-      "cerca": "El muro oeste",
+      "cerca": "El almacén Sihang",
       "nombre": "Las cicatrices del muro oeste",
       "texto": "El muro oeste del almacén no tenía ventanas: los defensores le abrieron troneras a golpe de cincel. Cuando se restauró el edificio, en dos mil quince, se dejaron a la vista los agujeros de los proyectiles."
      },
@@ -896,6 +901,298 @@
     "es": "La pista cae en pocas horas. Esa misma tarde aterrizan los primeros planeadores con refuerzos, y la radio manda la contraseña.\nPero la ciudad no cae. Dos ataques chinos se estrellan contra las trincheras japonesas y muchos compañeros de Tan no vuelven. Empieza un asedio de once semanas bajo el monzón, con las trincheras inundadas, fiebres, disentería y barro hasta las rodillas.\nEl uno de agosto, el general japonés Mizukami, que tenía orden de defender la ciudad hasta la muerte, saca a sus últimos hombres al otro lado del río y se quita la vida. El tres de agosto, Myitkyina es libre.\nEn enero de mil novecientos cuarenta y cinco, la carretera de Ledo se une con la vieja carretera de Birmania. Los primeros camiones llegan a China en febrero. Tan Fuqing va sentado en uno de ellos, de vuelta a casa.",
     "en": "The runway falls within hours. That same afternoon the first gliders land with reinforcements, and the radio sends the codeword.\nBut the town does not fall. Two Chinese attacks are smashed against the Japanese trenches, and many of Tan's comrades do not come back. A siege of eleven weeks begins under the monsoon, with flooded trenches, fever, dysentery and mud up to the knees.\nOn the first of August, the Japanese general Mizukami, who had been ordered to defend the town to the death, takes his last men across the river and takes his own life. On the third of August, Myitkyina is free.\nIn January nineteen forty-five, the Ledo Road joins the old Burma Road. The first lorries reach China in February. Tan Fuqing is sitting in one of them, on his way home.",
     "zh": "几个小时后，跑道就拿下了。当天下午，第一批滑翔机载着援军降落，无线电发出了暗号。\n可是城没有拿下。中国军队的两次进攻在日军的战壕前碰得头破血流，谭福庆的许多战友再也没有回来。一场长达十一个星期的围城战在雨季中开始了：战壕里灌满了水，发烧，痢疾，泥浆没过膝盖。\n八月一日，奉命死守密支那的日军将领水上源藏，把最后的部下送过江去，然后自杀了。八月三日，密支那光复。\n一九四五年一月，雷多公路与旧滇缅公路接通。二月，第一批卡车开进了中国。谭福庆就坐在其中一辆车上，回家去。"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "cn_resistencia_7",
+   "nombre": {
+    "es": "Cuarenta y siete días",
+    "en": "Forty-Seven Days",
+    "zh": "四十七天"
+   },
+   "plantilla": "defensa",
+   "mapa": "h_hengyang",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_hengyang",
+    "orden": 170,
+    "nombre": "Hengyang",
+    "descripcion": "Del 23 de junio al 8 de agosto de 1944. Una ciudad junto al río Xiang, cercada de colinas y arrozales: el 10.º Ejército de Fang Xianjue resiste cuarenta y siete días a los asaltos japoneses de la operación Ichi-Go.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "ruinas",
+    "tamano": 1300,
+    "semilla": 7765,
+    "relieve": 0.3,
+    "num_banderas": 7,
+    "num_pueblos": 2,
+    "vegetacion": 0.4,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Huangchaling",
+     "Tingbingshan",
+     "Zhangjiashan",
+     "Huxingchao",
+     "Wuguiling",
+     "El monte Yueping",
+     "El Banco Central"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Japón",
+      "nacion": "japon",
+      "vehiculos": {
+       "tanque": "",
+       "tanque_pesado": "",
+       "blindado": "",
+       "caza": "",
+       "bombardero": "",
+       "destructor": "",
+       "lancha": ""
+      }
+     },
+     "B": {
+      "nombre": "China",
+      "nacion": "china",
+      "vehiculos": {
+       "tanque": "",
+       "tanque_pesado": "",
+       "blindado": "",
+       "caza": "p40_cacw",
+       "bombardero": "",
+       "destructor": ""
+      }
+     }
+    },
+    "nombres_pueblos": [
+     "Hengyang",
+     "Quanxishi"
+    ],
+    "aniversario": "1944-06-23",
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "El monte Yueping",
+      "nombre": "La torre de la ciudad conmemorativa",
+      "texto": "En mil novecientos cuarenta y seis, el gobierno dio a Hengyang el título de Ciudad Conmemorativa de la Guerra de Resistencia, el único que recibió una ciudad china. Sobre este monte, donde se luchó en mil novecientos cuarenta y cuatro, se alzó después una torre en memoria del 10.º Ejército."
+     }
+    ],
+    "clima": {
+     "dinamico": true,
+     "inicial": "despejado",
+     "estados": {
+      "despejado": 3,
+      "lluvia": 2,
+      "tormenta": 1
+     }
+    }
+   },
+   "equipo_jugador": "B",
+   "dificultad": "dificil",
+   "bots": {
+    "B": 12,
+    "A": 18
+   },
+   "tickets": {
+    "B": 112,
+    "A": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "defender",
+     "bandera": 6,
+     "segundos": 120
+    },
+    {
+     "tipo": "proteger",
+     "bandera": 6,
+     "segundos": 150,
+     "vida": 900,
+     "clase_objetivo": "deposito",
+     "nombre_objetivo": "Nuestro depósito de munición"
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 12
+    }
+   ],
+   "semilla": 47007,
+   "briefing": {
+    "es": "Hengyang, Hunan, finales de junio de 1944. La operación Ichi-Go ha tomado Changsha y baja por el río Xiang hacia el sur. El 10.º Ejército de Fang Xianjue se encierra en Hengyang con unos diecisiete mil hombres. Defiende las colinas del sur y del oeste, y no dejes caer el puesto de mando del Banco Central: las columnas de socorro no van a llegar.",
+    "en": "Hengyang, Hunan, late June 1944. Operation Ichi-Go has taken Changsha and is pushing south down the Xiang River. Fang Xianjue's Tenth Army shuts itself up in Hengyang with some seventeen thousand men. Hold the hills to the south and west, and do not let the command post in the Central Bank fall: the relief columns will not get through.",
+    "zh": "湖南衡阳，一九四四年六月底。“一号作战”中的日军已经攻占长沙，正沿湘江南下。方先觉的第十军带着大约一万七千人固守衡阳。守住南面和西面的山头，别让中央银行里的指挥所失守：援军是过不来的。"
+   },
+   "hora": "dia",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 7",
+    "en": "Chapter 7",
+    "zh": "第七章"
+   },
+   "narracion_inicio": {
+    "es": "Changsha ha caído casi sin lucha. Esta vez no hubo horno celestial: los japoneses llegaron con más hombres que nunca, y el ejército se retiró hacia el sur.\nSu Wenying salió de la ciudad con los heridos del hospital, en barcas, río Xiang arriba. Ahora trabaja en un puesto de socorro del 10.º Ejército, en Hengyang, en un almacén de muros gruesos cerca del río.\nEn las colinas del sur, el sargento Ma Shouyi cava otra trinchera. Han pasado seis años desde Taierzhuang. Ya no lleva el dadao, que perdió en la retirada de Xuzhou, pero sigue rezando en silencio antes de cada salida.\nAl norte y al oeste, los arrozales están inundados. Al sur, las colinas bajas se llenan de trincheras. A veces pasan aviones chinos y americanos y dejan caer cajas de munición.\nFang Xianjue tiene unos diecisiete mil hombres. Al otro lado vienen divisiones enteras. Nadie habla de ganar. Hablan de cuántos días aguantarán.\nEscucha las colinas: si una ametralladora calla demasiado tiempo, es que ya no queda nadie para dispararla.",
+    "en": "Changsha has fallen almost without a fight. This time there was no heavenly furnace: the Japanese came with more men than ever, and the army fell back to the south.\nSu Wenying left the city with the hospital's wounded, by boat, up the Xiang River. Now she works at a Tenth Army aid post in Hengyang, in a thick-walled warehouse near the river.\nIn the hills to the south, Sergeant Ma Shouyi is digging another trench. Six years have passed since Taierzhuang. He no longer carries the dadao, which he lost in the retreat from Xuzhou, but he still prays in silence before every sortie.\nTo the north and west, the rice paddies are flooded. To the south, the low hills fill with trenches. Now and then Chinese and American planes fly over and drop crates of ammunition.\nFang Xianjue has some seventeen thousand men. Coming at them are whole divisions. Nobody talks about winning. They talk about how many days they will hold.\nListen to the hills: if a machine gun stays silent too long, there is nobody left to fire it.",
+    "zh": "长沙几乎没怎么打就丢了。这一次没有“天炉”：日本人来的兵比以往任何时候都多，军队向南撤去。\n苏文英带着医院的伤员乘船沿湘江而上，离开了长沙。现在，她在衡阳第十军的一个救护站里工作，那是江边一座墙壁很厚的仓库。\n在南面的山头上，马守义中士又在挖一道战壕。离台儿庄已经过去六年了。他的大刀在徐州撤退时丢了，但每次出击之前，他还是会默默祈祷。\n北面和西面的稻田都淹了水。南面低矮的山头上挖满了战壕。中国和美国的飞机不时飞过，投下一箱箱弹药。\n方先觉手下大约有一万七千人。对面压过来的是整师整师的敌人。没有人谈论胜利。大家谈的是还能守几天。\n仔细听那些山头：如果一挺机枪沉默得太久，那就是已经没人能开枪了。"
+   },
+   "narracion_fin": {
+    "es": "Los japoneses asaltan la ciudad tres veces. Entre un asalto y otro, Hengyang arde bajo las bombas incendiarias, y el puesto de socorro se queda sin vendas, sin agua limpia y sin sitio.\nLas columnas que vienen a socorrerlos no consiguen pasar.\nEl ocho de agosto, al cuadragésimo séptimo día, los japoneses llegan al sótano del Banco Central, donde está el puesto de mando, y Fang Xianjue deja de luchar. Todavía hoy se discute si fue una rendición o un alto el fuego pactado.\nMa Shouyi es uno de los prisioneros. En otoño se escapará y volverá con los suyos. Su Wenying se queda con los heridos: alguien tiene que hacerlo.\nHengyang ha caído, pero a los japoneses les ha costado mes y medio y miles de muertos. En mil novecientos cuarenta y seis será la única ciudad de China con el título de Ciudad Conmemorativa de la Guerra de Resistencia.",
+    "en": "The Japanese assault the city three times. Between one assault and the next, Hengyang burns under incendiary bombs, and the aid post runs out of bandages, clean water and room.\nThe columns coming to relieve them cannot get through.\nOn the eighth of August, on the forty-seventh day, the Japanese reach the basement of the Central Bank, where the command post is, and Fang Xianjue stops fighting. People still argue today about whether it was a surrender or an agreed ceasefire.\nMa Shouyi is one of the prisoners. In the autumn he will escape and make his way back to his own side. Su Wenying stays with the wounded: someone has to.\nHengyang has fallen, but it has cost the Japanese a month and a half and thousands of dead. In nineteen forty-six it will become the only city in China to bear the title of Commemorative City of the War of Resistance.",
+    "zh": "日军三次攻城。在一次又一次进攻之间，衡阳在燃烧弹下燃烧，救护站里的绷带、干净的水和空地都用光了。\n赶来增援的部队始终冲不进来。\n八月八日，第四十七天，日军打到了中央银行的地下室，那里是指挥所。方先觉停止了抵抗。直到今天，人们仍在争论那究竟是投降，还是一次谈妥的停火。\n马守义成了俘虏。到了秋天，他会逃出来，回到自己人那边。苏文英留下来照顾伤员：总得有人这么做。\n衡阳失守了，但日军为此付出了一个半月的时间和数以千计的性命。一九四六年，衡阳成为中国唯一一座被授予“抗战纪念城”称号的城市。"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "cn_resistencia_8",
+   "nombre": {
+    "es": "Los montes Xuefeng",
+    "en": "The Xuefeng Mountains",
+    "zh": "雪峰山"
+   },
+   "plantilla": "asalto",
+   "mapa": "h_hunan_occidental",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_hunan_occidental",
+    "orden": 172,
+    "nombre": "Hunan occidental",
+    "descripcion": "Del 9 de abril al 7 de junio de 1945. Los montes Xuefeng, entre arrozales y lluvia de primavera: el ejército chino frena la última ofensiva japonesa camino del aeródromo de Zhijiang y la hace retroceder.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "montana",
+    "tamano": 1500,
+    "semilla": 19831,
+    "relieve": 0.8,
+    "num_banderas": 7,
+    "num_pueblos": 3,
+    "vegetacion": 0.7,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Wugang",
+     "Gaosha",
+     "Dongkou",
+     "Shanmen",
+     "Longtansi",
+     "Jiangkou",
+     "Anjiang"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Japón",
+      "nacion": "japon",
+      "vehiculos": {
+       "tanque": "",
+       "tanque_pesado": "",
+       "blindado": "",
+       "caza": "",
+       "bombardero": "",
+       "destructor": "",
+       "lancha": ""
+      }
+     },
+     "B": {
+      "nombre": "China",
+      "nacion": "china_x",
+      "aliados": [
+       {
+        "nacion": "china",
+        "proporcion": 0.4
+       }
+      ],
+      "vehiculos": {
+       "tanque": "",
+       "tanque_pesado": "",
+       "blindado": ""
+      }
+     }
+    },
+    "nombres_pueblos": [
+     "Wugang",
+     "Dongkou",
+     "Anjiang"
+    ],
+    "aniversario": "1945-04-09",
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "Longtansi",
+      "nombre": "La bandera del Tigre Volador",
+      "texto": "En mayo de mil novecientos cuarenta y cinco, la 51.ª División sostuvo Longtansi contra el avance japonés hacia Zhijiang, y por ello recibió la bandera del Tigre Volador."
+     }
+    ],
+    "clima": {
+     "dinamico": true,
+     "inicial": "lluvia",
+     "estados": {
+      "lluvia": 3,
+      "niebla": 2,
+      "despejado": 2
+     }
+    }
+   },
+   "equipo_jugador": "B",
+   "dificultad": "dificil",
+   "bots": {
+    "B": 14,
+    "A": 20
+   },
+   "tickets": {
+    "B": 112,
+    "A": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "capturar",
+     "bandera": 4
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 5
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 3
+    },
+    {
+     "tipo": "defender",
+     "bandera": 3,
+     "segundos": 90
+    }
+   ],
+   "semilla": 47008,
+   "briefing": {
+    "es": "Montes Xuefeng, Hunan occidental, mayo de 1945. Los japoneses han cercado Wugang y avanzan por los valles hacia el aeródromo de Zhijiang. Los aviones han traído al Nuevo 6.º Ejército, y el 74.º sigue en las montañas. Recupera los pueblos del valle uno a uno y empuja a los japoneses de vuelta hacia Wugang.",
+    "en": "Xuefeng Mountains, western Hunan, May 1945. The Japanese have surrounded Wugang and are advancing up the valleys towards the airfield at Zhijiang. Planes have brought in the New Sixth Army, and the Seventy-Fourth is still holding the mountains. Retake the villages of the valley one by one and push the Japanese back towards Wugang.",
+    "zh": "湘西雪峰山，一九四五年五月。日军已经包围武冈，正沿着山谷向芷江机场推进。飞机运来了新六军，第七十四军还在山里坚守。把山谷里的村子一个一个夺回来，把日军赶回武冈。"
+   },
+   "hora": "dia",
+   "clima": "lluvia",
+   "capitulo": {
+    "es": "Capítulo 8",
+    "en": "Chapter 8",
+    "zh": "第八章"
+   },
+   "narracion_inicio": {
+    "es": "Tan Fuqing creía que volvía a casa. Después de Myitkyina, su división, la 14.ª, volvió a China, y él pasó el invierno en Yunnan, lejos todavía de Hunan.\nEn abril lo suben otra vez a un avión de carga. Cuando baja, huele el barro de los arrozales y oye a los campesinos hablar con el acento de su madre. Está en Zhijiang, en Hunan, a pocos días de camino de su pueblo.\nLos japoneses han salido de Shaoyang con varias divisiones hacia este aeródromo, desde el que despegan los aviones americanos y chinos. Por los caminos de los montes Xuefeng bajan heridos del 74.º Ejército, que lleva semanas cediendo terreno palmo a palmo.\nHoy no se cede más. Desde el aeródromo despegan cazas cargados de bombas, y la artillería de montaña ya está en las crestas.\nTan revisa el cerrojo de su fusil americano. Sabe por el sonido si una ametralladora es de los suyos o de ellos. Lo aprendió en la selva.",
+    "en": "Tan Fuqing thought he was going home. After Myitkyina his division, the Fourteenth, went back to China, and he spent the winter in Yunnan, still far from Hunan.\nIn April they put him on a cargo plane once more. When he climbs out, he smells the mud of the rice paddies and hears the farmers speaking with his mother's accent. He is in Zhijiang, in Hunan, a few days' walk from his village.\nThe Japanese have marched out of Shaoyang with several divisions towards this airfield, from which American and Chinese planes take off. Down the paths of the Xuefeng Mountains come wounded men of the Seventy-Fourth Army, which has been giving ground inch by inch for weeks.\nToday no more ground is given. Fighters loaded with bombs take off from the airfield, and the mountain guns are already on the ridges.\nTan checks the bolt of his American rifle. He can tell by the sound whether a machine gun is his side's or theirs. He learned it in the jungle.",
+    "zh": "谭福庆以为自己要回家了。密支那之后，他所在的第十四师回到了中国，他在云南过了一个冬天，离湖南还远着。\n四月，他又一次登上了运输机。走下飞机时，他闻到了稻田里泥土的气味，听见农民说话带着他母亲的口音。这里是湖南芷江，离他的村子只有几天的路。\n日军从邵阳出发，带着好几个师扑向这座机场，美国和中国的飞机就是从这里起飞的。雪峰山的山路上，第七十四军的伤员一批批走下来，这支部队已经一寸一寸地退了好几个星期。\n今天，不再后退了。满载炸弹的战斗机从机场起飞，山炮已经架上了山脊。\n谭福庆检查着他那支美国步枪的枪栓。听声音，他就知道一挺机枪是自己人的还是敌人的。这是他在丛林里学会的。"
+   },
+   "narracion_fin": {
+    "es": "En los valles, la ofensiva japonesa se rompe. Los aviones bajan una y otra vez sobre las columnas que se retiran, y batallones enteros quedan cortados en las montañas, sin comida y sin munición.\nA principios de junio, los japoneses están de vuelta donde empezaron. Es la última gran batalla de la guerra en China, y la ganan los chinos.\nTan Fuqing pide un permiso de tres días y camina hasta su pueblo, junto al río Xiang. La casa sigue en pie; su padre, no. Su madre lo reconoce por la voz antes de verle la cara.\nEl veintiuno de agosto, un general japonés aterriza en Zhijiang para tratar la rendición. Ocho años después del puente de Marco Polo, son ellos los que vienen a rendirse.",
+    "en": "In the valleys, the Japanese offensive breaks. The planes come down again and again on the retreating columns, and whole battalions are cut off in the mountains with no food and no ammunition.\nBy early June the Japanese are back where they started. It is the last great battle of the war in China, and the Chinese win it.\nTan Fuqing asks for three days' leave and walks to his village by the Xiang River. The house is still standing; his father is not. His mother knows him by his voice before she sees his face.\nOn the twenty-first of August, a Japanese general lands at Zhijiang to arrange the surrender. Eight years after the Marco Polo Bridge, it is they who come to surrender.",
+    "zh": "在山谷里，日军的攻势崩溃了。飞机一次又一次俯冲到撤退的队伍上，整营整营的日军被截断在山里，没有粮食，也没有弹药。\n到六月初，日军退回了出发的地方。这是中国战场上最后一次大战，中国人打赢了。\n谭福庆请了三天假，走回湘江边的村子。房子还在，父亲已经不在了。母亲还没看到他的脸，就听出了他的声音。\n八月二十一日，一名日本将军在芷江降落，前来商洽投降。从卢沟桥算起八年之后，轮到他们来投降了。"
    }
   }
  ]

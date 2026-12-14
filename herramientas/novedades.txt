@@ -1,8 +1,8 @@
-Frente Sonoro 1.4.8.
-Polonia y China en la guerra: siete ejércitos nuevos, cinco campañas polacas y la china «Ocho años», veinticuatro batallas, misiones de cazas y el levantamiento de Varsovia.
-Física realista: las balas caen y se las lleva el viento; blindaje por caras, rebotes y averías; granadas que rebotan, cráteres y vehículos con peso.
-Sonido 3D realista: Doppler, eco de cada sitio y de las paredes, modo escucha con la tecla 7, OpenTrack, 46 sonidos reales nuevos y vibración del entorno en el mando.
-El pack de sonidos y la ecualización se aplican sin congelar el juego, y cada grabación de un arma es un solo disparo.
-El ingeniero lleva minas antipersona en la ranura 4; la tecla 6 es ahora el arma o ranura 6.
-Opción para que el tabulador solo elija enemigos a tiro, y estadísticas más claras: enemigos abatidos y veces caído.
-El juego ya está en chino, lo que falte en un idioma se dice en inglés y los manuales están en inglés y en chino. Todo, en Novedades, dentro de Manual y ayuda.
+Frente Sonoro 1.4.9.
+La guerra en China, completa: «Ocho años» llega a 1945 con dos capítulos nuevos, y hay seis batallas históricas nuevas, de Wanjialing en 1938 a Hunan occidental en 1945.
+La actualización automática ya trae las campañas, los mods, la música y las voces nuevas, que antes se saltaba, y borra las grabaciones viejas: se acabó el «eh» en vez del disparo de la ametralladora.
+Si vienes de la 1.4.8 y falta algo, el menú principal ofrece «Completar la actualización».
+La caja de suministros del comandante se queda en tierra toda la partida y se marca con la baliza para ir a ella.
+El tutorial del destructor empieza mirando a mar abierto y la media vuelta se hace sin pararse.
+En Eben-Emael y en Creta, los paracaidistas alemanes ya no tienen el FG 42 ni el Panzerfaust.
+El chino, repasado, y la bienvenida de la primera vez en tu idioma. Todo, en Novedades, dentro de Manual y ayuda.

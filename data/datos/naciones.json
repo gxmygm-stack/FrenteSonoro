@@ -1399,11 +1399,11 @@
   }
  },
  "china": {
-  "nombre": "China (1937-1942)",
+  "nombre": "China (1937-1945)",
   "ejercito": "Ejército Nacional Revolucionario",
   "gentilicio": "chinos",
   "bando": "aliados",
-  "descripcion": "El ejército chino de Shanghái, Taierzhuang y Changsha: fusiles Tipo 24 y Hanyang 88, la ametralladora ligera ZB-26, el Mauser C96 «cañón de caja», manojos de granadas contra los carros y unos pocos carros Vickers y T-26.",
+  "descripcion": "El ejército chino sin equipo estadounidense, de Shanghái y Taierzhuang a Changsha, Changde y Hengyang: fusiles Tipo 24 y Hanyang 88, la ametralladora ligera ZB-26, el Mauser C96 «cañón de caja», manojos de granadas contra los carros y unos pocos carros Vickers y T-26.",
   "grito": "clamor_china",
   "idioma_gritos": "zh",
   "era": "segunda_guerra",

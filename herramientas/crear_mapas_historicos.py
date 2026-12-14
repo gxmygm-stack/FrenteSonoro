@@ -248,6 +248,39 @@ M = [
 	("h_myitkyina", "Myitkyina", "Del 17 de mayo al 3 de agosto de 1944. Un golpe por sorpresa sobre el aeródromo y once semanas de asedio bajo el monzón, entre trincheras inundadas, hasta la orilla del Irawadi.",
 	 "segunda_guerra", "campo", "selva", 1400, 0.25, 0.75, 3, ["El aeródromo del oeste", "La pista principal", "El aeródromo del norte", "La estación del ferrocarril", "La orilla del Irawadi"],
 	 "china_x", "japon", {"nombres_pueblos": ["Myitkyina", "Sitapur", "Waingmaw"], "extra_B": {"vehiculos": {"tanque": "", "tanque_pesado": "", "caza": "ki43"}}}),
+	# 1.4.9 (incidencia 10 e investigación con el CMH del Ejército de EE. UU. y las historias china e inglesa): las batallas
+	# de 1938 a 1945 que faltaban. Solo los vehículos que constan en las fuentes; lo que no consta se quita (cadena vacía).
+	("h_wanjialing", "Wanjialing", "Del 1 al 10 de octubre de 1938. Montes boscosos al oeste de De'an: la 106.ª División japonesa queda atrapada en un valle y los chinos de Xue Yue la cercan cima a cima.",
+	 "segunda_guerra", "campo", "montana", 1300, 0.7, 0.8, 2, ["Zhanggushan", "Changling", "Shibaoshan", "Jianlusu", "Leimingguliu", "Tianbusu", "Wanjialing"],
+	 "china", "japon_1937", {"nombres_pueblos": ["De'an", "Moxi", "Mahuiling"], "armada": False, "aviacion": False,
+							 "extra_A": {"vehiculos": {"tanque": "", "tanque_pesado": "", "blindado": "", "caza": "", "bombardero": "", "destructor": ""}},
+							 "extra_B": {"vehiculos": {"tanque": "", "blindado": "", "caza": "", "bombardero": "", "destructor": "", "lancha": ""}}}),
+	("h_kunlun", "El paso de Kunlun", "Del 18 de diciembre de 1939 al 11 de enero de 1940. Un paso de montaña al norte de Nanning: los carros soviéticos y la infantería del 5.º Ejército asaltan cota a cota la brigada de Nakamura.",
+	 "segunda_guerra", "campo", "montana", 1400, 0.6, 0.6, 2, ["Xiannüshan", "Laomaoling", "Wanfucun", "La cota 441", "Las alturas de Jieshou", "El paso de Kunlun", "Jiutang"],
+	 "china", "japon_1937", {"nombres_pueblos": ["Binyang", "Jiutang", "Batang"], "armada": False, "aviacion": False,
+							 "extra_A": {"vehiculos": {"tanque": "", "tanque_pesado": "t26_cn", "blindado": "cv35_cn", "caza": "", "bombardero": "", "destructor": ""}},
+							 "extra_B": {"vehiculos": {"tanque": "", "blindado": "", "caza": "", "bombardero": "", "destructor": "", "lancha": ""}}}),
+	("h_changde", "Changde", "Del 18 de noviembre al 3 de diciembre de 1943. Una ciudad amurallada a orillas del río Yuan: la 57.ª División de Yu Chengwan la defiende puerta a puerta y calle a calle contra todo el 11.º Ejército japonés.",
+	 "segunda_guerra", "puerto", "ruinas", 1200, 0.1, 0.3, 2, ["Hefushan", "Deshan", "La puerta del Norte", "La puerta Daximen", "Bijiacheng", "El Banco Central"],
+	 "japon", "china", {"nombres_pueblos": ["Changde", "Taoyuan"], "armada": False,
+						"extra_A": {"vehiculos": {"tanque": "", "tanque_pesado": "", "blindado": "", "caza": "", "bombardero": "", "destructor": "", "lancha": ""}},
+						"extra_B": {"vehiculos": {"tanque": "", "tanque_pesado": "", "blindado": "", "caza": "p40_cacw", "bombardero": "", "destructor": ""}}}),
+	("h_hengyang", "Hengyang", "Del 23 de junio al 8 de agosto de 1944. Una ciudad junto al río Xiang, cercada de colinas y arrozales: el 10.º Ejército de Fang Xianjue resiste cuarenta y siete días a los asaltos japoneses de la operación Ichi-Go.",
+	 "segunda_guerra", "campo", "ruinas", 1300, 0.3, 0.4, 2, ["Huangchaling", "Tingbingshan", "Zhangjiashan", "Huxingchao", "Wuguiling", "El monte Yueping", "El Banco Central"],
+	 "japon", "china", {"nombres_pueblos": ["Hengyang", "Quanxishi"], "armada": False,
+						"extra_A": {"vehiculos": {"tanque": "", "tanque_pesado": "", "blindado": "", "caza": "", "bombardero": "", "destructor": "", "lancha": ""}},
+						"extra_B": {"vehiculos": {"tanque": "", "tanque_pesado": "", "blindado": "", "caza": "p40_cacw", "bombardero": "", "destructor": ""}}}),
+	("h_songshan", "Songshan", "Del 4 de junio al 7 de septiembre de 1944. Una montaña fortificada sobre el Salween que cierra la carretera de Birmania: la Fuerza Y sube cota a cota, con lanzallamas, hasta volar la cumbre con minas.",
+	 "segunda_guerra", "campo", "montana", 1300, 1.0, 0.5, 2, ["El puente de Huitong", "Zhuzipo", "Yindengshan", "Gunlongpo", "Dayakou", "Huangtupo", "La cumbre Zigaodi"],
+	 "china_x", "japon", {"nombres_pueblos": ["Lameng", "Dazhai"], "armada": False,
+						  "extra_A": {"vehiculos": {"jeep": "", "tanque": "", "tanque_pesado": "", "blindado": ""}},
+						  "extra_B": {"vehiculos": {"tanque": "", "tanque_pesado": "", "blindado": "", "caza": "", "bombardero": "", "destructor": "", "lancha": ""}}}),
+	("h_hunan_occidental", "Hunan occidental", "Del 9 de abril al 7 de junio de 1945. Los montes Xuefeng, entre arrozales y lluvia de primavera: el ejército chino frena la última ofensiva japonesa camino del aeródromo de Zhijiang y la hace retroceder.",
+	 "segunda_guerra", "campo", "montana", 1500, 0.8, 0.7, 3, ["Wugang", "Gaosha", "Dongkou", "Shanmen", "Longtansi", "Jiangkou", "Anjiang"],
+	 "japon", "china", {"nombres_pueblos": ["Wugang", "Dongkou", "Anjiang"], "armada": False,
+						"extra_A": {"vehiculos": {"tanque": "", "tanque_pesado": "", "blindado": "", "caza": "", "bombardero": "", "destructor": "", "lancha": ""}},
+						"extra_B": {"vehiculos": {"tanque": "", "tanque_pesado": "", "blindado": "", "caza": "p40_cacw", "bombardero": "b25_mitchell", "destructor": ""},
+									"aliados": [{"nacion": "china_x", "proporcion": 0.3}]}}),
 ]
 
 
@@ -269,6 +302,8 @@ ANIVERSARIOS = {
 	"h_kolobrzeg": "1945-03-04", "h_siekierki": "1945-04-16", "h_berlin_charlottenburg": "1945-04-30",
 	"h_shanghai_sihang": "1937-10-27", "h_taierzhuang": "1938-03-23", "h_changsha": "1941-12-24", "h_yenangyaung": "1942-04-17",
 	"h_hukawng": "1944-03-04", "h_myitkyina": "1944-05-17",
+	"h_wanjialing": "1938-10-01", "h_kunlun": "1939-12-18", "h_changde": "1943-11-18", "h_hengyang": "1944-06-23", "h_songshan": "1944-06-04",
+	"h_hunan_occidental": "1945-04-09",
 }
 
 # 1.4.0: un lugar histórico escondido junto a una bandera de cada batalla: se anuncia al encontrarlo y se guarda en el perfil.
@@ -334,11 +369,17 @@ LUGARES = {
 	"h_kolobrzeg": ("La estación", "Los restos del tren blindado", "El tren blindado alemán Panzerzug 72A combatió en la defensa de la fortaleza y quedó destruido junto a la estación."),
 	"h_siekierki": ("Siekierki", "El cementerio de Stare Łysogórki", "Cerca de aquí, en Stare Łysogórki, descansan 1.987 soldados del 1.er Ejército polaco caídos en el cruce del Oder y en Berlín."),
 	"h_berlin_charlottenburg": ("La Columna de la Victoria", "La bandera del ángel", "La mañana del 2 de mayo de 1945, cinco artilleros polacos subieron a lo alto de la columna y ataron una bandera blanca y roja junto a la estatua. Por eso el 2 de mayo es hoy en Polonia el Día de la Bandera."),
-	"h_shanghai_sihang": ("El muro oeste", "Las cicatrices del muro oeste", "El muro oeste del almacén no tenía ventanas: los defensores le abrieron troneras a golpe de cincel. Cuando se restauró el edificio, en dos mil quince, se dejaron a la vista los agujeros de los proyectiles."),
+	"h_shanghai_sihang": ("El almacén Sihang", "Las cicatrices del muro oeste", "El muro oeste del almacén no tenía ventanas: los defensores le abrieron troneras a golpe de cincel. Cuando se restauró el edificio, en dos mil quince, se dejaron a la vista los agujeros de los proyectiles."),
 	"h_taierzhuang": ("La mezquita", "Los muros acribillados", "Los muros de la mezquita de Taierzhuang conservan todavía las marcas de las balas de la primavera de mil novecientos treinta y ocho. Aquí se luchó de pared a pared."),
 	"h_changsha": ("El monte Yuelu", "Los cañones del monte Yuelu", "Desde esta colina, al otro lado del río Xiang, la artillería china batía a los japoneses que entraban en Changsha. En mil novecientos cuarenta y cuatro, los japoneses tomarían primero esta colina."),
 	"h_yenangyaung": ("El vado del Pin Chaung", "El cauce casi seco", "El diecinueve de abril de mil novecientos cuarenta y dos, los soldados británicos e indios cercados cruzaron este cauce hacia las líneas chinas, con sus heridos, sus mulas y sus últimos carros."),
 	"h_hukawng": ("Walawbum", "El bloqueo de la carretera", "Del tres al siete de marzo de mil novecientos cuarenta y cuatro, los Merodeadores de Merrill cortaron aquí la carretera de Kamaing, y el 113.º Regimiento chino llegó a relevarlos. Los japoneses escaparon abriendo un camino por la selva."),
+	"h_wanjialing": ("Wanjialing", "Los montes de Moxi", "En estos montes, en octubre de mil novecientos treinta y ocho, el ejército de Xue Yue cercó a la 106.ª División japonesa. Hoy son un lugar de memoria de la guerra, y en su museo se guardan cascos, cantimploras y cajas de munición que los vecinos han ido sacando de la tierra."),
+	"h_kunlun": ("El paso de Kunlun", "El cementerio del 5.º Ejército", "Entre mil novecientos cuarenta y mil novecientos cuarenta y cuatro, el 5.º Ejército levantó en el paso un cementerio para sus caídos: dos arcos, una escalinata de granito de trescientos treinta y un peldaños y una torre conmemorativa."),
+	"h_changde": ("El Banco Central", "El último reducto", "El dos de diciembre de mil novecientos cuarenta y tres, lo que quedaba de la 57.ª División estaba encerrado en unos trescientos metros alrededor de este edificio, su puesto de mando. De sus más de ocho mil hombres, al final solo seguían en pie unas decenas."),
+	"h_hengyang": ("El monte Yueping", "La torre de la ciudad conmemorativa", "En mil novecientos cuarenta y seis, el gobierno dio a Hengyang el título de Ciudad Conmemorativa de la Guerra de Resistencia, el único que recibió una ciudad china. Sobre este monte, donde se luchó en mil novecientos cuarenta y cuatro, se alzó después una torre en memoria del 10.º Ejército."),
+	"h_songshan": ("La cumbre Zigaodi", "Los cráteres de las minas", "Los zapadores chinos cavaron túneles bajo los fortines japoneses de esta cumbre. El veinte de agosto de mil novecientos cuarenta y cuatro hicieron estallar unas tres toneladas de explosivo, y los cráteres siguen abiertos."),
+	"h_hunan_occidental": ("Longtansi", "La bandera del Tigre Volador", "En mayo de mil novecientos cuarenta y cinco, la 51.ª División sostuvo Longtansi contra el avance japonés hacia Zhijiang, y por ello recibió la bandera del Tigre Volador."),
 	"h_myitkyina": ("El aeródromo del oeste", "La pista tomada", "El diecisiete de mayo de mil novecientos cuarenta y cuatro, los chinos y los Merodeadores cayeron por sorpresa sobre esta pista. La contraseña para avisar de que la tenían era «Merchant of Venice», el mercader de Venecia."),
 }
 
@@ -399,6 +440,12 @@ CLIMAS = {
 	"h_changsha": {"dinamico": True, "inicial": "nieve", "estados": {"nieve": 3, "lluvia": 2, "niebla": 2}},
 	"h_hukawng": {"dinamico": True, "inicial": "lluvia", "estados": {"lluvia": 3, "niebla": 2, "despejado": 2}},
 	"h_myitkyina": {"dinamico": True, "inicial": "lluvia", "estados": {"lluvia": 4, "tormenta": 2, "despejado": 1}},
+	"h_wanjialing": {"dinamico": True, "inicial": "despejado", "estados": {"despejado": 3, "niebla": 2, "lluvia": 1}},      # otoño en Jiangxi
+	"h_kunlun": {"dinamico": True, "inicial": "niebla", "estados": {"niebla": 3, "lluvia": 2, "despejado": 2}},           # invierno húmedo
+	"h_changde": {"dinamico": True, "inicial": "lluvia", "estados": {"lluvia": 3, "niebla": 2, "despejado": 2}},
+	"h_hengyang": {"dinamico": True, "inicial": "despejado", "estados": {"despejado": 3, "lluvia": 2, "tormenta": 1}},     # verano, con lluvia
+	"h_songshan": {"dinamico": True, "inicial": "lluvia", "estados": {"lluvia": 4, "niebla": 2, "despejado": 1}},         # monzón
+	"h_hunan_occidental": {"dinamico": True, "inicial": "lluvia", "estados": {"lluvia": 3, "niebla": 2, "despejado": 2}},  # primavera lluviosa
 }
 
 

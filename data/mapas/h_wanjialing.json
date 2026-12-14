@@ -1,0 +1,80 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_wanjialing",
+ "orden": 167,
+ "nombre": "Wanjialing",
+ "descripcion": "Del 1 al 10 de octubre de 1938. Montes boscosos al oeste de De'an: la 106.ª División japonesa queda atrapada en un valle y los chinos de Xue Yue la cercan cima a cima.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "montana",
+ "tamano": 1300,
+ "semilla": 10148,
+ "relieve": 0.7,
+ "num_banderas": 7,
+ "num_pueblos": 2,
+ "vegetacion": 0.8,
+ "aviacion": false,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Zhanggushan",
+  "Changling",
+  "Shibaoshan",
+  "Jianlusu",
+  "Leimingguliu",
+  "Tianbusu",
+  "Wanjialing"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "China",
+   "nacion": "china",
+   "vehiculos": {
+    "tanque": "",
+    "tanque_pesado": "",
+    "blindado": "",
+    "caza": "",
+    "bombardero": "",
+    "destructor": ""
+   }
+  },
+  "B": {
+   "nombre": "Japón",
+   "nacion": "japon_1937",
+   "vehiculos": {
+    "tanque": "",
+    "blindado": "",
+    "caza": "",
+    "bombardero": "",
+    "destructor": "",
+    "lancha": ""
+   }
+  }
+ },
+ "nombres_pueblos": [
+  "De'an",
+  "Moxi",
+  "Mahuiling"
+ ],
+ "aniversario": "1938-10-01",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Wanjialing",
+   "nombre": "Los montes de Moxi",
+   "texto": "En estos montes, en octubre de mil novecientos treinta y ocho, el ejército de Xue Yue cercó a la 106.ª División japonesa. Hoy son un lugar de memoria de la guerra, y en su museo se guardan cascos, cantimploras y cajas de munición que los vecinos han ido sacando de la tierra."
+  }
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "despejado",
+  "estados": {
+   "despejado": 3,
+   "niebla": 2,
+   "lluvia": 1
+  }
+ }
+}

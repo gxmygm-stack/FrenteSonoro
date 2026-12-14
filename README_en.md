@@ -6,7 +6,7 @@
 
 Infantry, armour, aircraft, helicopters and ships share the same battlefield in the Second World War and the Vietnam War. Everything is played by ear: binaural sound, speech through your screen reader, braille display support and orientation aids for every mechanic.
 
-- **Version:** 1.4.8
+- **Version:** 1.4.9
 - **Platform:** Windows 10 and 11, 64-bit, portable (no installation)
 - **Languages:** Spanish, English and Simplified Chinese (interface and main documentation; the recorded voices are still in Spanish and English)
 - **Author:** Héctor J. Benítez Corredera
@@ -19,6 +19,7 @@ Frente Sonoro is an original game inspired by the scale of large combined-arms b
 
 **For players**
 
+- [What's new in 1.4.9](#whats-new-in-149)
 - [What's new in 1.4.8](#whats-new-in-148)
 - [Get started in five minutes](#get-started-in-five-minutes)
 - [Requirements](#requirements)
@@ -58,6 +59,17 @@ Frente Sonoro is an original game inspired by the scale of large combined-arms b
 ---
 
 # For players
+
+## What's new in 1.4.9
+
+The war in China complete, up to 1945, and many fixes, almost all of it asked for on the forum and on GitHub ([full notes](https://github.com/hxebolax/FrenteSonoro/releases/tag/v1.4.9), [what's new for players](data/docs/novedades_en.html), [changelog](CHANGELOG_en.md)):
+
+- **A complete automatic update:** it now also brings the new campaigns, operations, mods, music and voices, which it used to skip, and deletes the recordings a version retires (the "eh" that played instead of the machine-gun shot). If you come from 1.4.8 and something is missing, the main menu offers "Complete the update".
+- **The war in China, complete:** "Eight Years" now reaches 1945 with two new chapters (Hengyang and the Xuefeng Mountains), and there are six new historical battles: Wanjialing, Kunlun Pass, Changde, Hengyang, Songshan and Western Hunan.
+- **The commander's supply crate** stays on the ground for the rest of the round and can be marked with the beacon to go to it.
+- **The destroyer tutorial:** the ship starts facing the open sea and you turn round without stopping, hearing how many degrees you have turned.
+- **More faithful to history:** at Eben-Emael and on Crete, the German paratroopers no longer have the FG 42 or the Panzerfaust, which arrived in 1943.
+- **Languages:** the Chinese, reviewed by gxmygm-stack, and the first-time welcome is now in your language.
 
 ## What's new in 1.4.8
 
@@ -156,10 +168,10 @@ Since 1.4.8 the game has its own physics, identical in the offline game and on t
 
 ### Ways to play
 
-- **Campaigns:** nineteen narrated campaigns, with characters, medals and progress. Sixteen are from both sides of the Second World War and Vietnam, with 137 missions (five of them about Polish soldiers: from Westerplatte and No. 303 Squadron to Monte Cassino, Falaise and Berlin; and "Eight Years", about Chinese soldiers, from Shanghai to Burma), and three are original stories.
-- **Historical battles:** 67 battles in real places, from Omaha Beach, Westerplatte, the Sihang Warehouse in Shanghai, Stalingrad or Iwo Jima to Ia Drang, Khe Sanh or Dien Bien Phu. Choose a side and play.
+- **Campaigns:** nineteen narrated campaigns, with characters, medals and progress. Sixteen are from both sides of the Second World War and Vietnam, with 139 missions (five of them about Polish soldiers: from Westerplatte and No. 303 Squadron to Monte Cassino, Falaise and Berlin; and "Eight Years", about Chinese soldiers, from Shanghai to Burma), and three are original stories.
+- **Historical battles:** 73 battles in real places, from Omaha Beach, Westerplatte, the Sihang Warehouse in Shanghai, Hengyang, Stalingrad or Iwo Jima to Ia Drang, Khe Sanh or Dien Bien Phu. Choose a side and play.
 - **Operations:** twenty-three operations that chain historical battles, with continuity from one to the next and reinforcements.
-- **Conquest and team deathmatch**, on six standard maps and the 67 historical ones.
+- **Conquest and team deathmatch**, on six standard maps and the 73 historical ones.
 - **Custom quick match:** maps up to 4,000 metres, the army of each side, up to 64 soldiers per team, time of day, weather and vehicles.
 - **Single missions** with chained objectives (capture, defend, sabotage, rescue, infiltrate, hunt snipers...) and the ones you create.
 - **Co-op against bots** online: waves, missions, campaigns and operations.
@@ -418,7 +430,7 @@ The build runs the tests again and also starts the compiled game in self-test mo
 - `herramientas\datos_polonia.py`: the three Polish armies and the Germany of 1939-1940. It only adds its own data; if `datos_segunda_guerra.py` is run again, run it afterwards.
 - `herramientas\datos_china.py`: the two Chinese armies and the Japan of 1937-1938, with the same rules as `datos_polonia.py`.
 - `herramientas\datos_fisica.py`: the realistic physics data (muzzle velocity, ballistic coefficient and penetration of the weapons; mass and armour by faces of the vehicles). It can be run as many times as needed; run it again after any of the armies' `datos_*.py`. With `--comprobar` it only says whether anything is missing.
-- `herramientas\crear_mapas_historicos.py`: the maps of the 67 historical battles.
+- `herramientas\crear_mapas_historicos.py`: the maps of the 73 historical battles.
 - `herramientas\crear_campanas.py [id] [--mod folder]`: campaigns from the scripts in `herramientas\historia` (see [docs/guia_guion_campanas.md](docs/guia_guion_campanas.md)).
 - `herramientas\crear_perfiles.py`: the player profiles.
 - `herramientas\generar_voces.py --motor <model> --idioma es,en [--solo keys] [--narrador] [--mod folder]`: recorded voices and narration.
@@ -522,7 +534,7 @@ Frente Sonoro grows thanks to the people who play it, test it and contribute. He
 
 | Contributor | Contribution |
 |---|---|
-| [gxmygm-stack](https://github.com/gxmygm-stack) | The complete Simplified Chinese translation: the interface, the 22 campaigns, the 10 mods and the 7 manuals, and later fixes (pull requests 2, 3, 6 and 7). |
+| [gxmygm-stack](https://github.com/gxmygm-stack) | The complete Simplified Chinese translation: the interface, the 22 campaigns, the 10 mods and the 7 manuals, and later fixes (pull requests 2, 3, 6, 7, 8 and 9). |
 | [MichalBrajer123](https://github.com/MichalBrajer123) | The proposal for Polish soldiers and a Polish campaign, with their history (issue 4). Preparing the Polish voices. |
 | [piano777wzy](https://github.com/piano777wzy) | The proposal for the Chinese army and realistic physics, which led to both in 1.4.8 (issue 5). |
 | [jcandler1991](https://github.com/jcandler1991) | Asked for the game in English (issue 1), the start of the complete translation. |

@@ -1,0 +1,78 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_songshan",
+ "orden": 171,
+ "nombre": "Songshan",
+ "descripcion": "Del 4 de junio al 7 de septiembre de 1944. Una montaña fortificada sobre el Salween que cierra la carretera de Birmania: la Fuerza Y sube cota a cota, con lanzallamas, hasta volar la cumbre con minas.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "montana",
+ "tamano": 1300,
+ "semilla": 7805,
+ "relieve": 1.0,
+ "num_banderas": 7,
+ "num_pueblos": 2,
+ "vegetacion": 0.5,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "El puente de Huitong",
+  "Zhuzipo",
+  "Yindengshan",
+  "Gunlongpo",
+  "Dayakou",
+  "Huangtupo",
+  "La cumbre Zigaodi"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "China",
+   "nacion": "china_x",
+   "vehiculos": {
+    "jeep": "",
+    "tanque": "",
+    "tanque_pesado": "",
+    "blindado": ""
+   }
+  },
+  "B": {
+   "nombre": "Japón",
+   "nacion": "japon",
+   "vehiculos": {
+    "tanque": "",
+    "tanque_pesado": "",
+    "blindado": "",
+    "caza": "",
+    "bombardero": "",
+    "destructor": "",
+    "lancha": ""
+   }
+  }
+ },
+ "nombres_pueblos": [
+  "Lameng",
+  "Dazhai"
+ ],
+ "aniversario": "1944-06-04",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "La cumbre Zigaodi",
+   "nombre": "Los cráteres de las minas",
+   "texto": "Los zapadores chinos cavaron túneles bajo los fortines japoneses de esta cumbre. El veinte de agosto de mil novecientos cuarenta y cuatro hicieron estallar unas tres toneladas de explosivo, y los cráteres siguen abiertos."
+  }
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "lluvia",
+  "estados": {
+   "lluvia": 4,
+   "niebla": 2,
+   "despejado": 1
+  }
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_hunan_occidental",
+ "orden": 172,
+ "nombre": "Hunan occidental",
+ "descripcion": "Del 9 de abril al 7 de junio de 1945. Los montes Xuefeng, entre arrozales y lluvia de primavera: el ejército chino frena la última ofensiva japonesa camino del aeródromo de Zhijiang y la hace retroceder.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "montana",
+ "tamano": 1500,
+ "semilla": 19831,
+ "relieve": 0.8,
+ "num_banderas": 7,
+ "num_pueblos": 3,
+ "vegetacion": 0.7,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Wugang",
+  "Gaosha",
+  "Dongkou",
+  "Shanmen",
+  "Longtansi",
+  "Jiangkou",
+  "Anjiang"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Japón",
+   "nacion": "japon",
+   "vehiculos": {
+    "tanque": "",
+    "tanque_pesado": "",
+    "blindado": "",
+    "caza": "",
+    "bombardero": "",
+    "destructor": "",
+    "lancha": ""
+   }
+  },
+  "B": {
+   "nombre": "China",
+   "nacion": "china",
+   "vehiculos": {
+    "tanque": "",
+    "tanque_pesado": "",
+    "blindado": "",
+    "caza": "p40_cacw",
+    "bombardero": "b25_mitchell",
+    "destructor": ""
+   },
+   "aliados": [
+    {
+     "nacion": "china_x",
+     "proporcion": 0.3
+    }
+   ]
+  }
+ },
+ "nombres_pueblos": [
+  "Wugang",
+  "Dongkou",
+  "Anjiang"
+ ],
+ "aniversario": "1945-04-09",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Longtansi",
+   "nombre": "La bandera del Tigre Volador",
+   "texto": "En mayo de mil novecientos cuarenta y cinco, la 51.ª División sostuvo Longtansi contra el avance japonés hacia Zhijiang, y por ello recibió la bandera del Tigre Volador."
+  }
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "lluvia",
+  "estados": {
+   "lluvia": 3,
+   "niebla": 2,
+   "despejado": 2
+  }
+ }
+}

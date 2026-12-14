@@ -16,6 +16,9 @@ mientras el texto español no cambie; si cambia, ese texto se dice en inglés ha
 - `guerra`: `segunda_guerra` o `vietnam`.
 - `nacion`: el ejército del jugador (id de `data/datos/naciones.json`; los de la 1.4.8 son `polonia_1939`, `polonia_oeste`,
   `polonia_este`, `alemania_1939`, `china`, `china_x` y `japon_1937`).
+- `etiqueta` (opcional, 1.4.9, PR 11 de gxmygm-stack): lo que se dice en la lista de campañas detrás del nombre, por ejemplo {"es": "China (1937-1945)",
+  "en": "China (1937-1945)", "zh": "中国（1937—1945）"}. Sin él se dice el nombre del ejército, que lleva las fechas de su
+  equipo y no las de la historia (incidencia 10: «Ocho años» llega a 1945 y el ejército «china» se llamaba 1937-1942).
 - `nombre`, `descripcion`: textos.
 - `personajes`: lista de {"id", "nombre", "descripcion": {es, en}}. Personajes ficticios dentro de unidades y hechos reales.
 - `prologo`, `epilogo`: textos largos narrados (de 200 a 320 palabras cada uno, separados en párrafos con \n).

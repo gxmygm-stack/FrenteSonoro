@@ -93,12 +93,15 @@ def main() -> int:
 		if reconectado is not None and ahora > args.segundos / 2 and not getattr(main, "_basura", False):
 			main._basura = True
 			x = socket.create_connection(("127.0.0.1", s.puerto))
-			x.sendall(b'{"tipo":"hola","protocolo":1,"nombre":"Malo"}\n')
-			time.sleep(0.2)
-			for _ in range(500):
-				x.sendall(b'{"tipo":"entrada","e":{"adelante":1e99,"acciones":["suicidio"]}}\n')
-			x.sendall(b"basura que no es json\n" * 5)
-			x.sendall(b"x" * 600000 + b"\n")
+			try:
+				x.sendall(b'{"tipo":"hola","protocolo":1,"nombre":"Malo"}\n')
+				time.sleep(0.2)
+				for _ in range(500):
+					x.sendall(b'{"tipo":"entrada","e":{"adelante":1e99,"acciones":["suicidio"]}}\n')
+				x.sendall(b"basura que no es json\n" * 5)
+				x.sendall(b"x" * 600000 + b"\n")
+			except ConnectionError:
+				print("El servidor ha echado al cliente que mandaba basura (bien)")
 			x.close()
 		time.sleep(0.034)
 	vivo = any(c.conectado for c in clientes)

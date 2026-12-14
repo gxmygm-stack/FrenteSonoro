@@ -70,7 +70,9 @@ class MenuCampanas(Menu):
 			hechas = campanas.progreso(self.app.cfg, c["id"])
 			total = len(c["misiones"])
 			estado = tr("terminada") if hechas >= total else tr("{h} de {t} misiones").format(h=hechas, t=total)
-			bando = datos.nacion(c.get("nacion", "")).get("nombre", "")
+			# 1.4.9 (incidencia 10 y PR 11, de gxmygm-stack): la campaña puede traer su propia «etiqueta» («China (1937-1945)»);
+			# si no, el nombre del ejército, que lleva las fechas de su equipo y no las de la historia.
+			bando = campanas.texto(c.get("etiqueta")) or tr(datos.nacion(c.get("nacion", "")).get("nombre", ""))
 			ops.append(Opcion(f"{campanas.texto(c.get('nombre'))}" + (f", {bando}" if bando else "") + f", {estado}", self._abrir(c),
 							  campanas.texto(c.get("descripcion", ""))))
 

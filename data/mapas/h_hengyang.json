@@ -1,0 +1,80 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_hengyang",
+ "orden": 170,
+ "nombre": "Hengyang",
+ "descripcion": "Del 23 de junio al 8 de agosto de 1944. Una ciudad junto al río Xiang, cercada de colinas y arrozales: el 10.º Ejército de Fang Xianjue resiste cuarenta y siete días a los asaltos japoneses de la operación Ichi-Go.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "ruinas",
+ "tamano": 1300,
+ "semilla": 7765,
+ "relieve": 0.3,
+ "num_banderas": 7,
+ "num_pueblos": 2,
+ "vegetacion": 0.4,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Huangchaling",
+  "Tingbingshan",
+  "Zhangjiashan",
+  "Huxingchao",
+  "Wuguiling",
+  "El monte Yueping",
+  "El Banco Central"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Japón",
+   "nacion": "japon",
+   "vehiculos": {
+    "tanque": "",
+    "tanque_pesado": "",
+    "blindado": "",
+    "caza": "",
+    "bombardero": "",
+    "destructor": "",
+    "lancha": ""
+   }
+  },
+  "B": {
+   "nombre": "China",
+   "nacion": "china",
+   "vehiculos": {
+    "tanque": "",
+    "tanque_pesado": "",
+    "blindado": "",
+    "caza": "p40_cacw",
+    "bombardero": "",
+    "destructor": ""
+   }
+  }
+ },
+ "nombres_pueblos": [
+  "Hengyang",
+  "Quanxishi"
+ ],
+ "aniversario": "1944-06-23",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "El monte Yueping",
+   "nombre": "La torre de la ciudad conmemorativa",
+   "texto": "En mil novecientos cuarenta y seis, el gobierno dio a Hengyang el título de Ciudad Conmemorativa de la Guerra de Resistencia, el único que recibió una ciudad china. Sobre este monte, donde se luchó en mil novecientos cuarenta y cuatro, se alzó después una torre en memoria del 10.º Ejército."
+  }
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "despejado",
+  "estados": {
+   "despejado": 3,
+   "lluvia": 2,
+   "tormenta": 1
+  }
+ }
+}

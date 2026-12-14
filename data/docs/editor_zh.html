@@ -193,6 +193,7 @@ kbd { font-family: inherit; font-weight: bold; }
 <li><strong>id</strong>（标识符）、<strong>orden</strong>（在战役列表中的位置）和<strong>equipo</strong>（A 或 B）。</li>
 <li><strong>nombre</strong>、<strong>descripcion</strong>、<strong>prologo</strong> 和 <strong>epilogo</strong>：按语言分的文本，每种语言一个键（“es”“en”……）。名称中的西班牙语必填；某种语言缺失时用西班牙语读出。</li>
 <li><strong>personajes</strong>：人物列表，每人有 id、姓名、语音和按语言的描述。</li>
+<li><strong>etiqueta</strong>（可选，1.4.9，由 gxmygm-stack 提出）：战役列表中名称后面朗读的内容，按语言分别填写，例如“中国（1937—1945）”。没有这一项时会读军队的名称，而军队名称里的年份是其装备的年代，不是故事的年代。</li>
 <li><strong>misiones</strong>：按顺序排列的任务列表。每个都是完整任务（含地图、目标和设置），外加按语言的<strong>capitulo</strong>、<strong>narracion_inicio</strong> 和 <strong>narracion_fin</strong>。</li>
 </ul>
 <p>任务可用上移、下移调整顺序（<kbd>Alt+上箭头</kbd>和<kbd>Alt+下箭头</kbd>），用<kbd>Delete</kbd>删除，一切可用<kbd>Ctrl+Z</kbd>撤销。选中任务后，<strong>测试任务</strong>（<kbd>Shift+F5</kbd>）会连同章节和旁白描述它，<strong>测试地图</strong>（<kbd>F5</kbd>）描述其地图，<strong>重建简报</strong>为它写出简报。验证使用游戏的验证，并另外把每个任务当作独立文件检查、检查按语言的文本以及人物是否重名。没有任务的战役不会出现在游戏中。</p>

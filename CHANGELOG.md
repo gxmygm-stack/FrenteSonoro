@@ -2,7 +2,15 @@
 
 Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue la idea de «Keep a Changelog» y las versiones siguen el versionado semántico. Las novedades para jugadores, en lenguaje sencillo, están en data/docs/novedades.html.
 
-## 1.4.9, en preparación
+## 1.4.9, 2026-12-14
+
+### La guerra en China, completa (incidencia 10, de gxmygm-stack)
+
+- La campaña «Ocho años» salía en la lista como «China (1937-1942)», que es el nombre del ejército, aunque la guerra duró hasta 1945. Las campañas pueden traer ahora su propia etiqueta para la lista (campo «etiqueta», por idioma; sin él, el nombre del ejército como antes), y la china dice «China (1937-1945)». Lo propuso y lo programó gxmygm-stack en la PR 11.
+- «Ocho años» llega a 1945, con ocho misiones: «Cuarenta y siete días» (Hengyang, 1944, con la enfermera Su Wenying y Ma Shouyi) y «Los montes Xuefeng» (Hunan occidental, 1945, con Tan Fuqing y el Nuevo 6.º Ejército traído en avión a Zhijiang, la última gran batalla de la guerra en China). Narración grabada en español e inglés, y textos en chino.
+- Seis batallas históricas nuevas, investigadas con la historia oficial del Ejército de EE. UU. (CMH) y las historias china e inglesa: Wanjialing (1938), el paso de Kunlun (1939-1940, con los T-26 del 5.º Ejército), Changde (1943), Hengyang (1944), Songshan (1944) y Hunan occidental (1945). Con sus banderas en lugares reales, su clima y un lugar histórico escondido en cada una. Solo llevan los vehículos que constan en las fuentes. Ya son 73 batallas históricas.
+- El ejército «China (1937-1942)» pasa a llamarse «China (1937-1945)»: es el mismo ejército sin equipo estadounidense que defendió Changde y Hengyang.
+- El lugar escondido del almacén Sihang apuntaba a una bandera que no existe («El muro oeste») y salía junto a cualquiera. Ahora está junto a «El almacén Sihang», y una prueba comprueba que cada lugar de cada mapa tiene su bandera.
 
 ### Correcciones
 
@@ -22,7 +30,7 @@ Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue
 
 ### Pruebas
 
-- pruebas/test_149_tutorial_destructor.py, test_149_caja_suministros.py, test_149_actualizacion_completa.py y test_149_paracaidistas_1941.py.
+- pruebas/test_149_tutorial_destructor.py, test_149_caja_suministros.py, test_149_actualizacion_completa.py, test_149_paracaidistas_1941.py y test_149_china.py.
 - Cada prueba usa sus propias opciones de fábrica en una carpeta temporal (variable FRENTE_CONFIG): una prueba de red guardaba el último puerto en data/config/opciones.json de quien juega, y unas pruebas heredaban opciones cambiadas por otras.
 
 ## 1.4.8, 2026-12-13

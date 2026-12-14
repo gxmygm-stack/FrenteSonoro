@@ -2,7 +2,15 @@
 
 All important changes to Sound Front are recorded here. The format follows the idea of "Keep a Changelog" and versions follow semantic versioning. The news for players, in plain language, is in data/docs/novedades_en.html.
 
-## 1.4.9, in preparation
+## 1.4.9, 2026-12-14
+
+### The war in China, complete (issue 10, by gxmygm-stack)
+
+- The "Eight Years" campaign appeared in the list as "China (1937-1942)", the army's name, although the war lasted until 1945. Campaigns can now carry their own label for the list ("etiqueta" field, per language; without it, the army's name as before), and the Chinese one says "China (1937-1945)". Proposed and coded by gxmygm-stack in PR 11.
+- "Eight Years" now reaches 1945, with eight missions: "Forty-Seven Days" (Hengyang, 1944, with the nurse Su Wenying and Ma Shouyi) and "The Xuefeng Mountains" (western Hunan, 1945, with Tan Fuqing and the New Sixth Army flown in to Zhijiang, the last great battle of the war in China). Recorded narration in Spanish and English, and texts in Chinese.
+- Six new historical battles, researched with the US Army's official history (CMH) and the Chinese and English histories: Wanjialing (1938), Kunlun Pass (1939-1940, with the Fifth Army's T-26s), Changde (1943), Hengyang (1944), Songshan (1944) and Western Hunan (1945). Each has its flags in real places, its weather and a hidden historical spot. They carry only the vehicles recorded in the sources. There are now 73 historical battles.
+- The "China (1937-1942)" army is renamed "China (1937-1945)": it is the same army without American equipment that defended Changde and Hengyang.
+- The hidden spot of the Sihang Warehouse pointed to a flag that does not exist ("El muro oeste") and appeared next to any flag. Now it is next to "The Sihang Warehouse", and a test checks that every spot on every map has its flag.
 
 ### Fixes
 
@@ -22,7 +30,7 @@ All important changes to Sound Front are recorded here. The format follows the i
 
 ### Tests
 
-- pruebas/test_149_tutorial_destructor.py, test_149_caja_suministros.py, test_149_actualizacion_completa.py and test_149_paracaidistas_1941.py.
+- pruebas/test_149_tutorial_destructor.py, test_149_caja_suministros.py, test_149_actualizacion_completa.py, test_149_paracaidistas_1941.py and test_149_china.py.
 - Each test uses its own factory options in a temporary folder (FRENTE_CONFIG variable): a network test saved the last port in the player's data/config/opciones.json, and some tests inherited options changed by others.
 
 ## 1.4.8, 2026-12-13

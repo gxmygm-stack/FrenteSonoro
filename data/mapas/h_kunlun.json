@@ -1,0 +1,80 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_kunlun",
+ "orden": 168,
+ "nombre": "El paso de Kunlun",
+ "descripcion": "Del 18 de diciembre de 1939 al 11 de enero de 1940. Un paso de montaña al norte de Nanning: los carros soviéticos y la infantería del 5.º Ejército asaltan cota a cota la brigada de Nakamura.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "montana",
+ "tamano": 1400,
+ "semilla": 5924,
+ "relieve": 0.6,
+ "num_banderas": 7,
+ "num_pueblos": 2,
+ "vegetacion": 0.6,
+ "aviacion": false,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Xiannüshan",
+  "Laomaoling",
+  "Wanfucun",
+  "La cota 441",
+  "Las alturas de Jieshou",
+  "El paso de Kunlun",
+  "Jiutang"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "China",
+   "nacion": "china",
+   "vehiculos": {
+    "tanque": "",
+    "tanque_pesado": "t26_cn",
+    "blindado": "cv35_cn",
+    "caza": "",
+    "bombardero": "",
+    "destructor": ""
+   }
+  },
+  "B": {
+   "nombre": "Japón",
+   "nacion": "japon_1937",
+   "vehiculos": {
+    "tanque": "",
+    "blindado": "",
+    "caza": "",
+    "bombardero": "",
+    "destructor": "",
+    "lancha": ""
+   }
+  }
+ },
+ "nombres_pueblos": [
+  "Binyang",
+  "Jiutang",
+  "Batang"
+ ],
+ "aniversario": "1939-12-18",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "El paso de Kunlun",
+   "nombre": "El cementerio del 5.º Ejército",
+   "texto": "Entre mil novecientos cuarenta y mil novecientos cuarenta y cuatro, el 5.º Ejército levantó en el paso un cementerio para sus caídos: dos arcos, una escalinata de granito de trescientos treinta y un peldaños y una torre conmemorativa."
+  }
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "niebla",
+  "estados": {
+   "niebla": 3,
+   "lluvia": 2,
+   "despejado": 2
+  }
+ }
+}

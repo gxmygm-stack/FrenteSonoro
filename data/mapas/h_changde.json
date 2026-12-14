@@ -1,0 +1,79 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_changde",
+ "orden": 169,
+ "nombre": "Changde",
+ "descripcion": "Del 18 de noviembre al 3 de diciembre de 1943. Una ciudad amurallada a orillas del río Yuan: la 57.ª División de Yu Chengwan la defiende puerta a puerta y calle a calle contra todo el 11.º Ejército japonés.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "puerto",
+ "paisaje": "ruinas",
+ "tamano": 1200,
+ "semilla": 6526,
+ "relieve": 0.1,
+ "num_banderas": 6,
+ "num_pueblos": 2,
+ "vegetacion": 0.3,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Hefushan",
+  "Deshan",
+  "La puerta del Norte",
+  "La puerta Daximen",
+  "Bijiacheng",
+  "El Banco Central"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Japón",
+   "nacion": "japon",
+   "vehiculos": {
+    "tanque": "",
+    "tanque_pesado": "",
+    "blindado": "",
+    "caza": "",
+    "bombardero": "",
+    "destructor": "",
+    "lancha": ""
+   }
+  },
+  "B": {
+   "nombre": "China",
+   "nacion": "china",
+   "vehiculos": {
+    "tanque": "",
+    "tanque_pesado": "",
+    "blindado": "",
+    "caza": "p40_cacw",
+    "bombardero": "",
+    "destructor": ""
+   }
+  }
+ },
+ "nombres_pueblos": [
+  "Changde",
+  "Taoyuan"
+ ],
+ "aniversario": "1943-11-18",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "El Banco Central",
+   "nombre": "El último reducto",
+   "texto": "El dos de diciembre de mil novecientos cuarenta y tres, lo que quedaba de la 57.ª División estaba encerrado en unos trescientos metros alrededor de este edificio, su puesto de mando. De sus más de ocho mil hombres, al final solo seguían en pie unas decenas."
+  }
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "lluvia",
+  "estados": {
+   "lluvia": 3,
+   "niebla": 2,
+   "despejado": 2
+  }
+ }
+}

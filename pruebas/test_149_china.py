@@ -1,5 +1,7 @@
-"""1.4.9: el ejército chino (1937-1942 y la Fuerza X de Birmania), el Japón de 1937-1938, seis mapas de China y Birmania,
-dos operaciones y la campaña «Ocho años» (issue 5)."""
+"""1.4.8: el ejército chino (1937-1945 desde la 1.4.9; antes 1937-1942) y la Fuerza X de Birmania, el Japón de 1937-1938, los
+mapas de China y Birmania, dos operaciones y la campaña «Ocho años» (issue 5). 1.4.9 (incidencia 10, PR 11 de gxmygm-stack):
+la campaña dice su propia etiqueta, «China (1937-1945)», llega a 1945 con ocho misiones y hay seis batallas chinas nuevas."""
+import glob
 import json
 from pathlib import Path
 
@@ -79,9 +81,10 @@ def test_campana_valida_y_traducida():
 	assert campanas.validar(_campana()) == []
 	# Los textos en los tres idiomas se miran en el archivo: campanas.listar() ya los da en el idioma del juego.
 	c = json.loads((Path(__file__).resolve().parent.parent / "data" / "campanas" / "cn_resistencia.json").read_text(encoding="utf-8"))
-	assert len(c["misiones"]) == 6
-	for clave in ("nombre", "descripcion", "prologo", "epilogo"):
+	assert len(c["misiones"]) == 8
+	for clave in ("nombre", "etiqueta", "descripcion", "prologo", "epilogo"):
 		assert set(c[clave]) >= {"es", "en", "zh"}, clave
+	assert c["etiqueta"]["es"] == "China (1937-1945)" and "1945" in c["descripcion"]["es"], "la campaña va de 1937 a 1945"
 	for m in c["misiones"]:
 		for clave in ("nombre", "capitulo", "briefing", "narracion_inicio", "narracion_fin"):
 			assert set(m[clave]) >= {"es", "en", "zh"}, (m["id"], clave)
@@ -90,7 +93,20 @@ def test_campana_valida_y_traducida():
 	assert ("japon_1937", "china") in naciones and ("china_x", "japon") in naciones
 
 
-@pytest.mark.parametrize("indice", range(6))
+
+def test_la_lista_anuncia_la_campana_china_de_1937_a_1945(app_robot):
+	"""(PR 11, gxmygm-stack) La lista ponía «China (1937-1942)», que es el periodo del equipo, no el de la campaña."""
+	from juego.interfaz.pantallas_campana import MenuCampanas
+
+	lineas = [o.texto for o in MenuCampanas(app_robot, "segunda_guerra")._ops()]
+	china = [t for t in lineas if "Ocho años" in t]
+	assert china, lineas
+	assert "China (1937-1945)" in china[0] and "1942" not in china[0], china[0]
+	# Las demás campañas siguen anunciándose con el nombre de su ejército.
+	assert any("Estados Unidos" in t for t in lineas), lineas
+
+
+@pytest.mark.parametrize("indice", range(8))
 def test_las_misiones_arrancan_y_corren(indice):
 	m = _campana()["misiones"][indice]
 	mapa = catalogo.construir(m["ficha_mapa"])
@@ -114,3 +130,57 @@ def test_las_misiones_arrancan_y_corren(indice):
 	for eq, cambios in ((e, (m["ficha_mapa"]["equipos"][e].get("vehiculos") or {})) for e in ("A", "B")):
 		quitados = {t for t, v in cambios.items() if not v}
 		assert not [v for v in sim.vehiculos.values() if v.equipo == eq and datos.modelo(v.tipo) in quitados], (m["id"], eq)
+
+
+# ------------------------------------------------------------------ 1.4.9
+
+
+def test_cada_lugar_escondido_esta_junto_a_una_bandera_que_existe():
+	"""El campo «cerca» de un secreto coloca el lugar junto a la bandera de ese nombre; si no existe, cae en cualquiera
+	(el muro oeste de Sihang apuntaba a «El muro oeste», que no es una bandera)."""
+	mal = []
+	for f in glob.glob("data/mapas/*.json") + glob.glob("data/mods/*/mapas/*.json"):
+		d = json.load(open(f, encoding="utf-8"))
+		banderas = set(d.get("nombres_banderas", []))
+		for s in d.get("secretos", []):
+			if s.get("tipo") != "documento" and s.get("cerca") not in banderas:
+				mal.append((f, s.get("cerca")))
+	assert not mal, mal
+
+
+NUEVOS = ("h_wanjialing", "h_kunlun", "h_changde", "h_hengyang", "h_songshan", "h_hunan_occidental")
+
+
+def test_ocho_anos_llega_a_1945_con_ocho_misiones():
+	c = json.load(open("data/campanas/cn_resistencia.json", encoding="utf-8"))
+	assert len(c["misiones"]) == 8
+	assert [m["mapa"] for m in c["misiones"][6:]] == ["h_hengyang", "h_hunan_occidental"]
+	assert "1945" in c["descripcion"]["es"] and "1945" in c["descripcion"]["en"] and "1945" in c["descripcion"]["zh"]
+	assert c["misiones"][7]["ficha_mapa"]["equipos"]["B"]["nacion"] == "china_x"        # el Nuevo 6.º Ejército
+	for m in c["misiones"]:
+		for clave in ("nombre", "capitulo", "briefing", "narracion_inicio", "narracion_fin"):
+			assert all(m[clave].get(i) for i in ("es", "en", "zh")), (m["id"], clave)
+
+
+def test_las_seis_batallas_nuevas_estan_traducidas_y_sin_vehiculos_inventados():
+	from juego.simulacion import datos
+	en = json.load(open("data/idiomas/en/textos.json", encoding="utf-8"))["textos"]
+	zh = json.load(open("data/idiomas/zh/textos.json", encoding="utf-8"))["textos"]
+	for ident in NUEVOS:
+		d = json.load(open(f"data/mapas/{ident}.json", encoding="utf-8"))
+		assert d["historico"] and d.get("aniversario") and d.get("secretos")
+		for t in [d["nombre"], d["descripcion"], *d["nombres_banderas"], *d["nombres_pueblos"]] + [s[k] for s in d["secretos"] for k in ("nombre", "texto")]:
+			assert en.get(t) and zh.get(t), (ident, t)
+		for eq in d["equipos"].values():
+			assert eq["nacion"] in datos.naciones(), eq
+			for v in (eq.get("vehiculos") or {}).values():
+				assert v == "" or v in datos.vehiculos(), (ident, v)
+	# En 1938 y 1939 no hay cazas ni bombarderos en el mapa (ningún tipo consta en las fuentes); Kunlun lleva los T-26.
+	assert json.load(open("data/mapas/h_kunlun.json", encoding="utf-8"))["equipos"]["A"]["vehiculos"]["tanque_pesado"] == "t26_cn"
+	for ident in ("h_wanjialing", "h_kunlun"):
+		assert json.load(open(f"data/mapas/{ident}.json", encoding="utf-8"))["aviacion"] is False
+
+
+def test_el_ejercito_chino_llega_a_1945():
+	from juego.simulacion import datos
+	assert datos.nacion("china")["nombre"] == "China (1937-1945)"
