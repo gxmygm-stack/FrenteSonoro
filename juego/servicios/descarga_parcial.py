@@ -1,7 +1,7 @@
 """Bajar de un ZIP publicado solo los archivos que hacen falta, a trozos (1.4.9).
 
 «Completar la actualización» (juego/servicios/recursos.py) necesita unos cientos de archivos del paquete de la versión,
-no los 640 megas enteros. Un ZIP dice al final, en su directorio central, dónde empieza cada archivo; y GitHub y el
+no los 640 megas enteros (de la 1.4.8 a la 1.4.9, unos 70). Un ZIP dice al final, en su directorio central, dónde empieza cada archivo; y GitHub y el
 servidor del juego dejan pedir un trozo de un archivo (cabecera Range, respuesta 206). Así que se pide el final del
 ZIP, luego el directorio central, y después solo los trozos de los archivos que faltan.
 

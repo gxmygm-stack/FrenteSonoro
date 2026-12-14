@@ -173,7 +173,7 @@ def completar(config, faltan: dict[str, list], progreso=None, cancelado=None, da
 	if act.comparar_versiones(info.version, config.version_actual) != 0:
 		from ..nucleo.i18n import tr
 		raise act.ErrorActualizacion(tr("La versión publicada es la {v}: actualiza el juego y llegará todo.").format(v=info.version))
-	# 1.4.9: primero, solo los trozos del paquete que hacen falta (unos megas en vez de 640). Si el servidor no da trozos
+	# 1.4.9: primero, solo los trozos del paquete que hacen falta (de la 1.4.8 a la 1.4.9, unos 70 megas en vez de 640). Si el servidor no da trozos
 	# o algo no cuadra, se baja el paquete entero, como antes (juego/servicios/descarga_parcial.py).
 	from . import descarga_parcial
 	pendientes = _data(data).joinpath(*PENDIENTES)
