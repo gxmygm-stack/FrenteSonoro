@@ -173,7 +173,7 @@ Since 1.4.8 the game has its own physics, identical in the offline game and on t
 ### Armies, weapons and vehicles
 
 - Twenty-one real armies:
-  - Second World War: United States, Marine Corps, United Kingdom and Commonwealth, Soviet Union, Germany (and the 1939-1940 one), Japan (and the 1937-1938 one), Italy, Poland in its three armies (the 1939 army, the Armed Forces in the West and the 1st Army in the East) and China in two: the 1937-1942 army and X Force in Burma.
+  - Second World War: United States, Marine Corps, United Kingdom and Commonwealth, Soviet Union, Germany (and the 1939-1940 one), Japan (and the 1937-1938 one), Italy, Poland in its three armies (the 1939 army, the Armed Forces in the West and the 1st Army in the East) and China in two: the 1937-1945 army and X Force in Burma.
   - Vietnam War: United States, South Vietnam, Australia and New Zealand, North Vietnam, the Viet Cong and the 1954 French Union.
 - 256 weapons and 197 vehicles, each with its own sound: from the M1 Garand, the Kar98k or the PPSh-41 to the M16 and the AK-47; from the Sherman, the Tiger and the T-34 to the Spitfire, the Stuka, the Huey, the Cobra and the Phantom.
 - Jeeps, armoured transports, tanks, fighters, bombers, landing craft, destroyers, aircraft carriers, transport and attack helicopters, jets with napalm, river patrol boats and fixed emplacements.
