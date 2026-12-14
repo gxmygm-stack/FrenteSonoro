@@ -7,7 +7,7 @@
  "nombre": {
   "es": "La Maza",
   "en": "The Mace",
-  "zh": "“狼牙棒”"
+  "zh": "马楚加"
  },
  "descripcion": {
   "es": "Agosto a octubre de 1944. La 1.ª División Acorazada polaca del general Maczek, de los trigales de Normandía a la cota 262 y a Breda, y en el mismo otoño los paracaidistas de Sosabowski a orillas del Rin. Cinco misiones con los tanquistas de la hombrera negra y la brigada que saltó demasiado tarde.",
@@ -309,7 +309,7 @@
    "nombre": {
     "es": "La Maczuga",
     "en": "The Maczuga",
-    "zh": "“狼牙棒”高地"
+    "zh": "“马楚加”高地"
    },
    "plantilla": "defensa",
    "mapa": "h_falaise",
@@ -412,7 +412,7 @@
    "briefing": {
     "es": "Cota 262 Norte, junto a Mont-Ormel, 20 de agosto de 1944. Los polacos tienen la colina que el general Maczek llamó la Maczuga, la maza, sobre la única carretera de salida de la bolsa. Los alemanes atacan desde dentro y desde fuera. Defiende la cota, protege la poca munición que queda y abate a los atacantes. Los canadienses no llegarán hasta mañana.",
     "en": "Hill 262 North, by Mont-Ormel, 20 August 1944. The Poles hold the hill General Maczek called the Maczuga, the mace, above the only road out of the pocket. The Germans attack from inside and from outside. Defend the hill, protect what little ammunition is left and cut down the attackers. The Canadians will not arrive until tomorrow.",
-    "zh": "262高地北峰，蒙托尔梅勒旁，1944年8月20日。波兰人守着马切克将军称作“狼牙棒”的那座山，山下是包围圈唯一的出路。德军从里面和外面同时进攻。守住高地，保护所剩无几的弹药，击倒进攻者。加拿大人要到明天才能赶到。"
+    "zh": "262高地北峰，蒙托尔梅勒旁，1944年8月20日。波兰人守着马切克将军称作“马楚加”（意为“狼牙棒”）的那座山，山下是包围圈唯一的出路。德军从里面和外面同时进攻。守住高地，保护所剩无几的弹药，击倒进攻者。加拿大人要到明天才能赶到。"
    },
    "hora": "dia",
    "clima": "despejado",
