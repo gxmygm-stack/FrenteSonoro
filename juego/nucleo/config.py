@@ -21,6 +21,7 @@ log = registro.log("config")
 
 POR_DEFECTO: dict = {
 	"general": {
+		"recursos_comprobados": "",       # 1.4.9: la versión cuyos recursos ya se compararon con su lista (juego/servicios/recursos.py)
 		"idioma": "auto",                 # «auto»: el de Windows si está traducido (cualquier español, en español); si no, inglés
 		"nombre_jugador": "Soldado",
 		"detalle_voz": "normal",          # mucho, normal o poco

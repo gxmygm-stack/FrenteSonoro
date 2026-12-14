@@ -17,6 +17,7 @@ import hashlib
 import json
 import os
 import shutil
+import stat
 import subprocess
 import sys
 import zipfile
@@ -46,6 +47,13 @@ def ejecutar(orden, **kw):
 	r = subprocess.run(orden, cwd=RAIZ, **kw)
 	if r.returncode != 0:
 		raise SystemExit(f"Ha fallado: {' '.join(str(o) for o in orden)}")
+
+
+def _quitar_solo_lectura(funcion, ruta, _error):
+	"""Una carpeta o un archivo de solo lectura (los deja así alguna descompresión) no se puede borrar en Windows: se
+	le quita el atributo y se vuelve a intentar."""
+	os.chmod(ruta, stat.S_IWRITE)
+	funcion(ruta)
 
 
 def copiar_data():
@@ -112,7 +120,7 @@ def probar_juego():
 		r = subprocess.run([str(exe), "--autoprueba"], cwd=SALIDA, timeout=300, env=entorno)
 		texto = informe.read_text(encoding="utf-8") if informe.exists() else "sin informe"
 		print("  ", texto.replace(chr(10), "; ")[:400])
-		bien = r.returncode == 0 and texto.endswith("OK") and f"numpy={esperada}" in texto
+		bien = r.returncode == 0 and texto.endswith("OK") and f"numpy={esperada}" in texto and "recursos_faltan=0" in texto
 		if salida:
 			bien = bien and "salida=juego" in texto and "binaural=True" in texto
 		if not bien:
@@ -123,6 +131,17 @@ def probar_juego():
 		shutil.rmtree(SALIDA / "data" / v, ignore_errors=True)
 	for v in VACIAS:
 		(SALIDA / "data" / v).mkdir(parents=True, exist_ok=True)
+
+
+def comprobar_retirados():
+	"""1.4.9: lo que traía alguna versión publicada y esta ya no tiene que estar en data/datos/retirados.json (el juego
+	lo borra al arrancar: la actualización no borra nada), y nada de lo que esta trae puede estar en esa lista."""
+	sys.path.insert(0, str(RAIZ / "herramientas"))
+	import retirados
+	problemas = retirados.comprobar(retirados.recursos_de_carpeta(SALIDA / "data"))
+	if problemas:
+		raise SystemExit("La lista de recursos retirados no está al día (python herramientas/retirados.py):\n  " + "\n  ".join(problemas[:20]))
+	print(f"  {len(retirados.leer_lista())} retirados, al día")
 
 
 def lista_recursos():
@@ -190,7 +209,7 @@ def main():
 		ejecutar([sys.executable, "-m", "pytest", "pruebas", "-q", "-p", "no:cacheprovider"])
 	paso("cx_Freeze")
 	if SALIDA.exists():
-		shutil.rmtree(SALIDA)
+		shutil.rmtree(SALIDA, onexc=_quitar_solo_lectura)
 	ejecutar([sys.executable, "setup_cx.py", "build_exe"])
 	arreglar_abi3t()
 	paso("numpy para procesadores antiguos")
@@ -200,13 +219,15 @@ def main():
 	copiar_data()
 	paso("Proteger los JSON")
 	proteger_json()
+	paso("Recursos retirados")
+	comprobar_retirados()
+	paso("Lista de recursos")
+	lista_recursos()
 	paso("Probar el servidor compilado")
 	probar_servidor()
 	shutil.rmtree(SALIDA / "data" / "logs", ignore_errors=True)
 	paso("Autoprueba del juego compilado")
 	probar_juego()
-	paso("Lista de recursos")
-	lista_recursos()
 	paso("ZIP y version.json")
 	comprobar_limpio()
 	empaquetar()

@@ -1710,6 +1710,8 @@ def completar_recursos(app) -> None:
 				app.voz.decir(tr("No se ha podido completar: {e}").format(e=res["error"]), True)
 			return
 		app.recursos_faltan = recursos.que_falta() or None
+		if not app.recursos_faltan:
+			app.cfg.poner("general.recursos_comprobados", VERSION)
 		app.voz.decir(tr("Listo: archivos copiados. Cierra el juego y vuelve a abrirlo para usar las campañas, los mods y las voces nuevas."), True)
 
 	h = threading.Thread(target=trabajo, daemon=True, name="completar-recursos")

@@ -29,6 +29,12 @@ def autoprueba() -> int:
 	modulo_app.Voz = VozMuda
 	resultado = []
 	try:
+		# 1.4.9: lo mismo que hace el arranque normal con los recursos, y cuántos faltan según la lista de la versión.
+		from juego.nucleo import retirados
+		from juego.servicios import recursos
+		borrados = retirados.limpiar()
+		colocados, pendientes = recursos.aplicar_pendientes()
+		faltan = recursos.que_falta()
 		import time
 		t0 = time.perf_counter()
 		app = modulo_app.App()
@@ -53,7 +59,8 @@ def autoprueba() -> int:
 			raise RuntimeError(f"El juego tarda demasiado en arrancar: {arranque:.1f} s")
 		resultado = [f"arranque={arranque:.1f}s", f"numpy={procesador.estado['numpy']}", "firma=ok", f"motor={app.motor.nombre}", f"binaural={app.motor.binaural}", f"salida={'juego' if getattr(app.motor, 'por_el_juego', False) else 'directa'}", f"sonidos_que_faltan={len(app.banco.faltan)}",
 
-					 f"voces={len(app.voces.disponibles)}", f"vivo={j.yo.get('vivo')}", f"t={j.f.sim.t:.1f}", "OK"]
+					 f"voces={len(app.voces.disponibles)}", f"retirados_borrados={len(borrados)}", f"recursos_colocados={colocados}",
+					 f"recursos_pendientes={pendientes}", f"recursos_faltan={len(faltan)}", f"vivo={j.yo.get('vivo')}", f"t={j.f.sim.t:.1f}", "OK"]
 		app.cerrar()
 		codigo = 0
 	except Exception as e:
@@ -77,13 +84,14 @@ def main() -> int:
 		procesador.avisar_incompatible(log)
 		return 1
 	log.info("Procesador: %s", procesador.resumen())
-	try:
-		from juego.nucleo import retirados              # 1.4.9: tomas que una versión quitó y la actualización no borra
-		retirados.limpiar()
-		from juego.servicios import recursos            # 1.4.9: lo que «Completar la actualización» dejó preparado
-		recursos.aplicar_pendientes()
-	except Exception:
-		log.warning("No se pudieron borrar los recursos retirados", exc_info=True)
+	if getattr(sys, "frozen", False):                   # desde el código fuente no se borra ni se coloca nada
+		try:
+			from juego.nucleo import retirados          # 1.4.9: tomas que una versión quitó y la actualización no borra
+			retirados.limpiar()
+			from juego.servicios import recursos        # 1.4.9: lo que «Completar la actualización» dejó preparado
+			recursos.aplicar_pendientes()
+		except Exception:
+			log.warning("No se pudieron borrar los recursos retirados", exc_info=True)
 	try:
 		from juego.interfaz.app import App
 		from juego.interfaz.pantallas import MenuPrincipal, buscar_actualizaciones
@@ -128,9 +136,15 @@ def main() -> int:
 		except Exception:
 			log.warning("No se pudo confirmar el arranque", exc_info=True)
 		try:
+			# Una vez por versión (mirar las huellas de unos 5000 archivos lleva unos segundos): si todo está bien, se
+			# apunta y no se vuelve a mirar hasta la versión siguiente.
 			from juego.servicios import recursos
+			if app.cfg.obtener("general.recursos_comprobados", "") == VERSION:
+				return
 			faltan = recursos.que_falta()
-			if faltan:
+			if not faltan:
+				app.cfg.poner("general.recursos_comprobados", VERSION)
+			else:
 				app.recursos_faltan = faltan
 				app.voz.decir(tr("La actualización automática no copió {n} archivos de esta versión: campañas, mods, música o voces. "
 								 "En el menú principal, «Completar la actualización» los descarga.").format(n=len(faltan)), False, 2, 30)

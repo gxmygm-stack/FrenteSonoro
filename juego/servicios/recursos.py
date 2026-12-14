@@ -7,7 +7,8 @@ sonidos ya corregidos. Desde la 1.4.9 el actualizador las refresca todas, pero e
 todavía el actualizador viejo.
 
 Por eso cada versión compilada lleva en data/datos (carpeta que sí se refresca siempre) la lista de los archivos de esas
-carpetas con su tamaño. Al arrancar, el juego la compara con el disco; si falta algo o no coincide, el menú principal
+carpetas con su tamaño y su huella SHA-256 (el tamaño solo no basta: un archivo cambiado puede medir lo mismo). Al
+arrancar, en segundo plano y una vez por versión, el juego la compara con el disco; si falta algo o no coincide, el menú principal
 ofrece «Completar la actualización»: descarga el ZIP de esa misma versión (manifiesto firmado, tamaño y SHA-256
 comprobados, como una actualización) y copia de él solo lo que falta. Lo que no se puede reemplazar con el juego
 abierto se deja preparado en data/temp/reparacion y se coloca al arrancar la próxima vez.
@@ -16,6 +17,7 @@ Nunca borra nada y solo escribe en esas carpetas: los mods y las opciones del ju
 """
 from __future__ import annotations
 
+import hashlib
 import os
 import shutil
 import zipfile
@@ -35,8 +37,16 @@ def _data(data=None) -> Path:
 	return Path(data) if data is not None else rutas.data()
 
 
+def huella(ruta) -> str:
+	h = hashlib.sha256()
+	with open(ruta, "rb") as f:
+		while bloque := f.read(_BLOQUE):
+			h.update(bloque)
+	return h.hexdigest()
+
+
 def generar(data, version: str) -> dict:
-	"""La lista de los archivos de las CARPETAS de «data» con su tamaño (la usa herramientas/compilar.py)."""
+	"""La lista de los archivos de las CARPETAS de «data» con [tamaño, SHA-256] (la usa herramientas/compilar.py)."""
 	data = Path(data)
 	archivos = {}
 	for c in CARPETAS:
@@ -44,7 +54,7 @@ def generar(data, version: str) -> dict:
 		if raiz.is_dir():
 			for p in sorted(raiz.rglob("*")):
 				if p.is_file():
-					archivos[p.relative_to(data).as_posix()] = p.stat().st_size
+					archivos[p.relative_to(data).as_posix()] = [p.stat().st_size, huella(p)]
 	return {"version": version, "archivos": archivos}
 
 
@@ -60,8 +70,8 @@ def esperados(data=None) -> dict | None:
 	return d if isinstance(d, dict) and isinstance(d.get("archivos"), dict) else None
 
 
-def que_falta(data=None, version: str | None = None) -> dict[str, int]:
-	"""Los archivos de la lista que faltan o no tienen su tamaño: {ruta dentro de data: tamaño esperado}."""
+def que_falta(data=None, version: str | None = None) -> dict[str, list]:
+	"""Los archivos de la lista que faltan o no son los de la versión: {ruta dentro de data: [tamaño, SHA-256]}."""
 	if version is None:
 		from .. import VERSION as version
 	esp = esperados(data)
@@ -69,21 +79,22 @@ def que_falta(data=None, version: str | None = None) -> dict[str, int]:
 		return {}
 	base = _data(data)
 	faltan = {}
-	for rel, tam in esp["archivos"].items():
-		if not isinstance(rel, str) or rel.split("/")[0] not in CARPETAS or not isinstance(tam, int):
+	for rel, valor in esp["archivos"].items():
+		if not isinstance(rel, str) or rel.split("/")[0] not in CARPETAS or not isinstance(valor, list) or len(valor) != 2:
 			continue
+		p = base.joinpath(*rel.split("/"))
 		try:
-			real = base.joinpath(*rel.split("/")).stat().st_size
+			bien = p.stat().st_size == valor[0] and huella(p) == valor[1]
 		except OSError:
-			real = -1
-		if real != tam:
-			faltan[rel] = tam
+			bien = False
+		if not bien:
+			faltan[rel] = valor
 	return faltan
 
 
-def extraer(ruta_zip, faltan: dict[str, int], destino) -> int:
-	"""Saca del ZIP de la versión solo los archivos de «faltan» (con el tamaño esperado) a «destino». Rutas seguras,
-	como en la actualización: un nombre peligroso rechaza el paquete entero."""
+def extraer(ruta_zip, faltan: dict[str, list], destino) -> int:
+	"""Saca del ZIP de la versión solo los archivos de «faltan» (con el tamaño y la huella esperados) a «destino». Rutas
+	seguras, como en la actualización: un nombre peligroso rechaza el paquete entero."""
 	from .actualizador import ErrorPaquete, _partes_seguras
 	destino = Path(destino)
 	n = 0
@@ -98,12 +109,14 @@ def extraer(ruta_zip, faltan: dict[str, int], destino) -> int:
 			clave = "/".join(rel[1:])
 			if clave not in faltan:
 				continue
-			if info.file_size != faltan[clave]:
-				log.warning("El ZIP trae %s con otro tamaño (%d, se esperaba %d); se deja", clave, info.file_size, faltan[clave])
+			tam, sha = faltan[clave]
+			if info.file_size != tam:
+				log.warning("El ZIP trae %s con otro tamaño (%d, se esperaba %d); se deja", clave, info.file_size, tam)
 				continue
 			salida = destino.joinpath(*rel[1:])
 			salida.parent.mkdir(parents=True, exist_ok=True)
 			escrito = 0
+			h = hashlib.sha256()
 			with z.open(info) as origen, open(salida, "wb") as f:
 				while True:
 					bloque = origen.read(_BLOQUE)
@@ -112,7 +125,12 @@ def extraer(ruta_zip, faltan: dict[str, int], destino) -> int:
 					escrito += len(bloque)
 					if escrito > info.file_size:
 						raise ErrorPaquete("El paquete trae más datos de los anunciados.")
+					h.update(bloque)
 					f.write(bloque)
+			if h.hexdigest() != sha:
+				log.warning("%s no tiene la huella de la lista; se deja", clave)
+				salida.unlink(missing_ok=True)
+				continue
 			n += 1
 	return n
 
@@ -145,7 +163,7 @@ def aplicar_pendientes(data=None) -> tuple[int, int]:
 	return hechos, quedan
 
 
-def completar(config, faltan: dict[str, int], progreso=None, cancelado=None, data=None) -> tuple[int, int]:
+def completar(config, faltan: dict[str, list], progreso=None, cancelado=None, data=None) -> tuple[int, int]:
 	"""Descarga el ZIP de la versión instalada, saca lo que falta y lo coloca. Devuelve (colocados, pendientes)."""
 	from . import actualizador as act
 	manifiesto = act._leer_manifiesto(config, config.url_manifiesto)

@@ -12,29 +12,41 @@ from juego.servicios import actualizador as act
 from juego.servicios import recursos
 
 
+RETIRADAS = ["sonidos/packs/real_cc0/disparo_browning__3.ogg", "mods/resistencia/packs/real_cc0/molotov_estallido_res__2.ogg"]
+
+
+def _con_lista(data, rutas):
+	cifrado.escribir_json(data / "datos" / "retirados.json", {"retirados": [{"ruta": r, "version": "1.4.8"} for r in rutas]})
+
+
 def test_se_borran_las_tomas_retiradas_y_nada_mas(tmp_path):
 	data = tmp_path / "data"
-	for rel, _v in retirados.RETIRADOS:
+	(data / "datos").mkdir(parents=True)
+	for rel in RETIRADAS:
 		p = data.joinpath(*rel.split("/"))
 		p.parent.mkdir(parents=True, exist_ok=True)
 		p.write_bytes(b"eh")
+	_con_lista(data, RETIRADAS + ["../fuera.txt", "config/opciones.json", "C:/Windows/x.dll"])     # rutas que nunca se tocan
+	(data / "config").mkdir()
+	(data / "config" / "opciones.json").write_text("{}")
+	(tmp_path / "fuera.txt").write_text("x")
 	vecina = data / "sonidos" / "packs" / "real_cc0" / "disparo_browning__2.ogg"
 	vecina.write_bytes(b"disparo")
 	propio = data / "mods" / "mi_mod" / "sonido__3.ogg"
 	propio.parent.mkdir(parents=True)
 	propio.write_bytes(b"mio")
-	borrados = retirados.limpiar(data)
-	assert sorted(borrados) == sorted(r for r, _v in retirados.RETIRADOS)
-	assert vecina.exists() and propio.exists()
+	assert sorted(retirados.limpiar(data)) == sorted(RETIRADAS)
+	assert vecina.exists() and propio.exists() and (data / "config" / "opciones.json").exists() and (tmp_path / "fuera.txt").exists()
 	assert retirados.limpiar(data) == []                     # la segunda vez no hay nada que borrar
 
 
-def test_la_toma_del_eh_esta_retirada_y_ya_no_esta_en_el_juego():
+def test_la_lista_de_retirados_tiene_las_voces_y_nada_de_lo_que_trae_el_juego():
 	from juego.nucleo import rutas
-	rels = [r for r, _v in retirados.RETIRADOS]
-	assert "sonidos/packs/real_cc0/disparo_browning__3.ogg" in rels
+	rels = dict(retirados.lista())
+	assert rels.get("sonidos/packs/real_cc0/disparo_browning__3.ogg") == "1.4.8"
+	assert "sonidos/packs/real_cc0/disparo_ptrd__2.ogg" in rels and "mods/resistencia/packs/real_cc0/molotov_estallido_res__2.ogg" in rels
 	for rel in rels:
-		assert not rutas.data().joinpath(*rel.split("/")).exists(), rel
+		assert not rutas.data().joinpath(*rel.split("/")).exists(), rel   # nada de lo que trae esta versión
 
 
 def test_la_actualizacion_refresca_todas_las_carpetas_de_recursos():
@@ -75,6 +87,10 @@ def test_detecta_lo_que_no_copio_la_actualizacion(tmp_path):
 	_completa, instalada, _zip = _instalacion(tmp_path)
 	faltan = recursos.que_falta(instalada, "9.9.9")
 	assert set(faltan) == {"campanas/nueva.fsd", "mods/m/datos/a.fsd", "musica/menu/tema.ogg"}
+	# el mismo tamaño no basta: un archivo cambiado que mide lo mismo también se detecta
+	(instalada / "voces" / "es" / "hola.ogg").write_bytes(b"VOZ")
+	assert "voces/es/hola.ogg" in recursos.que_falta(instalada, "9.9.9")
+	(instalada / "voces" / "es" / "hola.ogg").write_bytes(b"voz")
 	assert recursos.que_falta(instalada, "9.9.8") == {}                   # la lista es de otra versión: no se mira
 
 
@@ -99,7 +115,7 @@ def test_un_zip_con_rutas_peligrosas_se_rechaza(tmp_path):
 	with zipfile.ZipFile(zipr, "w") as z:
 		z.writestr("FrenteSonoro/data/mods/../../fuera.txt", "x")
 	with pytest.raises(act.ErrorPaquete):
-		recursos.extraer(zipr, {"fuera.txt": 1}, tmp_path / "pend")
+		recursos.extraer(zipr, {"fuera.txt": [1, "0" * 64]}, tmp_path / "pend")
 	assert not (tmp_path / "fuera.txt").exists()
 
 
