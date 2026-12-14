@@ -125,6 +125,18 @@ def probar_juego():
 		(SALIDA / "data" / v).mkdir(parents=True, exist_ok=True)
 
 
+def lista_recursos():
+	"""1.4.9: la lista de los archivos de campañas, operaciones, mods, música, voces y cabezas con su tamaño, en
+	data/datos (que el actualizador de cualquier versión refresca). Con ella, la versión instalada sabe si la actualización
+	automática dejó algo sin copiar y lo completa (juego/servicios/recursos.py)."""
+	from juego.servicios import recursos
+	lista = recursos.generar(SALIDA / "data", VERSION)
+	destino = SALIDA / "data" / "datos" / recursos.LISTA
+	destino.write_text(json.dumps(lista, ensure_ascii=False), encoding="utf-8")
+	cifrado.cifrar_archivo(destino)
+	print(f"  {len(lista['archivos'])} archivos")
+
+
 def comprobar_limpio():
 	"""Ningún archivo personal ni de las pruebas puede ir en el ZIP: si queda alguno, la compilación se para."""
 	sucios = [p for v in NO_COPIAR | VACIAS if (SALIDA / "data" / v).is_dir()
@@ -193,6 +205,8 @@ def main():
 	shutil.rmtree(SALIDA / "data" / "logs", ignore_errors=True)
 	paso("Autoprueba del juego compilado")
 	probar_juego()
+	paso("Lista de recursos")
+	lista_recursos()
 	paso("ZIP y version.json")
 	comprobar_limpio()
 	empaquetar()

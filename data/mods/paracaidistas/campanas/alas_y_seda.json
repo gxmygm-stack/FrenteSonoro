@@ -115,7 +115,7 @@
         "equipos": {
           "A": {
             "nombre": "Paracaidistas alemanes",
-            "nacion": "paracaidistas_alemanes",
+            "nacion": "paracaidistas_alemanes_1941",
             "vehiculos": {
               "caza": "dfs230"
             }
@@ -234,7 +234,7 @@
         "equipos": {
           "A": {
             "nombre": "Paracaidistas alemanes",
-            "nacion": "paracaidistas_alemanes",
+            "nacion": "paracaidistas_alemanes_1941",
             "vehiculos": {
               "caza": "dfs230"
             }
@@ -353,7 +353,7 @@
         "equipos": {
           "A": {
             "nombre": "Paracaidistas alemanes",
-            "nacion": "paracaidistas_alemanes",
+            "nacion": "paracaidistas_alemanes_1941",
             "vehiculos": {
               "caza": "dfs230"
             }
@@ -469,7 +469,7 @@
         "equipos": {
           "A": {
             "nombre": "Paracaidistas alemanes",
-            "nacion": "paracaidistas_alemanes",
+            "nacion": "paracaidistas_alemanes_1941",
             "vehiculos": {
               "caza": "dfs230"
             }

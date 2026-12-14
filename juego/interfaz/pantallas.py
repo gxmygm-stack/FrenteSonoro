@@ -82,6 +82,9 @@ class MenuPrincipal(Menu):
 			Opcion(tr("Opciones"), lambda: menu_opciones(app), tr("Todo lo que se puede ajustar: perfil, asistente de configuración, sonido, voz, ayudas, avisos, teclas y mando.")),
 			Opcion(tr("Mods"), lambda: app.poner(MenuMods(app)), tr("Los mods instalados: actívalos o desactívalos y lee qué trae cada uno.")),
 			Opcion(tr("Tu perfil"), lambda: mostrar_perfil(app), tr("Tus partidas, victorias, bajas, campañas, medallas y tutoriales hechos.")),
+			Opcion(tr("Completar la actualización"), lambda: completar_recursos(app),
+				   tr("La actualización automática no copió todos los archivos de esta versión. Descarga el paquete de la versión y copia solo lo que falta."),
+				   visible=lambda: bool(getattr(app, "recursos_faltan", None))),
 			Opcion(tr("Acerca de y actualizaciones"), lambda: app.poner(MenuAcerca(app)), tr("La versión, el autor, la licencia, los créditos y buscar actualizaciones.")),
 			Opcion(tr("Salir"), lambda: confirmar(app, tr("¿Salir de {n}?").format(n=NOMBRE), app.salir), tr("Cierra el juego. Pregunta antes.")),
 		]
@@ -1665,6 +1668,55 @@ class EsperaHilo(Pantalla):
 
 	def al_volver(self):
 		pass
+
+
+def completar_recursos(app) -> None:
+	"""1.4.9: descarga el paquete de la versión instalada y copia lo que la actualización automática no copió
+	(juego/servicios/recursos.py)."""
+	from ..servicios import actualizador as act
+	from ..servicios import recursos
+	faltan = dict(getattr(app, "recursos_faltan", None) or {})
+	if not faltan:
+		app.voz.decir(tr("No falta nada: tienes todos los archivos de esta versión."), True)
+		return
+	cfg = _config_actualizador(app)
+	if not act.puede_instalar(cfg):
+		app.voz.decir(tr("Desde el código fuente no se instala: descarga la versión nueva desde GitHub."), True)
+		return
+	prog = {"ultimo": -1, "texto": "", "cancelada": False}
+
+	def progreso(fase, hecho, total):
+		prog["texto"] = texto_progreso(fase, hecho, total)
+		if fase != "descarga":
+			return
+		hito = int(4 * hecho / total) if total else 0
+		if hito > prog["ultimo"] and 0 < hito < 4:
+			app.voz.aviso(tr("{p} por ciento.").format(p=hito * 25), 2, 4)
+		prog["ultimo"] = max(prog["ultimo"], hito)
+
+	res = {}
+
+	def trabajo():
+		try:
+			res["hecho"] = recursos.completar(cfg, faltan, progreso, lambda: prog["cancelada"])
+		except Exception as e:
+			res["error"] = e
+
+	def despues():
+		if "error" in res:
+			if isinstance(res["error"], act.ErrorCancelado):
+				app.voz.decir(tr("Descarga cancelada. La próxima vez seguirá donde se quedó."), True)
+			else:
+				app.voz.decir(tr("No se ha podido completar: {e}").format(e=res["error"]), True)
+			return
+		app.recursos_faltan = recursos.que_falta() or None
+		app.voz.decir(tr("Listo: archivos copiados. Cierra el juego y vuelve a abrirlo para usar las campañas, los mods y las voces nuevas."), True)
+
+	h = threading.Thread(target=trabajo, daemon=True, name="completar-recursos")
+	h.start()
+	app.voz.decir(tr("Descargando el paquete de la versión {v} para completar {n} archivos. Pulsa cualquier tecla para saber cómo va; Escape la cancela.").format(
+		v=VERSION, n=len(faltan)), True)
+	app.poner(EsperaHilo(app, h, despues, estado=lambda: prog["texto"], cancelar=lambda: prog.__setitem__("cancelada", True)))
 
 
 class EsperaCierre(Pantalla):

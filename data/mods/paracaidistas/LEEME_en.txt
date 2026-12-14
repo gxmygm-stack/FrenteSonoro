@@ -26,6 +26,8 @@ ARMIES (four new ones)
    anti-tank rifle and Panzerfaust, stick grenade, MG 34 on tripod, 81 mm mortar and flamethrower. Vehicles: Kettenkrad
    tracked motorcycle, Junkers Ju 52/3m (transport with twelve paratroopers and a dorsal gunner with the MG 15), Bf 109
    fighter, LG 40 recoilless gun, MG 34 nest and Flak 38 anti-aircraft gun. They have no tanks.
+   On Crete and at Eben-Emael (1940 and 1941) they fight as «German paratroopers (1940-1941)»: without the FG 42 or the
+   Panzerfaust, which did not arrive until 1943, with the MP 38 alongside the MP 40 and the Flammenwerfer 35 (1.4.9, forum).
 2. British paratroopers (the British Airborne Divisions). Weapons: Lee-Enfield No. 4, Sten Mk V (and Mk II) submachine
    gun, Bren, De Lisle, Welrod, PIAT, Mills grenade and the No. 82 Gammon grenade, Vickers, 2-inch mortar and the
    jeep-mounted Vickers K. Vehicles: Douglas Dakota (transport), Airspeed Horsa glider, jeep, Tetrarch light tank,

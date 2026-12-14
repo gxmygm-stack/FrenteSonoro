@@ -72,6 +72,77 @@
    "reactor": null
   }
  },
+ "paracaidistas_alemanes_1941": {
+  "nombre": "Paracaidistas alemanes (1940-1941)",
+  "ejercito": "Fallschirmjäger de la Luftwaffe",
+  "gentilicio": "paracaidistas alemanes",
+  "bando": "eje",
+  "era": "segunda_guerra",
+  "grito": "clamor_alemania",
+  "idioma_gritos": "de",
+  "descripcion": "Los Fallschirmjäger de Eben-Emael y de Creta, en 1940 y 1941: saltan con el subfusil MP 40 y la pistola, y recogen fusiles Kar 98k y ametralladoras MG 34 de los contenedores. Todavía no tienen el fusil automático FG 42 ni el Panzerfaust, que llegaron en 1943: contra los carros, el fusil antitanque PzB 39. Aviones Ju 52, planeadores DFS 230 y la moto oruga Kettenkrad, que se estrenó en Creta.",
+  "armas": {
+   "fusil": [
+    "kar98k"
+   ],
+   "carabina": [],
+   "subfusil": [
+    "mp40",
+    "mp38"
+   ],
+   "ametralladora": [
+    "mg34_bipode"
+   ],
+   "precision": [
+    "kar98k_zf"
+   ],
+   "pistola": [
+    "walther_p38",
+    "luger_p08"
+   ],
+   "pistola_silenciada": [
+    "walther_ppk_s"
+   ],
+   "antitanque": [
+    "pzb39"
+   ],
+   "granada": [
+    "stielhandgranate"
+   ],
+   "ametralladora_apoyo": [
+    "mg34_apoyo"
+   ],
+   "mortero": [
+    "granatwerfer_34"
+   ],
+   "lanzallamas": [
+    "flammenwerfer_35"
+   ],
+   "ametralladora_vehiculo": [
+    "mg34_montada"
+   ],
+   "escopeta": [],
+   "lanzagranadas": [],
+   "claymore": [],
+   "trampa": []
+  },
+  "vehiculos": {
+   "jeep": "kettenkrad",
+   "blindado": null,
+   "tanque": null,
+   "tanque_pesado": null,
+   "caza": "bf109",
+   "bombardero": "ju52",
+   "lancha": "lancha_alemana",
+   "destructor": null,
+   "antiaereo": "flak_38",
+   "artilleria": "lg40",
+   "ametralladora_fija": "nido_mg34",
+   "helicoptero": null,
+   "helicoptero_ataque": null,
+   "reactor": null
+  }
+ },
  "paracaidistas_britanicos": {
   "nombre": "Paracaidistas británicos",
   "ejercito": "Divisiones Aerotransportadas británicas",

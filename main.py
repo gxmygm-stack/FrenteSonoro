@@ -78,6 +78,13 @@ def main() -> int:
 		return 1
 	log.info("Procesador: %s", procesador.resumen())
 	try:
+		from juego.nucleo import retirados              # 1.4.9: tomas que una versión quitó y la actualización no borra
+		retirados.limpiar()
+		from juego.servicios import recursos            # 1.4.9: lo que «Completar la actualización» dejó preparado
+		recursos.aplicar_pendientes()
+	except Exception:
+		log.warning("No se pudieron borrar los recursos retirados", exc_info=True)
+	try:
 		from juego.interfaz.app import App
 		from juego.interfaz.pantallas import MenuPrincipal, buscar_actualizaciones
 		from juego.nucleo.i18n import tr
@@ -120,6 +127,15 @@ def main() -> int:
 			act.confirmar_arranque(cfg)
 		except Exception:
 			log.warning("No se pudo confirmar el arranque", exc_info=True)
+		try:
+			from juego.servicios import recursos
+			faltan = recursos.que_falta()
+			if faltan:
+				app.recursos_faltan = faltan
+				app.voz.decir(tr("La actualización automática no copió {n} archivos de esta versión: campañas, mods, música o voces. "
+								 "En el menú principal, «Completar la actualización» los descarga.").format(n=len(faltan)), False, 2, 30)
+		except Exception:
+			log.warning("No se pudieron comprobar los recursos", exc_info=True)
 
 	threading.Thread(target=tras_arrancar, daemon=True, name="confirmar-arranque").start()
 	if app.cfg.obtener("general.comprobar_actualizaciones", True) and "--sin-actualizar" not in sys.argv:

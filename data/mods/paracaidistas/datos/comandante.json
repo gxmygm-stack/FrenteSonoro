@@ -26,6 +26,31 @@
     "sonido": "motor_ju52"
    }
   },
+  "paracaidistas_alemanes_1941": {
+   "artilleria": {
+    "proyectiles": 6,
+    "dispersion": 24,
+    "radio": 7,
+    "daño": 120,
+    "daño_vehiculo": 110,
+    "coste": 110,
+    "recarga": 260,
+    "duracion": 10,
+    "nombre": "Morteros de la división aerotransportada",
+    "descripcion": "Los Fallschirmjäger solo tienen los morteros y los cañones sin retroceso que caen en contenedores: seis bombas sobre el punto, y mucho tiempo hasta la siguiente vez.",
+    "arma": "granatwerfer_34"
+   },
+   "suministros": {
+    "nombre": "Contenedores de armas",
+    "descripcion": "Los Ju 52 dejan caer contenedores con paracaídas de colores: munición para quien esté cerca hasta el final de la partida. Algunos caen donde no deben.",
+    "sonido": "motor_ju52"
+   },
+   "refuerzos": {
+    "nombre": "Ju 52 con tropas de montaña",
+    "descripcion": "Los trimotores aterrizan como pueden en la pista con una nueva oleada de tropas, como en Maleme: tu bando gana hasta 20 tickets.",
+    "sonido": "motor_ju52"
+   }
+  },
   "paracaidistas_britanicos": {
    "artilleria": {
     "proyectiles": 6,

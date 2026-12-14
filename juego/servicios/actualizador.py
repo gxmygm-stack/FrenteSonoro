@@ -85,7 +85,9 @@ CLAVES_PUBLICAS_ED25519: tuple[str, ...] = ("82af2c81208442b4a3c21f6b5e1a7fae98e
 # refrescar (añadir o reemplazar archivos, nunca borrar). Todo lo demás de data
 # (config, db, logs, cache, sessions, backups...) es del usuario y no se toca.
 # Déjela vacía para que la actualización no escriba nada en data.
-DATA_ACTUALIZABLE: tuple[str, ...] = ("datos", "mapas", "misiones", "idiomas", "sonidos", "docs")
+DATA_ACTUALIZABLE: tuple[str, ...] = ("datos", "mapas", "misiones", "idiomas", "sonidos", "docs",
+									  # 1.4.9 (foro): faltaban estas; quien actualizaba no recibía las campañas, los mods ni las voces nuevas.
+									  "campanas", "operaciones", "mods", "musica", "voces", "hrtf")
 # ─────────────────────────────────────────────────────────────────────────────
 
 ARGUMENTO_TRAS_ACTUALIZAR = "--tras-actualizar"

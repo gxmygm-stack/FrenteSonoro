@@ -16,6 +16,22 @@
    ],
    "defensa_profundidad": 0.7
   },
+  "paracaidistas_alemanes_1941": {
+   "agresividad": 0.15,
+   "moral_base": 0.05,
+   "granadas": 0.1,
+   "eje_ametralladora": 1.0,
+   "fuego_y_movimiento": 0.85,
+   "disciplina_fuego": 0.8,
+   "iniciativa": 0.8,
+   "contraataque": 0.8,
+   "ataque_nocturno": 0.4,
+   "distancia_preferida_m": [
+    30,
+    180
+   ],
+   "defensa_profundidad": 0.7
+  },
   "paracaidistas_britanicos": {
    "agresividad": 0.1,
    "moral_base": 0.08,

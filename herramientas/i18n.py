@@ -42,29 +42,30 @@ def _cadenas(nodo) -> list[str]:
 
 def del_codigo() -> dict[str, str]:
 	textos: dict[str, str] = {}
-	for carpeta in ("juego", "editor"):
-		for r in sorted((RAIZ / carpeta).rglob("*.py")):
-			try:
-				arbol = ast.parse(r.read_text(encoding="utf-8"))
-			except SyntaxError:
-				continue
-			rel = r.relative_to(RAIZ).as_posix()
-			for n in ast.walk(arbol):
-				if isinstance(n, ast.Call) and isinstance(n.func, ast.Attribute) and n.func.attr in METODOS and n.args:
-					a = n.args[0]                    # app.fallo("atender el mando"): el trozo se dice traducido (1.4.7)
-					if isinstance(a, ast.Constant) and isinstance(a.value, str) and a.value.strip():
-						textos.setdefault(a.value, rel)
-				if isinstance(n, ast.Call) and isinstance(n.func, ast.Name) and n.func.id in FUNCIONES and n.args:
-					a = n.args[0]
-					if isinstance(a, ast.Constant) and isinstance(a.value, str) and a.value.strip():
-						textos.setdefault(a.value, rel)
-				elif isinstance(n, (ast.Assign, ast.AnnAssign)):
-					objetivos = n.targets if isinstance(n, ast.Assign) else [n.target]
-					if any(isinstance(t, ast.Name) and t.id in TABLAS for t in objetivos) and n.value is not None:
-						for c in _cadenas(n.value):
-							palabras = any(isinstance(t, ast.Name) and t.id in PALABRAS for t in objetivos)
-							if palabras and "_" not in c or not re.fullmatch(r"[a-z_0-9]+", c):          # las claves internas no se traducen
-								textos.setdefault(c, rel)
+	# 1.4.9: también main.py, que dice la bienvenida de la primera vez y el aviso de «Completar la actualización».
+	archivos = [r for carpeta in ("juego", "editor") for r in sorted((RAIZ / carpeta).rglob("*.py"))] + [RAIZ / "main.py"]
+	for r in archivos:
+		try:
+			arbol = ast.parse(r.read_text(encoding="utf-8"))
+		except SyntaxError:
+			continue
+		rel = r.relative_to(RAIZ).as_posix()
+		for n in ast.walk(arbol):
+			if isinstance(n, ast.Call) and isinstance(n.func, ast.Attribute) and n.func.attr in METODOS and n.args:
+				a = n.args[0]                    # app.fallo("atender el mando"): el trozo se dice traducido (1.4.7)
+				if isinstance(a, ast.Constant) and isinstance(a.value, str) and a.value.strip():
+					textos.setdefault(a.value, rel)
+			if isinstance(n, ast.Call) and isinstance(n.func, ast.Name) and n.func.id in FUNCIONES and n.args:
+				a = n.args[0]
+				if isinstance(a, ast.Constant) and isinstance(a.value, str) and a.value.strip():
+					textos.setdefault(a.value, rel)
+			elif isinstance(n, (ast.Assign, ast.AnnAssign)):
+				objetivos = n.targets if isinstance(n, ast.Assign) else [n.target]
+				if any(isinstance(t, ast.Name) and t.id in TABLAS for t in objetivos) and n.value is not None:
+					for c in _cadenas(n.value):
+						palabras = any(isinstance(t, ast.Name) and t.id in PALABRAS for t in objetivos)
+						if palabras and "_" not in c or not re.fullmatch(r"[a-z_0-9]+", c):          # las claves internas no se traducen
+							textos.setdefault(c, rel)
 	return textos
 
 
