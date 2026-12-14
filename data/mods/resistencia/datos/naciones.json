@@ -85,7 +85,8 @@
    "helicoptero": null,
    "helicoptero_ataque": null,
    "reactor": null
-  }
+  },
+  "nombres_bot": ["Martin", "Bernard", "Dubois", "Thomas", "Robert", "Richard", "Petit", "Durand", "Leroy", "Moreau", "Simon", "Laurent", "Lefebvre", "Michel", "Garcia", "David", "Bertrand", "Roux", "Vincent", "Fournier", "Morel", "Girard", "Andre", "Mercier", "Dupont", "Lambert", "Bonnet", "Francois", "Legrand", "Garnier", "Faure", "Rousseau", "Blanc", "Guerin", "Muller", "Henry", "Roussel", "Nicolas", "Schmitt", "Kowalczyk"]
  },
  "res_partisanos": {
   "nombre": "Partisanos yugoslavos",
@@ -164,7 +165,8 @@
    "helicoptero": null,
    "helicoptero_ataque": null,
    "reactor": null
-  }
+  },
+  "nombres_bot": ["Popovic", "Markovic", "Jovanovic", "Petrovic", "Nikolic", "Horvat", "Kovacevic", "Babic", "Ilic", "Djordjevic", "Stojanovic", "Pavlovic", "Kovac", "Knezevic", "Maric", "Saric", "Tomic", "Peric", "Hodzic", "Begovic", "Kos", "Novak", "Krajnc", "Vidovic", "Lukic", "Milosevic", "Radovanovic", "Simic", "Bozic", "Jankovic", "Vukovic", "Kralj", "Zupan", "Mesic"]
  },
  "res_armia_krajowa": {
   "nombre": "Armia Krajowa",
@@ -240,7 +242,8 @@
    "helicoptero": null,
    "helicoptero_ataque": null,
    "reactor": null
-  }
+  },
+  "nombres_bot": ["Nowak", "Kowalski", "Wiśniewski", "Wójcik", "Kowalczyk", "Kamiński", "Lewandowski", "Zieliński", "Szymański", "Woźniak", "Dąbrowski", "Kozłowski", "Jankowski", "Mazur", "Wojciechowski", "Kwiatkowski", "Krawczyk", "Kaczmarek", "Piotrowski", "Grabowski", "Zając", "Pawłowski", "Michalski", "Król", "Wieczorek", "Jabłoński", "Wróbel", "Nowakowski", "Majewski", "Olszewski", "Stępień", "Malinowski", "Jaworski", "Adamczyk", "Dudek", "Nowicki", "Pawlak", "Górski", "Witkowski", "Sikora"]
  },
  "res_noruega": {
   "nombre": "Resistencia noruega",
@@ -315,7 +318,8 @@
    "helicoptero": null,
    "helicoptero_ataque": null,
    "reactor": null
-  }
+  },
+  "nombres_bot": ["Hansen", "Johansen", "Olsen", "Larsen", "Andersen", "Pedersen", "Nilsen", "Kristiansen", "Jensen", "Karlsen", "Johnsen", "Pettersen", "Eriksen", "Berg", "Haugen", "Hagen", "Johannessen", "Andreassen", "Jacobsen", "Dahl", "Jorgensen", "Halvorsen", "Henriksen", "Lund", "Sorensen", "Moen", "Gundersen", "Iversen", "Strand", "Solberg", "Svendsen", "Eide", "Knutsen", "Martinsen", "Paulsen", "Bakken", "Mathisen", "Lie", "Amundsen"]
  },
  "res_ocupacion": {
   "nombre": "Alemania (fuerzas de ocupación)",
@@ -391,6 +395,7 @@
    "helicoptero": null,
    "helicoptero_ataque": null,
    "reactor": null
-  }
+  },
+  "nombres_bot": ["Müller", "Schmidt", "Schneider", "Fischer", "Weber", "Meyer", "Wagner", "Becker", "Schulz", "Hoffmann", "Schäfer", "Koch", "Bauer", "Richter", "Klein", "Wolf", "Schröder", "Neumann", "Schwarz", "Zimmermann", "Braun", "Krüger", "Hartmann", "Lange", "Schmitt", "Werner", "Krause", "Meier", "Lehmann", "Schmid", "Schulze", "Maier", "Köhler", "Herrmann", "König", "Walter", "Mayer", "Huber", "Kaiser", "Fuchs", "Peters", "Lang"]
  }
 }

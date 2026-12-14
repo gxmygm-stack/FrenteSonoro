@@ -145,15 +145,31 @@ def comprobar_retirados():
 
 
 def lista_recursos():
-	"""1.4.9: la lista de los archivos de campañas, operaciones, mods, música, voces y cabezas con su tamaño, en
-	data/datos (que el actualizador de cualquier versión refresca). Con ella, la versión instalada sabe si la actualización
-	automática dejó algo sin copiar y lo completa (juego/servicios/recursos.py)."""
+	"""La lista de TODOS los archivos de la versión (1.4.10: el programa, sus bibliotecas y todas las carpetas de
+	recursos; en la 1.4.9, seis carpetas) con su tamaño y su huella, en data/datos (que el actualizador de cualquier
+	versión refresca). Con ella, la versión instalada sabe si la actualización dejó algo sin copiar y lo completa sola
+	(juego/servicios/recursos.py). Va lo último antes de probar: nada puede cambiar en la compilación después."""
 	from juego.servicios import recursos
-	lista = recursos.generar(SALIDA / "data", VERSION)
+	lista = recursos.generar(SALIDA, VERSION)
 	destino = SALIDA / "data" / "datos" / recursos.LISTA
 	destino.write_text(json.dumps(lista, ensure_ascii=False), encoding="utf-8")
 	cifrado.cifrar_archivo(destino)
 	print(f"  {len(lista['archivos'])} archivos")
+
+
+def verificar_lista():
+	"""1.4.10: después de las pruebas, la compilación tiene que ser exactamente la de la lista (nada cambiado ni de más
+	ni de menos en lo que la lista cubre): si no, quien actualice recibiría otra cosa de la que se comprueba."""
+	from juego.servicios import recursos
+	faltan = recursos.que_falta(SALIDA / "data", VERSION)
+	if faltan:
+		raise SystemExit("La compilación no coincide con su lista de archivos: " + ", ".join(sorted(faltan)[:10]))
+	lista = recursos.esperados(SALIDA / "data")["archivos"]
+	sobran = [p.relative_to(SALIDA).as_posix() for p in SALIDA.rglob("*") if p.is_file()]
+	sobran = [r for r in sobran if recursos.en_alcance(r) and r not in lista]
+	if sobran:
+		raise SystemExit("Hay archivos en la compilación que no están en su lista: " + ", ".join(sobran[:10]))
+	print(f"  {len(lista)} archivos, todos como en la lista")
 
 
 def comprobar_limpio():
@@ -229,6 +245,7 @@ def main():
 	paso("Autoprueba del juego compilado")
 	probar_juego()
 	paso("ZIP y version.json")
+	verificar_lista()
 	comprobar_limpio()
 	empaquetar()
 	print(f"\nListo: {SALIDA}")

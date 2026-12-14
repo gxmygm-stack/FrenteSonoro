@@ -6,7 +6,7 @@
 
 Infantería, blindados, aviones, helicópteros y barcos comparten el mismo campo de batalla en la Segunda Guerra Mundial y en la guerra de Vietnam. Todo se juega de oído: sonido binaural, voz por el lector de pantalla, línea braille y ayudas de orientación en cada mecánica.
 
-- **Versión:** 1.4.9
+- **Versión:** 1.4.10
 - **Plataforma:** Windows 10 y 11 de 64 bits, portable (no se instala)
 - **Idiomas:** español, inglés y chino simplificado (interfaz y documentación principal; las voces grabadas siguen en español e inglés)
 - **Autor:** Héctor J. Benítez Corredera
@@ -19,6 +19,7 @@ Frente Sonoro es un juego original inspirado en la amplitud de las grandes batal
 
 **Para jugadores**
 
+- [Novedades de la 1.4.10](#novedades-de-la-1410)
 - [Novedades de la 1.4.9](#novedades-de-la-149)
 - [Novedades de la 1.4.8](#novedades-de-la-148)
 - [Empezar en cinco minutos](#empezar-en-cinco-minutos)
@@ -59,6 +60,17 @@ Frente Sonoro es un juego original inspirado en la amplitud de las grandes batal
 ---
 
 # Para jugadores
+
+## Novedades de la 1.4.10
+
+Tu escuadra obedece de verdad en los vehículos y la actualización deja el juego completo y limpio, vengas de la versión que vengas. Casi todo, pedido en el foro ([notas completas](https://github.com/hxebolax/FrenteSonoro/releases/tag/v1.4.10), [novedades para jugadores](data/docs/novedades.html), [registro de cambios](CHANGELOG.md)):
+
+- **«Subid a mi vehículo», arreglado:** tus soldados suben a tu vehículo aunque haya otro más cerca, y con ellos a bordo nadie se baja ni se pone al volante por su cuenta (se acabó el soldado que subía y bajaba sin parar).
+- **«Conduce tú»:** orden nueva para que un soldado de tu escuadra conduzca o pilote tu vehículo y te lleve adonde digas, mientras tú disparas.
+- **Culatazo** con el arma larga (<kbd>Alt</kbd> + <kbd>F</kbd>): tumba y aturde de frente, deja fuera de combate por la espalda.
+- **Pistas que se inutilizan:** bombardea la pista enemiga y sus aviones no despegan hasta que la reparen.
+- **Conducir sin ver:** el sensor avisa de los vehículos atravesados, y <kbd>Alt</kbd> + <kbd>Q</kbd> dice por dónde vas y hacia dónde está libre.
+- **La actualización, completa y limpia:** al abrir la versión nueva, el juego comprueba todos sus archivos, descarga solo lo que falte, borra lo que sobre de versiones viejas y se reinicia. Tus datos no se tocan.
 
 ## Novedades de la 1.4.9
 

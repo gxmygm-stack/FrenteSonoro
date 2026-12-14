@@ -25,7 +25,7 @@ from typing import TYPE_CHECKING
 
 from ..mundo import geometria as geo
 from ..mundo.mapa import NIVEL_MAR
-from . import blindaje, clima, datos
+from . import blindaje, clima, datos, pistas
 from .entidades import Entrada, Vehiculo, distancia
 
 if TYPE_CHECKING:
@@ -448,6 +448,7 @@ def _paso_aire(sim, v: Vehiculo, e: Entrada, dt: float) -> None:
 		freno = 13.0 if (e.adelante < 0 and v.acelerador <= 0.01) else 0.6
 		a = v.acelerador * acel - (freno if v.velocidad > 0 else 0) - k * v.velocidad ** 2
 		v.velocidad = max(0.0, v.velocidad + a * dt)
+		pistas.limitar_rodaje(sim, v)                  # 1.4.10: entre cráteres no se coge velocidad de despegue
 		if v.velocidad < 25:
 			v.rumbo = geo.norm_rumbo(v.rumbo + (e.lateral or e.giro) * 35 * dt)
 		dx, dy, _ = geo.direccion(v.rumbo)
@@ -706,7 +707,7 @@ def _reaparecer_si_toca(sim, v: Vehiculo) -> None:
 	espera = float(v.datos.get("reaparicion", 60))
 	if espera <= 0 or not sim.opciones.get("vehiculos", True):
 		return
-	if sim.t - v.t_destruido >= espera:
+	if sim.t - v.t_destruido >= espera and not pistas.bloquea_reaparicion(sim, v):
 		_reiniciar(sim, v)
 
 

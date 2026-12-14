@@ -70,7 +70,8 @@
    "reactor": null,
    "lancha": null,
    "destructor": null
-  }
+  },
+  "nombres_bot": ["Korhonen", "Virtanen", "Mäkinen", "Nieminen", "Mäkelä", "Hämäläinen", "Laine", "Heikkinen", "Koskinen", "Järvinen", "Lehtonen", "Lehtinen", "Saarinen", "Salminen", "Heinonen", "Niemi", "Heikkilä", "Kinnunen", "Salonen", "Turunen", "Salo", "Laitinen", "Tuominen", "Rantanen", "Karjalainen", "Jokinen", "Mattila", "Savolainen", "Lahtinen", "Ahonen", "Hyvönen", "Leinonen", "Hiltunen", "Kettunen", "Miettinen", "Aaltonen", "Lindqvist", "Lindholm"]
  },
  "urss_1939": {
   "nombre": "Unión Soviética (1939)",
@@ -142,6 +143,7 @@
    "reactor": null,
    "lancha": null,
    "destructor": null
-  }
+  },
+  "nombres_bot": ["Ivanov", "Smirnov", "Kuznetsov", "Popov", "Vasiliev", "Petrov", "Sokolov", "Mijailov", "Novikov", "Fiodorov", "Morozov", "Volkov", "Alexeiev", "Lebedev", "Semionov", "Yegorov", "Pavlov", "Kozlov", "Stepanov", "Nikolaiev", "Orlov", "Andreiev", "Makarov", "Nikitin", "Zajarov", "Zaitsev", "Soloviov", "Borisov", "Yakovlev", "Grigoriev", "Romanov", "Vorobiov", "Sergueiev", "Frolov", "Dmitriev", "Koroliov", "Gusev", "Kiseliov", "Shevchenko", "Bondarenko", "Kovalenko", "Abdulayev"]
  }
 }

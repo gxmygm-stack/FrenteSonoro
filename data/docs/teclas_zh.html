@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>声临前线 1.4.8 按键表</title>
+<title>声临前线 1.4.10 按键表</title>
 <style>body{font-family:Segoe UI,Arial,sans-serif;font-size:1.1em;line-height:1.5;max-width:50em;margin:1em auto;padding:0 1em}kbd{font-family:inherit;font-weight:bold}</style>
 </head>
 <body>
-<h1>声临前线 1.4.8 按键表</h1>
+<h1>声临前线 1.4.10 按键表</h1>
 <p>本表取自游戏自身的动作登记（<kbd>juego/interfaz/teclado.py</kbd>）和手柄出厂映射（<kbd>juego/interfaz/mando.py</kbd>），由 <kbd>herramientas/generar_teclas.py</kbd> 生成。对局中的所有按键和按钮都可以在“选项 → 按键”和“选项 → 手柄”里修改；如果你改过，准确的列表是对局中按 <kbd>F1</kbd> 听到的那份，或在“手册与帮助 → 按键列表”里。菜单按键是固定的。</p>
 <p>按键名称沿用游戏里的说法：Shift 是上档键，Page Up 和 Page Down 是向上、向下翻页，退格是删除前一个字符的键。</p>
 <p>返回<a href="manual_zh.html">手册</a>。手柄部分在<a href="#mando">最后</a>。</p>
@@ -182,11 +182,12 @@
 <li><kbd>End</kbd>：沿楼梯下一层。</li>
 <li><kbd>P</kbd>：打开降落伞。</li>
 </ul>
-<h3>兵种装备、刀与手榴弹</h3>
+<h3>兵种装备、刀、枪托与手榴弹</h3>
 <ul>
 <li><kbd>G</kbd>：投出手榴弹，不切换武器。</li>
 <li><kbd>F</kbd>：取出本兵种的装备：急救包、扳手、望远镜或地雷。</li>
 <li><kbd>Shift</kbd> + <kbd>F</kbd>：快速刺杀：从背后或不被发现时，无声解决。</li>
+<li><kbd>Alt</kbd> + <kbd>F</kbd>：用长枪的枪托砸击：正面击倒并打晕；从背后可使敌人失去战斗力。</li>
 </ul>
 <h3>步行时的路线信标</h3>
 <ul>
@@ -213,6 +214,10 @@
 <h3>座位</h3>
 <ul>
 <li><kbd>X</kbd>：切换到车辆中的下一个空座位。</li>
+</ul>
+<h3>驾驶</h3>
+<ul>
+<li><kbd>Alt</kbd> + <kbd>Q</kbd>：你在哪里驾驶：地面、挡路的东西、横在路上的载具，以及哪个方向畅通。</li>
 </ul>
 <h2 id="avion">驾驶飞机</h2>
 <p>驾驶飞机时，“任何时候”的按键和切换座位的按键都有效。飞行操纵沿用同一批按键，但含义不同：<kbd>W</kbd>和<kbd>S</kbd>缓慢加大和减小油门（在地面上，油门归零时<kbd>S</kbd>刹车）；上下箭头抬起和压低机头；左右箭头滚转（倾斜机翼，飞机因此转向）；<kbd>A</kbd>和<kbd>D</kbd>踩方向舵。“反转飞机俯仰”选项会改变上下箭头的方向。开启飞行辅助后，每按一次左右箭头，目标航向改变 15 度；每按一次上下箭头，目标高度改变 25 米；如果信标指向跑道，辅助会自动完成进近、着陆和刹停。</p>

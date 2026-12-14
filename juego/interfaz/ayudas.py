@@ -219,3 +219,100 @@ class Baliza:
 			total += math.hypot(p[0] - prev[0], p[1] - prev[1])
 			prev = p
 		return total
+
+
+# ------------------------------------------------------------------ conducción (1.4.10)
+def vehiculo_delante(vehiculos, mi_vid, pos, rumbo: float, alcance: float = 14.0, cono: float = 30.0, radio_propio: float = 2.0):
+	"""El vehículo más cercano que tienes delante, en el cono de la marcha: (distancia al borde, vehículo) o None.
+	Los aviones en vuelo no cuentan."""
+	mejor = None
+	for o in vehiculos or []:
+		if o.get("id") == mi_vid or o.get("destruido"):
+			continue
+		if not o.get("en_suelo", True) and o.get("pos", [0, 0, 0])[2] - pos[2] > 6:
+			continue
+		d = math.hypot(o["pos"][0] - pos[0], o["pos"][1] - pos[1])
+		r = 2.0 + radio_propio
+		if d - r > alcance:
+			continue
+		rel = abs(geo.dif_angulo(rumbo, geo.rumbo_hacia(pos[0], pos[1], o["pos"][0], o["pos"][1])))
+		if rel > cono and d > r + 1:
+			continue
+		borde = max(0.0, d - r)
+		if mejor is None or borde < mejor[0]:
+			mejor = (borde, o)
+	return mejor
+
+
+def _paso_libre(mapa, x, y, z, dx, dy, largo: float) -> tuple[float, str]:
+	"""Hasta dónde se puede conducir en línea recta (metros) y qué lo corta («» si nada)."""
+	g = mapa.rayo((x, y, z + 1.0), (x + dx * largo, y + dy * largo, z + 1.0), paso=1.0)
+	limite = g[0] * largo if g else largo
+	que = ""
+	if g:
+		que = {"edificio": tr("un edificio"), "agua": tr("agua"), "terreno": tr("una pendiente fuerte")}.get(g[1], "")
+		if g[1] == "obstaculo":
+			que = nombre_obstaculo(g[2].tipo)
+	h0 = mapa.suelo(x, y, z + 0.5)[0]
+	d = 4.0
+	while d <= limite:
+		px, py = x + dx * d, y + dy * d
+		h, sup = mapa.suelo(px, py, z + 0.5)
+		if sup == 6 and mapa.profundidad(px, py) > 0.8:
+			return d, tr("agua")
+		if abs(h - h0) / d > 0.6 and abs(h - h0) > 2.5:
+			return d, tr("un desnivel")
+		d += 2.0
+	return limite, que
+
+
+def camino_vehiculo(mapa, pos, rumbo: float, vehiculos=None, mi_vid=None, mi_equipo: str = "", nombres=None, alcance: float = 60.0) -> list[str]:
+	"""Qué hay por delante al conducir: el suelo que pisas, lo que corta el paso, los vehículos atravesados, por dónde
+	está libre y el camino más cercano. Para la tecla «camino» (Alt+Q en un vehículo)."""
+	x, y, z = pos
+	frases = []
+	_, sup = mapa.suelo(x, y, z + 0.5)
+	frases.append(tr("Vas por {s}").format(s=tr(SUPERFICIES.get(sup, ("", tr("terreno")))[1])))
+	dx, dy, _ = geo.direccion(rumbo)
+	libre, que = _paso_libre(mapa, x, y, z, dx, dy, alcance)
+	if que:
+		frases.append(tr("Delante, {q} a {d}").format(q=que, d=geo.metros(libre)))
+	else:
+		frases.append(tr("Delante, despejado al menos {d}").format(d=geo.metros(alcance)))
+	cerca = []
+	for o in vehiculos or []:
+		if o.get("id") == mi_vid or o.get("destruido") or (not o.get("en_suelo", True) and o["pos"][2] - z > 6):
+			continue
+		d = math.hypot(o["pos"][0] - x, o["pos"][1] - y)
+		rel = geo.dif_angulo(rumbo, geo.rumbo_hacia(x, y, o["pos"][0], o["pos"][1]))
+		if d <= alcance and abs(rel) <= 60:
+			cerca.append((d, rel, o))
+	for d, rel, o in sorted(cerca, key=lambda t: t[0])[:3]:
+		nombre = (nombres or {}).get(o.get("tipo"), o.get("tipo", ""))
+		bando = tr("vacío") if not any(a[0] is not None for a in o.get("asientos", [])) else \
+			(tr("aliado") if o.get("equipo") == mi_equipo else tr("enemigo"))
+		parado = tr("parado") if abs(o.get("vel", 0)) < 0.5 else tr("en marcha")
+		frases.append(tr("{n} {b}, {p}, {l}, a {d}").format(n=nombre, b=bando, p=parado, l=lado_de(rel), d=geo.metros(d)))
+	libres = []
+	for rel in (-90, -45, 45, 90):
+		ddx, ddy, _ = geo.direccion(rumbo + rel)
+		largo, _ = _paso_libre(mapa, x, y, z, ddx, ddy, 30.0)
+		if largo >= 29.0:
+			libres.append(lado_de(rel))
+	frases.append(tr("Libre para girar: {l}").format(l=", ".join(libres)) if libres else tr("Sin salida a los lados: da marcha atrás"))
+	# El camino o la calle más cercanos, si no vas ya por ellos.
+	if sup not in (4, 5):
+		mejor = None
+		for r in (8, 16, 24, 32, 40):
+			for k in range(16):
+				a = k * 22.5
+				ddx, ddy, _ = geo.direccion(a)
+				px, py = x + ddx * r, y + ddy * r
+				if mapa.superficie_terreno(px, py) in (4, 5):
+					mejor = (r, a)
+					break
+			if mejor:
+				break
+		if mejor:
+			frases.append(tr("Camino más cercano {l}, a {d}").format(l=lado_de(geo.dif_angulo(rumbo, mejor[1])), d=geo.metros(mejor[0])))
+	return frases

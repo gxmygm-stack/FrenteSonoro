@@ -60,7 +60,7 @@ import math
 from typing import TYPE_CHECKING
 
 from ..mundo import geometria as geo
-from . import balistica, blindaje, clima, datos, vehiculos_fisica
+from . import balistica, blindaje, clima, datos, pistas, vehiculos_fisica
 from .entidades import Mina, Proyectil, Soldado, distancia
 
 if TYPE_CHECKING:
@@ -805,6 +805,53 @@ def cuchillada(sim, s, desde_ranura: bool = False) -> None:
 		sim.evento("eliminacion_silenciosa", para=s.id, quien=s.id, victima=mejor.id, pos=list(mejor.pos))
 
 
+def arma_larga(s) -> str | None:
+	"""El arma larga con la que se puede dar un culatazo: la que lleva en las manos o, si no, la primera de sus ranuras."""
+	larga = set(datos.arma("culata").get("armas_largas", ["fusil", "precision", "subfusil", "ametralladora", "escopeta"]))
+	orden = ([s.ranura] if s.ranura else []) + list(s.ranuras)
+	for r in orden:
+		if r is not None and datos.arma(r.arma).get("arquetipo") in larga:
+			return r.arma
+	return None
+
+
+def culatazo(sim, s) -> None:
+	"""Culatazo (1.4.10): golpe con la culata del arma larga, a quemarropa. De frente tumba y aturde al enemigo un
+	momento; por la espalda o sin que te haya visto lo deja fuera de combate."""
+	if s.vehiculo is not None or not s.vivo or sim.t < s.prox_disparo:
+		return
+	d = datos.arma("culata")
+	if arma_larga(s) is None:
+		sim.evento("aviso", para=s.id, texto="sin_culata")
+		return
+	s.prox_disparo = sim.t + float(d.get("cadencia", 1.1))
+	alcance = float(d.get("alcance", 1.9))
+	mejor, md = None, 1e9
+	for o in sim.soldados.values():
+		if not o.vivo or o.equipo == s.equipo or o.vehiculo is not None:
+			continue
+		dist = math.hypot(o.pos[0] - s.pos[0], o.pos[1] - s.pos[1])
+		if dist > alcance or abs(o.pos[2] - s.pos[2]) > 1.4:
+			continue
+		if abs(geo.dif_angulo(s.rumbo, geo.rumbo_hacia(s.pos[0], s.pos[1], o.pos[0], o.pos[1]))) > 50 or dist >= md:
+			continue
+		mejor, md = o, dist
+	sim.evento("culata", quien=s.id, pos=list(s.pos), acierto=mejor is not None)
+	if mejor is None:
+		return
+	hacia_mi = geo.rumbo_hacia(mejor.pos[0], mejor.pos[1], s.pos[0], s.pos[1])
+	desprevenido = abs(geo.dif_angulo(mejor.rumbo, hacia_mi)) > 110 or not sim.detectado(mejor.equipo, s.id)
+	daño = float(d.get("daño_sigilo", 90)) if desprevenido else float(d.get("daño", 40))
+	sim.dañar_soldado(mejor, daño, s, "culata", s.pos)
+	if mejor.vivo:
+		mejor.prox_disparo = max(mejor.prox_disparo, sim.t + float(d.get("aturdir_s", 1.6)))   # aturdido: no dispara
+		mejor.supresion = 1.0
+		if mejor.postura == "pie" and not mejor.nadando:
+			mejor.postura = "tumbado"
+			sim.evento("postura", para=mejor.id, quien=mejor.id, postura=mejor.postura, pos=list(mejor.pos))
+		sim.evento("aturdido", para=mejor.id, quien=mejor.id, por=s.id, pos=list(mejor.pos))
+
+
 def _colocar_mina(sim, s, arma) -> None:
 	mias = [k for k, m in sim.minas.items() if m.dueño == s.id]
 	if len(mias) >= int(sim.opciones.get("max_minas", 6)):
@@ -1076,6 +1123,8 @@ def explosion(sim: "Simulacion", pos, radio: float, daño: float, daño_veh: flo
 		sim.evento("explosion", pos=[round(v, 1) for v in pos], arma=arma, radio=radio, agua=agua)
 	if sim.tuneles and radio >= 4:
 		sim.derrumbar_tuneles(pos, radio, atacante)
+	if not agua:
+		pistas.explosion(sim, pos, radio, arma, atacante)     # 1.4.10: cráteres en la pista enemiga
 	nap = d.get("napalm")
 	if nap and not agua:
 		# Napalm: la zona arde un buen rato y quema a quien entre o se quede (también dentro de trincheras y búnkeres).

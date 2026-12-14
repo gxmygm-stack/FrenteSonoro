@@ -46,6 +46,7 @@ _ACCIONES = [
 	("arma_6", es("Arma o ranura 6"), "general", [(K.K_6, "")], False),
 	("granada", es("Lanzar una granada sin cambiar de arma"), "pie", [(K.K_g, "")], False),
 	("cuchillo", es("Cuchillada rápida: por la espalda o sin que te vean, elimina en silencio"), "pie", [(K.K_f, "shift")], False),
+	("culata", es("Culatazo con tu arma larga: de frente tumba y aturde; por la espalda deja fuera de combate"), "pie", [(K.K_f, "alt")], False),
 	("vendar", es("Vendarte si sangras: quédate quieto tres segundos"), "pie", [(K.K_f, "ctrl")], False),
 
 	("herramienta", es("Sacar el equipo de tu clase: botiquín, llave, prismáticos o minas"), "pie", [(K.K_f, "")], False),
@@ -58,6 +59,7 @@ _ACCIONES = [
 	# Vehículos
 	("asiento_sig", es("Cambiar al siguiente asiento libre del vehículo"), "vehiculo", [(K.K_x, "")], False),
 	("info_vehiculo", es("Estado del vehículo: velocidad, rumbo, altura, daños, asiento y arma"), "general", [(K.K_i, "")], False),
+	("camino", es("Por dónde conduces: el suelo, lo que corta el paso, vehículos atravesados y hacia dónde está libre"), "vehiculo", [(K.K_q, "alt")], False),
 	("asistente_vuelo", es("Asistente de vuelo: mantiene altura y rumbo; las flechas cambian el rumbo y la altura deseados"), "avion", [(K.K_BACKSPACE, "")], False),
 	# Información y orientación
 	("donde", es("Dónde estoy: zona, planta, suelo, altura, cuadrícula, bandera más cercana y frente"), "general", [(K.K_l, "")], False),

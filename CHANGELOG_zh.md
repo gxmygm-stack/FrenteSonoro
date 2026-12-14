@@ -2,6 +2,39 @@
 
 《声临前线》的所有重要变更都记录在这里。格式沿用“Keep a Changelog”的思路，版本号遵循语义化版本。面向玩家、用通俗语言写的更新内容在 `data/docs/novedades.html`。
 
+## 1.4.10，2026-12-14
+
+### 你的小队与载具（论坛：tyrion-lannister、Def-Leppard 和 miguelo）
+
+- “上我的车”以前不起作用：电脑士兵会走到载具旁，但命令分支设置任务后就提前结束了决策，没有执行到发出“使用”的那一步，所以只是站在车旁不上车。而且“使用”会上最近的载具，可能是另一辆横在路上的车（tyrion-lannister）。现在电脑士兵用新动作“subir_a”登上“那一辆”载具的指定座位（juego/ia/bots.py、juego/simulacion/simulacion.py），只坐乘客或机枪手座位。
+- 不停上车下车的士兵（miguelo）：玩家换到乘客座位时，一名电脑士兵接过方向盘，开到旗帜后下车，“上车”命令又让他上车。现在玩家在车上时，电脑士兵不会自行下车或去开车；玩家下车时，他们也下车并跟随（“跟我来”）；离开载具的人 10 秒内不会再上同一辆车。
+- 新命令“你来开”（orden_conducir，双方各三套语音及指挥部均有录音）：由小队的一名士兵接过方向盘或操纵，把玩家送到目标、信标目的地（“p<x>,<y>”）、某面旗帜（“b<i>”），或“alto”（停下）、“yo”（玩家重新驾驶）；玩家换到另一个座位，如果已有战友在车上，就与其交换。玩家在车上时，驾驶员到达后不会下车，而是停车等待。也适用于飞机和直升机（飞行中只能由已在机上的战友接手）。
+- “向我集结”“跟我来”“上车”和“你来开”优先于士气低落时的撤退；即使敌人在 60 米以内，电脑士兵也会移动（以前会站着射击），坐在别的载具里的人会把车开到队长身边或下车。命令仍只针对玩家的小队。
+- 驾驶时的近距传感器：现在也会提醒横在路上的载具（以前只有墙和障碍物），第一次会说出是哪一辆。新动作“camino”（在载具中按 <kbd>Alt</kbd> + <kbd>Q</kbd>）：地面、挡路的东西及距离、前方载具、可以转向的一侧以及最近的道路（juego/interfaz/ayudas.py）。
+
+### 战斗
+
+- 枪托砸击（miguelo），动作“culata”，<kbd>Alt</kbd> + <kbd>F</kbd>：手持长枪，距离 1.9 米；正面伤害 40，击倒并打晕 1.6 秒（无法射击）；从背后或未被发现时伤害 90。数据在 data/datos/armas.json（“culata”）。电脑士兵在近战中也会使用，尤其是没有子弹时。新音效 culata_golpe 和 culata_aire：data/sonidos/serie 中为合成音，真实声音包中为来自 Freesound 的 CC0 真实录音（署名见其 CREDITOS.md）。
+- 可以让跑道失效（tyrion-lannister 和 Def-Leppard），juego/simulacion/pistas.py：落在地面跑道上的炸弹、炮弹、炸药和舰炮会炸出弹坑（大半径的炸出两个）；有两个弹坑时跑道关闭：该方的飞机在跑道上无法超过滑行速度，被摧毁的飞机不会在那里重生，电脑士兵也不会使用它们。每 75 秒填平一个弹坑。事件 pista_cerrada 和 pista_abierta，向双方通报。设置在 data/datos/logistica.json 的“pistas”一节。
+
+### 更新：从任何版本升级都完整而干净
+
+- 版本清单（data/datos/recursos.json）现在涵盖游戏的全部文件，而不仅是六个文件夹：游戏文件夹中的零散文件、lib、lib_antiguo、share 以及 data 中的十二个资源文件夹，路径从游戏文件夹算起，绝不包括玩家的东西（recursos.en_alcance）。1.4.9 的清单仍然可以识别。
+- 新版本第一次打开时，如果缺少文件或文件不属于本版本，只要主菜单在前台就会自动下载（以前必须选择“完成更新”），完成后游戏自动重新启动（“--tras-completar=PID”：新进程会等待旧进程关闭，再放置旧进程占用的文件）。已下载、等待放置的文件不会被重复请求。按 Esc 可稍后再说：每次启动都会重试，直到没有缺失。
+- 分段下载和整包下载现在适用于清单中的任何文件，包括程序文件（juego/servicios/descarga_parcial.py、recursos.py）。
+- 撤下的文件：herramientas/retirados.py 会检查所有已发布 ZIP（1.1.0 到 1.4.9）中的所有文件，也包括 data 以外的；data 以外的文件带“raiz:”前缀，游戏同样会删除（juego/nucleo/retirados.py）。目前 data 以外没有多余文件；data 中的 219 个仍在清单里。
+- herramientas/compilar.py 在最后会检查构建与其清单完全一致（所涵盖的范围内没有文件被改动、多出或缺少），然后才制作 ZIP。
+
+### 其他修正
+
+- 士兵的姓氏与其军队相符（miguelo）：美国是“列兵 Smith”，德国是“中士 Müller”，日本是“下士 Sato”。以前只有波兰和中国军队有自己的姓氏，其余一律是西班牙姓氏。由 herramientas/datos_apellidos.py 写入 data/datos/naciones.json 和各模组的军队（灰烬群岛的军队属于虚构世界，保持不变）；军衔仍使用游戏语言。datos_segunda_guerra.py 会重写 naciones.json：之后需依次运行 datos_polonia.py、datos_china.py 和本工具。
+- 电脑士兵的弹道瞄准（1.4.8）在目标超出子弹射程时无法收敛，会算出 10^160 米外的点，导致计算溢出，士兵停止行动（机器人测试，美国越南战役第 12 个任务）。现在如果算出的点不合理，就直接瞄准目标。
+- 一轮齐射中的每一发炮弹都会让游戏说一次“卧倒！”；现在只说一次。
+
+### 测试
+
+- pruebas/test_1410_ordenes_vehiculo.py、test_1410_culata_pistas_camino.py 和 test_1410_actualizacion_total.py。
+
 ## 1.4.9，2026-12-14
 
 ### 完整的中国战场（问题 10，gxmygm-stack）

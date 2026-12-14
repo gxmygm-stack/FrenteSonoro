@@ -79,7 +79,8 @@
    "destructor": "fletcher",
    "lanzacohetes_movil": null,
    "barca": null
-  }
+  },
+  "nombres_bot": ["Smith", "Johnson", "Williams", "Brown", "Jones", "Miller", "Davis", "Wilson", "Anderson", "Taylor", "Thomas", "Moore", "Martin", "Jackson", "Thompson", "White", "Harris", "Clark", "Lewis", "Robinson", "Walker", "Young", "Allen", "King", "Wright", "Scott", "Hill", "Green", "Adams", "Baker", "Nelson", "Carter", "Mitchell", "Roberts", "Turner", "Campbell", "Parker", "Murphy", "Sullivan", "Kowalski", "Russo", "Schultz", "Gonzalez", "O'Brien"]
  },
  "corea_sur": {
   "nombre": "Corea del Sur",
@@ -157,7 +158,8 @@
    "destructor": null,
    "lanzacohetes_movil": null,
    "barca": null
-  }
+  },
+  "nombres_bot": ["Kim", "Lee", "Park", "Choi", "Jung", "Kang", "Cho", "Yoon", "Jang", "Lim", "Han", "Oh", "Seo", "Shin", "Kwon", "Hwang", "Ahn", "Song", "Yoo", "Hong", "Jeon", "Ko", "Moon", "Yang", "Son", "Bae", "Baek", "Heo", "Nam", "Shim", "Noh", "Ha", "Kwak", "Sung", "Cha", "Joo", "Woo", "Koo", "Min", "Ryu"]
  },
  "corea_norte": {
   "nombre": "Corea del Norte",
@@ -232,7 +234,8 @@
    "destructor": null,
    "lanzacohetes_movil": null,
    "barca": null
-  }
+  },
+  "nombres_bot": ["Kim", "Lee", "Park", "Choi", "Jung", "Kang", "Cho", "Yoon", "Jang", "Lim", "Han", "Oh", "Seo", "Shin", "Kwon", "Hwang", "Ahn", "Song", "Yoo", "Hong", "Jeon", "Ko", "Moon", "Yang", "Son", "Bae", "Baek", "Heo", "Nam", "Shim", "Noh", "Ha", "Kwak", "Sung", "Cha", "Joo", "Woo", "Koo", "Min", "Ryu"]
  },
  "china_corea": {
   "nombre": "Voluntarios del Pueblo Chino",
@@ -311,6 +314,7 @@
    "destructor": null,
    "lanzacohetes_movil": null,
    "barca": null
-  }
+  },
+  "nombres_bot": ["Wang", "Li", "Zhang", "Liu", "Chen", "Yang", "Huang", "Zhao", "Wu", "Zhou", "Xu", "Sun", "Ma", "Zhu", "Hu", "Guo", "He", "Gao", "Lin", "Luo", "Zheng", "Liang", "Xie", "Song", "Tang", "Han", "Feng", "Deng", "Cao", "Peng", "Zeng", "Xiao", "Tian", "Dong", "Yuan", "Pan", "Jiang", "Cai", "Lu", "Wei"]
  }
 }

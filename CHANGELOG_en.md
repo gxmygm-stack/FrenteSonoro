@@ -2,6 +2,39 @@
 
 All important changes to Sound Front are recorded here. The format follows the idea of "Keep a Changelog" and versions follow semantic versioning. The news for players, in plain language, is in data/docs/novedades_en.html.
 
+## 1.4.10, 2026-12-14
+
+### Your squad and vehicles (forum: tyrion-lannister, Def-Leppard and miguelo)
+
+- "Get in my vehicle" did not work: the bot walked to the vehicle, but the order branch set the task and left the decision before reaching the part that issues "use", so it stood next to it without getting in. And "use" boards the nearest vehicle, which could be another one in the way (tyrion-lannister). Now the bot boards THAT vehicle and that seat with the new "subir_a" action (juego/ia/bots.py, juego/simulacion/simulacion.py), only passenger or gunner seats.
+- The soldier who got in and out endlessly (miguelo): when the player moved to the passenger seat, a bot took the wheel, reached the flag, got out, and the "Get in" order put it back in. Now, with the player on board, bots don't get out or take the wheel on their own; if the player gets out, they get out and follow ("Follow me"); and whoever leaves a vehicle doesn't board it again for 10 seconds.
+- New "You drive" order (orden_conducir, with recorded voice in the three voice sets of each side and HQ): a soldier of the squad takes the wheel or the controls and takes the player to the objective, to their beacon's destination ("p<x>,<y>"), to a flag ("b<i>"), "alto" (stop) or "yo" to drive again; the player moves to another seat and, if a comrade is already on board, they swap. With the player on board, the driver doesn't get out on arrival: it stops and waits. It also works with planes and helicopters (in flight, only with a comrade on board).
+- "Regroup", "Follow me", "Get in" and "You drive" are carried out before falling back from low morale, the bot moves even with the enemy closer than 60 metres (before, it stood still firing) and those in another vehicle drive it to the leader or get out. Orders are still for the player's squad.
+- Driving proximity sensor: it also warns of vehicles in the way (before, only walls and obstacles) and says which one the first time. New "camino" action (<kbd>Alt</kbd> + <kbd>Q</kbd> in a vehicle): the ground, what blocks the way and how far, the vehicles ahead, the sides clear to turn and the nearest track (juego/interfaz/ayudas.py).
+
+### Combat
+
+- Rifle butt strike (miguelo), "culata" action, <kbd>Alt</kbd> + <kbd>F</kbd>: with a long gun, at 1.9 metres; from the front 40 damage, knocks down and stuns for 1.6 seconds (no firing); from behind or unseen, 90. Data in data/datos/armas.json ("culata"). Bots use it in close combat, above all without ammunition. New sounds culata_golpe and culata_aire: synthetic in data/sonidos/serie and real CC0 Freesound recordings in the real pack (credited in its CREDITOS.md).
+- Runways that can be put out of action (tyrion-lannister and Def-Leppard), juego/simulacion/pistas.py: bombs, artillery, charges and naval guns on a ground runway open craters (two for large radius); with two, the runway closes: that side's planes can't exceed taxi speed on it, destroyed ones don't respawn on it and bots don't take them. One crater is filled every 75 seconds. Events pista_cerrada and pista_abierta, announced to both sides. Settings in data/datos/logistica.json, "pistas" section.
+
+### The update, complete and clean, from any version
+
+- The version's list (data/datos/recursos.json) now covers every file of the game, not just six folders: the loose files of the game folder, lib, lib_antiguo, share and the twelve resource folders of data, with paths from the game folder and never anything of the player's (recursos.en_alcance). The 1.4.9 list is still understood.
+- The first time the new version opens, if anything is missing or not from this version, it downloads by itself as soon as the main menu is in front (before, you had to choose "Complete the update"), and when it finishes the game restarts by itself ("--tras-completar=PID": the new one waits for the old one to close to place what it had open). What is already downloaded and waiting to be placed is not requested again. Escape leaves it for later: it is retried at every start until nothing is missing.
+- Partial (range) download and whole-package download now work for any file on the list, program files included (juego/servicios/descarga_parcial.py, recursos.py).
+- Retired files: herramientas/retirados.py looks at every file of every published ZIP (1.1.0 to 1.4.9), also outside data; what is outside goes with the "raiz:" prefix and the game deletes it too (juego/nucleo/retirados.py). Today nothing is left over outside data; the 219 inside data are still listed.
+- herramientas/compilar.py checks at the end that the build is exactly the one on its list (no file changed, none extra or missing in what it covers) before making the ZIP.
+
+### More fixes
+
+- Soldiers have surnames from their own army (miguelo): "Private Smith" with the United States, "Sergeant Müller" with Germany, "Corporal Sato" with Japan. Until now only the Polish and Chinese armies had their own surnames and the rest were always Spanish. herramientas/datos_apellidos.py puts them in data/datos/naciones.json and in the mods' armies (the Ash Archipelago ones, an invented world, stay as they were); ranks stay in the game's language. datos_segunda_guerra.py rewrites naciones.json: afterwards run datos_polonia.py, datos_china.py and this one.
+- The bots' ballistic aim (1.4.8) did not converge with a target beyond the range of their bullet and produced points 10^160 metres away, which overflowed their calculations: the bot stopped acting (robot, mission 12 of the US Vietnam campaign). Now, if the computed point is not reasonable, it aims at the target.
+- "Hit the dirt!" was said once for every shell of a salvo; now only once.
+
+### Tests
+
+- pruebas/test_1410_ordenes_vehiculo.py, test_1410_culata_pistas_camino.py and test_1410_actualizacion_total.py.
+
 ## 1.4.9, 2026-12-14
 
 ### The war in China, complete (issue 10, by gxmygm-stack)

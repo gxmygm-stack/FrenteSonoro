@@ -32,7 +32,7 @@ def _errores_del_registro():
 			self.mensajes = []
 
 		def emit(self, r):
-			self.mensajes.append(f"{r.name}: {r.getMessage()} {r.exc_text or ''}"[:600])
+			self.mensajes.append(f"{r.name}: {r.getMessage()} {r.exc_text or ''}"[-1500:])   # el final dice el error
 	h = Contador()
 	logging.getLogger().addHandler(h)
 	h.setFormatter(logging.Formatter())

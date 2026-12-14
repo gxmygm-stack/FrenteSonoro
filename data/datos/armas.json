@@ -428,6 +428,32 @@
   "sonido_acierto": "cuchillo_golpe",
   "silencioso": true
  },
+ "culata": {
+  "nombre": "Culatazo",
+  "arquetipo": "culata",
+  "modo": "cuerpo",
+  "daño": 40,
+  "daño_sigilo": 90,
+  "alcance": 1.9,
+  "cadencia": 1.1,
+  "aturdir_s": 1.6,
+  "cargador": 0,
+  "reserva": 0,
+  "daño_vehiculo": 0,
+  "blindaje_1": 0.0,
+  "blindaje_2": 0.0,
+  "armas_largas": [
+   "fusil",
+   "precision",
+   "subfusil",
+   "ametralladora",
+   "escopeta"
+  ],
+  "sonido": "culata_aire",
+  "sonido_acierto": "culata_golpe",
+  "silencioso": false,
+  "_info": "1.4.10: golpe con la culata del arma larga que llevas (fusil, subfusil, ametralladora o escopeta). De frente tumba y aturde; por la espalda o sin que te vean deja fuera de combate. Más lento y de menos alcance que el cuchillo."
+ },
  "pistola_silenciada": {
   "penetracion_mm": 1,
   "coef_balistico": 0.11,

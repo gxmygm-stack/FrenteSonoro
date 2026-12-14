@@ -80,7 +80,8 @@
    "helicoptero": null,
    "helicoptero_ataque": null,
    "reactor": null
-  }
+  },
+  "nombres_bot": ["Martin", "Bernard", "Dubois", "Thomas", "Robert", "Richard", "Petit", "Durand", "Leroy", "Moreau", "Simon", "Laurent", "Lefebvre", "Michel", "Garcia", "David", "Bertrand", "Roux", "Vincent", "Fournier", "Morel", "Girard", "Andre", "Mercier", "Dupont", "Lambert", "Bonnet", "Francois", "Legrand", "Garnier", "Faure", "Rousseau", "Blanc", "Guerin", "Muller", "Henry", "Roussel", "Nicolas", "Schmitt", "Kowalczyk"]
  },
  "gg_alemania": {
   "nombre": "Imperio alemán",
@@ -162,7 +163,8 @@
    "helicoptero": null,
    "helicoptero_ataque": null,
    "reactor": null
-  }
+  },
+  "nombres_bot": ["Müller", "Schmidt", "Schneider", "Fischer", "Weber", "Meyer", "Wagner", "Becker", "Schulz", "Hoffmann", "Schäfer", "Koch", "Bauer", "Richter", "Klein", "Wolf", "Schröder", "Neumann", "Schwarz", "Zimmermann", "Braun", "Krüger", "Hartmann", "Lange", "Schmitt", "Werner", "Krause", "Meier", "Lehmann", "Schmid", "Schulze", "Maier", "Köhler", "Herrmann", "König", "Walter", "Mayer", "Huber", "Kaiser", "Fuchs", "Peters", "Lang"]
  },
  "gg_imperio_britanico": {
   "nombre": "Imperio británico",
@@ -242,7 +244,8 @@
    "helicoptero": null,
    "helicoptero_ataque": null,
    "reactor": null
-  }
+  },
+  "nombres_bot": ["Smith", "Jones", "Williams", "Taylor", "Brown", "Davies", "Evans", "Wilson", "Thomas", "Johnson", "Roberts", "Robinson", "Thompson", "Wright", "Walker", "White", "Edwards", "Hughes", "Green", "Hall", "Wood", "Harris", "Lewis", "Jackson", "Clarke", "Turner", "Hill", "Cooper", "Morris", "Ward", "Moore", "King", "Watson", "Baker", "Harrison", "Morgan", "MacDonald", "Campbell", "Stewart", "Murray", "Kelly", "Price"]
  },
  "gg_eeuu": {
   "nombre": "Estados Unidos (1918)",
@@ -323,6 +326,7 @@
    "helicoptero": null,
    "helicoptero_ataque": null,
    "reactor": null
-  }
+  },
+  "nombres_bot": ["Smith", "Johnson", "Williams", "Brown", "Jones", "Miller", "Davis", "Wilson", "Anderson", "Taylor", "Thomas", "Moore", "Martin", "Jackson", "Thompson", "White", "Harris", "Clark", "Lewis", "Robinson", "Walker", "Young", "Allen", "King", "Wright", "Scott", "Hill", "Green", "Adams", "Baker", "Nelson", "Carter", "Mitchell", "Roberts", "Turner", "Campbell", "Parker", "Murphy", "Sullivan", "Kowalski", "Russo", "Schultz", "Gonzalez", "O'Brien"]
  }
 }

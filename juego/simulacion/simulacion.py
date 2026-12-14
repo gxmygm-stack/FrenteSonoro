@@ -21,7 +21,7 @@ from ..mundo.mapa import NIVEL_MAR, Mapa
 from ..mundo.navegacion import Navegacion
 from ..nucleo import registro
 from ..nucleo.i18n import tr
-from . import armas_sim, clima, datos, heridas, vehiculos_fisica
+from . import armas_sim, clima, datos, heridas, pistas, vehiculos_fisica
 from .entidades import (ALTURA_PECHO, EstadoAsiento, Entrada, Kit, Ranura, Soldado, Vehiculo, distancia, ranuras_de_clase)
 
 log = registro.log("simulacion")
@@ -401,6 +401,7 @@ class Simulacion:
 			armas_sim.paso_incendios(self, 0.5)
 		if self.ticks % 60 == 0:
 			self._reabastecer()
+			pistas.paso(self)
 		if self.ticks % 10 == 0:
 			self._percepcion()
 			for k in [k for k, kit in self.kits.items() if self.t - kit.t > 45]:
@@ -649,6 +650,10 @@ class Simulacion:
 			armas_sim.lanzar_granada_rapida(self, s, destino)
 		elif nombre == "cuchillo":
 			armas_sim.cuchillada(self, s)
+		elif nombre == "culata":
+			armas_sim.culatazo(self, s)
+		elif nombre == "subir_a" and len(partes) >= 3:
+			self._subir_a(s, partes[1], partes[2])
 		elif nombre == "marcar":
 			armas_sim.marcar_enemigos(self, s, 8.0, 450.0, "radio")
 		elif nombre == "radio" and len(partes) > 1:
@@ -745,6 +750,9 @@ class Simulacion:
 		self.evento("radio", quien=s.id, equipo=s.equipo, mensaje=mensaje, dato=dato, pos=list(s.pos))
 		if mensaje == "enemigo_localizado":
 			armas_sim.marcar_enemigos(self, s, 12.0, 450.0, "radio")
+		if mensaje == "orden_conducir":
+			self._orden_conducir(s, dato)
+			return
 		if mensaje.startswith("orden_"):
 			respuesta = None
 			for b in self.soldados.values():
@@ -754,6 +762,109 @@ class Simulacion:
 						respuesta = b
 			if respuesta is not None:
 				self.evento("radio", quien=respuesta.id, equipo=s.equipo, mensaje="recibido_orden", dato="", pos=list(respuesta.pos))
+
+	# ------------------------------------------------------------------ «Conduce tú» (1.4.10)
+	def _subir_a(self, s: Soldado, vid: str, asiento: str) -> None:
+		"""Un bot sube a un vehículo y asiento concretos (el del jefe), no al más cercano."""
+		if s.vehiculo is not None or not s.vivo:
+			return
+		try:
+			v = self.vehiculos.get(int(vid))
+			i = int(asiento)
+		except ValueError:
+			return
+		if v is None or v.destruido or not 0 <= i < len(v.asientos) or v.asientos[i].ocupante is not None:
+			return
+		d = distancia(v.pos, s.pos) if v.categoria != "agua" else math.hypot(v.pos[0] - s.pos[0], v.pos[1] - s.pos[1])
+		if d > self.alcance_usar(s, v) + 0.5:
+			return
+		if v.equipo and v.equipo != s.equipo and any(self.soldados.get(o) and self.soldados[o].equipo != s.equipo for o in v.ocupantes()):
+			return
+		self._subir(s, v, i)
+
+	def _intercambiar_asientos(self, v: Vehiculo, a: Soldado, b: Soldado) -> None:
+		ia, ib = a.asiento, b.asiento
+		v.asientos[ia].ocupante = b.id
+		v.asientos[ib].ocupante = a.id
+		a.asiento, b.asiento = ib, ia
+		for x in (a, b):
+			self.evento("asiento", quien=x.id, para=x.id, vehiculo=v.id, asiento=x.asiento, pos=list(v.pos))
+
+	def _destino_orden(self, dato: str):
+		"""«b3» -> la bandera 3; «p120.5,340» -> ese punto; «alto» -> parar aquí; vacío -> el objetivo del equipo."""
+		dato = (dato or "").strip()
+		if dato == "alto":
+			return "alto"
+		if dato.startswith("b") and dato[1:].isdigit() and self.banderas:
+			b = self.banderas[int(dato[1:]) % len(self.banderas)]
+			return [b["pos"][0], b["pos"][1]]
+		if dato.startswith("p"):
+			try:
+				x, y = (float(t) for t in dato[1:].split(",")[:2])
+				return [x, y]
+			except ValueError:
+				return None
+		return None
+
+	def _orden_conducir(self, s: Soldado, dato: str) -> None:
+		"""«Conduce tú»: un soldado de la escuadra coge el volante (o los mandos) del vehículo de la persona y la lleva
+		adonde diga; con «yo», la persona vuelve a conducir."""
+		self.evento("radio", quien=s.id, equipo=s.equipo, mensaje="orden_conducir", dato=dato, pos=list(s.pos))
+		v = self.vehiculos.get(s.vehiculo) if s.vehiculo is not None else None
+		if v is None or v.categoria == "fijo" or not v.asientos:
+			self.evento("aviso", para=s.id, texto="conducir_sin_vehiculo")
+			return
+		conductor = self.soldados.get(v.asientos[0].ocupante) if v.asientos[0].ocupante is not None else None
+		if dato == "yo":
+			if s.asiento == 0:
+				self.evento("aviso", para=s.id, texto="ya_conduces")
+			elif conductor is None:
+				self._cambiar_asiento(s, 0)
+			elif conductor.es_bot and conductor.equipo == s.equipo:
+				self._intercambiar_asientos(v, s, conductor)
+				conductor.orden = {"tipo": "subid", "dato": "", "de": s.id, "pos": list(s.pos), "t": self.t}
+				self.evento("radio", quien=conductor.id, equipo=s.equipo, mensaje="recibido_orden", dato="", pos=list(conductor.pos))
+			else:
+				self.evento("aviso", para=s.id, texto="asiento_ocupado")
+			return
+		destino = self._destino_orden(dato)
+
+		def mandar(b: Soldado) -> None:
+			b.orden = {"tipo": "conducir", "dato": dato, "de": s.id, "conductor": b.id, "destino": destino, "pos": list(s.pos), "t": self.t}
+			self.evento("radio", quien=b.id, equipo=s.equipo, mensaje="conduzco", dato="", pos=list(b.pos))
+
+		if conductor is not None and conductor is not s:
+			if conductor.es_bot and conductor.equipo == s.equipo:
+				mandar(conductor)                      # ya conduce un bot: nuevo destino
+			else:
+				self.evento("aviso", para=s.id, texto="asiento_ocupado")
+			return
+		escuadra = [b for b in self.soldados.values() if b.es_bot and b.vivo and b.equipo == s.equipo and b.id != s.id
+					and not b.incapacitado and (b.escuadra == s.escuadra and b.escuadra or b.vehiculo == v.id)]
+		a_bordo = [b for b in escuadra if b.vehiculo == v.id]
+		if a_bordo:
+			b = a_bordo[0]
+			if s.asiento == 0:
+				self._intercambiar_asientos(v, s, b)
+			else:
+				self._cambiar_asiento(b, 0)
+			mandar(b)
+			return
+		if v.categoria == "aire" and not v.en_suelo:
+			self.evento("aviso", para=s.id, texto="nadie_a_bordo_conduce")
+			return
+		a_pie = [b for b in escuadra if b.vehiculo is None and math.hypot(b.pos[0] - v.pos[0], b.pos[1] - v.pos[1]) < 150]
+		if not a_pie:
+			self.evento("aviso", para=s.id, texto="nadie_para_conducir")
+			return
+		if s.asiento == 0:
+			libre = next((i for i, a in enumerate(v.asientos) if i > 0 and a.ocupante is None), None)
+			if libre is None:
+				self.evento("aviso", para=s.id, texto="sin_sitio_conductor")
+				return
+			self._cambiar_asiento(s, libre)
+		b = min(a_pie, key=lambda o: math.hypot(o.pos[0] - v.pos[0], o.pos[1] - v.pos[1]))
+		mandar(b)
 
 	def chat(self, s: Soldado, texto: str, equipo: bool = False) -> None:
 		texto = str(texto)[:200].strip()
@@ -897,6 +1008,8 @@ class Simulacion:
 				v.asientos[i].ocupante = s.id
 				s.asiento = i
 				self.evento("asiento", quien=s.id, para=s.id, vehiculo=v.id, asiento=i, pos=list(v.pos))
+				if not s.es_bot and i != 0 and v.asientos[0].ocupante is None and v.categoria != "fijo":
+					self.evento("aviso", para=s.id, texto="nadie_conduce")    # 1.4.10: cómo hacer que conduzca un soldado
 				return
 		self.evento("aviso", para=s.id, texto="sin_asiento")
 

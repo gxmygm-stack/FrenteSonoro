@@ -90,5 +90,21 @@
    "intervalo_s": 0.4,
    "ruido": 25
   }
+ },
+ "pistas": {
+  "_info": "1.4.10: inutilizar las pistas de aterrizaje bombardeándolas (lo lee juego/simulacion/pistas.py). Cada impacto de bomba, artillería, carga o cañón naval sobre la pista abre cráteres; con «crateres_para_cerrar» la pista se cierra: los aviones de ese bando no despegan de ella ni reaparecen en ella hasta que sus zapadores tapan los cráteres (uno cada «reparacion_s» segundos). Las de gran radio («radio_grande») abren dos cráteres.",
+  "radio_minimo": 6.0,
+  "radio_grande": 14.0,
+  "ancho": 22.0,
+  "crateres_para_cerrar": 2,
+  "max_crateres": 6,
+  "reparacion_s": 75.0,
+  "velocidad_rodaje_max": 11.0,
+  "armas": [
+   "bomba",
+   "artilleria",
+   "explosivo",
+   "canon_naval"
+  ]
  }
 }

@@ -68,7 +68,8 @@
    "helicoptero": null,
    "helicoptero_ataque": null,
    "reactor": null
-  }
+  },
+  "nombres_bot": ["Santos", "Reyes", "Cruz", "Bautista", "Ocampo", "Garcia", "Mendoza", "Torres", "Tomas", "Andrada", "Castillo", "Flores", "Villanueva", "Ramos", "Castro", "Rivera", "Aquino", "Navarro", "Salazar", "Mercado", "Dizon", "Manalo", "Gonzales", "Lopez", "Del Rosario", "Soriano", "Pascual", "Domingo", "Aguilar", "Fernandez", "Agustin", "Valdez", "Macaraeg", "Tolentino", "Smith", "Miller", "Davis", "Wilson"]
  },
  "guerrilla_filipina": {
   "nombre": "Guerrilla filipina",
@@ -145,6 +146,7 @@
    "helicoptero": null,
    "helicoptero_ataque": null,
    "reactor": null
-  }
+  },
+  "nombres_bot": ["Santos", "Reyes", "Cruz", "Bautista", "Ocampo", "Garcia", "Mendoza", "Torres", "Tomas", "Andrada", "Castillo", "Flores", "Villanueva", "Ramos", "Castro", "Rivera", "Aquino", "Navarro", "Salazar", "Mercado", "Dizon", "Manalo", "Gonzales", "Lopez", "Del Rosario", "Soriano", "Pascual", "Domingo", "Aguilar", "Fernandez", "Agustin", "Valdez", "Macaraeg", "Tolentino", "Smith", "Miller", "Davis", "Wilson"]
  }
 }

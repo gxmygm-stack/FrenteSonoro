@@ -17,7 +17,7 @@ import random
 from ..mundo import geometria as geo  # noqa: F401
 from ..nucleo import registro
 from ..nucleo.i18n import tr
-from ..simulacion import balistica, clima, datos
+from ..simulacion import armas_sim, balistica, clima, datos, pistas
 from ..simulacion.entidades import Entrada, Soldado, distancia
 from ..simulacion.vehiculos_fisica import APLASTA_ORUGA, LIMITES_ELEVACION
 from . import tactica
@@ -168,8 +168,10 @@ class Comandante:
 			escuadra = 1 + i // 4 if equipo != "" else 0
 			nac = aliadas.get(escuadra, "") if not (con_jugador is not None and i < peloton) else ""
 			ficha_nac = datos.nacion(nac) if nac else {}
+			# 1.4.10 (foro, miguelo): los apellidos del ejército de su bando, no siempre españoles.
+			ficha_bando = ficha_nac or (datos.nacion(self.sim.nacion(equipo)) if equipo and self.sim.nacion(equipo) else {})
 			rangos = ficha_nac.get("rangos_bot") or RANGOS
-			nombres = ficha_nac.get("nombres_bot") or NOMBRES
+			nombres = ficha_bando.get("nombres_bot") or NOMBRES
 			nombre = None
 			for _ in range(50):
 				n = f"{tr(self.rng.choice(rangos))} {self.rng.choice(nombres)}"
@@ -357,6 +359,10 @@ class Comandante:
 			self._decidir_en_vehiculo(s, c, v)
 			return
 		self._moral(s, c)
+		# 1.4.10: «Subid», «Conduce tú», «Reagrupaos» y «Seguidme» mandan más que el repliegue por moral: el sitio más
+		# seguro es junto al jefe (en el foro, unos venían y otros se quedaban quietos).
+		if self._ordenes_de_jefe(s, c):
+			return
 		if sim.t < c.retirada_hasta:
 			self.doctrina.en_retirada(s, c)
 			return                                   # replegándose: no cambia de idea
@@ -376,15 +382,11 @@ class Comandante:
 			if o["tipo"] in ("seguidme", "cubridme"):
 				jefe = sim.soldados.get(o["de"])
 				if jefe and jefe.vivo:
-					jv = sim.vehiculos.get(jefe.vehiculo) if jefe.vehiculo is not None else None
-					if jv is not None and jv.libre() is not None and distancia(jv.pos, s.pos) < 25:
-						self._fijar(c, ("vehiculo", jv.id), (jv.pos[0], jv.pos[1]))
+					hueco = self._hueco_formacion(s, jefe)
+					if c.tarea == ("seguir", jefe.id) and c.destino is not None and math.hypot(hueco[0] - c.destino[0], hueco[1] - c.destino[1]) < 12:
+						c.destino = hueco                # el hueco se mueve con el jefe: sin recalcular la ruta
 					else:
-						hueco = self._hueco_formacion(s, jefe)
-						if c.tarea == ("seguir", jefe.id) and c.destino is not None and math.hypot(hueco[0] - c.destino[0], hueco[1] - c.destino[1]) < 12:
-							c.destino = hueco                # el hueco se mueve con el jefe: sin recalcular la ruta
-						else:
-							self._fijar(c, ("seguir", jefe.id), hueco)
+						self._fijar(c, ("seguir", jefe.id), hueco)
 					return
 
 			elif o["tipo"] == "defender":
@@ -393,11 +395,6 @@ class Comandante:
 				j = 0.0 if o.get("exacto") else 6.0           # exacto: ir justo al punto (una escalera, una puerta)
 				self._fijar(c, ("defender", tuple(o["pos"][:2])), (o["pos"][0] + self.rng.uniform(-j, j), o["pos"][1] + self.rng.uniform(-j, j)))
 				return
-			elif o["tipo"] in ("reagrupar",):
-				jefe = sim.soldados.get(o["de"])
-				if jefe and jefe.vivo:
-					self._fijar(c, ("seguir", jefe.id), (jefe.pos[0] + self.rng.uniform(-3, 3), jefe.pos[1] + self.rng.uniform(-3, 3)))
-					return
 			elif o["tipo"] == "flanquear" and o.get("dato", "").isdigit() and sim.banderas:
 				# Rodear: llegar a la bandera por un costado, a 60 metros de la línea recta.
 				b = sim.banderas[int(o["dato"]) % len(sim.banderas)]
@@ -419,13 +416,6 @@ class Comandante:
 				i = int(o["dato"]) % len(sim.banderas)
 				self._fijar(c, ("bandera", i), tuple(sim.banderas[i]["pos"]))
 				return
-			elif o["tipo"] == "subid":
-				jefe = sim.soldados.get(o["de"])
-				if jefe and jefe.vehiculo is not None:
-					jv = sim.vehiculos.get(jefe.vehiculo)
-					if jv and jv.libre() is not None:
-						self._fijar(c, ("vehiculo", jv.id), (jv.pos[0], jv.pos[1]))
-						return
 		# Doctrina de su ejército: francotirador apostado, zapador, segunda línea, trampas (doctrina.py).
 		if self.doctrina.decidir(s, c):
 			return
@@ -506,6 +496,163 @@ class Comandante:
 					destino = (T * self.rng.uniform(0.35, 0.65), T * self.rng.uniform(0.35, 0.65))
 				self._fijar(c, ("patrulla", 0), destino)
 
+	# ------------------------------------------------------------------ órdenes que dependen del jefe (1.4.10)
+	ORDENES_JEFE = ("subid", "conducir", "reagrupar", "seguidme", "cubridme")
+
+	def _orden_vigente(self, s: Soldado) -> dict | None:
+		"""La orden de la persona que sigue en pie: «Subid» y «Conduce tú» duran mientras el jefe siga en el vehículo;
+		las demás, tres minutos (o siempre, si son permanentes)."""
+		o = s.orden
+		if not o:
+			return None
+		if o.get("permanente") or self.sim.t - o.get("t", 0) < 180:
+			return o
+		jefe = self.sim.soldados.get(o.get("de"))
+		if o.get("tipo") in ("subid", "conducir") and jefe is not None and jefe.vivo and jefe.vehiculo is not None:
+			return o                                  # mientras el jefe siga en un vehículo
+		return None
+
+	@staticmethod
+	def _asiento_para(v, conducir: bool) -> int | None:
+		"""El asiento que toca: el del conductor si se le manda conducir; si no, uno de pasajero (nunca el volante:
+		así nadie se pone a conducir por su cuenta el vehículo de la persona)."""
+		if not v.asientos:
+			return None
+		if conducir:
+			return 0 if v.asientos[0].ocupante is None else None
+		for i, a in enumerate(v.asientos):
+			if i > 0 and a.ocupante is None:
+				return i
+		return None
+
+	def _puede_subir(self, c: Cerebro, v) -> bool:
+		"""Sin idas y venidas: el que acaba de bajarse de un vehículo no vuelve a subir a él en unos segundos."""
+		return not (getattr(c, "no_subir_veh", None) == v.id and self.sim.t < getattr(c, "no_subir_hasta", 0.0))
+
+	def _ir_al_vehiculo(self, s: Soldado, c: Cerebro, v, conducir: bool) -> bool:
+		"""Andar hasta el vehículo del jefe y subir justo a él (no al más cercano, que puede ser otro atravesado)."""
+		sim = self.sim
+		if v is None or v.destruido or not self._puede_subir(c, v):
+			return False
+		if v.categoria == "aire" and not v.en_suelo:
+			return False
+		asiento = self._asiento_para(v, conducir)
+		if asiento is None:
+			return False
+		d = distancia(v.pos, s.pos) if v.categoria != "agua" else math.hypot(v.pos[0] - s.pos[0], v.pos[1] - s.pos[1])
+		if d > 250:
+			return False
+		if d < sim.alcance_usar(s, v) - 0.2:
+			c.subir_a = (v.id, asiento)
+			return True
+		self._fijar(c, ("al_vehiculo", v.id), (v.pos[0], v.pos[1]))
+		return True
+
+	def _ordenes_de_jefe(self, s: Soldado, c: Cerebro) -> bool:
+		"""A pie: las órdenes que se cumplen junto al jefe. Devuelve True si se encarga."""
+		sim = self.sim
+		o = self._orden_vigente(s)
+		if o is None or o.get("tipo") not in self.ORDENES_JEFE:
+			return False
+		jefe = sim.soldados.get(o.get("de"))
+		if jefe is None or not jefe.vivo:
+			return False
+		tipo = o["tipo"]
+		jv = sim.vehiculos.get(jefe.vehiculo) if jefe.vehiculo is not None else None
+		if jv is not None:
+			if tipo == "conducir" and o.get("conductor") == s.id:
+				if self._ir_al_vehiculo(s, c, jv, True):
+					return True
+			elif tipo in ("subid", "conducir", "seguidme"):
+				if self._ir_al_vehiculo(s, c, jv, False):
+					return True
+				if tipo != "seguidme":
+					return False                          # no cabe o está lejos: a lo suyo
+		if jv is None and tipo in ("subid", "conducir"):
+			# El jefe va a pie: se le sigue como con «Seguidme».
+			tipo = "seguidme"
+		if tipo == "reagrupar":
+			if c.tarea != ("seguir", jefe.id) or c.destino is None or math.hypot(jefe.pos[0] - c.destino[0], jefe.pos[1] - c.destino[1]) > 8:
+				self._fijar(c, ("seguir", jefe.id), (jefe.pos[0] + self.rng.uniform(-3, 3), jefe.pos[1] + self.rng.uniform(-3, 3)))
+			return True
+		if tipo == "seguidme" and jv is None:
+			return False                                  # lo hace la rama de siempre (la cuña detrás del jefe)
+		return False
+
+	def _a_bordo_y_jefe(self, s: Soldado, c: Cerebro, v) -> bool:
+		"""En un vehículo: obedecer al jefe. Devuelve True si se encarga."""
+		sim = self.sim
+		o = self._orden_vigente(s)
+		jefe = sim.soldados.get(o.get("de")) if o else None
+		if o is None or jefe is None or not jefe.vivo or o.get("tipo") not in self.ORDENES_JEFE:
+			c.con_jefe_en = None
+			return False
+		tipo = o["tipo"]
+		if jefe.vehiculo == v.id:
+			c.con_jefe_en = v.id
+			if v.vida < v.vida_max * 0.15 and v.categoria in ("tierra", "agua"):
+				c.pendiente_usar = True                   # se quema: abajo todos
+				return True
+			if s.asiento == 0 and v.categoria != "fijo":
+				self._llevar_al_jefe(s, c, v, o)
+			else:
+				c.llegado = False                         # pasajero: quieto en su asiento mientras vaya el jefe
+			return True
+		if getattr(c, "con_jefe_en", None) == v.id and jefe.vehiculo is None:
+			# El jefe se ha bajado: abajo también (si se puede) y a seguirle a pie.
+			c.con_jefe_en = None
+			if v.categoria != "aire" or v.en_suelo:
+				c.pendiente_usar = True
+			s.orden = dict(o, tipo="seguidme", t=sim.t)
+			return True
+		if tipo == "cubridme":
+			return False
+		# En otro vehículo: el conductor lo lleva hasta el jefe; los pasajeros se bajan cuando para.
+		if v.categoria == "aire" and not v.en_suelo:
+			return False
+		if v.categoria == "fijo":
+			c.pendiente_usar = True
+			return True
+		destino = jefe.pos
+		d = math.hypot(destino[0] - v.pos[0], destino[1] - v.pos[1])
+		if s.asiento == 0:
+			if d > 25 and v.categoria in ("tierra", "agua"):
+				self._fijar(c, ("al_jefe", jefe.id), (destino[0], destino[1]))
+				c.llegado = False
+				c.t_parado = 0.0
+				if self._atascado(c, v):
+					c.pendiente_usar = True
+				return True
+			c.llegado = True
+			if abs(v.velocidad) < 0.5:
+				c.pendiente_usar = True
+			return True
+		conductor = sim.soldados.get(v.asientos[0].ocupante) if v.asientos and v.asientos[0].ocupante is not None else None
+		if conductor is None or abs(v.velocidad) < 0.5 and (d < 40 or not conductor.es_bot):
+			c.pendiente_usar = True
+		return True
+
+	def _llevar_al_jefe(self, s: Soldado, c: Cerebro, v, o: dict) -> None:
+		"""Conductor o piloto con el jefe a bordo: va adonde mandó la persona; al llegar para y espera (no se baja)."""
+		sim = self.sim
+		dest = o.get("destino") if o.get("tipo") == "conducir" else None
+		if dest == "alto":
+			c.llegado = True
+			c.destino = (v.pos[0], v.pos[1])
+			return
+		if not isinstance(dest, (list, tuple)):
+			obj = self._bandera_deseada(s)
+			b = sim.banderas[obj] if obj is not None else self._blanco_sin_banderas(s)
+			dest = (b["pos"][0], b["pos"][1]) if b is not None else (v.pos[0], v.pos[1])
+		if v.categoria == "aire":
+			c.destino = (dest[0], dest[1])
+			c.heli_volver = False
+			c.heli_ir = True
+			return
+		self._fijar(c, ("llevar", o.get("de")), (dest[0], dest[1]))
+		c.llegado = math.hypot(dest[0] - v.pos[0], dest[1] - v.pos[1]) < 25
+		c.t_parado = 0.0
+
 	def _hueco_formacion(self, s: Soldado, jefe: Soldado):
 		"""El sitio de este soldado en la cuña detrás del jefe: cada uno siempre el mismo hueco, sin cortarle la línea de
 		tiro (nadie delante en un cono de 20 grados). Más abierta en combate, más cerrada dentro de un edificio."""
@@ -566,6 +713,11 @@ class Comandante:
 				continue
 			if v.equipo and v.equipo != s.equipo:
 				continue
+			c = self.cerebros.get(s.id)
+			if c is not None and not self._puede_subir(c, v):
+				continue
+			if v.categoria == "aire" and v.en_suelo and v.datos.get("locomocion") != "helicoptero" and pistas.cerrada_en(sim, v.pos):
+				continue                                    # 1.4.10: la pista está llena de cráteres, no se despega
 			d = distancia(v.pos, s.pos) if v.categoria != "agua" else math.hypot(v.pos[0] - s.pos[0], v.pos[1] - s.pos[1])
 			cat = v.categoria
 			radio = 45.0
@@ -727,6 +879,12 @@ class Comandante:
 		e = Entrada()
 		if s.cayendo:
 			return e
+		if getattr(c, "subir_a", None):
+			vid, asiento = c.subir_a
+			c.subir_a = None
+			c.tarea = None
+			e.acciones.append(f"subir_a:{vid}:{asiento}")    # a ese vehículo y ese asiento, no al más cercano (1.4.10)
+			return e
 		if getattr(c, "pendiente_usar", False):
 			c.pendiente_usar = False
 			e.acciones.append("usar")
@@ -757,7 +915,9 @@ class Comandante:
 				elif s.postura != "pie" and self.rng.random() < 0.3:
 					e.acciones.append("agachar" if s.postura == "agachado" else "tumbar")
 			e.lateral = c.lado * 0.8
-			if quiero_rumbo is not None and d_obj > 60:
+			o_jefe = self._orden_vigente(s)
+			con_jefe = o_jefe is not None and o_jefe.get("tipo") in ("subid", "conducir", "reagrupar", "seguidme")
+			if quiero_rumbo is not None and (d_obj > 60 or con_jefe):     # con una orden de ir al jefe, se mueve disparando
 				rel = geo.dif_angulo(s.rumbo, quiero_rumbo)
 				e.adelante = math.cos(math.radians(rel)) * 0.8
 				e.lateral += math.sin(math.radians(rel)) * 0.8
@@ -768,7 +928,13 @@ class Comandante:
 				if self.rng.random() < float(p.get("granadas", 0.45)) * (0.6 if oculto else 0.25):
 					e.acciones.append("granada:%.1f:%.1f:%.1f" % (objetivo_pos[0], objetivo_pos[1], sim.mapa.altura(objetivo_pos[0], objetivo_pos[1])))  # hacia él (mejor contra quien se esconde)
 			if d_obj < 2.3 and objetivo_veh is None:
-				e.acciones.append("cuchillo")              # cuerpo a cuerpo: el cuchillo es más rápido que apuntar
+				# Cuerpo a cuerpo: el cuchillo es más rápido que apuntar; con el arma vacía o recargando, a veces la culata (1.4.10).
+				r = s.ranura
+				sin_balas = r is None or r.cargador <= 0
+				if d_obj < 1.8 and (sin_balas or self.rng.random() < 0.3) and armas_sim.arma_larga(s):
+					e.acciones.append("culata")
+				else:
+					e.acciones.append("cuchillo")
 			if sim.t < c.banzai_hasta or sim.t < c.retirada_hasta:
 				# Carga o repliegue: corriendo, sin buscar cobertura.
 				if quiero_rumbo is not None:
@@ -1014,9 +1180,18 @@ class Comandante:
 			blanco = sim.soldados.get(c.enemigo) if isinstance(c.enemigo, int) else None
 			vb = (blanco.vel_xy[0], blanco.vel_xy[1], 0.0) if blanco is not None and blanco.vehiculo is None and blanco.moviendose else (0.0, 0.0, 0.0)
 		try:
-			return list(balistica.punto_de_mira(d, o, objetivo, vb, clima.vector_viento(sim), vt)[0])
+			mira = list(balistica.punto_de_mira(d, o, objetivo, vb, clima.vector_viento(sim), vt)[0])
 		except (ValueError, ZeroDivisionError, OverflowError):
 			return objetivo
+		# 1.4.10: con un blanco fuera del alcance de la bala (una pistola contra algo muy alto o muy lejos) el cálculo no
+		# converge y daba puntos a 10^160 metros, que desbordaban las cuentas del bot (robot, misión 12 de Vietnam).
+		try:
+			lejos = math.dist(mira, objetivo) > 25.0 + 0.6 * math.dist(o, objetivo)
+		except (OverflowError, ValueError):
+			lejos = True
+		if lejos or not all(math.isfinite(x) for x in mira):
+			return objetivo
+		return mira
 
 	def _apuntar(self, s: Soldado, c: Cerebro, e: Entrada, pos, veh, dt: float, origen=None, rumbo_actual=None, cabeceo_actual=None,
 				 velocidad_bala: float = 0.0, gravedad: float = 0.0) -> None:
@@ -1166,9 +1341,13 @@ class Comandante:
 	# ------------------------------------------------------------------ vehículos
 	def _decidir_en_vehiculo(self, s: Soldado, c: Cerebro, v) -> None:
 		sim = self.sim
+		if self._a_bordo_y_jefe(s, c, v):
+			return
 		if s.asiento != 0:
 			conductor = sim.soldados.get(v.asientos[0].ocupante) if v.asientos and v.asientos[0].ocupante is not None else None
-			if conductor is None and v.categoria in ("tierra", "agua") and v.asientos and not v.varado and not getattr(c, "llegado", False):
+			persona_a_bordo = any(sim.soldados.get(a.ocupante) is not None and not sim.soldados[a.ocupante].es_bot for a in v.asientos if a.ocupante is not None)
+			if conductor is None and v.categoria in ("tierra", "agua") and v.asientos and not v.varado and not getattr(c, "llegado", False) \
+					and not persona_a_bordo:                 # con una persona a bordo, al volante solo si ella lo manda (1.4.10)
 				c.cambiar_a_conductor = True             # nadie conduce: pasarse al asiento del conductor
 				return
 			# Pasajero: bajar cuando el vehículo está parado cerca del destino o si no hay conductor.
@@ -1316,6 +1495,8 @@ class Comandante:
 			e.acciones.append("usar")
 			c.tarea = None
 			c.llegado = False
+			c.no_subir_veh = v.id                       # sin subir y bajar en bucle (1.4.10)
+			c.no_subir_hasta = sim.t + 10.0
 			return e
 		if getattr(c, "cambiar_a_conductor", False):
 			c.cambiar_a_conductor = False

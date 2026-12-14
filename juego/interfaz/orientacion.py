@@ -401,6 +401,9 @@ class Orientacion:
 			x, y, t_caida = caida
 			if math.hypot(x - p[0], y - p[1]) < 25 and t_caida < 5.0:
 				self.avisados_cae.add(pr["id"])
+				if j.t - getattr(self, "_t_cuerpo_tierra", -99.0) < 3.0:
+					continue                              # una salva entera: un solo aviso (1.4.10, antes uno por proyectil)
+				self._t_cuerpo_tierra = j.t
 				# Un compañero cercano lo grita con su voz grabada; si no hay nadie cerca, lo dice la voz del juego.
 				mi = yo.get("equipo")
 				cerca = [s for s in j.estado.get("soldados", []) if s.get("equipo") == mi and s.get("vivo") and math.dist(s["pos"][:2], p[:2]) < 40]

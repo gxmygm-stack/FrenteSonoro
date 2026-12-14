@@ -81,7 +81,8 @@
    "helicoptero": null,
    "helicoptero_ataque": null,
    "reactor": null
-  }
+  },
+  "nombres_bot": ["Smith", "Jones", "Williams", "Taylor", "Brown", "Davies", "Evans", "Wilson", "Thomas", "Johnson", "Roberts", "Robinson", "Thompson", "Wright", "Walker", "White", "Edwards", "Hughes", "Green", "Hall", "Wood", "Harris", "Lewis", "Jackson", "Clarke", "Turner", "Hill", "Cooper", "Morris", "Ward", "Moore", "King", "Watson", "Baker", "Harrison", "Morgan", "MacDonald", "Campbell", "Stewart", "Murray", "Kelly", "Price"]
  },
  "resistencia_noruega": {
   "nombre": "Resistencia noruega",
@@ -153,7 +154,8 @@
    "helicoptero": null,
    "helicoptero_ataque": null,
    "reactor": null
-  }
+  },
+  "nombres_bot": ["Hansen", "Johansen", "Olsen", "Larsen", "Andersen", "Pedersen", "Nilsen", "Kristiansen", "Jensen", "Karlsen", "Johnsen", "Pettersen", "Eriksen", "Berg", "Haugen", "Hagen", "Johannessen", "Andreassen", "Jacobsen", "Dahl", "Jorgensen", "Halvorsen", "Henriksen", "Lund", "Sorensen", "Moen", "Gundersen", "Iversen", "Strand", "Solberg", "Svendsen", "Eide", "Knutsen", "Martinsen", "Paulsen", "Bakken", "Mathisen", "Lie", "Amundsen"]
  },
  "guarnicion_alemana": {
   "nombre": "Guarnición alemana",
@@ -228,6 +230,7 @@
    "helicoptero": null,
    "helicoptero_ataque": null,
    "reactor": null
-  }
+  },
+  "nombres_bot": ["Müller", "Schmidt", "Schneider", "Fischer", "Weber", "Meyer", "Wagner", "Becker", "Schulz", "Hoffmann", "Schäfer", "Koch", "Bauer", "Richter", "Klein", "Wolf", "Schröder", "Neumann", "Schwarz", "Zimmermann", "Braun", "Krüger", "Hartmann", "Lange", "Schmitt", "Werner", "Krause", "Meier", "Lehmann", "Schmid", "Schulze", "Maier", "Köhler", "Herrmann", "König", "Walter", "Mayer", "Huber", "Kaiser", "Fuchs", "Peters", "Lang"]
  }
 }

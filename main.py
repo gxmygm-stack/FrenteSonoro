@@ -85,6 +85,7 @@ def main() -> int:
 		return 1
 	log.info("Procesador: %s", procesador.resumen())
 	if getattr(sys, "frozen", False):                   # desde el código fuente no se borra ni se coloca nada
+		_esperar_al_anterior(log)                          # 1.4.10: reiniciado tras completar la actualización
 		try:
 			from juego.nucleo import retirados          # 1.4.9: tomas que una versión quitó y la actualización no borra
 			retirados.limpiar()
@@ -145,9 +146,9 @@ def main() -> int:
 			if not faltan:
 				app.cfg.poner("general.recursos_comprobados", VERSION)
 			else:
+				# 1.4.10: se descarga solo, en cuanto se vuelve al menú principal (MenuPrincipal.actualizar), sin pedirlo.
 				app.recursos_faltan = faltan
-				app.voz.decir(tr("La actualización automática no copió {n} archivos de esta versión: campañas, mods, música o voces. "
-								 "En el menú principal, «Completar la actualización» los descarga.").format(n=len(faltan)), False, 2, 30)
+				app.recursos_auto = True
 		except Exception:
 			log.warning("No se pudieron comprobar los recursos", exc_info=True)
 
@@ -159,6 +160,25 @@ def main() -> int:
 			log.warning("No se pudo buscar actualizaciones", exc_info=True)
 	app.bucle()
 	return 0
+
+
+def _esperar_al_anterior(log) -> None:
+	"""«--tras-completar=PID»: el juego se ha reiniciado solo tras completar la actualización. Espera (como mucho 20
+	segundos) a que se cierre el anterior, para poder colocar los archivos que este tenía abiertos."""
+	for a in sys.argv[1:]:
+		if a.startswith("--tras-completar="):
+			try:
+				import ctypes
+				pid = int(a.split("=", 1)[1])
+				k = ctypes.windll.kernel32
+				h = k.OpenProcess(0x00100000, False, pid)            # SYNCHRONIZE
+				if h:
+					t0 = time.monotonic()
+					k.WaitForSingleObject(h, 20000)
+					k.CloseHandle(h)
+					log.info("Reiniciado tras completar la actualización: el juego anterior tardó %.1f s en cerrarse", time.monotonic() - t0)
+			except Exception:
+				log.warning("No se pudo esperar al juego anterior", exc_info=True)
 
 
 if __name__ == "__main__":

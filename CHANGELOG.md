@@ -2,6 +2,39 @@
 
 Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue la idea de «Keep a Changelog» y las versiones siguen el versionado semántico. Las novedades para jugadores, en lenguaje sencillo, están en data/docs/novedades.html.
 
+## 1.4.10, 2026-12-14
+
+### Tu escuadra y los vehículos (foro: tyrion-lannister, Def-Leppard y miguelo)
+
+- «Subid a mi vehículo» no funcionaba: el bot iba hasta el vehículo, pero la rama de la orden fijaba la tarea y salía de la decisión antes de llegar a la parte que pone «usar», así que se quedaba al lado sin subir. Y «usar» sube al vehículo más cercano, que podía ser otro atravesado (tyrion-lannister). Ahora el bot sube a ESE vehículo y a ese asiento con la acción nueva «subir_a» (juego/ia/bots.py, juego/simulacion/simulacion.py), solo a asientos de pasajero o de artillero.
+- El soldado que subía y bajaba sin parar (miguelo): cuando la persona se pasaba al asiento de pasajero, un bot se ponía al volante, llegaba a la bandera, se bajaba y la orden «Subid» lo volvía a subir. Ahora, con la persona a bordo, los bots no se bajan ni cogen el volante por su cuenta; si la persona se baja, se bajan con ella y la siguen («Seguidme»); y quien se baja de un vehículo no vuelve a subir a él en 10 segundos.
+- Orden nueva «Conduce tú» (orden_conducir, con voz grabada en los tres juegos de voces de cada bando y el mando): un soldado de la escuadra coge el volante o los mandos y lleva a la persona al objetivo, al destino de su baliza («p<x>,<y>»), a una bandera («b<i>»), «alto» o «yo» para volver a conducir; la persona pasa a otro asiento y, si ya va un compañero a bordo, se cambian. Con la persona a bordo, el conductor no se baja al llegar: para y espera. Funciona también con aviones y helicópteros (en vuelo, solo con un compañero a bordo).
+- «Reagrupaos», «Seguidme», «Subid» y «Conduce tú» se cumplen antes que el repliegue por moral, el bot se mueve aunque tenga al enemigo a menos de 60 metros (antes se quedaba quieto disparando) y los que van en otro vehículo lo llevan hasta el jefe o se bajan. Las órdenes siguen siendo para la escuadra de la persona.
+- Sensor de proximidad al conducir: avisa también de los vehículos atravesados (antes solo paredes y obstáculos) y dice cuál la primera vez. Acción nueva «camino» (<kbd>Alt</kbd> + <kbd>Q</kbd> en un vehículo): el suelo, lo que corta el paso y a qué distancia, los vehículos de delante, los lados libres para girar y el camino más cercano (juego/interfaz/ayudas.py).
+
+### Combate
+
+- Culatazo (miguelo), acción «culata», <kbd>Alt</kbd> + <kbd>F</kbd>: con un arma larga, a 1,9 metros; de frente 40 de daño, tumba y aturde 1,6 segundos (no dispara); por la espalda o sin ser visto, 90. Datos en data/datos/armas.json («culata»). Los bots lo usan en el cuerpo a cuerpo, sobre todo sin balas. Sonidos nuevos culata_golpe y culata_aire: sintéticos en data/sonidos/serie y grabaciones reales CC0 de Freesound en el pack real (créditos en su CREDITOS.md).
+- Pistas que se inutilizan (tyrion-lannister y Def-Leppard), juego/simulacion/pistas.py: bombas, artillería, cargas y cañones navales sobre una pista de tierra abren cráteres (dos las de gran radio); con dos, la pista se cierra: los aviones de ese bando no pasan de la velocidad de rodaje en ella, los destruidos no reaparecen en ella y los bots no los cogen. Un cráter se tapa cada 75 segundos. Eventos pista_cerrada y pista_abierta, anunciados a los dos bandos. Ajustes en data/datos/logistica.json, sección «pistas».
+
+### La actualización, completa y limpia, desde cualquier versión
+
+- La lista de la versión (data/datos/recursos.json) cubre ahora todos los archivos del juego, no solo seis carpetas: los sueltos de la carpeta del juego, lib, lib_antiguo, share y las doce carpetas de recursos de data, con las rutas desde la carpeta del juego y nunca nada del jugador (recursos.en_alcance). La de la 1.4.9 se sigue entendiendo.
+- La primera vez que se abre la versión nueva, si falta algo o no es de esta versión, se descarga solo en cuanto está delante el menú principal (antes había que elegir «Completar la actualización»), y al acabar el juego se reinicia solo («--tras-completar=PID»: el nuevo espera a que se cierre el anterior para colocar lo que este tenía abierto). Lo ya descargado que espera a colocarse no se vuelve a pedir. Escape lo deja para más tarde: se reintenta en cada arranque hasta que no falte nada.
+- La descarga a trozos y la del paquete entero sirven ya para cualquier archivo de la lista, también del programa (juego/servicios/descarga_parcial.py, recursos.py).
+- Retirados: herramientas/retirados.py mira todos los archivos de todos los ZIP publicados (de la 1.1.0 a la 1.4.9), también fuera de data; lo de fuera va con el prefijo «raiz:» y el juego lo borra igual (juego/nucleo/retirados.py). Hoy no sobra nada fuera de data; los 219 de data siguen en la lista.
+- herramientas/compilar.py comprueba al final que la compilación es exactamente la de su lista (ni un archivo cambiado, ni de más ni de menos en lo que cubre) antes de hacer el ZIP.
+
+### Más correcciones
+
+- Los soldados se apellidan como su ejército (miguelo): «Soldado Smith» con Estados Unidos, «Sargento Müller» con Alemania, «Cabo Sato» con Japón. Hasta ahora solo los polacos y los chinos tenían apellidos propios y los demás eran siempre españoles. Lo pone herramientas/datos_apellidos.py en data/datos/naciones.json y en los ejércitos de los mods (los del archipiélago de ceniza, un mundo inventado, siguen igual); los rangos siguen en el idioma del juego. datos_segunda_guerra.py reescribe naciones.json: después hay que ejecutar datos_polonia.py, datos_china.py y esta.
+- La mira balística de los bots (1.4.8) no convergía con un blanco fuera del alcance de su bala y daba puntos a 10^160 metros, que desbordaban sus cuentas: el bot dejaba de actuar (robot, misión 12 de la campaña de Vietnam de Estados Unidos). Ahora, si el punto calculado no es razonable, apunta al blanco.
+- «¡Cuerpo a tierra!» se decía una vez por cada proyectil de una salva; ahora una sola vez.
+
+### Pruebas
+
+- pruebas/test_1410_ordenes_vehiculo.py, test_1410_culata_pistas_camino.py y test_1410_actualizacion_total.py.
+
 ## 1.4.9, 2026-12-14
 
 ### La guerra en China, completa (incidencia 10, de gxmygm-stack)

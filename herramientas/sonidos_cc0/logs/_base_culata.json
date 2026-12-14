@@ -1,0 +1,80 @@
+[
+ {
+  "name": "culata_golpe",
+  "sid": "276600",
+  "start": 0.15,
+  "dur": 0.33378684807256237,
+  "ch": 1,
+  "loop": false,
+  "lufs_in": -19.72880874785934,
+  "gain": 0.7288087478593391,
+  "peak": -5.335686683654785,
+  "srcch": 1,
+  "trimmed": true
+ },
+ {
+  "name": "culata_golpe__2",
+  "sid": "344402",
+  "start": 0.22,
+  "dur": 0.4344671201814059,
+  "ch": 1,
+  "loop": false,
+  "lufs_in": -31.747982233241025,
+  "gain": 10.257528698520904,
+  "peak": -1.5,
+  "srcch": 2,
+  "trimmed": true
+ },
+ {
+  "name": "culata_golpe__3",
+  "sid": "517744",
+  "start": 0.38,
+  "dur": 0.37351473922902495,
+  "ch": 1,
+  "loop": false,
+  "lufs_in": -20.394314449748002,
+  "gain": -1.2495284182897801,
+  "peak": -1.5,
+  "srcch": 2,
+  "trimmed": true
+ },
+ {
+  "name": "culata_aire",
+  "sid": "352719",
+  "start": 0.0,
+  "dur": 0.5462131519274377,
+  "ch": 1,
+  "loop": false,
+  "lufs_in": -28.39905743762692,
+  "gain": 5.003281968631777,
+  "peak": -1.5,
+  "srcch": 2,
+  "trimmed": false
+ },
+ {
+  "name": "culata_aire__2",
+  "sid": "719637",
+  "start": 0.0,
+  "dur": 0.45687074829931973,
+  "ch": 1,
+  "loop": false,
+  "lufs_in": -24.498903614272592,
+  "gain": 3.498903614272592,
+  "peak": -1.5531702041625977,
+  "srcch": 2,
+  "trimmed": false
+ },
+ {
+  "name": "culata_aire__3",
+  "sid": "719636",
+  "start": 0.0,
+  "dur": 0.5154648526077098,
+  "ch": 1,
+  "loop": false,
+  "lufs_in": -24.992432441833248,
+  "gain": 3.0398832087987833,
+  "peak": -1.5,
+  "srcch": 2,
+  "trimmed": false
+ }
+]

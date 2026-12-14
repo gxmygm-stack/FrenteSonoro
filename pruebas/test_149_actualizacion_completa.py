@@ -72,7 +72,7 @@ def _instalacion(tmp_path):
 	(instalada / "mods" / "m" / "datos" / "a.fsd").write_bytes(b"mod viejo")   # vieja, otro tamaño
 	(instalada / "mods" / "mio").mkdir()
 	(instalada / "mods" / "mio" / "x.fsd").write_bytes(b"del jugador")          # un mod del jugador
-	lista = recursos.generar(completa, "9.9.9")
+	lista = recursos.generar(completa.parent, "9.9.9")     # 1.4.10: rutas desde la carpeta del juego
 	cifrado.escribir_json(instalada / "datos" / recursos.LISTA, lista)
 	zipr = tmp_path / "FrenteSonoro-9.9.9.zip"
 	with zipfile.ZipFile(zipr, "w") as z:
@@ -86,10 +86,10 @@ def _instalacion(tmp_path):
 def test_detecta_lo_que_no_copio_la_actualizacion(tmp_path):
 	_completa, instalada, _zip = _instalacion(tmp_path)
 	faltan = recursos.que_falta(instalada, "9.9.9")
-	assert set(faltan) == {"campanas/nueva.fsd", "mods/m/datos/a.fsd", "musica/menu/tema.ogg"}
+	assert set(faltan) == {"data/campanas/nueva.fsd", "data/mods/m/datos/a.fsd", "data/musica/menu/tema.ogg"}
 	# el mismo tamaño no basta: un archivo cambiado que mide lo mismo también se detecta
 	(instalada / "voces" / "es" / "hola.ogg").write_bytes(b"VOZ")
-	assert "voces/es/hola.ogg" in recursos.que_falta(instalada, "9.9.9")
+	assert "data/voces/es/hola.ogg" in recursos.que_falta(instalada, "9.9.9")
 	(instalada / "voces" / "es" / "hola.ogg").write_bytes(b"voz")
 	assert recursos.que_falta(instalada, "9.9.8") == {}                   # la lista es de otra versión: no se mira
 

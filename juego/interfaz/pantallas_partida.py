@@ -470,8 +470,28 @@ def menu_ordenes(app, juego) -> None:
 		sub = Menu(app, tr("¿Qué bandera?"), [Opcion(b["nombre"], mandar(clave, str(i)), tr("Tu escuadra irá a por esta bandera.")) for i, b in enumerate(bs)])
 		app.poner(sub)
 
+	def conducir():
+		"""1.4.10 (foro): un soldado de la escuadra coge el volante o los mandos y te lleva adonde digas."""
+		if juego.mi_vehiculo() is None:
+			app.voz.decir(tr("Para mandar «Conduce tú» tienes que ir en un vehículo."), True)
+			return
+		sub = [Opcion(tr("Hacia el objetivo del equipo"), mandar("orden_conducir", ""), tr("Te lleva a la bandera que toca atacar o defender."))]
+		baliza = getattr(juego, "baliza", None)
+		if baliza is not None and getattr(baliza, "destino", None):
+			x, y = baliza.destino[0], baliza.destino[1]
+			sub.append(Opcion(tr("Al destino de mi baliza: {n}").format(n=baliza.nombre), mandar("orden_conducir", f"p{x:.1f},{y:.1f}"),
+							  tr("Te lleva al punto que marcaste con la baliza.")))
+		for i, b in enumerate(juego.estado.get("banderas", [])):
+			sub.append(Opcion(tr("A la bandera {n}").format(n=b["nombre"]), mandar("orden_conducir", f"b{i}"), tr("Te lleva a esta bandera.")))
+		sub.append(Opcion(tr("Para aquí y espera"), mandar("orden_conducir", "alto"), tr("El conductor para y espera contigo a bordo.")))
+		sub.append(Opcion(tr("Llevo yo el volante"), mandar("orden_conducir", "yo"), tr("Vuelves al asiento del conductor y el soldado pasa al tuyo.")))
+		app.poner(Menu(app, tr("Conduce tú: ¿adónde?"), sub, ayuda=tr("Un soldado de tu escuadra conduce o pilota tu vehículo. Si conducías tú, pasas a otro asiento.")))
+
 	ops = []
 	for k, t in ORDENES:
+		if k == "orden_conducir":
+			ops.append(Opcion(tr(t), conducir))
+			continue
 		ops.append(Opcion(tr(t), (lambda k=k: atacar_con(k)) if k in ("orden_atacar", "orden_flanquear") else mandar(k)))
 	m = Menu(app, tr("Órdenes a la escuadra"), ops, ayuda=tr("Los bots de tu escuadra cumplen estas órdenes."))
 	app.poner(m)

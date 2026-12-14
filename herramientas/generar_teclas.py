@@ -34,7 +34,7 @@ TECLAS_MODIFICADOR = {pygame.K_LCTRL, pygame.K_RCTRL, pygame.K_LSHIFT, pygame.K_
 GRUPOS = {
 	"pie": [("Moverse a pie", ["adelante", "atras", "izquierda", "derecha", "correr", "giro_45_izq", "giro_45_der", "giro_180", "mira_horizontal"]),
 			("Posturas, saltos, escaleras y paracaídas", ["saltar", "agachar", "tumbar", "subir", "bajar", "paracaidas"]),
-			("Equipo de clase, cuchillo y granadas", ["granada", "herramienta", "cuchillo"]),
+			("Equipo de clase, cuchillo, culatazo y granadas", ["granada", "herramienta", "cuchillo", "culata"]),
 			("Baliza de ruta a pie", ["encarar_tramo"]),
 			("Heridas", ["vendar"]),
 			("Orientación a pie", ["baston", "escuchar"]),
@@ -54,7 +54,7 @@ GRUPOS = {
 				("Mensajes y ayuda", ["ayuda", "acciones", "repetir", "callar", "historial_sonidos", "historial_ant", "historial_sig", "historial_primero", "historial_ultimo", "detalle"]),
 				("Música y volumen", ["musica", "musica_menos", "musica_mas", "volumen_menos", "volumen_mas"]),
 				("Partida", ["reaparecer", "pausa"])],
-	"vehiculo": [("Asientos", ["asiento_sig"])],
+	"vehiculo": [("Asientos", ["asiento_sig"]), ("Conducir", ["camino"])],
 	"avion": [("Asistente de vuelo", ["asistente_vuelo"])],
 }
 ORDEN_BOTONES = ["a", "b", "x", "y", "lb", "rb", "l3", "r3", "arriba", "abajo", "izquierda", "derecha", "start"]

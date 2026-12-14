@@ -6,7 +6,7 @@
 
 Infantry, armour, aircraft, helicopters and ships share the same battlefield in the Second World War and the Vietnam War. Everything is played by ear: binaural sound, speech through your screen reader, braille display support and orientation aids for every mechanic.
 
-- **Version:** 1.4.9
+- **Version:** 1.4.10
 - **Platform:** Windows 10 and 11, 64-bit, portable (no installation)
 - **Languages:** Spanish, English and Simplified Chinese (interface and main documentation; the recorded voices are still in Spanish and English)
 - **Author:** Héctor J. Benítez Corredera
@@ -19,6 +19,7 @@ Frente Sonoro is an original game inspired by the scale of large combined-arms b
 
 **For players**
 
+- [What's new in 1.4.10](#whats-new-in-1410)
 - [What's new in 1.4.9](#whats-new-in-149)
 - [What's new in 1.4.8](#whats-new-in-148)
 - [Get started in five minutes](#get-started-in-five-minutes)
@@ -59,6 +60,17 @@ Frente Sonoro is an original game inspired by the scale of large combined-arms b
 ---
 
 # For players
+
+## What's new in 1.4.10
+
+Your squad really obeys in vehicles and the update leaves the game complete and clean, whichever version you come from. Almost all of it asked for on the forum ([full notes](https://github.com/hxebolax/FrenteSonoro/releases/tag/v1.4.10), [what's new for players](data/docs/novedades_en.html), [changelog](CHANGELOG_en.md)):
+
+- **"Get in my vehicle", fixed:** your soldiers get into your vehicle even if another one is closer, and with them on board nobody gets out or takes the wheel on their own (no more soldier getting in and out endlessly).
+- **"You drive":** a new order so a soldier of your squad drives or flies your vehicle and takes you where you say, while you shoot.
+- **Rifle butt strike** with your long gun (<kbd>Alt</kbd> + <kbd>F</kbd>): knocks down and stuns from the front, takes out from behind.
+- **Runways that can be put out of action:** bomb the enemy runway and their planes can't take off until it is repaired.
+- **Driving without sight:** the sensor warns of vehicles in your way, and <kbd>Alt</kbd> + <kbd>Q</kbd> tells you where you are going and which way is clear.
+- **The update, complete and clean:** when the new version opens, the game checks all its files, downloads only what is missing, deletes what is left over from old versions and restarts. Your data is never touched.
 
 ## What's new in 1.4.9
 

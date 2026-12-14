@@ -75,7 +75,8 @@
    "helicoptero": null,
    "helicoptero_ataque": null,
    "reactor": null
-  }
+  },
+  "nombres_bot": ["Smith", "Johnson", "Williams", "Brown", "Jones", "Miller", "Davis", "Wilson", "Anderson", "Taylor", "Thomas", "Moore", "Martin", "Jackson", "Thompson", "White", "Harris", "Clark", "Lewis", "Robinson", "Walker", "Young", "Allen", "King", "Wright", "Scott", "Hill", "Green", "Adams", "Baker", "Nelson", "Carter", "Mitchell", "Roberts", "Turner", "Campbell", "Parker", "Murphy", "Sullivan", "Kowalski", "Russo", "Schultz", "Gonzalez", "O'Brien"]
  },
  "usmc": {
   "nombre": "Cuerpo de Marines",
@@ -152,7 +153,8 @@
    "helicoptero": null,
    "helicoptero_ataque": null,
    "reactor": null
-  }
+  },
+  "nombres_bot": ["Smith", "Johnson", "Williams", "Brown", "Jones", "Miller", "Davis", "Wilson", "Anderson", "Taylor", "Thomas", "Moore", "Martin", "Jackson", "Thompson", "White", "Harris", "Clark", "Lewis", "Robinson", "Walker", "Young", "Allen", "King", "Wright", "Scott", "Hill", "Green", "Adams", "Baker", "Nelson", "Carter", "Mitchell", "Roberts", "Turner", "Campbell", "Parker", "Murphy", "Sullivan", "Kowalski", "Russo", "Schultz", "Gonzalez", "O'Brien"]
  },
  "reino_unido": {
   "nombre": "Reino Unido",
@@ -227,7 +229,8 @@
    "helicoptero": null,
    "helicoptero_ataque": null,
    "reactor": null
-  }
+  },
+  "nombres_bot": ["Smith", "Jones", "Williams", "Taylor", "Brown", "Davies", "Evans", "Wilson", "Thomas", "Johnson", "Roberts", "Robinson", "Thompson", "Wright", "Walker", "White", "Edwards", "Hughes", "Green", "Hall", "Wood", "Harris", "Lewis", "Jackson", "Clarke", "Turner", "Hill", "Cooper", "Morris", "Ward", "Moore", "King", "Watson", "Baker", "Harrison", "Morgan", "MacDonald", "Campbell", "Stewart", "Murray", "Kelly", "Price"]
  },
  "urss": {
   "nombre": "Unión Soviética",
@@ -301,7 +304,8 @@
    "helicoptero": null,
    "helicoptero_ataque": null,
    "reactor": null
-  }
+  },
+  "nombres_bot": ["Ivanov", "Smirnov", "Kuznetsov", "Popov", "Vasiliev", "Petrov", "Sokolov", "Mijailov", "Novikov", "Fiodorov", "Morozov", "Volkov", "Alexeiev", "Lebedev", "Semionov", "Yegorov", "Pavlov", "Kozlov", "Stepanov", "Nikolaiev", "Orlov", "Andreiev", "Makarov", "Nikitin", "Zajarov", "Zaitsev", "Soloviov", "Borisov", "Yakovlev", "Grigoriev", "Romanov", "Vorobiov", "Sergueiev", "Frolov", "Dmitriev", "Koroliov", "Gusev", "Kiseliov", "Shevchenko", "Bondarenko", "Kovalenko", "Abdulayev"]
  },
  "alemania": {
   "nombre": "Alemania",
@@ -378,7 +382,8 @@
    "helicoptero": null,
    "helicoptero_ataque": null,
    "reactor": null
-  }
+  },
+  "nombres_bot": ["Müller", "Schmidt", "Schneider", "Fischer", "Weber", "Meyer", "Wagner", "Becker", "Schulz", "Hoffmann", "Schäfer", "Koch", "Bauer", "Richter", "Klein", "Wolf", "Schröder", "Neumann", "Schwarz", "Zimmermann", "Braun", "Krüger", "Hartmann", "Lange", "Schmitt", "Werner", "Krause", "Meier", "Lehmann", "Schmid", "Schulze", "Maier", "Köhler", "Herrmann", "König", "Walter", "Mayer", "Huber", "Kaiser", "Fuchs", "Peters", "Lang"]
  },
  "japon": {
   "nombre": "Japón",
@@ -452,7 +457,8 @@
    "helicoptero": null,
    "helicoptero_ataque": null,
    "reactor": null
-  }
+  },
+  "nombres_bot": ["Sato", "Suzuki", "Takahashi", "Tanaka", "Watanabe", "Ito", "Yamamoto", "Nakamura", "Kobayashi", "Kato", "Yoshida", "Yamada", "Sasaki", "Yamaguchi", "Matsumoto", "Inoue", "Kimura", "Hayashi", "Shimizu", "Yamazaki", "Mori", "Abe", "Ikeda", "Hashimoto", "Yamashita", "Ishikawa", "Nakajima", "Maeda", "Fujita", "Ogawa", "Goto", "Okada", "Hasegawa", "Murakami", "Kondo", "Ishii", "Saito", "Sakamoto", "Endo", "Aoki"]
  },
  "italia": {
   "nombre": "Italia",
@@ -516,7 +522,8 @@
    "helicoptero": null,
    "helicoptero_ataque": null,
    "reactor": null
-  }
+  },
+  "nombres_bot": ["Rossi", "Russo", "Ferrari", "Esposito", "Bianchi", "Romano", "Colombo", "Ricci", "Marino", "Greco", "Bruno", "Gallo", "Conti", "De Luca", "Mancini", "Costa", "Giordano", "Rizzo", "Lombardi", "Moretti", "Barbieri", "Fontana", "Santoro", "Mariani", "Rinaldi", "Caruso", "Ferrara", "Galli", "Martini", "Leone", "Longo", "Gentile", "Martinelli", "Vitale", "Lombardo", "Serra", "Coppola", "De Santis", "D'Angelo", "Marchetti"]
  },
  "eeuu_vietnam": {
   "nombre": "Estados Unidos",
@@ -601,7 +608,8 @@
    "ametralladora_fija": "nido_m60",
    "caza": "f4_phantom"
   },
-  "grito": "clamor_eeuu"
+  "grito": "clamor_eeuu",
+  "nombres_bot": ["Smith", "Johnson", "Williams", "Brown", "Jones", "Miller", "Davis", "Wilson", "Anderson", "Taylor", "Thomas", "Moore", "Martin", "Jackson", "Thompson", "White", "Harris", "Clark", "Lewis", "Robinson", "Walker", "Young", "Allen", "King", "Wright", "Scott", "Hill", "Green", "Adams", "Baker", "Nelson", "Carter", "Mitchell", "Roberts", "Turner", "Campbell", "Parker", "Murphy", "Sullivan", "Kowalski", "Russo", "Schultz", "Gonzalez", "O'Brien"]
  },
  "vietnam_sur": {
   "nombre": "Vietnam del Sur",
@@ -669,7 +677,8 @@
    "caza": "f5_freedom",
    "destructor": null
   },
-  "grito": "clamor_vietnam_sur"
+  "grito": "clamor_vietnam_sur",
+  "nombres_bot": ["Nguyen", "Tran", "Le", "Pham", "Hoang", "Huynh", "Phan", "Vu", "Vo", "Dang", "Bui", "Do", "Ho", "Ngo", "Duong", "Ly", "Dinh", "Truong", "Mai", "Lam", "Cao", "Ha", "Trinh", "Luong", "Doan", "Ta", "Thai", "Quach", "Chau", "Tong", "Kieu", "Van", "Lu", "Hua"]
  },
  "vietnam_norte": {
   "nombre": "Vietnam del Norte",
@@ -743,7 +752,8 @@
    "destructor": null,
    "portaaviones": null
   },
-  "grito": "clamor_vietnam_norte"
+  "grito": "clamor_vietnam_norte",
+  "nombres_bot": ["Nguyen", "Tran", "Le", "Pham", "Hoang", "Huynh", "Phan", "Vu", "Vo", "Dang", "Bui", "Do", "Ho", "Ngo", "Duong", "Ly", "Dinh", "Truong", "Mai", "Lam", "Cao", "Ha", "Trinh", "Luong", "Doan", "Ta", "Thai", "Quach", "Chau", "Tong", "Kieu", "Van", "Lu", "Hua"]
  },
  "australia_vietnam": {
   "nombre": "Australia y Nueva Zelanda",
@@ -807,7 +817,8 @@
    "caza": null,
    "bombardero": null
   },
-  "grito": "clamor_eeuu"
+  "grito": "clamor_eeuu",
+  "nombres_bot": ["Smith", "Jones", "Williams", "Brown", "Wilson", "Taylor", "Johnson", "White", "Martin", "Anderson", "Thompson", "Kelly", "Ryan", "O'Brien", "Murphy", "Walsh", "Campbell", "Stewart", "Robertson", "Mitchell", "King", "Clarke", "Harris", "Walker", "Hall", "Young", "Wright", "Scott", "Green", "Baker", "Hughes", "Cooper", "Evans", "McDonald", "Morrison", "Fraser"]
  },
  "francia_indochina": {
   "nombre": "Unión Francesa",
@@ -869,7 +880,8 @@
    "reactor": null,
    "destructor": null
   },
-  "grito": "clamor_francia"
+  "grito": "clamor_francia",
+  "nombres_bot": ["Martin", "Bernard", "Dubois", "Thomas", "Robert", "Richard", "Petit", "Durand", "Leroy", "Moreau", "Simon", "Laurent", "Lefebvre", "Michel", "Garcia", "David", "Bertrand", "Roux", "Vincent", "Fournier", "Morel", "Girard", "Andre", "Mercier", "Dupont", "Lambert", "Bonnet", "Francois", "Legrand", "Garnier", "Faure", "Rousseau", "Blanc", "Guerin", "Muller", "Henry", "Roussel", "Nicolas", "Schmitt", "Kowalczyk"]
  },
  "viet_cong": {
   "nombre": "Viet Cong",
@@ -945,7 +957,8 @@
    "destructor": null,
    "portaaviones": null
   },
-  "grito": "clamor_viet_cong"
+  "grito": "clamor_viet_cong",
+  "nombres_bot": ["Nguyen", "Tran", "Le", "Pham", "Hoang", "Huynh", "Phan", "Vu", "Vo", "Dang", "Bui", "Do", "Ho", "Ngo", "Duong", "Ly", "Dinh", "Truong", "Mai", "Lam", "Cao", "Ha", "Trinh", "Luong", "Doan", "Ta", "Thai", "Quach", "Chau", "Tong", "Kieu", "Van", "Lu", "Hua"]
  },
  "polonia_1939": {
   "nombre": "Polonia (1939)",
@@ -1396,7 +1409,8 @@
    "helicoptero": null,
    "helicoptero_ataque": null,
    "reactor": null
-  }
+  },
+  "nombres_bot": ["Müller", "Schmidt", "Schneider", "Fischer", "Weber", "Meyer", "Wagner", "Becker", "Schulz", "Hoffmann", "Schäfer", "Koch", "Bauer", "Richter", "Klein", "Wolf", "Schröder", "Neumann", "Schwarz", "Zimmermann", "Braun", "Krüger", "Hartmann", "Lange", "Schmitt", "Werner", "Krause", "Meier", "Lehmann", "Schmid", "Schulze", "Maier", "Köhler", "Herrmann", "König", "Walter", "Mayer", "Huber", "Kaiser", "Fuchs", "Peters", "Lang"]
  },
  "china": {
   "nombre": "China (1937-1945)",
@@ -1730,6 +1744,7 @@
    "helicoptero": null,
    "helicoptero_ataque": null,
    "reactor": null
-  }
+  },
+  "nombres_bot": ["Sato", "Suzuki", "Takahashi", "Tanaka", "Watanabe", "Ito", "Yamamoto", "Nakamura", "Kobayashi", "Kato", "Yoshida", "Yamada", "Sasaki", "Yamaguchi", "Matsumoto", "Inoue", "Kimura", "Hayashi", "Shimizu", "Yamazaki", "Mori", "Abe", "Ikeda", "Hashimoto", "Yamashita", "Ishikawa", "Nakajima", "Maeda", "Fujita", "Ogawa", "Goto", "Okada", "Hasegawa", "Murakami", "Kondo", "Ishii", "Saito", "Sakamoto", "Endo", "Aoki"]
  }
 }

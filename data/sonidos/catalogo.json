@@ -3615,6 +3615,102 @@
    "variantes": 3
   },
   {
+   "clave": "culata_aire",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Culatazo al aire (1.4.10): el arma larga barre el aire y el correaje cruje, sin alcanzar a nadie.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "whoosh",
+       "params": {
+        "objeto": "palo",
+        "velocidad": 11.0,
+        "diametro_mm": 40.0
+       },
+       "g": 1.0
+      },
+      {
+       "t": 0.02,
+       "familia": "tela",
+       "params": {
+        "tipo": "frufru",
+        "fibra": "lona",
+        "velocidad": 3.0
+       },
+       "dur": 0.2,
+       "g": 0.5
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.15
+    }
+   },
+   "params": {
+    "duracion": 0.4,
+    "lufs": -21.0
+   },
+   "variantes": 3
+  },
+  {
+   "clave": "culata_golpe",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Culatazo que alcanza (1.4.10): la culata de madera da de lleno en el cuerpo, un golpe sordo y pesado.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "whoosh",
+       "params": {
+        "objeto": "palo",
+        "velocidad": 10.0,
+        "diametro_mm": 40.0
+       },
+       "g": 0.5
+      },
+      {
+       "t": 0.12,
+       "familia": "golpe",
+       "params": {
+        "material": "carne",
+        "forma": "macizo",
+        "tamano": 0.7,
+        "impactor": "madera",
+        "fuerza": 0.95
+       },
+       "g": 1.0
+      },
+      {
+       "t": 0.13,
+       "familia": "tela",
+       "params": {
+        "tipo": "frufru",
+        "fibra": "lona",
+        "velocidad": 3.5
+       },
+       "dur": 0.18,
+       "g": 0.45
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 0.5,
+    "lufs": -19.0
+   },
+   "variantes": 3
+  },
+  {
    "clave": "disparo_silenciado",
    "categoria": "efectos",
    "grupo": "Armas",

@@ -573,6 +573,18 @@
    "en": "Intelligence recovered.",
    "grupo": "mando",
    "zh": "已回收情报。"
+  },
+  "orden_conducir": {
+   "es": "¡Conduce tú!",
+   "en": "You drive!",
+   "grupo": "orden",
+   "zh": "你来开！"
+  },
+  "conduzco": {
+   "es": "¡Yo conduzco!",
+   "en": "I'll drive!",
+   "grupo": "orden",
+   "zh": "我来开！"
   }
  }
 }

@@ -19,6 +19,7 @@ from . import cifrado, registro, rutas
 
 log = registro.log("retirados")
 
+PREFIJO_RAIZ = "raiz:"     # 1.4.10: rutas fuera de data (el programa), desde la carpeta del juego
 CARPETAS = ("datos", "mapas", "misiones", "idiomas", "sonidos", "docs", "campanas", "operaciones", "mods", "musica", "voces", "hrtf")
 
 
@@ -36,10 +37,23 @@ def lista(data: Path | None = None) -> list[tuple[str, str]]:
 	out = []
 	for e in d.get("retirados", []) if isinstance(d, dict) else []:
 		ruta = e.get("ruta") if isinstance(e, dict) else None
+		if isinstance(ruta, str) and ruta.startswith(PREFIJO_RAIZ):
+			# 1.4.10: del programa (fuera de data), desde la carpeta del juego; solo lo que es del juego.
+			from ..servicios.recursos import en_alcance
+			rel = ruta[len(PREFIJO_RAIZ):]
+			if en_alcance(rel) and not rel.startswith("data/"):
+				out.append((ruta, str(e.get("version", ""))))
+			continue
 		partes = ruta.split("/") if isinstance(ruta, str) else []
 		if len(partes) >= 2 and partes[0] in CARPETAS and all(p not in ("", ".", "..") and ":" not in p and "\\" not in p for p in partes):
 			out.append((ruta, str(e.get("version", ""))))
 	return out
+
+
+def _ruta(base: Path, rel: str) -> Path:
+	if rel.startswith(PREFIJO_RAIZ):
+		return base.parent.joinpath(*rel[len(PREFIJO_RAIZ):].split("/"))
+	return base.joinpath(*rel.split("/"))
 
 
 def limpiar(data: Path | None = None) -> list[str]:
@@ -48,7 +62,7 @@ def limpiar(data: Path | None = None) -> list[str]:
 	base = Path(data) if data is not None else rutas.data()
 	borrados = []
 	for rel, version in lista(base):
-		p = base.joinpath(*rel.split("/"))
+		p = _ruta(base, rel)
 		try:
 			if p.is_file():
 				p.unlink()

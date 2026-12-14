@@ -90,6 +90,13 @@ class MenuPrincipal(Menu):
 		]
 		super().__init__(app, f"{NOMBRE} {VERSION}", ops, al_escape=lambda: confirmar(app, tr("¿Salir de {n}?").format(n=NOMBRE), app.salir))
 
+	def actualizar(self, dt):
+		super().actualizar(dt)
+		# 1.4.10: si al arrancar la versión nueva falta algo, se completa solo en cuanto el menú principal está delante.
+		if getattr(self.app, "recursos_auto", False) and self.app.pila and self.app.pila[-1] is self:
+			self.app.recursos_auto = False
+			completar_recursos(self.app, automatico=True)
+
 	def _campanas(self):
 		from .pantallas_campana import MenuCampanas
 		self.app.poner(MenuCampanas(self.app))
@@ -1672,9 +1679,18 @@ class EsperaHilo(Pantalla):
 		pass
 
 
-def completar_recursos(app) -> None:
-	"""1.4.9: descarga el paquete de la versión instalada y copia lo que la actualización automática no copió
-	(juego/servicios/recursos.py)."""
+def reiniciar_juego(app) -> None:
+	"""Vuelve a abrir el juego compilado y cierra este (el nuevo espera a que este se cierre: main.py)."""
+	import os
+	import subprocess
+	import sys as _sys
+	args = [a for a in _sys.argv[1:] if not a.startswith("--tras-completar=")]
+	subprocess.Popen([_sys.executable, *args, f"--tras-completar={os.getpid()}"], cwd=str(Path(_sys.executable).parent))
+
+
+def completar_recursos(app, automatico: bool = False) -> None:
+	"""1.4.9: descarga de la versión instalada lo que la actualización automática no copió (juego/servicios/recursos.py).
+	1.4.10: también sola al arrancar la versión nueva («automatico»), y al acabar reinicia el juego para cargarlo todo."""
 	from ..servicios import actualizador as act
 	from ..servicios import recursos
 	faltan = dict(getattr(app, "recursos_faltan", None) or {})
@@ -1707,19 +1723,26 @@ def completar_recursos(app) -> None:
 	def despues():
 		if "error" in res:
 			if isinstance(res["error"], act.ErrorCancelado):
-				app.voz.decir(tr("Descarga cancelada. La próxima vez seguirá donde se quedó."), True)
+				app.voz.decir(tr("Descarga cancelada. Se terminará al volver a abrir el juego, o en el menú principal con «Completar la actualización»."), True)
 			else:
-				app.voz.decir(tr("No se ha podido completar: {e}").format(e=res["error"]), True)
+				app.voz.decir(tr("No se ha podido terminar la actualización: {e}. Se volverá a intentar al abrir el juego, o en el menú principal con «Completar la actualización».").format(e=res["error"]), True)
 			return
-		app.recursos_faltan = recursos.que_falta() or None
-		if not app.recursos_faltan:
+		quedan = recursos.que_falta()
+		app.recursos_faltan = quedan or None
+		if not quedan:
 			app.cfg.poner("general.recursos_comprobados", VERSION)
-		app.voz.decir(tr("Listo: archivos copiados. Cierra el juego y vuelve a abrirlo para usar las campañas, los mods y las voces nuevas."), True)
+		app.cfg.guardar()
+		app.voz.decir(tr("Actualización completa: ya tienes todos los archivos de la versión {v}. El juego se reinicia para cargarlo todo.").format(v=VERSION), True)
+		app.poner(EsperaCierre(app, lambda: reiniciar_juego(app)))
 
 	h = threading.Thread(target=trabajo, daemon=True, name="completar-recursos")
 	h.start()
-	app.voz.decir(tr("Descargando lo que falta de la versión {v}: {n} archivos. Pulsa cualquier tecla para saber cómo va; Escape la cancela.").format(
-		v=VERSION, n=len(faltan)), True)
+	if automatico:
+		app.voz.decir(tr("Terminando la actualización a la versión {v}: faltan {n} archivos, unos {m} megas. Se descargan ahora; pulsa cualquier tecla "
+						 "para saber cómo va, Escape lo deja para más tarde.").format(v=VERSION, n=len(faltan), m=megas(recursos.tamano(faltan)) or 1), True)
+	else:
+		app.voz.decir(tr("Descargando lo que falta de la versión {v}: {n} archivos. Pulsa cualquier tecla para saber cómo va; Escape la cancela.").format(
+			v=VERSION, n=len(faltan)), True)
 	app.poner(EsperaHilo(app, h, despues, estado=lambda: prog["texto"], cancelar=lambda: prog.__setitem__("cancelada", True)))
 
 

@@ -94,7 +94,7 @@ def _sacar(bloque: bytes, base: int, e: dict, pedir) -> bytes:
 
 def bajar(pedir: Callable[[int, int], bytes], tamano_zip: int, faltan: dict[str, list], destino,
 		  progreso=None, cancelado=None) -> int:
-	"""Baja a «destino» (con las rutas dentro de data) los archivos de «faltan» ({ruta: [tamaño, sha256]}).
+	"""Baja a «destino» (con las rutas desde la carpeta del juego) los archivos de «faltan» ({ruta: [tamaño, sha256]}).
 
 	«pedir(inicio, fin)» devuelve los bytes de esas posiciones del ZIP (fin incluido) o lanza SinTrozos. Devuelve cuántos
 	archivos ha escrito; todos o lanza SinTrozos (nunca deja la mitad como si estuviera bien)."""
@@ -104,12 +104,13 @@ def bajar(pedir: Callable[[int, int], bytes], tamano_zip: int, faltan: dict[str,
 	if pos_dir + tam_dir > tamano_zip:
 		raise SinTrozos("el directorio central se sale del ZIP")
 	directorio = leer_directorio(pedir(pos_dir, pos_dir + tam_dir - 1), entradas)
-	# Los nombres del paquete llevan delante la carpeta del juego («FrenteSonoro/data/...»).
+	# Los nombres del paquete llevan delante la carpeta del juego («FrenteSonoro/data/...»); las rutas de «faltan» van
+	# desde esa carpeta (1.4.10: «data/campanas/...», «lib/...», «FrenteSonoro.exe»).
 	por_ruta = {}
 	for nombre, e in directorio.items():
 		partes = nombre.split("/")
-		if len(partes) >= 3 and partes[1] == "data" and not nombre.endswith("/"):
-			por_ruta["/".join(partes[2:])] = dict(e, nombre_zip=nombre)
+		if len(partes) >= 2 and not nombre.endswith("/"):
+			por_ruta["/".join(partes[1:])] = dict(e, nombre_zip=nombre)
 	necesarias = []
 	for rel, (tam, sha) in faltan.items():
 		e = por_ruta.get(rel)

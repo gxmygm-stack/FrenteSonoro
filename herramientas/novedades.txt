@@ -1,9 +1,9 @@
-Frente Sonoro 1.4.9.
-Los menús de Campañas y Batallas históricas ya no se mueven solos ni cuelgan el juego en los ordenadores lentos.
-La guerra en China, completa: «Ocho años» llega a 1945 con dos capítulos nuevos, y hay seis batallas históricas nuevas, de Wanjialing en 1938 a Hunan occidental en 1945.
-La actualización automática ya trae las campañas, los mods, la música y las voces nuevas, que antes se saltaba, y borra las grabaciones viejas: se acabó el «eh» en vez del disparo de la ametralladora.
-Si vienes de la 1.4.8 y falta algo, el menú principal ofrece «Completar la actualización».
-La caja de suministros del comandante se queda en tierra toda la partida y se marca con la baliza para ir a ella.
-El tutorial del destructor empieza mirando a mar abierto y la media vuelta se hace sin pararse.
-En Eben-Emael y en Creta, los paracaidistas alemanes ya no tienen el FG 42 ni el Panzerfaust.
-El chino, repasado, y la bienvenida de la primera vez en tu idioma. Todo, en Novedades, dentro de Manual y ayuda.
+Frente Sonoro 1.4.10.
+«Subid a mi vehículo», arreglado: tus soldados suben a tu vehículo aunque haya otro más cerca, y con ellos a bordo nadie se baja ni se pone al volante por su cuenta.
+Orden nueva, «Conduce tú»: un soldado de tu escuadra conduce o pilota tu vehículo y te lleva adonde digas, mientras tú disparas.
+«Reagrupaos» y «Seguidme» se cumplen aunque estén replegándose, y los que van en otro vehículo vienen hasta ti.
+Culatazo con el arma larga, con Alt más F: de frente tumba y aturde; por la espalda deja fuera de combate.
+Las pistas enemigas se inutilizan bombardeándolas: sus aviones no despegan hasta que las reparen.
+Al conducir, el sensor avisa de los vehículos atravesados, y Alt más Q dice por dónde vas y hacia dónde está libre.
+La actualización, completa y limpia vengas de la versión que vengas: al abrir la versión nueva, el juego comprueba todos sus archivos, descarga solo lo que falte, borra lo que sobre de versiones viejas y se reinicia. Tus datos no se tocan.
+Todo, en Novedades, dentro de Manual y ayuda.

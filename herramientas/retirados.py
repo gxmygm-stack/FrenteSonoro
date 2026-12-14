@@ -29,21 +29,38 @@ DIST = RAIZ / "dist"
 LISTA = RAIZ / "data" / "datos" / "retirados.json"
 
 
+PREFIJO_RAIZ = "raiz:"     # 1.4.10: lo que está fuera de data (el programa y sus bibliotecas) va con este prefijo
+
+
+def _clave(partes: list[str]) -> str | None:
+	"""La clave de la lista para una ruta desde la carpeta del juego: dentro de data, la ruta desde data (como en la
+	1.4.9); fuera, «raiz:» y la ruta desde la carpeta del juego. None si no es del juego (lo del jugador)."""
+	from juego.servicios.recursos import en_alcance
+	rel = "/".join(partes)
+	if not en_alcance(rel):
+		return None
+	if partes[0] == "data":
+		return "/".join(partes[1:]) if partes[1] in DATA_ACTUALIZABLE else None
+	return PREFIJO_RAIZ + rel
+
+
 def recursos_del_zip(ruta: Path) -> set[str]:
-	"""Las rutas dentro de data de las carpetas de recursos de un ZIP publicado."""
+	"""Las claves de todos los archivos del juego de un ZIP publicado (sin lo del jugador)."""
 	out = set()
 	with zipfile.ZipFile(ruta) as z:
 		for n in z.namelist():
 			partes = n.rstrip("/").split("/")[1:]                 # sin la carpeta raíz «FrenteSonoro/»
-			if n.endswith("/") or len(partes) < 3 or partes[0] != "data" or partes[1] not in DATA_ACTUALIZABLE:
+			if n.endswith("/") or not partes:
 				continue
-			out.add("/".join(partes[1:]))
+			if (c := _clave(partes)) is not None:
+				out.add(c)
 	return out
 
 
 def recursos_de_carpeta(data: Path) -> set[str]:
-	"""Lo mismo, de una carpeta data ya compilada (dist/FrenteSonoro/data)."""
-	return {p.relative_to(data).as_posix() for c in DATA_ACTUALIZABLE if (data / c).is_dir() for p in (data / c).rglob("*") if p.is_file()}
+	"""Lo mismo, de una compilación (dist/FrenteSonoro/data: se mira toda dist/FrenteSonoro)."""
+	raiz = data.parent
+	return {c for p in raiz.rglob("*") if p.is_file() and (c := _clave(list(p.relative_to(raiz).parts))) is not None}
 
 
 def comprobar(nueva: set[str]) -> list[str]:

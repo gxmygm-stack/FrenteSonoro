@@ -55,7 +55,7 @@ CUERPO_SUELO = {"hierba": "hierba", "tierra": "hierba", "arena": "hierba", "niev
 				"hormigon": "piedra", "escombros": "piedra", "madera": "piedra", "metal": "piedra"}
 # Sonidos de cerca que suben en el modo escucha.
 REALZABLES = ("paso_", "arrastrarse", "recarga", "cerrojo", "ropa_roce", "cambio_arma", "agacharse", "cuerpo_tierra", "casquillo", "bipode",
-			  "nadar", "escalera", "salto", "aterrizaje", "hojas", "granada_rebota", "cuchillo")
+			  "nadar", "escalera", "salto", "aterrizaje", "hojas", "granada_rebota", "cuchillo", "culata")
 # Radio de las fuentes grandes (metros).
 RADIO_VEHICULO = {"tanque": 2.5, "blindado": 2.0, "jeep": 1.2, "caza": 3.0, "bombardero": 7.0, "helicoptero": 5.0, "helicoptero_ataque": 4.0,
 				  "lancha": 2.0, "destructor": 12.0, "portaaviones": 25.0, "artilleria": 1.5, "antiaereo": 1.5}
@@ -71,7 +71,7 @@ ACUFENO = "acufeno_sintetico"     # el pitido opcional tras una explosión: lo s
 CLIC_ECO = "clic_ecolocalizacion"  # el chasquido del bastón para oír los ecos: también lo sintetiza el juego
 # Sonidos que devuelven las paredes cercanas (los tuyos y los de quien está a pocos metros).
 REFLEJABLES = ("paso_", "disparo", "canon", "recarga", "cerrojo", "salto", "aterrizaje", "cuerpo_tierra", "agacharse", "arrastrarse",
-			   "cuchillo", "escalera", "bipode", "cambio_arma")
+			   "cuchillo", "culata", "escalera", "bipode", "cambio_arma")
 
 
 def _paso_suave(a: float, b: float, x: float) -> float:
@@ -1046,6 +1046,9 @@ class AudioMundo:
 				return
 		if t == "cuchillo":
 			self.sonar("cuchillo_golpe" if e.get("acierto") else "cuchillo_tajo", None if mio else pos, "efectos", 0.8, ref=2.0, maximo=15.0)
+			return
+		if t == "culata":
+			self.sonar("culata_golpe" if e.get("acierto") else "culata_aire", None if mio else pos, "efectos", 0.9, ref=2.5, maximo=25.0)
 			return
 		if t == "disparo":
 			self.t_combate = self.t

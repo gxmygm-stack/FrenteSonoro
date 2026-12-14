@@ -35,6 +35,13 @@ AVISOS = {
 	"limite_mapa": "Límite del campo de batalla.", "agua_profunda": "Agua demasiado profunda para este vehículo.", "pendiente": "Pendiente demasiado fuerte.",
 	"poco_fondo": "Poco fondo: el barco no puede seguir.", "fuera_zona": "Estás saliendo del campo de batalla. Da la vuelta.",
 	"municion_recogida": "Has recogido munición.", "no_sangras": "No estás sangrando.",
+	"nadie_conduce": "Nadie conduce. Para que lo lleve un soldado de tu escuadra, abre las órdenes y elige «Conduce tú».",
+	"conducir_sin_vehiculo": "Para mandar «Conduce tú» tienes que ir en un vehículo.", "ya_conduces": "Ya llevas tú el volante.",
+	"nadie_a_bordo_conduce": "En vuelo solo puede tomar los mandos un compañero que vaya a bordo, y no hay ninguno.",
+	"nadie_para_conducir": "No hay ningún soldado de tu escuadra cerca que pueda conducir.",
+	"sin_sitio_conductor": "No queda ningún asiento libre al que pasarte: no puede conducir otro.",
+	"pista_crateres": "La pista está llena de cráteres: no puedes coger velocidad para despegar.",
+	"sin_culata": "No llevas un arma larga con la que dar un culatazo.",
 
 	"cambio_sin_companeros": "No hay ningún compañero de tu pelotón al que puedas tomar.",
 
@@ -50,7 +57,7 @@ RADIO = [("recibido", "Recibido."), ("negativo", "Negativo."), ("gracias", "Grac
 ORDENES = [("orden_seguidme", "Seguidme"), ("orden_cubridme", "Cubridme"), ("orden_defender", "Defended aquí"), ("orden_atacar", "Atacad una bandera"),
 		   ("orden_flanquear", "Flanquead una bandera por un costado"), ("orden_reagrupar", "Reagrupaos conmigo"),
 		   ("orden_alto_el_fuego", "Alto el fuego: no disparéis si no os disparan"), ("orden_subid", "Subid a mi vehículo"),
-		   ("orden_libre", "Libres: actuad por vuestra cuenta")]
+		   ("orden_conducir", "Conduce tú: un soldado lleva tu vehículo"), ("orden_libre", "Libres: actuad por vuestra cuenta")]
 NOMBRE_EQUIPO = {"A": "Aliados", "B": "Eje"}
 
 
@@ -58,7 +65,7 @@ def texto_radio(clave: str) -> str:
 	for k, t in RADIO + ORDENES:
 		if k == clave:
 			return tr(t)
-	return {"recibido_orden": tr("¡Entendido!"), "te_cubro": tr("¡Te cubro desde aquí!")}.get(clave, clave)
+	return {"recibido_orden": tr("¡Entendido!"), "te_cubro": tr("¡Te cubro desde aquí!"), "conduzco": tr("¡Yo conduzco!")}.get(clave, clave)
 
 
 class PantallaJuego(Pantalla):
@@ -614,6 +621,10 @@ class PantallaJuego(Pantalla):
 			self._lanzar_granada()
 		elif aid == "cuchillo":
 			self.acciones.append("cuchillo")
+		elif aid == "culata":
+			self.acciones.append("culata")
+		elif aid == "camino":
+			self._decir_camino()
 		elif aid == "herramienta":
 			self._herramienta()
 		elif aid == "saltar":
@@ -1266,6 +1277,17 @@ class PantallaJuego(Pantalla):
 			voz.decir(tr("Apareces en {p}. Mirando al {c}.").format(p=e.get("punto", ""), c=geo.punto_cardinal(self.yo.get("rumbo", 0))), self.tutorial is None, 3, 30)
 		elif t == "eliminacion_silenciosa":
 			voz.decir(tr("Eliminación silenciosa."), False, 2, 4)
+		elif t == "aturdido" and mio:
+			voz.decir(tr("¡Culatazo! Estás en el suelo y aturdido un momento."), True, 3)
+		elif t == "pista_cerrada":
+			propia = e.get("equipo") == mi_eq
+			self.audio.sonar("mision_objetivo" if not propia else "alarma_enemiga", None, "interfaz", 0.6)
+			if propia:
+				voz.aviso(tr("¡Han bombardeado {p}! Está cerrada: nuestros aviones no pueden despegar de ella hasta que la reparen.").format(p=e.get("pista", "")), 3, 8)
+			else:
+				voz.aviso(tr("¡{p} está llena de cráteres! Sus aviones no pueden despegar ni volver a salir de ella hasta que la reparen.").format(p=e.get("pista", "")), 3, 8)
+		elif t == "pista_abierta":
+			voz.aviso(tr("{p} vuelve a estar operativa: han tapado los cráteres.").format(p=e.get("pista", "")), 2, 8)
 		elif t == "sospecha":
 			if e.get("quien") is not None and e.get("pos"):
 				self.grito("grito_quien_va", e["quien"], e.get("equipo", "B"), e["pos"], 3.0)
@@ -1617,6 +1639,17 @@ class PantallaJuego(Pantalla):
 			estado = tr("vacío") if libres == len(v["asientos"]) else tr("{n} asientos libres").format(n=libres) if libres else tr("lleno")
 			out.append(f"{dd.get('nombre', v['tipo'])} {dueño}, {estado}, {ayudas.relativa(p, self.rumbo_oyente(), v['pos'])}")
 		return out
+
+	def _decir_camino(self) -> None:
+		"""1.4.10 (foro): por dónde vas conduciendo, qué corta el paso, qué vehículos hay atravesados y por dónde está libre."""
+		v = self.mi_vehiculo()
+		if v is None:
+			self.decir(tr("No vas en un vehículo."))
+			return
+		nombres = {k: d.get("nombre", k) for k, d in datos.vehiculos().items()}
+		rumbo = v["rumbo"] if v.get("vel", 0) >= 0 else geo.norm_rumbo(v["rumbo"] + 180)
+		frases = ayudas.camino_vehiculo(self.mapa, v["pos"], rumbo, self.estado.get("vehiculos", []), v["id"], self.yo.get("equipo", "A"), nombres)
+		self.decir(". ".join(frases) + ".")
 
 	def _vehiculos_cerca(self) -> None:
 		lista = self._lista_vehiculos(250)
@@ -2502,11 +2535,20 @@ class PantallaJuego(Pantalla):
 			r = float(d.get("radio", 2))
 			o = (v["pos"][0] + dx * r, v["pos"][1] + dy * r, v["pos"][2] + 1.0)
 			g = self.mapa.rayo(o, (o[0] + dx * 14, o[1] + dy * 14, o[2]), paso=1.0)
-			if g is not None and g[1] in ("edificio", "obstaculo"):
-				dist = g[0] * 14
-				if self.t - self.t_sensor > 0.15 + dist / 14 * 0.6:
-					self.t_sensor = self.t
-					self.audio.sonar("sensor_proximidad", None, "navegacion", 0.6, 1.0 + (14 - dist) / 14)
+			dist = g[0] * 14 if g is not None and g[1] in ("edificio", "obstaculo") else None
+			# 1.4.10 (foro): también los vehículos atravesados en el camino, con su nombre la primera vez.
+			otro = ayudas.vehiculo_delante(self.estado.get("vehiculos", []), v["id"], v["pos"], v["rumbo"] + sentido, 14.0, 25.0, r)
+			if otro is not None and (dist is None or otro[0] < dist):
+				dist = otro[0]
+				if self.__dict__.get("_atravesado") != otro[1]["id"]:
+					self._atravesado = otro[1]["id"]
+					nombre = datos.vehiculos().get(otro[1]["tipo"], {}).get("nombre", otro[1]["tipo"])
+					self.app.voz.aviso(tr("{n} atravesado delante, a {d}.").format(n=nombre, d=geo.metros(otro[0])), 2, 3)
+			elif otro is None:
+				self._atravesado = None
+			if dist is not None and self.t - self.t_sensor > 0.15 + dist / 14 * 0.6:
+				self.t_sensor = self.t
+				self.audio.sonar("sensor_proximidad", None, "navegacion", 0.6, 1.0 + (14 - dist) / 14)
 		elif cat == "agua":
 			dx, dy, _ = geo.direccion(v["rumbo"])
 			r = float(d.get("radio", 4))

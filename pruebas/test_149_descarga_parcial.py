@@ -24,9 +24,9 @@ def _paquete(tmp_path, n=40):
 	faltan = {}
 	with zipfile.ZipFile(zipr, "w", zipfile.ZIP_DEFLATED) as z:
 		for i in range(n):
-			rel = f"mods/m{i % 3}/voces/clip_{i}.ogg" if i % 2 else f"campanas/c{i}.fsd"
+			rel = f"data/mods/m{i % 3}/voces/clip_{i}.ogg" if i % 2 else f"data/campanas/c{i}.fsd"   # 1.4.10: desde la carpeta del juego
 			datos = os.urandom(3000 + 97 * i) if i % 2 else (f"campaña {i} " * 400).encode()
-			z.writestr(f"FrenteSonoro/data/{rel}", datos)
+			z.writestr(f"FrenteSonoro/{rel}", datos)
 			if i % 4 == 0:
 				faltan[rel] = [len(datos), hashlib.sha256(datos).hexdigest()]
 		for i in range(6):                                                  # lo que no hace falta, como en el juego
@@ -69,7 +69,7 @@ def test_una_huella_que_no_cuadra_no_deja_nada_a_medias(tmp_path):
 
 def test_si_el_paquete_no_trae_un_archivo_no_se_hace_a_trozos(tmp_path):
 	zipr, faltan = _paquete(tmp_path)
-	faltan["voces/es/no_existe.ogg"] = [10, "0" * 64]
+	faltan["data/voces/es/no_existe.ogg"] = [10, "0" * 64]
 	pedir, _ = _pedir_local(zipr)
 	with pytest.raises(dp.SinTrozos):
 		dp.bajar(pedir, zipr.stat().st_size, faltan, tmp_path / "pend")
@@ -108,7 +108,7 @@ class _SinTrozos(http.server.SimpleHTTPRequestHandler):
 def _instalacion(tmp_path, faltan):
 	data = tmp_path / "inst" / "data"
 	(data / "datos").mkdir(parents=True)
-	lista = {"version": "9.9.9", "archivos": faltan}
+	lista = {"version": "9.9.9", "raiz": True, "archivos": faltan}
 	cifrado.escribir_json(data / "datos" / recursos.LISTA, lista)
 	return data
 

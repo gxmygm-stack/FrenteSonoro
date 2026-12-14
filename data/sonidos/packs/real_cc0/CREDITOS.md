@@ -5859,3 +5859,63 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
 - Cambios: recortado desde el segundo 8,00, 6,50 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+16,66 dB, pico a -7,59 dBFS).
 - Nota: Grabación de campo de una multitud que aplaude y vitorea a lo lejos; no está junto a un río, pero se oye igual de distante.
+
+## culata_golpe.ogg
+
+- Clave: culata_golpe (Culatazo que alcanza (1.4.10): la culata de madera da de lleno en el cuerpo, un golpe sordo y pesado.)
+- Original: body_hit.wav
+- Autor: insanity54
+- Página: https://freesound.org/people/insanity54/sounds/276600/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,15, 0,33 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+0,73 dB, pico a -5,34 dBFS).
+- Nota: No hay en CC0 la grabación de un culatazo real. Son golpes secos de verdad contra un cuerpo: una mano enguantada que golpea un casco con su correaje en una partida de airsoft, un cuerpo que choca contra una pared y un puñetazo contra la palma de la mano.
+
+## culata_golpe__2.ogg
+
+- Clave: culata_golpe (Culatazo que alcanza (1.4.10): la culata de madera da de lleno en el cuerpo, un golpe sordo y pesado.)
+- Original: Body Wall Impact.wav
+- Autor: jawbutch
+- Página: https://freesound.org/people/jawbutch/sounds/344402/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,22, 0,43 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+10,26 dB, pico a -1,50 dBFS).
+- Nota: No hay en CC0 la grabación de un culatazo real. Son golpes secos de verdad contra un cuerpo: una mano enguantada que golpea un casco con su correaje en una partida de airsoft, un cuerpo que choca contra una pared y un puñetazo contra la palma de la mano.
+
+## culata_golpe__3.ogg
+
+- Clave: culata_golpe (Culatazo que alcanza (1.4.10): la culata de madera da de lleno en el cuerpo, un golpe sordo y pesado.)
+- Original: Punch
+- Autor: danlucaz
+- Página: https://freesound.org/people/danlucaz/sounds/517744/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,38, 0,37 segundos de duración; pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (-1,25 dB, pico a -1,50 dBFS).
+- Nota: No hay en CC0 la grabación de un culatazo real. Son golpes secos de verdad contra un cuerpo: una mano enguantada que golpea un casco con su correaje en una partida de airsoft, un cuerpo que choca contra una pared y un puñetazo contra la palma de la mano.
+
+## culata_aire.ogg
+
+- Clave: culata_aire (Culatazo al aire (1.4.10): el arma larga barre el aire y el correaje cruje, sin alcanzar a nadie.)
+- Original: Woosh (stick swung in the air)
+- Autor: Dalesome
+- Página: https://freesound.org/people/Dalesome/sounds/352719/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: se usa entero (0,55 segundos); pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+5,00 dB, pico a -1,50 dBFS).
+- Nota: El barrido de un arma larga en el aire: un palo largo y fino y una caña de bambú movidos deprisa, grabados de verdad.
+
+## culata_aire__2.ogg
+
+- Clave: culata_aire (Culatazo al aire (1.4.10): el arma larga barre el aire y el correaje cruje, sin alcanzar a nadie.)
+- Original: Fast whoosh, bamboo swoosh through air, version 2
+- Autor: zapsplat.com
+- Página: https://freesound.org/people/zapsplat.com/sounds/719637/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: se usa entero (0,46 segundos); pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+3,50 dB, pico a -1,55 dBFS).
+- Nota: El barrido de un arma larga en el aire: un palo largo y fino y una caña de bambú movidos deprisa, grabados de verdad.
+
+## culata_aire__3.ogg
+
+- Clave: culata_aire (Culatazo al aire (1.4.10): el arma larga barre el aire y el correaje cruje, sin alcanzar a nadie.)
+- Original: Fast whoosh, bamboo swoosh through air, version 1
+- Autor: zapsplat.com
+- Página: https://freesound.org/people/zapsplat.com/sounds/719636/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: se usa entero (0,52 segundos); pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+3,04 dB, pico a -1,50 dBFS).
+- Nota: El barrido de un arma larga en el aire: un palo largo y fino y una caña de bambú movidos deprisa, grabados de verdad.
