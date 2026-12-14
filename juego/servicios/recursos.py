@@ -9,8 +9,9 @@ todavía el actualizador viejo.
 Por eso cada versión compilada lleva en data/datos (carpeta que sí se refresca siempre) la lista de los archivos de esas
 carpetas con su tamaño y su huella SHA-256 (el tamaño solo no basta: un archivo cambiado puede medir lo mismo). Al
 arrancar, en segundo plano y una vez por versión, el juego la compara con el disco; si falta algo o no coincide, el menú principal
-ofrece «Completar la actualización»: descarga el ZIP de esa misma versión (manifiesto firmado, tamaño y SHA-256
-comprobados, como una actualización) y copia de él solo lo que falta. Lo que no se puede reemplazar con el juego
+ofrece «Completar la actualización»: baja del ZIP de esa misma versión (manifiesto firmado) solo los trozos de los
+archivos que faltan, comprobando cada uno con su huella; si el servidor no da trozos o algo no cuadra, baja el ZIP
+entero (tamaño y SHA-256 comprobados, como una actualización) y copia de él solo lo que falta. Lo que no se puede reemplazar con el juego
 abierto se deja preparado en data/temp/reparacion y se coloca al arrancar la próxima vez.
 
 Nunca borra nada y solo escribe en esas carpetas: los mods y las opciones del jugador no se tocan.
@@ -172,6 +173,19 @@ def completar(config, faltan: dict[str, list], progreso=None, cancelado=None, da
 	if act.comparar_versiones(info.version, config.version_actual) != 0:
 		from ..nucleo.i18n import tr
 		raise act.ErrorActualizacion(tr("La versión publicada es la {v}: actualiza el juego y llegará todo.").format(v=info.version))
+	# 1.4.9: primero, solo los trozos del paquete que hacen falta (unos megas en vez de 640). Si el servidor no da trozos
+	# o algo no cuadra, se baja el paquete entero, como antes (juego/servicios/descarga_parcial.py).
+	from . import descarga_parcial
+	pendientes = _data(data).joinpath(*PENDIENTES)
+	try:
+		n = descarga_parcial.bajar(descarga_parcial.pedidor_http(config, info.url_zip), info.tamano, faltan, pendientes, progreso, cancelado)
+		log.info("Completados %d archivos bajando solo sus trozos del paquete", n)
+		return aplicar_pendientes(data)
+	except descarga_parcial.SinTrozos as error:
+		if cancelado is not None and cancelado():
+			raise act.ErrorCancelado(act._("Descarga cancelada. Podrá continuarla más tarde.")) from error
+		log.warning("No se pudo bajar solo lo que falta (%s): se baja el paquete entero", error)
+		shutil.rmtree(pendientes, ignore_errors=True)
 	ruta_zip = act.descargar(config, info, progreso, cancelado)
 	act.verificar_paquete(ruta_zip, info)
 	try:

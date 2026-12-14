@@ -83,7 +83,7 @@ class MenuPrincipal(Menu):
 			Opcion(tr("Mods"), lambda: app.poner(MenuMods(app)), tr("Los mods instalados: actívalos o desactívalos y lee qué trae cada uno.")),
 			Opcion(tr("Tu perfil"), lambda: mostrar_perfil(app), tr("Tus partidas, victorias, bajas, campañas, medallas y tutoriales hechos.")),
 			Opcion(tr("Completar la actualización"), lambda: completar_recursos(app),
-				   tr("La actualización automática no copió todos los archivos de esta versión. Descarga el paquete de la versión y copia solo lo que falta."),
+				   tr("La actualización automática no copió todos los archivos de esta versión. Descarga solo los que faltan y los pone en su sitio."),
 				   visible=lambda: bool(getattr(app, "recursos_faltan", None))),
 			Opcion(tr("Acerca de y actualizaciones"), lambda: app.poner(MenuAcerca(app)), tr("La versión, el autor, la licencia, los créditos y buscar actualizaciones.")),
 			Opcion(tr("Salir"), lambda: confirmar(app, tr("¿Salir de {n}?").format(n=NOMBRE), app.salir), tr("Cierra el juego. Pregunta antes.")),
@@ -1718,7 +1718,7 @@ def completar_recursos(app) -> None:
 
 	h = threading.Thread(target=trabajo, daemon=True, name="completar-recursos")
 	h.start()
-	app.voz.decir(tr("Descargando el paquete de la versión {v} para completar {n} archivos. Pulsa cualquier tecla para saber cómo va; Escape la cancela.").format(
+	app.voz.decir(tr("Descargando lo que falta de la versión {v}: {n} archivos. Pulsa cualquier tecla para saber cómo va; Escape la cancela.").format(
 		v=VERSION, n=len(faltan)), True)
 	app.poner(EsperaHilo(app, h, despues, estado=lambda: prog["texto"], cancelar=lambda: prog.__setitem__("cancelada", True)))
 
