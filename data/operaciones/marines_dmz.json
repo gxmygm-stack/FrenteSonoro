@@ -1,0 +1,56 @@
+{
+ "id": "marines_dmz",
+ "orden": 27,
+ "nombre": "La zona desmilitarizada",
+ "guerra": "vietnam",
+ "descripcion": "1966 a 1969: el valle del Song Ngan, Con Thien, Dai Do y el valle del Da Krong. Los marines cierran el paso a las divisiones que bajan del norte.",
+ "narracion": "La línea que partía Vietnam en dos se llamaba zona desmilitarizada, y era el lugar más militarizado del mundo. Al sur, los marines del I Cuerpo esperan a las divisiones que la cruzan.",
+ "tickets": 160,
+ "batallones": 4,
+ "fases": [
+  {
+   "mapa": "v_hastings",
+   "nombre": "El valle de los Helicópteros",
+   "narracion": "Julio de 1966. Los CH-46 bajan al valle del Song Ngan.",
+   "hora": "dia",
+   "clima": "despejado"
+  },
+  {
+   "mapa": "v_con_thien",
+   "nombre": "Con Thien",
+   "narracion": "Julio de 1967. La emboscada del Mercado.",
+   "hora": "dia",
+   "clima": "despejado"
+  },
+  {
+   "mapa": "v_dai_do",
+   "nombre": "Dai Do",
+   "narracion": "Abril de 1968. Aldea por aldea al otro lado del Bo Dieu.",
+   "hora": "dia",
+   "clima": "despejado"
+  },
+  {
+   "mapa": "v_dewey_canyon",
+   "nombre": "El valle del Da Krong",
+   "narracion": "Febrero de 1969. De cresta en cresta hasta la frontera de Laos.",
+   "hora": "dia",
+   "clima": "niebla"
+  }
+ ],
+ "refuerzos": {
+  "A": {
+   "tipo": "b52",
+   "nombre": "Bombarderos B-52, misión Arc Light"
+  },
+  "B": {
+   "tipo": "artilleria_pesada",
+   "nombre": "La artillería del otro lado del río Ben Hai"
+  }
+ },
+ "final_A": "Las divisiones norvietnamitas vuelven al otro lado de la zona desmilitarizada.",
+ "final_B": "El norte sigue bajando por las montañas.",
+ "bandos": {
+  "A": "Cuerpo de Marines",
+  "B": "Vietnam del Norte"
+ }
+}

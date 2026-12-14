@@ -1,0 +1,15 @@
+[
+ {
+  "name": "motor_helicoptero_tandem",
+  "sid": "84472",
+  "start": 4.4,
+  "dur": 4.0,
+  "ch": 1,
+  "loop": true,
+  "lufs_in": -34.85420496707103,
+  "gain": 12.021251020260957,
+  "peak": -1.5,
+  "srcch": 2,
+  "trimmed": true
+ }
+]

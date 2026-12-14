@@ -1,0 +1,42 @@
+{
+ "id": "camboya_ripcord",
+ "orden": 28,
+ "nombre": "Camboya y el A Shau",
+ "guerra": "vietnam",
+ "descripcion": "1970: la entrada en el Anzuelo de Camboya y el asedio de la base de fuego Ripcord. Las últimas grandes ofensivas del Ejército de Estados Unidos.",
+ "narracion": "Mil novecientos setenta. Estados Unidos ya se está yendo de Vietnam, pero antes quiere golpear los santuarios del enemigo y sus caminos por las montañas.",
+ "tickets": 150,
+ "batallones": 3,
+ "fases": [
+  {
+   "mapa": "v_fishhook",
+   "nombre": "El Anzuelo",
+   "narracion": "Mayo de 1970. La caballería aérea y los blindados entran en Camboya.",
+   "hora": "dia",
+   "clima": "despejado"
+  },
+  {
+   "mapa": "v_ripcord",
+   "nombre": "Ripcord",
+   "narracion": "Julio de 1970. Veintitrés días de asedio en una cima.",
+   "hora": "amanecer",
+   "clima": "niebla"
+  }
+ ],
+ "refuerzos": {
+  "A": {
+   "tipo": "b52",
+   "nombre": "Bombarderos B-52"
+  },
+  "B": {
+   "tipo": "artilleria_pesada",
+   "nombre": "Morteros desde las crestas"
+  }
+ },
+ "final_A": "Los santuarios quedan vacíos por un tiempo.",
+ "final_B": "El enemigo se repliega y vuelve, como siempre.",
+ "bandos": {
+  "A": "Estados Unidos",
+  "B": "Vietnam del Norte"
+ }
+}

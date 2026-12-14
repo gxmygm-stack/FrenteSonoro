@@ -1,0 +1,69 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "v_kontum",
+ "orden": 183,
+ "nombre": "Kontum",
+ "descripcion": "Mayo de 1972, ofensiva de Pascua. Los carros norvietnamitas atacan la ciudad de las Tierras Altas; los survietnamitas, con asesores estadounidenses, helicópteros con misiles TOW y bombarderos B-52, la sostienen.",
+ "guerra": "vietnam",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "",
+ "tamano": 1400,
+ "semilla": 5954,
+ "relieve": 0.5,
+ "num_banderas": 5,
+ "num_pueblos": 3,
+ "vegetacion": 0.5,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "El aeródromo de Kontum",
+  "La ciudad de Kontum",
+  "El paso de Chu Pao",
+  "La cresta de los Cohetes",
+  "Tan Canh"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Vietnam del Sur",
+   "nacion": "vietnam_sur",
+   "vehiculos": {
+    "antiaereo": ""
+   }
+  },
+  "B": {
+   "nombre": "Vietnam del Norte",
+   "nacion": "vietnam_norte",
+   "vehiculos": {
+    "caza": "",
+    "bombardero": ""
+   }
+  }
+ },
+ "nombres_pueblos": [
+  "Kontum",
+  "Tan Canh",
+  "Dak To"
+ ],
+ "helicopteros": true,
+ "aniversario": "1972-05-14",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "La cresta de los Cohetes",
+   "nombre": "Los primeros misiles desde un helicóptero",
+   "texto": "En mayo de 1972, los Huey del equipo Hawk's Claw destruyeron por aquí carros enemigos con misiles TOW: el primer uso en combate de misiles antitanque lanzados desde un helicóptero."
+  }
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "despejado",
+  "estados": {
+   "despejado": 3,
+   "lluvia": 2
+  }
+ }
+}

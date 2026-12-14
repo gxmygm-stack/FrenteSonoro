@@ -1,0 +1,62 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "v_dewey_canyon",
+ "orden": 178,
+ "nombre": "Valle del Da Krong (Operación Dewey Canyon)",
+ "descripcion": "Enero a marzo de 1969. El 9.º de Marines avanza de cresta en cresta y de base de fuego en base de fuego, bajo la llovizna, hasta cortar la ruta del enemigo en la frontera de Laos.",
+ "guerra": "vietnam",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "montana",
+ "tamano": 1500,
+ "semilla": 13270,
+ "relieve": 0.9,
+ "num_banderas": 5,
+ "num_pueblos": 0,
+ "vegetacion": 1.0,
+ "aviacion": true,
+ "armada": false,
+ "blindados": false,
+ "nombres_banderas": [
+  "La base de fuego Cunningham",
+  "La base de fuego Razor",
+  "La colina 1175",
+  "Co Ka Leuye",
+  "La ruta 922"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Cuerpo de Marines",
+   "nacion": "usmc_vietnam"
+  },
+  "B": {
+   "nombre": "Vietnam del Norte",
+   "nacion": "vietnam_norte",
+   "vehiculos": {
+    "caza": "",
+    "bombardero": ""
+   }
+  }
+ },
+ "helicopteros": true,
+ "aniversario": "1969-01-22",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Co Ka Leuye",
+   "nombre": "El asalto del teniente Fox",
+   "texto": "El 22 de febrero de 1969, el primer teniente Wesley Fox, herido, dirigió aquí el asalto de su compañía contra un batallón atrincherado. Medalla de Honor."
+  }
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "niebla",
+  "estados": {
+   "niebla": 3,
+   "lluvia": 3,
+   "despejado": 1
+  }
+ }
+}

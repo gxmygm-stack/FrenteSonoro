@@ -208,6 +208,23 @@ def variantes_arma(id_generico: str, id_nacion: str) -> list[str]:
 	return [a for a in lista if a in armas()]
 
 
+def arma_de_fecha(id_arma: str, fecha: str = "") -> str:
+	"""1.4.11: la variante de un arma para la fecha de la batalla («AAAA-MM-DD»). «variantes_por_fecha» de la ficha dice
+	desde qué fecha se usa otra (el M16A1 con cargador de 30 desde 1970). Sin fecha, la de siempre."""
+	if not fecha:
+		return id_arma
+	d = armas().get(id_arma, {})
+	# «variantes_antes_de»: hasta esa fecha se usaba otra (los marines, el M14 antes de abril de 1967).
+	for hasta, otra in sorted((d.get("variantes_antes_de") or {}).items()):
+		if str(fecha) < str(hasta) and otra in armas():
+			return otra
+	elegida = id_arma
+	for desde, otra in sorted((d.get("variantes_por_fecha") or {}).items()):
+		if str(fecha) >= str(desde) and otra in armas():
+			elegida = otra
+	return elegida
+
+
 def arma_nacional(id_arma: str, id_nacion: str) -> str:
 	if not id_nacion or armas().get(id_arma, {}).get("base"):
 		return id_arma

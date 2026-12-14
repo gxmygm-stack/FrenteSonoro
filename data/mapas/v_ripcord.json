@@ -1,0 +1,60 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "v_ripcord",
+ "orden": 180,
+ "nombre": "Base de fuego Ripcord",
+ "descripcion": "Julio de 1970. En una cima pelada al borde del valle del A Shau, la 101.ª Aerotransportada resiste veintitrés días de asedio, abastecida solo por helicóptero.",
+ "guerra": "vietnam",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "montana",
+ "tamano": 1100,
+ "semilla": 6757,
+ "relieve": 1.0,
+ "num_banderas": 4,
+ "num_pueblos": 0,
+ "vegetacion": 0.8,
+ "aviacion": true,
+ "armada": false,
+ "blindados": false,
+ "nombres_banderas": [
+  "La cima de Ripcord",
+  "La colina 902",
+  "La colina 805",
+  "La colina 1000"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Estados Unidos",
+   "nacion": "eeuu_vietnam"
+  },
+  "B": {
+   "nombre": "Vietnam del Norte",
+   "nacion": "vietnam_norte",
+   "vehiculos": {
+    "caza": "",
+    "bombardero": ""
+   }
+  }
+ },
+ "helicopteros": true,
+ "aniversario": "1970-07-01",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "La cima de Ripcord",
+   "nombre": "Donde cayó el teniente coronel Lucas",
+   "texto": "El teniente coronel Andre Lucas dirigió la defensa desde el aire y desde esta cima, y murió por un mortero el 23 de julio de 1970, durante la evacuación. Medalla de Honor."
+  }
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "niebla",
+  "estados": {
+   "despejado": 3,
+   "niebla": 2
+  }
+ }
+}

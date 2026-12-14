@@ -5919,3 +5919,13 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
 - Cambios: se usa entero (0,52 segundos); pasado a mono; silencio inicial quitado y fundido de salida; volumen ajustado (+3,04 dB, pico a -1,50 dBFS).
 - Nota: El barrido de un arma larga en el aire: un palo largo y fino y una caña de bambú movidos deprisa, grabados de verdad.
+
+## motor_helicoptero_tandem.ogg
+
+- Clave: motor_helicoptero_tandem (El helicóptero de dos rotores CH-46 Sea Knight de los marines (1.4.11): el golpeteo grave de los dos rotores en tándem y las turbinas.)
+- Original: Chinook rotor slap in high wind.aif
+- Autor: surrey_film
+- Página: https://freesound.org/people/surrey_film/sounds/84472/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 4,40, 4,00 segundos de duración; pasado a mono; convertido en bucle sin cortes con un fundido cruzado de 1,20 segundos; graves por debajo de 45 Hz atenuados; volumen ajustado (+12,02 dB, pico a -1,50 dBFS).
+- Nota: No hay en CC0 grabaciones del CH-46. Es un CH-47 Chinook de la RAF, el otro gran helicóptero de dos rotores en tándem, grabado de noche en Hankley Common (Surrey) mientras pasa: se oye el golpeteo de los rotores y las turbinas. Se ha tomado el tramo más estable y cerrado en bucle.

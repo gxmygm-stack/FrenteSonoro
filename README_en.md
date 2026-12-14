@@ -181,9 +181,9 @@ Since 1.4.8 the game has its own physics, identical in the offline game and on t
 
 ### Ways to play
 
-- **Campaigns:** nineteen narrated campaigns, with characters, medals and progress. Sixteen are from both sides of the Second World War and Vietnam, with 139 missions (five of them about Polish soldiers: from Westerplatte and No. 303 Squadron to Monte Cassino, Falaise and Berlin; and "Eight Years", about Chinese soldiers, from Shanghai to Burma), and three are original stories.
-- **Historical battles:** 73 battles in real places, from Omaha Beach, Westerplatte, the Sihang Warehouse in Shanghai, Hengyang, Stalingrad or Iwo Jima to Ia Drang, Khe Sanh or Dien Bien Phu. Choose a side and play.
-- **Operations:** twenty-five operations that chain historical battles, with continuity from one to the next and reinforcements.
+- **Campaigns:** twenty-one narrated campaigns, with characters, medals and progress. Eighteen are from both sides of the Second World War and Vietnam, with 151 missions (five of them about Polish soldiers: from Westerplatte and No. 303 Squadron to Monte Cassino, Falaise and Berlin; and "Eight Years", about Chinese soldiers, from Shanghai to Burma; and two more about the United States in Vietnam: the Marines from 1965 to 1969 and the last years, from 1970 to 1972), and three are original stories.
+- **Historical battles:** 84 battles in real places, from Omaha Beach, Westerplatte, the Sihang Warehouse in Shanghai, Hengyang, Stalingrad or Iwo Jima to Ia Drang, Khe Sanh or Dien Bien Phu. Choose a side and play.
+- **Operations:** twenty-nine operations that chain historical battles, with continuity from one to the next and reinforcements.
 - **Conquest and team deathmatch**, on six standard maps and the 73 historical ones.
 - **Custom quick match:** maps up to 4,000 metres, the army of each side, up to 64 soldiers per team, time of day, weather and vehicles.
 - **Single missions** with chained objectives (capture, defend, sabotage, rescue, infiltrate, hunt snipers...) and the ones you create.
@@ -442,8 +442,10 @@ The build runs the tests again and also starts the compiled game in self-test mo
 - `herramientas\datos_segunda_guerra.py` and `datos_vietnam.py`: armies, weapons, vehicles and sound keys.
 - `herramientas\datos_polonia.py`: the three Polish armies and the Germany of 1939-1940. It only adds its own data; if `datos_segunda_guerra.py` is run again, run it afterwards.
 - `herramientas\datos_china.py`: the two Chinese armies and the Japan of 1937-1938, with the same rules as `datos_polonia.py`.
+- `herramientas\datos_usmc_vietnam.py`: the Marine Corps in Vietnam (with the M14 before April 1967), its vehicles and the XM177 with a 30-round magazine from 1970.
+- `herramientas\datos_apellidos.py`: the soldiers' surnames for each army, including the mods' armies. After `datos_segunda_guerra.py`, run `datos_polonia.py`, `datos_china.py`, `datos_usmc_vietnam.py` and this one.
 - `herramientas\datos_fisica.py`: the realistic physics data (muzzle velocity, ballistic coefficient and penetration of the weapons; mass and armour by faces of the vehicles). It can be run as many times as needed; run it again after any of the armies' `datos_*.py`. With `--comprobar` it only says whether anything is missing.
-- `herramientas\crear_mapas_historicos.py`: the maps of the 73 historical battles.
+- `herramientas\crear_mapas_historicos.py`: the maps of the 84 historical battles.
 - `herramientas\crear_campanas.py [id] [--mod folder]`: campaigns from the scripts in `herramientas\historia` (see [docs/guia_guion_campanas.md](docs/guia_guion_campanas.md)).
 - `herramientas\crear_perfiles.py`: the player profiles.
 - `herramientas\generar_voces.py --motor <model> --idioma es,en [--solo keys] [--narrador] [--mod folder]`: recorded voices and narration.

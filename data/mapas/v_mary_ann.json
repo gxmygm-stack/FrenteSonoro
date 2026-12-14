@@ -1,0 +1,61 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "v_mary_ann",
+ "orden": 182,
+ "nombre": "Base de fuego Mary Ann",
+ "descripcion": "28 de marzo de 1971, de madrugada. En una cresta tranquila de Quang Tin, unos cincuenta zapadores del Viet Cong cruzan las alambradas de una base confiada.",
+ "guerra": "vietnam",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "montana",
+ "tamano": 900,
+ "semilla": 7794,
+ "relieve": 0.7,
+ "num_banderas": 5,
+ "num_pueblos": 0,
+ "vegetacion": 0.8,
+ "aviacion": true,
+ "armada": false,
+ "blindados": false,
+ "nombres_banderas": [
+  "El centro de operaciones",
+  "La artillería del sur",
+  "El helipuerto central",
+  "Las alambradas del noroeste",
+  "El barranco de los zapadores"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Estados Unidos",
+   "nacion": "eeuu_vietnam"
+  },
+  "B": {
+   "nombre": "Viet Cong",
+   "nacion": "viet_cong",
+   "vehiculos": {
+    "caza": "",
+    "bombardero": ""
+   }
+  }
+ },
+ "helicopteros": true,
+ "aniversario": "1971-03-28",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "El helipuerto central",
+   "nombre": "La base que cayó en minutos",
+   "texto": "Tras esta noche, el Ejército sancionó a seis oficiales, entre ellos al general que mandaba la división: un caso único en la guerra."
+  }
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "niebla",
+  "estados": {
+   "niebla": 3,
+   "despejado": 1
+  }
+ }
+}

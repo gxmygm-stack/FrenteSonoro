@@ -5501,6 +5501,20 @@
    "respaldo": "motor_bombardero"
   },
   {
+   "clave": "motor_helicoptero_tandem",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "El helicóptero de dos rotores CH-46 Sea Knight de los marines (1.4.11): el golpeteo grave de los dos rotores en tándem y las turbinas.",
+   "receta": "helicóptero grande de dos rotores en tándem, golpeteo grave de palas y turbinas",
+   "params": {
+    "duracion": 4.0,
+    "lufs": -15.0
+   },
+   "variantes": 1,
+   "respaldo": "motor_helicoptero"
+  },
+  {
    "clave": "motor_helicoptero_ataque",
    "categoria": "vehiculos",
    "grupo": "Vehículos",

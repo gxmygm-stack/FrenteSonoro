@@ -2,6 +2,31 @@
 
 Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue la idea de «Keep a Changelog» y las versiones siguen el versionado semántico. Las novedades para jugadores, en lenguaje sencillo, están en data/docs/novedades.html.
 
+## 1.4.11 (en preparación)
+
+### Estados Unidos en Vietnam (foro, Def-Leppard: «hay tres campañas de vietnamitas y solo una de americanos»)
+
+- Dos campañas nuevas, investigadas con las historias oficiales de la USMC History Division y del Centro de Historia Militar del Ejército (adjuntos/investigacion_vietnam_1411.md), con narración grabada en español e inglés y textos en chino:
+  - «Marines en el norte» (vn_marines, 6 misiones): una sección de marines del I Cuerpo de 1965 a 1969: Van Tuong (Starlite), el valle de los Helicópteros (Hastings), el Mercado en Con Thien (Buffalo), la noche de Dong Son (Swift), Dai Do y la ruta 922 (Dewey Canyon).
+  - «Los últimos años» (vn_ultimos, 6 misiones): de 1970 a 1972, el Anzuelo de Camboya, Ripcord, Lam Son 719, Mary Ann y, como radio de un equipo de asesores con los survietnamitas («aliados»), An Loc y Kontum.
+- Once batallas históricas nuevas (84 en total), con banderas en lugares reales, clima, fecha y un lugar histórico escondido cada una: Van Tuong, el valle del Song Ngan, Con Thien, el valle de Que Son, Dai Do, el valle del Da Krong, el Anzuelo, Ripcord, la ruta 9 hacia Laos, Mary Ann y Kontum. Sin cazas norvietnamitas, que no volaron sobre esas batallas («extra_B»: sin caza ni bombardero; también en la misión de An Loc).
+- Cuatro operaciones nuevas (29 en total): «Los marines en la costa», «La zona desmilitarizada», «Camboya y el A Shau» y «Los últimos combates».
+- Ejército nuevo «Cuerpo de Marines (Vietnam)» (usmc_vietnam, herramientas/datos_usmc_vietnam.py): su fusil, «m16a1_usmc», es el M14 antes del 1 de abril de 1967 («variantes_antes_de», datos.arma_de_fecha); tirador M40; tractor anfibio LVTP-5, helicóptero CH-46 Sea Knight, UH-1E artillado y A-4 Skyhawk; sin Sheridan.
+- Sonido nuevo motor_helicoptero_tandem para el CH-46 (con respaldo en el del Huey), sintético y con una grabación real CC0 de un Chinook en el pack real.
+
+### El cargador de 30 del M16 (Def-Leppard)
+
+- Investigado: el cargador de 30 existió desde finales de 1967-1969, pero en Vietnam lo llevaron casi solo las fuerzas especiales (SOG, SEAL) y no sustituyó al de 20 hasta mediados de los setenta. El M16 del fusilero sigue con 20 en toda la guerra; la carabina XM177 de la clase comando lleva el de 30 en las batallas desde 1970 («xm177_30», «variantes_por_fecha»).
+- La simulación sabe la fecha de la batalla (sim.fecha: opción «fecha» o la «fecha» o el «aniversario» del mapa) y entidades.ranuras_de_clase da la variante de época de cada arma.
+
+### Obras (foro, Def-Leppard: «le doy y me manda a otro lado»)
+
+- Control+K elegía siempre la obra pendiente más cercana a donde estabas en ese momento: con varias juntas, al acercarte a una, otra quedaba más cerca y te cambiaba el destino. Ahora la obra que te dijo se queda como tuya (logistica._obra_de) hasta que se construye; si estás junto a otra pendiente, construyes esa; al elegir, prefiere una de tu lado del frente y una que no tenga ya un ingeniero bot, y los bots no cogen la que eligió una persona. El aviso pone la baliza en la obra («Tu obra es…, la baliza te lleva»).
+
+### Pruebas
+
+- pruebas/test_1411_obras_m16.py (y las de mapas, operaciones y campañas existentes, que ya cubren los 84 mapas y las 29 operaciones).
+
 ## 1.4.10, 2026-12-14
 
 ### Tu escuadra y los vehículos (foro: tyrion-lannister, Def-Leppard y miguelo)

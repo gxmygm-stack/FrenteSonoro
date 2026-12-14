@@ -229,15 +229,43 @@ class Logistica:
 			return False
 		if not s.vivo or s.vehiculo is not None:
 			return False
-		o, d = self.obra_cercana(s.pos)
+		radio = float(co.get("radio_trabajo", 4.0))
+		o, d = self._obra_de(s, radio)
 		if o is None:
 			self._aviso(s, "obra_ninguna")
 			return False
-		radio = float(co.get("radio_trabajo", 4.0))
 		if d > radio + 1.5:
 			self._aviso(s, "obra_lejos", nombre=o["nombre"], obra=o["tipo"], pos=list(o["pos"]), metros=round(d))
 			return False
 		return self._empezar(s, o)
+
+	def _obra_de(self, s, radio: float):
+		"""1.4.11 (foro, Def-Leppard): la obra que se le dijo a esta persona se mantiene hasta que se construye, en vez de
+		cambiar a la que quede más cerca al ir hacia ella (con varias juntas, al acercarse a una «te mandaba a otro lado»).
+		Si ya estás junto a otra pendiente, vale esa. Al elegir, mejor una de tu lado del frente que una junto a una
+		bandera enemiga."""
+		elegida = next((x for x in self.obras if x["id"] == s.__dict__.get("obra_elegida") and not x["hecha"]), None)
+		junto, dj = self.obra_cercana(s.pos)
+		if junto is not None and dj <= radio + 1.5:
+			s.__dict__["obra_elegida"] = junto["id"]
+			return junto, dj
+		if elegida is not None:
+			return elegida, math.hypot(elegida["pos"][0] - s.pos[0], elegida["pos"][1] - s.pos[1])
+		pendientes = [x for x in self.obras if not x["hecha"]]
+		if not pendientes:
+			return None, 1e9
+		sim = self.sim
+
+		def enemiga(o) -> bool:
+			if not sim.banderas:
+				return False
+			b = min(sim.banderas, key=lambda b: math.hypot(b["pos"][0] - o["pos"][0], b["pos"][1] - o["pos"][1]))
+			return b["dueño"] not in (s.equipo, "neutral", "")
+
+		tomadas = set(self.bots_obra.values())
+		o = min(pendientes, key=lambda o: (enemiga(o), o["id"] in tomadas, math.hypot(o["pos"][0] - s.pos[0], o["pos"][1] - s.pos[1])))
+		s.__dict__["obra_elegida"] = o["id"]
+		return o, math.hypot(o["pos"][0] - s.pos[0], o["pos"][1] - s.pos[1])
 
 	def _empezar(self, s, o: dict) -> bool:
 		tipo = self.c.get("obras", {}).get("tipos", {}).get(o["tipo"], {})
@@ -346,6 +374,8 @@ class Logistica:
 			o, d = self.obra_cercana(s.pos)
 			if o is None or d > radio_bots or any(v == o["id"] for v in self.bots_obra.values()):
 				continue
+			if any(not p.es_bot and p.__dict__.get("obra_elegida") == o["id"] for p in sim.soldados.values()):
+				continue                                  # esa la va a hacer la persona (1.4.11)
 			if o["pagada"] not in ("", s.equipo):
 				continue
 			b = min(sim.banderas, key=lambda b: math.hypot(b["pos"][0] - o["pos"][0], b["pos"][1] - o["pos"][1])) if sim.banderas else None

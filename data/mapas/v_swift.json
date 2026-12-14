@@ -1,0 +1,67 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "v_swift",
+ "orden": 176,
+ "nombre": "Valle de Que Son (Operación Swift)",
+ "descripcion": "4 de septiembre de 1967. Antes del amanecer, una división norvietnamita ataca a los marines en las aldeas de Dong Son, entre arrozales y setos de bambú.",
+ "guerra": "vietnam",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "tropical",
+ "tamano": 1200,
+ "semilla": 5022,
+ "relieve": 0.4,
+ "num_banderas": 5,
+ "num_pueblos": 3,
+ "vegetacion": 0.6,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "El monte Nui Loc Son",
+  "Dong Son 1",
+  "Chau Lam",
+  "El perímetro de la Compañía I",
+  "Dong Son 2"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Cuerpo de Marines",
+   "nacion": "usmc_vietnam"
+  },
+  "B": {
+   "nombre": "Vietnam del Norte",
+   "nacion": "vietnam_norte",
+   "vehiculos": {
+    "caza": "",
+    "bombardero": ""
+   }
+  }
+ },
+ "nombres_pueblos": [
+  "Dong Son",
+  "Chau Lam",
+  "Que Son"
+ ],
+ "helicopteros": true,
+ "aniversario": "1967-09-04",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Dong Son 1",
+   "nombre": "Donde cayó el capellán Capodanno",
+   "texto": "El capellán Vincent Capodanno, herido varias veces, siguió atendiendo a los marines caídos y murió protegiendo a un sanitario. Medalla de Honor."
+  }
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "lluvia",
+  "estados": {
+   "lluvia": 2,
+   "despejado": 2,
+   "niebla": 1
+  }
+ }
+}

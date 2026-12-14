@@ -1,0 +1,65 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "v_fishhook",
+ "orden": 179,
+ "nombre": "El Anzuelo (Camboya)",
+ "descripcion": "1 de mayo de 1970. Tras el bombardeo de los B-52, la caballería aérea y los blindados entran en Camboya a por los santuarios del enemigo.",
+ "guerra": "vietnam",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "selva",
+ "tamano": 1500,
+ "semilla": 7862,
+ "relieve": 0.2,
+ "num_banderas": 5,
+ "num_pueblos": 2,
+ "vegetacion": 0.8,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "La base de fuego de la frontera",
+  "La zona de aterrizaje del primer asalto",
+  "La plantación de Snuol",
+  "Rock Island East",
+  "La Ciudad"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Estados Unidos",
+   "nacion": "eeuu_vietnam"
+  },
+  "B": {
+   "nombre": "Vietnam del Norte",
+   "nacion": "vietnam_norte",
+   "vehiculos": {
+    "caza": "",
+    "bombardero": ""
+   }
+  }
+ },
+ "nombres_pueblos": [
+  "Snuol",
+  "Memot"
+ ],
+ "helicopteros": true,
+ "aniversario": "1970-05-01",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "La Ciudad",
+   "nombre": "Los almacenes de la Ciudad",
+   "texto": "La Compañía C del 1.er Batallón del 5.º de Caballería encontró aquí un complejo de más de cuatrocientas chozas, con hospital y almacenes: el mayor depósito enemigo hallado hasta entonces."
+  }
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "despejado",
+  "estados": {
+   "despejado": 3,
+   "tormenta": 2
+  }
+ }
+}

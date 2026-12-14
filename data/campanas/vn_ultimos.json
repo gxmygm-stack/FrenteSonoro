@@ -1,0 +1,826 @@
+{
+ "formato": 1,
+ "id": "vn_ultimos",
+ "orden": 32,
+ "guerra": "vietnam",
+ "nacion": "eeuu_vietnam",
+ "nombre": {
+  "es": "Los últimos años",
+  "en": "The Last Years",
+  "zh": "最后的岁月"
+ },
+ "descripcion": {
+  "es": "De 1970 a 1972, cuando Estados Unidos ya se está yendo de Vietnam: la entrada en Camboya, el asedio de la base de fuego Ripcord, los helicópteros de Lam Son 719, la noche de los zapadores en Mary Ann y, con los asesores, la ofensiva de Pascua en An Loc y Kontum. Un recluta de Detroit que no quería ir, un sargento de Kentucky en su tercer periodo, un sanitario de Puerto Rico y un piloto navajo de Huey.",
+  "en": "From 1970 to 1972, when the United States is already leaving Vietnam: the incursion into Cambodia, the siege of Fire Support Base Ripcord, the helicopters of Lam Son 719, the night of the sappers at Mary Ann and, with the advisers, the Easter Offensive at An Loc and Kontum. A draftee from Detroit who didn't want to go, a Kentucky sergeant on his third tour, a medic from Puerto Rico and a Navajo Huey pilot.",
+  "zh": "1970年至1972年，美国已经在撤出越南：进入柬埔寨、里普科德火力基地之围、蓝山719行动中的直升机、玛丽安基地的工兵之夜，以及与顾问们一起经历的安禄和昆嵩复活节攻势。一个不想去打仗的底特律应征兵、一个第三次服役的肯塔基中士、一个波多黎各卫生员和一个驾驶休伊直升机的纳瓦霍飞行员。"
+ },
+ "personajes": [
+  {
+   "id": "webb",
+   "nombre": "Especialista Marcus Webb",
+   "descripcion": {
+    "es": "Protagonista. Veinte años, de Detroit; su padre monta coches en la fábrica de Ford. Le llamaron a filas en 1969 y no quería ir. En 1972 vuelve como radio de un equipo de asesores.",
+    "en": "Protagonist. Twenty, from Detroit; his father builds cars at the Ford plant. He was drafted in 1969 and didn't want to go. In 1972 he comes back as the radioman of an advisory team.",
+    "zh": "主人公。二十岁，来自底特律；父亲在福特工厂装配汽车。他1969年被征召入伍，本不想去。1972年他作为一个顾问组的无线电兵重返越南。"
+   }
+  },
+  {
+   "id": "pruitt",
+   "nombre": "Sargento primero Earl Pruitt",
+   "descripcion": {
+    "es": "El jefe de sección. De un pueblo minero de Kentucky, en su tercer periodo en Vietnam. Masca tabaco, habla despacio y no promete nada que no pueda cumplir.",
+    "en": "The platoon sergeant. From a Kentucky mining town, on his third tour in Vietnam. He chews tobacco, speaks slowly and never promises what he can't deliver.",
+    "zh": "排军士。来自肯塔基的一个矿区小镇，这是他第三次到越南服役。嚼烟草，说话慢，从不许诺做不到的事。"
+   }
+  },
+  {
+   "id": "medina",
+   "nombre": "Especialista Tomás «Doc» Medina",
+   "descripcion": {
+    "es": "El sanitario de la sección. De Ponce, Puerto Rico; quería ser maestro. Lleva en el casco una estampa de la Virgen de la Monserrate.",
+    "en": "The platoon medic. From Ponce, Puerto Rico; he wanted to be a teacher. He carries a picture of Our Lady of Monserrate in his helmet.",
+    "zh": "排里的卫生员。来自波多黎各的庞塞，本想当老师。头盔里夹着一张蒙塞拉特圣母像。"
+   }
+  },
+  {
+   "id": "yazzie",
+   "nombre": "Suboficial Ben Yazzie",
+   "descripcion": {
+    "es": "Piloto de Huey. Navajo de Arizona; su abuelo fue uno de los marines que hablaban en clave navajo en la Segunda Guerra Mundial. Vuela bajo y canta en su lengua.",
+    "en": "A Huey pilot. A Navajo from Arizona; his grandfather was one of the Marines who spoke in the Navajo code in the Second World War. He flies low and sings in his own language.",
+    "zh": "休伊直升机飞行员。来自亚利桑那的纳瓦霍人；他祖父是二战中用纳瓦霍语传递密码的陆战队员之一。他飞得很低，会用母语唱歌。"
+   }
+  },
+  {
+   "id": "hai",
+   "nombre": "Teniente Nguyen Van Hai",
+   "descripcion": {
+    "es": "Oficial del ejército de Vietnam del Sur con el que trabajan los asesores en 1972. Estudió en Saigón para ser ingeniero. Habla un inglés de libro y pregunta siempre si los americanos se van a quedar.",
+    "en": "An officer of the South Vietnamese army whom the advisers work with in 1972. He studied engineering in Saigon. He speaks textbook English and always asks whether the Americans are going to stay.",
+    "zh": "1972年与顾问们共事的南越军军官。曾在西贡学习工程。他说一口书本式的英语，总是问美国人会不会留下来。"
+   }
+  }
+ ],
+ "prologo": {
+  "es": "Escucha. Es abril de 1970 y en la base de Phuoc Vinh hace un calor húmedo que pega la camisa a la espalda. En la radio de las Fuerzas Armadas suena una canción contra la guerra, y nadie la quita.\nMarcus Webb tiene veinte años y hace dos meses que llegó. En Detroit, su padre monta coches en la cadena de Ford; en las cartas le pide que no se haga el héroe. Marcus no tiene ninguna intención. Cuenta los días en un calendario que lleva en el casco: le quedan doscientos noventa.\nEl sargento primero Earl Pruitt está en su tercer periodo. Masca tabaco, escupe lejos y dice lo justo. «Aquí ya nadie quiere ser el último en morir», dice una noche. «Pues no lo seáis.»\nDoc Medina reparte pastillas contra la malaria y escribe a su novia de Ponce. En la pista, el suboficial Ben Yazzie revisa su Huey y canta bajito en navajo.\nEn Washington se habla de retirada, de vietnamización, de paz con honor. En la base se habla de Camboya. Mañana, dicen, se cruza la frontera.",
+  "en": "Listen. It is April 1970, and at the base at Phuoc Vinh the heat is so damp it glues your shirt to your back. Armed Forces Radio is playing an anti-war song, and nobody switches it off.\nMarcus Webb is twenty and arrived two months ago. In Detroit, his father builds cars on the Ford line; in his letters he asks him not to play the hero. Marcus has no intention of it. He counts the days on a calendar he keeps in his helmet: two hundred and ninety to go.\nSergeant First Class Earl Pruitt is on his third tour. He chews tobacco, spits a long way and says only what's needed. “Nobody here wants to be the last one to die,” he says one night. “So don't be.”\nDoc Medina hands out malaria pills and writes to his girl in Ponce. On the pad, Chief Warrant Officer Ben Yazzie checks over his Huey and sings softly in Navajo.\nIn Washington they talk of withdrawal, of Vietnamization, of peace with honour. At the base they talk of Cambodia. Tomorrow, they say, they cross the border.",
+  "zh": "听。这是1970年4月，福永基地湿热得让衬衫贴在背上。武装部队电台在放一首反战歌曲，没人去关。\n马库斯·韦伯二十岁，两个月前才到。在底特律，他父亲在福特的流水线上装配汽车；父亲在信里叫他别逞英雄。马库斯根本没这个打算。他在头盔里夹了一本日历，一天天地数：还剩两百九十天。\n一级军士长厄尔·普鲁伊特是第三次服役。他嚼着烟草，吐得老远，话只说该说的。“这里没人想当最后一个死的人。”一天晚上他说，“那就别当。”\n梅迪纳医生分发抗疟疾药，给庞塞的女朋友写信。停机坪上，准尉本·亚齐在检查他的休伊，用纳瓦霍语轻声唱着歌。\n华盛顿在谈撤军，谈越南化，谈体面的和平。基地里在谈柬埔寨。据说明天就要越过边境。"
+ },
+ "epilogo": {
+  "es": "Escucha. Es enero de 1973 y en París se firma la paz. En una cocina de Detroit, Marcus Webb oye la noticia por la radio mientras su padre fríe huevos. Ninguno de los dos dice nada. Luego el padre apaga el fuego, se sienta y le pone la mano en el brazo, como cuando era pequeño.\nEarl Pruitt se ha jubilado y ha vuelto a Kentucky, a un pueblo donde ya no queda mina. Ha escrito una sola carta: «No fuisteis los últimos. Me alegro.» Doc Medina es maestro en Ponce y en clase habla de geografía, nunca de la guerra. Ben Yazzie vuela helicópteros de rescate en el Gran Cañón y sigue cantando en navajo cuando baja hacia el río.\nDel teniente Hai no se sabe nada. Marcus le escribió dos veces a Kontum. La segunda carta volvió sin abrir.\nEn Vietnam la guerra durará todavía dos años más, sin americanos. En la cocina de Detroit huele a huevos fritos y a café. Marcus mira por la ventana la nieve sobre los coches aparcados y piensa en el calor, en el ruido de los rotores, en una ciudad de las Tierras Altas que resistió. Y en todos los que se quedaron allí, de los dos lados, sin calendario en el casco.",
+  "en": "Listen. It is January 1973, and in Paris the peace is being signed. In a Detroit kitchen, Marcus Webb hears the news on the radio while his father fries eggs. Neither of them says anything. Then his father turns off the stove, sits down and lays a hand on his arm, the way he did when Marcus was small.\nEarl Pruitt has retired and gone back to Kentucky, to a town where there is no longer a mine. He has written a single letter: “You weren't the last ones. I'm glad.” Doc Medina teaches school in Ponce and in class talks about geography, never about the war. Ben Yazzie flies rescue helicopters in the Grand Canyon and still sings in Navajo as he goes down towards the river.\nOf Lieutenant Hai, nothing is known. Marcus wrote to him twice in Kontum. The second letter came back unopened.\nIn Vietnam the war will go on for two more years, without Americans. The Detroit kitchen smells of fried eggs and coffee. Marcus looks out at the snow on the parked cars and thinks of the heat, of the sound of rotors, of a town in the Highlands that held. And of everyone who stayed there, on both sides, with no calendar in their helmet.",
+  "zh": "听。这是1973年1月，巴黎正在签署和平协定。在底特律的一间厨房里，马库斯·韦伯从收音机里听到这个消息，他父亲正在煎鸡蛋。两人都没说话。然后父亲关了火，坐下来，把手放在他胳膊上，就像他小时候那样。\n厄尔·普鲁伊特退了休，回到肯塔基一个已经没有矿的小镇。他只写过一封信：“你们不是最后一批。我很高兴。”梅迪纳医生在庞塞当老师，课上讲地理，从不讲战争。本·亚齐在大峡谷驾驶救援直升机，朝河谷下降时仍然用纳瓦霍语唱歌。\n关于海中尉，什么消息也没有。马库斯给昆嵩写过两次信。第二封信原封不动地退了回来。\n在越南，战争还要再打两年，没有美国人了。底特律的厨房里飘着煎蛋和咖啡的香味。马库斯望着窗外停着的汽车上的积雪，想起那里的炎热，想起旋翼的声音，想起高原上一座坚守住了的城市。还有所有留在那里的人，两边的人，头盔里没有日历。"
+ },
+ "misiones": [
+  {
+   "formato": 1,
+   "id": "vn_ultimos_1",
+   "nombre": {
+    "es": "El Anzuelo",
+    "en": "The Fishhook",
+    "zh": "鱼钩"
+   },
+   "plantilla": "asalto",
+   "mapa": "v_fishhook",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "v_fishhook",
+    "orden": 179,
+    "nombre": "El Anzuelo (Camboya)",
+    "descripcion": "1 de mayo de 1970. Tras el bombardeo de los B-52, la caballería aérea y los blindados entran en Camboya a por los santuarios del enemigo.",
+    "guerra": "vietnam",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "selva",
+    "tamano": 1500,
+    "semilla": 7862,
+    "relieve": 0.2,
+    "num_banderas": 5,
+    "num_pueblos": 2,
+    "vegetacion": 0.8,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "La base de fuego de la frontera",
+     "La zona de aterrizaje del primer asalto",
+     "La plantación de Snuol",
+     "Rock Island East",
+     "La Ciudad"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu_vietnam"
+     },
+     "B": {
+      "nombre": "Vietnam del Norte",
+      "nacion": "vietnam_norte",
+      "vehiculos": {
+       "caza": "",
+       "bombardero": ""
+      }
+     }
+    },
+    "nombres_pueblos": [
+     "Snuol",
+     "Memot"
+    ],
+    "helicopteros": true,
+    "aniversario": "1970-05-01",
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "La Ciudad",
+      "nombre": "Los almacenes de la Ciudad",
+      "texto": "La Compañía C del 1.er Batallón del 5.º de Caballería encontró aquí un complejo de más de cuatrocientas chozas, con hospital y almacenes: el mayor depósito enemigo hallado hasta entonces."
+     }
+    ],
+    "clima": {
+     "dinamico": true,
+     "inicial": "despejado",
+     "estados": {
+      "despejado": 3,
+      "tormenta": 2
+     }
+    }
+   },
+   "equipo_jugador": "A",
+   "dificultad": "facil",
+   "bots": {
+    "A": 10,
+    "B": 8
+   },
+   "tickets": {
+    "A": 210,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "capturar",
+     "bandera": 1
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 2
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 3
+    },
+    {
+     "tipo": "defender",
+     "bandera": 3,
+     "segundos": 90
+    }
+   ],
+   "semilla": 52101,
+   "briefing": {
+    "es": "Uno de mayo de 1970, el Anzuelo, en Camboya. Tras el bombardeo de los B-52, la 1.ª División de Caballería y el 11.º Regimiento de Caballería Blindada entran en los santuarios del Ejército de Vietnam del Norte. Toma una a una las banderas enemigas, de la zona de aterrizaje a la plantación de Snuol y a la Ciudad, y aguanta la última.",
+    "en": "The first of May 1970, the Fishhook, in Cambodia. After the B-52 strike, the 1st Cavalry Division and the 11th Armored Cavalry Regiment drive into the North Vietnamese Army's sanctuaries. Take the enemy flags one by one, from the landing zone to the Snuol plantation and the City, and hold the last.",
+    "zh": "1970年5月1日，柬埔寨“鱼钩”地区。B-52轰炸过后，第1骑兵师和第11装甲骑兵团开进北越军的庇护所。从着陆区到斯努尔种植园再到“城市”，逐一夺取敌方旗帜，并守住最后一面。"
+   },
+   "hora": "dia",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 1",
+    "en": "Chapter 1",
+    "zh": "第一章"
+   },
+   "narracion_inicio": {
+    "es": "Uno de mayo de 1970, al amanecer. Al otro lado de la frontera, la selva de Camboya tiembla bajo las bombas de treinta y seis B-52 que nadie ve: solo se oye un trueno largo que no termina y se nota en los dientes.\nA las diez, la caballería aérea y los blindados entran en el Anzuelo, un saliente de Camboya que se mete en Vietnam como un gancho. Dicen que ahí está el cuartel general del enemigo, la COSVN. Dicen muchas cosas.\nMarcus va en un M113 con la escotilla abierta, agarrado a la ametralladora. Pruitt, a su lado, escupe por la borda. «Si veis algo raro, decídmelo», dice. «Si veis algo normal, decídmelo también. Aquí lo normal es lo raro.»\nDelante, entre la selva y una plantación de caucho, está Snuol.",
+    "en": "The first of May 1970, at dawn. Across the border, the Cambodian jungle shakes under the bombs of thirty-six B-52s that nobody sees: all you hear is a long thunder that never ends, and you feel it in your teeth.\nAt ten o'clock, the air cavalry and the armour drive into the Fishhook, a salient of Cambodia that hooks into Vietnam. They say the enemy headquarters, COSVN, is in there. They say a lot of things.\nMarcus rides in an M113 with the hatch open, holding on to the machine gun. Pruitt, beside him, spits over the side. “If you see anything strange, tell me,” he says. “If you see anything normal, tell me too. Around here normal is strange.”\nAhead, between the jungle and a rubber plantation, lies Snuol.",
+    "zh": "1970年5月1日，黎明。边境那边，柬埔寨的丛林在三十六架看不见的B-52投下的炸弹中颤抖：只听见一阵长长的、没完没了的雷声，震得牙齿发麻。\n十点钟，空中骑兵和装甲部队开进了“鱼钩”——柬埔寨伸进越南的一块钩形突出部。据说敌人的总部“南方局”就在里面。据说的事情多了。\n马库斯坐在一辆M113上，舱盖开着，手握机枪。普鲁伊特在他旁边，往车外吐了一口。“看到什么怪事，告诉我。”他说，“看到什么正常的事，也告诉我。在这里，正常的才奇怪。”\n前方，丛林和橡胶园之间，就是斯努尔。"
+   },
+   "narracion_fin": {
+    "es": "El cuartel general enemigo no estaba. Se había ido días antes. Pero dos días después, una compañía de la caballería encontró en la selva una ciudad entera de chozas, con hospital, almacenes y montañas de arroz y de armas. La llamaron la Ciudad.\nMarcus ayuda a cargar fusiles capturados en un helicóptero. Hay tantos que pierde la cuenta. Doc Medina encuentra un cuaderno escolar con dibujos de flores y lo guarda sin decir nada.\nEn casa, dicen las cartas, hay protestas en las universidades, y en una de Ohio la Guardia Nacional ha disparado contra los estudiantes. Marcus lee la carta tres veces. Luego tacha un día más en el calendario del casco.",
+    "en": "The enemy headquarters was not there. It had left days before. But two days later, a cavalry company found a whole town of huts in the jungle, with a hospital, storehouses and mountains of rice and weapons. They called it the City.\nMarcus helps load captured rifles onto a helicopter. There are so many that he loses count. Doc Medina finds a school exercise book with drawings of flowers and keeps it without a word.\nBack home, say the letters, there are protests at the universities, and at one in Ohio the National Guard has fired on the students. Marcus reads the letter three times. Then he crosses off one more day on the calendar in his helmet.",
+    "zh": "敌人的总部不在那里。几天前就撤走了。但两天后，一个骑兵连在丛林里发现了一整座茅屋城镇，有医院、仓库，还有堆积如山的大米和武器。他们管它叫“城市”。\n马库斯帮着把缴获的步枪装上直升机。多得他数都数不清。梅迪纳医生找到一本画着花朵的小学作业本，一声不吭地收了起来。\n家里来信说，大学里在抗议，俄亥俄州一所大学的国民警卫队向学生开了枪。马库斯把信读了三遍。然后在头盔里的日历上又划掉一天。"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "vn_ultimos_2",
+   "nombre": {
+    "es": "Veintitrés días",
+    "en": "Twenty-Three Days",
+    "zh": "二十三天"
+   },
+   "plantilla": "evacuacion",
+   "mapa": "v_ripcord",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "v_ripcord",
+    "orden": 180,
+    "nombre": "Base de fuego Ripcord",
+    "descripcion": "Julio de 1970. En una cima pelada al borde del valle del A Shau, la 101.ª Aerotransportada resiste veintitrés días de asedio, abastecida solo por helicóptero.",
+    "guerra": "vietnam",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "montana",
+    "tamano": 1100,
+    "semilla": 6757,
+    "relieve": 1.0,
+    "num_banderas": 4,
+    "num_pueblos": 0,
+    "vegetacion": 0.8,
+    "aviacion": true,
+    "armada": false,
+    "blindados": false,
+    "nombres_banderas": [
+     "La cima de Ripcord",
+     "La colina 902",
+     "La colina 805",
+     "La colina 1000"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu_vietnam"
+     },
+     "B": {
+      "nombre": "Vietnam del Norte",
+      "nacion": "vietnam_norte",
+      "vehiculos": {
+       "caza": "",
+       "bombardero": ""
+      }
+     }
+    },
+    "helicopteros": true,
+    "aniversario": "1970-07-01",
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "La cima de Ripcord",
+      "nombre": "Donde cayó el teniente coronel Lucas",
+      "texto": "El teniente coronel Andre Lucas dirigió la defensa desde el aire y desde esta cima, y murió por un mortero el 23 de julio de 1970, durante la evacuación. Medalla de Honor."
+     }
+    ],
+    "clima": {
+     "dinamico": true,
+     "inicial": "niebla",
+     "estados": {
+      "despejado": 3,
+      "niebla": 2
+     }
+    }
+   },
+   "equipo_jugador": "A",
+   "dificultad": "normal",
+   "bots": {
+    "A": 9,
+    "B": 10
+   },
+   "tickets": {
+    "A": 150,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "defender",
+     "bandera": 0,
+     "segundos": 180
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 8
+    }
+   ],
+   "semilla": 52102,
+   "briefing": {
+    "es": "Julio de 1970, base de fuego Ripcord, valle del A Shau. La 101.ª División Aerotransportada resiste veintitrés días de asedio de la División 324B norvietnamita, abastecida solo por helicóptero. Defiende la zona de aterrizaje rodeada hasta que llegue la evacuación.",
+    "en": "July 1970, Fire Support Base Ripcord, the A Shau Valley. The 101st Airborne Division holds out for twenty-three days against the siege of the North Vietnamese 324B Division, supplied only by helicopter. Defend the surrounded landing zone until the evacuation arrives.",
+    "zh": "1970年7月，阿绍河谷里普科德火力基地。第101空降师仅靠直升机补给，顶住北越第324B师长达二十三天的围攻。守住被包围的着陆区，直到撤离部队到达。"
+   },
+   "hora": "dia",
+   "clima": "niebla",
+   "capitulo": {
+    "es": "Capítulo 2",
+    "en": "Chapter 2",
+    "zh": "第二章"
+   },
+   "narracion_inicio": {
+    "es": "Julio de 1970. La base de fuego Ripcord es una cima pelada al borde del valle del A Shau, con sacos terreros, cañones y un helipuerto. Alrededor, las crestas son más altas y están cubiertas de selva. Desde ellas, el enemigo ve todo lo que pasa en la base.\nHace semanas que caen morteros, sobre todo al amanecer. Todo llega en helicóptero: el agua, la munición, el correo. Cada vez que un Chinook baja, los morteros lo esperan.\nLa sección de Marcus ha llegado con el último relevo. Pruitt mira las crestas con los prismáticos y no dice nada durante un rato. Luego escupe. «Nos están contando», dice. Arriba, en la niebla, se oye el rotor de Yazzie, que trae a los heridos de la colina de enfrente.",
+    "en": "July 1970. Fire Support Base Ripcord is a bare summit on the edge of the A Shau Valley, with sandbags, guns and a helicopter pad. All around, the ridges are higher and covered in jungle. From them, the enemy can see everything that happens on the base.\nFor weeks mortars have been falling, mostly at dawn. Everything comes in by helicopter: water, ammunition, mail. Every time a Chinook comes down, the mortars are waiting for it.\nMarcus's platoon arrived with the last relief. Pruitt studies the ridges through his binoculars and says nothing for a while. Then he spits. “They're counting us,” he says. Above, in the fog, you can hear the rotor of Yazzie's Huey bringing in the wounded from the hill opposite.",
+    "zh": "1970年7月。里普科德火力基地是阿绍河谷边缘一座光秃秃的山顶，堆着沙袋，架着火炮，还有一个直升机坪。四周的山脊更高，覆盖着丛林。敌人在那里能看清基地里发生的一切。\n迫击炮弹已经落了好几个星期，大多在拂晓。所有东西都靠直升机运来：水、弹药、信件。每当一架“支奴干”降落，迫击炮就在等着它。\n马库斯的排是随最后一批轮换部队到达的。普鲁伊特用望远镜观察了一阵山脊，什么也没说。然后他吐了一口。“他们在数我们。”他说。头顶的雾里，传来亚齐的旋翼声，他正从对面山上运回伤员。"
+   },
+   "narracion_fin": {
+    "es": "El dieciocho de julio, un Chinook cayó en llamas sobre la munición de la artillería y la base ardió durante horas. El veintitrés, el mando ordenó evacuar. Los helicópteros bajaron uno tras otro bajo los morteros mientras los últimos defendían el perímetro.\nEl teniente coronel Andre Lucas, el jefe del batallón, había pasado esos días dirigiendo la defensa desde el aire y desde la cima. Murió esa mañana por un mortero, mientras organizaba la salida. Le darán la Medalla de Honor.\nMarcus sube al último Huey con Doc Medina y un herido entre los dos. Yazzie despega casi rozando los sacos terreros. Desde el aire, Ripcord es un círculo de humo. Durante años, casi nadie en casa sabrá que existió.",
+    "en": "On the eighteenth of July, a Chinook fell in flames onto the artillery ammunition and the base burned for hours. On the twenty-third, command ordered the evacuation. The helicopters came down one after another under the mortars while the last men defended the perimeter.\nLieutenant Colonel Andre Lucas, the battalion commander, had spent those days directing the defence from the air and from the summit. He was killed that morning by a mortar while organising the withdrawal. He will be awarded the Medal of Honor.\nMarcus climbs aboard the last Huey with Doc Medina and a wounded man between them. Yazzie lifts off almost brushing the sandbags. From the air, Ripcord is a ring of smoke. For years, hardly anyone back home will know it existed.",
+    "zh": "7月18日，一架“支奴干”着火坠落在炮兵的弹药上，基地燃烧了好几个小时。23日，指挥部下令撤离。直升机冒着迫击炮火一架接一架地降落，最后一批士兵守着阵地。\n营长安德烈·卢卡斯中校这些天一直在空中和山顶上指挥防御。那天早上，他在组织撤离时被迫击炮弹炸死。他将被追授荣誉勋章。\n马库斯和梅迪纳医生抬着一名伤员登上最后一架休伊。亚齐起飞时几乎擦着沙袋。从空中看，里普科德是一圈烟。多年里，国内几乎没人知道它曾经存在过。"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "vn_ultimos_3",
+   "nombre": {
+    "es": "Los helicópteros de Laos",
+    "en": "The Helicopters of Laos",
+    "zh": "老挝上空的直升机"
+   },
+   "plantilla": "helitransporte",
+   "mapa": "v_lam_son",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "v_lam_son",
+    "orden": 181,
+    "nombre": "La ruta 9 hacia Laos (Lam Son 719)",
+    "descripcion": "Febrero y marzo de 1971. Los helicópteros estadounidenses llevan a las tropas survietnamitas por la ruta 9 hasta Tchepone, entre montañas llenas de antiaérea.",
+    "guerra": "vietnam",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "montana",
+    "tamano": 1600,
+    "semilla": 6762,
+    "relieve": 0.8,
+    "num_banderas": 5,
+    "num_pueblos": 1,
+    "vegetacion": 0.9,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Khe Sanh",
+     "La base de fuego 31",
+     "Ranger Norte",
+     "La zona de aterrizaje Lolo",
+     "La zona de aterrizaje Hope"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu_vietnam"
+     },
+     "B": {
+      "nombre": "Vietnam del Norte",
+      "nacion": "vietnam_norte",
+      "vehiculos": {
+       "caza": "",
+       "bombardero": ""
+      }
+     }
+    },
+    "nombres_pueblos": [
+     "Tchepone"
+    ],
+    "helicopteros": true,
+    "aniversario": "1971-02-08",
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "La zona de aterrizaje Hope",
+      "nombre": "El mayor asalto en helicóptero",
+      "texto": "El 6 de marzo de 1971, ciento veinte helicópteros UH-1 llevaron aquí a dos batallones survietnamitas junto a Tchepone: el mayor asalto en helicóptero de toda la guerra."
+     }
+    ],
+    "clima": {
+     "dinamico": true,
+     "inicial": "niebla",
+     "estados": {
+      "niebla": 3,
+      "despejado": 2
+     }
+    }
+   },
+   "equipo_jugador": "A",
+   "dificultad": "normal",
+   "bots": {
+    "A": 9,
+    "B": 10
+   },
+   "tickets": {
+    "A": 150,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "llegar",
+     "bandera": 1,
+     "radio": 70
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 1
+    },
+    {
+     "tipo": "defender",
+     "bandera": 1,
+     "segundos": 120
+    }
+   ],
+   "semilla": 52103,
+   "briefing": {
+    "es": "Febrero y marzo de 1971, la ruta 9 hacia Laos. Operación Lam Son 719: los helicópteros estadounidenses llevan a las tropas survietnamitas hasta Tchepone para cortar la ruta Ho Chi Minh. Baja del helicóptero junto al enemigo, toma la zona de aterrizaje marcada y aguántala.",
+    "en": "February and March 1971, Route 9 towards Laos. Operation Lam Son 719: American helicopters carry South Vietnamese troops to Tchepone to cut the Ho Chi Minh Trail. Get out of the helicopter next to the enemy, take the marked landing zone and hold it.",
+    "zh": "1971年2月至3月，通往老挝的9号公路。“蓝山719行动”：美军直升机把南越部队运往车邦，以切断胡志明小道。在敌人附近下直升机，夺取标记的着陆区并坚守。"
+   },
+   "hora": "dia",
+   "clima": "niebla",
+   "capitulo": {
+    "es": "Capítulo 3",
+    "en": "Chapter 3",
+    "zh": "第三章"
+   },
+   "narracion_inicio": {
+    "es": "Marzo de 1971. La infantería estadounidense tiene prohibido entrar en Laos, así que la guerra al otro lado de la frontera la hacen los survietnamitas, y los americanos solo vuelan. Desde Khe Sanh, reabierta otra vez, salen cada mañana cientos de helicópteros por la ruta 9 hacia Tchepone.\nMarcus se ha presentado voluntario como artillero de puerta en el Huey de Yazzie. No sabe muy bien por qué; quizá porque en el aire se cuentan las horas y no los días. Lleva una M60 colgada de una cuerda elástica y un casco con micrófono.\nLas montañas están llenas de antiaérea. Los pilotos las llaman por sus nombres, como si fueran perros malos. Yazzie canta en navajo y baja el helicóptero hasta que las copas de los árboles casi rozan los patines. «Abajo nos ven menos», dice. «Y si nos ven, nos ven poco rato.»",
+    "en": "March 1971. American infantry is forbidden to enter Laos, so the war across the border is fought by the South Vietnamese, and the Americans only fly. From Khe Sanh, reopened once again, hundreds of helicopters set out every morning along Route 9 towards Tchepone.\nMarcus has volunteered as door gunner on Yazzie's Huey. He isn't quite sure why; maybe because in the air you count hours and not days. He has an M60 hanging from a bungee cord and a helmet with a microphone.\nThe mountains are full of anti-aircraft guns. The pilots call them by name, as if they were bad dogs. Yazzie sings in Navajo and takes the helicopter down until the treetops almost brush the skids. “Low down they see us less,” he says. “And if they see us, they don't see us for long.”",
+    "zh": "1971年3月。美国步兵被禁止进入老挝，所以边境那边的仗由南越人打，美国人只负责飞。从再次启用的溪山出发，每天早上都有数百架直升机沿9号公路飞往车邦。\n马库斯自愿到亚齐的休伊上当舱门机枪手。他也说不清为什么；也许是因为在天上数的是小时，而不是日子。他的M60用弹力绳吊着，头盔上带着麦克风。\n群山里布满了高射炮。飞行员们像叫恶狗一样给它们起了名字。亚齐用纳瓦霍语唱着歌，把直升机压低，直到树梢几乎擦到起落橇。“飞得低，他们就看不太见我们。”他说，“就算看见了，也看不了多久。”"
+   },
+   "narracion_fin": {
+    "es": "El seis de marzo, ciento veinte helicópteros llevaron a dos batallones survietnamitas junto a Tchepone: el mayor asalto en helicóptero de toda la guerra. Llegaron. Pero la retirada fue un desastre, con soldados colgados de los patines para no quedarse atrás.\nEn esas semanas se perdieron más de cien helicópteros. El de Yazzie volvió con cuarenta agujeros y un rotor que silbaba. Marcus tiene las manos negras de pólvora y una mancha de aceite en la cara que no se va.\nEsa noche, en Khe Sanh, Yazzie le enseña a decir «gracias» en navajo. Marcus lo repite mal tres veces y los dos se ríen por primera vez en un mes.",
+    "en": "On the sixth of March, a hundred and twenty helicopters carried two South Vietnamese battalions to Tchepone: the largest helicopter assault of the whole war. They got there. But the withdrawal was a disaster, with soldiers clinging to the skids so as not to be left behind.\nIn those weeks more than a hundred helicopters were lost. Yazzie's came back with forty holes and a rotor that whistled. Marcus's hands are black with powder and there's a smear of oil on his face that won't come off.\nThat night, at Khe Sanh, Yazzie teaches him to say “thank you” in Navajo. Marcus gets it wrong three times, and the two of them laugh for the first time in a month.",
+    "zh": "3月6日，一百二十架直升机把两个南越营送到车邦附近：这是整场战争中规模最大的直升机突击。他们到了。可撤退却是一场灾难，士兵们为了不被丢下，吊在起落橇上。\n那几个星期里损失了一百多架直升机。亚齐的那架回来时有四十个弹孔，旋翼呼呼作响。马库斯满手火药黑，脸上一块油污怎么也擦不掉。\n那天晚上，在溪山，亚齐教他用纳瓦霍语说“谢谢”。马库斯说错了三次，两个人一个月来第一次笑了出来。"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "vn_ultimos_4",
+   "nombre": {
+    "es": "Zapadores en la alambrada",
+    "en": "Sappers in the Wire",
+    "zh": "铁丝网里的工兵"
+   },
+   "plantilla": "defensa",
+   "mapa": "v_mary_ann",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "v_mary_ann",
+    "orden": 182,
+    "nombre": "Base de fuego Mary Ann",
+    "descripcion": "28 de marzo de 1971, de madrugada. En una cresta tranquila de Quang Tin, unos cincuenta zapadores del Viet Cong cruzan las alambradas de una base confiada.",
+    "guerra": "vietnam",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "montana",
+    "tamano": 900,
+    "semilla": 7794,
+    "relieve": 0.7,
+    "num_banderas": 5,
+    "num_pueblos": 0,
+    "vegetacion": 0.8,
+    "aviacion": true,
+    "armada": false,
+    "blindados": false,
+    "nombres_banderas": [
+     "El centro de operaciones",
+     "La artillería del sur",
+     "El helipuerto central",
+     "Las alambradas del noroeste",
+     "El barranco de los zapadores"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu_vietnam"
+     },
+     "B": {
+      "nombre": "Viet Cong",
+      "nacion": "viet_cong",
+      "vehiculos": {
+       "caza": "",
+       "bombardero": ""
+      }
+     }
+    },
+    "helicopteros": true,
+    "aniversario": "1971-03-28",
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "El helipuerto central",
+      "nombre": "La base que cayó en minutos",
+      "texto": "Tras esta noche, el Ejército sancionó a seis oficiales, entre ellos al general que mandaba la división: un caso único en la guerra."
+     }
+    ],
+    "clima": {
+     "dinamico": true,
+     "inicial": "niebla",
+     "estados": {
+      "niebla": 3,
+      "despejado": 1
+     }
+    }
+   },
+   "equipo_jugador": "A",
+   "dificultad": "dificil",
+   "bots": {
+    "A": 9,
+    "B": 13
+   },
+   "tickets": {
+    "A": 112,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "defender",
+     "bandera": 0,
+     "segundos": 120
+    },
+    {
+     "tipo": "proteger",
+     "bandera": 0,
+     "segundos": 150,
+     "vida": 900,
+     "clase_objetivo": "deposito",
+     "nombre_objetivo": "Nuestro depósito de munición"
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 12
+    }
+   ],
+   "semilla": 52104,
+   "briefing": {
+    "es": "Veintiocho de marzo de 1971, de madrugada, base de fuego Mary Ann, en Quang Tin. El 1.er Batallón del 46.º de Infantería de la División Americal defiende una cresta en una zona «tranquila». Unos cincuenta zapadores del 409.º Batallón del Viet Cong entran por las alambradas. Es de noche y hay niebla. Resiste el ataque en tus posiciones y protege el depósito.",
+    "en": "The twenty-eighth of March 1971, before dawn, Fire Support Base Mary Ann, in Quang Tin. The 1st Battalion, 46th Infantry of the Americal Division holds a ridge in a “quiet” area. Some fifty sappers of the Viet Cong 409th Battalion come in through the wire. It is night and foggy. Hold off the attack in your positions and protect the dump.",
+    "zh": "1971年3月28日拂晓前，广信省玛丽安火力基地。亚美利加师第46步兵团1营据守着“平静”地区的一道山脊。越共第409营约五十名工兵从铁丝网钻了进来。夜里有雾。在阵地上顶住进攻，保护弹药点。"
+   },
+   "hora": "noche",
+   "clima": "niebla",
+   "capitulo": {
+    "es": "Capítulo 4",
+    "en": "Chapter 4",
+    "zh": "第四章"
+   },
+   "narracion_inicio": {
+    "es": "Veintiocho de marzo de 1971, dos y media de la madrugada. La base de fuego Mary Ann es una cresta larga y estrecha en las montañas de Quang Tin, en una zona que todos llaman tranquila. Hace meses que no pasa nada. Los centinelas se duermen y los oficiales lo saben.\nA Marcus le quedan treinta días. Hace guardia en un búnker hecho con un contenedor de metal, mirando una niebla que no deja ver la alambrada. Pruitt ha dicho que esa niebla no le gusta y ha mandado a cada uno a su puesto, aunque se rían de él.\nNo se oye nada. Ni un grillo. Ni un búho. Marcus se acuerda del primer día en Camboya: aquí lo normal es lo raro. Entonces, en la oscuridad, algo metálico suena muy bajito, como una tijera.",
+    "en": "The twenty-eighth of March 1971, half past two in the morning. Fire Support Base Mary Ann is a long, narrow ridge in the mountains of Quang Tin, in an area everyone calls quiet. Nothing has happened for months. The sentries fall asleep and the officers know it.\nMarcus has thirty days left. He's on watch in a bunker made from a metal shipping container, staring into a fog that hides the wire. Pruitt said he didn't like this fog and sent everyone to their posts, even though they laughed at him.\nNot a sound. Not a cricket. Not an owl. Marcus remembers the first day in Cambodia: around here normal is strange. Then, in the darkness, something metallic clicks very softly, like a pair of shears.",
+    "zh": "1971年3月28日，凌晨两点半。玛丽安火力基地是广信山区一道狭长的山脊，大家都说这一带很平静。几个月来什么事也没发生。哨兵打瞌睡，军官们也知道。\n马库斯还剩三十天。他在一个用金属集装箱改成的掩体里站岗，盯着一片看不见铁丝网的浓雾。普鲁伊特说他不喜欢这雾，把每个人都派到了岗位上，虽然大家都笑他。\n一点声音也没有。没有蟋蟀，也没有猫头鹰。马库斯想起在柬埔寨的第一天：在这里，正常的才奇怪。就在这时，黑暗中传来一声很轻的金属声响，像一把剪刀。"
+   },
+   "narracion_fin": {
+    "es": "Fueron unos cincuenta zapadores. Cortaron la alambrada sin hacer ruido, cruzaron la base de punta a punta con cargas explosivas y gas, y desaparecieron antes de que llegara el primer helicóptero. En media hora murieron treinta y tres americanos. Fue la peor derrota de una base de fuego en toda la guerra.\nEl sector de Pruitt aguantó, porque estaban despiertos. Doc Medina pasó la noche de búnker en búnker con la linterna tapada con la mano. Al amanecer, Marcus encuentra en la alambrada unas sandalias hechas de neumático, pequeñas, del tamaño de las de un chico.\nDespués de esa noche, el Ejército castigará a seis oficiales, entre ellos al general de la división. Pruitt no dice nada. Escupe, mira la niebla que se levanta y le pide a Marcus que tache el día.",
+    "en": "There were about fifty sappers. They cut the wire without a sound, crossed the base from end to end with satchel charges and gas, and were gone before the first helicopter arrived. In half an hour, thirty-three Americans died. It was the worst defeat of any fire base in the whole war.\nPruitt's sector held, because they were awake. Doc Medina spent the night going from bunker to bunker with his hand over his torch. At dawn, Marcus finds in the wire a pair of sandals cut from tyres, small, the size of a boy's.\nAfter that night, the Army will punish six officers, among them the division commander. Pruitt says nothing. He spits, watches the fog lift and asks Marcus to cross off the day.",
+    "zh": "来的大约有五十名工兵。他们悄无声息地剪开铁丝网，带着炸药包和毒气从基地一头穿到另一头，在第一架直升机赶到之前就消失了。半小时内，三十三名美国人死去。这是整场战争中火力基地遭受的最惨重的失败。\n普鲁伊特的防区守住了，因为他们醒着。梅迪纳医生用手捂着手电筒，一整夜在掩体之间奔走。天亮时，马库斯在铁丝网上发现了一双用轮胎做的凉鞋，很小，像个孩子穿的。\n那一夜之后，陆军将处分六名军官，其中包括师长。普鲁伊特什么也没说。他吐了一口，看着雾散去，叫马库斯在日历上划掉这一天。"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "vn_ultimos_5",
+   "nombre": {
+    "es": "Los asesores de An Loc",
+    "en": "The Advisers of An Loc",
+    "zh": "安禄的顾问们"
+   },
+   "plantilla": "defensa",
+   "mapa": "v_an_loc",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "v_an_loc",
+    "orden": 140,
+    "nombre": "An Loc",
+    "descripcion": "Abril de 1972, ofensiva de Pascua. Los survietnamitas resisten en una ciudad cercada por carros T-54.",
+    "guerra": "vietnam",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "ruinas",
+    "tamano": 1300,
+    "semilla": 5675,
+    "relieve": 0.2,
+    "num_banderas": 5,
+    "num_pueblos": 3,
+    "vegetacion": 0.5,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "La plantación de Quan Loi",
+     "La colina Windy",
+     "El mercado",
+     "El cuartel general",
+     "Las ruinas de An Loc"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Vietnam del Norte",
+      "nacion": "vietnam_norte",
+      "vehiculos": {
+       "caza": "",
+       "bombardero": ""
+      }
+     },
+     "B": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu_vietnam",
+      "aliados": [
+       {
+        "nacion": "vietnam_sur",
+        "proporcion": 0.6
+       }
+      ]
+     }
+    },
+    "nombres_pueblos": [
+     "An Loc",
+     "Quan Loi",
+     "Loc Ninh"
+    ],
+    "helicopteros": true,
+    "aniversario": "1972-04-13",
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "Las ruinas de An Loc",
+      "nombre": "El cuartel de la guarnición",
+      "texto": "La guarnición survietnamita resistió aquí un asedio de más de dos meses."
+     }
+    ]
+   },
+   "equipo_jugador": "B",
+   "dificultad": "normal",
+   "bots": {
+    "B": 10,
+    "A": 12
+   },
+   "tickets": {
+    "B": 150,
+    "A": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "defender",
+     "bandera": 4,
+     "segundos": 120
+    },
+    {
+     "tipo": "proteger",
+     "bandera": 4,
+     "segundos": 150,
+     "vida": 900,
+     "clase_objetivo": "deposito",
+     "nombre_objetivo": "Nuestro depósito de munición"
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 12
+    }
+   ],
+   "semilla": 52105,
+   "briefing": {
+    "es": "Abril de 1972, An Loc, ofensiva de Pascua. Eres el radio de un equipo de asesores estadounidenses con la 5.ª División survietnamita, cercada por tres divisiones norvietnamitas con carros T-54. Resiste el ataque en tus posiciones, entre las ruinas, y protege el depósito. Tus compañeros son en su mayoría soldados survietnamitas.",
+    "en": "April 1972, An Loc, the Easter Offensive. You are the radioman of a team of American advisers with the South Vietnamese 5th Division, surrounded by three North Vietnamese divisions with T-54 tanks. Hold off the attack in your positions among the ruins and protect the dump. Most of your comrades are South Vietnamese soldiers.",
+    "zh": "1972年4月，复活节攻势中的安禄。你是一个美国顾问组的无线电兵，跟随被三个带着T-54坦克的北越师包围的南越第5师。在废墟中的阵地上顶住进攻，保护弹药点。你的战友大多是南越士兵。"
+   },
+   "hora": "dia",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 5",
+    "en": "Chapter 5",
+    "zh": "第五章"
+   },
+   "narracion_inicio": {
+    "es": "Abril de 1972. Marcus Webb volvió a casa en abril del año anterior, encontró trabajo en la fábrica de su padre y aguantó tres meses. Luego se reenganchó. No sabe explicarlo, ni siquiera a sí mismo. Ahora es el radio de un pequeño equipo de asesores estadounidenses con la 5.ª División survietnamita, y su jefe de equipo es Earl Pruitt, que también ha vuelto.\nQuedan muy pocos americanos en Vietnam. Los que quedan aconsejan, coordinan la aviación y aguantan. En An Loc, una ciudad pequeña rodeada de plantaciones de caucho, tres divisiones norvietnamitas con carros T-54 acaban de cerrar el cerco.\nEl teniente Nguyen Van Hai, el oficial survietnamita con el que trabajan, le ofrece a Marcus un té en un búnker bajo las ruinas del mercado. «¿Os vais a quedar?», le pregunta, en su inglés de libro. Marcus no sabe qué contestar. Fuera, los primeros carros arrancan los motores.",
+    "en": "April 1972. Marcus Webb went home in April of the year before, found work at his father's plant and lasted three months. Then he re-enlisted. He can't explain it, not even to himself. Now he is the radioman of a small team of American advisers with the South Vietnamese 5th Division, and his team chief is Earl Pruitt, who has come back too.\nVery few Americans are left in Vietnam. Those who remain advise, coordinate the air support and hold on. At An Loc, a small town surrounded by rubber plantations, three North Vietnamese divisions with T-54 tanks have just closed the ring.\nLieutenant Nguyen Van Hai, the South Vietnamese officer they work with, offers Marcus tea in a bunker under the ruins of the market. “Are you going to stay?” he asks in his textbook English. Marcus doesn't know what to answer. Outside, the first tanks start their engines.",
+    "zh": "1972年4月。马库斯·韦伯前一年4月回了家，在父亲的工厂找到工作，撑了三个月。然后他又入伍了。他说不清为什么，连对自己都说不清。如今他是一个美国小顾问组的无线电兵，跟随南越第5师行动，组长是同样回来了的厄尔·普鲁伊特。\n留在越南的美国人已经很少了。留下来的人负责出主意、协调空中支援，然后坚持下去。在被橡胶园环绕的小城安禄，三个带着T-54坦克的北越师刚刚合拢了包围圈。\n与他们共事的南越军官阮文海中尉在市场废墟下的掩体里给马库斯倒了一杯茶。“你们会留下来吗？”他用书本式的英语问。马库斯不知道该怎么回答。外面，第一批坦克发动了引擎。"
+   },
+   "narracion_fin": {
+    "es": "An Loc aguantó más de dos meses. La aviación lo decidió todo: los B-52 de día, los cañoneros AC-130 de noche, el abastecimiento lanzado en paracaídas sobre una ciudad que ya no tenía calles. En las ruinas, soldados survietnamitas de las fuerzas locales destruyeron carros enemigos con lanzacohetes M72, los mismos que Marcus les había enseñado a usar en un patio.\nEl teniente Hai sale de An Loc con un brazo vendado y una medalla que no quiere ponerse. Antes de despedirse, le pregunta a Marcus otra vez si se van a quedar. Esta vez Marcus le dice la verdad: que no.\nHai asiente, como si ya lo supiera. «Entonces», dice, «nos toca a nosotros.» Y se va hacia el norte, hacia las Tierras Altas, donde la ofensiva sigue.",
+    "en": "An Loc held for more than two months. Air power decided everything: the B-52s by day, the AC-130 gunships by night, the supplies dropped by parachute onto a town that no longer had streets. In the ruins, South Vietnamese regional force soldiers destroyed enemy tanks with M72 rocket launchers, the same ones Marcus had shown them how to use in a courtyard.\nLieutenant Hai leaves An Loc with a bandaged arm and a medal he doesn't want to wear. Before saying goodbye, he asks Marcus again whether they are going to stay. This time Marcus tells him the truth: no.\nHai nods, as if he already knew. “Then,” he says, “it is our turn.” And he heads north, towards the Highlands, where the offensive goes on.",
+    "zh": "安禄坚守了两个多月。空中力量决定了一切：白天是B-52，夜里是AC-130炮艇机，补给用降落伞投到一座已经没有街道的城市里。在废墟中，南越地方部队的士兵用M72火箭筒摧毁了敌人的坦克，那些火箭筒的用法，正是马库斯在一个院子里教给他们的。\n海中尉离开安禄时，一只胳膊缠着绷带，还有一枚他不愿佩戴的勋章。告别前，他又问马库斯，你们会不会留下来。这一次马库斯说了实话：不会。\n海点点头，好像早就知道。“那么，”他说，“轮到我们了。”然后他向北而去，前往战事仍在继续的高原。"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "vn_ultimos_6",
+   "nombre": {
+    "es": "Los carros de Kontum",
+    "en": "The Tanks of Kontum",
+    "zh": "昆嵩的坦克"
+   },
+   "plantilla": "cazacarros",
+   "mapa": "v_kontum",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "v_kontum",
+    "orden": 183,
+    "nombre": "Kontum",
+    "descripcion": "Mayo de 1972, ofensiva de Pascua. Los carros norvietnamitas atacan la ciudad de las Tierras Altas; los survietnamitas, con asesores estadounidenses, helicópteros con misiles TOW y bombarderos B-52, la sostienen.",
+    "guerra": "vietnam",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "",
+    "tamano": 1400,
+    "semilla": 5954,
+    "relieve": 0.5,
+    "num_banderas": 5,
+    "num_pueblos": 3,
+    "vegetacion": 0.5,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "El aeródromo de Kontum",
+     "La ciudad de Kontum",
+     "El paso de Chu Pao",
+     "La cresta de los Cohetes",
+     "Tan Canh"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Estados Unidos",
+      "nacion": "eeuu_vietnam",
+      "aliados": [
+       {
+        "nacion": "vietnam_sur",
+        "proporcion": 0.6
+       }
+      ]
+     },
+     "B": {
+      "nombre": "Vietnam del Norte",
+      "nacion": "vietnam_norte",
+      "vehiculos": {
+       "caza": "",
+       "bombardero": ""
+      }
+     }
+    },
+    "nombres_pueblos": [
+     "Kontum",
+     "Tan Canh",
+     "Dak To"
+    ],
+    "helicopteros": true,
+    "aniversario": "1972-05-14",
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "La cresta de los Cohetes",
+      "nombre": "Los primeros misiles desde un helicóptero",
+      "texto": "En mayo de 1972, los Huey del equipo Hawk's Claw destruyeron por aquí carros enemigos con misiles TOW: el primer uso en combate de misiles antitanque lanzados desde un helicóptero."
+     }
+    ],
+    "clima": {
+     "dinamico": true,
+     "inicial": "despejado",
+     "estados": {
+      "despejado": 3,
+      "lluvia": 2
+     }
+    }
+   },
+   "equipo_jugador": "A",
+   "dificultad": "dificil",
+   "bots": {
+    "A": 10,
+    "B": 15
+   },
+   "tickets": {
+    "A": 112,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "destruir_vehiculos",
+     "cantidad": 3
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 1
+    }
+   ],
+   "semilla": 52106,
+   "briefing": {
+    "es": "Mayo de 1972, Kontum, ofensiva de Pascua. Los carros T-54 y PT-76 del Ejército de Vietnam del Norte atacan la ciudad. Eres el radio de los asesores estadounidenses con la 23.ª División survietnamita. Destruye los blindados enemigos y toma su bandera. Tus compañeros son en su mayoría soldados survietnamitas.",
+    "en": "May 1972, Kontum, the Easter Offensive. The North Vietnamese Army's T-54 and PT-76 tanks attack the town. You are the radioman of the American advisers with the South Vietnamese 23rd Division. Destroy the enemy armour and take their flag. Most of your comrades are South Vietnamese soldiers.",
+    "zh": "1972年5月，复活节攻势中的昆嵩。北越军的T-54和PT-76坦克向城市发起进攻。你是跟随南越第23师的美国顾问组的无线电兵。摧毁敌人的装甲车辆，夺取他们的旗帜。你的战友大多是南越士兵。"
+   },
+   "hora": "dia",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 6",
+    "en": "Chapter 6",
+    "zh": "第六章"
+   },
+   "narracion_inicio": {
+    "es": "Mayo de 1972, Kontum, en las Tierras Altas Centrales. Es la última gran batalla de Estados Unidos en Vietnam, aunque casi no quedan americanos para lucharla. La idea del norte es sencilla: tomar Kontum y partir Vietnam del Sur en dos.\nEl teniente Hai ya está aquí, con un batallón de la 23.ª División. Marcus y Pruitt llegan en un Huey que pilota, otra vez, Ben Yazzie, que se ha quedado para un último año. Sobre la ciudad vuela un helicóptero pequeño en el que va John Paul Vann, el civil que dirige la defensa, y que no se baja nunca.\nAntes del amanecer se oyen motores en la carretera del norte. No son camiones. Pruitt reparte los lanzacohetes M72 y le dice a Marcus que coordine con los Huey que llevan misiles nuevos, los TOW, que nunca se han usado en combate. «Hoy estrenamos algo», dice Pruitt. «Que sea lo único.»",
+    "en": "May 1972, Kontum, in the Central Highlands. It is the last great American battle in Vietnam, although there are hardly any Americans left to fight it. The North's idea is simple: take Kontum and cut South Vietnam in two.\nLieutenant Hai is already here, with a battalion of the 23rd Division. Marcus and Pruitt arrive in a Huey flown, once again, by Ben Yazzie, who has stayed on for one last year. Over the town flies a small helicopter carrying John Paul Vann, the civilian directing the defence, who never comes down.\nBefore dawn there are engines on the northern road. They aren't trucks. Pruitt hands out the M72 rocket launchers and tells Marcus to coordinate with the Hueys carrying new missiles, TOWs, never yet used in combat. “We're trying out something new today,” Pruitt says. “Let it be the only thing.”",
+    "zh": "1972年5月，中部高原的昆嵩。这是美国在越南的最后一场大战，尽管几乎已经没有美国人来打了。北方的想法很简单：拿下昆嵩，把南越拦腰截断。\n海中尉已经在这里了，带着第23师的一个营。马库斯和普鲁伊特乘坐的休伊又是本·亚齐驾驶的，他多留了最后一年。城市上空飞着一架小直升机，上面坐着主持防御的文职人员约翰·保罗·范恩，他从不下来。\n天亮前，北边的公路上传来引擎声。那不是卡车。普鲁伊特分发M72火箭筒，让马库斯与携带新型导弹的休伊直升机协调——那是从未在实战中用过的“陶”式导弹。“今天我们要试新东西。”普鲁伊特说，“但愿只有这一样。”"
+   },
+   "narracion_fin": {
+    "es": "Kontum resistió. Los carros del norte entraron por las calles y salieron ardiendo, unos por los lanzacohetes de los survietnamitas, otros por los misiles de los Huey, los primeros lanzados en combate desde un helicóptero. Los B-52 hicieron el resto en las colinas.\nJohn Paul Vann murió en junio, cuando su helicóptero se estrelló una noche cerca de la ciudad. Pruitt fue a su funeral en Saigón y volvió sin decir una palabra.\nEn el aeródromo, Hai le da la mano a Marcus y luego, de repente, le abraza. Yazzie arranca el rotor. Desde el aire, Kontum es una ciudad de tejados rotos rodeada de colinas verdes, con un río que brilla. Marcus la mira hasta que la pierde. Nunca volverá a Vietnam. Nunca la olvidará.",
+    "en": "Kontum held. The Northern tanks drove into the streets and came out burning, some hit by the South Vietnamese rocket launchers, others by the Hueys' missiles, the first ever fired in combat from a helicopter. The B-52s did the rest in the hills.\nJohn Paul Vann died in June, when his helicopter crashed one night near the town. Pruitt went to his funeral in Saigon and came back without saying a word.\nAt the airfield, Hai shakes Marcus's hand and then, suddenly, hugs him. Yazzie spins up the rotor. From the air, Kontum is a town of broken roofs ringed by green hills, with a river glinting through it. Marcus watches it until it's gone. He will never go back to Vietnam. He will never forget it.",
+    "zh": "昆嵩守住了。北方的坦克开进街道，又燃烧着退了出去，有的被南越人的火箭筒击中，有的被休伊直升机的导弹击中——那是第一次在实战中从直升机上发射导弹。山上的事交给了B-52。\n约翰·保罗·范恩在6月去世，他的直升机在一天夜里坠毁在城外。普鲁伊特去西贡参加了他的葬礼，回来后一言不发。\n在机场，海和马库斯握了握手，然后突然抱住了他。亚齐发动了旋翼。从空中看，昆嵩是一座屋顶残破的城市，被绿色的山丘环绕，一条河在其中闪着光。马库斯一直望着它，直到看不见。他再也不会回到越南。他永远不会忘记它。"
+   }
+  }
+ ]
+}

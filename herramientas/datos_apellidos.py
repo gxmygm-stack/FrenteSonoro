@@ -84,7 +84,8 @@ def _de_herramienta(modulo: str, lista: str) -> list[str]:
 
 APELLIDOS = {"eeuu": EEUU, "usmc": EEUU, "eeuu_vietnam": EEUU, "reino_unido": REINO_UNIDO, "australia_vietnam": AUSTRALIA, "urss": URSS,
 			 "alemania": ALEMANIA, "alemania_1939": ALEMANIA, "japon": JAPON, "japon_1937": JAPON, "italia": ITALIA, "vietnam_sur": VIETNAM,
-			 "vietnam_norte": VIETNAM, "viet_cong": VIETNAM, "francia_indochina": FRANCIA}
+			 "vietnam_norte": VIETNAM, "viet_cong": VIETNAM, "francia_indochina": FRANCIA,
+			 "usmc_vietnam": EEUU}
 
 
 def mods() -> dict:

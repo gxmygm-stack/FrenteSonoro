@@ -21,7 +21,7 @@ NOMBRES = {"eeuu": "Estados Unidos", "usmc": "Cuerpo de Marines", "reino_unido":
 		   "japon": "Japón", "italia": "Italia", "eeuu_vietnam": "Estados Unidos", "vietnam_sur": "Vietnam del Sur",
 		   "vietnam_norte": "Vietnam del Norte", "viet_cong": "Viet Cong", "francia_indochina": "Unión Francesa", "australia_vietnam": "Australia y Nueva Zelanda",
 		   "polonia_1939": "Polonia", "polonia_oeste": "Polonia", "polonia_este": "Polonia", "alemania_1939": "Alemania",
-		   "china": "China", "china_x": "China", "japon_1937": "Japón"}
+		   "china": "China", "china_x": "China", "japon_1937": "Japón", "usmc_vietnam": "Cuerpo de Marines"}
 
 # (id, nombre, descripción, guerra, bioma, paisaje, tamaño, relieve, vegetación, pueblos, [banderas A->B], A, B, {extra})
 M = [
@@ -281,6 +281,41 @@ M = [
 						"extra_A": {"vehiculos": {"tanque": "", "tanque_pesado": "", "blindado": "", "caza": "", "bombardero": "", "destructor": "", "lancha": ""}},
 						"extra_B": {"vehiculos": {"tanque": "", "tanque_pesado": "", "blindado": "", "caza": "p40_cacw", "bombardero": "b25_mitchell", "destructor": ""},
 									"aliados": [{"nacion": "china_x", "proporcion": 0.3}]}}),
+	# ---------------------------------------------------------------- 1.4.11: los marines en el I Cuerpo (1965-1969)
+	("v_starlite", "Van Tuong (Operación Starlite)", "18 de agosto de 1965. Los marines desembarcan en la península de Van Tuong y atrapan a un regimiento del Viet Cong contra el mar: la primera gran batalla de Estados Unidos en Vietnam.",
+	 "vietnam", "costa", "tropical", 1200, 0.3, 0.6, 3, ["La playa Verde", "An Cuong 2", "La colina 43", "La zona de aterrizaje Azul", "Nam Yen 3", "An Thoi"],
+	 "usmc_vietnam", "viet_cong", {"nombres_pueblos": ["An Cuong", "Nam Yen", "An Thoi"], "helicopteros": True, "armada": True, "extra_B": {"vehiculos": {"caza": "", "bombardero": ""}}}),
+	("v_hastings", "Valle del Song Ngan (Operación Hastings)", "Julio de 1966. Los marines llegan en helicóptero al «valle de los Helicópteros», junto a la zona desmilitarizada, para cerrar el paso a una división norvietnamita.",
+	 "vietnam", "campo", "montana", 1400, 0.8, 0.9, 0, ["La zona de aterrizaje Crow", "El río Song Ngan", "La colina 208", "La Rockpile", "La colina 362"],
+	 "usmc_vietnam", "vietnam_norte", {"helicopteros": True, "blindados": False, "extra_B": {"vehiculos": {"caza": "", "bombardero": ""}}}),
+	("v_con_thien", "Con Thien (Operación Buffalo)", "2 de julio de 1967. Junto a la zona desmilitarizada, dos compañías de marines caen en una emboscada en «el Mercado», en la carretera 561: el peor día de los marines en Vietnam.",
+	 "vietnam", "campo", "", 1300, 0.3, 0.4, 2, ["La colina de Con Thien", "La Traza", "Gia Binh", "El Mercado", "La carretera 561 al norte"],
+	 "usmc_vietnam", "vietnam_norte", {"nombres_pueblos": ["Gia Binh", "An Kha"], "helicopteros": True, "extra_B": {"vehiculos": {"caza": "", "bombardero": ""}}}),
+	("v_swift", "Valle de Que Son (Operación Swift)", "4 de septiembre de 1967. Antes del amanecer, una división norvietnamita ataca a los marines en las aldeas de Dong Son, entre arrozales y setos de bambú.",
+	 "vietnam", "campo", "tropical", 1200, 0.4, 0.6, 3, ["El monte Nui Loc Son", "Dong Son 1", "Chau Lam", "El perímetro de la Compañía I", "Dong Son 2"],
+	 "usmc_vietnam", "vietnam_norte", {"nombres_pueblos": ["Dong Son", "Chau Lam", "Que Son"], "helicopteros": True, "extra_B": {"vehiculos": {"caza": "", "bombardero": ""}}}),
+	("v_dai_do", "Dai Do", "30 de abril de 1968. Un batallón de marines cruza el río Bo Dieu en tractores anfibios y lucha tres días, aldea por aldea, contra una división norvietnamita junto a Dong Ha.",
+	 "vietnam", "puerto", "tropical", 1200, 0.1, 0.5, 4, ["El embarcadero del Bo Dieu", "An Lac", "Dong Huan", "Dai Do", "Dinh To"],
+	 "usmc_vietnam", "vietnam_norte", {"nombres_pueblos": ["An Lac", "Dai Do", "Dinh To", "Dong Huan"], "helicopteros": True, "armada": True, "extra_B": {"vehiculos": {"caza": "", "bombardero": ""}}}),
+	("v_dewey_canyon", "Valle del Da Krong (Operación Dewey Canyon)", "Enero a marzo de 1969. El 9.º de Marines avanza de cresta en cresta y de base de fuego en base de fuego, bajo la llovizna, hasta cortar la ruta del enemigo en la frontera de Laos.",
+	 "vietnam", "campo", "montana", 1500, 0.9, 1.0, 0, ["La base de fuego Cunningham", "La base de fuego Razor", "La colina 1175", "Co Ka Leuye", "La ruta 922"],
+	 "usmc_vietnam", "vietnam_norte", {"helicopteros": True, "blindados": False, "extra_B": {"vehiculos": {"caza": "", "bombardero": ""}}}),
+	# ---------------------------------------------------------------- 1.4.11: el Ejército en los últimos años (1970-1972)
+	("v_fishhook", "El Anzuelo (Camboya)", "1 de mayo de 1970. Tras el bombardeo de los B-52, la caballería aérea y los blindados entran en Camboya a por los santuarios del enemigo.",
+	 "vietnam", "campo", "selva", 1500, 0.2, 0.8, 2, ["La base de fuego de la frontera", "La zona de aterrizaje del primer asalto", "La plantación de Snuol", "Rock Island East", "La Ciudad"],
+	 "eeuu_vietnam", "vietnam_norte", {"nombres_pueblos": ["Snuol", "Memot"], "helicopteros": True, "extra_B": {"vehiculos": {"caza": "", "bombardero": ""}}}),
+	("v_ripcord", "Base de fuego Ripcord", "Julio de 1970. En una cima pelada al borde del valle del A Shau, la 101.ª Aerotransportada resiste veintitrés días de asedio, abastecida solo por helicóptero.",
+	 "vietnam", "campo", "montana", 1100, 1.0, 0.8, 0, ["La cima de Ripcord", "La colina 902", "La colina 805", "La colina 1000"],
+	 "eeuu_vietnam", "vietnam_norte", {"helicopteros": True, "blindados": False, "extra_B": {"vehiculos": {"caza": "", "bombardero": ""}}}),
+	("v_lam_son", "La ruta 9 hacia Laos (Lam Son 719)", "Febrero y marzo de 1971. Los helicópteros estadounidenses llevan a las tropas survietnamitas por la ruta 9 hasta Tchepone, entre montañas llenas de antiaérea.",
+	 "vietnam", "campo", "montana", 1600, 0.8, 0.9, 1, ["Khe Sanh", "La base de fuego 31", "Ranger Norte", "La zona de aterrizaje Lolo", "La zona de aterrizaje Hope"],
+	 "eeuu_vietnam", "vietnam_norte", {"nombres_pueblos": ["Tchepone"], "helicopteros": True, "extra_B": {"vehiculos": {"caza": "", "bombardero": ""}}}),
+	("v_mary_ann", "Base de fuego Mary Ann", "28 de marzo de 1971, de madrugada. En una cresta tranquila de Quang Tin, unos cincuenta zapadores del Viet Cong cruzan las alambradas de una base confiada.",
+	 "vietnam", "campo", "montana", 900, 0.7, 0.8, 0, ["El centro de operaciones", "La artillería del sur", "El helipuerto central", "Las alambradas del noroeste", "El barranco de los zapadores"],
+	 "eeuu_vietnam", "viet_cong", {"helicopteros": True, "blindados": False, "extra_B": {"vehiculos": {"caza": "", "bombardero": ""}}}),
+	("v_kontum", "Kontum", "Mayo de 1972, ofensiva de Pascua. Los carros norvietnamitas atacan la ciudad de las Tierras Altas; los survietnamitas, con asesores estadounidenses, helicópteros con misiles TOW y bombarderos B-52, la sostienen.",
+	 "vietnam", "campo", "", 1400, 0.5, 0.5, 3, ["El aeródromo de Kontum", "La ciudad de Kontum", "El paso de Chu Pao", "La cresta de los Cohetes", "Tan Canh"],
+	 "vietnam_sur", "vietnam_norte", {"nombres_pueblos": ["Kontum", "Tan Canh", "Dak To"], "helicopteros": True, "extra_A": {"vehiculos": {"antiaereo": ""}}, "extra_B": {"vehiculos": {"caza": "", "bombardero": ""}}}),
 ]
 
 
@@ -296,6 +331,9 @@ ANIVERSARIOS = {
 	"v_ia_drang": "1965-11-14", "v_hue": "1968-01-31", "v_saigon_tet": "1968-01-31", "v_khe_sanh": "1968-01-21", "v_hamburger_hill": "1969-05-10",
 	"v_cu_chi": "1966-01-08", "v_long_tan": "1966-08-18", "v_mekong": "1967-06-01", "v_dak_to": "1967-11-03", "v_ho_chi_minh": "1968-11-15",
 	"v_an_loc": "1972-04-13", "v_saigon_1975": "1975-04-30", "v_dien_bien_phu": "1954-03-13",
+	"v_starlite": "1965-08-18", "v_hastings": "1966-07-15", "v_con_thien": "1967-07-02", "v_swift": "1967-09-04", "v_dai_do": "1968-04-30",
+	"v_dewey_canyon": "1969-01-22", "v_fishhook": "1970-05-01", "v_ripcord": "1970-07-01", "v_lam_son": "1971-02-08", "v_mary_ann": "1971-03-28",
+	"v_kontum": "1972-05-14",
 	"h_westerplatte": "1939-09-01", "h_mokra": "1939-09-01", "h_wizna": "1939-09-07", "h_varsovia_1939": "1939-09-08", "h_bzura": "1939-09-09",
 	"h_kampinos": "1939-09-17", "h_inglaterra_1940": "1940-08-30", "h_gazala": "1941-12-15", "h_piedimonte": "1944-05-20", "h_ancona": "1944-07-17",
 	"h_bolonia": "1945-04-09", "h_falaise": "1944-08-08", "h_driel": "1944-09-21", "h_breda": "1944-10-28", "h_lenino": "1943-10-12",
@@ -349,6 +387,17 @@ LUGARES = {
 	"v_dak_to": ("La colina 875", "La colina 875", "Una de las batallas más duras de las tierras altas centrales, en noviembre de 1967."),
 	"v_ho_chi_minh": ("El paso de Mu Gia", "El paso de Mu Gia", "Uno de los pasos de montaña por donde los camiones cruzaban hacia Laos bajo los bombardeos."),
 	"v_an_loc": ("Las ruinas de An Loc", "El cuartel de la guarnición", "La guarnición survietnamita resistió aquí un asedio de más de dos meses."),
+	"v_starlite": ("An Cuong 2", "La trinchera de O'Malley", "Aquí el cabo Robert O'Malley limpió él solo una trinchera del Viet Cong: fue la primera Medalla de Honor de un marine en Vietnam."),
+	"v_hastings": ("El río Song Ngan", "La orilla de la Compañía K", "La Compañía K del 3.er Batallón del 4.º de Marines aguantó aquí tres días de ataques. Su capitán, Robert Modrzejewski, y el sargento John McGinty recibieron la Medalla de Honor."),
+	"v_con_thien": ("El Mercado", "El puesto de mando de la Compañía B", "Un solo proyectil destruyó aquí el puesto de mando de la Compañía B del 1.er Batallón del 9.º de Marines. Ese día el batallón perdió ochenta y cuatro hombres."),
+	"v_swift": ("Dong Son 1", "Donde cayó el capellán Capodanno", "El capellán Vincent Capodanno, herido varias veces, siguió atendiendo a los marines caídos y murió protegiendo a un sanitario. Medalla de Honor."),
+	"v_dai_do": ("Dai Do", "La compañía de Vargas", "El capitán Jay Vargas, herido, recorrió la aldea rescatando a sus hombres, y el capitán James Livingston rompió el cerco de su compañía: los dos recibieron la Medalla de Honor."),
+	"v_dewey_canyon": ("Co Ka Leuye", "El asalto del teniente Fox", "El 22 de febrero de 1969, el primer teniente Wesley Fox, herido, dirigió aquí el asalto de su compañía contra un batallón atrincherado. Medalla de Honor."),
+	"v_fishhook": ("La Ciudad", "Los almacenes de la Ciudad", "La Compañía C del 1.er Batallón del 5.º de Caballería encontró aquí un complejo de más de cuatrocientas chozas, con hospital y almacenes: el mayor depósito enemigo hallado hasta entonces."),
+	"v_ripcord": ("La cima de Ripcord", "Donde cayó el teniente coronel Lucas", "El teniente coronel Andre Lucas dirigió la defensa desde el aire y desde esta cima, y murió por un mortero el 23 de julio de 1970, durante la evacuación. Medalla de Honor."),
+	"v_lam_son": ("La zona de aterrizaje Hope", "El mayor asalto en helicóptero", "El 6 de marzo de 1971, ciento veinte helicópteros UH-1 llevaron aquí a dos batallones survietnamitas junto a Tchepone: el mayor asalto en helicóptero de toda la guerra."),
+	"v_mary_ann": ("El helipuerto central", "La base que cayó en minutos", "Tras esta noche, el Ejército sancionó a seis oficiales, entre ellos al general que mandaba la división: un caso único en la guerra."),
+	"v_kontum": ("La cresta de los Cohetes", "Los primeros misiles desde un helicóptero", "En mayo de 1972, los Huey del equipo Hawk's Claw destruyeron por aquí carros enemigos con misiles TOW: el primer uso en combate de misiles antitanque lanzados desde un helicóptero."),
 	"v_saigon_1975": ("El palacio de la Independencia", "La verja del palacio", "Un carro norvietnamita derribó esta verja el 30 de abril de 1975."),
 	"v_dien_bien_phu": ("Béatrice", "El reducto Béatrice", "Primer punto fuerte francés en caer, la primera noche del ataque."),
 	"h_westerplatte": ("Placówka Prom", "La orilla del canal del puerto", "Desde el canal, el acorazado Schleswig-Holstein abrió fuego contra Westerplatte hacia las cuatro y cuarenta y cinco de la mañana del 1 de septiembre de 1939. Se recuerda como el primer disparo de la guerra, aunque la aviación alemana ya había bombardeado Wieluń minutos antes."),
@@ -435,6 +484,15 @@ CLIMAS = {
 	"v_long_tan": {"dinamico": True, "inicial": "lluvia", "estados": {"lluvia": 3, "tormenta": 3, "despejado": 1}},
 	"v_mekong": {"dinamico": True, "estados": {"lluvia": 3, "tormenta": 2, "despejado": 2}},
 	"v_hue": {"dinamico": True, "inicial": "lluvia", "estados": {"lluvia": 3, "niebla": 2, "despejado": 1}},
+	"v_starlite": {"dinamico": True, "inicial": "despejado", "estados": {"despejado": 4, "viento": 1}},                   # agosto, más de 38 grados
+	"v_hastings": {"dinamico": True, "inicial": "despejado", "estados": {"despejado": 3, "tormenta": 2}},
+	"v_swift": {"dinamico": True, "inicial": "lluvia", "estados": {"lluvia": 2, "despejado": 2, "niebla": 1}},           # empiezan las lluvias del noreste
+	"v_dewey_canyon": {"dinamico": True, "inicial": "niebla", "estados": {"niebla": 3, "lluvia": 3, "despejado": 1}},     # la llovizna «crachin»
+	"v_fishhook": {"dinamico": True, "inicial": "despejado", "estados": {"despejado": 3, "tormenta": 2}},                 # chaparrones de tarde
+	"v_ripcord": {"dinamico": True, "inicial": "niebla", "estados": {"despejado": 3, "niebla": 2}},
+	"v_lam_son": {"dinamico": True, "inicial": "niebla", "estados": {"niebla": 3, "despejado": 2}},
+	"v_mary_ann": {"dinamico": True, "inicial": "niebla", "estados": {"niebla": 3, "despejado": 1}},
+	"v_kontum": {"dinamico": True, "inicial": "despejado", "estados": {"despejado": 3, "lluvia": 2}},
 	"h_lenino": {"dinamico": True, "inicial": "niebla", "estados": {"niebla": 3, "despejado": 2}},
 	"h_driel": {"dinamico": True, "inicial": "niebla", "estados": {"niebla": 2, "lluvia": 2, "despejado": 2}},
 	"h_changsha": {"dinamico": True, "inicial": "nieve", "estados": {"nieve": 3, "lluvia": 2, "niebla": 2}},

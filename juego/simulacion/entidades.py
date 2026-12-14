@@ -96,12 +96,12 @@ class Ranura:
 		return self.reserva >= self.maximo and (self.cargador > 0 or not self.de_un_uso)
 
 
-def ranuras_de_clase(clase: str, principal: str = "", nacion: str = "") -> list[Ranura]:
+def ranuras_de_clase(clase: str, principal: str = "", nacion: str = "", fecha: str = "") -> list[Ranura]:
 	"""Las ranuras de una clase con las armas de su nación. «principal» cambia el arma de la ranura 1 por otra de las que
 	permite la clase."""
 	c = datos.clases().get(clase, {})
 	out = []
-	armas = datos.armas_de_clase(clase, nacion, principal)
+	armas = [datos.arma_de_fecha(a, fecha) for a in datos.armas_de_clase(clase, nacion, principal)]
 	for a in armas:
 		d = datos.arma(a)
 		if datos.generico(a) == "granada":

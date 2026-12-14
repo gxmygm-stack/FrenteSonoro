@@ -1,0 +1,64 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "v_lam_son",
+ "orden": 181,
+ "nombre": "La ruta 9 hacia Laos (Lam Son 719)",
+ "descripcion": "Febrero y marzo de 1971. Los helicópteros estadounidenses llevan a las tropas survietnamitas por la ruta 9 hasta Tchepone, entre montañas llenas de antiaérea.",
+ "guerra": "vietnam",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "montana",
+ "tamano": 1600,
+ "semilla": 6762,
+ "relieve": 0.8,
+ "num_banderas": 5,
+ "num_pueblos": 1,
+ "vegetacion": 0.9,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Khe Sanh",
+  "La base de fuego 31",
+  "Ranger Norte",
+  "La zona de aterrizaje Lolo",
+  "La zona de aterrizaje Hope"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Estados Unidos",
+   "nacion": "eeuu_vietnam"
+  },
+  "B": {
+   "nombre": "Vietnam del Norte",
+   "nacion": "vietnam_norte",
+   "vehiculos": {
+    "caza": "",
+    "bombardero": ""
+   }
+  }
+ },
+ "nombres_pueblos": [
+  "Tchepone"
+ ],
+ "helicopteros": true,
+ "aniversario": "1971-02-08",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "La zona de aterrizaje Hope",
+   "nombre": "El mayor asalto en helicóptero",
+   "texto": "El 6 de marzo de 1971, ciento veinte helicópteros UH-1 llevaron aquí a dos batallones survietnamitas junto a Tchepone: el mayor asalto en helicóptero de toda la guerra."
+  }
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "niebla",
+  "estados": {
+   "niebla": 3,
+   "despejado": 2
+  }
+ }
+}

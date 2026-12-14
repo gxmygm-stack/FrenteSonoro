@@ -1,0 +1,49 @@
+{
+ "id": "ultimos_combates",
+ "orden": 29,
+ "nombre": "Los últimos combates",
+ "guerra": "vietnam",
+ "descripcion": "1971 y 1972: Lam Son 719, la base de fuego Mary Ann y Kontum. Helicópteros, asesores y zapadores en los últimos años de Estados Unidos en Vietnam.",
+ "narracion": "Mil novecientos setenta y uno. Quedan menos soldados estadounidenses cada mes. Los que siguen vuelan helicópteros, aconsejan a los survietnamitas y vigilan bases que ya nadie quiere defender.",
+ "tickets": 150,
+ "batallones": 3,
+ "fases": [
+  {
+   "mapa": "v_lam_son",
+   "nombre": "La ruta 9",
+   "narracion": "Febrero de 1971. Los helicópteros llevan al ejército survietnamita hacia Laos.",
+   "hora": "dia",
+   "clima": "niebla"
+  },
+  {
+   "mapa": "v_mary_ann",
+   "nombre": "Mary Ann",
+   "narracion": "Marzo de 1971. Zapadores en la alambrada, de madrugada.",
+   "hora": "noche",
+   "clima": "niebla"
+  },
+  {
+   "mapa": "v_kontum",
+   "nombre": "Kontum",
+   "narracion": "Mayo de 1972. Los carros del norte contra la ciudad de las Tierras Altas.",
+   "hora": "amanecer",
+   "clima": "despejado"
+  }
+ ],
+ "refuerzos": {
+  "A": {
+   "tipo": "b52",
+   "nombre": "Bombarderos B-52"
+  },
+  "B": {
+   "tipo": "artilleria_pesada",
+   "nombre": "Cañones de 130 milímetros"
+  }
+ },
+ "final_A": "Las bases y las ciudades resisten, por ahora.",
+ "final_B": "El norte avanza, y cada año quedan menos americanos.",
+ "bandos": {
+  "A": "Estados Unidos y Vietnam del Sur",
+  "B": "Vietnam del Norte y el Viet Cong"
+ }
+}

@@ -7402,5 +7402,224 @@
   "base": "tanque",
   "modelo": "tanque",
   "nacion": "reino_unido"
+ },
+ "lvtp5": {
+  "inclinacion_frontal": 45,
+  "blindaje_zonas": {
+   "frontal": 14,
+   "lateral": 12,
+   "trasero": 10,
+   "techo": 10
+  },
+  "masa": 37400,
+  "nombre": "Tractor anfibio LVTP-5",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 720,
+  "blindaje": 1,
+  "velocidad_max": 14,
+  "marcha_atras": 6,
+  "aceleracion": 3.5,
+  "giro": 34,
+  "radio": 4.2,
+  "alto": 2.9,
+  "reaparicion": 45,
+  "motor": "motor_tanque",
+  "pendiente_max": 34,
+  "punto_aparicion": true,
+  "asientos": [
+   {
+    "nombre": "conductor",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "torreta de ametralladora",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 1",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 2",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 3",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 4",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 5",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "pasajero 6",
+    "armas": [],
+    "protegido": true
+   }
+  ],
+  "descripcion": "El «amtrac» de los marines: una mole de casi cuarenta toneladas que nada y anda, con una torreta de ametralladora y sitio para treinta y cuatro hombres. Sus tripulantes preferían ir sentados encima, por miedo a las minas.",
+  "base": "blindado",
+  "modelo": "blindado",
+  "nacion": "usmc_vietnam"
+ },
+ "ch46": {
+  "nombre": "Helicóptero CH-46 Sea Knight",
+  "descripcion": "El helicóptero de dos rotores de los marines, el «Frog»: llegó a Vietnam en 1966 y llevaba hasta diecisiete hombres, con una ametralladora en cada costado.",
+  "categoria": "aire",
+  "locomocion": "helicoptero",
+  "vida": 560,
+  "blindaje": 0,
+  "velocidad_max": 62,
+  "subida": 7,
+  "aceleracion": 6,
+  "giro": 45,
+  "radio": 8,
+  "alto": 5,
+  "reaparicion": 60,
+  "motor": "motor_helicoptero_tandem",
+  "techo": 450,
+  "punto_aparicion": true,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [],
+    "protegido": true
+   },
+   {
+    "nombre": "ametrallador del costado izquierdo",
+    "armas": [
+     "ametralladora_puerta"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "ametrallador del costado derecho",
+    "armas": [
+     "ametralladora_puerta"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "pasajero 1",
+    "armas": []
+   },
+   {
+    "nombre": "pasajero 2",
+    "armas": []
+   },
+   {
+    "nombre": "pasajero 3",
+    "armas": []
+   },
+   {
+    "nombre": "pasajero 4",
+    "armas": []
+   },
+   {
+    "nombre": "pasajero 5",
+    "armas": []
+   },
+   {
+    "nombre": "pasajero 6",
+    "armas": []
+   },
+   {
+    "nombre": "pasajero 7",
+    "armas": []
+   },
+   {
+    "nombre": "pasajero 8",
+    "armas": []
+   }
+  ],
+  "base": "helicoptero",
+  "modelo": "helicoptero",
+  "nacion": "usmc_vietnam"
+ },
+ "uh1e_artillado": {
+  "nombre": "Helicóptero UH-1E artillado",
+  "descripcion": "El Huey de los marines con ametralladoras y cohetes, que escoltaba a los CH-46 hasta las zonas de aterrizaje.",
+  "categoria": "aire",
+  "locomocion": "helicoptero",
+  "vida": 400,
+  "blindaje": 0,
+  "velocidad_max": 55,
+  "subida": 9,
+  "aceleracion": 8,
+  "giro": 70,
+  "radio": 5,
+  "alto": 3.5,
+  "reaparicion": 75,
+  "motor": "motor_helicoptero_ataque",
+  "techo": 450,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "cohetes_aire",
+     "minigun"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "artillero",
+    "armas": [
+     "minigun",
+     "lanzagranadas_torreta"
+    ],
+    "torreta": true,
+    "protegido": true
+   }
+  ],
+  "base": "helicoptero_ataque",
+  "modelo": "helicoptero_ataque",
+  "nacion": "usmc_vietnam"
+ },
+ "a4_skyhawk": {
+  "nombre": "A-4 Skyhawk",
+  "categoria": "aire",
+  "locomocion": "aire",
+  "vida": 380,
+  "blindaje": 0,
+  "velocidad_max": 190,
+  "velocidad_min": 60,
+  "despegue": 66,
+  "aceleracion": 18,
+  "giro": 46,
+  "radio": 5,
+  "alto": 3,
+  "reaparicion": 90,
+  "motor": "motor_reaccion",
+  "techo": 1400,
+  "asientos": [
+   {
+    "nombre": "piloto",
+    "armas": [
+     "canon_caza",
+     "napalm",
+     "bombas"
+    ],
+    "protegido": true
+   }
+  ],
+  "descripcion": "El pequeño avión de ataque de los marines: despegaba de pistas cortas como la de Chu Lai y soltaba bombas y napalm muy cerca de sus propias tropas.",
+  "base": "bombardero",
+  "modelo": "bombardero",
+  "nacion": "usmc_vietnam"
  }
 }

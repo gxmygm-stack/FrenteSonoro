@@ -1,0 +1,61 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "v_hastings",
+ "orden": 174,
+ "nombre": "Valle del Song Ngan (Operación Hastings)",
+ "descripcion": "Julio de 1966. Los marines llegan en helicóptero al «valle de los Helicópteros», junto a la zona desmilitarizada, para cerrar el paso a una división norvietnamita.",
+ "guerra": "vietnam",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "montana",
+ "tamano": 1400,
+ "semilla": 7915,
+ "relieve": 0.8,
+ "num_banderas": 5,
+ "num_pueblos": 0,
+ "vegetacion": 0.9,
+ "aviacion": true,
+ "armada": false,
+ "blindados": false,
+ "nombres_banderas": [
+  "La zona de aterrizaje Crow",
+  "El río Song Ngan",
+  "La colina 208",
+  "La Rockpile",
+  "La colina 362"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Cuerpo de Marines",
+   "nacion": "usmc_vietnam"
+  },
+  "B": {
+   "nombre": "Vietnam del Norte",
+   "nacion": "vietnam_norte",
+   "vehiculos": {
+    "caza": "",
+    "bombardero": ""
+   }
+  }
+ },
+ "helicopteros": true,
+ "aniversario": "1966-07-15",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "El río Song Ngan",
+   "nombre": "La orilla de la Compañía K",
+   "texto": "La Compañía K del 3.er Batallón del 4.º de Marines aguantó aquí tres días de ataques. Su capitán, Robert Modrzejewski, y el sargento John McGinty recibieron la Medalla de Honor."
+  }
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "despejado",
+  "estados": {
+   "despejado": 3,
+   "tormenta": 2
+  }
+ }
+}

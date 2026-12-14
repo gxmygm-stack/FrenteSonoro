@@ -1,0 +1,822 @@
+{
+ "formato": 1,
+ "id": "vn_marines",
+ "orden": 31,
+ "guerra": "vietnam",
+ "nacion": "usmc_vietnam",
+ "nombre": {
+  "es": "Marines en el norte",
+  "en": "Marines in the North",
+  "zh": "北方的陆战队"
+ },
+ "descripcion": {
+  "es": "De 1965 a 1969, una sección de marines del I Cuerpo, en las provincias del norte de Vietnam del Sur: el desembarco de Van Tuong, el valle de los Helicópteros, la emboscada del Mercado en Con Thien, el valle de Que Son, Dai Do y el valle del Da Krong. Un recluta de Luisiana, un sargento de artillería que estuvo en Corea, un sanitario de Hawái, un radio de Chicago y un teniente recién salido de Annapolis.",
+  "en": "From 1965 to 1969, a Marine platoon in I Corps, in the northern provinces of South Vietnam: the landing at Van Tuong, Helicopter Valley, the ambush at the Marketplace near Con Thien, the Que Son Valley, Dai Do and the Da Krong Valley. A recruit from Louisiana, a gunnery sergeant who was in Korea, a corpsman from Hawaii, a radioman from Chicago and a lieutenant fresh out of Annapolis.",
+  "zh": "1965年至1969年，一个陆战队排在越南南方北部诸省的第一军区作战：万祥登陆、“直升机谷”、昆天附近“集市”的伏击、桂山谷、大度和达荣河谷。一个来自路易斯安那的新兵、一个参加过朝鲜战争的炮术军士、一个来自夏威夷的卫生兵、一个来自芝加哥的无线电兵，以及一个刚从安纳波利斯毕业的中尉。"
+ },
+ "personajes": [
+  {
+   "id": "lambert",
+   "nombre": "Eddie Lambert",
+   "descripcion": {
+    "es": "Protagonista. Cajún de dieciocho años de los pantanos de Luisiana, hijo de pescadores de gambas. Se alista para no ir a la fábrica de papel. Empieza como soldado de primera y acaba la guerra de sargento.",
+    "en": "Protagonist. An eighteen-year-old Cajun from the Louisiana bayous, the son of shrimpers. He enlists to avoid the paper mill. He starts as a private first class and ends the war as a sergeant.",
+    "zh": "主人公。来自路易斯安那沼泽地的十八岁卡津人，捕虾人的儿子。为了不进造纸厂而参军。从一等兵干起，战争结束时已是中士。"
+   }
+  },
+  {
+   "id": "moreno",
+   "nombre": "Sargento de artillería Frank Moreno",
+   "descripcion": {
+    "es": "El jefe de sección. De Tucson, veterano del embalse de Chosin, en Corea. Habla poco, no levanta la voz y cuenta a sus hombres cada noche.",
+    "en": "The platoon sergeant. From Tucson, a veteran of the Chosin Reservoir in Korea. He says little, never raises his voice and counts his men every night.",
+    "zh": "排军士。来自图森，参加过朝鲜长津湖战役。话不多，从不提高嗓门，每晚都要清点手下。"
+   }
+  },
+  {
+   "id": "tanaka",
+   "nombre": "Sanitario Hiroshi «Doc» Tanaka",
+   "descripcion": {
+    "es": "El sanitario de la Marina que va con la sección. De Honolulu; su padre luchó en Italia con el 442.º Regimiento, el de los japoneses americanos.",
+    "en": "The Navy corpsman with the platoon. From Honolulu; his father fought in Italy with the 442nd Regiment, the Japanese-American one.",
+    "zh": "随排行动的海军卫生兵。来自檀香山；他父亲曾在意大利随第442团作战，那是日裔美国人的部队。"
+   }
+  },
+  {
+   "id": "brown",
+   "nombre": "Cabo Lucius Brown",
+   "descripcion": {
+    "es": "El radio. De la parte sur de Chicago, loco del jazz; silba a Coltrane por la radio cuando cree que nadie le oye.",
+    "en": "The radioman. From Chicago's South Side, crazy about jazz; he whistles Coltrane over the radio when he thinks nobody can hear.",
+    "zh": "无线电兵。来自芝加哥南区，爵士乐迷；以为没人听见时，会在电台里吹柯川的曲子。"
+   }
+  },
+  {
+   "id": "whitaker",
+   "nombre": "Teniente Paul Whitaker",
+   "descripcion": {
+    "es": "El jefe de la sección. Veintitrés años, recién salido de la Academia Naval de Annapolis, de una familia de marinos de Virginia. Aprende rápido y escucha a Moreno.",
+    "en": "The platoon commander. Twenty-three, fresh out of the Naval Academy at Annapolis, from a Virginia family of sailors. He learns fast and listens to Moreno.",
+    "zh": "排长。二十三岁，刚从安纳波利斯海军学院毕业，出身弗吉尼亚的航海世家。学得快，也肯听莫雷诺的话。"
+   }
+  }
+ ],
+ "prologo": {
+  "es": "Escucha. Es agosto de 1965 y en la playa de Chu Lai el aire quema. Hace tres meses aquí solo había arena y pinos; ahora hay una pista de chapa de aluminio por la que despegan los A-4 Skyhawk con un rugido que hace temblar las tiendas.\nEddie Lambert tiene dieciocho años y la piel pelada por el sol. Escribe a su madre sobre una caja de munición: «Esto se parece a casa, mamá. Mucho calor, mucha agua y bichos que pican. No hay gambas.»\nEl sargento de artillería Frank Moreno pasa entre los marines con una taza de café que nunca se acaba. Estuvo en Corea, en el embalse de Chosin, con cuarenta grados bajo cero. «Aquí al menos no se te congelan los dedos en el gatillo», dice. Nadie sabe si es una broma.\nEl sanitario Hiroshi Tanaka, al que todos llaman Doc, cuenta tabletas de sal. El cabo Lucius Brown silba bajito junto a la radio. Y el teniente Paul Whitaker, que salió de Annapolis hace cinco meses, repasa un mapa que todavía no entiende.\nDicen que hay un regimiento del Viet Cong en la península de Van Tuong, a veinte kilómetros al sur. Dicen que va a atacar la base. Los marines van a ir a buscarlo antes.",
+  "en": "Listen. It is August 1965, and on the beach at Chu Lai the air burns. Three months ago there was only sand and pine trees here; now there is a runway of aluminium matting, and the A-4 Skyhawks take off from it with a roar that makes the tents shake.\nEddie Lambert is eighteen and his skin is peeling from the sun. He writes to his mother on top of an ammunition box: “It looks like home, Mama. Lots of heat, lots of water and bugs that bite. No shrimp.”\nGunnery Sergeant Frank Moreno walks among the Marines with a cup of coffee that never runs out. He was in Korea, at the Chosin Reservoir, at forty below. “At least here your fingers don't freeze to the trigger,” he says. Nobody knows if it's a joke.\nThe corpsman, Hiroshi Tanaka, whom everyone calls Doc, counts salt tablets. Corporal Lucius Brown whistles softly beside the radio. And Lieutenant Paul Whitaker, who left Annapolis five months ago, goes over a map he does not yet understand.\nThey say there is a Viet Cong regiment on the Van Tuong peninsula, twenty kilometres to the south. They say it is going to attack the base. The Marines are going to find it first.",
+  "zh": "听。这是1965年8月，朱莱海滩上的空气烫得灼人。三个月前这里只有沙子和松树；如今铺起了一条铝板跑道，A-4“天鹰”从上面起飞，轰鸣声震得帐篷发抖。\n埃迪·兰伯特十八岁，皮肤被晒得脱了皮。他趴在弹药箱上给母亲写信：“这儿挺像家里，妈妈。天很热，水很多，虫子咬人。就是没有虾。”\n炮术军士弗兰克·莫雷诺端着一杯好像永远喝不完的咖啡，在陆战队员中间走来走去。他去过朝鲜，在零下四十度的长津湖。“至少在这儿，手指不会冻在扳机上。”他说。没人知道他是不是在开玩笑。\n卫生兵田中浩——大家都叫他“医生”——在数盐片。卢修斯·布朗下士在无线电旁轻轻吹着口哨。保罗·惠特克中尉五个月前才离开安纳波利斯，正对着一张他还看不懂的地图反复琢磨。\n据说南边二十公里的万祥半岛上有一个越共团。据说他们要进攻基地。陆战队要先去找到他们。"
+ },
+ "epilogo": {
+  "es": "Escucha. Es octubre de 1969 y en un muelle de Nueva Orleans huele a gasoil, a café y a río. Eddie Lambert, sargento de los marines, baja de un autobús con el petate al hombro. Nadie le espera en el muelle, porque no ha avisado a nadie. Quería llegar despacio.\nDe la sección de 1965 quedan cartas. Frank Moreno, con la pierna rígida desde Dai Do, cuida un huerto en Tucson y escribe con letra de imprenta: «Cuento a mis tomates cada noche. Están todos.» Doc Tanaka estudia medicina en Honolulu; su padre le ha dado la medalla que trajo de Italia y le ha dicho que ahora son dos. Lucius Brown toca el saxofón en un club de Chicago y en cada concierto dedica una canción a la sección.\nEl teniente Whitaker se quedó en el Mercado, en Con Thien, un dos de julio. Eddie lleva su foto en la cartera, la de Annapolis, con la gorra blanca.\nEn la orilla, unos pescadores descargan gambas. Eddie se para a mirar. Piensa en Van Tuong, en el valle de los Helicópteros, en el barro de Dai Do, en la niebla del Da Krong. Piensa también en los otros, los que bajaban por las montañas cargados de arroz y de cohetes, que tenían madres y escribían cartas.\nUno de los pescadores le pregunta si viene de lejos. Eddie dice que sí. Que de muy lejos.",
+  "en": "Listen. It is October 1969, and on a wharf in New Orleans it smells of diesel, coffee and river. Eddie Lambert, a Marine sergeant, gets off a bus with his seabag on his shoulder. Nobody is waiting on the wharf, because he has told no one. He wanted to arrive slowly.\nOf the platoon of 1965, there are letters. Frank Moreno, his leg stiff since Dai Do, keeps a vegetable garden in Tucson and writes in block capitals: “I count my tomatoes every night. They're all there.” Doc Tanaka is studying medicine in Honolulu; his father has given him the medal he brought back from Italy and told him that now there are two. Lucius Brown plays saxophone in a Chicago club and at every gig dedicates a song to the platoon.\nLieutenant Whitaker stayed at the Marketplace, near Con Thien, on the second of July. Eddie keeps his photo in his wallet, the one from Annapolis, with the white cap.\nOn the bank, some fishermen are unloading shrimp. Eddie stops to watch. He thinks of Van Tuong, of Helicopter Valley, of the mud at Dai Do, of the fog in the Da Krong. He thinks too of the others, the ones who came down the mountains carrying rice and rockets, who had mothers and wrote letters.\nOne of the fishermen asks him if he has come a long way. Eddie says yes. A very long way.",
+  "zh": "听。这是1969年10月，新奥尔良的码头上弥漫着柴油、咖啡和河水的气味。陆战队中士埃迪·兰伯特扛着行李袋走下公共汽车。码头上没有人等他，因为他谁也没告诉。他想慢慢地回来。\n1965年那个排的人，如今只剩下书信。弗兰克·莫雷诺的腿自大度之战后就僵了，他在图森种了一块菜园，用印刷体写道：“我每晚都清点我的西红柿。一个不少。”田中医生在檀香山学医；他父亲把从意大利带回来的勋章交给了他，说现在家里有两枚了。卢修斯·布朗在芝加哥一家俱乐部吹萨克斯，每场演出都为这个排献上一首曲子。\n惠特克中尉永远留在了昆天附近的“集市”，在七月二日那天。埃迪的钱包里放着他的照片，是安纳波利斯那张，戴着白色军帽。\n岸边，几个渔民正在卸虾。埃迪停下来看。他想起万祥，想起直升机谷，想起大度的泥泞，想起达荣河谷的雾。他也想起另一边的人：那些背着大米和火箭弹从山上下来的人，他们也有母亲，也写信。\n一个渔民问他是不是从很远的地方来。埃迪说是的。从很远很远的地方。"
+ },
+ "misiones": [
+  {
+   "formato": 1,
+   "id": "vn_marines_1",
+   "nombre": {
+    "es": "La playa Verde",
+    "en": "Green Beach",
+    "zh": "绿滩"
+   },
+   "plantilla": "desembarco",
+   "mapa": "v_starlite",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "v_starlite",
+    "orden": 173,
+    "nombre": "Van Tuong (Operación Starlite)",
+    "descripcion": "18 de agosto de 1965. Los marines desembarcan en la península de Van Tuong y atrapan a un regimiento del Viet Cong contra el mar: la primera gran batalla de Estados Unidos en Vietnam.",
+    "guerra": "vietnam",
+    "historico": true,
+    "bioma": "costa",
+    "paisaje": "tropical",
+    "tamano": 1200,
+    "semilla": 7880,
+    "relieve": 0.3,
+    "num_banderas": 6,
+    "num_pueblos": 3,
+    "vegetacion": 0.6,
+    "aviacion": true,
+    "armada": true,
+    "blindados": true,
+    "nombres_banderas": [
+     "La playa Verde",
+     "An Cuong 2",
+     "La colina 43",
+     "La zona de aterrizaje Azul",
+     "Nam Yen 3",
+     "An Thoi"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Cuerpo de Marines",
+      "nacion": "usmc_vietnam"
+     },
+     "B": {
+      "nombre": "Viet Cong",
+      "nacion": "viet_cong",
+      "vehiculos": {
+       "caza": "",
+       "bombardero": ""
+      }
+     }
+    },
+    "nombres_pueblos": [
+     "An Cuong",
+     "Nam Yen",
+     "An Thoi"
+    ],
+    "helicopteros": true,
+    "aniversario": "1965-08-18",
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "An Cuong 2",
+      "nombre": "La trinchera de O'Malley",
+      "texto": "Aquí el cabo Robert O'Malley limpió él solo una trinchera del Viet Cong: fue la primera Medalla de Honor de un marine en Vietnam."
+     }
+    ],
+    "clima": {
+     "dinamico": true,
+     "inicial": "despejado",
+     "estados": {
+      "despejado": 4,
+      "viento": 1
+     }
+    }
+   },
+   "equipo_jugador": "A",
+   "dificultad": "facil",
+   "bots": {
+    "A": 9,
+    "B": 7
+   },
+   "tickets": {
+    "A": 210,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "llegar",
+     "zona": "La playa",
+     "radio": 50
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 0
+    },
+    {
+     "tipo": "destruir",
+     "bandera": 2,
+     "vida": 700,
+     "clase_objetivo": "bateria",
+     "nombre_objetivo": "La batería costera"
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 1
+    }
+   ],
+   "semilla": 51101,
+   "briefing": {
+    "es": "Dieciocho de agosto de 1965, península de Van Tuong. Operación Starlite: el 3.er Batallón del 3.º de Marines desembarca en la playa Verde mientras otro batallón llega en helicóptero detrás del 1.er Regimiento del Viet Cong. Llega a la playa desde el mar, toma la costa y avanza por las aldeas fortificadas. Llevas el fusil M14: los marines todavía no tienen el M16.",
+    "en": "The eighteenth of August 1965, the Van Tuong peninsula. Operation Starlite: the 3rd Battalion, 3rd Marines lands on Green Beach while another battalion arrives by helicopter behind the 1st Viet Cong Regiment. Reach the beach from the sea, take the coast and push through the fortified villages. You carry the M14 rifle: the Marines do not yet have the M16.",
+    "zh": "1965年8月18日，万祥半岛。“星光行动”：陆战3团3营在绿滩登陆，另一个营乘直升机降落在越共第1团身后。从海上抵达海滩，夺取海岸，穿过设防的村庄推进。你使用M14步枪：陆战队还没有配发M16。"
+   },
+   "hora": "dia",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 1",
+    "en": "Chapter 1",
+    "zh": "第一章"
+   },
+   "narracion_inicio": {
+    "es": "Dieciocho de agosto de 1965, seis y media de la mañana. El tractor anfibio cabecea en las olas como una bañera de acero y huele a gasolina y a vómito. Delante, el crucero Galveston dispara sobre la costa; cada cañonazo se nota en el estómago.\n«Cuando baje la rampa, corred hasta los setos y no os paréis», dice Moreno. «La arena quema, pero quema más quedarse quieto.»\nEddie aprieta el M14 contra el pecho. Brown reza en voz baja algo que suena a blues. Por encima pasan los helicópteros hacia el interior: otro batallón va a caer detrás del enemigo. La idea es atrapar al regimiento entre el mar y los marines.\nEl tractor toca fondo, sube rugiendo por la playa y se para. La rampa cae. Luz blanca, arena blanca, y al fondo las aldeas entre palmeras: An Cuong, Nam Yen. Así empieza la primera gran batalla de Estados Unidos en Vietnam.",
+    "en": "The eighteenth of August 1965, half past six in the morning. The amphibian tractor pitches in the waves like a steel bathtub and smells of petrol and vomit. Ahead, the cruiser Galveston fires on the coast; you feel every shot in your stomach.\n“When the ramp goes down, run for the hedgerows and don't stop,” says Moreno. “The sand burns, but standing still burns worse.”\nEddie holds the M14 tight against his chest. Brown prays under his breath, something that sounds like the blues. Overhead, helicopters fly inland: another battalion is going to drop in behind the enemy. The plan is to trap the regiment between the sea and the Marines.\nThe tractor hits bottom, roars up the beach and stops. The ramp drops. White light, white sand, and beyond, the villages among the palm trees: An Cuong, Nam Yen. So begins the first great American battle of the Vietnam War.",
+    "zh": "1965年8月18日，早上六点半。两栖牵引车在浪里颠簸，像一只钢铁浴缸，满是汽油和呕吐物的气味。前方，“加尔维斯顿”号巡洋舰正在炮击海岸；每一炮都震在胃里。\n“跳板一放下，就往树篱跑，别停。”莫雷诺说，“沙子烫，可站着不动更烫。”\n埃迪把M14紧紧抱在胸前。布朗低声祈祷，听着像一段布鲁斯。头顶上，直升机向内陆飞去：另一个营要降落在敌人身后。计划是把那个团夹在大海和陆战队之间。\n牵引车触底，轰鸣着冲上海滩，停下。跳板落下。白色的光，白色的沙，远处是棕榈树间的村庄：安强、南燕。美国在越南的第一场大战就这样开始了。"
+   },
+   "narracion_fin": {
+    "es": "Al caer la tarde, el humo de An Cuong sube recto porque no hay viento. Los marines han limpiado la aldea trinchera a trinchera; dicen que un cabo, O'Malley, saltó él solo dentro de una zanja llena de enemigos. Doc Tanaka no ha parado en todo el día y tiene las manos rojas hasta los codos.\nEddie se sienta en la arena con la cantimplora vacía. Ha disparado cuarenta veces y no sabe si ha acertado a alguien. Moreno se agacha a su lado y le da la mitad de su agua sin decir nada.\nEl regimiento enemigo ha perdido cientos de hombres, pero muchos se escapan de noche por las dunas. Whitaker escribe su primer informe y tacha tres veces la palabra «victoria».",
+    "en": "As evening falls, the smoke from An Cuong rises straight up because there is no wind. The Marines have cleared the village trench by trench; they say a corporal, O'Malley, jumped alone into a ditch full of enemies. Doc Tanaka has not stopped all day and his hands are red up to the elbows.\nEddie sits on the sand with an empty canteen. He has fired forty times and does not know if he has hit anyone. Moreno crouches beside him and gives him half his water without a word.\nThe enemy regiment has lost hundreds of men, but many slip away at night across the dunes. Whitaker writes his first report and crosses out the word “victory” three times.",
+    "zh": "傍晚，安强的烟笔直上升，因为没有风。陆战队一条壕沟一条壕沟地肃清了村子；听说有个叫奥马利的下士独自跳进了满是敌人的壕沟。田中医生一整天都没停过，双手红到了胳膊肘。\n埃迪拿着空水壶坐在沙地上。他开了四十枪，不知道有没有打中谁。莫雷诺在他身边蹲下，一言不发地把自己一半的水给了他。\n敌团损失了数百人，但很多人在夜里从沙丘中溜走了。惠特克写下他的第一份报告，把“胜利”这个词划掉了三次。"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "vn_marines_2",
+   "nombre": {
+    "es": "El valle de los Helicópteros",
+    "en": "Helicopter Valley",
+    "zh": "直升机谷"
+   },
+   "plantilla": "helitransporte",
+   "mapa": "v_hastings",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "v_hastings",
+    "orden": 174,
+    "nombre": "Valle del Song Ngan (Operación Hastings)",
+    "descripcion": "Julio de 1966. Los marines llegan en helicóptero al «valle de los Helicópteros», junto a la zona desmilitarizada, para cerrar el paso a una división norvietnamita.",
+    "guerra": "vietnam",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "montana",
+    "tamano": 1400,
+    "semilla": 7915,
+    "relieve": 0.8,
+    "num_banderas": 5,
+    "num_pueblos": 0,
+    "vegetacion": 0.9,
+    "aviacion": true,
+    "armada": false,
+    "blindados": false,
+    "nombres_banderas": [
+     "La zona de aterrizaje Crow",
+     "El río Song Ngan",
+     "La colina 208",
+     "La Rockpile",
+     "La colina 362"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Cuerpo de Marines",
+      "nacion": "usmc_vietnam"
+     },
+     "B": {
+      "nombre": "Vietnam del Norte",
+      "nacion": "vietnam_norte",
+      "vehiculos": {
+       "caza": "",
+       "bombardero": ""
+      }
+     }
+    },
+    "helicopteros": true,
+    "aniversario": "1966-07-15",
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "El río Song Ngan",
+      "nombre": "La orilla de la Compañía K",
+      "texto": "La Compañía K del 3.er Batallón del 4.º de Marines aguantó aquí tres días de ataques. Su capitán, Robert Modrzejewski, y el sargento John McGinty recibieron la Medalla de Honor."
+     }
+    ],
+    "clima": {
+     "dinamico": true,
+     "inicial": "despejado",
+     "estados": {
+      "despejado": 3,
+      "tormenta": 2
+     }
+    }
+   },
+   "equipo_jugador": "A",
+   "dificultad": "normal",
+   "bots": {
+    "A": 9,
+    "B": 10
+   },
+   "tickets": {
+    "A": 150,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "llegar",
+     "bandera": 2,
+     "radio": 70
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 2
+    },
+    {
+     "tipo": "defender",
+     "bandera": 2,
+     "segundos": 120
+    }
+   ],
+   "semilla": 51102,
+   "briefing": {
+    "es": "Quince de julio de 1966, valle del río Song Ngan, al sur de la zona desmilitarizada. Operación Hastings: la División 324B del Ejército de Vietnam del Norte ha cruzado la línea para tomar la provincia de Quang Tri. Los marines llegan en helicópteros CH-46. Baja, toma la zona de aterrizaje marcada y aguántala hasta que lleguen las siguientes oleadas.",
+    "en": "The fifteenth of July 1966, the Song Ngan River valley, south of the demilitarised zone. Operation Hastings: the North Vietnamese Army's 324B Division has crossed the line to seize Quang Tri province. The Marines arrive in CH-46 helicopters. Get out, take the marked landing zone and hold it until the next waves arrive.",
+    "zh": "1966年7月15日，非军事区以南的松颜河谷。“黑斯廷斯行动”：北越军第324B师越过界线，企图夺取广治省。陆战队乘CH-46直升机抵达。下机，夺取标记的着陆区，坚守到后续梯队到达。"
+   },
+   "hora": "dia",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 2",
+    "en": "Chapter 2",
+    "zh": "第二章"
+   },
+   "narracion_inicio": {
+    "es": "Quince de julio de 1966. El CH-46 vibra entero, con sus dos rotores golpeando el aire como un tambor doble. Por la ventanilla se ve un valle estrecho, verde oscuro, con un río que brilla entre la hierba de elefante. Al norte, a pocos kilómetros, está la zona desmilitarizada: la línea que parte Vietnam en dos.\nUna división norvietnamita entera la ha cruzado. Los marines van a cerrarle el paso.\nBrown grita por encima del ruido: «¡Dicen que lo llaman el valle de los Helicópteros!». Moreno no sonríe. «Todavía no lo llaman así», dice.\nEl helicóptero baja de golpe. Por la puerta trasera entra un aire caliente que huele a hierba aplastada. La rampa toca la tierra. Fuera.",
+    "en": "The fifteenth of July 1966. The CH-46 shakes all over, its two rotors beating the air like a double drum. Through the window you can see a narrow, dark green valley, with a river glinting through the elephant grass. To the north, a few kilometres away, lies the demilitarised zone: the line that splits Vietnam in two.\nA whole North Vietnamese division has crossed it. The Marines are going to block its way.\nBrown shouts over the noise: “They say they call it Helicopter Valley!” Moreno doesn't smile. “They don't call it that yet,” he says.\nThe helicopter drops sharply. Through the rear door comes hot air that smells of crushed grass. The ramp touches the ground. Out.",
+    "zh": "1966年7月15日。CH-46整个机身都在震动，两个旋翼像一面双鼓一样拍打着空气。从舷窗望去，是一条狭窄的墨绿色山谷，一条河在象草间闪着光。北边几公里外就是非军事区：把越南一分为二的那条线。\n一整个北越师已经越过了它。陆战队要去堵住它的去路。\n布朗在噪音中大喊：“听说这里叫直升机谷！”莫雷诺没有笑。“现在还没这么叫。”他说。\n直升机猛地下降。后舱门涌进一股热风，带着压倒的青草气味。跳板着地。出去。"
+   },
+   "narracion_fin": {
+    "es": "Esa misma mañana, dos helicópteros chocaron entre sí al aterrizar y un tercero dio contra un árbol. Por eso el valle tiene ahora ese nombre. Los restos siguen allí, entre la hierba, y nadie habla de ellos.\nDurante tres días y tres noches, una compañía aguantó en la orilla del río Song Ngan. Su capitán y uno de sus sargentos recibirán la Medalla de Honor. La división norvietnamita vuelve al norte de la línea.\nEddie ha aprendido a dormir de pie, a distinguir un mortero propio de uno enemigo y a no mirar los helicópteros cuando bajan. Whitaker le asciende a cabo con una frase: «Tú escuchas antes de disparar. Sigue así».",
+    "en": "That same morning, two helicopters collided as they landed and a third hit a tree. That is why the valley now has that name. The wreckage is still there, in the grass, and nobody talks about it.\nFor three days and three nights, a company held on the bank of the Song Ngan River. Its captain and one of its sergeants will receive the Medal of Honor. The North Vietnamese division goes back north of the line.\nEddie has learned to sleep standing up, to tell one of our mortars from one of theirs and not to watch the helicopters as they come down. Whitaker promotes him to corporal with a single sentence: “You listen before you shoot. Keep it up.”",
+    "zh": "就在那天早上，两架直升机降落时相撞，第三架撞上了一棵树。山谷因此得了这个名字。残骸至今还躺在草丛里，没人提起。\n三天三夜，一个连在松颜河岸坚守。连长和一名中士将获得荣誉勋章。北越师退回了那条线以北。\n埃迪学会了站着睡觉，学会了分辨自己的迫击炮和敌人的迫击炮，也学会了不去看正在降落的直升机。惠特克只用一句话就把他提升为下士：“你开枪之前会先听。保持下去。”"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "vn_marines_3",
+   "nombre": {
+    "es": "El Mercado",
+    "en": "The Marketplace",
+    "zh": "集市"
+   },
+   "plantilla": "evacuacion",
+   "mapa": "v_con_thien",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "v_con_thien",
+    "orden": 175,
+    "nombre": "Con Thien (Operación Buffalo)",
+    "descripcion": "2 de julio de 1967. Junto a la zona desmilitarizada, dos compañías de marines caen en una emboscada en «el Mercado», en la carretera 561: el peor día de los marines en Vietnam.",
+    "guerra": "vietnam",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "",
+    "tamano": 1300,
+    "semilla": 8922,
+    "relieve": 0.3,
+    "num_banderas": 5,
+    "num_pueblos": 2,
+    "vegetacion": 0.4,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "La colina de Con Thien",
+     "La Traza",
+     "Gia Binh",
+     "El Mercado",
+     "La carretera 561 al norte"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Cuerpo de Marines",
+      "nacion": "usmc_vietnam"
+     },
+     "B": {
+      "nombre": "Vietnam del Norte",
+      "nacion": "vietnam_norte",
+      "vehiculos": {
+       "caza": "",
+       "bombardero": ""
+      }
+     }
+    },
+    "nombres_pueblos": [
+     "Gia Binh",
+     "An Kha"
+    ],
+    "helicopteros": true,
+    "aniversario": "1967-07-02",
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "El Mercado",
+      "nombre": "El puesto de mando de la Compañía B",
+      "texto": "Un solo proyectil destruyó aquí el puesto de mando de la Compañía B del 1.er Batallón del 9.º de Marines. Ese día el batallón perdió ochenta y cuatro hombres."
+     }
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "normal",
+   "bots": {
+    "A": 9,
+    "B": 10
+   },
+   "tickets": {
+    "A": 150,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "defender",
+     "bandera": 0,
+     "segundos": 180
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 8
+    }
+   ],
+   "semilla": 51103,
+   "briefing": {
+    "es": "Dos de julio de 1967, Con Thien. Operación Buffalo: dos compañías del 1.er Batallón del 9.º de Marines caen en una emboscada del 90.º Regimiento norvietnamita en el Mercado, en la carretera 561. Ahora llevas el M16, con cargador de veinte. Defiende la zona rodeada y aguanta hasta que llegue la evacuación con los carros.",
+    "en": "The second of July 1967, Con Thien. Operation Buffalo: two companies of the 1st Battalion, 9th Marines fall into an ambush by the North Vietnamese 90th Regiment at the Marketplace, on Route 561. You now carry the M16, with a twenty-round magazine. Defend the surrounded position and hold on until the evacuation arrives with the tanks.",
+    "zh": "1967年7月2日，昆天。“水牛行动”：陆战9团1营的两个连在561号公路的“集市”遭北越第90团伏击。你现在使用M16，弹匣二十发。守住被包围的阵地，坚持到撤离部队带着坦克赶到。"
+   },
+   "hora": "dia",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 3",
+    "en": "Chapter 3",
+    "zh": "第三章"
+   },
+   "narracion_inicio": {
+    "es": "Dos de julio de 1967. Con Thien es una colina de tierra roja a tres kilómetros de la zona desmilitarizada, llena de búnkeres y de sacos terreros. Los marines la llaman la colina de los ángeles, y nadie se ríe.\nAhora llevan el fusil nuevo, el M16. Es ligero y dispara rápido, pero se atasca. Brown duerme con el suyo envuelto en una bolsa de plástico. «Este juguete no aguanta el polvo», dice.\nDos compañías salen por la carretera 561 hacia un cruce que llaman el Mercado. Hace un calor seco, el polvo se pega a la garganta y los setos a los lados del camino son altos y espesos.\nWhitaker camina delante con el mapa en la mano. Moreno, unos pasos detrás, mira los setos. «Demasiado silencio», murmura. Eddie lo oye también: no canta ni un pájaro.",
+    "en": "The second of July 1967. Con Thien is a hill of red earth three kilometres from the demilitarised zone, full of bunkers and sandbags. The Marines call it the hill of angels, and nobody laughs.\nNow they carry the new rifle, the M16. It is light and fires fast, but it jams. Brown sleeps with his wrapped in a plastic bag. “This toy can't take the dust,” he says.\nTwo companies set out along Route 561 towards a crossroads they call the Marketplace. It is dry and hot, the dust sticks in your throat, and the hedgerows on either side of the road are high and thick.\nWhitaker walks in front with the map in his hand. Moreno, a few steps behind, watches the hedgerows. “Too quiet,” he mutters. Eddie hears it too: not a single bird is singing.",
+    "zh": "1967年7月2日。昆天是离非军事区三公里的一座红土山丘，到处是掩体和沙袋。陆战队叫它“天使之丘”，没人觉得好笑。\n现在他们用的是新步枪M16。它很轻，射速快，但会卡壳。布朗睡觉时把枪裹在塑料袋里。“这玩具经不起灰。”他说。\n两个连沿着561号公路向一个叫“集市”的路口出发。天气干热，尘土糊在喉咙里，路两边的树篱又高又密。\n惠特克拿着地图走在前面。莫雷诺跟在几步之后，盯着树篱。“太安静了。”他低声说。埃迪也听出来了：连一只鸟都不叫。"
+   },
+   "narracion_fin": {
+    "es": "Fue el peor día de los marines en toda la guerra. El enemigo esperaba en los setos, quemó la maleza con lanzallamas y un solo proyectil destruyó un puesto de mando. Las compañías quedaron partidas en trozos. Las que llegaron al rescate lo hicieron con cuatro carros, metiendo a los heridos encima.\nEl teniente Whitaker no volvió. Cayó en el Mercado tirando de un herido hacia los setos. Moreno tardó una hora en encontrarle y otra en traerle, y no dejó que nadie le ayudara.\nEsa noche, en Con Thien, la sección cabe en un solo búnker. Brown no silba. Doc Tanaka escribe nombres en un cuaderno. Eddie limpia su M16 tres veces seguidas, hasta que Moreno le pone la mano en el hombro y le dice que ya está limpio.",
+    "en": "It was the Marines' worst day of the whole war. The enemy was waiting in the hedgerows, burned the brush with flamethrowers, and a single shell destroyed a command post. The companies were cut into pieces. The ones that came to the rescue did so with four tanks, piling the wounded on top.\nLieutenant Whitaker did not come back. He fell at the Marketplace dragging a wounded man towards the hedgerows. It took Moreno an hour to find him and another to bring him back, and he let no one help him.\nThat night, at Con Thien, the platoon fits in a single bunker. Brown doesn't whistle. Doc Tanaka writes names in a notebook. Eddie cleans his M16 three times in a row, until Moreno puts a hand on his shoulder and tells him it's clean now.",
+    "zh": "那是陆战队整场战争中最糟糕的一天。敌人埋伏在树篱里，用火焰喷射器烧着了灌木，一发炮弹就摧毁了一个指挥所。各连被分割成好几段。前来救援的部队带着四辆坦克，把伤员堆在坦克上运回。\n惠特克中尉没有回来。他在“集市”把一个伤员往树篱里拖时倒下了。莫雷诺花了一个小时才找到他，又花了一个小时把他背回来，不让任何人帮忙。\n那天晚上，在昆天，全排挤得进一个掩体。布朗没有吹口哨。田中医生在本子上写着名字。埃迪把他的M16连着擦了三遍，直到莫雷诺把手放在他肩上，告诉他枪已经干净了。"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "vn_marines_4",
+   "nombre": {
+    "es": "La noche de Dong Son",
+    "en": "The Night at Dong Son",
+    "zh": "东山之夜"
+   },
+   "plantilla": "defensa",
+   "mapa": "v_swift",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "v_swift",
+    "orden": 176,
+    "nombre": "Valle de Que Son (Operación Swift)",
+    "descripcion": "4 de septiembre de 1967. Antes del amanecer, una división norvietnamita ataca a los marines en las aldeas de Dong Son, entre arrozales y setos de bambú.",
+    "guerra": "vietnam",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "tropical",
+    "tamano": 1200,
+    "semilla": 5022,
+    "relieve": 0.4,
+    "num_banderas": 5,
+    "num_pueblos": 3,
+    "vegetacion": 0.6,
+    "aviacion": true,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "El monte Nui Loc Son",
+     "Dong Son 1",
+     "Chau Lam",
+     "El perímetro de la Compañía I",
+     "Dong Son 2"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Cuerpo de Marines",
+      "nacion": "usmc_vietnam"
+     },
+     "B": {
+      "nombre": "Vietnam del Norte",
+      "nacion": "vietnam_norte",
+      "vehiculos": {
+       "caza": "",
+       "bombardero": ""
+      }
+     }
+    },
+    "nombres_pueblos": [
+     "Dong Son",
+     "Chau Lam",
+     "Que Son"
+    ],
+    "helicopteros": true,
+    "aniversario": "1967-09-04",
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "Dong Son 1",
+      "nombre": "Donde cayó el capellán Capodanno",
+      "texto": "El capellán Vincent Capodanno, herido varias veces, siguió atendiendo a los marines caídos y murió protegiendo a un sanitario. Medalla de Honor."
+     }
+    ],
+    "clima": {
+     "dinamico": true,
+     "inicial": "lluvia",
+     "estados": {
+      "lluvia": 2,
+      "despejado": 2,
+      "niebla": 1
+     }
+    }
+   },
+   "equipo_jugador": "A",
+   "dificultad": "normal",
+   "bots": {
+    "A": 9,
+    "B": 10
+   },
+   "tickets": {
+    "A": 150,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "defender",
+     "bandera": 0,
+     "segundos": 120
+    },
+    {
+     "tipo": "proteger",
+     "bandera": 0,
+     "segundos": 150,
+     "vida": 900,
+     "clase_objetivo": "deposito",
+     "nombre_objetivo": "Nuestro depósito de munición"
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 12
+    }
+   ],
+   "semilla": 51104,
+   "briefing": {
+    "es": "Cuatro de septiembre de 1967, valle de Que Son. Operación Swift: la 2.ª División norvietnamita ataca de madrugada a los marines del 5.º Regimiento en las aldeas de Dong Son. Es de noche y llueve. Resiste el ataque en tus posiciones y protege el depósito de munición del perímetro.",
+    "en": "The fourth of September 1967, the Que Son Valley. Operation Swift: the North Vietnamese 2nd Division attacks the Marines of the 5th Regiment before dawn in the villages of Dong Son. It is night and raining. Hold off the attack in your positions and protect the perimeter's ammunition dump.",
+    "zh": "1967年9月4日，桂山谷。“迅捷行动”：北越第2师在拂晓前向东山村的陆战5团发起进攻。夜里下着雨。在阵地上顶住进攻，保护阵地内的弹药堆放点。"
+   },
+   "hora": "noche",
+   "clima": "lluvia",
+   "capitulo": {
+    "es": "Capítulo 4",
+    "en": "Chapter 4",
+    "zh": "第四章"
+   },
+   "narracion_inicio": {
+    "es": "Cuatro de septiembre de 1967, valle de Que Son, al sur de Da Nang. Ha empezado a llover, una lluvia tibia que no refresca. El valle es rico: arrozales, aldeas con setos de bambú, búfalos que miran pasar a los marines sin moverse.\nAntes del amanecer, una compañía ha sido atacada en la aldea de Dong Son. La sección de Eddie, con el nuevo teniente, un muchacho de Ohio que todavía se llama a sí mismo «señor», ha corrido a ayudarla y ha llegado de noche a un perímetro rodeado.\nPor la radio se oye que el capellán del batallón, un sacerdote de Nueva York, está en el campo atendiendo heridos bajo el fuego. Moreno reparte la munición en voz baja. «Esta noche no se duerme», dice. «Esta noche se escucha.»",
+    "en": "The fourth of September 1967, the Que Son Valley, south of Da Nang. It has begun to rain, a warm rain that brings no relief. The valley is rich: rice paddies, villages with bamboo hedges, water buffalo that watch the Marines go by without moving.\nBefore dawn, a company was attacked in the village of Dong Son. Eddie's platoon, with its new lieutenant, a boy from Ohio who still calls himself “sir”, ran to help and reached a surrounded perimeter after dark.\nOver the radio they hear that the battalion chaplain, a priest from New York, is out in the field tending the wounded under fire. Moreno hands out the ammunition in a low voice. “Nobody sleeps tonight,” he says. “Tonight we listen.”",
+    "zh": "1967年9月4日，岘港以南的桂山谷。开始下雨了，温吞吞的雨，一点也不凉快。这是个富饶的山谷：稻田、围着竹篱的村庄，还有一动不动看着陆战队走过的水牛。\n天亮前，一个连在东山村遭到袭击。埃迪的排跟着新来的中尉——一个仍自称“长官”的俄亥俄小伙子——赶去增援，入夜后才抵达一处被包围的阵地。\n无线电里传来消息：营里的随军牧师，一位来自纽约的神父，正冒着炮火在野外照料伤员。莫雷诺压低声音分发弹药。“今晚没人睡觉。”他说，“今晚要听。”"
+   },
+   "narracion_fin": {
+    "es": "Al amanecer, el perímetro sigue en pie. La lluvia ha convertido las trincheras en canales de barro y nadie se acuerda de cuántas veces vino el enemigo.\nEl capellán Vincent Capodanno no volvió. Herido varias veces, siguió de un herido a otro hasta que se puso delante de un sanitario, frente a una ametralladora. Doc Tanaka lo vio caer y no ha dicho una palabra desde entonces. Le darán la Medalla de Honor.\nLa división norvietnamita se retira a las montañas. El valle vuelve a quedarse quieto, con sus búfalos y su arroz. Moreno le dice a Eddie que la próxima vez será él quien reparta la munición.",
+    "en": "At dawn, the perimeter is still standing. The rain has turned the trenches into channels of mud, and nobody can remember how many times the enemy came.\nThe chaplain, Vincent Capodanno, did not come back. Wounded several times, he kept going from one wounded man to the next until he stepped in front of a corpsman, facing a machine gun. Doc Tanaka saw him fall and has not said a word since. He will be awarded the Medal of Honor.\nThe North Vietnamese division withdraws into the mountains. The valley grows still again, with its buffalo and its rice. Moreno tells Eddie that next time he will be the one handing out the ammunition.",
+    "zh": "天亮时，阵地依然屹立。雨水把战壕变成了泥沟，没人记得敌人来了多少次。\n随军牧师文森特·卡波丹诺没有回来。他几次负伤，仍从一个伤员爬到另一个伤员身边，最后挡在一名卫生兵前面，面对着一挺机枪。田中医生看见他倒下，从那以后一句话也没说。他将被追授荣誉勋章。\n北越师撤回了山里。山谷又安静下来，只剩下水牛和稻子。莫雷诺告诉埃迪，下一次由他来分发弹药。"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "vn_marines_5",
+   "nombre": {
+    "es": "Aldea por aldea",
+    "en": "Village by Village",
+    "zh": "逐村争夺"
+   },
+   "plantilla": "asalto",
+   "mapa": "v_dai_do",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "v_dai_do",
+    "orden": 177,
+    "nombre": "Dai Do",
+    "descripcion": "30 de abril de 1968. Un batallón de marines cruza el río Bo Dieu en tractores anfibios y lucha tres días, aldea por aldea, contra una división norvietnamita junto a Dong Ha.",
+    "guerra": "vietnam",
+    "historico": true,
+    "bioma": "puerto",
+    "paisaje": "tropical",
+    "tamano": 1200,
+    "semilla": 5623,
+    "relieve": 0.1,
+    "num_banderas": 5,
+    "num_pueblos": 4,
+    "vegetacion": 0.5,
+    "aviacion": true,
+    "armada": true,
+    "blindados": true,
+    "nombres_banderas": [
+     "El embarcadero del Bo Dieu",
+     "An Lac",
+     "Dong Huan",
+     "Dai Do",
+     "Dinh To"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Cuerpo de Marines",
+      "nacion": "usmc_vietnam"
+     },
+     "B": {
+      "nombre": "Vietnam del Norte",
+      "nacion": "vietnam_norte",
+      "vehiculos": {
+       "caza": "",
+       "bombardero": ""
+      }
+     }
+    },
+    "nombres_pueblos": [
+     "An Lac",
+     "Dai Do",
+     "Dinh To",
+     "Dong Huan"
+    ],
+    "helicopteros": true,
+    "aniversario": "1968-04-30",
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "Dai Do",
+      "nombre": "La compañía de Vargas",
+      "texto": "El capitán Jay Vargas, herido, recorrió la aldea rescatando a sus hombres, y el capitán James Livingston rompió el cerco de su compañía: los dos recibieron la Medalla de Honor."
+     }
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "normal",
+   "bots": {
+    "A": 10,
+    "B": 12
+   },
+   "tickets": {
+    "A": 150,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "capturar",
+     "bandera": 2
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 1
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 3
+    },
+    {
+     "tipo": "defender",
+     "bandera": 3,
+     "segundos": 90
+    }
+   ],
+   "semilla": 51105,
+   "briefing": {
+    "es": "Treinta de abril de 1968, junto a Dong Ha. Batalla de Dai Do: el 2.º Batallón del 4.º de Marines cruza el río Bo Dieu en tractores anfibios contra la División 320 norvietnamita, atrincherada en las aldeas. Toma una a una las banderas enemigas y aguanta la última.",
+    "en": "The thirtieth of April 1968, near Dong Ha. The Battle of Dai Do: the 2nd Battalion, 4th Marines crosses the Bo Dieu River in amphibian tractors against the North Vietnamese 320th Division, dug in among the villages. Take the enemy flags one by one and hold the last.",
+    "zh": "1968年4月30日，东河附近。大度之战：陆战4团2营乘两栖牵引车渡过波电河，进攻据守村庄的北越第320师。逐一夺取敌方旗帜，并守住最后一面。"
+   },
+   "hora": "dia",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 5",
+    "en": "Chapter 5",
+    "zh": "第五章"
+   },
+   "narracion_inicio": {
+    "es": "Treinta de abril de 1968. Es el año del Tet y el país entero arde. Junto a Dong Ha, el río Bo Dieu es la arteria por la que llega todo lo que necesitan los marines del norte, y una división norvietnamita se ha atrincherado en las aldeas de la otra orilla para cortarla.\nEddie es ahora sargento y tiene su propia escuadra: ocho chicos que le miran como él miraba a Moreno. Cruzan el río en los tractores anfibios, con el agua parda salpicando por encima de la borda.\nEn la otra orilla, los arrozales están abiertos como una mesa y las aldeas esconden búnkeres bajo los setos. Moreno, en el tractor de al lado, levanta el pulgar. Brown silba por la radio las primeras notas de una canción. Al otro lado, An Lac, Dong Huan, Dai Do.",
+    "en": "The thirtieth of April 1968. It is the year of Tet and the whole country is burning. Near Dong Ha, the Bo Dieu River is the artery through which everything the northern Marines need arrives, and a North Vietnamese division has dug in among the villages on the far bank to cut it.\nEddie is a sergeant now and has his own squad: eight boys who look at him the way he used to look at Moreno. They cross the river in the amphibian tractors, the brown water splashing over the side.\nOn the far bank, the paddies are as open as a table and the villages hide bunkers under the hedgerows. Moreno, in the next tractor, gives a thumbs-up. Brown whistles the first notes of a song over the radio. On the other side: An Lac, Dong Huan, Dai Do.",
+    "zh": "1968年4月30日。这是春节攻势的那一年，整个国家都在燃烧。东河附近的波电河是一条命脉，北方陆战队所需的一切都从这里运来；一个北越师在对岸的村庄里挖了工事，要把它切断。\n埃迪现在是中士了，有了自己的班：八个小伙子，看他的眼神就像他当年看莫雷诺一样。他们乘两栖牵引车渡河，褐色的河水溅过船舷。\n对岸的稻田像桌面一样开阔，村庄的树篱下藏着掩体。莫雷诺在旁边那辆牵引车上竖起大拇指。布朗在无线电里吹出一首歌的头几个音。对岸是安乐、东欢、大度。"
+   },
+   "narracion_fin": {
+    "es": "Tres días después, las aldeas son montones de tierra quemada y paja negra. Un solo batallón ha frenado a una división. Una de las compañías quedó cercada en Dai Do y otra fue a romper el cerco; sus dos capitanes, heridos, siguieron al frente. Recibirán la Medalla de Honor.\nA Moreno le dio una esquirla en la pierna en Dinh To. Eddie y Doc lo llevaron hasta el embarcadero sobre una puerta arrancada. En la camilla, Moreno pidió un cigarro y le dijo a Eddie que contara a la escuadra. Estaban todos.\nEl helicóptero se lo lleva hacia el hospital de Da Nang y luego a casa. Eddie se queda en la orilla hasta que deja de oírlo.",
+    "en": "Three days later, the villages are heaps of scorched earth and black straw. A single battalion has stopped a division. One of the companies was surrounded at Dai Do and another went to break through to it; both their captains, wounded, stayed at the front. They will receive the Medal of Honor.\nMoreno caught a fragment in the leg at Dinh To. Eddie and Doc carried him to the landing on a torn-off door. On the stretcher, Moreno asked for a cigarette and told Eddie to count the squad. They were all there.\nThe helicopter takes him away to the hospital at Da Nang and then home. Eddie stays on the bank until he can no longer hear it.",
+    "zh": "三天后，几个村庄只剩下一堆堆烧焦的泥土和黑色的稻草。一个营挡住了一个师。一个连被围在大度，另一个连前去解围；两位连长都负了伤，仍坚持在前线。他们将获得荣誉勋章。\n莫雷诺在定苏被弹片击中了腿。埃迪和医生用一扇拆下来的门板把他抬到渡口。躺在担架上，莫雷诺要了一支烟，让埃迪清点全班。一个不少。\n直升机把他送往岘港的医院，然后回家。埃迪一直站在河岸上，直到再也听不见它的声音。"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "vn_marines_6",
+   "nombre": {
+    "es": "La ruta 922",
+    "en": "Route 922",
+    "zh": "922号公路"
+   },
+   "plantilla": "emboscada",
+   "mapa": "v_dewey_canyon",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "v_dewey_canyon",
+    "orden": 178,
+    "nombre": "Valle del Da Krong (Operación Dewey Canyon)",
+    "descripcion": "Enero a marzo de 1969. El 9.º de Marines avanza de cresta en cresta y de base de fuego en base de fuego, bajo la llovizna, hasta cortar la ruta del enemigo en la frontera de Laos.",
+    "guerra": "vietnam",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "montana",
+    "tamano": 1500,
+    "semilla": 13270,
+    "relieve": 0.9,
+    "num_banderas": 5,
+    "num_pueblos": 0,
+    "vegetacion": 1.0,
+    "aviacion": true,
+    "armada": false,
+    "blindados": false,
+    "nombres_banderas": [
+     "La base de fuego Cunningham",
+     "La base de fuego Razor",
+     "La colina 1175",
+     "Co Ka Leuye",
+     "La ruta 922"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Cuerpo de Marines",
+      "nacion": "usmc_vietnam"
+     },
+     "B": {
+      "nombre": "Vietnam del Norte",
+      "nacion": "vietnam_norte",
+      "vehiculos": {
+       "caza": "",
+       "bombardero": ""
+      }
+     }
+    },
+    "helicopteros": true,
+    "aniversario": "1969-01-22",
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "Co Ka Leuye",
+      "nombre": "El asalto del teniente Fox",
+      "texto": "El 22 de febrero de 1969, el primer teniente Wesley Fox, herido, dirigió aquí el asalto de su compañía contra un batallón atrincherado. Medalla de Honor."
+     }
+    ],
+    "clima": {
+     "dinamico": true,
+     "inicial": "niebla",
+     "estados": {
+      "niebla": 3,
+      "lluvia": 3,
+      "despejado": 1
+     }
+    }
+   },
+   "equipo_jugador": "A",
+   "dificultad": "dificil",
+   "bots": {
+    "A": 9,
+    "B": 13
+   },
+   "tickets": {
+    "A": 112,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "llegar",
+     "bandera": 2,
+     "radio": 30
+    },
+    {
+     "tipo": "eliminar",
+     "cantidad": 14
+    },
+    {
+     "tipo": "sobrevivir",
+     "segundos": 90
+    }
+   ],
+   "semilla": 51106,
+   "hora": "noche",
+   "clima": "niebla",
+   "clase_recomendada": "apoyo",
+   "briefing": {
+    "es": "Febrero de 1969, frontera de Laos. Operación Dewey Canyon: el 9.º de Marines corta la ruta del Ejército de Vietnam del Norte por el valle del Da Krong. De noche y con niebla, tiende una emboscada en la ruta 922: espera al enemigo en el camino, abre fuego por sorpresa y aguanta su reacción.",
+    "en": "February 1969, the Laotian border. Operation Dewey Canyon: the 9th Marines cut the North Vietnamese Army's route through the Da Krong Valley. At night and in fog, lay an ambush on Route 922: wait for the enemy on the road, open fire by surprise and hold out against his reaction.",
+    "zh": "1969年2月，老挝边境。“杜威峡谷行动”：陆战9团切断北越军穿过达荣河谷的通道。在夜色和雾中，于922号公路设伏：在路边等待敌人，突然开火，并顶住敌人的反击。"
+   },
+   "capitulo": {
+    "es": "Capítulo 6",
+    "en": "Chapter 6",
+    "zh": "第六章"
+   },
+   "narracion_inicio": {
+    "es": "Febrero de 1969, valle del Da Krong, junto a la frontera de Laos. Llueve una llovizna fría que los franceses llamaban crachin y que no para nunca. Las nubes están tan bajas que los helicópteros no pueden subir, y los marines comen la última ración del día anterior.\nEl 9.º de Marines lleva semanas avanzando de cresta en cresta, abriendo bases de fuego en las cimas, una tras otra. Abajo, en Laos, una carretera de tierra lleva camiones norvietnamitas hacia el sur cada noche: la ruta 922.\nLa compañía de Eddie ha recibido una orden que nadie dice en voz alta: cruzar la frontera, bajar a la carretera y esperar. Doc Tanaka se pinta la cara de barro. Brown apaga la radio para que no suene. Eddie cuenta a su escuadra. Están todos.",
+    "en": "February 1969, the Da Krong Valley, beside the Laotian border. A cold drizzle is falling, the kind the French called crachin, and it never stops. The clouds are so low that the helicopters cannot fly, and the Marines are eating the last of yesterday's rations.\nThe 9th Marines have been advancing for weeks from ridge to ridge, opening fire bases on the summits one after another. Below, in Laos, a dirt road carries North Vietnamese trucks south every night: Route 922.\nEddie's company has received an order nobody says out loud: cross the border, go down to the road and wait. Doc Tanaka paints his face with mud. Brown switches off the radio so it won't make a sound. Eddie counts his squad. They are all there.",
+    "zh": "1969年2月，老挝边境旁的达荣河谷。下着冰冷的毛毛雨，法国人管它叫“crachin”，从来不停。云压得太低，直升机飞不起来，陆战队员在吃前一天剩下的最后一份口粮。\n陆战9团已经从一道山脊推进到另一道山脊好几个星期了，在一座又一座山顶开辟火力基地。山下，在老挝境内，一条土路每晚都把北越的卡车运往南方：922号公路。\n埃迪的连接到一道没人大声说出口的命令：越过边境，下到公路边，等待。田中医生往脸上抹泥。布朗关掉无线电，免得它出声。埃迪清点全班。一个不少。"
+   },
+   "narracion_fin": {
+    "es": "La emboscada duró unos minutos. Después, la carretera quedó en silencio, con camiones ardiendo bajo la lluvia y el olor del gasoil quemado subiendo por la ladera. Al amanecer, los marines volvieron a cruzar la frontera como si nunca hubieran estado allí.\nEl 9.º de Marines encontró en esas montañas el mayor depósito de armas de toda la guerra: cientos de toneladas de munición, cañones y arroz. En una cresta cercana, un teniente llamado Wesley Fox, herido, dirigió el asalto de su compañía. También él recibirá la Medalla de Honor.\nEddie mira la niebla que sube del valle. En unos meses vuelve a casa. Piensa en Moreno contando tomates, en Whitaker y su gorra blanca. Y por primera vez desde 1965 se permite pensar en el futuro.",
+    "en": "The ambush lasted a few minutes. Afterwards the road was silent, with trucks burning in the rain and the smell of burnt diesel drifting up the slope. At dawn, the Marines crossed back over the border as if they had never been there.\nIn those mountains, the 9th Marines found the largest weapons cache of the whole war: hundreds of tonnes of ammunition, guns and rice. On a nearby ridge, a lieutenant named Wesley Fox, wounded, led his company's assault. He too will receive the Medal of Honor.\nEddie watches the fog rising from the valley. In a few months he goes home. He thinks of Moreno counting tomatoes, of Whitaker and his white cap. And for the first time since 1965 he allows himself to think about the future.",
+    "zh": "伏击只持续了几分钟。之后，公路陷入寂静，卡车在雨中燃烧，烧焦的柴油味沿着山坡飘上来。天亮时，陆战队又越过边境返回，仿佛从未去过那里。\n陆战9团在那些山里发现了整场战争中最大的武器库：数百吨弹药、火炮和大米。在附近一道山脊上，一位名叫韦斯利·福克斯的中尉负伤后仍率领全连冲锋。他也将获得荣誉勋章。\n埃迪望着从山谷升起的雾。再过几个月他就要回家了。他想起在数西红柿的莫雷诺，想起惠特克和他的白军帽。自1965年以来，他第一次允许自己去想将来。"
+   }
+  }
+ ]
+}

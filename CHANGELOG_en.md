@@ -2,6 +2,31 @@
 
 All important changes to Sound Front are recorded here. The format follows the idea of "Keep a Changelog" and versions follow semantic versioning. The news for players, in plain language, is in data/docs/novedades_en.html.
 
+## 1.4.11 (in preparation)
+
+### The United States in Vietnam (forum, Def-Leppard: "there are three Vietnamese campaigns and only one American")
+
+- Two new campaigns, researched with the official histories of the USMC History Division and the Army Center of Military History (adjuntos/investigacion_vietnam_1411.md), with recorded narration in Spanish and English and texts in Chinese:
+  - "Marines in the North" (vn_marines, 6 missions): a Marine platoon in I Corps from 1965 to 1969: Van Tuong (Starlite), Helicopter Valley (Hastings), the Marketplace near Con Thien (Buffalo), the night at Dong Son (Swift), Dai Do and Route 922 (Dewey Canyon).
+  - "The Last Years" (vn_ultimos, 6 missions): from 1970 to 1972, Cambodia's Fishhook, Ripcord, Lam Son 719, Mary Ann and, as the radioman of an advisory team with the South Vietnamese ("aliados"), An Loc and Kontum.
+- Eleven new historical battles (84 in all), with flags at real places, weather, date and a hidden historical site each: Van Tuong, the Song Ngan Valley, Con Thien, the Que Son Valley, Dai Do, the Da Krong Valley, the Fishhook, Ripcord, Route 9 to Laos, Mary Ann and Kontum. Without North Vietnamese fighters, which did not fly over those battles ("extra_B": no fighter or bomber; also in the An Loc mission).
+- Four new operations (29 in all): "The Marines on the Coast", "The Demilitarised Zone", "Cambodia and the A Shau" and "The Last Battles".
+- New army "Marine Corps (Vietnam)" (usmc_vietnam, herramientas/datos_usmc_vietnam.py): its rifle, "m16a1_usmc", is the M14 before 1 April 1967 ("variantes_antes_de", datos.arma_de_fecha); M40 sniper rifle; LVTP-5 amphibian tractor, CH-46 Sea Knight helicopter, UH-1E gunship and A-4 Skyhawk; no Sheridan.
+- New sound motor_helicoptero_tandem for the CH-46 (falling back to the Huey's), synthetic and with a real CC0 recording of a Chinook in the real pack.
+
+### The M16's 30-round magazine (Def-Leppard)
+
+- Researched: the 30-round magazine existed from late 1967-1969, but in Vietnam it was carried almost only by special forces (SOG, SEAL) and did not replace the 20-round one until the mid-seventies. The rifleman's M16 keeps 20 throughout the war; the commando class's XM177 carbine carries the 30-rounder in battles from 1970 on ("xm177_30", "variantes_por_fecha").
+- The simulation knows the battle's date (sim.fecha: the "fecha" option or the map's "fecha" or "aniversario") and entidades.ranuras_de_clase gives each weapon's period variant.
+
+### Construction (forum, Def-Leppard: "I press it and it sends me somewhere else")
+
+- Control+K always picked the pending site nearest to where you were at that moment: with several close together, as you approached one, another became closer and your destination changed. Now the site it named stays yours (logistica._obra_de) until it is built; if you are next to another pending one, you build that; when choosing, it prefers one on your side of the front and one without a bot engineer, and bots don't take the one a person chose. The message puts the beacon on the site ("Your work site is…, the beacon guides you there").
+
+### Tests
+
+- pruebas/test_1411_obras_m16.py (and the existing map, operation and campaign tests, which already cover the 84 maps and 29 operations).
+
 ## 1.4.10, 2026-12-14
 
 ### Your squad and vehicles (forum: tyrion-lannister, Def-Leppard and miguelo)

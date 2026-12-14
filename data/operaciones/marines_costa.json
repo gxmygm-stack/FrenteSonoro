@@ -1,0 +1,42 @@
+{
+ "id": "marines_costa",
+ "orden": 26,
+ "nombre": "Los marines en la costa",
+ "guerra": "vietnam",
+ "descripcion": "1965 a 1967: Van Tuong y el valle de Que Son. Los marines contra el Viet Cong y una división norvietnamita en las llanuras de la costa.",
+ "narracion": "Agosto de mil novecientos sesenta y cinco. Los marines han llegado a Vietnam para guardar aeródromos, y van a descubrir que la guerra está en las aldeas de la costa, entre arrozales y setos de bambú.",
+ "tickets": 150,
+ "batallones": 3,
+ "fases": [
+  {
+   "mapa": "v_starlite",
+   "nombre": "Van Tuong",
+   "narracion": "Agosto de 1965. Desembarco y asalto en helicóptero a la vez contra un regimiento del Viet Cong.",
+   "hora": "dia",
+   "clima": "despejado"
+  },
+  {
+   "mapa": "v_swift",
+   "nombre": "El valle de Que Son",
+   "narracion": "Septiembre de 1967. Una división norvietnamita ataca de madrugada a los marines en Dong Son.",
+   "hora": "amanecer",
+   "clima": "lluvia"
+  }
+ ],
+ "refuerzos": {
+  "A": {
+   "tipo": "bombarderos",
+   "nombre": "Los A-4 Skyhawk de Chu Lai"
+  },
+  "B": {
+   "tipo": "artilleria_pesada",
+   "nombre": "Morteros desde los setos"
+  }
+ },
+ "final_A": "Los marines limpian la costa, al menos por un tiempo.",
+ "final_B": "El enemigo vuelve a las aldeas en cuanto los marines se van.",
+ "bandos": {
+  "A": "Cuerpo de Marines",
+  "B": "Vietnam del Norte y el Viet Cong"
+ }
+}

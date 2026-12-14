@@ -1,0 +1,59 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "v_dai_do",
+ "orden": 177,
+ "nombre": "Dai Do",
+ "descripcion": "30 de abril de 1968. Un batallón de marines cruza el río Bo Dieu en tractores anfibios y lucha tres días, aldea por aldea, contra una división norvietnamita junto a Dong Ha.",
+ "guerra": "vietnam",
+ "historico": true,
+ "bioma": "puerto",
+ "paisaje": "tropical",
+ "tamano": 1200,
+ "semilla": 5623,
+ "relieve": 0.1,
+ "num_banderas": 5,
+ "num_pueblos": 4,
+ "vegetacion": 0.5,
+ "aviacion": true,
+ "armada": true,
+ "blindados": true,
+ "nombres_banderas": [
+  "El embarcadero del Bo Dieu",
+  "An Lac",
+  "Dong Huan",
+  "Dai Do",
+  "Dinh To"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Cuerpo de Marines",
+   "nacion": "usmc_vietnam"
+  },
+  "B": {
+   "nombre": "Vietnam del Norte",
+   "nacion": "vietnam_norte",
+   "vehiculos": {
+    "caza": "",
+    "bombardero": ""
+   }
+  }
+ },
+ "nombres_pueblos": [
+  "An Lac",
+  "Dai Do",
+  "Dinh To",
+  "Dong Huan"
+ ],
+ "helicopteros": true,
+ "aniversario": "1968-04-30",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Dai Do",
+   "nombre": "La compañía de Vargas",
+   "texto": "El capitán Jay Vargas, herido, recorrió la aldea rescatando a sus hombres, y el capitán James Livingston rompió el cerco de su compañía: los dos recibieron la Medalla de Honor."
+  }
+ ]
+}

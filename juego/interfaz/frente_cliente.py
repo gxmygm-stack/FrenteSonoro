@@ -73,6 +73,15 @@ class ClienteFrente:
 	def _mio(self, e) -> bool:
 		return e.get("quien") == self.j.jid
 
+	def _baliza_a(self, nombre: str, pos) -> None:
+		"""Pone la baliza de ruta en ese punto (si no apunta ya allí)."""
+		j = self.j
+		pos = list(pos[:2]) + [j.mapa.altura(pos[0], pos[1])]
+		actual = getattr(j, "baliza", None)
+		if actual is not None and math.dist(actual.destino[:2], pos[:2]) < 2:
+			return
+		j.baliza = ayudas.Baliza(j.nav, nombre, pos, j._loc())
+
 	def _rel(self, pos) -> str:
 		if not pos:
 			return ""
@@ -345,12 +354,14 @@ class ClienteFrente:
 			   "reunion_enemigos": tr("No se puede: hay enemigos a menos de {m} metros.").format(m=e.get("metros", 50)),
 			   "obra_clase": tr("Solo el ingeniero puede construir."),
 			   "obra_ninguna": tr("No hay obras pendientes en este mapa."),
-			   "obra_lejos": tr("La obra más cercana es {n}, {d}. Acércate y pulsa {t}.").format(n=e.get("nombre", ""), d=self._rel(e.get("pos")),
+			   "obra_lejos": tr("Tu obra es {n}, {d}. La baliza te lleva; al llegar, pulsa {t}.").format(n=e.get("nombre", ""), d=self._rel(e.get("pos")),
 																							t=tk.texto_teclas("construir")),
 			   "obra_sin_suministro": tr("Falta suministro: la obra cuesta {c} y hay {h}. Trae un camión a un puesto avanzado.").format(
 				   c=e.get("coste", 0), h=e.get("disponible", 0)),
 			   "sin_bengalas": tr("No te quedan bengalas."),
 			   "detector_clase": tr("El detector de minas es del ingeniero.")}.get(m, "")
+		if m == "obra_lejos" and e.get("pos"):
+			self._baliza_a(e.get("nombre", ""), e["pos"])          # 1.4.11: la baliza lleva a la obra
 		if txt:
 			self.voz.decir(txt, True, 2)
 

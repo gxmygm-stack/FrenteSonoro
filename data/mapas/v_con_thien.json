@@ -1,0 +1,57 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "v_con_thien",
+ "orden": 175,
+ "nombre": "Con Thien (Operación Buffalo)",
+ "descripcion": "2 de julio de 1967. Junto a la zona desmilitarizada, dos compañías de marines caen en una emboscada en «el Mercado», en la carretera 561: el peor día de los marines en Vietnam.",
+ "guerra": "vietnam",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "",
+ "tamano": 1300,
+ "semilla": 8922,
+ "relieve": 0.3,
+ "num_banderas": 5,
+ "num_pueblos": 2,
+ "vegetacion": 0.4,
+ "aviacion": true,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "La colina de Con Thien",
+  "La Traza",
+  "Gia Binh",
+  "El Mercado",
+  "La carretera 561 al norte"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Cuerpo de Marines",
+   "nacion": "usmc_vietnam"
+  },
+  "B": {
+   "nombre": "Vietnam del Norte",
+   "nacion": "vietnam_norte",
+   "vehiculos": {
+    "caza": "",
+    "bombardero": ""
+   }
+  }
+ },
+ "nombres_pueblos": [
+  "Gia Binh",
+  "An Kha"
+ ],
+ "helicopteros": true,
+ "aniversario": "1967-07-02",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "El Mercado",
+   "nombre": "El puesto de mando de la Compañía B",
+   "texto": "Un solo proyectil destruyó aquí el puesto de mando de la Compañía B del 1.er Batallón del 9.º de Marines. Ese día el batallón perdió ochenta y cuatro hombres."
+  }
+ ]
+}

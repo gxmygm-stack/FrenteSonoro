@@ -52,6 +52,11 @@ class Simulacion:
 						 "vehiculos": True, "max_minas": 6, "reaparicion": REAPARICION_MIN, "hora": "dia", "clima": "despejado",
 						 "permitidos": "todos"}
 		self.opciones.update(opciones or {})
+		# 1.4.11: la fecha de la batalla («AAAA-MM-DD»): elige variantes de época de las armas (el M16 con cargador de 30
+		# desde 1970). De las opciones, o de la ficha del mapa histórico («fecha» o «aniversario»).
+		ficha = getattr(mapa, "ficha", None) or {}
+		fecha = str(self.opciones.get("fecha") or ficha.get("fecha") or ficha.get("aniversario") or "")
+		self.fecha = fecha if len(fecha) >= 10 and fecha[4] == "-" else ""
 		self.rng = random.Random(semilla)
 		self.t = 0.0
 		self.ticks = 0
@@ -138,7 +143,7 @@ class Simulacion:
 	def añadir_soldado(self, nombre: str, equipo: str, es_bot: bool = True, clase: str = "asalto", nacion: str = "") -> Soldado:
 		s = Soldado(self.nuevo_id(), nombre, equipo, clase, es_bot)
 		s.nacion = nacion if nacion and nacion != self.nacion(equipo) else ""
-		s.ranuras = ranuras_de_clase(clase, "", self.nacion_de(s))
+		s.ranuras = ranuras_de_clase(clase, "", self.nacion_de(s), self.fecha)
 		s.t_muerte = self.t - 999.0                       # puede aparecer ya
 		self.soldados[s.id] = s
 		return s
@@ -303,7 +308,7 @@ class Simulacion:
 			s.principal = principal
 		if s.principal not in datos.principales(s.clase, self.nacion_de(s)):
 			s.principal = ""
-		s.ranuras = ranuras_de_clase(s.clase, s.principal, self.nacion_de(s))
+		s.ranuras = ranuras_de_clase(s.clase, s.principal, self.nacion_de(s), self.fecha)
 		s.arma_actual = 0
 		s.vida = float(datos.clases().get(s.clase, {}).get("vida", 100))
 		s.vivo = True
@@ -932,7 +937,7 @@ class Simulacion:
 			if distancia(k.pos, s.pos) < 2.5:
 				vieja = s.clase
 				s.clase = k.clase
-				s.ranuras = ranuras_de_clase(k.clase, "", self.nacion_de(s))
+				s.ranuras = ranuras_de_clase(k.clase, "", self.nacion_de(s), self.fecha)
 				s.arma_actual = 0
 				k.clase = vieja
 				k.t = self.t

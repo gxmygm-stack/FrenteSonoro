@@ -1746,5 +1746,91 @@
    "reactor": null
   },
   "nombres_bot": ["Sato", "Suzuki", "Takahashi", "Tanaka", "Watanabe", "Ito", "Yamamoto", "Nakamura", "Kobayashi", "Kato", "Yoshida", "Yamada", "Sasaki", "Yamaguchi", "Matsumoto", "Inoue", "Kimura", "Hayashi", "Shimizu", "Yamazaki", "Mori", "Abe", "Ikeda", "Hashimoto", "Yamashita", "Ishikawa", "Nakajima", "Maeda", "Fujita", "Ogawa", "Goto", "Okada", "Hasegawa", "Murakami", "Kondo", "Ishii", "Saito", "Sakamoto", "Endo", "Aoki"]
+ },
+ "usmc_vietnam": {
+  "nombre": "Cuerpo de Marines (Vietnam)",
+  "ejercito": "Cuerpo de Marines de los Estados Unidos en Vietnam",
+  "gentilicio": "marines",
+  "bando": "estados_unidos",
+  "descripcion": "Los marines del I Cuerpo, en las provincias del norte de Vietnam del Sur, de 1965 a 1971: el M14 hasta la primavera de 1967 y el M16 después; los tractores anfibios LVTP-5, los helicópteros CH-46 Sea Knight y UH-1E y los aviones A-4 Skyhawk, con carros M48 y artillería de 105 milímetros.",
+  "era": "vietnam",
+  "armas": {
+   "ametralladora": [
+    "m16a1_usmc"
+   ],
+   "subfusil": [
+    "xm177"
+   ],
+   "fusil": [
+    "m14"
+   ],
+   "ametralladora_apoyo": [
+    "m60"
+   ],
+   "precision": [
+    "m40",
+    "m21"
+   ],
+   "pistola": [
+    "m1911a1"
+   ],
+   "escopeta": [
+    "ithaca_37"
+   ],
+   "lanzagranadas": [
+    "m79"
+   ],
+   "antitanque": [
+    "m72_law"
+   ],
+   "granada": [
+    "m26_granada"
+   ],
+   "claymore": [
+    "m18_claymore"
+   ],
+   "mortero": [
+    "mortero_m19"
+   ],
+   "lanzallamas": [
+    "lanzallamas_m2a1"
+   ],
+   "pistola_silenciada": [
+    "m1911_silenciada"
+   ],
+   "ametralladora_puerta": [
+    "m60_puerta"
+   ],
+   "ametralladora_vehiculo": [
+    "m2_50_vietnam"
+   ],
+   "lanzagranadas_torreta": [
+    "m75_torreta"
+   ],
+   "mina": [
+    "m18_claymore"
+   ],
+   "carabina": [
+    "m2_carbine"
+   ]
+  },
+  "vehiculos": {
+   "jeep": "m151",
+   "blindado": "lvtp5",
+   "tanque": "m48_patton",
+   "tanque_pesado": null,
+   "reactor": "f4_phantom",
+   "bombardero": "a4_skyhawk",
+   "helicoptero": "ch46",
+   "helicoptero_ataque": "uh1e_artillado",
+   "lancha": "lvt_amtrac",
+   "destructor": "destructor_vietnam",
+   "antiaereo": "m42_duster",
+   "artilleria": "m101_105",
+   "ametralladora_fija": "nido_m60",
+   "caza": "f4_phantom"
+  },
+  "grito": "clamor_eeuu",
+  "nombres_bot": ["Smith", "Johnson", "Williams", "Brown", "Jones", "Miller", "Davis", "Wilson", "Anderson", "Taylor", "Thomas", "Moore", "Martin", "Jackson", "Thompson", "White", "Harris", "Clark", "Lewis", "Robinson", "Walker", "Young", "Allen", "King", "Wright", "Scott", "Hill", "Green", "Adams", "Baker", "Nelson", "Carter", "Mitchell", "Roberts", "Turner", "Campbell", "Parker", "Murphy", "Sullivan", "Kowalski", "Russo", "Schultz", "Gonzalez", "O'Brien"]
  }
 }
