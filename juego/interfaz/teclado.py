@@ -129,11 +129,11 @@ _ACCIONES = [
 ]
 
 MODS = {"shift": (K.KMOD_SHIFT,), "ctrl": (K.KMOD_CTRL,), "alt": (K.KMOD_ALT,)}
-NOMBRES_TECLA = {K.K_SPACE: "espacio", K.K_RETURN: "intro", K.K_TAB: "tabulador", K.K_BACKSPACE: "retroceso", K.K_ESCAPE: "escape",
-				 K.K_LEFT: "flecha izquierda", K.K_RIGHT: "flecha derecha", K.K_UP: "flecha arriba", K.K_DOWN: "flecha abajo",
-				 K.K_HOME: "inicio", K.K_END: "fin", K.K_PAGEUP: "re pág", K.K_PAGEDOWN: "av pág", K.K_COMMA: "coma", K.K_PERIOD: "punto",
-				 K.K_MINUS: "guion", K.K_LSHIFT: "mayúsculas izquierda", K.K_RSHIFT: "mayúsculas derecha", K.K_LCTRL: "control izquierdo",
-				 K.K_RCTRL: "control derecho", K.K_LALT: "alt", K.K_DELETE: "suprimir", K.K_INSERT: "insertar"}
+NOMBRES_TECLA = {K.K_SPACE: es("espacio"), K.K_RETURN: es("intro"), K.K_TAB: es("tabulador"), K.K_BACKSPACE: es("retroceso"), K.K_ESCAPE: es("escape"),
+				 K.K_LEFT: es("flecha izquierda"), K.K_RIGHT: es("flecha derecha"), K.K_UP: es("flecha arriba"), K.K_DOWN: es("flecha abajo"),
+				 K.K_HOME: es("inicio"), K.K_END: es("fin"), K.K_PAGEUP: es("re pág"), K.K_PAGEDOWN: es("av pág"), K.K_COMMA: es("coma"), K.K_PERIOD: es("punto"),
+				 K.K_MINUS: es("guion"), K.K_LSHIFT: es("mayúsculas izquierda"), K.K_RSHIFT: es("mayúsculas derecha"), K.K_LCTRL: es("control izquierdo"),
+				 K.K_RCTRL: es("control derecho"), K.K_LALT: es("alt"), K.K_DELETE: es("suprimir"), K.K_INSERT: es("insertar")}
 
 
 class Accion:

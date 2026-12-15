@@ -23,9 +23,13 @@ All important changes to Sound Front are recorded here. The format follows the i
 
 - Control+K always picked the pending site nearest to where you were at that moment: with several close together, as you approached one, another became closer and your destination changed. Now the site it named stays yours (logistica._obra_de) until it is built; if you are next to another pending one, you build that; when choosing, it prefers one on your side of the front and one without a bot engineer, and bots don't take the one a person chose. The message puts the beacon on the site ("Your work site is…, the beacon guides you there").
 
+### Languages (GitHub, issue 17 by ebram212131)
+
+- The key help (F1) said the key names in Spanish ("flecha izquierda", "tabulador", "coma", "re pág"...) even with the game in English or Chinese. They now come out in the game's language, also in Options when changing keys.
+
 ### Tests
 
-- pruebas/test_1411_obras_m16.py (and the existing map, operation and campaign tests, which already cover the 84 maps and 29 operations).
+- pruebas/test_1411_obras_m16.py and test_1411_nombres_teclas.py (and the existing map, operation and campaign tests, which already cover the 84 maps and 29 operations).
 
 ## 1.4.10, 2026-12-14
 

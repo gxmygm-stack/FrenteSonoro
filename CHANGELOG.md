@@ -23,9 +23,13 @@ Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue
 
 - Control+K elegía siempre la obra pendiente más cercana a donde estabas en ese momento: con varias juntas, al acercarte a una, otra quedaba más cerca y te cambiaba el destino. Ahora la obra que te dijo se queda como tuya (logistica._obra_de) hasta que se construye; si estás junto a otra pendiente, construyes esa; al elegir, prefiere una de tu lado del frente y una que no tenga ya un ingeniero bot, y los bots no cogen la que eligió una persona. El aviso pone la baliza en la obra («Tu obra es…, la baliza te lleva»).
 
+### Idiomas (GitHub, issue 17 de ebram212131)
+
+- La ayuda de las teclas (F1) decía en español los nombres de las teclas («flecha izquierda», «tabulador», «coma», «re pág»...) aunque el juego estuviera en inglés o en chino. Ahora salen en el idioma del juego, también en Opciones al cambiar las teclas.
+
 ### Pruebas
 
-- pruebas/test_1411_obras_m16.py (y las de mapas, operaciones y campañas existentes, que ya cubren los 84 mapas y las 29 operaciones).
+- pruebas/test_1411_obras_m16.py y test_1411_nombres_teclas.py (y las de mapas, operaciones y campañas existentes, que ya cubren los 84 mapas y las 29 operaciones).
 
 ## 1.4.10, 2026-12-14
 
