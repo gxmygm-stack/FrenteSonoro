@@ -136,7 +136,7 @@
   {"id": "antitanque",
    "es": {"termino": "Antitanque", "definicion": "La clase o el arma que sirve para destruir vehículos blindados: bazuca, Panzerfaust, PIAT o lanzacohetes.", "ejemplo": "Contra un tanque, dispara al costado o por detrás: el blindaje es más fino."},
    "en": {"term": "Anti-tank", "definition": "The class or weapon used to destroy armoured vehicles: bazooka, Panzerfaust, PIAT or rocket launcher.", "example": "Against a tank, fire at its side or rear: the armour is thinner."},
-   "zh": {"termino": "反坦克", "definicion": "用于摧毁装甲车辆的兵种或武器：巴祖卡、铁拳、PIAT 或火箭筒。", "ejemplo": "对付坦克时，打它的侧面或后方：那里装甲更薄。"}},
+   "zh": {"termino": "反坦克", "definicion": "用于摧毁装甲车辆的兵种或武器：巴祖卡、铁拳、PIAT反坦克发射器或火箭筒。", "ejemplo": "对付坦克时，打它的侧面或后方：那里装甲更薄。"}},
   {"id": "blindado",
    "es": {"termino": "Blindado", "definicion": "Un vehículo con coraza de acero que las balas normales no atraviesan: tanques y transportes blindados.", "ejemplo": "Contra un blindado solo sirven las armas antitanque, las minas y los cañones."},
    "en": {"term": "Armoured vehicle", "definition": "A vehicle with steel plating that ordinary bullets cannot pierce: tanks and armoured carriers.", "example": "Only anti-tank weapons, mines and cannons work against armour."},
