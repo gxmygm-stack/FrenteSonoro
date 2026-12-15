@@ -2309,10 +2309,14 @@ class PantallaJuego(Pantalla):
 		r = pista["rumbo"]
 		dx, dy, _ = geo.direccion(r)
 		ix, iy, iz = pista["inicio"]
-		# Sentido de aterrizaje: el que deja el punto de entrada (900 m antes) dentro del mapa.
+		# Sentido de aterrizaje: el de la pista, que toma tierra pasados los aviones aparcados en su cabecera (y en un
+		# portaaviones, entrando por popa). 1.4.11 (issue 17): antes, si el punto de entrada de 900 metros quedaba fuera
+		# del mapa, se aterrizaba al revés y el avión rodaba contra los aviones aparcados o los cañones de la cubierta.
+		# Ahora primero se acerca el punto de entrada, y solo se da la vuelta si ni a 400 metros cabe.
 		T = self.mapa.tamano
-		ex, ey = ix - dx * 900, iy - dy * 900
-		if not (60 < ex < T - 60 and 60 < ey < T - 60):
+		entrada = next((e for e in (900, 750, 600, 500, 400) if 60 < ix - dx * e < T - 60 and 60 < iy - dy * e < T - 60), None)
+		if entrada is None:
+			entrada = 900
 			ix, iy = ix + dx * pista["largo"], iy + dy * pista["largo"]
 			r = geo.norm_rumbo(r + 180)
 			dx, dy = -dx, -dy
@@ -2335,38 +2339,83 @@ class PantallaJuego(Pantalla):
 			return
 		if not getattr(self, "_aproximando", False):
 			self._aproximando = True
+			self._alejarse = self._encarado = False
+			self._frustrada = -1.0
 			self.app.voz.decir(tr("Aproximación automática a {p}. Retroceso para retomar los mandos.").format(p=pista["nombre"]), True, 3)
 		resto = -(pista["largo"] - toma - 30)                # se puede tomar tierra hasta 60 m antes del final de la pista
 		en_final = resto < s < 1300 and abs(c) < 150 and abs(geo.dif_angulo(v["rumbo"], r)) < 50 and (s > 350 or abs(c) < 60)
 		if en_final:
+			# 1.4.11 (issue 17): se corrige el desvío que habrá dentro de unos segundos, no solo el de ahora. Sin eso el
+			# avión cruzaba el eje de lado a lado y llegaba a la pista con 20 o 30 metros de desvío: tocaba fuera de lo
+			# allanado y se estrellaba.
+			c_pronto = c + abs(v["vel"]) * math.sin(math.radians(geo.dif_angulo(r, v["rumbo"]))) * 4.0
 			if s > 300:
-				quiero_r = geo.norm_rumbo(r - geo.limitar(c * 0.35, -30, 30))
+				quiero_r = geo.norm_rumbo(r - geo.limitar(c_pronto * 0.35, -30, 30))
 			else:
-				quiero_r = geo.norm_rumbo(r - geo.limitar(c * 0.9, -20, 20))
+				quiero_r = geo.norm_rumbo(r - geo.limitar(c_pronto * 0.6, -20, 20))
 			quiero_z = iz + max(0.0, s) * 0.07 - 1.5
 			vel_obj = vmin * (1.15 if cubierta else 1.3)
 		else:
-			fx, fy = tx - dx * 900, ty - dy * 900
+			fx, fy = tx - dx * entrada, ty - dy * entrada
 			quiero_r = geo.rumbo_hacia(px, py, fx, fy)
-			quiero_z = iz + 65
 			vel_obj = vmin * 1.4
-			if math.hypot(fx - px, fy - py) < 200:
+			# 1.4.11 (issue 17, «el piloto automático nunca aterriza»): por encima de lo que haya debajo y delante (en Iwo
+			# Jima se metía en el monte Suribachi volando a la altura de la pista más 65 metros).
+			va = geo.direccion(v["rumbo"])
+			delante = max(self.mapa.suelo(px + va[0] * d_, py + va[1] * d_, 9999)[0] for d_ in (0, 150, 300, 500))
+			quiero_z = max(iz + 65, delante + 55)
+			distancia = math.hypot(fx - px, fy - py)
+			radio_giro = max(30.0, abs(v["vel"])) ** 2 / (9.8 * math.tan(math.radians(35)))
+			# Si el punto queda dentro del círculo de giro, nunca se llega: se da vueltas a su alrededor. Entonces se sigue
+			# recto hasta tener sitio (tres radios de giro) y se vuelve encarado, sin volver a alejarse hasta llegar.
+			if distancia < 200:
+				self._alejarse = False
 				quiero_r = geo.norm_rumbo(r - geo.limitar(c * 0.8, -40, 40))
+			else:
+				if not getattr(self, "_alejarse", False) and distancia < radio_giro * 2.0 and abs(geo.dif_angulo(v["rumbo"], quiero_r)) > 90 \
+						and not getattr(self, "_encarado", False):
+					self._alejarse = True
+				if getattr(self, "_alejarse", False):
+					if distancia > radio_giro * 3.0 or not (80 < px < self.mapa.tamano - 80 and 80 < py < self.mapa.tamano - 80):
+						self._alejarse, self._encarado = False, True
+					else:
+						quiero_r = v["rumbo"]
 		rel = geo.dif_angulo(v["rumbo"], quiero_r)
 		self._dbg_aterrizaje = ("final" if en_final else "entrada", round(s), round(c), round(quiero_r), round(quiero_z), round(r))
 		alabeo_q = geo.limitar(rel * 1.2, -35, 35) if pz - iz > 15 else geo.limitar(rel * 0.6, -8, 8)
 		e.giro = geo.limitar((alabeo_q - v.get("alabeo", 0)) / 15.0, -1, 1)
 		agl = pz - self.mapa.suelo(px, py, pz + 1)[0]
-		alineado = abs(c) < 35 and resto < s < 250 and abs(geo.dif_angulo(v["rumbo"], r)) < 20
-		if agl < 8 and alineado:
+		# 1.4.11 (issue 17): solo se toma tierra sobre la pista (pasado su principio y con menos de 12 metros de desvío;
+		# lo allanado mide unos 44 de ancho). Antes la recogida empezaba 250 metros antes y con hasta 35 de desvío, y el
+		# avión tocaba en el campo o en el borde y se estrellaba. Si en los últimos metros no va bien, motor y arriba.
+		alineado = abs(c) < 12 and resto < s < toma + 45 and abs(geo.dif_angulo(v["rumbo"], r)) < 15
+		if en_final and agl < 6 and not alineado and s < toma + 20 and self.t >= getattr(self, "_frustrada", -1.0):
+			self._frustrada = self.t + 12.0
+			self.app.voz.decir(tr("Aproximación frustrada: motor y arriba, lo intento otra vez."), True, 3)
+		if self.t < getattr(self, "_frustrada", -1.0):
+			e.giro = geo.limitar((0.0 - v.get("alabeo", 0)) / 15.0, -1, 1)
+			e.cabeceo = geo.limitar((10.0 - v.get("cabeceo", 0)) / 8.0, -1, 1)
+			e.adelante, e.lateral = 1.0, 0.0
+			return
+		if en_final and s > toma + 45:
+			# Antes de la pista, sin tocar el campo: 6 metros por encima de lo más alto de los próximos 150 metros.
+			va = geo.direccion(v["rumbo"])
+			campo = max(self.mapa.suelo(px + va[0] * d_, py + va[1] * d_, pz + 1)[0] for d_ in (0, 50, 100, 150))
+			quiero_z = max(quiero_z, campo + 6.0)
+		recogida = agl < 8 and alineado
+		if recogida:
 			quiero_cab = -3.5                           # últimos metros: descenso firme hasta tocar (unos 3 m/s)
 			vel_obj = min(vel_obj, vmin * 1.2)
 		else:
 			quiero_cab = geo.limitar((quiero_z - pz) * 0.25 - 3.0, -12, 10)
+			if pz < quiero_z:                           # por debajo de lo que toca: se deja de bajar ya, no a medias
+				quiero_cab = max(quiero_cab, geo.limitar((quiero_z - pz) * 0.8, -12, 10))
 			if agl < 25 and not en_final:
 				quiero_cab = max(quiero_cab, 8.0)
 		e.cabeceo = geo.limitar((quiero_cab - v.get("cabeceo", 0)) / 8.0, -1, 1)
 		e.adelante = geo.limitar((vel_obj - abs(v["vel"])) / 6.0, -1, 1)
+		if recogida and agl < 6:
+			e.adelante = -1.0                           # motor al ralentí antes de tocar: frena en cuanto toca tierra
 		e.lateral = 0.0
 
 	def _mando_asistente(self, dt: float) -> tuple:

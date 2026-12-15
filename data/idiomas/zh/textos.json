@@ -6097,7 +6097,8 @@
   "insertar": "Insert",
   "No se puede escribir en la carpeta del juego (%s), así que la actualización no podría instalarse. Suele pasar si el juego está dentro de Archivos de programa, en una carpeta protegida por el antivirus o sincronizada con OneDrive. Mueve la carpeta del juego a otro sitio, por ejemplo C:\\Juegos, o descarga la versión nueva de la página del juego y descomprímela encima.": "无法写入游戏文件夹（%s），因此更新无法安装。这通常是因为游戏位于 Program Files 中、位于受杀毒软件保护的文件夹中，或与 OneDrive 同步。请把游戏文件夹移到其他位置（例如 C:\\Games），或从游戏页面下载新版本并解压覆盖旧版本。",
   "Si no estás en una lancha, pulsa F11 dos veces y al aparecer elige una lancha de desembarco como punto de aparición: en la lista sale con su modelo, por ejemplo «Lancha LCVP «Higgins» aliado».": "若你不在登陆艇上，连按两次F11，重生时选择一艘登陆艇作为出生点：列表中会显示其型号，例如「友军“希金斯”登陆艇」。",
-  "Si no estás en una lancha, abandona el cuerpo con {reaparecer} y al aparecer elige una lancha de desembarco como punto de aparición: en la lista sale con su modelo, por ejemplo «Lancha LCVP «Higgins» aliado».": "若你不在登陆艇上，按{reaparecer}放弃身体，重生时选择一艘登陆艇作为出生点：列表中会显示其型号，例如「友军“希金斯”登陆艇」。"
+  "Si no estás en una lancha, abandona el cuerpo con {reaparecer} y al aparecer elige una lancha de desembarco como punto de aparición: en la lista sale con su modelo, por ejemplo «Lancha LCVP «Higgins» aliado».": "若你不在登陆艇上，按{reaparecer}放弃身体，重生时选择一艘登陆艇作为出生点：列表中会显示其型号，例如「友军“希金斯”登陆艇」。",
+  "Aproximación frustrada: motor y arriba, lo intento otra vez.": "复飞：加满油门爬升，我再试一次。"
  },
  "_obsoletos": {
   "La obra más cercana es {n}, {d}. Acércate y pulsa {t}.": "最近的工事是{n}，{d}。靠近并按{t}。",

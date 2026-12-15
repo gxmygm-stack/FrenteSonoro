@@ -32,6 +32,16 @@ All important changes to Sound Front are recorded here. The format follows the i
 - "Your First Conquest" jumped from step 1 to step 3: with navigation assistance at its highest, the automatic beacon to the nearest flag already counted as "choose a flag with B". The step now asks you to choose the destination yourself, and so does the beach step in "Landings and ships".
 - "Landings and ships" didn't put you in the landing craft with the game in English or Chinese: it looked for the word "lancha" in the name, and in English it is called LCVP "Higgins boat", so you spawned on the aircraft carrier. It now looks for it by its type. Step 1 also says what the landing craft is called in the spawn list.
 
+### Automatic landing (GitHub, issue 17 by ebram212131: "the autopilot never lands")
+
+- With a new test bench (herramientas/banco_aterrizaje.py: 80 approaches on 8 maps, from any position and heading), the flight assistant with the beacon on a runway landed 51 times, crashed 17 and didn't arrive 12. It now lands 64, crashes 8 and doesn't arrive 8.
+- It no longer keeps circling around the entry point: if the point is inside its turning circle, it flies straight, gains distance and comes back lined up.
+- On the way to the entry point it flies above the terrain below and ahead (on Iwo Jima it flew into the mountain).
+- On final it corrects the offset it will have a few seconds later: before, it crossed the centreline from side to side and arrived 20 or 30 metres off, touched down outside the runway and crashed. It only touches down well lined up and once over the runway; otherwise it says "Missed approach", applies full throttle, climbs and tries again.
+- Before the runway it doesn't descend below 6 metres above the ground ahead, it throttles back to idle before touching down and brakes as soon as it touches.
+- It lands in the runway's direction whenever the approach fits inside the map (it brings the entry point in to 400 metres): before, at the slightest problem, it landed the other way and rolled into the planes parked at the threshold.
+- It still can't in some places because of how they are built: the North Vietnam runway at Khe Sanh (against the edge of the map and with a bank at its end), the carrier deck when planes and guns are in the way, and some long approaches that don't arrive within 10 minutes.
+
 ### Updates (GitHub, issue 17 by ebram212131: "it downloads about 600 MB every time I open the game")
 
 - If the new version doesn't get installed, the package already downloaded and checked is kept and the next attempt uses it instead of downloading the 640 megabytes again. It is deleted when the new version starts correctly, or when going back to the previous one.
@@ -39,7 +49,7 @@ All important changes to Sound Front are recorded here. The format follows the i
 
 ### Tests
 
-- pruebas/test_1411_obras_m16.py, test_1411_nombres_teclas.py, test_1411_actualizador_reintento.py and test_1411_tutoriales_issue17.py (and the existing map, operation and campaign tests, which already cover the 84 maps and 29 operations).
+- pruebas/test_1411_obras_m16.py, test_1411_nombres_teclas.py, test_1411_actualizador_reintento.py, test_1411_tutoriales_issue17.py and test_1411_aterrizaje_automatico.py (and the existing map, operation and campaign tests, which already cover the 84 maps and 29 operations).
 
 ## 1.4.10, 2026-12-14
 
