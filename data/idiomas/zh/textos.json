@@ -4550,8 +4550,6 @@
   "Si lo quitas, las distancias se dicen con palabras: cerca, media distancia o lejos.": "若取消勾选，距离用词语表示：近、中距或远。",
   "Si no conduces, pulsa la X hasta el asiento del piloto. Luego pulsa la B y elige la playa más cercana: en la lista salen varias, «La playa», «La playa 2» y así, cada una con su distancia.": "若你不是驾驶员，反复按X切换，直到驾驶座。然后按B选择最近的海滩：列表中有多个，“海滩”“2号海滩”等，各带距离。",
   "Si no conduces, pulsa {asiento_sig@vehiculo} hasta el asiento del piloto. Luego pulsa {baliza@vehiculo} y elige la playa más cercana: en la lista salen varias, «La playa», «La playa 2» y así, cada una con su distancia.": "若你不是驾驶员，反复按{asiento_sig@vehiculo}切换，直到驾驶座。然后按{baliza@vehiculo}选择最近的海滩：列表中有多个，“海滩”“2号海滩”等，各带距离。",
-  "Si no estás en una lancha, abandona el cuerpo con {reaparecer} y al aparecer elige una lancha de desembarco como punto de aparición.": "若你不在登陆艇上，按{reaparecer}放弃身体，重生时选择一艘登陆艇作为出生点。",
-  "Si no estás en una lancha, pulsa F11 dos veces y al aparecer elige una lancha de desembarco como punto de aparición.": "若你不在登陆艇上，连按两次F11，重生时选择一艘登陆艇作为出生点。",
   "Si oyes por un solo oído: todo suena por los dos lados, un tono agudo o grave marca si algo viene de la derecha o de la izquierda, y la voz dice también de dónde vienen los disparos.": "若你只有一只耳朵能听：所有声音从两侧播放，高音或低音标记声音来自右或左，语音也会播报枪声来源。",
   "Si se acaba el tiempo, gana el equipo con más tickets.": "若时间耗尽，票数多的一方获胜。",
   "Si te gusta el juego y quieres apoyar su desarrollo, abre la página de donativos.": "若你喜欢本游戏并希望支持其开发，请打开捐赠页面。",
@@ -6097,7 +6095,9 @@
   "control derecho": "右 Ctrl",
   "suprimir": "Delete",
   "insertar": "Insert",
-  "No se puede escribir en la carpeta del juego (%s), así que la actualización no podría instalarse. Suele pasar si el juego está dentro de Archivos de programa, en una carpeta protegida por el antivirus o sincronizada con OneDrive. Mueve la carpeta del juego a otro sitio, por ejemplo C:\\Juegos, o descarga la versión nueva de la página del juego y descomprímela encima.": "无法写入游戏文件夹（%s），因此更新无法安装。这通常是因为游戏位于 Program Files 中、位于受杀毒软件保护的文件夹中，或与 OneDrive 同步。请把游戏文件夹移到其他位置（例如 C:\\Games），或从游戏页面下载新版本并解压覆盖旧版本。"
+  "No se puede escribir en la carpeta del juego (%s), así que la actualización no podría instalarse. Suele pasar si el juego está dentro de Archivos de programa, en una carpeta protegida por el antivirus o sincronizada con OneDrive. Mueve la carpeta del juego a otro sitio, por ejemplo C:\\Juegos, o descarga la versión nueva de la página del juego y descomprímela encima.": "无法写入游戏文件夹（%s），因此更新无法安装。这通常是因为游戏位于 Program Files 中、位于受杀毒软件保护的文件夹中，或与 OneDrive 同步。请把游戏文件夹移到其他位置（例如 C:\\Games），或从游戏页面下载新版本并解压覆盖旧版本。",
+  "Si no estás en una lancha, pulsa F11 dos veces y al aparecer elige una lancha de desembarco como punto de aparición: en la lista sale con su modelo, por ejemplo «Lancha LCVP «Higgins» aliado».": "若你不在登陆艇上，连按两次F11，重生时选择一艘登陆艇作为出生点：列表中会显示其型号，例如「友军“希金斯”登陆艇」。",
+  "Si no estás en una lancha, abandona el cuerpo con {reaparecer} y al aparecer elige una lancha de desembarco como punto de aparición: en la lista sale con su modelo, por ejemplo «Lancha LCVP «Higgins» aliado».": "若你不在登陆艇上，按{reaparecer}放弃身体，重生时选择一艘登陆艇作为出生点：列表中会显示其型号，例如「友军“希金斯”登陆艇」。"
  },
  "_obsoletos": {
   "La obra más cercana es {n}, {d}. Acércate y pulsa {t}.": "最近的工事是{n}，{d}。靠近并按{t}。",

@@ -218,7 +218,10 @@ class Simulacion:
 				out.append({"id": f"bandera{i}", "nombre": b["nombre"], "pos": [b["pos"][0], b["pos"][1], self.mapa.altura(*b["pos"])]})
 		for v in self.vehiculos.values():
 			if v.equipo == equipo and not v.destruido and v.datos.get("punto_aparicion") and v.libre() is not None:
-				out.append({"id": f"vehiculo{v.id}", "nombre": tr("{v} aliado").format(v=v.datos.get("nombre", v.tipo)), "pos": list(v.pos)})
+				# 1.4.11 (issue 17): el tipo base deja que el tutorial encuentre la lancha en cualquier idioma (en inglés se llama
+				# «LCVP "Higgins boat"», sin «lancha», y el tutorial naval aparecía en el portaaviones)
+				out.append({"id": f"vehiculo{v.id}", "nombre": tr("{v} aliado").format(v=v.datos.get("nombre", v.tipo)), "pos": list(v.pos),
+							"tipo": datos.tipo_base(v.tipo)})
 		for i, t in enumerate(self.tuneles):
 			if t["equipo"] == equipo and not t.get("destruido"):
 				out.append({"id": f"tunel{i}", "nombre": t["nombre"], "pos": list(t["pos"])})

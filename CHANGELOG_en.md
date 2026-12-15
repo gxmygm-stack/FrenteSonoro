@@ -27,6 +27,11 @@ All important changes to Sound Front are recorded here. The format follows the i
 
 - The key help (F1) said the key names in Spanish ("flecha izquierda", "tabulador", "coma", "re pág"...) even with the game in English or Chinese. They now come out in the game's language, also in Options when changing keys.
 
+### Tutorials (GitHub, issue 17 by ebram212131)
+
+- "Your First Conquest" jumped from step 1 to step 3: with navigation assistance at its highest, the automatic beacon to the nearest flag already counted as "choose a flag with B". The step now asks you to choose the destination yourself, and so does the beach step in "Landings and ships".
+- "Landings and ships" didn't put you in the landing craft with the game in English or Chinese: it looked for the word "lancha" in the name, and in English it is called LCVP "Higgins boat", so you spawned on the aircraft carrier. It now looks for it by its type. Step 1 also says what the landing craft is called in the spawn list.
+
 ### Updates (GitHub, issue 17 by ebram212131: "it downloads about 600 MB every time I open the game")
 
 - If the new version doesn't get installed, the package already downloaded and checked is kept and the next attempt uses it instead of downloading the 640 megabytes again. It is deleted when the new version starts correctly, or when going back to the previous one.
@@ -34,7 +39,7 @@ All important changes to Sound Front are recorded here. The format follows the i
 
 ### Tests
 
-- pruebas/test_1411_obras_m16.py, test_1411_nombres_teclas.py and test_1411_actualizador_reintento.py (and the existing map, operation and campaign tests, which already cover the 84 maps and 29 operations).
+- pruebas/test_1411_obras_m16.py, test_1411_nombres_teclas.py, test_1411_actualizador_reintento.py and test_1411_tutoriales_issue17.py (and the existing map, operation and campaign tests, which already cover the 84 maps and 29 operations).
 
 ## 1.4.10, 2026-12-14
 

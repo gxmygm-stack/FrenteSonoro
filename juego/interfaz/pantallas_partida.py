@@ -371,6 +371,8 @@ class MenuBaliza(Menu):
 		def poner(nombre, pos, dinamica=None):
 			def f():
 				j.baliza = ayudas.Baliza(j.nav, nombre, pos, j._loc(), dinamica)
+				if getattr(j, "tutorial", None) is not None:
+					j.tutorial.anotar("baliza_elegida")     # 1.4.11 (issue 17): la baliza automática no cumple el paso
 				self.app.quitar(self)
 				self.decir(tr("Baliza hacia {n}, {r}.").format(n=nombre, r=ayudas.relativa(p, j.rumbo_oyente(), pos, False)))
 			return f
@@ -597,6 +599,8 @@ class ExploradorMapa(Pantalla):
 				x, y = self.cur
 				nombre = tr("el punto {c}").format(c=ayudas.cuadricula(x, y))
 				self.juego.baliza = ayudas.Baliza(self.juego.nav, nombre, (x, y, self.mapa.suelo(x, y)[0]), self.juego._loc())
+				if getattr(self.juego, "tutorial", None) is not None:
+					self.juego.tutorial.anotar("baliza_elegida")
 				self.sonar("ui_aceptar")
 				self.decir(tr("Baliza puesta en {n}.").format(n=nombre))
 				self.cerrar()

@@ -254,8 +254,8 @@ TUTORIALES = [
 	{"id": "naval", "grupo": "mar", "nombre": es("Desembarco y barcos"), "mapa": "cabo_tormenta", "modo": "entrenamiento", "aparecer_en": "lancha",
 	 "descripcion": es("Aparecer en una lancha, navegar con la sonda, varar en la playa y desembarcar."),
 	 "pasos": [
-		 (es("Si no estás en una lancha, pulsa F11 dos veces y al aparecer elige una lancha de desembarco como punto de aparición."), es("Si no estás en una lancha, abandona el cuerpo con {reaparecer} y al aparecer elige una lancha de desembarco como punto de aparición."), lambda j, t: _veh(j) == "lancha"),
-		 (es("Si no conduces, pulsa la X hasta el asiento del piloto. Luego pulsa la B y elige la playa más cercana: en la lista salen varias, «La playa», «La playa 2» y así, cada una con su distancia."), es("Si no conduces, pulsa {asiento_sig@vehiculo} hasta el asiento del piloto. Luego pulsa {baliza@vehiculo} y elige la playa más cercana: en la lista salen varias, «La playa», «La playa 2» y así, cada una con su distancia."), lambda j, t: _veh(j) == "lancha" and j.yo.get("asiento") == 0 and j.baliza is not None),
+		 (es("Si no estás en una lancha, pulsa F11 dos veces y al aparecer elige una lancha de desembarco como punto de aparición: en la lista sale con su modelo, por ejemplo «Lancha LCVP «Higgins» aliado»."), es("Si no estás en una lancha, abandona el cuerpo con {reaparecer} y al aparecer elige una lancha de desembarco como punto de aparición: en la lista sale con su modelo, por ejemplo «Lancha LCVP «Higgins» aliado»."), lambda j, t: _veh(j) == "lancha"),
+		 (es("Si no conduces, pulsa la X hasta el asiento del piloto. Luego pulsa la B y elige la playa más cercana: en la lista salen varias, «La playa», «La playa 2» y así, cada una con su distancia."), es("Si no conduces, pulsa {asiento_sig@vehiculo} hasta el asiento del piloto. Luego pulsa {baliza@vehiculo} y elige la playa más cercana: en la lista salen varias, «La playa», «La playa 2» y así, cada una con su distancia."), lambda j, t: _veh(j) == "lancha" and j.yo.get("asiento") == 0 and j.baliza is not None and "baliza_elegida" in t.usadas),
 		 (es("Acelera con la W hacia el pitido de la baliza. Cuando haya poco fondo sonará la sonda."), es("Acelera empujando {palanca_andar} hacia delante, hacia el pitido de la baliza. Cuando haya poco fondo sonará la sonda."), lambda j, t: t.cuenta.get("varado", 0) >= 1),
 		 (es("Has varado. Desembarca con la E y camina hasta la arena."), es("Has varado. Desembarca con {usar@vehiculo} y camina hasta la arena."), lambda j, t: _veh(j) is None and j.yo.get("vivo") and not j.mapa.es_agua(*j.yo["pos"][:2])),
 	 ]},
@@ -282,7 +282,7 @@ TUTORIALES = [
 	 "descripcion": es("Una batalla corta contra pocos bots fáciles: capturar una bandera."),
 	 "pasos": [
 		 (es("Pulsa la O para oír el estado de las banderas."), es("Pulsa {banderas} para oír el estado de las banderas."), lambda j, t: "banderas" in t.usadas),
-		 (es("Pulsa la B, elige una bandera que no sea nuestra y sigue la baliza."), es("Pulsa {baliza}, elige una bandera que no sea nuestra y sigue la baliza."), lambda j, t: j.baliza is not None),
+		 (es("Pulsa la B, elige una bandera que no sea nuestra y sigue la baliza."), es("Pulsa {baliza}, elige una bandera que no sea nuestra y sigue la baliza."), lambda j, t: j.baliza is not None and "baliza_elegida" in t.usadas),
 		 (es("Quédate en la zona de captura hasta tomarla. Se dice el progreso por cuartos."), lambda j, t: t.cuenta.get("captura_nuestra", 0) >= 1),
 		 (es("Pulsa la M para oír los tickets. Sigue jugando hasta el final si quieres: Escape abre el menú."), es("Pulsa {marcador} para oír los tickets. Sigue jugando hasta el final si quieres: {pausa} abre el menú."), lambda j, t: "marcador" in t.usadas),
 	 ]},

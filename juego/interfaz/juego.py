@@ -994,7 +994,7 @@ class PantallaJuego(Pantalla):
 		if not getattr(self.app, "pruebas", False) and getattr(self.app.voz, "cola", None):
 			return True                          # la presentación ya va al lector; «Apareces» va en cola detrás, sin cortarla
 		quiero = str(self.tutorial.d.get("aparecer_en", "")).lower()
-		punto = next((p for p in puntos if quiero and quiero in str(p.get("nombre", "")).lower()), puntos[0])
+		punto = next((p for p in puntos if quiero and (p.get("tipo") == quiero or quiero in str(p.get("nombre", "")).lower())), puntos[0])
 		self.tutorial.aparecido = True
 		self.aparicion_abierta = True          # hasta estar vivo (_vida_y_muerte lo vuelve a poner en falso)
 		self.aparecer(punto["id"], self.yo.get("clase") or "asalto")
