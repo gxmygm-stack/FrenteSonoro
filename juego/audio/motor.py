@@ -1772,22 +1772,28 @@ class MotorOpenAL(MotorAudio):
 		return self.libres.pop() if self.libres else None
 
 	def _soltar(self, s: Sonido) -> None:
-		if s.fuente is not None:
-			al = self.al
-			al.alSourceStop(s.fuente)
-			al.alSourcei(s.fuente, AL_BUFFER, 0)
-			# 1.4.9: la fuente vuelve limpia (la puede coger el chat de voz): sin envíos de las cintas, radio ni velocidad.
-			p = s._puesto
-			for i, nombre_c in ((1, "saturacion"), (2, "compresor")):
-				if p.get(nombre_c):
-					al.alSource3i(s.fuente, AL_AUXILIARY_SEND_FILTER, AL_EFFECTSLOT_NULL, i, 0)
-			if p.get("radio"):
-				al.alSourcef(s.fuente, AL_SOURCE_RADIUS, 0.0)
-			if p.get("vel") and any(p["vel"]):
-				al.alSource3f(s.fuente, AL_VELOCITY, 0.0, 0.0, 0.0)
-			s._puesto = {}
-			self.libres.append(s.fuente)
-			s.fuente = None
+		# 1.4.11: la fuente se coge y se marca como soltada antes de tocarla. Si otro hilo suelta el mismo sonido a la vez,
+		# antes podía dejar s.fuente en None a mitad (fallo de ctypes en las pruebas de GitHub) o devolver la misma
+		# fuente dos veces a «libres», y dos sonidos acababan compartiéndola.
+		fuente = s.fuente
+		if fuente is None:
+			return
+		s.fuente = None
+		al = self.al
+		al.alSourceStop(fuente)
+		al.alSourcei(fuente, AL_BUFFER, 0)
+		# 1.4.9: la fuente vuelve limpia (la puede coger el chat de voz): sin envíos de las cintas, radio ni velocidad.
+		p = s._puesto
+		for i, nombre_c in ((1, "saturacion"), (2, "compresor")):
+			if p.get(nombre_c):
+				al.alSource3i(fuente, AL_AUXILIARY_SEND_FILTER, AL_EFFECTSLOT_NULL, i, 0)
+		if p.get("radio"):
+			al.alSourcef(fuente, AL_SOURCE_RADIUS, 0.0)
+		if p.get("vel") and any(p["vel"]):
+			al.alSource3f(fuente, AL_VELOCITY, 0.0, 0.0, 0.0)
+		s._puesto = {}
+		if fuente not in self.libres:
+			self.libres.append(fuente)
 
 	def _iniciar(self, s: Sonido) -> None:
 		if s._g < 0.003 and not s.bucle:
@@ -2157,12 +2163,12 @@ class MotorEstereo(MotorAudio):
 		c.set_volume(min(1.0, g * math.cos(a) * gi), min(1.0, g * math.sin(a) * gd))
 
 	def _detener(self, s: Sonido) -> None:
-		if s.fuente is not None:
+		canal, s.fuente = s.fuente, None          # 1.4.11: igual que en OpenAL, sin carreras entre hilos
+		if canal is not None:
 			try:
-				s.fuente.stop()
+				canal.stop()
 			except Exception:
 				log.debug("Canal ya parado", exc_info=True)
-			s.fuente = None
 
 
 	# ------------------------------------------------------------------ flujos con la cola del canal (1.4.0)
