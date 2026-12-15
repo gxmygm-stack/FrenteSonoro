@@ -619,7 +619,19 @@ def descargar(
 	carpeta.mkdir(parents=True, exist_ok=True)
 	final = carpeta / info.archivo
 	parcial = final.with_name(final.name + ".parcial")
-	if final.exists():
+	for viejo in carpeta.iterdir():                  # paquetes de otras versiones que ya no sirven
+		if viejo.name not in (final.name, parcial.name):
+			try:
+				viejo.unlink() if viejo.is_file() else shutil.rmtree(viejo)
+			except OSError:
+				log.debug("No se pudo borrar %s", viejo, exc_info=True)
+	if final.is_file():
+		# 1.4.11 (issue 17): el paquete de un intento anterior que no llegó a instalarse se conserva. Si está entero y
+		# su SHA-256 es el firmado, se reutiliza en vez de volver a bajar cientos de megas.
+		if final.stat().st_size == info.tamano and hmac.compare_digest(sha256_de(final), info.sha256):
+			log.info("Se reutiliza el paquete ya descargado y verificado: %s", final)
+			_avisar(progreso, "descarga", info.tamano, info.tamano)
+			return final
 		final.unlink()
 	inicio = parcial.stat().st_size if (reanudar and parcial.is_file()) else 0
 	if inicio > info.tamano:
@@ -973,6 +985,7 @@ for /f "delims=" %%S in ('dir /b /a:d "%RESPALDO%\recursos" 2^>nul') do (
 :restaurada
 call :anotar "Version %VERSION_ACTUAL% restaurada; se relanza"
 call :limpiar
+call :borrar_descarga
 call :resultado revertida
 start "" /D "%APP%" %COMANDO%
 goto fin
@@ -1008,6 +1021,7 @@ call :anotar "Arranque confirmado: actualizacion a %VERSION_NUEVA% completada"
 set "MOTIVO=ninguno"
 rmdir /s /q "%RESPALDO%" >nul 2>&1
 call :limpiar
+call :borrar_descarga
 call :resultado correcta
 goto fin
 
@@ -1022,8 +1036,13 @@ exit /b 0
 
 :limpiar
 rmdir /s /q "%NUEVA%" >nul 2>&1
-rmdir /s /q "%TRABAJO%\descarga" >nul 2>&1
 del /f /q "%ARCHIVO_PID%" "%MARCADOR%" "%ESPERANDO%" >nul 2>&1
+exit /b 0
+
+rem El paquete descargado se conserva si la actualizacion no se aplico (el siguiente
+rem intento lo reutiliza); se borra cuando ya no hace falta.
+:borrar_descarga
+rmdir /s /q "%TRABAJO%\descarga" >nul 2>&1
 exit /b 0
 
 rem errorlevel 0 si hay alguna copia abierta de ESTA instalacion: su ejecutable, o un
@@ -1102,6 +1121,29 @@ def _comprobar_instalacion(config: Configuracion) -> None:
 	for nombre in config.data_actualizable:
 		if not re.fullmatch(r"[A-Za-z0-9_-]+", nombre):
 			raise ErrorActualizacion(f"Nombre de subcarpeta de data no válido: {nombre!r}")
+
+
+def comprobar_escritura(config: Configuracion) -> None:
+	"""1.4.11 (issue 17): antes de bajar nada, que se pueda escribir en la carpeta del juego. Si no (Archivos de programa,
+	una carpeta protegida contra ransomware, OneDrive o el antivirus), la instalación no se aplicaba nunca y cada
+	arranque volvía a descargar el paquete entero."""
+	carpetas = [config.carpeta_app] + [config.carpeta_app / n for n in ("lib",) if (config.carpeta_app / n).is_dir()]
+	for carpeta in carpetas:
+		prueba = carpeta / f".prueba_escritura_{os.getpid()}.tmp"
+		try:
+			prueba.write_bytes(b"ok")
+			prueba.unlink()
+		except OSError as error:
+			log.warning("No se puede escribir en %s: %s", carpeta, error)
+			raise ErrorActualizacion(
+				_(
+					"No se puede escribir en la carpeta del juego (%s), así que la actualización no podría instalarse. "
+					"Suele pasar si el juego está dentro de Archivos de programa, en una carpeta protegida por el antivirus "
+					"o sincronizada con OneDrive. Mueve la carpeta del juego a otro sitio, por ejemplo C:\\Juegos, o "
+					"descarga la versión nueva de la página del juego y descomprímela encima."
+				)
+				% config.carpeta_app
+			) from error
 
 
 def preparar_sustitucion(config: Configuracion, info: InfoActualizacion) -> Path:
@@ -1186,6 +1228,7 @@ def descargar_y_preparar(
 		raise ErrorActualizacion(_("Esta copia se ejecuta desde el código fuente: no se sustituye automáticamente."))
 	_comprobar_instalacion(config)
 	config.carpeta_trabajo.mkdir(parents=True, exist_ok=True)
+	comprobar_escritura(config)
 	libre = shutil.disk_usage(config.carpeta_trabajo).free
 	if libre < info.tamano * 4:
 		raise ErrorActualizacion(_("No hay espacio libre suficiente en el disco para actualizar."))
@@ -1194,7 +1237,8 @@ def descargar_y_preparar(
 	verificar_paquete(ruta_zip, info)
 	_avisar(progreso, "verificacion", 1, 1)
 	extraer_seguro(ruta_zip, config.carpeta_trabajo / "nueva", config, progreso)
-	ruta_zip.unlink(missing_ok=True)
+	# El ZIP se queda en data/temp/actualizacion/descarga hasta que la versión nueva arranque bien (el script lo borra
+	# entonces): si la instalación no se aplica, el siguiente intento no vuelve a bajarlo.
 	_avisar(progreso, "preparacion", 0, 1)
 	ruta_bat = preparar_sustitucion(config, info)
 	_avisar(progreso, "preparacion", 1, 1)

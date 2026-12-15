@@ -6093,7 +6093,8 @@
   "control izquierdo": "left control",
   "control derecho": "right control",
   "suprimir": "delete",
-  "insertar": "insert"
+  "insertar": "insert",
+  "No se puede escribir en la carpeta del juego (%s), así que la actualización no podría instalarse. Suele pasar si el juego está dentro de Archivos de programa, en una carpeta protegida por el antivirus o sincronizada con OneDrive. Mueve la carpeta del juego a otro sitio, por ejemplo C:\\Juegos, o descarga la versión nueva de la página del juego y descomprímela encima.": "The game folder (%s) can't be written to, so the update could not be installed. This usually happens when the game is inside Program Files, in a folder protected by the antivirus or synced with OneDrive. Move the game folder somewhere else, for example C:\\Games, or download the new version from the game's page and extract it over the old one."
  },
  "_obsoletos": {
   "La obra más cercana es {n}, {d}. Acércate y pulsa {t}.": "The nearest structure is {n}, {d}. Get close and press {t}.",

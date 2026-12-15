@@ -27,9 +27,14 @@ All important changes to Sound Front are recorded here. The format follows the i
 
 - The key help (F1) said the key names in Spanish ("flecha izquierda", "tabulador", "coma", "re pág"...) even with the game in English or Chinese. They now come out in the game's language, also in Options when changing keys.
 
+### Updates (GitHub, issue 17 by ebram212131: "it downloads about 600 MB every time I open the game")
+
+- If the new version doesn't get installed, the package already downloaded and checked is kept and the next attempt uses it instead of downloading the 640 megabytes again. It is deleted when the new version starts correctly, or when going back to the previous one.
+- Before downloading, the game checks that it can write to its folder. If it can't (Program Files, a folder protected by the antivirus, or OneDrive), it says so and explains what to do, instead of downloading a package it could not install.
+
 ### Tests
 
-- pruebas/test_1411_obras_m16.py and test_1411_nombres_teclas.py (and the existing map, operation and campaign tests, which already cover the 84 maps and 29 operations).
+- pruebas/test_1411_obras_m16.py, test_1411_nombres_teclas.py and test_1411_actualizador_reintento.py (and the existing map, operation and campaign tests, which already cover the 84 maps and 29 operations).
 
 ## 1.4.10, 2026-12-14
 

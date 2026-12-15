@@ -27,9 +27,14 @@ Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue
 
 - La ayuda de las teclas (F1) decía en español los nombres de las teclas («flecha izquierda», «tabulador», «coma», «re pág»...) aunque el juego estuviera en inglés o en chino. Ahora salen en el idioma del juego, también en Opciones al cambiar las teclas.
 
+### Actualizaciones (GitHub, issue 17 de ebram212131: «descarga unos 600 MB cada vez que abro el juego»)
+
+- Si la versión nueva no llega a instalarse, el paquete ya descargado y comprobado se guarda y el siguiente intento lo aprovecha en vez de volver a bajar los 640 megas. Se borra cuando la versión nueva arranca bien, o al volver a la anterior.
+- Antes de descargar, el juego comprueba que puede escribir en su carpeta. Si no puede (Archivos de programa, una carpeta protegida por el antivirus u OneDrive), lo dice y explica qué hacer, en vez de descargar un paquete que no podría instalar.
+
 ### Pruebas
 
-- pruebas/test_1411_obras_m16.py y test_1411_nombres_teclas.py (y las de mapas, operaciones y campañas existentes, que ya cubren los 84 mapas y las 29 operaciones).
+- pruebas/test_1411_obras_m16.py, test_1411_nombres_teclas.py y test_1411_actualizador_reintento.py (y las de mapas, operaciones y campañas existentes, que ya cubren los 84 mapas y las 29 operaciones).
 
 ## 1.4.10, 2026-12-14
 
