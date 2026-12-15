@@ -250,6 +250,28 @@ class _Generador:
 								 "largo": largo, "x": x, "y0": y0})
 			self.ocupado.append((x, y0 + largo / 2, largo / 2 + 10))
 
+	def pasillos_pistas(self, h: np.ndarray) -> None:
+		"""1.4.11 (issue 17, «el piloto automático nunca aterriza»): un pasillo de aproximación en cada extremo de la pista,
+		de 300 metros y 60 de ancho, donde el terreno no sube por encima de una pendiente suave (unos 3,5 grados) desde la
+		pista, y donde no se plantan árboles. Las pistas pegadas al borde del mapa solo se pueden tomar por el otro lado, y
+		ahí había taludes (13 metros en la pista norvietnamita de Khe Sanh) y arboledas con las que el avión chocaba. Solo
+		se rebaja lo que sobresale; no se toca lo que ya está por debajo ni los pueblos."""
+		self.pasillos = []
+		X, Y = self._xy()
+		for r in self.runways:
+			if r.get("cubierta"):
+				continue
+			x, y0, largo, alt = r["x"], r["y0"], r["largo"], r["inicio"][2]
+			for extremo, sentido in ((y0 - 15, -1), (y0 + largo + 15, 1)):
+				d = (Y - extremo) * sentido                  # metros más allá de ese extremo de la pista
+				zona = (d > 0) & (d < 300) & (np.abs(X - x) < 30)
+				for t in self.towns:
+					zona &= np.hypot(X - t["pos"][0], Y - t["pos"][1]) > t.get("radio", 70)
+				techo = alt + 2.0 + np.maximum(d, 0) * 0.06
+				h[zona] = np.minimum(h[zona], techo[zona])
+				for k in range(0, 300, 40):
+					self.pasillos.append((x, extremo + sentido * k, 35.0))
+
 	def puerto(self, h: np.ndarray) -> None:
 		"""Muelles sobre el agua en el puerto y en la costa."""
 		self.muelles = []
@@ -462,6 +484,8 @@ class _Generador:
 			hz = mapa.altura(x, y)
 			if hz < 1.2 or not self._libre(x, y, 4) or mapa.superficie_terreno(x, y) in (4, 5, 9):
 				continue
+			if any(math.hypot(x - px, y - py) < pr for px, py, pr in getattr(self, "pasillos", ())):
+				continue                                     # 1.4.11: el pasillo de aproximación de una pista, sin árboles
 			t = tipo
 			if t == "selva":
 				t = rng.choice(("arbol", "arbol", "palmera", "bambu"))
@@ -712,6 +736,7 @@ class _Generador:
 		self.pueblos(h)
 		for t in self.towns:
 			self._aplanar(h, t["pos"][0], t["pos"][1], 60)
+		self.pasillos_pistas(h)
 		sup = self.superficies(h)
 		self.caminos(h, sup)
 		mapa = Mapa(self.f, self.T, CELDA, [round(float(v), 2) for v in h.ravel()], [int(v) for v in sup.ravel()])

@@ -34,13 +34,15 @@ All important changes to Sound Front are recorded here. The format follows the i
 
 ### Automatic landing (GitHub, issue 17 by ebram212131: "the autopilot never lands")
 
-- With a new test bench (herramientas/banco_aterrizaje.py: 80 approaches on 8 maps, from any position and heading), the flight assistant with the beacon on a runway landed 51 times, crashed 17 and didn't arrive 12. It now lands 64, crashes 8 and doesn't arrive 8.
+- With a new test bench (herramientas/banco_aterrizaje.py: 80 approaches on 8 maps, from any position and heading), the flight assistant with the beacon on a runway landed 52 times, crashed 18 and didn't arrive 10. It now lands 73, crashes 1 and doesn't arrive 6 (within 10 minutes of flight).
 - It no longer keeps circling around the entry point: if the point is inside its turning circle, it flies straight, gains distance and comes back lined up.
 - On the way to the entry point it flies above the terrain below and ahead (on Iwo Jima it flew into the mountain).
 - On final it corrects the offset it will have a few seconds later: before, it crossed the centreline from side to side and arrived 20 or 30 metres off, touched down outside the runway and crashed. It only touches down well lined up and once over the runway; otherwise it says "Missed approach", applies full throttle, climbs and tries again.
 - Before the runway it doesn't descend below 6 metres above the ground ahead, it throttles back to idle before touching down and brakes as soon as it touches.
 - It lands in the runway's direction whenever the approach fits inside the map (it brings the entry point in to 400 metres): before, at the slightest problem, it landed the other way and rolled into the planes parked at the threshold.
-- It still can't in some places because of how they are built: the North Vietnam runway at Khe Sanh (against the edge of the map and with a bank at its end), the carrier deck when planes and guns are in the way, and some long approaches that don't arrive within 10 minutes.
+- Maps now have, at both ends of every runway, a 300-metre approach corridor with no trees and no hills sticking out above a gentle slope (Héctor: "move them"). Runways against the edge of the map can only be approached from the inside, and there were banks there, like the 13 metres at the North Vietnam runway at Khe Sanh, and groves of trees.
+- The aircraft carrier has arresting wires: a plane touching down on the deck stops in a few metres, also when you land yourself, instead of rolling into the parked planes and the guns.
+- The assistant can still take more than 10 minutes on some long approaches.
 
 ### Updates (GitHub, issue 17 by ebram212131: "it downloads about 600 MB every time I open the game")
 

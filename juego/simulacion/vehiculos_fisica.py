@@ -446,6 +446,10 @@ def _paso_aire(sim, v: Vehiculo, e: Entrada, dt: float) -> None:
 	k = acel / (vmax * vmax)
 	if v.en_suelo:
 		freno = 13.0 if (e.adelante < 0 and v.acelerador <= 0.01) else 0.6
+		if freno > 1 and v.__dict__.get("t_aterrizaje", -99) > sim.t - 6:
+			cub = m.plataforma_en(v.pos[0], v.pos[1], v.pos[2] + 1)
+			if cub is not None and cub.superficie == 8:
+				freno = 28.0                             # 1.4.11: los cables de frenado del portaaviones (cubierta corta)
 		a = v.acelerador * acel - (freno if v.velocidad > 0 else 0) - k * v.velocidad ** 2
 		v.velocidad = max(0.0, v.velocidad + a * dt)
 		pistas.limitar_rodaje(sim, v)                  # 1.4.10: entre cráteres no se coge velocidad de despegue
@@ -547,6 +551,7 @@ def _paso_aire(sim, v: Vehiculo, e: Entrada, dt: float) -> None:
 			v.cabeceo = 0.0
 			v.alabeo = 0.0
 			v.vz = 0.0
+			v.__dict__["t_aterrizaje"] = sim.t
 			sim.evento("aterrizaje", vehiculo=v.id, pos=list(v.pos), lugar=m.nombre_lugar(v.pos[0], v.pos[1]))
 		else:
 			sim.evento("vehiculo_choque", vehiculo=v.id, pos=list(v.pos), fuerza=v.velocidad, contra="agua" if agua else "suelo")

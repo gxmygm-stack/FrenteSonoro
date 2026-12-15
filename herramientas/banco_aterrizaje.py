@@ -35,7 +35,13 @@ def _caso(r, mid: str, caso: int, traza: bool) -> dict:
 	from juego.simulacion import datos
 	while len(r.app.pila) > 1:
 		r.app.pila.pop()
-	partida.iniciar_local(r.app, catalogo.ficha(mid), "entrenamiento", bots=0, dificultad="facil", tickets=100, equipo="A")
+	import pygame
+	ticks = pygame.time.get_ticks
+	pygame.time.get_ticks = lambda: 1000 + caso          # la semilla de la simulación: el mismo caso da siempre lo mismo
+	try:
+		partida.iniciar_local(r.app, catalogo.ficha(mid), "entrenamiento", bots=0, dificultad="facil", tickets=100, equipo="A")
+	finally:
+		pygame.time.get_ticks = ticks
 	r.frames(5)
 	j = [p for p in r.app.pila if type(p).__name__ == "PantallaJuego"][-1]
 	import resolver_tutoriales as rt
@@ -102,9 +108,9 @@ def _caso(r, mid: str, caso: int, traza: bool) -> dict:
 def _mapa(args) -> list[dict]:
 	mid, casos, traza = args
 	import resolver_tutoriales as rt
-	r = rt.Robot()
 	out = []
 	for c in casos:
+		r = rt.Robot()                                   # una aplicación nueva por caso: la partida anterior no sigue viva debajo
 		d = _caso(r, mid, c, c == traza)
 		extra = f" (antes: {d['antes']})" if d["res"].startswith("ESTRELLADO") else ""
 		print(f"{mid} caso {c}: {d.get('avion')} -> {d.get('pista')}: {d['res']} en {d.get('t')} s{extra}", flush=True)

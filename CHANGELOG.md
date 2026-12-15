@@ -34,13 +34,15 @@ Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue
 
 ### Aterrizaje automático (GitHub, issue 17 de ebram212131: «el piloto automático nunca aterriza»)
 
-- Con un banco de pruebas nuevo (herramientas/banco_aterrizaje.py: 80 aproximaciones en 8 mapas, desde cualquier sitio y rumbo), el asistente de vuelo con la baliza en una pista aterrizaba 51 veces, se estrellaba 17 y no llegaba 12. Ahora aterriza 64, se estrella 8 y no llega 8.
+- Con un banco de pruebas nuevo (herramientas/banco_aterrizaje.py: 80 aproximaciones en 8 mapas, desde cualquier sitio y rumbo), el asistente de vuelo con la baliza en una pista aterrizaba 52 veces, se estrellaba 18 y no llegaba 10. Ahora aterriza 73, se estrella 1 y no llega 6 (en 10 minutos de vuelo).
 - Ya no se queda dando vueltas alrededor del punto de entrada: si le queda dentro del círculo de giro, sigue recto, toma distancia y vuelve encarado.
 - En la entrada vuela por encima del terreno que tiene debajo y delante (en Iwo Jima se metía en el monte).
 - En la final corrige el desvío que tendrá dentro de unos segundos: antes cruzaba el eje de lado a lado y llegaba con 20 o 30 metros de desvío, tocaba fuera de la pista y se estrellaba. Solo toma tierra bien alineado y al llegar a la pista; si no, dice «Aproximación frustrada», mete motor, sube y lo intenta de nuevo.
 - Antes de la pista no baja de 6 metros sobre el campo que tiene delante, pone el motor al ralentí antes de tocar y frena en cuanto toca.
 - Aterriza en el sentido de la pista siempre que la aproximación quepa en el mapa (acerca el punto de entrada hasta 400 metros): antes, a la mínima, aterrizaba al revés y rodaba contra los aviones aparcados en la cabecera.
-- Sigue sin poder en algunos sitios por cómo están hechos: la pista de Vietnam del Norte en Khe Sanh (pegada al borde del mapa y con un talud al final), la cubierta del portaaviones cuando lleva aviones y cañones en medio, y alguna aproximación larga que no llega en 10 minutos.
+- Los mapas tienen ahora, en los dos extremos de cada pista, un pasillo de aproximación de 300 metros sin árboles y sin cerros que sobresalgan de una pendiente suave (Héctor: «muévelas»). Las pistas pegadas al borde del mapa solo se pueden tomar por el lado de dentro, y ahí había taludes, como los 13 metros de la pista norvietnamita de Khe Sanh, y arboledas.
+- El portaaviones tiene cables de frenado: el avión que toma tierra en la cubierta se para en pocos metros, también si aterrizas tú, en vez de rodar hasta los aviones aparcados y los cañones.
+- El asistente todavía puede tardar más de 10 minutos en algunas aproximaciones largas.
 
 ### Actualizaciones (GitHub, issue 17 de ebram212131: «descarga unos 600 MB cada vez que abro el juego»)
 
