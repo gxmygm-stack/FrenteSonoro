@@ -49,9 +49,18 @@ All important changes to Sound Front are recorded here. The format follows the i
 - If the new version doesn't get installed, the package already downloaded and checked is kept and the next attempt uses it instead of downloading the 640 megabytes again. It is deleted when the new version starts correctly, or when going back to the previous one.
 - Before downloading, the game checks that it can write to its folder. If it can't (Program Files, a folder protected by the antivirus, or OneDrive), it says so and explains what to do, instead of downloading a package it could not install.
 
+### Forum (messages 97 to 124)
+
+- "The 303" and the other interception missions: no plane took off, on either side; the bots walked towards the flags and there were no enemies to find (Def-Leppard). Now, at the start, each side's pilots are already in the cockpit, and those who respawn go to the free planes on their runway. Bot pilots fly at cruising speed and turn before leaving the map.
+- Ground control (Def-Leppard's idea, the Dowding system): while you fly a plane, every 30 seconds you hear where the nearest group of enemy aircraft is, if it is more than 600 metres away: how many, which way, how far and how high.
+- Tutorial 3, "Weapons": the last step never ended if you pressed R with a full magazine or with the grenade in hand (jere25). Pressing it is now enough; the same in the reload step of the combat tutorial.
+- "I'm hit!" is no longer shouted when you fall off a roof or with the shot that kills you (tyrion-lannister).
+- On foot towards a vehicle or a teammate, the beacon takes you to about 3.5 metres, where you can already get in with E, and for the last metres it plays from the destination itself. Before, it went silent at 6 metres and you had to find the vehicle by hand (tyrion-lannister).
+- The dangerous-edge warning checks the way you are walking, also sideways or backwards, not only where you are looking (tyrion-lannister, who fell off a church roof).
+
 ### Tests
 
-- pruebas/test_1411_obras_m16.py, test_1411_nombres_teclas.py, test_1411_actualizador_reintento.py, test_1411_tutoriales_issue17.py and test_1411_aterrizaje_automatico.py (and the existing map, operation and campaign tests, which already cover the 84 maps and 29 operations).
+- pruebas/test_1411_obras_m16.py, test_1411_nombres_teclas.py, test_1411_actualizador_reintento.py, test_1411_tutoriales_issue17.py, test_1411_aterrizaje_automatico.py and test_1411_foro_97_124.py (and the existing map, operation and campaign tests, which already cover the 84 maps and 29 operations).
 
 ## 1.4.10, 2026-12-14
 

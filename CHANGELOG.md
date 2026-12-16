@@ -49,9 +49,18 @@ Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue
 - Si la versión nueva no llega a instalarse, el paquete ya descargado y comprobado se guarda y el siguiente intento lo aprovecha en vez de volver a bajar los 640 megas. Se borra cuando la versión nueva arranca bien, o al volver a la anterior.
 - Antes de descargar, el juego comprueba que puede escribir en su carpeta. Si no puede (Archivos de programa, una carpeta protegida por el antivirus u OneDrive), lo dice y explica qué hacer, en vez de descargar un paquete que no podría instalar.
 
+### Foro (mensajes 97 a 124)
+
+- «Los del 303» y las demás misiones de intercepción: no despegaba ningún avión, de ningún bando; los bots se iban a pie hacia las banderas y no había enemigos que encontrar (Def-Leppard). Ahora, al empezar, los pilotos de cada bando ya están en la cabina, y los que reaparecen van a los aviones libres de su pista. Los bots pilotos vuelan a velocidad de crucero y viran antes de salirse del mapa.
+- Control de tierra (idea de Def-Leppard, el sistema Dowding): pilotando un avión, cada 30 segundos se dice dónde está el grupo de aviones enemigos más cercano, si está a más de 600 metros: cuántos, hacia dónde, a qué distancia y altura.
+- Tutorial 3, «Armas»: el último paso no acababa si pulsabas la R con el cargador lleno o con la granada en la mano (jere25). Ahora vale con pulsarla; lo mismo en el paso de recargar del tutorial de combate.
+- «¡Me han dado!» ya no se grita al caer de un tejado ni con el tiro que te mata (tyrion-lannister).
+- La baliza, a pie hacia un vehículo o un compañero, te lleva hasta unos 3,5 metros, donde ya puedes subir con la E, y los últimos metros suena desde el propio destino. Antes callaba a 6 metros y había que buscar el vehículo a mano (tyrion-lannister).
+- El aviso de bordes peligrosos mira hacia donde andas, también de lado o hacia atrás, no solo hacia donde miras (tyrion-lannister, que se cayó del tejado de una iglesia).
+
 ### Pruebas
 
-- pruebas/test_1411_obras_m16.py, test_1411_nombres_teclas.py, test_1411_actualizador_reintento.py, test_1411_tutoriales_issue17.py y test_1411_aterrizaje_automatico.py (y las de mapas, operaciones y campañas existentes, que ya cubren los 84 mapas y las 29 operaciones).
+- pruebas/test_1411_obras_m16.py, test_1411_nombres_teclas.py, test_1411_actualizador_reintento.py, test_1411_tutoriales_issue17.py, test_1411_aterrizaje_automatico.py y test_1411_foro_97_124.py (y las de mapas, operaciones y campañas existentes, que ya cubren los 84 mapas y las 29 operaciones).
 
 ## 1.4.10, 2026-12-14
 

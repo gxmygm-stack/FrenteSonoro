@@ -6095,7 +6095,9 @@
   "No se puede escribir en la carpeta del juego (%s), así que la actualización no podría instalarse. Suele pasar si el juego está dentro de Archivos de programa, en una carpeta protegida por el antivirus o sincronizada con OneDrive. Mueve la carpeta del juego a otro sitio, por ejemplo C:\\Juegos, o descarga la versión nueva de la página del juego y descomprímela encima.": "The game folder (%s) can't be written to, so the update could not be installed. This usually happens when the game is inside Program Files, in a folder protected by the antivirus or synced with OneDrive. Move the game folder somewhere else, for example C:\\Games, or download the new version from the game's page and extract it over the old one.",
   "Si no estás en una lancha, pulsa F11 dos veces y al aparecer elige una lancha de desembarco como punto de aparición: en la lista sale con su modelo, por ejemplo «Lancha LCVP «Higgins» aliado».": "If you're not in a landing craft, press F11 twice and when spawning choose a landing craft as your spawn point: in the list it appears with its model, for example Friendly LCVP \"Higgins boat\".",
   "Si no estás en una lancha, abandona el cuerpo con {reaparecer} y al aparecer elige una lancha de desembarco como punto de aparición: en la lista sale con su modelo, por ejemplo «Lancha LCVP «Higgins» aliado».": "If you are not in a boat, leave your body with {reaparecer} and, when you spawn, choose a landing craft as the spawn point: in the list it appears with its model, for example Friendly LCVP \"Higgins boat\".",
-  "Aproximación frustrada: motor y arriba, lo intento otra vez.": "Missed approach: full throttle and climbing, I'll try again."
+  "Aproximación frustrada: motor y arriba, lo intento otra vez.": "Missed approach: full throttle and climbing, I'll try again.",
+  "Control: un avión enemigo {r}, altura {a}.": "Control: one enemy aircraft {r}, altitude {a}.",
+  "Control: {n} aviones enemigos {r}, altura {a}.": "Control: {n} enemy aircraft {r}, altitude {a}."
  },
  "_obsoletos": {
   "La obra más cercana es {n}, {d}. Acércate y pulsa {t}.": "The nearest structure is {n}, {d}. Get close and press {t}.",

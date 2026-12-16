@@ -274,7 +274,14 @@ class Orientacion:
 			return
 		j = self.j
 		p = yo.get("pos", [0, 0, 0])
-		dx, dy, _ = geo.direccion(j.rumbo_local)
+		# 1.4.11 (foro, tyrion-lannister, que se cayó del tejado de una iglesia): el borde se busca hacia donde de verdad
+		# vas, también de lado o hacia atrás, no solo hacia donde miras.
+		tk = getattr(j, "tk", None)
+		pulsada = (lambda k: bool(tk.pulsada(k))) if tk is not None and hasattr(tk, "pulsada") else (lambda k: False)
+		fx = (1 if pulsada("adelante") else 0) - (1 if pulsada("atras") else 0)
+		fy = (1 if pulsada("derecha") else 0) - (1 if pulsada("izquierda") else 0)
+		desvio = math.degrees(math.atan2(fy, fx)) if (fx or fy) else 0.0
+		dx, dy, _ = geo.direccion(j.rumbo_local + desvio)
 		for d in (1.5, 2.5, 3.5, 4.5):
 			x, y = p[0] + dx * d, p[1] + dy * d
 			suelo, _ = j.mapa.suelo(x, y, p[2] + 0.5)

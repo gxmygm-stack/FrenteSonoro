@@ -649,6 +649,30 @@ class PantallaJuego(Pantalla):
 			self.frente.accion(aid)
 
 	# ------------------------------------------------------------------ ayudas que se configuran por perfil
+	def _radar_aereo(self, yo: dict) -> None:
+		"""1.4.11 (foro, Def-Leppard: «no encuentro enemigos ni a tiros» en «Los del 303»; idea suya, el sistema Dowding):
+		pilotando un avión, cada 30 segundos el control de tierra dice dónde está el grupo de aviones enemigos en vuelo
+		más cercano, si está a más de 600 metros (más cerca ya se oyen): cuántos, hacia dónde, a qué distancia y altura."""
+		if self.t < getattr(self, "_t_radar_aereo", 20.0) or not yo.get("vivo") or self.contexto() != "avion":
+			return
+		self._t_radar_aereo = self.t + 30.0
+		v = self.mi_vehiculo()
+		if v is None or v.get("en_suelo"):
+			return
+		mi = yo.get("equipo")
+		aire = [o for o in self.estado.get("vehiculos", []) if o.get("equipo") and o.get("equipo") != mi and not o.get("destruido")
+				and not o.get("en_suelo", True) and datos.vehiculos().get(o.get("tipo"), {}).get("categoria") == "aire"]
+		if not aire:
+			return
+		p = v["pos"]
+		cerca = min(aire, key=lambda o: math.dist(o["pos"][:2], p[:2]))
+		if math.dist(cerca["pos"][:2], p[:2]) < 600:
+			return
+		grupo = [o for o in aire if math.dist(o["pos"][:2], cerca["pos"][:2]) < 500]
+		plantilla = tr("Control: un avión enemigo {r}, altura {a}.") if len(grupo) == 1 else tr("Control: {n} aviones enemigos {r}, altura {a}.")
+		self.app.voz.aviso(plantilla.format(n=len(grupo), r=ayudas.relativa(p, v["rumbo"], cerca["pos"], False),
+										   a=geo.metros(cerca["pos"][2] - self.mapa.altura(*cerca["pos"][:2]))), 1, 4)
+
 	def _ayudas_configurables(self, yo: dict) -> None:
 		"""Recordar el objetivo cada cierto tiempo, avisar del último cargador y de los umbrales de vida, sugerir un
 		descanso, y recargar o cambiar de arma solo (todo según Opciones o el perfil de jugador)."""
@@ -926,6 +950,7 @@ class PantallaJuego(Pantalla):
 		self.audio.actualizar(self.estado, dt, self.oyente(), self.rumbo_oyente())
 		self._vida_y_muerte()
 		self._ayudas_configurables(yo)
+		self._radar_aereo(yo)
 		self.orient.paso(dt)
 		if yo.get("vivo"):
 
@@ -1380,7 +1405,10 @@ class PantallaJuego(Pantalla):
 			if cerca:
 				s = cerca[0]
 				self.grito("grito_hombre_caido", s["id"], mi_eq, s["pos"], 8.0)
-		elif t == "daño" and e.get("para") == self.jid and e.get("cantidad", 0) > 20:
+		elif t == "daño" and e.get("para") == self.jid and e.get("cantidad", 0) > 20 and float(e.get("vida", 1) or 0) > 0 \
+				and e.get("arma") not in ("caida", "suicidio"):
+			# 1.4.11 (foro, tyrion-lannister): «¡Me han dado!» solo si te dan y sigues en pie; no al caer de un tejado ni con
+			# el tiro que te mata.
 			self.grito("grito_herido", self.jid, mi_eq, self.oyente(), 6.0)
 		elif t == "marcado" and q is not None and q != self.jid:
 			tipos = e.get("tipos", [])
@@ -1800,6 +1828,11 @@ class PantallaJuego(Pantalla):
 		loc = self._loc()
 		dist = math.dist(p[:2], b.destino[:2])
 		llegada = 6.0 if loc == "pie" else 25.0 if loc != "aire" else 120.0
+		if loc == "pie" and b.dinamica is not None:
+			# 1.4.11 (foro, tyrion-lannister): a pie hacia un vehículo o un compañero, la baliza guía hasta 3,5 metros, donde
+			# ya se puede subir con la E. Antes callaba a 6 metros del centro del vehículo, fuera del alcance para subir, y
+			# había que buscarlo a mano con la B y las flechas.
+			llegada = 3.5
 		if loc == "aire" and self._pista_de_baliza() is not None:
 			llegada = -1.0                          # en el aire, la baliza de una pista sigue hasta aterrizar
 		if dist < llegada:
@@ -1824,6 +1857,8 @@ class PantallaJuego(Pantalla):
 		if self.t - b.t_ping >= intervalo:
 			b.t_ping = self.t
 			sig = b.siguiente(p, self.t, loc)
+			if dist < 15.0 and loc == "pie":
+				sig = (b.destino[0], b.destino[1])      # los últimos metros, desde el propio destino, no desde un punto del camino
 			z = self.mapa.suelo(sig[0], sig[1], p[2])[0] + 1.6 if loc != "aire" else b.destino[2] + 2
 			self.audio.sonar("nav_baliza", self.pos_baliza(p, (sig[0], sig[1], z)), "navegacion", 0.9, ref=12.0, maximo=5000.0)
 

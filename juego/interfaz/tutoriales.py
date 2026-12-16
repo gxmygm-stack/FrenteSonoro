@@ -117,7 +117,7 @@ TUTORIALES = [
 	 "pasos": [
 		 (es("Delante de la base hay dianas. Pulsa Tabulador para elegir una: oirás un pitido desde ella, más rápido cuanto mejor apuntas."), es("Delante de la base hay dianas. Pulsa {blanco_sig} para elegir una: oirás un pitido desde ella, más rápido cuanto mejor apuntas."), lambda j, t: "blanco_sig" in t.usadas),
 		 (es("Pulsa la T para girarte hacia la diana elegida y dispara con Espacio hasta derribarla."), es("Pulsa {encarar_mando} para girarte hacia la diana elegida y dispara con {gatillo_disparo} hasta derribarla."), lambda j, t: t.cuenta.get("diana", 0) >= 1),
-		 (es("Recarga con la R."), es("Recarga con {recargar}."), lambda j, t: t.cuenta.get("recarga_mia", 0) >= 1),
+		 (es("Recarga con la R."), es("Recarga con {recargar}."), lambda j, t: t.cuenta.get("recarga_mia", 0) >= 1 or t.veces_paso.get("recargar", 0) >= 1),
 		 (es("Saca la pistola con el 2 y vuelve al arma principal con el 1."), es("Cambia de arma con {arma_sig} y vuelve a pulsarlo hasta tener otra vez el arma principal; cada vez se dice cuál llevas."), lambda j, t: "arma_2" in t.usadas and "arma_1" in t.usadas or t.veces.get("arma_sig", 0) >= 2),
 		 (es("Elige con Tabulador la diana de 15 metros y lanza una granada con la G: va hacia ella y estalla a los cuatro o cinco segundos. El tutorial «Tus armas y las granadas» lo explica a fondo."), es("Elige con {blanco_sig} la diana de 15 metros y lanza una granada con {granada}: va hacia ella y estalla a los cuatro o cinco segundos. El tutorial «Tus armas y las granadas» lo explica a fondo."), lambda j, t: t.cuenta.get("granada_mia", 0) >= 1),
 		 (es("Derriba tres dianas más. Tumbado o agachado apuntas mejor."), es("Derriba tres dianas más con {blanco_sig} y {gatillo_disparo}. Tumbado o agachado apuntas mejor."), lambda j, t: t.cuenta.get("diana", 0) >= 4),
@@ -145,7 +145,8 @@ TUTORIALES = [
 		  lambda j, t: t.cuenta.get("granada_tumbado", 0) >= 1),
 		 (es("Último consejo: contra un nido de ametralladora, el parapeto para la metralla y la granada solo hace daño de verdad si cae dentro. Acércate por un lado, donde no te apunta, elígelo y lánzala desde cerca. Sin blanco elegido, la granada cae delante de ti, más cerca cuanto más bajas la mira. Para terminar, recarga con la R."),
 		  es("Último consejo: contra un nido de ametralladora, el parapeto para la metralla y la granada solo hace daño de verdad si cae dentro. Acércate por un lado, donde no te apunta, elígelo y lánzala desde cerca. Sin blanco elegido, la granada cae delante de ti, más cerca cuanto más bajas la mira. Para terminar, recarga con {recargar}."),
-		  lambda j, t: t.cuenta.get("recarga_mia", 0) >= 1),
+		  # 1.4.11 (foro, jere25): con el cargador lleno o la granada en la mano, la R no recarga y el paso no acababa nunca.
+		  lambda j, t: t.cuenta.get("recarga_mia", 0) >= 1 or t.veces_paso.get("recargar", 0) >= 1),
 	 ]},
 	{"id": "clases", "grupo": "pie", "nombre": es("Clases, equipo y escuadra"), "mapa": "campo_instruccion", "modo": "entrenamiento",
 	 "descripcion": es("El estado, el equipo de clase, la radio, las órdenes y recoger el equipo de otro."),
@@ -295,6 +296,7 @@ class Tutorial:
 		self.i = 0
 		self.usadas: set[str] = set()
 		self.veces: dict = {}
+		self.veces_paso: dict = {}         # las teclas pulsadas en el paso actual
 		self.base: dict = {}               # la cuenta al empezar el paso actual (para «desde este paso»)
 		self.j = None
 		self._a_bordo = False
@@ -317,6 +319,7 @@ class Tutorial:
 	def anotar(self, aid: str) -> None:
 		self.usadas.add(aid)
 		self.veces[aid] = self.veces.get(aid, 0) + 1
+		self.veces_paso[aid] = self.veces_paso.get(aid, 0) + 1
 
 	def texto_paso(self, i: int) -> str:
 		"""La instrucción del paso, con los botones del mando si es lo que se está usando."""
@@ -495,6 +498,7 @@ class Tutorial:
 			self._pendiente = None
 			self.i += 1
 			self.base = dict(self.cuenta)
+			self.veces_paso = {}
 			self.tiempo_paso = 0.0
 			self.inicio = None
 			self.rumbo0 = None

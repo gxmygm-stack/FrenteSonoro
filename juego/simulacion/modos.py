@@ -328,6 +328,43 @@ class Mision(Modo):
 			g.orden = {"tipo": "defender", "dato": "", "de": g.id, "pos": pos, "t": 0, "permanente": True}
 
 
+	def _pilotos(self, sim) -> None:
+		"""1.4.11 (foro, Def-Leppard: «no encuentro enemigos ni a tiros» en «Los del 303»): en una intercepción, los bots de
+		cada bando van a los cazas y bombarderos que su bando tiene libres en la pista y despegan. Antes los bots solo cogían
+		un avión por casualidad (uno de cada tres, si al salir le quedaba cerca) y en la batalla de Inglaterra se iban todos
+		a pie hacia las banderas: no despegaba ni un avión, de ningún bando. Los soldados de la escuadra de quien juega no
+		se tocan: siguen sus órdenes."""
+		if sim.t < getattr(self, "_t_pilotos", 0.0):
+			return
+		self._t_pilotos = sim.t + 4.0
+		ia = getattr(sim, "ia", None)
+		if ia is None or not hasattr(ia, "cerebros") or not hasattr(ia, "_fijar"):
+			return
+		from . import pistas
+		yendo = {c.tarea[1] for c in ia.cerebros.values() if c.tarea and c.tarea[0] == "vehiculo"}
+		for eq in ("A", "B"):
+			aviones = [v for v in sim.vehiculos.values() if v.equipo == eq and not v.destruido and v.categoria == "aire" and v.en_suelo
+					   and datos.tipo_base(v.tipo) in ("caza", "bombardero") and v.asientos and v.asientos[0].ocupante is None
+					   and v.id not in yendo and not pistas.cerrada_en(sim, v.pos)]
+			if not aviones:
+				continue
+			libres = [b for b in sim.soldados.values() if b.equipo == eq and b.es_bot and b.vivo and b.vehiculo is None
+					  and not getattr(b, "incapacitado", False) and not (eq == self.equipo and b.escuadra == 1)
+					  and (c := ia.cerebros.get(b.id)) is not None and not (c.tarea and c.tarea[0] in ("vehiculo", "curar", "reparar"))]
+			for v in aviones:
+				cerca = [b for b in libres if math.hypot(b.pos[0] - v.pos[0], b.pos[1] - v.pos[1]) < 1200]
+				if not cerca:
+					continue
+				b = min(cerca, key=lambda o: math.hypot(o.pos[0] - v.pos[0], o.pos[1] - v.pos[1]))
+				libres.remove(b)
+				if sim.t < 20 and hasattr(sim, "_subir"):
+					# Al empezar, los pilotos ya están en la cabina (los mecánicos tenían los aviones calientes): despegan sin
+					# tener que cruzar el aeródromo a pie.
+					b.pos = list(v.pos)
+					sim._subir(b, v, 0)
+				else:
+					ia._fijar(ia.cerebros[b.id], ("vehiculo", v.id), (v.pos[0], v.pos[1]))
+
 	def objetivo_actual(self) -> dict | None:
 		return self.objetivos[self.actual] if self.actual < len(self.objetivos) else None
 
@@ -463,6 +500,8 @@ class Mision(Modo):
 		self._vigilar_alarma(sim, dt)
 		if sim.terminada:
 			return
+		if self.ficha.get("plantilla") == "intercepcion" or self.ficha.get("pilotos"):
+			self._pilotos(sim)
 		o = self.objetivo_actual()
 		if o is None:
 			return

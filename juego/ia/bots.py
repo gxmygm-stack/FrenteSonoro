@@ -1889,7 +1889,10 @@ class Comandante:
 			if v.velocidad > float(d.get("despegue", 42)) + 4:
 				e.cabeceo = 0.8
 			return e
-		e.adelante = 1.0 if v.velocidad < float(d.get("velocidad_max", 120)) * 0.85 else 0.0
+		# Velocidad de crucero (0,6 de la máxima, 0,85 al atacar): a toda velocidad el círculo de giro de un caza pasa del
+		# kilómetro y no cabe en el mapa.
+		crucero = 0.85 if (objetivo_pos is not None and sim.t - c.t_visto < 3) else 0.6
+		e.adelante = 1.0 if v.velocidad < float(d.get("velocidad_max", 120)) * crucero else 0.0
 		destino = c.destino or (m.tamano / 2, m.tamano / 2)
 		ataque = False
 		if objetivo_pos is not None and sim.t - c.t_visto < 3:
@@ -1908,6 +1911,11 @@ class Comandante:
 		if agl < 45:
 			quiero_cab = max(quiero_cab, 18.0)
 		quiero_r = geo.rumbo_hacia(v.pos[0], v.pos[1], destino[0], destino[1])
+		# 1.4.11 (foro, Def-Leppard, «Los del 303»): si dentro de unos segundos se saldría del mapa, vira hacia el centro.
+		# Antes pasaba de largo el destino y se iba a dos o tres kilómetros fuera, y quien lo buscaba no lo encontraba.
+		va = geo.direccion(v.rumbo)
+		if not m.dentro_mapa(v.pos[0] + va[0] * max(350.0, v.velocidad * 8), v.pos[1] + va[1] * max(350.0, v.velocidad * 8), 60) and not ataque:
+			quiero_r = geo.rumbo_hacia(v.pos[0], v.pos[1], m.tamano / 2, m.tamano / 2)
 		rel = geo.dif_angulo(v.rumbo, quiero_r)
 		alabeo_q = geo.limitar(rel * 1.4, -55, 55) if agl > 30 else geo.limitar(rel, -20, 20)
 		e.giro = geo.limitar((alabeo_q - v.alabeo) / 25.0, -1, 1)
