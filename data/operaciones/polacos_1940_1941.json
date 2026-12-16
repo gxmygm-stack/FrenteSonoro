@@ -1,13 +1,27 @@
 {
  "id": "polacos_1940_1941",
  "orden": 18,
- "nombre": "Del cielo de Londres al desierto",
+ "nombre": "De Narvik al desierto",
  "guerra": "segunda_guerra",
- "descripcion": "1940 y 1941: el escuadrón 303 en la batalla de Inglaterra y la Brigada de los Cárpatos en Gazala.",
- "narracion": "Polonia ha caído, pero sus soldados siguen luchando: primero en el cielo de Inglaterra, después en el desierto de Libia.",
+ "descripcion": "1940 y 1941: la Brigada de Podhale en Narvik, la brigada de Maczek en Montbard, el escuadrón 303 en la batalla de Inglaterra y la Brigada de los Cárpatos en Gazala.",
+ "narracion": "Polonia ha caído, pero sus soldados siguen luchando: en los fiordos de Noruega, en una Francia que se derrumba, en el cielo de Inglaterra y en el desierto de Libia.",
  "tickets": 150,
  "batallones": 3,
  "fases": [
+  {
+   "mapa": "h_narvik",
+   "nombre": "Narvik",
+   "narracion": "Mayo de 1940. La Brigada de Podhale desembarca en Ankenes con el sol de medianoche.",
+   "hora": "dia",
+   "clima": "niebla"
+  },
+  {
+   "mapa": "h_montbard",
+   "nombre": "Montbard",
+   "narracion": "Junio de 1940. Francia se hunde, y los R35 de Maczek cruzan el canal de Borgoña de noche.",
+   "hora": "noche",
+   "clima": "despejado"
+  },
   {
    "mapa": "h_inglaterra_1940",
    "nombre": "El cielo de Inglaterra",
@@ -28,7 +42,7 @@
  "refuerzos": {
   "A": {
    "tipo": "artilleria_pesada",
-   "nombre": "Los cañones de veinticinco libras"
+   "nombre": "La artillería aliada"
   },
   "B": {
    "tipo": "bombarderos",

@@ -12,7 +12,7 @@ CÓMO EMPEZAR
 3. El juego habla por tu lector de pantalla o, si no hay ninguno, por la voz de Windows.
 4. La primera vez, el juego te pregunta cómo quieres jugar: elige el perfil de jugador que más se parezca a ti (primera vez, ciego con experiencia, baja visión, una mano y otros). Se cambia cuando quieras en Opciones, Perfil de jugador.
 5. Empieza por Aprender y ayuda, Laboratorio de sonido 3D, y después por Jugar, Entrenamiento y tutoriales.
-6. Cuando te muevas con soltura, prueba Jugar, Batallas históricas (84 batallas reales) o Jugar, Campañas: historias narradas de la Segunda Guerra Mundial y de Vietnam, desde los dos bandos.
+6. Cuando te muevas con soltura, prueba Jugar, Batallas históricas (89 batallas reales) o Jugar, Campañas: historias narradas de la Segunda Guerra Mundial y de Vietnam, desde los dos bandos.
 
 No hace falta instalar nada. Todo lo tuyo (opciones, perfil, teclas, mapas y misiones que crees, registros) se guarda en la carpeta data. Para llevártelo a otro ordenador, copia la carpeta entera.
 

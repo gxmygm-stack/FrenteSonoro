@@ -7716,5 +7716,121 @@
   "nacion": "alemania",
   "desde": "1942-06-01",
   "_info": "1.4.11: el papel «antiaereo_ligero» de Alemania (foro, Def-Leppard)."
+ },
+ "renault_r35": {
+  "inclinacion_frontal": 20,
+  "blindaje_zonas": {
+   "frontal": 32,
+   "lateral": 32,
+   "trasero": 30,
+   "techo": 12
+  },
+  "masa": 10600,
+  "nombre": "Carro ligero Renault R35",
+  "categoria": "tierra",
+  "locomocion": "oruga",
+  "vida": 620,
+  "blindaje": 1,
+  "velocidad_max": 5.5,
+  "marcha_atras": 5,
+  "aceleracion": 1.8,
+  "giro": 34,
+  "radio": 3.0,
+  "alto": 2.1,
+  "reaparicion": 60,
+  "motor": "motor_tanque_diesel",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "comandante y artillero",
+    "armas": [
+     "canon_37",
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "cargador",
+    "armas": [],
+    "protegido": true
+   }
+  ],
+  "descripcion": "El carro de infantería francés: blindaje grueso para su tamaño, un cañón corto de 37 milímetros y apenas veinte kilómetros por hora. Con él combatió la 10.ª Brigada de Caballería Blindada de Maczek en junio de 1940; en Montbard perdió tres.",
+  "base": "tanque",
+  "modelo": "tanque",
+  "nacion": "polonia_francia",
+  "_info": "1.4.11: el carro de polonia_francia."
+ },
+ "orp_grom": {
+  "nombre": "Destructor ORP Grom",
+  "categoria": "agua",
+  "locomocion": "agua_profunda",
+  "vida": 2200,
+  "blindaje": 2,
+  "velocidad_max": 11,
+  "marcha_atras": 3,
+  "aceleracion": 1.2,
+  "giro": 12,
+  "radio": 12,
+  "alto": 10,
+  "reaparicion": 120,
+  "motor": "motor_buque",
+  "calado": 4,
+  "asientos": [
+   {
+    "nombre": "capitán",
+    "armas": [
+     "canon_naval"
+    ],
+    "torreta": true,
+    "protegido": true
+   },
+   {
+    "nombre": "antiaéreo",
+    "armas": [
+     "canon_antiaereo"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Gemelo del Błyskawica, uno de los destructores más armados de su tiempo. Bombardeaba la costa del Rombaksfjord, en Narvik, cuando lo hundieron dos bombas de un He 111 el 4 de mayo de 1940: murieron 59 marineros.",
+  "base": "destructor",
+  "modelo": "destructor",
+  "nacion": "polonia_francia",
+  "_info": "1.4.11: el destructor de polonia_francia (Narvik)."
+ },
+ "nido_hotchkiss": {
+  "nombre": "Nido de ametralladora Hotchkiss",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 250,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.2,
+  "alto": 1.4,
+  "reaparicion": 40,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "hotchkiss_m1914"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Una Hotchkiss modelo 1914 sobre su trípode, tras sacos terreros o en una trinchera.",
+  "base": "ametralladora_fija",
+  "modelo": "ametralladora_fija",
+  "nacion": "polonia_francia",
+  "_info": "1.4.11: la ametralladora fija de polonia_francia."
  }
 }

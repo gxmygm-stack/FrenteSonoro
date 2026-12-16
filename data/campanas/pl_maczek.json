@@ -10,9 +10,9 @@
   "zh": "马楚加"
  },
  "descripcion": {
-  "es": "Agosto a octubre de 1944. La 1.ª División Acorazada polaca del general Maczek, de los trigales de Normandía a la cota 262 y a Breda, y en el mismo otoño los paracaidistas de Sosabowski a orillas del Rin. Cinco misiones con los tanquistas de la hombrera negra y la brigada que saltó demasiado tarde.",
-  "en": "August to October 1944. General Maczek's Polish 1st Armoured Division, from the wheatfields of Normandy to Hill 262 and Breda, and in the same autumn Sosabowski's paratroopers on the banks of the Rhine. Five missions with the black-epauletted tank crews and the brigade that jumped too late.",
-  "zh": "1944年8月至10月。马切克将军的波兰第1装甲师，从诺曼底的麦田打到262高地和布雷达；同一个秋天，索萨博夫斯基的伞兵来到莱茵河畔。五个任务，跟随佩戴黑色肩章的坦克兵，还有那支跳伞太迟的旅。"
+  "es": "De junio de 1940 a octubre de 1944. La brigada de Maczek en Montbard, mientras cae Francia, y cuatro años después la 1.ª División Acorazada polaca, de los trigales de Normandía a la cota 262 y a Breda, y en el mismo otoño los paracaidistas de Sosabowski a orillas del Rin. Seis misiones con los tanquistas de la hombrera negra y la brigada que saltó demasiado tarde.",
+  "en": "June 1940 to October 1944. Maczek's brigade at Montbard while France falls, and four years later the Polish 1st Armoured Division, from the wheatfields of Normandy to Hill 262 and Breda, and in the same autumn Sosabowski's paratroopers on the banks of the Rhine. Six missions with the black-epauletted tank crews and the brigade that jumped too late.",
+  "zh": "1940年6月至1944年10月。法国沦陷之际，马切克的旅在蒙巴尔作战；四年后，波兰第1装甲师从诺曼底的麦田打到262高地和布雷达；同一个秋天，索萨博夫斯基的伞兵来到莱茵河畔。六个任务，跟随佩戴黑色肩章的坦克兵，还有那支跳伞太迟的旅。"
  },
  "personajes": [
   {
@@ -41,6 +41,15 @@
     "en": "A paratrooper of General Sosabowski's 1st Independent Brigade. He has spent years training in Scotland to jump into Poland. He will jump into Holland.",
     "zh": "索萨博夫斯基将军麾下第1独立伞兵旅的伞兵。他在苏格兰训练了好几年，准备空降波兰。可他将跳在荷兰。"
    }
+  },
+  {
+   "id": "mazur",
+   "nombre": "Cabo Tadeusz Mazur",
+   "descripcion": {
+    "es": "El motorista de la Brigada Negra en Wysoka. Cruzó a Hungría con la brigada y llegó a Francia, donde Maczek la rehízo con carros Renault. En junio de 1940 va de cargador en un R35.",
+    "en": "The Black Brigade's motorcyclist at Wysoka. He crossed into Hungary with the brigade and reached France, where Maczek rebuilt it with Renault tanks. In June 1940 he is the loader of an R35.",
+    "zh": "维索卡战斗中“黑旅”的那名摩托兵。他随旅越境进入匈牙利，又辗转到达法国，马切克在那里用雷诺坦克重建了这个旅。1940年6月，他是一辆R35坦克的装填手。"
+   }
   }
  ],
  "prologo": {
@@ -57,6 +66,127 @@
   {
    "formato": 1,
    "id": "pl_maczek_1",
+   "nombre": {
+    "es": "Montbard",
+    "en": "Montbard",
+    "zh": "蒙巴尔"
+   },
+   "plantilla": "asalto",
+   "mapa": "h_montbard",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_montbard",
+    "orden": 185,
+    "nombre": "Montbard",
+    "descripcion": "La noche del 16 de junio de 1940. La 10.ª Brigada de Caballería Blindada de Maczek, con sus Renault R35, ataca Montbard por el canal de Borgoña para cubrir la retirada francesa; los alemanes vuelan el puente.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "",
+    "tamano": 1200,
+    "semilla": 7743,
+    "relieve": 0.4,
+    "num_banderas": 5,
+    "num_pueblos": 2,
+    "vegetacion": 0.4,
+    "aviacion": false,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Savoisy",
+     "Fontaines-les-Sèches",
+     "La entrada de Montbard",
+     "El puente del canal de Borgoña",
+     "El centro de Montbard"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Polonia",
+      "nacion": "polonia_francia"
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania_1939",
+      "vehiculos": {
+       "tanque": "",
+       "tanque_pesado": "",
+       "blindado": ""
+      }
+     }
+    },
+    "nombres_pueblos": [
+     "Montbard",
+     "Savoisy"
+    ],
+    "aniversario": "1940-06-16",
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "El puente del canal de Borgoña",
+      "nombre": "El puente volado",
+      "texto": "Los alemanes volaron este puente sobre el canal de Borgoña la noche del 16 de junio de 1940, mientras los polacos de Maczek tomaban el pueblo. En 2026 Montbard dio a una de sus calles el nombre del general."
+     }
+    ]
+   },
+   "equipo_jugador": "A",
+   "dificultad": "facil",
+   "bots": {
+    "A": 10,
+    "B": 8
+   },
+   "tickets": {
+    "A": 210,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "capturar",
+     "bandera": 1
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 2
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 3
+    },
+    {
+     "tipo": "defender",
+     "bandera": 3,
+     "segundos": 90
+    }
+   ],
+   "semilla": 44006,
+   "briefing": {
+    "es": "Montbard, noche del 16 de junio de 1940. Francia se derrumba. La 10.ª Brigada de Caballería Blindada de Maczek, rehecha en Francia con carros Renault R35, ataca Montbard a través del canal de Borgoña para cubrir la retirada francesa. Toma el pueblo antes de que los alemanes vuelen el puente.",
+    "en": "Montbard, night of 16 June 1940. France is collapsing. Maczek's 10th Armoured Cavalry Brigade, rebuilt in France with Renault R35 tanks, attacks Montbard across the Burgundy canal to cover the French retreat. Take the town before the Germans blow the bridge.",
+    "zh": "蒙巴尔，1940年6月16日夜。法国正在崩溃。马切克的第10装甲骑兵旅在法国用雷诺R35坦克重建，越过勃艮第运河进攻蒙巴尔，掩护法军撤退。在德国人炸掉桥梁之前拿下这座小城。"
+   },
+   "hora": "noche",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 1",
+    "en": "Chapter 1",
+    "zh": "第一章"
+   },
+   "narracion_inicio": {
+    "es": "Cuatro años antes de Normandía. Dieciséis de junio de mil novecientos cuarenta, de noche. Tadeusz Mazur ha cruzado medio continente para llegar aquí: por los montes a Hungría, en tren y en barco hasta Francia, con la chaqueta negra doblada en el macuto. Ahora va de cargador en un Renault R35, un carro pequeño y lento que huele a gasolina caliente.\nFrancia se hunde. Por las carreteras bajan coches cargados de colchones, carros de caballos y soldados franceses sin fusil. La brigada de Maczek va en sentido contrario.\nLa orden es sencilla: cruzar el canal de Borgoña, tomar Montbard y aguantar hasta que llegue la división francesa. Nadie sabe si llegará.\nEl conductor arranca. Delante, entre los plátanos de la carretera, se oyen las primeras ráfagas alemanas, y el agua negra del canal brilla bajo las bengalas.",
+    "en": "Four years before Normandy. The sixteenth of June, nineteen forty, at night. Tadeusz Mazur has crossed half a continent to get here: over the mountains to Hungary, by train and ship to France, with the black jacket folded in his kitbag. Now he is the loader in a Renault R35, a small, slow tank that smells of hot petrol.\nFrance is falling apart. Down the roads come cars loaded with mattresses, horse carts and French soldiers without rifles. Maczek's brigade drives the other way.\nThe order is simple: cross the Burgundy canal, take Montbard and hold until the French division arrives. Nobody knows if it will.\nThe driver starts off. Ahead, among the plane trees along the road, the first German bursts are heard, and the black water of the canal shines under the flares.",
+    "zh": "诺曼底战役的四年前。1940年6月16日，夜。塔德乌什·马祖尔穿越了半个大陆才来到这里：翻山进入匈牙利，再乘火车和轮船到达法国，黑色夹克叠好塞在背包里。现在他是一辆雷诺R35的装填手，这种坦克又小又慢，满是热汽油的味道。\n法国正在崩溃。公路上挤满了驮着床垫的汽车、马车和丢了步枪的法国士兵。马切克的旅却逆着人流前进。\n命令很简单：越过勃艮第运河，拿下蒙巴尔，坚守到法国师赶到。没人知道他们会不会来。\n驾驶员开动坦克。前方，公路两旁的梧桐树之间传来德军的第一阵连射，照明弹下，运河的黑水闪着光。"
+   },
+   "narracion_fin": {
+    "es": "Al amanecer, Montbard es polaco. Hay sesenta alemanes muertos o prisioneros, y tres R35 de la brigada arden junto al canal. Los alemanes han volado el puente, y no llega nadie: ni la división francesa ni las órdenes.\nDos días después, cercados y sin gasolina, el general Maczek manda inutilizar los carros y escapar a pie, en grupos pequeños. Tadeusz quita el cierre del cañón, lo tira al río y echa a andar hacia el sur. «Volveremos», dice alguien en la oscuridad. Cuatro años después, en Normandía, volverán.",
+    "en": "At dawn Montbard is Polish. Sixty Germans are dead or taken prisoner, and three of the brigade's R35s are burning by the canal. The Germans have blown the bridge, and nobody comes: neither the French division nor any orders.\nTwo days later, surrounded and out of petrol, General Maczek orders the tanks disabled and the men to escape on foot, in small groups. Tadeusz takes the breech block out of the gun, throws it into the river and starts walking south. “We will be back,” someone says in the dark. Four years later, in Normandy, they will be.",
+    "zh": "天亮时，蒙巴尔已在波兰人手中。六十名德军非死即俘，旅里的三辆R35在运河边燃烧。德国人炸掉了桥，没有人来：法国师没来，命令也没来。\n两天后，在被包围、汽油耗尽的情况下，马切克将军下令破坏坦克，全员分成小组徒步突围。塔德乌什拆下火炮的炮闩，扔进河里，朝南走去。黑暗中有人说：“我们会回来的。”四年后，在诺曼底，他们回来了。"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "pl_maczek_2",
    "nombre": {
     "es": "Los trigales de Cramesnil",
     "en": "The Wheatfields of Cramesnil",
@@ -155,9 +285,9 @@
    "hora": "dia",
    "clima": "despejado",
    "capitulo": {
-    "es": "Capítulo 1",
-    "en": "Chapter 1",
-    "zh": "第一章"
+    "es": "Capítulo 2",
+    "en": "Chapter 2",
+    "zh": "第二章"
    },
    "narracion_inicio": {
     "es": "Ocho de agosto, mediodía. El trigo está maduro, alto hasta la cintura. Huele a paja caliente y a gasóleo. Witold Sikora va de pie en la torreta de su Sherman, con los auriculares puestos, y escucha cómo los motores de su regimiento llenan el aire.\nPoco antes han pasado los bombarderos pesados estadounidenses, cientos, con un zumbido que no se acababa nunca. Algunas bombas cayeron donde no debían, sobre tropas canadienses y polacas. Witold oyó las explosiones a su espalda y no quiso mirar.\nAhora les toca a ellos. El pasillo es estrecho: a izquierda y derecha, setos y bosquecillos. Delante, campo abierto hasta Saint-Aignan-de-Cramesnil.\nLa radio crepita. «Atención. Carros pesados en el bosque, a la derecha.»\nWitold baja a la torreta y cierra la escotilla. Dentro hace calor y huele a cordita. El cargador le pasa un proyectil perforante. El conductor espera la orden con las manos en las palancas.\nUn estampido seco. Un Sherman de la sección de al lado se detiene y empieza a humear.\n«Conductor, a la izquierda, a por el seto», dice Witold. «No por el trigo. Por el seto.»",
@@ -172,7 +302,7 @@
   },
   {
    "formato": 1,
-   "id": "pl_maczek_2",
+   "id": "pl_maczek_3",
    "nombre": {
     "es": "Enlace en Chambois",
     "en": "Link-up at Chambois",
@@ -288,9 +418,9 @@
     "zh": "尚布瓦，1944年8月19日。必须封闭法莱斯包围圈，两个德国集团军正试图从那里逃出去。跟随第10骑马猎兵团的侦察部队，登上尚布瓦教堂钟楼顶层控制全村，拿下村子并坚守，直到与从南面赶来的美军第90师会师。"
    },
    "capitulo": {
-    "es": "Capítulo 2",
-    "en": "Chapter 2",
-    "zh": "第二章"
+    "es": "Capítulo 3",
+    "en": "Chapter 3",
+    "zh": "第三章"
    },
    "narracion_inicio": {
     "es": "Diecinueve de agosto. Edward Jaworski conduce su Cromwell por caminos de tierra entre setos altísimos, tan estrechos que las ramas arañan la torreta como uñas. El motor ruge, y Edward canta por lo bajo una canción de su pueblo que nadie más de la tripulación conoce.\nEl Cromwell es rápido, y por eso el décimo de Cazadores a Caballo va siempre delante, buscando el camino para los demás.\nHoy el camino lleva a Chambois, en el fondo del valle del Dives. Por allí, por un pasillo de pocos kilómetros, intentan escapar decenas de miles de alemanes: columnas de camiones, de caballos, de carros, de hombres a pie. Si los polacos y los estadounidenses se dan la mano en Chambois, la bolsa se cierra.\nPor la radio llegan voces nerviosas. Otro grupo de carros polacos se ha perdido y ha aparecido donde no debía, frente al cuartel general de una división de las SS.\nAl salir de un bosque, Edward ve el pueblo abajo: tejados de pizarra, un campanario y humo. Mucho humo. Y un ruido como de río: el de un ejército entero que huye.",
@@ -305,7 +435,7 @@
   },
   {
    "formato": 1,
-   "id": "pl_maczek_3",
+   "id": "pl_maczek_4",
    "nombre": {
     "es": "La Maczuga",
     "en": "The Maczuga",
@@ -417,9 +547,9 @@
    "hora": "dia",
    "clima": "despejado",
    "capitulo": {
-    "es": "Capítulo 3",
-    "en": "Chapter 3",
-    "zh": "第三章"
+    "es": "Capítulo 4",
+    "en": "Chapter 4",
+    "zh": "第四章"
    },
    "narracion_inicio": {
     "es": "Veinte de agosto. Desde lo alto de la cota 262, Witold Sikora ve la carretera de Chambois a Vimoutiers. Los polacos ya la llaman el Campo de los Perros. Está cubierta de camiones volcados, cañones abandonados, caballos muertos y hombres que no se mueven.\nEstán rodeados. Por un lado, desde dentro de la bolsa, suben los restos de varias divisiones alemanas que quieren escapar. Por el otro, desde fuera, ataca una división de las SS para abrirles paso. Los polacos están en medio, en una colina con forma de maza.\nDesde las nueve de la mañana no han parado los ataques. Un solo cañón enemigo ha destruido, uno tras otro, cinco Sherman de un escuadrón. Los heridos se amontonan en el puesto de socorro. Hay prisioneros alemanes en el pabellón de caza que llaman el castillito, y nadie sabe qué hacer con ellos.\nY la munición se acaba. Witold cuenta los proyectiles de su carro. Once. A su ametralladora le quedan dos cintas.\nPor la radio llega la voz del jefe de su regimiento: «Disparad solo cuando estéis seguros. No hay más.»\nSe oyen motores al otro lado del bosque. Witold carga un proyectil y espera.",
@@ -434,7 +564,7 @@
   },
   {
    "formato": 1,
-   "id": "pl_maczek_4",
+   "id": "pl_maczek_5",
    "nombre": {
     "es": "Driel",
     "en": "Driel",
@@ -544,9 +674,9 @@
    "hora": "atardecer",
    "clima": "niebla",
    "capitulo": {
-    "es": "Capítulo 4",
-    "en": "Chapter 4",
-    "zh": "第四章"
+    "es": "Capítulo 5",
+    "en": "Chapter 5",
+    "zh": "第五章"
    },
    "narracion_inicio": {
     "es": "Veintiuno de septiembre, cinco de la tarde. Dentro del avión, Jerzy Olszewski no oye más que los motores y el viento que entra por la puerta abierta. Lleva días esperando en el aeródromo por culpa de la niebla. Lleva años esperando en Escocia.\nIban a saltar sobre Polonia. Ahora, abajo, está Holanda: pólderes verdes, huertos de manzanos, diques rectos como reglas y, al norte, la cinta gris del Rin.\nLa luz roja. La luz verde. Jerzy salta.\nEl tirón del paracaídas le corta la respiración. Entonces oye los disparos: cañones antiaéreos, ametralladoras desde el otro lado del río. Las balas trazadoras suben despacio, como chispas de una hoguera. Un avión pasa ardiendo por encima de él.\nAterriza en un huerto, rueda entre manzanas caídas y se suelta el arnés. Alrededor, cientos de paracaidistas polacos se buscan en la penumbra, llamándose por el nombre de su compañía.\nAl otro lado del río, en Oosterbeek, los británicos llevan días cercados. Sosabowski tenía que cruzar por un transbordador. Nadie sabe todavía si el transbordador sigue allí.",
@@ -561,7 +691,7 @@
   },
   {
    "formato": 1,
-   "id": "pl_maczek_5",
+   "id": "pl_maczek_6",
    "nombre": {
     "es": "Breda sin artillería",
     "en": "Breda Without Artillery",
@@ -656,9 +786,9 @@
     "zh": "布雷达，1944年10月29日。马切克将军决定不进行炮火准备就发起进攻，以免杀死居民、毁掉老城。德军射手埋伏在屋顶和钟楼上：凭枪声找到他们，消灭他们，夺取莫伦斯霍特。没有理由不要向房屋开火。"
    },
    "capitulo": {
-    "es": "Capítulo 5",
-    "en": "Chapter 5",
-    "zh": "第五章"
+    "es": "Capítulo 6",
+    "en": "Chapter 6",
+    "zh": "第六章"
    },
    "narracion_inicio": {
     "es": "Veintinueve de octubre. Una mañana gris de otoño. Witold Sikora camina delante de su Sherman, por una calle de casas de ladrillo con ventanas grandes y cortinas de encaje.\nLa orden ha sorprendido a todos. Esta vez no habrá bombardeo previo: ni artillería ni aviones. El general no quiere que Breda acabe convertida en escombros, como tantas ciudades de Normandía. Los polacos entrarán despacio, casa por casa.\nEso tiene un precio. Los alemanes que se han quedado disparan desde los tejados, los campanarios, las buhardillas. Un disparo seco, y un soldado polaco cae en mitad de la calle. Luego, silencio. ¿De dónde ha venido?\nWitold levanta la mano y la sección se detiene. Escucha. El eco rebota en las fachadas, pero el segundo disparo le da la dirección: arriba, a la izquierda, una ventana de un tercer piso.\nDetrás de una cortina de la casa de enfrente, una niña lo mira con los ojos muy abiertos. Witold se lleva un dedo a los labios. Ella asiente y desaparece.",

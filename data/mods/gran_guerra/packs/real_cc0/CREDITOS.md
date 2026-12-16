@@ -27,22 +27,22 @@ Todas proceden de Freesound (freesound.org) y su página indica la licencia Crea
 ## disparo_chauchat_gg.ogg
 
 - Clave: disparo_chauchat_gg (Disparo del Chauchat: lento y traqueteante, con el golpe metálico del cañón que retrocede entero.)
-- Original: R12-04-Browning Machine Gun.wav
-- Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/486042/
+- Original: Clean Machine Gun Burst
+- Autor: qubodup
+- Página: https://freesound.org/people/qubodup/sounds/482122/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 1,08, 0,74 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+15,15 dB, pico a -1,50 dBFS).
-- Nota: No hay grabación CC0 del Chauchat; se usa el fusil automático Browning (BAR), el otro fusil ametrallador de 1918, de una colección antigua de efectos de sonido (el último disparo de dos ráfagas).
+- Cambios: el último disparo de la ráfaga, desde el segundo 1,31, con su cola (0,31 segundos); pasado a mono y a 44,1 kHz; un 8 % más lento y más grave; fundido de salida de 0,10 segundos; pico a -1,50 dBFS.
+- Nota: 1.4.11: no hay grabación CC0 del Chauchat; se usa una ametralladora de un vídeo del ejército de Estados Unidos (dominio público), reproducida un 8 % más lenta y más grave para acercarla al 8 mm Lebel. La toma anterior, de una colección antigua de efectos, llevaba una voz.
 
 ## disparo_chauchat_gg__2.ogg
 
 - Clave: disparo_chauchat_gg (Disparo del Chauchat: lento y traqueteante, con el golpe metálico del cañón que retrocede entero.)
-- Original: R12-04-Browning Machine Gun.wav
-- Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/486042/
+- Original: Machine Gun Burst
+- Autor: qubodup
+- Página: https://freesound.org/people/qubodup/sounds/482121/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 8,05, 0,80 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+15,54 dB, pico a -1,50 dBFS).
-- Nota: No hay grabación CC0 del Chauchat; se usa el fusil automático Browning (BAR), el otro fusil ametrallador de 1918, de una colección antigua de efectos de sonido (el último disparo de dos ráfagas).
+- Cambios: el último disparo de la ráfaga, desde el segundo 1,25 (0,14 segundos); pasado a mono y a 44,1 kHz; un 8 % más lento y más grave; fundido de salida de 0,05 segundos; pico a -1,50 dBFS.
+- Nota: 1.4.11: no hay grabación CC0 del Chauchat; se usa una ametralladora de un vídeo del ejército de Estados Unidos (dominio público), reproducida un 8 % más lenta y más grave para acercarla al 8 mm Lebel. La toma anterior, de una colección antigua de efectos, llevaba una voz.
 
 ## disparo_mg08_gg.ogg
 

@@ -1,0 +1,51 @@
+{
+ "id": "frentes_olvidados",
+ "orden": 30,
+ "nombre": "Los frentes olvidados",
+ "guerra": "segunda_guerra",
+ "descripcion": "Tres batallas polacas que casi nadie cuenta: la Brigada Negra en Wysoka en 1939, los granaderos del general Duch en Lagarde en 1940 y el 1.er Ejército en la Muralla de Pomerania en 1945.",
+ "narracion": "Del primer septiembre al último invierno de la guerra, los polacos combaten en frentes que la historia ha olvidado.",
+ "tickets": 150,
+ "batallones": 3,
+ "fases": [
+  {
+   "mapa": "h_wysoka",
+   "nombre": "Wysoka",
+   "narracion": "Septiembre de 1939. La niebla del Pożoga y los carros de la 2.ª División Panzer.",
+   "hora": "dia",
+   "clima": "niebla",
+   "invertir": true
+  },
+  {
+   "mapa": "h_lagarde",
+   "nombre": "Lagarde",
+   "narracion": "Junio de 1940. Los granaderos defienden el canal del Marne al Rin.",
+   "hora": "noche",
+   "clima": "despejado",
+   "invertir": true
+  },
+  {
+   "mapa": "h_miroslawiec",
+   "nombre": "La Muralla de Pomerania",
+   "narracion": "Febrero de 1945. Los carros polacos rompen la Muralla de Pomerania entre los lagos helados.",
+   "hora": "atardecer",
+   "clima": "despejado"
+  }
+ ],
+ "refuerzos": {
+  "A": {
+   "tipo": "artilleria_pesada",
+   "nombre": "La artillería polaca"
+  },
+  "B": {
+   "tipo": "bombarderos",
+   "nombre": "Los bombarderos alemanes"
+  }
+ },
+ "final_A": "Los polacos aguantan y avanzan.",
+ "final_B": "Los alemanes mantienen la línea.",
+ "bandos": {
+  "A": "Polonia",
+  "B": "Alemania"
+ }
+}

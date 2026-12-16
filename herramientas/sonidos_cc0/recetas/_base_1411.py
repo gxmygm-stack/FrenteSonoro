@@ -11,3 +11,11 @@ NOTE["motor_helicoptero_tandem"] = ("No hay en CC0 grabaciones del CH-46. Es un 
 a("motor_moto", 463842, 3.0, 8.0, loop=1.2, hp=40)
 NOTE["motor_moto"] = ("No hay en CC0 grabaciones de una BMW R75 de 1941. Es una BMW R 1200 GS: el mismo tipo de motor, un bóxer de dos "
                       "cilindros opuestos de BMW, que es lo que da a la R75 su traqueteo característico. Tramo estable, cerrado en bucle.")
+
+# La Browning M1919 (foro: tyrion-lannister, Jonathan_Morgenstern y miguelo). Las tomas de antes (craigsmith, colección
+# «R12») llevaban una voz que decía «eh».
+a("disparo_browning", 854641, 0.0, 0.79)
+a("disparo_browning__2", 834247, 1.04, 0.34)
+NOTE["disparo_browning"] = ("No hay grabación CC0 de la Browning M1919. La primera es una M240 del ejército de Estados Unidos (dominio "
+                            "público) y la segunda, una ametralladora ligera grabada en un campo de tiro: ametralladoras de cinta del 7,62, "
+                            "las más parecidas que hay con licencia libre.")

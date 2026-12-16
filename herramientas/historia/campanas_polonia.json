@@ -10,8 +10,9 @@
     "en": "September"
    },
    "descripcion": {
-    "es": "Septiembre de 1939. Cinco soldados polacos en la primera campaña de la guerra: un cabo en Westerplatte, un ulano en Mokra, un guardia de fronteras en los búnkeres de Wizna, un tranviario en las barricadas de Varsovia y un alférez de caballería en el Bzura. No pueden ganar. Su misión es aguantar.",
-    "en": "September 1939. Five Polish soldiers in the first campaign of the war: a corporal at Westerplatte, an uhlan at Mokra, a border guard in the Wizna bunkers, a tram driver on the Warsaw barricades and a cavalry second lieutenant on the Bzura. They cannot win. Their mission is to hold out."
+    "es": "Septiembre de 1939. Seis soldados polacos en la primera campaña de la guerra: un cabo en Westerplatte, un ulano en Mokra, un motorista de la Brigada Negra en Wysoka, un guardia de fronteras en los búnkeres de Wizna, un tranviario en las barricadas de Varsovia y un alférez de caballería en el Bzura. No pueden ganar. Su misión es aguantar.",
+    "en": "September 1939. Six Polish soldiers in the first campaign of the war: a corporal at Westerplatte, an uhlan at Mokra, a Black Brigade motorcyclist at Wysoka, a border guard in the Wizna bunkers, a tram driver on the Warsaw barricades and a cavalry second lieutenant on the Bzura. They cannot win. Their mission is to hold out.",
+    "zh": "1939年9月。六名波兰士兵，经历这场战争的第一场战役：韦斯特普拉特的一名下士，莫克拉的一名枪骑兵，维索卡“黑旅”的一名摩托兵，维兹纳地堡里的一名边防战士，华沙街垒上的一名电车司机，还有布祖拉河畔的一名骑兵少尉。他们赢不了。他们的任务是坚守。"
    },
    "personajes": [
     {
@@ -53,6 +54,15 @@
       "es": "Alférez del 17.º Regimiento de Ulanos de Wielkopolska, recién salido de la escuela de caballería. Escribe a su madre cartas que no llega a enviar.",
       "en": "A second lieutenant of the 17th Greater Poland Uhlan Regiment, fresh out of cavalry school. He writes letters to his mother that he never manages to send."
      }
+    },
+    {
+     "id": "mazur",
+     "nombre": "Cabo Tadeusz Mazur",
+     "descripcion": {
+      "es": "Motorista del 10.º Regimiento de Cazadores Montados, en la 10.ª Brigada de Caballería de Maczek, la «Brigada Negra». Hijo de un mecánico de Cracovia, lleva la chaqueta de cuero negro de los motoristas y arregla cualquier motor de oído.",
+      "en": "A motorcyclist of the 10th Mounted Rifles Regiment, in Maczek's 10th Cavalry Brigade, the «Black Brigade». The son of a Kraków mechanic, he wears the motorcyclists' black leather jacket and can fix any engine by ear.",
+      "zh": "马切克第10骑兵旅（“黑旅”）第10骑乘步枪团的摩托兵。克拉科夫一名机修工的儿子，穿着摩托兵的黑色皮夹克，凭耳朵就能修好任何发动机。"
+     }
     }
    ],
    "prologo": {
@@ -79,7 +89,8 @@
      },
      "capitulo": {
       "es": "Capítulo 1",
-      "en": "Chapter 1"
+      "en": "Chapter 1",
+      "zh": "第一章"
      },
      "briefing": {
       "es": "Westerplatte, 1 de septiembre de 1939. Unos doscientos soldados polacos defienden el depósito militar de la península contra la infantería de marina alemana, la policía de Danzig y los cañones del acorazado Schleswig-Holstein. Aguanta en tus posiciones y abate a los asaltantes que entran por el muro y por el bosque. Os pidieron doce horas: cada minuto cuenta.",
@@ -109,7 +120,8 @@
      },
      "capitulo": {
       "es": "Capítulo 2",
-      "en": "Chapter 2"
+      "en": "Chapter 2",
+      "zh": "第二章"
      },
      "briefing": {
       "es": "Mokra, 1 de septiembre de 1939. La Brigada de Caballería de Volinia combate pie a tierra contra la 4.ª División Panzer. Con los cañones antitanque y los fusiles Ur, destruye los carros alemanes que cruzan los campos y recupera el pueblo de Mokra. El tren blindado Śmiały te apoya desde la vía.",
@@ -122,6 +134,41 @@
      "narracion_fin": {
       "es": "Al caer la tarde, los carros alemanes vuelven a sus posiciones de partida. En los campos quedan cascos de acero humeando y caballos muertos que Antoni no quiere mirar. La brigada ha ganado su primer día.\nPor la noche llega la orden de retirarse hacia el este: Kłobuck ha caído y el frente se mueve más deprisa que los caballos. Antoni monta en su yegua con el fusil antitanque cruzado a la espalda. Le zumban los oídos. Ha disparado muchas veces. No sabe a cuántos ha acertado.",
       "en": "As evening falls the German tanks pull back to their start lines. In the fields lie smoking steel hulls and dead horses Antoni does not want to look at. The brigade has won its first day.\nAt night the order comes to withdraw eastwards: Kłobuck has fallen and the front is moving faster than the horses. Antoni mounts his mare with the anti-tank rifle slung across his back. His ears are ringing. He has fired many times. He does not know how many he hit."
+     }
+    },
+    {
+     "mapa": "h_wysoka",
+     "equipo": "B",
+     "plantilla": "cazacarros",
+     "dificultad": "facil",
+     "semilla": 41007,
+     "bots": 12,
+     "hora": "dia",
+     "clima": "niebla",
+     "nombre": {
+      "es": "La niebla de Wysoka",
+      "en": "The Fog of Wysoka",
+      "zh": "维索卡的雾"
+     },
+     "briefing": {
+      "es": "Wysoka, 2 de septiembre de 1939. La 10.ª Brigada de Caballería de Maczek, la «Brigada Negra», cierra a la 2.ª División Panzer el paso de los Beskides hacia Jordanów. Con los cañones antitanque Bofors y las tanquetas TKS, destruye los carros que salen de la niebla del arroyo Pożoga y aguanta en las colinas de Wysoka.",
+      "en": "Wysoka, 2 September 1939. Maczek's 10th Cavalry Brigade, the «Black Brigade», bars the 2nd Panzer Division's way through the Beskids towards Jordanów. With the Bofors anti-tank guns and the TKS tankettes, destroy the tanks coming out of the fog of the Pożoga stream and hold the hills of Wysoka.",
+      "zh": "维索卡，1939年9月2日。马切克的第10骑兵旅，即“黑旅”，在贝斯基德山区挡住德军第2装甲师通往约尔达努夫的道路。用博福斯反坦克炮和TKS超轻型坦克，摧毁从波若加溪的雾中冲出的坦克，守住维索卡的山丘。"
+     },
+     "narracion_inicio": {
+      "es": "Las cinco de la mañana. La niebla llena el valle del Pożoga como leche en un cuenco, y Tadeusz Mazur no ve ni la rueda delantera de su moto. Lleva la chaqueta de cuero negro de los motoristas de la brigada, todavía nueva, y huele a aceite y a hierba mojada.\nAyer el regimiento llegó desde Cracovia en camiones, en motos y en tanquetas. Los guardias de fronteras ya habían desmontado el puente del arroyo, y en la ladera de Wysoka los artilleros han enterrado los cañones antitanque entre los surcos, con las bocas apuntando a la niebla.\nAbajo, en Spytkowice, arranca un motor. Luego otro, y diez más. El ruido sube por el valle y no se ve nada: solo se oye cómo se acercan las cadenas.\nEl teniente pasa a su lado agachado. «Mazur, a la colina de Działek. Si nos rodean, será por el bosque.» Tadeusz arranca la moto. Detrás, el primer Bofors dispara, y la niebla se ilumina de naranja un instante.",
+      "en": "Five in the morning. The fog fills the Pożoga valley like milk in a bowl, and Tadeusz Mazur cannot even see the front wheel of his motorcycle. He wears the brigade motorcyclists' black leather jacket, still new, and it smells of oil and wet grass.\nYesterday the regiment came up from Kraków in lorries, on motorcycles and in tankettes. The border guards had already taken the bridge over the stream apart, and on the slope of Wysoka the gunners have dug the anti-tank guns in among the furrows, their muzzles pointing into the fog.\nDown in Spytkowice an engine starts. Then another, and ten more. The noise climbs the valley and nothing can be seen: you only hear the tracks coming closer.\nThe lieutenant goes past him, crouching. “Mazur, to Działek hill. If they get round us, it will be through the wood.” Tadeusz starts the motorcycle. Behind him the first Bofors fires, and for an instant the fog glows orange.",
+      "zh": "早上五点。浓雾像碗里的牛奶一样灌满了波若加河谷，塔德乌什·马祖尔连自己摩托车的前轮都看不见。他穿着旅里摩托兵的黑色皮夹克，还是新的，散发着机油和湿草的气味。\n昨天，团里乘卡车、摩托车和超轻型坦克从克拉科夫赶来。边防军已经拆掉了溪上的桥，在维索卡的山坡上，炮手们把反坦克炮埋进田垄之间，炮口对准浓雾。\n山下的斯皮特科维采，一台发动机响了。接着又一台，然后又是十台。轰鸣声顺着河谷爬上来，什么也看不见：只听得见履带越来越近。\n中尉弯着腰从他身边经过。“马祖尔，去吉亚韦克山。要是他们包抄我们，一定会从树林过来。”塔德乌什发动摩托车。身后，第一门博福斯开火了，浓雾刹那间被映成橙色。"
+     },
+     "narracion_fin": {
+      "es": "A media mañana la niebla se levanta y deja ver los esqueletos de los carros destrozados en la vaguada. Pero los alemanes han rodeado la colina por el bosque, y Wysoka cae. La brigada se repliega solo cuatro kilómetros, hasta el río Skawa, y allí vuelve a cerrar el paso.\nEsa tarde, en Jordanów, alguien oye a un prisionero alemán llamarlos «die Schwarze Brigade», la Brigada Negra, por las chaquetas de cuero. A Tadeusz le gusta el nombre. Todavía no sabe que tendrá que llevarlo muy lejos.",
+      "en": "By mid-morning the fog lifts and shows the skeletons of the wrecked tanks in the hollow. But the Germans have worked round the hill through the wood, and Wysoka falls. The brigade pulls back only four kilometres, to the Skawa river, and there it bars the way again.\nThat afternoon in Jordanów someone hears a German prisoner call them “die Schwarze Brigade”, the Black Brigade, because of the leather jackets. Tadeusz likes the name. He does not yet know how far he will have to carry it.",
+      "zh": "上午过半，雾散了，洼地里露出被打烂的坦克残骸。可德国人已经从树林绕过山丘，维索卡失守。全旅只后撤了四公里，退到斯卡瓦河边，在那里再次封住道路。\n那天下午，在约尔达努夫，有人听见一名德国俘虏把他们叫作“die Schwarze Brigade”，黑旅，因为他们穿着皮夹克。塔德乌什喜欢这个名字。他还不知道，自己将带着这个名字走得很远。"
+     },
+     "capitulo": {
+      "es": "Capítulo 3",
+      "en": "Chapter 3",
+      "zh": "第三章"
      }
     },
     {
@@ -138,8 +185,9 @@
       "en": "The Narew Bunkers"
      },
      "capitulo": {
-      "es": "Capítulo 3",
-      "en": "Chapter 3"
+      "es": "Capítulo 4",
+      "en": "Chapter 4",
+      "zh": "第四章"
      },
      "briefing": {
       "es": "Wizna, 9 de septiembre de 1939. Unos setecientos hombres del capitán Władysław Raginis defienden una línea de búnkeres a medio terminar contra el cuerpo blindado del general Guderian. Defiende el búnker de mando de Góra Strękowa, protege el depósito de munición y abate a los zapadores que se acercan a las troneras. No hay refuerzos: cada hora que aguantes retrasa a los blindados.",
@@ -168,8 +216,9 @@
       "en": "Overturned Trams"
      },
      "capitulo": {
-      "es": "Capítulo 4",
-      "en": "Chapter 4"
+      "es": "Capítulo 5",
+      "en": "Chapter 5",
+      "zh": "第五章"
      },
      "briefing": {
       "es": "Varsovia, 8 de septiembre de 1939. Los carros de la 4.ª División Panzer entran por Ochota creyendo que la capital no se defenderá. Llega a la barricada de la calle Grójecka, espera a que los carros entren en la calle, ábreles fuego por sorpresa y aguanta su reacción. Los vecinos luchan contigo.",
@@ -198,8 +247,9 @@
       "en": "Across the Bzura"
      },
      "capitulo": {
-      "es": "Capítulo 5",
-      "en": "Chapter 5"
+      "es": "Capítulo 6",
+      "en": "Chapter 6",
+      "zh": "第六章"
      },
      "briefing": {
       "es": "Río Bzura, noche del 9 de septiembre de 1939. Los ejércitos Poznań y Pomorze lanzan la única gran contraofensiva polaca contra el flanco de la 30.ª División alemana. Cruza el río, toma Łęczyca, Piątek y Góra Świętej Małgorzaty, y aguanta allí el contraataque. Por fin os toca atacar.",
@@ -228,8 +278,9 @@
       "en": "The Kampinos Forest"
      },
      "capitulo": {
-      "es": "Capítulo 6",
-      "en": "Chapter 6"
+      "es": "Capítulo 7",
+      "en": "Chapter 7",
+      "zh": "第七章"
      },
      "briefing": {
       "es": "Bosque de Kampinos, del 17 al 19 de septiembre de 1939. Lo que queda de los ejércitos del Bzura cruza el río de noche y se abre paso por el bosque hacia Varsovia. Avanza entre los pinos sin perder a los tuyos, destruye el puesto alemán que cierra la entrada a la ciudad y aguanta hasta que pase la columna.",
@@ -801,8 +852,9 @@
     "en": "The Mace"
    },
    "descripcion": {
-    "es": "Agosto a octubre de 1944. La 1.ª División Acorazada polaca del general Maczek, de los trigales de Normandía a la cota 262 y a Breda, y en el mismo otoño los paracaidistas de Sosabowski a orillas del Rin. Cinco misiones con los tanquistas de la hombrera negra y la brigada que saltó demasiado tarde.",
-    "en": "August to October 1944. General Maczek's Polish 1st Armoured Division, from the wheatfields of Normandy to Hill 262 and Breda, and in the same autumn Sosabowski's paratroopers on the banks of the Rhine. Five missions with the black-epauletted tank crews and the brigade that jumped too late."
+    "es": "De junio de 1940 a octubre de 1944. La brigada de Maczek en Montbard, mientras cae Francia, y cuatro años después la 1.ª División Acorazada polaca, de los trigales de Normandía a la cota 262 y a Breda, y en el mismo otoño los paracaidistas de Sosabowski a orillas del Rin. Seis misiones con los tanquistas de la hombrera negra y la brigada que saltó demasiado tarde.",
+    "en": "June 1940 to October 1944. Maczek's brigade at Montbard while France falls, and four years later the Polish 1st Armoured Division, from the wheatfields of Normandy to Hill 262 and Breda, and in the same autumn Sosabowski's paratroopers on the banks of the Rhine. Six missions with the black-epauletted tank crews and the brigade that jumped too late.",
+    "zh": "1940年6月至1944年10月。法国沦陷之际，马切克的旅在蒙巴尔作战；四年后，波兰第1装甲师从诺曼底的麦田打到262高地和布雷达；同一个秋天，索萨博夫斯基的伞兵来到莱茵河畔。六个任务，跟随佩戴黑色肩章的坦克兵，还有那支跳伞太迟的旅。"
    },
    "personajes": [
     {
@@ -828,6 +880,15 @@
       "es": "Paracaidista de la 1.ª Brigada Independiente del general Sosabowski. Lleva años entrenando en Escocia para saltar sobre Polonia. Saltará en Holanda.",
       "en": "A paratrooper of General Sosabowski's 1st Independent Brigade. He has spent years training in Scotland to jump into Poland. He will jump into Holland."
      }
+    },
+    {
+     "id": "mazur",
+     "nombre": "Cabo Tadeusz Mazur",
+     "descripcion": {
+      "es": "El motorista de la Brigada Negra en Wysoka. Cruzó a Hungría con la brigada y llegó a Francia, donde Maczek la rehízo con carros Renault. En junio de 1940 va de cargador en un R35.",
+      "en": "The Black Brigade's motorcyclist at Wysoka. He crossed into Hungary with the brigade and reached France, where Maczek rebuilt it with Renault tanks. In June 1940 he is the loader of an R35.",
+      "zh": "维索卡战斗中“黑旅”的那名摩托兵。他随旅越境进入匈牙利，又辗转到达法国，马切克在那里用雷诺坦克重建了这个旅。1940年6月，他是一辆R35坦克的装填手。"
+     }
     }
    ],
    "prologo": {
@@ -839,6 +900,41 @@
     "en": "After Breda the division spends the winter by the frozen rivers of Holland. In the spring of nineteen forty-five it enters Germany through the Emsland and East Frisia.\nOn the fifth and sixth of May the fortress and naval base of Wilhelmshaven capitulate to the Poles. A Polish colonel receives the surrender. Men who saw their country fall in September nineteen thirty-nine now watch a German naval base give up. Nobody celebrates much. They are too tired.\nSosabowski's paratroopers also reach the end of the war, but without their general. In December nineteen forty-four the British remove him from command and lay part of the blame for Arnhem on him. The Netherlands will honour him many years later.\nFor almost all of them, as for Anders' soldiers, there is no going home. Poland has an imposed government, and many would be arrested if they returned. Witold Sikora stays in Scotland. He works in a factory in Edinburgh and never climbs into a tank again.\nGeneral Maczek cannot go back either. For years he works as a waiter in an Edinburgh hotel. He dies in nineteen ninety-four, past the age of a hundred, and asks to rest with his soldiers. He is buried in Breda, the city they freed without destroying it."
    },
    "misiones": [
+    {
+     "mapa": "h_montbard",
+     "equipo": "A",
+     "plantilla": "asalto",
+     "dificultad": "facil",
+     "semilla": 44006,
+     "bots": 12,
+     "hora": "noche",
+     "clima": "despejado",
+     "nombre": {
+      "es": "Montbard",
+      "en": "Montbard",
+      "zh": "蒙巴尔"
+     },
+     "briefing": {
+      "es": "Montbard, noche del 16 de junio de 1940. Francia se derrumba. La 10.ª Brigada de Caballería Blindada de Maczek, rehecha en Francia con carros Renault R35, ataca Montbard a través del canal de Borgoña para cubrir la retirada francesa. Toma el pueblo antes de que los alemanes vuelen el puente.",
+      "en": "Montbard, night of 16 June 1940. France is collapsing. Maczek's 10th Armoured Cavalry Brigade, rebuilt in France with Renault R35 tanks, attacks Montbard across the Burgundy canal to cover the French retreat. Take the town before the Germans blow the bridge.",
+      "zh": "蒙巴尔，1940年6月16日夜。法国正在崩溃。马切克的第10装甲骑兵旅在法国用雷诺R35坦克重建，越过勃艮第运河进攻蒙巴尔，掩护法军撤退。在德国人炸掉桥梁之前拿下这座小城。"
+     },
+     "narracion_inicio": {
+      "es": "Cuatro años antes de Normandía. Dieciséis de junio de mil novecientos cuarenta, de noche. Tadeusz Mazur ha cruzado medio continente para llegar aquí: por los montes a Hungría, en tren y en barco hasta Francia, con la chaqueta negra doblada en el macuto. Ahora va de cargador en un Renault R35, un carro pequeño y lento que huele a gasolina caliente.\nFrancia se hunde. Por las carreteras bajan coches cargados de colchones, carros de caballos y soldados franceses sin fusil. La brigada de Maczek va en sentido contrario.\nLa orden es sencilla: cruzar el canal de Borgoña, tomar Montbard y aguantar hasta que llegue la división francesa. Nadie sabe si llegará.\nEl conductor arranca. Delante, entre los plátanos de la carretera, se oyen las primeras ráfagas alemanas, y el agua negra del canal brilla bajo las bengalas.",
+      "en": "Four years before Normandy. The sixteenth of June, nineteen forty, at night. Tadeusz Mazur has crossed half a continent to get here: over the mountains to Hungary, by train and ship to France, with the black jacket folded in his kitbag. Now he is the loader in a Renault R35, a small, slow tank that smells of hot petrol.\nFrance is falling apart. Down the roads come cars loaded with mattresses, horse carts and French soldiers without rifles. Maczek's brigade drives the other way.\nThe order is simple: cross the Burgundy canal, take Montbard and hold until the French division arrives. Nobody knows if it will.\nThe driver starts off. Ahead, among the plane trees along the road, the first German bursts are heard, and the black water of the canal shines under the flares.",
+      "zh": "诺曼底战役的四年前。1940年6月16日，夜。塔德乌什·马祖尔穿越了半个大陆才来到这里：翻山进入匈牙利，再乘火车和轮船到达法国，黑色夹克叠好塞在背包里。现在他是一辆雷诺R35的装填手，这种坦克又小又慢，满是热汽油的味道。\n法国正在崩溃。公路上挤满了驮着床垫的汽车、马车和丢了步枪的法国士兵。马切克的旅却逆着人流前进。\n命令很简单：越过勃艮第运河，拿下蒙巴尔，坚守到法国师赶到。没人知道他们会不会来。\n驾驶员开动坦克。前方，公路两旁的梧桐树之间传来德军的第一阵连射，照明弹下，运河的黑水闪着光。"
+     },
+     "narracion_fin": {
+      "es": "Al amanecer, Montbard es polaco. Hay sesenta alemanes muertos o prisioneros, y tres R35 de la brigada arden junto al canal. Los alemanes han volado el puente, y no llega nadie: ni la división francesa ni las órdenes.\nDos días después, cercados y sin gasolina, el general Maczek manda inutilizar los carros y escapar a pie, en grupos pequeños. Tadeusz quita el cierre del cañón, lo tira al río y echa a andar hacia el sur. «Volveremos», dice alguien en la oscuridad. Cuatro años después, en Normandía, volverán.",
+      "en": "At dawn Montbard is Polish. Sixty Germans are dead or taken prisoner, and three of the brigade's R35s are burning by the canal. The Germans have blown the bridge, and nobody comes: neither the French division nor any orders.\nTwo days later, surrounded and out of petrol, General Maczek orders the tanks disabled and the men to escape on foot, in small groups. Tadeusz takes the breech block out of the gun, throws it into the river and starts walking south. “We will be back,” someone says in the dark. Four years later, in Normandy, they will be.",
+      "zh": "天亮时，蒙巴尔已在波兰人手中。六十名德军非死即俘，旅里的三辆R35在运河边燃烧。德国人炸掉了桥，没有人来：法国师没来，命令也没来。\n两天后，在被包围、汽油耗尽的情况下，马切克将军下令破坏坦克，全员分成小组徒步突围。塔德乌什拆下火炮的炮闩，扔进河里，朝南走去。黑暗中有人说：“我们会回来的。”四年后，在诺曼底，他们回来了。"
+     },
+     "capitulo": {
+      "es": "Capítulo 1",
+      "en": "Chapter 1",
+      "zh": "第一章"
+     }
+    },
     {
      "mapa": "h_falaise",
      "equipo": "A",
@@ -853,8 +949,9 @@
       "en": "The Wheatfields of Cramesnil"
      },
      "capitulo": {
-      "es": "Capítulo 1",
-      "en": "Chapter 1"
+      "es": "Capítulo 2",
+      "en": "Chapter 2",
+      "zh": "第二章"
      },
      "briefing": {
       "es": "Al sur de Caen, 8 de agosto de 1944. Operación Totalize. Tras el bombardeo, la 1.ª División Acorazada polaca avanza por el pasillo de Cramesnil contra los Tiger y los Panzer IV de una división Panzer de las SS. Destruye los blindados enemigos emboscados en los setos y toma Saint-Aignan-de-Cramesnil. No cargues de frente en campo abierto: busca los flancos.",
@@ -895,8 +992,9 @@
       "en": "Link-up at Chambois"
      },
      "capitulo": {
-      "es": "Capítulo 2",
-      "en": "Chapter 2"
+      "es": "Capítulo 3",
+      "en": "Chapter 3",
+      "zh": "第三章"
      },
      "briefing": {
       "es": "Chambois, 19 de agosto de 1944. Hay que cerrar la bolsa de Falaise, por donde intentan escapar dos ejércitos alemanes. Con el reconocimiento del 10.º de Cazadores a Caballo, sube a lo alto del campanario de Chambois para dominar el pueblo, tómalo y aguanta hasta enlazar con los estadounidenses de la 90.ª División, que llegan por el sur.",
@@ -937,8 +1035,9 @@
       "en": "The Maczuga"
      },
      "capitulo": {
-      "es": "Capítulo 3",
-      "en": "Chapter 3"
+      "es": "Capítulo 4",
+      "en": "Chapter 4",
+      "zh": "第四章"
      },
      "briefing": {
       "es": "Cota 262 Norte, junto a Mont-Ormel, 20 de agosto de 1944. Los polacos tienen la colina que el general Maczek llamó la Maczuga, la maza, sobre la única carretera de salida de la bolsa. Los alemanes atacan desde dentro y desde fuera. Defiende la cota, protege la poca munición que queda y abate a los atacantes. Los canadienses no llegarán hasta mañana.",
@@ -975,8 +1074,9 @@
       "en": "Driel"
      },
      "capitulo": {
-      "es": "Capítulo 4",
-      "en": "Chapter 4"
+      "es": "Capítulo 5",
+      "en": "Chapter 5",
+      "zh": "第五章"
      },
      "briefing": {
       "es": "Driel, 21 de septiembre de 1944. Con dos días de retraso por la niebla, la brigada de Sosabowski salta al sur del Rin para ayudar a los británicos cercados en Oosterbeek. Reúnete en la zona de salto, toma Driel y la rampa del transbordador de Heveadorp, llega al dique del Rin y aguanta en él. Desde las alturas de Westerbouwing os disparan.",
@@ -1005,8 +1105,9 @@
       "en": "Breda Without Artillery"
      },
      "capitulo": {
-      "es": "Capítulo 5",
-      "en": "Chapter 5"
+      "es": "Capítulo 6",
+      "en": "Chapter 6",
+      "zh": "第六章"
      },
      "briefing": {
       "es": "Breda, 29 de octubre de 1944. El general Maczek ha decidido atacar sin preparación artillera, para no matar a los vecinos ni destruir el casco antiguo. Tiradores alemanes esperan en los tejados y los campanarios: encuéntralos por el sonido de sus disparos, neutralízalos y toma Molenschot. No dispares contra las casas sin motivo.",
@@ -1086,7 +1187,8 @@
      },
      "capitulo": {
       "es": "Capítulo 1",
-      "en": "Chapter 1"
+      "en": "Chapter 1",
+      "zh": "第一章"
      },
      "briefing": {
       "es": "Lenino, Bielorrusia, 12 de octubre de 1943. Primer combate de la 1.ª División Kościuszko, contra la 337.ª División de Infantería alemana. Cruza con la niebla el valle pantanoso del Miereja, toma Trygubowa y Połzuchy y aguanta allí el contraataque alemán, que llegará con apoyo aéreo hacia las dos de la tarde.",
@@ -1099,6 +1201,41 @@
      "narracion_fin": {
       "es": "Trygubowa cae hacia mediodía. Połzuchy se toma, se pierde y se vuelve a tomar. Los carros se atascan en el barro del Miereja. A las dos llegan los aviones alemanes, y la línea polaca retrocede.\nAl día siguiente vuelven a atacar. Por la tarde llega por fin la orden de retirada. La división ha perdido casi tres mil hombres en dos días, una cuarta parte de su fuerza.\nEn la retaguardia, Helena Stępień cuenta los heridos que llegan en carros de caballos. Le dicen que una compañera del batallón, Aniela Krzywoń, ha muerto al intentar sacar a heridos y papeles de un camión en llamas. Helena no la conocía bien. Esa noche escribe su nombre en la primera página de su libro.",
       "en": "Trygubowa falls around midday. Połzuchy is taken, lost and taken again. The tanks bog down in the Miereja mud. At two the German aircraft arrive, and the Polish line falls back.\nThe next day they attack again. In the afternoon the order to withdraw finally comes. The division has lost nearly three thousand men in two days, a quarter of its strength.\nIn the rear, Helena Stępień counts the wounded arriving in horse carts. She is told that a woman from the battalion, Aniela Krzywoń, has died trying to pull wounded men and papers out of a burning lorry. Helena did not know her well. That night she writes her name on the first page of her book."
+     }
+    },
+    {
+     "mapa": "h_miroslawiec",
+     "equipo": "A",
+     "plantilla": "asalto",
+     "dificultad": "normal",
+     "semilla": 45006,
+     "bots": 14,
+     "hora": "atardecer",
+     "clima": "despejado",
+     "nombre": {
+      "es": "El terraplén de Mirosławiec",
+      "en": "The Causeway at Mirosławiec",
+      "zh": "米罗斯瓦维茨的路堤"
+     },
+     "briefing": {
+      "es": "Mirosławiec, 10 de febrero de 1945. El 1.er Ejército Polaco ha roto la Muralla de Pomerania entre los lagos. Al atardecer, los T-34 y los IS-2 avanzan hacia la ciudad por un terraplén entre ciénagas, con los fusileros encima. Toma Mirosławiec y abre el camino del Báltico.",
+      "en": "Mirosławiec, 10 February 1945. The Polish 1st Army has broken through the Pomeranian Wall between the lakes. At dusk the T-34s and IS-2s advance on the town along a causeway between marshes, with the riflemen on top. Take Mirosławiec and open the road to the Baltic.",
+      "zh": "米罗斯瓦维茨，1945年2月10日。波兰第1集团军已在湖泊之间突破波美拉尼亚壁垒。黄昏时分，T-34和IS-2载着步兵，沿着沼泽间的一条路堤向城镇推进。拿下米罗斯瓦维茨，打开通往波罗的海的道路。"
+     },
+     "narracion_inicio": {
+      "es": "Diez de febrero de mil novecientos cuarenta y cinco. El deshielo ha convertido los campos en barro, y Bronisław Pawłowski va sentado encima de un T-34, agarrado a una barra de la torreta, con las botas empapadas. El sol bajo de la tarde le da en la cara y apenas le deja ver.\nHace cinco días rompieron la Muralla de Pomerania entre dos lagos helados, de fortín en fortín. Desde entonces no han dormido más de tres horas seguidas.\nEl carro sale del bosque. Delante, la carretera de Mirosławiec corre por un terraplén estrecho entre ciénagas, sin un árbol ni una zanja donde esconderse. A lo lejos se ven los tejados de la ciudad y la tapia de un cementerio.\nEl tanquista golpea dos veces la escotilla: «Agarraos». Bronisław no sabe todavía que, junto a esa tapia, los espera un cañón de 88.",
+      "en": "The tenth of February, nineteen forty-five. The thaw has turned the fields to mud, and Bronisław Pawłowski is sitting on top of a T-34, holding on to a rail on the turret, his boots soaked. The low afternoon sun shines in his face and he can hardly see.\nFive days ago they broke through the Pomeranian Wall between two frozen lakes, bunker by bunker. Since then they have not slept more than three hours at a stretch.\nThe tank comes out of the wood. Ahead, the road to Mirosławiec runs along a narrow causeway between marshes, without a tree or a ditch to hide in. In the distance he can see the roofs of the town and the wall of a cemetery.\nThe tank man bangs twice on the hatch: “Hold on.” Bronisław does not yet know that an 88 is waiting for them by that wall.",
+      "zh": "1945年2月10日。解冻把田野变成了烂泥，布罗尼斯瓦夫·帕夫沃夫斯基坐在一辆T-34上，抓着炮塔上的扶手，靴子全湿透了。午后低垂的太阳直射在他脸上，几乎让他睁不开眼。\n五天前，他们在两个冰封的湖泊之间突破了波美拉尼亚壁垒，一个碉堡接一个碉堡地打。从那以后，他们连续睡觉从没超过三个小时。\n坦克驶出树林。前方，通往米罗斯瓦维茨的公路沿着沼泽间一条狭窄的路堤延伸，没有一棵树，也没有一道可以藏身的沟。远处能看见城里的屋顶和一座墓地的围墙。\n坦克兵在舱盖上敲了两下：“抓紧。”布罗尼斯瓦夫还不知道，那道围墙边有一门88炮正在等着他们。"
+     },
+     "narracion_fin": {
+      "es": "Hacia las nueve de la noche, Mirosławiec es polaca. En el terraplén quedan cuatro carros quemados y otros cuatro atascados en la ciénaga; en las calles, los tubos vacíos de los Panzerfaust. Un telefonista, Andrzej Jurkowski, ha derribado un avión con su fusil, y los soldados se lo cuentan unos a otros sin terminar de creerlo.\nBronisław duerme esa noche en un sótano, sentado, con el fusil entre las rodillas. Por la mañana el ejército sigue hacia el norte. Al final del camino está el mar, y una ciudad que se llama Kołobrzeg.",
+      "en": "By nine at night Mirosławiec is Polish. On the causeway lie four burnt-out tanks and four more stuck in the marsh; in the streets, the empty tubes of the Panzerfausts. A telephonist, Andrzej Jurkowski, has shot down an aircraft with his rifle, and the soldiers tell each other the story without quite believing it.\nThat night Bronisław sleeps in a cellar, sitting up, with his rifle between his knees. In the morning the army moves on northwards. At the end of the road is the sea, and a town called Kołobrzeg.",
+      "zh": "晚上九点左右，米罗斯瓦维茨落入波兰人手中。路堤上留下四辆烧毁的坦克，还有四辆陷在沼泽里；街上散落着铁拳火箭筒的空管。一名电话兵安杰伊·尤尔科夫斯基用步枪打下了一架飞机，士兵们互相讲着这件事，谁都不太敢相信。\n那天夜里，布罗尼斯瓦夫在一个地窖里坐着睡觉，步枪夹在两膝之间。第二天早上，部队继续向北推进。路的尽头是大海，还有一座名叫科沃布热格的城市。"
+     },
+     "capitulo": {
+      "es": "Capítulo 2",
+      "en": "Chapter 2",
+      "zh": "第二章"
      }
     },
     {
@@ -1115,8 +1252,9 @@
       "en": "The Barracks and the Station"
      },
      "capitulo": {
-      "es": "Capítulo 2",
-      "en": "Chapter 2"
+      "es": "Capítulo 3",
+      "en": "Chapter 3",
+      "zh": "第三章"
      },
      "briefing": {
       "es": "Kołobrzeg, marzo de 1945. El 1.er Ejército polaco asedia la fortaleza de Kolberg, defendida por miles de hombres con cañones de asalto, artillería costera y un tren blindado. Con el apoyo de los carros pesados, destruye los blindados enemigos y toma la estación, donde se esconde el tren blindado.",
@@ -1145,8 +1283,9 @@
       "en": "The Wedding to the Sea"
      },
      "capitulo": {
-      "es": "Capítulo 3",
-      "en": "Chapter 3"
+      "es": "Capítulo 4",
+      "en": "Chapter 4",
+      "zh": "第四章"
      },
      "briefing": {
       "es": "Kołobrzeg, noche del 17 al 18 de marzo de 1945. Asalto final. Los últimos defensores se han encerrado en el puerto y en el fuerte junto al faro mientras zarpan los últimos barcos. Avanza por la calle Trzebiatowska, destruye los cañones del fuerte del faro y vuelve a tus líneas.",
@@ -1183,8 +1322,9 @@
       "en": "Siekierki"
      },
      "capitulo": {
-      "es": "Capítulo 4",
-      "en": "Chapter 4"
+      "es": "Capítulo 5",
+      "en": "Chapter 5",
+      "zh": "第五章"
      },
      "briefing": {
       "es": "El Oder, 16 de abril de 1945. Empieza la operación de Berlín. Más al sur, el Ejército Rojo asalta las colinas de Seelow; aquí, en el norte de la misma ofensiva, la 1.ª División polaca es la primera en cruzar el río desde Siekierki. Toma la orilla oeste, destruye la batería alemana del dique y llega a las praderas inundadas que llevan al Alte Oder.",
@@ -1229,8 +1369,9 @@
       "en": "The Angel's Flag"
      },
      "capitulo": {
-      "es": "Capítulo 5",
-      "en": "Chapter 5"
+      "es": "Capítulo 6",
+      "en": "Chapter 6",
+      "zh": "第六章"
      },
      "briefing": {
       "es": "Berlín, del 30 de abril al 2 de mayo de 1945. La 1.ª División polaca combate en Charlottenburg junto a los carros soviéticos, que sin infantería caen ante los lanzagranadas. Toma la Ópera Alemana y la Bismarckstraße, asalta la Escuela Politécnica, uno de los reductos más fuertes del camino al centro, y aguanta en ella.",

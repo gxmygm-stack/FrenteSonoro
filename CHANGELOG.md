@@ -9,7 +9,7 @@ Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue
 - Dos campañas nuevas, investigadas con las historias oficiales de la USMC History Division y del Centro de Historia Militar del Ejército (adjuntos/investigacion_vietnam_1411.md), con narración grabada en español e inglés y textos en chino:
   - «Marines en el norte» (vn_marines, 6 misiones): una sección de marines del I Cuerpo de 1965 a 1969: Van Tuong (Starlite), el valle de los Helicópteros (Hastings), el Mercado en Con Thien (Buffalo), la noche de Dong Son (Swift), Dai Do y la ruta 922 (Dewey Canyon).
   - «Los últimos años» (vn_ultimos, 6 misiones): de 1970 a 1972, el Anzuelo de Camboya, Ripcord, Lam Son 719, Mary Ann y, como radio de un equipo de asesores con los survietnamitas («aliados»), An Loc y Kontum.
-- Once batallas históricas nuevas (84 en total), con banderas en lugares reales, clima, fecha y un lugar histórico escondido cada una: Van Tuong, el valle del Song Ngan, Con Thien, el valle de Que Son, Dai Do, el valle del Da Krong, el Anzuelo, Ripcord, la ruta 9 hacia Laos, Mary Ann y Kontum. Sin cazas norvietnamitas, que no volaron sobre esas batallas («extra_B»: sin caza ni bombardero; también en la misión de An Loc).
+- Once batallas históricas nuevas (89 en total), con banderas en lugares reales, clima, fecha y un lugar histórico escondido cada una: Van Tuong, el valle del Song Ngan, Con Thien, el valle de Que Son, Dai Do, el valle del Da Krong, el Anzuelo, Ripcord, la ruta 9 hacia Laos, Mary Ann y Kontum. Sin cazas norvietnamitas, que no volaron sobre esas batallas («extra_B»: sin caza ni bombardero; también en la misión de An Loc).
 - Cuatro operaciones nuevas (29 en total): «Los marines en la costa», «La zona desmilitarizada», «Camboya y el A Shau» y «Los últimos combates».
 - Ejército nuevo «Cuerpo de Marines (Vietnam)» (usmc_vietnam, herramientas/datos_usmc_vietnam.py): su fusil, «m16a1_usmc», es el M14 antes del 1 de abril de 1967 («variantes_antes_de», datos.arma_de_fecha); tirador M40; tractor anfibio LVTP-5, helicóptero CH-46 Sea Knight, UH-1E artillado y A-4 Skyhawk; sin Sheridan.
 - Sonido nuevo motor_helicoptero_tandem para el CH-46 (con respaldo en el del Huey), sintético y con una grabación real CC0 de un Chinook en el pack real.
@@ -58,6 +58,10 @@ Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue
 - La baliza, a pie hacia un vehículo o un compañero, te lleva hasta unos 3,5 metros, donde ya puedes subir con la E, y los últimos metros suena desde el propio destino. Antes callaba a 6 metros y había que buscar el vehículo a mano (tyrion-lannister).
 - El aviso de bordes peligrosos mira hacia donde andas, también de lado o hacia atrás, no solo hacia donde miras (tyrion-lannister, que se cayó del tejado de una iglesia).
 
+### Disparos que decían «eh» (foro, tyrion-lannister, Jonathan_Morgenstern y miguelo)
+
+- La Browning M1919 (y la ametralladora polaca ckm wz. 30, que usa su sonido), la Chauchat del mod de la Gran Guerra y el Lahti-Saloranta del mod de la Guerra de Invierno usaban tomas de una colección antigua de efectos en las que se colaba una voz. Ahora son grabaciones reales y sin voces: para la Browning, una M240 del ejército de Estados Unidos (dominio público) y una ametralladora ligera grabada en un campo de tiro; para la Chauchat, una ametralladora del ejército estadounidense un 8 % más lenta y más grave; y para el Lahti-Saloranta, el primer disparo de esas ráfagas. No hay ninguna grabación con licencia libre de esas tres armas. Créditos y recetas actualizados.
+
 ### Vehículos y combate aéreo (foro, Def-Leppard y miguelo; Héctor: «hazlo todo»)
 
 - La moto BMW R75 con sidecar en el ejército alemán, desde 1941: conductor, ametrallador con una MG 34 en el sidecar y un tercero detrás. Sale en sus bases, junto a los Kübelwagen. Con su motor bóxer: sintético y, en el pack de sonidos reales, una grabación CC0 de una BMW de dos cilindros.
@@ -66,9 +70,29 @@ Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue
 - El mapa de la batalla de Inglaterra mide ahora 2,6 kilómetros en vez de 1,8: con un caza se salía del campo de batalla cada dos por tres.
 - Más combate entre vehículos: los cazas de los bots van primero a por los aviones enemigos, y los carros, a por los carros enemigos.
 
+### Más Polonia (GitHub, issue 4, MichalBrajer123)
+
+Investigación en adjuntos/investigacion_polonia_1411.md (IPN, historia oficial británica de Narvik, historia local de Mirosławiec).
+
+- Cinco batallas históricas nuevas: Jordanów y Wysoka (septiembre de 1939, la Brigada Negra de Maczek contra la 2.ª División Panzer, con niebla), Montbard (junio de 1940, de noche), Lagarde (junio de 1940, los granaderos del general Duch), Narvik (mayo de 1940, la Brigada de Podhale con el sol de medianoche) y la Muralla de Pomerania (febrero de 1945, al atardecer, con nieve). Cada una con su lugar histórico escondido.
+- Tres misiones nuevas de campaña, con narración grabada en español e inglés y textos en chino: «La niebla de Wysoka» en «Septiembre», «Montbard» al principio de «La Maza» y «El terraplén de Mirosławiec» en «De Lenino a Berlín». Un personaje nuevo, el cabo Tadeusz Mazur, motorista de la Brigada Negra, une Wysoka con Montbard. Las misiones que venían después pasan un puesto; quien tuviera la campaña empezada puede tener que repetir una.
+- Un ejército nuevo, «Polonia (1940)», con el material francés: fusil MAS 36, fusil ametrallador FM 24/29, ametralladora Hotchkiss 1914, carro Renault R35 y destructor ORP Grom.
+- Operaciones: «De Narvik al desierto» (antes «Del cielo de Londres al desierto») empieza en Narvik y Montbard, y una nueva, «Los frentes olvidados»: Wysoka, Lagarde y la Muralla de Pomerania. Ya son 30.
+
+### Misiones de soldado raso (GitHub, issue 18, MichalBrajer123)
+
+- En algunas misiones de campaña no mandas tú: manda un compañero con nombre, que va hacia cada objetivo, te da la orden por radio al empezarlo y te espera si te quedas atrás. La baliza va a su lado mientras toca seguirle; tu escuadra le sigue a él y el menú de órdenes te recuerda quién manda. Si cae, toma el mando otro. Los objetivos se cumplen igual aunque el jefe caiga o se atasque.
+- Las dos primeras, en la campaña «Sesenta y tres días» del mod «La resistencia»: Gęsiówka, siguiendo a «Felek», y las alcantarillas, siguiendo a Irena «Kropka».
+- Para quien hace campañas: en el guion, «soldado_raso» con el nombre del jefe y, por objetivo, «ordenes_jefe» con lo que dice y si hay que seguirle.
+
+### Mando (foro, Def-Leppard)
+
+- Al cambiar de arma se dice siempre cuál sacas, también con RB en el mando y con la tecla de la siguiente arma.
+- Al soltar la palanca derecha después de girar a pie se dice hacia dónde miras, como al soltar las flechas.
+
 ### Pruebas
 
-- pruebas/test_1411_obras_m16.py, test_1411_nombres_teclas.py, test_1411_actualizador_reintento.py, test_1411_tutoriales_issue17.py, test_1411_aterrizaje_automatico.py, test_1411_foro_97_124.py y test_1411_vehiculos_nuevos.py (y las de mapas, operaciones y campañas existentes, que ya cubren los 84 mapas y las 29 operaciones).
+- pruebas/test_1411_obras_m16.py, test_1411_nombres_teclas.py, test_1411_actualizador_reintento.py, test_1411_tutoriales_issue17.py, test_1411_aterrizaje_automatico.py, test_1411_foro_97_124.py, test_1411_vehiculos_nuevos.py y test_1411_soldado_raso.py (y las de mapas, operaciones y campañas existentes, que ya cubren los 89 mapas y las 30 operaciones).
 
 ## 1.4.10, 2026-12-14
 

@@ -1,0 +1,70 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_miroslawiec",
+ "orden": 188,
+ "nombre": "La Muralla de Pomerania",
+ "descripcion": "Del 5 al 10 de febrero de 1945. El 1.er Ejército Polaco rompe la Muralla de Pomerania entre los lagos y, al atardecer del 10, sus IS-2 y T-34 entran en Mirosławiec, donde un 88 escondido junto al cementerio les esperaba.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "nieve",
+ "tamano": 1400,
+ "semilla": 11607,
+ "relieve": 0.3,
+ "num_banderas": 6,
+ "num_pueblos": 3,
+ "vegetacion": 0.5,
+ "aviacion": false,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Zdbice",
+  "El istmo de Morzyca",
+  "Nadarzyce",
+  "Piecnik",
+  "El cementerio de Mirosławiec",
+  "Mirosławiec"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Polonia",
+   "nacion": "polonia_este",
+   "vehiculos": {
+    "lanzacohetes_movil": ""
+   }
+  },
+  "B": {
+   "nombre": "Alemania",
+   "nacion": "alemania",
+   "vehiculos": {
+    "tanque": "",
+    "tanque_pesado": "",
+    "antiaereo": "flak_88"
+   }
+  }
+ },
+ "nombres_pueblos": [
+  "Mirosławiec",
+  "Nadarzyce",
+  "Zdbice"
+ ],
+ "aniversario": "1945-02-10",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Mirosławiec",
+   "nombre": "El tiro de Jurkowski",
+   "texto": "Aquí el soldado Andrzej Jurkowski, telefonista, derribó un avión alemán con su fusil durante el asalto del 10 de febrero de 1945, y recibió la Cruz al Valor."
+  }
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "despejado",
+  "estados": {
+   "despejado": 3,
+   "nieve": 2
+  }
+ }
+}

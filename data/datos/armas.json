@@ -6407,5 +6407,32 @@
   "base": "ametralladora_vehiculo",
   "nacion": "alemania",
   "_info": "1.4.11: el arma de la MG 42 antiaérea (flak_mg42)."
+ },
+ "hotchkiss_m1914": {
+  "penetracion_mm": 10,
+  "coef_balistico": 0.55,
+  "velocidad_salida": 845,
+  "nombre": "Ametralladora Hotchkiss modelo 1914",
+  "descripcion": "La ametralladora pesada francesa refrigerada por aire, con sus pletinas de treinta cartuchos y sus aletas de bronce: la de los polacos en Francia y en Narvik en 1940.",
+  "arquetipo": "ametralladora",
+  "modo": "bala",
+  "daño": 26,
+  "alcance": 260,
+  "cadencia": 7.5,
+  "cargador": 30,
+  "reserva": 360,
+  "recarga": 3.0,
+  "dispersion": 3.2,
+  "daño_vehiculo": 6,
+  "blindaje_1": 0.15,
+  "blindaje_2": 0.0,
+  "automatica": true,
+  "sonido": "disparo_type92",
+  "sonido_recarga": "recarga_cinta",
+  "caida": 0.5,
+  "emplazada": true,
+  "base": "ametralladora_apoyo",
+  "nacion": "polonia_francia",
+  "_info": "1.4.11: la ametralladora de apoyo de polonia_francia."
  }
 }

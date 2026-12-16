@@ -369,7 +369,13 @@
     {
      "tipo": "llegar",
      "zona": "Calle Okopowa",
-     "radio": 30
+     "radio": 30,
+     "orden_jefe": {
+      "es": "¡Seguidme, pegados al muro de la calle Okopowa! Nadie dispara hasta que yo lo diga.",
+      "en": "Follow me, close to the wall of Okopowa Street! Nobody fires until I say so.",
+      "zh": "跟着我，贴着奥科波瓦街的墙走！我不下令谁也不许开枪。"
+     },
+     "seguir_jefe": true
     },
     {
      "tipo": "destruir",
@@ -380,11 +386,23 @@
       "es": "la puerta del campo de Gęsiówka",
       "en": "the gate of the Gęsiówka camp",
       "zh": "盖肖夫卡集中营的大门"
-     }
+     },
+     "orden_jefe": {
+      "es": "¡Al suelo, Magda va a disparar contra la puerta! Grom, cuando caiga, a los cascotes de la izquierda y cúbrenos: la torre de vigilancia es tuya.",
+      "en": "Get down, Magda is going to fire at the gate! Grom, when it falls, get to the rubble on the left and cover us: the watchtower is yours.",
+      "zh": "卧倒，玛格达要朝大门开炮了！格罗姆，门一倒就去左边的瓦砾堆掩护我们：瞭望塔交给你。"
+     },
+     "seguir_jefe": false
     },
     {
      "tipo": "sobrevivir",
-     "segundos": 90
+     "segundos": 90,
+     "orden_jefe": {
+      "es": "¡Aguantad, que salgan todos! Nadie se mueve hasta que el último preso esté fuera.",
+      "en": "Hold on, let them all get out! Nobody moves until the last prisoner is out.",
+      "zh": "顶住，让他们全都出来！最后一个囚犯出来之前谁也不许动。"
+     },
+     "seguir_jefe": false
     }
    ],
    "semilla": 4202,
@@ -409,6 +427,9 @@
     "es": "El cañón de «Magda» voló la puerta y el combate duró hora y media. Después, silencio. Y luego, voces en muchos idiomas que salen de los barracones. Un hombre delgadísimo, con el traje de rayas, se acerca a Piotr y le dice algo en griego. Piotr no entiende las palabras, pero entiende el abrazo. Aquel día salieron libres trescientos cuarenta y ocho presos, y solo murieron dos insurgentes. Muchos de los liberados pidieron un arma y se quedaron a luchar con los batallones. La mayoría no sobrevivió al levantamiento.",
     "en": "Magda's gun blew in the gate and the fight lasted an hour and a half. Then silence. And then voices in many languages coming from the huts. A painfully thin man in striped prison clothes comes up to Piotr and says something in Greek. Piotr does not understand the words, but he understands the embrace. That day three hundred and forty-eight prisoners walked free, and only two insurgents were killed. Many of those freed asked for a weapon and stayed to fight with the battalions. Most of them did not survive the Uprising.",
     "zh": "“玛格达”的炮轰开了大门，战斗持续了一个半小时。然后是寂静。接着，营房里传出各种语言的声音。一个瘦得皮包骨、穿着条纹囚服的男人走到彼得面前，用希腊语说了些什么。彼得听不懂那些话，但他懂那个拥抱。那天，三百四十八名囚犯重获自由，起义者只牺牲了两人。许多获释者要了一件武器，留下来和各营一起战斗。他们中的大多数没有活过这场起义。"
+   },
+   "soldado_raso": {
+    "jefe": "«Felek»"
    }
   },
   {
@@ -1240,7 +1261,13 @@
     {
      "tipo": "sigilo",
      "bandera": 2,
-     "radio": 30
+     "radio": 30,
+     "orden_jefe": {
+      "es": "Agárrate a la cuerda y no te separes de mí. Silencio: encima de nosotros hay alemanes. Agáchate donde el techo baja.",
+      "en": "Hold on to the rope and stay with me. Quiet: there are Germans above us. Duck where the ceiling gets low.",
+      "zh": "抓住绳子，别离开我。安静：我们头顶上有德国人。顶棚低的地方要弯腰。"
+     },
+     "seguir_jefe": true
     },
     {
      "tipo": "rescatar",
@@ -1250,7 +1277,13 @@
       "en": "Jurek, the wounded messenger",
       "zh": "受伤的通信员尤雷克"
      },
-     "radio": 35
+     "radio": 35,
+     "orden_jefe": {
+      "es": "Es aquí. Sube por la boca de la alcantarilla y trae a Jurek; yo vigilo el túnel.",
+      "en": "This is it. Climb out through the manhole and bring Jurek back; I'll watch the tunnel.",
+      "zh": "就是这里。从检修井口爬上去把尤雷克带回来；我守着隧道。"
+     },
+     "seguir_jefe": false
     }
    ],
    "semilla": 4207,
@@ -1280,6 +1313,9 @@
     "es": "Irena volvió con Jurek a la espalda poco antes del amanecer. Bajaron juntos por la boca de Puławska, y en la oscuridad del colector ella guió a su grupo hasta el centro, contando las calles por el eco del agua. No todos tuvieron esa suerte. Un grupo se perdió en los túneles y salió en la calle Dworkowa, donde esperaban los alemanes: unos ciento cincuenta fueron fusilados en la escarpa. A las diez de la mañana del veintisiete de septiembre, Mokotów capituló. Irena salió a la luz en el centro y tardó mucho en poder abrir los ojos.",
     "en": "Irena came back with Jurek on her back shortly before dawn. They went down together through the Puławska manhole, and in the darkness of the sewer she led her group to the city centre, counting the streets by the echo of the water. Not everyone was so lucky. One group got lost in the tunnels and came out on Dworkowa Street, where the Germans were waiting: some hundred and fifty were shot on the escarpment. At ten in the morning on the twenty-seventh of September, Mokotów capitulated. Irena came out into the light in the city centre and it was a long time before she could open her eyes.",
     "zh": "天亮前不久，伊雷娜背着尤雷克回来了。他们一起从普瓦夫斯卡街的入口下去，在下水道的黑暗中，她带着自己那一组人走到了市中心，靠水声的回响数着走过的街道。不是每个人都这么幸运。有一组人在隧道里迷了路，从德沃尔科瓦街钻了出来，德国人正等在那里：大约一百五十人在陡坡上被枪杀。9月27日上午十点，莫科托夫投降。伊雷娜在市中心重见天日，过了很久才能睁开眼睛。"
+   },
+   "soldado_raso": {
+    "jefe": "Irena «Kropka»"
    }
   }
  ]

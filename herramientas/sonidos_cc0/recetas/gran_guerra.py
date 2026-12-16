@@ -13,9 +13,11 @@ NOTE["recarga_lebel_gg"] = ("No hay grabación CC0 del Lebel; se usa un Mauser d
                             "y el cerrojo que se cierra al final.")
 
 # 1.4.8 (foro): un solo disparo por toma, con su cola; el juego pone la cadencia del arma (antes, tramos de ráfaga).
-multi("disparo_chauchat_gg", 486042, [(1.080, 0.74), (8.050, 0.80)])
-NOTE["disparo_chauchat_gg"] = ("No hay grabación CC0 del Chauchat; se usa el fusil automático Browning (BAR), el otro fusil "
-                               "ametrallador de 1918, de una colección antigua de efectos de sonido (el último disparo de dos ráfagas).")
+# 1.4.11: las tomas de antes (craigsmith, colección «R12») llevaban una voz que decía «eh» (foro, miguelo).
+a("disparo_chauchat_gg", 482122, 1.31, 0.29, tono=0.92)
+a("disparo_chauchat_gg__2", 482121, 1.25, 0.13, tono=0.92)
+NOTE["disparo_chauchat_gg"] = ("No hay grabación CC0 del Chauchat. Es el último disparo de dos ráfagas de ametralladora de vídeos del ejército "
+                               "de Estados Unidos (dominio público), un 8 % más lento y más grave para acercarlo al 8 mm Lebel.")
 
 auto("disparo_mg08_gg", 486052, [1, 2, 3], peaks=True, floor=-4, maxlen=0.6, mingap2=0.25, fo=0.2)
 NOTE["disparo_mg08_gg"] = ("No hay grabación CC0 de la MG 08; se usa una ametralladora antigua de una colección de efectos de "

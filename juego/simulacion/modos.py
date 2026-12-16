@@ -290,6 +290,12 @@ class Mision(Modo):
 		self._fuera_puesto = 0.0
 		self.sospecha = 0.0              # 0..1: cuánto se han dado cuenta los guardias; en 1 salta la alarma
 		self._aviso_sospecha = False
+		# 1.4.11 (GitHub, issue 18, MichalBrajer123): misión de soldado raso. Manda un bot con nombre (el jefe de la
+		# campaña), que va hacia cada objetivo y da las órdenes; quien juega le sigue y no manda la escuadra.
+		self.raso = ficha.get("soldado_raso") if isinstance(ficha.get("soldado_raso"), dict) else None
+		self.jefe_id: int | None = None
+		self._obj_jefe = -1
+		self._t_raso = 0.0
 
 	@property
 	def nombre(self) -> str:
@@ -327,6 +333,58 @@ class Mision(Modo):
 			g.papel = g.papel or "guardia"
 			g.orden = {"tipo": "defender", "dato": "", "de": g.id, "pos": pos, "t": 0, "permanente": True}
 
+
+	def jefe_sigue(self) -> bool:
+		"""En una misión de soldado raso, ¿el objetivo actual es seguir al jefe? Lo dice el objetivo con «seguir_jefe»; si
+		no lo dice, se le sigue en los de llegar (ir a un sitio) y en los de sigilo."""
+		o = self.objetivo_actual()
+		if self.raso is None or o is None or self.jefe_id is None:
+			return False
+		return bool(o.get("seguir_jefe", o["tipo"] in ("llegar", "sigilo")))
+
+	def _soldado_raso(self, sim) -> None:
+		"""El jefe bot: se elige (o se releva si cae), va hacia el objetivo actual y espera a quien juega si se queda atrás;
+		los demás de la escuadra le siguen a él. Al empezar cada objetivo dice su orden. La misión no depende del jefe:
+		los objetivos se cumplen igual aunque caiga o se atasque, y siempre hay otro que toma el mando."""
+		if sim.t < self._t_raso:
+			return
+		self._t_raso = sim.t + 1.0
+		j = sim.soldados.get(self.jugador_id) if self.jugador_id is not None else None
+		if j is None:
+			return
+		jefe = sim.soldados.get(self.jefe_id) if self.jefe_id is not None else None
+		if jefe is None or not jefe.vivo or getattr(jefe, "incapacitado", False):
+			cand = [b for b in sim.soldados.values() if b.equipo == self.equipo and b.es_bot and b.vivo and not getattr(b, "incapacitado", False)
+					and b.papel not in ("prisionero",)]
+			if not cand:
+				return
+			cand.sort(key=lambda b: (b.escuadra != j.escuadra, math.hypot(b.pos[0] - j.pos[0], b.pos[1] - j.pos[1])))
+			nuevo = cand[0]
+			caido = jefe.nombre if jefe is not None else ""
+			if self.jefe_id is None and self.raso.get("jefe"):
+				nuevo.nombre = str(self.raso["jefe"])
+			self.jefe_id = nuevo.id
+			nuevo.papel = nuevo.papel or "jefe"
+			sim.evento("jefe", para=j.id, quien=nuevo.id, nombre=nuevo.nombre, caido=caido, pos=list(nuevo.pos))
+			jefe = nuevo
+			self._obj_jefe = -1                          # el nuevo jefe repite la orden del objetivo actual
+		o = self.objetivo_actual()
+		if o is None:
+			return
+		if self._obj_jefe != self.actual:
+			self._obj_jefe = self.actual
+			if o.get("orden_jefe"):
+				sim.evento("orden_jefe", para=j.id, quien=jefe.id, nombre=jefe.nombre, texto=o["orden_jefe"], pos=list(jefe.pos))
+		# Adónde va el jefe: al punto del objetivo (los de sin punto, donde está); si quien juega se ha quedado atrás, le espera.
+		destino = list(jefe.pos) if o["tipo"] in SIN_PUNTO else self._punto(sim, o)
+		lejos = j.vivo and math.hypot(j.pos[0] - jefe.pos[0], j.pos[1] - jefe.pos[1]) > float(self.raso.get("espera_m", 35))
+		if lejos and self.jefe_sigue():
+			destino = list(jefe.pos)
+		jefe.orden = {"tipo": "defender", "dato": "", "de": jefe.id, "pos": destino, "t": sim.t, "permanente": True,
+					  **({"sigilo": True} if o["tipo"] == "sigilo" or self.sigilo else {})}
+		for b in sim.soldados.values():
+			if b.equipo == self.equipo and b.es_bot and b.escuadra == j.escuadra and b.id != jefe.id and b.vivo:
+				b.orden = {"tipo": "seguidme", "dato": "", "de": jefe.id, "pos": list(jefe.pos), "t": sim.t, "permanente": True}
 
 	def _pilotos(self, sim) -> None:
 		"""1.4.11 (foro, Def-Leppard: «no encuentro enemigos ni a tiros» en «Los del 303»): en una intercepción, los bots de
@@ -502,6 +560,8 @@ class Mision(Modo):
 			return
 		if self.ficha.get("plantilla") == "intercepcion" or self.ficha.get("pilotos"):
 			self._pilotos(sim)
+		if self.raso is not None:
+			self._soldado_raso(sim)
 		o = self.objetivo_actual()
 		if o is None:
 			return

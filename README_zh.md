@@ -182,8 +182,8 @@
 ### 游玩方式
 
 - **战役：** 二十一个带旁白的战役，含人物、奖章和进度。其中十八个取材于二战与越南战争双方，共 151 个任务（其中五个讲述波兰士兵：从韦斯特普拉特和第 303 中队到卡西诺山、法莱斯和柏林；还有讲述中国士兵、从上海到缅甸的“八年”；另有两个讲述美国在越南：1965 年至 1969 年的陆战队，以及 1970 年至 1972 年的最后岁月）；另三个是原创故事。
-- **历史战役：** 84 场发生在真实地点的战役，从奥马哈海滩、韦斯特普拉特、上海四行仓库、衡阳、斯大林格勒、硫磺岛，到德浪河谷、溪山、奠边府。选择阵营即可开战。
-- **行动：** 二十九场把历史战役串联起来的行动，前后连贯并有增援。
+- **历史战役：** 89 场发生在真实地点的战役，从奥马哈海滩、韦斯特普拉特、上海四行仓库、衡阳、斯大林格勒、硫磺岛，到德浪河谷、溪山、奠边府。选择阵营即可开战。
+- **行动：** 三十场把历史战役串联起来的行动，前后连贯并有增援。
 - **征服与团队对抗**，可在六张内置地图和 73 张历史地图上进行。
 - **自定义快速对局：** 地图最大 4,000 米，双方军队可选，每队最多 64 名士兵，可设时刻、天气和载具。
 - **独立任务**，目标环环相扣（夺取、防守、破坏、救援、渗透、猎杀狙击手……），也可游玩自己创建的任务。
@@ -443,7 +443,7 @@ terceros/               OpenAL Soft 及其许可
 - `herramientas\datos_usmc_vietnam.py`：越南的海军陆战队（1967年4月前使用M14）、其载具，以及1970年起配30发弹匣的XM177。
 - `herramientas\datos_apellidos.py`：各军队（包括模组中的军队）士兵的姓氏。运行 `datos_segunda_guerra.py` 之后，依次运行 `datos_polonia.py`、`datos_china.py`、`datos_usmc_vietnam.py` 和本工具。
 - `herramientas\datos_fisica.py`：真实物理的数据（武器的初速、弹道系数和穿深；载具的质量和分面装甲）。可以按需多次运行；运行任何军队的 `datos_*.py` 之后都要再运行一次。加 `--comprobar` 时只报告是否缺少内容。
-- `herramientas\crear_mapas_historicos.py`：84 场历史战役的地图。
+- `herramientas\crear_mapas_historicos.py`：89 场历史战役的地图。
 - `herramientas\crear_campanas.py [id] [--mod carpeta]`：根据 `herramientas\historia` 中的剧本生成战役（见 [docs/guia_guion_campanas.md](docs/guia_guion_campanas.md)）。
 - `herramientas\crear_perfiles.py`：玩家档案。
 - `herramientas\generar_voces.py --motor <modelo> --idioma es,en [--solo claves] [--narrador] [--mod carpeta]`：录制语音与旁白。

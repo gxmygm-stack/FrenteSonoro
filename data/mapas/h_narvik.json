@@ -1,0 +1,76 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_narvik",
+ "orden": 187,
+ "nombre": "Narvik",
+ "descripcion": "28 de mayo de 1940, con el sol de medianoche. La Brigada de Podhale desembarca en la península de Ankenes, toma las cotas sobre el fiordo y llega a Nyborg mientras cae Narvik: la primera victoria aliada en tierra con polacos.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "costa",
+ "paisaje": "nieve",
+ "tamano": 1400,
+ "semilla": 5825,
+ "relieve": 0.8,
+ "num_banderas": 5,
+ "num_pueblos": 2,
+ "vegetacion": 0.3,
+ "aviacion": true,
+ "armada": true,
+ "blindados": true,
+ "nombres_banderas": [
+  "La playa de Ankenes",
+  "La cota 773",
+  "La cota 275",
+  "Ankenes",
+  "Nyborg"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Polonia",
+   "nacion": "polonia_francia",
+   "vehiculos": {
+    "tanque": "",
+    "caza": "",
+    "bombardero": ""
+   }
+  },
+  "B": {
+   "nombre": "Alemania",
+   "nacion": "alemania_1939",
+   "vehiculos": {
+    "tanque": "",
+    "tanque_pesado": "",
+    "blindado": "",
+    "jeep": "",
+    "caza": "",
+    "destructor": "",
+    "lancha": ""
+   }
+  }
+ },
+ "nombres_pueblos": [
+  "Ankenes",
+  "Nyborg"
+ ],
+ "portaaviones": false,
+ "aniversario": "1940-05-28",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Ankenes",
+   "nombre": "El cementerio de Ankenes",
+   "texto": "En el cementerio de Ankenes descansan soldados de la Brigada de Podhale caídos el 28 de mayo de 1940. El rey Haakon VII concedió a la brigada el cordón con los colores noruegos."
+  }
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "niebla",
+  "estados": {
+   "niebla": 2,
+   "despejado": 3,
+   "nieve": 1
+  }
+ }
+}

@@ -10,9 +10,9 @@
   "zh": "九月"
  },
  "descripcion": {
-  "es": "Septiembre de 1939. Cinco soldados polacos en la primera campaña de la guerra: un cabo en Westerplatte, un ulano en Mokra, un guardia de fronteras en los búnkeres de Wizna, un tranviario en las barricadas de Varsovia y un alférez de caballería en el Bzura. No pueden ganar. Su misión es aguantar.",
-  "en": "September 1939. Five Polish soldiers in the first campaign of the war: a corporal at Westerplatte, an uhlan at Mokra, a border guard in the Wizna bunkers, a tram driver on the Warsaw barricades and a cavalry second lieutenant on the Bzura. They cannot win. Their mission is to hold out.",
-  "zh": "1939年9月。五名波兰士兵，经历这场战争的第一场战役：韦斯特普拉特的一名下士，莫克拉的一名枪骑兵，维兹纳地堡里的一名边防战士，华沙街垒上的一名电车司机，还有布祖拉河畔的一名骑兵少尉。他们赢不了。他们的任务是坚守。"
+  "es": "Septiembre de 1939. Seis soldados polacos en la primera campaña de la guerra: un cabo en Westerplatte, un ulano en Mokra, un motorista de la Brigada Negra en Wysoka, un guardia de fronteras en los búnkeres de Wizna, un tranviario en las barricadas de Varsovia y un alférez de caballería en el Bzura. No pueden ganar. Su misión es aguantar.",
+  "en": "September 1939. Six Polish soldiers in the first campaign of the war: a corporal at Westerplatte, an uhlan at Mokra, a Black Brigade motorcyclist at Wysoka, a border guard in the Wizna bunkers, a tram driver on the Warsaw barricades and a cavalry second lieutenant on the Bzura. They cannot win. Their mission is to hold out.",
+  "zh": "1939年9月。六名波兰士兵，经历这场战争的第一场战役：韦斯特普拉特的一名下士，莫克拉的一名枪骑兵，维索卡“黑旅”的一名摩托兵，维兹纳地堡里的一名边防战士，华沙街垒上的一名电车司机，还有布祖拉河畔的一名骑兵少尉。他们赢不了。他们的任务是坚守。"
  },
  "personajes": [
   {
@@ -58,6 +58,15 @@
     "es": "Alférez del 17.º Regimiento de Ulanos de Wielkopolska, recién salido de la escuela de caballería. Escribe a su madre cartas que no llega a enviar.",
     "en": "A second lieutenant of the 17th Greater Poland Uhlan Regiment, fresh out of cavalry school. He writes letters to his mother that he never manages to send.",
     "zh": "大波兰第十七枪骑兵团的少尉，刚从骑兵学校毕业。他给母亲写信，却总也没能寄出去。"
+   }
+  },
+  {
+   "id": "mazur",
+   "nombre": "Cabo Tadeusz Mazur",
+   "descripcion": {
+    "es": "Motorista del 10.º Regimiento de Cazadores Montados, en la 10.ª Brigada de Caballería de Maczek, la «Brigada Negra». Hijo de un mecánico de Cracovia, lleva la chaqueta de cuero negro de los motoristas y arregla cualquier motor de oído.",
+    "en": "A motorcyclist of the 10th Mounted Rifles Regiment, in Maczek's 10th Cavalry Brigade, the «Black Brigade». The son of a Kraków mechanic, he wears the motorcyclists' black leather jacket and can fix any engine by ear.",
+    "zh": "马切克第10骑兵旅（“黑旅”）第10骑乘步枪团的摩托兵。克拉科夫一名机修工的儿子，穿着摩托兵的黑色皮夹克，凭耳朵就能修好任何发动机。"
    }
   }
  ],
@@ -303,6 +312,130 @@
    "formato": 1,
    "id": "pl_septiembre_3",
    "nombre": {
+    "es": "La niebla de Wysoka",
+    "en": "The Fog of Wysoka",
+    "zh": "维索卡的雾"
+   },
+   "plantilla": "cazacarros",
+   "mapa": "h_wysoka",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_wysoka",
+    "orden": 184,
+    "nombre": "Jordanów y Wysoka",
+    "descripcion": "Del 1 al 3 de septiembre de 1939. La Brigada Negra de Maczek cierra a la 2.ª División Panzer el paso de los Beskides entre Jordanów y Rabka; en la niebla de Wysoka, los Bofors de 37 milímetros paran el primer asalto.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "montana",
+    "tamano": 1400,
+    "semilla": 5845,
+    "relieve": 0.7,
+    "num_banderas": 6,
+    "num_pueblos": 3,
+    "vegetacion": 0.5,
+    "aviacion": false,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Spytkowice",
+     "El puente del Pożoga",
+     "Wysoka, cota 635",
+     "La colina Działek",
+     "La estación de Jordanów",
+     "El río Skawa"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Alemania",
+      "nacion": "alemania_1939",
+      "vehiculos": {
+       "tanque_pesado": ""
+      }
+     },
+     "B": {
+      "nombre": "Polonia",
+      "nacion": "polonia_1939",
+      "vehiculos": {
+       "tanque": "",
+       "tanque_pesado": ""
+      }
+     }
+    },
+    "nombres_pueblos": [
+     "Spytkowice",
+     "Wysoka",
+     "Jordanów"
+    ],
+    "aniversario": "1939-09-02",
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "Wysoka, cota 635",
+      "nombre": "El Bofors del cadete Mróz",
+      "texto": "Desde esta ladera, el cadete Józef Mróz disparó de flanco con su Bofors de 37 milímetros contra los carros que salían de la niebla: los documentos alemanes cuentan entre ocho y catorce vehículos inmovilizados por su pieza."
+     }
+    ],
+    "clima": {
+     "dinamico": true,
+     "inicial": "niebla",
+     "estados": {
+      "niebla": 3,
+      "despejado": 2
+     }
+    }
+   },
+   "equipo_jugador": "B",
+   "dificultad": "facil",
+   "bots": {
+    "B": 10,
+    "A": 8
+   },
+   "tickets": {
+    "B": 210,
+    "A": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "destruir_vehiculos",
+     "cantidad": 2
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 4
+    }
+   ],
+   "semilla": 41007,
+   "briefing": {
+    "es": "Wysoka, 2 de septiembre de 1939. La 10.ª Brigada de Caballería de Maczek, la «Brigada Negra», cierra a la 2.ª División Panzer el paso de los Beskides hacia Jordanów. Con los cañones antitanque Bofors y las tanquetas TKS, destruye los carros que salen de la niebla del arroyo Pożoga y aguanta en las colinas de Wysoka.",
+    "en": "Wysoka, 2 September 1939. Maczek's 10th Cavalry Brigade, the «Black Brigade», bars the 2nd Panzer Division's way through the Beskids towards Jordanów. With the Bofors anti-tank guns and the TKS tankettes, destroy the tanks coming out of the fog of the Pożoga stream and hold the hills of Wysoka.",
+    "zh": "维索卡，1939年9月2日。马切克的第10骑兵旅，即“黑旅”，在贝斯基德山区挡住德军第2装甲师通往约尔达努夫的道路。用博福斯反坦克炮和TKS超轻型坦克，摧毁从波若加溪的雾中冲出的坦克，守住维索卡的山丘。"
+   },
+   "hora": "dia",
+   "clima": "niebla",
+   "capitulo": {
+    "es": "Capítulo 3",
+    "en": "Chapter 3",
+    "zh": "第三章"
+   },
+   "narracion_inicio": {
+    "es": "Las cinco de la mañana. La niebla llena el valle del Pożoga como leche en un cuenco, y Tadeusz Mazur no ve ni la rueda delantera de su moto. Lleva la chaqueta de cuero negro de los motoristas de la brigada, todavía nueva, y huele a aceite y a hierba mojada.\nAyer el regimiento llegó desde Cracovia en camiones, en motos y en tanquetas. Los guardias de fronteras ya habían desmontado el puente del arroyo, y en la ladera de Wysoka los artilleros han enterrado los cañones antitanque entre los surcos, con las bocas apuntando a la niebla.\nAbajo, en Spytkowice, arranca un motor. Luego otro, y diez más. El ruido sube por el valle y no se ve nada: solo se oye cómo se acercan las cadenas.\nEl teniente pasa a su lado agachado. «Mazur, a la colina de Działek. Si nos rodean, será por el bosque.» Tadeusz arranca la moto. Detrás, el primer Bofors dispara, y la niebla se ilumina de naranja un instante.",
+    "en": "Five in the morning. The fog fills the Pożoga valley like milk in a bowl, and Tadeusz Mazur cannot even see the front wheel of his motorcycle. He wears the brigade motorcyclists' black leather jacket, still new, and it smells of oil and wet grass.\nYesterday the regiment came up from Kraków in lorries, on motorcycles and in tankettes. The border guards had already taken the bridge over the stream apart, and on the slope of Wysoka the gunners have dug the anti-tank guns in among the furrows, their muzzles pointing into the fog.\nDown in Spytkowice an engine starts. Then another, and ten more. The noise climbs the valley and nothing can be seen: you only hear the tracks coming closer.\nThe lieutenant goes past him, crouching. “Mazur, to Działek hill. If they get round us, it will be through the wood.” Tadeusz starts the motorcycle. Behind him the first Bofors fires, and for an instant the fog glows orange.",
+    "zh": "早上五点。浓雾像碗里的牛奶一样灌满了波若加河谷，塔德乌什·马祖尔连自己摩托车的前轮都看不见。他穿着旅里摩托兵的黑色皮夹克，还是新的，散发着机油和湿草的气味。\n昨天，团里乘卡车、摩托车和超轻型坦克从克拉科夫赶来。边防军已经拆掉了溪上的桥，在维索卡的山坡上，炮手们把反坦克炮埋进田垄之间，炮口对准浓雾。\n山下的斯皮特科维采，一台发动机响了。接着又一台，然后又是十台。轰鸣声顺着河谷爬上来，什么也看不见：只听得见履带越来越近。\n中尉弯着腰从他身边经过。“马祖尔，去吉亚韦克山。要是他们包抄我们，一定会从树林过来。”塔德乌什发动摩托车。身后，第一门博福斯开火了，浓雾刹那间被映成橙色。"
+   },
+   "narracion_fin": {
+    "es": "A media mañana la niebla se levanta y deja ver los esqueletos de los carros destrozados en la vaguada. Pero los alemanes han rodeado la colina por el bosque, y Wysoka cae. La brigada se repliega solo cuatro kilómetros, hasta el río Skawa, y allí vuelve a cerrar el paso.\nEsa tarde, en Jordanów, alguien oye a un prisionero alemán llamarlos «die Schwarze Brigade», la Brigada Negra, por las chaquetas de cuero. A Tadeusz le gusta el nombre. Todavía no sabe que tendrá que llevarlo muy lejos.",
+    "en": "By mid-morning the fog lifts and shows the skeletons of the wrecked tanks in the hollow. But the Germans have worked round the hill through the wood, and Wysoka falls. The brigade pulls back only four kilometres, to the Skawa river, and there it bars the way again.\nThat afternoon in Jordanów someone hears a German prisoner call them “die Schwarze Brigade”, the Black Brigade, because of the leather jackets. Tadeusz likes the name. He does not yet know how far he will have to carry it.",
+    "zh": "上午过半，雾散了，洼地里露出被打烂的坦克残骸。可德国人已经从树林绕过山丘，维索卡失守。全旅只后撤了四公里，退到斯卡瓦河边，在那里再次封住道路。\n那天下午，在约尔达努夫，有人听见一名德国俘虏把他们叫作“die Schwarze Brigade”，黑旅，因为他们穿着皮夹克。塔德乌什喜欢这个名字。他还不知道，自己将带着这个名字走得很远。"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "pl_septiembre_4",
+   "nombre": {
     "es": "Los búnkeres del Narew",
     "en": "The Narew Bunkers",
     "zh": "纳雷夫河的地堡"
@@ -402,9 +535,9 @@
    "hora": "dia",
    "clima": "despejado",
    "capitulo": {
-    "es": "Capítulo 3",
-    "en": "Chapter 3",
-    "zh": "第三章"
+    "es": "Capítulo 4",
+    "en": "Chapter 4",
+    "zh": "第四章"
    },
    "narracion_inicio": {
     "es": "Dentro del búnker, todo suena dos veces. El disparo y su eco contra el hormigón. Las botas en la escalera de hierro. La respiración de los compañeros, que se acelera cuando se apaga el ventilador.\nCzesław Nowicki pega el ojo a la tronera. Fuera, los pantanos del Biebrza humean con la niebla de la mañana. El puente del Narew ya no existe: los zapadores polacos lo volaron hace dos días, y desde entonces los alemanes buscan un paso. Hoy lo han encontrado, junto a Kurpiki.\nLlegan por la carretera porque el pantano se traga las orugas. Carros, camiones, infantería en fila. Detrás, el silbido de la artillería.\nPor el teléfono de campaña llega la voz tranquila del capitán Raginis. Ha jurado con el teniente Brykalski no abandonar vivo la posición. A sus hombres no les pide lo mismo. Solo les pide tiempo.\n«Nowicki, la ametralladora. Que no se acerquen a las troneras.»\nCzesław tira de la palanca de carga. El cerrojo suena como una puerta que se cierra.",
@@ -419,7 +552,7 @@
   },
   {
    "formato": 1,
-   "id": "pl_septiembre_4",
+   "id": "pl_septiembre_5",
    "nombre": {
     "es": "Tranvías volcados",
     "en": "Overturned Trams",
@@ -525,9 +658,9 @@
     "zh": "华沙，1939年9月8日。德国第四装甲师的坦克开进奥霍塔区，以为首都不会抵抗。赶到格鲁耶茨卡街的街垒，等坦克开进街道，出其不意地向它们开火，并顶住它们的反击。街坊们和你一起战斗。"
    },
    "capitulo": {
-    "es": "Capítulo 4",
-    "en": "Chapter 4",
-    "zh": "第四章"
+    "es": "Capítulo 5",
+    "en": "Chapter 5",
+    "zh": "第五章"
    },
    "narracion_inicio": {
     "es": "Las cinco de la tarde. Ochota huele a gasolina y a pan recién hecho de una panadería que nadie ha cerrado. Marian Lewandowski y sus compañeros del cuarenta regimiento han pasado el día volcando tranvías. Él sabe cómo: conducía uno hasta hace una semana. Se rompen los cristales, el vagón gime y cae de costado con un golpe que hace temblar la calle.\nLos vecinos traen lo que tienen. Muebles, adoquines, sacos de arena, colchones. Una mujer llena botellas de gasolina en el portal de su casa.\nDesde una ventana abierta, una radio repite la voz del alcalde Starzyński. Pide calma. Pide resistencia. Dice que Varsovia no se rendirá.\nEntonces se oye el ruido de cadenas sobre los adoquines, rebotando en las fachadas. Los carros alemanes vienen confiados, en columna, por la calle Grójecka. Detrás de un tranvía volcado, un cañón de setenta y cinco milímetros espera con la boca a la altura de las ruedas.\n«Nadie dispara hasta que yo lo diga», susurra el teniente. Marian cuenta los motores. Cuatro. Cinco. Seis.",
@@ -542,7 +675,7 @@
   },
   {
    "formato": 1,
-   "id": "pl_septiembre_5",
+   "id": "pl_septiembre_6",
    "nombre": {
     "es": "Al otro lado del Bzura",
     "en": "Across the Bzura",
@@ -645,9 +778,9 @@
    "hora": "noche",
    "clima": "despejado",
    "capitulo": {
-    "es": "Capítulo 5",
-    "en": "Chapter 5",
-    "zh": "第五章"
+    "es": "Capítulo 6",
+    "en": "Chapter 6",
+    "zh": "第六章"
    },
    "narracion_inicio": {
     "es": "Noche del nueve de septiembre. El Bzura corre lento y oscuro, con olor a barro y a juncos. Witold Sikora lleva ocho días retrocediendo. Ocho días oyendo que el enemigo está a la izquierda, a la derecha, detrás. Esta noche, por primera vez, la orden es avanzar.\nLos ulanos del diecisiete han desmontado junto al vado. Los caballos resoplan inquietos, y los caballistas les tapan los ollares con la mano. Por delante cruza la infantería, con el agua por la cintura, levantando los fusiles por encima de la cabeza. Nadie habla. Solo se oye el chapoteo de miles de pasos en el agua.\nAl otro lado, los alemanes duermen. No esperan a un ejército que creían derrotado.\nDe pronto empieza la artillería. Los cañones de setenta y cinco disparan todos a la vez y el horizonte se enciende de naranja. Luego llega el grito, que corre por la orilla como una ola: «¡Hurra!».\nWitold desenfunda la pistola. «Naprzód!», grita. ¡Adelante! Y sus hombres lo siguen hacia Łęczyca.",
@@ -662,7 +795,7 @@
   },
   {
    "formato": 1,
-   "id": "pl_septiembre_6",
+   "id": "pl_septiembre_7",
    "nombre": {
     "es": "El bosque de Kampinos",
     "en": "The Kampinos Forest",
@@ -766,9 +899,9 @@
    "hora": "noche",
    "clima": "niebla",
    "capitulo": {
-    "es": "Capítulo 6",
-    "en": "Chapter 6",
-    "zh": "第六章"
+    "es": "Capítulo 7",
+    "en": "Chapter 7",
+    "zh": "第七章"
    },
    "narracion_inicio": {
     "es": "El cruce del Bzura ha sido un infierno. Los aviones han atacado los vados durante todo el día, y en la orilla se han quedado los cañones, los camiones y los carros que el agua no deja pasar. Witold ha cruzado con el agua al pecho, sujetando a su yegua por la brida.\nAhora el bosque los envuelve. Pinos altos, arena blanda que apaga los pasos y una niebla que huele a resina y a humo. Los ulanos marchan en silencio, en fila. De vez en cuando sube una bengala al cielo y la niebla se vuelve blanca como la leche.\nPor los claros se oyen motores alemanes. Patrullas, carros, camiones que buscan a los que huyen. Witold se agacha y aguanta la respiración hasta que el sonido se aleja.\nHace días que nadie duerme. Algunos soldados se quedan dormidos de pie, apoyados en un árbol, y hay que sacudirlos para que sigan.\nAl final del bosque está Varsovia, que todavía resiste. «Un último esfuerzo», murmura el capitán del escuadrón. «Solo uno.»",

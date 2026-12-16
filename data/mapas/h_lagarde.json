@@ -1,0 +1,59 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_lagarde",
+ "orden": 186,
+ "nombre": "Lagarde",
+ "descripcion": "17 y 18 de junio de 1940. La 1.ª División de Granaderos del general Duch defiende el canal del Marne al Rin, en Lorena; de noche, su reserva echa a los alemanes de la cabeza de puente de Lagarde.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "",
+ "tamano": 1200,
+ "semilla": 6554,
+ "relieve": 0.3,
+ "num_banderas": 5,
+ "num_pueblos": 2,
+ "vegetacion": 0.5,
+ "aviacion": false,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Dieuze",
+  "Lagarde",
+  "El canal del Marne al Rin",
+  "El bosque de Réchicourt",
+  "La segunda posición"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Alemania",
+   "nacion": "alemania_1939",
+   "vehiculos": {
+    "tanque": "",
+    "tanque_pesado": ""
+   }
+  },
+  "B": {
+   "nombre": "Polonia",
+   "nacion": "polonia_francia",
+   "vehiculos": {
+    "tanque": ""
+   }
+  }
+ },
+ "nombres_pueblos": [
+  "Lagarde",
+  "Dieuze"
+ ],
+ "aniversario": "1940-06-17",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Lagarde",
+   "nombre": "Lagarde, 17-18 VI 1940",
+   "texto": "Esas palabras están grabadas en la Tumba del Soldado Desconocido de Varsovia. Aquí la 1.ª División de Granaderos defendió el canal dos días; el 21 de junio, el mensaje cifrado «4444» del general Duch la disolvió."
+  }
+ ]
+}

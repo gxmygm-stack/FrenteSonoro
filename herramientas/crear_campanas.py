@@ -68,6 +68,17 @@ def construir(c: dict) -> dict:
 		for o, n in zip(ficha.get("objetivos", []), m.get("nombres_objetivos") or []):
 			if n:
 				o["nombre_objetivo"] = n
+		# 1.4.11 (GitHub, issue 18): misión de soldado raso. «soldado_raso»: {"jefe": "nombre del bot que manda"}; y por
+		# objetivo, en «ordenes_jefe», lo que dice el jefe al empezarlo ({"es", "en", "zh"} y «seguir»: true/false para que
+		# la baliza vaya al jefe o al objetivo; si no se dice, se le sigue en los de llegar y de sigilo).
+		if m.get("soldado_raso"):
+			ficha["soldado_raso"] = m["soldado_raso"]
+			for o, orden in zip(ficha.get("objetivos", []), m.get("ordenes_jefe") or []):
+				if not orden:
+					continue
+				o["orden_jefe"] = {k: v for k, v in orden.items() if k != "seguir"}
+				if "seguir" in orden:
+					o["seguir_jefe"] = bool(orden["seguir"])
 		errores = gm.validar({**ficha, "nombre": nombre_es, "briefing": ""})
 
 		if errores:

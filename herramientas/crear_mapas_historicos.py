@@ -20,7 +20,7 @@ DESTINO = RAIZ / "data" / "mapas"
 NOMBRES = {"eeuu": "Estados Unidos", "usmc": "Cuerpo de Marines", "reino_unido": "Reino Unido", "urss": "Unión Soviética", "alemania": "Alemania",
 		   "japon": "Japón", "italia": "Italia", "eeuu_vietnam": "Estados Unidos", "vietnam_sur": "Vietnam del Sur",
 		   "vietnam_norte": "Vietnam del Norte", "viet_cong": "Viet Cong", "francia_indochina": "Unión Francesa", "australia_vietnam": "Australia y Nueva Zelanda",
-		   "polonia_1939": "Polonia", "polonia_oeste": "Polonia", "polonia_este": "Polonia", "alemania_1939": "Alemania",
+		   "polonia_1939": "Polonia", "polonia_oeste": "Polonia", "polonia_este": "Polonia", "polonia_francia": "Polonia", "alemania_1939": "Alemania",
 		   "china": "China", "china_x": "China", "japon_1937": "Japón", "usmc_vietnam": "Cuerpo de Marines"}
 
 # (id, nombre, descripción, guerra, bioma, paisaje, tamaño, relieve, vegetación, pueblos, [banderas A->B], A, B, {extra})
@@ -316,6 +316,29 @@ M = [
 	("v_kontum", "Kontum", "Mayo de 1972, ofensiva de Pascua. Los carros norvietnamitas atacan la ciudad de las Tierras Altas; los survietnamitas, con asesores estadounidenses, helicópteros con misiles TOW y bombarderos B-52, la sostienen.",
 	 "vietnam", "campo", "", 1400, 0.5, 0.5, 3, ["El aeródromo de Kontum", "La ciudad de Kontum", "El paso de Chu Pao", "La cresta de los Cohetes", "Tan Canh"],
 	 "vietnam_sur", "vietnam_norte", {"nombres_pueblos": ["Kontum", "Tan Canh", "Dak To"], "helicopteros": True, "extra_A": {"vehiculos": {"antiaereo": ""}}, "extra_B": {"vehiculos": {"caza": "", "bombardero": ""}}}),
+	# ---------------------------------------------------------------- Polonia 1939-1945, más batallas (1.4.11, GitHub, issue 4)
+	# Fuentes: adjuntos/investigacion_polonia_1411.md (IPN, historia oficial británica de Narvik, historia local de Mirosławiec).
+	("h_wysoka", "Jordanów y Wysoka", "Del 1 al 3 de septiembre de 1939. La Brigada Negra de Maczek cierra a la 2.ª División Panzer el paso de los Beskides entre Jordanów y Rabka; en la niebla de Wysoka, los Bofors de 37 milímetros paran el primer asalto.",
+	 "segunda_guerra", "campo", "montana", 1400, 0.7, 0.5, 3, ["Spytkowice", "El puente del Pożoga", "Wysoka, cota 635", "La colina Działek", "La estación de Jordanów", "El río Skawa"],
+	 "alemania_1939", "polonia_1939", {"nombres_pueblos": ["Spytkowice", "Wysoka", "Jordanów"], "aviacion": False, "armada": False,
+									   "extra_A": {"vehiculos": {"tanque_pesado": ""}}, "extra_B": {"vehiculos": {"tanque": "", "tanque_pesado": ""}}}),
+	("h_montbard", "Montbard", "La noche del 16 de junio de 1940. La 10.ª Brigada de Caballería Blindada de Maczek, con sus Renault R35, ataca Montbard por el canal de Borgoña para cubrir la retirada francesa; los alemanes vuelan el puente.",
+	 "segunda_guerra", "campo", "", 1200, 0.4, 0.4, 2, ["Savoisy", "Fontaines-les-Sèches", "La entrada de Montbard", "El puente del canal de Borgoña", "El centro de Montbard"],
+	 "polonia_francia", "alemania_1939", {"nombres_pueblos": ["Montbard", "Savoisy"], "aviacion": False, "armada": False,
+										 "extra_B": {"vehiculos": {"tanque": "", "tanque_pesado": "", "blindado": ""}}}),
+	("h_lagarde", "Lagarde", "17 y 18 de junio de 1940. La 1.ª División de Granaderos del general Duch defiende el canal del Marne al Rin, en Lorena; de noche, su reserva echa a los alemanes de la cabeza de puente de Lagarde.",
+	 "segunda_guerra", "campo", "", 1200, 0.3, 0.5, 2, ["Dieuze", "Lagarde", "El canal del Marne al Rin", "El bosque de Réchicourt", "La segunda posición"],
+	 "alemania_1939", "polonia_francia", {"nombres_pueblos": ["Lagarde", "Dieuze"], "aviacion": False, "armada": False,
+										 "extra_A": {"vehiculos": {"tanque": "", "tanque_pesado": ""}}, "extra_B": {"vehiculos": {"tanque": ""}}}),
+	("h_narvik", "Narvik", "28 de mayo de 1940, con el sol de medianoche. La Brigada de Podhale desembarca en la península de Ankenes, toma las cotas sobre el fiordo y llega a Nyborg mientras cae Narvik: la primera victoria aliada en tierra con polacos.",
+	 "segunda_guerra", "costa", "nieve", 1400, 0.8, 0.3, 2, ["La playa de Ankenes", "La cota 773", "La cota 275", "Ankenes", "Nyborg"],
+	 "polonia_francia", "alemania_1939", {"nombres_pueblos": ["Ankenes", "Nyborg"], "aviacion": True, "armada": True, "portaaviones": False,
+										 "extra_A": {"vehiculos": {"tanque": "", "caza": "", "bombardero": ""}},
+										 "extra_B": {"vehiculos": {"tanque": "", "tanque_pesado": "", "blindado": "", "jeep": "", "caza": "", "destructor": "", "lancha": ""}}}),
+	("h_miroslawiec", "La Muralla de Pomerania", "Del 5 al 10 de febrero de 1945. El 1.er Ejército Polaco rompe la Muralla de Pomerania entre los lagos y, al atardecer del 10, sus IS-2 y T-34 entran en Mirosławiec, donde un 88 escondido junto al cementerio les esperaba.",
+	 "segunda_guerra", "campo", "nieve", 1400, 0.3, 0.5, 3, ["Zdbice", "El istmo de Morzyca", "Nadarzyce", "Piecnik", "El cementerio de Mirosławiec", "Mirosławiec"],
+	 "polonia_este", "alemania", {"nombres_pueblos": ["Mirosławiec", "Nadarzyce", "Zdbice"], "aviacion": False, "armada": False,
+								  "extra_A": {"vehiculos": {"lanzacohetes_movil": ""}}, "extra_B": {"vehiculos": {"tanque": "", "tanque_pesado": "", "antiaereo": "flak_88"}}}),
 ]
 
 
@@ -334,6 +357,7 @@ ANIVERSARIOS = {
 	"v_starlite": "1965-08-18", "v_hastings": "1966-07-15", "v_con_thien": "1967-07-02", "v_swift": "1967-09-04", "v_dai_do": "1968-04-30",
 	"v_dewey_canyon": "1969-01-22", "v_fishhook": "1970-05-01", "v_ripcord": "1970-07-01", "v_lam_son": "1971-02-08", "v_mary_ann": "1971-03-28",
 	"v_kontum": "1972-05-14",
+	"h_wysoka": "1939-09-02", "h_montbard": "1940-06-16", "h_lagarde": "1940-06-17", "h_narvik": "1940-05-28", "h_miroslawiec": "1945-02-10",
 	"h_westerplatte": "1939-09-01", "h_mokra": "1939-09-01", "h_wizna": "1939-09-07", "h_varsovia_1939": "1939-09-08", "h_bzura": "1939-09-09",
 	"h_kampinos": "1939-09-17", "h_inglaterra_1940": "1940-08-30", "h_gazala": "1941-12-15", "h_piedimonte": "1944-05-20", "h_ancona": "1944-07-17",
 	"h_bolonia": "1945-04-09", "h_falaise": "1944-08-08", "h_driel": "1944-09-21", "h_breda": "1944-10-28", "h_lenino": "1943-10-12",
@@ -430,6 +454,11 @@ LUGARES = {
 	"h_songshan": ("La cumbre Zigaodi", "Los cráteres de las minas", "Los zapadores chinos cavaron túneles bajo los fortines japoneses de esta cumbre. El veinte de agosto de mil novecientos cuarenta y cuatro hicieron estallar unas tres toneladas de explosivo, y los cráteres siguen abiertos."),
 	"h_hunan_occidental": ("Longtansi", "La bandera del Tigre Volador", "En mayo de mil novecientos cuarenta y cinco, la 51.ª División sostuvo Longtansi contra el avance japonés hacia Zhijiang, y por ello recibió la bandera del Tigre Volador."),
 	"h_myitkyina": ("El aeródromo del oeste", "La pista tomada", "El diecisiete de mayo de mil novecientos cuarenta y cuatro, los chinos y los Merodeadores cayeron por sorpresa sobre esta pista. La contraseña para avisar de que la tenían era «Merchant of Venice», el mercader de Venecia."),
+	"h_wysoka": ("Wysoka, cota 635", "El Bofors del cadete Mróz", "Desde esta ladera, el cadete Józef Mróz disparó de flanco con su Bofors de 37 milímetros contra los carros que salían de la niebla: los documentos alemanes cuentan entre ocho y catorce vehículos inmovilizados por su pieza."),
+	"h_montbard": ("El puente del canal de Borgoña", "El puente volado", "Los alemanes volaron este puente sobre el canal de Borgoña la noche del 16 de junio de 1940, mientras los polacos de Maczek tomaban el pueblo. En 2026 Montbard dio a una de sus calles el nombre del general."),
+	"h_lagarde": ("Lagarde", "Lagarde, 17-18 VI 1940", "Esas palabras están grabadas en la Tumba del Soldado Desconocido de Varsovia. Aquí la 1.ª División de Granaderos defendió el canal dos días; el 21 de junio, el mensaje cifrado «4444» del general Duch la disolvió."),
+	"h_narvik": ("Ankenes", "El cementerio de Ankenes", "En el cementerio de Ankenes descansan soldados de la Brigada de Podhale caídos el 28 de mayo de 1940. El rey Haakon VII concedió a la brigada el cordón con los colores noruegos."),
+	"h_miroslawiec": ("Mirosławiec", "El tiro de Jurkowski", "Aquí el soldado Andrzej Jurkowski, telefonista, derribó un avión alemán con su fusil durante el asalto del 10 de febrero de 1945, y recibió la Cruz al Valor."),
 }
 
 # 1.4.8: más lugares escondidos en algunas batallas: (bandera cercana, nombre, texto, sonido que se oye de cerca o None).
@@ -504,6 +533,9 @@ CLIMAS = {
 	"h_hengyang": {"dinamico": True, "inicial": "despejado", "estados": {"despejado": 3, "lluvia": 2, "tormenta": 1}},     # verano, con lluvia
 	"h_songshan": {"dinamico": True, "inicial": "lluvia", "estados": {"lluvia": 4, "niebla": 2, "despejado": 1}},         # monzón
 	"h_hunan_occidental": {"dinamico": True, "inicial": "lluvia", "estados": {"lluvia": 3, "niebla": 2, "despejado": 2}},  # primavera lluviosa
+	"h_wysoka": {"dinamico": True, "inicial": "niebla", "estados": {"niebla": 3, "despejado": 2}},
+	"h_narvik": {"dinamico": True, "inicial": "niebla", "estados": {"niebla": 2, "despejado": 3, "nieve": 1}},
+	"h_miroslawiec": {"dinamico": True, "inicial": "despejado", "estados": {"despejado": 3, "nieve": 2}},
 }
 
 

@@ -11,8 +11,10 @@ multi("disparo_ppd", 675603, [(3.076, 0.53), (5.634, 0.34)])
 NOTE["disparo_ppd"] = "Último disparo de dos ráfagas de un subfusil Thompson (biblioteca antigua), de cadencia más lenta, no del PPD soviético."
 
 # Ametralladora ligera, fusil anticarro y pistola
-multi("disparo_lahti_saloranta", 486042, [(8.050, 1.0), (1.080, 0.74)])
-NOTE["disparo_lahti_saloranta"] = "Último disparo de dos ráfagas de un fusil ametrallador Browning BAR (biblioteca antigua), arma de la misma clase; no es el Lahti-Saloranta M/26."
+# 1.4.11: las tomas de antes (craigsmith, colección «R12») llevaban una voz.
+a("disparo_lahti_saloranta", 482121, 0.07, 0.115)
+a("disparo_lahti_saloranta__2", 482122, 0.10, 0.095)
+NOTE["disparo_lahti_saloranta"] = "Primer disparo de dos ráfagas de ametralladora de vídeos del ejército de Estados Unidos (dominio público); no es el Lahti-Saloranta M/26, del que no hay grabación CC0."
 a("disparo_lahti_l39", 668071, 0.0, 1.9)
 a("disparo_lahti_l39__2", 675659, 0.0, 2.3)
 NOTE["disparo_lahti_l39"] = "Disparo real de un fusil del calibre .50 BMG en exterior y de un «rifle para elefantes» (biblioteca antigua): lo más grande y grave disponible en CC0; no es el L-39 de 20 mm."

@@ -9,7 +9,7 @@ All important changes to Sound Front are recorded here. The format follows the i
 - Two new campaigns, researched with the official histories of the USMC History Division and the Army Center of Military History (adjuntos/investigacion_vietnam_1411.md), with recorded narration in Spanish and English and texts in Chinese:
   - "Marines in the North" (vn_marines, 6 missions): a Marine platoon in I Corps from 1965 to 1969: Van Tuong (Starlite), Helicopter Valley (Hastings), the Marketplace near Con Thien (Buffalo), the night at Dong Son (Swift), Dai Do and Route 922 (Dewey Canyon).
   - "The Last Years" (vn_ultimos, 6 missions): from 1970 to 1972, Cambodia's Fishhook, Ripcord, Lam Son 719, Mary Ann and, as the radioman of an advisory team with the South Vietnamese ("aliados"), An Loc and Kontum.
-- Eleven new historical battles (84 in all), with flags at real places, weather, date and a hidden historical site each: Van Tuong, the Song Ngan Valley, Con Thien, the Que Son Valley, Dai Do, the Da Krong Valley, the Fishhook, Ripcord, Route 9 to Laos, Mary Ann and Kontum. Without North Vietnamese fighters, which did not fly over those battles ("extra_B": no fighter or bomber; also in the An Loc mission).
+- Eleven new historical battles (89 in all), with flags at real places, weather, date and a hidden historical site each: Van Tuong, the Song Ngan Valley, Con Thien, the Que Son Valley, Dai Do, the Da Krong Valley, the Fishhook, Ripcord, Route 9 to Laos, Mary Ann and Kontum. Without North Vietnamese fighters, which did not fly over those battles ("extra_B": no fighter or bomber; also in the An Loc mission).
 - Four new operations (29 in all): "The Marines on the Coast", "The Demilitarised Zone", "Cambodia and the A Shau" and "The Last Battles".
 - New army "Marine Corps (Vietnam)" (usmc_vietnam, herramientas/datos_usmc_vietnam.py): its rifle, "m16a1_usmc", is the M14 before 1 April 1967 ("variantes_antes_de", datos.arma_de_fecha); M40 sniper rifle; LVTP-5 amphibian tractor, CH-46 Sea Knight helicopter, UH-1E gunship and A-4 Skyhawk; no Sheridan.
 - New sound motor_helicoptero_tandem for the CH-46 (falling back to the Huey's), synthetic and with a real CC0 recording of a Chinook in the real pack.
@@ -58,6 +58,10 @@ All important changes to Sound Front are recorded here. The format follows the i
 - On foot towards a vehicle or a teammate, the beacon takes you to about 3.5 metres, where you can already get in with E, and for the last metres it plays from the destination itself. Before, it went silent at 6 metres and you had to find the vehicle by hand (tyrion-lannister).
 - The dangerous-edge warning checks the way you are walking, also sideways or backwards, not only where you are looking (tyrion-lannister, who fell off a church roof).
 
+### Shots that said "eh" (forum, tyrion-lannister, Jonathan_Morgenstern and miguelo)
+
+- The Browning M1919 (and the Polish ckm wz. 30 machine gun, which uses its sound), the Chauchat in the Great War mod and the Lahti-Saloranta in the Winter War mod used takes from an old effects library with a voice in them. They are now real recordings with no voices: for the Browning, an M240 recorded by the US Army (public domain) and a light machine gun recorded at a range; for the Chauchat, a US Army machine gun 8 % slower and deeper; and for the Lahti-Saloranta, the first shot of those bursts. There is no freely licensed recording of any of those three weapons. Credits and recipes updated.
+
 ### Vehicles and air combat (forum, Def-Leppard and miguelo; Héctor: "do it all")
 
 - The BMW R75 sidecar motorcycle in the German army, from 1941: driver, a gunner with an MG 34 in the sidecar and a third man behind. It appears at their bases, next to the Kübelwagens. With its boxer engine: synthetic and, in the real sound pack, a CC0 recording of a two-cylinder BMW.
@@ -66,9 +70,29 @@ All important changes to Sound Front are recorded here. The format follows the i
 - The Battle of Britain map is now 2.6 kilometres instead of 1.8: with a fighter you kept leaving the battlefield.
 - More combat between vehicles: bot fighters go for enemy aircraft first, and tanks for enemy tanks.
 
+### More Poland (GitHub, issue 4, MichalBrajer123)
+
+Research in adjuntos/investigacion_polonia_1411.md (IPN, the British official history of Narvik, the local history of Mirosławiec).
+
+- Five new historical battles: Jordanów and Wysoka (September 1939, Maczek's Black Brigade against the 2nd Panzer Division, in fog), Montbard (June 1940, at night), Lagarde (June 1940, General Duch's grenadiers), Narvik (May 1940, the Podhale Brigade under the midnight sun) and the Pomeranian Wall (February 1945, at dusk, in snow). Each with its hidden historical place.
+- Three new campaign missions, with recorded narration in Spanish and English and texts in Chinese: «The Fog of Wysoka» in «September», «Montbard» at the start of «The Mace» and «The Causeway at Mirosławiec» in «From Lenino to Berlin». A new character, Corporal Tadeusz Mazur, a Black Brigade motorcyclist, links Wysoka and Montbard. The missions that came after move up one place; if you had the campaign under way you may have to replay one.
+- A new army, «Poland (1940)», with the French equipment: MAS 36 rifle, FM 24/29 light machine gun, Model 1914 Hotchkiss machine gun, Renault R35 tank and the destroyer ORP Grom.
+- Operations: «From Narvik to the Desert» (formerly «From the Skies of London to the Desert») now starts at Narvik and Montbard, and a new one, «The Forgotten Fronts»: Wysoka, Lagarde and the Pomeranian Wall. There are now 30.
+
+### Private soldier missions (GitHub, issue 18, MichalBrajer123)
+
+- In some campaign missions you are not in command: a named comrade leads, goes towards each objective, gives you the order over the radio when it starts and waits for you if you fall behind. The beacon goes to their side while you have to follow them; your squad follows them and the orders menu reminds you who is in command. If they fall, another takes over. Objectives are completed just the same if the leader falls or gets stuck.
+- The first two, in the «Sixty-Three Days» campaign of the «La resistencia» mod: Gęsiówka, following «Felek», and the sewers, following Irena «Kropka».
+- For campaign makers: in the script, «soldado_raso» with the leader's name and, per objective, «ordenes_jefe» with what they say and whether to follow them.
+
+### Gamepad (forum, Def-Leppard)
+
+- When you change weapon the game always says which one you draw, also with RB on the gamepad and with the next-weapon key.
+- When you let go of the right stick after turning on foot, the game says which way you are facing, as when you let go of the arrows.
+
 ### Tests
 
-- pruebas/test_1411_obras_m16.py, test_1411_nombres_teclas.py, test_1411_actualizador_reintento.py, test_1411_tutoriales_issue17.py, test_1411_aterrizaje_automatico.py, test_1411_foro_97_124.py and test_1411_vehiculos_nuevos.py (and the existing map, operation and campaign tests, which already cover the 84 maps and 29 operations).
+- pruebas/test_1411_obras_m16.py, test_1411_nombres_teclas.py, test_1411_actualizador_reintento.py, test_1411_tutoriales_issue17.py, test_1411_aterrizaje_automatico.py, test_1411_foro_97_124.py, test_1411_vehiculos_nuevos.py and test_1411_soldado_raso.py (and the existing map, operation and campaign tests, which already cover the 89 maps and 30 operations).
 
 ## 1.4.10, 2026-12-14
 

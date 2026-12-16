@@ -180,8 +180,8 @@ Desde la 1.4.8 el juego tiene su propia física, la misma en el juego sin conexi
 ### Formas de jugar
 
 - **Campañas:** veintiuna campañas narradas, con personajes, medallas y progreso. Dieciocho son de los dos bandos de la Segunda Guerra Mundial y de Vietnam, con 151 misiones (cinco de ellas, de los soldados polacos: de Westerplatte y el escuadrón 303 a Monte Cassino, Falaise y Berlín; y «Ocho años», de los soldados chinos, de Shanghái a Birmania y a las montañas de Hunan en 1945; y dos más de Estados Unidos en Vietnam: los marines de 1965 a 1969 y los últimos años, de 1970 a 1972), y tres son historias originales.
-- **Batallas históricas:** 84 batallas en lugares reales, de la Playa de Omaha, Westerplatte, el almacén Sihang de Shanghái, Hengyang, Stalingrado o Iwo Jima a Ia Drang, Khe Sanh o Dien Bien Phu. Eliges bando y juegas.
-- **Operaciones:** veintinueve operaciones que encadenan batallas históricas, con continuidad entre una y otra y refuerzos.
+- **Batallas históricas:** 89 batallas en lugares reales, de la Playa de Omaha, Westerplatte, el almacén Sihang de Shanghái, Hengyang, Stalingrado o Iwo Jima a Ia Drang, Khe Sanh o Dien Bien Phu. Eliges bando y juegas.
+- **Operaciones:** treinta operaciones que encadenan batallas históricas, con continuidad entre una y otra y refuerzos.
 - **Conquista y combate por equipos**, en seis mapas de serie y en los 73 históricos.
 - **Partida rápida a medida:** mapa de hasta 4.000 metros, ejército de cada bando, hasta 64 soldados por equipo, hora, tiempo y vehículos.
 - **Misiones sueltas** con objetivos encadenados (capturar, defender, sabotear, rescatar, infiltrarse, cazar francotiradores...) y las que crees tú.
@@ -441,7 +441,7 @@ La compilación vuelve a pasar las pruebas y además arranca el juego compilado 
 - `herramientas\datos_usmc_vietnam.py`: el Cuerpo de Marines en Vietnam (con el M14 antes de abril de 1967), sus vehículos y la XM177 con cargador de 30 desde 1970.
 - `herramientas\datos_apellidos.py`: los apellidos de los soldados de cada ejército, también los de los mods. Tras `datos_segunda_guerra.py`, se ejecutan `datos_polonia.py`, `datos_china.py`, `datos_usmc_vietnam.py` y esta.
 - `herramientas\datos_fisica.py`: los datos de la física realista (velocidad de salida, coeficiente balístico y penetración de las armas; masa y blindaje por caras de los vehículos). Se puede pasar las veces que haga falta; hay que pasarla de nuevo después de cualquier `datos_*.py` de ejércitos. Con `--comprobar` solo dice si falta algo.
-- `herramientas\crear_mapas_historicos.py`: los mapas de las 84 batallas históricas.
+- `herramientas\crear_mapas_historicos.py`: los mapas de las 89 batallas históricas.
 - `herramientas\crear_campanas.py [id] [--mod carpeta]`: campañas a partir de los guiones de `herramientas\historia` (ver [docs/guia_guion_campanas.md](docs/guia_guion_campanas.md)).
 - `herramientas\crear_perfiles.py`: los perfiles de jugador.
 - `herramientas\generar_voces.py --motor <modelo> --idioma es,en [--solo claves] [--narrador] [--mod carpeta]`: voces grabadas y narración.

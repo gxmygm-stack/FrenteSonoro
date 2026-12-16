@@ -173,7 +173,7 @@
    "capitulo": {
     "es": "Capítulo 1",
     "en": "Chapter 1",
-    "zh": "第1章"
+    "zh": "第一章"
    },
    "narracion_inicio": {
     "es": "Doce de octubre de mil novecientos cuarenta y tres. La niebla es tan espesa que Bronisław Pawłowski no ve al hombre que tiene a tres pasos. Solo lo oye: el tintineo de una cantimplora, una tos, alguien que reza en voz baja.\nAl amanecer, un batallón ha salido a tantear las líneas alemanas. Ha vuelto la mitad. El mayor que lo mandaba lo ha dicho sin rodeos: la mitad de su batallón ya no existe.\nAhora la artillería tiene que abrir paso. Pero la niebla la ha retrasado una hora, y cuando por fin empieza, con el aullido de los lanzacohetes, dura menos de lo previsto. Los alemanes, refugiados en sus búnkeres, vuelven a sus ametralladoras antes de que lleguen los polacos.\nDelante está el Miereja, un río pequeño en un valle de barro y juncos. Detrás, las aldeas de Trygubowa y Połzuchy, y la colina fortificada.\nEl teniente Bielecki se pone delante de la sección. «Detrás de mí. Y no os paréis en el barro.»\nA las diez, la orden. Bronisław se levanta con el fusil en las manos y corre hacia la niebla. Desde la otra orilla, las ametralladoras empiezan a cantar.",
@@ -189,6 +189,140 @@
   {
    "formato": 1,
    "id": "pl_lenino_berlin_2",
+   "nombre": {
+    "es": "El terraplén de Mirosławiec",
+    "en": "The Causeway at Mirosławiec",
+    "zh": "米罗斯瓦维茨的路堤"
+   },
+   "plantilla": "asalto",
+   "mapa": "h_miroslawiec",
+   "ficha_mapa": {
+    "formato": 1,
+    "generador": 1,
+    "id": "h_miroslawiec",
+    "orden": 188,
+    "nombre": "La Muralla de Pomerania",
+    "descripcion": "Del 5 al 10 de febrero de 1945. El 1.er Ejército Polaco rompe la Muralla de Pomerania entre los lagos y, al atardecer del 10, sus IS-2 y T-34 entran en Mirosławiec, donde un 88 escondido junto al cementerio les esperaba.",
+    "guerra": "segunda_guerra",
+    "historico": true,
+    "bioma": "campo",
+    "paisaje": "nieve",
+    "tamano": 1400,
+    "semilla": 11607,
+    "relieve": 0.3,
+    "num_banderas": 6,
+    "num_pueblos": 3,
+    "vegetacion": 0.5,
+    "aviacion": false,
+    "armada": false,
+    "blindados": true,
+    "nombres_banderas": [
+     "Zdbice",
+     "El istmo de Morzyca",
+     "Nadarzyce",
+     "Piecnik",
+     "El cementerio de Mirosławiec",
+     "Mirosławiec"
+    ],
+    "orden_banderas": true,
+    "equipos": {
+     "A": {
+      "nombre": "Polonia",
+      "nacion": "polonia_este",
+      "vehiculos": {
+       "lanzacohetes_movil": ""
+      }
+     },
+     "B": {
+      "nombre": "Alemania",
+      "nacion": "alemania",
+      "vehiculos": {
+       "tanque": "",
+       "tanque_pesado": "",
+       "antiaereo": "flak_88"
+      }
+     }
+    },
+    "nombres_pueblos": [
+     "Mirosławiec",
+     "Nadarzyce",
+     "Zdbice"
+    ],
+    "aniversario": "1945-02-10",
+    "secretos": [
+     {
+      "tipo": "lugar",
+      "cerca": "Mirosławiec",
+      "nombre": "El tiro de Jurkowski",
+      "texto": "Aquí el soldado Andrzej Jurkowski, telefonista, derribó un avión alemán con su fusil durante el asalto del 10 de febrero de 1945, y recibió la Cruz al Valor."
+     }
+    ],
+    "clima": {
+     "dinamico": true,
+     "inicial": "despejado",
+     "estados": {
+      "despejado": 3,
+      "nieve": 2
+     }
+    }
+   },
+   "equipo_jugador": "A",
+   "dificultad": "normal",
+   "bots": {
+    "A": 12,
+    "B": 14
+   },
+   "tickets": {
+    "A": 150,
+    "B": 150
+   },
+   "tiempo_limite": 0,
+   "objetivos": [
+    {
+     "tipo": "capturar",
+     "bandera": 2
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 1
+    },
+    {
+     "tipo": "capturar",
+     "bandera": 3
+    },
+    {
+     "tipo": "defender",
+     "bandera": 3,
+     "segundos": 90
+    }
+   ],
+   "semilla": 45006,
+   "briefing": {
+    "es": "Mirosławiec, 10 de febrero de 1945. El 1.er Ejército Polaco ha roto la Muralla de Pomerania entre los lagos. Al atardecer, los T-34 y los IS-2 avanzan hacia la ciudad por un terraplén entre ciénagas, con los fusileros encima. Toma Mirosławiec y abre el camino del Báltico.",
+    "en": "Mirosławiec, 10 February 1945. The Polish 1st Army has broken through the Pomeranian Wall between the lakes. At dusk the T-34s and IS-2s advance on the town along a causeway between marshes, with the riflemen on top. Take Mirosławiec and open the road to the Baltic.",
+    "zh": "米罗斯瓦维茨，1945年2月10日。波兰第1集团军已在湖泊之间突破波美拉尼亚壁垒。黄昏时分，T-34和IS-2载着步兵，沿着沼泽间的一条路堤向城镇推进。拿下米罗斯瓦维茨，打开通往波罗的海的道路。"
+   },
+   "hora": "atardecer",
+   "clima": "despejado",
+   "capitulo": {
+    "es": "Capítulo 2",
+    "en": "Chapter 2",
+    "zh": "第二章"
+   },
+   "narracion_inicio": {
+    "es": "Diez de febrero de mil novecientos cuarenta y cinco. El deshielo ha convertido los campos en barro, y Bronisław Pawłowski va sentado encima de un T-34, agarrado a una barra de la torreta, con las botas empapadas. El sol bajo de la tarde le da en la cara y apenas le deja ver.\nHace cinco días rompieron la Muralla de Pomerania entre dos lagos helados, de fortín en fortín. Desde entonces no han dormido más de tres horas seguidas.\nEl carro sale del bosque. Delante, la carretera de Mirosławiec corre por un terraplén estrecho entre ciénagas, sin un árbol ni una zanja donde esconderse. A lo lejos se ven los tejados de la ciudad y la tapia de un cementerio.\nEl tanquista golpea dos veces la escotilla: «Agarraos». Bronisław no sabe todavía que, junto a esa tapia, los espera un cañón de 88.",
+    "en": "The tenth of February, nineteen forty-five. The thaw has turned the fields to mud, and Bronisław Pawłowski is sitting on top of a T-34, holding on to a rail on the turret, his boots soaked. The low afternoon sun shines in his face and he can hardly see.\nFive days ago they broke through the Pomeranian Wall between two frozen lakes, bunker by bunker. Since then they have not slept more than three hours at a stretch.\nThe tank comes out of the wood. Ahead, the road to Mirosławiec runs along a narrow causeway between marshes, without a tree or a ditch to hide in. In the distance he can see the roofs of the town and the wall of a cemetery.\nThe tank man bangs twice on the hatch: “Hold on.” Bronisław does not yet know that an 88 is waiting for them by that wall.",
+    "zh": "1945年2月10日。解冻把田野变成了烂泥，布罗尼斯瓦夫·帕夫沃夫斯基坐在一辆T-34上，抓着炮塔上的扶手，靴子全湿透了。午后低垂的太阳直射在他脸上，几乎让他睁不开眼。\n五天前，他们在两个冰封的湖泊之间突破了波美拉尼亚壁垒，一个碉堡接一个碉堡地打。从那以后，他们连续睡觉从没超过三个小时。\n坦克驶出树林。前方，通往米罗斯瓦维茨的公路沿着沼泽间一条狭窄的路堤延伸，没有一棵树，也没有一道可以藏身的沟。远处能看见城里的屋顶和一座墓地的围墙。\n坦克兵在舱盖上敲了两下：“抓紧。”布罗尼斯瓦夫还不知道，那道围墙边有一门88炮正在等着他们。"
+   },
+   "narracion_fin": {
+    "es": "Hacia las nueve de la noche, Mirosławiec es polaca. En el terraplén quedan cuatro carros quemados y otros cuatro atascados en la ciénaga; en las calles, los tubos vacíos de los Panzerfaust. Un telefonista, Andrzej Jurkowski, ha derribado un avión con su fusil, y los soldados se lo cuentan unos a otros sin terminar de creerlo.\nBronisław duerme esa noche en un sótano, sentado, con el fusil entre las rodillas. Por la mañana el ejército sigue hacia el norte. Al final del camino está el mar, y una ciudad que se llama Kołobrzeg.",
+    "en": "By nine at night Mirosławiec is Polish. On the causeway lie four burnt-out tanks and four more stuck in the marsh; in the streets, the empty tubes of the Panzerfausts. A telephonist, Andrzej Jurkowski, has shot down an aircraft with his rifle, and the soldiers tell each other the story without quite believing it.\nThat night Bronisław sleeps in a cellar, sitting up, with his rifle between his knees. In the morning the army moves on northwards. At the end of the road is the sea, and a town called Kołobrzeg.",
+    "zh": "晚上九点左右，米罗斯瓦维茨落入波兰人手中。路堤上留下四辆烧毁的坦克，还有四辆陷在沼泽里；街上散落着铁拳火箭筒的空管。一名电话兵安杰伊·尤尔科夫斯基用步枪打下了一架飞机，士兵们互相讲着这件事，谁都不太敢相信。\n那天夜里，布罗尼斯瓦夫在一个地窖里坐着睡觉，步枪夹在两膝之间。第二天早上，部队继续向北推进。路的尽头是大海，还有一座名叫科沃布热格的城市。"
+   }
+  },
+  {
+   "formato": 1,
+   "id": "pl_lenino_berlin_3",
    "nombre": {
     "es": "Los cuarteles y la estación",
     "en": "The Barracks and the Station",
@@ -288,9 +422,9 @@
    "hora": "dia",
    "clima": "despejado",
    "capitulo": {
-    "es": "Capítulo 2",
-    "en": "Chapter 2",
-    "zh": "第2章"
+    "es": "Capítulo 3",
+    "en": "Chapter 3",
+    "zh": "第三章"
    },
    "narracion_inicio": {
     "es": "Marzo de mil novecientos cuarenta y cinco. Un viento helado llega del Báltico con olor a sal y a humo. Bronisław Pawłowski no había visto el mar en su vida. Ahora lo oye detrás de los tejados: un rumor grave y constante que no se parece a nada.\nKołobrzeg, Kolberg para los alemanes, es una ciudad de ladrillo rojo con una gran iglesia gótica, un puerto y una playa de balneario. Está llena de refugiados que esperan barcos. Y la han declarado fortaleza: hay que tomarla casa por casa.\nHan caído los cuarteles del anillo exterior. Ahora el camino sigue hacia la estación. Allí, dicen, hay un tren blindado alemán que dispara desde la vía y se esconde entre los vagones.\nDetrás de Bronisław, un carro pesado IS-2 hace temblar los adoquines. Cuando dispara, se rompen los cristales de toda la calle.\nEl teniente Bielecki señala una esquina con el subfusil. «Primero los cañones de asalto. Después el tren. Los carros solos no pueden: en los sótanos los esperan con lanzagranadas. Vosotros sois sus ojos.»",
@@ -305,7 +439,7 @@
   },
   {
    "formato": 1,
-   "id": "pl_lenino_berlin_3",
+   "id": "pl_lenino_berlin_4",
    "nombre": {
     "es": "Las bodas con el mar",
     "en": "The Wedding to the Sea",
@@ -418,9 +552,9 @@
    "hora": "noche",
    "clima": "despejado",
    "capitulo": {
-    "es": "Capítulo 3",
-    "en": "Chapter 3",
-    "zh": "第3章"
+    "es": "Capítulo 4",
+    "en": "Chapter 4",
+    "zh": "第四章"
    },
    "narracion_inicio": {
     "es": "Noche del diecisiete de marzo. La ciudad casi no existe. La gran iglesia ha perdido el tejado, y del casco viejo solo quedan fachadas con las ventanas vacías, como caras sin ojos.\nBronisław avanza pegado a la pared con su pelotón. Cada pocos minutos sube una bengala y todo se vuelve blanco: los escombros, los cables caídos, la nieve sucia. Luego, otra vez la oscuridad.\nPor delante, en el puerto, se oyen motores de barco y sirenas. Los alemanes se marchan por mar, y unos pocos miles se han quedado para cubrirlos. Desde el fuerte junto al faro, sus cañones barren las calles que bajan al agua.\nHelena Stępień va con ellos esta noche, con la bolsa de sanitaria al hombro. Bronisław la oye respirar a su espalda, rápida, entrecortada.\n«Cuando caiga el fuerte, se acabó», dice en voz baja el teniente Bielecki. «Después, el mar.»\nBronisław piensa en esa palabra. El mar. Su padre nunca lo vio. Su abuelo tampoco. Polonia tuvo un trocito de costa durante unos veinte años y lo perdió en septiembre de mil novecientos treinta y nueve.",
@@ -435,7 +569,7 @@
   },
   {
    "formato": 1,
-   "id": "pl_lenino_berlin_4",
+   "id": "pl_lenino_berlin_5",
    "nombre": {
     "es": "Siekierki",
     "en": "Siekierki",
@@ -537,9 +671,9 @@
    "hora": "noche",
    "clima": "niebla",
    "capitulo": {
-    "es": "Capítulo 4",
-    "en": "Chapter 4",
-    "zh": "第4章"
+    "es": "Capítulo 5",
+    "en": "Chapter 5",
+    "zh": "第五章"
    },
    "narracion_inicio": {
     "es": "Dieciséis de abril, hacia las cuatro de la mañana. La orilla del Oder está a oscuras, y el río suena ancho y lento, lleno de remolinos. Entonces empieza la artillería. Miles de cañones, de norte a sur, todos a la vez. El cielo se vuelve rojo, y el agua refleja el fuego como si el río ardiera.\nBronisław Pawłowski está agachado en una barca de madera con otros diez hombres. Le tiemblan las manos, y no es de frío. Los zapadores empujan la barca al agua y empiezan a remar.\nA mitad del río, las ametralladoras alemanas abren fuego desde el dique de la otra orilla. Las balas levantan columnas de agua alrededor. Una barca de al lado se da la vuelta. Se oyen gritos, y luego ya no se oyen.\nMuy al sur, a lo lejos, retumba el ataque contra las colinas de Seelow. Aquí, en Siekierki, los polacos tienen su propia guerra.\nLa barca toca fondo. Bronisław salta al agua helada, hasta las rodillas, y corre hacia el dique. El teniente Bielecki ya está arriba, gritando. «Naprzód! ¡Adelante!»",
@@ -554,7 +688,7 @@
   },
   {
    "formato": 1,
-   "id": "pl_lenino_berlin_5",
+   "id": "pl_lenino_berlin_6",
    "nombre": {
     "es": "La bandera del ángel",
     "en": "The Angel's Flag",
@@ -663,9 +797,9 @@
    "hora": "dia",
    "clima": "despejado",
    "capitulo": {
-    "es": "Capítulo 5",
-    "en": "Chapter 5",
-    "zh": "第5章"
+    "es": "Capítulo 6",
+    "en": "Chapter 6",
+    "zh": "第六章"
    },
    "narracion_inicio": {
     "es": "Treinta de abril, por la tarde. Berlín suena como una fábrica que se derrumba. Explosiones lejanas, motores, el crujido de los cristales bajo las botas y, por encima de todo, un humo espeso que tapa el sol de primavera.\nLos grupos de asalto del 3.er Regimiento polaco han entrado en Charlottenburg. Bronisław Pawłowski avanza pegado a un carro soviético por la Bismarckstraße, una avenida ancha de árboles quemados y barricadas de adoquines. Su trabajo es sencillo y terrible: encontrar en los sótanos y en las ventanas a los que esperan con lanzagranadas antes de que disparen contra el carro.\nBronisław tiene veintidós años. Algunos de los que disparan desde los sótanos no tienen ni quince.\nDelante está la Escuela Politécnica, un edificio enorme de ladrillo y piedra convertido en fortaleza. Desde sus ventanas disparan ametralladoras, y desde un parque cercano, cañones antiaéreos en tiro directo.\nHelena Stępień ha montado un puesto de socorro en el portal de una casa. Cuando Bronisław pasa a su lado, ella le pone algo en la mano: un trozo de tela blanca y roja.\n«Para cuando lleguéis», le dice. Bronisław la guarda en el bolsillo del pecho, junto a la foto de su madre.",

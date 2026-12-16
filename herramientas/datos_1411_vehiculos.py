@@ -11,6 +11,12 @@ Qué añade:
 - «flak_mg42»: la MG 42 sobre el trípode antiaéreo (Fliegerdreibein) con el tambor de 50, desde mediados de 1942.
   Las dos son el papel «antiaereo_ligero» de su ejército y salen en la base, junto al antiaéreo pesado.
 
+- «polonia_francia»: el ejército polaco en Francia y en Noruega en 1940 (GitHub, issue 4, MichalBrajer123), con el
+  material francés que le dieron: fusil MAS 36, fusil ametrallador FM 24/29, ametralladora Hotchkiss 1914 (nueva,
+  «hotchkiss_m1914», con su nido «nido_hotchkiss»), mortero de 60 mm, el carro Renault R35 («renault_r35», nuevo) de la
+  10.ª Brigada de Caballería Blindada de Maczek y el destructor ORP Grom («orp_grom», nuevo, hundido en Narvik). Sin
+  aviones propios. Investigación en adjuntos/investigacion_polonia_1411.md.
+
 Los vehículos llevan «desde» (AAAA-MM-DD): en las batallas con fecha anterior no se ponen.
 
 Como las otras herramientas de datos, toca solo sus propias entradas de data/datos/armas.json, vehiculos.json,
@@ -60,7 +66,13 @@ def armas(a: dict) -> dict:
 				 "descripcion": "La MG 42 sobre el trípode antiaéreo, con el tambor de cincuenta cartuchos: muy rápida pero ligera; contra un avión "
 								"hay que acertarle mucho.",
 				 "nacion": "alemania", "_info": "1.4.11: el arma de la MG 42 antiaérea (flak_mg42)."})
-	return {"m45_cuadruple": m45, "mg42_antiaerea": mg42}
+	hk = copy.deepcopy(a["ckm_wz30"])
+	hk.update({"nombre": "Ametralladora Hotchkiss modelo 1914", "cadencia": 7.5, "cargador": 30, "reserva": 360, "recarga": 3.0,
+			   "sonido": a["hotchkiss_wz25"].get("sonido", "disparo_type92"), "sonido_recarga": "recarga_cinta", "nacion": "polonia_francia",
+			   "descripcion": "La ametralladora pesada francesa refrigerada por aire, con sus pletinas de treinta cartuchos y sus aletas de bronce: "
+							  "la de los polacos en Francia y en Narvik en 1940.",
+			   "_info": "1.4.11: la ametralladora de apoyo de polonia_francia."})
+	return {"m45_cuadruple": m45, "mg42_antiaerea": mg42, "hotchkiss_m1914": hk}
 
 
 def vehiculos(v: dict) -> dict:
@@ -86,7 +98,23 @@ def vehiculos(v: dict) -> dict:
 								"ametrallar.",
 				 "asientos": [{"nombre": "ametrallador", "armas": ["mg42_antiaerea"], "torreta": True}],
 				 "_info": "1.4.11: el papel «antiaereo_ligero» de Alemania (foro, Def-Leppard)."})
-	return {"bmw_r75": r75, "m45_quadmount": m45, "flak_mg42": mg42}
+	r35 = copy.deepcopy(v["7tp"])
+	r35.update({"nombre": "Carro ligero Renault R35", "nacion": "polonia_francia", "vida": 620, "velocidad_max": 5.5, "aceleracion": 1.8, "giro": 34,
+				"masa": 10600, "alto": 2.1, "radio": 3.0, "blindaje_zonas": {"frontal": 32, "lateral": 32, "trasero": 30, "techo": 12},
+				"descripcion": "El carro de infantería francés: blindaje grueso para su tamaño, un cañón corto de 37 milímetros y apenas veinte kilómetros "
+							   "por hora. Con él combatió la 10.ª Brigada de Caballería Blindada de Maczek en junio de 1940; en Montbard perdió tres.",
+				"_info": "1.4.11: el carro de polonia_francia."})
+	grom = copy.deepcopy(v["orp_blyskawica"])
+	grom.update({"nombre": "Destructor ORP Grom", "nacion": "polonia_francia",
+				 "descripcion": "Gemelo del Błyskawica, uno de los destructores más armados de su tiempo. Bombardeaba la costa del Rombaksfjord, en "
+								"Narvik, cuando lo hundieron dos bombas de un He 111 el 4 de mayo de 1940: murieron 59 marineros.",
+				 "_info": "1.4.11: el destructor de polonia_francia (Narvik)."})
+	nido = copy.deepcopy(v["nido_ckm_wz30"])
+	nido.update({"nombre": "Nido de ametralladora Hotchkiss", "nacion": "polonia_francia",
+				 "descripcion": "Una Hotchkiss modelo 1914 sobre su trípode, tras sacos terreros o en una trinchera.",
+				 "asientos": [{"nombre": "ametrallador", "armas": ["hotchkiss_m1914"], "torreta": True}],
+				 "_info": "1.4.11: la ametralladora fija de polonia_francia."})
+	return {"bmw_r75": r75, "m45_quadmount": m45, "flak_mg42": mg42, "renault_r35": r35, "orp_grom": grom, "nido_hotchkiss": nido}
 
 
 ROLES = {"alemania": {"moto": "bmw_r75", "antiaereo_ligero": "flak_mg42"}, "eeuu": {"antiaereo_ligero": "m45_quadmount"}}
@@ -94,6 +122,22 @@ ROLES = {"alemania": {"moto": "bmw_r75", "antiaereo_ligero": "flak_mg42"}, "eeuu
 
 def naciones(n: dict) -> dict:
 	return {k: {"vehiculos": {**n[k].get("vehiculos", {}), **roles}} for k, roles in ROLES.items() if k in n}
+
+
+def nacion_nueva(n: dict) -> dict:
+	"""El ejército polaco de 1940, con material francés (copia del de Occidente y cambia armas y vehículos)."""
+	return {"polonia_francia": {
+		"copia": "polonia_oeste", "nombre": "Polonia (1940)", "ejercito": "Ejército Polaco en Francia (1940)", "gentilicio": "polacos",
+		"descripcion": "Los polacos que se rehicieron en Francia en 1939-1940 con material francés: fusiles MAS 36, fusiles ametralladores "
+					   "FM 24/29, ametralladoras Hotchkiss y carros Renault R35. La brigada de Podhale en Narvik, la 10.ª Brigada de Caballería "
+					   "Blindada de Maczek en Champaubert y Montbard y la 1.ª División de Granaderos en Lagarde.",
+		"armas": {"fusil": ["mas36"], "carabina": ["mas36_lg"], "subfusil": [], "ametralladora": ["fm_24_29"], "precision": ["mas36_tirador"],
+				  "pistola": ["vis_wz35"], "pistola_silenciada": ["vis_wz35"], "antitanque": ["ur_wz35"], "granada": ["granada_fr"],
+				  "ametralladora_apoyo": ["hotchkiss_m1914"], "mortero": ["mortero_fr"], "ametralladora_vehiculo": ["hotchkiss_wz25"]},
+		"vehiculos": {"jeep": None, "blindado": None, "tanque": "renault_r35", "tanque_pesado": None, "caza": None, "bombardero": None, "lancha": "lca",
+					  "destructor": "orp_grom", "antiaereo": None, "artilleria": "armata_75_wz97", "ametralladora_fija": "nido_hotchkiss",
+					  "helicoptero": None, "helicoptero_ataque": None, "reactor": None, "lanzacohetes_movil": None},
+		"_info": "1.4.11: herramientas/datos_1411_vehiculos.py (GitHub, issue 4)."}}
 
 
 SONIDOS = [{"clave": "motor_moto", "categoria": "vehiculos", "grupo": "Vehículos", "bucle": True,
@@ -123,7 +167,7 @@ def main() -> int:
 	n = json.loads((DATOS / "naciones.json").read_text(encoding="utf-8"))
 	cambios = [r for r, hecho in (("armas.json", _poner(DATOS / "armas.json", armas(a))),
 								  ("vehiculos.json", _poner(DATOS / "vehiculos.json", vehiculos(v))),
-								  ("naciones.json", _poner(DATOS / "naciones.json", {}, naciones(n))),
+								  ("naciones.json", _poner(DATOS / "naciones.json", nacion_nueva(n), naciones(n))),
 								  ("catalogo.json", catalogo())) if hecho]
 	print("Cambiados: " + (", ".join(cambios) if cambios else "nada (ya estaba al día)"))
 	return 0

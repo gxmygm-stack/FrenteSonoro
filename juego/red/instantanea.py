@@ -105,6 +105,10 @@ def construir(sim, jugador_id: int) -> dict:
 		o = m.objetivo_actual()
 		out["mision"] = {"indice": m.actual, "total": len(m.objetivos), "nombre": m.nombre,
 						 "objetivo": describir_objetivo(sim, o) if o else "", "pos": m._punto(sim, o) if o and o["tipo"] not in ("eliminar", "sobrevivir", "destruir_vehiculos") else None}
+		if getattr(m, "raso", None) is not None and m.jefe_id is not None:
+			jefe = sim.soldados.get(m.jefe_id)
+			# 1.4.11: misión de soldado raso: quién manda y si ahora hay que seguirle (la baliza va a él).
+			out["mision"].update(jefe=m.jefe_id, jefe_nombre=jefe.nombre if jefe else "", seguir=m.jefe_sigue())
 	return out
 
 

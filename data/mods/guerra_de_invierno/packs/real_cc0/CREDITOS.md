@@ -47,22 +47,22 @@ Todas proceden de Freesound (freesound.org) y su página indica la licencia Crea
 ## disparo_lahti_saloranta.ogg
 
 - Clave: disparo_lahti_saloranta (Disparo del Lahti-Saloranta: ritmo medio y seco del 7,62.)
-- Original: R12-04-Browning Machine Gun.wav
-- Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/486042/
+- Original: Machine Gun Burst
+- Autor: qubodup
+- Página: https://freesound.org/people/qubodup/sounds/482121/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 8,05, 1,00 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+15,53 dB, pico a -1,50 dBFS).
-- Nota: Último disparo de dos ráfagas de un fusil ametrallador Browning BAR (biblioteca antigua), arma de la misma clase; no es el Lahti-Saloranta M/26.
+- Cambios: el primer disparo de la ráfaga, desde el segundo 0,07 (0,11 segundos); pasado a mono y a 44,1 kHz; fundido de salida de 0,04 segundos; pico a -1,50 dBFS.
+- Nota: 1.4.11: no hay grabación CC0 del Lahti-Saloranta M/26; se usa una ametralladora de un vídeo del ejército de Estados Unidos (dominio público). La toma anterior, de una colección antigua de efectos, llevaba una voz.
 
 ## disparo_lahti_saloranta__2.ogg
 
 - Clave: disparo_lahti_saloranta (Disparo del Lahti-Saloranta: ritmo medio y seco del 7,62.)
-- Original: R12-04-Browning Machine Gun.wav
-- Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/486042/
+- Original: Clean Machine Gun Burst
+- Autor: qubodup
+- Página: https://freesound.org/people/qubodup/sounds/482122/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 1,08, 0,74 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+15,15 dB, pico a -1,50 dBFS).
-- Nota: Último disparo de dos ráfagas de un fusil ametrallador Browning BAR (biblioteca antigua), arma de la misma clase; no es el Lahti-Saloranta M/26.
+- Cambios: el primer disparo de la ráfaga, desde el segundo 0,10 (0,09 segundos); pasado a mono y a 44,1 kHz; fundido de salida de 0,035 segundos; pico a -1,50 dBFS.
+- Nota: 1.4.11: no hay grabación CC0 del Lahti-Saloranta M/26; se usa una ametralladora de un vídeo del ejército de Estados Unidos (dominio público). La toma anterior, de una colección antigua de efectos, llevaba una voz.
 
 ## disparo_lahti_l39.ogg
 

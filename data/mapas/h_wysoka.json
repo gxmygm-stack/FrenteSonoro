@@ -1,0 +1,69 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_wysoka",
+ "orden": 184,
+ "nombre": "Jordanów y Wysoka",
+ "descripcion": "Del 1 al 3 de septiembre de 1939. La Brigada Negra de Maczek cierra a la 2.ª División Panzer el paso de los Beskides entre Jordanów y Rabka; en la niebla de Wysoka, los Bofors de 37 milímetros paran el primer asalto.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "montana",
+ "tamano": 1400,
+ "semilla": 5845,
+ "relieve": 0.7,
+ "num_banderas": 6,
+ "num_pueblos": 3,
+ "vegetacion": 0.5,
+ "aviacion": false,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Spytkowice",
+  "El puente del Pożoga",
+  "Wysoka, cota 635",
+  "La colina Działek",
+  "La estación de Jordanów",
+  "El río Skawa"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Alemania",
+   "nacion": "alemania_1939",
+   "vehiculos": {
+    "tanque_pesado": ""
+   }
+  },
+  "B": {
+   "nombre": "Polonia",
+   "nacion": "polonia_1939",
+   "vehiculos": {
+    "tanque": "",
+    "tanque_pesado": ""
+   }
+  }
+ },
+ "nombres_pueblos": [
+  "Spytkowice",
+  "Wysoka",
+  "Jordanów"
+ ],
+ "aniversario": "1939-09-02",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "Wysoka, cota 635",
+   "nombre": "El Bofors del cadete Mróz",
+   "texto": "Desde esta ladera, el cadete Józef Mróz disparó de flanco con su Bofors de 37 milímetros contra los carros que salían de la niebla: los documentos alemanes cuentan entre ocho y catorce vehículos inmovilizados por su pieza."
+  }
+ ],
+ "clima": {
+  "dinamico": true,
+  "inicial": "niebla",
+  "estados": {
+   "niebla": 3,
+   "despejado": 2
+  }
+ }
+}

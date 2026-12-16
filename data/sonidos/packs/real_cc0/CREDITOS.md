@@ -3772,22 +3772,22 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 ## disparo_browning.ogg
 
 - Clave: disparo_browning (Ráfaga de la Browning M1919, de ritmo medio.)
-- Original: R12-05-Machine Guns.wav
-- Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/486043/
+- Original: M240 Machine Gun Single Shot
+- Autor: qubodup
+- Página: https://freesound.org/people/qubodup/sounds/854641/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 2,10, 0,41 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+16,44 dB, pico a -1,50 dBFS).
-- Nota: No hay grabación CC0 de la Browning M1919; se usa la más parecida: una ametralladora de una colección antigua de efectos de sonido, oída como la oye el soldado al que disparan.
+- Cambios: un disparo con su cola, 0,77 segundos; pasado a mono y a 44,1 kHz; silencio inicial quitado y fundido de salida de 0,15 segundos; pico a -1,50 dBFS.
+- Nota: 1.4.11: no hay grabación CC0 de la Browning M1919; se usa una ametralladora de cinta del 7,62, la más parecida que hay con licencia libre. La toma anterior, de una colección antigua de efectos, llevaba una voz que decía «eh». Es una M240 grabada por el Ejército de Estados Unidos (V Cuerpo, Lituania), de dominio público.
 
 ## disparo_browning__2.ogg
 
 - Clave: disparo_browning (Ráfaga de la Browning M1919, de ritmo medio.)
-- Original: R12-05-Machine Guns.wav
-- Autor: craigsmith
-- Página: https://freesound.org/people/craigsmith/sounds/486043/
+- Original: short burst from a light machine gun
+- Autor: barryshamir
+- Página: https://freesound.org/people/barryshamir/sounds/834247/
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
-- Cambios: recortado desde el segundo 1,20, 0,28 segundos de duración; silencio inicial quitado y fundido de salida; volumen ajustado (+15,33 dB, pico a -1,50 dBFS).
-- Nota: No hay grabación CC0 de la Browning M1919; se usa la más parecida: una ametralladora de una colección antigua de efectos de sonido, oída como la oye el soldado al que disparan.
+- Cambios: el último disparo de la primera ráfaga, desde el segundo 1,04, con su cola (0,34 segundos); pasado a mono y a 44,1 kHz; fundido de salida de 0,08 segundos; pico a -1,50 dBFS.
+- Nota: 1.4.11: no hay grabación CC0 de la Browning M1919; se usa una ametralladora de cinta del 7,62, la más parecida que hay con licencia libre. La toma anterior, de una colección antigua de efectos, llevaba una voz que decía «eh». Es una ametralladora ligera grabada en un campo de tiro con una Zoom H5.
 
 ## recarga_cerrojo.ogg
 

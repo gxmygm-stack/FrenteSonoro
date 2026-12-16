@@ -123,7 +123,30 @@
      "briefing": {
       "es": "Varsovia, cinco de agosto de mil novecientos cuarenta y cuatro. Con el batallón «Zośka» y el Panther capturado al que llaman «Magda», llega a la calle Okopowa, cruza las ruinas del gueto, vuela la puerta del campo de Gęsiówka y aguanta mientras salen los presos. Sube al Panther si puedes: su cañón es la llave de la puerta.",
       "en": "Warsaw, the fifth of August, nineteen forty-four. With the «Zośka» battalion and the captured Panther they call «Magda», reach Okopowa Street, cross the ghetto ruins, blow in the gate of the Gęsiówka camp and hold on while the prisoners come out. Get into the Panther if you can: its gun is the key to the gate."
-     }
+     },
+     "soldado_raso": {
+      "jefe": "«Felek»"
+     },
+     "ordenes_jefe": [
+      {
+       "es": "¡Seguidme, pegados al muro de la calle Okopowa! Nadie dispara hasta que yo lo diga.",
+       "en": "Follow me, close to the wall of Okopowa Street! Nobody fires until I say so.",
+       "zh": "跟着我，贴着奥科波瓦街的墙走！我不下令谁也不许开枪。",
+       "seguir": true
+      },
+      {
+       "es": "¡Al suelo, Magda va a disparar contra la puerta! Grom, cuando caiga, a los cascotes de la izquierda y cúbrenos: la torre de vigilancia es tuya.",
+       "en": "Get down, Magda is going to fire at the gate! Grom, when it falls, get to the rubble on the left and cover us: the watchtower is yours.",
+       "zh": "卧倒，玛格达要朝大门开炮了！格罗姆，门一倒就去左边的瓦砾堆掩护我们：瞭望塔交给你。",
+       "seguir": false
+      },
+      {
+       "es": "¡Aguantad, que salgan todos! Nadie se mueve hasta que el último preso esté fuera.",
+       "en": "Hold on, let them all get out! Nobody moves until the last prisoner is out.",
+       "zh": "顶住，让他们全都出来！最后一个囚犯出来之前谁也不许动。",
+       "seguir": false
+      }
+     ]
     },
     {
      "mapa": "resistencia_varsovia_wola",
@@ -304,7 +327,24 @@
      "briefing": {
       "es": "Mokotów, noche del veintiséis de septiembre de mil novecientos cuarenta y cuatro. Pasa sin que te descubran junto a la calle Dworkowa, donde están los alemanes, llega al sótano de Królikarnia, libera a Jurek, el mensajero herido, y tráelo hasta la boca de alcantarilla de la calle Puławska. No dispares si no hace falta: cualquier ruido se oye en toda la calle.",
       "en": "Mokotów, the night of the twenty-sixth of September, nineteen forty-four. Slip past Dworkowa Street, where the Germans are, without being spotted, reach the cellar at Królikarnia, free Jurek, the wounded messenger, and bring him back to the manhole on Puławska Street. Don't shoot unless you have to: any noise carries down the whole street."
-     }
+     },
+     "soldado_raso": {
+      "jefe": "Irena «Kropka»"
+     },
+     "ordenes_jefe": [
+      {
+       "es": "Agárrate a la cuerda y no te separes de mí. Silencio: encima de nosotros hay alemanes. Agáchate donde el techo baja.",
+       "en": "Hold on to the rope and stay with me. Quiet: there are Germans above us. Duck where the ceiling gets low.",
+       "zh": "抓住绳子，别离开我。安静：我们头顶上有德国人。顶棚低的地方要弯腰。",
+       "seguir": true
+      },
+      {
+       "es": "Es aquí. Sube por la boca de la alcantarilla y trae a Jurek; yo vigilo el túnel.",
+       "en": "This is it. Climb out through the manhole and bring Jurek back; I'll watch the tunnel.",
+       "zh": "就是这里。从检修井口爬上去把尤雷克带回来；我守着隧道。",
+       "seguir": false
+      }
+     ]
     }
    ]
   }

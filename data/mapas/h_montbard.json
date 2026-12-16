@@ -1,0 +1,57 @@
+{
+ "formato": 1,
+ "generador": 1,
+ "id": "h_montbard",
+ "orden": 185,
+ "nombre": "Montbard",
+ "descripcion": "La noche del 16 de junio de 1940. La 10.ª Brigada de Caballería Blindada de Maczek, con sus Renault R35, ataca Montbard por el canal de Borgoña para cubrir la retirada francesa; los alemanes vuelan el puente.",
+ "guerra": "segunda_guerra",
+ "historico": true,
+ "bioma": "campo",
+ "paisaje": "",
+ "tamano": 1200,
+ "semilla": 7743,
+ "relieve": 0.4,
+ "num_banderas": 5,
+ "num_pueblos": 2,
+ "vegetacion": 0.4,
+ "aviacion": false,
+ "armada": false,
+ "blindados": true,
+ "nombres_banderas": [
+  "Savoisy",
+  "Fontaines-les-Sèches",
+  "La entrada de Montbard",
+  "El puente del canal de Borgoña",
+  "El centro de Montbard"
+ ],
+ "orden_banderas": true,
+ "equipos": {
+  "A": {
+   "nombre": "Polonia",
+   "nacion": "polonia_francia"
+  },
+  "B": {
+   "nombre": "Alemania",
+   "nacion": "alemania_1939",
+   "vehiculos": {
+    "tanque": "",
+    "tanque_pesado": "",
+    "blindado": ""
+   }
+  }
+ },
+ "nombres_pueblos": [
+  "Montbard",
+  "Savoisy"
+ ],
+ "aniversario": "1940-06-16",
+ "secretos": [
+  {
+   "tipo": "lugar",
+   "cerca": "El puente del canal de Borgoña",
+   "nombre": "El puente volado",
+   "texto": "Los alemanes volaron este puente sobre el canal de Borgoña la noche del 16 de junio de 1940, mientras los polacos de Maczek tomaban el pueblo. En 2026 Montbard dio a una de sus calles el nombre del general."
+  }
+ ]
+}

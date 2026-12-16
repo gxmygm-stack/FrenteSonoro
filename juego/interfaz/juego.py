@@ -585,6 +585,11 @@ class PantallaJuego(Pantalla):
 			from .pantallas_partida import menu_radio
 			menu_radio(self.app, self)
 		elif aid == "ordenes":
+			m = self.estado.get("mision") or {}
+			if m.get("jefe") is not None:
+				# 1.4.11: en una misión de soldado raso no mandas tú.
+				self.decir(tr("En esta misión no mandas tú: manda {n}. Síguele y haz lo que te diga.").format(n=m.get("jefe_nombre") or tr("tu jefe")))
+				return
 			from .pantallas_partida import menu_ordenes
 			menu_ordenes(self.app, self)
 		elif aid in ("chat", "chat_equipo"):
@@ -616,7 +621,6 @@ class PantallaJuego(Pantalla):
 		elif aid.startswith("arma_"):
 
 			self.acciones.append(f"arma:{aid[5:]}")
-			self._anunciar_arma(int(aid[5:]) - 1)
 		elif aid == "granada":
 			self._lanzar_granada()
 		elif aid == "cuchillo":
@@ -889,6 +893,20 @@ class PantallaJuego(Pantalla):
 		if ctx == "pie" and gd:
 			self.rumbo_local = geo.norm_rumbo(self.rumbo_local + gd)
 		self._avisar_mira_palanca(ctx, ad, bool(cd))
+		self._avisar_giro_palanca(ctx, bool(gd))
+
+	def _avisar_giro_palanca(self, ctx: str, girando: bool) -> None:
+		"""1.4.11 (foro, Def-Leppard): al soltar la palanca derecha después de girar a pie se dice el punto cardinal al que
+		miras, igual que al soltar las flechas izquierda y derecha del teclado."""
+		if girando:
+			self._giro_palanca_t = self.t
+			return
+		desde = self.__dict__.get("_giro_palanca_t")
+		if desde is None or self.t - desde < 0.25:
+			return
+		self._giro_palanca_t = None
+		if ctx == "pie" and self.cfg.obtener("juego.anuncios_automaticos", True):
+			self.app.voz.decir(geo.punto_cardinal(self.rumbo_local), True, 1)
 
 	def _avisar_mira_palanca(self, ctx: str, ad: dict, moviendo: bool) -> None:
 		"""Con la palanca derecha se sube y se baja la mira (a pie) o el cañón (en una torreta). Al soltarla se dice cómo
@@ -956,6 +974,7 @@ class PantallaJuego(Pantalla):
 
 			ctx = self.contexto()
 			self._orientacion_automatica(ctx, dt)
+			self._baliza_al_jefe()
 			self._baliza_automatica()
 			self._baliza(dt)
 			self._punteria_tono(dt)
@@ -1194,8 +1213,19 @@ class PantallaJuego(Pantalla):
 			self.decir_aviso("mortero", tr("Mortero a {d} metros.").format(d=e.get("distancia", 0)), 1.0, 2)
 		elif t == "recarga" and mio:
 			pass
+		elif t == "jefe" and e.get("para") == self.jid:
+			if e.get("caido"):
+				voz.decir(tr("{c} ha caído. Ahora manda {n}.").format(c=e["caido"], n=e.get("nombre", "")), True, 3)
+			else:
+				voz.decir(tr("Manda {n}: síguele y haz lo que te diga. La baliza te lleva a su lado.").format(n=e.get("nombre", "")), False, 3)
+		elif t == "orden_jefe" and e.get("para") == self.jid:
+			from ..nucleo.i18n import de_dict
+			self.audio.sonar("radio_on", None, "interfaz", 0.6)
+			voz.decir(tr("{n}: «{t}»").format(n=e.get("nombre", ""), t=de_dict(e.get("texto")) if isinstance(e.get("texto"), dict) else str(e.get("texto", ""))), False, 3)
 		elif t == "cambio_arma" and mio:
-			pass
+			# 1.4.11 (foro, Def-Leppard): se dice el arma que sacas venga el cambio de donde venga: el número, la siguiente arma
+			# (también con RB en el mando), la herramienta de la clase o el cambio automático al quedarse sin balas.
+			self.decir(datos.arma(e.get("arma", "")).get("nombre", e.get("arma", "")))
 		elif t in ("vehiculo_entrar", "vehiculo_salir") and not mio and self._ocupante_mio(e):
 			pass
 		elif t == "vehiculo_entrar" and mio:
@@ -1478,10 +1508,8 @@ class PantallaJuego(Pantalla):
 				if actual == i:
 					continue
 				self.acciones.append(f"arma:{i + 1}")
-				self._anunciar_arma(i)
 				return
 		self.acciones.append("arma:1")
-		self._anunciar_arma(0)
 
 	def _texto_vehiculo(self) -> str:
 		v = self.mi_vehiculo()
@@ -1876,6 +1904,27 @@ class PantallaJuego(Pantalla):
 			return tuple(punto)
 		k = cls.BALIZA_MAX_M / d
 		return (oyente[0] + dx * k, oyente[1] + dy * k, oyente[2] + dz * k)
+
+	def _baliza_al_jefe(self) -> None:
+		"""1.4.11: en una misión de soldado raso, mientras toca seguir al jefe la baliza va a él (se mueve con él); cuando el
+		objetivo es otro, la baliza vuelve a lo de siempre."""
+		m = self.estado.get("mision") or {}
+		jid = m.get("jefe")
+		b = self.baliza
+		if jid is None or not m.get("seguir"):
+			if b is not None and getattr(b, "al_jefe", False):
+				self.baliza = None
+			return
+		if b is not None and getattr(b, "al_jefe", None) == jid:
+			return
+		def pos_jefe(jid=jid):
+			s = next((x for x in self.estado.get("soldados", []) if x["id"] == jid and x.get("vivo")), None)
+			return s["pos"] if s else None
+		p = pos_jefe()
+		if p is None:
+			return
+		self.baliza = ayudas.Baliza(self.nav, m.get("jefe_nombre") or tr("tu jefe"), p, self._loc(), pos_jefe)
+		self.baliza.al_jefe = jid
 
 	def _baliza_automatica(self) -> None:
 		"""Asistencia de navegación 3: si no hay baliza, se pone sola hacia el objetivo (el de la misión o la bandera que

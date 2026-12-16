@@ -1802,5 +1802,66 @@
   },
   "grito": "clamor_eeuu",
   "nombres_bot": ["Smith", "Johnson", "Williams", "Brown", "Jones", "Miller", "Davis", "Wilson", "Anderson", "Taylor", "Thomas", "Moore", "Martin", "Jackson", "Thompson", "White", "Harris", "Clark", "Lewis", "Robinson", "Walker", "Young", "Allen", "King", "Wright", "Scott", "Hill", "Green", "Adams", "Baker", "Nelson", "Carter", "Mitchell", "Roberts", "Turner", "Campbell", "Parker", "Murphy", "Sullivan", "Kowalski", "Russo", "Schultz", "Gonzalez", "O'Brien"]
+ },
+ "polonia_francia": {
+  "copia": "polonia_oeste",
+  "nombre": "Polonia (1940)",
+  "ejercito": "Ejército Polaco en Francia (1940)",
+  "gentilicio": "polacos",
+  "descripcion": "Los polacos que se rehicieron en Francia en 1939-1940 con material francés: fusiles MAS 36, fusiles ametralladores FM 24/29, ametralladoras Hotchkiss y carros Renault R35. La brigada de Podhale en Narvik, la 10.ª Brigada de Caballería Blindada de Maczek en Champaubert y Montbard y la 1.ª División de Granaderos en Lagarde.",
+  "armas": {
+   "fusil": [
+    "mas36"
+   ],
+   "carabina": [
+    "mas36_lg"
+   ],
+   "subfusil": [],
+   "ametralladora": [
+    "fm_24_29"
+   ],
+   "precision": [
+    "mas36_tirador"
+   ],
+   "pistola": [
+    "vis_wz35"
+   ],
+   "pistola_silenciada": [
+    "vis_wz35"
+   ],
+   "antitanque": [
+    "ur_wz35"
+   ],
+   "granada": [
+    "granada_fr"
+   ],
+   "ametralladora_apoyo": [
+    "hotchkiss_m1914"
+   ],
+   "mortero": [
+    "mortero_fr"
+   ],
+   "ametralladora_vehiculo": [
+    "hotchkiss_wz25"
+   ]
+  },
+  "vehiculos": {
+   "jeep": null,
+   "blindado": null,
+   "tanque": "renault_r35",
+   "tanque_pesado": null,
+   "caza": null,
+   "bombardero": null,
+   "lancha": "lca",
+   "destructor": "orp_grom",
+   "antiaereo": null,
+   "artilleria": "armata_75_wz97",
+   "ametralladora_fija": "nido_hotchkiss",
+   "helicoptero": null,
+   "helicoptero_ataque": null,
+   "reactor": null,
+   "lanzacohetes_movil": null
+  },
+  "_info": "1.4.11: herramientas/datos_1411_vehiculos.py (GitHub, issue 4)."
  }
 }
