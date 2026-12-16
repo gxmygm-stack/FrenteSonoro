@@ -70,6 +70,11 @@ All important changes to Sound Front are recorded here. The format follows the i
 - The Battle of Britain map is now 2.6 kilometres instead of 1.8: with a fighter you kept leaving the battlefield.
 - More combat between vehicles: bot fighters go for enemy aircraft first, and tanks for enemy tanks.
 
+### You can hear the fallen soldiers' kits (GitHub, issue 19, MichalBrajer123)
+
+- The kit a soldier drops on falling made no sound, did not appear on the radar or the beacon and vanished after 45 seconds: automatic pickup was handy, but without sight it was almost impossible to find. Now, within 25 metres, a soft sound of webbing and metal plays every 3 seconds from the two nearest; the radar says where the nearest one is ("Fallen soldier's kit at 3 o'clock, 10 metres"); the beacon can take you to one of the three nearest; and it stays on the ground for two and a half minutes. Online too: the server sends kits up to 60 metres away.
+- pruebas/test_1411_equipo_caidos.py.
+
 ### More Poland (GitHub, issue 4, MichalBrajer123)
 
 Research in adjuntos/investigacion_polonia_1411.md (IPN, the British official history of Narvik, the local history of Mirosławiec).

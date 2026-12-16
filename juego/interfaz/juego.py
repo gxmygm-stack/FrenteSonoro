@@ -704,6 +704,7 @@ class PantallaJuego(Pantalla):
 			if any(math.dist(k["pos"][:2], p[:2]) < 2.5 for k in self.estado.get("kits", [])):
 				self._t_recoger = t
 				self.acciones.append("recoger_municion")
+		self._sonar_kits(t, yo)
 		radar = int(cfg.obtener("avisos.radar_periodico", 0) or 0)
 		if radar and t - getattr(self, "_t_radar_auto", 0.0) > radar:
 			self._t_radar_auto = t
@@ -1634,6 +1635,32 @@ class PantallaJuego(Pantalla):
 		p = self.oyente()
 		self.decir(tr("{n} en línea recta: {r}; {a}.").format(n=b.nombre, r=ayudas.relativa(p, self.rumbo_oyente(), b.destino), a=ayudas.absoluta(p, b.destino)))
 
+	PERIODO_KIT = 3.0       # cada cuántos segundos suena el equipo de los caídos cercanos
+	RADIO_KIT = 25.0        # a qué distancia se oye y lo dice el radar
+
+	def kits_cercanos(self, radio: float | None = None) -> list[dict]:
+		"""El equipo de los caídos que manda el servidor, del más cercano al más lejano (hasta ``radio`` metros)."""
+		p = (self.yo or {}).get("pos") or self.oyente()
+		radio = PantallaJuego.RADIO_KIT if radio is None else radio
+		kits = [k for k in self.estado.get("kits", []) if k.get("pos") and math.dist(p[:2], k["pos"][:2]) < radio]
+		return sorted(kits, key=lambda k: math.dist(p[:2], k["pos"][:2]))
+
+	def _sonar_kits(self, t: float, yo: dict) -> None:
+		"""1.4.11 (issue 19, MichalBrajer123): el equipo que deja un caído no sonaba y sin ver era casi imposible
+		encontrarlo. Ahora, cada 3 segundos, suena suave el ruido del equipo (correaje y metal del arma) desde los dos más
+		cercanos, a menos de 25 metros, como la caja de suministros del comandante."""
+		if yo.get("vehiculo") is not None or t < getattr(self, "_t_kits", 0.0):
+			return
+		cerca = self.kits_cercanos()[:2]
+		if not cerca:
+			return
+		self._t_kits = t + self.PERIODO_KIT
+		for k in cerca:
+			try:
+				self.audio.sonar("cambio_arma", tuple(k["pos"]), "efectos", 0.5, 0.9, ref=4.0, maximo=self.RADIO_KIT + 10)
+			except Exception:
+				log.exception("No se pudo sonar el equipo de un caído")
+
 	def _radar(self, automatico: bool = False) -> None:
 		yo = self.yo
 		p = self.oyente()
@@ -1655,8 +1682,13 @@ class PantallaJuego(Pantalla):
 			elif d < 150:
 				contactos.append((1, d, s, "aliado"))
 		contactos.sort(key=lambda c: (c[0], c[1]))
+		# 1.4.11 (issue 19): el equipo de un caído más cercano, solo al pedir el radar (el automático no lo repite).
+		kit = None if automatico else next(iter(PantallaJuego.kits_cercanos(self)), None)
+		kit_frase = tr("Equipo de un caído {r}").format(r=ayudas.relativa(p, self.rumbo_oyente(), kit["pos"])) if kit else ""
 		if not contactos:
-			if not automatico:                       # el automático calla si no hay nadie (antes lo repetía cada 20 s)
+			if kit_frase:
+				self.decir(kit_frase + ".")
+			elif not automatico:                     # el automático calla si no hay nadie (antes lo repetía cada 20 s)
 				self.decir(tr("Sin contactos: ningún enemigo a la vista ni compañeros cerca."))
 			return
 		frases = []
@@ -1670,6 +1702,8 @@ class PantallaJuego(Pantalla):
 				que += " " + datos.clases().get(s.get("clase"), {}).get("nombre", "").lower()
 			frases.append(f"{que} {ayudas.relativa(p, self.rumbo_oyente(), s['pos'])}")
 			self._ping_diferido(0.35 * i, "radar_enemigo" if tipo == "enemigo" else "radar_aliado", tuple(s["pos"]))
+		if kit_frase:
+			frases.append(kit_frase)
 		if automatico:
 			self.app.voz.aviso(". ".join(frases) + ".", 1, 6)   # espera su turno: no corta lo que se está diciendo
 		else:

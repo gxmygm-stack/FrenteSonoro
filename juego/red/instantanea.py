@@ -85,7 +85,8 @@ def construir(sim, jugador_id: int) -> dict:
 		cae = fam in ("bombas", "bomba_caza", "mortero", "obus_artilleria", "napalm")
 		if p.dueño != yo.id and (p.equipo != yo.equipo or cae) and distancia(p.pos, yo.pos) < (700 if cae else 400):
 			proy.append(p.a_dict())
-	kits = [{"id": k.id, "clase": k.clase, "pos": k.pos} for k in sim.kits.values() if distancia(k.pos, yo.pos) < 25]
+	# 1.4.11 (issue 19): hasta 60 m, para que la baliza pueda llevar al equipo de un caído (suena a menos de 25 m).
+	kits = [{"id": k.id, "clase": k.clase, "pos": k.pos} for k in sim.kits.values() if distancia(k.pos, yo.pos) < 60]
 	minas = [{"id": m.id, "pos": m.pos} for m in sim.minas.values() if m.equipo == yo.equipo and distancia(m.pos, yo.pos) < 60]
 	out = {
 		"t": round(sim.t, 3), "yo": d, "soldados": soldados, "vehiculos": vehiculos, "banderas": banderas, "tickets": dict(sim.tickets),

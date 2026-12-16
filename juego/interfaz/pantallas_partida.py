@@ -391,6 +391,11 @@ class MenuBaliza(Menu):
 				poner(c["nombre"], c["pos"])()
 				c["baliza"] = j.baliza
 			ops.append(Opcion(texto, a_caja))
+		# 1.4.11 (issue 19): el equipo de los caídos cercanos (los tres más cercanos que manda el servidor, hasta 60 m).
+		for k in (j.kits_cercanos(60.0)[:3] if hasattr(j, "kits_cercanos") else []):
+			pos = tuple(k["pos"])
+			ops.append(Opcion(tr("Equipo de un caído, {r}").format(r=ayudas.relativa(p, j.rumbo_oyente(), pos, False)),
+							  poner(tr("el equipo de un caído"), pos)))
 		for b in j.estado.get("banderas", []):
 			dueño = tr("nuestra") if b["dueño"] == mi else tr("neutral") if b["dueño"] == "neutral" else tr("enemiga")
 			pos = (b["pos"][0], b["pos"][1], j.mapa.altura(*b["pos"]))

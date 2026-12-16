@@ -70,6 +70,11 @@ Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue
 - El mapa de la batalla de Inglaterra mide ahora 2,6 kilómetros en vez de 1,8: con un caza se salía del campo de batalla cada dos por tres.
 - Más combate entre vehículos: los cazas de los bots van primero a por los aviones enemigos, y los carros, a por los carros enemigos.
 
+### El equipo de los caídos se oye (GitHub, issue 19, MichalBrajer123)
+
+- El equipo que deja un soldado al caer no sonaba, no salía en el radar ni en la baliza y desaparecía a los 45 segundos: con la recogida automática era cómodo, pero sin ver era casi imposible encontrarlo. Ahora, a menos de 25 metros, suena cada 3 segundos un ruido suave de correaje y metal desde los dos más cercanos; el radar dice dónde está el más cercano («Equipo de un caído a las 3, 10 metros»); la baliza puede llevar a uno de los tres más cercanos; y se queda dos minutos y medio en el suelo. También en red: el servidor manda los equipos hasta 60 metros.
+- pruebas/test_1411_equipo_caidos.py.
+
 ### Más Polonia (GitHub, issue 4, MichalBrajer123)
 
 Investigación en adjuntos/investigacion_polonia_1411.md (IPN, historia oficial británica de Narvik, historia local de Mirosławiec).

@@ -44,6 +44,9 @@ def otro(eq: str) -> str:
 	return "B" if eq == "A" else "A"
 
 
+KIT_DURACION = 150.0     # segundos que el equipo de un caído se queda en el suelo (1.4.11, issue 19; antes 45)
+
+
 class Simulacion:
 	def __init__(self, mapa: Mapa, modo=None, opciones: dict | None = None, semilla: int = 1):
 		self.mapa = mapa
@@ -414,7 +417,8 @@ class Simulacion:
 			pistas.paso(self)
 		if self.ticks % 10 == 0:
 			self._percepcion()
-			for k in [k for k, kit in self.kits.items() if self.t - kit.t > 45]:
+			# 1.4.11 (issue 19): 45 segundos no daban para llegar de oído y con cuidado bajo fuego.
+			for k in [k for k, kit in self.kits.items() if self.t - kit.t > KIT_DURACION]:
 				del self.kits[k]
 		if self.modo is not None:
 			try:
