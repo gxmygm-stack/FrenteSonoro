@@ -60,22 +60,7 @@
     "mina_m2_ap"
    ]
   },
-  "vehiculos": {
-   "jeep": "willys_mb",
-   "blindado": "m3_semioruga",
-   "tanque": "m4_sherman",
-   "tanque_pesado": "m26_pershing",
-   "caza": "p51_mustang",
-   "bombardero": "b25_mitchell",
-   "lancha": "lcvp",
-   "destructor": "fletcher",
-   "antiaereo": "bofors_40",
-   "artilleria": "m2a1_105",
-   "ametralladora_fija": "nido_m1919",
-   "helicoptero": null,
-   "helicoptero_ataque": null,
-   "reactor": null
-  },
+  "vehiculos": {"jeep": "willys_mb", "blindado": "m3_semioruga", "tanque": "m4_sherman", "tanque_pesado": "m26_pershing", "caza": "p51_mustang", "bombardero": "b25_mitchell", "lancha": "lcvp", "destructor": "fletcher", "antiaereo": "bofors_40", "artilleria": "m2a1_105", "ametralladora_fija": "nido_m1919", "helicoptero": null, "helicoptero_ataque": null, "reactor": null, "antiaereo_ligero": "m45_quadmount"},
   "nombres_bot": ["Smith", "Johnson", "Williams", "Brown", "Jones", "Miller", "Davis", "Wilson", "Anderson", "Taylor", "Thomas", "Moore", "Martin", "Jackson", "Thompson", "White", "Harris", "Clark", "Lewis", "Robinson", "Walker", "Young", "Allen", "King", "Wright", "Scott", "Hill", "Green", "Adams", "Baker", "Nelson", "Carter", "Mitchell", "Roberts", "Turner", "Campbell", "Parker", "Murphy", "Sullivan", "Kowalski", "Russo", "Schultz", "Gonzalez", "O'Brien"]
  },
  "usmc": {
@@ -367,22 +352,7 @@
     "mina_s_35"
    ]
   },
-  "vehiculos": {
-   "jeep": "kubelwagen",
-   "blindado": "sdkfz_251",
-   "tanque": "panzer_iv",
-   "tanque_pesado": "tiger_i",
-   "caza": "bf109",
-   "bombardero": "ju87_stuka",
-   "lancha": "lancha_alemana",
-   "destructor": "destructor_aleman",
-   "antiaereo": "flak_38",
-   "artilleria": "lefh_18",
-   "ametralladora_fija": "nido_mg42",
-   "helicoptero": null,
-   "helicoptero_ataque": null,
-   "reactor": null
-  },
+  "vehiculos": {"jeep": "kubelwagen", "blindado": "sdkfz_251", "tanque": "panzer_iv", "tanque_pesado": "tiger_i", "caza": "bf109", "bombardero": "ju87_stuka", "lancha": "lancha_alemana", "destructor": "destructor_aleman", "antiaereo": "flak_38", "artilleria": "lefh_18", "ametralladora_fija": "nido_mg42", "helicoptero": null, "helicoptero_ataque": null, "reactor": null, "moto": "bmw_r75", "antiaereo_ligero": "flak_mg42"},
   "nombres_bot": ["Müller", "Schmidt", "Schneider", "Fischer", "Weber", "Meyer", "Wagner", "Becker", "Schulz", "Hoffmann", "Schäfer", "Koch", "Bauer", "Richter", "Klein", "Wolf", "Schröder", "Neumann", "Schwarz", "Zimmermann", "Braun", "Krüger", "Hartmann", "Lange", "Schmitt", "Werner", "Krause", "Meier", "Lehmann", "Schmid", "Schulze", "Maier", "Köhler", "Herrmann", "König", "Walter", "Mayer", "Huber", "Kaiser", "Fuchs", "Peters", "Lang"]
  },
  "japon": {

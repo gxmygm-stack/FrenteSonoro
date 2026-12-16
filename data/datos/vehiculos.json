@@ -7621,5 +7621,100 @@
   "base": "bombardero",
   "modelo": "bombardero",
   "nacion": "usmc_vietnam"
+ },
+ "bmw_r75": {
+  "masa": 420,
+  "nombre": "Moto BMW R75 con sidecar",
+  "categoria": "tierra",
+  "locomocion": "rueda",
+  "vida": 160,
+  "blindaje": 0,
+  "velocidad_max": 25,
+  "marcha_atras": 4,
+  "aceleracion": 7,
+  "giro": 80,
+  "radio": 1.5,
+  "alto": 1.3,
+  "reaparicion": 30,
+  "motor": "motor_moto",
+  "pendiente_max": 34,
+  "asientos": [
+   {
+    "nombre": "conductor",
+    "armas": []
+   },
+   {
+    "nombre": "ametrallador del sidecar",
+    "armas": [
+     "mg34_montada"
+    ],
+    "torreta": true
+   },
+   {
+    "nombre": "detrás del conductor",
+    "armas": [],
+    "propias": true
+   }
+  ],
+  "descripcion": "La moto con sidecar de la Wehrmacht, con tracción también en la rueda del sidecar y una MG 34 delante del que va sentado en él: reconocimiento, enlace y patrullas en todos los frentes desde 1941.",
+  "base": "jeep",
+  "modelo": "jeep",
+  "nacion": "alemania",
+  "desde": "1941-01-01",
+  "_info": "1.4.11: el papel «moto» del ejército alemán (foro, Def-Leppard)."
+ },
+ "m45_quadmount": {
+  "nombre": "Montaje cuádruple M45",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 380,
+  "blindaje": 1,
+  "velocidad_max": 0,
+  "radio": 1.8,
+  "alto": 2.0,
+  "reaparicion": 45,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "artillero",
+    "armas": [
+     "m45_cuadruple"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "Cuatro ametralladoras del calibre 50 en una torreta eléctrica, la «picadora de carne»: antiaéreo ligero de las bases estadounidenses desde 1943.",
+  "base": "antiaereo",
+  "modelo": "antiaereo",
+  "nacion": "eeuu",
+  "desde": "1943-01-01",
+  "_info": "1.4.11: el papel «antiaereo_ligero» de Estados Unidos (foro, Def-Leppard)."
+ },
+ "flak_mg42": {
+  "nombre": "MG 42 sobre trípode antiaéreo",
+  "categoria": "fijo",
+  "locomocion": "fijo",
+  "vida": 220,
+  "blindaje": 0,
+  "velocidad_max": 0,
+  "radio": 1.2,
+  "alto": 1.8,
+  "reaparicion": 45,
+  "motor": "",
+  "asientos": [
+   {
+    "nombre": "ametrallador",
+    "armas": [
+     "mg42_antiaerea"
+    ],
+    "torreta": true
+   }
+  ],
+  "descripcion": "La MG 42 en su trípode antiaéreo, con el tambor de cincuenta: defensa ligera contra los aviones que bajan a ametrallar.",
+  "base": "antiaereo",
+  "modelo": "antiaereo",
+  "nacion": "alemania",
+  "desde": "1942-06-01",
+  "_info": "1.4.11: el papel «antiaereo_ligero» de Alemania (foro, Def-Leppard)."
  }
 }

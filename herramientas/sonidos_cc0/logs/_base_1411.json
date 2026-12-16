@@ -11,5 +11,18 @@
   "peak": -1.5,
   "srcch": 2,
   "trimmed": true
+ },
+ {
+  "name": "motor_moto",
+  "sid": "463842",
+  "start": 3.0,
+  "dur": 8.0,
+  "ch": 1,
+  "loop": true,
+  "lufs_in": -21.92442659552624,
+  "gain": 2.9244265955262385,
+  "peak": -6.992123126983643,
+  "srcch": 2,
+  "trimmed": true
  }
 ]

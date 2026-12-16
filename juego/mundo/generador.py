@@ -672,11 +672,14 @@ class _Generador:
 			if blindados:
 				poner("jeep", eq, bx - 15, by + sgn * 22, rumbo)
 				poner("jeep", eq, bx + 15, by + sgn * 22, rumbo)
+				poner("moto", eq, bx, by + sgn * 30, rumbo)     # 1.4.11: solo la tienen algunos ejércitos (la R75 alemana)
 				poner("blindado", eq, bx - 20, by - sgn * 18, rumbo)
 				ntanques = 3 if self.bioma == "desierto" else 2 if self.bioma != "islas" else 1
 				for k in range(ntanques):
 					poner("tanque", eq, bx + 20 + k * 12, by - sgn * 18, rumbo)
 			poner("antiaereo", eq, bx - 35, by - sgn * 30, rumbo)
+			if aviacion:
+				poner("antiaereo_ligero", eq, bx - 55, by - sgn * 8, rumbo)   # 1.4.11: la M45 cuádruple o la MG 42 antiaérea
 			poner("artilleria", eq, bx + 35, by - sgn * 30, rumbo)
 			if f.get("helicopteros"):
 				# Helipuerto junto a la base: dos de transporte y uno de ataque (los ejércitos sin helicópteros no los ponen).

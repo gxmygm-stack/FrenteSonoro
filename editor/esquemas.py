@@ -16,6 +16,9 @@ from pathlib import Path
 from juego.nucleo import cifrado
 from juego.nucleo.cifrado import LEGIBLE
 
+# 1.4.11: papeles de vehículo que solo tienen algunos ejércitos y no tienen genérico (como juego.simulacion.datos.OPCIONALES).
+PAPELES_OPCIONALES = ("moto", "antiaereo_ligero")
+
 log = logging.getLogger("frente.editor.esquemas")
 
 NACIONES = "naciones"
@@ -246,7 +249,7 @@ def validar_naciones(datos, ruta: Path | None, data: Path | None) -> list[str]:
 				errores.append(f"El ejército «{ident}»: «vehiculos» debe ser un objeto «tipo genérico: vehículo o vacío».")
 			else:
 				for tipo, veh in n["vehiculos"].items():
-					if vehiculos is not None and tipo not in vehiculos:
+					if vehiculos is not None and tipo not in vehiculos and tipo not in PAPELES_OPCIONALES:
 						errores.append(f"El ejército «{ident}»: el tipo de vehículo «{tipo}» no existe.")
 					if veh is None or veh == "":          # vacío: ese ejército no lo tiene
 						continue
@@ -664,7 +667,7 @@ def validar_mapa(ficha: dict, ruta: Path | None, data: Path | None) -> list[str]
 					errores.append(f"El equipo {e}: «vehiculos» debe ser un objeto «tipo genérico: vehículo».")
 				else:
 					for tipo, veh in eq["vehiculos"].items():
-						if vehiculos is not None and tipo not in vehiculos:
+						if vehiculos is not None and tipo not in vehiculos and tipo not in PAPELES_OPCIONALES:
 							errores.append(f"El equipo {e} cambia el tipo de vehículo «{tipo}», que no existe.")
 						if veh is not None and veh != "" and (not isinstance(veh, str) or (vehiculos is not None and veh not in vehiculos)):
 							errores.append(f"El equipo {e} usa como «{tipo}» el vehículo «{veh}», que no existe.")

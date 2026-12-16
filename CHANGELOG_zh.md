@@ -58,9 +58,17 @@
 - 徒步前往载具或队友时，信标会把你带到约 3.5 米处，此时已可按 E 上车；最后几米信标直接从目的地发声。以前在 6 米处就不响了，只能自己摸索找车（tyrion-lannister）。
 - 危险边缘提示会检测你行走的方向，侧移或后退也一样，而不只是你面朝的方向（tyrion-lannister，他从教堂屋顶摔了下来）。
 
+### 载具与空战（论坛，Def-Leppard 和 miguelo；Héctor：“全部做完”）
+
+- 德军新增带边车的宝马 R75 摩托车（1941 年起）：驾驶员、边车上操纵 MG 34 的机枪手，以及后座的第三人。出现在德军基地，就在桶车旁边。配有水平对置发动机的声音：合成音效，以及真实音效包中一段双缸宝马的 CC0 录音。
+- 基地新增轻型防空武器：德军基地有装在防空三脚架上、配 50 发弹鼓的 MG 42（1942 年年中起），美军基地有 M45 四联装 12.7 毫米机枪（1943 年起）。附近有敌机时机器人会去操作它们。
+- 载具可以标注出现的日期：在更早的战役中不会出现。
+- 不列颠之战地图现在是 2.6 公里，而不是 1.8 公里：驾驶战斗机时总是飞出战场。
+- 更多载具之间的战斗：机器人的战斗机优先攻击敌机，坦克优先攻击敌方坦克。
+
 ### 测试
 
-- pruebas/test_1411_obras_m16.py、test_1411_nombres_teclas.py、test_1411_actualizador_reintento.py、test_1411_tutoriales_issue17.py、test_1411_aterrizaje_automatico.py 和 test_1411_foro_97_124.py（以及现有的地图、行动和战役测试，它们已覆盖 84 张地图和 29 个行动）。
+- pruebas/test_1411_obras_m16.py、test_1411_nombres_teclas.py、test_1411_actualizador_reintento.py、test_1411_tutoriales_issue17.py、test_1411_aterrizaje_automatico.py、test_1411_foro_97_124.py 和 test_1411_vehiculos_nuevos.py（以及现有的地图、行动和战役测试，它们已覆盖 84 张地图和 29 个行动）。
 
 ### 中文翻译修订
 

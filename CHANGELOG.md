@@ -58,9 +58,17 @@ Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue
 - La baliza, a pie hacia un vehículo o un compañero, te lleva hasta unos 3,5 metros, donde ya puedes subir con la E, y los últimos metros suena desde el propio destino. Antes callaba a 6 metros y había que buscar el vehículo a mano (tyrion-lannister).
 - El aviso de bordes peligrosos mira hacia donde andas, también de lado o hacia atrás, no solo hacia donde miras (tyrion-lannister, que se cayó del tejado de una iglesia).
 
+### Vehículos y combate aéreo (foro, Def-Leppard y miguelo; Héctor: «hazlo todo»)
+
+- La moto BMW R75 con sidecar en el ejército alemán, desde 1941: conductor, ametrallador con una MG 34 en el sidecar y un tercero detrás. Sale en sus bases, junto a los Kübelwagen. Con su motor bóxer: sintético y, en el pack de sonidos reales, una grabación CC0 de una BMW de dos cilindros.
+- Antiaérea ligera en las bases: la MG 42 sobre su trípode antiaéreo, con el tambor de 50, en las alemanas desde mediados de 1942, y el montaje cuádruple M45, cuatro ametralladoras del calibre 50, en las estadounidenses desde 1943. Los bots las ocupan cuando hay aviones enemigos cerca.
+- Los vehículos pueden llevar la fecha desde la que existen: en las batallas de antes no salen.
+- El mapa de la batalla de Inglaterra mide ahora 2,6 kilómetros en vez de 1,8: con un caza se salía del campo de batalla cada dos por tres.
+- Más combate entre vehículos: los cazas de los bots van primero a por los aviones enemigos, y los carros, a por los carros enemigos.
+
 ### Pruebas
 
-- pruebas/test_1411_obras_m16.py, test_1411_nombres_teclas.py, test_1411_actualizador_reintento.py, test_1411_tutoriales_issue17.py, test_1411_aterrizaje_automatico.py y test_1411_foro_97_124.py (y las de mapas, operaciones y campañas existentes, que ya cubren los 84 mapas y las 29 operaciones).
+- pruebas/test_1411_obras_m16.py, test_1411_nombres_teclas.py, test_1411_actualizador_reintento.py, test_1411_tutoriales_issue17.py, test_1411_aterrizaje_automatico.py, test_1411_foro_97_124.py y test_1411_vehiculos_nuevos.py (y las de mapas, operaciones y campañas existentes, que ya cubren los 84 mapas y las 29 operaciones).
 
 ## 1.4.10, 2026-12-14
 

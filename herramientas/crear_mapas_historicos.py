@@ -188,7 +188,7 @@ M = [
 	# ---------------------------------------------------------------- Polacos en el Oeste, 1940-1945 (1.4.8)
 	# Fuentes: adjuntos/investigacion_polonia/oeste.md.
 	("h_inglaterra_1940", "El cielo de Inglaterra", "Agosto a octubre de 1940. La batalla de Inglaterra: desde Northolt despegan los Hurricane del escuadrón 303 contra los bombarderos que cruzan el Canal hacia los muelles de Londres.",
-	 "segunda_guerra", "campo", "bocage", 1800, 0.2, 0.4, 3, ["Dover", "Borough Green", "Biggin Hill", "El estuario del Támesis", "Los muelles del East End", "RAF Northolt"],
+	 "segunda_guerra", "campo", "bocage", 2600, 0.2, 0.4, 3, ["Dover", "Borough Green", "Biggin Hill", "El estuario del Támesis", "Los muelles del East End", "RAF Northolt"],
 	 "alemania_1939", "polonia_oeste", {"nombres_pueblos": ["Dover", "Londres", "Northolt"], "aviacion": True, "blindados": False, "armada": False}),
 	("h_gazala", "Gazala", "Del 15 al 17 de diciembre de 1941. La Brigada de los Cárpatos ataca las cotas fortificadas de la línea de Gazala; en la cota 183, los Universal Carrier cargan como caballería sobre orugas.",
 	 "segunda_guerra", "desierto", "", 1400, 0.3, 0.05, 1, ["Ain el-Gazala", "La cota 183", "La cota 187", "La Via Balbia", "El wadi de aproximación"],

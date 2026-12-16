@@ -7401,6 +7401,20 @@
    "variantes": 2,
    "respaldo": "fuego",
    "opcional": true
+  },
+  {
+   "clave": "motor_moto",
+   "categoria": "vehiculos",
+   "grupo": "Vehículos",
+   "bucle": true,
+   "descripcion": "La moto BMW R75 con sidecar (1.4.11): el traqueteo del motor bóxer de dos cilindros.",
+   "receta": "motor boxer de moto, dos cilindros, traqueteo rápido",
+   "params": {
+    "duracion": 3.0,
+    "lufs": -19.0
+   },
+   "variantes": 1,
+   "respaldo": "motor_kubelwagen"
   }
  ]
 }

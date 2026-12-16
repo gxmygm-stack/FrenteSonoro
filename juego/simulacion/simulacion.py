@@ -173,6 +173,8 @@ class Simulacion:
 		if not d:
 			log.warning("Vehículo desconocido en el mapa: %s", tipo)
 			return None
+		if d.get("desde") and self.fecha and self.fecha < str(d["desde"]):
+			return None                                 # 1.4.11: aún no existía en la fecha de esta batalla (la R75 desde 1941)
 
 		quitar = VEHICULOS_PERMITIDOS.get(self.opciones.get("permitidos", "todos"))
 		if quitar and datos.tipo_base(tipo) in quitar:

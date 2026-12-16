@@ -6,3 +6,8 @@ a("motor_helicoptero_tandem", 84472, 4.4, 4.0, loop=1.2, hp=45)
 NOTE["motor_helicoptero_tandem"] = ("No hay en CC0 grabaciones del CH-46. Es un CH-47 Chinook de la RAF, el otro gran helicóptero de dos "
                                     "rotores en tándem, grabado de noche en Hankley Common (Surrey) mientras pasa: se oye el golpeteo de "
                                     "los rotores y las turbinas. Se ha tomado el tramo más estable y cerrado en bucle.")
+
+# La moto BMW R75 con sidecar (foro, Def-Leppard). Motor bóxer BMW de dos cilindros al ralentí y acelerando.
+a("motor_moto", 463842, 3.0, 8.0, loop=1.2, hp=40)
+NOTE["motor_moto"] = ("No hay en CC0 grabaciones de una BMW R75 de 1941. Es una BMW R 1200 GS: el mismo tipo de motor, un bóxer de dos "
+                      "cilindros opuestos de BMW, que es lo que da a la R75 su traqueteo característico. Tramo estable, cerrado en bucle.")

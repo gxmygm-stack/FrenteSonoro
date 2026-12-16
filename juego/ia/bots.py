@@ -738,7 +738,8 @@ class Comandante:
 					mejor, md = v, d
 				continue
 			if cat == "aire":
-				# Pocos bots pilotan: uno de cada tres, solo con el avión en tierra y si nadie más va ya a por él.
+				# Pocos bots pilotan: uno de cada tres, solo con el avión en tierra y si nadie más va ya a por él. (Uno de cada
+				# dos dejaba las banderas sin gente y las partidas no acababan.)
 				if conductor is None and v.en_suelo and (s.id % 3 == 0 or isla) and not self._reservado(s, v):
 					mejor, md = v, d
 				elif conductor is not None and v.en_suelo and v.datos.get("locomocion") == "helicoptero" and (lejos or isla) and d < 150 \
@@ -796,7 +797,16 @@ class Comandante:
 				if en_el_aire and self.doctrina.azar(s, "antiaereo") >= aa:
 					continue                             # sin antiaéreo ligero en su doctrina: a un avión no se le dispara con el fusil
 			conocido = self.doctrina.conocido(s.equipo, o.id)
-			candidatos.append((d - (40 if conocido else 0) - (60 if o.id == c.enemigo else 0) - self.doctrina.prioridad(s, o), o))
+			# 1.4.11 (foro, miguelo: «persecuciones de vehículos, combate de tanques, helicópteros y aviones»): en un caza,
+			# los aviones enemigos van primero; en un carro, los carros enemigos.
+			duelo = 0.0
+			if v is not None and ov is not None:
+				mio = datos.tipo_base(v.tipo)
+				if mio == "caza" and en_el_aire:
+					duelo = 400.0
+				elif mio in ("tanque", "tanque_pesado") and ov.datos.get("blindaje", 0) >= 1:
+					duelo = 150.0
+			candidatos.append((d - (40 if conocido else 0) - (60 if o.id == c.enemigo else 0) - self.doctrina.prioridad(s, o) - duelo, o))
 		candidatos.sort(key=lambda x: x[0])
 		visto = None
 		paso = 0.25                                      # se decide cuatro veces por segundo

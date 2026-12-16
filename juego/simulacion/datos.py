@@ -238,6 +238,9 @@ def vehiculo_nacional(tipo: str, id_nacion: str, cambios: dict | None = None) ->
 		return cambios[tipo]
 	if cambios and tipo in cambios and not cambios[tipo]:
 		return ""                       # 1.4.8: el mapa o la misión lo quita («tanque": ""), aunque el ejército lo tenga
+	if tipo in OPCIONALES:
+		t = nacion(id_nacion).get("vehiculos", {}).get(tipo) if id_nacion else None
+		return t if t in vehiculos() else ""        # solo los ejércitos que lo tienen
 	if not id_nacion or vehiculos().get(tipo, {}).get("nacion"):
 		return tipo
 	mapa = nacion(id_nacion).get("vehiculos", {})
@@ -245,6 +248,11 @@ def vehiculo_nacional(tipo: str, id_nacion: str, cambios: dict | None = None) ->
 		return ""                       # ese ejército no tiene ese vehículo: no se pone
 	t = mapa.get(tipo)
 	return t if t in vehiculos() else tipo
+
+
+# 1.4.11: papeles que solo tienen algunos ejércitos (la moto con sidecar alemana, la antiaérea ligera de Alemania y
+# Estados Unidos). El mapa los pone siempre y aquí se quitan a quien no los tenga: no hay un genérico para todos.
+OPCIONALES = ("moto", "antiaereo_ligero")
 
 
 def naciones_de_era(era: str) -> list[str]:

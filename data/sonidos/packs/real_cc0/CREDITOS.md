@@ -5929,3 +5929,13 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
 - Cambios: recortado desde el segundo 4,40, 4,00 segundos de duración; pasado a mono; convertido en bucle sin cortes con un fundido cruzado de 1,20 segundos; graves por debajo de 45 Hz atenuados; volumen ajustado (+12,02 dB, pico a -1,50 dBFS).
 - Nota: No hay en CC0 grabaciones del CH-46. Es un CH-47 Chinook de la RAF, el otro gran helicóptero de dos rotores en tándem, grabado de noche en Hankley Common (Surrey) mientras pasa: se oye el golpeteo de los rotores y las turbinas. Se ha tomado el tramo más estable y cerrado en bucle.
+
+## motor_moto.ogg
+
+- Clave: motor_moto (La moto BMW R75 con sidecar (1.4.11): el traqueteo del motor bóxer de dos cilindros.)
+- Original: motorcytle-idle-and-reving-BMW.aif
+- Autor: thisisjoewells
+- Página: https://freesound.org/people/thisisjoewells/sounds/463842/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 3,00, 8,00 segundos de duración; pasado a mono; convertido en bucle sin cortes con un fundido cruzado de 1,20 segundos; graves por debajo de 40 Hz atenuados; volumen ajustado (+2,90 dB).
+- Nota: No hay en CC0 grabaciones de una BMW R75 de 1941. Es una BMW R 1200 GS: el mismo tipo de motor, un bóxer de dos cilindros opuestos de BMW, que es lo que da a la R75 su traqueteo característico. Tramo estable, cerrado en bucle.
