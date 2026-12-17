@@ -12,7 +12,7 @@
    "descripcion": {
     "es": "Septiembre de 1939. Seis soldados polacos en la primera campaña de la guerra: un cabo en Westerplatte, un ulano en Mokra, un motorista de la Brigada Negra en Wysoka, un guardia de fronteras en los búnkeres de Wizna, un tranviario en las barricadas de Varsovia y un alférez de caballería en el Bzura. No pueden ganar. Su misión es aguantar.",
     "en": "September 1939. Six Polish soldiers in the first campaign of the war: a corporal at Westerplatte, an uhlan at Mokra, a Black Brigade motorcyclist at Wysoka, a border guard in the Wizna bunkers, a tram driver on the Warsaw barricades and a cavalry second lieutenant on the Bzura. They cannot win. Their mission is to hold out.",
-    "zh": "1939年9月。六名波兰士兵，经历这场战争的第一场战役：韦斯特普拉特的一名下士，莫克拉的一名枪骑兵，维索卡“黑旅”的一名摩托兵，维兹纳地堡里的一名边防战士，华沙街垒上的一名电车司机，还有布祖拉河畔的一名骑兵少尉。他们赢不了。他们的任务是坚守。"
+    "zh": "1939年9月。六名波兰士兵，投身这场战争的第一场战役：韦斯特普拉特的一名下士，莫克拉的一名枪骑兵，维索卡“黑旅”的一名摩托兵，维兹纳地堡里的一名边防战士，华沙街垒上的一名电车司机，还有布祖拉河畔的一名骑兵少尉。他们赢不了。他们的任务是坚守。"
    },
    "personajes": [
     {
@@ -61,7 +61,7 @@
      "descripcion": {
       "es": "Motorista del 10.º Regimiento de Cazadores Montados, en la 10.ª Brigada de Caballería de Maczek, la «Brigada Negra». Hijo de un mecánico de Cracovia, lleva la chaqueta de cuero negro de los motoristas y arregla cualquier motor de oído.",
       "en": "A motorcyclist of the 10th Mounted Rifles Regiment, in Maczek's 10th Cavalry Brigade, the «Black Brigade». The son of a Kraków mechanic, he wears the motorcyclists' black leather jacket and can fix any engine by ear.",
-      "zh": "马切克第10骑兵旅（“黑旅”）第10骑乘步枪团的摩托兵。克拉科夫一名机修工的儿子，穿着摩托兵的黑色皮夹克，凭耳朵就能修好任何发动机。"
+      "zh": "马切克第10骑兵旅（“黑旅”）第10骑马步枪团的摩托兵。克拉科夫一名机修工的儿子，穿着摩托兵的黑色皮夹克，凭耳朵就能修好任何发动机。"
      }
     }
    ],
@@ -158,7 +158,7 @@
      "narracion_inicio": {
       "es": "Las cinco de la mañana. La niebla llena el valle del Pożoga como leche en un cuenco, y Tadeusz Mazur no ve ni la rueda delantera de su moto. Lleva la chaqueta de cuero negro de los motoristas de la brigada, todavía nueva, y huele a aceite y a hierba mojada.\nAyer el regimiento llegó desde Cracovia en camiones, en motos y en tanquetas. Los guardias de fronteras ya habían desmontado el puente del arroyo, y en la ladera de Wysoka los artilleros han enterrado los cañones antitanque entre los surcos, con las bocas apuntando a la niebla.\nAbajo, en Spytkowice, arranca un motor. Luego otro, y diez más. El ruido sube por el valle y no se ve nada: solo se oye cómo se acercan las cadenas.\nEl teniente pasa a su lado agachado. «Mazur, a la colina de Działek. Si nos rodean, será por el bosque.» Tadeusz arranca la moto. Detrás, el primer Bofors dispara, y la niebla se ilumina de naranja un instante.",
       "en": "Five in the morning. The fog fills the Pożoga valley like milk in a bowl, and Tadeusz Mazur cannot even see the front wheel of his motorcycle. He wears the brigade motorcyclists' black leather jacket, still new, and it smells of oil and wet grass.\nYesterday the regiment came up from Kraków in lorries, on motorcycles and in tankettes. The border guards had already taken the bridge over the stream apart, and on the slope of Wysoka the gunners have dug the anti-tank guns in among the furrows, their muzzles pointing into the fog.\nDown in Spytkowice an engine starts. Then another, and ten more. The noise climbs the valley and nothing can be seen: you only hear the tracks coming closer.\nThe lieutenant goes past him, crouching. “Mazur, to Działek hill. If they get round us, it will be through the wood.” Tadeusz starts the motorcycle. Behind him the first Bofors fires, and for an instant the fog glows orange.",
-      "zh": "早上五点。浓雾像碗里的牛奶一样灌满了波若加河谷，塔德乌什·马祖尔连自己摩托车的前轮都看不见。他穿着旅里摩托兵的黑色皮夹克，还是新的，散发着机油和湿草的气味。\n昨天，团里乘卡车、摩托车和超轻型坦克从克拉科夫赶来。边防军已经拆掉了溪上的桥，在维索卡的山坡上，炮手们把反坦克炮埋进田垄之间，炮口对准浓雾。\n山下的斯皮特科维采，一台发动机响了。接着又一台，然后又是十台。轰鸣声顺着河谷爬上来，什么也看不见：只听得见履带越来越近。\n中尉弯着腰从他身边经过。“马祖尔，去吉亚韦克山。要是他们包抄我们，一定会从树林过来。”塔德乌什发动摩托车。身后，第一门博福斯开火了，浓雾刹那间被映成橙色。"
+      "zh": "早上五点。浓雾像碗里的牛奶一样灌满了波若加河谷，塔德乌什·马祖尔连自己摩托车的前轮都看不见。他穿着旅里摩托兵的黑色皮夹克，还是新的，散发着机油和湿草的气味。\n昨天，团里乘卡车、摩托车和超轻型坦克从克拉科夫赶来。边防军已经拆掉了溪上的桥，在维索卡的山坡上，炮手们把反坦克炮埋进田垄之间，炮口对准浓雾。\n山下的斯皮特科维采，一台发动机响了。接着又一台，然后又是十台。轰鸣声顺着河谷爬上来，什么也看不见：只听得见履带越来越近。\n中尉弯着腰从他身边经过。“马祖尔，去贾韦克山。要是他们包抄我们，一定会从树林过来。”塔德乌什发动摩托车。身后，第一门博福斯开火了，浓雾刹那间被映成橙色。"
      },
      "narracion_fin": {
       "es": "A media mañana la niebla se levanta y deja ver los esqueletos de los carros destrozados en la vaguada. Pero los alemanes han rodeado la colina por el bosque, y Wysoka cae. La brigada se repliega solo cuatro kilómetros, hasta el río Skawa, y allí vuelve a cerrar el paso.\nEsa tarde, en Jordanów, alguien oye a un prisionero alemán llamarlos «die Schwarze Brigade», la Brigada Negra, por las chaquetas de cuero. A Tadeusz le gusta el nombre. Todavía no sabe que tendrá que llevarlo muy lejos.",

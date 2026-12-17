@@ -137,13 +137,13 @@
       {
        "es": "¡Al suelo, Magda va a disparar contra la puerta! Grom, cuando caiga, a los cascotes de la izquierda y cúbrenos: la torre de vigilancia es tuya.",
        "en": "Get down, Magda is going to fire at the gate! Grom, when it falls, get to the rubble on the left and cover us: the watchtower is yours.",
-       "zh": "卧倒，玛格达要朝大门开炮了！格罗姆，门一倒就去左边的瓦砾堆掩护我们：瞭望塔交给你。",
+       "zh": "卧倒，玛格达要朝大门开枪了！格罗姆，门一倒就去左边的瓦砾堆掩护我们：瞭望塔交给你。",
        "seguir": false
       },
       {
        "es": "¡Aguantad, que salgan todos! Nadie se mueve hasta que el último preso esté fuera.",
        "en": "Hold on, let them all get out! Nobody moves until the last prisoner is out.",
-       "zh": "顶住，让他们全都出来！最后一个囚犯出来之前谁也不许动。",
+       "zh": "别急，等他们全都出来！最后一名囚犯出来之前谁也不许动。",
        "seguir": false
       }
      ]
@@ -341,7 +341,7 @@
       {
        "es": "Es aquí. Sube por la boca de la alcantarilla y trae a Jurek; yo vigilo el túnel.",
        "en": "This is it. Climb out through the manhole and bring Jurek back; I'll watch the tunnel.",
-       "zh": "就是这里。从检修井口爬上去把尤雷克带回来；我守着隧道。",
+       "zh": "就是这里。从下水道口爬上去把尤雷克带回来；我守着这段下水道。",
        "seguir": false
       }
      ]

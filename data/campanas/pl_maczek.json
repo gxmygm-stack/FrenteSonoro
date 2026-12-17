@@ -30,7 +30,7 @@
    "descripcion": {
     "es": "Conductor de un Cromwell del 10.º Regimiento de Cazadores a Caballo, el reconocimiento de la división. El más joven de su tripulación y el que más canta.",
     "en": "A Cromwell driver in the 10th Mounted Rifles, the division's reconnaissance regiment. The youngest of his crew and the one who sings the most.",
-    "zh": "第10骑马猎兵团的克伦威尔坦克驾驶员，这个团是全师的侦察部队。他是车组里最年轻的，也是最爱唱歌的。"
+    "zh": "第10骑马步枪团的克伦威尔坦克驾驶员，这个团是全师的侦察部队。他是车组里最年轻的，也是最爱唱歌的。"
    }
   },
   {
@@ -176,7 +176,7 @@
    "narracion_inicio": {
     "es": "Cuatro años antes de Normandía. Dieciséis de junio de mil novecientos cuarenta, de noche. Tadeusz Mazur ha cruzado medio continente para llegar aquí: por los montes a Hungría, en tren y en barco hasta Francia, con la chaqueta negra doblada en el macuto. Ahora va de cargador en un Renault R35, un carro pequeño y lento que huele a gasolina caliente.\nFrancia se hunde. Por las carreteras bajan coches cargados de colchones, carros de caballos y soldados franceses sin fusil. La brigada de Maczek va en sentido contrario.\nLa orden es sencilla: cruzar el canal de Borgoña, tomar Montbard y aguantar hasta que llegue la división francesa. Nadie sabe si llegará.\nEl conductor arranca. Delante, entre los plátanos de la carretera, se oyen las primeras ráfagas alemanas, y el agua negra del canal brilla bajo las bengalas.",
     "en": "Four years before Normandy. The sixteenth of June, nineteen forty, at night. Tadeusz Mazur has crossed half a continent to get here: over the mountains to Hungary, by train and ship to France, with the black jacket folded in his kitbag. Now he is the loader in a Renault R35, a small, slow tank that smells of hot petrol.\nFrance is falling apart. Down the roads come cars loaded with mattresses, horse carts and French soldiers without rifles. Maczek's brigade drives the other way.\nThe order is simple: cross the Burgundy canal, take Montbard and hold until the French division arrives. Nobody knows if it will.\nThe driver starts off. Ahead, among the plane trees along the road, the first German bursts are heard, and the black water of the canal shines under the flares.",
-    "zh": "诺曼底战役的四年前。1940年6月16日，夜。塔德乌什·马祖尔穿越了半个大陆才来到这里：翻山进入匈牙利，再乘火车和轮船到达法国，黑色夹克叠好塞在背包里。现在他是一辆雷诺R35的装填手，这种坦克又小又慢，满是热汽油的味道。\n法国正在崩溃。公路上挤满了驮着床垫的汽车、马车和丢了步枪的法国士兵。马切克的旅却逆着人流前进。\n命令很简单：越过勃艮第运河，拿下蒙巴尔，坚守到法国师赶到。没人知道他们会不会来。\n驾驶员开动坦克。前方，公路两旁的梧桐树之间传来德军的第一阵连射，照明弹下，运河的黑水闪着光。"
+    "zh": "诺曼底战役的四年前。1940年6月16日，夜。塔德乌什·马祖尔穿越了半个大陆才来到这里：翻山进入匈牙利，再乘火车和轮船到达法国，黑色夹克叠好塞在背包里。现在他是一辆雷诺R35的装填手，这种坦克又小又慢，弥漫着一股热汽油味。\n法国正在崩溃。公路上挤满了驮着床垫的汽车、马车和丢了步枪的法国士兵。马切克的旅却逆着人流前进。\n命令很简单：越过勃艮第运河，拿下蒙巴尔，坚守到法国师赶到。没人知道他们会不会来。\n驾驶员开动坦克。前方，公路两旁的梧桐树之间传来德军的第一阵连射，照明弹下，运河的黑水闪着光。"
    },
    "narracion_fin": {
     "es": "Al amanecer, Montbard es polaco. Hay sesenta alemanes muertos o prisioneros, y tres R35 de la brigada arden junto al canal. Los alemanes han volado el puente, y no llega nadie: ni la división francesa ni las órdenes.\nDos días después, cercados y sin gasolina, el general Maczek manda inutilizar los carros y escapar a pie, en grupos pequeños. Tadeusz quita el cierre del cañón, lo tira al río y echa a andar hacia el sur. «Volveremos», dice alguien en la oscuridad. Cuatro años después, en Normandía, volverán.",
@@ -415,7 +415,7 @@
    "briefing": {
     "es": "Chambois, 19 de agosto de 1944. Hay que cerrar la bolsa de Falaise, por donde intentan escapar dos ejércitos alemanes. Con el reconocimiento del 10.º de Cazadores a Caballo, sube a lo alto del campanario de Chambois para dominar el pueblo, tómalo y aguanta hasta enlazar con los estadounidenses de la 90.ª División, que llegan por el sur.",
     "en": "Chambois, 19 August 1944. The Falaise pocket must be closed: two German armies are trying to escape through it. With the reconnaissance troops of the 10th Mounted Rifles, climb to the top of the Chambois church tower to command the village, take it and hold until you link up with the Americans of the 90th Division coming in from the south.",
-    "zh": "尚布瓦，1944年8月19日。必须封闭法莱斯包围圈，两个德国集团军正试图从那里逃出去。跟随第10骑马猎兵团的侦察部队，登上尚布瓦教堂钟楼顶层控制全村，拿下村子并坚守，直到与从南面赶来的美军第90师会师。"
+    "zh": "尚布瓦，1944年8月19日。必须封闭法莱斯包围圈，两个德国集团军正试图从那里逃出去。跟随第10骑马步枪团的侦察部队，登上尚布瓦教堂钟楼顶层以控制全村，拿下村子并坚守，直到与从南面赶来的美军第90师会师。"
    },
    "capitulo": {
     "es": "Capítulo 3",
@@ -425,7 +425,7 @@
    "narracion_inicio": {
     "es": "Diecinueve de agosto. Edward Jaworski conduce su Cromwell por caminos de tierra entre setos altísimos, tan estrechos que las ramas arañan la torreta como uñas. El motor ruge, y Edward canta por lo bajo una canción de su pueblo que nadie más de la tripulación conoce.\nEl Cromwell es rápido, y por eso el décimo de Cazadores a Caballo va siempre delante, buscando el camino para los demás.\nHoy el camino lleva a Chambois, en el fondo del valle del Dives. Por allí, por un pasillo de pocos kilómetros, intentan escapar decenas de miles de alemanes: columnas de camiones, de caballos, de carros, de hombres a pie. Si los polacos y los estadounidenses se dan la mano en Chambois, la bolsa se cierra.\nPor la radio llegan voces nerviosas. Otro grupo de carros polacos se ha perdido y ha aparecido donde no debía, frente al cuartel general de una división de las SS.\nAl salir de un bosque, Edward ve el pueblo abajo: tejados de pizarra, un campanario y humo. Mucho humo. Y un ruido como de río: el de un ejército entero que huye.",
     "en": "The nineteenth of August. Edward Jaworski drives his Cromwell along dirt lanes between towering hedges, so narrow that the branches scratch the turret like fingernails. The engine roars, and Edward hums a song from his village that nobody else in the crew knows.\nThe Cromwell is fast, which is why the 10th Mounted Rifles always go first, finding the way for the others.\nToday the way leads to Chambois, at the bottom of the Dives valley. Through there, through a gap a few kilometres wide, tens of thousands of Germans are trying to escape: columns of lorries, of horses, of tanks, of men on foot. If the Poles and the Americans shake hands at Chambois, the pocket is closed.\nNervous voices come over the radio. Another group of Polish tanks has got lost and turned up where it should not, right in front of an SS division headquarters.\nComing out of a wood, Edward sees the village below: slate roofs, a church tower and smoke. A lot of smoke. And a sound like a river: a whole army in flight.",
-    "zh": "八月十九日。爱德华·亚沃尔斯基驾驶他的克伦威尔，行驶在高得出奇的树篱之间的土路上，路窄得树枝像指甲一样刮着炮塔。发动机轰鸣，爱德华低声哼着一首家乡的歌，车组里没有别人会唱。\n克伦威尔跑得快，所以第10骑马猎兵团总是走在最前面，为其他人探路。\n今天这条路通向尚布瓦，在迪沃河谷的谷底。就在那里，一条只有几公里宽的通道上，成千上万的德国人正想逃出去：一列列卡车、马匹、坦克，还有徒步的人。只要波兰人和美国人在尚布瓦握上手，包围圈就合上了。\n无线电里传来紧张的声音。另一群波兰坦克迷了路，出现在不该出现的地方，正好在一个党卫军师的司令部门前。\n冲出一片树林，爱德华看见了山下的村子：石板屋顶，一座钟楼，还有烟。很多烟。还有一种像河水一样的声音：那是一整支军队在逃命。"
+    "zh": "八月十九日。爱德华·亚沃尔斯基驾驶他的克伦威尔，行驶在高得出奇的树篱之间的土路上，路窄得树枝像指甲一样刮着炮塔。发动机轰鸣，爱德华低声哼着一首家乡的歌，车组里没有别人会唱。\n克伦威尔跑得快，所以第10骑马步枪团总是走在最前面，为其他人探路。\n今天这条路通向尚布瓦，在迪沃河谷的谷底。就在那里，一条只有几公里宽的通道上，成千上万的德国人正想逃出去：一列列卡车、马匹、坦克，还有徒步的人。只要波兰人和美国人在尚布瓦握上手，包围圈就合上了。\n无线电里传来紧张的声音。另一群波兰坦克迷了路，出现在不该出现的地方，正好在一个党卫军师的司令部门前。\n冲出一片树林，爱德华看见了山下的村子：石板屋顶，一座钟楼，还有烟。很多烟。还有一种像河水一样的声音：那是一整支军队在逃命。"
    },
    "narracion_fin": {
     "es": "Por la tarde, entre las ruinas de Chambois, un teniente polaco estrecha la mano de un mayor estadounidense. Alguien hace una foto. Los soldados de los dos ejércitos se miran, se ofrecen cigarrillos, intentan hablar por señas.\nEdward sale del Cromwell, se quita el casco y se da cuenta de que le tiemblan las piernas. Alrededor, el valle está lleno de vehículos quemados, de caballos muertos, de restos. El olor es tan fuerte que algunos vomitan.\nAl norte, en una colina boscosa, se oye un fuego continuo. Allí, en la cota 262, el resto de la división intenta tapar la última salida.",
@@ -783,7 +783,7 @@
    "briefing": {
     "es": "Breda, 29 de octubre de 1944. El general Maczek ha decidido atacar sin preparación artillera, para no matar a los vecinos ni destruir el casco antiguo. Tiradores alemanes esperan en los tejados y los campanarios: encuéntralos por el sonido de sus disparos, neutralízalos y toma Molenschot. No dispares contra las casas sin motivo.",
     "en": "Breda, 29 October 1944. General Maczek has decided to attack without an artillery bombardment, so as not to kill the townspeople or destroy the old town. German marksmen are waiting on the rooftops and in the church towers: find them by the sound of their shots, take them out and capture Molenschot. Don't fire into the houses without reason.",
-    "zh": "布雷达，1944年10月29日。马切克将军决定不进行炮火准备就发起进攻，以免杀死居民、毁掉老城。德军射手埋伏在屋顶和钟楼上：凭枪声找到他们，消灭他们，夺取莫伦斯霍特。没有理由不要向房屋开火。"
+    "zh": "布雷达，1944年10月29日。马切克将军决定不进行炮火准备就发起进攻，以免杀死居民、毁掉老城。德军射手埋伏在屋顶和钟楼上：凭枪声找到他们，消灭他们，夺取莫伦斯霍特。没有正当理由，不要向房屋开火。"
    },
    "capitulo": {
     "es": "Capítulo 6",

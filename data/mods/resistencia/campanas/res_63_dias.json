@@ -390,7 +390,7 @@
      "orden_jefe": {
       "es": "¡Al suelo, Magda va a disparar contra la puerta! Grom, cuando caiga, a los cascotes de la izquierda y cúbrenos: la torre de vigilancia es tuya.",
       "en": "Get down, Magda is going to fire at the gate! Grom, when it falls, get to the rubble on the left and cover us: the watchtower is yours.",
-      "zh": "卧倒，玛格达要朝大门开炮了！格罗姆，门一倒就去左边的瓦砾堆掩护我们：瞭望塔交给你。"
+      "zh": "卧倒，玛格达要朝大门开枪了！格罗姆，门一倒就去左边的瓦砾堆掩护我们：瞭望塔交给你。"
      },
      "seguir_jefe": false
     },
@@ -400,7 +400,7 @@
      "orden_jefe": {
       "es": "¡Aguantad, que salgan todos! Nadie se mueve hasta que el último preso esté fuera.",
       "en": "Hold on, let them all get out! Nobody moves until the last prisoner is out.",
-      "zh": "顶住，让他们全都出来！最后一个囚犯出来之前谁也不许动。"
+      "zh": "别急，等他们全都出来！最后一名囚犯出来之前谁也不许动。"
      },
      "seguir_jefe": false
     }
@@ -1281,7 +1281,7 @@
      "orden_jefe": {
       "es": "Es aquí. Sube por la boca de la alcantarilla y trae a Jurek; yo vigilo el túnel.",
       "en": "This is it. Climb out through the manhole and bring Jurek back; I'll watch the tunnel.",
-      "zh": "就是这里。从检修井口爬上去把尤雷克带回来；我守着隧道。"
+      "zh": "就是这里。从下水道口爬上去把尤雷克带回来；我守着这段下水道。"
      },
      "seguir_jefe": false
     }
@@ -1312,7 +1312,7 @@
    "narracion_fin": {
     "es": "Irena volvió con Jurek a la espalda poco antes del amanecer. Bajaron juntos por la boca de Puławska, y en la oscuridad del colector ella guió a su grupo hasta el centro, contando las calles por el eco del agua. No todos tuvieron esa suerte. Un grupo se perdió en los túneles y salió en la calle Dworkowa, donde esperaban los alemanes: unos ciento cincuenta fueron fusilados en la escarpa. A las diez de la mañana del veintisiete de septiembre, Mokotów capituló. Irena salió a la luz en el centro y tardó mucho en poder abrir los ojos.",
     "en": "Irena came back with Jurek on her back shortly before dawn. They went down together through the Puławska manhole, and in the darkness of the sewer she led her group to the city centre, counting the streets by the echo of the water. Not everyone was so lucky. One group got lost in the tunnels and came out on Dworkowa Street, where the Germans were waiting: some hundred and fifty were shot on the escarpment. At ten in the morning on the twenty-seventh of September, Mokotów capitulated. Irena came out into the light in the city centre and it was a long time before she could open her eyes.",
-    "zh": "天亮前不久，伊雷娜背着尤雷克回来了。他们一起从普瓦夫斯卡街的入口下去，在下水道的黑暗中，她带着自己那一组人走到了市中心，靠水声的回响数着走过的街道。不是每个人都这么幸运。有一组人在隧道里迷了路，从德沃尔科瓦街钻了出来，德国人正等在那里：大约一百五十人在陡坡上被枪杀。9月27日上午十点，莫科托夫投降。伊雷娜在市中心重见天日，过了很久才能睁开眼睛。"
+    "zh": "天亮前不久，伊雷娜背着尤雷克回来了。他们一起从普瓦夫斯卡街的入口下去，在下水道的黑暗中，她带着自己那一组人走到了市中心，靠水声的回响数着走过的街道。不是每个人都这么幸运。有一组人在下水道里迷了路，从德沃尔科瓦街钻了出来，德国人正等在那里：大约一百五十人在陡坡上被枪杀。9月27日上午十点，莫科托夫投降。伊雷娜在市中心重见天日，过了很久才能睁开眼睛。"
    },
    "soldado_raso": {
     "jefe": "Irena «Kropka»"

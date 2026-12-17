@@ -133,7 +133,12 @@ NOMBRES_TECLA = {K.K_SPACE: es("espacio"), K.K_RETURN: es("intro"), K.K_TAB: es(
 				 K.K_LEFT: es("flecha izquierda"), K.K_RIGHT: es("flecha derecha"), K.K_UP: es("flecha arriba"), K.K_DOWN: es("flecha abajo"),
 				 K.K_HOME: es("inicio"), K.K_END: es("fin"), K.K_PAGEUP: es("re pág"), K.K_PAGEDOWN: es("av pág"), K.K_COMMA: es("coma"), K.K_PERIOD: es("punto"),
 				 K.K_MINUS: es("guion"), K.K_LSHIFT: es("mayúsculas izquierda"), K.K_RSHIFT: es("mayúsculas derecha"), K.K_LCTRL: es("control izquierdo"),
-				 K.K_RCTRL: es("control derecho"), K.K_LALT: es("alt"), K.K_DELETE: es("suprimir"), K.K_INSERT: es("insertar")}
+				 K.K_RCTRL: es("control derecho"), K.K_LALT: es("alt izquierdo"), K.K_RALT: es("alt derecho"), K.K_DELETE: es("suprimir"), K.K_INSERT: es("insertar"),
+				 K.K_BACKQUOTE: es("acento grave"), K.K_KP_ENTER: es("intro del teclado numérico"), K.K_KP_PLUS: es("teclado numérico más"),
+				 K.K_KP_MINUS: es("teclado numérico menos"), K.K_KP_MULTIPLY: es("teclado numérico multiplicar"), K.K_KP_DIVIDE: es("teclado numérico dividir"),
+				 K.K_KP_PERIOD: es("punto del teclado numérico"), K.K_KP0: es("teclado numérico 0"), K.K_KP1: es("teclado numérico 1"),
+				 K.K_KP2: es("teclado numérico 2"), K.K_KP3: es("teclado numérico 3"), K.K_KP4: es("teclado numérico 4"), K.K_KP5: es("teclado numérico 5"),
+				 K.K_KP6: es("teclado numérico 6"), K.K_KP7: es("teclado numérico 7"), K.K_KP8: es("teclado numérico 8"), K.K_KP9: es("teclado numérico 9")}
 
 
 class Accion:
@@ -201,9 +206,19 @@ class Teclado:
 
 	@staticmethod
 	def nombre_tecla(tecla: int, mods: str = "") -> str:
-		n = NOMBRES_TECLA.get(tecla) or pygame.key.name(tecla) or str(tecla)
+		clave = NOMBRES_TECLA.get(tecla)
+		if clave is not None:
+			n = tr(clave)
+		else:
+			n = pygame.key.name(tecla) or str(tecla)
+			if len(n) == 1:
+				n = n.upper()
+		# La tecla principal ya es el propio modificador: no repetirlo como prefijo.
+		if (mods == "shift" and tecla in (K.K_LSHIFT, K.K_RSHIFT)) or (mods == "ctrl" and tecla in (K.K_LCTRL, K.K_RCTRL)) \
+				or (mods == "alt" and tecla in (K.K_LALT, K.K_RALT)):
+			mods = ""
 		pre = {"shift": tr("mayúsculas") + " + ", "ctrl": tr("control") + " + ", "alt": tr("alt") + " + "}.get(mods, "")
-		return pre + tr(n)
+		return pre + n
 
 	def texto_teclas(self, aid: str) -> str:
 		a = self.acciones[aid]
