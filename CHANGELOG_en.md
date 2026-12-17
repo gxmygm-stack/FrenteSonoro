@@ -70,10 +70,22 @@ All important changes to Sound Front are recorded here. The format follows the i
 - The Battle of Britain map is now 2.6 kilometres instead of 1.8: with a fighter you kept leaving the battlefield.
 - More combat between vehicles: bot fighters go for enemy aircraft first, and tanks for enemy tanks.
 
+### Realistic repairs (forum, tyrion-lannister)
+
+- New option, off by default, in Options, Orientation and combat (and server rule "reparacion_realista"): when you start repairing the toolbox opens, with its new sound (caja_herramientas: in the real pack, a toolbox opening, elliotlp, Freesound 277311, CC0; and its synthetic version), and each broken part takes its own work holding the wrench: the tracks 8 seconds, the wheels 5, the engine 10 and the turret 7. Each one sounds different (hammer on the tracks and wheels, the wrench on the engine and a deeper wrench on the turret) and you hear "Repairing the engine: 40 percent" and "The engine: fixed". The hull is repaired at a third of the speed. Without the option, everything stays as before (armas_sim._reparar_por_fases).
+- pruebas/test_1411_reparacion_realista.py.
+
+### An observer for the mortar (forum, Def-Leppard)
+
+- Whoever marks enemies with binoculars leaves that spot to their team's mortars for a minute; it also works if you mark it yourself and then take out the mortar. If the mortar faces roughly that way (35 degrees either side), it fires at that spot in range and direction, and you hear "Mortar at 180 metres, on the spot Kowalski marked". After each impact the observer corrects as seen from the mortar ("long, 20 metres; 5 to the left", "short, 12 metres" or "on target"), and each shot at the same spot lands closer (armas_sim.observacion, _corregir_observador).
+- Bots carrying binoculars mark the enemy they see beyond 100 metres, at most every 40 seconds, and act as observers (bots._observar).
+- pruebas/test_1411_observador_mortero.py.
+
 ### You can hear the fallen soldiers' kits (GitHub, issue 19, MichalBrajer123)
 
 - The kit a soldier drops on falling made no sound, did not appear on the radar or the beacon and vanished after 45 seconds: automatic pickup was handy, but without sight it was almost impossible to find. Now, within 25 metres, a soft sound of webbing and metal plays every 3 seconds from the two nearest; the radar says where the nearest one is ("Fallen soldier's kit at 3 o'clock, 10 metres"); the beacon can take you to one of the three nearest; and it stays on the ground for two and a half minutes. Online too: the server sends kits up to 60 metres away.
 - It has its own sound, equipo_caido: in the real recordings pack, a canvas bag with metal buckles moved over dirt (vckhaze, Freesound, CC0), and in the generated sounds pack, its synthetic version, with the jingle of the buckles, the rustle of the canvas and the gun metal.
+- It can be turned off in Options, Gameplay and aids, «Sound of the fallen soldiers' kits» (on by default); the radar and the beacon still find them.
 - pruebas/test_1411_equipo_caidos.py.
 
 ### More Poland (GitHub, issue 4, MichalBrajer123)

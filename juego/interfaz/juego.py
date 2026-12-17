@@ -68,6 +68,9 @@ def texto_radio(clave: str) -> str:
 	return {"recibido_orden": tr("¡Entendido!"), "te_cubro": tr("¡Te cubro desde aquí!"), "conduzco": tr("¡Yo conduzco!")}.get(clave, clave)
 
 
+# 1.4.11 (reparación realista): cómo se dice cada pieza.
+PIEZAS_REPARACION = {"orugas": "Las orugas", "ruedas": "Las ruedas", "motor": "El motor", "torreta": "La torreta"}
+
 class PantallaJuego(Pantalla):
 	repetir_teclas = False
 	siempre_activa = True
@@ -1211,7 +1214,15 @@ class PantallaJuego(Pantalla):
 			self.decir_aviso("incendio", tr("¡Napalm! Fuego {d}: sal de ahí.").format(d=ayudas.relativa(self.oyente(), self.rumbo_oyente(), e["pos"])), 2.0, 4, True)
 		elif t == "mortero" and mio:
 
-			self.decir_aviso("mortero", tr("Mortero a {d} metros.").format(d=e.get("distancia", 0)), 1.0, 2)
+			if e.get("observador") is not None:
+				# 1.4.11 (foro, Def-Leppard): el mortero tira al punto que marcó un observador con los prismáticos.
+				texto = (tr("Mortero a {d} metros, al punto que marcó {n}.").format(d=e.get("distancia", 0), n=e["observador"]) if e["observador"]
+						 else tr("Mortero a {d} metros, al punto que marcaste.").format(d=e.get("distancia", 0)))
+				self.decir_aviso("mortero", texto, 1.0, 2)
+			else:
+				self.decir_aviso("mortero", tr("Mortero a {d} metros.").format(d=e.get("distancia", 0)), 1.0, 2)
+		elif t == "observador" and mio:
+			self.decir_aviso("observador", self._correccion_observador(e), 1.0, 2)
 		elif t == "recarga" and mio:
 			pass
 		elif t == "jefe" and e.get("para") == self.jid:
@@ -1314,8 +1325,17 @@ class PantallaJuego(Pantalla):
 		elif t == "curar" and mio:
 			self.decir_aviso("curo", tr("Curas: vida {v}.").format(v=e.get("vida")), 2.0, 2)
 		elif t == "reparar" and mio:
-			pct = int(100 * e.get("vida", 0) / max(1, e.get("vida_max", 1)))
-			self.decir_aviso("reparo", tr("Reparando: {p} por ciento.").format(p=pct), 2.0, 2)
+			fase = e.get("fase", "casco")
+			if fase in PIEZAS_REPARACION:
+				# 1.4.11: reparación realista; la pieza y su trabajo, y cuando queda arreglada.
+				pieza = tr(PIEZAS_REPARACION[fase])
+				if int(e.get("progreso", 0)) >= 100:
+					self.decir_aviso("reparo", tr("{p}: arreglado.").format(p=pieza), 0.5, 2, interrumpir=True)
+				else:
+					self.decir_aviso("reparo", tr("Reparando {p}: {n} por ciento.").format(p=pieza.lower(), n=e.get("progreso", 0)), 2.0, 2)
+			else:
+				pct = int(100 * e.get("vida", 0) / max(1, e.get("vida_max", 1)))
+				self.decir_aviso("reparo", tr("Reparando: {p} por ciento.").format(p=pct), 2.0, 2)
 		elif t == "reabastecido" and e.get("para") == self.jid:
 			self._aviso_reabastecido(e)
 		elif t == "municion" and e.get("objetivo") == self.jid and not mio:
@@ -1635,6 +1655,20 @@ class PantallaJuego(Pantalla):
 		p = self.oyente()
 		self.decir(tr("{n} en línea recta: {r}; {a}.").format(n=b.nombre, r=ayudas.relativa(p, self.rumbo_oyente(), b.destino), a=ayudas.absoluta(p, b.destino)))
 
+	@staticmethod
+	def _correccion_observador(e: dict) -> str:
+		"""«Observador: largo, 20 metros; 5 a la izquierda.» o «En el blanco.», vistos desde el mortero."""
+		largo, lado = int(e.get("largo", 0)), int(e.get("lado", 0))
+		partes = []
+		if abs(largo) >= 5:
+			partes.append((tr("largo, {m} metros") if largo > 0 else tr("corto, {m} metros")).format(m=abs(largo)))
+		if abs(lado) >= 5:
+			partes.append((tr("{m} a la derecha") if lado > 0 else tr("{m} a la izquierda")).format(m=abs(lado)))
+		quien = e.get("nombre") or tr("Observador")
+		if not partes:
+			return tr("{q}: en el blanco.").format(q=quien)
+		return tr("{q}: {c}.").format(q=quien, c="; ".join(partes))
+
 	PERIODO_KIT = 3.0       # cada cuántos segundos suena el equipo de los caídos cercanos
 	RADIO_KIT = 25.0        # a qué distancia se oye y lo dice el radar
 
@@ -1649,7 +1683,7 @@ class PantallaJuego(Pantalla):
 		"""1.4.11 (issue 19, MichalBrajer123): el equipo que deja un caído no sonaba y sin ver era casi imposible
 		encontrarlo. Ahora, cada 3 segundos, suena suave el ruido del equipo (correaje y metal del arma) desde los dos más
 		cercanos, a menos de 25 metros, como la caja de suministros del comandante (sonido propio: equipo_caido)."""
-		if yo.get("vehiculo") is not None or t < getattr(self, "_t_kits", 0.0):
+		if yo.get("vehiculo") is not None or t < getattr(self, "_t_kits", 0.0) or not self.cfg.obtener("juego.sonido_equipo_caidos", True):
 			return
 		cerca = self.kits_cercanos()[:2]
 		if not cerca:

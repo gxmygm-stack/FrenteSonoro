@@ -642,11 +642,41 @@ def llamarada(sim: "Simulacion", s: Soldado, origen, rumbo: float, d: dict, arma
 			_dañar_objetivo(sim, ob, float(d.get("daño", 9)) * 0.5, s)
 
 
+OBSERVACION_S = 60.0       # segundos que vale el punto que marca un observador con los prismáticos
+CONO_OBSERVADOR = 35.0     # grados a cada lado del rumbo del mortero para tirar al punto del observador
+
+
+def observacion(sim, equipo: str) -> dict | None:
+	"""El punto que marcó con los prismáticos un observador del equipo, si sigue vigente."""
+	o = sim.__dict__.get("observacion", {}).get(equipo)
+	return o if o and o["hasta"] > sim.t else None
+
+
 def _disparar_mortero(sim: "Simulacion", s: Soldado, origen, rumbo: float, d: dict, arma: str) -> None:
 	"""El mortero busca solo la distancia: la del enemigo más cercano que tengas delante (o que esté marcado), y si no
-	hay ninguno, 120 metros. El proyectil sube en parábola alta y cae con dispersión."""
+	hay ninguno, 120 metros. El proyectil sube en parábola alta y cae con dispersión.
+
+	1.4.11 (foro, Def-Leppard): si un observador de tu equipo ha marcado enemigos con los prismáticos y miras más o
+	menos hacia allí (35 grados a cada lado), el mortero tira a ese punto, en distancia y en dirección. Tras cada
+	impacto el observador dice si ha caído largo, corto o a un lado, y cada disparo sobre el mismo punto se afina
+	(el horquillado de los morteros de verdad)."""
 	alcance = float(d.get("alcance", 300))
 	minimo = float(d.get("alcance_min", 40))
+	obs = observacion(sim, s.equipo)
+	if obs is not None:
+		dist_o = math.hypot(obs["pos"][0] - s.pos[0], obs["pos"][1] - s.pos[1])
+		rumbo_o = geo.rumbo_hacia(s.pos[0], s.pos[1], obs["pos"][0], obs["pos"][1])
+		if minimo <= dist_o <= alcance and abs(geo.dif_angulo(rumbo, rumbo_o)) <= CONO_OBSERVADOR:
+			afinado = max(0.25, 1.0 - 0.25 * obs["disparos"])
+			obs["disparos"] += 1
+			dist = dist_o + sim.rng.gauss(0, float(d.get("dispersion", 6)) * afinado)
+			dist = max(minimo * 0.8, min(alcance, dist))
+			rumbo = rumbo_o + sim.rng.gauss(0, 1.5 * afinado)
+			p = _lanzar_mortero(sim, s, origen, rumbo, dist, d, arma)
+			p.__dict__["observado"] = list(obs["pos"])
+			sim.evento("mortero", para=s.id, quien=s.id, distancia=int(dist_o),
+					   observador="" if obs["quien"] == s.id else obs["nombre"])
+			return
 	mejor = None
 	for o in sim.soldados.values():
 		if not o.vivo or o.equipo == s.equipo:
@@ -661,15 +691,35 @@ def _disparar_mortero(sim: "Simulacion", s: Soldado, origen, rumbo: float, d: di
 	dist = mejor if mejor is not None else min(alcance, max(minimo, 120.0))
 	dist += sim.rng.gauss(0, float(d.get("dispersion", 6)))
 	dist = max(minimo * 0.8, min(alcance, dist))
+	_lanzar_mortero(sim, s, origen, rumbo + sim.rng.gauss(0, 1.5), dist, d, arma)
+	sim.evento("mortero", para=s.id, quien=s.id, distancia=int(dist))
+
+
+def _lanzar_mortero(sim, s: Soldado, origen, rumbo: float, dist: float, d: dict, arma: str) -> Proyectil:
 	ang = math.radians(65)
 	g = GRAVEDAD * float(d.get("gravedad", 1.0))
 	v0 = math.sqrt(max(1.0, dist * g / math.sin(2 * ang)))
-	rumbo += sim.rng.gauss(0, 1.5)
 	dx, dy, _ = geo.direccion(rumbo, 0)
 	vel = [dx * v0 * math.cos(ang), dy * v0 * math.cos(ang), v0 * math.sin(ang)]
 	p = Proyectil(sim.nuevo_id(), arma, list(origen), vel, s.id, s.equipo)
 	sim.proyectiles[p.id] = p
-	sim.evento("mortero", para=s.id, quien=s.id, distancia=int(dist))
+	return p
+
+
+def _corregir_observador(sim, p: Proyectil, punto) -> None:
+	"""Dónde ha caído el mortero respecto al punto del observador, visto desde el mortero: largo o corto, y a qué lado."""
+	s = sim.soldados.get(p.dueño)
+	blanco = p.__dict__.get("observado")
+	if s is None or not blanco:
+		return
+	rumbo_b = geo.rumbo_hacia(s.pos[0], s.pos[1], blanco[0], blanco[1])
+	dx, dy = punto[0] - blanco[0], punto[1] - blanco[1]
+	ax, ay, _ = geo.direccion(rumbo_b, 0)
+	largo = dx * ax + dy * ay                       # + largo, - corto
+	lado = dx * ay - dy * ax                        # + derecha, - izquierda (mirando hacia el blanco)
+	obs = observacion(sim, s.equipo)
+	sim.evento("observador", para=s.id, largo=int(round(largo)), lado=int(round(lado)),
+			   nombre="" if obs is None or obs["quien"] == s.id else obs["nombre"])
 
 
 # ------------------------------------------------------------------ proyectiles
@@ -1075,6 +1125,8 @@ def paso_proyectiles(sim: "Simulacion", dt: float) -> None:
 			continue
 		if punto is not None:
 			del sim.proyectiles[pid]
+			if p.__dict__.get("observado"):
+				_corregir_observador(sim, p, punto)
 			atacante = sim.soldados.get(p.dueño)
 			if directo is not None and blindaje.tiene_zonas(directo):
 				_proyectil_contra_blindaje(sim, p, d, directo, punto, prev, atacante)
@@ -1450,13 +1502,42 @@ def _herramienta(sim: "Simulacion", s: Soldado, arma: str, d: dict) -> None:
 		if mejor is None:
 			sim.evento("aviso", para=s.id, texto="nada_que_reparar")
 			return
+		fase, progreso = "casco", 0
+		if sim.opciones.get("reparacion_realista"):
+			fase, progreso, pot = _reparar_por_fases(sim, s, mejor, pot, d)
+		else:
+			blindaje.reparar(sim, mejor, s.id)                 # 1.4.8: orugas, motor o torreta, lo más grave primero
 		mejor.vida = min(mejor.vida_max, mejor.vida + pot)
-		blindaje.reparar(sim, mejor, s.id)                     # 1.4.8: orugas, motor o torreta, lo más grave primero
 		if mejor.vida > mejor.vida_max * 0.3:
 			mejor.en_llamas = False
 		if mejor.equipo == s.equipo or not mejor.equipo:
 			s.puntos += 1
-		sim.evento("reparar", quien=s.id, vehiculo=mejor.id, vida=round(mejor.vida), vida_max=mejor.vida_max, pos=list(mejor.pos))
+		sim.evento("reparar", quien=s.id, vehiculo=mejor.id, vida=round(mejor.vida), vida_max=mejor.vida_max, pos=list(mejor.pos),
+				   fase=fase, progreso=progreso)
+
+
+# 1.4.11 (foro, tyrion-lannister): reparación realista, opcional. Con la caja de herramientas cada pieza lleva su trabajo
+# (segundos manteniendo la llave) y suena distinta; el casco se repara a un tercio de la velocidad normal.
+TRABAJO_PIEZA = {"orugas": 8.0, "ruedas": 5.0, "motor": 10.0, "torreta": 7.0}
+FACTOR_REALISTA = 0.35
+
+
+def _reparar_por_fases(sim, s: Soldado, v, pot: float, d: dict) -> tuple[str, int, float]:
+	"""Devuelve (fase, progreso en %, puntos de casco que se reparan). Lo más grave primero, como blindaje.reparar."""
+	if sim.t - v.__dict__.get("t_reparacion", -99.0) > 4.0:
+		sim.evento("caja_herramientas", quien=s.id, vehiculo=v.id, pos=list(v.pos))     # se abre la caja al empezar
+	v.__dict__["t_reparacion"] = sim.t
+	sub = v.__dict__.get("subsistemas") or {}
+	parte = next((p for p in ("orugas", "ruedas", "motor", "torreta") if p in sub), None)
+	if parte is None:
+		return "casco", 0, pot * FACTOR_REALISTA
+	trabajo = v.__dict__.setdefault("trabajo_reparacion", {})
+	trabajo[parte] = trabajo.get(parte, 0.0) + 1.0 / max(0.1, float(d.get("cadencia", 1)))
+	if trabajo[parte] >= TRABAJO_PIEZA[parte]:
+		trabajo.pop(parte, None)
+		blindaje.reparar(sim, v, s.id)
+		return parte, 100, 0.0
+	return parte, int(100 * trabajo[parte] / TRABAJO_PIEZA[parte]), 0.0
 
 
 def _le_falta_municion(o: Soldado) -> bool:
@@ -1491,6 +1572,13 @@ def marcar_enemigos(sim: "Simulacion", s: Soldado, cono: float, alcance: float, 
 			marcados.append(o)
 	if marcados:
 		s.puntos += 1
+		if como == "prismaticos":
+			# 1.4.11 (foro, Def-Leppard): quien marca con los prismáticos hace de observador para los morteros de su
+			# equipo durante un minuto (ver _disparar_mortero y _corregir_observador).
+			n = len(marcados)
+			centro = [sum(o.pos[i] for o in marcados) / n for i in range(3)]
+			sim.__dict__.setdefault("observacion", {})[s.equipo] = {"pos": centro, "hasta": sim.t + OBSERVACION_S, "quien": s.id,
+																	"nombre": s.nombre, "disparos": 0}
 		tipos = []
 		for o in marcados:
 			if o.vehiculo is not None and o.vehiculo in sim.vehiculos:

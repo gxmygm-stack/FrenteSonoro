@@ -1259,7 +1259,15 @@ class AudioMundo:
 		elif t == "curar":
 			self.sonar("curar", pos, "efectos", 0.8, ref=2.0, maximo=30.0)
 		elif t == "reparar":
-			self.sonar("reparar", pos, "efectos", 0.8, ref=3.0, maximo=40.0)
+			# 1.4.11 (reparación realista): cada pieza suena distinta. Martillo sobre los eslabones y las ruedas, la llave
+			# en el motor y, en la torreta, la llave más grave sobre el aro.
+			fase = e.get("fase", "casco")
+			if fase in ("orugas", "ruedas"):
+				self.sonar("martillo_estacas", pos, "efectos", 0.8, ref=3.0, maximo=40.0)
+			else:
+				self.sonar("reparar", pos, "efectos", 0.8, 0.8 if fase == "torreta" else 1.0, ref=3.0, maximo=40.0)
+		elif t == "caja_herramientas":
+			self.sonar("caja_herramientas", pos, "efectos", 0.8, ref=3.0, maximo=30.0)
 		elif t in ("municion", "reabastecido"):
 			self.sonar("municion", pos, "efectos", 0.8, ref=2.0, maximo=30.0)
 		elif t == "carga_colocada":

@@ -423,7 +423,7 @@
 <ul>
 <li><strong>Medkit</strong> (medic): hold <kbd>Space</kbd> while facing a wounded teammate less than 3 metres away; it heals 18 points per second. If nobody wounded is in front of you and you are wounded, you heal yourself.</li>
 <li><strong>Ammo box</strong> (medic): hold <kbd>Space</kbd> while facing a teammate on foot less than 4 metres away who is short of ammunition; if there is none and you are short, you give it to yourself.</li>
-<li><strong>Repair wrench</strong> (engineer): hold <kbd>Space</kbd> next to a damaged vehicle or emplacement (6 metres); it repairs 40 points per second and the percentage is spoken.</li>
+<li><strong>Repair wrench</strong> (engineer): hold <kbd>Space</kbd> next to a damaged vehicle or emplacement (6 metres); it repairs 40 points per second and the percentage is spoken. With the «Realistic repairs» option (Options, Orientation and combat; off by default), the toolbox opens when you start and each broken part takes its own work holding the wrench: the tracks 8 seconds, the wheels 5, the engine 10 and the turret 7. Each one sounds different (the hammer on the tracks and wheels, the wrench on the engine and a deeper wrench on the turret) and you hear «Repairing the engine: 40 percent» and «The engine: fixed». The hull is repaired at a third of the speed. Online, the server decides.</li>
 <li><strong>Binoculars</strong> (recon): mark enemies up to 600 metres away in the direction you are facing.</li>
 </ul>
 <h3 id="reponer_municion">Where to get ammunition back</h3>
@@ -456,6 +456,7 @@
 <p>The support class's main weapon. A 100-round belt, 9 shots per second and 260 metres range, with a long 6 second reload. It is only accurate crouching (<kbd>X</kbd>) or prone (<kbd>Z</kbd>): get down before you fire. Even if you miss, nearby bursts force the enemy to take cover (see <a href="#supresion">Suppressive fire</a>).</p>
 <h3>Light mortar</h3>
 <p>Support slot 3. You do not need to work out the elevation: when you fire with <kbd>Space</kbd>, the mortar finds by itself the distance to the nearest enemy in front of you, in a narrow fan, between 40 and 320 metres (with an enemy marked by binoculars or by radio, the fan is somewhat wider). If there is none, it fires at 120 metres. The game says "Mortar at" and the metres. The shell goes up very high, falls with some spread over walls, hedges and trenches and explodes with a radius of 9 metres. You carry one shell loaded and 12 in reserve. Turn towards the enemy with the aim assist (<kbd>Tab</kbd> and <kbd>T</kbd>) and fire.</p>
+<p>With an observer (1.4.11): when someone on your team marks enemies with binoculars, that spot is left to their team's mortars for a minute. It also works if you mark it yourself and then take out the mortar, and recon bots do it on their own. If you face roughly that way (35 degrees either side), the mortar fires at that spot, in range and direction, and you hear «Mortar at 180 metres, on the spot Kowalski marked». After each impact the observer corrects as seen from the mortar: «long, 20 metres; 5 to the left», «short, 12 metres» or «on target». Each shot at the same spot lands closer, as when an observer walks the fire onto the target.</p>
 <h3>Shotgun</h3>
 <p>Main weapon of the assault or engineer class in the armies that have one (the American trench shotgun of 1944 and the Ithaca in Vietnam). Each shot fires nine pellets: devastating at a few metres and almost useless beyond 38 metres.</p>
 <h3>Flamethrower</h3>
@@ -1118,6 +1119,7 @@
 <li>Confirm respawn: by pressing <kbd>F11</kbd> twice (default) or with a yes-or-no question.</li>
 <li>Protection against falls and deep water: on foot, the game does not let you fall down a dangerous drop or walk into deep water unless you insist.</li>
 <li>Pick up ammunition from the fallen as you pass, without pressing anything.</li>
+<li>Sound of the fallen soldiers' kits (on by default): the fallen soldiers' kits within 25 metres make a sound every 3 seconds. The radar and the beacon still find them if you turn it off.</li>
 <li>Reload automatically.</li>
 <li>Switch weapons automatically when you run out of ammunition.</li>
 </ul>

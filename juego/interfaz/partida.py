@@ -65,6 +65,7 @@ app, ficha_mapa: dict, modo_id: str = "conquista", bots: int | None = None, difi
 		modo = modos.crear("mision" if mision else modo_id, mision)
 		opciones = {"tickets": tickets, "dificultad": dificultad, "fuego_amigo": cfg.obtener("juego.fuego_amigo", False),
 					"daño_jugador": cfg.obtener("juego.daño_jugador", 1.0), "heridas": cfg.obtener("combate.heridas", True),
+					"reparacion_realista": cfg.obtener("combate.reparacion_realista", False),
 					"segundos_herido": cfg.obtener("combate.segundos_herido", 25), "tiempo_limite": tiempo_limite, "hora": hora, "clima": clima,
 					"reaparicion": reaparicion, "permitidos": permitidos, "ia_ajustes": dict(cfg.obtener("ia", {}) or {})}
 

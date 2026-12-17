@@ -651,6 +651,7 @@ def menu_opciones(app) -> None:
 					   "un médico puede levantarte y cualquiera puede arrastrarte a cubierto con usar. Sin heridas, se muere al momento. Se aplica en la partida siguiente.")),
 			ajuste(tr("Tiempo que aguanta un herido grave"), [(v, tr("{s} segundos").format(s=v)) for v in (10, 15, 25, 40, 60)], cfg.obtener("combate.segundos_herido", 25),
 				   poner("combate.segundos_herido"), tr("Cuánto tiempo hay para levantar o arrastrar a un herido grave antes de que muera.")),
+			casilla(tr("Reparación realista"), "combate.reparacion_realista", tr("Con la caja de herramientas, cada pieza rota lleva su trabajo manteniendo la llave: las orugas 8 segundos, las ruedas 5, el motor 10 y la torreta 7, y cada una suena distinta. El casco se repara a un tercio de la velocidad. Se aplica en la partida siguiente.")),
 		] + [ajuste(nombres[c], niveles, verb.get(c, "normal"), verbo(c), tr("Breve: solo lo esencial. Normal: la frase completa. Detallado: además, dónde. Al cambiarlo se oye un ejemplo."))
 			 for c in ("radio", "objetivos", "combate", "orientacion")]
 
@@ -704,6 +705,7 @@ def menu_opciones(app) -> None:
 				   poner("controles.confirmar_peligrosas"), tr("Cómo se confirma abandonar el cuerpo con F11: pulsando dos veces o con una pregunta de sí o no.")),
 			casilla(tr("Protección contra caídas y agua profunda"), "juego.proteccion_caidas", tr("A pie, no te deja bajar un desnivel peligroso ni entrar en agua profunda sin insistir: vuelve a pulsar la tecla para pasar.")),
 			casilla(tr("Recoger la munición de los caídos al pasar"), "juego.recogida_automatica", tr("Al pasar junto al equipo de un caído recoges su munición sin pulsar nada.")),
+			casilla(tr("Sonido del equipo de los caídos"), "juego.sonido_equipo_caidos", tr("El equipo de los caídos que hay a menos de 25 metros suena cada 3 segundos, para encontrarlo de oído. El radar y la baliza lo siguen encontrando aunque lo quites.")),
 			casilla(tr("Recargar solo"), "juego.recarga_automatica", tr("Recargas solo cuando queda poco en el cargador y no estás disparando.")),
 			casilla(tr("Cambiar de arma solo al quedarte sin munición"), "juego.cambio_arma_automatico", tr("Al agotar la munición de un arma pasas solo a la siguiente que tenga.")),
 		]

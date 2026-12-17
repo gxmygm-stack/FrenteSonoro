@@ -131,6 +131,7 @@ POR_DEFECTO: dict = {
 		"pausa_automatica": "menus",      # sin conexión: no, menus o menus_y_eventos
 		"proteccion_caidas": False,       # a pie, no deja caer por desniveles ni entrar en agua profunda sin insistir
 		"recogida_automatica": False,     # recoger munición de los caídos al pasar
+		"sonido_equipo_caidos": True,     # 1.4.11 (issue 19): el equipo de los caídos cercanos suena cada 3 s
 
 		"invertir_cabeceo_avion": False,
 		"anuncios_automaticos": True,     # avisos periódicos de altitud, velocidad, etc.
@@ -210,6 +211,7 @@ POR_DEFECTO: dict = {
 		"narrar_muerte": "completa",      # no, breve o completa: quién, con qué, a qué distancia y desde dónde
 		"heridas": True,                  # hemorragia, vendaje, heridos graves y arrastre
 		"segundos_herido": 25,            # tiempo que aguanta un herido grave antes de morir
+		"reparacion_realista": False,     # 1.4.11: cada pieza lleva su trabajo con la caja de herramientas
 	},
 	"avisos": {
 		"verbosidad": {"radio": "normal", "combate": "normal", "orientacion": "normal", "objetivos": "normal"},

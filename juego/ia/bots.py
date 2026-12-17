@@ -351,10 +351,30 @@ class Comandante:
 				sim.evento("retirada", pos=list(s.pos), equipo=s.equipo, quien=s.id)
 				c.moral = base * 0.8
 
+	PERIODO_PRISMATICOS = 40.0
+
+	def _observar(self, s: Soldado, c: Cerebro) -> None:
+		"""1.4.11 (foro, Def-Leppard): el bot que lleva prismáticos marca al enemigo que ve a más de 100 metros, cada
+		40 segundos como mucho, y así hace de observador para los morteros de su equipo (armas_sim._disparar_mortero)."""
+		sim = self.sim
+		if s.vehiculo is not None or not isinstance(c.enemigo, int) or sim.t < c.__dict__.get("t_prismaticos", 0.0):
+			return
+		if not any(datos.generico(r.arma) == "prismaticos" for r in s.ranuras):
+			return
+		o = sim.soldados.get(c.enemigo)
+		if o is None or not o.vivo or distancia(o.pos, s.pos) < 100:
+			return
+		c.__dict__["t_prismaticos"] = sim.t + self.PERIODO_PRISMATICOS
+		previo = s.rumbo
+		s.rumbo = geo.rumbo_hacia(s.pos[0], s.pos[1], o.pos[0], o.pos[1])
+		armas_sim.marcar_enemigos(sim, s, 5.0, 600.0, "prismaticos")
+		s.rumbo = previo
+
 	def _decidir(self, s: Soldado, c: Cerebro) -> None:
 		sim = self.sim
 		v = sim.vehiculos.get(s.vehiculo) if s.vehiculo is not None else None
 		self._buscar_enemigo(s, c, v)
+		self._observar(s, c)
 		if v is not None:
 			self._decidir_en_vehiculo(s, c, v)
 			return

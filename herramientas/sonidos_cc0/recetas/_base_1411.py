@@ -25,3 +25,7 @@ a("equipo_caido", 380701, 0.08, 0.60)
 a("equipo_caido__2", 380701, 0.82, 0.55)
 NOTE["equipo_caido"] = ("Una bolsa de lona con hebillas de metal movida sobre tierra seca: el roce de la lona y el tintineo de las "
                         "hebillas, como el correaje y el equipo de un soldado caído.")
+
+# La caja de herramientas de la reparación realista (foro, tyrion-lannister): una caja que se abre, con sus herramientas.
+a("caja_herramientas", 277311, 0.0, 0.70)
+NOTE["caja_herramientas"] = "Una caja de herramientas que se abre: los cierres, la tapa y las herramientas que se mueven dentro."

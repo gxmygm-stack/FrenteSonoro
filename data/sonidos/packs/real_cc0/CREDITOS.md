@@ -5959,3 +5959,13 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
 - Cambios: recortado desde el segundo 0,82, 0,55 segundos de duración; pasado a 44,1 kHz; fundido de salida; volumen ajustado (+3,70 dB), pico a -1,50 dBFS.
 - Nota: No hay grabaciones CC0 del correaje de un soldado. Es una bolsa de lona con hebillas de metal movida sobre tierra seca: el roce de la lona y el tintineo de las hebillas suenan como el correaje y el equipo de un caído.
+
+## caja_herramientas.ogg
+
+- Clave: caja_herramientas (Se abre la caja de herramientas (1.4.11): los cierres de metal, la tapa y las herramientas que tintinean dentro.)
+- Original: Open Toolbox
+- Autor: elliotlp
+- Página: https://freesound.org/people/elliotlp/sounds/277311/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: 0,65 segundos desde el principio; pasado a 44,1 kHz; fundido de salida; volumen ajustado (+1,30 dB), pico a -1,50 dBFS.
+- Nota: Una caja de herramientas que se abre: los cierres, la tapa y las herramientas que se mueven dentro.

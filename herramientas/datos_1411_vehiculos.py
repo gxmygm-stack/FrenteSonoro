@@ -152,7 +152,17 @@ SONIDOS = [{"clave": "motor_moto", "categoria": "vehiculos", "grupo": "Vehículo
 				{"t": 0.12, "familia": "tela", "params": {"tipo": "frufru", "fibra": "lona", "velocidad": 0.8}, "dur": 0.4, "g": 0.4},
 				{"t": 0.3, "familia": "golpe", "params": {"material": "acero", "forma": "barra", "tamano": 0.3, "impactor": "acero", "fuerza": 0.25}, "g": 0.45}],
 				"sala": "ninguno", "mezcla_sala": 0.1}},
-			"params": {"duracion": 0.7, "lufs": -22.0}, "variantes": 2, "respaldo": "cambio_arma"}]
+			"params": {"duracion": 0.7, "lufs": -22.0}, "variantes": 2, "respaldo": "cambio_arma"},
+		   # 1.4.11 (foro, tyrion-lannister): la reparación realista abre la caja de herramientas al empezar.
+		   {"clave": "caja_herramientas", "categoria": "efectos", "grupo": "Armas", "bucle": False,
+			"descripcion": "Se abre la caja de herramientas (1.4.11): los cierres de metal, la tapa y las herramientas que tintinean dentro.",
+			"receta": {"familia": "secuencia", "params": {"eventos": [
+				{"t": 0, "familia": "golpe", "params": {"material": "acero", "forma": "placa", "tamano": 0.08, "impactor": "acero", "fuerza": 0.5}, "g": 0.6},
+				{"t": 0.12, "familia": "golpe", "params": {"material": "acero", "forma": "placa", "tamano": 0.08, "impactor": "acero", "fuerza": 0.5}, "g": 0.6},
+				{"t": 0.35, "familia": "golpe", "params": {"material": "acero", "forma": "hueco", "tamano": 0.5, "impactor": "acero", "fuerza": 0.4}, "g": 0.7},
+				{"t": 0.45, "familia": "cadena", "params": {"eslabones": 8, "f_eslabon": 2200, "material": "acero", "sacudidas": 1}, "dur": 0.5, "g": 0.55}],
+				"sala": "ninguno", "mezcla_sala": 0.1}},
+			"params": {"duracion": 1.1, "lufs": -20.0}, "variantes": 1, "respaldo": "reparar"}]
 
 
 def catalogo() -> bool:

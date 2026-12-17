@@ -70,10 +70,22 @@ Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue
 - El mapa de la batalla de Inglaterra mide ahora 2,6 kilómetros en vez de 1,8: con un caza se salía del campo de batalla cada dos por tres.
 - Más combate entre vehículos: los cazas de los bots van primero a por los aviones enemigos, y los carros, a por los carros enemigos.
 
+### Reparación realista (foro, tyrion-lannister)
+
+- Opción nueva, desactivada de fábrica, en Opciones, Orientación y combate (y regla de servidor «reparacion_realista»): al empezar a reparar se abre la caja de herramientas, con su sonido nuevo (caja_herramientas: en el pack real, una caja que se abre, elliotlp, Freesound 277311, CC0; y su versión sintética), y cada pieza rota lleva su trabajo manteniendo la llave: las orugas 8 segundos, las ruedas 5, el motor 10 y la torreta 7. Cada una suena distinta (martillo en las orugas y las ruedas, la llave en el motor y una llave más grave en la torreta) y se dice «Reparando el motor: 40 por ciento» y «El motor: arreglado». El casco se repara a un tercio de la velocidad. Sin la opción, todo sigue como antes (armas_sim._reparar_por_fases).
+- pruebas/test_1411_reparacion_realista.py.
+
+### Observador para el mortero (foro, Def-Leppard)
+
+- Quien marca enemigos con los prismáticos deja ese punto a los morteros de su equipo durante un minuto; también vale si lo marcas tú y luego sacas el mortero. Si el mortero mira más o menos hacia allí (35 grados a cada lado), tira a ese punto en distancia y dirección, y se dice «Mortero a 180 metros, al punto que marcó Kowalski». Tras cada impacto, el observador corrige visto desde el mortero («largo, 20 metros; 5 a la izquierda», «corto, 12 metros» o «en el blanco»), y cada disparo sobre el mismo punto cae más cerca (armas_sim.observacion, _corregir_observador).
+- Los bots que llevan prismáticos marcan al enemigo que ven a más de 100 metros, cada 40 segundos como mucho, y hacen de observadores (bots._observar).
+- pruebas/test_1411_observador_mortero.py.
+
 ### El equipo de los caídos se oye (GitHub, issue 19, MichalBrajer123)
 
 - El equipo que deja un soldado al caer no sonaba, no salía en el radar ni en la baliza y desaparecía a los 45 segundos: con la recogida automática era cómodo, pero sin ver era casi imposible encontrarlo. Ahora, a menos de 25 metros, suena cada 3 segundos un ruido suave de correaje y metal desde los dos más cercanos; el radar dice dónde está el más cercano («Equipo de un caído a las 3, 10 metros»); la baliza puede llevar a uno de los tres más cercanos; y se queda dos minutos y medio en el suelo. También en red: el servidor manda los equipos hasta 60 metros.
 - Tiene su sonido propio, equipo_caido: en el pack de grabaciones reales, una bolsa de lona con hebillas de metal movida sobre tierra (vckhaze, Freesound, CC0), y en el de sonidos generados, su versión sintética, con el tintineo de las hebillas, el roce de la lona y el metal del arma.
+- Se puede apagar en Opciones, Juego y ayudas, «Sonido del equipo de los caídos» (activado de fábrica); el radar y la baliza lo siguen encontrando.
 - pruebas/test_1411_equipo_caidos.py.
 
 ### Más Polonia (GitHub, issue 4, MichalBrajer123)

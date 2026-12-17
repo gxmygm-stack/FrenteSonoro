@@ -79,6 +79,8 @@ def opciones_simulacion(r: dict, opciones: dict) -> dict:
 		o["reaparicion"] = float(r["reaparicion"])
 	if r.get("heridas") is not None:
 		o["heridas"] = bool(r["heridas"])
+	if r.get("reparacion_realista") is not None:
+		o["reparacion_realista"] = bool(r["reparacion_realista"])      # 1.4.11 (foro, tyrion-lannister)
 	return o
 
 

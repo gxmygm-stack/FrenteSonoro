@@ -50,5 +50,18 @@
   "peak": -1.5,
   "srcch": 1,
   "trimmed": true
+ },
+ {
+  "name": "caja_herramientas",
+  "sid": "277311",
+  "start": 0.0,
+  "dur": 0.6500226757369615,
+  "ch": 1,
+  "loop": false,
+  "lufs_in": -22.962369895992705,
+  "gain": 1.2967057806722246,
+  "peak": -1.5,
+  "srcch": 1,
+  "trimmed": true
  }
 ]
