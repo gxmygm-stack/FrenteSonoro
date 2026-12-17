@@ -2,6 +2,10 @@
 
 All important changes to Sound Front are recorded here. The format follows the idea of "Keep a Changelog" and versions follow semantic versioning. The news for players, in plain language, is in data/docs/novedades_en.html.
 
+## 1.4.12 (in preparation)
+
+- The 1.4.11 release notes no longer promise smaller updates in that same version: patches start to work from 1.4.11 on.
+
 ## 1.4.11, 2026-12-17
 
 ### The United States in Vietnam (forum, Def-Leppard: "there are three Vietnamese campaigns and only one American")

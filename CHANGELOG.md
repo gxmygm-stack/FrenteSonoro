@@ -2,6 +2,10 @@
 
 Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue la idea de «Keep a Changelog» y las versiones siguen el versionado semántico. Las novedades para jugadores, en lenguaje sencillo, están en data/docs/novedades.html.
 
+## 1.4.12 (en preparación)
+
+- Las novedades de la 1.4.11 ya no prometen actualizaciones más pequeñas en esa misma versión: los parches empiezan a servir desde la 1.4.11 en adelante.
+
 ## 1.4.11, 2026-12-17
 
 ### Estados Unidos en Vietnam (foro, Def-Leppard: «hay tres campañas de vietnamitas y solo una de americanos»)
