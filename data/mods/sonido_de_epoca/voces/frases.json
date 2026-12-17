@@ -59,7 +59,7 @@
    "grupo": "radio",
    "es": "Señal débil y con estática. Repita su último mensaje. Cambio.",
    "en": "Signal weak and full of static. Say again your last message. Over.",
-   "zh": "信号微弱且有静电。请重复上一条。完毕。"
+   "zh": "信号微弱且有电流杂音。请重复上一条。完毕。"
   },
   "se_radio_artilleria": {
    "grupo": "radio",

@@ -30,7 +30,7 @@
    "descripcion": {
     "es": "El jefe de sección. De un pueblo minero de Kentucky, en su tercer periodo en Vietnam. Masca tabaco, habla despacio y no promete nada que no pueda cumplir.",
     "en": "The platoon sergeant. From a Kentucky mining town, on his third tour in Vietnam. He chews tobacco, speaks slowly and never promises what he can't deliver.",
-    "zh": "排军士。来自肯塔基的一个矿区小镇，这是他第三次到越南服役。嚼烟草，说话慢，从不许诺做不到的事。"
+    "zh": "小队长。来自肯塔基的一个矿区小镇，这是他第三次到越南服役。嚼烟草，说话慢，从不许诺做不到的事。"
    }
   },
   {
@@ -39,7 +39,7 @@
    "descripcion": {
     "es": "El sanitario de la sección. De Ponce, Puerto Rico; quería ser maestro. Lleva en el casco una estampa de la Virgen de la Monserrate.",
     "en": "The platoon medic. From Ponce, Puerto Rico; he wanted to be a teacher. He carries a picture of Our Lady of Monserrate in his helmet.",
-    "zh": "排里的卫生员。来自波多黎各的庞塞，本想当老师。头盔里夹着一张蒙塞拉特圣母像。"
+    "zh": "小队里的卫生员。来自波多黎各的庞塞，本想当老师。头盔里夹着一张蒙塞拉特圣母像。"
    }
   },
   {
@@ -309,7 +309,7 @@
    "narracion_inicio": {
     "es": "Julio de 1970. La base de fuego Ripcord es una cima pelada al borde del valle del A Shau, con sacos terreros, cañones y un helipuerto. Alrededor, las crestas son más altas y están cubiertas de selva. Desde ellas, el enemigo ve todo lo que pasa en la base.\nHace semanas que caen morteros, sobre todo al amanecer. Todo llega en helicóptero: el agua, la munición, el correo. Cada vez que un Chinook baja, los morteros lo esperan.\nLa sección de Marcus ha llegado con el último relevo. Pruitt mira las crestas con los prismáticos y no dice nada durante un rato. Luego escupe. «Nos están contando», dice. Arriba, en la niebla, se oye el rotor de Yazzie, que trae a los heridos de la colina de enfrente.",
     "en": "July 1970. Fire Support Base Ripcord is a bare summit on the edge of the A Shau Valley, with sandbags, guns and a helicopter pad. All around, the ridges are higher and covered in jungle. From them, the enemy can see everything that happens on the base.\nFor weeks mortars have been falling, mostly at dawn. Everything comes in by helicopter: water, ammunition, mail. Every time a Chinook comes down, the mortars are waiting for it.\nMarcus's platoon arrived with the last relief. Pruitt studies the ridges through his binoculars and says nothing for a while. Then he spits. “They're counting us,” he says. Above, in the fog, you can hear the rotor of Yazzie's Huey bringing in the wounded from the hill opposite.",
-    "zh": "1970年7月。里普科德火力基地是阿绍河谷边缘一座光秃秃的山顶，堆着沙袋，架着火炮，还有一个直升机坪。四周的山脊更高，覆盖着丛林。敌人在那里能看清基地里发生的一切。\n迫击炮弹已经落了好几个星期，大多在拂晓。所有东西都靠直升机运来：水、弹药、信件。每当一架“支奴干”降落，迫击炮就在等着它。\n马库斯的排是随最后一批轮换部队到达的。普鲁伊特用望远镜观察了一阵山脊，什么也没说。然后他吐了一口。“他们在数我们。”他说。头顶的雾里，传来亚齐的旋翼声，他正从对面山上运回伤员。"
+    "zh": "1970年7月。里普科德火力基地是阿绍河谷边缘一座光秃秃的山顶，堆着沙袋，架着火炮，还有一个直升机坪。四周的山脊更高，覆盖着丛林。敌人在那里能看清基地里发生的一切。\n迫击炮弹已经落了好几个星期，大多在拂晓。所有东西都靠直升机运来：水、弹药、信件。每当一架“支奴干”降落，迫击炮就在等着它。\n马库斯的小队是随最后一批轮换部队到达的。普鲁伊特用望远镜观察了一阵山脊，什么也没说。然后他吐了一口。“他们在数我们。”他说。头顶的雾里，传来亚齐的旋翼声，他正从对面山上运回伤员。"
    },
    "narracion_fin": {
     "es": "El dieciocho de julio, un Chinook cayó en llamas sobre la munición de la artillería y la base ardió durante horas. El veintitrés, el mando ordenó evacuar. Los helicópteros bajaron uno tras otro bajo los morteros mientras los últimos defendían el perímetro.\nEl teniente coronel Andre Lucas, el jefe del batallón, había pasado esos días dirigiendo la defensa desde el aire y desde la cima. Murió esa mañana por un mortero, mientras organizaba la salida. Le darán la Medalla de Honor.\nMarcus sube al último Huey con Doc Medina y un herido entre los dos. Yazzie despega casi rozando los sacos terreros. Desde el aire, Ripcord es un círculo de humo. Durante años, casi nadie en casa sabrá que existió.",

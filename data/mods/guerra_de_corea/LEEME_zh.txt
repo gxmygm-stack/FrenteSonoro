@@ -14,7 +14,7 @@ Frente Sonoro 示例模组。版本 1.1。作者：Frente Sonoro（示例模组�
 - M1加兰德步枪。
 - M2卡宾枪（全自动，默认）和M1卡宾枪。
 - M3“黄油枪”冲锋枪和汤普森冲锋枪。
-- 勃朗宁BAR自动步枪和勃朗宁M1919机枪。
+- 勃朗宁自动步枪（BAR）和勃朗宁 M1919 机枪。
 - M1C加兰德狙击步枪（新增）和斯普林菲尔德M1903A4。
 - 柯尔特M1911手枪和High Standard微声手枪。
 - M20式3.5英寸巴祖卡，即“超级巴祖卡”（新增）。
@@ -161,7 +161,7 @@ Bot 战术：美军以火力与机动推进，频繁呼叫炮兵；韩军谨慎�
 
 14. `datos\comandante.json`。它不重复原版技能，只写变化。`por_era` 中有一个 `corea` 条目（模组四支军队的时代），写明每项技能的变化和新技能 `napalm`，带 `"como": "artilleria"`、`"arma": "napalm"`（海盗的原版武器）、`"sonido": "motor_f86"` 和 `"sonido_silbido": "motor_reaccion"`。`por_nacion` 在时代变化之上再修改 `china_corea` 和 `corea_norte`，并用 `"napalm": null` 去掉它们的凝固汽油弹。每个变化可以带 `nombre`、`descripcion`，以及 `coste`、`recarga`、`retraso`、`proyectiles`、`dispersion` 或 `radio` 等数值，`arma`（爆炸音效和伤亡提示使用的武器）和 `sonido`（播放的键：炮兵出发、飞机或巡逻队、箱子落地或增援到达）；`sonido_silbido` 改变每发炮弹落下的声音。用 `null` 移除技能，新技能带 `como`（作用：炮兵、烟雾、侦察、补给或增援）。由于变化按时代和军队应用，模组不会改变原版战斗的无线电。
 
-15. `datos\clima.json`。`estados` 中有一个新状态：`ventisca_chosin`。标识符带模组名，避免与其他模组的暴风雪冲突。每个状态有 `como`（对应播放的原版状态）、`vista` 和 `oido`（视觉和听觉的倍率）、`barro`（每分钟泥泞度；负值使其干燥）、`frena`（对地面车辆的减速）、`nombre` 和 `aviso`（天气到来时的提示）。地图在 `clima` 字段中使用它：`{"dinamico": true, "inicial": "nieve", "estados": {...}}`，数字表示各状态出现的概率；行动则在每个阶段的 `clima` 中使用。
+15. `datos\clima.json`。`estados` 中有一个新状态：`ventisca_chosin`。标识符带模组名，避免与其他模组的暴风雪冲突。每个状态有 `como`（对应播放的原版状态）、`vista` 和 `oido`（视觉和听觉的倍率）、`barro`（每分钟泥泞度变化；负值表示泥泞变干）、`frena`（对地面车辆的减速）、`nombre` 和 `aviso`（天气到来时的提示）。地图在 `clima` 字段中使用它：`{"dinamico": true, "inicial": "nieve", "estados": {...}}`，数字表示各状态出现的概率；行动则在每个阶段的 `clima` 中使用。
 
 16. `datos\logistica.json`。`obras` 的 `tipos` 中有一个新工事类型 `bunker_troncos_corea`，带名称、成本、秒数、尺寸和音效。它们会加到原版工事中。每张地图用 `tipos_obra` 指定工兵能建造哪些工事。
 

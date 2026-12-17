@@ -64,7 +64,7 @@
 - **屏幕阅读器优先：** 句子短，使用中文全角标点，不用晦涩缩写；数字和单位按口语习惯书写。
 - **占位符逐字保留：** `{name}`、`{x@y}`、`%s`、`%(name)s`、命令行开关（`--cooperativo`、`--listado`、`--guerra`）、URL、文件名（`data/logs/actualizacion.log`、`alsoft.ini`）和数据键一律不翻译。
 - **按键名遵循中文 Windows 习惯：** `Shift`、`Ctrl`、`Alt`、回车、`Esc`、`Tab`、`Page Up`/`Page Down`、`Home`/`End`、退格、`Delete`、`Insert`、左/右/上/下箭头、逗号、句号、连字符、空格、小键盘各键、反引号。
-- **术语统一：** `clase` 兵种、`perfil` 配置方案、`complemento` 附加组件、`mando` 手柄、`escuadra` 小队、`pelotón` 排、`compañía` 连、`batallón` 营、`regimiento` 团、`división` 师、`bandera` 旗帜、`ticket` 票、`carro` 坦克、`blindado` 装甲车、`caza` 战斗机、`bombardero` 轰炸机、`avión de ataque` 攻击机、`destructor` 驱逐舰、`acorazado` 战列舰、`portaaviones` 航空母舰、`lancha de desembarco` 登陆艇、`mortero` 迫击炮、`obús` 榴弹炮、`nido de ametralladora` 机枪巢、`mina direccional` 定向地雷、`tubo lanzatorpedos` 鱼雷发射管、`carga de profundidad` 深水炸弹、`submarino` 潜艇。
+- **术语统一：** `clase` 兵种、`perfil` 配置方案、`complemento` 附加组件、`mando` 手柄、`escuadra` 小队、`pelotón` 排、`compañía` 连、`batallón` 营、`regimiento` 团、`división` 师、`bandera` 旗帜、`ticket` 兵力值、`carro` 坦克、`blindado` 装甲车、`caza` 战斗机、`bombardero` 轰炸机、`avión de ataque` 攻击机、`destructor` 驱逐舰、`acorazado` 战列舰、`portaaviones` 航空母舰、`lancha de desembarco` 登陆艇、`mortero` 迫击炮、`obús` 榴弹炮、`nido de ametralladora` 机枪巢、`mina direccional` 定向地雷、`tubo lanzatorpedos` 鱼雷发射管、`carga de profundidad` 深水炸弹、`submarino` 潜艇。
 - 只有大小写差异的基础条目（如 `El Mercado`/`El mercado`、`Control`/`control`）是不同键，按上下文分别翻译，不合并。
 - 模组文字沿用基础战役的语气；真实人物和部队保留历史名称，读者需要时加中文说明。
 - 发现源文笔误、复制粘贴错配、阵营/单位名错漏时，中文按正确对应项处理，并在下方登记；不照搬源文错误。

@@ -94,7 +94,7 @@
 - `data/voces/frases.json`（编译版中为 `frases.fsd`）：`voces`（七套语音，含阵营、性别、描述及各语言的引擎语音）和 `frases`（键、各语言文本和组）。1.0.0版有45句：无线电、命令、喊声和指挥。
 - 录音：`data/voces/<语言>/<声音>/<键>.ogg`（或 `.wav`、`.flac`）。游戏语言没有文件夹时使用 `es`。
 - 语音套：`aliado_1` 到 `aliado_3`、`eje_1` 到 `eje_3` 和 `mando`。每个士兵按编号始终使用同一声音（`Voces.voz_de`）。
-- 每条录音在引擎中注册两次：原样（`voz/<声音>/<键>`，用于喊叫者的3D喊声）和带电台效果（`radio/<声音>/<键>`：300到3000 Hz 带通、轻饱和和静电），加载时计算。
+- 每条录音在引擎中注册两次：原样（`voz/<声音>/<键>`，用于喊叫者的3D喊声）和带电台效果（`radio/<声音>/<键>`：300到3000 Hz 带通、轻饱和和电流杂音），加载时计算。
 - `Voces.decir` 返回录音时长，不存在则返回0；此时调用方用读屏软件朗读。对局界面在播放指挥录音时延迟读屏语音。
 
 `herramientas/generar_voces.py` 通过 `ptts` 包用 Gradium 的 Phonon 40m multilingual 模型生成录音（如果电脑上 Phonon 不可用或指定 `--sapi`，则用 SAPI 5）。写出24 kHz 单声道 OGG，无静音，峰值约 −3 dBFS，并在 `data/voces/<语言>/generado.json` 记录所用引擎、声音及每个文件的指纹。不重做未变化的内容，绝不覆盖手动放入的 `.wav`。选项：`--motor`、`--idioma`、`--solo`、`--forzar`、`--sapi`、`--comprobar`、`--salida`、`--hilos`、`--narrador`、`--campanas` 和 `--mod`（`<mod>/voces/frases.json` 的句子、`<mod>/campanas` 的战役，输出到 `<mod>/voces`）。模型不随游戏分发。

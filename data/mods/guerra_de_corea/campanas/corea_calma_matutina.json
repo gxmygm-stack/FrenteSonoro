@@ -169,7 +169,7 @@
       "briefing": {
         "es": "Junio de 1950: los carros norcoreanos entran en Seúl. Con los restos de las divisiones surcoreanas, defiende las posiciones del sur de la ciudad y protege el depósito de munición mientras los civiles cruzan el río Han. La bazuca de 2,36 no perfora al T-34/85: escóndete de los carros y dispara a su infantería.",
         "en": "June 1950: North Korean tanks are entering Seoul. With what is left of the South Korean divisions, defend the positions in the south of the city and protect the ammunition dump while civilians cross the Han river. The 2.36-inch bazooka cannot pierce the T-34/85: hide from the tanks and fire at their infantry.",
-        "zh": "1950年6月：朝鲜坦克进入首尔。率韩国师残部，守住城市南部阵地，保护弹药库，直到平民渡过汉江。2.36英寸巴祖卡打不穿T-34/85：避开坦克，射击其步兵。"
+        "zh": "1950年6月：朝鲜坦克进入首尔。率韩国师残部，守住城市南部阵地，保护弹药库，直到平民渡过汉江。2.36英寸巴祖卡打不穿T-34/85：避开坦克，专打随行的步兵。"
       },
       "hora": "atardecer",
       "clima": "lluvia",
@@ -269,7 +269,7 @@
       "briefing": {
         "es": "Agosto de 1950, perímetro de Pusan. Con la 1.ª División surcoreana, destruye los carros norcoreanos que bajan de noche por la carretera de Tabu-dong y toma su posición. Elige la nueva superbazuca de 3,5 pulgadas y dispara al costado o a la trasera de los T-34/85.",
         "en": "August 1950, the Pusan Perimeter. With the South Korean 1st Division, destroy the North Korean tanks coming down the Tabu-dong road at night and take their position. Choose the new 3.5-inch super bazooka and fire at the side or rear of the T-34/85s.",
-        "zh": "1950年8月，釜山防御圈。随韩国第1师，摧毁夜间沿塔普洞公路南下的朝鲜坦克，并夺取其阵地。选用新的3.5英寸超级巴祖卡，瞄准T-34/85的侧面或后部。"
+        "zh": "1950年8月，釜山防御圈。随韩国第1师，摧毁夜间沿塔普洞公路南下的朝鲜坦克，并夺下阵地。选用新的3.5英寸“超级巴祖卡”，瞄准T-34/85的侧面或尾部。"
       },
       "hora": "noche",
       "clima": "despejado",
@@ -811,7 +811,7 @@
       "narracion_inicio": {
         "es": "Las bengalas bajan despacio, colgadas de sus paracaídas, y lo pintan todo de un blanco tembloroso: los sacos terreros, la alambrada, los cráteres llenos de agua. Cuando se apagan, la oscuridad parece más negra. Y en la oscuridad, al otro lado del valle, alguien sopla una corneta.\nEs la noche del dieciséis de abril de mil novecientos cincuenta y tres. En Panmunjom se negocia la paz desde hace casi dos años. Aquí, en una colina pelada que los soldados llaman Pork Chop por su forma de chuleta, unos pocos hombres de la 7.ª División de Infantería esperan el ataque chino.\nEddie Brooks, de Detroit, tiene veinte años y lleva tres meses en Corea. En su sección hay blancos, negros, un puertorriqueño y dos soldados surcoreanos agregados; hace solo dos años el ejército no los habría dejado compartir trinchera.\nEl sargento Morales reparte granadas como quien reparte cartas. «Que nadie diga que esta colina no importa», dice. «Para nosotros es la única que hay.»\nLa corneta suena otra vez, más cerca. Brooks quita el seguro de la carabina.",
         "en": "The flares come down slowly, hanging from their parachutes, and paint everything a trembling white: the sandbags, the wire, the craters full of water. When they go out the darkness seems blacker. And in the darkness, across the valley, someone blows a bugle.\nIt is the night of the sixteenth of April, nineteen fifty-three. At Panmunjom they have been negotiating peace for almost two years. Here, on a bare hill the soldiers call Pork Chop for its shape, a handful of men of the 7th Infantry Division wait for the Chinese attack.\nEddie Brooks, from Detroit, is twenty and has been in Korea for three months. In his section there are white men, black men, a Puerto Rican and two attached South Korean soldiers; only two years ago the army would not have let them share a trench.\nSergeant Morales hands out grenades like playing cards. “Don't let anyone tell you this hill doesn't matter,” he says. “For us it's the only one there is.”\nThe bugle sounds again, closer. Brooks takes the safety off his carbine.",
-        "zh": "照明弹挂在降落伞下慢慢落下，把一切照成颤抖的白色：沙袋、铁丝网、积水的弹坑。它们一灭，黑暗显得更黑。而在山谷对面的黑暗里，有人吹响了军号。\n这是1953年4月16日夜。板门店的和谈已经谈了将近两年。这里，一座士兵们因其形状像猪排而叫作“猪排山”的光秃山头上，第7步兵师的少数人正等着中国军队的进攻。\n来自底特律的埃迪·布鲁克斯二十岁，到朝鲜三个月。他们排里有白人、黑人、一个波多黎各人和两名配属的韩国士兵；仅仅两年前，军队还不会让他们同处一条战壕。\n莫拉莱斯中士像发牌一样分发手榴弹。“谁也别说不重要，”他说，“对我们来说，这是唯一的一座。”\n军号又响了，更近了。布鲁克斯打开卡宾枪的保险。"
+        "zh": "照明弹挂在降落伞下慢慢落下，把一切照成颤抖的白色：沙袋、铁丝网、积水的弹坑。它们一灭，黑暗显得更黑。而在山谷对面的黑暗里，有人吹响了军号。\n这是1953年4月16日夜。板门店的和谈已经谈了将近两年。这里有一座光秃的山头，士兵们看它像块猪排，就叫它“猪排山”。第7步兵师的少数士兵正守在上面，等着中国军队进攻。\n来自底特律的埃迪·布鲁克斯二十岁，到朝鲜三个月。他们排里有白人、黑人、一个波多黎各人和两名配属的韩国士兵；仅仅两年前，军队还不会让他们同处一条战壕。\n莫拉莱斯中士像发牌一样分发手榴弹。“谁也别说不重要，”他说，“对我们来说，这是唯一的一座。”\n军号又响了，更近了。布鲁克斯打开卡宾枪的保险。"
       },
       "narracion_fin": {
         "es": "Al amanecer llegan los refuerzos por la ladera de atrás, agachados, con cajas de munición y café frío. Pork Chop sigue siendo de la 7.ª División, aunque de la trinchera de Brooks solo quedan él, Morales y uno de los soldados surcoreanos, Lee, que no ha soltado la radio en toda la noche. En julio, tras otra batalla, el mando decidirá abandonar la colina: no vale tantas vidas. Brooks todavía no lo sabe. Ahora solo mira salir el sol sobre un valle lleno de humo y piensa que, por una mañana más, ha visto amanecer.",
