@@ -5939,3 +5939,23 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
 - Cambios: recortado desde el segundo 3,00, 8,00 segundos de duración; pasado a mono; convertido en bucle sin cortes con un fundido cruzado de 1,20 segundos; graves por debajo de 40 Hz atenuados; volumen ajustado (+2,90 dB).
 - Nota: No hay en CC0 grabaciones de una BMW R75 de 1941. Es una BMW R 1200 GS: el mismo tipo de motor, un bóxer de dos cilindros opuestos de BMW, que es lo que da a la R75 su traqueteo característico. Tramo estable, cerrado en bucle.
+
+## equipo_caido.ogg
+
+- Clave: equipo_caido (El equipo de un caído en el suelo (1.4.11): tintineo suave de hebillas y del metal del arma, y el roce del correaje.)
+- Original: canvas bag metal buckels moved around.wav
+- Autor: vckhaze
+- Página: https://freesound.org/people/vckhaze/sounds/380701/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,08, 0,60 segundos de duración; pasado a 44,1 kHz; fundido de salida; volumen ajustado (+0,30 dB), pico a -1,50 dBFS.
+- Nota: No hay grabaciones CC0 del correaje de un soldado. Es una bolsa de lona con hebillas de metal movida sobre tierra seca: el roce de la lona y el tintineo de las hebillas suenan como el correaje y el equipo de un caído.
+
+## equipo_caido__2.ogg
+
+- Clave: equipo_caido (El equipo de un caído en el suelo (1.4.11): tintineo suave de hebillas y del metal del arma, y el roce del correaje.)
+- Original: canvas bag metal buckels moved around.wav
+- Autor: vckhaze
+- Página: https://freesound.org/people/vckhaze/sounds/380701/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,82, 0,55 segundos de duración; pasado a 44,1 kHz; fundido de salida; volumen ajustado (+3,70 dB), pico a -1,50 dBFS.
+- Nota: No hay grabaciones CC0 del correaje de un soldado. Es una bolsa de lona con hebillas de metal movida sobre tierra seca: el roce de la lona y el tintineo de las hebillas suenan como el correaje y el equipo de un caído.

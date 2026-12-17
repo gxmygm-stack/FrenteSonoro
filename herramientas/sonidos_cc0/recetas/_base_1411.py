@@ -19,3 +19,9 @@ a("disparo_browning__2", 834247, 1.04, 0.34)
 NOTE["disparo_browning"] = ("No hay grabación CC0 de la Browning M1919. La primera es una M240 del ejército de Estados Unidos (dominio "
                             "público) y la segunda, una ametralladora ligera grabada en un campo de tiro: ametralladoras de cinta del 7,62, "
                             "las más parecidas que hay con licencia libre.")
+
+# El equipo de un caído en el suelo (GitHub, issue 19): una bolsa de lona con hebillas de metal movida sobre tierra seca.
+a("equipo_caido", 380701, 0.08, 0.60)
+a("equipo_caido__2", 380701, 0.82, 0.55)
+NOTE["equipo_caido"] = ("Una bolsa de lona con hebillas de metal movida sobre tierra seca: el roce de la lona y el tintineo de las "
+                        "hebillas, como el correaje y el equipo de un soldado caído.")

@@ -1648,7 +1648,7 @@ class PantallaJuego(Pantalla):
 	def _sonar_kits(self, t: float, yo: dict) -> None:
 		"""1.4.11 (issue 19, MichalBrajer123): el equipo que deja un caído no sonaba y sin ver era casi imposible
 		encontrarlo. Ahora, cada 3 segundos, suena suave el ruido del equipo (correaje y metal del arma) desde los dos más
-		cercanos, a menos de 25 metros, como la caja de suministros del comandante."""
+		cercanos, a menos de 25 metros, como la caja de suministros del comandante (sonido propio: equipo_caido)."""
 		if yo.get("vehiculo") is not None or t < getattr(self, "_t_kits", 0.0):
 			return
 		cerca = self.kits_cercanos()[:2]
@@ -1657,7 +1657,7 @@ class PantallaJuego(Pantalla):
 		self._t_kits = t + self.PERIODO_KIT
 		for k in cerca:
 			try:
-				self.audio.sonar("cambio_arma", tuple(k["pos"]), "efectos", 0.5, 0.9, ref=4.0, maximo=self.RADIO_KIT + 10)
+				self.audio.sonar("equipo_caido", tuple(k["pos"]), "efectos", 0.6, 1.0, ref=4.0, maximo=self.RADIO_KIT + 10)
 			except Exception:
 				log.exception("No se pudo sonar el equipo de un caído")
 

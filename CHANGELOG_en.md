@@ -73,6 +73,7 @@ All important changes to Sound Front are recorded here. The format follows the i
 ### You can hear the fallen soldiers' kits (GitHub, issue 19, MichalBrajer123)
 
 - The kit a soldier drops on falling made no sound, did not appear on the radar or the beacon and vanished after 45 seconds: automatic pickup was handy, but without sight it was almost impossible to find. Now, within 25 metres, a soft sound of webbing and metal plays every 3 seconds from the two nearest; the radar says where the nearest one is ("Fallen soldier's kit at 3 o'clock, 10 metres"); the beacon can take you to one of the three nearest; and it stays on the ground for two and a half minutes. Online too: the server sends kits up to 60 metres away.
+- It has its own sound, equipo_caido: in the real recordings pack, a canvas bag with metal buckles moved over dirt (vckhaze, Freesound, CC0), and in the generated sounds pack, its synthetic version, with the jingle of the buckles, the rustle of the canvas and the gun metal.
 - pruebas/test_1411_equipo_caidos.py.
 
 ### More Poland (GitHub, issue 4, MichalBrajer123)

@@ -24,5 +24,31 @@
   "peak": -6.992123126983643,
   "srcch": 2,
   "trimmed": true
+ },
+ {
+  "name": "equipo_caido",
+  "sid": "380701",
+  "start": 0.08,
+  "dur": 0.5999773242630385,
+  "ch": 1,
+  "loop": false,
+  "lufs_in": -24.674981773710304,
+  "gain": 0.2736925589753019,
+  "peak": -1.5,
+  "srcch": 1,
+  "trimmed": true
+ },
+ {
+  "name": "equipo_caido__2",
+  "sid": "380701",
+  "start": 0.82,
+  "dur": 0.5463265306122449,
+  "ch": 1,
+  "loop": false,
+  "lufs_in": -27.52206667086287,
+  "gain": 3.659410584970251,
+  "peak": -1.5,
+  "srcch": 1,
+  "trimmed": true
  }
 ]

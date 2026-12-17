@@ -143,7 +143,16 @@ def nacion_nueva(n: dict) -> dict:
 SONIDOS = [{"clave": "motor_moto", "categoria": "vehiculos", "grupo": "Vehículos", "bucle": True,
 			"descripcion": "La moto BMW R75 con sidecar (1.4.11): el traqueteo del motor bóxer de dos cilindros.",
 			"receta": "motor boxer de moto, dos cilindros, traqueteo rápido", "params": {"duracion": 3.0, "lufs": -19.0},
-			"variantes": 1, "respaldo": "motor_kubelwagen"}]
+			"variantes": 1, "respaldo": "motor_kubelwagen"},
+		   # 1.4.11 (GitHub, issue 19): el equipo de un caído suena para encontrarlo de oído (juego.PantallaJuego._sonar_kits).
+		   {"clave": "equipo_caido", "categoria": "efectos", "grupo": "Partida", "bucle": False,
+			"descripcion": "El equipo de un caído en el suelo (1.4.11): tintineo suave de hebillas y del metal del arma, y el roce del correaje.",
+			"receta": {"familia": "secuencia", "params": {"eventos": [
+				{"t": 0, "familia": "cadena", "params": {"eslabones": 5, "f_eslabon": 3200, "material": "laton", "sacudidas": 1}, "dur": 0.35, "g": 0.55},
+				{"t": 0.12, "familia": "tela", "params": {"tipo": "frufru", "fibra": "lona", "velocidad": 0.8}, "dur": 0.4, "g": 0.4},
+				{"t": 0.3, "familia": "golpe", "params": {"material": "acero", "forma": "barra", "tamano": 0.3, "impactor": "acero", "fuerza": 0.25}, "g": 0.45}],
+				"sala": "ninguno", "mezcla_sala": 0.1}},
+			"params": {"duracion": 0.7, "lufs": -22.0}, "variantes": 2, "respaldo": "cambio_arma"}]
 
 
 def catalogo() -> bool:

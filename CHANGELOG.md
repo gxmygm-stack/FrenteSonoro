@@ -73,6 +73,7 @@ Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue
 ### El equipo de los caídos se oye (GitHub, issue 19, MichalBrajer123)
 
 - El equipo que deja un soldado al caer no sonaba, no salía en el radar ni en la baliza y desaparecía a los 45 segundos: con la recogida automática era cómodo, pero sin ver era casi imposible encontrarlo. Ahora, a menos de 25 metros, suena cada 3 segundos un ruido suave de correaje y metal desde los dos más cercanos; el radar dice dónde está el más cercano («Equipo de un caído a las 3, 10 metros»); la baliza puede llevar a uno de los tres más cercanos; y se queda dos minutos y medio en el suelo. También en red: el servidor manda los equipos hasta 60 metros.
+- Tiene su sonido propio, equipo_caido: en el pack de grabaciones reales, una bolsa de lona con hebillas de metal movida sobre tierra (vckhaze, Freesound, CC0), y en el de sonidos generados, su versión sintética, con el tintineo de las hebillas, el roce de la lona y el metal del arma.
 - pruebas/test_1411_equipo_caidos.py.
 
 ### Más Polonia (GitHub, issue 4, MichalBrajer123)

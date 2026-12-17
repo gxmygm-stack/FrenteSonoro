@@ -36,7 +36,7 @@ def test_el_equipo_de_un_caido_suena_sale_en_el_radar_y_en_la_baliza(app_robot):
 	j.audio.sonar = lambda clave, pos=None, *a, **k: (sonidos.append((clave, pos)), original(clave, pos, *a, **k))[1]
 	for _ in range(30 * 7):
 		app.paso(1 / 30, [])
-	cerca = [pos for c, pos in sonidos if c == "cambio_arma" and pos and abs(pos[0] - kit.pos[0]) < 0.5]
+	cerca = [pos for c, pos in sonidos if c == "equipo_caido" and pos and abs(pos[0] - kit.pos[0]) < 0.5]
 	assert len(cerca) >= 2, sonidos[-10:]
 
 	app.voz.historial.clear()
@@ -64,7 +64,7 @@ def test_el_equipo_lejano_calla_y_dura_dos_minutos_y_medio(app_robot):
 	j.audio.sonar = lambda clave, pos=None, *a, **k: (sonidos.append((clave, pos)), original(clave, pos, *a, **k))[1]
 	for _ in range(30 * 5):
 		app.paso(1 / 30, [])
-	assert not [p for c, p in sonidos if c == "cambio_arma" and p and abs(p[0] - kit.pos[0]) < 0.5]
+	assert not [p for c, p in sonidos if c == "equipo_caido" and p and abs(p[0] - kit.pos[0]) < 0.5]
 	assert any(k["id"] == kit.id for k in j.estado.get("kits", []))
 	assert KIT_DURACION >= 120
 	kit.t = sim.t - 100                          # con los 45 s de antes ya habría desaparecido
