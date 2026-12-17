@@ -6,7 +6,7 @@
 
 Infantry, armour, aircraft, helicopters and ships share the same battlefield in the Second World War and the Vietnam War. Everything is played by ear: binaural sound, speech through your screen reader, braille display support and orientation aids for every mechanic.
 
-- **Version:** 1.4.10
+- **Version:** 1.4.11
 - **Platform:** Windows 10 and 11, 64-bit, portable (no installation)
 - **Languages:** Spanish, English and Simplified Chinese (interface and main documentation; the recorded voices are still in Spanish and English)
 - **Author:** Héctor J. Benítez Corredera
@@ -19,9 +19,9 @@ Frente Sonoro is an original game inspired by the scale of large combined-arms b
 
 **For players**
 
+- [What's new in 1.4.11](#whats-new-in-1411)
 - [What's new in 1.4.10](#whats-new-in-1410)
 - [What's new in 1.4.9](#whats-new-in-149)
-- [What's new in 1.4.8](#whats-new-in-148)
 - [Get started in five minutes](#get-started-in-five-minutes)
 - [Requirements](#requirements)
 - [What you will find](#what-you-will-find)
@@ -61,6 +61,20 @@ Frente Sonoro is an original game inspired by the scale of large combined-arms b
 
 # For players
 
+## What's new in 1.4.11
+
+Vietnam with the Americans, more Poland, submarines and prisoners of war. Almost all of it asked for on the forum and on GitHub ([full notes](https://github.com/hxebolax/FrenteSonoro/releases/tag/v1.4.11), [what's new for players](data/docs/novedades_en.html), [changelog](CHANGELOG_en.md)):
+
+- **Vietnam with the Americans:** two new campaigns, the Marines and 1970-1972, eleven historical battles, four operations and the Marine Corps in Vietnam army.
+- **More Poland:** five battles (Wysoka, Montbard, Lagarde, Narvik and the Pomeranian Wall), three campaign missions and the Polish army of 1940. There are now 89 historical battles and 30 operations.
+- **Private soldier missions:** in some missions a named comrade leads, gives you orders by radio and waits for you.
+- **Submarines:** from the U-boat to the Gato, with torpedoes at periscope depth; destroyers with sonar and depth charges.
+- **Prisoners of war** and **an observer for the mortar**; fallen soldiers' kits can be heard; realistic repairs and enemies going for the leaders, as options.
+- **Vehicles:** the BMW R75 sidecar motorcycle and the MG 42 and M45 anti-aircraft guns.
+- **Aircraft:** intercepts take off, ground control and an almost rebuilt automatic landing: 72 of 80 test landings and no crashes.
+- **Fixes:** the Browning no longer says "eh", tutorials 3, 10 and 12, the beacon to the vehicle and the edge warning.
+- **Smaller updates:** from the next version on, only what has changed will be downloaded.
+
 ## What's new in 1.4.10
 
 Your squad really obeys in vehicles and the update leaves the game complete and clean, whichever version you come from. Almost all of it asked for on the forum ([full notes](https://github.com/hxebolax/FrenteSonoro/releases/tag/v1.4.10), [what's new for players](data/docs/novedades_en.html), [changelog](CHANGELOG_en.md)):
@@ -83,18 +97,6 @@ The war in China complete, up to 1945, and many fixes, almost all of it asked fo
 - **The destroyer tutorial:** the ship starts facing the open sea and you turn round without stopping, hearing how many degrees you have turned.
 - **More faithful to history:** at Eben-Emael and on Crete, the German paratroopers no longer have the FG 42 or the Panzerfaust, which arrived in 1943.
 - **Languages:** the Chinese, reviewed by gxmygm-stack, and the first-time welcome is now in your language.
-
-## What's new in 1.4.8
-
-The biggest release so far ([full notes](https://github.com/hxebolax/FrenteSonoro/releases/tag/v1.4.8), [what's new for players](data/docs/novedades_en.html), [changelog](CHANGELOG_en.md)):
-
-- **Poland at war:** four new armies (Poland in 1939, in the West and in the East, and Germany 1939-1940), eighteen historical maps, five Polish campaigns, the campaign "Sixty-three days" about the Warsaw Uprising in the "Resistance" mod, and six operations.
-- **The Chinese army:** China 1937-1942, X Force in Burma and Japan 1937-1938; the dadao sword, six historical maps, two operations and the campaign "Eight years".
-- **Realistic physics of its own:** bullets with drop, drag and wind, penetration by material, armour by face with ricochets and damaged subsystems, bouncing grenades, blast waves, vehicles with mass and slope, and craters.
-- **Realistic 3D sound:** a submenu of twenty settings with the Doppler effect, treble lost with distance, echoes from nearby walls, echo recorded in real places (convolution), cabin and armour, occlusion by material, anchored ambiences, wildlife, cracking bullets and layered explosions. Listening mode (key 7) and environment rumble on the controller.
-- **Head tracking with OpenTrack:** turn your head and the sound turns with you, with a webcam or a phone. A [ready-made package](https://xebolax.synology.me/FrenteSonoro/OpenTrack-para-FrenteSonoro.zip) is a separate download.
-- **What you asked for in the forums:** changing the pack or the equalization no longer freezes the game, every weapon recording is a single shot, anti-personnel mines for the engineer, Tab only within range, and clearer statistics.
-- **Languages:** the whole game in Simplified Chinese, and anything missing in a language falls back to English.
 
 ## Get started in five minutes
 
@@ -550,10 +552,11 @@ Frente Sonoro grows thanks to the people who play it, test it and contribute. He
 | Contributor | Contribution |
 |---|---|
 | [gxmygm-stack](https://github.com/gxmygm-stack) | The complete Simplified Chinese translation: the interface, the 22 campaigns, the 10 mods and the 7 manuals, and later fixes (pull requests 2, 3, 6, 7, 8 and 9). |
-| [MichalBrajer123](https://github.com/MichalBrajer123) | The proposal for Polish soldiers and a Polish campaign, with their history (issue 4). Preparing the Polish voices. |
+| [MichalBrajer123](https://github.com/MichalBrajer123) | The proposal for Polish soldiers and a Polish campaign, with their history (issue 4), and the Polish battles of 1.4.11; private soldier missions (issue 18) and audible fallen soldiers' kits (issue 19). Preparing the Polish voices. |
 | [piano777wzy](https://github.com/piano777wzy) | The proposal for the Chinese army and realistic physics, which led to both in 1.4.8 (issue 5). |
 | [jcandler1991](https://github.com/jcandler1991) | Asked for the game in English (issue 1), the start of the complete translation. |
+| [ebram212131](https://github.com/ebram212131) | Reported the autopilot, tutorial, key name and full-download update bugs (issue 17), and asked for version-to-version patches. |
 
-And in the forums: sandon, from audiogames.net, who completed the English catalogue; Def-Leppard, for ideas and reports; and everyone in the Spanish and English forums who tells us what fails and what they miss.
+And in the forums: sandon, from audiogames.net, who completed the English catalogue; Def-Leppard, for ideas and reports; tyrion-lannister, for the submarines, prisoners, realistic repairs and so many reports; miguelo, jere25 and everyone else who tests each version; and everyone in the Spanish and English forums who tells us what fails and what they miss.
 
 Want to contribute? Read [CONTRIBUTING_en.md](CONTRIBUTING_en.md).

@@ -6,7 +6,7 @@
 
 Infantería, blindados, aviones, helicópteros y barcos comparten el mismo campo de batalla en la Segunda Guerra Mundial y en la guerra de Vietnam. Todo se juega de oído: sonido binaural, voz por el lector de pantalla, línea braille y ayudas de orientación en cada mecánica.
 
-- **Versión:** 1.4.10
+- **Versión:** 1.4.11
 - **Plataforma:** Windows 10 y 11 de 64 bits, portable (no se instala)
 - **Idiomas:** español, inglés y chino simplificado (interfaz y documentación principal; las voces grabadas siguen en español e inglés)
 - **Autor:** Héctor J. Benítez Corredera
@@ -19,9 +19,9 @@ Frente Sonoro es un juego original inspirado en la amplitud de las grandes batal
 
 **Para jugadores**
 
+- [Novedades de la 1.4.11](#novedades-de-la-1411)
 - [Novedades de la 1.4.10](#novedades-de-la-1410)
 - [Novedades de la 1.4.9](#novedades-de-la-149)
-- [Novedades de la 1.4.8](#novedades-de-la-148)
 - [Empezar en cinco minutos](#empezar-en-cinco-minutos)
 - [Requisitos](#requisitos)
 - [Lo que vas a encontrar](#lo-que-vas-a-encontrar)
@@ -61,6 +61,20 @@ Frente Sonoro es un juego original inspirado en la amplitud de las grandes batal
 
 # Para jugadores
 
+## Novedades de la 1.4.11
+
+Vietnam con los estadounidenses, más Polonia, submarinos y prisioneros de guerra. Casi todo, pedido en el foro y en GitHub ([notas completas](https://github.com/hxebolax/FrenteSonoro/releases/tag/v1.4.11), [novedades para jugadores](data/docs/novedades.html), [registro de cambios](CHANGELOG.md)):
+
+- **Vietnam con los estadounidenses:** dos campañas nuevas de los marines y de 1970-1972, once batallas históricas, cuatro operaciones y el ejército del Cuerpo de Marines en Vietnam.
+- **Más Polonia:** cinco batallas (Wysoka, Montbard, Lagarde, Narvik y la Muralla de Pomerania), tres misiones de campaña y el ejército polaco de 1940. Ya son 89 batallas históricas y 30 operaciones.
+- **Misiones de soldado raso:** en algunas misiones manda un compañero con nombre, que te da las órdenes por radio y te espera.
+- **Submarinos:** del U-Boot al Gato, con torpedos a cota periscópica; los destructores, con sonar y cargas de profundidad.
+- **Prisioneros de guerra** y **observador para el mortero**; el equipo de los caídos se oye; reparación realista y el enemigo que busca a los mandos, como opciones.
+- **Vehículos:** la moto BMW R75 con sidecar y las antiaéreas MG 42 y M45.
+- **Aviones:** las intercepciones despegan, control de tierra y el aterrizaje automático casi rehecho: 72 de 80 aterrizajes de prueba y ningún choque.
+- **Arreglos:** la Browning ya no dice «eh», tutoriales 3, 10 y 12, la baliza hasta el vehículo y el aviso de bordes.
+- **Actualizaciones más pequeñas:** a partir de la próxima versión se bajará solo lo que haya cambiado.
+
 ## Novedades de la 1.4.10
 
 Tu escuadra obedece de verdad en los vehículos y la actualización deja el juego completo y limpio, vengas de la versión que vengas. Casi todo, pedido en el foro ([notas completas](https://github.com/hxebolax/FrenteSonoro/releases/tag/v1.4.10), [novedades para jugadores](data/docs/novedades.html), [registro de cambios](CHANGELOG.md)):
@@ -83,18 +97,6 @@ La guerra en China completa, hasta 1945, y muchos arreglos, casi todo pedido en 
 - **El tutorial del destructor:** el barco empieza mirando a mar abierto y la media vuelta se hace sin pararse, oyendo cuántos grados llevas.
 - **Más fiel a la historia:** en Eben-Emael y en Creta, los paracaidistas alemanes ya no tienen el FG 42 ni el Panzerfaust, que llegaron en 1943.
 - **Idiomas:** el chino, repasado por gxmygm-stack, y la bienvenida de la primera vez ya sale en tu idioma.
-
-## Novedades de la 1.4.8
-
-La versión más grande hasta ahora ([notas completas](https://github.com/hxebolax/FrenteSonoro/releases/tag/v1.4.8), [novedades para jugadores](data/docs/novedades.html), [registro de cambios](CHANGELOG.md)):
-
-- **Polonia en la guerra:** cuatro ejércitos nuevos (Polonia en 1939, en Occidente y en el Este, y la Alemania de 1939-1940), dieciocho mapas históricos, cinco campañas polacas, la campaña «Sesenta y tres días» del levantamiento de Varsovia en el mod «La resistencia» y seis operaciones.
-- **El ejército chino:** China de 1937-1942, la Fuerza X de Birmania y el Japón de 1937-1938; el sable dadao, seis mapas históricos, dos operaciones y la campaña «Ocho años».
-- **Física realista propia:** balas con caída, frenado y viento, penetración según el material, blindaje por caras con rebotes y averías, granadas que rebotan, onda expansiva, vehículos con masa y pendiente, y cráteres.
-- **Sonido 3D realista:** un submenú de veinte ajustes con efecto Doppler, agudos que se pierden con la distancia, ecos de las paredes cercanas, eco grabado en lugares reales (convolución), cabina y blindaje, oclusión por material, ambientes anclados, fauna, balas que chasquean y explosiones por capas. Modo escucha (tecla 7) y vibración del entorno en el mando.
-- **Seguimiento de cabeza con OpenTrack:** giras la cabeza y el sonido gira contigo, con una webcam o un móvil. Hay un [paquete ya configurado](https://xebolax.synology.me/FrenteSonoro/OpenTrack-para-FrenteSonoro.zip) para descargar aparte.
-- **Lo pedido en los foros:** cambiar el pack o la ecualización ya no congela el juego, cada grabación de arma es un solo disparo, minas antipersona para el ingeniero, el tabulador solo a tiro y estadísticas más claras.
-- **Idiomas:** el juego completo en chino simplificado, y lo que falte en un idioma sale en inglés.
 
 ## Empezar en cinco minutos
 
@@ -544,10 +546,11 @@ Frente Sonoro crece gracias a quienes lo juegan, lo prueban y aportan. Gracias d
 | Colaborador | Aportación |
 |---|---|
 | [gxmygm-stack](https://github.com/gxmygm-stack) | La traducción completa al chino simplificado: la interfaz, las 22 campañas, los 10 mods y los 7 manuales, y sus correcciones posteriores (peticiones de cambio 2, 3, 6, 7, 8 y 9). |
-| [MichalBrajer123](https://github.com/MichalBrajer123) | La propuesta de los soldados polacos y de una campaña polaca, con su historia (incidencia 4). Prepara las voces en polaco. |
+| [MichalBrajer123](https://github.com/MichalBrajer123) | La propuesta de los soldados polacos y de una campaña polaca, con su historia (incidencia 4), y de las batallas polacas de la 1.4.11; las misiones de soldado raso (incidencia 18) y que el equipo de los caídos se oiga (incidencia 19). Prepara las voces en polaco. |
 | [piano777wzy](https://github.com/piano777wzy) | La propuesta del ejército chino y de una física realista, que dieron lugar a los dos en la 1.4.8 (incidencia 5). |
 | [jcandler1991](https://github.com/jcandler1991) | Pidió el juego en inglés (incidencia 1), el origen de la traducción completa. |
+| [ebram212131](https://github.com/ebram212131) | Avisó de los fallos del piloto automático, de los tutoriales, de los nombres de las teclas y de la actualización que se bajaba entera (incidencia 17), y pidió los parches de versión a versión. |
 
-Y en los foros: sandon, de audiogames.net, que completó el catálogo en inglés; Def-Leppard, por sus ideas y avisos; y todas las personas de los foros en español y en inglés que cuentan lo que falla y lo que echan de menos.
+Y en los foros: sandon, de audiogames.net, que completó el catálogo en inglés; Def-Leppard, por sus ideas y avisos; tyrion-lannister, por los submarinos, los prisioneros, la reparación realista y tantos avisos; miguelo, jere25 y los demás que prueban cada versión; y todas las personas de los foros en español y en inglés que cuentan lo que falla y lo que echan de menos.
 
 ¿Quieres colaborar? Lee [CONTRIBUTING.md](CONTRIBUTING.md).

@@ -1,9 +1,10 @@
-Frente Sonoro 1.4.10.
-«Subid a mi vehículo», arreglado: tus soldados suben a tu vehículo aunque haya otro más cerca, y con ellos a bordo nadie se baja ni se pone al volante por su cuenta.
-Orden nueva, «Conduce tú»: un soldado de tu escuadra conduce o pilota tu vehículo y te lleva adonde digas, mientras tú disparas.
-«Reagrupaos» y «Seguidme» se cumplen aunque estén replegándose, y los que van en otro vehículo vienen hasta ti.
-Culatazo con el arma larga, con Alt más F: de frente tumba y aturde; por la espalda deja fuera de combate.
-Las pistas enemigas se inutilizan bombardeándolas: sus aviones no despegan hasta que las reparen.
-Al conducir, el sensor avisa de los vehículos atravesados, y Alt más Q dice por dónde vas y hacia dónde está libre.
-La actualización, completa y limpia vengas de la versión que vengas: al abrir la versión nueva, el juego comprueba todos sus archivos, descarga solo lo que falte, borra lo que sobre de versiones viejas y se reinicia. Tus datos no se tocan.
+Frente Sonoro 1.4.11.
+Vietnam con los estadounidenses: dos campañas nuevas de los marines y de 1970 a 1972, once batallas históricas, cuatro operaciones y el ejército del Cuerpo de Marines en Vietnam.
+Más Polonia: cinco batallas nuevas, tres misiones de campaña y el ejército polaco de 1940. Ya son 89 batallas y 30 operaciones.
+Misiones de soldado raso: en algunas manda un compañero, que te da las órdenes por radio y te espera.
+Submarinos con torpedos, y destructores con sonar y cargas de profundidad.
+Prisioneros de guerra, observador para el mortero, y el equipo de los caídos se oye.
+La moto R75 con sidecar, las antiaéreas MG 42 y M45, intercepciones en las que despegan los aviones y el aterrizaje automático casi rehecho.
+La Browning ya no dice «eh», y arreglos en los tutoriales, la baliza y los avisos.
+Y a partir de la próxima versión, las actualizaciones bajarán solo lo que haya cambiado.
 Todo, en Novedades, dentro de Manual y ayuda.

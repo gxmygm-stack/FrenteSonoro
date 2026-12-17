@@ -2,7 +2,7 @@
 
 Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue la idea de «Keep a Changelog» y las versiones siguen el versionado semántico. Las novedades para jugadores, en lenguaje sencillo, están en data/docs/novedades.html.
 
-## 1.4.11 (en preparación)
+## 1.4.11, 2026-12-17
 
 ### Estados Unidos en Vietnam (foro, Def-Leppard: «hay tres campañas de vietnamitas y solo una de americanos»)
 
@@ -49,7 +49,7 @@ Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue
 
 - Si la versión nueva no llega a instalarse, el paquete ya descargado y comprobado se guarda y el siguiente intento lo aprovecha en vez de volver a bajar los 640 megas. Se borra cuando la versión nueva arranca bien, o al volver a la anterior.
 - Antes de descargar, el juego comprueba que puede escribir en su carpeta. Si no puede (Archivos de programa, una carpeta protegida por el antivirus u OneDrive), lo dice y explica qué hacer, en vez de descargar un paquete que no podría instalar.
-- Parches de versión a versión (también lo pidió ebram212131): el manifiesto firmado puede traer, para cada una de las tres versiones anteriores, un parche con solo los archivos que cambian (y el ejecutable). El juego baja el de su versión y lo instala igual que el completo; si falla (no está, llega mal o no se puede extraer), baja la versión completa. herramientas/crear_parche.py los crea después de compilar y los firma con el manifiesto; publicar.py los sube y comprueba sus huellas. pruebas/test_1411_parches.py.
+- Parches de versión a versión (también lo pidió ebram212131): el manifiesto firmado puede traer, para cada una de las tres versiones anteriores, un parche con solo los archivos que cambian (y el ejecutable). Desde la 1.4.11 (la propia 1.4.11 se baja entera, porque la descarga el actualizador de la versión anterior, que no conoce los parches), el juego baja el de su versión y lo instala igual que el completo; si falla (no está, llega mal o no se puede extraer), baja la versión completa. herramientas/crear_parche.py los crea después de compilar y los firma con el manifiesto; publicar.py los sube y comprueba sus huellas. pruebas/test_1411_parches.py.
 
 ### Foro (mensajes 97 a 124)
 

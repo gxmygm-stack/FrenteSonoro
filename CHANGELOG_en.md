@@ -2,7 +2,7 @@
 
 All important changes to Sound Front are recorded here. The format follows the idea of "Keep a Changelog" and versions follow semantic versioning. The news for players, in plain language, is in data/docs/novedades_en.html.
 
-## 1.4.11 (in preparation)
+## 1.4.11, 2026-12-17
 
 ### The United States in Vietnam (forum, Def-Leppard: "there are three Vietnamese campaigns and only one American")
 
@@ -49,7 +49,7 @@ All important changes to Sound Front are recorded here. The format follows the i
 
 - If the new version doesn't get installed, the package already downloaded and checked is kept and the next attempt uses it instead of downloading the 640 megabytes again. It is deleted when the new version starts correctly, or when going back to the previous one.
 - Before downloading, the game checks that it can write to its folder. If it can't (Program Files, a folder protected by the antivirus, or OneDrive), it says so and explains what to do, instead of downloading a package it could not install.
-- Version-to-version patches (ebram212131 asked for this too): the signed manifest can carry, for each of the three previous versions, a patch with only the files that change (and the executable). The game downloads the one for its version and installs it just like the full one; if it fails (missing, damaged or cannot be extracted), it downloads the full version. herramientas/crear_parche.py creates them after compiling and signs them with the manifest; publicar.py uploads them and checks their hashes. pruebas/test_1411_parches.py.
+- Version-to-version patches (ebram212131 asked for this too): the signed manifest can carry, for each of the three previous versions, a patch with only the files that change (and the executable). From 1.4.11 on (1.4.11 itself is downloaded in full, because the previous version's updater, which does not know about patches, downloads it), the game downloads the one for its version and installs it just like the full one; if it fails (missing, damaged or cannot be extracted), it downloads the full version. herramientas/crear_parche.py creates them after compiling and signs them with the manifest; publicar.py uploads them and checks their hashes. pruebas/test_1411_parches.py.
 
 ### Forum (messages 97 to 124)
 

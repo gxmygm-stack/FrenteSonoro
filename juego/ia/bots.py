@@ -256,7 +256,8 @@ class Comandante:
 		if sim.t < c.t_aparecer:
 			return
 		c.t_aparecer = sim.t + 2.0
-		puntos = sim.puntos_aparicion(s.equipo)
+		# 1.4.11: los submarinos son para las personas: un bot no aparece dentro (el robot encontró uno al timón).
+		puntos = [p for p in sim.puntos_aparicion(s.equipo) if p.get("tipo") != "submarino"]
 		if not puntos:
 			return
 		if s.papel == "guardia" and getattr(sim.modo, "sigilo", False):
@@ -1604,6 +1605,8 @@ class Comandante:
 			return e
 		# Conducir.
 		loc = v.datos.get("locomocion", "rueda")
+		if loc == "submarino":
+			loc = "agua_profunda"                        # 1.4.11: si un bot lo lleva («Conduce tú»), navega en superficie
 		pv = getattr(c, "punto_veh", None)
 		if pv is None or sim.t - pv[0] > 0.2 or pv[2] != c.destino:
 			punto = self._siguiente_punto(s, c, loc)        # cinco veces por segundo basta para el rumbo

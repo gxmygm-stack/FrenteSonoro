@@ -23,6 +23,8 @@ class Navegacion:
 		self._costes: dict = {}
 
 	def _coste_celda(self, loc: str) -> list:
+		if loc == "submarino":
+			loc = "agua_profunda"                  # 1.4.11: en superficie, como un barco de aguas profundas
 		if loc in self._costes:
 			return self._costes[loc]
 		m, n, c = self.mapa, self.n, self.c

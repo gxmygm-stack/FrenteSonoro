@@ -44,6 +44,8 @@ def comprobar_mapa(m) -> list[str]:
 	for v in m.vehiculos:
 		x, y = v["pos"][:2]
 		from juego.simulacion import datos
+		if v["tipo"] not in datos.vehiculos() and v["tipo"] in datos.OPCIONALES:
+			continue                                 # 1.4.11: papel opcional sin genérico (la moto): lo pone cada ejército
 		cat = datos.vehiculos()[v["tipo"]]["categoria"]
 		if cat == "agua" and m.profundidad(x, y) < 1.0:
 			problemas.append(f"{v['tipo']} fuera del agua en ({x:.0f}, {y:.0f})")

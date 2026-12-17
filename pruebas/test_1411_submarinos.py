@@ -112,3 +112,24 @@ def test_el_enemigo_no_ve_el_submarino_sumergido_salvo_con_el_sonar():
 	assert not instantanea.visible(sim, otro, cap)
 	sim.__dict__.setdefault("sonar", {}).setdefault(otro.equipo, {})[sub.id] = sim.t + 10
 	assert not instantanea._sub_oculto(sim, sub, otro)
+
+
+def test_los_bots_no_aparecen_en_el_submarino_y_la_navegacion_lo_acepta():
+	"""El robot encontró un bot al timón de un submarino (había aparecido dentro) y la navegación fallaba con
+	KeyError: 'submarino'."""
+	from juego.ia.bots import Comandante
+	sim = _sim()
+	sub = _subs(sim)[0]
+	assert any(p.get("tipo") == "submarino" for p in sim.puntos_aparicion(sub.equipo))
+	com = Comandante(sim)
+	bots = com.crear_bots(sub.equipo, 8)
+	for _ in range(20):
+		for b in bots:
+			if b.vivo:
+				sim.matar(b, None, "prueba")
+			b.t_muerte = -999.0
+			c = com.cerebros[b.id]
+			c.t_aparecer = 0.0
+			com._muerto(b, c)
+		assert all(b.vehiculo != sub.id for b in bots)
+	assert sim.nav.tiene_campo((sub.pos[0] + 30, sub.pos[1]), "submarino") in (True, False)
