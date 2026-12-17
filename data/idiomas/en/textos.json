@@ -6211,7 +6211,22 @@
   "La torreta": "The turret",
   "{p}: arreglado.": "{p}: fixed.",
   "Reparando {p}: {n} por ciento.": "Repairing {p}: {n} percent.",
-  "Se abre la caja de herramientas (1.4.11): los cierres de metal, la tapa y las herramientas que tintinean dentro.": "The toolbox opens (1.4.11): the metal latches, the lid and the tools rattling inside."
+  "Se abre la caja de herramientas (1.4.11): los cierres de metal, la tapa y las herramientas que tintinean dentro.": "The toolbox opens (1.4.11): the metal latches, the lid and the tools rattling inside.",
+  "Los enemigos buscan a los mandos": "Enemies go for the leaders",
+  "El enemigo apunta primero a los jefes de escuadra y a los de más rango: tú siempre mandas tu escuadra, y cuanto más rango tengas por tu experiencia, más te buscan. Es más realista y más difícil. Se aplica en la partida siguiente.": "The enemy aims first at squad leaders and at higher ranks: you always lead your squad, and the higher your rank from experience, the more they go for you. More realistic and harder. Applies from the next match.",
+  "Prisioneros de guerra": "Prisoners of war",
+  "Un enemigo con la moral por los suelos, herido o solo, y con uno de los tuyos cerca, puede rendirse: tira el arma y levanta las manos. Acércate y pulsa E para hacerlo prisionero; cuenta como una baja de su bando. Los ejércitos que cargan a la bayoneta hasta el final no se rinden.": "An enemy whose morale is shattered, wounded or alone, with one of yours nearby, may surrender: they drop their weapon and raise their hands. Go up to them and press E to take them prisoner; it counts as a loss for their side. Armies that charge with the bayonet to the end never surrender.",
+  "Prisionero: {n}.": "Prisoner: {n}.",
+  "¡Un enemigo se rinde! {r}. Acércate y pulsa E para hacerlo prisionero.": "An enemy surrenders! {r}. Go up to them and press E to take them prisoner.",
+  "{n} se ha rendido.": "{n} has surrendered.",
+  "{a} hace prisionero a {n}.": "{a} takes {n} prisoner.",
+  "Un compañero": "A comrade",
+  "{n} ha caído prisionero.": "{n} has been taken prisoner.",
+  "El enemigo rendido ha vuelto a coger un arma.": "The surrendered enemy has picked up a weapon again.",
+  "Enemigo rendido": "Surrendered enemy",
+  "Enemigo rendido, {r}": "Surrendered enemy, {r}",
+  "el enemigo rendido": "the surrendered enemy",
+  "Un soldado se rinde (1.4.11): el fusil cae al suelo, madera y metal que golpean y rebotan.": "A soldier surrenders (1.4.11): the rifle falls to the ground, wood and metal hitting and bouncing."
  },
  "_obsoletos": {
   "1940 y 1941: el escuadrón 303 en la batalla de Inglaterra y la Brigada de los Cárpatos en Gazala.": "1940 and 1941: No. 303 Squadron in the Battle of Britain and the Carpathian Brigade at Gazala.",

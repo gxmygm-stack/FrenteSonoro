@@ -29,3 +29,8 @@ NOTE["equipo_caido"] = ("Una bolsa de lona con hebillas de metal movida sobre ti
 # La caja de herramientas de la reparación realista (foro, tyrion-lannister): una caja que se abre, con sus herramientas.
 a("caja_herramientas", 277311, 0.0, 0.70)
 NOTE["caja_herramientas"] = "Una caja de herramientas que se abre: los cierres, la tapa y las herramientas que se mueven dentro."
+
+# Un soldado se rinde (foro, tyrion-lannister): el fusil que cae al suelo, la primera de tres caídas.
+a("rendicion", 675009, 0.03, 0.80)
+NOTE["rendicion"] = ("Un fusil (una réplica de AK de airsoft, de metal y polímero) que cae al suelo: el golpe y el rebote, como el "
+                     "fusil que tira el soldado que se rinde.")

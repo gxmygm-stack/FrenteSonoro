@@ -5969,3 +5969,13 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
 - Cambios: 0,65 segundos desde el principio; pasado a 44,1 kHz; fundido de salida; volumen ajustado (+1,30 dB), pico a -1,50 dBFS.
 - Nota: Una caja de herramientas que se abre: los cierres, la tapa y las herramientas que se mueven dentro.
+
+## rendicion.ogg
+
+- Clave: rendicion (Un soldado se rinde (1.4.11): el fusil cae al suelo, madera y metal que golpean y rebotan.)
+- Original: Rifle dropped on floor 3x
+- Autor: serøutōnin--deprivəd
+- Página: https://freesound.org/people/ser%C3%B8ut%C5%8Dnin--depriv%C9%99d/sounds/675009/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,03, 0,78 segundos de duración (la primera de las tres caídas); fundido de salida; volumen ajustado (-1,20 dB), pico a -1,50 dBFS.
+- Nota: Un fusil (una réplica de AK de airsoft, de metal y polímero) que cae al suelo: el golpe y el rebote, como el fusil que tira el soldado que se rinde.

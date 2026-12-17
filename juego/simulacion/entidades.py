@@ -196,6 +196,8 @@ class Soldado:
 			 "vel": round(self.velocidad, 2), "mov": self.moviendose, "arma": self.ranura.arma if self.ranura else "", "escuadra": self.escuadra}
 		if self.incapacitado:
 			d["herido"] = True
+		if self.__dict__.get("rendido") is not None:
+			d["rendido"] = True                      # 1.4.11: con las manos en alto
 		if self.nacion:
 			d["nac"] = self.nacion
 		if completo:

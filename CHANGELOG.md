@@ -70,6 +70,16 @@ Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue
 - El mapa de la batalla de Inglaterra mide ahora 2,6 kilómetros en vez de 1,8: con un caza se salía del campo de batalla cada dos por tres.
 - Más combate entre vehículos: los cazas de los bots van primero a por los aviones enemigos, y los carros, a por los carros enemigos.
 
+### Prisioneros de guerra (foro, tyrion-lannister)
+
+- Un bot con la moral por los suelos, herido o solo, y con un enemigo cerca que lo ve, puede rendirse: tira el fusil (sonido nuevo «rendicion»: en el pack real, un fusil que cae al suelo, serøutōnin--deprivəd, Freesound 675009, CC0; y su versión sintética), ya no se mueve ni dispara, nadie le dispara y la ayuda de puntería no lo elige. Con usar (E) a su lado se le hace prisionero: cuenta como una baja de su bando, da puntos y se dice «Prisionero» y su nombre. La baliza y el radar lo encuentran, los bots de tu equipo que llegan a su lado también lo capturan y, si nadie lo hace en tres minutos, vuelve a luchar. Los ejércitos con carga banzai no se rinden. Opción «Prisioneros de guerra» (activada de fábrica) y regla de servidor «prisioneros» (Simulacion.rendirse y capturar, bots._rendirse).
+- pruebas/test_1411_prisioneros.py.
+
+### El rango cambia cuánto te buscan (foro, tyrion-lannister)
+
+- Opción nueva, desactivada de fábrica, en Opciones, Orientación y combate (y regla de servidor «buscan_mandos»): el enemigo apunta primero a los jefes de escuadra (el primero de cada escuadra de bots y las personas, que siempre mandan la suya), 30 metros de preferencia, y a la persona según su rango de experiencia, 8 metros más por rango: un capitán atrae casi como si estuviera 90 metros más cerca (bots.Comandante.prioridad_mando). Sin la opción, el rango sigue sin dar ventajas ni desventajas.
+- pruebas/test_1411_buscan_mandos.py.
+
 ### Reparación realista (foro, tyrion-lannister)
 
 - Opción nueva, desactivada de fábrica, en Opciones, Orientación y combate (y regla de servidor «reparacion_realista»): al empezar a reparar se abre la caja de herramientas, con su sonido nuevo (caja_herramientas: en el pack real, una caja que se abre, elliotlp, Freesound 277311, CC0; y su versión sintética), y cada pieza rota lleva su trabajo manteniendo la llave: las orugas 8 segundos, las ruedas 5, el motor 10 y la torreta 7. Cada una suena distinta (martillo en las orugas y las ruedas, la llave en el motor y una llave más grave en la torreta) y se dice «Reparando el motor: 40 por ciento» y «El motor: arreglado». El casco se repara a un tercio de la velocidad. Sin la opción, todo sigue como antes (armas_sim._reparar_por_fases).

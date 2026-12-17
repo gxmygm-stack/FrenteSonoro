@@ -63,5 +63,18 @@
   "peak": -1.5,
   "srcch": 1,
   "trimmed": true
+ },
+ {
+  "name": "rendicion",
+  "sid": "675009",
+  "start": 0.03,
+  "dur": 0.7833106575963719,
+  "ch": 1,
+  "loop": false,
+  "lufs_in": -16.756421680365126,
+  "gain": -1.243578319634874,
+  "peak": -1.6067302227020264,
+  "srcch": 1,
+  "trimmed": true
  }
 ]

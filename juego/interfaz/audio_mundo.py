@@ -1251,9 +1251,11 @@ class AudioMundo:
 			self.sonar("paracaidas_abrir", None if mio else pos, "efectos", 0.9, ref=5.0, maximo=300.0)
 		elif t == "daño":
 			self.sonar("dolor", None, "efectos", 0.9)
+		elif t == "rendicion" and pos:
+			self.sonar("rendicion", pos, "efectos", 0.9, ref=5.0, maximo=120.0)   # 1.4.11: tira el arma al suelo
 		elif t == "muerte" and pos:
-			if e.get("arma") == "cuchillo":
-				pass                                   # el cuchillo no deja gritar: silencio
+			if e.get("arma") in ("cuchillo", "prisionero"):
+				pass                                   # el cuchillo no deja gritar, y al prisionero se lo llevan
 			elif e.get("victima") != self.jugador_id:
 				self.sonar("muerte", pos, "efectos", 0.8, ref=4.0, maximo=120.0)
 		elif t == "curar":

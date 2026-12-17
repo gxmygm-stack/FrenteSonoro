@@ -162,7 +162,17 @@ SONIDOS = [{"clave": "motor_moto", "categoria": "vehiculos", "grupo": "Vehículo
 				{"t": 0.35, "familia": "golpe", "params": {"material": "acero", "forma": "hueco", "tamano": 0.5, "impactor": "acero", "fuerza": 0.4}, "g": 0.7},
 				{"t": 0.45, "familia": "cadena", "params": {"eslabones": 8, "f_eslabon": 2200, "material": "acero", "sacudidas": 1}, "dur": 0.5, "g": 0.55}],
 				"sala": "ninguno", "mezcla_sala": 0.1}},
-			"params": {"duracion": 1.1, "lufs": -20.0}, "variantes": 1, "respaldo": "reparar"}]
+			"params": {"duracion": 1.1, "lufs": -20.0}, "variantes": 1, "respaldo": "reparar"},
+		   # 1.4.11 (foro, tyrion-lannister): un soldado se rinde y tira el fusil al suelo.
+		   {"clave": "rendicion", "categoria": "efectos", "grupo": "Partida", "bucle": False,
+			"descripcion": "Un soldado se rinde (1.4.11): el fusil cae al suelo, madera y metal que golpean y rebotan.",
+			"receta": {"familia": "secuencia", "params": {"eventos": [
+				{"t": 0, "familia": "golpe", "params": {"material": "madera_dura", "forma": "barra", "tamano": 1.0, "impactor": "tierra", "fuerza": 0.7}, "g": 0.8},
+				{"t": 0.05, "familia": "golpe", "params": {"material": "acero", "forma": "barra", "tamano": 0.6, "impactor": "tierra", "fuerza": 0.6}, "g": 0.6},
+				{"t": 0.28, "familia": "golpe", "params": {"material": "madera_dura", "forma": "barra", "tamano": 1.0, "impactor": "tierra", "fuerza": 0.35}, "g": 0.5},
+				{"t": 0.45, "familia": "golpe", "params": {"material": "acero", "forma": "barra", "tamano": 0.6, "impactor": "tierra", "fuerza": 0.2}, "g": 0.35}],
+				"sala": "ninguno", "mezcla_sala": 0.1}},
+			"params": {"duracion": 0.9, "lufs": -18.0}, "variantes": 1, "respaldo": "cambio_arma"}]
 
 
 def catalogo() -> bool:

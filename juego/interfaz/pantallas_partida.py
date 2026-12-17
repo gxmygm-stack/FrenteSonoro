@@ -391,6 +391,13 @@ class MenuBaliza(Menu):
 				poner(c["nombre"], c["pos"])()
 				c["baliza"] = j.baliza
 			ops.append(Opcion(texto, a_caja))
+		# 1.4.11 (foro, tyrion-lannister): los enemigos rendidos, para ir a hacerlos prisioneros.
+		for s in sorted((s for s in j.estado.get("soldados", []) if s.get("rendido") and s.get("vivo") and s["equipo"] != mi),
+						key=lambda s: math.dist(p[:2], s["pos"][:2]))[:3]:
+			sid = s["id"]
+			ops.append(Opcion(tr("Enemigo rendido, {r}").format(r=ayudas.relativa(p, j.rumbo_oyente(), s["pos"], False)),
+							  poner(tr("el enemigo rendido"), tuple(s["pos"]),
+									lambda sid=sid: next((tuple(o["pos"]) for o in j.estado.get("soldados", []) if o["id"] == sid), None))))
 		# 1.4.11 (issue 19): el equipo de los caídos cercanos (los tres más cercanos que manda el servidor, hasta 60 m).
 		for k in (j.kits_cercanos(60.0)[:3] if hasattr(j, "kits_cercanos") else []):
 			pos = tuple(k["pos"])

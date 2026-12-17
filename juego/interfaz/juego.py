@@ -1123,6 +1123,9 @@ class PantallaJuego(Pantalla):
 				txt = self.orient.narrar_muerte(e)
 				voz.decir(txt + " " + tr("Podrás volver a aparecer en unos segundos."), True, 4)
 				self.blanco = None
+			elif e.get("asesino") == self.jid and e.get("arma") == "prisionero":
+				voz.decir(tr("Prisionero: {n}.").format(n=e.get("victima_nombre", "")), False, 2)
+				self.orient.blanco_abatido(e.get("victima"))
 			elif e.get("asesino") == self.jid:
 				self.bajas_mias += 1
 				voz.decir(tr("Baja: {n}.").format(n=e.get("victima_nombre", "")), False, 2)
@@ -1221,6 +1224,21 @@ class PantallaJuego(Pantalla):
 				self.decir_aviso("mortero", texto, 1.0, 2)
 			else:
 				self.decir_aviso("mortero", tr("Mortero a {d} metros.").format(d=e.get("distancia", 0)), 1.0, 2)
+		elif t == "rendicion" and e.get("pos"):
+			# 1.4.11 (foro, tyrion-lannister): un soldado se rinde; con usar (E) a su lado se le hace prisionero.
+			if e.get("equipo") != mi_eq:
+				rel = ayudas.relativa(self.oyente(), self.rumbo_oyente(), e["pos"])
+				if math.dist(self.oyente()[:2], e["pos"][:2]) < 80:
+					self.decir_aviso("rendicion", tr("¡Un enemigo se rinde! {r}. Acércate y pulsa E para hacerlo prisionero.").format(r=rel), 3.0, 3)
+			elif detalle != "poco":
+				voz.aviso(tr("{n} se ha rendido.").format(n=e.get("nombre", "")), 1, 4)
+		elif t == "prisionero" and e.get("quien") != self.jid:
+			if e.get("equipo") == mi_eq:
+				voz.aviso(tr("{a} hace prisionero a {n}.").format(a=e.get("quien_nombre") or tr("Un compañero"), n=e.get("nombre", "")), 1, 4)
+			else:
+				voz.aviso(tr("{n} ha caído prisionero.").format(n=e.get("nombre", "")), 1, 4)
+		elif t == "rendido_huye" and e.get("equipo") != mi_eq and e.get("pos") and math.dist(self.oyente()[:2], e["pos"][:2]) < 80:
+			self.decir_aviso("rendido_huye", tr("El enemigo rendido ha vuelto a coger un arma."), 3.0, 2)
 		elif t == "observador" and mio:
 			self.decir_aviso("observador", self._correccion_observador(e), 1.0, 2)
 		elif t == "recarga" and mio:
@@ -1451,7 +1469,7 @@ class PantallaJuego(Pantalla):
 
 		elif t == "recarga" and q != self.jid and self.audio.t - self.audio.t_combate < 10:
 			self.grito("grito_recargando", q, self._equipo_de(q) or mi_eq, e.get("pos"), 8.0)
-		elif t == "muerte" and e.get("equipo") == mi_eq and e.get("victima") != self.jid and e.get("pos"):
+		elif t == "muerte" and e.get("equipo") == mi_eq and e.get("victima") != self.jid and e.get("pos") and e.get("arma") != "prisionero":
 			cerca = [s for s in self.estado.get("soldados", []) if s["equipo"] == mi_eq and s.get("vivo") and math.dist(s["pos"][:2], e["pos"][:2]) < 40]
 			if cerca:
 				s = cerca[0]
@@ -1732,6 +1750,8 @@ class PantallaJuego(Pantalla):
 				veh = next((v for v in self.estado.get("vehiculos", []) if v["id"] == s["vehiculo"]), None)
 				if veh:
 					que += " " + tr("en {v}").format(v=datos.vehiculos().get(veh["tipo"], {}).get("nombre", ""))
+			elif tipo == "enemigo" and s.get("rendido"):
+				que = tr("Enemigo rendido")
 			elif tipo == "enemigo":
 				que += " " + datos.clases().get(s.get("clase"), {}).get("nombre", "").lower()
 			frases.append(f"{que} {ayudas.relativa(p, self.rumbo_oyente(), s['pos'])}")
@@ -2040,8 +2060,8 @@ class PantallaJuego(Pantalla):
 		r0, c0 = self._mira()
 		out = []
 		for s in self.estado.get("soldados", []):
-			if s["equipo"] == mi or not s.get("vivo") or not s.get("detectado"):
-				continue
+			if s["equipo"] == mi or not s.get("vivo") or not s.get("detectado") or s.get("rendido"):
+				continue                                 # 1.4.11: al que se rinde no se le elige como blanco
 			# Al pecho según su postura, como lo cuenta la simulación: antes era siempre 1,2 metros y a uno tumbado
 			# (pecho a 0,25) la mira se quedaba casi un metro por encima; de lejos no se le acertaba nunca (foro, 1.4.7).
 			pos = (s["pos"][0], s["pos"][1], s["pos"][2] + ALTURA_PECHO.get(s.get("postura"), 1.25))

@@ -651,6 +651,8 @@ def menu_opciones(app) -> None:
 					   "un médico puede levantarte y cualquiera puede arrastrarte a cubierto con usar. Sin heridas, se muere al momento. Se aplica en la partida siguiente.")),
 			ajuste(tr("Tiempo que aguanta un herido grave"), [(v, tr("{s} segundos").format(s=v)) for v in (10, 15, 25, 40, 60)], cfg.obtener("combate.segundos_herido", 25),
 				   poner("combate.segundos_herido"), tr("Cuánto tiempo hay para levantar o arrastrar a un herido grave antes de que muera.")),
+			casilla(tr("Prisioneros de guerra"), "combate.prisioneros", tr("Un enemigo con la moral por los suelos, herido o solo, y con uno de los tuyos cerca, puede rendirse: tira el arma y levanta las manos. Acércate y pulsa E para hacerlo prisionero; cuenta como una baja de su bando. Los ejércitos que cargan a la bayoneta hasta el final no se rinden.")),
+			casilla(tr("Los enemigos buscan a los mandos"), "combate.buscan_mandos", tr("El enemigo apunta primero a los jefes de escuadra y a los de más rango: tú siempre mandas tu escuadra, y cuanto más rango tengas por tu experiencia, más te buscan. Es más realista y más difícil. Se aplica en la partida siguiente.")),
 			casilla(tr("Reparación realista"), "combate.reparacion_realista", tr("Con la caja de herramientas, cada pieza rota lleva su trabajo manteniendo la llave: las orugas 8 segundos, las ruedas 5, el motor 10 y la torreta 7, y cada una suena distinta. El casco se repara a un tercio de la velocidad. Se aplica en la partida siguiente.")),
 		] + [ajuste(nombres[c], niveles, verb.get(c, "normal"), verbo(c), tr("Breve: solo lo esencial. Normal: la frase completa. Detallado: además, dónde. Al cambiarlo se oye un ejemplo."))
 			 for c in ("radio", "objetivos", "combate", "orientacion")]

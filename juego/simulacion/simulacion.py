@@ -304,6 +304,7 @@ class Simulacion:
 			return False
 		if clase and clase in datos.clases():
 			s.clase = clase
+		s.__dict__.pop("rendido", None)
 		puntos = self.puntos_aparicion(s.equipo)
 		if not puntos:
 			return False
@@ -393,6 +394,9 @@ class Simulacion:
 			try:
 				if heridas.paso(self, s, dt):
 					continue                             # herido grave: no actúa
+				if s.__dict__.get("rendido") is not None:
+					self._paso_rendido(s)
+					continue                             # 1.4.11: rendido, con las manos en alto
 				self._paso_soldado(s, dt)
 
 			except Exception:
@@ -917,11 +921,50 @@ class Simulacion:
 				r += 30.0
 		return r
 
+	# ------------------------------------------------------------------ prisioneros (1.4.11, foro, tyrion-lannister)
+	RENDIDO_MAX_S = 180.0      # si nadie lo hace prisionero en este tiempo, vuelve a luchar
+	CAPTURA_M = 2.5            # distancia para hacerlo prisionero con usar
+
+	def rendirse(self, s: Soldado) -> None:
+		"""El soldado tira el arma y levanta las manos: ni se mueve ni dispara hasta que lo hacen prisionero."""
+		if not s.vivo or s.vehiculo is not None or s.__dict__.get("rendido") is not None:
+			return
+		s.__dict__["rendido"] = self.t
+		s.entrada = Entrada()
+		s.postura = "pie"
+		self.evento("rendicion", quien=s.id, equipo=s.equipo, nombre=s.nombre, pos=[round(v, 1) for v in s.pos])
+
+	def capturar(self, captor: Soldado, s: Soldado) -> None:
+		"""Hace prisionero a un rendido: sale de la batalla como una baja de su bando (sin grito ni equipo en el suelo)."""
+		s.__dict__.pop("rendido", None)
+		captor.puntos += 3
+		self.evento("prisionero", quien=captor.id, equipo=captor.equipo, prisionero=s.id, nombre=s.nombre, pos=[round(v, 1) for v in s.pos])
+		self.matar(s, captor, "prisionero")
+		for kid in [k for k, kit in self.kits.items() if kit.pos == s.pos and self.t - kit.t < 0.01]:
+			del self.kits[kid]                       # se lo llevan con su equipo
+
+	def _paso_rendido(self, s: Soldado) -> None:
+		s.entrada = Entrada()
+		if self.t - s.__dict__["rendido"] > self.RENDIDO_MAX_S:
+			s.__dict__.pop("rendido", None)
+			self.evento("rendido_huye", quien=s.id, equipo=s.equipo, pos=[round(v, 1) for v in s.pos])
+			return
+		if self.ticks % 15 == 0:                     # los bots enemigos que llegan a su lado lo hacen prisionero
+			for o in self.soldados.values():
+				if o.vivo and o.es_bot and o.equipo != s.equipo and o.vehiculo is None and o.__dict__.get("rendido") is None \
+						and distancia(o.pos, s.pos) < self.CAPTURA_M + 0.5:
+					self.capturar(o, s)
+					return
+
 	def _usar(self, s: Soldado) -> None:
-		"""Usar: salir del vehículo, subir al más cercano, recoger un equipo caído."""
+		"""Usar: salir del vehículo, subir al más cercano, hacer prisionero a un rendido, recoger un equipo caído."""
 		if s.vehiculo is not None:
 			self.bajar(s)
 			return
+		for o in self.soldados.values():
+			if o.vivo and o.equipo != s.equipo and o.__dict__.get("rendido") is not None and distancia(o.pos, s.pos) < self.CAPTURA_M:
+				self.capturar(s, o)
+				return
 		mejor, md = None, 1e9
 		for v in self.vehiculos.values():
 			if v.destruido or not v.asientos:

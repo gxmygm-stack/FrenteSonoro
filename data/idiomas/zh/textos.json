@@ -6214,7 +6214,22 @@
   "La torreta": "炮塔",
   "{p}: arreglado.": "{p}：已修好。",
   "Reparando {p}: {n} por ciento.": "正在修理{p}：百分之 {n}。",
-  "Se abre la caja de herramientas (1.4.11): los cierres de metal, la tapa y las herramientas que tintinean dentro.": "打开工具箱（1.4.11）：金属搭扣、箱盖以及箱内叮当作响的工具。"
+  "Se abre la caja de herramientas (1.4.11): los cierres de metal, la tapa y las herramientas que tintinean dentro.": "打开工具箱（1.4.11）：金属搭扣、箱盖以及箱内叮当作响的工具。",
+  "Los enemigos buscan a los mandos": "敌人优先攻击指挥官",
+  "El enemigo apunta primero a los jefes de escuadra y a los de más rango: tú siempre mandas tu escuadra, y cuanto más rango tengas por tu experiencia, más te buscan. Es más realista y más difícil. Se aplica en la partida siguiente.": "敌人会优先瞄准班长和军衔更高的人：你总是指挥自己的班，你凭经验获得的军衔越高，敌人就越会盯上你。更真实，也更难。下一局生效。",
+  "Prisioneros de guerra": "战俘",
+  "Un enemigo con la moral por los suelos, herido o solo, y con uno de los tuyos cerca, puede rendirse: tira el arma y levanta las manos. Acércate y pulsa E para hacerlo prisionero; cuenta como una baja de su bando. Los ejércitos que cargan a la bayoneta hasta el final no se rinden.": "士气崩溃、受伤或孤身一人的敌人，在你的人靠近时可能投降：扔下武器、举起双手。走到他身边按 E 将其俘虏；这会算作对方的一次损失。坚持白刃冲锋到底的军队从不投降。",
+  "Prisionero: {n}.": "俘虏：{n}。",
+  "¡Un enemigo se rinde! {r}. Acércate y pulsa E para hacerlo prisionero.": "一名敌人投降了！{r}。走过去按 E 将其俘虏。",
+  "{n} se ha rendido.": "{n} 投降了。",
+  "{a} hace prisionero a {n}.": "{a} 俘虏了 {n}。",
+  "Un compañero": "一名战友",
+  "{n} ha caído prisionero.": "{n} 被俘了。",
+  "El enemigo rendido ha vuelto a coger un arma.": "投降的敌人又拿起了武器。",
+  "Enemigo rendido": "投降的敌人",
+  "Enemigo rendido, {r}": "投降的敌人，{r}",
+  "el enemigo rendido": "投降的敌人",
+  "Un soldado se rinde (1.4.11): el fusil cae al suelo, madera y metal que golpean y rebotan.": "一名士兵投降（1.4.11）：步枪掉在地上，木头和金属撞击、弹跳。"
  },
  "_obsoletos": {
   "1940 y 1941: el escuadrón 303 en la batalla de Inglaterra y la Brigada de los Cárpatos en Gazala.": "1940年与1941年：第303中队参加不列颠之战，喀尔巴阡步兵旅在加扎拉作战。",

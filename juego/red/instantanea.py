@@ -147,7 +147,7 @@ def filtrar_eventos(sim, eventos: list[dict], jugador_id: int) -> list[dict]:
 			e["victima_nombre"] = v.nombre if v else ""
 			e["asesino_nombre"] = a.nombre if a else ""
 			e["asesino_equipo"] = a.equipo if a else ""
-		elif t in ("radio", "chat", "chat_equipo", "vehiculo_entrar", "marcado"):
+		elif t in ("radio", "chat", "chat_equipo", "vehiculo_entrar", "marcado", "prisionero"):
 			q = sim.soldados.get(e.get("quien"))
 			e["quien_nombre"] = q.nombre if q else ""
 			e["quien_equipo"] = q.equipo if q else ""

@@ -70,6 +70,16 @@ All important changes to Sound Front are recorded here. The format follows the i
 - The Battle of Britain map is now 2.6 kilometres instead of 1.8: with a fighter you kept leaving the battlefield.
 - More combat between vehicles: bot fighters go for enemy aircraft first, and tanks for enemy tanks.
 
+### Prisoners of war (forum, tyrion-lannister)
+
+- A bot whose morale is shattered, wounded or alone, with an enemy nearby who can see them, may surrender: they drop their rifle (new sound "rendicion": in the real pack, a rifle falling to the ground, serøutōnin--deprivəd, Freesound 675009, CC0; and its synthetic version), no longer move or shoot, nobody fires at them and the aim assist does not pick them. Using (E) next to them takes them prisoner: it counts as a loss for their side, gives points and you hear "Prisoner" and their name. The beacon and the radar find them, bots on your team who reach them also capture them and, if nobody does within three minutes, they fight again. Armies with banzai charges never surrender. Option "Prisoners of war" (on by default) and server rule "prisioneros" (Simulacion.rendirse and capturar, bots._rendirse).
+- pruebas/test_1411_prisioneros.py.
+
+### Your rank changes how much they go for you (forum, tyrion-lannister)
+
+- New option, off by default, in Options, Orientation and combat (and server rule "buscan_mandos"): the enemy aims first at squad leaders (the first of each bot squad and people, who always lead theirs), a 30-metre preference, and at people by their experience rank, 8 metres more per rank: a captain draws fire almost as if 90 metres closer (bots.Comandante.prioridad_mando). Without the option, rank still gives neither advantages nor disadvantages.
+- pruebas/test_1411_buscan_mandos.py.
+
 ### Realistic repairs (forum, tyrion-lannister)
 
 - New option, off by default, in Options, Orientation and combat (and server rule "reparacion_realista"): when you start repairing the toolbox opens, with its new sound (caja_herramientas: in the real pack, a toolbox opening, elliotlp, Freesound 277311, CC0; and its synthetic version), and each broken part takes its own work holding the wrench: the tracks 8 seconds, the wheels 5, the engine 10 and the turret 7. Each one sounds different (hammer on the tracks and wheels, the wrench on the engine and a deeper wrench on the turret) and you hear "Repairing the engine: 40 percent" and "The engine: fixed". The hull is repaired at a third of the speed. Without the option, everything stays as before (armas_sim._reparar_por_fases).

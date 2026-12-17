@@ -212,6 +212,8 @@ POR_DEFECTO: dict = {
 		"heridas": True,                  # hemorragia, vendaje, heridos graves y arrastre
 		"segundos_herido": 25,            # tiempo que aguanta un herido grave antes de morir
 		"reparacion_realista": False,     # 1.4.11: cada pieza lleva su trabajo con la caja de herramientas
+		"buscan_mandos": False,           # 1.4.11: el enemigo busca primero a los jefes de escuadra y a los de más rango
+		"prisioneros": True,              # 1.4.11: los enemigos desmoralizados se pueden rendir y hacerse prisioneros
 	},
 	"avisos": {
 		"verbosidad": {"radio": "normal", "combate": "normal", "orientacion": "normal", "objetivos": "normal"},

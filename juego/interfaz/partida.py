@@ -66,6 +66,8 @@ app, ficha_mapa: dict, modo_id: str = "conquista", bots: int | None = None, difi
 		opciones = {"tickets": tickets, "dificultad": dificultad, "fuego_amigo": cfg.obtener("juego.fuego_amigo", False),
 					"daño_jugador": cfg.obtener("juego.daño_jugador", 1.0), "heridas": cfg.obtener("combate.heridas", True),
 					"reparacion_realista": cfg.obtener("combate.reparacion_realista", False),
+					"buscan_mandos": cfg.obtener("combate.buscan_mandos", False),
+					"prisioneros": cfg.obtener("combate.prisioneros", True),
 					"segundos_herido": cfg.obtener("combate.segundos_herido", 25), "tiempo_limite": tiempo_limite, "hora": hora, "clima": clima,
 					"reaparicion": reaparicion, "permitidos": permitidos, "ia_ajustes": dict(cfg.obtener("ia", {}) or {})}
 
@@ -73,6 +75,14 @@ app, ficha_mapa: dict, modo_id: str = "conquista", bots: int | None = None, difi
 		ia = Comandante(sim, dificultad)
 		jugador = sim.añadir_soldado(cfg.obtener("general.nombre_jugador", "Soldado") or "Soldado", equipo, False, clase)
 		jugador.escuadra = 1
+		if opciones.get("buscan_mandos"):
+			# 1.4.11 (foro, tyrion-lannister): tu rango, por tu experiencia, hace que el enemigo te busque más.
+			try:
+				from ..comunidad import progreso
+				est = progreso.Registro.local().jugador(jugador.nombre)
+				jugador.__dict__["rango"] = progreso.indice_rango(float(est.get("experiencia", 0)))
+			except Exception:
+				log.exception("No se pudo leer el rango del jugador")
 		otro = "B" if equipo == "A" else "A"
 		if mision:
 			nb = mision.get("bots", {})

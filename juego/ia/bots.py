@@ -183,6 +183,8 @@ class Comandante:
 			s = self.sim.añadir_soldado(nombre, equipo, True, self._clase_para(equipo, i), nacion=nac)
 			s.__dict__["factor_recarga"] = float(self.perfil(equipo).get("recarga_factor", 1.0) or 1.0)
 			s.escuadra = 1 + i // 4 if equipo != "" else 0
+			if equipo != "" and i % 4 == 0 and not (con_jugador is not None and s.escuadra == escuadra_jugador):
+				s.__dict__["jefe_escuadra"] = True           # 1.4.11: el primero de cada escuadra la manda
 			if con_jugador is not None and i < peloton:
 				s.escuadra = escuadra_jugador
 			elif escuadra_jugador and s.escuadra == escuadra_jugador:
@@ -229,6 +231,8 @@ class Comandante:
 			if not s.vivo:
 				self._muerto(s, c)
 				continue
+			if s.__dict__.get("rendido") is not None:
+				continue                                 # 1.4.11: rendido, espera a que lo hagan prisionero
 			try:
 				if sim.t >= c.t_decidir:
 					c.t_decidir = sim.t + 0.25
@@ -332,6 +336,8 @@ class Comandante:
 			c.moral = min(base, c.moral + 0.01)
 		if sim.t < c.retirada_hasta or sim.t < c.banzai_hasta or not s.es_bot:
 			return
+		if self._rendirse(s, c, p):
+			return
 		if s.escuadra and any(not o.es_bot and o.escuadra == s.escuadra and o.equipo == s.equipo for o in sim.soldados.values()):
 			umbral = float(p.get("umbral_retirada", 0.35)) - 0.15 * float(p.get("_peloton", {}).get("compañeros", {}).get("obediencia", 0.75))
 		else:
@@ -351,6 +357,15 @@ class Comandante:
 				sim.evento("retirada", pos=list(s.pos), equipo=s.equipo, quien=s.id)
 				c.moral = base * 0.8
 
+	def prioridad_mando(self, o: Soldado) -> float:
+		"""1.4.11 (foro, tyrion-lannister), opción «Los enemigos buscan a los mandos»: metros que se restan al elegir blanco.
+		El jefe de cada escuadra (las personas siempre lo son de la suya) vale 30 m más y cada rango de experiencia de la
+		persona, 8 m más: un capitán (rango 7) atrae casi como si estuviera 90 metros más cerca."""
+		if not self.sim.opciones.get("buscan_mandos"):
+			return 0.0
+		jefe = 30.0 if (not o.es_bot or o.__dict__.get("jefe_escuadra")) else 0.0
+		return jefe + 8.0 * float(o.__dict__.get("rango", 0) or 0)
+
 	PERIODO_PRISMATICOS = 40.0
 
 	def _observar(self, s: Soldado, c: Cerebro) -> None:
@@ -369,6 +384,26 @@ class Comandante:
 		s.rumbo = geo.rumbo_hacia(s.pos[0], s.pos[1], o.pos[0], o.pos[1])
 		armas_sim.marcar_enemigos(sim, s, 5.0, 600.0, "prismaticos")
 		s.rumbo = previo
+
+	def _rendirse(self, s: Soldado, c: Cerebro, p: dict) -> bool:
+		"""1.4.11 (foro, tyrion-lannister): con la moral por los suelos, herido o solo, y un enemigo que lo ve a menos de
+		25 metros, un soldado puede rendirse (un 2 % cada vez que decide, unas cuatro por segundo). Los ejércitos con
+		carga banzai no se rinden, ni nadie en un vehículo o en las misiones que lo quitan («prisioneros»: no)."""
+		sim = self.sim
+		if not sim.opciones.get("prisioneros", True) or p.get("carga_banzai") or s.vehiculo is not None:
+			return False
+		if c.moral is None or c.moral >= float(p.get("umbral_retirada", 0.35)) * 0.5:
+			return False
+		solo = not any(o is not s and o.vivo and o.equipo == s.equipo and distancia(o.pos, s.pos) < 30 for o in sim.soldados.values())
+		if not (s.vida < 50 or solo):
+			return False
+		if not any(o.vivo and o.equipo != s.equipo and o.__dict__.get("rendido") is None and distancia(o.pos, s.pos) < 25
+				   and sim.visible_para(o, s) for o in sim.soldados.values()):
+			return False
+		if self.rng.random() >= 0.02:
+			return False
+		sim.rendirse(s)
+		return True
 
 	def _decidir(self, s: Soldado, c: Cerebro) -> None:
 		sim = self.sim
@@ -803,6 +838,8 @@ class Comandante:
 				continue                                 # retenido y desarmado: no se le dispara
 			if o.incapacitado:
 				continue                                 # herido grave en el suelo: ya no es una amenaza
+			if o.__dict__.get("rendido") is not None:
+				continue                                 # 1.4.11: se ha rendido, con las manos en alto
 			d = distancia(o.pos, s.pos)
 			ov = sim.vehiculos.get(o.vehiculo) if o.vehiculo is not None else None
 			en_el_aire = ov is not None and ov.categoria == "aire" and not ov.en_suelo
@@ -826,7 +863,8 @@ class Comandante:
 					duelo = 400.0
 				elif mio in ("tanque", "tanque_pesado") and ov.datos.get("blindaje", 0) >= 1:
 					duelo = 150.0
-			candidatos.append((d - (40 if conocido else 0) - (60 if o.id == c.enemigo else 0) - self.doctrina.prioridad(s, o) - duelo, o))
+			candidatos.append((d - (40 if conocido else 0) - (60 if o.id == c.enemigo else 0) - self.doctrina.prioridad(s, o) - duelo
+							   - self.prioridad_mando(o), o))
 		candidatos.sort(key=lambda x: x[0])
 		visto = None
 		paso = 0.25                                      # se decide cuatro veces por segundo
