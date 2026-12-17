@@ -5979,3 +5979,47 @@ Para cada archivo se indica: la clave del sonido en el juego, el título origina
 - Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
 - Cambios: recortado desde el segundo 0,03, 0,78 segundos de duración (la primera de las tres caídas); fundido de salida; volumen ajustado (-1,20 dB), pico a -1,50 dBFS.
 - Nota: Un fusil (una réplica de AK de airsoft, de metal y polímero) que cae al suelo: el golpe y el rebote, como el fusil que tira el soldado que se rinde.
+
+## torpedo.ogg
+
+- Clave: torpedo (Se lanza un torpedo (1.4.11): el golpe de aire comprimido del tubo y la hélice que se aleja bajo el agua.)
+- Original: release_air_pffft.wav
+- Autor: reg7783
+- Página: https://freesound.org/people/reg7783/sounds/131302/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,30, 1,10 segundos; a 44,1 kHz; fundido de salida; volumen ajustado (-2,80 dB), pico a -3,90 dBFS.
+- Nota: No hay grabaciones CC0 del lanzamiento de un torpedo. Es el escape de aire comprimido de una línea neumática: el golpe de aire con el que el tubo lanza el torpedo.
+
+
+## sonar.ogg
+
+- Clave: sonar (El impulso del sonar (1.4.11): un tono agudo y limpio que resuena bajo el agua.)
+- Original: Sonar Ping
+- Autor: SamsterBirdies
+- Página: https://freesound.org/people/SamsterBirdies/sounds/539957/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 0,10, 1,40 segundos (el primer impulso); a 44,1 kHz; fundido de salida; volumen ajustado (+1,40 dB), pico a -10,20 dBFS.
+- Nota: No hay grabaciones libres del sonar de un barco de guerra. El impulso del sonar es un tono electrónico; esta es una recreación de su sonido con una onda senoidal y reverberación.
+
+
+## inmersion.ogg
+
+- Clave: inmersion (El submarino se sumerge (1.4.11): el aire que escapa de los tanques de lastre y el agua que entra.)
+- Original: Bubbles 001.wav
+- Autor: ristooooo1
+- Página: https://freesound.org/people/ristooooo1/sounds/539823/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el segundo 1,00, 2,20 segundos; a 44,1 kHz; fundido de salida; volumen ajustado (+8,60 dB), pico a -1,50 dBFS.
+- Nota: Burbujas de agua: el aire que escapa de los tanques de lastre cuando el submarino se sumerge.
+
+
+## explosion_submarina.ogg
+
+- Clave: explosion_submarina (Una carga de profundidad estalla bajo el agua (1.4.11): un golpe sordo y grave y la columna de agua que cae.)
+- Original: underwater explosion.wav
+- Autor: cubix
+- Página: https://freesound.org/people/cubix/sounds/124544/
+- Licencia: Creative Commons 0 (http://creativecommons.org/publicdomain/zero/1.0/)
+- Cambios: recortado desde el principio, 3,17 segundos; pasado a mono; a 44,1 kHz; fundido de salida; volumen ajustado (+0,50 dB), pico a -1,50 dBFS.
+- Nota: Una explosión bajo el agua, sorda y con eco: la carga de profundidad que estalla.
+

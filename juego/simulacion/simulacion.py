@@ -21,7 +21,7 @@ from ..mundo.mapa import NIVEL_MAR, Mapa
 from ..mundo.navegacion import Navegacion
 from ..nucleo import registro
 from ..nucleo.i18n import tr
-from . import armas_sim, clima, datos, heridas, pistas, vehiculos_fisica
+from . import armas_sim, clima, datos, heridas, pistas, submarinos, vehiculos_fisica
 from .entidades import (ALTURA_PECHO, EstadoAsiento, Entrada, Kit, Ranura, Soldado, Vehiculo, distancia, ranuras_de_clase)
 
 log = registro.log("simulacion")
@@ -419,6 +419,8 @@ class Simulacion:
 		if self.ticks % 60 == 0:
 			self._reabastecer()
 			pistas.paso(self)
+		if self.ticks % 15 == 0:
+			submarinos.paso(self)                        # 1.4.11: cargas de profundidad, sonar y capitanes bots
 		if self.ticks % 10 == 0:
 			self._percepcion()
 			# 1.4.11 (issue 19): 45 segundos no daban para llegar de oído y con cuidado bajo fuego.
@@ -1150,6 +1152,8 @@ class Simulacion:
 	def dañar_vehiculo(self, v: Vehiculo, cantidad: float, atacante: Soldado | None, arma: str, desde=None) -> None:
 		if v.destruido or cantidad <= 0:
 			return
+		if submarinos.sumergido(v) and arma not in ("torpedo", "carga_profundidad", "choque"):
+			return                                       # 1.4.11: sumergido solo le alcanzan torpedos y cargas de profundidad
 		if atacante is not None and v.equipo == atacante.equipo and v.ocupantes() and not self.opciones.get("fuego_amigo") and arma != "choque":
 			return
 		v.vida -= cantidad

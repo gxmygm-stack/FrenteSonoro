@@ -284,30 +284,7 @@
   "reaparicion": 120,
   "motor": "motor_buque",
   "calado": 4,
-  "asientos": [
-   {
-    "nombre": "capitán",
-    "armas": [
-     "canon_naval"
-    ],
-    "torreta": true,
-    "protegido": true
-   },
-   {
-    "nombre": "antiaéreo",
-    "armas": [
-     "canon_antiaereo"
-    ],
-    "torreta": true
-   },
-   {
-    "nombre": "ametrallador",
-    "armas": [
-     "ametralladora_vehiculo"
-    ],
-    "torreta": true
-   }
-  ]
+  "asientos": [{"nombre": "capitán", "armas": ["canon_naval", "carga_profundidad"], "torreta": true, "protegido": true}, {"nombre": "antiaéreo", "armas": ["canon_antiaereo"], "torreta": true}, {"nombre": "ametrallador", "armas": ["ametralladora_vehiculo"], "torreta": true}]
  },
  "portaaviones": {
   "nombre": "Portaaviones",
@@ -902,30 +879,7 @@
   "reaparicion": 120,
   "motor": "motor_buque",
   "calado": 4,
-  "asientos": [
-   {
-    "nombre": "capitán",
-    "armas": [
-     "canon_naval"
-    ],
-    "torreta": true,
-    "protegido": true
-   },
-   {
-    "nombre": "antiaéreo",
-    "armas": [
-     "canon_antiaereo"
-    ],
-    "torreta": true
-   },
-   {
-    "nombre": "ametrallador",
-    "armas": [
-     "ametralladora_vehiculo"
-    ],
-    "torreta": true
-   }
-  ],
+  "asientos": [{"nombre": "capitán", "armas": ["canon_naval", "carga_profundidad"], "torreta": true, "protegido": true}, {"nombre": "antiaéreo", "armas": ["canon_antiaereo"], "torreta": true}, {"nombre": "ametrallador", "armas": ["ametralladora_vehiculo"], "torreta": true}],
   "descripcion": "Destructor estadounidense con cinco cañones de 127 milímetros.",
   "base": "destructor",
   "modelo": "destructor",
@@ -1587,30 +1541,7 @@
   "reaparicion": 120,
   "motor": "motor_buque",
   "calado": 4,
-  "asientos": [
-   {
-    "nombre": "capitán",
-    "armas": [
-     "canon_naval"
-    ],
-    "torreta": true,
-    "protegido": true
-   },
-   {
-    "nombre": "antiaéreo",
-    "armas": [
-     "canon_antiaereo"
-    ],
-    "torreta": true
-   },
-   {
-    "nombre": "ametrallador",
-    "armas": [
-     "ametralladora_vehiculo"
-    ],
-    "torreta": true
-   }
-  ],
+  "asientos": [{"nombre": "capitán", "armas": ["canon_naval", "carga_profundidad"], "torreta": true, "protegido": true}, {"nombre": "antiaéreo", "armas": ["canon_antiaereo"], "torreta": true}, {"nombre": "ametrallador", "armas": ["ametralladora_vehiculo"], "torreta": true}],
   "descripcion": "Destructor británico de la Marina Real.",
   "base": "destructor",
   "modelo": "destructor",
@@ -2741,30 +2672,7 @@
   "reaparicion": 120,
   "motor": "motor_buque",
   "calado": 4,
-  "asientos": [
-   {
-    "nombre": "capitán",
-    "armas": [
-     "canon_naval"
-    ],
-    "torreta": true,
-    "protegido": true
-   },
-   {
-    "nombre": "antiaéreo",
-    "armas": [
-     "canon_antiaereo"
-    ],
-    "torreta": true
-   },
-   {
-    "nombre": "ametrallador",
-    "armas": [
-     "ametralladora_vehiculo"
-    ],
-    "torreta": true
-   }
-  ],
+  "asientos": [{"nombre": "capitán", "armas": ["canon_naval", "carga_profundidad"], "torreta": true, "protegido": true}, {"nombre": "antiaéreo", "armas": ["canon_antiaereo"], "torreta": true}, {"nombre": "ametrallador", "armas": ["ametralladora_vehiculo"], "torreta": true}],
   "descripcion": "Destructor de la marina alemana.",
   "base": "destructor",
   "modelo": "destructor",
@@ -3337,30 +3245,7 @@
   "reaparicion": 120,
   "motor": "motor_buque",
   "calado": 4,
-  "asientos": [
-   {
-    "nombre": "capitán",
-    "armas": [
-     "canon_naval"
-    ],
-    "torreta": true,
-    "protegido": true
-   },
-   {
-    "nombre": "antiaéreo",
-    "armas": [
-     "canon_antiaereo"
-    ],
-    "torreta": true
-   },
-   {
-    "nombre": "ametrallador",
-    "armas": [
-     "ametralladora_vehiculo"
-    ],
-    "torreta": true
-   }
-  ],
+  "asientos": [{"nombre": "capitán", "armas": ["canon_naval", "carga_profundidad"], "torreta": true, "protegido": true}, {"nombre": "antiaéreo", "armas": ["canon_antiaereo"], "torreta": true}, {"nombre": "ametrallador", "armas": ["ametralladora_vehiculo"], "torreta": true}],
   "descripcion": "Destructor japonés rápido y bien armado.",
   "base": "destructor",
   "modelo": "destructor",
@@ -4284,30 +4169,7 @@
   "reaparicion": 120,
   "motor": "motor_buque",
   "calado": 4,
-  "asientos": [
-   {
-    "nombre": "capitán",
-    "armas": [
-     "canon_naval"
-    ],
-    "torreta": true,
-    "protegido": true
-   },
-   {
-    "nombre": "antiaéreo",
-    "armas": [
-     "canon_antiaereo"
-    ],
-    "torreta": true
-   },
-   {
-    "nombre": "ametrallador",
-    "armas": [
-     "ametralladora_vehiculo"
-    ],
-    "torreta": true
-   }
-  ],
+  "asientos": [{"nombre": "capitán", "armas": ["canon_naval", "carga_profundidad"], "torreta": true, "protegido": true}, {"nombre": "antiaéreo", "armas": ["canon_antiaereo"], "torreta": true}, {"nombre": "ametrallador", "armas": ["ametralladora_vehiculo"], "torreta": true}],
   "descripcion": "Destructor que apoyaba desde la costa con sus cañones de 127 milímetros.",
   "base": "destructor",
   "modelo": "destructor",
@@ -6135,30 +5997,7 @@
   "reaparicion": 120,
   "motor": "motor_buque",
   "calado": 4,
-  "asientos": [
-   {
-    "nombre": "capitán",
-    "armas": [
-     "canon_naval"
-    ],
-    "torreta": true,
-    "protegido": true
-   },
-   {
-    "nombre": "antiaéreo",
-    "armas": [
-     "canon_antiaereo"
-    ],
-    "torreta": true
-   },
-   {
-    "nombre": "ametrallador",
-    "armas": [
-     "ametralladora_vehiculo"
-    ],
-    "torreta": true
-   }
-  ],
+  "asientos": [{"nombre": "capitán", "armas": ["canon_naval", "carga_profundidad"], "torreta": true, "protegido": true}, {"nombre": "antiaéreo", "armas": ["canon_antiaereo"], "torreta": true}, {"nombre": "ametrallador", "armas": ["ametralladora_vehiculo"], "torreta": true}],
   "descripcion": "Destructor polaco de construcción británica y muy bien armado. Zarpó hacia Gran Bretaña el 29 de agosto de 1939 con el plan «Pekín» y combatió toda la guerra junto a la Marina Real.",
   "base": "destructor",
   "modelo": "destructor",
@@ -7777,30 +7616,7 @@
   "reaparicion": 120,
   "motor": "motor_buque",
   "calado": 4,
-  "asientos": [
-   {
-    "nombre": "capitán",
-    "armas": [
-     "canon_naval"
-    ],
-    "torreta": true,
-    "protegido": true
-   },
-   {
-    "nombre": "antiaéreo",
-    "armas": [
-     "canon_antiaereo"
-    ],
-    "torreta": true
-   },
-   {
-    "nombre": "ametrallador",
-    "armas": [
-     "ametralladora_vehiculo"
-    ],
-    "torreta": true
-   }
-  ],
+  "asientos": [{"nombre": "capitán", "armas": ["canon_naval", "carga_profundidad"], "torreta": true, "protegido": true}, {"nombre": "antiaéreo", "armas": ["canon_antiaereo"], "torreta": true}, {"nombre": "ametrallador", "armas": ["ametralladora_vehiculo"], "torreta": true}],
   "descripcion": "Gemelo del Błyskawica, uno de los destructores más armados de su tiempo. Bombardeaba la costa del Rombaksfjord, en Narvik, cuando lo hundieron dos bombas de un He 111 el 4 de mayo de 1940: murieron 59 marineros.",
   "base": "destructor",
   "modelo": "destructor",
@@ -7832,5 +7648,282 @@
   "modelo": "ametralladora_fija",
   "nacion": "polonia_francia",
   "_info": "1.4.11: la ametralladora fija de polonia_francia."
+ },
+ "submarino": {
+  "nombre": "Submarino",
+  "categoria": "agua",
+  "locomocion": "submarino",
+  "vida": 1300,
+  "blindaje": 1,
+  "velocidad_max": 8.0,
+  "velocidad_sumergido": 4.0,
+  "marcha_atras": 2,
+  "aceleracion": 0.8,
+  "giro": 10,
+  "radio": 8,
+  "alto": 4,
+  "calado": 4,
+  "profundidad_max": 60,
+  "reaparicion": 150,
+  "motor": "motor_buque",
+  "punto_aparicion": true,
+  "descripcion": "Un submarino de la Segunda Guerra Mundial: navega en superficie con los motores diésel y sumergido con los eléctricos, más despacio. A cota periscópica lanza torpedos; más hondo, solo le alcanzan las cargas de profundidad.",
+  "asientos": [
+   {
+    "nombre": "comandante",
+    "armas": [
+     "torpedo"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "cañón de cubierta",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "_info": "1.4.11: herramientas/datos_1411_submarinos.py (foro, tyrion-lannister). Física en juego/simulacion/submarinos.py."
+ },
+ "u_boot_vii": {
+  "nombre": "U-Boot tipo VIIC",
+  "categoria": "agua",
+  "locomocion": "submarino",
+  "vida": 1300,
+  "blindaje": 1,
+  "velocidad_max": 8.0,
+  "velocidad_sumergido": 4.0,
+  "marcha_atras": 2,
+  "aceleracion": 0.8,
+  "giro": 10,
+  "radio": 8,
+  "alto": 4,
+  "calado": 4,
+  "profundidad_max": 60,
+  "reaparicion": 150,
+  "motor": "motor_buque",
+  "punto_aparicion": true,
+  "descripcion": "El submarino de la batalla del Atlántico: 67 metros, 44 hombres, cuatro tubos a proa y uno a popa. Se construyeron más de 560; cazaban en «manadas de lobos» los convoyes que cruzaban hacia Inglaterra.",
+  "asientos": [
+   {
+    "nombre": "comandante",
+    "armas": [
+     "torpedo"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "cañón de cubierta",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "_info": "1.4.11: herramientas/datos_1411_submarinos.py (foro, tyrion-lannister). Física en juego/simulacion/submarinos.py.",
+  "base": "submarino",
+  "nacion": "alemania",
+  "desde": "1939-09-01"
+ },
+ "gato": {
+  "nombre": "Submarino clase Gato",
+  "categoria": "agua",
+  "locomocion": "submarino",
+  "vida": 1500,
+  "blindaje": 1,
+  "velocidad_max": 9.5,
+  "velocidad_sumergido": 4.0,
+  "marcha_atras": 2,
+  "aceleracion": 0.8,
+  "giro": 10,
+  "radio": 8,
+  "alto": 4,
+  "calado": 4,
+  "profundidad_max": 60,
+  "reaparicion": 150,
+  "motor": "motor_buque",
+  "punto_aparicion": true,
+  "descripcion": "El submarino estadounidense de la guerra del Pacífico: 95 metros, seis tubos a proa y cuatro a popa, y autonomía para patrullar hasta las costas de Japón. Los submarinos hundieron más de la mitad de la flota mercante japonesa.",
+  "asientos": [
+   {
+    "nombre": "comandante",
+    "armas": [
+     "torpedo"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "cañón de cubierta",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "_info": "1.4.11: herramientas/datos_1411_submarinos.py (foro, tyrion-lannister). Física en juego/simulacion/submarinos.py.",
+  "base": "submarino",
+  "nacion": "eeuu",
+  "desde": "1942-01-01"
+ },
+ "i_19": {
+  "nombre": "Submarino I-19 (tipo B1)",
+  "categoria": "agua",
+  "locomocion": "submarino",
+  "vida": 1500,
+  "blindaje": 1,
+  "velocidad_max": 10.0,
+  "velocidad_sumergido": 4.0,
+  "marcha_atras": 2,
+  "aceleracion": 0.8,
+  "giro": 10,
+  "radio": 8,
+  "alto": 4,
+  "calado": 4,
+  "profundidad_max": 60,
+  "reaparicion": 150,
+  "motor": "motor_buque",
+  "punto_aparicion": true,
+  "descripcion": "Un submarino oceánico japonés con un hidroavión en cubierta. El 15 de septiembre de 1942 hundió con una sola salva el portaaviones Wasp, el destructor O'Brien y dañó el acorazado North Carolina.",
+  "asientos": [
+   {
+    "nombre": "comandante",
+    "armas": [
+     "torpedo"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "cañón de cubierta",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "_info": "1.4.11: herramientas/datos_1411_submarinos.py (foro, tyrion-lannister). Física en juego/simulacion/submarinos.py.",
+  "base": "submarino",
+  "nacion": "japon",
+  "desde": "1941-04-01"
+ },
+ "hms_upholder": {
+  "nombre": "Submarino HMS Upholder (clase U)",
+  "categoria": "agua",
+  "locomocion": "submarino",
+  "vida": 1100,
+  "blindaje": 1,
+  "velocidad_max": 7.0,
+  "velocidad_sumergido": 4.0,
+  "marcha_atras": 2,
+  "aceleracion": 0.8,
+  "giro": 10,
+  "radio": 8,
+  "alto": 4,
+  "calado": 4,
+  "profundidad_max": 50,
+  "reaparicion": 150,
+  "motor": "motor_buque",
+  "punto_aparicion": true,
+  "descripcion": "Un submarino británico pequeño y ágil, hecho para el Mediterráneo. Al mando de Malcolm Wanklyn hundió más de 90 000 toneladas desde Malta antes de desaparecer en 1942.",
+  "asientos": [
+   {
+    "nombre": "comandante",
+    "armas": [
+     "torpedo"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "cañón de cubierta",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "_info": "1.4.11: herramientas/datos_1411_submarinos.py (foro, tyrion-lannister). Física en juego/simulacion/submarinos.py.",
+  "base": "submarino",
+  "nacion": "reino_unido",
+  "desde": "1940-10-01"
+ },
+ "orp_orzel": {
+  "nombre": "Submarino ORP Orzeł",
+  "categoria": "agua",
+  "locomocion": "submarino",
+  "vida": 1300,
+  "blindaje": 1,
+  "velocidad_max": 8.0,
+  "velocidad_sumergido": 4.0,
+  "marcha_atras": 2,
+  "aceleracion": 0.8,
+  "giro": 10,
+  "radio": 8,
+  "alto": 4,
+  "calado": 4,
+  "profundidad_max": 60,
+  "reaparicion": 150,
+  "motor": "motor_buque",
+  "punto_aparicion": true,
+  "descripcion": "El submarino polaco que escapó internado de Tallin en septiembre de 1939, sin cartas de navegación, y llegó a Inglaterra. El 8 de abril de 1940 hundió frente a Noruega el transporte alemán Rio de Janeiro, con tropas para la invasión. Desapareció en junio de 1940.",
+  "asientos": [
+   {
+    "nombre": "comandante",
+    "armas": [
+     "torpedo"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "cañón de cubierta",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "_info": "1.4.11: herramientas/datos_1411_submarinos.py (foro, tyrion-lannister). Física en juego/simulacion/submarinos.py.",
+  "base": "submarino",
+  "nacion": "polonia_francia",
+  "desde": "1939-09-01"
+ },
+ "orp_sokol": {
+  "nombre": "Submarino ORP Sokół (clase U)",
+  "categoria": "agua",
+  "locomocion": "submarino",
+  "vida": 1100,
+  "blindaje": 1,
+  "velocidad_max": 7.0,
+  "velocidad_sumergido": 4.0,
+  "marcha_atras": 2,
+  "aceleracion": 0.8,
+  "giro": 10,
+  "radio": 8,
+  "alto": 4,
+  "calado": 4,
+  "profundidad_max": 50,
+  "reaparicion": 150,
+  "motor": "motor_buque",
+  "punto_aparicion": true,
+  "descripcion": "Un clase U británico cedido a la Marina polaca en 1941. Con su gemelo el Dzik formó los «gemelos terribles» del Mediterráneo y del Adriático: hundió barcos de suministro italianos y alemanes desde Malta hasta 1944.",
+  "asientos": [
+   {
+    "nombre": "comandante",
+    "armas": [
+     "torpedo"
+    ],
+    "protegido": true
+   },
+   {
+    "nombre": "cañón de cubierta",
+    "armas": [
+     "ametralladora_vehiculo"
+    ],
+    "torreta": true
+   }
+  ],
+  "_info": "1.4.11: herramientas/datos_1411_submarinos.py (foro, tyrion-lannister). Física en juego/simulacion/submarinos.py.",
+  "base": "submarino",
+  "nacion": "polonia_oeste",
+  "desde": "1941-01-19"
  }
 }

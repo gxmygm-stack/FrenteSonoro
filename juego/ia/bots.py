@@ -17,7 +17,7 @@ import random
 from ..mundo import geometria as geo  # noqa: F401
 from ..nucleo import registro
 from ..nucleo.i18n import tr
-from ..simulacion import armas_sim, balistica, clima, datos, pistas
+from ..simulacion import armas_sim, balistica, clima, datos, pistas, submarinos
 from ..simulacion.entidades import Entrada, Soldado, distancia
 from ..simulacion.vehiculos_fisica import APLASTA_ORUGA, LIMITES_ELEVACION
 from . import tactica
@@ -768,6 +768,8 @@ class Comandante:
 				continue
 			if v.equipo and v.equipo != s.equipo:
 				continue
+			if submarinos.es_submarino(v):
+				continue                                    # 1.4.11: los submarinos son para las personas
 			c = self.cerebros.get(s.id)
 			if c is not None and not self._puede_subir(c, v):
 				continue
@@ -842,6 +844,8 @@ class Comandante:
 				continue                                 # 1.4.11: se ha rendido, con las manos en alto
 			d = distancia(o.pos, s.pos)
 			ov = sim.vehiculos.get(o.vehiculo) if o.vehiculo is not None else None
+			if ov is not None and submarinos.sumergido(ov):
+				continue                                 # 1.4.11: sumergido no se le ve ni se le alcanza
 			en_el_aire = ov is not None and ov.categoria == "aire" and not ov.en_suelo
 			if d > alcance + (300.0 * aa if en_el_aire and v is None else 0.0):
 				continue

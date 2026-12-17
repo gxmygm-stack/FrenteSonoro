@@ -34,6 +34,8 @@ AVISOS = {
 	"nada_que_reparar": "No hay ningún vehículo dañado a tu alcance.", "nada_a_la_vista": "No ves enemigos en esa dirección.",
 	"limite_mapa": "Límite del campo de batalla.", "agua_profunda": "Agua demasiado profunda para este vehículo.", "pendiente": "Pendiente demasiado fuerte.",
 	"poco_fondo": "Poco fondo: el barco no puede seguir.", "fuera_zona": "Estás saliendo del campo de batalla. Da la vuelta.",
+	"torpedo_hondo": "Demasiado hondo para lanzar: sube a cota periscópica, 12 metros o menos.",
+	"sumergido_no_dispara": "Sumergido: el cañón de cubierta no dispara. Sal a la superficie.", "fondo_cerca": "¡Fondo cerca! No puedes bajar más.",
 	"municion_recogida": "Has recogido munición.", "no_sangras": "No estás sangrando.",
 	"nadie_conduce": "Nadie conduce. Para que lo lleve un soldado de tu escuadra, abre las órdenes y elige «Conduce tú».",
 	"conducir_sin_vehiculo": "Para mandar «Conduce tú» tienes que ir en un vehículo.", "ya_conduces": "Ya llevas tú el volante.",
@@ -68,8 +70,12 @@ def texto_radio(clave: str) -> str:
 	return {"recibido_orden": tr("¡Entendido!"), "te_cubro": tr("¡Te cubro desde aquí!"), "conduzco": tr("¡Yo conduzco!")}.get(clave, clave)
 
 
-# 1.4.11 (reparación realista): cómo se dice cada pieza.
-PIEZAS_REPARACION = {"orugas": "Las orugas", "ruedas": "Las ruedas", "motor": "El motor", "torreta": "La torreta"}
+# 1.4.11 (reparación realista): las piezas que llevan su trabajo, y cómo se dice cada una.
+PIEZAS_REPARACION = ("orugas", "ruedas", "motor", "torreta")
+
+
+def nombre_pieza(fase: str) -> str:
+	return {"orugas": tr("Las orugas"), "ruedas": tr("Las ruedas"), "motor": tr("El motor"), "torreta": tr("La torreta")}.get(fase, "")
 
 class PantallaJuego(Pantalla):
 	repetir_teclas = False
@@ -851,6 +857,8 @@ class PantallaJuego(Pantalla):
 				e.lateral = lat
 				if not ad.get("torreta"):
 					e.giro = gir
+				if v is not None and datos.vehiculos().get(v["tipo"], {}).get("locomocion") == "submarino":
+					e.cabeceo = cab                      # 1.4.11: flecha arriba sube, flecha abajo se sumerge
 			if ad.get("torreta"):
 				e.giro_delta = gir * 70.0 * dt
 				e.cabeceo_delta = cab * 30.0 * dt
@@ -1239,6 +1247,26 @@ class PantallaJuego(Pantalla):
 				voz.aviso(tr("{n} ha caído prisionero.").format(n=e.get("nombre", "")), 1, 4)
 		elif t == "rendido_huye" and e.get("equipo") != mi_eq and e.get("pos") and math.dist(self.oyente()[:2], e["pos"][:2]) < 80:
 			self.decir_aviso("rendido_huye", tr("El enemigo rendido ha vuelto a coger un arma."), 3.0, 2)
+		elif t == "inmersion" and e.get("para") == self.jid:
+			voz.decir(tr("¡Inmersión!"), True, 2)                # 1.4.11: submarinos
+		elif t == "emersion" and e.get("para") == self.jid:
+			voz.decir(tr("En superficie."), True, 2)
+		elif t == "profundidad" and mio:
+			txt = tr("Profundidad {p}.").format(p=geo.metros(e.get("metros", 0)))
+			if e.get("cruza"):
+				txt += " " + (tr("Cota periscópica: puedes lanzar torpedos.") if e.get("periscopio") else tr("Por debajo de la cota periscópica."))
+			self.decir_aviso("profundidad", txt, 0.5, 2, interrumpir=True)
+		elif t == "sonar" and mio:
+			rel = ayudas.relativa(self.oyente(), self.rumbo_oyente(), e["pos"], False) if e.get("pos") else ""
+			prof = int(e.get("prof", 0))
+			que = tr("en superficie") if prof < 1 else tr("a {p} de profundidad").format(p=geo.metros(prof))
+			self.decir_aviso("sonar", tr("Sonar: submarino {r}, {q}.").format(r=rel, q=que), 3.0, 2)
+		elif t == "sonar_enemigo" and mio:
+			self.decir_aviso("sonar_enemigo", tr("¡Sonar enemigo! Un destructor te ha localizado a {d}.").format(d=geo.metros(e.get("distancia", 0))), 6.0, 3)
+		elif t == "torpedo" and mio:
+			self.decir_aviso("torpedo", tr("¡Torpedo lanzado!"), 1.0, 2)
+		elif t == "carga_lanzada" and mio:
+			self.decir_aviso("carga_lanzada", tr("Carga de profundidad lanzada."), 1.0, 2)
 		elif t == "observador" and mio:
 			self.decir_aviso("observador", self._correccion_observador(e), 1.0, 2)
 		elif t == "recarga" and mio:
@@ -1346,7 +1374,7 @@ class PantallaJuego(Pantalla):
 			fase = e.get("fase", "casco")
 			if fase in PIEZAS_REPARACION:
 				# 1.4.11: reparación realista; la pieza y su trabajo, y cuando queda arreglada.
-				pieza = tr(PIEZAS_REPARACION[fase])
+				pieza = nombre_pieza(fase)
 				if int(e.get("progreso", 0)) >= 100:
 					self.decir_aviso("reparo", tr("{p}: arreglado.").format(p=pieza), 0.5, 2, interrumpir=True)
 				else:
@@ -1578,7 +1606,13 @@ class PantallaJuego(Pantalla):
 		elif cat in ("tierra", "agua"):
 			partes.append(tr("{k} kilómetros por hora").format(k=kmh))
 			partes.append(tr("rumbo {c}").format(c=geo.punto_cardinal(v["rumbo"])))
-			if cat == "agua":
+			if d.get("locomocion") == "submarino":
+				# 1.4.11: la profundidad del submarino y lo que le queda de fondo debajo.
+				prof = float(v.get("prof", 0.0))
+				partes.append(tr("en superficie") if prof < 0.5 else tr("sumergido a {p}").format(p=geo.metros(prof))
+							  + (", " + tr("cota periscópica") if prof <= 12 else ""))
+				partes.append(tr("fondo a {p}").format(p=geo.metros(max(0.0, self.mapa.profundidad(v["pos"][0], v["pos"][1]) - prof))))
+			elif cat == "agua":
 				partes.append(tr("profundidad {p}").format(p=geo.metros(self.mapa.profundidad(v["pos"][0], v["pos"][1]))))
 				if v.get("varado"):
 					partes.append(tr("varada"))
@@ -1822,6 +1856,8 @@ class PantallaJuego(Pantalla):
 			elif cat == "aire" and asiento == 0:
 
 				txt += ". " + tr("W y S, acelerador. Flechas arriba y abajo, morro; izquierda y derecha, alabeo. A y D, timón. Retroceso activa el asistente de vuelo. Para despegar, acelera y sube el morro al pasar de 150 kilómetros por hora.")
+			elif d.get("locomocion") == "submarino" and asiento == 0:
+				txt += ". " + tr("W acelera, S frena y da marcha atrás, A y D giran. Flecha abajo se sumerge y flecha arriba sube. Espacio lanza un torpedo hacia proa, a cota periscópica: 12 metros o menos. Sumergido solo te alcanzan los torpedos y las cargas de profundidad.")
 			elif cat in ("tierra", "agua") and asiento == 0:
 				txt += ". " + tr("W acelera, S frena y da marcha atrás, A y D giran.")
 				if ad.get("torreta"):

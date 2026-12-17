@@ -60,7 +60,7 @@ import math
 from typing import TYPE_CHECKING
 
 from ..mundo import geometria as geo
-from . import balistica, blindaje, clima, datos, pistas, vehiculos_fisica
+from . import balistica, blindaje, clima, datos, pistas, submarinos, vehiculos_fisica
 from .entidades import Mina, Proyectil, Soldado, distancia
 
 if TYPE_CHECKING:
@@ -233,6 +233,9 @@ def paso_armas_soldado(sim: "Simulacion", s: Soldado, dt: float) -> None:
 		return
 	if _recalentada(sim, s, dueño, d):
 		return
+	if s.vehiculo is not None and not submarinos.puede_disparar(sim, s, sim.vehiculos.get(s.vehiculo), modo):
+		dueño.prox_disparo = sim.t + 1.0             # 1.4.11: el torpedo a cota periscópica, el cañón en superficie
+		return
 	r.cargador -= 1
 	dueño.prox_disparo = _siguiente_disparo(sim, dueño, d, dt)
 	if s.vehiculo is not None:
@@ -275,6 +278,10 @@ def paso_armas_soldado(sim: "Simulacion", s: Soldado, dt: float) -> None:
 		_colocar_mina(sim, s, r.arma)
 	elif modo == "carga":
 		_colocar_carga(sim, s, r.arma, d)
+	elif modo == "torpedo":
+		submarinos.lanzar_torpedo(sim, s, sim.vehiculos.get(s.vehiculo) if s.vehiculo is not None else None, rumbo, d, r.arma)
+	elif modo == "carga_profundidad" and s.vehiculo is not None:
+		submarinos.lanzar_carga(sim, s, sim.vehiculos[s.vehiculo], r.arma)
 	if r.cargador <= 0 and r.reserva > 0 and modo not in ("lanzar", "colocar", "carga"):
 		recargar(sim, s)
 	elif r.cargador <= 0 and modo in ("lanzar", "colocar", "carga"):
@@ -328,7 +335,7 @@ def objetivos_soldado(sim: "Simulacion", s: Soldado):
 			return None
 		ads = v.datos.get("asientos", [])
 		ad = ads[s.asiento] if s.asiento < len(ads) else {}
-		if ad.get("protegido"):
+		if ad.get("protegido") or submarinos.sumergido(v):
 			return None
 		return ((v.pos[0], v.pos[1], v.pos[2] + float(v.datos.get("alto", 2)) * 0.9), 0.5)
 	r = 0.5 if s.postura != "tumbado" else 0.45
@@ -463,8 +470,8 @@ def _avanzar_bala(sim, b: Bala, dt: float, viento, blancos, nuevas) -> bool:
 			if t is not None and t <= t_mapa and (mejor is None or t < mejor[0]):
 				mejor = (t, "soldado", o)
 		for v in sim.vehiculos.values():
-			if v.destruido or v.id == b.excluir:
-				continue
+			if v.destruido or v.id == b.excluir or submarinos.sumergido(v):
+				continue                                 # 1.4.11: la bala no llega a un submarino sumergido
 			rv = float(v.datos.get("radio", 2)) * 0.85
 			if not (minx - rv <= v.pos[0] <= maxx + rv and miny - rv <= v.pos[1] <= maxy + rv):
 				continue
@@ -1071,7 +1078,7 @@ def paso_proyectiles(sim: "Simulacion", dt: float) -> None:
 		prev = list(p.pos)
 		p.vel[2] -= GRAVEDAD * float(d.get("gravedad", 1.0)) * dt
 		wx, wy = clima.vector_viento(sim)                     # 1.4.8: el viento desvía morteros, obuses y bombas
-		if wx or wy:
+		if (wx or wy) and d.get("modo") != "torpedo":
 			p.vel[0] += wx * VIENTO_PROYECTIL * dt
 			p.vel[1] += wy * VIENTO_PROYECTIL * dt
 		p.pos = [p.pos[0] + p.vel[0] * dt, p.pos[1] + p.vel[1] * dt, p.pos[2] + p.vel[2] * dt]
@@ -1084,7 +1091,7 @@ def paso_proyectiles(sim: "Simulacion", dt: float) -> None:
 			punto = [prev[0] + (p.pos[0] - prev[0]) * t, prev[1] + (p.pos[1] - prev[1]) * t, prev[2] + (p.pos[2] - prev[2]) * t]
 		seg = (p.pos[0] - prev[0], p.pos[1] - prev[1], p.pos[2] - prev[2])
 		for v in sim.vehiculos.values():
-			if v.destruido or v.id == p.vehiculo and p.t < 1.0:
+			if v.destruido or v.id == p.vehiculo and p.t < 1.0 or submarinos.sumergido(v):
 				continue
 			c = (v.pos[0], v.pos[1], v.pos[2] + float(v.datos.get("alto", 2)) * 0.5)
 			radio = float(v.datos.get("radio", 2))

@@ -1251,6 +1251,16 @@ class AudioMundo:
 			self.sonar("paracaidas_abrir", None if mio else pos, "efectos", 0.9, ref=5.0, maximo=300.0)
 		elif t == "daño":
 			self.sonar("dolor", None, "efectos", 0.9)
+		elif t == "inmersion" and pos:
+			self.sonar("inmersion", pos, "efectos", 1.0, ref=10.0, maximo=300.0)      # 1.4.11: submarinos
+		elif t == "emersion" and pos:
+			self.sonar("inmersion", pos, "efectos", 0.8, 1.25, ref=10.0, maximo=300.0)
+		elif t in ("sonar", "sonar_enemigo"):
+			self.sonar("sonar", None, "efectos", 0.8 if t == "sonar" else 0.6, 1.0 if t == "sonar" else 0.85)
+		elif t == "carga_lanzada" and pos:
+			self.sonar("caida_agua", pos, "efectos", 0.9, ref=8.0, maximo=300.0)
+		elif t == "explosion_submarina" and pos:
+			self.sonar("explosion_submarina", pos, "efectos", 1.0, ref=40.0, maximo=1500.0)
 		elif t == "rendicion" and pos:
 			self.sonar("rendicion", pos, "efectos", 0.9, ref=5.0, maximo=120.0)   # 1.4.11: tira el arma al suelo
 		elif t == "muerte" and pos:

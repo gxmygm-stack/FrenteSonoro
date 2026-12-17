@@ -21,8 +21,8 @@ Los vehículos llevan «desde» (AAAA-MM-DD): en las batallas con fecha anterior
 
 Como las otras herramientas de datos, toca solo sus propias entradas de data/datos/armas.json, vehiculos.json,
 naciones.json y data/sonidos/catalogo.json (el resto se copia tal cual) y es idempotente. datos_segunda_guerra.py
-reescribe naciones.json: después hay que ejecutar datos_polonia.py, datos_china.py, datos_usmc_vietnam.py, esta y
-datos_apellidos.py.
+reescribe naciones.json: después hay que ejecutar datos_polonia.py, datos_china.py, datos_usmc_vietnam.py, esta,
+datos_1411_submarinos.py y datos_apellidos.py.
 """
 from __future__ import annotations
 

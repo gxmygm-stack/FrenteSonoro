@@ -25,7 +25,7 @@ from typing import TYPE_CHECKING
 
 from ..mundo import geometria as geo
 from ..mundo.mapa import NIVEL_MAR
-from . import blindaje, clima, datos, pistas
+from . import blindaje, clima, datos, pistas, submarinos
 from .entidades import Entrada, Vehiculo, distancia
 
 if TYPE_CHECKING:
@@ -387,6 +387,9 @@ def _paso_agua(sim, v: Vehiculo, e: Entrada, dt: float) -> None:
 	d = v.datos
 	m = sim.mapa
 	vmax = float(d.get("velocidad_max", 10))
+	sub = submarinos.es_submarino(v)
+	if sub:
+		vmax = submarinos.paso_profundidad(sim, v, e, dt, _conductor(sim, v))     # 1.4.11: sube y baja
 	atras = float(d.get("marcha_atras", 3))
 	acel = float(d.get("aceleracion", 2))
 	calado = float(d.get("calado", 1))
@@ -396,7 +399,8 @@ def _paso_agua(sim, v: Vehiculo, e: Entrada, dt: float) -> None:
 	_acelerar(v, objetivo, acel, dt)
 	giro = float(d.get("giro", 20))
 	v.rumbo = geo.norm_rumbo(v.rumbo + _volante(v, e) * giro * min(1.0, abs(v.velocidad) / 3 + 0.15) * (-1 if v.velocidad < 0 else 1) * dt)
-	v.pos[2] = NIVEL_MAR + 0.15 * math.sin(sim.t * 1.3 + v.id)
+	if not sub:
+		v.pos[2] = NIVEL_MAR + 0.15 * math.sin(sim.t * 1.3 + v.id)
 	if abs(v.velocidad) < 0.01:
 		return
 	dx, dy, _ = geo.direccion(v.rumbo)
@@ -410,6 +414,8 @@ def _paso_agua(sim, v: Vehiculo, e: Entrada, dt: float) -> None:
 	if m.plataforma_en(ax, ay, 1.0) is not None:
 		_choque(sim, v, abs(v.velocidad), "muelle")
 		return
+	if sub:
+		calado = max(calado, submarinos.profundidad(v) + submarinos.MARGEN_FONDO)   # sumergido necesita más fondo
 	if prof < calado:
 		if d.get("varar") and v.velocidad > 0 and m.altura(ax, ay) > -1.6:
 			# Solo se vara en una orilla de verdad; en un bajío en mitad del mar, el barco simplemente se para.

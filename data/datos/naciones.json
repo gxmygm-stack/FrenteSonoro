@@ -60,7 +60,7 @@
     "mina_m2_ap"
    ]
   },
-  "vehiculos": {"jeep": "willys_mb", "blindado": "m3_semioruga", "tanque": "m4_sherman", "tanque_pesado": "m26_pershing", "caza": "p51_mustang", "bombardero": "b25_mitchell", "lancha": "lcvp", "destructor": "fletcher", "antiaereo": "bofors_40", "artilleria": "m2a1_105", "ametralladora_fija": "nido_m1919", "helicoptero": null, "helicoptero_ataque": null, "reactor": null, "antiaereo_ligero": "m45_quadmount"},
+  "vehiculos": {"jeep": "willys_mb", "blindado": "m3_semioruga", "tanque": "m4_sherman", "tanque_pesado": "m26_pershing", "caza": "p51_mustang", "bombardero": "b25_mitchell", "lancha": "lcvp", "destructor": "fletcher", "antiaereo": "bofors_40", "artilleria": "m2a1_105", "ametralladora_fija": "nido_m1919", "helicoptero": null, "helicoptero_ataque": null, "reactor": null, "antiaereo_ligero": "m45_quadmount", "submarino": "gato"},
   "nombres_bot": ["Smith", "Johnson", "Williams", "Brown", "Jones", "Miller", "Davis", "Wilson", "Anderson", "Taylor", "Thomas", "Moore", "Martin", "Jackson", "Thompson", "White", "Harris", "Clark", "Lewis", "Robinson", "Walker", "Young", "Allen", "King", "Wright", "Scott", "Hill", "Green", "Adams", "Baker", "Nelson", "Carter", "Mitchell", "Roberts", "Turner", "Campbell", "Parker", "Murphy", "Sullivan", "Kowalski", "Russo", "Schultz", "Gonzalez", "O'Brien"]
  },
  "usmc": {
@@ -200,21 +200,7 @@
     "mina_ap"
    ]
   },
-  "vehiculos": {
-   "blindado": "universal_carrier",
-   "tanque": "cromwell",
-   "tanque_pesado": "churchill",
-   "caza": "spitfire",
-   "bombardero": "mosquito",
-   "lancha": "lca",
-   "destructor": "destructor_tribal",
-   "antiaereo": "bofors_40_uk",
-   "artilleria": "qf_25_libras",
-   "ametralladora_fija": "nido_vickers",
-   "helicoptero": null,
-   "helicoptero_ataque": null,
-   "reactor": null
-  },
+  "vehiculos": {"blindado": "universal_carrier", "tanque": "cromwell", "tanque_pesado": "churchill", "caza": "spitfire", "bombardero": "mosquito", "lancha": "lca", "destructor": "destructor_tribal", "antiaereo": "bofors_40_uk", "artilleria": "qf_25_libras", "ametralladora_fija": "nido_vickers", "helicoptero": null, "helicoptero_ataque": null, "reactor": null, "submarino": "hms_upholder"},
   "nombres_bot": ["Smith", "Jones", "Williams", "Taylor", "Brown", "Davies", "Evans", "Wilson", "Thomas", "Johnson", "Roberts", "Robinson", "Thompson", "Wright", "Walker", "White", "Edwards", "Hughes", "Green", "Hall", "Wood", "Harris", "Lewis", "Jackson", "Clarke", "Turner", "Hill", "Cooper", "Morris", "Ward", "Moore", "King", "Watson", "Baker", "Harrison", "Morgan", "MacDonald", "Campbell", "Stewart", "Murray", "Kelly", "Price"]
  },
  "urss": {
@@ -352,7 +338,7 @@
     "mina_s_35"
    ]
   },
-  "vehiculos": {"jeep": "kubelwagen", "blindado": "sdkfz_251", "tanque": "panzer_iv", "tanque_pesado": "tiger_i", "caza": "bf109", "bombardero": "ju87_stuka", "lancha": "lancha_alemana", "destructor": "destructor_aleman", "antiaereo": "flak_38", "artilleria": "lefh_18", "ametralladora_fija": "nido_mg42", "helicoptero": null, "helicoptero_ataque": null, "reactor": null, "moto": "bmw_r75", "antiaereo_ligero": "flak_mg42"},
+  "vehiculos": {"jeep": "kubelwagen", "blindado": "sdkfz_251", "tanque": "panzer_iv", "tanque_pesado": "tiger_i", "caza": "bf109", "bombardero": "ju87_stuka", "lancha": "lancha_alemana", "destructor": "destructor_aleman", "antiaereo": "flak_38", "artilleria": "lefh_18", "ametralladora_fija": "nido_mg42", "helicoptero": null, "helicoptero_ataque": null, "reactor": null, "moto": "bmw_r75", "antiaereo_ligero": "flak_mg42", "submarino": "u_boot_vii"},
   "nombres_bot": ["Müller", "Schmidt", "Schneider", "Fischer", "Weber", "Meyer", "Wagner", "Becker", "Schulz", "Hoffmann", "Schäfer", "Koch", "Bauer", "Richter", "Klein", "Wolf", "Schröder", "Neumann", "Schwarz", "Zimmermann", "Braun", "Krüger", "Hartmann", "Lange", "Schmitt", "Werner", "Krause", "Meier", "Lehmann", "Schmid", "Schulze", "Maier", "Köhler", "Herrmann", "König", "Walter", "Mayer", "Huber", "Kaiser", "Fuchs", "Peters", "Lang"]
  },
  "japon": {
@@ -412,22 +398,7 @@
     "mina_ap"
    ]
   },
-  "vehiculos": {
-   "jeep": "kurogane",
-   "blindado": "type1_hoha",
-   "tanque": "type97_chiha",
-   "tanque_pesado": "type97_shinhoto",
-   "caza": "a6m_zero",
-   "bombardero": "d3a_val",
-   "lancha": "daihatsu",
-   "destructor": "kagero",
-   "antiaereo": "type96_25",
-   "artilleria": "type91_105",
-   "ametralladora_fija": "nido_type92",
-   "helicoptero": null,
-   "helicoptero_ataque": null,
-   "reactor": null
-  },
+  "vehiculos": {"jeep": "kurogane", "blindado": "type1_hoha", "tanque": "type97_chiha", "tanque_pesado": "type97_shinhoto", "caza": "a6m_zero", "bombardero": "d3a_val", "lancha": "daihatsu", "destructor": "kagero", "antiaereo": "type96_25", "artilleria": "type91_105", "ametralladora_fija": "nido_type92", "helicoptero": null, "helicoptero_ataque": null, "reactor": null, "submarino": "i_19"},
   "nombres_bot": ["Sato", "Suzuki", "Takahashi", "Tanaka", "Watanabe", "Ito", "Yamamoto", "Nakamura", "Kobayashi", "Kato", "Yoshida", "Yamada", "Sasaki", "Yamaguchi", "Matsumoto", "Inoue", "Kimura", "Hayashi", "Shimizu", "Yamazaki", "Mori", "Abe", "Ikeda", "Hashimoto", "Yamashita", "Ishikawa", "Nakajima", "Maeda", "Fujita", "Ogawa", "Goto", "Okada", "Hasegawa", "Murakami", "Kondo", "Ishii", "Saito", "Sakamoto", "Endo", "Aoki"]
  },
  "italia": {
@@ -1114,23 +1085,7 @@
     "mina_ap"
    ]
   },
-  "vehiculos": {
-   "jeep": "willys_mb",
-   "blindado": "universal_carrier",
-   "tanque": "sherman_v_pl",
-   "tanque_pesado": "sherman_firefly",
-   "lanzacohetes_movil": null,
-   "caza": "hurricane_303",
-   "bombardero": null,
-   "lancha": "lca",
-   "destructor": "orp_blyskawica",
-   "antiaereo": "bofors_40_uk",
-   "artilleria": "qf_25_libras",
-   "ametralladora_fija": "nido_vickers",
-   "helicoptero": null,
-   "helicoptero_ataque": null,
-   "reactor": null
-  },
+  "vehiculos": {"jeep": "willys_mb", "blindado": "universal_carrier", "tanque": "sherman_v_pl", "tanque_pesado": "sherman_firefly", "lanzacohetes_movil": null, "caza": "hurricane_303", "bombardero": null, "lancha": "lca", "destructor": "orp_blyskawica", "antiaereo": "bofors_40_uk", "artilleria": "qf_25_libras", "ametralladora_fija": "nido_vickers", "helicoptero": null, "helicoptero_ataque": null, "reactor": null, "submarino": "orp_sokol"},
   "rangos_bot": [
    "Strzelec",
    "Szeregowiec",
@@ -1845,23 +1800,7 @@
     "hotchkiss_wz25"
    ]
   },
-  "vehiculos": {
-   "jeep": null,
-   "blindado": null,
-   "tanque": "renault_r35",
-   "tanque_pesado": null,
-   "caza": null,
-   "bombardero": null,
-   "lancha": "lca",
-   "destructor": "orp_grom",
-   "antiaereo": null,
-   "artilleria": "armata_75_wz97",
-   "ametralladora_fija": "nido_hotchkiss",
-   "helicoptero": null,
-   "helicoptero_ataque": null,
-   "reactor": null,
-   "lanzacohetes_movil": null
-  },
+  "vehiculos": {"jeep": null, "blindado": null, "tanque": "renault_r35", "tanque_pesado": null, "caza": null, "bombardero": null, "lancha": "lca", "destructor": "orp_grom", "antiaereo": null, "artilleria": "armata_75_wz97", "ametralladora_fija": "nido_hotchkiss", "helicoptero": null, "helicoptero_ataque": null, "reactor": null, "lanzacohetes_movil": null, "submarino": "orp_orzel"},
   "_info": "1.4.11: herramientas/datos_1411_vehiculos.py (GitHub, issue 4)."
  }
 }

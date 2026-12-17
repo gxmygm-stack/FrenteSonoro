@@ -72,9 +72,10 @@ FILTRO_ABRIR = (f"Datos de Frente Sonoro (*{EXT};*{LEGIBLE})|{COMODIN_DATOS}|Dat
 FILTRO_GUARDAR = f"JSON legible (*{LEGIBLE})|*{LEGIBLE}|Datos de Frente Sonoro protegidos (*{EXT})|*{EXT}"
 
 # Enumeraciones conocidas (las del juego se cargan perezosamente para no importar numpy al arrancar).
-MODOS_ARMA = ("bala", "proyectil", "lanzar", "colocar", "herramienta", "observar", "cuerpo", "carga", "llama", "mortero")
+MODOS_ARMA = ("bala", "proyectil", "lanzar", "colocar", "herramienta", "observar", "cuerpo", "carga", "llama", "mortero", "torpedo",
+			  "carga_profundidad")             # 1.4.11: los del submarino y del destructor
 CATEGORIAS_VEHICULO = ("tierra", "aire", "agua", "fijo")
-LOCOMOCIONES = ("rueda", "oruga", "aire", "helicoptero", "agua", "agua_profunda", "fijo")
+LOCOMOCIONES = ("rueda", "oruga", "aire", "helicoptero", "agua", "agua_profunda", "submarino", "fijo")
 EQUIPOS = ("A", "B")
 DUEÑOS = ("neutral", "A", "B")
 DIFICULTADES = ("facil", "normal", "dificil")

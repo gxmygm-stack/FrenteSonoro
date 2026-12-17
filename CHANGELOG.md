@@ -70,6 +70,14 @@ Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue
 - El mapa de la batalla de Inglaterra mide ahora 2,6 kilómetros en vez de 1,8: con un caza se salía del campo de batalla cada dos por tres.
 - Más combate entre vehículos: los cazas de los bots van primero a por los aviones enemigos, y los carros, a por los carros enemigos.
 
+### Submarinos (foro, tyrion-lannister)
+
+- Submarinos en los mapas de mar, para los ejércitos que los tenían y desde su fecha: el U-Boot tipo VIIC alemán, el clase Gato estadounidense, el I-19 japonés, el HMS Upholder británico, el ORP Orzeł polaco en 1940 y el ORP Sokół desde 1941 (herramientas/datos_1411_submarinos.py, papel opcional «submarino»). Las batallas de río (Stalingrado, Changsha y Changde) no los llevan («submarinos»: false en el mapa).
+- Flecha abajo se sumerge y flecha arriba sube, hasta 60 metros o dos sobre el fondo; se dicen la inmersión, cada diez metros, la cota periscópica y la superficie, e I dice la profundidad y el fondo. Sumergido va a la mitad de velocidad y, por debajo de 3 metros, el enemigo no lo ve y solo le alcanzan torpedos y cargas de profundidad. El comandante lanza torpedos a cota periscópica (12 metros o menos): corren recto a ras de agua unos 450 metros. El cañón de cubierta solo dispara en superficie. Los bots no los usan (juego/simulacion/submarinos.py).
+- Los destructores llevan cargas de profundidad en el asiento del capitán y sonar: con alguien a bordo localiza los submarinos a menos de 600 metros, se dice dónde y a qué profundidad, y el submarino oye «¡Sonar enemigo!». Un bot capitán las lanza solo.
+- Sonidos nuevos, con su grabación CC0 en el pack real y su versión sintética: torpedo (aire comprimido, reg7783, Freesound 131302), sonar (SamsterBirdies, 539957: no hay grabaciones libres de un sonar de guerra, es una recreación del tono), inmersión (burbujas, ristooooo1, 539823) y explosión submarina (cubix, 124544).
+- pruebas/test_1411_submarinos.py.
+
 ### Prisioneros de guerra (foro, tyrion-lannister)
 
 - Un bot con la moral por los suelos, herido o solo, y con un enemigo cerca que lo ve, puede rendirse: tira el fusil (sonido nuevo «rendicion»: en el pack real, un fusil que cae al suelo, serøutōnin--deprivəd, Freesound 675009, CC0; y su versión sintética), ya no se mueve ni dispara, nadie le dispara y la ayuda de puntería no lo elige. Con usar (E) a su lado se le hace prisionero: cuenta como una baja de su bando, da puntos y se dice «Prisionero» y su nombre. La baliza y el radar lo encuentran, los bots de tu equipo que llegan a su lado también lo capturan y, si nadie lo hace en tres minutos, vuelve a luchar. Los ejércitos con carga banzai no se rinden. Opción «Prisioneros de guerra» (activada de fábrica) y regla de servidor «prisioneros» (Simulacion.rendirse y capturar, bots._rendirse).

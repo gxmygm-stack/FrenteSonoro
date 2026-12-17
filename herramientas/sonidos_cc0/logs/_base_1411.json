@@ -76,5 +76,57 @@
   "peak": -1.6067302227020264,
   "srcch": 1,
   "trimmed": true
+ },
+ {
+  "name": "torpedo",
+  "sid": "131302",
+  "start": 0.3,
+  "dur": 1.1,
+  "ch": 1,
+  "loop": false,
+  "lufs_in": -15.180072161505358,
+  "gain": -2.8199278384946425,
+  "peak": -3.8841214179992676,
+  "srcch": 2,
+  "trimmed": true
+ },
+ {
+  "name": "sonar",
+  "sid": "539957",
+  "start": 0.1,
+  "dur": 1.4,
+  "ch": 1,
+  "loop": false,
+  "lufs_in": -23.425494295127603,
+  "gain": 1.425494295127603,
+  "peak": -10.234332084655762,
+  "srcch": 1,
+  "trimmed": true
+ },
+ {
+  "name": "inmersion",
+  "sid": "539823",
+  "start": 1.0,
+  "dur": 2.2,
+  "ch": 1,
+  "loop": false,
+  "lufs_in": -30.195762428150342,
+  "gain": 8.643846186285817,
+  "peak": -1.5,
+  "srcch": 1,
+  "trimmed": true
+ },
+ {
+  "name": "explosion_submarina",
+  "sid": "124544",
+  "start": 0.0,
+  "dur": 3.171609977324263,
+  "ch": 1,
+  "loop": false,
+  "lufs_in": -19.749033999911532,
+  "gain": 0.48978909704011836,
+  "peak": -1.5,
+  "srcch": 2,
+  "trimmed": true
  }
 ]

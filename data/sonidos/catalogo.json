@@ -7612,6 +7612,167 @@
    },
    "variantes": 1,
    "respaldo": "cambio_arma"
+  },
+  {
+   "clave": "torpedo",
+   "categoria": "efectos",
+   "grupo": "Armas",
+   "bucle": false,
+   "descripcion": "Se lanza un torpedo (1.4.11): el golpe de aire comprimido del tubo y la hélice que se aleja bajo el agua.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "golpe",
+       "params": {
+        "material": "acero",
+        "forma": "hueco",
+        "tamano": 2.0,
+        "impactor": "aire",
+        "fuerza": 0.9
+       },
+       "g": 0.9
+      },
+      {
+       "t": 0.05,
+       "familia": "whoosh",
+       "params": {
+        "objeto": "palo",
+        "velocidad": 30
+       },
+       "g": 0.6
+      },
+      {
+       "t": 0.4,
+       "familia": "liquido",
+       "params": {
+        "tipo": "burbujas",
+        "caudal": 3.0
+       },
+       "dur": 1.6,
+       "g": 0.4
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 2.2,
+    "lufs": -18.0
+   },
+   "variantes": 1,
+   "respaldo": "disparo_lanzacohetes"
+  },
+  {
+   "clave": "sonar",
+   "categoria": "efectos",
+   "grupo": "Vehículos",
+   "bucle": false,
+   "descripcion": "El impulso del sonar (1.4.11): un tono agudo y limpio que resuena bajo el agua.",
+   "receta": {
+    "familia": "tono",
+    "params": {
+     "f": 1500.0,
+     "patron": "0.25,1.0",
+     "forma": "seno"
+    }
+   },
+   "params": {
+    "duracion": 1.4,
+    "lufs": -22.0
+   },
+   "variantes": 1,
+   "respaldo": "radar_aliado"
+  },
+  {
+   "clave": "inmersion",
+   "categoria": "efectos",
+   "grupo": "Vehículos",
+   "bucle": false,
+   "descripcion": "El submarino se sumerge (1.4.11): el aire que escapa de los tanques de lastre y el agua que entra.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "viento",
+       "params": {
+        "velocidad": 30.0,
+        "rafagas": 0.1,
+        "silbido": 0.6
+       },
+       "dur": 1.5,
+       "g": 0.8
+      },
+      {
+       "t": 0.3,
+       "familia": "liquido",
+       "params": {
+        "tipo": "burbujas",
+        "caudal": 4.5
+       },
+       "dur": 1.6,
+       "g": 0.7
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 2.0,
+    "lufs": -19.0
+   },
+   "variantes": 1,
+   "respaldo": "caida_agua"
+  },
+  {
+   "clave": "explosion_submarina",
+   "categoria": "efectos",
+   "grupo": "Explosiones",
+   "bucle": false,
+   "descripcion": "Una carga de profundidad estalla bajo el agua (1.4.11): un golpe sordo y grave y la columna de agua que cae.",
+   "receta": {
+    "familia": "secuencia",
+    "params": {
+     "eventos": [
+      {
+       "t": 0,
+       "familia": "explosion_tnt",
+       "params": {
+        "kg_tnt": 100.0,
+        "distancia": 120.0,
+        "escombros": 0.0,
+        "entorno": "campo",
+        "mezcla_entorno": 0.2
+       },
+       "g": 0.9
+      },
+      {
+       "t": 0.5,
+       "familia": "liquido",
+       "params": {
+        "tipo": "salpicadura",
+        "caudal": 5.0
+       },
+       "dur": 1.8,
+       "g": 0.7
+      }
+     ],
+     "sala": "ninguno",
+     "mezcla_sala": 0.2
+    }
+   },
+   "params": {
+    "duracion": 2.5,
+    "lufs": -14.0
+   },
+   "variantes": 1,
+   "respaldo": "explosion_agua"
   }
  ]
 }

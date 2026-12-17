@@ -32,6 +32,13 @@ PRIVADOS = {"daño", "acierto", "bala_pasa", "granada_cerca", "sin_municion", "a
 DE_EQUIPO = {"radio", "marcado", "chat_equipo"}
 
 
+def _sub_oculto(sim, v, yo) -> bool:
+	"""1.4.11: un submarino enemigo sumergido no se ve, salvo que el sonar de tu equipo lo tenga localizado."""
+	from ..simulacion import submarinos
+	return (v.id != yo.vehiculo and v.equipo != yo.equipo and submarinos.sumergido(v)
+			and not submarinos.detectado_por_sonar(sim, yo.equipo, v))
+
+
 def visible(sim, yo: Soldado, o: Soldado) -> bool:
 	if o.equipo == yo.equipo or o.id == yo.id:
 		return True
@@ -42,6 +49,8 @@ def visible(sim, yo: Soldado, o: Soldado) -> bool:
 	d = distancia(o.pos, yo.pos)
 	if o.vehiculo is not None:
 		v = sim.vehiculos.get(o.vehiculo)
+		if v is not None and _sub_oculto(sim, v, yo):
+			return False
 		return v is not None and d < (2500.0 if v.categoria == "aire" else 700.0)
 	return d < OIDO_PASOS and (o.moviendose or o.revelado_hasta > sim.t)
 
@@ -68,7 +77,8 @@ def construir(sim, jugador_id: int) -> dict:
 			if o.equipo == yo.equipo:
 				od["vida"] = round(o.vida)
 			soldados.append(od)
-	vehiculos = [v.a_dict() for v in sim.vehiculos.values() if distancia(v.pos, yo.pos) < 2500 or v.id == yo.vehiculo]
+	vehiculos = [v.a_dict() for v in sim.vehiculos.values() if (distancia(v.pos, yo.pos) < 2500 or v.id == yo.vehiculo)
+				 and not _sub_oculto(sim, v, yo)]
 	banderas = [{"nombre": b["nombre"], "pos": b["pos"], "dueño": b["dueño"], "progreso": round(b["progreso"], 3), "disputa": b.get("disputa", False),
 				 "radio": b.get("radio", 14), "presentes": b.get("presentes", {})} for b in sim.banderas]
 	if getattr(sim.modo, "id", "") == "mision" and not getattr(sim.modo, "usa_banderas", True):

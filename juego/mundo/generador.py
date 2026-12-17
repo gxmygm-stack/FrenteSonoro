@@ -668,6 +668,8 @@ class _Generador:
 				for k in range(3):
 					poner("lancha", eq, bx - 14 + k * 14, by + 100 + 16, 0.0, 0.0)
 				poner("destructor", eq, bx + 70, by + 30, 0.0, 0.0)
+				if self.f.get("submarinos", True):
+					poner("submarino", eq, bx + 110, by + 30, 0.0, 0.0)   # 1.4.11: solo los ejércitos que lo tienen
 				continue
 			if blindados:
 				poner("jeep", eq, bx - 15, by + sgn * 22, rumbo)
@@ -709,6 +711,10 @@ class _Generador:
 					agua2 = self._agua_cerca(mapa, ax + 40, ay, profundo=5)
 					if agua2 and self.bioma != "costa":
 						poner("destructor", eq, agua2[0], agua2[1], rumbo, 0.0)
+						# 1.4.11: el submarino, más adentro, en agua de al menos 14 metros (solo los ejércitos que lo tienen).
+						agua3 = self._agua_cerca(mapa, agua2[0] + 45, agua2[1], profundo=14)
+						if agua3 and self.f.get("submarinos", True):      # «submarinos»: false en las batallas de río
+							poner("submarino", eq, agua3[0], agua3[1], rumbo, 0.0)
 		# En las banderas: un jeep o un nido de ametralladora para quien la tenga.
 		for i, b in enumerate(self.flags):
 			x, y = b["pos"]

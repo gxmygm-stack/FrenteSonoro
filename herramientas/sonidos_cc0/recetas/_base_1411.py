@@ -34,3 +34,15 @@ NOTE["caja_herramientas"] = "Una caja de herramientas que se abre: los cierres, 
 a("rendicion", 675009, 0.03, 0.80)
 NOTE["rendicion"] = ("Un fusil (una réplica de AK de airsoft, de metal y polímero) que cae al suelo: el golpe y el rebote, como el "
                      "fusil que tira el soldado que se rinde.")
+
+# Submarinos (foro, tyrion-lannister).
+a("torpedo", 131302, 0.30, 1.10)
+NOTE["torpedo"] = ("No hay grabaciones CC0 del lanzamiento de un torpedo. Es el escape de aire comprimido de una línea neumática: "
+                   "el golpe de aire con el que el tubo lanza el torpedo.")
+a("sonar", 539957, 0.10, 1.40)
+NOTE["sonar"] = ("No hay grabaciones libres del sonar de un barco de guerra. El impulso del sonar es un tono electrónico; esta es una "
+                 "recreación de su sonido con una onda senoidal y reverberación.")
+a("inmersion", 539823, 1.00, 2.20)
+NOTE["inmersion"] = "Burbujas de agua: el aire que escapa de los tanques de lastre cuando el submarino se sumerge."
+a("explosion_submarina", 124544, 0.0, 3.20)
+NOTE["explosion_submarina"] = "Una explosión bajo el agua, sorda y con eco: la carga de profundidad que estalla."

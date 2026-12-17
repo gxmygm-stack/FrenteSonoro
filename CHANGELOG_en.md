@@ -70,6 +70,14 @@ All important changes to Sound Front are recorded here. The format follows the i
 - The Battle of Britain map is now 2.6 kilometres instead of 1.8: with a fighter you kept leaving the battlefield.
 - More combat between vehicles: bot fighters go for enemy aircraft first, and tanks for enemy tanks.
 
+### Submarines (forum, tyrion-lannister)
+
+- Submarines on sea maps, for the armies that had them and from their date: the German Type VIIC U-boat, the American Gato class, the Japanese I-19, the British HMS Upholder, the Polish ORP Orzeł in 1940 and the ORP Sokół from 1941 (herramientas/datos_1411_submarinos.py, optional role "submarino"). River battles (Stalingrad, Changsha and Changde) do not have them ("submarinos": false on the map).
+- Down arrow dives and up arrow rises, down to 60 metres or two above the seabed; the dive, every ten metres, periscope depth and surfacing are announced, and I tells you the depth and the seabed. Submerged it goes at half speed and, deeper than 3 metres, the enemy cannot see it and only torpedoes and depth charges can reach it. The commander fires torpedoes at periscope depth (12 metres or less): they run straight just below the surface for about 450 metres. The deck gun only fires on the surface. Bots do not use them (juego/simulacion/submarinos.py).
+- Destroyers carry depth charges in the captain's seat and sonar: with someone aboard it locates submarines within 600 metres, says where and how deep, and the submarine hears "Enemy sonar!". A bot captain drops them on its own.
+- New sounds, with their CC0 recording in the real pack and their synthetic version: torpedo (compressed air, reg7783, Freesound 131302), sonar (SamsterBirdies, 539957: there are no free recordings of a naval sonar, it is a recreation of the tone), dive (bubbles, ristooooo1, 539823) and underwater explosion (cubix, 124544).
+- pruebas/test_1411_submarinos.py.
+
 ### Prisoners of war (forum, tyrion-lannister)
 
 - A bot whose morale is shattered, wounded or alone, with an enemy nearby who can see them, may surrender: they drop their rifle (new sound "rendicion": in the real pack, a rifle falling to the ground, serøutōnin--deprivəd, Freesound 675009, CC0; and its synthetic version), no longer move or shoot, nobody fires at them and the aim assist does not pick them. Using (E) next to them takes them prisoner: it counts as a loss for their side, gives points and you hear "Prisoner" and their name. The beacon and the radar find them, bots on your team who reach them also capture them and, if nobody does within three minutes, they fight again. Armies with banzai charges never surrender. Option "Prisoners of war" (on by default) and server rule "prisioneros" (Simulacion.rendirse and capturar, bots._rendirse).

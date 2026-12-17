@@ -283,7 +283,7 @@ class Vehiculo:
 				"acel": round(self.acelerador, 2), "vida": round(self.vida, 1), "destruido": self.destruido, "en_suelo": self.en_suelo, "varado": self.varado,
 				"asientos": [[a.ocupante, round(a.rumbo, 1), round(a.cabeceo, 1), a.arma_actual, [[r.arma, r.cargador, r.reserva] for r in a.ranuras],
 							  a.recargando_hasta] for a in self.asientos],
-				"llamas": self.en_llamas}
+				"llamas": self.en_llamas} | ({"prof": round(self.__dict__.get("prof", 0.0), 1)} if self.__dict__.get("prof") else {})
 
 
 @dataclass
