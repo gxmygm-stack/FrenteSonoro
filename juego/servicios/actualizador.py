@@ -56,6 +56,7 @@ import urllib.parse
 import urllib.request
 import zipfile
 from collections.abc import Callable
+import dataclasses
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
 from pathlib import Path
@@ -252,6 +253,17 @@ class InfoActualizacion:
 	tamano: int
 	fecha: str = ""
 	novedades: str = ""
+	# 1.4.11 (GitHub, issue 17, ebram212131): si el manifiesto trae un parche desde la versión instalada, los campos de
+	# arriba son los del parche y aquí queda el paquete completo, por si el parche falla.
+	parche_desde: str = ""
+	completo: tuple = ()
+
+	def sin_parche(self) -> "InfoActualizacion":
+		"""La misma versión, pero con el paquete completo."""
+		if not self.completo:
+			return self
+		archivo, url_zip, sha256, tamano = self.completo
+		return dataclasses.replace(self, archivo=archivo, url_zip=url_zip, sha256=sha256, tamano=tamano, parche_desde="", completo=())
 
 
 def puede_instalar(config: Configuracion) -> bool:
@@ -527,7 +539,7 @@ def _info_desde_manifiesto(config: Configuracion, manifiesto: dict, url_manifies
 		raise ErrorFirma(_("El tamaño del paquete publicado no es válido."))
 	url_zip = manifiesto.get("url") or urllib.parse.urljoin(url_manifiesto, archivo)
 	_comprobar_url(str(url_zip))
-	return InfoActualizacion(
+	info = InfoActualizacion(
 		version=str(version),
 		archivo=archivo,
 		url_zip=str(url_zip),
@@ -536,6 +548,36 @@ def _info_desde_manifiesto(config: Configuracion, manifiesto: dict, url_manifies
 		fecha=str(manifiesto.get("date") or ""),
 		novedades=str(manifiesto.get("novedades") or "").strip(),
 	)
+	parche = _parche_para(config, manifiesto, url_manifiesto)
+	if parche is None:
+		return info
+	return dataclasses.replace(info, archivo=parche[0], url_zip=parche[1], sha256=parche[2], tamano=parche[3],
+							   parche_desde=config.version_actual, completo=(archivo, str(url_zip), sha, tamano))
+
+
+def _parche_para(config: Configuracion, manifiesto: dict, url_manifiesto: str) -> tuple | None:
+	"""1.4.11: el parche que va de la versión instalada a la publicada, si el manifiesto (firmado entero) lo trae:
+	«parches»: [{"desde": "1.4.10", "file": "FrenteSonoro-1.4.10-a-1.4.11.zip", "sha256": ..., "size": ...}]. Solo
+	trae los archivos que cambian (y el ejecutable); la instalación copia encima sin borrar, como siempre, y lo que la
+	versión retira lo borra el juego al arrancar (nucleo/retirados.py). Uno mal formado se ignora: se baja el completo."""
+	for p in manifiesto.get("parches") or []:
+		if not isinstance(p, dict) or str(p.get("desde")) != config.version_actual:
+			continue
+		archivo, sha, tamano = p.get("file"), str(p.get("sha256") or "").strip().lower(), p.get("size")
+		if not isinstance(archivo, str) or not re.fullmatch(r"[\w.\-]+\.zip", archivo) or ".." in archivo:
+			log.warning("Parche con un nombre no válido: se usa el paquete completo")
+			return None
+		if not re.fullmatch(r"[0-9a-f]{64}", sha) or not isinstance(tamano, int) or isinstance(tamano, bool) or not 0 < tamano <= MAX_DESCARGA:
+			log.warning("Parche con huella o tamaño no válidos: se usa el paquete completo")
+			return None
+		url = p.get("url") or urllib.parse.urljoin(url_manifiesto, archivo)
+		try:
+			_comprobar_url(str(url))
+		except ErrorActualizacion:
+			log.warning("Parche con una dirección no válida: se usa el paquete completo")
+			return None
+		return archivo, str(url), sha, tamano
+	return None
 
 
 def comprobar(
@@ -1232,11 +1274,23 @@ def descargar_y_preparar(
 	libre = shutil.disk_usage(config.carpeta_trabajo).free
 	if libre < info.tamano * 4:
 		raise ErrorActualizacion(_("No hay espacio libre suficiente en el disco para actualizar."))
-	ruta_zip = descargar(config, info, progreso, cancelado)
-	_avisar(progreso, "verificacion", 0, 1)
-	verificar_paquete(ruta_zip, info)
-	_avisar(progreso, "verificacion", 1, 1)
-	extraer_seguro(ruta_zip, config.carpeta_trabajo / "nueva", config, progreso)
+	try:
+		ruta_zip = descargar(config, info, progreso, cancelado)
+		_avisar(progreso, "verificacion", 0, 1)
+		verificar_paquete(ruta_zip, info)
+		_avisar(progreso, "verificacion", 1, 1)
+		extraer_seguro(ruta_zip, config.carpeta_trabajo / "nueva", config, progreso)
+	except (ErrorRed, ErrorVerificacion, ErrorPaquete):
+		if not info.parche_desde:
+			raise
+		# 1.4.11: el parche no ha servido (no está, llega mal o no se puede extraer): se baja la versión completa.
+		log.warning("El parche desde %s ha fallado; se descarga la versión completa", info.parche_desde, exc_info=True)
+		info = info.sin_parche()
+		ruta_zip = descargar(config, info, progreso, cancelado)
+		_avisar(progreso, "verificacion", 0, 1)
+		verificar_paquete(ruta_zip, info)
+		_avisar(progreso, "verificacion", 1, 1)
+		extraer_seguro(ruta_zip, config.carpeta_trabajo / "nueva", config, progreso)
 	# El ZIP se queda en data/temp/actualizacion/descarga hasta que la versión nueva arranque bien (el script lo borra
 	# entonces): si la instalación no se aplica, el siguiente intento no vuelve a bajarlo.
 	_avisar(progreso, "preparacion", 0, 1)

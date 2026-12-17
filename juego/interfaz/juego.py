@@ -2597,7 +2597,10 @@ class PantallaJuego(Pantalla):
 		# lo allanado mide unos 44 de ancho). Antes la recogida empezaba 250 metros antes y con hasta 35 de desvío, y el
 		# avión tocaba en el campo o en el borde y se estrellaba. Si en los últimos metros no va bien, motor y arriba.
 		alineado = abs(c) < 12 and resto < s < toma + 45 and abs(geo.dif_angulo(v["rumbo"], r)) < 15
-		if en_final and agl < 6 and not alineado and s < toma + 20 and self.t >= getattr(self, "_frustrada", -1.0):
+		# 1.4.11: muy desviado de lado y ya bajo, también se aborta antes (un F-4 en Khe Sanh llegaba a 3 metros del suelo con
+		# 28 de desvío y aún a 45 del umbral, y se estrellaba fuera de la pista).
+		muy_desviado = en_final and abs(c) > 18 and agl < 25 and s < toma + 150
+		if en_final and (muy_desviado or (agl < 6 and not alineado and s < toma + 20)) and self.t >= getattr(self, "_frustrada", -1.0):
 			self._frustrada = self.t + 12.0
 			self.app.voz.decir(tr("Aproximación frustrada: motor y arriba, lo intento otra vez."), True, 3)
 		if self.t < getattr(self, "_frustrada", -1.0):

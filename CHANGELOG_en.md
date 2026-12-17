@@ -42,12 +42,14 @@ All important changes to Sound Front are recorded here. The format follows the i
 - It lands in the runway's direction whenever the approach fits inside the map (it brings the entry point in to 400 metres): before, at the slightest problem, it landed the other way and rolled into the planes parked at the threshold.
 - Maps now have, at both ends of every runway, a 300-metre approach corridor with no trees and no hills sticking out above a gentle slope (Héctor: "move them"). Runways against the edge of the map can only be approached from the inside, and there were banks there, like the 13 metres at the North Vietnam runway at Khe Sanh, and groves of trees.
 - The aircraft carrier has arresting wires: a plane touching down on the deck stops in a few metres, also when you land yourself, instead of rolling into the parked planes and the guns.
+- If it is far off to one side on final (more than 18 metres) and already low, it aborts earlier and tries again: an F-4 on the North Vietnamese runway at Khe Sanh touched down off the runway and crashed. Overall, in the bench's 80 approaches it lands 72 times and crashes none (before, 69 and 2); the training ground and the carrier land in every case.
 - The assistant can still take more than 10 minutes on some long approaches.
 
 ### Updates (GitHub, issue 17 by ebram212131: "it downloads about 600 MB every time I open the game")
 
 - If the new version doesn't get installed, the package already downloaded and checked is kept and the next attempt uses it instead of downloading the 640 megabytes again. It is deleted when the new version starts correctly, or when going back to the previous one.
 - Before downloading, the game checks that it can write to its folder. If it can't (Program Files, a folder protected by the antivirus, or OneDrive), it says so and explains what to do, instead of downloading a package it could not install.
+- Version-to-version patches (ebram212131 asked for this too): the signed manifest can carry, for each of the three previous versions, a patch with only the files that change (and the executable). The game downloads the one for its version and installs it just like the full one; if it fails (missing, damaged or cannot be extracted), it downloads the full version. herramientas/crear_parche.py creates them after compiling and signs them with the manifest; publicar.py uploads them and checks their hashes. pruebas/test_1411_parches.py.
 
 ### Forum (messages 97 to 124)
 

@@ -42,12 +42,14 @@ Todos los cambios importantes de Frente Sonoro se anotan aquí. El formato sigue
 - Aterriza en el sentido de la pista siempre que la aproximación quepa en el mapa (acerca el punto de entrada hasta 400 metros): antes, a la mínima, aterrizaba al revés y rodaba contra los aviones aparcados en la cabecera.
 - Los mapas tienen ahora, en los dos extremos de cada pista, un pasillo de aproximación de 300 metros sin árboles y sin cerros que sobresalgan de una pendiente suave (Héctor: «muévelas»). Las pistas pegadas al borde del mapa solo se pueden tomar por el lado de dentro, y ahí había taludes, como los 13 metros de la pista norvietnamita de Khe Sanh, y arboledas.
 - El portaaviones tiene cables de frenado: el avión que toma tierra en la cubierta se para en pocos metros, también si aterrizas tú, en vez de rodar hasta los aviones aparcados y los cañones.
+- Si en la final va muy desviado de lado (más de 18 metros) y ya bajo, aborta antes y lo vuelve a intentar: un F-4 en la pista norvietnamita de Khe Sanh tocaba fuera y se estrellaba. Con todo, en las 80 aproximaciones del banco aterriza 72 veces y no se estrella ninguna (antes 69 y 2); el campo de instrucción y el portaaviones aterrizan en todos los casos.
 - El asistente todavía puede tardar más de 10 minutos en algunas aproximaciones largas.
 
 ### Actualizaciones (GitHub, issue 17 de ebram212131: «descarga unos 600 MB cada vez que abro el juego»)
 
 - Si la versión nueva no llega a instalarse, el paquete ya descargado y comprobado se guarda y el siguiente intento lo aprovecha en vez de volver a bajar los 640 megas. Se borra cuando la versión nueva arranca bien, o al volver a la anterior.
 - Antes de descargar, el juego comprueba que puede escribir en su carpeta. Si no puede (Archivos de programa, una carpeta protegida por el antivirus u OneDrive), lo dice y explica qué hacer, en vez de descargar un paquete que no podría instalar.
+- Parches de versión a versión (también lo pidió ebram212131): el manifiesto firmado puede traer, para cada una de las tres versiones anteriores, un parche con solo los archivos que cambian (y el ejecutable). El juego baja el de su versión y lo instala igual que el completo; si falla (no está, llega mal o no se puede extraer), baja la versión completa. herramientas/crear_parche.py los crea después de compilar y los firma con el manifiesto; publicar.py los sube y comprueba sus huellas. pruebas/test_1411_parches.py.
 
 ### Foro (mensajes 97 a 124)
 
